@@ -1208,24 +1208,6 @@ groups:
     note: ''
     editor_note: ''
     h: 54449aca
-- name: ADWł 85 - the visitation of the Konin deanery, 1790-1791
-  items:
-  - id: t918-add-the-rest-of
-    title: Add the rest of the Trąbczyn visitation and the Zagórów church
-    kind: claude
-    text: You asked (2026-11-27) for the rest of the visitation of Trąbczyn (leaves 26 to 28 recto and
-      what follows 29 verso) and the description of the Zagórów church under its table to be added. Claude
-      is to transcribe them with two readers per page, settle the differences, add them to documents 1
-      and 2, translate, summarise and claim-check them, and put the readings that stay doubtful on a spot
-      sheet for you.
-    options: []
-    links:
-    - label: ADWł 85
-      href: /sources/adwl85/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 6e19413e
 - name: APP 53/968/0/-/669 - Breyer's notebooks
   items:
   - id: t925-add-the-bruntsch-list
@@ -1328,6 +1310,27 @@ groups:
     note: ''
     editor_note: ''
     h: 401fd851
+- name: ADWł 85 - the visitation of the Konin deanery, 1790-1791
+  items:
+  - id: t935-adwl85-added-pages-sheet
+    title: 'ADWł 85: 61 doubtful readings on the pages just added'
+    kind: task
+    text: 'The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the description of
+      the church of Zagórów (leaves 34a to 35) are now in documents 1 and 2, with English, summaries and
+      the holding''s page. Two readers read each page blind and Claude settled their differences on the
+      photographs; 61 places stay doubtful, words marked [?] or unreadable. The spot sheet lists each
+      with the readings on offer: python pipeline/review/queries.py --unit adwl85 --sheet added_pages_2026-11-28.csv,
+      then open http://127.0.0.1:4101/. The answers go into the text afterwards. Also say whether you
+      want the rest of the visitation of Zagórów (its priest, souls and altars, leaves 33 to 35), which
+      was not asked for.'
+    options: []
+    links:
+    - label: ADWł 85
+      href: /sources/adwl85/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 3d6f82b1
 - name: APP 53/6/0/-/17 (1589)
   items:
   - id: t926-the-three-entries-of
@@ -1354,7 +1357,7 @@ groups:
 counts:
   question: 17
   decision: 18
-  task: 14
-  claude: 13
+  task: 15
+  claude: 12
   waiting: 8
 total: 70

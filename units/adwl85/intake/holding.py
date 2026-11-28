@@ -15,10 +15,13 @@ The unit is the volume of the visitation of the Konin deanery of 1790 and
 1791 in the Diocesan Archive in Włocławek, sygn. 85. The editor has fifty
 photographs of it, one page each, named by leaf (Wizytacja_0385_k_24.jpg,
 ..._k_24v.jpg, ..._k_25_v.jpg), and a transcript of parts of nine pages
-(intake/editor_transcript.md, copied from their folder). Only those nine
-pages are in the edition (the editor, 2026-10-15). Two documents, at the
-editor's word the same day: the parish of Trąbczyn (leaves 23v to 25v and
-28v to 29v) and the table of the souls of the parish of Zagórów (leaf 34a).
+(intake/editor_transcript.md, copied from their folder). At first only those
+nine pages were in the edition (the editor, 2026-10-15). Two documents, at the
+editor's word the same day: the parish of Trąbczyn and the table of the souls
+of the parish of Zagórów (leaf 34a). On 2026-11-28 the rest of Trąbczyn was
+added (leaves 26 to 28 and 30 to 33, now leaves 23v to 33 in all) and the
+description of the church of Zagórów under its table (leaves 34a to 35),
+transcribed by two readers and settled by Claude (text85.py says how).
 
 The text. The editor's transcript left out parts of the pages it covers:
 the foot of leaf 24 and the head of 24v (the souls of the parish and the
@@ -60,14 +63,31 @@ SCANS = [
     ('Wizytacja_0385_k_24v.jpg', None, '0024_b', None),
     ('Wizytacja_0385_k_25.jpg', None, '0025_a', None),
     ('Wizytacja_0385_k_25_v.jpg', None, '0025_b', None),
+    ('Wizytacja_0385_k_26.jpg', None, '0026_a', None),
+    ('Wizytacja_0385_k_26_v.jpg', None, '0026_b', None),
+    ('Wizytacja_0385_k_27.jpg', None, '0027_a', None),
+    ('Wizytacja_0385_k_27_v.jpg', None, '0027_b', None),
+    ('Wizytacja_0385_k_28.jpg', None, '0028_a', None),
     ('Wizytacja_0385_k_28_v.jpg', None, '0028_b', None),
     ('Wizytacja_0385_k_29.jpg', None, '0029_a', None),
     ('Wizytacja_0385_k_29_v.jpg', None, '0029_b', None),
+    ('Wizytacja_0385_k_30.jpg', None, '0030_a', None),
+    ('Wizytacja_0385_k_30_v.jpg', None, '0030_b', None),
+    ('Wizytacja_0385_k_31.jpg', None, '0031_a', None),
+    ('Wizytacja_0385_k_31_v.jpg', None, '0031_b', None),
+    ('Wizytacja_0385_k_32.jpg', None, '0032_a', None),
+    ('Wizytacja_0385_k_32_v.jpg', None, '0032_b', None),
+    ('Wizytacja_0385_k_33.jpg', None, '0033_a', None),
     ('Wizytacja_0385_k_34a.jpg', None, '0034_c', None),
+    ('Wizytacja_0385_k_34a_v.jpg', None, '0034_d', None),
+    ('Wizytacja_0385_k_35.jpg', None, '0035_a', None),
 ]
 LEAF = {'0023_b': 'leaf 23 verso', '0024_a': 'leaf 24', '0024_b': 'leaf 24 verso', '0025_a': 'leaf 25',
-        '0025_b': 'leaf 25 verso', '0028_b': 'leaf 28 verso', '0029_a': 'leaf 29', '0029_b': 'leaf 29 verso',
-        '0034_c': 'leaf 34a'}
+        '0025_b': 'leaf 25 verso', '0026_a': 'leaf 26', '0026_b': 'leaf 26 verso', '0027_a': 'leaf 27',
+        '0027_b': 'leaf 27 verso', '0028_a': 'leaf 28', '0028_b': 'leaf 28 verso', '0029_a': 'leaf 29',
+        '0029_b': 'leaf 29 verso', '0030_a': 'leaf 30', '0030_b': 'leaf 30 verso', '0031_a': 'leaf 31',
+        '0031_b': 'leaf 31 verso', '0032_a': 'leaf 32', '0032_b': 'leaf 32 verso', '0033_a': 'leaf 33',
+        '0034_c': 'leaf 34a', '0034_d': 'leaf 34a verso', '0035_a': 'leaf 35'}
 DOCS = text85.DOCS
 ROWS = []          # the text is read whole against the scans: text85.py is the record
 

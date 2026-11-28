@@ -23,9 +23,13 @@
 # Rozrazeska, Mariantów for Maryanton, Nowawies for Nowa Wieś) count as
 # supported.
 
+# 2026-11-28 (to-do t918): the summaries of both documents extended to the
+# pages added that day; 26 new statements (16 and 10) checked the same way,
+# all supported. Figures read with doubt ("około 140", "Zło 90", "1473") are
+# left out of the summaries, and the old statement of the leaves is replaced.
+
 adwl85-001:
 - {claim: "Der Bericht über die Visitation der Pfarrei Trąbczyn im Dekanat Konin, auf Polnisch, von 1790 und 1791", verdict: supported, where: "23v: Wies Trąbczyn w ktorey Kościoł; 24: Dekanacie Koninskim; 24v: Roku 1791 ... Wypisy z Metryk Rku 1790; the volume: Akta wizytacji dekanatu konińskiego 1790-1791"}
-- {claim: "Blatt 23 Rückseite bis 25 Rückseite und 28 Rückseite bis 29 Rückseite; die Blätter dazwischen sind nicht in der Edition", verdict: supported, where: "the pages of the holding (unit.yml)"}
 - {claim: "Der Pfarrer Józef Zurkowski, 1740 in der Diözese Posen geboren", verdict: supported, where: "23v: Plebanem iest X. Jozef Zurkowski urodzony w Dyecezyi Poznanskiey iako Metryka okazuie Rku 1740. Dnia 9 Lipca"}
 - {claim: "1767 zum Priester geweiht", verdict: supported, where: "23v: Poswięcony na Kapłana ... w Rku 1767. Dnia 24. Lutego"}
 - {claim: "wurde 1785 auf die Präsentation Antoni Prusimskis, Starosten von Niszczewice, Erbherrn und Patrons von Trąbczyn, eingesetzt", verdict: supported, where: "23v: instytuowany do tego Kościoła ... Dnia 21. Lutego Rku 1785 za prezentą JWo Mści Antoniego Prusimskiego Starosty Nieszczewickiego ... Dobr tych Dziedzica i Kollatora"}
@@ -51,6 +55,22 @@ adwl85-001:
 - {claim: "der Krug, der 1694 bestätigt wurde", verdict: supported, where: "29: 1694. Karczma Dekretem Illust: Offła Gnież: utwierdzona"}
 - {claim: "das Land, das Andrzej Trąmpczyński 1697 der Kirche abtrat", verdict: supported, where: "29v: 1697. Rezygnacya ... Pod tymze Aktem W. Andrzy Trąmbczyński Dziedzic Trąmbczyna części, czyni submissyą ... na rzeczone grunta od siebie Kościołowi Trąbczyńskiemu rezygnowane"}
 - {claim: "Auf der letzten Seite beginnt die Beschreibung des Pfarrhauses", verdict: supported, where: "29v: Stan Ekonomiczny i Dochodowy Kościoła tego ... A nayprzod plebania formą krzyzową"}
+- {"claim": "Blatt 23 Rückseite bis 33 des Bandes", "verdict": "supported", "where": "the pages of the holding (unit.yml, leaves.yml), since 2026-11-28"}
+- {"claim": "Der Bericht beschreibt die fünf Altäre und ihre Bilder, die Kanzel und das Taufbecken", "verdict": "supported", "where": "25v: Ołtarzy 5; 26: Ołtarz drugi ... trzeci ... czwarty ... piąty; 26v: Ambona ... Chrzcielnica (26)"}
+- {"claim": "das Bild des heiligen Aloysius Gonzaga, das nur Kopf und Hände zeigt, soll durch ein schickliches ersetzt werden", "verdict": "supported", "where": "26: Ołtarz czwarty S: Aloyzego Gonzagi. Obraz ten dla przybrania nieprzyzwoitego ... głowe same i ręce tylko maiący przeto ninieysza Wizyta aby usuniony a inny przystoyny ... zaleca się"}
+- {"claim": "Die Dissidenten in den alten und neuen Olędry haben eine kleine Schule", "verdict": "supported", "where": "26v: Dyssydenci w Dobrach JWo Kollatora Kościoła tego na olędrach starych i nowych maią szkołkę"}
+- {"claim": "Juden und Einsiedler gibt es in der Pfarrei nicht", "verdict": "supported", "where": "26v: Zydow zaś ani Eremitow w całey tey Parafij niemasz"}
+- {"claim": "im Jahr zuvor empfingen Pfarrkinder die Firmung von Bischof Antoni Okęcki von Posen auf seinem Gut Ciążeń", "verdict": "supported", "where": "26v: Bierzmowanie od JWo Antoniego Okęckiego Biskupa Poznanskiego Roku zeszłego w Dzień Zielonych Swiątek w Dobrach swych Ciazeniu ... Parafianow ... Przyięto (the number left out: read with doubt)"}
+- {"claim": "Die Skapulierbruderschaft wurde am 14. Februar 1662 auf Kosten Władysław Trąmpczyńskis und seiner Frau Anna und Jan und Anna Polińskis eingeführt", "verdict": "supported", "where": "27v: Bractwo Szkaplerza S. w Roku 1662. Dnia 14 lutego ... uprowadzone ... nakładem WW: JMci PP: Władysława Trąmbczyńskiego i Anny Zony iego. tudziez Jana i Anny Polinskich"}
+- {"claim": "Es folgen das Inventar der Kirchengeräte und Paramente", "verdict": "supported", "where": "27v-28v: Inwentarz Sprzętow i Apparatow Kościoła tego ..."}
+- {"claim": "das Pfarrhaus mit seinen Wirtschaftsgebäuden, das Häuschen des Organisten und das eines Kätners", "verdict": "supported", "where": "29v-30v: the parsonage, kitchen, stable, barns, granary; 30: dwa domy ... ieden dla Organisty, drugi dla Komornika; 30v: chałupka ... w tey mieszka komornik"}
+- {"claim": "das Wirtschaftsinventar, die Felder der Kirche Streifen für Streifen mit ihren Nachbarn", "verdict": "supported", "where": "30v: Inwentarz Ekonomiczny; 31-31v: Uposażenie Kościoła tego, the płosy with 'z prawey strony ... z lewey'"}
+- {"claim": "der Geldzehnt der Olędry von 37 Złoty 12 Groschen", "verdict": "supported", "where": "32: Dziesięciny pieniężny od Olędrow Trąbczyńskich bierze Zło 37. gr 12"}
+- {"claim": "eine Zahlung des Hofes für das Schankrecht, das die Kirche früher hatte", "verdict": "supported", "where": "32: za propinacyą ktorą przedtym miał Kościoł Trąbczyński ... bierze teraz od Dworu corocznie Zło 90[?] (the sum left out: read with doubt)"}
+- {"claim": "Die Tabelle der Einkünfte von 1786 bis 1788 wurde der Kommission des zehnten Groschens am 30. Juli 1789 vorgelegt und von ihren Kommissaren unterschrieben", "verdict": "supported", "where": "32v: Tabella okaze, podana na Komissyi JW Komisarzom dziesiątego grosza Dnia 30 Lipca 1789; the table of 1786-1788; Stefan Zielonacki, Kom. Prezyd: ... Kom. mpp."}
+- {"claim": "Das Reformationsdekret verlangt vom Pfarrer, eine Reduktion der Stiftungsmessen zu erwirken, sofort einen Organisten anzunehmen, einen Vikar zu halten", "verdict": "supported", "where": "32v-33: Decretum Reformationis ... obciązony Mszami funduszowemi ... Wystarał się o tez Redukcyą Organistę ... aby natychmiast przyiął ... toz Wikaryego do pomocy sobie utrzymywał"}
+- {"claim": "in drei Jahren Fenster, Fußboden, Glockenturm und Häuser auszubessern und die zerbrochene Glocke umgießen zu lassen", "verdict": "supported", "where": "33: Okna ... podłogę ... w Roku drugim Dzwonicę i dom dla Wikaryego i Organisty zreperował ... w Trzecim Roku Dzwon zepsuty przelać lub zaminić"}
+- {"claim": "die Urkunden der Kirche zu suchen und die verlorenen Bücher wiederzuerlangen", "verdict": "supported", "where": "33: o wynalezienie Dokumentow ... usilnie starać się. Toż o odzyskanie Xiązek ktore przez niedozor swoy utracił"}
 
 adwl85-002:
 - {claim: "Die Tabelle der Seelen der Pfarrei Zagórów im Jahr 1791, Ort für Ort, auf Polnisch", verdict: supported, where: "34a: Specyfikacya Liczby Osob do Parafij Zagurowski. ... Roku 1791."}
@@ -60,3 +80,13 @@ adwl85-002:
 - {claim: "Die Summen des Schreibers sind 1028, 1030, 270 und 246 Katholiken und 57, 55, 27 und 27 Dissidenten, 2734 im Ganzen", verdict: supported, where: "34a: Summa | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734"}
 - {claim: "seine Spalte der Frauen ergibt zusammengezählt 1040, seine Summen zusammen 2740", verdict: supported, where: "sums of the stated figures; the boys' column, with 58 for the town, gives the clerk's 270"}
 - {claim: "Eine Notiz neben Myszakowko verzeichnet dort eine Frau von 110 Jahren", verdict: supported, where: "34a, in the margin level with Myszakowko: Tamze niewiasta maiąca lat 110."}
+- {"claim": "Unter der Tabelle und auf den folgenden Seiten beschreibt der Bericht die Kirche von Zagórów", "verdict": "supported", "where": "34a (under the table), 34a verso, 35"}
+- {"claim": "kreuzförmig, mit Kapellen, Turm und Chor, gemauert und gewölbt, mit Sakristei und Schatzkammer", "verdict": "supported", "where": "34a: Kościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ... Zakrystya murowana sklepiona; 34av: do Skarbcu sklepionego"}
+- {"claim": "das Dach mit Biberschwänzen gedeckt, das Türmchen und die Rinnen mit Kupfer beschlagen", "verdict": "supported", "where": "34av: Dach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, miedzią obite są"}
+- {"claim": "der große Turm mit vier geweihten Glocken braucht Ausbesserung", "verdict": "supported", "where": "34av: Wielka zaś Wieża ... reperacyi w Dachu i Wyprostowania Krzyza ... potrzebuie, na tey wieży są 4. Dzwony wdzięczne Konsekrowane"}
+- {"claim": "auf dem Friedhof eine alte Kapelle des heiligen Antonius und das Beinhaus", "verdict": "supported", "where": "34av: cmętarz ... w ktorym stoi Kapliczka S. Antoniego stara ... przy tey obok kosnica razem zbudowana iest"}
+- {"claim": "Antoni Łukomski, Abt von Ląd, erbaute sie 1720 von Grund auf, außer der alten Kapelle im Süden", "verdict": "supported", "where": "34av: Kościoł ten przez S.P. JMci X. Antoniego Łukomskiego Opata Lędzkiego ... w Roku 1720. z fundamentow (: oprocz kaplicy dawney od południa :) wystawiony"}
+- {"claim": "sie ist gesegnet, nicht geweiht, und 46 Ellen lang", "verdict": "supported", "where": "34av: benedykowany nie konsekrowany długi łokci 46."}
+- {"claim": "Das Patronat liegt beim Abt und Konvent von Ląd", "verdict": "supported", "where": "34av: Kollacyi iego iest przy Opacie Klaustralnym Lędzkim z całym zgromadzeniem"}
+- {"claim": "Papst Pius II. inkorporierte die Pfarre 1463 dem Konvent, durchgeführt wurde es später im Auftrag des Kardinals Markus, Patriarchen von Alexandria, und Innozenz VIII. bestätigte es 1490", "verdict": "supported", "where": "35: zalecone temuz Konwentowi w Rku 1463. od Piusa drugiego Papieża inkorporowane ... dopiero 1473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego ... uskuteczniona zaś 1490 od Innocentyusza VIII ztwierdzona (the year of the execution left out: read with doubt)"}
+- {"claim": "die Pfarre trägt den Titel der Apostel Petrus und Paulus", "verdict": "supported", "where": "35: posiada pod tytułem SS. App. Piotra i Pawła"}

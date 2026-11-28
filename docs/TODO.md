@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-70 open: 17 question, 18 decision, 14 task, 13 claude, 8 waiting.
+70 open: 17 question, 18 decision, 15 task, 12 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -588,15 +588,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       carry them.
       Options: The court records are enough / Add them for the other holdings too (I will send the files)
 
-## ADWł 85 - the visitation of the Konin deanery, 1790-1791
-
-- [ ] **Add the rest of the Trąbczyn visitation and the Zagórów church** (`t918-add-the-rest-of`, claude). You asked (2026-11-27) for the rest of the visitation of Trąbczyn (leaves 26 to 28 recto
-      and what follows 29 verso) and the description of the Zagórów church under its
-      table to be added. Claude is to transcribe them with two readers per page, settle
-      the differences, add them to documents 1 and 2, translate, summarise and claim-
-      check them, and put the readings that stay doubtful on a spot sheet for you.
-      Concerns: [ADWł 85](/sources/adwl85/)
-
 ## APP 53/968/0/-/669 - Breyer's notebooks
 
 - [ ] **Add the Bruntsch list and the Honrichs permission of 1808?** (`t925-add-the-bruntsch-list`, decision). Claude and two readers read the two passages you named in Breyer's other notebooks
@@ -653,6 +644,19 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Options: Move the gazetteer's point to where Reymann puts it / Keep the point; it is right and Reymann is off / I will look and say
       Concerns: [Reymann 1834](/maps/reymann1834/), [Łazińskie Olędry](/places/lazinskie-oledry/)
       Full discussion: NEEDS_CONFIRMATION, "The maps marked on 2026-11-27".
+
+## ADWł 85 - the visitation of the Konin deanery, 1790-1791
+
+- [ ] **ADWł 85: 61 doubtful readings on the pages just added** (`t935-adwl85-added-pages-sheet`, task). The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the
+      description of the church of Zagórów (leaves 34a to 35) are now in documents 1 and
+      2, with English, summaries and the holding's page. Two readers read each page
+      blind and Claude settled their differences on the photographs; 61 places stay
+      doubtful, words marked [?] or unreadable. The spot sheet lists each with the
+      readings on offer: python pipeline/review/queries.py --unit adwl85 --sheet
+      added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers go into
+      the text afterwards. Also say whether you want the rest of the visitation of
+      Zagórów (its priest, souls and altars, leaves 33 to 35), which was not asked for.
+      Concerns: [ADWł 85](/sources/adwl85/)
 
 ## APP 53/6/0/-/17 (1589)
 

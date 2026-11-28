@@ -29,7 +29,13 @@ The parish kept registers of baptisms and marriages from 1597, of burials from 1
 
 The church's title deeds ran from 1636 to 1697. Sums of money had been charged on the estate of Trąbczyn in 1636 and 1637, the second by a Trąmpczyński, heir of the village, and on Kurów by Stefan Wardencki in 1668, on Strzałkowo in 1670 and on Przespolew, the interest to pay for Masses said at the church. The consistory had awarded the church its tithes in 1692, and in 1694 confirmed its right to an inn and named its school house, a wood and the clearing by it called Porąbki, where three cottagers lived. In 1697 Andrzej Trąmpczyński, heir of part of Trąbczyn, had given land to the church <span class="cite">[<a href="{{ '/documents/adwl85/1/' | relative_url }}">1</a>]</span>.
 
+The visitors went on to the services and the sacraments. The picture of St Aloysius Gonzaga, dressed so that only the head and hands showed, was to be replaced. The Protestants of the old and new Olędry had a small school of their own; there were no Jews or hermits in the parish. The scapular confraternity had been brought in in 1662 at the expense of Władysław Trąmpczyński and his wife Anna. The inventory of the church lists its plate, vestments and bells <span class="cite">[<a href="{{ '/documents/adwl85/1/' | relative_url }}">1</a>]</span>.
+
+Then come the parsonage and its farm buildings, the houses of the organist and of a cottager, three cottagers settled by Łazy on the church's clearing, the farm stock, the church's fields strip by strip with the names of their neighbours, and its income and outgoings. Besides the crops and the tithes from the lord's farms, the Hollanders paid a money tithe of 37 złoty 12 groschen, and the manor paid the church for its former right to sell drink. A table of the income of 1786 to 1788 had been given to the commission of the tenth-groschen tax in July 1789. The visitor's decree closes the account: the priest, burdened with founded Masses, was to seek their reduction, take on an organist and a vicar, repair the church and its houses within three years, have the broken bell recast, and look for the church's lost documents and books <span class="cite">[<a href="{{ '/documents/adwl85/1/' | relative_url }}">1</a>]</span>.
+
 **The parish of Zagórów.** The souls of the neighbouring parish of Zagórów in 1791, counted in twenty-four places, from the town of Zagórów to the Hollander settlement of Holendry Wrąbczyn, among them Łukom, Drzewce, Oleśnica, Kopojno and Skokum: 2734 in all, dissidents living in four of the places only. The figures do not quite add up: the women counted are ten more than the total given for them, and the grand total is six short of the columns. At Myszakowko lived a woman of 110 <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
+
+Under the table the visitors described the church of Zagórów: a cruciform brick church with chapels, a tower and a choir, vaulted, with a sacristy and a treasury, roofed with flat tiles, its great tower holding four bells. Antoni Łukomski, Abbot of Ląd, had built it from the foundations in 1720, keeping an older chapel. The abbot and convent of Ląd held its patronage, the benefice having been incorporated with the abbey by Pope Pius II in 1463 and confirmed by Innocent VIII in 1490 <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
 
 ### Related holdings
 
@@ -42,6 +48,8 @@ The hearth-tax register of 1789, which enters Trąbczyn, its Olęder settlers, �
 The transcription is the editor's own.
 
 At the editor's request Claude transcribed from the scans the passages of the same pages that the editor's transcription had left out, and then read every page, the editor's text with it, against the scans word by word.
+
+The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the description of the church of Zagórów (leaves 34a to 35) were added later at the editor's request. Two AI readers transcribed each page independently from the photographs, and Claude settled every difference on the photograph; the words still in doubt are marked.
 
 ### Translation and summaries
 

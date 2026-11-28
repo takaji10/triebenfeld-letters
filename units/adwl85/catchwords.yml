@@ -5,6 +5,22 @@
 # next page's first word, so the pass joined it to "te-" and the reading
 # text said "teraz" twice.
 
-- {letter: "1", page: 7, line: 52, drop: "line",
+- {letter: "1", page: 12, line: 72, drop: "line",
    text: "raz",
    next: "teraz ma nazwisko Dom Organisty Item w tymze Dekrecie Skład Roli Plebańskiey borek osobny sosnowy przy ktorym chłopi za pozwoleniem plebanow wyrudowali sobie Niwy i Łączki pustkowie to ma nazwisko porąbki na ktorym teraz mieszka trzech Komornikow, toz łąka znaczna za Borkiem i Porąbkami Plebańska, tymze Dekretem Dziesięcina wytyczna z folwarkow Panskich Łąka nazwana Gralewska z dawna od Dziedzicow darowana przysądza się 1697. Rezygnacya w poł Składu i niwy uczyniona na Kapturach w Kaliszu po smierci Jana trzeciego Krola Polskiego toz nowiny na Bakałarza przy Borku Kościelnym od strony połnocny lezącey. Pod tymze Aktem W. Andrzy Trąmbczyński Dziedzic Trąmbczyna części, czyni submissyą na podeymowanie wszelkich danin podatkow mogących bydz nałozonemi, na rzeczone grunta od siebie Kościołowi Trąbczyńskiemu rezygnowane innych oprocz tych dokumentow przy Kościele niema."}
+
+# Added with the rest of the visitation (2026-11-28, to-do t918): four
+# catchwords the pass does not take, each the first syllable of the next page,
+# which opens with the whole word or its rest.
+- {letter: "1", page: 15, line: 85, drop: "line",
+   text: "bla:",
+   next: "blaszana 1. Skrzynia z Zamkiem 1. Szafa z [...] szufladami 1. Spizarnia 1. Kopanka, Sito, Przetak, Kłody do kapusty 2. Dybus[?] 1. Szkopek 1. Szklenica i kieliszek 1. Kłotek[?] od stodoł 4."}
+- {letter: "1", page: 16, line: 90, drop: "line",
+   text: "ka",
+   next: "ka Kmiecia z lewey strony Folwark Pański. Czwarta płosa podlaskami zwana długa stay 7. szeroka składow 5. z prawey strony od drogi nowo Wieyskiey między folwarkiem Pańskim są dwa staia, od Drogi lakowskiey[?] zwaney do Rozanki Krzeusiny[?] z prawey strony rola Stanisława Pułrolnika, z lewey Stefana Rymarczyka. w tymze polu iest rola Wałkowa zwana Kościelna."}
+- {letter: "1", page: 17, line: 94, drop: "line",
+   text: "na.",
+   next: "na od strugi starey do tafi[?] Pańskiey wszerz, ciągnie się w dłuz od tafi[?] Pańskiey takze do strugi starey."}
+- {letter: "2", page: 1, line: 149, drop: "line",
+   text: "z szu:",
+   next: "z szufladami, nad ktoremi szafki do kielichow, Welow, Korporałow &c. z zamkami takze szafy 2 większe, trzecia i czwarta mnieysze w murze do sprzętu Kościelnego z zamknięciem, gdzie znayduie się tablica porządna Renowacyi Smi Sakramenti. z Zakrystyi drzwi dębowe z zamkiem i dwiema Kłotkami do Skarbcu sklepionego i bespiecznego w ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi do gornego nad nim i Zakrystyą schowania prowadzą."}

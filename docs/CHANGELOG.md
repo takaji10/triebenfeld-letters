@@ -6619,6 +6619,11 @@ sources-icon.html`).
 - The table of Wąsicki (1953), pp. 162-167, read blind by two readers and settled into `literature/wasicki1953/intake/poznan_table.xlsx` for the editor's review (t919 closed, t930); the rows do not add up to the printed totals, flagged, not corrected.
 - Proposals from the documents (t923 closed): who held Trąbczyn 1807-1879 (t931), K. G. von Weigel = Carl Gottlieb, the son and partner of Carl Ferdinand (t932, from the Witów agreement of 1803 and the 1860 summons), Wieniec (t933), Świątniki (t934).
 
+## 2026-11-28 - ADWł 85: the rest of the visitation of Trąbczyn and the church of Zagórów
+
+- Document 1 gains leaves 26 to 28 and 30 to 33 (the altars, the services, the confraternity of 1662, the inventory, the parsonage and its farm, the fields, the income with the tax table of 1786-1788, the decree of reformation); document 2 the description of the church of Zagórów under its table (leaves 34a to 35: the building, Abbot Łukomski's rebuilding of 1720, the abbey of Ląd's patronage). Two blind readers per page, every difference settled by Claude on the photograph; English, summaries (26 new statements claim-checked), the holding's page in both languages. Leaf 25 verso now ends "sre-" with its catchword "brnemi". 61 doubtful places on a spot sheet (t935; t918 closed).
+- `courtbook.write_summaries`: an entry folded over several lines in the site's summary files left its tail behind and broke the YAML; the whole entry is now replaced.
+
 ## 2026-11-28 - "Borwiezer Holland" is Borowiec
 
 - The editor identified the teacher Samuel Adolph's home in the contract of 1820 (APP 53/968/0/-/782) as the nearby colony of Borowiec; spelled after Chodyła's Borowieckie Stare and Nowe Olędry of the Grodziec estate (Breyer: "Borowetzer Gemeine" beside "Grontzer Holland"). The holding's page names it; the transcription keeps "Borwiezer Holland".

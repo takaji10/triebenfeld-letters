@@ -2,7 +2,7 @@
  {
   "entity": "trabczyn",
   "display": "Trąbczyn",
-  "count": 910,
+  "count": 914,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -4930,20 +4930,56 @@
    {
     "uid": "adwl85-1",
     "surface": "Trąmbczynie",
-    "page": 7,
+    "page": 12,
     "page_id": "0029_a",
     "scan": "ADWl_85_0029_a-L1_07.jpg",
-    "line": 51,
-    "doc_line": 43
+    "line": 71,
+    "doc_line": 58
    },
    {
     "uid": "adwl85-1",
     "surface": "Trąmbczyna",
-    "page": 8,
+    "page": 13,
     "page_id": "0029_b",
     "scan": "ADWl_85_0029_b-L1_08.jpg",
-    "line": 54,
-    "doc_line": 45
+    "line": 74,
+    "doc_line": 60
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Trąbczyna",
+    "page": 17,
+    "page_id": "0031_b",
+    "scan": "ADWl_85_0031_b.jpg",
+    "line": 93,
+    "doc_line": 75
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Trąbczynie",
+    "page": 18,
+    "page_id": "0032_a",
+    "scan": "ADWl_85_0032_a.jpg",
+    "line": 97,
+    "doc_line": 78
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Trąbczyna",
+    "page": 18,
+    "page_id": "0032_a",
+    "scan": "ADWl_85_0032_a.jpg",
+    "line": 97,
+    "doc_line": 78
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Trambczynska",
+    "page": 19,
+    "page_id": "0032_b",
+    "scan": "ADWl_85_0032_b.jpg",
+    "line": 106,
+    "doc_line": 86
    },
    {
     "uid": "oe1bu14525-39",
@@ -12049,7 +12085,7 @@
  {
   "entity": "kalisz",
   "display": "Kalisz (Kalisch)",
-  "count": 330,
+  "count": 331,
   "documents": [
    "adwl85-1",
    "agad118501169-1",
@@ -13281,30 +13317,39 @@
    },
    {
     "uid": "adwl85-1",
-    "surface": "Kaliszu",
-    "page": 7,
-    "page_id": "0029_a",
-    "scan": "ADWl_85_0029_a-L1_07.jpg",
-    "line": 51,
-    "doc_line": 43
+    "surface": "Kaliszkowskiego",
+    "page": 9,
+    "page_id": "0027_b",
+    "scan": "ADWl_85_0027_b.jpg",
+    "line": 56,
+    "doc_line": 46
    },
    {
     "uid": "adwl85-1",
     "surface": "Kaliszu",
-    "page": 7,
+    "page": 12,
     "page_id": "0029_a",
     "scan": "ADWl_85_0029_a-L1_07.jpg",
-    "line": 51,
-    "doc_line": 43
+    "line": 71,
+    "doc_line": 58
    },
    {
     "uid": "adwl85-1",
     "surface": "Kaliszu",
-    "page": 8,
+    "page": 12,
+    "page_id": "0029_a",
+    "scan": "ADWl_85_0029_a-L1_07.jpg",
+    "line": 71,
+    "doc_line": 58
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Kaliszu",
+    "page": 13,
     "page_id": "0029_b",
     "scan": "ADWl_85_0029_b-L1_08.jpg",
-    "line": 54,
-    "doc_line": 45
+    "line": 74,
+    "doc_line": 60
    },
    {
     "uid": "ihagrrep7cnr3067-1",
@@ -16098,7 +16143,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 60,
+    "line": 120,
     "doc_line": 1
    },
    {
@@ -16107,7 +16152,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 63,
+    "line": 123,
     "doc_line": 4
    },
    {
@@ -23833,11 +23878,11 @@
    {
     "uid": "adwl85-1",
     "surface": "Koninskiego",
-    "page": 7,
+    "page": 12,
     "page_id": "0029_a",
     "scan": "ADWl_85_0029_a-L1_07.jpg",
-    "line": 51,
-    "doc_line": 43
+    "line": 71,
+    "doc_line": 58
    },
    {
     "uid": "oe1bu14525-39",
@@ -29050,7 +29095,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 67,
+    "line": 127,
     "doc_line": 8
    },
    {
@@ -30988,7 +31033,7 @@
  {
   "entity": "lukom",
   "display": "Łukom",
-  "count": 148,
+  "count": 149,
   "documents": [
    "adwl85-2",
    "agad1169011745-1",
@@ -32308,8 +32353,17 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 69,
+    "line": 129,
     "doc_line": 10
+   },
+   {
+    "uid": "adwl85-2",
+    "surface": "Łukomskiego",
+    "page": 2,
+    "page_id": "0034_d",
+    "scan": "ADWl_85_0034_d.jpg",
+    "line": 153,
+    "doc_line": 33
    },
    {
     "uid": "agad1169011745-1",
@@ -38155,7 +38209,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 64,
+    "line": 124,
     "doc_line": 5
    },
    {
@@ -39338,7 +39392,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 68,
+    "line": 128,
     "doc_line": 9
    },
    {
@@ -39347,7 +39401,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 86,
+    "line": 146,
     "doc_line": 27
    },
    {
@@ -42186,7 +42240,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 66,
+    "line": 126,
     "doc_line": 7
    },
    {
@@ -46347,20 +46401,20 @@
    {
     "uid": "adwl85-1",
     "surface": "Pyzdrach",
-    "page": 7,
+    "page": 12,
     "page_id": "0029_a",
     "scan": "ADWl_85_0029_a-L1_07.jpg",
-    "line": 51,
-    "doc_line": 43
+    "line": 71,
+    "doc_line": 58
    },
    {
     "uid": "adwl85-1",
     "surface": "Pyzdrach",
-    "page": 7,
+    "page": 12,
     "page_id": "0029_a",
     "scan": "ADWl_85_0029_a-L1_07.jpg",
-    "line": 51,
-    "doc_line": 43
+    "line": 71,
+    "doc_line": 58
    },
    {
     "uid": "ihagrrep7cnr421-6",
@@ -46775,7 +46829,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 74,
+    "line": 134,
     "doc_line": 15
    },
    {
@@ -51067,7 +51121,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 65,
+    "line": 125,
     "doc_line": 6
    },
    {
@@ -56445,7 +56499,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 85,
+    "line": 145,
     "doc_line": 26
    },
    {
@@ -56759,7 +56813,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 82,
+    "line": 142,
     "doc_line": 23
    }
   ]
@@ -58120,7 +58174,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 83,
+    "line": 143,
     "doc_line": 24
    }
   ]
@@ -61395,7 +61449,7 @@
     "page": 1,
     "page_id": "0034_c",
     "scan": "ADWl_85_0034_c-L2_01.jpg",
-    "line": 84,
+    "line": 144,
     "doc_line": 25
    },
    {

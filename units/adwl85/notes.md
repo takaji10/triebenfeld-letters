@@ -97,10 +97,8 @@ them to `processed/`.
 
 - The reference stays "ADWł 85": the archive's holdings have no series
   name to put before it (editor, 2026-10-16).
-- The rest of the visitation of Trąbczyn (leaves 26 to 28 recto, and the
-  parsonage and income after leaf 29 verso) and the text under the Zagórów
-  table, all photographed: to be added (the editor, 2026-11-27: "Add
-  them"; to-do t918).
+- The editor's look at the spot sheet of the pages added on 2026-11-28
+  (to-do t935).
 - The editor read this holding's entry on the page of changes and agrees
   with it (2026-11-27).
 
@@ -137,3 +135,42 @@ The pages are two documents: the record of the parish of Trąbczyn, and the tabl
 ### Summary and translation
 
 The summaries were written in German from the Polish and translated into English; each of their 34 statements was then checked against the text. The English translation was made in the same session from the Polish as checked. It gives the names of the places in the forms used here (Trąbczyn, Mariantów, Nowawies, Zagórów, Oleśnica, Skokum, Kopojno) and leaves the others as written; Latin titles of books stay in Latin.
+
+## The rest of the visitation added (2026-11-28, to-do t918)
+
+The editor's word of 2026-11-27 ("Add them"): the rest of the visitation of
+Trąbczyn and the description of the church of Zagórów under its table.
+
+- **Pages.** Document 1 gains leaves 26, 26v, 27, 27v, 28 (the altars, the
+  services and sacraments, the confraternity of the Scapular, the inventory
+  of the church) and 30, 30v, 31, 31v, 32, 32v, 33 (the parsonage and its
+  farm, the farm stock, the fields strip by strip, the income and
+  outgoings with the tax table of 1786-1788, the decree of reformation); it
+  ends on leaf 33, where the visitation of Zagórów begins. Document 2 gains
+  the text under the table on leaf 34a, leaf 34a verso and the head of leaf
+  35, to the end of the paragraph on the patronage. The Zagórów visitation
+  itself (leaves 33 to 34 verso, and leaf 35 on from "W tym Kościele iest
+  Ołtarzy 7") stays out: the editor named only the church description. Its
+  continuation is there if wanted.
+- **Method.** Two Sonnet readers per page, blind (batches of four to six
+  pages), agreeing on 67-85% of the words; Claude settled every difference
+  on the photograph, band by band, against both readings. 58 words stay
+  marked "[?]" and 6 places "[...]"; they are on the spot sheet
+  `review/adwl85/added_pages_2026-11-28.csv` (t935).
+- **Readings that matter.** The scribe's sign for 1 (the "it." shape, read
+  "1." on leaf 28v in October) and "1o" for 10 are figures. His ł looks like
+  a t: "Pułrolnika" (the half-holder), "Małolepszy" (a surname), "łamany"
+  (a mansard roof), "łatwością". "Sakrament Pokuty" (penance) on leaf 27,
+  where both readers had another word. Leaf 25 verso ends "sre-" with the
+  catchword "brnemi": the October text had completed "srebrnemi" while leaf
+  26 was missing; it now ends as written.
+- **Catchwords.** Four the line-break pass does not take are in
+  `catchwords.yml` ("bla:", "ka", "na.", "z szu:"); the entry for "raz" moved
+  to page 12, line 72. A word broken over a page still reads with a space in
+  the reading text ("Matusz ka", "zwa na", as the older "Ochrzczo nych"):
+  a limit of the pass, not new.
+- **The tax table of leaf 32 verso** is kept as written; its sums do not all
+  add up (rye 56 + 60 + 42 = 158 against 166; groschen 19 x 3 = 57 against 27).
+- The English, the summaries of both documents (claim-checked) and the
+  holding's page follow.
+

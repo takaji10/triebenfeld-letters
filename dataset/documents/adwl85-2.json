@@ -20,37 +20,37 @@
  "place": "",
  "sender": "",
  "recipient": "",
- "line_start": 58,
- "line_end": 88,
- "uncertainty_count": 0,
- "has_damage": 0,
+ "line_start": 118,
+ "line_end": 157,
+ "uncertainty_count": 6,
+ "has_damage": 1,
  "rough_transcription": 0,
  "language": "pl",
  "duplicate_of": "",
  "relations": [],
  "estates": [],
  "is_missing": 0,
- "n_lines": 29,
- "n_pages": 1,
- "text": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734",
- "text_reading": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734",
+ "n_lines": 36,
+ "n_pages": 3,
+ "text": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734\nKościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie [...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey [...]toya[?] z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,\nz szu:\nz szufladami, nad ktoremi szafki do kielichow, Welow, Korporałow &c. z zamkami takze szafy 2 większe, trzecia i czwarta mnieysze w murze do sprzętu Kościelnego z zamknięciem, gdzie znayduie się tablica porządna Renowacyi Smi Sakramenti. z Zakrystyi drzwi dębowe z zamkiem i dwiema Kłotkami do Skarbcu sklepionego i bespiecznego w ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi do gornego nad nim i Zakrystyą schowania prowadzą.\nDach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami ozowemi[?] pobita, reperacyi w Dachu i Wyprostowania Krzyza na niey pochylonego potrzebuie, na tey wieży są 4. Dzwony wdzięczne Konsekrowane, cmętarz oparkaniony i zamknięty, w ktorym stoi Kapliczka S. Antoniego stara, dach dobry i zamknięcie dobre maiąca, przy tey obok kosnica razem zbudowana iest.\nKościoł ten przez S.P. JMci X. Antoniego Łukomskiego Opata Lędzkiego Zakonu Cysteryonskiego w Roku 1720. z fundamentow (: oprocz kaplicy dawney od południa :) wystawiony benedykowany nie konsekrowany długi łokci 46. szeroki w scianach łokci 14. w Krzyzu łokci 4. Erekcyi pierwszy niema tylko wizyta de Lasko, Kollacyi iego iest przy Opacie Klaustralnym Lędzkim z całym zgromadzeniem, gdyż to Benefi-\ncium\ncium zakonne temuz Konwentowi w Rku 1463. od Piusa drugiego Papieża inkorporowane, a dla niedoszłey exekucyi tey Bulli Rku dopiero 1473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica Legata, przez Jana Arcy Biskupa Gnie: uskuteczniona zaś 1490 od Innocentyusza VIII ztwierdzona, i do tąd to Beneficium posiada pod tytułem SS. App. Piotra i Pawła.",
+ "text_reading": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734\nKościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie [...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey [...]toya[?] z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,\n\nz szufladami, nad ktoremi szafki do kielichow, Welow, Korporałow &c. z zamkami takze szafy 2 większe, trzecia i czwarta mnieysze w murze do sprzętu Kościelnego z zamknięciem, gdzie znayduie się tablica porządna Renowacyi Smi Sakramenti. z Zakrystyi drzwi dębowe z zamkiem i dwiema Kłotkami do Skarbcu sklepionego i bespiecznego w ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi do gornego nad nim i Zakrystyą schowania prowadzą.\nDach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami ozowemi[?] pobita, reperacyi w Dachu i Wyprostowania Krzyza na niey pochylonego potrzebuie, na tey wieży są 4. Dzwony wdzięczne Konsekrowane, cmętarz oparkaniony i zamknięty, w ktorym stoi Kapliczka S. Antoniego stara, dach dobry i zamknięcie dobre maiąca, przy tey obok kosnica razem zbudowana iest.\nKościoł ten przez S.P. JMci X. Antoniego Łukomskiego Opata Lędzkiego Zakonu Cysteryonskiego w Roku 1720. z fundamentow (: oprocz kaplicy dawney od południa :) wystawiony benedykowany nie konsekrowany długi łokci 46. szeroki w scianach łokci 14. w Krzyzu łokci 4. Erekcyi pierwszy niema tylko wizyta de Lasko, Kollacyi iego iest przy Opacie Klaustralnym Lędzkim z całym zgromadzeniem, gdyż to Benefi-\n\ncium zakonne temuz Konwentowi w Rku 1,463. od Piusa drugiego Papieża inkorporowane, a dla niedoszłey exekucyi tey Bulli Rku dopiero 1,473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica Legata, przez Jana Arcy Biskupa Gnie: uskuteczniona zaś 1,490 od Innocentyusza VIII ztwierdzona, i do tąd to Beneficium posiada pod tytułem SS. App. Piotra i Pawła.",
  "pages": [
   {
    "page": 1,
    "page_id": "0034_c",
-   "line_start": 60,
-   "line_end": 87,
-   "n_lines": 28,
-   "diplomatic": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734",
-   "transcription": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734",
-   "reading": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734",
+   "line_start": 120,
+   "line_end": 149,
+   "n_lines": 30,
+   "diplomatic": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734\nKościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie [...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey [...]toya[?] z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,\nz szu:",
+   "transcription": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734\nKościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie [...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey [...]toya[?] z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,\nz szu:",
+   "reading": "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734\nKościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie [...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey [...]toya[?] z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,",
    "paragraphs": [
-    "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734"
+    "Specyfikacya Liczby Osob do Parafij Zagurowski.\nKatolicy | Dyssydenci\nRoku 1791. | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta | Męzczyzni | Niewiasty | Chłopcy | Dziewczęta\nMiasto Zagurow | 275 | 298 | 58 | 48 | — | — | — | —\nOlesnica | 86 | 83 | 16 | 16 | — | — | — | —\nSkokom | 77 | 73 | 16 | 16 | — | — | — | —\nKopoyno | 85 | 90 | 32 | 25 | — | — | — | —\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | Tamze niewiasta maiąca lat 110. Ktorey prawnuki rozrządzonę.\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\nRościszew | 3 | 3 | — | — | — | — | — | —\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\nBukowe i Budy | 24 | 28 | 14 | 8 | — | — | — | —\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:\nSumma | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734\nKościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie [...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey [...]toya[?] z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,"
    ],
    "sideways_lines": [],
    "sideways_paragraphs": [],
    "continues_previous": false,
-   "continues_next": false,
+   "continues_next": true,
    "para_lines": [
     1,
     2,
@@ -78,12 +78,56 @@
     24,
     25,
     26,
-    27
+    27,
+    28,
+    29
    ],
    "scan": "ADWl_85_0034_c-L2_01.jpg",
    "doc_line_start": 1,
-   "doc_line_end": 28,
+   "doc_line_end": 30,
    "by_paragraph": true
+  },
+  {
+   "page": 2,
+   "page_id": "0034_d",
+   "line_start": 151,
+   "line_end": 154,
+   "n_lines": 4,
+   "diplomatic": "z szufladami, nad ktoremi szafki do kielichow, Welow, Korporałow &c. z zamkami takze szafy 2 większe, trzecia i czwarta mnieysze w murze do sprzętu Kościelnego z zamknięciem, gdzie znayduie się tablica porządna Renowacyi Smi Sakramenti. z Zakrystyi drzwi dębowe z zamkiem i dwiema Kłotkami do Skarbcu sklepionego i bespiecznego w ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi do gornego nad nim i Zakrystyą schowania prowadzą.\nDach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami ozowemi[?] pobita, reperacyi w Dachu i Wyprostowania Krzyza na niey pochylonego potrzebuie, na tey wieży są 4. Dzwony wdzięczne Konsekrowane, cmętarz oparkaniony i zamknięty, w ktorym stoi Kapliczka S. Antoniego stara, dach dobry i zamknięcie dobre maiąca, przy tey obok kosnica razem zbudowana iest.\nKościoł ten przez S.P. JMci X. Antoniego Łukomskiego Opata Lędzkiego Zakonu Cysteryonskiego w Roku 1720. z fundamentow (: oprocz kaplicy dawney od południa :) wystawiony benedykowany nie konsekrowany długi łokci 46. szeroki w scianach łokci 14. w Krzyzu łokci 4. Erekcyi pierwszy niema tylko wizyta de Lasko, Kollacyi iego iest przy Opacie Klaustralnym Lędzkim z całym zgromadzeniem, gdyż to Benefi-\ncium",
+   "transcription": "z szufladami, nad ktoremi szafki do kielichow, Welow, Korporałow &c. z zamkami takze szafy 2 większe, trzecia i czwarta mnieysze w murze do sprzętu Kościelnego z zamknięciem, gdzie znayduie się tablica porządna Renowacyi Smi Sakramenti. z Zakrystyi drzwi dębowe z zamkiem i dwiema Kłotkami do Skarbcu sklepionego i bespiecznego w ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi do gornego nad nim i Zakrystyą schowania prowadzą.\nDach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami ozowemi[?] pobita, reperacyi w Dachu i Wyprostowania Krzyza na niey pochylonego potrzebuie, na tey wieży są 4. Dzwony wdzięczne Konsekrowane, cmętarz oparkaniony i zamknięty, w ktorym stoi Kapliczka S. Antoniego stara, dach dobry i zamknięcie dobre maiąca, przy tey obok kosnica razem zbudowana iest.\nKościoł ten przez S.P. JMci X. Antoniego Łukomskiego Opata Lędzkiego Zakonu Cysteryonskiego w Roku 1720. z fundamentow (: oprocz kaplicy dawney od południa :) wystawiony benedykowany nie konsekrowany długi łokci 46. szeroki w scianach łokci 14. w Krzyzu łokci 4. Erekcyi pierwszy niema tylko wizyta de Lasko, Kollacyi iego iest przy Opacie Klaustralnym Lędzkim z całym zgromadzeniem, gdyż to Benefi-\ncium",
+   "reading": "z szufladami, nad ktoremi szafki do kielichow, Welow, Korporałow &c. z zamkami takze szafy 2 większe, trzecia i czwarta mnieysze w murze do sprzętu Kościelnego z zamknięciem, gdzie znayduie się tablica porządna Renowacyi Smi Sakramenti. z Zakrystyi drzwi dębowe z zamkiem i dwiema Kłotkami do Skarbcu sklepionego i bespiecznego w ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi do gornego nad nim i Zakrystyą schowania prowadzą.\nDach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami ozowemi[?] pobita, reperacyi w Dachu i Wyprostowania Krzyza na niey pochylonego potrzebuie, na tey wieży są 4. Dzwony wdzięczne Konsekrowane, cmętarz oparkaniony i zamknięty, w ktorym stoi Kapliczka S. Antoniego stara, dach dobry i zamknięcie dobre maiąca, przy tey obok kosnica razem zbudowana iest.\nKościoł ten przez S.P. JMci X. Antoniego Łukomskiego Opata Lędzkiego Zakonu Cysteryonskiego w Roku 1720. z fundamentow (: oprocz kaplicy dawney od południa :) wystawiony benedykowany nie konsekrowany długi łokci 46. szeroki w scianach łokci 14. w Krzyzu łokci 4. Erekcyi pierwszy niema tylko wizyta de Lasko, Kollacyi iego iest przy Opacie Klaustralnym Lędzkim z całym zgromadzeniem, gdyż to Benefi-",
+   "paragraphs": [
+    "z szufladami, nad ktoremi szafki do kielichow, Welow, Korporałow &c. z zamkami takze szafy 2 większe, trzecia i czwarta mnieysze w murze do sprzętu Kościelnego z zamknięciem, gdzie znayduie się tablica porządna Renowacyi Smi Sakramenti. z Zakrystyi drzwi dębowe z zamkiem i dwiema Kłotkami do Skarbcu sklepionego i bespiecznego w ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi do gornego nad nim i Zakrystyą schowania prowadzą.\nDach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami ozowemi[?] pobita, reperacyi w Dachu i Wyprostowania Krzyza na niey pochylonego potrzebuie, na tey wieży są 4. Dzwony wdzięczne Konsekrowane, cmętarz oparkaniony i zamknięty, w ktorym stoi Kapliczka S. Antoniego stara, dach dobry i zamknięcie dobre maiąca, przy tey obok kosnica razem zbudowana iest.\nKościoł ten przez S.P. JMci X. Antoniego Łukomskiego Opata Lędzkiego Zakonu Cysteryonskiego w Roku 1720. z fundamentow (: oprocz kaplicy dawney od południa :) wystawiony benedykowany nie konsekrowany długi łokci 46. szeroki w scianach łokci 14. w Krzyzu łokci 4. Erekcyi pierwszy niema tylko wizyta de Lasko, Kollacyi iego iest przy Opacie Klaustralnym Lędzkim z całym zgromadzeniem, gdyż to Benefi-"
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": true,
+   "continues_next": true,
+   "para_lines": [],
+   "scan": "ADWl_85_0034_d.jpg",
+   "doc_line_start": 31,
+   "doc_line_end": 34
+  },
+  {
+   "page": 3,
+   "page_id": "0035_a",
+   "line_start": 156,
+   "line_end": 156,
+   "n_lines": 1,
+   "diplomatic": "cium zakonne temuz Konwentowi w Rku 1463. od Piusa drugiego Papieża inkorporowane, a dla niedoszłey exekucyi tey Bulli Rku dopiero 1473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica Legata, przez Jana Arcy Biskupa Gnie: uskuteczniona zaś 1490 od Innocentyusza VIII ztwierdzona, i do tąd to Beneficium posiada pod tytułem SS. App. Piotra i Pawła.",
+   "transcription": "cium zakonne temuz Konwentowi w Rku 1463. od Piusa drugiego Papieża inkorporowane, a dla niedoszłey exekucyi tey Bulli Rku dopiero 1473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica Legata, przez Jana Arcy Biskupa Gnie: uskuteczniona zaś 1490 od Innocentyusza VIII ztwierdzona, i do tąd to Beneficium posiada pod tytułem SS. App. Piotra i Pawła.",
+   "reading": "cium zakonne temuz Konwentowi w Rku 1,463. od Piusa drugiego Papieża inkorporowane, a dla niedoszłey exekucyi tey Bulli Rku dopiero 1,473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica Legata, przez Jana Arcy Biskupa Gnie: uskuteczniona zaś 1,490 od Innocentyusza VIII ztwierdzona, i do tąd to Beneficium posiada pod tytułem SS. App. Piotra i Pawła.",
+   "paragraphs": [
+    "cium zakonne temuz Konwentowi w Rku 1,463. od Piusa drugiego Papieża inkorporowane, a dla niedoszłey exekucyi tey Bulli Rku dopiero 1,473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica Legata, przez Jana Arcy Biskupa Gnie: uskuteczniona zaś 1,490 od Innocentyusza VIII ztwierdzona, i do tąd to Beneficium posiada pod tytułem SS. App. Piotra i Pawła."
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": true,
+   "continues_next": false,
+   "para_lines": [],
+   "scan": "ADWl_85_0035_a.jpg",
+   "doc_line_start": 35,
+   "doc_line_end": 35
   }
  ],
  "mentions": [],
@@ -98,7 +142,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 60,
+   "line": 120,
    "doc_line": 1
   },
   {
@@ -109,7 +153,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 63,
+   "line": 123,
    "doc_line": 4
   },
   {
@@ -120,7 +164,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 64,
+   "line": 124,
    "doc_line": 5
   },
   {
@@ -131,7 +175,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 65,
+   "line": 125,
    "doc_line": 6
   },
   {
@@ -142,7 +186,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 66,
+   "line": 126,
    "doc_line": 7
   },
   {
@@ -153,7 +197,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 67,
+   "line": 127,
    "doc_line": 8
   },
   {
@@ -164,7 +208,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 68,
+   "line": 128,
    "doc_line": 9
   },
   {
@@ -175,7 +219,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 69,
+   "line": 129,
    "doc_line": 10
   },
   {
@@ -186,7 +230,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 74,
+   "line": 134,
    "doc_line": 15
   },
   {
@@ -197,7 +241,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 82,
+   "line": 142,
    "doc_line": 23
   },
   {
@@ -208,7 +252,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 83,
+   "line": 143,
    "doc_line": 24
   },
   {
@@ -219,7 +263,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 84,
+   "line": 144,
    "doc_line": 25
   },
   {
@@ -230,7 +274,7 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 85,
+   "line": 145,
    "doc_line": 26
   },
   {
@@ -241,19 +285,38 @@
    "page": 1,
    "page_id": "0034_c",
    "scan": "ADWl_85_0034_c-L2_01.jpg",
-   "line": 86,
+   "line": 146,
    "doc_line": 27
+  },
+  {
+   "entity": "lukom",
+   "display": "Łukom",
+   "kind": "place",
+   "surface": "Łukomskiego",
+   "page": 2,
+   "page_id": "0034_d",
+   "scan": "ADWl_85_0034_d.jpg",
+   "line": 153,
+   "doc_line": 33
   }
  ],
  "translation_status": "draft",
  "translation": [
   {
    "page": 1,
-   "en": "Specification of the number of persons in the parish of Zagórów.\n\nCatholics | Dissidents\n\nYear 1791. | Men | Women | Boys | Girls | Men | Women | Boys | Girls\n\nThe town of Zagórów | 275 | 298 | 58 | 48 | — | — | — | —\n\nOleśnica | 86 | 83 | 16 | 16 | — | — | — | —\n\nSkokum | 77 | 73 | 16 | 16 | — | — | — | —\n\nKopojno | 85 | 90 | 32 | 25 | — | — | — | —\n\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\n\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\n\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\n\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\n\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\n\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | At the same place a woman aged 110, whose great-grandchildren are settled.\n\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\n\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\n\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\n\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\n\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\n\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\n\nRościszew | 3 | 3 | — | — | — | — | — | —\n\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\n\nBukowe and Budy | 24 | 28 | 14 | 8 | — | — | — | —\n\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\n\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\n\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\n\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\n\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Grand total\n\nTotal | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734"
+   "en": "Specification of the number of persons in the parish of Zagórów.\n\nCatholics | Dissidents\n\nYear 1791. | Men | Women | Boys | Girls | Men | Women | Boys | Girls\n\nThe town of Zagórów | 275 | 298 | 58 | 48 | — | — | — | —\n\nOleśnica | 86 | 83 | 16 | 16 | — | — | — | —\n\nSkokum | 77 | 73 | 16 | 16 | — | — | — | —\n\nKopojno | 85 | 90 | 32 | 25 | — | — | — | —\n\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\n\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\n\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\n\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\n\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\n\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | At the same place a woman aged 110, whose great-grandchildren are settled.\n\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\n\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\n\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\n\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\n\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\n\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\n\nRościszew | 3 | 3 | — | — | — | — | — | —\n\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\n\nBukowe and Budy | 24 | 28 | 14 | 8 | — | — | — | —\n\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\n\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\n\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\n\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\n\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Grand total\n\nTotal | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734\n\nThis church, in the form of a cross, with chapels, a tower and a choir with figures, is of brick and vaulted; above the choir it has a vault [illegible]; inside it is plastered and whitewashed and has no flaw. The doors: large ones of oak from the tower, and from the south side ones of iron, with a lock and two padlocks. The floor in slabs, recent and good; the pews also new. The sacristy is of brick, vaulted; the door to it from the church is of iron, with a lock and padlocks; in it a [illegible] of boards, a window, 1, secured with an iron grille; likewise two proper mensas of oak,"
+  },
+  {
+   "page": 2,
+   "en": "with drawers, above which cupboards for the chalices, veils, corporals etc. Also, with locks, 2 larger cupboards, and a third and a fourth smaller, in the wall, for the church furnishings, closing, where there is a proper board for the renewal of the Most Holy Sacrament. From the sacristy an oak door with a lock and two padlocks to the treasury, vaulted and safe, in which, behind the window, 1. Iron-bound chests for the silver and other ornaments; from this treasury a further door leads to the upper store above it and the sacristy.\n\nThe roof of the church is covered with flat tiles; the small tower in the middle of the church, with its signal bell, and the gutters on the roof of the cross are covered with copper. The great tower, standing with its perspective in the front of the church, clad with [uncertain: ozowemi] shingles, needs repair of the roof and the straightening of the cross on it, which leans; on this tower there are 4 sweet-sounding bells, consecrated. The churchyard is fenced and closed; in it stands an old chapel of St Anthony, with a good roof and a good fastening; beside it the ossuary is built together with it.\n\nThis church was built from the foundations (except the old chapel to the south) in the year 1720 by the late Reverend Antoni Łukomski, Abbot of Ląd, of the Cistercian Order; blessed, not consecrated; 46 ells long, 14 ells wide between the walls, 4 ells in the cross. It has no first erection, only the visitation de Lasko. Its patronage lies with the cloistral abbot of Ląd and the whole community, since this benefice"
+  },
+  {
+   "page": 3,
+   "en": "was incorporated with the same convent by Pope Pius II in the year 1,463, and, as that bull was not carried out, was put into effect only in the year 1,473 [uncertain] by the express commission of Mark, Cardinal Patriarch of Alexandria, Legate of the Apostolic See, through Jan, Archbishop of Gniezno, and confirmed in 1,490 by Innocent VIII; and to this day the convent holds this benefice under the title of the Holy Apostles Peter and Paul."
   }
  ],
- "text_english": "Specification of the number of persons in the parish of Zagórów.\n\nCatholics | Dissidents\n\nYear 1791. | Men | Women | Boys | Girls | Men | Women | Boys | Girls\n\nThe town of Zagórów | 275 | 298 | 58 | 48 | — | — | — | —\n\nOleśnica | 86 | 83 | 16 | 16 | — | — | — | —\n\nSkokum | 77 | 73 | 16 | 16 | — | — | — | —\n\nKopojno | 85 | 90 | 32 | 25 | — | — | — | —\n\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\n\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\n\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\n\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\n\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\n\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | At the same place a woman aged 110, whose great-grandchildren are settled.\n\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\n\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\n\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\n\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\n\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\n\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\n\nRościszew | 3 | 3 | — | — | — | — | — | —\n\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\n\nBukowe and Budy | 24 | 28 | 14 | 8 | — | — | — | —\n\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\n\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\n\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\n\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\n\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Grand total\n\nTotal | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734",
- "summary_en": "In 1791 the parish of Zagórów, next to Trąbczyn, had 2,734 souls, counted in twenty-four places from the town of Zagórów (275 men, 298 women) to the Hollander settlement of Holendry Wrąbczyn, among them Łukom, Drzewce, Oleśnica, Kopojno, Skokum and Wrąbczyn. Each place is counted by Catholic men, women, boys and girls and by dissidents (Protestants), who lived only in Łomow, Myszakowko, Imielno and Holendry Wrąbczyn. The totals are 1,028, 1,030, 270 and 246 Catholics and 57, 55, 27 and 27 dissidents; the figures do not quite agree, as the women's column adds up to 1,040 and the totals together to 2,740. At Myszakowko lived a woman of 110.",
- "summary_de": "Die Tabelle der Seelen der Pfarrei Zagórów im Jahr 1791, Ort für Ort, auf Polnisch (Blatt 34a der Visitation des Dekanats Konin). Vierundzwanzig Orte, von der Stadt Zagórów (275 Männer, 298 Frauen) bis zur Hauländersiedlung Holendry Wrąbczyn, darunter Łukom, Drzewce, Oleśnica, Kopojno, Skokum und Wrąbczyn, jeweils katholische Männer, Frauen, Knaben und Mädchen und Dissidenten; Dissidenten leben nur in Łomow, Myszakowko, Imielno und Holendry Wrąbczyn. Die Summen des Schreibers sind 1028, 1030, 270 und 246 Katholiken und 57, 55, 27 und 27 Dissidenten, 2734 im Ganzen; seine Spalte der Frauen ergibt zusammengezählt 1040, seine Summen zusammen 2740. Eine Notiz neben Myszakowko verzeichnet dort eine Frau von 110 Jahren.",
+ "text_english": "Specification of the number of persons in the parish of Zagórów.\n\nCatholics | Dissidents\n\nYear 1791. | Men | Women | Boys | Girls | Men | Women | Boys | Girls\n\nThe town of Zagórów | 275 | 298 | 58 | 48 | — | — | — | —\n\nOleśnica | 86 | 83 | 16 | 16 | — | — | — | —\n\nSkokum | 77 | 73 | 16 | 16 | — | — | — | —\n\nKopojno | 85 | 90 | 32 | 25 | — | — | — | —\n\nDrzewce | 50 | 39 | 9 | 18 | — | — | — | —\n\nWrąbczyn Wielki | 82 | 99 | 20 | 22 | — | — | — | —\n\nŁukom | 79 | 76 | 22 | 24 | — | — | — | —\n\nŁomow | 53 | 49 | 20 | 19 | 2 | 2 | 3 | 2\n\nMyszakow | 39 | 31 | 6 | 6 | — | — | — | —\n\nMyszakowko | — | — | — | — | 5 | 5 | 2 | 4 | At the same place a woman aged 110, whose great-grandchildren are settled.\n\nSmoleniec | 24 | 14 | 5 | 2 | — | — | — | —\n\nGrądzień | 16 | 19 | 4 | 9 | — | — | — | —\n\nHagrowo | 13 | 12 | 2 | 5 | — | — | — | —\n\nHuta Nowa | 16 | 18 | 6 | 4 | — | — | — | —\n\nHuta stara | 21 | 15 | — | 1 | — | — | — | —\n\nKościołkowo | 8 | 6 | 4 | — | — | — | — | —\n\nRościszew | 3 | 3 | — | — | — | — | — | —\n\nWymysłowo | 5 | 5 | 4 | 2 | — | — | — | —\n\nBukowe and Budy | 24 | 28 | 14 | 8 | — | — | — | —\n\nImielno | 8 | 8 | 2 | 3 | 13 | 13 | 9 | 7\n\nAdamierz | 21 | 26 | 14 | 4 | — | — | — | —\n\nBiałobrzeg | 3 | 1 | — | — | — | — | — | —\n\nWrąbczynek | 40 | 47 | 16 | 14 | — | — | — | —\n\nHolendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Grand total\n\nTotal | 1,028 | 1,030 | 270 | 246 | 57 | 55 | 27 | 27 | 2,734\n\nThis church, in the form of a cross, with chapels, a tower and a choir with figures, is of brick and vaulted; above the choir it has a vault [illegible]; inside it is plastered and whitewashed and has no flaw. The doors: large ones of oak from the tower, and from the south side ones of iron, with a lock and two padlocks. The floor in slabs, recent and good; the pews also new. The sacristy is of brick, vaulted; the door to it from the church is of iron, with a lock and padlocks; in it a [illegible] of boards, a window, 1, secured with an iron grille; likewise two proper mensas of oak,\n\nwith drawers, above which cupboards for the chalices, veils, corporals etc. Also, with locks, 2 larger cupboards, and a third and a fourth smaller, in the wall, for the church furnishings, closing, where there is a proper board for the renewal of the Most Holy Sacrament. From the sacristy an oak door with a lock and two padlocks to the treasury, vaulted and safe, in which, behind the window, 1. Iron-bound chests for the silver and other ornaments; from this treasury a further door leads to the upper store above it and the sacristy.\n\nThe roof of the church is covered with flat tiles; the small tower in the middle of the church, with its signal bell, and the gutters on the roof of the cross are covered with copper. The great tower, standing with its perspective in the front of the church, clad with [uncertain: ozowemi] shingles, needs repair of the roof and the straightening of the cross on it, which leans; on this tower there are 4 sweet-sounding bells, consecrated. The churchyard is fenced and closed; in it stands an old chapel of St Anthony, with a good roof and a good fastening; beside it the ossuary is built together with it.\n\nThis church was built from the foundations (except the old chapel to the south) in the year 1720 by the late Reverend Antoni Łukomski, Abbot of Ląd, of the Cistercian Order; blessed, not consecrated; 46 ells long, 14 ells wide between the walls, 4 ells in the cross. It has no first erection, only the visitation de Lasko. Its patronage lies with the cloistral abbot of Ląd and the whole community, since this benefice\n\nwas incorporated with the same convent by Pope Pius II in the year 1,463, and, as that bull was not carried out, was put into effect only in the year 1,473 [uncertain] by the express commission of Mark, Cardinal Patriarch of Alexandria, Legate of the Apostolic See, through Jan, Archbishop of Gniezno, and confirmed in 1,490 by Innocent VIII; and to this day the convent holds this benefice under the title of the Holy Apostles Peter and Paul.",
+ "summary_en": "In 1791 the parish of Zagórów, next to Trąbczyn, had 2,734 souls, counted in twenty-four places from the town of Zagórów (275 men, 298 women) to the Hollander settlement of Holendry Wrąbczyn, among them Łukom, Drzewce, Oleśnica, Kopojno, Skokum and Wrąbczyn. Each place is counted by Catholic men, women, boys and girls and by dissidents (Protestants), who lived only in Łomow, Myszakowko, Imielno and Holendry Wrąbczyn. The totals are 1,028, 1,030, 270 and 246 Catholics and 57, 55, 27 and 27 dissidents; the figures do not quite agree, as the women's column adds up to 1,040 and the totals together to 2,740. At Myszakowko lived a woman of 110. Below the table and on the following pages the report describes the church of Zagórów: cruciform, with chapels, a tower and a choir, of brick and vaulted, with a sacristy and a treasury; its roof was of flat tiles, the small tower and the gutters covered with copper; the great tower, with four consecrated bells, needed repair; in the churchyard stood an old chapel of St Anthony and the ossuary. Antoni Łukomski, Abbot of Ląd, had built the church from the foundations in 1720, except the old chapel to the south; it was blessed, not consecrated, and 46 ells long. The patronage lay with the abbot and convent of Ląd: Pope Pius II had incorporated the benefice with the convent in 1463, this was carried out later under a commission of Cardinal Mark, Patriarch of Alexandria, and Innocent VIII confirmed it in 1490; the benefice bore the title of the Apostles Peter and Paul.",
+ "summary_de": "Die Tabelle der Seelen der Pfarrei Zagórów im Jahr 1791, Ort für Ort, auf Polnisch (Blatt 34a der Visitation des Dekanats Konin). Vierundzwanzig Orte, von der Stadt Zagórów (275 Männer, 298 Frauen) bis zur Hauländersiedlung Holendry Wrąbczyn, darunter Łukom, Drzewce, Oleśnica, Kopojno, Skokum und Wrąbczyn, jeweils katholische Männer, Frauen, Knaben und Mädchen und Dissidenten; Dissidenten leben nur in Łomow, Myszakowko, Imielno und Holendry Wrąbczyn. Die Summen des Schreibers sind 1028, 1030, 270 und 246 Katholiken und 57, 55, 27 und 27 Dissidenten, 2734 im Ganzen; seine Spalte der Frauen ergibt zusammengezählt 1040, seine Summen zusammen 2740. Eine Notiz neben Myszakowko verzeichnet dort eine Frau von 110 Jahren. Unter der Tabelle und auf den folgenden Seiten beschreibt der Bericht die Kirche von Zagórów: kreuzförmig, mit Kapellen, Turm und Chor, gemauert und gewölbt, mit Sakristei und Schatzkammer; das Dach mit Biberschwänzen gedeckt, das Türmchen und die Rinnen mit Kupfer beschlagen; der große Turm mit vier geweihten Glocken braucht Ausbesserung; auf dem Friedhof eine alte Kapelle des heiligen Antonius und das Beinhaus. Antoni Łukomski, Abt von Ląd, erbaute sie 1720 von Grund auf, außer der alten Kapelle im Süden; sie ist gesegnet, nicht geweiht, und 46 Ellen lang. Das Patronat liegt beim Abt und Konvent von Ląd: Papst Pius II. inkorporierte die Pfarre 1463 dem Konvent, durchgeführt wurde es später im Auftrag des Kardinals Markus, Patriarchen von Alexandria, und Innozenz VIII. bestätigte es 1490; die Pfarre trägt den Titel der Apostel Petrus und Paulus.",
  "reading": {}
 }

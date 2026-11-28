@@ -5730,3 +5730,29 @@ things learned while measuring it:
   Witów agreement of 1803, signed by Carl Gottlieb "als Compagnon seines Vaters
   Carl Ferdinand", and the 1860 summons's "Bogumił Karol Wejgel"): grep the
   corpus and the English for the given names before calling a person unknown.
+
+## ADWł 85: the rest of the visitation (2026-11-28)
+
+- **Settling two blind readings of a cursive page**: cut the text column into
+  bands (about 700 px of the original), print both readings and their word
+  diff, look at every band once, and write the settled page directly. The
+  readers differ systematically, not only at hard words: one adds modern
+  diacritics (ż, ń, ó) the scribe does not write, the other leaves line-end
+  hyphens inside words. Neither is right by default; the page decides.
+- **This scribe's figures and letters**: his 1 is an "it."-shaped sign (the
+  October text read it "1."; both readers took it for "item" or "et."), his 10
+  is "1o" (read "ito." by one reader), his ł looks like a t ("Putrolnika" =
+  Pułrolnika, the half-holder; "Matolepszy" = Małolepszy; "łamany"). Check the
+  sign against a page already settled before trusting a reader's word.
+- **A page that was missing changes its neighbour**: with leaf 26 absent the
+  October text completed leaf 25 verso's last word ("srebrnemi"); the page
+  reads "sre-" with the catchword "brnemi", and now ends as written.
+- **catchwords.yml's `next` is the whole next line, exactly**, and the corpus
+  must be rewritten (holding.py --write) before it is filled; a later change
+  to the text of that line (here Pułrolnik) breaks the entry, and the build
+  stops. Refill it after every --write.
+- **holding.py --summaries overwrites the site's summaries with the script's
+  S**: a summary rewritten later on the site (the overhaul's English of
+  document 2) is lost unless S is brought up to it first. Compare S with
+  site/_data/summaries*.yml before running it. The writer also left the tail
+  of a folded entry behind (fixed: courtbook.write_summaries).

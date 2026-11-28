@@ -446,7 +446,17 @@ def write_summaries(root, unit_dir, slug, ref, S, how):
                       open(os.path.join(d, pad + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     for name, i in (('summaries_de.yml', 0), ('summaries.yml', 1)):
         path = os.path.join(root, 'site', '_data', name)
-        keep = [l for l in io.open(path, encoding='utf-8', newline='').read().split('\n') if not l.startswith(slug + '-')]
+        # drop this holding's entries with their continuation lines: an entry folded over
+        # several lines (indented) left its tail behind and broke the YAML (2026-11-28)
+        keep, dropping = [], False
+        for l in io.open(path, encoding='utf-8', newline='').read().split('\n'):
+            if l.startswith(slug + '-'):
+                dropping = True
+                continue
+            if dropping and l[:1] in (' ', '\t'):
+                continue
+            dropping = False
+            keep.append(l)
         new = [yaml.safe_dump({'%s-%03d' % (slug, n): pair[i]}, allow_unicode=True, width=10 ** 9).rstrip('\n')
                for n, pair in sorted(S.items())]
         assert all('\n' not in l for l in new)

@@ -45,3 +45,8 @@ changes:
   what: "The column headings of both tables are \"Mężczyźni, Niewiasty\" (men, women), not \"Mężczyźni, Kobiety\"; on the Trąbczyn table the scribe cut them short (Męzczy, Niewia, Chłopc, Dziewc). Many small readings follow the page: urodzony (not wrodzony), iako Metryka, posadzka ... z tarcic, pozytew, Babieńca, Homilia Sanctor:, Manuale Parochorum, and the scribe's spelling throughout (iest, ktorey, Kościoł)."
   was: "Mężczyźni | Kobiety | Chłocy | Dziewczęta"
   now: "Męzczy | Niewia | Chłopc | Dziewc"
+- importance: wording
+  new: "2026-11-28"
+  what: "Leaf 25 verso ends \"koronami sre-\" with the catchword \"brnemi\" below it, as the page has it: the October text had completed the word as \"srebrnemi\" while leaf 26, which begins \"brnemi\", was not in the edition. Leaf 26 and the other pages added on 2026-11-28 are new transcriptions, not changes to yours."
+  was: "z sukienką i koronami srebrnemi"
+  now: "z sukienką i koronami sre- / brnemi"

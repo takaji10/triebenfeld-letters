@@ -2739,15 +2739,15 @@
   name: "Poniatowski"
   heading: "Poniatowski, Józef"
   heading_de: "Poniatowski, Józef"
-  count: 1
-  docs: 1
-  eras: ["hohenlohe"]
+  count: 2
+  docs: 2
+  eras: ["prusimski-boundary", "hohenlohe"]
   life: "1763-1813"
   life_de: "1763-1813"
   bio: "Prince, minister of war of the Duchy of Warsaw. A letter of his in 1811 led the tribunal at Kalisz to refer Prince Hohenlohe-Ingelfingen's case over Trąbczyn to higher authority."
   bio_de: "Fürst Józef Poniatowski, Kriegsminister des Herzogtums Warschau. Ein Schreiben von ihm veranlasste 1811 das Tribunal in Kalisz (Kalisch), die Trąbczyner Sache an eine höhere Stelle zu verweisen."
-  span: "1811"
-  letters: [{id: "212", uid: "oe1bu9454-212", url: "/documents/oe1bu9454/212/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+  span: "1791–1811"
+  letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}, {id: "212", uid: "oe1bu9454-212", url: "/documents/oe1bu9454/212/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "pontanus"
   name: "Major von Pontanus"
   heading: "Pontanus, von"
@@ -2920,15 +2920,15 @@
   name: "Rapacki"
   heading: "Rapacki"
   heading_de: "Rapacki"
-  count: 6
-  docs: 4
-  eras: ["hohenlohe"]
-  life: "documented 1799-1806"
-  life_de: "belegt 1799-1806"
+  count: 7
+  docs: 5
+  eras: ["prusimski-boundary", "hohenlohe"]
+  life: "documented 1791-1806"
+  life_de: "belegt 1791-1806"
   bio: "Polish agent or lawyer who supplied documents and evidence for Prince Hohenlohe-Ingelfingen in his disputes with Broniewski and with Michalina Prusimska between 1799 and 1806."
   bio_de: "Ein polnischer Bevollmächtigter oder Anwalt, der zwischen 1799 und 1806 in den Streitigkeiten mit Broniewski und der Prusimska Urkunden und Beweise beibrachte."
-  span: "1799–1806"
-  letters: [{id: "103", uid: "oe1bu9454-103", url: "/documents/oe1bu9454/103/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "119", uid: "oe1bu9454-119", url: "/documents/oe1bu9454/119/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "9", uid: "oe1bu14526-9", url: "/documents/oe1bu14526/9/", unit_label: "Oe 1 Bü 14526", n: 2}, {id: "191", uid: "oe1bu9454-191", url: "/documents/oe1bu9454/191/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+  span: "1791–1806"
+  letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}, {id: "103", uid: "oe1bu9454-103", url: "/documents/oe1bu9454/103/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "119", uid: "oe1bu9454-119", url: "/documents/oe1bu9454/119/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "9", uid: "oe1bu14526-9", url: "/documents/oe1bu14526/9/", unit_label: "Oe 1 Bü 14526", n: 2}, {id: "191", uid: "oe1bu9454-191", url: "/documents/oe1bu9454/191/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "raumer"
   name: "Karl Georg von Raumer"
   heading: "Raumer, Karl Georg von"

@@ -6694,8 +6694,8 @@
   "place": "Unknown",
   "sender": "",
   "recipient": "",
-  "n_pages": 8,
-  "n_lines": 48,
+  "n_pages": 20,
+  "n_lines": 96,
   "scans": [
    {
     "page": 1,
@@ -6724,24 +6724,84 @@
    },
    {
     "page": 6,
+    "page_id": "0026_a",
+    "image": "ADWl_85_0026_a.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0026_b",
+    "image": "ADWl_85_0026_b.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0027_a",
+    "image": "ADWl_85_0027_a.jpg"
+   },
+   {
+    "page": 9,
+    "page_id": "0027_b",
+    "image": "ADWl_85_0027_b.jpg"
+   },
+   {
+    "page": 10,
+    "page_id": "0028_a",
+    "image": "ADWl_85_0028_a.jpg"
+   },
+   {
+    "page": 11,
     "page_id": "0028_b",
     "image": "ADWl_85_0028_b-L1_06.jpg"
    },
    {
-    "page": 7,
+    "page": 12,
     "page_id": "0029_a",
     "image": "ADWl_85_0029_a-L1_07.jpg"
    },
    {
-    "page": 8,
+    "page": 13,
     "page_id": "0029_b",
     "image": "ADWl_85_0029_b-L1_08.jpg"
+   },
+   {
+    "page": 14,
+    "page_id": "0030_a",
+    "image": "ADWl_85_0030_a.jpg"
+   },
+   {
+    "page": 15,
+    "page_id": "0030_b",
+    "image": "ADWl_85_0030_b.jpg"
+   },
+   {
+    "page": 16,
+    "page_id": "0031_a",
+    "image": "ADWl_85_0031_a.jpg"
+   },
+   {
+    "page": 17,
+    "page_id": "0031_b",
+    "image": "ADWl_85_0031_b.jpg"
+   },
+   {
+    "page": 18,
+    "page_id": "0032_a",
+    "image": "ADWl_85_0032_a.jpg"
+   },
+   {
+    "page": 19,
+    "page_id": "0032_b",
+    "image": "ADWl_85_0032_b.jpg"
+   },
+   {
+    "page": 20,
+    "page_id": "0033_a",
+    "image": "ADWl_85_0033_a.jpg"
    }
   ],
-  "uncertainty_count": 3,
-  "has_damage": false,
+  "uncertainty_count": 60,
+  "has_damage": true,
   "rough_transcription": false,
-  "mentions": 12,
+  "mentions": 14,
   "places_named": 10,
   "estates": [
    "trabczyn"
@@ -6770,17 +6830,27 @@
   "place": "Unknown",
   "sender": "",
   "recipient": "",
-  "n_pages": 1,
-  "n_lines": 29,
+  "n_pages": 3,
+  "n_lines": 36,
   "scans": [
    {
     "page": 1,
     "page_id": "0034_c",
     "image": "ADWl_85_0034_c-L2_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0034_d",
+    "image": "ADWl_85_0034_d.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0035_a",
+    "image": "ADWl_85_0035_a.jpg"
    }
   ],
-  "uncertainty_count": 0,
-  "has_damage": false,
+  "uncertainty_count": 6,
+  "has_damage": true,
   "rough_transcription": false,
   "mentions": 0,
   "places_named": 12,
