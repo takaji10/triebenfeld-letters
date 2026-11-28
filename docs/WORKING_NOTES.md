@@ -5756,3 +5756,9 @@ things learned while measuring it:
   document 2) is lost unless S is brought up to it first. Compare S with
   site/_data/summaries*.yml before running it. The writer also left the tail
   of a folded entry behind (fixed: courtbook.write_summaries).
+- **Timeline proposals from the books** (t922): a Sonnet reader over the
+  visible works produced a good list with the documents checked; spot-check
+  its "documents: yes" claims before passing them on (the summons it cited
+  for 18 May 1805 has fourteen colonists, not the book's eighteen). Put the
+  choice as a few grouped items (strongest, a thread, a sensitive set, the
+  weak ones), not one item per event, with the full list in a doc.

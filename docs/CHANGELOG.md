@@ -6619,6 +6619,10 @@ sources-icon.html`).
 - The table of Wąsicki (1953), pp. 162-167, read blind by two readers and settled into `literature/wasicki1953/intake/poznan_table.xlsx` for the editor's review (t919 closed, t930); the rows do not add up to the printed totals, flagged, not corrected.
 - Proposals from the documents (t923 closed): who held Trąbczyn 1807-1879 (t931), K. G. von Weigel = Carl Gottlieb, the son and partner of Carl Ferdinand (t932, from the Witów agreement of 1803 and the 1860 summons), Wieniec (t933), Świątniki (t934).
 
+## 2026-11-28 - Timeline candidates from the books (t922)
+
+- 23 dated events about Trąbczyn and Zagórów from the visible literature, each checked against the documents, in `docs/TIMELINE_CANDIDATES.md`; the choice put to the editor as t936 (the six strongest), t937 (the Zagórów Evangelical parish), t938 (the Jews of Zagórów 1939-1941), t939 (the weaker ones). Nothing added to the timeline yet. The 1860 summons gives fourteen colonists for the contract of 18 May 1805 where Breyer has eighteen.
+
 ## 2026-11-28 - ADWł 85: the rest of the visitation of Trąbczyn and the church of Zagórów
 
 - Document 1 gains leaves 26 to 28 and 30 to 33 (the altars, the services, the confraternity of 1662, the inventory, the parsonage and its farm, the fields, the income with the tax table of 1786-1788, the decree of reformation); document 2 the description of the church of Zagórów under its table (leaves 34a to 35: the building, Abbot Łukomski's rebuilding of 1720, the abbey of Ląd's patronage). Two blind readers per page, every difference settled by Claude on the photograph; English, summaries (26 new statements claim-checked), the holding's page in both languages. Leaf 25 verso now ends "sre-" with its catchword "brnemi". 61 doubtful places on a spot sheet (t935; t918 closed).
