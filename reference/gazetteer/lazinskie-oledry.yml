@@ -9,6 +9,8 @@ location:
   relation: south-of
   relative_to: lazy-trabczyn
   belongs_to: null
+  dispersed: true
+  dispersed_note: 'The editor, 2026-11-28: the colony (Łazińskie, the Trąbczyn Olędry and its other names) was a wide area of scattered farms; the point is approximate and is not used to align maps (pipeline/maps/georef.py skips it).'
   precision: surveyed
   lat: 52.1013889
   lon: 17.95

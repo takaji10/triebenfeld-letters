@@ -67,6 +67,11 @@ def main():
             if not lb.get("point") or not lb.get("place"):
                 continue
             loc = (gaz.get(lb["place"]) or {}).get("location") or {}
+            # a settlement of scattered farms has no centre a map's mark could match
+            # (the editor, 2026-11-28, of Łazińskie Olędry): its point places it, but
+            # it does not align a map
+            if loc.get("dispersed"):
+                continue
             if loc.get("precision") == "surveyed" and loc.get("lat") is not None and loc.get("lon") is not None:
                 pts.append({"id": "mk-" + lb["id"], "x": lb["point"][0], "y": lb["point"][1],
                             "lon": loc["lon"], "lat": loc["lat"], "from": "marks"})

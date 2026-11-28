@@ -1025,7 +1025,8 @@ read, translate and summarise.
     that Stanisław and Mieczysław Miączyński held (Żychliński 1891) is the
     church estate by Brześć Kujawski the Prince was granted in 1797;
     Breyer's Świątniki (1938, p. 10) is the Ląd monastery's service village.
-    Put to the editor with the documents' grounds (2026-11-28, t933, t934):
+    Świątniki settled (the editor, 2026-11-28): the Świątniki by Zagórów.
+    Wieniec put to the editor with the documents' grounds (2026-11-28, t933):
     the Prince's Wieniec of 1797 has the appurtenances Konty, Szedlemin,
     Bątkowo and Karczyn by Brześć Kujawski (Oe 1 Bü 14525).
     Settled (the editor, 2026-10-20: "Paul Prusiński is indeed Paweł
@@ -1673,14 +1674,13 @@ The editor's marks on seven maps imported 2026-11-28 (Blaeu 1665, Hollring 1804,
 Pambo 1803, Reymann 1834, Trąbczyn 1790, von Pfau 1770, Zagorowo 1799), all now
 `in_project: true`; each map's `notes.md` has the detail.
 
-- **Forms typed that differ from the lettering** (to-do t927): fifteen on Reymann
-  1834, three on von Pfau 1770, one on Zagorowo 1799; the labels keep the typed
-  forms until the editor rules.
-- **New places** (t928): four on Reymann (Hol. Michalinowo, Kopczyk, Tarczew M.,
-  Buda) and one on von Pfau (the second Holl.); Claude proposes Hol. Michalinowo =
-  `michalinow-oledry` and Tarczew M. = `tarszew-mlyn`.
-- **A misfit** (t929): Reymann's Lazinskie Hol. lies 3.0 km from the fit; the
-  gazetteer's point for `lazinskie-oledry` is OpenStreetMap's, not surveyed.
+- **Forms typed** (settled 2026-11-28): the editor's typed forms are the noted
+  alternate spellings and stand; the gazetteer's map appearances carry them.
+- **New places** (settled 2026-11-28): Hol. Michalinowo = `michalinow-oledry`,
+  Tarczew M. = `tarszew-mlyn`. Still without an entry: Kopczyk (a forester's
+  house) and Buda on Reymann 1834, the second Holl. on von Pfau 1770.
+- **The Łazińskie misfit** (settled 2026-11-28): a colony of scattered farms;
+  its point is approximate and is not used to fit maps (`dispersed: true`).
 - **No georeference** for Blaeu 1665 and Zagorowo 1799: two marks each, and a fit
   needs three; neither is on MapWarper. Their pages have no overlay link.
 

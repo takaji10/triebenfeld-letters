@@ -5762,3 +5762,19 @@ things learned while measuring it:
   for 18 May 1805 has fourteen colonists, not the book's eighteen). Put the
   choice as a few grouped items (strongest, a thread, a sensitive set, the
   weak ones), not one item per event, with the full list in a doc.
+
+## The editor's answers of 2026-11-28 evening
+
+- **Typed map forms are the alternate spellings** (the editor, t927): "I will
+  always note alternate spellings, because you should be using these to keep
+  the place's page updated." Never put a typed form to them as a question;
+  after every import, set the gazetteer's `maps:` form of each label to the
+  typed form (the import only fills an empty one and reports a differing one).
+- **A scattered settlement does not align a map** (t929): Łazińskie, the
+  Trąbczyn Olędry under all its names, was a wide area of farms; its dot is
+  approximate. `location.dispersed: true` in the gazetteer makes georef.py skip
+  it as a control point; mark other such places the same way when the editor
+  says so.
+- **Gazetteer files are written with their own header**:
+  `common.dump_yaml(path, data, header_of(path))`. Passing `header=None`
+  emptied a gazetteer file (restored from git).

@@ -1068,97 +1068,16 @@ items:
     label: Honrichs
   nc: ''
   audit_note: ''
-- id: t927-map-forms-that-differ
-  group: The maps
-  title: 'Seven maps marked: forms typed that differ from the lettering. Take the map''s spelling?'
-  kind: decision
-  text: 'Your marks on the seven maps are in. Claude read every form against the picture of its lettering.
-    Most agree; these differ (map, label: as written on the map / as typed). Reymann 1834: 027 Zagurów
-    / Zagórów; 031 Dluga goorka / Długa Górka; 041 Adamirz / Adamierz; 045 Jmoliniec / Jmoleniec; 089
-    Tarczew M. / Tarszewo Młyn; 101 Hol. Studzianki / Holendry Studzianka; and abbreviations written out,
-    023 Hol. Skokamskie / Skokamskie Olędry, 025 Fol. Tarczewo / Tarczewo, 073 Hol. Michalinowo / Holendry
-    Michalinowo, 075 Stara Huta / Stara Huta Olędry, 085 Ludwigslust / Kolonia Ludwigslust, 103 Hol. Wrąbczynkowskie
-    / Holendry Wrąbczynkowskie. Von Pfau 1770: 033 Smolince / Smoleniec; 027 and 049 Holl. / Hollendry.
-    Zagorowo 1799: 004 Zagorowo / Zagórów. The form is meant to be the map''s own spelling, which the gazetteer
-    and the map page show; the labels keep what you typed until you say.'
-  options:
-  - Take the map's spelling for all of them
-  - Take the map's spelling, but keep the abbreviations written out
-  - Keep what I typed
-  links:
-  - type: map
-    slug: reymann1834
-    label: Reymann 1834
-  - type: map
-    slug: vonpfau1770
-    label: von Pfau 1770
-  - type: map
-    slug: zagorowo1799
-    label: Zagorowo 1799
-  nc: The maps marked on 2026-11-27
-  audit_note: ''
-- id: t928-map-new-places
-  group: The maps
-  title: 'Five labels marked as new places: are two of them places the gazetteer has?'
-  kind: decision
-  text: 'On Reymann 1834 you marked four labels as new places, and one on von Pfau 1770. Two look like
-    entries the gazetteer already has: Hol. Michalinowo (Reymann 073) reads like Michalinów Trąbczyński
-    (michalinow-oledry, Hol. Michalinowo on Richter 1843 and Słupca 1800), and the mill Tarczew M. (Reymann
-    089) like the Tarszew mill (tarszew-mlyn, Osada Tarszew Ml. on Richter 1843, and the mill you marked
-    on Trąbczyn 1790). The other three have no entry to match: Kopczyk (Reymann 077, a forester''s house),
-    Buda (Reymann 106, not Budy, which you marked separately as Lukomskie budy) and the second Holl. on
-    von Pfau (049; the first, 027, is the old colony of Trąbczyn).'
-  options:
-  - Link the two as proposed; the other three new gazetteer entries
-  - Link the two as proposed; leave the other three as labels only
-  - Leave all five as they are
-  links:
-  - type: map
-    slug: reymann1834
-    label: Reymann 1834
-  - type: map
-    slug: vonpfau1770
-    label: von Pfau 1770
-  nc: The maps marked on 2026-11-27
-  audit_note: ''
-- id: t929-lazinskie-misfit
-  group: The maps
-  title: Reymann 1834 puts the Łazińskie colony 3 km from where the gazetteer has it
-  kind: question
-  text: 'When Reymann 1834 is fitted to the ground from your marks, one place stands well off: Lazinskie
-    Hol. (label 009) lies 3.0 km from where the gazetteer''s point puts it, four times the usual error
-    of the other 31. The gazetteer''s point for Łazińskie Olędry is not surveyed: it is OpenStreetMap''s
-    point, taken for an entry that only describes where the colony lay and flagged as uncertain in November.
-    So the point is the likelier fault, not your mark. Where did the colony lie?'
-  options:
-  - Move the gazetteer's point to where Reymann puts it
-  - Keep the point; it is right and Reymann is off
-  - I will look and say
-  links:
-  - type: map
-    slug: reymann1834
-    label: Reymann 1834
-  - type: place
-    slug: lazinskie-oledry
-    label: Łazińskie Olędry
-  nc: The maps marked on 2026-11-27
-  audit_note: ''
 - id: t930-review-wasicki-table
   group: The literature (begun 2026-10-19)
-  title: Review the transcription of Wąsicki's Poznań table (pp. 162-167)
-  kind: question
-  text: 'The table of the colonies of the Poznań department up to 1804 is transcribed for you in the spreadsheet
-    literature/wasicki1953/intake/poznan_table.xlsx (98 rows over six pages). A figure that a brace shares
-    between rows stands once, in merged and shaded cells. Two readers read it blind and differed in only
-    7 of 1764 cells. But the rows do not add up to the printed totals, while the totals agree with each other
-    (their land columns make the 524 families). The misfits sit mostly in the Ciążyń office on p. 162: Nowe
-    Gałęzewo''s 35 and a lone 52 in the 2-3 łany column, and Kleszczewo with no land figures. The sheet "Totals
-    check" lists them; the figures are as printed, not corrected. Once you are content, the table goes on
-    the work''s page in place of the pictures.'
-  options:
-  - It is right; put it on the page as a table
-  - I have corrected the spreadsheet (I will hand it back)
-  - Keep the pictures; do not show the table
+  title: 'Wąsicki''s Poznań table: answer the spot sheet of eight points'
+  kind: task
+  text: 'The table (pp. 162-167) is transcribed in literature/wasicki1953/intake/poznan_table.xlsx. Eight points
+    need your eyes, each shown close up on a spot sheet: python literature/wasicki1953/intake/table_sheet.py,
+    then open http://127.0.0.1:4111/. They are where the print does not add up (Nowe Gałęzewo''s 35, the
+    lone 52, Kleszczewo, the 1 and 8 printed on the Kłecko line, the totals) or a figure reads two ways (13
+    or 15). Once answered, the table goes on the work''s page in place of the pictures.'
+  options: []
   links:
   - type: lit
     slug: wasicki1953
@@ -1245,38 +1164,15 @@ items:
     label: Żychliński (1891)
   nc: The literature
   audit_note: ''
-- id: t934-swiatniki-identification
-  group: The literature (begun 2026-10-19)
-  title: Is Breyer's Świątniki the Świątniki by Zagórów?
-  kind: decision
-  text: 'Breyer (1938, p. 10) names Świątniki ("church servants") among the villages laid out for special duties
-    of the Ląd monastery. The edition''s Świątniki, east of Zagórów, is the village of the sanctuarii the
-    Kodeks grants to Ląd with Rzgów in 1261 and 1280, and one of the former church villages granted to the
-    Prince in 1797 with Zagórów; Breyer himself (p. 21) names it among the Zagórów villages. Proposal: accept
-    the identification.'
-  options:
-  - As proposed
-  - Leave it open
-  links:
-  - type: lit
-    slug: breyer1938
-    label: Breyer (1938)
-  - type: place
-    slug: swiatniki
-    label: Świątniki
-  nc: The literature
-  audit_note: ''
 - id: t935-adwl85-added-pages-sheet
   group: ADWł 85 - the visitation of the Konin deanery, 1790-1791
-  title: 'ADWł 85: 61 doubtful readings on the pages just added'
+  title: 'ADWł 85: answer the spot sheet of 61 doubtful readings on the added pages'
   kind: task
   text: 'The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the description of the
-    church of Zagórów (leaves 34a to 35) are now in documents 1 and 2, with English, summaries and the
-    holding''s page. Two readers read each page blind and Claude settled their differences on the photographs;
-    61 places stay doubtful, words marked [?] or unreadable. The spot sheet lists each with the readings
-    on offer: python pipeline/review/queries.py --unit adwl85 --sheet added_pages_2026-11-28.csv, then
-    open http://127.0.0.1:4101/. The answers go into the text afterwards. Also say whether you want the
-    rest of the visitation of Zagórów (its priest, souls and altars, leaves 33 to 35), which was not asked for.'
+    church of Zagórów (leaves 34a to 35) are in documents 1 and 2. 61 places stay doubtful (words marked [?]
+    or unreadable); each row of the spot sheet shows a picture of the lines around the word, the two readers''
+    readings and Claude''s: python pipeline/review/queries.py --unit adwl85 --sheet added_pages_2026-11-28.csv,
+    then open http://127.0.0.1:4101/. The rest of the visitation of Zagórów is being added (the editor, 2026-11-28).'
   options: []
   links:
   - type: unit
@@ -1409,6 +1305,31 @@ items:
   nc: The literature
   audit_note: ''
 done:
+- id: t927-map-forms-that-differ
+  title: 'Seven maps marked: forms typed that differ from the lettering. Take the map''s spelling?'
+  date: '2026-11-28'
+  answer: No decision needed
+  note: 'The editor: the forms typed are noted alternate spellings, to keep each place''s page up to date with.
+    The typed forms stand; the gazetteer''s map appearances now carry them (12 set). Standing rule, not to be
+    asked again (WORKING_NOTES).'
+- id: t928-map-new-places
+  title: 'Five labels marked as new places: are two of them places the gazetteer has?'
+  date: '2026-11-28'
+  answer: Match the two
+  note: Reymann 1834's Hol. Michalinowo linked to michalinow-oledry and Tarczew M. (Tarszewo Młyn) to tarszew-mlyn;
+    Kopczyk, Buda and von Pfau's second Holl. stay labels without an entry.
+- id: t929-lazinskie-misfit
+  title: Reymann 1834 puts the Łazińskie colony 3 km from where the gazetteer has it
+  date: '2026-11-28'
+  answer: Not a concern
+  note: 'The editor: Łazińskie / the Trąbczyn Olędry was a wide area of scattered farms; the dot is approximate
+    and must not be used to align a map with a modern centre. lazinskie-oledry is marked dispersed and georef.py
+    skips dispersed places (Kozłowski 1861, Mapa dróg 1890, Reymann 1834 refitted; Reymann 773 m to 523 m).'
+- id: t934-swiatniki-identification
+  title: Is Breyer's Świątniki the Świątniki by Zagórów?
+  date: '2026-11-28'
+  answer: Yes
+  note: The editor confirmed; literature/index.yml and NEEDS_CONFIRMATION record it.
 - id: t922-propose-timeline-events-from
   title: Propose timeline events from the books, for you to choose
   date: '2026-11-28'

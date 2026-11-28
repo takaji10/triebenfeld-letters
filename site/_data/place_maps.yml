@@ -119,7 +119,7 @@ biskupice-karczma:
     cited_as: Pambo 1803
     year: 1801
     in_project: true
-    form: null
+    form: Biskupice
     note: labelled as a tavern and field belonging to Biskupice [estate]
     label: pambo1803-002
     crop: /assets/maps/crops/pambo1803/pambo1803-002.jpg
@@ -438,7 +438,7 @@ drzezgi:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: null
+    form: Drzęzgi
     note: Only one map noted this feature
     label: reymann1834-005
     crop: /assets/maps/crops/reymann1834/reymann1834-005.jpg
@@ -871,7 +871,7 @@ koczogowa:
     cited_as: von Pfau 1770
     year: 1770
     in_project: true
-    form: null
+    form: Koczogowa
     note: Only one map noted this feature
     label: vonpfau1770-005
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-005.jpg
@@ -1096,7 +1096,7 @@ kuzoi:
     cited_as: von Pfau 1770
     year: 1770
     in_project: true
-    form: null
+    form: Kuzoi
     note: Only one map noted this feature
     label: vonpfau1770-009
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-009.jpg
@@ -1372,7 +1372,7 @@ lukom:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: null
+    form: Łukom
     note: with a tavern
     label: reymann1834-013
     crop: /assets/maps/crops/reymann1834/reymann1834-013.jpg
@@ -1480,7 +1480,7 @@ maly:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: null
+    form: Maly
     note: Only one map noted this feature
     label: reymann1834-015
     crop: /assets/maps/crops/reymann1834/reymann1834-015.jpg
@@ -1581,6 +1581,15 @@ michalinow-oledry:
     label: null
     crop: null
     refs: []
+  - map: reymann1834
+    cited_as: Reymann 1834
+    year: 1834
+    in_project: true
+    form: Holendry Michalinowo
+    note: null
+    label: reymann1834-073
+    crop: /assets/maps/crops/reymann1834/reymann1834-073.jpg
+    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -1618,6 +1627,9 @@ michalinow-oledry:
     crop: null
     refs: []
   maps_on_site:
+  - map: reymann1834
+    cited_as: Reymann 1834
+    label: reymann1834-073
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-015
@@ -2302,7 +2314,7 @@ sadornicz:
     cited_as: von Pfau 1770
     year: 1770
     in_project: true
-    form: null
+    form: Sadornicz
     note: Only one map noted this feature
     label: vonpfau1770-021
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-021.jpg
@@ -2329,7 +2341,7 @@ skokamskie-oledry:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: null
+    form: Skokamskie Olędry
     note: First appeared on
     label: reymann1834-023
     crop: /assets/maps/crops/reymann1834/reymann1834-023.jpg
@@ -2729,7 +2741,7 @@ tarczewo:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: null
+    form: Tarczewo
     note: Only one map noted this feature
     label: reymann1834-025
     crop: /assets/maps/crops/reymann1834/reymann1834-025.jpg
@@ -2744,7 +2756,7 @@ tarszew-mlyn:
     cited_as: Trąbczyn 1790
     year: 1790
     in_project: true
-    form: null
+    form: Mł. Tarszewo
     note: First appeared on
     label: trabczyn1790-006
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-006.jpg
@@ -2757,6 +2769,15 @@ tarszew-mlyn:
     note: null
     label: null
     crop: null
+    refs: []
+  - map: reymann1834
+    cited_as: Reymann 1834
+    year: 1834
+    in_project: true
+    form: Tarszewo Młyn
+    note: null
+    label: reymann1834-089
+    crop: /assets/maps/crops/reymann1834/reymann1834-089.jpg
     refs: []
   - map: richter1843
     cited_as: Richter 1843
@@ -2771,6 +2792,9 @@ tarszew-mlyn:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-006
+  - map: reymann1834
+    cited_as: Reymann 1834
+    label: reymann1834-089
 tarszewo:
   appearances:
   - map: reymann1834
@@ -2993,7 +3017,7 @@ trabczynskie-stare-oledry:
     cited_as: Trąbczyn 1790
     year: 1790
     in_project: true
-    form: Holendry Lusnia Stara
+    form: Holendry Lusnia Stara z Hutą
     note: null
     label: trabczyn1790-008
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-008.jpg
@@ -3440,7 +3464,7 @@ zagorowo:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: null
+    form: Zagórów
     note: with four windmills
     label: reymann1834-027
     crop: /assets/maps/crops/reymann1834/reymann1834-027.jpg

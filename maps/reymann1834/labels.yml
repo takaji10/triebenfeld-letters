@@ -1,5 +1,5 @@
 # The editor's marks on the map reymann1834, from the labelling page, imported from
-# labels_reymann1834_20261127-1649.json on 2026-11-28 by pipeline/maps/import_labels.py.
+# labels_reymann1834_relinked_20261128.json on 2026-11-28 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: reymann1834
@@ -646,8 +646,8 @@ labels:
   skipped: null
 - id: reymann1834-073
   role: place
-  place: null
-  new_place: Holendry Michalinowo
+  place: michalinow-oledry
+  new_place: null
   form: Holendry Michalinowo
   point: [6379, 4502]
   trace:
@@ -793,8 +793,8 @@ labels:
   skipped: null
 - id: reymann1834-089
   role: place
-  place: null
-  new_place: Tarszewo Młyn
+  place: tarszew-mlyn
+  new_place: null
   form: Tarszewo Młyn
   point: [6805, 3927]
   trace:

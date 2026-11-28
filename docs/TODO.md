@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-73 open: 17 question, 22 decision, 15 task, 11 claude, 8 waiting.
+69 open: 15 question, 19 decision, 16 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -104,17 +104,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Breyer (1938)](/literature/breyer1938/), [APŁ 39/98/0/-/6603](/sources/apl399806603/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
 
-- [ ] **Review the transcription of Wąsicki's Poznań table (pp. 162-167)** (`t930-review-wasicki-table`, question). The table of the colonies of the Poznań department up to 1804 is transcribed for you in
-      the spreadsheet literature/wasicki1953/intake/poznan_table.xlsx (98 rows over six
-      pages). A figure that a brace shares between rows stands once, in merged and
-      shaded cells. Two readers read it blind and differed in only 7 of 1764 cells. But
-      the rows do not add up to the printed totals, while the totals agree with each
-      other (their land columns make the 524 families). The misfits sit mostly in the
-      Ciążyń office on p. 162: Nowe Gałęzewo's 35 and a lone 52 in the 2-3 łany column,
-      and Kleszczewo with no land figures. The sheet "Totals check" lists them; the
-      figures are as printed, not corrected. Once you are content, the table goes on the
-      work's page in place of the pictures.
-      Options: It is right; put it on the page as a table / I have corrected the spreadsheet (I will hand it back) / Keep the pictures; do not show the table
+- [ ] **Wąsicki's Poznań table: answer the spot sheet of eight points** (`t930-review-wasicki-table`, task). The table (pp. 162-167) is transcribed in
+      literature/wasicki1953/intake/poznan_table.xlsx. Eight points need your eyes, each
+      shown close up on a spot sheet: python
+      literature/wasicki1953/intake/table_sheet.py, then open http://127.0.0.1:4111/.
+      They are where the print does not add up (Nowe Gałęzewo's 35, the lone 52,
+      Kleszczewo, the 1 and 8 printed on the Kłecko line, the totals) or a figure reads
+      two ways (13 or 15). Once answered, the table goes on the work's page in place of
+      the pictures.
       Concerns: [Wąsicki (1953)](/literature/wasicki1953/)
 
 - [ ] **Who held Trąbczyn between 1807 and 1879: what should the edition say?** (`t931-who-held-trabczyn-1809-1879`, decision). Żychliński (1891) says Michalina made her estates over to her husband Stanisław
@@ -155,16 +152,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       came to the Miączyńskis: no document shows that.
       Options: As proposed / Not the same place / Leave it open
       Concerns: [Oe 1 Bü 14525](/sources/oe1bu14525/), [Żychliński (1891)](/literature/zychlinski1891/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
-
-- [ ] **Is Breyer's Świątniki the Świątniki by Zagórów?** (`t934-swiatniki-identification`, decision). Breyer (1938, p. 10) names Świątniki ("church servants") among the villages laid out for
-      special duties of the Ląd monastery. The edition's Świątniki, east of Zagórów, is
-      the village of the sanctuarii the Kodeks grants to Ląd with Rzgów in 1261 and
-      1280, and one of the former church villages granted to the Prince in 1797 with
-      Zagórów; Breyer himself (p. 21) names it among the Zagórów villages. Proposal:
-      accept the identification.
-      Options: As proposed / Leave it open
-      Concerns: [Breyer (1938)](/literature/breyer1938/), [Świątniki](/places/swiatniki/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
 
 - [ ] **Allow Seidel's notes onto their printed pages?** (`t920-add-seidel-s-notes`, decision). Seidel's 168 notes are in the edition: your files carry them as footnotes at the end,
@@ -599,57 +586,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Options: Add both passages as document 3 / Add the Honrichs passage only / Add the Bruntsch lines only / Add neither
       Concerns: [Breyer's notebook, July 1936](/sources/app539680669/), [Honrichs](/people/honrichs/)
 
-## The maps
-
-- [ ] **Seven maps marked: forms typed that differ from the lettering. Take the map's spelling?** (`t927-map-forms-that-differ`, decision). Your marks on the seven maps are in. Claude read every form against the picture of its
-      lettering. Most agree; these differ (map, label: as written on the map / as
-      typed). Reymann 1834: 027 Zagurów / Zagórów; 031 Dluga goorka / Długa Górka; 041
-      Adamirz / Adamierz; 045 Jmoliniec / Jmoleniec; 089 Tarczew M. / Tarszewo Młyn; 101
-      Hol. Studzianki / Holendry Studzianka; and abbreviations written out, 023 Hol.
-      Skokamskie / Skokamskie Olędry, 025 Fol. Tarczewo / Tarczewo, 073 Hol. Michalinowo
-      / Holendry Michalinowo, 075 Stara Huta / Stara Huta Olędry, 085 Ludwigslust /
-      Kolonia Ludwigslust, 103 Hol. Wrąbczynkowskie / Holendry Wrąbczynkowskie. Von Pfau
-      1770: 033 Smolince / Smoleniec; 027 and 049 Holl. / Hollendry. Zagorowo 1799: 004
-      Zagorowo / Zagórów. The form is meant to be the map's own spelling, which the
-      gazetteer and the map page show; the labels keep what you typed until you say.
-      Options: Take the map's spelling for all of them / Take the map's spelling, but keep the abbreviations written out / Keep what I typed
-      Concerns: [Reymann 1834](/maps/reymann1834/), [von Pfau 1770](/maps/vonpfau1770/), [Zagorowo 1799](/maps/zagorowo1799/)
-      Full discussion: NEEDS_CONFIRMATION, "The maps marked on 2026-11-27".
-
-- [ ] **Five labels marked as new places: are two of them places the gazetteer has?** (`t928-map-new-places`, decision). On Reymann 1834 you marked four labels as new places, and one on von Pfau 1770. Two look
-      like entries the gazetteer already has: Hol. Michalinowo (Reymann 073) reads like
-      Michalinów Trąbczyński (michalinow-oledry, Hol. Michalinowo on Richter 1843 and
-      Słupca 1800), and the mill Tarczew M. (Reymann 089) like the Tarszew mill
-      (tarszew-mlyn, Osada Tarszew Ml. on Richter 1843, and the mill you marked on
-      Trąbczyn 1790). The other three have no entry to match: Kopczyk (Reymann 077, a
-      forester's house), Buda (Reymann 106, not Budy, which you marked separately as
-      Lukomskie budy) and the second Holl. on von Pfau (049; the first, 027, is the old
-      colony of Trąbczyn).
-      Options: Link the two as proposed; the other three new gazetteer entries / Link the two as proposed; leave the other three as labels only / Leave all five as they are
-      Concerns: [Reymann 1834](/maps/reymann1834/), [von Pfau 1770](/maps/vonpfau1770/)
-      Full discussion: NEEDS_CONFIRMATION, "The maps marked on 2026-11-27".
-
-- [ ] **Reymann 1834 puts the Łazińskie colony 3 km from where the gazetteer has it** (`t929-lazinskie-misfit`, question). When Reymann 1834 is fitted to the ground from your marks, one place stands well off:
-      Lazinskie Hol. (label 009) lies 3.0 km from where the gazetteer's point puts it,
-      four times the usual error of the other 31. The gazetteer's point for Łazińskie
-      Olędry is not surveyed: it is OpenStreetMap's point, taken for an entry that only
-      describes where the colony lay and flagged as uncertain in November. So the point
-      is the likelier fault, not your mark. Where did the colony lie?
-      Options: Move the gazetteer's point to where Reymann puts it / Keep the point; it is right and Reymann is off / I will look and say
-      Concerns: [Reymann 1834](/maps/reymann1834/), [Łazińskie Olędry](/places/lazinskie-oledry/)
-      Full discussion: NEEDS_CONFIRMATION, "The maps marked on 2026-11-27".
-
 ## ADWł 85 - the visitation of the Konin deanery, 1790-1791
 
-- [ ] **ADWł 85: 61 doubtful readings on the pages just added** (`t935-adwl85-added-pages-sheet`, task). The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the
-      description of the church of Zagórów (leaves 34a to 35) are now in documents 1 and
-      2, with English, summaries and the holding's page. Two readers read each page
-      blind and Claude settled their differences on the photographs; 61 places stay
-      doubtful, words marked [?] or unreadable. The spot sheet lists each with the
-      readings on offer: python pipeline/review/queries.py --unit adwl85 --sheet
-      added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers go into
-      the text afterwards. Also say whether you want the rest of the visitation of
-      Zagórów (its priest, souls and altars, leaves 33 to 35), which was not asked for.
+- [ ] **ADWł 85: answer the spot sheet of 61 doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the
+      description of the church of Zagórów (leaves 34a to 35) are in documents 1 and 2.
+      61 places stay doubtful (words marked [?] or unreadable); each row of the spot
+      sheet shows a picture of the lines around the word, the two readers' readings and
+      Claude's: python pipeline/review/queries.py --unit adwl85 --sheet
+      added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The rest of the
+      visitation of Zagórów is being added (the editor, 2026-11-28).
       Concerns: [ADWł 85](/sources/adwl85/)
 
 ## The timeline

@@ -44,11 +44,20 @@ gcps:
 fit:
   transformation: polynomial
   order: 1
-  n: 4
-  rms_m: 5.77
-  inverse_rms_px: 6.9
+  n: 13
+  rms_m: 294.82
+  inverse_rms_px: 349.2
   residuals_m:
-    mw653246: 6.91
-    mw653247: 0.42
-    mw653248: 2.42
-    mw653249: 8.91
+    mw653246: 81.28
+    mw653247: 43.54
+    mw653248: 170.9
+    mw653249: 77.25
+    mk-kozlowski1861-015: 843.44
+    mk-kozlowski1861-030: 401.54
+    mk-kozlowski1861-037: 233.38
+    mk-kozlowski1861-039: 193.87
+    mk-kozlowski1861-041: 148.69
+    mk-kozlowski1861-043: 40.9
+    mk-kozlowski1861-045: 203.89
+    mk-kozlowski1861-065: 205.09
+    mk-kozlowski1861-067: 118.86
