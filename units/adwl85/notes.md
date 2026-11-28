@@ -174,3 +174,36 @@ Trąbczyn and the description of the church of Zagórów under its table.
 - The English, the summaries of both documents (claim-checked) and the
   holding's page follow.
 
+## The visitation of Zagórów added (2026-11-28, the same evening)
+
+The editor's answer to t935: "I want the rest of the Zagórów visitation."
+Document 2 is now the whole visitation of the parish of Zagórów, leaves 33 to
+46: the heading on leaf 33 (the page is shared with document 1, whose
+Trąbczyn ends above it), the priest Paweł Wybieralski and his vicars, monks of
+Ląd; the villages and souls with the 1790 extract; the table of 1791 (34a);
+the church; the seven altars; the services; the confraternity of the Rosary;
+the inventory; the documents of 1463 to 1783; the founded sums; the
+parsonage, hospital, fields, tithes and income with the table of 1785-1788;
+the commissioners; the decree of reformation; the chapels at Łukom,
+Myszaków, Drzewce and Kopojno. It stops on leaf 46 before "Parafia
+Królików".
+
+- **Photographs.** Leaf 36 recto was not photographed: k_36.jpg and
+  k_36_v.jpg are both leaf 36 verso (two shots of one page); leaf 35 verso
+  ends in the choir and leaf 36 verso begins "chizmy". Leaves 38, 43 and 44
+  were photographed upside down; holding.py turns them (`TURN`,
+  courtbook.placed's new `turn`).
+- **Method** as for the other added pages: ten Sonnet readers (two per
+  five pages), agreeing on 70-93% of the words; every difference settled on
+  the photograph. 45 words "[?]" and 3 "[...]" are on the same spot sheet
+  (46 rows with pictures; t935).
+- **Readings that matter**: Skokum in the parish list ("Sko-kom", the readers
+  had Dłokom and Klokom); "z Młynem Tarszewo"; "3 Krowy" for the hospital's
+  poor (the readers had "z Hrowy"); "Xięzy" (the priest's plot); the
+  founded sum's priest "Zagorowiusz" (not Zagorowicz) on leaf 38, "Zagorowicz"
+  on leaf 41 as written; "Szetlewo Mnieysze" (Szetlew Mniejszy) as the seat of
+  the second sum. The year of the Primate's reduction reads 1703 on leaf 38
+  and 1783 on leaf 41 (Ostrowski was primate from 1777): kept as written.
+- **Summary** of document 2 rewritten for the whole visitation (German and
+  English, 22 statements claim-checked); the holding's pages describe it.
+

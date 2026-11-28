@@ -7,7 +7,7 @@ permalink: "/places/adamierz/"
 alt_url: "/de/orte/adamierz/"
 excerpt_separator: ""
 maps_in_body: true
-hits_docs: [{"id": "11", "uid": "kdw-11", "url": "/documents/kdw/11/", "unit_label": "Kodeks Dyplomatyczny Wielkopolski", "n": 2}, {"id": "20", "uid": "kdw-20", "url": "/documents/kdw/20/", "unit_label": "Kodeks Dyplomatyczny Wielkopolski", "n": 4}, {"id": "21", "uid": "kdw-21", "url": "/documents/kdw/21/", "unit_label": "Kodeks Dyplomatyczny Wielkopolski", "n": 1}, {"id": "1", "uid": "app53640kalisztab21-1", "url": "/documents/app53640kalisztab21/1/", "unit_label": "53/64/0/-/Kalisz Tab.21", "n": 1}, {"id": "2", "uid": "adwl85-2", "url": "/documents/adwl85/2/", "unit_label": "ADWł 85", "n": 1}]
+hits_docs: [{"id": "11", "uid": "kdw-11", "url": "/documents/kdw/11/", "unit_label": "Kodeks Dyplomatyczny Wielkopolski", "n": 2}, {"id": "20", "uid": "kdw-20", "url": "/documents/kdw/20/", "unit_label": "Kodeks Dyplomatyczny Wielkopolski", "n": 4}, {"id": "21", "uid": "kdw-21", "url": "/documents/kdw/21/", "unit_label": "Kodeks Dyplomatyczny Wielkopolski", "n": 1}, {"id": "1", "uid": "app53640kalisztab21-1", "url": "/documents/app53640kalisztab21/1/", "unit_label": "53/64/0/-/Kalisz Tab.21", "n": 1}, {"id": "2", "uid": "adwl85-2", "url": "/documents/adwl85/2/", "unit_label": "ADWł 85", "n": 6}]
 hits_docs_count: 5
 ---
 

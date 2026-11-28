@@ -46,7 +46,7 @@ era: prusimski-boundary
 # Which archive holds it - reference/repositories.yml.
 repository: adwl-wloclawek
 
-# Twenty-three photographs, each one page, named by leaf (Wizytacja_0385_k_23v.jpg,
+# Forty-seven page images (forty-eight photographs; leaf 36 verso twice), each one page, named by leaf (Wizytacja_0385_k_23v.jpg,
 # ..._k_25_v.jpg, ..._k_34a.jpg); the folder holds 50. First the nine pages the
 # editor's transcript covers (the editor, 2026-10-15); leaves 26 to 28, 30 to
 # 33, 34a verso and 35 added 2026-11-28 (to-do t918).
@@ -76,7 +76,7 @@ corpus: corpus.txt
 # summariser's prompts. The reader sees the holding's own page instead, written
 # in about.md and process.md beside this file (docs/NEW_UNIT.md).
 description: >-
-  Twenty-three pages, in Polish, from the record of the visitation of the churches of
+  Forty-seven pages, in Polish, from the record of the visitation of the churches of
   the Konin deanery made in 1790 and 1791, when the deanery belonged to the
   archdiocese of Gniezno; the volume is kept in the Diocesan Archive in
   Włocławek. A visitation is the bishop's inspection of a parish, written up
@@ -93,12 +93,15 @@ description: >-
   the confraternity of the Scapular and the church's inventory; the
   parsonage and its farm, the farm stock, the church's fields and its income
   and outgoings, with a table of 1786 to 1788 for the tax commission of
-  1789; and the visitor's decree of reformation. Document 2 is the table of
-  the souls of the parish of Zagórów in 1791, village by village, and the
-  description of the church of Zagórów under it (leaves 34a to 35): its
-  building, sacristy, roof and tower, its founding by Abbot Antoni
-  Łukomski of Ląd in 1720, and the abbey's patronage. The rest of the
-  visitation of Zagórów is not included.
+  1789; and the visitor's decree of reformation. Document 2 is the parish
+  of Zagórów, under the same headings (leaves 33 to 46; leaf 36 recto was
+  not photographed): its priest and vicars, monks of Ląd; its villages and
+  souls, with the table of 1791 by place; the brick church built by Abbot
+  Antoni Łukomski in 1720, its seven altars, the picture of the Virgin and
+  the Rosary confraternity; the inventory; the documents of 1463 to 1783;
+  the parsonage, hospital, fields, tithes and income, with a table of 1785
+  to 1788; the decree of reformation; and the chapels at Łukom, Myszaków,
+  Drzewce and Kopojno.
 
 # Passed to the translator with every document of this holding. Facts about the
 # source that change how it should be read, not instructions about style.
@@ -122,8 +125,8 @@ prepared:
   - t-editor
   - en: At the editor's request Claude transcribed from the scans the passages of the same pages that the editor's transcription had left out, and then read every page, the editor's text with it, against the scans word by word.
     de: Auf Wunsch des Herausgebers transkribierte Claude die Stellen derselben Seiten, die die Transkription des Herausgebers ausgelassen hatte, nach den Scans und las dann jede Seite samt dem Text des Herausgebers Wort für Wort an den Scans nach.
-  - en: The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the description of the church of Zagórów (leaves 34a to 35) were added later at the editor's request. Two AI readers transcribed each page independently from the photographs, and Claude settled every difference on the photograph; the words still in doubt are marked.
-    de: Der Rest der Visitation von Trąbczyn (Blatt 26 bis 28 und 30 bis 33) und die Beschreibung der Kirche von Zagórów (Blatt 34a bis 35) kamen später auf Wunsch des Herausgebers hinzu. Zwei KI-Leser transkribierten jede Seite unabhängig nach den Fotografien, und Claude entschied jede Abweichung am Foto; die weiterhin unsicheren Wörter sind markiert.
+  - en: The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the visitation of Zagórów (leaves 33 to 46) were added later at the editor's request. Two AI readers transcribed each page independently from the photographs, and Claude settled every difference on the photograph; the words still in doubt are marked.
+    de: Der Rest der Visitation von Trąbczyn (Blatt 26 bis 28 und 30 bis 33) und die Visitation von Zagórów (Blatt 33 bis 46) kamen später auf Wunsch des Herausgebers hinzu. Zwei KI-Leser transkribierten jede Seite unabhängig nach den Fotografien, und Claude entschied jede Abweichung am Foto; die weiterhin unsicheren Wörter sind markiert.
   translation:
   - l-claude
   - s-claude

@@ -4780,8 +4780,9 @@
  {
   "entity": "stanislaw-chelmski",
   "display": "Stanisław Chełmski, Treasurer of Wschowa",
-  "count": 501,
+  "count": 503,
   "documents": [
+   "adwl85-2",
    "app53150kaliszgr414-1",
    "app53150kaliszgr425-1",
    "app53170koningr115-1",
@@ -9100,6 +9101,24 @@
     "scan": "APP_53_17_0_Konin_Gr_121_0563_a2-L1_01.jpg",
     "line": 5,
     "doc_line": 3
+   },
+   {
+    "uid": "adwl85-2",
+    "surface": "Chełmskiego",
+    "page": 4,
+    "page_id": "0034_b",
+    "scan": "ADWl_85_0034_b-L2_04.jpg",
+    "line": 137,
+    "doc_line": 15
+   },
+   {
+    "uid": "adwl85-2",
+    "surface": "Chełmski",
+    "page": 28,
+    "page_id": "0046_a",
+    "scan": "ADWl_85_0046_a-L2_28.jpg",
+    "line": 272,
+    "doc_line": 126
    },
    {
     "uid": "oe1bu9454-75",
@@ -67316,6 +67335,215 @@
   ]
  },
  {
+  "entity": "chemski",
+  "display": "Chełmski family",
+  "count": 10,
+  "documents": [
+   "adwl85-2",
+   "app53170koningr118-21",
+   "app53170koningr145-1",
+   "app536036-1",
+   "app536040-1"
+  ],
+  "mentions": [
+   {
+    "uid": "app536036-1",
+    "surface": "Chełmsky",
+    "page": 1,
+    "page_id": "0642_a1",
+    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
+    "line": 4,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536040-1",
+    "surface": "Chełmskie",
+    "page": 2,
+    "page_id": "0372_a2",
+    "scan": "APP_53_6_0_40_0372_a2-L1_02.jpg",
+    "line": 5,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536040-1",
+    "surface": "Chełmscy",
+    "page": 2,
+    "page_id": "0372_a2",
+    "scan": "APP_53_6_0_40_0372_a2-L1_02.jpg",
+    "line": 6,
+    "doc_line": 3
+   },
+   {
+    "uid": "app536040-1",
+    "surface": "Chełmskich",
+    "page": 3,
+    "page_id": "0373_a1",
+    "scan": "APP_53_6_0_40_0373_a1-L1_03.jpg",
+    "line": 8,
+    "doc_line": 4
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Chełmscy",
+    "page": 2,
+    "page_id": "0655_a2",
+    "scan": "APP_53_17_0_Konin_Gr_145_0655_a2-L1_02.jpg",
+    "line": 10,
+    "doc_line": 7
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Chełmscy",
+    "page": 31,
+    "page_id": "0670_a1",
+    "scan": "APP_53_17_0_Konin_Gr_145_0670_a1-L1_31.jpg",
+    "line": 100,
+    "doc_line": 68
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Chełmskich",
+    "page": 115,
+    "page_id": "0712_a1",
+    "scan": "APP_53_17_0_Konin_Gr_145_0712_a1-L1_115.jpg",
+    "line": 419,
+    "doc_line": 303
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Chełmskich",
+    "page": 117,
+    "page_id": "0713_a1",
+    "scan": "APP_53_17_0_Konin_Gr_145_0713_a1-L1_117.jpg",
+    "line": 425,
+    "doc_line": 307
+   },
+   {
+    "uid": "app53170koningr118-21",
+    "surface": "Chełmscy",
+    "page": 1,
+    "page_id": "0586_a1",
+    "scan": "APP_53_17_0_Konin_Gr_118_0586_a1-L21_01.jpg",
+    "line": 109,
+    "doc_line": 1
+   },
+   {
+    "uid": "adwl85-2",
+    "surface": "Chełmskich",
+    "page": 18,
+    "page_id": "0041_a",
+    "scan": "ADWl_85_0041_a-L2_18.jpg",
+    "line": 223,
+    "doc_line": 87
+   }
+  ]
+ },
+ {
+  "entity": "rapacki",
+  "display": "Rapacki",
+  "count": 10,
+  "documents": [
+   "adwl85-1",
+   "adwl85-2",
+   "oe1bu14526-9",
+   "oe1bu9454-103",
+   "oe1bu9454-119",
+   "oe1bu9454-191"
+  ],
+  "mentions": [
+   {
+    "uid": "adwl85-1",
+    "surface": "Rapacki",
+    "page": 19,
+    "page_id": "0032_b",
+    "scan": "ADWl_85_0032_b-L1_19.jpg",
+    "line": 112,
+    "doc_line": 92
+   },
+   {
+    "uid": "adwl85-2",
+    "surface": "Rapacki",
+    "page": 26,
+    "page_id": "0045_a",
+    "scan": "ADWl_85_0045_a-L2_26.jpg",
+    "line": 262,
+    "doc_line": 118
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Rapacki",
+    "page": 1,
+    "page_id": "0213_b",
+    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Rapacki",
+    "page": 1,
+    "page_id": "0213_b",
+    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
+    "line": 8096,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Rapacki",
+    "page": 1,
+    "page_id": "0213_b",
+    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
+    "line": 8109,
+    "doc_line": 21
+   },
+   {
+    "uid": "oe1bu9454-119",
+    "surface": "Rapacki",
+    "page": 2,
+    "page_id": "0240_a1",
+    "scan": "Oe_1_Bu_9454_0240_a1-L119_02.jpg",
+    "line": 9055,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu14526-9",
+    "surface": "Rapacki",
+    "page": 10,
+    "page_id": "0054_a1",
+    "scan": "Oe_1_Bu_14526_0054_a1-L9_10.jpg",
+    "line": 2815,
+    "doc_line": 282
+   },
+   {
+    "uid": "oe1bu14526-9",
+    "surface": "Rapacki",
+    "page": 13,
+    "page_id": "0055_a2",
+    "scan": "Oe_1_Bu_14526_0055_a2-L9_13.jpg",
+    "line": 2885,
+    "doc_line": 349
+   },
+   {
+    "uid": "oe1bu9454-191",
+    "surface": "Rapacki",
+    "page": 2,
+    "page_id": "0362_a1",
+    "scan": "Oe_1_Bu_9454_0362_a1-L191_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-191",
+    "surface": "Rapacki",
+    "page": 2,
+    "page_id": "0362_a1",
+    "scan": "Oe_1_Bu_9454_0362_a1-L191_02.jpg",
+    "line": 13630,
+    "doc_line": 45
+   }
+  ]
+ },
+ {
   "entity": "niemojewski",
   "display": "Niemojewski",
   "count": 10,
@@ -68250,100 +68478,6 @@
   ]
  },
  {
-  "entity": "chemski",
-  "display": "Chełmski family",
-  "count": 9,
-  "documents": [
-   "app53170koningr118-21",
-   "app53170koningr145-1",
-   "app536036-1",
-   "app536040-1"
-  ],
-  "mentions": [
-   {
-    "uid": "app536036-1",
-    "surface": "Chełmsky",
-    "page": 1,
-    "page_id": "0642_a1",
-    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
-    "line": 4,
-    "doc_line": 2
-   },
-   {
-    "uid": "app536040-1",
-    "surface": "Chełmskie",
-    "page": 2,
-    "page_id": "0372_a2",
-    "scan": "APP_53_6_0_40_0372_a2-L1_02.jpg",
-    "line": 5,
-    "doc_line": 2
-   },
-   {
-    "uid": "app536040-1",
-    "surface": "Chełmscy",
-    "page": 2,
-    "page_id": "0372_a2",
-    "scan": "APP_53_6_0_40_0372_a2-L1_02.jpg",
-    "line": 6,
-    "doc_line": 3
-   },
-   {
-    "uid": "app536040-1",
-    "surface": "Chełmskich",
-    "page": 3,
-    "page_id": "0373_a1",
-    "scan": "APP_53_6_0_40_0373_a1-L1_03.jpg",
-    "line": 8,
-    "doc_line": 4
-   },
-   {
-    "uid": "app53170koningr145-1",
-    "surface": "Chełmscy",
-    "page": 2,
-    "page_id": "0655_a2",
-    "scan": "APP_53_17_0_Konin_Gr_145_0655_a2-L1_02.jpg",
-    "line": 10,
-    "doc_line": 7
-   },
-   {
-    "uid": "app53170koningr145-1",
-    "surface": "Chełmscy",
-    "page": 31,
-    "page_id": "0670_a1",
-    "scan": "APP_53_17_0_Konin_Gr_145_0670_a1-L1_31.jpg",
-    "line": 100,
-    "doc_line": 68
-   },
-   {
-    "uid": "app53170koningr145-1",
-    "surface": "Chełmskich",
-    "page": 115,
-    "page_id": "0712_a1",
-    "scan": "APP_53_17_0_Konin_Gr_145_0712_a1-L1_115.jpg",
-    "line": 419,
-    "doc_line": 303
-   },
-   {
-    "uid": "app53170koningr145-1",
-    "surface": "Chełmskich",
-    "page": 117,
-    "page_id": "0713_a1",
-    "scan": "APP_53_17_0_Konin_Gr_145_0713_a1-L1_117.jpg",
-    "line": 425,
-    "doc_line": 307
-   },
-   {
-    "uid": "app53170koningr118-21",
-    "surface": "Chełmscy",
-    "page": 1,
-    "page_id": "0586_a1",
-    "scan": "APP_53_17_0_Konin_Gr_118_0586_a1-L21_01.jpg",
-    "line": 109,
-    "doc_line": 1
-   }
-  ]
- },
- {
   "entity": "prusimska-katarzyna",
   "display": "Katarzyna Prusimska, born Rozdrażewska",
   "count": 9,
@@ -68438,101 +68572,6 @@
     "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
     "line": 28,
     "doc_line": 19
-   }
-  ]
- },
- {
-  "entity": "rapacki",
-  "display": "Rapacki",
-  "count": 9,
-  "documents": [
-   "adwl85-1",
-   "oe1bu14526-9",
-   "oe1bu9454-103",
-   "oe1bu9454-119",
-   "oe1bu9454-191"
-  ],
-  "mentions": [
-   {
-    "uid": "adwl85-1",
-    "surface": "Rapacki",
-    "page": 19,
-    "page_id": "0032_b",
-    "scan": "ADWl_85_0032_b.jpg",
-    "line": 112,
-    "doc_line": 92
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Rapacki",
-    "page": 1,
-    "page_id": "0213_b",
-    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Rapacki",
-    "page": 1,
-    "page_id": "0213_b",
-    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
-    "line": 8096,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Rapacki",
-    "page": 1,
-    "page_id": "0213_b",
-    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
-    "line": 8109,
-    "doc_line": 21
-   },
-   {
-    "uid": "oe1bu9454-119",
-    "surface": "Rapacki",
-    "page": 2,
-    "page_id": "0240_a1",
-    "scan": "Oe_1_Bu_9454_0240_a1-L119_02.jpg",
-    "line": 9055,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu14526-9",
-    "surface": "Rapacki",
-    "page": 10,
-    "page_id": "0054_a1",
-    "scan": "Oe_1_Bu_14526_0054_a1-L9_10.jpg",
-    "line": 2815,
-    "doc_line": 282
-   },
-   {
-    "uid": "oe1bu14526-9",
-    "surface": "Rapacki",
-    "page": 13,
-    "page_id": "0055_a2",
-    "scan": "Oe_1_Bu_14526_0055_a2-L9_13.jpg",
-    "line": 2885,
-    "doc_line": 349
-   },
-   {
-    "uid": "oe1bu9454-191",
-    "surface": "Rapacki",
-    "page": 2,
-    "page_id": "0362_a1",
-    "scan": "Oe_1_Bu_9454_0362_a1-L191_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-191",
-    "surface": "Rapacki",
-    "page": 2,
-    "page_id": "0362_a1",
-    "scan": "Oe_1_Bu_9454_0362_a1-L191_02.jpg",
-    "line": 13630,
-    "doc_line": 45
    }
   ]
  },
@@ -69635,7 +69674,7 @@
     "surface": "Trąbczyński",
     "page": 12,
     "page_id": "0029_a",
-    "scan": "ADWl_85_0029_a-L1_07.jpg",
+    "scan": "ADWl_85_0029_a-L1_12.jpg",
     "line": 71,
     "doc_line": 58
    },
@@ -69644,7 +69683,7 @@
     "surface": "Trąmbczyński",
     "page": 13,
     "page_id": "0029_b",
-    "scan": "ADWl_85_0029_b-L1_08.jpg",
+    "scan": "ADWl_85_0029_b-L1_13.jpg",
     "line": 74,
     "doc_line": 60
    }
@@ -70660,6 +70699,82 @@
     "scan": "III_HA_MdA_III_Nr_12765_0041_a1-L22_04.jpg",
     "line": 940,
     "doc_line": 20
+   }
+  ]
+ },
+ {
+  "entity": "zychlinski",
+  "display": "Zychlinski",
+  "count": 7,
+  "documents": [
+   "adwl85-2",
+   "oe1bu9454-196",
+   "oe1bu9454-58",
+   "oe1bu9454-63"
+  ],
+  "mentions": [
+   {
+    "uid": "adwl85-2",
+    "surface": "Zychliński",
+    "page": 26,
+    "page_id": "0045_a",
+    "scan": "ADWl_85_0045_a-L2_26.jpg",
+    "line": 262,
+    "doc_line": 118
+   },
+   {
+    "uid": "oe1bu9454-58",
+    "surface": "Zychlinski",
+    "page": 2,
+    "page_id": "0111_a1",
+    "scan": "Oe_1_Bu_9454_0111_a1-L58_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-58",
+    "surface": "Zychlinski",
+    "page": 2,
+    "page_id": "0111_a1",
+    "scan": "Oe_1_Bu_9454_0111_a1-L58_02.jpg",
+    "line": 4417,
+    "doc_line": 29
+   },
+   {
+    "uid": "oe1bu9454-63",
+    "surface": "Zychlinski",
+    "page": 3,
+    "page_id": "0119_a2",
+    "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-63",
+    "surface": "Zychlinski",
+    "page": 3,
+    "page_id": "0119_a2",
+    "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
+    "line": 4844,
+    "doc_line": 64
+   },
+   {
+    "uid": "oe1bu9454-196",
+    "surface": "Zychlinski",
+    "page": 3,
+    "page_id": "0373_a2",
+    "scan": "Oe_1_Bu_9454_0373_a2-L196_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-196",
+    "surface": "Zychlinski",
+    "page": 3,
+    "page_id": "0373_a2",
+    "scan": "Oe_1_Bu_9454_0373_a2-L196_03.jpg",
+    "line": 14207,
+    "doc_line": 67
    }
   ]
  },
@@ -72851,72 +72966,6 @@
     "scan": "Oe_1_Bu_9454_0113_a2-L59_03.jpg",
     "line": 4551,
     "doc_line": 76
-   }
-  ]
- },
- {
-  "entity": "zychlinski",
-  "display": "Zychlinski",
-  "count": 6,
-  "documents": [
-   "oe1bu9454-196",
-   "oe1bu9454-58",
-   "oe1bu9454-63"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-58",
-    "surface": "Zychlinski",
-    "page": 2,
-    "page_id": "0111_a1",
-    "scan": "Oe_1_Bu_9454_0111_a1-L58_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-58",
-    "surface": "Zychlinski",
-    "page": 2,
-    "page_id": "0111_a1",
-    "scan": "Oe_1_Bu_9454_0111_a1-L58_02.jpg",
-    "line": 4417,
-    "doc_line": 29
-   },
-   {
-    "uid": "oe1bu9454-63",
-    "surface": "Zychlinski",
-    "page": 3,
-    "page_id": "0119_a2",
-    "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-63",
-    "surface": "Zychlinski",
-    "page": 3,
-    "page_id": "0119_a2",
-    "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
-    "line": 4844,
-    "doc_line": 64
-   },
-   {
-    "uid": "oe1bu9454-196",
-    "surface": "Zychlinski",
-    "page": 3,
-    "page_id": "0373_a2",
-    "scan": "Oe_1_Bu_9454_0373_a2-L196_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-196",
-    "surface": "Zychlinski",
-    "page": 3,
-    "page_id": "0373_a2",
-    "scan": "Oe_1_Bu_9454_0373_a2-L196_03.jpg",
-    "line": 14207,
-    "doc_line": 67
    }
   ]
  },
@@ -75736,7 +75785,7 @@
     "surface": "Poniatowskiego",
     "page": 9,
     "page_id": "0027_b",
-    "scan": "ADWl_85_0027_b.jpg",
+    "scan": "ADWl_85_0027_b-L1_09.jpg",
     "line": 56,
     "doc_line": 46
    },
@@ -76733,7 +76782,7 @@
     "surface": "Dorposkiego",
     "page": 11,
     "page_id": "0028_b",
-    "scan": "ADWl_85_0028_b-L1_06.jpg",
+    "scan": "ADWl_85_0028_b-L1_11.jpg",
     "line": 66,
     "doc_line": 54
    }
@@ -76752,7 +76801,7 @@
     "surface": "Paprockiego",
     "page": 11,
     "page_id": "0028_b",
-    "scan": "ADWl_85_0028_b-L1_06.jpg",
+    "scan": "ADWl_85_0028_b-L1_11.jpg",
     "line": 66,
     "doc_line": 54
    }
@@ -76771,7 +76820,7 @@
     "surface": "Bogusławskiego",
     "page": 12,
     "page_id": "0029_a",
-    "scan": "ADWl_85_0029_a-L1_07.jpg",
+    "scan": "ADWl_85_0029_a-L1_12.jpg",
     "line": 71,
     "doc_line": 58
    }
@@ -76790,7 +76839,7 @@
     "surface": "Golinską",
     "page": 12,
     "page_id": "0029_a",
-    "scan": "ADWl_85_0029_a-L1_07.jpg",
+    "scan": "ADWl_85_0029_a-L1_12.jpg",
     "line": 71,
     "doc_line": 58
    }
@@ -76809,7 +76858,7 @@
     "surface": "Strzałkowskiego",
     "page": 12,
     "page_id": "0029_a",
-    "scan": "ADWl_85_0029_a-L1_07.jpg",
+    "scan": "ADWl_85_0029_a-L1_12.jpg",
     "line": 71,
     "doc_line": 58
    }
@@ -76828,7 +76877,7 @@
     "surface": "Wardenckiego",
     "page": 12,
     "page_id": "0029_a",
-    "scan": "ADWl_85_0029_a-L1_07.jpg",
+    "scan": "ADWl_85_0029_a-L1_12.jpg",
     "line": 71,
     "doc_line": 58
    }

@@ -28,7 +28,7 @@ adamierz:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 1
+    n: 6
 chrusciki:
   docs: 0
   span: ''
@@ -1484,7 +1484,7 @@ drzewce:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 1
+    n: 3
   - id: '10'
     uid: oe1bu14525-10
     url: /documents/oe1bu14525/10/
@@ -1696,7 +1696,7 @@ gradzyn:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 1
+    n: 2
   - id: '10'
     uid: oe1bu14525-10
     url: /documents/oe1bu14525/10/
@@ -1826,7 +1826,7 @@ jeziorko:
   span: ''
   letters: []
 kalisz:
-  docs: 154
+  docs: 155
   span: 1280–1897
   letters:
   - id: '6'
@@ -2029,6 +2029,11 @@ kalisz:
     url: /documents/adwl85/1/
     unit_label: ADWł 85
     n: 5
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
   - id: '1'
     uid: ihagrrep7cnr3067-1
     url: /documents/ihagrrep7cnr3067/1/
@@ -2612,7 +2617,7 @@ kolonia-wrabczyn:
   span: ''
   letters: []
 konin:
-  docs: 101
+  docs: 102
   span: 1280–1936
   letters:
   - id: '6'
@@ -2955,6 +2960,11 @@ konin:
     url: /documents/adwl85/1/
     unit_label: ADWł 85
     n: 4
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 9
   - id: '39'
     uid: oe1bu14525-39
     url: /documents/oe1bu14525/39/
@@ -3153,7 +3163,7 @@ kopojno:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 1
+    n: 4
   - id: '10'
     uid: oe1bu14525-10
     url: /documents/oe1bu14525/10/
@@ -3916,7 +3926,7 @@ lukom:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 2
+    n: 6
   - id: '1'
     uid: agad1169011745-1
     url: /documents/agad1169011745/1/
@@ -4219,7 +4229,7 @@ olesnica:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 1
+    n: 3
   - id: '1'
     uid: agad1169011745-1
     url: /documents/agad1169011745/1/
@@ -4666,7 +4676,7 @@ przycierz:
   span: ''
   letters: []
 pyzdry:
-  docs: 29
+  docs: 30
   span: 1291–1936
   letters:
   - id: '24'
@@ -4754,6 +4764,11 @@ pyzdry:
     url: /documents/adwl85/1/
     unit_label: ADWł 85
     n: 2
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 3
   - id: '6'
     uid: ihagrrep7cnr421-6
     url: /documents/ihagrrep7cnr421/6/
@@ -4864,7 +4879,7 @@ skokum:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 1
+    n: 2
   - id: '1'
     uid: agad1169011745-1
     url: /documents/agad1169011745/1/
@@ -5035,8 +5050,8 @@ studzianka:
   span: ''
   letters: []
 szetlew:
-  docs: 5
-  span: 1240–1789
+  docs: 6
+  span: 1240–1791
   letters:
   - id: '2'
     uid: kdw-2
@@ -5063,8 +5078,13 @@ szetlew:
     url: /documents/app53640kalisztab21/1/
     unit_label: 53/64/0/-/Kalisz Tab.21
     n: 1
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 2
 szetlewek:
-  docs: 43
+  docs: 44
   span: 1727–1827
   letters:
   - id: '1'
@@ -5111,6 +5131,11 @@ szetlewek:
     uid: app53640kalisztab21-1
     url: /documents/app53640kalisztab21/1/
     unit_label: 53/64/0/-/Kalisz Tab.21
+    n: 1
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
     n: 1
   - id: '39'
     uid: oe1bu14525-39
@@ -5632,7 +5657,7 @@ wrabczyn:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 2
+    n: 6
   - id: '10'
     uid: oe1bu14525-10
     url: /documents/oe1bu14525/10/
@@ -5840,7 +5865,7 @@ wrabczynek:
     uid: adwl85-2
     url: /documents/adwl85/2/
     unit_label: ADWł 85
-    n: 1
+    n: 2
   - id: '24'
     uid: oe1bu14526-24
     url: /documents/oe1bu14526/24/
@@ -10321,7 +10346,7 @@ lowyn:
     unit_label: Oe 1 Bü 14525
     n: 2
 lukomia:
-  docs: 29
+  docs: 30
   span: 1447–1799
   letters:
   - id: '3'
@@ -10464,6 +10489,11 @@ lukomia:
     url: /documents/app53170koningr119/6/
     unit_label: 53/17/0/-/Konin Gr.119
     n: 1
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 9
   - id: '6'
     uid: ihagrrep7cnr421-6
     url: /documents/ihagrrep7cnr421/6/

@@ -5788,3 +5788,22 @@ things learned while measuring it:
   have asked Claude to propose because they do not know the field, Claude
   chooses, applies, and says what it left out; the editor strikes what they
   do not want.
+- **A photographed volume can skip or double a page**: ADWł 85's k_36.jpg and
+  k_36_v.jpg are both leaf 36 verso, and leaf 36 recto is missing; three
+  leaves were shot upside down. Before briefing readers, put each page's foot
+  beside the next page's head (a contact sheet of the joins): the catchwords
+  show at once where the run breaks. Upside-down photos: `TURN` in the
+  holding's script (courtbook.placed), never a folds.json the editor did not
+  save.
+- **A page shared by two documents** (leaf 33: Trąbczyn ends, Zagórów
+  begins): `SHARED = {(doc, page id): [paragraphs]}` in the text module and an
+  `english85.SHARED` the same way; holding.py's read_source and english() take
+  the shared entry first. write_pages already accepted (doc, page) keys.
+- **relabel_scans after adding pages renames the holding's own derivatives**
+  (they gain -L1_nn labels) and prunes the old names; the deletions in git
+  status are the renamed files of that holding, not other holdings' images.
+  Count the holding's images afterwards to be sure.
+- **build_site_data.py resets the search year range**: after running it on its
+  own, run the steps after it too (person_pages, place_pages, map_pages,
+  coords, search_indexes) before Jekyll, or verify_site fails on "the year
+  range selector is None-None".

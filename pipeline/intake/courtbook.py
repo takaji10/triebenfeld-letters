@@ -201,7 +201,7 @@ class Scans(list):
     mine = ()
 
 
-def placed(here, scans, edges=None):
+def placed(here, scans, edges=None, turn=None):
     """`scans` with the folds the editor placed, if they saved any (folds.json beside the holding's script).
 
     The fold page offers "folds_<slug>.json"; `python pipeline/intake/courtbook.py
@@ -216,11 +216,13 @@ def placed(here, scans, edges=None):
     Page edges (2026-10-15): "left" and "right" in the file, in pixels of the
     scan, are where the green lines of the fold page stand; `edges`
     ({scan: (left, right)}, either may be None) is the holding's own first
-    proposal, which the file overrides.
+    proposal, which the file overrides. `turn` ({scan: degrees}) likewise:
+    a photograph taken upside down (ADWł 85, leaves 38, 43, 44: 180), which
+    the holding's script turns without a folds file of the editor's (2026-11-28).
     """
     import json
     out = Scans(scans)
-    out.angles, out.mine = {}, set()
+    out.angles, out.mine = {k: float(v) for k, v in (turn or {}).items()}, set()
     out.edges = {k: tuple(v) for k, v in (edges or {}).items()}
     p = os.path.join(here, 'folds.json')
     if not os.path.isfile(p):
@@ -560,9 +562,9 @@ def holding_main(g):
     parts = g['read_source']()
     print(len(parts), 'parts of pages,', sum(len(' '.join(p).split()) for p in parts.values()), 'words in the editor\'s text')
     if '--crop' in arg:
-        cut(g['RAW'], placed(here, g['SCANS']), g.get('SKIP', ()))
+        cut(g['RAW'], placed(here, g['SCANS'], turn=g.get('TURN')), g.get('SKIP', ()))
     if '--sheet' in arg:
-        fold_sheet(root, g['SLUG'], g['REF'], g['RAW'], placed(here, g['SCANS']), g.get('SKIP', ()), g.get('LEAF'),
+        fold_sheet(root, g['SLUG'], g['REF'], g['RAW'], placed(here, g['SCANS'], turn=g.get('TURN')), g.get('SKIP', ()), g.get('LEAF'),
                    note=g.get('FOLD_NOTE', ''))
     if '--write' in arg:
         assert not os.path.exists(os.path.join(unit_dir, 'transcription_decisions.csv')), \

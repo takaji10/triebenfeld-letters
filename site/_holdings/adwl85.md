@@ -9,7 +9,7 @@ has_process: true
 about_lang: en
 process_lang: en
 ---
-In 1790 and 1791 the archbishop of Gniezno had every parish of the Konin deanery inspected. For the parish of Trąbczyn the visitors noted its priest, its church, its people village by village, its books and its endowments, and for the neighbouring parish of Zagórów they counted the people. It is the last account of the parish while the Prusimski family still owned Trąbczyn, two years before Prussia took the region. <!-- context -->
+In 1790 and 1791 the archbishop of Gniezno had every parish of the Konin deanery inspected. For the parish of Trąbczyn the visitors noted its priest, its church, its people village by village, its books and its endowments, and they did the same for the neighbouring parish of Zagórów. It is the last account of the parish while the Prusimski family still owned Trąbczyn, two years before Prussia took the region. <!-- context -->
 
 ### Historical background
 
@@ -33,9 +33,13 @@ The visitors went on to the services and the sacraments. The picture of St Aloys
 
 Then come the parsonage and its farm buildings, the houses of the organist and of a cottager, three cottagers settled by Łazy on the church's clearing, the farm stock, the church's fields strip by strip with the names of their neighbours, and its income and outgoings. Besides the crops and the tithes from the lord's farms, the Hollanders paid a money tithe of 37 złoty 12 groschen, and the manor paid the church for its former right to sell drink. A table of the income of 1786 to 1788 had been given to the commission of the tenth-groschen tax in July 1789. The visitor's decree closes the account: the priest, burdened with founded Masses, was to seek their reduction, take on an organist and a vicar, repair the church and its houses within three years, have the broken bell recast, and look for the church's lost documents and books <span class="cite">[<a href="{{ '/documents/adwl85/1/' | relative_url }}">1</a>]</span>.
 
-**The parish of Zagórów.** The souls of the neighbouring parish of Zagórów in 1791, counted in twenty-four places, from the town of Zagórów to the Hollander settlement of Holendry Wrąbczyn, among them Łukom, Drzewce, Oleśnica, Kopojno and Skokum: 2734 in all, dissidents living in four of the places only. The figures do not quite add up: the women counted are ten more than the total given for them, and the grand total is six short of the columns. At Myszakowko lived a woman of 110 <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
+**The parish of Zagórów.** The neighbouring parish belonged to the Cistercian abbey of Ląd. Its priest, Paweł Wybieralski, a monk and prior of Ląd, had been instituted in 1779 and kept two monks of Ląd as vicars and an organist; the townsfolk kept a school of about thirty children. Besides the town, the parish took in the abbey's villages, Stanisław Chełmski's estate of Łukom and two crown villages, Little Wrąbczyn and Adamierz <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
 
-Under the table the visitors described the church of Zagórów: a cruciform brick church with chapels, a tower and a choir, vaulted, with a sacristy and a treasury, roofed with flat tiles, its great tower holding four bells. Antoni Łukomski, Abbot of Ląd, had built it from the foundations in 1720, keeping an older chapel. The abbot and convent of Ląd held its patronage, the benefice having been incorporated with the abbey by Pope Pius II in 1463 and confirmed by Innocent VIII in 1490 <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
+The souls of the parish in 1791, counted in twenty-four places, from the town of Zagórów to the Hollander settlement of Holendry Wrąbczyn, among them Łukom, Drzewce, Oleśnica, Kopojno and Skokum: 2734 in all, dissidents living in four of the places only. The figures do not quite add up: the women counted are ten more than the total given for them, and the grand total is six short of the columns. At Myszakowko lived a woman of 110 <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
+
+Under the table the visitors described the church of Zagórów: a cruciform brick church with chapels, a tower and a choir, vaulted, with a sacristy and a treasury, roofed with flat tiles, its great tower holding four bells. Antoni Łukomski, Abbot of Ląd, had built it from the foundations in 1720, keeping an older chapel. The abbot and convent of Ląd held its patronage, the benefice having been incorporated with the abbey by Pope Pius II in 1463 and confirmed by Innocent VIII in 1490. Of its seven altars, the high altar held a picture of the Virgin, hung with votive offerings, which drew crowds at the feast of the Visitation; the Confraternity of the Rosary had been brought in in 1619 <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
+
+The visitors listed the church's plate and vestments and its documents, among them two founded sums whose interest was no longer being paid: one moved onto the synagogue of Pyzdry in 1722, one on Szetlew Mniejszy. They described the parsonage, rebuilt five years before, with a distillery and a malt-house; the hospital, where six poor people lived; the parish's fields and tithes; and its income, with a table of 1785 to 1788 made for the tax commission of 1789. Their decree praised the priest and ordered repairs, a new hospital and the recovery of the unpaid interest and of the tithe of Adamierz. Last come the silver of the chapel at Łukom and the chapels at Myszaków, Drzewce and Kopojno <span class="cite">[<a href="{{ '/documents/adwl85/2/' | relative_url }}">2</a>]</span>.
 
 ### Related holdings
 
@@ -49,7 +53,7 @@ The transcription is the editor's own.
 
 At the editor's request Claude transcribed from the scans the passages of the same pages that the editor's transcription had left out, and then read every page, the editor's text with it, against the scans word by word.
 
-The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the description of the church of Zagórów (leaves 34a to 35) were added later at the editor's request. Two AI readers transcribed each page independently from the photographs, and Claude settled every difference on the photograph; the words still in doubt are marked.
+The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the visitation of Zagórów (leaves 33 to 46) were added later at the editor's request. Two AI readers transcribed each page independently from the photographs, and Claude settled every difference on the photograph; the words still in doubt are marked.
 
 ### Translation and summaries
 
