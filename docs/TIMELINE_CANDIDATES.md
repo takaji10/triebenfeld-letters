@@ -4,7 +4,11 @@ The editor asked (2026-11-27) for timeline events drawn from the books, selectiv
 Claude. A Sonnet reader went through every visible work for dated events about Trąbczyn and
 Zagórów that the timeline (site/_data/timeline.yml) lacks, and checked each against the edition's
 documents; Claude checked the key claims. The choice is put to the editor as to-do items t936-t939.
-Nothing is on the timeline until they choose.
+The editor left the choice to Claude (2026-11-28: "Do I need to give you a decision on something?"; for
+the colonists of 1805, the original document over Breyer). **Added**: nos 1, 2, 4, 5 (fourteen colonists),
+6, 7 (as 17 August 1810), 9, 12, 13, 14, 17 (with the consecration of 1882 in its note), 22 (with the 630
+Jews of 1939 in its note), 23, and Michalina's death of 1851. **Left out**: 3, 8, 10, 11, 15, 16, 18, 19,
+20, 21; the editor can ask for any of them.
 
 Claude's corrections to the list below: **no. 5**, the 1860 summons (53/968/0/-/783) makes the
 contract of 18 May 1805 one with fourteen colonists ("czternast..."), where Breyer has eighteen;

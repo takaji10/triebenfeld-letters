@@ -6619,6 +6619,10 @@ sources-icon.html`).
 - The table of Wąsicki (1953), pp. 162-167, read blind by two readers and settled into `literature/wasicki1953/intake/poznan_table.xlsx` for the editor's review (t919 closed, t930); the rows do not add up to the printed totals, flagged, not corrected.
 - Proposals from the documents (t923 closed): who held Trąbczyn 1807-1879 (t931), K. G. von Weigel = Carl Gottlieb, the son and partner of Carl Ferdinand (t932, from the Witów agreement of 1803 and the 1860 summons), Wieniec (t933), Świątniki (t934).
 
+## 2026-11-28 - Fourteen timeline events from the books
+
+- Chosen by Claude at the editor's word (t936-t939): 1746 (the Hollanders' charter), 9 July 1754 (the inspection), end of 1794 (Prusimski to Venice), 18 May 1805 (fourteen colonists, the summons of 1860 over Breyer's eighteen), November 1806 (the colonies plundered), 17 August 1810 (Michalina's marriage), 1 September 1827 (Weigel's purchase of Zagórów), 29 July 1840 (the filial at Zagórów), 1845-46 (the colonies ask for the church at Łazińsk), 19 January 1851 (Michalina's death), Christmas 1856 (a pastor at Zagórów), 8 May 1878 (the church begun), July 1940 (the Zagórów ghetto), September 1941 (the murder of its Jews). German written beside each.
+
 ## 2026-11-28 - Timeline candidates from the books (t922)
 
 - 23 dated events about Trąbczyn and Zagórów from the visible literature, each checked against the documents, in `docs/TIMELINE_CANDIDATES.md`; the choice put to the editor as t936 (the six strongest), t937 (the Zagórów Evangelical parish), t938 (the Jews of Zagórów 1939-1941), t939 (the weaker ones). Nothing added to the timeline yet. The 1860 summons gives fourteen colonists for the contract of 18 May 1805 where Breyer has eighteen.

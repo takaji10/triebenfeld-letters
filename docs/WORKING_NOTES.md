@@ -5778,3 +5778,13 @@ things learned while measuring it:
 - **Gazetteer files are written with their own header**:
   `common.dump_yaml(path, data, header_of(path))`. Passing `header=None`
   emptied a gazetteer file (restored from git).
+- **Inserting into site/_data/timeline.yml by script**: the file is not
+  strictly in date order (two old pairs) and some dates are unquoted
+  (`date: 1807-07`); a script that inserts "before the first later date" must
+  match quoted and unquoted dates and append when there is none
+  (`lines[None:None] = new` replaced the whole file; restored from git). The
+  page sorts by date, so the file's order is for readers of the YAML only.
+- **"Do I need to give you a decision?"** (the editor, of t936-t939): when they
+  have asked Claude to propose because they do not know the field, Claude
+  chooses, applies, and says what it left out; the editor strikes what they
+  do not want.

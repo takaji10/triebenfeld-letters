@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-69 open: 15 question, 19 decision, 16 task, 11 claude, 8 waiting.
+65 open: 15 question, 15 decision, 16 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -596,56 +596,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The rest of the
       visitation of Zagórów is being added (the editor, 2026-11-28).
       Concerns: [ADWł 85](/sources/adwl85/)
-
-## The timeline
-
-- [ ] **Timeline: add the six strongest events from the books?** (`t936-timeline-strongest-six`, decision). From the books, six dated events about Trąbczyn that the timeline lacks, each with a
-      firm date: 1746, the Prusimskis give the Hollanders their charter on the Trąbczyn
-      woods (Chodyła, Kneifel, Breyer; the boundary decree and the 1860 summons confirm
-      it); 9-12 July 1754, the inspection of the estate counts 15 Olęders (Konin Gr.136,
-      the edition's own document); end of 1794, Antoni Prusimski escapes to Venice with
-      his wife (the PSB entry); 18 May 1805, the Prince's agent signs the hereditary
-      lease with the German colonists near Zagórów (Breyer; the 1860 summons confirms
-      the date, with fourteen colonists against Breyer's eighteen); November 1806, the
-      new colonies are plundered when the Prussian officials leave (Breyer, from a
-      petition of 1816); 1845-46, the Trąbczyn colonies ask for the church seat at
-      Łazińsk and Michalina Miączyńska offers grain and wood (Kneifel). The full list
-      with sources: docs/TIMELINE_CANDIDATES.md.
-      Options: Add all six / Add some (say which in the note) / None
-      Concerns: [Chodyła (2015)](/literature/chodyla2015/)
-
-- [ ] **Timeline: give the Zagórów Evangelical parish its own thread?** (`t937-timeline-zagorow-parish`, decision). Kneifel (1937 and 1964) dates the founding of the Evangelical parish of Zagórów, which
-      took in the Trąbczyn colonies: 7 December 1829, Weigel's first offer of a church
-      at Kopojno; 29 July 1840, the filial founded at Zagórów (Breyer says 1833);
-      Christmas 1856, a pastor of its own (Chodyła and Breyer say 1858); 8 May 1878, the
-      foundation stone of the church; 3 December 1882, its consecration (the pastor's
-      report of 1882, already on the timeline, describes it). Taken as a set or not at
-      all. Details: docs/TIMELINE_CANDIDATES.md.
-      Options: Add the five as a thread / Only the church (1878 and 1882) / None
-      Concerns: [Kneifel (1937)](/literature/kneifel1937/)
-
-- [ ] **Timeline: the Jews of Zagórów, 1939-1941?** (`t938-timeline-zagorow-jews`, decision). The Encyclopedia of Camps and Ghettos (Dean 2012), the only source in the edition for
-      them, dates three events: 6 September 1939, German troops take Zagórów, where
-      about 630 Jews live; about July 1940, a ghetto in the town, with 2,170 people
-      after the resettlements; late September 1941, its inhabitants murdered in the
-      forest of Kazimierz Biskupi. The timeline has nothing on the town's Jewish
-      community; Zagórów is the edition's second place, and the timeline's rule is
-      events directly about Trąbczyn or Zagórów.
-      Options: Add the three / Add only the murder of 1941 / None
-      Concerns: [Dean (2012)](/literature/dean2012warthegau/)
-
-- [ ] **Timeline: any of the weaker candidates?** (`t939-timeline-others`, decision). Weaker or borderline events from the books: 1766, Stanisław Chełmski buys the Łukomia
-      share that borders Trąbczyn (Boniecki); 17 August 1810, Michalina Prusimska
-      marries Stanisław Miączyński (settled in November from the Warsaw registers);
-      1812, Ignacy Trzciński buys Zagórów with its debts (Karwowski); 1 September 1827,
-      the banker's son Carl Gottlieb Weigel buys the Zagórów estates at auction
-      (Karwowski); 19 January 1851, Michalina's death at Trąbczyn; 1861, Kozłowski's
-      survey of the Trąbczyn estate (the edition's map); 1838, the brick school at
-      Łazińsk; 1913, the Zagórów parsonage; 1934, the cantorate lands at Łazińsk in
-      court. Claude would add 1810 and 1851 (the owners of Trąbczyn) and 1827 (it
-      explains the Weigel claims already on the timeline).
-      Options: Add 1810, 1851 and 1827, as Claude proposes / Add others too (say which in the note) / None
-      Concerns: [Karwowski (1900)](/literature/karwowski1900/)
 
 ## APP 53/6/0/-/17 (1589)
 

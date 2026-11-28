@@ -145,6 +145,35 @@
   when_de: Januar 1728
   title_de: Ein Kommissar wird auf den strittigen Grund geschickt
   note_de: Die Brüder Chełmski werfen Krzysztof Prusimski und seinem Sohn Antoni vor, Schindeln verbrannt, bei einem bewaffneten Überfall vier Ochsen weggenommen und Heu abgefahren zu haben; das Gericht schickt einen vereidigten Kommissar, der alte Zeugen unter Eid darüber vernehmen soll, wem der Grund gehört.
+- date: '1746'
+  when: '1746'
+  era: prusimski-boundary
+  title: The Prusimskis give the Hollanders their charter
+  note: 'Paweł Prusimski and his wife Katarzyna, born Rozdrażewska, grant German Olęder settlers ("Hollanders") the woods and wastes south of the manor of Trąbczyn; from this charter come the Trąbczyńskie Stare Olędry, later called Łazińsk. The charter itself is lost: the boundary decree of 1775 and the summons of 1860 cite it.'
+  sources:
+  - text: the boundary decree of 1775
+    url: /documents/app53170koningr145/1/
+    text_de: das Grenzdekret von 1775
+  - text: Chodyła (2015), p. 28
+    url: /literature/chodyla2015/
+    text_de: Chodyła (2015), S. 28
+  kind: estate
+  when_de: '1746'
+  title_de: Die Prusimskis geben den Hauländern ihr Privileg
+  note_de: 'Paweł Prusimski und seine Frau Katarzyna, geborene Rozdrażewska, verleihen deutschen Olęder-Siedlern („Hauländern“) die Wälder und Ödländereien südlich des Hofes Trąbczyn; aus diesem Privileg gehen die Trąbczyńskie Stare Olędry hervor, später Łazińsk genannt. Das Privileg selbst ist verloren: das Grenzdekret von 1775 und die Ladung von 1860 berufen sich darauf.'
+- date: '1754-07-09'
+  when: 9 July 1754
+  era: prusimski-boundary
+  title: 'The estate is inspected: fifteen Olęders'
+  note: 'At the request of Katarzyna Prusimska, now the chamberlain''s widow, the court inspects the manor of Trąbczyn and its villages Nowa Wieś, Osiny, Łazy, the Olędry and Huta: fifteen Olęder settlers are there, some well built, others living in huts dug into the ground, and the best oaks have been cut.'
+  sources:
+  - text: the inspection of 1754
+    url: /documents/app53170koningr136/1/
+    text_de: die Besichtigung von 1754
+  kind: estate
+  when_de: 9. Juli 1754
+  title_de: 'Das Gut wird besichtigt: fünfzehn Olęder'
+  note_de: 'Auf Antrag Katarzyna Prusimskas, nun Witwe des Kammerherrn, besichtigt das Gericht den Hof Trąbczyn und seine Dörfer Nowa Wieś, Osiny, Łazy, die Olędry und Huta: fünfzehn Olęder-Siedler sind da, manche gut gebaut, andere in Erdhütten, und die besten Eichen sind gefällt.'
 - date: '1754-12-05'
   when: December 1754
   era: prusimski-boundary
@@ -335,6 +364,19 @@
   when_de: '1794'
   title_de: Der Kościuszko-Aufstand; die Güter Prusimskis werden konfisziert
   note_de: Antoni Prusimski, Starost und Besitzer von Trąbczyn, Kamionna und Kolno, schließt sich dem Aufstand gegen die Teilungsmächte an; Preußen zieht sein Vermögen ein. Es sind die Güter, die ein preußischer Fürst zwei Jahre später erhalten wird.
+- date: '1794-12'
+  when: End of 1794
+  era: insurgency
+  title: Antoni Prusimski escapes to Venice
+  note: After the rising of 1794 fails, the owner of Trąbczyn, declared a rebel, gets away to Venice with his wife Marianna Dąmbska and considerable means; he will not see his estates again as their owner.
+  sources:
+  - text: Pachoński (1982), p. 583
+    url: /literature/pachonski1982/
+    text_de: Pachoński (1982), S. 583
+  kind: personal
+  when_de: Ende 1794
+  title_de: Antoni Prusimski flieht nach Venedig
+  note_de: Nach dem Scheitern des Aufstands von 1794 entkommt der Besitzer von Trąbczyn, zum Rebellen erklärt, mit seiner Frau Marianna Dąmbska und erheblichen Mitteln nach Venedig; seine Güter sieht er als ihr Besitzer nicht wieder.
 - date: '1795'
   when: '1795'
   era: insurgency
@@ -544,6 +586,22 @@
   when_de: 6. April 1805
   title_de: 270 Hufen an Siedler ausgetan
   note_de: Triebenfeld tut 270 Hufen in Trąbczyn, Łazy, Osiny, Neudorff und Przybysław in Erbpacht aus, zu 300 Talern die Hufe beim Antritt und 15 jährlich an Zins; bis ins folgende Frühjahr nimmt das Gericht der Güter in Mariantów einen Vertrag nach dem anderen zu denselben Bedingungen auf.
+- date: '1805-05-18'
+  when: 18 May 1805
+  era: hohenlohe
+  title: The Prince's agent contracts with fourteen colonists
+  note: Before the Prince's patrimonial court at Zagórów, his agent concludes a hereditary-lease contract with fourteen German colonists for forest land; from such contracts come the new colonies around Zagórów. The summons of 1860 names fourteen; Breyer (1938) has eighteen, and the edition follows the document.
+  sources:
+  - text: the summons of 1860
+    url: /documents/app539680783/1/
+    text_de: die Ladung von 1860
+  - text: Breyer (1938), p. 21
+    url: /literature/breyer1938/
+    text_de: Breyer (1938), S. 21
+  kind: estate
+  when_de: 18. Mai 1805
+  title_de: Der Bevollmächtigte des Fürsten schließt mit vierzehn Kolonisten ab
+  note_de: Vor dem Patrimonialgericht des Fürsten in Zagórów schließt sein Bevollmächtigter mit vierzehn deutschen Kolonisten einen Erbpachtvertrag über Waldland; aus solchen Verträgen gehen die neuen Kolonien um Zagórów hervor. Die Ladung von 1860 nennt vierzehn; Breyer (1938) hat achtzehn, die Edition folgt dem Dokument.
 - date: '1806-01-28'
   when: 28 January 1806
   era: hohenlohe
@@ -586,6 +644,19 @@
   when_de: 14. Oktober 1806
   title_de: Jena und Auerstädt; die Kapitulation bei Prenzlau
   note_de: 'Das preußische Heer wird vernichtet: Hohenlohe-Ingelfingen befehligt den linken Flügel, ist nach dem Tod des Herzogs von Braunschweig kurzzeitig Oberbefehlshaber und ergibt zwei Wochen später sein Armeekorps, alle militärischen Ämter niederlegend. Triebenfeld schreibt am selben Tag, boshafte Gerüchte ließen die Kapitulation schon jetzt millionenmal schlimmer erscheinen, als sie war.'
+- date: '1806-11'
+  when: November 1806
+  era: hohenlohe
+  title: The new colonies are plundered
+  note: 'When the Prussian officials leave the country before the French, the colonists of the Prince''s new villages near Zagórów are plundered and some killed, by their own later account: two settlers of Ludwigslust petition in 1816 to return to Prussia and are refused.'
+  sources:
+  - text: Breyer (1938), p. 38
+    url: /literature/breyer1938/
+    text_de: Breyer (1938), S. 38
+  kind: war
+  when_de: November 1806
+  title_de: Die neuen Kolonien werden geplündert
+  note_de: 'Als die preußischen Beamten vor den Franzosen das Land verlassen, werden die Kolonisten der neuen Dörfer des Fürsten bei Zagórów geplündert und einige getötet, nach ihrem eigenen späteren Bericht: zwei Siedler aus Ludwigslust bitten 1816, nach Preußen zurückkehren zu dürfen, und werden abgewiesen.'
 - date: 1807-07
   when: July 1807
   era: hohenlohe
@@ -624,6 +695,22 @@
   when_de: März 1808
   title_de: Triebenfeld unter Arrest
   note_de: Wegen der Zinsrückstände des Darlehens, für das er persönlich unterschrieben hatte, wird er in Berlin festgehalten, im Januar 1809 erneut; im Februar verlässt er die Stadt, um einem dritten Urteil zu entgehen — und wird unterwegs eines Koffers im Wert von 800 Talern beraubt.
+- date: '1810-08-17'
+  when: 17 August 1810
+  era: restitution
+  title: Michalina Prusimska marries Stanisław Miączyński
+  note: Michalina, widow Dąbska, who has held Trąbczyn again since 1807, marries Count Stanisław Miączyński at Warsaw; the Miączyńskis keep Trąbczyn until 1892. Żychliński (1891) puts the marriage a year early.
+  sources:
+  - text: Minakowska (2026), Miączyński
+    url: /literature/minakowska2026miaczynski/
+    text_de: Minakowska (2026), Miączyński
+  - text: Żychliński (1891), p. 221
+    url: /literature/zychlinski1891/
+    text_de: Żychliński (1891), S. 221
+  kind: personal
+  when_de: 17. August 1810
+  title_de: Michalina Prusimska heiratet Stanisław Miączyński
+  note_de: Michalina, verwitwete Dąbska, die Trąbczyn seit 1807 wieder besitzt, heiratet in Warschau den Grafen Stanisław Miączyński; die Miączyńskis behalten Trąbczyn bis 1892. Żychliński (1891) setzt die Heirat ein Jahr zu früh an.
 - date: '1811-01-01'
   when: 1 January 1811
   era: hohenlohe
@@ -836,6 +923,19 @@
   when_de: 10. Februar 1827
   title_de: Preußen protestiert für seinen Gläubiger
   note_de: Der Kaufmann Weigel in Wrocław hielt 30.000 Taler an Hypotheken, die Hohenlohe-Ingelfingen auf Trąbczyn aufgenommen hatte, 1819 gelöscht und 1826 bestätigt; der preußische Gesandte bittet den russischen Außenminister, das Urteil aufheben zu lassen. Die Akte enthält keine Antwort.
+- date: '1827-09-01'
+  when: 1 September 1827
+  era: restitution
+  title: Weigel buys the Zagórów estates at auction
+  note: Carl Gottlieb Weigel, banker of Breslau, son and partner of Carl Ferdinand, buys the Zagórów estates, burdened by the Prince's debts, at public auction for 1,000,000 Polish gulden; the same firm presses its claim on Trąbczyn against Michalina Miączyńska.
+  sources:
+  - text: Karwowski (1900), p. 87
+    url: /literature/karwowski1900/
+    text_de: Karwowski (1900), S. 87
+  kind: estate
+  when_de: 1. September 1827
+  title_de: Weigel ersteigert die Güter von Zagórów
+  note_de: Carl Gottlieb Weigel, Bankier in Breslau, Sohn und Teilhaber Carl Ferdinands, ersteigert die mit den Schulden des Fürsten belasteten Güter von Zagórów für 1.000.000 polnische Gulden; dieselbe Firma verfolgt ihre Forderung auf Trąbczyn gegen Michalina Miączyńska.
 - date: '1829-10-04'
   when: 4 October 1829
   era: restitution
@@ -890,6 +990,58 @@
   note_de: 'Die Instruktionskommission des Staatsrats berichtet, ein Kompetenzkonflikt habe nicht bestanden und bestehe nicht: der Rekurs sei in der Sache eine Kassationsbeschwerde, als deren Gericht der Staatsrat nach seiner Organisation nicht gilt, und das Begehren sei als auf keinem Rechtssatz beruhend abzuweisen.'
 
 # --- The colonists' land and forest rights ---
+- date: '1840-07-29'
+  when: 29 July 1840
+  era: wlodzimierz
+  title: The Evangelicals found a filial at Zagórów
+  note: Refused a parish of their own for lack of means, the Evangelicals of the Zagórów region, the Trąbczyn colonies among them, resolve to found a filial church at Zagórów and elect their first church council. Breyer (1935) dates the filial 1833.
+  sources:
+  - text: Kneifel (1937), p. 250
+    url: /literature/kneifel1937/
+    text_de: Kneifel (1937), S. 250
+  kind: estate
+  when_de: 29. Juli 1840
+  title_de: Die Evangelischen gründen ein Filial in Zagórów
+  note_de: Mangels Mitteln ohne eigene Pfarrei, beschließen die Evangelischen der Gegend um Zagórów, die Kolonien von Trąbczyn darunter, ein Filial in Zagórów zu gründen, und wählen ihren ersten Kirchenrat. Breyer (1935) datiert das Filial auf 1833.
+- date: '1846-02-10'
+  when: 1845-1846
+  era: wlodzimierz
+  title: The colonies ask for the church at Łazińsk
+  note: Łazińsk, Michalinów, Stara Huta and Emilienheim petition (23 November 1845) for the filial to move to Łazińsk, which has a brick house of prayer; the owner of Trąbczyn, Michalina Miączyńska, writes on 10 February 1846 that she would give grain and firewood if Łazińsk had a church and pastor. The seat stays at Zagórów.
+  sources:
+  - text: Kneifel (1937), p. 251
+    url: /literature/kneifel1937/
+    text_de: Kneifel (1937), S. 251
+  kind: estate
+  when_de: 1845-1846
+  title_de: Die Kolonien bitten um die Kirche in Łazińsk
+  note_de: Łazińsk, Michalinów, Stara Huta und Emilienheim bitten (23. November 1845), das Filial nach Łazińsk zu verlegen, das ein gemauertes Bethaus hat; die Besitzerin von Trąbczyn, Michalina Miączyńska, schreibt am 10. Februar 1846, sie würde Getreide und Brennholz geben, wenn Łazińsk Kirche und Pastor hätte. Der Sitz bleibt in Zagórów.
+- date: '1851-01-19'
+  when: 19 January 1851
+  era: wlodzimierz
+  title: Michalina Miączyńska dies at Trąbczyn
+  note: The last of the Prusimskis, who regained Trąbczyn in 1807, dies at Trąbczyn; her son Włodzimierz Miączyński holds the estate after her.
+  sources:
+  - text: Żychliński (1891), p. 221
+    url: /literature/zychlinski1891/
+    text_de: Żychliński (1891), S. 221
+  kind: personal
+  when_de: 19. Januar 1851
+  title_de: Michalina Miączyńska stirbt in Trąbczyn
+  note_de: Die Letzte der Prusimskis, die Trąbczyn 1807 zurückerhielt, stirbt in Trąbczyn; ihr Sohn Włodzimierz Miączyński hat das Gut nach ihr.
+- date: '1856-12'
+  when: Christmas 1856
+  era: wlodzimierz
+  title: Zagórów gets a pastor of its own
+  note: After sixteen years as a filial of Grodziec, the Evangelical congregation of Zagórów, which takes in the Trąbczyn colonies, gets its own pastor, Wilhelm Winkler. Chodyła and Breyer give 1858.
+  sources:
+  - text: Kneifel (1937), p. 251
+    url: /literature/kneifel1937/
+    text_de: Kneifel (1937), S. 251
+  kind: estate
+  when_de: Weihnachten 1856
+  title_de: Zagórów bekommt einen eigenen Pastor
+  note_de: Nach sechzehn Jahren als Filial von Grodziec bekommt die evangelische Gemeinde Zagórów, zu der die Kolonien von Trąbczyn gehören, mit Wilhelm Winkler einen eigenen Pastor. Chodyła und Breyer nennen 1858.
 - date: '1860-10-19'
   when: 19 October 1860
   era: wlodzimierz
@@ -951,6 +1103,19 @@
   when_de: 6./18. Dezember 1867 und 10./22. August 1868
   title_de: Die Kolonisten von Łazińsk bitten Warschau um ihre Waldrechte
   note_de: Die Kolonisten bitten das Konstituierende Komitee in Warschau, die Rechte aus dem Privileg des Fürsten Hohenlohe von 1805 zu bestätigen — Weide im Studzienka-Revier, Streu und eine Lehmgrube —, die ihnen der Besitzer, wie sie schreiben, seit 1838 genommen habe, wobei er vor dem Kommissar falsche Zeugen stellte; drei Bittschriften nach Kalisch 1867 hatten keine Entscheidung gebracht.
+- date: '1878-05-08'
+  when: 8 May 1878
+  era: wlodzimierz
+  title: The foundation stone of the Evangelical church of Zagórów
+  note: Pastor Erdmann lays the foundation stone; the colonists raise 8,000 roubles, the ministry gives 3,000 and the town 110 trunks from its forest. The church is consecrated, by oral tradition, on the first Sunday of Advent 1882.
+  sources:
+  - text: Kneifel (1937), p. 253
+    url: /literature/kneifel1937/
+    text_de: Kneifel (1937), S. 253
+  kind: estate
+  when_de: 8. Mai 1878
+  title_de: Grundsteinlegung der evangelischen Kirche von Zagórów
+  note_de: Pastor Erdmann legt den Grundstein; die Kolonisten bringen 8.000 Rubel auf, das Ministerium gibt 3.000 und die Stadt 110 Stämme aus ihrem Wald. Geweiht wird die Kirche nach mündlicher Überlieferung am ersten Advent 1882.
 - date: '1882'
   when: '1882'
   era: wlodzimierz
@@ -1034,3 +1199,29 @@
   when_de: 1. April 1940
   title_de: Die Gemeinde Trąbczyn wird zum Amtsbezirk Drommin
   note_de: Die deutsche Besatzung benennt die Landgemeinde um — vorläufig von November 1939, bestätigt am 18. Mai 1943 — und verwaltet sie von einem Amtskommissar in Grabina aus.
+- date: '1940-07'
+  when: July 1940
+  era: twentieth-century
+  title: A ghetto in Zagórów
+  note: 'The Germans make an open ghetto in Zagórów, where about 630 Jews lived in 1939, and resettle Jews of the Konin district into it: about 2,170 people, nearly three quarters of them refugees without means.'
+  sources:
+  - text: Encyclopedia of Camps and Ghettos (2012), p. 120
+    url: /literature/dean2012warthegau/
+    text_de: Encyclopedia of Camps and Ghettos (2012), S. 120
+  kind: war
+  when_de: Juli 1940
+  title_de: Ein Ghetto in Zagórów
+  note_de: 'Die Deutschen richten in Zagórów, wo 1939 etwa 630 Juden lebten, ein offenes Ghetto ein und siedeln Juden des Kreises Konin dorthin um: etwa 2.170 Menschen, fast drei Viertel davon mittellose Flüchtlinge.'
+- date: '1941-09'
+  when: September 1941
+  era: twentieth-century
+  title: The Jews of Zagórów are murdered
+  note: In late September 1941 the inhabitants of the ghetto, with Jews brought from Konin and the smaller ghettos, up to 3,000 people, are taken by truck to the forest of Kazimierz Biskupi and murdered by an SS unit.
+  sources:
+  - text: Encyclopedia of Camps and Ghettos (2012), p. 121
+    url: /literature/dean2012warthegau/
+    text_de: Encyclopedia of Camps and Ghettos (2012), S. 121
+  kind: war
+  when_de: September 1941
+  title_de: Die Juden von Zagórów werden ermordet
+  note_de: Ende September 1941 werden die Bewohner des Ghettos, mit den aus Konin und den kleineren Ghettos gebrachten Juden bis zu 3.000 Menschen, mit Lastwagen in den Wald von Kazimierz Biskupi gebracht und von einer SS-Einheit ermordet.
