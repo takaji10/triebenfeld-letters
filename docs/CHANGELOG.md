@@ -6614,6 +6614,11 @@ sources-icon.html`).
 - `map_pages.py`: the "over OpenStreetMap" link only where the map's annotation exists. `mobile_check.py`: finds npm on Windows (npm.cmd). All seven pages fit at 390, 360 and 320 px.
 - Forms that differ from the lettering (t927) and five new places (t928) put to the editor.
 
+## 2026-11-28 - Wąsicki's Poznań table transcribed; proposals on the second set of books
+
+- The table of Wąsicki (1953), pp. 162-167, read blind by two readers and settled into `literature/wasicki1953/intake/poznan_table.xlsx` for the editor's review (t919 closed, t930); the rows do not add up to the printed totals, flagged, not corrected.
+- Proposals from the documents (t923 closed): who held Trąbczyn 1807-1879 (t931), K. G. von Weigel = Carl Gottlieb, the son and partner of Carl Ferdinand (t932, from the Witów agreement of 1803 and the 1860 summons), Wieniec (t933), Świątniki (t934).
+
 ## 2026-11-28 - "Borwiezer Holland" is Borowiec
 
 - The editor identified the teacher Samuel Adolph's home in the contract of 1820 (APP 53/968/0/-/782) as the nearby colony of Borowiec; spelled after Chodyła's Borowieckie Stare and Nowe Olędry of the Grodziec estate (Breyer: "Borowetzer Gemeine" beside "Grontzer Holland"). The holding's page names it; the transcription keeps "Borwiezer Holland".

@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-67 open: 16 question, 14 decision, 14 task, 15 claude, 8 waiting.
+70 open: 17 question, 18 decision, 14 task, 13 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -104,30 +104,74 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Breyer (1938)](/literature/breyer1938/), [APŁ 39/98/0/-/6603](/sources/apl399806603/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
 
-- [ ] **Transcribe Wąsicki's Poznań table into a spreadsheet for you** (`t919-transcribe-wasicki-s-poznan`, claude). You asked (2026-11-27) for the table on pp. 162-167 of Wąsicki (1953), now only a
-      picture, to be transcribed, carefully, because vertical braces show a figure
-      shared by two rows. Claude is to transcribe it into a spreadsheet that marks each
-      shared figure, for you to review; only after your review does it go on the work's
-      page as a table. The link from pp. 174-176 to the lease of 1806 is made
-      separately.
+- [ ] **Review the transcription of Wąsicki's Poznań table (pp. 162-167)** (`t930-review-wasicki-table`, question). The table of the colonies of the Poznań department up to 1804 is transcribed for you in
+      the spreadsheet literature/wasicki1953/intake/poznan_table.xlsx (98 rows over six
+      pages). A figure that a brace shares between rows stands once, in merged and
+      shaded cells. Two readers read it blind and differed in only 7 of 1764 cells. But
+      the rows do not add up to the printed totals, while the totals agree with each
+      other (their land columns make the 524 families). The misfits sit mostly in the
+      Ciążyń office on p. 162: Nowe Gałęzewo's 35 and a lone 52 in the 2-3 łany column,
+      and Kleszczewo with no land figures. The sheet "Totals check" lists them; the
+      figures are as printed, not corrected. Once you are content, the table goes on the
+      work's page in place of the pictures.
+      Options: It is right; put it on the page as a table / I have corrected the spreadsheet (I will hand it back) / Keep the pictures; do not show the table
       Concerns: [Wąsicki (1953)](/literature/wasicki1953/)
+
+- [ ] **Who held Trąbczyn between 1807 and 1879: what should the edition say?** (`t931-who-held-trabczyn-1809-1879`, decision). Żychliński (1891) says Michalina made her estates over to her husband Stanisław
+      Miączyński in 1809, that he passed Trąbczyn to their son Mieczysław, and that
+      Włodzimierz bought it from Mieczysław. The edition says Michalina held it until
+      her death in 1851 and Włodzimierz after her. The documents: the 1860 summons
+      (53/968/0/-/783) names Michalina as the owner in the lawsuit with Weigel decided
+      on 7 July 1826 and in her agreement with the Hollanders of 21 December 1828; the
+      Prussian file on Weigel's claim (III. HA MdA, III. Nr. 12367) still treats the
+      claim as against her in 1828-1832; Włodzimierz is the owner in 1860. No document
+      of 1833-1859 names the owner. Proposal: say what the documents show (Michalina
+      from 1807 to at least 1832, Włodzimierz by 1860), give Żychliński's line through
+      Mieczysław as his account, and drop "until 1851" unless a document gives it.
+      Options: As proposed / Keep the edition as it is (Michalina to 1851, then Włodzimierz) / Follow Żychliński
+      Concerns: [53/968/0/-/783](/sources/app539680783/), [III. HA MdA, III. Nr. 12367](/sources/iiihamdaiiinr12367/), [Żychliński (1891)](/literature/zychlinski1891/)
+      Full discussion: NEEDS_CONFIRMATION, "The literature".
+
+- [ ] **K. G. von Weigel is Carl Gottlieb, the banker's son and partner. One person entry or two?** (`t932-weigel-father-and-son`, decision). The documents settle the question you left open. The agreement of 26 April 1803 over
+      Witów (Oe 1 Bü 14526, document 2) is signed by "Carl Gottlieb Weigel, im Nahmen
+      und als Compagnon seines Vaters Carl Ferdinand Weigel": Carl Gottlieb is the son
+      and partner of the Breslau banker Carl Ferdinand, the "Weigel und Sohn" of the
+      letters. Gottlieb is Bogumił in Polish, so Karwowski's Karol Bogumił Weygel, who
+      bought the Zagórów estates in 1827, and Breyer's K. G. von Weigel of Hennersdorf,
+      owner from 1828, are Carl Gottlieb. The 1860 summons (53/968/0/-/783) agrees: the
+      lawsuit against Michalina decided on 7 July 1826 was brought by "Bogumił Karol
+      Wejgel". The person entry "Weigel, Carl Ferdinand" now covers the firm, father and
+      son alike.
+      Options: Two entries: Carl Ferdinand, and Carl Gottlieb (the buyer of 1827 and claimant of 1826-1832) / One entry for the firm, its bio naming both / Leave the entry as it is
+      Concerns: [Weigel](/people/weigel/), [Oe 1 Bü 14526](/sources/oe1bu14526/), [Karwowski (1900)](/literature/karwowski1900/)
+      Full discussion: NEEDS_CONFIRMATION, "The literature".
+
+- [ ] **Is the Miączyńskis' Wieniec the Prince's Wieniec by Brześć Kujawski?** (`t933-wieniec-identification`, decision). Żychliński (1891) has Mieczysław Miączyński "already holding Wieniec in the Kingdom of
+      Poland", beside Brzezie. The documents name the Prince's Wieniec: one of the
+      sixteen former church villages granted in June 1797 (Oe 1 Bü 14525), the seat the
+      Bishop of Cujavia was still living in, with its appurtenances Konty, Szedlemin,
+      Bątkowo and Karczyn, all by Brześć Kujawski, where Brzezie also lies. Proposal:
+      accept the identification as a place (the same Wieniec), without saying how it
+      came to the Miączyńskis: no document shows that.
+      Options: As proposed / Not the same place / Leave it open
+      Concerns: [Oe 1 Bü 14525](/sources/oe1bu14525/), [Żychliński (1891)](/literature/zychlinski1891/)
+      Full discussion: NEEDS_CONFIRMATION, "The literature".
+
+- [ ] **Is Breyer's Świątniki the Świątniki by Zagórów?** (`t934-swiatniki-identification`, decision). Breyer (1938, p. 10) names Świątniki ("church servants") among the villages laid out for
+      special duties of the Ląd monastery. The edition's Świątniki, east of Zagórów, is
+      the village of the sanctuarii the Kodeks grants to Ląd with Rzgów in 1261 and
+      1280, and one of the former church villages granted to the Prince in 1797 with
+      Zagórów; Breyer himself (p. 21) names it among the Zagórów villages. Proposal:
+      accept the identification.
+      Options: As proposed / Leave it open
+      Concerns: [Breyer (1938)](/literature/breyer1938/), [Świątniki](/places/swiatniki/)
+      Full discussion: NEEDS_CONFIRMATION, "The literature".
 
 - [ ] **Propose timeline events from the books, for you to choose** (`t922-propose-timeline-events-from`, claude). You said yes (2026-11-27) to timeline events drawn from the books, selectively, and
       asked Claude to propose them since you do not know what should go in. Claude is to
       list the dated events in the literature that the documents do not already give,
       each with its passage and why it matters, and hand them to you as a list to choose
       from.
-
-- [ ] **Propose rulings on what remains from the second set of books** (`t923-propose-rulings-on-the`, claude). You asked (2026-11-27) for proposals on the questions left from the second set of books:
-      who held Trąbczyn between 1809 and 1879 (Żychliński's line through Stanisław and
-      Mieczysław against the edition's Michalina to 1851, then Włodzimierz); whether K.
-      G. von Weigel of Hennersdorf, owner of Zagórów from 1828 (whom you ruled the same
-      man as Karwowski's Karol Bogumił Weygel), is the banker Carl Ferdinand Weigel; and
-      Claude's identifications of Wieniec and Świątniki. Claude is to look in the
-      documents first and give each a proposal with its grounds, as items you can
-      answer.
-      Concerns: [Weigel](/people/weigel/), [Breyer (1938)](/literature/breyer1938/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
 
 - [ ] **Allow Seidel's notes onto their printed pages?** (`t920-add-seidel-s-notes`, decision). Seidel's 168 notes are in the edition: your files carry them as footnotes at the end,
       and they have been in the edition's copy since October (its notes wrongly said

@@ -1006,7 +1006,10 @@ read, translate and summarise.
     to his son Mieczysław before 1845, and Włodzimierz bought it from
     Mieczysław. The edition (era `wlodzimierz`, the bios of `prusimska` and
     `miaczynski-wlodzimierz`) has Michalina hold it until 1851 and
-    Włodzimierz after her.
+    Włodzimierz after her. **Proposal (2026-11-28, t931)**: the documents
+    show Michalina as owner in 1826 and 1828 (the 1860 summons) and the
+    claim against her in 1828-1832 (Nr. 12367), Włodzimierz by 1860; none
+    of 1833-1859 names the owner. Say that, with Żychliński's line as his.
   - **Włodzimierz's death**: 18 December 1879 in Żychliński (1891, p. 222),
     20 December in the editor's ruling of 2026-10-15. The editor's date
     stands until they say otherwise. A period witness has since come in:
@@ -1022,6 +1025,9 @@ read, translate and summarise.
     that Stanisław and Mieczysław Miączyński held (Żychliński 1891) is the
     church estate by Brześć Kujawski the Prince was granted in 1797;
     Breyer's Świątniki (1938, p. 10) is the Ląd monastery's service village.
+    Put to the editor with the documents' grounds (2026-11-28, t933, t934):
+    the Prince's Wieniec of 1797 has the appurtenances Konty, Szedlemin,
+    Bątkowo and Karczyn by Brześć Kujawski (Oe 1 Bü 14525).
     Settled (the editor, 2026-10-20: "Paul Prusiński is indeed Paweł
     Prusimski"): Breyer's "Paul von Kolno-Prusiński", who founded Łazińsk
     Holland in 1746 (Breyer 1935, p. 41), is Paweł Prusimski the
@@ -1233,8 +1239,11 @@ read, translate and summarise.
     initial "G[ottfried]", where Bogumił is usually the Polish form of
     Gottlieb). Still open: whether he is the letters' Carl Ferdinand
     Weigel or his son ("Weigel und Sohn"); the given names differ from Carl
-    Ferdinand's. Claude is to propose (to-do t923); ruled out in the index
-    until then.
+    Ferdinand's. **Claude's proposal (2026-11-28, to-do t932)**: the son,
+    Carl Gottlieb, who signs the Witów agreement of 26 April 1803 "im
+    Nahmen und als Compagnon seines Vaters Carl Ferdinand Weigel" (Oe 1 Bü
+    14526, doc. 2); the 1860 summons names the claimant of 1826 "Bogumił
+    Karol Wejgel". Ruled out in the index until the editor rules.
   **Janocki (1779)** (`janocki1779`, added and published 2026-10-21;
   `literature/janocki1779/notes.md`): the entry "Stanislaus Lochowski"
   (LXXVII, printed pp. 159-160) of the *Ianociana*, a sub-item attached to

@@ -113,3 +113,20 @@ Kept from the work's account, which said it on the page until the voice review o
 > Its "bourgeois historians" and citations of Marx are the language of 1953;
 > its own sources are the Prussian administration's. The villages named:
 > Ludwigslust, Emilienheim, Święcia, the Wrąbczyn colony and others.
+
+## The Poznań table transcribed (2026-11-28, to-do t919)
+
+The table of pp. 162-167 (the colonies of the Poznań department up to 1804) is
+transcribed for the editor's review, not yet on the page: `intake/poznan_table.py`
+writes `intake/poznan_table.csv` (the settled reading) and `intake/poznan_table.xlsx`
+(the editor's sheet; a figure a brace shares between rows stands once, in merged
+cells). Two Sonnet readers read the six pages blind from the PDF's own images
+(`intake/table_reading_2026-11-28/`); they differed in 7 of 1764 cells, settled on
+the page. The fourth morgi column reads "15-20" (there is no 10-15 column); the
+braces join the persons column, and the area and land figures stand centred on the
+same groups. **The rows do not add up to the printed totals**, while the totals
+agree with each other (the land columns make the 524 families): the misfits sit
+mostly on p. 162 (Nowe Gałęzewo's 35 against its 25 families, a lone 52 in the 2-3
+łany column, Kleszczewo with no land figures). The figures are kept as printed; the
+check is the sheet's second tab (t930).
+

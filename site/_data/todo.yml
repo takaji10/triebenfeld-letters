@@ -187,22 +187,123 @@ groups:
     note: ''
     editor_note: ''
     h: 130217c8
-  - id: t919-transcribe-wasicki-s-poznan
-    title: Transcribe Wąsicki's Poznań table into a spreadsheet for you
-    kind: claude
-    text: You asked (2026-11-27) for the table on pp. 162-167 of Wąsicki (1953), now only a picture, to
-      be transcribed, carefully, because vertical braces show a figure shared by two rows. Claude is to
-      transcribe it into a spreadsheet that marks each shared figure, for you to review; only after your
-      review does it go on the work's page as a table. The link from pp. 174-176 to the lease of 1806
-      is made separately.
-    options: []
+  - id: t930-review-wasicki-table
+    title: Review the transcription of Wąsicki's Poznań table (pp. 162-167)
+    kind: question
+    text: 'The table of the colonies of the Poznań department up to 1804 is transcribed for you in the
+      spreadsheet literature/wasicki1953/intake/poznan_table.xlsx (98 rows over six pages). A figure that
+      a brace shares between rows stands once, in merged and shaded cells. Two readers read it blind and
+      differed in only 7 of 1764 cells. But the rows do not add up to the printed totals, while the totals
+      agree with each other (their land columns make the 524 families). The misfits sit mostly in the
+      Ciążyń office on p. 162: Nowe Gałęzewo''s 35 and a lone 52 in the 2-3 łany column, and Kleszczewo
+      with no land figures. The sheet "Totals check" lists them; the figures are as printed, not corrected.
+      Once you are content, the table goes on the work''s page in place of the pictures.'
+    options:
+    - It is right; put it on the page as a table
+    - I have corrected the spreadsheet (I will hand it back)
+    - Keep the pictures; do not show the table
     links:
     - label: Wąsicki (1953)
       href: /literature/wasicki1953/
     nc: ''
     note: ''
     editor_note: ''
-    h: 23a5e94f
+    h: 0a84de79
+  - id: t931-who-held-trabczyn-1809-1879
+    title: 'Who held Trąbczyn between 1807 and 1879: what should the edition say?'
+    kind: decision
+    text: 'Żychliński (1891) says Michalina made her estates over to her husband Stanisław Miączyński
+      in 1809, that he passed Trąbczyn to their son Mieczysław, and that Włodzimierz bought it from Mieczysław.
+      The edition says Michalina held it until her death in 1851 and Włodzimierz after her. The documents:
+      the 1860 summons (53/968/0/-/783) names Michalina as the owner in the lawsuit with Weigel decided
+      on 7 July 1826 and in her agreement with the Hollanders of 21 December 1828; the Prussian file on
+      Weigel''s claim (III. HA MdA, III. Nr. 12367) still treats the claim as against her in 1828-1832;
+      Włodzimierz is the owner in 1860. No document of 1833-1859 names the owner. Proposal: say what the
+      documents show (Michalina from 1807 to at least 1832, Włodzimierz by 1860), give Żychliński''s line
+      through Mieczysław as his account, and drop "until 1851" unless a document gives it.'
+    options:
+    - As proposed
+    - Keep the edition as it is (Michalina to 1851, then Włodzimierz)
+    - Follow Żychliński
+    links:
+    - label: 53/968/0/-/783
+      href: /sources/app539680783/
+    - label: III. HA MdA, III. Nr. 12367
+      href: /sources/iiihamdaiiinr12367/
+    - label: Żychliński (1891)
+      href: /literature/zychlinski1891/
+    nc: The literature
+    note: ''
+    editor_note: ''
+    h: c1dce654
+  - id: t932-weigel-father-and-son
+    title: K. G. von Weigel is Carl Gottlieb, the banker's son and partner. One person entry or two?
+    kind: decision
+    text: 'The documents settle the question you left open. The agreement of 26 April 1803 over Witów
+      (Oe 1 Bü 14526, document 2) is signed by "Carl Gottlieb Weigel, im Nahmen und als Compagnon seines
+      Vaters Carl Ferdinand Weigel": Carl Gottlieb is the son and partner of the Breslau banker Carl Ferdinand,
+      the "Weigel und Sohn" of the letters. Gottlieb is Bogumił in Polish, so Karwowski''s Karol Bogumił
+      Weygel, who bought the Zagórów estates in 1827, and Breyer''s K. G. von Weigel of Hennersdorf, owner
+      from 1828, are Carl Gottlieb. The 1860 summons (53/968/0/-/783) agrees: the lawsuit against Michalina
+      decided on 7 July 1826 was brought by "Bogumił Karol Wejgel". The person entry "Weigel, Carl Ferdinand"
+      now covers the firm, father and son alike.'
+    options:
+    - 'Two entries: Carl Ferdinand, and Carl Gottlieb (the buyer of 1827 and claimant of 1826-1832)'
+    - One entry for the firm, its bio naming both
+    - Leave the entry as it is
+    links:
+    - label: Weigel
+      href: /people/weigel/
+    - label: Oe 1 Bü 14526
+      href: /sources/oe1bu14526/
+    - label: Karwowski (1900)
+      href: /literature/karwowski1900/
+    nc: The literature
+    note: ''
+    editor_note: ''
+    h: 85eb49b9
+  - id: t933-wieniec-identification
+    title: Is the Miączyńskis' Wieniec the Prince's Wieniec by Brześć Kujawski?
+    kind: decision
+    text: 'Żychliński (1891) has Mieczysław Miączyński "already holding Wieniec in the Kingdom of Poland",
+      beside Brzezie. The documents name the Prince''s Wieniec: one of the sixteen former church villages
+      granted in June 1797 (Oe 1 Bü 14525), the seat the Bishop of Cujavia was still living in, with its
+      appurtenances Konty, Szedlemin, Bątkowo and Karczyn, all by Brześć Kujawski, where Brzezie also
+      lies. Proposal: accept the identification as a place (the same Wieniec), without saying how it came
+      to the Miączyńskis: no document shows that.'
+    options:
+    - As proposed
+    - Not the same place
+    - Leave it open
+    links:
+    - label: Oe 1 Bü 14525
+      href: /sources/oe1bu14525/
+    - label: Żychliński (1891)
+      href: /literature/zychlinski1891/
+    nc: The literature
+    note: ''
+    editor_note: ''
+    h: b8be5ad8
+  - id: t934-swiatniki-identification
+    title: Is Breyer's Świątniki the Świątniki by Zagórów?
+    kind: decision
+    text: 'Breyer (1938, p. 10) names Świątniki ("church servants") among the villages laid out for special
+      duties of the Ląd monastery. The edition''s Świątniki, east of Zagórów, is the village of the sanctuarii
+      the Kodeks grants to Ląd with Rzgów in 1261 and 1280, and one of the former church villages granted
+      to the Prince in 1797 with Zagórów; Breyer himself (p. 21) names it among the Zagórów villages.
+      Proposal: accept the identification.'
+    options:
+    - As proposed
+    - Leave it open
+    links:
+    - label: Breyer (1938)
+      href: /literature/breyer1938/
+    - label: Świątniki
+      href: /places/swiatniki/
+    nc: The literature
+    note: ''
+    editor_note: ''
+    h: b4e54ce8
   - id: t922-propose-timeline-events-from
     title: Propose timeline events from the books, for you to choose
     kind: claude
@@ -216,25 +317,6 @@ groups:
     note: ''
     editor_note: ''
     h: 568e2083
-  - id: t923-propose-rulings-on-the
-    title: Propose rulings on what remains from the second set of books
-    kind: claude
-    text: 'You asked (2026-11-27) for proposals on the questions left from the second set of books: who
-      held Trąbczyn between 1809 and 1879 (Żychliński''s line through Stanisław and Mieczysław against
-      the edition''s Michalina to 1851, then Włodzimierz); whether K. G. von Weigel of Hennersdorf, owner
-      of Zagórów from 1828 (whom you ruled the same man as Karwowski''s Karol Bogumił Weygel), is the
-      banker Carl Ferdinand Weigel; and Claude''s identifications of Wieniec and Świątniki. Claude is
-      to look in the documents first and give each a proposal with its grounds, as items you can answer.'
-    options: []
-    links:
-    - label: Weigel
-      href: /people/weigel/
-    - label: Breyer (1938)
-      href: /literature/breyer1938/
-    nc: The literature
-    note: ''
-    editor_note: ''
-    h: 86952e6a
   - id: t920-add-seidel-s-notes
     title: Allow Seidel's notes onto their printed pages?
     kind: decision
@@ -1270,9 +1352,9 @@ groups:
     editor_note: ''
     h: b1489c72
 counts:
-  question: 16
-  decision: 14
+  question: 17
+  decision: 18
   task: 14
-  claude: 15
+  claude: 13
   waiting: 8
-total: 67
+total: 70

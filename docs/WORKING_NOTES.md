@@ -5719,3 +5719,14 @@ things learned while measuring it:
   shell does not find `npm.cmd` (FileNotFoundError, though `which npm`
   succeeds); the script now calls `shutil.which("npm")`. The puppeteer install in
   the system temp had been cleared, so the check reinstalled it.
+- **Two readers agreeing on a printed table does not prove the print adds up**
+  (Wąsicki's Poznań table, 2026-11-28: 7 of 1764 cells differed, yet the rows
+  miss the printed totals by 77 in one column). Always sum the columns against
+  the totals row and each row's parts against its whole (here the land figures
+  against the families, vacant places included); report a misfit with its place,
+  keep the figures as printed.
+- **The documents can answer a question the books leave open.** K. G. von Weigel
+  of Hennersdorf was settled from two documents already in the edition (the
+  Witów agreement of 1803, signed by Carl Gottlieb "als Compagnon seines Vaters
+  Carl Ferdinand", and the 1860 summons's "Bogumił Karol Wejgel"): grep the
+  corpus and the English for the given names before calling a person unknown.
