@@ -83,12 +83,16 @@ ROWS = [
 ]
 
 DROP_NOTES = {
+    '9': 'on "Bonorae" as a slip; the page has "Bonorum" (the editor, 2026-11-29)',
+    '11': 'on "Tribunalibus" as unusual; the page has "Tribunalitii" (the editor, 2026-11-29)',
     '5': 'on "jurevicentis"; the scan has "jurevincentis"',
     '19': 'on "per acta nomine impugnante" as a formal challenge; the scan has "peracta nemine impugnante", no one contesting',
     '21': 'on "inpensitque" as an unusual form; the scan has "injunxitque"',
     '22': 'on "in supra seu Borra" as a correction by the clerk; the scan has "in sylva seu Borra"',
 }
 FIXES = [
+    ('Maci Klinczpor, Brudzewski the shepherd, Antoni Pisarz', 'Maciej Klinczpor the shepherd, Brudzewski, Antoni Pisarz',
+     'the comma stands after "owczarz" (the editor, 2026-11-29, on the spot sheet of Konin Gr.142)'),
     ('Which delivery of possession, therefore — the delivery having been formally challenged by name through the records, '
      'and with the inventory having been drawn up — left the same Right Honourable Chełmski',
      'Which delivery of possession having thus been completed, no one contesting it, and the inventory having been drawn '

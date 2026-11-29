@@ -454,16 +454,19 @@ people:
         url: /documents/app536046/2/
       - text: 53/17/0/-/Konin Gr.117, document 4
         url: /documents/app53170koningr117/4/
-    - text: 'In November 1771 he had the Lusnia wood, with the Olęder settlement Prusimski had founded
-        in it, delivered into his possession, and the two sides raided the wood and its tavern for the
-        next two years. The parliament''s commission of 1775 went against him: its decree found Prusimski''s
-        line the better and condemned him to two weeks in the tower at Konin and 8,000 złoty, for encroachments,
+    - text: 'In November 1771 he had the Lusnia wood, with the Olęder settlement founded in it, delivered
+        into his possession, and the two sides raided the wood and its tavern for the next two years.
+        The parliament''s commission of 1775 went against him: its decree found Prusimski''s line the
+        better and condemned him to two weeks in the tower at Konin and 8,000 złoty, for encroachments,
         for burning the inn on the highway and for a shot fired at a nobleman. In 1782 the Crown Tribunal
         fixed the boundary for good and ordered the Lusnia settlers returned to Prusimski.'
-      source: app53150kaliszgr414-1; app53170koningr115-7; app53170koningr145-1; app53170koningr153-1
+      source: app53150kaliszgr414-1; app53170koningr142-1; app53170koningr115-7; app53170koningr145-1;
+        app53170koningr153-1
       sources_en:
       - text: 53/15/0/-/Kalisz Gr.414, document 1
         url: /documents/app53150kaliszgr414/1/
+      - text: 53/17/0/-/Konin Gr.142, document 1
+        url: /documents/app53170koningr142/1/
       - text: 53/17/0/-/Konin Gr.115, document 7
         url: /documents/app53170koningr115/7/
       - text: 53/17/0/-/Konin Gr.145, document 1
@@ -2101,10 +2104,14 @@ people:
         Olęder settlers on the Trąbczyn estate. Bogusław Celmer is one of the twelve settlers of the Lusnia
         wood named in 1771, when the settlement founded there "not very long ago" was handed over to Stanisław
         Chełmski of Łukom.
-      source: app53150kaliszgr414-1
+      source: app53150kaliszgr414-1; app53170koningr142-1; app53170koningr142-2
       sources_en:
       - text: 53/15/0/-/Kalisz Gr.414, document 1
         url: /documents/app53150kaliszgr414/1/
+      - text: 53/17/0/-/Konin Gr.142, document 1
+        url: /documents/app53170koningr142/1/
+      - text: 53/17/0/-/Konin Gr.142, document 2
+        url: /documents/app53170koningr142/2/
     - text: 'In October 1860 Count Włodzimierz Miączyński summoned 97 colonists of the Staro- and Nowo-Łazińska
         colonies over their pasture and wood-gathering in his forest; among them were Henryk Zelmer, Anna
         Elżbieta, the widow of Daniel Zelmer, with her five children, August Zelmer and Michał Zelmer.

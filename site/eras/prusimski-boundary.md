@@ -39,7 +39,7 @@ settlers in the Trąbczyn woods, with their fields and meadows
 The wood called Lusnia — pine, with an Olęder settlement lately founded in it, a tavern
 and twelve settlers — changed hands by force of decree in 1771: Stanisław Chełmski, who
 had won before the Crown Tribunal, the kingdom's highest court, is put in possession of it by a court officer, and the settlers are
-ordered to obey him ([the delivery]({{ '/documents/app53150kaliszgr414/1/' | relative_url }})).
+ordered to obey him ([the delivery]({{ '/documents/app53150kaliszgr414/1/' | relative_url }}); [the copies entered at Konin]({{ '/documents/app53170koningr142/1/' | relative_url }})).
 Six weeks later his own messenger reports the dam of a pond on the disputed ground dug through and the fish let out,
 loopholes cut in the tavern's walls and its windows shot to pieces — the work, he says,
 of more than thirty Trąbczyn subjects in Prusimski's presence

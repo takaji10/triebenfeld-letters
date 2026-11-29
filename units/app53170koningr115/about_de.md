@@ -2,7 +2,7 @@ Zwischen 1768 und 1773 wurde der Streit zwischen Antoni Prusimski aus Trąbczyn 
 
 ### Historischer Hintergrund
 
-Der Wald Lusnia lag auf dem Grund, den Trąbczyn und Łukom beide beanspruchten, und Prusimski hatte darin Olęder-Bauern angesiedelt, mit einem Wirtshaus. Im November 1771 ließ sich Chełmski, gestützt auf Versäumnisurteile, in den Besitz des Waldes und seiner zwölf Siedler einweisen: [[unit:app53150kaliszgr414]]. Prusimski nahm das nicht hin. Über ein Jahr lang gebrauchte jede Seite im Gelände Gewalt und schickte dann einen Gerichtsboten, der den Schaden besichtigte und in Konin meldete. Die Kommission von 1775 vernahm beeidete Zeugen zu eben diesen Vorfällen, stellte fest, dass Chełmski das Wirtshaus mit Bewaffneten überfallen hatte, und sprach den Wald Prusimski zu: [[unit:app53170koningr145]]. Die Berichte hier sind ihrer Art nach einseitig: Jeder sagt, was eine Partei einen Boten zu sehen bat. <!-- context -->
+Der Wald Lusnia lag auf dem Grund, den Trąbczyn und Łukom beide beanspruchten, und ein Onkel Prusimskis hatte darin Olęder-Bauern angesiedelt; es gab ein Wirtshaus. Im November 1771 ließ sich Chełmski, gestützt auf Versäumnisurteile, in den Besitz des Waldes und seiner zwölf Siedler einweisen: [[unit:app53150kaliszgr414]]. Prusimski nahm das nicht hin. Über ein Jahr lang gebrauchte jede Seite im Gelände Gewalt und schickte dann einen Gerichtsboten, der den Schaden besichtigte und in Konin meldete. Die Kommission von 1775 vernahm beeidete Zeugen zu eben diesen Vorfällen, stellte fest, dass Chełmski das Wirtshaus mit Bewaffneten überfallen hatte, und sprach den Wald Prusimski zu: [[unit:app53170koningr145]]. Die Berichte hier sind ihrer Art nach einseitig: Jeder sagt, was eine Partei einen Boten zu sehen bat. <!-- context -->
 
 Der Band gehört zum Bestand „Księgi sądu i urzędu grodzkiego w Koninie“ des Archivs, den Büchern des Burggerichts und des Burgamts Konin. Dieses Buch ist ein flüchtig geführtes Register: Jeder Tag, an dem das Amt saß, hat eine Zeile, die mit „Actum in Conin“ beginnt, und darunter kurze Einträge, jeder überschrieben mit dem Namen der Partei und der Art des Eintrags. Viele sind einzeilige Vermerke, dass ein Schriftstück vorgelegt wurde und bei den vorgelegten Papieren liegt. <!-- context -->
 
@@ -24,4 +24,4 @@ Der Band gehört zum Bestand „Księgi sądu i urzędu grodzkiego w Koninie“ 
 
 ### Verwandte Bestände
 
-Die Besitzeinweisung von 1771: [[unit:app53150kaliszgr414]]. Die Berichte von 1767 über den Damm: [[unit:app53170koningr114]]. Das Dekret von 1775, das über diese Vorfälle urteilte: [[unit:app53170koningr145]]. <!-- context -->
+Die Besitzeinweisung von 1771, in den in Konin und in Kalisz vorgelegten Exemplaren: [[unit:app53170koningr142]], [[unit:app53150kaliszgr414]]. Die Berichte von 1767 über den Damm: [[unit:app53170koningr114]]. Das Dekret von 1775, das über diese Vorfälle urteilte: [[unit:app53170koningr145]]. <!-- context -->

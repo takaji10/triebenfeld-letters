@@ -156,8 +156,8 @@ agad11740273-4:
       key: '322'
     work: rostworowski1918
 app53150kaliszgr414-1:
-- de: 'Chodyła (2015) sagt, 1771 sei ein Teil des Gutes Trąbczyn mit der „unlängst“ im Wald Luśnie gegründeten Olęder-Siedlung durch gerichtliche Vollstreckung an Stanisław Chełmski von Łukomia übergeben worden, und sie habe damals zwölf Olęder und einen Schäfer gehabt. Die Urkunde vom 4. November 1771 (Kalisz Gr.414) übergibt Chełmski den Wald „Luśnię“ und die „ufundowane niezbyt dawnym czasem“ Olędry, eine Schenke mit neuem Stall ohne Wirt und zwölf Personen mit Namen, darunter den Schäfer Brudzewski: Michał Kinos, Chenryk Bedka, Jan und Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Antoni Pisarz und Wawrzyń Welner.'
-  en: 'Chodyła (2015) says that in 1771 a part of the Trąbczyn estate, with the Olęder settlement founded "not very long ago" in the wood Luśnie, was handed over to Stanisław Chełmski of Łukomia by a court''s execution, and that it then had twelve Olęders with a shepherd. The act of 4 November 1771 (Kalisz Gr.414) hands over to Chełmski the wood "Luśnię" and the Olędry "ufundowane niezbyt dawnym czasem", an inn with a new stable but no host, and twelve people by name, the shepherd Brudzewski among them: Michał Kinos, Chenryk Bedka, Jan and Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Antoni Pisarz and Wawrzyń Welner.'
+- de: 'Chodyła (2015) sagt, 1771 sei ein Teil des Gutes Trąbczyn mit der „unlängst“ im Wald Luśnie gegründeten Olęder-Siedlung durch gerichtliche Vollstreckung an Stanisław Chełmski von Łukomia übergeben worden, und sie habe damals zwölf Olęder und einen Schäfer gehabt. Die Urkunde vom 4. November 1771 (Kalisz Gr.414) übergibt Chełmski den Wald „Luśnię“ und die „ufundowane niezbyt dawnym czasem“ Olędry, eine Schenke mit neuem Stall ohne Wirt und zwölf Personen mit Namen, darunter den Schäfer Klinczpor: Michał Kinos, Chenryk Bedka, Jan und Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Brudzewski, Antoni Pisarz und Wawrzyń Welner. Die beiden Exemplare, die das Buch zuerst anführt (Konin Gr.142, Blatt 105a bis 105d), wurden am 2. Dezember 1771 dem Amt Konin vorgelegt, nicht am 1. Dezember, wie das Buch schreibt.'
+  en: 'Chodyła (2015) says that in 1771 a part of the Trąbczyn estate, with the Olęder settlement founded "not very long ago" in the wood Luśnie, was handed over to Stanisław Chełmski of Łukomia by a court''s execution, and that it then had twelve Olęders with a shepherd. The act of 4 November 1771 (Kalisz Gr.414) hands over to Chełmski the wood "Luśnię" and the Olędry "ufundowane niezbyt dawnym czasem", an inn with a new stable but no host, and twelve people by name, the shepherd Klinczpor among them: Michał Kinos, Chenryk Bedka, Jan and Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Brudzewski, Antoni Pisarz and Wawrzyń Welner. The two copies that the book cites first (Konin Gr.142, leaves 105a to 105d) were brought to the Konin office on 2 December 1771, not on 1 December as the book has it.'
   id: chodyla2015-tradition-1771
   works:
   - cite: Chodyła (2015)
@@ -252,6 +252,40 @@ app53170koningr136-1:
     - de: S. 84
       en: p. 84
       key: '84'
+    work: chodyla2015
+app53170koningr142-1:
+- de: 'Chodyła (2015) sagt, 1771 sei ein Teil des Gutes Trąbczyn mit der „unlängst“ im Wald Luśnie gegründeten Olęder-Siedlung durch gerichtliche Vollstreckung an Stanisław Chełmski von Łukomia übergeben worden, und sie habe damals zwölf Olęder und einen Schäfer gehabt. Die Urkunde vom 4. November 1771 (Kalisz Gr.414) übergibt Chełmski den Wald „Luśnię“ und die „ufundowane niezbyt dawnym czasem“ Olędry, eine Schenke mit neuem Stall ohne Wirt und zwölf Personen mit Namen, darunter den Schäfer Klinczpor: Michał Kinos, Chenryk Bedka, Jan und Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Brudzewski, Antoni Pisarz und Wawrzyń Welner. Die beiden Exemplare, die das Buch zuerst anführt (Konin Gr.142, Blatt 105a bis 105d), wurden am 2. Dezember 1771 dem Amt Konin vorgelegt, nicht am 1. Dezember, wie das Buch schreibt.'
+  en: 'Chodyła (2015) says that in 1771 a part of the Trąbczyn estate, with the Olęder settlement founded "not very long ago" in the wood Luśnie, was handed over to Stanisław Chełmski of Łukomia by a court''s execution, and that it then had twelve Olęders with a shepherd. The act of 4 November 1771 (Kalisz Gr.414) hands over to Chełmski the wood "Luśnię" and the Olędry "ufundowane niezbyt dawnym czasem", an inn with a new stable but no host, and twelve people by name, the shepherd Klinczpor among them: Michał Kinos, Chenryk Bedka, Jan and Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Brudzewski, Antoni Pisarz and Wawrzyń Welner. The two copies that the book cites first (Konin Gr.142, leaves 105a to 105d) were brought to the Konin office on 2 December 1771, not on 1 December as the book has it.'
+  id: chodyla2015-tradition-1771
+  works:
+  - cite: Chodyła (2015)
+    pages:
+    - de: S. 28
+      en: p. 28
+      key: '28'
+    - de: S. 31
+      en: p. 31
+      key: '31'
+    - de: S. 83
+      en: p. 83
+      key: '83'
+    work: chodyla2015
+app53170koningr142-2:
+- de: 'Chodyła (2015) sagt, 1771 sei ein Teil des Gutes Trąbczyn mit der „unlängst“ im Wald Luśnie gegründeten Olęder-Siedlung durch gerichtliche Vollstreckung an Stanisław Chełmski von Łukomia übergeben worden, und sie habe damals zwölf Olęder und einen Schäfer gehabt. Die Urkunde vom 4. November 1771 (Kalisz Gr.414) übergibt Chełmski den Wald „Luśnię“ und die „ufundowane niezbyt dawnym czasem“ Olędry, eine Schenke mit neuem Stall ohne Wirt und zwölf Personen mit Namen, darunter den Schäfer Klinczpor: Michał Kinos, Chenryk Bedka, Jan und Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Brudzewski, Antoni Pisarz und Wawrzyń Welner. Die beiden Exemplare, die das Buch zuerst anführt (Konin Gr.142, Blatt 105a bis 105d), wurden am 2. Dezember 1771 dem Amt Konin vorgelegt, nicht am 1. Dezember, wie das Buch schreibt.'
+  en: 'Chodyła (2015) says that in 1771 a part of the Trąbczyn estate, with the Olęder settlement founded "not very long ago" in the wood Luśnie, was handed over to Stanisław Chełmski of Łukomia by a court''s execution, and that it then had twelve Olęders with a shepherd. The act of 4 November 1771 (Kalisz Gr.414) hands over to Chełmski the wood "Luśnię" and the Olędry "ufundowane niezbyt dawnym czasem", an inn with a new stable but no host, and twelve people by name, the shepherd Klinczpor among them: Michał Kinos, Chenryk Bedka, Jan and Krystyan Tulka, Bogusław Celmer, Samól Frinderberg, Bogusław Effthman, Krzysztofowa Kulawa, Maci Klinczpor, Brudzewski, Antoni Pisarz and Wawrzyń Welner. The two copies that the book cites first (Konin Gr.142, leaves 105a to 105d) were brought to the Konin office on 2 December 1771, not on 1 December as the book has it.'
+  id: chodyla2015-tradition-1771
+  works:
+  - cite: Chodyła (2015)
+    pages:
+    - de: S. 28
+      en: p. 28
+      key: '28'
+    - de: S. 31
+      en: p. 31
+      key: '31'
+    - de: S. 83
+      en: p. 83
+      key: '83'
     work: chodyla2015
 app53170koningr145-1:
 - de: 'Breyer (1935) sagt, 1746 habe Paul von Kolno-Prusiński, Besitzer des Gutes Trąbczyn, die Wälder und Ödländereien südlich davon an Holländer in Erbpacht gegeben, und daraus sei das Dorf Łazińsk Holland entstanden, eine der beiden Hauländereien des Gutes. Das Privileg von 1746 selbst ist verloren, aber zwei Dokumente führen es an. Das Dekret der Grenzkommission von 1775 sagt, der Onkel Antoni Prusimskis, des Erbherrn von Trąbczyn, habe Holländer auf den Trąbczyner Wäldern angesetzt, „wie die ihnen 1746 verliehenen Rechte bezeugen“. Die Ladung von 1860, im Prozess zwischen Graf Włodzimierz Miączyński und den Kolonisten der Kolonien Staro- und Nowo-Łazińska, nennt, wer das Privileg verlieh: „Paweł z Kolna Prusiński“, Breyers Paul von Kolno-Prusiński, und seine Frau Katarzyna Rozdrażewska. Das früheste Zeugnis über die Siedler selbst ist die Besichtigung vom 9. Juli 1754, vorgenommen für Katarzyna als Witwe des kurz zuvor verstorbenen Paweł Prusimski, des Königs Podkomorzy. Sie nennt die

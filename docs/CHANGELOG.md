@@ -6642,3 +6642,7 @@ sources-icon.html`).
 
 - The editor identified the teacher Samuel Adolph's home in the contract of 1820 (APP 53/968/0/-/782) as the nearby colony of Borowiec; spelled after Chodyła's Borowieckie Stare and Nowe Olędry of the Grodziec estate (Breyer: "Borowetzer Gemeine" beside "Grontzer Holland"). The holding's page names it; the transcription keeps "Borwiezer Holland".
 
+## 2026-11-29 - Konin Gr.142: the delivery of the Lusnia wood, two copies
+
+- New holding `app53170koningr142` (leaves 105a to 105d, two documents, seven pages), transcribed in session from the archive's scans and checked by the editor on a spot sheet; English after the editor's Kalisz Gr.414; summaries claim-checked; connection `lusnia-delivery-1771`; timeline, era pages and Chodyla's link extended.
+- Kalisz Gr.414 corrected at the editor's word in eight places: jurevicentis (undoing Claude's jurevincentis of 2026-10-07), per oblatam twice, Bonorum, Tribunalitii, Dominicam, Holendis, and the comma that makes Klinczpor the shepherd; its English, pages and the Chodyla link follow.

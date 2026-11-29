@@ -1,0 +1,273 @@
+{
+ "q": {
+  "sig2": {
+   "reading": "",
+   "other": "S[k?]arnawski",
+   "note": ""
+  },
+  "kinos1": {
+   "reading": "Kinos",
+   "other": "",
+   "note": ""
+  },
+  "kines2": {
+   "reading": "",
+   "other": "",
+   "note": "Although it's the same Kinos as in the other document."
+  },
+  "bedka2": {
+   "reading": "",
+   "other": "",
+   "note": "Betka; sometimes transcribed as Bedka."
+  },
+  "tulka1": {
+   "reading": "Tulka",
+   "other": "",
+   "note": ""
+  },
+  "fryn1": {
+   "reading": "",
+   "other": "",
+   "note": "Also Frinderberg sometimes."
+  },
+  "est1": {
+   "reading": "Effthman",
+   "other": "",
+   "note": ""
+  },
+  "est2": {
+   "reading": "Effthman",
+   "other": "",
+   "note": ""
+  },
+  "klin": {
+   "reading": "",
+   "other": "",
+   "note": "Also sometimes Klingspor."
+  },
+  "owczarz": {
+   "reading": "",
+   "other": "",
+   "note": "Klinczpor, not Klinczpon."
+  },
+  "weln": {
+   "reading": "Wetner",
+   "other": "",
+   "note": ""
+  },
+  "fulw": {
+   "reading": "Fulwarskie / Fulwierskie",
+   "other": "",
+   "note": ""
+  },
+  "niez1": {
+   "reading": "",
+   "other": "",
+   "note": "Should be Nieszczevice~ (this is an alternate spelling here)"
+  },
+  "niez2": {
+   "reading": "",
+   "other": "Niczczevien[sem] in both",
+   "note": ""
+  },
+  "loma": {
+   "reading": "Łomowa",
+   "other": "",
+   "note": ""
+  },
+  "year1": {
+   "reading": "Elapso 1771",
+   "other": "",
+   "note": ""
+  },
+  "year2": {
+   "reading": "1771",
+   "other": "",
+   "note": ""
+  },
+  "decret": {
+   "reading": "",
+   "other": "I don't know - you should decide here",
+   "note": ""
+  },
+  "per": {
+   "reading": "p[er]",
+   "other": "",
+   "note": ""
+  },
+  "gnan": {
+   "reading": "",
+   "other": "",
+   "note": "I don't know. Does it have anything to do with granicialis?"
+  },
+  "wwj": {
+   "reading": "WWJMci",
+   "other": "",
+   "note": ""
+  },
+  "reliq": {
+   "reading": "__unsure__",
+   "other": "",
+   "note": ""
+  },
+  "poenam": {
+   "reading": "",
+   "other": "pænam ... eandem",
+   "note": ""
+  },
+  "hollandes": {
+   "reading": "Hollandes ... specificandes ... Actaq[ue]",
+   "other": "",
+   "note": ""
+  },
+  "appo": {
+   "reading": "S[ancti] Bartholomæi Appostoli",
+   "other": "",
+   "note": ""
+  },
+  "marg1": {
+   "reading": "Leave out the two A's",
+   "other": "",
+   "note": ""
+  },
+  "marg2": {
+   "reading": "",
+   "other": "",
+   "note": "Leave this out."
+  },
+  "lusk": {
+   "reading": "Lusnie ... Hollendos possese",
+   "other": "",
+   "note": ""
+  },
+  "g1": {
+   "reading": "jurevicentis",
+   "other": "",
+   "note": ""
+  },
+  "g2": {
+   "reading": "per oblatam (both)",
+   "other": "",
+   "note": ""
+  },
+  "g3": {
+   "reading": "Bonorum",
+   "other": "",
+   "note": ""
+  },
+  "g4": {
+   "reading": "Tribunalitii",
+   "other": "",
+   "note": ""
+  },
+  "g5": {
+   "reading": "__unsure__",
+   "other": "",
+   "note": ""
+  },
+  "g6": {
+   "reading": "Scibór (now)",
+   "other": "",
+   "note": ""
+  },
+  "g7": {
+   "reading": "Dominicam",
+   "other": "",
+   "note": ""
+  },
+  "g8": {
+   "reading": "",
+   "other": "",
+   "note": "Frynderberk = Frinderberg"
+  },
+  "g9": {
+   "reading": "Klinczpor owczarz, Brudzewski",
+   "other": "",
+   "note": ""
+  },
+  "g10": {
+   "reading": "Holendis",
+   "other": "",
+   "note": ""
+  }
+ },
+ "line": {
+  "105a.20": "Decretoru[m], seu potius pænaru[m] Banitionu[m] cu[m] earu[n]d[em]",
+  "105cv.28": "Klinczpon Owczarz Brudzewski Antoni Pisarz Wawrzyń Wetner",
+  "105cv.27": "Frinderberg Bogusław Effthman Krysztofowa Kulawa Maci"
+ },
+ "block": {
+  "105a#1": {
+   "read": true,
+   "note": ""
+  },
+  "105a#2": {
+   "read": true,
+   "note": ""
+  },
+  "105a#4": {
+   "read": true,
+   "note": ""
+  },
+  "105a#5": {
+   "read": true,
+   "note": ""
+  },
+  "105a#6": {
+   "read": true,
+   "note": ""
+  },
+  "105a#7": {
+   "read": true,
+   "note": ""
+  },
+  "105b#1": {
+   "read": true,
+   "note": ""
+  },
+  "105b#2": {
+   "read": true,
+   "note": ""
+  },
+  "105b#3": {
+   "read": true,
+   "note": ""
+  },
+  "105b#4": {
+   "read": true,
+   "note": ""
+  },
+  "105bv#1": {
+   "read": true,
+   "note": ""
+  },
+  "105c#1": {
+   "read": true,
+   "note": ""
+  },
+  "105c#2": {
+   "read": true,
+   "note": ""
+  },
+  "105cv#8": {
+   "read": true,
+   "note": ""
+  },
+  "105cv#9": {
+   "read": true,
+   "note": ""
+  },
+  "105d#3": {
+   "read": true,
+   "note": ""
+  },
+  "105d#5": {
+   "read": true,
+   "note": ""
+  },
+  "105d#6": {
+   "read": true,
+   "note": ""
+  }
+ }
+}

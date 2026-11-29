@@ -192,6 +192,19 @@ German follows the editor's English layout").
 
 ## Where things stand (2026-11-01)
 
+- **APP 53/17/0/-/Konin Gr.142 - the delivery of Lusnia, 1771** (slug
+  `app53170koningr142`, added and **translated 2026-11-29**, **not published**):
+  leaves 105a to 105d, two signed copies of the act by which the Lusnia wood and
+  its twelve Olęder settlers were handed to Chełmski (Kalisz Gr.414 is a third
+  copy), each with the Konin office's note of 2 December 1771; two documents,
+  seven pages. No transcription existed: Claude's first pass from the scans,
+  checked by the editor on a new kind of spot sheet
+  (`pipeline/review/first_pass_sheet.py`); the English after the editor's own of
+  Gr.414; era `prusimski-boundary`; connection `lusnia-delivery-1771`. Eight
+  readings of Gr.414 corrected from the same sheet. Open: t941 (Welner/Wetner in
+  Gr.414), t942 (the folds), t943 (1770 or 1771). Read `units/app53170koningr142/notes.md` first, and
+  WORKING_NOTES, "Konin Gr.142".
+
 - **APP 53/21/0/-/Pyzdry Gr.75 - Tracholz's transfer to Chełmski, 1768**
   (slug `app5321pyzdrygr75`, added and **translated 2026-11-26** on the branch
   `claude/vigilant-johnson-jxb4hz`, **published 2026-11-26**): entry no. 39 of "Inscriptiones

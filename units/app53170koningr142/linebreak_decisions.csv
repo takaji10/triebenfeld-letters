@@ -1,0 +1,65 @@
+﻿letter,page,line,next_line,mark,head,tail,joined,decision,confidence,reason,crosses_page,joined_corpus,joined_dwds,head_corpus,head_dwds,tail_corpus,tail_dwds,context
+1,1,3,4,¬,Lu,snie,Lusnie,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,1,,Actum in Sylva seu Borra Lu¬ || snie ad Bona Łukom ex Antiquo
+1,1,8,9,¬,Mille,simo,Millesimo,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,187,0,29776,1,6447,Sanctorum proxima Anno Domini Mille¬ || simo Septingentesimo Septuagesimo Pri¬
+1,1,9,10,¬,Pri,mo,Primo,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,simo Septingentesimo Septuagesimo Pri¬ || mo in Præsentia G[e]n[er]osoru[m] ac Nobil
+1,1,11,12,¬,Constan,tini,Constantini,join,high,"joined form attested in DWDS (9,418 hits)",False,0,9418,0,,1,,"etani Grabski Antonii Parentis et Constan¬ || tini Filii Fulwarskie, atque Josephi Jaro¬"
+1,1,12,13,¬,Jaro,szewski,Jaroszewski,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"tini Filii Fulwarskie, atque Josephi Jaro¬ || szewski Economi Trąpczynensis nec non Mi¬"
+1,1,13,14,¬,Mi,nisterialis,Ministerialis,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,44,0,1654325,1,0,szewski Economi Trąpczynensis nec non Mi¬ || nisterialis Regni G[e]n[er]alis providi Jo
+1,1,19,20,¬,Ma,gnifici,Magnifici,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,stantia[m] et Officiosam requisitionem Ma¬ || gnifici Stanislai Scibor Chełmski Bonoru[m
+1,1,27,28,¬,Tribu,nalitii,Tribunalitii,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,2,,"rrectæ, tum Decret~ Condescensionis Tribu¬ || nalitii in Juditiis Ordinariis G[e]n[er]an"
+1,1,29,30,¬,in,ter,inter,join,high,joined form occurs elsewhere in this corpus,False,3,,24,,1,,S: Egidii Abbatis a[nn]o D[omi]ni 1766 in¬ || ter Eundem Magnificu[m] Chełmski ab una et
+1,1,30,31,¬,Magni,ficu,Magnificu,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,dem Magnificu[m] Chełmski ab una et Magni¬ || ficu[m] Antoniu[m] Prusimski Capitaneu[m] 
+1,1,33,34,¬,Bo,noru,Bonoru,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,1,,"antes Bidgostiæ, ante omnia Cathegoria Bo¬ || noru[m] Łukom cum Bonis Trąpczyn dislimita"
+1,1,35,36,¬,Exaltatio,nis,Exaltationis,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,, alterius Feria 5ta post Festum Exaltatio¬ || nis S: Crucis a[nn]o D[omi]ni 1767 in Judi
+1,1,37,38,¬,Tribu,nalitii,Tribunalitii,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,2,,"lis Regni Posnaniæ, nec non Decret~ Tribu¬ || nalitii Condescentionis in Judiciis Ordina"
+1,2,46,47,¬,Niezczevien,sem,Niezczeviensem,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,0,1,0,3,60604, Kolno Prusimski Capitaneu[m] Niezczevien¬ || sem Bonoru[m] Trąpczyn et aliorum Hæredem 
+1,2,47,48,¬,Pos,sesorem,Possesorem,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,0,0,258386,1,0,oru[m] Trąpczyn et aliorum Hæredem et Pos¬ || sesorem parte ab altera ac alios in Compar
+1,2,54,55,¬,Ma,gnifici,Magnifici,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,tam porrectæ ex instantia suprascripti Ma¬ || gnifici Stanislai Scibor Chełmski Bonorum 
+1,2,55,56,¬,Łuko,mia,Łukomia,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,1,,ci Stanislai Scibor Chełmski Bonorum Łuko¬ || mia et aliorum Hæredis super Magnifico Ant
+1,2,59,60,¬,publi,cat,publicat,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,retorum Tribunalitior[um] obten~ et publi¬ || cat~ alias eodem processu in se latiori ex
+1,2,63,64,¬,Chełm,skiemu,Chełmskiemu,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,li. Nayprzod oddaie się WWJMci Panu Chełm¬ || skiemu Bor y las Lusnie zwany y w nim ufun
+1,2,64,65,¬,ufun,dowane,ufundowane,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,kiemu Bor y las Lusnie zwany y w nim ufun¬ || dowane niezbyt dawnym czasem Olendry po¬
+1,2,65,66,¬,po,dług,podług,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,dowane niezbyt dawnym czasem Olendry po¬ || dług opisu Granic przez Dziedzica Trąpczy¬
+1,2,66,67,¬,Trąpczy,na,Trąpczyna,join,high,head is not a word on its own,False,0,0,0,0,2,,dług opisu Granic przez Dziedzica Trąpczy¬ || na uczynionego do rzeczonych Dobr Łukomia
+1,2,69,70,¬,odda,ie,oddaie,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,lendry nazwany a to nayprzod Chałupa odda¬ || ie się Dobra dla szynku Trunkow wystawiona
+1,2,74,75,¬,Kry,sztofowa,Krysztofowa,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"Samol Frynderberk, Bogusław Effthman, Kry¬ || sztofowa Kulawa, Maci Klinczpor Owczarz, B"
+1,2,75,76,¬,Bru,dzewski,Brudzewski,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"ofowa Kulawa, Maci Klinczpor Owczarz, Bru¬ || dzewski, Antoni Pisarz, Wawrzyń Wetner Qua"
+1,2,79,80,¬,fun,doru,fundoru,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,0,0,302812,1,984,łmski in pacifica Possesione Eorundem fun¬ || doru[m] vi Documenti Processu evictoru[m] 
+1,2,81,82,¬,Bono,ru,Bonoru,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,1,,t supra scriptis Holendis uti fundum Bono¬ || ru[m] Łukom possidentib[us] obedientia[m] 
+1,3,90,91,¬,Bor,ræ,Borræ,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,1,,um] et Inseren[dum] Actus Traditionis Bor¬ || ræ Lusnie per Hollandos possessæ pro P[ar]
+1,3,92,93,¬,infrascrip,tum,infrascriptum,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,3,,m Łukom Hæredis per Off[ici]um infrascrip¬ || tum expeditus de Tenore Sequenti Inseratur
+1,3,93,94,¬,Origina,le,Originale,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,itus de Tenore Sequenti Inseratur Origina¬ || le v[er]o Ejusd[em] Actus Officiosi hic Ci
+1,4,100,101,¬,subse,cuta,subsecuta,join,high,head is not a word on its own,False,0,0,0,8,1,,Traditio subse¬ || cuta
+2,1,104,105,¬,Bo,na,Bona,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,Actum in Sylva seu Borra Lusnie ad Bo¬ || na Łukom ex Antiq[uo] spectante per Hollan
+2,1,105,106,¬,Hollan,des,Hollandes,join,high,"joined form attested in DWDS (517,382 hits)",False,0,517382,0,,1,,a Łukom ex Antiq[uo] spectante per Hollan¬ || des infra specificandes possesa Actaq[ue] 
+2,1,108,109,¬,Mil,lesimo,Millesimo,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,187,0,14034,1,0,Sanctorum proxima Anno Domini Mil¬ || lesimo Septingentesimo Septuagesimo primo
+2,1,110,111,¬,Cajeta,ni,Cajetani,join,high,head is not a word on its own,False,0,14,0,96,12,,ntia G[e]n[er]osoru[m] ac Nobilium Cajeta¬ || ni Grabski Antonii Parentis et Constanti¬
+2,1,111,112,¬,Constanti,ni,Constantini,join,high,"joined form attested in DWDS (9,418 hits)",False,0,9418,0,,12,,"ni Grabski Antonii Parentis et Constanti¬ || ni Filii Fulwierskie, atq[ue] Josephi Jaro"
+2,1,113,114,¬,Ministeria,lis,Ministerialis,join,high,head is not a word on its own,False,0,44,0,49,1,,conomi Trąpczynen[sis] nec non Ministeria¬ || lis Regni G[e]n[er]alis providi Joannis By
+2,1,114,115,¬,By,kierski,Bykierski,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,is Regni G[e]n[er]alis providi Joannis By¬ || kierski de Villa Węgierce Authentici
+2,1,117,118,¬,exequen,dis,exequendis,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,Hærendo Constitutionibus Regni De exequen¬ || dis condemnationibus seu Traditionibus Bon
+2,1,118,119,¬,instan,tiam,instantiam,join,high,head is not a word on its own,False,0,0,0,54,1,, Traditionibus Bonorum sancitis ad instan¬ || tiam et officiosam requisitionem Magnifici
+2,1,119,120,¬,Cheł,mski,Chełmski,join,high,joined form occurs elsewhere in this corpus,False,13,,0,,1,,isitionem Magnifici Stanislai Scibor Cheł¬ || mski Bonorum Łukomia cum attinentiis Hæred
+2,1,120,121,¬,ex,hibitionemq,exhibitionemq,join,high,joined form occurs elsewhere in this corpus,False,1,,8,,1,,um attinentiis Hæredis et jurevicentis ex¬ || hibitionemq[ue] Decretorum seu potius pæna
+2,1,121,122,¬,pu,blicationibus,publicationibus,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,0,0,18566,1,0,tius pænam Banitionu[m] cum earund[em] pu¬ || blicationibus 1mæ quidem Feria Secunda pos
+2,1,124,125,¬,Evan,gelistæ,Evangelistæ,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,t Festum S[anc]ti Mathæi Apostoli et Evan¬ || gelistæ A[nn]o eodem p[er] oblatam porrect
+2,1,131,132,¬,Fe,stum,Festum,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,2,,i de mandata alterius Feria 5ta p[os]t Fe¬ || stum
+2,1,132,134,,stum,stum,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,stum || stum Exaltationis S: Crucis a[nn]o D[omi]n
+2,2,134,135,¬,Tri,bunalis,Tribunalis,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,1,,n Judicijs Ordinariis G[e]n[er]alibus Tri¬ || bunalis Regni Posnaniæ nec non Decret~ Tri
+2,2,140,141,¬,Hæ,redem,Hæredem,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,evien[sem] Bonorum Trąpczyn et aliorum Hæ¬ || redem et Possesor[em] parte ab altera ac a
+2,2,141,142,¬,De,creti,Decreti,join,high,joined form occurs elsewhere in this corpus,False,3,,10,,1,,te ab altera ac aliis in comparitionem De¬ || creti ejusd[em] intrantes Bidgostiæ prolat
+2,2,142,143,¬,termi,no,termino,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,, Bidgostiæ prolatorum 3tiæ demum in termi¬ || no condescentionis Feria S[ecun]da post D[
+2,2,144,145,¬,unde,cem,undecem,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,alisien[sia] Feria 2da p[os]t Festum unde¬ || cem milium Sanctarum Virginum A[nn]o eodem
+2,2,148,149,¬,De,cret,Decret,join,high,joined form occurs elsewhere in this corpus,False,4,,10,,1,,ior[um] hærede ratione contraventionis De¬ || cret~: superius specificat~: ex mente Decr
+2,2,149,150,¬,ob,ten,obten,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,, ex mente Decretorum Tribunalitior[um] ob¬ || ten~ et publicat~ alias eodem processu in 
+2,2,151,152,¬,su,prafatu,suprafatu,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,mentem legis ad traditionem Officiu[m] su¬ || prafatu[m] accessit de tenore tali: Nayprz
+2,2,154,155,¬,Trąp,czyna,Trąpczyna,join,high,head is not a word on its own,False,0,0,0,0,1,, podług opisu granic przez Dziedzica Trąp¬ || czyna uczynionego do rzeczonych Dóbr Łukom
+2,2,155,156,¬,na,leżący,należący,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,1,," do rzeczonych Dóbr Łukomia ex Antiquo na¬ || leżący, teraz zaś od Olendrów Olendry nazw"
+2,2,156,157,¬,Chału,pa,Chałupa,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"drów Olendry nazwany, a to nayprzód Chału¬ || pa oddaie się dobra dla szynku trunków wys"
+2,2,158,159,¬,Chen,ryk,Chenryk,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"aią się Olendry iako to Michał Kines Chen¬ || ryk Bedka Jan Tulka Krystyan Tulka, Bogusł"
+2,2,162,164,,quo,quo,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,quo || quo itaq[ue] peracta nemine impugnante Tra
+2,3,167,168,¬,obe,dientiam,obedientiam,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,0,0,7260,1,0,ti fundum Bonorum Łukom possidentibus obe¬ || dientiam Magnifico Chełmski prestandam ind
+2,3,168,169,¬,Tra,ditionis,Traditionis,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,mski prestandam indixit injunxitq[ue] Tra¬ || ditionis præsentis vigore
+2,3,170,171,¬,Sub,delegatus,Subdelegatus,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,0,0,103540,1,13,s Starza S[?]arnawski Commissarius et Sub¬ || delegatus Juratus Castren[sis] Calisien[si
+2,3,172,173,¬,Ac,tican,Actican,join,high,joined form occurs elsewhere in this corpus,False,1,,8,,1,,ibu]s Castren[sibus] Coninen[sibus] ad Ac¬ || tican[dum] et Actis hisce Ingrossan[dum] e
+2,3,174,175,¬,posse,se,possese,join,held,"one Latin or Polish word, broken at the line end (set by hand; the resolver reads German)",False,0,0,0,41956,3,35696,ditionis Borræ Lusnie per Hollendos posse¬ || se pro parte M[agni]ficum Chełmski B[ono]r

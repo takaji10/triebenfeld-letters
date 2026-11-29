@@ -1,0 +1,17 @@
+﻿letter,line,decision,confidence,cue,ratio,prev_len,page_measure,prev_line,context
+1,5,run,held,short_line+column,0.57,29,51,snie ad Bona Łukom ex Antiquo,spectante nunc per Hollandos infra
+1,6,run,held,short_line+column,0.67,34,51,spectante nunc per Hollandos infra,specificandos possesa Casaque ibidem
+1,7,run,held,short_line,0.71,36,51,specificandos possesa Casaque ibidem,sitta Feria Secunda post Festum omnium
+1,17,break,held,short_line,0.69,35,51,jurati Actum præsentem acclamantis.,Officiu[m] infrascriptu[m] in Hærendo Constitutionib[us] Regni de
+1,86,break,held,short_line,0.7,29,42,Traditionis præsentis vigore.,Laurentius Wstowski Commissarius
+1,96,break,held,short_line,0.36,15,42,relict[um] est.,Feria Secunda post Festum
+1,97,run,held,short_line,0.6,25,42,Feria Secunda post Festum,Sancti Andreæ Apostoli proxima A[nn]o
+2,108,run,held,short_line+column,0.62,38,61,sitta Feria Secunda post Festum omnium,Sanctorum proxima Anno Domini Mil¬
+2,110,run,held,short_line,0.67,41,61,lesimo Septingentesimo Septuagesimo primo,in præsentia G[e]n[er]osoru[m] ac Nobilium Cajeta¬
+2,116,run,held,short_line+column,0.59,36,61,kierski de Villa Węgierce Authentici,et jurati Actum præsentem acclamantis
+2,117,break,held,short_line,0.61,37,61,et jurati Actum præsentem acclamantis,Officium infrascriptum in Hærendo Constitutionibus Regni De exequen¬
+2,170,break,held,short_line,0.41,25,61,ditionis præsentis vigore,Martinus Starza S[?]arnawski Commissarius et Sub¬
+2,180,run,held,short_line+column,0.41,25,61,Feria Secunda post Festum,Sancti Andreæ Apostoli proxima A[nn]o
+2,181,run,held,short_line+column,0.61,37,61,Sancti Andreæ Apostoli proxima A[nn]o,D[omi]ni 1771.
+1,61,break,held,hand,0,0,0,,uti post plenariam Convictione ad mentem legis
+2,179,break,held,hand,0,0,0,,Feria Secunda post Festum

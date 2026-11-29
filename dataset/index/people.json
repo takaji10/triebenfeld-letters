@@ -2,7 +2,7 @@
  {
   "entity": "prusimski",
   "display": "Antoni Prusimski, Starost of Niszczewice",
-  "count": 515,
+  "count": 521,
   "documents": [
    "adwl85-1",
    "agad118501169-1",
@@ -76,6 +76,8 @@
    "app53170koningr119-8",
    "app53170koningr120-2",
    "app53170koningr121-1",
+   "app53170koningr142-1",
+   "app53170koningr142-2",
    "app53170koningr145-1",
    "app53170koningr153-1",
    "app53170koningr153-2",
@@ -256,6 +258,60 @@
     "scan": "APP_53_15_0_Kalisz_Gr_414_0403_a1-L1_02.jpg",
     "line": 6,
     "doc_line": 3
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Prusimski",
+    "page": 1,
+    "page_id": "0105_a1",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a1-L1_01.jpg",
+    "line": 31,
+    "doc_line": 29
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Prusimski",
+    "page": 2,
+    "page_id": "0105_a2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a2-L1_02.jpg",
+    "line": 46,
+    "doc_line": 43
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Prusimski",
+    "page": 2,
+    "page_id": "0105_a2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a2-L1_02.jpg",
+    "line": 57,
+    "doc_line": 54
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Prusimski",
+    "page": 1,
+    "page_id": "0105_c1",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c1-L2_01.jpg",
+    "line": 128,
+    "doc_line": 25
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Prusimski",
+    "page": 2,
+    "page_id": "0105_c2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c2-L2_02.jpg",
+    "line": 140,
+    "doc_line": 36
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Prusimski",
+    "page": 2,
+    "page_id": "0105_c2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c2-L2_02.jpg",
+    "line": 147,
+    "doc_line": 43
    },
    {
     "uid": "app53170koningr115-5",
@@ -4780,7 +4836,7 @@
  {
   "entity": "stanislaw-chelmski",
   "display": "Stanisław Chełmski, Treasurer of Wschowa",
-  "count": 503,
+  "count": 509,
   "documents": [
    "adwl85-2",
    "app53150kaliszgr414-1",
@@ -4843,6 +4899,8 @@
    "app53170koningr119-8",
    "app53170koningr120-2",
    "app53170koningr121-1",
+   "app53170koningr142-1",
+   "app53170koningr142-2",
    "app53170koningr145-1",
    "app53170koningr153-1",
    "app53170koningr153-2",
@@ -5051,6 +5109,60 @@
     "scan": "APP_53_15_0_Kalisz_Gr_414_0403_a1-L1_02.jpg",
     "line": 7,
     "doc_line": 4
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Chełmski",
+    "page": 1,
+    "page_id": "0105_a1",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a1-L1_01.jpg",
+    "line": 20,
+    "doc_line": 18
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Chełmski",
+    "page": 1,
+    "page_id": "0105_a1",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a1-L1_01.jpg",
+    "line": 41,
+    "doc_line": 39
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Chełmski",
+    "page": 2,
+    "page_id": "0105_a2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a2-L1_02.jpg",
+    "line": 55,
+    "doc_line": 52
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Chełmski",
+    "page": 1,
+    "page_id": "0105_c1",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c1-L2_01.jpg",
+    "line": 119,
+    "doc_line": 16
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Chełmski",
+    "page": 2,
+    "page_id": "0105_c2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c2-L2_02.jpg",
+    "line": 138,
+    "doc_line": 34
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Chełmski",
+    "page": 2,
+    "page_id": "0105_c2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c2-L2_02.jpg",
+    "line": 146,
+    "doc_line": 42
    },
    {
     "uid": "app53170koningr115-4",
@@ -53007,6 +53119,304 @@
   ]
  },
  {
+  "entity": "zelmer",
+  "display": "Zelmer",
+  "count": 31,
+  "documents": [
+   "apl399801333-1",
+   "apl399806603-1",
+   "apl399806603-2",
+   "apl399806603-6",
+   "app53150kaliszgr414-1",
+   "app53170koningr142-1",
+   "app53170koningr142-2",
+   "app539680669-1",
+   "app539680716-4",
+   "app539680783-1"
+  ],
+  "mentions": [
+   {
+    "uid": "app53150kaliszgr414-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0403_a1",
+    "scan": "APP_53_15_0_Kalisz_Gr_414_0403_a1-L1_02.jpg",
+    "line": 7,
+    "doc_line": 4
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0105_a2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a2-L1_02.jpg",
+    "line": 73,
+    "doc_line": 70
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0105_c2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c2-L2_02.jpg",
+    "line": 159,
+    "doc_line": 55
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
+    "line": 16,
+    "doc_line": 7
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
+    "line": 16,
+    "doc_line": 7
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 4,
+    "page_id": "0005_a",
+    "scan": "APL_39_98_0_6603_0005_a-L1_04.jpg",
+    "line": 54,
+    "doc_line": 49
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 69,
+    "doc_line": 63
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмера",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 72,
+    "doc_line": 66
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 84,
+    "doc_line": 78
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 6,
+    "page_id": "0009_a",
+    "scan": "APL_39_98_0_6603_0009_a-L1_06.jpg",
+    "line": 88,
+    "doc_line": 81
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 4,
+    "page_id": "5166_a2",
+    "scan": "APP_53_968_0_716_5166_a2-L4_04.jpg",
+    "line": 157,
+    "doc_line": 40
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "5167_a1",
+    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
+    "line": 171,
+    "doc_line": 53
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмера",
+    "page": 5,
+    "page_id": "5167_a1",
+    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
+    "line": 174,
+    "doc_line": 56
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 6,
+    "page_id": "5167_a2",
+    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
+    "line": 187,
+    "doc_line": 68
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 6,
+    "page_id": "5167_a2",
+    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
+    "line": 189,
+    "doc_line": 70
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 4,
+    "page_id": "0020_a",
+    "scan": "APL_39_98_0_6603_0020_a-L2_04.jpg",
+    "line": 192,
+    "doc_line": 53
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 206,
+    "doc_line": 66
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмера",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 209,
+    "doc_line": 69
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 221,
+    "doc_line": 81
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 223,
+    "doc_line": 83
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Цельмера",
+    "page": 9,
+    "page_id": "0009_a",
+    "scan": "APL_39_98_0_1333_0009_a-L1_09.jpg",
+    "line": 101,
+    "doc_line": 91
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 424,
+    "doc_line": 42
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 437,
+    "doc_line": 55
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмера",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 440,
+    "doc_line": 58
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 452,
+    "doc_line": 70
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 454,
+    "doc_line": 72
+   },
+   {
+    "uid": "app539680669-1",
+    "surface": "Zelmer",
+    "page": 17,
+    "page_id": "0009_a2",
+    "scan": "APP_53_968_0_669_0009_a2-L1_17.jpg",
+    "line": 238,
+    "doc_line": 220
+   }
+  ]
+ },
+ {
   "entity": "sanitz",
   "display": "von Sanitz",
   "count": 31,
@@ -54188,284 +54598,6 @@
     "scan": "Oe_1_Bu_9454_0543_a1-L303_02.jpg",
     "line": 21541,
     "doc_line": 21
-   }
-  ]
- },
- {
-  "entity": "zelmer",
-  "display": "Zelmer",
-  "count": 29,
-  "documents": [
-   "apl399801333-1",
-   "apl399806603-1",
-   "apl399806603-2",
-   "apl399806603-6",
-   "app53150kaliszgr414-1",
-   "app539680669-1",
-   "app539680716-4",
-   "app539680783-1"
-  ],
-  "mentions": [
-   {
-    "uid": "app53150kaliszgr414-1",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0403_a1",
-    "scan": "APP_53_15_0_Kalisz_Gr_414_0403_a1-L1_02.jpg",
-    "line": 7,
-    "doc_line": 4
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0006_a1",
-    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
-    "line": 16,
-    "doc_line": 7
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0006_a1",
-    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
-    "line": 16,
-    "doc_line": 7
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 4,
-    "page_id": "0005_a",
-    "scan": "APL_39_98_0_6603_0005_a-L1_04.jpg",
-    "line": 54,
-    "doc_line": 49
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0007_a",
-    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
-    "line": 69,
-    "doc_line": 63
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмера",
-    "page": 5,
-    "page_id": "0007_a",
-    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
-    "line": 72,
-    "doc_line": 66
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0007_a",
-    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
-    "line": 84,
-    "doc_line": 78
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 6,
-    "page_id": "0009_a",
-    "scan": "APL_39_98_0_6603_0009_a-L1_06.jpg",
-    "line": 88,
-    "doc_line": 81
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 4,
-    "page_id": "5166_a2",
-    "scan": "APP_53_968_0_716_5166_a2-L4_04.jpg",
-    "line": 157,
-    "doc_line": 40
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "5167_a1",
-    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
-    "line": 171,
-    "doc_line": 53
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмера",
-    "page": 5,
-    "page_id": "5167_a1",
-    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
-    "line": 174,
-    "doc_line": 56
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 6,
-    "page_id": "5167_a2",
-    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
-    "line": 187,
-    "doc_line": 68
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 6,
-    "page_id": "5167_a2",
-    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
-    "line": 189,
-    "doc_line": 70
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 4,
-    "page_id": "0020_a",
-    "scan": "APL_39_98_0_6603_0020_a-L2_04.jpg",
-    "line": 192,
-    "doc_line": 53
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 206,
-    "doc_line": 66
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмера",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 209,
-    "doc_line": 69
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 221,
-    "doc_line": 81
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 223,
-    "doc_line": 83
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Цельмера",
-    "page": 9,
-    "page_id": "0009_a",
-    "scan": "APL_39_98_0_1333_0009_a-L1_09.jpg",
-    "line": 101,
-    "doc_line": 91
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 424,
-    "doc_line": 42
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 437,
-    "doc_line": 55
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмера",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 440,
-    "doc_line": 58
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 452,
-    "doc_line": 70
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 454,
-    "doc_line": 72
-   },
-   {
-    "uid": "app539680669-1",
-    "surface": "Zelmer",
-    "page": 17,
-    "page_id": "0009_a2",
-    "scan": "APP_53_968_0_669_0009_a2-L1_17.jpg",
-    "line": 238,
-    "doc_line": 220
    }
   ]
  },

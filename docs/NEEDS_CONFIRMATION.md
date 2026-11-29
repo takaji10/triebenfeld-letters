@@ -9,6 +9,16 @@ reason to change the text without the editor.
 The `review/<slug>/` files named below are generated and not in the
 repository; they are on the working machine.
 
+## APP 53/17/0/-/Konin Gr.142: the delivery of Lusnia (added 2026-11-29)
+
+- **The year of the third judgment against Antoni Prusimski**: 1771 in both Konin copies (the
+  editor's reading), 1770 in the Kalisz copy (Gr.414) and in the decree of 1775 (Konin Gr.145,
+  p. 713 verso: "w roku tysiącnym siedemsetnym siedemdziesiątym"). Put to the editor again (t943).
+- **The second commissioner's surname** is S[?]arnawski (the editor); the spot sheet's other
+  readings (Skarnawski, Sharnawski, Czarnawski) were not taken. Open too: the expansion of
+  Decret~, specificat~, publicat~ and obten~, and "reliqsien~[?]" on 105d.
+- **"Welner" in Kalisz Gr.414**: the Konin copies were ruled "Wetner" (to-do t941).
+
 ## Konin Gr.118, document 18: the oblata of leaf 524 verso (added 2026-11-28)
 
 The editor's transcription, read against the scan by two blind Sonnet readers and Claude. Changed:
@@ -1067,6 +1077,9 @@ read, translate and summarise.
     (APP 53/968/0/-/783) is at the request of Count Włodzimierz Miączyński.
     The edition keeps Włodzimierz (Władysław was heir after 1879, the
     editor, 2026-10-15).
+  - **The delivery of Lusnia.** The book (notes 36, 149) has the two copies of Konin
+    Gr.142 brought in on 1 December 1771; the notes of entry are dated the Monday after
+    Saint Andrew, 2 December. The edition keeps the document (2026-11-29).
   - **The sitting of 1782.** The book (note 34) has the commission sit "on
     17 October 1782 in the house of the Olęder Marcin Hunt"; in the edition
     (Konin Gr.153) 17 October 1782 is the Crown Tribunal's decree, and the

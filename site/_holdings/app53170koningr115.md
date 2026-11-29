@@ -13,7 +13,7 @@ Between 1768 and 1773 the quarrel between Antoni Prusimski of Trąbczyn and Stan
 
 ### Historical background
 
-The Lusnia wood lay on the ground that Trąbczyn and Łukom both claimed, and Prusimski had settled Olęder farmers in it, with an inn. In November 1771 Chełmski, on the strength of judgments by default, had himself put into possession of the wood and its twelve settlers: <a href="{{ '/sources/app53150kaliszgr414/' | relative_url }}">53/15/0/-/Kalisz Gr.414</a>. Prusimski did not accept it. For more than a year each side used force on the ground and then sent a court messenger to see the damage and report it at Konin. The commission of 1775 heard sworn witnesses on these same events, found that Chełmski had raided the inn with armed men, and gave the wood to Prusimski: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. Each report tells what one party asked its messenger to see. <!-- context -->
+The Lusnia wood lay on the ground that Trąbczyn and Łukom both claimed, and an uncle of Prusimski's had settled Olęder farmers in it; there was an inn. In November 1771 Chełmski, on the strength of judgments by default, had himself put into possession of the wood and its twelve settlers: <a href="{{ '/sources/app53150kaliszgr414/' | relative_url }}">53/15/0/-/Kalisz Gr.414</a>. Prusimski did not accept it. For more than a year each side used force on the ground and then sent a court messenger to see the damage and report it at Konin. The commission of 1775 heard sworn witnesses on these same events, found that Chełmski had raided the inn with armed men, and gave the wood to Prusimski: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. Each report tells what one party asked its messenger to see. <!-- context -->
 
 The municipal court and office of Konin was the starost's court for the nobility of the district. Its office, open every day, registered the business they brought to it, sales, debts, the reports of the court's messengers and their suits, and what was entered in its books was accepted as proof. <!-- context -->
 
@@ -35,7 +35,7 @@ The municipal court and office of Konin was the starost's court for the nobility
 
 ### Related holdings
 
-The delivery of possession of 1771: <a href="{{ '/sources/app53150kaliszgr414/' | relative_url }}">53/15/0/-/Kalisz Gr.414</a>. The reports of 1767 on the embankment: <a href="{{ '/sources/app53170koningr114/' | relative_url }}">53/17/0/-/Konin Gr.114</a>. The decree of 1775, which judged these events: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. <!-- context -->
+The delivery of possession of 1771, in the copies brought to Konin and to Kalisz: <a href="{{ '/sources/app53170koningr142/' | relative_url }}">53/17/0/-/Konin Gr.142</a>, <a href="{{ '/sources/app53150kaliszgr414/' | relative_url }}">53/15/0/-/Kalisz Gr.414</a>. The reports of 1767 on the embankment: <a href="{{ '/sources/app53170koningr114/' | relative_url }}">53/17/0/-/Konin Gr.114</a>. The decree of 1775, which judged these events: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. <!-- context -->
 
 <!--prepared-->
 

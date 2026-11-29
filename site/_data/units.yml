@@ -545,6 +545,32 @@
   last: "1754-07-12"
   span: "1754"
   thumb: "/assets/thumbs/holding-app53170koningr136.jpg"
+- slug: "app53170koningr142"
+  ref: "53/17/0/-/Konin Gr.142"
+  archive: "Archiwum Państwowe w Poznaniu (APP)"
+  title: "Two copies of the act by which, on 4 November 1771, the Lusnia wood and the twelve Olęder settlers living in it were handed to Stanisław Ścibor Chełmski of Łukomia, on the strength of judgments won against Antoni Prusimski of Trąbczyn, as brought to the municipal court of Konin on 2 December 1771."
+  description: "Two separately written and signed copies of one act, a delivery of possession (traditio) of 4 November 1771, in Latin with the delivery itself in Polish, on leaves 105a to 105d of a book of the municipal court of Konin for 1770 to 1773. In the Lusnia wood, on the ground disputed between Trąbczyn and Łukom, a commissioner recites the judgments the delivery rests on and hands the wood, with a tavern house and twelve Olęder settlers, to Stanisław Ścibor Chełmski, heir of Łukomia. The first copy is signed by Wawrzyniec Wstowski, the second by Marcin Starza S[?]arnawski. Beneath each stands the Konin office's note of its entry on 2 December 1771."
+  title_de: "Zwei Exemplare des Akts, mit dem am 4. November 1771 der Wald Lusnia und die zwölf darin wohnenden Olęder-Siedler aufgrund von Urteilen gegen Antoni Prusimski von Trąbczyn an Stanisław Ścibor Chełmski von Łukomia übergeben wurden, wie sie am 2. Dezember 1771 dem Burggericht Konin vorgelegt wurden."
+  card_title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1770-1773"
+  card_title_de: "Burggericht Konin: Relationes-oblatae [protocollon] 1770-1773"
+  full_title: null
+  full_title_de: null
+  original_title: "Relationes-oblatae [protocollon] 1770-1773"
+  original_title_card: null
+  listed_in: null
+  types: [court-records]
+  languages: [la, pl]
+  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228"
+  online_label: "Szukaj w Archiwach"
+  description_de: ""
+  repository: "app-poznan"
+  era: "prusimski-boundary"
+  count: 2
+  pages: 7
+  first: "1771-11-04"
+  last: "1771-11-04"
+  span: "1771"
+  thumb: "/assets/thumbs/holding-app53170koningr142.jpg"
 - slug: "app53170koningr145"
   ref: "53/17/0/-/Konin Gr.145"
   archive: "Archiwum Państwowe w Poznaniu (APP)"

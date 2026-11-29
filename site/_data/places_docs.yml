@@ -133,7 +133,7 @@ dluga-gorka:
   span: ''
   letters: []
 trabczyn:
-  docs: 255
+  docs: 257
   span: 1240–1936
   letters:
   - id: '2'
@@ -221,6 +221,16 @@ trabczyn:
     url: /documents/app53150kaliszgr414/1/
     unit_label: 53/15/0/-/Kalisz Gr.414
     n: 5
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 4
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 4
   - id: '5'
     uid: app53170koningr115-5
     url: /documents/app53170koningr115/5/
@@ -1826,7 +1836,7 @@ jeziorko:
   span: ''
   letters: []
 kalisz:
-  docs: 155
+  docs: 157
   span: 1280–1897
   letters:
   - id: '6'
@@ -1874,6 +1884,16 @@ kalisz:
     url: /documents/app53150kaliszgr414/1/
     unit_label: 53/15/0/-/Kalisz Gr.414
     n: 4
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 2
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 2
   - id: '1'
     uid: app53170koningr145-1
     url: /documents/app53170koningr145/1/
@@ -2617,7 +2637,7 @@ kolonia-wrabczyn:
   span: ''
   letters: []
 konin:
-  docs: 102
+  docs: 104
   span: 1280–1936
   letters:
   - id: '6'
@@ -2700,6 +2720,16 @@ konin:
     url: /documents/app53150kaliszgr414/1/
     unit_label: 53/15/0/-/Kalisz Gr.414
     n: 1
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 3
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 2
   - id: '4'
     uid: app53170koningr115-4
     url: /documents/app53170koningr115/4/
@@ -3659,7 +3689,7 @@ lomow:
   span: ''
   letters: []
 lukom:
-  docs: 59
+  docs: 61
   span: 1240–1936
   letters:
   - id: '2'
@@ -3726,6 +3756,16 @@ lukom:
     uid: app53150kaliszgr414-1
     url: /documents/app53150kaliszgr414/1/
     unit_label: 53/15/0/-/Kalisz Gr.414
+    n: 4
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 4
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
     n: 4
   - id: '5'
     uid: app53170koningr115-5
@@ -9092,7 +9132,7 @@ coblenz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kolno:
-  docs: 66
+  docs: 67
   span: 1767–1819
   letters:
   - id: '1'
@@ -9119,6 +9159,11 @@ kolno:
     uid: app53150kaliszgr414-1
     url: /documents/app53150kaliszgr414/1/
     unit_label: 53/15/0/-/Kalisz Gr.414
+    n: 1
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
     n: 1
   - id: '5'
     uid: app53170koningr115-5
@@ -10346,7 +10391,7 @@ lowyn:
     unit_label: Oe 1 Bü 14525
     n: 2
 lukomia:
-  docs: 30
+  docs: 32
   span: 1447–1799
   letters:
   - id: '3'
@@ -10368,6 +10413,16 @@ lukomia:
     uid: app53150kaliszgr414-1
     url: /documents/app53150kaliszgr414/1/
     unit_label: 53/15/0/-/Kalisz Gr.414
+    n: 4
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 3
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
     n: 4
   - id: '4'
     uid: app53170koningr115-4
@@ -11330,7 +11385,7 @@ potsdam:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 posen:
-  docs: 82
+  docs: 84
   span: 1362–1936
   letters:
   - id: '4'
@@ -11363,6 +11418,16 @@ posen:
     url: /documents/app53150kaliszgr414/1/
     unit_label: 53/15/0/-/Kalisz Gr.414
     n: 2
+  - id: '1'
+    uid: app53170koningr142-1
+    url: /documents/app53170koningr142/1/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 2
+  - id: '2'
+    uid: app53170koningr142-2
+    url: /documents/app53170koningr142/2/
+    unit_label: 53/17/0/-/Konin Gr.142
+    n: 1
   - id: '6'
     uid: app53170koningr118-6
     url: /documents/app53170koningr118/6/

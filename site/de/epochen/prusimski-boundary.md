@@ -43,7 +43,7 @@ Der Wald namens Lusnia — Kiefern, mit einer kürzlich darin angelegten Olęder
 ein Krug und zwölf Siedler — wechselte 1771 kraft Dekrets den Besitzer: Stanisław
 Chełmski, der vor dem Krontribunal gewonnen hatte, wird in den Besitz gesetzt, und die
 Siedler werden angewiesen, ihm Gehorsam zu leisten
-([die Besitzeinweisung]({{ '/documents/app53150kaliszgr414/1/' | relative_url }})). Sechs
+([die Besitzeinweisung]({{ '/documents/app53150kaliszgr414/1/' | relative_url }}); [die in Konin eingetragenen Exemplare]({{ '/documents/app53170koningr142/1/' | relative_url }})). Sechs
 Wochen später berichtet sein eigener Bote, der Damm am Teich sei durchstochen und das
 Wasser samt den Fischen abgelassen, Schießscharten in die Wände des Krugs gehauen und
 dessen Fenster zerschossen — das Werk, sagt er, von mehr als dreißig Untertanen aus

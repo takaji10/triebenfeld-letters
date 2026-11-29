@@ -1,0 +1,21 @@
+# Text the Konin office wrote, set apart on the site (the shape of
+# units/ihagrrep7cnr3132/office_notes.yml).
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+# Document 1: the docket in the left margin of 105a (its two flourished A's left
+# out, the editor, 2026-11-29), and the note of entry with its date under the
+# signature on 105b. Document 2: the note of entry on 105d (the slanted docket in
+# the margin of 105c left out, the editor).
+blocks:
+  - letter: '1'
+    page: '0105_a1'
+    first: '1771 2 p[os]t f[estum] S[ancti] Andræ'
+    lines: 2
+  - letter: '1'
+    page: '0105_b1'
+    first: 'Oblatus est Off[ici]o Actisq[ue] p[raese]n[tibus] Cast[rensibus] Conin[ensibus] ad Actican[dum] et'
+    lines: 10
+  - letter: '2'
+    page: '0105_d1'
+    first: 'Oblatus est Off[ici]o Actisq[ue] p[raese]n[tibu]s Castren[sibus] Coninen[sibus] ad Ac¬'
+    lines: 10

@@ -5816,8 +5816,7 @@ set apart; 105b verso included, turned 90 degrees counter-clockwise; no 105d ver
 against these copies on the same sheet; the English may follow theirs of Gr.414; the scans are the archive's
 (https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228); the signatories Laurentius Wstowski and
 Martinus Starza S[?]arnawski. State: `units/app53170koningr142/intake/first_pass.txt` (the text), the sheet's spec
-beside it, no unit.yml yet. **Next: `first_pass_sheet.py --unit app53170koningr142 --read`, apply, build** (page ids
-0105_a1, _a2, _b1, _b2, _c1, _c2, _d1; folds proposed 2448, 2408, 2442 for 105b, 105c, 105d; the fold page still to be shown).
+beside it; **answered and built the same day** (the holding's `notes.md`; folds still the first proposals, t942).
 
 - **Look for another copy before transcribing.** A grep of the corpus for the settlers' names found the act already in
   the edition (Kalisz Gr.414, the editor's transcription). It tells where to look, not what to write: the copies differ
@@ -5835,3 +5834,18 @@ beside it, no unit.yml yet. **Next: `first_pass_sheet.py --unit app53170koningr1
   scan"; all three copies have "jurevicentis". A change towards a better Latin word is the kind to look at twice.
 - **A contact sheet of every picture before the sheet is served** (each question's and each block's crop, labelled, on
   one image) shows a wrong box at a glance: two of 88 were off.
+- **A note under an unanswered question is an answer** ("Klinczpor, not Klinczpon"; "Leave this out"; "Although it's the
+  same Kinos"): the read-out of a sheet must print rows that have only a note. A note that says two spellings are one name
+  ("Frynderberk = Frinderberg") is an identification for the notes, not a change to the letters on the page.
+- **Latin and Polish line breaks: set every `¬` row to join by hand** (64 rows, 10 wrongly "split" by the German resolver),
+  and write `¬` for a break the clerk did not mark as well, or the reading text keeps two halves.
+- **`english_forms.py --apply` rewrites other holdings' English summaries** (39 here); after it, `git diff --stat
+  site/_data/summaries.yml`, and restore the file and run `holding.py --summaries` again if more than the holding's own lines moved.
+- **The heredoc trap, twice more in one sitting** (an apostrophe count, then `newline='\n'` turned into a line end): files
+  with prose or escapes are written with the Write tool, and a patch script is a file too.
+- **Read what later documents say of the act before writing about it**: the boundary decree of 1775 goes through
+  each judgment behind the delivery, with dates and persons, and cites the Konin entry itself; it has the first judgment
+  against the Starost's uncle and the third in 1770. It was found only because the audit questioned who settled the
+  wood. For any court paper of this dispute, search Konin Gr.145 (leaves 712 to 714) for its date and kind first, and
+  before the spot sheet is made: the year question would have been put with its evidence.
+- **The audit by a second reader earned its keep again** (one fact wrong in four places, the style of the page).

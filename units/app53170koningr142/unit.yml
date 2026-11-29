@@ -1,0 +1,107 @@
+# One archival unit. Everything the pipeline needs to know about where this
+# material came from and how its files are named.
+
+slug: app53170koningr142
+ref: 53/17/0/-/Konin Gr.142
+archive: Archiwum Państwowe w Poznaniu (APP)
+# One sentence on what the holding is about, in English and in German. It is
+# the line under the reference on the Sources page and opens the translator's
+# prompt. Not the archive's own title: that is kept as archive_title.
+title: >-
+  Two copies of the act by which, on 4 November 1771, the Lusnia wood and the
+  twelve Olęder settlers living in it were handed to Stanisław Ścibor
+  Chełmski of Łukomia, on the strength of judgments won against Antoni
+  Prusimski of Trąbczyn, as brought to the municipal court of Konin on 2
+  December 1771.
+title_de: >-
+  Zwei Exemplare des Akts, mit dem am 4. November 1771 der Wald Lusnia und
+  die zwölf darin wohnenden Olęder-Siedler aufgrund von Urteilen gegen Antoni
+  Prusimski von Trąbczyn an Stanisław Ścibor Chełmski von Łukomia übergeben
+  wurden, wie sie am 2. Dezember 1771 dem Burggericht Konin vorgelegt wurden.
+# The name of the volume in the archive's inventory. Kept for reference; the
+# card's title (card_title, below) is made from it.
+archive_title: >-
+  Relationes-oblatae [protocollon] 1770-1773
+card_title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1770-1773"
+card_title_de: "Burggericht Konin: Relationes-oblatae [protocollon] 1770-1773"
+original_title: "Relationes-oblatae [protocollon] 1770-1773"
+short_title: "Konin court: the Lusnia wood handed over, 1771"
+short_title_de: "Gericht Konin: Übergabe des Waldes Lusnia, 1771"
+# The fonds, as for Konin Gr.145 (the editor, 2026-10-06).
+fonds: Księgi sądu i urzędu grodzkiego w Koninie
+# What kind of material the holding is: slugs of reference/unit_types.yml.
+types: [court-records]
+# The languages of the documents, the main one first - reference/languages.yml.
+languages: [la, pl]
+date_span: "1771"
+status: translated         # draft | transcribed | translated | published
+published_tag: ""
+
+# Which era this holding belongs to - reference/eras.yml.
+era: prusimski-boundary
+
+# Which archive holds it - reference/repositories.yml.
+repository: app-poznan
+# The volume online, from the editor (2026-11-29). Shown on the holding's page.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228
+  label: Szukaj w Archiwach
+
+# Four scans from the archive: one single page and three openings, cut at the
+# fold by intake/holding.py --crop; 105b verso is turned a quarter to the left.
+
+# Raw scans live outside the project. crop_scans.py reads from raw_dir and
+# writes single pages into raw_dir/processed/.
+scans:
+  raw_dir: J:/Documents/Archive/Genealogy/References/Poznań State Archives/Relationes-oblatae [protocollon] 1770-1773 (53.17.0.-.Konin Gr.142)
+  raw_glob: "*.jpg"
+
+  # Web derivatives are copied into site/assets/scans/ under an ASCII-safe
+  # prefix. Later stages parse this prefix, so it must not change once the
+  # unit is published.
+  ascii_prefix: APP_53_17_0_Konin_Gr_142
+
+transcriptions:
+  dir: transcriptions          # units/<slug>/transcriptions/
+  glob: "*.txt"
+  page_id_strip: ""
+
+# The transcription. Documents are delimited by [DOC N] on its own line.
+corpus: corpus.txt
+
+# What the holding is, in a paragraph: the opening of the translator's and the
+# summariser's prompts. The reader sees the holding's own page instead.
+description: >-
+  Two separately written and signed copies of one act, a delivery of
+  possession (traditio) of 4 November 1771, in Latin with the delivery itself
+  in Polish, on leaves 105a to 105d of a book of the municipal court of Konin
+  for 1770 to 1773. In the Lusnia wood, on the ground disputed between
+  Trąbczyn and Łukom, a commissioner recites the judgments the delivery rests
+  on and hands the wood, with a tavern house and twelve Olęder settlers, to
+  Stanisław Ścibor Chełmski, heir of Łukomia. The first copy is signed by
+  Wawrzyniec Wstowski, the second by Marcin Starza S[?]arnawski. Beneath
+  each stands the Konin office's note of its entry on 2 December 1771.
+
+# Passed to the translator with every document of this holding. Facts about the
+# source that change how it should be read, not instructions about style.
+translation_note: >-
+  A delivery of possession (traditio) of 1771 in the Latin of the Polish
+  courts, with the act itself in Polish. The English follows the editor's own
+  translation of Kalisz Gr.414, the third copy of the same act. "Traditio" is
+  the putting of a winning party into possession by an officer; "banitio" the
+  outlawry that followed a judgment by default; "condescensio" a field
+  inspection; "jurevi(n)cens" the party that has won at law; "Olendry",
+  "Holendi" settlers under Olęder law. Trąpczyn is Trąbczyn. The second copy
+  has a copyist's slips, which are kept: "Actaque" for "Casaque",
+  "dissimulari" for "dislimitari", "Eorundem" for "Eundem".
+
+# What the "Method" tab says (reference/prepared.yml).
+prepared:
+  transcription:
+  - t-claude-scans
+  - en: Second readings by an AI model, the other copies of the act and a check of the doubtful places against the scans settled part of what was uncertain; the rest is marked. Letters in square brackets are supplied where a clerk abbreviated, and a tilde stands where the full form is not certain.
+    de: Zweitlesungen durch ein KI-Modell, die anderen Exemplare des Akts und eine Prüfung der zweifelhaften Stellen an den Scans klärten einen Teil des Unsicheren; der Rest ist gekennzeichnet. Buchstaben in eckigen Klammern sind ergänzt, wo ein Schreiber abkürzte; eine Tilde steht, wo die volle Form nicht sicher ist.
+  translation:
+  - en: The English follows the translation of the third copy of the act, at Kalisz; Claude translated anew where these copies differ.
+    de: Das Englische folgt der Übersetzung des dritten Exemplars des Akts in Kalisz; Claude übersetzte neu, wo diese Exemplare abweichen.
+  - s-claude
