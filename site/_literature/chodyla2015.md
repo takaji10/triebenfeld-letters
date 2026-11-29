@@ -840,7 +840,7 @@ Before 1750 and in 1772 the Przespolewskie Ol. arose in the district of Kalisz, 
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The page cites the act of delivery of 4 November 1771 in two copies (Konin Gr. 142 and Kalisz Gr. 414) and its twelve Olęders, ten with German and two with Polish names. All the copies name the same twelve: Michał Kinos, Chenryk Bedka, Jan and Krystyan Tulka, Bogusław Celmer, Samól Frinderberg (Frynderberk), Bogusław Effthman, Krzysztofowa Kulawa, the shepherd Maci Klinczpor, Brudzewski, Antoni Pisarz and Wawrzyń Welner (Wetner), enjoined to obey Chełmski.</p>
+<p>The page cites the act of delivery of 4 November 1771 in two copies (Konin Gr. 142 and Kalisz Gr. 414) and its twelve Olęders, ten with German and two with Polish names. All the copies name the same twelve: Michał Kinos, Chenryk Bedka, Jan and Krystyan Tulka, Bogusław Celmer, Samól Frinderberg (Frynderberk), Bogusław Effthman, Krzysztofowa Kulawa, the shepherd Maci Klinczpor, Brudzewski, Antoni Pisarz and Wawrzyń Wetner, enjoined to obey Chełmski.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/app53150kaliszgr414/1/' | relative_url }}">53/15/0/-/Kalisz Gr.414, document 1 (4 November 1771)</a><a href="{{ '/documents/app53170koningr142/1/' | relative_url }}">53/17/0/-/Konin Gr.142, document 1 (4 November 1771)</a><a href="{{ '/documents/app53170koningr142/2/' | relative_url }}">53/17/0/-/Konin Gr.142, document 2 (4 November 1771)</a></p>
 </aside>{% raw %}
 </section>
