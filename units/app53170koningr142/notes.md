@@ -22,8 +22,9 @@ read the text, and how each of the editor's answers on the spot sheet was taken.
   first with "Elapso" written over the struck-out "Præsenti" and the last figure
   changed; Kalisz Gr.414 has "anno elapso 1770". The decree of 1775 (Konin
   Gr.145, 713 verso) also has 1770 for this judgment, and "the past year 1771" does
-  not fit an act of November 1771: put to the editor again (t943). The text keeps
-  1771 until they answer; the page says what each document has.
+  not fit an act of November 1771. Put to the editor again (t943), they ruled 1771
+  (2026-11-29): on the first copy they see 1770 with the 0 corrected to 1, and the
+  second has 1771 without any correction. The page says what each document has.
 - **What the decree of 1775 says of these judgments** (Konin Gr.145, 712 to 713
   verso): the first, of 1761, was against the Starost's uncle Antoni, not the
   Starost; the second (kondemnata) is the Tribunal's at Poznań of 1767, lifted by
@@ -52,13 +53,15 @@ read the text, and how each of the editor's answers on the spot sheet was taken.
 - **Kalisz Gr.414 corrected from the same sheet**: eight readings (jurevicentis
   put back; per oblatam twice; Bonorum; Tribunalitii; Dominicam; Holendis;
   "Klinczpor owczarz, Brudzewski"). Not changed there: "Haredem" (can't tell),
-  "Scibór", "Frinderberg" (the same name, the editor), "Welner" (the Konin
-  copies were ruled "Wetner": to-do t941).
+  "Scibór", "Frinderberg" (the same name, the editor), and "Welner" became
+  "Wetner" (the editor, t941).
 - **Who did what**: Claude read the pages, wrote the English, the German and the
   summaries; Sonnet readers made the second readings.
 
+## Folds
+
+The editor's (saved 2026-11-29, `intake/folds.json`): 2494, 2408, 2502; no sheet turned.
+
 ## Still to do
 
-- The folds: the fold page is made (`review/app53170koningr142/folds/`), the cut
-  stands on Claude's first proposals until the editor saves theirs (to-do t942).
-- Publishing, at the editor's word.
+- The readings left open: NEEDS_CONFIRMATION.

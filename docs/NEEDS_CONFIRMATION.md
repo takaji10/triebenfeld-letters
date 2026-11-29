@@ -13,11 +13,12 @@ repository; they are on the working machine.
 
 - **The year of the third judgment against Antoni Prusimski**: 1771 in both Konin copies (the
   editor's reading), 1770 in the Kalisz copy (Gr.414) and in the decree of 1775 (Konin Gr.145,
-  p. 713 verso: "w roku tysiącnym siedemsetnym siedemdziesiątym"). Put to the editor again (t943).
+  p. 713 verso: "w roku tysiącnym siedemsetnym siedemdziesiątym"). The editor, asked
+  again (t943, 2026-11-29): the reading is 1771 (the first copy's 0 corrected to 1, the second
+  plain). Settled as a reading; the documents disagree, and neither date is chosen.
 - **The second commissioner's surname** is S[?]arnawski (the editor); the spot sheet's other
   readings (Skarnawski, Sharnawski, Czarnawski) were not taken. Open too: the expansion of
   Decret~, specificat~, publicat~ and obten~, and "reliqsien~[?]" on 105d.
-- **"Welner" in Kalisz Gr.414**: the Konin copies were ruled "Wetner" (to-do t941).
 
 ## Konin Gr.118, document 18: the oblata of leaf 524 verso (added 2026-11-28)
 

@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-68 open: 17 question, 15 decision, 17 task, 11 claude, 8 waiting.
+65 open: 15 question, 15 decision, 16 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -18,34 +18,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       in NEEDS_CONFIRMATION.
       Concerns: [Konin Gr.145](/sources/app53170koningr145/)
       Full discussion: NEEDS_CONFIRMATION, "APP 53/21/0/-/Pyzdry Gr.115".
-
-- [ ] **Kalisz Gr.414: Welner or Wetner, the last of the twelve settlers?** (`t941-welner-wetner`, question). The last of the twelve settlers handed over with the Lusnia wood in November 1771 is
-      "Wawrzyń Wetner" in both copies entered at Konin (your reading on the spot sheet
-      of Konin Gr.142). Your transcription of the third copy, Kalisz Gr.414, has
-      "Welner", and that copy is in the same hand as the first of the Konin copies.
-      Should Kalisz Gr.414 read "Wetner" too?
-      Options: Wetner in Gr.414 too / Leave Welner in Gr.414
-      Concerns: [Kalisz Gr.414](/documents/app53150kaliszgr414/1/), [Konin Gr.142, document 1](/documents/app53170koningr142/1/)
-      Full discussion: NEEDS_CONFIRMATION, "APP 53/17/0/-/Konin Gr.142: the delivery of Lusnia (added 2026-11-29)".
-
-- [ ] **Konin Gr.142: is the corrected year 1771 or 1770?** (`t943-third-judgment-year`, question). Both copies of the delivery of Lusnia at Konin date the third judgment against Antoni
-      Prusimski; you read "Elapso 1771" and "1771" on the spot sheet. Two other
-      documents have 1770 for the same judgment: the copy at Kalisz ("anno elapso 1770",
-      Gr.414) and the decree of the boundary commission of 1775, which says it was
-      entered at Kalisz in 1770 (Konin Gr.145). On 105a verso the clerk first wrote "in
-      the present year" and changed it to "in the past year", with the last figure
-      written over, and the past year of an act of November 1771 is 1770. Which should
-      the text read?
-      Options: 1770 in both copies / 1771 in both copies, as I read it / 1770 in the first copy, 177[?] in the second
-      Concerns: [Konin Gr.142, document 1](/documents/app53170koningr142/1/), [Kalisz Gr.414](/documents/app53150kaliszgr414/1/), [Konin Gr.145](/documents/app53170koningr145/1/)
-      Full discussion: NEEDS_CONFIRMATION, "APP 53/17/0/-/Konin Gr.142: the delivery of Lusnia (added 2026-11-29)".
-
-- [ ] **Konin Gr.142: place the folds of three scans** (`t942-konin-gr142-folds`, task). The three openings of Konin Gr.142 (leaves 105a verso to 105d) are cut at folds proposed
-      by Claude. The fold page is on your PC at
-      review/app53170koningr142/folds/index.html: check the red line on each, move it if
-      needed, save, and hand over folds_app53170koningr142.json. If the folds are right
-      as they are, say so.
-      Concerns: [Konin Gr.142](/sources/app53170koningr142/)
 
 ## Prusimski-era court books, 1589-1788
 

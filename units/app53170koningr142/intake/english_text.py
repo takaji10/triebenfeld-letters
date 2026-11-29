@@ -50,7 +50,7 @@ PAGES = {
  '0105_a2': '\n\n'.join([
     THIRD,
     '[Translator\'s note: The clerk first wrote "in the present year", struck out "present" and wrote "past" above it, and changed the last '
-    'figure of the year. The copy of this act entered at Kalisz has "in the past year 1770", and the decree of the boundary commission of 1775 gives 1770.]',
+    'figure of the year from 0 to 1. The copy of this act entered at Kalisz has "in the past year 1770", and the decree of the boundary commission of 1775 gives 1770.]',
     TENOR,
     POLISH % ('is', 'Kinos', 'Frynderberk'),
     'Which delivery of possession having thus been completed, no one contesting it, and the inventory having been drawn up, [the office] left '
@@ -74,7 +74,7 @@ PAGES = {
     '[Translator\'s note: "disregarding" (dissimulari): the other copies have dislimitari, "demarcating".]']),
  '0105_c2': '\n\n'.join([
     CROSS + ' ' + THIRD,
-    '[Translator\'s note: The last figure of the year is written over another. The copy of this act entered at Kalisz and the decree of the boundary commission of 1775 have 1770.]',
+    '[Translator\'s note: The copy of this act entered at Kalisz and the decree of the boundary commission of 1775 have 1770.]',
     TENOR,
     POLISH % ('are', 'Kines', 'Frinderberg')]),
  '0105_d1': '\n\n'.join([

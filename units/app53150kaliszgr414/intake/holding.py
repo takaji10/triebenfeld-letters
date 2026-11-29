@@ -91,6 +91,9 @@ DROP_NOTES = {
     '22': 'on "in supra seu Borra" as a correction by the clerk; the scan has "in sylva seu Borra"',
 }
 FIXES = [
+    ('Antoni Pisarz, Wawrzyniec Welner.', 'Antoni Pisarz, Wawrzyniec Wetner.',
+     'the editor, 2026-11-29 (t941): as in the two Konin copies'),
+    ("follow Welner's name in the manuscript", "follow Wetner's name in the manuscript", 'as above'),
     ('Maci Klinczpor, Brudzewski the shepherd, Antoni Pisarz', 'Maciej Klinczpor the shepherd, Brudzewski, Antoni Pisarz',
      'the comma stands after "owczarz" (the editor, 2026-11-29, on the spot sheet of Konin Gr.142)'),
     ('Which delivery of possession, therefore — the delivery having been formally challenged by name through the records, '

@@ -5849,3 +5849,5 @@ beside it; **answered and built the same day** (the holding's `notes.md`; folds 
   wood. For any court paper of this dispute, search Konin Gr.145 (leaves 712 to 714) for its date and kind first, and
   before the spot sheet is made: the year question would have been put with its evidence.
 - **The audit by a second reader earned its keep again** (one fact wrong in four places, the style of the page).
+- **Two sessions took the same to-do number on one day** (t940, cloud and desktop): fetch before numbering a new item;
+  the desktop's became t944.
