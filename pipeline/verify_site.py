@@ -984,6 +984,17 @@ def main():
             if 'name="robots" content="noindex"' not in f.read():
                 fail('to-do list: the page /todo/ must carry noindex')
 
+    # ---- the reading guide's quotations ------------------------------------
+    # Every Latin quotation of the court-books guide must stand in a transcription
+    # (docs/COURT_RECORDS_GUIDE_PLAN.md, section 4, step 5): a correction of the text that the
+    # guide quotes fails the build until the quotation follows it.
+    _r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                         'guide', 'check_quotes.py')], capture_output=True, text=True)
+    if _r.returncode != 0:
+        fail('reading guide: ' + ' | '.join(l.strip() for l in _r.stdout.splitlines() if 'MISSING' in l))
+    else:
+        print('  reading guide: every Latin quotation stands in its transcription')
+
     # ---- summary ----------------------------------------------------------
     print()
     if failures:

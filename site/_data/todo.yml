@@ -18,6 +18,31 @@ groups:
     note: The old text still listed Poznań Gr.1181 as missing; it is built (units/app5320pozgr1181).
     editor_note: ''
     h: d8a9e057
+- name: The reading guide to the court books
+  items:
+  - id: t940-guide-voice-chapters-3-4
+    title: Read chapters 3 and 4 of the court-books guide and rule on their voice
+    kind: decision
+    text: 'The guide to reading the Latin court books (docs/COURT_RECORDS_GUIDE_PLAN.md) now has two chapters
+      on the site: chapter 3, the court summoner''s report, and chapter 4, the protest (/guide/court-books/).
+      The plan asks for your ruling on the voice of the pilot chapter before the rest are written; chapter
+      4 was written in the same voice at the word "continue". Each chapter sets out how its kind of entry
+      is built, part by part, with the Latin in italics and the English after it, then reads one whole
+      entry and gives a second to try, the answer folded. Your ruling decides how chapters 2, 5-7 and
+      8-15 are written.'
+    options:
+    - Keep this voice and go on with the other chapters
+    - Shorter chapters, fewer parts explained
+    - More history of the courts and the quarrel, less grammar
+    links:
+    - label: Konin Gr.119, the report read in chapter 3
+      href: /documents/app53170koningr119/4/
+    - label: Konin Gr.115, the protest read in chapter 4
+      href: /documents/app53170koningr115/9/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: ac7c2048
 - name: Prusimski-era court books, 1589-1788
   items:
   - id: t906-jm-illustris-magnificus
@@ -1240,8 +1265,8 @@ groups:
     h: b1489c72
 counts:
   question: 15
-  decision: 15
+  decision: 16
   task: 16
   claude: 11
   waiting: 8
-total: 65
+total: 66

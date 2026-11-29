@@ -6642,3 +6642,9 @@ sources-icon.html`).
 
 - The editor identified the teacher Samuel Adolph's home in the contract of 1820 (APP 53/968/0/-/782) as the nearby colony of Borowiec; spelled after Chodyła's Borowieckie Stare and Nowe Olędry of the Grodziec estate (Breyer: "Borowetzer Gemeine" beside "Grontzer Holland"). The holding's page names it; the transcription keeps "Borwiezer Holland".
 
+
+## 2026-11-29 - The reading guide: chapter 4, the protest, and the quotation check
+
+- `site/guide/court-books/protests.md`: chapter 4 of the court-books guide, written from all seventeen protests of the Konin registers (1773-1783): who protests, the register's note (*Videatur hoc loco ... facta in Productis*) against the protest in full, the ten parts, the protest *in vim diligentiae*, protest and counter-protest (Górski and Chełmski, June 1782), the Polish protests (a pointer to Part Three), Chełmski's protest of 1773 read part by part, and Nosalski's of 1779 as the exercise. A second reader checked every general statement against all seventeen; its corrections are taken in (the claims narrowed to "often" or "most" where the entries say so; the Tracholz claim told as Prusimski's protest tells it).
+- `pipeline/guide/check_quotes.py`: every Latin quotation of the guide must stand in a transcription; run by `pipeline/verify_site.py`. Chapter 3's quotations brought up to the Latin audit's expansions (one requoted from Konin Gr.118, doc. 26, with its link; "etc." in the royal title made "...").
+- The contents page links chapter 4; chapters 3 and 4 have previous and next links at the foot.

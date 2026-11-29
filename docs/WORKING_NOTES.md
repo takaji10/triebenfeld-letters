@@ -5409,6 +5409,20 @@ The commit "Holding pages to the rules: Oe 1 Bü 14526" (064634c7) left raw `>>>
   named document.** The reader was itself wrong once ("praesente Economo" is attested, Konin Gr.117): its
   findings are checked before acting.
 
+- **Chapter 4, the protest** (2026-11-29). Written from all seventeen protests (the `doc_type` list in
+  `dataset/letters.json`, not the harvest's fifteen in `formulas.yml`, which left out the two Polish ones).
+  The second reader again caught claims stronger than the entries: "usual opening ex Eo Quia" (six of ten),
+  "some protests have no heading" (one), "a gerund says what he guards" (often), *in vim diligentiae* "not
+  against a wrong already done" (both examples answer one), a party's account told as fact (Tracholz's
+  claim, which Prusimski's protest denies), and the worked example said to have "every part but" two when it
+  lacked four. **Count the parts of a worked example against the list before saying what it lacks; tell a
+  protest's story as the protester's.** The quotation check is now a script
+  (`pipeline/guide/check_quotes.py`, run by `verify_site.py`); it compares with brackets and tildes dropped
+  and **doubled letters made single**, because the Latin audit expands the doubled plural consonant written
+  once ("Cittos~" stands as "Cit[at]os"): after the audit, chapter 3's quotations no longer matched until
+  requoted. An exercise shows the clerk's unexpanded forms, so it cannot be pasted from the transcription
+  once the audit has expanded it.
+
 ## The Latin audit planned (2026-11-27)
 
 The editor asked for a full audit of the Latin transcriptions with the tilde forms expanded, and for the

@@ -29,7 +29,7 @@ What the guide says holds for these courts and these years. Much of it may carry
 1. Before you begin: the courts and their books *(in preparation)*
 2. How an entry is built *(in preparation)*
 3. [The court summoner's report]({{ '/guide/court-books/reports/' | relative_url }})
-4. The protest *(in preparation)*
+4. [The protest]({{ '/guide/court-books/protests/' | relative_url }})
 5. The short entries: register notes, certifications, deliveries of possession *(in preparation)*
 6. The acknowledgement and the transfer *(in preparation)*
 7. The decree of the land court *(in preparation)*

@@ -5,7 +5,10 @@ I've often thought about creating a simple guide to help a newbie who is trying 
 records - things about expansion marks, commonly abbreviated words, structure of entries, etc. ...
 Perhaps something for each type of court record that I've handled?"
 
-Nothing is built. This file is the plan, for the editor to rule on (section 7).
+**Built (2026-11-29):** the contents page and chapters 3 (the court summoner's report) and 4 (the
+protest) under `site/guide/court-books/`; the harvest and the readers' files in `reference/guide/`; the
+quotation check `pipeline/guide/check_quotes.py`, run by `verify_site.py` (step 5 of section 4). The
+editor's ruling on the voice is asked as TODO t940. Next by section 5: chapters 2, 5, 6 and 7.
 
 ## 1. What the guide rests on
 
