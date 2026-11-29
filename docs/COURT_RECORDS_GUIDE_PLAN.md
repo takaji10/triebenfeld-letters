@@ -5,7 +5,10 @@ I've often thought about creating a simple guide to help a newbie who is trying 
 records - things about expansion marks, commonly abbreviated words, structure of entries, etc. ...
 Perhaps something for each type of court record that I've handled?"
 
-Nothing is built. This file is the plan, for the editor to rule on (section 7).
+**Built (2026-11-29):** the contents page and chapters 3 (the court summoner's report) and 4 (the
+protest) under `site/guide/court-books/`; the harvest and the readers' files in `reference/guide/`; the
+quotation check `pipeline/guide/check_quotes.py`, run by `verify_site.py` (step 5 of section 4). The
+editor's ruling on the voice is asked as TODO t940. Next by section 5: chapters 2, 5, 6 and 7.
 
 ## 1. What the guide rests on
 
@@ -38,6 +41,14 @@ and the English. The material, counted 2026-11-26:
   and the holdings' notes: *per*, not *pro*, for the p with a stroke through its tail; *Patrui*,
   not *Patrii*; the sitting's heading belongs to the entries **after** it; the crosses that
   place an insertion; struck words are left out; a word is never completed from the sense.
+
+- **Paciorkowski for boundaries** (the editor, 2026-11-29: "you can rely on Paciorkowski if something
+  related to borders needs to be explained. You can cite it directly"). Where a chapter explains boundary
+  procedure (the commission, the boundary surveyor, the viewing, the mounds, the condescension, the
+  protests in a boundary suit), it quotes the handbook (`literature/paciorkowski1776`, cited "Paciorkowski
+  (1776) [= Lochowski 1641]") from its Latin, with the edition's English and a link to the page
+  (`/literature/paciorkowski1776/#p-N`). Begun in chapters 3 (p. 43) and 4 (pp. 4, 12, 39, 64);
+  `check_quotes.py` checks those quotations against `original.md`.
 
 ## 2. The editor's rulings (2026-11-26)
 

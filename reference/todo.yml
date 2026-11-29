@@ -17,6 +17,31 @@ items:
     label: Konin Gr.145
   nc: APP 53/21/0/-/Pyzdry Gr.115
   audit_note: The old text still listed Poznań Gr.1181 as missing; it is built (units/app5320pozgr1181).
+- id: t940-guide-voice-chapters-3-4
+  group: The reading guide to the court books
+  title: Read chapters 3 and 4 of the court-books guide and rule on their voice
+  kind: decision
+  text: 'The guide to reading the Latin court books (docs/COURT_RECORDS_GUIDE_PLAN.md) now has two chapters
+    on the site: chapter 3, the court summoner''s report, and chapter 4, the protest (/guide/court-books/).
+    The plan asks for your ruling on the voice of the pilot chapter before the rest are written; chapter 4
+    was written in the same voice at the word "continue". Each chapter sets out how its kind of entry is
+    built, part by part, with the Latin in italics and the English after it, then reads one whole entry and
+    gives a second to try, the answer folded. Your ruling decides how chapters 2, 5-7 and 8-15 are written.'
+  options:
+  - Keep this voice and go on with the other chapters
+  - Shorter chapters, fewer parts explained
+  - More history of the courts and the quarrel, less grammar
+  links:
+  - type: doc
+    slug: app53170koningr119
+    n: 4
+    label: Konin Gr.119, the report read in chapter 3
+  - type: doc
+    slug: app53170koningr115
+    n: 9
+    label: Konin Gr.115, the protest read in chapter 4
+  nc: ''
+  audit_note: ''
 - id: t906-jm-illustris-magnificus
   group: Prusimski-era court books, 1589-1788
   title: Correct "His Honour" for JM in the English of Konin Gr.119

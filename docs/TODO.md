@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-65 open: 15 question, 15 decision, 16 task, 11 claude, 8 waiting.
+66 open: 15 question, 16 decision, 16 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -18,6 +18,19 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       in NEEDS_CONFIRMATION.
       Concerns: [Konin Gr.145](/sources/app53170koningr145/)
       Full discussion: NEEDS_CONFIRMATION, "APP 53/21/0/-/Pyzdry Gr.115".
+
+## The reading guide to the court books
+
+- [ ] **Read chapters 3 and 4 of the court-books guide and rule on their voice** (`t940-guide-voice-chapters-3-4`, decision). The guide to reading the Latin court books (docs/COURT_RECORDS_GUIDE_PLAN.md) now has
+      two chapters on the site: chapter 3, the court summoner's report, and chapter 4,
+      the protest (/guide/court-books/). The plan asks for your ruling on the voice of
+      the pilot chapter before the rest are written; chapter 4 was written in the same
+      voice at the word "continue". Each chapter sets out how its kind of entry is
+      built, part by part, with the Latin in italics and the English after it, then
+      reads one whole entry and gives a second to try, the answer folded. Your ruling
+      decides how chapters 2, 5-7 and 8-15 are written.
+      Options: Keep this voice and go on with the other chapters / Shorter chapters, fewer parts explained / More history of the courts and the quarrel, less grammar
+      Concerns: [Konin Gr.119, the report read in chapter 3](/documents/app53170koningr119/4/), [Konin Gr.115, the protest read in chapter 4](/documents/app53170koningr115/9/)
 
 ## Prusimski-era court books, 1589-1788
 
