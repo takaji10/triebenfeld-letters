@@ -5872,3 +5872,13 @@ beside it; **answered and built the same day** (the holding's `notes.md`; folds 
 - **The audit by a second reader earned its keep again** (one fact wrong in four places, the style of the page).
 - **Two sessions took the same to-do number on one day** (t940, cloud and desktop): fetch before numbering a new item;
   the desktop's became t944.
+
+## Konin Gr.150, leaf 294 (2026-11-29)
+
+One page the editor thought marginal ("about Prusimski's Grab estate"); read before deciding, it was the citation of Konin Gr.118,
+document 2 ("prout Copia in productis"), on Katarzyna Prusimska's debts and the goods left at Trąbczyn: included at their
+word. **Read a doubtful page against the registers' "in productis" notes before ruling it out; the place of a hearing is
+not its subject.** The editor's rulings: one document, no timeline event, no other image. State: first pass and sheet
+(t945), `units/app53170koningr150/intake/`. On a clear hand the blind reader with enlarged strips was a true second reader
+(21000, 1781, "adora" confirmed), as it had not been on Gr.142's cursive.
+- The clerk's p signs: straight stroke = per, tail = pro, p inside a loop = prae.

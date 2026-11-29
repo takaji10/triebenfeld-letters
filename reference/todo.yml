@@ -1,22 +1,23 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
-- id: t008-supply-transcriptions-for-three
+- id: t945-konin-gr150-spot-sheet
   group: APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
-  title: Supply a transcription for the court-book folder Konin Gr.150
+  title: 'Konin Gr.150: check the transcription of leaf 294 on the spot sheet'
   kind: task
-  text: 'One court-book folder of the Prusimski era still has an image but no text: Relationes-oblatae
-    Konin Gr.150 (1781), one scan. Without a transcription it cannot be built as a holding; Claude can
-    make a first pass for you to check, as for Konin Gr.142. Pyzdry Gr.75, Poznań Gr.1181 and Pyzdry
-    Gr.115 have since been built, as has Konin Gr.142; for Gr.115 the entry''s date and the
-    two "gara" column headings remain open in NEEDS_CONFIRMATION.'
+  text: 'Leaf 294 of Relationes-oblatae Konin Gr.150 (1781) is the citation of Antoni Prusimski by Stefan Zielonacki,
+    judge of the Kalisz land court, of 9 April 1781, over 21,000 złoty and the goods that Katarzyna Prusimska left at
+    Trąbczyn; Konin Gr.118, document 2, notes that it was brought in. Claude made the first-pass transcription on
+    2026-11-29. The spot sheet has 13 questions and the 33 lines beside pictures of the page; ask Claude to serve it.
+    The English, the summary and the page are written after your answers.'
   options: []
   links:
-  - type: unit
-    slug: app53170koningr145
-    label: Konin Gr.145
-  nc: APP 53/21/0/-/Pyzdry Gr.115
-  audit_note: The old text still listed Poznań Gr.1181 as missing; it is built (units/app5320pozgr1181).
+  - type: doc
+    slug: app53170koningr118
+    n: 2
+    label: Konin Gr.118, document 2
+  nc: ''
+  audit_note: ''
 - id: t940-guide-voice-chapters-3-4
   group: The reading guide to the court books
   title: Read chapters 3 and 4 of the court-books guide and rule on their voice
@@ -1247,6 +1248,11 @@ items:
   nc: The literature
   audit_note: ''
 done:
+- id: t008-supply-transcriptions-for-three
+  title: Supply a transcription for the court-book folder Konin Gr.150
+  date: '2026-11-29'
+  answer: Included; Claude makes the first pass
+  note: 'The editor: "Yes, include it", one document, no timeline event, no image of 294 verso. Continued as t945.'
 - id: t943-third-judgment-year
   title: 'Konin Gr.142: is the corrected year 1771 or 1770?'
   date: '2026-11-29'

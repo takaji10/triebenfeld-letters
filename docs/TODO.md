@@ -10,14 +10,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
-- [ ] **Supply a transcription for the court-book folder Konin Gr.150** (`t008-supply-transcriptions-for-three`, task). One court-book folder of the Prusimski era still has an image but no text: Relationes-
-      oblatae Konin Gr.150 (1781), one scan. Without a transcription it cannot be built
-      as a holding; Claude can make a first pass for you to check, as for Konin Gr.142.
-      Pyzdry Gr.75, Poznań Gr.1181 and Pyzdry Gr.115 have since been built, as has Konin
-      Gr.142; for Gr.115 the entry's date and the two "gara" column headings remain open
-      in NEEDS_CONFIRMATION.
-      Concerns: [Konin Gr.145](/sources/app53170koningr145/)
-      Full discussion: NEEDS_CONFIRMATION, "APP 53/21/0/-/Pyzdry Gr.115".
+- [ ] **Konin Gr.150: check the transcription of leaf 294 on the spot sheet** (`t945-konin-gr150-spot-sheet`, task). Leaf 294 of Relationes-oblatae Konin Gr.150 (1781) is the citation of Antoni Prusimski
+      by Stefan Zielonacki, judge of the Kalisz land court, of 9 April 1781, over 21,000
+      złoty and the goods that Katarzyna Prusimska left at Trąbczyn; Konin Gr.118,
+      document 2, notes that it was brought in. Claude made the first-pass transcription
+      on 2026-11-29. The spot sheet has 13 questions and the 33 lines beside pictures of
+      the page; ask Claude to serve it. The English, the summary and the page are
+      written after your answers.
+      Concerns: [Konin Gr.118, document 2](/documents/app53170koningr118/2/)
 
 ## The reading guide to the court books
 
