@@ -10,7 +10,8 @@ Every quotation in site/guide/court-books/*.md that is
   - a blockquote line set wholly in italics (> *...*), or
   - an inline italic stretch of four words or more,
 
-must stand in the Latin (or Polish) text of a document of dataset/letters.json. Before comparing,
+must stand in the Latin (or Polish) text of a document of dataset/letters.json, or in the original
+text of a work of the literature (literature/<slug>/original.md). Before comparing,
 both sides lose everything in square brackets (the guide's added expansions and the transcription's
 own supplied letters and expansions, so "Cit[at]os" reads "Citos") and the tilde, and runs of space are made one; a quotation with "..." is split
 there and each piece looked up on its own. A piece of fewer than three words is not checked. The
@@ -25,6 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 GUIDE = os.path.join(ROOT, 'site', 'guide', 'court-books')
 
 LINK = re.compile(r"/documents/([a-z0-9]+)/(\d+)/")
+LITLINK = re.compile(r"/literature/([a-z0-9]+)/")
 BQ = re.compile(r"^>\s*\*(.+)\*\s*$")
 INLINE = re.compile(r"(?<![\*\w])\*([^*\n]+?)\*(?![\*\w])")
 
@@ -46,12 +48,20 @@ def main():
     texts = {}
     for d in docs:
         texts[d['uid']] = ' ' + norm(d.get('text') or '') + ' '
+    # the literature the guide cites directly (Paciorkowski on boundary procedure: the editor,
+    # 2026-11-29): its original text, by work, page marks and all
+    lit = os.path.join(ROOT, 'literature')
+    for w in sorted(os.listdir(lit)):
+        f = os.path.join(lit, w, 'original.md')
+        if os.path.isfile(f):
+            raw = re.sub(r"^\[p\. [^\]]+\]\s*$", " ", io.open(f, encoding='utf-8').read(), flags=re.M)
+            texts['lit:' + w] = ' ' + norm(raw) + ' '
     misses = 0
     for fn in sorted(os.listdir(GUIDE)):
         if not fn.endswith('.md'):
             continue
         src = io.open(os.path.join(GUIDE, fn), encoding='utf-8').read()
-        linked = ['%s-%s' % m for m in LINK.findall(src)]
+        linked = list(dict.fromkeys(['%s-%s' % m for m in LINK.findall(src)] + ['lit:' + w for w in LITLINK.findall(src)]))
         quotes = []
         for line in src.splitlines():
             m = BQ.match(line)

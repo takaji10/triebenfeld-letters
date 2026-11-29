@@ -5423,6 +5423,13 @@ The commit "Holding pages to the rules: Oe 1 Bü 14526" (064634c7) left raw `>>>
   requoted. An exercise shows the clerk's unexpanded forms, so it cannot be pasted from the transcription
   once the audit has expanded it.
 
+- **The guide may cite Paciorkowski directly on boundaries** (the editor, 2026-11-29). Its model citation
+  and model decrees are the best witness of what the Konin entries were for: a protest is the ground of a
+  later citation ("inhærendo Protestationi suæ", p. 4), a summoner's viewing is produced as evidence at the
+  hearing (pp. 39, 43), a settlement cancels the protests (p. 64). Find passages in `english.md` (page marks
+  `[p. N]`), quote the Latin from `original.md` exactly (æ, &), link `#p-N`. The quotation check reads the
+  literature's `original.md` as well as the transcriptions.
+
 ## The Latin audit planned (2026-11-27)
 
 The editor asked for a full audit of the Latin transcriptions with the tilde forms expanded, and for the

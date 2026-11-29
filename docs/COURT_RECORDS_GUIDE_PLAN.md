@@ -42,6 +42,14 @@ and the English. The material, counted 2026-11-26:
   not *Patrii*; the sitting's heading belongs to the entries **after** it; the crosses that
   place an insertion; struck words are left out; a word is never completed from the sense.
 
+- **Paciorkowski for boundaries** (the editor, 2026-11-29: "you can rely on Paciorkowski if something
+  related to borders needs to be explained. You can cite it directly"). Where a chapter explains boundary
+  procedure (the commission, the boundary surveyor, the viewing, the mounds, the condescension, the
+  protests in a boundary suit), it quotes the handbook (`literature/paciorkowski1776`, cited "Paciorkowski
+  (1776) [= Lochowski 1641]") from its Latin, with the edition's English and a link to the page
+  (`/literature/paciorkowski1776/#p-N`). Begun in chapters 3 (p. 43) and 4 (pp. 4, 12, 39, 64);
+  `check_quotes.py` checks those quotations against `original.md`.
+
 ## 2. The editor's rulings (2026-11-26)
 
 - **A web page on the site that reads like a book**: continuous prose in chapters, read from the
