@@ -6,18 +6,27 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-65 open: 15 question, 15 decision, 16 task, 11 claude, 8 waiting.
+66 open: 15 question, 15 decision, 17 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
-- [ ] **Supply transcriptions for three court-book folders without texts** (`t008-supply-transcriptions-for-three`, task). Three court-book folders of the Prusimski era still have images but no text:
-      Inscriptiones Pyzdry Gr.75, Relationes-oblatae Konin Gr.142 and Gr.150. Without
-      your transcription of each they cannot be built as holdings. Relationes Poznań
-      Gr.1181 and Relationes Pyzdry Gr.115 (your transcription of the table on page 543)
-      have since been built; for Gr.115 the entry's date and the two "gara" column
+- [ ] **Supply a transcription for the court-book folder Konin Gr.150** (`t008-supply-transcriptions-for-three`, task). One court-book folder of the Prusimski era still has an image but no text: Relationes-
+      oblatae Konin Gr.150 (1781), one scan. Without a transcription it cannot be built
+      as a holding; Claude can make a first pass for you to check, as for Konin Gr.142.
+      Pyzdry Gr.75, Poznań Gr.1181 and Pyzdry Gr.115 have since been built, and Konin
+      Gr.142 is in work (t940); for Gr.115 the entry's date and the two "gara" column
       headings remain open in NEEDS_CONFIRMATION.
       Concerns: [Konin Gr.145](/sources/app53170koningr145/)
       Full discussion: NEEDS_CONFIRMATION, "APP 53/21/0/-/Pyzdry Gr.115".
+
+- [ ] **Konin Gr.142: check the first-pass transcription on the spot sheet** (`t940-konin-gr142-spot-sheet`, task). Leaves 105a to 105d of Relationes-oblatae Konin Gr.142 (1770-1773) are two copies of one
+      act, the delivery of the Lusnia wood and its twelve settlers to Stanisław Chełmski
+      on 4 November 1771, entered at Konin on 2 December 1771; Kalisz Gr.414 is a third.
+      Claude made the first-pass transcription on 2026-11-29. The spot sheet has 38
+      questions (ten of them on Kalisz Gr.414) and the whole text beside pictures of the
+      page. Ask Claude to serve it; answers save as you go. The English, the summaries
+      and the holding's page are written after your answers.
+      Concerns: [Kalisz Gr.414](/documents/app53150kaliszgr414/1/), [Konin Gr.115, document 4](/documents/app53170koningr115/4/)
 
 ## Prusimski-era court books, 1589-1788
 

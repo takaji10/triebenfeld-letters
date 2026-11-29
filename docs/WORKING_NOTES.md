@@ -5807,3 +5807,31 @@ things learned while measuring it:
   own, run the steps after it too (person_pages, place_pages, map_pages,
   coords, search_indexes) before Jekyll, or verify_site fails on "the year
   range selector is None-None".
+
+## Konin Gr.142: a first pass from nothing, and its sheet (2026-11-29)
+
+The editor asked for a first-pass transcription of leaves 105a to 105d (four images, no text) and a spot sheet
+to find the errors in. Their rulings: two documents (105a to 105b verso; 105c to 105d), each with its note of entry
+set apart; 105b verso included, turned 90 degrees counter-clockwise; no 105d verso exists; Kalisz Gr.414 checked
+against these copies on the same sheet; the English may follow theirs of Gr.414; the scans are the archive's
+(https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228); the signatories Laurentius Wstowski and
+Martinus Starza S[?]arnawski. State: `units/app53170koningr142/intake/first_pass.txt` (the text), the sheet's spec
+beside it, no unit.yml yet. **Next: `first_pass_sheet.py --unit app53170koningr142 --read`, apply, build** (page ids
+0105_a1, _a2, _b1, _b2, _c1, _c2, _d1; folds proposed 2448, 2408, 2442 for 105b, 105c, 105d; the fold page still to be shown).
+
+- **Look for another copy before transcribing.** A grep of the corpus for the settlers' names found the act already in
+  the edition (Kalisz Gr.414, the editor's transcription). It tells where to look, not what to write: the copies differ
+  ("dislimitari" / "dissimulari", "Casaque" / "Actaque").
+- **`pipeline/review/first_pass_sheet.py`** is the sheet for a text that is not in the edition yet: questions with
+  pictures, then the whole text in boxes of four or five lines under their picture, each line correctable, saved at once.
+  Its spec is JSON made by a script in the unit's intake. Use it again for Konin Gr.150.
+- **The blind Sonnet reader could not read the fast cursive of document 1**, even from enlarged half-width strips (about
+  half the Polish was guesswork, though it opened every strip), and only confirmed the clearer hand of document 2.
+  A first blind run given page bands enlarged nothing at all. On such a hand the second witness is another
+  copy of the text, not another reader; say so on the sheet.
+- **The led reader's one "sure" omission was not one** ("oddaie się dobra" stood in the text it was given). Check each
+  finding against the text as well as against the page.
+- **An earlier correction of Claude's was wrong**: Gr.414's "jurevicentis" was changed to "jurevincentis" on 2026-10-07 "on the
+  scan"; all three copies have "jurevicentis". A change towards a better Latin word is the kind to look at twice.
+- **A contact sheet of every picture before the sheet is served** (each question's and each block's crop, labelled, on
+  one image) shows a wrong box at a glance: two of 88 were off.
