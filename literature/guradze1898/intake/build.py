@@ -93,7 +93,10 @@ def paginate(body, notes, starts_tsv, problems):
         if n != 1:
             problems.append(f'{starts_tsv}, p. {page}: anchor {anchor!r} found {n} times')
             continue
-        cuts.append((page, body.index(anchor)))
+        at = body.index(anchor)
+        if at and body[at - 1].isalpha():
+            problems.append(f'{starts_tsv}, p. {page}: anchor {anchor!r} starts inside a word')
+        cuts.append((page, at))
     if [c for _, c in cuts] != sorted(c for _, c in cuts):
         problems.append(f'{starts_tsv}: anchors out of order')
     if [p for p, _ in cuts] != list(range(FIRST_PAGE, FIRST_PAGE + len(cuts))):

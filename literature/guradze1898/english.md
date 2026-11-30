@@ -784,13 +784,13 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^31]:  Knapp, a. a. O. Theil II S. 96\.
 
-[^32]:  Novam corpus constitutionum etc. Herausgegeben von der Berliner Akademie der Wissenschaften 1772, Nr. 49\.
+[^32]:  Novum corpus constitutionum etc. Herausgegeben von der Berliner Akademie der Wissenschaften 1772, Nr. 49\.
 
 [^33]:  Nov. corp. 1773, Nr. 52 § 13 g.
 
 [^34]:  Joh. Herb. de Fulstein: Statuta regni Poloniae. Danzig und Warschau, 1693\.
 
-[^35]:  Zu diesem Schluß kommt auch Reg.-Rath Thoma a. a. O. (s. S. 2 Anm. 1\) und Geh. St.-Arch. Rp. 87 A. Regul. Gener. Nr. 18 0\.
+[^35]:  Zu diesem Schluß kommt auch Reg.-Rath Thoma a. a. O. (s. S. 2 Anm. 1\) und Geh. St.-Arch. Rp. 87 A. Regul. Gener. Nr. 18 C.
 
 [^36]:  Knapp: a. a. O. Theil I S. 93, Theil II S. 96\.
 
@@ -810,7 +810,7 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^44]:  „Beamte" heißen die Domänenpächter. Die Staatsbeamten werden gewöhnlich als „Staatsbedienstete" bezeichnet.
 
-[^45]:  „Was nun das Loslassungsgeld betrifft, so haben wir zwar in Ostpreußen bei unseren Domänen alle Loslassungsgelder schon längst abgeschafft; gleichwie aber einerseits bei unseren Domänen in Westpreußen als auch bei den Besitzern adliger u. anderer Güter sowohl in West- als in Ostpreußen diese Loslassungsgelder nicht allein zu den Früchten der Gerichtsbarkeit und zur Entschädigung für die dagegen zu tragenden vielfältigen Lasten der Gerichtsbarkeit gehören; anderentheils wir auch dagegen deren Bestimmung in quanto nicht mehr der Willkür der Gutsherren und der Beamten überlassen können, setzen wir hiermit folgende Grundsätze fest, wie viel in jedem Falle von den die Loslassung verlangenden Unterthanen zu entrichten und in welchen Fällen sie ganz umsonst zu ertheilen sei."
+[^45]:  „Was nun das Loslassungsgeld betrifft, so haben wir zwar in Ostpreußen bei unseren Domänen alle Loslassungsgelder schon längst abgeschafft; gleichwie aber einerseits bei unseren Domänen in West-Preußen als auch bei den Besitzern adliger u. anderer Güter sowohl in West- als in Ostpreußen diese Loslassungsgelder nicht allein zu den Früchten der Gerichtsbarkeit und zur Entschädigung für die dagegen zu tragenden vielfältigen Lasten der Gerichtsbarkeit gehören; anderentheils wir auch dagegen deren Bestimmung in quanto nicht mehr der Willkür der Gutsherren und der Beamten überlassen können, setzen wir hiermit folgende Grundsätze fest, wie viel in jedem Falle . . . . . von den die Loslassung verlangenden Unterthanen zu entrichten und in welchen Fällen sie ganz umsonst zu ertheilen sei."
 
 [^46]:  Knapp a. ‘a. O. Theil I S. 92 ff.
 
@@ -854,19 +854,19 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^66]:  Nov. corp. 1777\. Nr. 37\.
 
-[^67]:  „Den spanischen Mantel tragen müssen" ist eine Leibesstrafe, da der, so sie aussteht, einen tiefen und schweren Zober tragen muß, durch dessen Boden er den Kopf steckt. Bgl. Grimms Wörterbuch der deutschen Sprache.
+[^67]:  „Den spanischen Mantel tragen müssen" ist eine Leibesstrafe, da der, so sie aussteht, einen tiefen und schweren Zober tragen muß, durch dessen Boden er den Kopf steckt. Vgl. Grimms Wörterbuch der deutschen Sprache.
 
 [^68]:  Ich konnte nicht feststellen, ob die Strafe des „Rostes" wirklich damals noch durch Rösten auf einem Feuer erfolgte, oder ob, was wohl wahrscheinlicher ist, Rost hier gleich Gitterwerk, Sparrenwerk anzunehmen ist, vielleicht eine Art Lattenarrest.
 
 [^69]:  Nov. corp. 1777 Nr. 38, 1787 Nr. 104, 1788 Nr. 40, 1789 Nr. 62, 1790 Nr. 3\.
 
-[^70]:  Nov. corp. 1780 Nr. 2, Nr. 11, Nr. 26 und Geh. St.-Arch. R. 87 A. Reg. Gen. Nr. 18 I). Bl. 23\.
+[^70]:  Nov. corp. 1780 Nr. 2, Nr. 11, Nr. 26 und Geh. St.-Arch. R. 87 A. Reg. Gen. Nr. 18 D. Bl. 23\.
 
 [^71]:  Vgl. das im Kap. IV Angeführte.
 
 [^72]:  Geh. St. Arch. R. 87 A. Reg. Gen. Nr. 18 D. Bl. 24\. („Zu finden in den Kammer-Deputations-Akten.")
 
-[^73]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 I). Bl. 25\.
+[^73]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 D. Bl. 25\.
 
 [^74]:  Beheim-Schwarzbach, a. a. O. in der Zeitschr. d. Hist. Ges. f. d. Prov. Posen. Bd. VII S. 197 ff.
 
@@ -882,9 +882,9 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^80]:  Nov. corp. 1790 Nr. 19\.
 
-[^81]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 I). Bl. 26\.
+[^81]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 D. Bl. 26\.
 
-[^82]:  V. Brünneck, a. a. O. S. 360\.
+[^82]:  v. Brünneck, a. a. O. S. 360\.
 
 [^83]:  Knapp. a. a. O. Theil I S. 14—15.
 
@@ -914,7 +914,7 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^96]:  Ebenda, Theil I S. 25 unten.
 
-[^97]:  V. Brünneck a. a. O. S. 364\.
+[^97]:  v. Brünneck a. a. O. S. 364\.
 
 [^98]:  Mylius a. a. O. Theil IV Abtheil. 2 Kap. 3\.
 
@@ -952,7 +952,7 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^115]:  Ebenda Nr. 18 d Bl. 26\.
 
-[^116]:  A. C. von Holsche: Geographie u. Statistik West-, Süd- u. Neu-Ostpreußens. Berlin, 1800-1807. 3 Bde. Bd. I S. 17 8\.
+[^116]:  A. C. von Holsche: Geographie u. Statistik West-, Süd- u. Neu-Ostpreußens. Berlin, 1800—1807. 3 Bde. Bd. I S. 178.
 
 [^117]:  Ebenda S. 187\.
 
@@ -996,7 +996,7 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^137]:  Geh. St.-Arch. R. 87 A. Reg. Gen. Nr. 18 d Bl. 35\.
 
-[^138]:  „Regierung" hießen damals (bis in die ersten Jahre unseres Jahrhunderts hinein) die höheren Gerichte, während die heutigen Regierungen Kriegs- u, Domänenkammern genannt wurden.
+[^138]:  „Regierung" hießen damals (bis in die ersten Jahre unseres Jahrhunderts hinein) die höheren Gerichte, während die heutigen Regierungen Kriegs- u. Domänenkammern genannt wurden.
 
 [^139]:  Vgl. Anm. 1\.
 
