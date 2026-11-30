@@ -1411,6 +1411,17 @@ cloud branches").
 
 ## The literature (2026-10-19)
 
+- **Find which printing the editor's text follows before paginating it**
+  (Guradze, 2026-11-30). The scan named in the work's notes was the Halle
+  dissertation; the editor's text was the journal version of the same year,
+  with another title, preface and pages. Compare the title and the first
+  page with the scan first. Page numbers in a contents the editor's file
+  carries may be their word processor's ("[**Kapitel**\t**14**](#anchor)",
+  a Google Docs table), not the print's.
+- **On the desktop, never pipe a Python script with non-ASCII text through
+  PowerShell** (`@'...'@ | python -`): the letters become "?" on the way in.
+  Write the script to a file (under `cache/`) and run it. Strings in
+  PowerShell's own commands, as in `[IO.File]::AppendAllText`, are safe.
 - **The literature page lists the works by author** (the editor,
   2026-10-20): the author surname first (`author_sort` in `work.yml`,
   "Breyer, Albert"; brackets for an attributed author; empty for an
