@@ -6653,3 +6653,8 @@ sources-icon.html`).
 - `pipeline/guide/check_quotes.py`: every Latin quotation of the guide must stand in a transcription; run by `pipeline/verify_site.py`. Chapter 3's quotations brought up to the Latin audit's expansions (one requoted from Konin Gr.118, doc. 26, with its link; "etc." in the royal title made "...").
 - The contents page links chapter 4; chapters 3 and 4 have previous and next links at the foot.
 - Paciorkowski cited directly where the guide explains boundary procedure (the editor's word, 2026-11-29): chapter 4 gains "What a protest was worth in a boundary case" (pp. 4, 12, 39, 64), chapter 3 the viewing as evidence at the hearing (p. 43). `check_quotes.py` also checks quotations from the literature's original texts.
+
+## 2026-11-30 - The to-do list audited
+
+- All 66 open items read against the repository (the commits since 2026-11-25, the changelog, NEEDS_CONFIRMATION, the holdings' notes and the files each item names). None was finished and still open: every item closed since the audit of 2026-11-25 had been moved to `done:` in its own sitting.
+- The open items trimmed to what is still to do: history and finished sub-steps taken out (t008, t017, t018, t067, t069, t074, t090, t093, t102, t110, t912, t920, t935); the audit notes of 2026-11-25 cleared; t054 reduced to Dr. Lidmanowski's dates, since Słupca is in the places register and has its own page (its bullet removed from NEEDS_CONFIRMATION, "Waiting on material"); t912 counts Konin Gr.142's online address.

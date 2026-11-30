@@ -561,12 +561,6 @@ What rests on Claude's reading rather than a document's statement:
       Zagórów) and the biography in his entry and the items' accounts rest
       on the Polish Wikipedia's article and the literature it names (S.
       Kumosa 1992), not on a register the edition holds. The editor's eye.
-    - **Słupca as a place.** The 1912 article is a study of the Słupca
-      powiat — the edition's own — but Słupca is not in the places
-      register, so its name is matched by no pattern and shows on no
-      place page. Whether the town should be a place of the edition (the
-      place pages hang on estates; Słupca is the powiat town and the
-      doctor's birthplace) is the editor's.
     - **The 1914 date of the housing survey** stands against the file's
       name ("1912-1913"): Polona's metadata, the issue's table of
       contents and the literature all give 1914, z. 6, pp. 432-440.

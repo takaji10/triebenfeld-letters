@@ -13,11 +13,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **Supply a transcription for the court-book folder Konin Gr.150** (`t008-supply-transcriptions-for-three`, task). One court-book folder of the Prusimski era still has an image but no text: Relationes-
       oblatae Konin Gr.150 (1781), one scan. Without a transcription it cannot be built
       as a holding; Claude can make a first pass for you to check, as for Konin Gr.142.
-      Pyzdry Gr.75, Poznań Gr.1181 and Pyzdry Gr.115 have since been built, as has Konin
-      Gr.142; for Gr.115 the entry's date and the two "gara" column headings remain open
-      in NEEDS_CONFIRMATION.
       Concerns: [Konin Gr.145](/sources/app53170koningr145/)
-      Full discussion: NEEDS_CONFIRMATION, "APP 53/21/0/-/Pyzdry Gr.115".
 
 ## The reading guide to the court books
 
@@ -63,9 +59,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Ingelfingen years) and I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's
       compensation for the confiscation, which you will supply later; its era is to be
       confirmed when it comes). Your scans of both are in your folders, with no
-      transcription. The table is in docs/HOHENLOHE_ERA_PLAN.md. You ruled on 2026-11-27
-      that the Hohenlohe operations after Jena and the IV. HA biography of Hohenlohe
-      will not be added.
+      transcription. The table is in docs/HOHENLOHE_ERA_PLAN.md.
       Concerns: [Nr. 1414 (already in)](/sources/ihagrrep7cnr1414/)
 
 ## The site as a whole
@@ -73,8 +67,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **Read the site's prose against your voice, at your word** (`t018-read-the-site-s`, waiting). Claude wrote docs/EDITORS_VOICE.md (2026-10-20) from three samples of your writing.
       Nothing on the site is changed against it until you say so. Before that you rule
       on the three places where your voice and HOUSE_STYLE differ, and on the side
-      roads. One pass is already done at your word: the process explanations were taken
-      off the published pages (2026-10-27). The voice read proper remains.
+      roads.
 
 - [ ] **Add a framed "side road" element, at your word** (`t019-add-a-framed-side`, waiting). You wished (2026-10-20) for a framed "side road": a brief contextual passage set visibly
       apart from the main text (EDITORS_VOICE.md, "Side roads on the site"). The site
@@ -167,15 +160,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Oe 1 Bü 14525](/sources/oe1bu14525/), [Żychliński (1891)](/literature/zychlinski1891/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
 
-- [ ] **Allow Seidel's notes onto their printed pages?** (`t920-add-seidel-s-notes`, decision). Seidel's 168 notes are in the edition: your files carry them as footnotes at the end,
-      and they have been in the edition's copy since October (its notes wrongly said
-      they were missing). Claude moved them onto their printed pages 257-266 under the
-      chapter headings, matched to your page photographs, so a note can be cited with
-      its page and its number in the print. That makes the site check that a hidden
-      work's text is not shown fail: a note cites the title of Kraus (2001), which the
-      Literature page shows. The check could leave note lines ("[^52]: ...") out of what
-      it looks for; Claude was not allowed to change the check without you. Say whether
-      to change it and move the notes.
+- [ ] **Allow Seidel's notes onto their printed pages?** (`t920-add-seidel-s-notes`, decision). Seidel's 168 notes are in the edition, as footnotes at the end of the text. Claude moved
+      them onto their printed pages 257-266 under the chapter headings, matched to your
+      page photographs, so a note can be cited with its page and its number in the
+      print. That makes the site check that a hidden work's text is not shown fail: a
+      note cites the title of Kraus (2001), which the Literature page shows. The check
+      could leave note lines ("[^52]: ...") out of what it looks for; Claude was not
+      allowed to change the check without you. Say whether to change it and move the
+      notes.
       Options: Change the check and move the notes onto their pages / Leave the notes at the end (as now)
       Concerns: [Seidel (2018)](/literature/seidel2018/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
@@ -216,29 +208,25 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Jutrzenka 1913, no. 8](/newspapers/jutrzenka1913z8/), [Zdrowie 1912, z. 10](/newspapers/zdrowie1912z10/)
       Full discussion: NEEDS_CONFIRMATION, "Waiting on material".
 
-- [ ] **Check Lidmanowski's life dates; Słupca place question** (`t054-check-lidmanowski-s-life`, question). Dr. Lidmanowski's dates (30 March 1865, Słupca - 6 January 1943, Zagórów) and the
+- [ ] **Check Dr. Lidmanowski's life dates** (`t054-check-lidmanowski-s-life`, question). Dr. Lidmanowski's dates (30 March 1865, Słupca - 6 January 1943, Zagórów) and the
       biography in his entry and the three items' accounts rest on the Polish Wikipedia
-      article and the literature it names, so they are not yet confirmed by you. The old
-      note also asked whether Słupca should be a place of the edition. That half looks
-      overtaken: reference/places.yml now has Słupca as a place. Please confirm or
-      correct the dates, and say if the Słupca entry settles the other question.
+      article and the literature it names, so they are not yet confirmed by you. Please
+      confirm or correct the dates.
       Options: Dates confirmed / Dates need correcting
-      Concerns: [Słupca](/places/slupca/)
+      Concerns: [Zdrowie 1912, z. 10](/newspapers/zdrowie1912z10/)
       Full discussion: NEEDS_CONFIRMATION, "Waiting on material".
 
 ## The gazetteer: the editor's index of places (2026-10-23)
 
 - [ ] **Claude reads the gazetteer import against the text** (`t067-claude-reads-the-gazetteer`, claude). Step 2 of the gazetteer plan (docs/GAZETTEER_PLAN.md) is Claude's own reading of the
       import of your index of 112 places: the place names and map appearances checked
-      against your text, and the review notes cleared. Some partial readings are in the
-      changelog (the kinds audit and the bad OCR readings of 2026-11-06), but nothing
-      records the step as finished. No answer from you is needed.
+      against your text, and the review notes cleared. Part of it is done (the kinds and
+      the bad OCR readings, 2026-11-06); the rest is not. No answer from you is needed.
       Full discussion: NEEDS_CONFIRMATION, "The gazetteer's bad OCR readings (2026-11-06)".
 
-- [ ] **Build gazetteer downloads (JSON, CSV) and the place search page** (`t069-build-gazetteer-downloads-json`, claude). Step 4 of the gazetteer plan is the dataset: downloadable JSON, CSV and GeoJSON files of
-      the 112 places, and a search page. No dataset/places files or site downloads exist
-      yet. Searching places already works through site/assets/places-index.js. This is
-      Claude's work and needs no answer from you.
+- [ ] **Build gazetteer downloads (JSON, CSV, GeoJSON)** (`t069-build-gazetteer-downloads-json`, claude). Step 4 of the gazetteer plan is the dataset: downloadable JSON, CSV and GeoJSON files of
+      the 112 places, offered on the site. This is Claude's work and needs no answer
+      from you.
 
 - [ ] **Index new gazetteer places in the documents (waiting on your word)** (`t072-index-new-gazetteer-places`, waiting). Step 7 of the gazetteer plan is to index the places new to the register in the documents
       and then run the enhancement pass that adds a sentence for each place. It starts
@@ -247,10 +235,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       word.
 
 - [ ] **Offered: read existing pages for method talk** (`t074-offered-read-existing-pages`, claude). HOUSE_STYLE ("No method talk") says a reader's page must not describe how the edition
-      was made. A read of the site's existing pages for such talk, beginning with the
-      Zagórów page, was offered to you and is not yet recorded as done. The site
-      overhaul of 2026-11-24 rewrote many pages, but no method-talk read is recorded.
-      Claude can do this at your word.
+      was made. Claude offers to read the site's existing pages for such talk, beginning
+      with the Zagórów page, at your word.
       Concerns: [Zagórów](/places/zagorowo/)
 
 ## The maps (planned 2026-10-23)
@@ -284,11 +270,10 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 - [ ] **Approve the list of Chodyła's facts for place pages** (`t090-approve-the-list-of`, decision). docs/CHODYLA_ADDITIONS.md lists facts from Chodyła (2015) for the place pages: the
       primary source first, nothing on Trąbczyn's Olęder colonies, and items A-D, F and
-      G not used (E is done: "Turno it is", 2026-10-28). Nothing from it is on the site
-      yet. Please say yes to the list as it stands. Then Claude writes the entries with
-      the German, and adds the sources Chodyła cites that the edition lacks to
-      docs/MISSING_SOURCES.md (Pyzdry Gr.110, Pyzdry Gr.115 leaf 543v, APP SAB 732, AGAD
-      ASK XLVI 116, the Zbiersk charter).
+      G not used. Nothing from it is on the site yet. Please say yes to the list as it
+      stands. Then Claude writes the entries with the German, and adds the sources
+      Chodyła cites that the edition lacks to docs/MISSING_SOURCES.md (Pyzdry Gr.110,
+      Pyzdry Gr.115 leaf 543v, APP SAB 732, AGAD ASK XLVI 116, the Zbiersk charter).
       Options: Yes, as it stands / Change the list
       Concerns: [Chodyła (2015)](/literature/chodyla2015/)
 
@@ -311,10 +296,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The holding pages: what is left (2026-10-30)
 
-- [ ] **Read three or four of the new holding tabs** (`t093-read-three-or-four`, task). The holding pages' tabs were rewritten on 2026-10-30. Please read three or four of them
-      (for example Oe 1 Bü 9454, Kalisz Tab.21, Konin Gr.145) and say whether they tell
-      too little or too much. The site overhaul of 2026-11-24 rewrote all 57 holding
-      pages afterwards, so look at the current versions.
+- [ ] **Read three or four of the holding pages' tabs** (`t093-read-three-or-four`, task). Please read the tabs of three or four holding pages (for example Oe 1 Bü 9454, Kalisz
+      Tab.21, Konin Gr.145) and say whether they tell too little or too much.
       Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/), [Kalisz Tab.21](/sources/app53640kalisztab21/), [Konin Gr.145](/sources/app53170koningr145/)
 
 - [ ] **Rule on long titles shortened with [...]** (`t094-rule-on-long-titles`, decision). A holding page's heading is its short card title (card_title); where the whole
@@ -384,8 +367,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **Read the first four connections' notes on the site** (`t102-read-the-first-four`, task). The first four cross-holding connections link eight documents from different holdings;
       each document shows the link in its "About this document" box, in both languages.
       Please read those eight boxes and say whether the wording is clear and the links
-      are right. The connections list (reference/connections.yml) has since grown to
-      about 39 entries, but these first four are the ones awaiting your read.
+      are right.
 
 - [ ] **Further sweeps for connections between holdings** (`t103-further-sweeps-for-connections`, claude). When you give the word, Claude will run the next passes of the sweep that finds links
       between documents of different holdings: first the remaining chains the document
@@ -409,9 +391,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       where his wife had stayed for her health and died. The connection sets this beside
       his daughter's claim of 1818, which says he went to Italy in 1794 for his and his
       wife's health and outlived her only briefly, while the report has him petitioning
-      from Dresden in January 1803. You were asked to rule on this (spot sheet item d2)
-      and it was explained in chat on 2026-11-20; the connection stays as built until
-      you rule.
+      from Dresden in January 1803. The connection stays as built until you rule.
       Options: Keep the connection / Drop the connection
       Concerns: [Nr. 3132](/sources/ihagrrep7cnr3132/), [Antoni Prusimski](/people/prusimski/)
       Full discussion: NEEDS_CONFIRMATION, "I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803 (added 2026-11-20, branch `trampczynski-family`, published 2026-11-20)".
@@ -564,11 +544,10 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 ## Links to the sources online
 
 - [ ] **Give the web addresses of the sources that are online** (`t912-online-addresses`, task). Every holding page now has an "Online" line for a link to the source where it can be
-      seen online, but the project has the address of only one archival holding
-      (53/4/0/-/62 in Szukaj w Archiwach). Nine Konin and Kalisz court books came from
-      Skanoteka, but their volumes' own addresses were never recorded; for every other
-      holding no online copy is noted. The literature has 19 links (Dorow's Berlin
-      digitisation added) and every newspaper item has one. Send the addresses you have,
+      seen online, but the project has the address of only two archival holdings
+      (53/4/0/-/62 in Szukaj w Archiwach, and Konin Gr.142). Nine Konin and Kalisz court
+      books came from Skanoteka, but their volumes' own addresses were never recorded;
+      for every other holding no online copy is noted. Send the addresses you have,
       holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").
       Concerns: [app53150kaliszgr424](/sources/app53150kaliszgr424/), [app53150kaliszgr425](/sources/app53150kaliszgr425/), [app53170koningr115](/sources/app53170koningr115/), [app53170koningr116](/sources/app53170koningr116/), [app53170koningr117](/sources/app53170koningr117/), [app53170koningr118](/sources/app53170koningr118/), [app53170koningr119](/sources/app53170koningr119/), [app53170koningr120](/sources/app53170koningr120/), [app53170koningr121](/sources/app53170koningr121/)
 
@@ -601,13 +580,12 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## ADWł 85 - the visitation of the Konin deanery, 1790-1791
 
-- [ ] **ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the whole
-      visitation of Zagórów (leaves 33 to 46, document 2) are in the edition. 107 places
-      stay doubtful (words marked [?] or unreadable); each row of the spot sheet shows a
-      picture of the lines around the word, the two readers' readings and Claude's:
-      python pipeline/review/queries.py --unit adwl85 --sheet
-      added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers go into
-      the text afterwards.
+- [ ] **ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole
+      visitation of Zagórów), 107 places stay doubtful (words marked [?] or unreadable);
+      each row of the spot sheet shows a picture of the lines around the word, the two
+      readers' readings and Claude's: python pipeline/review/queries.py --unit adwl85
+      --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
+      go into the text afterwards.
       Concerns: [ADWł 85](/sources/adwl85/)
 
 ## APP 53/6/0/-/17 (1589)
