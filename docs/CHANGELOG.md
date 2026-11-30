@@ -6658,3 +6658,9 @@ sources-icon.html`).
 
 - All 66 open items read against the repository (the commits since 2026-11-25, the changelog, NEEDS_CONFIRMATION, the holdings' notes and the files each item names). None was finished and still open: every item closed since the audit of 2026-11-25 had been moved to `done:` in its own sitting.
 - The open items trimmed to what is still to do: history and finished sub-steps taken out (t008, t017, t018, t067, t069, t074, t090, t093, t102, t110, t912, t920, t935); the audit notes of 2026-11-25 cleared; t054 reduced to Dr. Lidmanowski's dates, since Słupca is in the places register and has its own page (its bullet removed from NEEDS_CONFIRMATION, "Waiting on material"); t912 counts Konin Gr.142's online address.
+
+## 2026-11-30 - Guradze (1898): the German read against the print and paged
+
+- The editor's text of Guradze's *Der Bauer in Posen* is the version printed in the *Zeitschrift der Historischen Gesellschaft für die Provinz Posen* XIII (1898), pp. 243-339, not the Halle dissertation that archive.org's copy holds (another title, preface and pages). Read page by page against the University of Toronto's scan of the volume (archive.org, `zeitschrift1314histuoft`) at the editor's word: 119 corrections of the OCR, the print's "A." and "B.", its "ꝛc.", the Polajewo table of pp. 323-324 and a lost note (171a) restored; the print's own slips kept and listed. Every page carries its `[p. N]` mark and every note stands on its page.
+- The English's notes were copies of the German ones, numbered on their own: they now take the German numbers, three translator's queries dropped. The English of chapter I is paged and put right where it got the German wrong; the rest waits for the editor's word (translations later), and the site keeps cutting the work by chapter until then.
+- Made by `literature/guradze1898/intake/build.py` from the editor's two files, kept unchanged, and the lists beside it. TODO t032 now asks for the English.

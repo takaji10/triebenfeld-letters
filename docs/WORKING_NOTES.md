@@ -1422,6 +1422,14 @@ cloud branches").
   PowerShell** (`@'...'@ | python -`): the letters become "?" on the way in.
   Write the script to a file (under `cache/`) and run it. Strings in
   PowerShell's own commands, as in `[IO.File]::AppendAllText`, are safe.
+- **A page anchor never starts inside a word** (Guradze, 2026-11-30): a word
+  broken across the page turn stays whole on the first page, and the next
+  page's mark goes before the next whole word. `intake/build.py` of
+  `guradze1898` refuses an anchor that splits a word; five had.
+- **`build_literature.py` rewrites the whole literature dataset**, and drops
+  `dataset/literature/mentions.json` until the later steps of regenerate.py
+  make it again. To test one work, run it and then `git checkout -- dataset`
+  unless the whole chain is to be run and committed.
 - **The literature page lists the works by author** (the editor,
   2026-10-20): the author surname first (`author_sort` in `work.yml`,
   "Breyer, Albert"; brackets for an attributed author; empty for an

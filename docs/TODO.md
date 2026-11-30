@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-66 open: 15 question, 16 decision, 16 task, 11 claude, 8 waiting.
+66 open: 15 question, 16 decision, 15 task, 11 claude, 9 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -88,11 +88,12 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Oe 1 Bü 9454, document 85](/documents/oe1bu9454/85/), [Oe 1 Bü 9454, document 103](/documents/oe1bu9454/103/), [Materialien (1861)](/literature/materialien1861/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
 
-- [ ] **Correct Guradze's text and add its page numbers** (`t032-correct-guradze-s-text`, task). Guradze (1898) is on the site cut by chapter, because its text has not yet been
-      corrected and its page numbers are not marked. You are to correct the text, and
-      the page numbers can be added (archive.org's page-by-page OCR can show where each
-      page begins). The footnotes are also numbered differently in the English than in
-      the original (192 against 189), which needs a look.
+- [ ] **Bring Guradze's English into line with the corrected German** (`t032-correct-guradze-s-text`, waiting). The German of Guradze (1898) has been read against the print it follows (the Zeitschrift
+      der Hist. Ges. für die Provinz Posen XIII, pp. 243-339) and carries the page
+      numbers. The English has them for chapter I only, and in chapter I it also had to
+      be put right where it got the German wrong. Chapters II to VI need the same, and
+      then the site can show the work page by page instead of by chapter. You asked for
+      the translations to wait; say when Claude should do them.
       Concerns: [Guradze (1898)](/literature/guradze1898/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
 

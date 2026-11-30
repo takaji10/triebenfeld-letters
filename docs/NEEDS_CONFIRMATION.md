@@ -979,8 +979,10 @@ read, translate and summarise.
   resolution ("z zachowaniem praw Im służących") stays out.
 
 - **The literature** (`literature/`, begun 2026-10-19;
-  `docs/LITERATURE_PLAN.md`). Waiting on the editor: Guradze's corrected
-  text and its page numbers (until then it is cut by chapter); the missing
+  `docs/LITERATURE_PLAN.md`). Waiting on the editor: the word to bring
+  Guradze's English into line with its corrected German (the German was read
+  against the print and paged on 2026-11-30; until the English is done the
+  site cuts it by chapter); the missing
   mark of page 27 in the English of Paciorkowski. (Seidel's notes were in
   the editor's files all along, as footnotes at the end, and are in the
   edition; putting them on their printed pages waits on the editor's word

@@ -161,12 +161,13 @@ groups:
       are in the closed "About this document" panel.'
     h: ed85ce98
   - id: t032-correct-guradze-s-text
-    title: Correct Guradze's text and add its page numbers
-    kind: task
-    text: Guradze (1898) is on the site cut by chapter, because its text has not yet been corrected and
-      its page numbers are not marked. You are to correct the text, and the page numbers can be added
-      (archive.org's page-by-page OCR can show where each page begins). The footnotes are also numbered
-      differently in the English than in the original (192 against 189), which needs a look.
+    title: Bring Guradze's English into line with the corrected German
+    kind: waiting
+    text: The German of Guradze (1898) has been read against the print it follows (the Zeitschrift der
+      Hist. Ges. für die Provinz Posen XIII, pp. 243-339) and carries the page numbers. The English has
+      them for chapter I only, and in chapter I it also had to be put right where it got the German wrong.
+      Chapters II to VI need the same, and then the site can show the work page by page instead of by
+      chapter. You asked for the translations to wait; say when Claude should do them.
     options: []
     links:
     - label: Guradze (1898)
@@ -174,7 +175,7 @@ groups:
     nc: The literature
     note: ''
     editor_note: ''
-    h: 6c912b7d
+    h: 4d8ce531
   - id: t033-add-the-missing-page
     title: Add the missing page 27 mark in Paciorkowski's English
     kind: task
@@ -1238,7 +1239,7 @@ groups:
 counts:
   question: 15
   decision: 16
-  task: 16
+  task: 15
   claude: 11
-  waiting: 8
+  waiting: 9
 total: 66
