@@ -30,26 +30,43 @@ the print's, and the contents is left out.
 
 Claude reads each page against the scan (the editor does not read German;
 their word, 2026-11-30: Claude reads, second readers only for doubtful
-passages). Everything is made by `intake/build.py` from the editor's two
-files, kept unchanged in `intake/`, and four lists: `corrections.tsv` (each
-correction to the German, with page and reason), `page_starts.tsv` (the
-first words of each printed page), and for the English
-`corrections_en.tsv` and `page_starts_en.tsv`. Only the reading of the
-editor's file is corrected: the print's own spellings and slips stand
+passages; none was needed). Everything is made by `intake/build.py` from the
+editor's two files, kept unchanged in `intake/`, and these lists:
+`corrections.tsv` (each correction to the German, with page and reason:
+119), `page_starts.tsv` (the first words of each printed page),
+`print_slips.tsv` (the print's own slips, kept as printed), and for the
+English `corrections_en.tsv` and `page_starts_en.tsv`. Only the reading of
+the editor's file is corrected: the print's own spellings and slips stand
 ("Speziakakten", "Gutshern", "Verhälnisse"). The print's spaced type for
 emphasis is not rendered, as in the editor's file. Each note stands at the
-foot of the page where its number is. Done: chapter I (pp. 243-257).
+foot of the page where its number is. The print's "ꝛc." (etc.), which the
+OCR read as "u.", is restored. **The German is done: all of pp. 243-339,
+read 2026-11-30.** The English has its page marks for chapter I only
+(pp. 243-257); the rest of it, and cutting the work by page on the site
+(`work.yml`), wait until the English is done (the editor: translations
+later).
 
-Found so far:
+Found:
 
 - The editor's file turned the print's "A." and "B." (the two classes of
   peasant, pp. 248 and 250) into a numbered list; restored.
 - **Note mark 3 on p. 245 has no note**: the print sets "Grundherrn.³)" but
   prints no third note on that page or the next. The editor's file gives
   the note as "-" (note 4 in its numbering); kept.
-- The print's own slip: the text (p. 255) puts the extraordinary Reichstag
-  and its constitution "of 24 February of that year" in 1766; its note
-  gives "Constitution vom 24. Februar 1768". Both stand as printed.
+- **A note the editor's file lacked** (p. 324): "In der Woche; es sind das
+  die eigentlichen kleinen Gespann-Bauern", on the "Drei-, Zwei und
+  Eintägner" of the Polajewo table. It is numbered 171a, so that no later
+  number changes. The table itself (pp. 323-324, the services of the
+  Polajewo peasants) had lost its row numbers, ditto marks and the second
+  Halbbauern row; read again from the print, split at the page turn where
+  the print repeats its heading.
+- The print's own slips, kept: the text (p. 255) puts the extraordinary
+  Reichstag and its constitution "of 24 February of that year" in 1766, its
+  note "Constitution vom 24. Februar 1768"; the ordinance of 8 November
+  1773 is "vom 6. November" once (p. 279); the declaration of 25 March 1790
+  is "25. Februar" once (p. 294); the Warsaw ordinance is of "24. Dezember
+  1807" (p. 325) and "21. Dezember" after it, and "21. Dezember 1808" three
+  times (pp. 331, 337, 338). All in `intake/print_slips.tsv`.
 - Guradze's cross-references count the article's own pages from 1: "S. 2
   Anm. 1" (note 5) is p. 244, note 1; "S. 3 Anm. 2" (note 9) is p. 245.
   The journal page is the article's page plus 242.

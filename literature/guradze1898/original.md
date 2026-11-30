@@ -239,6 +239,8 @@ Die bäuerliche Gesetzgebung für den Netzedistrikt von 1772—1806.
 
 Der Netzedistrikt, bis dahin ein Theil von Großpolen, kam im Jahre 1772 und 1773 zum erstenmale an Preußen und wurde der Provinz Westpreußen einverleibt. Es galten damals in diesem Gebiet nur polnische Rechte (ius terrestre seu polonicum), abgesehen von den Fällen, wo Städten und anderen Ansiedelungen andere Rechte, besonders das ius teutonicum seu Magdeburgense oder holländisches (flämisches) Recht verliehen war. Es ist wohl zu beachten, daß in den übrigen Theilen des damaligen Westpreußens, dem früheren „Polnisch-Preußen" stets preußische Rechte, das ius nobilitatis Prussiae correctum und die Kulmischen Rechte, Geltung hatten. Schon hieraus folgt, daß die Verhälnisse des Netzedistrikts außer allem Zusammenhang mit
 
+[^30]:  Geh. St.-Arch. Rp. 87 A. Reg. Gener. Nr. 18 D Bl. 95\.
+
 [p. 258]
 
 denen Westpreußens stehen, was Knapp[^31] gänzlich entgangen zu sein scheint, wie auch der Umstand, daß der Netzedistrikt eine — gegenüber Westpreußen — fast völlig selbständige Verwaltung als Kammerdeputationsbezirk Bromberg erhielt. Auf die bäuerlichen Verhältnisse des Netzedistriktes können also wegen der verschiedenen Rechtsverhältnisse, welche stets geherrscht haben, Schlüsse aus den Verhältnissen des übrigen Westpreußens nicht gezogen werden.
@@ -1035,11 +1037,17 @@ Was die Domänenbauern anbelangte, so waren, wie oben ausgeführt, durch die Bes
 
 der meisten geistlichen Güter, wobei der bisherige Modus, daß dieselben 50% ihrer geschätzten Reineinnahmen als Steuer an den Staat zu zahlen hatten, umgekehrt wurde, sodaß die Geistlichen von da ab besagte 50%, welche natürlich die kleinere Hälfte der wirklichen Einnahmen waren, als Gehalt vom Staate bezogen. Aus den meisten dieser Güter wurden Domänen gebildet, ein Theil aber an Staatsbeamte verschenkt oder sehr unter dem Werthe verkauft. Zu diesen Domänen traten noch die einigen 1794 aufsässigen polnischen Adlichen konfiszirten Güter und die der Seehandlung gehörige Herrschaft Krotoschin.
 
-Die Verhältnisse der Unterthanen in den Domänen[^156] waren entsprechend dem verschiedenen Ursprunge dieser Güter auch sehr verschieden. Von den Behörden wurden bald Schritte zu ihrer Ordnung und Besserung gethan. Vor allem wurde sofort zur Aufstellung von Prästationstabellen und Urbarien geschritten, denen die etwa vorhandenen Kontrakte und die polnischen Lustrationen als Grundlage dienten. Die Dienste wurden dabei aus ein mäßiges Quantum erniedrigt, wenn sie auch noch immer bedeutend höher blieben, als in den Domänen Westpreußens.
+Die Verhältnisse der Unterthanen in den Domänen[^156] waren entsprechend dem verschiedenen Ursprunge dieser Güter auch sehr verschieden. Von den Behörden wurden bald Schritte zu ihrer Ordnung und Besserung gethan. Vor allem wurde sofort zur Aufstellung von Prästationstabellen und Urbarien geschritten, denen die etwa vorhandenen Kontrakte und die polnischen Lustrationen als Grundlage dienten. Die Dienste wurden dabei auf ein mäßiges Quantum erniedrigt, wenn sie auch noch immer bedeutend höher blieben, als in den Domänen Westpreußens.
 
 Es wurde damals auch die Frage ernstlich erwogen, ob man nicht den Domänenbauern, welche ihre Stellen nicht eigenthümlich besaßen, diese zu Eigenthumsrechten verleihen solle. Jedoch lauteten die eingeforderten Gutachten der Behörden meist dahin, daß der größte Theil der Bauern polnischer Nationalität auf so niedriger Kulturstufe stehe, daß dieselben kaum imstande sein dürften, Gebäude und Inventar auf die Dauer selbst zu unterhalten und zu ergänzen, was natürlich Folge der Eigenthumsverleihung sein mußte. Man sah daher vor der Hand von einer allgemeinen eigenthümlichen Verleihung ab und beschränkte sich zunächst auf die erbliche, aber meist nicht eigenthümliche Verleihung derjenigen Stellen, auf welchen die besten Wirthe saßen.
 
-Der Minister von Voß wies auf einen Bericht der Posener Domänenkammer hin diese durch Verfügung vom 25\. Mai 1799 an, auf erb- und eigenthümliche Verleihung der Bauernhöfe in den Domänen Bedacht zu nehmen, insoweit eine solche aber noch nicht angängig sei, die unterthänigen Lastbauern in den Domänen nach der Deklaration vom 27\. März 1790 zu behandeln. Die Kammern sollten vor allem die tüchtigen Wirthe durch Instandsetzung des Inventars und Herabsetzung der Prästationen, wo solche „überspannt" sein sollten, in eine Verfassung bringen, daß sie ihre Wirthschaften selbst unterhalten könnten. Später sollte dann zur eigenthümlichen Verleihung übergegangen werden. Die erforderlichen Geldunterstützungen werde das Ministerium bewilligen. In den zu ertheilenden Annehmungsbriefen sollte festgesetzt werden,[^157] daß die Güter nicht verschuldet werden dürften, und daß der Hof an einen Erben nach Auswahl des Domänenintendanten ungetheilt sammt Inventar vererbt werden müsse.
+Der Minister von Voß wies auf einen Bericht der Posener Domänenkammer hin diese durch Verfügung vom 25\. Mai 1799 an, auf erb- und eigenthümliche Verleihung der Bauernhöfe in
+
+[^156]:  Gutachten des D.-A.-Ger.-Raths Fischer im Geh. St.-Arch. Rp. 87\. A. Reg. Gen. Nr. 18 d.
+
+[p. 315]
+
+den Domänen Bedacht zu nehmen, insoweit eine solche aber noch nicht angängig sei, die unterthänigen Lastbauern in den Domänen nach der Deklaration vom 27\. März 1790 zu behandeln. Die Kammern sollten vor allem die tüchtigen Wirthe durch Instandsetzung des Inventars und Herabsetzung der Prästationen, wo solche „überspannt" sein sollten, in eine Verfassung bringen, daß sie ihre Wirthschaften selbst unterhalten könnten. Später sollte dann zur eigenthümlichen Verleihung übergegangen werden. Die erforderlichen Geldunterstützungen werde das Ministerium bewilligen. In den zu ertheilenden Annehmungsbriefen sollte festgesetzt werden,[^157] daß die Güter nicht verschuldet werden dürften, und daß der Hof an einen Erben nach Auswahl des Domänenintendanten ungetheilt sammt Inventar vererbt werden müsse.
 
 Die eigenthümliche Verleihung sollte nach den Vorschriften des Intendanten von Haugwitz vor sich gehen und zwar so, daß bei einer jeden Besitzveränderung und bei jedem Neubau der Gebäude dem Wirthe ein Kaufbrief ausgestellt werde, welcher ihm die Stelle erblich verschrieb. In diesen Verkaufsbriefen sollten alle Lasten vermerkt, und für den Verkaufsfall ein angemessenes Laudemium ausbedungen, sowie den Wirthen zur Pflicht gemacht werden, die Gebäude selbst zu unterhalten, gute Wirthschaft zu treiben und sich Veränderungen der Urbarien gefallen zu lassen, wenn solche etwa mit der ganzen Gemeinde abgemacht würden.[^158]
 
@@ -1049,7 +1057,15 @@ Alle diese zur Besserung der bäuerlichen Verhältnisse Südpreußens durchgefü
 
 Die Abgabenverhältnisse der adlichen Scharwerksbauern des Netzedistriktes waren durch schriftliche, gegenseitig verbindliche Kontrakte, zum Theil sogar durch staatlich festgesetzte Urbarien, überall fixirt und geregelt worden.
 
-In Südpreußen dagegen bestanden nach wie vor die zu polnischer Zeit üblichen Abgabenverhältnisse, d. h. es herrschte allenthalben dieselbe Ungewißheit, derselbe Mangel an schriftlichen Kontrakten, wie früher, wo nicht freiwillig oder gerichtlich im Falle einer Prägravationsklage oder einer Klage wegen willkürlicher Erhöhung der Leistungen eine Regelung und Feststellung erfolgt war. Auch war für das materielle Wohl der Domänenbauern nicht in dem Maaße gesorgt worden, wie im Netzedistrikt. Trotzdem erreichen die Reformen der südpreußischen Zeit eine immerhin recht bedeutende Ausdehnung.
+In Südpreußen dagegen bestanden nach wie vor die zu polnischer Zeit üblichen Abgabenverhältnisse, d. h. es herrschte
+
+[^157]:  Vgl. die Verordnung v 25\. März 1790\.
+
+[^158]:  Ebenda.
+
+[p. 316]
+
+allenthalben dieselbe Ungewißheit, derselbe Mangel an schriftlichen Kontrakten, wie früher, wo nicht freiwillig oder gerichtlich im Falle einer Prägravationsklage oder einer Klage wegen willkürlicher Erhöhung der Leistungen eine Regelung und Feststellung erfolgt war. Auch war für das materielle Wohl der Domänenbauern nicht in dem Maaße gesorgt worden, wie im Netzedistrikt. Trotzdem erreichen die Reformen der südpreußischen Zeit eine immerhin recht bedeutende Ausdehnung.
 
 Bei den adlichen Scharwerksbauern hatte Preußen namentlich die Leibeigenschaft beseitigt, Klagefähigkeit, Schutz gegen Erhöhung der Leistungen und gegen Ueberlastung, sowie gegen willkürliche Entsetzung herbeigeführt. Auch die Uebergriffe der Gutsherren gegen die Privilegien der persönlich freien Eigenthümer zu polnischer Zeit waren wieder gut gemacht worden. Die Dienste der Domänenbauern waren festgelegt und ermäßigt und die Besitzrechte vieler gebessert worden.
 
@@ -1061,27 +1077,69 @@ Gleich nach Ausbruch des Krieges von 1806 wurden die preußischen Behörden der 
 
 Einiges über die Prästationsverhältnisse der Bauern Südpreußens.
 
-Den adlichen Grundherren war zu südpreußischer Zeit noch ein weitgehender Spielraum in der Behandlung der unterthänigen Bauern gestattet. Diese mußten z. B. sich bis 1803 noch willkürliche Translokation gefallen lassen. Bei Besetzung der durch Sterbefälle freigewordenen nicht erblichen Höfe, — und die meisten Scharwerksbauerhöfe waren nicht erblich, — war die Willkür des Gutsherrn unbeschränkt. In Rücksicht der Unterstützung bei Unglücksfällen gab es gar keine bestimmten Regeln, und obgleich bei allen Bauten es meist Observanz war, daß der Gutsherr die Hauptreparaturen und Neubauten, der Bauer die kleineren Reparaturen leisten mußte, so war doch immer nur das Bedürfniß der Unterthauen auf der einen, der gute Wille des Gutsbesitzers auf der anderen Seite der Maßstab, nach welchem die nicht mit besonderen Privilegien versehenen Bauern theils durch Erlaß von Diensten, theils durch baare Geldvorschüsse, theils aber auch gar nicht bei der Unterhaltung von Gebäuden und bei Unglücksfällen unterstützt wurden.
+Den adlichen Grundherren war zu südpreußischer Zeit noch ein weitgehender Spielraum in der Behandlung der unterthänigen Bauern gestattet. Diese mußten z. B. sich bis 1803 noch willkürliche Translokation gefallen lassen. Bei Besetzung der durch Sterbefälle freigewordenen nicht erblichen Höfe, — und die meisten Scharwerksbauerhöfe waren nicht erblich, — war die Willkür des Gutsherrn unbeschränkt. In Rücksicht der Unterstützung
+
+[p. 317]
+
+bei Unglücksfällen gab es gar keine bestimmten Regeln, und obgleich bei allen Bauten es meist Observanz war, daß der Gutsherr die Hauptreparaturen und Neubauten, der Bauer die kleineren Reparaturen leisten mußte, so war doch immer nur das Bedürfniß der Unterthauen auf der einen, der gute Wille des Gutsbesitzers auf der anderen Seite der Maßstab, nach welchem die nicht mit besonderen Privilegien versehenen Bauern theils durch Erlaß von Diensten, theils durch baare Geldvorschüsse, theils aber auch gar nicht bei der Unterhaltung von Gebäuden und bei Unglücksfällen unterstützt wurden.
 
 Die Weide- und Waldfreiheit wurden im allgemeinen als Pertinenz der Stellen betrachtet, auch die Heideeinmiete meist gegen mäßiges Entgeld oder auch umsonst gestattet.
 
 Die Prästationen auf den adlichen Gütern waren meist höher als in den Domänen, und oft so hoch, daß es wunderbar scheint, wie die Bauern dabei bestehen konnten. Man kann sich dies theils dadurch erklären, daß häufig wohl ein Ueberschuß von Diensten vorhanden war, und diese daher zum Theil von der Herrschaft nicht eingefordert wurden. So standen der Herrschaft Polajewo 11039[^159] Handdienste mehr zur Verfügung, als gebraucht wurden, d. h. von 21069⅓ Handdiensten, die hätten gefordert werden können, waren mehr als die Hälfte entbehrlich. Zum Theil steckten auch die Bauern dort, wo sie hohe Abgaben zu leisten hatten, dauernd im Vorschuß. Besonders nach schlechten Jahren kam das häufig vor, wie noch in den ersten Dezennien dieses Jahrhunderts in den offiziellen monatlichen Berichten der Regierungen zu Bromberg und Posen an den König, „Zeitungsberichte" genannt, öfters erwähnt wurde.[^160]
 
-Ob die Dienste und Abgaben im einzelnen Falle drückend waren oder nicht, ist schwer zu sagen. Man müßte zum mindesten die Größe des Ackers und der übrigen Pertinenzien der Grundstücke erst aus den Rezessen genau ermitteln, um sich davon ein richtiges Bild machen zu können. Denn die damaligen Größenangaben sind meist so unbestimmt, daß daraus etwas gewisses zu schließen nicht möglich ist. Die Prästationsverhältnisse und die Lage der adlichen Bauern sind auch in Südpreußen außerordentlich verschiedenartig gewesen, nicht nur in den verschiedenen Gegenden der Provinz, sondern sogar auf ganz nahe bei einander liegenden Gütern, oft sogar innerhalb derselben Herrschaft. In allen Berichten der Akten liest man von der Kompliziertheit der Verhältnisse, die dadurch stattfand, daß die Leistungen fast jedes Bauern auf eine andere Weise festgesetzt und meist ganz unabhängig von der Größe des zur Stelle gehörigen Ackers waren. Eine einheitliche Darstellung der bäuerlichen Abgabenverhältnisse wäre daher ganz unmöglich; ich weise auf das in dem Kapitel, welches die Zustände des Netzedistriktes behandelt, gesagte hin, welches im allgemeinen auch den südpreußischen Verhältnissen entspricht.
+Ob die Dienste und Abgaben im einzelnen Falle drückend waren oder nicht, ist schwer zu sagen. Man müßte zum mindesten die Größe des Ackers und der übrigen Pertinenzien der Grundstücke erst aus den Rezessen genau ermitteln, um sich davon ein richtiges Bild machen zu können. Denn die damaligen Größenangaben
+
+[^159]:  Prümers, 1793 S. 493\.
+
+[^160]:  Staats-Archiv zu Posen, Oberpräsidial-Akten, Zeitungsberichte d. Kgl. Reg. zu Bromberg u. Posen an Se. Maj. d. König (Bromberg, 20 Bände, Posen, 12 Bände.)
+
+[p. 318]
+
+sind meist so unbestimmt, daß daraus etwas gewisses zu schließen nicht möglich ist. Die Prästationsverhältnisse und die Lage der adlichen Bauern sind auch in Südpreußen außerordentlich verschiedenartig gewesen, nicht nur in den verschiedenen Gegenden der Provinz, sondern sogar auf ganz nahe bei einander liegenden Gütern, oft sogar innerhalb derselben Herrschaft. In allen Berichten der Akten liest man von der Kompliziertheit der Verhältnisse, die dadurch stattfand, daß die Leistungen fast jedes Bauern auf eine andere Weise festgesetzt und meist ganz unabhängig von der Größe des zur Stelle gehörigen Ackers waren. Eine einheitliche Darstellung der bäuerlichen Abgabenverhältnisse wäre daher ganz unmöglich; ich weise auf das in dem Kapitel, welches die Zustände des Netzedistriktes behandelt, gesagte hin, welches im allgemeinen auch den südpreußischen Verhältnissen entspricht.
 
 Thoma[^161] giebt an, daß man wohl nicht leicht in Südpreußen einen Scharwerksbauern finden wird, der eine Magdeburger Hufe bewirthschaftet und mit weniger Diensten belastet ist, als 104 Handtagen, 100 Spanntagen, 30 Struzen (zu Hausarbeit), 20 Darmachen (zu Gartenarbeit) und 20 Gewalttagen (tłuki, meist in der Saat und Erntezeit.) Das wären im Durchschnitt des Jahres 2 Spanntage und 3⅓ Handtage pro Woche. Es scheint jedoch diese Angabe nur auf einer ganz willkürlichen Schätzung des Durchschnitts zu beruhen.
 
 Ueberhaupt waren ja die Dienste bis 1793 nur in sofern gemessen, soweit sie überhaupt gemessen waren, als in den Zahlen das ausgedrückt war, was der Gutsherr von den Leibeigenen zu fordern beabsichtigte; es lag eine ganz einseitige rechtliche Verpflichtung des Bauern vor, die jeden Augenblick einseitig vom Gutsherrn vermehrt oder vermindert werden konnte, und welcher keine entsprechende rechtliche Verpflichtung des Gutsherrn gegenüberstand. Mögen die dabei angeführten Zahlen auch oft ungeheuer hoch geklungen haben, so wäre doch immer festzustellen, ob wirklich auch soviel gefordert wurde, als dieselben angaben, und das mag oft genug nicht der Fall gewesen sein, entsprechend den oben angeführten Verhältnissen der Herrschaft Polajewo.
 
+[^161]:  A. a. O. (s. S. 244 Anm. 1).
+
+[p. 319]
+
 „Die Behandlung in Rücksicht der Dienste", sagt von Holsche,[^162] „war erträglich. Bei den meisten Bauern waren sie durch eine Reihe von Jahren, nach dem Bedürfnisse des Gutes, auf gewisse Wochendienste, Gewalttage in der Ernte- und Saatzeit und auf lange Fuhren bestimmt; selten ward mehr von ihnen gefordert. Dies hatte seinen guten Grund; denn der Hof und das ganze Inventarium gehörte dem Herrn. Belastete er also den Bauern über seine Kräfte mit Diensten, so konnte dieser seinen eigenen Acker nicht bestellen und mit den Seinigen nicht davon leben, es stürzte ihm das Vieh, und der Herr mußte ihm Saat- und Brotkorn nebst Inventarvieh wiedergeben, wenn er Dienste von ihm haben wollte, oder er setzte sich der Gefahr aus, daß ihm der Bauer gar davon lief. Die strengsten Herren wurden daher, weil ihr eigener Vortheil davon abhing, bewogen, ihren Bauern nicht mehr Lasten aufzubürden, als sie ertragen konnten, und wer weiter ging, ward von anderen für einen schlechten Landwirth gehalten."
 
 „Daß diese Bauern nichts vor sich bringen konnten, lag in der Natur der Sache selbst, weil sie nichts eigenes hatten, und wenn sie in besseren Zustand wie ihre Nachbarn kamen, aus eigenen Mitteln ihre Gebäude in Stand setzen und das Inventarium ergänzen mußten. Alles, was der gute Wirth vor dem liederlichen voraus haben konnte, war dieses, daß der gute Wirth etwas besser lebte als der liederliche."
 
-„Die Prästanda der leibeigenen Bauern sind freilich nicht nach dem Ertrage ihrer Höfe, sondern nach dem Bedürfnisse des Vorwerks oder adlichen Gutes bestimmt, daher denn einige Bauern zwei, andere drei und vier, und noch andere sechs Tage in der Woche dienen, auch am Sonntage für den Herrn zu Markte fahren müssen. Allein dies liegt wieder darin, daß der Bauer nichts eigenes hat, und wenn auch die persönliche Leibeigenschaft abgeschafft wird, die Herren doch nicht gezwungen werden können, die Prästanda herabzusetzen." Holsche scheint das richtige Gefühl gehabt zu haben, daß den Bauern durch Verbesserung ihrer materiellen Lage noch weit besser gedient worden wäre, als durch die Aufhebung der persönlichen Beschränkungen, soweit sie aus der Leibeigenschaft herrührten. Die Regierung hatte wohl auch etwas derartiges beabsichtigt, als sie 1793 die Urbarienkommissionen einrichtete. Es wird wohl hierbei nicht nur eine Feststellung, sondern auch eine Herabsetzung der bäuerlichen Leistungen als Ziel vorgeschwebt haben. Wenn das auch, wie mir scheint, nicht direkt ausgesprochen worden ist, so deuten sowohl die ungeheuer niederen Einschätzungen der Bauern bei den Steueranschlägen,[^163] als auch der Umstand, daß man die Unterthanen direkt auf die Unmöglichkeitsklage hinwies, darauf hin, daß man schon damals eine Erleichterung des Dienst- und Abgabenverhältnisses anstrebte, wo dies unbedingt nöthig war. Es ist ganz selbstverständlich, daß es den Bauern bei der Aufnahme der Urbarien entweder von selbst oder durch die Kommissarien einmal richtig zum Bewußtsein kommen mußte, was sie eigentlich zu leisten gewohnt waren, und so mag vielfach der Anreiz zur Einbringung der Unmöglichkeitsklage entstanden sein. Uebrigens scheint aber die Justiz der Provinz keineswegs in der Verfassung gewesen zu sein, daß dergleichen Klagen in großer Zahl schnell hätten erledigt werden können.
+„Die Prästanda der leibeigenen Bauern sind freilich nicht nach dem Ertrage ihrer Höfe, sondern nach dem Bedürfnisse des Vorwerks oder adlichen Gutes bestimmt, daher denn einige Bauern zwei, andere drei und vier, und noch andere sechs Tage in der Woche dienen, auch am Sonntage für den Herrn zu Markte fahren müssen. Allein dies liegt wieder darin, daß der Bauer nichts eigenes hat, und wenn auch die persönliche Leibeigenschaft abgeschafft wird, die Herren doch nicht gezwungen werden können, die Prästanda herabzusetzen." Holsche scheint das richtige Gefühl gehabt zu haben, daß den Bauern durch Verbesserung ihrer materiellen Lage noch weit besser gedient worden
 
-Thatsächlich kann man auch bei Berücksichtigung des oben Ausgeführten gar nicht annehmen, daß die Leistungen so allgemein äußerst überspannt gewesen sind; das wäre doch stets nur bis zu dem Punkte gegangen, wo im Sinne des Sprichwortes die andere Hand wieder verstärkt hätte anfangen müssen, die eine zu waschen. Wenn also die Leistungen der Bauern auch im allgemeinen sehr hoch gewesen zu sein scheinen, so kann man doch nicht, wie Rummler,[^164] sagen „und was waren die Gegenleistungen des Gutsherrn? Ein Stückchen Acker von 18—20 Scheffeln Aussaat." Der Acker war vielleicht die einzige gutsherrliche Gegenleistung, auf welche dein Scharwerksbauern zu polnischer Zeit ein wirkliches Recht zustand. Aber von den thatsächlichen Gegenleistungen der Gutsherren Südpreußens gilt ganz das vorhin von denen des Netzedistriktes Gesagte, und diese thatsächlichen Gegenleistungen waren durch die preußische Gesetzgebung zu rechtlichen Verpflichtungen der Gutsherren geworden. Dann kann man aus der Angabe „18—20 Scheffel Aussaat" gar nichts ersehen. Denn wenn diese uns als brauchbares Beispiel dienen sollte, so müßte noch hinzugesügt sein, ob diese 18—20 Scheffel „Aussaat im Winterfelde", wie üblich war,[^165] oder überhaupt die Summe der ganzen Aussaat bedeuten, und wie groß die Scheffel, welche speziell gemeint sind, waren. Auf die Verschiedenheit des Maßes hat schon Beheim-Schwarzbach hingewiesen.[^166] Der südpreußische Scheffel groß Maß hat nach Stenger[^167] vier Berliner Scheffel betragen. Wenn es sich hier also um 80 Berliner Scheffel Aussaat im Winterfeld handeln sollte, wäre das vielleicht, wenn man Weide- und Waldgerechtigkeit, Gebäude- und Inventarstellungs- und Unterhaltungspflicht u. s. w. des Gutsherrn in Betracht zieht, eine ganz entsprechende Gegenleistung für die angeführten Dienste und Abgaben der Bauern von Althöfchen gewesen. Es waren nämlich zu prästieren 14 Gänse, 2 Kapaunen, 2 Hühner, 4 Viertel Heidehafer, 2 Stück Gespinnst, 28 Groschen Wächtergeld, 18 Viertel Getreide und 3—4 Gespanndienste wöchentlich. Aber man kann das selbst dann noch gar nicht beurteilen, wenn man nicht die Güte des Bodens, das Aussaatquantum auf den Morgen, die Absatzgelegenheit und alles andere, was zu berücksichtigen ist, genau weiß.
+[^162]:  A. a. O. Bd. II S. 189\.
 
-Auch ein anderer Schluß Rummlers ist mir unverständlich. Er sagt,[^168] „es finden sich Spuren, daß der Freibauer in seinem Rechte verkürzt und von den Grundherren in die Stellung eines Zeitpächters hinabgedrückt wurde, und beweist diese Behauptung durch die Angabe, daß die Informationstabelle des geistlichen Gutes Barcinek drei Ortseingesessene als emphyteutische Freibauern bezeichne und diesen Ausdruck so erläutere: „Die emphyteutische Pacht währe bis in das vierte Glied männlichen Geschlechts."
+[p. 320]
+
+wäre, als durch die Aufhebung der persönlichen Beschränkungen, soweit sie aus der Leibeigenschaft herrührten. Die Regierung hatte wohl auch etwas derartiges beabsichtigt, als sie 1793 die Urbarienkommissionen einrichtete. Es wird wohl hierbei nicht nur eine Feststellung, sondern auch eine Herabsetzung der bäuerlichen Leistungen als Ziel vorgeschwebt haben. Wenn das auch, wie mir scheint, nicht direkt ausgesprochen worden ist, so deuten sowohl die ungeheuer niederen Einschätzungen der Bauern bei den Steueranschlägen,[^163] als auch der Umstand, daß man die Unterthanen direkt auf die Unmöglichkeitsklage hinwies, darauf hin, daß man schon damals eine Erleichterung des Dienst- und Abgabenverhältnisses anstrebte, wo dies unbedingt nöthig war. Es ist ganz selbstverständlich, daß es den Bauern bei der Aufnahme der Urbarien entweder von selbst oder durch die Kommissarien einmal richtig zum Bewußtsein kommen mußte, was sie eigentlich zu leisten gewohnt waren, und so mag vielfach der Anreiz zur Einbringung der Unmöglichkeitsklage entstanden sein. Uebrigens scheint aber die Justiz der Provinz keineswegs in der Verfassung gewesen zu sein, daß dergleichen Klagen in großer Zahl schnell hätten erledigt werden können.
+
+Thatsächlich kann man auch bei Berücksichtigung des oben Ausgeführten gar nicht annehmen, daß die Leistungen so allgemein äußerst überspannt gewesen sind; das wäre doch stets nur bis zu dem Punkte gegangen, wo im Sinne des Sprichwortes die andere Hand wieder verstärkt hätte anfangen müssen, die eine zu waschen. Wenn also die Leistungen der Bauern auch im allgemeinen sehr hoch gewesen zu sein scheinen, so kann man doch nicht, wie Rummler,[^164] sagen „und was waren die Gegenleistungen des Gutsherrn? Ein Stückchen Acker von 18—20 Scheffeln Aussaat." Der Acker war vielleicht die einzige gutsherrliche Gegenleistung,
+
+[^163]:  Prümers, a. a. O., S. 284 ff., Urk. 10 f. Die nicht spannfähigen Stellen werden nicht klassifiziert, sondern die Inhaber zahlen nur Schutzgeld, ebenso die Gärtner und Instleute; ihr Land wird bei den Vorwerken veranschlagt. Urk. 13\. S. 288\. An Unterthanendiensten wurden für die Woche nur 3 Tage für die Hufe Culmisch (60 Morgen) und zwar zur Hälfte mit Gespann und der Hand in den Anschlag aufgenommen, und der Werth nur mit 12 Groschen Preuß. berechnet.
+
+[^164]:  Prümers, a. a. O., S. 433\.
+
+[p. 321]
+
+auf welche dem Scharwerksbauern zu polnischer Zeit ein wirkliches Recht zustand. Aber von den thatsächlichen Gegenleistungen der Gutsherren Südpreußens gilt ganz das vorhin von denen des Netzedistriktes Gesagte, und diese thatsächlichen Gegenleistungen waren durch die preußische Gesetzgebung zu rechtlichen Verpflichtungen der Gutsherren geworden. Dann kann man aus der Angabe „18—20 Scheffel Aussaat" gar nichts ersehen. Denn wenn diese uns als brauchbares Beispiel dienen sollte, so müßte noch hinzugefügt sein, ob diese 18—20 Scheffel „Aussaat im Winterfelde", wie üblich war,[^165] oder überhaupt die Summe der ganzen Aussaat bedeuten, und wie groß die Scheffel, welche speziell gemeint sind, waren. Auf die Verschiedenheit des Maßes hat schon Beheim-Schwarzbach hingewiesen.[^166] Der südpreußische Scheffel groß Maß hat nach Stenger[^167] vier Berliner Scheffel betragen. Wenn es sich hier also um 80 Berliner Scheffel Aussaat im Winterfeld handeln sollte, wäre das vielleicht, wenn man Weide- und Waldgerechtigkeit, Gebäude- und Inventarstellungs- und Unterhaltungspflicht u. s. w. des Gutsherrn in Betracht zieht, eine ganz entsprechende Gegenleistung für die angeführten Dienste und Abgaben der Bauern von Althöfchen gewesen. Es waren nämlich zu prästieren 14 Gänse, 2 Kapaunen, 2 Hühner, 4 Viertel Heidehafer, 2 Stück Gespinnst, 28 Groschen Wächtergeld, 18 Viertel Getreide und 3—4 Gespanndienste wöchentlich. Aber man kann das selbst dann noch gar nicht beurteilen, wenn man nicht die Güte des Bodens, das Aussaatquantum auf den Morgen, die Absatzgelegenheit und alles andere, was zu berücksichtigen ist, genau weiß.
+
+Auch ein anderer Schluß Rummlers ist mir unverständlich. Er sagt,[^168] „es finden sich Spuren, daß der Freibauer in seinem Rechte verkürzt und von den Grundherren in die Stellung eines Zeitpächters hinabgedrückt wurde, und beweist diese Behauptung durch die Angabe, daß die Informationstabelle des geistlichen
+
+[^165]:  In den Gutachten der Gutsbesitzer heißt es gewöhnlich so.
+
+[^166]:  Beh.-Schwarzbach a. a. O. VII S. 229 ff.
+
+[^167]:  Stenger a. a. O. S. 249\.
+
+[^168]:  Prümers, 1793, S. 432\.
+
+[p. 322]
+
+Gutes Barcinek drei Ortseingesessene als emphyteutische Freibauern bezeichne und diesen Ausdruck so erläutere: „Die emphyteutische Pacht währe bis in das vierte Glied männlichen Geschlechts."
 
 Zunächst ist in Freibauer und Zeitpächter ebenso wenig ein Widerspruch enthalten, als in dem Begriff Freibauer und Emphyteut. Der Ausdruck „Freibauer" bezeichnet ein persönliches Rechtsverhältniß, „Zeitpächter" oder „Emphyteut" ein Rechtsverhältniß des Bauern zu seinem Grundbesitz. Alle Emphyteuten in Polen waren Freibauern. Eine Emphyteuse auf mehrere Generationen, statt für eine bestimmte Reihe von Jahren, ist etwas häufig vorkommendes gewesen. Ich verweise nur auf die angeführte Urkunde, in welcher der Abt Szołdrski dem Freibauern Thomas Kaminski eine Stelle zu emphyteutischen Rechten pro se et successoribus usque ad tertiam progeniem inclusive verleiht. Eine Beeinträchtigung von erbzinslichen Rechten, wie sie wohl Rummler vorgeschwebt haben mag, liegt in dem angeführten Falle also durchaus nicht vor.
 
@@ -1089,7 +1147,13 @@ Es machte sich in südpreußischer Zeit, wie schon vorher in der letzten Zeit de
 
 Auch aus anderen Theilen Polens lassen sich derartige Vorgänge vermerken, z. B. die von Bochenski berichteten Reformen der Herrschaft Kock.[^169]
 
-Man sieht also, daß es auch in den polnischen Landestheilen unter den Gutsherren sowohl solche gab, welche verständig mit der Zeit fortschreitend Reformen mit ihren Bauern Vornahmen, als auch solche, welche bei dem entgegengesetzten Extrem, der möglichsten Ausbeutung ihrer Unterthanen verharrten. Wenn auch von letzteren fast ausschließlich gesprochen zu werden pflegt, wird doch sicher wohl die Hauptmasse der Gutsherren weder unter den einen, noch unter den anderen, sondern zwischen denselben zu suchen sein.
+Man sieht also, daß es auch in den polnischen Landestheilen unter den Gutsherren sowohl solche gab, welche verständig mit
+
+[^169]:  A. Bocheński, Beitrag zur Gesch. der gutsherrl. bäuerl. Verhältnisse in Polen auf Grund archivalischer Quellen der Herschaft Kock. Krakau 1895\.
+
+[p. 323]
+
+der Zeit fortschreitend Reformen mit ihren Bauern vornahmen, als auch solche, welche bei dem entgegengesetzten Extrem, der möglichsten Ausbeutung ihrer Unterthanen verharrten. Wenn auch von letzteren fast ausschließlich gesprochen zu werden pflegt, wird doch sicher wohl die Hauptmasse der Gutsherren weder unter den einen, noch unter den anderen, sondern zwischen denselben zu suchen sein.
 
 Das bisher in diesem Kapitel über die Bauern Gesagte bezieht sich natürlich nur auf die unterthänigen, adlichen Scharwerksbauern. Ich habe von einer weiteren Schilderung der Verhältnisse derselben abgesehen, da diese im wesentlichen denen des Netzedistriktes entsprechend waren; eben dasselbe gilt von den Zinsbauern.
 
@@ -1097,26 +1161,46 @@ Um die Verschiedenheit der Dienstverhältnisse innerhalb derselben Herrschaft zu
 
 Ich füge hier die Angaben der Dienste aus den Akten bei. Leider fehlt auch hier eine jede Angabe über Größe und Beschaffenheit der Stellen, von welchen dieselben geleistet wurden; es wird blos bemerkt, nirgends stimme das Verhältniß der Aecker und Dienste des einen Bauern zu denen des anderen. Es leisteten pro Jahr:
 
-|  | Spanndienste | Handdienste |
-| :---- | :---- | :---- |
-| Hauländer | “ | 4 |
-| sonstige Freibauern[^171] | 3-82 | “ |
-| Ganzbauern | 82-208 | 186-260 |
-| sind dort Drei-, Zwei- und Eintägner | (also 52-156) |  |
-| Großkossäthen (Gespannbauern) | 52-104 | 0-52 |
-| Großkossäthen (Handbauern) | “ | 104-156 |
-| Kleinkossäthen | “ | 156-300 |
-| Halbbauerndo. | 30-4152-53 | “6-88 |
-| Büdner | “ | 3-84 |
-| Komorniks (Einlieger) | “ | 8-60 |
+|  |  | Spanndienste | Handdienste |
+| :---- | :---- | :---- | :---- |
+| 1. | Hauländer | “ | 4 |
+| 2. | sonstige Freibauern[^171] | 3—82 | “ |
 
-Diese Dienste wurden zu südpreußischer Zeit bei der erblichen u. Verleihung „auf ein gehöriges Maaß reduzirt," das leider auch nicht angegeben ist.
+[^170]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 178 ff.
+
+[^171]:  Es sind wohl Erbzinsleute und Okupnicy gemeint.
+
+[p. 324]
+
+|  |  | Spanndienste | Handdienste |
+| :---- | :---- | :---- | :---- |
+| 3. | Ganzbauern | 82—208 | 186—260 |
+| 4. | sind dort Drei-, Zwei und Eintägner[^171a] (also | 52—156) |  |
+| 5. | Großkossäthen (Gespannbauern) | 52—104 | 0—52 |
+|  | “ “ (Handbauern) | “ | 104—156 |
+| 6. | Kleinkossäthen | “ | 156—300 |
+| 7. | Halbbauern | 30—41 | “ |
+|  | do. | 52—53 | 6—88 |
+| 8. | Büdner | “ | 3—84 |
+| 9. | Komorniks (Einlieger) | “ | 8—60 |
+
+Diese Dienste wurden zu südpreußischer Zeit bei der erblichen ꝛc. Verleihung „auf ein gehöriges Maaß reduzirt," das leider auch nicht angegeben ist.
 
 In der Regel betrugen die Dienste der Domänenbauern in Südpreußen nach deren erneuter Festsetzung[^172] bei Vollbauern zwei Spanntage und einen Handtag oder einen Spann- und zwei Handtage wöchentlich, ferner 1—2 Scheffel Hafer, 1 Paar Hühner, 1—2 Mandel Eier und 1—2 Stücke Gespinnst pro Jahr, außerdem eine Anzahl Struzen (häusliche Arbeit), Darmachen oder Dramachen (unbestimmte, gewöhnlich Gartenarbeiten) und tłuki (Bitt- oder Gewaltdienste in Säe- und Erntezeit).
 
-Das war allerdings vielleicht das Dreifache dessen, was im Netzedistrikt[^173] von den Domänenbauern verlangt wurde. Es ist aber leicht erklärlich, daß die ost- und westpreußischen Reformen in Südpreußen nicht zum Vorbild genommen wurden, da überhaupt die ganze Verwaltung wegen der Persönlichkeit des Graten Hoym mehr nach schlesischem Muster geführt wurde.
+Das war allerdings vielleicht das Dreifache dessen, was im Netzedistrikt[^173] von den Domänenbauern verlangt wurde. Es ist aber leicht erklärlich, daß die ost- und westpreußischen Reformen in Südpreußen nicht zum Vorbild genommen wurden, da überhaupt die ganze Verwaltung wegen der Persönlichkeit des Grafen Hoym mehr nach schlesischem Muster geführt wurde.
 
-Daher rührt wahrscheinlich die ganze, am Schlüsse des vorigen Kapitels erwähnte Verschiedenheit der Gesetzgebung Südpreußens von der des Netzedistriktes, soweit sie nicht auf den Umstand zurückzuführen ist, daß man nach Niederwerfung des Aufstandes von 1794 einen großen Theil der geplanten Reformen aufgab, anstatt dieselben, soweit sie berechtigt waren, mit verdoppelter Energie zur Durchführung zu bringen.
+Daher rührt wahrscheinlich die ganze, am Schlusse des vorigen Kapitels erwähnte Verschiedenheit der Gesetzgebung Südpreußens von der des Netzedistriktes, soweit sie nicht auf den Umstand
+
+[^171a]:  In der Woche; es sind das die eigentlichen kleinen Gespann-Bauern.
+
+[^172]:  Angaben des Reg.-Raths Hofmann in Posen. Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d.
+
+[^173]:  Vgl. Verord. V. 8\. November 1773\.
+
+[p. 325]
+
+zurückzuführen ist, daß man nach Niederwerfung des Aufstandes von 1794 einen großen Theil der geplanten Reformen aufgab, anstatt dieselben, soweit sie berechtigt waren, mit verdoppelter Energie zur Durchführung zu bringen.
 
 ---
 
@@ -1124,9 +1208,15 @@ Daher rührt wahrscheinlich die ganze, am Schlüsse des vorigen Kapitels erwähn
 
 Die Zeit des Großherzogthums Warschau 1807—1815.
 
-Als Napoleon durch die Verfasfung vom 22\. Juli 1807[^174] das Herzogthum Warschau, mit dem König von Sachsen als Großherzog an der Spitze, schuf, zu welchem die ganze heutige Provinz Posen gehört hat, mit Ausnahme von 52 Ortschaften des Netzedistriktes, welche 1807 bei Westpreußen geblieben waren, sprach er in Artikel 4 Theil I der Verfassungsurkunde aus: „Alle Sklaverei (esclavage) wird aufgehoben, alle Bürger sind gleich vor dem Gesetz, der Zustand der Personen steht unter dem Schutz der Tribunale."
+Als Napoleon durch die Verfassung vom 22\. Juli 1807[^174] das Herzogthum Warschau, mit dem König von Sachsen als Großherzog an der Spitze, schuf, zu welchem die ganze heutige Provinz Posen gehört hat, mit Ausnahme von 52 Ortschaften des Netzedistriktes, welche 1807 bei Westpreußen geblieben waren, sprach er in Artikel 4 Theil I der Verfassungsurkunde aus: „Alle Sklaverei (esclavage) wird aufgehoben, alle Bürger sind gleich vor dem Gesetz, der Zustand der Personen steht unter dem Schutz der Tribunale."
 
 Der Ausdruck „esclavage“ bedeutete hier nicht nur Leibeigenschaft, diese war ja und zwar zu preußischer Zeit bereits aufgehoben worden, sondern Erbunterthänigkeit. Man kann der Ansicht sein, daß durch die während des Krieges erfolgte Aufhebung der preußischen Gesetze die durch diese herbeigeführte Aenderung des Unterthänigkeitsverbandes zu Gunsten der Bauern formell wieder aufgehoben war. Aber jedenfalls wurde nunmehr (1807) nicht nur die Leibeigenschaft, sondern auch die Erbunterthänigkeit vollkommen aufgehoben. Das geht aus der Verordnung des Königs Friedrich August von Sachsen vom 24\. Dezember 1807[^175] „Wegen Vollziehung des Artikels 4 ersten Theils der Konstitution," von der gleich die Rede sein wird, hervor. Es wurde den Bauern durch die Konstitution nicht nur das ihnen schon zu preußischer Zeit zugestandene rechtliche Gehör, der Gerichtsstand und Schutz ihrer Gerechtsame weiter zugesichert, sondern das persönliche Verhältniß der bis dahin unterthänigen Bauern wurde, eben durch Aufhebung der Unterthanen-Verbände, außerordentlich verbessert.
+
+[^174]:  Laube, Gesetzsammlung des vormal. Großherzogth. Warschau. Posen 1816\. Bd. I S. 1—22.
+
+[^175]:  Ebenda S. 28—30.
+
+[p. 326]
 
 Da es nöthig war, das Verhältniß näher zu erklären, welches nach aufgehobener Unterthänigkeit zwischen den Gutsherren und den Bauern stattfand, und besonders das nunmehrige Verhältniß derjenigen Bauern festzusetzen, welche ihre Stellen auf unbestimmte Zeit ohne Kontrakte besaßen, erschien die soeben erwähnte Verordnung vom 21\. Dezember 1807, welche ihrer Wichtigkeit wegen hier im Wortlaut wiedergegeben werden soll:
 
@@ -1136,49 +1226,101 @@ Artikel 2\. Jedoch ist er verpflichtet, sich zuvor bei dem Grundherren, der nich
 
 Artikel 3\. Denjenigen Landleuten und Tagelöhnern, welche in ihrem bisherigen Wohnorte bleiben wollen, wird die Freiheit, daselbst noch ein Jahr zu wohnen, unter der Bedingung zugestanden, daß sie dieselben Verpflichtungen erfüllen, denen sie bis jetzt unterworfen waren. Der Erbherr kann sie in diesem Zeitraum weder zum Ausziehen zwingen, noch die bisher geleisteten Dienste, sie mögen Namen haben, welche sie wollen, erhöhen.
 
-Artikel 4\. Auf jede Aufforderung hin werden dazu ermächtigte Gerichtspersonen alle freiwillig gemachten Kontrakte, sie mögen nun einen erblichen oder auf einige Zeit gesicherten Besitz betreffen, nach den beiderseitig zwischen dem Gutsherrn und den Landleuten und zwar entweder mit ihrem bisherigen oder mit einem anderen Gutsherrn eingegangenen Bedingungen aufnehmen. Die Gerichtsperson soll von Seiten der Regierung als Zeuge fungiren und bei persönlicher Verantwortlichkeit ein Auge darauf haben, 1\. ob die Kontrahenten imstande sind, dergleichen freiwillige Verträge zu schließen; 2\. ob der Vertrag auch wirklich ungezwungen geschlossen wird oder nicht etwa Furcht, Zwang oder Hinterlist dabei mitgewirkt haben. Jeder Punkt der Verhandlung muß in dem aufgenommenen Protokoll genau bestimmt oder beschrieben sein.
+Artikel 4\. Auf jede Aufforderung hin werden dazu ermächtigte Gerichtspersonen alle freiwillig gemachten Kontrakte, sie mögen nun einen erblichen oder auf einige Zeit gesicherten Besitz betreffen, nach den beiderseitig zwischen dem Gutsherrn und den Landleuten und zwar entweder mit ihrem bisherigen oder mit einem anderen Gutsherrn eingegangenen Bedingungen aufnehmen. Die Gerichtsperson soll von Seiten der Regierung als Zeuge fungiren und bei persönlicher Verantwortlichkeit ein Auge darauf haben, 1\. ob die Kontrahenten imstande sind, dergleichen freiwillige Verträge
+
+[^176]:  Eigenthumsrecht ist hier wie „Besitzanspruch" zu verstehen.
+
+[p. 327]
+
+zu schließen; 2\. ob der Vertrag auch wirklich ungezwungen geschlossen wird oder nicht etwa Furcht, Zwang oder Hinterlist dabei mitgewirkt haben. Jeder Punkt der Verhandlung muß in dem aufgenommenen Protokoll genau bestimmt oder beschrieben sein.
 
 Artikel 5\. Derjenige Landmann endlich, welcher seinen bisherigen Wohnort verlassen will, ist verpflichtet, dem Erbherrn das ihm zugehörige Grundeigenthum,[^177] welches aus den Wirthschaftsgeräthen und der Aussaat besteht, abzuliefern. Von dieser Verbindlichkeit kann er nicht befreit werden, außer, wenn er beweist, daß er dieses Grundeigenthum nach dem 1\. Oktober 1807, sei es durch Viehseuche oder andere Unglücksfälle, verloren habe.
 
 Alle anderen Forderungen, die der Erbherr an den Bauern machen könnte, und die dieser bestreitet, können durch Klage vor den Gerichten geltend gemacht werden. Der Erbherr kann aber in keinem Falle den Bauern wider dessen Willen zurückhalten, sondern ist nur berechtigt, sein ihm streitig gemachtes Eigenthum im Wege Rechtens zu suchen.
 
-Als Ergänzung zu dieser Verordnung setzte das königliche Dekret vom 18\. Januar 1810[^178] fest, daß die abziehenden bäuerlichen Personen Zeugnisse von der Obrigkeit des Ortes, Kreises oder Departements, die sie verließen, darüber nachsuchen sollten, daß sie den Vorschriften des Dekretes vom 22\. Juli 1807 Genüge geleistet, und daß sie ohne solche Zeugnisse an dem Orte, wohin sie sich begeben, nicht ausgenommen werden dürften.
+Als Ergänzung zu dieser Verordnung setzte das königliche Dekret vom 18\. Januar 1810[^178] fest, daß die abziehenden bäuerlichen Personen Zeugnisse von der Obrigkeit des Ortes, Kreises oder Departements, die sie verließen, darüber nachsuchen sollten, daß sie den Vorschriften des Dekretes vom 22\. Juli 1807 Genüge geleistet, und daß sie ohne solche Zeugnisse an dem Orte, wohin sie sich begeben, nicht aufgenommen werden dürften.
 
-Die Gesetzgebung des Großherzogthums Warschau verlieh sogar, und das ist meines Wissens im Osten Europa's der erste Fall der Art, einigen Mitgliedern des Bauernstandes, nämlich den Eigenthümern, politische Rechte. Die Verfassung war bekanntlich eine monarchisch-konstitutionelle, die Gesetze sollten im Reichstage von den Landesrepräsentanten beschlossen werden. Hierzu wurde nicht nur vom Adel, sondern auch in Gemeindeversammlungen gewählt. An diesen Wahlen konnten nach[^179] Artikel 58 der VerfassungsUrkunde alle nichtadlichen, Grundeigenthum besitzenden Staats-Bürger theilnehmen, folglich auch Bauern, wenn sie Eigenthümer waren.
+Die Gesetzgebung des Großherzogthums Warschau verlieh sogar, und das ist meines Wissens im Osten Europa's der erste Fall der Art, einigen Mitgliedern des Bauernstandes, nämlich den Eigenthümern, politische Rechte. Die Verfassung war bekanntlich eine monarchisch-konstitutionelle, die Gesetze sollten im Reichstage von den Landesrepräsentanten beschlossen werden. Hierzu wurde nicht nur vom Adel, sondern auch in Gemeindeversammlungen gewählt. An diesen Wahlen konnten nach[^179] Artikel 58 der Verfassungs-Urkunde alle nichtadlichen, Grundeigenthum besitzenden Staatsbürger
+
+[^177]:  Im Sinne von Grund-, Boden- und sonstiges Eigenthum.
+
+[^178]:  Laube a. a. O. Bd. II S. 71\.
+
+[^179]:  Derselbe, Bd I S. 13\.
+
+[p. 328]
+
+theilnehmen, folglich auch Bauern, wenn sie Eigenthümer waren.
 
 Am 23\. Juli 1809 wurde die Bildung der Gemeinden und Gemeindeselbstverwaltungen verfügt. Die thatsächlichen durch diese Maßnahmen herbeigeführten Aenderungen waren aber gering, da überall der Gutsherr Gerichtsherr und Gemeinde-Vorsitzender blieb. Allerdings berichtet Plichta,[^180] daß im Plotzker Departement, dort, wo die Angelegenheit mit dem nöthigen Ernste betrieben wurde, eine ausgezeichnete Einwirkung auf die zu „Dorfräthen" ernannten Bauern stattfand. „Sie fühlten sich durch ihre neue Würde gehoben, fingen an, auf ihr Benehmen zu achten und auch auf die Ordnung im Dorfe zu wirken." Aber die Kriegswirren thaten einer gedeihlichen Entwickelung auch hier wieder Abbruch.
 
 Der Wechsel der geltenden Gesetze, welcher durch Einführung des code civil als Statutarrecht eintrat, konnte keinen positiven Einfluß auf die bäuerlichen Verhältnisse ausüben. Die französischen Gesetze enthielten bei der vorausgesetzten Gleichheit aller Einwohner des Staates nur allgemeine Bestimmungen, keine, welche speziell auf die gutsherrlich-bäuerlichen Verhältnisse Bezug hatten. Es müssen daher die Verhältnisse der Bauern während jener Epoche lediglich vom Standpunkt des polnischen Rechtes und der neuen warschauischen Gesetze aus beurteilt werden.
 
-Die herzogliche Regierung hatte auch die diesbezügliche Gesetzgebung noch keineswegs als abgeschlossen angesehen. Es wurden vielmehr dauernd Umfragen gehalten und Erkundigungen eingezogen, um eine gute Grundlage für Aenderungen zum Besten der Bauern zu finden. Da man sich aber die unlösbare Aufgabe gestellt hatte, die Lage der Bauern zu heben, ohne den Gutsherren, welche ohnehin durch die Kriegs- und sonstigen Geldforderungen Napoleons finanziell bedeutend geschwächt waren, irgend etwas an ihren Rechten zu schmälern, kam man natürlich auch zu keinem Ergebniß. Der einzige positive Vorschlag, welcher beinahe zur Durchführung gekommen wäre,[^181] ging dahin, jährlich eine Abgabe von mehreren 1000 Thlrn. den Gutsbesitzern aufzuerlegen und als Prämie an die besten bäuerlichen Wirthe im Herzogthum zu geben, um diese zum käuflichen Erwerb ihrer Stellen als Eigenthum anzuspornen. Doch ehe dieser gewiß gute Plan ausgeführt werden konnte, hatte das warschauische Regime wieder ein Ende genommen.
+Die herzogliche Regierung hatte auch die diesbezügliche Gesetzgebung noch keineswegs als abgeschlossen angesehen. Es wurden vielmehr dauernd Umfragen gehalten und Erkundigungen eingezogen, um eine gute Grundlage für Aenderungen zum Besten der Bauern zu finden. Da man sich aber die unlösbare Aufgabe gestellt hatte, die Lage der Bauern zu heben, ohne den Gutsherren, welche ohnehin durch die Kriegs- und sonstigen Geldforderungen Napoleons finanziell bedeutend geschwächt waren, irgend etwas an ihren Rechten zu schmälern, kam man natürlich auch zu keinem Ergebniß. Der einzige positive Vorschlag, welcher beinahe zur Durchführung gekommen wäre,[^181] ging dahin, jährlich
+
+[^180]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 222\.
+
+[^181]:  Ebenda Bl. 159\.
+
+[p. 329]
+
+eine Abgabe von mehreren 1000 Thlrn. den Gutsbesitzern aufzuerlegen und als Prämie an die besten bäuerlichen Wirthe im Herzogthum zu geben, um diese zum käuflichen Erwerb ihrer Stellen als Eigenthum anzuspornen. Doch ehe dieser gewiß gute Plan ausgeführt werden konnte, hatte das warschauische Regime wieder ein Ende genommen.
 
 Aus dieser kurzen Epoche scheint von ungeheurer Wichtigkeit für die Gestaltung der bäuerlichen Verhältnisse die Verordnung vom 21\. Dezember 1807 zu sein. Sie räumt den ihre Stellen auf unbestimmte Zeit (was man in Preußen landrechtlich „zur Kultur und Nutzung gegen Dienste und Abgaben" nannte) innehabenden Scharwerksbauern das Recht ein, dieselben zu verlassen und sich nach Belieben anderswo eine Existenz zu gründen. Die bloße Abmeldung bei dem Gutsherrn und der Behörde genügte, dann konnte der Bauer, der bisher an die Scholle für sein ganzes Leben gebunden war, hingehen, wohin es ihm beliebte, wo er leichtere Arbeit oder einen gerechteren Herren fand. Von Loskaufgeld, Zwangsgesindedienst, Zurücklassen erwachsener Kinder u. s. w. beim Wegzuge war keine Rede mehr, nur das Inventar, welches dem Gutsherrn gehörte, mußte zurückgelassen werden. Andererseits mußte der Gutsherr den Bauern ein Jahr nach Verkündigung der Verordnung, also bis zum 21\. Dezember 1808 auf seiner Stelle belassen, wenn er die bisherigen Leistungen erfüllte; dann konnte auch er in der Besetzung der Stellen beliebige Veränderungen vornehmen.
 
-Es ist unerklärlich, wie man aus dem Wortlaut des Artikel 3 ein durch diesen eingeführtes gegenseitiges einjähriges Kündigungsrecht herleiten konnte. Dennoch that dieses die spätere preußische Gesetzgebung. Die Kabinets-Ordre vom 3\. Mai 1815 sprach davon, daß das zu warschauischer Zeit eingeführte einjährige gegenseitige Kündigungsrecht bestehen bleiben solle. Aus den warschauischen Gesetzen ergiebt sich aber ein solches gar nicht, sondern es wurde durch dieselben nur festgesetzt, daß die betreffenden Bauern nach Publikation der obigen Verordnung noch ein Jahr lang zu bisherigen Rechten in ihren Stellen belassen werden mußten. Es scheint aber allerdings, daß bestimmte Umzugstermine festgehalten worden sind. So werden in den Akten als übliche Umzugstermine Johanni, Georgi, Mariä Empfängniß, der Tag des heiligen Adalbert und andere angeführt. War nach 1808 wirklich häufig eine einjährige Kündigung üblich, so war dieselbe keinesfalls durch die Bestimmungen der Verordnung vom 21\. Dezember 1807 rechtlich begründet.
+Es ist unerklärlich, wie man aus dem Wortlaut des Artikel 3 ein durch diesen eingeführtes gegenseitiges einjähriges Kündigungsrecht herleiten konnte. Dennoch that dieses die spätere preußische Gesetzgebung. Die Kabinets-Ordre vom 3\. Mai 1815 sprach davon, daß das zu warschauischer Zeit eingeführte einjährige gegenseitige Kündigungsrecht bestehen bleiben solle. Aus den warschauischen Gesetzen ergiebt sich aber ein solches gar nicht, sondern es wurde durch dieselben nur festgesetzt, daß die betreffenden Bauern nach Publikation der obigen Verordnung noch ein Jahr lang zu bisherigen Rechten in ihren Stellen belassen werden mußten. Es scheint aber allerdings, daß bestimmte Umzugstermine festgehalten worden sind. So werden in den Akten als übliche Umzugstermine
+
+[p. 330]
+
+Johanni, Georgi, Mariä Empfängniß, der Tag des heiligen Adalbert und andere angeführt. War nach 1808 wirklich häufig eine einjährige Kündigung üblich, so war dieselbe keinesfalls durch die Bestimmungen der Verordnung vom 21\. Dezember 1807 rechtlich begründet.
 
 Es hat nun dieses Gesetz den Bauern die Möglichkeit gegeben, sich etwaigen Bedrückungen ihrer Herren dadurch zu entziehen, daß sie dieselben verließen, wodurch ein Druck auf die Grundherren, welche ihre Bauern nicht entbehren konnten, ausgeübt wurde, die Lasten herabzusetzen und die Behandlung milder werden zu lassen. Andererseits konnte sich der Grundherr ihm überflüssig scheinender oder unbrauchbarer Bauern entledigen, ohne zu einer Wiederbesetzung der Stellen gezwungen zu sein.
 
 Trotzdem diese beiden Faktoren eine einschneidende Wirkung auf das bäuerliche Verhältniß hätten ausüben können, blieb, wenigstens im Posener Regierungsdepartement, alles beim alten. Im Netzedistrikt scheint das Gesetz einige Wirkung geübt zu haben, worauf noch zurückzukommen ist. Dagegen sollen die Folgen desselben im inneren Polen außerordentliche gewesen sein. Ein damals herzoglich warschauischer Beamter, der spätere preußische Regierungsrat Plichta schildert seine persönlichen Wahrnehmungen folgendermaßen:[^182] „Sowie dem Landvolk nur die geschenkte Freiheit verkündigt wurde, fing es in dem tieferen Polen, namentlich im Plotzker Departament mit Macht an, sich von der Scholle loszureißen, an die es seit Jahrhunderten unmenschlich und unnatürlich gekettet war. Es kündigte seinen Grundherren in Massen die besessenen Grundstücke auf, wodurch diese bei ihrer Unfähigkeit, anders als mittels Scharwerksdiensten auf ihren Vorwerken zu wirthschaften, in nicht geringen Schrecken gesetzt und geneigt wurden, beinahe durchgängig die Leistungen der Bauern herabzusetzen und so der letzteren Loos zu mildern. Und um nicht so bald wieder in die Verlegenheit zu gerathen, in die sie dergleichen Kündigungen, so lange als der nunmehrige Stand der Kultur und der Bevölkerung im tieferen Polen fortdauert, immer versetzen müssen, haben die meisten sich bemüht, Kontrakte auf möglichst lange Zeit mit den Bauern abzuschließen."
 
+[^182]:  Ebenda, Vortrag des Reg.-Raths Plichta in der Kommission.
+
+[p. 331]
+
 Diese Kontrakte trugen aber noch immer sehr den Stempel der einseitigen Ueberlegenheit, trotzdem sie freiwillig geschlossen wurden, da die Regierung, trotz der diesbezüglichen Vorschriften, die geistig meist noch recht tief stehenden und unselbständigen Bauern beim Abschluß der Verträge nicht in dem Maße unterstützte, daß sie den Gutsherren völlig gewachsen gewesen wären.
 
-Thatsächlich hat aber die Freizügigkeit eine Minderung der bäuerlichen Lasten in jenen Gegenden zur Folge gehabt. Es ist natürlich, daß auch schlechte Folgen nicht ausbleiben konnten für solche Bauern, welche ihr Besitzthum aufgaben, ohne ein neues Unterkommen in Aussicht zu haben, und welche dann wider Erwarten ein solches nicht fanden. Jedoch ist es nicht wahrscheinlich, daß dies allzuhäufig vorkam, denn auf sehr vielen Gütern waren wüste Bauernhöfe vorhanden, deren Gutsherren froh waren, wenn sie neue Wirthe bekamen. Man lese nur die angeführten Schilderungen Beheim-Schwarzbachs, dann wird man ohne weiteres zugeben, daß es in der That im Interesse der meisten Gutsherren lag, möglichst viel neue Bauern zu bekommen. Warum sollte auch die Wirkung der Freizügigkeit damals keine günstige sein, wo noch kein Gutsherr an die Möglichkeit dachte, daß das Bauernland einmal eigenthümlich in die Hände der aktuellen Besitzer übergehen würde, wo nur wenige die Möglichkeit der Abschaffung der Scharwerksdienste in Bettacht zogen und daher fast alle Interesse an einem recht großen Bauernbestand hatten. Trotzdem ist bisher in der Litteratur nur die Auffassung vertreten, daß die Verordnung vom 21\. Dezember 1808 dem Bauernstande nichts als Schaden zugefügt habe, da die Freizügigkeit eingeführt wurde, ohne daß eine Wiederbesetzungspflicht der Stellen seitens der Gutsherren bestand.[^183] Es ist diese Auffassung eine Folge der weitverbreiteten falschen Anschauung, als hätten die Gutsherren schon damals allgemein ein Interesse daran gehabt, die erledigten Bauernhöfe einzuziehen, was zuweilen wohl der Fall sein konnte, aber keineswegs die Regel war, wie schon oben ausgeführt wurde. So war auch der Ausspruch des Ministers Baden[^184] theilweise richtig, welcher sagte, „das warschauische Gesetz habe zwar die Bauern von der Fessel befreit, denselben aber die Stiefel abgezogen", aber man muß doch diese Worte mindestens dahin ergänzen: „aber der Bauer konnte sich allenthalben leicht und ohne Geld neue Stiefeln kaufen."
+Thatsächlich hat aber die Freizügigkeit eine Minderung der bäuerlichen Lasten in jenen Gegenden zur Folge gehabt. Es ist natürlich, daß auch schlechte Folgen nicht ausbleiben konnten für solche Bauern, welche ihr Besitzthum aufgaben, ohne ein neues Unterkommen in Aussicht zu haben, und welche dann wider Erwarten ein solches nicht fanden. Jedoch ist es nicht wahrscheinlich, daß dies allzuhäufig vorkam, denn auf sehr vielen Gütern waren wüste Bauernhöfe vorhanden, deren Gutsherren froh waren, wenn sie neue Wirthe bekamen. Man lese nur die angeführten Schilderungen Beheim-Schwarzbachs, dann wird man ohne weiteres zugeben, daß es in der That im Interesse der meisten Gutsherren lag, möglichst viel neue Bauern zu bekommen. Warum sollte auch die Wirkung der Freizügigkeit damals keine günstige sein, wo noch kein Gutsherr an die Möglichkeit dachte, daß das Bauernland einmal eigenthümlich in die Hände der aktuellen Besitzer übergehen würde, wo nur wenige die Möglichkeit der Abschaffung der Scharwerksdienste in Betracht zogen und daher fast alle Interesse an einem recht großen Bauernbestand hatten. Trotzdem ist bisher in der Litteratur nur die Auffassung vertreten, daß die Verordnung vom 21\. Dezember 1808 dem Bauernstande nichts als Schaden zugefügt habe, da die Freizügigkeit eingeführt wurde, ohne daß eine Wiederbesetzungspflicht der Stellen seitens der Gutsherren bestand.[^183] Es ist diese Auffassung eine Folge der weitverbreiteten falschen Anschauung, als hätten die Gutsherren schon damals allgemein ein Interesse daran gehabt, die erledigten Bauernhöfe einzuziehen, was zuweilen wohl der Fall sein konnte, aber keineswegs die Regel war, wie schon oben ausgeführt wurde. So war auch der Ausspruch des Ministers
+
+[^183]:  Vgl. Schluß des Kapitels.
+
+[p. 332]
+
+Badeni[^184] theilweise richtig, welcher sagte, „das warschauische Gesetz habe zwar die Bauern von der Fessel befreit, denselben aber die Stiefel abgezogen", aber man muß doch diese Worte mindestens dahin ergänzen: „aber der Bauer konnte sich allenthalben leicht und ohne Geld neue Stiefeln kaufen."
 
 „Im Posener Departement", sagt Plichta, „sollen zwar auch hier und da Bauern ihren Grundherren gewechselt haben, die Leistungen sollen jedoch unverändert geblieben sein. Die Ursache hierfür sei in dem Umstande zu suchen, daß es hier sehr weitläufige Güterbesitzungen gab, deren wenige Eigenthümer alle die Vortheile gegen den Bauern geltend machen konnten, die Monopolisten zu Gebote stehen. Daß viele der hiesigen Grundherren schon mit den Vortheilen der in anderen Ländern gewöhnlichen Bewirthschaftungsweise großer Güter ohne Frohnden bekannt waren, deshalb die Beibehaltung der Bauern als einziger Agrikulturwerkzeuge nicht mehr für unbedingt nöthig hielten, mithin durch die auch hier stattgefundenen Wanderungen der Bauern sich nicht aus der Fassung bringen ließen, und daß die Bauern noch keine Wanderungen in entfernte Gegenden wagten, sondern solche, teils aus Mangel an Vermögen, teils wegen der ihnen noch aus der Zeit der Leibeigenschaft anhaftenden Schüchternheit gewöhlich in die Nachbarschaft beschränkten."
 
 Diese Gründe scheinen jedoch nicht recht erschöpfend, und der erste unrichtig, denn ein Größenunterschied der Güter der damaligen Zeit im Posenschen gegen die des inneren Polens dürfte sich kaum nachweisen lassen. Außerdem scheint es wunderbar, daß die Bauern in Posen zu schüchtern gewesen sein sollten, von einer ihnen zu Gebote stehenden Freiheit in demselben Maße Gebrauch zu machen, wie die keinesfalls auf einer höheren Kulturstufe stehenden Bauern der östlichen Departements. Auch wird wohl die Zahl derjenigen Gutsherren, welche von der Bewirthschaftung ihrer Güter mittels Frohnden gern abgelassen hätten, nicht so groß gewesen sein, wie Plichta annimmt.
 
-Viel glaubwürdiger Hingt es, was Zerboni di Sposetti, der spätere Oberpräsident der Provinz Posen, in einem Gutachten[^185] angiebt. Er sagt: „Die Bauern in Posen haben theils keine Kenntnisse von der erlangten Freiheit gehabt", was schon aus dem Grunde glaubhaft klingt, weil die Behörden, welche ihnen dies Gesetz hätten mittheilen müssen, eben die Gutsherrn in ihrer Eigenschaft als Gemeindehäupter waren, welche ein Interesse daran hatten, ihre Bauern zu behalten, ohne die Leistungen zu erniedrigen; „auch belehrte man den Bauern, welcher seine bisherigen Verhältnisse aufgeben und ihm günstigere auf einem anderen Dominium eingehen wollte, daß während des Krieges keine Besitzänderungen zulässig wären." Es ist begreiflich, daß dem an blinden Gehorsam gegen seinen Herrn gewöhnten Bauern gegenüber diese Angaben meist genügten, um ihn zum Bleiben zu bestimmen.
+[^184]:  Graf v. Rostworowski: Die Entwickelung der bäuerlichen Verhältnisse im Königreich Polen im XIX. Jahrhundert. Halle, 1896\.
+
+[p. 333]
+
+Viel glaubwürdiger klingt es, was Zerboni di Sposetti, der spätere Oberpräsident der Provinz Posen, in einem Gutachten[^185] angiebt. Er sagt: „Die Bauern in Posen haben theils keine Kenntnisse von der erlangten Freiheit gehabt", was schon aus dem Grunde glaubhaft klingt, weil die Behörden, welche ihnen dies Gesetz hätten mittheilen müssen, eben die Gutsherrn in ihrer Eigenschaft als Gemeindehäupter waren, welche ein Interesse daran hatten, ihre Bauern zu behalten, ohne die Leistungen zu erniedrigen; „auch belehrte man den Bauern, welcher seine bisherigen Verhältnisse aufgeben und ihm günstigere auf einem anderen Dominium eingehen wollte, daß während des Krieges keine Besitzänderungen zulässig wären." Es ist begreiflich, daß dem an blinden Gehorsam gegen seinen Herrn gewöhnten Bauern gegenüber diese Angaben meist genügten, um ihn zum Bleiben zu bestimmen.
 
 „Man würde den Bauern im Großherzogthum Posen", fährt Zerboni fort, „aufgeklärter über seine Verhältnisse, in einer günstigeren Lage vorgefunden haben, hätte das königliche sächsische Dekret seine volle Wirkung erlangt. Menschenhände sind eine überaus gesuchte Waare in Polen, um die jeder Gutsbesitzer gegen den andern wetteifert. Dieses Dekret konnte nur wohlthätige Folgen für den Bauern hervorbringen."
 
 In der Hoffnung, daß die Gutsherren und Bauern Kontrakte über die Besitzungen, welche bisher auf unbestimmte Zeit ausgethan waren, schließen würden, hatte man gemäß Artikel IV, 2 der Verordnung Beamte in die verschiedenen Kreise des Großherzogthums gesandt, um solche Verträge aufzunehmen; dies Geschäft hatte jedoch im Posenschen keinen Fortgang, und es scheinen weder Gutsherren noch Bauern Neigung zur schriftlichen Festlegung ihrer gegenseitigen Verpflichtungen gehabt zu haben. Es lag im Interesse der Gutsherrn, möglichst weiten Spielraum ihrer Willkür zu behalten; die polnischen Bauern andererseits, welche durchweg weder schreiben noch lesen konnten, hatten einen großen Respekt vor Geschriebenem und unterschrieben höchst ungern Verträge, hinter welchen sie stets eine Arglist vermutheten.
 
+[^185]:  Staats-Archiv zu Posen, Oberpräsidial-Akten, betr. die gutsherrl. bäuerlichen Verhältnisse, Generalia.
+
+[p. 334]
+
 Im Netzedistrikt scheint das Gesetz, wie schon erwähnt, thatsächlich eine Minderung der Bauernlasten im Gefolge gehabt zu haben. In den Berathungen der Bromberger Gesetzeskommission (1818) spricht nämlich das Mitglied aus der Klasse der Gutsbesitzer, Herr von Loga aus, es sei allgemeiner Wunsch der Gutsbesitzer, daß bei eintretenden Ablösungen die Dienste und Lasten der bäuerlichen Stellen nach dem status quo von 1806 beurtheilt werden mögen, da nach dieser Zeit „infolge der Kriegslasten" fast durchgängig die bäuerlichen Leistungen herabgesetzt worden seien. Man wird wohl nicht fehl gehen, wenn man diese Herabsetzung der Leistungen als Folge der Verordnung vom 21\. Dezember 1807 ansieht und nicht als Folge der Kriegslasten, welche Ansicht auch die Posensche Gesetzes-Kommission aussprach, da die Kriegslasten wohl nur außerordentliche, momentane, nicht dauernde Remissionen veranlaßt haben würden. Aber selbst wenn die Kriegslasten diese Herabsetzung der bäuerlichen Leistungen hervorgerufen haben würden, was kaum anzunehmen ist, so sähe man doch die wohlthätige Wirkung der großherzoglich-warschauischen Verordnung darin, daß die Gutsherren nicht imstande gewesen waren, die Leistungen später wieder heraufzuschrauben, da sie durch die Wiedererhöhung die Gefahr des Abzuges der Bauern und somit ihrer nothwendigen Arbeitskräfte herbeigeführt hätten.
 
 Die Wiederaufhebung des während eines Theiles der Zeit der ersten preußischen Herrschaft ausgeübten Bauernschutzes erfolgte durch Aufhebung der preußischen Gesetze von selbst. In den amtlichen Nachrichten der späteren Zeit sind keine Angaben enthalten, welche darauf schließen lassen, daß diese Aufhebung einen besonders schädlichen Einfluß auf den Bestand der Bauernstellen ausgeübt hat, wie Klebs behauptet.
 
-Uebrigens haben auch zu jener Zeit Bestrebungen, die Erhaltung der Bauernstellen den Gutsherren zur Pflicht zu machen, bestanden. So sagt die Bromberger Regierung[^186] in einem Bericht vom 3\. Mai 1816: „Wir haben in den Akten der aufgelösten Präfekturalbehörden allgemeine Verfügungen derselben gefunden, welche die Einziehung von Rustikalstellen zum Vorwerkslaude verbieten, es ist aber keine gesetzliche Vorschrift zur Rechtfertigung dieser Verfügungen vorgeführt" u.
+Uebrigens haben auch zu jener Zeit Bestrebungen, die Erhaltung der Bauernstellen den Gutsherren zur Pflicht zu machen, bestanden. So sagt die Bromberger Regierung[^186] in einem Bericht vom 3\. Mai 1816: „Wir haben in den Akten der
+
+[^186]:  Ebenda.
+
+[p. 335]
+
+aufgelösten Präfekturalbehörden allgemeine Verfügungen derselben gefunden, welche die Einziehung von Rustikalstellen zum Vorwerkslande verbieten, es ist aber keine gesetzliche Vorschrift zur Rechtfertigung dieser Verfügungen vorgeführt" ꝛc.
 
 Der Inhalt der Warschauischen Gesetzgebung wäre also kurz etwa so zusammenzufassen: es wurden alle Bauern persönlich frei gemacht, die Unterthanenverbände und alle daraus hervorgehenden Verpflichtungen aufgehoben, Dorfgemeinden geschaffen, aber ohne eine gute Gemeindeverfassung, und volle Freizügigkeit der Dienstbauern auf unbestimmte Zeit eingeführt.
 
@@ -1186,15 +1328,25 @@ Die Wirkung dieser Aenderungen war im Posener Departement gleich Null oder doch 
 
 Es sei gestattet, hier noch auf die Unrichtigkeiten hinzuweisen, welche in der Klebs'schen Darstellung dieser Gesetzgebungsepoche enthalten sind.
 
-Klebs sagt, daß durch die Warschauische Gesetzgebung bewirkt wurde, daß alle suchet unterthänigen Bauern, welche zu preußischer Zeit nur durch Urtheil und Recht ihrer Stellen entsetzt werden durften, nunmehr nach Belieben des Gutsherrn nach einjähriger Kündigung entsetzt werden konnten, und daß durch die Aufhebung des Bauernschutzes denselben ein großer Nachtheil zugefügt wurde.
+Klebs sagt, daß durch die Warschauische Gesetzgebung bewirkt wurde, daß alle früher unterthänigen Bauern, welche zu preußischer Zeit nur durch Urtheil und Recht ihrer Stellen entsetzt werden durften, nunmehr nach Belieben des Gutsherrn nach einjähriger Kündigung entsetzt werden konnten, und daß durch die Aufhebung des Bauernschutzes denselben ein großer Nachtheil zugefügt wurde.
 
 Die bauernfreundlichen Bestimmungen des Landrechtes waren allerdings, wie schon erwähnt, durch die erfolgte Aufhebung aller preußischen Gesetze mit außer Geltung gekommen. Es war das Wegfallen des Bauernschutzes also ein bloßer Zufall, nicht etwa eine absichtliche Preisgabe der Bauernländereien. Diese Aufhebung hat auch zu warschauischer Zeit kaum einen ungünstigen Einfluß geübt, wie Klebs behauptet, vielmehr hat die Tendenz des Bauernlegens erst nach 1815 überhandgenommen. „Einziehungen von Bauernstellen haben hin und wieder unter dem Schutz der Gesetze unter der vorigen (warschauischen) Regierung stattgefunden," sagt ein gut orientirter Zeitgenosse,[^187] also doch wohl keineswegs in großem Umfange.
 
-Die Bestimmungen der zulässigen Kündigung betreffen nicht, wie Klebs angiebt, (auch er spricht fälschlich von einem durch das Gesetz geschaffenen einjährigen Kündigungsrecht) „alle früheren Unterthanen," sondern nur diejenigen, welche ihre Stellen auf unbestimmte Zeit inne hatten, also nicht die erbberechtigten und auch nicht die Kontraktsbauern (Zeitpächter). Klebs scheint zu seiner Auffassung dadurch gekommen zu sein, daß der Artikel des Gesetzes von „Eigenthumsrecht auf immer oder gewisse Zeit" spricht, während es korrekter blos hätte heißen müßen „Rechte auf die Stelle für immer oder bestimmte Zeit;" denn gemeint sind alle Bauern außer den auf unbestimmte Zeit, „auf bloße Gunst des Herrn" sitzenden. Das Gesetz zeichnet sich überhaupt durch derartige fehlerhafte Ausdrücke aus. Es wird darin z. B. immer der Ausdruck „Erbherr" und „neuer Erbherr" angewendet, trotzdem das Gesetz ja gerade die Erbunterthänigkeit aufhebt; man liest von einem „Grundeigenthum, welches besteht aus der Hofwehr, den Gebäuden und der Einsaat," woraus man schließen könnte, die Aecker und Wiesen u. hätten nicht dazu gehört, u. dgl. mehr. Es geht aber aus dem ganzen Inhalte des Gesetzes hervor, daß seine Bestimmungen sich nur auf die eine Klaffe der auf unbestimmte Zeit angesetzten bäuerlichen Einwohner bezieht, und unmöglich Nachteile für die anderen Klaffen, welche kein Eigenthum besaßen, daraus hergeleitet werden können, wie Klebs dies in den schrecklichsten Bildern uns vorführt.
+[^187]:  A. Thoma, Geh.-St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 c.
 
-Alle Beamten, welche jene Zeit mit durchlebt haben, setzen dies theils als selbstverständlich voraus, theils weisen sie auch ausdrücklich darauf hin. So sagt z. B. der Appellations-Gerichtsrath Fischer:[^188] „Die Verordnung bezieht sich, soweit darin von Ackerwirthen und ihren Besitzungen die Rede ist, nur auf die bäuerlichen Besitzer, welche herrschaftliche Wirthschaften zur Kultur und Benutzung für zu leistende Dienste auf unbestimmte Zeit inne hatten."
+[p. 336]
 
-Klebs schließt als Folgerung seiner, wie oben nachgewiesen, unrichtigen Auffassung: „Sogar diejenigen Einsassen, welche ihre Stellen zu einem erblichen Nutzungsrechte inne hatten und nicht selten eigene Gebäude und eigenes Inventar besaßen, konnten nach Ablauf eines Jahres entfernt werden. In mehreren Fällen machten die Gutsherren von ihrem Rechte Gebrauch, noch öfter aber wurde dasselbe zu einer, früher verboten gewesenen Erhöhung der bäuerlichen Lasten benutzt."
+Die Bestimmungen der zulässigen Kündigung betreffen nicht, wie Klebs angiebt, (auch er spricht fälschlich von einem durch das Gesetz geschaffenen einjährigen Kündigungsrecht) „alle früheren Unterthanen," sondern nur diejenigen, welche ihre Stellen auf unbestimmte Zeit inne hatten, also nicht die erbberechtigten und auch nicht die Kontraktsbauern (Zeitpächter). Klebs scheint zu seiner Auffassung dadurch gekommen zu sein, daß der Artikel des Gesetzes von „Eigenthumsrecht auf immer oder gewisse Zeit" spricht, während es korrekter blos hätte heißen müßen „Rechte auf die Stelle für immer oder bestimmte Zeit;" denn gemeint sind alle Bauern außer den auf unbestimmte Zeit, „auf bloße Gunst des Herrn" sitzenden. Das Gesetz zeichnet sich überhaupt durch derartige fehlerhafte Ausdrücke aus. Es wird darin z. B. immer der Ausdruck „Erbherr" und „neuer Erbherr" angewendet, trotzdem das Gesetz ja gerade die Erbunterthänigkeit aufhebt; man liest von einem „Grundeigenthum, welches besteht aus der Hofwehr, den Gebäuden und der Einsaat," woraus man schließen könnte, die Aecker und Wiesen ꝛc. hätten nicht dazu gehört, u. dgl. mehr. Es geht aber aus dem ganzen Inhalte des Gesetzes hervor, daß seine Bestimmungen sich nur auf die eine Klasse der auf unbestimmte Zeit angesetzten bäuerlichen Einwohner bezieht, und unmöglich Nachteile für die anderen Klassen, welche kein Eigenthum besaßen, daraus hergeleitet werden können, wie Klebs dies in den schrecklichsten Bildern uns vorführt.
+
+Alle Beamten, welche jene Zeit mit durchlebt haben, setzen dies theils als selbstverständlich voraus, theils weisen sie auch ausdrücklich darauf hin. So sagt z. B. der Appellations-Gerichtsrath Fischer[^188]: „Die Verordnung bezieht sich, soweit darin von Ackerwirthen und ihren Besitzungen die Rede ist, nur auf die bäuerlichen Besitzer, welche herrschaftliche Wirthschaften zur Kultur und Benutzung für zu leistende Dienste auf unbestimmte Zeit inne hatten."
+
+Klebs schließt als Folgerung seiner, wie oben nachgewiesen, unrichtigen Auffassung: „Sogar diejenigen Einsassen, welche ihre Stellen zu einem erblichen Nutzungsrechte inne hatten
+
+[^188]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 51\.
+
+[p. 337]
+
+und nicht selten eigene Gebäude und eigenes Inventar besaßen, konnten nach Ablauf eines Jahres entfernt werden. In mehreren Fällen machten die Gutsherren von ihrem Rechte Gebrauch, noch öfter aber wurde dasselbe zu einer, früher verboten gewesenen Erhöhung der bäuerlichen Lasten benutzt."
 
 Ich habe früher bereits ausgeführt, daß erbliche Scharwerksbauern, wenigstens in Südpreußen, fast nur in den Domänen vorhanden waren. Gab es solche in adlichen Gütern, so hatten sie meist das Inventar und die Hofwehr gekauft, und der Boden war ihnen dann erblich verliehen worden. Davon, daß deren Rechte oder die der Zeitpächter in der Zeit des Großherzogthums Warschau geschmälert worden seien, sagt keiner der damaligen Zeitgenossen etwas, trotzdem zahlreiche Aufsätze von Beamten und Privaten sich bei den von mir benutzten Akten befinden. Ebensowenig ist irgendwo von Erhöhung der Lasten zu warschauischer Zeit die Rede, sondern vielfach von Erniedrigung derselben.
 
@@ -1206,88 +1358,26 @@ Knapp[^189] hat ein Urtheil über die warschauische Gesetzgebung, die er aus Dö
 
 „Nicht als ob sie sofort alles Bauernland in Besitz genommen hätten; sie thaten es nur je nach Bedarf."
 
-Ich habe vorher schon ausgeführt, daß ein Interesse der Gutsherren, die Bauernländereien einzuziehen, in dem Maße, wie Knapp annimmt, keineswegs vorhanden war. Die Bauern waren auch nach dem 21\. Dezember 1808 nicht mehr oder weniger „entwurzelt," als sie bis zur Einführung des Bauernschutzes in südpreußischer Zeit (1797) stets gewesen waren. Auch war es gar kein so schlechter Trost für sie, den Gutsherren gegenüber das Kündigungsrecht zu besitzen, denn aus meinen obigen Ausführungen ergiebt sich, daß in einzelnen Landestheilen es gerade die Bauern waren, welche von diesem Rechte den ausgedehntesten Gebrauch machten, während die Gutsherren eben, weil sie meist ein Interesse daran hatten, ihre Bauern zu behalten, häufig sich veranlaßt sahen, die Leistungen herabzusetzen. Dagegen ist nirgends zu ersehen, daß die Gutsherren damals schon häufig von ihrem Kündigungsrechte Gebrauch gemacht und die Stellen eingezogen Hütten.
+[^189]:  Knapp a. a. O. Theil I S. 206\.
+
+[^190]:  Dönniges a. a. O., Bd. I S. 317\.
+
+[p. 338]
+
+Ich habe vorher schon ausgeführt, daß ein Interesse der Gutsherren, die Bauernländereien einzuziehen, in dem Maße, wie Knapp annimmt, keineswegs vorhanden war. Die Bauern waren auch nach dem 21\. Dezember 1808 nicht mehr oder weniger „entwurzelt," als sie bis zur Einführung des Bauernschutzes in südpreußischer Zeit (1797) stets gewesen waren. Auch war es gar kein so schlechter Trost für sie, den Gutsherren gegenüber das Kündigungsrecht zu besitzen, denn aus meinen obigen Ausführungen ergiebt sich, daß in einzelnen Landestheilen es gerade die Bauern waren, welche von diesem Rechte den ausgedehntesten Gebrauch machten, während die Gutsherren eben, weil sie meist ein Interesse daran hatten, ihre Bauern zu behalten, häufig sich veranlaßt sahen, die Leistungen herabzusetzen. Dagegen ist nirgends zu ersehen, daß die Gutsherren damals schon häufig von ihrem Kündigungsrechte Gebrauch gemacht und die Stellen eingezogen hätten.
 
 „Der größte Theil der Einsassen ist, ungeachtet des durch das Gesetz den Gutsherrschaften eingeräumten Kündigungsrechtes bisher schon langen Zeitraum hindurch im ungestörten Besitze der Höfe; die mehrsten kennen nicht einmal das sehr unsichere ihres Besitzrechtes", heißt es an einer Stelle der Akten.[^191]
 
 Die Behauptung, die Gutsherren der Provinz Preußen hätten um jene Zeit die Tendenz gehabt, „den Bauern die Freiheit, uns das Land", scheint mir auch eine fehlerhafte Uebertreibung zu sein; denn aus den Quellenauszügen Knapps[^192] geht nur hervor, daß das Bestreben des Adels dahin ging, freiere Verfügung über die Bauernländereien zu erhalten.
 
-Die dahin zielenden Wünsche erscheinen, wenn man sich die Zustände nach dem verheerenden Kriege vor Augen führt, für jene Zeit zum Theil als berechtigt und sind soweit auch mit Recht in dem Edikt vom 9\. Oktober 1807 und den dazugehörigen Verordnungen berücksichtigt worden; in sofern sie aber auch über das Maß des Berechtigten hinausgehen, lassen sie doch meiner Meinung nach nirgends den übertriebenen Schluß zu, wie ihn Knapp zieht, als hätten die Gutsherren ganz allgemein erstrebt, als Gegenleistung für die Freiheit der Bauern das Bauernland für sich zu nehmen, d. h. den Bauernstand gänzlich aus der Welt zu schaffen. Ein, wenn auch nicht ganz, so doch annähernd so scharfer Interessengegensatz zwischen Bauern und Gutsherren trat nach meiner Meinung erst ein, als das Projekt der eigenthümlichen Verleihung der Stellen an die Scharwerksbauern vom Staate aufgebracht wurde. Damals fürchteten die Gutsherren, man würde ihr bis dahin unbestrittenes Eigenthumsrecht an den „zur Kultur und Nutzung" ausgethanen Bauerngütern ihnen nehmen. Nicht nur die Thatsache des bevorstehenden staatlichen Eingriffs in die Eigenthumsrechte der Gutsherren, sondern auch der Umstand, daß diese fürchten mußten, nicht genügend entschädigt zu werden, und auch die meisten Dienstbauern für unfähig hielten, selbständig zu wirthschaften und ihre nunmehrigen Zinsleistungen richtig abzutragen, ferner, daß sie einem Mangel an Arbeitskräften und einer völligen, kostspieligen zwangsweisen Umwälzung ihrer Wirthschaften entgegensahen, lassen den damaligen Existenzkampf als ebenso selbstverständlich erscheinen, wie es unverständlich ist, warum die Gutsherren schon vorher das Bestreben gehabt haben sollten, als Entschädigung für die persönliche Freiheit der Bauern deren Ländereien sich sämmtlich anzueignen.
-
-Im Jahre 1813 wurde das Großherzogthum Warschau von Rußland besetzt und organisiert. Auch die russischen Behörden beschäftigten sich mit den bäuerlichen Verhältnissen, ohne daß es aber in dem kurzen Zeitraume bis zum Pariser Frieden zu irgend welchen nennenswerthen Reformen gekommen wäre.
-
-[^156]:  Gutachten des D.-A.-Ger.-Raths Fischer im Geh. St.-Arch. Rp. 87\. A. Reg. Gen. Nr. 18 d.
-
-[^157]:  Vgl. die Verordnung v 25\. März 1790\.
-
-[^158]:  Ebenda.
-
-[^159]:  Prümers, 1793 S. 493\.
-
-[^160]:  Staats-Archiv zu Posen, Oberpräsidial-Akten, Zeitungsberichte d. Kgl. Reg. zu Bromberg u. Posen an Se. Maj. d. König (Bromberg, 20 Bände, Posen, 12 Bände.)
-
-[^161]:  A. a. O. (s. S. 244 Anm. 1.)
-
-[^162]:  A. a. O. Bd. II S. 189\.
-
-[^163]:  Prümers, a. a. O., S. 284 ff., Urk. 10 f. Die nicht spannfähigen Stellen werden nicht klassifiziert, sondern die Inhaber zahlen nur Schutzgeld, ebenso die Gärtner und Instleute; ihr Land wird bei den Vorwerken veranschlagt. Urk. 13\. S. 288\. An Unterthanendiensten wurden für die Woche nur 3 Tage für die Hufe Culmisch (60 Morgen) und zwar zur Hälfte mit Gespann und der Hand in den Anschlag ausgenommen, und der Werth nur mit 12 Groschen Preuß. berechnet.
-
-[^164]:  Prümers, a. a. O., S. 433\.
-
-[^165]:  In den Gutachten der Gutsbesitzer heißt es gewöhnlich so.
-
-[^166]:  Beh.-Schwarzbach a. a. O. VII S. 229 ff.
-
-[^167]:  Stenger a. a. O. S. 249\.
-
-[^168]:  Prümers, 1793, S. 432\.
-
-[^169]:  A. Bocheński, Beitrag zur Gesch. der gutsherrl. bäuerl. Verhältnisse in Polen auf Grund archivalischer Quellen der Herschaft Kock. Krakau 1895\.
-
-[^170]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 178 ff.
-
-[^171]:  Es sind wohl Erbzinsleute und Okupnicy gemeint.
-
-[^172]:  Angaben des Reg.-Raths Hofmann in Posen. Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d.
-
-[^173]:  Vgl. Verord. V. 8\. November 1773\.
-
-[^174]:  Laube, Gesetzsammlung des vormal. Großherzogth. Warschau. Posen 1816\. Bd. I S. 1—22.
-
-[^175]:  Ebenda S. 28-30.
-
-[^176]:  Eigenthumsrecht ist hier wie „Besitzanspruch" zu verstehen.
-
-[^177]:  Im Sinne von Grund-, Boden- und sonstiges Eigenthum.
-
-[^178]:  Laube a. a. O. Bd. II S. 71\.
-
-[^179]:  Derselbe, Bd I S. 13\.
-
-[^180]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 222\.
-
-[^181]:  Ebenda Bl. 159\.
-
-[^182]:  Ebenda, Vortrag des Reg.-Raths Plichta in der Kommission.
-
-[^183]:  Vgl. Schluß des Kapitels.
-
-[^184]:  Graf v. Rostworowski: Die Entwickelung der bäuerlichen Verhältnisse im Königreich Polen im XIX. Jahrhundert. Halle, 1896\.
-
-[^185]:  Staats-Archiv zu Posen, Oberpräsidial-Akten, betr. die gutsherrl. bäuerlichen Verhältnisse, Generalia.
-
-[^186]:  Ebenda.
-
-[^187]:  A. Thoma, Geh.-St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 c.
-
-[^188]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 51\.
-
-[^189]:  Knapp a. a. O. Theil I S. 206\.
-
-[^190]:  Dönniges a. a. O., Bd. I S. 317\.
+Die dahin zielenden Wünsche erscheinen, wenn man sich die Zustände nach dem verheerenden Kriege vor Augen führt, für jene Zeit zum Theil als berechtigt und sind soweit auch mit Recht in dem Edikt vom 9\. Oktober 1807 und den dazugehörigen Verordnungen berücksichtigt worden; in sofern sie aber auch über
 
 [^191]:  Staats-Archiv zu Posen, Generalakten der Pos. Regierung, betr. d. gutsherrl. bäuerlichen Verhältnisse.
 
-[^192]:  Knapp a. a. O. Theil II S. 147-163.
+[^192]:  Knapp a. a. O. Theil II S. 147—163.
 
-[^30]:  Geh. St.-Arch. Rp. 87 A. Reg. Gener. Nr. 18 D Bl. 95\.
+[p. 339]
+
+das Maß des Berechtigten hinausgehen, lassen sie doch meiner Meinung nach nirgends den übertriebenen Schluß zu, wie ihn Knapp zieht, als hätten die Gutsherren ganz allgemein erstrebt, als Gegenleistung für die Freiheit der Bauern das Bauernland für sich zu nehmen, d. h. den Bauernstand gänzlich aus der Welt zu schaffen. Ein, wenn auch nicht ganz, so doch annähernd so scharfer Interessengegensatz zwischen Bauern und Gutsherren trat nach meiner Meinung erst ein, als das Projekt der eigenthümlichen Verleihung der Stellen an die Scharwerksbauern vom Staate aufgebracht wurde. Damals fürchteten die Gutsherren, man würde ihr bis dahin unbestrittenes Eigenthumsrecht an den „zur Kultur und Nutzung" ausgethanen Bauerngütern ihnen nehmen. Nicht nur die Thatsache des bevorstehenden staatlichen Eingriffs in die Eigenthumsrechte der Gutsherren, sondern auch der Umstand, daß diese fürchten mußten, nicht genügend entschädigt zu werden, und auch die meisten Dienstbauern für unfähig hielten, selbständig zu wirthschaften und ihre nunmehrigen Zinsleistungen richtig abzutragen, ferner, daß sie einem Mangel an Arbeitskräften und einer völligen, kostspieligen zwangsweisen Umwälzung ihrer Wirthschaften entgegensahen, lassen den damaligen Existenzkampf als ebenso selbstverständlich erscheinen, wie es unverständlich ist, warum die Gutsherren schon vorher das Bestreben gehabt haben sollten, als Entschädigung für die persönliche Freiheit der Bauern deren Ländereien sich sämmtlich anzueignen.
+
+Im Jahre 1813 wurde das Großherzogthum Warschau von Rußland besetzt und organisiert. Auch die russischen Behörden beschäftigten sich mit den bäuerlichen Verhältnissen, ohne daß es aber in dem kurzen Zeitraume bis zum Pariser Frieden zu irgend welchen nennenswerthen Reformen gekommen wäre.

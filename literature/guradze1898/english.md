@@ -1042,11 +1042,11 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^160]:  Staats-Archiv zu Posen, Oberpräsidial-Akten, Zeitungsberichte d. Kgl. Reg. zu Bromberg u. Posen an Se. Maj. d. König (Bromberg, 20 Bände, Posen, 12 Bände.)
 
-[^161]:  A. a. O. (s. S. 244 Anm. 1.)
+[^161]:  A. a. O. (s. S. 244 Anm. 1).
 
 [^162]:  A. a. O. Bd. II S. 189\.
 
-[^163]:  Prümers, a. a. O., S. 284 ff., Urk. 10 f. Die nicht spannfähigen Stellen werden nicht klassifiziert, sondern die Inhaber zahlen nur Schutzgeld, ebenso die Gärtner und Instleute; ihr Land wird bei den Vorwerken veranschlagt. Urk. 13\. S. 288\. An Unterthanendiensten wurden für die Woche nur 3 Tage für die Hufe Culmisch (60 Morgen) und zwar zur Hälfte mit Gespann und der Hand in den Anschlag ausgenommen, und der Werth nur mit 12 Groschen Preuß. berechnet.
+[^163]:  Prümers, a. a. O., S. 284 ff., Urk. 10 f. Die nicht spannfähigen Stellen werden nicht klassifiziert, sondern die Inhaber zahlen nur Schutzgeld, ebenso die Gärtner und Instleute; ihr Land wird bei den Vorwerken veranschlagt. Urk. 13\. S. 288\. An Unterthanendiensten wurden für die Woche nur 3 Tage für die Hufe Culmisch (60 Morgen) und zwar zur Hälfte mit Gespann und der Hand in den Anschlag aufgenommen, und der Werth nur mit 12 Groschen Preuß. berechnet.
 
 [^164]:  Prümers, a. a. O., S. 433\.
 
@@ -1068,7 +1068,7 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^174]:  Laube, Gesetzsammlung des vormal. Großherzogth. Warschau. Posen 1816\. Bd. I S. 1—22.
 
-[^175]:  Ebenda S. 28-30.
+[^175]:  Ebenda S. 28—30.
 
 [^176]:  Eigenthumsrecht ist hier wie „Besitzanspruch" zu verstehen.
 
@@ -1102,6 +1102,8 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^191]:  Staats-Archiv zu Posen, Generalakten der Pos. Regierung, betr. d. gutsherrl. bäuerlichen Verhältnisse.
 
-[^192]:  Knapp a. a. O. Theil II S. 147-163.
+[^192]:  Knapp a. a. O. Theil II S. 147—163.
 
 [^167]:  Stenger a. a. O. S. 249\.
+
+[^171a]:  In der Woche; es sind das die eigentlichen kleinen Gespann-Bauern.

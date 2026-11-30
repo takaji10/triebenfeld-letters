@@ -36,6 +36,16 @@ import os, re, sys, csv
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = os.path.dirname(HERE)
 FIRST_PAGE = 243
+# Note numbers are the print's; a note the editor's file lacked takes a letter after the one before
+# it (171a), so that no later number changes.
+NOTE_DEF = r'\[\^(\d+[a-z]?)\]:'
+# used on the body only (the notes are split off first), where a mark followed by a colon is still a mark
+NOTE_REF = r'\[\^(\d+[a-z]?)\]'
+
+
+def note_key(n):
+    m = re.match(r'(\d+)([a-z]?)', n)
+    return int(m.group(1)), m.group(2)
 LAST_PAGE = 339
 
 
@@ -56,21 +66,26 @@ def read(name):
 def split_notes(text):
     """-> body, {n: note block}"""
     lines = text.split('\n')
-    i = next(k for k, l in enumerate(lines) if re.match(r'\[\^\d+\]:', l))
+    i = next(k for k, l in enumerate(lines) if re.match(NOTE_DEF, l))
     body, notes, cur = '\n'.join(lines[:i]).rstrip('\n'), {}, None
     for l in lines[i:]:
-        m = re.match(r'\[\^(\d+)\]:', l)
+        m = re.match(NOTE_DEF, l)
         if m:
-            cur = int(m.group(1))
+            cur = m.group(1)
             notes[cur] = [l]
         elif cur is not None and l.strip():
             notes[cur].append(l)
     return body, {n: '\n'.join(v) for n, v in notes.items()}
 
 
+def unescape(s):
+    # \n a line break, \v the vertical tab the editor's file uses for a line break inside a table cell
+    return s.replace('\\n', '\n').replace('\\v', '\x0b')
+
+
 def apply(text, tsv, problems):
     for row in read_tsv(tsv):
-        page, old, new = row[0], row[1].replace('\\n', '\n'), row[2].replace('\\n', '\n')
+        page, old, new = row[0], unescape(row[1]), unescape(row[2])
         n = text.count(old)
         if n != 1:
             problems.append(f'{tsv}, p. {page}: {old!r} found {n} times')
@@ -86,7 +101,7 @@ def drop_contents(body):
 
 
 def paginate(body, notes, starts_tsv, problems):
-    starts = [(int(p), a) for p, a in read_tsv(starts_tsv)]
+    starts = [(int(p), unescape(a)) for p, a in read_tsv(starts_tsv)]
     cuts = [(FIRST_PAGE, 0)]
     for page, anchor in starts:
         n = body.count(anchor)
@@ -107,7 +122,7 @@ def paginate(body, notes, starts_tsv, problems):
         pages.append((page, body[at:end].strip()))
     placed, out = set(), []
     for page, text in pages:
-        refs = [int(n) for n in re.findall(r'\[\^(\d+)\](?!:)', text)]
+        refs = re.findall(NOTE_REF, text)
         for n in refs:
             if n not in notes:
                 problems.append(f'{starts_tsv}, p. {page}: note mark {n} has no note')
@@ -117,10 +132,10 @@ def paginate(body, notes, starts_tsv, problems):
         if own:
             block.append('\n\n'.join(own))
         out.append('\n\n'.join(block))
-    rest = [notes[n] for n in sorted(set(notes) - placed)]
+    rest = [notes[n] for n in sorted(set(notes) - placed, key=note_key)]
     if rest:
         if pages[-1][0] == LAST_PAGE:
-            problems.append(f'{starts_tsv}: notes with no mark in the text: {sorted(set(notes) - placed)}')
+            problems.append(f'{starts_tsv}: notes with no mark in the text: {sorted(set(notes) - placed, key=note_key)}')
         out[-1] += '\n\n' + '\n\n'.join(rest)
     return '\n\n'.join(out) + '\n', pages
 
@@ -132,10 +147,10 @@ def german(problems):
 
 def english(notes, problems):
     body, _ = split_notes(read('english_as_supplied.md'))
-    mapping = {int(e): (int(g) if g.strip() else None) for e, g, *_ in read_tsv('english_notes.tsv')}
+    mapping = {e: (g.strip() or None) for e, g, *_ in read_tsv('english_notes.tsv')}
 
     def renumber(m):
-        g = mapping.get(int(m.group(1)), 'missing')
+        g = mapping.get(m.group(1), 'missing')
         if g == 'missing':
             problems.append(f'english note {m.group(1)} not in english_notes.tsv')
             return m.group(0)
@@ -158,8 +173,8 @@ def show(pages, notes, want):
                 print(f'(after the last anchor, p. {page}; the first 4000 characters)')
                 text = text[:4000]
             print(text)
-            for n in dict.fromkeys(re.findall(r'\[\^(\d+)\](?!:)', text)):
-                print('\n' + notes.get(int(n), f'[^{n}]: MISSING'))
+            for n in dict.fromkeys(re.findall(NOTE_REF, text)):
+                print('\n' + notes.get(n, f'[^{n}]: MISSING'))
 
 
 def main():
