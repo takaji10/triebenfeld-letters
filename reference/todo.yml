@@ -52,69 +52,6 @@ items:
     label: Konin Gr.136
   nc: ''
   audit_note: ''
-- id: t950-konin-1589-three-words
-  group: Prusimski-era court books, 1589-1788
-  title: '53/6/0/-/17: three words where your reading and the published entry differ'
-  kind: question
-  text: 'Documents 2 to 4 of 53/6/0/-/17 (1589) are in with your readings. In two places the same clause
-    stands in document 1, which you approved, with another word, and your new reading carries a mark of
-    doubt until you say: (1) leaf 27v, before "zalial drzewa": you read "a to"; document 1 has "alias
-    zalial drzewa", and the scan shows a, l and s under a mark of abbreviation, which is how "alias" is
-    written before a Polish gloss. (2) The opening of "Eorundem Visio" (leaf 28v): you read "Ex certus
-    partium infrascriptarum Controversiis"; document 1 opens "Exortis partium infrascriptarum Controversiis"
-    (disputes having arisen between the parties written below), and the scan has a large E, an x and "certis"
-    or "ortis". Also (3): document 1, leaf 27v, has "sub paenis motibus[?]"; the new entries show the
-    same formula plainly as "sub paenis Judicialibus" (under the judicial penalties), and Claude would
-    put that in document 1 and lift the mark.'
-  options:
-  - Claude's reading in all three (alias, Exortis, Judicialibus)
-  - Keep my two readings; correct (3)
-  - Keep everything as it stands
-  links:
-  - type: doc
-    slug: app536017
-    n: 2
-    label: 53/6/0/-/17, document 2
-  - type: doc
-    slug: app536017
-    n: 4
-    label: 53/6/0/-/17, document 4
-  - type: doc
-    slug: app536017
-    n: 1
-    label: 53/6/0/-/17, document 1
-  nc: '53/6/0/-/17: the entries of 1589'
-  audit_note: ''
-- id: t951-konin-1589-crops-identifications
-  group: Prusimski-era court books, 1589-1788
-  title: '53/6/0/-/17: the three new page images, and three identifications'
-  kind: question
-  text: 'The pages of leaves 28, 28 verso and 29 were cut to the written leaf by Claude; please look at
-    them on the documents'' pages. And three identifications are Claude''s: the Nicolaus Trąmpczyński
-    of documents 3 and 4 is the Mikołaj, heir of Szetlewo, whom Wojciech (Albertus) and his nephews sued
-    at the same sitting (decree of 1775, Konin Gr.145); the lake "Garmyn" is the pond "Garmin" of the
-    division of Trąbczyn of 1693 recited in that decree; and the "perpetual division" between three fathers
-    is that of 1522 among the brothers Wojciech, Mikołaj and Stanisław. Only the second is said on the
-    site, as very probable.'
-  options:
-  - Crops and all three are right
-  - Crops right; identifications stay as probable
-  - Something is wrong
-  links:
-  - type: doc
-    slug: app536017
-    n: 3
-    label: 53/6/0/-/17, document 3
-  - type: doc
-    slug: app536017
-    n: 4
-    label: 53/6/0/-/17, document 4
-  - type: doc
-    slug: app53170koningr145
-    n: 1
-    label: Konin Gr.145
-  nc: '53/6/0/-/17: the entries of 1589'
-  audit_note: ''
 - id: t017-supply-the-remaining-geheimes
   group: 'The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv'
   title: Supply the remaining Geheimes Staatsarchiv files
@@ -1329,3 +1266,14 @@ done:
   date: '2026-12-01'
   answer: Answered (units/app536017/intake/reading_list_answers.json)
   note: Built as documents 2 to 4; the words left open are t950, the crops and identifications t951.
+- id: t950-konin-1589-three-words
+  title: '53/6/0/-/17: three words where your reading and the published entry differ'
+  date: '2026-12-01'
+  answer: '"alias"; document 1 "Ex Certis"; "Judicialibus".'
+  note: Applied, document 4 with document 1.
+- id: t951-konin-1589-crops-identifications
+  title: '53/6/0/-/17: the three new page images, and three identifications'
+  date: '2026-12-01'
+  answer: Sounds right; where is 1522 from?
+  note: 'Crops, Mikołaj and Garmin accepted. The division of 1522 (Konin Gr.145, leaf 669) was put to
+    the editor too strongly: kept as a possibility in the notes, on no page.'

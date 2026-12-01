@@ -6042,3 +6042,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   decided by the pond "Garmin" in the decree of 1775. Grep the edition for a doubtful name before
   putting it to the editor.
 - A shell command of some 35 kB is refused on Windows: write long scripts with the Write tool.
+- **"Very probably" needs its ground beside it** (2026-12-01): Claude put the division of 1522 to the
+  editor as an identification on the strength of three shares and one shared name; asked where it
+  came from, it did not hold. A question to the editor says what the document states, with its leaf,
+  what is inferred, and what speaks against it.
+- **A re-reading that replaces the editor's word is told to them word by word** ("Ex Certis" of
+  53/6/0/-/17 became "Exortis" in October, because the formula is commoner, and they found it in
+  December).

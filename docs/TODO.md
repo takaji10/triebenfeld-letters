@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-35 open: 4 question, 2 decision, 10 task, 11 claude, 8 waiting.
+33 open: 2 question, 2 decision, 10 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -33,34 +33,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       is not relevant to the boundary dispute and has not been transcribed. It is to be
       transcribed only for completeness, if you want the volume whole.
       Concerns: [Konin Gr.136](/sources/app53170koningr136/)
-
-- [ ] **53/6/0/-/17: three words where your reading and the published entry differ** (`t950-konin-1589-three-words`, question). Documents 2 to 4 of 53/6/0/-/17 (1589) are in with your readings. In two places the same
-      clause stands in document 1, which you approved, with another word, and your new
-      reading carries a mark of doubt until you say: (1) leaf 27v, before "zalial
-      drzewa": you read "a to"; document 1 has "alias zalial drzewa", and the scan shows
-      a, l and s under a mark of abbreviation, which is how "alias" is written before a
-      Polish gloss. (2) The opening of "Eorundem Visio" (leaf 28v): you read "Ex certus
-      partium infrascriptarum Controversiis"; document 1 opens "Exortis partium
-      infrascriptarum Controversiis" (disputes having arisen between the parties written
-      below), and the scan has a large E, an x and "certis" or "ortis". Also (3):
-      document 1, leaf 27v, has "sub paenis motibus[?]"; the new entries show the same
-      formula plainly as "sub paenis Judicialibus" (under the judicial penalties), and
-      Claude would put that in document 1 and lift the mark.
-      Options: Claude's reading in all three (alias, Exortis, Judicialibus) / Keep my two readings; correct (3) / Keep everything as it stands
-      Concerns: [53/6/0/-/17, document 2](/documents/app536017/2/), [53/6/0/-/17, document 4](/documents/app536017/4/), [53/6/0/-/17, document 1](/documents/app536017/1/)
-      Full discussion: NEEDS_CONFIRMATION, "53/6/0/-/17: the entries of 1589".
-
-- [ ] **53/6/0/-/17: the three new page images, and three identifications** (`t951-konin-1589-crops-identifications`, question). The pages of leaves 28, 28 verso and 29 were cut to the written leaf by Claude; please
-      look at them on the documents' pages. And three identifications are Claude's: the
-      Nicolaus Trąmpczyński of documents 3 and 4 is the Mikołaj, heir of Szetlewo, whom
-      Wojciech (Albertus) and his nephews sued at the same sitting (decree of 1775,
-      Konin Gr.145); the lake "Garmyn" is the pond "Garmin" of the division of Trąbczyn
-      of 1693 recited in that decree; and the "perpetual division" between three fathers
-      is that of 1522 among the brothers Wojciech, Mikołaj and Stanisław. Only the
-      second is said on the site, as very probable.
-      Options: Crops and all three are right / Crops right; identifications stay as probable / Something is wrong
-      Concerns: [53/6/0/-/17, document 3](/documents/app536017/3/), [53/6/0/-/17, document 4](/documents/app536017/4/), [Konin Gr.145](/documents/app53170koningr145/1/)
-      Full discussion: NEEDS_CONFIRMATION, "53/6/0/-/17: the entries of 1589".
 
 ## The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv
 

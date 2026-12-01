@@ -114,12 +114,10 @@ session.
   of 6 October 1693, recited in the decree of 1775 (Konin Gr.145), names the
   ponds "Garmin i Likerowa": the editor is right, and the two readings confirm
   each other.
-- **Two of their readings stand with a mark of doubt** (to-do t950), because the
-  same clause in document 1 reads otherwise: "a to" before "zalial" (document
-  1: "alias zalial"; the scan has a-l-s under a mark of abbreviation) and "Ex
-  certus partium infrascriptarum Controversiis" (document 1: "Exortis partium
-  infrascriptarum Controversiis"; the scan has a large E, an x and "certis" or
-  "ortis").
+- **Settled by the editor (t950, 2026-12-01)**: "alias" before "zalial" (they had
+  read "a to"); "Ex Certis" in document 1 (Claude's re-reading of 2026-10-07 had
+  made their "Ex Certis" into "Exortis") and "Ex certis" in document 4;
+  "Judicialibus" for document 1's "motibus[?]".
 - **"commune"** (they asked how sure): "stagnū cōe" is the standard
   abbreviation of commune, "stagnum" is a neuter, and the next lines write
   "comūnem et indivisum" and "comūniter et indivise" out. Certain. Where the
@@ -128,14 +126,18 @@ session.
   1 in the plural. "gurgite[?]" and "occupati[?]" keep their doubt (the editor).
 - The head of leaf 28 verso is under a stain: the words are the court's formula
   and are supplied in square brackets (EDITORIAL_RULES, supplied words).
-- "sub paenis Judicialibus" is plain here; document 1's "motibus[?]" is the same
-  word in the same formula (offered to the editor, t950).
 - **Who they are.** The decree of 1775 (Konin Gr.145) cites suits of the same
   sitting of Wojciech (Albertus) with his nephews against Mikołaj Trąmpczyński,
-  heir of Szetlewo, over a ditch and a road: very probably the Nicolaus of
-  these entries (Claude). The "perpetual division" among three is very probably
-  that of 1522 among the brothers Wojciech, Mikołaj and Stanisław, recited in
-  the same decree (Claude). Neither is on the site as fact.
+  heir of Szetlewo, over a ditch and a road: the Nicolaus of these entries, and
+  the lake "Garmyn" is its pond "Garmin" (both accepted by the editor, t951).
+  **The "perpetual division" among three** may be that of 1522 among the brothers
+  Wojciech, Mikołaj and Stanisław, which the decree recites (Konin Gr.145, leaf
+  669; leaf 690v names only Wojciech and Stanisław): only a possibility. Three
+  shares and a Mikołaj fit; but the decree reports of that division only that
+  Stanisław got a pond with meadows at Nowa Wieś, does not name Drzezgi, and lies
+  67 years before this suit, and nothing says whose sons Albertus and the late
+  Nicolaus were. Claude first called it very probable, which the documents do
+  not bear. It is on no page.
 
 ## The re-reading (2026-10-07)
 

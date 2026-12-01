@@ -11,15 +11,13 @@ repository; they are on the working machine.
 
 ## 53/6/0/-/17: the entries of 1589 (documents 2 to 4 added 2026-12-01)
 
-- **Two readings against document 1** (to-do t950): "a to" / "alias" before
-  "zalial drzewa" (leaf 27v), "Ex certus" / "Exortis" at the head of "Eorundem
-  Visio" (leaf 28v). The editor's stand, marked [?]. Offered: "Judicialibus"
-  for document 1's "motibus[?]".
-- **Identifications, Claude's** (t951): Nicolaus Trąmpczyński of documents 3 and
-  4 = Mikołaj, heir of Szetlewo, of the decree of 1775; the lake "Garmyn" = the
-  pond "Garmin" of the division of 1693; the "perpetual division" among three =
-  that of 1522 among the brothers Wojciech, Mikołaj and Stanisław. "Minus
-  Sethliewo" is taken for Szetlewek, "maius" for Szetlew.
+- Settled 2026-12-01 (the editor): the readings of t950 ("alias", "Ex Certis",
+  "Judicialibus"); the crops; Nicolaus Trąmpczyński = Mikołaj, heir of Szetlewo;
+  the lake "Garmyn" = the pond "Garmin".
+- **The "perpetual division" of document 4** may be the division of 1522 among the
+  brothers Wojciech, Mikołaj and Stanisław (Konin Gr.145, leaf 669): a
+  possibility only, on no page (the holding's notes). "Minus Sethliewo" is taken
+  for Szetlewek, "maius" for Szetlew.
 - **Places of the bounds without an entry**: the manor farm "Drzezgi", "Kurowo",
   the estate of Biskupice (the gazetteer has its tavern and field only).
 
@@ -895,7 +893,7 @@ read, translate and summarise.
     of unit 17, leaf 612 of unit 36, leaf 638 of unit 45): the years rest
     on the editor's transcription of them. Unit 17 is dated to the day
     (12 June 1589) from the decree of 1775, which cites it;
-  - words left with a doubt: "motibus[?]" and three unfinished endings
+  - words left with a doubt: three unfinished endings
     (unit 17); "a[ssignatis?]", and the messenger's name "Koelmarek",
     which may be Kaczmarek (unit 36); "devehi[?]" (unit 40);
     "deducendum", "deducendo" and "Rozdrazewska" (unit 45);

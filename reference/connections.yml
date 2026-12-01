@@ -1037,7 +1037,7 @@
 # The four entries of the land court of Konin of June 1589 and the decree of
 # 1775 that cites that sitting (2026-12-01). That the decree's "Mikołaj ...
 # dziedzic Szetlewa" is the Nicolaus of the entries, and its pond "Garmin" of
-# 1693 the lake "Garmyn", are Claude's (NEEDS_CONFIRMATION).
+# 1693 the lake "Garmyn", the editor accepted (2026-12-01).
 - id: lukom-pond-1589
   documents:
     - uid: app536017-1
@@ -1084,12 +1084,12 @@
       link:
         en: >-
           A suit of June 1589 over the manor farm of Drzezgi, whose bounds run
-          by a lake called Garmyn, very probably the pond Garmin of the
-          division of 1693 that this decree recites.
+          by a lake called Garmyn, the pond Garmin of the division of 1693
+          that this decree recites.
         de: >-
           Eine Klage vom Juni 1589 um das Vorwerk Drzezgi, dessen Grenzen an
-          einem See Garmyn entlanglaufen, sehr wahrscheinlich dem Teich Garmin
-          der Teilung von 1693, die dieses Dekret wiedergibt.
+          einem See Garmyn entlanglaufen, dem Teich Garmin der Teilung von
+          1693, die dieses Dekret wiedergibt.
     - uid: app53170koningr145-1
       link:
         en: >-
@@ -1105,9 +1105,7 @@
         app536017-4:
           en: >-
             The boundary decree of 1775 recites a division of Trąbczyn of 1693
-            that names a pond Garmin, very probably the lake Garmyn of these
-            bounds.
+            that names the pond Garmin, the lake Garmyn of these bounds.
           de: >-
             Das Grenzdekret von 1775 gibt eine Teilung von Trąbczyn von 1693
-            wieder, die einen Teich Garmin nennt, sehr wahrscheinlich den See
-            Garmyn dieser Grenzen.
+            wieder, die den Teich Garmin nennt, den See Garmyn dieser Grenzen.
