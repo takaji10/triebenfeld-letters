@@ -5,7 +5,9 @@
 #
 # Read by pipeline/build/connections_site.py, which checks every connection
 # and writes site/_data/connections.yml, from which a document's page shows
-# its own entry in the "About this document" box: the document's own note and
+# a link to every other participant in "Related documents", with that one's
+# `link:` sentence (docs/CONNECTIONS.md, "Related documents"); `en`/`de` are the
+# older notes, shown only where no `link:` is written yet: the document's own note and
 # links to the other documents of the connection. pipeline/verify_site.py
 # checks both sides of every connection.
 #
@@ -33,6 +35,15 @@
 - id: donation-dossier-yields
   documents:
     - uid: ihagrrep7cnr3570-1
+      link:
+        en: >-
+          The papers of the gift itself: in July 1796 Hoym expected the
+          estates taken from Prusimski to yield 4,000 to 6,000 Reichsthaler a
+          year. This letter makes it 20,000.
+        de: >-
+          Die Akte der Schenkung selbst: Im Juli 1796 erwartete Hoym von den
+          Prusimski genommenen Gütern 4.000 bis 6.000 Reichstaler Ertrag im
+          Jahr. Dieser Brief kommt auf 20.000.
       en: >-
         The dossier carries the grant itself: Hoym's proposal of 14 July 1796
         puts before the King the estates confiscated from Prusimski — Kamiono
@@ -48,6 +59,15 @@
         Kujawien — auf einen Wert von 120.000 rt und einen erwarteten Ertrag
         von 4 bis 6.000 rt, und die Urkunde vom 9. August 1796 weist sie zu.
     - uid: oe1bu9454-103
+      link:
+        en: >-
+          Triebenfeld's account, three years later, of what the gift proposed
+          here brought: 20,000 Reichsthaler a year, where Hoym had expected
+          4,000 to 6,000.
+        de: >-
+          Triebenfelds Rechnung, drei Jahre später, was die hier
+          vorgeschlagene Schenkung brachte: 20.000 Reichstaler im Jahr, wo
+          Hoym 4.000 bis 6.000 erwartet hatte.
       en: >-
         The letter reports, three years on, what the same gift brought: by
         March 1799 Kamiono and Kulm yield 6,000 rt, Trąbczyn 8,400, Szetlewek
@@ -405,6 +425,17 @@
 - id: chelmski-suit-against-hohenlohe
   documents:
     - uid: ihagrrep7cnr421-1
+      link:
+        en: >-
+          Chełmski's own account of his quarrel with the Prince over Trąbczyn:
+          he had taken possession of it as Prusimski's creditor for 12,000
+          ducats, and had to give it up to the Prince after the judgment of
+          revision.
+        de: >-
+          Chełmskis eigene Darstellung seines Streits mit dem Fürsten um
+          Trąbczyn: Er hatte es als Gläubiger Prusimskis für 12.000 Dukaten in
+          Besitz genommen und musste es nach dem Revisionsurteil dem Fürsten
+          räumen.
       en: >-
         Chełmski writes that he had taken possession of Trąbczyn and Nowa Wieś
         but "müste jedoch solche an den Furst v Hohenlohe Ingelfingen ... nach
@@ -419,6 +450,15 @@
         Fürsten verfolgte; im März 1799 meldete er, Chełmski habe in zweiter
         Instanz verloren.
     - uid: ihagrrep7cnr421-4
+      link:
+        en: >-
+          Chełmski's lawyer, Mondro, sets apart his two suits: the first
+          against the Prince, who then held Trąbczyn, and the later one
+          against the Fiscus, the Prussian treasury.
+        de: >-
+          Chełmskis Anwalt Mondro unterscheidet dessen zwei Klagen: die erste
+          gegen den Fürsten, der Trąbczyn damals besaß, und die spätere gegen
+          den Fiskus, die preußische Staatskasse.
       en: >-
         Mondro distinguishes "die von dem von Chełmski gegen den Fürsten von
         Hohenlohe, als nunmehrigen Eigenthümer der dem Prusimski confiscirten
@@ -432,6 +472,13 @@
         den Fiskus: Die erste ist der Prozess, den Triebenfelds Briefe an den
         Fürsten verfolgen.
     - uid: oe1bu9454-75
+      link:
+        en: >-
+          Triebenfeld reports to the Prince on Chełmski's suit over Trąbczyn:
+          Chełmski has not yet appealed.
+        de: >-
+          Triebenfeld berichtet dem Fürsten über Chełmskis Prozess um
+          Trąbczyn: Chełmski hat noch nicht appelliert.
       en: >-
         "Chełmski hatt noch nicht apellirt": Triebenfeld reports in April 1798
         that Chełmski has not yet appealed. Chełmski's own petition of 1799
@@ -443,6 +490,13 @@
         erzählt seine Seite: Er hatte Trąmpczyn auf Prusimskis Verschreibung
         besessen und musste es nach dem Revisionserkenntnis dem Fürsten räumen.
     - uid: oe1bu9454-102
+      link:
+        en: >-
+          Triebenfeld reports to the Prince that Chełmski has lost his suit
+          over Trąbczyn in the second instance too.
+        de: >-
+          Triebenfeld berichtet dem Fürsten, dass Chełmski seinen Prozess um
+          Trąbczyn auch in der zweiten Instanz verloren hat.
       en: >-
         "Chełmski hatt in der 2ten Instanz auch verlohren": Chełmski's petition
         of October 1799 says that after the judgment of revision he had to give
@@ -454,6 +508,13 @@
         dem Fürsten räumen müssen und sei mit seiner Forderung an den Fiskus
         verwiesen worden, der ihn dann nicht hörte.
     - uid: oe1bu9454-103
+      link:
+        en: >-
+          Triebenfeld reports to the Prince that Chełmski's suit over Trąbczyn
+          has been won in the second instance.
+        de: >-
+          Triebenfeld berichtet dem Fürsten, dass Chełmskis Prozess um
+          Trąbczyn in zweiter Instanz gewonnen ist.
       en: >-
         "Der Chełmskische Proceß ist in zweiter Instanz gewonnen": the suit
         in which, by Chełmski's petition of October 1799, a judgment of
@@ -463,6 +524,17 @@
         Prozess, in dem nach Chełmskis Eingabe vom Oktober 1799 ein
         Revisionserkenntnis ihn zwang, Trąmpczyn dem Fürsten zu räumen.
     - uid: oe1bu9454-286
+      link:
+        en: >-
+          Triebenfeld's memorandum of 1815 says that
+          Prusimski had pledged Trąbczyn to
+          Chełmski for 36,000 ducats. Chełmski's own papers of 1799 give the
+          loan as 12,000.
+        de: >-
+          Triebenfelds Denkschrift von 1815 sagt,
+          Prusimski habe Trąbczyn an Chełmski
+          für 36.000 Dukaten verpfändet. Chełmskis eigene Schriften von 1799
+          nennen ein Darlehen von 12.000.
       en: >-
         The memorandum says Prusimski had pledged the Trąbczyn estates "an den
         v. Chełmski für 36000 Ducaten". Chełmski's own petition and suit of

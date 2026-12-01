@@ -97,33 +97,33 @@ groups:
     note: ''
     editor_note: ''
     h: ae5f5595
-- name: The literature (begun 2026-10-19)
+- name: Document pages
   items:
-  - id: t031-read-the-four-link
-    title: Read the four link sentences on the live site
+  - id: t031-related-documents-pilot
+    title: Look at "Related documents" on the two pilot pages
     kind: question
-    text: 'Claude wrote four hand-made links between passages of the literature and documents, each with
-      one sentence saying why the two belong together. On a document''s page they stand in the "About
-      this document" panel at the top, which is closed until you click it, under the heading "In the literature":
-      you saw none on document 85 because the panel was closed (Claude, 2026-11-27). They are beside documents
-      85 and 103 of Oe 1 Bü 9454 (Prince Hohenlohe''s letters) and under p. 145 of the Materialien. Please
-      read the four sentences, and say whether the "In the literature" box should stay in the closed panel
-      or stand open under the document''s text.'
+    text: 'At your word, the "About this document" panel on a document''s page is now "Related documents":
+      a heading and one line that opens the list, at the top of the page, always closed when the page
+      opens. Each entry is a link first and then one or two sentences saying where the connection is and
+      why. The sentences have been rewritten on two pages so far, Oe 1 Bü 9454, documents 85 (the King
+      refuses the exchange for Krotoszyn) and 103 (Triebenfeld answers the charge that the Prince was
+      given too much); the other documents still show the old sentences. Please read the two lists and
+      say whether Claude should rewrite the rest in the same way.'
     options:
-    - Keep it in the closed panel
-    - Show it open under the text
+    - Rewrite the rest in the same way
+    - Shorter sentences
+    - Something in the layout should change
     links:
     - label: Oe 1 Bü 9454, document 85
       href: /documents/oe1bu9454/85/
     - label: Oe 1 Bü 9454, document 103
       href: /documents/oe1bu9454/103/
-    - label: Materialien (1861)
-      href: /literature/materialien1861/
-    nc: The literature
+    nc: ''
     note: ''
-    editor_note: 'I don''t see any links when looking at document 85? / Claude (2026-11-27): the links
-      are in the closed "About this document" panel.'
-    h: ed85ce98
+    editor_note: ''
+    h: 30cd7003
+- name: The literature (begun 2026-10-19)
+  items:
   - id: t037-check-breyer-1938-pp
     title: Check Breyer (1938) pp. 38-47 against the Łazińsk holdings
     kind: claude

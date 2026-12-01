@@ -15,7 +15,7 @@
 {%- if evs.size > 0 -%}
 <div class="tl-events">
   {%- for ev in evs -%}
-  <div class="tl-event kind-{{ ev.kind }}">
+  <div class="tl-event kind-{{ ev.kind }}"{% if ev.id %} id="{{ ev.id }}"{% endif %}>
     <h3>{% if lang == 'de' and ev.title_de %}{{ ev.title_de }}{% else %}{{ ev.title }}{% endif %}</h3>
     {%- assign ev_note = ev.note -%}
     {%- if lang == 'de' and ev.note_de %}{%- assign ev_note = ev.note_de -%}{%- endif -%}

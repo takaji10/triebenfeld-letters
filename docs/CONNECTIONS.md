@@ -8,9 +8,9 @@ Updated 2026-11-01, when the cross-holding connections were built.
 
 | Kind | Authored in | Shown where |
 |---|---|---|
-| Document ↔ document, **within one holding** | `relations:` in the holding's `rulings.yml` (DATA_MODEL, `relations.json`) — typed (`answers`, `supplements`, `transmits`, …), each with a `note` giving the evidence | the small list under a document's heading |
-| Document ↔ document, **across holdings** | `reference/connections.yml` (this file, below) | each participant's own note and the others' links, in a document page's "About this document" box |
-| Literature/newspaper/place passage ↔ document | `literature/links.yml` (`about:` per passage), the place sources' and gazetteer's own citation fields | the "Related"/"Bezüge" column on a work page; "In the literature" on the document page |
+| Document ↔ document, **within one holding** | `relations:` in the holding's `rulings.yml` (DATA_MODEL, `relations.json`) — typed (`answers`, `supplements`, `transmits`, …), each with a `note` giving the evidence | "Related documents" on both documents' pages |
+| Document ↔ document, **across holdings** | `reference/connections.yml` (this file, below) | "Related documents" on each participant's page: a link to every other participant and that one's `link:` sentence |
+| Literature/newspaper/place passage ↔ document | `literature/links.yml` (`about:` per passage), the place sources' and gazetteer's own citation fields | the "Related"/"Bezüge" column on a work page; "Related documents" on the document page (`beside:`) |
 | Person/place ↔ everything naming them | computed from the index; the gazetteer's footnotes in `reference/gazetteer_sources.yml` | the boxes on people and place pages |
 
 The split is by custody, not by importance: one holding's documents are
@@ -20,6 +20,27 @@ Breslau letter crosses holdings, so it is authored in
 `reference/connections.yml`. A connection with more than two participants is
 one connection, not several: every participant gets its own note, and each
 page shows its own.
+
+## Related documents
+
+The list on a document's page (the editor, 2026-12-01): closed when the page
+opens, one entry a link, the link first, then one or two plain sentences saying
+where the connection is and why. `pipeline/build/related_site.py` makes it
+(`site/_data/related.yml`) from the four kinds above and the Timeline's events
+(`id:` of the event; the sources' `url:`). The sentence is written **for the
+page it is read on**, from the document and the linked text read together:
+
+- within a holding: the sentence of the relation's kind (RELATION in the
+  script); a relation may carry its own `en`, `de` (on its own page) and
+  `back_en`, `back_de` (on the target's);
+- another holding: the participant's `link: {en, de}` in `connections.yml`, what
+  THAT document has to do with the others; `on: {<uid>: {en, de}}` where one
+  page needs its own;
+- the literature: `beside:` of the link in `literature/links.yml`.
+
+`related_site.py --missing` lists the links still showing the old sentence.
+`verify_site.py` holds every entry's links, both sentences, and that the list
+is closed.
 
 ## Cross-holding connections
 

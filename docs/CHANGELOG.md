@@ -6704,3 +6704,9 @@ sources-icon.html`).
   - 53/6/0/-/17 untranscribed entries (t926): wrote a focused reading plan in units/app536017/notes.md skipping the standard inspection-order boilerplate and pinpointing the 4-5 unique substantive spots per entry (leaves 27v-29).
   - Breyer other notebooks (t925): IMG_5189 placed on hold; item updated with the relevance of Honrichs's 1808 Sophiental permission.
   - Cross-corpus findings sweep (t948): added a project-wide to-do item to run an era-by-era synthesis sweep for historical findings across holdings (docs/FINDINGS.md), and added the standing habit to docs/WORKING_NOTES.md and docs/NEW_UNIT.md.
+
+## 2026-12-01 - "Related documents" (t031), and the to-do tools
+
+- A document's page: the panel "About this document" is replaced by "Related documents", a heading and a closed list under the tags: one entry a link, the link first, then why (the editor). "Holding" and "Extent" removed; the note on an inferred date under the date; the relations inside a holding, duplicates and parts of one number moved into the list and shown from both sides; the Timeline's events added (each event has an `id:`). `pipeline/build/related_site.py` (new, in regenerate.py) writes `site/_data/related.yml`: 516 entries on 202 documents; `verify_site.py` checks every link and both sentences. Pilot sentences on Oe 1 Bü 9454, documents 85 and 103; the rest shows the old sentences until the editor has seen the pilot.
+- `import_answers.py`: UTF-8 output on Windows; answers to closed items are counted, listed only where they differ from the record. The to-do page exports them apart (`closed_answers`).
+- WORKING_NOTES: six lessons of 2026-12-01 repaired (control characters written through PowerShell).

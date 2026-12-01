@@ -17,6 +17,12 @@
 #              the book, the document and what each says. Every figure in it
 #              was read in both the book and the document (Claude, 2026-10-19).
 #              Say who says what: "the register says", never "it was".
+#   beside     the sentence read beside the link on a document's page, in "Related
+#              documents" (the editor, 2026-12-01): a list of {work, documents?,
+#              en, de}, one or two short sentences saying what this book has to
+#              do with THAT document. One that names the document comes before
+#              one that names none. Without it the page shows `en` and `de`
+#              (pipeline/build/related_site.py --missing lists those).
 #   about      where a link names more than one passage of a work, the
 #              per-passage notes that keep the column from repeating itself
 #              (the editor, 2026-11-01): one entry per passage, keyed
@@ -81,6 +87,51 @@
     - oe1bu9454-97
     - oe1bu9454-101
     - oe1bu9454-103
+  beside:
+    - work: materialien1861
+      documents: [oe1bu9454-85]
+      en: >-
+        The black register, a list of the Crown and Church estates given away
+        in South Prussia, says that Cabinet Councillor Beyme stopped the
+        exchange refused in this letter. Cölln, quoted below it, says it was
+        the minister Voss. This letter agrees with Cölln: the King refuses on
+        the report of Voss.
+      de: >-
+        Das schwarze Register, eine Liste der in Südpreußen verschenkten Kron-
+        und Kirchengüter, sagt, der Kabinettsrat Beyme habe den Tausch
+        verhindert, den dieser Brief ablehnt. Cölln, darunter zitiert, nennt
+        den Minister Voss. Dieser Brief stimmt mit Cölln überein: Der König lehnt
+        auf den Bericht von Voss ab.
+    - work: feuerbraende1807
+      documents: [oe1bu9454-85]
+      en: >-
+        The first printing of the same two statements: the black register says
+        that Beyme stopped the exchange (part 2), Cölln that Voss did (part
+        3).
+      de: >-
+        Der erste Druck derselben beiden Aussagen: Das schwarze Register sagt,
+        Beyme habe den Tausch verhindert (Heft 2), Cölln, Voss habe es getan
+        (Heft 3).
+    - work: materialien1861
+      documents: [oe1bu9454-103]
+      en: >-
+        The black register, a list of the Crown and Church estates given away
+        in South Prussia, values the Prince's villages near Konin, Trąbczyn
+        and Szetlewek among them, at 12,000 Thaler. This letter says what two of them brought in a year: Trąbczyn 8,400 and Szetlewek 1,600
+        Reichsthaler.
+      de: >-
+        Das schwarze Register, eine Liste der in Südpreußen verschenkten Kron-
+        und Kirchengüter, bewertet die Dörfer des Fürsten bei Konin, darunter
+        Trąbczyn und Szetlewek, mit 12.000 Talern. Dieser Brief sagt, was zwei von ihnen im Jahr einbrachten: Trąbczyn 8.400 und Szetlewek 1.600
+        Reichstaler.
+    - work: feuerbraende1807
+      documents: [oe1bu9454-103]
+      en: >-
+        The first printing of the same entry, with the villages' names spelt
+        differently.
+      de: >-
+        Der erste Druck desselben Eintrags, mit anders geschriebenen
+        Dorfnamen.
   en: >-
     The black register lists the estates given to the Prince of Hohenlohe,
     Trąbczyn among them, as worth about 800,000 Thaler and yielding 50,000 a
@@ -399,6 +450,19 @@
     - oe1bu9454-85
     - oe1bu9454-86
     - oe1bu9454-101
+  beside:
+    - work: materialien1861
+      documents: [oe1bu9454-85]
+      en: >-
+        Tells how Hoym and Triebenfeld drove the tenant Früson out of
+        Krotoszyn, the estate the Prince asks for in exchange. In this letter the King says that
+        Triebenfeld received 26,000 Reichsthaler when the
+        lease was given up in 1795.
+      de: >-
+        Erzählt, wie Hoym und Triebenfeld den Pächter Früson aus Krotoszyn
+        verdrängten, dem Gut, das der Fürst im Tausch begehrt. In diesem Brief sagt der König, Triebenfeld
+        habe bei der Abtretung der Pacht 1795 einen
+        Abstand von 26.000 Reichstalern erhalten.
   en: >-
     The Materialien, quoting the "black book", say that Triebenfeld ran the
     lordship of Krotoszyn for the Seehandlung (the state's Maritime Trading
@@ -437,6 +501,24 @@
     - feuerbraende1807/2-83
   documents:
     - oe1bu9454-103
+  beside:
+    - work: materialien1861
+      en: >-
+        The black register's entries for three of the gifts that Triebenfeld
+        sets beside the Prince's in this letter, Bischofswerder's, Zastrow's
+        and Rüchel's. It says of each what he says: valued low, and worth or
+        sold for far more.
+      de: >-
+        Die Einträge des schwarzen Registers zu drei der Schenkungen, die
+        Triebenfeld in diesem Brief neben die des Fürsten stellt: denen an
+        Bischofswerder, Zastrow und Rüchel. Es sagt von jeder, was auch er
+        sagt: niedrig veranschlagt und weit mehr wert oder weit teurer
+        verkauft.
+    - work: feuerbraende1807
+      en: >-
+        The first printing of the same entries.
+      de: >-
+        Der erste Druck derselben Einträge.
   en: >-
     Answering the charge that the Prince of Hohenlohe had been given too many
     estates, Triebenfeld set his gift beside others made at the same time, each
@@ -1770,6 +1852,19 @@
     - oe1bu9454-108
     - oe1bu9454-112
     - oe1bu9454-103
+  beside:
+    - work: lukasiewicz1997
+      documents: [oe1bu9454-103]
+      en: >-
+        Łukasiewicz's table of official and sale prices gives Bischofswerder's
+        estates as sold for 125,000 Thaler and Rüchel's for 130,000.
+        Triebenfeld, who says he sold Bischofswerder's himself, gives 207,000
+        and 140,000.
+      de: >-
+        Łukasiewicz' Tabelle der amtlichen und der Verkaufspreise nennt für
+        Bischofswerders Güter einen Verkaufspreis von 125.000 Talern, für
+        Rüchels 130.000. Triebenfeld, der Bischofswerders Güter nach eigener
+        Aussage selbst verkaufte, nennt 207.000 und 140.000.
   en: >-
     Łukasiewicz (1997) tells the story of the giveaway's technical manager,
     councillor Triebenfeld. He bought his estate in 1797 for 50,000 Thaler and
@@ -1845,6 +1940,20 @@
     - oe1bu9454-87
     - oe1bu9454-97
     - oe1bu9454-101
+  beside:
+    - work: lukasiewicz1997
+      documents: [oe1bu9454-85]
+      en: >-
+        Łukasiewicz's table of what the gifts were worth: the Prince's estates
+        officially 89,250 Thaler, by the black register's "true value"
+        800,000. This letter gives the Crown's own figures: valued at a
+        yield of 8,650 Reichsthaler a year, the estates now bring 40,500.
+      de: >-
+        Łukasiewicz' Tabelle zum Wert der Schenkungen: die Güter des Fürsten
+        amtlich 89.250 Taler, nach dem „wahren Wert“ des schwarzen Registers
+        800.000. Dieser Brief gibt
+        die Zahlen der Krone: Auf 8.650 Reichstaler Ertrag im Jahr
+        veranschlagt, bringen die Güter jetzt 40.500.
   en: >-
     Łukasiewicz's Tabela 1 sets out the register's row for the Prince of
     Hohenlohe: officially 89,250 Thaler, "true value" 800,000, and the
@@ -2172,6 +2281,19 @@
     - oe1bu9454-85
     - oe1bu9454-86
     - oe1bu9454-101
+  beside:
+    - work: held1801
+      documents: [oe1bu9454-85]
+      en: >-
+        Prints the agreement by which the tenant Früson gave up the lease of
+        Krotoszyn (p. 34) and his own account of it: leased in 1791 for nine
+        years at 30,100 Reichsthaler a year (p. 54). Krotoszyn is the estate
+        the Prince asks for in exchange, and this letter names Triebenfeld's profit from the lease.
+      de: >-
+        Druckt den Vergleich, mit dem der Pächter Früson die Pacht von
+        Krotoszyn aufgab (S. 34), und dessen eigenen Bericht: 1791 auf neun
+        Jahre für 30.100 Reichstaler im Jahr gepachtet (S. 54). Krotoszyn ist
+        das Gut, das der Fürst im Tausch begehrt, und dieser Brief nennt Triebenfelds Gewinn aus der Pacht.
   en: >-
     Held (1801) prints, from the papers of Früson's suit against the
     Seehandlung, the story of the Krotoszyn lease that the Materialien quote

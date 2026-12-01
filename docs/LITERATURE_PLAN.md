@@ -283,7 +283,9 @@ section 32.
   passage it puts a box, "In the edition", with the sentence and a link to
   each document ("Oe 1 Bü 9454, document 85 (4 December 1798)"); it writes
   `site/_data/literature_links.yml`, from which a document's page has an
-  entry "In the literature" in the box "About this document": the sentence
+  entry "In the literature" in the box "About this document" (since
+  2026-12-01 its "Related documents" list, with the link's `beside:`
+  sentence: docs/CONNECTIONS.md): the sentence
   and the pages by work, in the reader's language. `pipeline/verify_site.py` checks
   both sides of every link.
 - **The first four links, the black register** (26 passages, 10

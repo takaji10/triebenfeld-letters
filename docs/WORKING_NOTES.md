@@ -5542,8 +5542,9 @@ things learned while measuring it:
   a holding whose corrections are logged refuses `holding.py --write`. Then resolve_linebreaks,
   resolve_paragraphs, build_db for that holding, its English in `intake/english.py`,
   `holding.py --english --cache`, check_translations and publish_translations.
-- **Links that seem missing on a document page** are in the "About this document" panel, which is
-  closed by default (the editor saw none on letter 85).
+- **Links that seem missing on a document page** stand in "Related documents", a closed list under
+  the tags (since 2026-12-01; before that in the panel "About this document", which the editor did
+  not find on letter 85).
 - **The headings of the sittings** (t915). A heading from another page, or higher on the page above
   other entries, is not written into `corpus.txt` (it is not on the entry's page image and would
   break the line-to-image match): it goes in `units/<slug>/sitting_headings.yml` (`page`, `la` as
@@ -5957,19 +5958,22 @@ not its subject.** The editor's rulings: one document, no timeline event, no oth
 - **A place source's page section** (`place_pages.py`, the editor,
   2026-12-01): no account and no AI caveat over it, only "Original source
   (Wayback Machine)"; the text collapsed under "Show the text" (the site's
-  `litlist` pattern) and set as a quotation.- **A person's dates from a secondary source take a footnote on the card**
+  `litlist` pattern) and set as a quotation.
+- **A person's dates from a secondary source take a footnote on the card**
   (the editor, 2026-12-01, Lidmanowski): `life` as usual, and
   `life_note` / `life_note_de` in `reference/people_bios.yml` naming
   where the dates come from; `people-card.html` shows it under the bio.
-  A newspaper item's `author:` is data only: no page displays it.- **Holding page headings use ull_title directly** (the editor, 2026-12-01,
+  A newspaper item's `author:` is data only: no page displays it.
+- **Holding page headings use `full_title` directly** (the editor, 2026-12-01,
   t094): site/_layouts/unit.html renders u_full | default: u_card as the
   <h1>, so shortened [...] card titles stay on the Sources cards only and
   are never repeated on the holding's own page.
-- **Chodyła gazetteer additions** (2026-12-01, t090): dditions_de: stores
-  the German translation of Claude's added sentences beside 	ext_en, and
+- **Chodyła gazetteer additions** (2026-12-01, t090): `additions_de:` stores
+  the German translation of Claude's added sentences beside `text_en`, and
   Wąsicki (1953) p. 165 (literature/wasicki1953/intake/poznan_table.csv)
-  now holds the Pyzdry/Lisowo row directly.- **Zelmer name marks in English translations can be added in session without a paid run**
-  (2026-12-01, t098): uild_dataset.py builds mentions_english from each page's
+  now holds the Pyzdry/Lisowo row directly.
+- **Zelmer name marks in English translations can be added in session without a paid run**
+  (2026-12-01, t098): `build_dataset.py` builds `mentions_english` from each page's
   
 ames: list (de, en, kind: person) in site/_data/translations/<uid>.yml,
   and publish_translations.py preserves 
@@ -5979,20 +5983,40 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   (2026-12-01, t130): "Janem i Andrzejem synami jej Trąpczyńskiemi swym i Władysława
   brata swego imieniem" refers to the sons Jan and Andrzej ("their brother Władysław"),
   not Anna Bojanowska — always check the original Polish before treating a translation
-  conflict as a source conflict.- **Insurgency era span** (the editor, 2026-12-01, t945): ends in 1796 with Antoni
-  Prusimski's flight to Venice (1794 to 1796 in 
-eference/eras.yml).
+  conflict as a source conflict.
+- **Insurgency era span** (the editor, 2026-12-01, t945): ends in 1796 with Antoni
+  Prusimski's flight to Venice (1794 to 1796 in
+  `reference/eras.yml`).
 - **Focused reading plans for formulaic court entries** (the editor, 2026-12-01, t926):
   when an untranscribed court-book entry repeats standard procedural boilerplate,
   extract and point the editor only to the unique substantive spots (parties,
   disputed places/objects, Polish glosses, damages figure) rather than asking them
-  to read the entire formula.- **Surface cross-corpus historical findings, not just isolated facts** (the
-  editor, 2026-12-01, from the 1808 Honrichs observation; to-do 	948):
+  to read the entire formula.
+- **Surface cross-corpus historical findings, not just isolated facts** (the
+  editor, 2026-12-01, from the 1808 Honrichs observation; to-do t948):
   whenever adding a new holding or source, ask before closing it whether it
   extends, contradicts, or illuminates something in another holding or era —
   especially (1) lags and overlaps across regime or ownership transitions,
   (2) long-running threads of people, debts and claims, (3) meaningful
   discrepancies between witnesses, and (4) local micro-level witnesses of
   macro events. Log any real finding with its proving documents so it feeds
-  the era essays (docs/FINDINGS.md once the 	948 sweep runs) rather than
+  the era essays (docs/FINDINGS.md once the t948 sweep runs) rather than
   staying buried in `notes.md`.
+
+### "Related documents" (the editor, 2026-12-01; to-do t031)
+
+- The editor on the "About this document" panel: "entirely too easy to miss ... and this section is
+  not helpful". It is now **"Related documents"**: a heading and one line that opens it, at the top
+  under the tags, **always closed when the page opens**; one entry a link, **the link first, then one
+  or two plain sentences saying where the connection is and why**. "Holding" and "Extent" are gone;
+  the note on an inferred date stands under the date; the relations inside a holding ("Answers
+  document 5"), duplicates and the Timeline's events are entries of the list. One script,
+  `pipeline/build/related_site.py`, makes it (docs/CONNECTIONS.md, "Related documents").
+- **A link's sentence is written for the page it is read on.** The old literature sentence was one
+  text for every document of a link: on letter 103 it told of Triebenfeld's own estate, which that
+  letter never names. Read the document and the passage together before writing the sentence.
+- **A session writing these files through PowerShell ate characters** ("`t948", "`full_title`" in
+  double quotes: backtick-t is a tab, backtick-f a form feed): six lessons of 2026-12-01 were
+  damaged here and repaired the same day. Write through Python with a quoted heredoc.
+- **The importer of to-do answers** counts answers to items already closed instead of refusing them
+  and lists one only where it differs from the record; the page exports those apart.

@@ -577,9 +577,6 @@ body.no-scans .pane-pair { grid-template-columns: minmax(0, 1fr); }
   margin: .35rem 0 0; font-family: var(--sans); font-size: .8rem; color: var(--ink-faint);
 }
 .letter-head .correspondents .c-from, .letter-head .correspondents .c-to { color: var(--ink-soft); }
-/* Why a document is related ("Answers Letter 6"): the note goes on a line of
-   its own under the link, so it does not run on from the link text. */
-.letter-head .rel-note { display: block; margin: .15rem 0 .45rem; color: var(--ink-soft); }
 
 /* The one-paragraph summary. It sits inside the letter header, because it
    describes the document rather than forming part of it. Set in the sans face
@@ -812,21 +809,19 @@ img.scan {
 .tags-more summary::-webkit-details-marker { display: none; }
 .tags-more ul { list-style: none; margin: .35rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
 
-.meta { font-family: var(--sans); font-size: .82rem; margin-top: 1rem; }
-.meta > summary {
-  cursor: pointer; width: max-content; font-size: .72rem; text-transform: uppercase;
-  letter-spacing: .08em; color: var(--ink-faint);
-}
-.meta > summary:hover { color: var(--accent); }
-.meta[open] > summary { margin-bottom: .8rem; }
-.meta dl { padding-top: .2rem; }
-/* the document's particulars, in the header (2026-10-29): items side by side,
-   the long lists (people, places, the literature) across the whole width */
-.meta dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .9rem 2rem; }
-.meta .m-item:has(.taglist), .meta .m-item:has(.lit-doclinks) { grid-column: 1 / -1; }
-.meta dt { font-size: .68rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-faint); }
-.meta dd { margin: .15rem 0 0; color: var(--ink-soft); }
-.meta .taglist { display: flex; flex-wrap: wrap; gap: .3rem .6rem; }
+/* How a document is dated, where the date is not its own. */
+.letter-head .date-note { margin: .3rem 0 0; max-width: 46rem; font-family: var(--sans); font-size: .8rem; color: var(--ink-faint); }
+
+/* Related documents: a heading, and under it the line that opens the list
+   (closed whenever the page opens). */
+.related-docs { margin: 1.4rem 0 0; padding: .8rem 0 0; border-top: 1px solid var(--rule); max-width: 64rem; font-family: var(--sans); }
+.related-docs h2 { margin: 0; font-family: var(--sans); font-size: 1rem; font-weight: 600; color: var(--ink); }
+.related-docs summary { cursor: pointer; width: max-content; max-width: 100%; margin-top: .3rem; font-size: .85rem; color: var(--accent); }
+.related-docs summary:hover { text-decoration: underline; }
+.related-docs ul { margin: .7rem 0 0; padding: 0 0 0 1.1rem; }
+.related-docs li { margin: 0 0 .6rem; font-size: .85rem; line-height: 1.5; max-width: 52rem; }
+.related-docs li a { font-weight: 600; }
+.related-docs .rd-why { display: block; color: var(--ink-soft); }
 
 /* ---------------------------------------------------------- indexes */
 
@@ -1195,14 +1190,12 @@ body[data-lit-view="en"] .lit-orig, body[data-lit-view="orig"] .lit-en { display
 /* The document links wrap like text: nowrap would make one reference
    ("Oe 1 Bü 9454, document 108 (22 July 1800)") an unbreakable 350px run,
    wider than a phone's column. */
-.lit-related-docs a, .lit-doclinks-pages a { margin-right: .6rem; }
+.lit-related-docs a { margin-right: .6rem; }
 @media (min-width: 80rem) {
   body:not([data-lit-view="both"]) .lit-passage.has-related { grid-template-columns: minmax(0, 70ch) 15rem; }
   body:not([data-lit-view="both"]) .lit-passage > .lit-related { grid-column: 2; grid-row: 1; margin: 0; align-self: start; }
 }
 body[data-related="off"] .lit-related { display: none; }
-.lit-doclinks p { margin: 0 0 .45rem; max-width: 46rem; }
-.lit-doclinks-pages { font-family: var(--sans); font-size: .85rem; }
 
 /* ---------------------------------------------------------- cemeteries */
 /* The headstones table (docs/CEMETERIES_PLAN.md): one row per headstone,

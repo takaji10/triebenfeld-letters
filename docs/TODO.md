@@ -55,20 +55,20 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       apart from the main text (EDITORS_VOICE.md, "Side roads on the site"). The site
       has no such element yet. Nothing is built until you say so.
 
-## The literature (begun 2026-10-19)
+## Document pages
 
-- [ ] **Read the four link sentences on the live site** (`t031-read-the-four-link`, question). Claude wrote four hand-made links between passages of the literature and documents, each
-      with one sentence saying why the two belong together. On a document's page they
-      stand in the "About this document" panel at the top, which is closed until you
-      click it, under the heading "In the literature": you saw none on document 85
-      because the panel was closed (Claude, 2026-11-27). They are beside documents 85
-      and 103 of Oe 1 Bü 9454 (Prince Hohenlohe's letters) and under p. 145 of the
-      Materialien. Please read the four sentences, and say whether the "In the
-      literature" box should stay in the closed panel or stand open under the document's
-      text.
-      Options: Keep it in the closed panel / Show it open under the text
-      Concerns: [Oe 1 Bü 9454, document 85](/documents/oe1bu9454/85/), [Oe 1 Bü 9454, document 103](/documents/oe1bu9454/103/), [Materialien (1861)](/literature/materialien1861/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
+- [ ] **Look at "Related documents" on the two pilot pages** (`t031-related-documents-pilot`, question). At your word, the "About this document" panel on a document's page is now "Related
+      documents": a heading and one line that opens the list, at the top of the page,
+      always closed when the page opens. Each entry is a link first and then one or two
+      sentences saying where the connection is and why. The sentences have been
+      rewritten on two pages so far, Oe 1 Bü 9454, documents 85 (the King refuses the
+      exchange for Krotoszyn) and 103 (Triebenfeld answers the charge that the Prince
+      was given too much); the other documents still show the old sentences. Please read
+      the two lists and say whether Claude should rewrite the rest in the same way.
+      Options: Rewrite the rest in the same way / Shorter sentences / Something in the layout should change
+      Concerns: [Oe 1 Bü 9454, document 85](/documents/oe1bu9454/85/), [Oe 1 Bü 9454, document 103](/documents/oe1bu9454/103/)
+
+## The literature (begun 2026-10-19)
 
 - [ ] **Check Breyer (1938) pp. 38-47 against the Łazińsk holdings** (`t037-check-breyer-1938-pp`, claude). Breyer's 1938 book has a section on pp. 38-47 (Ludwigslust, Święcia, Schwenz, the
       villages in 1921) on the German colonies near Łazińsk. Claude is to compare it

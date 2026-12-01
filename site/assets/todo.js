@@ -9,6 +9,11 @@
   var ans = {};
   try { ans = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { ans = {}; }
 
+  /* Answers to items since closed stay in the browser and are handed over apart
+     (closed_answers): the importer mentions one only where it differs from the record. */
+  var onPage = {};
+  cards.forEach(function (c) { onPage[c.dataset.id] = true; });
+
   function save() { try { localStorage.setItem(KEY, JSON.stringify(ans)); } catch (e) { /* private window */ } }
   function answered(id) { return !!(ans[id] && ans[id].v); }
 
@@ -49,6 +54,7 @@
   function filter(keepScroll) {
     var q = $('td-q').value.trim().toLowerCase(), kind = $('td-kind').value, g = $('td-group').value;
     var shown = 0, done = 0, total = 0;
+    var open = Object.keys(ans).filter(function (id) { return onPage[id]; }).length;
     cards.forEach(function (c) {
       var k = c.dataset.kind;
       var okKind = kind === 'all' || kind === k || (kind === 'you' && (k === 'question' || k === 'decision' || k === 'task'));
@@ -62,14 +68,15 @@
       s.hidden = !Array.prototype.some.call(s.querySelectorAll('.todo-card'), function (c) { return !c.hidden; });
     });
     $('td-count').textContent = shown + ' shown, ' + done + ' answered' +
-      (Object.keys(ans).length ? ' (' + Object.keys(ans).length + ' in all, not yet handed in)' : '');
+      (open ? ' (' + open + ' in all, not yet handed in)' : '');
     $('td-empty').hidden = shown > 0;
   }
 
   ['td-q', 'td-kind', 'td-group'].forEach(function (id) { $(id).addEventListener('input', function () { filter(); }); });
 
   $('td-export').addEventListener('click', function () {
-    var out = {exported: new Date().toISOString(), answers: ans};
+    var out = {exported: new Date().toISOString(), answers: {}, closed_answers: {}};
+    Object.keys(ans).forEach(function (id) { out[onPage[id] ? 'answers' : 'closed_answers'][id] = ans[id]; });
     var blob = new Blob([JSON.stringify(out, null, 1)], {type: 'application/json'});
     var a = document.createElement('a');
     a.href = URL.createObjectURL(blob);

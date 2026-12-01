@@ -274,7 +274,9 @@ en:
   gl_lang_de_la: German, from Latin
   gl_lang_de_fr: German, from French
   hint_translation_none: "Not yet translated."
-  about_doc: About this document
+  related_h: Related documents
+  related_show: Show the links
+  related_show_one: Show the link
   summary_more: Read more
   nav_by_date: By date
   summary_less: Show less
@@ -824,7 +826,9 @@ de:
   gl_lang_de_la: Deutsch, aus dem Lateinischen
   gl_lang_de_fr: Deutsch, aus dem Französischen
   hint_translation_none: "Noch nicht übersetzt."
-  about_doc: Über dieses Dokument
+  related_h: Verwandte Dokumente
+  related_show: Links anzeigen
+  related_show_one: Link anzeigen
   summary_more: Weiterlesen
   nav_by_date: Nach Datum
   summary_less: Weniger anzeigen

@@ -832,6 +832,47 @@ def main():
         print(f'  {n} cross-holding connections checked on both sides '
               f'({len(per_doc)} documents)')
 
+    # "Related documents" (site/_data/related.yml, pipeline/build/related_site.py;
+    # the editor, 2026-12-01): each entry's links and both sentences stand on the
+    # document's page, the list is closed, and what a link points to exists.
+    rel_data = os.path.join(ROOT, 'site', '_data', 'related.yml')
+    if os.path.isfile(rel_data):
+        import yaml
+        with io.open(rel_data, encoding='utf-8') as f:
+            per_doc = yaml.safe_load(f) or {}
+        with io.open(os.path.join(ROOT, 'dataset', 'letters.json'), encoding='utf-8') as f:
+            permalink = {r['uid']: r['permalink'] for r in json.load(f)}
+        targets, n = {}, 0
+
+        def target_html(path):
+            if path not in targets:
+                fp = os.path.join(SITE, path.strip('/'), 'index.html')
+                targets[path] = io.open(fp, encoding='utf-8').read() if os.path.isfile(fp) else None
+            return targets[path]
+
+        for uid, link in permalink.items():
+            page_html = io.open(os.path.join(SITE, link.strip('/'), 'index.html'), encoding='utf-8').read()
+            sec = page_html.partition('<section class="related-docs">')[2].partition('</section>')[0]
+            if bool(sec) != (uid in per_doc):
+                fail(f'related: {uid} has entries and no list, or a list and no entries')
+                continue
+            if re.search(r'<details[^>]*open', sec):
+                fail(f'related: the list of {uid} is not closed')
+            sec = html.unescape(sec)
+            for e in per_doc.get(uid, []):
+                if f'data-en="{e["en"]}"' not in sec or f'data-de="{e["de"]}"' not in sec:
+                    fail(f'related: {uid} lacks the sentence "{e["en"][:60]}"')
+                for ln in e['links']:
+                    n += 1
+                    if f'href="{BASEURL}{ln["url"]}"' not in sec:
+                        fail(f'related: {uid} does not link {ln["url"]}')
+                    for u in (ln['url'], ln.get('url_de') or ln['url']):
+                        path, _, anchor = u.partition('#')
+                        t = target_html(path)
+                        if t is None or (anchor and f'id="{anchor}"' not in t):
+                            fail(f'related: {uid} links {u}, which is not there')
+        print(f'  {n} related links checked ({len(per_doc)} documents)')
+
     # ---- the places (docs/PLACES_PLAN.md, section 8) ----------------------
     # Every place of the index has its page in both languages; no built page
     # links the old estate anchors; the index itself is intact.
