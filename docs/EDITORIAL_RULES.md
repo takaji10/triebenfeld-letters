@@ -205,6 +205,8 @@ than where it sits.
   `Con[ju]g[i]bus`, `Illmum et Rdmum` is `Ill[ustrissi]mum et R[everen]d[issi]mum` (the editor, 2026-11-27: "Illustrissimum et Reverendissimum"). Where the clerk's letters could be placed in the word in
   more than one way, the placing with fewer brackets is taken
   (`Condsnis~` is `Cond[escen]s[io]nis`).
+  **The court books' "ott~" is `ol[im]`** (the editor, 2026-11-29 and 2026-12-01): an o with the doubled
+  looped letter before the name of a dead person is olim, "the late".
   **No modern name beside a word** (the editor, 2026-11-27: "I don't want to see
   expansions handled like this: 'Pos~[Poznan]' and 'Calis[ssens?][Kalisz]' - I
   don't want the modern spelling beside the word. I just want the word

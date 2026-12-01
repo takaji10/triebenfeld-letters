@@ -6,19 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-66 open: 15 question, 17 decision, 15 task, 11 claude, 8 waiting.
-
-## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
-
-- [ ] **Konin Gr.118: expand "ott~" to "ol[im]" as in Gr.150?** (`t946-ott-olim-gr118`, decision). On the spot sheet of Konin Gr.150 you ruled the sign of an o with a doubled looped
-      letter to be "ol[im]" (the late). Your text of Konin Gr.118 has the same sign, as
-      it seems, as "ott~" before the names of dead persons ("ott~ Magnifica Marianna
-      Prusimska"). Should it be expanded there too? Claude would look at each place on
-      the scan first. The English of Gr.118, document 14, also has "[uncertain: oto]"
-      twice where the transcription reads "olim"; it would be corrected to "the late" at
-      the same time.
-      Options: Expand ott~ to ol[im] after a look at each scan, and correct the English / Leave ott~, but correct the English of document 14 / Leave both
-      Concerns: [Konin Gr.118, document 24](/documents/app53170koningr118/24/), [Konin Gr.118, document 14](/documents/app53170koningr118/14/)
+65 open: 15 question, 16 decision, 15 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 

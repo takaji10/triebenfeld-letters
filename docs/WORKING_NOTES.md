@@ -5889,3 +5889,6 @@ not its subject.** The editor's rulings: one document, no timeline event, no oth
 - The clerk's p signs: straight stroke = per, tail = pro, p inside a loop = prae.
 - **"Feria secunda post Festa solennia Pentecostes" is not certainly Whit Monday**: the Monday may be counted after the
   feast's holidays (4 or 11 June 1781). A feast with holidays gives a range, and the prose says "the Monday after".
+- **A mark of doubt settled in the transcription can stay in the English** (Konin Gr.118, 2026-12-01: "[uncertain: oto]",
+  "[uncertain: ott~]", "[uncertain: Aci]" where the text reads olim, ut, Avi). When a sign is ruled, grep
+  `site/_data/translations` for the letters as well as the corpus, and read the whole clause: the sense around it may be wrong too.

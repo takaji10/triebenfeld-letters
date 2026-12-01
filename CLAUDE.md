@@ -198,7 +198,7 @@ German follows the editor's English layout").
   Katarzyna Prusimska had borrowed and the jewels, stock and grain taken at Trąbczyn
   at her death; very probably the copy that Konin Gr.118, document 2, names.
   Claude's first pass, every line checked by the editor. Open: two
-  identifications (NEEDS_CONFIRMATION), t946 ("ott~" in Gr.118). Read
+  identifications (NEEDS_CONFIRMATION). Read
   `units/app53170koningr150/notes.md` first.
 
 - **APP 53/17/0/-/Konin Gr.142 - the delivery of Lusnia, 1771** (slug

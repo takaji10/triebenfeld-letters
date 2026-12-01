@@ -139,3 +139,12 @@ was a month or a year, it is now the day of its sitting.
   Górski's office's, from the attempt of May and June 1782, not the Gniezno
   chamberlain's decree of November 1782 (Konin Gr.153): no cross-holding
   connection. English and summaries in session; claim-checked.
+
+## "ott~" is "ol[im]" (2026-12-01)
+
+The editor (t946, after Konin Gr.150): the o with the doubled looped letter is olim, "the late". All 21
+places of document 24 (leaves 622 verso and 623) were seen on the scan and expanded (`intake/olim.json`).
+Document 14 has the same sign twice, written out as "olim" in the transcription since it was made; its
+English still had "[uncertain: oto]" and took Teresa Bogdańska's inheritance the wrong way round: she is
+the successor of the late Katarzyna Prusimska and of the late Molska (corrected in
+`reference/english_corrections.yml`, with two other stale marks in document 24).

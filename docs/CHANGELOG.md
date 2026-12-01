@@ -6661,3 +6661,7 @@ sources-icon.html`).
 
 - All 66 open items read against the repository (the commits since 2026-11-25, the changelog, NEEDS_CONFIRMATION, the holdings' notes and the files each item names). None was finished and still open: every item closed since the audit of 2026-11-25 had been moved to `done:` in its own sitting.
 - The open items trimmed to what is still to do: history and finished sub-steps taken out (t008, t017, t018, t067, t069, t074, t090, t093, t102, t110, t912, t920, t935); the audit notes of 2026-11-25 cleared; t054 reduced to Dr. Lidmanowski's dates, since Słupca is in the places register and has its own page (its bullet removed from NEEDS_CONFIRMATION, "Waiting on material"); t912 counts Konin Gr.142's online address.
+
+## 2026-12-01 - Konin Gr.118: "ott~" is "ol[im]"
+
+- 21 places of document 24 expanded at the editor's word (t946), each seen on the scan; the English of documents 14 and 24 corrected where it still carried marks of doubt (document 14: Teresa Bogdańska is the successor of the late Katarzyna Prusimska and of the late Molska).

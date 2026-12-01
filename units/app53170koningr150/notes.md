@@ -21,8 +21,8 @@ editor's answers were taken (all thirteen questions answered, every line read th
   Gr.1181). Claude's identification (NEEDS_CONFIRMATION). The page does not give her forename.
 - **"adora ... Adorum"** is Latin ador, grain (the editor agreed); "inventaria" is taken as the stock
   of the estate, its usual sense beside grain.
-- **ol[im]**: the editor ruled the sign "olim" here; Konin Gr.118 has the same sign as "ott~"
-  (to-do t946).
+- **ol[im]**: the editor ruled the sign "olim" here; Konin Gr.118 had the same sign as "ott~",
+  expanded too on 2026-12-01 (t946).
 - **Who did what**: Claude read the page and wrote the English, the German and the summary; a Sonnet
   reader made the blind second reading.
 
