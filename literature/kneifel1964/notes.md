@@ -155,8 +155,23 @@ and Zagórów, "Lazinsk" is Łazinsk, "Prazuehy" Prażuchy, "Golonisten" Colonis
 Every one of the 23 pages was read on the page image at 190 dpi with a fresh
 Tesseract pass (deu+pol) as the finder; the corrections are in
 `print_corrections.txt`, applied by `make_original.py` to the German and to the
-same names in the English. The editor's files on J: are untouched: **the whole
-book outside the excerpt still has the OCR's spellings**. What is left: the
+same names in the English. **The editor's German
+file on J: was corrected the same day, at their word** ("Can you fix the markdown
+file on J?"): the whole book re-read by Tesseract (deu+pol at 300 and 400 dpi, pol,
+deu), aligned word by word; a change taken where at least two passes agree and the
+lists were read through, the doubtful ones looked at on the page (some 300 crops;
+a random 56 of the changes were right but one, since put back; "Slesin" was found wrong later, outside the sample: by that measure a
+few dozen of the changes nobody looked at may be wrong, so a name that matters is
+checked on the page). Every change is in
+`source_corrections_2026-12-01.tsv`; page marks, note marks, headings and figures
+are unchanged but for the closing quotation marks read as "44" and "66", "2" for Ż,
+and the excerpt's own note numbers. The old file stands beside it, "(before the
+correction of 2026-12-01)". The excerpt cut from it agreed with the reading by eye
+of the 23 pages but for "Iłow", "Iłower", "Czołchański" and "Kołoer", where the file
+is right. Tesseract's one invention found: "Ślesin" for Slesin (put back). **The
+English file on J: is not changed.** Not corrected: spaced (gesperrt) words partly
+joined, note marks the OCR garbled, words run together at a page's foot; a few
+names may still lack a letter. In the excerpt, what is left: the
 paragraphs the OCR ran together or broke at a note, some note marks, and the
 print's own slips ("Dämonenkammern" p. 91, "ausTurek" p. 166).
 

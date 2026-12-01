@@ -6056,3 +6056,12 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   no Polish letters. Other works made from the editor's Markdown with a PDF beside them may have the same.
 - **A name replaced by plain substring hits longer words** ("Kolo" in "Kolonisten"): diff the result word
   by word and read it.
+- **Correcting a whole OCR file against its PDF** (Kneifel 1964, 2026-12-01): render at 300 and 400 dpi,
+  Tesseract deu+pol at both, pol and deu, one thread per page, align per page on
+  letters without accents, take what two passes agree on, read the lists of unique pairs through, look
+  at the doubtful ones as word crops (Tesseract's box output: `-c tessedit_create_tsv=1`). deu+pol
+  writes ó for German ö and can invent an accent on a capital S; the second pass over the corrected
+  text finds what alignment missed. Check after: page marks, note marks, headings, digits. A multi-line
+  page-mark pattern ending in `[ TAB]*$` is safe; one ending in `\s*$` swallows the blank line after the mark.
+- **An entry cited without its number**: the Kodeks volumes are HTML on J:; search the date there before
+  asking the editor for it.

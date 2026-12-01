@@ -6719,3 +6719,5 @@ sources-icon.html`).
 
 - The editor: "Pastor D ob erst ein" and the undated figures of p. 257. The print has Doberstein; p. 257 now runs to the sentence naming the figures' source and says their year (1923) in brackets.
 - The transcription is a scan's OCR and had lost the Polish letters throughout: some 220 words of the 23 excerpt pages corrected on the page images (`literature/kneifel1964/print_corrections.txt`), with the same names in the English; "Trombezyn", "Zagörow", "Zagö-röw", "Zagöröw", "Lazinsk" and "Brzyczka", held for the print's spellings, were the OCR's: the index rulings, the link, the account and the notes follow.
+- Kneifel (1964): the editor's whole German file on J: corrected against the PDF at their word (some 2,500 words; `literature/kneifel1964/source_corrections_2026-12-01.tsv`), a backup beside it; the excerpt re-cut from it ("Iłow", "Iłower", "Czołchański", "Kołoer").
+- Pyzdry: the Kodeks entry of 1341 is vol. II, no. 1204; "below the castle" corrected to "beyond" ("ultra castrum"); it stays a citation (t118).
