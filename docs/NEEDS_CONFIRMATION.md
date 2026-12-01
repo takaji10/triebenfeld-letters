@@ -141,11 +141,9 @@ The longer biographies are written from the documents (each paragraph cites
 them). Gathering the facts turned up these differences, none of which
 changes a page until you rule:
 
-- **Triebenfeld's death.** His last letter is of 31 January 1816; the only
-  statement that he was dead is an office note on Zerboni's report, headed
-  "Paris 18 Nov 1815" but ending "on 13 April" with no year (I. HA Rep. ...
-  Nr. 12765, document 10). The page says "between 31 January and 13 April
-  1816", taking the note's 13 April for 1816.
+- **Triebenfeld's death: settled 2026-12-01** (t125): the note's 13 April is 1816,
+  so he died between 31 January and 13 April 1816. Open beside it: the garbled
+  lines of the note itself (t952).
 - **Removed from Michalina Prusimska's documents**: the decree of 1784
   (Poznań Gr.1181), whose "Prusimska" are Katarzyna and Teresa of the
   earlier generations.

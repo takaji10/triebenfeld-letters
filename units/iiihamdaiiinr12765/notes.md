@@ -251,6 +251,17 @@ Worth knowing from the reading:
 - **Triebenfeld was dead by 13 April 1816.** Stägemann's opinion in the margin
   of Zerboni's report calls him "der verstorben v Triebenfeld" and says Leixner
   "auch" has died. His last letter in 9454 is of 31 January 1816 (letter 301).
+  **The note's "13 April" has no year; it is 1816** (the editor, t125, 2026-12-01).
+  Not earlier: the report reached Paris on 18 November 1815, and Triebenfeld was
+  writing from Blizanów until 31 January 1816 (letter 301, the last of a run of
+  letters since 19 December 1815; it congratulates the Prince "an den heut
+  wichtigen Tage", his birthday, which letter 229 of 27 January 1812 also fits;
+  in the winter before he was in Vienna). Not later: the decree that acts on the
+  report is of 20 April 1816 (document 11), the drafts it orders were signed on
+  28 April (12, 13), and the report was passed to the third section on 3 May 1816
+  (14). The "Paris 18 Nov 1815" above the note is another thing, the chancery's
+  mark of receipt. Stägemann's lines read "Bln 13 April" on the scan; other
+  readings of his note are proposed in t952.
 - The Prince is "verstorben" in the papers of 1820; his heirs make the claim.
 - Zerboni thought the claim nearly worthless (Trąbczyn run down and loaded
   with debt), and the ministry passed it to St Petersburg only as a matter of

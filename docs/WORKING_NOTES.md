@@ -6065,3 +6065,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   page-mark pattern ending in `[ TAB]*$` is safe; one ending in `\s*$` swallows the blank line after the mark.
 - **An entry cited without its number**: the Kodeks volumes are HTML on J:; search the date there before
   asking the editor for it.
+- **Carrying a correction into the translation is a second check of it**: the list of changed words that
+  did not occur in the English held the German's garbled ones ("Zwanęsaufenthalt"). Check the list of
+  all changed forms by eye, and every capital Ł and Ś on the page, before calling a file done.
+- **An undated note in a government file is dated by what acts on it**: the decree, the drafts and the
+  registry mark that follow it, and the receipt mark above it, which is a different thing from the note.

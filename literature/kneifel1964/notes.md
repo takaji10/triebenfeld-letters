@@ -169,7 +169,15 @@ and the excerpt's own note numbers. The old file stands beside it, "(before the
 correction of 2026-12-01)". The excerpt cut from it agreed with the reading by eye
 of the 23 pages but for "Iłow", "Iłower", "Czołchański" and "Kołoer", where the file
 is right. Tesseract's one invention found: "Ślesin" for Slesin (put back). **The
-English file on J: is not changed.** Not corrected: spaced (gesperrt) words partly
+English file on J: was corrected the same day** (the editor's yes): each page takes the
+German page's corrected names and misread words where the old form stands there, and
+the closing quotation marks read as 66 and 44 (some 1,900 words; every change in
+`source_corrections_english_2026-12-01.tsv`; backup beside it); Claude's wording is
+not touched. Doing it showed fourteen more places to put right in the German: six changes of
+the first pass that were wrong ("Zwanęsaufenthalt", "Rudolf Ender" for Kindler,
+"Łuterskie", "Słowakischen", "Władimir-Wolynsk", "Łochów") and eight words missed
+("Szląskie", "Ksiądz" twice, "Górnośląski", "Dąbczyński", "Schulklasse", two missing spaces). After
+that every changed form with an initial Ł or Ś was looked at, and 83 odd forms. Not corrected: spaced (gesperrt) words partly
 joined, note marks the OCR garbled, words run together at a page's foot; a few
 names may still lack a letter. In the excerpt, what is left: the
 paragraphs the OCR ran together or broke at a note, some note marks, and the

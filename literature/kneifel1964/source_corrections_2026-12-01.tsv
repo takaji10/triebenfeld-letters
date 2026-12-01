@@ -290,7 +290,6 @@ page	was	is
 49	Belzyce	Bełżyce
 49	Neudorf er	Neudorfer
 49	Neudorf er	Neudorfer
-49	Luterskie	Łuterskie
 49	Chelmski	Chełmski
 49	„Brog"	„Bróg"
 49	Belzycer	Bełżycer
@@ -549,6 +548,7 @@ page	was	is
 91	Bieganow, Anto-niew	Bieganów, Antoniew
 91	Franciszkow.	Franciszków.
 91	Kawa,	Rawa,
+91	Skierniewice,wurde	Skierniewice, wurde
 91	Strobow	Strobów
 91	Erdmanns weiler	Erdmannsweiler
 91	(Brzozow).	(Brzozów).
@@ -643,7 +643,7 @@ page	was	is
 99	Lein-und	Lein- und
 99	Zdunska-Wola	Zduńska-Wola
 99	Krzywiec-Okolowicz,	Krzywiec-Okołowicz,
-99	Bandler	Ender
+99	Bandler	Kindler
 100	Bialystok	Białystok
 100	Michalowo	Michałowo
 100	Rembielinski	Rembieliński
@@ -752,7 +752,7 @@ page	was	is
 107	Lanber	Lauber
 108	(Galköwek),	(Gałkówek),
 108	Kaien, Anoslaw, Brzozow, Stanislawöw,	Kaleń, Anosław, Brzozów, Stanisławów,
-108	Lochow, Kochanöw	Łochów, Kochanów
+108	Lochow, Kochanöw	Lochów, Kochanów
 108	HL-Geist-Kirche	Hl.-Geist-Kirche
 108	Groß-Bruzyca	Groß-Brużyca
 108	Lask,	Łask,
@@ -1121,7 +1121,6 @@ page	was	is
 145	ab44.	ab".
 145	Gottheb	Gottlieb
 145	Lomza	Łomża
-145	Zwangsaufenthalt	Zwanęsaufenthalt
 145	Wladyslaw	Władysław
 145	Bobrzynski,	Bobrzyński,
 146	Lowicz	Łowicz
@@ -1326,6 +1325,7 @@ page	was	is
 180	Jubüäumsausgabe	Jubiläumsausgabe
 181	kaiser lichen	kaiserlichen
 181	Russinkatoren	Russifikatoren
+182	Schull^asse	Schulklasse
 182	Büdungsverein	Bildungsverein
 182	Kosciuszko-Allee	Kościuszko-Allee
 182	2yrardöw	Żyrardów
@@ -1534,7 +1534,6 @@ page	was	is
 227	Luzk,	Łuzk,
 227	Rozyszcze,	Rożyszcze,
 227	Rozyszcze	Rożyszcze
-227	Wladimir-Wolynsk	Władimir-Wolynsk
 227	Luzk	Łuzk
 227	Rowne	Równe
 227	Kosto-pol	Kostopol
@@ -1576,6 +1575,7 @@ page	was	is
 234	Petri-kauer	Petrikauer
 234	St.-Johan-nis-,	St.-Johannis-,
 234	St anislau,	Stanislau,
+234	Ost-Europa,unter	Ost-Europa, unter
 234	Ustron	Ustroń
 234	i h r e r	ihrer
 235	Lehen	Leben
@@ -1648,6 +1648,7 @@ page	was	is
 243	(Gizycki)	(Giżycki)
 243	Gornoslqski	Górnośląski
 243	Wroclawskie	Wrocławskie
+243	Szlqskie	Szląskie
 243	Cieszynski	Cieszyński
 243	Cieszynska	Cieszyńska
 243	Gabrys	Gabryś
@@ -1662,7 +1663,6 @@ page	was	is
 244	Miche jda,	Michejda,
 244	Sliwka.	Śliwka.
 244	Pindör	Pindór
-244	Slowakischen	Słowakischen
 244	„Krotka	„Krótka
 244	kosciola chrzescijanskiego"	kościola chrześcijanskiego"
 244	Pindör	Pindór
@@ -1761,6 +1761,8 @@ page	was	is
 260	Kom-mission,	Kommission,
 260	Koscialkowski	Kościałkowski
 261	Instanz66.	Instanz".
+261	„Ksiqdz"	„Ksiądz"
+261	„Ksiqdz"	„Ksiądz"
 261	Polniseuerseits	Polnischerseits
 262	Kousistorialrat	Konsistorialrat
 262	pos-sumus"	possumus"
@@ -1873,6 +1875,7 @@ page	was	is
 284	Bischof66.	Bischof".
 285	„Przeglad	„Przegląd
 285	„Glos	„Głos
+285	Görnoslqski"	Górnośląski"
 285	snbsidiertes	subsidiertes
 285	Luzk,	Łuzk,
 285	woIhynisehen	wolhynischen
@@ -1996,6 +1999,7 @@ page	was	is
 308	Chobrzynski,	Chobrzyński,
 308	Czerwinski, Slawomir	Czerwiński, Sławomir
 308	Czolchanski,	Czołchański,
+308	Dqbczynski	Dąbczyński
 308	Dabrowski	Dąbrowski
 308	Dabski	Dąbski
 309	Dlugosz	Długosz
