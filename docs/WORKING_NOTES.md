@@ -5643,6 +5643,12 @@ things learned while measuring it:
 - **`reference/todo.yml`: quote any text with a colon in it** ("C:, D:", an address with "http:"); twice in
   one sitting a plain text broke the YAML. And `build_todo.py | tail -1 && git commit` commits even when the
   build fails (the pipe hides the exit code): run the build, then `--check`, then commit.
+- **Edit `reference/todo.yml` by hand, not by a YAML dump** (2026-11-30): `yaml.safe_load` then `safe_dump`
+  does not give the file back (about 450 lines change: quoting and line breaks), so a scripted change rewrites
+  the whole file. Use the edit tool, or a regex on the lines concerned. Closing an item means moving it to
+  `done:` (id, title, date, answer, note), never ticking it in the list; the open item's text says only what
+  is still to do, not what was done on the way. The desktop's Python may lack PyYAML:
+  `python -m pip install --user pyyaml`.
 - **Give the editor whole pages, not Claude's crops** (the editor, 2026-11-27: "Once again, your crops don't
   line up with the text. I think it's better if you give me links that can open the entire sheet since you
   have a hard time cropping."). The audit sheet's crops were bands chosen from a reader's band number or the

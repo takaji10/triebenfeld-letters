@@ -80,8 +80,7 @@ items:
   options: []
   links: []
   nc: The eras
-  audit_note: A short intro for the era was written 2026-11-07; whether a fuller account is still wanted
-    is not stated, and the condition is only partly met.
+  audit_note: ''
 - id: t012-transcribe-the-middle-of
   group: Prusimski-era court books, 1589-1788
   title: Transcribe the middle of Konin Gr.136 for completeness
@@ -104,8 +103,7 @@ items:
     claims to her father''s estate, 1796-1798, for the Hohenlohe-Ingelfingen years) and I. HA Rep. 74,
     Nr. 4680 (Michalina Miączyńska''s compensation for the confiscation, which you will supply later;
     its era is to be confirmed when it comes). Your scans of both are in your folders, with no transcription.
-    The table is in docs/HOHENLOHE_ERA_PLAN.md. You ruled on 2026-11-27 that the Hohenlohe operations
-    after Jena and the IV. HA biography of Hohenlohe will not be added.'
+    The table is in docs/HOHENLOHE_ERA_PLAN.md.'
   options: []
   links:
   - type: unit
@@ -119,8 +117,7 @@ items:
   kind: waiting
   text: 'Claude wrote docs/EDITORS_VOICE.md (2026-10-20) from three samples of your writing. Nothing on
     the site is changed against it until you say so. Before that you rule on the three places where your
-    voice and HOUSE_STYLE differ, and on the side roads. One pass is already done at your word: the process
-    explanations were taken off the published pages (2026-10-27). The voice read proper remains.'
+    voice and HOUSE_STYLE differ, and on the side roads.'
   options: []
   links: []
   nc: ''
@@ -163,7 +160,7 @@ items:
     slug: materialien1861
     label: Materialien (1861)
   nc: The literature
-  audit_note: No record of the editor having read the link sentences.
+  audit_note: ''
   editor_note: 'I don''t see any links when looking at document 85? / Claude (2026-11-27): the links are
     in the closed "About this document" panel.'
 - id: t032-correct-guradze-s-text
@@ -180,7 +177,7 @@ items:
     slug: guradze1898
     label: Guradze (1898)
   nc: The literature
-  audit_note: NEEDS_CONFIRMATION lists this as waiting on the editor.
+  audit_note: ''
 - id: t033-add-the-missing-page
   group: The literature (begun 2026-10-19)
   title: Add the missing page 27 mark in Paciorkowski's English
@@ -194,7 +191,7 @@ items:
     slug: paciorkowski1776
     label: Paciorkowski (1776)
   nc: The literature
-  audit_note: literature/paciorkowski1776/notes.md confirms the English has no mark for page 27.
+  audit_note: ''
 - id: t037-check-breyer-1938-pp
   group: The literature (begun 2026-10-19)
   title: Check Breyer (1938) pp. 38-47 against the Łazińsk holdings
@@ -275,50 +272,45 @@ items:
     slug: zdrowie1912z10
     label: Zdrowie 1912, z. 10
   nc: Waiting on material
-  audit_note: The Jutrzenka signature is still unruled; the item's author is empty.
+  audit_note: ''
 - id: t054-check-lidmanowski-s-life
   group: 'The newspapers: the three Lidmanowski texts (2026-10-22)'
-  title: Check Lidmanowski's life dates; Słupca place question
+  title: Check Dr. Lidmanowski's life dates
   kind: question
   text: 'Dr. Lidmanowski''s dates (30 March 1865, Słupca - 6 January 1943, Zagórów) and the biography
     in his entry and the three items'' accounts rest on the Polish Wikipedia article and the literature
-    it names, so they are not yet confirmed by you. The old note also asked whether Słupca should be a
-    place of the edition. That half looks overtaken: reference/places.yml now has Słupca as a place. Please
-    confirm or correct the dates, and say if the Słupca entry settles the other question.'
+    it names, so they are not yet confirmed by you. Please confirm or correct the dates.'
   options:
   - Dates confirmed
   - Dates need correcting
   links:
-  - type: place
-    slug: slupca
-    label: Słupca
+  - type: np
+    slug: zdrowie1912z10
+    label: Zdrowie 1912, z. 10
   nc: Waiting on material
-  audit_note: 'The Słupca half looks settled: Słupca is now in the places register, though NEEDS_CONFIRMATION
-    still says it is not.'
+  audit_note: ''
 - id: t067-claude-reads-the-gazetteer
   group: 'The gazetteer: the editor''s index of places (2026-10-23)'
   title: Claude reads the gazetteer import against the text
   kind: claude
   text: 'Step 2 of the gazetteer plan (docs/GAZETTEER_PLAN.md) is Claude''s own reading of the import
     of your index of 112 places: the place names and map appearances checked against your text, and the
-    review notes cleared. Some partial readings are in the changelog (the kinds audit and the bad OCR
-    readings of 2026-11-06), but nothing records the step as finished. No answer from you is needed.'
+    review notes cleared. Part of it is done (the kinds and the bad OCR readings, 2026-11-06); the rest
+    is not. No answer from you is needed.'
   options: []
   links: []
   nc: The gazetteer's bad OCR readings (2026-11-06)
-  audit_note: 'Partly done: the changelog shows partial readings but no declaration that step 2 is finished.'
+  audit_note: ''
 - id: t069-build-gazetteer-downloads-json
   group: 'The gazetteer: the editor''s index of places (2026-10-23)'
-  title: Build gazetteer downloads (JSON, CSV) and the place search page
+  title: Build gazetteer downloads (JSON, CSV, GeoJSON)
   kind: claude
   text: 'Step 4 of the gazetteer plan is the dataset: downloadable JSON, CSV and GeoJSON files of the
-    112 places, and a search page. No dataset/places files or site downloads exist yet. Searching places
-    already works through site/assets/places-index.js. This is Claude''s work and needs no answer from
-    you.'
+    112 places, offered on the site. This is Claude''s work and needs no answer from you.'
   options: []
   links: []
   nc: ''
-  audit_note: The search half exists (site/assets/places-index.js); the downloads are not built.
+  audit_note: ''
 - id: t072-index-new-gazetteer-places
   group: 'The gazetteer: the editor''s index of places (2026-10-23)'
   title: Index new gazetteer places in the documents (waiting on your word)
@@ -336,16 +328,15 @@ items:
   title: 'Offered: read existing pages for method talk'
   kind: claude
   text: HOUSE_STYLE ("No method talk") says a reader's page must not describe how the edition was made.
-    A read of the site's existing pages for such talk, beginning with the Zagórów page, was offered to
-    you and is not yet recorded as done. The site overhaul of 2026-11-24 rewrote many pages, but no method-talk
-    read is recorded. Claude can do this at your word.
+    Claude offers to read the site's existing pages for such talk, beginning with the Zagórów page, at
+    your word.
   options: []
   links:
   - type: place
     slug: zagorowo
     label: Zagórów
   nc: ''
-  audit_note: The 2026-11-24 overhaul rewrote pages, but no method-talk read is recorded.
+  audit_note: ''
 - id: t077-record-a-scale-in
   group: The maps (planned 2026-10-23)
   title: Record a scale in the register for maps that lack one
@@ -403,8 +394,8 @@ items:
   title: Approve the list of Chodyła's facts for place pages
   kind: decision
   text: 'docs/CHODYLA_ADDITIONS.md lists facts from Chodyła (2015) for the place pages: the primary source
-    first, nothing on Trąbczyn''s Olęder colonies, and items A-D, F and G not used (E is done: "Turno
-    it is", 2026-10-28). Nothing from it is on the site yet. Please say yes to the list as it stands.
+    first, nothing on Trąbczyn''s Olęder colonies, and items A-D, F and G not used. Nothing from it is
+    on the site yet. Please say yes to the list as it stands.
     Then Claude writes the entries with the German, and adds the sources Chodyła cites that the edition
     lacks to docs/MISSING_SOURCES.md (Pyzdry Gr.110, Pyzdry Gr.115 leaf 543v, APP SAB 732, AGAD ASK XLVI
     116, the Zbiersk charter).'
@@ -416,7 +407,7 @@ items:
     slug: chodyla2015
     label: Chodyła (2015)
   nc: ''
-  audit_note: Nothing from the list is on the site; no later yes found.
+  audit_note: ''
 - id: t091-add-the-documents-own
   group: 'The place pages: Chodyła and the documents'' own figures (2026-10-28)'
   title: Add the documents' own population figures to place pages (later)
@@ -440,7 +431,7 @@ items:
     slug: app53640kalisztab21
     label: Kalisz Tab.21
   nc: ''
-  audit_note: Gazetteer entries do not yet carry the 1791 parish figures.
+  audit_note: ''
 - id: t092-find-where-wasicki-gives
   group: 'The place pages: Chodyła and the documents'' own figures (2026-10-28)'
   title: Find where Wąsicki gives Lisewo's 1804 figures
@@ -460,11 +451,10 @@ items:
   audit_note: ''
 - id: t093-read-three-or-four
   group: 'The holding pages: what is left (2026-10-30)'
-  title: Read three or four of the new holding tabs
+  title: Read three or four of the holding pages' tabs
   kind: task
-  text: The holding pages' tabs were rewritten on 2026-10-30. Please read three or four of them (for example
-    Oe 1 Bü 9454, Kalisz Tab.21, Konin Gr.145) and say whether they tell too little or too much. The site
-    overhaul of 2026-11-24 rewrote all 57 holding pages afterwards, so look at the current versions.
+  text: Please read the tabs of three or four holding pages (for example Oe 1 Bü 9454, Kalisz Tab.21,
+    Konin Gr.145) and say whether they tell too little or too much.
   options: []
   links:
   - type: unit
@@ -477,7 +467,7 @@ items:
     slug: app53170koningr145
     label: Konin Gr.145
   nc: ''
-  audit_note: 'May be stale: the 2026-11-24 overhaul rewrote the holding pages.'
+  audit_note: ''
 - id: t094-rule-on-long-titles
   group: 'The holding pages: what is left (2026-10-30)'
   title: Rule on long titles shortened with [...]
@@ -525,7 +515,7 @@ items:
     label: APP 53/968/0/-/782, document 1
     n: 1
   nc: ''
-  audit_note: The rulings file does not exist yet; Adolph is still untagged.
+  audit_note: ''
 - id: t098-approve-a-paid-pass
   group: The mentions' robustness work (2026-10-31)
   title: Approve a paid pass adding name marks to five units' English
@@ -555,7 +545,7 @@ items:
     slug: app539680716
     label: APP 53/968/0/-/716
   nc: ''
-  audit_note: The translation files still have empty name lists.
+  audit_note: ''
 - id: t099-fix-the-code-hygiene
   group: The mentions' robustness work (2026-10-31)
   title: Fix the code-hygiene gate that blocks regenerate.py
@@ -572,7 +562,7 @@ items:
   - Move the literals into the units
   links: []
   nc: ''
-  audit_note: 'Rechecked: the gate still exits 1.'
+  audit_note: ''
 - id: t100-read-the-per-passage
   group: 'The literature''s call-outs: "Related", per passage (2026-11-01)'
   title: Read the per-passage Related notes and the four new link sentences
@@ -598,7 +588,7 @@ items:
     slug: paciorkowski1776
     label: Paciorkowski (1776)
   nc: ''
-  audit_note: No record of your read; the flags remain open.
+  audit_note: ''
 - id: t101-continue-the-related-links
   group: 'The literature''s call-outs: "Related", per passage (2026-11-01)'
   title: Continue the Related-links sweep over the literature
@@ -636,13 +626,11 @@ items:
   kind: task
   text: The first four cross-holding connections link eight documents from different holdings; each document
     shows the link in its "About this document" box, in both languages. Please read those eight boxes
-    and say whether the wording is clear and the links are right. The connections list (reference/connections.yml)
-    has since grown to about 39 entries, but these first four are the ones awaiting your read.
+    and say whether the wording is clear and the links are right.
   options: []
   links: []
   nc: ''
-  audit_note: No record of the editor having read the connection boxes; reference/connections.yml has
-    grown to ~39 ids since.
+  audit_note: ''
 - id: t103-further-sweeps-for-connections
   group: Cross-holding connections between documents
   title: Further sweeps for connections between holdings
@@ -654,8 +642,7 @@ items:
   options: []
   links: []
   nc: ''
-  audit_note: WORKING_NOTES.md:4366 records a Sonnet sweep method; connections still at the editor's word
-    for more passes.
+  audit_note: ''
 - id: t106-more-scans-of-file
   group: 'AGAD 1/432/0/1/139: Pastor Erdmann''s reports of 1882'
   title: More scans of file 139 would help the readings
@@ -670,7 +657,7 @@ items:
     slug: agad14320139
     label: AGAD 1/432/0/1/139
   nc: 'AGAD 1/432/0/1/139: Pastor Erdmann''s reports of 1882 (added 2026-11-11, published 2026-11-13)'
-  audit_note: 'docs/CONSISTORY_1882_PLAN.md section 4: more scans ''not essential''; none supplied.'
+  audit_note: ''
 - id: t110-keep-or-drop-the
   group: 'I. HA GR, Rep. 7 C, Nr. 3132: Prusimski''s and Jezierski''s leave to return, 1803'
   title: Keep or drop the connection prusimski-wife-italy
@@ -678,9 +665,8 @@ items:
   text: The ministers' report of 30 April 1803 says Antoni Prusimski hoped to return from Italy, where
     his wife had stayed for her health and died. The connection sets this beside his daughter's claim
     of 1818, which says he went to Italy in 1794 for his and his wife's health and outlived her only briefly,
-    while the report has him petitioning from Dresden in January 1803. You were asked to rule on this
-    (spot sheet item d2) and it was explained in chat on 2026-11-20; the connection stays as built until
-    you rule.
+    while the report has him petitioning from Dresden in January 1803. The connection stays as built
+    until you rule.
   options:
   - Keep the connection
   - Drop the connection
@@ -693,8 +679,7 @@ items:
     label: Antoni Prusimski
   nc: 'I. HA GR, Rep. 7 C, Nr. 3132: Prusimski''s and Jezierski''s leave to return, 1803 (added 2026-11-20,
     branch `trampczynski-family`, published 2026-11-20)'
-  audit_note: 'NEEDS_CONFIRMATION Nr. 3132 point 1: ''Open: prusimski-wife-italy (d2) ... connection stays
-    as built until they rule''.'
+  audit_note: ''
 - id: t111-answer-the-remaining-open
   group: 'I. HA GR, Rep. 7 C, Nr. 3132: Prusimski''s and Jezierski''s leave to return, 1803'
   title: Answer the remaining open points on Nr. 3132
@@ -719,8 +704,7 @@ items:
     label: Xaver Jezierski
   nc: 'I. HA GR, Rep. 7 C, Nr. 3132: Prusimski''s and Jezierski''s leave to return, 1803 (added 2026-11-20,
     branch `trampczynski-family`, published 2026-11-20)'
-  audit_note: NEEDS_CONFIRMATION Nr. 3132 still has points 2-8 open (q10/q11 unread words, Smiłowice/Pawłów
-    places, era span 1794-1798).
+  audit_note: ''
 - id: t112-build-a-timeline-event
   group: 'I. HA GR, Rep. 7 C, Nr. 421: Chełmski''s claim on Prusimski, 1799'
   title: Build a timeline event and Hohenlohe era paragraph for Nr. 421?
@@ -742,8 +726,7 @@ items:
     slug: stanislaw-chelmski
     label: Stanisław Chełmski
   nc: 'I. HA GR, Rep. 7 C, Nr. 421: Chełmski''s claim on Prusimski, 1799 (added and published 2026-11-21)'
-  audit_note: No Nr. 421 event in site/_data/timeline.yml; NEEDS_CONFIRMATION Nr. 421 items 2-3 (suit
-    date, 12,000 vs 36,000) still open. Era paragraph unverified.
+  audit_note: ''
 - id: t114-person-entry-for-massow
   group: 'I. HA GR, Rep. 7 C, Nr. 421: Chełmski''s claim on Prusimski, 1799'
   title: Person entry for Massow, and four words needing scans
@@ -766,8 +749,7 @@ items:
     slug: oe1bu9454
     label: Oe 1 Bü 9454
   nc: 'I. HA GR, Rep. 7 C, Nr. 421: Chełmski''s claim on Prusimski, 1799 (added and published 2026-11-21)'
-  audit_note: NEEDS_CONFIRMATION Nr. 421 item 9 (Massow, 'very probably the signer (Claude)'); no Massow
-    in reference/people.yml.
+  audit_note: ''
 - id: t116-check-the-two-added
   group: Kneifel (1964), Geschichte der Evangelisch-Augsburgischen Kirche in Polen
   title: Check the two added pages of Kneifel's excerpt
@@ -782,8 +764,7 @@ items:
     slug: kneifel1964
     label: Kneifel (1964)
   nc: ''
-  audit_note: TODO section 66 line 1689 only; no ruling found in NEEDS_CONFIRMATION or CHANGELOG on the
-    Kneifel pp. 180 and 257 cuts.
+  audit_note: ''
 - id: t117-three-open-gazetteer-questions
   group: The place-name databases and gazetteer candidate places
   title: 'Three open gazetteer questions: Czarna Góra, Orliny, Augustynów'
@@ -803,7 +784,7 @@ items:
     slug: wrabczynek
     label: Wrąbczynek
   nc: The gazetteer's candidate places (2026-11-21)
-  audit_note: 'NEEDS_CONFIRMATION: Czarna Góra, Orliny, Augustynów 358/368 all ''Open''.'
+  audit_note: ''
 - id: t118-find-the-kodeks-entry
   group: The place-name databases and gazetteer candidate places
   title: Find the Kodeks entry of 1341 cited in the Pyzdry footnote
@@ -820,7 +801,7 @@ items:
     slug: pyzdry
     label: Pyzdry
   nc: ''
-  audit_note: docs/MISSING_SOURCES.md:113 'vol. 2, no. None (1341) - Pyzdry' still listed.
+  audit_note: ''
 - id: t119-supply-the-literature-s
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
   title: Supply the literature's title pages for thumbnails
@@ -831,7 +812,7 @@ items:
   options: []
   links: []
   nc: ''
-  audit_note: 'NEEDS_CONFIRMATION line 28: ''the editor supplies the literature''s title pages later''.'
+  audit_note: ''
 - id: t122-open-points-from-the
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
   title: Rule on the open points found in the rewritten summaries
@@ -863,8 +844,7 @@ items:
   options: []
   links: []
   nc: The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)
-  audit_note: grep of reference/glossary.yml finds no desiatin/sazhen/mansi entries; NEEDS_CONFIRMATION
-    notes 'no glossary entries yet'.
+  audit_note: ''
 - id: t124-german-summaries-to-be
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
   title: German summaries to be written all at once, later
@@ -875,7 +855,7 @@ items:
   options: []
   links: []
   nc: ''
-  audit_note: 'NEEDS_CONFIRMATION site overhaul: ''A German pass is for later'' (editor''s word).'
+  audit_note: ''
 - id: t125-triebenfeld-s-death-is
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
   title: 'Triebenfeld''s death: is the office note''s 13 April 1816?'
@@ -1023,11 +1003,10 @@ items:
   title: Give the web addresses of the sources that are online
   kind: task
   text: Every holding page now has an "Online" line for a link to the source where it can be seen online,
-    but the project has the address of only one archival holding (53/4/0/-/62 in Szukaj w Archiwach).
-    Nine Konin and Kalisz court books came from Skanoteka, but their volumes' own addresses were never
-    recorded; for every other holding no online copy is noted. The literature has 19 links (Dorow's Berlin
-    digitisation added) and every newspaper item has one. Send the addresses you have, holding by holding,
-    and Claude adds them (units/<slug>/unit.yml, "online:").
+    but the project has the address of only two archival holdings (53/4/0/-/62 in Szukaj w Archiwach,
+    and Konin Gr.142). Nine Konin and Kalisz court books came from Skanoteka, but their volumes' own addresses
+    were never recorded; for every other holding no online copy is noted. Send the addresses you have,
+    holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").
   options: []
   links:
   - type: unit
@@ -1201,9 +1180,8 @@ items:
   group: ADWł 85 - the visitation of the Konin deanery, 1790-1791
   title: 'ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages'
   kind: task
-  text: 'The rest of the visitation of Trąbczyn (leaves 26 to 28 and 30 to 33) and the whole visitation
-    of Zagórów (leaves 33 to 46, document 2) are in the edition. 107 places stay doubtful (words marked [?]
-    or unreadable); each row of the spot sheet shows a picture of the lines around the word, the two readers''
+  text: 'On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole visitation
+    of Zagórów), 107 places stay doubtful (words marked [?] or unreadable); each row of the spot sheet shows a picture of the lines around the word, the two readers''
     readings and Claude''s: python pipeline/review/queries.py --unit adwl85 --sheet added_pages_2026-11-28.csv,
     then open http://127.0.0.1:4101/. The answers go into the text afterwards.'
   options: []
@@ -1238,9 +1216,7 @@ items:
   group: The literature (begun 2026-10-19)
   title: Allow Seidel's notes onto their printed pages?
   kind: decision
-  text: 'Seidel''s 168 notes are in the edition: your files carry them as footnotes at the end, and they
-    have been in the edition''s copy since October (its notes wrongly said they were missing). Claude
-    moved them onto their printed pages 257-266 under the chapter headings, matched to your page photographs,
+  text: 'Seidel''s 168 notes are in the edition, as footnotes at the end of the text. Claude moved them onto their printed pages 257-266 under the chapter headings, matched to your page photographs,
     so a note can be cited with its page and its number in the print. That makes the site check that a
     hidden work''s text is not shown fail: a note cites the title of Kraus (2001), which the Literature
     page shows. The check could leave note lines ("[^52]: ...") out of what it looks for; Claude was not
