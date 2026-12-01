@@ -340,23 +340,6 @@ groups:
     note: ''
     editor_note: ''
     h: f6be0807
-- name: Kneifel (1964), Geschichte der Evangelisch-Augsburgischen Kirche in Polen
-  items:
-  - id: t116-check-the-two-added
-    title: Check the two added pages of Kneifel's excerpt
-    kind: task
-    text: On 2026-10-23 two pages (pp. 180 and 257) were added to the excerpt of Kneifel's church history,
-      in answer to your test of whether the same people appear in the Zagórów parish. Look at them on
-      the work's page and say whether the cuts should take in more or less of the surrounding text. No
-      ruling on these cuts has been recorded.
-    options: []
-    links:
-    - label: Kneifel (1964)
-      href: /literature/kneifel1964/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 7bd9d550
 - name: The place-name databases and gazetteer candidate places
   items:
   - id: t118-find-the-kodeks-entry
@@ -585,7 +568,7 @@ groups:
 counts:
   question: 2
   decision: 2
-  task: 10
+  task: 9
   claude: 11
   waiting: 8
-total: 33
+total: 32

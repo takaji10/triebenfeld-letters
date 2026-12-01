@@ -307,21 +307,6 @@ items:
     label: AGAD 1/432/0/1/139
   nc: 'AGAD 1/432/0/1/139: Pastor Erdmann''s reports of 1882 (added 2026-11-11, published 2026-11-13)'
   audit_note: ''
-- id: t116-check-the-two-added
-  group: Kneifel (1964), Geschichte der Evangelisch-Augsburgischen Kirche in Polen
-  title: Check the two added pages of Kneifel's excerpt
-  kind: task
-  text: On 2026-10-23 two pages (pp. 180 and 257) were added to the excerpt of Kneifel's church history,
-    in answer to your test of whether the same people appear in the Zagórów parish. Look at them on the
-    work's page and say whether the cuts should take in more or less of the surrounding text. No ruling
-    on these cuts has been recorded.
-  options: []
-  links:
-  - type: lit
-    slug: kneifel1964
-    label: Kneifel (1964)
-  nc: ''
-  audit_note: ''
 - id: t118-find-the-kodeks-entry
   group: The place-name databases and gazetteer candidate places
   title: Find the Kodeks entry of 1341 cited in the Pyzdry footnote
@@ -1277,3 +1262,12 @@ done:
   answer: Sounds right; where is 1522 from?
   note: 'Crops, Mikołaj and Garmin accepted. The division of 1522 (Konin Gr.145, leaf 669) was put to
     the editor too strongly: kept as a possibility in the notes, on no page.'
+- id: t116-check-the-two-added
+  title: Check the two added pages of Kneifel's excerpt
+  date: '2026-12-01'
+  answer: Done
+  note: This is fine, but p. 257 quotes figures without a date. It might be earlier on the page? It should
+    be added - you can put [...] between so that unimportant information isn't included. And there appears
+    to be a transcription error - "Pastor D ob erst ein" - should it be Pastor Doberstein? / Doberstein
+    is right; p. 257 carries the source sentence and the year (1923); all 23 pages corrected against the
+    print, whose Polish letters the OCR had lost.

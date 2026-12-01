@@ -6049,3 +6049,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **A re-reading that replaces the editor's word is told to them word by word** ("Ex Certis" of
   53/6/0/-/17 became "Exortis" in October, because the formula is commoner, and they found it in
   December).
+- **"The print's own spelling" is said only after the print was seen** (2026-12-01, Kneifel 1964): six
+  spellings ruled in and quoted as the print's came from the OCR behind the editor's Markdown file;
+  the PDF lay beside it. Before a work's odd spelling is called the print's, look at the page image;
+  a Markdown file made from a PDF is an OCR until shown otherwise, above all where Polish names have
+  no Polish letters. Other works made from the editor's Markdown with a PDF beside them may have the same.
+- **A name replaced by plain substring hits longer words** ("Kolo" in "Kolonisten"): diff the result word
+  by word and read it.

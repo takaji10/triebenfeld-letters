@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 2 question, 2 decision, 10 task, 11 claude, 8 waiting.
+32 open: 2 question, 2 decision, 9 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -172,14 +172,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       been supplied; nothing to do until you can get them.
       Concerns: [AGAD 1/432/0/1/139](/sources/agad14320139/)
       Full discussion: NEEDS_CONFIRMATION, "AGAD 1/432/0/1/139: Pastor Erdmann's reports of 1882 (added 2026-11-11, published 2026-11-13)".
-
-## Kneifel (1964), Geschichte der Evangelisch-Augsburgischen Kirche in Polen
-
-- [ ] **Check the two added pages of Kneifel's excerpt** (`t116-check-the-two-added`, task). On 2026-10-23 two pages (pp. 180 and 257) were added to the excerpt of Kneifel's church
-      history, in answer to your test of whether the same people appear in the Zagórów
-      parish. Look at them on the work's page and say whether the cuts should take in
-      more or less of the surrounding text. No ruling on these cuts has been recorded.
-      Concerns: [Kneifel (1964)](/literature/kneifel1964/)
 
 ## The place-name databases and gazetteer candidate places
 

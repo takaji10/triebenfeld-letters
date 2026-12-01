@@ -80,14 +80,17 @@ The excerpt, by printed page (the two files agree page for page):
              "Seelenzahl im ganzen (einschliesslich Zagoeroew): 420 610",
              and Pastor Doberstein's quoted reasoning that the ratio of the
              German- and Polish-language confirmands is the decisive
-             measure. Kept from "Nach diesen Einzelzahlen" to the end of
-             his second quotation.
+             measure. Kept from "Nach diesen Einzelzahlen" to the sentence
+             that names the source of the figures (the editor, 2026-12-01:
+             the figures stood without a date), with their year in brackets.
 
 Each kept page opens with its page mark [p. N]; where a page is cut, the
 left-out parts are marked "[...]" (the Karwowski pattern). The footnotes
 belonging to kept text are kept with it: the book's GFM footnotes are named
 per page ([^p41-4]) and stand at the foot of their own page, so a marker
-never reaches across pages. Nothing else is changed.
+never reaches across pages. The words are corrected against the printed page
+(print_corrections.txt, 2026-12-01: the transcription is a scan's OCR). Nothing
+else is changed.
 
 Run from the repository root:  python literature/kneifel1964/make_original.py
 """
@@ -158,10 +161,45 @@ RULES = {
           "en": {"start": "In the autumn of 1912 Pastor Bierschenk opened",
                  "end": "Pastor Paszke completed the building of the Kolo parsonage."}},
     257: {"de": {"start": "Nach diesen Einzelzahlen ergibt sich",
-                 "end": "zwischen beiden Teilen unbedingt gehört werden\"."},
+                 "end": "des Generalsuperintendenten D. Bursche und des Pastors Buzek.",
+                 "lead": "[Stand der Zahlen: 1923, nach dem Evangelischen Jahrbuch 1925; siehe S. 256.]"},
           "en": {"start": "From these individual figures results the following",
-                 "end": "in the dispute between the two parts\"."}},
+                 "end": "of Pastor Buzek.",
+                 "lead": "[The figures are those of 1923, from the Evangelical Yearbook of 1925; see p. 256.]"}},
 }
+
+def corrections():
+    """print_corrections.txt: {page: [(which texts, old, new)]}."""
+    out, page = {}, None
+    for line in io.open(os.path.join(HERE, "print_corrections.txt"), encoding="utf-8"):
+        line = line.strip()
+        if not line.strip() or line.startswith("#"):
+            continue
+        m = re.match(r"\[(\d+)\]$", line)
+        if m:
+            page = int(m.group(1))
+            continue
+        which = {"-": "original", "+": "english"}.get(line[0], "both")
+        old, new = (line if which == "both" else line[1:]).split(" => ")
+        out.setdefault(page, []).append((which, old, new))
+    return out
+
+
+CORR = corrections()
+
+
+def corrected(which, n, text, must=True):
+    """The kept text with the print's own words (print_corrections.txt). A
+    line for this text that finds nothing stops the script; a name the English
+    renders another way does not."""
+    for to, old, new in CORR.get(n, []):
+        if to not in ("both", which):
+            continue
+        if must and old not in text and (which == "original" or to == "english"):
+            raise SystemExit(f"p. {n}, {which}: nothing to correct: {old!r}")
+        text = text.replace(old, new)
+    return text
+
 
 PAGE_MARK_RX = re.compile(r"(?m)^\[(\d+)\]$")
 DEF_RX = re.compile(r"(?m)^\[\^([^\]\s]+)\]:")
@@ -232,13 +270,19 @@ def make(which, pages):
         parts = [f"[p. {n}]", ""]
         if cut_start:
             parts += ["[…]", ""]
+        # a word of ours at the cut, in square brackets (p. 257: the date of
+        # the figures, which stands on the page before; the editor, 2026-12-01)
+        lead = (rule.get("de" if which == "original" else "en") or {}).get("lead")
+        if lead:
+            parts += [lead, ""]
+        kept = corrected(which, n, kept)
         parts.append(kept)
         defs, orphans, missing = footnotes(body, kept)
         tail = []
         if cut_end:
             tail += ["", "[…]"]
         if defs:
-            tail += ["", *defs]
+            tail += ["", *[corrected(which, n, d, False) for d in defs]]
         out.append("\n".join(parts + tail))
         note = f"p. {n}: whole" if whole else f"p. {n}: cut"
         if orphans:

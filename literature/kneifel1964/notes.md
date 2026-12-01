@@ -111,7 +111,8 @@ scattered. The excerpt, 23 printed pages:
   420 610", the figure p. 256 explains the leaving-out of Zagórów from,
   with Pastor Doberstein's quoted reasoning that the ratio of the German-
   and Polish-language confirmands is the decisive measure. Kept from "Nach
-  diesen Einzelzahlen" to the end of his second quotation; the
+  diesen Einzelzahlen" to the end of his second quotation (since 2026-12-01 to
+  the sentence naming the source); the
   church-wide German/Polish ratio debate that follows is not the
   edition's ground.
 
@@ -145,7 +146,28 @@ p. 41's "Trombezyn" is the estate.
 
 ## The text
 
-The German transcription is taken over as the editor's file has it, nothing
+**Corrected against the printed page, 2026-12-01.** The editor asked about "D ob
+erst ein" and the undated figures of p. 257 (to-do t116). The print has "Pastor
+Doberstein", and it has the Polish letters the transcription lacks: the editor's
+file is a scan's OCR, and what these notes called the print's slips are nearly
+all the OCR's ("Trombezyn" is Trombczyn, "Zagörow" and "Zagö-röw" are Zagórow
+and Zagórów, "Lazinsk" is Łazinsk, "Prazuehy" Prażuchy, "Golonisten" Colonisten).
+Every one of the 23 pages was read on the page image at 190 dpi with a fresh
+Tesseract pass (deu+pol) as the finder; the corrections are in
+`print_corrections.txt`, applied by `make_original.py` to the German and to the
+same names in the English. The editor's files on J: are untouched: **the whole
+book outside the excerpt still has the OCR's spellings**. What is left: the
+paragraphs the OCR ran together or broke at a note, some note marks, and the
+print's own slips ("Dämonenkammern" p. 91, "ausTurek" p. 166).
+
+**p. 257**: kept now to "... des Generalsuperintendenten D. Bursche und des Pastors
+Buzek.", the sentence that names the source (Rocz. Ew. 1925); the year of the
+figures, 1923, stands on p. 256, and a line in square brackets at the cut says
+so. The total checks: the dioceses' souls of p. 256 (55 000, 62 610, 120 000,
+58 000, 80 000, 45 000) make 420 610, the confirmands 10 793, 9141 and 1652; the
+500 of Posen and Pomerelia are not in it.
+
+The first account of the text, for the record: the German transcription is taken over as the editor's file has it, nothing
 tidied: the print's slips stand ("Prazuehy" for Prazuchy, "Arheit" p. 236,
 "Golonisten" p. 90, the mangled quotation marks „…"66" and the broken words
 at the page breaks, "des18. / Jahrhunderts", "Zagö-röw"), as do the notes'

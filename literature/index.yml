@@ -74,10 +74,9 @@ patterns:
     # p. 159 prints "Trombczyn", Feuerbrände 2-80 "Trobozyn" and "Szellewen".
     # Żychliński and Breyer print the adjective: "klucz Trąbczyński",
     # "majętność Trąmbczyńską" (and "Huta Trąbczyńska", a village of its own).
-    # Kneifel (1964) prints "Trombezyn" (p. 41, the Starost's Grundherrschaft).
     # Kraus (2001) prints "Trobczyn" (p. 42, among the lordships the prince
     # sold "weit unter Wert").
-    trabczyn: 'Trombczyn|Trobozyn|Trombezyn|Trobczyn|Tr[ąa]m?bczyńsk\w*'
+    trabczyn: 'Trombczyn|Trobozyn|Trobczyn|Tr[ąa]m?bczyńsk\w*'
     # Żychliński and the PSB decline Kolno and Wieniec in Polish: "na Kolnie",
     # "Kolna", "z Kolnem"; "Wieńca", "na Wieńcu".
     kolno: 'Koln(?:ie|a|em)(?![a-zà-ÿ])'
@@ -85,13 +84,12 @@ patterns:
     szetlewek: 'Szellewen'
     # Karwowski (1900) declines Zagórów into the adjective, lowercase:
     # "przy dobrach zagórskich" (p. 87), the Zagórów estates.
-    # Kneifel (1964) writes the town's name with the German umlaut for the
-    # first vowel only ("Zagörow", pp. 112, 123, 226, 235) and once breaks it
-    # at the line's end, "Zagö-röw" (p. 92). The edition's own pattern takes
-    # the o and ó forms ("Zagorow", "Zagórów"), already ruled below.
     # Kraus (2001) prints "Zogorowo" (p. 42, among the sold lordships — the
     # print's own spelling, the o for the a).
-    zagorowo: 'zagórskich|Zagö-?r[öo]w(?![a-zà-ÿ])|Zogorowo'
+    zagorowo: 'zagórskich|Zogorowo'
+    # Kneifel (1964) prints the colony's name "Łazinsk" (pp. 41, 45, 235, 236)
+    # and once "Łazińsk" (p. 112, "Orlina Wielka, Łazińsk, Obory").
+    trabczynskie-stare-oledry: 'Łazinsk|Łazińsk(?=, Obory)'
     # Boniecki (1900) has Imielno as "Mielno" in the list of the Chełmski
     # estates, "Łukomia, Łomowa, Mielna i Bukowa" (the editor, 2026-10-21:
     # "Imielno (Mielna in this document)"). Only in that list.
@@ -499,7 +497,7 @@ people:
     # the privilege of 1746 (literature/links.yml, breyer1935gaue-hollanders)
     Prusiński: yes
     # Kneifel (1964) prints the name without the Polish ń: "Paul von
-    # Kolno-Prusinski, Grundherr von Trombezyn" (p. 41, the founding of
+    # Kolno-Prusinski, Grundherr von Trombczyn" (p. 41, the founding of
     # Łazińsk in 1746). The same man.
     Prusinski: yes
     # Chodyła (2015): "Pawła i Katarzynę z Rozdrażewskich Prusimskich", the
@@ -836,11 +834,6 @@ places:
     # Kneifel (1937) p. 55: "der Grieche Claudius Ptolomaios aus Alexandrien",
     # Ptolemy of Alexandria, not the settlement.
     Alexandrien: "no: Claudius Ptolemy of Alexandria (Kneifel 1937), not the settlement"
-  brzyce:
-    # Kneifel (1964) p. 41: "1791 gab A. Reptowski, Domherr an der Posener
-    # Kathedralkirche, der Siedlung Brzyczka die "Gerechtsame"" - Reptowski's
-    # colony near Łódź, not the edition's Brzyce near Trąbczyn.
-    Brzyczka: "no: the colony Brzyczka near Łódź founded by A. Reptowski, canon of the Poznań cathedral (Kneifel 1964, p. 41), not the edition's Brzyce in the Konin district"
   dormowo: {Dormowo: yes}
   brzezno:
     # Breyer (1938) p. 17: the hamlets "Briesner Buden" on the road
@@ -1049,10 +1042,6 @@ places:
     Trąbczyńskie: yes
     Trąbczyńskimi: yes
     Trąbczyńskim: "no: Michalinów Trąbczyński, a later village named after Trąbczyn (Chodyła 2015)"
-    # Kneifel (1964) prints "Trombezyn" (p. 41: "Paul von Kolno-Prusinski,
-    # Grundherr von Trombezyn", the Starost as the founder of Łazińsk in
-    # 1746) — the print's own spelling of Trąbczyn.
-    Trombezyn: yes
     # Kraus (2001) p. 42: "die Herrschaften Betsche, Zogorowo, Trobczyn,
     # Botkowo und Winiec weit unter Wert wieder verkauft" — the lordship
     # among those the prince sold, the print's own spelling.
@@ -1076,13 +1065,13 @@ places:
     # register records as Trąbczyńskie Stare Olędry. This settles the open
     # question of which colony the form names.
     "Kolonia Łazińskie": yes
-    # Kneifel (1964) uses the German-era name with a plain l (the print's
-    # German): the colony founded 1746 by the Starost (p. 41, "die Kolonie
-    # Lazinsk Hol."), its school (pp. 45, 112), and the brethren's circles
-    # "In Lazinsk, in der Gemeinde Zagörow" (pp. 235-236). The editor's
+    # Kneifel (1964): the colony founded 1746 by the Starost (p. 41, "die Kolonie
+    # Łazinsk Hol."), its school (pp. 45, 112), and the brethren's circles
+    # "In Łazinsk, in der Gemeinde Zagórow" (pp. 235-236). The editor's
     # ruling of 2026-10-22 (the Ostdeutscher Beobachter item): Łazinsk is
     # the colony, its German-era name.
-    Lazinsk: yes
+    Łazinsk: yes
+    Łazińsk: yes
   ludwigslust:
     # The colony of the Zagórów lordship's dismemberment (reference/
     # places.yml, added at the editor's word 2026-10-22). The three works
@@ -1507,14 +1496,8 @@ places:
     Vielun: yes
     Wieluń: yes
     # Guradze: a field near a place Wielun in a Latin charter, not shown to
-    # be the town. Kneifel (1964) names the town Wieluń three times (the
-    # parish of 1820, the diocese list, the cholera of 1873).
-    Wielun:
-      default: "no: a field near a place Wielun in a Latin charter quoted by Guradze; not shown to be the town"
-      except:
-        kneifel1964/102: "the town, the parish founded there in 1820"
-        kneifel1964/123: "the town, the parish of the diocese of Kalisch"
-        kneifel1964/165: "the town, the cholera of 1873"
+    # be the town. (Kneifel 1964 prints the town Wieluń, pp. 102, 123, 165.)
+    Wielun: "no: a field near a place Wielun in a Latin charter quoted by Guradze; not shown to be the town"
   wien: {Wien: yes}
   wieruszow:
     Wieruszów: "no: the village of Wieruszów in the commune of Gosławice by Konin (Breyer); not the town by Sokolniki of the edition's letters"
@@ -1582,16 +1565,6 @@ places:
     # (p. 87), the Zagórów estates, named in the same sentence as
     # "Zagórowie" — not the ruled-out Olędry above.
     zagórskich: yes
-    # Kneifel (1964) writes the name with the German umlaut for the first
-    # vowel: the town (p. 92, "die Städte Konin, Zagö-röw und Kolo" — the
-    # hyphen the print's line break; pp. 112, 123, 226) and the parish and
-    # its congregation (pp. 235, 256 "Zagorow").
-    Zagörow: yes
-    "Zagö-röw": yes
-    # p. 257, the 1938 statistics' total: "Seelenzahl im ganzen
-    # (einschließlich Zagöröw): 420 610" — the umlaut on both vowels here,
-    # the print's own form; the added page's one new spelling.
-    Zagöröw: yes
     # Werner (1904), p. 422: the German form without the horn, one of "die
     # Städte Peisern und Zagorowo" of the Hauländer country the parish lost
     # in 1817 - the town beside Peisern/Pyzdry.
