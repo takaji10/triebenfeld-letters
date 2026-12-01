@@ -134,25 +134,6 @@ changes a page until you rule:
   "Paris 18 Nov 1815" but ending "on 13 April" with no year (I. HA Rep. ...
   Nr. 12765, document 10). The page says "between 31 January and 13 April
   1816", taking the note's 13 April for 1816.
-- **The Prince's age.** Triebenfeld wrote in November 1814 that the Prince
-  was "nearly 66"; the reference works' birth date of 31 January 1746 makes
-  him 68. The edition keeps 1746.
-- **Paweł Prusimski's office.** The press of 1754 calls him chamberlain, the
-  decree of 1784 sub-chamberlain (subcamerarius), and one passage of its
-  English podskarbi (treasurer). The page says the King's chamberlain.
-- **Chełmski's loan.** The note of 1794 is for 12,000 ducats; Triebenfeld's
-  memorandum of 1815 says Prusimski pledged Trąbczyn to Chełmski for 36,000
-  ducats. The pages follow the note.
-- **The restoration of 1807.** The Governing Commission's resolution is of
-  21 July 1807; later documents give 5 June (Napoleon's decree for Wybicki,
-  extended to her) and 1 July. The pages follow 21 July.
-- **The sale of 1698.** Konin Gr.145 has Anna Bojanowska act for "her
-  brother Władysław"; the family pages have him as her son.
-- **Jezierski.** The documents' Xaver Jezierski is a canon of Włocławek;
-  Pachoński (1973) names a General Xavier Jezierski at Venice. Not shown to
-  be one man.
-- **Kościuszko's dates** (1746-1817) and **Lubecki's** (1778-1846) rest on
-  the reference works, not on the edition's documents or literature.
 - **Removed from Michalina Prusimska's documents**: the decree of 1784
   (Poznań Gr.1181), whose "Prusimska" are Katarzyna and Teresa of the
   earlier generations.
@@ -555,19 +536,6 @@ What rests on Claude's reading rather than a document's statement:
     2026-11-27).
   - **The Lidmanowski items** (added 2026-10-22; the three texts of
     Zdrowie 1912 and 1914 and the Jutrzenka digest of April 1913):
-    - **The Jutrzenka signature.** The digest names Dr. Lidmanowski in the
-      third person ("In the March issue of Zdrowie, Dr. Lidmanowski draws
-      attention...") and presents itself as the carrier of his Zdrowie
-      article of March 1913; the editor's file gives no signature. The
-      digitisation (mbc.cyfrowemazowsze.pl) was not reachable from the
-      working session, so the page could not be looked at: whether it is
-      signed by him, or anonymous, is the editor's to rule
-      (`newspapers/jutrzenka1913z8/notes.md`). Until ruled, the item's
-      `author:` stands empty.
-    - **Dr. Lidmanowski's dates** (30 March 1865, Słupca - 6 January 1943,
-      Zagórów) and the biography in his entry and the items' accounts rest
-      on the Polish Wikipedia's article and the literature it names (S.
-      Kumosa 1992), not on a register the edition holds. The editor's eye.
     - **The 1914 date of the housing survey** stands against the file's
       name ("1912-1913"): Polona's metadata, the issue's table of
       contents and the literature all give 1914, z. 6, pp. 432-440.
@@ -635,26 +603,7 @@ What rests on Claude's reading rather than a document's statement:
   /de/orte/zagorowo/), whose first source is the town's own presentation on
   its municipality's site (`zagorowpl20220614`: zagorow.pl, "Miasto i gmina
   Zagórów", the Wayback Machine's capture of 14 June 2022; shown whole, no
-  pictures — the editor's rulings of the day). On the editor:
-  - **The index of people and places over the sources.** The newspapers'
-    principle ("the people/places index should run over the items") says
-    the place sources' names should be run and ruled too; the first source
-    names Ląd, Pyzdry, Konin, Rzgów, Drzewce, Imielno, Wrąbczyn,
-    Kościołków, Grodziec, Kleczew, Golina and the Olędrzy. Not begun — say
-    whether to run it, and it follows the newspapers' machinery.
-  - **1869 or 1870.** The source contradicts itself on the year the town
-    lost its rights ("Lokalizacja miasta": 1870; "Historia": 1869); both
-    stand as printed (`places/zagorowo/zagorowpl20220614/notes.md`). Say
-    whether the edition records the difference anywhere beyond the notes.
-  - **The medieval dates as the page gives them.** Its prose dates the
-    confirmation naming Zagorowo to 10 XII 1262 and its caption to
-    10.XII.1261; the edition's Places page records "1261: Zagorowo" from
-    the KDW (the editor, 2026-10-16). The documents stand; said here so
-    the page's inconsistency is known. The page also mentions a
-    confirmation by Mieszko III the Old of 1145 and gives the king's
-    location act of 1407 whole — whether the 1407 act is among the KDW
-    entries the editor chose is not asserted
-    (`places/zagorowo/zagorowpl20220614/notes.md`).
+  pictures — the editor's rulings of the day).
 
 - **The cemeteries** (`cemeteries/`, planned 2026-10-26;
   `docs/CEMETERIES_PLAN.md`). The editor's survey of the ten Evangelical
@@ -986,12 +935,7 @@ read, translate and summarise.
   resolution ("z zachowaniem praw Im służących") stays out.
 
 - **The literature** (`literature/`, begun 2026-10-19;
-  `docs/LITERATURE_PLAN.md`). Waiting on the editor: Guradze's corrected
-  text and its page numbers (until then it is cut by chapter); the missing
-  mark of page 27 in the English of Paciorkowski. (Seidel's notes were in
-  the editor's files all along, as footnotes at the end, and are in the
-  edition; putting them on their printed pages waits on the editor's word
-  about the leak check, to-do t920.) Not looked into: the Materialien
+  `docs/LITERATURE_PLAN.md`). Not looked into: the Materialien
   (p. 135) lists Cölln's six corrections as "nos. 7, 10, 14, 18, 20 and
   28", but the one on Triebenfeld stands at his entry, numbered 16/38
   (`literature/materialien1861/notes.md`).
@@ -1013,15 +957,6 @@ read, translate and summarise.
     it is the same death, she died in 1796 or earlier, and Żychliński's year
     is wrong. **Settled by the rule of 2026-10-21**: the edition keeps to the
     dispatch. The link `zychlinski1891-maryanna` says so on the site.
-  - **Who held Trąbczyn, 1809 to 1879.** Żychliński (1891, pp. 221-222):
-    Michalina made her estates over to Stanisław in 1809; he passed Trąbczyn
-    to his son Mieczysław before 1845, and Włodzimierz bought it from
-    Mieczysław. The edition (era `wlodzimierz`, the bios of `prusimska` and
-    `miaczynski-wlodzimierz`) has Michalina hold it until 1851 and
-    Włodzimierz after her. **Proposal (2026-11-28, t931)**: the documents
-    show Michalina as owner in 1826 and 1828 (the 1860 summons) and the
-    claim against her in 1828-1832 (Nr. 12367), Włodzimierz by 1860; none
-    of 1833-1859 names the owner. Say that, with Żychliński's line as his.
   - **Włodzimierz's death**: 18 December 1879 in Żychliński (1891, p. 222),
     20 December in the editor's ruling of 2026-10-15. The editor's date
     stands until they say otherwise. A period witness has since come in:
@@ -1033,14 +968,8 @@ read, translate and summarise.
     of 1754 make the chamberlain the Starost's uncle, a generation lower.
     The edition follows the documents (settled by the rule of 2026-10-21).
   - **Claude's identifications, not yet accepted** (`literature/index.yml`):
-    the Wieniec
-    that Stanisław and Mieczysław Miączyński held (Żychliński 1891) is the
-    church estate by Brześć Kujawski the Prince was granted in 1797;
     Breyer's Świątniki (1938, p. 10) is the Ląd monastery's service village.
     Świątniki settled (the editor, 2026-11-28): the Świątniki by Zagórów.
-    Wieniec put to the editor with the documents' grounds (2026-11-28, t933):
-    the Prince's Wieniec of 1797 has the appurtenances Konty, Szedlemin,
-    Bątkowo and Karczyn by Brześć Kujawski (Oe 1 Bü 14525).
     Settled (the editor, 2026-10-20: "Paul Prusiński is indeed Paweł
     Prusimski"): Breyer's "Paul von Kolno-Prusiński", who founded Łazińsk
     Holland in 1746 (Breyer 1935, p. 41), is Paweł Prusimski the
@@ -1050,10 +979,6 @@ read, translate and summarise.
     Kolna Prusiński" and his wife Katarzyna z Rozdrażewskich, and the
     inspection of 1754 names her as Paweł Prusimski's widow
     (`literature/links.yml`, `breyer1935gaue-hollanders`).
-  - **K. G. von Weigel** of Hennersdorf, owner of the Zagórów estates from
-    1828 (Breyer 1938, p. 22): the same man as the edition's banker Carl
-    Ferdinand Weigel of Breslau, or of his family? The link
-    `breyer1938-weigel` says the question is open.
   - **The PSB's "Rep. ,7, C 14 M 1"** at Merseburg: perhaps the file the
     edition has as I. HA GR, Rep. 7 C, Nr. 1414; not certain.
   - **The years of the Złota księga's volumes**, 1885 (vol. 7) and 1891
@@ -1249,17 +1174,6 @@ read, translate and summarise.
     Minister Sobolewski is the Kingdom of Poland's minister secretary of
     state; the hand-made link to the Weigel compensation documents is to be
     made.
-  - **Karol Bogumił Weygel**, banker of Wrocław, who bought the Zagórów
-    estates at auction on 1 September 1827: the same man as Breyer's K. G.
-    von Weigel of Hennersdorf (the editor, 2026-11-27; they write the
-    initial "G[ottfried]", where Bogumił is usually the Polish form of
-    Gottlieb). Still open: whether he is the letters' Carl Ferdinand
-    Weigel or his son ("Weigel und Sohn"); the given names differ from Carl
-    Ferdinand's. **Claude's proposal (2026-11-28, to-do t932)**: the son,
-    Carl Gottlieb, who signs the Witów agreement of 26 April 1803 "im
-    Nahmen und als Compagnon seines Vaters Carl Ferdinand Weigel" (Oe 1 Bü
-    14526, doc. 2); the 1860 summons names the claimant of 1826 "Bogumił
-    Karol Wejgel". Ruled out in the index until the editor rules.
   **Janocki (1779)** (`janocki1779`, added and published 2026-10-21;
   `literature/janocki1779/notes.md`): the entry "Stanislaus Lochowski"
   (LXXVII, printed pp. 159-160) of the *Ianociana*, a sub-item attached to
@@ -2408,11 +2322,6 @@ The one finding that touches the edition:
 
 **Answered and applied 2026-11-21.** Still open:
 
-- **Czarna Góra**, the hill by Wrąbczynek ("folw. pod Czarną górą", Słownik
-  t. XIV, p. 16): the editor answered "unsure"; not added.
-- **Orliny**, "kol. nad strum. Białą, pow. koniński, gm. Rzgów, par.
-  Królików, 24 w. from Konin, 54 dm., 546 mk." (t. VII, p. 587): perhaps the
-  gazetteer's Orlina Duża, which has no entry of its own. Not added.
 - **Augustynów's inhabitants**: the gazetteer gives 358 (the corrected
   citation text of 2026-10-27, read on the page image); the converted text
   of the Słownik (t. XV, p. 51) reads 368. Left at 358; the page image
@@ -2430,9 +2339,7 @@ The one finding that touches the edition:
    Smoleniec; the Łukom estate's "Łoniewo" is very probably Łomowo.
    Section E (2026-11-21, at the editor's word) adds 64 places of the
    parishes of Rzgów, Pyzdry, Stawiszyn and Zbiersk and the gmina of
-   Grodziec. Open from it: the gazetteer's Orlina Duża and Czarnybród have
-   no Słownik entries; "Orliny, kol. nad strum. Białą, pow. koniński, gm.
-   Rzgów, par. Królików, 54 dm." (t. VII, p. 587) may be Orlina Duża.
+   Grodziec. Open from it: the gazetteer's Czarnybród has no Słownik entry.
 2. **An error in the gazetteer's Olchowo entry** (found 2026-11-21): its
    sentence "in gmina Kołki ... 141 houses and 776 inhabitants" (footnote 1,
    Słownik t. XVI, p. 405) belongs to Olejniki, the next entry on that page;
@@ -2459,20 +2366,15 @@ Read `units/ihagrrep7cnr421/notes.md` first.
    q9, 2026-11-21): the document stands under 19 March 1799, and the
    difference with its own chronology stays open (a copy misdated, or the
    suit brought again in 1799).
-3. **12,000 or 36,000 ducats.** Chełmski's petition and suit and Prusimski's
-   bond give the loan as 12,000 ducats; Triebenfeld's memorandum of 1815
-   (Oe 1 Bü 9454, 286 a) says Trąbczyn was pledged "an den v. Chełmski für
-   36000 Ducaten". The edition keeps each document's figure; the 1815 one is
-   later and second-hand.
-4. **The cabinet order on the insurgents' debts.** Its day stands as the
+3. **The cabinet order on the insurgents' debts.** Its day stands as the
    14th of September 1796 in Chełmski's petition, the 16th in Mondro's
    petition and in its copy (the editor, q8). The edition does not hold the
    order or the rescript of 17 September 1796.
-5. **The connection `chelmski-suit-against-hohenlohe`**: kept (the editor,
+4. **The connection `chelmski-suit-against-hohenlohe`**: kept (the editor,
    d3). Its notes do not equate Triebenfeld's "second
    instance" (March 1799) with Chełmski's judgment of revision: in Prussian
    procedure the revision was the third instance.
-6. **Person entries** (d1, d2, ruled 2026-11-21): Stanisław Chełmski is the
+5. **Person entries** (d1, d2, ruled 2026-11-21): Stanisław Chełmski is the
    Stanisław of the boundary decree of 1775 (the editor) and has his own
    entry and page, `stanislaw-chelmski`. Open, Claude's: that the Chełmski of
    Triebenfeld's letters 75, 102, 103 and of the memorandum of 1815 (Oe 1 Bü
@@ -2482,9 +2384,9 @@ Read `units/ihagrrep7cnr421/notes.md` first.
    son Franciszek Ksawery, the database a Franciszek Ksawery son of his
    brother Tomasz: both on his page. Mondro of 1799 is the Mondro of 1805
    (the editor); his name settled from his signature.
-7. **The glossary entry `fiscus`** (new, checked: false): to be read
+6. **The glossary entry `fiscus`** (new, checked: false): to be read
    against Krünitz when the dictionary hosts are reachable.
-8. **Zarobna** (read again 2026-11-22; a place of the register at the
+7. **Zarobna** (read again 2026-11-22; a place of the register at the
    editor's word): the bond reads "wśi Zaro[b?]¬ / ney". The last letter
    has the long s's stroke below the line (the blind reader: "Zaros-"); the
    other reader, the editor ("F[a/o]ro[b?]ney") and Nr. 12367's list of
@@ -2493,24 +2395,17 @@ Read `units/ihagrrep7cnr421/notes.md` first.
    after 1830 (the holding's notes list what was searched). "S. N." and
    "S. W." are plain and expanded. "Słuzący" for "Mazący": settled by the
    editor (2026-11-22).
-9. **The signatures**: under the official's note of 18 Oct. 1799, "Massow",
-   plain. The state handbook of 1799-1801 makes v. Massow the minister of
-   justice with the special department for South and New East Prussia
-   (`reference/sources/handbuch_1799_1801_justizdepartement.md`): Julius
-   Eberhard von Massow is very probably the signer (Claude). **For the
-   editor**: a person entry of his own (the name entry `massow` of the
-   letters of 1809-1810 does not say which Massow it is), and the
-   identification in the text as "Massow" or with a note. Under the decision
-   of 21 Oct. and on the slip of 23 Dec., "Willenz", read so by two readers
-   independently: in no volume of the handbook; by office the councillor for
-   South Prussian justice was v. Scheibler, whose name the letters do not
-   fit. Under the two drafts and the clerks' "v. [?]": unread.
-10. **Abbreviations**: the routine forms are expanded too (the editor,
+8. **The signatures**: under the decision of 21 Oct. and on the slip of
+   23 Dec., "Willenz", read so by two readers independently: in no volume
+   of the handbook; by office the councillor for South Prussian justice was
+   v. Scheibler, whose name the letters do not fit. Under the two drafts
+   and the clerks' "v. [?]": unread.
+9. **Abbreviations**: the routine forms are expanded too (the editor,
    2026-11-22); 176 in Nr. 421 (`intake/abbreviations.tsv`). Left as written,
    not being certain: "Resd.", "acc.", "qu:", "Gr.", "O.", "Ra.", "cop.",
    "instr.", "SüdPreußl.", "v. T. Ets.", "Gen. D. Etc." (the English "[...]"
    for "acc." and "Ra.").
-11. **The sweep's words read on the scans** (Oe 1 Bü 9454, two readers,
+10. **The sweep's words read on the scans** (Oe 1 Bü 9454, two readers,
    2026-11-22; `units/oe1bu9454/intake/scripts/four_words_2026_11_22.py`):
    39 "nach Königs: reisen" (Königsberg[?] in the English), 170 "die
    Kisten" (crates), 303 "Dem p Über" (a surname) - settled. Open: 21, "an
@@ -2533,9 +2428,6 @@ Read `units/ihagrrep7cnr3132/notes.md` first.
    the Jezierski entry and tag him in Nr. 3067 as well (done: "Jetzierski"
    among Goldbeck's fled ringleaders); keep the connections
    `prusimski-estates-three-donees` and `goldbeck-confiscation-stands`.
-   **Open: `prusimski-wife-italy`** (d2). The editor asked what the
-   decision means; it was explained in chat on 2026-11-20, and the
-   connection stays as built until they rule.
 2. **The reference**: given as "I. HA Rep. 7 C, Nr. 3132", written with GR,
    as Nr. 3067 (point 2 there).
 3. **Where Prusimski was in 1794, and when he died.** The ministers' report
@@ -2559,15 +2451,9 @@ Read `units/ihagrrep7cnr3132/notes.md` first.
    know. The one-f form "Bischofswerder" stands 40 times in the literature,
    unruled: the pattern takes it only in this report. Rule those hits (a
    pass of the literature index) if wanted.
-6. **Places not in the register**: Smiłowice (Kuyavia, Prusimski's estate
-   given to Bischofswerder) and Pawłów ("Pawlower Güter", given to Sanitz;
-   the form of the Sanitz entry, Nr. 3570 "Pawlow"). Jezierski's "Neustadt"
-   is a Nowe Miasto not identified, shut out of the register's Neustadt.
-   Add Smiłowice and Pawłów as places?
-7. **The insurgency era's ownership line** says "1794 to 1798"; this file
-   carries Prusimski's exile to 1803 (the timeline event of 10 May 1803 is in
-   that era). Change the span?
-8. **Context from outside the file** in the holding's page: Otto Karl
+6. **Places not in the register**: Jezierski's "Neustadt" is a Nowe Miasto
+   not identified, shut out of the register's Neustadt.
+7. **Context from outside the file** in the holding's page: Otto Karl
    Friedrich von Voss named as the minister for South Prussia (Claude's
    knowledge; the file has only "von Voss", "Et. Min.").
 

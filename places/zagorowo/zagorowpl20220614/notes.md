@@ -60,11 +60,35 @@ boxes each carry a photograph in the layout; most are illustration (the
 church, the market square, the park), and three carry content: the
 photograph of the document of 1240 in the box "Położenie", captioned by the
 page's own line "Fragment tekstu dokumentu z 30.IX.1240 roku.", the coat of
-arms in its two boxes, and the flag. Their places are marked "[Obraz]"
-(English "[Picture]"), the convention of the literature's figures. The
-caption of the 1240 photograph stands where the page puts it, after the
-paragraphs on the town's plan; the transcription places "[Obraz]" directly
-before the caption it belongs to, and this note records the placing.
+arms in its two boxes, and the flag. Until 2026-12-01 their places were
+marked "[Obraz]" (English "[Picture]"); at the editor's word of that day
+(to-do t051) the marks, the caption of the 1240 photograph and the three
+box headings that held only a picture ("Herb Zagórowa" twice, "Flaga
+Zagórowa") were taken out. The caption under the quoted fragment of 1261
+stands: it names the quotation, not a picture.
+
+**Dates the edition's documents contradict stand as "[...]"** (the editor,
+2026-12-01, to-do t052: the page is a secondary source, taken at face value
+only, and a statement clearly wrong by the documents is replaced). A Sonnet
+reader checked every dated statement against the edition's documents and
+Claude checked each it marked; three were replaced, in the Polish and the
+English alike:
+
+- "w dokumencie księcia Bolesława Pobożnego **z 10 XII 1262 r.**" (the box
+  "Położenie"): the confirmation is of 10 December 1261, at Sechowa (KDW
+  vol. 1 no. 393, the edition's `kdw` document 4); the page's own caption
+  gives 1261.
+- "Kolejny dokument – **z 1262 r.** – wymienia Zagórów" (the box
+  "Historia"): the same document, the same reason.
+- "**8 lipca Roku Pańskiego 1407**", the date under the location act: the
+  act is "Given at Niepołomice on the very day of St Elizabeth the widow,
+  in the year of the Lord 1407", 19 November 1407 (KDW vol. 5 no. 117, the
+  edition's `kdw` document 14).
+
+Everything else the page dates is either borne out by a document (1145 in
+the recital of KDW 4, 1240 in KDW 2, the grant of 1407 and its text in
+KDW 14) or spoken to by none (1418, 1445, 1655, 1686, 1790, 1793 and its
+figures, 1863, 1869/1870, 1919 and after), and stands as printed.
 
 **The print's slips stand, and are recorded here:**
 
@@ -104,20 +128,14 @@ before the caption it belongs to, and this note records the placing.
 
 **The page contradicts itself, and both readings stand:**
 
-- **1262 or 1261.** The prose of the box "Położenie" dates the confirmation
-  naming Zagorowo to **10 XII 1262**; the caption under the quoted fragment
-  dates it to **10.XII.1261** drawn up in Sechów. The edition's Places page
-  records "1261: Zagorowo" from the Kodeks Dyplomatyczny Wielkopolski (the
-  editor, 2026-10-16); where the page and the edition's documents differ,
-  the documents stand (the documents-first rule), and the page keeps both
-  its dates as printed.
+- **1262 or 1261.** The prose dated the confirmation naming Zagorowo to
+  1262, its caption to 10.XII.1261 at Sechów. The 1262s are replaced by
+  "[...]" (above); the caption stands.
 - **1869 or 1870.** The box "Lokalizacja miasta" has the Russian
   authorities depriving Zagórów of its town rights in **1870**; the box
-  "Historia" has the post-uprising repressions doing it in **1869**. The
-  literature of the Congress Kingdom dates the measure to 1869 (the ukaz
-  of 1 June 1869, in force 1870); the page's own two dates are both kept as
-  printed, and which the editor wants recorded where is open
-  (NEEDS_CONFIRMATION, "The places").
+  "Historia" has the post-uprising repressions doing it in **1869**. No
+  document of the edition speaks to it, so both stand as printed (the
+  editor, 2026-12-01: the page's dates taken at face value).
 - The paragraph of the box "Historia" on the coat of arms and the town's
   history is printed **twice**, word for word: in the box "Historia" and
   again under "Godła Zagórowa" on the last content page. Both stand.
@@ -138,10 +156,9 @@ International", and the page's „..." in "Orlik", "bycia w mieście",
 - **The medieval fragments match the edition's own documents' story.** The
   fragment quoted names "Zagorowo" among Marcinkowo, Jaroszyno, Gorzyza,
   Skokum and Oleszyno — the form the edition's Places page records from the
-  KDW for 1240 and 1261 ("1240: Zagorovo", "1261: Zagorowo"). The KDW
-  holding's entries run 1173 to 1440; whether the king's location act of
-  1407, which the page gives whole, is among the entries the editor chose
-  is not asserted here.
+  KDW for 1240 and 1261 ("1240: Zagorovo", "1261: Zagorowo"). The king's
+  location act of 1407, which the page gives whole in Polish, is the KDW's
+  vol. 5 no. 117, the edition's `kdw` document 14.
 - **The Olędrzy.** The box "Historia" names "potomkowie olędrów wyznania
   ewangelickiego osiedlonych w Puszczy Pyzdrskiej w XVIII w." among the
   town's interwar population — the settlers the edition's documents follow
@@ -150,9 +167,9 @@ International", and the page's „..." in "Orlik", "bycia w mieście",
   whose copy-book of privileges is APP 53/1455/0/2/21), Pyzdry, Konin,
   Lądek, Ujście, Grodziec (the forest district), Rzgów (the narrow-gauge
   railway's intended course), Drzewce, Wrąbczyn, Imielno, Kościołków,
-  Kleczew, Golina, Witaszyce, Myszaków. Whether the index of people and
-  places should run over the sources of the places section, as it runs over
-  the newspapers, is open (NEEDS_CONFIRMATION, "The places").
+  Kleczew, Golina, Witaszyce, Myszaków. The index of people and places runs
+  over the sources of the places section, as over the newspapers (the
+  editor, 2026-12-01, to-do t052).
 - **The narrow-gauge railway through Rzgów** (1947-1991, the plans to
   extend it to Konin) and **the Nadwarciański Landscape Park** touch the
   edition's ground only at the edges; recorded, not followed up.

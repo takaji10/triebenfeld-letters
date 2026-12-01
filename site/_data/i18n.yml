@@ -511,6 +511,8 @@ en:
   alt_clipping: Clipping of %s
   np_mentions: "In the newspapers: %d passages"
   np_mentions_one: "In the newspapers: one passage"
+  pl_mentions: "On the place pages: %d passages"
+  pl_mentions_one: "On the place pages: one passage"
   place_more: More about the place
   place_forms: Dated forms of the name
   place_on_places: The place in the index of places
@@ -527,7 +529,8 @@ en:
   cem_gid_note: "Numbers in brackets are the survey's genealogical identifiers."
   cem_sources_h2: Sources
   cem_read: Read about this cemetery
-  place_source_link: The page as the Wayback Machine archived it
+  place_source_link: Original source (Wayback Machine)
+  place_source_show: Show the text
   place_hint_en: "English translation by Claude."
   f_unit: Holding
   f_era: Era
@@ -550,6 +553,7 @@ en:
   refs_in_docs: "References in documents (%d)"
   refs_in_lit: "References in literature (%d)"
   refs_in_np: "References in newspapers (%d)"
+  refs_in_pl: "References on place pages (%d)"
   people_view_era: By era
   people_view_az: A–Z
   people_view_mentions: By mentions
@@ -1056,6 +1060,8 @@ de:
   alt_clipping: Ausschnitt aus %s
   np_mentions: "In den Zeitungen: %d Stellen"
   np_mentions_one: "In den Zeitungen: eine Stelle"
+  pl_mentions: "Auf den Ortsseiten: %d Stellen"
+  pl_mentions_one: "Auf den Ortsseiten: eine Stelle"
   place_more: Mehr über den Ort
   place_forms: Datierte Namensformen
   place_on_places: Der Ort im Verzeichnis der Orte
@@ -1072,7 +1078,8 @@ de:
   cem_gid_note: "Zahlen in Klammern sind die genealogischen Kennungen der Erhebung."
   cem_sources_h2: Quellen
   cem_read: Mehr über diesen Friedhof
-  place_source_link: Die Seite, wie das Wayback Machine sie archiviert hat
+  place_source_link: Originalquelle (Wayback Machine)
+  place_source_show: Den Text zeigen
   place_hint_en: "Englische Übersetzung von Claude."
   f_unit: Bestand
   f_era: Epoche
@@ -1095,6 +1102,7 @@ de:
   refs_in_docs: "Belege in Dokumenten (%d)"
   refs_in_lit: "Belege in der Literatur (%d)"
   refs_in_np: "Belege in Zeitungen (%d)"
+  refs_in_pl: "Belege auf Ortsseiten (%d)"
   people_view_era: Nach Epoche
   people_view_az: A–Z
   people_view_mentions: Nach Nennungen

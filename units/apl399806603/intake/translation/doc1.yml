@@ -140,7 +140,10 @@ pages:
     47,Zeer Kristiian,47,,,,,,,,,,,42,99,,
 
     48,Bandzert Morits,48,,,,,,,,,,,36,135,,'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   numbers: []
   flagged: []
 - page: 5
@@ -181,7 +184,13 @@ pages:
     64,Gerke Gotfrid,64,,,,,,,,,,,5,277,,
 
     65,Tselmer Mikhail,65,,,,,,,,,,,36,254,,'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
+  - de: Цельмера
+    en: Tselmera
+    kind: person
   numbers: []
   flagged: []
 - page: 6
@@ -222,7 +231,10 @@ pages:
     81,Sheinfish Vilgelm,81,,,,,,,,,,,54,218,,
 
     82,Rogatskii Stanislav,82,,,,,,,,,,,16,269,,'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   numbers: []
   flagged: []
 - page: 7

@@ -30,10 +30,12 @@ long_title: >-
   clogs, the tight town shoes of the women, the "American's" starched
   collar and celluloid tie, the newborn swaddled so it cannot sleep —
   carried in the Łódź educational fortnightly from Dr. Lidmanowski's
-  article in the March issue of the hygiene journal Zdrowie; whether the
-  Jutrzenka page itself is signed is open (NEEDS_CONFIRMATION)
+  article in the March issue of the hygiene journal Zdrowie; the page is
+  unsigned
 cite: Jutrzenka (1913)
-author: ""
+# The page carries no signature; the piece is attributed to Dr.
+# Lidmanowski at the editor's word (2026-12-01, to-do t053).
+author: Dr. Konstanty Lidmanowski
 year: 1913
 date_span: "1913"
 language: pl
@@ -71,41 +73,35 @@ english_by: >-
 # countryside's clothing. It speaks of Dr. Lidmanowski in the third person
 # — "In the March issue of Zdrowie, Dr. Lidmanowski draws attention to
 # various deficiencies of today's folk attire" — and presents itself as
-# the digest of his article; whether the page carries a signature is open,
-# the digitisation not reachable from the working session
-# (NEEDS_CONFIRMATION, "The newspapers"). Its facts are the doctor's
+# the digest of his article. The page is unsigned, and the editor attributes
+# it to him (2026-12-01). Its facts are the doctor's
 # observations of the people among whom the documents move.
 account_en: >-
-  A four-page piece, "Jak się ubiera nasz lud." ("How our people dress"), in
-  Jutrzenka, a fortnightly of general education printed in Łódź, year 3, no. 8
-  of 24 April 1913, pp. 7-10. It carries to the fortnightly's readers the
-  matter of an article that Dr. Konstanty Lidmanowski, the physician of
-  Zagórów, had published in the March issue of Zdrowie, the journal of the
-  Warsaw Hygiene Society, and it speaks of the doctor in the third person. It
-  tells how the people of the countryside dressed, by wealth from the farmhand
-  to the well-to-do farmer, from the linen shirt to the sheepskin coat and the
-  tight town shoes of the women, and what the doctor thought of it from the
-  standpoint of hygiene.
+  An unsigned digest in a Łódź popular-education fortnightly, summarizing an
+  article by Dr. Konstanty Lidmanowski, the physician of Zagórów, from the
+  March 1913 issue of the Warsaw hygiene journal Zdrowie and speaking of him
+  in the third person. It surveys rural clothing and hygiene across wealth
+  groups, from farmhands to prosperous farmers — linen shirts, sheepskin
+  coats, tight town shoes, and the dress brought back by migrants from Germany
+  and America.
 account_de: >-
-  Ein vierseitiger Beitrag, „Jak się ubiera nasz lud.“ („Wie sich unser Volk
-  kleidet“), in Jutrzenka, einer in Lodz gedruckten Halbmonatsschrift für
-  Allgemeinbildung, 3. Jahrgang, Nr. 8 vom 24. April 1913, S. 7-10. Er trägt
-  den Lesern den Inhalt eines Aufsatzes zu, den Dr. Konstanty Lidmanowski, der
-  Arzt von Zagórów, in der Märzausgabe von Zdrowie, der Zeitschrift der
-  Warschauer Hygienischen Gesellschaft, veröffentlicht hatte, und spricht von
-  dem Arzt in der dritten Person. Er erzählt, wie sich die Leute auf dem Land
-  kleideten, nach Vermögen vom Knecht bis zum wohlhabenden Bauern, vom
-  Leinenhemd bis zum Schafpelz und den engen städtischen Schuhen der Frauen,
-  und was der Arzt vom Standpunkt der Hygiene davon hielt.
+  Eine ungezeichnete Zusammenfassung in einer Lodzer Halbmonatsschrift für
+  Allgemeinbildung nach einem Aufsatz von Dr. Konstanty Lidmanowski, dem Arzt
+  von Zagórów, aus dem Märzheft 1913 der Warschauer Hygienezeitschrift Zdrowie,
+  die in der dritten Person von ihm spricht. Sie schildert Kleidung und
+  Hygiene auf dem Land nach Vermögensgruppen, vom Knecht bis zum wohlhabenden
+  Bauern — Leinenhemden, Schafpelze, enge städtische Schuhe und die von
+  Rückkehrern aus Deutschland und Amerika mitgebrachte Kleidung.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-
-  A piece in the Łódź fortnightly Jutrzenka of 1913 on how the rural people
-  dress, after an article by Dr. Konstanty Lidmanowski of Zagórów.
+  An unsigned digest in a Łódź educational fortnightly summarizing Dr.
+  Konstanty Lidmanowski of Zagórów's hygiene study of rural dress across
+  wealth groups.
 brief_de: >-
-  Ein Beitrag der Lodzer Halbmonatsschrift Jutrzenka von 1913 darüber, wie
-  sich das Landvolk kleidet, nach einem Aufsatz von Dr. Konstanty Lidmanowski
-  aus Zagórów.
+  Eine ungezeichnete Zusammenfassung in einer Lodzer Bildungszeitschrift nach
+  Dr. Konstanty Lidmanowskis (Zagórów) Hygienestudie über ländliche Kleidung
+  nach Vermögensgruppen.
 
 # A detailed summary of the contents, written from a reading of the whole
 # item (kept even though the item is shown whole: the summaries are what a

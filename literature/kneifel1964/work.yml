@@ -25,29 +25,20 @@ english_by: Claude
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  A history of the Evangelical-Augsburg (Lutheran) Church in Poland from the
-  Reformation to 1939 by the pastor Eduard Kneifel, born in 1896 at
-  Rosterschütz-Władysławów in the Kalisz land, which he wrote after his
-  library and manuscripts were lost in 1945 and published himself in 1964. Its
-  sixteen chapters run from the Reformation and the Protestant settlements of
-  the 17th and 18th centuries through the church under Prussia, in the Duchy
-  of Warsaw and in the Kingdom to the new Poland. Given here are the two
-  sections on colonisation and the pages that name Trąbczyn, Zagórów, Łazińsk
-  and the parishes and colonies around them, among them the founding of the
-  Łazińsk colony in 1746 by the Starost ("Paul von Kolno-Prusinski, Grundherr
-  von Trombezyn").
+  A general history of the Lutheran Church in Poland from the Reformation to
+  1939, written by a pastor from the Kalisz land after his library and
+  manuscripts were lost in 1945. The excerpt covers the two sections on
+  colonisation and the pages naming Trąbczyn, Zagórów, Łazińsk and surrounding
+  parishes and colonies, including the founding of Łazińsk in 1746 by the
+  Starost ("Paul von Kolno-Prusinski, Grundherr von Trombezyn").
 account_de: >-
-  Eine Geschichte der evangelisch-augsburgischen (lutherischen) Kirche in
-  Polen von der Reformation bis 1939 von dem Pastor Eduard Kneifel, geboren
-  1896 in Rosterschütz-Władysławów im Kalischer Land, geschrieben nach dem
-  Verlust seiner Bibliothek und Manuskripte 1945 und 1964 im Selbstverlag
-  erschienen. Ihre sechzehn Kapitel reichen von der Reformation und den
-  evangelischen Siedlungen des 17. und 18. Jahrhunderts über die Kirche unter
-  Preußen, im Herzogtum Warschau und im Königreich bis in das neue Polen.
-  Wiedergegeben sind die beiden Abschnitte über die Kolonisation und die
-  Seiten, die Trąbczyn, Zagórów, Łazińsk und die Gemeinden und Kolonien um sie
-  nennen, darunter die Gründung der Kolonie Lazinsk 1746 durch den Starosten
-  („Paul von Kolno-Prusinski, Grundherr von Trombezyn“).
+  Eine Gesamtdarstellung der lutherischen Kirche in Polen von der Reformation
+  bis 1939, verfasst von einem Pastor aus dem Kalischer Land nach dem Verlust
+  seiner Bibliothek und Manuskripte 1945. Der Auszug umfasst die beiden
+  Abschnitte über die Kolonisation und die Seiten, die Trąbczyn, Zagórów,
+  Łazińsk sowie die umliegenden Gemeinden und Kolonien nennen, darunter die
+  Gründung von Łazińsk 1746 durch den Starosten („Paul von Kolno-Prusinski,
+  Grundherr von Trombezyn“).
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

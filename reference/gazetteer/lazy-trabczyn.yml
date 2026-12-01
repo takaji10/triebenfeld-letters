@@ -13,7 +13,8 @@ location:
   lat: 52.125616
   lon: 17.947475
   check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Łazy, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^36] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^37] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^38] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^39] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^40] *Lase* (von Pfau 1770); *Lasy* (Trąbczyn 1790).
+text_en: Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^36] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^37] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^38] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^39] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^40] *Lase* (von Pfau 1770); *Lasy* (Trąbczyn 1790). In 1791 the table of the grain levy entered Łazy with 5 farming hearths; the Prussian register of about 1797 gives it 5 houses.[^41]
+additions_de: Im Jahr 1791 verzeichnete die Getreideabgaben-Tabelle Łazy mit 5 bäuerlichen Feuerstellen; das preußische Verzeichnis von etwa 1797 gibt 5 Häuser an.
 names:
 - form: Łazy
   year: null
@@ -78,5 +79,17 @@ footnotes:
     link: /documents/agad1169011745/1/#p1
     status: linked
   note: null
+- n: 41
+  text: APP 53/21/0/-/Pyzdry Gr.115, p. 543; AGAD 1/169/0/1/1745, entry 150
+  refs:
+  - source: pyzdry-gr115
+    locator: p. 543
+    link: /documents/app5321pyzdrygr115/1/
+    status: linked
+  - source: agad1745
+    locator: entry 150
+    link: /documents/agad1169011745/1/#p1
+    status: linked
+  note: Claude's addition
 review:
 - 'footnote: n=38 archive name differs from the edition (ADWł 85)'

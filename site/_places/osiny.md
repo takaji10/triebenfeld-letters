@@ -26,13 +26,15 @@ hits_docs_count: 18
 
 *Dated forms of the name:* *Osiny*; *Osynÿ* 1606 [^56]; *Ossyny* 1475 [^58]; *Ossini* 1579 [^58]; *Osin* 1981 [^58].
 
-Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* (von Pfau 1770), *Ossiny* (Perthées 1798). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58]
+Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* (von Pfau 1770), *Ossiny* (Perthées 1798). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59]
 
 [^56]: *Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 8/Image 342.
 
 [^57]: “Relationes [protocollon],” 1786, 164.
 
 [^58]: [Nazwy miejscowe Polski, t. 8, p. 178.]({% endraw %}{{ '/literature/nmpol/#p-c20' | relative_url }}{% raw %})
+
+[^59]: [APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754.]({% endraw %}{{ '/documents/app53170koningr136/1/#p4' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

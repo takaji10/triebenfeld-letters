@@ -511,6 +511,22 @@
   when_de: 1. Oktober 1798
   title_de: Szetlewek wird verkauft
   note_de: 'Der erste Verkauf: das Vorwerk Szetlewek bei Trąbczyn, 1.000 Morgen, geht an den Müller Samuel Lucke für 12.333 Taler, wovon 8.333 geradewegs an einen Gläubiger fallen, der das Vorwerk als Pfand innehatte.'
+- date: '1799-03-19'
+  when: 19 March 1799
+  era: hohenlohe
+  title: Stanisław Chełmski claims 12,000 ducats on Trąbczyn
+  note: Stanisław Chełmski of Łukom, who had lent Antoni Prusimski 12,000 ducats in gold in June 1794 against a pledge of Trąbczyn and its villages, had taken possession of the estate after Prusimski fled, only to lose it to the Prince of Hohenlohe-Ingelfingen. A copy of Chełmski's suit against Prusimski before the Government at Poznań is dated 19 March 1799 (though its own references to the Fiscus's eviction suit of December 1795 and to events of "this year" fit 1796); in October and December 1799 Chełmski petitioned the King to recover the 12,000 ducats from the Prussian Fiscus, and the King refused him.
+  sources:
+  - text: Chełmski's petition of October 1799
+    url: /documents/ihagrrep7cnr421/1/
+    text_de: Chełmskis Eingabe vom Oktober 1799
+  - text: copy of the suit and Prusimski's bond of 1794
+    url: /documents/ihagrrep7cnr421/6/
+    text_de: Abschrift der Klage und Prusimskis Verschreibung von 1794
+  kind: estate
+  when_de: 19. März 1799
+  title_de: Stanisław Chełmski fordert 12.000 Dukaten auf Trąbczyn
+  note_de: Stanisław Chełmski auf Łukom, der Antoni Prusimski im Juni 1794 12.000 Dukaten in Gold gegen eine Verpfändung von Trąbczyn und seinen Dörfern geliehen hatte, hatte nach Prusimskis Flucht das Gut in Besitz genommen, es aber an den Fürsten von Hohenlohe-Ingelfingen räumen müssen. Eine Abschrift von Chełmskis Klage gegen Prusimski vor der Regierung in Poznań ist auf den 19. März 1799 datiert (obwohl ihre eigenen Hinweise auf die Exmissionsklage des Fiskus vom Dezember 1795 und auf Vorgänge „dieses Jahres“ zu 1796 passen); im Oktober und Dezember 1799 bat Chełmski den König, die 12.000 Dukaten vom preußischen Fiskus einzutreiben, und der König wies ihn ab.
 - date: '1800-06-18'
   when: June 1800
   era: hohenlohe

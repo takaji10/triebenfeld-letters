@@ -355,7 +355,40 @@
    "doc_line": 70
   }
  ],
- "mentions_english": [],
+ "mentions_english": [
+  {
+   "entity": "zelmer",
+   "display": "Zelmer",
+   "kind": "person",
+   "surface_de": "Цельмеръ",
+   "surface_en": "Tselmer",
+   "page": 4
+  },
+  {
+   "entity": "zelmer",
+   "display": "Zelmer",
+   "kind": "person",
+   "surface_de": "Цельмеръ",
+   "surface_en": "Tselmer",
+   "page": 5
+  },
+  {
+   "entity": "zelmer",
+   "display": "Zelmer",
+   "kind": "person",
+   "surface_de": "Цельмера",
+   "surface_en": "Tselmera",
+   "page": 5
+  },
+  {
+   "entity": "zelmer",
+   "display": "Zelmer",
+   "kind": "person",
+   "surface_de": "Цельмеръ",
+   "surface_en": "Tselmer",
+   "page": 6
+  }
+ ],
  "place_canonical": "Słupca",
  "place_mentions": [
   {
@@ -423,16 +456,42 @@
   {
    "page": 4,
    "en": "31,Knafkus Vilg. — Gotl.,1,196\n32,heirs of Runge Voits. — Gotl.,5,135\n33,\"\"\" Runge Gotfr. — Krist. Sheinfish\",26,45\n34,Runge Mart.,2,115\n35,Kitke Kristiian — Adler Vilg.,6,46\n36,Fridenberg Kristof — Ed. [uncertain: Bromke],19,220\n37,Tselmer Gotf. — Shults Frid.,26,14\n38,Malinovskii Petr — + 7,5,277\n39,Khaupt Frants — Krist. son; + 2 Morgen,13,174\n40,Shvebs Kar. — Sam. Shtiltser,4,168\n41,Shtirtsenbekher Kar.,8,45\n42,heirs of Betke Kristiian.,8,192\n43,Kinast Mateush — Gotfr.,3,248\n44,Rash Frid. Ivan,53,196\n45,Bandzert Eman.,4,48",
+   "names": [
+    {
+     "de": "Цельмеръ",
+     "en": "Tselmer",
+     "kind": "person"
+    }
+   ],
    "html": "<div class=\"ledger-wrap\"><table class=\"ledger\">\n<thead><tr><th rowspan=\"1\" class=\"no\"></th><th rowspan=\"1\" class=\"name\">In pencil: the year 1875</th><th class=\"num\">Morgen</th><th class=\"num\">rods</th></tr></thead>\n<tbody><tr><td class=\"no\">31</td><td class=\"name\">Knafkus Vilg. — Gotl.</td><td class=\"num\">1</td><td class=\"num\">196</td></tr><tr><td class=\"no\">32</td><td class=\"name\">heirs of Runge Voits. — Gotl.</td><td class=\"num\">5</td><td class=\"num\">135</td></tr><tr><td class=\"no\">33</td><td class=\"name\">&quot; Runge Gotfr. — Krist. Sheinfish</td><td class=\"num\">26</td><td class=\"num\">45</td></tr><tr><td class=\"no\">34</td><td class=\"name\">Runge Mart.</td><td class=\"num\">2</td><td class=\"num\">115</td></tr><tr><td class=\"no\">35</td><td class=\"name\">Kitke Kristiian — Adler Vilg.</td><td class=\"num\">6</td><td class=\"num\">46</td></tr><tr><td class=\"no\">36</td><td class=\"name\">Fridenberg Kristof — Ed. [uncertain: Bromke]</td><td class=\"num\">19</td><td class=\"num\">220</td></tr><tr><td class=\"no\">37</td><td class=\"name\">Tselmer Gotf. — Shults Frid.</td><td class=\"num\">26</td><td class=\"num\">14</td></tr><tr><td class=\"no\">38</td><td class=\"name\">Malinovskii Petr — + 7</td><td class=\"num\">5</td><td class=\"num\">277</td></tr><tr><td class=\"no\">39</td><td class=\"name\">Khaupt Frants — Krist. son; + 2 Morgen</td><td class=\"num\">13</td><td class=\"num\">174</td></tr><tr><td class=\"no\">40</td><td class=\"name\">Shvebs Kar. — Sam. Shtiltser</td><td class=\"num\">4</td><td class=\"num\">168</td></tr><tr><td class=\"no\">41</td><td class=\"name\">Shtirtsenbekher Kar.</td><td class=\"num\">8</td><td class=\"num\">45</td></tr><tr><td class=\"no\">42</td><td class=\"name\">heirs of Betke Kristiian.</td><td class=\"num\">8</td><td class=\"num\">192</td></tr><tr><td class=\"no\">43</td><td class=\"name\">Kinast Mateush — Gotfr.</td><td class=\"num\">3</td><td class=\"num\">248</td></tr><tr><td class=\"no\">44</td><td class=\"name\">Rash Frid. Ivan</td><td class=\"num\">53</td><td class=\"num\">196</td></tr><tr><td class=\"no\">45</td><td class=\"name\">Bandzert Eman.</td><td class=\"num\">4</td><td class=\"num\">48</td></tr></tbody>\n</table></div>"
   },
   {
    "page": 5,
    "en": "46,Kun Gotfr.,38,66\n47,Zeer Krist. — Iv. Genke 29; [uncertain: Gep.] Zeer 13,42,99\n48,Bandzert Morits — Dan. Zeer,36,135\n49,Merts Avg.,33,93\n50,Tselmer Genr.,35,42\n51,Gebel Karl. — Kr. Girsh,14,105\n52,Shmigelskii Sam. — Kar. Kholm,14,13\n53,heirs of Tselmera Dan. — Avg. Shmigel,12,60\n54,Bitner Andr. — Vil. Kovalski,30,115\n55,Rytamer Anton. — Gotfr.,13,142\n56,Przhistanskii Ant.,5,59\n57,Bartel Karl. Liudv. — Vilg.,6,68\n58,Goske Voitsekh,16,147\n59,Gints Liudv. — 39-245,16,287\n60,Shtark Daniil,8,157",
+   "names": [
+    {
+     "de": "Цельмеръ",
+     "en": "Tselmer",
+     "kind": "person"
+    },
+    {
+     "de": "Цельмера",
+     "en": "Tselmera",
+     "kind": "person"
+    }
+   ],
    "html": "<div class=\"ledger-wrap\"><table class=\"ledger\">\n<thead><tr><th rowspan=\"1\" class=\"no\"></th><th rowspan=\"1\" class=\"name\">In pencil: the year 1875</th><th class=\"num\">Morgen</th><th class=\"num\">rods</th></tr></thead>\n<tbody><tr><td class=\"no\">46</td><td class=\"name\">Kun Gotfr.</td><td class=\"num\">38</td><td class=\"num\">66</td></tr><tr><td class=\"no\">47</td><td class=\"name\">Zeer Krist. — Iv. Genke 29; [uncertain: Gep.] Zeer 13</td><td class=\"num\">42</td><td class=\"num\">99</td></tr><tr><td class=\"no\">48</td><td class=\"name\">Bandzert Morits — Dan. Zeer</td><td class=\"num\">36</td><td class=\"num\">135</td></tr><tr><td class=\"no\">49</td><td class=\"name\">Merts Avg.</td><td class=\"num\">33</td><td class=\"num\">93</td></tr><tr><td class=\"no\">50</td><td class=\"name\">Tselmer Genr.</td><td class=\"num\">35</td><td class=\"num\">42</td></tr><tr><td class=\"no\">51</td><td class=\"name\">Gebel Karl. — Kr. Girsh</td><td class=\"num\">14</td><td class=\"num\">105</td></tr><tr><td class=\"no\">52</td><td class=\"name\">Shmigelskii Sam. — Kar. Kholm</td><td class=\"num\">14</td><td class=\"num\">13</td></tr><tr><td class=\"no\">53</td><td class=\"name\">heirs of Tselmera Dan. — Avg. Shmigel</td><td class=\"num\">12</td><td class=\"num\">60</td></tr><tr><td class=\"no\">54</td><td class=\"name\">Bitner Andr. — Vil. Kovalski</td><td class=\"num\">30</td><td class=\"num\">115</td></tr><tr><td class=\"no\">55</td><td class=\"name\">Rytamer Anton. — Gotfr.</td><td class=\"num\">13</td><td class=\"num\">142</td></tr><tr><td class=\"no\">56</td><td class=\"name\">Przhistanskii Ant.</td><td class=\"num\">5</td><td class=\"num\">59</td></tr><tr><td class=\"no\">57</td><td class=\"name\">Bartel Karl. Liudv. — Vilg.</td><td class=\"num\">6</td><td class=\"num\">68</td></tr><tr><td class=\"no\">58</td><td class=\"name\">Goske Voitsekh</td><td class=\"num\">16</td><td class=\"num\">147</td></tr><tr><td class=\"no\">59</td><td class=\"name\">Gints Liudv. — 39-245</td><td class=\"num\">16</td><td class=\"num\">287</td></tr><tr><td class=\"no\">60</td><td class=\"name\">Shtark Daniil</td><td class=\"num\">8</td><td class=\"num\">157</td></tr></tbody>\n</table></div>"
   },
   {
    "page": 6,
    "en": "61,Kinast Voits. — widow,52,94\n62,Kusman Gotl.,2,66\n63,heirs of Kinasta Voits. — Gotf.,15,192\n64,Gerke Gotfr.,5,277\n65,Tselmer Mikh. — Gotf.,36,254\n66,Shtark Avg. — widow,18,241\n67,Tselmer Avg.,22,227\n68,Lipelt Martsin — Genr. Runga,14,121\n69,Gotter Avg. — Kar. [uncertain: Pashka],19,64\n70,Morits Gotfr. — widow,54,292\n71,Obst Vilg. — 2 ×,5,272\n72,Reikh Kristiian,28,297\n73,Shvebs Ivan — Ern. [uncertain: Torno],12,221\n74,Khaupt Gotl. — Ferd. Shmekhel,8,124\n75,Khaupt Gotfr.,31,98",
+   "names": [
+    {
+     "de": "Цельмеръ",
+     "en": "Tselmer",
+     "kind": "person"
+    }
+   ],
    "html": "<div class=\"ledger-wrap\"><table class=\"ledger\">\n<thead><tr><th rowspan=\"1\" class=\"no\"></th><th rowspan=\"1\" class=\"name\">In pencil: the year 1875</th><th class=\"num\">Morgen</th><th class=\"num\">rods</th></tr></thead>\n<tbody><tr><td class=\"no\">61</td><td class=\"name\">Kinast Voits. — widow</td><td class=\"num\">52</td><td class=\"num\">94</td></tr><tr><td class=\"no\">62</td><td class=\"name\">Kusman Gotl.</td><td class=\"num\">2</td><td class=\"num\">66</td></tr><tr><td class=\"no\">63</td><td class=\"name\">heirs of Kinasta Voits. — Gotf.</td><td class=\"num\">15</td><td class=\"num\">192</td></tr><tr><td class=\"no\">64</td><td class=\"name\">Gerke Gotfr.</td><td class=\"num\">5</td><td class=\"num\">277</td></tr><tr><td class=\"no\">65</td><td class=\"name\">Tselmer Mikh. — Gotf.</td><td class=\"num\">36</td><td class=\"num\">254</td></tr><tr><td class=\"no\">66</td><td class=\"name\">Shtark Avg. — widow</td><td class=\"num\">18</td><td class=\"num\">241</td></tr><tr><td class=\"no\">67</td><td class=\"name\">Tselmer Avg.</td><td class=\"num\">22</td><td class=\"num\">227</td></tr><tr><td class=\"no\">68</td><td class=\"name\">Lipelt Martsin — Genr. Runga</td><td class=\"num\">14</td><td class=\"num\">121</td></tr><tr><td class=\"no\">69</td><td class=\"name\">Gotter Avg. — Kar. [uncertain: Pashka]</td><td class=\"num\">19</td><td class=\"num\">64</td></tr><tr><td class=\"no\">70</td><td class=\"name\">Morits Gotfr. — widow</td><td class=\"num\">54</td><td class=\"num\">292</td></tr><tr><td class=\"no\">71</td><td class=\"name\">Obst Vilg. — 2 ×</td><td class=\"num\">5</td><td class=\"num\">272</td></tr><tr><td class=\"no\">72</td><td class=\"name\">Reikh Kristiian</td><td class=\"num\">28</td><td class=\"num\">297</td></tr><tr><td class=\"no\">73</td><td class=\"name\">Shvebs Ivan — Ern. [uncertain: Torno]</td><td class=\"num\">12</td><td class=\"num\">221</td></tr><tr><td class=\"no\">74</td><td class=\"name\">Khaupt Gotl. — Ferd. Shmekhel</td><td class=\"num\">8</td><td class=\"num\">124</td></tr><tr><td class=\"no\">75</td><td class=\"name\">Khaupt Gotfr.</td><td class=\"num\">31</td><td class=\"num\">98</td></tr></tbody>\n</table></div>"
   },
   {

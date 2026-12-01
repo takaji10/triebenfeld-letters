@@ -1145,10 +1145,32 @@ people:
     tier: "Context-inferred, identity not pinned down"
     variants: []
   weigel:
-    display: "Weigel"
+    display: "Carl Ferdinand Weigel"
     # "Wejgel", "Wejgla" in the Polish summons of 1860 (APP 53/968/0/-/783).
     match: "Weigel|Wejg(?:el|la)"
+    # The father, the banker of Wrocław, and his firm "Weigel und Sohn". The
+    # son, Carl Gottlieb, has his own entry (the editor, 2026-12-01, to-do
+    # t932): the claim of 1826-1832 and the documents that tell it are his.
+    # The Witów cession of 1803 (signed by the son for the father) and the
+    # Prussian protest of 1827 (which recounts the father's cession of 1803)
+    # name both.
+    not_in: [iiihamdaiiinr12367-1, iiihamdaiiinr12367-2, iiihamdaiiinr12367-3,
+             iiihamdaiiinr12367-4, iiihamdaiiinr12367-5, iiihamdaiiinr12367-8,
+             iiihamdaiiinr12367-9, iiihamdaiiinr12367-10, agad118501169-1,
+             app539680783-1]
     tier: "Context-inferred"
+    variants: []
+  weigel-carl-gottlieb:
+    display: "Carl Gottlieb Weigel"
+    # Polish Karol Bogumił, "Bogumił Karol Wejgel" in the summons of 1860; the
+    # son and partner of Carl Ferdinand, who signs the Witów agreement of 1803
+    # "im Nahmen und als Compagnon seines Vaters" (Oe 1 Bü 14526, doc. 2).
+    match: "Weigel|Wejg(?:el|la)"
+    only_in: [oe1bu14526-2, iiihamdaiiinr12366-4, iiihamdaiiinr12367-1,
+              iiihamdaiiinr12367-2, iiihamdaiiinr12367-3, iiihamdaiiinr12367-4,
+              iiihamdaiiinr12367-5, iiihamdaiiinr12367-8, iiihamdaiiinr12367-9,
+              iiihamdaiiinr12367-10, agad118501169-1, app539680783-1]
+    tier: "Text-confirmed"
     variants: []
   winzingerode:
     display: "Winzingerode"
@@ -2092,7 +2114,7 @@ people:
     only_in: [ihagrrep7cnr3067-1, ihagrrep7cnr3132-1, ihagrrep7cnr3132-2, ihagrrep7cnr3132-3, ihagrrep7cnr3132-4, ihagrrep7cnr3132-5, ihagrrep7cnr3132-6, ihagrrep7cnr3132-7, ihagrrep7cnr3132-8, ihagrrep7cnr3132-9]
     tier: "Text-confirmed"
     variants: []
-    identity: "Xaver von Jezierski, canon of Włocławek ('Canonicus in Wraclawek') and parish priest at Neustadt, who took part in the Kuyavian rising of 1794 with Antoni Prusimski at Smiłowice, drafted its proclamations and sat on its security commission; his small property and his benefices were confiscated. In February 1797 Grand Chancellor Goldbeck named him, as \"Jetzierski\", among the chief ringleaders who had saved themselves by flight, so that only the property they left behind could be confiscated and no punishment made on their persons (I. HA GR, Rep. 7 C, Nr. 3067, document 1; the identification is the editor's). Living at Dresden, he petitioned with Prusimski in January 1803 to be allowed home, which the King granted on 10 May 1803 (I. HA GR, Rep. 7 C, Nr. 3132). Added 2026-11-20."
+    identity: "Xaver von Jezierski, canon of Włocławek ('Canonicus in Wraclawek') and parish priest at Neustadt, who took part in the Kuyavian rising of 1794 with Antoni Prusimski at Smiłowice, drafted its proclamations and sat on its security commission; his small property and his benefices were confiscated. In February 1797 Grand Chancellor Goldbeck named him, as \"Jetzierski\", among the chief ringleaders who had saved themselves by flight, so that only the property they left behind could be confiscated and no punishment made on their persons (I. HA GR, Rep. 7 C, Nr. 3067, document 1; the identification is the editor's). Pachoński (1973) names him among the Polish émigrés at Venice as General Xavier Jezierski (treated as one man at the editor's word, 2026-12-01, to-do t131). Living at Dresden, he petitioned with Prusimski in January 1803 to be allowed home, which the King granted on 10 May 1803 (I. HA GR, Rep. 7 C, Nr. 3132). Added 2026-11-20."
   # --- ADWł 85, the visitation of 1790-1791, added 2026-10-15 ----------------
   zurkowski:
     display: "Józef Zurkowski"
@@ -2312,13 +2334,14 @@ people:
     render: "Lidmanowski"
     match: 'Lidmanowsk\w*'
     # The doctor of Zagórów: named in the text of the Jutrzenka digest only
-    # ("dr. Lidmanowski", the English "Dr. Lidmanowski"). The two Zdrowie
+    # ("dr. Lidmanowski", the English "Dr. Lidmanowski"); the digest is
+    # unsigned and attributed to him (the editor, 2026-12-01). The two Zdrowie
     # articles are his by their issue's table of contents, which the items'
     # accounts cite; their transcription carries no signature.
     only_in: [jutrzenka1913z8-1]
     tier: "Text-confirmed"
     variants: []
-    identity: "Dr. Konstanty (Kwiryn Józef) Lidmanowski (30 March 1865, Słupca - 6 January 1943, Zagórów), physician: settled in Zagórów in 1893 and practised there to his death; founder of the town's volunteer fire brigade (1899), its loan-and-savings society (1901) and its Polish-language school (1906), and keeper of its hospital from 1910 (the Polish Wikipedia's article, with S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim, Zagórów 1992; the dates rest on the encyclopedia, NEEDS_CONFIRMATION). Zdrowie's table of contents styles him 'Dr. z Zagórowa'. The Newspapers carry two of his articles - on the rural dwellings (Zdrowie 1914) and on the nutrition of the people of the Słupca powiat (Zdrowie 1912) - and the Jutrzenka digest of April 1913 of his article on the folk attire, which names him in the third person; whether that page is signed is open (NEEDS_CONFIRMATION, 'The newspapers'). Added 2026-10-22."
+    identity: "Dr. Konstanty (Kwiryn Józef) Lidmanowski (30 March 1865, Słupca - 6 January 1943, Zagórów), physician: settled in Zagórów in 1893 and practised there to his death; founder of the town's volunteer fire brigade (1899), its loan-and-savings society (1901) and its Polish-language school (1906), and keeper of its hospital from 1910 (the Polish Wikipedia's article and the Encyklopedia Cyfrowa's, both after S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim, Zagórów 1992; the dates used as they stand, their source a footnote on his card: the editor, 2026-12-01). Zdrowie's table of contents styles him 'Dr. z Zagórowa'. The Newspapers carry two of his articles - on the rural dwellings (Zdrowie 1914) and on the nutrition of the people of the Słupca powiat (Zdrowie 1912) - and the Jutrzenka digest of April 1913 of his article on the folk attire, which names him in the third person, unsigned and attributed to him (the editor, 2026-12-01). Added 2026-10-22."
 
 # --- APP 53/20/0/-/Poznań Gr.1181 (added 2026-10-26) ---
 

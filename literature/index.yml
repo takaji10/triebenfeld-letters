@@ -55,14 +55,20 @@ patterns:
     # Rozdrażewskich Prusimską", "Katarzyny Prusimskiej" (the widow, 1754).
     prusimski: '(?<=Antoniemu )Prusimskiemu|(?<=Antoniego )Prusimskiego|(?<=Antonim )Prusimskim|(?<=Trąbczyn )Prusimskiego'
     prusimska-katarzyna: '(?<=Rozdrażewskich )Prusimsk(?:ich|ą)|(?<=Katarzyny )Prusimskiej'
-    # Karwowski (1900) spells the name of the banker of Wrocław "Weygel" (the
-    # letters spell "Weigel").
-    weigel: 'Weygel'
+    # Carl Gottlieb Weigel, the banker's son (the editor, 2026-12-01, to-do
+    # t932): Karwowski (1900) spells him "Weygel", Breyer (1938) "K. G. von
+    # Weigel", Kneifel (1937) "Karl Gottlieb Weigel". The edition's entry
+    # carries only_in, so the literature needs its own forms.
+    weigel-carl-gottlieb: 'Weygel|(?<=Gottlieb )Weigel|(?<=K\. G\. von )Weigel'
     # Rostworowski (1918) writes Michalina's married surname in the modern
     # genitive -kiej ("Dambskiej" p. 303, "Dąbskiej" p. 55), and p. 44 carries
     # the print's own bracket, "Dambski[ej]" — the edition's documents write
     # the -kiey forms, which its own pattern takes.
     prusimska: 'D[ąa]m?bskie[jy](?![a-zà-ÿ])|Dambski\[ej\]'
+    # Xaver Jezierski carries only_in in people.yml, so the literature needs
+    # its own form for Pachoński (1973), p. 119 ("le général Xavier Jezierski",
+    # treated as one man at the editor's word, 2026-12-01, to-do t131).
+    jezierski: 'Jezierski(?![a-zà-ÿ])'
   place:
     # The black register's list of the Prince's Konin estates: Materialien
     # p. 159 prints "Trombczyn", Feuerbrände 2-80 "Trobozyn" and "Szellewen".
@@ -175,7 +181,7 @@ people:
     Friedrich Wilhelms III.:
       default: yes
       except:
-        guradze1898/c08: "the title of a yearbook cited in a footnote, not the king acting"
+        guradze1898/307: "the title of a yearbook cited in a footnote, not the king acting"
     Friedrich Wilhelms des dritten: yes
   fuerst-august:
     Augustus: "no: Augustus II (Frost 2007), King of Poland and Elector of Saxony, caught by the pattern's bare \"f \" lookbehind (\"...support of Augustus II...\"); not Fürst August"
@@ -236,7 +242,7 @@ people:
     Haugwitz:
       default: yes
       except:
-        guradze1898/c06: "the intendant von Haugwitz of an earlier time, not the minister"
+        guradze1898/315: "the intendant von Haugwitz of an earlier time, not the minister"
   hawich:
     Habich: "no: the word Habicht, a hawk (Feuerbrände 2-102)"
   held:
@@ -625,13 +631,14 @@ people:
     Wedel: "no: the battalion Wedel in 1806"
   weigel:
     Weigel: "no: the brandy clerk Weigelt (Held p. 191), not the banker Weigel"
-    # Karwowski (1900): "Karol Bogumił Weygel, bankier wrocławski", who bought
-    # the Zagórów estates at auction on 1 September 1827. He is Breyer's
-    # K. G. von Weigel of Hennersdorf, owner of Zagórów from 1828 (the editor,
-    # 2026-11-27). Whether that man is the letters' Carl Ferdinand Weigel or
-    # his son ("Weigel und Sohn") is still not shown, and the given names
-    # differ from Carl Ferdinand's (docs/NEEDS_CONFIRMATION.md; to-do t923).
-    Weygel: "no: Karwowski's Karol Bogumił Weygel (Breyer's K. G. von Weigel), not shown to be the banker Carl Ferdinand Weigel or his son"
+  weigel-carl-gottlieb:
+    # Karwowski's "Karol Bogumił Weygel, bankier wrocławski", who bought the
+    # Zagórów estates at auction on 1 September 1827; Breyer's K. G. von
+    # Weigel of Hennersdorf, owner from 1828; Kneifel's lord of Kopojno, who
+    # died in 1836. The son and partner of Carl Ferdinand (the editor,
+    # 2026-12-01).
+    Weygel: yes
+    Weigel: yes
   werner:
     Werner: "no: the city president Werner at Breslau, and Olęders named Werner (Chodyła 2015); not the cabinet councillor of 1804"
   wybicki:
@@ -757,6 +764,11 @@ people:
     # church be handed to the Evangelicals — not the edition's Joannes
     # Jankowski de Łukom of the Konin court record.
     Jankowski: "no: Josef Jankowski, a Roman Catholic burgher of Peisern (Kneifel 1937); not Joannes Jankowski de Łukom of the Konin court record"
+  jezierski:
+    # Pachoński (1973), p. 119: "le général Xavier Jezierski" among the Polish
+    # émigrés at Venice; treated as one man with the canon Xaver Jezierski at
+    # the editor's word (2026-12-01, to-do t131).
+    Jezierski: yes
   kuester:
     # All the hits (Kneifel 1937, the STATISTIK blocks) are the office of
     # Küster, the sexton, in the buildings' rooms, the salary tables and the
@@ -1088,10 +1100,11 @@ places:
     Wieniec: yes
     Winiec: yes
     Winnica: "no: Winnica by Podgórz (Breyer 1938); not Wieniec"
-    # Claude's identification, not yet accepted by the editor: the Wieniec that
-    # Stanisław and then Mieczysław Miączyński held, named with Brzezie and
-    # Dobielewo (Żychliński 1891), is the church estate by Brześć Kujawski
-    # that the Prince was granted in 1797
+    # Claude's identification, accepted by the editor (2026-12-01, to-do
+    # t933): the Wieniec that Stanisław and then Mieczysław Miączyński held,
+    # named with Brzezie and Dobielewo (Żychliński 1891), is the church estate
+    # by Brześć Kujawski that the Prince was granted in 1797 (Oe 1 Bü 14525).
+    # How it came to the Miączyńskis no document shows.
     Wieńca: yes
     Wieńcu: yes
   wolica:
@@ -1110,7 +1123,7 @@ places:
       default: yes
       except:
         feuerbraende1807/3-24: "the Berlin bushel, a measure"
-        guradze1898/c07: "the Berlin bushel, a measure"
+        guradze1898/321: "the Berlin bushel, a measure"
     Berlinerblau: "no: Prussian blue, a pigment"
     Berlinern: yes
     Berlinsche: yes
@@ -1587,3 +1600,23 @@ places:
     # Botkowo und Winiec weit unter Wert wieder verkauft" — the lordship
     # among those the prince sold; the print's own spelling, the o for the a.
     Zogorowo: yes
+  pawlow:
+    # Antoni Prusimski's estate of Pawłowo (Pawłów) near Kiszkowo, later held
+    # by the Miączyńskis (Żychliński 1885, 1891; Łukasiewicz 1997). Added
+    # 2026-12-01 (to-do t111).
+    Pawłowa: yes
+    Pawłowie: yes
+    Pawłowo: yes
+    Pawłowskie: yes
+    Pawłowskiéj: yes
+    Pawłowski:
+      default: "no: surname Pawłowski (Kneifel 1937, Rusiński 1947), not the estate"
+      except:
+        zychlinski1891/221: "yes: 'klucz Pawłowski', the Pawłowo estate"
+    Pawlowka: "no: Piotrow und Pawlowka in Kalisz (Feuerbrände), not Pawłowo near Kiszkowo"
+    Pawlowo: "no: Piotrow und Pawlowo in Kalisz (Materialien), not Pawłowo near Kiszkowo"
+    Pawlowska: "no: Kalisch estate Pawlowska (Feuerbrände), not Pawłowo near Kiszkowo"
+    Pawłowska: "no: surname Wolnicz-Pawłowska (NMPol), not the estate"
+  smilowice:
+    # Antoni Prusimski's Kuyavian estate (Pachoński 1982). Added 2026-12-01 (t111).
+    Śmiłowicach: yes

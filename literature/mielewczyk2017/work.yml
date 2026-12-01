@@ -28,32 +28,23 @@ scan: "http://www.maphist.waw.pl/wp-content/uploads/2020/05/ZDK_21_041-057.pdf"
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  Wojciech Mielewczyk, a curator of the National Museum of Agriculture at
-  Szreniawa, traces the changes in the Polish countryside from the
-  mid-nineteenth century to the mid-twentieth on the large-scale village maps
-  of the museum's archive. He follows the enfranchisement and separation of
-  land in the Prussian partition and the Settlement Commission's parcellation
-  from 1886, the ukase of 1864 and the consolidation of plots in the Russian
-  partition, the parcellation of the great estates and the colonies founded on
-  them, and the land reform of the Second Republic. Fourteen maps are shown in
-  fragments, among them the map of the Trąbczyn estates of 1861 (fig. 4) with
-  the field of the enfranchised peasants, and page 48 names Kolonia Łazińskie
-  and Kolonia Huta on the parcelled estate. The English title and summary on
-  page 57 are the author's.
+  Using large-scale village maps from the Szreniawa museum archive, Mielewczyk
+  traces enfranchisement and land separation in the Prussian partition, the
+  Settlement Commission's parcellation from 1886, the 1864 ukase and plot
+  consolidation in the Russian partition, estate parcellation and new
+  colonies, and the land reform of the Second Republic. The article discusses
+  the 1861 map of the Trąbczyn estates (fig. 4), showing the field of the
+  enfranchised peasants, and page 48 names Kolonia Łazińskie and Kolonia Huta
+  on the parcelled estate.
 account_de: >-
-  Wojciech Mielewczyk, Kurator am Nationalmuseum für Landwirtschaft in
-  Szreniawa, verfolgt die Veränderungen des polnischen Dorfes von der Mitte
-  des 19. bis zur Mitte des 20. Jahrhunderts auf den großmaßstäblichen
-  Dorfkarten des Museumsarchivs. Er behandelt die Regulierung und Separation
-  in der preußischen Teilung und die Parzellierung der Ansiedlungskommission
-  seit 1886, den Ukas von 1864 und die Zusammenlegung der Parzellen in der
-  russischen Teilung, die Parzellierung der Großgüter und die auf ihnen
-  gegründeten Kolonien und die Landreform der Zweiten Republik. Vierzehn
-  Karten sind in Ausschnitten gezeigt, darunter die Karte der Güter von
-  Trąbczyn von 1861 (Abb. 4) mit dem Feld der regulierten Bauern, und Seite 48
-  nennt Kolonia Łazińskie und Kolonia Huta auf dem parzellierten Gut. Der
-  englische Titel und die Zusammenfassung auf Seite 57 sind die des
-  Verfassers.
+  Anhand großmaßstäblicher Dorfkarten aus dem Archiv des Museums in Szreniawa
+  verfolgt Mielewczyk die Regulierung und Separation in der preußischen
+  Teilung, die Parzellierung der Ansiedlungskommission seit 1886, den Ukas von
+  1864 und die Zusammenlegung der Parzellen in der russischen Teilung, die
+  Parzellierung der Großgüter und die neuen Kolonien sowie die Landreform der
+  Zweiten Republik. Der Aufsatz behandelt die Karte der Güter von Trąbczyn von
+  1861 (Abb. 4) mit dem Feld der regulierten Bauern, und Seite 48 nennt
+  Kolonia Łazińskie und Kolonia Huta auf dem parzellierten Gut.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

@@ -339,3 +339,16 @@ throughout. The raw folder moved to J: (Secret State Archives Prussian Cultural
 Heritage Foundation\I_HA_Rep_7_C_Nr_421); `holding.py` and unit.yml follow.
 Two paragraph rows left for review after this change (paragraphs.py).
 Massow gets no person entry (the editor).
+
+**Editor rulings (2026-12-01)**:
+- **Massow** (t114): no person entry, with the full-name connection recorded
+  next to Massow — EN: "Massow (very probably Julius Eberhard von Massow,
+  minister of justice for South Prussia)"; DE: "Massow (sehr wahrscheinlich
+  Julius Eberhard von Massow, Justizminister für Südpreußen)". (Massow is not
+  named in `about.md` or `about_de.md`, so the connection is recorded here.)
+- **Timeline and Hohenlohe era essay** (t112, t128): both built with the
+  documents' date (19 March 1799) and figure (12,000 ducats), with a
+  contextual note that the suit's own references fit 1796, and noting the
+  discrepancy with Triebenfeld's 1815 memorandum (36,000 ducats — the
+  government file is likely right, though the reason for Triebenfeld's figure
+  is unknown).

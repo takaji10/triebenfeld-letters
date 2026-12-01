@@ -5,9 +5,21 @@ person:
   - work: guradze1898
     cite: Guradze (1898)
     pages:
-    - key: c08
-      en: VI. Kapitel.
-      de: VI. Kapitel.
+    - key: '269'
+      en: p. 269
+      de: S. 269
+    - key: '270'
+      en: p. 270
+      de: S. 270
+    - key: '306'
+      en: p. 306
+      de: S. 306
+    - key: '308'
+      en: p. 308
+      de: S. 308
+    - key: '309'
+      en: p. 309
+      de: S. 309
   baildon:
   - work: ostensacken2001
     cite: Kraus (2001)
@@ -1192,9 +1204,9 @@ person:
   - work: guradze1898
     cite: Guradze (1898)
     pages:
-    - key: c07
-      en: V. Kapitel.
-      de: V. Kapitel.
+    - key: '324'
+      en: p. 324
+      de: S. 324
   - work: muszynska1947
     cite: Muszyńska-Zygmańska (1947)
     pages:
@@ -1327,6 +1339,13 @@ person:
     - key: '326'
       en: p. 326
       de: S. 326
+  jezierski:
+  - work: pachonski1973
+    cite: Pachoński (1973)
+    pages:
+    - key: '247'
+      en: p. 247
+      de: S. 247
   kircheisen:
   - work: ostensacken2001
     cite: Kraus (2001)
@@ -1785,9 +1804,12 @@ person:
   - work: guradze1898
     cite: Guradze (1898)
     pages:
-    - key: c08
-      en: VI. Kapitel.
-      de: VI. Kapitel.
+    - key: '325'
+      en: p. 325
+      de: S. 325
+    - key: '328'
+      en: p. 328
+      de: S. 328
   - work: kneifel1964
     cite: Kneifel (1964)
     pages:
@@ -2391,15 +2413,18 @@ person:
   - work: guradze1898
     cite: Guradze (1898)
     pages:
-    - key: c06
-      en: IV. Kapitel.
-      de: IV. Kapitel.
-    - key: c07
-      en: V. Kapitel.
-      de: V. Kapitel.
-    - key: c08
-      en: VI. Kapitel.
-      de: VI. Kapitel.
+    - key: '245'
+      en: p. 245
+      de: S. 245
+    - key: '306'
+      en: p. 306
+      de: S. 306
+    - key: '308'
+      en: p. 308
+      de: S. 308
+    - key: '321'
+      en: p. 321
+      de: S. 321
   - work: rusinski1947
     cite: Rusiński (1947)
     pages:
@@ -3080,6 +3105,25 @@ person:
     - key: '59'
       en: p. 59
       de: S. 59
+  weigel-carl-gottlieb:
+  - work: karwowski1900
+    cite: Karwowski (1900)
+    pages:
+    - key: '87'
+      en: p. 87
+      de: S. 87
+  - work: kneifel1937
+    cite: Kneifel (1937)
+    pages:
+    - key: '249'
+      en: p. 249
+      de: S. 249
+  - work: breyer1938
+    cite: Breyer (1938)
+    pages:
+    - key: '22'
+      en: p. 22
+      de: S. 22
   wichrowski:
   - work: rostworowski1918
     cite: Rostworowski (1918)
@@ -3290,9 +3334,9 @@ person:
   - work: guradze1898
     cite: Guradze (1898)
     pages:
-    - key: c08
-      en: VI. Kapitel.
-      de: VI. Kapitel.
+    - key: '333'
+      en: p. 333
+      de: S. 333
   - work: lukasiewicz1997
     cite: Łukasiewicz (1997)
     pages:
@@ -3969,9 +4013,9 @@ place:
   - work: guradze1898
     cite: Guradze (1898)
     pages:
-    - key: c06
-      en: IV. Kapitel.
-      de: IV. Kapitel.
+    - key: '314'
+      en: p. 314
+      de: S. 314
   - work: breyer1935gaue
     cite: Breyer (1935a)
     pages:
@@ -4247,9 +4291,15 @@ place:
   - work: guradze1898
     cite: Guradze (1898)
     pages:
-    - key: c07
-      en: V. Kapitel.
-      de: V. Kapitel.
+    - key: '317'
+      en: p. 317
+      de: S. 317
+    - key: '318'
+      en: p. 318
+      de: S. 318
+    - key: '323'
+      en: p. 323
+      de: S. 323
   pyzdry:
   - work: feuerbraende1807
     cite: Neue Feuerbrände (1807)

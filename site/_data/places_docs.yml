@@ -120,6 +120,10 @@ cygany:
   docs: 0
   span: ''
   letters: []
+czarna-gora:
+  docs: 0
+  span: ''
+  letters: []
 czarnybrod:
   docs: 0
   span: ''
@@ -11225,6 +11229,65 @@ paris:
     url: /documents/oe1bu9454/297/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+pawlow:
+  docs: 11
+  span: 1243–1827
+  letters:
+  - id: '3'
+    uid: kdw-3
+    url: /documents/kdw/3/
+    unit_label: Kodeks Dyplomatyczny Wielkopolski
+    n: 3
+  - id: '1'
+    uid: app53170koningr145-1
+    url: /documents/app53170koningr145/1/
+    unit_label: 53/17/0/-/Konin Gr.145
+    n: 6
+  - id: '1'
+    uid: app5320pozgr1181-1
+    url: /documents/app5320pozgr1181/1/
+    unit_label: 53/20/0/-/Poznań Gr.1181
+    n: 2
+  - id: '1'
+    uid: app53640kalisztab21-1
+    url: /documents/app53640kalisztab21/1/
+    unit_label: 53/64/0/-/Kalisz Tab.21
+    n: 3
+  - id: '2'
+    uid: adwl85-2
+    url: /documents/adwl85/2/
+    unit_label: ADWł 85
+    n: 1
+  - id: '39'
+    uid: oe1bu14525-39
+    url: /documents/oe1bu14525/39/
+    unit_label: Oe 1 Bü 14525
+    n: 1
+  - id: '1'
+    uid: ihagrrep7cnr3570-1
+    url: /documents/ihagrrep7cnr3570/1/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 3570
+    n: 3
+  - id: '5'
+    uid: ihagrrep7cnr3132-5
+    url: /documents/ihagrrep7cnr3132/5/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 3132
+    n: 1
+  - id: '2'
+    uid: agad11740273-2
+    url: /documents/agad11740273/2/
+    unit_label: AGAD 1/174/0/2/73
+    n: 1
+  - id: '1'
+    uid: iiihamdaiiinr12366-1
+    url: /documents/iiihamdaiiinr12366/1/
+    unit_label: III. HA MdA, III. Nr. 12366
+    n: 5
+  - id: '5'
+    uid: iiihamdaiiinr12366-5
+    url: /documents/iiihamdaiiinr12366/5/
+    unit_label: III. HA MdA, III. Nr. 12366
+    n: 1
 petersdorff:
   docs: 1
   span: '1810'
@@ -13084,6 +13147,15 @@ schlawenschitz:
     url: /documents/oe1bu9454/303/
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
+smilowice:
+  docs: 1
+  span: '1803'
+  letters:
+  - id: '5'
+    uid: ihagrrep7cnr3132-5
+    url: /documents/ihagrrep7cnr3132/5/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 3132
+    n: 3
 sommerfeld:
   docs: 6
   span: 1805–1816

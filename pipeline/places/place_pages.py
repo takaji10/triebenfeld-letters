@@ -312,14 +312,17 @@ def main():
                          f'<dd>{{{{ t["{lang_key}"] }}}}</dd></div>',
                          '</dl>',
                          '',
-                         '<div class="prose">',
-                         f'<p>{s["account_en"] if lang == "en" else s["account_de"]}</p>',
-                         '<p class="lit-caveat">{{ t.np_caveat }}</p>',
-                         (f'<p><a href="{s["source"]}" rel="noopener">'
+                         # The editor, 2026-12-01 (to-do t051): no account
+                         # and no caveat over the source, only the link to
+                         # it; the text itself collapsed, like the site's
+                         # other lists, and set as a quotation.
+                         (f'<p class="place-source-link"><a href="{s["source"]}" rel="noopener">'
                           f'{{{{ t.place_source_link }}}}</a></p>'
                           if s['source'] else '<!-- no source link -->'),
-                         '</div>',
                          '',
+                         '<details class="litlist place-text">',
+                         '<summary>{{ t.place_source_show }}</summary>',
+                         '<blockquote class="litlist-body source-quote">',
                          '{% raw %}']
                 if s['summary_only']:
                     body += ['<div class="np-summary" markdown="1">', '',
@@ -330,7 +333,8 @@ def main():
                     for lg, cls in (('en', 'lit-en'), (s['language'], 'lit-orig')):
                         body += [f'<div class="{cls}" lang="{lg}" markdown="1">', '',
                                  render(texts[lg]), '', '</div>']
-                body += ['{% endraw %}', '', '</section>', '']
+                body += ['{% endraw %}', '</blockquote>', '</details>', '',
+                         '</section>', '']
             # the documents that name the place (section 8: every page
             # carries them, the authored pages included)
             hit = named.get(slug) or {}

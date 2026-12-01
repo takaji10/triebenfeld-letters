@@ -53451,6 +53451,269 @@
   ]
  },
  {
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "count": 27,
+  "documents": [
+   "adwl85-2",
+   "agad11740273-2",
+   "app53170koningr145-1",
+   "app5320pozgr1181-1",
+   "app53640kalisztab21-1",
+   "ihagrrep7cnr3132-5",
+   "ihagrrep7cnr3570-1",
+   "iiihamdaiiinr12366-1",
+   "iiihamdaiiinr12366-5",
+   "kdw-3",
+   "oe1bu14525-39"
+  ],
+  "mentions": [
+   {
+    "uid": "kdw-3",
+    "surface": "Pawlowo",
+    "page": 1,
+    "page_id": "0003_a",
+    "scan": "",
+    "line": 21,
+    "doc_line": 4
+   },
+   {
+    "uid": "kdw-3",
+    "surface": "Pawlowo",
+    "page": 1,
+    "page_id": "0003_a",
+    "scan": "",
+    "line": 22,
+    "doc_line": 5
+   },
+   {
+    "uid": "kdw-3",
+    "surface": "Pawłowo",
+    "page": 1,
+    "page_id": "0003_a",
+    "scan": "",
+    "line": 22,
+    "doc_line": 5
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Pawłowskiego",
+    "page": 4,
+    "page_id": "0656_a2",
+    "scan": "APP_53_17_0_Konin_Gr_145_0656_a2-L1_04.jpg",
+    "line": 15,
+    "doc_line": 10
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Pawłowi",
+    "page": 10,
+    "page_id": "0659_a2",
+    "scan": "APP_53_17_0_Konin_Gr_145_0659_a2-L1_10.jpg",
+    "line": 35,
+    "doc_line": 24
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Pawłowski",
+    "page": 11,
+    "page_id": "0660_a1",
+    "scan": "APP_53_17_0_Konin_Gr_145_0660_a1-L1_11.jpg",
+    "line": 38,
+    "doc_line": 26
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Pawłowski",
+    "page": 22,
+    "page_id": "0665_a2",
+    "scan": "APP_53_17_0_Konin_Gr_145_0665_a2-L1_22.jpg",
+    "line": 72,
+    "doc_line": 49
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Pawłowskim",
+    "page": 96,
+    "page_id": "0702_a2",
+    "scan": "APP_53_17_0_Konin_Gr_145_0702_a2-L1_96.jpg",
+    "line": 334,
+    "doc_line": 237
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Pawłowskim",
+    "page": 106,
+    "page_id": "0707_a2",
+    "scan": "APP_53_17_0_Konin_Gr_145_0707_a2-L1_106.jpg",
+    "line": 385,
+    "doc_line": 278
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Pawłowa",
+    "page": 3,
+    "page_id": "0162_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
+    "line": 47,
+    "doc_line": 40
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Pawłowo",
+    "page": 8,
+    "page_id": "0164_b",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
+    "line": 62,
+    "doc_line": 45
+   },
+   {
+    "uid": "app53640kalisztab21-1",
+    "surface": "Pawłow",
+    "page": 4,
+    "page_id": "0008_a",
+    "scan": "APP_53_64_0_Kalisz_Tab_21_0008_a-L1_04.jpg",
+    "line": 126,
+    "doc_line": 114
+   },
+   {
+    "uid": "app53640kalisztab21-1",
+    "surface": "Pawłowek",
+    "page": 4,
+    "page_id": "0008_a",
+    "scan": "APP_53_64_0_Kalisz_Tab_21_0008_a-L1_04.jpg",
+    "line": 127,
+    "doc_line": 115
+   },
+   {
+    "uid": "app53640kalisztab21-1",
+    "surface": "Pawłowskiego",
+    "page": 6,
+    "page_id": "0009_a",
+    "scan": "APP_53_64_0_Kalisz_Tab_21_0009_a-L1_06.jpg",
+    "line": 181,
+    "doc_line": 167
+   },
+   {
+    "uid": "adwl85-2",
+    "surface": "Pawłowi",
+    "page": 26,
+    "page_id": "0045_a",
+    "scan": "ADWl_85_0045_a-L2_26.jpg",
+    "line": 264,
+    "doc_line": 120
+   },
+   {
+    "uid": "oe1bu14525-39",
+    "surface": "Pawlow",
+    "page": 2,
+    "page_id": "0146_a1",
+    "scan": "Oe_1_Bu_14525_0146_a1-L39_02.jpg",
+    "line": 3836,
+    "doc_line": 33
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Pawlow",
+    "page": 3,
+    "page_id": "0006_a",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
+    "line": 152,
+    "doc_line": 105
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Pawlower",
+    "page": 3,
+    "page_id": "0006_a",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
+    "line": 158,
+    "doc_line": 111
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Pawlow",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 228,
+    "doc_line": 180
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Pawlower",
+    "page": 2,
+    "page_id": "0009_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+    "line": 199,
+    "doc_line": 47
+   },
+   {
+    "uid": "agad11740273-2",
+    "surface": "Pawłowa",
+    "page": 1,
+    "page_id": "0006_a2",
+    "scan": "AGAD_1_174_0_2_73_0006_a2-L2_01.jpg",
+    "line": 8,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Pawłowo",
+    "page": 3,
+    "page_id": "0004_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0004_a1-L1_03.jpg",
+    "line": 21,
+    "doc_line": 14
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Pawłowo",
+    "page": 4,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0005_a2-L1_04.jpg",
+    "line": 32,
+    "doc_line": 24
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Pawłowo",
+    "page": 5,
+    "page_id": "0006_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0006_a1-L1_05.jpg",
+    "line": 40,
+    "doc_line": 31
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Pawłowo",
+    "page": 6,
+    "page_id": "0006_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0006_a2-L1_06.jpg",
+    "line": 47,
+    "doc_line": 37
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Pawłowo",
+    "page": 8,
+    "page_id": "0007_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0007_a2-L1_08.jpg",
+    "line": 60,
+    "doc_line": 48
+   },
+   {
+    "uid": "iiihamdaiiinr12366-5",
+    "surface": "Pawłowo",
+    "page": 12,
+    "page_id": "0023_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0023_a1-L5_12.jpg",
+    "line": 193,
+    "doc_line": 38
+   }
+  ]
+ },
+ {
   "entity": "stoki",
   "display": "Stoki (Stocki)",
   "count": 27,
@@ -62729,6 +62992,43 @@
     "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
     "line": 20518,
     "doc_line": 95
+   }
+  ]
+ },
+ {
+  "entity": "smilowice",
+  "display": "Smiłowice",
+  "count": 3,
+  "documents": [
+   "ihagrrep7cnr3132-5"
+  ],
+  "mentions": [
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Smilowicer",
+    "page": 1,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
+    "line": 166,
+    "doc_line": 15
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Smilowicer",
+    "page": 2,
+    "page_id": "0009_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+    "line": 201,
+    "doc_line": 49
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Smilowice",
+    "page": 2,
+    "page_id": "0009_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+    "line": 210,
+    "doc_line": 58
    }
   ]
  },

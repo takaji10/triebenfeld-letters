@@ -27,28 +27,24 @@ english_by: Claude
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  Teodor Żychliński's account of the Prusimski family, in his genealogy of
-  the Polish nobility (the Prusimskis also wrote themselves Ostroróg). It
-  gives the line that held Trąbczyn: Krzysztof, lord of Kolno, Kamionna and
-  Trąbczyn, with his four sons and three daughters. It names his son Stefan; Stefan's
-  only son Antoni, the Starost of Nieszczewice, and his wife Maryanna Dąmbska.
-  It names their only daughter Michalina, who married first Józef Dąmbski and then
-  Stanisław Miączyński and brought him Trąbczyn, "which her grandson, Count
-  Władysław Miączyński, holds today". Above them stand two earlier
-  generations, back to Paweł Apollo the chamberlain. Żychliński wrote from the
-  court books he cites and from what the families told him.
+  A genealogy of the Prusimski line (who also wrote themselves Ostroróg) that
+  held Trąbczyn, compiled from court books and family accounts. Tracing two
+  earlier generations back to the chamberlain Paweł Apollo, it follows
+  Krzysztof, lord of Kolno, Kamionna and Trąbczyn; his son Stefan; Stefan's
+  only son Antoni, Starost of Niszczewice, and his wife Maryanna Dąmbska; and
+  their only daughter Michalina, who married first Józef Dąmbski and then
+  Stanisław Miączyński, bringing him Trąbczyn, "which her grandson, Count
+  Władysław Miączyński, holds today".
 account_de: >-
-  Zwei Seiten aus Teodor Żychlińskis Genealogie des polnischen Adels, aus
-  seiner Darstellung der Familie Prusimski, die sich Ostroróg schrieb. Sie
-  geben die Linie, die Trąbczyn besaß: Krzysztof, Herr auf Kolno, Kamionna und
-  Trąbczyn, mit seinen vier Söhnen und drei Töchtern. Sie nennen seinen Sohn Stefan;
-  Stefans einzigen Sohn Antoni, den Starosten von Nieszczewice, und seine Frau
-  Maryanna Dąmbska. Sie nennen ihre einzige Tochter Michalina, die zuerst Józef
-  Dąmbski und dann Stanisław Miączyński heiratete und ihm Trąbczyn zubrachte,
-  „das heute ihr Enkel, Graf Władysław Miączyński, besitzt“. Darüber stehen
-  zwei frühere Generationen, bis zu Paweł Apollo, dem Kämmerer. Żychliński
-  schrieb aus den Gerichtsbüchern, die er anführt, und nach den Auskünften der
-  Familien.
+  Eine Genealogie der Linie Prusimski (die sich auch Ostroróg schrieb), die
+  Trąbczyn besaß, zusammengestellt aus Gerichtsbüchern und Auskünften der
+  Familien. Über zwei frühere Generationen bis zum Kämmerer Paweł Apollo
+  zurückgreifend, verfolgt sie Krzysztof, Herrn auf Kolno, Kamionna und
+  Trąbczyn, seinen Sohn Stefan, Stefans einzigen Sohn Antoni, Starost von
+  Niszczewice, und dessen Frau Maryanna Dąmbska sowie ihre einzige Tochter
+  Michalina, die zuerst Józef Dąmbski und dann Stanisław Miączyński heiratete
+  und ihm Trąbczyn zubrachte, „das heute ihr Enkel, Graf Władysław Miączyński,
+  besitzt“.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

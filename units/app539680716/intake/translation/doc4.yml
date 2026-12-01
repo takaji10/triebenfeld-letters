@@ -113,7 +113,10 @@ pages:
     44,Rash Frid. Ivan,53,196
 
     45,Bandzert Eman.,4,48'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   numbers: []
   flagged: []
 - page: 5
@@ -148,7 +151,13 @@ pages:
     59,Gints Liudv. — 39-245,16,287
 
     60,Shtark Daniil,8,157'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
+  - de: Цельмера
+    en: Tselmera
+    kind: person
   numbers: []
   flagged: []
 - page: 6
@@ -183,7 +192,10 @@ pages:
     74,Khaupt Gotl. — Ferd. Shmekhel,8,124
 
     75,Khaupt Gotfr.,31,98'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   numbers: []
   flagged: []
 - page: 7

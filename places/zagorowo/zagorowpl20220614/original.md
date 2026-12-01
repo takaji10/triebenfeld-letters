@@ -10,11 +10,11 @@
 # town's text and is not kept: the two instruction lines at the top
 # ("Przeciągnięcie otwiera koleją stronę", "Kliknięcie rozwija treść."), the
 # cover's flip label ("< Strona") and the "Strona główna" links on every
-# page's title row. The page's photographs are not carried (the editor,
-# 2026-10-22); their places are marked "[Obraz]" (English "[Picture]"), the
-# convention of the literature's figures — the photograph of the document of
-# 1240, which the caption below it names, and the coat of arms and the flag
-# in their own boxes.
+# page's title row. The page's photographs, the caption of the photograph
+# of 1240 and the headings of the boxes that held only a picture are not
+# carried (the editor, 2026-10-22 and 2026-12-01). Three dates the edition's
+# documents contradict stand as "[...]" (the editor, 2026-12-01); the notes
+# record what the page prints there.
 
 Miasto i gmina Zagórów
 
@@ -35,11 +35,7 @@ Trójkątny Mały Rynek to pamiątka po placu targowym dawnej osady. Zdobi go ba
 
 Za bramą z 1800 r. wznosi się kościół św. Piotra i Pawła. Istniał już zapewne w XIV w. Obecną późnobarokową budowlę wzniesiono w latach 1740-60. Wyposażenie wnętrza pochodzi z lat po połowie XVIII w., neobarokową polichromię wykonano w końcu XIX w. Po poprzedniej drewnianej świątyni pozostała kaplica z 1686 r. od południa. Na ścianach zewnętrznych widnieją tablice ku czci Tadeusza Kościuszki (z 1917 r.) i 57 parafian poległych w latach 1918-20. Przy kościele stoi nowoczesna dzwonnica.
 
-[Obraz]
-
-Fragment tekstu dokumentu z 30.IX.1240 roku.
-
-Później wzmiankowano o wsi Zagórów w potwierdzeniu nadania przez Mieszka III Starego Lądu dla Cystersów w 1145 r., w dokumencie księcia Bolesława Pobożnego z 10 XII 1262 r., na mocy którego klasztor otrzymał niezwykle bogate uposażenie w postaci okolicznych wsi.
+Później wzmiankowano o wsi Zagórów w potwierdzeniu nadania przez Mieszka III Starego Lądu dla Cystersów w 1145 r., w dokumencie księcia Bolesława Pobożnego [...], na mocy którego klasztor otrzymał niezwykle bogate uposażenie w postaci okolicznych wsi.
 
 "[...] Że zaś czas nie pozwala na zachowanie tego w takim stanie, w jakim powinno być zachowane, strzec sie należy, by to nie uległo zniszczeniu, dla przywileju pradzada naszego podniszczonego starością, niechaj stworzony będzie ten obyczaj prawy, dlatego my mając na uwadze pobożność prarodziców naszych, przyrzeczone dobra wraz z ludźmi potwierdzamy, biorąc w opiekę te same posiadłości w imię Polski, mianowicie: Marcinkowo, Jaroszyno, Gorzyza, Zagorowo, Skokum, Oleszyno. I z racji darowania przewinień, uwalniamy wszystkich mieszkańców wymienionych wsi, przypisanych, wolnych, najemników w zasięgu, ich władzy służących uwalniamy od wszelkich praw polskich i od zbiórek, które tak powolnym sie nazywa."
 
@@ -67,11 +63,11 @@ Na wieczną rzeczy pamiątkę, by wszystkie rozporządzenia i przywileje obracan
 
 Nając na względzie chwalebne i uczciwe życie, na stałą pobożność wielebnego ojca Bernarda opata wraz z braćmi klasztoru w Lądzie zakonu cysterskiego, biorąc pod uwagę te zasługi, pod uwagę naszego Majestatu, na pokorną prośbę opata wyżej wspomnianego klasztoru i pragnąc powiększyć dochody i pożytki klasztoru z wsi zwanej Zagórowo w ziemi wielkopolskiej, w powiecie konińskim położonej, dajemy i pozwalamy mocą niniejszego aktu władzę i możność utworzyć miasto po wieczne czasy. Dając i zezwalając temuż miastu Zagórowo wszystkie prawa cywilne, które posiadają inne miasta Państwa Naszego i, aby tym łatwiej to miasto Zagórowo mogło się rozwijać i stawać się znanym, przenosimy to miasto z prawa polskiego na prawo niemieckie, zwane magdeburskim, po wieczne czasy usuwając jednocześnie wszelkie prawa polskie, sposoby i zwyczaje, którymi to prawami, prawo niemieckiemagdeburskie mogłoby być wprowadzone w zamieszanie i jego wprowadzenie byłoby utrudnione. Wyjmujemy też i zwalniamy po wieczne czasy oswabadzamy burmistrza, obywateli i mieszkańców tego miasta spod wszelkiej jurysdykcji (sądów) i spod władzy wojewodów, kasztelanów, sędziów, podsądków i urzędników Królestwa Naszego i nie będą odpowiadać przed nimi, ani ich zastępcami tak w sprawach ważnych jak i mniej ważnych, ani też płacić nie będą kar, lecz jedynie stawać będą mieszczanie tego miasta przed swoim burmistrzem, jak i w dawnym czasie będzie burmistrz zaś przed opatem swoim. Gdyby zaś opat zaniedbywał się w czynieniu sprawiedliwości, wtedy zapozwany będzie przed Nas, albo przed Naszą Radę Generalną, jedynie przez pismo Nasze pod Naszą wydane pieczęcią i będzie odpowiadał nie inaczej w dochodzeniach jak tylko według prawa niemiecko-magdeburskiego. W sprawach zaś kryminalnych, kradzieżywielkich, przelania krwi, zabójstwa, pozbawienia członków, podpalania i innych nadzwyczajnych występkach pełną władzę dajemy burmistrzowi tego miasta, który podówczas będzie w granicach miasta, sądzenia, poprawiania, karania, skazywania na rózgi, postępowania, jak tego wymaga we wszystkich swoich punktach i warunkach prawo niemieckie, z zachowaniem jednak praw królewskich. Postanawiamy także. by w mieście tym Zagórowie, w środę każdego tygodnia odbywały się targi, po wieczne czasy, bez szkód jednak dla innych miast, w które to targi wszystkim i poszczególnym kupcom wolno jest jak i wszystkim innym swobodnie sprzedawać, kupować, zamieniać, wszelkie kupno sprawować, świadectwo czego dajemy przez zawieszenie pieczęci Naszej".
 
-8 lipca Roku Pańskiego 1407
+[...]
 
 ### Historia
 
-Nazwa miasta pochodzi od zagorzeć, zagór = miejsce po spaleniu, co może świadczyć o założeniu osady na wypalonym fragmencie Puszczy Pyzdrskiej. Pierwszy raz Zagorowo wymieniono w dokumencie z 1240 r., który dotyczył nadania dziesięcin klasztorowi w Lądzie. Kolejny dokument – z 1262 r. – wymienia Zagórów wśród dóbr cysterskich. Zakonnicy wystarały się w 1407 r. o przywilej Władysława Jagiełły na założenie miasta (miało ono obsługiwać pod względem gospodarczym okoliczne dobra wiejskie).
+Nazwa miasta pochodzi od zagorzeć, zagór = miejsce po spaleniu, co może świadczyć o założeniu osady na wypalonym fragmencie Puszczy Pyzdrskiej. Pierwszy raz Zagorowo wymieniono w dokumencie z 1240 r., który dotyczył nadania dziesięcin klasztorowi w Lądzie. Kolejny dokument – [...] – wymienia Zagórów wśród dóbr cysterskich. Zakonnicy wystarały się w 1407 r. o przywilej Władysława Jagiełły na założenie miasta (miało ono obsługiwać pod względem gospodarczym okoliczne dobra wiejskie).
 
 Herb Zagórowa, ukształtowany zapewne w późnym średniowieczu, przedstawia białą różę o pięciu płatkach na czerwonym polu. Miała być ona symbolem Najświętszej Marii Panny i wskazywać na związek z klasztorem Cystersów w Lądzie. Herb w obecnym kształcie został zatwierdzony uchwałą Rady Miejskiej 19 listopada 2004 r. Do faktycznej lokacji Zagórowa doszło w 1445 r., gdy mieszkańcy otrzymali 20 lat zwolnienia od różnych ciężarów. Mimo starań opatów miasto słabo się rozwijało (w 1579 r. mieszkało tu tylko 18 rzemieślników), a jeszcze w połowie XVI w. mieszczanie byli zwalniani z niektórych świadczeń. Po wojnach szwedzkich Zagórów podupadł, co dodatkowo spotęgował wielki pożar w 1790 r. W efekcie rozbiorów miasto znalazło się najpierw w 1793 r. w zaborze pruskim (liczyło wtedy 544 mieszkańców i 100 odbudowanych domów), a od 1815 r. leżało w granicach Cesarstwa Rosyjskiego. Nie rozwijało się, gdyż brak było dogodnych dróg i rynków zbytu dla towarów. W roku odbywało się sześć jarmarków. Pewien wpływ na gospodarkę Zagórowa i poziom życia jego mieszkańców miała niewielka odległość od granicy prusko-rosyjskiej i pośrednictwo w handlu między tymi państwami oraz udział w przemycie.
 
@@ -82,10 +78,6 @@ Róża biała symbolizowała cnotę, czystość, dziewictwo i pobożność, a ty
 Prawa miejskie przywróciły władze odrodzonej Polski w 1919 r. W okresie międzywojennym dzięki ożywieniu gospodarczemu rosło znaczenie rzemiosła, usług i handlu w gospodarce miasta, powiększała się liczba ludności (z 3715 osób w 1921 r. do 4389 w 1939 r.). Jedną piątą – jedną szóstą mieszkańców stanowiła ludność żydowska, mieszkali tu też potomkowie olędrów wyznania ewangelickiego osiedlonych w Puszczy Pyzdrskiej w XVIII w. Okupacja hitlerowska nie spowodowała większych zniszczeń, ale przyniosła wywiezienie części mieszkańców do Generalnego Gubernatorstwa i zagładę ludności żydowskiej (życie straciło około 570 Żydów i Polaków z Zagórowa). W mieście od wiosny 1940 do listopada 1941 r. działało getto dla ok. 2500 Żydów (miejscowych i przywiezionych z innych miejscowości, m.in. Kleczewa i Goliny), którzy potem zginęli w lasach koło Kleczewa. W sumie w okresie II wojny światowej Zagórów stracił jedną trzecią ludności – liczba mieszkańców spadła do 3054 w 1946 r.
 
 Okres Polski Ludowej nie przyniósł poprawy sytuacji gospodarczej. Podstawą utrzymania połowy mieszkańców było nadal rolnictwo, a zaludnienie wręcz spadało (w 1961 r. było to 2477 osób). Zagórów uzyskał za to połączenie kolejowe: nie było tutaj kolei normalnotorowej, ale w 1947 r. dotarła tu wąskotorówka z Witaszyc. Były zamiary przedłużenia jej przez Rzgów aż do Konina, ale z planów tych nic nie wyszło. Linia była czynna do 1991 r. i dwa lata później została rozebrana. Miasto włączone było do powiatu konińskiego, od 1956 r. – słupeckiego. W 1973 r. Zagórów stał się stolicą gminy zintegrowanej z miastem w jedną jednostkę administracyjną, którą dwa lata później włączono w granice województwa konińskiego. Od 1999 r. znajduje się ona w województwie wielkopolskim.
-
-### Herb Zagórowa
-
-[Obraz]
 
 ## Przyroda i rozwój Zagórowa.
 
@@ -125,10 +117,3 @@ Należy podkreślić, że ludność gminy Zagórów jest stosunkowo młoda. Spo�
 
 Herb Zagórowa, ukształtowany zapewne w późnym średniowieczu, przedstawia białą różę o pięciu płatkach na czerwonym polu. Miała być ona symbolem Najświętszej Marii Panny i wskazywać na związek z klasztorem Cystersów w Lądzie. Herb w obecnym kształcie został zatwierdzony uchwałą Rady Miejskiej 19 listopada 2004 r. Do faktycznej lokacji Zagórowa doszło w 1445 r., gdy mieszkańcy otrzymali 20 lat zwolnienia od różnych ciężarów. Mimo starań opatów miasto słabo się rozwijało (w 1579 r. mieszkało tu tylko 18 rzemieślników), a jeszcze w połowie XVI w. mieszczanie byli zwalniani z niektórych świadczeń. Po wojnach szwedzkich Zagórów podupadł, co dodatkowo spotęgował wielki pożar w 1790 r. W efekcie rozbiorów miasto znalazło się najpierw w 1793 r. w zaborze pruskim (liczyło wtedy 544 mieszkańców i 100 odbudowanych domów), a od 1815 r. leżało w granicach Cesarstwa Rosyjskiego. Nie rozwijało się, gdyż brak było dogodnych dróg i rynków zbytu dla towarów. W roku odbywało się sześć jarmarków. Pewien wpływ na gospodarkę Zagórowa i poziom życia jego mieszkańców miała niewielka odległość od granicy prusko-rosyjskiej i pośrednictwo w handlu między tymi państwami oraz udział w przemycie.
 
-### Herb Zagórowa
-
-[Obraz]
-
-### Flaga Zagórowa
-
-[Obraz]

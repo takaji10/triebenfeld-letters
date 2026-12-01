@@ -188,7 +188,12 @@ Kuyavia, Włocławek; "Neustadt" (Jezierski's parish) stays as written.
 ## Connections and the timeline
 
 Three cross-holding connections (spot sheet d2-d4; d3 and d4 kept by the
-editor, d2 open: they asked what it means, explained in chat 2026-11-20):
+editor, d2 open: they asked what it means, explained in chat 2026-11-20;
+on 2026-12-01 the editor ruled to keep `prusimski-wife-italy`, noting that
+Pachoński lists sources in his Prusimski biography without further detail on
+Prusimski's or his wife's death, and since Pachoński records activities by
+Prusimski after Venice, "outlived her only briefly" is best read as a couple
+of years):
 `prusimski-wife-italy` (1414-2, 12366-2), `prusimski-estates-three-donees`
 (agad11740273-2), `goldbeck-confiscation-stands` (3067-1). Timeline: "Prusimski
 allowed home", 10 May 1803, era `insurgency` (as the Venice event of the

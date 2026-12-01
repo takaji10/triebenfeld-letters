@@ -157,7 +157,13 @@ pages:
     69,August Gotter,,240,5,1840,3,1484,2,30,,777,11,1971
 
     70,Gottfried Moritz,,1416,17,498,6,780,5,1259,,2285,30,1438'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Zellmer
+    kind: person
+  - de: Цельмера
+    en: Zellmer
+    kind: person
   numbers: []
   flagged: []
 - page: 3

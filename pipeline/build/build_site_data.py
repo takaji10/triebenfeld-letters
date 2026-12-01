@@ -1164,7 +1164,7 @@ def main():
                 _b['life'] = 'documented ' + _span
             if _b.get('life') and not _b.get('life_de'):
                 _b['life_de'] = life_de(_b['life'])
-            for _k in ('life', 'life_de', 'bio', 'bio_de'):
+            for _k in ('life', 'life_de', 'bio', 'bio_de', 'life_note', 'life_note_de'):
                 if _b.get(_k):
                     f.write(f'  {_k}: {yaml_str(" ".join(str(_b[_k]).split()))}\n')
             f.write(span_line(ids))

@@ -1,0 +1,120 @@
+# The index rulings for the place sources (docs/PLACES_PLAN.md): which hits
+# of the edition's patterns for people and places stand, source by source and
+# spelling by spelling, as newspapers/index.yml rules the press items' hits
+# and literature/index.yml the books'.
+#
+# Every pair below was read before it was ruled (the editor's ruling of
+# 2026-12-01, to-do t052: "Run the people and places index" over the places
+# section; from review/places/mentions.md, made by places_index.py --sheet).
+# The one place source read: places/zagorowo/zagorowpl20220614 (the town and
+# commune's own presentation on zagorow.pl). Most spellings are ones already
+# ruled, for the same entity and the same or an equivalent form, in
+# newspapers/index.yml and literature/index.yml; a comment marks each ruling
+# that is not simply carried over.
+people:
+  kosciuszko:
+    # "Na ścianach zewnętrznych widnieją tablice ku czci Tadeusza Kościuszki
+    # (z 1917 r.)" - the memorial tablet on the parish church of Zagórów, the
+    # same man literature/index.yml rules "Kościuszki": yes for.
+    "Kościuszki": true
+
+places:
+  berlin:
+    # "Pradolina Warszawsko-Berlińska" (the Warsaw-Berlin ice-age valley) and
+    # literature/index.yml's Berlin bushel: neither names the city (Claude,
+    # 2026-12-01, over the sub-agent's proposed "yes").
+    "Berl": "no: the Warsaw-Berlin ice-age valley, a geological name, not the city"
+  drzewce:
+    # new: the genitive plural "Drzewiec", in a list of villages the new
+    # housing of Zagórów is growing toward ("w kierunku Wrąbczyna, Imielna,
+    # Kościołkowa i Drzewiec"); literature/index.yml has "Drzewce": yes for
+    # the nominative of the same village.
+    "Drzewiec": true
+  grodziec:
+    # "Nadleśnictwo Grodziec", the forest district of the Puszcza Pyzdrska:
+    # literature/index.yml rules "Grodziec": yes for the same village/estate.
+    "Grodziec": true
+  imielno:
+    # new: the genitive "Imielna", in the same list of villages as Drzewiec
+    # above; literature/index.yml has "Imielno": yes for the nominative.
+    "Imielna": true
+  kalisz:
+    # "w promieniu 40-60 km położone są większe miasta: Poznań, Kalisz,
+    # Konin..." - the town, among the region's larger towns;
+    # literature/index.yml rules "Kalisz": yes.
+    "Kalisz": true
+  konin:
+    # "traktu z Pyzdr do Konina" and "przez Rzgów aż do Konina" - the town;
+    # literature/index.yml rules "Konina": yes.
+    "Konina": true
+    # "większe miasta: Poznań, Kalisz, Konin..." - the town;
+    # literature/index.yml rules "Konin": yes.
+    "Konin": true
+    # new: the genitive masculine "Rozporządzeniem Wojewody Konińskiego" (the
+    # Voivode of Konin's Regulation establishing the Nadwarciański Landscape
+    # Park, 1995): the former Konin Voivodeship's adjective, formed from the
+    # town's name as "Konińska"/"Konińskiej" are (literature/index.yml, ruled
+    # yes for the Konin Depression/Valley); the same reasoning applies.
+    "Konińskiego": true
+    # "Doliny Konińskiej" and "Kotliny Konińskiej" - the Konin Depression;
+    # literature/index.yml rules "Konińskiej": yes.
+    "Konińskiej": true
+  lad:
+    # "okolicy Lądu, Lądka i Zagórowa" and "Droga ... od strony Lądu" - the
+    # abbey/village of Ląd; literature/index.yml rules "Lądu": yes.
+    "Lądu": true
+    # "klasztorze w Lądzie" and the quoted documents' "klasztoru w Lądzie" -
+    # the abbey of Ląd; literature/index.yml rules "Lądzie": yes.
+    "Lądzie": true
+    # "opat lądzki" - the abbot of Ląd; literature/index.yml rules
+    # "lądzkiemu": yes for the same adjective.
+    "lądzki": true
+  rzgow:
+    # "zamiary przedłużenia jej przez Rzgów aż do Konina" - the village;
+    # literature/index.yml rules "Rzgów": yes.
+    "Rzgów": true
+  skokum:
+    # The quoted 1261 confirmation's list of villages, "Marcinkowo,
+    # Jaroszyno, Gorzyza, Zagorowo, Skokum, Oleszyno"; literature/index.yml
+    # rules "Skokum": yes for the same spelling (Kneifel 1937).
+    "Skokum": true
+  wrabczyn:
+    # new: the genitive "Wrąbczyna", in the list of villages the new housing
+    # is growing toward: the old village (not the Prince's colony Kolonia
+    # Wrąbczyn), as literature/index.yml's default for "Wrąbczyn" is yes
+    # (the two passages it excepts are both about the colony by name,
+    # "kolonia Wrąbczyn"; this passage names no colony).
+    "Wrąbczyna": true
+  zagorowo:
+    # new: the medieval Latin spelling "Zagorowo" (without the acute accent),
+    # in the page's own quotation of the 1261 confirmation's list of
+    # villages ("Marcinkowo, Jaroszyno, Gorzyza, Zagorowo, Skokum,
+    # Oleszyno") and in the quoted 1407 location act ("temuż miastu
+    # Zagórowo"/"miasto Zagórowo"); literature/index.yml has "Zagorow" and
+    # "Zagórowo" (both yes) for close variants of the same medieval form.
+    "Zagorowo": true
+    # "temuż miastu Zagórowo"/"miasto Zagórowo mogło" (the 1407 location act,
+    # quoted) and "wsi zwanej Zagórowo" (the 1263/1407 passages); the town;
+    # literature/index.yml rules "Zagórowo": yes.
+    "Zagórowo": true
+    # "Układ urbanistyczny Zagórowa", "Herb Zagórowa" etc. - the town;
+    # literature/index.yml rules "Zagórowa": yes.
+    "Zagórowa": true
+    # "w mieście tym Zagórowie" and "W Zagórowie żyje się..." - the town;
+    # literature/index.yml rules "Zagórowie": yes.
+    "Zagórowie": true
+    "Zagórowskie":
+      # literature/index.yml rules "Zagórowskie" "no: the Zagórowskie
+      # Olędry ... not Zagórów itself", a different place (Stara Huta). Here
+      # the word is the adjective of "Zagórowskie tango", the signature piece
+      # of the town's own male choir "Quarta" - the town, not the Olędry.
+      default: "no: the Zagórowskie Olędry (Stara Huta), not Zagórów itself
+        (as literature/index.yml)"
+      except:
+        # new: "Zagórowskie tango", the choir's piece named for the town
+        # (its choir is "zagórowskiego chóru męskiego"), not the Olędry.
+        zagorowo/zagorowpl20220614: "yes: 'Zagórowskie tango', the town's
+          choir's piece, not the Zagórowskie Olędry"
+    # "Zagórów to miasto...", "Zagórów ma mieć wszystkie prawa..." etc. - the
+    # town; literature/index.yml rules "Zagórów": yes.
+    "Zagórów": true

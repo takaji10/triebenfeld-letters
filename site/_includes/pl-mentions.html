@@ -1,0 +1,27 @@
+{%- comment -%}
+  The place sources that name one person or estate
+  (docs/PLACES_PLAN.md; the editor, 2026-12-01, to-do t052).
+  include.works  site.data.places_mentions.person[slug] or .place[slug]:
+                 [{place, source, cite}], made by
+                 pipeline/places/places_index.py from the rulings in
+                 places/index.yml; every hit was read before it was ruled.
+
+  Like np-mentions.html, closed by default; unlike it, a place's page can
+  carry more than one source, so each entry links its own source's anchor
+  (#s-<source slug>) rather than the page alone. The label shown is the
+  source's own citation (cite, from source.yml), not a passage name: a
+  place source rarely needs one of its own, and the citation already says
+  what it is. Needs urls.html.
+{%- endcomment -%}
+{%- if include.works -%}
+{%- assign pl_n = include.works.size -%}
+{%- if include.heading -%}<{{ include.heading }} class="refs-h">{{ t.refs_in_pl | replace: '%d', pl_n }}</{{ include.heading }}>{%- endif -%}
+<details class="litlist">
+  <summary>{% if include.heading %}{{ t.doclist_show_short }}{% elsif pl_n == 1 %}{{ t.pl_mentions_one }}{% else %}{{ t.pl_mentions | replace: '%d', pl_n }}{% endif %}</summary>
+  <div class="litlist-body">
+  <p class="refs reflist">
+    {% for m in include.works %}<a href="{{ u_places | append: m.place | append: '/' | relative_url }}#s-{{ m.source }}">{{ m.cite }}</a>{% endfor %}
+  </p>
+  </div>
+</details>
+{%- endif -%}

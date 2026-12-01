@@ -1,0 +1,37 @@
+slug: czarna-gora
+heading: Czarna Góra
+register: null
+status: historical
+kind: hill
+kind_text: Hill
+location:
+  text: by Wrąbczynek
+  relation: near
+  relative_to: wrabczynek
+  belongs_to: null
+  precision: described
+  lat: null
+  lon: null
+text_en: >-
+  Hill by Wrąbczynek. The Słownik geograficzny mentions it in its entry for
+  Wrąbczynek, noting a folwark below Czarna Góra (*folw. pod Czarną górą*).[^1]
+additions_de: >-
+  Hügel bei Wrąbczynek. Das Słownik geograficzny erwähnt ihn im Eintrag zu
+  Wrąbczynek mit einem Vorwerk unterhalb der Czarna Góra („folw. pod Czarną
+  górą“).
+names:
+- form: Czarna Góra
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps: []
+footnotes:
+- n: 1
+  text: Słownik geograficzny, t. XIV, p. 16
+  refs:
+  - source: slownik
+    locator: t. XIV, p. 16
+    status: missing
+  note: Claude's addition
+review: []

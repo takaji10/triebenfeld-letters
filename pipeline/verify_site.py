@@ -343,8 +343,12 @@ def main():
                     fp = os.path.join(lit_dir, w['slug'], f"{q['key']}.{lg}.txt")
                     if not os.path.isfile(fp):
                         continue
+                    # A note line ("[^52]: ...") is left out: notes cite
+                    # titles that shown works carry (the editor, 2026-12-01,
+                    # to-do t920: Seidel's notes on their printed pages).
                     with io.open(fp, encoding='utf-8') as f:
-                        body = [ln.strip() for ln in f if not ln.startswith('#')]
+                        body = [ln.strip() for ln in f
+                                if not ln.startswith(('#', '[^'))]
                     longest = max(body, key=len, default='')
                     if len(longest) >= 120:
                         mid = len(longest) // 2

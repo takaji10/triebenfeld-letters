@@ -1395,3 +1395,6 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 .sitting-head .leaf-mark { margin-bottom: .2rem; }
 .sitting-note { font-family: var(--sans); font-size: .8em; font-style: italic; color: var(--ink-soft); }
 .sitting-head p.text-view { margin: .2em 0 0; }
+
+/* A person card's footnote on where the life dates come from (people_bios.yml, life_note). */
+.person .life-note { font-family: var(--sans); font-size: .78rem; color: var(--ink-faint); margin: .2rem 0 .4rem; }

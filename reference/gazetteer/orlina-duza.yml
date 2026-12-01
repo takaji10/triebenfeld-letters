@@ -12,17 +12,80 @@ location:
   precision: identified
   lat: 52.068855
   lon: 17.911626
-text_en: Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the
+text_en: >-
+  Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the
   largest of the cemeteries of the area, surrounded by a low stone wall, with many
   headstones well preserved and still standing, and a separate section for infants;
   a carved stone gravestone of the Jursch family names a birth of Gustav Jursch in
-  Pleschen (Pleszew) in 1797.
+  Pleschen (Pleszew) in 1797. Founded before or in 1784 on the Królików estate by
+  its owner Count Franciszek Stadnicki, starost of Ostrzeszów, through his agent
+  Józef Koźmiński, with Bogusław Krol (sołtys) and Michał Arent as locators; the
+  preliminary charter was issued at Królików on 5 May 1784. Twenty settlers came,
+  most with Polish and some with German names, Catholics and Lutherans; eighteen
+  held a whole huba and two half a huba, on 'the hubas beyond Otnie in the place
+  called Orla' and the Królików wood Orlina.[^1] A chapel beside the school still
+  stands, and the cemetery's wall is of bog iron ore.[^2] The Słownik geograficzny
+  records it under *Orliny* as a colony on the Biała stream, in gmina Rzgów,
+  parish of Królików, powiat koniński, 24 versts from Konin, with 54 houses and
+  546 inhabitants.[^3]
+additions_de: >-
+  Vor oder im Jahr 1784 auf dem Gut Królików von dessen Besitzer Graf Franciszek
+  Stadnicki, Starost von Ostrzeszów, durch seinen Bevollmächtigten Józef Koźmiński
+  mit Bogusław Krol (Schulze) und Michał Arent als Lokatoren gegründet; das
+  vorläufige Privileg wurde am 5. Mai 1784 in Królików ausgestellt. Es kamen
+  zwanzig Siedler, überwiegend mit polnischen und einige mit deutschen Namen,
+  Katholiken und Lutheraner; achtzehn besaßen eine ganze Hufe und zwei eine halbe
+  Hufe, auf „den Hufen jenseits von Otnie an dem Orla genannten Ort“ und im
+  Królikówer Wald Orlina. Eine Kapelle neben der Schule steht noch heute, und die
+  Mauer des Friedhofs besteht aus Raseneisenstein. Das Słownik geograficzny
+  verzeichnet den Ort unter „Orliny“ als Kolonie am Bach Biała, in der Gemeinde
+  Rzgów, Kirchspiel Królików, Kreis Konin, 24 Werst von Konin entfernt, mit 54
+  Häusern und 546 Einwohnern.
 names:
 - form: Orlina Duża
   year: null
   note: heading
   footnote: null
-aliases: []
+- form: Orliny
+  year: null
+  note: Słownik geograficzny
+  footnote: 3
+aliases:
+- Orliny
 maps: []
-footnotes: []
+footnotes:
+- n: 1
+  text: Chodyła 65, 84; APP, SAB 732
+  refs:
+  - source: chodyla2015
+    locator: p. 65
+    link: /literature/chodyla2015/#p-65
+    status: linked
+  - source: chodyla2015
+    locator: p. 84
+    link: /literature/chodyla2015/#p-84
+    status: linked
+  - source: app-sab-732
+    locator: preliminary charter of 5 May 1784 (copy)
+    status: missing
+  note: Claude's addition
+- n: 2
+  text: Chodyła 137-138
+  refs:
+  - source: chodyla2015
+    locator: p. 137
+    link: /literature/chodyla2015/#p-137
+    status: linked
+  - source: chodyla2015
+    locator: p. 138
+    link: /literature/chodyla2015/#p-138
+    status: linked
+  note: Claude's addition
+- n: 3
+  text: Słownik geograficzny, t. VII, p. 587
+  refs:
+  - source: slownik
+    locator: t. VII, p. 587
+    status: missing
+  note: Claude's addition
 review: []

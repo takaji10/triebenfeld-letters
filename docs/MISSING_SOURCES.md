@@ -67,6 +67,12 @@ script, and the footnotes that cite it become links.
 
 ## Cited by the gazetteer
 
+### AGAD, ASK XLVI, 116, p. 22: survey of the starosty of Pietrzyków, 1 September 1789
+
+Wanted: p. 22: survey of the starosty of Pietrzyków, 1 September 1789
+
+- p. 22 - Wrąbczynek, Wrąbczynkowskie Holendry
+
 ### APP 53/17/0/-/Konin Gr.120, Relationes [protocollon] 1785-1786
 
 In the edition: two entries (app53170koningr120); not leaves 161-167v
@@ -76,6 +82,22 @@ Wanted: leaves 161-167v: the challenge to the inheritance of Trąbczyn (1784), w
 - 161-167v - Szetlewek
 - 163v - Szetlewek
 - 164 - Osiny
+
+### APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v: 1776-1777 memorandum and 1781/1787 charter for Wrąbczynek and Wrąbczynkowskie Olędry
+
+Wanted: leaves 200-209v: 1776-1777 memorandum and 1781/1787 charter for Wrąbczynek and Wrąbczynkowskie Olędry
+
+- leaves 200-202 - Wrąbczynek
+- leaves 200-203 - Wrąbczynek, Wrąbczynkowskie Holendry
+- leaves 200-209v - Wrąbczynek, Wrąbczynkowskie Holendry
+
+### APP 53/21/0/-/Pyzdry Gr.115, Relationes [protocollon] 1791-1792: table of the grain levy (1791)
+
+In the edition: p. 543, parish of Trąbczyn (app5321pyzdrygr115); not leaf 543v
+
+Wanted: leaf 543v (Łukom, Łomów, Imielno, Myszaków in the 1791 grain-levy table)
+
+- leaf 543v - Imielno, Łomów, Łukom, Myszaków
 
 ### APP 53/6/0/-/17, Inscriptiones, relationes, decreta [inducta] 1589
 
@@ -90,6 +112,18 @@ Wanted: leaves 22-23v, 28-29 and 32v-35v: the Trąmpczyński suit over the mill 
 Wanted: the unit (named by the editor as further reading on Imielno)
 
 - unit 53/67/0/-/1 - Imielno
+
+### APP, SAB 732: unauthenticated copy of the 5 May 1784 preliminary charter of Orlina Duża
+
+Wanted: unauthenticated copy of the 5 May 1784 preliminary charter of Orlina Duża
+
+- preliminary charter of 5 May 1784 (copy) - Orlina Duża
+
+### Charter of Zbierskie Olędry, 16 December 1761 (cited in Chodyła 2015, p. 33, note 50)
+
+Wanted: charter of Zbierskie Olędry, 16 December 1761 (cited in Chodyła 2015, p. 33, note 50)
+
+- charter of 16 December 1761 - Zbiersk Kolonia
 
 ### Karol Perthées, "Geograficzno statystyczne opisanie parafiów Królestwa Polskiego w roku 1796"
 
@@ -192,7 +226,7 @@ Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text)
 
 - t. XI, p. 8 - Olchowo
 - t. XV, p. 8 - Adamierz
-- t. XIV, p. 16 - Kolonia Wrąbczyn, Wrąbczyn
+- t. XIV, p. 16 - Czarna Góra, Kolonia Wrąbczyn, Wrąbczyn
 - t. XV, p. 51, sub 2 - Augustynów
 - t. XIV, p. 98 - Wymysłów
 - "Pietrzyków", p. 119 - Wrąbczynkowskie Holendry
@@ -221,6 +255,7 @@ Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text)
 - t. IV, p. 484 - Koszelewska Łąka
 - t. XIV, p. 516 - Zbiersk Kolonia
 - t. XVI, p. 530 - Pyzdry
+- t. VII, p. 587 - Orlina Duża
 - "Siergiejewo", p. 588 - Wincentowo
 - t. XII, p. 623 - Tumidaj
 - t. XVI, p. 653 - Tarszewo

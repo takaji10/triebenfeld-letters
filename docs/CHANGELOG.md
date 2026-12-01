@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 Full history of decisions and corrections applied to the corpus, database, and reports. `NEEDS_CONFIRMATION.md` tracks only what's still open â€” this is the record of everything already settled.
 
@@ -6665,3 +6665,42 @@ sources-icon.html`).
 ## 2026-12-01 - Konin Gr.118: "ott~" is "ol[im]"
 
 - 21 places of document 24 expanded at the editor's word (t946), each seen on the scan; the English of documents 14 and 24 corrected where it still carried marks of doubt (document 14: Teresa Bogdańska is the successor of the late Katarzyna Prusimska and of the late Molska).
+
+## 2026-11-30 - Guradze (1898): the German read against the print and paged
+
+- The editor's text of Guradze's *Der Bauer in Posen* is the version printed in the *Zeitschrift der Historischen Gesellschaft für die Provinz Posen* XIII (1898), pp. 243-339, not the Halle dissertation that archive.org's copy holds (another title, preface and pages). Read page by page against the University of Toronto's scan of the volume (archive.org, `zeitschrift1314histuoft`) at the editor's word: 119 corrections of the OCR, the print's "A." and "B.", its "ꝛc.", the Polajewo table of pp. 323-324 and a lost note (171a) restored; the print's own slips kept and listed. Every page carries its `[p. N]` mark and every note stands on its page.
+- The English's notes were copies of the German ones, numbered on their own: they now take the German numbers, three translator's queries dropped. The English of chapter I is paged and put right where it got the German wrong; the rest waits for the editor's word (translations later), and the site keeps cutting the work by chapter until then.
+- Made by `literature/guradze1898/intake/build.py` from the editor's two files, kept unchanged, and the lists beside it. TODO t032 now asks for the English.
+
+## 2026-12-01 - Guradze (1898): the English completed and the work cut by page
+
+- Pp. 258-300 of the editor's English (most of chapters II and III) were the German left untranslated. At the editor's word they were translated by Sonnet sub-agents in six batches, each reviewed by another against the German, and Claude settled the terms (`intake/translation/`).
+- The English of chapters II to VI was read against the corrected German by Sonnet chapter readers; Claude checked their 83 rows of corrections and page starts before they went in. Both languages now carry `[p. N]` marks, and the site shows the work page by page (pp. 243-339). The index exceptions and the link `guradze1898-emancipation` moved to page keys (p. 325). TODO t032 closed.
+
+## 2026-12-01 - The editor's to-do answers of 2026-12-01
+
+- Konin Gr.119: "JM" before Prusimski's name is Illustris Magnificus; the English of docs 1-8 reads "the Illustrious Right Honourable" (rule `jm-illustris-magnificus` in reference/english_forms.yml; t906).
+- Trąbczyn 1807-1879: the era page, its data and Włodzimierz Miączyński's bio say what the documents show (Michalina from 1807 to at least 1832, Włodzimierz by 1860), with Żychliński's line given as his; the estate tree no longer ends Michalina's holding in 1851 (t931). The Miączyńskis' Wieniec is the Prince's of 1797 by Brześć Kujawski (t933).
+- Weigel: a second person entry, Carl Gottlieb Weigel (Karol Bogumił), the banker's son and partner: the claim of 1826-1832, the 1834 report and the 1860 summons are his, the Witów cession of 1803 and the protest of 1827 name both; Karwowski's Weygel, Breyer's K. G. von Weigel and Kneifel's Karl Gottlieb ruled to him (t932, t923).
+- Seidel (2018): the 168 notes moved onto their printed pages 257-266; verify_site.py's hidden-text check leaves note lines out (t920).
+- Paciorkowski (1776): the [p. 27] mark of the English put on its own line (t033).
+- Zagórów's place source: no account or AI caveat on the page, the link "Original source (Wayback Machine)", the text collapsed and set as a quotation, the picture marks and captions removed (t051); three dates the KDW contradicts replaced by "[...]", and the index of people and places run over the place sources (t052).
+- No timeline event for the Szetlewicz entry (t085). The Jutrzenka digest's address found for the editor's check (t053); Lidmanowski's dates looked for on the internet, not confirmed by a register (t054).
+- The Jutrzenka digest of April 1913 is unsigned and attributed to Dr. Konstanty Lidmanowski (the editor looked at the page; t053). His card on the People page gives his dates, 1865-1943, as they stand, with their source as a footnote (a new `life_note` field in reference/people_bios.yml; t054).
+- Chodyła (2015) place facts (t090): items 1-16 of docs/CHODYLA_ADDITIONS.md added to 17 gazetteer entries with German translations and footnotes marked as Claude's additions (primary documents cited first; Wąsicki 1953 p. 165 cited directly for Lisewska Kolonia); five missing sources added to docs/MISSING_SOURCES.md.
+- Holding page headings (t094): site/_layouts/unit.html now renders full_title directly as the heading instead of the shortened [...] card_title with a duplicated full_title line underneath.
+- Literature, newspaper and place descriptions (t095): tightened account_en/de and brief_en/de across 42 literature works, all 12 newspaper items, and places/zagorowo/place.yml to cut header repetition, physical description, and method talk (t093 also marked done by the editor).
+- Third batch of to-do answers (2026-12-01):
+  - Zero-mention documents (t097): ruled all 29 documents into reference/zero_mention_rulings.json (0 unruled).
+  - Zelmer name marks (t098): added 17 names: marks (covering all 28 original mentions across 7 documents in app53150kaliszgr414, app539680783, app539680669, apl399806603 and app539680716) in session without a paid run.
+  - Nr. 421 & Chełmski's loan (t112, t128, t114): added 1799-03-19 timeline event and Hohenlohe era paragraphs (EN/DE) with the 12,000-ducat figure, contextual note on 1796, and discrepancy with Triebenfeld's 36,000 ducats (also noted on Chełmski's bio/genealogy); Massow gets no person entry and his full-name connection (Julius Eberhard von Massow) is recorded in units/ihagrrep7cnr421/notes.md (Oe 1 Bü 9454 scan words split to t946).
+  - Nr. 3132 & Jezierski (t110, t111, t131): kept prusimski-wife-italy with editor's context note; added Smiłowice and Pawłów to reference/places.yml (remaining Nr. 3132 points split to t945); treated Pachoński (1973)'s General Xavier Jezierski as one man with Canon Xaver Jezierski.
+  - Gazetteer (t117): merged Orliny (Słownik t. VII, p. 587) into orlina-duza.yml and added czarna-gora.yml (hill by Wrąbczynek, Słownik t. XIV, p. 16); Augustynów split to t947.
+  - People & text (t126, t127, t130, t132, t100, t102): kept Prince Hohenlohe's 1746 birth year and Kościuszko's/Lubecki's reference dates; listed Paweł Prusimski's three titles (chamberlain, sub-chamberlain, treasurer/podskarbi); fixed Konin Gr.145 p. 65 English pronoun slip ("her brother" -> "their brother" Władysław, matching the Polish and family pages); t100 and t102 marked not needed.
+- Fourth batch of to-do answers (2026-12-01):
+  - Insurgency era span (t945): updated ownership line in reference/eras.yml to "1794 to 1796" (ending with Antoni Prusimski's flight to Venice in 1796).
+  - Restoration of 1807 (t129): confirmed 21 July 1807; removed from NEEDS_CONFIRMATION.
+  - Page numbers (t914): court records are enough; closed.
+  - 53/6/0/-/17 untranscribed entries (t926): wrote a focused reading plan in units/app536017/notes.md skipping the standard inspection-order boilerplate and pinpointing the 4-5 unique substantive spots per entry (leaves 27v-29).
+  - Breyer other notebooks (t925): IMG_5189 placed on hold; item updated with the relevance of Honrichs's 1808 Sophiental permission.
+  - Cross-corpus findings sweep (t948): added a project-wide to-do item to run an era-by-era synthesis sweep for historical findings across holdings (docs/FINDINGS.md), and added the standing habit to docs/WORKING_NOTES.md and docs/NEW_UNIT.md.

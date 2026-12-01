@@ -302,6 +302,17 @@
    "doc_line": 14
   },
   {
+   "entity": "smilowice",
+   "display": "Smiłowice",
+   "kind": "place",
+   "surface": "Smilowicer",
+   "page": 1,
+   "page_id": "0008_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
+   "line": 166,
+   "doc_line": 15
+  },
+  {
    "entity": "posen",
    "display": "Poznań (Posen)",
    "kind": "place",
@@ -346,6 +357,28 @@
    "doc_line": 46
   },
   {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawlower",
+   "page": 2,
+   "page_id": "0009_a1",
+   "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+   "line": 199,
+   "doc_line": 47
+  },
+  {
+   "entity": "smilowice",
+   "display": "Smiłowice",
+   "kind": "place",
+   "surface": "Smilowicer",
+   "page": 2,
+   "page_id": "0009_a1",
+   "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+   "line": 201,
+   "doc_line": 49
+  },
+  {
    "entity": "wloclawek",
    "display": "Włocławek (Leslau)",
    "kind": "place",
@@ -355,6 +388,17 @@
    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
    "line": 205,
    "doc_line": 53
+  },
+  {
+   "entity": "smilowice",
+   "display": "Smiłowice",
+   "kind": "place",
+   "surface": "Smilowice",
+   "page": 2,
+   "page_id": "0009_a1",
+   "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+   "line": 210,
+   "doc_line": 58
   },
   {
    "entity": "berlin",

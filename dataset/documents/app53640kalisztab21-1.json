@@ -739,6 +739,39 @@
    "doc_line": 91
   },
   {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłow",
+   "page": 4,
+   "page_id": "0008_a",
+   "scan": "APP_53_64_0_Kalisz_Tab_21_0008_a-L1_04.jpg",
+   "line": 126,
+   "doc_line": 114
+  },
+  {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowek",
+   "page": 4,
+   "page_id": "0008_a",
+   "scan": "APP_53_64_0_Kalisz_Tab_21_0008_a-L1_04.jpg",
+   "line": 127,
+   "doc_line": 115
+  },
+  {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowskiego",
+   "page": 6,
+   "page_id": "0009_a",
+   "scan": "APP_53_64_0_Kalisz_Tab_21_0009_a-L1_06.jpg",
+   "line": 181,
+   "doc_line": 167
+  },
+  {
    "entity": "lukom",
    "display": "Łukom",
    "kind": "place",

@@ -62,6 +62,26 @@ sources:
       "66": {document: app5314550221-6, page: 1}
     in_project: "pp. 13-15, 25-26, 66 (app5314550221)"
 
+  konin-gr136:
+    cite: >-
+      APP 53/17/0/-/Konin Gr.136, Relationes [protocollon] 1754: judicial
+      inspection of the Trąbczyn forests entered 12 July 1754
+    kind: archive
+    resolve: document
+    document: app53170koningr136-1
+    in_project: "inspection of 9/12 July 1754 (app53170koningr136, document 1)"
+
+  konin-gr114:
+    cite: >-
+      APP 53/17/0/-/Konin Gr.114, Relationes [protocollon] 1767: judicial
+      inspections of the dike at Stawisko entered 22 April and 6 August 1767
+    kind: archive
+    resolve: table
+    table:
+      "document 1": {document: app53170koningr114-1}
+      "document 2": {document: app53170koningr114-2}
+    in_project: "the two inspections of 1767 (app53170koningr114)"
+
   konin-gr145:
     cite: >-
       APP 53/17/0/-/Konin Gr.145, Relationes-oblatae [protocollon] 1776: the
@@ -102,12 +122,29 @@ sources:
     resolve: table
     table:
       "401": {document: agad1169011745-1, page: 1}
+      "entry 150": {document: agad1169011745-1, page: 1}
       # The three Stara Hutas of Łukom, Grodziec and Trąbczyn, p. 406.
       "entry 281": {document: agad1169011745-1, page: 6}
       "entry 283": {document: agad1169011745-1, page: 6}
       # Świątniki, p. 405 (the gazetteer's swiatniki, 2026-11-14).
       "entry 274": {document: agad1169011745-1, page: 5}
     in_project: "pp. 401-406 (agad1169011745)"
+
+  kalisz-tab21:
+    cite: "APP 53/64/0/-/Kalisz Tab.21, the hearth-tax register of 1789"
+    kind: archive
+    resolve: document
+    document: app53640kalisztab21-1
+    in_project: "leaves 1-13, whole (app53640kalisztab21)"
+
+  adwl85:
+    cite: >-
+      ADWł 85, Akta wizytacji dekanatu konińskiego 1790-1791: table of the
+      souls of the parish of Zagórów (leaf 34a)
+    kind: archive
+    resolve: document
+    document: adwl85-2
+    in_project: "leaves 23v-25v, 28v-29v, 34a (adwl85)"
 
   visitation-1791:
     cite: >-
@@ -238,6 +275,17 @@ sources:
 
   # --- in the edition in part: the volume is there, the cited leaves are not --
 
+  pyzdry-gr115:
+    cite: >-
+      APP 53/21/0/-/Pyzdry Gr.115, Relationes [protocollon] 1791-1792: table
+      of the grain levy (1791)
+    kind: archive
+    resolve: table
+    table:
+      "p. 543": {document: app5321pyzdrygr115-1, page: 1}
+    in_project: "p. 543, parish of Trąbczyn (app5321pyzdrygr115); not leaf 543v"
+    wanted: "leaf 543v (Łukom, Łomów, Imielno, Myszaków in the 1791 grain-levy table)"
+
   konin-gr120:
     cite: "APP 53/17/0/-/Konin Gr.120, Relationes [protocollon] 1785-1786"
     kind: archive
@@ -256,6 +304,38 @@ sources:
       scans and not transcribed: docs/TODO.md, section 7)
 
   # --- not included ----------------------------------------------------
+
+  pyzdry-gr110:
+    cite: >-
+      APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v: 1776-1777 memorandum and
+      1781/1787 charter for Wrąbczynek and Wrąbczynkowskie Olędry
+    kind: archive
+    resolve: none
+    wanted: "leaves 200-209v: 1776-1777 memorandum and 1781/1787 charter for Wrąbczynek and Wrąbczynkowskie Olędry"
+
+  app-sab-732:
+    cite: >-
+      APP, SAB 732: unauthenticated copy of the 5 May 1784 preliminary charter
+      of Orlina Duża
+    kind: archive
+    resolve: none
+    wanted: "unauthenticated copy of the 5 May 1784 preliminary charter of Orlina Duża"
+
+  agad-ask-xlvi-116:
+    cite: >-
+      AGAD, ASK XLVI, 116, p. 22: survey of the starosty of Pietrzyków,
+      1 September 1789
+    kind: archive
+    resolve: none
+    wanted: "p. 22: survey of the starosty of Pietrzyków, 1 September 1789"
+
+  zbiersk-charter-1761:
+    cite: >-
+      Charter of Zbierskie Olędry, 16 December 1761 (cited in Chodyła 2015,
+      p. 33, note 50)
+    kind: archive
+    resolve: none
+    wanted: "charter of Zbierskie Olędry, 16 December 1761 (cited in Chodyła 2015, p. 33, note 50)"
 
   kalisz-1727:
     cite: "Relationes, citationes [protocollon] 1726-1727 (Kalisz municipal court)"

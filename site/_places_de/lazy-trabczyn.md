@@ -26,7 +26,7 @@ hits_docs_count: 5
 
 *Dated forms of the name:* *Łazy*.
 
-Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^36] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^37] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^38] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^39] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^40] *Lase* (von Pfau 1770); *Lasy* (Trąbczyn 1790).
+Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^36] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^37] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^38] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^39] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^40] *Lase* (von Pfau 1770); *Lasy* (Trąbczyn 1790). In 1791 the table of the grain levy entered Łazy with 5 farming hearths; the Prussian register of about 1797 gives it 5 houses.[^41]
 
 [^36]: [Breyer, "Deutsche Gaue in Mittelpolen," 39.]({% endraw %}{{ '/literature/breyer1935gaue/#p-39' | relative_url }}{% raw %})
 
@@ -37,6 +37,8 @@ Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared m
 [^39]: [Chodyła 32.]({% endraw %}{{ '/literature/chodyla2015/#p-32' | relative_url }}{% raw %})
 
 [^40]: [“Die neuesten topografischen Nachrichten von Südpreussen,” 401.]({% endraw %}{{ '/documents/agad1169011745/1/#p1' | relative_url }}{% raw %})
+
+[^41]: [APP 53/21/0/-/Pyzdry Gr.115, p. 543; AGAD 1/169/0/1/1745, entry 150.]({% endraw %}{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/agad1169011745/1/#p1' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

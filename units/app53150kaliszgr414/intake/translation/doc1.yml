@@ -177,7 +177,10 @@ pages:
 
     Wawrzyniec Wstowski, General Sworn Commissioner of the Voivodeships of Poznań and Kalisz, by his own
     hand'
-  names: []
+  names:
+  - de: Celmer
+    en: Zelmer
+    kind: person
   numbers: []
   flagged: []
 - page: 3

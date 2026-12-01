@@ -1411,6 +1411,42 @@ cloud branches").
 
 ## The literature (2026-10-19)
 
+- **Find which printing the editor's text follows before paginating it**
+  (Guradze, 2026-11-30). The scan named in the work's notes was the Halle
+  dissertation; the editor's text was the journal version of the same year,
+  with another title, preface and pages. Compare the title and the first
+  page with the scan first. Page numbers in a contents the editor's file
+  carries may be their word processor's ("[**Kapitel**\t**14**](#anchor)",
+  a Google Docs table), not the print's.
+- **On the desktop, never pipe a Python script with non-ASCII text through
+  PowerShell** (`@'...'@ | python -`): the letters become "?" on the way in.
+  Write the script to a file (under `cache/`) and run it. Strings in
+  PowerShell's own commands, as in `[IO.File]::AppendAllText`, are safe.
+- **A page anchor never starts inside a word** (Guradze, 2026-11-30): a word
+  broken across the page turn stays whole on the first page, and the next
+  page's mark goes before the next whole word. `intake/build.py` of
+  `guradze1898` refuses an anchor that splits a word; five had.
+- **Check that the editor's English is English before aligning it**
+  (Guradze, 2026-12-01): pp. 258-300 of their English file were the German
+  left untranslated, which only the chapter readers noticed. Read a sample
+  of every chapter first.
+- **Sonnet sub-agents for a book's English** (Guradze, 2026-12-01), which
+  worked: (1) one chapter reader per chapter, given the corrected German
+  and the English, returning page starts and corrections as TSV rows with
+  a reason each; (2) for untranslated stretches, translators in batches of
+  about seven pages with the house terms in the brief, then a different
+  Sonnet reviewer per batch against the German; (3) Claude reads every row
+  and settles the terms across batches (batches drift: "office subjects",
+  "Court of Appeal"). Claude changed 3 of about 80 reader rows; the
+  reviewers found one real error in 43 translated pages.
+- **A literature link naming several passages needs an `about` note for
+  each** (`literature_site.py` stops without one). When a work moves from
+  chapter cuts to pages, move its `literature/index.yml` exceptions and
+  `literature/links.yml` passages to the new keys too.
+- **`build_literature.py` rewrites the whole literature dataset**, and drops
+  `dataset/literature/mentions.json` until the later steps of regenerate.py
+  make it again. To test one work, run it and then `git checkout -- dataset`
+  unless the whole chain is to be run and committed.
 - **The literature page lists the works by author** (the editor,
   2026-10-20): the author surname first (`author_sort` in `work.yml`,
   "Breyer, Albert"; brackets for an attributed author; empty for an
@@ -5892,3 +5928,71 @@ not its subject.** The editor's rulings: one document, no timeline event, no oth
 - **A mark of doubt settled in the transcription can stay in the English** (Konin Gr.118, 2026-12-01: "[uncertain: oto]",
   "[uncertain: ott~]", "[uncertain: Aci]" where the text reads olim, ut, Avi). When a sign is ruled, grep
   `site/_data/translations` for the letters as well as the corpus, and read the whole clause: the sense around it may be wrong too.
+
+## The to-do answers of 2026-12-01: secondary sources, a split person, tool traps
+
+- **A secondary source shown whole keeps the documents first by "[...]"**
+  (the editor, 2026-12-01, the Zagórów place source): its dates and history
+  are taken at face value only; a statement a document of the edition
+  plainly contradicts is replaced by "[...]" in the original and the
+  English alike, and the source's `notes.md` records the words removed and
+  the document. Where no document speaks, the statement stands as printed.
+  A Sonnet reader listed every dated statement against the documents;
+  Claude checked each one it marked (it missed one of three).
+- **Splitting a person entry** (Weigel, father and son): keep one pattern
+  for both, give the new entry `only_in` its documents and the old one
+  `not_in` the same (a document naming both stays out of `not_in`). An
+  `only_in` entry matches nothing in the literature, so give it forms of
+  its own under `patterns:` in `literature/index.yml` (lookbehinds like
+  `(?<=Gottlieb )Weigel` keep the other man's hits out).
+- **`english_forms.py --apply` rewrites `site/_data/summaries.yml` too**:
+  it re-wrapped the file and turned the year "1447" into "1,447". After an
+  apply, read the diff and restore every file the new rule does not
+  concern.
+- **Writing `reference/todo.yml` with `yaml.safe_dump` drops its two-line
+  header comment**: put it back before building.
+- **A Python write that fails can leave the file empty**: `io.open(p, 'w',
+  newline=...)` with a bad argument truncated `place_pages.py` to 0 bytes
+  before raising. After a failed script, check `git status` and restore.
+- **A place source's page section** (`place_pages.py`, the editor,
+  2026-12-01): no account and no AI caveat over it, only "Original source
+  (Wayback Machine)"; the text collapsed under "Show the text" (the site's
+  `litlist` pattern) and set as a quotation.- **A person's dates from a secondary source take a footnote on the card**
+  (the editor, 2026-12-01, Lidmanowski): `life` as usual, and
+  `life_note` / `life_note_de` in `reference/people_bios.yml` naming
+  where the dates come from; `people-card.html` shows it under the bio.
+  A newspaper item's `author:` is data only: no page displays it.- **Holding page headings use ull_title directly** (the editor, 2026-12-01,
+  t094): site/_layouts/unit.html renders u_full | default: u_card as the
+  <h1>, so shortened [...] card titles stay on the Sources cards only and
+  are never repeated on the holding's own page.
+- **Chodyła gazetteer additions** (2026-12-01, t090): dditions_de: stores
+  the German translation of Claude's added sentences beside 	ext_en, and
+  Wąsicki (1953) p. 165 (literature/wasicki1953/intake/poznan_table.csv)
+  now holds the Pyzdry/Lisowo row directly.- **Zelmer name marks in English translations can be added in session without a paid run**
+  (2026-12-01, t098): uild_dataset.py builds mentions_english from each page's
+  
+ames: list (de, en, kind: person) in site/_data/translations/<uid>.yml,
+  and publish_translations.py preserves 
+ames: from units/<slug>/intake/translation/doc<N>.yml.
+  Adding the marks to both files links the English pages without calling the API.
+- **Polish reflexive pronoun swym ... brata swego in Konin Gr.145 (1698 sale)**
+  (2026-12-01, t130): "Janem i Andrzejem synami jej Trąpczyńskiemi swym i Władysława
+  brata swego imieniem" refers to the sons Jan and Andrzej ("their brother Władysław"),
+  not Anna Bojanowska — always check the original Polish before treating a translation
+  conflict as a source conflict.- **Insurgency era span** (the editor, 2026-12-01, t945): ends in 1796 with Antoni
+  Prusimski's flight to Venice (1794 to 1796 in 
+eference/eras.yml).
+- **Focused reading plans for formulaic court entries** (the editor, 2026-12-01, t926):
+  when an untranscribed court-book entry repeats standard procedural boilerplate,
+  extract and point the editor only to the unique substantive spots (parties,
+  disputed places/objects, Polish glosses, damages figure) rather than asking them
+  to read the entire formula.- **Surface cross-corpus historical findings, not just isolated facts** (the
+  editor, 2026-12-01, from the 1808 Honrichs observation; to-do 	948):
+  whenever adding a new holding or source, ask before closing it whether it
+  extends, contradicts, or illuminates something in another holding or era —
+  especially (1) lags and overlaps across regime or ownership transitions,
+  (2) long-running threads of people, debts and claims, (3) meaningful
+  discrepancies between witnesses, and (4) local micro-level witnesses of
+  macro events. Log any real finding with its proving documents so it feeds
+  the era essays (docs/FINDINGS.md once the 	948 sweep runs) rather than
+  staying buried in `notes.md`.

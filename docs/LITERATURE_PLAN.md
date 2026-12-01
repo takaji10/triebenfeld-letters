@@ -28,7 +28,7 @@ Claude** (the editor, 2026-10-19).
 | `held1801` | [Hans von Held], *Die wahren Jacobiner im preussischen Staate*, 1801 | German | `[p. N]` | yes |
 | `feuerbraende1807` | [Friedrich von Cölln], *Neue Feuerbrände*, vol. 1, parts 1-3, Amsterdam and Cölln 1807 | German | `[p. N]` | yes |
 | `materialien1861` | [anonymous], *Materialien zur Geschichte polnischer Landestheile unter preussischer Verwaltung*, part 1, Leipzig 1861 | German | `— N —` | yes |
-| `guradze1898` | Franz Guradze, *Der Bauer in Posen*, Halle 1898 | German | none yet | yes |
+| `guradze1898` | Franz Guradze, *Der Bauer in Posen*, Halle 1898 | German | `[p. N]` | yes |
 | `seidel2018` | Hans-Joachim Seidel, *Friedrich Ludwig Fürst zu Hohenlohe-Ingelfingen*, Ulm 2018 | German | `[p. N]` | **no** (§4) |
 
 The second set (their folder "Books_2", 2026-10-19; section 10):
@@ -60,9 +60,10 @@ Found when they were brought in:
   (`derbauerinposen00guragoog`, digitised by Google from the University of
   California, 108 pages) says the work appeared in the *Zeitschrift der
   historischen Gesellschaft für die Provinz Posen*. The editor's text has no
-  page numbers; the editor will correct it and add them later. A way to do
-  it: archive.org's page-by-page OCR (`_djvu.xml`) gives the first words of
-  every printed page, which can be found in the editor's text.
+  page numbers. That copy is the Halle dissertation, a different printing:
+  the editor's text follows the Zeitschrift (XIII, pp. 243-339; archive.org
+  `zeitschrift1314histuoft`), against which Claude read and paged it
+  (2026-11-30, the English 2026-12-01; the work's `notes.md`).
 
 ## 2. What the literature is, and what it is not
 
@@ -114,8 +115,7 @@ Held has five unnumbered pages in one and seven in the other); an unnumbered
 page later in the book is keyed by the page before it (`257-u1`). Where page
 numbers begin again in each part (the Neue Feuerbrände) the key carries the
 part (`3-133`). A notes section gathered at the end (the Materialien's
-"Anmerkungen") is the passage `notes`. A work with no page marks (Guradze,
-for now) is cut by chapter. The script checks that each file is put back
+"Anmerkungen") is the passage `notes`. A work with no page marks is cut by chapter. The script checks that each file is put back
 together exactly from its passages. Each passage file opens with comment lines naming the
 work, the page and the citation form, like `dataset/text/`, so a search hit can
 be cited from the file it was found in.
@@ -186,7 +186,8 @@ matters for context. So:
    *(done and published 2026-10-19: section 8)*
 4. The hand-made links, beginning with the black register. *(the black
    register done and published 2026-10-19: section 9)*
-5. Guradze's page numbers, when the editor has corrected the text.
+5. Guradze's page numbers. *(done 2026-12-01: read against the
+   Zeitschrift's print, both languages paged)*
 6. Perhaps: the black register as a table (recipient, estates, district,
    value at the gift, later valuation, sale price), which bears directly on
    the question of inflated values.

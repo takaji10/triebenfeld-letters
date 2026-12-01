@@ -138,6 +138,28 @@ erhalten. Noch zwei Jahre später
 Von da an behielt Hohenlohe-Ingelfingen Güter, die er sich nicht leisten konnte, und der
 Briefwechsel handelt nicht mehr vom Erwerb von Land, sondern davon, Geld aus ihm zu ziehen.
 
+Hohenlohe-Ingelfingen musste sich zudem mit den Gläubigern Antoni Prusimskis
+auseinandersetzen. Bevor Prusimski sich dem Aufstand anschloss, hatte er sich am 16. Juni
+1794 bei seinem Nachbarn Stanisław Chełmski auf Łukom 12.000 Dukaten in Gold geliehen und
+ihm schriftlich zugesichert, dass Chełmski in Trąbczyn und seine Dörfer eintreten dürfe,
+wenn das Darlehen nicht bis Johanni 1795 zurückgezahlt sei
+([Klage und Verschreibung]({{ '/documents/ihagrrep7cnr421/6/' | relative_url }})). Nach
+Prusimskis Flucht nahm Chełmski Trąbczyn und Nowa Wieś in Besitz, musste sie aber räumen,
+als ein höheres Gericht zugunsten Hohenlohe-Ingelfingens entschied; eine Abschrift von
+Chełmskis Klage gegen Prusimski vor der Regierung in Poznań trägt das Datum 19. März 1799,
+obwohl ihre eigenen Hinweise auf die Exmissionsklage des Fiskus vom Dezember 1795 und auf
+einen Termin im Februar „dieses Jahres“ zu 1796 passen. An den preußischen Fiskus
+verwiesen, die Staatskasse, die das eingezogene Vermögen hielt, sah Chełmski seine Klage
+von der Regierung in Kalisch abgewiesen und wandte sich im Oktober und Dezember 1799 an den
+König, der ihn jedoch abwies
+([Chełmskis Eingabe]({{ '/documents/ihagrrep7cnr421/1/' | relative_url }}),
+[Bescheid des Königs]({{ '/documents/ihagrrep7cnr421/3/' | relative_url }})). In einer
+Promemoria von 1815 gab Triebenfeld die Verpfändung Trąbczyns an Chełmski mit 36.000
+Dukaten an ([Triebenfelds Promemoria]({{ '/documents/oe1bu9454/286/' | relative_url }}));
+die 12.000 Dukaten der Ministerialakte, gestützt durch die Abschrift von Prusimskis eigener
+Verschreibung, sind wahrscheinlich die richtige Summe, doch ist nicht bekannt, warum
+Triebenfeld eine andere Zahl schrieb.
+
 Auch von der anderen Seite wurde die Schenkung angefochten. Die noch minderjährige Michalina
 Prusimska klagte durch ihren Vormund vor der Regierung in Poznań (Posen) gegen
 Hohenlohe-Ingelfingen auf die Güter Brzyce, die sie als mütterliches Vermögen beanspruchte

@@ -151,7 +151,10 @@ pages:
     48,Murits,48,,,,,,,,,,,36,135,,
 
     49,Merts Avgust,49,,,,,,,,,,,33,93,,'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   numbers: []
   flagged: []
 - page: 5
@@ -192,7 +195,13 @@ pages:
     66,Shtark Avgust,66,,,,,,,,,,,18,241,,
 
     67,Tselmer Avgust,67,,,,,,,,,,,22,227,,'
-  names: []
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
+  - de: Цельмера
+    en: Tselmera
+    kind: person
   numbers: []
   flagged: []
 - page: 6

@@ -45,6 +45,17 @@
  },
  {
   "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowa",
+  "work": "dziennikpoznanski18791220",
+  "cite": "Dziennik Poznański (1879)",
+  "passage": "item",
+  "line": 11,
+  "context": "z Pawłowa."
+ },
+ {
+  "kind": "place",
   "entity": "zagorowo",
   "display": "Zagórów (Zagorowo)",
   "surface": "Zagórowa",
