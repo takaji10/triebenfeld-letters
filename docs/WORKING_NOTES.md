@@ -6100,3 +6100,6 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **A garbled phrase carried as "[written ...]" is a place to look at the scan** ("gefallen fragen" was "tragen").
 - **`resolve_linebreaks.py --offline` writes "split" for a word it cannot look up, and the next run keeps it as
   held**: run it online for a new word, or set the row to join by hand ("anzu-/nehmen", 2026-12-01).
+- **Which holdings were compared with their scans** is in each unit.yml's `prepared:` (`c-claude-full`,
+  `c-editor-full`; `c-claude-witness` means only where a second witness proved it). The survey of 2026-12-01
+  is the to-do t954; the count of `[?]`, "[uncertain" and "[written" per document shows where to look first.

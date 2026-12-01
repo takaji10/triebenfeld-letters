@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 1 question, 2 decision, 8 task, 11 claude, 8 waiting.
+31 open: 1 question, 3 decision, 8 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -291,3 +291,18 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       each finding in 1-2 sentences, the exact documents that prove it, and where it
       belongs (era essay, person page, or connections.yml) for the editor to select for
       the era essays.
+
+## The holdings (found 2026-12-01)
+
+- [ ] **Which holdings should be checked against their scans next?** (`t954-check-against-scans`, decision). The teacher's contract and Stägemann's note were put right from the scans, so you asked
+      which other documents need the same. Surveyed on 2026-12-01: these transcriptions
+      have not been compared with their scans in full. Each would be read whole; what is
+      plain is corrected, what is not goes to you on a spot sheet. Reading in session
+      needs no paid run.
+      - First, short and probably quick: 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
+      - Second: Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
+      - Third: Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
+      - Fourth: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570 (22), Nr. 3705 (17), Oe 1 U 199 (15)
+      - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
+      Options: The first group / The first and second groups / All but the large ones / None for now
+      Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)

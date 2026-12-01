@@ -596,6 +596,70 @@ items:
   links: []
   nc: ''
   audit_note: ''
+- id: t954-check-against-scans
+  group: The holdings (found 2026-12-01)
+  title: Which holdings should be checked against their scans next?
+  kind: decision
+  text: 'The teacher''s contract and Stägemann''s note were put right from the scans, so you asked which
+    other documents need the same. Surveyed on 2026-12-01: these transcriptions have not been compared
+    with their scans in full. Each would be read whole; what is plain is corrected, what is not goes to
+    you on a spot sheet. Reading in session needs no paid run.'
+  points:
+  - 'First, short and probably quick: 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde",
+    "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200
+    words), Kalisz Gr.425 (170) and Konin Gr.136 (540)'
+  - 'Second: Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain"
+    in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)'
+  - 'Third: Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin
+    audit'
+  - 'Fourth: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570
+    (22), Nr. 3705 (17), Oe 1 U 199 (15)'
+  - 'Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454
+    (870)'
+  options:
+  - The first group
+  - The first and second groups
+  - All but the large ones
+  - None for now
+  links:
+  - type: unit
+    slug: app539680545
+    label: 53/968/0/-/545
+  - type: unit
+    slug: app534062
+    label: 53/4/0/-/62
+  - type: unit
+    slug: app53150kaliszgr414
+    label: Kalisz Gr.414
+  - type: unit
+    slug: app53150kaliszgr425
+    label: Kalisz Gr.425
+  - type: unit
+    slug: app53170koningr136
+    label: Konin Gr.136
+  - type: unit
+    slug: iiihamdaiiinr12765
+    label: Nr. 12765
+  - type: unit
+    slug: ihagrrep7cnr3709
+    label: Nr. 3709
+  - type: unit
+    slug: app5320pozgr1181
+    label: Poznań Gr.1181
+  - type: unit
+    slug: app5371057
+    label: 53/71/0/-/57
+  - type: unit
+    slug: ihagrrep7cnr3570
+    label: Nr. 3570
+  - type: unit
+    slug: ihagrrep7cnr3705
+    label: Nr. 3705
+  - type: unit
+    slug: oe1u199
+    label: Oe 1 U 199
+  nc: ''
+  audit_note: ''
 done:
 - id: t946-ott-olim-gr118
   title: 'Konin Gr.118: expand "ott~" to "ol[im]" as in Gr.150?'
