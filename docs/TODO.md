@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-56 open: 14 question, 10 decision, 13 task, 11 claude, 8 waiting.
+54 open: 12 question, 10 decision, 13 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -93,30 +93,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       two ways (13 or 15). Once answered, the table goes on the work's page in place of
       the pictures.
       Concerns: [Wąsicki (1953)](/literature/wasicki1953/)
-
-## The newspapers: the three Lidmanowski texts (2026-10-22)
-
-- [ ] **Is the Jutrzenka digest signed by Dr. Lidmanowski?** (`t053-is-the-jutrzenka-digest`, question). The Jutrzenka digest (Łódź, no. 8, 24 April 1913) names Dr. Konstanty Lidmanowski of
-      Zagórów in the third person and carries his Zdrowie article of March 1913. The
-      issue is at https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458
-      (PDF: http://mbc.cyfrowemazowsze.pl/Content/14458/PDF/14458.pdf). The piece is
-      "Tak się ubiera nasz lud" on p. 7; the scan's text layer shows no signature (the
-      next article follows straight on). Please look at the page and say which it is.
-      Until you rule, the item's author field stays empty.
-      Options: Signed by Lidmanowski / Anonymous digest of his Zdrowie article / Signed by someone else
-      Concerns: [Jutrzenka 1913, no. 8](/newspapers/jutrzenka1913z8/), [Zdrowie 1912, z. 10](/newspapers/zdrowie1912z10/)
-      Full discussion: NEEDS_CONFIRMATION, "Waiting on material".
-
-- [ ] **Check Dr. Lidmanowski's life dates** (`t054-check-lidmanowski-s-life`, question). Dr. Lidmanowski's dates (30 March 1865, Słupca - 6 January 1943, Zagórów) were looked
-      for on the internet. A second biography (encyklopediacyfrowa.pl, "Konstanty Kwiryn
-      Lidmanowski") gives the same dates, but it and Wikipedia both rest on one local
-      booklet (S. Kumosa, Zagórów 1992). No parish or civil record could be reached:
-      Geneteka lists one Lidmanowski death in Wielkopolska, its details shown only to
-      signed-in users. Should the edition give the dates as they stand, or mark them as
-      from the local biographies only?
-      Options: Give the dates as they stand / Mark them as from the local biographies / I will check Geneteka signed in
-      Concerns: [Zdrowie 1912, z. 10](/newspapers/zdrowie1912z10/)
-      Full discussion: NEEDS_CONFIRMATION, "Waiting on material".
 
 ## The gazetteer: the editor's index of places (2026-10-23)
 

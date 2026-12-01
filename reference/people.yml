@@ -2334,13 +2334,14 @@ people:
     render: "Lidmanowski"
     match: 'Lidmanowsk\w*'
     # The doctor of Zagórów: named in the text of the Jutrzenka digest only
-    # ("dr. Lidmanowski", the English "Dr. Lidmanowski"). The two Zdrowie
+    # ("dr. Lidmanowski", the English "Dr. Lidmanowski"); the digest is
+    # unsigned and attributed to him (the editor, 2026-12-01). The two Zdrowie
     # articles are his by their issue's table of contents, which the items'
     # accounts cite; their transcription carries no signature.
     only_in: [jutrzenka1913z8-1]
     tier: "Text-confirmed"
     variants: []
-    identity: "Dr. Konstanty (Kwiryn Józef) Lidmanowski (30 March 1865, Słupca - 6 January 1943, Zagórów), physician: settled in Zagórów in 1893 and practised there to his death; founder of the town's volunteer fire brigade (1899), its loan-and-savings society (1901) and its Polish-language school (1906), and keeper of its hospital from 1910 (the Polish Wikipedia's article, with S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim, Zagórów 1992; the dates rest on the encyclopedia, NEEDS_CONFIRMATION). Zdrowie's table of contents styles him 'Dr. z Zagórowa'. The Newspapers carry two of his articles - on the rural dwellings (Zdrowie 1914) and on the nutrition of the people of the Słupca powiat (Zdrowie 1912) - and the Jutrzenka digest of April 1913 of his article on the folk attire, which names him in the third person; whether that page is signed is open (NEEDS_CONFIRMATION, 'The newspapers'). Added 2026-10-22."
+    identity: "Dr. Konstanty (Kwiryn Józef) Lidmanowski (30 March 1865, Słupca - 6 January 1943, Zagórów), physician: settled in Zagórów in 1893 and practised there to his death; founder of the town's volunteer fire brigade (1899), its loan-and-savings society (1901) and its Polish-language school (1906), and keeper of its hospital from 1910 (the Polish Wikipedia's article and the Encyklopedia Cyfrowa's, both after S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim, Zagórów 1992; the dates used as they stand, their source a footnote on his card: the editor, 2026-12-01). Zdrowie's table of contents styles him 'Dr. z Zagórowa'. The Newspapers carry two of his articles - on the rural dwellings (Zdrowie 1914) and on the nutrition of the people of the Słupca powiat (Zdrowie 1912) - and the Jutrzenka digest of April 1913 of his article on the folk attire, which names him in the third person, unsigned and attributed to him (the editor, 2026-12-01). Added 2026-10-22."
 
 # --- APP 53/20/0/-/Poznań Gr.1181 (added 2026-10-26) ---
 

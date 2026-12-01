@@ -5944,4 +5944,8 @@ beside it; **answered and built the same day** (the holding's `notes.md`; folds 
 - **A place source's page section** (`place_pages.py`, the editor,
   2026-12-01): no account and no AI caveat over it, only "Original source
   (Wayback Machine)"; the text collapsed under "Show the text" (the site's
-  `litlist` pattern) and set as a quotation.
+  `litlist` pattern) and set as a quotation.- **A person's dates from a secondary source take a footnote on the card**
+  (the editor, 2026-12-01, Lidmanowski): `life` as usual, and
+  `life_note` / `life_note_de` in `reference/people_bios.yml` naming
+  where the dates come from; `people-card.html` shows it under the bio.
+  A newspaper item's `author:` is data only: no page displays it.

@@ -2066,6 +2066,12 @@
   count: 0
   docs: 0
   eras: []
+  life: "1865-1943"
+  life_de: "1865-1943"
+  bio: "Physician of Zagórów, where he settled in 1893 and practised until his death. The newspapers carry his articles on the nutrition of the people of the Słupca powiat (Zdrowie, 1912) and on their dwellings (Zdrowie, 1914), and a digest of his article on their dress (Jutrzenka, 1913)."
+  bio_de: "Arzt in Zagórów, wo er sich 1893 niederließ und bis zu seinem Tod praktizierte. Die Zeitungen bringen seine Aufsätze über die Ernährung der Bevölkerung des Kreises Słupca (Zdrowie, 1912) und über ihre Wohnungen (Zdrowie, 1914) sowie einen Auszug aus seinem Aufsatz über ihre Kleidung (Jutrzenka, 1913)."
+  life_note: "Born 30 March 1865 at Słupca, died 6 January 1943 at Zagórów: the Polish Wikipedia, \"Konstanty Lidmanowski\", and the Encyklopedia Cyfrowa, \"Konstanty Kwiryn Lidmanowski\", both after S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim (Zagórów 1992)."
+  life_note_de: "Geboren am 30. März 1865 in Słupca, gestorben am 6. Januar 1943 in Zagórów: die polnische Wikipedia, „Konstanty Lidmanowski“, und die Encyklopedia Cyfrowa, „Konstanty Kwiryn Lidmanowski“, beide nach S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim (Zagórów 1992)."
   letters: []
 - slug: "lipski"
   name: "Lipski"

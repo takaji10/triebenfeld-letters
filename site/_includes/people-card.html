@@ -17,8 +17,12 @@
     {%- if p.life_de %}{% assign p_life = p.life_de %}{% endif -%}
     {%- if p.bio_de %}{% assign p_bio = p.bio_de %}{% endif -%}
   {%- endif %}
-  <h2>{% if lang == 'de' %}{{ p.heading_de }}{% else %}{{ p.heading }}{% endif %}{% if p_life %} <span class="life">{{ p_life }}</span>{% endif %}</h2>
+  {%- assign p_note = p.life_note -%}
+  {%- if lang == 'de' and p.life_note_de %}{% assign p_note = p.life_note_de %}{% endif %}
+  <h2>{% if lang == 'de' %}{{ p.heading_de }}{% else %}{{ p.heading }}{% endif %}{% if p_life %} <span class="life">{{ p_life }}{% if p_note %}<sup><a href="#{{ p.slug }}-life-note">1</a></sup>{% endif %}</span>{% endif %}</h2>
   {% if p_bio %}<p class="bio">{{ p_bio }}</p>{% endif %}
+  {%- comment -%} Where the dates come from (reference/people_bios.yml, life_note). {%- endcomment -%}
+  {% if p_note %}<p class="life-note" id="{{ p.slug }}-life-note"><sup>1</sup> {{ p_note }}</p>{% endif %}
   {%- if site.data.genealogy.people[p.slug] %}
   <p class="refs"><a class="person-page-link" href="{{ u_people | append: p.slug | append: '/' | relative_url }}">{{ t.gen_person_page }}</a></p>
   {%- endif %}

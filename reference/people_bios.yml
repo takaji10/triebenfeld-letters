@@ -11,6 +11,9 @@
 #            documents and standard reference works, and a doubtful
 #            identification says so.
 #   bio_de   the same in German.
+#   life_note / life_note_de  where the dates come from, shown as a footnote
+#            on the card (the editor, 2026-12-01: Lidmanowski's dates "as
+#            they stand - just provide the source as a footnote").
 #
 # Dates of historical figures were checked against Wikidata on 2026-10-02.
 # Where the edition cannot tell which bearer of a name is meant, no dates are
@@ -1092,3 +1095,18 @@ jezierski:
 mielke:
   bio: Teacher of the German colony school at Łazińsk from 1925, whom the historian Albert Breyer met there in 1936.
   bio_de: Lehrer der deutschen Kolonieschule in Łazińsk seit 1925, den der Historiker Albert Breyer dort 1936 antraf.
+lidmanowski:
+  life: "1865-1943"
+  life_note: >-
+    Born 30 March 1865 at Słupca, died 6 January 1943 at Zagórów: the Polish
+    Wikipedia, "Konstanty Lidmanowski", and the Encyklopedia Cyfrowa,
+    "Konstanty Kwiryn Lidmanowski", both after S. Kumosa, Lekarze medycyny i
+    stomatologii pracujący w lecznictwie zagórowskim (Zagórów 1992).
+  life_note_de: >-
+    Geboren am 30. März 1865 in Słupca, gestorben am 6. Januar 1943 in
+    Zagórów: die polnische Wikipedia, „Konstanty Lidmanowski“, und die
+    Encyklopedia Cyfrowa, „Konstanty Kwiryn Lidmanowski“, beide nach S.
+    Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie
+    zagórowskim (Zagórów 1992).
+  bio: Physician of Zagórów, where he settled in 1893 and practised until his death. The newspapers carry his articles on the nutrition of the people of the Słupca powiat (Zdrowie, 1912) and on their dwellings (Zdrowie, 1914), and a digest of his article on their dress (Jutrzenka, 1913).
+  bio_de: Arzt in Zagórów, wo er sich 1893 niederließ und bis zu seinem Tod praktizierte. Die Zeitungen bringen seine Aufsätze über die Ernährung der Bevölkerung des Kreises Słupca (Zdrowie, 1912) und über ihre Wohnungen (Zdrowie, 1914) sowie einen Auszug aus seinem Aufsatz über ihre Kleidung (Jutrzenka, 1913).

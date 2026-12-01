@@ -152,48 +152,6 @@ items:
     label: APŁ 39/98/0/-/6603
   nc: The literature
   audit_note: ''
-- id: t053-is-the-jutrzenka-digest
-  group: 'The newspapers: the three Lidmanowski texts (2026-10-22)'
-  title: Is the Jutrzenka digest signed by Dr. Lidmanowski?
-  kind: question
-  text: 'The Jutrzenka digest (Łódź, no. 8, 24 April 1913) names Dr. Konstanty Lidmanowski of Zagórów
-    in the third person and carries his Zdrowie article of March 1913. The issue is at https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458
-    (PDF: http://mbc.cyfrowemazowsze.pl/Content/14458/PDF/14458.pdf). The piece is "Tak się ubiera nasz
-    lud" on p. 7; the scan''s text layer shows no signature (the next article follows straight on). Please
-    look at the page and say which it is. Until you rule, the item''s author field stays empty.'
-  options:
-  - Signed by Lidmanowski
-  - Anonymous digest of his Zdrowie article
-  - Signed by someone else
-  links:
-  - type: np
-    slug: jutrzenka1913z8
-    label: Jutrzenka 1913, no. 8
-  - type: np
-    slug: zdrowie1912z10
-    label: Zdrowie 1912, z. 10
-  nc: Waiting on material
-  audit_note: ''
-- id: t054-check-lidmanowski-s-life
-  group: 'The newspapers: the three Lidmanowski texts (2026-10-22)'
-  title: Check Dr. Lidmanowski's life dates
-  kind: question
-  text: 'Dr. Lidmanowski''s dates (30 March 1865, Słupca - 6 January 1943, Zagórów) were looked for on
-    the internet. A second biography (encyklopediacyfrowa.pl, "Konstanty Kwiryn Lidmanowski") gives the
-    same dates, but it and Wikipedia both rest on one local booklet (S. Kumosa, Zagórów 1992). No parish
-    or civil record could be reached: Geneteka lists one Lidmanowski death in Wielkopolska, its details
-    shown only to signed-in users. Should the edition give the dates as they stand, or mark them as from
-    the local biographies only?'
-  options:
-  - Give the dates as they stand
-  - Mark them as from the local biographies
-  - I will check Geneteka signed in
-  links:
-  - type: np
-    slug: zdrowie1912z10
-    label: Zdrowie 1912, z. 10
-  nc: Waiting on material
-  audit_note: ''
 - id: t067-claude-reads-the-gazetteer
   group: 'The gazetteer: the editor''s index of places (2026-10-23)'
   title: Claude reads the gazetteer import against the text
@@ -1021,6 +979,17 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t054-check-lidmanowski-s-life
+  title: Check Dr. Lidmanowski's life dates
+  date: '2026-12-01'
+  answer: Use the dates as they stand, with their source as a footnote
+  note: His card on the People page gives 1865-1943, with a footnote naming the Polish Wikipedia, the
+    Encyklopedia Cyfrowa and Kumosa (1992).
+- id: t053-is-the-jutrzenka-digest
+  title: Is the Jutrzenka digest signed by Dr. Lidmanowski?
+  date: '2026-12-01'
+  answer: Unsigned, attributed to Lidmanowski
+  note: 'The editor looked at the page: no signature or name; the item''s author is Dr. Konstanty Lidmanowski.'
 - id: t052-rule-the-three-zagorow
   title: Rule the three Zagórów place-section questions
   date: '2026-12-01'

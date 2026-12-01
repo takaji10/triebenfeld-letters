@@ -548,28 +548,6 @@ What rests on Claude's reading rather than a document's statement:
     2026-11-27).
   - **The Lidmanowski items** (added 2026-10-22; the three texts of
     Zdrowie 1912 and 1914 and the Jutrzenka digest of April 1913):
-    - **The Jutrzenka signature.** The digest names Dr. Lidmanowski in the
-      third person ("In the March issue of Zdrowie, Dr. Lidmanowski draws
-      attention...") and presents itself as the carrier of his Zdrowie
-      article of March 1913; the editor's file gives no signature. **Found
-      2026-12-01**: the issue is at
-      https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458
-      (PDF: http://mbc.cyfrowemazowsze.pl/Content/14458/PDF/14458.pdf); its
-      text layer shows the piece "Tak się ubiera nasz lud", p. 7, unsigned,
-      naming "dr. Lidmanowski" in the third person. Still open: the editor
-      checks it by eye (`newspapers/jutrzenka1913z8/notes.md`). Until
-      ruled, the item's `author:` stands empty.
-    - **Dr. Lidmanowski's dates** (30 March 1865, Słupca - 6 January 1943,
-      Zagórów) and the biography in his entry and the items' accounts rest
-      on the Polish Wikipedia's article and the literature it names (S.
-      Kumosa 1992), not on a register the edition holds. **Found
-      2026-12-01**: a second biography (encyklopediacyfrowa.pl, "Konstanty
-      Kwiryn Lidmanowski") gives the same dates, but both it and Wikipedia
-      rest on the same local base (S. Kumosa, Lekarze medycyny i
-      stomatologii pracujący w lecznictwie zagórowskim, Zagórów 1992); no
-      parish or civil record was reachable (Geneteka lists one Lidmanowski
-      death in Wielkopolska, its details hidden without login). Still
-      open: the editor's eye.
     - **The 1914 date of the housing survey** stands against the file's
       name ("1912-1913"): Polona's metadata, the issue's table of
       contents and the literature all give 1914, z. 6, pp. 432-440.

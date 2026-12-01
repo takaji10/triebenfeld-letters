@@ -6679,3 +6679,4 @@ sources-icon.html`).
 - Paciorkowski (1776): the [p. 27] mark of the English put on its own line (t033).
 - Zagórów's place source: no account or AI caveat on the page, the link "Original source (Wayback Machine)", the text collapsed and set as a quotation, the picture marks and captions removed (t051); three dates the KDW contradicts replaced by "[...]", and the index of people and places run over the place sources (t052).
 - No timeline event for the Szetlewicz entry (t085). The Jutrzenka digest's address found for the editor's check (t053); Lidmanowski's dates looked for on the internet, not confirmed by a register (t054).
+- The Jutrzenka digest of April 1913 is unsigned and attributed to Dr. Konstanty Lidmanowski (the editor looked at the page; t053). His card on the People page gives his dates, 1865-1943, as they stand, with their source as a footnote (a new `life_note` field in reference/people_bios.yml; t054).
