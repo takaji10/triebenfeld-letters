@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-38 open: 5 question, 4 decision, 10 task, 11 claude, 8 waiting.
+34 open: 3 question, 2 decision, 10 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -245,13 +245,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Triebenfeld](/people/triebenfeld/)
       Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
 
-- [ ] **The restoration of 1807: which date?** (`t129-the-restoration-of-1807`, question). The Governing Commission's resolution returning Michalina Dąbska's Prusimski estates is
-      of 21 July 1807; later documents give 5 June (Napoleon's decree for Wybicki,
-      extended to her) and 1 July. The pages follow 21 July. Confirm?
-      Options: 21 July / 5 June / 1 July
-      Concerns: [AGAD 1/174/0/1/6](/sources/agad1174016/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
 ## Links to the sources online
 
 - [ ] **Give the web addresses of the sources that are online** (`t912-online-addresses`, task). Every holding page now has an "Online" line for a link to the source where it can be
@@ -262,31 +255,20 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").
       Concerns: [app53150kaliszgr424](/sources/app53150kaliszgr424/), [app53150kaliszgr425](/sources/app53150kaliszgr425/), [app53170koningr115](/sources/app53170koningr115/), [app53170koningr116](/sources/app53170koningr116/), [app53170koningr117](/sources/app53170koningr117/), [app53170koningr118](/sources/app53170koningr118/), [app53170koningr119](/sources/app53170koningr119/), [app53170koningr120](/sources/app53170koningr120/), [app53170koningr121](/sources/app53170koningr121/)
 
-## Page numbers in the texts
-
-- [ ] **Which other holdings should show page numbers?** (`t914-page-numbers-other`, decision). The court records now show their leaf numbers ("[p. 585v]") at the head of each page's
-      text, in every view: 29 holdings, from the numbers your transcription files give.
-      The others (the Hohenlohe letters, the Prussian and Polish government files,
-      Breyer's papers) are numbered in the edition by their scans only; their own folio
-      numbers are not recorded. If you want them too, send the transcription files that
-      carry them.
-      Options: The court records are enough / Add them for the other holdings too (I will send the files)
-
 ## APP 53/968/0/-/669 - Breyer's notebooks
 
-- [ ] **Add the Bruntsch list and the Honrichs permission of 1808?** (`t925-add-the-bruntsch-list`, decision). Claude and two readers read the two passages you named in Breyer's other notebooks
-      (units/app539680669/intake/other_notebooks_2026-11-28.md). (1) IMG_5189: a list of
-      1838, each line one person: 'Bruntsch, okup. Tromp. Hol., Benssen, Pr. 58' and
-      'Brüllow, gorzel. w Gosławicach, ur. Berlin 24' are its first two lines. They read
-      as two separate men, each with his own trade, place and age (the second is a
-      distiller), not as a couple, and the page does not say what the list records. (2)
-      IMG_5190 and IMG_5208: not Honrichs's marriage, but the banns of 1808 at
-      Sophiental, one of the Prince's colonies, of the schoolmaster Peter Abraham Piper,
-      for which 'die Erlaubnis hierzu' was given by Honrichs, the Prince's commissary at
-      Trąbczyn, in 1808: the Prince's man still acting there after the estates were
-      returned in 1807. Claude proposes adding both passages, and only them, as document
-      3 of this holding.
-      Options: Add both passages as document 3 / Add the Honrichs passage only / Add the Bruntsch lines only / Add neither
+- [ ] **Add Honrichs's 1808 permission at Sophiental? (IMG_5189 on hold)** (`t925-add-the-bruntsch-list`, decision). IMG_5189 (the 1838 Bruntsch list) is on hold until you look at it again. On IMG_5190 /
+      IMG_5208 (Honrichs, 1808): the entry records the 1808 marriage banns at Sophiental
+      (Olchowo, one of Prince Hohenlohe's 1805 colonies) of schoolmaster Peter Abraham
+      Piper, with "die Erlaubnis hierzu" granted by Honrichs as "Fürstl. Hohenlohescher
+      Comissarius Trompczin 1808". Its relevance is modest but concrete: it is a dated
+      witness that Hohenlohe's estate commissary at Trąbczyn was still exercising
+      authority over the colonies in 1808, after the Governing Commission returned the
+      estates to Michalina Dąbska in July 1807 (corroborating the January 1808
+      patrimonial court papers already noted in the Hohenlohe era). It is supporting
+      detail rather than essential — worth adding if you want every trace of the
+      1807-1808 transition, or fine to leave out.
+      Options: Add the Honrichs 1808 entry / Leave the Honrichs 1808 entry out
       Concerns: [Breyer's notebook, July 1936](/sources/app539680669/), [Honrichs](/people/honrichs/)
 
 ## ADWł 85 - the visitation of the Konin deanery, 1790-1791
@@ -298,32 +280,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
       go into the text afterwards.
       Concerns: [ADWł 85](/sources/adwl85/)
-
-## APP 53/6/0/-/17 (1589)
-
-- [ ] **The three hard entries of 53/6/0/-/17: leave them out, or a careful attempt?** (`t926-the-three-entries-of`, decision). You asked whether the three untranscribed entries on leaves 27 verso to 29 can be read
-      without a mass of errors. Two readers read them blind: they agree on only 38%, 42%
-      and 63% of the words, mostly the court's repeated formulas, and part where it
-      matters, at the names, the Polish glosses and the facts; the top of leaf 28 verso
-      is under a stain. So not reliably as things stand. A careful attempt is possible:
-      Claude reading band by band at high zoom against the formulas already read in the
-      transcribed entry, with a long spot sheet for you, and the names and Polish would
-      still carry marks of doubt. The notes of the holding have the details.
-      Options: Leave them out / Make the careful attempt (all three) / Make the careful attempt on entry 3 only (the clearest)
-      Concerns: [53/6/0/-/17](/sources/app536017/)
-
-## I. HA GR, Rep. 7 C, Nr. 3132 (added 2026-11-20)
-
-- [ ] **Insurgency era span (1794-1798 vs 1794-1803) and remaining Nr. 3132 points** (`t945-nr3132-remaining-points`, question). Smiłowice and Pawłów have been added to the places register (t111). Three smaller points
-      on Nr. 3132 remain: (1) The insurgency era's ownership line currently reads "1794
-      to 1798" (stopping at the 1798 Kościuszko copy); since Nr. 3132 carries Antoni
-      Prusimski's exile to his leave to return in May 1803, should the span change to
-      "1794 to 1803", or stay "1794 to 1798"? (2) Two unread words on the office slip
-      (q10 after "Sr.", q11 after "einem"). (3) The note identifying Minister von Voss,
-      which comes from Claude's knowledge rather than the file.
-      Options: Change era span to "1794 to 1803" / Leave era span as "1794 to 1798"
-      Concerns: [Nr. 3132](/sources/ihagrrep7cnr3132/)
-      Full discussion: NEEDS_CONFIRMATION, "I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803 (added 2026-11-20, branch `trampczynski-family`, published 2026-11-20)".
 
 ## Oe 1 Bü 9454
 

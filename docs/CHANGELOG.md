@@ -6690,3 +6690,9 @@ sources-icon.html`).
   - Nr. 3132 & Jezierski (t110, t111, t131): kept prusimski-wife-italy with editor's context note; added Smiłowice and Pawłów to reference/places.yml (remaining Nr. 3132 points split to t945); treated Pachoński (1973)'s General Xavier Jezierski as one man with Canon Xaver Jezierski.
   - Gazetteer (t117): merged Orliny (Słownik t. VII, p. 587) into orlina-duza.yml and added czarna-gora.yml (hill by Wrąbczynek, Słownik t. XIV, p. 16); Augustynów split to t947.
   - People & text (t126, t127, t130, t132, t100, t102): kept Prince Hohenlohe's 1746 birth year and Kościuszko's/Lubecki's reference dates; listed Paweł Prusimski's three titles (chamberlain, sub-chamberlain, treasurer/podskarbi); fixed Konin Gr.145 p. 65 English pronoun slip ("her brother" -> "their brother" Władysław, matching the Polish and family pages); t100 and t102 marked not needed.
+- Fourth batch of to-do answers (2026-12-01):
+  - Insurgency era span (t945): updated ownership line in reference/eras.yml to "1794 to 1796" (ending with Antoni Prusimski's flight to Venice in 1796).
+  - Restoration of 1807 (t129): confirmed 21 July 1807; removed from NEEDS_CONFIRMATION.
+  - Page numbers (t914): court records are enough; closed.
+  - 53/6/0/-/17 untranscribed entries (t926): wrote a focused reading plan in units/app536017/notes.md skipping the standard inspection-order boilerplate and pinpointing the 4-5 unique substantive spots per entry (leaves 27v-29).
+  - Breyer other notebooks (t925): IMG_5189 placed on hold; item updated with the relevance of Honrichs's 1808 Sophiental permission.

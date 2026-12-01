@@ -5966,4 +5966,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   (2026-12-01, t130): "Janem i Andrzejem synami jej Trąpczyńskiemi swym i Władysława
   brata swego imieniem" refers to the sons Jan and Andrzej ("their brother Władysław"),
   not Anna Bojanowska — always check the original Polish before treating a translation
-  conflict as a source conflict.
+  conflict as a source conflict.- **Insurgency era span** (the editor, 2026-12-01, t945): ends in 1796 with Antoni
+  Prusimski's flight to Venice (1794 to 1796 in eference/eras.yml).
+- **Focused reading plans for formulaic court entries** (the editor, 2026-12-01, t926):
+  when an untranscribed court-book entry repeats standard procedural boilerplate,
+  extract and point the editor only to the unique substantive spots (parties,
+  disputed places/objects, Polish glosses, damages figure) rather than asking them
+  to read the entire formula.

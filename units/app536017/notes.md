@@ -58,6 +58,35 @@ mass of doubt. A usable text would need a band-by-band reading by Claude at
 high zoom against entry 1's known formulas, and a long spot sheet for the
 editor, and would still leave the names and the Polish doubtful.
 
+**Focused reading plan (2026-12-01, to-do t926):** at the editor's word,
+skip the repeated court inspection-order boilerplate (the second half of
+each entry: ordering the *visio juridica*, messenger chosen by the
+defendant, six-week deadline, attendance, return term) and check only the
+unique substantive spots:
+
+1. **Entry 1 — "Łukomski Visionem…" (leaves 27v–28):** (a) 27v top:
+   heading and defendant's given name (*Stanislaus*/*Stanislaum* Łukomski);
+   (b) 27v upper-middle: pond built at Łukom, timing (*anno proximo*) and
+   collaborators (*certis viris*); (c) 27v middle: flooded Trąbczyn, Nowa
+   Wieś and Osiny, water mechanism (derivation vs retention), and the Polish
+   gloss on the trees; (d) 27v middle-lower: 10,000 Hungarian florins
+   valuation and equal damages, struck-out words.
+2. **Entry 2 — "Thrampczinskich Visio" (leaves 28–28v):** (a) 28 top:
+   brothers Nicolaus and Joannes Trąmpczyński vs Albertus Trąmpczyński
+   O(r)sa; (b) 28 upper-middle: shared ancient pond in the stream between
+   Trąbczyn and *minus Sezlieuo/Sezlinow* (Szetlewek); (c) 28 middle:
+   allegation that Albertus seized the whole pond / plaintiffs' half;
+   (d) 28 middle: damages figure (*Milli Marc[as?] polon.* — 1,000 Polish
+   marks?); (e) 28v lower/stain: what remains legible under the stain.
+3. **Entry 3 — "Eorundem Visio" (leaves 28v–29):** (a) 28v top: Nicolaus
+   and Joannes vs Albertus and link to the earlier Nicolaus; (b) 28v
+   upper-middle: violent occupation of *praedium Drzezgi* (Drzazgi) and
+   arable/meadow extent; (c) 28v middle–bottom: boundary route involving
+   Kurono/Sezlyewo, Bys…, and the river into Lake Garmyr (Garmin) to the
+   shared pond; (d) 29 top: Sezlinow meadows and estate position in
+   Trąbczyn; (e) 29 upper-middle: damages figure (*ad quorum/quos millia
+   florenorum*).
+
 ## The re-reading (2026-10-07)
 
 `intake/corrections.py`: the three paragraphs replaced whole by a reading

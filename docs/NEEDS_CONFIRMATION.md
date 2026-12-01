@@ -127,9 +127,6 @@ changes a page until you rule:
   "Paris 18 Nov 1815" but ending "on 13 April" with no year (I. HA Rep. ...
   Nr. 12765, document 10). The page says "between 31 January and 13 April
   1816", taking the note's 13 April for 1816.
-- **The restoration of 1807.** The Governing Commission's resolution is of
-  21 July 1807; later documents give 5 June (Napoleon's decree for Wybicki,
-  extended to her) and 1 July. The pages follow 21 July.
 - **Removed from Michalina Prusimska's documents**: the decree of 1784
   (Poznań Gr.1181), whose "Prusimska" are Katarzyna and Teresa of the
   earlier generations.
@@ -2449,10 +2446,7 @@ Read `units/ihagrrep7cnr3132/notes.md` first.
    pass of the literature index) if wanted.
 6. **Places not in the register**: Jezierski's "Neustadt" is a Nowe Miasto
    not identified, shut out of the register's Neustadt.
-7. **The insurgency era's ownership line** says "1794 to 1798"; this file
-   carries Prusimski's exile to 1803 (the timeline event of 10 May 1803 is in
-   that era). Change the span?
-8. **Context from outside the file** in the holding's page: Otto Karl
+7. **Context from outside the file** in the holding's page: Otto Karl
    Friedrich von Voss named as the minister for South Prussia (Claude's
    knowledge; the file has only "von Voss", "Et. Min.").
 

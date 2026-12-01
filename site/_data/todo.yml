@@ -491,23 +491,6 @@ groups:
     note: ''
     editor_note: ''
     h: 34ef13a7
-  - id: t129-the-restoration-of-1807
-    title: 'The restoration of 1807: which date?'
-    kind: question
-    text: The Governing Commission's resolution returning Michalina Dąbska's Prusimski estates is of 21
-      July 1807; later documents give 5 June (Napoleon's decree for Wybicki, extended to her) and 1 July.
-      The pages follow 21 July. Confirm?
-    options:
-    - 21 July
-    - 5 June
-    - 1 July
-    links:
-    - label: AGAD 1/174/0/1/6
-      href: /sources/agad1174016/
-    nc: The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)
-    note: ''
-    editor_note: ''
-    h: 56d906f3
 - name: Links to the sources online
   items:
   - id: t912-online-addresses
@@ -542,43 +525,23 @@ groups:
     note: ''
     editor_note: ''
     h: 4075c425
-- name: Page numbers in the texts
-  items:
-  - id: t914-page-numbers-other
-    title: Which other holdings should show page numbers?
-    kind: decision
-    text: 'The court records now show their leaf numbers ("[p. 585v]") at the head of each page''s text,
-      in every view: 29 holdings, from the numbers your transcription files give. The others (the Hohenlohe
-      letters, the Prussian and Polish government files, Breyer''s papers) are numbered in the edition
-      by their scans only; their own folio numbers are not recorded. If you want them too, send the transcription
-      files that carry them.'
-    options:
-    - The court records are enough
-    - Add them for the other holdings too (I will send the files)
-    links: []
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 54449aca
 - name: APP 53/968/0/-/669 - Breyer's notebooks
   items:
   - id: t925-add-the-bruntsch-list
-    title: Add the Bruntsch list and the Honrichs permission of 1808?
+    title: Add Honrichs's 1808 permission at Sophiental? (IMG_5189 on hold)
     kind: decision
-    text: 'Claude and two readers read the two passages you named in Breyer''s other notebooks (units/app539680669/intake/other_notebooks_2026-11-28.md).
-      (1) IMG_5189: a list of 1838, each line one person: ''Bruntsch, okup. Tromp. Hol., Benssen, Pr.
-      58'' and ''Brüllow, gorzel. w Gosławicach, ur. Berlin 24'' are its first two lines. They read as
-      two separate men, each with his own trade, place and age (the second is a distiller), not as a couple,
-      and the page does not say what the list records. (2) IMG_5190 and IMG_5208: not Honrichs''s marriage,
-      but the banns of 1808 at Sophiental, one of the Prince''s colonies, of the schoolmaster Peter Abraham
-      Piper, for which ''die Erlaubnis hierzu'' was given by Honrichs, the Prince''s commissary at Trąbczyn,
-      in 1808: the Prince''s man still acting there after the estates were returned in 1807. Claude proposes
-      adding both passages, and only them, as document 3 of this holding.'
+    text: 'IMG_5189 (the 1838 Bruntsch list) is on hold until you look at it again. On IMG_5190 / IMG_5208
+      (Honrichs, 1808): the entry records the 1808 marriage banns at Sophiental (Olchowo, one of Prince
+      Hohenlohe''s 1805 colonies) of schoolmaster Peter Abraham Piper, with "die Erlaubnis hierzu" granted
+      by Honrichs as "Fürstl. Hohenlohescher Comissarius Trompczin 1808". Its relevance is modest but
+      concrete: it is a dated witness that Hohenlohe''s estate commissary at Trąbczyn was still exercising
+      authority over the colonies in 1808, after the Governing Commission returned the estates to Michalina
+      Dąbska in July 1807 (corroborating the January 1808 patrimonial court papers already noted in the
+      Hohenlohe era). It is supporting detail rather than essential — worth adding if you want every trace
+      of the 1807-1808 transition, or fine to leave out.'
     options:
-    - Add both passages as document 3
-    - Add the Honrichs passage only
-    - Add the Bruntsch lines only
-    - Add neither
+    - Add the Honrichs 1808 entry
+    - Leave the Honrichs 1808 entry out
     links:
     - label: Breyer's notebook, July 1936
       href: /sources/app539680669/
@@ -587,7 +550,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 7f290157
+    h: 2a700dcc
 - name: ADWł 85 - the visitation of the Konin deanery, 1790-1791
   items:
   - id: t935-adwl85-added-pages-sheet
@@ -606,51 +569,6 @@ groups:
     note: ''
     editor_note: ''
     h: 87e04eeb
-- name: APP 53/6/0/-/17 (1589)
-  items:
-  - id: t926-the-three-entries-of
-    title: 'The three hard entries of 53/6/0/-/17: leave them out, or a careful attempt?'
-    kind: decision
-    text: 'You asked whether the three untranscribed entries on leaves 27 verso to 29 can be read without
-      a mass of errors. Two readers read them blind: they agree on only 38%, 42% and 63% of the words,
-      mostly the court''s repeated formulas, and part where it matters, at the names, the Polish glosses
-      and the facts; the top of leaf 28 verso is under a stain. So not reliably as things stand. A careful
-      attempt is possible: Claude reading band by band at high zoom against the formulas already read
-      in the transcribed entry, with a long spot sheet for you, and the names and Polish would still carry
-      marks of doubt. The notes of the holding have the details.'
-    options:
-    - Leave them out
-    - Make the careful attempt (all three)
-    - Make the careful attempt on entry 3 only (the clearest)
-    links:
-    - label: 53/6/0/-/17
-      href: /sources/app536017/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: b1489c72
-- name: I. HA GR, Rep. 7 C, Nr. 3132 (added 2026-11-20)
-  items:
-  - id: t945-nr3132-remaining-points
-    title: Insurgency era span (1794-1798 vs 1794-1803) and remaining Nr. 3132 points
-    kind: question
-    text: 'Smiłowice and Pawłów have been added to the places register (t111). Three smaller points on
-      Nr. 3132 remain: (1) The insurgency era''s ownership line currently reads "1794 to 1798" (stopping
-      at the 1798 Kościuszko copy); since Nr. 3132 carries Antoni Prusimski''s exile to his leave to return
-      in May 1803, should the span change to "1794 to 1803", or stay "1794 to 1798"? (2) Two unread words
-      on the office slip (q10 after "Sr.", q11 after "einem"). (3) The note identifying Minister von Voss,
-      which comes from Claude''s knowledge rather than the file.'
-    options:
-    - Change era span to "1794 to 1803"
-    - Leave era span as "1794 to 1798"
-    links:
-    - label: Nr. 3132
-      href: /sources/ihagrrep7cnr3132/
-    nc: 'I. HA GR, Rep. 7 C, Nr. 3132: Prusimski''s and Jezierski''s leave to return, 1803 (added 2026-11-20,
-      branch `trampczynski-family`, published 2026-11-20)'
-    note: ''
-    editor_note: ''
-    h: 9c5d718e
 - name: Oe 1 Bü 9454
   items:
   - id: t946-oe1bu9454-scan-words
@@ -686,9 +604,9 @@ groups:
     editor_note: ''
     h: 4f1f38c7
 counts:
-  question: 5
-  decision: 4
+  question: 3
+  decision: 2
   task: 10
   claude: 11
   waiting: 8
-total: 38
+total: 34
