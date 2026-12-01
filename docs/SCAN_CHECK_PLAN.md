@@ -1,0 +1,63 @@
+# The scan check: plan
+
+The editor, 2026-12-01, after the teacher's contract of 1820 (53/968/0/-/782) and Stägemann's note
+(Nr. 12765, 10) were put right from the scans: "Are there other documents that need this kind of check?
+[...] Write this as a to-do with a detailed plan, and then start with group 1."
+
+## 1. What it is
+
+The transcriptions that were never compared with their scans in full are read against them, word by word.
+What the page shows plainly is corrected; what it does not stays, with its mark of doubt, or goes to the
+editor on a spot sheet. Everything that rests on a changed word follows in the same sitting. It is not
+the tidying of a text: the writer's spelling, slips and abbreviations stay (docs/EDITORIAL_RULES.md).
+
+The survey behind it: every unit.yml's `prepared:` says how its transcription was made and checked
+(`c-claude-full`, `c-editor-full`; `c-claude-witness` means corrected only where a second witness proved
+it), and the counts of `[?]`, `[uncertain`, `[illegible` and `[written` per holding show where the German
+was not understood. No scan was opened for the survey.
+
+Left out: Pyzdry Gr.115 (the editor ruled their transcription authoritative), the Kodeks (no page
+images), and every holding already compared in full.
+
+## 2. The groups
+
+| Group | Holding | Pages | Why |
+|---|---|---|---|
+| 1 | 53/968/0/-/545, the three prose sheets (0031-0033) | 3 | kept as typed, never compared |
+| 1 | 53/4/0/-/62 | 1 | 51 words, two corrected at the editor's word, the rest not compared |
+| 1 | Kalisz Gr.414, the recital of the Tribunal's decrees | 2 | about 200 words not compared |
+| 1 | Kalisz Gr.425, the body of the adjournment | 2 | about 170 words not compared |
+| 1 | Konin Gr.136, the manor buildings (leaves 121 verso, 122) | 2 | about 540 words not compared |
+| 2 | Nr. 12765, the rest | 47 | 34 `[?]`; 47 uncertain and 12 illegible places in the English |
+| 2 | Nr. 3709 | 19 | 14 `[?]`; corrected only where something else proved it |
+| 3 | Poznań Gr.1181 | 14 | 141 `[?]`; with the Latin audit, whose 61 open rows are ready |
+| 4 | 53/71/0/-/57; Nr. 3570; Nr. 3705; Oe 1 U 199 | 21; 22; 17; 15 | corrected only where a second witness proved it |
+| large | Oe 1 Bü 14525; 14526; 9454 | 165; 287; 870 | each a project of its own, planned when the editor asks |
+
+## 3. The method, page by page
+
+1. **Bands.** A script cuts each page into overlapping bands at full width (`scratch/scan_check/bands.py`).
+2. **Two readers, Sonnet, independent** (WORKING_NOTES, "Sub-agents and token use"): the led reader has
+   the transcription and reports every place where the page differs; the blind reader has only the images
+   and transcribes. Each says which bands it did not open. They write to `scratch/scan_check/` only.
+3. **Claude settles** every difference on the crop. A correction needs the letters on the page, plainly;
+   for a word that is not plain, a second thing that proves it (a formula, the same word elsewhere on the
+   page, a sentence with one possible reading). A reading only one reader gives, and that the crop does
+   not show plainly to Claude, is a question. Names and figures are changed only where every letter or
+   figure is plain, and always reported to the editor by name.
+4. **The rest is asked**: a spot sheet per group (`pipeline/review/queries.py`) with the crop.
+5. **Everything that rests on the word**: the English (and the editor's layout of it, through
+   `english_layout`), the summaries in both languages in every place they are kept, the holding's page, the
+   claim check, the people and place patterns, the timeline, the glossary hits, the connections.
+6. **The record**: the holding's `notes.md` (what was read, what was not), `intake/changes.yml` for the
+   page of changes, `prepared:` in unit.yml (so that the survey stays true), the changelog, the progress
+   table below.
+7. **Build, check, commit** per holding; nothing is published before the editor's word.
+
+Free: the readers are part of the session; no paid model run.
+
+## 4. Progress
+
+| Holding | Read | Settled | Committed |
+|---|---|---|---|
+| Group 1 | 2026-12-01: Claude and the blind reader; the led reader at work | - | - |
