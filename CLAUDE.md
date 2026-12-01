@@ -192,6 +192,15 @@ German follows the editor's English layout").
 
 ## Where things stand (2026-11-01)
 
+- **APP 53/17/0/-/Konin Gr.150 - Zielonacki cites Prusimski, 1781** (slug
+  `app53170koningr150`, added and translated 2026-11-29, **published 2026-12-01**): leaf 294, one
+  Latin document, one page: the citation of 9 April 1781 over 21,000 złoty that
+  Katarzyna Prusimska had borrowed and the jewels, stock and grain taken at Trąbczyn
+  at her death; very probably the copy that Konin Gr.118, document 2, names.
+  Claude's first pass, every line checked by the editor. Open: two
+  identifications (NEEDS_CONFIRMATION), t946 ("ott~" in Gr.118). Read
+  `units/app53170koningr150/notes.md` first.
+
 - **APP 53/17/0/-/Konin Gr.142 - the delivery of Lusnia, 1771** (slug
   `app53170koningr142`, added, **translated and published 2026-11-29**):
   leaves 105a to 105d, two signed copies of the act by which the Lusnia wood and

@@ -2,7 +2,7 @@
  {
   "entity": "trabczyn",
   "display": "Trąbczyn",
-  "count": 924,
+  "count": 926,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -80,6 +80,7 @@
    "app53170koningr142-1",
    "app53170koningr142-2",
    "app53170koningr145-1",
+   "app53170koningr150-1",
    "app53170koningr153-1",
    "app53170koningr153-2",
    "app5320pozgr1181-1",
@@ -4154,6 +4155,24 @@
     "scan": "APP_53_17_0_Konin_Gr_117_0360_a1-L12_02.jpg",
     "line": 69,
     "doc_line": 3
+   },
+   {
+    "uid": "app53170koningr150-1",
+    "surface": "Trąbczyn",
+    "page": 1,
+    "page_id": "0294_a",
+    "scan": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg",
+    "line": 5,
+    "doc_line": 3
+   },
+   {
+    "uid": "app53170koningr150-1",
+    "surface": "Trąbczyn",
+    "page": 1,
+    "page_id": "0294_a",
+    "scan": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg",
+    "line": 23,
+    "doc_line": 21
    },
    {
     "uid": "app53170koningr118-3",
@@ -12177,7 +12196,7 @@
  {
   "entity": "kalisz",
   "display": "Kalisz (Kalisch)",
-  "count": 336,
+  "count": 337,
   "documents": [
    "adwl85-1",
    "adwl85-2",
@@ -12223,6 +12242,7 @@
    "app53170koningr142-1",
    "app53170koningr142-2",
    "app53170koningr145-1",
+   "app53170koningr150-1",
    "app53170koningr153-1",
    "app5320pozgr1181-1",
    "app536040-1",
@@ -12950,6 +12970,15 @@
     "scan": "APP_53_17_0_Konin_Gr_118_0173_a1-L1_01.jpg",
     "line": 4,
     "doc_line": 2
+   },
+   {
+    "uid": "app53170koningr150-1",
+    "surface": "Calissien[sis]",
+    "page": 1,
+    "page_id": "0294_a",
+    "scan": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg",
+    "line": 12,
+    "doc_line": 10
    },
    {
     "uid": "app53170koningr118-2",

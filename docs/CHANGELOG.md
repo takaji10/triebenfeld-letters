@@ -6653,3 +6653,7 @@ sources-icon.html`).
 - `pipeline/guide/check_quotes.py`: every Latin quotation of the guide must stand in a transcription; run by `pipeline/verify_site.py`. Chapter 3's quotations brought up to the Latin audit's expansions (one requoted from Konin Gr.118, doc. 26, with its link; "etc." in the royal title made "...").
 - The contents page links chapter 4; chapters 3 and 4 have previous and next links at the foot.
 - Paciorkowski cited directly where the guide explains boundary procedure (the editor's word, 2026-11-29): chapter 4 gains "What a protest was worth in a boundary case" (pp. 4, 12, 39, 64), chapter 3 the viewing as evidence at the hearing (p. 43). `check_quotes.py` also checks quotations from the literature's original texts.
+
+## 2026-11-29 - Konin Gr.150: Zielonacki cites Prusimski, 1781
+
+- New holding `app53170koningr150` (leaf 294, one document): the citation of 9 April 1781 over Katarzyna Prusimska's debt of 21,000 złoty and the goods taken at Trąbczyn; transcribed in session, checked by the editor on a spot sheet, translated, claim-checked; connection `zielonacki-grab-1781`; Katarzyna's person page extended.

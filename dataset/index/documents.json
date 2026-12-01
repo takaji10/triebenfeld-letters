@@ -4580,6 +4580,47 @@
   "permalink": "/documents/app53170koningr118/1/"
  },
  {
+  "uid": "app53170koningr150-1",
+  "unit": "app53170koningr150",
+  "letter_id": "1",
+  "doc_type": "summons",
+  "language": "la",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "repository": "app-poznan",
+  "date_iso": "1781-04-09",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Piotrków",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 1,
+  "n_lines": 34,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0294_a",
+    "image": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 2,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "summons 1",
+  "path": "documents/app53170koningr150-1.json",
+  "text_path": "text/app53170koningr150-1.txt",
+  "permalink": "/documents/app53170koningr150/1/"
+ },
+ {
   "uid": "app53170koningr118-2",
   "unit": "app53170koningr118",
   "letter_id": "2",

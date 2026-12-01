@@ -1,0 +1,15 @@
+# The claim check of the German summary of APP 53/17/0/-/Konin Gr.150, made in
+# session on 2026-11-29 under the rules read_letters.py --verify gives its
+# checker: each statement held to the document, as supported, overstated or
+# unsupported, and the summary then only weakened or cut, never added to.
+#
+# Result: 7 statements, all supported.
+
+app53170koningr150-001:
+- {claim: "im Namen König Stanisław Augusts, am 9. April 1781 in Petrikau", verdict: supported, where: "Stanislaus Augustus Dei Gratia Rex Poloniæ ... Dat[um] Petricoviæ F[e]r[i]a 2da p[os]t D[omini]cam Ramispalmarum ... 1781"}
+- {claim: "Stefan Zielonacki, Richter am Landgericht Kalisch, lädt Antoni Prusimski, Starost von Niszczewice und Erbherrn von Trąbczyn", verdict: supported, where: "Tibi ... Antonio Prusimski Cap[ita]neo Nieszczevien[si] ... B[ono]rum Trąbczyn et aliorum hæred[i] ... Ad Instantiam M[agnifi]ci Stephani Zielonacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]"}
+- {claim: "vor das Gericht, das auf ein Dekret des Krontribunals hin am Montag nach Pfingsten auf dem Grund des Gutes Grab tagen soll", verdict: supported, where: "Juditio Cond[escenso]r[ia]li in Fundum B[ono]rum Grab Robore Decr[et]i Tribunalitij Condescensuro ... F[e]r[i]a 2da p[os]t Festa Solennia Sacri Pentecosten"}
+- {claim: "21.000 Złoty mit den vorenthaltenen Zinsen, die nach Zielonackis Darstellung Katarzyna Prusimska, die verstorbene Frau von Prusimskis Onkel, bei Zielonacki aufgenommen hatte", verdict: supported, where: "21000 f[lorenorum] p[olonicalium] ... a se Actore p[er] ol[im] M[agnifi]cam Catharinam de Rozrazewskie ultimo voto Prusimska Patruam tuam Contractæ ... una cum p[ro]visio[ni]b[us] retentis sibi Actori solvas"}
+- {claim: "um eine Forderung von Prusimskis verstorbener Tante Zakrzewska, geborener Prusimska, abzulösen", verdict: supported, where: "in deportationem Oneris ol[im] M[agnifi]cæ de Prusimskie Zakrzewska ... Amittæ tuæ"}
+- {claim: "die der Tante aufgrund eines Dekrets des Tribunals ausgezahlt worden waren", verdict: supported, where: "et eid[em] Amittæ tuæ mediante Decr[et]o Trib[una]litio exolutæ"}
+- {claim: "den Schmuck, das Inventar und das Getreide, die er nach Zielonackis Darstellung bei Katarzynas Tod auf Trąbczyn an sich genommen hatte, ihrem Nachlass zurückgeben und das beeiden", verdict: supported, where: "Clenodia Inventaria adora morte ejus in bonis Trąbczyn p[er] Te p[rae]venta ad Massam substantiæ ... Comportes Comport[atio]nis Comproba[ti]one juratoria p[er] Te p[rae]stand[a] mediante"}

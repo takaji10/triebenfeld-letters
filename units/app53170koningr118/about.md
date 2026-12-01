@@ -18,4 +18,4 @@ Since 1775 two boundary decrees had stood against each other: that of the parlia
 
 ### Related holdings
 
-The commission's decree of 1775: [[unit:app53170koningr145]]. The registers before this one: [[unit:app53170koningr116]], [[unit:app53170koningr117]]. Katarzyna Prusimska: [[unit:app53170koningr136]], [[unit:app536045]]. <!-- context -->
+The commission's decree of 1775: [[unit:app53170koningr145]]. The registers before this one: [[unit:app53170koningr116]], [[unit:app53170koningr117]]. Zielonacki's citation to Grab of 1781: [[unit:app53170koningr150]]. Katarzyna Prusimska: [[unit:app53170koningr136]], [[unit:app536045]]. <!-- context -->

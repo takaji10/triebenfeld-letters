@@ -217,6 +217,12 @@
   docs: 1
   span: "1798"
   letters: [{id: "1", uid: "ossol2289-1", url: "/documents/ossol2289/1/", unit_label: "B. Ossol. rkp. 2289 II"}]
+- name: "Piotrków"
+  slug: "piotrkow"
+  count: 1
+  docs: 1
+  span: "1781"
+  letters: [{id: "1", uid: "app53170koningr150-1", url: "/documents/app53170koningr150/1/", unit_label: "53/17/0/-/Konin Gr.150"}]
 - name: "Potsdam"
   slug: "potsdam"
   count: 1

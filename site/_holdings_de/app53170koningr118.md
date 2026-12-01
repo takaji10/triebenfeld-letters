@@ -37,7 +37,7 @@ Antoni Prusimski erscheint hier als „Ostroróg Prusimski“ und als Ritter des
 
 ### Verwandte Bestände
 
-Das Dekret der Kommission von 1775: <a href="{{ '/de/quellen/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. Die vorangehenden Register: <a href="{{ '/de/quellen/app53170koningr116/' | relative_url }}">53/17/0/-/Konin Gr.116</a>, <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. Katarzyna Prusimska: <a href="{{ '/de/quellen/app53170koningr136/' | relative_url }}">53/17/0/-/Konin Gr.136</a>, <a href="{{ '/de/quellen/app536045/' | relative_url }}">53/6/0/-/45</a>. <!-- context -->
+Das Dekret der Kommission von 1775: <a href="{{ '/de/quellen/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. Die vorangehenden Register: <a href="{{ '/de/quellen/app53170koningr116/' | relative_url }}">53/17/0/-/Konin Gr.116</a>, <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. Zielonackis Ladung nach Grab von 1781: <a href="{{ '/de/quellen/app53170koningr150/' | relative_url }}">53/17/0/-/Konin Gr.150</a>. Katarzyna Prusimska: <a href="{{ '/de/quellen/app53170koningr136/' | relative_url }}">53/17/0/-/Konin Gr.136</a>, <a href="{{ '/de/quellen/app536045/' | relative_url }}">53/6/0/-/45</a>. <!-- context -->
 
 <!--prepared-->
 

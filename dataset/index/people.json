@@ -2,7 +2,7 @@
  {
   "entity": "prusimski",
   "display": "Antoni Prusimski, Starost of Niszczewice",
-  "count": 521,
+  "count": 522,
   "documents": [
    "adwl85-1",
    "agad118501169-1",
@@ -79,6 +79,7 @@
    "app53170koningr142-1",
    "app53170koningr142-2",
    "app53170koningr145-1",
+   "app53170koningr150-1",
    "app53170koningr153-1",
    "app53170koningr153-2",
    "app5320pozgr1181-1",
@@ -1688,6 +1689,15 @@
     "page_id": "0508_a1",
     "scan": "APP_53_17_0_Konin_Gr_117_0508_a1-L13_01.jpg",
     "line": 74,
+    "doc_line": 2
+   },
+   {
+    "uid": "app53170koningr150-1",
+    "surface": "Prusimski",
+    "page": 1,
+    "page_id": "0294_a",
+    "scan": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg",
+    "line": 4,
     "doc_line": 2
    },
    {
@@ -66900,6 +66910,123 @@
   ]
  },
  {
+  "entity": "prusimska-katarzyna",
+  "display": "Katarzyna Prusimska, born Rozdrażewska",
+  "count": 11,
+  "documents": [
+   "adwl85-1",
+   "app53170koningr115-1",
+   "app53170koningr117-7",
+   "app53170koningr117-8",
+   "app53170koningr118-14",
+   "app53170koningr136-1",
+   "app53170koningr150-1",
+   "app536045-1",
+   "app539680783-1"
+  ],
+  "mentions": [
+   {
+    "uid": "app53170koningr136-1",
+    "surface": "Prusimska",
+    "page": 4,
+    "page_id": "0123_a2",
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
+    "line": 50,
+    "doc_line": 45
+   },
+   {
+    "uid": "app536045-1",
+    "surface": "Prusimska",
+    "page": 1,
+    "page_id": "0673_a1",
+    "scan": "APP_53_6_0_45_0673_a1-L1_01.jpg",
+    "line": 3,
+    "doc_line": 1
+   },
+   {
+    "uid": "app536045-1",
+    "surface": "Prusimska",
+    "page": 2,
+    "page_id": "0673_a2",
+    "scan": "APP_53_6_0_45_0673_a2-L1_02.jpg",
+    "line": 5,
+    "doc_line": 2
+   },
+   {
+    "uid": "app53170koningr115-1",
+    "surface": "Prusimska",
+    "page": 1,
+    "page_id": "0004_a1",
+    "scan": "APP_53_17_0_Konin_Gr_115_0004_a1-L1_01.jpg",
+    "line": 4,
+    "doc_line": 2
+   },
+   {
+    "uid": "app53170koningr117-7",
+    "surface": "Prusimska",
+    "page": 2,
+    "page_id": "0072_a1",
+    "scan": "APP_53_17_0_Konin_Gr_117_0072_a1-L7_02.jpg",
+    "line": 41,
+    "doc_line": 5
+   },
+   {
+    "uid": "app53170koningr117-8",
+    "surface": "Prusimska",
+    "page": 1,
+    "page_id": "0072_a2",
+    "scan": "APP_53_17_0_Konin_Gr_117_0072_a2-L8_01.jpg",
+    "line": 46,
+    "doc_line": 2
+   },
+   {
+    "uid": "app53170koningr150-1",
+    "surface": "Prusimska",
+    "page": 1,
+    "page_id": "0294_a",
+    "scan": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg",
+    "line": 19,
+    "doc_line": 17
+   },
+   {
+    "uid": "app53170koningr150-1",
+    "surface": "Prusimska",
+    "page": 1,
+    "page_id": "0294_a",
+    "scan": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg",
+    "line": 25,
+    "doc_line": 23
+   },
+   {
+    "uid": "app53170koningr118-14",
+    "surface": "Prusimska",
+    "page": 1,
+    "page_id": "0496_a1",
+    "scan": "APP_53_17_0_Konin_Gr_118_0496_a1-L14_01.jpg",
+    "line": 70,
+    "doc_line": 2
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Prusimskiey",
+    "page": 5,
+    "page_id": "0025_b",
+    "scan": "ADWl_85_0025_b-L1_05.jpg",
+    "line": 40,
+    "doc_line": 34
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Prusińska",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
+    "line": 28,
+    "doc_line": 19
+   }
+  ]
+ },
+ {
   "entity": "przespolewski",
   "display": "Przespolewski",
   "count": 11,
@@ -68606,104 +68733,6 @@
     "scan": "III_HA_MdA_III_Nr_12367_0004_a-L3_01.jpg",
     "line": 19,
     "doc_line": 1
-   }
-  ]
- },
- {
-  "entity": "prusimska-katarzyna",
-  "display": "Katarzyna Prusimska, born Rozdrażewska",
-  "count": 9,
-  "documents": [
-   "adwl85-1",
-   "app53170koningr115-1",
-   "app53170koningr117-7",
-   "app53170koningr117-8",
-   "app53170koningr118-14",
-   "app53170koningr136-1",
-   "app536045-1",
-   "app539680783-1"
-  ],
-  "mentions": [
-   {
-    "uid": "app53170koningr136-1",
-    "surface": "Prusimska",
-    "page": 4,
-    "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 50,
-    "doc_line": 45
-   },
-   {
-    "uid": "app536045-1",
-    "surface": "Prusimska",
-    "page": 1,
-    "page_id": "0673_a1",
-    "scan": "APP_53_6_0_45_0673_a1-L1_01.jpg",
-    "line": 3,
-    "doc_line": 1
-   },
-   {
-    "uid": "app536045-1",
-    "surface": "Prusimska",
-    "page": 2,
-    "page_id": "0673_a2",
-    "scan": "APP_53_6_0_45_0673_a2-L1_02.jpg",
-    "line": 5,
-    "doc_line": 2
-   },
-   {
-    "uid": "app53170koningr115-1",
-    "surface": "Prusimska",
-    "page": 1,
-    "page_id": "0004_a1",
-    "scan": "APP_53_17_0_Konin_Gr_115_0004_a1-L1_01.jpg",
-    "line": 4,
-    "doc_line": 2
-   },
-   {
-    "uid": "app53170koningr117-7",
-    "surface": "Prusimska",
-    "page": 2,
-    "page_id": "0072_a1",
-    "scan": "APP_53_17_0_Konin_Gr_117_0072_a1-L7_02.jpg",
-    "line": 41,
-    "doc_line": 5
-   },
-   {
-    "uid": "app53170koningr117-8",
-    "surface": "Prusimska",
-    "page": 1,
-    "page_id": "0072_a2",
-    "scan": "APP_53_17_0_Konin_Gr_117_0072_a2-L8_01.jpg",
-    "line": 46,
-    "doc_line": 2
-   },
-   {
-    "uid": "app53170koningr118-14",
-    "surface": "Prusimska",
-    "page": 1,
-    "page_id": "0496_a1",
-    "scan": "APP_53_17_0_Konin_Gr_118_0496_a1-L14_01.jpg",
-    "line": 70,
-    "doc_line": 2
-   },
-   {
-    "uid": "adwl85-1",
-    "surface": "Prusimskiey",
-    "page": 5,
-    "page_id": "0025_b",
-    "scan": "ADWl_85_0025_b-L1_05.jpg",
-    "line": 40,
-    "doc_line": 34
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Prusińska",
-    "page": 2,
-    "page_id": "0006_a1",
-    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
-    "line": 28,
-    "doc_line": 19
    }
   ]
  },

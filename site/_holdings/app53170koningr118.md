@@ -29,7 +29,7 @@ Since 1775 two boundary decrees had stood against each other: that of the parlia
 
 ### Related holdings
 
-The commission's decree of 1775: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. The registers before this one: <a href="{{ '/sources/app53170koningr116/' | relative_url }}">53/17/0/-/Konin Gr.116</a>, <a href="{{ '/sources/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. Katarzyna Prusimska: <a href="{{ '/sources/app53170koningr136/' | relative_url }}">53/17/0/-/Konin Gr.136</a>, <a href="{{ '/sources/app536045/' | relative_url }}">53/6/0/-/45</a>. <!-- context -->
+The commission's decree of 1775: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. The registers before this one: <a href="{{ '/sources/app53170koningr116/' | relative_url }}">53/17/0/-/Konin Gr.116</a>, <a href="{{ '/sources/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. Zielonacki's citation to Grab of 1781: <a href="{{ '/sources/app53170koningr150/' | relative_url }}">53/17/0/-/Konin Gr.150</a>. Katarzyna Prusimska: <a href="{{ '/sources/app53170koningr136/' | relative_url }}">53/17/0/-/Konin Gr.136</a>, <a href="{{ '/sources/app536045/' | relative_url }}">53/6/0/-/45</a>. <!-- context -->
 
 <!--prepared-->
 

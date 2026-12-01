@@ -1,0 +1,39 @@
+# Editorial rulings for 53/17/0/-/Konin Gr.150 (APP).
+#
+# One document (the editor, 2026-11-29): the citation of Antoni Prusimski by
+# Stefan Zielonacki. 2026-11-29.
+
+places:
+  # Place of writing: "Dat[um] Petricoviæ".
+  overrides:
+    "1": Piotrków
+
+dates:
+  # [year, month, day, precision]; read off the document: "F[e]r[i]a 2da p[os]t
+  # D[omini]cam Ramispalmarum q[u]adr[agesima]lem p[ro]x[im]a A[nn]o D[omi]ni
+  # 1781": Easter 1781 was 15 April, Palm Sunday the 8th, the Monday the 9th.
+  read:
+    "1": [1781, 4, 9, "day"]
+  supplied: {}
+  twin: {}
+  inferred: {}
+  sitting: {}
+  no_date: []
+
+documents:
+  doc_type:
+    "1": summons
+
+  language:
+    "1": la
+
+  duplicate_of: {}
+  split_note: {}
+  relations: {}
+
+  # The estate the document is ABOUT, as slugs from reference/places.yml.
+  estates:
+    "1": [trabczyn]
+
+damage:
+  letters: []

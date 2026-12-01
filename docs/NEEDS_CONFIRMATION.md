@@ -9,6 +9,13 @@ reason to change the text without the editor.
 The `review/<slug>/` files named below are generated and not in the
 repository; they are on the working machine.
 
+## APP 53/17/0/-/Konin Gr.150: Zielonacki's citation of 1781 (added 2026-11-29)
+
+Two identifications of Claude's: the citation is the copy that Konin Gr.118, document 2, notes as "in
+productis"; and the aunt "Zakrzewska, born Prusimska" is Marianna, second married to Kazimierz
+Zakrzewski (Konin Gr.118, document 24; Poznań Gr.1181). The day of the hearing, "the Monday after the
+solemn feast of Pentecost" 1781, is 4 or 11 June.
+
 ## APP 53/17/0/-/Konin Gr.142: the delivery of Lusnia (added 2026-11-29)
 
 - **The year of the third judgment against Antoni Prusimski**: 1771 in both Konin copies (the

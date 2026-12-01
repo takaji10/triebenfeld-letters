@@ -26,4 +26,4 @@ Antoni Prusimski erscheint hier als „Ostroróg Prusimski“ und als Ritter des
 
 ### Verwandte Bestände
 
-Das Dekret der Kommission von 1775: [[unit:app53170koningr145]]. Die vorangehenden Register: [[unit:app53170koningr116]], [[unit:app53170koningr117]]. Katarzyna Prusimska: [[unit:app53170koningr136]], [[unit:app536045]]. <!-- context -->
+Das Dekret der Kommission von 1775: [[unit:app53170koningr145]]. Die vorangehenden Register: [[unit:app53170koningr116]], [[unit:app53170koningr117]]. Zielonackis Ladung nach Grab von 1781: [[unit:app53170koningr150]]. Katarzyna Prusimska: [[unit:app53170koningr136]], [[unit:app536045]]. <!-- context -->

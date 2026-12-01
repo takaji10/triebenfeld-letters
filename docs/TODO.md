@@ -6,18 +6,19 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-66 open: 15 question, 16 decision, 16 task, 11 claude, 8 waiting.
+66 open: 15 question, 17 decision, 15 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
-- [ ] **Konin Gr.150: check the transcription of leaf 294 on the spot sheet** (`t945-konin-gr150-spot-sheet`, task). Leaf 294 of Relationes-oblatae Konin Gr.150 (1781) is the citation of Antoni Prusimski
-      by Stefan Zielonacki, judge of the Kalisz land court, of 9 April 1781, over 21,000
-      złoty and the goods that Katarzyna Prusimska left at Trąbczyn; Konin Gr.118,
-      document 2, notes that it was brought in. Claude made the first-pass transcription
-      on 2026-11-29. The spot sheet has 13 questions and the 33 lines beside pictures of
-      the page; ask Claude to serve it. The English, the summary and the page are
-      written after your answers.
-      Concerns: [Konin Gr.118, document 2](/documents/app53170koningr118/2/)
+- [ ] **Konin Gr.118: expand "ott~" to "ol[im]" as in Gr.150?** (`t946-ott-olim-gr118`, decision). On the spot sheet of Konin Gr.150 you ruled the sign of an o with a doubled looped
+      letter to be "ol[im]" (the late). Your text of Konin Gr.118 has the same sign, as
+      it seems, as "ott~" before the names of dead persons ("ott~ Magnifica Marianna
+      Prusimska"). Should it be expanded there too? Claude would look at each place on
+      the scan first. The English of Gr.118, document 14, also has "[uncertain: oto]"
+      twice where the transcription reads "olim"; it would be corrected to "the late" at
+      the same time.
+      Options: Expand ott~ to ol[im] after a look at each scan, and correct the English / Leave ott~, but correct the English of document 14 / Leave both
+      Concerns: [Konin Gr.118, document 24](/documents/app53170koningr118/24/), [Konin Gr.118, document 14](/documents/app53170koningr118/14/)
 
 ## The reading guide to the court books
 

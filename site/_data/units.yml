@@ -597,6 +597,32 @@
   last: "1776-09-23"
   span: "1775–1776"
   thumb: "/assets/thumbs/holding-app53170koningr145.jpg"
+- slug: "app53170koningr150"
+  ref: "53/17/0/-/Konin Gr.150"
+  archive: "Archiwum Państwowe w Poznaniu (APP)"
+  title: "The citation of 9 April 1781 by which Stefan Zielonacki, a judge of the Kalisz land court, demanded from Antoni Prusimski of Trąbczyn 21,000 złoty that the late Katarzyna Prusimska had borrowed from Zielonacki, and the return of jewels, stock and grain from Trąbczyn to her estate."
+  description: "One page, leaf 294 of a book of the municipal court of Konin for 1781, in Latin: a citation in the name of King Stanisław August, given at Piotrków on 9 April 1781, by which Stefan Zielonacki, judge of the Kalisz land court, cites Antoni Prusimski, Starost of Niszczewice and heir of Trąbczyn, to a sitting on the ground at the estate of Grab, over 21,000 złoty borrowed by the late Katarzyna Prusimska, born Rozdrażewska, and over the jewels, stock and grain taken at Trąbczyn at her death."
+  title_de: "Die Ladung vom 9. April 1781, mit der Stefan Zielonacki, Richter am Landgericht Kalisch, von Antoni Prusimski von Trąbczyn 21.000 Złoty forderte, die die verstorbene Katarzyna Prusimska bei Zielonacki geliehen hatte, und die Rückgabe von Schmuck, Inventar und Getreide aus Trąbczyn an ihren Nachlass."
+  card_title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1781"
+  card_title_de: "Burggericht Konin: Relationes-oblatae [protocollon] 1781"
+  full_title: null
+  full_title_de: null
+  original_title: "Relationes-oblatae [protocollon] 1781"
+  original_title_card: null
+  listed_in: null
+  types: [court-records]
+  languages: [la]
+  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982237"
+  online_label: "Szukaj w Archiwach"
+  description_de: ""
+  repository: "app-poznan"
+  era: "prusimski-boundary"
+  count: 1
+  pages: 1
+  first: "1781-04-09"
+  last: "1781-04-09"
+  span: "1781"
+  thumb: "/assets/thumbs/holding-app53170koningr150.jpg"
 - slug: "app53170koningr153"
   ref: "53/17/0/-/Konin Gr.153"
   archive: "Archiwum Państwowe w Poznaniu (APP)"

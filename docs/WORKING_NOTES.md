@@ -5878,7 +5878,8 @@ beside it; **answered and built the same day** (the holding's `notes.md`; folds 
 One page the editor thought marginal ("about Prusimski's Grab estate"); read before deciding, it was the citation of Konin Gr.118,
 document 2 ("prout Copia in productis"), on Katarzyna Prusimska's debts and the goods left at Trąbczyn: included at their
 word. **Read a doubtful page against the registers' "in productis" notes before ruling it out; the place of a hearing is
-not its subject.** The editor's rulings: one document, no timeline event, no other image. State: first pass and sheet
-(t945), `units/app53170koningr150/intake/`. On a clear hand the blind reader with enlarged strips was a true second reader
+not its subject.** The editor's rulings: one document, no timeline event, no other image. Answered (one letter changed) and built the same day. On a clear hand the blind reader with enlarged strips was a true second reader
 (21000, 1781, "adora" confirmed), as it had not been on Gr.142's cursive.
 - The clerk's p signs: straight stroke = per, tail = pro, p inside a loop = prae.
+- **"Feria secunda post Festa solennia Pentecostes" is not certainly Whit Monday**: the Monday may be counted after the
+  feast's holidays (4 or 11 June 1781). A feast with holidays gives a range, and the prose says "the Monday after".

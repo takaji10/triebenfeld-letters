@@ -166,6 +166,39 @@ app53170koningr118-14:
     label_en: 53/17/0/-/Konin Gr.120, document 2 (5 October 1786)
     permalink: /documents/app53170koningr120/2/
     uid: app53170koningr120-2
+- de: 'Stanisław Chełmskis Ladung zu einer Sitzung in Grab, die nach einer Vertagung auf den 3. Juni 1782 angesetzt war: Sie nennt neben Antoni Prusimski die Erbin der verstorbenen Katarzyna Prusimska, Teresa Bogdańska.'
+  en: 'Stanisław Chełmski''s citation to a sitting at Grab set, after an adjournment, for 3 June 1782: it names the late Katarzyna Prusimska''s heiress, Teresa Bogdańska, beside Antoni Prusimski.'
+  id: zielonacki-grab-1781
+  others:
+  - label_de: 53/17/0/-/Konin Gr.150, Dokument 1 (9. April 1781)
+    label_en: 53/17/0/-/Konin Gr.150, document 1 (9 April 1781)
+    permalink: /documents/app53170koningr150/1/
+    uid: app53170koningr150-1
+  - label_de: 53/17/0/-/Konin Gr.118, Dokument 2 (8. Mai 1781)
+    label_en: 53/17/0/-/Konin Gr.118, document 2 (8 May 1781)
+    permalink: /documents/app53170koningr118/2/
+    uid: app53170koningr118-2
+  - label_de: 53/20/0/-/Poznań Gr.1181, Dokument 1 (29. März 1784)
+    label_en: 53/20/0/-/Poznań Gr.1181, document 1 (29 March 1784)
+    permalink: /documents/app5320pozgr1181/1/
+    uid: app5320pozgr1181-1
+app53170koningr118-2:
+- de: Das Register des Amtes Konin vermerkt am 8. Mai 1781 die Meldung von Zielonackis Ladung Prusimskis nach Grab, mit einer Abschrift unter den vorgelegten Papieren; diese Abschrift ist sehr wahrscheinlich die Ladung vom 9. April.
+  en: The register of the Konin office notes on 8 May 1781 the report of Zielonacki's citation of Prusimski to Grab, with a copy among the papers produced; that copy is very probably the citation of 9 April.
+  id: zielonacki-grab-1781
+  others:
+  - label_de: 53/17/0/-/Konin Gr.150, Dokument 1 (9. April 1781)
+    label_en: 53/17/0/-/Konin Gr.150, document 1 (9 April 1781)
+    permalink: /documents/app53170koningr150/1/
+    uid: app53170koningr150-1
+  - label_de: 53/17/0/-/Konin Gr.118, Dokument 14 (6. Mai 1782)
+    label_en: 53/17/0/-/Konin Gr.118, document 14 (6 May 1782)
+    permalink: /documents/app53170koningr118/14/
+    uid: app53170koningr118-14
+  - label_de: 53/20/0/-/Poznań Gr.1181, Dokument 1 (29. März 1784)
+    label_en: 53/20/0/-/Poznań Gr.1181, document 1 (29 March 1784)
+    permalink: /documents/app5320pozgr1181/1/
+    uid: app5320pozgr1181-1
 app53170koningr120-2:
 - de: Die Ladung vom Oktober 1786 verlangt von Antoni Prusimski die Vorlage des Vertrags mit dem Kaufmann Jan Tracholz über den Verkauf eines Eichenwaldes, aus dem Chełmskis Forderung stammt; das Dokument schreibt den Namen „Trachultz“.
   en: The citation of October 1786 requires Antoni Prusimski to produce the contract with the merchant Jan Tracholz for the sale of an oak wood, from which Chełmski's claim comes; the document writes the name "Trachultz".
@@ -262,6 +295,40 @@ app53170koningr145-1:
     label_en: 53/17/0/-/Konin Gr.115, document 4 (2 December 1771)
     permalink: /documents/app53170koningr115/4/
     uid: app53170koningr115-4
+app53170koningr150-1:
+- de: 'Die Ladung vom 9. April 1781 selbst: Stefan Zielonacki verlangt von Antoni Prusimski 21.000 Złoty für eine Schuld der verstorbenen Katarzyna Prusimska und die Rückgabe ihrer Güter aus Trąbczyn, vor dem Gericht in Grab.'
+  en: 'The citation of 9 April 1781 itself: Stefan Zielonacki demands 21,000 złoty from Antoni Prusimski for a debt of the late Katarzyna Prusimska, and the return of her goods from Trąbczyn, at the sitting at Grab.'
+  id: zielonacki-grab-1781
+  others:
+  - label_de: 53/17/0/-/Konin Gr.118, Dokument 2 (8. Mai 1781)
+    label_en: 53/17/0/-/Konin Gr.118, document 2 (8 May 1781)
+    permalink: /documents/app53170koningr118/2/
+    uid: app53170koningr118-2
+  - label_de: 53/17/0/-/Konin Gr.118, Dokument 14 (6. Mai 1782)
+    label_en: 53/17/0/-/Konin Gr.118, document 14 (6 May 1782)
+    permalink: /documents/app53170koningr118/14/
+    uid: app53170koningr118-14
+  - label_de: 53/20/0/-/Poznań Gr.1181, Dokument 1 (29. März 1784)
+    label_en: 53/20/0/-/Poznań Gr.1181, document 1 (29 March 1784)
+    permalink: /documents/app5320pozgr1181/1/
+    uid: app5320pozgr1181-1
+app5320pozgr1181-1:
+- de: Das Dekret von 1784 behandelt die 1745 für Katarzyna Prusimska gesicherten 40.000 Złoty und die Sitzung in Grab vom 3. Juni 1782; die Zakrzewskis gehören zu den Parteien, die einen Anteil am Nachlass ihres Mannes und seines Bruders beanspruchen.
+  en: The decree of 1784 goes over the 40,000 złoty secured for Katarzyna Prusimska in 1745 and the sitting at Grab of 3 June 1782; the Zakrzewskis are among the parties who claim a share of the estate of her husband and his brother.
+  id: zielonacki-grab-1781
+  others:
+  - label_de: 53/17/0/-/Konin Gr.150, Dokument 1 (9. April 1781)
+    label_en: 53/17/0/-/Konin Gr.150, document 1 (9 April 1781)
+    permalink: /documents/app53170koningr150/1/
+    uid: app53170koningr150-1
+  - label_de: 53/17/0/-/Konin Gr.118, Dokument 2 (8. Mai 1781)
+    label_en: 53/17/0/-/Konin Gr.118, document 2 (8 May 1781)
+    permalink: /documents/app53170koningr118/2/
+    uid: app53170koningr118-2
+  - label_de: 53/17/0/-/Konin Gr.118, Dokument 14 (6. Mai 1782)
+    label_en: 53/17/0/-/Konin Gr.118, document 14 (6 May 1782)
+    permalink: /documents/app53170koningr118/14/
+    uid: app53170koningr118-14
 app5321pyzdrygr75-1:
 - de: 'Die Übertragung selbst: Der Kaufmann Jan Tracholz tritt Chełmski seine Forderungen an den verstorbenen Paweł Prusimski ab, die Chełmski dann in den Prozessen von 1777 bis 1786 gegen Antoni Prusimski verfolgte.'
   en: 'The transfer itself: the merchant Jan Tracholz makes over to Chełmski his claims against the late Paweł Prusimski, which Chełmski then pursued against Antoni Prusimski in the suits of 1777 to 1786.'

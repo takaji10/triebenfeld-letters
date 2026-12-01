@@ -10706,6 +10706,68 @@
   ]
  },
  {
+  "letter_id": "1",
+  "seq_archival": 1,
+  "parent_letter": "",
+  "unit": "app53170koningr150",
+  "uid": "app53170koningr150-1",
+  "pad": "app53170koningr150-001",
+  "permalink": "/documents/app53170koningr150/1/",
+  "doc_type": "summons",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "date_iso": "1781-04-09",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "date_display": "1781-04-09",
+  "date_inferred_from": "read from the document's own dateline",
+  "year": 1781,
+  "month": 4,
+  "day": 9,
+  "place": "Piotrków",
+  "sender": "",
+  "recipient": "",
+  "line_start": 1,
+  "line_end": 36,
+  "uncertainty_count": 0,
+  "has_damage": 0,
+  "rough_transcription": 0,
+  "language": "la",
+  "duplicate_of": "",
+  "relations": [],
+  "estates": [
+   "trabczyn"
+  ],
+  "is_missing": 0,
+  "n_lines": 34,
+  "n_pages": 1,
+  "text": "Stanislaus Augustus Dei Gratia Rex Poloniæ &c[etera]\nTibi J[llustri] M[agnifi]co Antonio Prusimski Cap[ita]neo Nieszczevien[si]\nInsignis S[ancti] Stanislai Equiti B[ono]rum Trąbczyn et\naliorum hæred[i] de Bonis tuis g[e]n[erali]t[e]r o[mni]b[us] manda¬\nmus ut Coram Juditio Cond[escenso]r[ia]li in Fundum B[ono]rum\nGrab Robore Decr[et]i Tribunalitij Condescensuro\nin Ter[mi]no Cond[escensio]nis F[e]r[i]a 2da p[os]t Festa Solennia Sa¬\ncri Pentecosten agitandæ p[ersona]l[i]t[e]r ac peremptorie Com¬\npareas. Ad Instantiam M[agnifi]ci Stephani Zielo¬\nnacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]. Qui Te inhæ¬\nrendo Documentis Citat seu potius adcitat qua¬\ntenus Ter[mi]num Decr[et]o Tribunalitio in Fundum Bo¬\nnorum Grab adinventæ Cond[escensio]nis attentes Sum¬\nmamq[ue] 21000 f[lorenorum] p[olonicalium] in deportationem Oneris ol[im] M[agnifi]cæ\nde Prusimskie Zakrzewska Judicissæ T[e]rr[est]ris Bresten[sis]\nCujaviæ Amittæ tuæ a se Actore p[er] ol[im] M[agnifi]cam Catha¬\nrinam de Rozrazewskie ultimo voto Prusimska\nPatruam tuam Contractæ et eid[em] Amittæ tuæ me¬\ndiante Decr[et]o Trib[una]litio exolutæ una cum p[ro]visio[ni]b[us]\nretentis sibi Actori solvas Clenodia Inventaria\nadora morte ejus in bonis Trąbczyn p[er] Te p[rae]venta\nad Massam substantiæ ejusd[em] ol[im] M[agnifi]cæ de Rozra¬\nzewskie Prusimska Comportes Comport[atio]nis Com¬\nproba[ti]one juratoria p[er] Te p[rae]stand[a] mediante Cita¬\nris seu adcitaris igit[ur] ad viden[dum] et audiendum Te\nad Solutionem Supramentionatæ Summæ cum\np[ro]visio[ni]b[us] retent[is] stringi ad Comport[atio]nem restitu¬\ntionemq[ue] Clenodiorum Invent[ariorum] Adorum morte ejus\np[rae]vent[o]rum Te adigi Reliqua p[ro] Legis Justitiæ ac\nnegotii p[rae]sen[tis] exigentia sup[er] Te decerni statui et\nsentent[iari] sis parit[urus] et J[u]d[icia]l[ite]r responsurus Dat[um]\nPetricoviæ F[e]r[i]a 2da p[os]t D[omini]cam Ramispalmarum\nq[u]adr[agesima]lem p[ro]x[im]a A[nn]o D[omi]ni 1781.",
+  "text_reading": "Stanislaus Augustus Dei Gratia Rex Poloniæ &c[etera] Tibi J[llustri] M[agnifi]co Antonio Prusimski Cap[ita]neo Nieszczevien[si] Insignis S[ancti] Stanislai Equiti B[ono]rum Trąbczyn et aliorum hæred[i] de Bonis tuis g[e]n[erali]t[e]r o[mni]b[us] mandamus ut Coram Juditio Cond[escenso]r[ia]li in Fundum B[ono]rum Grab Robore Decr[et]i Tribunalitij Condescensuro in Ter[mi]no Cond[escensio]nis F[e]r[i]a 2da p[os]t Festa Solennia Sacri Pentecosten agitandæ p[ersona]l[i]t[e]r ac peremptorie Compareas. Ad Instantiam M[agnifi]ci Stephani Zielonacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]. Qui Te inhærendo Documentis Citat seu potius adcitat quatenus Ter[mi]num Decr[et]o Tribunalitio in Fundum Bonorum Grab adinventæ Cond[escensio]nis attentes Summamq[ue] 21,000 f[lorenorum] p[olonicalium] in deportationem Oneris ol[im] M[agnifi]cæ de Prusimskie Zakrzewska Judicissæ T[e]rr[est]ris Bresten[sis] Cujaviæ Amittæ tuæ a se Actore p[er] ol[im] M[agnifi]cam Catharinam de Rozrazewskie ultimo voto Prusimska Patruam tuam Contractæ et eid[em] Amittæ tuæ mediante Decr[et]o Trib[una]litio exolutæ una cum p[ro]visio[ni]b[us] retentis sibi Actori solvas Clenodia Inventaria adora morte ejus in bonis Trąbczyn p[er] Te p[rae]venta ad Massam substantiæ ejusd[em] ol[im] M[agnifi]cæ de Rozrazewskie Prusimska Comportes Comport[atio]nis Comproba[ti]one juratoria p[er] Te p[rae]stand[a] mediante Citaris seu adcitaris igit[ur] ad viden[dum] et audiendum Te ad Solutionem Supramentionatæ Summæ cum p[ro]visio[ni]b[us] retent[is] stringi ad Comport[atio]nem restitutionemq[ue] Clenodiorum Invent[ariorum] Adorum morte ejus p[rae]vent[o]rum Te adigi Reliqua p[ro] Legis Justitiæ ac negotii p[rae]sen[tis] exigentia sup[er] Te decerni statui et sentent[iari] sis parit[urus] et J[u]d[icia]l[ite]r responsurus Dat[um] Petricoviæ F[e]r[i]a 2da p[os]t D[omini]cam Ramispalmarum q[u]adr[agesima]lem p[ro]x[im]a A[nn]o D[omi]ni 1781.",
+  "pages": [
+   {
+    "page": 1,
+    "page_id": "0294_a",
+    "line_start": 3,
+    "line_end": 35,
+    "n_lines": 33,
+    "diplomatic": "Stanislaus Augustus Dei Gratia Rex Poloniæ &c[etera]\nTibi J[llustri] M[agnifi]co Antonio Prusimski Cap[ita]neo Nieszczevien[si]\nInsignis S[ancti] Stanislai Equiti B[ono]rum Trąbczyn et\naliorum hæred[i] de Bonis tuis g[e]n[erali]t[e]r o[mni]b[us] manda¬\nmus ut Coram Juditio Cond[escenso]r[ia]li in Fundum B[ono]rum\nGrab Robore Decr[et]i Tribunalitij Condescensuro\nin Ter[mi]no Cond[escensio]nis F[e]r[i]a 2da p[os]t Festa Solennia Sa¬\ncri Pentecosten agitandæ p[ersona]l[i]t[e]r ac peremptorie Com¬\npareas. Ad Instantiam M[agnifi]ci Stephani Zielo¬\nnacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]. Qui Te inhæ¬\nrendo Documentis Citat seu potius adcitat qua¬\ntenus Ter[mi]num Decr[et]o Tribunalitio in Fundum Bo¬\nnorum Grab adinventæ Cond[escensio]nis attentes Sum¬\nmamq[ue] 21000 f[lorenorum] p[olonicalium] in deportationem Oneris ol[im] M[agnifi]cæ\nde Prusimskie Zakrzewska Judicissæ T[e]rr[est]ris Bresten[sis]\nCujaviæ Amittæ tuæ a se Actore p[er] ol[im] M[agnifi]cam Catha¬\nrinam de Rozrazewskie ultimo voto Prusimska\nPatruam tuam Contractæ et eid[em] Amittæ tuæ me¬\ndiante Decr[et]o Trib[una]litio exolutæ una cum p[ro]visio[ni]b[us]\nretentis sibi Actori solvas Clenodia Inventaria\nadora morte ejus in bonis Trąbczyn p[er] Te p[rae]venta\nad Massam substantiæ ejusd[em] ol[im] M[agnifi]cæ de Rozra¬\nzewskie Prusimska Comportes Comport[atio]nis Com¬\nproba[ti]one juratoria p[er] Te p[rae]stand[a] mediante Cita¬\nris seu adcitaris igit[ur] ad viden[dum] et audiendum Te\nad Solutionem Supramentionatæ Summæ cum\np[ro]visio[ni]b[us] retent[is] stringi ad Comport[atio]nem restitu¬\ntionemq[ue] Clenodiorum Invent[ariorum] Adorum morte ejus\np[rae]vent[o]rum Te adigi Reliqua p[ro] Legis Justitiæ ac\nnegotii p[rae]sen[tis] exigentia sup[er] Te decerni statui et\nsentent[iari] sis parit[urus] et J[u]d[icia]l[ite]r responsurus Dat[um]\nPetricoviæ F[e]r[i]a 2da p[os]t D[omini]cam Ramispalmarum\nq[u]adr[agesima]lem p[ro]x[im]a A[nn]o D[omi]ni 1781.",
+    "transcription": "Stanislaus Augustus Dei Gratia Rex Poloniæ &c[etera]\nTibi J[llustri] M[agnifi]co Antonio Prusimski Cap[ita]neo Nieszczevien[si]\nInsignis S[ancti] Stanislai Equiti B[ono]rum Trąbczyn et\naliorum hæred[i] de Bonis tuis g[e]n[erali]t[e]r o[mni]b[us] manda-\nmus ut Coram Juditio Cond[escenso]r[ia]li in Fundum B[ono]rum\nGrab Robore Decr[et]i Tribunalitij Condescensuro\nin Ter[mi]no Cond[escensio]nis F[e]r[i]a 2da p[os]t Festa Solennia Sa-\ncri Pentecosten agitandæ p[ersona]l[i]t[e]r ac peremptorie Com-\npareas. Ad Instantiam M[agnifi]ci Stephani Zielo-\nnacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]. Qui Te inhæ-\nrendo Documentis Citat seu potius adcitat qua-\ntenus Ter[mi]num Decr[et]o Tribunalitio in Fundum Bo-\nnorum Grab adinventæ Cond[escensio]nis attentes Sum-\nmamq[ue] 21000 f[lorenorum] p[olonicalium] in deportationem Oneris ol[im] M[agnifi]cæ\nde Prusimskie Zakrzewska Judicissæ T[e]rr[est]ris Bresten[sis]\nCujaviæ Amittæ tuæ a se Actore p[er] ol[im] M[agnifi]cam Catha-\nrinam de Rozrazewskie ultimo voto Prusimska\nPatruam tuam Contractæ et eid[em] Amittæ tuæ me-\ndiante Decr[et]o Trib[una]litio exolutæ una cum p[ro]visio[ni]b[us]\nretentis sibi Actori solvas Clenodia Inventaria\nadora morte ejus in bonis Trąbczyn p[er] Te p[rae]venta\nad Massam substantiæ ejusd[em] ol[im] M[agnifi]cæ de Rozra-\nzewskie Prusimska Comportes Comport[atio]nis Com-\nproba[ti]one juratoria p[er] Te p[rae]stand[a] mediante Cita-\nris seu adcitaris igit[ur] ad viden[dum] et audiendum Te\nad Solutionem Supramentionatæ Summæ cum\np[ro]visio[ni]b[us] retent[is] stringi ad Comport[atio]nem restitu-\ntionemq[ue] Clenodiorum Invent[ariorum] Adorum morte ejus\np[rae]vent[o]rum Te adigi Reliqua p[ro] Legis Justitiæ ac\nnegotii p[rae]sen[tis] exigentia sup[er] Te decerni statui et\nsentent[iari] sis parit[urus] et J[u]d[icia]l[ite]r responsurus Dat[um]\nPetricoviæ F[e]r[i]a 2da p[os]t D[omini]cam Ramispalmarum\nq[u]adr[agesima]lem p[ro]x[im]a A[nn]o D[omi]ni 1781.",
+    "reading": "Stanislaus Augustus Dei Gratia Rex Poloniæ &c[etera] Tibi J[llustri] M[agnifi]co Antonio Prusimski Cap[ita]neo Nieszczevien[si] Insignis S[ancti] Stanislai Equiti B[ono]rum Trąbczyn et aliorum hæred[i] de Bonis tuis g[e]n[erali]t[e]r o[mni]b[us] mandamus ut Coram Juditio Cond[escenso]r[ia]li in Fundum B[ono]rum Grab Robore Decr[et]i Tribunalitij Condescensuro in Ter[mi]no Cond[escensio]nis F[e]r[i]a 2da p[os]t Festa Solennia Sacri Pentecosten agitandæ p[ersona]l[i]t[e]r ac peremptorie Compareas. Ad Instantiam M[agnifi]ci Stephani Zielonacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]. Qui Te inhærendo Documentis Citat seu potius adcitat quatenus Ter[mi]num Decr[et]o Tribunalitio in Fundum Bonorum Grab adinventæ Cond[escensio]nis attentes Summamq[ue] 21,000 f[lorenorum] p[olonicalium] in deportationem Oneris ol[im] M[agnifi]cæ de Prusimskie Zakrzewska Judicissæ T[e]rr[est]ris Bresten[sis] Cujaviæ Amittæ tuæ a se Actore p[er] ol[im] M[agnifi]cam Catharinam de Rozrazewskie ultimo voto Prusimska Patruam tuam Contractæ et eid[em] Amittæ tuæ mediante Decr[et]o Trib[una]litio exolutæ una cum p[ro]visio[ni]b[us] retentis sibi Actori solvas Clenodia Inventaria adora morte ejus in bonis Trąbczyn p[er] Te p[rae]venta ad Massam substantiæ ejusd[em] ol[im] M[agnifi]cæ de Rozrazewskie Prusimska Comportes Comport[atio]nis Comproba[ti]one juratoria p[er] Te p[rae]stand[a] mediante Citaris seu adcitaris igit[ur] ad viden[dum] et audiendum Te ad Solutionem Supramentionatæ Summæ cum p[ro]visio[ni]b[us] retent[is] stringi ad Comport[atio]nem restitutionemq[ue] Clenodiorum Invent[ariorum] Adorum morte ejus p[rae]vent[o]rum Te adigi Reliqua p[ro] Legis Justitiæ ac negotii p[rae]sen[tis] exigentia sup[er] Te decerni statui et sentent[iari] sis parit[urus] et J[u]d[icia]l[ite]r responsurus Dat[um] Petricoviæ F[e]r[i]a 2da p[os]t D[omini]cam Ramispalmarum q[u]adr[agesima]lem p[ro]x[im]a A[nn]o D[omi]ni 1781.",
+    "paragraphs": [
+     "Stanislaus Augustus Dei Gratia Rex Poloniæ &c[etera] Tibi J[llustri] M[agnifi]co Antonio Prusimski Cap[ita]neo Nieszczevien[si] Insignis S[ancti] Stanislai Equiti B[ono]rum Trąbczyn et aliorum hæred[i] de Bonis tuis g[e]n[erali]t[e]r o[mni]b[us] mandamus ut Coram Juditio Cond[escenso]r[ia]li in Fundum B[ono]rum Grab Robore Decr[et]i Tribunalitij Condescensuro in Ter[mi]no Cond[escensio]nis F[e]r[i]a 2da p[os]t Festa Solennia Sacri Pentecosten agitandæ p[ersona]l[i]t[e]r ac peremptorie Compareas. Ad Instantiam M[agnifi]ci Stephani Zielonacki Judicis T[e]rr[est]ris Calissien[sis] Act[oris]. Qui Te inhærendo Documentis Citat seu potius adcitat quatenus Ter[mi]num Decr[et]o Tribunalitio in Fundum Bonorum Grab adinventæ Cond[escensio]nis attentes Summamq[ue] 21,000 f[lorenorum] p[olonicalium] in deportationem Oneris ol[im] M[agnifi]cæ de Prusimskie Zakrzewska Judicissæ T[e]rr[est]ris Bresten[sis] Cujaviæ Amittæ tuæ a se Actore p[er] ol[im] M[agnifi]cam Catharinam de Rozrazewskie ultimo voto Prusimska Patruam tuam Contractæ et eid[em] Amittæ tuæ mediante Decr[et]o Trib[una]litio exolutæ una cum p[ro]visio[ni]b[us] retentis sibi Actori solvas Clenodia Inventaria adora morte ejus in bonis Trąbczyn p[er] Te p[rae]venta ad Massam substantiæ ejusd[em] ol[im] M[agnifi]cæ de Rozrazewskie Prusimska Comportes Comport[atio]nis Comproba[ti]one juratoria p[er] Te p[rae]stand[a] mediante Citaris seu adcitaris igit[ur] ad viden[dum] et audiendum Te ad Solutionem Supramentionatæ Summæ cum p[ro]visio[ni]b[us] retent[is] stringi ad Comport[atio]nem restitutionemq[ue] Clenodiorum Invent[ariorum] Adorum morte ejus p[rae]vent[o]rum Te adigi Reliqua p[ro] Legis Justitiæ ac negotii p[rae]sen[tis] exigentia sup[er] Te decerni statui et sentent[iari] sis parit[urus] et J[u]d[icia]l[ite]r responsurus Dat[um] Petricoviæ F[e]r[i]a 2da p[os]t D[omini]cam Ramispalmarum q[u]adr[agesima]lem p[ro]x[im]a A[nn]o D[omi]ni 1781."
+    ],
+    "sideways_lines": [],
+    "sideways_paragraphs": [],
+    "continues_previous": false,
+    "continues_next": false,
+    "para_lines": [],
+    "scan": "APP_53_17_0_Konin_Gr_150_0294_a-L1_01.jpg",
+    "doc_line_start": 1,
+    "doc_line_end": 33
+   }
+  ]
+ },
+ {
   "letter_id": "2",
   "seq_archival": 2,
   "parent_letter": "",
