@@ -6093,3 +6093,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **"Kept as written" is not "checked against the scan"**: the short text of -/782 (editor's own, kept as
   written) differs from the page in five places and has an item the page lacks. Look at the scan of a
   two-page document even when its transcription is not to be changed, and ask.
+- **A corrected word in a laid-out English page**: change the page's text and the editor's layout together
+  through `english_layout` (load, change the runs, fingerprint, save), and assert that the layout's words are
+  the page's; otherwise the next publish drops the editor's layout as stale. A corpus line taken out moves the
+  ranges of `page_scan_map.csv` (by hand) and the first words kept in `paragraph_decisions.csv`.
+- **A garbled phrase carried as "[written ...]" is a place to look at the scan** ("gefallen fragen" was "tragen").
+- **`resolve_linebreaks.py --offline` writes "split" for a word it cannot look up, and the next run keeps it as
+  held**: run it online for a new word, or set the row to join by hand ("anzu-/nehmen", 2026-12-01).

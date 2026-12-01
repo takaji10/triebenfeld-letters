@@ -1649,7 +1649,7 @@ written until there is a witness or a better scan.
 
 - **APP 53/968/0/-/782** (the contract of 1820 with the teacher Samuel
   Adolph, added 2026-10-25; `units/app539680782/notes.md`): the transcription
-  is the editor's own and is not re-read. The line division was ruled by the
+  is the editor's own, corrected against the scan 2026-12-01 (t953). The line division was ruled by the
   editor on the spot sheet (all 7 rows answered 2026-10-25, applied and
   rebuilt); the foot of the second page is blank paper - the session had
   taken its marks for a pencil inscription, and there is nothing to
@@ -2071,7 +2071,10 @@ thaler. The contract of 1820 (app539680782-001) was translated in session on
 it: "6 gl." at term 9 - the standing rule of `reference/english_forms.yml`
 rewrites "gl." after a figure to Groschen, from the Hohenlohe letters' usage;
 whether this contract's "6 gl." is gulden is put to the editor, and the rule
-gets a guard if it is.
+gets a guard if it is. Since 2026-12-01 the text has "1 fl." for the gulden
+(terms 6 and 8), so "gl." beside it is very probably Groschen (Claude). Its
+"fl." is rendered gulden by the standing rule; a Polish florin (złoty) is
+likelier than the Austrian gulden, but the text does not say.
 
 Fixes to the English that survive a re-publish go in
 `reference/english_forms.yml` (rules) or `reference/english_corrections.yml`
@@ -2134,7 +2137,7 @@ Plan and rules: `docs/GLOSSARY_PLAN.md`.
   this is acceptable, or name the work to use.
 - **The single-document terms of the contract of 1820** (app539680782): the
   glossary gate passes (its words are in fewer than three documents), but a
-  reader stops at several: "St." after a figure (Stüber?), "Böhm" in the
+  reader stops at several: "Böhm" in the
   burial fee of "7 Böhm 3 gr.", "Opfertorium", the grain measure "Viertel",
   the "Neujahrsumgang", the village board's "Beisitzer" and "gerichten" (as
   written; what office the latter names is not clear). Put to the editor on
@@ -2582,7 +2585,7 @@ Found when every Polish state-archive holding was looked up by its reference; no
 was changed on a page before you ruled:
 
 - Settled 2026-12-01 (the editor): the page of 53/968/0/-/782 says the contract is a later
-  copy; Konin Gr.136 is titled 1754-1755. Open: the readings of the copy (to-do t953).
+  copy; Konin Gr.136 is titled 1754-1755. The readings of the copy were corrected the same day (t953).
 - **53/6/0/-/40**: the archive dates it 1722-1724, 1726-1728, 1766-1768 and 1777-1780;
   **53/6/0/-/46**: 1773-1775 and 1777. The edition's titles give the outer years only.
 - **53/968/0/-/716**: the archive's title is now "Łazińsk [woj. poznańskie][Emalienheim] -

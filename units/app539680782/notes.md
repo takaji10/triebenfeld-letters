@@ -180,7 +180,11 @@ Adolphem i reprezentacją Holędrów trąpczyńskich, pow słupski, o nauczanie 
 pencil on ruled paper, the three signatures in the hand of the text. The holding's page says
 so; the date and era stay those of what it copies. Who made the copy is not said anywhere.
 
-Looking at the scan for this, Claude found places where the transcription differs from it
-(to-do t953, nothing changed): "anzunehmen" (has "auszunehmen"), "gefallen tragen" ("fragen"),
-"beim Abzuge lassen" ("lasten"), "1 fl." twice ("1 St."), and **no item 7 at all**: the copy goes
-from 6 to 8.
+**The text was corrected against the scan the same day** (the editor's yes, t953): "anzunehmen"
+(had "auszunehmen"), "gefallen tragen" ("fragen"), "beim Abzuge lassen" ("lasten"), "1 fl." twice
+("1 St."), and the empty "7." taken out (the copy goes from 6 to 8). On the same reading: "Bekomt"
+and "bekomt" ("Bekommt"), "welche" ("welch"), "einem Kinde" ("einen Kind"), "Unter-schreiben"
+("Unter-schrieben"), "beysitzer" ("beisitzer"). The English, both summaries, both pages, the
+editor's English layout and the German paragraphs follow. Left as they were: "9te." (the page
+has "9.t." with a flourish), the capitals, the run of the lines on page 2 and the layout of term
+10. "fl." beside "gl." in one text makes "6 gl." Groschen rather than gulden (NEEDS_CONFIRMATION).

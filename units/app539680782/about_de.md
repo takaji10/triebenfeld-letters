@@ -8,20 +8,19 @@ Nach 1815 lag das Gut im Königreich Polen unter dem russischen Kaiser und gehö
 
 ### Inhalt
 
-Der Kontrakt ist von der Kolonie selbst datiert: "Tropiczyner Holl., 14. März 1820". Tropiczyner Holl. ist die Olęder-Kolonie auf dem Gut Trąbczyn, die Trąbczyńskie Stare Olędry, die unter ihrem späteren Namen Łazińsk geführt wird. Die Dorfgemeinde – der Schulze Johann George Lindner, der Beisitzer Christoph Rimpel und Samuel Gellert – hält fest, daß der Schul Lehrer Samuel Adolph aus Borwiezer Holland (der Olęder-Kolonie Borowiec bei Grodziec) erschien und sich verlauten ließ, die hiesige Schule auszunehmen; die Gemeinde hatte ihn zur Probe gestellt, und auf diese Gründe hin kontraktiert sie sich mit ihm und stellt ihm die Vocation aus [[1]].
+Der Kontrakt ist von der Kolonie selbst datiert: "Tropiczyner Holl., 14. März 1820". Tropiczyner Holl. ist die Olęder-Kolonie auf dem Gut Trąbczyn, die Trąbczyńskie Stare Olędry, die unter ihrem späteren Namen Łazińsk geführt wird. Die Dorfgemeinde – der Schulze Johann George Lindner, der Beisitzer Christoph Rimpel und Samuel Gellert – hält fest, daß der Schul Lehrer Samuel Adolph aus Borwiezer Holland (der Olęder-Kolonie Borowiec bei Grodziec) erschien und sich verlauten ließ, die hiesige Schule anzunehmen; die Gemeinde hatte ihn zur Probe gestellt, und auf diese Gründe hin kontraktiert sie sich mit ihm und stellt ihm die Vocation aus [[1]].
 
-Es folgen zehn nummerierte Punkte [[1]]:
+Es folgen neun Punkte, von 1 bis 10 gezählt, ohne einen siebten [[1]]:
 
-1. freie Wohnung;
-2. zu der Schule drei Morgen Land und etwas Wiese, das er ohne Entgelt gebrauchen kann, das Land von der Gemeinde beackert;
-3. von der Gemeinde fünf Viertel Korn und ein halb Viertel aus Saat, die er beim Abzuge zu lasten hat;
-4. für ein Kind, das vom a b c bis zum Lesen lernt, 3 gr.;
-5. für Schreiben und Rechnen, 6 gr.;
-6. ein Präsent von 1 St. von jedem eingesegneten Kind;
-7. die Nummer stehend, und nichts dahinter;
-8. für das Begräbniß einer alten Leiche 7 Böhm 3 gr., für ein Kind 1 St.;
-9. an den hohen Festtagen von Weihnachten, Ostern und Pfingsten ein Opfertorium von jedem Wirt, 6 gl.;
-10. ein Neujahrsumgang, Neujahr 6 gr. "pohl." und Grüner Donnerstag 3 gr. "pohl". [[1]]
+- 1: freie Wohnung;
+- 2: zu der Schule drei Morgen Land und etwas Wiese, das er ohne Entgelt gebrauchen kann, das Land von der Gemeinde beackert;
+- 3: von der Gemeinde fünf Viertel Korn und ein halb Viertel aus Saat, die er beim Abzuge lassen muss;
+- 4: für ein Kind, das vom a b c bis zum Lesen lernt, 3 gr.;
+- 5: für Schreiben und Rechnen, 6 gr.;
+- 6: ein Präsent von 1 fl. von jedem eingesegneten Kind;
+- 8: für das Begräbnis einer alten Leiche 7 Böhm 3 gr., für ein Kind 1 fl.;
+- 9: an den hohen Festtagen von Weihnachten, Ostern und Pfingsten ein Opfertorium von jedem Wirt, 6 gl.;
+- 10: ein Neujahrsumgang, Neujahr 6 gr. "pohl." und Grüner Donnerstag 3 gr. "pohl". [[1]]
 
 Auf diesen Kontrakt verobligiert sich der Schul Lehrer, sein Amt als ein rechtschaffener Mann fortzusetzen, die Sonntags Schule so wie auch Kinder Lehre. Die Gemeinde stellt den Kontrakt auf ein Jahr und verobligiert sich, ihre Seite treulich zu erfüllen. Die drei unterschreiben: Johann George Lindner als Schulze, Christoph Rimpel als Beisitzer, Samuel Gellert "gerichten" [[1]].
 

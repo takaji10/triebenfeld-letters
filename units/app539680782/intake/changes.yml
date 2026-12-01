@@ -1,0 +1,30 @@
+# What changed in the transcription, for the page of changes
+# (pipeline/review/changes_page.py). importance: significant | fact | wording.
+
+unit: The contract of 14 March 1820 by which the Olęder colony of Łazińsk, on the Trąbczyn estate, engaged Samuel Adolph as teacher; a later copy among Albert Breyer's papers.
+changes:
+- importance: significant
+  new: '2026-12-01'
+  what: 'Terms 6 and 8: the present at confirmation and the fee for burying a child are one florin or gulden, not "1 St.".'
+  was: zum Präsent 1 St. / von einen Kind 1 St.
+  now: zum Präsent 1 fl. / von einem Kinde 1 fl.
+- importance: significant
+  new: '2026-12-01'
+  what: 'Term 3: the teacher must leave the seed behind when he goes.'
+  was: daß muß er beim Abzuge lasten.
+  now: daß muß er beim Abzuge lassen.
+- importance: fact
+  new: '2026-12-01'
+  what: 'There is no item 7: the copy goes from 6 to 8.'
+  was: '7.'
+  now: (nothing)
+- importance: fact
+  new: '2026-12-01'
+  what: The teacher offered to take the school on; the board took a liking to him.
+  was: hiesige Schule auszunehmen / an ihm einen gefallen fragen
+  now: hiesige Schule anzunehmen / an ihm einen gefallen tragen
+- importance: wording
+  new: '2026-12-01'
+  what: Spellings after the scan.
+  was: Bekommt / bekommt / welch / Unter-schrieben / beisitzer
+  now: Bekomt / bekomt / welche / Unter-schreiben / beysitzer

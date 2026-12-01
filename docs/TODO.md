@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 2 question, 2 decision, 8 task, 11 claude, 8 waiting.
+30 open: 1 question, 2 decision, 8 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -235,22 +235,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.120 (has its Szukaj w Archiwach entry, without scans)
       - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.121 (has its Szukaj w Archiwach entry, without scans)
       Concerns: [I. HA GR, Rep. 7 C, Nr. 1414](/sources/ihagrrep7cnr1414/), [I. HA GR, Rep. 7 C, Nr. 3067](/sources/ihagrrep7cnr3067/), [I. HA GR, Rep. 7 C, Nr. 3132](/sources/ihagrrep7cnr3132/), [I. HA GR, Rep. 7 C, Nr. 3570](/sources/ihagrrep7cnr3570/), [I. HA GR, Rep. 7 C, Nr. 3705](/sources/ihagrrep7cnr3705/), [I. HA GR, Rep. 7 C, Nr. 3709](/sources/ihagrrep7cnr3709/), [I. HA GR, Rep. 7 C, Nr. 421](/sources/ihagrrep7cnr421/), [I. HA Rep. 162, Nr. 295](/sources/iharep162nr295/), [III. HA MdA, III. Nr. 12366](/sources/iiihamdaiiinr12366/), [III. HA MdA, III. Nr. 12367](/sources/iiihamdaiiinr12367/), [III. HA MdA, III Nr. 12765](/sources/iiihamdaiiinr12765/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/), [Oe 1 Bü 9454](/sources/oe1bu9454/), [Oe 1 U 199](/sources/oe1u199/), [85](/sources/adwl85/), [B. Ossol. rkp. 2289 II](/sources/ossol2289/), [Kodeks Dyplomatyczny Wielkopolski](/sources/kdw/), [53/15/0/-/Kalisz Gr.424](/sources/app53150kaliszgr424/), [53/15/0/-/Kalisz Gr.425](/sources/app53150kaliszgr425/), [53/17/0/-/Konin Gr.115](/sources/app53170koningr115/), [53/17/0/-/Konin Gr.116](/sources/app53170koningr116/), [53/17/0/-/Konin Gr.117](/sources/app53170koningr117/), [53/17/0/-/Konin Gr.118](/sources/app53170koningr118/), [53/17/0/-/Konin Gr.119](/sources/app53170koningr119/), [53/17/0/-/Konin Gr.120](/sources/app53170koningr120/), [53/17/0/-/Konin Gr.121](/sources/app53170koningr121/)
-
-## The holdings (found 2026-12-01)
-
-- [ ] **The teacher's contract of 1820: five places where the scan reads differently** (`t953-teacher-contract-readings`, question). Looking at the scan of 53/968/0/-/782 to see whether it is a copy, Claude found places
-      where your transcription, which you asked to keep as written, differs from it.
-      They change the sense: the teacher must leave the seed behind when he goes (the
-      English has "carry"), and the present and the child's burial fee are one florin
-      (or gulden) each, not "1 St.". Shall the text, the English, the summaries and the
-      page follow the scan?
-      - "hiesige Schule anzunehmen" (the transcription has "auszunehmen")
-      - "an ihm einen gefallen tragen" (has "fragen")
-      - 3: "beim Abzuge lassen" (has "lasten")
-      - 6 and 8: "1 fl." (has "1 St.", twice)
-      - There is no item 7: the copy goes from 6 to 8 (the transcription has an empty "7.", which you ruled should stand)
-      Options: Yes, all five / All but the empty 7 / Show me a spot sheet first / Leave as it is
-      Concerns: [53/968/0/-/782, the contract](/documents/app539680782/1/)
 
 ## APP 53/968/0/-/669 - Breyer's notebooks
 

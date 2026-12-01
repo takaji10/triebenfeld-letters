@@ -20,7 +20,7 @@ doc1:
   - statement: The teacher is Samuel Adolph from Borwiezer Holland.
     where: 001, lines 2-3
     verdict: supported
-  - statement: The board put him to the test ("zur Probe stelten"); the phrase that follows is garbled ("an ihm einen gefallen fragen") and the summary renders it by its evident sense, marked as written.
+  - statement: The board put him to the test ("zur Probe stelten"); the phrase that follows is "an ihm einen gefallen tragen" (text corrected 2026-12-01).
     where: 001, lines 7-8
     verdict: supported
   - statement: The board contracts with him and issues him the appointment ("Vocation").
@@ -32,7 +32,7 @@ doc1:
   - statement: Term 2 gives the school three Morgen of land and some meadow, which he may use without payment, the land tilled by the community.
     where: 001, lines 13-16
     verdict: supported
-  - statement: Term 3 gives five Viertel of grain and a half Viertel of seed from the community, which he must carry at his going.
+  - statement: Term 3 gives five Viertel of grain and a half Viertel of seed from the community, which he must leave when he goes (text corrected 2026-12-01).
     where: 001, lines 17-19
     verdict: supported
   - statement: Term 4 sets school money of 3 gr. for a child learning from the a b c to reading.
@@ -41,13 +41,13 @@ doc1:
   - statement: Term 5 sets 6 gr. for writing and reckoning.
     where: 001, line 22
     verdict: supported
-  - statement: Term 6 sets a present of 1 St. from every child that is confirmed.
+  - statement: Term 6 sets a present of 1 fl. from every child that is confirmed.
     where: 001, lines 23-24
     verdict: supported
   - statement: Term 7 stands with its number and nothing after it.
     where: 001, line 25
     verdict: supported
-  - statement: Term 8 sets burial fees of 7 Böhm 3 gr. for an old corpse and 1 St. for a child.
+  - statement: Term 8 sets burial fees of 7 Böhm 3 gr. for an old corpse and 1 fl. for a child.
     where: 001, lines 26-27
     verdict: supported
   - statement: Term 9 gives an Opfertorium from every Wirt, 6 gl., at the high feasts of Christmas, Easter and Whitsun.

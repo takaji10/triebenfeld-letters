@@ -492,34 +492,6 @@ items:
     label: 53/17/0/-/Konin Gr.121
   nc: ''
   audit_note: ''
-- id: t953-teacher-contract-readings
-  group: The holdings (found 2026-12-01)
-  title: 'The teacher''s contract of 1820: five places where the scan reads differently'
-  kind: question
-  text: 'Looking at the scan of 53/968/0/-/782 to see whether it is a copy, Claude found places where
-    your transcription, which you asked to keep as written, differs from it. They change the sense: the
-    teacher must leave the seed behind when he goes (the English has "carry"), and the present and the
-    child''s burial fee are one florin (or gulden) each, not "1 St.". Shall the text, the English, the
-    summaries and the page follow the scan?'
-  points:
-  - '"hiesige Schule anzunehmen" (the transcription has "auszunehmen")'
-  - '"an ihm einen gefallen tragen" (has "fragen")'
-  - '3: "beim Abzuge lassen" (has "lasten")'
-  - '6 and 8: "1 fl." (has "1 St.", twice)'
-  - 'There is no item 7: the copy goes from 6 to 8 (the transcription has an empty "7.", which you ruled
-    should stand)'
-  options:
-  - Yes, all five
-  - All but the empty 7
-  - Show me a spot sheet first
-  - Leave as it is
-  links:
-  - type: doc
-    slug: app539680782
-    n: 1
-    label: 53/968/0/-/782, the contract
-  nc: ''
-  audit_note: ''
 - id: t925-add-the-bruntsch-list
   group: APP 53/968/0/-/669 - Breyer's notebooks
   title: Add Honrichs's 1808 permission at Sophiental? (IMG_5189 on hold)
@@ -1381,3 +1353,8 @@ done:
   note: Text, English and summaries corrected (Nr. 12765, document 10); on the same reading also 'Mandatarius,
     der verstorbene', 'Kähmen', 'Königl Ministerium' and 'Trąbczynschen'; 'widerum' kept as the editor
     had it.
+- id: t953-teacher-contract-readings
+  title: 'The teacher''s contract of 1820: five places where the scan reads differently'
+  date: '2026-12-01'
+  answer: Update the document with these findings
+  note: All five applied, with the English, the summaries, the pages and the layout; five spellings beside.
