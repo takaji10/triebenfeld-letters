@@ -175,7 +175,7 @@ people:
     Friedrich Wilhelms III.:
       default: yes
       except:
-        guradze1898/c08: "the title of a yearbook cited in a footnote, not the king acting"
+        guradze1898/307: "the title of a yearbook cited in a footnote, not the king acting"
     Friedrich Wilhelms des dritten: yes
   fuerst-august:
     Augustus: "no: Augustus II (Frost 2007), King of Poland and Elector of Saxony, caught by the pattern's bare \"f \" lookbehind (\"...support of Augustus II...\"); not Fürst August"
@@ -236,7 +236,7 @@ people:
     Haugwitz:
       default: yes
       except:
-        guradze1898/c06: "the intendant von Haugwitz of an earlier time, not the minister"
+        guradze1898/315: "the intendant von Haugwitz of an earlier time, not the minister"
   hawich:
     Habich: "no: the word Habicht, a hawk (Feuerbrände 2-102)"
   held:
@@ -1110,7 +1110,7 @@ places:
       default: yes
       except:
         feuerbraende1807/3-24: "the Berlin bushel, a measure"
-        guradze1898/c07: "the Berlin bushel, a measure"
+        guradze1898/321: "the Berlin bushel, a measure"
     Berlinerblau: "no: Prussian blue, a pigment"
     Berlinern: yes
     Berlinsche: yes

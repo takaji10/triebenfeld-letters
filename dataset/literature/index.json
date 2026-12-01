@@ -9488,127 +9488,1276 @@
   "cite": "Guradze (1898)",
   "author": "Franz Guradze",
   "author_sort": "Guradze, Franz",
-  "published": "Halle, 1898 (108 pages); also in the Zeitschrift der historischen Gesellschaft für die Provinz Posen",
-  "published_card": "Halle, 1898",
+  "published": "Zeitschrift der Historischen Gesellschaft für die Provinz Posen 13 (1898), pp. 243-339; also as a Halle dissertation, 1898",
+  "published_card": "Posen, 1898",
   "year": 1898,
   "language": "de",
   "english_by": "Claude",
-  "scan": "https://archive.org/details/derbauerinposen00guragoog",
+  "scan": "https://archive.org/details/zeitschrift1314histuoft",
   "account_en": "A study in six chapters of the Prussian laws on the peasants of the lands that became the province of Posen: what the peasants owed and held in the last years of Polish rule. It treats the legislation for the Netze district from 1772 and for South Prussia from 1793 to 1806, and the years of the Duchy of Warsaw, 1807 to 1815. Guradze wrote from the general files of the administration and a selection of the particular ones, and says in his preface that his judgement differs markedly from that of Professor Knapp of Strasbourg and his students.",
   "account_de": "Eine Studie in sechs Kapiteln über die preußischen Gesetze für die Bauern der Lande, aus denen die Provinz Posen wurde: was die Bauern in den letzten Jahren der polnischen Herrschaft schuldeten und besaßen, die Gesetzgebung für den Netzedistrikt seit 1772 und für Südpreußen von 1793 bis 1806 und die Jahre des Herzogtums Warschau, 1807 bis 1815. Guradze schrieb aus den Generalakten der Verwaltung und einer Auswahl der Spezialakten und sagt in seinem Vorwort, sein Urteil weiche merklich von dem des Professors Knapp in Straßburg und seiner Schüler ab.",
   "brief_en": "Guradze's study of the Prussian laws on the peasants of the province of Posen, from 1772 to 1815.",
   "brief_de": "Guradzes Studie über die preußischen Gesetze für die Bauern der Provinz Posen, von 1772 bis 1815.",
   "passages": [
    {
-    "key": "c01",
+    "key": "243",
     "part": null,
-    "page": null,
-    "title": "Der Bauer in Posen.",
+    "page": "243",
     "de": {
      "line": 1,
-     "chars": 214
+     "chars": 1772
     },
     "en": {
      "line": 1,
-     "chars": 215
+     "chars": 1725
     }
    },
    {
-    "key": "c02",
+    "key": "244",
     "part": null,
-    "page": null,
-    "title": "Vorbemerkung.",
+    "page": "244",
     "de": {
-     "line": 12,
-     "chars": 1788
+     "line": 30,
+     "chars": 2126
     },
     "en": {
-     "line": 11,
-     "chars": 1768
+     "line": 29,
+     "chars": 1994
     }
    },
    {
-    "key": "c03",
+    "key": "245",
     "part": null,
-    "page": null,
-    "title": "I. Kapitel. (Einleitung).",
+    "page": "245",
     "de": {
-     "line": 36,
-     "chars": 22967
+     "line": 46,
+     "chars": 2218
     },
     "en": {
-     "line": 35,
-     "chars": 22232
+     "line": 45,
+     "chars": 2098
     }
    },
    {
-    "key": "c04",
+    "key": "246",
     "part": null,
-    "page": null,
-    "title": "II. Kapitel.",
+    "page": "246",
+    "de": {
+     "line": 66,
+     "chars": 2119
+    },
+    "en": {
+     "line": 65,
+     "chars": 1996
+    }
+   },
+   {
+    "key": "247",
+    "part": null,
+    "page": "247",
+    "de": {
+     "line": 78,
+     "chars": 2141
+    },
+    "en": {
+     "line": 77,
+     "chars": 2079
+    }
+   },
+   {
+    "key": "248",
+    "part": null,
+    "page": "248",
+    "de": {
+     "line": 92,
+     "chars": 2093
+    },
+    "en": {
+     "line": 91,
+     "chars": 1971
+    }
+   },
+   {
+    "key": "249",
+    "part": null,
+    "page": "249",
+    "de": {
+     "line": 106,
+     "chars": 2101
+    },
+    "en": {
+     "line": 105,
+     "chars": 2141
+    }
+   },
+   {
+    "key": "250",
+    "part": null,
+    "page": "250",
+    "de": {
+     "line": 124,
+     "chars": 2512
+    },
+    "en": {
+     "line": 123,
+     "chars": 2551
+    }
+   },
+   {
+    "key": "251",
+    "part": null,
+    "page": "251",
     "de": {
      "line": 137,
-     "chars": 42835
+     "chars": 2083
     },
     "en": {
-     "line": 150,
-     "chars": 42699
+     "line": 136,
+     "chars": 2104
     }
    },
    {
-    "key": "c05",
+    "key": "252",
     "part": null,
-    "page": null,
-    "title": "III. Kapitel.",
+    "page": "252",
     "de": {
-     "line": 267,
-     "chars": 40984
+     "line": 147,
+     "chars": 2202
     },
     "en": {
+     "line": 146,
+     "chars": 2095
+    }
+   },
+   {
+    "key": "253",
+    "part": null,
+    "page": "253",
+    "de": {
+     "line": 159,
+     "chars": 2041
+    },
+    "en": {
+     "line": 158,
+     "chars": 1994
+    }
+   },
+   {
+    "key": "254",
+    "part": null,
+    "page": "254",
+    "de": {
+     "line": 176,
+     "chars": 2115
+    },
+    "en": {
+     "line": 176,
+     "chars": 2385
+    }
+   },
+   {
+    "key": "255",
+    "part": null,
+    "page": "255",
+    "de": {
+     "line": 194,
+     "chars": 2106
+    },
+    "en": {
+     "line": 207,
+     "chars": 1960
+    }
+   },
+   {
+    "key": "256",
+    "part": null,
+    "page": "256",
+    "de": {
+     "line": 208,
+     "chars": 2056
+    },
+    "en": {
+     "line": 221,
+     "chars": 1958
+    }
+   },
+   {
+    "key": "257",
+    "part": null,
+    "page": "257",
+    "de": {
+     "line": 226,
+     "chars": 1920
+    },
+    "en": {
+     "line": 239,
+     "chars": 1838
+    }
+   },
+   {
+    "key": "258",
+    "part": null,
+    "page": "258",
+    "de": {
+     "line": 244,
+     "chars": 2165
+    },
+    "en": {
+     "line": 257,
+     "chars": 2064
+    }
+   },
+   {
+    "key": "259",
+    "part": null,
+    "page": "259",
+    "de": {
+     "line": 258,
+     "chars": 2132
+    },
+    "en": {
+     "line": 271,
+     "chars": 1964
+    }
+   },
+   {
+    "key": "260",
+    "part": null,
+    "page": "260",
+    "de": {
      "line": 280,
-     "chars": 40804
+     "chars": 1977
+    },
+    "en": {
+     "line": 293,
+     "chars": 1959
     }
    },
    {
-    "key": "c06",
+    "key": "261",
     "part": null,
-    "page": null,
-    "title": "IV. Kapitel.",
+    "page": "261",
     "de": {
-     "line": 395,
-     "chars": 31572
+     "line": 296,
+     "chars": 2039
     },
     "en": {
-     "line": 408,
-     "chars": 30040
+     "line": 309,
+     "chars": 2004
     }
    },
    {
-    "key": "c07",
+    "key": "262",
     "part": null,
-    "page": null,
-    "title": "V. Kapitel.",
+    "page": "262",
     "de": {
-     "line": 497,
-     "chars": 16108
+     "line": 312,
+     "chars": 2029
     },
     "en": {
-     "line": 525,
-     "chars": 15537
+     "line": 325,
+     "chars": 1924
     }
    },
    {
-    "key": "c08",
+    "key": "263",
     "part": null,
-    "page": null,
-    "title": "VI. Kapitel.",
+    "page": "263",
     "de": {
-     "line": 560,
-     "chars": 50261
+     "line": 328,
+     "chars": 2340
     },
     "en": {
+     "line": 341,
+     "chars": 2266
+    }
+   },
+   {
+    "key": "264",
+    "part": null,
+    "page": "264",
+    "de": {
+     "line": 342,
+     "chars": 2074
+    },
+    "en": {
+     "line": 355,
+     "chars": 1965
+    }
+   },
+   {
+    "key": "265",
+    "part": null,
+    "page": "265",
+    "de": {
+     "line": 360,
+     "chars": 2095
+    },
+    "en": {
+     "line": 373,
+     "chars": 1989
+    }
+   },
+   {
+    "key": "266",
+    "part": null,
+    "page": "266",
+    "de": {
+     "line": 372,
+     "chars": 2299
+    },
+    "en": {
+     "line": 385,
+     "chars": 2189
+    }
+   },
+   {
+    "key": "267",
+    "part": null,
+    "page": "267",
+    "de": {
+     "line": 380,
+     "chars": 2163
+    },
+    "en": {
+     "line": 393,
+     "chars": 2051
+    }
+   },
+   {
+    "key": "268",
+    "part": null,
+    "page": "268",
+    "de": {
+     "line": 392,
+     "chars": 2207
+    },
+    "en": {
+     "line": 405,
+     "chars": 2158
+    }
+   },
+   {
+    "key": "269",
+    "part": null,
+    "page": "269",
+    "de": {
+     "line": 404,
+     "chars": 2067
+    },
+    "en": {
+     "line": 417,
+     "chars": 2007
+    }
+   },
+   {
+    "key": "270",
+    "part": null,
+    "page": "270",
+    "de": {
+     "line": 414,
+     "chars": 2272
+    },
+    "en": {
+     "line": 427,
+     "chars": 2115
+    }
+   },
+   {
+    "key": "271",
+    "part": null,
+    "page": "271",
+    "de": {
+     "line": 422,
+     "chars": 2265
+    },
+    "en": {
+     "line": 435,
+     "chars": 2198
+    }
+   },
+   {
+    "key": "272",
+    "part": null,
+    "page": "272",
+    "de": {
+     "line": 438,
+     "chars": 2148
+    },
+    "en": {
+     "line": 451,
+     "chars": 2110
+    }
+   },
+   {
+    "key": "273",
+    "part": null,
+    "page": "273",
+    "de": {
+     "line": 454,
+     "chars": 2155
+    },
+    "en": {
+     "line": 467,
+     "chars": 2098
+    }
+   },
+   {
+    "key": "274",
+    "part": null,
+    "page": "274",
+    "de": {
+     "line": 470,
+     "chars": 2148
+    },
+    "en": {
+     "line": 483,
+     "chars": 2077
+    }
+   },
+   {
+    "key": "275",
+    "part": null,
+    "page": "275",
+    "de": {
+     "line": 486,
+     "chars": 2216
+    },
+    "en": {
+     "line": 499,
+     "chars": 2156
+    }
+   },
+   {
+    "key": "276",
+    "part": null,
+    "page": "276",
+    "de": {
+     "line": 496,
+     "chars": 2214
+    },
+    "en": {
+     "line": 509,
+     "chars": 2250
+    }
+   },
+   {
+    "key": "277",
+    "part": null,
+    "page": "277",
+    "de": {
+     "line": 506,
+     "chars": 2168
+    },
+    "en": {
+     "line": 519,
+     "chars": 2057
+    }
+   },
+   {
+    "key": "278",
+    "part": null,
+    "page": "278",
+    "de": {
+     "line": 522,
+     "chars": 2099
+    },
+    "en": {
+     "line": 535,
+     "chars": 2077
+    }
+   },
+   {
+    "key": "279",
+    "part": null,
+    "page": "279",
+    "de": {
+     "line": 536,
+     "chars": 1950
+    },
+    "en": {
+     "line": 549,
+     "chars": 2031
+    }
+   },
+   {
+    "key": "280",
+    "part": null,
+    "page": "280",
+    "de": {
+     "line": 558,
+     "chars": 2128
+    },
+    "en": {
+     "line": 571,
+     "chars": 1955
+    }
+   },
+   {
+    "key": "281",
+    "part": null,
+    "page": "281",
+    "de": {
+     "line": 576,
+     "chars": 2080
+    },
+    "en": {
+     "line": 589,
+     "chars": 2113
+    }
+   },
+   {
+    "key": "282",
+    "part": null,
+    "page": "282",
+    "de": {
      "line": 588,
-     "chars": 46290
+     "chars": 2087
+    },
+    "en": {
+     "line": 601,
+     "chars": 2003
+    }
+   },
+   {
+    "key": "283",
+    "part": null,
+    "page": "283",
+    "de": {
+     "line": 604,
+     "chars": 2171
+    },
+    "en": {
+     "line": 617,
+     "chars": 2060
+    }
+   },
+   {
+    "key": "284",
+    "part": null,
+    "page": "284",
+    "de": {
+     "line": 616,
+     "chars": 2050
+    },
+    "en": {
+     "line": 629,
+     "chars": 1832
+    }
+   },
+   {
+    "key": "285",
+    "part": null,
+    "page": "285",
+    "de": {
+     "line": 630,
+     "chars": 2207
+    },
+    "en": {
+     "line": 643,
+     "chars": 2069
+    }
+   },
+   {
+    "key": "286",
+    "part": null,
+    "page": "286",
+    "de": {
+     "line": 642,
+     "chars": 2067
+    },
+    "en": {
+     "line": 655,
+     "chars": 2054
+    }
+   },
+   {
+    "key": "287",
+    "part": null,
+    "page": "287",
+    "de": {
+     "line": 660,
+     "chars": 2274
+    },
+    "en": {
+     "line": 673,
+     "chars": 2339
+    }
+   },
+   {
+    "key": "288",
+    "part": null,
+    "page": "288",
+    "de": {
+     "line": 666,
+     "chars": 2240
+    },
+    "en": {
+     "line": 679,
+     "chars": 2165
+    }
+   },
+   {
+    "key": "289",
+    "part": null,
+    "page": "289",
+    "de": {
+     "line": 670,
+     "chars": 2136
+    },
+    "en": {
+     "line": 683,
+     "chars": 2075
+    }
+   },
+   {
+    "key": "290",
+    "part": null,
+    "page": "290",
+    "de": {
+     "line": 682,
+     "chars": 2054
+    },
+    "en": {
+     "line": 695,
+     "chars": 1952
+    }
+   },
+   {
+    "key": "291",
+    "part": null,
+    "page": "291",
+    "de": {
+     "line": 694,
+     "chars": 2090
+    },
+    "en": {
+     "line": 707,
+     "chars": 2009
+    }
+   },
+   {
+    "key": "292",
+    "part": null,
+    "page": "292",
+    "de": {
+     "line": 710,
+     "chars": 2076
+    },
+    "en": {
+     "line": 723,
+     "chars": 1972
+    }
+   },
+   {
+    "key": "293",
+    "part": null,
+    "page": "293",
+    "de": {
+     "line": 726,
+     "chars": 2058
+    },
+    "en": {
+     "line": 739,
+     "chars": 2032
+    }
+   },
+   {
+    "key": "294",
+    "part": null,
+    "page": "294",
+    "de": {
+     "line": 738,
+     "chars": 2195
+    },
+    "en": {
+     "line": 751,
+     "chars": 2102
+    }
+   },
+   {
+    "key": "295",
+    "part": null,
+    "page": "295",
+    "de": {
+     "line": 750,
+     "chars": 2298
+    },
+    "en": {
+     "line": 763,
+     "chars": 2347
+    }
+   },
+   {
+    "key": "296",
+    "part": null,
+    "page": "296",
+    "de": {
+     "line": 768,
+     "chars": 2111
+    },
+    "en": {
+     "line": 781,
+     "chars": 2161
+    }
+   },
+   {
+    "key": "297",
+    "part": null,
+    "page": "297",
+    "de": {
+     "line": 782,
+     "chars": 2045
+    },
+    "en": {
+     "line": 795,
+     "chars": 1964
+    }
+   },
+   {
+    "key": "298",
+    "part": null,
+    "page": "298",
+    "de": {
+     "line": 794,
+     "chars": 1982
+    },
+    "en": {
+     "line": 807,
+     "chars": 2030
+    }
+   },
+   {
+    "key": "299",
+    "part": null,
+    "page": "299",
+    "de": {
+     "line": 810,
+     "chars": 2061
+    },
+    "en": {
+     "line": 823,
+     "chars": 2086
+    }
+   },
+   {
+    "key": "300",
+    "part": null,
+    "page": "300",
+    "de": {
+     "line": 828,
+     "chars": 2064
+    },
+    "en": {
+     "line": 841,
+     "chars": 2101
+    }
+   },
+   {
+    "key": "301",
+    "part": null,
+    "page": "301",
+    "de": {
+     "line": 850,
+     "chars": 2109
+    },
+    "en": {
+     "line": 863,
+     "chars": 2030
+    }
+   },
+   {
+    "key": "302",
+    "part": null,
+    "page": "302",
+    "de": {
+     "line": 868,
+     "chars": 2076
+    },
+    "en": {
+     "line": 881,
+     "chars": 1909
+    }
+   },
+   {
+    "key": "303",
+    "part": null,
+    "page": "303",
+    "de": {
+     "line": 884,
+     "chars": 2244
+    },
+    "en": {
+     "line": 897,
+     "chars": 2214
+    }
+   },
+   {
+    "key": "304",
+    "part": null,
+    "page": "304",
+    "de": {
+     "line": 904,
+     "chars": 2175
+    },
+    "en": {
+     "line": 917,
+     "chars": 2086
+    }
+   },
+   {
+    "key": "305",
+    "part": null,
+    "page": "305",
+    "de": {
+     "line": 916,
+     "chars": 2167
+    },
+    "en": {
+     "line": 935,
+     "chars": 2083
+    }
+   },
+   {
+    "key": "306",
+    "part": null,
+    "page": "306",
+    "de": {
+     "line": 932,
+     "chars": 2140
+    },
+    "en": {
+     "line": 955,
+     "chars": 2141
+    }
+   },
+   {
+    "key": "307",
+    "part": null,
+    "page": "307",
+    "de": {
+     "line": 946,
+     "chars": 2220
+    },
+    "en": {
+     "line": 970,
+     "chars": 2126
+    }
+   },
+   {
+    "key": "308",
+    "part": null,
+    "page": "308",
+    "de": {
+     "line": 954,
+     "chars": 2214
+    },
+    "en": {
+     "line": 978,
+     "chars": 2085
+    }
+   },
+   {
+    "key": "309",
+    "part": null,
+    "page": "309",
+    "de": {
+     "line": 970,
+     "chars": 2129
+    },
+    "en": {
+     "line": 996,
+     "chars": 2076
+    }
+   },
+   {
+    "key": "310",
+    "part": null,
+    "page": "310",
+    "de": {
+     "line": 984,
+     "chars": 2114
+    },
+    "en": {
+     "line": 1014,
+     "chars": 2155
+    }
+   },
+   {
+    "key": "311",
+    "part": null,
+    "page": "311",
+    "de": {
+     "line": 1000,
+     "chars": 2066
+    },
+    "en": {
+     "line": 1030,
+     "chars": 1949
+    }
+   },
+   {
+    "key": "312",
+    "part": null,
+    "page": "312",
+    "de": {
+     "line": 1014,
+     "chars": 2226
+    },
+    "en": {
+     "line": 1044,
+     "chars": 2038
+    }
+   },
+   {
+    "key": "313",
+    "part": null,
+    "page": "313",
+    "de": {
+     "line": 1020,
+     "chars": 2201
+    },
+    "en": {
+     "line": 1050,
+     "chars": 1957
+    }
+   },
+   {
+    "key": "314",
+    "part": null,
+    "page": "314",
+    "de": {
+     "line": 1036,
+     "chars": 2152
+    },
+    "en": {
+     "line": 1066,
+     "chars": 2066
+    }
+   },
+   {
+    "key": "315",
+    "part": null,
+    "page": "315",
+    "de": {
+     "line": 1048,
+     "chars": 2134
+    },
+    "en": {
+     "line": 1078,
+     "chars": 2097
+    }
+   },
+   {
+    "key": "316",
+    "part": null,
+    "page": "316",
+    "de": {
+     "line": 1066,
+     "chars": 1931
+    },
+    "en": {
+     "line": 1096,
+     "chars": 1854
+    }
+   },
+   {
+    "key": "317",
+    "part": null,
+    "page": "317",
+    "de": {
+     "line": 1082,
+     "chars": 2163
+    },
+    "en": {
+     "line": 1112,
+     "chars": 1953
+    }
+   },
+   {
+    "key": "318",
+    "part": null,
+    "page": "318",
+    "de": {
+     "line": 1096,
+     "chars": 2181
+    },
+    "en": {
+     "line": 1126,
+     "chars": 2075
+    }
+   },
+   {
+    "key": "319",
+    "part": null,
+    "page": "319",
+    "de": {
+     "line": 1106,
+     "chars": 2101
+    },
+    "en": {
+     "line": 1138,
+     "chars": 2023
+    }
+   },
+   {
+    "key": "320",
+    "part": null,
+    "page": "320",
+    "de": {
+     "line": 1116,
+     "chars": 2348
+    },
+    "en": {
+     "line": 1148,
+     "chars": 2122
+    }
+   },
+   {
+    "key": "321",
+    "part": null,
+    "page": "321",
+    "de": {
+     "line": 1126,
+     "chars": 2129
+    },
+    "en": {
+     "line": 1158,
+     "chars": 2017
+    }
+   },
+   {
+    "key": "322",
+    "part": null,
+    "page": "322",
+    "de": {
+     "line": 1140,
+     "chars": 2098
+    },
+    "en": {
+     "line": 1172,
+     "chars": 2183
+    }
+   },
+   {
+    "key": "323",
+    "part": null,
+    "page": "323",
+    "de": {
+     "line": 1154,
+     "chars": 2102
+    },
+    "en": {
+     "line": 1186,
+     "chars": 2143
+    }
+   },
+   {
+    "key": "324",
+    "part": null,
+    "page": "324",
+    "de": {
+     "line": 1173,
+     "chars": 1826
+    },
+    "en": {
+     "line": 1205,
+     "chars": 2002
+    }
+   },
+   {
+    "key": "325",
+    "part": null,
+    "page": "325",
+    "de": {
+     "line": 1201,
+     "chars": 2011
+    },
+    "en": {
+     "line": 1233,
+     "chars": 1869
+    }
+   },
+   {
+    "key": "326",
+    "part": null,
+    "page": "326",
+    "de": {
+     "line": 1219,
+     "chars": 2123
+    },
+    "en": {
+     "line": 1251,
+     "chars": 2010
+    }
+   },
+   {
+    "key": "327",
+    "part": null,
+    "page": "327",
+    "de": {
+     "line": 1233,
+     "chars": 2167
+    },
+    "en": {
+     "line": 1265,
+     "chars": 2025
+    }
+   },
+   {
+    "key": "328",
+    "part": null,
+    "page": "328",
+    "de": {
+     "line": 1251,
+     "chars": 2074
+    },
+    "en": {
+     "line": 1283,
+     "chars": 1891
+    }
+   },
+   {
+    "key": "329",
+    "part": null,
+    "page": "329",
+    "de": {
+     "line": 1265,
+     "chars": 2222
+    },
+    "en": {
+     "line": 1297,
+     "chars": 2046
+    }
+   },
+   {
+    "key": "330",
+    "part": null,
+    "page": "330",
+    "de": {
+     "line": 1273,
+     "chars": 2242
+    },
+    "en": {
+     "line": 1305,
+     "chars": 2079
+    }
+   },
+   {
+    "key": "331",
+    "part": null,
+    "page": "331",
+    "de": {
+     "line": 1283,
+     "chars": 2141
+    },
+    "en": {
+     "line": 1315,
+     "chars": 1898
+    }
+   },
+   {
+    "key": "332",
+    "part": null,
+    "page": "332",
+    "de": {
+     "line": 1291,
+     "chars": 2121
+    },
+    "en": {
+     "line": 1323,
+     "chars": 2034
+    }
+   },
+   {
+    "key": "333",
+    "part": null,
+    "page": "333",
+    "de": {
+     "line": 1301,
+     "chars": 2189
+    },
+    "en": {
+     "line": 1333,
+     "chars": 2076
+    }
+   },
+   {
+    "key": "334",
+    "part": null,
+    "page": "334",
+    "de": {
+     "line": 1311,
+     "chars": 2023
+    },
+    "en": {
+     "line": 1343,
+     "chars": 1860
+    }
+   },
+   {
+    "key": "335",
+    "part": null,
+    "page": "335",
+    "de": {
+     "line": 1321,
+     "chars": 2120
+    },
+    "en": {
+     "line": 1353,
+     "chars": 1952
+    }
+   },
+   {
+    "key": "336",
+    "part": null,
+    "page": "336",
+    "de": {
+     "line": 1337,
+     "chars": 2186
+    },
+    "en": {
+     "line": 1369,
+     "chars": 2001
+    }
+   },
+   {
+    "key": "337",
+    "part": null,
+    "page": "337",
+    "de": {
+     "line": 1347,
+     "chars": 2099
+    },
+    "en": {
+     "line": 1379,
+     "chars": 2051
+    }
+   },
+   {
+    "key": "338",
+    "part": null,
+    "page": "338",
+    "de": {
+     "line": 1365,
+     "chars": 2050
+    },
+    "en": {
+     "line": 1397,
+     "chars": 1954
+    }
+   },
+   {
+    "key": "339",
+    "part": null,
+    "page": "339",
+    "de": {
+     "line": 1379,
+     "chars": 1779
+    },
+    "en": {
+     "line": 1411,
+     "chars": 1555
     }
    }
   ]

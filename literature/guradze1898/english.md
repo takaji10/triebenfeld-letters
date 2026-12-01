@@ -250,543 +250,33 @@ However, before these resolutions could have any effect, following the formation
 
 The Peasant Legislation for the Netze District from 1772 to 1806\.
 
-The Netze District, previously a part of Greater Poland, came under Prussian rule for the first time in 1772 and 1773 and was incorporated into the Province of West Prussia. At that time, only Polish laws (ius terrestre seu polonicum) were in effect in this region, except in cases where towns and other settlements were granted different rights, especially the ius teutonicum seu Magdeburgense or German (Magdeburg) law or Dutch (Flemish) law. It is essential to note that in other parts of the former West Prussia, commonly known as "Polish Prussia," Prussian laws, specifically the ius nobilitatis Prussiae correctum and the Kulm Laws, were in force. Thus, it follows that the circumstances in the Netze District were entirely distinct from those in West Prussia. This difference seems to have escaped Knapp's[^31] attention, as well as the fact that the Netze District had an almost entirely independent administration as the Bromberg Chamber Deputation District. Due to the varying legal systems that have always existed, conclusions about the peasant conditions in the Netze District cannot be drawn from the conditions in the rest of West Prussia.
-
-The extensive Notification Patent of September 28, 1772, "Regarding the Organization of the Judicial System,"[^32] introduced the improved Land Law of the Kingdom of Prussia from 1721 for the Netze District as well. Concerning the peasant class, the end of the fifth section of Appendix A of the patent states: "Just as serfdom shall cease in the royal demesne estates, so too should private landowners follow this royal example in abolishing the oppressive serfdom of their serfs, which has been detrimental to both the lords and the subjects." Although we should regard the demesne peasants of the Netze District as subjects rather than serfs, this provision is not without practical significance for those demesnes in the Netze District that were formed from noble estates, where the peasants were, in fact, partially serfs. For noble estates, serfdom was only abolished by the decree of November 8, 1773\.
-
-In richtiger Erkenntniß, daß die Anwendung eines neuen Rechts auf ältere Fälle die Ordnung der sehr schwierigen Verhältnisse des neuen Landestheiles nicht gerade fördern würde, bestimmte die Instruktion vom 21\. September 1773[^33] im Gegensatz zu dem Inhalte des obigen Patentes, daß, da in den Distrikten an der Netze nie anderes als polnisches Recht gegolten habe, dieses und zwar die Sammlung der Statuten und Konstitutionen des Johannes Herburtus de Fulstein bei Rechtsstreitigfeiten, welche sich auf die Zeit vor dem 28\. September 1772 bezögen, zugrunde zu legen sei, wogegen das Landrecht und römische Recht subsidiäre Geltung haben sollte für die Fälle, wo die besonderen Statutarrechte schwiegen.[^34]
-
-Aus der Sammlung des Herburt geht hervor, daß die unter polnischem Rechte stehenden ländlichen Untersassen alle unterthänig, bezw. leibeigen waren;[^35] es ist aber in einigen Gesetzen darauf hingewiesen, daß gewisse Klassen der bäuerlichen Einsassen nach anderem Rechte beurtheilt werden müssen. Von einer Ausnahmestellung der unter polnischem Rechte stehenden Domänenbauern, von welchen Knapp[^36] behauptet, sie seien frei, nicht unterthänig gewesen, ist aus den Gesetzen nichts zu entnehmen.
-
-Die preußische Regierung richtete sofort nach der Okkupation des Netzedistriktes ihre Aufmerkamkeit auf die bäuerlichen Zustäude. Friedrich der Große ließ genaue „Inventarien" des Landes aufstellen, worin auch die bäuerlichen Verhältnisse aller Ortschaften eine weitgehende Beleuchtung erfahren haben. Einen Einblick in dieses Material verdanken wir Beheim-Schwarzbach;[^37] leider geht über den Grad der persönlichen Freiheit der einzelnen Bauernarten nichts aus seiner Abhandlung hervor, wohl aber bekommen wir eine Idee von den Prästationsverhältnissen[^38] der damaligen Zeit.[^39]
-
-Die Gesetzgebung des Netzedistriktes ist, soweit sie die Bauern betrifft, von großem Interesse und soll hier eingehend gewürdigt werden, umsomehr, als die Bedeutung dieser älteren Agrargesetzgebung von den meisten Schriftstellern entweder weit unterschätzt oder ganz geleugnet wird, während sie doch „den Uebergang bildet von der Abschaffung der Leibeigenschaft, als einer Art Sklaverei," zu der „gänzlichen Beseitigung jeder Einschränkung der persönlichen Freiheit."[^40]
-
-Eine Verordnung, welche von größter Bedeutung für das Verhältniß sämmtlicher Bauern des Netzedistriktes werden sollte, erschien schon am 8\. November 1773: „Wie in Ansehung der Dienste sowohl als der Unterthanen selbst in Ost- und Westpreußen verfahren werden soll".[^41] Dieser Titel war nicht ganz zutreffend gewählt, denn die Verordnung enthielt im wesentlichen Bestimmungen für die neuen Gebiete Westpreußen und den Netzedistrikt.
-
-Der erste Theil der Verordnung setzte Normen für die Lösung des Unterthänigkeitsverhältnisses und die Höhe des Lösegeldes fest.
-
-Ein noch nicht ansässiger Unterthan mußte freigelassen werden, der anderswo eine Bauernstelle erhalten hatte, oder studiren wollte, oder einen staatlichen Posten übernahm, oder mißhandelt worden war, oder dem der Grundherr keine zur Erwerbung des Lebensunterhaltes ausreichende Beschäftigung geben konnte, ferner ein Mädchen, welches anderswohin heirathete, sowie „wenn ein Gutsherr einen Unterthan ohne das Gut zu Verkäufen oder verschenken sich beigehen lassen sollte," was ja zu polnischen Zeiten oft vorgekommen war.
-
-Die Loslassung konnten nicht verlangen: Verbrecher, solche Unterthanen, welche aus bloßer Veräuderungssucht eine Stelle annehmen wollten, ohne sich dabei zu verbessern, oder deren Stelle unbesetzt geblieben wäre, ferner wer sich anderswo etabliren wollte, solange in seinem Heimathsorte noch ledige oder wüste Höfe sich befanden, wer nur wegging, um wieder Unterthan eines anderen zu werden. Wer auf Kosten der Herrschaft ein Handwerk erlernt hatte, mußte dieses erst zehn Jahre lang zu deren Nutzen ausüben, auch brauchte gesindepflichtigen Personen der Wegzug nicht gestattet zu werden, sowie solchen, gegen welche Prozesse schwebten. Meisner hat die Bestimmung, daß nur Unterthanen, welche sich bei ihrem Weggange durch den Wechsel verbesserten, freigelassen zu werden brauchten, und die dieser ähnlichen Stellen des Gesetzes als eine Art Arbeiterschutz-Gesetzgebung bezeichnet.[^42] Wenn es auch sicher die Absicht des Gesetzgebers war, in diesem Sinne etwas zu erreichen, muß man doch sagen, daß eine solche Wirkung nur bei wirklich gerechtdenkenden Herren eintreten konnte, im übrigen aber diese Bestimmungen nur geeignet waren, dem Herrn als Handhabe zur Vereitlung des Wegzuges seiner Unterthanen, also zur Vermehrung seiner Willkür, zu dienen. Mit dem modernen Begriff „Arbeiterschutz" sind derartige Bestimmungen keineswegs in Einklang zu bringen; aber wenn man sich in den von Absolutismus beherrschten Geist jener Zeit versetzt, wird man doch anerkennen müssen, daß sie wohlgemeint waren.
-
-Das Lösegeld betrug für den Mann 20 Thaler, die Frau 10 Thaler, Jungen bis 14 Jahre 6 Thaler, Mädchen bis zu 12 Jahren 3 Thaler. Aeltere Kinder brauchte die Herrschaft nicht ziehen zu lassen, ihr Lösegeld war wie bei Mann und Frau 20 bezw. 10 Thaler.
-
-Frei von Lösegeld waren Mädchen, die sich mit Bauern verheiratheten, grausam oder widerrechtlich behandelte Unterthanen, und Domänenbauern, welche in ein anderes Amt gingen.
-
-Es wurde besonders betont, daß diese Bestimmung betreffend Lösegeld sich nur am die westpreußischen Domänen bezöge, was eigentlich selbstverständlich war, da ja der König annahm, daß in Ostpreußen das Lösegeld der Domänenbauern schon längst ausdrücklich aufgehoben worden sei. Die Loslassung sollte den sie verlangenden Unterthanen möglichst leicht gemacht werden.
-
-Den Anfang des zweiten Theiles des Gesetzes bildet die Bestimmung, „daß die Kinder der Unterthanen vorzüglich der Grundherrschaft fünf Jahre für das in der Gesindeordnung festgesetzte Lohn zu dienen schuldig sein sollen."
-
-Noch wichtiger wohl als der erste Theil war der zweite der Verordnung. In ihm wurde nämlich ein gesetzlich fixirtes, für die damaligen dortigen Verhältnisse ganz außerordentlich geringes Maximum für die Dienste der Scharwerksbauern auf allen Domänen Preußens festgesetzt.
-
-Es sollten von den Scharwerksbauern die Ganzhüfener und größeren im Sommerhalbjahr zwei Tage wöchentlich, im Winter einen Tag monatlich, nach Bedarf mit Gespann oder der Hand, die Halbhüfner ebensoviel Tage nur mit der Hand, stets nur mit einer Person und immer auf demselben Vorwerk zu arbeiten verpflichtet fein.
-
-Der Dienst sollte von Sonnenaufgang bis Untergang dauern mit Pausen von einer halben Stunde zum Frühstück, einer ganzen, bei Spanndiensten zwei Stunden zum Mittag und in den längsten Tagen von Mitte Mai bis August auch einer halben zum Vesper. Außerdem mußten jährlich zwei Getreidefuhren, nicht über zehn Meilen weit, geleistet werden, was vom Amt kontrollirt wurde, und für welche Ganzhüfner 4 Thaler, Halbhüfner 2 Thaler Vergütung erhielten.
-
-Wo bis dahin die Dienste leichter waren, blieben sie es natürlich. Auch wurde Festsetzung nach Stück und Morgen empfohlen, bei welchem Modus die Arbeiten auch nicht mehr als 60 Tage jährlich in Anspruch nehmen durften.
-
-Sonstige Dienste, welche unverändert beibehalten wurden, waren Marsch- und Kriegsleistungen, Postfuhren, Burgbaudienste, Deputat-, Brennholz- und Mühlenfuhren.
-
-Auf den adlichen Gütern sollten sich die Gutsherren möglichst auch in der für die Domänen angegebenen Höhe mit ihren Scharwerksbauern auseinandersetzen. Es konnte natürlich den bestehenden Kontrakten ihre Giltigkeit nicht genommen werden, wo aber Kontrakte nicht vorhanden waren, was ja außerordentlich oft der Fall war, mußten solche binnen Jahresfrist unter Zuziehung eines rechtsverständigen Justiziars abgeschlossen werden, worin alle Leistungen und Gegenleistungen genau angegeben werden sollten.
-
-In Rechtsstreiten sollte nach Ablauf eines Jahres, wo keine schriftlichen Kontrakte existirten, angenommen werden, daß die Bauern nicht mehr Dienste, als für die Domänen als Maximum festgesetzt waren, zu leisten verpflichtet wären.
-
-Der dritte Theil der Verordnung bestimmte die für Klagen zuständigen Behörden und Gerichte.
-
-In einer ganz wunderbaren Weise hat Knapp[^43] diese Verordnung aufgefaßt. Daß die Bestimmungen des ersten Theiles, welche die Lösung des Unterthanenverhältnisses bezwecken, sich fast alle nur auf die adlichen Unterthanen und nicht auch auf alle Domänenbauern Ost- und Westpreußens erstrecken, wie Knapp annimmt, geht nach meiner Meinung schon daraus klar hervor, daß von „Unterthanen" stets im Gegensatz zum „Gutsherrn u" die Rede ist, während bei allen Stellen, die auch auf die Domänenbauern Bezug haben, die Ausdrücke „Amt", „Domänenamt" oder „Beamte"[^44] ausdrücklich hinzugesetzt sind. Auch im Gesetz selbst wird besonders betont, daß sich diejenigen Bestimmungen betreffend Lösegeld, welche auf Domänenbauern Bezug haben, nur auf die westpreußischen,[^45] nicht die ostpreußischen Domänen beziehen. Aber selbst diesen Bestimmungen kann kaum irgend welche Wichtigkeit, geschweige denn eine reaktionäre Tendenz untergeschoben werden, da sich nur selten ein Fall ereignet haben wird, bei welchem der Beamte einen Domänenbauern zu Lösegeld, welches in die königlichen Kassen floß, hätte heranziehen können. Der unterthänige Domänenbauer Westpreußens, und es wird nirgends ein Anhalt für die Ansicht Knapps[^46] zu finden sein, daß bisher nicht unterthänige Bauern auch unter das Gesetz fallen sollten, hatte nach der Verordnung nur Lösegeld zu zahlen, wenn er in einen adlichen Gutsbezirk oder in eine Stadt übersiedelte. Dies mag wohl höchst selten vorgekommen sein, da die Domänenbauern schon zu polnischer Zeit und erst recht nach Durchführung unserer Verordnung ganz unvergleichlich viel besser gestellt waren als die adlichen Bauern, daher ein Grund zur Uebersiedelung in eine adliche Herrschaft kaum erdenkbar ist, die Niederlassung in den Städten aber damals mit großen Schwierigkeiten verknüpft war.
-
-Der erste Theil der Verordnung hatte also im wesentlichen den höchst lobenswerthen Zweck, den nicht angesessenen Unterthanen die Lösung ihres Unterthänigkeitsverhältnisses zu erleichtern, und wenn auch einige der Bestimmungen, wie oben angegeben, nicht zweckentsprechend waren, so ist doch schon allein in der gesetzlichen Normierung des Lösegeldes eine außerordentliche Einschränkung der bis dahin geübten Willkür zu erblicken.
-
-Wie schon erwähnt, befindet sich am Anfang des zweiten Theiles der Verordnung der Satz, „daß die Kinder der Unterthanen vorzüglich der Grundherrschaft fünf Jahre für das in der Gesindeordnung festgesetzte Lohn zu dienen schuldig sein sollen."
-
-Knapp giebt an,[^47] daß durch diesen Satz „auf den ost- preußischen Domänen, wenigstens dem Gesetze nach die Unterthänigkeit einfach wiederhergestellt worden sei, und zwar durch denselben König, der den letzten Rest derselben in den Jahren 1763 und 1767 abgeschafft hatte." „Die Provinzialbehörden glaubten fest, daß diese Verordnung durch falsche Darstellung der Verhältnisse erschlichen sei."
-
-„Indessen die Meinung, daß auf den Domänen nur freie Leute seien, war so stark, daß die Domänenverwaltung jene Verordnung von 1773 einfach nicht in Anwendung brachte."
-
-Ferner[^48] „hatte sich die allgemeine Ueberzeugung gebildet, daß auf den Domänen nur völlig freie Leute wären, die hinziehen könnten, wohin sie wollten, und bei der Veränderung ihres Wohnortes „nur wegen der Kantonseinrichtung sich ein Abzugsattest geben lassen müßten." „Die Leute ahnen gar nicht mehr, daß es eine Erbunterthänigkeit für sie gäbe, und der geringste Gedanke, daß sie in diesen verhaßten Zustand wieder zurückgesetzt werden könnten, würde sie geradezu widersetzlich machen."
-
-Zunächst ist gegen diese Ausführungen zu erwidern, daß sich in der Verordnung von 1773 der Satz betr. den Zwangsgesindedienst gar nicht auf die ostpreußischen Domänenbauern bezieht. Wer die Verordnung im Zusammenhange aufmerksam und ohne vorgefaßte Meinung liest, wird mir zugeben müssen, daß nicht abzusehen ist, warum, während bis dahin in derselben, außer in der Einleitung, nur Bestimmungen in Bezug auf die adlichen Bauern und die unterthänigen westpreußischen Domänenbauern enthalten sind, sich plötzlich, ohne daß mit einem Worte daraus hingewiesen ist, gerade dieser Satz auf die ostpreußischen Domänenbauern mitbeziehen soll. Nach meiner Meinung bezieht sich der Satz nur auf die adlichen Bauern. Es ist gar nicht gut denkbar, daß in dieser Verordnung, deren sämmtliche Festsetzungen nach meiner Ueberzeugung die Absicht, dem Bauernstande zu nützen, so klar erkennen lassen, eine Bestimmung im Gegensatz dazu den Zwangsgesindedienst irgendwo, wo er nicht bestand, einführen wollte.
-
-Den besten Beweis dafür, daß meine Auslegung die richtige ist, liefert aber die Thatsache, daß die Behörden den Zwangsgesindedienst nirgends, wo er nicht schon bestand, eingeführt haben, also dieselbe Auffassung von der Verordnung hatten, wie ich sie oben darlegte.
-
-Es sei mir gestattet, hier etwas vom eigentlichen Thema abzuschweifen und mich auch gegen die oben zitierte Auffassung Knapps, daß Friedrich der Große durch Aufhebung des Zwangsgesindedienstes in den Domänen Ostpreußens die letzten Reste der Unterthänigkeit beseitigt habe, zu wenden.
-
-Wenn auch für Ostpreußens Domänen die Aufhebung des Lösegeldes ausgesprochen war, so ging das doch im wesentlichen nur die nicht angesessenen Bauern an. Den angesessenen werden die Kammern, außer im Falle eines günstigen Verkaufs, wohl kaum je den Abzug gestattet haben, da sie froh sein mußten, wenn die Stellen besetzt waren, und eine solche Erlaubniß war nöthig. Die Bauern mußten ja auch nach Erlaß des Patentes vom 10\. Juli 1819 stets sich durch einen leiblichen Eid binden, die Stellen nicht anders als durch den leiblichen Tod oder expressen konsentierten Verkauf zu verlassen, u. s. w.; was ist das wohl anderes als eine Unterthänigkeit, wenn auch in einer nach Freiheit aussehensollenden Form? Daß die Ertheilung wirklicher Freiheit an die angesessenen Bauern gar nicht Absicht Friedrich Wilhelms I. war, geht ja auch aus den von Knapp angeführten Randbemerkungen des Königs hervor:[^49] „Wer ist Herr, ich oder die Bauern? Ich bleibe Herr, ich kann immer machen, (auch nach Aufhebung der Leibeigenschaft), wie ich es für gut finde. Die Bauern müssen thun, was ich will, es ist nicht so, wie mit ein Edelmann, der vor das Hofgericht stehet, mit die Bauern, die nit leibeigen sein." Wenn 1804 in einem amtlichen Berichte gesagt wird, die obigen Vorschriften „seien vielleicht durch allgemeine Polizeiaufsicht[^50] zu erklären und ständen insofern nicht im Widerspruch mit vollkommener persönlicher Freiheit," so ist das eine Verschiebung der Thatsachen, von deren Wahrheit der Verfasser des Berichtes selbst nicht überzeugt zu sein scheint. Wäre es wirklich so gewesen, so hätte auch für die Kammer eine Verpflichtung bestehen müssen, den Abzug angesessener Bauern, wenn nicht Schulden oder derartige Hinderungsgründe Vorlagen, auf Ansuchen stets zu gestatten. Daß dies nicht geschah, geht aus dem Inhalte mehrerer Edikte hervor, welche die zwangsweise Zurücklieferung ohne solche Abzugsatteste verzogener Immediateinsassen befehlen. Zurücklieferung ist doch aber keine Strafe für Unterlassung einer polizeilichen Abmeldung, sondern ein strikter Beweis der bestehenden glebae adscriptio. Ich will nur das „Erneute Edikt wider das Weglaufen und Verheelen sowohl königlicher Immediat- als auch adliger Unterthanen" de dato Berlin, den 10\. November 1763[^51] anführen, welches aus demselben Jahre stammt, wo nach Knapps Angabe durch das Verbot des Zwangsgesindedienstes auf den ostpreußischen Domänen „der letzte Rest von Erbunterthänigkeit oder Gutspflichtigkeit" schwand.[^52] Hier heißt es u. a. (Ziffer 3): „Sollte sich aber jemand unterstehen, entlaufene Immediat- oder adliche Unterthanen und Dienstboten, einzelne Personen und ganze Familien, wenn sie von unseren Beamten (Domänenpächtern) und denen Gutsherren oder ihrer vorigen Herrschaft ausgesuchet und reklamieret werden, zu verheelen und ihnen wohl gar zur weiteren Flucht beförderlich zu sein, so soll derselbe sothane Deserteurs auf eigene Kosten zurückschaffen, und wenn ihm dieses zu prästieren nicht möglich, dem Eigenthümer oder Gutsherrn 150 Gulden preußisch vor jede Manns- und 50 Gulden preußisch vor jede Weibsperson und nach Beschaffenheit der Umstände ein mehres unweigerlich zu bezahlen schuldig sein und überdies .... mit einer empfindlichen Strafe pro publico beleget werden." Soll man wirklich glauben, daß derartige Strafen und auch die für Vorschubleistung gegen „Leute von geringer extraction" angedrohten Zuchthaus- und Festungsarbeitsstrafen, soweit sie Domänenbauern betreffen „nur wegen der Kantonseinrichtung" angeordnet wurden, und die mit Gewalt als „Deserteurs" zurückzuliefernden Immediateinsassen der „allgemeinen Ueberzeugung nach völlig freie Leute waren"?\! Es bedarf wohl keiner weiteren Beweise dafür, daß die Knapp'schen Ausführungen wegen der „völligen Freiheit" der Domänenbauern unrichtig sind, dieselben vielmehr nach wie vor, wenn auch in milderer Form, unterthänig waren.
-
-Ganz außerordentlich segenbringend ist der zweite Theil der Verordnung vom 8\. November 1773 für die Domänenbauern des Netzedistriktes gewesen. Davon erhält man allerdings keine Vorstellung, wenn man bei Klebs liest:[^53] „in Betreff der Dienste und Leistungen der Bauern wurde, wenigstens auf den Domänen, ein für allemal „ein gewisses" Maß nach der verschiedenen Größe der Bauernhöfe festgestellt. Man muß doch sagen, dieses Maß von höchstens 60 Tagen jährlicher Arbeit war für den Netzedistrikt nicht „ein gewisses", sondern ein außerordentlich geringes, ungefähr ein Viertel dessen, was nach Klebs eigenen Angaben[^54] die polnischen Scharwerksbauern sonst in der Regel zu leisten hatten. Es unterliegt keinem Zweifel, daß durch diese für die Bauern so außerordentlich wohlthätigen Bestimmungen der Grundstein zur Wohlhabenheit der Domänenbauern des Netzedistriktes gelegt worden ist, und daß sie schnell wohlhabend wurden, beweist der Umstand, daß sie bald in der Lage waren, ihre Dienste durch Zinszahlung abzulösen, sodaß 1806, als der Netzedistrikt verloren ging, in den Domänen fast alle Scharwerksbauern zu Zinsbauern umgewandelt waren.[^55]
-
-Wenn wir diese Thatsache im Auge behalten, wird es uns unverständlich, wie Knapp diese ganze Verordnung für ein erschlichenes Machwerk der Reaktion erklären konnte. Den Anhalt zu einer solchen Anschauung konnte nur die Einleitung des Gesetzes geben. Diese Einleitung ist, wie darin angegeben, diktiert durch den Zorn des Königs wegen der häufigen Bedrückungen der Bauern durch die Herrschaften einerseits, wegen der zunehmenden Widerspenstigkeit, Nichtleistung der schuldigen Dienste und Abgaben und Wanderlust der Bauern andererseits. Der König sagt darin unter anderem, „daß er zwar in den Domänen, auch Westpreußens, die ehemalige Leibeigenschaft abgeschafft habe, damit habe er aber die ehemalig leibeigenen Einwohner nicht derjenigen Unterthänigkeit entledigt, womit sie noch diesem oder jenem der Domänengüter verpflichtet seien und dazu als glebae adscripti gehörten. Er hebe zwar nochmals, sowohl in Ansehung der Domänen, als überhaupt im allgemeinen in Ost- und Westpreußen alle Leibeigenschaft und Sklaverei auf, ohne aber die zu einem jeden Gute verpflichteten Unterthanen all ihrer Unterthänigkeit, womit sie zu den Gütern gehörten, zu entlassen." (So lautet der offizielle Text, und nicht, wie Knapp ihn anführt,[^56] „deshalb bleibt sowohl in den Domänen, als überhaupt die Unterthänigkeit bestehen.") Der König hab hier auch in den Privatgütern die Leibeigenschaft auf. Für Westpreußen, also auch den Netzedistrikt, wurde deutlich ausgesprochen, die Leibeigenschaft solle aufhören, während noch im Jahre vorher den Adlichen nur gesagt worden war, sie würden gut thun, dem königlichen Exempel in Aufhebung der bisherigen, allzu harten Knechtschaft ihrer Leibeigenen zu folgen.
-
-Knapp folgert, nachdem er das obige, mit dem Text der Gesetzsammlung nicht übereinstimmende Zitat gegeben: Die Lösegelder und der Zwangsgesindedienst, und somit die ganze Erbunterthänigkeit (\!) waren in den Domänen Ostpreußens bereits längst abgeschafft. Die Verordnung vom 8\. November 1773 führte dieselbe für Ostpreußen aufs neue, für Westpreußen überhaupt zum erstenmale ein. Die Verordnung wurde daher von den Behörden als erschlichen betrachtet und nicht in Anwendung gebracht.
-
-Von der westpreußischen Unterthänigkeit soll erst im nächsten Kapitel die Rede sein; gehen wir zunächst gegen den letzten Satz der Knapp'schen Ausführungen vor. Daß die Verordnung bei den Behörden nicht unbeachtet geblieben ist, geht aus der von mir auf Grund behördlicher Quellen angeführten Thatsache hervor, daß die Dienste der Domänenscharwerksbauern des Netzedistriktes thatsächlich nach den Bestimmungen der Verordnung geregelt worden sind.[^57] Diese Bestimmungen, welche den Kern der Verordnung bilden, hat Knapp auch nicht mit einem Worte erwähnt, so daß seine Darstellung den Anschein erweckt, als sei die Verordnung nur zu dem Zwecke erlassen worden, die persönliche Freiheit der Domänenbauern zu kürzen. Aber ich kann durchaus nicht zugeben, daß die Worte der Einleitung, wenn sie auch an sich unklar sind, in Verbindung mit der ganzen Tendenz der Verordnung ohne Weiteres die Deutung erlauben, die Knapp ihnen giebt. Der beste Beweis dafür, daß meine vorher dargelegte Auffassung der Verordnung die richtige ist, scheint mir darin zu liegen, daß die damaligen Behörden dieselbe in dem gleichen Sinne aufgefaßt haben. Denn der Umstand, daß die Behörden Lösegeld und Zwangsgesindedienst nirgends neu einführten, ist doch viel natürlicher dadurch zu erklären, daß sie eben aus der Verordnung derartige Vorschriften nicht herauslasen, als dadurch, daß sie die Verordnung für erschlichen hielten und deshalb nicht ausführten; etwas derartiges würde wohl eine Behörde Friedrichs des Großen in jener Zeit nicht gewagt haben.
-
-Die Auffassung einiger Sätze der Verordnung im Knapp'schen Sinne ist, allerdings dreißig Jahre später, thatsächlich vorgekommen. Es scheint fast nach den Knapp'schen Ausführungen, als ob es sich um ein absichtliches Mißverstehen handelt. Das Resultat der amtlichen Behandlung war die Verordnung vom 29\. Dezember 1804,[^58] welche besagt, daß die Bestimmungen von 1719, 1723 und 1763 u. s. w. zu Recht beständen, „obgleich in späterhin ergangenen gesetzlichen Vorschriften Bestimmungen Vorkommen, aus welchen mit einigem Schein daran gezweifelt werden könnte, ob es bei jener Aufhebung sein Bewenden fernerhin haben solle." Das ist nicht eine „Aufhebung der Verordnung vom 8\. November 1773," sondern eine Erklärung der wenigen unklaren Sätze derselben, wahrscheinlich für diejenigen bestimmt, welche daraus böswillig etwa Nachtheile für die Domänenbauern hätten herleiten wollen, wie denn der Ausdruck, „daß mit einigem Schein daran gezweifelt werden könnte," vollständig den Thatsachen entspricht. Wenn die Verordnung von 1804 auch ausspricht, daß durch die älteren Bestimmungen alle Leibeigenschaft und Erbunterthätigkeit oder Gutspflichtigkeit in Ostpreußen und Lithauen aufgehoben worden sei, so ist das eine Uebertreibung. Als solche weggefallenen Folgen bezeichnet sie den Gesindedienstzwang, das Beeinflussen des Verziehens nach adlichen Gütern und das Loskaufgeld. Wann eigentlich das Loskaufgeld, außer für die heirathenden unterthänigen Mädchen, auf den preußischen Domänen aufgehoben wurde, ist mir nicht gelungen festzustellen. Knapp übergeht diese Frage mit Stillschweigen. Die Verordnung vom 29\. Dezember 1804 hebt dann auch alle übrigen hier nicht genannten Folgen der Unterthänigkeit aus, worunter schließlich bei der damaligen Unbestimmtheit dieses Begriffs sehr viel, aber auch sehr wenig hätte verstanden werden können. Erst infolge des Ediktes vom 9\. Oktober 1807 ist thatsächlich die Unterthänigkeit ganz aus der Welt geschafft worden. Denn so lange noch das Recht der Herrschaft bezw. Beamten bestand und ausgeübt wurde, jeden Unterthan nach zurückgelegtem 24\. Jahre zur Annahme einer dienstpflichtigen Stelle im Dorfe nöthigen zu können, ferner das Recht, den Erbgang zu beeinflussen,[^59] ferner das Recht des Einwirkens bei Veräußerung und Verpfändung oder dauernden Belastung[^60] der Stellen, ferner das Recht des Einspruchs bei beabsichtigten Veränderungen der Stellen, das Recht, Konzessionsgelder von Gewerben zu erheben,[^61] bestand eine völlige persönliche Freiheit der Bauern in den Domänen thatsächlich nicht. Unterthänigkeit hat also, wenn auch in sehr abgeschwächter Art, bis in dieses Jahrhundert hinein auf allen preußischen Domänen bestanden. Es werden auch die Domänenbauern in den Verordnungen jener Zeit nach wie vor als Unterthanen bezeichnet.
-
-Uebrigens ist die Verordnung vom 29\. Dezember 1804 von geringer Bedeutung und auch nicht in die Gesetzsammlung des Staates (novum corpus) aufgenommen.[^62] Eine Kabinets-Ordre vom 28\. Oktober 1807[^63] hebt nach Analogie der Verordnung vom 29\. Dezember 1804 die Unterthänigkeit auf allen Domänen aus. Es sollen vom 1\. Juni 1808 ab weder Gutspflichtigkeit noch die daraus unmittelbar entspringenden Verbindlichkeiten mehr in Anwendung gebracht werden. Aber erst am 24\. Oktober 1810 wurden die Bestimmungen des Reskriptes vom 8\. April 1809 verallgemeinert, in welchem gesagt wird, was eigentlich mit der Erbunterthänigkeit aufgehoben sei[^64] u. a.; erst hierdurch wurde die Einschränkung des Erbrechtes als letzter Rest der Erbunterthänigkeit auf den Domänen thatsächlich beseitigt. Keineswegs macht aber die Fassung der Verordnung vom 29\. Dezember 1804 auf mich den Eindruck einer „schonenden Rücksicht auf Friedrich den Großen".[^65] Zu einer solchen lag auch durchaus kein Grund vor, denn die Verordnung vom 8\. November 1773 kann sich getrost den besten Gesetzen des großen Königs zur Seite stellen. Sie erscheint durch landesväterliche Fürsorge veranlaßt, und wenn auch einige Sätze etwas unklar sind, andere wenige nicht sehr zweckentsprechende Bestimmungen enthalten, so ist doch ihre Absicht und ihre Wirkung, wie im Vorherigen dargelegt, eine geradezu ausgezeichnete gewesen.
-
-Das zweite Gesetz jener Periode, eine Kabinetsordre vom 20\. Februar 1777, ertheilte allen Domänenbauern, welche ihre Höfe noch nicht eigenthümlich besaßen, die Versicherung, daß die Stellen nach ihrem Tode ihren Kindern nicht genommen werden würden. Diese Versicherung sollte dazu beitragen, die Wirthe zum Fleiß und namentlich auch zu Meliorationen aufzumuntern.
-
-Die Deklaration vom 5\. September 1777[^66] schrieb vor, daß die Bestrafung und Exekution im Dienste lässiger und mit Zinsen rückständiger Domänenbauern auf keinen Fall den Beamten (Pächtern) überlassen werden dürfe, sondern nach Anzeige derselben durch das Justizamt festgesetzt und vollzogen werden solle. Die Bestrafung durfte nur noch durch den spanischen Mantel[^67] oder Gefängniß, aber nicht mehr durch Anwendung des gesundheitsschädlichen Rostes[^68] geschehen. Auch wurde den Beamten und deren Bediensteten das Schlagen der Unterthanen bei Strafe des Karrens und der Festung verboten. Die Departementsräthe sollten auf ihren Dienstreisen die Unterthanen befragen und alle Zuwiderhandlungen zur Anzeige bringen.
-
-Letzteres war aber wohl kaum zu erwarten, da es die höheren Staatsbeamten selbst damals nicht so genau mit der Behandlung der Bauern genommen zu haben scheinen. Denn in fünf Kabinets-ordres[^69] (vom 5\. September 1777, 22\. November 1787, 3\. Juli 1788, 29\. September 1789 und 11\. Januar 1790), betreffend Mißbräuche beim Vorspann und Einschränkung desselben, wird immer wieder darüber geklagt, daß die Dienerschaft der Inhaber von Vorspannpässen, — das waren zumeist höhere Beamte und Militärs —, die Bauern mit Peitschen und Stöcken mißhandelten, mehr Pferde, als sie zu beanspruchen hätten, forderten und durch Gewalt deren Gestellung durchsetzten u. a. m. Schließlich wird den Bauern gestattet, solchen Vorspannnehmern, „welche Bediente mit Stöcken und Peitschen zum Schlagen von Menschen und Vieh" bei sich führten, den Vorspann einfach zu verweigern.
-
-Da sieht man doch, wie es mit der Ansicht von der Menschenwürdigkeit der Bauernklasse bestellt war. Wie kann man derartige Thatsachen mit der Redensart in Einklang bringen, daß die allgemeine Ueberzeugung und besonders die der preußischen Behörden die Domänenbauern nach wie vor 1773 für freie Menschen ästimirt hätte.
-
-Durch ein 54 Paragraphen umfassendes „Reglement" vom 17\. Januar 1780[^70] nebst den daraus bezüglichen Reskripten vom 14\. März 1780, 23\. Oktober 1780 und 18\. April 1793 wurde das Prozeßwesen zwischen Herrschaft und Unterthanen in geregelte Bahnen gelenkt. Besonders wurde hierbei angestrebt, die Prozesse kurz zu gestalten, wodurch dem Landmann Geld und Zeit erspart wurde. Diejenigen Justizbeamten, welche Vergleiche zustande brachten, sollten eine Prämie erhalten, die von beiden Parteien zur Hälfte zu bezahlen war.
-
-Man sieht, daß es mit der in der Verordnung vom 8\. November 1773 ausgesprochenen Aufhebung der Leibeigenschaft der Privatbauern völlig ernst genommen wurde,[^71] und als wichtigstes Zeichen hiervon ist die Wiedereröffnung des Rechtsweges selbst für die bis dahin leibeigenen Bauern, denen er viele Jahrhunderte verschlossen gewesen, zu begrüßen. Möchten die polnischen Bauern doch nie vergessen, daß sie Preußen für all dieses Dank schuldig sind.
-
-Um die nun wieder ihrer Herrschaft gegenüber gerichtsfähig gewordenen Bauern vor der Einwirkung der aus eigener Gewinnsucht zu Prozessen drängenden Winkelkonsulenten zu schützen, wurde durch die Kabinetsordre vom 7\. September 1780 deren strenge Bestrafung, „falls sie das gemeine Volk aufwiegelten," verfügt. „Um Rückfälle zu verhindern," sollten solche Rechtskonsulenten, welche nicht nachweisen konnten, daß sie auf andere Weise ihr Brot zu verdienen imstande wären, soweit sie zum Militärdienst taugten, in das Kowalewski'sche Regiment, sonst in die Arbeitshäuser gesteckt werden\!\! Gewiß ist dies eine Gewaltmaßregel, ganz charakteristisch für Friedrich den Großen.
-
-Die Kabinetsordre vom 11\. September 1784[^72] befahl Revision aller Urbarien im Lande, wobei sowohl die Dienste, als die baren Gefälle und alle sonstigen Leistungen der Unterthanen auf ein bestimmtes Maß regulirt und festgesetzt werden sollten. Diese Vorschrift wurde aber der obwaltenden großen Schwierigkeiten wegen nur theilweise durchgeführt und zwar immer auf den Gütern, wo gerade Streitigkeiten herrschten.
-
-Der „Bauernschutz" wurde 1789 im Netzedistrikt eingeführt durch Verfügung des Generaldirektoriums; das Datum ist in den Elften nicht angegeben.[^73] Es wurde nämlich hiernach die Verordnung vorn 12\. August 1749, durch welche allen Gutsbesitzern bei Strafe von 100 Thlr. verboten war, einen Bauern oder Kossäthenhof eingehen (wüstliegen) zu lassen oder zum Vorwerk einzuziehen, auch im Netzedistrikt publizirt. Es war dies um so erwünschter, als damals nicht nur viele Höfe, sondern sogar manche Ortschaften ganz wüst lagen, also ein großes Interesse vorhanden war, nicht noch mehr Bauernhöfe eingehen zu lassen.[^74] „Es gab damals Orte, die zwar Namen trugen, Ackerland hatten, Häuser umschlossen, aber es gab keine Menschen mehr, die hier wohnten, die hier das Land bebauten. Sie waren ausgestorben oder davongelaufen, hatten Acker und Haus, Garten und Ställe leer gelassen und das Weite gesucht. Neuer Ersatz hatte sich nicht gefunden, das Land, das zu der verwaisten Stelle gehörte, lag wild und wüst da. Die Herrschaft trug kaum Verlangen nach diesen öden Plätzen, sie hätte nur noch mehr Arbeitskräfte gebraucht, den verwilderten Boden wieder einigermaßen urbar zu machen. Die Nachbarn waren auch nicht lüstern nach diesem zweifelhaftem Erwerb, sie hätten nur um so mehr Arbeit und Last gehabt; hatten sie doch oft kaum selbst Zeit genug, ihre eigene Scholle zu bepflügen und zu bearbeiten. So blieben dann diese Stellen leer, oder, wie der landläufige Ausdruck damals ging, sie blieben „wüst", ja, ihre Namen sind zum Theil heute unbekannt." Angegeben sind bei Beheim-Schwarzbach ungefähr 15 ganze Dörfer und Vorwerke und 43 Bauernstellen auf dem platten Lande und 457 Stellen in den sogenannten Städten, welche wüst lagen.
-
-Aus der obigen Schilderung der Verhältnisse geht hervor, daß die Gutsherren thatsächlich meist kein Interesse an dem Eingehen der Bauernstellen hatten. Der Widerstand der Gutsherren gegen eine Wiederbesetzung jener durch die ewigen Unruhen des Polenreiches zu Grunde gerichteten Wirthschaften erklärt sich vielmehr zunächst aus den großen Kosten, die mit einer solchen Wiederbesetzung verbunden waren. Man bedenke, daß der Gutsherr bei Wiederbesetzung der Stellen in der Regel die ganze Wirthschaft auf eigene Kosten mit Vieh, Gebäuden und Ackergeräthen ausstatten, oft sogar alle Möbel und Hausgeräthe bis zum Löffel herab den anziehenden Wirthen liefern mußte. Diese waren bei der Schwierigkeit der Arbeit, welche ihrer auf den verwahrlosten Stellen wartete, nur sehr schwer oder gar nicht zu haben. Eine solche Wiederbesetzung war gar nicht so leicht, wie sie die Knapp'sche Schule sich vorzustellen scheint, die alle Schuld an dem Eingehen von Bauernstellen immer dem bösen Gutsherrn in die Schuhe schiebt, der ein Interesse daran haben sollte, sich der Bauern zu entledigen. Wo so viel unbebautes Land, das sich zu Acker eignete, vorhanden war, wie im deutschen Osten noch Mitte dieses Jahrhunderts,[^75] konnte ein solches Interesse wirklich kein allgemeines sein. Der Gutsherr konnte wohl ein Interesse daran haben, den durch Bauern in Kultur gebrachten Acker sich anzueignen und dem Bauern Neuland zu überweisen, was man gewöhnlich translociren nennt, aber an dem Bestehen des Bauernstandes selbst hatte die Gesammtheit der Gutsherren selbst das größte Interesse, wenn natürlich auch Fälle vorkamen, wo das Interesse einzelner Gutsherren durch Bauernlegen gefördert werden konnte. Das ist aber nur da anzunehmen, wo die Bauern gelegt wurden, weil die Gutsherren die Aecker selbst in Bewirthschaftung nehmen wollten. Aus welchem Grunde aber ein Gutsherr einen Bauern hätte verjagen sollen, trotzdem er seine Aecker weder einziehen wollte, noch die wirthschaftlichen Mittel besaß, um dies zu können, ist vollkommen unerfindlich. Trotzdem lesen wir bei Knapp:[^76] „von dem Rechte, die Wirthe beliebig abzusetzen, scheint der breiteste Gebrauch gemacht worden zu sein," was er aus der Thatsache schließt, daß i. I. 1824 die Generalkommission 1161 Bauernhöfe unbesetzt fand.
-
-Daß solche Neuansetzung von Bauern auf unkultiviertem oder verwildertem Boden sehr schwer und mit ungeheuren Kosten verbunden war, ohne einen entsprechenden Erfolg zu gewährleisten, kann man schon daran sehen, daß sogar ein Theil der mit großen Kosten von den preußischen Königen angelegten Bauernkolonien trotz der staatlichen Subventionen wieder völlig zu Grunde gegangen ist.[^77]
-
-Haben nun die Gutsherren im allgemeinen kein Interesse am Eingehen der Bauernstellen gehabt, sondern vielmehr an ihrem Bestehenbleiben, so mag doch ungenügende Unterstützung oder Bedrückung der Bauern oft die unbeabsichtigte Folge gehabt haben, daß die Bauern ihre Stellen verließen und auf und davon gingen, zumal denen, welche keinerlei Ansprüche auf Eigenthum am Land und Inventar hatten, keineswegs die Liebe zur Scholle innewohnen konnte, die an dem bäuerlichen Eigenthümer so charakteristisch ist. Aber gerade deswegen wird wohl ebenso häufig der Grund des Entweichens bei den Bauern selbst zu suchen gewesen sein. Ein kurfürstliches Edikt von 1575[^78] sagt darüber: „Auch ist nicht außer Acht zu lassen, daß mancher Bauer und auch Kossäth, wenn sie sich, und zwar mehrentheils muthwillig, in Schulden verteuft, ihre fahrende Habe, Vieh, auch Getreidig heimlich zu Geld machen, oder doch bei nachtschlafender Zeit in anderen Ort oder Gericht schaffen und hiernächst heimlich davon streichen und die Häuser und Höfe stehen lassen, dadurch derjenige, so ihnen mit dem seinigen gedienet, um das seinige, wie auch wir selbst um die Schöffe, die Junker aber auch um ihre Pächte und Dienste kommen und gebracht werden."
-
-Die renovierte Gesindeordnung vom 3\. Dezember 1644[^79] sagt dasselbe in einem „vom Weglaufen der Bauern" überschriebenen Abschnitt; es wird diesen ernstlich verboten, Häuser und Höfe stehen zu lassen und zu entfliehen.
-
-Der Umstand, daß das Eigenthum des Bauern so leicht vom Grundbesitz getrennt werden konnte, und daß das Stehlen und Verkaufen des herrschaftlichen Viehes und Besatzes bedeutend mehr und leichter verdientes Geld einbrachte, als die Bewirthschaftung der Stelle und des herrschaftlichen Ackers, mag wohl wirklich so manchen Bauern veranlaßt haben, auf oben beschriebene Weise zu entlaufen, wenn es auch andererseits feststeht, daß auch von den Gutsherren so mancher Bauer vertrieben worden ist.
-
-Ein weiteres Generalreskript, erlassen vom Großkanzler und dem Generaldirektorium am 26\. März 1790, bestimmte: Wenn ein Gutsherr einen Lehnschulzenhof oder ein anderes erbliches Bauerngut kaufe, müsse er dasselbe anderweitig erblich besetzen und dürfe es nicht durch Zeitpächter bewirthschaften lassen. Dagegen solle es ihm freistehen, den neuen Wirth zu Naturaldiensten zu verpflichten und auch den Hof in mehrere Bauerngüter zu dismembrieren. Wenn auch dieses Reskript höchst wahrscheinlich sich auf einen Einzelfall bezieht und daher keine Wichtigkeit besitzt, kann man doch daraus entnehmen, daß man damals in Preußen bei den auf Erhaltung des Bauernstandes gerichteten Bestrebungen immer noch allein von dem Gesichtspunkte ausging, daß eine möglichst große Bevölkerungszahl zu erstreben sei, für die Bedeutung des Umfanges der Bauernstellen, für den dauernden Wohlstand der Besitzer und die Stetigkeit der Besitzverhältnisse dagegen noch kein Verständniß besaß. Es ist jedenfalls bedauerlich, daß die Staatsregierung im Prinzip die Erlaubniß zur Zerschlagung der großen Lehnschulzenhöfe gab, zumal diese zu den wenigen großen Bauernstellen gehörten, die eine Uebergangsstufe zu den größeren Gütern und Vorwerken der Adlichen bildeten.
-
-Das letzte wichtige Gesetz jener Zeitepoche ist die „Deklaration über die Vererbung der Bauernhöfe in den Domänenämtern vom 25\. März 1790.[^80] Die hauptsächlichsten Bestimmungen derselben sind:
-
-Erbfolgeberechtigt sind alle männlichen und verlobten oder verheiratheten weiblichen Kinder. Welches Kind den Hof bekommen soll, bestimmt das Amt nach Tüchtigkeit und Vermögen der Prätendenten. Ist die Wahl schwer, so kann ein etwaiger Wunsch des verstorbenen Vaters berücksichtigt werden, oder das Loos entscheidet.
-
-Für minorenne Kinder verwaltet die Wittwe, für Waisen ein vom Amt bestellter Vormund die Stelle bis zum Heranwachsen des jüngsten Kindes. Dann übernimmt ein Kind nach Wahl des Amtes den Hof und zahlt ein Ausgedinge an die Wittwe.
-
-Sind keine Kinder da, so erbt die Wittwe; ist auch keine Wittwe vorhanden, so erben Brüder und Schwestern den Hof. Fehlen auch solche, so fällt der Hof ohne Rücksicht auf Seitenverwandte an das Amt zurück.
-
-Der Erbe übernimmt den Hof mit allem Zubehör, ohne den anderen Erben etwas hierfür herauszahlen zu müssen und ohne die Schulden des Borbesitzers zu übernehmen, nur noch unerzogene Geschwister muß er ernähren.
-
-Ist außer dem Hof und Zubehör noch Vermögen da, so wird es getheilt. Superinventar kann der Erbe zu billiger Taxe übernehmen, oder es wird versteigert, und der Erlös unter alle Kinder getheilt.
-
-Der Hof kann niemals verschuldet werden.
-
-Die Domänenbauern erhielten dem Inhalt dieser Deklaration entsprechende Annehmungsbriefe, in welchen aber außerdem stand,[^81] daß sie sich im Nießbrauch ihrer Höfe auf unbestimmte Zeit nur so lange befänden, als sie ihre Pflicht gehörig erfüllten, und so lange keine Veränderungen mit ihren Prästandis und ihren Höfen nothwendig seien. Wenn hiernach das Thatsächliche mit dem, was Rechtens, nicht ganz übereinstimmte, so würden dadurch doch, selbst wenn es Absicht der Verwaltungsbehörden gewesen sein sollte, die den Bauern durch die Verordnung gesetzlich ertheilten Zusicherungen keineswegs eine Schmälerung haben erleiden können.
-
-Spätere Rechtsquellen sind seit 1794 Theil I, Titel 21 und Theil II, Titel 7 des allgemeinen Landrechtes, soweit diese nicht nach Maßgabe des Publikationspatentes vom 5\. Februar 1794 und vom 11\. April 1803 durch Provinzialstatuten eingeschränkt sind. Die Bestimmungen des Allgemeinen Landrechtes sind fast durchweg auf denen der Verordnung vom 6\. November 1773, sowie einer Verordnung für Schlesien vom 8\. Dezember 1748 aufgebaut.[^82]
-
----
-
-# **Chapter III.** {#chapter-iii.}
-
-About the Personal and Service Obligations of the Peasants in the Netze District.
-
-In order to provide a better understanding of the peasant conditions, I will briefly mention what can be gleaned from the records and literature regarding them, aside from the legislation that has already been discussed.
-
-Let us first turn our attention to the domain peasants.
-
-There were all the classes of peasant owners mentioned in the previous chapter in the domains of the Netze district, except for serfs. Regarding the peasant landowners, little is evident from the sources. It is likely that their ownership and living conditions were considered so good that they were not taken into consideration when discussing legislation aimed at improving the status of the peasant class. Therefore, it seems unjustified to label them as "non-peasants" in a way that Knapp[^83] and others do with leaseholders and cottagers. While they may stand out due to their independence and good circumstances and, in that sense, are far above the serf peasants, this is only an indication that even in times of the most unrestricted manorial arbitrariness, the landlords still had enough respect for the good rights of such privileged peasants to leave them almost untouched. Even if, for this reason, the difference between them and the other peasants may have significantly increased over time, it is not evident to me how this would mean they lost their peasant status, or should one say they were not nobles, but because they were well off, they cannot have been peasants?
-
-Die Emphyteuten und auch die Zeitpächter hatten in den Domänen immer schriftliche Kontrakte. Sie waren im Veräußerungsfalle zur Entrichtung des in den Gesetzen[^84] auf den doppelten Betrag des jährlichen Kanons festgesetzten Laudemiums verpflichtet. Sie durften über ihre Besitzperiode hinaus die emphyteutischen Grundstücke ebenso wenig, wie die Zeitpächter die ihrigen mit Reallasten beschweren und konnten, wenn sie drei Jahre lang mit ihrem Kanon im Rückstande blieben, ohne weiteres exmittiert werden. Sie mußten die Stellen in gutem Zustande erhalten und bei Ablauf des Nutzungsrechtes so zurückgewähren, wie sie dieselben übernommen hatten. In den Kontrakten wurde oft die spätere Fortsetzung des Vertrags gegen Entrichtung des doppelten Jahreskanons zugesichert. Die gewöhnliche Dauer der Emphyteuse in den Domänen des Netzedistriktes war 40 bis 60 Jahre. Dieses Besitzverhältniß kam in den Domänen sehr häufig vor. Je nach den Bestimmungen der Kontrakte ähnelte es mehr dem erbzinslichen oder dem zeitpächterlichen Besitzverhältniß.
-
-Die bei Beheim-Schwarzbach[^85] angeführten Holländer-Privilegien stammen alle aus dem 17\. und 18\. Jahrhundert. Während die in den Akten, besonders in den südpreußischen Gutachten stets als „Hauländer" genannten Kolonisten meist als Emphyteuten bezeichnet werden, ist bei Beheim-Schwarzbach über die Dauer des Besitzverhältnisses nichts angegeben, so daß ich diese „Holländer" des Netzedistriktes zu den Erbenzinsleuten rechnen möchte.
-
-Sehr zahlreich waren 1786 in den Domänen des Netzedistriktes die Zeitpächter. Man zählte 1786 in den vier Kreisen des Netzedistriktes (Krone, Camin, Inowrazlaw und Bromberg) 1286 Eigenthums- und emphyteutische Besitzer, 1300 Zeit- und Pachtbauern, 1409 „Unterthanen im eigentlichen Sinne des Wortes", im Ganzen also 3995 Domänenbauern.
-
-Im Laufe der preußischen Zeit waren die meisten Zeitpächter und Unterthanen durch ihnen ausgestellte Annehmungsbriefe auf Grund der Verordnung vom 25\. März 1790 mit dem eingeschränkten Erbrecht versehen worden, oder in das Erbpachtoder emphyteutische Verhältniß eingetreten, so daß es 1806 nur noch wenige Zeitpächter in den Domänen des Netzedistrikts gab. In den damals ertheilten Annehmungsbriefen wurden alle Prästationen verzeichnet, sowie Angaben darüber gewacht, wem die Gebäude, die Hofwehr und das Inventar gehörten, was für den Vererbungsfall von Wichtigkeit war. Ferner war darin enthalten das Heideeinmiethungsrecht,[^86] nichts aber von Holz-, Hütungs- und sonstigen Weiderechten, welche sich nach dem örtlichen Herkommen regelten.
-
-Schon zu polnischen Zeiten waren die Dienste aller Domänenbauern in den sogenannten Lustrationen festgelegt gewesen, so daß selbst diejenigen hier mit „Unterthanen im eigentlichen Sinn" bezeichneten Scharwerksbauern auf unbestimmte Zeit, welche keine schriftlichen Kontrakte besaßen, weit besser situirt waren, als die adlichen Bauern, zumal sie gegen willkürliche Erhöhung der Leistungen bei den Gerichten Schutz fanden.
-
-Die Prästationen dieser Domänenbauern waren in den älteren Zeiten fast nur Dienste. Das Maß derselben wurde durch die Verordnung vom 8\. November 1773 auf ein außerordentlich niedriges Maximum herabgesetzt, wodurch sich der Wohlstand der Domänenscharwerksbauern sehr gehoben hat. Die meisten haben noch im Laufe der ersten preußischen Besitzperiode ihr Scharwerksverhältniß in ein Geldzinsverhälniß umgewandelt, so daß bäuerliche Dienste 1806 in den Domänen des Netzedistriktes eine Seltenheit waren.[^87]
-
-Remissionen bei Unglücksfällen erhielten die Domänenbauern nach den gesetzlichen Bestimmungen,[^88] d. h. für die Zeit, für welche der Landesherr die Steuern erließ, wurden die Gutsleistungen zur Hälfte erlassen. Zinspflichtige Besitzer, welche nicht unterthänig waren, hatten keinen Anspruch auf solchen Nachlaß.
-
-Knapp hat behauptet, daß es in Westpreußen überhaupt keine unterthänigen Domänenbauern gegeben habe. Er sagt:[^89] „In Westpreußen wurde bei der Besetzung dieses Landestheils auf den Domänen keine Erbunterthänigkeit vorgefunden. Ob sich dieselbe gar nicht entwickelt hatte, oder ob sie zu polnischen Zeiten bereits beseitigt worden war, ergießt sich aus unseren Quellen nicht, doch ist die erste Annahme wahrscheinlicher." Diese Quellen Knapps bestehen[^90] aus einem Berichte des Präsidenten von Auerswald zu Marienwerder vom Jahre 1798, worin steht, „daß in Westpreußen und im Netzedistrikt seit der Reoccupation der Provinz kein Fall vorgekommen wäre von besonderen Rechten auf die Person oder das Vermögen eines Domäneneinsassen als eines glebae adscripti. Auch vor der Occupation sei kein Beispiel bekannt, daß den Starosten für die Ertheilung eines Abzugsattestes ein Lytrum ertheilt sei. Nur in Kujawien, der südlichsten Spitze des Netzedistriktes, wo die Domänen aus adlichen Gütern konstituirt sind, finde sich einige Spur von glebae adscriptio zur polnischen Zeit. Allein seit der Occupation wurden alle Einsassen auf den Domänen ohne Unterschied als freie Leute behandelt; bei Verkaufs-, Verziehungs- und Vererbungsfällen oder sonst sei Niemand in Rücksicht auf Erbunterthänigkeit oder glebae adscriptio in Anspruch genommen, noch wären die Kinder der Amtseinsassen zum Dienst gezwungen oder deren Abzug verhindert worden."
-
-Es scheint mir, daß der Präsident von Auerswald, der Verfasser dieses Berichtes, unter dem Begriff glebae adscriptio dasselbe verstanden hat, was heutzutage gewöhnlich mit dem Ausdruck Leibeigenschaft bezeichnet wird, und einen anderen Grad der persönlichen Unfreiheit überhaupt nicht kennt. „Besondere Rechte auf die Person oder das Vermögen" sind doch Zeichen der Leibeigenschaft, nicht der bloßen Unterthänigkeit.[^91] „Der Leibeigene kann nicht für sich selbst Vermögen erwerben," also der Herr hat besondere Rechte auf fein Vermögen. „Der Leibeigene kann wie eine Sache veräußert werden," also der Herr hat besondere Rechte auf seine Person. Daß eine solche Leibeigenschaft auf den polnischen Domänen nicht geherrscht hat, ist ganz richtig, falsch ist dagegen, daß nur in Kujawien, wo die Domänen aus adlichen Gütern konstituirt gewesen, sich eine Spur von glebae adscriptio zu polnischer Zeit finde; denn es findet sich nicht nur eine Spur von glebae adscriptio in den adlichen Gütern Großpolens, sondern die Bauern daselbst waren leibeigen im vollsten Sinne des Wortes.
-
-Wenn man diesen Sinn der Ausführungen v. Auerswald im Auge behält, wird es auch vollkommen verständlich, was er damit meint, daß bei „Verkaufs-, Verziehungs- und Vererbungsfällen Niemand in Rücksicht auf glebae adscriptio in Anspruch genommen worden" sei. Das soll heißen, bei Verkaufs- u. s. w. Fällen hat niemand „besondere Rechte auf die Person oder das Vermögen" der Unterthanen in Rücksicht auf Leibeigenschaft geltend gemacht.
-
-Es sei mir gestattet, mich noch einen Augenblick bei dem Begriffe der „uneigentlichen Leibeigenschaft," wie ihn Knapp definirt, aufzuhalten. Knapp[^92] sagt: Die Fälle wahrer Leibeigenschaft seien nur ganz vereinzelt gewesen. Der auf dem preußischen Gebiete so häufige Zustand der uneigentlichen „Leibeigenschaft" sei ein ganz anderer, nämlich die Verbindung von Gutsunterthänigkeit mit unerblich lassitischem Besitzrecht in Bezug auf das Land, sei der Besitz nun lebenslänglich oder willkürlicher Kündigung unterworfen. In diesem Sinne werde das Wort insbesonders von den preußischen Königen gebraucht, wenn sie die Leibeigenschaft abschaffen wollten.
-
-Das scheint mir doch nicht die richtige Auffassung des Begriffes zu sein. Die preußischen Könige denken im Anfange der Reformbestrebungen gar nicht daran, die Leibeigenschaft in diesem Sinne aufzuheben, also kurz gesagt, alle „Gutsunterthänigkeit und Unerblichkeit." Friedrich Wilhelm I. will die Leibeigenschaft aufheben und alles auf märkischen Fuß setzen. Dieser märkische Fuß besteht darin,[^93] daß die „Unterthanen" zwar „freie Leute" sind aber Zwangsgesindedienst leisten, Loskaufsgeld geben, wenn sie sich in eine fremde Jurisdiction verheirathen, zum Theil auch kein Erbrecht haben. Das entspricht also ganz dem Zustande, den Knapp als „uneigentliche Leibeigenschaft" bezeichnet. Also muß doch wohl der König etwas anderes unter Leibeigenschaft verstanden haben.
-
-Die preußischen Könige haben meiner Meinung nach gar nicht die Absicht gehabt, wenigstens nicht bis zum Tode Friedrichs des Großen, wirklich freie Menschen, nach unserem Begriffe, aus den Domänenbauern zu machen. Wenn auch der Name „Frey-Bäuerliche Wirthe," wie ihn schon das Edikt vom 10\. Juli 1719 gebrauchte, sehr schön klingt, so meinten die Könige damit Leute, die gezwungen wurden, einen körperlichen Eid zu schwören, ihre Stellen nicht anders als durch den Tod[^94] zu verlassen, die zum Verkauf ihrer Besitzung einen ausdrücklichen Konsens der Kammer haben mußten, welche keineswegs verpflichtet war, ihn zu ertheilen, die ihre Kinder nicht ohne Konsens der Kammer verziehen lassen durften, die ihre Kinder, welche sie nicht in eigener Wirthschaft brauchten, unweigerlich zum Zwangsgesindedienst hergeben mußten und vielen anderen Beschränkungen unterlagen. Diesen Zustand pflegen wir mit Unterthänigkeit, Schollenpflichtigkeit oder glebae adscriptio zu bezeichnen. Die Härten dieser Unterthänigkeit zu mildern, ist Friedrich des Großen Ziel gewesen. Es muß aber die Leibeigenschaft auch in Preußen noch härtere Beschränkungen der persönlichen Freiheit enthalten haben.
-
-Mir scheint dieser schlechtere Zustand besonders darin zu liegen, daß dem Leibeigenen beliebig erhöhtes Scharwerk und höherer Zins auferlegt werden konnte, was ich u. a. aus der Aeußerung der Königsberger Kammer[^95] entnehme: „Befreite Bauern werden sich schwerlich mehr Scharwerk oder höheren Zins auflegen lassen." Ich sehe die Dienstpflicht des Leibeigenen, zumal ihm die Dienste beliebig, unabhängig von der Größe und dem Ertrage seiner Grundstücke auferlegt und vermehrt wurden, also deren Ertrag auch überschreiten konnten, als eine mehr persönliche Last an, während sie bei den Unterthanen, wo jede Willkür in dieser Beziehung ausgeschlossen war, den Charakter einer Reallast, also lastend auf den Grundstücken, nicht der Person des Bauern, annimmt.
-
-Ob wirklich die Fälle, wo in Preußen Rechte auf Person oder Vermögen geltend gemacht wurden, „nur auf thatsächlich durchgeführte, nicht auf rechtlich bestehende[^96] Leibeigenschaft" schließen lassen, will ich dahingestellt sein lassen; ich verweise auf die Bemerkungen von Brünnecks in Conrads Jahrbüchern.[^97] Danach waren nicht nur die polnischen und anderen slavischen Bauern, sondern auch die altpreußischen leibeigen. Erst 1773, durch die Verordnung vom 8\. November, wurde den Grundherren verboten, diese ohne die Güter, denen sie zugehörten, zu veräußern.
-
-Daß Lösegeld von den wegziehenden Unterthanen der Domänen auch nach 1719 erhoben wurde, geht daraus hervor, daß dasselbe 1723 für sich verheirathende Töchter aufgehoben wurde.[^98] Wann dasselbe für die übrigen Unterthanen aufgehoben wurde, verschweigt uns Knapp vollkommen. Er sagt nur:[^99] In dem eben erwähnten Patente von 1723 habe man „eine Annäherung an den Zustand der Freiheit erblickt". Damit ist die ganze Frage der Abschaffung der Lösegelder für ihn erledigt. Dabei waren doch Loskaufsgelder thatsächlich von allen Amtsunterthanen, die das Amt verließen, zu bezahlen. Dieses Loskaufsgeld wurde als eine Art Entschädigung für die Gerichtsbarkeit angesehen, wie aus mehreren Edikten bei Mylius hervorgeht. So kam es auf den Domänen auch nicht dem Beamten zu, sondern floß in die Amtskassen der Kammern. Die Beamten (Pächter) hatten daher an seiner Erhebung wenig Interesse. 1709[^100] wurde in einer „Circularverordnung an die Beambte wegen derer Ambtsunterthanen Lösegelder" darüber geklagt, daß wegen der Interessenlosigkeit der Beamten „viel Unterthanen Kinder ohne Loskaufung sich anderwärts niedergelassen, auch bei Absterbung ihrer Eltern noch dazu ihr Erbtheil genommen, ohne daß der Beamte daran gedacht, daß sothane Personen erst das Loskaufsgeld erlegen sollen, und man aber diese Revenue für nöthig findet, so ohne Beschwerden der Unterthanen füglich prästirt werden kann." Es wurden die Beamten und Schulzen bei Strafandrohung verantwortlich gemacht, daß sofort, wenn eine ledige Person außerhalb des Ortes sich niederlassen oder heirathen sollte, dies der Kammer angezeigt werde, damit von ihr auf Bericht des Beamten das Loskaufsgeld „determinirt" werde. Also wurde die Hohe desselben von der Kammer festgesetzt. Bei Erbschaften nach auswärts sollte das rückständige Loskaussgeld sammt dem Abschoß abgezogen werden. Wahrscheinlich ist trotz dieser Verordnung das Loskaufsgeld sehr häufig nicht erhoben worden, denn abgesehen von Fällen, wo Unterthanentöchter wegheiratheten, oder wo Erbschaften zu verabfolgen waren, welche amtlich bekannt werden mußten, mag es oft unmöglich gewesen sein, den plötzlich ohne Abmeldung verzogenen Unterthanensohn u. s. w. zu ermitteln, in jener Zeit ohne Telegraphen und Eisenbahnen. Da ich, trotz sorgfältigen Durchsuchens der Gesetzsammlungen keine Verordnung habe entdecken können, welche das Lösegeld auf den Domänen Ostpreußens aufhebt, die Verordnung vom 8\. November aber besagt, es seien „in Ostpreußen bei den Domänen alle Loslassungsgelder schon längst abgeschafft," möchte ich die Vermuthung aussprechen, daß die Loslassungsgelder in den Domänen Ostpreußens, und wahrscheinlich auch später in Westpreußen, trotzdem sie gesetzlich bestanden, wegen der Interessenlosigkeit der Beamten (Domänenpächter) nur selten oder gar nicht erhoben worden sind, so daß die Institution von selbst eingeschlafen ist.
-
-Wir kommen jetzt zu der Frage des Zwangsgesindedienstes. Der Zwangsgefindedienst ist eine Einrichtung, die nicht allgemein als spezifisches Zeichen der Unterthänigkeit angenommen werden kann, da sie z. B. in Anhalt, wo die Bauern persönlich vollständig frei waren, sich auch findet; für Preußen wird diese Verpflichtung aber thatsächlich als Ausfluß der Unterthänigkeit anzusehen sein, da nur die Unterthanenkinder, nicht die der freien Bauern, ihr unterworfen sind. Der Zwangsgesindedienst hat sich, wie erwähnt, selbst in Gegenden mit lauter freien Bewohnern als naturgemäße Folge des ländlichen Lebens herausgebildet. Es ist heute noch im Osten gang und gäbe, daß sich die Kinder der Bauern, welche nicht in der väterlichen Wirthschaft gebraucht werden, und nur solche waren überall zwangsgesindedienstpflichtig, auf den Gutshöfen als Gesinde vermiethen, und das war natürlich in jenen Zeiten, wo das herrschaftliche Gesinde viel zahlreicher war, als jetzt, noch viel selbstverständlicher und naheliegender. Ein Zwang lag nur insofern vor, als die betreffenden Personen sich nicht eine beliebige Herrschaft wählen durften, sondern zunächst eine bestimmte Reihe von Jahren zu der Gutsherrschaft ihres Ortes als Gesinde gehen mußten, wenn diese es verlangte, und daß die Entscheidung, ob ein Kind den Eltern unentbehrlich sei, meist wohl der Gutsherrschaft zustand. Ein Nachtheil für die betreffenden Personen war mit diesem Zwange nur da verknüpft, wo sie zu einer strengen und schlechten Herrschaft gehen mußten. Die Thatsache der Entscheidung durch den Herrn mag Ursache gewesen sein, daß hie und da einem Bauern auch die wirklich nothwendigen Arbeitskräfte entzogen wurden; im allgemeinen ist das aber kaum anzunehmen, da die Herrschaft, indem sie den Bauern prästationsunfähig machte, sich selbst schädigte. Eine weitere Beschränkung lag darin, daß jedermann durch diesen Dienst gezwungen wurde, wenigstens eine Zeit lang Landwirth von Beruf zu werden, wenn ihm nicht die Herrschaft die Erlernung eines Handwerks oder dergl. erlaubte; nur wer studieren wollte, den mußte der Herr ziehen lassen. Der Zwangsgesindedienst charakterisiert sich also im allgemeinen als gesetzliche Festlegung eines sehr häufig schon bestehenden und für die damalige Zeit ganz naturgemäßen Zustandes, die nicht in der Regel, aber doch zuweilen auch Nachtheile zeugen konnte. Sie entspricht ganz dem Geiste der Gesetzgebung früherer Jahrhunderte, und ich kann im allgemeinen in dieser Einrichtung keine Neigung zur Bedrückung des Bauernstandes, sondern nur einen Eingriff des Staates in privatwirthschaftliche Verhältnisse erblicken, wie wir ihn jetzt für unberechtigt halten, besonders, da darin eine Beschränkung der persönlichen Freiheit nicht zu Gunsten der Gesammtheit, sondern zu Gunsten einzelner Individuen lag.
-
-Knapp[^101] charakterisiert den Zwangsgesindedienst hauptsächlich in der Weise, daß er aus Schmähschriften jener Zeit, die natürlich nur die Schattenseiten der Einrichtung beleuchten und alles Gute daran verschweigen, die schlimmsten, charakteristischsten Stellen herausnimmt und zusammenstellt. Er giebt zwar zu, daß die Gesindepersonen ihren Dienst mitunter mit Thränen in den Augen verlassen, aber das allgemeine Bild, das man beim Lesen seiner Ausführungen erhält, ist folgendes: „Die Bevölkerung auf den Rittergütern ist so gering, weil der Gutsherr, wenn er Gesinde braucht, die Lust zum Heirathen zu vertreiben versteht." Als ob der Gutsherr nicht selbst das größte Interesse an der Vermehrung seiner Unterthanen gehabt hätte.
-
-Aber hören wir weiter: „Beim Zwangsgesindedienst ist zwar ein Lohn üblich, aber derselbe ist so gering, daß er für eine Magd oft fürs ganze Jahr nur 3 Thlr. 8 Gr. beträgt; davon muß sich die Magd zunächst ihre Schuhe anschaffen, deren sie mindestens zwei Paare (\!\!) verbraucht; das Paar kostet Einen Thaler; woher das Geld für die übrigen Bedürfnisse nehmen? Sie ist zur Untreue und Unzucht genöthigt."
-
-Wer über die Lohnverhältnisse des ländlichen Gesindes orientiert sein will, braucht blos die alten preußischen und märkischen u. Gesindeordnungen nachzuschlagen. Er wird sehen, daß das Gesinde außer dem gesetzlich firierten Geldlohn große Naturallöhne bezog, trotz vielfachen gesetzlichen Verbotes die besten Stücke Ackers als Dienstland bekam u. s. w. Natürlich bekamen die Landarbeiter, und als solche haben wir den größten Theil des Gesindes aufzufassen, ihren Lohn hauptsächlich in natura, Beköstigung, Kleidung, Getreide, Landnutzung und dergl., eine Thatsache, die man nicht wohl übersehen darf, wenn man über die Höhe des Gesindelohnes sprechen will.
-
-Es ist ferner gar nicht abzusehen, warum sich die Magd zwei Paar Schuhe jährlich anschaffen muß. So etwas kann doch nur der glauben, der überhaupt die ländlichen Verhältnisse des Ostens nicht kennt. Denn wer da weiß, daß die Mägde auf dem Lande dort den größten Theil des Jahres noch heutzutage barfuß oder in Holzpantoffeln gehen, wie dieselben in einigen Gegenden noch heute am Sonntag mit den Schuhen in der Hand zum Kirchdorf wandern, um sie erst am Ziele anzuziehen, und dergl., wird die Behauptung ebenso unverständlich finden, wie die, daß die Mägde, um ihr Einkommen zu vermehren, zur Untreue und Unzucht genöthigt waren.
-
-Bei Schilderung der Dienstverhältnisse Oberschlesiens liest man bei Knapp:[^102] ein Pferd habe zehn und mehr Dukaten gekostet, ein Hofknecht oder eine Magd aber weiter nichts als die Worte: „Du mußt auf den Hof\!" Das unverantwortlichste dabei war aber u. .
-
-Wie oft ist schon in der Deutschen Armee einem Rekruten beim Reitunterricht gesagt worden, er solle sich ruhig die Knochen brechen, wenn nur das Pferd unversehrt bleibe. Der Ersatz eines Pferdes koste dem Staat 1000 M., der des Rekruten einen beschriebenen Zettel Papier\! Was würde man wohl dazu sagen, wenn ein wissenschaftliches Werk über das deutsche Heer die Rekrutenverhältnisse durch eine derartige Angabe charakterisieren wollte?
-
-Weiter wird die Beköstigung mit Vegetabilien, welche in Oberschlesien fast das ganze Jahr hindurch stattfand, gleichfalls als Merkmal der üblichen schlechten Behandlung des Gesindes angeführt, ohne daß dabei in Erwägung gezogen wird, daß eine solche Beköstigungsart der Lebenshaltung jener Gegend in jener Zeit vollkommen entsprach, wo heutigen Tages dieselbe noch so niedrig ist, daß, wie mir ein alter, in guten Verhältnissen lebender Bauer erzählt hat, unter den alten Auszüglern, außer ihm selbst, noch viele sind, welche im Leben selten oder nie Fleisch gegessen haben, auch an die einfache Kost so gewöhnt sind, daß sie noch jetzt kein Fleisch essen mögen. Es ist wohl unzweifelhaft, daß allenthalben die Gesindepersonen im gutsherrlichen Hause bedeutend bessere Kost und Wohnung erhalten und erhielten, als ihnen in den elterlichen Wirthschaften zutheil wurde. Richt nur Kenntniß der Verhältnisse und die vernunftgemäße Ueberlegung (dulce est pleno de sumere cumpo) sagt uns das, sondern auch die Beköstigungstabellen, welche in mancher alten Gesindeordnung enthalten sind, sowie die häufigen Klagen über das übliche übermäßige „Fressen und Sausen" des Gesindes beweisen, daß gewöhnlich weder Güte noch Menge der Nahrung unzureichend gewesen sein kann.
-
-Um den Knapp'schen „Bildern aus dem Bauernleben"[^103] entgegengesetzte „Bilder" zu erhalten, will ich einiges aus den alten preußischen und märkischen Gesindeordnungen hier unsichren, nicht etwa, als ob dieses allein der Beurtheilung jener Einrichtung zugrunde gelegt werden sollte. Jene Gesetzesstellen geben aber ein vom entgegengesetzten Standpunkte angesehenes, gleichfalls völlig einseitiges Bild der Verhältnisse, welches in Verbindung mit den Knapp'schen Angaben meine Auffassung, daß das richtige Urtheil auch hier in der Mitte beider Extreme zu suchen ist, belegen und weiteren Stoff zur Beurtheilung meiner Ausführungen geben soll.[^104]
-
-Das „Edikt wegen des Dienstlohnes im Lande Leubus" vom Kurfürst Johann Georg 1575[^105] war verursacht durch die vielen Klagen über den Muthwillen der Knechte und Mägde, ihre ungleichen und übermäßigen Lohnforderungen u. s. w. Es wurde darin ein reichliches Lohnmaximum festgesetzt und Strafe angedroht für diejenigen Herren und Bauern, welche mehr zahlen würden. Die Gesindeordnung Georg Wilhelms[^106] für die Mark klagte darüber, daß so viele „gesunde und starke Leute, die wohl arbeiten könnten, beynahet das gantze Ihaar auf der Bernhaut liegen und mit Müßiggang die Zeit zubringen." Diese suchten dann in der Erndtezeit durch übermäßige Lohnforderungen das wenige Geld, das sie im Jahre brauchten, in wenigen Tagen zu verdienen. Diese Faulenzer zur Arbeit anzuhalten, war auch ein Zweck der Bestimmung, „daß kein Bauer oder Kossäth, wenn der Grundherr seinen Sohn oder Tochter zum Dienst fordert, dieselben versagen oder sich weigern soll", natürlich nur, wenn er die Kinder nicht in der eigenen Wirthschaft braucht, „denn solches besagen die allbereits vorlengst gegebenen Landtagsrewerse, welchen von niemandem entgegen gegangen werden soll", aber „die Eltern gehen den Junkers vor."
-
-In der Gesindeordnung Georg Wilhelms von 1635[^107] hieß es: „Unter anderen Beschwerden in unserem Lande ist die geringste nicht die, so Herren und Frauen von ihrem frechen, muthwilligen und verwöhnten Gesinde empfinden.... womit es auch schon so hoch gestiegen, daß sie länger nicht mehr bei bleiben können." Es wurde au Lohn bestimmt: Für die Altmark in der Wische: Einem großen Knecht, der in einem Hof dienet, als 2, 3 oder 4 Hufen Landes, von jeder Hufe 6 Gulden zu Lohne und nebst Entrichtung des Lohnes für Stiefel und Leinwand in allem und aufs Höchste 24 Gulden. Ein Mittelknecht 10—12 Gulden; eine große Magd 4 Gulden und 8 Ellen Leinwand, ein Junge 6—8 Gulden.
-
-Auf dem Geist oder zur Geistwarts: Einem großen Knecht 10—12 Gulden, ein Hemd und 1 Paar Schuhe, einem Mittelknecht 8 Gulden, ein Hemd und ein Paar Schuhe. Einer Großmagd 4 Gulden, 8 Ellen Leinwand, 2 Ellen breit, 2 Schürztücher und 2 Halbtücher u.
-
-Wenn man bedenkt, daß die Gesindepersonen volle Beköstigung, Wohnung und freie Station und außerdem, trotz des gesetzlichen Verbotes, vielfach noch Aussaat im Felde, und zwar die besten Stücke, bekamen, was aus den häufigen gesetzlichen Verboten dieses Zuschusses zum Lohne hervorgeht, muß man sagen, daß derselbe für damalige Verhältnisse mindestens ausreichend erscheint. Daraus, daß bei den Mägden und Jungen von Schuhen nichts erwähnt ist, im Gegensatz zu den Knechten, die jährlich ein Paar (nicht zwei) gebrauchen und erhalten, kann man wohl schließen, daß diese keine Schuhe trugen, sonst würden sie wohl eher solche als Schürzen und Halstücher bekommen haben.
-
-Auch die renovierte Gesindeordnung vom 3\. Dezember 1644[^108] (des großen Kurfürsten) klagte über Muthwillen, Frevel, Halsstarrigkeit, Ungehorsam und Bosheit des Gesindes, dessen „Hochmuth auch so hoch eingerissen, daß, so ihm nicht ehest gesteuert werden sollte, der Adel, Acker und Bauersmann gänzlich ruiniert würde und zu Boden ginge."
-
-Aehnliche Angaben enthielten die späteren Verordnungen von 1645, 1646, 1651, 1683, 1685 u. s. w., welche gleichzeitig immer die Lohnsätze für die verschiedenen Gegenden den Zeitverhältnissen gemäß änderten.
-
-Eine „Verordnung, daß das Gesinde, Unterthanen u. s. w. weder zur Sommer- noch Winterszeit mehr als dreimalen am Tage gespeist werden soll, vom 11\. April 1687[^109] sagte unter anderem: „Ob wir nun wohl gehoffet, es würden die Landleute au den Orten, wo Speisung noch im Gebrauch, mit ordentlichem und nothdürstigem Essen und Trinken sich begnügen lassen, so kommen dem zuwieder aus den meisten Orten vielfältige Klagen, daß von den Unterthanen und Gesinde, auch Hausleuten, Einliegern und Tagelöhnern, absonderlich in der Erndte auf dem Lande dergestalt dabei excedieret werde, daß mit dem übermäßigen Essen nicht allein viel Stunden verdorben, besonders solches oft in der Erndtezeit zu vier, fünf und mehr malen gefordert werde" u. s. w.
-
-Es handelte sich bei dieser und den späteren ähnlichen Bestimmungen nicht nur um das gutsherrliche, sondern stets auch um das zahlreiche Gesinde, das bei Bauern diente. Wenn man bedenkt, wie ungebildet und zu Uebergriffen und Ausschreitungen geneigt das damalige Gesinde war, und vor allem, wie wenig an Arbeit gewöhnt, wird man vielleicht selbst der sicher vielfach vorgekommenen Härte der Herrschaft gegen dasselbe mildernde Umstände bewilligen müssen. Man wird auch zugeben müssen, daß der Zwangsgesindedienst denen gegenüber, die nicht arbeiten wollten, nothwendig war, und daß man ihn in jenen Zeiten, wenn auch nicht mit gleicher Berechtigung, ebenso für nothwendig gehalten haben mag, wie man heute etwa den Schulzwang für nothwendig erachtet. Natürlich sind auch die Klagen über das Verhalten der Herrschaften gegenüber dem Gesinde vielfach berechtigt gewesen.
-
-Nach Knapps Angaben gab es auf den Domänen Westpreußens und des Netzedistriktes keinen Zwangsgesindedienst. In Großpolen, und der Netzedistrikt gehörte dazu, wurde aber auf adlichen Gütern Zwangsgesindedienst nicht nur der Herrschaft, sondern auch den „Großbauern" auf Verlangen der Herrschaft geleistet, und zwar bis zur Aufhebung der Unterthänigkeit im Jahre 1807\. Es berechtigt nichts zu der Annahme, daß es auf den Domänen diese Einrichtung nicht gegeben habe, besonders da in dem von mir benutzten Aktenmaterial in zahlreichen die bäuerlichen Verhältnisse betreffenden Ausführungen, die von Beamten und Gutsbesitzern herstammen, nirgends etwas davon erwähnt wird, während sonst alles, was die Domänenbauern vor den adlichen voraus hatten, angegeben ist. Der Zwangsgesindedienst bestand in Polen allerdings nicht infolge eines Rechtssatzes, sondern lediglich gewohnheitsmäßig. Man höre folgende Stellen aus den Akten,[^110] „daß die Kinder zu Hofediensten verpflichtet waren, darüber ist kein Gesetz auszumitteln, jedoch bestand diese Gewohnheit ganz gewiß;" ferner wird als Wirkung der Unterthänigkeit u. a. angegeben:[^111] „Beschränkung der Eltern in Hinsicht der den Kindern zu gebenden Bestimmung;" und „es kam vor, daß ein Bauernkind, welches sich einem Handwerk widmen wollte, actione respectu kmethonis fugitivi verfolgt und wieder zurückgeliefert wurde." Also eine Folge der Unterthänigkeit war auch in Polen der Zwangsgesindedinust. Nun sagt zwar Knapp, daß im Netzedistrikt die Domänenbauern nicht unterthänig gewesen seien, und stützt sich auf ein amtliches Zeugnis. In den amtlichen Berichten, welche in dem von mir benutzten Material enthalten sind, ist die einmüthige Ansicht aller, daß die Domänenbauern des Netzedistriktes unterthänig waren. So heißt es:[^112] „Durch die Kabinetsordre vom 20\. Februar 1777 wurde den damals unterthänigen Domänenbauern ein gewisses Erbrecht verliehen," ferner:[^113] „Auf Grund der Verordnung vom 25\. Februar 1790 wurden den unterthänigen Wirthen in den Domänen sogenannte Annehmungsbriefe ertheilt," ferner:[^114] „Man muß 1806 den status in den Domänen von dem in den adligen Gütern unterscheiden. Unterthänigkeitsnexus fand damals überall noch statt." An einer anderen Stelle steht, die Domänenbauern[^115] „wurden nicht als leibeigen betrachtet," aber es wird nirgends gesagt, sie waren frei.
-
-Der geheime Justizrath von Holsche, der 1800—1807 seine Geographie von West- Süd- und Neuostpreußen[^116] herausgab, sagt über die Scharwerksbauern der früher großpolnischen königlichen Domänen: „Man sollte glauben (weil sie eigenes Inventar und Pflicht der Gebäudeunterhaltung haben), daß sie willkürlich verziehen könnten. Allein das geschieht nicht, weil ein solcher Bauer sein Erbe nicht leicht verläßt. Nach der Verfassung scheint es zweifelhaft, ob sie glebae adscripti sind, oder ihre Besitzungen cum onere verkaufen können, und der Konsens nicht verweigert werden darf. Hierüber kann man nicht eher entscheiden, als bis es in vorkommenden Fällen untersucht und entschieden worden ist." Schließlich[^117] kommt er aber doch zu dem Resultat, sie den glebae adscriptis zuzurechnen.
-
-Da der Verfasser dieses am Ende der preußischen Besitzperiode geschriebenen Werkes aus amtlichen Quellen gut unterrichtet war, können wir annehmen, daß thatsächlich kein Verkauf von Domänen-Scharwerksbauernstellen in jener Zeit vorgekommen ist, woraus man wohl schließen darf, daß es den Domänenbauern trotz ihrer Unterthänigkeit unter preußischer Herrschaft wohlerging. Daß im übrigen Westpreußen andere Verhältnisse in Bezug auf persönliche Freiheit der Domänenbauern geherrscht haben, ist nicht sehr wahrscheinlich. Die adlichen Bauern waren wenigstens der Willkür des Gutsherren ebenso preisgegeben, wie in Großpolen. Standi locum in iudicio non habeant subditi contra dominum heißt es im Ius terrestre nobilitatis Prussiae. Tit. VI. 2.[^118] Danach ist kaum anzunehmen, daß die Domänenbauern alle völlig frei gewesen sein sollen. Knapp hat, wie schon erwähnt, diese Angabe nur auf einen 1804 im Auszug wiedergegebenen Bericht eines Staatsbeamten aus dem Jahre 1798 gestützt, dessen Angaben darauf schließen lassen, daß er jeden nicht leibeigenen Bauern für frei ansieht. Jedoch ist ein weiteres Forschen auf diesem Gebiete nach dem vorher ausgeführten unnöthig.
-
-Einige kurze Angaben in Bezug auf die Verhältnisse der adlichen Bauern dürften hier am Platze sein, ich entnahm die Zahlen größtentheils aus der Arbeit Beheim-Schwarzbachs. Die Zinsbauern, in der Regel Eigenthümer oder Emphyteuten, standen ungefähr in gleichen Verhältnißen, wie in den Domänen. Ihre Leistungen an die Herrschaft waren meist keineswegs übermäßige. Sie zahlten 6 — 30 Thlr. Zins für die Hufe Ackerland, 3 Thlr. für Wald und Weide. Naturalabgaben bestanden häufig neben dem Zins in Getreide, Schafen, Gänsen, Hühnern, Kapaunen, Eiern, Gespinnst u. s. w. Zuweilen zinste nicht der einzelne, sondern die ganze Ortschaft nach Häusern und Morgenzahl. Ferner kamen häufig Reiseverpflichtungen vor.
-
-Bestand ein Theil der Abgaben in Diensten, so schwankten diese zwischen 4 und 14 Handdiensten oder 12 und 24 Spanndiensten im Jahr bei Ganzbauern, bei Halbbauern halb so viel; auch fanden sich nach Stück und Morgen bestimmte Dienste.
-
-Ab und zu bestanden „Bittdienste" (tłuki) von 3 — 30 Scharwerkstagen. Dies sind wohl nicht „ursprünglich freiwillig[^119] geleistete", sondern vermehrte Dienste zur Erntezeit, in Südpreußen oft Gewaltdienste (gwałty) genannt.
-
-Die Zinsbauern erfreuten sich meist eines gewissen Wohlstandes. Es war zwar vorgekommen, daß Herren ihren Zinsbauern zu polnischer Zeit vermehrte Dienste auferlegt hatten, doch ist das in der preußischen Besitzperiode wieder abgestellt worden.
-
-Die Scharwerksbauern in den adlichen Gütern trugen dagegen oft so hohe Lasten, daß man ihre Einnahmen nur als nothdürftige Bezahlung der geleisteten Arbeit ansehen kann; diese Lage war eine Folge der Leibeigenschaft und war, je nachdem diese härter oder milder ausgenutzt wurde, schlechter oder weniger schlecht. Aus dieser traurigen Leibeigenschaft und aus dem gänzlichen Mangel aller Bildung, — richtige Schulen gab es in den polnischen Dörfern überhaupt nicht, nur in den deutschen Kolonieen — erklärt sich die ungeheure Gleichgültigkeit und Indolenz dieser Bauern, der Mangel an jeder Sparsamkeit und Fürsorge für die Zukunft.
-
-Alles was der Bauer besaß, war in der Regel Eigenthum des Herrn. Diesem gehörte Acker, Wiese, Wald und Hutung, Haus und Gehöft, Vieh, Wagen und Geräthe, sogar oft die Schüssel, aus der, und der Löffel, mit dem der Bauer aß.
-
-Wenn die geleisteten Dienste auch häufig der Zahl nach festgelegt waren und von ungemessenen Diensten im Gegensatz zu ersteren gesprochen wurde, so waren doch die Dienste nicht gemessen in dem Sinne, daß sie nicht beliebig hätten erhöht werden können. Die Zahl giebt lediglich die Observanz an, ohne daß in ihr eine rechtliche Verpflichtung des Gutsherrn, nicht mehr zu fordern, enthalten gewesen wäre. Die Scharwerksbauern hatten häufig Tag für Tag das ganze Jahr hindurch zu scharwerken, in welchem Falle sie 268 Tage im Jahre (wegen der vielen Feiertage\!), das macht etwa 5 Tage die Woche, im Durchschnitt zu dienen hatten. Es wurden aber häufig, besonders im Winter, die Dienste erlassen oder statt Spannarbeit nur Handarbeit gefordert. Ein Theil der Bauern mußte mehrere Personen zur Arbeit stellen und hatte dann z. B. 10 Tage wöchentlich zu dienen. Es kamen Dienstverpflichtungen von 1, 1½ bis zu allen Tagen der Woche vor, sowohl zu Spann- wie zu Handdiensten, wie zu beiden.
-
-Vielfach bestanden für die Zahl der Dienste überhaupt keine Festsetzungen.
-
-Von ungemessenen Diensten, das waren unfixierte Verpflichtungen, kam besonders vor die Verpflichtung zu Botengängen, zum Briefetragen u.
-
-Auch Raturalverpflichtungen waren bei den Scharwerksbauern häufig.
-
-Der schwerste in den „Inventarien" angegebene Dienst war der der Bauern zu Langenhufen, welche jeder 4 Hühner, 1 Gans, 20 Eier, 2 Stück Garn und 2 Pfund Federn der Herrschaft bringen und außerdem täglich doppelt mit Gespann und Hand das ganze Jahr hindurch zu scharwerken verpflichtet waren.
-
-Diese aus den „Inventarien", welche Friedrich der Große gleich nach der Besitznahme aufstellen ließ, ausgezogenen Angaben geben ein ungefähres Bild der Prästationsverhältnisse. Leider giebt Beheim-Schwarzbach nirgends die Größe der Stellen und ihre Ausrüstung mit herrschaftlichem Inventar an, sodaß es unmöglich ist, festzustellen, ob und wie drückend die Dienste waren; es kann eine hohe Dienstlast, von einem großen, gut ausgestatteten Bauernhof aus geleistet, viel leichter gewesen sein, als eine scheinbar geringe, dem Besitzer einer elenden, kleinen Stelle auferlegte.
-
-Die Gegenleistung der Gutsherrschaft[^120] bestand in der Regel bei den Scharwerksbauern in Hergabe von Acker, Hof, Gebäuden, Pferden, Vieh und allem anderen Wirthschaftszubehör; die Unterhaltung der Gebäude lag der Herschaft ob, ebenso die Ergänzung des lebenden und todten Inventars.
-
-Ferner war herrschaftliche Gegenleistung die Gewährung von Weide und Holzgerechtigkeit, die beide meist unbeschränkt waren. Es galt als „Landesrecht", sich Raff-, Lese- und Brennholz nach Belieben aus den Wäldern zu holen, sogar oft auch sich Bauholz zu schlagen. Hatten die Gutsherrschaften selbst nicht mehr Wald genug, so stahlen sich häufig die Bauern ohne weiteres das nöthige Holz in beliebig großen Mengen aus den benachharten Wäldern, welche natürlich damals auch dementsprechend verwahrlost ausfahen.[^121]
-
-Eine große Bedeutung hatten die Unterstützungen bei Unglücksfällen und die Remissionen; das waren Nachlässe an Zins- und Naturalabgaben. Auch hierüber bestanden keine Rechtssätze, sondern es gebot eben das eigene Interesse des Herrn, das gefallene Vieh wieder zu ersetzen, oder in schlechten Jahren Nachlässe und auch Vorschüsse an Brot- und Saatkorn zu machen, um die Bauern prästationsfähig zu erhalten. Wenn es anging, wurden die Vorschüsse später wieder eingetrieben.
-
-Die Zinsbauern waren meist Eigenthümer von Haus, Hof, Besatz und Acker. Aber häufig waren die Hofe auch noch Eigenthum der Herrschaft, wenn diese sie neu aufgebaut hatte und auch im Stand halten mußte. Aber selbst wenn Hof und Besatz Eigenthum des Bauern war, waren die Aecker doch zuweilen herrschaftliches Eigenthum geblieben.
-
-Die Fläche der Höfe wurde häufig nach der Anzahl von „Sack Aussaat im Winterfelde" angegeben, wonach sie sich natürlich nicht genau bestimmen läßt.[^122] Die durchschnittliche Fläche von Acker und Wiesen u. s. w. ist wohl gegen 60 Morgen (2 Hufen) gewesen.
-
-Soviel zum Verständniß der Besitz- und Prästationsverhältnisse.
-
-Infolge der Verordnung vom 8\. November 1773 schloffen alle Gutsherren mit ihren Scharwerksbauern Kontrakte ab, soweit solche noch nicht früher bestanden. Meist wurde in diesen überhaupt keine Zeitangabe ausgenommen oder aber eine Pachtperiode von nur wenigen Jahren vereinbart, was wohl darauf zurückzuführen ist, daß man eine Wiederaufrichtung des polnischen Reiches erhoffte und für diesen Fall nicht gebunden sein wollte, auch überhaupt die Möglichkeit haben wollte, nach Ablauf der Pachtzeit die Prästationen eventuell zu erhöhen. Nach 1794 war eine solche Erhöhung nicht mehr beim Besitzwechsel gestattet,[^123] daher lag es im Interesse der Gutsherren, ihre alten Bauern, wenn sie tüchtig waren, beizubehalten.
-
-Das ist das wesentlichste, was sich in der Lage der Privatbauern während der ersten preußischen Besitzperiode geändert hat.
-
-Einen Beweis dafür, daß die Bauern auch das für sie Gethane zum Theil zu schätzen wußten, bilden einige Sätze aus dem Berichte des preußischen Militärbevollmächtigten von Buchholtz vom 27\. Januar 1793,[^124] der eine Fixierung der bäuerlichen Leistungen, wie sie im Netzedistrikt infolge der Verordnung vom 8\. November 1773 und vom 11\. September 1784 erfolgt war, als dringend nothwendig für Südpreußen hinstellt. Er sagt u. a.: „Les habitants de la Prusse occidentale, en passant sous le sceptre Prussien, se sont toujours infiniment loués en Pologne de ce que depuis le moment de la prise de possession on a tout de suite réglé les cadastres, les impots et les autres obligations... envers le souvérain, sans révénir a chaque moment à des innovations. La Galicie et la Lodomerie n’ont pas joui de cette avantage et ont par là constamment conservé un grand mécontentement contre le gouvernement Autrichien.“
-
-Das Ergebniß der ersten preußischen Besitzzeit des Netzedistrikts für den Bauernstand ist, daß für die Domänenbauern sehr viel, für die adlichen Unterlassen in materieller Beziehung zwar auch manches geleistet worden ist aber nicht annähernd so viel, wie für die Domänenbauern. In der Besserung der persönlichen Lage aller nicht freien Bauern des Distriktes ist ein wichtiger Schritt zu dem später erreichten Ziel völliger persönlicher Freiheit zu erblicken.
-
----
-
-# **Chapter IV.** {#chapter-iv.}
-
-The Peasant Legislation for South Prussia from 1793 to 1806\.
-
-The province of South Prussia included the areas of the current Posen region, as well as parts of the current Bromberg region, including the old Wongrowitz and Gnesen districts with Powidz. Additionally, a significant portion of what is now the Kingdom of Poland was part of South Prussia, but it will not be considered in our discussions.
-
-The takeover of South Prussia was carried out through the patent of April 25, 1793.[^125] In South Prussia, too, the peasants benefited significantly from the change in regime. The transition from serfdom[^126] to mere subjection and the provision of legal protection for all residents of the land were the first significant steps towards improvement.
-
-Even through the 'Notificationspatent of May 8, 1793, regarding the organisation of ecclesiastical and secular justice,'[^127] an improvement in the peasant conditions was achieved, as according to the provisions of Section 8, the landowners entitled to exercise jurisdiction could only do so in the future through certified experts and individuals sworn in for justice.
-
-The intention expressed in the "Huldigungspatent" of March 25, 1793, that all residents, without exception, should be protected in their possessions and rights, seems to have given many peasants the impression that they were now liberated from all manorial authority. This led them to become disobedient, refusing their duties and services, and appropriating rights to pastures, and so on, without further ado. This behaviour resulted in a patent issued on July 12, 1793,[^128] strictly prohibiting such actions. At the same time, it was announced that the king intended to thoroughly examine and establish the contributions and rights of all subjects through special commissions. Until this laborious task was completed, everyone was required to continue providing the same contributions as in 1792 and not unlawfully claim additional benefits. If a lordship imposed more services on the subjects, the government would assess them against it.
-
-There is a threat of severe corporal punishment and even life-long hard labour against the "Winkelkonsulenten," and a warning to the people about them.
-
-The implementation of the general determination of peasant services in "Urbarien" (land registers) was, like many other planned reforms, abandoned due to the uprising of 1794\. However, the principle was maintained for the legal system that unilateral increases in peasant services by the landlords during Prussian rule would be considered unacceptable.
-
-The government's intention to improve the peasants' situation in every respect is also evident from the way they began to prepare tax assessments[^129] before the outbreak of the uprising. They deducted one grain from the gross yield of grain for the peasants for sowing and ⅔ of the remainder as operating expenses, unlike, for example, in Silesia, where only half was deducted. Furthermore, they calculated lower selling prices for the remaining grain for sale than for the landlords and deducted the value of the lord's dues and the church tithe without taking into account the lord's obligations. It is clear that according to these principles, a net profit was rarely obtained, so a usable and fair basis for taxation could hardly be found. Instead, it only stirred up resentment among the nobility, who, in turn, should pay significantly more taxes than during the time of the Polish kingdom, namely about 2½ times as much.
-
-It appears that the Urbarienkommission, which was responsible for determining the duties and obligations of landowners and subjects,[^130] did not resume its activities after the uprising of 1794\. At least, official records of the rural contributions were not established until 1806.[^131]
-
-Despite the "Allgemeine Landrecht" (General Land Law) for South Prussia only being introduced in 1794 on a subsidiary basis and later established as statutory law in 1797, the legislation was still focused on fulfilling the king's wish to provide all possible benefits to the peasants without abolishing their subordination.[^132]
-
-The edict of March 26, 1794[^133] stipulated in Section 1 that the existing Polish laws would remain in force until the issuance of a provincial code. However, Section 2 listed exceptions to this, including "1. everything concerning the judicial system, 2\. anything contrary to a Prussian prohibition law, 3\. contrary to the form of government in general, and 4\. contrary to principles that require equal treatment for all."
-
-In Section 3, the preparation of a provincial code was mandated, and in Sections 4-6, it was determined that the Trębicki Code should be legally applied, with the "General Land Law" serving as subsidiary legislation for cases after July 1, 1794\.
-
-The provisions of Article 2 were particularly important for the legal status of the peasants. Equal rights were to be granted to everyone, which meant that even the serf, who had no legal standing, could now file a lawsuit against the landlord. Furthermore, a Prussian prohibition law stated:[^134] "The former serfdom, as a form of personal slavery, does not apply to the subject inhabitants of the flat country," etc. Since according to Clause 3 of Article 2 of the Edict of March 26, 1794, no institution that contradicted a Prussian prohibition law was to remain in effect, the serfdom of the noble estate peasants came to a complete end from that day on. Instead, only the obligation to perform labour services on the land, as established by the ordinance of November 8, 1773, remained, just as it did in the Netze District. Another prohibition law can be found in Part II, Title 7, Section 14, and following of the "General Land Law," which introduced "peasant protection." It was indeed enforced by the War and Domain Chambers, ensuring that no additional estates were seized, left fallow, merged, or that capable estates were converted into corvée labour services, as confirmed by several reports in the records.
-
-The 'Patent on the Ownership and Management of Starosties in South Prussia' dated February 26, 1794,[^135] had already thoroughly addressed the situation of peasants in the royal starosties. It stated:
-
-* Section 10: We are particularly concerned about the subjects and residents of the starosties and their well-being; therefore, we want them not only to be preserved by the starosty owners but also to promote their prosperity to the best of their ability and pay close attention to this.  
-* Section 27: The starosty owners are obligated to keep all subject farms properly maintained and occupied by competent tenants and not let them go to waste.  
-* Section 28: Without the knowledge and consent of the chamber, no subject may be evicted or relocated, under penalty of severe punishment.  
-* Section 29: The starosty owners should ensure that the subjects properly maintain the buildings, livestock, and fields.  
-* Section 30: However, they must treat the subjects with consideration both in this oversight and in general, as fellow human beings. Chamber commissioners shall compile precise prestation tables. No additional services beyond those listed therein may be demanded from the subjects. Jurisdiction remained with the starosts but should only be exercised by qualified jurists, and that in a 'prompt and impartial' manner.
-
-The "Declaration of the Edict of March 28, 1794," dated April 30, 1797,[^136] stated that since it was a fundamental principle of the Prussian state to grant legal hearings to everyone without distinction of status, a significant portion of the Polish constitutions was inapplicable. Therefore, the "General Land Law" would serve as the basis for all future legal actions in South Prussia. Only for some matters were the Polish rights retained. This included, according to Section 9, "the laws and customs concerning the hereditary subjects," but it was expressly mentioned that this retention naturally excluded those who were already listed in the Patent of March 26, 1794, Section 2 (as mentioned above).
-
-In the same paragraph, it was also announced that general provisions, extending to the entire relationship, would be issued regarding the constitution of hereditary subjects. Additionally, Government Councillor von Greveniz (later Privy Chief Justice and author of the book "Der Bauer in Polen") was tasked with collecting the material for the Provincial Code and drafting it.[^137] However, during the South Prussian period, neither the Provincial Code was completed nor did the promised regulation, which was supposed to elucidate the entire relationship of hereditary subjects, appear.
-
-On the other hand, special regulations were issued that concerned specific aspects of peasant legal relationships and are of great interest. I will list them here to the extent that I was able to obtain them.
-
-By a decree of the Department of Justice[^138] to the government in Petrikau on September 21, 1797,[^139] it was ordered that while owners of noble estates were still allowed to reserve one or another subject when selling them, it should only be under the following conditions:
-
-1. The subject had to give their free consent;  
-2. They must not have yet inherited a position;  
-3. They must either leave the old subject association and become a personally free servant, or receive a permit to work elsewhere, thus remaining within the old subject association, or voluntarily enter the subject association of another estate of their lord's, "for a state in which one person is solely dependent on another exhausts the proper concept of slavery, which is no longer tolerated in any relationship and cannot be assumed even by consent or contract."  
-4. The subject must not be taken out of the country.
-
-The amount of redemption money for the subjects of South Prussia was fixed according to the customary rates in Silesia by a Most High Rescript dated March 3, 1800.[^140] Therefore, from that point on and until the issuance of the provincial law code, the following payments were to be made: One man 6 Thalers, one woman or a boy under 14 years 3 Thalers, and a girl under 12 years 1 Thaler and 8 Groschen.
-
-This Most High Regulation was prompted by the South Prussian government, which suggested that, "in the absence of specific Polish laws determining the amount of redemption money for subjects of the land, the rates introduced in neighbouring Silesia should be adopted until the issuance of the Provincial Land Law." It had happened that a General N. had demanded 30 Thalers in ransom from a subject who was engaged to a shoemaker. However, when the matter was brought before the authorities in Poznań, the demand was reduced to 15 Thalers. The local authorities had subsequently inquired with the King and made the above proposals. By accepting them, the redemption money was reduced to 3 Thalers, which is one-tenth of the initial demand. These rates were indeed exceptionally low; in West Prussia, more than three times as much was paid, specifically 20 Thalers for a man and 10 Thalers for a woman.[^141]
-
-The processes initiated by the Hauländer communities against their landlords due to the imposition of increased services and dues, which contradicted the content of their privileges during Polish times, were numerous. A document from Justice Commissioner Stenger in Unruhstadt[^142] in 1798 describes the circumstances as follows: The Hauländer privileges, which were often very obscure in expression, only contained obligations related to rent payments. These obligations were so minimal that it would be astonishing how the Polish landowners could give up so much for so little, if one did not consider that their main goal was to obtain cash income, and that at that time, they managed their estates with the services of the subordinate peasants. When there was a desire for expansion and improvement of their estates, and the services of the subjects were no longer sufficient, the Hauländers were initially approached "at their request" for help, "in the end, it indeed became a right, and the Hauländers had nothing left but to be thankful if not too much was demanded from them." As soon as it was "publicised from the pulpits and everywhere in Prussia that everyone should be protected in their rights and privileges," the Hauländers were so quickly agitated that they not only sought legal assistance based on their privileges but also immediately became defiant, abruptly stopped serving, and preferred military execution for two to three weeks rather than agreeing to a settlement. The author then states that "the question of whether the Hauländer privileges can and must be the sole norm for deciding Hauländer cases" is superfluous to discuss since the statute of limitations had already been accepted in practice in this context as well.
-
-Regarding these statements, it should be noted first that the assertion that there were no service obligations in the privileges may only apply to the limited number of privileges known to the author from his judicial activities. It cannot be unilaterally assumed that the petitionary services of the Hauländers always originated from originally voluntary support and became customary law. This is contradicted by the fact that, as already mentioned in the Holländerprivilegien of the Netze District cited by Beheim-Schwarzbach, services were often stipulated from the beginning, which were referred to as petitionary services, even though they were by no means voluntary. Since the Hauländer estates in South Prussia mostly originated at the end of the seventeenth and beginning of the eighteenth centuries, around the same time as those in the Netze District, it is hardly conceivable that such service obligations would not have been found in some privileges in South Prussia as well.[^143]
-
-Furthermore, there was naturally also the possibility that along with increased services and dues, increased obligations from the lordship, such as granting more land, providing greater grazing or forest rights, etc., had been assumed. In the third line, there were then the petitionary or forced services imposed by the landlord[^144] through unilateral acts of power. Now, based on Stenger's explanations, it seems that in practice, until 1798 when his essay was published, the statute of limitations was assumed in favour of the landlords everywhere, and Meisner also adopted this view, as if the claims for reduced services had been "definitively rejected"[^145] altogether. However, this was by no means the case; on the contrary, the higher authority, the government in Posen, based on its experience with the relationships of the manors not only with their serf subjects but also with the German[^146] Holländers during Polish times, adopted the following principles:[^147]
-
-1. That the voluntary assumption of multiple services and dues contrary to the explicit content of a Hauländer community's privilege would not be presumed, but rather such agreements, in which no coercion or threat had occurred, must be expressly proven by the landlord;  
-2. That such an agreement would be presumed if the lordship, at the time of increasing the dues and services, had granted more land or other benefits to the Hauländer;  
-3. That if the lordship did not provide the evidence mentioned in points 1 and 2, it could not bona fide claim possession of multiple services and dues against the privilege;  
-4. That the Hauländers could not sue their lordship during Polish times, and;  
-5. Therefore, no statute of limitations applied against them.
-
-The principles communicated in a report by the government of Poznan on April 15, 1799, were approved by the Law Commission in an opinion dated July 2, 1800, and established as a legal norm through a decree from the Ministry of Justice on July 14, 1800, until the promulgation of the South Prussian provincial law.
-
-This was of the utmost practical importance because, according to these principles,[^148] the Hauländer (German colonists), settlers, and other property owners were able to regain the rights and freedoms granted to them through privileges and contracts through court decisions. Oberappellationsgerichtsrath Fischer in Poznan wrote about this in 1819, stating that the records of the former Poznan government bore witness to it. However, the matter was so widely known that it was unnecessary to specify individual cases and provide the rulings.
-
-Another court decree dated December 12, 1800,[^149] concerning the interpretation of Section 2 of the Edict of March 28, 1794, stated the following: "It must be considered as established 1\. that it is a principle entirely incompatible with the current constitution if the landed estates were to wantonly dismiss the subjects of their noble estates in South Prussia as per the former Polish custom; that, therefore, this custom, according to the provision of Section 2 of the Edict of March 28, 1794, deserves no consideration in terms of the laws and rights that should be applied in South Prussia, and that the dismissal, in case of refusal on the part of the subjects, can only be done through judgement and legal process and for reasons deemed sufficient under the General Land Law."
-
-"From this, it follows 2\. that the subjects, when they claim that they cannot continue to perform the services and obligations imposed on them without being ruined and deprived of their means of subsistence, must be heard with an impossibility claim according to the rules of the Court Regulations Part I, Title 41, Section 66 et seq. and the General Land Law Part II, Title 7, Section 444 et seq. and Section 459 et seq."
-
-"However, 3\. all services and obligations that the manorial estates have previously held, until the local provincial law determines otherwise, must continue to be fulfilled. Neither the brevity of time since their increase nor the provision of fewer services and obligations in neighbouring places can be a reason for complaint. Only impossibility can justify a claim."
-
-With the 'brevity of time' mentioned in the last sentence, only the Polish period before 1793 can be meant, as the principle was indeed adopted in the legal system that a unilateral increase of services \[i.e., duties or obligations\] after the subsidiary introduction of the General Land Law would have been impermissible.
-
-In the above-mentioned essay by Oberappellationsgerichtsrath Fischer, an example is cited of a subject \[farmer or peasant\] lawsuit in which arbitrary increases in services were reversed.[^150] The justification for the verdict stated: “The defendant (landowner) has not proven that the services that have been performed from time immemorial were changed in a lawful manner, and is therefore not authorised to arbitrarily demand more from the plaintiff.”
-
-In another lawsuit cited there, a position given out for an indefinite period for cultivation was considered hereditary based on Section 634, Part I, Title 21 of the General Land Law. This verdict was confirmed in the appellate review; a settlement was reached in the appellate instance.
-
-A court decree dated February 8, 1803,[^151] stipulated that to convert an individually owned or emphyteutic peasant's position into a burdened peasant's position, as well as for the exchange of already cultivated land for new and cleared land, with the reservation of the right of sale, the approval of the competent government is required.
-
-Through this, the method previously often practised of reclaiming cultivated fields from socage farmers and assigning them new land in return was significantly restricted. Completely prohibiting the relocation was, of course, not feasible, as such a ban would have made any separation impossible.
-
-A service that the Prussian state had to impose on the farmers of South Prussia was the "Vorspann" (harness duty). The frequent travels, which especially in the time of the organisation of the province had to be undertaken by civil and military servants (officials) in the interest of the state, made this arrangement absolutely necessary. At that time, when there were still hardly any public transport facilities to many places, the state was forced to make use of the subjects' horses for travels necessary in the general interest. To acquire and station state horses in sufficient numbers for this purpose in all places would have been associated with enormous costs, and the province would have had to bear the costs for it. Therefore, it was the cheapest and most practical, as in all other Prussian lands, to also establish a harness duty system here. However, to prevent any misuse from the outset, a "Harness Duty Regulation for South Prussia"[^152] was already issued on October 1, 1793, which contains extraordinarily considerate and precise provisions, compared to the regulations applicable in other provinces. All farmers and most cities were subject to harness duty. The royal, noble, and ecclesiastical estates were exempt from this service because the estates only kept the horses most essential to the economy, which, when claimed, were usually also the property of the socage farmers. Nevertheless, one could speak of a preference for larger estates, which was due to the corresponding provisions of the other Prussian provinces and was by no means significant in South Prussia, as the harness duty was not only sufficiently paid for by the state to the farmers but was also deducted as a public burden in the tax assessments. The distances to be covered from one relay to the next were only 2, at most 3 miles; only in very urgent cases could the traveller, if the horses were not yet present at the next relay, demand to continue travelling to at most the second station against advance payment of the usual rates for extra posts. Since the speed was set at at least 1½ hours per mile (7.5 km), and one didn't even have to drive "that fast" on bad roads, and the harness duty regulation even pointed out the payment of tips, the harness duty may often not have been a nuisance, but a very pleasant change for the farmers. The harness duty could only be demanded on the basis of passes, which had to be issued by the king himself or the General Directorate,[^153] and of which the chambers always kept some for accounting in stock. The horses should not be on-site earlier or later than one hour before the time they were needed and had to wait up to a maximum of 24 hours, as delays of travellers were often inevitable due to the poor roads at that time. No harness duty recipient was allowed to hit or have hit the harness drivers or their horses, drive themselves or have someone else drive, and everyone was liable for damage resulting from "exertion" of horses. No locality should be prevented from introducing oxen instead of horses for harnessing in their economies; but also, in the state's interest, no horses could be abolished anywhere without the permission of the chambers.
-
-It goes without saying that especially in the initial period after the introduction of the harness duty, abuses and improprieties occurred. For example, overly zealous harness duty expeditions once ordered horses for Minister von Voß a full 24 hours too early,[^154] which resulted in such behaviour being sharply criticised by the Minister. In general, the arrangement was urgently needed in the interest of the community, a necessary evil, and the farmers and other harness duty providers were adequately compensated for it, which was not the case in the old provinces.
-
-In the years 1803–1806, a regulation was prepared[^155] which was to make the provisions contained in the General Land Law regarding the conditions of the peasant class, with some modifications, explicitly the guideline for South Prussia until the promulgation of provincial law. However, the appearance of this regulation was thwarted by the outbreak of the war in 1806 and the resulting end of Prussian rule.
-
-In the report submitted on this matter by the authorities, it was stated that they did not yet consider it advisable to grant the subjects hereditary rights to their holdings in general, since they were far behind in cultivation, lived in the greatest indolence, and could not make beneficial use of property if it were granted to them.
-
-As for the domain peasants, as mentioned above, provisions for their preservation and improvement had been made by the patent of February 26, 1794\. The war and domain chambers supervised this. According to the declaration of July 28, 1796, the royal estates initially left to the starosts were confiscated, and the owners were compensated. At the same time, most of the ecclesiastical estates were also confiscated, and the previous mode—that they had to pay 50% of their estimated net income as tax to the state—was reversed, so that from then on, the clergy received said 50%, which was naturally the smaller half of the actual income, as salary from the state. Most of these estates were turned into domains, but some were given away to state officials or sold well below their value. To these domains were added the estates confiscated from some Polish nobles who had been in rebellion in 1794 and the manor of Krotoschin belonging to the maritime trade.
-
-The conditions of the subjects in the domains[^156] varied according to the different origins of these estates. Steps to organise and improve them were soon taken by the authorities. Above all, the immediate preparation of performance tables and registers (Urbarien) was undertaken, using any existing contracts and Polish lustrations as a basis. The services were thereby reduced to a moderate amount, even if they remained significantly higher than in the domains of West Prussia.
-
-At that time, the question was also seriously considered whether or not to grant domain peasants, who did not own their holdings, property rights to them. However, the opinions solicited from the authorities mostly indicated that the majority of peasants of Polish nationality were at such a low level of cultural development that they would hardly be able to maintain and supplement buildings and inventory in the long term, which of course would be a natural consequence of granting ownership. Therefore, for the time being, general ownership grants were avoided and initially limited to the hereditary, but mostly not proprietary, granting of those holdings where the best farmers resided.
-
-Minister von Voß, referring to a report from the Posen Domain Chamber, instructed in a directive dated May 25, 1799, to consider hereditary and proprietary granting of peasant farms in the domains. Where such had not yet been initiated, subject peasants who bore the burdens (Lastbauern) in the domains were to be treated according to the declaration of March 27, 1790\. The chambers should primarily put competent farmers into a condition, through repairs to the inventory and reduction of the levies where they were "excessive," so that they could maintain their farms themselves. Later on, proprietary granting should be proceeded with. The necessary financial support would be approved by the ministry. In the letters of acceptance to be issued,[^157] it should be stipulated that the estates must not be indebted, and that the farm must be bequeathed to an heir, chosen by the domain intendant, undivided, along with the inventory.
-
-The proprietary granting should proceed according to the regulations of Intendant von Haugwitz and be done in such a way that, with every change of ownership and with every new building, a deed of purchase would be issued to the farmer, which bequeathed the holding to him hereditarily. In these deeds of sale, all burdens should be noted, and an appropriate laudemium (a fee paid to the lord upon the transfer of property) agreed upon for the case of sale, as well as obligating the farmers to maintain the buildings themselves, practise good husbandry, and accept changes to the registers (Urbarien) if such were agreed upon with the entire community.[^158]
-
-Moreover, it was emphasised everywhere that the royal treasury should not suffer any permanent losses due to the proprietary granting.
-
-All these reforms carried out to improve the rural conditions in South Prussia did not quite reach the level of those in the Netze District.
-
-The levy conditions of the noble socage farmers of the Netze District had been fixed and regulated everywhere by written, mutually binding contracts, and in part even by state-set registers (Urbarien).
-
-In South Prussia, on the other hand, the levy conditions that were customary during Polish times continued to exist. That is, there was general uncertainty everywhere, the same lack of written contracts as before, unless a regulation and determination had been made voluntarily or judicially in the case of a pre-emption lawsuit or a lawsuit for arbitrary increase in levies. Moreover, the material well-being of the domain farmers had not been provided for to the same extent as in the Netze District. Nevertheless, the reforms of the South Prussian era achieved a still quite significant extent.
-
-With the noble socage farmers, Prussia had especially abolished serfdom, brought about legal capability, protection against increased levies and against overburdening, as well as against arbitrary dismissal. Also, the excesses of the estate owners against the privileges of personally free owners during Polish times had been redressed. The services of the domain farmers were fixed and reduced, and the property rights of many had been improved.
-
-Immediately after the outbreak of the war of 1806, the Prussian authorities of the province were put out of operation. Until the Treaty of Tilsit, thus during the time of the activity of the "Warsaw governing commission," no noteworthy regulations concerning the peasants were issued, except that a regulation of the same on January 6, 1807, stipulated that the exclusive jurisdiction of all peasants should be with the patrimonial courts.
-
----
-
-# **Chapter V.** {#chapter-v.}
-
-Some Insights into the Service Obligations of the Farmers of South Prussia.
-
-During the time of South Prussia, noble landowners still had considerable leeway in their treatment of their subject farmers. For example, until 1803, these farmers had to tolerate arbitrary relocation. When filling the vacancies left by deceased non-hereditary farms—most socage farmers' farms were not hereditary—the discretion of the landowner was unrestricted. With respect to support during calamities, there were no specific rules, and although it was generally the custom for the landowner to take care of major repairs and new buildings while the farmer handled minor repairs, the only standard was the needs of the subjects on the one hand and the goodwill of the estate owner on the other. Non-privileged farmers were supported either through the remission of services, through cash advances, or not at all in maintaining buildings and during calamities.
-
-Grazing and forest rights were generally considered appurtenances of the estates, and heath pasturing was usually permitted for a moderate fee or even for free.
-
-The dues on noble estates were usually higher than on the domains and often so high that it seems astonishing how the farmers could manage. This can be partially explained by the fact that there was often an excess of services available, and therefore some were not demanded by the landowners. For instance, in the Polajewo estate, there were 11,039[^159] more labour services available than were needed; that is, of the 21,069⅓ labour services that could have been demanded, more than half were superfluous. Also, where farmers had high dues to pay, they were often in continuous arrears. This was particularly common in bad years, as frequently mentioned in the official monthly reports of the governments of Bromberg and Posen to the King, called "newspaper reports."[^160]
-
-Whether the services and dues were burdensome in individual cases is hard to say. One would have to at least determine the size of the field and other appurtenances of the estate from the land settlement records to get an accurate picture. Because the size specifications of that time are usually so vague that it is impossible to draw any definite conclusions. The conditions of dues and the situation of the noble farmers were extraordinarily diverse in South Prussia, not only in different regions of the province but even on estates located very close to each other, often even within the same manor. All of the reports in the files talk about the complexity of the conditions, which arose because the services of almost every farmer were determined in a different way and were usually entirely independent of the size of the field belonging to the estate. A uniform presentation of the farmers' conditions concerning dues would therefore be entirely impossible; I refer to what was said in the chapter that deals with the conditions of the Netze District, which generally also applies to the conditions in South Prussia.
-
-Thoma[^161] indicates that one would hardly find a socage farmer in South Prussia who cultivates a Magdeburg Hufe (a unit of land) and is burdened with fewer services than 104 hand days, 100 team days, 30 domestic chores, 20 garden tasks, and 20 forced labour days (tłuki, mostly during sowing and harvest time). This would be an average of 2 team days and 3⅓ hand days per week throughout the year. However, this information seems to be based only on a completely arbitrary estimate of the average.
-
-Overall, the services were only measured up until 1793 insofar as they were measured at all, in that the numbers expressed what the landowner intended to demand from the serfs; there was a very one-sided legal obligation on the part of the farmer, which could be unilaterally increased or reduced by the landlord at any time, and to which no corresponding legal obligation of the landlord was opposed. Even if the numbers quoted may often have sounded extremely high, it would still always have to be determined whether as much was actually demanded as they indicated, and that may often enough not have been the case, corresponding to the above-mentioned conditions of the Polajewo estate.
-
-"The treatment in terms of services," says von Holsche,[^162] "was bearable. For most farmers, they were determined for a series of years, according to the needs of the estate, for certain weekly services, forced labour days during the harvest and sowing season, and for long hauls; rarely was more demanded of them. This had a good reason; because the farm and the entire inventory belonged to the lord. If he thus burdened the farmer beyond his capacity with services, the farmer could not cultivate his own field and could not live from it with his family, his cattle would collapse, and the lord would have to give him back sowing and bread grain along with inventory livestock if he wanted services from him, or he would risk the farmer running away altogether. The strictest lords were therefore, because their own advantage depended on it, induced not to impose more burdens on their farmers than they could bear, and whoever went further was considered by others to be a poor farmer."
-
-"That these farmers could achieve nothing was due to the nature of the matter itself because they had nothing of their own, and if they came into better condition than their neighbours, they had to maintain their buildings and supplement the inventory from their own means. All that the good farmer could have ahead of the negligent one was that the good farmer lived somewhat better than the negligent one."
-
-"The demands of the serfs are certainly not determined by the yield of their farms, but by the needs of the estate or noble property; hence some farmers serve two, others three and four, and still others six days a week, and must also drive to the market for the lord on Sundays. However, this is again due to the fact that the farmer has nothing of his own, and even if personal serfdom is abolished, the lords cannot be forced to reduce the demands." Holsche seems to have had the right feeling that the farmers would have been far better served by improving their material situation than by abolishing the personal restrictions that arose from serfdom. The government probably also intended something similar when it set up the Urbarial Commissions in 1793\. The aim was probably not only to determine but also to reduce the farmers' contributions. Even if this, as it seems to me, has not been directly stated, both the extremely low assessments of the farmers in the tax assessments[^163] and the fact that the subjects were directly pointed to the impossibility claim indicate that even then a relief of the service and tax relationship was being sought where this was absolutely necessary. It is quite natural that the farmers, either by themselves or through the commissioners, had to become properly aware of what they were actually accustomed to doing when taking up the urbaria, and thus the incentive to bring the impossibility claim may have arisen in many cases. However, it seems that the judiciary of the province was by no means in a position where such claims could have been quickly settled in large numbers.
-
-In fact, even considering the above, one cannot assume that the contributions were generally extremely exaggerated; it would have only gone up to the point where, in the sense of the proverb, the other hand would have had to start helping to wash the one. So if the contributions of the peasants seem to have been generally very high, one cannot say, like Rummler does,[^164] 'And what were the counter-contributions of the landowner? A small piece of arable land with 18—20 bushels of sowing.' The arable land may have been the only counter-contribution from the landowner to which the corvée peasants had a real right during Polish times. But the actual counter-contributions of the landowners of South Prussia are the same as those previously said of the Netze District, and these actual counter-contributions had become legal obligations of the landowners through Prussian legislation. Then one can see nothing from the specification '18—20 bushels of sowing.' Because if this should serve us as a useful example, it would still have to be added whether these 18—20 bushels mean 'sowing in winter fields,' as was usual,[^165] or the sum of all sowing, and how large the bushels specifically meant were. Beheim-Schwarzbach has already pointed out the variation of the measure.[^166] The South Prussian bushel 'large measure' has, according to Stenger, amounted to four Berlin bushels. So if this should be about 80 Berlin bushels of winter field sowing, considering the landowner's obligations related to pasturage and forest rights, building and maintenance of inventory etc., it would perhaps be a very appropriate counter-contribution for the services and levies mentioned for the peasants of Althöfchen. Namely, they had to provide 14 geese, 2 capons, 2 chickens, 4 quarters of heather oats, 2 pieces of spun yarn, 28 groschen of guard money, 18 quarters of grain, and 3—4 cart services per week. But one cannot even judge that if one does not know the quality of the soil, the sowing quantity per acre, the sales opportunities, and everything else that needs to be considered.
-
-Another conclusion from Rummler is also incomprehensible to me. He says,[^168] “traces can be found that the free farmer's rights were curtailed and he was pushed down by the landlords into the position of a leaseholder,” and substantiates this claim by stating that the information table of the ecclesiastical property of Barcinek identifies three local residents as emphyteutic free farmers and explains this term as follows: “The emphyteutic lease would last until the fourth male generation.”
-
-Firstly, there is as little contradiction in 'free farmer' (Freibauer) and 'leaseholder' (Zeitpacher) as there is in the term 'free farmer' and 'emphyteutic tenant.' The term 'free farmer' describes a personal legal relationship, while 'leaseholder' or 'emphyteutic tenant' describes the farmer's legal relationship to his landholding. All emphyteutic tenants in Poland were free farmers. Long-term emphyteusis for multiple generations, instead of for a specific series of years, has been a common occurrence. I only refer to the cited document in which Abbot Szołdrski grants free farmer Thomas Kaminski a place with emphyteutic rights 'pro se et successoribus usque ad tertiam progeniem inclusive' (for himself and his successors up to the third generation inclusive). There is therefore absolutely no impairment of hereditary lease rights in the case mentioned, as Rummler may have been suggesting.
-
-During the South Prussian period, as well as previously during the last period of the Polish realm, a trend emerged among the owners of manor estates aimed at improving the conditions of the peasants. This was in the correct understanding that by doing so, they were simultaneously promoting their own prosperity and that of the entire country. Owners of significant estates granted freedom to their subordinate peasants and turned them into rent-paying farmers, such as the Lords of Brzostowski, Chreptowicz, Zamoiski, Felix Potocki, St. Poniatowski, as well as the Provincial Director von Schlichting at Roehrsdorff and the Chamberlain von Bojanowski at Nitsche, in the Fraustadt district.
-
-Such occurrences can also be noted in other parts of Poland, e.g., the reforms of the Kock estate reported by Bochenski.[^169]
-
-So it is evident that among the estate owners in the Polish territories, there were those who wisely progressed with the times by implementing reforms with their peasants, as well as those who remained at the opposite extreme, exploiting their subjects as much as possible. Although the latter are almost exclusively discussed, the majority of the estate owners are likely to be found neither among the former nor the latter, but somewhere in between.
-
-What has been said so far in this chapter about the peasants naturally only applies to the subordinate, noble corvée peasants. I have refrained from further describing their conditions, as these essentially corresponded to those of the Netze District; the same applies to the rent-paying farmers.
-
-To illustrate the variety of service relationships within the same estate, some information about the Polajewo estates is provided here. This originally noble property was owned by the Royal Prussian Maritime Trading Mill and gained domain status at the same time as the confiscation of the ecclesiastical and so on estates. The corvée peasants of this estate, during the South Prussian period, received either the beneficial ownership or the hereditary possession of their holdings in exchange for rent and services.[^170] The procedure was such that an agreement was made with an interested party if the previous owner was deemed unsuitable; the latter was then provided with a settlement and expelled without further ado, in accordance with the procedure approved by the King through a royal rescript dated December 12, 1800\.
-
-I include here the details of the services from the records. Unfortunately, there is again a complete lack of information about the size and nature of the holdings from which these services were rendered; it is only noted that nowhere does the relationship of the fields and services of one peasant correspond to those of another. The following services were provided per year:
-
-|  | Team labour with animals (Spanndienste) | Manual labour (Handdienste) |
-| :---- | :---- | :---- |
-| Hauländer | “ | 4 |
-| other Freibauern[^171] | 3-82 | “ |
-| Ganzbauern | 82-208 | 186-260 |
-| sind dort Drei-, Zwei- und Eintägner | (also 52-156) |  |
-| Großkossäthen (Gespannbauern) | 52-104 | 0-52 |
-| Großkossäthen (Handbauern) | “ | 104-156 |
-| Kleinkossäthen | “ | 156-300 |
-| Halbbauerndo. | 30-4152-53 | “6-88 |
-| Büdner | “ | 3-84 |
-| Komorniks (Einlieger) | “ | 8-60 |
-
-During the South Prussian era, these services were reduced to "an appropriate measure" upon hereditary and granting, which unfortunately is not specified.
-
-As a general rule, the services of the domain peasants in South Prussia, after their renewed determination for full farmers,[^172] amounted to two days of team service (Spanntage) and one day of manual labour (Handtage) or one day of team service and two days of manual labour weekly. Furthermore, 1—2 bushels of oats, 1 pair of chickens, 1—2 dozens of eggs, and 1—2 pieces of spun yarn per year. Additionally, a number of 'Struzen' (domestic work), 'Darmachen' or 'Dramachen' (unspecified, usually gardening tasks) and tłuki (urgent or forced labour during sowing and harvest time).
-
-This was indeed perhaps three times as much as was demanded of the estate farmers in the Netze District.[^173] However, it is easily understandable that the reforms in East and West Prussia were not taken as a model in South Prussia, since the entire administration, due to the personality of Graten Hoym, was conducted more along the lines of the Silesian model.
-
-This is probably the source of the entire difference in legislation between South Prussia and the Netze District, mentioned at the end of the previous chapter, to the extent that it cannot be attributed to the fact that after the suppression of the uprising of 1794, a large part of the planned reforms were abandoned, rather than implementing them with redoubled energy, as far as they were justified.
-
----
-
-# **Chapter VI.** {#chapter-vi.}
-
-The Time of the Grand Duchy of Warsaw 1807–1815.
-
-When Napoleon created the Duchy of Warsaw through the constitution of July 22, 1807,[^174] with the King of Saxony as Grand Duke at the helm, to which the entire present-day province of Poznań belonged, except for 52 localities of the Netze District that remained part of West Prussia in 1807, he declared in Article 4, Part I of the constitutional document: 'All slavery (esclavage) is abolished, all citizens are equal before the law, the status of individuals is under the protection of the tribunals.
-
-The term “esclavage” here did not only mean serfdom, which had already been abolished in Prussian times, but also hereditary subjugation. One may hold the view that the abolition of Prussian laws during the war formally reversed the changes to the subjugation system that had been made in favour of the peasants. However, from now on (1807), not only was serfdom abolished, but also hereditary subjugation was completely done away with. This is evident from the decree of King Friedrich August of Saxony on December 24, 1807,[^175] “Regarding the Implementation of Article 4, Part One of the Constitution,” which will be discussed shortly. The Constitution not only further assured the peasants of the legal hearing, jurisdiction, and protection of their rights already granted to them during Prussian times, but the personal status of the hitherto subjugated peasants was extraordinarily improved by the abolition of the subjugation ties.
-
-Since it was necessary to more precisely define the relationship that existed between the landowners and the peasants after the abolition of subjugation, and particularly to establish the new relationship of those peasants who held their positions for an indefinite period without contracts, the aforementioned decree appeared on December 21, 1807, which due to its importance should be reproduced here in its wording:
-
-Article 1\. Every farmer and day labourer, who does not possess property rights in perpetuity or for a certain number of years due to a previous, voluntarily made agreement,[^176] can freely leave his current place of residence and settle wherever he wants within the Duchy of Warsaw.
-
-Article 2\. However, he is obliged to first report to the landowner, who does not have the right to hold him back, and to the authorities appointed for this purpose by the district administrative bodies, which must report to the higher authorities about anyone arriving or departing in their district.
-
-Article 3\. Those countrymen and day labourers who wish to remain in their current place of residence are granted the freedom to live there for another year, on the condition that they fulfil the same obligations to which they have been subjected so far. The landowner cannot force them to move out during this period, nor can he increase the services previously provided, regardless of what they may be called.
-
-Article 4\. Upon any request, authorised judicial persons will take on all voluntarily made contracts, whether they concern hereditary or temporarily secured possession, according to the mutual conditions entered into between the landowner and the countrymen, either with their previous or with another landowner. The judicial person is to act as a witness on behalf of the government and is personally responsible for ensuring 1\. whether the contracting parties are capable of entering into such voluntary contracts; 2\. whether the contract is truly being concluded freely and not under fear, coercion, or deceit. Every point of the negotiation must be precisely defined or described in the recorded protocol.
-
-Article 5\. Finally, any countryman who wishes to leave his current place of residence is obliged to hand over the property belonging to him to the landowner,[^177] which consists of the farming equipment and the sown crops. He cannot be exempted from this obligation unless he proves that he has lost this property after October 1, 1807, whether through livestock disease or other misfortunes.
-
-All other demands that the landowner could make against the farmer, and which the latter disputes, can be asserted through a lawsuit in court. However, under no circumstances can the landowner retain the farmer against his will, but is only entitled to seek his disputed property through legal means.
-
-As a supplement to this ordinance, the royal decree of January 18, 1810,[^178] established that the departing peasant persons should seek certificates from the authorities of the place, district, or department they were leaving, confirming that they had complied with the provisions of the decree of July 22, 1807, and that they would not be accepted at the place to which they were going without such certificates.
-
-The legislation of the Grand Duchy of Warsaw even granted, and this is to my knowledge the first case of its kind in Eastern Europe, some members of the peasant class, namely the property owners, political rights. The constitution was known to be a monarchical-constitutional one, and laws were to be decided in the Diet by the country's representatives. For this purpose, not only was the nobility elected, but also in community meetings. According to Article 58 of the Constitutional Document,[^179] all non-noble, property-owning citizens could participate in these elections, thus also farmers if they were property owners.
-
-On July 23, 1809, the formation of municipalities and municipal self-administrations was ordered. However, the actual changes brought about by these measures were small, as everywhere the landowner remained the judicial lord and chairman of the municipality. Plichta[^180] does report that in the Płock Department, where the matter was pursued with the necessary seriousness, an excellent influence was exerted on the farmers appointed as 'village councillors.' “They felt elevated by their new dignity, began to pay attention to their behaviour, and also to work on the order in the village.” But the turmoil of war also put an end to any flourishing development here again.
-
-The change in applicable laws, which occurred with the introduction of the Code Civil as statutory law, could have no positive influence on peasant conditions. The French laws, assuming the equality of all inhabitants of the state, contained only general provisions, none that specifically related to the manorial-peasant relationships. Therefore, the conditions of the peasants during that epoch must solely be judged from the standpoint of Polish law and the new Warsaw laws.
-
-The ducal government had by no means considered the legislation in this regard as complete. Surveys were continually being carried out, and inquiries were being made to find a good basis for changes for the benefit of the peasants. However, as they had set themselves the insoluble task of improving the situation of the peasants without diminishing the landowners' rights, who were already financially weakened significantly by Napoleon's war and other financial demands, naturally no result was achieved. The only positive proposal that had almost come to fruition[^181] was to levy an annual tax of several thousand thalers on the landowners and to give it as a premium to the best peasant farmers in the Duchy to encourage them to purchase their farms as property. But before this certainly good plan could be executed, the Warsaw regime had come to an end again.
-
-From this brief epoch, the ordinance of December 21, 1807, seems to be of immense importance for shaping peasant conditions. It grants the corvée farmers, who hold their positions for an indefinite period (what was legally referred to in Prussia as “for cultivation and use against services and levies”), the right to leave them and to establish an existence elsewhere at their discretion. A simple deregistration with the landowner and the authorities sufficed; then the peasant, who had previously been tied to the land for his entire life, could go wherever he pleased, where he found lighter work or a fairer master. There was no longer any talk of ransom money, forced labour service, leaving behind adult children, etc., upon departure; only the inventory, which belonged to the landowner, had to be left behind. On the other hand, the landowner had to keep the peasant on his property for a year after the announcement of the ordinance, that is, until December 21, 1808, if he fulfilled the previous services; after that, he too could make arbitrary changes in the occupation of the positions.
-
-It is inexplicable how one could infer a mutual one-year termination right from the wording of Article 3\. Nonetheless, later Prussian legislation did just that. The Cabinet Order of May 3, 1815, stated that the mutual one-year termination right introduced during the Warsaw period should remain in place. However, the Warsaw laws do not reveal any such thing; they merely stipulated that the peasants in question had to be left in their positions with their previous rights for one more year after the publication of the above ordinance. However, it does seem that specific moving dates were indeed observed. For example, the records indicate usual moving dates such as St. John's Day (Johanni), St. George's Day (Georgi), Feast of the Immaculate Conception (Mariä Empfängnis), the feast day of St. Adalbert, and others. If a one-year notice was really common after 1808, it was in no way legally justified by the provisions of the ordinance of December 21, 1807\.
-
-This law has now given the peasants the opportunity to escape any oppression from their masters by simply leaving them, thereby exerting pressure on the landowners who could not do without their peasants, to reduce the burdens and make the treatment more lenient. On the other hand, the landowner could rid himself of peasants who seemed superfluous or useless to him without being forced to reoccupy the positions.
-
-Even though these two factors could have had a profound impact on the peasant situation, at least in the Poznań Government Department, everything remained the same. In the Netze District, the law seems to have had some effect, which will be discussed later. On the other hand, the consequences in inner Poland are said to have been extraordinary. A then Duchy of Warsaw official, the later Prussian Government Councilor Plichta, describes his personal observations as follows:[^182] “As soon as freedom was granted to the rural population, it began forcefully to tear itself away from the soil to which it had been inhumanly and unnaturally chained for centuries, particularly in the Płock Department. It gave notice en masse to their landlords regarding the land they possessed, thereby causing the landlords, given their inability to manage their farms other than through corvée labour, considerable alarm and making them inclined almost throughout to reduce the peasants' services and thus alleviate their lot. And, in order not to find themselves in the same predicament again, caused by such terminations, as long as the current state of culture and population continues in deeper Poland, most of them have endeavoured to enter into contracts with the peasants for as long a time as possible.”
-
-However, these contracts still bore the stamp of one-sided superiority, even though they were voluntarily entered into, as the government, despite the relevant regulations, did not support the peasants—who were still mostly intellectually quite backward and dependent—in concluding the contracts to the extent that they would have been fully equal to the landlords.
-
-In fact, freedom of movement has resulted in a reduction of the peasants' burdens in those areas. Naturally, negative consequences could not be avoided for those peasants who gave up their property without having a new place to stay in sight, and who then unexpectedly did not find one. However, it is unlikely that this happened too frequently, because on many estates there were vacant farmsteads whose landlords were glad to find new tenants. One only has to read the descriptions provided by Beheim-Schwarzbach to readily admit that it was indeed in the interest of most landlords to attract as many new peasants as possible. Why should the effect of freedom of movement not be favourable back then when no landlord even considered the possibility that the peasants' land would ever actually be owned by the current tenants, when only a few considered the possibility of abolishing forced labour, and therefore almost everyone had an interest in having a large number of peasants? Despite this, the prevailing opinion in the literature is that the ordinance of December 21, 1808, did nothing but harm the peasant class, as freedom of movement was introduced without the landlords being obligated to reoccupy the positions.[^183] This view is a result of the widespread misconception that landlords generally had an interest in taking over vacant farmsteads, which may occasionally have been the case, but was by no means the rule, as already elaborated above. Thus, the statement of Minister Baden[^184] was partly correct when he said, “the Warsaw law may have freed the peasants from their chains but also took away their boots,” but these words must at least be supplemented as follows: “however, the peasant could easily and without money buy new boots everywhere.”
-
-"In the Poznań Department," says Plichta, "it is true that peasants here and there have changed their landlords, but the obligations have apparently remained unchanged. The reason for this is to be found in the fact that there were very extensive estates here, whose few owners could assert all the advantages against the peasants that are available to monopolists. The fact that many of the local landlords were already familiar with the advantages of the large-scale farming common in other countries, without corvée labour, and therefore no longer considered the retention of the peasants as the only tools of agriculture to be absolutely necessary. Hence, they were not unsettled by the migrations of the peasants that also took place here, and that the peasants did not yet dare to migrate to distant regions, but usually restricted such migrations, either due to a lack of means or due to the shyness still attached to them from the time of serfdom, to the neighbourhood."
-
-However, these reasons do not seem to be entirely exhaustive, and the first one is incorrect, because a size difference between the estates of that time in Poznań compared to those in inner Poland is unlikely to be demonstrable. Moreover, it seems strange that the peasants in Poznań should have been too timid to make use of a freedom available to them to the same extent as the peasants in the eastern departments, who were certainly not at a higher level of culture. The number of landlords who would have liked to have dispensed with managing their estates through corvée labour is also unlikely to have been as large as Plichta assumes.
-
-Much more plausible is what Zerboni di Sposetti, the later Chief President of the Province of Poznań, states in an opinion.[^185] He says, “The peasants in Poznań partly had no knowledge of the freedom they had gained,” which already sounds credible for the reason that the authorities who should have informed them of this law were precisely the landlords in their capacity as village chiefs, who had an interest in keeping their peasants without reducing their obligations; “also, the peasant, who wanted to leave his previous conditions and enter into more favourable ones on another estate, was taught that no changes of ownership were permissible during the war.” It is understandable that these statements usually sufficed to persuade the peasant, accustomed to blind obedience to his master, to stay.
-
-“One would have found the peasants in the Grand Duchy of Poznań,” Zerboni continues, “more enlightened about their situation, in a more favourable position, had the Royal Saxon decree fully taken effect. Human labour is an extremely sought-after commodity in Poland, for which every estate owner competes against the other. This decree could only bring about beneficial consequences for the peasants.”
-
-In the hope that landlords and peasants would conclude contracts for the properties, which had previously been made available for an indefinite period, officials had been sent to the various districts of the Grand Duchy according to Article IV, Section 2 of the ordinance, to record such contracts; however, this task made no progress in Poznań, and neither landlords nor peasants seemed inclined to put their mutual obligations into writing. It was in the interest of the landlords to keep as much leeway for their arbitrariness as possible; the Polish peasants, on the other hand, who generally could neither write nor read, had great respect for the written word and were very reluctant to sign contracts, behind which they always suspected deceit.
-
-In the Netze District, as already mentioned, the law seems to have actually led to a reduction in the burdens on the peasants. In the deliberations of the Bromberg Law Commission (1818), the member from the class of estate owners, Mr. von Loga, states that it is the general wish of the estate owners that in the event of upcoming redemptions, the services and burdens of the peasant holdings should be assessed according to the status quo of 1806, as after this time 'due to the burdens of war,' the peasant obligations have been almost universally reduced. One is probably not mistaken to see this reduction in obligations as a result of the ordinance of December 21, 1807, and not as a consequence of the war burdens, a view also expressed by the Poznań Law Commission, since the war burdens would have only caused extraordinary, momentary, not permanent remissions. But even if the war burdens would have caused this reduction in peasant obligations, which is hardly to be assumed, one would still see the beneficial effect of the Grand Ducal Warsaw ordinance in that the estate owners had not been able to raise the obligations again later, as this would have risked the departure of the peasants and thus of their necessary labour force.
-
-The reinstatement of the peasant protection, exercised during part of the time of the first Prussian rule, took place automatically through the repeal of the Prussian laws. The official reports of later times contain no information that would suggest that this repeal had a particularly detrimental effect on the existence of the peasant holdings, as Klebs claims.
-
-Incidentally, there were also efforts at that time to make it obligatory for the estate owners to maintain the peasant holdings. Thus, the Bromberg government[^186] says in a report of May 3, 1816: “We have found in the files of the dissolved prefectural authorities general decrees by the same, which prohibit the withdrawal of rustic holdings for manor land, but there is no legal provision presented to justify these decrees,” etc.
-
-The content of the Warsaw legislation can thus be briefly summarised as follows: all peasants were made personally free, the subject associations and all obligations arising from them were abolished, village communities were created but without a good community constitution, and full freedom of movement for service peasants was introduced for an indefinite period.
-
-The effect of these changes in the Poznań Department was virtually nil or at least very low, whereas in the Netze District, as a result, there has been an almost universal reduction in peasant obligations.
-
-It is permissible to point out here the inaccuracies contained in Klebs' depiction of this legislative era.
-
-Klebs says that the Warsaw legislation led to all the formerly subject peasants, who under Prussian rule could only be dispossessed of their holdings by judgement and law, now being able to be dispossessed at the landlord's discretion after one year's notice, and that the abolition of peasant protection greatly disadvantaged them.
-
-The peasant-friendly provisions of the land law had indeed, as already mentioned, fallen out of effect due to the repeal of all Prussian laws. The loss of peasant protection was therefore a mere coincidence, not an intentional abandonment of peasant lands. This abolition hardly had any adverse influence during the Warsaw era, as Klebs claims; rather, the trend towards dispossession of peasants only gained momentum after 1815\. “Withdrawals of peasant holdings have occurred here and there under the protection of laws under the previous (Warsaw) government,” says a well-informed contemporary,[^187] so certainly not on a large scale.
-
-The provisions on permissible termination do not concern, as Klebs suggests (he also incorrectly speaks of a one-year termination right created by the law), "all former subjects," but only those who held their positions for an indefinite period. This does not include the inheritable tenants and also not the contract farmers (time lessees). Klebs seems to have come to his understanding because the article of the law speaks of "property rights forever or for a certain time," when it should have more accurately said "rights to the position forever or for a definite time;" because it refers to all farmers except those who are sitting "at the mere favour of the lord" for an indefinite period. The law is characterised by such faulty expressions. For example, it always uses the term "hereditary lord" and "new hereditary lord," although the law specifically abolishes hereditary subjugation; it mentions "land ownership, which consists of the courtyard, the buildings, and the sowing," from which one could conclude that the fields and meadows, etc., were not included, and so on. However, it emerges from the entire content of the law that its provisions only apply to the one class of rural inhabitants set for an indefinite period, and that disadvantages for the other classes, which had no property, cannot be derived from it, as Klebs portrays this to us in the most horrifying images.
-
-All officials who lived through that time either assume this as self-evident or explicitly point it out. For example, Appellate Court Counselor Fischer says:[^188] "The ordinance refers, as far as it speaks of farmers and their possessions, only to the peasant owners who had manorial farms for cultivation and use for services to be performed for an indefinite period."
-
-Klebs concludes as a result of his, as shown above, incorrect understanding: "Even those residents who held their positions with a hereditary right of use and often had their own buildings and inventory, could be removed after the expiry of one year. In several cases, the landlords exercised their rights, but even more often, the same was used to increase the peasants' burdens, which was previously forbidden."
-
-I have previously explained that hereditary corvée farmers, at least in South Prussia, were almost only present in the crown lands. If there were any in noble estates, they usually bought the inventory and the courtyard, and the land was then given to them hereditarily. None of the contemporaries of that time say anything about their rights or those of the time lessees being curtailed during the Grand Duchy of Warsaw, even though numerous essays by officials and private individuals are included in the files I used. Nor is there anywhere talk of an increase in burdens during the Warsaw era, but rather often of a reduction of the same.
-
-Klebs provides this flawed depiction of the impact of the Warsaw legislation, whose good side and intentions, which I have highlighted above, he does not recognize.
-
-Knapp[^189] has given a judgement on the Warsaw legislation, which he knows from Dönniges' brief description;[^190] wherein he characteristically "points out" and gives the following sentences: "From December 21, 1808, the former subjects, now completely free people, were no longer protected if they did not hold their possessions hereditarily, but only for an indefinite period; the former hereditary lord could terminate their tenure, and it might have been poor consolation that they could also terminate his. They were free and at the same time uprooted."
-
-"Through this, the Polish landlords had achieved exactly what those in the province of Prussia were also expecting at that time, but could not obtain so unconditionally: 'Freedom for the peasants, but the land for us.'"
-
-"Not as if they had immediately taken possession of all peasant land; they did it only as needed."
-
-I have previously explained that there was by no means the level of interest among the landlords in taking over peasant lands, as Knapp assumes. The peasants were no more or less "uprooted" after December 21, 1808, than they had always been until the introduction of peasant protection in South Prussian times (1797). It was also not such a poor consolation for them to have the right to terminate the landlords, because from my previous explanations it follows that in certain regions it was precisely the peasants who made the most extensive use of this right, while the landlords, precisely because they usually had an interest in keeping their peasants, often found themselves compelled to reduce their services. On the other hand, there is nowhere to be seen that the landlords had already frequently exercised their right to terminate and had taken over the properties.
-
-"The majority of the residents have been in undisturbed possession of their farms for a long period of time, despite the termination rights granted to the landlords by law; most of them do not even know how very insecure their ownership rights are," it says at one point in the files.[^191]
-
-The claim that the landlords in the province of Prussia had the tendency at that time to give “freedom to the peasants, the land for us,” also seems to me to be an erroneous exaggeration; for from Knapp's source[^192] excerpts it only becomes apparent that the nobility's aspiration was to gain freer control over the peasant lands.
-
-The wishes aimed in that direction appear, when considering the conditions after the devastating war, to be partly justified for that time and have also been appropriately considered in the edict of October 9, 1807, and the accompanying regulations. However, to the extent that they go beyond the bounds of what is justified, they still do not, in my opinion, allow for the exaggerated conclusion that Knapp draws, namely that the landlords generally aspired to take the peasants' land for themselves in return for the freedom of the peasants—i.e., to completely eliminate the peasant class from the world. A sharp, albeit not total, conflict of interest between peasants and landlords emerged, in my view, only when the project of the proprietary allocation of lands to the corvée farmers was raised by the state. At that time, the landlords feared that their previously undisputed property rights to the “for cultivation and use” leased-out peasant farms would be taken away from them. Not only the fact of the impending state intervention in the property rights of the landlords but also the circumstance that they feared they would not be sufficiently compensated, and also considered most of the service peasants incapable of managing independently and properly fulfilling their new rental payments; moreover, that they faced a shortage of labour and a complete, costly, forced overhaul of their farms, make the existential struggle at that time seem as understandable as it is incomprehensible why the landlords should have previously sought to acquire all the peasants' lands as compensation for their personal freedom.
-
-In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian authorities also dealt with the peasant conditions, although no significant reforms occurred in the short period until the Treaty of Paris.
+The Netze District, previously a part of Greater Poland, came under Prussian rule for the first time in 1772 and 1773 and was incorporated into the Province of West Prussia. At that time, only Polish laws (ius terrestre seu polonicum) were in effect in this region, except in cases where towns and other settlements were granted different rights, especially the ius teutonicum seu Magdeburgense or German (Magdeburg) law or Dutch (Flemish) law. It is essential to note that in the other parts of what was then West Prussia, the former "Polish Prussia," Prussian laws, specifically the ius nobilitatis Prussiae correctum and the Kulm Laws, were always in force. Thus, it follows that the circumstances in the Netze District were entirely distinct from
 
 [^30]:  Geh. St.-Arch. Rp. 87 A. Reg. Gener. Nr. 18 D Bl. 95\.
+
+[p. 258]
+
+those in West Prussia. This difference seems to have escaped Knapp's[^31] attention, as well as the fact that the Netze District had an almost entirely independent administration, in contrast to West Prussia, as the Bromberg Chamber Deputation District. Due to the varying legal systems that have always existed, conclusions about the peasant conditions in the Netze District cannot be drawn from the conditions in the rest of West Prussia.
+
+The extensive Notification Patent of September 28, 1772, "Regarding the Organization of the Judicial System,"[^32] introduced the improved Land Law of the Kingdom of Prussia from 1721 for the Netze District as well. Concerning the peasant class, the end of the fifth section of Appendix A of the patent states: "Just as serfdom shall cease in the royal demesne estates, so too will private owners do well to follow this royal example in abolishing the oppressive serfdom of their serfs, which has been detrimental to both the lords and the subjects." Although we should regard the demesne peasants of the Netze District as subjects rather than serfs, this provision is not without practical significance for those demesnes in the Netze District that were formed from noble estates, where the peasants were, in fact, partially serfs. For noble estates, serfdom was only abolished by the decree of November 8, 1773\.
+
+Rightly recognising that the application of a new law to older cases would not exactly promote the settlement of the very difficult conditions of the new part of the country, the Instruction of 21 September 1773[^33] ordered, contrary to the content of the above patent, that, since in the districts on the Netze nothing but Polish law had ever been in force, this law, namely the collection of the statutes and constitutions of Johannes Herburtus de Fulstein, was to be taken as the basis in legal disputes
 
 [^31]:  Knapp, a. a. O. Theil II S. 96\.
 
 [^32]:  Novum corpus constitutionum etc. Herausgegeben von der Berliner Akademie der Wissenschaften 1772, Nr. 49\.
 
 [^33]:  Nov. corp. 1773, Nr. 52 § 13 g.
+
+[p. 259]
+
+relating to the time before 28 September 1772, whereas the Landrecht and Roman law were to have subsidiary validity in cases where the special statutory laws were silent.[^34]
+
+It emerges from Herburt's collection that the rural dependants living under Polish law were all subjected, or rather serfs;[^35] but some laws point out that certain classes of the peasant occupants have to be judged by other law. Of an exceptional position for the domain peasants living under Polish law, who according to Knapp[^36] were free and not subjected, nothing is to be gathered from the laws.
+
+Immediately after the occupation of the Netze District the Prussian government turned its attention to the conditions of the peasants. Frederick the Great had exact "inventories" of the country drawn up, in which the peasant conditions of all the localities too received extensive illumination. We owe an insight into this material to Beheim-Schwarzbach;[^37] unfortunately nothing about the degree of personal freedom of the individual kinds of peasants emerges from his treatise, but we do obtain an idea of the conditions of dues and services[^38] of that time.[^39]
+
+The legislation of the Netze District, so far as it concerns the peasants, is of great interest and is to be examined here in detail, all the more because the significance of this older agrarian legislation is either far underestimated or entirely denied by most writers, whereas it nevertheless "forms the transition from the abolition of serfdom, as a kind of
 
 [^34]:  Joh. Herb. de Fulstein: Statuta regni Poloniae. Danzig und Warschau, 1693\.
 
@@ -800,11 +290,59 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^39]:  Vgl. die Angaben im nächsten Kapitel.
 
+[p. 260]
+
+slavery," to the "complete removal of every restriction of personal freedom."[^40]
+
+An ordinance which was to become of the greatest importance for the position of all the peasants of the Netze District appeared as early as 8 November 1773: "How the services as well as the subjects themselves are to be dealt with in East and West Prussia."[^41] This title was not quite aptly chosen, for the ordinance essentially contained provisions for the new territories, West Prussia and the Netze District.
+
+The first part of the ordinance laid down norms for the dissolution of the relation of subjection and for the amount of the release money.
+
+A subject not yet settled on a holding had to be set free if he had obtained a peasant holding elsewhere, or wished to study, or to take up a state post, or had been ill-treated, or if the lord of the manor could give him no employment sufficient for earning his livelihood; further a girl who married elsewhere, as well as "if a lord of the manor should allow himself to sell or give away a subject without the estate," which indeed had often happened in Polish times.
+
+The following could not demand release: criminals; such subjects as wished to take up a holding out of mere love of change, without thereby improving themselves, or whose holding would have been left unoccupied; further anyone who wished to establish himself elsewhere so long as vacant or waste farmsteads were still to be found in his home village; anyone who left only in order to become the subject of another lord again. Whoever had learned a trade at the expense of the manor had first to practise it for ten years for its benefit; nor did persons bound to compulsory domestic service need to be permitted to move away, any more than those against whom lawsuits were pending. Meisner has described the provision that only
+
 [^40]:  von Brüneck in Conrads Jahrb. f. Nationalök. u. Stat. N. F. Bd. XVI S. 364\.
 
 [^41]:  Nov. corp. 1773, Nr. 64\.
 
+[p. 261]
+
+those subjects need be set free who improved themselves by the change on their departure, and the passages of the law similar to it, as a kind of legislation for the protection of labour.[^42] Even if it was certainly the legislator's intention to achieve something in this sense, one must nevertheless say that such an effect could occur only with truly just-minded lords, whereas otherwise these provisions were only fitted to serve the lord as a handle for frustrating the departure of his subjects, and so for increasing his arbitrary power. With the modern concept of "protection of labour" such provisions can by no means be reconciled; but if one puts oneself into the spirit of that time, dominated by absolutism, one will nevertheless have to acknowledge that they were well meant.
+
+The release money amounted to 20 Thaler for a man, 10 Thaler for a woman, 6 Thaler for boys up to 14 years, 3 Thaler for girls up to 12 years. Older children the lordship need not let go; their release money was, as for man and woman, 20 and 10 Thaler respectively.
+
+Free of release money were girls who married peasants, subjects treated cruelly or unlawfully, and domain peasants who went to another Amt.
+
+It was particularly stressed that this provision concerning release money related only to the West Prussian domains, which was really a matter of course, since the King assumed that in East Prussia the release money of the domain peasants had long since been expressly abolished. Release was to be made as easy as possible for the subjects demanding it.
+
+The beginning of the second part of the law is formed by the provision "that the children of the subjects shall be bound to serve the manorial lordship in preference for five years for the wage fixed in the servants' ordinance."
+
+The second part of the ordinance was probably even more important than the first. For in it a legally fixed maximum, quite extraordinarily low for
+
 [^42]:  Zeitschrift d. Histor. Ges. f. d. Prov. Posen. Bd. VII S. 285\.
+
+[p. 262]
+
+the conditions there at that time, was laid down for the services of the Scharwerksbauern on all the domains of Prussia.
+
+Of the Scharwerksbauern, those with a full Hufe and larger holdings were to be obliged to work two days weekly in the summer half-year and one day monthly in winter, as required with team or by hand, the half-Hufners the same number of days by hand only, always with one person only and always on the same Vorwerk.
+
+The service was to last from sunrise to sunset, with pauses of half an hour for breakfast, a whole hour, or two hours for team services, for dinner, and on the longest days from mid-May to August also half an hour for the afternoon meal. In addition two corn carriages a year, not over ten miles distant, had to be performed, which was supervised by the Amt, and for which full-Hufners received 4 Thaler, half-Hufners 2 Thaler compensation.
+
+Where the services had hitherto been lighter, they naturally remained so. Fixing by Stück and Morgen was also recommended, under which mode the work was likewise not to claim more than 60 days a year.
+
+Other services which were retained unchanged were march and war services, post carriages, castle-building services, carriages for the deputat, firewood and mills.
+
+On the noble estates the lords of the manor were likewise, as far as possible, to come to terms with their Scharwerksbauern at the level given for the domains. Existing contracts could naturally not be deprived of their validity, but where there were no contracts, which was indeed extraordinarily often the case, they had to be concluded within a year with the assistance of a legally trained Justiziar, in which all services and counter-services were to be stated exactly.
+
+In lawsuits, after the lapse of a year, where no written contracts existed, it was to be assumed that the peasants were not bound to perform more services than were fixed as the maximum for the domains.
+
+[p. 263]
+
+The third part of the ordinance determined the authorities and courts competent for complaints.
+
+Knapp[^43] has understood this ordinance in a quite extraordinary way. That the provisions of the first part, which aim at the dissolution of the relation of subjection, extend almost all only to the noble subjects and not also to all the domain peasants of East and West Prussia, as Knapp assumes, follows in my opinion clearly from the fact alone that "subjects" are always spoken of in contrast to the "lord of the manor etc.," whereas in all passages which also relate to the domain peasants the expressions "Amt," "Domänenamt" or "officials"[^44] are expressly added. In the law itself too it is particularly stressed that those provisions concerning release money which relate to domain peasants refer only to the West Prussian[^45] and not the East Prussian domains. But even to these provisions hardly any importance, let alone a reactionary tendency, can be imputed, since a case will only seldom have occurred in which the official could have called upon a domain peasant for release money, which flowed into the royal treasuries. The subjected domain peasant of West Prussia, and nowhere will a basis be found for Knapp's view[^46] that
 
 [^43]:  Knapp a. a. O. Theil I S. 92 ff., Theil II S. 94 ff.
 
@@ -814,13 +352,49 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^46]:  Knapp a. ‘a. O. Theil I S. 92 ff.
 
+[p. 264]
+
+hitherto unsubjected peasants were also to fall under the law, had according to the ordinance to pay release money only if he moved to a noble manorial district or into a town. This may well have happened extremely seldom, since the domain peasants already in Polish times, and all the more after the carrying out of our ordinance, were incomparably better placed than the noble estate peasants, so that a reason for moving to a noble lordship is hardly conceivable, while settlement in the towns was at that time linked with great difficulties.
+
+The first part of the ordinance thus had essentially the highly laudable purpose of making it easier for the non-settled subjects to dissolve their relation of subjection, and even if some of the provisions, as stated above, were not suited to their purpose, an extraordinary restriction of the arbitrariness hitherto practised is nevertheless to be seen in the legal regulation of the release money alone.
+
+As already mentioned, at the beginning of the second part of the ordinance there stands the sentence "that the children of the subjects shall be bound to serve the manorial lordship in preference for five years for the wage fixed in the servants' ordinance."
+
+Knapp states[^47] that by this sentence "on the East Prussian domains, at least according to the law, subjection was simply restored, and indeed by the same King who had abolished the last remnant of it in the years 1763 and 1767." "The provincial authorities firmly believed that this ordinance had been obtained by a false representation of the conditions."
+
+"Yet the opinion that on the domains there were only free people was so strong that the domain administration simply did not apply that ordinance of 1773."
+
+Further,[^48] "the general conviction had formed that on the domains there were only entirely free people, who could move wherever they wished, and who on a change
+
 [^47]:  A. a. O. Theil II S. 94\.
 
 [^48]:  A. a. O. Theil I S. 93\.
 
+[p. 265]
+
+of their place of residence "had to have a certificate of departure given them only because of the canton arrangement." "The people no longer have any inkling that there is a hereditary subjection for them, and the slightest thought that they could be put back into this hated condition would make them downright insubordinate.""
+
+First it is to be replied to these statements that in the ordinance of 1773 the sentence concerning compulsory domestic service does not relate at all to the East Prussian domain peasants. Whoever reads the ordinance attentively as a whole and without preconceived opinion will have to concede to me that it is not to be seen why, while until then it contains, apart from the introduction, only provisions relating to the noble peasants and the subjected West Prussian domain peasants, precisely this sentence should suddenly, without a word pointing to it, also relate to the East Prussian domain peasants. In my opinion the sentence relates only to the noble peasants. It is quite unthinkable that in this ordinance, all of whose provisions in my conviction so clearly show the intention of benefiting the peasantry, a provision in contradiction to this should have wished to introduce compulsory domestic service anywhere where it did not exist.
+
+The best proof that my interpretation is the right one is however furnished by the fact that the authorities nowhere introduced compulsory domestic service where it did not already exist, and so held the same view of the ordinance as I set out above.
+
+May I be permitted here to digress somewhat from the actual theme and also to turn against Knapp's view cited above, that Frederick the Great, by abolishing compulsory domestic service in the domains of East Prussia, had removed the last remnants of subjection.
+
+Even if the abolition of release money had been pronounced for the domains of East Prussia, that essentially concerned only the non-settled peasants. The settled ones the Chambers will probably
+
+[p. 266]
+
+have hardly ever permitted departure, since they had to be glad if the holdings were occupied, and such permission was necessary. After all, even after the issue of the patent of 10 July 1819 the peasants always had to bind themselves by a corporal oath not to leave the holdings otherwise than by bodily death or an expressly consented sale, etc.; what is that if not a subjection, even if in a form that was meant to look like freedom? That the granting of real freedom to the settled peasants was not at all the intention of Frederick William I is also evident from the king's marginal notes quoted by Knapp:[^49] "Who is master, I or the peasants? I remain master, I can always do as I think fit (even after the abolition of serfdom). The peasants must do what I want; it is not as with a nobleman who stands before the Hofgericht, with the peasants who are not serfs." When in 1804 an official report says that the above provisions "may perhaps be explained by general police supervision[^50] and are in that respect not in contradiction with complete personal freedom," this is a distortion of the facts, of the truth of which the author of the report himself does not seem to have been convinced. Had it really been so, the Chamber too would have been under an obligation always to permit, on application, the departure of settled peasants, unless debts or similar impediments stood in the way. That this did not happen is evident from the content of several edicts which order the compulsory return of direct dependants of the Crown who had moved away without such certificates of departure. But return is surely not a punishment for neglecting a police notification of departure; it is a strict proof of the existing glebae adscriptio. I will cite only the "Renewed Edict against
+
 [^49]:  Ders. Theil II S. 6\.
 
 [^50]:  Ein Reskript vom 15\. März 1809 versucht sogar die ganze Erbunterthänigkeit auf diese Weise zu erklären: „Das Erbunterthänigkeitsverhältnis ist seiner Natur nach nie etwas anderes als eine polizeiliche Anordnung gewesen", was natürlich eine Entstellung der Thatsachen ist. Dantz: Die agrar. Gesetze des Preuß. Staates, Leipzig, 1886\. 4 Bände. Theil I S. 148\.
+
+[p. 267]
+
+the Running Away and Harbouring of Royal Immediate as well as Noble Subjects" de dato Berlin, 10 November 1763,[^51] which stems from the same year in which, according to Knapp, "the last remnant of hereditary subjection or manorial bondage" disappeared through the prohibition of compulsory domestic service on the East Prussian domains.[^52] It says there, among other things (point 3): "Should, however, anyone presume to harbour runaway immediate or noble subjects and servants, individual persons and whole families, when they are sought out and claimed by our officials (domain lessees) and by the lords of the manors or their former lordship, and even to further their flight, he shall bring back such deserters at his own cost, and if he is unable to do this, he shall be bound to pay without refusal to the owner or lord of the manor 150 Gulden Prussian for every male and 50 Gulden Prussian for every female person, and more according to the circumstances, and shall moreover .... be visited with a severe punishment pro publico." Are we really to believe that such penalties, and also the penalties of penal servitude and fortress labour threatened for assisting "people of low extraction," in so far as they concern domain peasants, were ordered "only because of the canton arrangement," and that the direct dependants of the Crown who were to be returned by force as "deserters" were "according to the general conviction wholly free people"?! There is surely no need of further proof that Knapp's statements concerning the "complete freedom" of the domain peasants are incorrect, and that these remained, as before, though in a milder form, subjects.
+
+The second part of the ordinance of 8 November 1773 proved an exceedingly great blessing for the domain peasants of the Netze District. One gets no idea of that, however, if one reads in Klebs:[^53] "with regard to the services and dues of the peasants, at least on the domains,
 
 [^51]:  Nov. corp. 1763, Nr. 79\.
 
@@ -828,15 +402,41 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^53]:  Klebs a. a. O. S. 40\.
 
+[p. 268]
+
+a 'certain' measure was fixed once and for all according to the varying size of the peasant farms." One must surely say that this measure of at most 60 days of work a year was for the Netze District not "a certain" one but an exceedingly small one, about a quarter of what, according to Klebs's own statements,[^54] the Polish Scharwerksbauern otherwise had as a rule to perform. There is no doubt that through these provisions, so exceedingly beneficial to the peasants, the foundation of the prosperity of the domain peasants of the Netze District was laid, and that they quickly became prosperous is proved by the fact that they were soon in a position to redeem their services by payment of rent, so that in 1806, when the Netze District was lost, almost all the Scharwerksbauern on the domains had been converted into rent-paying peasants.[^55]
+
+If we keep this fact in view, it becomes incomprehensible to us how Knapp could declare this whole ordinance to be a fraudulently obtained piece of work of the reaction. Only the preamble of the law could give any foothold for such a view. This preamble is, as stated in it, dictated by the king's anger over the frequent oppression of the peasants by the lordships on the one hand, and on the other over the growing refractoriness, non-performance of the services and dues owed, and restlessness of the peasants. The king says in it, among other things, "that he had indeed abolished the former serfdom on the domains, also those of West Prussia, but that thereby he had not released the formerly serf inhabitants from that subjection with which they were still bound to this or that domain estate and to which they belonged as glebae adscripti. He now abolished once more, both in respect of the domains and in general throughout East and West Prussia, all serfdom and slavery, but without releasing the subjects bound to each estate from all the subjection by which they belonged to the estates." (This is the wording of the official text, and not, as Knapp quotes it,[^56]
+
 [^54]:  A. a. O. S. 73\.
 
 [^55]:  Geh. St.-Archiv Rp. 87 A. Reg. Gen. Nr. 18 C. Bl. 36\.
 
 [^56]:  Knapp a. a. O. Theil II S. 94\.
 
+[p. 269]
+
+"therefore subjection remains, both on the domains and in general.") Here the king also abolished serfdom on the private estates. For West Prussia, and therefore also the Netze District, it was distinctly stated that serfdom was to cease, whereas in the year before the nobles had only been told that they would do well to follow the royal example in abolishing the hitherto all too harsh bondage of their serfs.
+
+After giving the above quotation, which does not agree with the text of the Collection of Laws, Knapp concludes: The redemption moneys and the compulsory domestic service, and thus the whole of hereditary subjection (!), had long since been abolished on the domains of East Prussia. The ordinance of 8 November 1773 introduced it anew for East Prussia, and for West Prussia for the first time at all. The ordinance was therefore regarded by the authorities as fraudulently obtained and was not applied.
+
+West Prussian subjection is to be discussed only in the next chapter; let us first take issue with the last sentence of Knapp's statements. That the ordinance did not go unheeded by the authorities is evident from the fact, which I have cited on the basis of official sources, that the services of the domain Scharwerksbauern of the Netze District were in fact regulated according to the provisions of the ordinance.[^57] These provisions, which form the core of the ordinance, Knapp does not mention with a single word, so that his account gives the impression that the ordinance had been issued only for the purpose of curtailing the personal freedom of the domain peasants. But I cannot at all concede that the words of the preamble, even if they are unclear in themselves, in connection with the whole tendency of the ordinance without more ado allow the interpretation which Knapp
+
 [^57]:  Außerdem findet sich in Amelang: Neues Archiv für Gesetzgebung Bd. I S. 214 die Angabe, das Obertribunal habe sich stets in westpreuß. Sachen nach der Berordnung vom 8\. November 1773 gerichtet.
 
+[p. 270]
+
+gives them. The best proof that my view of the ordinance set out above is the right one seems to me to lie in the fact that the authorities of the time understood it in the same sense. For the circumstance that the authorities nowhere newly introduced redemption money and compulsory domestic service is surely far more naturally explained by their simply not reading such provisions out of the ordinance than by their having held the ordinance to be fraudulently obtained and therefore not carrying it out; an authority of Frederick the Great in that time would hardly have ventured anything of the kind.
+
+The understanding of some sentences of the ordinance in Knapp's sense did in fact occur, though thirty years later. From Knapp's statements it almost seems as if it were a case of deliberate misunderstanding. The result of the official treatment was the ordinance of 29 December 1804,[^58] which states that the provisions of 1719, 1723 and 1763, etc. were valid, "although in later legal prescriptions there occur provisions from which it might with some semblance be doubted whether that abolition was to remain in force hereafter." This is not an "abolition of the ordinance of 8 November 1773," but an explanation of the few unclear sentences of it, probably intended for those who might maliciously have wished to derive from them some disadvantage for the domain peasants, the expression "that it might with some semblance be doubted" corresponding fully to the facts. When the ordinance of 1804 also states that all serfdom and hereditary subjection or manorial bondage had been abolished in East Prussia and Lithuania by the older provisions, that is an exaggeration. As such consequences that had fallen away it names the compulsion to domestic service, the influencing of removal to noble estates, and the redemption money. When exactly the redemption money, apart from that for subject girls who married, was abolished on the Prussian domains I have not succeeded in establishing. Knapp
+
 [^58]:  Amelang a. a. O. Bd. IV S. 133—135. Vgl. Knapp a. a. O. Theil II S. 95\. Dantz a. a. O. Bd. I S. 45\.
+
+[p. 271]
+
+passes over this question in silence. The ordinance of 29 December 1804 then also abolishes all the other consequences of subjection not named here, under which, in view of the vagueness of that concept at the time, a very great deal, but also very little, could in the end have been understood. Only as a result of the edict of 9 October 1807 was subjection in fact done away with altogether. For as long as the right of the lordship or of the officials still existed and was exercised, to be able to compel every subject after the completion of his twenty-fourth year to accept a service-bound holding in the village, further the right to influence the succession,[^59] further the right to intervene in the alienation and mortgaging or permanent encumbrance[^60] of the holdings, further the right of objection to intended alterations of the holdings, and the right to levy concession moneys on trades,[^61] there did not in fact exist complete personal freedom of the peasants on the domains. Subjection, then, though in a much weakened form, existed on all Prussian domains right into this century. In the ordinances of that time too the domain peasants continue, as before, to be designated as subjects.
+
+Moreover, the ordinance of 29 December 1804 is of slight importance and was not even included in the collection of the laws of the state (novum corpus).[^62] A cabinet order of 28 October 1807[^63] abolishes subjection on all domains by analogy with the ordinance of 29 December 1804. From 1 June 1808 neither manorial bondage
 
 [^59]:  Ausgeübt später noch in der Deklaration vom 25\. März 1790\.
 
@@ -848,6 +448,14 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^63]:  Rabe: Gesetzsammlung. Bd. IX S. 88\. Dantz a. a. O. Bd. I S. 47\.
 
+[p. 272]
+
+nor the obligations arising directly from it are any longer to be applied. But it was only on 24 October 1810 that the provisions of the rescript of 8 April 1809 were generalised, in which it is stated what in fact was abolished with hereditary subjection,[^64] among other things; only by this was the restriction of the right of inheritance, as the last remnant of hereditary subjection, in fact removed on the domains. By no means, however, does the wording of the ordinance of 29 December 1804 make on me the impression of a "considerate regard for Frederick the Great."[^65] There was also absolutely no reason for such regard, for the ordinance of 8 November 1773 can confidently take its place beside the best laws of the great king. It appears to have been occasioned by paternal solicitude, and even if some sentences are somewhat unclear and a few others contain provisions not very much to the purpose, its intention and its effect, as set out above, were nevertheless quite excellent.
+
+The second law of that period, a cabinet order of 20 February 1777, gave all domain peasants who did not yet possess their farms as property the assurance that the holdings would not be taken from their children after their death. This assurance was meant to help encourage the farmers to diligence and in particular also to improvements.
+
+The Declaration of 5 September 1777[^66] prescribed that the punishment and execution against domain peasants who were lax in their service or in arrears with rent must on no account be left to the officials (lessees), but, after they had been reported by the latter, was to be fixed and carried out by the Justice Office. Punishment might henceforth be inflicted only by the Spanish cloak[^67]
+
 [^64]:  Dantz a. a. O. Bd. I S. 158 ff. und Knapp a. a. O. Theil II S. 175\.
 
 [^65]:  Knapp a. a. O. Theil I S. 96\.
@@ -856,23 +464,67 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^67]:  „Den spanischen Mantel tragen müssen" ist eine Leibesstrafe, da der, so sie aussteht, einen tiefen und schweren Zober tragen muß, durch dessen Boden er den Kopf steckt. Vgl. Grimms Wörterbuch der deutschen Sprache.
 
+[p. 273]
+
+or imprisonment, but no longer by the use of the grid, which was injurious to health.[^68] The officials and their servants were also forbidden, on pain of the wheelbarrow and of fortress detention, to beat the subjects. The Departmental Councillors were to question the subjects on their official journeys and to report every contravention.
+
+The latter, however, was hardly to be expected, since the higher state officials themselves seem at that time not to have taken the treatment of the peasants so very seriously. For in five Cabinet orders[^69] (of 5 September 1777, 22 November 1787, 3 July 1788, 29 September 1789 and 11 January 1790), concerning abuses in the matter of relay-teams (Vorspann) and the restriction of it, complaint is made again and again that the servants of the holders of relay passes — these were for the most part higher officials and military men — maltreated the peasants with whips and sticks, demanded more horses than they were entitled to claim, enforced their supply by violence, and so on. Finally the peasants are permitted simply to refuse the relay to such persons, "who carried with them servants with sticks and whips for beating men and cattle".
+
+Here one sees, then, what the view of the human dignity of the peasant class amounted to. How can such facts be reconciled with the phrase that the general conviction, and especially that of the Prussian authorities, had estimated the domain peasants, before 1773 as after, to be free men.
+
+By a "Reglement" of 54 paragraphs of 17 January 1780,[^70] together with the rescripts relating to it of 14 March 1780, 23 October 1780 and 18 April 1793, the conduct of
+
 [^68]:  Ich konnte nicht feststellen, ob die Strafe des „Rostes" wirklich damals noch durch Rösten auf einem Feuer erfolgte, oder ob, was wohl wahrscheinlicher ist, Rost hier gleich Gitterwerk, Sparrenwerk anzunehmen ist, vielleicht eine Art Lattenarrest.
 
 [^69]:  Nov. corp. 1777 Nr. 38, 1787 Nr. 104, 1788 Nr. 40, 1789 Nr. 62, 1790 Nr. 3\.
 
 [^70]:  Nov. corp. 1780 Nr. 2, Nr. 11, Nr. 26 und Geh. St.-Arch. R. 87 A. Reg. Gen. Nr. 18 D. Bl. 23\.
 
+[p. 274]
+
+lawsuits between lordship and subjects was brought into regular channels. The particular aim here was to make the suits short, whereby money and time were saved to the countryman. Those judicial officials who brought about settlements were to receive a premium, which was to be paid half by each of the parties.
+
+One sees that the abolition of the serfdom of the private peasants pronounced in the Ordinance of 8 November 1773 was taken in complete earnest,[^71] and as the most important sign of this the reopening of the course of law, even for the hitherto serf peasants, to whom it had been closed for many centuries, is to be welcomed. May the Polish peasants never forget that they owe Prussia thanks for all this.
+
+To protect the peasants, who had now again become capable of suing their lordship, from the influence of the pettifogging consultants who drove them into lawsuits out of their own greed for gain, severe punishment of these men "if they incited the common people" was ordered by the Cabinet order of 7 September 1780. "To prevent relapses", such legal consultants as could not prove that they were in a position to earn their bread in another way were to be put, so far as they were fit for military service, into the Kowalewski regiment, otherwise into the workhouses!! This is certainly a measure of force, quite characteristic of Frederick the Great.
+
+The Cabinet order of 11 September 1784[^72] commanded a revision of all Urbarien in the country, whereby the services as well as the cash dues and all other obligations of the subjects were to be regulated and fixed to a definite measure. This prescription, however, on account of the great difficulties that prevailed, was carried out only in part, and always on the estates where disputes happened to prevail.
+
+The "protection of peasants" was introduced in 1789 into the Netze District by an order of the General Directory; the date is not given in
+
 [^71]:  Vgl. das im Kap. IV Angeführte.
 
 [^72]:  Geh. St. Arch. R. 87 A. Reg. Gen. Nr. 18 D. Bl. 24\. („Zu finden in den Kammer-Deputations-Akten.")
+
+[p. 275]
+
+the records.[^73] By it, that is, the Ordinance of 12 August 1749, by which all landowners were forbidden, on pain of a fine of 100 Thlr., to let a peasant or Kossäth holding lapse (lie waste) or to draw it into the demesne farm, was also published in the Netze District. This was all the more desirable because at that time not only many holdings but even some whole localities lay waste, so that there was a great interest in not letting still more peasant holdings lapse.[^74] "There were at that time places which indeed bore names, had arable land and contained houses, but there were no longer any people who lived there and tilled the land here. They had died out or run away, had left field and house, garden and stables empty, and had made for the open. No new replacement had been found; the land that belonged to the deserted holding lay wild and waste. The lordship hardly desired these desolate places; it would only have needed still more labour to make the overgrown soil in some measure arable again. The neighbours too were not eager for this doubtful acquisition; they would only have had so much the more work and burden; for often they had hardly time enough themselves to plough and work their own clod. So these holdings remained empty, or, as the current expression was at that time, they remained "waste", indeed their names are in part unknown today." According to Beheim-Schwarzbach, about 15 whole villages and demesne farms and 43 peasant holdings in the open country and 457 holdings in the so-called towns lay waste.
+
+From the above description of the conditions it follows that the lords of the manor in fact for the most part had no interest in the lapsing of the peasant holdings. The resistance of the lords of the manor to a re-occupation of those farms, ruined by the perpetual disturbances of the Polish realm, is explained rather in the first place by the great costs bound up with such a re-occupation. One must consider that the lord of the manor
 
 [^73]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 D. Bl. 25\.
 
 [^74]:  Beheim-Schwarzbach, a. a. O. in der Zeitschr. d. Hist. Ges. f. d. Prov. Posen. Bd. VII S. 197 ff.
 
+[p. 276]
+
+in re-occupying the holdings had as a rule to equip the whole farm at his own expense with cattle, buildings and farm implements, often even to supply the incoming farmers with all furniture and household utensils down to the spoon. These were, given the difficulty of the work that awaited them on the neglected holdings, to be had only with great difficulty or not at all. Such a re-occupation was not at all so easy as the Knapp school seems to imagine, which always lays all the blame for the lapsing of peasant holdings on the wicked lord of the manor, who was supposed to have an interest in getting rid of the peasants. Where there was so much uncultivated land suitable for arable, as in the German East still in the middle of this century,[^75] such an interest could really not be a general one. The lord of the manor might well have an interest in appropriating the land brought into cultivation by peasants and in assigning the peasant new land, which is commonly called translocating, but in the existence of the peasant estate itself the body of the lords of the manor had the greatest interest, even though cases naturally occurred where the interest of individual lords of the manor could be furthered by Bauernlegen (the clearing of peasants). That, however, is to be assumed only where the peasants were cleared because the lords of the manor wanted to take the fields into their own management. For what reason, however, a lord of the manor should have driven off a peasant, although he neither wished to draw in his fields nor possessed the economic means to be able to do so, is completely inexplicable. Nevertheless we read in Knapp:[^76] "the broadest use seems to have been made of the right to depose the farmers at will", which he infers from the fact that in the year 1824 the General Commission found 1161 peasant holdings unoccupied.
+
+That such new settlement of peasants on uncultivated or overgrown soil was very difficult and bound up with enormous costs, without guaranteeing a corresponding success, can be seen from the fact alone that even a part of the peasant colonies established at
+
 [^75]:  In Form von unkultivirtem Boden, Unland, Hutung, Wald, Heide, Brüchen u. s. w.
 
 [^76]:  Knapp a. a. O. Theil I S. 250\.
+
+[p. 277]
+
+great cost by the Prussian kings has, in spite of the state subsidies, perished completely again.[^77]
+
+If, then, the lords of the manor in general had no interest in the lapsing of the peasant holdings, but rather in their continuing to exist, insufficient support or oppression of the peasants may nevertheless often have had the unintended result that the peasants left their holdings and went off and away, especially as those who had no claims whatever to ownership of the land and inventory could by no means possess that love of the clod which is so characteristic of the peasant proprietor. But for that very reason the cause of the absconding will probably have been to be sought just as often in the peasants themselves. An electoral edict of 1575[^78] says on this: "Nor is it to be left out of account that many a peasant and Kossäth, when they have, and for the most part wantonly, plunged themselves into debt, secretly turn their movable property, cattle, and also grain into money, or at any rate convey it in the dead of night to another place or jurisdiction, and thereafter steal away secretly and leave the houses and farms standing, whereby he who has served them with his own loses his own, as we ourselves the Schoss, and the Junkers too their rents and services."
+
+The renewed Servants' Ordinance of 3 December 1644[^79] says the same in a section headed "On the running away of the peasants"; they are seriously forbidden to leave houses and farms standing and to flee.
+
+The circumstance that the peasant's property could so easily be separated from the landholding, and that the stealing and selling of the lord's cattle and stock brought in considerably more and more easily earned money than the working of the holding and of the lord's field, may well
 
 [^77]:  Klebs a. a. O. S. 64\. Beheim-Schwarzbach: Hohenzollernsche Kolonisationen, Berlin 1874, u. a.
 
@@ -880,17 +532,81 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^79]:  Mylius a. a. O. Theil V, Abschn. 3\. Kap. 1\. S. 35—55.
 
+[p. 278]
+
+really have induced many a peasant to run away in the manner described above, even though it is also established that many a peasant has been driven out by the lords of the manor too.
+
+A further General rescript, issued by the Grand Chancellor and the General Directory on 26 March 1790, provided: if a lord of the manor bought a Lehnschulzen farm or another hereditary peasant estate, he must settle it otherwise on hereditary tenure and might not have it worked by leaseholders. On the other hand he was to be free to bind the new farmer to services in kind and also to dismember the farm into several peasant estates. Even if this rescript most probably relates to an individual case and therefore possesses no importance, one can nevertheless gather from it that in Prussia at that time, in the endeavours directed to the preservation of the peasant estate, one still started solely from the point of view that the largest possible population was to be striven for, whereas one still had no understanding of the importance of the size of the peasant holdings, of the lasting prosperity of the occupiers and of the stability of the conditions of tenure. It is in any case regrettable that the state government gave in principle the permission to break up the large Lehnschulzen farms, especially as these were among the few large peasant holdings which formed a transitional stage to the larger estates and demesne farms of the nobles.
+
+The last important law of that epoch is the "Declaration on the inheritance of the peasant farms in the domain offices of 25 March 1790.[^80] Its principal provisions are:
+
+All male children, and female children who are betrothed or married, are entitled to succeed. Which child is to receive the farm the office determines according to the ability and means of the claimants. If the choice is difficult, any wish of the deceased father may be taken into account, or lot decides.
+
+For minor children the widow administers the holding, for orphans a guardian appointed by the office, until the growing up
+
 [^80]:  Nov. corp. 1790 Nr. 19\.
+
+[p. 279]
+
+of the youngest child. Then one child, at the choice of the office, takes over the farm and pays a retirement allowance (Ausgedinge) to the widow.
+
+If there are no children, the widow inherits; if there is no widow either, brothers and sisters inherit the farm. If there are none of these either, the farm reverts to the office without regard to collateral relatives.
+
+The heir takes over the farm with all appurtenances, without having to pay out anything for it to the other heirs and without taking over the debts of the previous holder; he need only maintain brothers and sisters not yet brought up.
+
+If there is property besides the farm and appurtenances, it is divided. The heir may take over the surplus inventory at a low valuation, or it is sold by auction and the proceeds divided among all the children.
+
+The farm may never be encumbered with debt.
+
+The domain peasants received letters of acceptance (Annehmungsbriefe) corresponding to the content of this Declaration, in which, however, it was also stated[^81] that they were in the usufruct of their farms for an indefinite time only so long as they duly performed their duty, and so long as no changes were necessary with their Prästanda and their farms. If accordingly the factual state did not entirely agree with what was lawful, yet the assurances given to the peasants by the ordinance as a matter of law could by no means have suffered any diminution thereby, even if it should have been the intention of the administrative authorities.
+
+Later sources of law since 1794 are Part I, Title 21 and Part II, Title 7 of the General Land Law, so far as these are not restricted by provincial statutes in accordance with the Publication Patents of 5 February 1794 and 11 April 1803. The provisions of the General Land Law are almost throughout built upon those of the Ordinance of 6 November 1773, as well as an ordinance for Silesia of 8 December 1748.[^82]
+
+---
 
 [^81]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 D. Bl. 26\.
 
 [^82]:  v. Brünneck, a. a. O. S. 360\.
 
+[p. 280]
+
+# **Chapter III.** {#chapter-iii.}
+
+About the Personal and Service Obligations of the Peasants in the Netze District.
+
+In order to provide a better understanding of the peasant conditions, I will briefly mention what can be gleaned from the records and literature regarding them, aside from the legislation that has already been discussed.
+
+Let us first turn our attention to the domain peasants.
+
+There were all the classes of peasant owners mentioned in the first chapter in the domains of the Netze district, except for serfs. Regarding the peasant landowners, little is evident from the sources. It is likely that their ownership and living conditions were considered so good that they were not taken into consideration when discussing legislation aimed at improving the status of the peasant class. Therefore, it seems unjustified to label them as "non-peasants" in a way that Knapp[^83] and others do with the Lehnschulzen and Kölmer. While they may stand out due to their independence and good circumstances and, in that sense, are far above the Scharwerk peasants, this is only an indication that even in times of the most unrestricted manorial arbitrariness, the landlords still had enough respect for the good rights of such privileged peasants to leave them almost without exception untouched. Even if, for this reason, the difference between them and the other peasants may have significantly increased over time, it is not evident to me how this would mean they lost their peasant status, or should one say they were not nobles, but because they were well off, they cannot have been peasants?
+
+The emphyteutic tenants, and the lessees too, always had written contracts on the domains. In the event of alienation they were liable for the laudemium fixed in the laws[^84] at double the amount of the annual canon.
+
 [^83]:  Knapp. a. a. O. Theil I S. 14—15.
 
 [^84]:  Verbessertes Preuß. Landrecht von 1721\. Theil II Lit. IV Tit. IX Art. 3 § 3\.
 
+[p. 281]
+
+They might no more burden the emphyteutic holdings beyond their period of tenure with real burdens than the lessees might burden theirs, and if they remained in arrears with their canon for three years they could be evicted without further ado. They had to keep the holdings in good condition and, when the right of use expired, to return them as they had received them. In the contracts the later continuation of the agreement was often assured against payment of double the annual canon. The usual duration of the emphyteusis on the domains of the Netze District was 40 to 60 years. This form of tenure was very common on the domains. According to the provisions of the contracts it resembled more the hereditary-rent tenure or more the tenure of the lessees.
+
+The Holländer privileges cited in Beheim-Schwarzbach[^85] all date from the seventeenth and eighteenth centuries. Whereas the colonists who are always called "Hauländer" in the files, especially in the South Prussian opinions, are for the most part described as emphyteutic tenants, Beheim-Schwarzbach gives nothing about the duration of the tenure, so that I should be inclined to reckon these "Holländer" of the Netze District among the hereditary-rent tenants.
+
+In 1786 the lessees were very numerous on the domains of the Netze District. In 1786 there were counted in the four districts of the Netze District (Krone, Camin, Inowrazlaw and Bromberg) 1286 owners in property and emphyteutic owners, 1300 leasehold and tenant peasants, and 1409 "subjects in the proper sense of the word", altogether therefore 3995 domain peasants.
+
+In the course of the Prussian period most of the lessees and subjects had been provided with the restricted right of inheritance by letters of acceptance (Annehmungsbriefe) issued to them on the basis of the ordinance of 25 March 1790, or had entered the hereditary-lease or emphyteutic tenure, so that by 1806 there were only a few lessees left on the domains of the Netze District. In the letters of acceptance granted at that time all the dues
+
 [^85]:  Beh.-Schwarzbach a. a. O. Bd. VIII. S. 121—153 u. 186, 187\.
+
+[p. 282]
+
+were recorded, and statements were made as to whom the buildings, the farm stock and the inventory belonged, which mattered in the case of inheritance. They further contained the right of renting heath land,[^86] but nothing of rights to wood, grazing and other pasture, which were regulated by local custom.
+
+Already in Polish times the services of all domain peasants had been fixed in the so-called Lustrations, so that even those Scharwerksbauern for an indefinite term, here called "subjects in the proper sense", who possessed no written contracts, were far better situated than the noble peasants, the more so as they found protection in the courts against any arbitrary increase of the burdens.
+
+The dues of these domain peasants in earlier times were almost solely services. Their measure was reduced by the ordinance of 8 November 1773 to an extraordinarily low maximum, whereby the prosperity of the domain Scharwerksbauern has greatly risen. Most of them, still in the course of the first Prussian period of possession, converted their Scharwerk relation into a relation of money rent, so that peasant services were a rarity on the domains of the Netze District in 1806.[^87]
+
+Domain peasants received remissions in cases of misfortune according to the statutory provisions,[^88] that is, for the time for which the sovereign remitted the taxes, the manorial burdens were remitted by half. Holders liable to rent who were not subject had no claim to such a remission.
 
 [^86]:  Das Wort „Heideeinmiethung" findet sich nicht in Grimms Wörterbuch der deutschen Sprache; da Holzservituten noch außer derselben stets angeführt werden, nehme ich an, daß das Heideeinmiethungsrecht kein Recht auf Holz, sondern das Recht war, im Walde zu weiden, zumal nach Grimm das Geld, welches für Waldweide bezahlt wird, iu vielen Gegenden „Heidengeld" genannt wird.
 
@@ -898,19 +614,51 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^88]:  Allg. Landrecht, Theil II Tit. VII § 488 u. 489\.
 
+[p. 283]
+
+Knapp has asserted that in West Prussia there were no hereditarily subject domain peasants at all. He says:[^89] "In West Prussia, when this part of the country was occupied, no hereditary subjection was found on the domains. Whether it had not developed at all, or whether it had already been done away with in Polish times, does not appear from our sources, but the first assumption is the more probable." These sources of Knapp's consist[^90] of a report of the President von Auerswald at Marienwerder of the year 1798, in which it is stated "that in West Prussia and in the Netze District since the reoccupation of the province no case had occurred of special rights over the person or the property of a domain resident as a glebae adscriptus. Nor before the occupation was any example known of a lytrum having been granted to the starostes for the issuing of a certificate of departure. Only in Kujawia, the southernmost tip of the Netze District, where the domains are constituted of noble estates, is there found some trace of glebae adscriptio in Polish times. But since the occupation all residents on the domains have been treated without distinction as free people; in cases of sale, removal and inheritance or otherwise no one has been called upon in respect of hereditary subjection or glebae adscriptio, nor have the children of the residents of the domain offices been forced into service or their departure prevented."
+
+It seems to me that President von Auerswald, the author of this report, understood by the concept glebae adscriptio the same as is commonly designated today by the expression serfdom, and knows no other degree of personal unfreedom at all. "Special rights over the person or the property" are surely marks of serfdom, not of mere subjection.[^91] "The serf cannot acquire property for himself", so the lord has special rights over his property. "The serf can be alienated like a thing", so the lord has special rights
+
 [^89]:  Knapp a. a. O. Theil I S. 93\.
 
 [^90]:  Ebenda, Theil II S. 96\.
 
 [^91]:  Ebenda, Theil I S. 25\.
 
+[p. 284]
+
+over his person. That such a serfdom did not prevail on the Polish domains is quite correct; but it is false that only in Kujawia, where the domains were constituted of noble estates, a trace of glebae adscriptio is found in Polish times; for not only is there a trace of glebae adscriptio on the noble estates of Great Poland, but the peasants there were serfs in the fullest sense of the word.
+
+If one keeps this sense of v. Auerswald's statements in view, it also becomes perfectly intelligible what he means by saying that in "cases of sale, removal and inheritance no one has been called upon in respect of glebae adscriptio". That is to say, in cases of sale etc. no one has asserted "special rights over the person or the property" of the subjects by reason of serfdom.
+
+May I be permitted to dwell a moment longer on the concept of "improper serfdom" as Knapp defines it. Knapp[^92] says: the cases of true serfdom were only quite isolated. The condition of improper "serfdom", so frequent on Prussian territory, was something quite different, namely the combination of manorial subjection with non-hereditary lassitic right of tenure in respect of the land, whether the tenure was for life or subject to arbitrary notice. In this sense the word is used in particular by the Prussian kings when they wanted to abolish serfdom.
+
+That does not seem to me to be the correct conception of the term. At the beginning of the reform efforts the Prussian kings do not think at all of abolishing serfdom in this sense, that is, to put it shortly, all "manorial subjection and non-heritability". Frederick William I wants to abolish serfdom and put everything on the Mark footing. This Mark footing consists in this,[^93] that the "subjects" are indeed "free people"
+
 [^92]:  Ebenda, Theil I S. 25—28.
 
 [^93]:  Ebenda, Theil II S. 8\.
 
+[p. 285]
+
+but perform compulsory service as domestic servants, pay redemption money when they marry into a foreign jurisdiction, and in part have no right of inheritance either. That corresponds entirely to the condition which Knapp designates "improper serfdom". So the king must have understood something else by serfdom.
+
+In my opinion the Prussian kings never had the intention, at least not until the death of Frederick the Great, of making really free men, in our sense, out of the domain peasants. Even if the name "free peasant farmers", as the edict of 10 July 1719 already used it, sounds very fine, by it the kings meant people who were compelled to swear a corporal oath not to leave their holdings otherwise than by death,[^94] who for the sale of their property had to have the express consent of the Chamber, which was by no means obliged to grant it, who might not let their children leave without the Chamber's consent, who had to hand over without fail for compulsory domestic service those of their children whom they did not need in their own farm, and who were subject to many other restrictions. This condition we are accustomed to designate as subjection, bondage to the soil or glebae adscriptio. Frederick the Great's aim was to mitigate the hardships of this subjection. But serfdom in Prussia too must have contained still harsher restrictions of personal freedom.
+
+This worse condition seems to me to lie especially in the fact that arbitrarily increased Scharwerk and higher rent could be imposed on the serf, which I infer, among other things, from the remark of the Königsberg Chamber:[^95] "Emancipated peasants will hardly let more Scharwerk or higher rent be imposed on them." I regard the service obligation of the serf, since the services were imposed and increased on him arbitrarily, independently of the size and yield of his land, and could therefore also exceed its yield, as a more personal burden, whereas with the subjects, where every arbitrariness in
+
 [^94]:  Edikt v. 10\. Juli 1719\.
 
 [^95]:  Knapp, a. a. O. Theil II S. 6 (No. 8).
+
+[p. 286]
+
+this respect was excluded, it takes on the character of a real burden, that is, one lying on the land, not on the person of the peasant.
+
+Whether the cases in which rights over the person or property were asserted in Prussia really permit the inference of "only a serfdom actually carried out, not one legally existing"[^96] I will leave undecided; I refer to the remarks of von Brünneck in Conrad's "Jahrbücher".[^97] According to these, not only the Polish and other Slavonic peasants but also the old Prussian ones were serfs. Only in 1773, by the ordinance of 8 November, were the lords of the manor forbidden to alienate them without the estates to which they belonged.
+
+That redemption money continued to be levied on departing subjects of the domains after 1719 as well follows from the fact that it was abolished in 1723 for daughters who married.[^98] When it was abolished for the other subjects Knapp passes over in complete silence. He says only:[^99] in the patent of 1723 just mentioned "an approach to the condition of freedom" had been seen. With that, for him, the whole question of the abolition of redemption money is settled. Yet ransom money had in fact to be paid by all subjects of the domain offices who left the office. This ransom money was regarded as a kind of compensation for the jurisdiction, as appears from several edicts in Mylius. So on the domains too it did not accrue to the official but flowed into the domain-office treasuries of the Chambers. The officials (lessees) therefore had little interest in its collection. In 1709[^100] complaint was made in a "circular ordinance to the officials concerning the redemption moneys of the domain-office subjects" that, because of the officials' lack of interest, "many subjects' children have settled elsewhere without ransom, and also on the death of their parents
 
 [^96]:  Ebenda, Theil I S. 25 unten.
 
@@ -922,9 +670,47 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^100]:  Mylius a. a. O. No. 10\.
 
+[p. 287]
+
+moreover deprived of their inheritance, without the official having considered that such persons must first pay the redemption money, and since this revenue is held to be necessary, it can properly be rendered without burdening the subjects." Officials and village magistrates were made responsible, on pain of penalty, for reporting to the Chamber at once whenever an unmarried person was about to settle or marry outside the place, so that the Chamber might, on the official's report, "determine" the redemption money. Its amount, then, was fixed by the Chamber. In the case of inheritances going elsewhere, the redemption money still owing was to be deducted together with the Abschoß. In all probability the redemption money was, in spite of this ordinance, very frequently not collected; for apart from cases where subjects' daughters married away, or where inheritances had to be handed over, which were bound to become known officially, it may often have been impossible to trace a subject's son who had suddenly moved away without giving notice, and so on, in an age without telegraphs and railways. Since, despite a careful search through the collections of laws, I have not been able to discover any ordinance that abolishes the release money on the domains of East Prussia, but the ordinance of 8 November states that "in East Prussia on the domains all release moneys have long since been abolished," I should like to put forward the conjecture that the release moneys on the domains of East Prussia, and probably later also in West Prussia, although they existed in law, were, owing to the lack of interest on the part of the officials (the domain lessees), only seldom or never collected, so that the institution fell into abeyance of its own accord.
+
+We come now to the question of compulsory service as domestic servants. Compulsory service as servants is an institution that cannot be accepted in general as a specific mark of subjection, since it is found, for example, in Anhalt too, where the peasants were wholly free in their persons; for Prussia, however, this obligation must in fact be regarded as an outgrowth of subjection, since only the children of subjects, not those of free peasants, are subject to it. Compulsory service as servants developed, as mentioned, even in districts with none but free inhabitants
+
+[p. 288]
+
+as a natural consequence of country life. It is still quite usual in the East today that the children of peasants who are not needed on their father's holding, and only such were anywhere liable to compulsory service as servants, hire themselves out as servants on the manorial farms, and in those times, when the lord's household staff was far more numerous than now, this was of course all the more a matter of course and all the more obvious. There was compulsion only in so far as the persons concerned were not free to choose any master they pleased, but had first, for a fixed number of years, to go as servants to the lordship of their own place, if it demanded it, and in so far as the decision whether a child was indispensable to its parents lay for the most part, no doubt, with the lordship. A disadvantage for the persons concerned was bound up with this compulsion only where they had to go to a harsh and bad master. The fact that the lord decided may have been the cause of a peasant's being deprived here and there even of the labour that was really necessary to him; in general, however, this is hardly to be assumed, since the lordship, by making the peasant incapable of rendering his prestations, would have been harming itself. A further restriction lay in the fact that everyone was compelled by this service to become, at least for a time, a farmer by occupation, unless the lordship allowed him to learn a trade or the like; only one who wished to study had to be let go by the lord. Compulsory service as servants is therefore characterised, in general, as the legal fixing of a condition that very often existed already and was quite natural for the time, which, though not as a rule, could yet sometimes produce disadvantages. It corresponds entirely to the spirit of the legislation of earlier centuries, and I can see in this institution, in general, no inclination to oppress the peasantry, but only an intervention by the State in private economic relations, such as we now hold to be unjustified, especially since it involved a restriction of personal liberty not in favour of the community as a whole, but in favour of individuals.
+
+[p. 289]
+
+Knapp[^101] characterises compulsory service as servants chiefly by picking out and putting together the worst and most characteristic passages from the polemical pamphlets of that time, which naturally throw light only on the dark sides of the institution and say nothing of all the good in it. He does admit that the servants sometimes leave their service with tears in their eyes, but the general picture that one gets from reading his exposition is this: "The population on the knightly estates is so small because the lord, when he needs servants, knows how to drive out the desire to marry." As if the lord had not himself had the greatest interest in the increase of his subjects.
+
+But let us hear more: "In compulsory service a wage is indeed customary, but it is so small that for a maidservant it often amounts to only 3 Thlr. 8 Gr. for the whole year; out of this the maid must first provide herself with shoes, of which she wears out at least two pairs (!!); a pair costs one Thaler; where is the money for her other needs to come from? She is driven to unfaithfulness and unchastity."
+
+Anyone who wishes to be informed about the wage conditions of rural servants need only look up the old Prussian and Mark Brandenburg etc. servants' ordinances. He will see that the servants, besides the money wage fixed by law, received large wages in kind, and, despite repeated legal prohibition, obtained the best pieces of arable as service land, and so on. Naturally the farm labourers, and as such we have to regard the greater part of the servants, received their wages chiefly in natura, as board, clothing, grain, use of land and the like, a fact that one cannot well overlook if one wants to speak of the level of servants' wages.
+
+Moreover, there is no seeing why the maid must provide herself with two pairs of shoes a year. Only one who does not know the rural conditions of the East at all can believe such a thing. For whoever knows that the maids in the country there, even nowadays, go for the greater part of the year
+
 [^101]:  Knapp a. a. O. Theil I S. 67\.
 
+[p. 290]
+
+barefoot or in wooden clogs, and that in some districts they still walk on Sundays to the village church with their shoes in their hands, putting them on only on arrival, and the like, will find the assertion just as unintelligible as the one that the maids, in order to increase their income, were driven to unfaithfulness and unchastity.
+
+In describing the conditions of service in Upper Silesia one reads in Knapp:[^102] a horse cost ten ducats and more, but a farmhand or a maid nothing but the words: "You must go to the manor!" The most irresponsible thing about it, however, was etc. .
+
+How often has a recruit in the German Army not been told, in riding instruction, that he should break his bones quietly, provided only that the horse remains unhurt. The replacement of a horse costs the State 1000 marks, that of the recruit a written slip of paper! What would be said if a scholarly work on the German army wanted to characterise the conditions of recruits by such a statement?
+
+Further, the board of vegetable food, which in Upper Silesia was given almost the whole year through, is likewise adduced as a mark of the usual bad treatment of servants, without any consideration that such a manner of feeding fully corresponded to the standard of living of that region in that time, when even today it is still so low that, as an old peasant living in good circumstances once told me, among the old retired peasants living on their allowance, apart from himself, there are still many who have rarely or never eaten meat in their lives, and are so accustomed to the plain fare that even now they do not care for meat. It is surely beyond doubt that everywhere the servants in the manorial house receive and received considerably better food and lodging than fell to their lot in their parents' holdings. Not only knowledge of the conditions and rational reflection (dulce est pleno de sumere cumpo) tell us this,
+
 [^102]:  Ders. Theil I S. 68\.
+
+[p. 291]
+
+but the tables of board found in many an old servants' ordinance, as well as the frequent complaints about the usual excessive "guzzling and boozing" of the servants, prove that normally neither the quality nor the quantity of the food can have been insufficient.
+
+In order to obtain "pictures" opposite to Knapp's "Pictures from Peasant Life,"[^103] I will cite here a few things from the old Prussian and Mark Brandenburg servants' ordinances, not as though these alone should be made the basis of judgement upon that institution. But those passages of law give a picture of the conditions, seen from the opposite standpoint, equally wholly one-sided, which, in conjunction with Knapp's statements, is meant to bear out my view that the right judgement is here too to be sought in the middle between the two extremes, and to furnish further material for judging my exposition.[^104]
+
+The "Edict concerning the service wages in the Land of Leubus" of the Elector John George, 1575,[^105] was occasioned by the many complaints about the wantonness of the farmhands and maids, their unequal and excessive wage demands, and so on. A generous maximum wage was fixed in it, and a penalty threatened for those lords and peasants who should pay more. The servants' ordinance of George William[^106] for the Mark complained that so many "healthy and strong people, who could very well work, lie almost the whole year on the bearskin and pass the time in idleness." In harvest time these then sought, by excessive wage demands, to earn in a few days the little money they needed in the year. To hold these idlers to work was also a purpose of the provision "that no peasant or Kossäth, when the lord of the soil demands his son or daughter for service,
 
 [^103]:  Ebenda Theil I § 4\.
 
@@ -934,11 +720,37 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^106]:  Ebenda S. 12\.
 
+[p. 292]
+
+shall refuse or decline to give them," naturally only if he does not need the children in his own holding, "for this is what the Landtag reverses, long since given, say, which are to be contravened by nobody," but "the parents come before the Junkers."
+
+In the servants' ordinance of George William of 1635[^107] it was said: "Among other burdens in our land not the least is that which masters and mistresses feel from their insolent, wanton and spoiled servants . . . . which has already risen so high that they can no longer remain with them." As wages it was fixed: For the Altmark, in the Wische: to a head farmhand serving on a farm of 2, 3 or 4 Hufen of land, 6 Gulden wages for each Hufe, and including payment of the wages for boots and linen, in all and at the most 24 Gulden. A middle farmhand 10—12 Gulden; a head maid 4 Gulden and 8 ells of linen, a boy 6—8 Gulden.
+
+On the Geest or towards the Geest: to a head farmhand 10—12 Gulden, a shirt and 1 pair of shoes, to a middle farmhand 8 Gulden, a shirt and a pair of shoes. To a head maid 4 Gulden, 8 ells of linen, 2 ells wide, 2 apron cloths and 2 half-cloths etc.
+
+When one considers that the servants received full board, lodging and free keep, and besides, in spite of the legal prohibition, in many cases sowing in the field as well, and indeed the best pieces, as appears from the frequent legal prohibitions of this supplement to wages, one must say that for the conditions of that time it appears at least sufficient. From the fact that in the case of the maids and boys nothing is mentioned about shoes, in contrast to the farmhands, who need and receive one pair a year (not two), one may well conclude that they wore no shoes, for otherwise they would sooner have received such than aprons and neckerchiefs.
+
+The renewed servants' ordinance of 3 December 1644[^108] (of the Great Elector) also complained of the wantonness, outrage, obstinacy,
+
 [^107]:  Ebenda S. 32 ff.
 
 [^108]:  Ebenda S. 38—55.
 
+[p. 293]
+
+disobedience and wickedness of the servants, whose "arrogance has also broken in so high that, if it were not checked at the earliest, the nobility, the field and the peasant would be utterly ruined and go to the ground."
+
+Similar statements were contained in the later ordinances of 1645, 1646, 1651, 1683, 1685 etc., which at the same time always altered the wage rates for the different regions in accordance with the circumstances of the time.
+
+An "Ordinance that servants, subjects etc. shall neither in summer nor in winter be fed more than three times a day," of 11 April 1687[^109] said among other things: "Although we had hoped that the country people, in the places where feeding is still the custom, would content themselves with orderly and sufficient food and drink, yet, contrary to this, manifold complaints reach us from most places that by the subjects and servants, also by cottagers, lodgers and day labourers, especially in the harvest in the country, there is such excess in this matter that not only are many hours spoiled by the immoderate eating, but in particular it is often demanded in harvest time four, five and more times" etc.
+
+This and the similar later provisions concerned not only the manorial servants, but always also the numerous servants who served with peasants. If one considers how uneducated the servants of that time were, how inclined to encroachments and excesses, and above all how little accustomed to work, one will perhaps have to grant extenuating circumstances even to the severity of the lordship towards them, which certainly occurred in many cases. One will also have to admit that compulsory service as servants was necessary in regard to those who would not work, and that in those times it may have been held to be just as necessary, though not with equal justification, as compulsory schooling is held necessary today. Naturally the complaints about the conduct of the lordships towards the servants have also in many cases been justified.
+
 [^109]:  Ebenda S. 211 Nr. XXV.
+
+[p. 294]
+
+According to Knapp's statements, there was no compulsory domestic service on the domains of West Prussia and the Netze District. In Great Poland, however, to which the Netze District belonged, compulsory domestic service was rendered on noble estates not only to the lordship but also, at the lordship's request, to the "large peasants", and this until the abolition of subjection in 1807. Nothing justifies the assumption that this institution did not exist on the domains, particularly since in the file material I have used, in numerous statements on peasant conditions that stem from officials and estate owners, nothing of it is mentioned anywhere, whereas everything else that the domain peasants had over the noble ones is stated. In Poland, to be sure, compulsory domestic service did not exist by virtue of a rule of law, but merely by custom. Consider the following passages from the files:[^110] "that the children were obliged to render service at the manor, no law can be found on this, but this custom certainly existed"; furthermore, among the effects of subjection there is given, inter alia:[^111] "restriction of the parents with regard to the destination to be given to the children"; and "it happened that a peasant's child who wished to devote himself to a trade was pursued by actione respectu kmethonis fugitivi and delivered back." So compulsory domestic service was a consequence of subjection in Poland as well. Now Knapp does say that in the Netze District the domain peasants were not subjected, and relies on an official testimony. In the official reports contained in the material I have used, the unanimous view of all is that the domain peasants of the Netze District were subjected. Thus it says:[^112] "By the Cabinet Order of 20 February 1777 a certain right of inheritance was granted to the then subjected domain peasants"; further:[^113] "On the basis of the ordinance of 25 February 1790 so-called
 
 [^110]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 c Bl. 109\.
 
@@ -947,6 +759,14 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 [^112]:  Ebenda Nr. 17 Bl. 25\.
 
 [^113]:  Ebenda Nr. 17 Bl. 26\.
+
+[p. 295]
+
+letters of acceptance were issued to the subjected tenants in the domains"; further:[^114] "In 1806 one must distinguish the status in the domains from that in the noble estates. A nexus of subjection still existed everywhere at that time." At another place it says that the domain peasants[^115] "were not regarded as serfs", but nowhere is it said that they were free.
+
+The Privy Councillor of Justice von Holsche, who in 1800–1807 published his geography of West, South and New East Prussia,[^116] says of the Scharwerksbauern of the royal domains that had formerly belonged to Great Poland: "One would think (because they have their own inventory and the duty of maintaining the buildings) that they could move away at will. But that does not happen, because such a peasant does not readily leave his inheritance. According to the constitution it seems doubtful whether they are glebae adscripti, or whether they can sell their holdings cum onere and consent may not be refused. On this one cannot decide until it has been investigated and decided in cases that arise." In the end,[^117] however, he does arrive at the result of counting them among the glebae adscripti.
+
+Since the author of this work, written at the end of the period of Prussian possession, was well informed from official sources, we may assume that in fact no sale of domain Scharwerksbauern holdings occurred in that period, from which one may well conclude that the domain peasants, despite their subjection, fared well under Prussian rule. That in the rest of West Prussia other conditions prevailed with regard to the personal freedom of the domain peasants is not very probable. The noble peasants were at least as much exposed to the arbitrary will of the lord of the manor as in Great Poland. Standi locum in iudicio non habeant subditi contra dominum, it says in the Ius terrestre nobilitatis Prussiae, Tit. VI. 2.[^118] Accordingly
 
 [^114]:  Ebenda Nr. 18 c Bl. 32\.
 
@@ -958,17 +778,97 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^118]:  v. Brünnek a. a. O. S. 364\. Uebrigens erwähnt auch v. Br. die Thatsache nicht, daß im Netzedistrikt zn polnischer Zeit andere Rechte galten, als im übrigen Westpreußen, dem früheren Polnisch-Preußen.
 
+[p. 296]
+
+it is hardly to be assumed that the domain peasants should all have been entirely free. Knapp, as already mentioned, based this statement only on a report by a state official from the year 1798, reproduced in extract in 1804, whose statements suggest that he regards every peasant who is not a serf as free. However, further research in this field is unnecessary after what has been set out above.
+
+A few brief statements regarding the conditions of the noble peasants may be in place here; I took the figures for the most part from the work of Beheim-Schwarzbach. The Zinsbauern, as a rule owners or emphyteutic tenants, stood in about the same conditions as in the domains. Their services to the lordship were for the most part by no means excessive. They paid 6–30 Thlr. rent for the Hufe of arable land, 3 Thlr. for forest and pasture. Payments in kind often existed alongside the rent, in grain, sheep, geese, hens, capons, eggs, spun yarn etc. Sometimes it was not the individual but the whole village that paid rent, according to houses and number of Morgen. Furthermore, travelling obligations frequently occurred.
+
+If part of the dues consisted of labour services, these varied between 4 and 14 hand services or 12 and 24 team services a year for full peasants, and half as many for half peasants; services fixed by the piece and the Morgen were also found.
+
+Here and there there were "Bittdienste" (tłuki) of 3–30 Scharwerk days. These are probably not "originally rendered voluntarily"[^119] but increased services at harvest time, in South Prussia often called compulsory services (gwałty).
+
+The Zinsbauern for the most part enjoyed a certain prosperity. It had indeed happened that lords had imposed increased services on their Zinsbauern
+
 [^119]:  Beh.-Schwarzbach führt selbst in Privilegien, die vor der Gründung von Holländer-Kolonien ertheilt wurden, Bittdienste an, a. a. O. Bd. VIII S. 146\. Trotzdem erklärt er die Bittdienste auf obige Weise. Man denke an den Ausdruck „Bete" oder „Bede" für Steuer, wo doch auch eine ursprüngliche Freiwilligkeit der Leistung kaum vorliegen kann. Es giebt aber auch hier Verfechter einer analogen Ansicht.
 
+[p. 297]
+
+in Polish times, but this was stopped again in the period of Prussian possession.
+
+The Scharwerksbauern on the noble estates, by contrast, often bore such heavy burdens that their income can be regarded only as a meagre payment for the work performed; this condition was a consequence of serfdom and was worse or less bad according as serfdom was exploited more harshly or more mildly. From this sad serfdom and from the complete lack of all education — there were no proper schools at all in the Polish villages, only in the German colonies — is explained the enormous indifference and indolence of these peasants, the lack of any thrift and provision for the future.
+
+Everything that the peasant possessed was as a rule the property of the lord. To him belonged arable, meadow, forest and pasture, house and farmstead, cattle, wagons and implements, often even the bowl from which, and the spoon with which, the peasant ate.
+
+Even if the services rendered were often fixed in number, and people spoke of unmeasured services in contrast to these, the services were nevertheless not measured in the sense that they could not have been increased at will. The number indicates merely the observance, without there being contained in it any legal obligation of the lord of the manor not to demand more. The Scharwerksbauern often had to perform Scharwerk day after day throughout the whole year, in which case they had to serve on average 268 days in the year (because of the many holidays!), which makes about 5 days a week. Often, however, especially in winter, the services were remitted or only hand labour was demanded instead of team labour. Some of the peasants had to provide several persons for the work and then had to serve, for example, 10 days weekly. Service obligations of 1, 1½ up to all the days of the week occurred, for team services as well as hand services, as well as for both.
+
+In many cases there were no fixed numbers for the services at all.
+
+[p. 298]
+
+Of unmeasured services, that is, unfixed obligations, there occurred in particular the obligation to run errands, to carry letters etc.
+
+Obligations in kind were also frequent among the Scharwerksbauern.
+
+The heaviest service given in the "Inventarien" was that of the peasants at Langenhufen, each of whom was obliged to bring to the lordship 4 hens, 1 goose, 20 eggs, 2 pieces of yarn and 2 pounds of feathers, and in addition to perform Scharwerk daily, double, with team and by hand, throughout the whole year.
+
+These statements, extracted from the "Inventarien" which Frederick the Great had drawn up immediately after taking possession, give an approximate picture of the conditions of prestations. Unfortunately Beheim-Schwarzbach nowhere gives the size of the holdings and their equipment with manorial inventory, so that it is impossible to establish whether and how oppressive the services were; a heavy burden of services, performed from a large, well-equipped peasant farm, may have been much lighter than an apparently slight one imposed on the occupant of a wretched, small holding.
+
+The counter-performance of the lordship[^120] consisted, as a rule, in the case of the Scharwerksbauern, in the supply of arable, farmstead, buildings, horses, cattle and all other farm appurtenances; the maintenance of the buildings was incumbent on the lordship, as was the replacement of the live and dead stock.
+
+A further counter-performance of the lordship was the grant of pasture and rights to wood, both of which were mostly unrestricted. It counted as "law of the land" to fetch fallen, gathered and fire wood from the forests at will, often even to fell timber for building. If the lordships themselves no longer had enough forest, the peasants often simply stole the necessary wood, in any quantities they liked, from the neighbouring
+
 [^120]:  Auffallend ist die Auffassung Dr. Rummlers, in Prümers Das Jahr 1793\. S. 433\. „Und was war die Gegenleistung des Gutsherrn? Ein Stückchen Acker von 18—20 Scheffeln Aussaat".
+
+[p. 299]
+
+forests, which of course at that time looked correspondingly neglected.[^121]
+
+Great importance attached to assistance in cases of misfortune and to remissions; these were reductions of rent and dues in kind. On this too there were no rules of law, but the lord's own interest simply dictated that he replace cattle that had died, or in bad years make reductions and also advances of bread-corn and seed-corn, in order to keep the peasants capable of rendering their prestations. Where possible, the advances were later collected again.
+
+The Zinsbauern were for the most part owners of house, farmstead, stock and arable. But often the farmsteads were still the property of the lordship, where it had rebuilt them and also had to keep them in repair. But even where farmstead and stock were the peasant's property, the fields had nevertheless sometimes remained the lordship's property.
+
+The area of the farmsteads was often stated by the number of "sacks of sowing in the winter field", from which of course it cannot be determined exactly.[^122] The average area of arable and meadows etc. was probably about 60 Morgen (2 Hufen).
+
+So much for the understanding of the conditions of possession and prestation.
+
+As a result of the ordinance of 8 November 1773, all lords of the manor concluded contracts with their Scharwerksbauern, in so far as such did not already exist earlier. For the most part no statement of time at all was included in these, or else a lease period of only a few years was agreed, which is probably to be attributed to the fact that people hoped for a restoration of the Polish kingdom and did not wish to be bound in that event, and also wished in general to have the possibility of perhaps raising the prestations after the lease period expired. After 1794 such
 
 [^121]:  Vgl. auch die Berichte des Forstmeisters v. Massow über die südpreuß. Forsten bei Prümers a. a. O. S. 452 f.
 
 [^122]:  Falsch ist natürlich die Annahme Beh.-Schwarzbachs a. a. O. VII S. 240, daß man auf gutem Acker mehr, auf schlechtem weniger aussät; gerade das Umgekehrte ist der Fall.
 
+[p. 300]
+
+an increase was no longer permitted on a change of possession,[^123] and it was therefore in the interest of the lords of the manor to keep their old peasants if they were capable.
+
+That is the most essential thing that changed in the position of the private peasants during the first period of Prussian possession.
+
+A proof that the peasants too knew in part how to appreciate what had been done for them is furnished by a few sentences from the report of the Prussian military plenipotentiary von Buchholtz of 27 January 1793,[^124] who represents a fixing of the peasants' services, as had been carried out in the Netze District as a result of the ordinances of 8 November 1773 and 11 September 1784, as urgently necessary for South Prussia. He says, inter alia: "Les habitants de la Prusse occidentale, en passant sous le sceptre Prussien, se sont toujours infiniment loués en Pologne de ce que depuis le moment de la prise de possession on a tout de suite réglé les cadastres, les impots et les autres obligations... envers le souvérain, sans révénir a chaque moment à des innovations. La Galicie et la Lodomerie n'ont pas joui de cette avantage et ont par là constamment conservé un grand mécontentement contre le gouvernement Autrichien."
+
+The result of the first period of Prussian possession of the Netze District for the peasantry is that for the domain peasants a very great deal, and for the subjects of the noble estates in material respects too a good deal, but not nearly as much as for the domain peasants, was done. In the improvement of the personal position of all unfree peasants of the district there is to be seen an important step towards the goal of complete personal freedom reached later.
+
+---
+
+# **Chapter IV.** {#chapter-iv.}
+
+The Peasant Legislation for South Prussia from 1793 to 1806\.
+
+The province of South Prussia included the areas of the current Posen region, as well as parts of the current Bromberg region, including the old Wongrowitz and Gnesen districts with Powidz.
+
 [^123]:  A. L. R., Theil II Tit. VII § 302\.
 
 [^124]:  Prümers a. a. O. S. 77—82 Urkunde 2\.
+
+[p. 301]
+
+Additionally, a significant portion of what is now the Kingdom of Poland was part of South Prussia, but it will not be considered in our discussions.
+
+The takeover of South Prussia was carried out through the patent of April 25, 1793.[^125] In South Prussia, too, the peasants benefited significantly from the change in regime. The transition from serfdom[^126] to mere subjection and the provision of legal protection for all residents of the land were the first significant steps towards improvement.
+
+Even through the 'Notificationspatent of May 8, 1793, regarding the organisation of ecclesiastical and secular justice,'[^127] an improvement in the peasant conditions was achieved, as according to the provisions of Section 8, the landowners entitled to exercise jurisdiction could only do so in the future through certified experts and individuals sworn in for justice.
+
+The intention expressed in the "Huldigungspatent" of March 25, 1793, that all residents, without exception, should be protected in their possessions and rights, seems to have given many peasants the impression that they were now liberated from all manorial authority. This led them to become disobedient, refusing their duties and services, and appropriating rights to pastures, and so on, without further ado. This behaviour resulted in a patent issued on July 12, 1793,[^128] strictly prohibiting such actions. At the same time, it was announced that the king intended to thoroughly examine and establish the contributions and rights of all subjects through special commissions. Until this laborious task was completed, everyone was required to continue providing the same
 
 [^125]:  Nov. corp. 1793 Nr. 21\.
 
@@ -978,9 +878,33 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^128]:  Prümers a. a. O. S. 384 f. Urkunde 7\.
 
+[p. 302]
+
+contributions as in 1792 and not unlawfully claim additional benefits. If a lordship imposed more services on the subjects, the government would protect them against it.
+
+There is a threat of severe corporal punishment and even life-long fortress labour against the "Winkelkonsulenten," and a warning to the people about them.
+
+The implementation of the general determination of peasant services in "Urbarien" (land registers) was, like many other planned reforms, abandoned due to the uprising of 1794\. However, the principle was maintained for the legal system that unilateral increases in peasant services by the landlords during Prussian rule would be considered unacceptable.
+
+The government's intention to improve the peasants' situation in every respect is also evident from the way they began to prepare tax assessments[^129] before the outbreak of the uprising. They deducted one grain from the gross yield of grain for the peasants for sowing and ⅔ of the remainder as operating expenses, unlike, for example, in Silesia, where only half was deducted. Furthermore, they calculated lower selling prices for the remaining grain for sale than for the landlords and deducted the value of the lord's dues and the church tithe without taking into account the lord's obligations. It is clear that according to these principles, a net profit was almost never obtained, so a usable and fair basis for taxation could hardly be found. Instead, it only stirred up resentment among the nobility, who, in turn, should pay significantly more taxes than during the time of the Polish kingdom, namely about 2½ times as much.
+
+It appears that the Urbarienkommission set up alongside the commission for the tax cadastre, which was responsible for determining the duties and obligations of landowners and subjects,[^130]
+
 [^129]:  Prümers a. a. O. S. 242, 243 und Urkunde 10 u. 16\.
 
 [^130]:  Prümers a. a. O. S. 436\.
+
+[p. 303]
+
+did not resume its activities after the uprising of 1794\. At least, official records of the rural contributions were not established until 1806.[^131]
+
+Despite the "Allgemeine Landrecht" (General Land Law) for South Prussia only being introduced in 1794 on a subsidiary basis and later established as statutory law in 1797, the legislation was still focused on fulfilling the king's wish to provide all possible benefits to the peasants without abolishing their subordination.[^132]
+
+The edict of March 26, 1794[^133] stipulated in Section 1 that the existing Polish laws would remain in force until the issuance of a provincial code. However, Section 2 listed exceptions to this, including "1. everything concerning the judicial system, 2\. anything contrary to a Prussian prohibition law, 3\. contrary to the form of government in general, and 4\. contrary to principles that require equal treatment for all."
+
+In Section 3, the preparation of a provincial code was mandated, and in Sections 4-6, it was determined that the Trębicki Code should be legally applied, with the "General Land Law" serving as subsidiary legislation for cases after July 1, 1794\.
+
+The provisions of Section 2 were particularly important for the legal status of the peasants. Equal rights were to be granted to everyone, which meant that even the serf, who had no legal standing, could now file a lawsuit against the landlord. Furthermore, a Prussian prohibition law stated:[^134] "The former serfdom, as a form of personal slavery, does not apply to the subject inhabitants of the flat country," etc. Since according to Clause 3 of Section 2 of the Edict of March 26, 1794, no institution that contradicted a Prussian prohibition law was to remain in effect, the serfdom of the noble estate peasants came to a complete end from that day on. Instead,
 
 [^131]:  v. Holsche a. a. O. Bd. II S. 191\.
 
@@ -990,9 +914,37 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^134]:  A. L.-R. Theil II Tit. VII § 14 ff. aufgebaut auf den Bestimmungen der Verordnung v. 8 Novbr. 1773\. Knapp hat Theil I S. 122 auch bezüglich dieser Stelle des A. L.-R. gesagt, daß sie wahrscheinlich „für die Wirklichkeit gar keine Bedeutung" gehabt habe.
 
+[p. 304]
+
+just as in the Netze District under the ordinance of November 8, 1773, only the bare attachment to the soil remained. Another prohibition law can be found in Part II, Title 7, Section 14, and following of the "General Land Law," which introduced "peasant protection." It was indeed enforced by the War and Domain Chambers, ensuring that no additional estates were seized, left fallow, merged, or that estates able to supply teams were converted into estates owing only hand labour, as confirmed by several reports in the records.
+
+The 'Patent on the Ownership and Management of Starosties in South Prussia' dated February 26, 1794,[^135] had already thoroughly addressed the situation of peasants in the royal starosties. It stated:
+
+* Section 10: We are particularly concerned about the subjects and residents of the starosties and their well-being; therefore, we want them not only to be preserved by the starosty owners but also to promote their prosperity to the best of their ability and pay close attention to this.  
+* Section 27: The starosty owners are obligated to keep all subject farms properly maintained and occupied by competent tenants and not let them go to waste.  
+* Section 28: Without the knowledge and consent of the chamber, no subject may be evicted or relocated, under penalty of severe punishment.  
+* Section 29: The starosty owners should ensure that the subjects properly maintain the buildings, livestock, and fields.  
+* Section 30: However, they must treat the subjects with consideration both in this oversight and in general, as fellow human beings. Chamber commissioners shall compile precise prestation tables. No additional services beyond those listed therein may be demanded from the subjects. Jurisdiction remained with the starosts but should only be exercised by qualified jurists, and that in a 'prompt and impartial' manner.
+
+The "Declaration of the Edict of March 28, 1794," dated April 30, 1797,[^136] stated that since it was a fundamental principle of the Prussian state
+
 [^135]:  Nov. corp. 1794 Nr. 14\.
 
 [^136]:  Nov. corp. 1797 Nr. 36
+
+[p. 305]
+
+to grant legal hearings to everyone without distinction of status, a significant portion of the Polish constitutions was inapplicable. Therefore, the "General Land Law" would serve as the basis for all future legal actions in South Prussia. Only for some matters were the Polish rights retained. This included, according to Section 9, "the laws and customs concerning the hereditary subjects," but it was expressly mentioned that this retention naturally excluded those who were already listed in the Patent of March 26, 1794, Section 2 (as mentioned above).
+
+In the same paragraph, it was also announced that general provisions, extending to the entire relationship, would be issued regarding the constitution of hereditary subjects. Additionally, Government Councillor von Greveniz (later Privy Chief Justice and author of the book "Der Bauer in Polen") was tasked with collecting the material for the Provincial Code and drafting it.[^137] However, during the South Prussian period, neither the Provincial Code was completed nor did the promised regulation, which was supposed to elucidate the entire relationship of hereditary subjects, appear.
+
+On the other hand, special regulations were issued that concerned specific aspects of peasant legal relationships and are of great interest. I will list them here to the extent that I was able to obtain them.
+
+By a decree of the Department of Justice[^138] to the government in Petrikau on September 21, 1797,[^139] it was ordered that while owners of noble estates were still allowed to reserve one or another subject when selling them, it should only be under the following conditions:
+
+a. The subject had to give their free consent;  
+b. He must not yet have taken over a holding as hereditary property;  
+c. He must either leave the old subject association
 
 [^137]:  Geh. St.-Arch. R. 87 A. Reg. Gen. Nr. 18 d Bl. 35\.
 
@@ -1000,11 +952,36 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^139]:  Vgl. Anm. 1\.
 
+[p. 306]
+
+and become a personally free servant, or receive a permit to work elsewhere, thus remaining within the old subject association, or voluntarily enter the subject association of another estate of their lord's, "for a state in which one person is solely dependent on another exhausts the proper concept of slavery, which is no longer tolerated in any relationship and cannot be assumed even by consent or contract."  
+d. The subject must not be taken out of the country.
+
+The amount of redemption money for the subjects of South Prussia was fixed according to the customary rates in Silesia by a Most High Rescript dated March 3, 1800.[^140] Therefore, from that point on and until the issuance of the provincial law code, the following payments were to be made: One man 6 Thalers, one woman or a boy under 14 years 3 Thalers, and a girl under 12 years 1 Thaler and 8 Groschen.
+
+This Most High Regulation was prompted by the South Prussian government, which suggested that, "in the absence of specific Polish laws determining the amount of redemption money for subjects of the land, the rates introduced in neighbouring Silesia should be adopted until the issuance of the Provincial Land Law." It had happened that a General N. had demanded 30 Thalers in ransom from a subject who was engaged to a shoemaker. However, when the matter was brought before the authorities in Poznań, the demand was reduced to 15 Thalers. The local authorities had subsequently inquired with the King and made the above proposals. By accepting them, the redemption money was reduced to 3 Thalers, which is one-tenth of the initial demand. These rates were indeed exceptionally low; in West Prussia, more than three times as much was paid, specifically 20 Thalers for a man and 10 Thalers for a woman.[^141]
+
+The processes initiated by the Hauländer communities against their landlords due to the imposition of increased services and dues, which contradicted the content of their privileges during Polish times, were numerous. An essay by Justice Commissioner Stenger
+
 [^140]:  Amelang, Neues Archiv. Bd. I S. 27 ff.
 
 [^141]:  Vgl. Verordnung vom 8\. November 1773\.
 
+[p. 307]
+
+in Unruhstadt[^142] in 1798, which concerns the Hauländer in South Prussia, describes the circumstances as follows: The Hauländer privileges, which were often very obscure in expression, only contained obligations related to rent payments. These obligations were so minimal that it would be astonishing how the Polish landowners could give up so much for so little, if one did not consider that their main goal was to obtain cash income, and that at that time, they managed their estates with the services of the subordinate peasants. When there was a desire for expansion and improvement of their estates, and the services of the subjects were no longer sufficient, the Hauländers were initially approached "at their request" for help, "in the end, it indeed became a right, and the Hauländers had nothing left but to be thankful if not too much was demanded from them." As soon as it was "publicised from the pulpits and everywhere in Prussia that everyone should be protected in their rights and privileges," the Hauländers were so quickly agitated that they not only sought legal assistance based on their privileges but also immediately became defiant, abruptly stopped serving, and preferred military execution for fourteen days to three weeks rather than agreeing to a settlement. The author then states that "the question of whether the Hauländer privileges can and must be the sole norm for deciding Hauländer cases" is superfluous to discuss since the statute of limitations had already been accepted in practice in this context as well.
+
+Regarding these statements, it should be noted first that the assertion that there were no service obligations in the privileges may only apply to the limited number of privileges known to the author from his judicial activities. It cannot be unilaterally assumed that the petitionary services of the Hauländers always originated from originally voluntary support and became customary law. This is contradicted by the fact that in the Holländerprivilegien of the Netze District
+
 [^142]:  Jahrb. d. Preuß. Monarchie unter der Regierung Friedrich Wilhelms III. Bd. II S. 247—256.
+
+[p. 308]
+
+cited by Beheim-Schwarzbach, services were often stipulated from the beginning, which were referred to as petitionary services, even though they were by no means voluntary. Since the Hauländer estates in South Prussia mostly originated at the end of the seventeenth and beginning of the eighteenth centuries, around the same time as those in the Netze District, it is hardly conceivable that such service obligations would not have been found in some privileges in South Prussia as well.[^143]
+
+Furthermore, there was naturally also the possibility that along with increased services and dues, increased obligations from the lordship, such as granting more land, providing greater grazing or forest rights, etc., had been assumed. In the third line, there were then the petitionary or forced services imposed by the landlord[^144] through unilateral acts of power. Now, based on Stenger's explanations, it seems that in practice, until 1798 when his essay was published, the statute of limitations was assumed in favour of the landlords everywhere, and Meisner also adopted this view, as if the claims for reduced services had been "definitively rejected"[^145] altogether. However, this was by no means the case; on the contrary, the higher authority, the government in Posen, based on its experience with the relationships of the manors not only with their serf subjects but also with the German[^146] Holländers during Polish times, adopted the following principles:[^147]
+
+1. That the voluntary assumption of multiple services and dues contrary to the explicit
 
 [^143]:  In dem mitgetheilten Privileg werden auch gleich von vorne herein Bittdienste (tłuki) ausbedungen.
 
@@ -1016,61 +993,286 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^147]:  Amelang, Neues Archiv. Bd. I S. 211 ff.
 
+[p. 309]
+
+content of a Hauländer community's privilege would not be presumed, but rather such agreements, in which no coercion or threat had occurred, must be expressly proven by the landlord;  
+2. That such an agreement would be presumed if the lordship, at the time of increasing the dues and services, had granted more land or other benefits to the Hauländer;  
+3. That if the lordship did not provide the evidence mentioned in points 1 and 2, it could not bona fide claim possession of multiple services and dues against the privilege;  
+4. That the Hauländers could not sue their lordship during Polish times, and;  
+5. Therefore, no statute of limitations applied against them.
+
+The principles communicated in a report by the government of Poznan on April 15, 1799, were approved by the Law Commission in an opinion dated July 2, 1800, and established as a legal norm through a decree from the Ministry of Justice on July 14, 1800, until the promulgation of the South Prussian provincial law.
+
+This was of the utmost practical importance because, according to these principles,[^148] the Hauländer (German colonists), settlers, and other property owners were able to regain the rights and freedoms granted to them through privileges and contracts through court decisions. Oberappellationsgerichtsrath Fischer in Poznan wrote about this in 1819, stating that the records of the former Poznan government bore witness to it. However, the matter was so widely known that it was unnecessary to specify individual cases and provide the rulings.
+
+Another court decree dated December 12, 1800,[^149] concerning the interpretation of Section 2 of the Edict of March 28, 1794, stated the following: "It must be considered as established 1\. that it is a principle entirely incompatible with the current constitution if the landed estates were to wantonly dismiss the subjects of their noble estates in South Prussia as per the former Polish custom; that, therefore, this custom,
+
 [^148]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d Bl. 40, 176\.
 
 [^149]:  Amelang, a. a. O. Bd. II S. 9—11.
 
+[p. 310]
+
+according to the provision of Section 2 of the Edict of March 28, 1794, deserves no consideration in terms of the laws and rights that should be applied in South Prussia, and that the dismissal, in case of refusal on the part of the subjects, can only be done through judgement and legal process and for reasons deemed sufficient under the General Land Law."
+
+"From this, it follows 2\. that the subjects, when they claim that they cannot continue to perform the services and obligations imposed on them without being ruined and deprived of their means of subsistence, must be heard with an impossibility claim according to the rules of the Court Regulations Part I, Title 41, Section 66 et seq. and the General Land Law Part II, Title 7, Section 444 et seq. and Section 459 et seq."
+
+"However, 3\. all services and obligations that the manorial estates have previously held, until the local provincial law determines otherwise, must continue to be fulfilled. Neither the brevity of time since their increase nor the provision of fewer services and obligations in neighbouring places can be a reason for complaint. Only impossibility can justify a claim."
+
+With the 'brevity of time' mentioned in the last sentence, only the Polish period before 1793 can be meant, as the principle was indeed adopted in the legal system that a unilateral increase of services \[i.e., duties or obligations\] after the subsidiary introduction of the General Land Law would have been impermissible.
+
+In the above-mentioned essay by Oberappellationsgerichtsrath Fischer, an example is cited of a subject \[farmer or peasant\] lawsuit in which arbitrary increases in services were reversed.[^150] The justification for the verdict stated: “The defendant (landowner) has not proven that the services that have been performed from time immemorial were changed in a lawful manner, and is therefore not authorised to arbitrarily demand more from the plaintiff.”
+
+In another lawsuit cited there, a position given out for an indefinite period for cultivation was considered hereditary based on
+
 [^150]:  Geh. St.-Arch. Rp. 87\. A. Reg. Gen Nr. 18 d Bl. 115 ff. und Beilage G. u. H.
+
+[p. 311]
+
+Section 634, Part I, Title 21 of the General Land Law. This verdict was confirmed in the instance of revision; a settlement was reached in the appellate instance.
+
+A court decree dated February 8, 1803,[^151] stipulated that to convert an individually owned or emphyteutic peasant's position into a burdened peasant's position, as well as for the exchange of already cultivated land for new and cleared land, with the reservation of the right of sale, the approval of the competent government is required.
+
+Through this, the method previously often practised of reclaiming cultivated fields from socage farmers and assigning them new land in return was significantly restricted. Completely prohibiting the relocation was, of course, not feasible, as such a ban would have made any separation impossible.
+
+A service that the Prussian state had to impose on the farmers of South Prussia was the "Vorspann" (harness duty). The frequent travels, which especially in the time of the organisation of the province had to be undertaken by civil and military servants (officials) in the interest of the state, made this arrangement absolutely necessary. At that time, when there were still hardly any public transport facilities to many places, the state was forced to make use of the subjects' horses for travels necessary in the general interest. To acquire and station state horses in sufficient numbers for this purpose in all places would have been associated with enormous costs, and the province would have had to bear the costs for it. Therefore, it was the cheapest and most practical, as in all other Prussian lands, to also establish a harness duty system here. However, to prevent any misuse from the outset, a "Harness Duty Regulation for South Prussia"[^152] was already issued on October 1, 1793, which contains extraordinarily considerate and precise provisions, compared to the
 
 [^151]:  Ebenda Bl. 113 ff.
 
 [^152]:  Nov. corp. 1793 Nr. 74\.
 
+[p. 312]
+
+regulations applicable in other provinces. All farmers and most cities were subject to harness duty. The royal, noble, and ecclesiastical estates were exempt from this service because the estates only kept the horses most essential to the economy, while the horses of the socage farmers that were taken up were as a rule also the lord's property. Nevertheless, one could speak of a preference for larger estates, which was due to the corresponding provisions of the other Prussian provinces and was by no means significant in South Prussia, as the harness duty was not only sufficiently paid for by the state to the farmers but was also deducted as a public burden in the tax assessments. The distances to be covered from one relay to the next were only 2, at most 3 miles; only in very urgent cases could the traveller, if the horses were not yet present at the next relay, demand to continue travelling to at most the second station against advance payment of the usual rates for extra posts. Since the speed was set at at least 1½ hours per mile (7.5 km), and one didn't even have to drive "that fast" on bad roads, and the harness duty regulation even pointed out the payment of tips, the harness duty may often not have been a nuisance, but a very pleasant change for the farmers. The harness duty could only be demanded on the basis of passes, which had to be issued by the king himself or the General Directorate,[^153] and of which the chambers always kept some for accounting in stock. The horses should not be on-site earlier or later than one hour before the time they were needed and had to wait up to a maximum of 24 hours, as delays of travellers were often inevitable due to the poor roads at that time. No harness duty recipient was allowed to hit or have hit the harness drivers or their horses, drive themselves or have someone else drive, and everyone was liable for damage resulting from "exertion" of horses. No locality should be prevented from introducing oxen instead of
+
 [^153]:  Der höchsten preußischen Behörde.
+
+[p. 313]
+
+horses for harnessing in their economies; but also, in the state's interest, no horses could be abolished anywhere without the permission of the chambers.
+
+It goes without saying that especially in the initial period after the introduction of the harness duty, abuses and improprieties occurred. For example, overly zealous harness duty expeditions once ordered horses for Minister von Voß a full 24 hours too early,[^154] which resulted in such behaviour being sharply criticised by the Minister. In general, the arrangement was urgently needed in the interest of the community, a necessary evil, and the farmers and other harness duty providers were adequately compensated for it, which was not the case in the old provinces.
+
+In the years 1803–1806, a regulation was prepared[^155] which was to make the provisions contained in the General Land Law regarding the conditions of the peasant class, with some modifications, explicitly the guideline for South Prussia until the promulgation of provincial law. However, the appearance of this regulation was thwarted by the outbreak of the war in 1806 and the resulting end of Prussian rule.
+
+In the report submitted on this matter by the authorities, it was stated that they did not yet consider it advisable to grant the subjects hereditary rights to their holdings in general, since they were far behind in cultivation, lived in the greatest indolence, and could not make beneficial use of property if it were granted to them.
+
+As for the domain peasants, as mentioned above, provisions for their preservation and improvement had been made by the patent of February 26, 1794\. The war and domain chambers supervised this. According to the declaration of July 28, 1796, the royal estates initially left to the starosts were confiscated, and the owners were compensated. At the same time,
 
 [^154]:  Rummler in Prümers, Das Jahr 1793\. S. 440\.
 
 [^155]:  Geh. St.-Arch. Rp. 87\. A. Reg. Gen. Nr. 18 d Bl. 39\.
 
+[p. 314]
+
+most of the ecclesiastical estates were also confiscated, and the previous mode—that they had to pay 50% of their estimated net income as tax to the state—was reversed, so that from then on, the clergy received said 50%, which was naturally the smaller half of the actual income, as salary from the state. Most of these estates were turned into domains, but some were given away to state officials or sold well below their value. To these domains were added the estates confiscated from some Polish nobles who had been in rebellion in 1794 and the manor of Krotoschin belonging to the maritime trade.
+
+The conditions of the subjects in the domains[^156] varied according to the different origins of these estates. Steps to organise and improve them were soon taken by the authorities. Above all, the immediate preparation of performance tables and registers (Urbarien) was undertaken, using any existing contracts and Polish lustrations as a basis. The services were thereby reduced to a moderate amount, even if they remained significantly higher than in the domains of West Prussia.
+
+At that time, the question was also seriously considered whether or not to grant domain peasants, who did not own their holdings, property rights to them. However, the opinions solicited from the authorities mostly indicated that the majority of peasants of Polish nationality were at such a low level of cultural development that they would hardly be able to maintain and supplement buildings and inventory in the long term, which of course would be a natural consequence of granting ownership. Therefore, for the time being, general ownership grants were avoided and initially limited to the hereditary, but mostly not proprietary, granting of those holdings where the best farmers resided.
+
+Minister von Voß, referring to a report from the Posen Domain Chamber, instructed it in a directive dated May 25, 1799, to consider hereditary and proprietary granting of peasant farms in
+
 [^156]:  Gutachten des D.-A.-Ger.-Raths Fischer im Geh. St.-Arch. Rp. 87\. A. Reg. Gen. Nr. 18 d.
+
+[p. 315]
+
+the domains. Where such had not yet been initiated, subject peasants who bore the burdens (Lastbauern) in the domains were to be treated according to the declaration of March 27, 1790\. The chambers should primarily put competent farmers into a condition, through repairs to the inventory and reduction of the levies where they were "excessive," so that they could maintain their farms themselves. Later on, proprietary granting should be proceeded with. The necessary financial support would be approved by the ministry. In the letters of acceptance to be issued,[^157] it should be stipulated that the estates must not be indebted, and that the farm must be bequeathed to an heir, chosen by the domain intendant, undivided, along with the inventory.
+
+The proprietary granting should proceed according to the regulations of Intendant von Haugwitz and be done in such a way that, with every change of ownership and with every new building, a deed of purchase would be issued to the farmer, which bequeathed the holding to him hereditarily. In these deeds of sale, all burdens should be noted, and an appropriate laudemium (a fee paid to the lord upon the transfer of property) agreed upon for the case of sale, as well as obligating the farmers to maintain the buildings themselves, practise good husbandry, and accept changes to the registers (Urbarien) if such were agreed upon with the entire community.[^158]
+
+Moreover, it was emphasised everywhere that the royal treasury should not suffer any permanent losses due to the proprietary granting.
+
+All these reforms carried out to improve the rural conditions in South Prussia did not quite reach the level of those in the Netze District.
+
+The levy conditions of the noble socage farmers of the Netze District had been fixed and regulated everywhere by written, mutually binding contracts, and in part even by state-set registers (Urbarien).
+
+In South Prussia, on the other hand, the levy conditions that were customary during Polish times continued to exist. That is, there was
 
 [^157]:  Vgl. die Verordnung v 25\. März 1790\.
 
 [^158]:  Ebenda.
 
+[p. 316]
+
+general uncertainty everywhere, the same lack of written contracts as before, unless a regulation and determination had been made voluntarily or judicially in the case of a pre-emption lawsuit or a lawsuit for arbitrary increase in levies. Moreover, the material well-being of the domain farmers had not been provided for to the same extent as in the Netze District. Nevertheless, the reforms of the South Prussian era achieved a still quite significant extent.
+
+With the noble socage farmers, Prussia had especially abolished serfdom, brought about legal capability, protection against increased levies and against overburdening, as well as against arbitrary dismissal. Also, the excesses of the estate owners against the privileges of personally free owners during Polish times had been redressed. The services of the domain farmers were fixed and reduced, and the property rights of many had been improved.
+
+Immediately after the outbreak of the war of 1806, the Prussian authorities of the province were put out of operation. Until the Treaty of Tilsit, thus during the time of the activity of the "Warsaw governing commission," no noteworthy regulations concerning the peasants were issued, except that a regulation of the same on January 6, 1807, stipulated that the exclusive jurisdiction of all peasants should be with the patrimonial courts.
+
+---
+
+# **Chapter V.** {#chapter-v.}
+
+Some Insights into the Service Obligations of the Farmers of South Prussia.
+
+During the time of South Prussia, noble landowners still had considerable leeway in their treatment of their subject farmers. For example, until 1803, these farmers had to tolerate arbitrary relocation. When filling the vacancies left by deceased non-hereditary farms—most socage farmers' farms were not hereditary—the discretion of the landowner was unrestricted. With respect to support
+
+[p. 317]
+
+during calamities, there were no specific rules, and although it was generally the custom for the landowner to take care of major repairs and new buildings while the farmer handled minor repairs, the only standard was the needs of the subjects on the one hand and the goodwill of the estate owner on the other. Non-privileged farmers were supported either through the remission of services, through cash advances, or not at all in maintaining buildings and during calamities.
+
+Grazing and forest rights were generally considered appurtenances of the holdings, and heath pasturing was usually permitted for a moderate fee or even for free.
+
+The dues on noble estates were usually higher than on the domains and often so high that it seems astonishing how the farmers could manage. This can be partially explained by the fact that there was often an excess of services available, and therefore some were not demanded by the landowners. For instance, in the Polajewo estate, there were 11,039[^159] more labour services available than were needed; that is, of the 21,069⅓ labour services that could have been demanded, more than half were superfluous. Also, where farmers had high dues to pay, they were often permanently in debt for advances. This was particularly common in bad years, as was frequently mentioned in the first decades of this century in the official monthly reports of the governments of Bromberg and Posen to the King, called "newspaper reports."[^160]
+
+Whether the services and dues were burdensome in individual cases is hard to say. One would have to at least determine the size of the field and other appurtenances of the estate from the land settlement records to get an accurate picture. Because the size specifications of that time
+
 [^159]:  Prümers, 1793 S. 493\.
 
 [^160]:  Staats-Archiv zu Posen, Oberpräsidial-Akten, Zeitungsberichte d. Kgl. Reg. zu Bromberg u. Posen an Se. Maj. d. König (Bromberg, 20 Bände, Posen, 12 Bände.)
 
+[p. 318]
+
+are usually so vague that it is impossible to draw any definite conclusions. The conditions of dues and the situation of the noble farmers were extraordinarily diverse in South Prussia, not only in different regions of the province but even on estates located very close to each other, often even within the same manor. All of the reports in the files talk about the complexity of the conditions, which arose because the services of almost every farmer were determined in a different way and were usually entirely independent of the size of the field belonging to the estate. A uniform presentation of the farmers' conditions concerning dues would therefore be entirely impossible; I refer to what was said in the chapter that deals with the conditions of the Netze District, which generally also applies to the conditions in South Prussia.
+
+Thoma[^161] indicates that one would hardly find a socage farmer in South Prussia who cultivates a Magdeburg Hufe (a unit of land) and is burdened with fewer services than 104 hand days, 100 team days, 30 domestic chores, 20 garden tasks, and 20 forced labour days (tłuki, mostly during sowing and harvest time). This would be an average of 2 team days and 3⅓ hand days per week throughout the year. However, this information seems to be based only on a completely arbitrary estimate of the average.
+
+Overall, the services were only measured up until 1793 insofar as they were measured at all, in that the numbers expressed what the landowner intended to demand from the serfs; there was a very one-sided legal obligation on the part of the farmer, which could be unilaterally increased or reduced by the landlord at any time, and to which no corresponding legal obligation of the landlord was opposed. Even if the numbers quoted may often have sounded extremely high, it would still always have to be determined whether as much was actually demanded as they indicated, and that may often enough not have been the case, corresponding to the above-mentioned conditions of the Polajewo estate.
+
+"
+
 [^161]:  A. a. O. (s. S. 244 Anm. 1).
 
+[p. 319]
+
+The treatment in terms of services," says von Holsche,[^162] "was bearable. For most farmers, they were determined for a series of years, according to the needs of the estate, for certain weekly services, forced labour days during the harvest and sowing season, and for long hauls; rarely was more demanded of them. This had a good reason; because the farm and the entire inventory belonged to the lord. If he thus burdened the farmer beyond his capacity with services, the farmer could not cultivate his own field and could not live from it with his family, his cattle would collapse, and the lord would have to give him back sowing and bread grain along with inventory livestock if he wanted services from him, or he would risk the farmer running away altogether. The strictest lords were therefore, because their own advantage depended on it, induced not to impose more burdens on their farmers than they could bear, and whoever went further was considered by others to be a poor farmer."
+
+"That these farmers could achieve nothing was due to the nature of the matter itself because they had nothing of their own, and if they came into better condition than their neighbours, they had to maintain their buildings and supplement the inventory from their own means. All that the good farmer could have ahead of the negligent one was that the good farmer lived somewhat better than the negligent one."
+
+"The demands of the serfs are certainly not determined by the yield of their farms, but by the needs of the estate or noble property; hence some farmers serve two, others three and four, and still others six days a week, and must also drive to the market for the lord on Sundays. However, this is again due to the fact that the farmer has nothing of his own, and even if personal serfdom is abolished, the lords cannot be forced to reduce the demands." Holsche seems to have had the right feeling that the farmers would have been far better served by improving their material situation
+
 [^162]:  A. a. O. Bd. II S. 189\.
+
+[p. 320]
+
+than by abolishing the personal restrictions that arose from serfdom. The government probably also intended something similar when it set up the Urbarial Commissions in 1793\. The aim was probably not only to determine but also to reduce the farmers' contributions. Even if this, as it seems to me, has not been directly stated, both the extremely low assessments of the farmers in the tax assessments[^163] and the fact that the subjects were directly pointed to the impossibility claim indicate that even then a relief of the service and tax relationship was being sought where this was absolutely necessary. It is quite natural that the farmers, either by themselves or through the commissioners, had to become properly aware of what they were actually accustomed to doing when taking up the urbaria, and thus the incentive to bring the impossibility claim may have arisen in many cases. However, it seems that the judiciary of the province was by no means in a position where such claims could have been quickly settled in large numbers.
+
+In fact, even considering the above, one cannot assume that the contributions were generally extremely exaggerated; it would have only gone up to the point where, in the sense of the proverb, the other hand would have had to start helping to wash the one. So if the contributions of the peasants seem to have been generally very high, one cannot say, like Rummler does,[^164] 'And what were the counter-contributions of the landowner? A small piece of arable land with 18—20 bushels of sowing.' The arable land may have been the only counter-contribution from the landowner
 
 [^163]:  Prümers, a. a. O., S. 284 ff., Urk. 10 f. Die nicht spannfähigen Stellen werden nicht klassifiziert, sondern die Inhaber zahlen nur Schutzgeld, ebenso die Gärtner und Instleute; ihr Land wird bei den Vorwerken veranschlagt. Urk. 13\. S. 288\. An Unterthanendiensten wurden für die Woche nur 3 Tage für die Hufe Culmisch (60 Morgen) und zwar zur Hälfte mit Gespann und der Hand in den Anschlag aufgenommen, und der Werth nur mit 12 Groschen Preuß. berechnet.
 
 [^164]:  Prümers, a. a. O., S. 433\.
 
+[p. 321]
+
+to which the corvée peasants had a real right during Polish times. But the actual counter-contributions of the landowners of South Prussia are the same as those previously said of the Netze District, and these actual counter-contributions had become legal obligations of the landowners through Prussian legislation. Then one can see nothing from the specification '18—20 bushels of sowing.' Because if this should serve us as a useful example, it would still have to be added whether these 18—20 bushels mean 'sowing in winter fields,' as was usual,[^165] or the sum of all sowing, and how large the bushels specifically meant were. Beheim-Schwarzbach has already pointed out the variation of the measure.[^166] The South Prussian bushel 'large measure' has, according to Stenger,[^167] amounted to four Berlin bushels. So if this should be about 80 Berlin bushels of winter field sowing, considering the landowner's obligations related to pasturage and forest rights, building and maintenance of inventory etc., it would perhaps be a very appropriate counter-contribution for the services and levies mentioned for the peasants of Althöfchen. Namely, they had to provide 14 geese, 2 capons, 2 chickens, 4 quarters of heather oats, 2 pieces of spun yarn, 28 groschen of guard money, 18 quarters of grain, and 3—4 cart services per week. But one cannot even judge that if one does not know the quality of the soil, the sowing quantity per acre, the sales opportunities, and everything else that needs to be considered.
+
+Another conclusion from Rummler is also incomprehensible to me. He says,[^168] “traces can be found that the free farmer's rights were curtailed and he was pushed down by the landlords into the position of a leaseholder,” and substantiates this claim by stating that the information table of the ecclesiastical
+
 [^165]:  In den Gutachten der Gutsbesitzer heißt es gewöhnlich so.
 
 [^166]:  Beh.-Schwarzbach a. a. O. VII S. 229 ff.
 
+[^167]:  Stenger a. a. O. S. 249\.
+
 [^168]:  Prümers, 1793, S. 432\.
 
+[p. 322]
+
+property of Barcinek identifies three local residents as emphyteutic free farmers and explains this term as follows: “The emphyteutic lease would last until the fourth male generation.”
+
+Firstly, there is as little contradiction in 'free farmer' (Freibauer) and 'leaseholder' (Zeitpächter) as there is in the term 'free farmer' and 'emphyteutic tenant.' The term 'free farmer' describes a personal legal relationship, while 'leaseholder' or 'emphyteutic tenant' describes the farmer's legal relationship to his landholding. All emphyteutic tenants in Poland were free farmers. Long-term emphyteusis for multiple generations, instead of for a specific series of years, has been a common occurrence. I only refer to the cited document in which Abbot Szołdrski grants free farmer Thomas Kaminski a place with emphyteutic rights 'pro se et successoribus usque ad tertiam progeniem inclusive' (for himself and his successors up to the third generation inclusive). There is therefore absolutely no impairment of hereditary lease rights in the case mentioned, as Rummler may have been suggesting.
+
+During the South Prussian period, as well as previously during the last period of the Polish realm, a trend emerged among the owners of manor estates aimed at improving the conditions of the peasants. This was in the correct understanding that by doing so, they were simultaneously promoting their own prosperity and that of the entire country. Owners of significant estates granted freedom to their subordinate peasants and turned them into rent-paying farmers, such as the Lords of Brzostowski, Chreptowicz, Zamoiski, Felix Potocki, St. Poniatowski, as well as the Provincial Director von Schlichting at Roehrsdorff and the Chamberlain von Bojanowski at Nitsche, in the Fraustadt district.
+
+Such occurrences can also be noted in other parts of Poland, e.g., the reforms of the Kock estate reported by Bochenski.[^169]
+
+So it is evident that among the estate owners in the Polish territories, there were those who wisely progressed with
+
 [^169]:  A. Bocheński, Beitrag zur Gesch. der gutsherrl. bäuerl. Verhältnisse in Polen auf Grund archivalischer Quellen der Herschaft Kock. Krakau 1895\.
+
+[p. 323]
+
+the times by implementing reforms with their peasants, as well as those who remained at the opposite extreme, exploiting their subjects as much as possible. Although the latter are almost exclusively discussed, the majority of the estate owners are likely to be found neither among the former nor the latter, but somewhere in between.
+
+What has been said so far in this chapter about the peasants naturally only applies to the subordinate, noble corvée peasants. I have refrained from further describing their conditions, as these essentially corresponded to those of the Netze District; the same applies to the rent-paying farmers.
+
+To illustrate the variety of service relationships within the same estate, some information about the Polajewo estates is provided here. This originally noble property was owned by the Royal Prussian Maritime Trading Mill and gained domain status at the same time as the confiscation of the ecclesiastical and so on estates. The corvée peasants of this estate, during the South Prussian period, received either the beneficial ownership or the hereditary possession of their holdings in exchange for rent and services.[^170] The procedure was such that an agreement was made with an interested party if the previous owner was deemed unsuitable; the latter was then provided with a settlement and expelled without further ado, in accordance with the procedure approved by the King through a royal rescript dated December 12, 1800\.
+
+I include here the details of the services from the records. Unfortunately, there is again a complete lack of information about the size and nature of the holdings from which these services were rendered; it is only noted that nowhere does the relationship of the fields and services of one peasant correspond to those of another. The following services were provided per year:
+
+|  |  | Team services (Spanndienste) | Manual services (Handdienste) |
+| :---- | :---- | :---- | :---- |
+| 1. | Hauländer | “ | 4 |
+| 2. | other Freibauern[^171] | 3—82 | “ |
 
 [^170]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 178 ff.
 
 [^171]:  Es sind wohl Erbzinsleute und Okupnicy gemeint.
 
+[p. 324]
+
+|  |  | Team services (Spanndienste) | Manual services (Handdienste) |
+| :---- | :---- | :---- | :---- |
+| 3. | Ganzbauern | 82—208 | 186—260 |
+| 4. | are there Three-, Two- and One-day men[^171a] (that is | 52—156) |  |
+| 5. | Großkossäthen (team peasants) | 52—104 | 0—52 |
+|  | “ “ (hand peasants) | “ | 104—156 |
+| 6. | Kleinkossäthen | “ | 156—300 |
+| 7. | Halbbauern | 30—41 | “ |
+|  | do. | 52—53 | 6—88 |
+| 8. | Büdner | “ | 3—84 |
+| 9. | Komorniks (lodgers) | “ | 8—60 |
+
+During the South Prussian era, these services were reduced to "an appropriate measure" upon hereditary etc. granting, which unfortunately is not specified.
+
+As a general rule, the services of the domain peasants in South Prussia, after their renewed determination for full farmers,[^172] amounted to two days of team service (Spanntage) and one day of manual labour (Handtage) or one day of team service and two days of manual labour weekly. Furthermore, 1—2 bushels of oats, 1 pair of chickens, 1—2 Mandel of eggs, and 1—2 pieces of spun yarn per year. Additionally, a number of 'Struzen' (domestic work), 'Darmachen' or 'Dramachen' (unspecified, usually gardening tasks) and tłuki (requested or forced labour during sowing and harvest time).
+
+This was indeed perhaps three times as much as was demanded of the domain peasants in the Netze District.[^173] However, it is easily understandable that the reforms in East and West Prussia were not taken as a model in South Prussia, since the entire administration, due to the personality of Count Hoym, was conducted more along the lines of the Silesian model.
+
+This is probably the source of the entire difference in legislation between South Prussia and the Netze District, mentioned at the end of the previous chapter, to the extent that it cannot be
+
+[^171a]:  In der Woche; es sind das die eigentlichen kleinen Gespann-Bauern.
+
 [^172]:  Angaben des Reg.-Raths Hofmann in Posen. Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d.
 
 [^173]:  Vgl. Verord. V. 8\. November 1773\.
+
+[p. 325]
+
+attributed to the fact that after the suppression of the uprising of 1794, a large part of the planned reforms were abandoned, rather than implementing them with redoubled energy, as far as they were justified.
+
+---
+
+# **Chapter VI.** {#chapter-vi.}
+
+The Time of the Grand Duchy of Warsaw 1807–1815.
+
+When Napoleon created the Duchy of Warsaw through the constitution of July 22, 1807,[^174] with the King of Saxony as Grand Duke at the helm, to which the entire present-day province of Poznań belonged, except for 52 localities of the Netze District that remained part of West Prussia in 1807, he declared in Article 4, Part I of the constitutional document: 'All slavery (esclavage) is abolished, all citizens are equal before the law, the status of individuals is under the protection of the tribunals.
+
+The term “esclavage” here did not only mean serfdom, which had already been abolished in Prussian times, but also hereditary subjugation. One may hold the view that the abolition of Prussian laws during the war formally reversed the changes to the subjugation system that had been made in favour of the peasants. However, from now on (1807), not only was serfdom abolished, but also hereditary subjugation was completely done away with. This is evident from the decree of King Friedrich August of Saxony on December 24, 1807,[^175] “Regarding the Implementation of Article 4, Part One of the Constitution,” which will be discussed shortly. The Constitution not only further assured the peasants of the legal hearing, jurisdiction, and protection of their rights already granted to them during Prussian times, but the personal status of the hitherto subjugated peasants was extraordinarily improved by the abolition of the subjugation ties.
 
 [^174]:  Laube, Gesetzsammlung des vormal. Großherzogth. Warschau. Posen 1816\. Bd. I S. 1—22.
 
 [^175]:  Ebenda S. 28—30.
 
+[p. 326]
+
+Since it was necessary to more precisely define the relationship that existed between the landowners and the peasants after the abolition of subjugation, and particularly to establish the new relationship of those peasants who held their positions for an indefinite period without contracts, the aforementioned decree appeared on December 21, 1807, which due to its importance should be reproduced here in its wording:
+
+Article 1\. Every farmer and day labourer, who does not possess property rights in perpetuity or for a certain number of years due to a previous, voluntarily made agreement,[^176] can freely leave his current place of residence and settle wherever he wants within the Duchy of Warsaw.
+
+Article 2\. However, he is obliged to first report to the landowner, who does not have the right to hold him back, and to the authorities appointed for this purpose by the district administrative bodies, which must report to the higher authorities about anyone arriving or departing in their district.
+
+Article 3\. Those countrymen and day labourers who wish to remain in their current place of residence are granted the freedom to live there for another year, on the condition that they fulfil the same obligations to which they have been subjected so far. The landowner cannot force them to move out during this period, nor can he increase the services previously provided, regardless of what they may be called.
+
+Article 4\. Upon any request, authorised judicial persons will take on all voluntarily made contracts, whether they concern hereditary or temporarily secured possession, according to the mutual conditions entered into between the landowner and the countrymen, either with their previous or with another landowner. The judicial person is to act as a witness on behalf of the government and is personally responsible for ensuring 1\. whether the contracting parties are capable of entering into such voluntary contracts;
+
 [^176]:  Eigenthumsrecht ist hier wie „Besitzanspruch" zu verstehen.
+
+[p. 327]
+
+2\. whether the contract is truly being concluded freely and not under fear, coercion, or deceit. Every point of the negotiation must be precisely defined or described in the recorded protocol.
+
+Article 5\. Finally, any countryman who wishes to leave his current place of residence is obliged to hand over the property belonging to him to the landowner,[^177] which consists of the farming equipment and the sown crops. He cannot be exempted from this obligation unless he proves that he has lost this property after October 1, 1807, whether through livestock disease or other misfortunes.
+
+All other demands that the landowner could make against the farmer, and which the latter disputes, can be asserted through a lawsuit in court. However, under no circumstances can the landowner retain the farmer against his will, but is only entitled to seek his disputed property through legal means.
+
+As a supplement to this ordinance, the royal decree of January 18, 1810,[^178] established that the departing peasant persons should seek certificates from the authorities of the place, district, or department they were leaving, confirming that they had complied with the provisions of the decree of July 22, 1807, and that they would not be accepted at the place to which they were going without such certificates.
+
+The legislation of the Grand Duchy of Warsaw even granted, and this is to my knowledge the first case of its kind in Eastern Europe, some members of the peasant class, namely the property owners, political rights. The constitution was known to be a monarchical-constitutional one, and laws were to be decided in the Diet by the country's representatives. For this purpose, not only was the nobility elected, but also in community meetings. According to Article 58 of the Constitutional Document,[^179] all non-noble, property-owning citizens could participate in these elections,
 
 [^177]:  Im Sinne von Grund-, Boden- und sonstiges Eigenthum.
 
@@ -1078,32 +1280,136 @@ In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian
 
 [^179]:  Derselbe, Bd I S. 13\.
 
+[p. 328]
+
+thus also farmers if they were property owners.
+
+On July 23, 1809, the formation of municipalities and municipal self-administrations was ordered. However, the actual changes brought about by these measures were small, as everywhere the landowner remained the judicial lord and chairman of the municipality. Plichta[^180] does report that in the Płock Department, where the matter was pursued with the necessary seriousness, an excellent influence was exerted on the farmers appointed as 'village councillors.' “They felt elevated by their new dignity, began to pay attention to their behaviour, and also to work on the order in the village.” But the turmoil of war also put an end to any flourishing development here again.
+
+The change in applicable laws, which occurred with the introduction of the Code Civil as statutory law, could have no positive influence on peasant conditions. The French laws, assuming the equality of all inhabitants of the state, contained only general provisions, none that specifically related to the manorial-peasant relationships. Therefore, the conditions of the peasants during that epoch must solely be judged from the standpoint of Polish law and the new Warsaw laws.
+
+The ducal government had by no means considered the legislation in this regard as complete. Surveys were continually being carried out, and inquiries were being made to find a good basis for changes for the benefit of the peasants. However, as they had set themselves the insoluble task of improving the situation of the peasants without diminishing the landowners' rights, who were already financially weakened significantly by Napoleon's war and other financial demands, naturally no result was achieved. The only positive proposal that had almost come to fruition[^181] was to levy an annual
+
 [^180]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 222\.
 
 [^181]:  Ebenda Bl. 159\.
 
+[p. 329]
+
+tax of several thousand thalers on the landowners and to give it as a premium to the best peasant farmers in the Duchy to encourage them to purchase their farms as property. But before this certainly good plan could be executed, the Warsaw regime had come to an end again.
+
+From this brief epoch, the ordinance of December 21, 1807, seems to be of immense importance for shaping peasant conditions. It grants the corvée farmers, who hold their positions for an indefinite period (what was legally referred to in Prussia as “for cultivation and use against services and levies”), the right to leave them and to establish an existence elsewhere at their discretion. A simple deregistration with the landowner and the authorities sufficed; then the peasant, who had previously been tied to the land for his entire life, could go wherever he pleased, where he found lighter work or a fairer master. There was no longer any talk of ransom money, forced labour service, leaving behind adult children, etc., upon departure; only the inventory, which belonged to the landowner, had to be left behind. On the other hand, the landowner had to keep the peasant on his property for a year after the announcement of the ordinance, that is, until December 21, 1808, if he fulfilled the previous services; after that, he too could make arbitrary changes in the occupation of the positions.
+
+It is inexplicable how one could infer a mutual one-year termination right from the wording of Article 3\. Nonetheless, later Prussian legislation did just that. The Cabinet Order of May 3, 1815, stated that the mutual one-year termination right introduced during the Warsaw period should remain in place. However, the Warsaw laws do not reveal any such thing; they merely stipulated that the peasants in question had to be left in their positions with their previous rights for one more year after the publication of the above ordinance. However, it does seem that specific moving dates were indeed observed. For example, the records indicate usual moving dates such as
+
+[p. 330]
+
+St. John's Day (Johanni), St. George's Day (Georgi), Feast of the Immaculate Conception (Mariä Empfängnis), the feast day of St. Adalbert, and others. If a one-year notice was really common after 1808, it was in no way legally justified by the provisions of the ordinance of December 21, 1807\.
+
+This law has now given the peasants the opportunity to escape any oppression from their masters by simply leaving them, thereby exerting pressure on the landowners who could not do without their peasants, to reduce the burdens and make the treatment more lenient. On the other hand, the landowner could rid himself of peasants who seemed superfluous or useless to him without being forced to reoccupy the positions.
+
+Even though these two factors could have had a profound impact on the peasant situation, at least in the Poznań Government Department, everything remained the same. In the Netze District, the law seems to have had some effect, which will be discussed later. On the other hand, the consequences in inner Poland are said to have been extraordinary. A then Duchy of Warsaw official, the later Prussian Government Councilor Plichta, describes his personal observations as follows:[^182] “As soon as freedom was granted to the rural population, it began forcefully to tear itself away from the soil to which it had been inhumanly and unnaturally chained for centuries, particularly in the Płock Department. It gave notice en masse to their landlords regarding the land they possessed, thereby causing the landlords, given their inability to manage their farms other than through corvée labour, considerable alarm and making them inclined almost throughout to reduce the peasants' services and thus alleviate their lot. And, in order not to find themselves in the same predicament again, caused by such terminations, as long as the current state of culture and population continues in deeper Poland, most of them have endeavoured to enter into contracts with the peasants for as long a time as possible.”
+
 [^182]:  Ebenda, Vortrag des Reg.-Raths Plichta in der Kommission.
+
+[p. 331]
+
+However, these contracts still bore the stamp of one-sided superiority, even though they were voluntarily entered into, as the government, despite the relevant regulations, did not support the peasants—who were still mostly intellectually quite backward and dependent—in concluding the contracts to the extent that they would have been fully equal to the landlords.
+
+In fact, freedom of movement has resulted in a reduction of the peasants' burdens in those areas. Naturally, negative consequences could not be avoided for those peasants who gave up their property without having a new place to stay in sight, and who then unexpectedly did not find one. However, it is unlikely that this happened too frequently, because on many estates there were vacant farmsteads whose landlords were glad to find new tenants. One only has to read the descriptions provided by Beheim-Schwarzbach to readily admit that it was indeed in the interest of most landlords to attract as many new peasants as possible. Why should the effect of freedom of movement not be favourable back then when no landlord even considered the possibility that the peasants' land would ever actually be owned by the current tenants, when only a few considered the possibility of abolishing forced labour, and therefore almost everyone had an interest in having a large number of peasants? Despite this, the prevailing opinion in the literature is that the ordinance of December 21, 1808, did nothing but harm the peasant class, as freedom of movement was introduced without the landlords being obligated to reoccupy the positions.[^183] This view is a result of the widespread misconception that landlords generally had an interest in taking over vacant farmsteads, which may occasionally have been the case, but was by no means the rule, as already elaborated above. Thus, the statement of Minister
 
 [^183]:  Vgl. Schluß des Kapitels.
 
+[p. 332]
+
+Badeni[^184] was partly correct when he said, “the Warsaw law may have freed the peasants from their chains but also took away their boots,” but these words must at least be supplemented as follows: “however, the peasant could easily and without money buy new boots everywhere.”
+
+"In the Poznań Department," says Plichta, "it is true that peasants here and there have changed their landlords, but the obligations have apparently remained unchanged. The reason for this is to be found in the fact that there were very extensive estates here, whose few owners could assert all the advantages against the peasants that are available to monopolists. The fact that many of the local landlords were already familiar with the advantages of the large-scale farming common in other countries, without corvée labour, and therefore no longer considered the retention of the peasants as the only tools of agriculture to be absolutely necessary. Hence, they were not unsettled by the migrations of the peasants that also took place here, and that the peasants did not yet dare to migrate to distant regions, but usually restricted such migrations, either due to a lack of means or due to the shyness still attached to them from the time of serfdom, to the neighbourhood."
+
+However, these reasons do not seem to be entirely exhaustive, and the first one is incorrect, because a size difference between the estates of that time in Poznań compared to those in inner Poland is unlikely to be demonstrable. Moreover, it seems strange that the peasants in Poznań should have been too timid to make use of a freedom available to them to the same extent as the peasants in the eastern departments, who were certainly not at a higher level of culture. The number of landlords who would have liked to have dispensed with managing their estates through corvée labour is also unlikely to have been as large as Plichta assumes.
+
 [^184]:  Graf v. Rostworowski: Die Entwickelung der bäuerlichen Verhältnisse im Königreich Polen im XIX. Jahrhundert. Halle, 1896\.
+
+[p. 333]
+
+Much more plausible is what Zerboni di Sposetti, the later Chief President of the Province of Poznań, states in an opinion.[^185] He says, “The peasants in Poznań partly had no knowledge of the freedom they had gained,” which already sounds credible for the reason that the authorities who should have informed them of this law were precisely the landlords in their capacity as village chiefs, who had an interest in keeping their peasants without reducing their obligations; “also, the peasant, who wanted to leave his previous conditions and enter into more favourable ones on another estate, was taught that no changes of ownership were permissible during the war.” It is understandable that these statements usually sufficed to persuade the peasant, accustomed to blind obedience to his master, to stay.
+
+“One would have found the peasants in the Grand Duchy of Poznań,” Zerboni continues, “more enlightened about their situation, in a more favourable position, had the Royal Saxon decree fully taken effect. Human labour is an extremely sought-after commodity in Poland, for which every estate owner competes against the other. This decree could only bring about beneficial consequences for the peasants.”
+
+In the hope that landlords and peasants would conclude contracts for the properties, which had previously been made available for an indefinite period, officials had been sent to the various districts of the Grand Duchy according to Article IV, Section 2 of the ordinance, to record such contracts; however, this task made no progress in Poznań, and neither landlords nor peasants seemed inclined to put their mutual obligations into writing. It was in the interest of the landlords to keep as much leeway for their arbitrariness as possible; the Polish peasants, on the other hand, who generally could neither write nor read, had great respect for the written word and were very reluctant to sign contracts, behind which they always suspected deceit.
 
 [^185]:  Staats-Archiv zu Posen, Oberpräsidial-Akten, betr. die gutsherrl. bäuerlichen Verhältnisse, Generalia.
 
+[p. 334]
+
+In the Netze District, as already mentioned, the law seems to have actually led to a reduction in the burdens on the peasants. In the deliberations of the Bromberg Law Commission (1818), the member from the class of estate owners, Mr. von Loga, states that it is the general wish of the estate owners that in the event of upcoming redemptions, the services and burdens of the peasant holdings should be assessed according to the status quo of 1806, as after this time 'due to the burdens of war,' the peasant obligations have been almost universally reduced. One is probably not mistaken to see this reduction in obligations as a result of the ordinance of December 21, 1807, and not as a consequence of the war burdens, a view also expressed by the Poznań Law Commission, since the war burdens would have only caused extraordinary, momentary, not permanent remissions. But even if the war burdens would have caused this reduction in peasant obligations, which is hardly to be assumed, one would still see the beneficial effect of the Grand Ducal Warsaw ordinance in that the estate owners had not been able to raise the obligations again later, as this would have risked the departure of the peasants and thus of their necessary labour force.
+
+The renewed abolition of the peasant protection, exercised during part of the time of the first Prussian rule, followed automatically from the repeal of the Prussian laws. The official reports of later times contain no information that would suggest that this repeal had a particularly detrimental effect on the existence of the peasant holdings, as Klebs claims.
+
+Incidentally, there were also efforts at that time to make it obligatory for the estate owners to maintain the peasant holdings. Thus, the Bromberg government[^186] says in a report of May 3, 1816: “We have found in the files of the
+
 [^186]:  Ebenda.
+
+[p. 335]
+
+dissolved prefectural authorities general decrees by the same, which prohibit the withdrawal of rustic holdings for manor land, but there is no legal provision presented to justify these decrees,” etc.
+
+The content of the Warsaw legislation can thus be briefly summarised as follows: all peasants were made personally free, the subject associations and all obligations arising from them were abolished, village communities were created but without a good community constitution, and full freedom of movement was introduced for the service peasants holding their positions for an indefinite period.
+
+The effect of these changes in the Poznań Department was virtually nil or at least very low, whereas in the Netze District, as a result, there has been an almost universal reduction in peasant obligations.
+
+It is permissible to point out here the inaccuracies contained in Klebs' depiction of this legislative era.
+
+Klebs says that the Warsaw legislation led to all the formerly subject peasants, who under Prussian rule could only be dispossessed of their holdings by judgement and law, now being able to be dispossessed at the landlord's discretion after one year's notice, and that the abolition of peasant protection greatly disadvantaged them.
+
+The peasant-friendly provisions of the land law had indeed, as already mentioned, fallen out of effect due to the repeal of all Prussian laws. The loss of peasant protection was therefore a mere coincidence, not an intentional abandonment of peasant lands. This abolition hardly had any adverse influence during the Warsaw era, as Klebs claims; rather, the trend towards dispossession of peasants only gained momentum after 1815\. “Withdrawals of peasant holdings have occurred here and there under the protection of laws under the previous (Warsaw) government,” says a well-informed contemporary,[^187] so certainly not on a large scale.
 
 [^187]:  A. Thoma, Geh.-St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 c.
 
+[p. 336]
+
+The provisions on permissible termination do not concern, as Klebs suggests (he also incorrectly speaks of a one-year termination right created by the law), "all former subjects," but only those who held their positions for an indefinite period. This does not include the inheritable tenants and also not the contract farmers (time lessees). Klebs seems to have come to his understanding because the article of the law speaks of "property rights forever or for a certain time," when it should have more accurately said "rights to the position forever or for a definite time;" because it refers to all farmers except those who are sitting "at the mere favour of the lord" for an indefinite period. The law is characterised by such faulty expressions. For example, it always uses the term "hereditary lord" and "new hereditary lord," although the law specifically abolishes hereditary subjugation; it mentions "land ownership, which consists of the Hofwehr (farm equipment), the buildings, and the sowing," from which one could conclude that the fields and meadows, etc., were not included, and so on. However, it emerges from the entire content of the law that its provisions only apply to the one class of rural inhabitants set for an indefinite period, and that disadvantages for the other classes, which had no property, cannot be derived from it, as Klebs portrays this to us in the most horrifying images.
+
+All officials who lived through that time either assume this as self-evident or explicitly point it out. For example, Appellate Court Counselor Fischer says:[^188] "The ordinance refers, as far as it speaks of farmers and their possessions, only to the peasant owners who had manorial farms for cultivation and use for services to be performed for an indefinite period."
+
+Klebs concludes as a result of his, as shown above, incorrect understanding: "Even those residents who held their positions with a hereditary right of use
+
 [^188]:  Geh. St.-Arch. Rp. 87 A. Reg. Gen. Nr. 18 d. Bl. 51\.
+
+[p. 337]
+
+and often had their own buildings and inventory, could be removed after the expiry of one year. In several cases, the landlords exercised their rights, but even more often, the same was used to increase the peasants' burdens, which was previously forbidden."
+
+I have previously explained that hereditary corvée farmers, at least in South Prussia, were almost only present in the crown lands. If there were any in noble estates, they usually bought the inventory and the Hofwehr (farm equipment), and the land was then given to them hereditarily. None of the contemporaries of that time say anything about their rights or those of the time lessees being curtailed during the Grand Duchy of Warsaw, even though numerous essays by officials and private individuals are included in the files I used. Nor is there anywhere talk of an increase in burdens during the Warsaw era, but rather often of a reduction of the same.
+
+Klebs provides this flawed depiction of the impact of the Warsaw legislation, whose good side and intentions, which I have highlighted above, he does not recognize.
+
+Knapp[^189] has given a judgement on the Warsaw legislation, which he knows from Dönniges' brief description;[^190] wherein he characteristically "points out" and gives the following sentences: "From December 21, 1808, the former subjects, now completely free people, were no longer protected if they did not hold their possessions hereditarily, but only for an indefinite period; the former hereditary lord could terminate their tenure, and it might have been poor consolation that they could also terminate his. They were free and at the same time uprooted."
+
+"Through this, the Polish landlords had achieved exactly what those in the province of Prussia were also expecting at that time, but could not obtain so unconditionally: 'Freedom for the peasants, but the land for us.'"
+
+"Not as if they had immediately taken possession of all peasant land; they did it only as needed."
 
 [^189]:  Knapp a. a. O. Theil I S. 206\.
 
 [^190]:  Dönniges a. a. O., Bd. I S. 317\.
 
+[p. 338]
+
+I have previously explained that there was by no means the level of interest among the landlords in taking over peasant lands, as Knapp assumes. The peasants were no more or less "uprooted" after December 21, 1808, than they had always been until the introduction of peasant protection in South Prussian times (1797). It was also not such a poor consolation for them to have the right to terminate the landlords, because from my previous explanations it follows that in certain regions it was precisely the peasants who made the most extensive use of this right, while the landlords, precisely because they usually had an interest in keeping their peasants, often found themselves compelled to reduce their services. On the other hand, there is nowhere to be seen that the landlords had already frequently exercised their right to terminate and had taken over the properties.
+
+"The majority of the residents have been in undisturbed possession of their farms for a long period of time, despite the termination rights granted to the landlords by law; most of them do not even know how very insecure their ownership rights are," it says at one point in the files.[^191]
+
+The claim that the landlords in the province of Prussia had the tendency at that time to give “freedom to the peasants, the land for us,” also seems to me to be an erroneous exaggeration; for from Knapp's source[^192] excerpts it only becomes apparent that the nobility's aspiration was to gain freer control over the peasant lands.
+
+The wishes aimed in that direction appear, when considering the conditions after the devastating war, to be partly justified for that time and have also been appropriately considered in the edict of October 9, 1807, and the accompanying regulations. However, to the extent that they go beyond
+
 [^191]:  Staats-Archiv zu Posen, Generalakten der Pos. Regierung, betr. d. gutsherrl. bäuerlichen Verhältnisse.
 
 [^192]:  Knapp a. a. O. Theil II S. 147—163.
 
-[^167]:  Stenger a. a. O. S. 249\.
+[p. 339]
 
-[^171a]:  In der Woche; es sind das die eigentlichen kleinen Gespann-Bauern.
+the bounds of what is justified, they still do not, in my opinion, allow for the exaggerated conclusion that Knapp draws, namely that the landlords generally aspired to take the peasants' land for themselves in return for the freedom of the peasants—i.e., to completely eliminate the peasant class from the world. A sharp, albeit not total, conflict of interest between peasants and landlords emerged, in my view, only when the project of the proprietary allocation of lands to the corvée farmers was raised by the state. At that time, the landlords feared that their previously undisputed property rights to the “for cultivation and use” leased-out peasant farms would be taken away from them. Not only the fact of the impending state intervention in the property rights of the landlords but also the circumstance that they feared they would not be sufficiently compensated, and also considered most of the service peasants incapable of managing independently and properly fulfilling their new rental payments; moreover, that they faced a shortage of labour and a complete, costly, forced overhaul of their farms, make the existential struggle at that time seem as understandable as it is incomprehensible why the landlords should have previously sought to acquire all the peasants' lands as compensation for their personal freedom.
+
+In 1813, the Grand Duchy of Warsaw was occupied and organised by Russia. Russian authorities also dealt with the peasant conditions, although no significant reforms occurred in the short period until the Treaty of Paris.

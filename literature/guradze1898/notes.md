@@ -41,10 +41,24 @@ the editor's file is corrected: the print's own spellings and slips stand
 emphasis is not rendered, as in the editor's file. Each note stands at the
 foot of the page where its number is. The print's "ꝛc." (etc.), which the
 OCR read as "u.", is restored. **The German is done: all of pp. 243-339,
-read 2026-11-30.** The English has its page marks for chapter I only
-(pp. 243-257); the rest of it, and cutting the work by page on the site
-(`work.yml`), wait until the English is done (the editor: translations
-later).
+read 2026-11-30.** **The English is done too (2026-12-01)**, and the site
+cuts the work by printed page (`work.yml`, `[p. N]` marks; the index's
+exceptions and the link `guradze1898-emancipation` moved from chapter keys
+to pages). How the English of chapters II to VI was made:
+
+- **Pp. 258-300 (most of chapters II and III) were never translated**: the
+  editor's English file carries the German there. At the editor's word
+  (Sonnet translation, Claude checks) six Sonnet sub-agents translated it in
+  batches, six others reviewed each batch against the German (one error
+  found: "unmarried" for "vacant"), and Claude settled the terms across the
+  batches (Annehmungsbriefe as "letters of acceptance (Annehmungsbriefe)",
+  the domain office's people, "Hofgericht", "dependants"). The text is
+  `intake/translation/a1.md` to `b3.md`, spliced in by `build.py`.
+- **Pp. 301-339**: five Sonnet chapter readers read the editor's English
+  against the corrected German and proposed the page starts and the
+  corrections; Claude checked every row before it went in (three changed:
+  pp. 304, 324, 332). The rows are in `corrections_en.tsv` and
+  `page_starts_en.tsv`.
 
 Found:
 

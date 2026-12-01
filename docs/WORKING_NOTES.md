@@ -1426,6 +1426,23 @@ cloud branches").
   broken across the page turn stays whole on the first page, and the next
   page's mark goes before the next whole word. `intake/build.py` of
   `guradze1898` refuses an anchor that splits a word; five had.
+- **Check that the editor's English is English before aligning it**
+  (Guradze, 2026-12-01): pp. 258-300 of their English file were the German
+  left untranslated, which only the chapter readers noticed. Read a sample
+  of every chapter first.
+- **Sonnet sub-agents for a book's English** (Guradze, 2026-12-01), which
+  worked: (1) one chapter reader per chapter, given the corrected German
+  and the English, returning page starts and corrections as TSV rows with
+  a reason each; (2) for untranslated stretches, translators in batches of
+  about seven pages with the house terms in the brief, then a different
+  Sonnet reviewer per batch against the German; (3) Claude reads every row
+  and settles the terms across batches (batches drift: "office subjects",
+  "Court of Appeal"). Claude changed 3 of about 80 reader rows; the
+  reviewers found one real error in 43 translated pages.
+- **A literature link naming several passages needs an `about` note for
+  each** (`literature_site.py` stops without one). When a work moves from
+  chapter cuts to pages, move its `literature/index.yml` exceptions and
+  `literature/links.yml` passages to the new keys too.
 - **`build_literature.py` rewrites the whole literature dataset**, and drops
   `dataset/literature/mentions.json` until the later steps of regenerate.py
   make it again. To test one work, run it and then `git checkout -- dataset`

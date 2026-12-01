@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 Full history of decisions and corrections applied to the corpus, database, and reports. `NEEDS_CONFIRMATION.md` tracks only what's still open â€” this is the record of everything already settled.
 
@@ -6664,3 +6664,8 @@ sources-icon.html`).
 - The editor's text of Guradze's *Der Bauer in Posen* is the version printed in the *Zeitschrift der Historischen Gesellschaft für die Provinz Posen* XIII (1898), pp. 243-339, not the Halle dissertation that archive.org's copy holds (another title, preface and pages). Read page by page against the University of Toronto's scan of the volume (archive.org, `zeitschrift1314histuoft`) at the editor's word: 119 corrections of the OCR, the print's "A." and "B.", its "ꝛc.", the Polajewo table of pp. 323-324 and a lost note (171a) restored; the print's own slips kept and listed. Every page carries its `[p. N]` mark and every note stands on its page.
 - The English's notes were copies of the German ones, numbered on their own: they now take the German numbers, three translator's queries dropped. The English of chapter I is paged and put right where it got the German wrong; the rest waits for the editor's word (translations later), and the site keeps cutting the work by chapter until then.
 - Made by `literature/guradze1898/intake/build.py` from the editor's two files, kept unchanged, and the lists beside it. TODO t032 now asks for the English.
+
+## 2026-12-01 - Guradze (1898): the English completed and the work cut by page
+
+- Pp. 258-300 of the editor's English (most of chapters II and III) were the German left untranslated. At the editor's word they were translated by Sonnet sub-agents in six batches, each reviewed by another against the German, and Claude settled the terms (`intake/translation/`).
+- The English of chapters II to VI was read against the corrected German by Sonnet chapter readers; Claude checked their 83 rows of corrections and page starts before they went in. Both languages now carry `[p. N]` marks, and the site shows the work page by page (pp. 243-339). The index exceptions and the link `guradze1898-emancipation` moved to page keys (p. 325). TODO t032 closed.

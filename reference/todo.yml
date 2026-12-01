@@ -153,22 +153,6 @@ items:
   audit_note: ''
   editor_note: 'I don''t see any links when looking at document 85? / Claude (2026-11-27): the links are
     in the closed "About this document" panel.'
-- id: t032-correct-guradze-s-text
-  group: The literature (begun 2026-10-19)
-  title: Bring Guradze's English into line with the corrected German
-  kind: waiting
-  text: The German of Guradze (1898) has been read against the print it follows (the Zeitschrift der Hist.
-    Ges. für die Provinz Posen XIII, pp. 243-339) and carries the page numbers. The English has them for
-    chapter I only, and in chapter I it also had to be put right where it got the German wrong. Chapters
-    II to VI need the same, and then the site can show the work page by page instead of by chapter.
-    You asked for the translations to wait; say when Claude should do them.
-  options: []
-  links:
-  - type: lit
-    slug: guradze1898
-    label: Guradze (1898)
-  nc: The literature
-  audit_note: ''
 - id: t033-add-the-missing-page
   group: The literature (begun 2026-10-19)
   title: Add the missing page 27 mark in Paciorkowski's English
@@ -1222,6 +1206,11 @@ items:
   nc: The literature
   audit_note: ''
 done:
+- id: t032-correct-guradze-s-text
+  title: Bring Guradze's English into line with the corrected German
+  date: '2026-12-01'
+  answer: Sonnet translation, Claude checks
+  note: 'The untranslated pp. 258-300 translated by Sonnet sub-agents and reviewed; the rest corrected and paged; the site cuts the work by printed page (literature/guradze1898/notes.md).'
 - id: t943-third-judgment-year
   title: 'Konin Gr.142: is the corrected year 1771 or 1770?'
   date: '2026-11-29'

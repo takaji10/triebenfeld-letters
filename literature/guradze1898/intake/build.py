@@ -31,7 +31,7 @@ The page mark `[p. N]` stands on its own line before the anchor, splitting the p
 the page turns. Each note goes to the foot of the page where its number stands in the text.
 The editor's Google Docs table of contents (not in the print) is left out of both files.
 """
-import os, re, sys, csv
+import os, re, sys, csv, glob
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = os.path.dirname(HERE)
@@ -100,8 +100,8 @@ def drop_contents(body):
     return re.sub(r'\n{3,}', '\n\n', body)
 
 
-def paginate(body, notes, starts_tsv, problems):
-    starts = [(int(p), unescape(a)) for p, a in read_tsv(starts_tsv)]
+def paginate(body, notes, starts_tsv, problems, marked=()):
+    starts = sorted([(int(p), unescape(a)) for p, a in read_tsv(starts_tsv)] + list(marked))
     cuts = [(FIRST_PAGE, 0)]
     for page, anchor in starts:
         n = body.count(anchor)
@@ -156,13 +156,59 @@ def english(notes, problems):
             return m.group(0)
         return '' if g is None else f'[^{g}]'
     body = re.sub(r'\[\^(\d+)\]', renumber, body)
-    return drop_contents(apply(body, 'corrections_en.tsv', problems))
+    body = drop_contents(apply(body, 'corrections_en.tsv', problems))
+    return translations(body, problems)
+
+
+def translations(body, problems):
+    """Splice in the passages the editor's English left in German (intake/translation/*.md).
+
+    Each file: a line "from: <text>" (where the German run begins in the English) and a line
+    "to: <text>" (the first text kept after it), a blank line, then the English, with a line
+    "[p. N]" where each printed page begins. The files of one run are taken in name order and
+    joined; the first and last file of a run carry its from and to. -> body, [(page, anchor)]
+    """
+    marked, runs, cur = [], [], None
+    for path in sorted(glob.glob(os.path.join(HERE, 'translation', '*.md'))):
+        text = open(path, encoding='utf-8').read()
+        head, _, eng = text.partition('\n\n')
+        meta = dict(l.split(': ', 1) for l in head.splitlines() if ': ' in l)
+        if 'from' in meta:
+            cur = {'from': unescape(meta['from']), 'parts': []}
+        cur['parts'].append(eng.strip())
+        if 'to' in meta:
+            cur['to'] = unescape(meta['to'])
+            runs.append(cur)
+            cur = None
+    for run in runs:
+        a, b = body.find(run['from']), body.find(run['to'])
+        if body.count(run['from']) != 1 or body.count(run['to']) != 1 or b < a:
+            problems.append(f"translation: from {run['from'][:40]!r} / to {run['to'][:40]!r} not found once, in order")
+            continue
+        eng = '\n\n'.join(run['parts'])
+        body = body[:a] + eng + '\n\n' + body[b:]
+    # each "[p. N]" line gives the page start: the words after it, as many as make them unique
+    pieces = re.split(r'(?m)^\[p\. (\d+)\]\n+', body)
+    body = pieces[0]
+    pending = []
+    for k in range(1, len(pieces), 2):
+        pending.append((int(pieces[k]), len(body)))
+        body += pieces[k + 1]
+    for page, at in pending:
+        words = re.split(r'(\s+)', body[at:at + 400])
+        for n in range(9, len(words), 2):
+            anchor = ''.join(words[:n]).strip()
+            if body.count(anchor) == 1:
+                break
+        marked.append((page, anchor))
+    return body, marked
 
 
 def build(problems):
     gbody, notes = german(problems)
     gmd, gpages = paginate(gbody, notes, 'page_starts.tsv', problems)
-    emd, epages = paginate(english(notes, problems), notes, 'page_starts_en.tsv', problems)
+    ebody, marked = english(notes, problems)
+    emd, epages = paginate(ebody, notes, 'page_starts_en.tsv', problems, marked)
     return {'original.md': (gmd, gpages), 'english.md': (emd, epages)}, notes
 
 
