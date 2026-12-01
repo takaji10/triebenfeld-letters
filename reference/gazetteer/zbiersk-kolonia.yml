@@ -12,14 +12,25 @@ location:
   precision: identified
   lat: 51.949747
   lon: 18.16407
-text_en: Settlement east of Stawiszyn, on the northern edge of a forest complex a few square
+text_en: >-
+  Settlement east of Stawiszyn, on the northern edge of a forest complex a few square
   kilometres in area. Its Evangelical cemetery is approximately 25 kilometres southeast of the
   Trąbczyn area; it is in the survey of the Evangelical cemeteries because some Zelmers from
   the Trąbczyn area moved to Zbiersk Kolonia and the nearby settlement of Łyczyn. The Słownik
   geograficzny records the colony of Zbiersk, gmina and parish of Zbiersk, powiat kaliski, 3
   versts from Stawiszyn, with 30 houses, 336 inhabitants and a school of its own; in 1827 the
   colony *Holendry* had 22 houses and 117 inhabitants, and in 1886 the colony had 23 holdings
-  and 420 Morgen.[^1]
+  and 420 Morgen.[^1] Founded as the Zbierskie Olędry by Stanisław Dzik Kożuchowski, land
+  judge of Wieluń, by a charter given at Zbiersk on 16 December 1761: the colonists were
+  settled in the forest with eight free years to clear it, fourteen of them on a huba each;
+  half a huba each went to the teacher and the inn, and a plot of 15 by 15 rods to the burial
+  ground (*kirchow*).[^2]
+additions_de: >-
+  Gegründet als Zbierskie Olędry von Stanisław Dzik Kożuchowski, Landrichter von Wieluń,
+  durch ein am 16. Dezember 1761 in Zbiersk ausgestelltes Privileg: Die Kolonisten wurden
+  mit acht Freijahren zur Rodung im Wald angesiedelt, vierzehn von ihnen auf je einer Hufe;
+  je eine halbe Hufe erhielten der Lehrer und der Krug, und ein Grundstück von 15 mal 15
+  Ruten wurde für den Begräbnisplatz (*kirchow*) bestimmt.
 names:
 - form: Zbiersk Kolonia
   year: null
@@ -43,4 +54,19 @@ footnotes:
     locator: t. XIV, p. 516
     status: missing
   note: null
+- n: 2
+  text: Chodyła 33, 87; charter of Zbierskie Olędry, 16 December 1761 (Chodyła, p. 33, note 50)
+  refs:
+  - source: chodyla2015
+    locator: p. 33
+    link: /literature/chodyla2015/#p-33
+    status: linked
+  - source: chodyla2015
+    locator: p. 87
+    link: /literature/chodyla2015/#p-87
+    status: linked
+  - source: zbiersk-charter-1761
+    locator: charter of 16 December 1761
+    status: missing
+  note: Claude's addition
 review: []

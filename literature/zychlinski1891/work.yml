@@ -28,29 +28,26 @@ english_by: Claude
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  Teodor Żychliński's account of the Counts Miączyński, in his genealogy of
-  the Polish nobility: Stanisław Miączyński, who married
-  Michalina Prusimska, the heiress of Trąbczyn, in August 1809, and their
-  descendants to 1888. Żychliński gives Stanisław's service as adjutant to
-  Prince Józef Poniatowski, with the order of the day of 1809 and the Prince's
-  letter of 1812, and the marriage settlement. Stanisław, dying in Berlin in
-  1845, divided the estates among his four sons, and Trąbczyn went by sale to
-  Mieczysław, who later sold it to Włodzimierz. The pages close with the
-  newspaper notices of the deaths of Michalina in 1851 and Włodzimierz in
-  1879, and with Włodzimierz's nephew Władysław, heir of Trąbczyn. A footnote
-  dates the death of Michalina's mother, Maryanna Dąmbska, to Padua, 1797.
+  A genealogy of Count Stanisław Miączyński—who married Michalina Prusimska,
+  heiress of Trąbczyn, in August 1809—and their descendants to 1888. It covers
+  Stanisław's service as adjutant to Prince Józef Poniatowski (quoting the
+  1809 order of the day and the Prince's 1812 letter), the marriage
+  settlement, and the division of his estates on his death in Berlin in 1845,
+  when Trąbczyn passed by sale to Mieczysław and then to Włodzimierz. It
+  closes with newspaper death notices for Michalina (1851) and Włodzimierz
+  (1879) and with Włodzimierz's nephew Władysław, heir of Trąbczyn; a footnote
+  dates the death of Michalina's mother, Maryanna Dąmbska, to Padua in 1797.
 account_de: >-
-  Sieben Seiten aus Teodor Żychlińskis Genealogie des polnischen Adels, aus
-  seiner Darstellung der Grafen Miączyński: Stanisław Miączyński, der im
-  August 1809 Michalina Prusimska, die Erbin von Trąbczyn, heiratete, und ihre
-  Nachkommen bis 1888. Żychliński gibt Stanisławs Dienst als Adjutant des
-  Fürsten Józef Poniatowski, mit dem Tagesbefehl von 1809 und dem Brief des
-  Fürsten von 1812, und den Ehevertrag. Stanisław teilte, als er 1845 in
-  Berlin starb, die Güter unter seine vier Söhne, und Trąbczyn ging durch Kauf
-  an Mieczysław, der es später an Włodzimierz verkaufte. Die Seiten schließen
-  mit den Zeitungsnachrichten vom Tod Michalinas 1851 und Włodzimierz' 1879
-  und mit Włodzimierz' Neffen Władysław, dem Erben von Trąbczyn. Eine Fußnote
-  setzt den Tod von Michalinas Mutter, Maryanna Dąmbska, nach Padua, 1797.
+  Eine Genealogie des Grafen Stanisław Miączyński — der im August 1809
+  Michalina Prusimska, die Erbin von Trąbczyn, heiratete — und ihrer
+  Nachkommen bis 1888. Sie behandelt Stanisławs Dienst als Adjutant des
+  Fürsten Józef Poniatowski (mit dem Tagesbefehl von 1809 und dem Brief des
+  Fürsten von 1812), den Ehevertrag und die Teilung seiner Güter nach seinem
+  Tod 1845 in Berlin, als Trąbczyn durch Kauf an Mieczysław und später an
+  Włodzimierz ging. Sie schließt mit den Zeitungsnachrichten vom Tod
+  Michalinas (1851) und Włodzimierz' (1879) sowie mit Włodzimierz' Neffen
+  Władysław, dem Erben von Trąbczyn; eine Fußnote setzt den Tod von Michalinas
+  Mutter, Maryanna Dąmbska, nach Padua 1797.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

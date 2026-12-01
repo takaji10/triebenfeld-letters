@@ -26,11 +26,15 @@ hits_docs_count: 61
 
 *Dated forms of the name:* *Łukom*; *Lukome* 1240 [^42].
 
-Village southwest of Zagórów. First mentioned as *Lukome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^42] Łukom was also an estate owned by the Ścibor-Chełmski family roughly from the 15th to 19th centuries. In 1884 it was 204 *włóka* (5,850 Morgen or 33 km²) in size and included the settlements of Łukom, Łukomska Huta, Bukowe, Imielno, Małgorzatów, Myszaków, and Adamierz.[^43] *Lukom* (Łukom 1766); with a chapel and water mill (Gilly 1802); with a tavern (Reymann 1834); with a manor house (Richter 1843). Also see *Koczogowa*.
+Village southwest of Zagórów. First mentioned as *Lukome* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^42] Łukom was also an estate owned by the Ścibor-Chełmski family roughly from the 15th to 19th centuries. In 1884 it was 204 *włóka* (5,850 Morgen or 33 km²) in size and included the settlements of Łukom, Łukomska Huta, Bukowe, Imielno, Małgorzatów, Myszaków, and Adamierz.[^43] *Lukom* (Łukom 1766); with a chapel and water mill (Gilly 1802); with a tavern (Reymann 1834); with a manor house (Richter 1843). Also see *Koczogowa*. In 1767 people of Łukom, on the order of its owner, raised a dike at the end of the Stawisko, on Trąbczyn ground by the Łukom boundary; the dammed water flooded the fields and meadows of the Olęders settled in the Trąbczyn woods, so that four of them could not mow their meadows.[^44] Before 1789 the owners of the Łukom and Łomów estates founded the Olęder settlements of Bukowe (Łomowskie Olędry), Imielno, Myszakówek and Stara Huta (Zagórowskie Olędry).[^45]
 
 [^42]: [Zakrzewski, vol. 1, No. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
 [^43]: “Łukom” 818.
+
+[^44]: [APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767.]({% endraw %}{{ '/documents/app53170koningr114/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr114/2/' | relative_url }}{% raw %}))
+
+[^45]: [Chodyła 70; APP 53/64/0/-/Kalisz Tab.21, leaf 8v, entry 44; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53640kalisztab21/1/' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

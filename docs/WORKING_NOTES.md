@@ -5948,4 +5948,11 @@ beside it; **answered and built the same day** (the holding's `notes.md`; folds 
   (the editor, 2026-12-01, Lidmanowski): `life` as usual, and
   `life_note` / `life_note_de` in `reference/people_bios.yml` naming
   where the dates come from; `people-card.html` shows it under the bio.
-  A newspaper item's `author:` is data only: no page displays it.
+  A newspaper item's `author:` is data only: no page displays it.- **Holding page headings use ull_title directly** (the editor, 2026-12-01,
+  t094): site/_layouts/unit.html renders u_full | default: u_card as the
+  <h1>, so shortened [...] card titles stay on the Sources cards only and
+  are never repeated on the holding's own page.
+- **Chodyła gazetteer additions** (2026-12-01, t090): dditions_de: stores
+  the German translation of Claude's added sentences beside 	ext_en, and
+  Wąsicki (1953) p. 165 (literature/wasicki1953/intake/poznan_table.csv)
+  now holds the Pyzdry/Lisowo row directly.

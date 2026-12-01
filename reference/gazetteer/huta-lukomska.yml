@@ -12,7 +12,8 @@ location:
   precision: identified
   lat: 52.111638
   lon: 17.83022
-text_en: Village south of Łukom. Mentioned as *Huta* in a 1761 compromise decree from Ląd Abbey concerning the borders between the estates of Łukom and Drzewce.[^25] According to Chodyła, Huta Łukomska (then known as *Stara Huta*) was established as a settlement before 1789 (likely before 1766, as it was included on Łukom 1766) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included Myszakówek and *Zagórowskie Olędry*.[^26] Occasionally referenced without the *Łukomska* name, making it difficult to distinguish in metrical records between Huta Trąbczyńska. *Huta* (Łukom 1766); *Stara Huta* (Gilly 1802); *Huta Lakomska* (Richter 1843); *Stara Huta* (Chrzanowski 1858).
+text_en: Village south of Łukom. Mentioned as *Huta* in a 1761 compromise decree from Ląd Abbey concerning the borders between the estates of Łukom and Drzewce.[^25] According to Chodyła, Huta Łukomska (then known as *Stara Huta*) was established as a settlement before 1789 (likely before 1766, as it was included on Łukom 1766) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included Myszakówek and *Zagórowskie Olędry*.[^26] Occasionally referenced without the *Łukomska* name, making it difficult to distinguish in metrical records between Huta Trąbczyńska. *Huta* (Łukom 1766); *Stara Huta* (Gilly 1802); *Huta Lakomska* (Richter 1843); *Stara Huta* (Chrzanowski 1858). In 1791 Stara Huta had 37 inhabitants, all Catholics; the Prussian register of about 1797 lists *Stara Huta Lukom.* with 9 houses and 45 inhabitants.[^27]
+additions_de: Im Jahr 1791 hatte Stara Huta 37 Einwohner, sämtlich Katholiken; das preußische Verzeichnis von etwa 1797 führt *Stara Huta Lukom.* mit 9 Häusern und 45 Einwohnern auf.
 names:
 - form: Huta Łukomska
   year: null
@@ -82,4 +83,16 @@ footnotes:
     link: /literature/chodyla2015/#p-70
     status: linked
   note: null
+- n: 27
+  text: ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791); AGAD 1/169/0/1/1745, entry 281
+  refs:
+  - source: adwl85
+    locator: leaf 34a
+    link: /documents/adwl85/2/
+    status: linked
+  - source: agad1745
+    locator: entry 281
+    link: /documents/agad1169011745/1/#p6
+    status: linked
+  note: Claude's addition
 review: []

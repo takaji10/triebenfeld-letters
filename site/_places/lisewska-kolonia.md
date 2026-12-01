@@ -21,9 +21,11 @@ hits_docs_count: 0
 
 *Dated forms of the name:* *Lisewska Kolonia*.
 
-Colony next to the village of Lisewo, in the Zagórów area. The Słownik geograficzny records it as a colony, in gmina Dłusk, parish of Zagórów, powiat słupecki.[^1]
+Colony next to the village of Lisewo, in the Zagórów area. The Słownik geograficzny records it as a colony, in gmina Dłusk, parish of Zagórów, powiat słupecki.[^1] Kolonia Lisewo was founded with German Lutheran settlers in the Frederician colonisation of South Prussia, on the state domain of Pyzdry, as a colony by the Lisewo demesne farm; in 1804 it had 20 families, 99 people, on 23 łany and 13 morgen. It is not the earlier Lisewskie Olędry (Olsz, Olszowiec), founded north-west of Lisewo after 1765.[^2]
 
 [^1]: [Słownik geograficzny, t. V, p. 301.]({% endraw %}{{ '/literature/slownik/#p-c11' | relative_url }}{% raw %})
+
+[^2]: [Chodyła 32-33; Wąsicki (1953), p. 165.]({% endraw %}{{ '/literature/chodyla2015/#p-32' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-33' | relative_url }}{% raw %})) ([also]({% endraw %}{{ '/literature/wasicki1953/#p-165' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

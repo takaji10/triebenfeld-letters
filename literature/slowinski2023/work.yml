@@ -36,26 +36,23 @@ english_by: "the editor's files"
 pages:
   mark: '^<!-- s\. (?P<page>\S+)( \[PDF \d+\])? -->$'
 account_en: >-
-  Mirosław Słowiński, the author of Zagórów. Album miasta (2007), edits and
-  discusses a hoard of letters found in 1995 walled up in the former cantor's
-  house at Łazińsk, in a book published at Konin in 2023. They are the letters
-  of Bruno Edwin Mielke, a Wehrmacht private from Łazińsk who served on the
-  Arctic front at Petsamo from 1942 to 1944, and of his family at home,
-  written from February 1940 to May 1944. The letters are given in Polish
-  translation, with the author's commentary, an introduction on the German
-  settlement around Zagórów, and an appendix with a German-era note on Łazińsk
-  and the lists of the hoard and of the cantor's library.
+  An edition and study of a hoard of letters found in 1995 walled up in the
+  former cantor's house at Łazińsk: the correspondence of Bruno Edwin Mielke,
+  a Wehrmacht private from Łazińsk who served on the Arctic front at Petsamo
+  from 1942 to 1944, and his family at home, written from February 1940 to May
+  1944. The letters appear in Polish translation with commentary, an
+  introduction on German settlement around Zagórów, and an appendix with a
+  German-era note on Łazińsk and inventories of the hoard and the cantor's
+  library.
 account_de: >-
-  Mirosław Słowiński, der Verfasser von Zagórów. Album miasta (2007), gibt
-  einen 1995 im ehemaligen Kantorhaus von Łazińsk eingemauert gefundenen
-  Briefschatz heraus und bespricht ihn, in einem 2023 in Konin erschienenen
-  Buch. Es sind die Briefe des Bruno Edwin Mielke, eines Wehrmachtsoldaten aus
-  Łazińsk, der von 1942 bis 1944 an der Eismeerfront bei Petsamo diente, und
-  seiner Familie daheim, geschrieben vom Februar 1940 bis zum Mai 1944. Die
-  Briefe stehen in polnischer Übersetzung, mit dem Kommentar des Verfassers,
-  einer Einleitung über die deutsche Besiedlung um Zagórów und einem Anhang
-  mit einer Notiz der deutschen Zeit über Łazińsk und den Verzeichnissen des
-  Fundes und der Bibliothek des Kantors.
+  Edition und Untersuchung eines 1995 im ehemaligen Kantorhaus von Łazińsk
+  eingemauert gefundenen Briefschatzes: der Briefwechsel von Bruno Edwin
+  Mielke, einem Wehrmachtsoldaten aus Łazińsk, der von 1942 bis 1944 an der
+  Eismeerfront bei Petsamo diente, und seiner Familie daheim, geschrieben vom
+  Februar 1940 bis zum Mai 1944. Die Briefe stehen in polnischer Übersetzung
+  mit Kommentar, einer Einleitung über die deutsche Besiedlung um Zagórów und
+  einem Anhang mit einer Notiz der deutschen Zeit über Łazińsk sowie den
+  Verzeichnissen des Fundes und der Bibliothek des Kantors.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

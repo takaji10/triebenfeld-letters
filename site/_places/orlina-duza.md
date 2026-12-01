@@ -26,7 +26,11 @@ hits_docs_count: 0
 
 *Dated forms of the name:* *Orlina Duża*.
 
-Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the largest of the cemeteries of the area, surrounded by a low stone wall, with many headstones well preserved and still standing, and a separate section for infants; a carved stone gravestone of the Jursch family names a birth of Gustav Jursch in Pleschen (Pleszew) in 1797.
+Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the largest of the cemeteries of the area, surrounded by a low stone wall, with many headstones well preserved and still standing, and a separate section for infants; a carved stone gravestone of the Jursch family names a birth of Gustav Jursch in Pleschen (Pleszew) in 1797. Founded before or in 1784 on the Królików estate by its owner Count Franciszek Stadnicki, starost of Ostrzeszów, through his agent Józef Koźmiński, with Bogusław Krol (sołtys) and Michał Arent as locators; the preliminary charter was issued at Królików on 5 May 1784. Twenty settlers came, most with Polish and some with German names, Catholics and Lutherans; eighteen held a whole huba and two half a huba, on 'the hubas beyond Otnie in the place called Orla' and the Królików wood Orlina.[^1] A chapel beside the school still stands, and the cemetery's wall is of bog iron ore.[^2]
+
+[^1]: [Chodyła 65, 84; APP, SAB 732.]({% endraw %}{{ '/literature/chodyla2015/#p-65' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-84' | relative_url }}{% raw %}))
+
+[^2]: [Chodyła 137-138.]({% endraw %}{{ '/literature/chodyla2015/#p-137' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-138' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}
@@ -34,4 +38,6 @@ Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the lar
 </section>
 
 {% include place-maps.html %}
+
+<h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

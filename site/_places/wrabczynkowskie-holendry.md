@@ -26,11 +26,19 @@ hits_docs_count: 0
 
 *Dated forms of the name:* *Wrąbczynkowskie Holendry*.
 
-Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land with the aim of bringing the starosty (an administrative district governed by a royal official called a starosta) and the village of Wrąbczyn into good condition.[^113] In 1886, Wrąbczynkowskie Holendry consisted of 32 households and belonged to the Pietrzyków estate which also included the villages of Pietrzyków and Białobrzeg.[^114] *Holendry Wrąbczyneckie* (Perthées 1798).
+Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land with the aim of bringing the starosty (an administrative district governed by a royal official called a starosta) and the village of Wrąbczyn into good condition.[^113] In 1886, Wrąbczynkowskie Holendry consisted of 32 households and belonged to the Pietrzyków estate which also included the villages of Pietrzyków and Białobrzeg.[^114] *Holendry Wrąbczyneckie* (Perthées 1798). In 1791 its 99 inhabitants were all dissenters.[^115] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^116] The sołtys held an extra five morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest. In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^117] A chapel built beside the school still stands, as do the remains of the cemetery.[^118]
 
 [^113]: [Ibid.]({% endraw %}{{ '/literature/chodyla2015/#p-49' | relative_url }}{% raw %})
 
 [^114]: “Pietrzyków” 119.
+
+[^115]: [ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+
+[^116]: [Chodyła 52, 82; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v.]({% endraw %}{{ '/literature/chodyla2015/#p-52' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}))
+
+[^117]: [Chodyła 82, 127; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-203; AGAD, ASK XLVI, 116, p. 22.]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-127' | relative_url }}{% raw %}))
+
+[^118]: [Chodyła 137-138.]({% endraw %}{{ '/literature/chodyla2015/#p-137' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-138' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

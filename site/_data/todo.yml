@@ -263,24 +263,6 @@ groups:
     h: c77d8182
 - name: 'The place pages: Chodyła and the documents'' own figures (2026-10-28)'
   items:
-  - id: t090-approve-the-list-of
-    title: Approve the list of Chodyła's facts for place pages
-    kind: decision
-    text: 'docs/CHODYLA_ADDITIONS.md lists facts from Chodyła (2015) for the place pages: the primary
-      source first, nothing on Trąbczyn''s Olęder colonies, and items A-D, F and G not used. Nothing from
-      it is on the site yet. Please say yes to the list as it stands. Then Claude writes the entries with
-      the German, and adds the sources Chodyła cites that the edition lacks to docs/MISSING_SOURCES.md
-      (Pyzdry Gr.110, Pyzdry Gr.115 leaf 543v, APP SAB 732, AGAD ASK XLVI 116, the Zbiersk charter).'
-    options:
-    - Yes, as it stands
-    - Change the list
-    links:
-    - label: Chodyła (2015)
-      href: /literature/chodyla2015/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: e07a7845
   - id: t091-add-the-documents-own
     title: Add the documents' own population figures to place pages (later)
     kind: waiting
@@ -319,54 +301,6 @@ groups:
     note: ''
     editor_note: ''
     h: b6bda852
-- name: 'The holding pages: what is left (2026-10-30)'
-  items:
-  - id: t093-read-three-or-four
-    title: Read three or four of the holding pages' tabs
-    kind: task
-    text: Please read the tabs of three or four holding pages (for example Oe 1 Bü 9454, Kalisz Tab.21,
-      Konin Gr.145) and say whether they tell too little or too much.
-    options: []
-    links:
-    - label: Oe 1 Bü 9454
-      href: /sources/oe1bu9454/
-    - label: Kalisz Tab.21
-      href: /sources/app53640kalisztab21/
-    - label: Konin Gr.145
-      href: /sources/app53170koningr145/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: a538453d
-  - id: t094-rule-on-long-titles
-    title: Rule on long titles shortened with [...]
-    kind: decision
-    text: A holding page's heading is its short card title (card_title); where the whole translated title
-      is longer, it stands underneath as full_title (12 holdings have one). Some short titles end in "[...]".
-      Please say whether such a shortened title should be written out in full for the heading.
-    options:
-    - Write the titles out
-    - Keep the [...] short titles
-    links: []
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: d3f2297c
-  - id: t095-approve-a-read-of
-    title: Approve a read of other pages for pointless description
-    kind: decision
-    text: The literature, newspapers and places pages each give an account, a brief and a summary that
-      say much the same thing. A read of those pages to cut description that exists for its own sake was
-      offered (the era essays and the glossary were not read). Giving it to sub-agents needs a paid run,
-      so Claude waits for your word.
-    options:
-    - Yes, run it
-    - Not now
-    links: []
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 85bb9421
 - name: The mentions' robustness work (2026-10-31)
   items:
   - id: t097-rule-the-30-documents
@@ -994,8 +928,8 @@ groups:
     h: b1489c72
 counts:
   question: 12
-  decision: 10
-  task: 13
+  decision: 7
+  task: 12
   claude: 11
   waiting: 8
-total: 54
+total: 50

@@ -13,7 +13,8 @@ location:
   lat: 52.118009
   lon: 17.85095
   check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Łomów, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village south of Łukom. First mentioned as *Łomowo* in a 1461 privilege document where Ląd Abbey received Łomów for *Pustkowie Grądziem*.[^41] *Lomaw* (Łukom 1766); *Lumowo* (von Pfau 1770); *Lumow* (Perthées 1798); with a windmill (Gilly 1802); *Łamowo* (Reymann 1834). The Słownik geograficzny records it as a village, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^42] Nazwy miejscowe Polski records the name as *Lomowo* by 1462, later as *Łomowo wś* (1884).[^43]
+text_en: Village south of Łukom. First mentioned as *Łomowo* in a 1461 privilege document where Ląd Abbey received Łomów for *Pustkowie Grądziem*.[^41] *Lomaw* (Łukom 1766); *Lumowo* (von Pfau 1770); *Lumow* (Perthées 1798); with a windmill (Gilly 1802); *Łamowo* (Reymann 1834). The Słownik geograficzny records it as a village, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^42] Nazwy miejscowe Polski records the name as *Lomowo* by 1462, later as *Łomowo wś* (1884).[^43] In 1791 the grain-levy table entered *Łomowo z Holl.* (Łomów with its Olędry) with 19 hearths.[^44]
+additions_de: Im Jahr 1791 verzeichnete die Getreideabgaben-Tabelle *Łomowo z Holl.* (Łomów mit seinen Hauländern) mit 19 Feuerstellen.
 names:
 - form: Łomów
   year: null
@@ -82,4 +83,15 @@ footnotes:
     locator: t. 6, p. 358
     status: missing
   note: null
+- n: 44
+  text: Chodyła 70, note 115; APP 53/21/0/-/Pyzdry Gr.115, leaf 543v
+  refs:
+  - source: chodyla2015
+    locator: p. 70, note 115
+    link: /literature/chodyla2015/#p-70
+    status: linked
+  - source: pyzdry-gr115
+    locator: leaf 543v
+    status: missing
+  note: Claude's addition
 review: []

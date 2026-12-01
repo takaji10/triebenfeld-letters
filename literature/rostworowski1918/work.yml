@@ -27,31 +27,27 @@ scan: "https://sbc.org.pl/dlibra/publication/94492/edition/89178/materyaly-do-dz
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  The day-by-day journal of the Governing Commission of the Duchy of Warsaw,
-  the body that carried the government from January 1807 while Napoleon held
-  the country, printed for the first time from the manuscript in 1918 by
-  Michał Rostworowski for the Academy of Learning at Kraków. Each sitting is
-  recorded with the memorials received and referred, the resolutions taken and
-  the attendance of the President, Stanisław Małachowski, and the Directors.
-  The later part of the volume adds the protocols of the Directorium
-  Generalne, the council of Directors left in Warsaw while the Commission sat
-  at Dresden in July 1807. Four passages are given, those on the memorial and
-  petitions of Michalina Dąbska, née Prusimska, for the return of her father's
-  confiscated estates, from 13 February to the sitting at Dresden of 21 July
-  1807.
+  The day-by-day proceedings of the Governing Commission of the Duchy of
+  Warsaw—the body governing from January 1807 under Napoleon—first printed
+  from the manuscript, together with the protocols of the Directorium
+  Generalne left in Warsaw while the Commission sat at Dresden in July 1807.
+  Each sitting records the memorials received and referred, the resolutions
+  taken, and the attendance of President Stanisław Małachowski and the
+  Directors. The excerpt covers the four sittings and protocols concerning
+  Michalina Dąbska, née Prusimska, and her petitions for the return of her
+  father's confiscated estates, from 13 February to the Dresden sitting of 21
+  July 1807.
 account_de: >-
-  Das Tagebuch der Regierungskommission des Herzogtums Warschau, der Behörde,
-  die ab Januar 1807 die Regierung führte, während Napoleon das Land hielt,
-  1918 von Michał Rostworowski für die Akademie der Wissenschaften in Krakau
-  erstmals aus der Handschrift gedruckt. Jede Sitzung ist verzeichnet mit den
-  eingegangenen und überwiesenen Memorialen, den gefassten Beschlüssen und der
-  Anwesenheit des Präsidenten Stanisław Małachowski und der Direktoren. Der
-  spätere Teil des Bandes fügt die Protokolle des Directorium Generalne hinzu,
-  des Rates der Direktoren, der in Warschau blieb, während die Kommission im
-  Juli 1807 in Dresden tagte. Wiedergegeben sind vier Stellen, die über das
-  Memorial und die Bittschriften der Michalina Dąbska, geb. Prusimska, um die
-  Rückgabe der eingezogenen Güter ihres Vaters, vom 13. Februar bis zur
-  Sitzung in Dresden am 21. Juli 1807.
+  Das Sitzungstagebuch der Regierungskommission des Herzogtums Warschau — der
+  Behörde, die ab Januar 1807 unter Napoleon regierte — erstmals aus der
+  Handschrift gedruckt, zusammen mit den Protokollen des Directorium
+  Generalne, das in Warschau blieb, während die Kommission im Juli 1807 in
+  Dresden tagte. Jede Sitzung verzeichnet die eingegangenen und überwiesenen
+  Memoriale, die gefassten Beschlüsse und die Anwesenheit des Präsidenten
+  Stanisław Małachowski und der Direktoren. Der Auszug umfasst die vier
+  Sitzungen und Protokolle über Michalina Dąbska, geb. Prusimska, und ihre
+  Bittschriften um die Rückgabe der eingezogenen Güter ihres Vaters, vom 13.
+  Februar bis zur Dresdner Sitzung am 21. Juli 1807.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

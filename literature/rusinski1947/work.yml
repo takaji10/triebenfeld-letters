@@ -26,40 +26,33 @@ english_by: Claude
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  Władysław Rusiński's monograph of 1939 (printed at Kraków in 1947, the war
-  holding the sheets) on the settlements of the so-called Olęders - the
-  Hauländer villages settled under Dutch law - across the whole former
-  voivodeship of Poznań, from their origins through their demography, their
-  legal standing and their economy to the partition years. Its chapter on the
-  founding of the settlements and its annex tables of every settlement with
-  its privilege, hearths and population bear directly on the edition's own
-  colonies: Łazińsk (the Trąbczyńskie Stare Olędry, founded 1746 by the
-  Trąbczyn estate's owners), the Łukomskie Olędry and the rest of the
-  Zagórów-Trąbczyn ring in the Pyzdry Forest. The book is the study the
-  edition's own literature (Chodyła 2015, Szwiec 2009, Słowiński and Połom
-  2024) cites as the foundation of the subject.
+  The foundational study of the Olęder (Hauländer) villages settled under
+  Dutch law across the former voivodeship of Poznań—completed in 1939 and
+  delayed in print until 1947 by the war—covering their origins, demography,
+  legal standing and economy to the partition years. Its chapter on settlement
+  foundings and annex tables of each settlement's privilege, hearths and
+  population cover Łazińsk (the Trąbczyńskie Stare Olędry, founded 1746 by the
+  owners of Trąbczyn), the Łukomskie Olędry and the rest of the
+  Zagórów–Trąbczyn ring in the Pyzdry Forest; later studies (Chodyła 2015,
+  Szwiec 2009, Słowiński and Połom 2024) build on it.
 account_de: >-
-  Władysław Rusińskis Monografie von 1939 (in Krakau 1947 gedruckt, der Krieg
-  hielt die Bogen zurück) über die Siedlungen der sogenannten Olęder - der
-  Hauländer-Dörfer nach hollandischem Recht - in der ganzen Woiwodschaft
-  Posen, von ihren Anfängen über Demographie, Rechtsstellung und Wirtschaft
-  bis zu den Teilungsjahren. Ihr Kapitel über die Gründung der Siedlungen und
-  ihre Anhangstabellen jeder Siedlung mit Privileg, Rauchfang und Bevölkerung
-  tragen unmittelbar auf die Kolonien der Ausgabe selbst: Łazińsk (die
-  Trąbczyńskie Stare Olędry, 1746 von den Besitzern des Gutes Trąbczyn
-  gegründet), die Łukomskie Olędry und der übrige Kranz von Zagórów-Trąbczyn
-  in der Puszcza Pyzdrska. Das Buch ist die Studie, die die Literatur der
-  Ausgabe (Chodyła 2015, Szwiec 2009, Słowiński und Połom 2024) als Grundlage
-  des Gegenstands nennt.
+  Die Grundlagenstudie über die nach holländischem Recht angelegten Olęder-
+  (Hauländer-)Dörfer der ehemaligen Woiwodschaft Posen — 1939 abgeschlossen
+  und kriegsbedingt erst 1947 gedruckt — zu ihren Anfängen, ihrer Demographie,
+  Rechtsstellung und Wirtschaft bis zu den Teilungsjahren. Das Kapitel über
+  die Siedlungsgründungen und die Anhangstabellen mit Privileg, Herdstellen
+  und Einwohnerzahl jeder Siedlung umfassen Łazińsk (die Trąbczyńskie Stare
+  Olędry, 1746 von den Besitzern Trąbczyns gegründet), die Łukomskie Olędry
+  und den übrigen Kranz um Zagórów und Trąbczyn in der Pyzdrer Heide; spätere
+  Studien (Chodyła 2015, Szwiec 2009, Słowiński und Połom 2024) bauen darauf
+  auf.
 
 # The card's own short rendering of the account (the list pages); the account stays whole on the item's page.
 brief_en: >-
-  Rusiński's monograph of the Olęder settlements of the former voivodeship of
-  Poznań: their origins, demography, law and economy, with annex tables of
-  every settlement - the foundation study of the subject, and of the edition's
-  own colonies.
+  The foundational monograph on Olęder settlements in the former voivodeship
+  of Poznań, with annex tables covering Łazińsk and the Zagórów–Trąbczyn
+  colonies.
 brief_de: >-
-  Rusińskis Monografie der Olęder-Siedlungen der ehemaligen Woiwodschaft
-  Posen: ihre Anfänge, Demographie, ihr Recht und ihre Wirtschaft, mit
-  Anhangstabellen jeder Siedlung - die Grundlagenstudie des Gegenstands und
-  der eigenen Kolonien der Ausgabe.
+  Die Grundlagenstudie zu den Olęder-Siedlungen der ehemaligen Woiwodschaft
+  Posen, mit Anhangstabellen zu Łazińsk und den Kolonien um Zagórów und
+  Trąbczyn.

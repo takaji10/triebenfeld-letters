@@ -26,7 +26,7 @@ hits_docs_count: 9
 
 *Dated forms of the name:* *Wrąbczynek*; *Parvum Vronchin* 1173 [^109]; *Wraczina* 1440 [^111].
 
-Village northwest of Wrąbczyn. First mentioned as *Parvum Vronchin* (Latin for “Small Wrąbczyn”) in an 1173 document where Mieszko I granted the village to Ląd Abbey which included “salt, lakes, fishing, hunting, and other uses.”[^109] Wrąbczynek was traded in 1362 by Ląd Abbey to Casimir III the Great in exchange for part of the forest called *Czirnetz* near Kazimierz.[^110] Mentioned as *Wraczina* in a 1440 document where Władysław III bequeathed Stanisław the Black 500 marks from Wrąbczynek and other villages.[^111] Re-established as a settlement around 1770 by Szczepan Turno, starost of Pietrzyków.[^112] *Wromsziniek* (von Pfau 1770); with a windmill (Wreschen 1901).
+Village northwest of Wrąbczyn. First mentioned as *Parvum Vronchin* (Latin for “Small Wrąbczyn”) in an 1173 document where Mieszko I granted the village to Ląd Abbey which included “salt, lakes, fishing, hunting, and other uses.”[^109] Wrąbczynek was traded in 1362 by Ląd Abbey to Casimir III the Great in exchange for part of the forest called *Czirnetz* near Kazimierz.[^110] Mentioned as *Wraczina* in a 1440 document where Władysław III bequeathed Stanisław the Black 500 marks from Wrąbczynek and other villages.[^111] Re-established as a settlement around 1770 by Szczepan Turno, starost of Pietrzyków.[^112] *Wromsziniek* (von Pfau 1770); with a windmill (Wreschen 1901). In 1791 its 117 inhabitants were all Catholics.[^113] In 1776 a memorandum of the starost's agent I. Gałęski fixed the dues of 'the industrious people of Rąmpczyn', who still owed labour service, on 12 hubas; in 1777 the sworn surveyor Bogusław found only 11, and the commune was to elect a sołtys and two assessors.[^114] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^115] The sołtys held an extra five morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest. In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^116]
 
 [^109]: [Zakrzewski, vol. 1, No. 20.]({% endraw %}{{ '/documents/kdw/1/' | relative_url }}{% raw %})
 
@@ -35,6 +35,14 @@ Village northwest of Wrąbczyn. First mentioned as *Parvum Vronchin* (Latin for 
 [^111]: Gąsiorowski and Jasiński, vol. 10, Nos. [1520]({% endraw %}{{ '/documents/kdw/20/' | relative_url }}{% raw %}) & [1532]({% endraw %}{{ '/documents/kdw/21/' | relative_url }}{% raw %}).
 
 [^112]: [Chodyła 49.]({% endraw %}{{ '/literature/chodyla2015/#p-49' | relative_url }}{% raw %})
+
+[^113]: [ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+
+[^114]: [Chodyła 49; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-202.]({% endraw %}{{ '/literature/chodyla2015/#p-49' | relative_url }}{% raw %})
+
+[^115]: [Chodyła 52, 82; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-209v.]({% endraw %}{{ '/literature/chodyla2015/#p-52' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}))
+
+[^116]: [Chodyła 82, 127; APP 53/21/0/-/Pyzdry Gr.110, leaves 200-203; AGAD, ASK XLVI, 116, p. 22.]({% endraw %}{{ '/literature/chodyla2015/#p-82' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-127' | relative_url }}{% raw %}))
 
 </div>
 {% endraw %}

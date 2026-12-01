@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-54 open: 12 question, 10 decision, 13 task, 11 claude, 8 waiting.
+50 open: 12 question, 7 decision, 12 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -135,15 +135,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The place pages: Chodyła and the documents' own figures (2026-10-28)
 
-- [ ] **Approve the list of Chodyła's facts for place pages** (`t090-approve-the-list-of`, decision). docs/CHODYLA_ADDITIONS.md lists facts from Chodyła (2015) for the place pages: the
-      primary source first, nothing on Trąbczyn's Olęder colonies, and items A-D, F and
-      G not used. Nothing from it is on the site yet. Please say yes to the list as it
-      stands. Then Claude writes the entries with the German, and adds the sources
-      Chodyła cites that the edition lacks to docs/MISSING_SOURCES.md (Pyzdry Gr.110,
-      Pyzdry Gr.115 leaf 543v, APP SAB 732, AGAD ASK XLVI 116, the Zbiersk charter).
-      Options: Yes, as it stands / Change the list
-      Concerns: [Chodyła (2015)](/literature/chodyla2015/)
-
 - [ ] **Add the documents' own population figures to place pages (later)** (`t091-add-the-documents-own`, waiting). You said the documents' own figures for places should be looked into "at a later point".
       They are: the visitation of 1791 (ADWł 85) with the people of every place of the
       parishes of Trąbczyn (Osiny 71, Nowa Wieś 65, Mariantów 40, Porąbki 17, ...) and
@@ -160,24 +151,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Wąsicki actually says it before the sentence on Lisewska Kolonia goes onto its
       place page. No answer from you is needed.
       Concerns: [Wąsicki (1953)](/literature/wasicki1953/), [Chodyła (2015)](/literature/chodyla2015/)
-
-## The holding pages: what is left (2026-10-30)
-
-- [ ] **Read three or four of the holding pages' tabs** (`t093-read-three-or-four`, task). Please read the tabs of three or four holding pages (for example Oe 1 Bü 9454, Kalisz
-      Tab.21, Konin Gr.145) and say whether they tell too little or too much.
-      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/), [Kalisz Tab.21](/sources/app53640kalisztab21/), [Konin Gr.145](/sources/app53170koningr145/)
-
-- [ ] **Rule on long titles shortened with [...]** (`t094-rule-on-long-titles`, decision). A holding page's heading is its short card title (card_title); where the whole
-      translated title is longer, it stands underneath as full_title (12 holdings have
-      one). Some short titles end in "[...]". Please say whether such a shortened title
-      should be written out in full for the heading.
-      Options: Write the titles out / Keep the [...] short titles
-
-- [ ] **Approve a read of other pages for pointless description** (`t095-approve-a-read-of`, decision). The literature, newspapers and places pages each give an account, a brief and a summary
-      that say much the same thing. A read of those pages to cut description that exists
-      for its own sake was offered (the era essays and the glossary were not read).
-      Giving it to sub-agents needs a paid run, so Claude waits for your word.
-      Options: Yes, run it / Not now
 
 ## The mentions' robustness work (2026-10-31)
 

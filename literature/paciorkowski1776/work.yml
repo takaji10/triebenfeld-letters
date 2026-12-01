@@ -16,27 +16,23 @@ english_by: Claude
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  A handbook of the procedure for settling boundaries between estates in the
-  Kingdom of Poland by Marcin Paciorkowski, a sworn sub-delegate of the
-  municipal court of Opoczno who worked such cases. First approved by the
-  censor in 1749, it is given in the enlarged second edition of 1776, with the
-  laws on boundaries, the law of 1768 among them. It explains, step by step,
-  the commission, the boundary chamberlain, the summons, the inspection of the
-  mounds and the decree, as the practice of the time had them. The title page
-  calls the book Paciorkowski's own, enlarged by the author; Janocki (1779)
-  says it is Stanisław Lochowski's Processus iuris limitanei of 1641, printed
-  under Paciorkowski's name.
+  A practitioner's handbook of boundary procedure by a sworn sub-delegate of
+  the Opoczno municipal court, first approved by the censor in 1749 and
+  enlarged with boundary statutes including the law of 1768. It explains step
+  by step the commission, the boundary chamberlain, the summons, the
+  inspection of boundary mounds and the decree. Although the title page names
+  Paciorkowski as author, Janocki (1779) states that the text is Stanisław
+  Lochowski's Processus iuris limitanei of 1641, reprinted under
+  Paciorkowski's name.
 account_de: >-
-  Ein Handbuch des Verfahrens zur Festsetzung der Grenzen zwischen Gütern im
-  Königreich Polen von Marcin Paciorkowski, einem vereidigten Subdelegaten des
-  Grodgerichts von Opoczno, der solche Fälle bearbeitete. Zuerst 1749 von der
-  Zensur genehmigt, ist es in der vermehrten zweiten Ausgabe von 1776
-  wiedergegeben, mit den Gesetzen über die Grenzen, darunter dem von 1768. Es
-  erklärt Schritt für Schritt die Kommission, den Grenzkämmerer, die Ladung,
-  die Besichtigung der Grenzhügel und das Dekret, wie die Praxis der Zeit sie
-  kannte. Die Titelseite nennt das Buch Paciorkowskis eigenes, vom Verfasser
-  vermehrt; Janocki (1779) sagt, es sei Stanisław Lochowskis Processus iuris
-  limitanei von 1641, unter Paciorkowskis Namen gedruckt.
+  Ein Handbuch des Grenzverfahrens aus der Praxis eines vereidigten
+  Subdelegaten des Grodgerichts von Opoczno, zuerst 1749 von der Zensur
+  genehmigt und um die Grenzgesetze einschließlich des Gesetzes von 1768
+  erweitert. Es erklärt Schritt für Schritt die Kommission, den Grenzkämmerer,
+  die Ladung, die Besichtigung der Grenzhügel und das Dekret. Obwohl die
+  Titelseite Paciorkowski als Verfasser nennt, stellt Janocki (1779) fest,
+  dass der Text Stanisław Lochowskis Processus iuris limitanei von 1641 ist,
+  unter Paciorkowskis Namen nachgedruckt.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

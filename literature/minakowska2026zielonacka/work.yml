@@ -31,31 +31,25 @@ pages:
   # no page marks in the database's page: cut at each heading
   chapter: '^# '
 account_en: >-
-  The page of Helena Zielonacka in Maria Jadwiga Minakowska's online genealogy
-  Wielka genealogia Minakowskiej (sejm-wielki.pl), person 2.976.216, as saved
-  on 22 October 2026 in the site's English interface. The daughter of Andrzej
-  Zielonacki and Joanna née Wierusz-Kowalska, she married first, about 1720,
-  Józef Ścibor-Chełmski of Chełm and Wola, heir of Łukomia and Łomowo; their
+  Genealogy database entry for Helena Zielonacka, daughter of Andrzej
+  Zielonacki and Joanna née Wierusz-Kowalska. She married first, about 1720,
+  Józef Ścibor-Chełmski of Chełm and Wola, heir of Łukomia and Łomowo—their
   children were Katarzyna, Heliodor the canon, Stanisław the Treasurer of
-  Wschowa, Józefa, Nepomucena and Tomasz. About 1740 she married Jakub
-  Rościszewski, and their daughter Agnieszka carried the line to the Bronisz
-  family. The page cites Boniecki's Herbarz polski and a regest of the Konin
-  municipal court of 1727, by which Józef, her guardian as well as her
-  husband, recorded her portion of 3,000 złp from her father's estates on his
-  own. Dates marked "?" are the database's estimates.
+  Wschowa, Józefa, Nepomucena and Tomasz—and about 1740 Jakub Rościszewski,
+  whose daughter Agnieszka carried the line to the Bronisz family. The entry
+  cites Boniecki's Herbarz polski and a 1727 Konin municipal court regest
+  recording her portion of 3,000 złp from her father's estates on Józef's own.
+  Dates marked "?" are the database's estimates.
 account_de: >-
-  Die Seite der Helena Zielonacka in Maria Jadwiga Minakowskas
-  Online-Genealogie Wielka genealogia Minakowskiej (sejm-wielki.pl), Person
-  2.976.216, gespeichert am 22. Oktober 2026 in der englischen Oberfläche der
-  Seite. Die Tochter von Andrzej Zielonacki und Joanna geb. Wierusz-Kowalska
-  heiratete zuerst, um 1720, Józef Ścibor-Chełmski von Chełm und Wola, den
-  Erben von Łukomia und Łomowo; ihre Kinder waren Katarzyna, Heliodor der
-  Domherr, Stanisław der Schatzmeister von Wschowa, Józefa, Nepomucena und
-  Tomasz. Um 1740 heiratete sie Jakub Rościszewski, und ihre Tochter Agnieszka
-  führte die Linie zur Familie Bronisz. Die Seite nennt Bonieckis Herbarz
-  polski und ein Regest des Koniner Grodgerichts von 1727, durch das Józef,
-  ihr Vormund wie ihr Mann, ihren Anteil von 3.000 złp aus den Gütern ihres
-  Vaters auf seine eigenen eintragen ließ. Mit „?“ bezeichnete Daten sind
+  Eintrag der Genealogiedatenbank zu Helena Zielonacka, Tochter von Andrzej
+  Zielonacki und Joanna geb. Wierusz-Kowalska. Sie heiratete zuerst, um 1720,
+  Józef Ścibor-Chełmski von Chełm und Wola, den Erben von Łukomia und Łomowo —
+  ihre Kinder waren Katarzyna, Heliodor der Domherr, Stanisław der
+  Schatzmeister von Wschowa, Józefa, Nepomucena und Tomasz — und um 1740 Jakub
+  Rościszewski, deren Tochter Agnieszka die Linie zur Familie Bronisz führte.
+  Der Eintrag nennt Bonieckis Herbarz polski und ein Regest des Koniner
+  Grodgerichts von 1727, das ihren Anteil von 3.000 złp aus den Gütern ihres
+  Vaters auf Józefs eigene eintragen ließ. Mit „?“ bezeichnete Daten sind
   Schätzungen der Datenbank.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.

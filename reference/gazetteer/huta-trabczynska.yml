@@ -12,7 +12,8 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Hamlet west of and belonging to Łazińsk Drugi. First mentioned in a 1736 marriage record from Trąbczyn Catholic parish metrical records.[^24] According to a modern-day sign at the Lutheran cemetery, there was a glass factory here in the 18th and 19th centuries. Huta was sometimes referenced as an Olędry in the same metrical records in the early 1820s, and also sometimes as *Stara Huta*. *H.[olendry] Stara Huta* (Richter 1843); *Stara Huta* (Chrzanowski 1858); *Trąbczynska-Huta* (Messtischblatt 1940). Also known as *Huta Łazińska* and *Huta Trąbczyńska*. The Słownik geograficzny records it as a colony, parish of Trąbczyn, powiat słupecki, with 7 houses and 136 inhabitants at the time of the Słownik.[^25]
+text_en: Hamlet west of and belonging to Łazińsk Drugi. First mentioned in a 1736 marriage record from Trąbczyn Catholic parish metrical records.[^24] According to a modern-day sign at the Lutheran cemetery, there was a glass factory here in the 18th and 19th centuries. Huta was sometimes referenced as an Olędry in the same metrical records in the early 1820s, and also sometimes as *Stara Huta*. *H.[olendry] Stara Huta* (Richter 1843); *Stara Huta* (Chrzanowski 1858); *Trąbczynska-Huta* (Messtischblatt 1940). Also known as *Huta Łazińska* and *Huta Trąbczyńska*. The Słownik geograficzny records it as a colony, parish of Trąbczyn, powiat słupecki, with 7 houses and 136 inhabitants at the time of the Słownik.[^25] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^26] The Prussian register of about 1797 lists it as *Stara Huta Trąpcz.*, with 2 houses and 9 inhabitants.[^27]
+additions_de: Eine gerichtliche Besichtigung der Wälder von Trąbczyn am 9. Juli 1754 stellte fest, dass hinter Łazy und Osiny, bei Huta, wo das schönste Holz gestanden hatte, dieses geschlagen worden war und nur die schlechten Bäume zurückgeblieben waren; auch von den Eichen standen nur noch die schlechten, da die Hauländer das bessere Holz in den ihnen vor langer Zeit zugeteilten Hufen (*huby*) genommen hatten. Das preußische Verzeichnis von etwa 1797 führt den Ort als *Stara Huta Trąpcz.* mit 2 Häusern und 9 Einwohnern auf.
 names:
 - form: Huta Trąbczyńska
   year: null
@@ -88,4 +89,20 @@ footnotes:
     locator: t. XII, p. 449
     status: missing
   note: null
+- n: 26
+  text: APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754
+  refs:
+  - source: konin-gr136
+    locator: inspection entered 12 July 1754
+    link: /documents/app53170koningr136/1/#p4
+    status: linked
+  note: Claude's addition
+- n: 27
+  text: AGAD 1/169/0/1/1745, entry 283
+  refs:
+  - source: agad1745
+    locator: entry 283
+    link: /documents/agad1169011745/1/#p6
+    status: linked
+  note: Claude's addition
 review: []

@@ -37,32 +37,24 @@ english_by: "the editor's files"
 pages:
   mark: '^<!-- s\. (?P<page>\S+)( \[PDF \d+\])? -->$'
 account_en: >-
-  A collective volume on the Protestants of the Zagórów land, "the broken
-  link" of the town's three communities, issued by the Municipal Office in
-  Zagórów in 2024 and edited by Mirosław Słowiński and Katarzyna Połom, with
-  Zbigniew Chodyła as scientific consultant. Its studies include a history of
-  the Protestants of the Zagórów land from the Reformation to the present, a
-  study of the Hauländer settlement and the Prussian colonisation of
-  1746-1806, an account of the cantors and cantorate schools, and Słowiński's
-  first study of the letters found in the wall of the Łazińsk cantor's house.
-  Memoirs follow, and German-era sources printed anew, among them a parish
-  history, the German place names and the list of the inhabitants of
-  Michalinów Trąbczyński, Łazińsk and Huta Trąbczyńska. The volume is under
-  copyright, and a detailed summary stands in its place.
+  Studies, memoirs and reprinted German-era sources on the Protestants of the
+  Zagórów land, "the broken link" among the town's three communities. The
+  studies cover the history of the Protestants from the Reformation to the
+  present, Hauländer settlement and Prussian colonisation in 1746–1806, the
+  cantors and cantorate schools, and Słowiński's first study of the letters
+  found in the wall of the Łazińsk cantor's house; the reprinted sources
+  include a parish history, German place names and inhabitant lists for
+  Michalinów Trąbczyński, Łazińsk and Huta Trąbczyńska.
 account_de: >-
-  Ein Sammelband über die Protestanten des Zagórower Landes, „das zerrissene
-  Glied“ der drei Gemeinschaften der Stadt, 2024 vom Stadtamt Zagórów
-  herausgegeben, bearbeitet von Mirosław Słowiński und Katarzyna Połom, mit
-  Zbigniew Chodyła als wissenschaftlichem Berater. Seine Studien umfassen eine
-  Geschichte der Protestanten des Zagórower Landes von der Reformation bis
-  heute, eine Studie über die Hauländersiedlung und die preußische
-  Kolonisation von 1746-1806, eine Darstellung der Kantoren und
-  Kantoratsschulen und Słowińskis erste Studie über die in der Wand des
-  Kantorhauses von Łazińsk gefundenen Briefe. Es folgen Erinnerungen und neu
-  gedruckte Quellen der deutschen Zeit, darunter eine Gemeindegeschichte, die
-  deutschen Ortsnamen und die Liste der Einwohner von Michalinów Trąbczyński,
-  Łazińsk und Huta Trąbczyńska. Der Band ist urheberrechtlich geschützt; an
-  seiner Stelle steht eine ausführliche Zusammenfassung.
+  Studien, Erinnerungen und neu gedruckte Quellen der deutschen Zeit über die
+  Protestanten des Zagórower Landes, „das zerrissene Glied“ unter den drei
+  Gemeinschaften der Stadt. Die Studien behandeln die Geschichte der
+  Protestanten von der Reformation bis heute, die Hauländersiedlung und
+  preußische Kolonisation 1746–1806, die Kantoren und Kantoratsschulen sowie
+  Słowińskis erste Untersuchung der in der Wand des Kantorhauses von Łazińsk
+  gefundenen Briefe; die neu gedruckten Quellen umfassen eine
+  Gemeindegeschichte, deutsche Ortsnamen und Einwohnerlisten für Michalinów
+  Trąbczyński, Łazińsk und Huta Trąbczyńska.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

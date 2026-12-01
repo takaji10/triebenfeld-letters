@@ -12,10 +12,20 @@ location:
   precision: unknown
   lat: null
   lon: null
-text_en: Forest located in the southwest corner of the Trąbczyn estate. Exact location
+text_en: >-
+  Forest located in the southwest corner of the Trąbczyn estate. Exact location
   unknown. Mentioned in a 1775 border commission report which detailed a boundary
   dispute between the estates of Trąbczyn and Łukom. According to the source, Trąbczyńskie
   Stare Olędry was founded in the forests of *Miąsykąt*, *Dziadulina*, and *Lusnie*.[^47]
+  The boundary decree of 1775 names Miąsykąt with the woods Lusnie, Dziadulina and Ostrowiec
+  and the Stawisko marsh, the ground claimed by both Trąbczyn and Łukom on the south-west
+  of the Trąbczyn estate: it lay among them, between Stawisko and the Łukom and Drzewce
+  boundaries.[^48]
+additions_de: >-
+  Das Grenzdekret von 1775 nennt Miąsykąt zusammen mit den Wäldern Lusnie, Dziadulina
+  und Ostrowiec sowie dem Stawisko-Sumpf, jenem Gebiet im Südwesten des Gutes Trąbczyn,
+  das sowohl von Trąbczyn als auch von Łukom beansprucht wurde: Es lag mitten zwischen
+  ihnen, zwischen dem Stawisko und den Grenzen von Łukom und Drzewce.
 names:
 - form: Miąsykąt
   year: null
@@ -32,4 +42,20 @@ footnotes:
     link: /documents/app53170koningr145/1/#p76
     status: linked
   note: “Relationes-oblatae [protocollon],”
+- n: 48
+  text: APP 53/17/0/-/Konin Gr.145, leaves 667v, 675v, 678v
+  refs:
+  - source: konin-gr145
+    locator: 667v
+    link: /documents/app53170koningr145/1/#p26
+    status: linked
+  - source: konin-gr145
+    locator: 675v
+    link: /documents/app53170koningr145/1/#p42
+    status: linked
+  - source: konin-gr145
+    locator: 678v
+    link: /documents/app53170koningr145/1/#p48
+    status: linked
+  note: Claude's addition
 review: []

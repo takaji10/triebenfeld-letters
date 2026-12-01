@@ -28,27 +28,23 @@ scan: "https://www.jstor.org/stable/j.ctt2050wk1.11"
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 account_en: >-
-  Pages of the United States Holocaust Memorial Museum's encyclopedia of the
-  ghettos, from its chapter on the Reichsgau Wartheland, the part of Poland
-  that Germany annexed in 1939: the introduction, and the entries on the
-  ghettos of Chocz, Grodziec, Kalisz, Konin, Rzgów and Zagórów. In July 1940
-  the Jews of the district of Konin were driven into "hamlet ghettos" at
-  Grodziec, Rzgów and Zagórów, which the Germans called Grossdorf, for
-  Grodziec, and Hinterberg, for Zagórów. The entries follow the deportations
-  of March 1941 and the murder of the Zagórów ghetto in the Kazimierz Biskupi
-  Forest in the autumn of 1941. Each is a scholar's account from testimonies,
-  archives and the literature, with its sources in the notes.
+  The chapter introduction and entries on the ghettos of Chocz, Grodziec,
+  Kalisz, Konin, Rzgów and Zagórów in the Reichsgau Wartheland, the part of
+  Poland annexed by Germany in 1939. In July 1940 the Jews of the Konin
+  district were driven into "hamlet ghettos" at Grodziec (Grossdorf), Rzgów
+  and Zagórów (Hinterberg); the entries trace the deportations of March 1941
+  and the murder of the Zagórów ghetto in the Kazimierz Biskupi Forest in the
+  autumn of 1941. Each is a scholarly account drawn from testimonies, archives
+  and published studies.
 account_de: >-
-  Seiten aus der Enzyklopädie der Ghettos des United States Holocaust Memorial
-  Museum, aus ihrem Kapitel über den Reichsgau Wartheland, den Teil Polens,
-  den Deutschland 1939 annektierte: die Einleitung und die Artikel über die
-  Ghettos von Chocz, Grodziec, Kalisch, Konin, Rzgów und Zagórów. Im Juli 1940
-  wurden die Juden des Kreises Konin in „Dorfghettos“ in Grodziec, Rzgów und
-  Zagórów getrieben, die die Deutschen Grossdorf, für Grodziec, und
-  Hinterberg, für Zagórów, nannten. Die Artikel verfolgen die Deportationen
-  vom März 1941 und die Ermordung des Ghettos Zagórów im Wald von Kazimierz
-  Biskupi im Herbst 1941. Jeder ist der Bericht eines Wissenschaftlers aus
-  Zeugenaussagen, Archiven und Literatur, mit den Quellen in den Anmerkungen.
+  Die Kapiteleinleitung und die Artikel über die Ghettos von Chocz, Grodziec,
+  Kalisch, Konin, Rzgów und Zagórów im Reichsgau Wartheland, dem 1939 von
+  Deutschland annektierten Teil Polens. Im Juli 1940 wurden die Juden des
+  Kreises Konin in „Dorfghettos“ in Grodziec (Grossdorf), Rzgów und Zagórów
+  (Hinterberg) getrieben; die Artikel verfolgen die Deportationen vom März
+  1941 und die Ermordung des Ghettos Zagórów im Wald von Kazimierz Biskupi im
+  Herbst 1941. Jeder Artikel ist ein wissenschaftlicher Bericht aus
+  Zeugenaussagen, Archiven und Literatur.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-

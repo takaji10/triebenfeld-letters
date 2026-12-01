@@ -13,7 +13,8 @@ location:
   lat: 52.12586
   lon: 17.93077
   check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Osiny, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* (von Pfau 1770), *Ossiny* (Perthées 1798). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58]
+text_en: Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* (von Pfau 1770), *Ossiny* (Perthées 1798). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59]
+additions_de: Eine gerichtliche Besichtigung der Wälder von Trąbczyn am 9. Juli 1754 stellte fest, dass hinter Łazy und Osiny, bei Huta, wo das schönste Holz gestanden hatte, dieses geschlagen worden war und nur die schlechten Bäume zurückgeblieben waren; auch von den Eichen standen nur noch die schlechten, da die Hauländer das bessere Holz in den ihnen vor langer Zeit zugeteilten Hufen (*huby*) genommen hatten.
 names:
 - form: Osiny
   year: null
@@ -84,5 +85,13 @@ footnotes:
     locator: t. 8, p. 178
     status: missing
   note: null
+- n: 59
+  text: APP 53/17/0/-/Konin Gr.136, inspection entered 12 July 1754
+  refs:
+  - source: konin-gr136
+    locator: inspection entered 12 July 1754
+    link: /documents/app53170koningr136/1/#p4
+    status: linked
+  note: Claude's addition
 review:
 - 'maps: more than one italic form in the clause of Perthées 1798 (Oszin; Ossiny)'

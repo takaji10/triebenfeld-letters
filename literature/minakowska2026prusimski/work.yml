@@ -27,30 +27,25 @@ pages:
   # no page marks in the database's page: cut at each heading
   chapter: '^# '
 account_en: >-
-  The page of Antoni Michał Kazimierz Ostroróg-Prusimski (1744 to about 1806),
-  Starost of Niszczewice, in Maria Jadwiga Minakowska's online genealogy
-  Wielka genealogia Minakowskiej (sejm-wielki.pl), person 4.285.619, as saved
-  on 22 October 2026. Born on 4 March 1744 at Bieganowo, he was the son of
-  Stefan Prusimski and Wiktoria née Malczewska. The page gives his ancestors
-  back to his great-grandparents; his marriage about 1770 to Marianna Dąmbska,
-  daughter of Józef Wojciech Dąmbski, castellan of Kowal, and Barbara née
-  Komorowska; and their daughter Michalina with her two husbands and her
-  children. The database is compiled from the printed armorials and
-  biographies; dates marked "?" are its estimates, and "bohater PSB" marks a
-  person with an entry in the Polski Słownik Biograficzny.
+  Genealogy database entry for Antoni Prusimski (1744 to about 1806), Starost
+  of Niszczewice, born on 4 March 1744 at Bieganowo, son of Stefan Prusimski
+  and Wiktoria née Malczewska. It traces his ancestors back to his
+  great-grandparents, his marriage about 1770 to Marianna Dąmbska (daughter of
+  Józef Wojciech Dąmbski, castellan of Kowal, and Barbara née Komorowska), and
+  their daughter Michalina with her two husbands and children. Compiled from
+  printed armorials and biographies; dates marked "?" are the database's
+  estimates, and "bohater PSB" marks a person with an entry in the Polski
+  Słownik Biograficzny.
 account_de: >-
-  Die Seite des Antoni Michał Kazimierz Ostroróg-Prusimski (1744 bis um 1806),
-  Starost von Niszczewice, in Maria Jadwiga Minakowskas Online-Genealogie
-  Wielka genealogia Minakowskiej (sejm-wielki.pl), Person 4.285.619,
-  gespeichert am 22. Oktober 2026. Am 4. März 1744 in Bieganowo geboren, war
-  er der Sohn von Stefan Prusimski und Wiktoria geb. Malczewska. Die Seite
-  gibt seine Vorfahren bis zu den Urgroßeltern; seine Ehe um 1770 mit Marianna
-  Dąmbska, der Tochter des Kastellans von Kowal Józef Wojciech Dąmbski und der
-  Barbara geb. Komorowska; und ihre Tochter Michalina mit ihren zwei Männern
-  und Kindern. Die Datenbank ist aus den gedruckten Wappenbüchern und
-  Biographien gearbeitet; mit „?“ bezeichnete Daten sind ihre Schätzungen, und
-  „bohater PSB“ bezeichnet eine Person mit einem Eintrag im Polski Słownik
-  Biograficzny.
+  Eintrag der Genealogiedatenbank zu Antoni Prusimski (1744 bis um 1806),
+  Starost von Niszczewice, geboren am 4. März 1744 in Bieganowo, Sohn von
+  Stefan Prusimski und Wiktoria geb. Malczewska. Er nennt seine Vorfahren bis
+  zu den Urgroßeltern, seine Ehe um 1770 mit Marianna Dąmbska (Tochter des
+  Kastellans von Kowal Józef Wojciech Dąmbski und der Barbara geb. Komorowska)
+  sowie ihre Tochter Michalina mit ihren beiden Männern und Kindern. Aus
+  gedruckten Wappenbüchern und Biographien zusammengestellt; mit „?“
+  bezeichnete Daten sind Schätzungen der Datenbank, und „bohater PSB“
+  bezeichnet eine Person mit einem Eintrag im Polski Słownik Biograficzny.
 
 # The card's own short rendering of the account (the list pages, 2026-10-29); the account stays whole on the item's page.
 brief_en: >-
