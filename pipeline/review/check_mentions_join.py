@@ -4,9 +4,10 @@ Do the other datasets' ruled name hits name someone the edition indexes?
 
     python pipeline/review/check_mentions_join.py
 
-The literature and the newspapers run their texts against the SAME authorities
-the corpus runs against (pipeline/build/entities.py), but every hit is first
-read and ruled: literature/index.yml and newspapers/index.yml say for each
+The literature, the newspapers and the places section run their texts
+against the SAME authorities the corpus runs against
+(pipeline/build/entities.py), but every hit is first read and ruled:
+literature/index.yml, newspapers/index.yml and places/index.yml say for each
 (name, spelling) pair whether it stands, with the work or passage named in
 every row of the mention lists they produce. A slug that is spelled wrong,
 or a section-only `patterns:` form keyed to a slug that does not exist,
@@ -14,7 +15,9 @@ would not fail at that stage - it would simply name a person or place the
 edition publishes nothing about, and every connection it carries would
 vanish without a trace: no card on /people/, no heading, no page to link.
 
-This check holds every ruled slug to the authorities:
+This check holds every ruled slug to the authorities (the places section's
+mentions, from pipeline/places/places_index.py, are held the same way: its
+rows carry the place slug as 'work' too, alongside 'place' and 'source'):
 
   a person slug must be  reference/people.yml (curated, even when it names
                          no document: Hans von Held lives in the books, the
@@ -47,6 +50,10 @@ SOURCES = (
     (os.path.join(DATASET, 'literature', 'mentions.json'), 'literature',
      'work'),
     (os.path.join(DATASET, 'newspapers', 'mentions.json'), 'newspapers',
+     'work'),
+    # places_index.py's rows carry 'place' and 'source' as well, but also a
+    # 'work' alias (the place slug) so this check needs no code of its own.
+    (os.path.join(DATASET, 'places', 'mentions.json'), 'places',
      'work'),
 )
 

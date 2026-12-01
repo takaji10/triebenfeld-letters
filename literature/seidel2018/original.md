@@ -2694,37 +2694,7 @@ Für viele der Abbildungen, die ich großenteils aus der zitierten Literatur üb
 
 ## Anmerkungen
 
-[p. 258]
-
-[p. 259]
-
-[p. 260]
-
-[p. 261]
-
-[p. 262]
-
-[p. 263]
-
-[p. 264]
-
-[p. 265]
-
-[p. 266]
-
-[p. unnumbered]
-
-(Blank)
-
-[p. unnumbered]
-
-Zu Beginn des „langen 19. Jahrhunderts" wurde Europa nachhaltig geprägt und für immer verändert: Französische Revolution, Aufstieg und Fall Napoleons, Frühindustrialisierung und Neuordnung des Kontinents. Inmitten dieser turbulenten Geschehnisse befand sich Friedrich Ludwig Fürst zu Hohenlohe-Ingelfingen (* 1746; † 1818). Als General in preußischen Diensten erlebte er die kriegerischen Konfrontationen hautnah mit; er musste mitansehen, wie „sein" Hohenlohe im neuen Königreich Württemberg aufging und häufte während seines Lebens einen immensen Schuldenberg durch seine unternehmerischen Tätigkeiten an.
-
-Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürsten auf und gibt durch zahlreiche Zeitdokumente sowie Exkurse erstmalig einen Einblick in das persönliche Umfeld und Leben des Hohenlohers.
-
-*[illustration: back cover — publisher logo "Klemm+Oelschläger" with ISBN barcode 978-3-86281-136-6, white text on black background]*
-
----
+### 1 Einführung zu Hohenlohe und Ingelfingen
 
 [^1]: Rauser, Jürgen Hermann. Ingelfinger Heimatbuch. Band II der Reihe „Heimatbücher Hohenlohekreis". Künzelsau/Ingelfingen 1980.
 
@@ -2741,6 +2711,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 [^7]: Rauser, a.a.O., S. 254.
 
 [^8]: Ebd.
+
+### 2 Der Werdegang des Fürsten
 
 [^9]: Fischer, Adolf: Geschichte des Hauses Hohenlohe. Stuttgart 1871.
 
@@ -2759,6 +2731,10 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 [^16]: Rauser, a.a.O., S. 254.
 
 [^17]: Kraus, Gerlinde: Christiane, Fürstin zu Osten-Sacken. Eine frühkapitalistische Unternehmerin und ihre Erben während der Frühindustrialisierung im 18./19.Jhdt. Stuttgart 2001.
+
+[p. 258]
+
+### 3 Friedrich Ludwig als Stadterneuerer
 
 [^18]: Roesler, Helmut: Ingelfingen. Wie es war und wie es wurde. Eine kleine historische Plauderei. Ludwigsburg 1952.
 
@@ -2780,6 +2756,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^27]: Ebd.
 
+### 4 Friedrich Ludwigs Karriere als preußischer General
+
 [^28]: Buchholz, Friedrich: Gallerie Preussischer Charaktere. Aus der französischen Handschrift übersetzt. 1808.
 
 [^29]: Übers.: „Glauben Sie mir, der Fürst wiegt durch seine militärischen Qualitäten das ganze Schicksal des Reiches auf, und ich liebe ihn wirklich wegen seiner herausragenden Geistes- und Herzensbildung. Er wird eine glänzende Karriere machen."
@@ -2794,7 +2772,11 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^34]: HZAN Oe 1 Bü 10970. Kommando des Fürsten Friedrich Ludwig zu Hohenlohe-Oehringen über die preußischen Truppen, welche nach dem Basler Frieden zur Bewachung [...]. 1795-1804.
 
+[p. 259]
+
 [^35]: Albrecht, J. (Hrsg): Archiv für Hohenlohische Landesgeschichte; Bd. 2, Öhringen 1870.
+
+### 5 Familienbriefe aus dem Archiv als Quellen
 
 [^36]: HZAN Oe 1 Bü 13225. Marianne an FL. Übersetzt von Monika Kautenburger.
 
@@ -2805,6 +2787,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 [^39]: HZAN Oe 1 Bü 13236. Brief FL an August.
 
 [^40]: HZAN Oe 1 Bü 13227. Brief FL an Ausgust.
+
+### 6 Von Ingelfingen nach Öhringen und Breslau
 
 [^41]: Rauser, a.a.O., S. 254.
 
@@ -2828,6 +2812,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^51]: Bei dem Herzog von Kurland handelte es sich um Peter von Biron. Dieser musste 1795 die Herrschaft an Russland abgeben. Als Entschädigung erhielt er eine Leibrente und Einmalzahlungen in großer Höhe. Davon konnte er leicht etwas abgeben, da er auch umfangreiche Besitztümer in Berlin und in Schlesien besaß. Den „Schwarzen Adler Orden" hatte er noch von König Friedrich II. erhalten.
 
+[p. 260]
+
 [^52]: Ilkosz, Jerzy: Die Jahrhunderthalle und das Ausstellungsgelände in Scheitnig – Das Werk Max Bergs. Wroslaw ohne Jahr.
 
 [^53]: Hofman, Adalbert: Goethe in Breslau und Oberschlesien und seine Werbung um Henriette von Lüttwitz. Oppeln 1889.
@@ -2846,6 +2832,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^60]: Hohenlohe-Zentralarchiv Neuenstein, GA 93 Bd. 2. Bg 2/14.
 
+### 7 Friedrich Ludwig, der verlassene Ehemann
+
 [^61]: HZAN Oe 1 Bü 11163. Ehescheidung des FL von seiner Gemahlin Marianne […] 1799-1804. 11162. Ehescheidung des FL […] 1804; 8562. Testament der Fürstin Christiane […] 1806-1811.
 
 [^62]: AKP Hohenlohe Koscz, 480, abgedruckt bei Kraus, a.a.O., S. 254.
@@ -2853,6 +2841,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 [^63]: Haun sind Waldflächen, die für Zwecke der Landwirtschaft von „Hauländern" gerodet wurden; ein Vorwerk ist ein landwirtschaftlicher Kleinbetrieb außerhalb des Herrenhauses.
 
 [^64]: AKP Hohenlohe Koscz, 480, abgedruckt bei Kraus 2001.
+
+### 8 Familienbriefe III (FL an August, 1800-1805)[^65]
 
 [^65]: HZAN Oe 1 Bü 6376, Korr. FL mit August 1797-1805.
 
@@ -2862,6 +2852,10 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^68]: HZAN Oe 1 Bü 13241. Korr. des FL mit den Herzögen Ludwig und Eugen von Württemberg, 1796-1806.
 
+[p. 261]
+
+### 9 Nach der Niederlage gegen Napoleon 1806
+
 [^69]: Klassikstiftung Weimar (Hrsg.): Briefe an Goethe. Bd.5, 1805-1810. Weimar 1992. S. 462 und 530/31.
 
 [^70]: HZAN Oe 1 13227. Brief FL an August.
@@ -2869,6 +2863,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 [^71]: HZAN Oe 1 13248. Korr. des FL mit dem preußischen Obristen von Massenbach und dem Assossor Koppe wegen der Kapitulation des Fürsten bei Prenzlau […].
 
 [^72]: Fischer, a.a.O., S. 254.
+
+### 10 Aussagen von Zeitgenossen über den Fürsten und das Zeitgeschehen
 
 [^73]: Von Cölln, Friedrich: Vertraute Briefe über die inneren Zustände des preußischen Hofes seit dem Tode Friedrich II. Berlin 1807.
 
@@ -2894,7 +2890,11 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^84]: Goethe, Johann Wolfgang: Werke, Annalen. Cottas Ausgabe, Bd. 27. Tübingen 1830.
 
+[p. 262]
+
 [^85]: Klassikstiftung Weimar, a.a.O. S. 257.
+
+### 11 Der resignierte Fürst in Oberschlesien
 
 [^86]: Kraus, a.a.O., S. 254.
 
@@ -2924,6 +2924,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^99]: Stella, Matthias. Hohenloher Spuren. Heilbronn 2008.
 
+### 12 Ein weiterer Zeitgenosse und Wegbegleiter
+
 [^100]: Carle, Walter: Die Salinen zu Criesbach, Niedernhall und Weißbach im mittleren Kochertal. Württ. Franken, Band 48, NF 38 (1964). S. 66-146.
 
 [^101]: Ehrmann, a.a.O., S. 254.
@@ -2936,7 +2938,11 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^105]: Die folgenden Einzelheiten entstammen zum größten Teil von Müller, Frank-Bernhard: J.W. Goethe. Evang. Kirchenkreis Eisenach (Internet) sowie Wendt, A.: Goethe Handbuch Bd. 2. Dramen. Hg. Von Theo Buch. Stuttgart u. Weimar 1997.
 
+[p. 263]
+
 [^106]: Bartl, Heinrich: Die Saline und das Solebad zu Stotternheim 1826-1949. Ein Verdienst des Salinisten Carl Christian Friedrich Glenck. Erfurt 2008.
+
+### 13 Die „Güterverschleuderungen" nach der dritten Teilung Polens
 
 [^107]: Legende einer Abb. des Ortes Betsche im Historischen Museum Breslau.
 
@@ -2958,6 +2964,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^116]: HZAN Os 1 6376. Korr. FL mit August 1797-1805.
 
+### 14 Friedrich Ludwig, der Schuldenmacher
+
 [^117]: HZAN Oe 1 Bü 13226. Korr. des FL mit der Fürstin Sacken, 1796-1810.
 
 [^118]: Fischer, a.a.O., S. 254.
@@ -2965,6 +2973,8 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 [^119]: HZAN Oe 1 Bü 9270. Korr. mit den Gläubigern 1784-1829.
 
 [^120]: Kraus, a.a.O., S. 254.
+
+[p. 264]
 
 [^121]: HZAN Oe1 Bü 12949. Schreiben vom 25.9.1806.
 
@@ -2984,11 +2994,17 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^129]: HZAN Oe 1 Bü 13248. Fl an Massenbach nach 1812.
 
+### 15 Exkurs V: Das neue Königreich Württemberg
+
 [^130]: Schremmer, Eckart: Die Bauernbefreiung in Hohenlohe.Stuttgart, 1963.
+
+### 16 Die Korrespondenz mit dem ehemaligen Hauslehrer Kahlert (1807-1818)
 
 [^131]: HZAN Oe 1 Bü 13250. Korr. Kahlert an FL.
 
 [^132]: HZAN Oe 110 Bü 892. Bibliothek von FL (Teile) aus Slaventzitz in Öhringen.
+
+### 17 Familienbriefe IV (Marianne an Cosmar 1811 und an August 1816/17)
 
 [^133]: HZAN Oe 1 Bü 10869. Briefe der Mutter Marianne an August 1811-1840.
 
@@ -2996,9 +3012,15 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^135]: Kraus, a.a.O., S. 254.
 
+### 18 Sophie Christiane Luise, Prinzessin zu Hohenlohe-Ingelfingen
+
 [^136]: Fischer, a.a.O., S. 254.
 
+### 19 Briefe, die FL vor seinem Tod noch erreichten (1818)
+
 [^137]: HZAN Oe 1 Bü 13237. Friedrich Wilhelm III. an FL.
+
+[p. 265]
 
 [^138]: HZAN Oe 1 Bü 13250. Kahlert an FL.
 
@@ -3012,11 +3034,15 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^143]: HZAN Oe 1 Bü 13228. Briefe der Töchter bis 1817.
 
+### 20 Der letzte Lebensabschnitt von Friedrich Ludwig
+
 [^144]: Fischer, a.a.O., S. 254.
 
 [^145]: Kraus, a.a.O., S. 254.
 
 [^146]: HZAN Oe 222 Bü 132. Ansprachen bei den Trauerfeiern In Oberschlesien.
+
+### 21 Informationen zu den männlichen Nachkommen
 
 [^147]: Engelhard, Johann Georg Veit: Die Universität Erlangen von 1743 – 1843. Zum Jubiläum der Universität 1843. J.J. Barfus'sche Universitätsbuchdruckerey. Erlangen 1843.
 
@@ -3028,9 +3054,13 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^151]: Volk, a.a.O., S. 257.
 
+### 22 Exkurs VI: Christian August Ludwig von Massenbach
+
 [^152]: Engels, H. W.: Nachwort zu Ch. v. Massenbach „Historische Denkwürdigkeiten zur Geschichte des Verfalls des preußischen Staats seit dem Jahr 1794 nebst seinem Tagebuche über den Feldzug 1806". Frankfurt/M. 1979.
 
 [^153]: Fischer, a.a.O., S. 254.
+
+[p. 266]
 
 [^154]: Engels, H. W.: Nachwort zu: Buchholz, Friedrich: Gallerie Preussischer Charaktere. Aus der französischen Handschrift übersetzt. 1808.
 
@@ -3056,8 +3086,22 @@ Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürst
 
 [^165]: Schmidt, Arno: Massenbach – Historische Revue. Karlsruhe 1997.
 
+### 23 Wer war Friedrich Ludwig Fürst zu Hohenlohe-Ingelfingen?
+
 [^166]: HZAN Oe 1 Bü 13237. Brief FL an den König
 
 [^167]: Landesmuseum Württemberg (Hrsg.): Kunstschätze aus Hohenlohe. Ulm 2015.
 
 [^168]: Marwitz, a.a.O., S. 255.
+
+[p. unnumbered]
+
+(Blank)
+
+[p. unnumbered]
+
+Zu Beginn des „langen 19. Jahrhunderts" wurde Europa nachhaltig geprägt und für immer verändert: Französische Revolution, Aufstieg und Fall Napoleons, Frühindustrialisierung und Neuordnung des Kontinents. Inmitten dieser turbulenten Geschehnisse befand sich Friedrich Ludwig Fürst zu Hohenlohe-Ingelfingen (* 1746; † 1818). Als General in preußischen Diensten erlebte er die kriegerischen Konfrontationen hautnah mit; er musste mitansehen, wie „sein" Hohenlohe im neuen Königreich Württemberg aufging und häufte während seines Lebens einen immensen Schuldenberg durch seine unternehmerischen Tätigkeiten an.
+
+Hans-Joachim Seidel arbeitet in diesem Buch die dramatische Biografie des Fürsten auf und gibt durch zahlreiche Zeitdokumente sowie Exkurse erstmalig einen Einblick in das persönliche Umfeld und Leben des Hohenlohers.
+
+*[illustration: back cover — publisher logo "Klemm+Oelschläger" with ISBN barcode 978-3-86281-136-6, white text on black background]*

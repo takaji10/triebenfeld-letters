@@ -551,16 +551,25 @@ What rests on Claude's reading rather than a document's statement:
     - **The Jutrzenka signature.** The digest names Dr. Lidmanowski in the
       third person ("In the March issue of Zdrowie, Dr. Lidmanowski draws
       attention...") and presents itself as the carrier of his Zdrowie
-      article of March 1913; the editor's file gives no signature. The
-      digitisation (mbc.cyfrowemazowsze.pl) was not reachable from the
-      working session, so the page could not be looked at: whether it is
-      signed by him, or anonymous, is the editor's to rule
-      (`newspapers/jutrzenka1913z8/notes.md`). Until ruled, the item's
-      `author:` stands empty.
+      article of March 1913; the editor's file gives no signature. **Found
+      2026-12-01**: the issue is at
+      https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458
+      (PDF: http://mbc.cyfrowemazowsze.pl/Content/14458/PDF/14458.pdf); its
+      text layer shows the piece "Tak się ubiera nasz lud", p. 7, unsigned,
+      naming "dr. Lidmanowski" in the third person. Still open: the editor
+      checks it by eye (`newspapers/jutrzenka1913z8/notes.md`). Until
+      ruled, the item's `author:` stands empty.
     - **Dr. Lidmanowski's dates** (30 March 1865, Słupca - 6 January 1943,
       Zagórów) and the biography in his entry and the items' accounts rest
       on the Polish Wikipedia's article and the literature it names (S.
-      Kumosa 1992), not on a register the edition holds. The editor's eye.
+      Kumosa 1992), not on a register the edition holds. **Found
+      2026-12-01**: a second biography (encyklopediacyfrowa.pl, "Konstanty
+      Kwiryn Lidmanowski") gives the same dates, but both it and Wikipedia
+      rest on the same local base (S. Kumosa, Lekarze medycyny i
+      stomatologii pracujący w lecznictwie zagórowskim, Zagórów 1992); no
+      parish or civil record was reachable (Geneteka lists one Lidmanowski
+      death in Wielkopolska, its details hidden without login). Still
+      open: the editor's eye.
     - **The 1914 date of the housing survey** stands against the file's
       name ("1912-1913"): Polona's metadata, the issue's table of
       contents and the literature all give 1914, z. 6, pp. 432-440.
@@ -628,26 +637,7 @@ What rests on Claude's reading rather than a document's statement:
   /de/orte/zagorowo/), whose first source is the town's own presentation on
   its municipality's site (`zagorowpl20220614`: zagorow.pl, "Miasto i gmina
   Zagórów", the Wayback Machine's capture of 14 June 2022; shown whole, no
-  pictures — the editor's rulings of the day). On the editor:
-  - **The index of people and places over the sources.** The newspapers'
-    principle ("the people/places index should run over the items") says
-    the place sources' names should be run and ruled too; the first source
-    names Ląd, Pyzdry, Konin, Rzgów, Drzewce, Imielno, Wrąbczyn,
-    Kościołków, Grodziec, Kleczew, Golina and the Olędrzy. Not begun — say
-    whether to run it, and it follows the newspapers' machinery.
-  - **1869 or 1870.** The source contradicts itself on the year the town
-    lost its rights ("Lokalizacja miasta": 1870; "Historia": 1869); both
-    stand as printed (`places/zagorowo/zagorowpl20220614/notes.md`). Say
-    whether the edition records the difference anywhere beyond the notes.
-  - **The medieval dates as the page gives them.** Its prose dates the
-    confirmation naming Zagorowo to 10 XII 1262 and its caption to
-    10.XII.1261; the edition's Places page records "1261: Zagorowo" from
-    the KDW (the editor, 2026-10-16). The documents stand; said here so
-    the page's inconsistency is known. The page also mentions a
-    confirmation by Mieszko III the Old of 1145 and gives the king's
-    location act of 1407 whole — whether the 1407 act is among the KDW
-    entries the editor chose is not asserted
-    (`places/zagorowo/zagorowpl20220614/notes.md`).
+  pictures — the editor's rulings of the day).
 
 - **The cemeteries** (`cemeteries/`, planned 2026-10-26;
   `docs/CEMETERIES_PLAN.md`). The editor's survey of the ten Evangelical
@@ -979,11 +969,7 @@ read, translate and summarise.
   resolution ("z zachowaniem praw Im służących") stays out.
 
 - **The literature** (`literature/`, begun 2026-10-19;
-  `docs/LITERATURE_PLAN.md`). Waiting on the editor: the missing
-  mark of page 27 in the English of Paciorkowski. (Seidel's notes were in
-  the editor's files all along, as footnotes at the end, and are in the
-  edition; putting them on their printed pages waits on the editor's word
-  about the leak check, to-do t920.) Not looked into: the Materialien
+  `docs/LITERATURE_PLAN.md`). Not looked into: the Materialien
   (p. 135) lists Cölln's six corrections as "nos. 7, 10, 14, 18, 20 and
   28", but the one on Triebenfeld stands at his entry, numbered 16/38
   (`literature/materialien1861/notes.md`).
@@ -1005,15 +991,6 @@ read, translate and summarise.
     it is the same death, she died in 1796 or earlier, and Żychliński's year
     is wrong. **Settled by the rule of 2026-10-21**: the edition keeps to the
     dispatch. The link `zychlinski1891-maryanna` says so on the site.
-  - **Who held Trąbczyn, 1809 to 1879.** Żychliński (1891, pp. 221-222):
-    Michalina made her estates over to Stanisław in 1809; he passed Trąbczyn
-    to his son Mieczysław before 1845, and Włodzimierz bought it from
-    Mieczysław. The edition (era `wlodzimierz`, the bios of `prusimska` and
-    `miaczynski-wlodzimierz`) has Michalina hold it until 1851 and
-    Włodzimierz after her. **Proposal (2026-11-28, t931)**: the documents
-    show Michalina as owner in 1826 and 1828 (the 1860 summons) and the
-    claim against her in 1828-1832 (Nr. 12367), Włodzimierz by 1860; none
-    of 1833-1859 names the owner. Say that, with Żychliński's line as his.
   - **Włodzimierz's death**: 18 December 1879 in Żychliński (1891, p. 222),
     20 December in the editor's ruling of 2026-10-15. The editor's date
     stands until they say otherwise. A period witness has since come in:
@@ -1025,14 +1002,8 @@ read, translate and summarise.
     of 1754 make the chamberlain the Starost's uncle, a generation lower.
     The edition follows the documents (settled by the rule of 2026-10-21).
   - **Claude's identifications, not yet accepted** (`literature/index.yml`):
-    the Wieniec
-    that Stanisław and Mieczysław Miączyński held (Żychliński 1891) is the
-    church estate by Brześć Kujawski the Prince was granted in 1797;
     Breyer's Świątniki (1938, p. 10) is the Ląd monastery's service village.
     Świątniki settled (the editor, 2026-11-28): the Świątniki by Zagórów.
-    Wieniec put to the editor with the documents' grounds (2026-11-28, t933):
-    the Prince's Wieniec of 1797 has the appurtenances Konty, Szedlemin,
-    Bątkowo and Karczyn by Brześć Kujawski (Oe 1 Bü 14525).
     Settled (the editor, 2026-10-20: "Paul Prusiński is indeed Paweł
     Prusimski"): Breyer's "Paul von Kolno-Prusiński", who founded Łazińsk
     Holland in 1746 (Breyer 1935, p. 41), is Paweł Prusimski the
@@ -1042,10 +1013,6 @@ read, translate and summarise.
     Kolna Prusiński" and his wife Katarzyna z Rozdrażewskich, and the
     inspection of 1754 names her as Paweł Prusimski's widow
     (`literature/links.yml`, `breyer1935gaue-hollanders`).
-  - **K. G. von Weigel** of Hennersdorf, owner of the Zagórów estates from
-    1828 (Breyer 1938, p. 22): the same man as the edition's banker Carl
-    Ferdinand Weigel of Breslau, or of his family? The link
-    `breyer1938-weigel` says the question is open.
   - **The PSB's "Rep. ,7, C 14 M 1"** at Merseburg: perhaps the file the
     edition has as I. HA GR, Rep. 7 C, Nr. 1414; not certain.
   - **The years of the Złota księga's volumes**, 1885 (vol. 7) and 1891
@@ -1241,17 +1208,6 @@ read, translate and summarise.
     Minister Sobolewski is the Kingdom of Poland's minister secretary of
     state; the hand-made link to the Weigel compensation documents is to be
     made.
-  - **Karol Bogumił Weygel**, banker of Wrocław, who bought the Zagórów
-    estates at auction on 1 September 1827: the same man as Breyer's K. G.
-    von Weigel of Hennersdorf (the editor, 2026-11-27; they write the
-    initial "G[ottfried]", where Bogumił is usually the Polish form of
-    Gottlieb). Still open: whether he is the letters' Carl Ferdinand
-    Weigel or his son ("Weigel und Sohn"); the given names differ from Carl
-    Ferdinand's. **Claude's proposal (2026-11-28, to-do t932)**: the son,
-    Carl Gottlieb, who signs the Witów agreement of 26 April 1803 "im
-    Nahmen und als Compagnon seines Vaters Carl Ferdinand Weigel" (Oe 1 Bü
-    14526, doc. 2); the 1860 summons names the claimant of 1826 "Bogumił
-    Karol Wejgel". Ruled out in the index until the editor rules.
   **Janocki (1779)** (`janocki1779`, added and published 2026-10-21;
   `literature/janocki1779/notes.md`): the entry "Stanislaus Lochowski"
   (LXXVII, printed pp. 159-160) of the *Ianociana*, a sub-item attached to

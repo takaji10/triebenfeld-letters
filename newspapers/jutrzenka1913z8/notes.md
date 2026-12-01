@@ -36,6 +36,13 @@ carried to the educational fortnightly's readers.
   mbc.cyfrowemazowsze.pl), so the page could not be looked at for a
   signature. The question goes to NEEDS_CONFIRMATION ("The newspapers"):
   the editor, who can open the digitisation, to rule.
+- **Reached 2026-12-01**: the issue's PDF
+  (http://mbc.cyfrowemazowsze.pl/Content/14458/PDF/14458.pdf, "Nr 8, ŁÓDŹ,
+  24 Kwietnia 1913 r. Rok III.") opened from the desktop. Its text layer
+  shows the piece as "Tak się ubiera nasz lud" on p. 7, after an article
+  signed "Majster-murarz", naming "dr. Lidmanowski" in the third person, and
+  running straight into the next article with no signature. The editor
+  checks the page by eye (to-do t053).
 - Until it is ruled, the item's `author:` stands empty and the account
   says what the piece says of itself. Its facts are the doctor's
   observations either way.

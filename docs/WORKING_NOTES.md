@@ -5914,3 +5914,34 @@ beside it; **answered and built the same day** (the holding's `notes.md`; folds 
 - **The audit by a second reader earned its keep again** (one fact wrong in four places, the style of the page).
 - **Two sessions took the same to-do number on one day** (t940, cloud and desktop): fetch before numbering a new item;
   the desktop's became t944.
+
+
+## The to-do answers of 2026-12-01: secondary sources, a split person, tool traps
+
+- **A secondary source shown whole keeps the documents first by "[...]"**
+  (the editor, 2026-12-01, the Zagórów place source): its dates and history
+  are taken at face value only; a statement a document of the edition
+  plainly contradicts is replaced by "[...]" in the original and the
+  English alike, and the source's `notes.md` records the words removed and
+  the document. Where no document speaks, the statement stands as printed.
+  A Sonnet reader listed every dated statement against the documents;
+  Claude checked each one it marked (it missed one of three).
+- **Splitting a person entry** (Weigel, father and son): keep one pattern
+  for both, give the new entry `only_in` its documents and the old one
+  `not_in` the same (a document naming both stays out of `not_in`). An
+  `only_in` entry matches nothing in the literature, so give it forms of
+  its own under `patterns:` in `literature/index.yml` (lookbehinds like
+  `(?<=Gottlieb )Weigel` keep the other man's hits out).
+- **`english_forms.py --apply` rewrites `site/_data/summaries.yml` too**:
+  it re-wrapped the file and turned the year "1447" into "1,447". After an
+  apply, read the diff and restore every file the new rule does not
+  concern.
+- **Writing `reference/todo.yml` with `yaml.safe_dump` drops its two-line
+  header comment**: put it back before building.
+- **A Python write that fails can leave the file empty**: `io.open(p, 'w',
+  newline=...)` with a bad argument truncated `place_pages.py` to 0 bytes
+  before raising. After a failed script, check `git status` and restore.
+- **A place source's page section** (`place_pages.py`, the editor,
+  2026-12-01): no account and no AI caveat over it, only "Original source
+  (Wayback Machine)"; the text collapsed under "Show the text" (the site's
+  `litlist` pattern) and set as a quotation.

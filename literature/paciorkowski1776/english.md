@@ -298,7 +298,9 @@ marks of money to be paid to the prevailing party; for which penalty the Captain
 
 ### *Decree of Deliberation of the Sub-Chamberlain's Court or Office.*
 
-Done at the field place of the differences between the hereditary estates of the villages of [name], of the Honourable [names], plaintiff, on the one part, and of the Honourable [names], principal respondent, on the other part, near three notable corner mounds (or not particularly notable ones), one of the said plaintiff's village of [name], the second of the aforesaid principal respondent's village of [name], [p. 27]
+Done at the field place of the differences between the hereditary estates of the villages of [name], of the Honourable [names], plaintiff, on the one part, and of the Honourable [names], principal respondent, on the other part, near three notable corner mounds (or not particularly notable ones), one of the said plaintiff's village of [name], the second of the aforesaid principal respondent's village of [name],
+
+[p. 27]
 
 the third of the village of [name] of the Honourable [names], collaterally summoned, standing by a paved public road running from the city of [name] to the town of [name], on the Monday next after the Sunday of [name], in the year of the Lord [names].
 

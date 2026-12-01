@@ -3098,6 +3098,25 @@ person:
     - key: '59'
       en: p. 59
       de: S. 59
+  weigel-carl-gottlieb:
+  - work: karwowski1900
+    cite: Karwowski (1900)
+    pages:
+    - key: '87'
+      en: p. 87
+      de: S. 87
+  - work: kneifel1937
+    cite: Kneifel (1937)
+    pages:
+    - key: '249'
+      en: p. 249
+      de: S. 249
+  - work: breyer1938
+    cite: Breyer (1938)
+    pages:
+    - key: '22'
+      en: p. 22
+      de: S. 22
   wichrowski:
   - work: rostworowski1918
     cite: Rostworowski (1918)

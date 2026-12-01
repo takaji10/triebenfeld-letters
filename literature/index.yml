@@ -55,9 +55,11 @@ patterns:
     # Rozdrażewskich Prusimską", "Katarzyny Prusimskiej" (the widow, 1754).
     prusimski: '(?<=Antoniemu )Prusimskiemu|(?<=Antoniego )Prusimskiego|(?<=Antonim )Prusimskim|(?<=Trąbczyn )Prusimskiego'
     prusimska-katarzyna: '(?<=Rozdrażewskich )Prusimsk(?:ich|ą)|(?<=Katarzyny )Prusimskiej'
-    # Karwowski (1900) spells the name of the banker of Wrocław "Weygel" (the
-    # letters spell "Weigel").
-    weigel: 'Weygel'
+    # Carl Gottlieb Weigel, the banker's son (the editor, 2026-12-01, to-do
+    # t932): Karwowski (1900) spells him "Weygel", Breyer (1938) "K. G. von
+    # Weigel", Kneifel (1937) "Karl Gottlieb Weigel". The edition's entry
+    # carries only_in, so the literature needs its own forms.
+    weigel-carl-gottlieb: 'Weygel|(?<=Gottlieb )Weigel|(?<=K\. G\. von )Weigel'
     # Rostworowski (1918) writes Michalina's married surname in the modern
     # genitive -kiej ("Dambskiej" p. 303, "Dąbskiej" p. 55), and p. 44 carries
     # the print's own bracket, "Dambski[ej]" — the edition's documents write
@@ -625,13 +627,14 @@ people:
     Wedel: "no: the battalion Wedel in 1806"
   weigel:
     Weigel: "no: the brandy clerk Weigelt (Held p. 191), not the banker Weigel"
-    # Karwowski (1900): "Karol Bogumił Weygel, bankier wrocławski", who bought
-    # the Zagórów estates at auction on 1 September 1827. He is Breyer's
-    # K. G. von Weigel of Hennersdorf, owner of Zagórów from 1828 (the editor,
-    # 2026-11-27). Whether that man is the letters' Carl Ferdinand Weigel or
-    # his son ("Weigel und Sohn") is still not shown, and the given names
-    # differ from Carl Ferdinand's (docs/NEEDS_CONFIRMATION.md; to-do t923).
-    Weygel: "no: Karwowski's Karol Bogumił Weygel (Breyer's K. G. von Weigel), not shown to be the banker Carl Ferdinand Weigel or his son"
+  weigel-carl-gottlieb:
+    # Karwowski's "Karol Bogumił Weygel, bankier wrocławski", who bought the
+    # Zagórów estates at auction on 1 September 1827; Breyer's K. G. von
+    # Weigel of Hennersdorf, owner from 1828; Kneifel's lord of Kopojno, who
+    # died in 1836. The son and partner of Carl Ferdinand (the editor,
+    # 2026-12-01).
+    Weygel: yes
+    Weigel: yes
   werner:
     Werner: "no: the city president Werner at Breslau, and Olęders named Werner (Chodyła 2015); not the cabinet councillor of 1804"
   wybicki:
@@ -1088,10 +1091,11 @@ places:
     Wieniec: yes
     Winiec: yes
     Winnica: "no: Winnica by Podgórz (Breyer 1938); not Wieniec"
-    # Claude's identification, not yet accepted by the editor: the Wieniec that
-    # Stanisław and then Mieczysław Miączyński held, named with Brzezie and
-    # Dobielewo (Żychliński 1891), is the church estate by Brześć Kujawski
-    # that the Prince was granted in 1797
+    # Claude's identification, accepted by the editor (2026-12-01, to-do
+    # t933): the Wieniec that Stanisław and then Mieczysław Miączyński held,
+    # named with Brzezie and Dobielewo (Żychliński 1891), is the church estate
+    # by Brześć Kujawski that the Prince was granted in 1797 (Oe 1 Bü 14525).
+    # How it came to the Miączyńskis no document shows.
     Wieńca: yes
     Wieńcu: yes
   wolica:

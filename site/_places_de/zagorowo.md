@@ -21,12 +21,11 @@ hits_docs_count: 117
   <div><dt>{{ t.lit_language }}</dt><dd>{{ t["lit_lang_pl"] }}</dd></div>
 </dl>
 
-<div class="prose">
-<p>Die Selbstdarstellung der Stadt Zagórów, veröffentlicht auf der Seite der Gemeinde zagorow.pl als digitales „Flipbook“ „Miasto i gmina Zagórów — historia, położenie, atrakcje, kultura“, aufbewahrt von der Wayback Machine in einer Aufzeichnung vom 14. Juni 2022. Die Seite ist anonym und undatiert; die Aufzeichnung ist das einzige Datum, das die Quelle trägt. Vier umzublätternde Seiten: die Lage und die Geschichte der Stadt — ihre Lage an der Warthe, ihre ovale frühe Siedlung an der Straße von Pyzdry nach Konin, der zitierte Bruchstück der Urkunde von 1240 und der Bestätigung von 1261, der ganze Lokationsakt des Königs von 1407, die Geschichte von der Lokation 1445 über die schwedische Zerstörung, den Brand von 1790, die Teilungen und den Verlust und die Wiederherstellung der Stadtrechte 1919 bis zum Ghetto, der Schmalspurbahn und der Gemeinde von heute; dann die Natur der Gemeinde und der Nadwarciański-Landschaftspark; dann die Entwicklung der Stadt und ihre Embleme, die weiße Rose. Der Text ist die eigene Stimme der Stadt — in der Geschichte eine Zusammenfassung dessen, was die Literatur weiß, in den Seiten über Natur und Entwicklung die eigene Rechenschaft der Gemeinde. Er wird auf des Editors Wort ganz gezeigt.</p>
-<p class="lit-caveat">{{ t.np_caveat }}</p>
-<p><a href="https://web.archive.org/web/20220614193516/http://www.zagorow.pl/z/index.html?page=2" rel="noopener">{{ t.place_source_link }}</a></p>
-</div>
+<p class="place-source-link"><a href="https://web.archive.org/web/20220614193516/http://www.zagorow.pl/z/index.html?page=2" rel="noopener">{{ t.place_source_link }}</a></p>
 
+<details class="litlist place-text">
+<summary>{{ t.place_source_show }}</summary>
+<blockquote class="litlist-body source-quote">
 {% raw %}
 <div class="lit-en" lang="en" markdown="1">
 
@@ -49,11 +48,7 @@ The triangular Mały Rynek is a memorial of the market square of the early settl
 
 Behind the gate of 1800 rises the church of St Peter and St Paul. It existed already, probably, in the fourteenth century. The present late-Baroque building was raised in the years 1740-60. The furnishing of the interior comes from the years after the middle of the eighteenth century; the neo-Baroque polychromy was executed at the end of the nineteenth century. Of the previous wooden church a chapel of 1686 remains, on the south. On the outer walls hang tablets in honour of Tadeusz Kościuszko (of 1917) and of 57 parishioners who fell in the years 1918-20. By the church stands a modern belfry.
 
-[Picture]
-
-A fragment of the text of the document of 30.IX.1240.
-
-Later the village of Zagórów was mentioned in the confirmation by Mieszko III the Old of the grant of Ląd to the Cistercians, in 1145, and in the document of Duke Bolesław the Pious of 10 XII 1262, by force of which the monastery received an extraordinarily rich endowment in the form of the villages around.
+Later the village of Zagórów was mentioned in the confirmation by Mieszko III the Old of the grant of Ląd to the Cistercians, in 1145, and in the document of Duke Bolesław the Pious [...], by force of which the monastery received an extraordinarily rich endowment in the form of the villages around.
 
 "[...] But since time does not allow of preserving this in the state in which it ought to be preserved, care must be taken that it do not come to destruction; for the privilege of our great-grandfather, worn down by age, let this righteous custom be made. Therefore we, having in view the piety of our forefathers, confirm the promised goods together with the people, taking the same possessions under our care in the name of Poland, namely: Marcinkowo, Jaroszyno, Gorzyza, Zagorowo, Skokum, Oleszyno. And by reason of the granting of transgressions we free all the inhabitants of the villages named — the attached, the free, and the hired within reach, serving in their power — from all Polish laws, and from the gatherings which are called powolne."
 
@@ -81,11 +76,11 @@ For the eternal memory of the thing: that all ordinances and privileges be turne
 
 Having in view the glorious and honourable life, the constant piety of the reverend father Bernard the abbot, together with the brothers of the monastery in Ląd of the Cistercian order, taking those merits into the consideration of our Majesty, at the humble request of the abbot of the monastery named above, and wishing to increase the revenues and profits of the monastery from the village called Zagórowo in the land of Wielkopolska, lying in the powiat of Konin, we give and allow, by the strength of this act, the power and the ability to found a town for all time. Giving and allowing to that town of Zagórowo all the civil rights which the other towns of Our State possess, and so that this town of Zagórowo may the more easily develop and become known, we transfer this town from Polish law to German law, called Magdeburg law, for all time, removing at the same time all Polish laws, ways and customs by which those laws the German Magdeburg law might be brought into confusion and its introduction made difficult. We except, and release for all time, the mayor, the burghers and the inhabitants of this town from all jurisdiction (of courts) and from the power of the voivodes, the castellans, the judges, the under-judges and the officers of Our Kingdom, and they shall not answer before them nor before their substitutes, in matters great as in matters less, nor shall they pay fines; only shall the burghers of this town stand before their own mayor, and, as in the old time, the mayor in turn before his abbot. But if the abbot should neglect to do justice, then he shall be summoned before Us, or before Our General Council, only by a letter of Ours issued under Our seal, and he shall answer in the proceedings only according to German Magdeburg law. In criminal matters — great thefts, the shedding of blood, killing, the depriving of limbs, arson and other extraordinary offences — we give full power to the mayor of this town, who then, within the bounds of the town, shall judge, correct, punish, sentence to the rod, and proceed, as German law requires in all its points and conditions, with the reservation, however, of the royal rights. We ordain also. that in this town of Zagórów, on the Wednesday of every week, markets be held, for all time, without harm however to the other towns; at which markets it shall be free to all and to each of the merchants, as to all others, freely to sell, to buy, to exchange, to carry on all trade; witness whereof we give by the hanging of our seal".
 
-8 July of the Year of Our Lord 1407
+[...]
 
 ##### History
 
-The name of the town comes from zagorzeć, zagór = a place after burning, which may bear witness to the founding of the settlement on a burnt-out fragment of the Puszcza Pyzdrska. For the first time Zagorowo was named in the document of 1240, which concerned the grant of tithes to the monastery in Ląd. The next document — of 1262 — names Zagórów among the Cistercians' goods. The monks obtained in 1407 the privilege of Władysław Jagiełło for the founding of the town (it was to serve, in the economic respect, the surrounding rural estates).
+The name of the town comes from zagorzeć, zagór = a place after burning, which may bear witness to the founding of the settlement on a burnt-out fragment of the Puszcza Pyzdrska. For the first time Zagorowo was named in the document of 1240, which concerned the grant of tithes to the monastery in Ląd. The next document — [...] — names Zagórów among the Cistercians' goods. The monks obtained in 1407 the privilege of Władysław Jagiełło for the founding of the town (it was to serve, in the economic respect, the surrounding rural estates).
 
 The coat of arms of Zagórów, shaped probably in the late Middle Ages, shows a white rose of five petals on a red field. It was to be a symbol of the Blessed Virgin Mary and to point to the connection with the Cistercian monastery in Ląd. The coat of arms in its present shape was confirmed by resolution of the Town Council on 19 November 2004. The actual location of Zagórów came in 1445, when the inhabitants received twenty years' exemption from various burdens. Despite the abbots' efforts the town developed poorly (in 1579 only 18 craftsmen lived here), and still in the middle of the sixteenth century the burghers were being exempted from certain of their dues. After the Swedish wars Zagórów fell into decay, which the great fire of 1790 intensified further. As an effect of the partitions the town found itself first, in 1793, in the Prussian partition (it then counted 544 inhabitants and 100 rebuilt houses), and from 1815 lay within the borders of the Russian Empire. It did not develop, for there were no convenient roads and no markets for goods. Six fairs were held in the year. A certain influence on the economy of Zagórów and on the level of life of its inhabitants had the small distance from the Prussian-Russian border, the mediation in trade between those states, and the part taken in smuggling.
 
@@ -96,10 +91,6 @@ The white rose symbolised virtue, purity, virginity and piety, and so was a legi
 The town rights were restored by the authorities of the Poland reborn in 1919. In the interwar period, thanks to the economic revival, the importance of craft, of services and of trade in the town's economy grew, and the number of inhabitants increased (from 3,715 persons in 1921 to 4,389 in 1939). A fifth — a sixth of the inhabitants were Jews; there also lived here descendants of the Olędrzy of the Evangelical confession, settled in the Puszcza Pyzdrska in the eighteenth century. The Hitlerite occupation brought no greater destruction, but brought the carrying-off of part of the inhabitants to the General Government and the annihilation of the Jewish population (about 570 Jews and Poles of Zagórów lost their lives). In the town, from the spring of 1940 to November 1941, a ghetto operated for about 2,500 Jews (the local ones, and others brought in from further places, among them Kleczew and Golina), who then died in the forests near Kleczew. In all, in the period of the Second World War Zagórów lost a third of its population — the number of inhabitants fell to 3,054 in 1946.
 
 The period of People's Poland brought no improvement of the economic situation. The basis of the living of half the inhabitants remained agriculture, and the population in fact fell (in 1961 it was 2,477 persons). Zagórów did, however, gain a railway connection: there was no standard-gauge railway here, but in 1947 the narrow-gauge line from Witaszyce reached the town. There were intentions of extending it through Rzgów as far as Konin, but nothing came of those plans. The line was in service until 1991 and two years later was taken up. The town was joined to the powiat of Konin, from 1956 — of Słupca. In 1973 Zagórów became the seat of a commune joined with the town into one administrative unit, which two years later was taken into the borders of the voivodeship of Konin. From 1999 it has stood in the voivodeship of Greater Poland.
-
-##### The coat of arms of Zagórów
-
-[Picture]
 
 #### The nature and the development of Zagórów.
 
@@ -139,14 +130,6 @@ It must be stressed that the population of the commune of Zagórów is comparati
 
 The coat of arms of Zagórów, shaped probably in the late Middle Ages, shows a white rose of five petals on a red field. It was to be a symbol of the Blessed Virgin Mary and to point to the connection with the Cistercian monastery in Ląd. The coat of arms in its present shape was confirmed by resolution of the Town Council on 19 November 2004. The actual location of Zagórów came in 1445, when the inhabitants received twenty years' exemption from various burdens. Despite the abbots' efforts the town developed poorly (in 1579 only 18 craftsmen lived here), and still in the middle of the sixteenth century the burghers were being exempted from certain of their dues. After the Swedish wars Zagórów fell into decay, which the great fire of 1790 intensified further. As an effect of the partitions the town found itself first, in 1793, in the Prussian partition (it then counted 544 inhabitants and 100 rebuilt houses), and from 1815 lay within the borders of the Russian Empire. It did not develop, for there were no convenient roads and no markets for goods. Six fairs were held in the year. A certain influence on the economy of Zagórów and on the level of life of its inhabitants had the small distance from the Prussian-Russian border, the mediation in trade between those states, and the part taken in smuggling.
 
-##### The coat of arms of Zagórów
-
-[Picture]
-
-##### The flag of Zagórów
-
-[Picture]
-
 </div>
 <div class="lit-orig" lang="pl" markdown="1">
 
@@ -169,11 +152,7 @@ Trójkątny Mały Rynek to pamiątka po placu targowym dawnej osady. Zdobi go ba
 
 Za bramą z 1800 r. wznosi się kościół św. Piotra i Pawła. Istniał już zapewne w XIV w. Obecną późnobarokową budowlę wzniesiono w latach 1740-60. Wyposażenie wnętrza pochodzi z lat po połowie XVIII w., neobarokową polichromię wykonano w końcu XIX w. Po poprzedniej drewnianej świątyni pozostała kaplica z 1686 r. od południa. Na ścianach zewnętrznych widnieją tablice ku czci Tadeusza Kościuszki (z 1917 r.) i 57 parafian poległych w latach 1918-20. Przy kościele stoi nowoczesna dzwonnica.
 
-[Obraz]
-
-Fragment tekstu dokumentu z 30.IX.1240 roku.
-
-Później wzmiankowano o wsi Zagórów w potwierdzeniu nadania przez Mieszka III Starego Lądu dla Cystersów w 1145 r., w dokumencie księcia Bolesława Pobożnego z 10 XII 1262 r., na mocy którego klasztor otrzymał niezwykle bogate uposażenie w postaci okolicznych wsi.
+Później wzmiankowano o wsi Zagórów w potwierdzeniu nadania przez Mieszka III Starego Lądu dla Cystersów w 1145 r., w dokumencie księcia Bolesława Pobożnego [...], na mocy którego klasztor otrzymał niezwykle bogate uposażenie w postaci okolicznych wsi.
 
 "[...] Że zaś czas nie pozwala na zachowanie tego w takim stanie, w jakim powinno być zachowane, strzec sie należy, by to nie uległo zniszczeniu, dla przywileju pradzada naszego podniszczonego starością, niechaj stworzony będzie ten obyczaj prawy, dlatego my mając na uwadze pobożność prarodziców naszych, przyrzeczone dobra wraz z ludźmi potwierdzamy, biorąc w opiekę te same posiadłości w imię Polski, mianowicie: Marcinkowo, Jaroszyno, Gorzyza, Zagorowo, Skokum, Oleszyno. I z racji darowania przewinień, uwalniamy wszystkich mieszkańców wymienionych wsi, przypisanych, wolnych, najemników w zasięgu, ich władzy służących uwalniamy od wszelkich praw polskich i od zbiórek, które tak powolnym sie nazywa."
 
@@ -201,11 +180,11 @@ Na wieczną rzeczy pamiątkę, by wszystkie rozporządzenia i przywileje obracan
 
 Nając na względzie chwalebne i uczciwe życie, na stałą pobożność wielebnego ojca Bernarda opata wraz z braćmi klasztoru w Lądzie zakonu cysterskiego, biorąc pod uwagę te zasługi, pod uwagę naszego Majestatu, na pokorną prośbę opata wyżej wspomnianego klasztoru i pragnąc powiększyć dochody i pożytki klasztoru z wsi zwanej Zagórowo w ziemi wielkopolskiej, w powiecie konińskim położonej, dajemy i pozwalamy mocą niniejszego aktu władzę i możność utworzyć miasto po wieczne czasy. Dając i zezwalając temuż miastu Zagórowo wszystkie prawa cywilne, które posiadają inne miasta Państwa Naszego i, aby tym łatwiej to miasto Zagórowo mogło się rozwijać i stawać się znanym, przenosimy to miasto z prawa polskiego na prawo niemieckie, zwane magdeburskim, po wieczne czasy usuwając jednocześnie wszelkie prawa polskie, sposoby i zwyczaje, którymi to prawami, prawo niemieckiemagdeburskie mogłoby być wprowadzone w zamieszanie i jego wprowadzenie byłoby utrudnione. Wyjmujemy też i zwalniamy po wieczne czasy oswabadzamy burmistrza, obywateli i mieszkańców tego miasta spod wszelkiej jurysdykcji (sądów) i spod władzy wojewodów, kasztelanów, sędziów, podsądków i urzędników Królestwa Naszego i nie będą odpowiadać przed nimi, ani ich zastępcami tak w sprawach ważnych jak i mniej ważnych, ani też płacić nie będą kar, lecz jedynie stawać będą mieszczanie tego miasta przed swoim burmistrzem, jak i w dawnym czasie będzie burmistrz zaś przed opatem swoim. Gdyby zaś opat zaniedbywał się w czynieniu sprawiedliwości, wtedy zapozwany będzie przed Nas, albo przed Naszą Radę Generalną, jedynie przez pismo Nasze pod Naszą wydane pieczęcią i będzie odpowiadał nie inaczej w dochodzeniach jak tylko według prawa niemiecko-magdeburskiego. W sprawach zaś kryminalnych, kradzieżywielkich, przelania krwi, zabójstwa, pozbawienia członków, podpalania i innych nadzwyczajnych występkach pełną władzę dajemy burmistrzowi tego miasta, który podówczas będzie w granicach miasta, sądzenia, poprawiania, karania, skazywania na rózgi, postępowania, jak tego wymaga we wszystkich swoich punktach i warunkach prawo niemieckie, z zachowaniem jednak praw królewskich. Postanawiamy także. by w mieście tym Zagórowie, w środę każdego tygodnia odbywały się targi, po wieczne czasy, bez szkód jednak dla innych miast, w które to targi wszystkim i poszczególnym kupcom wolno jest jak i wszystkim innym swobodnie sprzedawać, kupować, zamieniać, wszelkie kupno sprawować, świadectwo czego dajemy przez zawieszenie pieczęci Naszej".
 
-8 lipca Roku Pańskiego 1407
+[...]
 
 ##### Historia
 
-Nazwa miasta pochodzi od zagorzeć, zagór = miejsce po spaleniu, co może świadczyć o założeniu osady na wypalonym fragmencie Puszczy Pyzdrskiej. Pierwszy raz Zagorowo wymieniono w dokumencie z 1240 r., który dotyczył nadania dziesięcin klasztorowi w Lądzie. Kolejny dokument – z 1262 r. – wymienia Zagórów wśród dóbr cysterskich. Zakonnicy wystarały się w 1407 r. o przywilej Władysława Jagiełły na założenie miasta (miało ono obsługiwać pod względem gospodarczym okoliczne dobra wiejskie).
+Nazwa miasta pochodzi od zagorzeć, zagór = miejsce po spaleniu, co może świadczyć o założeniu osady na wypalonym fragmencie Puszczy Pyzdrskiej. Pierwszy raz Zagorowo wymieniono w dokumencie z 1240 r., który dotyczył nadania dziesięcin klasztorowi w Lądzie. Kolejny dokument – [...] – wymienia Zagórów wśród dóbr cysterskich. Zakonnicy wystarały się w 1407 r. o przywilej Władysława Jagiełły na założenie miasta (miało ono obsługiwać pod względem gospodarczym okoliczne dobra wiejskie).
 
 Herb Zagórowa, ukształtowany zapewne w późnym średniowieczu, przedstawia białą różę o pięciu płatkach na czerwonym polu. Miała być ona symbolem Najświętszej Marii Panny i wskazywać na związek z klasztorem Cystersów w Lądzie. Herb w obecnym kształcie został zatwierdzony uchwałą Rady Miejskiej 19 listopada 2004 r. Do faktycznej lokacji Zagórowa doszło w 1445 r., gdy mieszkańcy otrzymali 20 lat zwolnienia od różnych ciężarów. Mimo starań opatów miasto słabo się rozwijało (w 1579 r. mieszkało tu tylko 18 rzemieślników), a jeszcze w połowie XVI w. mieszczanie byli zwalniani z niektórych świadczeń. Po wojnach szwedzkich Zagórów podupadł, co dodatkowo spotęgował wielki pożar w 1790 r. W efekcie rozbiorów miasto znalazło się najpierw w 1793 r. w zaborze pruskim (liczyło wtedy 544 mieszkańców i 100 odbudowanych domów), a od 1815 r. leżało w granicach Cesarstwa Rosyjskiego. Nie rozwijało się, gdyż brak było dogodnych dróg i rynków zbytu dla towarów. W roku odbywało się sześć jarmarków. Pewien wpływ na gospodarkę Zagórowa i poziom życia jego mieszkańców miała niewielka odległość od granicy prusko-rosyjskiej i pośrednictwo w handlu między tymi państwami oraz udział w przemycie.
 
@@ -216,10 +195,6 @@ Róża biała symbolizowała cnotę, czystość, dziewictwo i pobożność, a ty
 Prawa miejskie przywróciły władze odrodzonej Polski w 1919 r. W okresie międzywojennym dzięki ożywieniu gospodarczemu rosło znaczenie rzemiosła, usług i handlu w gospodarce miasta, powiększała się liczba ludności (z 3715 osób w 1921 r. do 4389 w 1939 r.). Jedną piątą – jedną szóstą mieszkańców stanowiła ludność żydowska, mieszkali tu też potomkowie olędrów wyznania ewangelickiego osiedlonych w Puszczy Pyzdrskiej w XVIII w. Okupacja hitlerowska nie spowodowała większych zniszczeń, ale przyniosła wywiezienie części mieszkańców do Generalnego Gubernatorstwa i zagładę ludności żydowskiej (życie straciło około 570 Żydów i Polaków z Zagórowa). W mieście od wiosny 1940 do listopada 1941 r. działało getto dla ok. 2500 Żydów (miejscowych i przywiezionych z innych miejscowości, m.in. Kleczewa i Goliny), którzy potem zginęli w lasach koło Kleczewa. W sumie w okresie II wojny światowej Zagórów stracił jedną trzecią ludności – liczba mieszkańców spadła do 3054 w 1946 r.
 
 Okres Polski Ludowej nie przyniósł poprawy sytuacji gospodarczej. Podstawą utrzymania połowy mieszkańców było nadal rolnictwo, a zaludnienie wręcz spadało (w 1961 r. było to 2477 osób). Zagórów uzyskał za to połączenie kolejowe: nie było tutaj kolei normalnotorowej, ale w 1947 r. dotarła tu wąskotorówka z Witaszyc. Były zamiary przedłużenia jej przez Rzgów aż do Konina, ale z planów tych nic nie wyszło. Linia była czynna do 1991 r. i dwa lata później została rozebrana. Miasto włączone było do powiatu konińskiego, od 1956 r. – słupeckiego. W 1973 r. Zagórów stał się stolicą gminy zintegrowanej z miastem w jedną jednostkę administracyjną, którą dwa lata później włączono w granice województwa konińskiego. Od 1999 r. znajduje się ona w województwie wielkopolskim.
-
-##### Herb Zagórowa
-
-[Obraz]
 
 #### Przyroda i rozwój Zagórowa.
 
@@ -259,16 +234,10 @@ Należy podkreślić, że ludność gminy Zagórów jest stosunkowo młoda. Spo�
 
 Herb Zagórowa, ukształtowany zapewne w późnym średniowieczu, przedstawia białą różę o pięciu płatkach na czerwonym polu. Miała być ona symbolem Najświętszej Marii Panny i wskazywać na związek z klasztorem Cystersów w Lądzie. Herb w obecnym kształcie został zatwierdzony uchwałą Rady Miejskiej 19 listopada 2004 r. Do faktycznej lokacji Zagórowa doszło w 1445 r., gdy mieszkańcy otrzymali 20 lat zwolnienia od różnych ciężarów. Mimo starań opatów miasto słabo się rozwijało (w 1579 r. mieszkało tu tylko 18 rzemieślników), a jeszcze w połowie XVI w. mieszczanie byli zwalniani z niektórych świadczeń. Po wojnach szwedzkich Zagórów podupadł, co dodatkowo spotęgował wielki pożar w 1790 r. W efekcie rozbiorów miasto znalazło się najpierw w 1793 r. w zaborze pruskim (liczyło wtedy 544 mieszkańców i 100 odbudowanych domów), a od 1815 r. leżało w granicach Cesarstwa Rosyjskiego. Nie rozwijało się, gdyż brak było dogodnych dróg i rynków zbytu dla towarów. W roku odbywało się sześć jarmarków. Pewien wpływ na gospodarkę Zagórowa i poziom życia jego mieszkańców miała niewielka odległość od granicy prusko-rosyjskiej i pośrednictwo w handlu między tymi państwami oraz udział w przemycie.
 
-##### Herb Zagórowa
-
-[Obraz]
-
-##### Flaga Zagórowa
-
-[Obraz]
-
 </div>
 {% endraw %}
+</blockquote>
+</details>
 
 </section>
 

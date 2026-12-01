@@ -76,17 +76,25 @@ MERGED = [
     # newspapers/index.yml (a new item).
     ('pipeline/newspapers/newspapers_index.py --check', 'newspapers index',
      'site/_data/newspapers_mentions.yml - the items naming a person or estate'),
+    # The places section (docs/PLACES_PLAN.md): sources about one place,
+    # neither holdings nor literature nor newspapers, run over by the same
+    # people and places index (the editor's ruling of 2026-12-01, to-do
+    # t052). Fails on a hit nobody has read and ruled in places/index.yml (a
+    # new source).
+    ('pipeline/places/places_index.py --check', 'places index',
+     'site/_data/places_mentions.yml - the place sources naming a person or '
+     'estate'),
     # The gazetteer (reference/gazetteer/): its checker holds every footnote
     # marker, source key and link to what the edition holds
     # (docs/GAZETTEER_PLAN.md).
     ('pipeline/gazetteer/gazetteer.py --check', 'gazetteer checker',
      'every footnote and link resolved to the edition'),
-    # The slugs the two ruled indexes name must be people or places of the
+    # The slugs the ruled indexes name must be people or places of the
     # edition: a mis-spelt slug would make every connection it carries
     # vanish without a trace, undetected (there is no page to fail on).
     ('pipeline/review/check_mentions_join.py', 'mention joining',
-     'the literature\'s and the newspapers\' mention slugs join to the '
-     'edition'),
+     'the literature\'s, the newspapers\' and the places\' mention slugs '
+     'join to the edition'),
     # The connections between documents of different holdings
     # (reference/connections.yml, docs/CONNECTIONS.md): checked and written
     # into site/_data/connections.yml, from which a document's page shows its

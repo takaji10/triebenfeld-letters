@@ -2694,37 +2694,7 @@ For many of the illustrations, which I largely wished to take over from the cite
 
 ## Notes
 
-[p. 258]
-
-[p. 259]
-
-[p. 260]
-
-[p. 261]
-
-[p. 262]
-
-[p. 263]
-
-[p. 264]
-
-[p. 265]
-
-[p. 266]
-
-[p. unnumbered]
-
-(Blank)
-
-[p. unnumbered]
-
-At the beginning of the "long 19th century," Europe was profoundly shaped and forever changed: the French Revolution, the rise and fall of Napoleon, early industrialization, and the reordering of the continent. In the midst of these turbulent events stood Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen (b. 1746; d. 1818). As a general in Prussian service, he experienced the wartime confrontations at first hand; he had to watch as "his" Hohenlohe was absorbed into the new Kingdom of Württemberg, and over the course of his life he amassed an immense mountain of debt through his entrepreneurial activities.
-
-In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, through numerous contemporary documents and excurses, offers for the first time an insight into the personal circumstances and life of the Hohenlohe prince.
-
-*[illustration: back cover — publisher logo "Klemm+Oelschläger" with ISBN barcode 978-3-86281-136-6, white text on black background]*
-
----
+### 1 Introduction to Hohenlohe and Ingelfingen
 
 [^1]: Rauser, Jürgen Hermann. Ingelfinger Heimatbuch. Band II der Reihe „Heimatbücher Hohenlohekreis". Künzelsau/Ingelfingen 1980.
 
@@ -2741,6 +2711,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 [^7]: Rauser, loc. cit., p. 254.
 
 [^8]: Ibid.
+
+### 2 The Prince's Career
 
 [^9]: Fischer, Adolf: Geschichte des Hauses Hohenlohe. Stuttgart 1871.
 
@@ -2759,6 +2731,10 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 [^16]: Rauser, loc. cit., p. 254.
 
 [^17]: Kraus, Gerlinde: Christiane, Fürstin zu Osten-Sacken. Eine frühkapitalistische Unternehmerin und ihre Erben während der Frühindustrialisierung im 18./19.Jhdt. Stuttgart 2001.
+
+[p. 258]
+
+### 3 Friedrich Ludwig as Urban Renewer
 
 [^18]: Roesler, Helmut: Ingelfingen. Wie es war und wie es wurde. Eine kleine historische Plauderei. Ludwigsburg 1952.
 
@@ -2780,6 +2756,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^27]: Ibid.
 
+### 4 Friedrich Ludwig's Career as a Prussian General
+
 [^28]: Buchholz, Friedrich: Gallerie Preussischer Charaktere. Aus der französischen Handschrift übersetzt. 1808.
 
 [^29]: Transl.: "Believe me, the prince is worth, in his military qualities, the whole destiny of the empire, and I truly love him for his excellent qualities of mind and heart. He will have a brilliant career."
@@ -2794,7 +2772,11 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^34]: HZAN Oe 1 Bü 10970. Kommando des Fürsten Friedrich Ludwig zu Hohenlohe-Oehringen über die preußischen Truppen, welche nach dem Basler Frieden zur Bewachung [...]. 1795-1804.
 
+[p. 259]
+
 [^35]: Albrecht, J. (ed.): Archiv für Hohenlohische Landesgeschichte; Bd. 2, Öhringen 1870.
+
+### 5 Family Letters from the Archive as Sources
 
 [^36]: HZAN Oe 1 Bü 13225. Marianne to FL. Translated by Monika Kautenburger.
 
@@ -2805,6 +2787,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 [^39]: HZAN Oe 1 Bü 13236. Letter from FL to August.
 
 [^40]: HZAN Oe 1 Bü 13227. Letter from FL to August.
+
+### 6 From Ingelfingen to Öhringen and Breslau
 
 [^41]: Rauser, loc. cit., p. 254.
 
@@ -2828,6 +2812,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^51]: The Duke of Courland in question was Peter von Biron. In 1795 he was obliged to relinquish his rule to Russia. As compensation he received a life annuity and substantial lump-sum payments. He could easily spare some of this, since he also possessed extensive properties in Berlin and in Silesia. He had received the "Order of the Black Eagle" from King Frederick II.
 
+[p. 260]
+
 [^52]: Ilkosz, Jerzy: Die Jahrhunderthalle und das Ausstellungsgelände in Scheitnig – Das Werk Max Bergs. Wroclaw, no year.
 
 [^53]: Hofman, Adalbert: Goethe in Breslau und Oberschlesien und seine Werbung um Henriette von Lüttwitz. Oppeln 1889.
@@ -2846,6 +2832,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^60]: Hohenlohe-Zentralarchiv Neuenstein, GA 93 Bd. 2. Bg 2/14.
 
+### 7 Friedrich Ludwig, the Deserted Husband
+
 [^61]: HZAN Oe 1 Bü 11163. Ehescheidung des FL von seiner Gemahlin Marianne […] 1799-1804. 11162. Ehescheidung des FL […] 1804; 8562. Testament der Fürstin Christiane […] 1806-1811.
 
 [^62]: AKP Hohenlohe Koscz, 480, printed in Kraus, loc. cit., p. 254.
@@ -2853,6 +2841,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 [^63]: Haun are woodland tracts that were cleared for agricultural purposes by "Hauländer" settlers; a Vorwerk is a small agricultural holding outside the manor house.
 
 [^64]: AKP Hohenlohe Koscz, 480, printed in Kraus 2001.
+
+### 8 Family Letters III (FL to August, 1800–1805)[^65]
 
 [^65]: HZAN Oe 1 Bü 6376, Correspondence of FL with August 1797-1805.
 
@@ -2862,6 +2852,10 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^68]: HZAN Oe 1 Bü 13241. Correspondence of FL with the Dukes Louis and Eugene of Württemberg, 1796-1806.
 
+[p. 261]
+
+### 9 After the Defeat against Napoleon in 1806
+
 [^69]: Klassikstiftung Weimar (ed.): Briefe an Goethe. Bd.5, 1805-1810. Weimar 1992. pp. 462 and 530/31.
 
 [^70]: HZAN Oe 1 13227. Letter from FL to August.
@@ -2869,6 +2863,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 [^71]: HZAN Oe 1 13248. Correspondence of FL with the Prussian Colonel von Massenbach and Assessor Koppe concerning the Prince's capitulation at Prenzlau […].
 
 [^72]: Fischer, loc. cit., p. 254.
+
+### 10 Statements by Contemporaries on the Prince and the Events of His Time
 
 [^73]: Von Cölln, Friedrich: Vertraute Briefe über die inneren Zustände des preußischen Hofes seit dem Tode Friedrich II. Berlin 1807.
 
@@ -2894,7 +2890,11 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^84]: Goethe, Johann Wolfgang: Werke, Annalen. Cottas Ausgabe, vol. 27. Tübingen 1830.
 
+[p. 262]
+
 [^85]: Klassikstiftung Weimar, loc. cit. p. 257.
+
+### 11 The Resigned Prince in Upper Silesia
 
 [^86]: Kraus, loc. cit., p. 254.
 
@@ -2924,6 +2924,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^99]: Stella, Matthias. Hohenloher Spuren. Heilbronn 2008.
 
+### 12 Another Contemporary and Companion
+
 [^100]: Carle, Walter: Die Salinen zu Criesbach, Niedernhall und Weißbach im mittleren Kochertal. Württ. Franken, vol. 48, NF 38 (1964). pp. 66-146.
 
 [^101]: Ehrmann, loc. cit., p. 254.
@@ -2936,7 +2938,11 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^105]: The following details derive for the most part from Müller, Frank-Bernhard: J.W. Goethe. Evang. Kirchenkreis Eisenach (Internet) as well as Wendt, A.: Goethe Handbuch vol. 2. Dramen. Ed. by Theo Buch. Stuttgart and Weimar 1997.
 
+[p. 263]
+
 [^106]: Bartl, Heinrich: Die Saline und das Solebad zu Stotternheim 1826-1949. Ein Verdienst des Salinisten Carl Christian Friedrich Glenck. Erfurt 2008.
+
+### 13 The "Squandering of Estates" after the Third Partition of Poland
 
 [^107]: Caption of an illustration of the town of Betsche in the Historical Museum of Breslau.
 
@@ -2958,6 +2964,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^116]: HZAN Os 1 6376. Correspondence of FL with August 1797-1805.
 
+### 14 Friedrich Ludwig, the Debtor
+
 [^117]: HZAN Oe 1 Bü 13226. Correspondence of FL with Princess Sacken, 1796-1810.
 
 [^118]: Fischer, loc. cit., p. 254.
@@ -2965,6 +2973,8 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 [^119]: HZAN Oe 1 Bü 9270. Correspondence with the creditors 1784-1829.
 
 [^120]: Kraus, loc. cit., p. 254.
+
+[p. 264]
 
 [^121]: HZAN Oe1 Bü 12949. Letter of 25 September 1806.
 
@@ -2984,11 +2994,17 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^129]: HZAN Oe 1 Bü 13248. FL to Massenbach after 1812.
 
+### 15 Excursus V: The New Kingdom of Württemberg
+
 [^130]: Schremmer, Eckart: Die Bauernbefreiung in Hohenlohe. Stuttgart, 1963.
+
+### 16 The Correspondence with the Former Private Tutor Kahlert (1807–1818)
 
 [^131]: HZAN Oe 1 Bü 13250. Correspondence of Kahlert to FL.
 
 [^132]: HZAN Oe 110 Bü 892. Library of FL (partial) from Slaventzitz in Öhringen.
+
+### 17 Family Letters IV (Marianne to Cosmar, 1811, and to August, 1816/17)
 
 [^133]: HZAN Oe 1 Bü 10869. Letters from mother Marianne to August 1811-1840.
 
@@ -2996,9 +3012,15 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^135]: Kraus, loc. cit., p. 254.
 
+### 18 Sophie Christiane Louise, Princess of Hohenlohe-Ingelfingen
+
 [^136]: Fischer, loc. cit., p. 254.
 
+### 19 Letters That Still Reached FL Before His Death (1818)
+
 [^137]: HZAN Oe 1 Bü 13237. Frederick William III to FL.
+
+[p. 265]
 
 [^138]: HZAN Oe 1 Bü 13250. Kahlert to FL.
 
@@ -3012,11 +3034,15 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^143]: HZAN Oe 1 Bü 13228. Letters of the daughters until 1817.
 
+### 20 The Final Phase of Friedrich Ludwig's Life
+
 [^144]: Fischer, loc. cit., p. 254.
 
 [^145]: Kraus, loc. cit., p. 254.
 
 [^146]: HZAN Oe 222 Bü 132. Addresses at the funeral ceremonies in Upper Silesia.
+
+### 21 Information on the Male Descendants
 
 [^147]: Engelhard, Johann Georg Veit: Die Universität Erlangen von 1743 – 1843. Zum Jubiläum der Universität 1843. J.J. Barfus'sche Universitätsbuchdruckerey. Erlangen 1843.
 
@@ -3028,9 +3054,13 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^151]: Volk, loc. cit., p. 257.
 
+### 22 Excursus VI: Christian August Ludwig von Massenbach
+
 [^152]: Engels, H. W.: Nachwort zu Ch. v. Massenbach „Historische Denkwürdigkeiten zur Geschichte des Verfalls des preußischen Staats seit dem Jahr 1794 nebst seinem Tagebuche über den Feldzug 1806". Frankfurt/M. 1979.
 
 [^153]: Fischer, loc. cit., p. 254.
+
+[p. 266]
 
 [^154]: Engels, H. W.: Nachwort zu: Buchholz, Friedrich: Gallerie Preussischer Charaktere. Aus der französischen Handschrift übersetzt. 1808.
 
@@ -3056,8 +3086,22 @@ In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, 
 
 [^165]: Schmidt, Arno: Massenbach – Historische Revue. Karlsruhe 1997.
 
+### 23 Who Was Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen?
+
 [^166]: HZAN Oe 1 Bü 13237. Letter from FL to the King.
 
 [^167]: Landesmuseum Württemberg (ed.): Kunstschätze aus Hohenlohe. Ulm 2015.
 
 [^168]: Marwitz, loc. cit., p. 255.
+
+[p. unnumbered]
+
+(Blank)
+
+[p. unnumbered]
+
+At the beginning of the "long 19th century," Europe was profoundly shaped and forever changed: the French Revolution, the rise and fall of Napoleon, early industrialization, and the reordering of the continent. In the midst of these turbulent events stood Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen (b. 1746; d. 1818). As a general in Prussian service, he experienced the wartime confrontations at first hand; he had to watch as "his" Hohenlohe was absorbed into the new Kingdom of Württemberg, and over the course of his life he amassed an immense mountain of debt through his entrepreneurial activities.
+
+In this book, Hans-Joachim Seidel examines the Prince's dramatic biography and, through numerous contemporary documents and excurses, offers for the first time an insight into the personal circumstances and life of the Hohenlohe prince.
+
+*[illustration: back cover — publisher logo "Klemm+Oelschläger" with ISBN barcode 978-3-86281-136-6, white text on black background]*

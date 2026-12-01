@@ -6669,3 +6669,13 @@ sources-icon.html`).
 
 - Pp. 258-300 of the editor's English (most of chapters II and III) were the German left untranslated. At the editor's word they were translated by Sonnet sub-agents in six batches, each reviewed by another against the German, and Claude settled the terms (`intake/translation/`).
 - The English of chapters II to VI was read against the corrected German by Sonnet chapter readers; Claude checked their 83 rows of corrections and page starts before they went in. Both languages now carry `[p. N]` marks, and the site shows the work page by page (pp. 243-339). The index exceptions and the link `guradze1898-emancipation` moved to page keys (p. 325). TODO t032 closed.
+
+## 2026-12-01 - The editor's to-do answers of 2026-12-01
+
+- Konin Gr.119: "JM" before Prusimski's name is Illustris Magnificus; the English of docs 1-8 reads "the Illustrious Right Honourable" (rule `jm-illustris-magnificus` in reference/english_forms.yml; t906).
+- Trąbczyn 1807-1879: the era page, its data and Włodzimierz Miączyński's bio say what the documents show (Michalina from 1807 to at least 1832, Włodzimierz by 1860), with Żychliński's line given as his; the estate tree no longer ends Michalina's holding in 1851 (t931). The Miączyńskis' Wieniec is the Prince's of 1797 by Brześć Kujawski (t933).
+- Weigel: a second person entry, Carl Gottlieb Weigel (Karol Bogumił), the banker's son and partner: the claim of 1826-1832, the 1834 report and the 1860 summons are his, the Witów cession of 1803 and the protest of 1827 name both; Karwowski's Weygel, Breyer's K. G. von Weigel and Kneifel's Karl Gottlieb ruled to him (t932, t923).
+- Seidel (2018): the 168 notes moved onto their printed pages 257-266; verify_site.py's hidden-text check leaves note lines out (t920).
+- Paciorkowski (1776): the [p. 27] mark of the English put on its own line (t033).
+- Zagórów's place source: no account or AI caveat on the page, the link "Original source (Wayback Machine)", the text collapsed and set as a quotation, the picture marks and captions removed (t051); three dates the KDW contradicts replaced by "[...]", and the index of people and places run over the place sources (t052).
+- No timeline event for the Szetlewicz entry (t085). The Jutrzenka digest's address found for the editor's check (t053); Lidmanowski's dates looked for on the internet, not confirmed by a register (t054).

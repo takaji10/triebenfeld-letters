@@ -29,4 +29,6 @@
   {% include lit-mentions.html works=lit_works heading="h3" %}
   {%- assign np_works = site.data.newspapers_mentions.person[p.slug] %}
   {% include np-mentions.html works=np_works heading="h3" %}
+  {%- assign pl_works = site.data.places_mentions.person[p.slug] %}
+  {% include pl-mentions.html works=pl_works heading="h3" %}
 </div>

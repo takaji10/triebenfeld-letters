@@ -1,7 +1,7 @@
 0 HEAD
 1 SOUR estate_tree.yml
 2 NAME build_estate.py
-1 DATE 27 NOV 2026
+1 DATE 1 DEC 2026
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -891,13 +891,13 @@
 3 PAGE P0020_a2
 1 EVEN
 2 TYPE Held Trąbczyn
-2 DATE FROM 21 JUL 1807 TO 19 JAN 1851
+2 DATE FROM 21 JUL 1807
 2 PLAC Trąbczyn, gmina Zagórów, Greater Poland
 3 MAP
 4 LATI N52.1432
 4 LONG E17.9584
-2 NOTE Named with her husband as lords of Trąbczyn in the judgment of 1827; "Michalina Miączyńska, owner of Trąbczyn" in 1846. Żychliński (p. 221) has Stanisław pass the Trąbczyn estate to his son Mieczysław
-3 CONC  in 1845; the documents are taken.
+2 NOTE Named with her husband as lords of Trąbczyn in the judgment of 1827, and against Weigel's claim to 1832; "Michalina Miączyńska, owner of Trąbczyn" in 1846 (Kneifel). No document says when her holding 
+3 CONC ended (the editor, 2026-12-01, to-do t931); Żychliński (p. 221) has her make her estates over to her husband Stanisław in 1809 and Stanisław pass Trąbczyn to their son Mieczysław in 1845.
 2 SOUR @S_judgment1827@
 3 PAGE P0017_a
 2 SOUR @S_kneifel251@
@@ -1641,7 +1641,7 @@
 1 NOTE Kind: document
 0 @S_konin118_23@ SOUR
 1 TITL APP 53/17/0/-/Konin Gr.118, doc. 23: citation of 1782 in the Prusimski succession
-1 WWW /documents/app53170koningr118/23/
+1 WWW /documents/app53170koningr118/24/
 1 NOTE Kind: document
 0 @S_konin136@ SOUR
 1 TITL APP 53/17/0/-/Konin Gr.136: inspection of Trąbczyn, 12 July 1754

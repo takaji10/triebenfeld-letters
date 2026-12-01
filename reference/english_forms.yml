@@ -28,6 +28,21 @@
 
 rules:
 
+- id: jm-illustris-magnificus
+  pattern: "\\b[Hh]is Honour (?=Prusimski)"
+  replace: "the Illustrious Right Honourable "
+  why: >-
+    The editor, 2026-12-01 (to-do t906): the Konin clerks' "JM" before
+    Prusimski's name is Illustris Magnificus, which they write out as
+    "J Magnificum" and "JMagnifici"; not the Polish Jegomość ("His Honour").
+    A heading that begins with it is capitalised by the rule below.
+
+- id: jm-illustris-magnificus-initial
+  pattern: "(^|\\n)the Illustrious Right Honourable "
+  replace: "\\1The Illustrious Right Honourable "
+  why: >-
+    The same form at the start of a heading or sentence.
+
 - id: grzywna-plural
   pattern: "\\bgrzyw(?:ien|nas)\\b"
   replace: "grzywny"

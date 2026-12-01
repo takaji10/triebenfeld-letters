@@ -1145,10 +1145,32 @@ people:
     tier: "Context-inferred, identity not pinned down"
     variants: []
   weigel:
-    display: "Weigel"
+    display: "Carl Ferdinand Weigel"
     # "Wejgel", "Wejgla" in the Polish summons of 1860 (APP 53/968/0/-/783).
     match: "Weigel|Wejg(?:el|la)"
+    # The father, the banker of Wrocław, and his firm "Weigel und Sohn". The
+    # son, Carl Gottlieb, has his own entry (the editor, 2026-12-01, to-do
+    # t932): the claim of 1826-1832 and the documents that tell it are his.
+    # The Witów cession of 1803 (signed by the son for the father) and the
+    # Prussian protest of 1827 (which recounts the father's cession of 1803)
+    # name both.
+    not_in: [iiihamdaiiinr12367-1, iiihamdaiiinr12367-2, iiihamdaiiinr12367-3,
+             iiihamdaiiinr12367-4, iiihamdaiiinr12367-5, iiihamdaiiinr12367-8,
+             iiihamdaiiinr12367-9, iiihamdaiiinr12367-10, agad118501169-1,
+             app539680783-1]
     tier: "Context-inferred"
+    variants: []
+  weigel-carl-gottlieb:
+    display: "Carl Gottlieb Weigel"
+    # Polish Karol Bogumił, "Bogumił Karol Wejgel" in the summons of 1860; the
+    # son and partner of Carl Ferdinand, who signs the Witów agreement of 1803
+    # "im Nahmen und als Compagnon seines Vaters" (Oe 1 Bü 14526, doc. 2).
+    match: "Weigel|Wejg(?:el|la)"
+    only_in: [oe1bu14526-2, iiihamdaiiinr12366-4, iiihamdaiiinr12367-1,
+              iiihamdaiiinr12367-2, iiihamdaiiinr12367-3, iiihamdaiiinr12367-4,
+              iiihamdaiiinr12367-5, iiihamdaiiinr12367-8, iiihamdaiiinr12367-9,
+              iiihamdaiiinr12367-10, agad118501169-1, app539680783-1]
+    tier: "Text-confirmed"
     variants: []
   winzingerode:
     display: "Winzingerode"

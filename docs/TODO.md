@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-65 open: 15 question, 16 decision, 15 task, 11 claude, 8 waiting.
+56 open: 14 question, 10 decision, 13 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -29,17 +29,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Konin Gr.119, the report read in chapter 3](/documents/app53170koningr119/4/), [Konin Gr.115, the protest read in chapter 4](/documents/app53170koningr115/9/)
 
 ## Prusimski-era court books, 1589-1788
-
-- [ ] **Correct "His Honour" for JM in the English of Konin Gr.119** (`t906-jm-illustris-magnificus`, decision). In the Konin registers of the 1770s and 1780s the clerks put "JM" before Antoni
-      Prusimski's name. The English translations render it "His Honour", as if it were
-      the Polish Jegomość. The Latin shows it is Illustris Magnificus, "the Illustrious
-      Right Honourable": the clerks write it out as "J Magnificum" and "JMagnifici" and
-      add Latin endings to the letters ("JMcum", "JMci"), and the same documents give
-      Prusimski "Illustris Magnifici" in full. The reading guide's chapter on the
-      summoner's report now says so. Should the English of those documents be corrected
-      (a rule in reference/english_forms.yml, no new translation)?
-      Options: Correct it to "the Illustrious Right Honourable" / Leave the translations as they are
-      Concerns: [Konin Gr.119](/sources/app53170koningr119/)
 
 - [ ] **Full account of the Prusimski era, after the transcriptions** (`t010-full-account-of-the`, waiting). The fuller account of the Prusimski era (1589-1788) on the story page waits until you
       have supplied the missing transcriptions (your word, 2026-10-07). For now the era
@@ -88,13 +77,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Oe 1 Bü 9454, document 85](/documents/oe1bu9454/85/), [Oe 1 Bü 9454, document 103](/documents/oe1bu9454/103/), [Materialien (1861)](/literature/materialien1861/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
 
-- [ ] **Add the missing page 27 mark in Paciorkowski's English** (`t033-add-the-missing-page`, task). In the English of Paciorkowski (1776), the handbook on boundary law, there is no mark
-      where page 27 begins, so its text runs on under page 26. When convenient, say
-      where page 27 starts, or confirm that Claude may place the mark, so that citations
-      to page 27 work.
-      Concerns: [Paciorkowski (1776)](/literature/paciorkowski1776/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
-
 - [ ] **Check Breyer (1938) pp. 38-47 against the Łazińsk holdings** (`t037-check-breyer-1938-pp`, claude). Breyer's 1938 book has a section on pp. 38-47 (Ludwigslust, Święcia, Schwenz, the
       villages in 1921) on the German colonies near Łazińsk. Claude is to compare it
       with the edition's Łazińsk holdings, reading each figure in the documents first
@@ -112,99 +94,27 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       the pictures.
       Concerns: [Wąsicki (1953)](/literature/wasicki1953/)
 
-- [ ] **Who held Trąbczyn between 1807 and 1879: what should the edition say?** (`t931-who-held-trabczyn-1809-1879`, decision). Żychliński (1891) says Michalina made her estates over to her husband Stanisław
-      Miączyński in 1809, that he passed Trąbczyn to their son Mieczysław, and that
-      Włodzimierz bought it from Mieczysław. The edition says Michalina held it until
-      her death in 1851 and Włodzimierz after her. The documents: the 1860 summons
-      (53/968/0/-/783) names Michalina as the owner in the lawsuit with Weigel decided
-      on 7 July 1826 and in her agreement with the Hollanders of 21 December 1828; the
-      Prussian file on Weigel's claim (III. HA MdA, III. Nr. 12367) still treats the
-      claim as against her in 1828-1832; Włodzimierz is the owner in 1860. No document
-      of 1833-1859 names the owner. Proposal: say what the documents show (Michalina
-      from 1807 to at least 1832, Włodzimierz by 1860), give Żychliński's line through
-      Mieczysław as his account, and drop "until 1851" unless a document gives it.
-      Options: As proposed / Keep the edition as it is (Michalina to 1851, then Włodzimierz) / Follow Żychliński
-      Concerns: [53/968/0/-/783](/sources/app539680783/), [III. HA MdA, III. Nr. 12367](/sources/iiihamdaiiinr12367/), [Żychliński (1891)](/literature/zychlinski1891/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
-
-- [ ] **K. G. von Weigel is Carl Gottlieb, the banker's son and partner. One person entry or two?** (`t932-weigel-father-and-son`, decision). The documents settle the question you left open. The agreement of 26 April 1803 over
-      Witów (Oe 1 Bü 14526, document 2) is signed by "Carl Gottlieb Weigel, im Nahmen
-      und als Compagnon seines Vaters Carl Ferdinand Weigel": Carl Gottlieb is the son
-      and partner of the Breslau banker Carl Ferdinand, the "Weigel und Sohn" of the
-      letters. Gottlieb is Bogumił in Polish, so Karwowski's Karol Bogumił Weygel, who
-      bought the Zagórów estates in 1827, and Breyer's K. G. von Weigel of Hennersdorf,
-      owner from 1828, are Carl Gottlieb. The 1860 summons (53/968/0/-/783) agrees: the
-      lawsuit against Michalina decided on 7 July 1826 was brought by "Bogumił Karol
-      Wejgel". The person entry "Weigel, Carl Ferdinand" now covers the firm, father and
-      son alike.
-      Options: Two entries: Carl Ferdinand, and Carl Gottlieb (the buyer of 1827 and claimant of 1826-1832) / One entry for the firm, its bio naming both / Leave the entry as it is
-      Concerns: [Weigel](/people/weigel/), [Oe 1 Bü 14526](/sources/oe1bu14526/), [Karwowski (1900)](/literature/karwowski1900/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
-
-- [ ] **Is the Miączyńskis' Wieniec the Prince's Wieniec by Brześć Kujawski?** (`t933-wieniec-identification`, decision). Żychliński (1891) has Mieczysław Miączyński "already holding Wieniec in the Kingdom of
-      Poland", beside Brzezie. The documents name the Prince's Wieniec: one of the
-      sixteen former church villages granted in June 1797 (Oe 1 Bü 14525), the seat the
-      Bishop of Cujavia was still living in, with its appurtenances Konty, Szedlemin,
-      Bątkowo and Karczyn, all by Brześć Kujawski, where Brzezie also lies. Proposal:
-      accept the identification as a place (the same Wieniec), without saying how it
-      came to the Miączyńskis: no document shows that.
-      Options: As proposed / Not the same place / Leave it open
-      Concerns: [Oe 1 Bü 14525](/sources/oe1bu14525/), [Żychliński (1891)](/literature/zychlinski1891/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
-
-- [ ] **Allow Seidel's notes onto their printed pages?** (`t920-add-seidel-s-notes`, decision). Seidel's 168 notes are in the edition, as footnotes at the end of the text. Claude moved
-      them onto their printed pages 257-266 under the chapter headings, matched to your
-      page photographs, so a note can be cited with its page and its number in the
-      print. That makes the site check that a hidden work's text is not shown fail: a
-      note cites the title of Kraus (2001), which the Literature page shows. The check
-      could leave note lines ("[^52]: ...") out of what it looks for; Claude was not
-      allowed to change the check without you. Say whether to change it and move the
-      notes.
-      Options: Change the check and move the notes onto their pages / Leave the notes at the end (as now)
-      Concerns: [Seidel (2018)](/literature/seidel2018/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
-
-## The place pages: Zagórów
-
-- [ ] **Look at the Zagórów place page and its transcription** (`t051-look-at-the-zagorow`, task). The Zagórów place page carries the town's own presentation on zagorow.pl (Wayback
-      capture of 14 June 2022), shown whole with Polish as printed and Claude's English
-      beside it. Please look at the page and the transcription, chiefly at the slips the
-      page prints (kept and recorded in the notes) and the leftovers of the flip-book
-      viewer (not kept, also recorded in the notes), and say whether you agree with
-      those choices.
-      Concerns: [Zagórów](/places/zagorowo/)
-      Full discussion: NEEDS_CONFIRMATION, "The places".
-
-- [ ] **Rule the three Zagórów place-section questions** (`t052-rule-the-three-zagorow`, question). Three questions on the Zagórów source remain. (1) Whether to run the people-and-places
-      index over the place sources (it names Ląd, Pyzdry, Konin, Rzgów, Drzewce, Imielno
-      and others), as was done for the newspapers. (2) The page gives 1870 in one place
-      and 1869 in another for the loss of town rights: both stand as printed; should the
-      edition record the difference beyond the notes? (3) The page dates the
-      confirmation naming Zagorowo to 10 XII 1262 in prose and 1261 in a caption, while
-      the edition's Places page records 1261 from the KDW (your ruling of 2026-10-16);
-      it also mentions an 1145 confirmation by Mieszko III and the 1407 location act,
-      whose place among your chosen KDW entries is not asserted.
-      Options: Run the index; record 1869/1870; keep 1261 / Run the index only / Leave all as is
-      Concerns: [Zagórów](/places/zagorowo/), [Kodeks Dyplomatyczny Wielkopolski](/sources/kdw/)
-      Full discussion: NEEDS_CONFIRMATION, "The places".
-
 ## The newspapers: the three Lidmanowski texts (2026-10-22)
 
 - [ ] **Is the Jutrzenka digest signed by Dr. Lidmanowski?** (`t053-is-the-jutrzenka-digest`, question). The Jutrzenka digest (Łódź, no. 8, 24 April 1913) names Dr. Konstanty Lidmanowski of
-      Zagórów in the third person and presents itself as the carrier of his Zdrowie
-      article of March 1913. Your file gives no signature, and the digitisation
-      (mbc.cyfrowemazowsze.pl) could not be reached from the working session, so nobody
-      has looked at the page. Please say whether the page is signed by him or the piece
-      is an anonymous digest. Until you rule, the item's author field stays empty.
+      Zagórów in the third person and carries his Zdrowie article of March 1913. The
+      issue is at https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458
+      (PDF: http://mbc.cyfrowemazowsze.pl/Content/14458/PDF/14458.pdf). The piece is
+      "Tak się ubiera nasz lud" on p. 7; the scan's text layer shows no signature (the
+      next article follows straight on). Please look at the page and say which it is.
+      Until you rule, the item's author field stays empty.
       Options: Signed by Lidmanowski / Anonymous digest of his Zdrowie article / Signed by someone else
       Concerns: [Jutrzenka 1913, no. 8](/newspapers/jutrzenka1913z8/), [Zdrowie 1912, z. 10](/newspapers/zdrowie1912z10/)
       Full discussion: NEEDS_CONFIRMATION, "Waiting on material".
 
-- [ ] **Check Dr. Lidmanowski's life dates** (`t054-check-lidmanowski-s-life`, question). Dr. Lidmanowski's dates (30 March 1865, Słupca - 6 January 1943, Zagórów) and the
-      biography in his entry and the three items' accounts rest on the Polish Wikipedia
-      article and the literature it names, so they are not yet confirmed by you. Please
-      confirm or correct the dates.
-      Options: Dates confirmed / Dates need correcting
+- [ ] **Check Dr. Lidmanowski's life dates** (`t054-check-lidmanowski-s-life`, question). Dr. Lidmanowski's dates (30 March 1865, Słupca - 6 January 1943, Zagórów) were looked
+      for on the internet. A second biography (encyklopediacyfrowa.pl, "Konstanty Kwiryn
+      Lidmanowski") gives the same dates, but it and Wikipedia both rest on one local
+      booklet (S. Kumosa, Zagórów 1992). No parish or civil record could be reached:
+      Geneteka lists one Lidmanowski death in Wielkopolska, its details shown only to
+      signed-in users. Should the edition give the dates as they stand, or mark them as
+      from the local biographies only?
+      Options: Give the dates as they stand / Mark them as from the local biographies / I will check Geneteka signed in
       Concerns: [Zdrowie 1912, z. 10](/newspapers/zdrowie1912z10/)
       Full discussion: NEEDS_CONFIRMATION, "Waiting on material".
 
@@ -246,17 +156,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       (no site/map.html), but the place coordinates it needs are now in the register.
       This is Claude's work.
       Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
-
-## APP 53/4/0/-/62: the relatio of Szetlewicz, 1727
-
-- [ ] **Add a timeline event for the Szetlewicz entry?** (`t085-add-a-timeline-event`, decision). The Latin entry of 1727 records the messenger Sebastian Szetlewicz of Szetlewko
-      reporting that he left a citation on the table in the heated room at Szetlew. No
-      timeline event was added, because the entry names no party to a case. Please say
-      whether it should still get an event, since it is the first text that tells
-      Szetlew and Szetlewek apart.
-      Options: Add an event / Leave it off the timeline
-      Concerns: [APP 53/4/0/-/62](/sources/app534062/)
-      Full discussion: NEEDS_CONFIRMATION, "Readings, the other holdings".
 
 ## The place pages: Chodyła and the documents' own figures (2026-10-28)
 

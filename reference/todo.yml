@@ -21,10 +21,11 @@ items:
   kind: decision
   text: 'The guide to reading the Latin court books (docs/COURT_RECORDS_GUIDE_PLAN.md) now has two chapters
     on the site: chapter 3, the court summoner''s report, and chapter 4, the protest (/guide/court-books/).
-    The plan asks for your ruling on the voice of the pilot chapter before the rest are written; chapter 4
-    was written in the same voice at the word "continue". Each chapter sets out how its kind of entry is
-    built, part by part, with the Latin in italics and the English after it, then reads one whole entry and
-    gives a second to try, the answer folded. Your ruling decides how chapters 2, 5-7 and 8-15 are written.'
+    The plan asks for your ruling on the voice of the pilot chapter before the rest are written; chapter
+    4 was written in the same voice at the word "continue". Each chapter sets out how its kind of entry
+    is built, part by part, with the Latin in italics and the English after it, then reads one whole entry
+    and gives a second to try, the answer folded. Your ruling decides how chapters 2, 5-7 and 8-15 are
+    written.'
   options:
   - Keep this voice and go on with the other chapters
   - Shorter chapters, fewer parts explained
@@ -38,26 +39,6 @@ items:
     slug: app53170koningr115
     n: 9
     label: Konin Gr.115, the protest read in chapter 4
-  nc: ''
-  audit_note: ''
-- id: t906-jm-illustris-magnificus
-  group: Prusimski-era court books, 1589-1788
-  title: Correct "His Honour" for JM in the English of Konin Gr.119
-  kind: decision
-  text: 'In the Konin registers of the 1770s and 1780s the clerks put "JM" before Antoni Prusimski''s
-    name. The English translations render it "His Honour", as if it were the Polish Jegomość. The Latin
-    shows it is Illustris Magnificus, "the Illustrious Right Honourable": the clerks write it out as "J
-    Magnificum" and "JMagnifici" and add Latin endings to the letters ("JMcum", "JMci"), and the same
-    documents give Prusimski "Illustris Magnifici" in full. The reading guide''s chapter on the summoner''s
-    report now says so. Should the English of those documents be corrected (a rule in reference/english_forms.yml,
-    no new translation)?'
-  options:
-  - Correct it to "the Illustrious Right Honourable"
-  - Leave the translations as they are
-  links:
-  - type: unit
-    slug: app53170koningr119
-    label: Konin Gr.119
   nc: ''
   audit_note: ''
 - id: t010-full-account-of-the
@@ -105,9 +86,9 @@ items:
   group: The site as a whole
   title: Read the site's prose against your voice, at your word
   kind: waiting
-  text: 'Claude wrote docs/EDITORS_VOICE.md (2026-10-20) from three samples of your writing. Nothing on
+  text: Claude wrote docs/EDITORS_VOICE.md (2026-10-20) from three samples of your writing. Nothing on
     the site is changed against it until you say so. Before that you rule on the three places where your
-    voice and HOUSE_STYLE differ, and on the side roads.'
+    voice and HOUSE_STYLE differ, and on the side roads.
   options: []
   links: []
   nc: ''
@@ -153,20 +134,6 @@ items:
   audit_note: ''
   editor_note: 'I don''t see any links when looking at document 85? / Claude (2026-11-27): the links are
     in the closed "About this document" panel.'
-- id: t033-add-the-missing-page
-  group: The literature (begun 2026-10-19)
-  title: Add the missing page 27 mark in Paciorkowski's English
-  kind: task
-  text: In the English of Paciorkowski (1776), the handbook on boundary law, there is no mark where page
-    27 begins, so its text runs on under page 26. When convenient, say where page 27 starts, or confirm
-    that Claude may place the mark, so that citations to page 27 work.
-  options: []
-  links:
-  - type: lit
-    slug: paciorkowski1776
-    label: Paciorkowski (1776)
-  nc: The literature
-  audit_note: ''
 - id: t037-check-breyer-1938-pp
   group: The literature (begun 2026-10-19)
   title: Check Breyer (1938) pp. 38-47 against the Łazińsk holdings
@@ -185,56 +152,15 @@ items:
     label: APŁ 39/98/0/-/6603
   nc: The literature
   audit_note: ''
-- id: t051-look-at-the-zagorow
-  group: 'The place pages: Zagórów'
-  title: Look at the Zagórów place page and its transcription
-  kind: task
-  text: The Zagórów place page carries the town's own presentation on zagorow.pl (Wayback capture of 14
-    June 2022), shown whole with Polish as printed and Claude's English beside it. Please look at the
-    page and the transcription, chiefly at the slips the page prints (kept and recorded in the notes)
-    and the leftovers of the flip-book viewer (not kept, also recorded in the notes), and say whether
-    you agree with those choices.
-  options: []
-  links:
-  - type: place
-    slug: zagorowo
-    label: Zagórów
-  nc: The places
-  audit_note: ''
-- id: t052-rule-the-three-zagorow
-  group: 'The place pages: Zagórów'
-  title: Rule the three Zagórów place-section questions
-  kind: question
-  text: 'Three questions on the Zagórów source remain. (1) Whether to run the people-and-places index
-    over the place sources (it names Ląd, Pyzdry, Konin, Rzgów, Drzewce, Imielno and others), as was done
-    for the newspapers. (2) The page gives 1870 in one place and 1869 in another for the loss of town
-    rights: both stand as printed; should the edition record the difference beyond the notes? (3) The
-    page dates the confirmation naming Zagorowo to 10 XII 1262 in prose and 1261 in a caption, while the
-    edition''s Places page records 1261 from the KDW (your ruling of 2026-10-16); it also mentions an
-    1145 confirmation by Mieszko III and the 1407 location act, whose place among your chosen KDW entries
-    is not asserted.'
-  options:
-  - Run the index; record 1869/1870; keep 1261
-  - Run the index only
-  - Leave all as is
-  links:
-  - type: place
-    slug: zagorowo
-    label: Zagórów
-  - type: unit
-    slug: kdw
-    label: Kodeks Dyplomatyczny Wielkopolski
-  nc: The places
-  audit_note: ''
 - id: t053-is-the-jutrzenka-digest
   group: 'The newspapers: the three Lidmanowski texts (2026-10-22)'
   title: Is the Jutrzenka digest signed by Dr. Lidmanowski?
   kind: question
-  text: The Jutrzenka digest (Łódź, no. 8, 24 April 1913) names Dr. Konstanty Lidmanowski of Zagórów in
-    the third person and presents itself as the carrier of his Zdrowie article of March 1913. Your file
-    gives no signature, and the digitisation (mbc.cyfrowemazowsze.pl) could not be reached from the working
-    session, so nobody has looked at the page. Please say whether the page is signed by him or the piece
-    is an anonymous digest. Until you rule, the item's author field stays empty.
+  text: 'The Jutrzenka digest (Łódź, no. 8, 24 April 1913) names Dr. Konstanty Lidmanowski of Zagórów
+    in the third person and carries his Zdrowie article of March 1913. The issue is at https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458
+    (PDF: http://mbc.cyfrowemazowsze.pl/Content/14458/PDF/14458.pdf). The piece is "Tak się ubiera nasz
+    lud" on p. 7; the scan''s text layer shows no signature (the next article follows straight on). Please
+    look at the page and say which it is. Until you rule, the item''s author field stays empty.'
   options:
   - Signed by Lidmanowski
   - Anonymous digest of his Zdrowie article
@@ -252,12 +178,16 @@ items:
   group: 'The newspapers: the three Lidmanowski texts (2026-10-22)'
   title: Check Dr. Lidmanowski's life dates
   kind: question
-  text: 'Dr. Lidmanowski''s dates (30 March 1865, Słupca - 6 January 1943, Zagórów) and the biography
-    in his entry and the three items'' accounts rest on the Polish Wikipedia article and the literature
-    it names, so they are not yet confirmed by you. Please confirm or correct the dates.'
+  text: 'Dr. Lidmanowski''s dates (30 March 1865, Słupca - 6 January 1943, Zagórów) were looked for on
+    the internet. A second biography (encyklopediacyfrowa.pl, "Konstanty Kwiryn Lidmanowski") gives the
+    same dates, but it and Wikipedia both rest on one local booklet (S. Kumosa, Zagórów 1992). No parish
+    or civil record could be reached: Geneteka lists one Lidmanowski death in Wielkopolska, its details
+    shown only to signed-in users. Should the edition give the dates as they stand, or mark them as from
+    the local biographies only?'
   options:
-  - Dates confirmed
-  - Dates need correcting
+  - Give the dates as they stand
+  - Mark them as from the local biographies
+  - I will check Geneteka signed in
   links:
   - type: np
     slug: zdrowie1912z10
@@ -347,33 +277,15 @@ items:
   links: []
   nc: The maps (the bulk batch of 2026-11-06)
   audit_note: ''
-- id: t085-add-a-timeline-event
-  group: 'APP 53/4/0/-/62: the relatio of Szetlewicz, 1727'
-  title: Add a timeline event for the Szetlewicz entry?
-  kind: decision
-  text: The Latin entry of 1727 records the messenger Sebastian Szetlewicz of Szetlewko reporting that
-    he left a citation on the table in the heated room at Szetlew. No timeline event was added, because
-    the entry names no party to a case. Please say whether it should still get an event, since it is the
-    first text that tells Szetlew and Szetlewek apart.
-  options:
-  - Add an event
-  - Leave it off the timeline
-  links:
-  - type: unit
-    slug: app534062
-    label: APP 53/4/0/-/62
-  nc: Readings, the other holdings
-  audit_note: ''
 - id: t090-approve-the-list-of
   group: 'The place pages: Chodyła and the documents'' own figures (2026-10-28)'
   title: Approve the list of Chodyła's facts for place pages
   kind: decision
   text: 'docs/CHODYLA_ADDITIONS.md lists facts from Chodyła (2015) for the place pages: the primary source
     first, nothing on Trąbczyn''s Olęder colonies, and items A-D, F and G not used. Nothing from it is
-    on the site yet. Please say yes to the list as it stands.
-    Then Claude writes the entries with the German, and adds the sources Chodyła cites that the edition
-    lacks to docs/MISSING_SOURCES.md (Pyzdry Gr.110, Pyzdry Gr.115 leaf 543v, APP SAB 732, AGAD ASK XLVI
-    116, the Zbiersk charter).'
+    on the site yet. Please say yes to the list as it stands. Then Claude writes the entries with the
+    German, and adds the sources Chodyła cites that the edition lacks to docs/MISSING_SOURCES.md (Pyzdry
+    Gr.110, Pyzdry Gr.115 leaf 543v, APP SAB 732, AGAD ASK XLVI 116, the Zbiersk charter).'
   options:
   - Yes, as it stands
   - Change the list
@@ -640,8 +552,8 @@ items:
   text: The ministers' report of 30 April 1803 says Antoni Prusimski hoped to return from Italy, where
     his wife had stayed for her health and died. The connection sets this beside his daughter's claim
     of 1818, which says he went to Italy in 1794 for his and his wife's health and outlived her only briefly,
-    while the report has him petitioning from Dresden in January 1803. The connection stays as built
-    until you rule.
+    while the report has him petitioning from Dresden in January 1803. The connection stays as built until
+    you rule.
   options:
   - Keep the connection
   - Drop the connection
@@ -1059,11 +971,11 @@ items:
   group: The literature (begun 2026-10-19)
   title: 'Wąsicki''s Poznań table: answer the spot sheet of eight points'
   kind: task
-  text: 'The table (pp. 162-167) is transcribed in literature/wasicki1953/intake/poznan_table.xlsx. Eight points
-    need your eyes, each shown close up on a spot sheet: python literature/wasicki1953/intake/table_sheet.py,
+  text: 'The table (pp. 162-167) is transcribed in literature/wasicki1953/intake/poznan_table.xlsx. Eight
+    points need your eyes, each shown close up on a spot sheet: python literature/wasicki1953/intake/table_sheet.py,
     then open http://127.0.0.1:4111/. They are where the print does not add up (Nowe Gałęzewo''s 35, the
-    lone 52, Kleszczewo, the 1 and 8 printed on the Kłecko line, the totals) or a figure reads two ways (13
-    or 15). Once answered, the table goes on the work''s page in place of the pictures.'
+    lone 52, Kleszczewo, the 1 and 8 printed on the Kłecko line, the totals) or a figure reads two ways
+    (13 or 15). Once answered, the table goes on the work''s page in place of the pictures.'
   options: []
   links:
   - type: lit
@@ -1071,94 +983,15 @@ items:
     label: Wąsicki (1953)
   nc: ''
   audit_note: ''
-- id: t931-who-held-trabczyn-1809-1879
-  group: The literature (begun 2026-10-19)
-  title: 'Who held Trąbczyn between 1807 and 1879: what should the edition say?'
-  kind: decision
-  text: 'Żychliński (1891) says Michalina made her estates over to her husband Stanisław Miączyński in 1809,
-    that he passed Trąbczyn to their son Mieczysław, and that Włodzimierz bought it from Mieczysław. The edition
-    says Michalina held it until her death in 1851 and Włodzimierz after her. The documents: the 1860 summons
-    (53/968/0/-/783) names Michalina as the owner in the lawsuit with Weigel decided on 7 July 1826 and in her
-    agreement with the Hollanders of 21 December 1828; the Prussian file on Weigel''s claim (III. HA MdA,
-    III. Nr. 12367) still treats the claim as against her in 1828-1832; Włodzimierz is the owner in 1860.
-    No document of 1833-1859 names the owner. Proposal: say what the documents show (Michalina from 1807
-    to at least 1832, Włodzimierz by 1860), give Żychliński''s line through Mieczysław as his account, and
-    drop "until 1851" unless a document gives it.'
-  options:
-  - As proposed
-  - Keep the edition as it is (Michalina to 1851, then Włodzimierz)
-  - Follow Żychliński
-  links:
-  - type: unit
-    slug: app539680783
-    label: 53/968/0/-/783
-  - type: unit
-    slug: iiihamdaiiinr12367
-    label: III. HA MdA, III. Nr. 12367
-  - type: lit
-    slug: zychlinski1891
-    label: Żychliński (1891)
-  nc: The literature
-  audit_note: ''
-- id: t932-weigel-father-and-son
-  group: The literature (begun 2026-10-19)
-  title: K. G. von Weigel is Carl Gottlieb, the banker's son and partner. One person entry or two?
-  kind: decision
-  text: 'The documents settle the question you left open. The agreement of 26 April 1803 over Witów (Oe 1
-    Bü 14526, document 2) is signed by "Carl Gottlieb Weigel, im Nahmen und als Compagnon seines Vaters Carl
-    Ferdinand Weigel": Carl Gottlieb is the son and partner of the Breslau banker Carl Ferdinand, the "Weigel
-    und Sohn" of the letters. Gottlieb is Bogumił in Polish, so Karwowski''s Karol Bogumił Weygel, who bought
-    the Zagórów estates in 1827, and Breyer''s K. G. von Weigel of Hennersdorf, owner from 1828, are Carl Gottlieb.
-    The 1860 summons (53/968/0/-/783) agrees: the lawsuit against Michalina decided on 7 July 1826 was brought
-    by "Bogumił Karol Wejgel". The person entry "Weigel, Carl Ferdinand" now covers the firm, father and son
-    alike.'
-  options:
-  - 'Two entries: Carl Ferdinand, and Carl Gottlieb (the buyer of 1827 and claimant of 1826-1832)'
-  - 'One entry for the firm, its bio naming both'
-  - Leave the entry as it is
-  links:
-  - type: person
-    slug: weigel
-    label: Weigel
-  - type: unit
-    slug: oe1bu14526
-    label: Oe 1 Bü 14526
-  - type: lit
-    slug: karwowski1900
-    label: Karwowski (1900)
-  nc: The literature
-  audit_note: ''
-- id: t933-wieniec-identification
-  group: The literature (begun 2026-10-19)
-  title: Is the Miączyńskis' Wieniec the Prince's Wieniec by Brześć Kujawski?
-  kind: decision
-  text: 'Żychliński (1891) has Mieczysław Miączyński "already holding Wieniec in the Kingdom of Poland", beside
-    Brzezie. The documents name the Prince''s Wieniec: one of the sixteen former church villages granted
-    in June 1797 (Oe 1 Bü 14525), the seat the Bishop of Cujavia was still living in, with its appurtenances
-    Konty, Szedlemin, Bątkowo and Karczyn, all by Brześć Kujawski, where Brzezie also lies. Proposal: accept
-    the identification as a place (the same Wieniec), without saying how it came to the Miączyńskis: no
-    document shows that.'
-  options:
-  - As proposed
-  - Not the same place
-  - Leave it open
-  links:
-  - type: unit
-    slug: oe1bu14525
-    label: Oe 1 Bü 14525
-  - type: lit
-    slug: zychlinski1891
-    label: Żychliński (1891)
-  nc: The literature
-  audit_note: ''
 - id: t935-adwl85-added-pages-sheet
   group: ADWł 85 - the visitation of the Konin deanery, 1790-1791
   title: 'ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages'
   kind: task
   text: 'On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole visitation
-    of Zagórów), 107 places stay doubtful (words marked [?] or unreadable); each row of the spot sheet shows a picture of the lines around the word, the two readers''
-    readings and Claude''s: python pipeline/review/queries.py --unit adwl85 --sheet added_pages_2026-11-28.csv,
-    then open http://127.0.0.1:4101/. The answers go into the text afterwards.'
+    of Zagórów), 107 places stay doubtful (words marked [?] or unreadable); each row of the spot sheet
+    shows a picture of the lines around the word, the two readers'' readings and Claude''s: python pipeline/review/queries.py
+    --unit adwl85 --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers go
+    into the text afterwards.'
   options: []
   links:
   - type: unit
@@ -1187,103 +1020,108 @@ items:
     label: 53/6/0/-/17
   nc: ''
   audit_note: ''
-- id: t920-add-seidel-s-notes
-  group: The literature (begun 2026-10-19)
-  title: Allow Seidel's notes onto their printed pages?
-  kind: decision
-  text: 'Seidel''s 168 notes are in the edition, as footnotes at the end of the text. Claude moved them onto their printed pages 257-266 under the chapter headings, matched to your page photographs,
-    so a note can be cited with its page and its number in the print. That makes the site check that a
-    hidden work''s text is not shown fail: a note cites the title of Kraus (2001), which the Literature
-    page shows. The check could leave note lines ("[^52]: ...") out of what it looks for; Claude was not
-    allowed to change the check without you. Say whether to change it and move the notes.'
-  options:
-  - Change the check and move the notes onto their pages
-  - Leave the notes at the end (as now)
-  links:
-  - type: lit
-    slug: seidel2018
-    label: Seidel (2018)
-  nc: The literature
-  audit_note: ''
 done:
+- id: t052-rule-the-three-zagorow
+  title: Rule the three Zagórów place-section questions
+  date: '2026-12-01'
+  answer: Run the index; take the dates at face value; "[...]" where clearly wrong
+  note: Three dates the KDW contradicts replaced by "[...]" (1262 twice, 8 July 1407); 1869/1870 stand
+    (no document); the index runs over the place source.
+- id: t051-look-at-the-zagorow
+  title: Look at the Zagórów place page and its transcription
+  date: '2026-12-01'
+  answer: As the editor described
+  note: The AI caveat and the account taken off the source; the link reads "Original source (Wayback Machine)";
+    the text is collapsed under "Show the text" and set as a quotation; the picture marks, the 1240 caption
+    and the picture-only headings removed.
+- id: t033-add-the-missing-page
+  title: Add the missing page 27 mark in Paciorkowski's English
+  date: '2026-12-01'
+  answer: Fix the translation so that it lines up
+  note: The [p. 27] mark stood at the end of a line; it now stands on its own line before "the third of
+    the village", where the Latin page turns.
 - id: t032-correct-guradze-s-text
   title: Bring Guradze's English into line with the corrected German
   date: '2026-12-01'
   answer: Sonnet translation, Claude checks
-  note: 'The untranslated pp. 258-300 translated by Sonnet sub-agents and reviewed; the rest corrected and paged; the site cuts the work by printed page (literature/guradze1898/notes.md).'
+  note: The untranslated pp. 258-300 translated by Sonnet sub-agents and reviewed; the rest corrected
+    and paged; the site cuts the work by printed page (literature/guradze1898/notes.md).
 - id: t943-third-judgment-year
   title: 'Konin Gr.142: is the corrected year 1771 or 1770?'
   date: '2026-11-29'
   answer: '1771'
-  note: 'The editor: on the first document 1770 with the 0 corrected to 1; on the second 1771 without any error.'
+  note: 'The editor: on the first document 1770 with the 0 corrected to 1; on the second 1771 without
+    any error.'
 - id: t942-konin-gr142-folds
   title: 'Konin Gr.142: place the folds of three scans'
   date: '2026-11-29'
   answer: folds file saved
-  note: 'Taken (units/app53170koningr142/intake/folds.json) and the pages cut again.'
+  note: Taken (units/app53170koningr142/intake/folds.json) and the pages cut again.
 - id: t941-welner-wetner
   title: 'Kalisz Gr.414: Welner or Wetner, the last of the twelve settlers?'
   date: '2026-11-29'
   answer: Wetner
-  note: 'Changed in the transcription, the English, the page and the Chodyła link.'
+  note: Changed in the transcription, the English, the page and the Chodyła link.
 - id: t944-konin-gr142-spot-sheet
   title: 'Konin Gr.142: check the first-pass transcription on the spot sheet'
   date: '2026-11-29'
   answer: 25 of 38 questions answered, the rest of the text not read through
-  note: 'The editor: "it looks very good overall". The answers applied and the holding built (two documents), eight
-    readings of Kalisz Gr.414 corrected; units/app53170koningr142/notes.md says how each answer was taken.'
+  note: 'The editor: "it looks very good overall". The answers applied and the holding built (two documents),
+    eight readings of Kalisz Gr.414 corrected; units/app53170koningr142/notes.md says how each answer
+    was taken.'
 - id: t936-t939-timeline-from-the-books
   title: Timeline events from the books
   date: '2026-11-28'
   answer: Claude to choose
-  note: 'The editor: no decision needed from them; for the colonists of 1805 the document over Breyer. Fourteen
-    events added (1746, 1754, 1794, 1805 with fourteen colonists, 1806, 1810, 1827, 1840, 1845-46, 1851, 1856,
-    1878, 1940, 1941); left out: 1766, 1812, 1829, 1838, 1861, after 1863, 1882 (merged into 1878), 1913, 1934,
-    1939 (folded into 1940). docs/TIMELINE_CANDIDATES.md says which.'
+  note: 'The editor: no decision needed from them; for the colonists of 1805 the document over Breyer.
+    Fourteen events added (1746, 1754, 1794, 1805 with fourteen colonists, 1806, 1810, 1827, 1840, 1845-46,
+    1851, 1856, 1878, 1940, 1941); left out: 1766, 1812, 1829, 1838, 1861, after 1863, 1882 (merged into
+    1878), 1913, 1934, 1939 (folded into 1940). docs/TIMELINE_CANDIDATES.md says which.'
 - id: t927-map-forms-that-differ
   title: 'Seven maps marked: forms typed that differ from the lettering. Take the map''s spelling?'
   date: '2026-11-28'
   answer: No decision needed
-  note: 'The editor: the forms typed are noted alternate spellings, to keep each place''s page up to date with.
-    The typed forms stand; the gazetteer''s map appearances now carry them (12 set). Standing rule, not to be
-    asked again (WORKING_NOTES).'
+  note: 'The editor: the forms typed are noted alternate spellings, to keep each place''s page up to date
+    with. The typed forms stand; the gazetteer''s map appearances now carry them (12 set). Standing rule,
+    not to be asked again (WORKING_NOTES).'
 - id: t928-map-new-places
   title: 'Five labels marked as new places: are two of them places the gazetteer has?'
   date: '2026-11-28'
   answer: Match the two
-  note: Reymann 1834's Hol. Michalinowo linked to michalinow-oledry and Tarczew M. (Tarszewo Młyn) to tarszew-mlyn;
-    Kopczyk, Buda and von Pfau's second Holl. stay labels without an entry.
+  note: Reymann 1834's Hol. Michalinowo linked to michalinow-oledry and Tarczew M. (Tarszewo Młyn) to
+    tarszew-mlyn; Kopczyk, Buda and von Pfau's second Holl. stay labels without an entry.
 - id: t929-lazinskie-misfit
   title: Reymann 1834 puts the Łazińskie colony 3 km from where the gazetteer has it
   date: '2026-11-28'
   answer: Not a concern
   note: 'The editor: Łazińskie / the Trąbczyn Olędry was a wide area of scattered farms; the dot is approximate
-    and must not be used to align a map with a modern centre. lazinskie-oledry is marked dispersed and georef.py
-    skips dispersed places (Kozłowski 1861, Mapa dróg 1890, Reymann 1834 refitted; Reymann 773 m to 523 m).'
+    and must not be used to align a map with a modern centre. lazinskie-oledry is marked dispersed and
+    georef.py skips dispersed places (Kozłowski 1861, Mapa dróg 1890, Reymann 1834 refitted; Reymann 773
+    m to 523 m).'
 - id: t934-swiatniki-identification
   title: Is Breyer's Świątniki the Świątniki by Zagórów?
   date: '2026-11-28'
-  answer: Yes
+  answer: true
   note: The editor confirmed; literature/index.yml and NEEDS_CONFIRMATION record it.
 - id: t922-propose-timeline-events-from
   title: Propose timeline events from the books, for you to choose
   date: '2026-11-28'
   answer: Done
-  note: 23 candidates in docs/TIMELINE_CANDIDATES.md (a Sonnet reader over every visible work, Claude's checks);
-    the choice put as t936-t939.
+  note: 23 candidates in docs/TIMELINE_CANDIDATES.md (a Sonnet reader over every visible work, Claude's
+    checks); the choice put as t936-t939.
 - id: t918-add-the-rest-of
   title: Add the rest of the Trąbczyn visitation and the Zagórów church
   date: '2026-11-28'
   answer: Done
-  note: Leaves 26-28 and 30-33 into document 1, the Zagórów church (34a-35) into document 2; two blind readers
-    per page, settled by Claude on the photographs; English, summaries (claim-checked), the holding's page. The
-    61 doubtful places are t935.
+  note: Leaves 26-28 and 30-33 into document 1, the Zagórów church (34a-35) into document 2; two blind
+    readers per page, settled by Claude on the photographs; English, summaries (claim-checked), the holding's
+    page. The 61 doubtful places are t935.
 - id: t919-transcribe-wasicki-s-poznan
   title: Transcribe Wąsicki's Poznań table into a spreadsheet for you
   date: '2026-11-28'
   answer: Done
-  note: 'Two blind readers (7 of 1764 cells differed, settled by Claude); literature/wasicki1953/intake/poznan_table.xlsx
-    and .csv; the totals misfit flagged. The editor''s review is t930.'
+  note: Two blind readers (7 of 1764 cells differed, settled by Claude); literature/wasicki1953/intake/poznan_table.xlsx
+    and .csv; the totals misfit flagged. The editor's review is t930.
 - id: t923-propose-rulings-on-the
   title: Propose rulings on what remains from the second set of books
   date: '2026-11-28'
@@ -1674,3 +1512,41 @@ done:
   answer: Done
   note: Two blind readers agree on 38%, 42% and 63% of the words, mostly formulas; verdict in units/app536017/notes.md;
     the decision is t926.
+- id: t906-jm-illustris-magnificus
+  title: Correct "His Honour" for JM in the English of Konin Gr.119
+  date: '2026-12-01'
+  answer: Correct it to "the Illustrious Right Honourable"
+  note: Rule jm-illustris-magnificus in reference/english_forms.yml; the English of Konin Gr.119, docs
+    1-8, corrected.
+- id: t931-who-held-trabczyn-1809-1879
+  title: 'Who held Trąbczyn between 1807 and 1879: what should the edition say?'
+  date: '2026-12-01'
+  answer: As proposed
+  note: The eras page, the era data and Włodzimierz's bio now say what the documents show (Michalina 1807
+    to at least 1832, Włodzimierz by 1860) and give Żychliński's line as his; the estate tree no longer
+    ends her holding in 1851.
+- id: t932-weigel-father-and-son
+  title: K. G. von Weigel is Carl Gottlieb, the banker's son and partner. One person entry or two?
+  date: '2026-12-01'
+  answer: 'Two entries: Carl Ferdinand, and Carl Gottlieb (the buyer of 1827 and claimant of 1826-1832)'
+  note: A second person entry, weigel-carl-gottlieb, with his own bio and documents (the claim file of
+    1826-1832, the 1834 report, the 1860 summons; the 1803 Witów cession and the 1827 protest name both);
+    Karwowski, Breyer and Kneifel ruled to him.
+- id: t933-wieniec-identification
+  title: Is the Miączyńskis' Wieniec the Prince's Wieniec by Brześć Kujawski?
+  date: '2026-12-01'
+  answer: As proposed
+  note: Recorded in the literature index and the estate tree, without saying how Wieniec came to the Miączyńskis.
+- id: t920-add-seidel-s-notes
+  title: Allow Seidel's notes onto their printed pages?
+  date: '2026-12-01'
+  answer: Change the check and move the notes onto their pages
+  note: verify_site.py leaves note lines out of its hidden-text check; the 168 notes now stand on pp.
+    257-266 under their chapters.
+- id: t085-add-a-timeline-event
+  title: Add a timeline event for the Szetlewicz entry?
+  date: '2026-12-01'
+  answer: Leave it off the timeline
+  note: 'The editor: "I don''t think this is relevant information - thoughts?" Claude agrees: the entry
+    names no party and no event of the estates; what it shows (Szetlew apart from Szetlewek) is in the
+    places register and the holding''s notes.'
