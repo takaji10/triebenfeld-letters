@@ -6076,3 +6076,6 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   of `site/_data/glossary.yml`; a document that drops out means a term was reworded away ("intabulated").
 - **A holding's `reading.json` lists doubtful words**: look there before re-reading a garbled passage (it had
   the right guesses for Stägemann's note), and take settled ones out of it.
+- **The heredoc trap a fourth time**: a regex back-reference in a replacement written through Bash became a
+  control character in a translation file, and `verify_site.py` passed because the failed Jekyll build had
+  left the old site in place. A build that printed an error is not verified: read its line before the check's.
