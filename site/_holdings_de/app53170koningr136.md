@@ -1,6 +1,6 @@
 ---
 unit: "app53170koningr136"
-title: "Burggericht Konin: Relationes-oblatae [protocollon] 1754"
+title: "Burggericht Konin: Relationes-oblatae [protocollon] 1754-1755"
 lang: de
 permalink: "/de/quellen/app53170koningr136/"
 alt_url: "/sources/app53170koningr136/"

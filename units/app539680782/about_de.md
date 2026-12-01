@@ -1,4 +1,4 @@
-1820 stellte der Dorfvorstand der alten Olęder-Kolonie auf dem Gut Trąbczyn Samuel Adolph als Lehrer der eigenen Schule der Kolonie an. Der Vertrag zwischen Vorstand und Lehrer legt fest, was die Gemeinde ihm gab – Wohnung, Land und Getreide – und welche Gebühren er für den Unterricht der Kinder, für Konfirmationen und für Begräbnisse erhielt. Der Vertrag ist als Fotografie unter den Papieren des Historikers Albert Breyer erhalten. <!-- context -->
+1820 stellte der Dorfvorstand der alten Olęder-Kolonie auf dem Gut Trąbczyn Samuel Adolph als Lehrer der eigenen Schule der Kolonie an. Der Vertrag zwischen Vorstand und Lehrer legt fest, was die Gemeinde ihm gab – Wohnung, Land und Getreide – und welche Gebühren er für den Unterricht der Kinder, für Konfirmationen und für Begräbnisse erhielt. Der Vertrag liegt hier in einer späteren Abschrift vor, aus den Papieren des Historikers Albert Breyer (1889-1939); das Archiv datiert sie mit Fragezeichen auf 1930. <!-- context -->
 
 ### Historischer Hintergrund
 

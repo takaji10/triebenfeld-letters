@@ -11,6 +11,7 @@ reference/todo.yml:  items:  a list; each item
     title     6-12 words
     kind      question | decision | task | claude | waiting
     text      2-4 sentences that stand alone
+    points    (optional) a list shown under the text, one line each
     options   candidate answers (question / decision), or []
     links     [{type: unit|doc|person|place|lit|np|map, slug, n (doc), label}]
     nc        the heading in docs/NEEDS_CONFIRMATION.md that holds the full discussion, or ''
@@ -92,6 +93,7 @@ def build():
                 links.append({'label': l['label'], 'href': href})
         h = hashlib.sha1((it['text'] + '|'.join(it.get('options') or [])).encode('utf-8')).hexdigest()[:8]
         card = {'id': i, 'title': it['title'], 'kind': it['kind'], 'text': it['text'].strip(),
+                'points': it.get('points') or [],
                 'options': it.get('options') or [], 'links': links, 'nc': it.get('nc') or '',
                 'note': it.get('audit_note') or '', 'editor_note': it.get('editor_note') or '', 'h': h}
         g = it['group']
@@ -114,6 +116,8 @@ def build():
         md += [f'## {g["name"]}', '']
         for c in g['items']:
             md.append(f'- [ ] **{c["title"]}** (`{c["id"]}`, {c["kind"]}). ' + textwrap.fill(c['text'], 88, subsequent_indent='      ').lstrip())
+            for p in c['points']:
+                md.append(f'      - {p}')
             if c['options']:
                 md.append('      Options: ' + ' / '.join(c['options']))
             if c['links']:

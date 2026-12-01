@@ -171,3 +171,16 @@ The summary was written in English and German. Its 18 statements were then check
 **The colony named in the description** (the editor, 2026-11-27): the title, the description, the summaries and the
 holding page's opening say "the village board of the Olęder colony on the Trąbczyn estate", not "of Tropiczyner
 Holland, the Olęder colony ..."; the name Tropiczyner Holland is explained once in the About text.
+
+## A copy (the editor's yes, 2026-12-01)
+
+The archive's title in Szukaj w Archiwach is "[Umowa zawarta między nauczycielem Samuelem
+Adolphem i reprezentacją Holędrów trąpczyńskich, pow słupski, o nauczanie dzieci - 14 III
+1820] Odpis", dated 1930, and the cover (Image00001) has "1930 [?]". The pages bear it out:
+pencil on ruled paper, the three signatures in the hand of the text. The holding's page says
+so; the date and era stay those of what it copies. Who made the copy is not said anywhere.
+
+Looking at the scan for this, Claude found places where the transcription differs from it
+(to-do t953, nothing changed): "anzunehmen" (has "auszunehmen"), "gefallen tragen" ("fragen"),
+"beim Abzuge lassen" ("lasten"), "1 fl." twice ("1 St."), and **no item 7 at all**: the copy goes
+from 6 to 8.

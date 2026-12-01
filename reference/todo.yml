@@ -365,41 +365,159 @@ items:
   group: Links to the sources online
   title: Give the web addresses of the sources that are online
   kind: task
-  text: 'Every holding of the Polish state archives (Poznań, Łódź, AGAD) now has its address in Szukaj
-    w Archiwach, found by its reference on 2026-12-01; 30 of the 42 are catalogue entries without scans,
-    and the page says so. Still without an address: the holdings from the Geheimes Staatsarchiv (Berlin),
-    Neuenstein, the Diocesan Archive in Włocławek, the Ossolineum and the Kórnik Library, and the Skanoteka
-    volumes'' own addresses, where nine Konin and Kalisz court books can be seen. Send the addresses you
-    have, holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").'
+  text: Every holding of the Polish state archives (Poznań, Łódź, AGAD) has its address in Szukaj w Archiwach
+    since 2026-12-01. The holdings below still lack the address of a place where the source, or at least
+    its catalogue entry, can be seen. Send the addresses you have, holding by holding, and Claude adds
+    them (units/<slug>/unit.yml, "online:").
+  points:
+  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 1414'
+  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3067'
+  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3132'
+  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3570'
+  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3705'
+  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3709'
+  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 421'
+  - 'Geheimes Staatsarchiv, Berlin: I. HA Rep. 162, Nr. 295'
+  - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12366'
+  - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12367'
+  - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III Nr. 12765'
+  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14525'
+  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14526'
+  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 9454'
+  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 U 199'
+  - 'Diocesan Archive, Włocławek: 85'
+  - 'Ossolineum, Wrocław: B. Ossol. rkp. 2289 II'
+  - 'Kórnik Library: Kodeks Dyplomatyczny Wielkopolski (each volume is in the Wielkopolska Biblioteka
+    Cyfrowa; the addresses of the volumes are wanted)'
+  - 'Skanoteka, the volume''s own address: 53/15/0/-/Kalisz Gr.424 (has its Szukaj w Archiwach entry,
+    without scans)'
+  - 'Skanoteka, the volume''s own address: 53/15/0/-/Kalisz Gr.425 (has its Szukaj w Archiwach entry,
+    without scans)'
+  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.115 (has its Szukaj w Archiwach entry, without
+    scans)'
+  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.116 (has its Szukaj w Archiwach entry, without
+    scans)'
+  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.117 (has its Szukaj w Archiwach entry, without
+    scans)'
+  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.118 (has its Szukaj w Archiwach entry, without
+    scans)'
+  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.119 (has its Szukaj w Archiwach entry, without
+    scans)'
+  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.120 (has its Szukaj w Archiwach entry, without
+    scans)'
+  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.121 (has its Szukaj w Archiwach entry, without
+    scans)'
   options: []
   links:
   - type: unit
+    slug: ihagrrep7cnr1414
+    label: I. HA GR, Rep. 7 C, Nr. 1414
+  - type: unit
+    slug: ihagrrep7cnr3067
+    label: I. HA GR, Rep. 7 C, Nr. 3067
+  - type: unit
+    slug: ihagrrep7cnr3132
+    label: I. HA GR, Rep. 7 C, Nr. 3132
+  - type: unit
+    slug: ihagrrep7cnr3570
+    label: I. HA GR, Rep. 7 C, Nr. 3570
+  - type: unit
+    slug: ihagrrep7cnr3705
+    label: I. HA GR, Rep. 7 C, Nr. 3705
+  - type: unit
+    slug: ihagrrep7cnr3709
+    label: I. HA GR, Rep. 7 C, Nr. 3709
+  - type: unit
+    slug: ihagrrep7cnr421
+    label: I. HA GR, Rep. 7 C, Nr. 421
+  - type: unit
+    slug: iharep162nr295
+    label: I. HA Rep. 162, Nr. 295
+  - type: unit
+    slug: iiihamdaiiinr12366
+    label: III. HA MdA, III. Nr. 12366
+  - type: unit
+    slug: iiihamdaiiinr12367
+    label: III. HA MdA, III. Nr. 12367
+  - type: unit
+    slug: iiihamdaiiinr12765
+    label: III. HA MdA, III Nr. 12765
+  - type: unit
+    slug: oe1bu14525
+    label: Oe 1 Bü 14525
+  - type: unit
+    slug: oe1bu14526
+    label: Oe 1 Bü 14526
+  - type: unit
+    slug: oe1bu9454
+    label: Oe 1 Bü 9454
+  - type: unit
+    slug: oe1u199
+    label: Oe 1 U 199
+  - type: unit
+    slug: adwl85
+    label: '85'
+  - type: unit
+    slug: ossol2289
+    label: B. Ossol. rkp. 2289 II
+  - type: unit
+    slug: kdw
+    label: Kodeks Dyplomatyczny Wielkopolski
+  - type: unit
     slug: app53150kaliszgr424
-    label: app53150kaliszgr424
+    label: 53/15/0/-/Kalisz Gr.424
   - type: unit
     slug: app53150kaliszgr425
-    label: app53150kaliszgr425
+    label: 53/15/0/-/Kalisz Gr.425
   - type: unit
     slug: app53170koningr115
-    label: app53170koningr115
+    label: 53/17/0/-/Konin Gr.115
   - type: unit
     slug: app53170koningr116
-    label: app53170koningr116
+    label: 53/17/0/-/Konin Gr.116
   - type: unit
     slug: app53170koningr117
-    label: app53170koningr117
+    label: 53/17/0/-/Konin Gr.117
   - type: unit
     slug: app53170koningr118
-    label: app53170koningr118
+    label: 53/17/0/-/Konin Gr.118
   - type: unit
     slug: app53170koningr119
-    label: app53170koningr119
+    label: 53/17/0/-/Konin Gr.119
   - type: unit
     slug: app53170koningr120
-    label: app53170koningr120
+    label: 53/17/0/-/Konin Gr.120
   - type: unit
     slug: app53170koningr121
-    label: app53170koningr121
+    label: 53/17/0/-/Konin Gr.121
+  nc: ''
+  audit_note: ''
+- id: t953-teacher-contract-readings
+  group: The holdings (found 2026-12-01)
+  title: 'The teacher''s contract of 1820: five places where the scan reads differently'
+  kind: question
+  text: 'Looking at the scan of 53/968/0/-/782 to see whether it is a copy, Claude found places where
+    your transcription, which you asked to keep as written, differs from it. They change the sense: the
+    teacher must leave the seed behind when he goes (the English has "carry"), and the present and the
+    child''s burial fee are one florin (or gulden) each, not "1 St.". Shall the text, the English, the
+    summaries and the page follow the scan?'
+  points:
+  - '"hiesige Schule anzunehmen" (the transcription has "auszunehmen")'
+  - '"an ihm einen gefallen tragen" (has "fragen")'
+  - '3: "beim Abzuge lassen" (has "lasten")'
+  - '6 and 8: "1 fl." (has "1 St.", twice)'
+  - 'There is no item 7: the copy goes from 6 to 8 (the transcription has an empty "7.", which you ruled
+    should stand)'
+  options:
+  - Yes, all five
+  - All but the empty 7
+  - Show me a spot sheet first
+  - Leave as it is
+  links:
+  - type: doc
+    slug: app539680782
+    n: 1
+    label: 53/968/0/-/782, the contract
   nc: ''
   audit_note: ''
 - id: t925-add-the-bruntsch-list

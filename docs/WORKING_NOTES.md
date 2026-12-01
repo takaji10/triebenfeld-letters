@@ -6089,3 +6089,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   link `/jednostka/-/jednostka/<n>`. Batch seven searches a call (browser_batch). Take the number only when the
   reference in the result is the one searched; a unit's page with "Scans (0)" gets `scans: false`.
 - **The archive's own title and dates are a check on the edition's** ("Odpis" on -/782 showed a copy).
+- **A to-do can carry a list** (`points:` in reference/todo.yml, one line each, shown under the text).
+- **"Kept as written" is not "checked against the scan"**: the short text of -/782 (editor's own, kept as
+  written) differs from the page in five places and has an item the page lacks. Look at the scan of a
+  two-page document even when its transcription is not to be changed, and ask.

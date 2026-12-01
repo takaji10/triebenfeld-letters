@@ -12,6 +12,7 @@ groups:
       is built, part by part, with the Latin in italics and the English after it, then reads one whole
       entry and gives a second to try, the answer folded. Your ruling decides how chapters 2, 5-7 and
       8-15 are written.'
+    points: []
     options:
     - Keep this voice and go on with the other chapters
     - Shorter chapters, fewer parts explained
@@ -33,6 +34,7 @@ groups:
     text: The fuller account of the Prusimski era (1589-1788) on the story page waits until you have supplied
       the missing transcriptions (your word, 2026-10-07). For now the era has only a short introduction
       brought up to the facts. Nothing is needed from you until the transcriptions are in.
+    points: []
     options: []
     links: []
     nc: The eras
@@ -45,6 +47,7 @@ groups:
     text: The middle of Konin Gr.136 (leaves 121 verso to 122 verso) is a house-by-house list that is
       not relevant to the boundary dispute and has not been transcribed. It is to be transcribed only
       for completeness, if you want the volume whole.
+    points: []
     options: []
     links:
     - label: Konin Gr.136
@@ -63,6 +66,7 @@ groups:
       Nr. 4680 (Michalina Miączyńska''s compensation for the confiscation, which you will supply later;
       its era is to be confirmed when it comes). Your scans of both are in your folders, with no transcription.
       The table is in docs/HOHENLOHE_ERA_PLAN.md.'
+    points: []
     options: []
     links:
     - label: Nr. 1414 (already in)
@@ -79,6 +83,7 @@ groups:
     text: Claude wrote docs/EDITORS_VOICE.md (2026-10-20) from three samples of your writing. Nothing
       on the site is changed against it until you say so. Before that you rule on the three places where
       your voice and HOUSE_STYLE differ, and on the side roads.
+    points: []
     options: []
     links: []
     nc: ''
@@ -91,6 +96,7 @@ groups:
     text: 'You wished (2026-10-20) for a framed "side road": a brief contextual passage set visibly apart
       from the main text (EDITORS_VOICE.md, "Side roads on the site"). The site has no such element yet.
       Nothing is built until you say so.'
+    points: []
     options: []
     links: []
     nc: ''
@@ -106,6 +112,7 @@ groups:
       1921) on the German colonies near Łazińsk. Claude is to compare it with the edition's Łazińsk holdings,
       reading each figure in the documents first (the documents-first rule) and noting differences. No
       answer is needed from you.
+    points: []
     options: []
     links:
     - label: Breyer (1938)
@@ -124,6 +131,7 @@ groups:
       then open http://127.0.0.1:4111/. They are where the print does not add up (Nowe Gałęzewo''s 35,
       the lone 52, Kleszczewo, the 1 and 8 printed on the Kłecko line, the totals) or a figure reads two
       ways (13 or 15). Once answered, the table goes on the work''s page in place of the pictures.'
+    points: []
     options: []
     links:
     - label: Wąsicki (1953)
@@ -141,6 +149,7 @@ groups:
       of your index of 112 places: the place names and map appearances checked against your text, and
       the review notes cleared. Part of it is done (the kinds and the bad OCR readings, 2026-11-06); the
       rest is not. No answer from you is needed.'
+    points: []
     options: []
     links: []
     nc: The gazetteer's bad OCR readings (2026-11-06)
@@ -152,6 +161,7 @@ groups:
     kind: claude
     text: 'Step 4 of the gazetteer plan is the dataset: downloadable JSON, CSV and GeoJSON files of the
       112 places, offered on the site. This is Claude''s work and needs no answer from you.'
+    points: []
     options: []
     links: []
     nc: ''
@@ -165,6 +175,7 @@ groups:
       then run the enhancement pass that adds a sentence for each place. It starts only at your word,
       once the outstanding sources are in. docs/MISSING_SOURCES.md still lists sources you have not yet
       supplied. Nothing to do until you give the word.
+    points: []
     options: []
     links: []
     nc: ''
@@ -177,6 +188,7 @@ groups:
     text: HOUSE_STYLE ("No method talk") says a reader's page must not describe how the edition was made.
       Claude offers to read the site's existing pages for such talk, beginning with the Zagórów page,
       at your word.
+    points: []
     options: []
     links:
     - label: Zagórów
@@ -194,6 +206,7 @@ groups:
       reference/maps.yml. Łukom 1766 has none, and the register also lacks one for zagorow1841, pelzucki1901
       and mapadrogi1890 (Kozłowski 1861, Pełzucki 1896 and the Trójwiorstówka have theirs). Claude can
       add them from the maps' own legends. No answer from you is needed.
+    points: []
     options: []
     links:
     - label: Łukom 1766
@@ -214,6 +227,7 @@ groups:
     text: The maps plan (docs/MAPS_SITE_PLAN.md) includes one interactive map page at /map/ showing the
       georeferenced old maps and the places together. It does not exist yet (no site/map.html), but the
       place coordinates it needs are now in the register. This is Claude's work.
+    points: []
     options: []
     links: []
     nc: The maps (the bulk batch of 2026-11-06)
@@ -232,6 +246,7 @@ groups:
       "a woman aged 110"); the Prussian register of about 1797 (houses and people for entries 140-303);
       and the 1789 hearth-tax sums (Kalisz Tab.21). A sentence per place citing the document alone would
       be written as the gazetteer''s enhancement pass (step 7). Waiting for your word.'
+    points: []
     options: []
     links:
     - label: ADWł 85
@@ -250,6 +265,7 @@ groups:
     text: Chodyła cites Wąsicki (1953) p. 165 for Kolonia Lisewo in 1804 (20 families, 99 people), but
       the edition's p. 165 of Wąsicki does not name Lisewo. Claude must find where Wąsicki actually says
       it before the sentence on Lisewska Kolonia goes onto its place page. No answer from you is needed.
+    points: []
     options: []
     links:
     - label: Wąsicki (1953)
@@ -272,6 +288,7 @@ groups:
       as the rule intends (a refactor that rewrites site texts and needs care). Rebuilds have meanwhile
       gone through the merged steps directly. Claude can do this at your word; tell Claude which remedy
       you prefer.'
+    points: []
     options:
     - Waive the files with a reason
     - Move the literals into the units
@@ -290,6 +307,7 @@ groups:
       ground not yet linked (Werner, Mielewczyk, Muszyńska, Mączak, Frost), then the rest. A document
       counts as relevant if it confirms, corrects, extends or dates what the passage says, in that order
       of value. Waits for your word.'
+    points: []
     options: []
     links:
     - label: Paciorkowski (1776)
@@ -317,6 +335,7 @@ groups:
       documents of different holdings: first the remaining chains the document summaries suggest, then
       sweeps entity by entity from the people and places index (the ones with fewest documents first),
       then the era essay read as a map of connections. No answer is needed until you decide to start them.'
+    points: []
     options: []
     links: []
     nc: ''
@@ -332,6 +351,7 @@ groups:
       Warsaw Evangelical-Augsburg consistory. Scans of the same file's other parishes' reports would help
       read the damaged passages, since the reports follow a common form (the plan's section 4, no. 2).
       They are not essential and none have been supplied; nothing to do until you can get them.
+    points: []
     options: []
     links:
     - label: AGAD 1/432/0/1/139
@@ -348,6 +368,7 @@ groups:
     text: On the redesigned Literature page each work is meant to show a thumbnail of its title page.
       You said you would supply the title pages that exist; until then no typeset tiles are shown instead.
       Nothing to do until you send them.
+    points: []
     options: []
     links: []
     nc: ''
@@ -364,6 +385,7 @@ groups:
       the "Court of Appeal" is the Superior Court of Justice at Berlin. Nr. 421 gives the cabinet order
       as 14 September 1796 in document 1 but "the 16th" in documents 4 and 5. Oe 1 Bü 14525, document
       14: the base is 199,463 Reichsthaler, not 186,943. Please rule on each.'
+    points: []
     options: []
     links:
     - label: Oe 1 Bü 9454
@@ -380,6 +402,7 @@ groups:
     text: The Russian land measures desiatin and sazhen, and the Latin land measure mansus (plural mansi),
       appear in documents and summaries but have no glossary entry yet. Claude will write them, checked
       against a reference work, with no answer needed from you.
+    points: []
     options: []
     links: []
     nc: The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)
@@ -392,6 +415,7 @@ groups:
     text: The English summaries were rewritten to the new house style on 2026-11-25, but the German ones
       were not. At your word they will be redone together in one German pass. Nothing to do until you
       give that word.
+    points: []
     options: []
     links: []
     nc: ''
@@ -403,36 +427,137 @@ groups:
   - id: t912-online-addresses
     title: Give the web addresses of the sources that are online
     kind: task
-    text: 'Every holding of the Polish state archives (Poznań, Łódź, AGAD) now has its address in Szukaj
-      w Archiwach, found by its reference on 2026-12-01; 30 of the 42 are catalogue entries without scans,
-      and the page says so. Still without an address: the holdings from the Geheimes Staatsarchiv (Berlin),
-      Neuenstein, the Diocesan Archive in Włocławek, the Ossolineum and the Kórnik Library, and the Skanoteka
-      volumes'' own addresses, where nine Konin and Kalisz court books can be seen. Send the addresses
-      you have, holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").'
+    text: Every holding of the Polish state archives (Poznań, Łódź, AGAD) has its address in Szukaj w
+      Archiwach since 2026-12-01. The holdings below still lack the address of a place where the source,
+      or at least its catalogue entry, can be seen. Send the addresses you have, holding by holding, and
+      Claude adds them (units/<slug>/unit.yml, "online:").
+    points:
+    - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 1414'
+    - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3067'
+    - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3132'
+    - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3570'
+    - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3705'
+    - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3709'
+    - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 421'
+    - 'Geheimes Staatsarchiv, Berlin: I. HA Rep. 162, Nr. 295'
+    - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12366'
+    - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12367'
+    - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III Nr. 12765'
+    - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14525'
+    - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14526'
+    - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 9454'
+    - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 U 199'
+    - 'Diocesan Archive, Włocławek: 85'
+    - 'Ossolineum, Wrocław: B. Ossol. rkp. 2289 II'
+    - 'Kórnik Library: Kodeks Dyplomatyczny Wielkopolski (each volume is in the Wielkopolska Biblioteka
+      Cyfrowa; the addresses of the volumes are wanted)'
+    - 'Skanoteka, the volume''s own address: 53/15/0/-/Kalisz Gr.424 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/15/0/-/Kalisz Gr.425 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.115 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.116 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.117 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.118 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.119 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.120 (has its Szukaj w Archiwach entry,
+      without scans)'
+    - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.121 (has its Szukaj w Archiwach entry,
+      without scans)'
     options: []
     links:
-    - label: app53150kaliszgr424
+    - label: I. HA GR, Rep. 7 C, Nr. 1414
+      href: /sources/ihagrrep7cnr1414/
+    - label: I. HA GR, Rep. 7 C, Nr. 3067
+      href: /sources/ihagrrep7cnr3067/
+    - label: I. HA GR, Rep. 7 C, Nr. 3132
+      href: /sources/ihagrrep7cnr3132/
+    - label: I. HA GR, Rep. 7 C, Nr. 3570
+      href: /sources/ihagrrep7cnr3570/
+    - label: I. HA GR, Rep. 7 C, Nr. 3705
+      href: /sources/ihagrrep7cnr3705/
+    - label: I. HA GR, Rep. 7 C, Nr. 3709
+      href: /sources/ihagrrep7cnr3709/
+    - label: I. HA GR, Rep. 7 C, Nr. 421
+      href: /sources/ihagrrep7cnr421/
+    - label: I. HA Rep. 162, Nr. 295
+      href: /sources/iharep162nr295/
+    - label: III. HA MdA, III. Nr. 12366
+      href: /sources/iiihamdaiiinr12366/
+    - label: III. HA MdA, III. Nr. 12367
+      href: /sources/iiihamdaiiinr12367/
+    - label: III. HA MdA, III Nr. 12765
+      href: /sources/iiihamdaiiinr12765/
+    - label: Oe 1 Bü 14525
+      href: /sources/oe1bu14525/
+    - label: Oe 1 Bü 14526
+      href: /sources/oe1bu14526/
+    - label: Oe 1 Bü 9454
+      href: /sources/oe1bu9454/
+    - label: Oe 1 U 199
+      href: /sources/oe1u199/
+    - label: '85'
+      href: /sources/adwl85/
+    - label: B. Ossol. rkp. 2289 II
+      href: /sources/ossol2289/
+    - label: Kodeks Dyplomatyczny Wielkopolski
+      href: /sources/kdw/
+    - label: 53/15/0/-/Kalisz Gr.424
       href: /sources/app53150kaliszgr424/
-    - label: app53150kaliszgr425
+    - label: 53/15/0/-/Kalisz Gr.425
       href: /sources/app53150kaliszgr425/
-    - label: app53170koningr115
+    - label: 53/17/0/-/Konin Gr.115
       href: /sources/app53170koningr115/
-    - label: app53170koningr116
+    - label: 53/17/0/-/Konin Gr.116
       href: /sources/app53170koningr116/
-    - label: app53170koningr117
+    - label: 53/17/0/-/Konin Gr.117
       href: /sources/app53170koningr117/
-    - label: app53170koningr118
+    - label: 53/17/0/-/Konin Gr.118
       href: /sources/app53170koningr118/
-    - label: app53170koningr119
+    - label: 53/17/0/-/Konin Gr.119
       href: /sources/app53170koningr119/
-    - label: app53170koningr120
+    - label: 53/17/0/-/Konin Gr.120
       href: /sources/app53170koningr120/
-    - label: app53170koningr121
+    - label: 53/17/0/-/Konin Gr.121
       href: /sources/app53170koningr121/
     nc: ''
     note: ''
     editor_note: ''
-    h: eae1fe8b
+    h: 202b71e7
+- name: The holdings (found 2026-12-01)
+  items:
+  - id: t953-teacher-contract-readings
+    title: 'The teacher''s contract of 1820: five places where the scan reads differently'
+    kind: question
+    text: 'Looking at the scan of 53/968/0/-/782 to see whether it is a copy, Claude found places where
+      your transcription, which you asked to keep as written, differs from it. They change the sense:
+      the teacher must leave the seed behind when he goes (the English has "carry"), and the present and
+      the child''s burial fee are one florin (or gulden) each, not "1 St.". Shall the text, the English,
+      the summaries and the page follow the scan?'
+    points:
+    - '"hiesige Schule anzunehmen" (the transcription has "auszunehmen")'
+    - '"an ihm einen gefallen tragen" (has "fragen")'
+    - '3: "beim Abzuge lassen" (has "lasten")'
+    - '6 and 8: "1 fl." (has "1 St.", twice)'
+    - 'There is no item 7: the copy goes from 6 to 8 (the transcription has an empty "7.", which you ruled
+      should stand)'
+    options:
+    - Yes, all five
+    - All but the empty 7
+    - Show me a spot sheet first
+    - Leave as it is
+    links:
+    - label: 53/968/0/-/782, the contract
+      href: /documents/app539680782/1/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 12a4cbbe
 - name: APP 53/968/0/-/669 - Breyer's notebooks
   items:
   - id: t925-add-the-bruntsch-list
@@ -447,6 +572,7 @@ groups:
       Dąbska in July 1807 (corroborating the January 1808 patrimonial court papers already noted in the
       Hohenlohe era). It is supporting detail rather than essential — worth adding if you want every trace
       of the 1807-1808 transition, or fine to leave out.'
+    points: []
     options:
     - Add the Honrichs 1808 entry
     - Leave the Honrichs 1808 entry out
@@ -469,6 +595,7 @@ groups:
       shows a picture of the lines around the word, the two readers'' readings and Claude''s: python pipeline/review/queries.py
       --unit adwl85 --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
       go into the text afterwards.'
+    points: []
     options: []
     links:
     - label: ADWł 85
@@ -485,6 +612,7 @@ groups:
     text: Split from t114 (Massow is settled). Four words from the sweep of Oe 1 Bü 9454 still need a
       check against the scans, chiefly letter 21's "an die Genuenſter Fürſt", where both readers read
       "Fürſt" but could not settle the word before it.
+    points: []
     options: []
     links:
     - label: Oe 1 Bü 9454
@@ -501,6 +629,7 @@ groups:
     text: Split from t117 (Orliny and Czarna Góra are settled). Augustynów's inhabitants are 358 in the
       gazetteer and 368 in the converted Słownik geograficzny text (t. XV, p. 51); checking the page image
       will settle which figure the print gives.
+    points: []
     options:
     - '358'
     - '368'
@@ -525,6 +654,7 @@ groups:
       macro events. Output a working ledger (docs/FINDINGS.md) giving each finding in 1-2 sentences, the
       exact documents that prove it, and where it belongs (era essay, person page, or connections.yml)
       for the editor to select for the era essays.'
+    points: []
     options: []
     links: []
     nc: ''
@@ -532,9 +662,9 @@ groups:
     editor_note: ''
     h: ccceb0de
 counts:
-  question: 1
+  question: 2
   decision: 2
   task: 8
   claude: 11
   waiting: 8
-total: 30
+total: 31

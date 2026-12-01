@@ -1,6 +1,6 @@
 ---
 unit: "app53170koningr136"
-title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1754"
+title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1754-1755"
 lang: en
 permalink: "/sources/app53170koningr136/"
 alt_url: "/de/quellen/app53170koningr136/"

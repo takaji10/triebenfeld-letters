@@ -2579,13 +2579,10 @@ completed").
 ## Szukaj w Archiwach against the edition (2026-12-01)
 
 Found when every Polish state-archive holding was looked up by its reference; nothing
-is changed on a page until you rule:
+was changed on a page before you ruled:
 
-- **53/968/0/-/782 (the teacher's contract of 1820) is a copy.** The archive's title ends
-  "Odpis" (copy) and dates the unit 1930, as it does the copies of -/801. The holding's
-  page speaks of the contract itself. The date and era stay as they are (a copy takes
-  those of what it copies), but the page should say it is a copy, if you agree.
-- **Konin Gr.136**: the archive dates the volume 1754-1755, the edition's title 1754.
+- Settled 2026-12-01 (the editor): the page of 53/968/0/-/782 says the contract is a later
+  copy; Konin Gr.136 is titled 1754-1755. Open: the readings of the copy (to-do t953).
 - **53/6/0/-/40**: the archive dates it 1722-1724, 1726-1728, 1766-1768 and 1777-1780;
   **53/6/0/-/46**: 1773-1775 and 1777. The edition's titles give the outer years only.
 - **53/968/0/-/716**: the archive's title is now "Łazińsk [woj. poznańskie][Emalienheim] -
