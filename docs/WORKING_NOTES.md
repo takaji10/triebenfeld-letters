@@ -6020,3 +6020,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   damaged here and repaired the same day. Write through Python with a quoted heredoc.
 - **The importer of to-do answers** counts answers to items already closed instead of refusing them
   and lists one only where it differs from the record; the page exports those apart.
+- **A hard hand is judged on strips, not pages** (2026-12-01, 53/6/0/-/17): two readers given whole
+  leaves agreed on 38 to 63 % and the entries were called unreadable; strips of three or four lines
+  at 1.5 times, read beside a published entry with the same formulas, read almost whole. And **a plan
+  for the editor is a to-do item with pictures**, not a paragraph in a holding's notes.

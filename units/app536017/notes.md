@@ -87,6 +87,17 @@ unique substantive spots:
    Trąbczyn; (e) 29 upper-middle: damages figure (*ad quorum/quos millia
    florenorum*).
 
+**The spot sheet (2026-12-01, to-do t949).** The plan above was nowhere the
+editor would see it, so the passages were cut from the scans and put on a
+sheet (`intake/reading_list.py`: fifteen rows, each with its picture, Claude's
+reading at high zoom and the sense). **The verdict of 28 November was too
+gloomy**: the readers had whole pages; on a strip of three or four lines, with
+the entry already published for the formulas, nearly every word reads, and
+several of the plan's readings were wrong: "anno presenti" and "certis vicinis
+suis" (not "proximo", "viris"), "detentionem" of the water, "jeszyeniny" (ash),
+"Exortis ... Controversiis", "tertium patruum", "Kurowo, Sethlyewo et
+Biskupicze", "quor" = "quatuor millia". Claude's, unconfirmed until answered.
+
 ## The re-reading (2026-10-07)
 
 `intake/corrections.py`: the three paragraphs replaced whole by a reading

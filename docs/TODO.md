@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-34 open: 3 question, 2 decision, 10 task, 11 claude, 8 waiting.
+35 open: 3 question, 2 decision, 11 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -33,6 +33,17 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       is not relevant to the boundary dispute and has not been transcribed. It is to be
       transcribed only for completeness, if you want the volume whole.
       Concerns: [Konin Gr.136](/sources/app53170koningr136/)
+
+- [ ] **The three further entries of 53/6/0/-/17: answer the spot sheet of fifteen passages** (`t949-konin-1589-reading-list`, task). You asked to be shown only the parts of the three untranscribed entries of 1589 (leaves
+      27v to 29) that carry information, without the court's formulas. They are fifteen
+      passages: the parties, the pond and the flooded land, the Polish words, the bounds
+      of the manor farm of Drzezgi, the sums. Each row of the spot sheet shows a picture
+      of the passage, Claude's reading of it and what it says: python
+      pipeline/review/queries.py --unit app536017 --sheet reading_list_2026-12-01.csv
+      --port 4111, then open http://127.0.0.1:4111/. At high zoom the hand reads far
+      better than the test of November suggested, so with your answers the three entries
+      can be added as documents.
+      Concerns: [APP 53/6/0/-/17](/sources/app536017/)
 
 ## The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv
 

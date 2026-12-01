@@ -52,6 +52,24 @@ items:
     label: Konin Gr.136
   nc: ''
   audit_note: ''
+- id: t949-konin-1589-reading-list
+  group: Prusimski-era court books, 1589-1788
+  title: 'The three further entries of 53/6/0/-/17: answer the spot sheet of fifteen passages'
+  kind: task
+  text: 'You asked to be shown only the parts of the three untranscribed entries of 1589 (leaves 27v to
+    29) that carry information, without the court''s formulas. They are fifteen passages: the parties,
+    the pond and the flooded land, the Polish words, the bounds of the manor farm of Drzezgi, the sums.
+    Each row of the spot sheet shows a picture of the passage, Claude''s reading of it and what it says:
+    python pipeline/review/queries.py --unit app536017 --sheet reading_list_2026-12-01.csv --port 4111,
+    then open http://127.0.0.1:4111/. At high zoom the hand reads far better than the test of November
+    suggested, so with your answers the three entries can be added as documents.'
+  options: []
+  links:
+  - type: unit
+    slug: app536017
+    label: APP 53/6/0/-/17
+  nc: ''
+  audit_note: ''
 - id: t017-supply-the-remaining-geheimes
   group: 'The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv'
   title: Supply the remaining Geheimes Staatsarchiv files
