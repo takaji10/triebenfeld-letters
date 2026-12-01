@@ -6079,3 +6079,6 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **The heredoc trap a fourth time**: a regex back-reference in a replacement written through Bash became a
   control character in a translation file, and `verify_site.py` passed because the failed Jekyll build had
   left the old site in place. A build that printed an error is not verified: read its line before the check's.
+- **"Castrum" of a place is its castle; the municipal court is only where the word means the court's seat**
+  (Pyzdry, the editor, 2026-12-01): the charters of 1324 and 1341 place a mill by the castrum, so the
+  English says "castle" (with "sub" below, "ultra" past). "Municipal court" stays for the sąd grodzki.
