@@ -37870,6 +37870,16 @@
   "context": "[^31]: A. K. von Holsche, op. cit., Bd. 2. Trzeba zauważyć, że L. Krug równolegle, w tym samym roku podawał w oparciu o tabele wasali, że wartość majątków ziemskich w Prusach Południowych wynosi 60 mln talarów, jednak uzupełniał to komentarzem, iż wartość tę uważa za znacznie zaniżoną, L. Krug, Betrachtungen, Bd. 1, s. 401-402, szczegółowy wykaz s. 422-428. Tabele wasali wg instrukcji z 1799 r. sporządzane być miały raz do roku i w listopadzie przesyłane do Generalnego Dyrektorium, zob. GStAPK Berlin-Dahlem, XIV HA, Rep. 181, Nr 10.615."
  },
  {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowo",
+  "work": "lukasiewicz1997",
+  "passage": "37",
+  "line": 15,
+  "context": "[^33]: Pamiętać trzeba, że donacje do 1806 r. zaliczane były formalnie do domen, ze względu na ich status dóbr gracjalnych, stąd po 1797 r. nadal tak znaczny był obszar domen, a jak wskazywał Wilhelm Klewitz, dochody państwa z domen nieustannie rosły. Wg L. Kruga, Betrachtungen, Bd. 1, s. 336-337. W Kamerze Poznańskiej majątki domenalne w 1804 r. stanowiły 6,125%, tj. 135 095 mórg magdeburskich ziem i 392 449 mórg lasów, w Kamerze Kaliskiej 10% (odpowiednio 92 260; 604 135); w Kamerze Warszawskiej 8,14% (tj. 102 145; 273 282); wg J. Topolskiego w II poł XVIII w. w Wielkopolsce 7% wsi należało do własności kościelnej i wielkiej własności ziemskiej a 4% do królewszczyzn, Dzieje Wielkopolski, t. 1, s. 847; A. Simsch ocenia obszar domen południowopruskich na 13%, s. 105-106; Majątków skonfiskowanych insurgentom w zaborze pruskim wg Janusza Iwaszkiewicza było tylko 11: Józefowi Wybickiemu skonfiskowano Manieczki, Boreczek, Esterpol; Antoniemu Nałęcz Prusińskiemu (starosta mieszczewski) — Pawłowo; Józefowi Niemojewskiemu (starosta śremski, gen. mjr województwa poznańskiego) — Borkowo i Ostrowo; Mniewskiemu — Polonisch, Wierzynin, Grabiewiec, Radoszewice; Ksaweremu Dąbrowskiemu — Wrząca, zob. J. Iwaszkiewicz, Wykaz dóbr ziemskich skonfiskowanych przez rządy zaborcze w latach 1773-1867, Warszawa 1929, s. 6, 19. Janina Muszyńska podaje jeszcze Antoniego Kruszyńskiego — generała majora ziemiańskiego województwa pomorskiego, właściciela Konopatu, zob. eadem, Uczestnicy insurekcji 1794 r. w zaborze pruskim, „Roczniki Historyczne” R. 13, 1937, s. 317-352."
+ },
+ {
   "kind": "person",
   "entity": "hoym",
   "display": "Hoym",
@@ -55230,6 +55240,16 @@
   "context": "Le palais de S. Luca cessa d’être à partir de mai 1795 le centre principal d’activité des Polonais de Venise, à la suite de déceptions qu’avait occasionnées aux « têtes brûlées » le ministre Lallement, qui avait emmenagé dans le Palazzo Rosso encore plus vaste que le précédent."
  },
  {
+  "kind": "person",
+  "entity": "jezierski",
+  "display": "Xaver Jezierski",
+  "surface": "Jezierski",
+  "work": "pachonski1973",
+  "passage": "247",
+  "line": 5,
+  "context": "Ainsi donc si beaucoup de Polonais quittèrent Venise pour Paris ou se dispersèrent dans d’autres villes italiennes, leur nombre ne fit qu’augmenter à Venise même. Parmi les quatrevingts inscrits sur les registres, on relève le nom de Thomas Wyssogierd, membre du gouvernement insurrectionnel de Lithuanie, Onufry Morski, castellan de Kamieniec, cinq Potocki, dont Georges, ancien ambassadeur en Suède, parmi les généraux: le général Xavier Jezierski, sept colonels et lieutenants-colonels etc. Mais Pierre Parandier déplorait la mésentente qui régnait parmi eux."
+ },
+ {
   "kind": "place",
   "entity": "paris",
   "display": "Paris",
@@ -55911,6 +55931,16 @@
  },
  {
   "kind": "place",
+  "entity": "smilowice",
+  "display": "Smiłowice",
+  "surface": "Śmiłowicach",
+  "work": "pachonski1982",
+  "passage": "582",
+  "line": 3,
+  "context": "Starannie wychowany, odziedziczył P. po stryju Pawle znaczny majątek z Kolnem i Prusinowem (ten sprzedał W. Żeromskiemu w r. 1766); najchętniej jednak przebywał w Śmiłowicach na Kujawach. Roczną intratę oceniał na 150000 złp. W r. 1764 podpisał akt elekcyjny (z woj. poznańskiego) jako Ostroróg-Prusimski. W r. 1769, już"
+ },
+ {
+  "kind": "place",
   "entity": "kolno",
   "display": "Kolno (Kulm)",
   "surface": "Kolnem",
@@ -56008,6 +56038,16 @@
   "passage": "583",
   "line": 11,
   "context": "Słown.Geogr.,(Nieszewice); Boniecki, (Dąmbscy); Uruski; Żychliński, VII;—Askenazy Sz., Napoleon a Polska, W.—Kr. 1918 I 222; Bonnefons"
+ },
+ {
+  "kind": "place",
+  "entity": "smilowice",
+  "display": "Smiłowice",
+  "surface": "Śmiłowicach",
+  "work": "pachonski1982",
+  "passage": "583",
+  "line": 1,
+  "context": "jako star. nieszczewicki, był we Wschowie na zjeździć urzędników woj. wielkopolskiego (15 V) i podpisał manifest z poparciem konfederacji barskiej i jej marszałka w Wielkopolsce Ignacego Malczewskiego. Posłował na sejm 1773—5 r. z ziemi wschowskiej; podpisał konfederację sejmową i wyznaczony został w skład delegacji do ułożenia traktatów z zaborcami. Sejm nadał mu ponadto star. nieszczewickie (Nieszewice lub Miszczewice) na Kujawach w emfiteutyczne posiadanie i wyznaczył kilka komisji do załatwiania sporów o dobra (m. in. o Trąbczyn, Chybów, Pawłów, Dzwonów, Berembusz-Sosnowiec?). Ponownie posłował P. na sejm 1778 r., tym razem z woj. brzesko-kujawskiego, i wyznaczony został na sędziego sejmowego. T. r. odznaczony został Orderem Św. Stanisława. W r. 1780 posłował na sejm z woj. poznańskiego. Po drugim rozbiorze prawie cały jego majątek znalazł się w zaborze pruskim. P. brał udział w konspiracji 1793/4 r., współdziałając z kaszt. Dionizym Mniewskim, swoim powinowatym. Był jednym z organizatorów powstania na Kujawach w r. 1794\\. U niego to w Śmiłowicach zebrana szlachta ogłosiła konfederację kujawską, przepędzając równocześnie garnizon pruski z Włocławka i zatapiając transport amunicji, kierowany Wisłą pod oblężoną Warszawę. P. mianowany został generałem majorem kujawskim. Prowadził walkę podjazdową z płk. Szekelym o Włocławek, Inowrocław; pod Rynaszewem powstańcy zostali pobici (14 IX)."
  },
  {
   "kind": "place",
@@ -61721,6 +61761,16 @@
  },
  {
   "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowa",
+  "work": "zychlinski1885",
+  "passage": "188",
+  "line": 7,
+  "context": "**Michalina** Prusimska Ostrorożanka (XIV pok.), dziedziczka Kolna, Kamionny i Trąmbczyna, która pmo voto poślubiła Józefa z Lubrańca hr. **Dąmbskiego**, wojewodzica brzesko-kujawskiego, syna Stanisława i Józefy Wesslowny, starościanki gołubskiéj; wnuka Antoniego Dąmbskiego, także wojewody brzesko-kujawskiego, i Antoniny księżniczki Lubomirskiéj, wojewodzianki sandomirskiéj (zob. Roczn. V str. 120); prawnuka wreszcie Wojciecha Dąmbskiego, marszałka nadwornego koronnego, i Adelaidy Cecylii księżniczki Radziwiłłówny, kanclerzanki w litewskiéj (zob. R. I str. 56—59; Roczn. IV tabl. II Radziwiłłów; Roczn. V str. 51.) — Po raz wtóry wyszła Michalina za mąż za hrabiego Stanisława **Miączyńskiego**, kapitana wojsk Napoleońskich i adjutanta księcia Józefa Poniatowskiego (zob. Roczn. I str. 187--189), dziedzica majętności Pawłowa w Poznańskiém. Temu wniosła w wianie majętność Trąmbczyńską, którą dziś dzierzy jéj wnuk, Władysław hrabia Miączyński."
+ },
+ {
+  "kind": "place",
   "entity": "trabczyn",
   "display": "Trąbczyn",
   "surface": "Trąmbczyna",
@@ -61774,6 +61824,16 @@
   "entity": "kamionno",
   "display": "Kamionna (Kaemen)",
   "surface": "Kamionny",
+  "work": "zychlinski1891",
+  "passage": "219",
+  "line": 1,
+  "context": "Hr. **Stanisław** Adam (XI pok.), *pułkownik b. wojsk polskich, adjutant księcia Józefa Poniatowskiego, kawaler krzyża Virtuti militari,* dziedzic Trąbczyna, Wieńca, Brzezia, Dobielewa, Jaronówka, Pawłowa, Dzwonowa, Kolna, Berenbusza i Kamionny, ur. dnia 24 grudnia 1780 r., zmarły w Berlinie dnia 22 kwietnia 1845 r. Ztąd jego zwłoki przewieziono do kaplicy grobowéj Miączyńskich w Trąbczynie i tu pochowano. Młodzieńcem wstąpił do szeregów wojsk napoleońskich do gwardyi W. Księcia Bergu i Kliwii, późniejszego króla obojga"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowa",
   "work": "zychlinski1891",
   "passage": "219",
   "line": 1,
@@ -61961,6 +62021,26 @@
  },
  {
   "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowie",
+  "work": "zychlinski1891",
+  "passage": "221",
+  "line": 3,
+  "context": "Małżeństwo żyło bardzo szczęśliwie, przebywając już to w dobrach Trąbczyńskich w Kaliskiém, już to w Pawłowie pod Kiszkowém w W. Ks. Poznańskiém, gdzie dotąd ręką Michaliny sadzone drzewa park tworzą wspaniały. Czterech synów opromieniało zachód życia walecznego napoleońskiego weterana. Zapadłszy na zdrowiu, udał się po radę lekarską do Berlina. Tu czując niknące siły, rozporządził majątkiem w ten sposób: najstarszemu, Aleksandrowi, przeznaczył klucz Pawłowski; drugiemu, Włodzimierzowi, przebywającemu podówczas na emigracyi, kapitały; trzeciemu, Mieczysławowi, dziedziczącemu już na Wieńcu w Królestwie Polskiém, oddał w formie sprzedaży klucz Trąbczyński i wieś Szetlewek w Kaliskiém; wreszcie najmłodszemu, Witoldowi, także w formie sprzedaży, dobra Brzezie z przyległościami w powiecie brzesko-kujawskim. — Wdowa po hr. Stanisławie zakończyła życie dnia 19 stycznia 1851 r. w dobrach swoich Trąbczynie i tamże pochowana obok męża. Ówczesny „Kuryer Warszawski“ (nr. 65 z dnia 9 marca) takie jéj poświęcił pośmiertne wspomnienie: „Ś. p. Michalina hr. Miączyńska, zacząwszy wiosnę życia swego za czasów świetnych na wielkim świecie, wykształcona bez zarozumienia, urodziwa bez próżności, miała prawo zamiłować w zgiełku świata, ktory ją jako ozdobę przyjmował; ale uczucie matki inną wskazało jéj drogę. Obrawszy sobie ciche ustronie na rodzinnéj ziemi, tam pędziła życie spokojne, oddana obowiązkom wzorowéj żony i wzorowéj matki. Po stracie męża ś. p. Miączyńska podwoiła swoje usiłowania, bo wzniosłe jéj serce wskazało jéj być matką i zastąpić zmarłego ojca. Oszczędna na własne wydatki, oszczędna na wszelkie przyjemności życia, hojną była w podaniu ręki cierpiącéj ludzkości, hojną w ratunku bliźniego. Wzorowa obywatelka, godna naśladowania opiekunka włościan, uprzejma sąsiadka i gospodyni domu, do ostatnich chwil życia wytrwała w zasadach i cnotach, jakie ją od młodości zdobiły.“"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowski",
+  "work": "zychlinski1891",
+  "passage": "221",
+  "line": 3,
+  "context": "Małżeństwo żyło bardzo szczęśliwie, przebywając już to w dobrach Trąbczyńskich w Kaliskiém, już to w Pawłowie pod Kiszkowém w W. Ks. Poznańskiém, gdzie dotąd ręką Michaliny sadzone drzewa park tworzą wspaniały. Czterech synów opromieniało zachód życia walecznego napoleońskiego weterana. Zapadłszy na zdrowiu, udał się po radę lekarską do Berlina. Tu czując niknące siły, rozporządził majątkiem w ten sposób: najstarszemu, Aleksandrowi, przeznaczył klucz Pawłowski; drugiemu, Włodzimierzowi, przebywającemu podówczas na emigracyi, kapitały; trzeciemu, Mieczysławowi, dziedziczącemu już na Wieńcu w Królestwie Polskiém, oddał w formie sprzedaży klucz Trąbczyński i wieś Szetlewek w Kaliskiém; wreszcie najmłodszemu, Witoldowi, także w formie sprzedaży, dobra Brzezie z przyległościami w powiecie brzesko-kujawskim. — Wdowa po hr. Stanisławie zakończyła życie dnia 19 stycznia 1851 r. w dobrach swoich Trąbczynie i tamże pochowana obok męża. Ówczesny „Kuryer Warszawski“ (nr. 65 z dnia 9 marca) takie jéj poświęcił pośmiertne wspomnienie: „Ś. p. Michalina hr. Miączyńska, zacząwszy wiosnę życia swego za czasów świetnych na wielkim świecie, wykształcona bez zarozumienia, urodziwa bez próżności, miała prawo zamiłować w zgiełku świata, ktory ją jako ozdobę przyjmował; ale uczucie matki inną wskazało jéj drogę. Obrawszy sobie ciche ustronie na rodzinnéj ziemi, tam pędziła życie spokojne, oddana obowiązkom wzorowéj żony i wzorowéj matki. Po stracie męża ś. p. Miączyńska podwoiła swoje usiłowania, bo wzniosłe jéj serce wskazało jéj być matką i zastąpić zmarłego ojca. Oszczędna na własne wydatki, oszczędna na wszelkie przyjemności życia, hojną była w podaniu ręki cierpiącéj ludzkości, hojną w ratunku bliźniego. Wzorowa obywatelka, godna naśladowania opiekunka włościan, uprzejma sąsiadka i gospodyni domu, do ostatnich chwil życia wytrwała w zasadach i cnotach, jakie ją od młodości zdobiły.“"
+ },
+ {
+  "kind": "place",
   "entity": "szetlewek",
   "display": "Szetlewek",
   "surface": "Szetlewek",
@@ -62008,6 +62088,36 @@
   "passage": "221",
   "line": 3,
   "context": "Małżeństwo żyło bardzo szczęśliwie, przebywając już to w dobrach Trąbczyńskich w Kaliskiém, już to w Pawłowie pod Kiszkowém w W. Ks. Poznańskiém, gdzie dotąd ręką Michaliny sadzone drzewa park tworzą wspaniały. Czterech synów opromieniało zachód życia walecznego napoleońskiego weterana. Zapadłszy na zdrowiu, udał się po radę lekarską do Berlina. Tu czując niknące siły, rozporządził majątkiem w ten sposób: najstarszemu, Aleksandrowi, przeznaczył klucz Pawłowski; drugiemu, Włodzimierzowi, przebywającemu podówczas na emigracyi, kapitały; trzeciemu, Mieczysławowi, dziedziczącemu już na Wieńcu w Królestwie Polskiém, oddał w formie sprzedaży klucz Trąbczyński i wieś Szetlewek w Kaliskiém; wreszcie najmłodszemu, Witoldowi, także w formie sprzedaży, dobra Brzezie z przyległościami w powiecie brzesko-kujawskim. — Wdowa po hr. Stanisławie zakończyła życie dnia 19 stycznia 1851 r. w dobrach swoich Trąbczynie i tamże pochowana obok męża. Ówczesny „Kuryer Warszawski“ (nr. 65 z dnia 9 marca) takie jéj poświęcił pośmiertne wspomnienie: „Ś. p. Michalina hr. Miączyńska, zacząwszy wiosnę życia swego za czasów świetnych na wielkim świecie, wykształcona bez zarozumienia, urodziwa bez próżności, miała prawo zamiłować w zgiełku świata, ktory ją jako ozdobę przyjmował; ale uczucie matki inną wskazało jéj drogę. Obrawszy sobie ciche ustronie na rodzinnéj ziemi, tam pędziła życie spokojne, oddana obowiązkom wzorowéj żony i wzorowéj matki. Po stracie męża ś. p. Miączyńska podwoiła swoje usiłowania, bo wzniosłe jéj serce wskazało jéj być matką i zastąpić zmarłego ojca. Oszczędna na własne wydatki, oszczędna na wszelkie przyjemności życia, hojną była w podaniu ręki cierpiącéj ludzkości, hojną w ratunku bliźniego. Wzorowa obywatelka, godna naśladowania opiekunka włościan, uprzejma sąsiadka i gospodyni domu, do ostatnich chwil życia wytrwała w zasadach i cnotach, jakie ją od młodości zdobiły.“"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowskiéj",
+  "work": "zychlinski1891",
+  "passage": "221",
+  "line": 5,
+  "context": "1\\. Hr. **Aleksander** (XII pok), *oficer z r. 1831, kawaler złotego krzyża Virtuti militari*, dziedzic majętności Pawłowskiéj pod Kiszkowem (8,500 m. m.), uznany w dziedzicznym tytule hrabiego S. I. R. przez rząd pruski reskryptem ministeryalnym z dnia 5 maja 1853 r., ur. dnia 9 stycznia 1810 r., młodzieńcem zaciągnął się do szeregów narodowych 1831 r. i jako podporucznik otrzymał za waleczność okazaną w różnych bitwach złoty krzyż *Virtuti militari* rozkazem naczelnego wodza z dnia 15 września t. r. Zmuszony opuścić kraj i udać się zagranicę, długo tułał się po Niemczech, Szwajcaryi i Francyi, aż nareszcie w r. 1844 otrzymał pozwolenie powrotu do W. Ks. Poznańskiego i osiadł w dziedzicznych dobrach Pawłowie. W r. 1847 zaślubił Bronisławę **Kalkstein** herbu"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowie",
+  "work": "zychlinski1891",
+  "passage": "221",
+  "line": 5,
+  "context": "1\\. Hr. **Aleksander** (XII pok), *oficer z r. 1831, kawaler złotego krzyża Virtuti militari*, dziedzic majętności Pawłowskiéj pod Kiszkowem (8,500 m. m.), uznany w dziedzicznym tytule hrabiego S. I. R. przez rząd pruski reskryptem ministeryalnym z dnia 5 maja 1853 r., ur. dnia 9 stycznia 1810 r., młodzieńcem zaciągnął się do szeregów narodowych 1831 r. i jako podporucznik otrzymał za waleczność okazaną w różnych bitwach złoty krzyż *Virtuti militari* rozkazem naczelnego wodza z dnia 15 września t. r. Zmuszony opuścić kraj i udać się zagranicę, długo tułał się po Niemczech, Szwajcaryi i Francyi, aż nareszcie w r. 1844 otrzymał pozwolenie powrotu do W. Ks. Poznańskiego i osiadł w dziedzicznych dobrach Pawłowie. W r. 1847 zaślubił Bronisławę **Kalkstein** herbu"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowie",
+  "work": "zychlinski1891",
+  "passage": "222",
+  "line": 1,
+  "context": "Koss, ur. dnia 21 marca 1825 r., córkę Ferdynanda i Pauliny Radzimińskiéj, wojewodzicówny gnieźnieńskiéj, z którą kontrakt ślubny zawarł dnia 16 listopada 1847 r. przed sądem w Wągrówcu, a którą przedwcześnie utracił dnia 15 sierpnia 1858 roku. Zgon ukochanéj żony tak boleśnie nań oddziałał, iż odtąd coraz bardziéj upadał na siłach. Tknięty paraliżem, przysposobiwszy się na śmierć z wielką pobożnością która go nigdy nieodstępowała w życiu, zasnął w pokoju, otoczony dziećmi, dnia 31 października 1869 r. w Pawłowie, pochowany w Trąbczynie. Z trojga jego dzieci poprzedziła go do grobu córka **Stanisława**, ur. 1848 r., zmarła 1860 r. Pozostało dwoje:"
  },
  {
   "kind": "place",
@@ -62081,6 +62191,26 @@
  },
  {
   "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowa",
+  "work": "zychlinski1891",
+  "passage": "222",
+  "line": 5,
+  "context": "Hr. **Władysław** [XIII pok.], ur. dnia 31 stycznia 1852 r., dziedzic po ojcu majętności Pawłowa, a po stryju Włodzimierzu klucza Trąbczyńskiego, *porucznik* rezerwy pułku gwardyi kirysyerów w Berlinie, przeszedłszy szkołę realną imienia Zofii w Berlinie i akademią rólniczą w Freibergu, obrał w posiadanie dobra Pawłowskie, które przed kilku laty sprzedał i przeprowadził się do Królestwa Polskiego. Od r. 1877 członek berlińskiego Towarzystwa ziemioznawstwa w Berlinie („Gesselschaft für Erdkunde“), daléj Towarzystwa Przyjaciół Nauk w Poznaniu, Stowarzyszeń heraldycznych „Herold“ w Berlinie i „Adler“ w Wiedniu, zaślubił dnia 7 sierpnia 1883 r. w kościele dworskim w Dreźnie Helenę **Potocką** herbu Piława, córkę Bolesława, pana na Będlewie, Dakowach, Wojnowicach i t. d., i ś. p. Heleny z hrabiów Kwileckich. Świadkami ślubnymi byli: książę Ordynat Antoni Sułkowski na Rydzynie, Franciszek hr. Kwilecki, Gustaw Potworowski i Maksymilian hr. Mielżyński. — Z tego małżeństwa:"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowskie",
+  "work": "zychlinski1891",
+  "passage": "222",
+  "line": 5,
+  "context": "Hr. **Władysław** [XIII pok.], ur. dnia 31 stycznia 1852 r., dziedzic po ojcu majętności Pawłowa, a po stryju Włodzimierzu klucza Trąbczyńskiego, *porucznik* rezerwy pułku gwardyi kirysyerów w Berlinie, przeszedłszy szkołę realną imienia Zofii w Berlinie i akademią rólniczą w Freibergu, obrał w posiadanie dobra Pawłowskie, które przed kilku laty sprzedał i przeprowadził się do Królestwa Polskiego. Od r. 1877 członek berlińskiego Towarzystwa ziemioznawstwa w Berlinie („Gesselschaft für Erdkunde“), daléj Towarzystwa Przyjaciół Nauk w Poznaniu, Stowarzyszeń heraldycznych „Herold“ w Berlinie i „Adler“ w Wiedniu, zaślubił dnia 7 sierpnia 1883 r. w kościele dworskim w Dreźnie Helenę **Potocką** herbu Piława, córkę Bolesława, pana na Będlewie, Dakowach, Wojnowicach i t. d., i ś. p. Heleny z hrabiów Kwileckich. Świadkami ślubnymi byli: książę Ordynat Antoni Sułkowski na Rydzynie, Franciszek hr. Kwilecki, Gustaw Potworowski i Maksymilian hr. Mielżyński. — Z tego małżeństwa:"
+ },
+ {
+  "kind": "place",
   "entity": "trabczyn",
   "display": "Trąbczyn",
   "surface": "Trąbczyńskiego",
@@ -62088,6 +62218,16 @@
   "passage": "222",
   "line": 5,
   "context": "Hr. **Władysław** [XIII pok.], ur. dnia 31 stycznia 1852 r., dziedzic po ojcu majętności Pawłowa, a po stryju Włodzimierzu klucza Trąbczyńskiego, *porucznik* rezerwy pułku gwardyi kirysyerów w Berlinie, przeszedłszy szkołę realną imienia Zofii w Berlinie i akademią rólniczą w Freibergu, obrał w posiadanie dobra Pawłowskie, które przed kilku laty sprzedał i przeprowadził się do Królestwa Polskiego. Od r. 1877 członek berlińskiego Towarzystwa ziemioznawstwa w Berlinie („Gesselschaft für Erdkunde“), daléj Towarzystwa Przyjaciół Nauk w Poznaniu, Stowarzyszeń heraldycznych „Herold“ w Berlinie i „Adler“ w Wiedniu, zaślubił dnia 7 sierpnia 1883 r. w kościele dworskim w Dreźnie Helenę **Potocką** herbu Piława, córkę Bolesława, pana na Będlewie, Dakowach, Wojnowicach i t. d., i ś. p. Heleny z hrabiów Kwileckich. Świadkami ślubnymi byli: książę Ordynat Antoni Sułkowski na Rydzynie, Franciszek hr. Kwilecki, Gustaw Potworowski i Maksymilian hr. Mielżyński. — Z tego małżeństwa:"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowie",
+  "work": "zychlinski1891",
+  "passage": "222",
+  "line": 9,
+  "context": "Hr. **Alfred** Marya Franciszek Aleksander Feliks [XIV pok.], ur. dnia 9 grudnia 1885 roku w Pawłowie [zob. niż. tablicę wywodową hr. Alfreda z 32 pokoleń po mieczu i po kądzieli]."
  },
  {
   "kind": "place",
@@ -62128,6 +62268,16 @@
   "passage": "222",
   "line": 15,
   "context": "„S. p. Włodzimierz, syn możnéj i znanéj w całym kraju rodziny, nie brał wprawdzie głośniejszego udziału w życiu publicznem, ale jako obywatel rzadkiéj prawości charakteru, wytrwałéj i sumiennéj pracy, oraz wielkiéj miłości ziemi ojczystéj i jéj tradycyi, wskazywany był wszędzie jako wzór młodszym pokoleniom. Wychowany bardzo starannie w domu rodzicielskim i w słynnym wówczas zakładzie Pijarów w Żoliborzu, już w 17 roku życia podążył do Krakowa, by na wszechnicy jagiellońskiéj dokończyć nauk. Wypadki z r. 1830 przerwały bieg dalszych studyów i skazały hr. Włodzimierza wraz z starszym bratem, hr. Aleksandrem, na długoletni pobyt za granicą. Gdy mu nareszcie powrót do zagrody ojczystéj został dozwolony, hr. Włodzimierz, objąwszy dziedziczne dobra Trąbczyn w Konińskiém, oddał się z nadzwyczajną gorliwością pielęgnowaniu tego kawałka"
+ },
+ {
+  "kind": "place",
+  "entity": "pawlow",
+  "display": "Pawłów",
+  "surface": "Pawłowo",
+  "work": "zychlinski1891",
+  "passage": "223",
+  "line": 3,
+  "context": "„Niemniéj gorąco był przywiązanym do rodziny. Gdy śmierć ś. p. hr. Aleksandra Miączyńskiego osierociła dwoje jego dziatek, hr. Włodzimierz całą duszą pokochał obie sieroty i odtąd jedynym celem jego życia było jak najświetniejszą obydwom zgotować przyszłość. Przedwczesny, w kwiecie młodości i wdzięku zgon synowicy, ś. p. Wandy z Miączyńskich Gustawowéj Potworowskiéj, ciężką zadał ranę jego sercu. Tém większém staraniem otoczył pozostałego synowca, którego swym spadkobiercem wcześnie naznaczył. Jako opiekun administrował aż do pełnoletności hr. Władysława Miączyńskiego, jego majątek, Pawłowo, i klucz ten we wzorowym porządku mu oddał."
  },
  {
   "kind": "place",

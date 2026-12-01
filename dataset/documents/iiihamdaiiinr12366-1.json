@@ -1860,6 +1860,17 @@
    "doc_line": 13
   },
   {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowo",
+   "page": 3,
+   "page_id": "0004_a1",
+   "scan": "III_HA_MdA_III_Nr_12366_0004_a1-L1_03.jpg",
+   "line": 21,
+   "doc_line": 14
+  },
+  {
    "entity": "kalisz",
    "display": "Kalisz (Kalisch)",
    "kind": "place",
@@ -1981,6 +1992,17 @@
    "doc_line": 22
   },
   {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowo",
+   "page": 4,
+   "page_id": "0005_a2",
+   "scan": "III_HA_MdA_III_Nr_12366_0005_a2-L1_04.jpg",
+   "line": 32,
+   "doc_line": 24
+  },
+  {
    "entity": "warschau",
    "display": "Warszawa (Warschau)",
    "kind": "place",
@@ -1990,6 +2012,17 @@
    "scan": "III_HA_MdA_III_Nr_12366_0006_a1-L1_05.jpg",
    "line": 39,
    "doc_line": 30
+  },
+  {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowo",
+   "page": 5,
+   "page_id": "0006_a1",
+   "scan": "III_HA_MdA_III_Nr_12366_0006_a1-L1_05.jpg",
+   "line": 40,
+   "doc_line": 31
   },
   {
    "entity": "warschau",
@@ -2029,6 +2062,17 @@
    "display": "Kolno (Kulm)",
    "kind": "place",
    "surface": "Kolno",
+   "page": 6,
+   "page_id": "0006_a2",
+   "scan": "III_HA_MdA_III_Nr_12366_0006_a2-L1_06.jpg",
+   "line": 47,
+   "doc_line": 37
+  },
+  {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowo",
    "page": 6,
    "page_id": "0006_a2",
    "scan": "III_HA_MdA_III_Nr_12366_0006_a2-L1_06.jpg",
@@ -2089,6 +2133,17 @@
    "scan": "III_HA_MdA_III_Nr_12366_0007_a1-L1_07.jpg",
    "line": 53,
    "doc_line": 42
+  },
+  {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowo",
+   "page": 8,
+   "page_id": "0007_a2",
+   "scan": "III_HA_MdA_III_Nr_12366_0007_a2-L1_08.jpg",
+   "line": 60,
+   "doc_line": 48
   },
   {
    "entity": "warschau",

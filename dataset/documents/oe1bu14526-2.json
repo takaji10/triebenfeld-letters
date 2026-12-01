@@ -468,7 +468,18 @@
   },
   {
    "entity": "weigel",
-   "display": "Weigel",
+   "display": "Carl Ferdinand Weigel",
+   "kind": "person",
+   "surface": "Weigel",
+   "page": 9,
+   "page_id": "0007_a2",
+   "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+   "line": 297,
+   "doc_line": 248
+  },
+  {
+   "entity": "weigel-carl-gottlieb",
+   "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface": "Weigel",
    "page": 9,
@@ -479,7 +490,18 @@
   },
   {
    "entity": "weigel",
-   "display": "Weigel",
+   "display": "Carl Ferdinand Weigel",
+   "kind": "person",
+   "surface": "Weigel",
+   "page": 9,
+   "page_id": "0007_a2",
+   "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+   "line": 301,
+   "doc_line": 252
+  },
+  {
+   "entity": "weigel-carl-gottlieb",
+   "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface": "Weigel",
    "page": 9,
@@ -501,7 +523,18 @@
   },
   {
    "entity": "weigel",
-   "display": "Weigel",
+   "display": "Carl Ferdinand Weigel",
+   "kind": "person",
+   "surface": "Weigel",
+   "page": 9,
+   "page_id": "0007_a2",
+   "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+   "line": 311,
+   "doc_line": 262
+  },
+  {
+   "entity": "weigel-carl-gottlieb",
+   "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface": "Weigel",
    "page": 9,
@@ -512,7 +545,18 @@
   },
   {
    "entity": "weigel",
-   "display": "Weigel",
+   "display": "Carl Ferdinand Weigel",
+   "kind": "person",
+   "surface": "Weigel",
+   "page": 9,
+   "page_id": "0007_a2",
+   "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+   "line": 314,
+   "doc_line": 265
+  },
+  {
+   "entity": "weigel-carl-gottlieb",
+   "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface": "Weigel",
    "page": 9,
@@ -523,7 +567,18 @@
   },
   {
    "entity": "weigel",
-   "display": "Weigel",
+   "display": "Carl Ferdinand Weigel",
+   "kind": "person",
+   "surface": "Weigel",
+   "page": 9,
+   "page_id": "0007_a2",
+   "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+   "line": 316,
+   "doc_line": 267
+  },
+  {
+   "entity": "weigel-carl-gottlieb",
+   "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface": "Weigel",
    "page": 9,
@@ -545,7 +600,18 @@
   },
   {
    "entity": "weigel",
-   "display": "Weigel",
+   "display": "Carl Ferdinand Weigel",
+   "kind": "person",
+   "surface": "Weigel",
+   "page": 10,
+   "page_id": "0008_a1",
+   "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+   "line": 323,
+   "doc_line": 273
+  },
+  {
+   "entity": "weigel-carl-gottlieb",
+   "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface": "Weigel",
    "page": 10,
@@ -556,7 +622,18 @@
   },
   {
    "entity": "weigel",
-   "display": "Weigel",
+   "display": "Carl Ferdinand Weigel",
+   "kind": "person",
+   "surface": "Weigel",
+   "page": 10,
+   "page_id": "0008_a1",
+   "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+   "line": 324,
+   "doc_line": 274
+  },
+  {
+   "entity": "weigel-carl-gottlieb",
+   "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface": "Weigel",
    "page": 10,
@@ -776,7 +853,7 @@
    "page": 8
   },
   {
-   "entity": "",
+   "entity": "weigel",
    "display": "Carl Ferdinand Weigel",
    "kind": "person",
    "surface_de": "Carl Ferdinand Weigel",
@@ -800,7 +877,7 @@
    "page": 9
   },
   {
-   "entity": "",
+   "entity": "weigel-carl-gottlieb",
    "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface_de": "Carl Gottlieb Weigel",
@@ -816,7 +893,7 @@
    "page": 10
   },
   {
-   "entity": "",
+   "entity": "weigel-carl-gottlieb",
    "display": "Carl Gottlieb Weigel",
    "kind": "person",
    "surface_de": "Carl Gottlieb Weigel",
@@ -824,7 +901,7 @@
    "page": 10
   },
   {
-   "entity": "",
+   "entity": "weigel",
    "display": "Carl Ferdinand Weigel",
    "kind": "person",
    "surface_de": "Carl Ferdinand Weigel",

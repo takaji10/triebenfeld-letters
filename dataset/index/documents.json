@@ -159,7 +159,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 0,
-  "places_named": 1,
+  "places_named": 2,
   "estates": [
    "imielno"
   ],
@@ -3677,7 +3677,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
-  "places_named": 18,
+  "places_named": 19,
   "estates": [
    "trabczyn",
    "lukomia",
@@ -6498,7 +6498,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
-  "places_named": 23,
+  "places_named": 24,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -6774,7 +6774,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 1,
-  "places_named": 10,
+  "places_named": 11,
   "estates": [
    "trabczyn",
    "lukomia"
@@ -7087,7 +7087,7 @@
   "has_damage": true,
   "rough_transcription": false,
   "mentions": 4,
-  "places_named": 18,
+  "places_named": 19,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -7228,7 +7228,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
-  "places_named": 11,
+  "places_named": 12,
   "estates": [
    "kamionno",
    "trabczyn",
@@ -7378,7 +7378,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
-  "places_named": 14,
+  "places_named": 15,
   "estates": [
    "kamionno",
    "kolno",
@@ -13138,7 +13138,7 @@
   "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 7,
+  "mentions": 8,
   "places_named": 3,
   "estates": [
    "witow"
@@ -13278,7 +13278,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
-  "places_named": 7,
+  "places_named": 9,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -20815,7 +20815,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
-  "places_named": 4,
+  "places_named": 5,
   "estates": [
    "trabczyn",
    "kamionno"
@@ -31777,7 +31777,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 13,
-  "places_named": 12,
+  "places_named": 13,
   "estates": [
    "trabczyn",
    "kamionno"
@@ -32134,7 +32134,7 @@
   "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 8,
+  "mentions": 9,
   "places_named": 6,
   "estates": [
    "trabczyn"
@@ -32251,7 +32251,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
-  "places_named": 5,
+  "places_named": 6,
   "estates": [
    "trabczyn"
   ],

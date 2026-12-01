@@ -226,7 +226,7 @@ Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text)
 
 - t. XI, p. 8 - Olchowo
 - t. XV, p. 8 - Adamierz
-- t. XIV, p. 16 - Kolonia Wrąbczyn, Wrąbczyn
+- t. XIV, p. 16 - Czarna Góra, Kolonia Wrąbczyn, Wrąbczyn
 - t. XV, p. 51, sub 2 - Augustynów
 - t. XIV, p. 98 - Wymysłów
 - "Pietrzyków", p. 119 - Wrąbczynkowskie Holendry
@@ -255,6 +255,7 @@ Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text)
 - t. IV, p. 484 - Koszelewska Łąka
 - t. XIV, p. 516 - Zbiersk Kolonia
 - t. XVI, p. 530 - Pyzdry
+- t. VII, p. 587 - Orlina Duża
 - "Siergiejewo", p. 588 - Wincentowo
 - t. XII, p. 623 - Tumidaj
 - t. XVI, p. 653 - Tarszewo

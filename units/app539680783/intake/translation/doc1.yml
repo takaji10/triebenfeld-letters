@@ -51,7 +51,10 @@ pages:
     Zelmer, widow of Daniel Zelmer, as mother and natural guardian of her minor children Karolina, Krystyna,
     Julja, Krystjan and August, left by the said Daniel Zelmer. 79. Bogusław Kuhn — all residing in the
     Staro-Łazińska colony. 80. Jan Kłodziński, residing in the same colony.'
-  names: []
+  names:
+  - de: Celmer
+    en: Zelmer
+    kind: person
   numbers: []
   flagged: []
 - page: 2
@@ -127,7 +130,10 @@ pages:
     Paweł Prusimski of Kolno and his wife Katarzyna Prusimska, née Rozdrażewska, heirs of the Trąbczyn
     estate, in the year 1746 granted the Hollanders on the lands of the Trąbczyn estate a privilege settling
     their mutual relations, in which they said among other things:'
-  names: []
+  names:
+  - de: Celmer
+    en: Zelmer
+    kind: person
   numbers: []
   flagged: []
 - page: 3

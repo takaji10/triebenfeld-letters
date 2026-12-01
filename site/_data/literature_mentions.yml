@@ -1339,6 +1339,13 @@ person:
     - key: '326'
       en: p. 326
       de: S. 326
+  jezierski:
+  - work: pachonski1973
+    cite: Pachoński (1973)
+    pages:
+    - key: '247'
+      en: p. 247
+      de: S. 247
   kircheisen:
   - work: ostensacken2001
     cite: Kraus (2001)

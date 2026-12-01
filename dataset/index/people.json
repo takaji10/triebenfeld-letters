@@ -21226,1893 +21226,6 @@
   ]
  },
  {
-  "entity": "weigel",
-  "display": "Weigel",
-  "count": 202,
-  "documents": [
-   "agad118501169-1",
-   "app539680783-1",
-   "iiihamdaiiinr12366-4",
-   "iiihamdaiiinr12367-1",
-   "iiihamdaiiinr12367-10",
-   "iiihamdaiiinr12367-2",
-   "iiihamdaiiinr12367-3",
-   "iiihamdaiiinr12367-4",
-   "iiihamdaiiinr12367-5",
-   "iiihamdaiiinr12367-8",
-   "iiihamdaiiinr12367-9",
-   "oe1bu14526-2",
-   "oe1bu9454-102",
-   "oe1bu9454-117",
-   "oe1bu9454-136",
-   "oe1bu9454-169",
-   "oe1bu9454-17",
-   "oe1bu9454-173",
-   "oe1bu9454-177",
-   "oe1bu9454-179a",
-   "oe1bu9454-186",
-   "oe1bu9454-187",
-   "oe1bu9454-188",
-   "oe1bu9454-192",
-   "oe1bu9454-194",
-   "oe1bu9454-198",
-   "oe1bu9454-200",
-   "oe1bu9454-201",
-   "oe1bu9454-202",
-   "oe1bu9454-203",
-   "oe1bu9454-204",
-   "oe1bu9454-205",
-   "oe1bu9454-213",
-   "oe1bu9454-214",
-   "oe1bu9454-216",
-   "oe1bu9454-218",
-   "oe1bu9454-219",
-   "oe1bu9454-220",
-   "oe1bu9454-221",
-   "oe1bu9454-222",
-   "oe1bu9454-223",
-   "oe1bu9454-224",
-   "oe1bu9454-226",
-   "oe1bu9454-227",
-   "oe1bu9454-231",
-   "oe1bu9454-233",
-   "oe1bu9454-234",
-   "oe1bu9454-235",
-   "oe1bu9454-236",
-   "oe1bu9454-238",
-   "oe1bu9454-24",
-   "oe1bu9454-25",
-   "oe1bu9454-264",
-   "oe1bu9454-284",
-   "oe1bu9454-285",
-   "oe1bu9454-286",
-   "oe1bu9454-303",
-   "oe1bu9454-54",
-   "oe1bu9454-64",
-   "oe1bu9454-73"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-102",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0212_a2",
-    "scan": "Oe_1_Bu_9454_0212_a2-L102_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-102",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0212_a2",
-    "scan": "Oe_1_Bu_9454_0212_a2-L102_03.jpg",
-    "line": 8066,
-    "doc_line": 54
-   },
-   {
-    "uid": "oe1bu14526-2",
-    "surface": "Weigel",
-    "page": 9,
-    "page_id": "0007_a2",
-    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
-    "line": 297,
-    "doc_line": 248
-   },
-   {
-    "uid": "oe1bu14526-2",
-    "surface": "Weigel",
-    "page": 9,
-    "page_id": "0007_a2",
-    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
-    "line": 301,
-    "doc_line": 252
-   },
-   {
-    "uid": "oe1bu14526-2",
-    "surface": "Weigel",
-    "page": 9,
-    "page_id": "0007_a2",
-    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
-    "line": 311,
-    "doc_line": 262
-   },
-   {
-    "uid": "oe1bu14526-2",
-    "surface": "Weigel",
-    "page": 9,
-    "page_id": "0007_a2",
-    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
-    "line": 314,
-    "doc_line": 265
-   },
-   {
-    "uid": "oe1bu14526-2",
-    "surface": "Weigel",
-    "page": 9,
-    "page_id": "0007_a2",
-    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
-    "line": 316,
-    "doc_line": 267
-   },
-   {
-    "uid": "oe1bu14526-2",
-    "surface": "Weigel",
-    "page": 10,
-    "page_id": "0008_a1",
-    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
-    "line": 323,
-    "doc_line": 273
-   },
-   {
-    "uid": "oe1bu14526-2",
-    "surface": "Weigel",
-    "page": 10,
-    "page_id": "0008_a1",
-    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
-    "line": 324,
-    "doc_line": 274
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0234_a",
-    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0235_a2",
-    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0234_a",
-    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
-    "line": 8858,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0234_a",
-    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
-    "line": 8861,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0234_a",
-    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
-    "line": 8868,
-    "doc_line": 14
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0235_a2",
-    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
-    "line": 8907,
-    "doc_line": 51
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0235_a2",
-    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
-    "line": 8918,
-    "doc_line": 62
-   },
-   {
-    "uid": "oe1bu9454-117",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0235_a2",
-    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
-    "line": 8922,
-    "doc_line": 66
-   },
-   {
-    "uid": "oe1bu9454-136",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0263_a2",
-    "scan": "Oe_1_Bu_9454_0263_a2-L136_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-136",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0263_a2",
-    "scan": "Oe_1_Bu_9454_0263_a2-L136_03.jpg",
-    "line": 9896,
-    "doc_line": 55
-   },
-   {
-    "uid": "oe1bu9454-169",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0317_b",
-    "scan": "Oe_1_Bu_9454_0317_b-L169_01.jpg",
-    "line": 12016,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-173",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0323_b",
-    "scan": "Oe_1_Bu_9454_0323_b-L173_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-173",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0323_b",
-    "scan": "Oe_1_Bu_9454_0323_b-L173_01.jpg",
-    "line": 12249,
-    "doc_line": 17
-   },
-   {
-    "uid": "oe1bu9454-177",
-    "surface": "Weigel",
-    "page": 5,
-    "page_id": "0333_a1",
-    "scan": "Oe_1_Bu_9454_0333_a1-L177_05.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-177",
-    "surface": "Weigel",
-    "page": 5,
-    "page_id": "0333_a1",
-    "scan": "Oe_1_Bu_9454_0333_a1-L177_05.jpg",
-    "line": 12609,
-    "doc_line": 116
-   },
-   {
-    "uid": "oe1bu9454-179a",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0341_a2",
-    "scan": "Oe_1_Bu_9454_0341_a2-L179a_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-179a",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0341_a2",
-    "scan": "Oe_1_Bu_9454_0341_a2-L179a_02.jpg",
-    "line": 12941,
-    "doc_line": 38
-   },
-   {
-    "uid": "oe1bu9454-187",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0352_b",
-    "scan": "Oe_1_Bu_9454_0352_b-L187_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-187",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0353_a1",
-    "scan": "Oe_1_Bu_9454_0353_a1-L187_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-187",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0352_b",
-    "scan": "Oe_1_Bu_9454_0352_b-L187_01.jpg",
-    "line": 13326,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-187",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0353_a1",
-    "scan": "Oe_1_Bu_9454_0353_a1-L187_02.jpg",
-    "line": 13349,
-    "doc_line": 31
-   },
-   {
-    "uid": "oe1bu9454-188",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0354_b",
-    "scan": "Oe_1_Bu_9454_0354_b-L188_01.jpg",
-    "line": 13395,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu9454-192",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0367_b",
-    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-192",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0367_b",
-    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
-    "line": 13940,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu9454-192",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0367_b",
-    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
-    "line": 13941,
-    "doc_line": 19
-   },
-   {
-    "uid": "oe1bu9454-192",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0367_b",
-    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
-    "line": 13943,
-    "doc_line": 21
-   },
-   {
-    "uid": "oe1bu9454-24",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0042_a2",
-    "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-24",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0042_a2",
-    "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
-    "line": 1667,
-    "doc_line": 94
-   },
-   {
-    "uid": "oe1bu9454-25",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0043_b",
-    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
-    "line": 1693,
-    "doc_line": 11
-   },
-   {
-    "uid": "oe1bu9454-25",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0043_b",
-    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
-    "line": 1702,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-25",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0043_b",
-    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
-    "line": 1705,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-54",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0103_a1",
-    "scan": "Oe_1_Bu_9454_0103_a1-L54_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-54",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0103_a1",
-    "scan": "Oe_1_Bu_9454_0103_a1-L54_02.jpg",
-    "line": 4040,
-    "doc_line": 51
-   },
-   {
-    "uid": "oe1bu9454-64",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0121_a2",
-    "scan": "Oe_1_Bu_9454_0121_a2-L64_02.jpg",
-    "line": 4928,
-    "doc_line": 57
-   },
-   {
-    "uid": "oe1bu9454-64",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0122_a1",
-    "scan": "Oe_1_Bu_9454_0122_a1-L64_03.jpg",
-    "line": 4951,
-    "doc_line": 79
-   },
-   {
-    "uid": "oe1bu9454-64",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0122_a1",
-    "scan": "Oe_1_Bu_9454_0122_a1-L64_03.jpg",
-    "line": 4969,
-    "doc_line": 97
-   },
-   {
-    "uid": "oe1bu9454-64",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0122_a1",
-    "scan": "Oe_1_Bu_9454_0122_a1-L64_03.jpg",
-    "line": 4976,
-    "doc_line": 104
-   },
-   {
-    "uid": "oe1bu9454-194",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0370_a2",
-    "scan": "Oe_1_Bu_9454_0370_a2-L194_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-194",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0370_a2",
-    "scan": "Oe_1_Bu_9454_0370_a2-L194_01.jpg",
-    "line": 14060,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-198",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0376_b",
-    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
-    "line": 14276,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu9454-198",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0376_b",
-    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
-    "line": 14278,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-203",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_b",
-    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-203",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_b",
-    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
-    "line": 14515,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-203",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_b",
-    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
-    "line": 14519,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-203",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0382_a2",
-    "scan": "Oe_1_Bu_9454_0382_a2-L203_02.jpg",
-    "line": 14555,
-    "doc_line": 44
-   },
-   {
-    "uid": "oe1bu9454-200",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0379_a",
-    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-200",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0380_a1",
-    "scan": "Oe_1_Bu_9454_0380_a1-L200_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-200",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0379_a",
-    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
-    "line": 14403,
-    "doc_line": 19
-   },
-   {
-    "uid": "oe1bu9454-200",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0379_a",
-    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
-    "line": 14404,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-200",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0380_a1",
-    "scan": "Oe_1_Bu_9454_0380_a1-L200_02.jpg",
-    "line": 14410,
-    "doc_line": 25
-   },
-   {
-    "uid": "oe1bu9454-186",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0352_a1",
-    "scan": "Oe_1_Bu_9454_0352_a1-L186_01.jpg",
-    "line": 13301,
-    "doc_line": 3
-   },
-   {
-    "uid": "oe1bu9454-201",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0380_a2",
-    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-201",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0380_a2",
-    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
-    "line": 14443,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-201",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0380_a2",
-    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
-    "line": 14454,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14475,
-    "doc_line": 3
-   },
-   {
-    "uid": "oe1bu9454-204",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0384_a",
-    "scan": "Oe_1_Bu_9454_0384_a-L204_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-204",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0384_a",
-    "scan": "Oe_1_Bu_9454_0384_a-L204_01.jpg",
-    "line": 14585,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-204",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0384_a",
-    "scan": "Oe_1_Bu_9454_0384_a-L204_01.jpg",
-    "line": 14587,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-205",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0385_a",
-    "scan": "Oe_1_Bu_9454_0385_a-L205_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-205",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0385_a",
-    "scan": "Oe_1_Bu_9454_0385_a-L205_01.jpg",
-    "line": 14626,
-    "doc_line": 14
-   },
-   {
-    "uid": "oe1bu9454-213",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0397_b",
-    "scan": "Oe_1_Bu_9454_0397_b-L213_01.jpg",
-    "line": 15104,
-    "doc_line": 16
-   },
-   {
-    "uid": "oe1bu9454-214",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0399_b",
-    "scan": "Oe_1_Bu_9454_0399_b-L214_01.jpg",
-    "line": 15236,
-    "doc_line": 19
-   },
-   {
-    "uid": "oe1bu9454-216",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0405_b",
-    "scan": "Oe_1_Bu_9454_0405_b-L216_01.jpg",
-    "line": 15621,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-218",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0409_b",
-    "scan": "Oe_1_Bu_9454_0409_b-L218_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-218",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0410_a1",
-    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-218",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0409_b",
-    "scan": "Oe_1_Bu_9454_0409_b-L218_01.jpg",
-    "line": 15774,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-218",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0410_a1",
-    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
-    "line": 15786,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-218",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0410_a1",
-    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
-    "line": 15788,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-218",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0410_a1",
-    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
-    "line": 15791,
-    "doc_line": 29
-   },
-   {
-    "uid": "oe1bu9454-219",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0411_b",
-    "scan": "Oe_1_Bu_9454_0411_b-L219_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-219",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0411_b",
-    "scan": "Oe_1_Bu_9454_0411_b-L219_01.jpg",
-    "line": 15865,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0412_a",
-    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0413_a1",
-    "scan": "Oe_1_Bu_9454_0413_a1-L220_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0412_a",
-    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
-    "line": 15910,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0412_a",
-    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
-    "line": 15912,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0413_a1",
-    "scan": "Oe_1_Bu_9454_0413_a1-L220_02.jpg",
-    "line": 15919,
-    "doc_line": 28
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0413_a1",
-    "scan": "Oe_1_Bu_9454_0413_a1-L220_02.jpg",
-    "line": 15921,
-    "doc_line": 30
-   },
-   {
-    "uid": "oe1bu9454-221",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0414_b",
-    "scan": "Oe_1_Bu_9454_0414_b-L221_01.jpg",
-    "line": 15972,
-    "doc_line": 21
-   },
-   {
-    "uid": "oe1bu9454-221",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0414_b",
-    "scan": "Oe_1_Bu_9454_0414_b-L221_01.jpg",
-    "line": 15973,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-221",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0415_a1",
-    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
-    "line": 15990,
-    "doc_line": 38
-   },
-   {
-    "uid": "oe1bu9454-221",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0415_a1",
-    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
-    "line": 15992,
-    "doc_line": 40
-   },
-   {
-    "uid": "oe1bu9454-221",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0415_a1",
-    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
-    "line": 15995,
-    "doc_line": 43
-   },
-   {
-    "uid": "oe1bu9454-221",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0415_a1",
-    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
-    "line": 16007,
-    "doc_line": 55
-   },
-   {
-    "uid": "oe1bu9454-224",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0424_a2",
-    "scan": "Oe_1_Bu_9454_0424_a2-L224_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-224",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0424_a2",
-    "scan": "Oe_1_Bu_9454_0424_a2-L224_03.jpg",
-    "line": 16453,
-    "doc_line": 75
-   },
-   {
-    "uid": "oe1bu9454-224",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0424_a2",
-    "scan": "Oe_1_Bu_9454_0424_a2-L224_03.jpg",
-    "line": 16457,
-    "doc_line": 79
-   },
-   {
-    "uid": "oe1bu9454-222",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0416_b",
-    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-222",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0417_a2",
-    "scan": "Oe_1_Bu_9454_0417_a2-L222_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-222",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0416_b",
-    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
-    "line": 16038,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-222",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0416_b",
-    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
-    "line": 16047,
-    "doc_line": 17
-   },
-   {
-    "uid": "oe1bu9454-222",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0416_b",
-    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
-    "line": 16052,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-222",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0417_a2",
-    "scan": "Oe_1_Bu_9454_0417_a2-L222_03.jpg",
-    "line": 16070,
-    "doc_line": 38
-   },
-   {
-    "uid": "oe1bu9454-222",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0417_a2",
-    "scan": "Oe_1_Bu_9454_0417_a2-L222_03.jpg",
-    "line": 16080,
-    "doc_line": 48
-   },
-   {
-    "uid": "oe1bu9454-223",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0419_a1",
-    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-223",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0419_a1",
-    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
-    "line": 16146,
-    "doc_line": 38
-   },
-   {
-    "uid": "oe1bu9454-223",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0419_a1",
-    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
-    "line": 16157,
-    "doc_line": 49
-   },
-   {
-    "uid": "oe1bu9454-223",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0419_a1",
-    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
-    "line": 16159,
-    "doc_line": 51
-   },
-   {
-    "uid": "oe1bu9454-226",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0426_a1",
-    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-226",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0426_a1",
-    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
-    "line": 16526,
-    "doc_line": 21
-   },
-   {
-    "uid": "oe1bu9454-226",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0426_a1",
-    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
-    "line": 16531,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0428_a1",
-    "scan": "Oe_1_Bu_9454_0428_a1-L227_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0428_a2",
-    "scan": "Oe_1_Bu_9454_0428_a2-L227_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0429_a",
-    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0428_a1",
-    "scan": "Oe_1_Bu_9454_0428_a1-L227_02.jpg",
-    "line": 16619,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0428_a2",
-    "scan": "Oe_1_Bu_9454_0428_a2-L227_03.jpg",
-    "line": 16638,
-    "doc_line": 52
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0429_a",
-    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
-    "line": 16650,
-    "doc_line": 63
-   },
-   {
-    "uid": "oe1bu9454-231",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0435_b",
-    "scan": "Oe_1_Bu_9454_0435_b-L231_01.jpg",
-    "line": 16903,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-73",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0153_a1",
-    "scan": "Oe_1_Bu_9454_0153_a1-L73_02.jpg",
-    "line": 6072,
-    "doc_line": 65
-   },
-   {
-    "uid": "oe1bu9454-17",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0027_a1",
-    "scan": "Oe_1_Bu_9454_0027_a1-L17_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-17",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0028_a",
-    "scan": "Oe_1_Bu_9454_0028_a-L17_04.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-17",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0027_a1",
-    "scan": "Oe_1_Bu_9454_0027_a1-L17_02.jpg",
-    "line": 965,
-    "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-17",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0028_a",
-    "scan": "Oe_1_Bu_9454_0028_a-L17_04.jpg",
-    "line": 1002,
-    "doc_line": 74
-   },
-   {
-    "uid": "oe1bu9454-17",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0028_a",
-    "scan": "Oe_1_Bu_9454_0028_a-L17_04.jpg",
-    "line": 1008,
-    "doc_line": 80
-   },
-   {
-    "uid": "oe1bu9454-233",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0439_a1",
-    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-233",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0439_a1",
-    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
-    "line": 17038,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu9454-233",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0439_a1",
-    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
-    "line": 17042,
-    "doc_line": 38
-   },
-   {
-    "uid": "oe1bu9454-233",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0439_a1",
-    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
-    "line": 17048,
-    "doc_line": 44
-   },
-   {
-    "uid": "oe1bu9454-234",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0440_b",
-    "scan": "Oe_1_Bu_9454_0440_b-L234_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-234",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0440_b",
-    "scan": "Oe_1_Bu_9454_0440_b-L234_01.jpg",
-    "line": 17102,
-    "doc_line": 3
-   },
-   {
-    "uid": "oe1bu9454-234",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0440_b",
-    "scan": "Oe_1_Bu_9454_0440_b-L234_01.jpg",
-    "line": 17117,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu9454-236",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0443_a2",
-    "scan": "Oe_1_Bu_9454_0443_a2-L236_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-236",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0443_a2",
-    "scan": "Oe_1_Bu_9454_0443_a2-L236_01.jpg",
-    "line": 17240,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-236",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0444_a1",
-    "scan": "Oe_1_Bu_9454_0444_a1-L236_02.jpg",
-    "line": 17270,
-    "doc_line": 33
-   },
-   {
-    "uid": "oe1bu9454-235",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0442_b",
-    "scan": "Oe_1_Bu_9454_0442_b-L235_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-235",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0442_b",
-    "scan": "Oe_1_Bu_9454_0442_b-L235_01.jpg",
-    "line": 17199,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu9454-238",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0445_a2",
-    "scan": "Oe_1_Bu_9454_0445_a2-L238_01.jpg",
-    "line": 17328,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-264",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0481_a2",
-    "scan": "Oe_1_Bu_9454_0481_a2-L264_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-264",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0481_a2",
-    "scan": "Oe_1_Bu_9454_0481_a2-L264_01.jpg",
-    "line": 18787,
-    "doc_line": 21
-   },
-   {
-    "uid": "oe1bu9454-284",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0514_a1",
-    "scan": "Oe_1_Bu_9454_0514_a1-L284_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-284",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0514_a1",
-    "scan": "Oe_1_Bu_9454_0514_a1-L284_02.jpg",
-    "line": 20153,
-    "doc_line": 37
-   },
-   {
-    "uid": "oe1bu9454-285",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0515_b",
-    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-285",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0515_b",
-    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-    "line": 20271,
-    "doc_line": 43
-   },
-   {
-    "uid": "oe1bu9454-285",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0515_b",
-    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-    "line": 20278,
-    "doc_line": 50
-   },
-   {
-    "uid": "oe1bu9454-286",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0517_a2",
-    "scan": "Oe_1_Bu_9454_0517_a2-L286_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-286",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0517_a2",
-    "scan": "Oe_1_Bu_9454_0517_a2-L286_03.jpg",
-    "line": 20383,
-    "doc_line": 92
-   },
-   {
-    "uid": "oe1bu9454-286",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0517_a2",
-    "scan": "Oe_1_Bu_9454_0517_a2-L286_03.jpg",
-    "line": 20388,
-    "doc_line": 97
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0014_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0014_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0014_a2-L4_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0015_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 6,
-    "page_id": "0016_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0016_a1-L4_06.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 7,
-    "page_id": "0016_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0014_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
-    "line": 111,
-    "doc_line": 7
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0014_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
-    "line": 113,
-    "doc_line": 9
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0014_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
-    "line": 113,
-    "doc_line": 9
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0014_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0014_a2-L4_03.jpg",
-    "line": 119,
-    "doc_line": 14
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0015_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
-    "line": 124,
-    "doc_line": 18
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 4,
-    "page_id": "0015_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
-    "line": 125,
-    "doc_line": 19
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 6,
-    "page_id": "0016_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0016_a1-L4_06.jpg",
-    "line": 132,
-    "doc_line": 24
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 7,
-    "page_id": "0016_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
-    "line": 137,
-    "doc_line": 28
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Weigel",
-    "page": 7,
-    "page_id": "0016_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
-    "line": 138,
-    "doc_line": 29
-   },
-   {
-    "uid": "iiihamdaiiinr12367-1",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0002_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0002_a-L1_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-1",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0002_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0002_a-L1_01.jpg",
-    "line": 9,
-    "doc_line": 5
-   },
-   {
-    "uid": "iiihamdaiiinr12367-4",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0005_a-L4_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-4",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0005_a-L4_01.jpg",
-    "line": 30,
-    "doc_line": 6
-   },
-   {
-    "uid": "iiihamdaiiinr12367-5",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0007_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0007_a-L5_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-5",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0007_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0007_a-L5_01.jpg",
-    "line": 42,
-    "doc_line": 5
-   },
-   {
-    "uid": "iiihamdaiiinr12367-8",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0011_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-8",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0011_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
-    "line": 126,
-    "doc_line": 3
-   },
-   {
-    "uid": "iiihamdaiiinr12367-8",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0011_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
-    "line": 126,
-    "doc_line": 3
-   },
-   {
-    "uid": "iiihamdaiiinr12367-8",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0011_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
-    "line": 127,
-    "doc_line": 4
-   },
-   {
-    "uid": "iiihamdaiiinr12367-9",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0013_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0013_a-L9_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-9",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0013_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0013_a-L9_01.jpg",
-    "line": 139,
-    "doc_line": 4
-   },
-   {
-    "uid": "iiihamdaiiinr12367-10",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0014_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-10",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0014_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
-    "line": 146,
-    "doc_line": 3
-   },
-   {
-    "uid": "iiihamdaiiinr12367-10",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0014_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
-    "line": 148,
-    "doc_line": 5
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0157_a2",
-    "scan": "AGAD_1_185_0_1_169_0157_a2-L1_01.jpg",
-    "line": 3,
-    "doc_line": 1
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 2,
-    "page_id": "0158_a1",
-    "scan": "AGAD_1_185_0_1_169_0158_a1-L1_02.jpg",
-    "line": 12,
-    "doc_line": 7
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 3,
-    "page_id": "0159_a2",
-    "scan": "AGAD_1_185_0_1_169_0159_a2-L1_03.jpg",
-    "line": 19,
-    "doc_line": 10
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 6,
-    "page_id": "0162_a1",
-    "scan": "AGAD_1_185_0_1_169_0162_a1-L1_06.jpg",
-    "line": 35,
-    "doc_line": 17
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 6,
-    "page_id": "0162_a1",
-    "scan": "AGAD_1_185_0_1_169_0162_a1-L1_06.jpg",
-    "line": 35,
-    "doc_line": 17
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 6,
-    "page_id": "0162_a1",
-    "scan": "AGAD_1_185_0_1_169_0162_a1-L1_06.jpg",
-    "line": 36,
-    "doc_line": 18
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 7,
-    "page_id": "0163_a2",
-    "scan": "AGAD_1_185_0_1_169_0163_a2-L1_07.jpg",
-    "line": 40,
-    "doc_line": 20
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 7,
-    "page_id": "0163_a2",
-    "scan": "AGAD_1_185_0_1_169_0163_a2-L1_07.jpg",
-    "line": 42,
-    "doc_line": 22
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 12,
-    "page_id": "0168_a1",
-    "scan": "AGAD_1_185_0_1_169_0168_a1-L1_12.jpg",
-    "line": 85,
-    "doc_line": 44
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 13,
-    "page_id": "0169_a2",
-    "scan": "AGAD_1_185_0_1_169_0169_a2-L1_13.jpg",
-    "line": 92,
-    "doc_line": 46
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 18,
-    "page_id": "0174_a1",
-    "scan": "AGAD_1_185_0_1_169_0174_a1-L1_18.jpg",
-    "line": 135,
-    "doc_line": 68
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 20,
-    "page_id": "0176_a1",
-    "scan": "AGAD_1_185_0_1_169_0176_a1-L1_20.jpg",
-    "line": 156,
-    "doc_line": 78
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 23,
-    "page_id": "0179_a2",
-    "scan": "AGAD_1_185_0_1_169_0179_a2-L1_23.jpg",
-    "line": 171,
-    "doc_line": 85
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 23,
-    "page_id": "0179_a2",
-    "scan": "AGAD_1_185_0_1_169_0179_a2-L1_23.jpg",
-    "line": 171,
-    "doc_line": 85
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 32,
-    "page_id": "0188_a1",
-    "scan": "AGAD_1_185_0_1_169_0188_a1-L1_32.jpg",
-    "line": 234,
-    "doc_line": 117
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 37,
-    "page_id": "0193_a2",
-    "scan": "AGAD_1_185_0_1_169_0193_a2-L1_37.jpg",
-    "line": 262,
-    "doc_line": 131
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 38,
-    "page_id": "0194_a1",
-    "scan": "AGAD_1_185_0_1_169_0194_a1-L1_38.jpg",
-    "line": 271,
-    "doc_line": 135
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 41,
-    "page_id": "0197_a2",
-    "scan": "AGAD_1_185_0_1_169_0197_a2-L1_41.jpg",
-    "line": 286,
-    "doc_line": 143
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Weigel",
-    "page": 42,
-    "page_id": "0198_a1",
-    "scan": "AGAD_1_185_0_1_169_0198_a1-L1_42.jpg",
-    "line": 296,
-    "doc_line": 148
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Wejgel",
-    "page": 3,
-    "page_id": "0006_a2",
-    "scan": "APP_53_968_0_783_0006_a2-L1_03.jpg",
-    "line": 34,
-    "doc_line": 24
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Wejgel",
-    "page": 3,
-    "page_id": "0006_a2",
-    "scan": "APP_53_968_0_783_0006_a2-L1_03.jpg",
-    "line": 34,
-    "doc_line": 24
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Wejgla",
-    "page": 3,
-    "page_id": "0006_a2",
-    "scan": "APP_53_968_0_783_0006_a2-L1_03.jpg",
-    "line": 35,
-    "doc_line": 25
-   },
-   {
-    "uid": "iiihamdaiiinr12367-2",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0003_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0003_a-L2_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-2",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0003_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0003_a-L2_01.jpg",
-    "line": 15,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12367-3",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0004_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0004_a-L3_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "iiihamdaiiinr12367-3",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0004_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0004_a-L3_01.jpg",
-    "line": 19,
-    "doc_line": 1
-   },
-   {
-    "uid": "oe1bu9454-303",
-    "surface": "Weigel",
-    "page": 8,
-    "page_id": "0546_a1",
-    "scan": "Oe_1_Bu_9454_0546_a1-L303_08.jpg",
-    "line": 21652,
-    "doc_line": 126
-   }
-  ]
- },
- {
   "entity": "honrichs",
   "display": "Honrichs",
   "count": 195,
@@ -28168,6 +26281,1532 @@
     "scan": "Oe_1_Bu_9454_0534_a-L297_04.jpg",
     "line": 21179,
     "doc_line": 115
+   }
+  ]
+ },
+ {
+  "entity": "weigel",
+  "display": "Carl Ferdinand Weigel",
+  "count": 163,
+  "documents": [
+   "iiihamdaiiinr12366-4",
+   "oe1bu14526-2",
+   "oe1bu9454-102",
+   "oe1bu9454-117",
+   "oe1bu9454-136",
+   "oe1bu9454-169",
+   "oe1bu9454-17",
+   "oe1bu9454-173",
+   "oe1bu9454-177",
+   "oe1bu9454-179a",
+   "oe1bu9454-186",
+   "oe1bu9454-187",
+   "oe1bu9454-188",
+   "oe1bu9454-192",
+   "oe1bu9454-194",
+   "oe1bu9454-198",
+   "oe1bu9454-200",
+   "oe1bu9454-201",
+   "oe1bu9454-202",
+   "oe1bu9454-203",
+   "oe1bu9454-204",
+   "oe1bu9454-205",
+   "oe1bu9454-213",
+   "oe1bu9454-214",
+   "oe1bu9454-216",
+   "oe1bu9454-218",
+   "oe1bu9454-219",
+   "oe1bu9454-220",
+   "oe1bu9454-221",
+   "oe1bu9454-222",
+   "oe1bu9454-223",
+   "oe1bu9454-224",
+   "oe1bu9454-226",
+   "oe1bu9454-227",
+   "oe1bu9454-231",
+   "oe1bu9454-233",
+   "oe1bu9454-234",
+   "oe1bu9454-235",
+   "oe1bu9454-236",
+   "oe1bu9454-238",
+   "oe1bu9454-24",
+   "oe1bu9454-25",
+   "oe1bu9454-264",
+   "oe1bu9454-284",
+   "oe1bu9454-285",
+   "oe1bu9454-286",
+   "oe1bu9454-303",
+   "oe1bu9454-54",
+   "oe1bu9454-64",
+   "oe1bu9454-73"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0212_a2",
+    "scan": "Oe_1_Bu_9454_0212_a2-L102_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0212_a2",
+    "scan": "Oe_1_Bu_9454_0212_a2-L102_03.jpg",
+    "line": 8066,
+    "doc_line": 54
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Carl Ferdinand Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Carl Ferdinand Weigel",
+    "page": 10,
+    "page_id": "0008_a1",
+    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 297,
+    "doc_line": 248
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 301,
+    "doc_line": 252
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 311,
+    "doc_line": 262
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 314,
+    "doc_line": 265
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 316,
+    "doc_line": 267
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 10,
+    "page_id": "0008_a1",
+    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+    "line": 323,
+    "doc_line": 273
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 10,
+    "page_id": "0008_a1",
+    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+    "line": 324,
+    "doc_line": 274
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0234_a",
+    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0235_a2",
+    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0234_a",
+    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
+    "line": 8858,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0234_a",
+    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
+    "line": 8861,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0234_a",
+    "scan": "Oe_1_Bu_9454_0234_a-L117_01.jpg",
+    "line": 8868,
+    "doc_line": 14
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0235_a2",
+    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
+    "line": 8907,
+    "doc_line": 51
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0235_a2",
+    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
+    "line": 8918,
+    "doc_line": 62
+   },
+   {
+    "uid": "oe1bu9454-117",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0235_a2",
+    "scan": "Oe_1_Bu_9454_0235_a2-L117_03.jpg",
+    "line": 8922,
+    "doc_line": 66
+   },
+   {
+    "uid": "oe1bu9454-136",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0263_a2",
+    "scan": "Oe_1_Bu_9454_0263_a2-L136_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-136",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0263_a2",
+    "scan": "Oe_1_Bu_9454_0263_a2-L136_03.jpg",
+    "line": 9896,
+    "doc_line": 55
+   },
+   {
+    "uid": "oe1bu9454-169",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0317_b",
+    "scan": "Oe_1_Bu_9454_0317_b-L169_01.jpg",
+    "line": 12016,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-173",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0323_b",
+    "scan": "Oe_1_Bu_9454_0323_b-L173_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-173",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0323_b",
+    "scan": "Oe_1_Bu_9454_0323_b-L173_01.jpg",
+    "line": 12249,
+    "doc_line": 17
+   },
+   {
+    "uid": "oe1bu9454-177",
+    "surface": "Weigel",
+    "page": 5,
+    "page_id": "0333_a1",
+    "scan": "Oe_1_Bu_9454_0333_a1-L177_05.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-177",
+    "surface": "Weigel",
+    "page": 5,
+    "page_id": "0333_a1",
+    "scan": "Oe_1_Bu_9454_0333_a1-L177_05.jpg",
+    "line": 12609,
+    "doc_line": 116
+   },
+   {
+    "uid": "oe1bu9454-179a",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0341_a2",
+    "scan": "Oe_1_Bu_9454_0341_a2-L179a_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-179a",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0341_a2",
+    "scan": "Oe_1_Bu_9454_0341_a2-L179a_02.jpg",
+    "line": 12941,
+    "doc_line": 38
+   },
+   {
+    "uid": "oe1bu9454-187",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0352_b",
+    "scan": "Oe_1_Bu_9454_0352_b-L187_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-187",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0353_a1",
+    "scan": "Oe_1_Bu_9454_0353_a1-L187_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-187",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0352_b",
+    "scan": "Oe_1_Bu_9454_0352_b-L187_01.jpg",
+    "line": 13326,
+    "doc_line": 9
+   },
+   {
+    "uid": "oe1bu9454-187",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0353_a1",
+    "scan": "Oe_1_Bu_9454_0353_a1-L187_02.jpg",
+    "line": 13349,
+    "doc_line": 31
+   },
+   {
+    "uid": "oe1bu9454-188",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0354_b",
+    "scan": "Oe_1_Bu_9454_0354_b-L188_01.jpg",
+    "line": 13395,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu9454-192",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0367_b",
+    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-192",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0367_b",
+    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
+    "line": 13940,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu9454-192",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0367_b",
+    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
+    "line": 13941,
+    "doc_line": 19
+   },
+   {
+    "uid": "oe1bu9454-192",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0367_b",
+    "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
+    "line": 13943,
+    "doc_line": 21
+   },
+   {
+    "uid": "oe1bu9454-24",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0042_a2",
+    "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-24",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0042_a2",
+    "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
+    "line": 1667,
+    "doc_line": 94
+   },
+   {
+    "uid": "oe1bu9454-25",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0043_b",
+    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
+    "line": 1693,
+    "doc_line": 11
+   },
+   {
+    "uid": "oe1bu9454-25",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0043_b",
+    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
+    "line": 1702,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-25",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0043_b",
+    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
+    "line": 1705,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-54",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0103_a1",
+    "scan": "Oe_1_Bu_9454_0103_a1-L54_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-54",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0103_a1",
+    "scan": "Oe_1_Bu_9454_0103_a1-L54_02.jpg",
+    "line": 4040,
+    "doc_line": 51
+   },
+   {
+    "uid": "oe1bu9454-64",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0121_a2",
+    "scan": "Oe_1_Bu_9454_0121_a2-L64_02.jpg",
+    "line": 4928,
+    "doc_line": 57
+   },
+   {
+    "uid": "oe1bu9454-64",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0122_a1",
+    "scan": "Oe_1_Bu_9454_0122_a1-L64_03.jpg",
+    "line": 4951,
+    "doc_line": 79
+   },
+   {
+    "uid": "oe1bu9454-64",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0122_a1",
+    "scan": "Oe_1_Bu_9454_0122_a1-L64_03.jpg",
+    "line": 4969,
+    "doc_line": 97
+   },
+   {
+    "uid": "oe1bu9454-64",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0122_a1",
+    "scan": "Oe_1_Bu_9454_0122_a1-L64_03.jpg",
+    "line": 4976,
+    "doc_line": 104
+   },
+   {
+    "uid": "oe1bu9454-194",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0370_a2",
+    "scan": "Oe_1_Bu_9454_0370_a2-L194_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-194",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0370_a2",
+    "scan": "Oe_1_Bu_9454_0370_a2-L194_01.jpg",
+    "line": 14060,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-198",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0376_b",
+    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
+    "line": 14276,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu9454-198",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0376_b",
+    "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
+    "line": 14278,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_b",
+    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_b",
+    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
+    "line": 14515,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_b",
+    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
+    "line": 14519,
+    "doc_line": 9
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0382_a2",
+    "scan": "Oe_1_Bu_9454_0382_a2-L203_02.jpg",
+    "line": 14555,
+    "doc_line": 44
+   },
+   {
+    "uid": "oe1bu9454-200",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0379_a",
+    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-200",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0380_a1",
+    "scan": "Oe_1_Bu_9454_0380_a1-L200_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-200",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0379_a",
+    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
+    "line": 14403,
+    "doc_line": 19
+   },
+   {
+    "uid": "oe1bu9454-200",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0379_a",
+    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
+    "line": 14404,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-200",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0380_a1",
+    "scan": "Oe_1_Bu_9454_0380_a1-L200_02.jpg",
+    "line": 14410,
+    "doc_line": 25
+   },
+   {
+    "uid": "oe1bu9454-186",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0352_a1",
+    "scan": "Oe_1_Bu_9454_0352_a1-L186_01.jpg",
+    "line": 13301,
+    "doc_line": 3
+   },
+   {
+    "uid": "oe1bu9454-201",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0380_a2",
+    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-201",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0380_a2",
+    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
+    "line": 14443,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-201",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0380_a2",
+    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
+    "line": 14454,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14475,
+    "doc_line": 3
+   },
+   {
+    "uid": "oe1bu9454-204",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0384_a",
+    "scan": "Oe_1_Bu_9454_0384_a-L204_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-204",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0384_a",
+    "scan": "Oe_1_Bu_9454_0384_a-L204_01.jpg",
+    "line": 14585,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-204",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0384_a",
+    "scan": "Oe_1_Bu_9454_0384_a-L204_01.jpg",
+    "line": 14587,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-205",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0385_a",
+    "scan": "Oe_1_Bu_9454_0385_a-L205_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-205",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0385_a",
+    "scan": "Oe_1_Bu_9454_0385_a-L205_01.jpg",
+    "line": 14626,
+    "doc_line": 14
+   },
+   {
+    "uid": "oe1bu9454-213",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0397_b",
+    "scan": "Oe_1_Bu_9454_0397_b-L213_01.jpg",
+    "line": 15104,
+    "doc_line": 16
+   },
+   {
+    "uid": "oe1bu9454-214",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0399_b",
+    "scan": "Oe_1_Bu_9454_0399_b-L214_01.jpg",
+    "line": 15236,
+    "doc_line": 19
+   },
+   {
+    "uid": "oe1bu9454-216",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0405_b",
+    "scan": "Oe_1_Bu_9454_0405_b-L216_01.jpg",
+    "line": 15621,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-218",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0409_b",
+    "scan": "Oe_1_Bu_9454_0409_b-L218_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-218",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0410_a1",
+    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-218",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0409_b",
+    "scan": "Oe_1_Bu_9454_0409_b-L218_01.jpg",
+    "line": 15774,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-218",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0410_a1",
+    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
+    "line": 15786,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-218",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0410_a1",
+    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
+    "line": 15788,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-218",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0410_a1",
+    "scan": "Oe_1_Bu_9454_0410_a1-L218_02.jpg",
+    "line": 15791,
+    "doc_line": 29
+   },
+   {
+    "uid": "oe1bu9454-219",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0411_b",
+    "scan": "Oe_1_Bu_9454_0411_b-L219_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-219",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0411_b",
+    "scan": "Oe_1_Bu_9454_0411_b-L219_01.jpg",
+    "line": 15865,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0412_a",
+    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0413_a1",
+    "scan": "Oe_1_Bu_9454_0413_a1-L220_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0412_a",
+    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
+    "line": 15910,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0412_a",
+    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
+    "line": 15912,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0413_a1",
+    "scan": "Oe_1_Bu_9454_0413_a1-L220_02.jpg",
+    "line": 15919,
+    "doc_line": 28
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0413_a1",
+    "scan": "Oe_1_Bu_9454_0413_a1-L220_02.jpg",
+    "line": 15921,
+    "doc_line": 30
+   },
+   {
+    "uid": "oe1bu9454-221",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0414_b",
+    "scan": "Oe_1_Bu_9454_0414_b-L221_01.jpg",
+    "line": 15972,
+    "doc_line": 21
+   },
+   {
+    "uid": "oe1bu9454-221",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0414_b",
+    "scan": "Oe_1_Bu_9454_0414_b-L221_01.jpg",
+    "line": 15973,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-221",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0415_a1",
+    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
+    "line": 15990,
+    "doc_line": 38
+   },
+   {
+    "uid": "oe1bu9454-221",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0415_a1",
+    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
+    "line": 15992,
+    "doc_line": 40
+   },
+   {
+    "uid": "oe1bu9454-221",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0415_a1",
+    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
+    "line": 15995,
+    "doc_line": 43
+   },
+   {
+    "uid": "oe1bu9454-221",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0415_a1",
+    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
+    "line": 16007,
+    "doc_line": 55
+   },
+   {
+    "uid": "oe1bu9454-224",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0424_a2",
+    "scan": "Oe_1_Bu_9454_0424_a2-L224_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-224",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0424_a2",
+    "scan": "Oe_1_Bu_9454_0424_a2-L224_03.jpg",
+    "line": 16453,
+    "doc_line": 75
+   },
+   {
+    "uid": "oe1bu9454-224",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0424_a2",
+    "scan": "Oe_1_Bu_9454_0424_a2-L224_03.jpg",
+    "line": 16457,
+    "doc_line": 79
+   },
+   {
+    "uid": "oe1bu9454-222",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0416_b",
+    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-222",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0417_a2",
+    "scan": "Oe_1_Bu_9454_0417_a2-L222_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-222",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0416_b",
+    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
+    "line": 16038,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-222",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0416_b",
+    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
+    "line": 16047,
+    "doc_line": 17
+   },
+   {
+    "uid": "oe1bu9454-222",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0416_b",
+    "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
+    "line": 16052,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-222",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0417_a2",
+    "scan": "Oe_1_Bu_9454_0417_a2-L222_03.jpg",
+    "line": 16070,
+    "doc_line": 38
+   },
+   {
+    "uid": "oe1bu9454-222",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0417_a2",
+    "scan": "Oe_1_Bu_9454_0417_a2-L222_03.jpg",
+    "line": 16080,
+    "doc_line": 48
+   },
+   {
+    "uid": "oe1bu9454-223",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0419_a1",
+    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-223",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0419_a1",
+    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
+    "line": 16146,
+    "doc_line": 38
+   },
+   {
+    "uid": "oe1bu9454-223",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0419_a1",
+    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
+    "line": 16157,
+    "doc_line": 49
+   },
+   {
+    "uid": "oe1bu9454-223",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0419_a1",
+    "scan": "Oe_1_Bu_9454_0419_a1-L223_02.jpg",
+    "line": 16159,
+    "doc_line": 51
+   },
+   {
+    "uid": "oe1bu9454-226",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0426_a1",
+    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-226",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0426_a1",
+    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
+    "line": 16526,
+    "doc_line": 21
+   },
+   {
+    "uid": "oe1bu9454-226",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0426_a1",
+    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
+    "line": 16531,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0428_a1",
+    "scan": "Oe_1_Bu_9454_0428_a1-L227_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0428_a2",
+    "scan": "Oe_1_Bu_9454_0428_a2-L227_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0429_a",
+    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0428_a1",
+    "scan": "Oe_1_Bu_9454_0428_a1-L227_02.jpg",
+    "line": 16619,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0428_a2",
+    "scan": "Oe_1_Bu_9454_0428_a2-L227_03.jpg",
+    "line": 16638,
+    "doc_line": 52
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0429_a",
+    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
+    "line": 16650,
+    "doc_line": 63
+   },
+   {
+    "uid": "oe1bu9454-231",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0435_b",
+    "scan": "Oe_1_Bu_9454_0435_b-L231_01.jpg",
+    "line": 16903,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-73",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0153_a1",
+    "scan": "Oe_1_Bu_9454_0153_a1-L73_02.jpg",
+    "line": 6072,
+    "doc_line": 65
+   },
+   {
+    "uid": "oe1bu9454-17",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0027_a1",
+    "scan": "Oe_1_Bu_9454_0027_a1-L17_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-17",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0028_a",
+    "scan": "Oe_1_Bu_9454_0028_a-L17_04.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-17",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0027_a1",
+    "scan": "Oe_1_Bu_9454_0027_a1-L17_02.jpg",
+    "line": 965,
+    "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-17",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0028_a",
+    "scan": "Oe_1_Bu_9454_0028_a-L17_04.jpg",
+    "line": 1002,
+    "doc_line": 74
+   },
+   {
+    "uid": "oe1bu9454-17",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0028_a",
+    "scan": "Oe_1_Bu_9454_0028_a-L17_04.jpg",
+    "line": 1008,
+    "doc_line": 80
+   },
+   {
+    "uid": "oe1bu9454-233",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0439_a1",
+    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-233",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0439_a1",
+    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
+    "line": 17038,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-233",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0439_a1",
+    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
+    "line": 17042,
+    "doc_line": 38
+   },
+   {
+    "uid": "oe1bu9454-233",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0439_a1",
+    "scan": "Oe_1_Bu_9454_0439_a1-L233_02.jpg",
+    "line": 17048,
+    "doc_line": 44
+   },
+   {
+    "uid": "oe1bu9454-234",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0440_b",
+    "scan": "Oe_1_Bu_9454_0440_b-L234_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-234",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0440_b",
+    "scan": "Oe_1_Bu_9454_0440_b-L234_01.jpg",
+    "line": 17102,
+    "doc_line": 3
+   },
+   {
+    "uid": "oe1bu9454-234",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0440_b",
+    "scan": "Oe_1_Bu_9454_0440_b-L234_01.jpg",
+    "line": 17117,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu9454-236",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0443_a2",
+    "scan": "Oe_1_Bu_9454_0443_a2-L236_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-236",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0443_a2",
+    "scan": "Oe_1_Bu_9454_0443_a2-L236_01.jpg",
+    "line": 17240,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-236",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0444_a1",
+    "scan": "Oe_1_Bu_9454_0444_a1-L236_02.jpg",
+    "line": 17270,
+    "doc_line": 33
+   },
+   {
+    "uid": "oe1bu9454-235",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0442_b",
+    "scan": "Oe_1_Bu_9454_0442_b-L235_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-235",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0442_b",
+    "scan": "Oe_1_Bu_9454_0442_b-L235_01.jpg",
+    "line": 17199,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu9454-238",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0445_a2",
+    "scan": "Oe_1_Bu_9454_0445_a2-L238_01.jpg",
+    "line": 17328,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-264",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0481_a2",
+    "scan": "Oe_1_Bu_9454_0481_a2-L264_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-264",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0481_a2",
+    "scan": "Oe_1_Bu_9454_0481_a2-L264_01.jpg",
+    "line": 18787,
+    "doc_line": 21
+   },
+   {
+    "uid": "oe1bu9454-284",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0514_a1",
+    "scan": "Oe_1_Bu_9454_0514_a1-L284_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-284",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0514_a1",
+    "scan": "Oe_1_Bu_9454_0514_a1-L284_02.jpg",
+    "line": 20153,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu9454-285",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0515_b",
+    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-285",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0515_b",
+    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
+    "line": 20271,
+    "doc_line": 43
+   },
+   {
+    "uid": "oe1bu9454-285",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0515_b",
+    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
+    "line": 20278,
+    "doc_line": 50
+   },
+   {
+    "uid": "oe1bu9454-286",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0517_a2",
+    "scan": "Oe_1_Bu_9454_0517_a2-L286_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-286",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0517_a2",
+    "scan": "Oe_1_Bu_9454_0517_a2-L286_03.jpg",
+    "line": 20383,
+    "doc_line": 92
+   },
+   {
+    "uid": "oe1bu9454-286",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0517_a2",
+    "scan": "Oe_1_Bu_9454_0517_a2-L286_03.jpg",
+    "line": 20388,
+    "doc_line": 97
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0014_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a2-L4_03.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0015_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 6,
+    "page_id": "0016_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a1-L4_06.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 7,
+    "page_id": "0016_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 111,
+    "doc_line": 7
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 113,
+    "doc_line": 9
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 113,
+    "doc_line": 9
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0014_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a2-L4_03.jpg",
+    "line": 119,
+    "doc_line": 14
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0015_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
+    "line": 124,
+    "doc_line": 18
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0015_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
+    "line": 125,
+    "doc_line": 19
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 6,
+    "page_id": "0016_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a1-L4_06.jpg",
+    "line": 132,
+    "doc_line": 24
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 7,
+    "page_id": "0016_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
+    "line": 137,
+    "doc_line": 28
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 7,
+    "page_id": "0016_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
+    "line": 138,
+    "doc_line": 29
+   },
+   {
+    "uid": "oe1bu9454-303",
+    "surface": "Weigel",
+    "page": 8,
+    "page_id": "0546_a1",
+    "scan": "Oe_1_Bu_9454_0546_a1-L303_08.jpg",
+    "line": 21652,
+    "doc_line": 126
    }
   ]
  },
@@ -44431,6 +44070,558 @@
   ]
  },
  {
+  "entity": "weigel-carl-gottlieb",
+  "display": "Carl Gottlieb Weigel",
+  "count": 59,
+  "documents": [
+   "agad118501169-1",
+   "app539680783-1",
+   "iiihamdaiiinr12366-4",
+   "iiihamdaiiinr12367-1",
+   "iiihamdaiiinr12367-10",
+   "iiihamdaiiinr12367-2",
+   "iiihamdaiiinr12367-3",
+   "iiihamdaiiinr12367-4",
+   "iiihamdaiiinr12367-5",
+   "iiihamdaiiinr12367-8",
+   "iiihamdaiiinr12367-9",
+   "oe1bu14526-2"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Carl Gottlieb Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Carl Gottlieb Weigel",
+    "page": 10,
+    "page_id": "0008_a1",
+    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 297,
+    "doc_line": 248
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 301,
+    "doc_line": 252
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 311,
+    "doc_line": 262
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 314,
+    "doc_line": 265
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 9,
+    "page_id": "0007_a2",
+    "scan": "Oe_1_Bu_14526_0007_a2-L2_09.jpg",
+    "line": 316,
+    "doc_line": 267
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 10,
+    "page_id": "0008_a1",
+    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+    "line": 323,
+    "doc_line": 273
+   },
+   {
+    "uid": "oe1bu14526-2",
+    "surface": "Weigel",
+    "page": 10,
+    "page_id": "0008_a1",
+    "scan": "Oe_1_Bu_14526_0008_a1-L2_10.jpg",
+    "line": 324,
+    "doc_line": 274
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 111,
+    "doc_line": 7
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 113,
+    "doc_line": 9
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 113,
+    "doc_line": 9
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0014_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a2-L4_03.jpg",
+    "line": 119,
+    "doc_line": 14
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0015_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
+    "line": 124,
+    "doc_line": 18
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 4,
+    "page_id": "0015_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
+    "line": 125,
+    "doc_line": 19
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 6,
+    "page_id": "0016_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a1-L4_06.jpg",
+    "line": 132,
+    "doc_line": 24
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 7,
+    "page_id": "0016_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
+    "line": 137,
+    "doc_line": 28
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Weigel",
+    "page": 7,
+    "page_id": "0016_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
+    "line": 138,
+    "doc_line": 29
+   },
+   {
+    "uid": "iiihamdaiiinr12367-1",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0002_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0002_a-L1_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-1",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0002_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0002_a-L1_01.jpg",
+    "line": 9,
+    "doc_line": 5
+   },
+   {
+    "uid": "iiihamdaiiinr12367-4",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0005_a-L4_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-4",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0005_a-L4_01.jpg",
+    "line": 30,
+    "doc_line": 6
+   },
+   {
+    "uid": "iiihamdaiiinr12367-5",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0007_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0007_a-L5_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-5",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0007_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0007_a-L5_01.jpg",
+    "line": 42,
+    "doc_line": 5
+   },
+   {
+    "uid": "iiihamdaiiinr12367-8",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0011_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-8",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0011_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
+    "line": 126,
+    "doc_line": 3
+   },
+   {
+    "uid": "iiihamdaiiinr12367-8",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0011_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
+    "line": 126,
+    "doc_line": 3
+   },
+   {
+    "uid": "iiihamdaiiinr12367-8",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0011_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
+    "line": 127,
+    "doc_line": 4
+   },
+   {
+    "uid": "iiihamdaiiinr12367-9",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0013_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0013_a-L9_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-9",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0013_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0013_a-L9_01.jpg",
+    "line": 139,
+    "doc_line": 4
+   },
+   {
+    "uid": "iiihamdaiiinr12367-10",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0014_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-10",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0014_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
+    "line": 146,
+    "doc_line": 3
+   },
+   {
+    "uid": "iiihamdaiiinr12367-10",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0014_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
+    "line": 148,
+    "doc_line": 5
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0157_a2",
+    "scan": "AGAD_1_185_0_1_169_0157_a2-L1_01.jpg",
+    "line": 3,
+    "doc_line": 1
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 2,
+    "page_id": "0158_a1",
+    "scan": "AGAD_1_185_0_1_169_0158_a1-L1_02.jpg",
+    "line": 12,
+    "doc_line": 7
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 3,
+    "page_id": "0159_a2",
+    "scan": "AGAD_1_185_0_1_169_0159_a2-L1_03.jpg",
+    "line": 19,
+    "doc_line": 10
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 6,
+    "page_id": "0162_a1",
+    "scan": "AGAD_1_185_0_1_169_0162_a1-L1_06.jpg",
+    "line": 35,
+    "doc_line": 17
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 6,
+    "page_id": "0162_a1",
+    "scan": "AGAD_1_185_0_1_169_0162_a1-L1_06.jpg",
+    "line": 35,
+    "doc_line": 17
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 6,
+    "page_id": "0162_a1",
+    "scan": "AGAD_1_185_0_1_169_0162_a1-L1_06.jpg",
+    "line": 36,
+    "doc_line": 18
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 7,
+    "page_id": "0163_a2",
+    "scan": "AGAD_1_185_0_1_169_0163_a2-L1_07.jpg",
+    "line": 40,
+    "doc_line": 20
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 7,
+    "page_id": "0163_a2",
+    "scan": "AGAD_1_185_0_1_169_0163_a2-L1_07.jpg",
+    "line": 42,
+    "doc_line": 22
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 12,
+    "page_id": "0168_a1",
+    "scan": "AGAD_1_185_0_1_169_0168_a1-L1_12.jpg",
+    "line": 85,
+    "doc_line": 44
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 13,
+    "page_id": "0169_a2",
+    "scan": "AGAD_1_185_0_1_169_0169_a2-L1_13.jpg",
+    "line": 92,
+    "doc_line": 46
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 18,
+    "page_id": "0174_a1",
+    "scan": "AGAD_1_185_0_1_169_0174_a1-L1_18.jpg",
+    "line": 135,
+    "doc_line": 68
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 20,
+    "page_id": "0176_a1",
+    "scan": "AGAD_1_185_0_1_169_0176_a1-L1_20.jpg",
+    "line": 156,
+    "doc_line": 78
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 23,
+    "page_id": "0179_a2",
+    "scan": "AGAD_1_185_0_1_169_0179_a2-L1_23.jpg",
+    "line": 171,
+    "doc_line": 85
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 23,
+    "page_id": "0179_a2",
+    "scan": "AGAD_1_185_0_1_169_0179_a2-L1_23.jpg",
+    "line": 171,
+    "doc_line": 85
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 32,
+    "page_id": "0188_a1",
+    "scan": "AGAD_1_185_0_1_169_0188_a1-L1_32.jpg",
+    "line": 234,
+    "doc_line": 117
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 37,
+    "page_id": "0193_a2",
+    "scan": "AGAD_1_185_0_1_169_0193_a2-L1_37.jpg",
+    "line": 262,
+    "doc_line": 131
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 38,
+    "page_id": "0194_a1",
+    "scan": "AGAD_1_185_0_1_169_0194_a1-L1_38.jpg",
+    "line": 271,
+    "doc_line": 135
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 41,
+    "page_id": "0197_a2",
+    "scan": "AGAD_1_185_0_1_169_0197_a2-L1_41.jpg",
+    "line": 286,
+    "doc_line": 143
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Weigel",
+    "page": 42,
+    "page_id": "0198_a1",
+    "scan": "AGAD_1_185_0_1_169_0198_a1-L1_42.jpg",
+    "line": 296,
+    "doc_line": 148
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Wejgel",
+    "page": 3,
+    "page_id": "0006_a2",
+    "scan": "APP_53_968_0_783_0006_a2-L1_03.jpg",
+    "line": 34,
+    "doc_line": 24
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Wejgel",
+    "page": 3,
+    "page_id": "0006_a2",
+    "scan": "APP_53_968_0_783_0006_a2-L1_03.jpg",
+    "line": 34,
+    "doc_line": 24
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Wejgla",
+    "page": 3,
+    "page_id": "0006_a2",
+    "scan": "APP_53_968_0_783_0006_a2-L1_03.jpg",
+    "line": 35,
+    "doc_line": 25
+   },
+   {
+    "uid": "iiihamdaiiinr12367-2",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0003_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0003_a-L2_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-2",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0003_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0003_a-L2_01.jpg",
+    "line": 15,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12367-3",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0004_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0004_a-L3_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "iiihamdaiiinr12367-3",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0004_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0004_a-L3_01.jpg",
+    "line": 19,
+    "doc_line": 1
+   }
+  ]
+ },
+ {
   "entity": "friedrich-wilhelm-ii",
   "display": "Friedrich Wilhelm II, King of Prussia",
   "count": 58,
@@ -48063,6 +48254,457 @@
     "scan": "Oe_1_Bu_9454_0542_a-L303_01.jpg",
     "line": 21537,
     "doc_line": 18
+   }
+  ]
+ },
+ {
+  "entity": "zelmer",
+  "display": "Zelmer",
+  "count": 48,
+  "documents": [
+   "apl399801333-1",
+   "apl399806603-1",
+   "apl399806603-2",
+   "apl399806603-6",
+   "app53150kaliszgr414-1",
+   "app53170koningr142-1",
+   "app53170koningr142-2",
+   "app539680669-1",
+   "app539680716-4",
+   "app539680783-1"
+  ],
+  "mentions": [
+   {
+    "uid": "app53150kaliszgr414-1",
+    "surface": "Zelmer",
+    "page": 2,
+    "page_id": "0403_a1",
+    "scan": "APP_53_15_0_Kalisz_Gr_414_0403_a1-L1_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app53150kaliszgr414-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0403_a1",
+    "scan": "APP_53_15_0_Kalisz_Gr_414_0403_a1-L1_02.jpg",
+    "line": 7,
+    "doc_line": 4
+   },
+   {
+    "uid": "app53170koningr142-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0105_a2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_a2-L1_02.jpg",
+    "line": 73,
+    "doc_line": 70
+   },
+   {
+    "uid": "app53170koningr142-2",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0105_c2",
+    "scan": "APP_53_17_0_Konin_Gr_142_0105_c2-L2_02.jpg",
+    "line": 159,
+    "doc_line": 55
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Zelmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Zelmer",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
+    "line": 14,
+    "doc_line": 6
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
+    "line": 16,
+    "doc_line": 7
+   },
+   {
+    "uid": "app539680783-1",
+    "surface": "Celmer",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
+    "line": 16,
+    "doc_line": 7
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Tselmer",
+    "page": 4,
+    "page_id": "0005_a",
+    "scan": "APL_39_98_0_6603_0005_a-L1_04.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Tselmer",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Tselmera",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Tselmer",
+    "page": 6,
+    "page_id": "0009_a",
+    "scan": "APL_39_98_0_6603_0009_a-L1_06.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 4,
+    "page_id": "0005_a",
+    "scan": "APL_39_98_0_6603_0005_a-L1_04.jpg",
+    "line": 54,
+    "doc_line": 49
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 69,
+    "doc_line": 63
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмера",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 72,
+    "doc_line": 66
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0007_a",
+    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
+    "line": 84,
+    "doc_line": 78
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Цельмеръ",
+    "page": 6,
+    "page_id": "0009_a",
+    "scan": "APL_39_98_0_6603_0009_a-L1_06.jpg",
+    "line": 88,
+    "doc_line": 81
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Tselmer",
+    "page": 4,
+    "page_id": "5166_a2",
+    "scan": "APP_53_968_0_716_5166_a2-L4_04.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Tselmer",
+    "page": 5,
+    "page_id": "5167_a1",
+    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Tselmera",
+    "page": 5,
+    "page_id": "5167_a1",
+    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Tselmer",
+    "page": 6,
+    "page_id": "5167_a2",
+    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 4,
+    "page_id": "5166_a2",
+    "scan": "APP_53_968_0_716_5166_a2-L4_04.jpg",
+    "line": 157,
+    "doc_line": 40
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "5167_a1",
+    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
+    "line": 171,
+    "doc_line": 53
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмера",
+    "page": 5,
+    "page_id": "5167_a1",
+    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
+    "line": 174,
+    "doc_line": 56
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 6,
+    "page_id": "5167_a2",
+    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
+    "line": 187,
+    "doc_line": 68
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Цельмеръ",
+    "page": 6,
+    "page_id": "5167_a2",
+    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
+    "line": 189,
+    "doc_line": 70
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Tselmer",
+    "page": 4,
+    "page_id": "0020_a",
+    "scan": "APL_39_98_0_6603_0020_a-L2_04.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Tselmer",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Tselmera",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 4,
+    "page_id": "0020_a",
+    "scan": "APL_39_98_0_6603_0020_a-L2_04.jpg",
+    "line": 192,
+    "doc_line": 53
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 206,
+    "doc_line": 66
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмера",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 209,
+    "doc_line": 69
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 221,
+    "doc_line": 81
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Цельмеръ",
+    "page": 5,
+    "page_id": "0022_a",
+    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
+    "line": 223,
+    "doc_line": 83
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Цельмера",
+    "page": 9,
+    "page_id": "0009_a",
+    "scan": "APL_39_98_0_1333_0009_a-L1_09.jpg",
+    "line": 101,
+    "doc_line": 91
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Zellmer",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Zellmer",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 424,
+    "doc_line": 42
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 437,
+    "doc_line": 55
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмера",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 440,
+    "doc_line": 58
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 452,
+    "doc_line": 70
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Цельмеръ",
+    "page": 2,
+    "page_id": "0035_a",
+    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
+    "line": 454,
+    "doc_line": 72
+   },
+   {
+    "uid": "app539680669-1",
+    "surface": "Zelmer",
+    "page": 17,
+    "page_id": "0009_a2",
+    "scan": "APP_53_968_0_669_0009_a2-L1_17.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "app539680669-1",
+    "surface": "Zelmer",
+    "page": 17,
+    "page_id": "0009_a2",
+    "scan": "APP_53_968_0_669_0009_a2-L1_17.jpg",
+    "line": 238,
+    "doc_line": 220
    }
   ]
  },
@@ -53115,304 +53757,6 @@
     "scan": "Oe_1_Bu_9454_0536_a1-L299_02.jpg",
     "line": 21314,
     "doc_line": 70
-   }
-  ]
- },
- {
-  "entity": "zelmer",
-  "display": "Zelmer",
-  "count": 31,
-  "documents": [
-   "apl399801333-1",
-   "apl399806603-1",
-   "apl399806603-2",
-   "apl399806603-6",
-   "app53150kaliszgr414-1",
-   "app53170koningr142-1",
-   "app53170koningr142-2",
-   "app539680669-1",
-   "app539680716-4",
-   "app539680783-1"
-  ],
-  "mentions": [
-   {
-    "uid": "app53150kaliszgr414-1",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0403_a1",
-    "scan": "APP_53_15_0_Kalisz_Gr_414_0403_a1-L1_02.jpg",
-    "line": 7,
-    "doc_line": 4
-   },
-   {
-    "uid": "app53170koningr142-1",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0105_a2",
-    "scan": "APP_53_17_0_Konin_Gr_142_0105_a2-L1_02.jpg",
-    "line": 73,
-    "doc_line": 70
-   },
-   {
-    "uid": "app53170koningr142-2",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0105_c2",
-    "scan": "APP_53_17_0_Konin_Gr_142_0105_c2-L2_02.jpg",
-    "line": 159,
-    "doc_line": 55
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "APP_53_968_0_783_0005_a-L1_01.jpg",
-    "line": 14,
-    "doc_line": 6
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0006_a1",
-    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
-    "line": 16,
-    "doc_line": 7
-   },
-   {
-    "uid": "app539680783-1",
-    "surface": "Celmer",
-    "page": 2,
-    "page_id": "0006_a1",
-    "scan": "APP_53_968_0_783_0006_a1-L1_02.jpg",
-    "line": 16,
-    "doc_line": 7
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 4,
-    "page_id": "0005_a",
-    "scan": "APL_39_98_0_6603_0005_a-L1_04.jpg",
-    "line": 54,
-    "doc_line": 49
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0007_a",
-    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
-    "line": 69,
-    "doc_line": 63
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмера",
-    "page": 5,
-    "page_id": "0007_a",
-    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
-    "line": 72,
-    "doc_line": 66
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0007_a",
-    "scan": "APL_39_98_0_6603_0007_a-L1_05.jpg",
-    "line": 84,
-    "doc_line": 78
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Цельмеръ",
-    "page": 6,
-    "page_id": "0009_a",
-    "scan": "APL_39_98_0_6603_0009_a-L1_06.jpg",
-    "line": 88,
-    "doc_line": 81
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 4,
-    "page_id": "5166_a2",
-    "scan": "APP_53_968_0_716_5166_a2-L4_04.jpg",
-    "line": 157,
-    "doc_line": 40
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "5167_a1",
-    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
-    "line": 171,
-    "doc_line": 53
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмера",
-    "page": 5,
-    "page_id": "5167_a1",
-    "scan": "APP_53_968_0_716_5167_a1-L4_05.jpg",
-    "line": 174,
-    "doc_line": 56
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 6,
-    "page_id": "5167_a2",
-    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
-    "line": 187,
-    "doc_line": 68
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Цельмеръ",
-    "page": 6,
-    "page_id": "5167_a2",
-    "scan": "APP_53_968_0_716_5167_a2-L4_06.jpg",
-    "line": 189,
-    "doc_line": 70
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 4,
-    "page_id": "0020_a",
-    "scan": "APL_39_98_0_6603_0020_a-L2_04.jpg",
-    "line": 192,
-    "doc_line": 53
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 206,
-    "doc_line": 66
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмера",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 209,
-    "doc_line": 69
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 221,
-    "doc_line": 81
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Цельмеръ",
-    "page": 5,
-    "page_id": "0022_a",
-    "scan": "APL_39_98_0_6603_0022_a-L2_05.jpg",
-    "line": 223,
-    "doc_line": 83
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Цельмера",
-    "page": 9,
-    "page_id": "0009_a",
-    "scan": "APL_39_98_0_1333_0009_a-L1_09.jpg",
-    "line": 101,
-    "doc_line": 91
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 424,
-    "doc_line": 42
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 437,
-    "doc_line": 55
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмера",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 440,
-    "doc_line": 58
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 452,
-    "doc_line": 70
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Цельмеръ",
-    "page": 2,
-    "page_id": "0035_a",
-    "scan": "APL_39_98_0_6603_0035_a-L6_02.jpg",
-    "line": 454,
-    "doc_line": 72
-   },
-   {
-    "uid": "app539680669-1",
-    "surface": "Zelmer",
-    "page": 17,
-    "page_id": "0009_a2",
-    "scan": "APP_53_968_0_669_0009_a2-L1_17.jpg",
-    "line": 238,
-    "doc_line": 220
    }
   ]
  },

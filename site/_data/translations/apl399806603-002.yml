@@ -343,6 +343,10 @@ segments:
     48,Murits,48,,,,,,,,,,,36,135,,
 
     49,Merts Avgust,49,,,,,,,,,,,33,93,,'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="3" class="no">No. of the farmstead, in order.</th><th rowspan="3" class="name">Farmsteads
@@ -465,6 +469,13 @@ segments:
     66,Shtark Avgust,66,,,,,,,,,,,18,241,,
 
     67,Tselmer Avgust,67,,,,,,,,,,,22,227,,'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
+  - de: Цельмера
+    en: Tselmera
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="3" class="no">No. of the farmstead, in order.</th><th rowspan="3" class="name">Farmsteads

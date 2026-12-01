@@ -5955,4 +5955,15 @@ beside it; **answered and built the same day** (the holding's `notes.md`; folds 
 - **Chodyła gazetteer additions** (2026-12-01, t090): dditions_de: stores
   the German translation of Claude's added sentences beside 	ext_en, and
   Wąsicki (1953) p. 165 (literature/wasicki1953/intake/poznan_table.csv)
-  now holds the Pyzdry/Lisowo row directly.
+  now holds the Pyzdry/Lisowo row directly.- **Zelmer name marks in English translations can be added in session without a paid run**
+  (2026-12-01, t098): uild_dataset.py builds mentions_english from each page's
+  
+ames: list (de, en, kind: person) in site/_data/translations/<uid>.yml,
+  and publish_translations.py preserves 
+ames: from units/<slug>/intake/translation/doc<N>.yml.
+  Adding the marks to both files links the English pages without calling the API.
+- **Polish reflexive pronoun swym ... brata swego in Konin Gr.145 (1698 sale)**
+  (2026-12-01, t130): "Janem i Andrzejem synami jej Trąpczyńskiemi swym i Władysława
+  brata swego imieniem" refers to the sons Jan and Andrzej ("their brother Władysław"),
+  not Anna Bojanowska — always check the original Polish before treating a translation
+  conflict as a source conflict.

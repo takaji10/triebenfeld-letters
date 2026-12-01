@@ -988,7 +988,16 @@
    "doc_line": 220
   }
  ],
- "mentions_english": [],
+ "mentions_english": [
+  {
+   "entity": "zelmer",
+   "display": "Zelmer",
+   "kind": "person",
+   "surface_de": "Zelmer",
+   "surface_en": "Zelmer",
+   "page": 17
+  }
+ ],
  "place_canonical": "Łazińsk",
  "place_mentions": [
   {
@@ -1456,7 +1465,14 @@
   },
   {
    "page": 17,
-   "en": "was divided up.\n—o—\nMielke\nOld Ludwig Klingbeil\nwent to America and became\na \"pastor\" there. He could multiply,\nbut not divide.\nTaught only religion.\nOn the first day of lessons\nthere were 186 children in the school.\nTeachers in Łazinsk:\nMielke since 1925.\nKlingbeil was there 9 years.\nEd[uard] Zelmer was there 34 years.\nfrom Łazinsk\nRadke 10 years\nRasch 50 years\nsomeone else passed the\nexamination for him (Zelmer)."
+   "en": "was divided up.\n—o—\nMielke\nOld Ludwig Klingbeil\nwent to America and became\na \"pastor\" there. He could multiply,\nbut not divide.\nTaught only religion.\nOn the first day of lessons\nthere were 186 children in the school.\nTeachers in Łazinsk:\nMielke since 1925.\nKlingbeil was there 9 years.\nEd[uard] Zelmer was there 34 years.\nfrom Łazinsk\nRadke 10 years\nRasch 50 years\nsomeone else passed the\nexamination for him (Zelmer).",
+   "names": [
+    {
+     "de": "Zelmer",
+     "en": "Zelmer",
+     "kind": "person"
+    }
+   ]
   },
   {
    "page": 18,

@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-50 open: 12 question, 7 decision, 12 task, 11 claude, 8 waiting.
+38 open: 5 question, 4 decision, 10 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -154,24 +154,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The mentions' robustness work (2026-10-31)
 
-- [ ] **Rule the 30 documents that name no one** (`t097-rule-the-30-documents`, task). review/zero_mentions.md lists 30 documents in which the index found no name. Please rule
-      each one ("truly names no one", or what was done) into
-      reference/zero_mention_rulings.json, which does not exist yet. Two the
-      correspondence should not leave blank: letter 30 of Oe 1 Bü 14526 (137 lines,
-      1799) and the 1820 school contract of Tropiczyner Holland, whose teacher Samuel
-      Adolph is named in the text and tagged nowhere. The Latin charters need a reading
-      of the page before ruling.
-      Concerns: [Oe 1 Bü 14526, document 30](/documents/oe1bu14526/30/), [APP 53/968/0/-/782, document 1](/documents/app539680782/1/)
-
-- [ ] **Approve a paid pass adding name marks to five units' English** (`t098-approve-a-paid-pass`, decision). The English of five holdings whose originals name the Zelmers has no name marks, so the
-      English pages show Bogusław, August, Henryk, Michał and the Russian tables'
-      holders with no link to follow: app53150kaliszgr414, app539680783, app539680669,
-      apl399806603 and app539680716. The corpus side is done (28 tagged rows over 7
-      documents); the fix is a translation pass on those units, which costs money.
-      Please say whether Claude may run it.
-      Options: Yes, run the paid pass / Not now
-      Concerns: [Kalisz Gr.414](/sources/app53150kaliszgr414/), [APP 53/968/0/-/783](/sources/app539680783/), [APP 53/968/0/-/669](/sources/app539680669/), [APŁ 39/98/0/-/6603](/sources/apl399806603/), [APP 53/968/0/-/716](/sources/app539680716/)
-
 - [ ] **Fix the code-hygiene gate that blocks regenerate.py** (`t099-fix-the-code-hygiene`, claude). pipeline/regenerate.py cannot run because its first step, the code-hygiene gate
       pipeline/check_pipeline.py, exits 1 on five files that hold a holding's facts in
       code (23 problems: new_unit.py, review/drop_form_and_language.py,
@@ -185,15 +167,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The literature's call-outs: "Related", per passage (2026-11-01)
 
-- [ ] **Read the per-passage Related notes and the four new link sentences** (`t100-read-the-per-passage`, task). Please read the new per-passage "Related" notes on the site (every page of the
-      Materialien and the Feuerbrände in the register's span, and other works' pages
-      that carry them) and the sentences of the four new links. The flags they raise are
-      in NEEDS_CONFIRMATION: the register's official 89,250 Thlr. against the dossier's
-      120,000 rt; Duninow's 1,500 rt against "certainly 6000"; the Konin row's 12,000;
-      Żychliński's Władysław against the summons's Włodzimierz; Held's composition as
-      the 1795 Abtretung; the Paciorkowski tie as resemblance, not statute.
-      Concerns: [Materialien (1861)](/literature/materialien1861/), [Feuerbrände](/literature/feuerbraende1807/), [Żychliński (1885)](/literature/zychlinski1885/), [Paciorkowski (1776)](/literature/paciorkowski1776/)
-
 - [ ] **Continue the Related-links sweep over the literature** (`t101-continue-the-related-links`, claude). Once you say go, Claude continues the sweep that links literature passages to the
       documents that bear on them: first Paciorkowski's remaining 178 passages, then the
       works of the edition's ground not yet linked (Werner, Mielewczyk, Muszyńska,
@@ -203,11 +176,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Paciorkowski (1776)](/literature/paciorkowski1776/), [Werner (1904)](/literature/werner1904/), [Mielewczyk (2017)](/literature/mielewczyk2017/), [Muszyńska (1947)](/literature/muszynska1947/), [Mączak (1968)](/literature/maczak1968/), [Frost (2007)](/literature/frost2007/)
 
 ## Cross-holding connections between documents
-
-- [ ] **Read the first four connections' notes on the site** (`t102-read-the-first-four`, task). The first four cross-holding connections link eight documents from different holdings;
-      each document shows the link in its "About this document" box, in both languages.
-      Please read those eight boxes and say whether the wording is clear and the links
-      are right.
 
 - [ ] **Further sweeps for connections between holdings** (`t103-further-sweeps-for-connections`, claude). When you give the word, Claude will run the next passes of the sweep that finds links
       between documents of different holdings: first the remaining chains the document
@@ -225,51 +193,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [AGAD 1/432/0/1/139](/sources/agad14320139/)
       Full discussion: NEEDS_CONFIRMATION, "AGAD 1/432/0/1/139: Pastor Erdmann's reports of 1882 (added 2026-11-11, published 2026-11-13)".
 
-## I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803
-
-- [ ] **Keep or drop the connection prusimski-wife-italy** (`t110-keep-or-drop-the`, decision). The ministers' report of 30 April 1803 says Antoni Prusimski hoped to return from Italy,
-      where his wife had stayed for her health and died. The connection sets this beside
-      his daughter's claim of 1818, which says he went to Italy in 1794 for his and his
-      wife's health and outlived her only briefly, while the report has him petitioning
-      from Dresden in January 1803. The connection stays as built until you rule.
-      Options: Keep the connection / Drop the connection
-      Concerns: [Nr. 3132](/sources/ihagrrep7cnr3132/), [Antoni Prusimski](/people/prusimski/)
-      Full discussion: NEEDS_CONFIRMATION, "I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803 (added 2026-11-20, branch `trampczynski-family`, published 2026-11-20)".
-
-- [ ] **Answer the remaining open points on Nr. 3132** (`t111-answer-the-remaining-open`, question). Besides the connection, NEEDS_CONFIRMATION lists open points on this file about
-      Prusimski and the canon Jezierski: two unread words on the office's slip (q10
-      after "Sr.", q11 after "einem"); whether to add Smiłowice (Prusimski's Kuyavian
-      estate) and Pawłów as places of the register; whether to change the insurgency
-      era's ownership line, which says "1794 to 1798", although this file carries
-      Prusimski's exile to 1803; and the note naming Minister von Voss, which comes from
-      Claude's knowledge and not the file. Please answer each in a line.
-      Options: Add Smiłowice and Pawłów as places / Do not add them / Change the era span / Leave the era span
-      Concerns: [Nr. 3132](/sources/ihagrrep7cnr3132/), [Xaver Jezierski](/people/jezierski/)
-      Full discussion: NEEDS_CONFIRMATION, "I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803 (added 2026-11-20, branch `trampczynski-family`, published 2026-11-20)".
-
-## I. HA GR, Rep. 7 C, Nr. 421: Chełmski's claim on Prusimski, 1799
-
-- [ ] **Build a timeline event and Hohenlohe era paragraph for Nr. 421?** (`t112-build-a-timeline-event`, decision). Claude has offered, but not built, a timeline event and a paragraph in the Hohenlohe era
-      page for Stanisław Chełmski's claim against the Fiscus (the Prussian treasury)
-      over the 12,000 ducats he lent Prusimski. Two points would first need your ruling:
-      the suit's date (the copy reads 19 March 1799 but its own chronology fits 1796)
-      and the figure (12,000 ducats in the documents against 36,000 in Triebenfeld's
-      memorandum of 1815). Say whether to build them and which date and figure to use.
-      Options: Build both with the documents' date and figure / Build after you check the date / Do not build
-      Concerns: [Nr. 421](/sources/ihagrrep7cnr421/), [Stanisław Chełmski](/people/stanislaw-chelmski/)
-      Full discussion: NEEDS_CONFIRMATION, "I. HA GR, Rep. 7 C, Nr. 421: Chełmski's claim on Prusimski, 1799 (added and published 2026-11-21)".
-
-- [ ] **Person entry for Massow, and four words needing scans** (`t114-person-entry-for-massow`, question). Under the official's note of 18 October 1799 the file is signed "Massow"; the state
-      handbook of 1799-1801 makes von Massow the minister of justice for South Prussia,
-      so Claude thinks the signer is very probably Julius Eberhard von Massow. Should he
-      get a person entry, and should the text say "Massow" plainly or with a note? Also
-      open are words from the sweep of Oe 1 Bü 9454 that need the scans, chiefly letter
-      21's "an die Genuenſter Fürſt", where both readers read "Fürſt" but not the word
-      before it.
-      Options: Person entry, name with a note / Person entry, plain "Massow" / No person entry
-      Concerns: [Nr. 421](/sources/ihagrrep7cnr421/), [Oe 1 Bü 9454](/sources/oe1bu9454/)
-      Full discussion: NEEDS_CONFIRMATION, "I. HA GR, Rep. 7 C, Nr. 421: Chełmski's claim on Prusimski, 1799 (added and published 2026-11-21)".
-
 ## Kneifel (1964), Geschichte der Evangelisch-Augsburgischen Kirche in Polen
 
 - [ ] **Check the two added pages of Kneifel's excerpt** (`t116-check-the-two-added`, task). On 2026-10-23 two pages (pp. 180 and 257) were added to the excerpt of Kneifel's church
@@ -279,16 +202,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Kneifel (1964)](/literature/kneifel1964/)
 
 ## The place-name databases and gazetteer candidate places
-
-- [ ] **Three open gazetteer questions: Czarna Góra, Orliny, Augustynów** (`t117-three-open-gazetteer-questions`, question). Czarna Góra is the hill by Wrąbczynek ("folw. pod Czarną górą", Słownik t. XIV, p. 16);
-      you answered "unsure" and it was not added. Orliny (Słownik t. VII, p. 587: a
-      colony on the Biała stream, gmina Rzgów, 54 houses, 546 inhabitants) may be the
-      gazetteer's Orlina Duża; say whether they are one place. Augustynów's inhabitants
-      are 358 in the gazetteer and 368 in the converted Słownik text (t. XV, p. 51); the
-      page image would settle it.
-      Options: Orliny is Orlina Duża / Orliny is a different place / Augustynów: 358 / Augustynów: 368
-      Concerns: [Wrąbczynek](/places/wrabczynek/)
-      Full discussion: NEEDS_CONFIRMATION, "The gazetteer's candidate places (2026-11-21)".
 
 - [ ] **Find the Kodeks entry of 1341 cited in the Pyzdry footnote** (`t118-find-the-kodeks-entry`, task). A footnote on Pyzdry cites an entry of 1341 in the Kodeks Dyplomatyczny Wielkopolski,
       vol. 2, but gives no entry number, so it is not in the edition's holding of the
@@ -332,53 +245,11 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [Triebenfeld](/people/triebenfeld/)
       Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
 
-- [ ] **The Prince's age: keep birth year 1746?** (`t126-the-prince-s-age`, question). In November 1814 Triebenfeld wrote that Prince Hohenlohe-Ingelfingen was "nearly 66",
-      but the reference works' birth date of 31 January 1746 makes him 68. The edition
-      keeps 1746; confirm or change it.
-      Options: Keep 1746 / Change the birth year
-      Concerns: [Prince Hohenlohe-Ingelfingen](/people/hohenlohe/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
-- [ ] **Paweł Prusimski's office: which title?** (`t127-pawe-prusimski-s-office`, question). The press report of 1754 calls Paweł Prusimski chamberlain, the decree of 1784 sub-
-      chamberlain (subcamerarius), and one passage of its English podskarbi (treasurer).
-      His page says the King's chamberlain. Which title should the edition use?
-      Options: Chamberlain / Sub-chamberlain / Treasurer (podskarbi)
-      Concerns: [Prusimski family](/people/prusimski/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
-- [ ] **Chełmski's loan to Prusimski: 12,000 or 36,000 ducats?** (`t128-chemski-s-loan-to`, question). Stanisław Chełmski's note of 1794 is for 12,000 ducats, but Triebenfeld's memorandum of
-      1815 says Prusimski pledged Trąbczyn to Chełmski for 36,000 ducats. The pages
-      follow the note; confirm or change.
-      Options: 12,000 (the note) / 36,000 (Triebenfeld)
-      Concerns: [Stanisław Chełmski](/people/stanislaw-chelmski/), [Nr. 421](/sources/ihagrrep7cnr421/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
 - [ ] **The restoration of 1807: which date?** (`t129-the-restoration-of-1807`, question). The Governing Commission's resolution returning Michalina Dąbska's Prusimski estates is
       of 21 July 1807; later documents give 5 June (Napoleon's decree for Wybicki,
       extended to her) and 1 July. The pages follow 21 July. Confirm?
       Options: 21 July / 5 June / 1 July
       Concerns: [AGAD 1/174/0/1/6](/sources/agad1174016/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
-- [ ] **The sale of 1698: was Władysław Anna Bojanowska's brother or son?** (`t130-the-sale-of-1698`, question). The boundary decree in Konin Gr.145 has Anna Bojanowska act in the sale of 1698 for "her
-      brother Władysław" Trąmpczyński, while the family pages have him as her son. Which
-      is right?
-      Options: Brother (the decree) / Son (the family pages)
-      Concerns: [Konin Gr.145](/sources/app53170koningr145/), [Władysław Trąmpczyński](/people/wladyslaw-otto-trampczynski/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
-- [ ] **Jezierski: one man or two?** (`t131-jezierski-one-man-or`, question). The documents' Xaver Jezierski is a canon of Włocławek, while Pachoński (1973) names a
-      General Xavier Jezierski at Venice. They are not shown to be one man; should the
-      edition treat them as one or two?
-      Options: Two men / One man / Leave undecided
-      Concerns: [Jezierski](/people/jezierski/), [Pachoński (1973)](/literature/pachonski1973/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
-- [ ] **Keep Kościuszko's and Lubecki's dates from reference works?** (`t132-keep-kosciuszko-s-and`, question). The dates of Tadeusz Kościuszko (1746-1817) and Prince Lubecki (1778-1846) rest on
-      reference works only, not on the edition's documents or literature. Keep them as
-      they are?
-      Options: Keep / Mark as from reference works / Remove
-      Concerns: [Kościuszko](/people/kosciuszko/), [Lubecki](/people/lubecki/)
       Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
 
 ## Links to the sources online
@@ -440,3 +311,32 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       still carry marks of doubt. The notes of the holding have the details.
       Options: Leave them out / Make the careful attempt (all three) / Make the careful attempt on entry 3 only (the clearest)
       Concerns: [53/6/0/-/17](/sources/app536017/)
+
+## I. HA GR, Rep. 7 C, Nr. 3132 (added 2026-11-20)
+
+- [ ] **Insurgency era span (1794-1798 vs 1794-1803) and remaining Nr. 3132 points** (`t945-nr3132-remaining-points`, question). Smiłowice and Pawłów have been added to the places register (t111). Three smaller points
+      on Nr. 3132 remain: (1) The insurgency era's ownership line currently reads "1794
+      to 1798" (stopping at the 1798 Kościuszko copy); since Nr. 3132 carries Antoni
+      Prusimski's exile to his leave to return in May 1803, should the span change to
+      "1794 to 1803", or stay "1794 to 1798"? (2) Two unread words on the office slip
+      (q10 after "Sr.", q11 after "einem"). (3) The note identifying Minister von Voss,
+      which comes from Claude's knowledge rather than the file.
+      Options: Change era span to "1794 to 1803" / Leave era span as "1794 to 1798"
+      Concerns: [Nr. 3132](/sources/ihagrrep7cnr3132/)
+      Full discussion: NEEDS_CONFIRMATION, "I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803 (added 2026-11-20, branch `trampczynski-family`, published 2026-11-20)".
+
+## Oe 1 Bü 9454
+
+- [ ] **Check four words from the sweep of Oe 1 Bü 9454 against the scans** (`t946-oe1bu9454-scan-words`, task). Split from t114 (Massow is settled). Four words from the sweep of Oe 1 Bü 9454 still
+      need a check against the scans, chiefly letter 21's "an die Genuenſter Fürſt",
+      where both readers read "Fürſt" but could not settle the word before it.
+      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
+
+## The gazetteer
+
+- [ ] **Augustynów inhabitants: 358 or 368?** (`t947-augustynow-inhabitants`, question). Split from t117 (Orliny and Czarna Góra are settled). Augustynów's inhabitants are 358
+      in the gazetteer and 368 in the converted Słownik geograficzny text (t. XV, p.
+      51); checking the page image will settle which figure the print gives.
+      Options: 358 / 368
+      Concerns: [Augustynów](/places/augustinow/)
+      Full discussion: NEEDS_CONFIRMATION, "The gazetteer's candidate places (2026-11-21)".

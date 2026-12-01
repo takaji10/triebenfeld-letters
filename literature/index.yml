@@ -65,6 +65,10 @@ patterns:
     # the print's own bracket, "Dambski[ej]" — the edition's documents write
     # the -kiey forms, which its own pattern takes.
     prusimska: 'D[ąa]m?bskie[jy](?![a-zà-ÿ])|Dambski\[ej\]'
+    # Xaver Jezierski carries only_in in people.yml, so the literature needs
+    # its own form for Pachoński (1973), p. 119 ("le général Xavier Jezierski",
+    # treated as one man at the editor's word, 2026-12-01, to-do t131).
+    jezierski: 'Jezierski(?![a-zà-ÿ])'
   place:
     # The black register's list of the Prince's Konin estates: Materialien
     # p. 159 prints "Trombczyn", Feuerbrände 2-80 "Trobozyn" and "Szellewen".
@@ -760,6 +764,11 @@ people:
     # church be handed to the Evangelicals — not the edition's Joannes
     # Jankowski de Łukom of the Konin court record.
     Jankowski: "no: Josef Jankowski, a Roman Catholic burgher of Peisern (Kneifel 1937); not Joannes Jankowski de Łukom of the Konin court record"
+  jezierski:
+    # Pachoński (1973), p. 119: "le général Xavier Jezierski" among the Polish
+    # émigrés at Venice; treated as one man with the canon Xaver Jezierski at
+    # the editor's word (2026-12-01, to-do t131).
+    Jezierski: yes
   kuester:
     # All the hits (Kneifel 1937, the STATISTIK blocks) are the office of
     # Küster, the sexton, in the buildings' rooms, the salary tables and the
@@ -1591,3 +1600,23 @@ places:
     # Botkowo und Winiec weit unter Wert wieder verkauft" — the lordship
     # among those the prince sold; the print's own spelling, the o for the a.
     Zogorowo: yes
+  pawlow:
+    # Antoni Prusimski's estate of Pawłowo (Pawłów) near Kiszkowo, later held
+    # by the Miączyńskis (Żychliński 1885, 1891; Łukasiewicz 1997). Added
+    # 2026-12-01 (to-do t111).
+    Pawłowa: yes
+    Pawłowie: yes
+    Pawłowo: yes
+    Pawłowskie: yes
+    Pawłowskiéj: yes
+    Pawłowski:
+      default: "no: surname Pawłowski (Kneifel 1937, Rusiński 1947), not the estate"
+      except:
+        zychlinski1891/221: "yes: 'klucz Pawłowski', the Pawłowo estate"
+    Pawlowka: "no: Piotrow und Pawlowka in Kalisz (Feuerbrände), not Pawłowo near Kiszkowo"
+    Pawlowo: "no: Piotrow und Pawlowo in Kalisz (Materialien), not Pawłowo near Kiszkowo"
+    Pawlowska: "no: Kalisch estate Pawlowska (Feuerbrände), not Pawłowo near Kiszkowo"
+    Pawłowska: "no: surname Wolnicz-Pawłowska (NMPol), not the estate"
+  smilowice:
+    # Antoni Prusimski's Kuyavian estate (Pachoński 1982). Added 2026-12-01 (t111).
+    Śmiłowicach: yes

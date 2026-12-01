@@ -310,6 +310,10 @@ segments:
     47,Zeer Kristiian,47,,,,,,,,,,,42,99,,
 
     48,Bandzert Morits,48,,,,,,,,,,,36,135,,'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="3" class="no">No. of the farmstead, in order.</th><th rowspan="3" class="name">Farmsteads
@@ -432,6 +436,13 @@ segments:
     64,Gerke Gotfrid,64,,,,,,,,,,,5,277,,
 
     65,Tselmer Mikhail,65,,,,,,,,,,,36,254,,'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
+  - de: Цельмера
+    en: Tselmera
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="3" class="no">No. of the farmstead, in order.</th><th rowspan="3" class="name">Farmsteads
@@ -554,6 +565,10 @@ segments:
     81,Sheinfish Vilgelm,81,,,,,,,,,,,54,218,,
 
     82,Rogatskii Stanislav,82,,,,,,,,,,,16,269,,'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="3" class="no">No. of the farmstead, in order.</th><th rowspan="3" class="name">Farmsteads

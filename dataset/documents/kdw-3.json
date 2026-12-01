@@ -85,6 +85,17 @@
    "doc_line": 4
   },
   {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawlowo",
+   "page": 1,
+   "page_id": "0003_a",
+   "scan": "",
+   "line": 21,
+   "doc_line": 4
+  },
+  {
    "entity": "imielno",
    "display": "Imielno",
    "kind": "place",
@@ -100,6 +111,28 @@
    "display": "Imielno",
    "kind": "place",
    "surface": "Imielno",
+   "page": 1,
+   "page_id": "0003_a",
+   "scan": "",
+   "line": 22,
+   "doc_line": 5
+  },
+  {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawlowo",
+   "page": 1,
+   "page_id": "0003_a",
+   "scan": "",
+   "line": 22,
+   "doc_line": 5
+  },
+  {
+   "entity": "pawlow",
+   "display": "Pawłów",
+   "kind": "place",
+   "surface": "Pawłowo",
    "page": 1,
    "page_id": "0003_a",
    "scan": "",

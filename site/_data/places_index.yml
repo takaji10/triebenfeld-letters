@@ -138,6 +138,12 @@ tier1:
   kind_en: Mounds
   kind_de: Hügel
   german: ''
+- slug: czarna-gora
+  name: Czarna Góra
+  name_de: Czarna Góra
+  kind_en: hill
+  kind_de: hill
+  german: ''
 - slug: czarna-struga
   name: Czarna Struga
   name_de: Czarna Struga
@@ -620,6 +626,16 @@ tier1:
   kind_en: Village
   kind_de: Dorf
   german: ''
+- slug: orlina-duza
+  name: Orliny
+  name_de: Orliny
+  see: Orlina Duża
+  kind_en: ''
+  kind_de: ''
+  german: ''
+  sees:
+  - slug: orlina-duza
+    name: Orlina Duża
 - slug: osiny
   name: Osiny
   name_de: Osiny
@@ -1715,6 +1731,12 @@ tier2:
   kind_en: City
   kind_de: Stadt
   german: ''
+- slug: pawlow
+  name: Pawłów
+  name_de: Pawłów
+  kind_en: Estate
+  kind_de: Gut
+  german: ''
 - slug: petersdorff
   name: Petersdorf
   name_de: Petersdorf
@@ -1840,6 +1862,12 @@ tier2:
   name_de: Schlawenschitz
   kind_en: Village
   kind_de: Dorf
+  german: ''
+- slug: smilowice
+  name: Smiłowice
+  name_de: Smiłowice
+  kind_en: Estate
+  kind_de: Gut
   german: ''
 - slug: sommerfeld
   name: Sommerfeld

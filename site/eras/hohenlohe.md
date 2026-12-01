@@ -126,6 +126,25 @@ Prince was still [petitioning against the refusal two years later]({{ '/document
 From then on the Prince kept estates he could not afford, and turned from trying to
 exchange them to raising money on them.
 
+The Prince also had to fend off Antoni Prusimski's creditors. Before joining the rising,
+Prusimski had borrowed 12,000 ducats in gold from his neighbour Stanisław Chełmski of Łukom
+on 16 June 1794, giving a written undertaking that Chełmski might enter Trąbczyn and its
+villages if the loan was not repaid by St John's Day 1795
+([the suit and bond]({{ '/documents/ihagrrep7cnr421/6/' | relative_url }})). After
+Prusimski fled, Chełmski took possession of Trąbczyn and Nowawies, only to be forced out
+when a higher court ruled for Hohenlohe-Ingelfingen; a copy of Chełmski's suit against
+Prusimski before the Government at Poznań carries the date 19 March 1799, though its own
+references to the Fiscus's eviction suit of December 1795 and to a hearing in February of
+"this year" fit 1796. Referred to the Prussian Fiscus, the state treasury holding the
+confiscated property, Chełmski saw his suit dismissed by the Government at Kalisz and
+petitioned the King in October and December 1799, but the King refused him
+([Chełmski's petition]({{ '/documents/ihagrrep7cnr421/1/' | relative_url }}),
+[the King's answer]({{ '/documents/ihagrrep7cnr421/3/' | relative_url }})). In a
+memorandum of 1815 Triebenfeld recalled the pledge of Trąbczyn to Chełmski as 36,000 ducats
+([Triebenfeld's memorandum]({{ '/documents/oe1bu9454/286/' | relative_url }})); the
+government file's 12,000 ducats, backed by the copy of Prusimski's own bond, is likely the
+right figure, though it is not known why Triebenfeld wrote a different sum.
+
 His title was challenged too. Michalina Prusimska, Antoni Prusimski's daughter and still a
 minor, sued him through her guardian before the Government at Poznań, the province's high
 court, for the Brzyce estates, which she claimed as her mother's property

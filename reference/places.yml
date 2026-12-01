@@ -2032,6 +2032,27 @@ places:
     tier: Source-confirmed
     variants:
     - Kolonia Lissewo
+  smilowice:
+    display: Smiłowice
+    kind: estate
+    # Antoni Prusimski's Kuyavian estate, confiscated after 1794 and granted to
+    # Lieutenant General von Brünneck (I. HA GR, Rep. 7 C, Nr. 3132; added at
+    # the editor's word, 2026-12-01, to-do t111).
+    match: '[SŚ]mi[lł]owic\w*'
+    tier: Text-confirmed
+    variants:
+    - Smilowice
+    - Smilowicer
+  pawlow:
+    display: Pawłów
+    kind: estate
+    # Antoni Prusimski's estate, confiscated after 1794 (I. HA GR, Rep. 7 C,
+    # Nr. 3132; added at the editor's word, 2026-12-01, to-do t111).
+    match: 'Paw[lł]ow\w*'
+    tier: Text-confirmed
+    variants:
+    - Pawlow
+    - Pawlower
 reject:
 - beden
 - bendlin[?]

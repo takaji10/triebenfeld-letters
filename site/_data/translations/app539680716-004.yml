@@ -155,6 +155,10 @@ segments:
     44,Rash Frid. Ivan,53,196
 
     45,Bandzert Eman.,4,48'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="1" class="no"></th><th rowspan="1" class="name">In pencil: the year 1875</th><th
@@ -209,6 +213,13 @@ segments:
     59,Gints Liudv. — 39-245,16,287
 
     60,Shtark Daniil,8,157'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
+  - de: Цельмера
+    en: Tselmera
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="1" class="no"></th><th rowspan="1" class="name">In pencil: the year 1875</th><th
@@ -263,6 +274,10 @@ segments:
     74,Khaupt Gotl. — Ferd. Shmekhel,8,124
 
     75,Khaupt Gotfr.,31,98'
+  names:
+  - de: Цельмеръ
+    en: Tselmer
+    kind: person
   html: '<div class="ledger-wrap"><table class="ledger">
 
     <thead><tr><th rowspan="1" class="no"></th><th rowspan="1" class="name">In pencil: the year 1875</th><th
