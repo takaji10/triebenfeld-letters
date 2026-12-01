@@ -260,8 +260,10 @@ Worth knowing from the reading:
   report is of 20 April 1816 (document 11), the drafts it orders were signed on
   28 April (12, 13), and the report was passed to the third section on 3 May 1816
   (14). The "Paris 18 Nov 1815" above the note is another thing, the chancery's
-  mark of receipt. Stägemann's lines read "Bln 13 April" on the scan; other
-  readings of his note are proposed in t952.
+  mark of receipt. Stägemann's lines read "Bln 13 April" on the scan.
+  **His note was read again on the scan and corrected** (the editor's yes, t952,
+  2026-12-01; `intake/changes.yml`): the reading of 2026-10-01 had already
+  suspected "Hauptbank", "intabulirten Capitalien" and "für den Fürsten".
 - The Prince is "verstorben" in the papers of 1820; his heirs make the claim.
 - Zerboni thought the claim nearly worthless (Trąbczyn run down and loaded
   with debt), and the ministry passed it to St Petersburg only as a matter of

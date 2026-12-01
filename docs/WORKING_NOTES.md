@@ -6070,3 +6070,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   all changed forms by eye, and every capital Ł and Ś on the page, before calling a file done.
 - **An undated note in a government file is dated by what acts on it**: the decree, the drafts and the
   registry mark that follow it, and the receipt mark above it, which is a different thing from the note.
+- **`regenerate.py` has no `--help`**: any flag but `--unit` and `--site` is ignored and it starts building
+  every holding (2026-12-01, cut off in its self-check, nothing written). Read the script instead.
+- **A corrected passage keeps the glossary's terms in English**: after `build_site_data.py`, look at the diff
+  of `site/_data/glossary.yml`; a document that drops out means a term was reworded away ("intabulated").
+- **A holding's `reading.json` lists doubtful words**: look there before re-reading a garbled passage (it had
+  the right guesses for Stägemann's note), and take settled ones out of it.

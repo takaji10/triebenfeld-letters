@@ -1480,7 +1480,7 @@ people:
     identity: "Rath Schröder (letter 3). Added 2026-09-28 in the names pass."
   jordan:
     display: "Jordan"
-    match: '(?<=Rath )Jordan|(?<=hat )Jordan|Jordan(?= mir)|(?<=v )Jordan|(?<=Gericht )Jordan'
+    match: '(?<=Rath )Jordan|(?<=hat )Jordan|Jordan(?= mir)|(?<=v )Jordan|(?<=GStR )Jordan'
     tier: "Context-inferred"
     variants: []
     identity: "Legationsrath Jordan (letters 2, 268). Added 2026-09-28 in the names pass."

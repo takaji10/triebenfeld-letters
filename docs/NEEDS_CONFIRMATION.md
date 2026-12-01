@@ -142,8 +142,8 @@ them). Gathering the facts turned up these differences, none of which
 changes a page until you rule:
 
 - **Triebenfeld's death: settled 2026-12-01** (t125): the note's 13 April is 1816,
-  so he died between 31 January and 13 April 1816. Open beside it: the garbled
-  lines of the note itself (t952).
+  so he died between 31 January and 13 April 1816. The note's garbled
+  lines were corrected the same day (t952).
 - **Removed from Michalina Prusimska's documents**: the decree of 1784
   (Poznań Gr.1181), whose "Prusimska" are Katarzyna and Teresa of the
   earlier generations.

@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 2 question, 2 decision, 8 task, 11 claude, 8 waiting.
+30 open: 1 question, 2 decision, 8 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -199,24 +199,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **German summaries to be written all at once, later** (`t124-german-summaries-to-be`, waiting). The English summaries were rewritten to the new house style on 2026-11-25, but the
       German ones were not. At your word they will be redone together in one German
       pass. Nothing to do until you give that word.
-
-- [ ] **Stägemann's note of 13 April 1816: correct the garbled lines?** (`t952-stagemann-note-readings`, question). Stägemann's note in the margin of Zerboni's report (Nr. 12765, document 10) is the paper
-      that calls Triebenfeld dead. Its last lines make no sense as transcribed. From the
-      scan Claude reads: "nur aus Mitleid für den p Leixner" (now "und aus Mitleid für
-      Leixner"); "durch die Hauptbank, als Inhaberin der darauf intabulirten Capitalien,
-      besonders zur Sprache gebracht werden, und es kommt jetzt nur darauf an" (now
-      "durch die HauptAmt, als Inselung der durch intalulirten Capitulien, ... und kommt
-      just mir daruf an"); "für den H Fürsten zu Hohenlohe wegen der Trąbczynschen Güter
-      beim Russisch Kaiserl. Hofe verwende" (now "für vielen Fürsten ... kein zusch[?].
-      Meisten[?]. Hofe werden"); "daher diese Sache dem H GStR Jordan wiederum
-      vorzulegen Bln 13 April" (now "dem Hn Gericht Jordan widerum erfolgen bey 13
-      April"). In English: Triebenfeld took an interest in Kolno and Kamionna only out
-      of pity for Leixner; the main bank will raise that matter as holder of the
-      mortgages; all that remains is for the ministry to intercede with the Russian
-      court about Trąbczyn, so the matter is to be laid before Jordan again. Berlin, 13
-      April. If you agree, the text, the English and the summary are corrected.
-      Options: Yes, all four / Show me a spot sheet first / Leave as it is
-      Concerns: [document 10](/documents/iiihamdaiiinr12765/10/)
 
 ## Links to the sources online
 

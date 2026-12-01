@@ -942,8 +942,8 @@
   initial_en: "I"
   sort_de: "intabulation"
   initial_de: "I"
-  docs: 15
-  docs_list: [{"url": "/documents/oe1bu14525/18/", "text": "Oe 1 Bü 14525, 18"}, {"url": "/documents/oe1bu14526/2/", "text": "Oe 1 Bü 14526, 2"}, {"url": "/documents/oe1bu14525/25/", "text": "Oe 1 Bü 14525, 25"}, {"url": "/documents/oe1bu14525/21/", "text": "Oe 1 Bü 14525, 21"}, {"url": "/documents/oe1bu14526/18/", "text": "Oe 1 Bü 14526, 18"}, {"url": "/documents/oe1bu14526/19/", "text": "Oe 1 Bü 14526, 19"}, {"url": "/documents/oe1bu14526/5/", "text": "Oe 1 Bü 14526, 5"}, {"url": "/documents/oe1bu14526/22/", "text": "Oe 1 Bü 14526, 22"}, {"url": "/documents/oe1bu9454/64/", "text": "Oe 1 Bü 9454, 64"}, {"url": "/documents/oe1bu9454/201/", "text": "Oe 1 Bü 9454, 201"}, {"url": "/documents/iiihamdaiiinr12765/10/", "text": "III. HA MdA, III Nr. 12765, 10"}, {"url": "/documents/iiihamdaiiinr12765/15/", "text": "III. HA MdA, III Nr. 12765, 15"}, {"url": "/documents/iiihamdaiiinr12366/4/", "text": "III. HA MdA, III. Nr. 12366, 4"}, {"url": "/documents/iiihamdaiiinr12366/5/", "text": "III. HA MdA, III. Nr. 12366, 5"}]
+  docs: 14
+  docs_list: [{"url": "/documents/oe1bu14525/18/", "text": "Oe 1 Bü 14525, 18"}, {"url": "/documents/oe1bu14526/2/", "text": "Oe 1 Bü 14526, 2"}, {"url": "/documents/oe1bu14525/25/", "text": "Oe 1 Bü 14525, 25"}, {"url": "/documents/oe1bu14525/21/", "text": "Oe 1 Bü 14525, 21"}, {"url": "/documents/oe1bu14526/18/", "text": "Oe 1 Bü 14526, 18"}, {"url": "/documents/oe1bu14526/19/", "text": "Oe 1 Bü 14526, 19"}, {"url": "/documents/oe1bu14526/5/", "text": "Oe 1 Bü 14526, 5"}, {"url": "/documents/oe1bu14526/22/", "text": "Oe 1 Bü 14526, 22"}, {"url": "/documents/oe1bu9454/64/", "text": "Oe 1 Bü 9454, 64"}, {"url": "/documents/oe1bu9454/201/", "text": "Oe 1 Bü 9454, 201"}, {"url": "/documents/iiihamdaiiinr12765/15/", "text": "III. HA MdA, III Nr. 12765, 15"}, {"url": "/documents/iiihamdaiiinr12366/4/", "text": "III. HA MdA, III. Nr. 12366, 4"}, {"url": "/documents/iiihamdaiiinr12366/5/", "text": "III. HA MdA, III. Nr. 12366, 5"}]
 - id: "kammer"
   kind: "law"
   lang: "de"
