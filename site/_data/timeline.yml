@@ -119,15 +119,18 @@
   when: June 1589
   era: prusimski-boundary
   title: Trąbczyn sues its neighbour at Łukom over a flooded wood
-  note: 'Albertus Trąmpczyński charges Thomas Łukomski before the land court at Konin: a pond raised at Łukom has flooded woodland and meadow of Trąbczyn, Nowa Wieś and Osiny. The court orders an inspection — the first document of a quarrel the two estates will carry on for two hundred years.'
+  note: 'Albertus Trąmpczyński charges Thomas and Stanislaus Łukomski before the land court at Konin: a pond raised at Łukom has flooded woodland and meadow of Trąbczyn, Nowa Wieś and Osiny. The court orders an inspection — the first documents of a quarrel the two estates will carry on for two hundred years.'
   sources:
-  - text: land court of Konin, 1589
+  - text: land court of Konin, 1589, against Thomas
     url: /documents/app536017/1/
-    text_de: Landgericht Konin, 1589
+    text_de: Landgericht Konin, 1589, gegen Thomas
+  - text: against Stanislaus
+    url: /documents/app536017/2/
+    text_de: gegen Stanislaus
   kind: estate
   when_de: Juni 1589
   title_de: Trąbczyn verklagt seinen Nachbarn in Łukom wegen eines überschwemmten Waldes
-  note_de: Albertus Trąmpczyński wirft Thomas Łukomski vor dem Landgericht in Konin vor, in Łukom einen Teich angelegt zu haben, der Wald und Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmt habe. Das Gericht ordnet eine Besichtigung an — das erste Dokument eines Streits, den die beiden Güter zweihundert Jahre lang führen werden.
+  note_de: Albertus Trąmpczyński wirft Thomas und Stanislaus Łukomski vor dem Landgericht in Konin vor, in Łukom einen Teich angelegt zu haben, der Wald und Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmt habe. Das Gericht ordnet eine Besichtigung an — die ersten Dokumente eines Streits, den die beiden Güter zweihundert Jahre lang führen werden.
 - date: '1644'
   id: 1644-boundary-marks-cut-in-the-lukom-wood
   when: '1644'

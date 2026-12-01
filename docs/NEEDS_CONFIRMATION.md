@@ -9,6 +9,20 @@ reason to change the text without the editor.
 The `review/<slug>/` files named below are generated and not in the
 repository; they are on the working machine.
 
+## 53/6/0/-/17: the entries of 1589 (documents 2 to 4 added 2026-12-01)
+
+- **Two readings against document 1** (to-do t950): "a to" / "alias" before
+  "zalial drzewa" (leaf 27v), "Ex certus" / "Exortis" at the head of "Eorundem
+  Visio" (leaf 28v). The editor's stand, marked [?]. Offered: "Judicialibus"
+  for document 1's "motibus[?]".
+- **Identifications, Claude's** (t951): Nicolaus Trąmpczyński of documents 3 and
+  4 = Mikołaj, heir of Szetlewo, of the decree of 1775; the lake "Garmyn" = the
+  pond "Garmin" of the division of 1693; the "perpetual division" among three =
+  that of 1522 among the brothers Wojciech, Mikołaj and Stanisław. "Minus
+  Sethliewo" is taken for Szetlewek, "maius" for Szetlew.
+- **Places of the bounds without an entry**: the manor farm "Drzezgi", "Kurowo",
+  the estate of Biskupice (the gazetteer has its tavern and field only).
+
 ## APP 53/17/0/-/Konin Gr.150: Zielonacki's citation of 1781 (added 2026-11-29)
 
 Two identifications of Claude's: the citation is the copy that Konin Gr.118, document 2, notes as "in

@@ -2,26 +2,20 @@
 # reference/connections.yml: the connections between documents
 # of different holdings, keyed by document.
 agad1169011745-1:
-- de: 'Das Häuser- und Einwohnerregister des Generaldirektoriums (die Seiten tragen kein Datum; das Archiv datiert den Band auf 1797) zählt dieselben Dörfer in Häusern und Menschen: „Haul. Lazy." 5 Häuser und 42 Menschen — eine Zeile, die eine frühere Anmerkung für wahrscheinlich die Łazińskie Olędry hielt, nicht für das Dorf Łazy —, die Hauländerei von Trąpczyn 34 Häuser und 271 Menschen, Stara Huta von Trąpczyn 2 Häuser. Die beiden Register, acht Jahre auseinander, zählen denselben Grund zweimal — Herdgeld 1789, Häuser und Menschen 1797.'
-  en: 'The General Directory''s house-and-population register (the pages carry no date; the archive dates the volume 1797) counts the same villages in houses and people: "Haul. Lazy." 5 houses and 42 people — a row an earlier note took to be probably the Łazińskie Olędry, not the village of Łazy it appears beside —, the Hauland of Trąpczyn 34 houses and 271 people, Stara Huta of Trąpczyn 2 houses. The two registers, eight years apart, count the same ground twice — hearth money in 1789, houses and people in 1797.'
-  id: two-counts-trabczyn
+- id: two-counts-trabczyn
   others:
   - label_de: 53/64/0/-/Kalisz Tab.21, Dokument 1 (1789)
     label_en: 53/64/0/-/Kalisz Tab.21, document 1 (1789)
     permalink: /documents/app53640kalisztab21/1/
     uid: app53640kalisztab21-1
 agad1174016-2:
-- de: Das Protokoll des Registers desselben Tages trägt dieselbe Resolution, unterschrieben von Małachowski als Präsidenten und Łuszczewski als Generalsekretär — derselbe Beschluss wie der Entwurf der Akte, von zwei Stellen der Kommission verwahrt.
-  en: The register's protocol of the same day carries the same resolution, signed by Małachowski as President and Łuszczewski as General Secretary — the same decision as the file's draft, kept by two offices of the Commission.
-  id: dabska-resolution-two-offices
+- id: dabska-resolution-two-offices
   others:
   - label_de: 1/174/0/2/73, Dokument 1 (21. Juli 1807)
     label_en: 1/174/0/2/73, document 1 (21 July 1807)
     permalink: /documents/agad11740273/1/
     uid: agad11740273-1
-- de: Zehn Jahre zuvor, am 16. Februar 1797, hatte der Großkanzler Goldbeck dem König Wybicki, Niemoiewski und Prusimski (geschrieben „Prudzinski“) unter den Haupträdelsführern des Aufstands von 1794 genannt, die geflohen waren, so dass nur ihr zurückgelassenes Vermögen eingezogen werden konnte. Diese Resolution stellt die Güter des zweiten und die der Tochter des dritten unter das für den ersten ergangene Urteil.
-  en: Ten years earlier, on 16 February 1797, the Grand Chancellor Goldbeck had named Wybicki, Niemoiewski and Prusimski (written "Prudzinski") to the King among the chief ringleaders of the rising of 1794 who had fled, so that only the property they left behind could be confiscated. This resolution brings the estates of the second, and of the third's daughter, under the judgment given for the first.
-  id: fled-ringleaders-restitution-1807
+- id: fled-ringleaders-restitution-1807
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3067, Dokument 1 (16. Februar 1797)
     label_en: I. HA GR, Rep. 7 C, Nr. 3067, document 1 (16 February 1797)
@@ -32,27 +26,21 @@ agad1174016-2:
     permalink: /documents/iiihamdaiiinr12366/1/
     uid: iiihamdaiiinr12366-1
 agad11740273-1:
-- de: Der Entwurf der Resolution der Kommission vom 21. Juli 1807, in Dresden gefertigt, erstreckt das dem Wybicki in Finckenstein gegebenen kaiserliche Dekret auf die Fälle von Michalina Dąbska, General Niemojewski und Wichrowski, damit die vom früheren preußischen Staat konfiszierten Güter an ihre wahren Eigentümer zurückkehren.
-  en: The draft of the Commission's resolution of 21 July 1807, drawn up at Dresden, extends the Emperor's decree given at Finckenstein for Wybicki to the cases of Michalina Dąbska, General Niemojewski and Wichrowski, so that the estates confiscated by the former Prussian government return to their rightful owners.
-  id: dabska-resolution-two-offices
+- id: dabska-resolution-two-offices
   others:
   - label_de: 1/174/0/1/6, Dokument 2 (21. Juli 1807)
     label_en: 1/174/0/1/6, document 2 (21 July 1807)
     permalink: /documents/agad1174016/2/
     uid: agad1174016-2
 agad11740273-2:
-- de: 'Die Bittschrift nennt die Güter „Oycu memu na rzecz Generałów Pruskich, Xięcia de Hohenlo[h]e, Bischoffswerder i Zanitz skonfiskowanych“. Der Bericht der preußischen Minister von 1803 sagt, welche an wen gingen: die Trąbczyner Güter an den Fürsten von Hohenlohe, die Pawłower an General von Sanitz, die Smiłowicer an General von Bischofswerder.'
-  en: 'The petition names the estates "Oycu memu na rzecz Generałów Pruskich, Xięcia de Hohenlo[h]e, Bischoffswerder i Zanitz skonfiskowanych". The Prussian ministers'' report of 1803 says which went to whom: the Trąbczyn estates to the Prince of Hohenlohe, the Pawłów estates to General von Sanitz, the Smiłowice estates to General von Bischofswerder.'
-  id: prusimski-estates-three-donees
+- id: prusimski-estates-three-donees
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3132, Dokument 5 (30. April 1803)
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
     permalink: /documents/ihagrrep7cnr3132/5/
     uid: ihagrrep7cnr3132-5
 app53150kaliszgr414-1:
-- de: Wawrzyniec Wstowski unterzeichnete auch das Exemplar der Einweisung, das am 9. November 1771 dem Amt Kalisz vorgelegt wurde. Es datiert das dritte Urteil gegen Antoni Prusimski auf 1770.
-  en: Wawrzyniec Wstowski also signed the copy of the delivery that was brought to the Kalisz office on 9 November 1771. It dates the third judgment against Antoni Prusimski to 1770.
-  id: lusnia-delivery-1771
+- id: lusnia-delivery-1771
   others:
   - label_de: 53/17/0/-/Konin Gr.142, Dokument 1 (4. November 1771)
     label_en: 53/17/0/-/Konin Gr.142, document 1 (4 November 1771)
@@ -71,9 +59,7 @@ app53150kaliszgr414-1:
     permalink: /documents/app53170koningr145/1/
     uid: app53170koningr145-1
 app53170koningr115-4:
-- de: Das Register des Amtes Konin vermerkt am 2. Dezember 1771, dass die Einweisung in den Wald Lusnia mit seinen Siedlern für Stanisław Chełmski vorgelegt wurde und das Schriftstück bei den vorgelegten Papieren liegt.
-  en: The register of the Konin office notes on 2 December 1771 that the delivery of the Lusnia wood with its settlers was brought in for Stanisław Chełmski, and that the paper is among those produced.
-  id: lusnia-delivery-1771
+- id: lusnia-delivery-1771
   others:
   - label_de: 53/17/0/-/Konin Gr.142, Dokument 1 (4. November 1771)
     label_en: 53/17/0/-/Konin Gr.142, document 1 (4 November 1771)
@@ -92,9 +78,7 @@ app53170koningr115-4:
     permalink: /documents/app53170koningr145/1/
     uid: app53170koningr145-1
 app53170koningr117-3:
-- de: Antoni Prusimskis Protest vom März 1778 gegen Chełmskis von Tracholz gekaufte Forderung, die nach seinen Worten auf einem Vertrag von 1744 über Eichenholz mit seinem Onkel Paweł beruht; die Übertragung, gegen die er protestiert, ist die, die Tracholz 1768 vor dem Gericht in Pyzdry vornahm.
-  en: Antoni Prusimski's protest of March 1778 against Chełmski's claim bought from Tracholz, which he says rests on a contract of 1744 for oak timber with his uncle Paweł; the transfer he protests against is the one Tracholz made before the Pyzdry court in 1768.
-  id: tracholz-transfer-and-chelmski-suit
+- id: tracholz-transfer-and-chelmski-suit
   others:
   - label_de: 53/21/0/-/Pyzdry Gr.75, Dokument 1 (7. September 1768)
     label_en: 53/21/0/-/Pyzdry Gr.75, document 1 (7 September 1768)
@@ -117,9 +101,7 @@ app53170koningr117-3:
     permalink: /documents/app53170koningr120/2/
     uid: app53170koningr120-2
 app53170koningr117-8:
-- de: Der Bericht des Boten vom 15. April 1778 über die königliche Ladung vor das Krontribunal wegen der von Tracholz gekauften Forderung Chełmskis; er nennt Tracholz schon „olim“, den Verstorbenen.
-  en: The messenger's report of 15 April 1778 on the royal citation before the Crown Tribunal over the claim Chełmski bought from Tracholz, whom it already calls "olim", the late.
-  id: tracholz-transfer-and-chelmski-suit
+- id: tracholz-transfer-and-chelmski-suit
   others:
   - label_de: 53/21/0/-/Pyzdry Gr.75, Dokument 1 (7. September 1768)
     label_en: 53/21/0/-/Pyzdry Gr.75, document 1 (7 September 1768)
@@ -142,9 +124,7 @@ app53170koningr117-8:
     permalink: /documents/app53170koningr120/2/
     uid: app53170koningr120-2
 app53170koningr118-14:
-- de: 'Die königliche Ladung von 1781 zu einem Ortstermin in Grab, dem Gut von Paweł Prusimskis Witwe Katarzyna, vom Krontribunal angeordnet: Chełmski fordert die Zahlung der Summe, die der Kaufmann Tracholz ihm abgetreten hat, mit Zinsen.'
-  en: 'The royal citation of 1781 to a hearing on the ground at Grab, the estate of Paweł Prusimski''s widow Katarzyna, ordered by the Crown Tribunal: Chełmski claims payment, with interest, of the sum that the merchant Tracholz made over to him.'
-  id: tracholz-transfer-and-chelmski-suit
+- id: tracholz-transfer-and-chelmski-suit
   others:
   - label_de: 53/21/0/-/Pyzdry Gr.75, Dokument 1 (7. September 1768)
     label_en: 53/21/0/-/Pyzdry Gr.75, document 1 (7 September 1768)
@@ -166,9 +146,7 @@ app53170koningr118-14:
     label_en: 53/17/0/-/Konin Gr.120, document 2 (5 October 1786)
     permalink: /documents/app53170koningr120/2/
     uid: app53170koningr120-2
-- de: 'Stanisław Chełmskis Ladung zu einer Sitzung in Grab, die nach einer Vertagung auf den 3. Juni 1782 angesetzt war: Sie nennt neben Antoni Prusimski die Erbin der verstorbenen Katarzyna Prusimska, Teresa Bogdańska.'
-  en: 'Stanisław Chełmski''s citation to a sitting at Grab set, after an adjournment, for 3 June 1782: it names the late Katarzyna Prusimska''s heiress, Teresa Bogdańska, beside Antoni Prusimski.'
-  id: zielonacki-grab-1781
+- id: zielonacki-grab-1781
   others:
   - label_de: 53/17/0/-/Konin Gr.150, Dokument 1 (9. April 1781)
     label_en: 53/17/0/-/Konin Gr.150, document 1 (9 April 1781)
@@ -183,9 +161,7 @@ app53170koningr118-14:
     permalink: /documents/app5320pozgr1181/1/
     uid: app5320pozgr1181-1
 app53170koningr118-2:
-- de: Das Register des Amtes Konin vermerkt am 8. Mai 1781 die Meldung von Zielonackis Ladung Prusimskis nach Grab, mit einer Abschrift unter den vorgelegten Papieren; diese Abschrift ist sehr wahrscheinlich die Ladung vom 9. April.
-  en: The register of the Konin office notes on 8 May 1781 the report of Zielonacki's citation of Prusimski to Grab, with a copy among the papers produced; that copy is very probably the citation of 9 April.
-  id: zielonacki-grab-1781
+- id: zielonacki-grab-1781
   others:
   - label_de: 53/17/0/-/Konin Gr.150, Dokument 1 (9. April 1781)
     label_en: 53/17/0/-/Konin Gr.150, document 1 (9 April 1781)
@@ -200,9 +176,7 @@ app53170koningr118-2:
     permalink: /documents/app5320pozgr1181/1/
     uid: app5320pozgr1181-1
 app53170koningr120-2:
-- de: Die Ladung vom Oktober 1786 verlangt von Antoni Prusimski die Vorlage des Vertrags mit dem Kaufmann Jan Tracholz über den Verkauf eines Eichenwaldes, aus dem Chełmskis Forderung stammt; das Dokument schreibt den Namen „Trachultz“.
-  en: The citation of October 1786 requires Antoni Prusimski to produce the contract with the merchant Jan Tracholz for the sale of an oak wood, from which Chełmski's claim comes; the document writes the name "Trachultz".
-  id: tracholz-transfer-and-chelmski-suit
+- id: tracholz-transfer-and-chelmski-suit
   others:
   - label_de: 53/21/0/-/Pyzdry Gr.75, Dokument 1 (7. September 1768)
     label_en: 53/21/0/-/Pyzdry Gr.75, document 1 (7 September 1768)
@@ -225,9 +199,7 @@ app53170koningr120-2:
     permalink: /documents/app53170koningr118/14/
     uid: app53170koningr118-14
 app53170koningr142-1:
-- de: Wawrzyniec Wstowski unterzeichnete dieses Exemplar der Einweisung in den Wald Lusnia, das am 2. Dezember 1771 dem Amt Konin vorgelegt wurde. Es datiert das dritte Urteil gegen Antoni Prusimski auf 1771, mit „vergangen“ über einem gestrichenen „gegenwärtig“.
-  en: Wawrzyniec Wstowski signed this copy of the delivery of the Lusnia wood, which was brought to the Konin office on 2 December 1771. It dates the third judgment against Antoni Prusimski to 1771, with "past" written over a struck-out "present".
-  id: lusnia-delivery-1771
+- id: lusnia-delivery-1771
   others:
   - label_de: 53/17/0/-/Konin Gr.142, Dokument 2 (4. November 1771)
     label_en: 53/17/0/-/Konin Gr.142, document 2 (4 November 1771)
@@ -246,9 +218,7 @@ app53170koningr142-1:
     permalink: /documents/app53170koningr145/1/
     uid: app53170koningr145-1
 app53170koningr142-2:
-- de: Marcin Starza S[?]arnawski unterzeichnete dieses Exemplar der Einweisung in den Wald Lusnia, das ebenfalls am 2. Dezember 1771 in Konin vorgelegt wurde. Es schreibt zwei der Siedler Kines und Frinderberg.
-  en: Marcin Starza S[?]arnawski signed this copy of the delivery of the Lusnia wood, also brought to Konin on 2 December 1771. It spells two of the settlers Kines and Frinderberg.
-  id: lusnia-delivery-1771
+- id: lusnia-delivery-1771
   others:
   - label_de: 53/17/0/-/Konin Gr.142, Dokument 1 (4. November 1771)
     label_en: 53/17/0/-/Konin Gr.142, document 1 (4 November 1771)
@@ -267,17 +237,13 @@ app53170koningr142-2:
     permalink: /documents/app53170koningr145/1/
     uid: app53170koningr145-1
 app53170koningr145-1:
-- de: Das Grenzdekret bezeugt die Ansiedlung der Holländer auf den Trąbczyner Wäldern „wie die ihnen 1746 verliehenen Rechte bezeugen". Das Privileg selbst ist nicht erhalten; mit der Besichtigung von 1754 ist dieses Dekret der früheste erhaltene Zeuge davon.
-  en: The boundary decree attests the Hollanders' settlement on the Trąbczyn woods "as the rights granted them in 1746 attest". The privilege itself does not survive; with the inspection of 1754 this decree is the earliest surviving witness of it.
-  id: privilege-1746-chain
+- id: privilege-1746-chain
   others:
   - label_de: 53/968/0/-/783, Dokument 1 (19. Oktober 1860)
     label_en: 53/968/0/-/783, document 1 (19 October 1860)
     permalink: /documents/app539680783/1/
     uid: app539680783-1
-- de: Das Dekret der Grenzkommission von 1775 hebt die Einweisung in die Siedler und Gründe von Lusnia auf, die Wawrzyniec Wstowski am Montag nach Allerheiligen 1771 vornahm und die am Montag nach St. Andreas in Konin eingetragen wurde. Es datiert das letzte Urteil davor, in Kalisz eingetragen, auf 1770.
-  en: The decree of the boundary commission of 1775 sets aside the delivery of the Lusnia settlers and grounds that Wawrzyniec Wstowski made on the Monday after All Saints 1771 and that was entered at Konin on the Monday after Saint Andrew. It dates the last judgment before it, entered at Kalisz, to 1770.
-  id: lusnia-delivery-1771
+- id: lusnia-delivery-1771
   others:
   - label_de: 53/17/0/-/Konin Gr.142, Dokument 1 (4. November 1771)
     label_en: 53/17/0/-/Konin Gr.142, document 1 (4 November 1771)
@@ -295,10 +261,28 @@ app53170koningr145-1:
     label_en: 53/17/0/-/Konin Gr.115, document 4 (2 December 1771)
     permalink: /documents/app53170koningr115/4/
     uid: app53170koningr115-4
+- id: lukom-pond-1589
+  others:
+  - label_de: 53/6/0/-/17, Dokument 1 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 1 (12 June 1589)
+    permalink: /documents/app536017/1/
+    uid: app536017-1
+  - label_de: 53/6/0/-/17, Dokument 2 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 2 (12 June 1589)
+    permalink: /documents/app536017/2/
+    uid: app536017-2
+- id: szetlewek-trampczynskis-1589
+  others:
+  - label_de: 53/6/0/-/17, Dokument 3 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 3 (12 June 1589)
+    permalink: /documents/app536017/3/
+    uid: app536017-3
+  - label_de: 53/6/0/-/17, Dokument 4 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 4 (12 June 1589)
+    permalink: /documents/app536017/4/
+    uid: app536017-4
 app53170koningr150-1:
-- de: 'Die Ladung vom 9. April 1781 selbst: Stefan Zielonacki verlangt von Antoni Prusimski 21.000 Złoty für eine Schuld der verstorbenen Katarzyna Prusimska und die Rückgabe ihrer Güter aus Trąbczyn, vor dem Gericht in Grab.'
-  en: 'The citation of 9 April 1781 itself: Stefan Zielonacki demands 21,000 złoty from Antoni Prusimski for a debt of the late Katarzyna Prusimska, and the return of her goods from Trąbczyn, at the sitting at Grab.'
-  id: zielonacki-grab-1781
+- id: zielonacki-grab-1781
   others:
   - label_de: 53/17/0/-/Konin Gr.118, Dokument 2 (8. Mai 1781)
     label_en: 53/17/0/-/Konin Gr.118, document 2 (8 May 1781)
@@ -313,9 +297,7 @@ app53170koningr150-1:
     permalink: /documents/app5320pozgr1181/1/
     uid: app5320pozgr1181-1
 app5320pozgr1181-1:
-- de: Das Dekret von 1784 behandelt die 1745 für Katarzyna Prusimska gesicherten 40.000 Złoty und die Sitzung in Grab vom 3. Juni 1782; die Zakrzewskis gehören zu den Parteien, die einen Anteil am Nachlass ihres Mannes und seines Bruders beanspruchen.
-  en: The decree of 1784 goes over the 40,000 złoty secured for Katarzyna Prusimska in 1745 and the sitting at Grab of 3 June 1782; the Zakrzewskis are among the parties who claim a share of the estate of her husband and his brother.
-  id: zielonacki-grab-1781
+- id: zielonacki-grab-1781
   others:
   - label_de: 53/17/0/-/Konin Gr.150, Dokument 1 (9. April 1781)
     label_en: 53/17/0/-/Konin Gr.150, document 1 (9 April 1781)
@@ -330,9 +312,7 @@ app5320pozgr1181-1:
     permalink: /documents/app53170koningr118/14/
     uid: app53170koningr118-14
 app5321pyzdrygr75-1:
-- de: 'Die Übertragung selbst: Der Kaufmann Jan Tracholz tritt Chełmski seine Forderungen an den verstorbenen Paweł Prusimski ab, die Chełmski dann in den Prozessen von 1777 bis 1786 gegen Antoni Prusimski verfolgte.'
-  en: 'The transfer itself: the merchant Jan Tracholz makes over to Chełmski his claims against the late Paweł Prusimski, which Chełmski then pursued against Antoni Prusimski in the suits of 1777 to 1786.'
-  id: tracholz-transfer-and-chelmski-suit
+- id: tracholz-transfer-and-chelmski-suit
   others:
   - label_de: 53/6/0/-/46, Dokument 2 (20. Oktober 1777)
     label_en: 53/6/0/-/46, document 2 (20 October 1777)
@@ -354,10 +334,52 @@ app5321pyzdrygr75-1:
     label_en: 53/17/0/-/Konin Gr.120, document 2 (5 October 1786)
     permalink: /documents/app53170koningr120/2/
     uid: app53170koningr120-2
+app536017-1:
+- id: lukom-pond-1589
+  others:
+  - label_de: 53/6/0/-/17, Dokument 2 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 2 (12 June 1589)
+    permalink: /documents/app536017/2/
+    uid: app536017-2
+  - label_de: 53/17/0/-/Konin Gr.145, Dokument 1 (23. September 1776)
+    label_en: 53/17/0/-/Konin Gr.145, document 1 (23 September 1776)
+    permalink: /documents/app53170koningr145/1/
+    uid: app53170koningr145-1
+app536017-2:
+- id: lukom-pond-1589
+  others:
+  - label_de: 53/6/0/-/17, Dokument 1 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 1 (12 June 1589)
+    permalink: /documents/app536017/1/
+    uid: app536017-1
+  - label_de: 53/17/0/-/Konin Gr.145, Dokument 1 (23. September 1776)
+    label_en: 53/17/0/-/Konin Gr.145, document 1 (23 September 1776)
+    permalink: /documents/app53170koningr145/1/
+    uid: app53170koningr145-1
+app536017-3:
+- id: szetlewek-trampczynskis-1589
+  others:
+  - label_de: 53/6/0/-/17, Dokument 4 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 4 (12 June 1589)
+    permalink: /documents/app536017/4/
+    uid: app536017-4
+  - label_de: 53/17/0/-/Konin Gr.145, Dokument 1 (23. September 1776)
+    label_en: 53/17/0/-/Konin Gr.145, document 1 (23 September 1776)
+    permalink: /documents/app53170koningr145/1/
+    uid: app53170koningr145-1
+app536017-4:
+- id: szetlewek-trampczynskis-1589
+  others:
+  - label_de: 53/6/0/-/17, Dokument 3 (12. Juni 1589)
+    label_en: 53/6/0/-/17, document 3 (12 June 1589)
+    permalink: /documents/app536017/3/
+    uid: app536017-3
+  - label_de: 53/17/0/-/Konin Gr.145, Dokument 1 (23. September 1776)
+    label_en: 53/17/0/-/Konin Gr.145, document 1 (23 September 1776)
+    permalink: /documents/app53170koningr145/1/
+    uid: app53170koningr145-1
 app536046-2:
-- de: Das Dekret des Landgerichts Konin vom Oktober 1777 nennt die Übertragung als am Mittwoch vor Mariä Geburt 1768 vor dem Gericht in Pyzdry anerkannt, was sie auf den 7. September 1768 datiert, und ordnet einen Ortstermin in Trąbczyn an.
-  en: The decree of the Konin land court of October 1777 cites the transfer as acknowledged before the Pyzdry court on the Wednesday before the Nativity of the Virgin 1768, which dates it to 7 September 1768, and orders a hearing on the ground at Trąbczyn.
-  id: tracholz-transfer-and-chelmski-suit
+- id: tracholz-transfer-and-chelmski-suit
   others:
   - label_de: 53/21/0/-/Pyzdry Gr.75, Dokument 1 (7. September 1768)
     label_en: 53/21/0/-/Pyzdry Gr.75, document 1 (7 September 1768)
@@ -380,36 +402,28 @@ app536046-2:
     permalink: /documents/app53170koningr120/2/
     uid: app53170koningr120-2
 app53640kalisztab21-1:
-- de: 'Das Register der Herdsteuer der Woiwodschaft Kalisch, die Johannisrate von 1789, zählt die Dörfer des Gutes in Geld: Trąpczyn 80 zł, Łazy 12 zł 15 gr, Nowa Wieś 12 zł 15 gr, die Olędry Trąbczyńskie 35 zł und die Olędry Lusnie 35 zł.'
-  en: 'The hearth-tax register of the Kalisz voivodeship, the Midsummer instalment of 1789, counts the estate''s villages in money: Trąpczyn 80 zł, Łazy 12 zł 15 gr, Nowa Wieś 12 zł 15 gr, the Olędry Trąbczyńskie 35 zł and the Olędry Lusnie 35 zł.'
-  id: two-counts-trabczyn
+- id: two-counts-trabczyn
   others:
   - label_de: 1/169/0/1/1745, Dokument 1 (1797)
     label_en: 1/169/0/1/1745, document 1 (1797)
     permalink: /documents/agad1169011745/1/
     uid: agad1169011745-1
 app539680783-1:
-- de: 'Die Vorladung nennt, wer jenes Privileg verlieh: „Paweł z Kolna Prusiński" und seine Frau Katarzyna z Rozdrażewskich. Sie beruft sich auf den späteren Vertrag vom 18. Mai 1805, geschlossen zwischen dem Fürsten Hohenlohe und vierzehn Kolonisten der Gmina Trąbczyn vor seinem Patrimonialgericht zu Zagórów, dessen Weide- und Sammelrechte in den Studziankaer Wäldern der Prozess verteidigt.'
-  en: 'The summons names who granted that privilege: "Paweł z Kolna Prusiński" and his wife Katarzyna z Rozdrażewskich. It pleads the later contract of 18 May 1805, made between Prince Hohenlohe and fourteen colonists of the gmina of Trąbczyn before his patrimonial court at Zagórów, whose grazing and gathering rights in the Studzianka woods the suit defends.'
-  id: privilege-1746-chain
+- id: privilege-1746-chain
   others:
   - label_de: 53/17/0/-/Konin Gr.145, Dokument 1 (23. September 1776)
     label_en: 53/17/0/-/Konin Gr.145, document 1 (23 September 1776)
     permalink: /documents/app53170koningr145/1/
     uid: app53170koningr145-1
 ihagrrep7cnr1414-1:
-- de: Der Großkanzler, an den dieser Entwurf auch geht, schreibt dem König fünf Wochen später, am 16. Februar 1797, von den Haupträdelsführern des Aufstands, die sich mit der Flucht gerettet hatten, nennt Prusimski, geschrieben „Prudzinski“, unter ihnen und rät, die Konfiskation der Güter der geflohenen Rebellen bestehen zu lassen.
-  en: The Grand Chancellor to whom this draft also goes writes to the King five weeks later, on 16 February 1797, of the chief ringleaders of the rising who had saved themselves by flight, names Prusimski among them, written "Prudzinski", and advises that the confiscation of the fled rebels' estates stand.
-  id: prusimski-venice-goldbeck
+- id: prusimski-venice-goldbeck
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3067, Dokument 1 (16. Februar 1797)
     label_en: I. HA GR, Rep. 7 C, Nr. 3067, document 1 (16 February 1797)
     permalink: /documents/ihagrrep7cnr3067/1/
     uid: ihagrrep7cnr3067-1
 ihagrrep7cnr1414-2:
-- de: Der Resident berichtet, Prusimski sei „pour la mort de son epouse“ gebrochen. Der Bericht der Minister von 1803 sagt, seine Frau habe sich ihrer Gesundheit wegen in Italien aufhalten müssen und sei dort gestorben, und er habe von Italien aus vor der Konfiskation Hoffnung auf seine Rückkehr gemacht; 1803 lebte er in Dresden und durfte heimkehren.
-  en: The resident reports Prusimski broken "pour la mort de son epouse". The ministers' report of 1803 says that his wife had had to stay in Italy for her health and died there, and that he had held out hope of his return from Italy before the confiscation was decreed; in 1803 he was living at Dresden and was allowed home.
-  id: prusimski-wife-italy
+- id: prusimski-wife-italy
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3132, Dokument 5 (30. April 1803)
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
@@ -420,25 +434,19 @@ ihagrrep7cnr1414-2:
     permalink: /documents/iiihamdaiiinr12366/1/
     uid: iiihamdaiiinr12366-1
 ihagrrep7cnr3067-1:
-- de: Goldbeck rät dem König, bei jeder Begnadigung die Konfiskation gegen die ausgetretenen Rebellen zu belassen, „da besonders über die eingezogenen Güter größtentheils schon disponirt ist“. Ein halbes Jahr zuvor hatte er selbst mit Hoym dem König die Schenkungsurkunden für sieben Offiziere vorgelegt; die des Fürsten zu Hohenlohe-Ingelfingen bestand aus den Gütern Prusimskis, den die Promemoria, geschrieben „Prudzinski“, unter den geflohenen Rädelsführern nennt.
-  en: Goldbeck advises the King that, whatever pardon is granted, the confiscation of the rebels who had left the country should stand, "da besonders über die eingezogenen Güter größtentheils schon disponirt ist" — most of the confiscated estates had already been disposed of. Half a year earlier he had himself, with Hoym, laid before the King the deeds granting such estates to seven officers; the Prince of Hohenlohe-Ingelfingen's grant was made up of the estates taken from Prusimski, whom the promemoria names, written "Prudzinski", among the ringleaders who fled.
-  id: goldbeck-confiscated-estates-disposed
+- id: goldbeck-confiscated-estates-disposed
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)
     label_en: I. HA GR, Rep. 7 C, Nr. 3570, document 1 (9 August 1796)
     permalink: /documents/ihagrrep7cnr3570/1/
     uid: ihagrrep7cnr3570-1
-- de: Fünf Wochen vor der Promemoria hatte das Auswärtige Departement Goldbeck, mit Hoym und Schroetter, den Bericht des preußischen Residenten in Venedig über Anton Prusimski mitgeteilt, der sich dort aufhielt. Die Promemoria zählt ihn, geschrieben „Prudzinski“, zu den Haupträdelsführern, die „sich mit der Flucht gerettet“ haben.
-  en: Five weeks before the promemoria the foreign department had sent Goldbeck, with Hoym and Schroetter, the Prussian resident's report from Venice on Anton Prusimski, who was staying there. The promemoria counts him, written "Prudzinski", among the chief ringleaders who "haben sich mit der Flucht gerettet" — had saved themselves by flight.
-  id: prusimski-venice-goldbeck
+- id: prusimski-venice-goldbeck
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 1414, Dokument 1 (11. Januar 1797)
     label_en: I. HA GR, Rep. 7 C, Nr. 1414, document 1 (11 January 1797)
     permalink: /documents/ihagrrep7cnr1414/1/
     uid: ihagrrep7cnr1414-1
-- de: 'Drei der Haupträdelsführer, die die Promemoria als geflohen nennt und deren Vermögen eingezogen wurde — Wybicki, Niemoiewski und Prusimski (geschrieben „Prudzinski“) —, sind die Männer, deren Güter im Juli 1807 zurückkamen: Die Regierungskommission erstreckte das Urteil des Kaisers für Wybicki auf General Niemojewski, auf Wichrowski und auf Prusimskis Tochter Michalina Dąbska, und der Warschauer Bericht von 1818 über ihren Anspruch führt die Rückgaben an Wybicki und Niemojewski als Präzedenzfälle an.'
-  en: 'Three of the chief ringleaders the promemoria names as fled, their property confiscated — Wybicki, Niemoiewski and Prusimski (written "Prudzinski") — are the men whose estates came back in July 1807: the Governing Commission extended the Emperor''s judgment for Wybicki to General Niemojewski, to Wichrowski and to Prusimski''s daughter Michalina Dąbska, and the Warsaw report of 1818 on her claim cites the restitutions to Wybicki and Niemojewski as precedents.'
-  id: fled-ringleaders-restitution-1807
+- id: fled-ringleaders-restitution-1807
   others:
   - label_de: 1/174/0/1/6, Dokument 2 (21. Juli 1807)
     label_en: 1/174/0/1/6, document 2 (21 July 1807)
@@ -448,18 +456,14 @@ ihagrrep7cnr3067-1:
     label_en: III. HA MdA, III. Nr. 12366, document 1 (20 January 1819)
     permalink: /documents/iiihamdaiiinr12366/1/
     uid: iiihamdaiiinr12366-1
-- de: Die Konfiskation gegen die geflohenen Rädelsführer, die Goldbeck hier bestehen lassen will, erklären er und Haugwitz 1803 für unabänderlich, als der König Prusimski, einem dieser Rädelsführer, die Heimkehr erlaubt.
-  en: The confiscation of the fled ringleaders, which Goldbeck advises here should stand, is the one he and Haugwitz declare unalterable in 1803, when the King allows Prusimski, one of those ringleaders, to return home.
-  id: goldbeck-confiscation-stands
+- id: goldbeck-confiscation-stands
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3132, Dokument 5 (30. April 1803)
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
     permalink: /documents/ihagrrep7cnr3132/5/
     uid: ihagrrep7cnr3132-5
 ihagrrep7cnr3132-5:
-- de: Der Bericht der Minister von 1803 sagt, Prusimski habe „von Italien aus, wo sich damals angeblich seine auch dort verstorbene Ehegattin zur Herstellung ihrer Gesundheit, aufhalten mußte“, Hoffnung auf seine Rückkehr gemacht. Der preußische Resident in Venedig hatte im Dezember 1796 berichtet, er sei krank und durch ihren Tod gebrochen zu ihm gekommen; die Forderung seiner Tochter von 1818 sagt, er sei 1794 seiner und seiner Frau Gesundheit wegen nach Italien gegangen und habe sie nur kurz überlebt - während dieser Bericht ihn im Januar 1803 von Dresden aus bitten lässt.
-  en: The ministers' report of 1803 says that Prusimski held out hope of his return "von Italien aus, wo sich damals angeblich seine auch dort verstorbene Ehegattin zur Herstellung ihrer Gesundheit, aufhalten mußte". The Prussian resident at Venice had reported in December 1796 that he came to him ill and broken by her death; his daughter's claim of 1818 says he went to Italy in 1794 for his and his wife's health, and survived her only a short time - while this report has him petitioning from Dresden in January 1803.
-  id: prusimski-wife-italy
+- id: prusimski-wife-italy
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 1414, Dokument 2 (14. Dezember 1796)
     label_en: I. HA GR, Rep. 7 C, Nr. 1414, document 2 (14 December 1796)
@@ -469,43 +473,33 @@ ihagrrep7cnr3132-5:
     label_en: III. HA MdA, III. Nr. 12366, document 1 (20 January 1819)
     permalink: /documents/iiihamdaiiinr12366/1/
     uid: iiihamdaiiinr12366-1
-- de: 'Der Bericht von 1803 nennt die drei Generäle, denen Prusimskis Güter geschenkt wurden: „seine Trampczyner Güter dem Herrn Fürsten von Hohenlohe, seine Pawlower Güter dem jetzigen General Major von Sanitz, und seine Smilowicer Güter dem General Lieutenant von Bischofswerder“. 1807 nennt seine Tochter dieselben drei, Hohenlohe, Bischoffswerder und Zanitz, als sie Trąbczyn, Kamionna, Kolno, Pawłów und Pawłówek zurückverlangt.'
-  en: 'The report of 1803 names the three generals who were given Prusimski''s estates: "seine Trampczyner Güter dem Herrn Fürsten von Hohenlohe, seine Pawlower Güter dem jetzigen General Major von Sanitz, und seine Smilowicer Güter dem General Lieutenant von Bischofswerder". In 1807 his daughter names the same three, Hohenlohe, Bischoffswerder and Zanitz, when she asks for Trąbczyn, Kamionna, Kolno, Pawłów and Pawłówek back.'
-  id: prusimski-estates-three-donees
+- id: prusimski-estates-three-donees
   others:
   - label_de: 1/174/0/2/73, Dokument 2 (20. Juli 1807)
     label_en: 1/174/0/2/73, document 2 (20 July 1807)
     permalink: /documents/agad11740273/2/
     uid: agad11740273-2
-- de: 'Sechs Jahre nach seiner Promemoria von 1797 rät Goldbeck erneut zur Gnade und hält die Konfiskation erneut heraus: Die beiden Supplikanten seien „durch die Confiscation ihres Vermögens, wobey es unabänderlich verbleiben muß“, bestraft und könnten heimkehren.'
-  en: 'Six years after his promemoria of 1797, Goldbeck again advises mercy and again keeps the confiscation out of it: the two petitioners have been punished "durch die Confiscation ihres Vermögens, wobey es unabänderlich verbleiben muß", and may be allowed home.'
-  id: goldbeck-confiscation-stands
+- id: goldbeck-confiscation-stands
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3067, Dokument 1 (16. Februar 1797)
     label_en: I. HA GR, Rep. 7 C, Nr. 3067, document 1 (16 February 1797)
     permalink: /documents/ihagrrep7cnr3067/1/
     uid: ihagrrep7cnr3067-1
 ihagrrep7cnr3570-1:
-- de: 'Die Akte trägt die Zuweisung selbst: Hoyms Vorschlag vom 14. Juli 1796 legt dem König die von Prusimski konfiszierten Güter vor — Kamiono und Kulm, die Koniner Dörfer (Trąbczyn, Szetlewek, Nowa Wieś, Łazy, Osiny, die Laski und der Hauland von Trąbczyn unter ihnen) und Brzyce in Kujawien — auf einen Wert von 120.000 rt und einen erwarteten Ertrag von 4 bis 6.000 rt, und die Urkunde vom 9. August 1796 weist sie zu.'
-  en: 'The dossier carries the grant itself: Hoym''s proposal of 14 July 1796 puts before the King the estates confiscated from Prusimski — Kamiono and Kulm, the Konin villages (Trąbczyn, Szetlewek, Nowa Wieś, Łazy, Osiny, the Laski and the Hauland of Trąbczyn among them) and Brzyce in Cujavia — at a value of 120,000 rt and an expected yield of 4 to 6,000 rt, and the deed of 9 August 1796 grants them.'
-  id: donation-dossier-yields
+- id: donation-dossier-yields
   others:
   - label_de: Oe 1 Bü 9454, Dokument 103 (13. März 1799)
     label_en: Oe 1 Bü 9454, document 103 (13 March 1799)
     permalink: /documents/oe1bu9454/103/
     uid: oe1bu9454-103
-- de: 'Die Akte ist die Verfügung, auf die sich der Großkanzler ein halbes Jahr später beruft: Hoym schlägt die dem „Haupt Insurgenten“ Anton von Prusimski konfiszierten Güter für den Fürsten zu Hohenlohe-Ingelfingen vor, und am 9. und 20. August 1796 legen Goldbeck und Hoym dem König die Schenkungsurkunden für sieben Offiziere vor. In seiner Promemoria vom 16. Februar 1797 rät Goldbeck, die Konfiskation gegen die geflohenen Rebellen bestehen zu lassen, da über die eingezogenen Güter größtenteils schon verfügt sei, und nennt Prusimski, geschrieben „Prudzinski“, unter ihnen.'
-  en: 'The dossier is the disposal the Grand Chancellor refers to six months later: Hoym proposes the estates confiscated from "the chief insurgent" Anton von Prusimski for the Prince of Hohenlohe-Ingelfingen, and on 9 and 20 August 1796 Goldbeck and Hoym lay the deeds of gift for seven officers before the King. In his promemoria of 16 February 1797 Goldbeck advises that the confiscation of the fled rebels stand, since most of the confiscated estates had already been disposed of, and names Prusimski, written "Prudzinski", among them.'
-  id: goldbeck-confiscated-estates-disposed
+- id: goldbeck-confiscated-estates-disposed
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3067, Dokument 1 (16. Februar 1797)
     label_en: I. HA GR, Rep. 7 C, Nr. 3067, document 1 (16 February 1797)
     permalink: /documents/ihagrrep7cnr3067/1/
     uid: ihagrrep7cnr3067-1
 ihagrrep7cnr421-1:
-- de: 'Chełmski schreibt, er habe sich in den Besitz von Trąmpczyn und Nowa Wieś gesetzt, „müste jedoch solche an den Furst v Hohenlohe Ingelfingen ... nach Eröfnung des Revirions Erkenntnißes räumen“: der Prozess gegen den Fürsten, den Triebenfeld 1798 und 1799 für den Fürsten verfolgte; im März 1799 meldete er, Chełmski habe in zweiter Instanz verloren.'
-  en: 'Chełmski writes that he had taken possession of Trąbczyn and Nowa Wieś but "müste jedoch solche an den Furst v Hohenlohe Ingelfingen ... nach Eröfnung des Revirions Erkenntnißes räumen": the suit against the Prince that Triebenfeld followed for the Prince in 1798 and 1799; in March 1799 he reported that Chełmski had lost in the second instance.'
-  id: chelmski-suit-against-hohenlohe
+- id: chelmski-suit-against-hohenlohe
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 421, Dokument 4 (7. Dezember 1799)
     label_en: I. HA GR, Rep. 7 C, Nr. 421, document 4 (7 December 1799)
@@ -528,9 +522,7 @@ ihagrrep7cnr421-1:
     permalink: /documents/oe1bu9454/286/
     uid: oe1bu9454-286
 ihagrrep7cnr421-4:
-- de: 'Mondro unterscheidet „die von dem von Chełmski gegen den Fürsten von Hohenlohe, als nunmehrigen Eigenthümer der dem Prusimski confiscirten Güter Trąmpczyn anfänglich angestellte Klage“ von der jetzigen gegen den Fiskus: Die erste ist der Prozess, den Triebenfelds Briefe an den Fürsten verfolgen.'
-  en: 'Mondro distinguishes "die von dem von Chełmski gegen den Fürsten von Hohenlohe, als nunmehrigen Eigenthümer der dem Prusimski confiscirten Güter Trąmpczyn anfänglich angestellte Klage" from the present suit against the Fiscus: the first is the process Triebenfeld''s letters to the Prince follow.'
-  id: chelmski-suit-against-hohenlohe
+- id: chelmski-suit-against-hohenlohe
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 421, Dokument 1 (8. Oktober 1799)
     label_en: I. HA GR, Rep. 7 C, Nr. 421, document 1 (8 October 1799)
@@ -553,9 +545,7 @@ ihagrrep7cnr421-4:
     permalink: /documents/oe1bu9454/286/
     uid: oe1bu9454-286
 iiihamdaiiinr12366-1:
-- de: 'Die Präzedenzfälle des Berichts gehen auf eine Liste zurück: Die Promemoria des Großkanzlers Goldbeck an den König vom 16. Februar 1797 nennt Wybicki, Niemoiewski und Prusimski (geschrieben „Prudzinski“) unter den Haupträdelsführern des Aufstands, die geflohen waren, so dass nur ihr zurückgelassenes Vermögen eingezogen werden konnte. Der Bericht lässt Prusimski 1794 seiner und seiner Frau Gesundheit wegen nach Italien gehen; die Promemoria zählt ihn zu den Geflohenen.'
-  en: 'The report''s precedents go back to one list: the Grand Chancellor Goldbeck''s promemoria to the King of 16 February 1797 names Wybicki, Niemoiewski and Prusimski (written "Prudzinski") among the chief ringleaders of the rising who had fled, so that only the property they left behind could be confiscated. The report has Prusimski leave for Italy in 1794 for his and his wife''s health; the promemoria counts him among those who fled.'
-  id: fled-ringleaders-restitution-1807
+- id: fled-ringleaders-restitution-1807
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3067, Dokument 1 (16. Februar 1797)
     label_en: I. HA GR, Rep. 7 C, Nr. 3067, document 1 (16 February 1797)
@@ -565,9 +555,7 @@ iiihamdaiiinr12366-1:
     label_en: 1/174/0/1/6, document 2 (21 July 1807)
     permalink: /documents/agad1174016/2/
     uid: agad1174016-2
-- de: Die Forderung sagt, Prusimski sei 1794 seiner und seiner Frau Gesundheit wegen nach Italien gegangen und habe sie „peu de tems“ überlebt. Der Bericht der preußischen Minister vom 30. April 1803 hat seine Frau ebenfalls ihrer Gesundheit wegen in Italien und dort gestorben, ihn aber im August 1794 auf seinen Smiłowicer Gütern in Kujawien, wo der kujawische Aufstand bei ihm zum Abschluss gekommen sein soll, und im Januar 1803 noch am Leben, mit einem Gesuch aus Dresden.
-  en: The claim says that Prusimski went to Italy in 1794 for his and his wife's health and survived her "peu de tems". The Prussian ministers' report of 30 April 1803 also has his wife in Italy for her health and dead there, but has him at his Smiłowice estates in Kuyavia in August 1794, where the Kuyavian rising was said to have been concluded with him, and still alive, petitioning from Dresden, in January 1803.
-  id: prusimski-wife-italy
+- id: prusimski-wife-italy
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3132, Dokument 5 (30. April 1803)
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
@@ -578,9 +566,7 @@ iiihamdaiiinr12366-1:
     permalink: /documents/ihagrrep7cnr1414/2/
     uid: ihagrrep7cnr1414-2
 oe1bu9454-102:
-- de: '„Chełmski hatt in der 2ten Instanz auch verlohren“: Chełmskis Eingabe vom Oktober 1799 sagt, er habe Trąmpczyn nach dem Revisionserkenntnis dem Fürsten räumen müssen und sei mit seiner Forderung an den Fiskus verwiesen worden, der ihn dann nicht hörte.'
-  en: '"Chełmski hatt in der 2ten Instanz auch verlohren": Chełmski''s petition of October 1799 says that after the judgment of revision he had to give Trąbczyn up to the Prince and was referred with his claim to the Fiscus, which then refused to hear him.'
-  id: chelmski-suit-against-hohenlohe
+- id: chelmski-suit-against-hohenlohe
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 421, Dokument 1 (8. Oktober 1799)
     label_en: I. HA GR, Rep. 7 C, Nr. 421, document 1 (8 October 1799)
@@ -603,17 +589,13 @@ oe1bu9454-102:
     permalink: /documents/oe1bu9454/286/
     uid: oe1bu9454-286
 oe1bu9454-103:
-- de: 'Der Brief meldet, drei Jahre später, was dieselbe Schenkung brachte: Im März 1799 tragen Kamiono und Kulm 6.000 rt, Trąbczyn 8.400, Szetlewek 1.600 und Brzyce 4.000 — zusammen 20.000, wo der Vorschlag der Akte von 1796 von dem Ganzen 4 bis 6.000 erwartet hatte.'
-  en: 'The letter reports, three years on, what the same gift brought: by March 1799 Kamiono and Kulm yield 6,000 rt, Trąbczyn 8,400, Szetlewek 1,600 and Brzyce 4,000 — 20,000 together, where the dossier''s proposal of 1796 had expected 4 to 6,000 from the whole.'
-  id: donation-dossier-yields
+- id: donation-dossier-yields
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 3570, Dokument 1 (9. August 1796)
     label_en: I. HA GR, Rep. 7 C, Nr. 3570, document 1 (9 August 1796)
     permalink: /documents/ihagrrep7cnr3570/1/
     uid: ihagrrep7cnr3570-1
-- de: '„Der Chełmskische Proceß ist in zweiter Instanz gewonnen“: der Prozess, in dem nach Chełmskis Eingabe vom Oktober 1799 ein Revisionserkenntnis ihn zwang, Trąmpczyn dem Fürsten zu räumen.'
-  en: '"Der Chełmskische Proceß ist in zweiter Instanz gewonnen": the suit in which, by Chełmski''s petition of October 1799, a judgment of revision made him give Trąbczyn up to the Prince.'
-  id: chelmski-suit-against-hohenlohe
+- id: chelmski-suit-against-hohenlohe
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 421, Dokument 1 (8. Oktober 1799)
     label_en: I. HA GR, Rep. 7 C, Nr. 421, document 1 (8 October 1799)
@@ -636,9 +618,7 @@ oe1bu9454-103:
     permalink: /documents/oe1bu9454/286/
     uid: oe1bu9454-286
 oe1bu9454-286:
-- de: Die Promemoria sagt, Prusimski habe die Trąbczyner Güter „an den v. Chełmski für 36000 Ducaten“ verpfändet. Chełmskis eigene Eingabe und Klage von 1799 nennen das Darlehen mit 12.000 Dukaten, im Juni 1794 gegen Prusimskis Verschreibung gegeben, er dürfe die Güter bis zur Rückzahlung besitzen.
-  en: The memorandum says Prusimski had pledged the Trąbczyn estates "an den v. Chełmski für 36000 Ducaten". Chełmski's own petition and suit of 1799 give the loan as 12,000 ducats, lent in June 1794 against Prusimski's undertaking that he might hold the estates until repaid.
-  id: chelmski-suit-against-hohenlohe
+- id: chelmski-suit-against-hohenlohe
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 421, Dokument 1 (8. Oktober 1799)
     label_en: I. HA GR, Rep. 7 C, Nr. 421, document 1 (8 October 1799)
@@ -661,9 +641,7 @@ oe1bu9454-286:
     permalink: /documents/oe1bu9454/103/
     uid: oe1bu9454-103
 oe1bu9454-75:
-- de: '„Chełmski hatt noch nicht apellirt“: Triebenfeld meldet im April 1798, Chełmski habe noch nicht appelliert. Chełmskis eigene Eingabe von 1799 erzählt seine Seite: Er hatte Trąmpczyn auf Prusimskis Verschreibung besessen und musste es nach dem Revisionserkenntnis dem Fürsten räumen.'
-  en: '"Chełmski hatt noch nicht apellirt": Triebenfeld reports in April 1798 that Chełmski has not yet appealed. Chełmski''s own petition of 1799 tells his side: he had held Trąbczyn on Prusimski''s undertaking and had to give it up to the Prince after the judgment of revision.'
-  id: chelmski-suit-against-hohenlohe
+- id: chelmski-suit-against-hohenlohe
   others:
   - label_de: I. HA GR, Rep. 7 C, Nr. 421, Dokument 1 (8. Oktober 1799)
     label_en: I. HA GR, Rep. 7 C, Nr. 421, document 1 (8 October 1799)

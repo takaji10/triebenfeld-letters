@@ -144,10 +144,50 @@
   "marker": "[?]",
   "page": 2,
   "page_id": "0028_a1",
-  "scan": "APP_53_6_0_17_0028_a1-L1_02.jpg",
+  "scan": "APP_53_6_0_17_0028_a1-L2_01.jpg",
   "line": 6,
   "doc_line": 3,
   "context": "septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis motibus[?] per partem Citat"
+ },
+ {
+  "uid": "app536017-2",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0028_a1",
+  "scan": "APP_53_6_0_17_0028_a1-L2_01.jpg",
+  "line": 10,
+  "doc_line": 2,
+  "context": "In causa et actione iudiciaria huc in Judicium praesens terrestre Coninense ex citatione literali terrestri iudicialiter"
+ },
+ {
+  "uid": "app536017-3",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0028_a2",
+  "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+  "line": 16,
+  "doc_line": 2,
+  "context": "Super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem"
+ },
+ {
+  "uid": "app536017-3",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0028_a2",
+  "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+  "line": 16,
+  "doc_line": 2,
+  "context": "Super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem"
+ },
+ {
+  "uid": "app536017-4",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0029_a1",
+  "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+  "line": 22,
+  "doc_line": 2,
+  "context": "Ex certus[?] partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus"
  },
  {
   "uid": "app536036-1",

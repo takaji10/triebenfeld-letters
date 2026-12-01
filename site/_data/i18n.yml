@@ -275,8 +275,8 @@ en:
   gl_lang_de_fr: German, from French
   hint_translation_none: "Not yet translated."
   related_h: Related documents
-  related_show: Show the links
-  related_show_one: Show the link
+  related_show: Details
+  related_in_series: "Document %s in this series"
   summary_more: Read more
   nav_by_date: By date
   summary_less: Show less
@@ -827,8 +827,8 @@ de:
   gl_lang_de_fr: Deutsch, aus dem Französischen
   hint_translation_none: "Noch nicht übersetzt."
   related_h: Verwandte Dokumente
-  related_show: Links anzeigen
-  related_show_one: Link anzeigen
+  related_show: Einzelheiten
+  related_in_series: "Dokument %s in dieser Reihe"
   summary_more: Weiterlesen
   nav_by_date: Nach Datum
   summary_less: Weniger anzeigen

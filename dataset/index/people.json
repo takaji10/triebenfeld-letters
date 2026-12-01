@@ -64841,6 +64841,157 @@
   ]
  },
  {
+  "entity": "trampczynski",
+  "display": "Trąmpczyński (Otto-Trąmpczyński)",
+  "count": 15,
+  "documents": [
+   "adwl85-1",
+   "app53150kaliszgr425-1",
+   "app536017-1",
+   "app536017-2",
+   "app536017-3",
+   "app536017-4",
+   "app536036-1"
+  ],
+  "mentions": [
+   {
+    "uid": "app536017-1",
+    "surface": "Thrąmpczyńsky",
+    "page": 1,
+    "page_id": "0027_a2",
+    "scan": "APP_53_6_0_17_0027_a2-L1_01.jpg",
+    "line": 4,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536017-2",
+    "surface": "Thrampczinsky",
+    "page": 1,
+    "page_id": "0028_a1",
+    "scan": "APP_53_6_0_17_0028_a1-L2_01.jpg",
+    "line": 10,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536017-3",
+    "surface": "Thrampczinskich",
+    "page": 1,
+    "page_id": "0028_a2",
+    "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+    "line": 15,
+    "doc_line": 1
+   },
+   {
+    "uid": "app536017-3",
+    "surface": "Thrampczinsczy",
+    "page": 1,
+    "page_id": "0028_a2",
+    "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+    "line": 16,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536017-3",
+    "surface": "Thrampczinski",
+    "page": 1,
+    "page_id": "0028_a2",
+    "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+    "line": 16,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536017-4",
+    "surface": "Thrampczinscze",
+    "page": 1,
+    "page_id": "0029_a1",
+    "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+    "line": 22,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536017-4",
+    "surface": "Thrampczinski",
+    "page": 1,
+    "page_id": "0029_a1",
+    "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+    "line": 22,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536017-4",
+    "surface": "Thrampczinski",
+    "page": 1,
+    "page_id": "0029_a1",
+    "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+    "line": 22,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536036-1",
+    "surface": "Trąmpczynscy",
+    "page": 1,
+    "page_id": "0642_a1",
+    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
+    "line": 3,
+    "doc_line": 1
+   },
+   {
+    "uid": "app536036-1",
+    "surface": "Trąmpczyńskich",
+    "page": 1,
+    "page_id": "0642_a1",
+    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
+    "line": 4,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536036-1",
+    "surface": "Trąmpczyński",
+    "page": 1,
+    "page_id": "0642_a1",
+    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
+    "line": 4,
+    "doc_line": 2
+   },
+   {
+    "uid": "app53150kaliszgr425-1",
+    "surface": "Trąmpczyński",
+    "page": 2,
+    "page_id": "0498_a1",
+    "scan": "APP_53_15_0_Kalisz_Gr_425_0498_a1-L1_02.jpg",
+    "line": 10,
+    "doc_line": 7
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Trąmbczyńskich",
+    "page": 5,
+    "page_id": "0025_b",
+    "scan": "ADWl_85_0025_b-L1_05.jpg",
+    "line": 40,
+    "doc_line": 34
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Trąbczyński",
+    "page": 12,
+    "page_id": "0029_a",
+    "scan": "ADWl_85_0029_a-L1_12.jpg",
+    "line": 71,
+    "doc_line": 58
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Trąmbczyński",
+    "page": 13,
+    "page_id": "0029_b",
+    "scan": "ADWl_85_0029_b-L1_13.jpg",
+    "line": 74,
+    "doc_line": 60
+   }
+  ]
+ },
+ {
   "entity": "meyer-wrabczyn",
   "display": "Meyer (at Wrąbczyn)",
   "count": 15,
@@ -70110,91 +70261,6 @@
   ]
  },
  {
-  "entity": "trampczynski",
-  "display": "Trąmpczyński (Otto-Trąmpczyński)",
-  "count": 8,
-  "documents": [
-   "adwl85-1",
-   "app53150kaliszgr425-1",
-   "app536017-1",
-   "app536036-1"
-  ],
-  "mentions": [
-   {
-    "uid": "app536017-1",
-    "surface": "Thrąmpczyńsky",
-    "page": 1,
-    "page_id": "0027_a2",
-    "scan": "APP_53_6_0_17_0027_a2-L1_01.jpg",
-    "line": 4,
-    "doc_line": 2
-   },
-   {
-    "uid": "app536036-1",
-    "surface": "Trąmpczynscy",
-    "page": 1,
-    "page_id": "0642_a1",
-    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
-    "line": 3,
-    "doc_line": 1
-   },
-   {
-    "uid": "app536036-1",
-    "surface": "Trąmpczyńskich",
-    "page": 1,
-    "page_id": "0642_a1",
-    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
-    "line": 4,
-    "doc_line": 2
-   },
-   {
-    "uid": "app536036-1",
-    "surface": "Trąmpczyński",
-    "page": 1,
-    "page_id": "0642_a1",
-    "scan": "APP_53_6_0_36_0642_a1-L1_01.jpg",
-    "line": 4,
-    "doc_line": 2
-   },
-   {
-    "uid": "app53150kaliszgr425-1",
-    "surface": "Trąmpczyński",
-    "page": 2,
-    "page_id": "0498_a1",
-    "scan": "APP_53_15_0_Kalisz_Gr_425_0498_a1-L1_02.jpg",
-    "line": 10,
-    "doc_line": 7
-   },
-   {
-    "uid": "adwl85-1",
-    "surface": "Trąmbczyńskich",
-    "page": 5,
-    "page_id": "0025_b",
-    "scan": "ADWl_85_0025_b-L1_05.jpg",
-    "line": 40,
-    "doc_line": 34
-   },
-   {
-    "uid": "adwl85-1",
-    "surface": "Trąbczyński",
-    "page": 12,
-    "page_id": "0029_a",
-    "scan": "ADWl_85_0029_a-L1_12.jpg",
-    "line": 71,
-    "doc_line": 58
-   },
-   {
-    "uid": "adwl85-1",
-    "surface": "Trąmbczyński",
-    "page": 13,
-    "page_id": "0029_b",
-    "scan": "ADWl_85_0029_b-L1_13.jpg",
-    "line": 74,
-    "doc_line": 60
-   }
-  ]
- },
- {
   "entity": "jozef-chelmski",
   "display": "Józef Ścibor Chełmski",
   "count": 8,
@@ -74573,6 +74639,53 @@
   ]
  },
  {
+  "entity": "lukomski",
+  "display": "Łukomski",
+  "count": 4,
+  "documents": [
+   "app536017-1",
+   "app536017-2"
+  ],
+  "mentions": [
+   {
+    "uid": "app536017-1",
+    "surface": "Łukomski",
+    "page": 1,
+    "page_id": "0027_a2",
+    "scan": "APP_53_6_0_17_0027_a2-L1_01.jpg",
+    "line": 3,
+    "doc_line": 1
+   },
+   {
+    "uid": "app536017-1",
+    "surface": "Łukomsky",
+    "page": 1,
+    "page_id": "0027_a2",
+    "scan": "APP_53_6_0_17_0027_a2-L1_01.jpg",
+    "line": 4,
+    "doc_line": 2
+   },
+   {
+    "uid": "app536017-2",
+    "surface": "Lukomski",
+    "page": 1,
+    "page_id": "0028_a1",
+    "scan": "APP_53_6_0_17_0028_a1-L2_01.jpg",
+    "line": 9,
+    "doc_line": 1
+   },
+   {
+    "uid": "app536017-2",
+    "surface": "Lukomsky",
+    "page": 1,
+    "page_id": "0028_a1",
+    "scan": "APP_53_6_0_17_0028_a1-L2_01.jpg",
+    "line": 10,
+    "doc_line": 2
+   }
+  ]
+ },
+ {
   "entity": "franciszek-chelmski",
   "display": "Franciszek Ścibor Chełmski",
   "count": 4,
@@ -76217,34 +76330,6 @@
     "scan": "",
     "line": 216,
     "doc_line": 10
-   }
-  ]
- },
- {
-  "entity": "lukomski",
-  "display": "Łukomski",
-  "count": 2,
-  "documents": [
-   "app536017-1"
-  ],
-  "mentions": [
-   {
-    "uid": "app536017-1",
-    "surface": "Łukomski",
-    "page": 1,
-    "page_id": "0027_a2",
-    "scan": "APP_53_6_0_17_0027_a2-L1_01.jpg",
-    "line": 3,
-    "doc_line": 1
-   },
-   {
-    "uid": "app536017-1",
-    "surface": "Łukomsky",
-    "page": 1,
-    "page_id": "0027_a2",
-    "scan": "APP_53_6_0_17_0027_a2-L1_01.jpg",
-    "line": 4,
-    "doc_line": 2
    }
   ]
  },

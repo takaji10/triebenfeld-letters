@@ -14,13 +14,12 @@ Reads  : dataset/letters.json           relations, duplicates, parts of one numb
 Writes : site/_data/related.yml         the entries, by document (letter.html)
 
 The sentence beside a link, by kind:
-  within a holding   RELATION below, by the relation's kind and direction; a
-                     relation of rulings.yml may carry its own (`en`, `de` on
-                     the document's own page, `back_en`, `back_de` on the
-                     target's)
+  within a holding   RELATION below, by the relation's kind and direction, or the
+                     relation's own in reference/related_sentences.yml. The
+                     label says "in this series" (the editor, 2026-12-01)
   another holding    the participant's `link:` in connections.yml: what THAT
                      document has to do with the others, read on their pages;
-                     `on: {uid: {en, de}}` where one page needs its own
+                     `on_page: {uid: {en, de}}` where one page needs its own
   literature         the link's `beside:` in links.yml: {work, documents?, en,
                      de}; one that names the document comes before one that
                      names none
@@ -42,8 +41,8 @@ OUT = os.path.join(ROOT, 'site', '_data', 'related.yml')
 
 # kind: (on the document that has the relation, on its target), English and German.
 RELATION = {
-    'answers':    (('The document this one answers.', 'Das Schreiben, das dieses Dokument beantwortet.'),
-                   ('The answer to this document.', 'Die Antwort auf dieses Dokument.')),
+    'answers':    (('This document answers it.', 'Dieses Dokument beantwortet es.'),
+                   ('It answers this document.', 'Es beantwortet dieses Dokument.')),
     'transmits':  (('Sent with this document.', 'Mit diesem Dokument übersandt.'),
                    ('The document this one was sent with.', 'Das Schreiben, mit dem dieses Dokument übersandt wurde.')),
     'copies':     (('The document this one is a copy of.', 'Das Dokument, von dem dieses eine Abschrift ist.'),
@@ -93,7 +92,7 @@ def main():
 
     def doc_link(r):
         # a document of the same holding: its number and date, without the reference
-        en, de = (f"{strings[lg]['document']} {r['letter_id']} ({doc_date(r, lg)})" for lg in ('en', 'de'))
+        en, de = (strings[lg]['related_in_series'] % r['letter_id'] + f' ({doc_date(r, lg)})' for lg in ('en', 'de'))
         return [{'url': r['permalink'], 'en': en, 'de': de}]
 
     # ---- the same holding
@@ -107,6 +106,7 @@ def main():
         seen[uid].add(other['uid'])
         add(uid, 'holding', doc_link(other), text)
 
+    special = load('reference', 'related_sentences.yml') or {}
     for r in letters:
         for rel in r['relations'] or []:
             t = by_uid.get(f"{r['unit']}-{rel['target']}")
@@ -116,8 +116,11 @@ def main():
                 errors.append(f"{r['uid']}: no sentence for a relation '{rel['kind']}'")
                 continue
             own, back = RELATION[rel['kind']]
-            add_doc(r['uid'], t, (rel.get('en') or own[0], rel.get('de') or own[1]))
-            add_doc(t['uid'], r, (rel.get('back_en') or back[0], rel.get('back_de') or back[1]))
+            mine = special.pop(f"{r['uid']} {t['uid']}", {})
+            add_doc(r['uid'], t, (mine.get('en') or own[0], mine.get('de') or own[1]))
+            add_doc(t['uid'], r, (mine.get('back_en') or back[0], mine.get('back_de') or back[1]))
+    for k in special:
+        errors.append(f'related_sentences.yml: no relation {k}')
     for r in letters:
         t = by_uid.get(f"{r['unit']}-{r['duplicate_of']}") if r['duplicate_of'] else None
         if t:
@@ -143,14 +146,18 @@ def main():
         for cn in conns:
             for o in cn['others']:
                 d = parts[cn['id']][o['uid']]
-                text = (d.get('on') or {}).get(uid) or d.get('link')
+                text = (d.get('on_page') or {}).get(uid) or d.get('link')
                 if not text:
                     old.append(f"connection {cn['id']}: {o['uid']} on {uid}")
                     text = {'en': d.get('en'), 'de': d.get('de')}
                 if not (text.get('en') and text.get('de')):
                     errors.append(f"connections.yml {cn['id']}: {o['uid']} has no sentence")
                     continue
-                add(uid, 'documents', [{'url': o['permalink'], 'en': o['label_en'], 'de': o['label_de']}],
+                t = by_uid[o['uid']]
+                if o['uid'] in seen.get(uid, ()):     # a relation inside the holding says it already
+                    continue
+                add(uid, 'documents', doc_link(t) if t['unit'] == by_uid[uid]['unit'] else
+                    [{'url': o['permalink'], 'en': o['label_en'], 'de': o['label_de']}],
                     (text['en'], text['de']))
 
     # ---- the literature

@@ -210,7 +210,7 @@ places:
     display: Szetlewek
     kind: village
     area: trabczyn-zagorow
-    match: Sz[ei]tt?lew(?!o\b)(?!icz)\w*|Szedlew\w*|Szetlow\w*|Szeltow\w*
+    match: Sz[ei]tt?lew(?!o\b)(?!icz)\w*|Szedlew\w*|Szetlow\w*|Szeltow\w*|(?<=minus )Sethliewo|(?<=minori )Sethliewo
     not_in:
     - kdw-2
     - kdw-4
@@ -232,7 +232,7 @@ places:
     display: Szetlew
     kind: village
     area: trabczyn-zagorow
-    match: Szetlewo(?![a-zà-ÿ])
+    match: Szetlewo(?![a-zà-ÿ])|(?<=maioris )Sethliewo
     tier: Book-adjacent (the Kodeks editors' identification)
     medieval:
     - '1240: Szetlevo'

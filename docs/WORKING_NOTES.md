@@ -6024,3 +6024,21 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   leaves agreed on 38 to 63 % and the entries were called unreadable; strips of three or four lines
   at 1.5 times, read beside a published entry with the same formulas, read almost whole. And **a plan
   for the editor is a to-do item with pictures**, not a paragraph in a holding's notes.
+- **`on:` in YAML is the value true.** A key `on:` was never read, and page-specific sentences were
+  silently ignored; the claim check found it by its effect. The key is `on_page:`, and
+  `connections_site.py` stops on a key nothing reads. A script over a YAML file checks its keys.
+- **A holding's `doc<N>.yml` can be older than the site's English** (53/6/0/-/17, document 1: two
+  corrections of November were only in `site/_data/translations/` and the cache). Before
+  publish_translations after adding a document, diff the old documents' English; bring `doc<N>.yml`
+  up to date rather than let a publish undo a correction.
+- **Adding entries to an early court-book holding** (53/6/0/-/17): SCANS/SKIP/LEAF/DOCS in
+  `build_pages.py`, `--crop`, the new images copied by hand into `pages/` under the holding's names
+  with their rows in `scan_rename_map.json`, `corpus.txt`, `rulings.yml` (places, sitting, doc_type,
+  language, estates, by_paragraph), `leaves.yml`, `sitting_headings.yml`, `reference/shared_pages.yml`
+  where an entry begins on a page another ends; the per-unit steps, `relabel_scans.py --apply` (then
+  the key in `crops.json`), `crops.json`, `make_scan_derivatives.py`; build the database twice, since
+  the scans are matched after it.
+- **Another holding can settle a reading**: "Garmyn" (the editor) against "Harmyn" (Claude) was
+  decided by the pond "Garmin" in the decree of 1775. Grep the edition for a doubtful name before
+  putting it to the editor.
+- A shell command of some 35 kB is refused on Windows: write long scripts with the Write tool.

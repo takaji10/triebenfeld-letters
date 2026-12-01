@@ -1,6 +1,6 @@
 # 53/6/0/-/17 (APP)
 
-One document on two pages: an order of the land court at Konin of June 1589
+Four documents on five pages (one until 2026-12-01). Document 1: an order of the land court at Konin of June 1589
 for an inspection on the ground, in Albertus (Wojciech) Trąmpczyński's suit
 against Thomas Łukomski over a pond at Łukom that flooded the woods of
 Trąbczyn. Latin with a Polish sentence. The earliest document of the
@@ -97,6 +97,45 @@ several of the plan's readings were wrong: "anno presenti" and "certis vicinis
 suis" (not "proximo", "viris"), "detentionem" of the water, "jeszyeniny" (ash),
 "Exortis ... Controversiis", "tertium patruum", "Kurowo, Sethlyewo et
 Biskupicze", "quor" = "quatuor millia". Claude's, unconfirmed until answered.
+
+## Documents 2 to 4 (2026-12-01)
+
+The editor answered the spot sheet (`intake/reading_list_answers.json`) and the
+three entries were built as documents 2 to 4: pages 0028_a2, 0029_a1 and
+0029_a2 cut and put in (crops proposed by Claude in `intake/crops.json`; the
+image of 0028_a1 renamed for document 2), text in `corpus.txt`, English in
+`intake/translation/doc2.yml` to `doc4.yml`, summaries and claim check in
+session.
+
+- **The editor's readings stand**: "Otha" (Claude had "Orsza"), "bucziny",
+  "Osziny", the ae spellings, "lankamy" (the Polish łąkami), "Eandem",
+  "arratorum", "occupat" on leaf 29; the struck-out words left out.
+- **"Garmyn"** is the editor's; Claude had read "Harmyn". The division of Trąbczyn
+  of 6 October 1693, recited in the decree of 1775 (Konin Gr.145), names the
+  ponds "Garmin i Likerowa": the editor is right, and the two readings confirm
+  each other.
+- **Two of their readings stand with a mark of doubt** (to-do t950), because the
+  same clause in document 1 reads otherwise: "a to" before "zalial" (document
+  1: "alias zalial"; the scan has a-l-s under a mark of abbreviation) and "Ex
+  certus partium infrascriptarum Controversiis" (document 1: "Exortis partium
+  infrascriptarum Controversiis"; the scan has a large E, an x and "certis" or
+  "ortis").
+- **"commune"** (they asked how sure): "stagnū cōe" is the standard
+  abbreviation of commune, "stagnum" is a neuter, and the next lines write
+  "comūnem et indivisum" and "comūniter et indivise" out. Certain. Where the
+  word is spelt out it ends in -nem (the editor), and stands so.
+- "citt[averun]t": the scan has citt-rt with a mark above; "cittavit" of document
+  1 in the plural. "gurgite[?]" and "occupati[?]" keep their doubt (the editor).
+- The head of leaf 28 verso is under a stain: the words are the court's formula
+  and are supplied in square brackets (EDITORIAL_RULES, supplied words).
+- "sub paenis Judicialibus" is plain here; document 1's "motibus[?]" is the same
+  word in the same formula (offered to the editor, t950).
+- **Who they are.** The decree of 1775 (Konin Gr.145) cites suits of the same
+  sitting of Wojciech (Albertus) with his nephews against Mikołaj Trąmpczyński,
+  heir of Szetlewo, over a ditch and a road: very probably the Nicolaus of
+  these entries (Claude). The "perpetual division" among three is very probably
+  that of 1522 among the brothers Wojciech, Mikołaj and Stanisław, recited in
+  the same decree (Claude). Neither is on the site as fact.
 
 ## The re-reading (2026-10-07)
 

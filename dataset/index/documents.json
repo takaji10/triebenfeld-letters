@@ -1512,7 +1512,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 2,
-  "n_lines": 4,
+  "n_lines": 3,
   "scans": [
    {
     "page": 1,
@@ -1522,7 +1522,7 @@
    {
     "page": 2,
     "page_id": "0028_a1",
-    "image": "APP_53_6_0_17_0028_a1-L1_02.jpg"
+    "image": "APP_53_6_0_17_0028_a1-L2_01.jpg"
    }
   ],
   "uncertainty_count": 1,
@@ -1542,6 +1542,147 @@
   "path": "documents/app536017-1.json",
   "text_path": "text/app536017-1.txt",
   "permalink": "/documents/app536017/1/"
+ },
+ {
+  "uid": "app536017-2",
+  "unit": "app536017",
+  "letter_id": "2",
+  "doc_type": "decree",
+  "language": "la",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "repository": "app-poznan",
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 2,
+  "n_lines": 3,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0028_a1",
+    "image": "APP_53_6_0_17_0028_a1-L2_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0028_a2",
+    "image": "APP_53_6_0_17_0028_a2-L3_01.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 4,
+  "estates": [
+   "trabczyn",
+   "lukomia"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "decree 2",
+  "path": "documents/app536017-2.json",
+  "text_path": "text/app536017-2.txt",
+  "permalink": "/documents/app536017/2/"
+ },
+ {
+  "uid": "app536017-3",
+  "unit": "app536017",
+  "letter_id": "3",
+  "doc_type": "decree",
+  "language": "la",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "repository": "app-poznan",
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 2,
+  "n_lines": 3,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0028_a2",
+    "image": "APP_53_6_0_17_0028_a2-L3_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0029_a1",
+    "image": "APP_53_6_0_17_0029_a1-L4_01.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 2,
+  "estates": [
+   "trabczyn",
+   "szetlewek"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "decree 3",
+  "path": "documents/app536017-3.json",
+  "text_path": "text/app536017-3.txt",
+  "permalink": "/documents/app536017/3/"
+ },
+ {
+  "uid": "app536017-4",
+  "unit": "app536017",
+  "letter_id": "4",
+  "doc_type": "decree",
+  "language": "la",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "repository": "app-poznan",
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 2,
+  "n_lines": 4,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0029_a1",
+    "image": "APP_53_6_0_17_0029_a1-L4_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0029_a2",
+    "image": "APP_53_6_0_17_0029_a2-L4_02.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 4,
+  "estates": [
+   "trabczyn",
+   "szetlewek"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "decree 4",
+  "path": "documents/app536017-4.json",
+  "text_path": "text/app536017-4.txt",
+  "permalink": "/documents/app536017/4/"
  },
  {
   "uid": "app536036-1",

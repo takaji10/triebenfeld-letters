@@ -170,7 +170,7 @@ layout: default
     <section class="related-docs">
     <h2 data-i18n="related_h">{{ t.related_h }}</h2>
     <details>
-    <summary>{% if related.size == 1 %}<span data-i18n="related_show_one">{{ t.related_show_one }}</span>{% else %}<span data-i18n="related_show">{{ t.related_show }}</span> ({{ related.size }}){% endif %}</summary>
+    <summary><span data-i18n="related_show">{{ t.related_show }}</span> ({{ related.size }})</summary>
     <ul>
       {%- for e in related %}
       <li class="rd-{{ e.kind }}">

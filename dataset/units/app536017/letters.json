@@ -22,7 +22,7 @@
   "sender": "",
   "recipient": "",
   "line_start": 1,
-  "line_end": 7,
+  "line_end": 6,
   "uncertainty_count": 1,
   "has_damage": 0,
   "rough_transcription": 0,
@@ -34,7 +34,7 @@
    "lukomia"
   ],
   "is_missing": 0,
-  "n_lines": 4,
+  "n_lines": 3,
   "n_pages": 2,
   "text": "Łukomski Visionem exped[ie]t\nExortis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobilis Albertus Thrąmpczyńsky Otha ex interesse suo Actor Nobilem Thomam Łukomsky cittavit secundo post paenam Contumaciae pro eo: quia ipse anno praesenti constructo stagno cum caeteris vicinis suis cum quibus sibi salvam agendi actionem reservavit in haereditate villae Łukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem silvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Trąmpczino, Nowawiesz et Osziny inundavit alias zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny thim zaliewkyem poszuszil do budowania i do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens Terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis Exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata et utrum facta necne: Quam Visionem pars Citata sumptibus proprijs Ministeriali conducto a data praesentis decreti recte in sex\nseptimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis motibus[?] per partem Citatam in defectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque visione ut praemissum est expedita vel non partes ambae praefatae in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis habituri sunt terminum peremptorium ad audiendum a praefata Visione iuris restitutionem coram Judicio per Ministerialem et alia omnia quae iuris erit in causa praesenti peragendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
   "text_reading": "Łukomski Visionem exped[ie]t\n\nExortis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobilis Albertus Thrąmpczyńsky Otha ex interesse suo Actor Nobilem Thomam Łukomsky cittavit secundo post paenam Contumaciae pro eo: quia ipse anno praesenti constructo stagno cum caeteris vicinis suis cum quibus sibi salvam agendi actionem reservavit in haereditate villae Łukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem silvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Trąmpczino, Nowawiesz et Osziny inundavit alias zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny thim zaliewkyem poszuszil do budowania i do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens Terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis Exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata et utrum facta necne: Quam Visionem pars Citata sumptibus proprijs Ministeriali conducto a data praesentis decreti recte in sex\n\nseptimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis motibus[?] per partem Citatam in defectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque visione ut praemissum est expedita vel non partes ambae praefatae in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis habituri sunt terminum peremptorium ad audiendum a praefata Visione iuris restitutionem coram Judicio per Ministerialem et alia omnia quae iuris erit in causa praesenti peragendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
@@ -81,7 +81,286 @@
     "continues_previous": true,
     "continues_next": false,
     "para_lines": [],
-    "scan": "APP_53_6_0_17_0028_a1-L1_02.jpg",
+    "scan": "APP_53_6_0_17_0028_a1-L2_01.jpg",
+    "doc_line_start": 3,
+    "doc_line_end": 3,
+    "by_paragraph": true
+   }
+  ]
+ },
+ {
+  "letter_id": "2",
+  "seq_archival": 2,
+  "parent_letter": "",
+  "unit": "app536017",
+  "uid": "app536017-2",
+  "pad": "app536017-002",
+  "permalink": "/documents/app536017/2/",
+  "doc_type": "decree",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "date_display": "1589-06-12",
+  "date_inferred_from": "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) cites the four decrees of this sitting on the flooding, one of them against Stanisław Łukomski, as given at Konin on the Monday before St Vitus, 12 June. The entry itself has no date.",
+  "year": 1589,
+  "month": 6,
+  "day": 12,
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "line_start": 7,
+  "line_end": 12,
+  "uncertainty_count": 1,
+  "has_damage": 0,
+  "rough_transcription": 0,
+  "language": "la",
+  "duplicate_of": "",
+  "relations": [
+   {
+    "kind": "supplements",
+    "target": "1",
+    "note": "The same plaintiff, the same pond and nearly the same words, against Stanislaus Łukomski instead of Thomas."
+   }
+  ],
+  "estates": [
+   "trabczyn",
+   "lukomia"
+  ],
+  "is_missing": 0,
+  "n_lines": 3,
+  "n_pages": 2,
+  "text": "Lukomski Visionem exped[ie]t\nIn causa et actione iudiciaria huc in Judicium praesens terrestre Coninense ex citatione literali terrestri iudicialiter introducta qua Nobilis Albertus Otha Thrampczinsky ex interesse suo Actor Nobilem Stanislaum Lukomsky citatione secunda post paenam Contumaciae cittavit pro eo: quia ipse anno praesenti constructo stagno cum certis vicinis suis cum quibus sibi salvam actionem agendi reservavit in haereditate villae Lukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem sylvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Thrampczino Nowawiesz et Osziny in districtu Coninensi sitis a to[?] zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny them zalyewkyem poszuszel do budowania y do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria\npraefata illata, et utrum facta necne. Quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis Judicialibus per partem Citatam in deffectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in causa praesenti peragendum mix~ Visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+  "text_reading": "Lukomski Visionem exped[ie]t\n\nIn causa et actione iudiciaria huc in Judicium praesens terrestre Coninense ex citatione literali terrestri iudicialiter introducta qua Nobilis Albertus Otha Thrampczinsky ex interesse suo Actor Nobilem Stanislaum Lukomsky citatione secunda post paenam Contumaciae cittavit pro eo: quia ipse anno praesenti constructo stagno cum certis vicinis suis cum quibus sibi salvam actionem agendi reservavit in haereditate villae Lukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem sylvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Thrampczino Nowawiesz et Osziny in districtu Coninensi sitis a to[?] zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny them zalyewkyem poszuszel do budowania y do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria\n\npraefata illata, et utrum facta necne. Quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis Judicialibus per partem Citatam in deffectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in causa praesenti peragendum mix~ Visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+  "pages": [
+   {
+    "page": 1,
+    "page_id": "0028_a1",
+    "line_start": 9,
+    "line_end": 10,
+    "n_lines": 2,
+    "diplomatic": "Lukomski Visionem exped[ie]t\nIn causa et actione iudiciaria huc in Judicium praesens terrestre Coninense ex citatione literali terrestri iudicialiter introducta qua Nobilis Albertus Otha Thrampczinsky ex interesse suo Actor Nobilem Stanislaum Lukomsky citatione secunda post paenam Contumaciae cittavit pro eo: quia ipse anno praesenti constructo stagno cum certis vicinis suis cum quibus sibi salvam actionem agendi reservavit in haereditate villae Lukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem sylvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Thrampczino Nowawiesz et Osziny in districtu Coninensi sitis a to[?] zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny them zalyewkyem poszuszel do budowania y do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria",
+    "transcription": "Lukomski Visionem exped[ie]t\nIn causa et actione iudiciaria huc in Judicium praesens terrestre Coninense ex citatione literali terrestri iudicialiter introducta qua Nobilis Albertus Otha Thrampczinsky ex interesse suo Actor Nobilem Stanislaum Lukomsky citatione secunda post paenam Contumaciae cittavit pro eo: quia ipse anno praesenti constructo stagno cum certis vicinis suis cum quibus sibi salvam actionem agendi reservavit in haereditate villae Lukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem sylvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Thrampczino Nowawiesz et Osziny in districtu Coninensi sitis a to[?] zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny them zalyewkyem poszuszel do budowania y do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria",
+    "reading": "Lukomski Visionem exped[ie]t\n\nIn causa et actione iudiciaria huc in Judicium praesens terrestre Coninense ex citatione literali terrestri iudicialiter introducta qua Nobilis Albertus Otha Thrampczinsky ex interesse suo Actor Nobilem Stanislaum Lukomsky citatione secunda post paenam Contumaciae cittavit pro eo: quia ipse anno praesenti constructo stagno cum certis vicinis suis cum quibus sibi salvam actionem agendi reservavit in haereditate villae Lukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem sylvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Thrampczino Nowawiesz et Osziny in districtu Coninensi sitis a to[?] zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny them zalyewkyem poszuszel do budowania y do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria",
+    "paragraphs": [
+     "Lukomski Visionem exped[ie]t",
+     "In causa et actione iudiciaria huc in Judicium praesens terrestre Coninense ex citatione literali terrestri iudicialiter introducta qua Nobilis Albertus Otha Thrampczinsky ex interesse suo Actor Nobilem Stanislaum Lukomsky citatione secunda post paenam Contumaciae cittavit pro eo: quia ipse anno praesenti constructo stagno cum certis vicinis suis cum quibus sibi salvam actionem agendi reservavit in haereditate villae Lukom quo stagno eidem Actori quantum ad interesse eius pertinet ingentem quantitatem sylvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae in eisdem haereditatibus villarum Thrampczino Nowawiesz et Osziny in districtu Coninensi sitis a to[?] zalial drzewa pospolithego rodzaynego dembiny bucziny jeszyeniny them zalyewkyem poszuszel do budowania y do barczi godnego Faciendo praemissa in grave damnum et iniuriam Actoris Aestimationis ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria"
+    ],
+    "sideways_lines": [],
+    "sideways_paragraphs": [],
+    "continues_previous": false,
+    "continues_next": true,
+    "para_lines": [
+     1
+    ],
+    "scan": "APP_53_6_0_17_0028_a1-L2_01.jpg",
+    "doc_line_start": 1,
+    "doc_line_end": 2,
+    "by_paragraph": true
+   },
+   {
+    "page": 2,
+    "page_id": "0028_a2",
+    "line_start": 12,
+    "line_end": 12,
+    "n_lines": 1,
+    "diplomatic": "praefata illata, et utrum facta necne. Quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis Judicialibus per partem Citatam in deffectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in causa praesenti peragendum mix~ Visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+    "transcription": "praefata illata, et utrum facta necne. Quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis Judicialibus per partem Citatam in deffectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in causa praesenti peragendum mix~ Visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+    "reading": "praefata illata, et utrum facta necne. Quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis Judicialibus per partem Citatam in deffectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in causa praesenti peragendum mix~ Visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+    "paragraphs": [
+     "praefata illata, et utrum facta necne. Quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis Judicialibus per partem Citatam in deffectu expeditionis lucran~ et succumben~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in causa praesenti peragendum mix~ Visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso"
+    ],
+    "sideways_lines": [],
+    "sideways_paragraphs": [],
+    "continues_previous": true,
+    "continues_next": false,
+    "para_lines": [],
+    "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+    "doc_line_start": 3,
+    "doc_line_end": 3,
+    "by_paragraph": true
+   }
+  ]
+ },
+ {
+  "letter_id": "3",
+  "seq_archival": 3,
+  "parent_letter": "",
+  "unit": "app536017",
+  "uid": "app536017-3",
+  "pad": "app536017-003",
+  "permalink": "/documents/app536017/3/",
+  "doc_type": "decree",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "date_display": "1589-06-12",
+  "date_inferred_from": "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The entry follows, on the same leaves, the decrees on the flooding that the boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) dates to the Monday before St Vitus, 12 June. The entry itself has no date.",
+  "year": 1589,
+  "month": 6,
+  "day": 12,
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "line_start": 13,
+  "line_end": 18,
+  "uncertainty_count": 2,
+  "has_damage": 1,
+  "rough_transcription": 0,
+  "language": "la",
+  "duplicate_of": "",
+  "relations": [],
+  "estates": [
+   "trabczyn",
+   "szetlewek"
+  ],
+  "is_missing": 0,
+  "n_lines": 3,
+  "n_pages": 2,
+  "text": "Thrampczinskich Visio\nSuper citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem Albertum Thrampczinski Otha in Thrampczino sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse stagnum commune et indivisum in fluvio seu gurgite[?] inter villas Thrampczino et minus Sethliewo antiquitus consisten~: quam tam pater suus quam ipsorum Actorum communem et indivisum habuerunt et eodem communiter et indivise per medium utifruebantur nuper temere rebelliter ac violenter solusmet ipse totalem et integram medietatem ipsorum eiusdem stagni indivisi occupati[?], occupat possedit et eisdem Actoribus deoccupare de bono esse non vult Eandem occupationem eiusdem stagni taxan~ ad Mille Marcas Polonicales et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne: quam Visionem pars Citata\n[sumptibus propriis Ministeriali conducto a da]ta praesentis decreti recte [in sex septimanis consensu partium ad id ac]cedente in loco diffe[rentiarum expedire debet sub paenis Judicialibus] per partem Citatam [in deffectu expeditionis lucran~ et succumb]en~ Cui Visioni partes [ambae interesse debent: qua itaque Visi]one ut praemissum est expedi[ta vel non partes ambae praefatae] habiturae sunt terminum perem[ptorium in proximis futuris ter]minis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in ipsa causa agendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+  "text_reading": "Thrampczinskich Visio\n\nSuper citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem Albertum Thrampczinski Otha in Thrampczino sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse stagnum commune et indivisum in fluvio seu gurgite[?] inter villas Thrampczino et minus Sethliewo antiquitus consisten~: quam tam pater suus quam ipsorum Actorum communem et indivisum habuerunt et eodem communiter et indivise per medium utifruebantur nuper temere rebelliter ac violenter solusmet ipse totalem et integram medietatem ipsorum eiusdem stagni indivisi occupati[?], occupat possedit et eisdem Actoribus deoccupare de bono esse non vult Eandem occupationem eiusdem stagni taxan~ ad Mille Marcas Polonicales et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne: quam Visionem pars Citata\n\n[sumptibus propriis Ministeriali conducto a da]ta praesentis decreti recte [in sex septimanis consensu partium ad id ac]cedente in loco diffe[rentiarum expedire debet sub paenis Judicialibus] per partem Citatam [in deffectu expeditionis lucran~ et succumb]en~ Cui Visioni partes [ambae interesse debent: qua itaque Visi]one ut praemissum est expedi[ta vel non partes ambae praefatae] habiturae sunt terminum perem[ptorium in proximis futuris ter]minis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in ipsa causa agendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+  "pages": [
+   {
+    "page": 1,
+    "page_id": "0028_a2",
+    "line_start": 15,
+    "line_end": 16,
+    "n_lines": 2,
+    "diplomatic": "Thrampczinskich Visio\nSuper citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem Albertum Thrampczinski Otha in Thrampczino sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse stagnum commune et indivisum in fluvio seu gurgite[?] inter villas Thrampczino et minus Sethliewo antiquitus consisten~: quam tam pater suus quam ipsorum Actorum communem et indivisum habuerunt et eodem communiter et indivise per medium utifruebantur nuper temere rebelliter ac violenter solusmet ipse totalem et integram medietatem ipsorum eiusdem stagni indivisi occupati[?], occupat possedit et eisdem Actoribus deoccupare de bono esse non vult Eandem occupationem eiusdem stagni taxan~ ad Mille Marcas Polonicales et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne: quam Visionem pars Citata",
+    "transcription": "Thrampczinskich Visio\nSuper citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem Albertum Thrampczinski Otha in Thrampczino sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse stagnum commune et indivisum in fluvio seu gurgite[?] inter villas Thrampczino et minus Sethliewo antiquitus consisten~: quam tam pater suus quam ipsorum Actorum communem et indivisum habuerunt et eodem communiter et indivise per medium utifruebantur nuper temere rebelliter ac violenter solusmet ipse totalem et integram medietatem ipsorum eiusdem stagni indivisi occupati[?], occupat possedit et eisdem Actoribus deoccupare de bono esse non vult Eandem occupationem eiusdem stagni taxan~ ad Mille Marcas Polonicales et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne: quam Visionem pars Citata",
+    "reading": "Thrampczinskich Visio\n\nSuper citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem Albertum Thrampczinski Otha in Thrampczino sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse stagnum commune et indivisum in fluvio seu gurgite[?] inter villas Thrampczino et minus Sethliewo antiquitus consisten~: quam tam pater suus quam ipsorum Actorum communem et indivisum habuerunt et eodem communiter et indivise per medium utifruebantur nuper temere rebelliter ac violenter solusmet ipse totalem et integram medietatem ipsorum eiusdem stagni indivisi occupati[?], occupat possedit et eisdem Actoribus deoccupare de bono esse non vult Eandem occupationem eiusdem stagni taxan~ ad Mille Marcas Polonicales et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne: quam Visionem pars Citata",
+    "paragraphs": [
+     "Thrampczinskich Visio",
+     "Super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem Albertum Thrampczinski Otha in Thrampczino sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse stagnum commune et indivisum in fluvio seu gurgite[?] inter villas Thrampczino et minus Sethliewo antiquitus consisten~: quam tam pater suus quam ipsorum Actorum communem et indivisum habuerunt et eodem communiter et indivise per medium utifruebantur nuper temere rebelliter ac violenter solusmet ipse totalem et integram medietatem ipsorum eiusdem stagni indivisi occupati[?], occupat possedit et eisdem Actoribus deoccupare de bono esse non vult Eandem occupationem eiusdem stagni taxan~ ad Mille Marcas Polonicales et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Controversiis partium praefatarum coram Judicio praesenti factis exauditis Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne: quam Visionem pars Citata"
+    ],
+    "sideways_lines": [],
+    "sideways_paragraphs": [],
+    "continues_previous": false,
+    "continues_next": true,
+    "para_lines": [
+     1
+    ],
+    "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+    "doc_line_start": 1,
+    "doc_line_end": 2,
+    "by_paragraph": true
+   },
+   {
+    "page": 2,
+    "page_id": "0029_a1",
+    "line_start": 18,
+    "line_end": 18,
+    "n_lines": 1,
+    "diplomatic": "[sumptibus propriis Ministeriali conducto a da]ta praesentis decreti recte [in sex septimanis consensu partium ad id ac]cedente in loco diffe[rentiarum expedire debet sub paenis Judicialibus] per partem Citatam [in deffectu expeditionis lucran~ et succumb]en~ Cui Visioni partes [ambae interesse debent: qua itaque Visi]one ut praemissum est expedi[ta vel non partes ambae praefatae] habiturae sunt terminum perem[ptorium in proximis futuris ter]minis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in ipsa causa agendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+    "transcription": "[sumptibus propriis Ministeriali conducto a da]ta praesentis decreti recte [in sex septimanis consensu partium ad id ac]cedente in loco diffe[rentiarum expedire debet sub paenis Judicialibus] per partem Citatam [in deffectu expeditionis lucran~ et succumb]en~ Cui Visioni partes [ambae interesse debent: qua itaque Visi]one ut praemissum est expedi[ta vel non partes ambae praefatae] habiturae sunt terminum perem[ptorium in proximis futuris ter]minis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in ipsa causa agendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+    "reading": "[sumptibus propriis Ministeriali conducto a da]ta praesentis decreti recte [in sex septimanis consensu partium ad id ac]cedente in loco diffe[rentiarum expedire debet sub paenis Judicialibus] per partem Citatam [in deffectu expeditionis lucran~ et succumb]en~ Cui Visioni partes [ambae interesse debent: qua itaque Visi]one ut praemissum est expedi[ta vel non partes ambae praefatae] habiturae sunt terminum perem[ptorium in proximis futuris ter]minis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in ipsa causa agendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso",
+    "paragraphs": [
+     "[sumptibus propriis Ministeriali conducto a da]ta praesentis decreti recte [in sex septimanis consensu partium ad id ac]cedente in loco diffe[rentiarum expedire debet sub paenis Judicialibus] per partem Citatam [in deffectu expeditionis lucran~ et succumb]en~ Cui Visioni partes [ambae interesse debent: qua itaque Visi]one ut praemissum est expedi[ta vel non partes ambae praefatae] habiturae sunt terminum perem[ptorium in proximis futuris ter]minis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata visione Juris restitutionem coram Judicio per Ministerialem et ad alia omnia quae Juris erit in ipsa causa agendum mix~ visionis decretum praesens conservationem termini et Acta Nullius partis Jure laeso"
+    ],
+    "sideways_lines": [],
+    "sideways_paragraphs": [],
+    "continues_previous": true,
+    "continues_next": false,
+    "para_lines": [],
+    "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+    "doc_line_start": 3,
+    "doc_line_end": 3,
+    "by_paragraph": true
+   }
+  ]
+ },
+ {
+  "letter_id": "4",
+  "seq_archival": 4,
+  "parent_letter": "",
+  "unit": "app536017",
+  "uid": "app536017-4",
+  "pad": "app536017-004",
+  "permalink": "/documents/app536017/4/",
+  "doc_type": "decree",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "date_display": "1589-06-12",
+  "date_inferred_from": "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The entry follows, on the same leaves, the decrees on the flooding that the boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) dates to the Monday before St Vitus, 12 June. The entry itself has no date.",
+  "year": 1589,
+  "month": 6,
+  "day": 12,
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "line_start": 19,
+  "line_end": 25,
+  "uncertainty_count": 1,
+  "has_damage": 0,
+  "rough_transcription": 0,
+  "language": "la",
+  "duplicate_of": "",
+  "relations": [
+   {
+    "kind": "supplements",
+    "target": "3",
+    "note": "The same plaintiffs against the same defendant (\"Eorundem Visio\"), over the manor farm of Drzezgi instead of the pond."
+   }
+  ],
+  "estates": [
+   "trabczyn",
+   "szetlewek"
+  ],
+  "is_missing": 0,
+  "n_lines": 4,
+  "n_pages": 2,
+  "text": "Eorundem Visio\nEx certus[?] partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,\nin eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+  "text_reading": "Eorundem Visio\n\nEx certus[?] partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,\n\nin eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+  "pages": [
+   {
+    "page": 1,
+    "page_id": "0029_a1",
+    "line_start": 21,
+    "line_end": 22,
+    "n_lines": 2,
+    "diplomatic": "Eorundem Visio\nEx certus[?] partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,",
+    "transcription": "Eorundem Visio\nEx certus[?] partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,",
+    "reading": "Eorundem Visio\n\nEx certus[?] partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,",
+    "paragraphs": [
+     "Eorundem Visio",
+     "Ex certus[?] partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,"
+    ],
+    "sideways_lines": [],
+    "sideways_paragraphs": [],
+    "continues_previous": false,
+    "continues_next": true,
+    "para_lines": [
+     1
+    ],
+    "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+    "doc_line_start": 1,
+    "doc_line_end": 2,
+    "by_paragraph": true
+   },
+   {
+    "page": 2,
+    "page_id": "0029_a2",
+    "line_start": 24,
+    "line_end": 24,
+    "n_lines": 1,
+    "diplomatic": "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+    "transcription": "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+    "reading": "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+    "paragraphs": [
+     "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso"
+    ],
+    "sideways_lines": [],
+    "sideways_paragraphs": [],
+    "continues_previous": true,
+    "continues_next": false,
+    "para_lines": [],
+    "scan": "APP_53_6_0_17_0029_a2-L4_02.jpg",
     "doc_line_start": 3,
     "doc_line_end": 3,
     "by_paragraph": true

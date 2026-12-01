@@ -9,7 +9,8 @@ the edition; build_docs.py beside this file cut it to the edition's pages
 writes it with translate.py's own save(), so the cache record carries the
 source_hash of the Latin it belongs to; check_translations.py and
 publish_translations.py read it from there. cache/ is not in the repository:
-doc<N>.yml and build_docs.py are the record.
+doc<N>.yml and build_docs.py are the record. Documents 2 to 4 (2026-12-01)
+are Claude's, in document 1's words wherever the Latin is the same.
 """
 import os, sys
 import yaml

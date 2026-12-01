@@ -31,10 +31,11 @@ where the connection is and why. `pipeline/build/related_site.py` makes it
 page it is read on**, from the document and the linked text read together:
 
 - within a holding: the sentence of the relation's kind (RELATION in the
-  script); a relation may carry its own `en`, `de` (on its own page) and
-  `back_en`, `back_de` (on the target's);
+  script), or the relation's own in `reference/related_sentences.yml` (`en`,
+  `de` on its own page, `back_en`, `back_de` on the target's). The label is
+  "Document 5 in this series" (the editor, 2026-12-01);
 - another holding: the participant's `link: {en, de}` in `connections.yml`, what
-  THAT document has to do with the others; `on: {<uid>: {en, de}}` where one
+  THAT document has to do with the others; `on_page: {<uid>: {en, de}}` where one
   page needs its own;
 - the literature: `beside:` of the link in `literature/links.yml`.
 
@@ -50,8 +51,11 @@ is closed.
 - id: <short name, never shown>
   documents:
     - uid: <the document, as in dataset/letters.json>
-      en: <the note THIS document's page shows>
-      de: <the same in German>
+      link:                # read on the OTHER participants' pages, beside the link to this one
+        en: <what this document has to do with them>
+        de: <the same in German>
+      on_page:             # optional: where one page needs its own sentence
+        <uid of that page>: {en: ..., de: ...}
     - uid: ...
 ```
 
@@ -61,9 +65,8 @@ after the mention joining, before the website data) and
 participant, both languages):
 
 - at least two documents, none named twice in one connection;
-- every participant has its own `en` and `de` — the note **that document's
-  page shows**, so no page carries a sentence written for the other side
-  (the per-passage lesson, LITERATURE_PLAN section 32);
+- every participant has its own `link:` in `en` and `de` (since 2026-12-01; an
+  older `en`/`de` beside it is kept as a record and shown nowhere);
 - say who says what — "the dossier proposes", "the letter reports" — never
   "it was"; every figure was read in both documents;
 - where a connection rests on Claude's identification, the comment above it
