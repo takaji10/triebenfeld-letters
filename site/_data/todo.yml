@@ -340,24 +340,6 @@ groups:
     note: ''
     editor_note: ''
     h: f6be0807
-- name: The place-name databases and gazetteer candidate places
-  items:
-  - id: t118-find-the-kodeks-entry
-    title: Find the Kodeks entry of 1341 cited in the Pyzdry footnote
-    kind: task
-    text: A footnote on Pyzdry cites an entry of 1341 in the Kodeks Dyplomatyczny Wielkopolski, vol. 2,
-      but gives no entry number, so it is not in the edition's holding of the Kodeks. docs/MISSING_SOURCES.md
-      still lists it. If you can find the number in the volumes on your drive, send it and it can be added.
-    options: []
-    links:
-    - label: Kodeks Dyplomatyczny Wielkopolski
-      href: /sources/kdw/
-    - label: Pyzdry
-      href: /places/pyzdry/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: c30de1f9
 - name: Places, people and the glossary (site overhaul, planned 2026-11-24)
   items:
   - id: t119-supply-the-literature-s
@@ -568,7 +550,7 @@ groups:
 counts:
   question: 2
   decision: 2
-  task: 9
+  task: 8
   claude: 11
   waiting: 8
-total: 32
+total: 31

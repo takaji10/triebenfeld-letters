@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-32 open: 2 question, 2 decision, 9 task, 11 claude, 8 waiting.
+31 open: 2 question, 2 decision, 8 task, 11 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -172,14 +172,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       been supplied; nothing to do until you can get them.
       Concerns: [AGAD 1/432/0/1/139](/sources/agad14320139/)
       Full discussion: NEEDS_CONFIRMATION, "AGAD 1/432/0/1/139: Pastor Erdmann's reports of 1882 (added 2026-11-11, published 2026-11-13)".
-
-## The place-name databases and gazetteer candidate places
-
-- [ ] **Find the Kodeks entry of 1341 cited in the Pyzdry footnote** (`t118-find-the-kodeks-entry`, task). A footnote on Pyzdry cites an entry of 1341 in the Kodeks Dyplomatyczny Wielkopolski,
-      vol. 2, but gives no entry number, so it is not in the edition's holding of the
-      Kodeks. docs/MISSING_SOURCES.md still lists it. If you can find the number in the
-      volumes on your drive, send it and it can be added.
-      Concerns: [Kodeks Dyplomatyczny Wielkopolski](/sources/kdw/), [Pyzdry](/places/pyzdry/)
 
 ## Places, people and the glossary (site overhaul, planned 2026-11-24)
 

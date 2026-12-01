@@ -132,7 +132,7 @@ RULES = {
     102: WHOLE,
     112: WHOLE,
     123: {"de": {"start": "Verwaltungsmäßig wurde die augsburgische Kirche",
-                 "end": "Es waren also in sie 19 Pfarr-und zwölf Filialgemeinden einbezogen."},
+                 "end": "Es waren also in sie 19 Pfarr- und zwölf Filialgemeinden einbezogen."},
           "en": {"start": "Administratively the augsburgian church was divided into the dioceses",
                  "end": "Thus 19 parish-and twelve filial congregations were included in it."}},
     165: WHOLE,
@@ -148,7 +148,7 @@ RULES = {
                  "end": "sehr angelegen sein."},
           "en": {"start": "From 1930 to 1939 there administered the congregation Sobiesenki",
                  "end": "who stands near to the Christian Gemeinschaft in Lodz."}},
-    235: {"de": {"start": "In Lazinsk, in der Gemeinde Zagörow"},
+    235: {"de": {"start": "In Łazinsk, in der Gemeinde Zagórow"},
           "en": {"start": "In Lazinsk, in the congregation of Zagörow"}},
     236: {"de": {"end": "verloren die „Brüder\" an Boden."},
           "en": {"end": "the „Brethren\" lost ground."}},
@@ -157,7 +157,7 @@ RULES = {
           "en": {"start": "Pastor Adolf Doberstein wrote",
                  "end": "of them German 1558, Polish 157."}},
     180: {"de": {"start": "Im Herbst 1912 eröffnete Pastor Bierschenk",
-                 "end": "vollendete Pastor Paszke den Bau des Koloer Pastorats."},
+                 "end": "vollendete Pastor Paszke den Bau des Kołoer Pastorats."},
           "en": {"start": "In the autumn of 1912 Pastor Bierschenk opened",
                  "end": "Pastor Paszke completed the building of the Kolo parsonage."}},
     257: {"de": {"start": "Nach diesen Einzelzahlen ergibt sich",
@@ -190,12 +190,13 @@ CORR = corrections()
 
 def corrected(which, n, text, must=True):
     """The kept text with the print's own words (print_corrections.txt). A
-    line for this text that finds nothing stops the script; a name the English
+    line for this text that finds neither its old nor its new word stops the
+    script (the source file itself was corrected on 2026-12-01); a name the English
     renders another way does not."""
     for to, old, new in CORR.get(n, []):
         if to not in ("both", which):
             continue
-        if must and old not in text and (which == "original" or to == "english"):
+        if must and old not in text and new not in text and (which == "original" or to == "english"):
             raise SystemExit(f"p. {n}, {which}: nothing to correct: {old!r}")
         text = text.replace(old, new)
     return text

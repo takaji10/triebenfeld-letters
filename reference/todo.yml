@@ -307,23 +307,6 @@ items:
     label: AGAD 1/432/0/1/139
   nc: 'AGAD 1/432/0/1/139: Pastor Erdmann''s reports of 1882 (added 2026-11-11, published 2026-11-13)'
   audit_note: ''
-- id: t118-find-the-kodeks-entry
-  group: The place-name databases and gazetteer candidate places
-  title: Find the Kodeks entry of 1341 cited in the Pyzdry footnote
-  kind: task
-  text: A footnote on Pyzdry cites an entry of 1341 in the Kodeks Dyplomatyczny Wielkopolski, vol. 2,
-    but gives no entry number, so it is not in the edition's holding of the Kodeks. docs/MISSING_SOURCES.md
-    still lists it. If you can find the number in the volumes on your drive, send it and it can be added.
-  options: []
-  links:
-  - type: unit
-    slug: kdw
-    label: Kodeks Dyplomatyczny Wielkopolski
-  - type: place
-    slug: pyzdry
-    label: Pyzdry
-  nc: ''
-  audit_note: ''
 - id: t119-supply-the-literature-s
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
   title: Supply the literature's title pages for thumbnails
@@ -1271,3 +1254,14 @@ done:
     to be a transcription error - "Pastor D ob erst ein" - should it be Pastor Doberstein? / Doberstein
     is right; p. 257 carries the source sentence and the year (1923); all 23 pages corrected against the
     print, whose Polish letters the OCR had lost.
+- id: t118-find-the-kodeks-entry
+  title: Find the Kodeks entry of 1341 cited in the Pyzdry footnote
+  date: '2026-12-01'
+  answer: Found by Claude
+  note: Vol. II, no. 1204 (14 October 1341), in the HTML volume on the drive; the footnote and MISSING_SOURCES
+    carry the number; whether to add it is t118-add-kdw-1204.
+- id: t118-add-kdw-1204
+  title: Add the Kodeks entry of 1341 on the mill at Pyzdry to the holding?
+  date: '2026-12-01'
+  answer: Leave it as a citation
+  note: Not to be added; the footnote keeps vol. II, no. 1204.
