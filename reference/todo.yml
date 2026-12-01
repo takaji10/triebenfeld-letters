@@ -365,11 +365,12 @@ items:
   group: Links to the sources online
   title: Give the web addresses of the sources that are online
   kind: task
-  text: Every holding page now has an "Online" line for a link to the source where it can be seen online,
-    but the project has the address of only two archival holdings (53/4/0/-/62 in Szukaj w Archiwach,
-    and Konin Gr.142). Nine Konin and Kalisz court books came from Skanoteka, but their volumes' own addresses
-    were never recorded; for every other holding no online copy is noted. Send the addresses you have,
-    holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").
+  text: 'Every holding of the Polish state archives (Poznań, Łódź, AGAD) now has its address in Szukaj
+    w Archiwach, found by its reference on 2026-12-01; 30 of the 42 are catalogue entries without scans,
+    and the page says so. Still without an address: the holdings from the Geheimes Staatsarchiv (Berlin),
+    Neuenstein, the Diocesan Archive in Włocławek, the Ossolineum and the Kórnik Library, and the Skanoteka
+    volumes'' own addresses, where nine Konin and Kalisz court books can be seen. Send the addresses you
+    have, holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").'
   options: []
   links:
   - type: unit

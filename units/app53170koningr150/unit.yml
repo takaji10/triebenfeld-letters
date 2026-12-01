@@ -46,6 +46,7 @@ repository: app-poznan
 online:
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982237
   label: Szukaj w Archiwach
+  scans: false   # no scans there yet (2026-12-01)
 
 # One scan from the archive, one page (intake/holding.py --crop copies it).
 

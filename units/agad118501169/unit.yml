@@ -62,6 +62,11 @@ era: restitution
 
 # Which archive holds it - reference/repositories.yml.
 repository: agad-warszawa
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). The archive shows 132 scans of the volume or file.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17736538
+  label: Szukaj w Archiwach
 
 # 42 scans arrived with the export; 22 are mapped in intake/holding.py: 21
 # openings photographed two-up, holding the pencil-numbered pages 158|159 to

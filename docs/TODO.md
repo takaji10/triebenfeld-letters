@@ -202,12 +202,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## Links to the sources online
 
-- [ ] **Give the web addresses of the sources that are online** (`t912-online-addresses`, task). Every holding page now has an "Online" line for a link to the source where it can be
-      seen online, but the project has the address of only two archival holdings
-      (53/4/0/-/62 in Szukaj w Archiwach, and Konin Gr.142). Nine Konin and Kalisz court
-      books came from Skanoteka, but their volumes' own addresses were never recorded;
-      for every other holding no online copy is noted. Send the addresses you have,
-      holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").
+- [ ] **Give the web addresses of the sources that are online** (`t912-online-addresses`, task). Every holding of the Polish state archives (Poznań, Łódź, AGAD) now has its address in
+      Szukaj w Archiwach, found by its reference on 2026-12-01; 30 of the 42 are
+      catalogue entries without scans, and the page says so. Still without an address:
+      the holdings from the Geheimes Staatsarchiv (Berlin), Neuenstein, the Diocesan
+      Archive in Włocławek, the Ossolineum and the Kórnik Library, and the Skanoteka
+      volumes' own addresses, where nine Konin and Kalisz court books can be seen. Send
+      the addresses you have, holding by holding, and Claude adds them
+      (units/<slug>/unit.yml, "online:").
       Concerns: [app53150kaliszgr424](/sources/app53150kaliszgr424/), [app53150kaliszgr425](/sources/app53150kaliszgr425/), [app53170koningr115](/sources/app53170koningr115/), [app53170koningr116](/sources/app53170koningr116/), [app53170koningr117](/sources/app53170koningr117/), [app53170koningr118](/sources/app53170koningr118/), [app53170koningr119](/sources/app53170koningr119/), [app53170koningr120](/sources/app53170koningr120/), [app53170koningr121](/sources/app53170koningr121/)
 
 ## APP 53/968/0/-/669 - Breyer's notebooks

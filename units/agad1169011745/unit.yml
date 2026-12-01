@@ -42,6 +42,12 @@ era: hohenlohe
 
 # Which archive holds it - reference/repositories.yml.
 repository: agad-warszawa
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438
+  label: Szukaj w Archiwach
+  scans: false
 
 # Three images, each an opening of two pages of the table: the pages numbered
 # 401 to 406 in pencil. intake/holding.py cuts them at the fold into

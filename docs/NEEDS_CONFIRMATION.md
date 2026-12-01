@@ -2575,3 +2575,18 @@ completed").
 - **Kolonia Wrąbczyn is NOT Wrąbczyn Górski (the editor, 2026-11-14, later; this reverses the merge of the same morning).** On Trójwiorstówki 1914 the colony lies northwest of Wrąbczynek and Wrąbczyn Górski on the road from Wrąbczyn to Wrąbczynek. Two entries again; the colony's label on Mapa dróg 1890 points to `kolonia-wrabczyn`. **For the editor**: Wrąbczyn Górski's entry still says "northwest of Wrąbczyn" (their text, kept; the editor's index first finds it on Słupca 1957) and the colony's coordinates are those of its Mapa dróg 1890 label (an 830 m fit); both will be placed better when Trójwiorstówki 1914 is marked.
 
 - **Trójwiorstówki 1880 (formerly 1914; 2026-11-14).** (1) The date is ca. 1880 (the editor, from Mapster); the slug and short form were renamed to 1880 at the editor's word, the register's title, maker and reference follow the library catalogues (the Russian General Staff's Военно-топографическая карта Европейской России, Râd XVII List D, k.u.k. reprint; not Schubert). (2) The abbreviations G., Bn. H., Z.O., Tr. P., F.W. are unread; the legend is on the Sławków sheet of the Topograficzna Karta Królestwa Polskiego (Mapster, Kol. II Sek. VIII), not yet opened. (3) The editor would label Kapczyk (Bn. H. Kapczyk) a forester's house; recorded, not yet a label. (4) The map is shown without marks and with a table of the seven abbreviations that are known (M.H. and H.H. probable).
+
+## Szukaj w Archiwach against the edition (2026-12-01)
+
+Found when every Polish state-archive holding was looked up by its reference; nothing
+is changed on a page until you rule:
+
+- **53/968/0/-/782 (the teacher's contract of 1820) is a copy.** The archive's title ends
+  "Odpis" (copy) and dates the unit 1930, as it does the copies of -/801. The holding's
+  page speaks of the contract itself. The date and era stay as they are (a copy takes
+  those of what it copies), but the page should say it is a copy, if you agree.
+- **Konin Gr.136**: the archive dates the volume 1754-1755, the edition's title 1754.
+- **53/6/0/-/40**: the archive dates it 1722-1724, 1726-1728, 1766-1768 and 1777-1780;
+  **53/6/0/-/46**: 1773-1775 and 1777. The edition's titles give the outer years only.
+- **53/968/0/-/716**: the archive's title is now "Łazińsk [woj. poznańskie][Emalienheim] -
+  [notatki różnej treści, zestawienia]"; the edition has an earlier form of it.

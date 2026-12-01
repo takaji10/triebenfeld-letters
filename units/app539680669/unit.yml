@@ -46,6 +46,12 @@ era: twentieth-century
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242507
+  label: Szukaj w Archiwach
+  scans: false
 
 # Document 2: the editor's raw photos IMG_5192 to IMG_5205 in the unit's
 # folder, made into page images by intake/photos.py (in photos_V_Grodziec/

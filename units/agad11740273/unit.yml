@@ -52,6 +52,11 @@ era: restitution
 
 # Which archive holds it - reference/repositories.yml.
 repository: agad-warszawa
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). The archive shows 56 scans of the volume or file.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916
+  label: Szukaj w Archiwach
 
 # Five images, each an opening of which one side is wanted (editor,
 # 2026-10-04); intake/build_pages.py cuts that side out into

@@ -61,6 +61,12 @@ era: wlodzimierz
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242634
+  label: Szukaj w Archiwach
+  scans: false
 
 # Four images from the archive, Image00004.jpg to Image00007.jpg: the cover,
 # page 1, and two openings (pages 2 and 3; page 4 and the note of service).

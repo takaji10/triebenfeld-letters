@@ -46,6 +46,7 @@ repository: app-poznan
 online:
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228
   label: Szukaj w Archiwach
+  scans: false   # no scans there yet (2026-12-01)
 
 # Four scans from the archive: one single page and three openings, cut at the
 # fold by intake/holding.py --crop; 105b verso is turned a quarter to the left.

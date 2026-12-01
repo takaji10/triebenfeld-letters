@@ -45,6 +45,11 @@ date_span: 1882
 # reference/repositories.yml).
 era: wlodzimierz
 repository: agad-warszawa
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). The archive shows 179 scans of the volume or file.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880
+  label: Szukaj w Archiwach
 
 # Raw scans live outside the project. The four leaves are single pages
 # already cleaned by the editor (processed/): leaf 0322 is one sheet of two

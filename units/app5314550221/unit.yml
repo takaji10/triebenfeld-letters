@@ -63,6 +63,12 @@ era: medieval
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306
+  label: Szukaj w Archiwach
+  scans: false
 
 # Thirty-four photographs taken by the editor with a camera (IMG_5217 to
 # IMG_5251, Canon raw .CR2, one .jpg), one page each, turned on its side.

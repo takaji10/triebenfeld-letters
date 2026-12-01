@@ -52,6 +52,12 @@ era: wlodzimierz
 
 # Which archive holds it - reference/repositories.yml.
 repository: apl-lodz
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29823613
+  label: Szukaj w Archiwach
+  scans: false
 
 # The editor's photographs: the index (39_98_0_0_1333_001 to _014) and some of
 # the papers it lists, named by their number in the index and their folio

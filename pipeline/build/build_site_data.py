@@ -1011,6 +1011,10 @@ def main():
                 raise SystemExit(f'{u.slug}: online: is not a web address: {onl_url!r}')
             f.write(f'  online_url: {yaml_str(onl_url)}\n')
             f.write(f'  online_label: {yaml_str(onl_label)}\n')
+            # `scans: false`: the address is the archive's catalogue entry, with no images
+            # (2026-12-01); the page says so.
+            onl_scans = onl.get('scans', True) if isinstance(onl, dict) else True
+            f.write(f'  online_scans: {str(bool(onl_scans)).lower()}\n')
             f.write(f'  description_de: {yaml_str((u.get("description_de") or "").strip())}\n')
             f.write(f'  repository: {yaml_str(u.get("repository") or "")}\n')
             f.write(f'  era: {yaml_str(u.get("era") or "")}\n')

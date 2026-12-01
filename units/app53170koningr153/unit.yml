@@ -45,6 +45,12 @@ era: prusimski-boundary
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982240
+  label: Szukaj w Archiwach
+  scans: false
 
 # One single page and thirteen openings, each opening cut at the fold; one
 # blank half is left out (intake/holding.py). The editor approves or moves

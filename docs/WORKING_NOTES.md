@@ -6082,3 +6082,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **"Castrum" of a place is its castle; the municipal court is only where the word means the court's seat**
   (Pyzdry, the editor, 2026-12-01): the charters of 1324 and 1341 place a mill by the castrum, so the
   English says "castle" (with "sub" below, "ultra" past). "Municipal court" stays for the sąd grodzki.
+- **Szukaj w Archiwach is read in the editor's browser, not by a script** (2026-12-01): curl and WebFetch get a
+  bot-protection page (Incapsula), which is not to be got round. With Claude in Chrome: from the home page
+  (`/en/strona_glowna`; `/en/wyszukiwarka` alone answers "unavailable") search the reference exactly as the
+  edition writes it ("53/17/0/-/Konin Gr.114"): one result each time, with title, years, scan count and the
+  link `/jednostka/-/jednostka/<n>`. Batch seven searches a call (browser_batch). Take the number only when the
+  reference in the result is the one searched; a unit's page with "Scans (0)" gets `scans: false`.
+- **The archive's own title and dates are a check on the edition's** ("Odpis" on -/782 showed a copy).

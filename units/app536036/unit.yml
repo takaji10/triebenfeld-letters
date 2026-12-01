@@ -50,6 +50,11 @@ era: prusimski-boundary
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). The archive shows 879 scans of the volume or file.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980171
+  label: Szukaj w Archiwach
 
 # One scan from the archive, 53_6_0_-_36_91328209.jpg: an opening, leaf 641
 # verso and leaf 642 recto. intake/build_pages.py --crop cuts it at the fold
