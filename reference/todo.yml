@@ -581,6 +581,23 @@ items:
     label: Augustynów
   nc: The gazetteer's candidate places (2026-11-21)
   audit_note: ''
+- id: t948-cross-corpus-findings-sweep
+  group: Cross-project synthesis and era essays
+  title: Run a cross-corpus findings sweep across all eras for the era essays
+  kind: task
+  text: 'Run a project-wide synthesis pass (one sub-agent per era, no paid API run) over the edition''s
+    summaries, timeline, connections and holding notes to surface historical findings that only appear
+    when distant sources are read together: (1) lags and overlaps across regime or ownership transitions
+    (e.g. Hohenlohe''s commissary Honrichs and the patrimonial court still acting in 1808 after the July
+    1807 restitution), (2) long-running threads of people, debts and claims across archives and decades,
+    (3) meaningful discrepancies between witnesses, and (4) micro-level local witnesses of macro events.
+    Output a working ledger (docs/FINDINGS.md) giving each finding in 1-2 sentences, the exact documents
+    that prove it, and where it belongs (era essay, person page, or connections.yml) for the editor to
+    select for the era essays.'
+  options: []
+  links: []
+  nc: ''
+  audit_note: ''
 done:
 - id: t130-the-sale-of-1698
   title: 'The sale of 1698: was Władysław Anna Bojanowska''s brother or son?'

@@ -5972,4 +5972,14 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   when an untranscribed court-book entry repeats standard procedural boilerplate,
   extract and point the editor only to the unique substantive spots (parties,
   disputed places/objects, Polish glosses, damages figure) rather than asking them
-  to read the entire formula.
+  to read the entire formula.- **Surface cross-corpus historical findings, not just isolated facts** (the
+  editor, 2026-12-01, from the 1808 Honrichs observation; to-do 	948):
+  whenever adding a new holding or source, ask before closing it whether it
+  extends, contradicts, or illuminates something in another holding or era —
+  especially (1) lags and overlaps across regime or ownership transitions,
+  (2) long-running threads of people, debts and claims, (3) meaningful
+  discrepancies between witnesses, and (4) local micro-level witnesses of
+  macro events. Log any real finding with its proving documents so it feeds
+  the era essays (docs/FINDINGS.md once the 	948 sweep runs) rather than
+  staying buried in 
+otes.md.

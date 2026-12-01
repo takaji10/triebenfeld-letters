@@ -6695,4 +6695,4 @@ sources-icon.html`).
   - Restoration of 1807 (t129): confirmed 21 July 1807; removed from NEEDS_CONFIRMATION.
   - Page numbers (t914): court records are enough; closed.
   - 53/6/0/-/17 untranscribed entries (t926): wrote a focused reading plan in units/app536017/notes.md skipping the standard inspection-order boilerplate and pinpointing the 4-5 unique substantive spots per entry (leaves 27v-29).
-  - Breyer other notebooks (t925): IMG_5189 placed on hold; item updated with the relevance of Honrichs's 1808 Sophiental permission.
+  - Breyer other notebooks (t925): IMG_5189 placed on hold; item updated with the relevance of Honrichs's 1808 Sophiental permission.  - Cross-corpus findings sweep (t948): added a project-wide to-do item to run an era-by-era synthesis sweep for historical findings across holdings (docs/FINDINGS.md), and added the standing habit to docs/WORKING_NOTES.md and docs/NEW_UNIT.md.

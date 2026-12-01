@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-34 open: 3 question, 2 decision, 10 task, 11 claude, 8 waiting.
+35 open: 3 question, 2 decision, 11 task, 11 claude, 8 waiting.
 
 ## APP 53/17/0/-/Konin Gr.145 and the Prusimski era folders
 
@@ -296,3 +296,17 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Options: 358 / 368
       Concerns: [Augustynów](/places/augustinow/)
       Full discussion: NEEDS_CONFIRMATION, "The gazetteer's candidate places (2026-11-21)".
+
+## Cross-project synthesis and era essays
+
+- [ ] **Run a cross-corpus findings sweep across all eras for the era essays** (`t948-cross-corpus-findings-sweep`, task). Run a project-wide synthesis pass (one sub-agent per era, no paid API run) over the
+      edition's summaries, timeline, connections and holding notes to surface historical
+      findings that only appear when distant sources are read together: (1) lags and
+      overlaps across regime or ownership transitions (e.g. Hohenlohe's commissary
+      Honrichs and the patrimonial court still acting in 1808 after the July 1807
+      restitution), (2) long-running threads of people, debts and claims across archives
+      and decades, (3) meaningful discrepancies between witnesses, and (4) micro-level
+      local witnesses of macro events. Output a working ledger (docs/FINDINGS.md) giving
+      each finding in 1-2 sentences, the exact documents that prove it, and where it
+      belongs (era essay, person page, or connections.yml) for the editor to select for
+      the era essays.
