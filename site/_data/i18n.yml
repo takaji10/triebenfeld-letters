@@ -38,6 +38,7 @@ en:
   foot_todo: Editor's to-do list
   to_top: Back to top
   sources_online: Online
+  sources_online_catalogue: catalogue entry, no scans
 
   browse_title: Browse the documents
   browse_lede: >-
@@ -274,7 +275,9 @@ en:
   gl_lang_de_la: German, from Latin
   gl_lang_de_fr: German, from French
   hint_translation_none: "Not yet translated."
-  about_doc: About this document
+  related_h: Related documents
+  related_show: Details
+  related_in_series: "Document %s in this series"
   summary_more: Read more
   nav_by_date: By date
   summary_less: Show less
@@ -589,6 +592,7 @@ de:
   foot_todo: To-do-Liste des Herausgebers (englisch)
   to_top: Nach oben
   sources_online: Online
+  sources_online_catalogue: Katalogeintrag, ohne Scans
 
   browse_title: Dokumente durchsuchen
   browse_lede: >-
@@ -824,7 +828,9 @@ de:
   gl_lang_de_la: Deutsch, aus dem Lateinischen
   gl_lang_de_fr: Deutsch, aus dem Französischen
   hint_translation_none: "Noch nicht übersetzt."
-  about_doc: Über dieses Dokument
+  related_h: Verwandte Dokumente
+  related_show: Einzelheiten
+  related_in_series: "Dokument %s in dieser Reihe"
   summary_more: Weiterlesen
   nav_by_date: Nach Datum
   summary_less: Weniger anzeigen

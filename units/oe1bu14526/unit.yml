@@ -157,3 +157,8 @@ prepared:
   translation:
   - l-claude
   - s-claude
+
+# Where the source can be seen online (the editor's links, 2026-12-02).
+online:
+- url: http://www.landesarchiv-bw.de/plink/?f=3-567106
+  label: Landesarchiv Baden-Württemberg

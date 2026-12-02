@@ -277,3 +277,29 @@ The summaries were written in German from a reading of each document against its
 ### Translation
 
 Each document was translated in a working session under the same rules as the other holdings: every figure, name and mark of doubt carried across, names in the settled forms, and passages that do not read left visibly doubtful rather than smoothed. The French petition was translated from the French. The same automatic check as elsewhere then confirmed that every figure and every mark of doubt in the German survives into the English. A translation can only be as good as the transcription under it: the draft of 31 December 1800 to the Prince is badly read, and much of its English is marked as illegible.
+
+## The scan check of 2026-12-02 (docs/SCAN_CHECK_PLAN.md, group 2)
+
+The file was read against the scans by Claude and two Sonnet readers (the blind reader of documents 1 to 3
+again, after the first lost its images to a request limit). The transcription stood well but for
+Goldbeck's draft of 31 December 1800 (0018_a2, 0019_a1), whose insertions in brown ink in the margin were
+garbled; they now read: "nach welcher die Acten zur Abfassung des Urthels nach Warschau versendet werden
+sollten. Wie die Entscheidung erster Instanz ausgefallen sey, hat die Regierung nicht angezeigt, Ew.
+Durchlaucht werden aber durch hoch[?] Herrn Mandatarium deren bereits benachrichtiget seyn ... In Ansehung
+der von der einen oder andern Seite zu ergreifenden Appellation verbleibt es indeßen bey der Verfügung ...
+so daß für die Folge Ew. Durchlaucht Antrag gemäß die Posener Regierung in der Aburtheilung keinen
+störenden Antheil nimmt." The passages of the right column crossed with three vertical strokes are
+deletions and stay out. Also corrected: the interlinear "worden Wir euch" that stood twice (0013_a; a line
+removed, page_scan_map shifted), the registry marks B. 5957 and B. 6334, the clerk's signature Baumgart
+(0012_a2, 0017_a2), "acc. d. 7.", "bereits remittirt" and "die publication" (0020_a2): 30 places in
+`transcription_decisions.csv`. Left with the editor (to-do t956): "per Post u. zum Inh." and "Schroener"
+(0012_a2).
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+Confirmed: "per Post u. zum Inh." and "Schroener". **The registry marks added** at the editor's word:
+"5021. B. 2786." at the foot of the report of 18 June 1800, "Süd-Pr:" at the head of the King's orders
+of 7 and 31 December 1800, "2091." and "22." at their feet, "d. 18 Juny." before the order of 31
+December, "B. 6334." at the foot of Goldbeck's draft, "176" at the foot of Michalina's petition. Also
+read on the crops: "h qu B." for "H[?]B[?]" (as on documents 2 and 3), "3. B. 6334.", and the order of
+the signatures of 18 December 1800, which v Götz heads.

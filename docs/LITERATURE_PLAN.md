@@ -283,7 +283,9 @@ section 32.
   passage it puts a box, "In the edition", with the sentence and a link to
   each document ("Oe 1 Bü 9454, document 85 (4 December 1798)"); it writes
   `site/_data/literature_links.yml`, from which a document's page has an
-  entry "In the literature" in the box "About this document": the sentence
+  entry "In the literature" in the box "About this document" (since
+  2026-12-01 its "Related documents" list, with the link's `beside:`
+  sentence: docs/CONNECTIONS.md): the sentence
   and the pages by work, in the reader's language. `pipeline/verify_site.py` checks
   both sides of every link.
 - **The first four links, the black register** (26 passages, 10
@@ -901,8 +903,8 @@ shown on the site; only the excerpt scripts and the cut pages are committed.
   stand.
 - **The excerpt** (the `notes.md` lists every cut): pp. 39-42 (the rural
   colonisation; p. 41 the founding of Łazińsk by "Paul von Kolno-Prusinski,
-  Grundherr von Trombezyn"); pp. 89-93 (the Prussian colonisation; p. 92
-  "die Städte Konin, Zagö-röw und Kolo"); pp. 45, 94, 102, 112, 123, 165,
+  Grundherr von Trombczyn"); pp. 89-93 (the Prussian colonisation; p. 92
+  "die Städte Konin, Zagórów und Koło"); pp. 45, 94, 102, 112, 123, 165,
   166, 179, 226, 235, 236, 256 (the schools, the Grodziec contract, the
   parishes and the diocese list, the Zagórów church and its pastors, the
   Łazińsk brethren's circles, the statistics of 1938). The scan of the whole
@@ -914,7 +916,7 @@ shown on the site; only the excerpt scripts and the cut pages are committed.
   16 October 1913, the church's building line of p. 166 continued (kept to
   the building-dates run, the confirmands' home in Sompolno and the Koło
   parsonage riding along); **p. 257**, the close of the 1938 statistics —
-  the church-wide total "Seelenzahl im ganzen (einschließlich Zagöröw):
+  the church-wide total "Seelenzahl im ganzen (einschließlich Zagórów):
   420 610", the figure the excerpted p. 256 explains the leaving-out of
   Zagórów from, and Doberstein's quoted reasoning that the ratio of the
   German- and Polish-language confirmands is the decisive measure. The
@@ -939,6 +941,9 @@ shown on the site; only the excerpt scripts and the cut pages are committed.
   cut from that file, and the two new pages' English came with it.
 - **In copyright** (published 1964): put to the editor before anything was
   shown; they chose the visible excerpt. The Licences page was not changed.
+- **Corrected against the print 2026-12-01** (`print_corrections.txt`; the work's
+  notes): the forms `Trombezyn`, `Zagörow`, `Zagö-röw`, `Zagöröw`, `Lazinsk` and
+  `Brzyczka` named below were the OCR's, not the print's, and are gone.
 - The index: 140 hits at the first ruling, all read; new forms `Trombezyn`,
   `Zagörow`/`Zagö-röw` (a literature-only pattern beside the edition's own),
   `Lazinsk` (the editor's ruling of 2026-10-22) and `Prusinski`;

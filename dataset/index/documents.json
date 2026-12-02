@@ -1512,7 +1512,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 2,
-  "n_lines": 4,
+  "n_lines": 3,
   "scans": [
    {
     "page": 1,
@@ -1522,10 +1522,10 @@
    {
     "page": 2,
     "page_id": "0028_a1",
-    "image": "APP_53_6_0_17_0028_a1-L1_02.jpg"
+    "image": "APP_53_6_0_17_0028_a1-L2_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 2,
@@ -1542,6 +1542,147 @@
   "path": "documents/app536017-1.json",
   "text_path": "text/app536017-1.txt",
   "permalink": "/documents/app536017/1/"
+ },
+ {
+  "uid": "app536017-2",
+  "unit": "app536017",
+  "letter_id": "2",
+  "doc_type": "decree",
+  "language": "la",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "repository": "app-poznan",
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 2,
+  "n_lines": 3,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0028_a1",
+    "image": "APP_53_6_0_17_0028_a1-L2_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0028_a2",
+    "image": "APP_53_6_0_17_0028_a2-L3_01.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 4,
+  "estates": [
+   "trabczyn",
+   "lukomia"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "decree 2",
+  "path": "documents/app536017-2.json",
+  "text_path": "text/app536017-2.txt",
+  "permalink": "/documents/app536017/2/"
+ },
+ {
+  "uid": "app536017-3",
+  "unit": "app536017",
+  "letter_id": "3",
+  "doc_type": "decree",
+  "language": "la",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "repository": "app-poznan",
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 2,
+  "n_lines": 3,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0028_a2",
+    "image": "APP_53_6_0_17_0028_a2-L3_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0029_a1",
+    "image": "APP_53_6_0_17_0029_a1-L4_01.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 2,
+  "estates": [
+   "trabczyn",
+   "szetlewek"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "decree 3",
+  "path": "documents/app536017-3.json",
+  "text_path": "text/app536017-3.txt",
+  "permalink": "/documents/app536017/3/"
+ },
+ {
+  "uid": "app536017-4",
+  "unit": "app536017",
+  "letter_id": "4",
+  "doc_type": "decree",
+  "language": "la",
+  "era": "prusimski-boundary",
+  "themes": [],
+  "repository": "app-poznan",
+  "date_iso": "1589-06-12",
+  "date_precision": "day",
+  "date_source": "sitting",
+  "place": "Konin",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 2,
+  "n_lines": 4,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0029_a1",
+    "image": "APP_53_6_0_17_0029_a1-L4_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0029_a2",
+    "image": "APP_53_6_0_17_0029_a2-L4_02.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 4,
+  "estates": [
+   "trabczyn",
+   "szetlewek"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "decree 4",
+  "path": "documents/app536017-4.json",
+  "text_path": "text/app536017-4.txt",
+  "permalink": "/documents/app536017/4/"
  },
  {
   "uid": "app536036-1",
@@ -1752,7 +1893,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 4,
-  "n_lines": 46,
+  "n_lines": 47,
   "scans": [
    {
     "page": 1,
@@ -6535,7 +6676,7 @@
     "image": "APP_53_20_0_Poznan_Gr_1181_0167_b-L1_14.jpg"
    }
   ],
-  "uncertainty_count": 242,
+  "uncertainty_count": 193,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -10692,7 +10833,7 @@
   "sender": "Südpreußische Regierung zu Posen",
   "recipient": "König Friedrich Wilhelm III. von Preußen",
   "n_pages": 2,
-  "n_lines": 48,
+  "n_lines": 49,
   "scans": [
    {
     "page": 1,
@@ -10705,7 +10846,7 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0003_a2-L1_02.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -11180,7 +11321,7 @@
   "sender": "Goldbeck",
   "recipient": "Südpreußische Regierung zu Posen",
   "n_pages": 2,
-  "n_lines": 90,
+  "n_lines": 91,
   "scans": [
    {
     "page": 1,
@@ -11193,8 +11334,8 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
-  "has_damage": true,
+  "uncertainty_count": 0,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
   "places_named": 5,
@@ -11272,7 +11413,7 @@
   "sender": "Südpreußische Regierung zu Posen",
   "recipient": "König Friedrich Wilhelm III. von Preußen",
   "n_pages": 1,
-  "n_lines": 38,
+  "n_lines": 39,
   "scans": [
    {
     "page": 1,
@@ -11313,7 +11454,7 @@
   "sender": "Goldbeck",
   "recipient": "Südpreußische Regierung zu Warschau",
   "n_pages": 1,
-  "n_lines": 32,
+  "n_lines": 35,
   "scans": [
    {
     "page": 1,
@@ -11321,7 +11462,7 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -11354,7 +11495,7 @@
   "sender": "Goldbeck",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 2,
-  "n_lines": 67,
+  "n_lines": 68,
   "scans": [
    {
     "page": 1,
@@ -11367,8 +11508,8 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0019_a1-L9_02.jpg"
    }
   ],
-  "uncertainty_count": 7,
-  "has_damage": true,
+  "uncertainty_count": 3,
+  "has_damage": false,
   "rough_transcription": true,
   "mentions": 3,
   "places_named": 5,
@@ -11710,7 +11851,7 @@
   "sender": "Michalina Prusimska",
   "recipient": "König Friedrich Wilhelm III. von Preußen",
   "n_pages": 2,
-  "n_lines": 41,
+  "n_lines": 42,
   "scans": [
    {
     "page": 1,
@@ -11723,7 +11864,7 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0021_a1-L10_02.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -23392,7 +23533,7 @@
     "image": "Oe_1_Bu_9454_0034_b-L21_01.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 6,
@@ -27156,7 +27297,7 @@
   "sender": "von Triebenfeld",
   "recipient": "Hardenberg",
   "n_pages": 2,
-  "n_lines": 46,
+  "n_lines": 51,
   "scans": [
    {
     "page": 1,
@@ -29264,11 +29405,11 @@
   "date_iso": "1815-03-02",
   "date_precision": "day",
   "date_source": "dateline",
-  "place": "Wien",
+  "place": "C. 605. pr: 10",
   "sender": "von Triebenfeld",
   "recipient": "Hardenberg",
   "n_pages": 1,
-  "n_lines": 48,
+  "n_lines": 49,
   "scans": [
    {
     "page": 1,
@@ -29606,7 +29747,7 @@
   "sender": "Hardenberg",
   "recipient": "von Triebenfeld",
   "n_pages": 1,
-  "n_lines": 32,
+  "n_lines": 36,
   "scans": [
    {
     "page": 1,
@@ -29614,7 +29755,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0006_a2-L3_01.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 7,
@@ -30060,7 +30201,7 @@
   "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "recipient": "Stein",
   "n_pages": 3,
-  "n_lines": 18,
+  "n_lines": 21,
   "scans": [
    {
     "page": 1,
@@ -30265,7 +30406,7 @@
   "sender": "Hardenberg",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 1,
-  "n_lines": 9,
+  "n_lines": 15,
   "scans": [
    {
     "page": 1,
@@ -30273,7 +30414,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0010_a2-L5_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 2,
@@ -30307,7 +30448,7 @@
   "sender": "Hardenberg",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 2,
-  "n_lines": 39,
+  "n_lines": 40,
   "scans": [
    {
     "page": 1,
@@ -30353,7 +30494,7 @@
   "sender": "Hardenberg",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 1,
-  "n_lines": 19,
+  "n_lines": 21,
   "scans": [
    {
     "page": 1,
@@ -30394,7 +30535,7 @@
   "sender": "Hardenberg",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 1,
-  "n_lines": 6,
+  "n_lines": 8,
   "scans": [
    {
     "page": 1,
@@ -30540,7 +30681,7 @@
   "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "recipient": "Hardenberg",
   "n_pages": 4,
-  "n_lines": 93,
+  "n_lines": 100,
   "scans": [
    {
     "page": 1,
@@ -30563,7 +30704,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0013_a1-L6_04.jpg"
    }
   ],
-  "uncertainty_count": 5,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 4,
@@ -30818,7 +30959,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0019_a2-L10_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
@@ -31270,7 +31411,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg"
    }
   ],
-  "uncertainty_count": 6,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 3,
@@ -31303,7 +31444,7 @@
   "sender": "Hardenberg",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 2,
-  "n_lines": 43,
+  "n_lines": 45,
   "scans": [
    {
     "page": 1,
@@ -31349,7 +31490,7 @@
   "sender": "von Brehmer",
   "recipient": "Hardenberg",
   "n_pages": 3,
-  "n_lines": 65,
+  "n_lines": 66,
   "scans": [
    {
     "page": 1,
@@ -31367,11 +31508,11 @@
     "image": "III_HA_MdA_III_Nr_12765_0027_a2-L15_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
-  "places_named": 6,
+  "places_named": 7,
   "estates": [
    "szetlewek"
   ],
@@ -31492,7 +31633,7 @@
   "sender": "Balan",
   "recipient": "",
   "n_pages": 3,
-  "n_lines": 42,
+  "n_lines": 43,
   "scans": [
    {
     "page": 1,
@@ -31510,7 +31651,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0029_a2-L16_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 4,
@@ -31557,7 +31698,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0031_a1-L17_02.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 6,
@@ -31599,7 +31740,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0032_a2-L18_01.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -31632,7 +31773,7 @@
   "sender": "Ministerium der auswärtigen Angelegenheiten",
   "recipient": "von Brehmer",
   "n_pages": 1,
-  "n_lines": 35,
+  "n_lines": 37,
   "scans": [
    {
     "page": 1,
@@ -31640,7 +31781,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0033_a2-L19_01.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -31714,7 +31855,7 @@
   "sender": "Ministerium der auswärtigen Angelegenheiten",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 1,
-  "n_lines": 22,
+  "n_lines": 24,
   "scans": [
    {
     "page": 1,
@@ -32002,7 +32143,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 2,
-  "n_lines": 44,
+  "n_lines": 43,
   "scans": [
    {
     "page": 1,
@@ -32048,7 +32189,7 @@
   "sender": "Ministerium der auswärtigen Angelegenheiten",
   "recipient": "Schuckmann",
   "n_pages": 2,
-  "n_lines": 66,
+  "n_lines": 68,
   "scans": [
    {
     "page": 1,
@@ -32061,7 +32202,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0043_a1-L23_02.jpg"
    }
   ],
-  "uncertainty_count": 6,
+  "uncertainty_count": 5,
   "has_damage": true,
   "rough_transcription": true,
   "mentions": 6,
@@ -32095,7 +32236,7 @@
   "sender": "Schuckmann",
   "recipient": "Ministerium der auswärtigen Angelegenheiten",
   "n_pages": 1,
-  "n_lines": 29,
+  "n_lines": 30,
   "scans": [
    {
     "page": 1,
@@ -35020,7 +35161,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 3,
-  "n_lines": 51,
+  "n_lines": 50,
   "scans": [
    {
     "page": 1,
@@ -35038,7 +35179,7 @@
     "image": "APP_53_968_0_545_0034_a.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 0,

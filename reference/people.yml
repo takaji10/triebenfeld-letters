@@ -449,11 +449,11 @@ people:
     # "Trąpczyński" is the adjective of the place (gruntu Trąpczyńskiego).
     # In the visitation of 1791 (ADWł 85) only after "W" or "Andrzy": "od W Trąmbczyńskich
     # niegdy Dziedzicow", "W. Trąbczyński Dziedzic", "W. Andrzy Trąmbczyński".
-    match: 'Th?r[ąa]m?pczy[nń]s(?:k(?:iego|ich|i|y|a)|cy)(?![a-zà-ÿ])|(?<=W )Trąmbczyńskich|(?<=W\. )Trąbczyński(?![a-zà-ÿ])|(?<=Andrzy )Trąmbczyński(?![a-zà-ÿ])'
-    only_in: [app536017-1, app536036-1, app536036-2, app53150kaliszgr425-1, adwl85-1]
+    match: 'Th?r[ąa]m?pcz[yi][nń]s(?:k(?:iego|ich|i|y|a)|cy|cz[ye])(?![a-zà-ÿ])|(?<=W )Trąmbczyńskich|(?<=W\. )Trąbczyński(?![a-zà-ÿ])|(?<=Andrzy )Trąmbczyński(?![a-zà-ÿ])'
+    only_in: [app536017-1, app536017-2, app536017-3, app536017-4, app536036-1, app536036-2, app53150kaliszgr425-1, adwl85-1]
     tier: "Text-confirmed"
     variants: []
-    identity: "The family that held Trąbczyn before the Prusimskis and took its name from it, with the by-name Otto ('Otha', 'Ottow Trąmpczyńskich'). In 1589 Albertus Trąmpczyński Otha sued Thomas Łukomski for a pond at Łukom that flooded his woods (APP 53/6/0/-/17). In 1644 the brothers Marcin, Wojciech, Władysław and Andrzej, sons of the late Stanisław, and his widow Anna of Słończyce were condemned by default at the suit of Jerzy Chełmski (APP 53/6/0/-/36). A family entry. Added 2026-10-06."
+    identity: "The family that held Trąbczyn before the Prusimskis and took its name from it, with the by-name Otto ('Otha', 'Ottow Trąmpczyńskich'). In 1589 Albertus Trąmpczyński Otha sued Thomas and Stanislaus Łukomski for a pond at Łukom that flooded his woods, and the brothers Nicolaus and Joannes Trąmpczyński Otha of Szetlewek sued him for their half of a pond and the manor farm of Drzezgi (APP 53/6/0/-/17). In 1644 the brothers Marcin, Wojciech, Władysław and Andrzej, sons of the late Stanisław, and his widow Anna of Słończyce were condemned by default at the suit of Jerzy Chełmski (APP 53/6/0/-/36). A family entry. Added 2026-10-06."
     merge: false
   dambski-ludwik:
     display: "Ludwik Dąmbski, voivode of Brześć Kujawski"
@@ -807,11 +807,11 @@ people:
     display: "Łukomski"
     # Only in the document listed, until other documents show who else
     # bears the name.
-    match: 'Łukomsk(?:iego|ich|i|y)(?![a-zà-ÿ])'
-    only_in: [app536017-1]
+    match: '[ŁL]ukomsk(?:iego|ich|i|y)(?![a-zà-ÿ])'
+    only_in: [app536017-1, app536017-2]
     tier: "Text-confirmed"
     variants: []
-    identity: "The family named from Łukom, which held it in the sixteenth century, before the Chełmskis. In 1589 Thomas Łukomski was sued by Albertus Trąmpczyński Otha for building a pond in the estate of the village of Łukom that flooded the woods of Trąbczyn, Nowa Wieś and Osiny (APP 53/6/0/-/17). The entry after it on the same scans, not transcribed, is the same suit against Stanislaus Łukomski. A family entry. Added 2026-10-07."
+    identity: "The family named from Łukom, which held it in the sixteenth century, before the Chełmskis. In 1589 Thomas Łukomski was sued by Albertus Trąmpczyński Otha for building a pond in the estate of the village of Łukom that flooded the woods of Trąbczyn, Nowa Wieś and Osiny (APP 53/6/0/-/17). The entry after it (document 2) is the same suit against Stanislaus Łukomski. A family entry. Added 2026-10-07."
     merge: false
   miaczynski:
     display: "Stanisław Miączyński"
@@ -1480,7 +1480,7 @@ people:
     identity: "Rath Schröder (letter 3). Added 2026-09-28 in the names pass."
   jordan:
     display: "Jordan"
-    match: '(?<=Rath )Jordan|(?<=hat )Jordan|Jordan(?= mir)|(?<=v )Jordan|(?<=Gericht )Jordan'
+    match: '(?<=Rath )Jordan|(?<=hat )Jordan|Jordan(?= mir)|(?<=v )Jordan|(?<=GStR )Jordan'
     tier: "Context-inferred"
     variants: []
     identity: "Legationsrath Jordan (letters 2, 268). Added 2026-09-28 in the names pass."

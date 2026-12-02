@@ -309,3 +309,29 @@ transcription_decisions.csv; the English follows (doc1.yml, republished).
   sub-dapifer.
 
 **The impact sweep** (2026-11-27, after the editor's review of the audit): the English follows the audit's 75 corrections, 35 edits by `pipeline/translate/edit_english.py` (`reference/latin_audit/english_impact_1181.json`) on the live English: the Starost's 72,876 złoty 24 groszy, 41,938, "to be ceded", "especially by the late Antoni", "while both parents were still in life", "Moreover the sum of eight thousand", "the Eleven Thousand Virgins", Kościan for the court of "Costen~" (it had been Gostynin), the line restored on 167 verso, and some twenty doubt marks the corrections settled. doc1.yml is behind the live English (the faithfulness review of 2026-11-04 and these edits are in the cache and the site file only).
+
+## The scan check of 2026-12-02 (docs/SCAN_CHECK_PLAN.md, group 3)
+
+The Latin audit of 2026-11-27 had applied only the readings its two readers gave word for word alike (75)
+and the editor's answers. What it left were 142 places where the readers differed from the transcription
+but not exactly from each other (the comparison was literal: "Illmi" against "Illustrissimi", "ejusq~"
+against "ejusque"); 118 still stood in the text. Claude settled them on the audit's strips: where both
+readers see the same word and the strip shows it, the reading is taken (97 corrections,
+`intake/scan_check_g3.json`, logged in transcription_decisions.csv); among them the Zakrzewski brothers'
+offices on 161 (Ignacy "Ensifer~ Predecen~", the sword-bearer of Przedecz; Ludwik "Judicida", the son of
+the territorial judge of Brześć), "N[o]b[i]lis Judicii apparitoris" (the noble court bailiff; the
+transcription had "Ministerialis", a gloss), "aditalitiali" as the scribe writes advitalitiali, "cessisse"
+(the carriage passed to him, not "ceased"), and two Sundays ("post Dominicam Letare", "post Dominicam
+quinquagesimae", where the text had "Decretum"). The English follows (20 corrections). Left as transcribed
+where the readers' forms are only expansions of the same abbreviation (eisdem/eisq~, Illustrissimi/Illmi,
+Magnifici/Mni, Prusimski/Prusimskie). The 16 places neither reader nor strip settles are on the spot sheet
+`review/app5320pozgr1181/scan_check_g3.csv` (to-do t957).
+
+### The editor's spot sheet of 2026-12-02 (to-do t957)
+
+All sixteen rows answered; applied by `intake/scan_check_g3_sheet.json`. Taken: Obarzankowski,
+"conjuges et Generosum", Oporovien~, "illaesa manente", "pro immixta", adnumeratis, superrestantem,
+"assecuratam" (the editor: the minims look the same, so the word goes by the sense). The editor's own
+readings: "ad prostandum", "prostita[?] Judiciorum", "consuite~[?]", "eisdem[?]" (for "eunden"), "cuique[?]"
+(for "auque"); the [?] stands where they were not sure. Left as transcribed: "simil~r[que?]",
+"provenient[?]" (the editor cannot tell) and "in uni originali" (as it looks). The English follows (six places).

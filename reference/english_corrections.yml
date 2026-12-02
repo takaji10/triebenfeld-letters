@@ -515,3 +515,422 @@ corrections:
 # imieniem" refers to Jan and Andrzej ("their own name and in the name of
 # their brother Władysław"), not to Anna Bojanowska.
 - {pad: app53170koningr145-001, page: 65, find: "in her own name and in the name of her brother Władysław", replace: "in their own name and in the name of their brother Władysław", why: "Janem i Andrzejem synami jej Trąpczyńskiemi swym i Władysława brata swego imieniem: reflexive pronoun refers to the sons Jan and Andrzej"}
+- {pad: iiihamdaiiinr12765-010, page: 1, find: "There is no ground whatever on which the Prince can be mixed into this affair; his Mandatoris, the deceased von Triebenfeld, also appears to have interested himself in it out of pity for Leixner, who has in the meantime likewise died. This matter will now be brought up particularly through the HauptAmt, as Inselung of the intabulated capitals, and it just comes down for me to this:", replace: "There is no ground whatever on which the Prince can be mixed into this affair; his authorised representative, the late von Triebenfeld, also appears to have interested himself in it only out of pity for Leixner, who has in the meantime likewise died. This matter will now be brought up separately by the Main Bank, as holder of the capitals intabulated on those estates, and all that now matters is this:", why: "nur aus Mitleid für den p Leixner ... durch die Hauptbank, als Inhaberin der darauf intabulirten Capitalien ... und es kommt jetzt nur darauf an: the note read again on the scan (editor, t952, 2026-12-01)"}
+- {pad: iiihamdaiiinr12765-010, page: 1, find: "that the Royal Ministry of Foreign Affairs for many Princes of Hohenlohe on account of the Trąbczyn estates no [illegible]. Most [uncertain: Meisten]. court; this matter is therefore to issue again to Mr Gericht Jordan, on 13 April St[ä]g[emann].", replace: "that the Royal Ministry of Foreign Affairs intercede with the Imperial Russian court on behalf of the Prince of Hohenlohe on account of the Trąbczyn estates; this matter is therefore to be laid again before Privy Councillor of State Jordan. Berlin, 13 April. St[ä]g[emann].", why: "beim Rußisch. Kaiserl. Hofe verwende daher diese Sache dem H GStR Jordan widerum vorzulegen Bln 13 April (editor, t952, 2026-12-01)"}
+- {pad: app53170koningr136-001, page: 1, find: "A second small stable for the lord's carriage horses, of posts and split planks, built, old.", replace: "A second small stable for the lord's carriage horses, of posts and split planks, built, old.\n\nHen-houses for poultry, with 5 partitions, of planks and posts, built, old.", why: "Kurniki dla drobiazgow z przegrodami 5 ...: the line the transcription had skipped (scan check, 2026-12-01)"}
+- {pad: app53170koningr136-001, page: 2, find: "The malthouse, large — not very: one room", replace: "The malthouse, large, not very old: one room", why: "nie bardzo dawny: the word the transcription had skipped (scan check, 2026-12-01)"}
+- {pad: app53170koningr136-001, page: 2, find: "vats, sufficiently good; one trivet;", replace: "two vats, good; one trivet;", why: "kadzie 2 dobre (scan check, 2026-12-01)"}
+- {pad: app53170koningr136-001, page: 2, find: "[Translator's note: 'Sufficiently good.' Kadzie z[?] dobre. The word following z is unclear in the manuscript; dość (sufficiently) or zdatne (serviceable) are the most plausible candidates.]\n\n", replace: "", why: "the figure 2 read on the scan (2026-12-01)"}
+- {pad: app53170koningr136-001, page: 2, find: "Trivet. Trybusek,", replace: "Trivet. Drybusek,", why: "drybusek on the scan (2026-12-01)"}
+- {pad: app53150kaliszgr414-001, page: 1, find: "or rather the penalty of outlawries", replace: "or rather the penalties of outlawries", why: "paenarum Banitionum (scan check, 2026-12-01)"}
+- {pad: app539680545-006, page: 1, find: "the German Kaldukationsgymnasien [as written;\nperhaps \"coeducational gymnasiums\"] at Pabjanize", replace: "the German coeducational gymnasiums at Pabjanize", why: "Koedukationsgymnasien on the scan (2026-12-01)"}
+- {pad: app539680545-006, page: 1, find: "up to 0-I [as written], is", replace: "up to O-I, is", why: "O-I on the scan (2026-12-01)"}
+- {pad: app539680545-006, page: 1, find: "What remains to be wished", replace: "What would remain to be wished", why: "bliebe (2026-12-01)"}
+- {pad: app539680545-006, page: 1, find: "schools is in any case decisive.", replace: "schools must in any case have its say.", why: "mitbestimmend (2026-12-01)"}
+- {pad: app539680545-006, page: 1, find: "would also counteract the dangerous going-it-alone at present to be\nobserved in the individual institutions and [obscure]. It would lie in\nthe interests of the former [written \"Frugerspielnischen\"] Deutschtum\nif we would like to receive word [written \"garbeli-Kunde\"] of the\ncoming into being of the subject conferences.", replace: "would also have effectively checked the dangerous going-it-alone, now to\nbe observed, of the individual institutions and so of the teachers. It\nwould now be in the interest of the Germans of former Congress Poland if\nwe were very soon to receive word of the subject conferences coming into\nbeing.", why: "der einzelnen Lehranstalten und folglich Lehrkräften wirksam gesteuert. Im Interesse des ehmalig kongreßpolnischen Deutschtums ... garbald Kunde (2026-12-01)"}
+- {pad: app539680545-007, page: 1, find: "recall lost, [written \"geborsteres\"]\nfolk property.", replace: "recall lost, shattered\nfolk property.", why: "geborstenes (2026-12-01)"}
+- {pad: app539680545-007, page: 1, find: "Warsaw, Lublin,\n[written \"Stadoni\"], even", replace: "Warsaw, Lublin,\nRadom, even", why: "Radom on the scan (2026-12-01)"}
+- {pad: app539680545-007, page: 1, find: "out of a Jahn a Koguziński", replace: "out of a Hahn [cock] a Koguziński", why: "Hahn: Koguziński is from kogut, a cock (2026-12-01)"}
+- {pad: app539680545-007, page: 1, find: "Blum became Kwiatkowski [written\n\"uhr\"].", replace: "Blum became Kwiatkowski, and so on.", why: "usw. (2026-12-01)"}
+- {pad: app539680545-007, page: 2, find: "Donarscki, Fin-\nGottlibowski\nkiewicz, Festerkewicz", replace: "Donarski, Fun-\nkiewicz, Festerkiewicz", why: "the list as the scan has it (2026-12-01)"}
+- {pad: app539680545-007, page: 2, find: "Henschlewisch", replace: "Henschlewski", why: "the scan (2026-12-01)"}
+- {pad: app539680545-007, page: 2, find: "Heymonatli", replace: "Heymowski", why: "the scan (2026-12-01)"}
+- {pad: app539680545-007, page: 2, find: "Licznow-\nski, Lernazinski", replace: "Licznerow-\nski, Lernaziński", why: "the scan (2026-12-01)"}
+- {pad: app539680545-007, page: 2, find: "Mühne-\nrowski", replace: "Muhne-\nrowski", why: "the scan (2026-12-01)"}
+- {pad: app539680545-007, page: 2, find: "Wegnerowski,\nWilmanski.", replace: "Weynerowski,\nWilmański.", why: "the scan (2026-12-01)"}
+- {pad: iiihamdaiiinr12765-001, page: 1, find: 'as soon as the general settlement and agreement concerning the Duchy of Warsaw, now in [uncertain: word / progress], comes', replace: 'as soon as the general settlement and negotiation concerning the Duchy of Warsaw, now in progress, comes', why: 'im Werk begriffene ... Auseinandersezung u Unterhandlung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'To Your [etc.] I [uncertain: again I also] the representation', replace: 'To Your [etc.] I reply to the representation', why: 'erwiedere ich auf die Vorstellung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'in due course to the [uncertain: of the cost] Prince of Hohenlohe.', replace: in due course to His Serene Highness the Prince of Hohenlohe., why: 'des Herrn Fürsten v Hohenlohe Durchl. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'As concerns the [uncertain: Bedeuten] of the Frankfurt bank, Mr [illegible] Leixner', replace: 'As concerns the cashier of the Frankfurt bank, Mr Leixner', why: 'den Rendanten der Frankfurtschen Bank (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'into the judicial investigation and the [uncertain: Vorzug / preference],', replace: 'into the judicial investigation and into arrest,', why: 'in die gerichtliche Untersuchung und den Verhaft (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'whereby he borrowed upon the asset registered on Kolno and Kamionna for the merchant Simon at its full [uncertain: value] and [...] still to me at a time when the [uncertain: taking of possession] of the estates by [uncertain: the lady] von Miączyńska was already known to him.', replace: 'whereby he lent upon the asset registered on Kolno and Kamionna for the merchant Simon its full value, and out of the bank''s cash holdings, at a time when the seizure of the estates by Frau von Miączyńska was already known to him.', why: 'mit dem vollen Werthe und den baaren Beständen der Bank zu einer Zeit beliehen hat, da ihm die Wegnahme der Güter durch die Frau v. Miączyńska bereits bekannt war (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'on the 12th of [uncertain: en ire] last.', replace: on the 12th of last month., why: 'le 12 du passé mois (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'upon the estates of Kamionna and Trąbczyn, in order to press them, the definitive settlement', replace: 'upon the estates of Kamionna and Trąbczyn, but I urge you to await, in order to press them, the definitive settlement', why: 'mais je l''engage à attendre, the words the transcription had skipped (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'In [uncertain: most dutifully reporting] to Your Serene Highness the receipt of your least [uncertain: esteemed] letter of the 12th of last month concerning the reclamation of the Trąbczyn estate, hitherto I at the same time [take the occasion] to [uncertain: empower/notify] you that the [illegible] Minister of State has communicated to me, for further action, your letter addressed to him of < April, in which Your Serene Highness raised your claims respecting Kamionna and Trąbczyn. I have requested the Privy Councillor von Zerboni, in order also to be able to let a further intercession be entered upon on behalf of Your Serene Highness''s claims, to put me fully in possession of the present [uncertain: renunciations/circumstances] with regard to both estates, and I reserve to myself, upon receipt of the [uncertain: information] required thereupon, to send Your Serene Highness word of the steps which I shall thereafter be in a position to take. With the most sincere sympathy and the [uncertain: truest] [uncertain: Vorhaus] for Your Serene Highness, it will be only a matter of earnest duty to meet your wishes in this place also. — Be pleased, Your Excellency, to accept', replace: 'In most obediently reporting to Your Serene Highness the receipt of your most [uncertain: kind] letter of the 12th of last month concerning the reclamation of the Trąbczyn estates, I hasten at the same time to inform you that the Minister of State Baron vom Stein has communicated to me, for further action, your letter addressed to him of 12 April, in which Your Serene Highness raised your claims respecting Kamionna and Trąbczyn. I have requested the Privy Councillor von Zerboni, in order to be able to let a further intercession be entered upon on behalf of Your Serene Highness''s claims, to put me fully in possession of the present circumstances with regard to both estates, and I reserve to myself, upon receipt of the information required thereupon, to give Your Serene Highness word of the steps which I shall thereafter be in a position to take. With the most sincere sympathy and the truest veneration for Your Serene Highness, it will be my earnest duty to meet your wishes in this place also. — Be pleased to accept', why: 'Ihres geneigtesten[?] Schreibens ... gehorsamst melden, beeile ich mich zugleich, Sie zu benachrichtigen, daß mir der H. St. M. Frhr. v. Stein Ihr an ihn gerichtetes Schreiben vom 12 April ... um für die Ansprüche ... gegenwärtigen Verhältnißen ... Auskünfte ... Verehrung ... wird es mir eine angelegentliche Pflicht seyn ... Genehmigen Sie (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'To the urgent[?] Mr von Zerboni Sposetti, [uncertain: Zahlrungen] at Poznań.', replace: 'To the urgent[?] Mr von Zerboni di Sposetti, Right Honourable, at Poznań.', why: 'Zerboni di Sposetti Hochwohlgeb. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'two letters of the Royal Prince of Hohenlohe, to me of 12 Rthl. and to the Minister of State Baron von [uncertain: Stein] of 12 April,', replace: 'two letters of the Prince of Hohenlohe, to me of the 12th of last month and to the Minister of State Baron vom Stein of 12 April,', why: 'des H. Fürsten z Hohenlohe an mich vom 12 v. M. und an den Hr St. M. Frhr. v. Stein (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 4, find: 'the [uncertain: Magistel] of the 55,000 Rthl.', replace: 'the capital of the 55,000 Rthl.', why: 'das Capital der 55000 rt. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-011, page: 1, find: 'with the [uncertain: opening], since the request of Hohenlohe concerns a pure matter of grace, that his wish be brought to the knowledge of His [uncertain: Lieut.] Majesty quite in general terms: without direct [uncertain: lecter] [uncertain: sterghung]', replace: 'with the instruction, since the request of Hohenlohe concerns a pure matter of grace, that his wish be brought to the knowledge of His Imperial Majesty quite in general terms: without direct support.', why: 'mit dem Eröfnen ... S. Kais. Maj. ... ohne directe Unter-stützung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-011, page: 1, find: 'will be [uncertain: brought/pressed] to the knowledge of His Majesty the Emperor [uncertain: of H.] through the Royal Legation [uncertain: other].', replace: will be brought to the knowledge of His Majesty the Emperor of Russia through the Royal Legation. H., why: 'S. Maj. dem Kayser v. R. werde gebracht werden. H. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 1, find: 'to support [uncertain: Your] [illegible] application to the best of his ability.', replace: to support your application in this regard to the best of his ability., why: 'und Ihre desfallsigen Antrage bestens zu unterstützen (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 1, find: 'I take this opportunity with pleasure to [text continues, garbled] you a', replace: I take this opportunity with pleasure to, why: 'ergreife ich mit Vergnügen diese Gelegenheit Ihnen (the catchword "einem" belongs to a passage struck out with vertical strokes) (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 2, find: 'concerning it, to [illegible/garbled: ''vermögte''] you the assurance of my unaltered and distinguished high esteem and devotion.', replace: 'renew to you the assurance of my unaltered and distinguished high esteem and devotion. [Translator''s note: "renew" (erneuern) is written above a struck word and is not certain; "bitte ich Sie", I ask you, stands above struck words at the head of the page.]', why: 'bitte ich Sie ... zu erneuern[?] (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-013, page: 2, find: 'have been compensated [...], the Prince', replace: 'have been compensated, the Prince', why: 'Entschädigung geworden ist (the struck "worden") (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-013, page: 2, find: 'In that I then [uncertain: Indem ich dann] communicate to Your Right Honourable his wish, I therefore request [illegible] you at the same time to bring the Prince''s request, [...], to the knowledge', replace: 'In communicating his wish to Your Right Honourable, I request you at the same time kindly to bring the Prince''s request to the knowledge', why: 'des Fürsten gefälligst zur Kenntniß und Entscheidung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: 'Hohenlohe-Ingelfingen, and obligation of 26 March 1803, a capital of 5,000 Rthl [uncertain: Caier]:; the debtor', replace: 'Hohenlohe-Ingelfingen, by a bond of 26 March 1803, a capital of 5,000 Rthl in current money; the debtor', why: 'laut Obligation ... 5000 rt Cour:, der Herr Debitor (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: 'Assigned to: Councillor of Legation Balan.', replace: 'Assigned to: Privy Councillor of Legation Balan.', why: 'Dec: G. L. R. Balan (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: 'should be pleased to [uncertain: h] declare himself inclined', replace: should be pleased to declare himself inclined, why: 'z erklären[?] (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 2, find: dated Beschr. 21 July 1807, replace: 'dated Dresden, 21 July 1807', why: 'd. d. Dresden (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 3, find: 'that I may [uncertain: obtain] my satisfaction', replace: that I may obtain my satisfaction, why: 'er-halte (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 1, find: 'it is [uncertain: Inverderst] necessary', replace: it is first of all necessary, why: 'Zuvörderst (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 1, find: 'and may be [uncertain: berüber.] adjusted,', replace: 'and may be taken into account,', why: 'berück-sichtigt (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 2, find: 'inclined [uncertain: Ingenähmen] the Prince some compensation', replace: inclined to grant the Prince some compensation, why: 'Zugewähren (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 2, find: 'B[erlin], 18 June [18]16.', replace: 'B[erlin], 15 June [18]16.', why: 'B. 15. Juny (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 2, find: 'To Mr von Schöler [uncertain: in] St Petersburg', replace: To Mr von Schöler at St Petersburg, why: 'zu St. Petersburg (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 3, find: at the same time etc. he is requested, replace: 'at the same time, however, he is requested', why: 'Zugleich aber ersuche (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 1, find: 'If [uncertain: Ewohnfrau] therein declares', replace: If Your Right Honourable therein declares, why: 'Wenn Ew Hochwohlgeb. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 1, find: 'for the loss of Szetlewek and Trąbczyn, without consideration here, [text lost] desire thereby.', replace: 'for the loss of Szetlewek and Trąbczyn, desire your claim to be considered therein.', why: 'Ihre Berücksichtigung hier-bei verlangen (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 2, find: 'the information [illegible] received later', replace: the information received later, why: 'die später eingegangene Nachricht (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 2, find: 'request [uncertain: Your] Right Honourable', replace: request Your Right Honourable, why: 'Ew Hoch-wohlgebohren (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 2, find: '1 Jul[illegible]', replace: 17 Jul, why: '17 Jul (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-018, page: 1, find: No 360. B. received, replace: No 6360. B. received, why: 'No 6360 (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-018, page: 1, find: 'The petitioner
+
+
+    is to be made acquainted with
+
+
+    what to [uncertain: thee]
+
+
+    royal out
+
+
+    ship under
+
+
+    the 22 June
+
+
+    [uncertain: were succumbed]
+
+
+    is to be made
+
+
+    known, and
+
+
+    the to [uncertain: röhen]
+
+
+    that according to
+
+
+    the situation of
+
+
+    the circumstances
+
+
+    nothing more
+
+
+    can be done
+
+
+    [...]', replace: 'The petitioner is to be made acquainted with what was issued to the royal legation under the 22nd of June, and [uncertain: told] that according to the situation of the circumstances nothing more can be done.', why: 'an die konigl Gesandt-schaft unter den 22 Juny erlassen worden ... nichts geschehen könne (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'to communicate to His Serene Highness, in the enclosure,', replace: 'to communicate to Your Serene Highness, in the enclosure,', why: 'E. Durchl. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'sought by Your [Serene Highness] for the estates', replace: sought by Your Serene Highness for the estates, why: 'von E. Durchl. nachgesuchten (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 1, find: 'Mr von Schuckmann, c[illegible] 716 B.', replace: 'Mr von Schuckmann, Your Excellency. 716 B.', why: 'Herrn v Schuckmann Exc. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 1, find: 'which I have the honour most obediently to communicate to Your Excellency herewith in copy, entire, and', replace: 'which I have the honour most obediently to communicate to Your Excellency herewith in copy, and', why: 'ganz ergebenst mitzutheilen (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 2, find: 'had [uncertain: nonetheless] granted', replace: had nonetheless granted, why: 'nicht desto weniger (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 2, find: 'the more so as only the whereabouts of the petitioners, whose possessions lie in the district of the government at Opole, is not more precisely known,', replace: 'the more so as the whereabouts of the petitioners, whose possessions lie in the district of the government at Opole, is not more precisely known to me,', why: 'als mir der Aufenthalt der Bittsteller ... nicht näher bekannt ist (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-024, page: 1, find: 'As to what was to Count von Bethusy the claim, derived', replace: 'As to the claim of Count von Bethusy, derived', why: 'Was der von dem Grafen von Bethusy ... hergeleiteter Anspruch (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-024, page: 1, find: No. 3053. 13. received, replace: No. 3053. B. received, why: 'Nr. 3053. B. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-022, page: 5, find: Sup. No. 2432., replace: Sub No. 2432., why: 'sub No. 2432 (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 1, find: 'md Bamg[text lost]t', replace: md Baumgart, why: 'Baumgart (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 2, find: acc. the 3rd., replace: acc. the 7th., why: 'acc. d. 7. (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 1, find: '[illegible] the files were to be sent to Warsaw [illegible]. [illegible] the decision of the first instance [illegible] the Government has not reported; Your Serene Highness''s authorised agent will also [uncertain: hoch] have been informed already, or will be informed without delay. In [illegible]sching[illegible] [illegible] from the one side or the other', replace: 'according to which the files were to be sent to Warsaw for the drawing up of the judgment. How the decision of the first instance turned out the Government has not reported; but Your Serene Highness will already have been informed of it by your authorised agent, or will be informed without delay. As regards the appeal to be lodged by the one side or the other,', why: 'the insertion in the margin: nach welcher die Acten zur Abfassung des Urthels nach Warschau versendet werden sollten. Wie die Entscheidung erster Instanz ausgefallen sey, hat die Regierung nicht angezeigt, Ew. Durchlaucht werden aber durch hoch[?] Herrn Mandatarium ... In Ansehung der von der einen oder andern Seite zu ergreifenden Appellation (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 2, find: '[illegible] to the appellant. Meanwhile the order stands', replace: the order meanwhile stands, why: 'zu ergreifenden Appellation verbleibt es indeßen bey der Verfügung (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 2, find: 'so that, [uncertain: finden] in accordance with Your Serene Highness''s request, the Poznań Government takes no [text lost] part in the decision.', replace: 'so that in future, in accordance with Your Serene Highness''s request, the Poznań Government takes no disturbing part in the decision.', why: 'so daß für die Folge ... keinen störenden Antheil nimmt (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-010, page: 1, find: 'Baron [uncertain: Freyht] von der Reck', replace: Baron von der Reck, why: 'Freyh. v. d. Reck (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-010, page: 1, find: 'has been [uncertain: beim] sent back by the Superior Appeal Senate, and that she is [?] therefore has its publication to await.', replace: 'has already been sent back by the Superior Appeal Senate, and that she therefore has to await its publication.', why: 'bereits remittirt sey, und sie also die publication abzuwarten habe (scan check, 2026-12-02)'}
+- {pad: app539680545-007, page: 2, find: 'Of German Poland''s [the sentence breaks off]', replace: 'Ans [as written] German Poland''s [the sentence breaks off]', why: 'Ans deutschen Polens (the editor, 2026-12-02)'}
+- {pad: app539680545-007, page: 2, find: 'Gutwiński, Gottlibowski, Gassewicz,', replace: 'Gutwiński, Gottlibowski, Hassewicz,', why: 'Hassewicz (the editor, 2026-12-02)'}
+- {pad: app539680545-007, page: 1, find: 'recorded in [written "zu[?]"] the', replace: recorded in the, why: 'zu der (the editor, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: 'The barns are [away] from the new manor, in the farmyard.', replace: 'The barns [illegible] from the new manor, in the farmyard.', why: '[?]oga (the editor, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: '[Translator''s note: ''[Away].'' Poge is an unresolved reading in the source transcription. The most contextually plausible sense is ''away from'' or ''at some distance from,'' locating the barn complex away from the manor house proper. The manuscript requires re-examination.]', replace: '[Translator''s note: the word after Stodoły is not read: the editor sees "[?]oga", the first letter perhaps P.]', why: 'the editor, 2026-12-02'}
+- {pad: app53170koningr136-001, page: 1, find: 'A pen for pigs, of split plank,', replace: 'A sty for fattening pigs, of split plank,', why: 'Kub dla tuczenia (the editor, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: '[Translator''s note: ''Pen for pigs.'' Kup dla ruczenia wieprzy. Kup (pen, sty). Ruczenia is uncertain — possibly dialectal from rucić (to cast or throw) or from ruch (movement, roaming). Translated as ''for pigs'' as a working rendering; the structure houses boars (wieprze) for fattening or keeping.]', replace: '[Translator''s note: ''Sty for fattening.'' Kub dla tuczenia wieprzy: kub (a sty or pen); tuczenie, fattening.]', why: 'Kub dla tuczenia (the editor, 2026-12-02)'}
+- {pad: app53150kaliszgr414-001, page: 2, find: Samuel Frinderberg, replace: Samuel Frynderberk, why: 'Frynderberk (the editor, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: to meet your wishes in this place also., replace: to meet your wishes in this also., why: 'hierin[?] (the editor, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-001, page: 1, find: 'Vienna, 20 Nov. 1814. Küster', replace: 'Vienna, 20 Nov. 1814. Küster
+
+
+    C. 558. received 31 Dec. 1814.
+
+
+    Warsaw.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-001, page: 1, find: 'No. 569
+
+
+    Vienna, 25 Nov.', replace: 'No. 569
+
+
+    J 23/11. Z. 23/11. abgez. 25/11.
+
+
+    Vienna, 25 Nov.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-002, page: 1, find: 'Stägemann
+
+
+    H[arden]b[er]g 14/3', replace: 'Stägemann
+
+
+    H[arden]b[er]g 14/3
+
+
+    C. 605. received 10 March 1815.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: No. 1915., replace: 'No. 1915.
+
+
+    C. 605. C. 16/3. Mund.[?] 16/3. 17/3. ind.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-004, page: 1, find: to support the claims of His Highness., replace: 'to support the claims of His Highness.
+
+
+    C. 1094. received 23 April 1815.
+
+
+    Received from Minister Stein.
+
+
+    Hg. 28/4.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'at Sławięcice
+
+
+    His Excellency', replace: 'at Sławięcice
+
+
+    Ad 1094. C.
+
+
+    His Excellency', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'on the 12th of last month.
+
+
+    My Prince,', replace: 'on the 12th of last month.
+
+
+    N. 2666. Z. 30/4. J. 30/4. Cesar.
+
+
+    My Prince,', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'high consideration.
+
+
+    Vienna, the    of May 1815', replace: 'high consideration.
+
+
+    Vienna, the    of May 1815
+
+
+    Hg. 30/4.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'at Sławięcice
+
+
+    No. 3205.', replace: 'at Sławięcice
+
+
+    C. 1527.
+
+
+    No. 3205.
+
+
+    Z. 4/6. J. 4/6. abgez. 7/6.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'Right Honourable, at Poznań.', replace: 'Right Honourable, at Poznań.
+
+
+    Fair copy made. abg. 15/6 c. alt. 1094. and 1527.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-007, page: 1, find: 'Sławięcice
+
+
+    No. 3132', replace: 'Sławięcice
+
+
+    C. 1527.
+
+
+    No. 3132', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-008, page: 1, find: 'Most Serene Prince!
+
+
+    I have the honour', replace: 'Most Serene Prince!
+
+
+    Cancelled. St.
+
+
+    I have the honour', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-009, page: 1, find: 'My Prince, His Excellency', replace: 'My Prince,
+
+
+    Cancelled. St.
+
+
+    His Excellency', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 1, find: 'Sławięcice.
+
+
+    the 30th, to the post.', replace: 'Sławięcice.
+
+
+    Fair copy made.
+
+
+    the 30th, to the post.
+
+
+    2961.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: No. 3997. B. received 13 May 1816., replace: c. a. No. 3997. B. received 13 May 1816., why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 1, find: 'To the widowed Colonel''s wife von Brehmer, by way of resolution:', replace: 'ad No. 3997. B.
+
+
+    To the widowed Colonel''s wife von Brehmer, by way of resolution:', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-019, page: 1, find: 'Sommerfeld
+
+
+    the 13th, to the post.', replace: 'Sommerfeld
+
+
+    W[?]. 12. fair copy made.
+
+
+    the 13th, to the post.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-019, page: 1, find: 'Hoffm[ann], 12/8.
+
+
+    B[alan].', replace: 'Hoffm[ann], 12/8.
+
+
+    B[alan].
+
+
+    5034.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'at Sławięcice, the 24th, to the post', replace: 'at Sławięcice, Hg. the same day, fair copy made. The 24th, to the post', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'H[arden]b[er]g 21/12 B[alan].', replace: 'H[arden]b[er]g 21/12 B[alan].
+
+
+    8003.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 1, find: likewise remained unregarded., replace: 'likewise remained unregarded.
+
+
+    Z[?]. P. mit 16. den 16ten insin:
+
+
+    1893.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-024, page: 1, find: 'B[erlin]. 29/5 [18]20', replace: 'B[erlin]. 29/5 [18]20
+
+
+    805.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-001, page: 1, find: 'G[oldbeck] H[illegible] B[illegible]', replace: 'G[oldbeck] h qu B.
+
+
+    5021. B. 2786.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 1, find: 'ex officio
+
+
+    Friedrich Wilhelm, King, etc. Our, etc. Since most', replace: 'ex officio
+
+
+    South Prussia: Friedrich Wilhelm, King, etc. Our, etc. Since most', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 1, find: 10 Dec. Friedrich Wilhelm, replace: '10 Dec.
+
+
+    2091.
+
+
+    Friedrich Wilhelm', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-007, page: 1, find: 'Dühring
+
+
+    Hering
+
+
+    v. Götz', replace: 'v. Götz
+
+
+    Dühring
+
+
+    Hering', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-007, page: 1, find: No. 6334., replace: 3. B. 6334., why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'Berlin, 31 December 1800. To the South Prussian Government at Warsaw.', replace: '18 June. Berlin, 31 December 1800. To the South Prussian Government at Warsaw.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'ex officio Friedrich Wilhelm, King, etc. Our, etc. By the rescript', replace: 'ex officio South Prussia: Friedrich Wilhelm, King, etc. Our, etc. By the rescript', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'Bamuzut[illegible]', replace: Baumgart, why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'the 4th Schroener
+
+
+    3 Jan.', replace: 'the 4th Schroener
+
+
+    3 Jan.
+
+
+    22.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 1, find: 'by the one side or the other,', replace: 'by the one side or the other,
+
+
+    B. 6334.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-010, page: 1, find: the 31st of the same month., replace: 'the 31st of the same month.
+
+
+    176', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'Ad 1,094. C.', replace: Ad 1094. C., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'N. 2,666.', replace: N. 2666., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'alt. 1,094. and 1527.', replace: alt. 1094. and 1527., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-001, page: 1, find: '5,021. B. 2786.', replace: 5021. B. 2786., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: 'the first letter perhaps P (2,026-12-02).]', replace: 'the first letter perhaps P.]', why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 1, find: 'by the
+
+    proclamation of the ministerial of the court, the apparitor notified
+
+    the parties [ending doubtful];', replace: 'by the proclamation of the noble apparitor of the court, notified to the parties;', why: 'per acclamationem N[o]b[i]lis Judicii apparitoris (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 1, find: 'to Ignacy Ensifer
+
+    Przedecz [the office title and the name both doubtful in part] and to
+
+    Ludwik, judge [doubtful] territorial of Brześć', replace: 'to Ignacy, sword-bearer of Przedecz, and to Ludwik, son of the territorial judge [written "Judicida"] of Brześć', why: 'Ignatio Ensifer~ Predecen~ et Ludovico Judicida Terrae Brestensis (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 1, find: the Magnificent Ignacy Ensifer Przedecz and Ludwik Zakrzewski, replace: 'the Magnificent Ignacy, sword-bearer of Przedecz, and Ludwik Zakrzewski', why: 'Ensifer~ Predecen~ (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 2, find: 'for
+
+    the bringing of documents [written "documentorium"]', replace: for the bringing of documents, why: 'documentorum (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 3, find: 'Dziembowski men twenty [doubtful] three thousand', replace: Dziembowski men twenty-three thousand, why: 'viginti (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 5, find: 'by the successors [doubtful] of the late Generous Kazimierz', replace: by the successors of the late Generous Kazimierz, why: 'successores (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 8, find: 'Jan Prusimski, to have ceased;', replace: 'Jan Prusimski, to have passed to him;', why: 'cessisse (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 8, find: 'and by the other method, that the
+
+    estates divided [garbled], exchanged', replace: 'and in such a manner that the classes of the estates divided, exchanged', why: 'talique methodo classibus (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 6, find: 'on Monday after Laetare Sunday [doubtful] of the year 1674', replace: on Monday after Laetare Sunday of the year 1674, why: 'post Dominicam Letare (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 7, find: 'fourth seven [written "Septum"] thousand', replace: fourth seven thousand, why: 'Septem (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 8, find: 'not to be referred back
+
+    [written "irreferibilittem"]', replace: not to be referred back, why: 'irreferibilitter (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 10, find: ' [written "Chrisophorum"]', replace: '', why: 'Christophorum (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 10, find: 'the
+
+    conditional court deduced [written "deducidem"] the Magni', replace: the conditional court deduces the Magni, why: 'deducit (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'he
+
+    arbitrates [written "arbitradem"]', replace: he judges, why: 'arbitratur (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'with its appurtenances
+
+    [ending doubtful]; the seco', replace: with its appurtenances; the seco, why: 'attinen~ (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'referable back [written
+
+    "res[s?]ibilibus"]', replace: pertaining, why: 'respicibilibus (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'regulated
+
+    [written "regulatuum"]', replace: regulated, why: 'regulatam (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'his mother
+
+    [written "matis"]', replace: his mother, why: 'matri (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: ' [written "Decentos" for ducentos]', replace: '', why: 'Ducentos (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'transactions [written "nibus"]', replace: transactions, why: 'transactionibus (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 7, find: 'out of Oporowo
+
+    [word doubtful];', replace: out of Oporowo;, why: 'Oporovien~ (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'mixed
+
+    [doubtful], into the constituted price', replace: 'mixed in, into the constituted price', why: 'pro immixta (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'to the
+
+    two schedas adnumerated [doubtful], deducting', replace: 'to the two schedas adnumerated, deducting', why: 'adnumeratis (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'in the year 1654, assumed [doubtful];', replace: 'in the year 1654, secured;', why: 'assecuratam (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'as to the fortune of either kind remaining, and only', replace: 'the fortune of either kind remaining intact, and only', why: 'ad fortunam utramque illaesa manente (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 14, find: 'in the one original sum
+
+    [ending doubtful], for enumerated', replace: 'in the one original sum, for enumerated', why: 'originali summae (the editor on the spot sheet, 2026-12-02)'}
+- {pad: oe1bu9454-039, page: 1, find: "unhindered to Königsberg[?]. To raise", replace: "unhindered to Königl. [as written]. To raise", why: "nach Königl. reisen: the editor on the spot sheet, 2026-12-02 (t946), restoring the reading before 2026-11-22"}
+- {pad: oe1bu9454-170, page: 2, find: "the crates go off", replace: "the [...] go off", why: "die Wüsten: the editor on the spot sheet, 2026-12-02 (t946), restoring the reading before 2026-11-22; the word gives no sense, and the original's letters stay out of the English"}

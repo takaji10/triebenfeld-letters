@@ -9,6 +9,18 @@ reason to change the text without the editor.
 The `review/<slug>/` files named below are generated and not in the
 repository; they are on the working machine.
 
+## 53/6/0/-/17: the entries of 1589 (documents 2 to 4 added 2026-12-01)
+
+- Settled 2026-12-01 (the editor): the readings of t950 ("alias", "Ex Certis",
+  "Judicialibus"); the crops; Nicolaus Trąmpczyński = Mikołaj, heir of Szetlewo;
+  the lake "Garmyn" = the pond "Garmin".
+- **The "perpetual division" of document 4** may be the division of 1522 among the
+  brothers Wojciech, Mikołaj and Stanisław (Konin Gr.145, leaf 669): a
+  possibility only, on no page (the holding's notes). "Minus Sethliewo" is taken
+  for Szetlewek, "maius" for Szetlew.
+- **Places of the bounds without an entry**: the manor farm "Drzezgi", "Kurowo",
+  the estate of Biskupice (the gazetteer has its tavern and field only).
+
 ## APP 53/17/0/-/Konin Gr.150: Zielonacki's citation of 1781 (added 2026-11-29)
 
 Two identifications of Claude's: the citation is the copy that Konin Gr.118, document 2, notes as "in
@@ -129,11 +141,9 @@ The longer biographies are written from the documents (each paragraph cites
 them). Gathering the facts turned up these differences, none of which
 changes a page until you rule:
 
-- **Triebenfeld's death.** His last letter is of 31 January 1816; the only
-  statement that he was dead is an office note on Zerboni's report, headed
-  "Paris 18 Nov 1815" but ending "on 13 April" with no year (I. HA Rep. ...
-  Nr. 12765, document 10). The page says "between 31 January and 13 April
-  1816", taking the note's 13 April for 1816.
+- **Triebenfeld's death: settled 2026-12-01** (t125): the note's 13 April is 1816,
+  so he died between 31 January and 13 April 1816. The note's garbled
+  lines were corrected the same day (t952).
 - **Removed from Michalina Prusimska's documents**: the decree of 1784
   (Poznań Gr.1181), whose "Prusimska" are Katarzyna and Teresa of the
   earlier generations.
@@ -881,7 +891,7 @@ read, translate and summarise.
     of unit 17, leaf 612 of unit 36, leaf 638 of unit 45): the years rest
     on the editor's transcription of them. Unit 17 is dated to the day
     (12 June 1589) from the decree of 1775, which cites it;
-  - words left with a doubt: "motibus[?]" and three unfinished endings
+  - words left with a doubt: three unfinished endings
     (unit 17); "a[ssignatis?]", and the messenger's name "Koelmarek",
     which may be Kaczmarek (unit 36); "devehi[?]" (unit 40);
     "deducendum", "deducendo" and "Rozdrazewska" (unit 45);
@@ -1639,7 +1649,7 @@ written until there is a witness or a better scan.
 
 - **APP 53/968/0/-/782** (the contract of 1820 with the teacher Samuel
   Adolph, added 2026-10-25; `units/app539680782/notes.md`): the transcription
-  is the editor's own and is not re-read. The line division was ruled by the
+  is the editor's own, corrected against the scan 2026-12-01 (t953). The line division was ruled by the
   editor on the spot sheet (all 7 rows answered 2026-10-25, applied and
   rebuilt); the foot of the second page is blank paper - the session had
   taken its marks for a pencil inscription, and there is nothing to
@@ -2067,7 +2077,10 @@ thaler. The contract of 1820 (app539680782-001) was translated in session on
 it: "6 gl." at term 9 - the standing rule of `reference/english_forms.yml`
 rewrites "gl." after a figure to Groschen, from the Hohenlohe letters' usage;
 whether this contract's "6 gl." is gulden is put to the editor, and the rule
-gets a guard if it is.
+gets a guard if it is. Since 2026-12-01 the text has "1 fl." for the gulden
+(terms 6 and 8), so "gl." beside it is very probably Groschen (Claude). Its
+"fl." is rendered gulden by the standing rule; a Polish florin (złoty) is
+likelier than the Austrian gulden, but the text does not say.
 
 Fixes to the English that survive a re-publish go in
 `reference/english_forms.yml` (rules) or `reference/english_corrections.yml`
@@ -2130,7 +2143,7 @@ Plan and rules: `docs/GLOSSARY_PLAN.md`.
   this is acceptable, or name the work to use.
 - **The single-document terms of the contract of 1820** (app539680782): the
   glossary gate passes (its words are in fewer than three documents), but a
-  reader stops at several: "St." after a figure (Stüber?), "Böhm" in the
+  reader stops at several: "Böhm" in the
   burial fee of "7 Böhm 3 gr.", "Opfertorium", the grain measure "Viertel",
   the "Neujahrsumgang", the village board's "Beisitzer" and "gerichten" (as
   written; what office the latter names is not clear). Put to the editor on
@@ -2328,10 +2341,9 @@ The one finding that touches the edition:
 
 **Answered and applied 2026-11-21.** Still open:
 
-- **Augustynów's inhabitants**: the gazetteer gives 358 (the corrected
-  citation text of 2026-10-27, read on the page image); the converted text
-  of the Słownik (t. XV, p. 51) reads 368. Left at 358; the page image
-  settles it.
+- **Augustynów's inhabitants: settled 2026-12-02** (the editor: "the answer is 358"; to-do t947). The
+  print gives 358, as the gazetteer has it; the 368 of the converted Słownik text (t. XV, p. 51) is a
+  conversion error.
 - **The audit of 2026-11-21** corrected 15 of the dictionary sentences of
   2026-10-26 (CHANGELOG, same day); the readers' "ok" verdicts on the other
   38 were not each re-read by Claude, and the editor's own 11 citations
@@ -2411,12 +2423,11 @@ Read `units/ihagrrep7cnr421/notes.md` first.
    not being certain: "Resd.", "acc.", "qu:", "Gr.", "O.", "Ra.", "cop.",
    "instr.", "SüdPreußl.", "v. T. Ets.", "Gen. D. Etc." (the English "[...]"
    for "acc." and "Ra.").
-10. **The sweep's words read on the scans** (Oe 1 Bü 9454, two readers,
-   2026-11-22; `units/oe1bu9454/intake/scripts/four_words_2026_11_22.py`):
-   39 "nach Königs: reisen" (Königsberg[?] in the English), 170 "die
-   Kisten" (crates), 303 "Dem p Über" (a surname) - settled. Open: 21, "an
-   die Genuenſter Fürſt": both readers read "Fürſt", neither the word
-   before; the English "the [...] Prince".
+10. **The sweep's words read on the scans** (Oe 1 Bü 9454): settled by the editor on the spot sheet of
+   2026-12-02 (to-do t946; `units/oe1bu9454/intake/scripts/four_words_2026_12_02.py`): 39 "nach Königl.
+   reisen" and 170 "die Wüsten" (the readings before the readers' change of 2026-11-22 restored), 303 "Dem p
+   Über" confirmed, 21 "an die Geuerſter[?] Fürſt" (the editor: "looks like. I'm not sure"; the English keeps
+   "the [...] Prince").
 
 ## I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803 (added 2026-11-20, branch `trampczynski-family`, published 2026-11-20)
 
@@ -2571,3 +2582,15 @@ completed").
 - **Kolonia Wrąbczyn is NOT Wrąbczyn Górski (the editor, 2026-11-14, later; this reverses the merge of the same morning).** On Trójwiorstówki 1914 the colony lies northwest of Wrąbczynek and Wrąbczyn Górski on the road from Wrąbczyn to Wrąbczynek. Two entries again; the colony's label on Mapa dróg 1890 points to `kolonia-wrabczyn`. **For the editor**: Wrąbczyn Górski's entry still says "northwest of Wrąbczyn" (their text, kept; the editor's index first finds it on Słupca 1957) and the colony's coordinates are those of its Mapa dróg 1890 label (an 830 m fit); both will be placed better when Trójwiorstówki 1914 is marked.
 
 - **Trójwiorstówki 1880 (formerly 1914; 2026-11-14).** (1) The date is ca. 1880 (the editor, from Mapster); the slug and short form were renamed to 1880 at the editor's word, the register's title, maker and reference follow the library catalogues (the Russian General Staff's Военно-топографическая карта Европейской России, Râd XVII List D, k.u.k. reprint; not Schubert). (2) The abbreviations G., Bn. H., Z.O., Tr. P., F.W. are unread; the legend is on the Sławków sheet of the Topograficzna Karta Królestwa Polskiego (Mapster, Kol. II Sek. VIII), not yet opened. (3) The editor would label Kapczyk (Bn. H. Kapczyk) a forester's house; recorded, not yet a label. (4) The map is shown without marks and with a table of the seven abbreviations that are known (M.H. and H.H. probable).
+
+## Szukaj w Archiwach against the edition (2026-12-01)
+
+Found when every Polish state-archive holding was looked up by its reference; nothing
+was changed on a page before you ruled:
+
+- Settled 2026-12-01 (the editor): the page of 53/968/0/-/782 says the contract is a later
+  copy; Konin Gr.136 is titled 1754-1755. The readings of the copy were corrected the same day (t953).
+- **53/6/0/-/40**: the archive dates it 1722-1724, 1726-1728, 1766-1768 and 1777-1780;
+  **53/6/0/-/46**: 1773-1775 and 1777. The edition's titles give the outer years only.
+- **53/968/0/-/716**: the archive's title is now "Łazińsk [woj. poznańskie][Emalienheim] -
+  [notatki różnej treści, zestawienia]"; the edition has an earlier form of it.

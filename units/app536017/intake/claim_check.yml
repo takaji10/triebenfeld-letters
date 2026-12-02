@@ -21,3 +21,26 @@ app536017-001:
 - {claim: "das Gericht ordnet auf Antrag des Beklagten eine gerichtliche Besichtigung an und gibt einen Gerichtsboten bei, den der Beklagte wählt und bezahlt; er soll sehen, an welchem Ort und auf wessen Grund das Unrecht geschehen ist und ob es geschehen ist", verdict: supported, where: "p. 1: Ad affectationem Juridicam partis Citatae ... decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit ... Ministerialem terrestrem quem sibi pars Citata elegerit ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata et utrum facta necne ... sumptibus proprijs Ministeriali conducto"}
 - {claim: "der Beklagte hat die Besichtigung binnen sechs Wochen am strittigen Ort durchzuführen, beide Parteien müssen anwesend sein", verdict: supported, where: "pp. 1-2: a data praesentis decreti recte in sex septimanis ... in loco differentiarum expedire debet ... Cui Visioni partes ambae interesse debent"}
 - {claim: "bei den nächsten Gerichtsterminen in Konin haben sie einen letzten Termin, um das Ergebnis vor Gericht zu hören", verdict: supported, where: "p. 2: in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis habituri sunt terminum peremptorium ad audiendum a praefata Visione iuris restitutionem coram Judicio per Ministerialem"}
+
+# Documents 2 to 4 (2026-12-01), checked in session by Claude against corpus.txt. "kinsman" was cut from document 3's
+# summary: the entry does not say it.
+app536017-002:
+- {claim: "1589 lud Albertus Trąmpczyński Otha von Trąbczyn Stanislaus Łukomski zum zweiten Mal vor das Landgericht in Konin, nachdem dieser beim ersten Mal ausgeblieben war", verdict: supported, where: "p. 1: citatione secunda post paenam Contumaciae cittavit; the year and the court from the heading of the sitting"}
+- {claim: "er habe in diesem Jahr mit gewissen Nachbarn im Gut des Dorfes Łukom einen Teich angelegt", verdict: supported, where: "p. 1: anno praesenti constructo stagno cum certis vicinis suis ... in haereditate villae Lukom"}
+- {claim: "durch zu starkes Aufstauen des Wassers eine große Menge Wald, Kiefernwald, unfruchtbare Weide und Wiesen in Trąbczyn, Nowa Wieś und Osiny überschwemmt", verdict: supported, where: "p. 1: ingentem quantitatem sylvae et borrae pascuorum sterilium necnon pratorum per nimiam dettentionem aquae"}
+- {claim: "Eichen, Buchen und Eschen ... ertränkt und vertrocknet", verdict: supported, where: "p. 1: zalial drzewa ... dembiny bucziny jeszyeniny them zalyewkyem poszuszel"}
+- {claim: "zehntausend ungarische Goldgulden und ebenso viel Schadenersatz", verdict: supported, where: "p. 1: ad Decem millia florenorum Hungaricalium puri auri et iusti ponderis et totidem damni"}
+- {claim: "Es ist dieselbe Klage, die er gegen Thomas Łukomski führt", verdict: supported, where: "document 1, in nearly the same words"}
+- {claim: "Besichtigung binnen sechs Wochen, Gerichtsbote, beide Parteien anwesend, letzter Termin", verdict: supported, where: "pp. 1-2, the order"}
+app536017-003:
+- {claim: "die Brüder Nicolaus und Joannes Trąmpczyński laden Albertus Trąmpczyński Otha, Erben eines Anteils an Trąbczyn, zum zweiten Mal", verdict: supported, where: "p. 1: fratres germanis ... in Thrampczino sortis eius haeredem citt[averun]t secundo"}
+- {claim: "Zwischen Trąbczyn und Klein-Szetlewo lag von alters her im Bach ein gemeinsamer, ungeteilter Teich, den sein Vater und der Vater der Kläger gemeinsam hielten und je zur Hälfte nutzten", verdict: supported, where: "p. 1: stagnum commune et indivisum in fluvio ... tam pater suus quam ipsorum Actorum ... per medium utifruebantur"}
+- {claim: "Albertus habe ihnen kürzlich mit Gewalt die ganze ihnen gehörende Hälfte genommen und wolle sie nicht herausgeben", verdict: supported, where: "p. 1: totalem et integram medietatem ipsorum ... deoccupare de bono esse non vult"}
+- {claim: "tausend polnische Mark und ebenso viel Schadenersatz", verdict: supported, where: "p. 1: ad Mille Marcas Polonicales et totidem damni"}
+- {claim: "nachdem es beide Seiten gehört hat, Besichtigung, letzter Termin", verdict: supported, where: "p. 1: Controversiis partium ... factis exauditis; the order"}
+app536017-004:
+- {claim: "dieselben Brüder, Erben ihrer Anteile an Klein-Szetlewo und Söhne des verstorbenen Nicolaus", verdict: supported, where: "p. 1: de minori Sethliewo sortium suarum haeredes ... filii ... olim Nobilis Nicolai"}
+- {claim: "ihrem Vater bei einer ewigen Teilung zwischen dem Vater des Albertus, ihrem eigenen und einem dritten, einem Onkel, zugefallen", verdict: supported, where: "p. 1: inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi"}
+- {claim: "Albertus habe es kürzlich mit Gewalt genommen, dazu Äcker, Wiesen und Gebüsch", verdict: supported, where: "pp. 1-2: arratorum agrorum et pratorum zaroszly ... violenter occupat ademit"}
+- {claim: "die Grenzen", verdict: supported, where: "p. 1: incipiendo a granitie Kurowo Sethlyewo et Biskupicze ... usque ad stagnum praefatum commune"}
+- {claim: "viertausend polnische Gulden und ebenso viel Schadenersatz", verdict: supported, where: "p. 2: ad quatuor millia florenorum pecuniae Polonicalis et totidem damni"}

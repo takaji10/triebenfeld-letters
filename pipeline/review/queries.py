@@ -108,7 +108,8 @@ def build(rows, answers, corpus, slug, stem='open_queries'):
             where = ref + ', document'
         a = answers.get(r['key'], {})
         v = a.get('reading', '')
-        text = html.escape(corpus[n - 1])
+        # A `context` column replaces the corpus line, where the line is a whole paragraph (Poznań Gr.1181).
+        text = html.escape(r.get('context') or corpus[n - 1])
         w = html.escape(r['word'])
         text = text.replace(w, f'<span class=w>{w}</span>', 1)
         if r.get('summary'):
@@ -191,6 +192,14 @@ def build(rows, answers, corpus, slug, stem='open_queries'):
         'readings5': ('Three more in Breyer\'s second notebook', 'Two rows you could not read because the picture cut '
                       'the line off, asked again, and the line under the word you read "Firstgugge". The first button '
                       'is what the text has now.'),
+        'scan_check_g12': ('The scan check, groups 1 and 2', 'The places the scans did not settle in '
+                           'groups 1 and 2 of the scan check (to-do t955 and t956), across six holdings, each with '
+                           'a picture of its place on the scan. The first button is what the text has now. Pick '
+                           'what the page shows, type it under "Something else", or say you cannot tell. The last '
+                           'row is a decision, not a reading.'),
+        'four_words': ('Four words of Oe 1 Bü 9454', 'The words the sweep of the English left for the scans (to-do t946): '
+                       'one still open, three settled by two readers on 2026-11-22 for you to confirm. Each picture is cut '
+                       "from the archive's scan at its best resolution; the first button is what the text has now."),
         'unknown_names': ('Unidentified names', 'None of these could be identified from the '
                           'letters. Where the context suggests a reading it is offered; '
                           'otherwise say what the page reads, or who or where it is.'),

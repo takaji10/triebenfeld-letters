@@ -1,0 +1,91 @@
+# The scan check: plan
+
+The editor, 2026-12-01, after the teacher's contract of 1820 (53/968/0/-/782) and Stägemann's note
+(Nr. 12765, 10) were put right from the scans: "Are there other documents that need this kind of check?
+[...] Write this as a to-do with a detailed plan, and then start with group 1."
+
+## 1. What it is
+
+The transcriptions that were never compared with their scans in full are read against them, word by word.
+What the page shows plainly is corrected; what it does not stays, with its mark of doubt, or goes to the
+editor on a spot sheet. Everything that rests on a changed word follows in the same sitting. It is not
+the tidying of a text: the writer's spelling, slips and abbreviations stay (docs/EDITORIAL_RULES.md).
+
+The survey behind it: every unit.yml's `prepared:` says how its transcription was made and checked
+(`c-claude-full`, `c-editor-full`; `c-claude-witness` means corrected only where a second witness proved
+it), and the counts of `[?]`, `[uncertain`, `[illegible` and `[written` per holding show where the German
+was not understood. No scan was opened for the survey.
+
+Left out: Pyzdry Gr.115 (the editor ruled their transcription authoritative), the Kodeks (no page
+images), and every holding already compared in full.
+
+## 2. The groups
+
+| Group | Holding | Pages | Why |
+|---|---|---|---|
+| 1 | 53/968/0/-/545, the three prose sheets (0031-0033) | 3 | kept as typed, never compared |
+| 1 | 53/4/0/-/62 | 1 | 51 words, two corrected at the editor's word, the rest not compared |
+| 1 | Kalisz Gr.414, the recital of the Tribunal's decrees | 2 | about 200 words not compared |
+| 1 | Kalisz Gr.425, the body of the adjournment | 2 | about 170 words not compared |
+| 1 | Konin Gr.136, the manor buildings (leaves 121 verso, 122) | 2 | about 540 words not compared |
+| 2 | Nr. 12765, the rest | 47 | 34 `[?]`; 47 uncertain and 12 illegible places in the English |
+| 2 | Nr. 3709 | 19 | 14 `[?]`; corrected only where something else proved it |
+| 3 | Poznań Gr.1181 | 14 | 141 `[?]`; with the Latin audit, whose 61 open rows are ready |
+| 4 | 53/71/0/-/57; Nr. 3570; Nr. 3705; Oe 1 U 199 | 21; 22; 17; 15 | corrected only where a second witness proved it |
+| large | Oe 1 Bü 14525; 14526; 9454 | 165; 287; 870 | each a project of its own, planned when the editor asks |
+
+## 3. The method, page by page
+
+1. **Bands.** A script cuts each page into overlapping bands at full width (`scratch/scan_check/bands.py`).
+2. **Two readers, Sonnet, independent** (WORKING_NOTES, "Sub-agents and token use"): the led reader has
+   the transcription and reports every place where the page differs; the blind reader has only the images
+   and transcribes. Each says which bands it did not open. They write to `scratch/scan_check/` only.
+3. **Claude settles** every difference on the crop. A correction needs the letters on the page, plainly;
+   for a word that is not plain, a second thing that proves it (a formula, the same word elsewhere on the
+   page, a sentence with one possible reading). A reading only one reader gives, and that the crop does
+   not show plainly to Claude, is a question. Names and figures are changed only where every letter or
+   figure is plain, and always reported to the editor by name.
+4. **The rest is asked**: a spot sheet per group (`pipeline/review/queries.py`) with the crop.
+5. **Everything that rests on the word**: the English (and the editor's layout of it, through
+   `english_layout`), the summaries in both languages in every place they are kept, the holding's page, the
+   claim check, the people and place patterns, the timeline, the glossary hits, the connections.
+6. **The record**: the holding's `notes.md` (what was read, what was not), `intake/changes.yml` for the
+   page of changes, `prepared:` in unit.yml (so that the survey stays true), the changelog, the progress
+   table below.
+7. **Build, check, commit** per holding; nothing is published before the editor's word.
+
+Free: the readers are part of the session; no paid model run.
+
+## 4. Progress
+
+| Holding | Read | Settled | Committed |
+|---|---|---|---|
+| 53/968/0/-/545 (0031-0033) | 2026-12-01, Claude and two readers | about 45 corrections; 4 questions (t955) | 2026-12-02 |
+| 53/4/0/-/62 | 2026-12-01 | nothing to change | - |
+| Kalisz Gr.414 | 2026-12-01, with the copies in Konin Gr.142 | 7 corrections; 3 questions | 2026-12-02 |
+| Kalisz Gr.425 | 2026-12-01 | 3 corrections; 1 question | 2026-12-02 |
+| Konin Gr.136 (leaves 121v, 122) | 2026-12-01 | a skipped line and word, 6 more; 5 questions | 2026-12-02 |
+| Nr. 12765 (all but doc. 10, done 2026-12-01) | 2026-12-02, Claude and two readers | 120 corrections; 6 questions (t956) | 2026-12-02 |
+| Nr. 3709 | 2026-12-02, Claude and two readers (docs 1-3 read again) | 30 corrections; 2 questions (t956) | 2026-12-02 |
+
+The spot sheet for groups 1 and 2 (t955, t956; 24 rows across six holdings, each with a crop): built
+2026-12-02 by `scratch/scan_check/g2/sheet_g12.py` into `review/iiihamdaiiinr12765/scan_check_g12.csv`
+and `spot_img/g1*.jpg`, `g2*.jpg`; served by `python pipeline/review/queries.py --unit
+iiihamdaiiinr12765 --sheet scan_check_g12.csv`; the answers go to `scan_check_g12_answers.json` beside it
+(`--read` prints them). Rows from other holdings carry a `unit` column.
+
+The editor answered the sheet on 2026-12-02 (all 24 rows); t955 and t956 are closed. Their ruling on the
+marks: "Add the marks where they stand". The registry marks and receipt stamps of Nr. 12765 and Nr. 3709
+are now in the transcription, and a later group's check adds them as it reads (a receiving office's marks
+join its document's block in `office_notes.yml`, a draft's marks stand with the draft).
+
+| Poznań Gr.1181 | 2026-12-02, on the Latin audit's strips and readings (Claude) | 97 corrections; 16 questions (t957) | 2026-12-02 |
+
+Group 3 used the Latin audit's work of 2026-11-27 (its strips, two readers per place, the comparison
+`review/latin_audit/app5320pozgr1181/compare.tsv`) rather than new readers: the audit had taken only its
+readers' literal agreements, and the rest had substance in common far more often than the comparison saw.
+The sheet: `review/app5320pozgr1181/scan_check_g3.csv`, served by `python pipeline/review/queries.py --unit
+app5320pozgr1181 --sheet scan_check_g3.csv`; a `context` column shows the words around each place, since
+this holding's lines are whole paragraphs.
+
+The editor answered the group 3 sheet the same day (t957 closed): thirteen readings applied, three left.

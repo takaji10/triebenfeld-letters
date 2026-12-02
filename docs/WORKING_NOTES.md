@@ -5542,8 +5542,9 @@ things learned while measuring it:
   a holding whose corrections are logged refuses `holding.py --write`. Then resolve_linebreaks,
   resolve_paragraphs, build_db for that holding, its English in `intake/english.py`,
   `holding.py --english --cache`, check_translations and publish_translations.
-- **Links that seem missing on a document page** are in the "About this document" panel, which is
-  closed by default (the editor saw none on letter 85).
+- **Links that seem missing on a document page** stand in "Related documents", a closed list under
+  the tags (since 2026-12-01; before that in the panel "About this document", which the editor did
+  not find on letter 85).
 - **The headings of the sittings** (t915). A heading from another page, or higher on the page above
   other entries, is not written into `corpus.txt` (it is not on the entry's page image and would
   break the line-to-image match): it goes in `units/<slug>/sitting_headings.yml` (`page`, `la` as
@@ -5957,19 +5958,22 @@ not its subject.** The editor's rulings: one document, no timeline event, no oth
 - **A place source's page section** (`place_pages.py`, the editor,
   2026-12-01): no account and no AI caveat over it, only "Original source
   (Wayback Machine)"; the text collapsed under "Show the text" (the site's
-  `litlist` pattern) and set as a quotation.- **A person's dates from a secondary source take a footnote on the card**
+  `litlist` pattern) and set as a quotation.
+- **A person's dates from a secondary source take a footnote on the card**
   (the editor, 2026-12-01, Lidmanowski): `life` as usual, and
   `life_note` / `life_note_de` in `reference/people_bios.yml` naming
   where the dates come from; `people-card.html` shows it under the bio.
-  A newspaper item's `author:` is data only: no page displays it.- **Holding page headings use ull_title directly** (the editor, 2026-12-01,
+  A newspaper item's `author:` is data only: no page displays it.
+- **Holding page headings use `full_title` directly** (the editor, 2026-12-01,
   t094): site/_layouts/unit.html renders u_full | default: u_card as the
   <h1>, so shortened [...] card titles stay on the Sources cards only and
   are never repeated on the holding's own page.
-- **Chodyła gazetteer additions** (2026-12-01, t090): dditions_de: stores
-  the German translation of Claude's added sentences beside 	ext_en, and
+- **Chodyła gazetteer additions** (2026-12-01, t090): `additions_de:` stores
+  the German translation of Claude's added sentences beside `text_en`, and
   Wąsicki (1953) p. 165 (literature/wasicki1953/intake/poznan_table.csv)
-  now holds the Pyzdry/Lisowo row directly.- **Zelmer name marks in English translations can be added in session without a paid run**
-  (2026-12-01, t098): uild_dataset.py builds mentions_english from each page's
+  now holds the Pyzdry/Lisowo row directly.
+- **Zelmer name marks in English translations can be added in session without a paid run**
+  (2026-12-01, t098): `build_dataset.py` builds `mentions_english` from each page's
   
 ames: list (de, en, kind: person) in site/_data/translations/<uid>.yml,
   and publish_translations.py preserves 
@@ -5979,20 +5983,171 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   (2026-12-01, t130): "Janem i Andrzejem synami jej Trąpczyńskiemi swym i Władysława
   brata swego imieniem" refers to the sons Jan and Andrzej ("their brother Władysław"),
   not Anna Bojanowska — always check the original Polish before treating a translation
-  conflict as a source conflict.- **Insurgency era span** (the editor, 2026-12-01, t945): ends in 1796 with Antoni
-  Prusimski's flight to Venice (1794 to 1796 in 
-eference/eras.yml).
+  conflict as a source conflict.
+- **Insurgency era span** (the editor, 2026-12-01, t945): ends in 1796 with Antoni
+  Prusimski's flight to Venice (1794 to 1796 in
+  `reference/eras.yml`).
 - **Focused reading plans for formulaic court entries** (the editor, 2026-12-01, t926):
   when an untranscribed court-book entry repeats standard procedural boilerplate,
   extract and point the editor only to the unique substantive spots (parties,
   disputed places/objects, Polish glosses, damages figure) rather than asking them
-  to read the entire formula.- **Surface cross-corpus historical findings, not just isolated facts** (the
-  editor, 2026-12-01, from the 1808 Honrichs observation; to-do 	948):
+  to read the entire formula.
+- **Surface cross-corpus historical findings, not just isolated facts** (the
+  editor, 2026-12-01, from the 1808 Honrichs observation; to-do t948):
   whenever adding a new holding or source, ask before closing it whether it
   extends, contradicts, or illuminates something in another holding or era —
   especially (1) lags and overlaps across regime or ownership transitions,
   (2) long-running threads of people, debts and claims, (3) meaningful
   discrepancies between witnesses, and (4) local micro-level witnesses of
   macro events. Log any real finding with its proving documents so it feeds
-  the era essays (docs/FINDINGS.md once the 	948 sweep runs) rather than
+  the era essays (docs/FINDINGS.md once the t948 sweep runs) rather than
   staying buried in `notes.md`.
+
+### "Related documents" (the editor, 2026-12-01; to-do t031)
+
+- The editor on the "About this document" panel: "entirely too easy to miss ... and this section is
+  not helpful". It is now **"Related documents"**: a heading and one line that opens it, at the top
+  under the tags, **always closed when the page opens**; one entry a link, **the link first, then one
+  or two plain sentences saying where the connection is and why**. "Holding" and "Extent" are gone;
+  the note on an inferred date stands under the date; the relations inside a holding ("Answers
+  document 5"), duplicates and the Timeline's events are entries of the list. One script,
+  `pipeline/build/related_site.py`, makes it (docs/CONNECTIONS.md, "Related documents").
+- **A link's sentence is written for the page it is read on.** The old literature sentence was one
+  text for every document of a link: on letter 103 it told of Triebenfeld's own estate, which that
+  letter never names. Read the document and the passage together before writing the sentence.
+- **A session writing these files through PowerShell ate characters** ("`t948", "`full_title`" in
+  double quotes: backtick-t is a tab, backtick-f a form feed): six lessons of 2026-12-01 were
+  damaged here and repaired the same day. Write through Python with a quoted heredoc.
+- **The importer of to-do answers** counts answers to items already closed instead of refusing them
+  and lists one only where it differs from the record; the page exports those apart.
+- **A hard hand is judged on strips, not pages** (2026-12-01, 53/6/0/-/17): two readers given whole
+  leaves agreed on 38 to 63 % and the entries were called unreadable; strips of three or four lines
+  at 1.5 times, read beside a published entry with the same formulas, read almost whole. And **a plan
+  for the editor is a to-do item with pictures**, not a paragraph in a holding's notes.
+- **`on:` in YAML is the value true.** A key `on:` was never read, and page-specific sentences were
+  silently ignored; the claim check found it by its effect. The key is `on_page:`, and
+  `connections_site.py` stops on a key nothing reads. A script over a YAML file checks its keys.
+- **A holding's `doc<N>.yml` can be older than the site's English** (53/6/0/-/17, document 1: two
+  corrections of November were only in `site/_data/translations/` and the cache). Before
+  publish_translations after adding a document, diff the old documents' English; bring `doc<N>.yml`
+  up to date rather than let a publish undo a correction.
+- **Adding entries to an early court-book holding** (53/6/0/-/17): SCANS/SKIP/LEAF/DOCS in
+  `build_pages.py`, `--crop`, the new images copied by hand into `pages/` under the holding's names
+  with their rows in `scan_rename_map.json`, `corpus.txt`, `rulings.yml` (places, sitting, doc_type,
+  language, estates, by_paragraph), `leaves.yml`, `sitting_headings.yml`, `reference/shared_pages.yml`
+  where an entry begins on a page another ends; the per-unit steps, `relabel_scans.py --apply` (then
+  the key in `crops.json`), `crops.json`, `make_scan_derivatives.py`; build the database twice, since
+  the scans are matched after it.
+- **Another holding can settle a reading**: "Garmyn" (the editor) against "Harmyn" (Claude) was
+  decided by the pond "Garmin" in the decree of 1775. Grep the edition for a doubtful name before
+  putting it to the editor.
+- A shell command of some 35 kB is refused on Windows: write long scripts with the Write tool.
+- **"Very probably" needs its ground beside it** (2026-12-01): Claude put the division of 1522 to the
+  editor as an identification on the strength of three shares and one shared name; asked where it
+  came from, it did not hold. A question to the editor says what the document states, with its leaf,
+  what is inferred, and what speaks against it.
+- **A re-reading that replaces the editor's word is told to them word by word** ("Ex Certis" of
+  53/6/0/-/17 became "Exortis" in October, because the formula is commoner, and they found it in
+  December).
+- **"The print's own spelling" is said only after the print was seen** (2026-12-01, Kneifel 1964): six
+  spellings ruled in and quoted as the print's came from the OCR behind the editor's Markdown file;
+  the PDF lay beside it. Before a work's odd spelling is called the print's, look at the page image;
+  a Markdown file made from a PDF is an OCR until shown otherwise, above all where Polish names have
+  no Polish letters. Other works made from the editor's Markdown with a PDF beside them may have the same.
+- **A name replaced by plain substring hits longer words** ("Kolo" in "Kolonisten"): diff the result word
+  by word and read it.
+- **Correcting a whole OCR file against its PDF** (Kneifel 1964, 2026-12-01): render at 300 and 400 dpi,
+  Tesseract deu+pol at both, pol and deu, one thread per page, align per page on
+  letters without accents, take what two passes agree on, read the lists of unique pairs through, look
+  at the doubtful ones as word crops (Tesseract's box output: `-c tessedit_create_tsv=1`). deu+pol
+  writes ó for German ö and can invent an accent on a capital S; the second pass over the corrected
+  text finds what alignment missed. Check after: page marks, note marks, headings, digits. A multi-line
+  page-mark pattern ending in `[ TAB]*$` is safe; one ending in `\s*$` swallows the blank line after the mark.
+- **An entry cited without its number**: the Kodeks volumes are HTML on J:; search the date there before
+  asking the editor for it.
+- **Carrying a correction into the translation is a second check of it**: the list of changed words that
+  did not occur in the English held the German's garbled ones ("Zwanęsaufenthalt"). Check the list of
+  all changed forms by eye, and every capital Ł and Ś on the page, before calling a file done.
+- **An undated note in a government file is dated by what acts on it**: the decree, the drafts and the
+  registry mark that follow it, and the receipt mark above it, which is a different thing from the note.
+- **`regenerate.py` has no `--help`**: any flag but `--unit` and `--site` is ignored and it starts building
+  every holding (2026-12-01, cut off in its self-check, nothing written). Read the script instead.
+- **A corrected passage keeps the glossary's terms in English**: after `build_site_data.py`, look at the diff
+  of `site/_data/glossary.yml`; a document that drops out means a term was reworded away ("intabulated").
+- **A holding's `reading.json` lists doubtful words**: look there before re-reading a garbled passage (it had
+  the right guesses for Stägemann's note), and take settled ones out of it.
+- **The heredoc trap a fourth time**: a regex back-reference in a replacement written through Bash became a
+  control character in a translation file, and `verify_site.py` passed because the failed Jekyll build had
+  left the old site in place. A build that printed an error is not verified: read its line before the check's.
+- **"Castrum" of a place is its castle; the municipal court is only where the word means the court's seat**
+  (Pyzdry, the editor, 2026-12-01): the charters of 1324 and 1341 place a mill by the castrum, so the
+  English says "castle" (with "sub" below, "ultra" past). "Municipal court" stays for the sąd grodzki.
+- **Szukaj w Archiwach is read in the editor's browser, not by a script** (2026-12-01): curl and WebFetch get a
+  bot-protection page (Incapsula), which is not to be got round. With Claude in Chrome: from the home page
+  (`/en/strona_glowna`; `/en/wyszukiwarka` alone answers "unavailable") search the reference exactly as the
+  edition writes it ("53/17/0/-/Konin Gr.114"): one result each time, with title, years, scan count and the
+  link `/jednostka/-/jednostka/<n>`. Batch seven searches a call (browser_batch). Take the number only when the
+  reference in the result is the one searched; a unit's page with "Scans (0)" gets `scans: false`.
+- **The archive's own title and dates are a check on the edition's** ("Odpis" on -/782 showed a copy).
+- **A to-do can carry a list** (`points:` in reference/todo.yml, one line each, shown under the text).
+- **"Kept as written" is not "checked against the scan"**: the short text of -/782 (editor's own, kept as
+  written) differs from the page in five places and has an item the page lacks. Look at the scan of a
+  two-page document even when its transcription is not to be changed, and ask.
+- **A corrected word in a laid-out English page**: change the page's text and the editor's layout together
+  through `english_layout` (load, change the runs, fingerprint, save), and assert that the layout's words are
+  the page's; otherwise the next publish drops the editor's layout as stale. A corpus line taken out moves the
+  ranges of `page_scan_map.csv` (by hand) and the first words kept in `paragraph_decisions.csv`.
+- **A garbled phrase carried as "[written ...]" is a place to look at the scan** ("gefallen fragen" was "tragen").
+- **`resolve_linebreaks.py --offline` writes "split" for a word it cannot look up, and the next run keeps it as
+  held**: run it online for a new word, or set the row to join by hand ("anzu-/nehmen", 2026-12-01).
+- **Which holdings were compared with their scans** is in each unit.yml's `prepared:` (`c-claude-full`,
+  `c-editor-full`; `c-claude-witness` means only where a second witness proved it). The survey of 2026-12-01
+  is the to-do t954; the count of `[?]`, "[uncertain" and "[written" per document shows where to look first.
+- **The scan check, group 1** (2026-12-01): a led and a blind Sonnet reader per page, on bands cut by
+  `scratch/scan_check/bands.py`, and Claude reading the same bands. The two readers agreed with Claude on
+  nearly every plain correction; each found one thing the others missed (a skipped line, a struck word).
+  A third copy of the same act (Konin Gr.142 for Kalisz Gr.414) settles what the readers do not, and
+  outvotes a reader: "Las" against "teraz zas". A reader cut off by a usage limit is resumed with
+  SendMessage; it had written a partial file.
+- **A Python script that holds backslashes is written with the Write tool**: a heredoc halved the `\\` of
+  a replacement again (2026-12-01).
+- **The scan check, group 2** (2026-12-02): four batches, a led and a blind Sonnet reader each. (1) **A
+  reader that opens many images at once can lose them to a request limit and then write the page "from
+  context"**: the blind reader of Nr. 3709 did so for 26 bands and said so; its pages were deleted and read
+  again by a reader told to open one band per message. Always read the "bands-not-opened" line and the
+  report before using a reader's file. (2) **Vertical strokes through a draft's passage are a deletion**:
+  both readers reported "skipped lines" in Hardenberg's draft of 20 April 1816 that are a struck passage
+  replaced by a margin insertion; look before inserting. (3) **A figure is settled by the document's own
+  arithmetic** where it can be (55000 + 6000 = 61,000 écus against a reader's 53000). (4) **Changing a
+  corpus line breaks every record keyed on its text**: after the corrections, `office_notes.yml`,
+  `hand_notes.yml` and a hand row of `paragraph_decisions.csv` ("Was Kämen betrift") had to be given the new
+  wording, and build_db's "first line found 0 times" warnings are where to look; removing a line means
+  shifting `page_scan_map.csv` by hand.
+- **An English correction that appends to its anchor ("X" -> "X + new") is guarded only while its
+  replacement stands verbatim in the text** (`english_forms.apply_page`). The thousands rule runs after the
+  corrections: when it rewrote a registry number in the addition ("C. 1094." -> "C. 1,094."), the guard no
+  longer saw the replacement and every `--apply` added the lines again (2026-12-02, Nr. 12765, documents 4
+  and 6). After adding such rules, run `--apply` twice: the second run must change nothing. A figure in a
+  note ("2026-12-02") is grouped too; keep dates out of translator's notes.
+- **The heredoc trap again, in a new form**: a Python heredoc that wrote `\b` into a regex left a literal
+  backspace character (0x08) in `pipeline/numerals.py`, which `git diff` shows as nothing. Edit source code
+  with the Edit or Write tool, never through a shell heredoc (2026-12-02).
+- **Adding lines to a corpus**: `scratch/scan_check/g2/marks.py` (desktop scratch, not committed) inserts lines by anchor, shifts
+  `page_scan_map.csv`, widens the `office_notes.yml` block they fall into (found by its first line *and
+  page*: a first line such as "den 18 Juni" can stand in two documents) and logs each line.
+- **A literal comparison of two readers undercounts their agreement** (the scan check of Poznań Gr.1181,
+  2026-12-02): the Latin audit's script classed as "differ" every pair whose letters differed, so "Illmi"
+  against "Illustrissimi", or "ejusq~" against "ejusque", and even identical readings with a note, were
+  left; 97 of its 118 leftovers were settled at once on the strips. Compare readings in substance (expand
+  the abbreviations, drop the notes) before leaving a place to the editor.
+- **`queries.py` takes a `context` column**, shown in place of the corpus line, for holdings whose lines
+  are whole paragraphs (2026-12-02).
+- **`online:` in unit.yml may be a list** (2026-12-02): each entry a URL or {url, label, scans}; `scans: false`
+  marks a catalogue entry without images. Konin Gr.115-121 carry Szukaj w Archiwach (catalogue) and Skanoteka
+  (the scans); the Kodeks one entry per volume it draws on. Labels are proper names (they show unchanged on the
+  German pages): "Archivdatenbank GStA PK", "Landesarchiv Baden-Württemberg", "Wielkopolska Biblioteka Cyfrowa, T. 1".
+  Whether the GStA and Landesarchiv pages show images was not checked, so they carry no "catalogue" note.
+- **Two readers agreeing is not proof on a page of 1,400 pixels** (Oe 1 Bü 9454, 2026-12-02): two Sonnet
+  readers had changed "Königl." to "Königs:" (letter 39) and "Wüsten" to "Kisten" (170) on 2026-11-22; on the
+  spot sheet the editor kept the original readings. Where the scan is the archive's low-resolution copy, a
+  change two readers propose goes to the editor before it is applied, unless the sense proves it.

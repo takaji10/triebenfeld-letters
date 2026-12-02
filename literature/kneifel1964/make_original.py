@@ -80,14 +80,17 @@ The excerpt, by printed page (the two files agree page for page):
              "Seelenzahl im ganzen (einschliesslich Zagoeroew): 420 610",
              and Pastor Doberstein's quoted reasoning that the ratio of the
              German- and Polish-language confirmands is the decisive
-             measure. Kept from "Nach diesen Einzelzahlen" to the end of
-             his second quotation.
+             measure. Kept from "Nach diesen Einzelzahlen" to the sentence
+             that names the source of the figures (the editor, 2026-12-01:
+             the figures stood without a date), with their year in brackets.
 
 Each kept page opens with its page mark [p. N]; where a page is cut, the
 left-out parts are marked "[...]" (the Karwowski pattern). The footnotes
 belonging to kept text are kept with it: the book's GFM footnotes are named
 per page ([^p41-4]) and stand at the foot of their own page, so a marker
-never reaches across pages. Nothing else is changed.
+never reaches across pages. The words are corrected against the printed page
+(print_corrections.txt, 2026-12-01: the transcription is a scan's OCR). Nothing
+else is changed.
 
 Run from the repository root:  python literature/kneifel1964/make_original.py
 """
@@ -129,7 +132,7 @@ RULES = {
     102: WHOLE,
     112: WHOLE,
     123: {"de": {"start": "Verwaltungsmäßig wurde die augsburgische Kirche",
-                 "end": "Es waren also in sie 19 Pfarr-und zwölf Filialgemeinden einbezogen."},
+                 "end": "Es waren also in sie 19 Pfarr- und zwölf Filialgemeinden einbezogen."},
           "en": {"start": "Administratively the augsburgian church was divided into the dioceses",
                  "end": "Thus 19 parish-and twelve filial congregations were included in it."}},
     165: WHOLE,
@@ -145,8 +148,8 @@ RULES = {
                  "end": "sehr angelegen sein."},
           "en": {"start": "From 1930 to 1939 there administered the congregation Sobiesenki",
                  "end": "who stands near to the Christian Gemeinschaft in Lodz."}},
-    235: {"de": {"start": "In Lazinsk, in der Gemeinde Zagörow"},
-          "en": {"start": "In Lazinsk, in the congregation of Zagörow"}},
+    235: {"de": {"start": "In Łazinsk, in der Gemeinde Zagórow"},
+          "en": {"start": "In Łazinsk, in the congregation of Zagórow"}},
     236: {"de": {"end": "verloren die „Brüder\" an Boden."},
           "en": {"end": "the „Brethren\" lost ground."}},
     256: {"de": {"start": "Pastor Adolf Doberstein schrieb",
@@ -154,14 +157,50 @@ RULES = {
           "en": {"start": "Pastor Adolf Doberstein wrote",
                  "end": "of them German 1558, Polish 157."}},
     180: {"de": {"start": "Im Herbst 1912 eröffnete Pastor Bierschenk",
-                 "end": "vollendete Pastor Paszke den Bau des Koloer Pastorats."},
+                 "end": "vollendete Pastor Paszke den Bau des Kołoer Pastorats."},
           "en": {"start": "In the autumn of 1912 Pastor Bierschenk opened",
-                 "end": "Pastor Paszke completed the building of the Kolo parsonage."}},
+                 "end": "Pastor Paszke completed the building of the Koło parsonage."}},
     257: {"de": {"start": "Nach diesen Einzelzahlen ergibt sich",
-                 "end": "zwischen beiden Teilen unbedingt gehört werden\"."},
+                 "end": "des Generalsuperintendenten D. Bursche und des Pastors Buzek.",
+                 "lead": "[Stand der Zahlen: 1923, nach dem Evangelischen Jahrbuch 1925; siehe S. 256.]"},
           "en": {"start": "From these individual figures results the following",
-                 "end": "in the dispute between the two parts\"."}},
+                 "end": "of Pastor Buzek.",
+                 "lead": "[The figures are those of 1923, from the Evangelical Yearbook of 1925; see p. 256.]"}},
 }
+
+def corrections():
+    """print_corrections.txt: {page: [(which texts, old, new)]}."""
+    out, page = {}, None
+    for line in io.open(os.path.join(HERE, "print_corrections.txt"), encoding="utf-8"):
+        line = line.strip()
+        if not line.strip() or line.startswith("#"):
+            continue
+        m = re.match(r"\[(\d+)\]$", line)
+        if m:
+            page = int(m.group(1))
+            continue
+        which = {"-": "original", "+": "english"}.get(line[0], "both")
+        old, new = (line if which == "both" else line[1:]).split(" => ")
+        out.setdefault(page, []).append((which, old, new))
+    return out
+
+
+CORR = corrections()
+
+
+def corrected(which, n, text, must=True):
+    """The kept text with the print's own words (print_corrections.txt). A
+    line for this text that finds neither its old nor its new word stops the
+    script (the source file itself was corrected on 2026-12-01); a name the English
+    renders another way does not."""
+    for to, old, new in CORR.get(n, []):
+        if to not in ("both", which):
+            continue
+        if must and old not in text and new not in text and (which == "original" or to == "english"):
+            raise SystemExit(f"p. {n}, {which}: nothing to correct: {old!r}")
+        text = text.replace(old, new)
+    return text
+
 
 PAGE_MARK_RX = re.compile(r"(?m)^\[(\d+)\]$")
 DEF_RX = re.compile(r"(?m)^\[\^([^\]\s]+)\]:")
@@ -232,13 +271,19 @@ def make(which, pages):
         parts = [f"[p. {n}]", ""]
         if cut_start:
             parts += ["[…]", ""]
+        # a word of ours at the cut, in square brackets (p. 257: the date of
+        # the figures, which stands on the page before; the editor, 2026-12-01)
+        lead = (rule.get("de" if which == "original" else "en") or {}).get("lead")
+        if lead:
+            parts += [lead, ""]
+        kept = corrected(which, n, kept)
         parts.append(kept)
         defs, orphans, missing = footnotes(body, kept)
         tail = []
         if cut_end:
             tail += ["", "[…]"]
         if defs:
-            tail += ["", *defs]
+            tail += ["", *[corrected(which, n, d, False) for d in defs]]
         out.append("\n".join(parts + tail))
         note = f"p. {n}: whole" if whole else f"p. {n}: cut"
         if orphans:

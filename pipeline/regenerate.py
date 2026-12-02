@@ -101,6 +101,10 @@ MERGED = [
     # own entry beside the others.
     ('pipeline/build/connections_site.py', 'connections',
      'site/_data/connections.yml - the cross-holding connections, by document'),
+    # Every link from a document to another part of the site, for the "Related
+    # documents" list of its page. After the connections and the literature.
+    ('pipeline/build/related_site.py', 'related documents',
+     'site/_data/related.yml - the "Related documents" list of each document'),
     ('pipeline/build/build_site_data.py', 'website data',
      'site/_letters/ and the search index'),
     # The people who have their own page (docs/LITERATURE_PLAN.md, section

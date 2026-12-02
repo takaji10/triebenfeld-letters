@@ -55,7 +55,7 @@ Briefe Triebenfelds an Hohenlohe-Ingelfingen, darunter die 1814 und 1815 aus Wie
 
 Der Text wurde von einem KI-System nach den Scans transkribiert und vom Herausgeber geliefert. Claude schlug Korrekturen an der Transkription vor. Ein Wort wurde nur geändert, wenn ein unabhängiger Beleg die Änderung stützte, etwa eine zweite Abschrift des Textes, dasselbe Wort an anderer Stelle deutlich geschrieben oder eine feste Formel. Zweifelhafte Wörter blieben wie transkribiert. Der Herausgeber prüfte zwanzig zufällig gewählte Änderungen an den Scans und fand alle zwanzig richtig.
 
-Claude schnitt alle Paraphen aus den Scans aus und legte sie nebeneinander. Sie ordnen sich zu vier Händen, die der Herausgeber als Hardenberg, Stägemann, Hoffmann und Balan bestätigte; die Namen sind in eckigen Klammern aufgelöst.
+Claude schnitt alle Paraphen aus den Scans aus und legte sie nebeneinander. Sie ordnen sich zu vier Händen, die der Herausgeber als Hardenberg, Stägemann, Hoffmann und Balan bestätigte; die Namen sind in eckigen Klammern aufgelöst. Im Dezember 2026 verglichen Claude und zwei KI-Leser die gesamte Transkription Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
 
 ### Übersetzung und Zusammenfassungen
 

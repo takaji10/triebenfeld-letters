@@ -129,3 +129,9 @@ prepared:
   translation:
   - l-claude
   - s-claude
+
+# Where the source can be seen online (the editor's links, 2026-12-02).
+online:
+- url: https://omnis-zno.primo.exlibrisgroup.com/permalink/48OMNIS_ZNO/2tq6d6/alma991003814907207663
+  label: Omnis (Ossolineum)
+  scans: false

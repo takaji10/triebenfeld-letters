@@ -49,6 +49,12 @@ era: twentieth-century
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370
+  label: Szukaj w Archiwach
+  scans: false
 
 # Eleven images from the archive, Image00024.jpg to Image00034.jpg.
 # Image00024 is the photograph of the folder that holds the sheets and is
@@ -115,16 +121,16 @@ translation_note: >-
   written, each list in its own spelling. Words he marked doubtful carry
   [?]; a word read with doubt the editor wrote as "word[?]". The prose
   sheets are the editor's transcription and keep Breyer's own spellings and
-  slips (Schultypußes, kulturtellen, Musezahl); where the pencil defeated
-  him the word is marked or left as it stands. The excerpt of 1741 quotes a
+  slips (Schultypußes); where the pencil defeated him the word is marked or
+  left as it stands. The excerpt of 1741 quotes a
   printed title; its names are those of eight boys of a Breslau school, a
   Polish name against a German one.
 
 # What the "How it was prepared" tab says (reference/prepared.yml; the old text is in notes.md).
 prepared:
   transcription:
-  - en: The five list sheets were read by Claude from enlarged bands of the images. The editor settled the doubtful readings, and their readings replaced most of them. The three prose sheets are the editor's own transcription, kept as typed.
-    de: Die fünf Listenblätter las Claude an vergrößerten Streifen der Aufnahmen. Der Herausgeber entschied die zweifelhaften Lesungen, und seine Lesungen ersetzten die meisten davon. Die drei Prosablätter sind die eigene Transkription des Herausgebers, so belassen, wie sie getippt war.
+  - en: The five list sheets were read by Claude from enlarged bands of the images. The editor settled the doubtful readings, and their readings replaced most of them. The three prose sheets are the editor's own transcription, compared word by word with the scans by Claude and two AI readers in December 2026 and corrected where the page is plain.
+    de: Die fünf Listenblätter las Claude an vergrößerten Streifen der Aufnahmen. Der Herausgeber entschied die zweifelhaften Lesungen, und seine Lesungen ersetzten die meisten davon. Die drei Prosablätter sind die eigene Transkription des Herausgebers, im Dezember 2026 von Claude und zwei KI-Lesern Wort für Wort mit den Scans verglichen und korrigiert, wo die Seite eindeutig ist.
   translation:
   - l-claude
   - en: In the lists every name stays as written and only the headings and the common words are translated.

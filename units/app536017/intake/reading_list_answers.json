@@ -1,0 +1,77 @@
+{
+ "e1-parties": {
+  "reading": "__other__",
+  "other": "\"Albertus Otha Thrampczinsky\" or Wojciech Otto-Trąmpczyński is the correct reading.",
+  "note": ""
+ },
+ "e1-pond": {
+  "reading": "__other__",
+  "other": "\"villae Lukom\"",
+  "note": ""
+ },
+ "e1-flood": {
+  "reading": "__other__",
+  "other": "\"sylvae et borrae\" \"aquae in eisdem\", \"Osziny\", \"Coninensi sitis, a to\"",
+  "note": ""
+ },
+ "e1-polish": {
+  "reading": "__other__",
+  "other": "\"bucziny\"",
+  "note": ""
+ },
+ "e1-damages": {
+  "reading": "The reading is right",
+  "other": "",
+  "note": "Leave out the \"[struck out: pecunie polonicalis]\""
+ },
+ "e2-parties": {
+  "reading": "__other__",
+  "other": "\"Albertum Thrampczinski Otha\", \"citaverunt\" looks like \"citt~ et\"",
+  "note": ""
+ },
+ "e2-pond": {
+  "reading": "__other__",
+  "other": "How sure are you on the \"commune\" reading? Also not sure about \"gurgite\" - looks like \"grorgite\" or something... \"commune\" looks like \"comm~nem\"",
+  "note": ""
+ },
+ "e2-seizure": {
+  "reading": "__other__",
+  "other": "\"occupavit\" looks like \"occupati\". You missed \"Eandem\" at the end of the last line.",
+  "note": ""
+ },
+ "e2-damages": {
+  "reading": "The reading is right",
+  "other": "",
+  "note": ""
+ },
+ "e3-parties": {
+  "reading": "__other__",
+  "other": "\"Ex certus partium\", \"Thrampczinscze Othowie\", not sure about \"legitimi\" but it's a good fit nonetheless, \"Nicolai Thrampczinski Otha\", \"Albertum Thrampczinski Otha\", \"post paenam\", \"praedii Drzezgi\"",
+  "note": ""
+ },
+ "e3-division": {
+  "reading": "__other__",
+  "other": "I see \"arrator~\". \"praedium\"",
+  "note": ""
+ },
+ "e3-bounds": {
+  "reading": "__other__",
+  "other": "Possibly \"Garmyn\"? How sure are you on \"commune\" again? (I want to understand).",
+  "note": ""
+ },
+ "e3-breadth": {
+  "reading": "__other__",
+  "other": "\"lankamy praedii\", \"praedii\", \"arratis\"",
+  "note": ""
+ },
+ "e3-taken": {
+  "reading": "__other__",
+  "other": "\"occupavit\" just looks like \"occupat\" here.",
+  "note": ""
+ },
+ "e3-damages": {
+  "reading": "The reading is right",
+  "other": "",
+  "note": ""
+ }
+}

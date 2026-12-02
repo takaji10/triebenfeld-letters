@@ -43,3 +43,18 @@ changes:
   what: "Your answers on the spot sheet, words: Triginta, pretio, principali, quietationibus ... reponidem, prout (twice), quinimo, sortis, inaugurat~, adscripsit, addidem MRS, in Caelem GV Mariae anno 1737, Arbitratum, sororem, alterius post, actis, [conjuges?], Generosae Nierzychowska; Se~ Re~ Mtis is written S[acra]e R[egia]e M[ajes]t[at]is."
   was: "(see the list in transcription_decisions.csv)"
   now: "(see the list)"
+- importance: fact
+  new: '2026-12-02'
+  what: 'Leaf 161: the parties of the Zakrzewski line read on the scan: Ignacy is the sword-bearer of Przedecz (Ensifer), Ludwik the son of the territorial judge of Brześć (Judicida); the act was proclaimed by the noble apparitor of the court (Nbli), not the "ministerial". Scan check, the audit''s two readers and Claude.'
+  was: Ignatio E[v?sifen Predecen~ ... Judic[?]da ... per acclamationem Ministerialis Judicii
+  now: Ignatio Ensifer~ Predecen~ ... Judicida ... per acclamationem N[o]b[i]lis Judicii
+- importance: wording
+  new: '2026-12-02'
+  what: 'Leaves 161 to 167 verso: some ninety readings the Latin audit left because its two readers did not agree word for word, settled where both readers see the same and the strip shows it: grammar and spelling (documentorum, prorogationem, sexaginta, Ducentorum, Septem, Theophili, Filiae, matri suae), the Sundays (post Dominicam Letare, post Dominicam quinquagesimae), doubts lifted (viginti, successores, liquidantium). The list is in transcription_decisions.csv and intake/scan_check_g3.json.'
+  was: documentorium / sexagintem / Decentorum / Septum / Thophili / Diliae / matis suae / post Decretum Lietare[?] / ...
+  now: documentorum / sexaginta / Ducentorum / Septem / Theophili / Filiae / matri suae / post Dominicam Letare / ...
+- importance: wording
+  new: '2026-12-02'
+  what: 'Leaves 161 to 167: the editor''s readings on the spot sheet of the scan check.'
+  was: ad prostrandum / Obarzamkowski / eunden / illa[s/m?] manente / superinstantem / assu[u?]ratam / ...
+  now: ad prostandum / Obarzankowski / eisdem[?] / illaesa manente / superrestantem / assecuratam / ...

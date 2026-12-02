@@ -5,21 +5,21 @@
 #
 # Read by pipeline/build/connections_site.py, which checks every connection
 # and writes site/_data/connections.yml, from which a document's page shows
-# its own entry in the "About this document" box: the document's own note and
-# links to the other documents of the connection. pipeline/verify_site.py
+# a link to every other participant in "Related documents", with that one's
+# `link:` sentence (docs/CONNECTIONS.md, "Related documents"); pipeline/verify_site.py
 # checks both sides of every connection.
 #
 # Each connection:
 #   id         a short name, never shown
-#   documents  the participants, at least two, each with its own note:
+#   documents  the participants, at least two, each with its own sentence:
 #     uid      the document, as in dataset/letters.json
-#     en, de   the note THIS document's page shows: what this document says
-#              that the others bear on. Say who says what — "the dossier
-#              proposes", "the letter reports" — never "it was". Every
-#              figure in it was read in both documents (the rule of
-#              literature/links.yml). Where the connection rests on
-#              Claude's identification, docs/NEEDS_CONFIRMATION.md lists it
-#              until the editor has ruled.
+#     link     en, de: read on the OTHER participants' pages beside the link to
+#              this one: what it has to do with them, in one or two plain
+#              sentences. Say who says what; every figure in it was read in
+#              both documents. Where the connection rests on Claude's
+#              identification, docs/NEEDS_CONFIRMATION.md lists it.
+#     on_page  {uid: {en, de}} where one page needs its own sentence
+#     en, de   the older note (before 2026-12-01), shown nowhere, kept as a record
 #
 # The four connections of the first sweep (2026-11-01, the chains pass;
 # docs/CONNECTIONS.md, "The method"): the donation dossier against the
@@ -33,6 +33,15 @@
 - id: donation-dossier-yields
   documents:
     - uid: ihagrrep7cnr3570-1
+      link:
+        en: >-
+          The papers of the gift itself: in July 1796 Hoym expected the
+          estates taken from Prusimski to yield 4,000 to 6,000 Reichsthaler a
+          year. This letter makes it 20,000.
+        de: >-
+          Die Akte der Schenkung selbst: Im Juli 1796 erwartete Hoym von den
+          Prusimski genommenen Gütern 4.000 bis 6.000 Reichstaler Ertrag im
+          Jahr. Dieser Brief kommt auf 20.000.
       en: >-
         The dossier carries the grant itself: Hoym's proposal of 14 July 1796
         puts before the King the estates confiscated from Prusimski — Kamiono
@@ -48,6 +57,14 @@
         Kujawien — auf einen Wert von 120.000 rt und einen erwarteten Ertrag
         von 4 bis 6.000 rt, und die Urkunde vom 9. August 1796 weist sie zu.
     - uid: oe1bu9454-103
+      link:
+        en: >-
+          Triebenfeld's account, three years later, of what the gift proposed here yields: 20,000
+          Reichsthaler a year, where Hoym had expected 4,000 to 6,000.
+        de: >-
+          Triebenfelds Rechnung, drei Jahre später, was die hier vorgeschlagene Schenkung abwirft:
+          20.000 Reichstaler im Jahr, wo
+          Hoym 4.000 bis 6.000 erwartet hatte.
       en: >-
         The letter reports, three years on, what the same gift brought: by
         March 1799 Kamiono and Kulm yield 6,000 rt, Trąbczyn 8,400, Szetlewek
@@ -62,6 +79,15 @@
 - id: privilege-1746-chain
   documents:
     - uid: app53170koningr145-1
+      link:
+        en: >-
+          The decree of the boundary commission of 1775 cites the privilege of
+          1746: Hollanders were settled on the Trąbczyn woods as attested by rights granted them that year.
+          This summons names who granted it.
+        de: >-
+          Das Dekret der Grenzkommission von 1775 führt das Privileg von 1746
+          an: Auf den Trąbczyner Wäldern wurden Hauländer angesetzt, wie die ihnen in jenem Jahr erteilten
+          Rechte bezeugen. Diese Vorladung nennt, wer es erteilte.
       en: >-
         The boundary decree attests the Hollanders' settlement on the Trąbczyn
         woods "as the rights granted them in 1746 attest". The privilege
@@ -73,6 +99,15 @@
         Das Privileg selbst ist nicht erhalten; mit der Besichtigung von 1754
         ist dieses Dekret der früheste erhaltene Zeuge davon.
     - uid: app539680783-1
+      link:
+        en: >-
+          The summons of 1860 names who granted the privilege of 1746 that
+          this decree cites: "Paweł z Kolna Prusiński" and his wife Katarzyna,
+          born Rozdrażewska.
+        de: >-
+          Die Vorladung von 1860 nennt, wer das Privileg von 1746 erteilte,
+          das dieses Dekret anführt: „Paweł z Kolna Prusiński“ und seine Frau
+          Katarzyna, geborene Rozdrażewska.
       en: >-
         The summons names who granted that privilege: "Paweł z Kolna
         Prusiński" and his wife Katarzyna z Rozdrażewskich. It pleads the
@@ -91,6 +126,15 @@
 - id: two-counts-trabczyn
   documents:
     - uid: app53640kalisztab21-1
+      link:
+        en: >-
+          The hearth-tax register of 1789 lists the same villages by what they
+          paid, eight years or so before: Trąbczyn 80 złoty, the Olędry of
+          Trąbczyn 35.
+        de: >-
+          Das Herdsteuerregister von 1789 führt dieselben Dörfer nach ihrer
+          Steuer auf, etwa acht Jahre früher: Trąbczyn 80 Złoty, die
+          Trąbczyner Olędry 35.
       en: >-
         The hearth-tax register of the Kalisz voivodeship, the Midsummer
         instalment of 1789, counts the estate's villages in money: Trąpczyn
@@ -102,6 +146,14 @@
         12 zł 15 gr, Nowa Wieś 12 zł 15 gr, die Olędry Trąbczyńskie 35 zł und
         die Olędry Lusnie 35 zł.
     - uid: agad1169011745-1
+      link:
+        en: >-
+          The Prussian table of about 1797 counts the same villages in houses
+          and people: the Hauland of Trąbczyn has 34 houses and 271 people.
+        de: >-
+          Die preußische Tabelle von etwa 1797 zählt dieselben Dörfer nach
+          Häusern und Menschen: Das Hauland von Trąbczyn hat 34 Häuser und 271
+          Menschen.
       en: >-
         The General Directory's house-and-population register (the pages carry
         no date; the archive dates the volume 1797) counts the same villages
@@ -124,6 +176,13 @@
 - id: dabska-resolution-two-offices
   documents:
     - uid: agad11740273-1
+      link:
+        en: >-
+          The draft of this resolution, kept in another file of the
+          Commission.
+        de: >-
+          Der Entwurf dieser Resolution, in einer anderen Akte der Kommission
+          verwahrt.
       en: >-
         The draft of the Commission's resolution of 21 July 1807, drawn up at
         Dresden, extends the Emperor's decree given at Finckenstein for
@@ -137,6 +196,13 @@
         Niemojewski und Wichrowski, damit die vom früheren preußischen Staat
         konfiszierten Güter an ihre wahren Eigentümer zurückkehren.
     - uid: agad1174016-2
+      link:
+        en: >-
+          The resolution drafted here as the Commission's register has it,
+          signed by Małachowski and Łuszczewski.
+        de: >-
+          Die hier entworfene Resolution, wie sie im Register der Kommission
+          steht, unterschrieben von Małachowski und Łuszczewski.
       en: >-
         The register's protocol of the same day carries the same resolution,
         signed by Małachowski as President and Łuszczewski as General
@@ -160,6 +226,17 @@
 - id: goldbeck-confiscated-estates-disposed
   documents:
     - uid: ihagrrep7cnr3067-1
+      link:
+        en: >-
+          In February 1797 Goldbeck advises the King to let the confiscations
+          stand, since most of the estates had already been given away. This
+          file holds the papers of seven such gifts, Prusimski's estates among
+          them.
+        de: >-
+          Im Februar 1797 rät Goldbeck dem König, es bei den Konfiskationen zu
+          belassen, da über die meisten Güter schon verfügt sei. Diese Akte
+          enthält die Papiere von sieben solchen Schenkungen, darunter die
+          Güter Prusimskis.
       en: >-
         Goldbeck advises the King that, whatever pardon is granted, the
         confiscation of the rebels who had left the country should stand,
@@ -180,6 +257,17 @@
         Promemoria, geschrieben „Prudzinski“, unter den geflohenen
         Rädelsführern nennt.
     - uid: ihagrrep7cnr3570-1
+      link:
+        en: >-
+          Gifts of the kind Goldbeck means when he says that most of the
+          confiscated estates had been disposed of: in August 1796 he and Hoym
+          laid the deeds for seven officers before the King, one of them
+          giving Prusimski's estates to the Prince of Hohenlohe-Ingelfingen.
+        de: >-
+          Schenkungen der Art, die Goldbeck meint, wenn er sagt, über die
+          meisten konfiszierten Güter sei schon verfügt: Im August 1796 legten
+          er und Hoym dem König die Urkunden für sieben Offiziere vor; eine
+          davon gab die Güter Prusimskis dem Fürsten zu Hohenlohe-Ingelfingen.
       en: >-
         The dossier is the disposal the Grand Chancellor refers to six months
         later: Hoym proposes the estates confiscated from "the chief
@@ -203,6 +291,15 @@
 - id: prusimski-venice-goldbeck
   documents:
     - uid: ihagrrep7cnr3067-1
+      link:
+        en: >-
+          Five weeks after this letter, which also went to the Grand
+          Chancellor Goldbeck, Goldbeck names Prusimski ("Prudzinski") to the King among the ringleaders of the
+          rising who had fled.
+        de: >-
+          Fünf Wochen nach diesem Schreiben, das auch an den Großkanzler
+          Goldbeck ging, nennt Goldbeck dem König Prusimski („Prudzinski“) unter den geflohenen
+          Rädelsführern des Aufstands.
       en: >-
         Five weeks before the promemoria the foreign department had sent
         Goldbeck, with Hoym and Schroetter, the Prussian resident's report
@@ -216,6 +313,14 @@
         aufhielt. Die Promemoria zählt ihn, geschrieben „Prudzinski“, zu den
         Haupträdelsführern, die „sich mit der Flucht gerettet“ haben.
     - uid: ihagrrep7cnr1414-1
+      link:
+        en: >-
+          Five weeks earlier the foreign department had sent Goldbeck the
+          Prussian resident's report that Prusimski was at Venice.
+        de: >-
+          Fünf Wochen zuvor hatte das auswärtige Departement Goldbeck den
+          Bericht des preußischen Residenten übersandt, dass Prusimski sich in
+          Venedig aufhielt.
       en: >-
         The Grand Chancellor to whom this draft also goes writes to the King
         five weeks later, on 16 February 1797, of the chief ringleaders of
@@ -232,6 +337,15 @@
 - id: fled-ringleaders-restitution-1807
   documents:
     - uid: ihagrrep7cnr3067-1
+      link:
+        en: >-
+          In 1797 Goldbeck tells the King which leaders of the rising of
+          1794 had fled: he names Wybicki, Niemojewski and Prusimski
+          ("Prudzinski") together.
+        de: >-
+          1797 sagt Goldbeck dem König, welche Anführer des Aufstands von
+          1794 geflohen waren: Er nennt Wybicki, Niemojewski und
+          Prusimski („Prudzinski“) beisammen.
       en: >-
         Three of the chief ringleaders the promemoria names as fled, their
         property confiscated — Wybicki, Niemoiewski and Prusimski (written
@@ -250,6 +364,25 @@
         1818 über ihren Anspruch führt die Rückgaben an Wybicki und
         Niemojewski als Präzedenzfälle an.
     - uid: agad1174016-2
+      link:
+        en: >-
+          Ten years later three of the men named here as fled had their
+          estates returned: the judgment given for Wybicki was extended to
+          Niemojewski and to Prusimski's daughter.
+        de: >-
+          Zehn Jahre später erhielten drei der hier als geflohen Genannten
+          ihre Güter zurück: Das für Wybicki ergangene Urteil wurde auf
+          Niemojewski und auf Prusimskis Tochter erstreckt.
+      on_page:
+        iiihamdaiiinr12366-1:
+          en: >-
+            The resolution of 21 July 1807 on which this claim rests: it
+            extends the judgment given for Wybicki to General Niemojewski and
+            to Prusimski's daughter.
+          de: >-
+            Die Resolution vom 21. Juli 1807, auf der diese Forderung beruht:
+            Sie erstreckt das für Wybicki ergangene Urteil auf General
+            Niemojewski und auf Prusimskis Tochter.
       en: >-
         Ten years earlier, on 16 February 1797, the Grand Chancellor Goldbeck
         had named Wybicki, Niemoiewski and Prusimski (written "Prudzinski")
@@ -266,6 +399,15 @@
         des zweiten und die der Tochter des dritten unter das für den ersten
         ergangene Urteil.
     - uid: iiihamdaiiinr12366-1
+      link:
+        en: >-
+          The report of 1818 on the claim of Prusimski's daughter against
+          Prussia cites the estates given back to Wybicki and Niemojewski as
+          precedents.
+        de: >-
+          Der Bericht von 1818 über die Forderung der Tochter Prusimskis an
+          Preußen führt die Rückgabe der Güter Wybickis und Niemojewskis als
+          Präzedenzfälle an.
       en: >-
         The report's precedents go back to one list: the Grand Chancellor
         Goldbeck's promemoria to the King of 16 February 1797 names Wybicki,
@@ -290,6 +432,16 @@
 - id: prusimski-wife-italy
   documents:
     - uid: ihagrrep7cnr3132-5
+      link:
+        en: >-
+          The Prussian ministers' report of 1803 says that Prusimski's wife, by his account, had to stay in
+          Italy for her health and died there. It has Prusimski alive
+          and petitioning from Dresden.
+        de: >-
+          Der Bericht der preußischen Minister von 1803 sagt, Prusimskis Frau habe sich angeblich ihrer Gesundheit
+          wegen in Italien aufhalten müssen und sei dort gestorben.
+          Prusimski selbst lebt danach 1803 noch und richtet ein Gesuch
+          aus Dresden.
       en: >-
         The ministers' report of 1803 says that Prusimski held out hope of his
         return "von Italien aus, wo sich damals angeblich seine auch dort
@@ -310,6 +462,13 @@
         habe sie nur kurz überlebt - während dieser Bericht ihn im Januar 1803
         von Dresden aus bitten lässt.
     - uid: ihagrrep7cnr1414-2
+      link:
+        en: >-
+          The Prussian resident at Venice reports in December 1796 that
+          Prusimski had come to him broken by the death of his wife.
+        de: >-
+          Der preußische Resident in Venedig berichtet im Dezember 1796,
+          Prusimski sei zu ihm gekommen, gebrochen durch den Tod seiner Frau.
       en: >-
         The resident reports Prusimski broken "pour la mort de son epouse". The
         ministers' report of 1803 says that his wife had had to stay in Italy
@@ -324,6 +483,15 @@
         auf seine Rückkehr gemacht; 1803 lebte er in Dresden und durfte
         heimkehren.
     - uid: iiihamdaiiinr12366-1
+      link:
+        en: >-
+          The claim of Prusimski's daughter, reported in 1818, says that he
+          went to Italy in 1794 for his own and his wife's health and survived
+          her only a short time.
+        de: >-
+          Die Forderung der Tochter Prusimskis, 1818 berichtet, sagt, er sei
+          1794 seiner und seiner Frau Gesundheit wegen nach Italien gegangen
+          und habe sie nur kurze Zeit überlebt.
       en: >-
         The claim says that Prusimski went to Italy in 1794 for his and his
         wife's health and survived her "peu de tems". The Prussian ministers'
@@ -343,6 +511,15 @@
 - id: prusimski-estates-three-donees
   documents:
     - uid: ihagrrep7cnr3132-5
+      link:
+        en: >-
+          The Prussian ministers say in 1803 which of the three generals named
+          here got which of Prusimski's estates: the Prince of Hohenlohe
+          Trąbczyn, Sanitz Pawłów, Bischofswerder Smiłowice.
+        de: >-
+          Die preußischen Minister sagen 1803, welcher der drei hier genannten
+          Generale welche Güter Prusimskis erhielt: der Fürst von Hohenlohe
+          Trąbczyn, Sanitz Pawłów, Bischofswerder Smiłowice.
       en: >-
         The report of 1803 names the three generals who were given
         Prusimski's estates: "seine Trampczyner Güter dem Herrn Fürsten von
@@ -360,6 +537,13 @@
         Bischoffswerder und Zanitz, als sie Trąbczyn, Kamionna, Kolno, Pawłów
         und Pawłówek zurückverlangt.
     - uid: agad11740273-2
+      link:
+        en: >-
+          In 1807 Prusimski's daughter names the same three generals as
+          holders of her father's confiscated estates, and asks for Trąbczyn, Kamionna, Kolno and others back.
+        de: >-
+          1807 nennt Prusimskis Tochter dieselben drei Generale als Inhaber
+          der konfiszierten Güter ihres Vaters und verlangt Trąbczyn, Kamionna, Kolno und andere zurück.
       en: >-
         The petition names the estates "Oycu memu na rzecz Generałów Pruskich,
         Xięcia de Hohenlo[h]e, Bischoffswerder i Zanitz skonfiskowanych". The
@@ -377,6 +561,15 @@
 - id: goldbeck-confiscation-stands
   documents:
     - uid: ihagrrep7cnr3132-5
+      link:
+        en: >-
+          In 1803 Goldbeck, now with Haugwitz, again holds that the
+          confiscation must stand, when they advise the King to let Prusimski
+          come home.
+        de: >-
+          1803 hält Goldbeck, nun mit Haugwitz, wieder daran fest, dass es bei
+          der Konfiskation bleiben muss, als sie dem König raten, Prusimski
+          heimkehren zu lassen.
       en: >-
         Six years after his promemoria of 1797, Goldbeck again advises mercy
         and again keeps the confiscation out of it: the two petitioners have
@@ -388,6 +581,15 @@
         seien „durch die Confiscation ihres Vermögens, wobey es unabänderlich
         verbleiben muß“, bestraft und könnten heimkehren.
     - uid: ihagrrep7cnr3067-1
+      link:
+        en: >-
+          In 1797 Goldbeck had already advised the King that the confiscation
+          of those who had fled, Prusimski among them, should stand whatever
+          pardon was granted.
+        de: >-
+          Schon 1797 hatte Goldbeck dem König geraten, es bei der Konfiskation
+          gegen die Geflohenen, darunter Prusimski, zu belassen, wie auch
+          immer begnadigt werde.
       en: >-
         The confiscation of the fled ringleaders, which Goldbeck advises here
         should stand, is the one he and Haugwitz declare unalterable in 1803,
@@ -405,6 +607,17 @@
 - id: chelmski-suit-against-hohenlohe
   documents:
     - uid: ihagrrep7cnr421-1
+      link:
+        en: >-
+          Chełmski's own account of his quarrel with the Prince over Trąbczyn:
+          he had taken possession of it as Prusimski's creditor for 12,000
+          ducats, and had to give it up to the Prince after the judgment of
+          revision.
+        de: >-
+          Chełmskis eigene Darstellung seines Streits mit dem Fürsten um
+          Trąbczyn: Er hatte es als Gläubiger Prusimskis für 12.000 Dukaten in
+          Besitz genommen und musste es nach dem Revisionsurteil dem Fürsten
+          räumen.
       en: >-
         Chełmski writes that he had taken possession of Trąbczyn and Nowa Wieś
         but "müste jedoch solche an den Furst v Hohenlohe Ingelfingen ... nach
@@ -419,6 +632,15 @@
         Fürsten verfolgte; im März 1799 meldete er, Chełmski habe in zweiter
         Instanz verloren.
     - uid: ihagrrep7cnr421-4
+      link:
+        en: >-
+          Chełmski's lawyer, Mondro, sets apart his two suits: the first
+          against the Prince, who then held Trąbczyn, and the later one
+          against the Fiscus, the Prussian treasury.
+        de: >-
+          Chełmskis Anwalt Mondro unterscheidet dessen zwei Klagen: die erste
+          gegen den Fürsten, der Trąbczyn damals besaß, und die spätere gegen
+          den Fiskus, die preußische Staatskasse.
       en: >-
         Mondro distinguishes "die von dem von Chełmski gegen den Fürsten von
         Hohenlohe, als nunmehrigen Eigenthümer der dem Prusimski confiscirten
@@ -432,6 +654,13 @@
         den Fiskus: Die erste ist der Prozess, den Triebenfelds Briefe an den
         Fürsten verfolgen.
     - uid: oe1bu9454-75
+      link:
+        en: >-
+          Triebenfeld reports to the Prince on Chełmski's suit over Trąbczyn:
+          Chełmski has not yet appealed.
+        de: >-
+          Triebenfeld berichtet dem Fürsten über Chełmskis Prozess um
+          Trąbczyn: Chełmski hat noch nicht appelliert.
       en: >-
         "Chełmski hatt noch nicht apellirt": Triebenfeld reports in April 1798
         that Chełmski has not yet appealed. Chełmski's own petition of 1799
@@ -443,6 +672,13 @@
         erzählt seine Seite: Er hatte Trąmpczyn auf Prusimskis Verschreibung
         besessen und musste es nach dem Revisionserkenntnis dem Fürsten räumen.
     - uid: oe1bu9454-102
+      link:
+        en: >-
+          Triebenfeld reports to the Prince that Chełmski has lost his suit
+          over Trąbczyn in the second instance too.
+        de: >-
+          Triebenfeld berichtet dem Fürsten, dass Chełmski seinen Prozess um
+          Trąbczyn auch in der zweiten Instanz verloren hat.
       en: >-
         "Chełmski hatt in der 2ten Instanz auch verlohren": Chełmski's petition
         of October 1799 says that after the judgment of revision he had to give
@@ -454,6 +690,13 @@
         dem Fürsten räumen müssen und sei mit seiner Forderung an den Fiskus
         verwiesen worden, der ihn dann nicht hörte.
     - uid: oe1bu9454-103
+      link:
+        en: >-
+          Triebenfeld reports to the Prince that he has won the suit against
+          Chełmski over Trąbczyn in the second instance.
+        de: >-
+          Triebenfeld berichtet dem Fürsten, dass er den Prozess gegen
+          Chełmski um Trąbczyn in zweiter Instanz gewonnen hat.
       en: >-
         "Der Chełmskische Proceß ist in zweiter Instanz gewonnen": the suit
         in which, by Chełmski's petition of October 1799, a judgment of
@@ -463,6 +706,16 @@
         Prozess, in dem nach Chełmskis Eingabe vom Oktober 1799 ein
         Revisionserkenntnis ihn zwang, Trąmpczyn dem Fürsten zu räumen.
     - uid: oe1bu9454-286
+      link:
+        en: >-
+          Triebenfeld's memorandum of 1815 says that
+          Prusimski had pledged Trąbczyn to
+          Chełmski for 36,000 ducats. Chełmski's own papers of 1799 give the loan as 12,000 ducats.
+        de: >-
+          Triebenfelds Denkschrift von 1815 sagt,
+          Prusimski habe Trąbczyn an Chełmski
+          für 36.000 Dukaten verpfändet. Chełmskis eigene Schriften von 1799 nennen ein Darlehen von
+          12.000 Dukaten.
       en: >-
         The memorandum says Prusimski had pledged the Trąbczyn estates "an den
         v. Chełmski für 36000 Ducaten". Chełmski's own petition and suit of
@@ -482,6 +735,16 @@
 - id: tracholz-transfer-and-chelmski-suit
   documents:
     - uid: app5321pyzdrygr75-1
+      link:
+        en: >-
+          The transfer of 7 September 1768: the merchant Jan Tracholz
+          makes over his claims on the late Paweł Prusimski to Stanisław
+          Chełmski, who then sues Antoni Prusimski for them.
+        de: >-
+          Die Abtretung vom 7. September 1768: Der Kaufmann Jan
+          Tracholz tritt seine Forderungen an den verstorbenen Paweł Prusimski
+          an Stanisław Chełmski ab, der sie dann gegen Antoni Prusimski
+          einklagt.
       en: >-
         The transfer itself: the merchant Jan Tracholz makes over to Chełmski
         his claims against the late Paweł Prusimski, which Chełmski then pursued
@@ -491,6 +754,15 @@
         Forderungen an den verstorbenen Paweł Prusimski ab, die Chełmski dann
         in den Prozessen von 1777 bis 1786 gegen Antoni Prusimski verfolgte.
     - uid: app536046-2
+      link:
+        en: >-
+          The land court's decree of October 1777 in Chełmski's suit over the
+          claim he had from Tracholz: it dates the transfer to 1768 and orders
+          a hearing on the ground at Trąbczyn.
+        de: >-
+          Das Dekret des Landgerichts vom Oktober 1777 in Chełmskis Prozess um
+          die von Tracholz erworbene Forderung: Es datiert die Abtretung auf
+          1768 und ordnet einen Termin an Ort und Stelle in Trąbczyn an.
       en: >-
         The decree of the Konin land court of October 1777 cites the transfer
         as acknowledged before the Pyzdry court on the Wednesday before the
@@ -502,6 +774,15 @@
         Pyzdry anerkannt, was sie auf den 7. September 1768 datiert, und ordnet
         einen Ortstermin in Trąbczyn an.
     - uid: app53170koningr117-3
+      link:
+        en: >-
+          Antoni Prusimski's protest of March 1778 against the claim Chełmski
+          had from Tracholz. He says it rests on a contract of 1744 for oak
+          timber.
+        de: >-
+          Antoni Prusimskis Protest vom März 1778 gegen die Forderung, die
+          Chełmski von Tracholz hatte. Er sagt, sie beruhe auf einem Vertrag
+          von 1744 über Eichenholz.
       en: >-
         Antoni Prusimski's protest of March 1778 against Chełmski's claim
         bought from Tracholz, which he says rests on a contract of 1744 for
@@ -514,6 +795,13 @@
         die er protestiert, ist die, die Tracholz 1768 vor dem Gericht in
         Pyzdry vornahm.
     - uid: app53170koningr117-8
+      link:
+        en: >-
+          The messenger's report, April 1778, of a citation before the Crown
+          Tribunal over the claim Chełmski had from Tracholz.
+        de: >-
+          Der Bericht des Gerichtsboten, April 1778, über eine Ladung vor das
+          Krontribunal wegen der Forderung, die Chełmski von Tracholz hatte.
       en: >-
         The messenger's report of 15 April 1778 on the royal citation before
         the Crown Tribunal over the claim Chełmski bought from Tracholz, whom
@@ -523,6 +811,15 @@
         vor das Krontribunal wegen der von Tracholz gekauften Forderung
         Chełmskis; er nennt Tracholz schon „olim“, den Verstorbenen.
     - uid: app53170koningr118-14
+      link:
+        en: >-
+          A royal citation to a hearing at Grab, the estate of Paweł
+          Prusimski's widow, where Chełmski claims the sum made over to him by
+          Tracholz, with interest.
+        de: >-
+          Eine königliche Ladung zu einem Termin in Grab, dem Gut der Witwe
+          Paweł Prusimskis, wo Chełmski die ihm von Tracholz abgetretene Summe
+          mit Zinsen fordert.
       en: >-
         The royal citation of 1781 to a hearing on the ground at Grab, the
         estate of Paweł Prusimski's widow Katarzyna, ordered by the Crown
@@ -534,6 +831,15 @@
         Chełmski fordert die Zahlung der Summe, die der Kaufmann Tracholz ihm
         abgetreten hat, mit Zinsen.
     - uid: app53170koningr120-2
+      link:
+        en: >-
+          A citation of October 1786: Antoni Prusimski is to produce the
+          contract with Tracholz for an oak wood from which Chełmski's claim
+          comes.
+        de: >-
+          Eine Ladung vom Oktober 1786: Antoni Prusimski soll den Vertrag mit
+          Tracholz über einen Eichenwald vorlegen, aus dem Chełmskis Forderung
+          stammt.
       en: >-
         The citation of October 1786 requires Antoni Prusimski to produce the
         contract with the merchant Jan Tracholz for the sale of an oak wood,
@@ -551,6 +857,17 @@
 - id: lusnia-delivery-1771
   documents:
     - uid: app53170koningr142-1
+      link:
+        en: >-
+          A copy of the act that delivered the Lusnia wood to Chełmski in
+          1771, signed by Wawrzyniec Wstowski and brought to the Konin office
+          on 2 December. It dates the third judgment against Prusimski to
+          1771.
+        de: >-
+          Eine Abschrift des Akts, der 1771 den Wald Lusnia an Chełmski
+          übergab, unterschrieben von Wawrzyniec Wstowski und am 2. Dezember
+          ins Amt Konin gebracht. Sie datiert das dritte Urteil gegen
+          Prusimski auf 1771.
       en: >-
         Wawrzyniec Wstowski signed this copy of the delivery of the Lusnia
         wood, which was brought to the Konin office on 2 December 1771. It
@@ -562,6 +879,15 @@
         wurde. Es datiert das dritte Urteil gegen Antoni Prusimski auf 1771,
         mit „vergangen“ über einem gestrichenen „gegenwärtig“.
     - uid: app53170koningr142-2
+      link:
+        en: >-
+          A copy of the act that delivered the Lusnia wood to Chełmski in
+          1771, signed by Marcin Starza S[?]arnawski and brought to the Konin
+          office on 2 December.
+        de: >-
+          Eine Abschrift des Akts, der 1771 den Wald Lusnia an Chełmski
+          übergab, unterschrieben von Marcin Starza S[?]arnawski und am 2.
+          Dezember ins Amt Konin gebracht.
       en: >-
         Marcin Starza S[?]arnawski signed this copy of the delivery of the
         Lusnia wood, also brought to Konin on 2 December 1771. It spells two
@@ -572,6 +898,15 @@
         Konin vorgelegt wurde. Es schreibt zwei der Siedler Kines und
         Frinderberg.
     - uid: app53150kaliszgr414-1
+      link:
+        en: >-
+          The copy of the act that delivered the Lusnia wood to Chełmski in
+          1771 which went to the Kalisz office on 9 November. It dates the
+          third judgment against Prusimski to 1770.
+        de: >-
+          Die Abschrift des Akts, der 1771 den Wald Lusnia an Chełmski
+          übergab, die am 9. November ins Amt Kalisz kam. Sie datiert das
+          dritte Urteil gegen Prusimski auf 1770.
       en: >-
         Wawrzyniec Wstowski also signed the copy of the delivery that was
         brought to the Kalisz office on 9 November 1771. It dates the third
@@ -581,6 +916,14 @@
         das am 9. November 1771 dem Amt Kalisz vorgelegt wurde. Es datiert
         das dritte Urteil gegen Antoni Prusimski auf 1770.
     - uid: app53170koningr115-4
+      link:
+        en: >-
+          The note in the Konin office's register, 2 December 1771, that the
+          act delivering the Lusnia wood to Chełmski was brought in.
+        de: >-
+          Der Vermerk im Register des Amtes Konin, 2. Dezember 1771, dass der
+          Akt über die Übergabe des Waldes Lusnia an Chełmski eingebracht
+          wurde.
       en: >-
         The register of the Konin office notes on 2 December 1771 that the
         delivery of the Lusnia wood with its settlers was brought in for
@@ -591,6 +934,13 @@
         Chełmski vorgelegt wurde und das Schriftstück bei den vorgelegten
         Papieren liegt.
     - uid: app53170koningr145-1
+      link:
+        en: >-
+          The decree of the boundary commission of 1775 sets the delivery of
+          the Lusnia settlers and grounds to Chełmski aside.
+        de: >-
+          Das Dekret der Grenzkommission von 1775 hebt die Übergabe der
+          Siedler und Gründe von Lusnia an Chełmski auf.
       en: >-
         The decree of the boundary commission of 1775 sets aside the delivery
         of the Lusnia settlers and grounds that Wawrzyniec Wstowski made on
@@ -610,8 +960,17 @@
 - id: zielonacki-grab-1781
   documents:
     - uid: app53170koningr150-1
+      link:
+        en: >-
+          Stefan Zielonacki's citation of 9 April 1781: he demands
+          21,000 złoty from Antoni Prusimski for a debt of the late Katarzyna
+          Prusimska, at the sitting at Grab.
+        de: >-
+          Stefan Zielonackis Ladung vom 9. April 1781: Er fordert von
+          Antoni Prusimski 21.000 Złoty für eine Schuld der verstorbenen
+          Katarzyna Prusimska, beim Termin in Grab.
       en: >-
-        The citation of 9 April 1781 itself: Stefan Zielonacki demands 21,000
+        Stefan Zielonacki's citation of 9 April 1781: he demands 21,000
         złoty from Antoni Prusimski for a debt of the late Katarzyna Prusimska,
         and the return of her goods from Trąbczyn, at the sitting at Grab.
       de: >-
@@ -620,6 +979,13 @@
         Katarzyna Prusimska und die Rückgabe ihrer Güter aus Trąbczyn, vor dem
         Gericht in Grab.
     - uid: app53170koningr118-2
+      link:
+        en: >-
+          The entry in the Konin register, 8 May 1781, that Zielonacki's
+          citation of Prusimski to Grab had been served.
+        de: >-
+          Der Eintrag im Koniner Register, 8. Mai 1781, dass Zielonackis
+          Ladung Prusimskis nach Grab zugestellt war.
       en: >-
         The register of the Konin office notes on 8 May 1781 the report of
         Zielonacki's citation of Prusimski to Grab, with a copy among the
@@ -630,6 +996,15 @@
         vorgelegten Papieren; diese Abschrift ist sehr wahrscheinlich die
         Ladung vom 9. April.
     - uid: app53170koningr118-14
+      link:
+        en: >-
+          Stanisław Chełmski's citation to a sitting at Grab, the late
+          Katarzyna Prusimska's estate, set for 3 June 1782. It names her
+          heiress, Teresa Bogdańska, beside Antoni Prusimski.
+        de: >-
+          Stanisław Chełmskis Ladung zu einem Termin in Grab, dem Gut der
+          verstorbenen Katarzyna Prusimska, am 3. Juni 1782. Sie nennt neben
+          Antoni Prusimski ihre Erbin Teresa Bogdańska.
       en: >-
         Stanisław Chełmski's citation to a sitting at Grab set, after an
         adjournment, for 3 June 1782: it names the late Katarzyna Prusimska's heiress, Teresa
@@ -639,6 +1014,15 @@
         Vertagung auf den 3. Juni 1782 angesetzt war: Sie nennt neben Antoni Prusimski die Erbin der
         verstorbenen Katarzyna Prusimska, Teresa Bogdańska.
     - uid: app5320pozgr1181-1
+      link:
+        en: >-
+          The decree of 1784 on the Prusimski succession goes over the sitting
+          at Grab of 3 June 1782 and the 40,000 złoty secured for Katarzyna
+          Prusimska in 1745.
+        de: >-
+          Das Dekret von 1784 über die Erbschaft der Prusimskis behandelt den
+          Termin in Grab vom 3. Juni 1782 und die 1745 für Katarzyna Prusimska
+          gesicherten 40.000 Złoty.
       en: >-
         The decree of 1784 goes over the 40,000 złoty secured for Katarzyna
         Prusimska in 1745 and the sitting at Grab of 3 June 1782; the Zakrzewskis
@@ -649,3 +1033,79 @@
         gesicherten 40.000 Złoty und die Sitzung in Grab vom 3. Juni 1782; die
         Zakrzewskis gehören zu den Parteien, die einen Anteil am Nachlass ihres
         Mannes und seines Bruders beanspruchen.
+
+# The four entries of the land court of Konin of June 1589 and the decree of
+# 1775 that cites that sitting (2026-12-01). That the decree's "Mikołaj ...
+# dziedzic Szetlewa" is the Nicolaus of the entries, and its pond "Garmin" of
+# 1693 the lake "Garmyn", the editor accepted (2026-12-01).
+- id: lukom-pond-1589
+  documents:
+    - uid: app536017-1
+      link:
+        en: >-
+          One of the four decrees of June 1589 over the pond at Łukom that this
+          decree cites, the one against Tomasz Łukomski.
+        de: >-
+          Eines der vier Dekrete vom Juni 1589 um den Teich bei Łukom, die
+          dieses Dekret anführt, das gegen Tomasz Łukomski.
+    - uid: app536017-2
+      link:
+        en: >-
+          One of the four decrees of June 1589 over the pond at Łukom that this
+          decree cites, the one against Stanisław Łukomski.
+        de: >-
+          Eines der vier Dekrete vom Juni 1589 um den Teich bei Łukom, die
+          dieses Dekret anführt, das gegen Stanisław Łukomski.
+    - uid: app53170koningr145-1
+      link:
+        en: >-
+          The boundary decree of 1775 cites this suit among the four of June
+          1589 over the pond at Łukom. The inspection that followed was the
+          chief evidence of the Łukom side.
+        de: >-
+          Das Grenzdekret von 1775 führt diese Klage unter den vieren vom Juni
+          1589 um den Teich bei Łukom an. Die Besichtigung, die darauf folgte,
+          war das wichtigste Beweisstück der Seite Łukom.
+
+- id: szetlewek-trampczynskis-1589
+  documents:
+    - uid: app536017-3
+      link:
+        en: >-
+          A suit of June 1589 over a pond between Trąbczyn and Szetlewek: the
+          brothers Nicolaus and Joannes Trąmpczyński against the Wojciech
+          (Albertus) whose suits of the same sitting this decree cites.
+        de: >-
+          Eine Klage vom Juni 1589 um einen Teich zwischen Trąbczyn und
+          Szetlewek: die Brüder Nicolaus und Joannes Trąmpczyński gegen den
+          Wojciech (Albertus), dessen Klagen aus derselben Sitzung dieses
+          Dekret anführt.
+    - uid: app536017-4
+      link:
+        en: >-
+          A suit of June 1589 over the manor farm of Drzezgi, whose bounds run
+          by a lake called Garmyn, the pond Garmin of the division of 1693
+          that this decree recites.
+        de: >-
+          Eine Klage vom Juni 1589 um das Vorwerk Drzezgi, dessen Grenzen an
+          einem See Garmyn entlanglaufen, dem Teich Garmin der Teilung von
+          1693, die dieses Dekret wiedergibt.
+    - uid: app53170koningr145-1
+      link:
+        en: >-
+          The boundary decree of 1775 cites other suits of the same sitting
+          between the Trąmpczyńskis: Wojciech (Albertus) and his nephews
+          against Mikołaj, heir of Szetlewo, over a ditch and a road.
+        de: >-
+          Das Grenzdekret von 1775 führt andere Klagen derselben Sitzung
+          zwischen den Trąmpczyński an: Wojciech (Albertus) und seine Neffen
+          gegen Mikołaj, den Erben von Szetlewo, um einen Graben und einen Weg.
+        # the pond Garmin is named on the farm's own page
+      on_page:
+        app536017-4:
+          en: >-
+            The boundary decree of 1775 recites a division of Trąbczyn of 1693
+            that names the pond Garmin, the lake Garmyn of these bounds.
+          de: >-
+            Das Grenzdekret von 1775 gibt eine Teilung von Trąbczyn von 1693
+            wieder, die den Teich Garmin nennt, den See Garmyn dieser Grenzen.

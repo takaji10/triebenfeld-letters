@@ -124,7 +124,14 @@ prepared:
     de: Der Herausgeber prüfte zwanzig zufällig gewählte Änderungen an den Scans und fand alle zwanzig richtig.
   - en: Claude cropped every set of initials from the scans and laid them side by side. They sort into four hands, which the editor confirmed as Hardenberg, Stägemann, Hoffmann and Balan; the names are filled out in square brackets.
     de: Claude schnitt alle Paraphen aus den Scans aus und legte sie nebeneinander. Sie ordnen sich zu vier Händen, die der Herausgeber als Hardenberg, Stägemann, Hoffmann und Balan bestätigte; die Namen sind in eckigen Klammern aufgelöst.
+  - en: In December 2026 Claude and two AI readers compared the whole transcription word by word with the scans and corrected it where the page is plain.
+    de: Im Dezember 2026 verglichen Claude und zwei KI-Leser die gesamte Transkription Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
   translation:
   - l-claude
   - l-auto-check
   - s-claude
+
+# Where the source can be seen online (the editor's links, 2026-12-02).
+online:
+- url: https://archive.spk-berlin.de/actaproweb/document/Vz_3ebaeab5-ed62-4210-ae98-db094e02da60
+  label: Archivdatenbank GStA PK

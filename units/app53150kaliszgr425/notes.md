@@ -63,3 +63,14 @@ The summary was written in German from the Polish and Latin and translated into 
 ## The Latin audit (2026-11-27)
 
 Read by a Sonnet led reader on the original scans. Nothing was proved against the transcription: the reader's findings were "unsure" readings of abbreviation strokes and of names, struck words rightly left out, and (Kalisz Gr.425) one Polish word, "kładamy" for "kłodamy", kept for the later Polish audit. The text stands as it was. The findings are in review/latin_audit/app53150kaliszgr425/reader_a.json (not committed).
+
+## The scan check of 2026-12-01 (docs/SCAN_CHECK_PLAN.md, group 1)
+
+The body of the adjournment, not compared before, was read against the scans by Claude and two Sonnet
+readers: "Miesiąca", "Uczynioney", "kładamy" corrected; otherwise the transcription stands. Left with the
+editor (to-do t955): "Limituiemy" (two readers see Limiduiemy). The signatures' "manu propria" is the
+expansion of "mppria", for the Latin audit.
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+The editor confirmed "Limituiemy".

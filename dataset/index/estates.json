@@ -2,7 +2,7 @@
  {
   "entity": "trabczyn",
   "display": "Trąbczyn",
-  "count": 304,
+  "count": 307,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -114,6 +114,9 @@
    "app5321pyzdrygr115-1",
    "app5321pyzdrygr75-1",
    "app536017-1",
+   "app536017-2",
+   "app536017-3",
+   "app536017-4",
    "app536036-1",
    "app536036-2",
    "app536040-1",
@@ -510,7 +513,7 @@
  {
   "entity": "lukomia",
   "display": "Łukomia",
-  "count": 81,
+  "count": 82,
   "documents": [
    "app53150kaliszgr414-1",
    "app53150kaliszgr424-1",
@@ -586,6 +589,7 @@
    "app53170koningr153-1",
    "app53170koningr153-2",
    "app536017-1",
+   "app536017-2",
    "app536036-1",
    "app536036-2",
    "app536040-1",
@@ -1001,9 +1005,11 @@
  {
   "entity": "szetlewek",
   "display": "Szetlewek",
-  "count": 31,
+  "count": 33,
   "documents": [
    "app534062-1",
+   "app536017-3",
+   "app536017-4",
    "ihagrrep7cnr3570-1",
    "iiihamdaiiinr12765-15",
    "iiihamdaiiinr12765-16",

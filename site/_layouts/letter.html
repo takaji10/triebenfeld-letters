@@ -83,15 +83,10 @@ layout: default
       {%- if page.citation %}<span class="citation">{% if page.citation_url %}<a href="{{ page.citation_url }}" rel="noopener">{% endif %}<span data-en="{{ page.citation | escape }}" data-de="{{ page.citation_de | escape }}">{% if lang == 'de' %}{{ page.citation_de }}{% else %}{{ page.citation }}{% endif %}</span>{% if page.citation_url %}</a>{% endif %}</span>{% endif -%}
     </p>
     {%- endif %}
-    {%- if page.relations %}
-    <ul class="relations">
-      {%- for rel in page.relations %}
-      {%- assign relkey = 'rel_' | append: rel.kind -%}
-      <li class="rel"><span data-i18n="{{ relkey }}">{{ t[relkey] | default: rel.kind }}</span>
-        <a href="{{ rel.target_url | relative_url }}"><span data-i18n="document">{{ t.document }}</span> {{ rel.target }}</a>
-        {%- comment -%} rel.note is the evidence for the link, kept in the holding's rulings.yml for the editor; not shown (editor, 2026-10-03). {%- endcomment -%}</li>
-      {%- endfor %}
-    </ul>
+    {%- comment -%} How the document is dated, where the date is not its own (from the old
+      "About this document" panel, 2026-12-01). {%- endcomment -%}
+    {%- if page.date_basis and page.date_basis != '' %}
+    <p class="date-note" data-en="{{ page.date_basis | escape }}" data-de="{{ page.date_basis_de | escape }}">{{ page.date_basis }}</p>
     {%- endif %}
     {% if page.sender or page.recipient %}
       <p class="correspondents">
@@ -164,100 +159,28 @@ layout: default
     {%- endif %}
 
     {%- comment -%}
-      About this document (folded, 2026-10-29): where it is held, how it was
-      dated when the date is not its own, the literature that cites it, its
-      duplicate or its parent. The number of the document is in the heading
-      above; the count of uncertain readings and the like stay in the data.
+      Related documents (the editor, 2026-12-01): every link from this document
+      to another part of the site, one entry a link, the link first and then
+      why. Always closed when the page opens. The entries are
+      site.data.related (pipeline/build/related_site.py); a document with none
+      shows nothing.
     {%- endcomment %}
-    {% assign u = site.data.units | where: "slug", page.unit | first %}
-    {% assign dated_by_us = false %}
-    {% if page.date_source == 'supplied' or page.date_source == 'inferred' %}{% assign dated_by_us = true %}{% endif %}
-    <details class="meta">
-    <summary data-i18n="about_doc">{{ t.about_doc }}</summary>
-    <dl>
-      {% if u %}
-      <div class="m-item"><dt data-i18n="f_unit">{{ t.f_unit }}</dt>
-      <dd>
-        <a data-i18n-href-unit="1"
-           data-href-en="{{ '/sources/' | append: page.unit | append: '/' | relative_url }}"
-           data-href-de="{{ '/de/quellen/' | append: page.unit | append: '/' | relative_url }}"
-           href="{% if lang == 'de' %}{{ '/de/quellen/' | append: page.unit | append: '/' | relative_url }}{% else %}{{ '/sources/' | append: page.unit | append: '/' | relative_url }}{% endif %}">{{ u.ref }}</a>
-        <br><span class="muted">{{ u.archive }}</span>
-      </dd></div>
-      {% endif %}
-      {% if page.n_pages > 0 and page.citation == nil %}
-      <div class="m-item"><dt data-i18n="extent">{{ t.extent }}</dt>
-      <dd>{{ page.n_pages }} {% if page.n_pages == 1 %}<span data-i18n="manuscript_page">{{ t.manuscript_page }}</span>{% else %}<span data-i18n="manuscript_pages">{{ t.manuscript_pages }}</span>{% endif %}</dd></div>
-      {% endif %}
-      {% if dated_by_us or page.date_basis != '' and page.date_basis %}
-      <div class="m-item"><dt data-i18n="date">{{ t.date }}</dt>
-      <dd>
-        <span data-en="{{ page.date_source_label | escape }}" data-de="{{ page.date_source_label_de | escape }}">{{ page.date_source_label }}</span>
-        {% if page.date_basis and page.date_basis != '' %}<br><span class="muted" data-en="{{ page.date_basis | escape }}" data-de="{{ page.date_basis_de | escape }}">{{ page.date_basis }}</span>{% endif %}
-      </dd></div>
-      {% endif %}
-
-      {%- comment -%} Passages of the literature tied to this document by hand
-        (literature/links.yml, made into site.data.literature_links by
-        pipeline/literature/literature_site.py): the sentence saying why, then
-        the passages by work. {%- endcomment %}
-      {% assign lit_links = site.data.literature_links[page.uid] %}
-      {% if lit_links %}
-      <div class="m-item"><dt data-i18n="lit_in_literature">{{ t.lit_in_literature }}</dt>
-      <dd class="lit-doclinks">
-        {% for ln in lit_links %}
-        <p><span data-en="{{ ln.en | escape }}" data-de="{{ ln.de | escape }}">{% if lang == 'de' %}{{ ln.de }}{% else %}{{ ln.en }}{% endif %}</span></p>
-        {% for w in ln.works %}
-        {% assign lit_en = '/literature/' | append: w.work | append: '/' | relative_url %}
-        {% assign lit_de = '/de/literatur/' | append: w.work | append: '/' | relative_url %}
-        <p class="lit-doclinks-pages"><a data-href-en="{{ lit_en }}" data-href-de="{{ lit_de }}" href="{% if lang == 'de' %}{{ lit_de }}{% else %}{{ lit_en }}{% endif %}">{{ w.cite }}</a>:
-          {% for pg in w.pages %}<a data-href-en="{{ lit_en }}#p-{{ pg.key }}" data-href-de="{{ lit_de }}#p-{{ pg.key }}" href="{% if lang == 'de' %}{{ lit_de }}{% else %}{{ lit_en }}{% endif %}#p-{{ pg.key }}"><span data-en="{{ pg.en | escape }}" data-de="{{ pg.de | escape }}">{% if lang == 'de' %}{{ pg.de }}{% else %}{{ pg.en }}{% endif %}</span></a>{% endfor %}
-        </p>
-        {% endfor %}
-        {% endfor %}
-      </dd></div>
-      {% endif %}
-
-      {%- comment -%} The documents of other holdings this one belongs with
-        (reference/connections.yml, made into site.data.connections by
-        pipeline/build/connections_site.py): this document's own note, then
-        the other documents of each connection. {%- endcomment %}
-      {% assign conns = site.data.connections[page.uid] %}
-      {% if conns %}
-      <div class="m-item"><dt data-i18n="doc_related">{{ t.doc_related }}</dt>
-      <dd class="lit-doclinks">
-        {% for cn in conns %}
-        <p><span data-en="{{ cn.en | escape }}" data-de="{{ cn.de | escape }}">{% if lang == 'de' %}{{ cn.de }}{% else %}{{ cn.en }}{% endif %}</span></p>
-        <p class="lit-doclinks-pages">{% for o in cn.others %}<a href="{{ o.permalink | relative_url }}" data-en="{{ o.label_en | escape }}" data-de="{{ o.label_de | escape }}">{% if lang == 'de' %}{{ o.label_de }}{% else %}{{ o.label_en }}{% endif %}</a> {% endfor %}</p>
-        {% endfor %}
-      </dd></div>
-      {% endif %}
-
-      {% if page.duplicate_of %}
-      <div class="m-item"><dt data-i18n="duplicate">{{ t.duplicate }}</dt>
-      <dd>The same document as <a href="{{ page.duplicate_of_url | relative_url }}">letter {{ page.duplicate_of }}</a>.</dd></div>
-      {% endif %}
-      {% if page.parent_letter %}
-      <div class="m-item"><dt data-i18n="part_of">{{ t.part_of }}</dt>
-      <dd>
-        {% assign parent_page = site.letters | where: "letter_id", page.parent_letter | first %}
-        {% if parent_page %}
-          <a href="{{ parent_page.url | relative_url }}">Letter {{ page.parent_letter }}</a>
-        {% else %}
-          Archival number {{ page.parent_letter }}.
-        {% endif %}
-        {% assign siblings = site.letters | where: "parent_letter", page.parent_letter | sort: "letter_id" %}
-        {% if siblings.size > 1 %}
-          <span class="taglist" style="margin-top:.3rem">
-          {% for s in siblings %}
-            {% if s.letter_id == page.letter_id %}<b>{{ s.letter_id }}</b>{% else %}<a href="{{ s.url | relative_url }}">{{ s.letter_id }}</a>{% endif %}
-          {% endfor %}
-          </span>
-        {% endif %}
-      </dd></div>
-      {% endif %}
-    </dl>
+    {% assign related = site.data.related[page.uid] %}
+    {%- if related %}
+    <section class="related-docs">
+    <h2 data-i18n="related_h">{{ t.related_h }}</h2>
+    <details>
+    <summary><span data-i18n="related_show">{{ t.related_show }}</span> ({{ related.size }})</summary>
+    <ul>
+      {%- for e in related %}
+      <li class="rd-{{ e.kind }}">
+        {%- for l in e.links %}<a{% if l.url_de %} data-href-en="{{ l.url | relative_url }}" data-href-de="{{ l.url_de | relative_url }}"{% endif %} href="{{ l.url | relative_url }}" data-en="{{ l.en | escape }}" data-de="{{ l.de | escape }}">{{ l.en }}</a>{% unless forloop.last %}, {% endunless %}{% endfor -%}
+        <span class="rd-why" data-en="{{ e.en | escape }}" data-de="{{ e.de | escape }}">{{ e.en }}</span></li>
+      {%- endfor %}
+    </ul>
     </details>
+    </section>
+    {%- endif %}
   </header>
 
   {% if page.is_missing %}

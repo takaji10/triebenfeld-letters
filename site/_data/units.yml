@@ -14,8 +14,7 @@
   listed_in: null
   types: [church-records]
   languages: [pl, la]
-  online_url: ""
-  online_label: ""
+  online_links: []
   description_de: ""
   repository: "adwl-wloclawek"
   era: "prusimski-boundary"
@@ -40,8 +39,7 @@
   listed_in: null
   types: [registers-tables]
   languages: [de, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "agad-warszawa"
   era: "hohenlohe"
@@ -66,8 +64,7 @@
   listed_in: null
   types: [government-files]
   languages: [pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734843", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "restitution"
@@ -92,8 +89,7 @@
   listed_in: null
   types: [government-files]
   languages: [pl, fr]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "restitution"
@@ -118,8 +114,7 @@
   listed_in: null
   types: [court-records, government-files]
   languages: [fr]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17736538", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "restitution"
@@ -144,8 +139,7 @@
   listed_in: null
   types: [church-records]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "wlodzimierz"
@@ -170,8 +164,7 @@
   listed_in: null
   types: [government-files, registers-tables]
   languages: [pl, ru]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29823613", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "apl-lodz"
   era: "wlodzimierz"
@@ -196,8 +189,7 @@
   listed_in: null
   types: [registers-tables]
   languages: [ru]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "apl-lodz"
   era: "wlodzimierz"
@@ -222,8 +214,7 @@
   listed_in: null
   types: [charters-privileges]
   languages: [la, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "medieval"
@@ -248,8 +239,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981789", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -274,8 +264,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981800", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -300,8 +289,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl, la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981801", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -326,8 +314,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982197", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -352,8 +339,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982198", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy115-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -378,8 +364,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982199", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy116-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -404,8 +389,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982200", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy117-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -430,8 +414,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982201", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy118-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -456,8 +439,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982202", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy119-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -482,8 +464,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982204", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy120-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -508,8 +489,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982205", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy121-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -525,17 +505,16 @@
   title: "An inspection of the Trąbczyn estate made on 9 July 1754 for the widow Katarzyna Prusimska, as the court messenger reported it to the municipal court at Konin three days later: the buildings of the manor farm one by one, the Olęder settlers of Nowa Wieś, a count of the peasants who owed labour in four villages, and two noblemen's statement that the best timber of the estate's woods had been felled."
   description: "One entry on leaves 121 to 123 of a book of the municipal court of Konin for 1754 (\"Relationes-oblatae\"), in Polish with a Latin record at the end. On 12 July 1754 the court messenger Bartłomiej Szeptycki of Trąbczyn reported that on Tuesday 9 July, at the request of Katarzyna Prusimska, born Rozdrażewska, widow of Paweł Prusimski, the King's chamberlain and heir of Trąbczyn, who held her dower and a life interest in his estates, he had inspected Trąbczyn and then the villages of Osiny, Łazy, Nowa Wieś, the Olęder settlement and the glassworks, and the woods. The inspection is entered in Polish: the manor buildings one by one with their state, the distillery and malthouse with their gear, the fifteen Olęder plots at Nowa Wieś, a count of the labour-owing people by village and class, and a statement signed by two noblemen on the felling of the best pine and oak. The house-by-house description of the villages in the middle of the entry is not transcribed."
   title_de: "Eine Besichtigung des Gutes Trąbczyn vom 9. Juli 1754 für die Witwe Katarzyna Prusimska, so wie der Gerichtsbote sie drei Tage später dem Burggericht in Konin meldete: die Gebäude des Gutshofs eines nach dem anderen, die Olęder-Siedler von Nowa Wieś, eine Zählung der dienstpflichtigen Bauern in vier Dörfern und die Erklärung zweier Adliger, dass das beste Holz der Gutswälder gefällt sei."
-  card_title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1754"
-  card_title_de: "Burggericht Konin: Relationes-oblatae [protocollon] 1754"
+  card_title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1754-1755"
+  card_title_de: "Burggericht Konin: Relationes-oblatae [protocollon] 1754-1755"
   full_title: null
   full_title_de: null
-  original_title: "Relationes-oblatae [protocollon] 1754"
+  original_title: "Relationes-oblatae [protocollon] 1754-1755"
   original_title_card: null
   listed_in: null
   types: [court-records]
   languages: [pl, la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982221", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -560,8 +539,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228"
-  online_label: "Szukaj w Archiwach"
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -586,8 +564,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl, la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982231", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -612,8 +589,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982237"
-  online_label: "Szukaj w Archiwach"
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982237", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -638,8 +614,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982240", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -664,8 +639,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/983002", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -690,8 +664,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/984641", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -716,8 +689,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/984716", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -742,8 +714,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/980058"
-  online_label: "Szukaj w Archiwach"
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/980058", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -756,9 +727,9 @@
 - slug: "app536017"
   ref: "53/6/0/-/17"
   archive: "Archiwum Państwowe w Poznaniu (APP)"
-  title: "An entry of the land court at Konin of 1589, the earliest record of the quarrel between Trąbczyn and Łukom: Albertus Trąmpczyński Otha sues Thomas Łukomski for building a pond at Łukom that flooded the woods, pastures and meadows of Trąbczyn, Nowa Wieś and Osiny, and the court orders an inspection on the ground within six weeks, with one of its messengers, at Łukomski's cost."
-  description: "One entry on leaves 27 and 27 verso of a book of the land court at Konin for 1589, in Latin with a sentence of Polish. Its heading says that Łukomski is to carry out an inspection. Albertus Trąmpczyński Otha, plaintiff, has cited Thomas Łukomski a second time, after a first default: Łukomski, with neighbours against whom the plaintiff keeps his claim, has this year built a pond in the estate of the village of Łukom, and by holding back too much water has flooded a great quantity of woodland, pine forest, barren pasture and meadow in the plaintiff's estates of Trąbczyn, Nowa Wieś and Osiny, killing oak, beech and ash fit for building and for bee-trees. The plaintiff puts the harm at ten thousand Hungarian florins and as much again. The court, at the defendant's request, orders an inspection on the ground, and adds one of its messengers, whom the defendant is to choose and pay, to see where and on whose ground the wrong was done and whether it was done. The defendant must carry it out within six weeks; both parties must attend; at the next court terms at Konin they have a final term to hear the outcome."
-  title_de: "Ein Eintrag des Landgerichts in Konin von 1589, das früheste Zeugnis des Streits zwischen Trąbczyn und Łukom: Albertus Trąmpczyński Otha verklagt Thomas Łukomski, weil dieser bei Łukom einen Teich angelegt habe, der Wälder, Weiden und Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmte, und das Gericht ordnet binnen sechs Wochen eine Besichtigung im Gelände mit einem seiner Boten an, auf Kosten Łukomskis."
+  title: "Four entries of the land court at Konin of 1589, the earliest record of the quarrel between Trąbczyn and Łukom: Albertus Trąmpczyński Otha sues Thomas and Stanislaus Łukomski for building a pond at Łukom that flooded the woods, pastures and meadows of Trąbczyn, Nowa Wieś and Osiny, and is himself sued by the brothers Nicolaus and Joannes Trąmpczyński over a pond by Szetlewek and the manor farm of Drzezgi; the court orders each time an inspection on the ground."
+  description: "Four entries on leaves 27 to 29 of a book (documents 2 to 4: the same suit against Stanislaus Łukomski, and two of the brothers Nicolaus and Joannes Trąmpczyński against Albertus, over a common pond by Szetlewek and the manor farm of Drzezgi). Document 1: an entry on leaves 27 and 27 verso of a book of the land court at Konin for 1589, in Latin with a sentence of Polish. Its heading says that Łukomski is to carry out an inspection. Albertus Trąmpczyński Otha, plaintiff, has cited Thomas Łukomski a second time, after a first default: Łukomski, with neighbours against whom the plaintiff keeps his claim, has this year built a pond in the estate of the village of Łukom, and by holding back too much water has flooded a great quantity of woodland, pine forest, barren pasture and meadow in the plaintiff's estates of Trąbczyn, Nowa Wieś and Osiny, killing oak, beech and ash fit for building and for bee-trees. The plaintiff puts the harm at ten thousand Hungarian florins and as much again. The court, at the defendant's request, orders an inspection on the ground, and adds one of its messengers, whom the defendant is to choose and pay, to see where and on whose ground the wrong was done and whether it was done. The defendant must carry it out within six weeks; both parties must attend; at the next court terms at Konin they have a final term to hear the outcome."
+  title_de: "Vier Einträge des Landgerichts in Konin von 1589, das früheste Zeugnis des Streits zwischen Trąbczyn und Łukom: Albertus Trąmpczyński Otha verklagt Thomas und Stanislaus Łukomski, weil sie bei Łukom einen Teich angelegt hätten, der Wälder, Weiden und Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmte, und wird selbst von den Brüdern Nicolaus und Joannes Trąmpczyński wegen eines Teichs bei Szetlewek und des Vorwerks Drzezgi verklagt; das Gericht ordnet jedes Mal eine Besichtigung im Gelände an."
   card_title: "Konin Land Court: Inscriptiones, relationes, decreta [inducta] 1589"
   card_title_de: "Landgericht Konin: Inscriptiones, relationes, decreta [inducta] 1589"
   full_title: null
@@ -768,13 +739,12 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980150", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
-  count: 1
-  pages: 2
+  count: 4
+  pages: 8
   first: "1589-06-12"
   last: "1589-06-12"
   span: "1589"
@@ -794,8 +764,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980171", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -820,8 +789,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980176", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -846,8 +814,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980181", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -872,8 +839,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980182", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -898,8 +864,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980183", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -924,8 +889,7 @@
   listed_in: null
   types: [registers-tables]
   languages: [pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985285", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -950,8 +914,7 @@
   listed_in: null
   types: [deeds-contracts, court-records]
   languages: [de, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "hohenlohe"
@@ -976,8 +939,7 @@
   listed_in: null
   types: [researchers-papers]
   languages: [de, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "twentieth-century"
@@ -1002,8 +964,7 @@
   listed_in: null
   types: [researchers-papers]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242507", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "twentieth-century"
@@ -1028,8 +989,7 @@
   listed_in: null
   types: [researchers-papers]
   languages: [ru, de, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242560", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "twentieth-century"
@@ -1042,9 +1002,9 @@
 - slug: "app539680782"
   ref: "53/968/0/-/782"
   archive: "Archiwum Państwowe w Poznaniu (APP)"
-  title: "The contract of 14 March 1820 by which the village board of the Olęder colony on the Trąbczyn estate engaged a teacher, Samuel Adolph: his taking over the village school, the dwelling, land and grain the community gives him, and his fees for teaching the children, for confirmations and for funerals."
-  description: "One photographed document of two pages: the contract of 14 March 1820 between the village board of the Olęder colony on the Trąbczyn estate and Samuel Adolph, the school teacher engaged for the village school, written in German. The board - the Schulze Johann George Lindner, the Beisitzer Christoph Rimpel and the Gerichten Samuel Gellert - engages the teacher to take over the village school, having tried him; ten numbered terms follow: free dwelling; three Morgen of land with some meadow, which he may use without payment and which the community tills for him; five Viertel of grain and a half Viertel of seed, which he must carry at his going; school money of 3 gr. for a child learning from the a b c to reading and 6 gr. for writing and reckoning; a present of 1 St. from every child that is confirmed; item 7 stands with its number and nothing after it; fees of 7 Böhm 3 gr. for the burial of an old corpse and 1 St. for a child; at the high feasts of Christmas, Easter and Whitsun an Opfertorium of 6 gl. from every Wirt; and the New Year's rounds, 6 gr. at New Year and 3 gr. on Green Thursday. The teacher binds himself to continue his office, the Sunday school and the children's teaching for one year, and the board binds itself to keep its side of the contract."
-  title_de: "Der Kontrakt vom 14. März 1820 zwischen der Gemeinde der Olęder-Kolonie auf dem Gut Trąbczyn und dem Schul Lehrer Samuel Adolph: seine Übernahme der Dorfschule, Wohnung, Land und Korn, die ihm die Gemeinde gibt, und seine Gebühren für den Unterricht der Kinder, die Einsegnungen und die Begräbnisse."
+  title: "The contract of 14 March 1820 by which the village board of the Olęder colony on the Trąbczyn estate engaged a teacher, Samuel Adolph: his taking over the village school, the dwelling, land and grain the community gives him, and his fees for teaching the children, for confirmations and for funerals. The text is a later copy."
+  description: "One photographed document of two pages, a later copy: the contract of 14 March 1820 between the village board of the Olęder colony on the Trąbczyn estate and Samuel Adolph, the school teacher engaged for the village school, written in German. The board - the Schulze Johann George Lindner, the Beisitzer Christoph Rimpel and the Gerichten Samuel Gellert - engages the teacher to take over the village school, having tried him; nine terms follow, numbered 1 to 10 without a 7: free dwelling; three Morgen of land with some meadow, which he may use without payment and which the community tills for him; five Viertel of grain and a half Viertel of seed, which he must leave when he goes; school money of 3 gr. for a child learning from the a b c to reading and 6 gr. for writing and reckoning; a present of 1 fl. from every child that is confirmed; fees of 7 Böhm 3 gr. for the burial of an old corpse and 1 fl. for a child; at the high feasts of Christmas, Easter and Whitsun an Opfertorium of 6 gl. from every Wirt; and the New Year's rounds, 6 gr. at New Year and 3 gr. on Green Thursday. The teacher binds himself to continue his office, the Sunday school and the children's teaching for one year, and the board binds itself to keep its side of the contract."
+  title_de: "Der Kontrakt vom 14. März 1820 zwischen der Gemeinde der Olęder-Kolonie auf dem Gut Trąbczyn und dem Schul Lehrer Samuel Adolph: seine Übernahme der Dorfschule, Wohnung, Land und Korn, die ihm die Gemeinde gibt, und seine Gebühren für den Unterricht der Kinder, die Einsegnungen und die Begräbnisse. Der Text ist eine spätere Abschrift."
   card_title: "Agreement concluded between the teacher Samuel Adolph 1820"
   card_title_de: "Vertrag, abgeschlossen zwischen dem Lehrer Samuel Adolph 1820"
   full_title: null
@@ -1054,8 +1014,7 @@
   listed_in: null
   types: [deeds-contracts]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242633", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "restitution"
@@ -1080,8 +1039,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242634", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "wlodzimierz"
@@ -1106,8 +1064,7 @@
   listed_in: null
   types: [deeds-contracts]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242655", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "hohenlohe"
@@ -1132,8 +1089,7 @@
   listed_in: null
   types: [government-files, correspondence]
   languages: [fr, de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_2ef1b1b3-623f-4825-84b8-cb9500f59b75", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1158,8 +1114,7 @@
   listed_in: null
   types: [government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_71ff7085-e500-4ca6-bc4e-533eae21cd2b", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1184,8 +1139,7 @@
   listed_in: null
   types: [government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_6100e97d-e91f-4a73-ac70-1d5fcce11243", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1210,8 +1164,7 @@
   listed_in: null
   types: [deeds-contracts, government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_26288940-f114-4863-b720-d115428271a3", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1236,8 +1189,7 @@
   listed_in: null
   types: [government-files, deeds-contracts]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_bf4ed57a-c927-41b6-8eb9-41e3abbec398", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1262,8 +1214,7 @@
   listed_in: null
   types: [government-files]
   languages: [de, fr]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_0824cad2-558c-42ef-94fc-9f178f641d98", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1288,8 +1239,7 @@
   listed_in: null
   types: [government-files]
   languages: [de, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_a513f8da-104e-48a0-9755-fb253e039118", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1314,8 +1264,7 @@
   listed_in: null
   types: [deeds-contracts, government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_40b09488-2454-48c7-9cae-2bc1d54dba0a", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1340,8 +1289,7 @@
   listed_in: null
   types: [government-files, correspondence]
   languages: [fr, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_1d1a3601-1edc-403e-8cfe-575d94d6f4b7", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "restitution"
@@ -1366,8 +1314,7 @@
   listed_in: null
   types: [government-files, correspondence]
   languages: [fr, pl, de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_c3f1f88b-f8fe-40ba-b645-710d00ddf5a0", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "restitution"
@@ -1392,8 +1339,7 @@
   listed_in: null
   types: [government-files]
   languages: [de, fr]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_3ebaeab5-ed62-4210-ae98-db094e02da60", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1418,8 +1364,7 @@
   listed_in: "literature"
   types: []
   languages: [la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://www.wbc.poznan.pl/dlibra/publication/12458/edition/20061", label: "Wielkopolska Biblioteka Cyfrowa, T. 1", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12462/edition/20067", label: "Wielkopolska Biblioteka Cyfrowa, T. 2", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12472/edition/20085", label: "Wielkopolska Biblioteka Cyfrowa, T. 3", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12498/edition/20103", label: "Wielkopolska Biblioteka Cyfrowa, T. 5", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12507/edition/20109", label: "Wielkopolska Biblioteka Cyfrowa, T. 6", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12514/edition/20111", label: "Wielkopolska Biblioteka Cyfrowa, T. 7", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12517/edition/20117", label: "Wielkopolska Biblioteka Cyfrowa, T. 10", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12518/edition/20119", label: "Wielkopolska Biblioteka Cyfrowa, T. 11", scans: true}]
   description_de: ""
   repository: "bkpan-kornik"
   era: "medieval"
@@ -1444,8 +1389,7 @@
   listed_in: null
   types: [deeds-contracts, government-files]
   languages: [de, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-567105", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1470,8 +1414,7 @@
   listed_in: null
   types: [deeds-contracts]
   languages: [de, pl, la]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-567106", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1496,8 +1439,7 @@
   listed_in: null
   types: [correspondence]
   languages: [de, fr, pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-291580", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1522,8 +1464,7 @@
   listed_in: null
   types: [charters-privileges]
   languages: [de]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-165181", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1548,8 +1489,7 @@
   listed_in: null
   types: [correspondence]
   languages: [pl]
-  online_url: ""
-  online_label: ""
+  online_links: [{url: "https://omnis-zno.primo.exlibrisgroup.com/permalink/48OMNIS_ZNO/2tq6d6/alma991003814907207663", label: "Omnis (Ossolineum)", scans: false}]
   description_de: ""
   repository: "ossolineum-wroclaw"
   era: "insurgency"

@@ -28,3 +28,48 @@ changes:
   what: 'Document 19, page 0027_a2: the date moved from between the closing''s salutation and the rest of the closing to after the signature (the editor, 2026-11-23: the date goes after the signature). No word changed.'
   was: 'Ew: Durchlaucht / Sommerfeld / d. 26ten April 1816. / unterthänigst / die verwitwete Oberstin / von Brehmer.'
   now: 'Ew: Durchlaucht / unterthänigst / die verwitwete Oberstin / von Brehmer. / Sommerfeld / d. 26ten April 1816.'
+- importance: significant
+  new: '2026-12-01'
+  what: 'Document 10, page 0018_a2: Stägemann''s note of 13 April 1816 in the margin, read again on the scan (the editor''s yes, t952). Triebenfeld took an interest in Kolno and Kamionna only out of pity for Leixner; the Main Bank, as holder of the mortgages, will raise the matter; the ministry is to intercede with the Russian court over Trąbczyn, and the papers go to Jordan again. The note is dated at Berlin. The first line has Kähmen, not Kaemen.'
+  was: 'sich sein Mandatoris, der verstorben / v Triebenfeld, und aus Mitleid für / Leixner, der inzwischen auch verstorben ist, / intereßirt zu haben. Diese Angelegenheit / wird jetzt durch die HauptAmt, als Inselung / der durch intalulirten Capitulien, be¬ / sonders zu Sprache gebracht werden, und / kommt just mir daruf an: / daß sich das könig Miniſtrium der / auswärtigen Angelegenheiten für vielen Fürsten zu Hohenlohe / wegen der Trąbczyner Güter kein zusch[?]. Meisten[?]. Hofe werden / daher diese Sache dem Hn Gericht Jordan widerum erfolgen bey 13 April St[ä]g[emann].'
+  now: 'sich sein Mandatarius, der verstorbene / v Triebenfeld, nur aus Mitleid für den p / Leixner, der inzwischen auch verstorben ist, / intereßirt zu haben. Diese Angelegenheit / wird jetzt durch die Hauptbank, als Inhaberin / der darauf intabulirten Capitalien, be¬ / sonders zur Sprache gebracht werden, und es / kommt jetzt nur darauf an: / daß sich das Königl Ministerium der / auswärtigen Angelegenheiten für den H Fürsten zu Hohenlohe / wegen der Trąbczynschen Güter beim Rußisch. Kaiserl. Hofe verwende / daher diese Sache dem H GStR Jordan widerum vorzulegen Bln 13 April St[ä]g[emann].'
+- importance: significant
+  new: '2026-12-02'
+  what: 'Page 0012_a2, Hardenberg''s draft to the Prince of 6 June 1815: the draft read on the scan. The Minister of State who passed on the Prince''s letter of 12 April is named (Baron vom Stein); the rest of the draft is now readable German.'
+  was: Ihrer geringsten Schreibes ... bisher ich mich zugleich, Sie zu bemüchtigen, daß mir der H. Sta-ts[?] v Min[?] Ihr an ihn gerichtetes Schreiben von < April ... gegenmüßigen Verzichtnißen ... Vorhaus für Ew durchl. wird es nur eine ...
+  now: Ihres geneigtesten[?] Schreibens ... beeile ich mich zugleich, Sie zu benachrichtigen, daß mir der H. St. M. Frhr. v. Stein Ihr an ihn gerichtetes Schreiben vom 12 April ... gegenwärtigen Verhältnißen ... Verehrung für Ew. Durchl. wird es mir eine ...
+- importance: significant
+  new: '2026-12-02'
+  what: 'Page 0010_a2, the draft reply to the Prince of May 1815: a clause the transcription had skipped. Hardenberg urges the Prince to wait.'
+  was: sur les terres de Kaemen et de Trąbczyn, pour les faire valoir
+  now: sur les terres de Kaemen et de Trąbczyn, mais je l'engage à attendre, pour les faire valoir
+- importance: fact
+  new: '2026-12-02'
+  what: 'Page 0006_a2, the draft to Triebenfeld of 17 March 1815: Leixner is the bank''s cashier (Rendant); his fault brought him into investigation and arrest (Verhaft); he lent on the asset its full value out of the bank''s cash.'
+  was: Was den Bedeuten der ... und den Vorzug gebracht ... mit den vollen Werth[?] und den bauen Beständen der Buch[?] noch zu mir Zeit beleihen hat
+  now: Was den Rendanten der ... und den Verhaft gebracht ... mit dem vollen Werthe und den baaren Beständen der Bank zu einer Zeit beliehen hat
+- importance: fact
+  new: '2026-12-02'
+  what: 'Page 0027_a1, the widow von Brehmer''s petition: the Governing Commission''s decision was dated at Dresden; the Prince held the mortgage (im Besitz der Hypotheque).'
+  was: Herr Fürst un- / besitz von Hypotheque ... d. d. Beschr. den 21. July
+  now: Herr Fürst im / besitz der Hypotheque ... d. d. Dresden den 21. July
+- importance: fact
+  new: '2026-12-02'
+  what: 'Page 0032_a2: the receiving office''s number is 6360, the same as on the reply of 10 August 1816.'
+  was: No 360. B.
+  now: No 6360. B.
+- importance: wording
+  new: '2026-12-02'
+  what: 'The rest of the file read on the scans (December 2026): about a hundred further words, struck words left out (laut, nicht, sich, ergebensten, wor-den) and words above the line put in (zur Kenntniß, auf); the list is in transcription_decisions.csv and the holding''s notes.'
+  was: jetzt im Wort / Ewohnfrau / Beständigung in / Caier[?] / Ingenähmen[?] / B. 18. Juny / Sobolowski / ...
+  now: 'jetzt im Werk / Ew Hochwohlgeb. / Befriedigung nach / Cour: / Zugewähren / B. 15. Juny / Sobolewski / ...'
+- importance: wording
+  new: '2026-12-02'
+  what: The editor's readings on the spot sheet.
+  was: auch in hiesige Ihren / Guth Szettlewek (twice)
+  now: auch hierin[?] Ihren / Guth Szettlebeck (twice)
+- importance: fact
+  new: '2026-12-02'
+  what: 'The registry marks and receipt stamps in the margins added at the editor''s word (about 40 lines): among them the receipt dates of the letters and "cessat." on both fair copies of May 1815, which were not sent.'
+  was: (not transcribed)
+  now: 'C. 558. pr: 31. Dec. 1814. / Warschau. / J 23/11. / Z. 23/11. / ... / cessat. St. / ... / 805.'

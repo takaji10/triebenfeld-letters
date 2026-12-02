@@ -462,3 +462,11 @@ The model translated each letter with its reading notes in front of it. An autom
 ### Open points
 
 About 260 doubtful readings remain marked in the text, most of them names and figures. A small number of abbreviations and names could not be read by the editor on the scans and stand as transcribed.
+
+## The four words of the sweep, settled (2026-12-02, to-do t946)
+
+The editor read the four places on a spot sheet with crops from the archive's scans
+(`review/oe1bu9454/four_words.csv`): letter 39 "nach Königl. reisen" and letter 170 "die Wüsten" stand
+as the editor's transcription had them, against the two readers of 2026-11-22 ("Königs:", "Kisten"); letter
+303 "Dem p Über" is confirmed; letter 21 reads "an die Geuerſter[?] Fürſt", the editor unsure. The English
+follows: "Königl. [as written]", "the [...] go off". `intake/scripts/four_words_2026_12_02.py`.

@@ -1002,15 +1002,25 @@ def main():
             f.write(f'  languages: [{", ".join(lgs)}]\n')
             # Where the source itself is online (unit.yml `online:`, a URL or {url, label}; the
             # editor, 2026-11-27: "include a link to the original source if it was found online").
-            onl = u.get('online') or ''
-            if isinstance(onl, dict):
-                onl_url, onl_label = str(onl.get('url') or ''), str(onl.get('label') or '')
-            else:
-                onl_url, onl_label = str(onl), ''
-            if onl_url and not onl_url.startswith(('http://', 'https://')):
-                raise SystemExit(f'{u.slug}: online: is not a web address: {onl_url!r}')
-            f.write(f'  online_url: {yaml_str(onl_url)}\n')
-            f.write(f'  online_label: {yaml_str(onl_label)}\n')
+            # One place or several (a list, 2026-12-02: the catalogue entry and the scans elsewhere, or
+            # the volumes of a printed edition); each a URL or {url, label, scans}.
+            onl = u.get('online') or []
+            onl = onl if isinstance(onl, list) else [onl]
+            links = []
+            for o in onl:
+                if isinstance(o, dict):
+                    o_url, o_label = str(o.get('url') or ''), str(o.get('label') or '')
+                    # `scans: false`: the address is a catalogue entry, with no images (2026-12-01);
+                    # the page says so.
+                    o_scans = bool(o.get('scans', True))
+                else:
+                    o_url, o_label, o_scans = str(o), '', True
+                if not o_url:
+                    continue
+                if not o_url.startswith(('http://', 'https://')):
+                    raise SystemExit(f'{u.slug}: online: is not a web address: {o_url!r}')
+                links.append('{url: %s, label: %s, scans: %s}' % (yaml_str(o_url), yaml_str(o_label), str(o_scans).lower()))
+            f.write(f'  online_links: [{", ".join(links)}]\n')
             f.write(f'  description_de: {yaml_str((u.get("description_de") or "").strip())}\n')
             f.write(f'  repository: {yaml_str(u.get("repository") or "")}\n')
             f.write(f'  era: {yaml_str(u.get("era") or "")}\n')

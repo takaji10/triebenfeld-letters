@@ -20,9 +20,9 @@
  "place": "Berlin",
  "sender": "Goldbeck",
  "recipient": "Südpreußische Regierung zu Warschau",
- "line_start": 423,
- "line_end": 456,
- "uncertainty_count": 1,
+ "line_start": 426,
+ "line_end": 462,
+ "uncertainty_count": 0,
  "has_damage": 0,
  "rough_transcription": 0,
  "language": "de",
@@ -38,48 +38,52 @@
   "brzyce"
  ],
  "is_missing": 0,
- "n_lines": 32,
+ "n_lines": 35,
  "n_pages": 1,
- "text": "Berlin, den 31. December 1800.\nAn die Süd. Preußische Regierung zu\nWarschau.\nex officio\nFriedrich Wilhelm König p\nUnserm p. Wir haben Euch durch das\nRescript vom 7. d. M. aufgegeben, Euch\nder Abfaßung des Erkenntnißes erster\nInstanz in dem zwischen dem Vormunde\nder Michalina von Prusimska und dem\nHerrn Fürsten von Hohenlohe Ingelfin¬\ngen wegen Vindication der Brzezier\nGüter obwaltenden Processe zu unterzie¬\nhen. Die Posener Regierung hat aber\nangezeigt, daß das Erkenntniß von ihr\nbereits unter dem 9. mithin vor dem Ein¬\ngange der an dieselbe erlassenen Verfügung\nabgefaßt worden, und es kann folglich\ndas obangezogene Rescript keine Anwen¬\ndung finden; wovon Wir Euch hierdurch\nzu Eurer Nachricht Kenntniß geben.\nSind p. Berlin, den 31. December 1800.\nAd mandatum\nG[oldbeck]\nacc. d. 2.\nad rec. d. 3.\nau liegen bey.\nden 5. Januar 1801 zur Post.\nBamuzut[?]\nd. 4\nSchroener\nd. 3. Jan:",
- "text_reading": "Berlin, den 31. December 1800. An die Süd. Preußische Regierung zu Warschau.\n\nex officio Friedrich Wilhelm König p Unserm p. Wir haben Euch durch das Rescript vom 7. d. M. aufgegeben, Euch der Abfaßung des Erkenntnißes erster Instanz in dem zwischen dem Vormunde der Michalina von Prusimska und dem Herrn Fürsten von Hohenlohe Ingelfingen wegen Vindication der Brzezier Güter obwaltenden Processe zu unterziehen. Die Posener Regierung hat aber angezeigt, daß das Erkenntniß von ihr bereits unter dem 9. mithin vor dem Eingange der an dieselbe erlassenen Verfügung abgefaßt worden, und es kann folglich das obangezogene Rescript keine Anwendung finden; wovon Wir Euch hierdurch zu Eurer Nachricht Kenntniß geben. Sind p. Berlin, den 31. December 1800. Ad mandatum\n\nG[oldbeck]\n\nacc. d. 2.\n\nad rec. d. 3.\n\nau liegen bey.\n\nden 5. Januar 1801 zur Post. Bamuzut[?]\n\nd. 4 Schroener\n\nd. 3. Jan:",
+ "text": "d. 18 Juny.\nBerlin, den 31. December 1800.\nAn die Süd. Preußische Regierung zu\nWarschau.\nex officio\nSüd-Pr:\nFriedrich Wilhelm König p\nUnserm p. Wir haben Euch durch das\nRescript vom 7. d. M. aufgegeben, Euch\nder Abfaßung des Erkenntnißes erster\nInstanz in dem zwischen dem Vormunde\nder Michalina von Prusimska und dem\nHerrn Fürsten von Hohenlohe Ingelfin¬\ngen wegen Vindication der Brzezier\nGüter obwaltenden Processe zu unterzie¬\nhen. Die Posener Regierung hat aber\nangezeigt, daß das Erkenntniß von ihr\nbereits unter dem 9. mithin vor dem Ein¬\ngange der an dieselbe erlassenen Verfügung\nabgefaßt worden, und es kann folglich\ndas obangezogene Rescript keine Anwen¬\ndung finden; wovon Wir Euch hierdurch\nzu Eurer Nachricht Kenntniß geben.\nSind p. Berlin, den 31. December 1800.\nAd mandatum\nG[oldbeck]\nacc. d. 2.\nad rec. d. 3.\nau liegen bey.\nden 5. Januar 1801 zur Post.\nBaumgart\nd. 4\nSchroener\nd. 3. Jan:\n22.",
+ "text_reading": "d. 18 Juny. Berlin, den 31. December 1800. An die Süd. Preußische Regierung zu Warschau.\n\nex officio\n\nSüd-Pr: Friedrich Wilhelm König p Unserm p. Wir haben Euch durch das Rescript vom 7. d. M. aufgegeben, Euch der Abfaßung des Erkenntnißes erster Instanz in dem zwischen dem Vormunde der Michalina von Prusimska und dem Herrn Fürsten von Hohenlohe Ingelfingen wegen Vindication der Brzezier Güter obwaltenden Processe zu unterziehen. Die Posener Regierung hat aber angezeigt, daß das Erkenntniß von ihr bereits unter dem 9. mithin vor dem Eingange der an dieselbe erlassenen Verfügung abgefaßt worden, und es kann folglich das obangezogene Rescript keine Anwendung finden; wovon Wir Euch hierdurch zu Eurer Nachricht Kenntniß geben. Sind p. Berlin, den 31. December 1800. Ad mandatum\n\nG[oldbeck]\n\nacc. d. 2.\n\nad rec. d. 3.\n\nau liegen bey.\n\nden 5. Januar 1801 zur Post. Baumgart\n\nd. 4 Schroener\n\nd. 3. Jan:\n\n22.",
  "pages": [
   {
    "page": 1,
    "page_id": "0017_a2",
-   "line_start": 425,
-   "line_end": 456,
-   "n_lines": 32,
-   "diplomatic": "Berlin, den 31. December 1800.\nAn die Süd. Preußische Regierung zu\nWarschau.\nex officio\nFriedrich Wilhelm König p\nUnserm p. Wir haben Euch durch das\nRescript vom 7. d. M. aufgegeben, Euch\nder Abfaßung des Erkenntnißes erster\nInstanz in dem zwischen dem Vormunde\nder Michalina von Prusimska und dem\nHerrn Fürsten von Hohenlohe Ingelfin¬\ngen wegen Vindication der Brzezier\nGüter obwaltenden Processe zu unterzie¬\nhen. Die Posener Regierung hat aber\nangezeigt, daß das Erkenntniß von ihr\nbereits unter dem 9. mithin vor dem Ein¬\ngange der an dieselbe erlassenen Verfügung\nabgefaßt worden, und es kann folglich\ndas obangezogene Rescript keine Anwen¬\ndung finden; wovon Wir Euch hierdurch\nzu Eurer Nachricht Kenntniß geben.\nSind p. Berlin, den 31. December 1800.\nAd mandatum\nG[oldbeck]\nacc. d. 2.\nad rec. d. 3.\nau liegen bey.\nden 5. Januar 1801 zur Post.\nBamuzut[?]\nd. 4\nSchroener\nd. 3. Jan:",
-   "transcription": "Berlin, den 31. December 1800.\nAn die Süd. Preußische Regierung zu\nWarschau.\nex officio\nFriedrich Wilhelm König p\nUnserm p. Wir haben Euch durch das\nRescript vom 7. d. M. aufgegeben, Euch\nder Abfaßung des Erkenntnißes erster\nInstanz in dem zwischen dem Vormunde\nder Michalina von Prusimska und dem\nHerrn Fürsten von Hohenlohe Ingelfin-\ngen wegen Vindication der Brzezier\nGüter obwaltenden Processe zu unterzie-\nhen. Die Posener Regierung hat aber\nangezeigt, daß das Erkenntniß von ihr\nbereits unter dem 9. mithin vor dem Ein-\ngange der an dieselbe erlassenen Verfügung\nabgefaßt worden, und es kann folglich\ndas obangezogene Rescript keine Anwen-\ndung finden; wovon Wir Euch hierdurch\nzu Eurer Nachricht Kenntniß geben.\nSind p. Berlin, den 31. December 1800.\nAd mandatum\nG[oldbeck]\nacc. d. 2.\nad rec. d. 3.\nau liegen bey.\nden 5. Januar 1801 zur Post.\nBamuzut[?]\nd. 4\nSchroener\nd. 3. Jan:",
-   "reading": "Berlin, den 31. December 1800. An die Süd. Preußische Regierung zu Warschau.\n\nex officio Friedrich Wilhelm König p Unserm p. Wir haben Euch durch das Rescript vom 7. d. M. aufgegeben, Euch der Abfaßung des Erkenntnißes erster Instanz in dem zwischen dem Vormunde der Michalina von Prusimska und dem Herrn Fürsten von Hohenlohe Ingelfingen wegen Vindication der Brzezier Güter obwaltenden Processe zu unterziehen. Die Posener Regierung hat aber angezeigt, daß das Erkenntniß von ihr bereits unter dem 9. mithin vor dem Eingange der an dieselbe erlassenen Verfügung abgefaßt worden, und es kann folglich das obangezogene Rescript keine Anwendung finden; wovon Wir Euch hierdurch zu Eurer Nachricht Kenntniß geben. Sind p. Berlin, den 31. December 1800. Ad mandatum\n\nG[oldbeck]\n\nacc. d. 2.\n\nad rec. d. 3.\n\nau liegen bey.\n\nden 5. Januar 1801 zur Post. Bamuzut[?]\n\nd. 4 Schroener\n\nd. 3. Jan:",
+   "line_start": 428,
+   "line_end": 462,
+   "n_lines": 35,
+   "diplomatic": "d. 18 Juny.\nBerlin, den 31. December 1800.\nAn die Süd. Preußische Regierung zu\nWarschau.\nex officio\nSüd-Pr:\nFriedrich Wilhelm König p\nUnserm p. Wir haben Euch durch das\nRescript vom 7. d. M. aufgegeben, Euch\nder Abfaßung des Erkenntnißes erster\nInstanz in dem zwischen dem Vormunde\nder Michalina von Prusimska und dem\nHerrn Fürsten von Hohenlohe Ingelfin¬\ngen wegen Vindication der Brzezier\nGüter obwaltenden Processe zu unterzie¬\nhen. Die Posener Regierung hat aber\nangezeigt, daß das Erkenntniß von ihr\nbereits unter dem 9. mithin vor dem Ein¬\ngange der an dieselbe erlassenen Verfügung\nabgefaßt worden, und es kann folglich\ndas obangezogene Rescript keine Anwen¬\ndung finden; wovon Wir Euch hierdurch\nzu Eurer Nachricht Kenntniß geben.\nSind p. Berlin, den 31. December 1800.\nAd mandatum\nG[oldbeck]\nacc. d. 2.\nad rec. d. 3.\nau liegen bey.\nden 5. Januar 1801 zur Post.\nBaumgart\nd. 4\nSchroener\nd. 3. Jan:\n22.",
+   "transcription": "d. 18 Juny.\nBerlin, den 31. December 1800.\nAn die Süd. Preußische Regierung zu\nWarschau.\nex officio\nSüd-Pr:\nFriedrich Wilhelm König p\nUnserm p. Wir haben Euch durch das\nRescript vom 7. d. M. aufgegeben, Euch\nder Abfaßung des Erkenntnißes erster\nInstanz in dem zwischen dem Vormunde\nder Michalina von Prusimska und dem\nHerrn Fürsten von Hohenlohe Ingelfin-\ngen wegen Vindication der Brzezier\nGüter obwaltenden Processe zu unterzie-\nhen. Die Posener Regierung hat aber\nangezeigt, daß das Erkenntniß von ihr\nbereits unter dem 9. mithin vor dem Ein-\ngange der an dieselbe erlassenen Verfügung\nabgefaßt worden, und es kann folglich\ndas obangezogene Rescript keine Anwen-\ndung finden; wovon Wir Euch hierdurch\nzu Eurer Nachricht Kenntniß geben.\nSind p. Berlin, den 31. December 1800.\nAd mandatum\nG[oldbeck]\nacc. d. 2.\nad rec. d. 3.\nau liegen bey.\nden 5. Januar 1801 zur Post.\nBaumgart\nd. 4\nSchroener\nd. 3. Jan:\n22.",
+   "reading": "d. 18 Juny. Berlin, den 31. December 1800. An die Süd. Preußische Regierung zu Warschau.\n\nex officio\n\nSüd-Pr: Friedrich Wilhelm König p Unserm p. Wir haben Euch durch das Rescript vom 7. d. M. aufgegeben, Euch der Abfaßung des Erkenntnißes erster Instanz in dem zwischen dem Vormunde der Michalina von Prusimska und dem Herrn Fürsten von Hohenlohe Ingelfingen wegen Vindication der Brzezier Güter obwaltenden Processe zu unterziehen. Die Posener Regierung hat aber angezeigt, daß das Erkenntniß von ihr bereits unter dem 9. mithin vor dem Eingange der an dieselbe erlassenen Verfügung abgefaßt worden, und es kann folglich das obangezogene Rescript keine Anwendung finden; wovon Wir Euch hierdurch zu Eurer Nachricht Kenntniß geben. Sind p. Berlin, den 31. December 1800. Ad mandatum\n\nG[oldbeck]\n\nacc. d. 2.\n\nad rec. d. 3.\n\nau liegen bey.\n\nden 5. Januar 1801 zur Post. Baumgart\n\nd. 4 Schroener\n\nd. 3. Jan:\n\n22.",
    "paragraphs": [
-    "Berlin, den 31. December 1800. An die Süd. Preußische Regierung zu Warschau.",
-    "ex officio Friedrich Wilhelm König p Unserm p. Wir haben Euch durch das Rescript vom 7. d. M. aufgegeben, Euch der Abfaßung des Erkenntnißes erster Instanz in dem zwischen dem Vormunde der Michalina von Prusimska und dem Herrn Fürsten von Hohenlohe Ingelfingen wegen Vindication der Brzezier Güter obwaltenden Processe zu unterziehen. Die Posener Regierung hat aber angezeigt, daß das Erkenntniß von ihr bereits unter dem 9. mithin vor dem Eingange der an dieselbe erlassenen Verfügung abgefaßt worden, und es kann folglich das obangezogene Rescript keine Anwendung finden; wovon Wir Euch hierdurch zu Eurer Nachricht Kenntniß geben. Sind p. Berlin, den 31. December 1800. Ad mandatum",
+    "d. 18 Juny. Berlin, den 31. December 1800. An die Süd. Preußische Regierung zu Warschau.",
+    "ex officio",
+    "Süd-Pr: Friedrich Wilhelm König p Unserm p. Wir haben Euch durch das Rescript vom 7. d. M. aufgegeben, Euch der Abfaßung des Erkenntnißes erster Instanz in dem zwischen dem Vormunde der Michalina von Prusimska und dem Herrn Fürsten von Hohenlohe Ingelfingen wegen Vindication der Brzezier Güter obwaltenden Processe zu unterziehen. Die Posener Regierung hat aber angezeigt, daß das Erkenntniß von ihr bereits unter dem 9. mithin vor dem Eingange der an dieselbe erlassenen Verfügung abgefaßt worden, und es kann folglich das obangezogene Rescript keine Anwendung finden; wovon Wir Euch hierdurch zu Eurer Nachricht Kenntniß geben. Sind p. Berlin, den 31. December 1800. Ad mandatum",
     "G[oldbeck]",
     "acc. d. 2.",
     "ad rec. d. 3.",
     "au liegen bey.",
-    "den 5. Januar 1801 zur Post. Bamuzut[?]",
+    "den 5. Januar 1801 zur Post. Baumgart",
     "d. 4 Schroener",
-    "d. 3. Jan:"
+    "d. 3. Jan:",
+    "22."
    ],
    "sideways_lines": [],
    "sideways_paragraphs": [],
    "continues_previous": false,
    "continues_next": false,
    "para_lines": [
-    3,
-    23,
-    24,
+    4,
+    5,
     25,
     26,
     27,
+    28,
     29,
-    31
+    31,
+    33,
+    34
    ],
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
    "doc_line_start": 1,
-   "doc_line_end": 32
+   "doc_line_end": 35
   }
  ],
  "mentions": [
@@ -91,8 +95,8 @@
    "page": 1,
    "page_id": "0017_a2",
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-   "line": 434,
-   "doc_line": 10
+   "line": 439,
+   "doc_line": 12
   },
   {
    "entity": "hohenlohe",
@@ -102,8 +106,8 @@
    "page": 1,
    "page_id": "0017_a2",
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-   "line": 435,
-   "doc_line": 11
+   "line": 440,
+   "doc_line": 13
   },
   {
    "entity": "goldbeck",
@@ -113,8 +117,8 @@
    "page": 1,
    "page_id": "0017_a2",
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-   "line": 448,
-   "doc_line": 24
+   "line": 453,
+   "doc_line": 26
   }
  ],
  "mentions_english": [
@@ -201,8 +205,8 @@
    "page": 1,
    "page_id": "0017_a2",
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-   "line": 425,
-   "doc_line": 1
+   "line": 429,
+   "doc_line": 2
   },
   {
    "entity": "warschau",
@@ -212,8 +216,8 @@
    "page": 1,
    "page_id": "0017_a2",
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-   "line": 427,
-   "doc_line": 3
+   "line": 431,
+   "doc_line": 4
   },
   {
    "entity": "brzyce",
@@ -223,8 +227,8 @@
    "page": 1,
    "page_id": "0017_a2",
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-   "line": 436,
-   "doc_line": 12
+   "line": 441,
+   "doc_line": 14
   },
   {
    "entity": "berlin",
@@ -234,15 +238,15 @@
    "page": 1,
    "page_id": "0017_a2",
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-   "line": 446,
-   "doc_line": 22
+   "line": 451,
+   "doc_line": 24
   }
  ],
  "translation_status": "draft",
  "translation": [
   {
    "page": 1,
-   "en": "Berlin, 31 December 1800. To the South Prussian Government at Warsaw.\n\nex officio Friedrich Wilhelm, King, etc. Our, etc. By the rescript of the 7th of this month We instructed you to undertake the drawing up of the judgment of first instance in the lawsuit pending between the guardian of Michalina von Prusimska and the Prince of Hohenlohe-Ingelfingen concerning the recovery of the Brzyce estates. The Poznań Government has, however, reported that the judgment was already drawn up by it on the 9th, and so before the arrival of the order issued to it, and the rescript cited above can consequently have no application; of which We hereby give you notice for your information. And are, etc. Berlin, 31 December 1800. By command\n\nG[oldbeck]\n\nacc. the 2nd.\n\nad rec. the 3rd.\n\n[uncertain: enclosures] lie with it.\n\n5 January 1801, to the post. Bamuzut[illegible]\n\nthe 4th Schroener\n\n3 Jan.",
+   "en": "18 June. Berlin, 31 December 1800. To the South Prussian Government at Warsaw.\n\nex officio South Prussia: Friedrich Wilhelm, King, etc. Our, etc. By the rescript of the 7th of this month We instructed you to undertake the drawing up of the judgment of first instance in the lawsuit pending between the guardian of Michalina von Prusimska and the Prince of Hohenlohe-Ingelfingen concerning the recovery of the Brzyce estates. The Poznań Government has, however, reported that the judgment was already drawn up by it on the 9th, and so before the arrival of the order issued to it, and the rescript cited above can consequently have no application; of which We hereby give you notice for your information. And are, etc. Berlin, 31 December 1800. By command\n\nG[oldbeck]\n\nacc. the 2nd.\n\nad rec. the 3rd.\n\n[uncertain: enclosures] lie with it.\n\n5 January 1801, to the post. Baumgart\n\nthe 4th Schroener\n\n3 Jan.\n\n22.",
    "names": [
     {
      "de": "Berlin",
@@ -306,7 +310,7 @@
    ]
   }
  ],
- "text_english": "Berlin, 31 December 1800. To the South Prussian Government at Warsaw.\n\nex officio Friedrich Wilhelm, King, etc. Our, etc. By the rescript of the 7th of this month We instructed you to undertake the drawing up of the judgment of first instance in the lawsuit pending between the guardian of Michalina von Prusimska and the Prince of Hohenlohe-Ingelfingen concerning the recovery of the Brzyce estates. The Poznań Government has, however, reported that the judgment was already drawn up by it on the 9th, and so before the arrival of the order issued to it, and the rescript cited above can consequently have no application; of which We hereby give you notice for your information. And are, etc. Berlin, 31 December 1800. By command\n\nG[oldbeck]\n\nacc. the 2nd.\n\nad rec. the 3rd.\n\n[uncertain: enclosures] lie with it.\n\n5 January 1801, to the post. Bamuzut[illegible]\n\nthe 4th Schroener\n\n3 Jan.",
+ "text_english": "18 June. Berlin, 31 December 1800. To the South Prussian Government at Warsaw.\n\nex officio South Prussia: Friedrich Wilhelm, King, etc. Our, etc. By the rescript of the 7th of this month We instructed you to undertake the drawing up of the judgment of first instance in the lawsuit pending between the guardian of Michalina von Prusimska and the Prince of Hohenlohe-Ingelfingen concerning the recovery of the Brzyce estates. The Poznań Government has, however, reported that the judgment was already drawn up by it on the 9th, and so before the arrival of the order issued to it, and the rescript cited above can consequently have no application; of which We hereby give you notice for your information. And are, etc. Berlin, 31 December 1800. By command\n\nG[oldbeck]\n\nacc. the 2nd.\n\nad rec. the 3rd.\n\n[uncertain: enclosures] lie with it.\n\n5 January 1801, to the post. Baumgart\n\nthe 4th Schroener\n\n3 Jan.\n\n22.",
  "summary_en": "A draft royal rescript tells the Government at Warsaw that, although the rescript of 7 December had charged it with the judgment in the first instance in the suit between Michalina von Prusimska's guardian and the Prince of Hohenlohe-Ingelfingen over the Brzyce estates, the Government at Poznań has reported that it gave judgment on the 9th, before the order reached it; the rescript therefore does not apply.",
  "summary_de": "Entwurf eines königlichen Reskripts an die Regierung zu Warschau: Ihr war durch das Reskript vom 7. Dezember das Urteil erster Instanz im Prozess zwischen dem Vormund der Michalina von Prusimska und dem Fürsten von Hohenlohe-Ingelfingen wegen der Brzycer Güter aufgetragen worden. Die Posener Regierung hat aber angezeigt, dass sie das Urteil bereits am 9. gefällt hat, also vor Eingang der Verfügung; das Reskript findet daher keine Anwendung. Zur Post gegeben am 5. Januar 1801.",
  "reading": {}

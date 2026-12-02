@@ -42,6 +42,13 @@ The text. The editor's file marks each page by its leaf and has four parts:
   don't import duplicate pages").
 
 Do not run --write again after corrections.py --write.
+
+Documents 2 to 4 (2026-12-01): the three further entries, read by Claude at
+high zoom on strips, the passages that carry information checked by the editor
+on a spot sheet (reading_list.py beside this script; their answers in
+reading_list_answers.json), the court's order after document 1's. Their text
+was written into corpus.txt by hand, and the pages of leaves 28, 28 verso and
+29 put in (--crop, then copied into pages/ under the holding's names).
 """
 import glob
 import os
@@ -63,10 +70,13 @@ RAW = r"J:\Documents\Archive\Genealogy\References\Poznań State Archives\Inscrip
 SCANS = [
     ('53_6_0_-_17_76256864.jpg', 1749, '0027_a1', '0027_a2'),
     ('53_6_0_-_17_76256865.jpg', 1752, '0028_a1', '0028_a2'),
+    ('53_6_0_-_17_76256866.jpg', 1789, '0029_a1', '0029_a2'),   # 2026-12-01, documents 2 to 4
 ]
-SKIP = ('0027_a1', '0028_a2')
-LEAF = {'0027_a1': '26 verso', '0027_a2': '27 recto', '0028_a1': '27 verso', '0028_a2': '28 recto'}
-DOCS = [(1, ['0027_a2', '0028_a1'])]
+SKIP = ('0027_a1',)
+LEAF = {'0027_a1': '26 verso', '0027_a2': '27 recto', '0028_a1': '27 verso', '0028_a2': '28 recto',
+        '0029_a1': '28 verso', '0029_a2': '29 recto'}
+DOCS = [(1, ['0027_a2', '0028_a1']), (2, ['0028_a1', '0028_a2']), (3, ['0028_a2', '0029_a1']),
+        (4, ['0029_a1', '0029_a2'])]
 
 
 def read_source():

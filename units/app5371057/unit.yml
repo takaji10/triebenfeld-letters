@@ -59,6 +59,12 @@ era: hohenlohe
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590
+  label: Szukaj w Archiwach
+  scans: false
 
 # The scans arrived as single pages that need no cropping (editor, 2026-09-30),
 # so crop_scans.py and split_spreads.py are not run: each scan was copied

@@ -10,6 +10,8 @@
 #   date  : YYYY, YYYY-MM or zero-padded YYYY-MM-DD, quoted (a uniform string:
 #           Liquid's sort needs one type); sorts the list, its plain-text
 #           order is chronological order
+#   id    : the event's anchor on the Timeline page, unique and never changed
+#           (a document's "Related documents" links to it; related_site.py)
 #   when  : the display date (en); when_de, title_de, note_de and
 #           sources[].text_de are the German renderings (the German pass of
 #           2026-11-07, written by Claude, awaiting a German reader's review)
@@ -27,6 +29,7 @@
 
 # --- Trąbczyn in the Middle Ages ---
 - date: '1173-08-31'
+  id: 1173-wrabczynek-is-given-to-the-cistercians-of
   when: 31 August 1173
   era: medieval
   title: Wrąbczynek is given to the Cistercians of Ląd
@@ -40,6 +43,7 @@
   title_de: Wrąbczynek wird den Zisterziensern von Ląd geschenkt
   note_de: Herzog Mieszko gibt „das kleine Wrąbczynek“, den Weiler bei Trąbczyn, dem Zisterzienserkloster, das er an der Warthe zu Ląd gegründet hat, mit Salz, Seen, Fischerei und Jagd, frei von allen polnischen Abgaben.
 - date: '1240-09-30'
+  id: 1240-the-tithes-of-trabczyn-and-its-neighbours
   when: '1240'
   era: medieval
   title: The tithes of Trąbczyn and its neighbours go to Ląd
@@ -53,6 +57,7 @@
   title_de: Die Zehnten von Trąbczyn und seinen Nachbarn gehen an Ląd
   note_de: Erzbischof Fulko von Gniezno gibt dem Kloster die Zehnten der Kapellen von Zagórów, Skokum, Kopojno, Trąbczyn, Szetlew, Łukom und Wrąbczyn, „ob die Dörfer geteilt oder verlegt oder anders genannt werden“. Das Jahr ist das der Urkunde, von ihren Herausgebern als zweifelhaft bezeichnet.
 - date: '1276-03-27'
+  id: 1276-duke-boleslaw-gives-trabczyn-to-count-mikolaj
   when: 27 March 1276
   era: medieval
   title: Duke Bolesław gives Trąbczyn to Count Mikołaj
@@ -66,6 +71,7 @@
   title_de: Herzog Bolesław gibt Trąbczyn dem Grafen Mikołaj
   note_de: 'Zweimal ohne Erben geblieben — zuerst an den Grafen Janko gekommen, dann an einen Priester Mikołaj — fällt das Dorf nun an Graf Mikołaj, den Schatzmeister des Herzogs in Ląd, und seine Erben, frei von den herzoglichen Abgaben: die ersten Besitzer von Trąbczyn, deren Linie die Überlieferung folgt.'
 - date: '1346-11-13'
+  id: 1346-the-heirs-of-trabczyn-lose-their-suit
   when: 13 November 1346
   era: medieval
   title: The heirs of Trąbczyn lose their suit
@@ -79,6 +85,7 @@
   title_de: Die Erben von Trąbczyn verlieren ihren Prozess
   note_de: In Pyzdry spricht der Landrichter Stropiszyn und Pępocin der Kirche von Gnesen zu gegen die Brüder Jan und Przedpełk, Erben von Trąbczyn, und legt ihnen ewiges Schweigen auf.
 - date: '1399-10-13'
+  id: 1399-the-tithe-of-trabczyn-is-adjudged-to
   when: 13 October 1399
   era: medieval
   title: The tithe of Trąbczyn is adjudged to Ląd
@@ -92,6 +99,7 @@
   title_de: Der Zehnte von Trąbczyn wird Ląd zugesprochen
   note_de: 'In Ląd selbst entscheidet der Erzbischof von Gnesen zwischen dem Abt und dem Pfarrer von Trąbczyn: der Garbenzehnte der Felder von Trąbczyn gehört dem Kloster.'
 - date: '1407-11-19'
+  id: 1407-zagorow-becomes-a-town
   when: 19 November 1407
   era: medieval
   title: Zagórów becomes a town
@@ -107,19 +115,24 @@
 
 # --- The Trąbczyn and Łukom boundary dispute ---
 - date: '1589-06-12'
+  id: 1589-trabczyn-sues-its-neighbour-at-lukom-over
   when: June 1589
   era: prusimski-boundary
   title: Trąbczyn sues its neighbour at Łukom over a flooded wood
-  note: 'Albertus Trąmpczyński charges Thomas Łukomski before the land court at Konin: a pond raised at Łukom has flooded woodland and meadow of Trąbczyn, Nowa Wieś and Osiny. The court orders an inspection — the first document of a quarrel the two estates will carry on for two hundred years.'
+  note: 'Albertus Trąmpczyński charges Thomas and Stanislaus Łukomski before the land court at Konin: a pond raised at Łukom has flooded woodland and meadow of Trąbczyn, Nowa Wieś and Osiny. The court orders an inspection — the first documents of a quarrel the two estates will carry on for two hundred years.'
   sources:
-  - text: land court of Konin, 1589
+  - text: land court of Konin, 1589, against Thomas
     url: /documents/app536017/1/
-    text_de: Landgericht Konin, 1589
+    text_de: Landgericht Konin, 1589, gegen Thomas
+  - text: against Stanislaus
+    url: /documents/app536017/2/
+    text_de: gegen Stanislaus
   kind: estate
   when_de: Juni 1589
   title_de: Trąbczyn verklagt seinen Nachbarn in Łukom wegen eines überschwemmten Waldes
-  note_de: Albertus Trąmpczyński wirft Thomas Łukomski vor dem Landgericht in Konin vor, in Łukom einen Teich angelegt zu haben, der Wald und Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmt habe. Das Gericht ordnet eine Besichtigung an — das erste Dokument eines Streits, den die beiden Güter zweihundert Jahre lang führen werden.
+  note_de: Albertus Trąmpczyński wirft Thomas und Stanislaus Łukomski vor dem Landgericht in Konin vor, in Łukom einen Teich angelegt zu haben, der Wald und Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmt habe. Das Gericht ordnet eine Besichtigung an — die ersten Dokumente eines Streits, den die beiden Güter zweihundert Jahre lang führen werden.
 - date: '1644'
+  id: 1644-boundary-marks-cut-in-the-lukom-wood
   when: '1644'
   era: prusimski-boundary
   title: Boundary marks cut in the Łukom wood
@@ -133,6 +146,7 @@
   title_de: Grenzzeichen im Wald von Łukom
   note_de: Jerzy Chełmski wirft den Brüdern Trąmpczyński vor, sie hätten ihre Leute in seinen Wald geschickt, um etwa achtzig Grenzzeichen in die Bäume zu hauen, und etwa hundert Bauhölzer fällen lassen; sie erscheinen nicht, und das Gericht verurteilt sie in Abwesenheit. Von nun an geht der Streit darum, wo die Grenze verläuft.
 - date: '1728-01-26'
+  id: 1728-a-commissioner-is-sent-onto-the-disputed
   when: January 1728
   era: prusimski-boundary
   title: A commissioner is sent onto the disputed ground
@@ -146,6 +160,7 @@
   title_de: Ein Kommissar wird auf den strittigen Grund geschickt
   note_de: Die Brüder Chełmski werfen Krzysztof Prusimski und seinem Sohn Antoni vor, Schindeln verbrannt, bei einem bewaffneten Überfall vier Ochsen weggenommen und Heu abgefahren zu haben; das Gericht schickt einen vereidigten Kommissar, der alte Zeugen unter Eid darüber vernehmen soll, wem der Grund gehört.
 - date: '1746'
+  id: 1746-the-prusimskis-give-the-hollanders-their-charter
   when: '1746'
   era: prusimski-boundary
   title: The Prusimskis give the Hollanders their charter
@@ -162,6 +177,7 @@
   title_de: Die Prusimskis geben den Hauländern ihr Privileg
   note_de: 'Paweł Prusimski und seine Frau Katarzyna, geborene Rozdrażewska, verleihen deutschen Olęder-Siedlern („Hauländern“) die Wälder und Ödländereien südlich des Hofes Trąbczyn; aus diesem Privileg gehen die Trąbczyńskie Stare Olędry hervor, später Łazińsk genannt. Das Privileg selbst ist verloren: das Grenzdekret von 1775 und die Ladung von 1860 berufen sich darauf.'
 - date: '1754-07-09'
+  id: 1754-the-estate-is-inspected-fifteen-oleders
   when: 9 July 1754
   era: prusimski-boundary
   title: 'The estate is inspected: fifteen Olęders'
@@ -175,6 +191,7 @@
   title_de: 'Das Gut wird besichtigt: fünfzehn Olęder'
   note_de: 'Auf Antrag Katarzyna Prusimskas, nun Witwe des Kammerherrn, besichtigt das Gericht den Hof Trąbczyn und seine Dörfer Nowa Wieś, Osiny, Łazy, die Olędry und Huta: fünfzehn Olęder-Siedler sind da, manche gut gebaut, andere in Erdhütten, und die besten Eichen sind gefällt.'
 - date: '1754-12-05'
+  id: 1754-pawel-prusimski-s-funeral-at-trabczyn
   when: December 1754
   era: prusimski-boundary
   title: Paweł Prusimski's funeral at Trąbczyn
@@ -188,6 +205,7 @@
   title_de: Paweł Prusimskis Begräbnis in Trąbczyn
   note_de: 'Der Kuryer Polski berichtet über das Begräbnis des königlichen Kammerherrn: der Abt von Ląd durch Frost auf der Warthe aufgehalten, die Leichenrede gehalten von seinem Neffen Antoni, und Exequien am selben Tag in Pyzdry, Konin und Kaźmierz, weil die Pfarrkirche zu klein ist.'
 - date: '1767-04-22'
+  id: 1767-antoni-prusimski-s-oleder-settlers-are-flooded
   when: April 1767
   era: prusimski-boundary
   title: Antoni Prusimski's Olęder settlers are flooded
@@ -201,6 +219,7 @@
   title_de: Antoni Prusimskis Olęder werden überschwemmt
   note_de: Der Gerichtsbote des neuen Erbherrn berichtet, ein von den Leuten von Łukom auf Befehl ihres Herrn aufgeworfener Damm habe das Wasser gestaut und die Olęder in den Wäldern von Trąbczyn samt ihren Feldern und Wiesen überschwemmt.
 - date: '1768-09-07'
+  id: 1768-the-merchant-tracholz-makes-over-his-claims
   when: 7 September 1768
   era: prusimski-boundary
   title: The merchant Tracholz makes over his claims on Paweł Prusimski to Stanisław Chełmski
@@ -217,6 +236,7 @@
   title_de: Der Kaufmann Tracholz tritt seine Forderungen an Paweł Prusimski an Stanisław Chełmski ab
   note_de: "Vor dem Burggericht in Pyzdry überträgt der Kaufmann Jan Tracholz an Stanisław Chełmski, Besitzer von Łukom neben Trąbczyn, der ihn bezahlt, seine Forderungen an den verstorbenen Paweł Prusimski, den Erben von Trąbczyn: 1053 Imperialen, 13 Groschen und (wie es scheint) 6 Pfennig für Kiefernholz, das Paweł in den Wäldern von Trąbczyn weggenommen hatte, und 1513 Złoty für Schnittware und andere Auslagen. Auf diese Forderungen hin verklagte Chełmski Pawełs Neffen Antoni Prusimski, nach ihm Erben von Trąbczyn; 1786 war der Prozess noch vor den Gerichten."
 - date: '1771-11-04'
+  id: 1771-chelmski-takes-the-lusnia-wood-the-dam
   when: November 1771
   era: prusimski-boundary
   title: Chełmski takes the Lusnia wood; the dam is broken within weeks
@@ -236,6 +256,7 @@
   title_de: Chełmski nimmt den Wald Lusnia; binnen Wochen ist der Damm durchstochen
   note_de: Ein Kommissar übergibt Stanisław Chełmski den Kiefernwald Lusnia samt der darin angelegten Olęder-Siedlung — einem Krug und zwölf Siedlern, denen Gehorsam befohlen wird. Sechs Wochen später berichtet sein Bote, der Damm am Teich sei durchstochen und das Wasser samt den Fischen abgelassen, die Fenster des Krugs zerschossen — das Werk von mehr als dreißig Untertanen aus Trąbczyn in Prusimskis Gegenwart.
 - date: '1775-09-13'
+  id: 1775-a-parliamentary-commission-ends-in-two-decrees
   when: September 1775
   era: prusimski-boundary
   title: A parliamentary commission ends in two decrees
@@ -249,6 +270,7 @@
   title_de: Eine Kommission des Reichstags endet in zwei Dekreten
   note_de: 'Die vom polnischen Reichstag eingesetzte Kommission spaltet sich: die Kommissare unter Dąmbski erkennen Prusimskis Grenzlinie als die bessere an und verurteilen Chełmski zu Turmhaft; die von Chełmski beigezogenen Kommissare erlassen ein eigenes Dekret für seine Linie. Jede Seite protestiert gegen das Dekret der anderen, und nichts ist entschieden.'
 - date: '1778-03-30'
+  id: 1778-a-second-front-the-debt-chelmski-bought
   when: '1778'
   era: prusimski-boundary
   title: 'A second front: the debt Chełmski bought'
@@ -262,6 +284,7 @@
   title_de: 'Eine zweite Front: die Forderung, die Chełmski gekauft hat'
   note_de: Chełmski hat die Forderung eines Kaufmanns gegen Antonis verstorbenen Onkel Paweł übernommen, aus einem Verkauf von Trąbczyner Holz, und klagt daraus; Prusimski protestiert, die Urkunden, die er braucht, lägen bei den Erben der Witwe seines Onkels, und der Kaufmann sei dem Onkel schuldig gewesen. Der Prozess läuft noch 1786.
 - date: '1782-01-23'
+  id: 1782-the-crown-tribunal-decides-between-the-two
   when: 23 January 1782
   era: prusimski-boundary
   title: The Crown Tribunal decides between the two decrees
@@ -275,6 +298,7 @@
   title_de: Das Krontribunal entscheidet zwischen den beiden Dekreten
   note_de: Das Tribunal bestimmt den Eckpunkt von Trąbczyn, Łukom und Drzewce so, wie Prusimskis Kommissare ihn hatten, und zieht auf der Karte eine gerade Linie zwischen beiden Punkten; die Olęder, die Chełmski an sich genommen hatte, gehen an Prusimski zurück, bis auf einen, Martin Hunt.
 - date: '1782-05-27'
+  id: 1782-the-first-attempt-to-mark-the-line
   when: May 1782
   era: prusimski-boundary
   title: The first attempt to mark the line breaks down
@@ -288,6 +312,7 @@
   title_de: Der erste Versuch, die Linie zu bezeichnen, scheitert
   note_de: Zwei Grenzkämmerer kommen auf den Grund, jeder von einer Seite beigezogen, und sind uneins; Chełmski selbst stößt den Mann mit der Messkette weg und tritt die Kette von der Linie, und der Kämmerer auf Prusimskis Seite bricht ab und bittet das Kriegsdepartement um Soldaten.
 - date: '1782-11-28'
+  id: 1782-the-boundary-is-marked-forty-one-mounds
   when: November 1782
   era: prusimski-boundary
   title: 'The boundary is marked: forty-one mounds'
@@ -301,6 +326,7 @@
   title_de: 'Die Grenze wird bezeichnet: einundvierzig Hügel'
   note_de: Der Grenzkämmerer von Gnesen wirft einundvierzig Hügel entlang der Linie des Tribunals auf, schlägt einunddreißig Pfähle in den Sumpf, schleift die älteren Hügel beider Seiten und übergibt Martin Hunt. Zweihundert Jahre Streit sind entschieden.
 - date: '1783-03-10'
+  id: 1783-the-line-is-drawn-the-quarrel-goes
   when: '1783'
   era: prusimski-boundary
   title: The line is drawn; the quarrel goes on
@@ -314,6 +340,7 @@
   title_de: Die Linie ist gezogen; der Streit geht weiter
   note_de: An dem Tag, an dem das Gericht des Kämmerers eröffnet wurde, fällten Chełmskis Leute 221 Kiefern auf der Trąbczyner Seite der neuen Linie; Klagen und Gegenklagen folgen durch das Jahr. Die Grenze steht fest; versöhnt sind die Nachbarn nicht.
 - date: '1784-03-29'
+  id: 1784-the-succession-is-adjudged-on-the-trabczyn
   when: 29 March 1784
   era: prusimski-boundary
   title: The succession is adjudged on the Trąbczyn grounds
@@ -327,6 +354,7 @@
   title_de: Die Erbschaft wird auf dem Grund von Trąbczyn zugesprochen
   note_de: Die Kondeszension teilt die mütterliche Masse der kinderlosen Brüder unter sechs Erben und spricht die väterliche Substanz ihrem Neffen Antoni in Kolno zu, Starost von Niszczewice — dem letzten polnischen Besitzer von Trąbczyn.
 - date: '1788-06-09'
+  id: 1788-the-last-entry-a-cart-stopped-in
   when: 9 June 1788
   era: prusimski-boundary
   title: 'The last entry: a cart stopped in the Trąbczyn wood'
@@ -340,6 +368,7 @@
   title_de: 'Der letzte Eintrag: ein Wagen, im Wald von Trąbczyn angehalten'
   note_de: Prusimskis Waldwärter hält einen Bauern aus Łomowo an, der einen gefällten Baustamm aus dem Kiefernwald fährt; Wagen, Ochsen, Kuh und Stute werden dem Amt in Konin vorgezeigt und zurückgegeben. Es ist der letzte Eintrag der Gerichtsbücher; sechs Jahre später wurden die Güter eingezogen.
 - date: '1791'
+  id: 1791-the-visitation-counts-760-souls
   when: '1791'
   era: prusimski-boundary
   title: The visitation counts 760 souls
@@ -355,6 +384,7 @@
 
 # --- The insurgency and the emigration ---
 - date: '1794'
+  id: 1794-the-kosciuszko-uprising-the-prusimski-estates-are
   when: '1794'
   era: insurgency
   title: The Kościuszko uprising; the Prusimski estates are confiscated
@@ -368,6 +398,7 @@
   title_de: Der Kościuszko-Aufstand; die Güter Prusimskis werden konfisziert
   note_de: Antoni Prusimski, Starost und Besitzer von Trąbczyn, Kamionna und Kolno, schließt sich dem Aufstand gegen die Teilungsmächte an; Preußen zieht sein Vermögen ein. Es sind die Güter, die ein preußischer Fürst zwei Jahre später erhalten wird.
 - date: '1794-12'
+  id: 1794-antoni-prusimski-escapes-to-venice
   when: End of 1794
   era: insurgency
   title: Antoni Prusimski escapes to Venice
@@ -381,6 +412,7 @@
   title_de: Antoni Prusimski flieht nach Venedig
   note_de: Nach dem Scheitern des Aufstands von 1794 entkommt der Besitzer von Trąbczyn, zum Rebellen erklärt, mit seiner Frau Marianna Dąmbska und erheblichen Mitteln nach Venedig; seine Güter sieht er als ihr Besitzer nicht wieder.
 - date: '1795'
+  id: 1795-the-third-partition-south-prussia
   when: '1795'
   era: insurgency
   title: The Third Partition; South Prussia
@@ -390,6 +422,7 @@
   title_de: Die Dritte Teilung; Südpreußen
   note_de: Preußen schließt im April in Basel Frieden; im Oktober teilen die drei Mächte den Rest Polens unter sich auf, und Preußen annektiert die Provinz, die es Südpreußen nennt — Trąbczyn, Zagórów und ihre Nachbarn stehen nun auf der Karte des preußischen Staates.
 - date: '1796-12-14'
+  id: 1796-prusimski-at-venice
   when: December 1796
   era: insurgency
   title: Prusimski at Venice
@@ -403,6 +436,7 @@
   title_de: Prusimski in Venedig
   note_de: Krank und durch den Tod seiner Frau gebrochen, erreicht der enteignete Besitzer den preußischen Residenten in Venedig, der ihm bescheinigt, dass er nicht reisen könne; nach der späteren Darstellung seiner Tochter war das Attest für die Behörden bestimmt, die ihn aufgefordert hatten, seine Ausreise zu rechtfertigen.
 - date: '1797-02-16'
+  id: 1797-the-king-refuses-the-insurgents-a-further
   when: 16 February 1797
   era: insurgency
   title: The King refuses the insurgents a further pardon
@@ -416,6 +450,7 @@
   title_de: Der König verweigert den Insurgenten eine weitere Begnadigung
   note_de: Großkanzler Goldbeck berichtet über die Verfahren gegen die südpreußischen Insurgenten und schlägt mildere Strafen vor, rät aber, die Konfiskation der Güter der geflohenen Haupträdelsführer bestehen zu lassen, da über sie größtenteils schon verfügt sei; unter diesen nennt er Prusimski, geschrieben „Prudzinski“. Friedrich Wilhelm II. schreibt darunter, er finde keinen der Verurteilten einer Minderung der Strafe würdig.
 - date: '1798-09-03'
+  id: 1798-kosciuszko-writes-from-paris
   when: 3 September 1798
   era: insurgency
   title: Kościuszko writes from Paris
@@ -429,6 +464,7 @@
   title_de: Kościuszko schreibt aus Paris
   note_de: Im Exil nach der Niederlage des Aufstands schreibt sein Oberbefehlshaber an einen emigrierten Korrespondenten, der ihm im August aus Dresden geschrieben hatte. Der Brief ist in der Abschriftensammlung des Lemberger Bibliografen Przyłęcki erhalten — das erste Dokument dieser Epoche.
 - date: '1803-05-10'
+  id: 1803-prusimski-allowed-home
   when: 10 May 1803
   era: insurgency
   title: Prusimski allowed home
@@ -447,6 +483,7 @@
 
 # --- The Hohenlohe-Ingelfingen years ---
 - date: '1796-08-09'
+  id: 1796-the-king-grants-the-prusimski-estates
   when: 9 August 1796
   era: hohenlohe
   title: The King grants the Prusimski estates
@@ -460,6 +497,7 @@
   title_de: Der König verleiht die Güter Prusimskis
   note_de: Auf Vorschlag des Ministers von Hoym verleiht Friedrich Wilhelm II. Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen, Kamionna und Kolno, Trąbczyn mit seinen Dörfern und Brzyce — eingezogen vom geflohenen Besitzer — und veranschlagt den Jahresertrag auf 4.000 Taler.
 - date: '1797-06-19'
+  id: 1797-a-second-grant-the-church-villages
   when: 19 June 1797
   era: hohenlohe
   title: 'A second grant: the church villages'
@@ -473,6 +511,7 @@
   title_de: 'Eine zweite Verleihung: die geistlichen Dörfer'
   note_de: Die Güter erweisen sich als hoch verschuldet, darum fügt der König sechzehn vormals geistliche Dörfer hinzu — darunter Zagórów, Kopojno und Drzewce.
 - date: '1798-04-01'
+  id: 1798-the-correspondence-opens
   when: 1 April 1798
   era: hohenlohe
   title: The correspondence opens
@@ -486,6 +525,7 @@
   title_de: Die Korrespondenz beginnt
   note_de: Triebenfeld ist in Berlin und arbeitet daran, die südpreußischen Güter seines Herrn gegen zwei Krondomänen einzutauschen, um dessen Schulden zu tilgen.
 - date: 1798-10
+  id: 1798-the-exchange-for-krotoszyn-and-polajewo-is
   when: October 1798
   era: hohenlohe
   title: The exchange for Krotoszyn and Polajewo is refused
@@ -499,6 +539,7 @@
   title_de: Der Tausch gegen Krotoszyn und Polajewo wird abgelehnt
   note_de: Minister von Voss berichtet, der Staat verlöre durch den Tausch jährlich 17.400 Taler, nach einer Taxe, die gemacht war, ohne dass jemand das Land besichtigt hätte; der König lehnt ab, und Hohenlohe-Ingelfingen bittet noch 1800 gegen die Ablehnung.
 - date: '1798-10-01'
+  id: 1798-szetlewek-is-sold
   when: 1 October 1798
   era: hohenlohe
   title: Szetlewek is sold
@@ -512,6 +553,7 @@
   title_de: Szetlewek wird verkauft
   note_de: 'Der erste Verkauf: das Vorwerk Szetlewek bei Trąbczyn, 1.000 Morgen, geht an den Müller Samuel Lucke für 12.333 Taler, wovon 8.333 geradewegs an einen Gläubiger fallen, der das Vorwerk als Pfand innehatte.'
 - date: '1799-03-19'
+  id: 1799-stanislaw-chelmski-claims-12-000-ducats-on
   when: 19 March 1799
   era: hohenlohe
   title: Stanisław Chełmski claims 12,000 ducats on Trąbczyn
@@ -528,6 +570,7 @@
   title_de: Stanisław Chełmski fordert 12.000 Dukaten auf Trąbczyn
   note_de: Stanisław Chełmski auf Łukom, der Antoni Prusimski im Juni 1794 12.000 Dukaten in Gold gegen eine Verpfändung von Trąbczyn und seinen Dörfern geliehen hatte, hatte nach Prusimskis Flucht das Gut in Besitz genommen, es aber an den Fürsten von Hohenlohe-Ingelfingen räumen müssen. Eine Abschrift von Chełmskis Klage gegen Prusimski vor der Regierung in Poznań ist auf den 19. März 1799 datiert (obwohl ihre eigenen Hinweise auf die Exmissionsklage des Fiskus vom Dezember 1795 und auf Vorgänge „dieses Jahres“ zu 1796 passen); im Oktober und Dezember 1799 bat Chełmski den König, die 12.000 Dukaten vom preußischen Fiskus einzutreiben, und der König wies ihn ab.
 - date: '1800-06-18'
+  id: 1800-the-owner-s-daughter-sues
   when: June 1800
   era: hohenlohe
   title: The owner's daughter sues
@@ -541,6 +584,7 @@
   title_de: Die Tochter des Besitzers klagt
   note_de: Die noch minderjährige Michalina Prusimska klagt dem Fürsten die Güter Brzyce als mütterliches Vermögen ab; der König befiehlt, die Sache zu beschleunigen, im Dezember wird in Poznań gegen sie geurteilt, und 1802 bittet sie den König, die Appellation zu beschleunigen.
 - date: '1804-04-02'
+  id: 1804-settlers-are-sought
   when: April 1804
   era: hohenlohe
   title: Settlers are sought
@@ -554,6 +598,7 @@
   title_de: Siedler werden gesucht
   note_de: Mährische Brüder aus Böhmen besehen das Land, das zu 300 Talern die Hufe angeboten wird, und reisen heim, um ihre Glaubensgenossen zu holen; im November bieten Mennoniten aus Westpreußen an, Zagórów und Trąbczyn im Ganzen zu kaufen und unter sich aufzuteilen.
 - date: '1804-08-30'
+  id: 1804-kamionna-and-kolno-are-sold
   when: August 1804
   era: hohenlohe
   title: Kamionna and Kolno are sold
@@ -567,6 +612,7 @@
   title_de: Kamionna und Kolno werden verkauft
   note_de: 'Der erste größere Verkauf zur Schuldentilgung: die beiden Herrschaften gehen an einen Beamten der Bank in Frankfurt an der Oder für 142.000 Taler, und er will das Land aufteilen und stückweise verkaufen.'
 - date: '1805-01-28'
+  id: 1805-the-invalids-fund-lends-on-the-estates
   when: 28 January 1805
   era: hohenlohe
   title: The Invalids' Fund lends on the estates
@@ -580,6 +626,7 @@
   title_de: Die Invaliden-Casse leiht auf die Güter
   note_de: Die Schulden wachsen schneller als die Einkünfte; die preußische Militärversorgungskasse sagt 150.000 Taler gegen eine Hypothek auf die Güter zu, wobei Triebenfeld persönlich für die Schuld unterschreibt — die Unterschrift, die ihn sein Leben lang verfolgen wird.
 - date: '1805-02-19'
+  id: 1805-triebenfeld-receives-the-general-power-of-attorney
   when: 19 February 1805
   era: hohenlohe
   title: Triebenfeld receives the general power of attorney
@@ -593,6 +640,7 @@
   title_de: Triebenfeld erhält die Generalvollmacht
   note_de: Vollmacht, in allem zu handeln, was Zagórów, Witów und Trąbczyn betrifft; jeder Vertrag, den er von nun an unterzeichnet, beruht darauf.
 - date: '1805-04-06'
+  id: 1805-270-hufen-let-to-settlers
   when: 6 April 1805
   era: hohenlohe
   title: 270 Hufen let to settlers
@@ -606,6 +654,7 @@
   title_de: 270 Hufen an Siedler ausgetan
   note_de: Triebenfeld tut 270 Hufen in Trąbczyn, Łazy, Osiny, Neudorff und Przybysław in Erbpacht aus, zu 300 Talern die Hufe beim Antritt und 15 jährlich an Zins; bis ins folgende Frühjahr nimmt das Gericht der Güter in Mariantów einen Vertrag nach dem anderen zu denselben Bedingungen auf.
 - date: '1805-05-18'
+  id: 1805-the-prince-s-agent-contracts-with-fourteen
   when: 18 May 1805
   era: hohenlohe
   title: The Prince's agent contracts with fourteen colonists
@@ -622,6 +671,7 @@
   title_de: Der Bevollmächtigte des Fürsten schließt mit vierzehn Kolonisten ab
   note_de: Vor dem Patrimonialgericht des Fürsten in Zagórów schließt sein Bevollmächtigter mit vierzehn deutschen Kolonisten einen Erbpachtvertrag über Waldland; aus solchen Verträgen gehen die neuen Kolonien um Zagórów hervor. Die Ladung von 1860 nennt vierzehn; Breyer (1938) hat achtzehn, die Edition folgt dem Dokument.
 - date: '1806-01-28'
+  id: 1806-the-king-consents-to-the-parcelling
   when: 28 January 1806
   era: hohenlohe
   title: The King consents to the parcelling
@@ -635,6 +685,7 @@
   title_de: Der König genehmigt die Parzellierung
   note_de: Die Kammer in Kalisch erlaubt, die Vorwerke beider Herrschaften in Stellen aufzuteilen und die Dienste in einen Geldzins zu verwandeln — behält einen Teil von Trąbczyn und einen Teil des Forsts zurück und verlangt Entschädigung für die Hütungs- und Holzungsrechte der Untertanen.
 - date: '1806-04-25'
+  id: 1806-a-plan-to-clear-the-debts-with
   when: April 1806
   era: hohenlohe
   title: A plan to clear the debts with a royal loan
@@ -648,6 +699,7 @@
   title_de: Ein Plan, die Schulden mit einem königlichen Darlehen zu tilgen
   note_de: Trąbczyn und Zagórów bringen jetzt 40.260 Taler jährlich, und sechzehn neue Dörfer mit fünfhundert Familien sind angesiedelt; die Schulden betragen 698.000 Taler. Triebenfeld bittet den König, ihm diese Summe in Tresorscheinen zu leihen, gesichert als einzige Hypothek auf den beiden Herrschaften.
 - date: '1806-10-14'
+  id: 1806-jena-and-auerstadt-the-surrender-at-prenzlau
   when: 14 October 1806
   era: hohenlohe
   title: Jena and Auerstädt; the surrender at Prenzlau
@@ -664,6 +716,7 @@
   title_de: Jena und Auerstädt; die Kapitulation bei Prenzlau
   note_de: 'Das preußische Heer wird vernichtet: Hohenlohe-Ingelfingen befehligt den linken Flügel, ist nach dem Tod des Herzogs von Braunschweig kurzzeitig Oberbefehlshaber und ergibt zwei Wochen später sein Armeekorps, alle militärischen Ämter niederlegend. Triebenfeld schreibt am selben Tag, boshafte Gerüchte ließen die Kapitulation schon jetzt millionenmal schlimmer erscheinen, als sie war.'
 - date: '1806-11'
+  id: 1806-the-new-colonies-are-plundered
   when: November 1806
   era: hohenlohe
   title: The new colonies are plundered
@@ -677,6 +730,7 @@
   title_de: Die neuen Kolonien werden geplündert
   note_de: 'Als die preußischen Beamten vor den Franzosen das Land verlassen, werden die Kolonisten der neuen Dörfer des Fürsten bei Zagórów geplündert und einige getötet, nach ihrem eigenen späteren Bericht: zwei Siedler aus Ludwigslust bitten 1816, nach Preußen zurückkehren zu dürfen, und werden abgewiesen.'
 - date: 1807-07
+  id: 1807-tilsit-the-duchy-of-warsaw
   when: July 1807
   era: hohenlohe
   title: 'Tilsit: the Duchy of Warsaw'
@@ -686,6 +740,7 @@
   title_de: 'Tilsit: das Herzogtum Warschau'
   note_de: Südpreußen wird zum Herzogtum Warschau unter dem König von Sachsen, und die Güter Hohenlohe-Ingelfingens liegen in einem fremden Staat.
 - date: '1807-07-21'
+  id: 1807-the-estates-are-returned-to-prusimski-s
   when: 21 July 1807
   era: restitution
   title: The estates are returned to Prusimski's daughter
@@ -702,6 +757,7 @@
   title_de: Die Güter werden der Tochter Prusimskis zurückgegeben
   note_de: 'Michalina Dąbska, geborene Prusimska, bittet die Regierungskommission in Dresden, die das Dekret Napoleons für Wybicki auf sie ausdehnt: die Güter sollen an ihre wahren Eigentümer zurückfallen — ohne ein Gut zu nennen und ohne ein Wort über die Schulden, die darauf eingetragen sind. Im Oktober nimmt ein Richter Trąbczyn den Beamten Hohenlohe-Ingelfingens ab, ohne dass ein Gericht entschieden hätte. Er erhält es nie zurück.'
 - date: '1808-03-14'
+  id: 1808-triebenfeld-under-arrest
   when: March 1808
   era: hohenlohe
   title: Triebenfeld under arrest
@@ -715,6 +771,7 @@
   title_de: Triebenfeld unter Arrest
   note_de: Wegen der Zinsrückstände des Darlehens, für das er persönlich unterschrieben hatte, wird er in Berlin festgehalten, im Januar 1809 erneut; im Februar verlässt er die Stadt, um einem dritten Urteil zu entgehen — und wird unterwegs eines Koffers im Wert von 800 Talern beraubt.
 - date: '1810-08-17'
+  id: 1810-michalina-prusimska-marries-stanislaw-miaczynski
   when: 17 August 1810
   era: restitution
   title: Michalina Prusimska marries Stanisław Miączyński
@@ -731,6 +788,7 @@
   title_de: Michalina Prusimska heiratet Stanisław Miączyński
   note_de: Michalina, verwitwete Dąbska, die Trąbczyn seit 1807 wieder besitzt, heiratet in Warschau den Grafen Stanisław Miączyński; die Miączyńskis behalten Trąbczyn bis 1892. Żychliński (1891) setzt die Heirat ein Jahr zu früh an.
 - date: '1811-01-01'
+  id: 1811-thirty-one-lawsuits
   when: 1 January 1811
   era: hohenlohe
   title: Thirty-one lawsuits
@@ -744,6 +802,7 @@
   title_de: Einunddreißig Prozesse
   note_de: 'Aus einer Bauernhütte in Świątniki, nach schwerer Krankheit, berichtet Triebenfeld, niemand zahle: die Kolonisten berufen sich auf Edikte, die ihnen sechs Freijahre gewähren, einunddreißig Prozesse laufen, um sie zur Zahlung zu zwingen, und Steuern, Zinsen und Kosten werden fällig, schneller als etwas eingeht. Das Tribunal in Kalisch hat sich für unzuständig erklärt, die Anordnung der Kommission von 1807 aufzuheben.'
 - date: '1811-08-15'
+  id: 1811-how-the-handover-of-1807-really-came
   when: 15 August 1811
   era: hohenlohe
   title: How the handover of 1807 really came about
@@ -757,6 +816,7 @@
   title_de: Wie es 1807 wirklich zur Übergabe kam
   note_de: 'Ein anderer der 1796 beschenkten Offiziere erfährt vom sächsischen Hof die Tatsache, die die Eingaben brauchten: Michalina hatte Napoleon gebeten, er hatte ihre Bittschrift nur an die polnische Kommission weitergeleitet, und die Kommission ordnete die Rückgabe an — einen Befehl Napoleons selbst gab es nicht.'
 - date: '1812'
+  id: 1812-napoleon-s-russian-campaign
   when: '1812'
   era: hohenlohe
   title: Napoleon's Russian campaign
@@ -766,6 +826,7 @@
   title_de: Napoleons Russlandfeldzug
   note_de: Die Grande Armée zieht ostwärts genau durch die Kreise, in denen die Güter liegen.
 - date: 1814-09
+  id: 1814-triebenfeld-to-vienna
   when: September 1814
   era: hohenlohe
   title: Triebenfeld to Vienna
@@ -782,6 +843,7 @@
   title_de: Triebenfeld nach Wien
   note_de: Er wird hingeschickt, um die Rückgabe der Güter zu betreiben, solange der Kongress die Karte entscheidet, und kommt mittellos an; Hardenberg hält den Brief des Fürsten an den Zaren zurück, bis über das Herzogtum entschieden ist.
 - date: 1815-01
+  id: 1815-where-the-new-frontier-will-run
   when: January 1815
   era: hohenlohe
   title: Where the new frontier will run
@@ -795,6 +857,7 @@
   title_de: Wo die neue Grenze verlaufen soll
   note_de: 'Russland drängt auf eine Linie entlang der Prosna, die Trąbczyn außer Reichweite jedes preußischen Gerichts brächte; im Februar meldet Triebenfeld, es sei gegen sie entschieden: der Kreis Konin, in dem die Güter liegen, fällt an das Königreich Polen.'
 - date: '1815-06-09'
+  id: 1815-the-final-act-of-the-congress-of
   when: 9 June 1815
   era: hohenlohe
   title: The Final Act of the Congress of Vienna
@@ -811,6 +874,7 @@
   title_de: Die Schlussakte des Wiener Kongresses
   note_de: Die Grenze verläuft über Słupca, die Warthe und die Prosna; die Güter um Trąbczyn und Zagórów fallen an das Königreich Polen unter dem russischen Kaiser. Im März hatte Triebenfeld Hardenberg den ganzen Fall dargelegt — die Verleihungen, die Besitznahme ohne Urteil, die Weigerung des Tribunals — und um die Güter mit neun Jahren Ertrag gebeten.
 - date: '1815-11-02'
+  id: 1815-zerboni-reports-against-the-claim
   when: 2 November 1815
   era: hohenlohe
   title: Zerboni reports against the claim
@@ -824,10 +888,11 @@
   title_de: Zerboni berichtet gegen den Anspruch
   note_de: Der Oberpräsident in Poznań verwirft die vorgelegten Zahlen, erklärt, Hohenlohe-Ingelfingen habe Trąbczyn verfallen lassen und mit Schulden belastet, und rät, Preußen könne nicht mehr tun, als Russland um eine Entscheidung zu bitten.
 - date: '1816-01-31'
+  id: 1816-triebenfeld-s-last-letter-he-is-dead
   when: 31 January 1816
   era: hohenlohe
   title: Triebenfeld's last letter; he is dead by April
-  note: The correspondence ends with a letter from Blizanów. A note of 13 April in the margin of Zerboni's report calls him the late von Triebenfeld; no document here records his death itself.
+  note: The correspondence ends with a letter from Blizanów. A note of 13 April 1816 in the margin of Zerboni's report calls him the late von Triebenfeld; no document here records his death itself.
   sources:
   - text: letter 301
     url: /documents/oe1bu9454/301/
@@ -835,8 +900,9 @@
   kind: personal
   when_de: 31. Januar 1816
   title_de: Triebenfelds letzter Brief; im April ist er tot
-  note_de: Die Korrespondenz endet mit einem Brief aus Blizanów. Ein Vermerk vom 13. April am Rand von Zerbonis Bericht nennt ihn den verstorbenen von Triebenfeld; seinen Tod selbst verzeichnet kein Dokument hier.
+  note_de: Die Korrespondenz endet mit einem Brief aus Blizanów. Ein Vermerk vom 13. April 1816 am Rand von Zerbonis Bericht nennt ihn den verstorbenen von Triebenfeld; seinen Tod selbst verzeichnet kein Dokument hier.
 - date: '1816-11-23'
+  id: 1816-russia-refuses
   when: 23 November 1816
   era: hohenlohe
   title: Russia refuses
@@ -850,6 +916,7 @@
   title_de: Russland lehnt ab
   note_de: Das russische Ministerium beantwortet die Noten des Gesandten mit einer Ablehnung, und Preußen sendet Hohenlohe-Ingelfingen eine Abschrift mit seinem Bedauern — nachdem es geraten war, den Anspruch nur im Allgemeinen vorzubringen, da eine Entschädigung Gnade und kein Recht sei.
 - date: '1818-02-15'
+  id: 1818-friedrich-ludwig-dies-at-slawiecice
   when: 15 February 1818
   era: hohenlohe
   title: Friedrich Ludwig dies at Sławięcice
@@ -863,6 +930,7 @@
   title_de: Friedrich Ludwig stirbt in Sławięcice
   note_de: Zwei Jahre nach dem letzten erhaltenen Brief Triebenfelds an ihn; seine Erben nehmen den Anspruch auf, gebunden an das Familienmajorat, das verbietet, zu verkaufen oder zu teilen, was von den Gütern übrig ist.
 - date: '1820-01-31'
+  id: 1820-the-heirs-claim-is-refused
   when: 31 January 1820
   era: hohenlohe
   title: The heirs' claim is refused
@@ -878,6 +946,7 @@
 
 # --- The Miączyńska restitution ---
 - date: '1819-01-20'
+  id: 1819-prusimski-s-daughter-demands-that-prussia-pay
   when: 20 January 1819
   era: restitution
   title: Prusimski's daughter demands that Prussia pay the debts
@@ -891,6 +960,7 @@
   title_de: Prusimskis Tochter verlangt, dass Preußen die Schulden zahlt
   note_de: Michalina Miączyńska besitzt die Güter wieder seit 1807, doch die Hypotheken, die Hohenlohe-Ingelfingen darauf aufgenommen hat, stehen noch in den Registern — nach ihrer Rechnung 156.000 Taler. Über den russischen Gesandten in Berlin verlangt sie von Preußen, das die Güter eingezogen und verschenkt hat, sie zu tilgen; das Ministerium lehnt im Mai ab.
 - date: '1820-11-09'
+  id: 1820-the-court-of-appeal-keeps-the-case
   when: 9 November 1820
   era: restitution
   title: The Court of Appeal keeps the case before the courts
@@ -904,6 +974,7 @@
   title_de: Das Appellationsgericht hält die Sache vor den Gerichten
   note_de: 'Mit ihrer Einrede der Unzuständigkeit weist es das Appellationsgericht in Poznań zurück: eine aus einer Hypothekenverbindlichkeit entstandene Forderung gehöre vor die Gerichte — und in der Sache selbst hebt es das Urteil des Tribunals in Kalisch auf und ordnet an, den persönlichen Schuldner zu laden.'
 - date: '1821-09-04'
+  id: 1821-the-tsar-orders-the-judicial-course-not
   when: 4 September 1821
   era: restitution
   title: The Tsar orders the judicial course not obstructed
@@ -917,6 +988,7 @@
   title_de: Der Zar gebietet, den Rechtsweg nicht zu hemmen
   note_de: Die oberste Entscheidung folgt einem Bericht, der nur zwei Wege sah, die Sache zu lösen, den politischen und den gerichtlichen, und wo die Diplomatie versagte, sie den Zivilgerichten überließ.
 - date: '1826-07-17'
+  id: 1826-the-supreme-tribunal-confirms-the-restitution-cancelled
   when: July 1826
   era: restitution
   title: 'The Supreme Tribunal confirms: the restitution cancelled the debts'
@@ -930,6 +1002,7 @@
   title_de: 'Das Oberste Gericht bestätigt: die Restitution hob die Schulden auf'
   note_de: 'Sein endgültiges Urteil lässt den Rekurs Miączyńskas zu und bestätigt das Löschen der Hypothek aus den Registern: Konfiskation und Schenkung dauerten nur, solange die Ordnung dauerte, die sie hervorbrachte, und die Restitution sollte den Besitzer in die Fülle seiner Rechte zurücksetzen, nicht mit Schulden belasten, die er nie geschlossen hatte.'
 - date: '1827-02-10'
+  id: 1827-prussia-protests-for-its-creditor
   when: 10 February 1827
   era: restitution
   title: Prussia protests for its creditor
@@ -943,6 +1016,7 @@
   title_de: Preußen protestiert für seinen Gläubiger
   note_de: Der Kaufmann Weigel in Wrocław hielt 30.000 Taler an Hypotheken, die Hohenlohe-Ingelfingen auf Trąbczyn aufgenommen hatte, 1819 gelöscht und 1826 bestätigt; der preußische Gesandte bittet den russischen Außenminister, das Urteil aufheben zu lassen. Die Akte enthält keine Antwort.
 - date: '1827-09-01'
+  id: 1827-weigel-buys-the-zagorow-estates-at-auction
   when: 1 September 1827
   era: restitution
   title: Weigel buys the Zagórów estates at auction
@@ -956,6 +1030,7 @@
   title_de: Weigel ersteigert die Güter von Zagórów
   note_de: Carl Gottlieb Weigel, Bankier in Breslau, Sohn und Teilhaber Carl Ferdinands, ersteigert die mit den Schulden des Fürsten belasteten Güter von Zagórów für 1.000.000 polnische Gulden; dieselbe Firma verfolgt ihre Forderung auf Trąbczyn gegen Michalina Miączyńska.
 - date: '1829-10-04'
+  id: 1829-a-conflict-of-jurisdiction-is-authorised
   when: 4 October 1829
   era: restitution
   title: A conflict of jurisdiction is authorised
@@ -969,6 +1044,7 @@
   title_de: Ein Kompetenzkonflikt wird ermächtigt
   note_de: Der Verwaltungsrat nimmt Lubeckis Antrag an und ermächtigt die Finanzkommission, wegen der Zuständigkeit der Gerichte einen Kompetenzkonflikt zu erheben — während sie dem preußischen Konsul sagt, der Rat habe einstimmig anerkannt, dass gezahlt werden müsse.
 - date: '1830-09-22'
+  id: 1830-lubecki-disputes-the-sum-weigel-asks
   when: 22 September 1830
   era: restitution
   title: Lubecki disputes the sum Weigel asks
@@ -982,6 +1058,7 @@
   title_de: Lubecki bestreitet die Summe, die Weigel verlangt
   note_de: Weigel verlangt vom Königreich Polen 63.100 Taler, das Darlehen mit Zinsen und Kosten; der Finanzminister hält die Summe für überhöht, lässt die Güter schätzen, um den wirklich erlittenen Verlust zu ersetzen, und erwidert, 1803 sei Land zu hoch geschätzt worden.
 - date: '1832-03-20'
+  id: 1832-trabczyn-is-to-be-valued-again-after
   when: March 1832
   era: restitution
   title: Trąbczyn is to be valued again after the rising
@@ -995,6 +1072,7 @@
   title_de: Trąbczyn soll nach dem Aufstand erneut geschätzt werden
   note_de: 'Nach dem Novemberaufstand wird die Forderung wieder aufgenommen: ein Kommissar der Staatsdomänen wird mit der Schätzung Trąbczyns beauftragt, der Präsident der Bank von Polen mit der Regelung. Hier enden die Aufnahmen; sie zeigen nicht, ob Weigel je bezahlt wurde.'
 - date: '1834-10-28'
+  id: 1834-the-conflict-is-advised-away
   when: 28 October 1834
   era: restitution
   title: The conflict is advised away
@@ -1010,6 +1088,7 @@
 
 # --- The colonists' land and forest rights ---
 - date: '1840-07-29'
+  id: 1840-the-evangelicals-found-a-filial-at-zagorow
   when: 29 July 1840
   era: wlodzimierz
   title: The Evangelicals found a filial at Zagórów
@@ -1023,6 +1102,7 @@
   title_de: Die Evangelischen gründen ein Filial in Zagórów
   note_de: Mangels Mitteln ohne eigene Pfarrei, beschließen die Evangelischen der Gegend um Zagórów, die Kolonien von Trąbczyn darunter, ein Filial in Zagórów zu gründen, und wählen ihren ersten Kirchenrat. Breyer (1935) datiert das Filial auf 1833.
 - date: '1846-02-10'
+  id: 1846-the-colonies-ask-for-the-church-at
   when: 1845-1846
   era: wlodzimierz
   title: The colonies ask for the church at Łazińsk
@@ -1036,6 +1116,7 @@
   title_de: Die Kolonien bitten um die Kirche in Łazińsk
   note_de: Łazińsk, Michalinów, Stara Huta und Emilienheim bitten (23. November 1845), das Filial nach Łazińsk zu verlegen, das ein gemauertes Bethaus hat; die Besitzerin von Trąbczyn, Michalina Miączyńska, schreibt am 10. Februar 1846, sie würde Getreide und Brennholz geben, wenn Łazińsk Kirche und Pastor hätte. Der Sitz bleibt in Zagórów.
 - date: '1851-01-19'
+  id: 1851-michalina-miaczynska-dies-at-trabczyn
   when: 19 January 1851
   era: wlodzimierz
   title: Michalina Miączyńska dies at Trąbczyn
@@ -1049,6 +1130,7 @@
   title_de: Michalina Miączyńska stirbt in Trąbczyn
   note_de: Die Letzte der Prusimskis, die Trąbczyn 1807 zurückerhielt, stirbt in Trąbczyn; ihr Sohn Włodzimierz Miączyński hat das Gut nach ihr.
 - date: '1856-12'
+  id: 1856-zagorow-gets-a-pastor-of-its-own
   when: Christmas 1856
   era: wlodzimierz
   title: Zagórów gets a pastor of its own
@@ -1062,6 +1144,7 @@
   title_de: Zagórów bekommt einen eigenen Pastor
   note_de: Nach sechzehn Jahren als Filial von Grodziec bekommt die evangelische Gemeinde Zagórów, zu der die Kolonien von Trąbczyn gehören, mit Wilhelm Winkler einen eigenen Pastor. Chodyła und Breyer nennen 1858.
 - date: '1860-10-19'
+  id: 1860-the-owner-counterclaims-against-97-colonists
   when: 19 October 1860
   era: wlodzimierz
   title: The owner counterclaims against 97 colonists
@@ -1075,6 +1158,7 @@
   title_de: Der Besitzer klagt wider 97 Kolonisten
   note_de: Von den Kolonisten um ihre Rechte in seinem Wald verklagt, lädt Graf Włodzimierz Miączyński 97 von ihnen vor das Zivilgericht in Kalisz und beantragt festzustellen, dass der Vertrag, den Hohenlohe-Ingelfingen 1805 mit vierzehn Kolonisten schloss, ihn nicht binde — die Rückgabe des Gutes 1807 habe aufgehoben, was Hohenlohe-Ingelfingen eingegangen war. Wie das Gericht entschied, steht in den Akten nicht.
 - date: '1865-07-23'
+  id: 1865-the-owner-appeals-against-the-commissioners
   when: 23 July and 10/22 August 1865
   era: wlodzimierz
   title: The owner appeals against the commissioners
@@ -1091,6 +1175,7 @@
   title_de: Der Besitzer legt Berufung gegen die Kommissare ein
   note_de: Graf Włodzimierz Miączyński bittet die Kalischer Kommission für Bauernangelegenheiten, zwei Entscheidungen der Bauernbefreiung aufzuheben — die Zuerkennung einer Weide für das Vieh des Krystian Lippeldt aus einem Nachbardorf an den „smugi“ des Vorwerks Włodzimirów durch Baron von Rosen und die Weisung des Kommissars des 5. Bezirks, sechs Höfe von Nowawies den Bauern zurückzugeben, die sie vor 1856 verlassen hatten und deren Land er inzwischen zum Vorwerk geschlagen hatte.
 - date: '1868-02-08'
+  id: 1868-the-colonists-of-lazinsk-are-given-their
   when: 8 February 1868
   era: wlodzimierz
   title: The colonists of Łazińsk are given their land
@@ -1107,6 +1192,7 @@
   title_de: Die Kolonisten von Łazińsk erhalten ihr Land
   note_de: Nach der russischen Reform von 1864, die den Bauern das Land zu Eigentum gab, das sie bewirtschafteten, verzeichnet die bestätigte Liquidationstabelle der Kolonie 91 Höfe, die Schule, den Friedhof und das Gemeindeland sowie ein Liquidationskapital von 10.055 Rubeln für den früheren Besitzer; ihre Abschrift lässt den Siedlern Weide und Leseholz im Wald „Studzianka“, zweimal in der Woche, und nichts darüber hinaus.
 - date: '1868-08-22'
+  id: 1868-the-colonists-of-lazinsk-petition-warsaw-for
   when: 6/18 December 1867 and 10/22 August 1868
   era: wlodzimierz
   title: The colonists of Łazińsk petition Warsaw for their forest rights
@@ -1123,6 +1209,7 @@
   title_de: Die Kolonisten von Łazińsk bitten Warschau um ihre Waldrechte
   note_de: Die Kolonisten bitten das Konstituierende Komitee in Warschau, die Rechte aus dem Privileg des Fürsten Hohenlohe von 1805 zu bestätigen — Weide im Studzienka-Revier, Streu und eine Lehmgrube —, die ihnen der Besitzer, wie sie schreiben, seit 1838 genommen habe, wobei er vor dem Kommissar falsche Zeugen stellte; drei Bittschriften nach Kalisch 1867 hatten keine Entscheidung gebracht.
 - date: '1878-05-08'
+  id: 1878-the-foundation-stone-of-the-evangelical-church
   when: 8 May 1878
   era: wlodzimierz
   title: The foundation stone of the Evangelical church of Zagórów
@@ -1136,6 +1223,7 @@
   title_de: Grundsteinlegung der evangelischen Kirche von Zagórów
   note_de: Pastor Erdmann legt den Grundstein; die Kolonisten bringen 8.000 Rubel auf, das Ministerium gibt 3.000 und die Stadt 110 Stämme aus ihrem Wald. Geweiht wird die Kirche nach mündlicher Überlieferung am ersten Advent 1882.
 - date: '1882'
+  id: 1882-the-pastor-of-zagorow-reports-on-his
   when: '1882'
   era: wlodzimierz
   title: The pastor of Zagórów reports on his parish
@@ -1152,6 +1240,7 @@
   title_de: Der Pastor von Zagórów berichtet über seine Gemeinde
   note_de: In seinem Jahresbericht an das Warschauer Konsistorium verzeichnet Pastor E. Erdmann für die Gemeinde Zagórów eine gemauerte Kirche, der noch Taufstein, Orgel und Glocken fehlen, acht Schulen mit etwa 240 Kindern, acht Friedhöfe und 1.597 Kommunikanten, und für ihr Filial Lissewo-Pyzdry fünf Schulen und 734 Kommunikanten.
 - date: '1894-10-12'
+  id: 1894-the-forest-rights-are-given-up-for
   when: 12 October 1894
   era: wlodzimierz
   title: The forest rights are given up for land
@@ -1167,6 +1256,7 @@
 
 # --- The twentieth century ---
 - date: '1911'
+  id: 1911-wlodzimierow-is-parcelled-out
   when: about 1911
   era: twentieth-century
   title: Włodzimierow is parcelled out
@@ -1180,6 +1270,7 @@
   title_de: Włodzimierow wird parzelliert
   note_de: Das übrige Land des Gutshofs, von einem Mann namens Jesse gekauft und Włodzimierow genannt, wird parzelliert, fast alles an deutsche Siedler.
 - date: '1935'
+  id: 1935-albert-breyer-visits-the-german-settlements
   when: '1935'
   era: twentieth-century
   title: Albert Breyer visits the German settlements
@@ -1193,6 +1284,7 @@
   title_de: Albert Breyer besucht die deutschen Siedlungen
   note_de: 'Der Königsberger Historiker beginnt seine Gänge durch die deutschen Dörfer der Gemeinde Trąbczyn und schreibt auf, woran sich die Siedler erinnern, und zählt ihre Höfe: die Bauern von Łazińsk, 1840 87, sind 1935 146.'
 - date: 1936-07
+  id: 1936-breyer-in-lazinsk-and-emilienheim
   when: July 1936
   era: twentieth-century
   title: Breyer in Łazińsk and Emilienheim
@@ -1206,6 +1298,7 @@
   title_de: Breyer in Łazińsk und Emilienheim
   note_de: Er zeichnet ihr Land und ihre Schulen auf, wer nach Wolhynien, Russland, Amerika oder Brasilien ging, wie sie sprachen und wie sie ihre Gräber bezeichneten — der letzte Bericht über die Siedlungen, bevor ihre Welt endete.
 - date: '1940-04-01'
+  id: 1940-the-commune-of-trabczyn-becomes-the-amtsbezirk
   when: 1 April 1940
   era: twentieth-century
   title: The commune of Trąbczyn becomes the Amtsbezirk Drommin
@@ -1219,6 +1312,7 @@
   title_de: Die Gemeinde Trąbczyn wird zum Amtsbezirk Drommin
   note_de: Die deutsche Besatzung benennt die Landgemeinde um — vorläufig von November 1939, bestätigt am 18. Mai 1943 — und verwaltet sie von einem Amtskommissar in Grabina aus.
 - date: '1940-07'
+  id: 1940-a-ghetto-in-zagorow
   when: July 1940
   era: twentieth-century
   title: A ghetto in Zagórów
@@ -1232,6 +1326,7 @@
   title_de: Ein Ghetto in Zagórów
   note_de: 'Die Deutschen richten in Zagórów, wo 1939 etwa 630 Juden lebten, ein offenes Ghetto ein und siedeln Juden des Kreises Konin dorthin um: etwa 2.170 Menschen, fast drei Viertel davon mittellose Flüchtlinge.'
 - date: '1941-09'
+  id: 1941-the-jews-of-zagorow-are-murdered
   when: September 1941
   era: twentieth-century
   title: The Jews of Zagórów are murdered

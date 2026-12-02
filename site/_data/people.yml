@@ -2142,15 +2142,15 @@
   name: "Łukomski"
   heading: "Łukomski (family)"
   heading_de: "Łukomski (Familie)"
-  count: 2
-  docs: 1
+  count: 4
+  docs: 2
   eras: ["prusimski-boundary"]
   life: "documented 1589"
   life_de: "belegt 1589"
   bio: "The family named from Łukom, the estate next to Trąbczyn, which it held in the sixteenth century. In 1589 Thomas Łukomski was sued by Albertus Trąmpczyński for building a pond at Łukom that flooded the woods and meadows of Trąbczyn."
   bio_de: "Die Familie, die sich nach Łukom nannte, dem Nachbargut von Trąbczyn, das ihr im 16. Jahrhundert gehörte. 1589 wurde Thomas Łukomski verklagt, weil er dort einen Teich angelegt hatte, der Wälder und Wiesen von Trąbczyn überschwemmte."
   span: "1589"
-  letters: [{id: "1", uid: "app536017-1", url: "/documents/app536017/1/", unit_label: "APP 53/6/0/-/17", n: 2}]
+  letters: [{id: "1", uid: "app536017-1", url: "/documents/app536017/1/", unit_label: "APP 53/6/0/-/17", n: 2}, {id: "2", uid: "app536017-2", url: "/documents/app536017/2/", unit_label: "APP 53/6/0/-/17", n: 2}]
 - slug: "luszczewski"
   name: "Łuszczewski"
   heading: "Łuszczewski, Jan Paweł"
@@ -3513,7 +3513,7 @@
   name: "Stein"
   heading: "Stein, Heinrich Friedrich Karl vom"
   heading_de: "Stein, Heinrich Friedrich Karl vom"
-  count: 14
+  count: 15
   docs: 11
   eras: ["hohenlohe"]
   life: "1757-1831"
@@ -3521,7 +3521,7 @@
   bio: "Prussian reforming minister, and at the Congress of Vienna an adviser to Tsar Alexander I. In 1806, as minister, he lent money to Peter Friedrich von Triebenfeld, and in 1815 Prince Hohenlohe-Ingelfingen asked him to put the claim to Trąbczyn to the Tsar."
   bio_de: "Heinrich Friedrich Karl vom Stein, preußischer Reformminister und auf dem Wiener Kongress Berater Zar Alexanders. 1806 lieh er als Minister Triebenfeld Geld; 1815 bat Hohenlohe-Ingelfingen ihn, den Trąbczyner Anspruch dem Zaren vorzutragen."
   span: "1806–1815"
-  letters: [{id: "179", uid: "oe1bu9454-179", url: "/documents/oe1bu9454/179/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "26", uid: "oe1bu9454-26", url: "/documents/oe1bu9454/26/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "36", uid: "oe1bu9454-36", url: "/documents/oe1bu9454/36/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "33", uid: "oe1bu9454-33", url: "/documents/oe1bu9454/33/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "35", uid: "oe1bu9454-35", url: "/documents/oe1bu9454/35/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "288", uid: "oe1bu9454-288", url: "/documents/oe1bu9454/288/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "5", uid: "iiihamdaiiinr12765-5", url: "/documents/iiihamdaiiinr12765/5/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "9", uid: "iiihamdaiiinr12765-9", url: "/documents/iiihamdaiiinr12765/9/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "6", uid: "iiihamdaiiinr12765-6", url: "/documents/iiihamdaiiinr12765/6/", unit_label: "III. HA MdA, III Nr. 12765", n: 3}, {id: "292", uid: "oe1bu9454-292", url: "/documents/oe1bu9454/292/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "10", uid: "iiihamdaiiinr12765-10", url: "/documents/iiihamdaiiinr12765/10/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}]
+  letters: [{id: "179", uid: "oe1bu9454-179", url: "/documents/oe1bu9454/179/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "26", uid: "oe1bu9454-26", url: "/documents/oe1bu9454/26/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "36", uid: "oe1bu9454-36", url: "/documents/oe1bu9454/36/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "33", uid: "oe1bu9454-33", url: "/documents/oe1bu9454/33/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "35", uid: "oe1bu9454-35", url: "/documents/oe1bu9454/35/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "288", uid: "oe1bu9454-288", url: "/documents/oe1bu9454/288/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "5", uid: "iiihamdaiiinr12765-5", url: "/documents/iiihamdaiiinr12765/5/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "9", uid: "iiihamdaiiinr12765-9", url: "/documents/iiihamdaiiinr12765/9/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "6", uid: "iiihamdaiiinr12765-6", url: "/documents/iiihamdaiiinr12765/6/", unit_label: "III. HA MdA, III Nr. 12765", n: 4}, {id: "292", uid: "oe1bu9454-292", url: "/documents/oe1bu9454/292/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "10", uid: "iiihamdaiiinr12765-10", url: "/documents/iiihamdaiiinr12765/10/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}]
 - slug: "stenger"
   name: "Stenger"
   heading: "Stenger"
@@ -3708,8 +3708,8 @@
   name: "Trąmpczyński (Otto-Trąmpczyński)"
   heading: "Trąmpczyński (family)"
   heading_de: "Trąmpczyński (Familie)"
-  count: 8
-  docs: 4
+  count: 15
+  docs: 7
   eras: ["prusimski-boundary"]
   relevant: true
   relevant_rank: 8
@@ -3718,7 +3718,7 @@
   bio: "The family that held Trąbczyn in the sixteenth and seventeenth centuries and took its name from it, with the by-name Otto. In 1589 Albertus Trąmpczyński sued his neighbour Thomas Łukomski over a pond that flooded his woods. In 1644 four brothers of the family and their widowed mother were condemned by default at the suit of their neighbour Jerzy Chełmski of Łukom."
   bio_de: "Die Familie, der Trąbczyn im 16. und 17. Jahrhundert gehörte und die sich nach dem Gut nannte, mit dem Beinamen Otto. 1589 verklagte Albertus Trąmpczyński seinen Nachbarn Thomas Łukomski wegen eines Teichs, der seine Wälder überschwemmte. 1644 wurden vier Brüder der Familie und ihre verwitwete Mutter auf Klage ihres Nachbarn Jerzy Chełmski von Łukom in Abwesenheit verurteilt."
   span: "1589–1791"
-  letters: [{id: "1", uid: "app536017-1", url: "/documents/app536017/1/", unit_label: "APP 53/6/0/-/17", n: 1}, {id: "1", uid: "app536036-1", url: "/documents/app536036/1/", unit_label: "APP 53/6/0/-/36", n: 3}, {id: "1", uid: "app53150kaliszgr425-1", url: "/documents/app53150kaliszgr425/1/", unit_label: "53/15/0/-/Kalisz Gr.425", n: 1}, {id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 3}]
+  letters: [{id: "1", uid: "app536017-1", url: "/documents/app536017/1/", unit_label: "APP 53/6/0/-/17", n: 1}, {id: "2", uid: "app536017-2", url: "/documents/app536017/2/", unit_label: "APP 53/6/0/-/17", n: 1}, {id: "3", uid: "app536017-3", url: "/documents/app536017/3/", unit_label: "APP 53/6/0/-/17", n: 3}, {id: "4", uid: "app536017-4", url: "/documents/app536017/4/", unit_label: "APP 53/6/0/-/17", n: 3}, {id: "1", uid: "app536036-1", url: "/documents/app536036/1/", unit_label: "APP 53/6/0/-/36", n: 3}, {id: "1", uid: "app53150kaliszgr425-1", url: "/documents/app53150kaliszgr425/1/", unit_label: "53/15/0/-/Kalisz Gr.425", n: 1}, {id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 3}]
 - slug: "triebenfeld"
   name: "v. Triebenfeld"
   heading: "Triebenfeld, Peter Friedrich August von"

@@ -1,0 +1,237 @@
+{
+ "letter_id": "4",
+ "seq_archival": 4,
+ "parent_letter": "",
+ "unit": "app536017",
+ "uid": "app536017-4",
+ "pad": "app536017-004",
+ "permalink": "/documents/app536017/4/",
+ "doc_type": "decree",
+ "era": "prusimski-boundary",
+ "themes": [],
+ "date_iso": "1589-06-12",
+ "date_precision": "day",
+ "date_source": "sitting",
+ "date_display": "1589-06-12",
+ "date_inferred_from": "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The entry follows, on the same leaves, the decrees on the flooding that the boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) dates to the Monday before St Vitus, 12 June. The entry itself has no date.",
+ "year": 1589,
+ "month": 6,
+ "day": 12,
+ "place": "Konin",
+ "sender": "",
+ "recipient": "",
+ "line_start": 19,
+ "line_end": 25,
+ "uncertainty_count": 0,
+ "has_damage": 0,
+ "rough_transcription": 0,
+ "language": "la",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "supplements",
+   "target": "3",
+   "note": "The same plaintiffs against the same defendant (\"Eorundem Visio\"), over the manor farm of Drzezgi instead of the pond."
+  }
+ ],
+ "estates": [
+  "trabczyn",
+  "szetlewek"
+ ],
+ "is_missing": 0,
+ "n_lines": 4,
+ "n_pages": 2,
+ "text": "Eorundem Visio\nEx certis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,\nin eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+ "text_reading": "Eorundem Visio\n\nEx certis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,\n\nin eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0029_a1",
+   "line_start": 21,
+   "line_end": 22,
+   "n_lines": 2,
+   "diplomatic": "Eorundem Visio\nEx certis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,",
+   "transcription": "Eorundem Visio\nEx certis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,",
+   "reading": "Eorundem Visio\n\nEx certis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,",
+   "paragraphs": [
+    "Eorundem Visio",
+    "Ex certis partium infrascriptarum Controversiis super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinscze Othowie de minori Sethliewo sortium suarum haeredes fratres germani filii vero et successores legitimi olim Nobilis Nicolai Thrampczinski Otha Actores Nobilem Albertum Thrampczinski Otha in Thrampczino et alibi sortis eius haeredem citt[averun]t secundo post paenam Contumaciae pro eo: quia ipse temere rebelliter ac violenter praedii Drzezgi proprii Actorum patris ipsorum inter patrem suum ac Actorum necnon tertium patruum divisione perpetua cessi non modicam quantitatem arratorum agrorum et pratorum zaroszly bene notabilium sulcorum in eisdem zaroszliach praedium Drzezgi semper in haereditate Thrampczino consisten~ antiquitus pertinen~ et patrem Actorum vigore divisionis perpetuae spectan~ et pacifice possessorum videlicet in longitudinem incipiendo a granitie Kurowo Sethlyewo et Biskupicze, tendendoque per fluvium qui cadit in lacum dictum Garmyn, et ex lacu Garmyn dicto usque in stagnum commune et indivisum in haereditate Trampczino iacen~, a stagno vero usque ad granities minoris et maioris Sethliewo pratis paratis y zaroslimy lankamy praedii dicti Drzezgi: ad latitudinem vero ab agris eiusdem praedii per Actores hucusque arratis et cultis usque ad stagnum praefatum commune,"
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": true,
+   "para_lines": [
+    1
+   ],
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "doc_line_start": 1,
+   "doc_line_end": 2,
+   "by_paragraph": true
+  },
+  {
+   "page": 2,
+   "page_id": "0029_a2",
+   "line_start": 24,
+   "line_end": 24,
+   "n_lines": 1,
+   "diplomatic": "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+   "transcription": "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+   "reading": "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso",
+   "paragraphs": [
+    "in eadem haereditate Trampczino iacen~ nuper ut praemissum est actoribus eiusdem praedii illorum proprii antiquitus pacifice possessi violenter occupat ademit et possedit et sibi Actorum fundum appropriat quam suam huiusmodi violentam praedii suprascripti cum pratis Actorum occupationem et ademptionem ipsi Actores taxarunt sibi ad quatuor millia florenorum pecuniae Polonicalis et totidem damni Citatione ipsa cum sua copia praemissa latius enarrante Judicium praesens terrestre Coninense Ad affectationem Juridicam partis Citatae Juri communi inhaerendo decrevit praesentibusque decernit Visionem Juridicam Nihilominusque addidit prout praesentibus addit Ministerialem terrestrem quem sibi pars Citata elegerit Ad videndum videlicet et conspiciendum quo in loco cuius in fundo iniuria praefata illata necne quam Visionem pars Citata sumptibus propriis Ministeriali conducto a data praesentis decreti recte in sex septimanis consensu partium ad id accedente in loco differentiarum expedire debet Sub paenis Judicialibus per partem Citatam in deffectu expeditionis succumben~ et lucran~ Cui Visioni partes ambae interesse debent: qua itaque Visione ut praemissum est expedita vel non partes ambae praefatae habiturae sunt terminum peremptorium in proximis futuris terminis terrestribus Coninensibus proxime et immediate in Conin celebrandis ad audiendum a praefata Visione Juris restitutionem coram Judicio per Ministerialem et alia omnia quae Juris erit in ipsa causa agendum mix~ Visionis decretum praesens conservationem termini et acta Nullius partis Jure laeso"
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": true,
+   "continues_next": false,
+   "para_lines": [],
+   "scan": "APP_53_6_0_17_0029_a2-L4_02.jpg",
+   "doc_line_start": 3,
+   "doc_line_end": 3,
+   "by_paragraph": true
+  }
+ ],
+ "mentions": [
+  {
+   "entity": "trampczynski",
+   "display": "Trąmpczyński (Otto-Trąmpczyński)",
+   "kind": "person",
+   "surface": "Thrampczinscze",
+   "page": 1,
+   "page_id": "0029_a1",
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "line": 22,
+   "doc_line": 2
+  },
+  {
+   "entity": "trampczynski",
+   "display": "Trąmpczyński (Otto-Trąmpczyński)",
+   "kind": "person",
+   "surface": "Thrampczinski",
+   "page": 1,
+   "page_id": "0029_a1",
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "line": 22,
+   "doc_line": 2
+  },
+  {
+   "entity": "trampczynski",
+   "display": "Trąmpczyński (Otto-Trąmpczyński)",
+   "kind": "person",
+   "surface": "Thrampczinski",
+   "page": 1,
+   "page_id": "0029_a1",
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "line": 22,
+   "doc_line": 2
+  }
+ ],
+ "mentions_english": [],
+ "place_canonical": "Konin",
+ "place_mentions": [
+  {
+   "entity": "konin",
+   "display": "Konin",
+   "kind": "place",
+   "surface": "Coninensem",
+   "page": 1,
+   "page_id": "0029_a1",
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "line": 22,
+   "doc_line": 2
+  },
+  {
+   "entity": "szetlew",
+   "display": "Szetlew",
+   "kind": "place",
+   "surface": "Sethliewo",
+   "page": 1,
+   "page_id": "0029_a1",
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "line": 22,
+   "doc_line": 2
+  },
+  {
+   "entity": "szetlewek",
+   "display": "Szetlewek",
+   "kind": "place",
+   "surface": "Sethliewo",
+   "page": 1,
+   "page_id": "0029_a1",
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "line": 22,
+   "doc_line": 2
+  },
+  {
+   "entity": "trabczyn",
+   "display": "Trąbczyn",
+   "kind": "place",
+   "surface": "Trampczino",
+   "page": 1,
+   "page_id": "0029_a1",
+   "scan": "APP_53_6_0_17_0029_a1-L4_01.jpg",
+   "line": 22,
+   "doc_line": 2
+  },
+  {
+   "entity": "konin",
+   "display": "Konin",
+   "kind": "place",
+   "surface": "Coninense",
+   "page": 2,
+   "page_id": "0029_a2",
+   "scan": "APP_53_6_0_17_0029_a2-L4_02.jpg",
+   "line": 24,
+   "doc_line": 3
+  },
+  {
+   "entity": "konin",
+   "display": "Konin",
+   "kind": "place",
+   "surface": "Coninensibus",
+   "page": 2,
+   "page_id": "0029_a2",
+   "scan": "APP_53_6_0_17_0029_a2-L4_02.jpg",
+   "line": 24,
+   "doc_line": 3
+  },
+  {
+   "entity": "konin",
+   "display": "Konin",
+   "kind": "place",
+   "surface": "Conin",
+   "page": 2,
+   "page_id": "0029_a2",
+   "scan": "APP_53_6_0_17_0029_a2-L4_02.jpg",
+   "line": 24,
+   "doc_line": 3
+  },
+  {
+   "entity": "trabczyn",
+   "display": "Trąbczyn",
+   "kind": "place",
+   "surface": "Trampczino",
+   "page": 2,
+   "page_id": "0029_a2",
+   "scan": "APP_53_6_0_17_0029_a2-L4_02.jpg",
+   "line": 24,
+   "doc_line": 3
+  }
+ ],
+ "translation_status": "draft",
+ "translation": [
+  {
+   "page": 1,
+   "en": "The inspection of the same parties\n\nOut of certain disputes of the underwritten parties, upon a written citation of the Konin land court, whereby the Honourable Nicolaus and Joannes Trąmpczyński Otha of Lesser Szetlewo, heirs of their shares, full brothers, and sons and lawful successors of the late Honourable Nicolaus Trąmpczyński Otha, Plaintiffs, have cited the Honourable Albertus Trąmpczyński Otha, heir of his share in Trąbczyn and elsewhere, for the second time after the penalty of contumacy — for this reason: that he himself, rashly, as a rebel and by violence, of the manor farm of Drzezgi, the own farm of the Plaintiffs' father, which fell to him by a perpetual division between his father and that of the Plaintiffs and also a third, the paternal uncle — no small quantity of ploughed fields and of meadows, thickets, of a good and notable number of furrows, in those same thickets, the manor farm of Drzezgi standing always in the estate of Trąbczyn, belonging from of old and pertaining to the Plaintiffs' father by force of the perpetual division, and peacefully possessed; namely, in length, beginning from the boundary of Kurowo, Szetlewo and Biskupice, and running along the river which falls into the lake called Garmyn, and from the lake called Garmyn as far as the pond, common and undivided, lying in the estate of Trąbczyn, and from the pond as far as the boundaries of Lesser and Greater Szetlewo, with meadows cleared and with the overgrown meadows of the manor farm called Drzezgi; and in breadth from the fields of that same manor farm, ploughed and tilled by the Plaintiffs until now, as far as the aforesaid common pond,"
+  },
+  {
+   "page": 2,
+   "en": "lying in the same estate of Trąbczyn — lately, as aforesaid, from the plaintiffs of that same manor farm, their own, possessed peacefully from of old, he by violence occupies, has taken away and has possessed it, and makes the Plaintiffs' ground his own; which violent occupation and taking by him of the above-written manor farm, with the meadows, the Plaintiffs themselves have valued for themselves at four thousand florins of Polish money, and as much again in damages; the citation itself, with its copy, setting out the aforesaid more fully.\n\nThe present land court of Konin, at the legal request of the cited party, adhering to the common law, has decreed and by these presents decrees a judicial site inspection; and none the less it has added, as by these presents it adds, a land court Messenger, whom the cited party shall choose for itself, namely to see and to inspect in what place and on whose ground the aforesaid injury was inflicted or not. Which inspection the cited party, at its own expense, having hired the Messenger, from the date of the present decree, within exactly six weeks, the consent of the parties being added thereto, is bound to carry out at the place of the differences, under the judicial penalties, to be lost and won by the cited party in default of the carrying out. At which inspection both parties are bound to be present. And so, whether the inspection has been carried out as aforesaid or not, both the aforesaid parties shall have a peremptory term at the next future land court terms of Konin, to be held next and immediately at Konin, to hear, upon the aforesaid inspection, the restitution of right before the court through the Messenger, and to do all else that shall be of law in the said cause — the present decree of inspection, the keeping of the term, and the record, with no party's right harmed."
+  }
+ ],
+ "text_english": "The inspection of the same parties\n\nOut of certain disputes of the underwritten parties, upon a written citation of the Konin land court, whereby the Honourable Nicolaus and Joannes Trąmpczyński Otha of Lesser Szetlewo, heirs of their shares, full brothers, and sons and lawful successors of the late Honourable Nicolaus Trąmpczyński Otha, Plaintiffs, have cited the Honourable Albertus Trąmpczyński Otha, heir of his share in Trąbczyn and elsewhere, for the second time after the penalty of contumacy — for this reason: that he himself, rashly, as a rebel and by violence, of the manor farm of Drzezgi, the own farm of the Plaintiffs' father, which fell to him by a perpetual division between his father and that of the Plaintiffs and also a third, the paternal uncle — no small quantity of ploughed fields and of meadows, thickets, of a good and notable number of furrows, in those same thickets, the manor farm of Drzezgi standing always in the estate of Trąbczyn, belonging from of old and pertaining to the Plaintiffs' father by force of the perpetual division, and peacefully possessed; namely, in length, beginning from the boundary of Kurowo, Szetlewo and Biskupice, and running along the river which falls into the lake called Garmyn, and from the lake called Garmyn as far as the pond, common and undivided, lying in the estate of Trąbczyn, and from the pond as far as the boundaries of Lesser and Greater Szetlewo, with meadows cleared and with the overgrown meadows of the manor farm called Drzezgi; and in breadth from the fields of that same manor farm, ploughed and tilled by the Plaintiffs until now, as far as the aforesaid common pond,\n\nlying in the same estate of Trąbczyn — lately, as aforesaid, from the plaintiffs of that same manor farm, their own, possessed peacefully from of old, he by violence occupies, has taken away and has possessed it, and makes the Plaintiffs' ground his own; which violent occupation and taking by him of the above-written manor farm, with the meadows, the Plaintiffs themselves have valued for themselves at four thousand florins of Polish money, and as much again in damages; the citation itself, with its copy, setting out the aforesaid more fully.\n\nThe present land court of Konin, at the legal request of the cited party, adhering to the common law, has decreed and by these presents decrees a judicial site inspection; and none the less it has added, as by these presents it adds, a land court Messenger, whom the cited party shall choose for itself, namely to see and to inspect in what place and on whose ground the aforesaid injury was inflicted or not. Which inspection the cited party, at its own expense, having hired the Messenger, from the date of the present decree, within exactly six weeks, the consent of the parties being added thereto, is bound to carry out at the place of the differences, under the judicial penalties, to be lost and won by the cited party in default of the carrying out. At which inspection both parties are bound to be present. And so, whether the inspection has been carried out as aforesaid or not, both the aforesaid parties shall have a peremptory term at the next future land court terms of Konin, to be held next and immediately at Konin, to hear, upon the aforesaid inspection, the restitution of right before the court through the Messenger, and to do all else that shall be of law in the said cause — the present decree of inspection, the keeping of the term, and the record, with no party's right harmed.",
+ "summary_en": "In 1589 the same brothers, Nicolaus and Joannes Trąmpczyński Otha, heirs of their shares in Lesser Szetlewo and sons of the late Nicolaus, sued Albertus Trąmpczyński Otha before the land court at Konin again, this time over the manor farm of Drzezgi in the estate of Trąbczyn. It had fallen to their father, they said, in a perpetual division between Albertus's father, their own and a third, an uncle, and had always been peacefully possessed. Albertus had lately taken it by force, with fields, meadows and thickets. The bounds are described: in length from the boundary of Kurowo, Szetlewo and Biskupice along the river that falls into the lake called Garmyn, and from the lake to the common pond in the estate of Trąbczyn, and from the pond to the boundaries of Lesser and Greater Szetlewo; in breadth from the plaintiffs' fields to the pond. They valued the seizure at four thousand Polish florins and as much again in damages. At the defendant's request the court ordered an inspection of the ground within six weeks and gave both parties a final term.",
+ "summary_de": "1589 verklagen dieselben Brüder Nicolaus und Joannes Trąmpczyński Otha, Erben ihrer Anteile an Klein-Szetlewo und Söhne des verstorbenen Nicolaus, vor dem Landgericht in Konin noch einmal Albertus Trąmpczyński Otha, diesmal um das Vorwerk Drzezgi im Gut Trąbczyn. Es sei ihrem Vater bei einer ewigen Teilung zwischen dem Vater des Albertus, ihrem eigenen und einem dritten, einem Onkel, zugefallen und immer ruhig besessen worden. Albertus habe es kürzlich mit Gewalt genommen, dazu Äcker, Wiesen und Gebüsch. Die Grenzen werden beschrieben: in der Länge von der Grenze von Kurowo, Szetlewo und Biskupice den Fluss entlang, der in den See Garmyn fällt, und vom See zum gemeinsamen Teich im Gut Trąbczyn, vom Teich bis zu den Grenzen von Klein- und Groß-Szetlewo; in der Breite von den Äckern der Kläger bis zum Teich. Die Kläger schätzen die Wegnahme auf viertausend polnische Gulden und ebenso viel Schadenersatz. Auf Antrag des Beklagten ordnet das Gericht eine Besichtigung im Gelände binnen sechs Wochen an und setzt beiden Parteien einen letzten Termin.",
+ "reading": {}
+}

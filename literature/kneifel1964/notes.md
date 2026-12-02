@@ -111,7 +111,8 @@ scattered. The excerpt, 23 printed pages:
   420 610", the figure p. 256 explains the leaving-out of Zagórów from,
   with Pastor Doberstein's quoted reasoning that the ratio of the German-
   and Polish-language confirmands is the decisive measure. Kept from "Nach
-  diesen Einzelzahlen" to the end of his second quotation; the
+  diesen Einzelzahlen" to the end of his second quotation (since 2026-12-01 to
+  the sentence naming the source); the
   church-wide German/Polish ratio debate that follows is not the
   edition's ground.
 
@@ -145,7 +146,51 @@ p. 41's "Trombezyn" is the estate.
 
 ## The text
 
-The German transcription is taken over as the editor's file has it, nothing
+**Corrected against the printed page, 2026-12-01.** The editor asked about "D ob
+erst ein" and the undated figures of p. 257 (to-do t116). The print has "Pastor
+Doberstein", and it has the Polish letters the transcription lacks: the editor's
+file is a scan's OCR, and what these notes called the print's slips are nearly
+all the OCR's ("Trombezyn" is Trombczyn, "Zagörow" and "Zagö-röw" are Zagórow
+and Zagórów, "Lazinsk" is Łazinsk, "Prazuehy" Prażuchy, "Golonisten" Colonisten).
+Every one of the 23 pages was read on the page image at 190 dpi with a fresh
+Tesseract pass (deu+pol) as the finder; the corrections are in
+`print_corrections.txt`, applied by `make_original.py` to the German and to the
+same names in the English. **The editor's German
+file on J: was corrected the same day, at their word** ("Can you fix the markdown
+file on J?"): the whole book re-read by Tesseract (deu+pol at 300 and 400 dpi, pol,
+deu), aligned word by word; a change taken where at least two passes agree and the
+lists were read through, the doubtful ones looked at on the page (some 300 crops;
+a random 56 of the changes were right but one, since put back; "Slesin" was found wrong later, outside the sample: by that measure a
+few dozen of the changes nobody looked at may be wrong, so a name that matters is
+checked on the page). Every change is in
+`source_corrections_2026-12-01.tsv`; page marks, note marks, headings and figures
+are unchanged but for the closing quotation marks read as "44" and "66", "2" for Ż,
+and the excerpt's own note numbers. The old file stands beside it, "(before the
+correction of 2026-12-01)". The excerpt cut from it agreed with the reading by eye
+of the 23 pages but for "Iłow", "Iłower", "Czołchański" and "Kołoer", where the file
+is right. Tesseract's one invention found: "Ślesin" for Slesin (put back). **The
+English file on J: was corrected the same day** (the editor's yes): each page takes the
+German page's corrected names and misread words where the old form stands there, and
+the closing quotation marks read as 66 and 44 (some 1,900 words; every change in
+`source_corrections_english_2026-12-01.tsv`; backup beside it); Claude's wording is
+not touched. Doing it showed fourteen more places to put right in the German: six changes of
+the first pass that were wrong ("Zwanęsaufenthalt", "Rudolf Ender" for Kindler,
+"Łuterskie", "Słowakischen", "Władimir-Wolynsk", "Łochów") and eight words missed
+("Szląskie", "Ksiądz" twice, "Górnośląski", "Dąbczyński", "Schulklasse", two missing spaces). After
+that every changed form with an initial Ł or Ś was looked at, and 83 odd forms. Not corrected: spaced (gesperrt) words partly
+joined, note marks the OCR garbled, words run together at a page's foot; a few
+names may still lack a letter. In the excerpt, what is left: the
+paragraphs the OCR ran together or broke at a note, some note marks, and the
+print's own slips ("Dämonenkammern" p. 91, "ausTurek" p. 166).
+
+**p. 257**: kept now to "... des Generalsuperintendenten D. Bursche und des Pastors
+Buzek.", the sentence that names the source (Rocz. Ew. 1925); the year of the
+figures, 1923, stands on p. 256, and a line in square brackets at the cut says
+so. The total checks: the dioceses' souls of p. 256 (55 000, 62 610, 120 000,
+58 000, 80 000, 45 000) make 420 610, the confirmands 10 793, 9141 and 1652; the
+500 of Posen and Pomerelia are not in it.
+
+The first account of the text, for the record: the German transcription is taken over as the editor's file has it, nothing
 tidied: the print's slips stand ("Prazuehy" for Prazuchy, "Arheit" p. 236,
 "Golonisten" p. 90, the mangled quotation marks „…"66" and the broken words
 at the page breaks, "des18. / Jahrhunderts", "Zagö-röw"), as do the notes'

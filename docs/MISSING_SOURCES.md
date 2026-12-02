@@ -101,9 +101,9 @@ Wanted: leaf 543v (Łukom, Łomów, Imielno, Myszaków in the 1791 grain-levy ta
 
 ### APP 53/6/0/-/17, Inscriptiones, relationes, decreta [inducta] 1589
 
-In the edition: one entry, leaves 27v-28 (app536017)
+In the edition: four entries, leaves 27-29 (app536017)
 
-Wanted: leaves 22-23v, 28-29 and 32v-35v: the Trąmpczyński suit over the mill between Trąbczyn and Szetlewo (two of these entries are on the editor's scans and not transcribed: docs/TODO.md, section 7)
+Wanted: leaves 22-23v and 32v-35v: the Trąmpczyński suit over the mill between Trąbczyn and Szetlewo (leaves 28-29 are in, 2026-12-01)
 
 - 22-23v, 28-29, 32v-35v - Szetlew
 
@@ -144,7 +144,7 @@ In the edition: 31 entries, the holding kdw; the volumes as HTML on the editor's
 
 Wanted: the entries cited and not yet in the holding (the volumes are on the editor's drive: kdw_source.py reads them)
 
-- vol. 2, no. None (1341) - Pyzdry
+- vol. 2, no. 1204 (1341) - Pyzdry
 
 ### Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775
 

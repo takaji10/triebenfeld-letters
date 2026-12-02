@@ -259,3 +259,23 @@ The English was written in the working session. In the lists every name stays as
 ### Summary
 
 The summaries were written in the working session in both languages. Each of their thirty-three statements was then checked against the document; two were corrected in the draft, one for a line the first version had passed over ("Gem. Zagórów"), one for a claim about where the schools lie that the page does not make. No statement rests on a word read with doubt except where the summary carries the mark too.
+
+## The scan check of 2026-12-01 (docs/SCAN_CHECK_PLAN.md, group 1)
+
+The three prose sheets (0031-0033), till then kept as typed, were read against the scans by Claude
+and two Sonnet readers (one led, one blind), and corrected where the page is plain (about 45 places;
+the record is in `transcription_decisions.csv` and `intake/changes.yml`). Among them: "Koedukations-
+gymnasien" (had Kaldukations-), "Mehrzahl" (Musezahl), "mitbestimmend" (bestimmend), "folglich
+Lehrkräften wirksam gesteuert" (tölllich ... wirtham), "kongreßpolnischen Deutschtums"
+(Frugerspielnischen), "garbald Kunde" (garbeli-Kunde), "Radom" (Stadoni), "Hahn ein Koguziński"
+(Jahn; the point of the name is kogut, a cock), "usw." (uhr), and in the list of 0033 "Donarski,
+Fun-kiewicz", "Henschlewski", "Heymowski", "Licznerowski", "Weynerowski", "Wilmański"; the stray
+"Gottlibowski" line was Breyer's insertion, already in its place. Left with the editor (to-do t955):
+"Uns" or "Aus Deutschen Polens", the struck "jedoch" and pencilled "nicht" on 0032, "zu[?] der",
+"Gassewicz", "Kulitzki", "Muhnerowski", and the readers' doubts on other names of 0033.
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+The editor read the crops: "Ans deutschen Polens" (they read "Ans", as written; the sentence breaks off),
+"zu der" (the [?] dropped), "Hassewicz" (not Gassewicz). Confirmed as transcribed: "nicht als" (the
+pencilled "nicht" stands for the struck "jedoch"), Kulitzki, Lenzewicz, Reinowski.

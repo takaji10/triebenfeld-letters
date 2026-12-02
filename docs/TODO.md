@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 3 question, 2 decision, 9 task, 11 claude, 8 waiting.
+28 open: 2 decision, 6 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -56,19 +56,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       has no such element yet. Nothing is built until you say so.
 
 ## The literature (begun 2026-10-19)
-
-- [ ] **Read the four link sentences on the live site** (`t031-read-the-four-link`, question). Claude wrote four hand-made links between passages of the literature and documents, each
-      with one sentence saying why the two belong together. On a document's page they
-      stand in the "About this document" panel at the top, which is closed until you
-      click it, under the heading "In the literature": you saw none on document 85
-      because the panel was closed (Claude, 2026-11-27). They are beside documents 85
-      and 103 of Oe 1 Bü 9454 (Prince Hohenlohe's letters) and under p. 145 of the
-      Materialien. Please read the four sentences, and say whether the "In the
-      literature" box should stay in the closed panel or stand open under the document's
-      text.
-      Options: Keep it in the closed panel / Show it open under the text
-      Concerns: [Oe 1 Bü 9454, document 85](/documents/oe1bu9454/85/), [Oe 1 Bü 9454, document 103](/documents/oe1bu9454/103/), [Materialien (1861)](/literature/materialien1861/)
-      Full discussion: NEEDS_CONFIRMATION, "The literature".
 
 - [ ] **Check Breyer (1938) pp. 38-47 against the Łazińsk holdings** (`t037-check-breyer-1938-pp`, claude). Breyer's 1938 book has a section on pp. 38-47 (Ludwigslust, Święcia, Schwenz, the
       villages in 1921) on the German colonies near Łazińsk. Claude is to compare it
@@ -186,22 +173,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Concerns: [AGAD 1/432/0/1/139](/sources/agad14320139/)
       Full discussion: NEEDS_CONFIRMATION, "AGAD 1/432/0/1/139: Pastor Erdmann's reports of 1882 (added 2026-11-11, published 2026-11-13)".
 
-## Kneifel (1964), Geschichte der Evangelisch-Augsburgischen Kirche in Polen
-
-- [ ] **Check the two added pages of Kneifel's excerpt** (`t116-check-the-two-added`, task). On 2026-10-23 two pages (pp. 180 and 257) were added to the excerpt of Kneifel's church
-      history, in answer to your test of whether the same people appear in the Zagórów
-      parish. Look at them on the work's page and say whether the cuts should take in
-      more or less of the surrounding text. No ruling on these cuts has been recorded.
-      Concerns: [Kneifel (1964)](/literature/kneifel1964/)
-
-## The place-name databases and gazetteer candidate places
-
-- [ ] **Find the Kodeks entry of 1341 cited in the Pyzdry footnote** (`t118-find-the-kodeks-entry`, task). A footnote on Pyzdry cites an entry of 1341 in the Kodeks Dyplomatyczny Wielkopolski,
-      vol. 2, but gives no entry number, so it is not in the edition's holding of the
-      Kodeks. docs/MISSING_SOURCES.md still lists it. If you can find the number in the
-      volumes on your drive, send it and it can be added.
-      Concerns: [Kodeks Dyplomatyczny Wielkopolski](/sources/kdw/), [Pyzdry](/places/pyzdry/)
-
 ## Places, people and the glossary (site overhaul, planned 2026-11-24)
 
 - [ ] **Supply the literature's title pages for thumbnails** (`t119-supply-the-literature-s`, waiting). On the redesigned Literature page each work is meant to show a thumbnail of its title
@@ -229,25 +200,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       German ones were not. At your word they will be redone together in one German
       pass. Nothing to do until you give that word.
 
-- [ ] **Triebenfeld's death: is the office note's 13 April 1816?** (`t125-triebenfeld-s-death-is`, question). Peter August von Triebenfeld's last letter is of 31 January 1816. The only statement
-      that he was dead is an office note on Zerboni's report, headed "Paris 18 Nov 1815"
-      but ending "on 13 April" with no year (Nr. 12765, document 10). His page says he
-      died between 31 January and 13 April 1816, taking that 13 April for 1816. Is that
-      right?
-      Options: Yes, 1816 / No, a different year
-      Concerns: [Triebenfeld](/people/triebenfeld/)
-      Full discussion: NEEDS_CONFIRMATION, "The relevant people's pages (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, C6-C7)".
-
-## Links to the sources online
-
-- [ ] **Give the web addresses of the sources that are online** (`t912-online-addresses`, task). Every holding page now has an "Online" line for a link to the source where it can be
-      seen online, but the project has the address of only two archival holdings
-      (53/4/0/-/62 in Szukaj w Archiwach, and Konin Gr.142). Nine Konin and Kalisz court
-      books came from Skanoteka, but their volumes' own addresses were never recorded;
-      for every other holding no online copy is noted. Send the addresses you have,
-      holding by holding, and Claude adds them (units/<slug>/unit.yml, "online:").
-      Concerns: [app53150kaliszgr424](/sources/app53150kaliszgr424/), [app53150kaliszgr425](/sources/app53150kaliszgr425/), [app53170koningr115](/sources/app53170koningr115/), [app53170koningr116](/sources/app53170koningr116/), [app53170koningr117](/sources/app53170koningr117/), [app53170koningr118](/sources/app53170koningr118/), [app53170koningr119](/sources/app53170koningr119/), [app53170koningr120](/sources/app53170koningr120/), [app53170koningr121](/sources/app53170koningr121/)
-
 ## APP 53/968/0/-/669 - Breyer's notebooks
 
 - [ ] **Add Honrichs's 1808 permission at Sophiental? (IMG_5189 on hold)** (`t925-add-the-bruntsch-list`, decision). IMG_5189 (the 1838 Bruntsch list) is on hold until you look at it again. On IMG_5190 /
@@ -264,21 +216,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Options: Add the Honrichs 1808 entry / Leave the Honrichs 1808 entry out
       Concerns: [Breyer's notebook, July 1936](/sources/app539680669/), [Honrichs](/people/honrichs/)
 
-## Oe 1 Bü 9454
+## ADWł 85 - the visitation of the Konin deanery, 1790-1791
 
-- [ ] **Check four words from the sweep of Oe 1 Bü 9454 against the scans** (`t946-oe1bu9454-scan-words`, task). Split from t114 (Massow is settled). Four words from the sweep of Oe 1 Bü 9454 still
-      need a check against the scans, chiefly letter 21's "an die Genuenſter Fürſt",
-      where both readers read "Fürſt" but could not settle the word before it.
-      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
-
-## The gazetteer
-
-- [ ] **Augustynów inhabitants: 358 or 368?** (`t947-augustynow-inhabitants`, question). Split from t117 (Orliny and Czarna Góra are settled). Augustynów's inhabitants are 358
-      in the gazetteer and 368 in the converted Słownik geograficzny text (t. XV, p.
-      51); checking the page image will settle which figure the print gives.
-      Options: 358 / 368
-      Concerns: [Augustynów](/places/augustinow/)
-      Full discussion: NEEDS_CONFIRMATION, "The gazetteer's candidate places (2026-11-21)".
+- [ ] **ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole
+      visitation of Zagórów), 107 places stay doubtful (words marked [?] or unreadable);
+      each row of the spot sheet shows a picture of the lines around the word, the two
+      readers' readings and Claude's: python pipeline/review/queries.py --unit adwl85
+      --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
+      go into the text afterwards.
+      Concerns: [ADWł 85](/sources/adwl85/)
 
 ## Cross-project synthesis and era essays
 
@@ -293,3 +239,20 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       each finding in 1-2 sentences, the exact documents that prove it, and where it
       belongs (era essay, person page, or connections.yml) for the editor to select for
       the era essays.
+
+## The holdings (found 2026-12-01)
+
+- [ ] **Check the transcriptions never compared with their scans, group by group** (`t954-check-against-scans`, claude). Claude's work, begun 2026-12-01 at your word: the transcriptions that were never
+      compared with their scans in full are read against them, word by word. Two readers
+      (Sonnet) read each page independently, Claude settles every difference on the
+      image, what is plain is corrected and what is not comes to you on a spot sheet;
+      the English, the summaries and the pages follow, and nothing is published before
+      you say so. The plan, with the method and the progress, is
+      docs/SCAN_CHECK_PLAN.md. After each group Claude reports and asks whether to go
+      on.
+      - Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
+      - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
+      - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
+      - Group 4: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570 (22), Nr. 3705 (17), Oe 1 U 199 (15)
+      - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
+      Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)

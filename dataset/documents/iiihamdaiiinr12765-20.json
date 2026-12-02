@@ -20,8 +20,8 @@
  "place": "St. Petersburg",
  "sender": "Schöler",
  "recipient": "Ministerium der auswärtigen Angelegenheiten",
- "line_start": 872,
- "line_end": 891,
+ "line_start": 909,
+ "line_end": 928,
  "uncertainty_count": 0,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -46,8 +46,8 @@
   {
    "page": 1,
    "page_id": "0036_a2",
-   "line_start": 874,
-   "line_end": 891,
+   "line_start": 911,
+   "line_end": 928,
    "n_lines": 18,
    "diplomatic": "In Gemäßheit Euer Hochwohlgeboren geehrten Schreibens vom 29sten\nApril d. J. habe ich am 17/5ten May eine Note an den Grafen Nesselrode\nin der Angelegenheit des Fürsten Friedrich Ludwig von Hohenlohe Ingelfingen\nübergeben und in einer späteren Note vom 1sten August/20ten July den in dem\nErlasse vom 29sten Juny berührten Umstand mit zur Sprache gebracht\nErst unter gestrigem dato ist mir eine Antwort hierauf ertheilt, die\nwie Euer Hochwohlgeboren aus der abschriftlichen Anlage geneigt\nersehen werden, abschläglich ausgefallen ist.\nSt. Petersburg den 23/11ten November 1816.\nFr. von Schöler\nAn Eine Hochlöbliche 3te Section des Königlichen\nMinisterii der auswärtigen Angelegenheiten.\nH L. R. Balan\nc. a.\nNo 9882. B. pr. 8. Dec: 1816.\nDem H. Fürst zu Hohenlohe\nAbschrift des Anlage\nB[erlin] 9/12 [18]16",
    "transcription": "In Gemäßheit Euer Hochwohlgeboren geehrten Schreibens vom 29sten\nApril d. J. habe ich am 17/5ten May eine Note an den Grafen Nesselrode\nin der Angelegenheit des Fürsten Friedrich Ludwig von Hohenlohe Ingelfingen\nübergeben und in einer späteren Note vom 1sten August/20ten July den in dem\nErlasse vom 29sten Juny berührten Umstand mit zur Sprache gebracht\nErst unter gestrigem dato ist mir eine Antwort hierauf ertheilt, die\nwie Euer Hochwohlgeboren aus der abschriftlichen Anlage geneigt\nersehen werden, abschläglich ausgefallen ist.\nSt. Petersburg den 23/11ten November 1816.\nFr. von Schöler\nAn Eine Hochlöbliche 3te Section des Königlichen\nMinisterii der auswärtigen Angelegenheiten.\nH L. R. Balan\nc. a.\nNo 9882. B. pr. 8. Dec: 1816.\nDem H. Fürst zu Hohenlohe\nAbschrift des Anlage\nB[erlin] 9/12 [18]16",
@@ -99,7 +99,7 @@
    "page": 1,
    "page_id": "0036_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0036_a2-L20_01.jpg",
-   "line": 875,
+   "line": 912,
    "doc_line": 2
   },
   {
@@ -110,7 +110,7 @@
    "page": 1,
    "page_id": "0036_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0036_a2-L20_01.jpg",
-   "line": 876,
+   "line": 913,
    "doc_line": 3
   },
   {
@@ -121,7 +121,7 @@
    "page": 1,
    "page_id": "0036_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0036_a2-L20_01.jpg",
-   "line": 883,
+   "line": 920,
    "doc_line": 10
   },
   {
@@ -132,7 +132,7 @@
    "page": 1,
    "page_id": "0036_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0036_a2-L20_01.jpg",
-   "line": 886,
+   "line": 923,
    "doc_line": 13
   },
   {
@@ -143,7 +143,7 @@
    "page": 1,
    "page_id": "0036_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0036_a2-L20_01.jpg",
-   "line": 889,
+   "line": 926,
    "doc_line": 16
   }
  ],
@@ -215,7 +215,7 @@
    "page": 1,
    "page_id": "0036_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0036_a2-L20_01.jpg",
-   "line": 882,
+   "line": 919,
    "doc_line": 9
   },
   {
@@ -226,7 +226,7 @@
    "page": 1,
    "page_id": "0036_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0036_a2-L20_01.jpg",
-   "line": 891,
+   "line": 928,
    "doc_line": 18
   }
  ],

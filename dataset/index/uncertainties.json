@@ -140,14 +140,24 @@
   "context": "Joannes Wochneth in Koscielec Plebanus. Nicolaus Wochneth in Bartodzieje, et Barlyus[?] Wochneth in Osiecza tres germani"
  },
  {
-  "uid": "app536017-1",
+  "uid": "app536017-3",
   "marker": "[?]",
-  "page": 2,
-  "page_id": "0028_a1",
-  "scan": "APP_53_6_0_17_0028_a1-L1_02.jpg",
-  "line": 6,
-  "doc_line": 3,
-  "context": "septimanis consensu partium ad id accedente in loco differentiarum expedire debet sub paenis motibus[?] per partem Citat"
+  "page": 1,
+  "page_id": "0028_a2",
+  "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+  "line": 16,
+  "doc_line": 2,
+  "context": "Super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem"
+ },
+ {
+  "uid": "app536017-3",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0028_a2",
+  "scan": "APP_53_6_0_17_0028_a2-L3_01.jpg",
+  "line": 16,
+  "doc_line": 2,
+  "context": "Super citationem literalem terrestrem Coninensem qua Nobiles Nicolaus et Joannes Thrampczinsczy fratres germanis Nobilem"
  },
  {
   "uid": "app536036-1",
@@ -161,43 +171,43 @@
  },
  {
   "uid": "app53170koningr136-1",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0121_a2",
+  "scan": "APP_53_17_0_Konin_Gr_136_0121_a2-L1_01.jpg",
+  "line": 7,
+  "doc_line": 5,
+  "context": "Stodoły [?]oga od dworu nowego w gumna jest."
+ },
+ {
+  "uid": "app53170koningr136-1",
   "marker": "[20.?]",
   "page": 1,
   "page_id": "0121_a2",
   "scan": "APP_53_17_0_Konin_Gr_136_0121_a2-L1_01.jpg",
-  "line": 21,
-  "doc_line": 19,
-  "context": "Gorzalnia od wódki palonia izba z dylów rżniętych, sien w lepianką pruską roboty, komora przy sieni z balików rżniętych "
- },
- {
-  "uid": "app53170koningr136-1",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0121_a2",
-  "scan": "APP_53_17_0_Konin_Gr_136_0121_a2-L1_01.jpg",
-  "line": 21,
-  "doc_line": 19,
-  "context": "Gorzalnia od wódki palonia izba z dylów rżniętych, sien w lepianką pruską roboty, komora przy sieni z balików rżniętych "
- },
- {
-  "uid": "app53170koningr136-1",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0121_a2",
-  "scan": "APP_53_17_0_Konin_Gr_136_0121_a2-L1_01.jpg",
-  "line": 21,
-  "doc_line": 19,
-  "context": "Gorzalnia od wódki palonia izba z dylów rżniętych, sien w lepianką pruską roboty, komora przy sieni z balików rżniętych "
- },
- {
-  "uid": "app53170koningr136-1",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0122_a1",
-  "scan": "APP_53_17_0_Konin_Gr_136_0122_a1-L1_02.jpg",
-  "line": 23,
+  "line": 22,
   "doc_line": 20,
-  "context": "Mielcuch wielki nie bardzo izba jedna w blochy stara przyciesi podwleczone pod nię sień do piwa robienia w lepiankę w te"
+  "context": "Gorzalnia od wódki palonia izba z dylów rżniętych, sien w lepianką pruską roboty, komora przy sieni z balików rżniętych "
+ },
+ {
+  "uid": "app53170koningr136-1",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0121_a2",
+  "scan": "APP_53_17_0_Konin_Gr_136_0121_a2-L1_01.jpg",
+  "line": 22,
+  "doc_line": 20,
+  "context": "Gorzalnia od wódki palonia izba z dylów rżniętych, sien w lepianką pruską roboty, komora przy sieni z balików rżniętych "
+ },
+ {
+  "uid": "app53170koningr136-1",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0121_a2",
+  "scan": "APP_53_17_0_Konin_Gr_136_0121_a2-L1_01.jpg",
+  "line": 22,
+  "doc_line": 20,
+  "context": "Gorzalnia od wódki palonia izba z dylów rżniętych, sien w lepianką pruską roboty, komora przy sieni z balików rżniętych "
  },
  {
   "uid": "app5314550221-6",
@@ -1381,26 +1391,6 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[us??]",
-  "page": 1,
-  "page_id": "0161_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0161_a-L1_01.jpg",
-  "line": 27,
-  "doc_line": 25,
-  "context": "easdem partes ad inscribendam comparitionem acclamare demandarunt quib[us??]"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[v?sifen Predecen~ et Ludovico Judic[?]",
-  "page": 1,
-  "page_id": "0161_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0161_a-L1_01.jpg",
-  "line": 29,
-  "doc_line": 27,
-  "context": "Judica Castrensen Radziejoviensem Ignatio E[v?sifen Predecen~ et Ludovico Judic[?]da Terrestri Bre-"
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[n?]",
   "page": 1,
   "page_id": "0161_a",
@@ -1567,7 +1557,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1577,7 +1567,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1587,7 +1577,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1597,27 +1587,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 3,
-  "page_id": "0162_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
-  "line": 47,
-  "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 3,
-  "page_id": "0162_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
-  "line": 47,
-  "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1627,7 +1597,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1637,7 +1607,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1647,7 +1617,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1657,7 +1627,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1667,7 +1637,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1677,7 +1647,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1687,7 +1657,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1697,7 +1667,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1707,7 +1677,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1717,17 +1687,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 3,
-  "page_id": "0162_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
-  "line": 47,
-  "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1737,7 +1697,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1747,7 +1707,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1757,7 +1717,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1767,7 +1727,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1777,17 +1737,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 3,
-  "page_id": "0162_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
-  "line": 47,
-  "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1797,7 +1747,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1807,7 +1757,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1817,7 +1767,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1827,7 +1777,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0162_a-L1_03.jpg",
   "line": 47,
   "doc_line": 40,
-  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prost[?] Judicio"
+  "context": "Praedicen~ unus et actoribus et Illustrissimus Magnificus Prusimski Capitaneum Nieszczeviensi post quae prostita[?] Judi"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -1881,26 +1831,6 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 4,
-  "page_id": "0162_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0162_b-L1_04.jpg",
-  "line": 50,
-  "doc_line": 41,
-  "context": "Millium quingentorum fp pro materna reputata caput olim Stephani Prusimski Illustrissimi Magnifici Antonii Prusimski Cap"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[f?]",
-  "page": 4,
-  "page_id": "0162_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0162_b-L1_04.jpg",
-  "line": 50,
-  "doc_line": 41,
-  "context": "Millium quingentorum fp pro materna reputata caput olim Stephani Prusimski Illustrissimi Magnifici Antonii Prusimski Cap"
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[s?]",
   "page": 4,
   "page_id": "0162_b",
@@ -2002,36 +1932,6 @@
  {
   "uid": "app5320pozgr1181-1",
   "marker": "[?]",
-  "page": 5,
-  "page_id": "0163_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_a-L1_05.jpg",
-  "line": 53,
-  "doc_line": 42,
-  "context": "bonis maternis uti abalienatis neg~ in reliquo alienationi Bonorum Paturnorum per Magnificum Antonium et Paulum Prusimsk"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 5,
-  "page_id": "0163_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_a-L1_05.jpg",
-  "line": 53,
-  "doc_line": 42,
-  "context": "bonis maternis uti abalienatis neg~ in reliquo alienationi Bonorum Paturnorum per Magnificum Antonium et Paulum Prusimsk"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 5,
-  "page_id": "0163_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_a-L1_05.jpg",
-  "line": 53,
-  "doc_line": 42,
-  "context": "bonis maternis uti abalienatis neg~ in reliquo alienationi Bonorum Paturnorum per Magnificum Antonium et Paulum Prusimsk"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[ius?]",
   "page": 5,
   "page_id": "0163_a",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0163_a-L1_05.jpg",
@@ -2101,36 +2001,6 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[m?]",
-  "page": 5,
-  "page_id": "0163_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_a-L1_05.jpg",
-  "line": 53,
-  "doc_line": 42,
-  "context": "bonis maternis uti abalienatis neg~ in reliquo alienationi Bonorum Paturnorum per Magnificum Antonium et Paulum Prusimsk"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 5,
-  "page_id": "0163_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_a-L1_05.jpg",
-  "line": 53,
-  "doc_line": 42,
-  "context": "bonis maternis uti abalienatis neg~ in reliquo alienationi Bonorum Paturnorum per Magnificum Antonium et Paulum Prusimsk"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[mis?]",
-  "page": 5,
-  "page_id": "0163_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_a-L1_05.jpg",
-  "line": 53,
-  "doc_line": 42,
-  "context": "bonis maternis uti abalienatis neg~ in reliquo alienationi Bonorum Paturnorum per Magnificum Antonium et Paulum Prusimsk"
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[?]",
   "page": 5,
   "page_id": "0163_a",
@@ -2152,46 +2022,6 @@
  {
   "uid": "app5320pozgr1181-1",
   "marker": "[s?]",
-  "page": 6,
-  "page_id": "0163_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
-  "line": 56,
-  "doc_line": 43,
-  "context": "Theresia Golinska olim Magnifici Joannis Los Golinski Burgralii Coninen[sis] cum olim Magnifica Constantia Krusinska pro"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[n?]",
-  "page": 6,
-  "page_id": "0163_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
-  "line": 56,
-  "doc_line": 43,
-  "context": "Theresia Golinska olim Magnifici Joannis Los Golinski Burgralii Coninen[sis] cum olim Magnifica Constantia Krusinska pro"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 6,
-  "page_id": "0163_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
-  "line": 56,
-  "doc_line": 43,
-  "context": "Theresia Golinska olim Magnifici Joannis Los Golinski Burgralii Coninen[sis] cum olim Magnifica Constantia Krusinska pro"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 6,
-  "page_id": "0163_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
-  "line": 56,
-  "doc_line": 43,
-  "context": "Theresia Golinska olim Magnifici Joannis Los Golinski Burgralii Coninen[sis] cum olim Magnifica Constantia Krusinska pro"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
   "page": 6,
   "page_id": "0163_b",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
@@ -2351,47 +2181,7 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 7,
-  "page_id": "0164_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-  "line": 59,
-  "doc_line": 44,
-  "context": "coram actis Castrensis Posnaniensis[?] Feria 2da ante Festum Assumptionis in Caelem GV Mariae anno 1737 levasse in super"
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[er/ra?]",
-  "page": 7,
-  "page_id": "0164_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-  "line": 59,
-  "doc_line": 44,
-  "context": "coram actis Castrensis Posnaniensis[?] Feria 2da ante Festum Assumptionis in Caelem GV Mariae anno 1737 levasse in super"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[st/h?]",
-  "page": 7,
-  "page_id": "0164_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-  "line": 59,
-  "doc_line": 44,
-  "context": "coram actis Castrensis Posnaniensis[?] Feria 2da ante Festum Assumptionis in Caelem GV Mariae anno 1737 levasse in super"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 7,
-  "page_id": "0164_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-  "line": 59,
-  "doc_line": 44,
-  "context": "coram actis Castrensis Posnaniensis[?] Feria 2da ante Festum Assumptionis in Caelem GV Mariae anno 1737 levasse in super"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[??]",
   "page": 7,
   "page_id": "0164_a",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
@@ -2511,7 +2301,7 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[per/pra?]",
+  "marker": "[?]",
   "page": 7,
   "page_id": "0164_a",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
@@ -2577,7 +2367,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2587,17 +2377,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[r?]",
-  "page": 8,
-  "page_id": "0164_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
-  "line": 62,
-  "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2607,7 +2387,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2617,17 +2397,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[s/f?]",
-  "page": 8,
-  "page_id": "0164_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
-  "line": 62,
-  "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2637,7 +2407,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2647,7 +2417,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2657,7 +2427,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2667,17 +2437,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[e?]",
-  "page": 8,
-  "page_id": "0164_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
-  "line": 62,
-  "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2687,7 +2447,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2697,7 +2457,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2707,7 +2467,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2717,7 +2477,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2727,17 +2487,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 8,
-  "page_id": "0164_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
-  "line": 62,
-  "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2747,7 +2497,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2757,7 +2507,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2767,7 +2517,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2777,7 +2527,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2787,7 +2537,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2797,7 +2547,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -2807,21 +2557,11 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0164_b-L1_08.jpg",
   "line": 62,
   "doc_line": 45,
-  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Anna de Pr"
+  "context": "Decem Polonicalium in se assumpsisse ad extremum summam Triginta Millium fp post sterilia fata olim Generosae Annae de P"
  },
  {
   "uid": "app5320pozgr1181-1",
   "marker": "[?]",
-  "page": 9,
-  "page_id": "0165_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-  "line": 65,
-  "doc_line": 46,
-  "context": "Novem millia fp adjucicationis praesuperantu[?] autem adjudicatarum Decreto anni 1759 condessen~ summarum restitutionis "
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[post?]",
   "page": 9,
   "page_id": "0165_a",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
@@ -2842,16 +2582,6 @@
  {
   "uid": "app5320pozgr1181-1",
   "marker": "[per?]",
-  "page": 9,
-  "page_id": "0165_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-  "line": 65,
-  "doc_line": 46,
-  "context": "Novem millia fp adjucicationis praesuperantu[?] autem adjudicatarum Decreto anni 1759 condessen~ summarum restitutionis "
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[2va?]",
   "page": 9,
   "page_id": "0165_a",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
@@ -2941,26 +2671,6 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 9,
-  "page_id": "0165_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-  "line": 65,
-  "doc_line": 46,
-  "context": "Novem millia fp adjucicationis praesuperantu[?] autem adjudicatarum Decreto anni 1759 condessen~ summarum restitutionis "
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 9,
-  "page_id": "0165_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-  "line": 65,
-  "doc_line": 46,
-  "context": "Novem millia fp adjucicationis praesuperantu[?] autem adjudicatarum Decreto anni 1759 condessen~ summarum restitutionis "
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[r?]",
   "page": 9,
   "page_id": "0165_a",
@@ -2968,16 +2678,6 @@
   "line": 65,
   "doc_line": 46,
   "context": "Novem millia fp adjucicationis praesuperantu[?] autem adjudicatarum Decreto anni 1759 condessen~ summarum restitutionis "
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 10,
-  "page_id": "0165_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_b-L1_10.jpg",
-  "line": 68,
-  "doc_line": 47,
-  "context": "Casimirum Bardski inito actis Castrensem Coninensem Feria 2da post Ferium Conversionis S. Pauli Apostoli anno 1728uo rob"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3071,56 +2771,6 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 10,
-  "page_id": "0165_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_b-L1_10.jpg",
-  "line": 68,
-  "doc_line": 47,
-  "context": "Casimirum Bardski inito actis Castrensem Coninensem Feria 2da post Ferium Conversionis S. Pauli Apostoli anno 1728uo rob"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[jus?]",
-  "page": 10,
-  "page_id": "0165_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_b-L1_10.jpg",
-  "line": 68,
-  "doc_line": 47,
-  "context": "Casimirum Bardski inito actis Castrensem Coninensem Feria 2da post Ferium Conversionis S. Pauli Apostoli anno 1728uo rob"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 10,
-  "page_id": "0165_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_b-L1_10.jpg",
-  "line": 68,
-  "doc_line": 47,
-  "context": "Casimirum Bardski inito actis Castrensem Coninensem Feria 2da post Ferium Conversionis S. Pauli Apostoli anno 1728uo rob"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 10,
-  "page_id": "0165_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_b-L1_10.jpg",
-  "line": 68,
-  "doc_line": 47,
-  "context": "Casimirum Bardski inito actis Castrensem Coninensem Feria 2da post Ferium Conversionis S. Pauli Apostoli anno 1728uo rob"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[j?]",
-  "page": 10,
-  "page_id": "0165_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_b-L1_10.jpg",
-  "line": 68,
-  "doc_line": 47,
-  "context": "Casimirum Bardski inito actis Castrensem Coninensem Feria 2da post Ferium Conversionis S. Pauli Apostoli anno 1728uo rob"
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[dem?]",
   "page": 10,
   "page_id": "0165_b",
@@ -3171,23 +2821,13 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[?]",
-  "page": 10,
-  "page_id": "0165_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0165_b-L1_10.jpg",
-  "line": 68,
-  "doc_line": 47,
-  "context": "Casimirum Bardski inito actis Castrensem Coninensem Feria 2da post Ferium Conversionis S. Pauli Apostoli anno 1728uo rob"
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[l?]",
   "page": 11,
   "page_id": "0166_a",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3197,7 +2837,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3207,37 +2847,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[dem?]",
-  "page": 11,
-  "page_id": "0166_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-  "line": 71,
-  "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[s?]",
-  "page": 11,
-  "page_id": "0166_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-  "line": 71,
-  "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[E?]",
-  "page": 11,
-  "page_id": "0166_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-  "line": 71,
-  "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3247,17 +2857,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[u?]",
-  "page": 11,
-  "page_id": "0166_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-  "line": 71,
-  "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3267,7 +2867,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3277,17 +2877,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[u?]",
-  "page": 11,
-  "page_id": "0166_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-  "line": 71,
-  "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3297,17 +2887,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[sem/dem??]",
-  "page": 11,
-  "page_id": "0166_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-  "line": 71,
-  "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3317,7 +2897,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3327,7 +2907,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
   "line": 71,
   "doc_line": 48,
-  "context": "ex bonis uxorcis perceptis compensatam esse arbitradem nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
+  "context": "ex bonis uxorcis perceptis compensatam esse arbitratur nihilominus summam mille fp ex onere hoscie[l?]sciano[?] deportat"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3337,7 +2917,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
   "line": 74,
   "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
+  "context": "pacificatam quas in unum juntas Triginta duo millia Ducentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3347,17 +2927,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
   "line": 74,
   "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[a?]",
-  "page": 12,
-  "page_id": "0166_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
-  "line": 74,
-  "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
+  "context": "pacificatam quas in unum juntas Triginta duo millia Ducentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3367,7 +2937,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
   "line": 74,
   "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
+  "context": "pacificatam quas in unum juntas Triginta duo millia Ducentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3377,27 +2947,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
   "line": 74,
   "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[s/m?]",
-  "page": 12,
-  "page_id": "0166_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
-  "line": 74,
-  "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[??]",
-  "page": 12,
-  "page_id": "0166_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
-  "line": 74,
-  "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
+  "context": "pacificatam quas in unum juntas Triginta duo millia Ducentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3407,7 +2957,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
   "line": 74,
   "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
+  "context": "pacificatam quas in unum juntas Triginta duo millia Ducentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3417,7 +2967,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
   "line": 74,
   "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
+  "context": "pacificatam quas in unum juntas Triginta duo millia Ducentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3427,17 +2977,7 @@
   "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
   "line": 74,
   "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[is?]",
-  "page": 12,
-  "page_id": "0166_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0166_b-L1_12.jpg",
-  "line": 74,
-  "doc_line": 49,
-  "context": "pacificatam quas in unum juntas Triginta duo millia Decentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
+  "context": "pacificatam quas in unum juntas Triginta duo millia Ducentos quindecem flor[enorum] Polon[icalium] efficien[dem?] ex sup"
  },
  {
   "uid": "app5320pozgr1181-1",
@@ -3561,16 +3101,6 @@
  },
  {
   "uid": "app5320pozgr1181-1",
-  "marker": "[um?]",
-  "page": 13,
-  "page_id": "0167_a",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0167_a-L1_13.jpg",
-  "line": 77,
-  "doc_line": 50,
-  "context": "portionem Maturnam extrahendo residuam summam centum quinquaginta quatuor millium nongentorum triginta sex fl g~ 24 et s"
- },
- {
-  "uid": "app5320pozgr1181-1",
   "marker": "[?]",
   "page": 14,
   "page_id": "0167_b",
@@ -3632,16 +3162,6 @@
  {
   "uid": "app5320pozgr1181-1",
   "marker": "[?]",
-  "page": 14,
-  "page_id": "0167_b",
-  "scan": "APP_53_20_0_Poznan_Gr_1181_0167_b-L1_14.jpg",
-  "line": 80,
-  "doc_line": 51,
-  "context": "Capitaneum Niesczeviensem pro Terminis Condescenionis in Fundo Bonorum Skoki mente Decreti Terrestris Gnesnensis[?] agit"
- },
- {
-  "uid": "app5320pozgr1181-1",
-  "marker": "[us?]",
   "page": 14,
   "page_id": "0167_b",
   "scan": "APP_53_20_0_Poznan_Gr_1181_0167_b-L1_14.jpg",
@@ -4660,36 +4180,6 @@
   "context": "er[?]suchen wir hierdurch ganz ergebenst,"
  },
  {
-  "uid": "ihagrrep7cnr3709-1",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0002_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0002_a2-L1_01.jpg",
-  "line": 26,
-  "doc_line": 17,
-  "context": "verordenter[?] Praesident, Vice Praesident u. Räthe."
- },
- {
-  "uid": "ihagrrep7cnr3709-1",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0002_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0002_a2-L1_01.jpg",
-  "line": 43,
-  "doc_line": 34,
-  "context": "H[?]B[?]"
- },
- {
-  "uid": "ihagrrep7cnr3709-1",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0002_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0002_a2-L1_01.jpg",
-  "line": 43,
-  "doc_line": 34,
-  "context": "H[?]B[?]"
- },
- {
   "uid": "oe1bu14525-1",
   "marker": "[?]",
   "page": 8,
@@ -4705,7 +4195,7 @@
   "page": 1,
   "page_id": "0004_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
-  "line": 97,
+  "line": 98,
   "doc_line": 37,
   "context": "h qu[?] B"
  },
@@ -4775,7 +4265,7 @@
   "page": 1,
   "page_id": "0007_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
-  "line": 131,
+  "line": 132,
   "doc_line": 3,
   "context": "Die minorenne Michalina von Prusimska hat bey der Regiere[...]"
  },
@@ -4785,7 +4275,7 @@
   "page": 1,
   "page_id": "0007_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
-  "line": 132,
+  "line": 133,
   "doc_line": 4,
   "context": "Posen eine Klage wegen Vindication der mir von des [...]"
  },
@@ -4795,7 +4285,7 @@
   "page": 1,
   "page_id": "0007_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
-  "line": 134,
+  "line": 135,
   "doc_line": 6,
   "context": "Die Sache ist jetzt instruirt und soll zum Spruch vorgelegt ge[...]"
  },
@@ -4805,7 +4295,7 @@
   "page": 1,
   "page_id": "0007_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
-  "line": 140,
+  "line": 141,
   "doc_line": 12,
   "context": "\"sowohl aus diesen als aus andern Gründen, die blo[...]"
  },
@@ -4815,29 +4305,9 @@
   "page": 1,
   "page_id": "0011_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
-  "line": 229,
+  "line": 230,
   "doc_line": 22,
   "context": "3., an den Ober-Appell. Senat des Ca[?]. Richters"
- },
- {
-  "uid": "ihagrrep7cnr3709-5",
-  "marker": "[...]",
-  "page": 1,
-  "page_id": "0012_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
-  "line": 266,
-  "doc_line": 32,
-  "context": "Bamg[...]t"
- },
- {
-  "uid": "ihagrrep7cnr3709-8",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0017_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-  "line": 453,
-  "doc_line": 29,
-  "context": "Bamuzut[?]"
  },
  {
   "uid": "ihagrrep7cnr3709-9",
@@ -4845,7 +4315,7 @@
   "page": 1,
   "page_id": "0018_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0018_a2-L9_01.jpg",
-  "line": 465,
+  "line": 471,
   "doc_line": 7,
   "context": "terie [a?] und Gouverneurs"
  },
@@ -4855,7 +4325,7 @@
   "page": 1,
   "page_id": "0018_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0018_a2-L9_01.jpg",
-  "line": 471,
+  "line": 477,
   "doc_line": 13,
   "context": "Gtt[?]"
  },
@@ -4865,49 +4335,9 @@
   "page": 1,
   "page_id": "0018_a2",
   "scan": "I_HA_Rep_7_C_Nr_3709_0018_a2-L9_01.jpg",
-  "line": 497,
+  "line": 503,
   "doc_line": 39,
-  "context": "auch hoch[?] Herr Mandata¬"
- },
- {
-  "uid": "ihagrrep7cnr3709-9",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0018_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0018_a2-L9_01.jpg",
-  "line": 501,
-  "doc_line": 43,
-  "context": "In [?]sching[?] die von die einen oder andern"
- },
- {
-  "uid": "ihagrrep7cnr3709-9",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0018_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0018_a2-L9_01.jpg",
-  "line": 501,
-  "doc_line": 43,
-  "context": "In [?]sching[?] die von die einen oder andern"
- },
- {
-  "uid": "ihagrrep7cnr3709-9",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0019_a1",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0019_a1-L9_02.jpg",
-  "line": 512,
-  "doc_line": 53,
-  "context": "so dest finden[?]"
- },
- {
-  "uid": "ihagrrep7cnr3709-9",
-  "marker": "[...]",
-  "page": 2,
-  "page_id": "0019_a1",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0019_a1-L9_02.jpg",
-  "line": 518,
-  "doc_line": 59,
-  "context": "keinen st[...]nen"
+  "context": "durch hoch[?] Herrn Mandata¬"
  },
  {
   "uid": "oe1bu9454-113",
@@ -4928,36 +4358,6 @@
   "line": 8687,
   "doc_line": 22,
   "context": "daß mich der Gad[?] nicht antastet um hier arctiren läßt."
- },
- {
-  "uid": "ihagrrep7cnr3709-10",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0020_a2-L10_01.jpg",
-  "line": 539,
-  "doc_line": 11,
-  "context": "An den Staats Minister Freyht[?] v. d. Reck"
- },
- {
-  "uid": "ihagrrep7cnr3709-10",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0020_a2-L10_01.jpg",
-  "line": 546,
-  "doc_line": 18,
-  "context": "Ober Appellations Senat beim[?]"
- },
- {
-  "uid": "ihagrrep7cnr3709-10",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "I_HA_Rep_7_C_Nr_3709_0020_a2-L10_01.jpg",
-  "line": 547,
-  "doc_line": 19,
-  "context": "remittirt seyn, und sie also ist[?] publi¬"
  },
  {
   "uid": "oe1bu14525-38",
@@ -7470,6 +6870,16 @@
   "context": "Ewr Krierenae[?] Rath Stenger"
  },
  {
+  "uid": "oe1bu9454-21",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0034_b",
+  "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
+  "line": 1296,
+  "doc_line": 3,
+  "context": "Heute Mittag habe ich die Estaffette an die Geuerſter[?] Fürſt geſchickt — jezt ſende ich"
+ },
+ {
   "uid": "oe1bu9454-68",
   "marker": "[?]",
   "page": 3,
@@ -9325,29 +8735,9 @@
   "page": 1,
   "page_id": "0006_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0006_a2-L3_01.jpg",
-  "line": 125,
-  "doc_line": 16,
-  "context": "Frankfurtſchen Bank H[?] Leixner betrift, so ist"
- },
- {
-  "uid": "iiihamdaiiinr12765-3",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0006_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0006_a2-L3_01.jpg",
-  "line": 134,
-  "doc_line": 25,
-  "context": "Aktivum mit den vollen Werth[?] und den bauen Beständen der Buch[?] noch zu mir"
- },
- {
-  "uid": "iiihamdaiiinr12765-3",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0006_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0006_a2-L3_01.jpg",
-  "line": 134,
-  "doc_line": 25,
-  "context": "Aktivum mit den vollen Werth[?] und den bauen Beständen der Buch[?] noch zu mir"
+  "line": 124,
+  "doc_line": 9,
+  "context": "Mund.[?] 16/3."
  },
  {
   "uid": "iiihamdaiiinr12765-3",
@@ -9356,8 +8746,8 @@
   "page_id": "0006_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0006_a2-L3_01.jpg",
   "line": 135,
-  "doc_line": 26,
-  "context": "Zeit beleihen hat, da ihm die Fsez[?]nahme"
+  "doc_line": 20,
+  "context": "Frankfurtſchen Bank H[?] Leixner betrift, so ist"
  },
  {
   "uid": "oe1bu9454-279",
@@ -9620,24 +9010,14 @@
   "context": "in der Folge entweder baar ersezt werden, oder man mich der Donna[?] die Güter"
  },
  {
-  "uid": "iiihamdaiiinr12765-5",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0010_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0010_a2-L5_01.jpg",
-  "line": 170,
-  "doc_line": 5,
-  "context": "L.E. Mons. le Baron de Stein m’a communiqué la lettre que Votre Altesse lui a écrite le 12 du en[?]ire passé."
- },
- {
   "uid": "iiihamdaiiinr12765-6",
   "marker": "[?]",
   "page": 3,
   "page_id": "0012_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0012_a2-L6_03.jpg",
-  "line": 230,
+  "line": 249,
   "doc_line": 52,
-  "context": "ts[?] v Min[?] Ihr an ihn gerichtetes Schreiben von < April."
+  "context": "Indem ich Ew. Durchl. den Empfang Ihres geneigtesten[?]"
  },
  {
   "uid": "iiihamdaiiinr12765-6",
@@ -9645,9 +9025,9 @@
   "page": 3,
   "page_id": "0012_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0012_a2-L6_03.jpg",
-  "line": 230,
-  "doc_line": 52,
-  "context": "ts[?] v Min[?] Ihr an ihn gerichtetes Schreiben von < April."
+  "line": 267,
+  "doc_line": 70,
+  "context": "seyn, auch hierin[?] Ihren Wünschen"
  },
  {
   "uid": "iiihamdaiiinr12765-6",
@@ -9655,29 +9035,9 @@
   "page": 3,
   "page_id": "0012_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0012_a2-L6_03.jpg",
-  "line": 250,
-  "doc_line": 72,
-  "context": "dringl.[?] p H. v. Zerboni Sposetti"
- },
- {
-  "uid": "iiihamdaiiinr12765-6",
-  "marker": "[?]",
-  "page": 3,
-  "page_id": "0012_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0012_a2-L6_03.jpg",
-  "line": 251,
-  "doc_line": 73,
-  "context": "Zahlrungen[?] in Posen."
- },
- {
-  "uid": "iiihamdaiiinr12765-6",
-  "marker": "[?]",
-  "page": 3,
-  "page_id": "0012_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0012_a2-L6_03.jpg",
-  "line": 254,
+  "line": 273,
   "doc_line": 76,
-  "context": "und an den Hr St. M. Erz v. Stein[?] vom 12 April die"
+  "context": "dringl.[?] p H. v. Zerboni di Sposetti"
  },
  {
   "uid": "oe1bu9454-290",
@@ -9708,26 +9068,6 @@
   "line": 20949,
   "doc_line": 36,
   "context": "[G/J?] Bisenti"
- },
- {
-  "uid": "iiihamdaiiinr12765-10",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0018_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0018_a2-L10_01.jpg",
-  "line": 397,
-  "doc_line": 52,
-  "context": "wegen der Trąbczyner Güter kein zusch[?]. Meisten[?]. Hofe werden"
- },
- {
-  "uid": "iiihamdaiiinr12765-10",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0018_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0018_a2-L10_01.jpg",
-  "line": 397,
-  "doc_line": 52,
-  "context": "wegen der Trąbczyner Güter kein zusch[?]. Meisten[?]. Hofe werden"
  },
  {
   "uid": "oe1bu9454-295",
@@ -10040,73 +9380,13 @@
   "context": "Gr Furst Constantin ist wie auf Windes Flügeln nach Peterbourg [gegen?]"
  },
  {
-  "uid": "iiihamdaiiinr12765-11",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-  "line": 458,
-  "doc_line": 4,
-  "context": "mit dem Eröhnen[?], da das Gesuch des"
- },
- {
-  "uid": "iiihamdaiiinr12765-11",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-  "line": 461,
-  "doc_line": 7,
-  "context": "Allgemeinen zur Kenntniss S. Lieut[?]."
- },
- {
-  "uid": "iiihamdaiiinr12765-11",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-  "line": 462,
-  "doc_line": 8,
-  "context": "Maj. zu bringen: ohne directe lecter[?]"
- },
- {
-  "uid": "iiihamdaiiinr12765-11",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-  "line": 463,
-  "doc_line": 9,
-  "context": "sterghung[?]"
- },
- {
-  "uid": "iiihamdaiiinr12765-11",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-  "line": 468,
-  "doc_line": 14,
-  "context": "S. Maj. dem Kayser. v. dH[?]. werde gebruesst"
- },
- {
-  "uid": "iiihamdaiiinr12765-11",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0020_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-  "line": 469,
-  "doc_line": 15,
-  "context": "andere[?]."
- },
- {
   "uid": "iiihamdaiiinr12765-12",
   "marker": "[?]",
   "page": 1,
   "page_id": "0021_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0021_a2-L12_01.jpg",
-  "line": 483,
-  "doc_line": 11,
+  "line": 516,
+  "doc_line": 13,
   "context": "6ten Juny v. J. in ganz ergebenster Beklag[?] zu eröff¬"
  },
  {
@@ -10115,19 +9395,19 @@
   "page": 1,
   "page_id": "0021_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0021_a2-L12_01.jpg",
-  "line": 498,
-  "doc_line": 26,
-  "context": "und Ihre[?] des ſtelsagen"
+  "line": 535,
+  "doc_line": 32,
+  "context": "ganz[?] ergebenst anheim gebe Ihre An¬"
  },
  {
   "uid": "iiihamdaiiinr12765-12",
   "marker": "[?]",
-  "page": 1,
-  "page_id": "0021_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0021_a2-L12_01.jpg",
-  "line": 502,
-  "doc_line": 30,
-  "context": "ganz[?] ergebenst anheim gebe Ihre An¬"
+  "page": 2,
+  "page_id": "0022_a1",
+  "scan": "III_HA_MdA_III_Nr_12765_0022_a1-L12_02.jpg",
+  "line": 547,
+  "doc_line": 43,
+  "context": "und Ergebenheit zu erneuern[?]."
  },
  {
   "uid": "iiihamdaiiinr12765-15",
@@ -10135,29 +9415,19 @@
   "page": 1,
   "page_id": "0026_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0026_a2-L15_01.jpg",
-  "line": 610,
-  "doc_line": 9,
-  "context": "Caier[?]:, die Herr Debitor verpfändete ihm"
- },
- {
-  "uid": "iiihamdaiiinr12765-15",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0026_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0026_a2-L15_01.jpg",
-  "line": 623,
-  "doc_line": 22,
+  "line": 657,
+  "doc_line": 23,
   "context": "dem H. G[?] v Jordan"
  },
  {
   "uid": "iiihamdaiiinr12765-15",
-  "marker": "[h?]",
+  "marker": "[?]",
   "page": 1,
   "page_id": "0026_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0026_a2-L15_01.jpg",
-  "line": 628,
-  "doc_line": 27,
-  "context": "[h?] erbladen geruhen sollte,"
+  "line": 662,
+  "doc_line": 28,
+  "context": "z erklären[?] geruhen sollte,"
  },
  {
   "uid": "iiihamdaiiinr12765-13",
@@ -10165,49 +9435,9 @@
   "page": 2,
   "page_id": "0023_a1",
   "scan": "III_HA_MdA_III_Nr_12765_0023_a1-L13_02.jpg",
-  "line": 575,
+  "line": 608,
   "doc_line": 56,
   "context": "suche ich[?] dieselben Zugleich den"
- },
- {
-  "uid": "iiihamdaiiinr12765-16",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0028_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0028_a2-L16_01.jpg",
-  "line": 682,
-  "doc_line": 12,
-  "context": "Inverderst[?] die Belangung desselben vor."
- },
- {
-  "uid": "iiihamdaiiinr12765-16",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0029_a1",
-  "scan": "III_HA_MdA_III_Nr_12765_0029_a1-L16_02.jpg",
-  "line": 690,
-  "doc_line": 19,
-  "context": "Ingenähmen[?]"
- },
- {
-  "uid": "iiihamdaiiinr12765-16",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0029_a1",
-  "scan": "III_HA_MdA_III_Nr_12765_0029_a1-L16_02.jpg",
-  "line": 693,
-  "doc_line": 22,
-  "context": "2. dem Herrn von Schoeler in[?] St. Petersburg"
- },
- {
-  "uid": "iiihamdaiiinr12765-17",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0031_a1",
-  "scan": "III_HA_MdA_III_Nr_12765_0031_a1-L17_02.jpg",
-  "line": 768,
-  "doc_line": 51,
-  "context": "bohren die später eingegangene Nachm[?]¬"
  },
  {
   "uid": "iiihamdaiiinr12765-17",
@@ -10215,49 +9445,19 @@
   "page": 2,
   "page_id": "0031_a1",
   "scan": "III_HA_MdA_III_Nr_12765_0031_a1-L17_02.jpg",
-  "line": 770,
+  "line": 805,
   "doc_line": 53,
   "context": "Güter Trąbczyn mit zubehör deterior[irt?]"
  },
  {
-  "uid": "iiihamdaiiinr12765-17",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0031_a1",
-  "scan": "III_HA_MdA_III_Nr_12765_0031_a1-L17_02.jpg",
-  "line": 778,
-  "doc_line": 61,
-  "context": "Zugleich ersuche ich auch Einehml[?]."
- },
- {
-  "uid": "iiihamdaiiinr12765-17",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0031_a1",
-  "scan": "III_HA_MdA_III_Nr_12765_0031_a1-L17_02.jpg",
-  "line": 790,
-  "doc_line": 73,
-  "context": "1 Jul[?]"
- },
- {
-  "uid": "iiihamdaiiinr12765-18",
-  "marker": "[h?]",
-  "page": 1,
-  "page_id": "0032_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0032_a2-L18_01.jpg",
-  "line": 820,
-  "doc_line": 28,
-  "context": "was an dic[h?]"
- },
- {
-  "uid": "iiihamdaiiinr12765-18",
+  "uid": "iiihamdaiiinr12765-19",
   "marker": "[?]",
   "page": 1,
-  "page_id": "0032_a2",
-  "scan": "III_HA_MdA_III_Nr_12765_0032_a2-L18_01.jpg",
-  "line": 833,
-  "doc_line": 41,
-  "context": "tione[?]"
+  "page_id": "0033_a2",
+  "scan": "III_HA_MdA_III_Nr_12765_0033_a2-L19_01.jpg",
+  "line": 877,
+  "doc_line": 6,
+  "context": "W[?]. 12. md."
  },
  {
   "uid": "iiihamdaiiinr12366-1",
@@ -10275,19 +9475,9 @@
   "page": 1,
   "page_id": "0042_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0042_a2-L23_01.jpg",
-  "line": 954,
-  "doc_line": 3,
-  "context": "des Innern Herrn v Schuckmann c[?]"
- },
- {
-  "uid": "iiihamdaiiinr12765-23",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0043_a1",
-  "scan": "III_HA_MdA_III_Nr_12765_0043_a1-L23_02.jpg",
-  "line": 1000,
-  "doc_line": 48,
-  "context": "Da, wenn die k. rußische Regierung unses[?]"
+  "line": 1026,
+  "doc_line": 36,
+  "context": "Z[?]. P. mit 16. den 16ten insin:"
  },
  {
   "uid": "iiihamdaiiinr12765-23",
@@ -10295,8 +9485,8 @@
   "page": 2,
   "page_id": "0043_a1",
   "scan": "III_HA_MdA_III_Nr_12765_0043_a1-L23_02.jpg",
-  "line": 1008,
-  "doc_line": 56,
+  "line": 1049,
+  "doc_line": 58,
   "context": "nicht meine [...] Signe[?] EE."
  },
  {
@@ -10305,8 +9495,8 @@
   "page": 2,
   "page_id": "0043_a1",
   "scan": "III_HA_MdA_III_Nr_12765_0043_a1-L23_02.jpg",
-  "line": 1008,
-  "doc_line": 56,
+  "line": 1049,
+  "doc_line": 58,
   "context": "nicht meine [...] Signe[?] EE."
  },
  {
@@ -10315,8 +9505,8 @@
   "page": 2,
   "page_id": "0043_a1",
   "scan": "III_HA_MdA_III_Nr_12765_0043_a1-L23_02.jpg",
-  "line": 1014,
-  "doc_line": 62,
+  "line": 1055,
+  "doc_line": 64,
   "context": "die weiter Verfügung ganz[?]"
  },
  {
@@ -10325,8 +9515,8 @@
   "page": 2,
   "page_id": "0043_a1",
   "scan": "III_HA_MdA_III_Nr_12765_0043_a1-L23_02.jpg",
-  "line": 1017,
-  "doc_line": 65,
+  "line": 1058,
+  "doc_line": 67,
   "context": "In Alu[?]s."
  },
  {
@@ -10335,7 +9525,7 @@
   "page": 1,
   "page_id": "0044_a2",
   "scan": "III_HA_MdA_III_Nr_12765_0044_a2-L24_01.jpg",
-  "line": 1043,
+  "line": 1084,
   "doc_line": 23,
   "context": "R[...] Balan"
  },
@@ -12348,16 +11538,6 @@
   "line": 73,
   "doc_line": 9,
   "context": "Jan Tarnowski - Tarnamm[?]"
- },
- {
-  "uid": "app539680545-7",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0032_a",
-  "scan": "APP_53_968_0_545_0032_a.jpg",
-  "line": 228,
-  "doc_line": 33,
-  "context": "nen man wenn sie zu[?] der polnische Schreibweise aufgezeichnet"
  },
  {
   "uid": "app539680716-11",

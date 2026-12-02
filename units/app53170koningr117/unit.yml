@@ -44,6 +44,14 @@ era: prusimski-boundary
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+- url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982200
+  label: Szukaj w Archiwach
+  scans: false
+- url: https://skanoteka.genealodzy.pl/id2098-sy117-se
+  label: Skanoteka
 
 # Fifteen openings, each cut at the fold; eighteen of the halves are pages of
 # the edition (intake/holding.py). The editor approves or moves the folds on

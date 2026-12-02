@@ -251,6 +251,19 @@ Worth knowing from the reading:
 - **Triebenfeld was dead by 13 April 1816.** Stägemann's opinion in the margin
   of Zerboni's report calls him "der verstorben v Triebenfeld" and says Leixner
   "auch" has died. His last letter in 9454 is of 31 January 1816 (letter 301).
+  **The note's "13 April" has no year; it is 1816** (the editor, t125, 2026-12-01).
+  Not earlier: the report reached Paris on 18 November 1815, and Triebenfeld was
+  writing from Blizanów until 31 January 1816 (letter 301, the last of a run of
+  letters since 19 December 1815; it congratulates the Prince "an den heut
+  wichtigen Tage", his birthday, which letter 229 of 27 January 1812 also fits;
+  in the winter before he was in Vienna). Not later: the decree that acts on the
+  report is of 20 April 1816 (document 11), the drafts it orders were signed on
+  28 April (12, 13), and the report was passed to the third section on 3 May 1816
+  (14). The "Paris 18 Nov 1815" above the note is another thing, the chancery's
+  mark of receipt. Stägemann's lines read "Bln 13 April" on the scan.
+  **His note was read again on the scan and corrected** (the editor's yes, t952,
+  2026-12-01; `intake/changes.yml`): the reading of 2026-10-01 had already
+  suspected "Hauptbank", "intabulirten Capitalien" and "für den Fürsten".
 - The Prince is "verstorben" in the papers of 1820; his heirs make the claim.
 - Zerboni thought the claim nearly worthless (Trąbczyn run down and loaded
   with debt), and the ministry passed it to St Petersburg only as a matter of
@@ -364,3 +377,51 @@ The model translated each document with its reading notes and doubtful words in 
 ### Open points
 
 Some words remain unread and are listed for the editor. A few clauses and office marks that are on the scans but not in the transcription have not been added. No themes have been assigned to these documents.
+
+## The scan check of 2026-12-02 (docs/SCAN_CHECK_PLAN.md, group 2)
+
+Every page but Stägemann's note of 1815 (corrected 2026-12-01) was read against the scans by Claude and two
+Sonnet readers (one led, one blind) and corrected where the page is plain: 120 places, the record in
+`transcription_decisions.csv` and `intake/changes.yml`; the English (53 corrections in
+`reference/english_corrections.yml`) and the summaries follow. The worst page was Hardenberg's draft of
+6 June 1815 (0012_a2), whose transcription was barely German ("Ihrer geringsten Schreibes", "Vorhaus"); the
+Minister of State there is Stein ("H. St. M. Frhr. v. Stein ... vom 12 April", as the cover to Zerboni below
+it and the French draft say). Skipped words put back: "mais je l'engage à attendre" (0010_a2), "zur
+Kenntniß" (0033_a2), "auf" (0037_a2). Struck words taken out (laut, the first nicht, sich, ergebensten,
+wor-den, "ich daher von"). The figure 55000 écus (0008_a1) stands against a reader's 53000: the letter's
+own sum, 6000 + 55000 = 61,000, proves it. The date of the decree of June 1816 is the 15th, as the rulings
+already had it. Kept as the edition's: the standardised Trąbczyn (EDITORIAL_RULES), the Polish names.
+
+Not a gap: in Hardenberg's draft of 20 April 1816 (0021_a2, 0022_a1) a passage in the main column ("da
+dieselbe dem königlichen Gesandten vorerst nur im Allgemeinen hat angekündigt werden können, wird es mir
+jedoch zu einem besondern Vergnügen gereichen ... förderlich werden zu können") is struck through with
+vertical strokes and replaced by the insertion E in the margin; both readers reported it as skipped lines.
+The catchword "einem" at the foot of 0021_a2 belongs to it.
+
+The registry marks and receipt stamps in the margins (C. 558. pr. 31. Dec. 1814, Z. 23/11, the numbers
+5034, 8003, 805 and others) were left out by the transcription and are not added; the editor is asked
+(to-do t956). Left with the editor (t956): "geneigtesten[?]" (0012_a2), "hiesige" (0012_a2), the pencilled
+"3" in the fair copy's date (0015_a2), "zu erneuern[?]" (0022_a1), "Szettlebeck" as the widow writes it
+(0026_a2, 0027_a1), "betrachten muss" (0023_a1).
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+Readings: "auch hierin[?] Ihren Wünschen" (0012_a2; the editor reads "hierin", not certain; the "in"
+before it is struck with "diese Angelegenheit"); "Szettlebeck" twice in the widow von Brehmer's
+petition, as she writes it (the place pattern of Szetlewek takes the form); confirmed: the blank day of
+the fair copy of May 1815, "betrachten muss", "Schroener"; not settled: "geneigtesten[?]", "zu
+erneuern[?]".
+
+**The registry marks added** (the editor: "Add the marks where they stand"): every mark and stamp the
+two readers found in the margins, read by Claude on the crops: the receipt marks at the head of the
+letters ("C. 558. pr: 31. Dec. 1814.", "C. 605. pr: 10. März 1815.", "C. 1094. pr: 23. April 1815."
+with "Vom Minister Stein erhalten." and Hardenberg's "Hg. 28/4."), the red pencil "Warschau." on
+Triebenfeld's letter, the drafts' journal marks ("J 23/11.", the oval stamp "Z. 23/11.", "abgez
+25/11.", "C. 16/3.", "17/3. ind.", "Z. 4/6.", "abg. 15/6 c. alt.", "md.", "2961."), "cessat." with
+"St." on both fair copies of May 1815 (the two letters were not sent; the draft says why: "Ceſsat et
+vid. die anderweite Verfügung vom 6. Juny 1815"), and the registry numbers at the feet of the later
+drafts (5034, 8003, 1893, 805). A receiving office's mark joins its document's block in
+`office_notes.yml`; a draft's marks stand with the draft. Left out: the diagonal note in the margin of
+the draft of 13 May 1820 ("in Abschrift ..."), only partly legible, and a paraph beside the address of
+the draft of 6 June 1815. Uncertain letters keep their [?] ("Mund.[?] 16/3.", "W[?]. 12. md.",
+"Z[?]. P. mit 16."). The English carries the marks, "pr." as "received".

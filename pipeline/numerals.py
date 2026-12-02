@@ -26,7 +26,9 @@ What is not:
     quotes ("4980.", "on the 25th. 4168.") (the editor's report, 2026-11-22:
     registry numbers in Nr. 421); five digits and more keep the rule above;
   - an identifier: after No., Nr., N°, §, Bü, Rep., p., pag., fol., Litt., Kal.,
-    line, page, letter, scan or document ("Nr. 12765", "Oe 1 Bü 9454").
+    line, page, letter, scan or document ("Nr. 12765", "Oe 1 Bü 9454");
+  - a four-digit registry number after the office's prefixes C., N., Ad or "c. alt.",
+    or before the looped B. ("C. 1094.", "N. 2666.", "5021. B. 2786."; 2026-12-02).
 """
 import re
 
@@ -54,6 +56,11 @@ _PL_DATE_BEFORE = re.compile(r'(?:\bdnia\b|\b(?:[Ss]tycznia|[Ll]utego|[Mm]arca|[
                              r'[^\n]{0,25}$')
 _BARE_R = re.compile(r'\s*[Rr]\.?(?![\w])')
 _NUM = re.compile(r'(?<![\d.,/])(\d{4,})(?![\d/]|[.,]\d)')
+# A registry mark's number after the office's own prefixes ("C. 1094.", "N. 2666.", "Ad 1094. C.",
+# "c. alt. 1094.") or before the looped B. ("5021. B. 2786."): four digits, case as written
+# (the scan check of 2026-12-02, Nr. 12765 and Nr. 3709).
+_REG_PREFIX = re.compile(r'(?:(?<![A-Za-z])(?:C|N|Ad)\.?|\balt\.)\s*$')
+_REG_B_AFTER = re.compile(r'\.\s+B\.')
 
 
 def _group(s):
@@ -84,6 +91,9 @@ def group_digits(text, doc=None):
     def f(m):
         num = m.group(1)
         if num.startswith('0') or _ID.search(text[max(0, m.start() - 12):m.start()]):
+            return num
+        if len(num) == 4 and (_REG_PREFIX.search(text[max(0, m.start() - 8):m.start()])
+                              or _REG_B_AFTER.match(text, m.end())):
             return num
         if len(num) == 4:
             v = int(num)

@@ -37,7 +37,7 @@ The grant of 1796: <a href="{{ '/sources/ihagrrep7cnr3570/' | relative_url }}">I
 
 ### Transcription
 
-The editor transcribed the file with a handwriting recognition model and read the French petition a second time. The transcription was then corrected where something proves the reading, such as the same sentence in the decree and in the drafts written from it, a fixed formula or a form that is no word. The signatures of the councillors at Poznań were read against the list of that court in the Prussian state handbook for 1800 and 1801. The initials on the papers issued in the Grand Chancellor's name are one hand throughout and are given as "G[oldbeck]".
+The editor transcribed the file with a handwriting recognition model and read the French petition a second time. The transcription was then corrected where something proves the reading, such as the same sentence in the decree and in the drafts written from it, a fixed formula or a form that is no word. The signatures of the councillors at Poznań were read against the list of that court in the Prussian state handbook for 1800 and 1801. The initials on the papers issued in the Grand Chancellor's name are one hand throughout and are given as "G[oldbeck]". In December 2026 Claude and two AI readers compared the whole transcription word by word with the scans and corrected it where the page is plain.
 
 ### Translation and summaries
 

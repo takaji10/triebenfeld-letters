@@ -49,8 +49,12 @@ layout: default
           {%- endfor -%}
         </dd></div>
       {% endif %}
-      {% if u.online_url and u.online_url != "" %}
-        <div><dt>{{ t.sources_online }}</dt><dd><a href="{{ u.online_url }}" rel="noopener">{% if u.online_label != "" %}{{ u.online_label }}{% else %}{{ u.online_url | remove: 'https://' | remove: 'http://' | remove: 'www.' | split: '/' | first }}{% endif %}</a></dd></div>
+      {% if u.online_links and u.online_links.size > 0 %}
+        <div><dt>{{ t.sources_online }}</dt><dd>
+          {%- for o in u.online_links -%}
+            <a href="{{ o.url }}" rel="noopener">{% if o.label != "" %}{{ o.label }}{% else %}{{ o.url | remove: 'https://' | remove: 'http://' | remove: 'www.' | split: '/' | first }}{% endif %}</a>{% if o.scans == false %} ({{ t.sources_online_catalogue }}){% endif %}{% unless forloop.last %}; {% endunless %}
+          {%- endfor -%}
+        </dd></div>
       {% endif %}
     </dl>
   </header>

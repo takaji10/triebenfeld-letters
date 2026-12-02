@@ -34,3 +34,23 @@ changes:
   what: "Leaf 123 verso, the Latin record: the feast is of \"Sanctae Margaretha\" as the clerk writes it (not \"Margarithae\"), and the messenger came \"habens secum\" two nobles, not \"habitis\". Latin audit."
   was: "pridie Festi Sanctae Margarithae Virginis ... quia ipse habitis secum"
   now: "pridie Festi Sanctae Margaretha Virginis ... quia ipse habens secum"
+- importance: significant
+  new: '2026-12-01'
+  what: 'Leaf 121 verso: a whole line skipped by the transcription, the hen-houses, between the second stable and the stables for the draught horses.'
+  was: (nothing)
+  now: Kurniki dla drobiazgow z przegrodami 5 w dyle y słupy stawiane Stare
+- importance: fact
+  new: '2026-12-01'
+  what: 'Leaf 122: the malthouse is "not very old"; the vats are two.'
+  was: Mielcuch wielki nie bardzo izba / kadzie z[?] dobre Trybusek 1
+  now: Mielcuch wielki nie bardzo dawny izba / kadzie 2 dobre drybusek 1
+- importance: wording
+  new: '2026-12-01'
+  what: 'Leaves 121 verso and 122: words read on the scan.'
+  was: który upadają ku ziemię / pogniłej ściany po wyprężone / w dyla / rurumi / Kamin
+  now: które upadają na ziemię / pogniłe i ściany powyprężane / w dyle / rurami / Kumin
+- importance: fact
+  new: '2026-12-02'
+  what: 'Leaf 121 verso: the editor''s readings; the sty is for fattening pigs.'
+  was: Stodoły poge / Kup dla ruczenia
+  now: Stodoły [?]oga / Kub dla tuczenia

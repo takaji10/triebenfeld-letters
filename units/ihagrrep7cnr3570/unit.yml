@@ -138,3 +138,8 @@ prepared:
   - en: Corrections that Claude proposed during translation and that rested on sense alone were not applied, and the English marks those words as uncertain.
     de: Korrekturen, die Claude während der Übersetzung vorschlug und die sich nur auf den Sinn stützten, wurden nicht übernommen; das Englische kennzeichnet diese Wörter als unsicher.
   - s-claude
+
+# Where the source can be seen online (the editor's links, 2026-12-02).
+online:
+- url: https://archive.spk-berlin.de/actaproweb/document/Vz_26288940-f114-4863-b720-d115428271a3
+  label: Archivdatenbank GStA PK

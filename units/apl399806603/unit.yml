@@ -46,6 +46,12 @@ published_tag: ""
 era: wlodzimierz
 
 repository: apl-lodz
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729
+  label: Szukaj w Archiwach
+  scans: false
 
 # The archive's scans, 39_98_0_0_6603_000 to _036 (only the written sides),
 # cut to their page edges and joined where the writing runs across an

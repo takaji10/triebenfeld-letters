@@ -24,11 +24,11 @@ title_de: >-
 # The name of the volume in the archive's inventory, as the editor's folder
 # gives it. Kept for reference; the card's title (card_title, below) is made from it.
 archive_title: >-
-  Relationes-oblatae [protocollon] 1754
+  Relationes-oblatae [protocollon] 1754-1755
 # The card's title on the Sources list (2026-10-29), made from archive_title; refine it here.
-card_title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1754"
-card_title_de: "Burggericht Konin: Relationes-oblatae [protocollon] 1754"
-original_title: "Relationes-oblatae [protocollon] 1754"
+card_title: "Konin Municipal Court: Relationes-oblatae [protocollon] 1754-1755"
+card_title_de: "Burggericht Konin: Relationes-oblatae [protocollon] 1754-1755"
+original_title: "Relationes-oblatae [protocollon] 1754-1755"
 # The fonds, as for Konin Gr.145 (the editor, 2026-10-06).
 fonds: Księgi sądu i urzędu grodzkiego w Koninie
 # What kind of material the holding is (editor, 2026-10-29): one or two of the
@@ -45,6 +45,12 @@ era: prusimski-boundary
 
 # Which archive holds it - reference/repositories.yml.
 repository: app-poznan
+# The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
+# browser). A catalogue entry: the archive had no scans of it online.
+online:
+  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982221
+  label: Szukaj w Archiwach
+  scans: false
 
 # Three images: one single page and two openings. intake/holding.py --crop
 # cuts the openings at the fold. Leaf 122 recto has none of the transcribed

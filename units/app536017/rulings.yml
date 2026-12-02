@@ -11,6 +11,9 @@ places:
   # the heading of the sitting on leaf 2).
   overrides:
     "1": Konin
+    "2": Konin
+    "3": Konin
+    "4": Konin
 
 dates:
   # [year, month, day, precision]; read off the document.
@@ -35,26 +38,47 @@ dates:
   # is taken from that, and the basis says so.
   sitting:
     "1": [1589, 6, 12, "day", "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) cites the four decrees of this sitting on the flooding as given at Konin on the Monday before St Vitus, 12 June. The entry itself has no date."]
+    "2": [1589, 6, 12, "day", "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) cites the four decrees of this sitting on the flooding, one of them against Stanisław Łukomski, as given at Konin on the Monday before St Vitus, 12 June. The entry itself has no date."]
+    "3": [1589, 6, 12, "day", "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The entry follows, on the same leaves, the decrees on the flooding that the boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) dates to the Monday before St Vitus, 12 June. The entry itself has no date."]
+    "4": [1589, 6, 12, "day", "The heading of the sitting, on p. 2 (shown above the text), opens the land court's term at Konin on the Friday before St Vitus 1589, 9 June. The entry follows, on the same leaves, the decrees on the flooding that the boundary decree of 1775 (APP 53/17/0/-/Konin Gr.145) dates to the Monday before St Vitus, 12 June. The entry itself has no date."]
   no_date: []
 
 documents:
   doc_type:
     "1": decree
+    "2": decree
+    "3": decree
+    "4": decree
 
   language:
     "1": la
+    "2": la
+    "3": la
+    "4": la
 
   duplicate_of: {}
   split_note: {}
-  relations: {}
+  relations:
+    "2":
+      - kind: supplements
+        target: "1"
+        note: "The same plaintiff, the same pond and nearly the same words, against Stanislaus Łukomski instead of Thomas."
+    "4":
+      - kind: supplements
+        target: "3"
+        note: "The same plaintiffs against the same defendant (\"Eorundem Visio\"), over the manor farm of Drzezgi instead of the pond."
 
   # The estate the document is ABOUT, as slugs from reference/places.yml.
   estates:
     "1": [trabczyn, lukomia]
+    "2": [trabczyn, lukomia]
+    # "minus Sethliewo" is Szetlewek, "maius" Szetlew.
+    "3": [trabczyn, szetlewek]
+    "4": [trabczyn, szetlewek]
 
 pages:
   # The editor's transcription is by paragraph, not by line.
-  by_paragraph: ["0027_a2", "0028_a1"]
+  by_paragraph: ["0027_a2", "0028_a1", "0028_a2", "0029_a1", "0029_a2"]
 
 damage:
-  letters: []
+  letters: ["3"]      # the stain at the head of leaf 28 verso

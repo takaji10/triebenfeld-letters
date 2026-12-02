@@ -1,0 +1,317 @@
+# Corrections of the excerpt against the printed page (the PDF beside the
+# editor's transcription), 2026-12-01. The transcription is a scan's OCR: it
+# loses or mangles the Polish letters (Trombezyn for Trombczyn, Zagöröw for
+# Zagórów) and breaks words (D ob erst ein). Each line was read on the page
+# image at 190 dpi by Claude, with a fresh Tesseract pass (deu+pol) as the
+# finder. Applied by make_original.py after the cut, every occurrence on the
+# page: to the German, where a line that finds nothing stops the script, and to
+# the English wherever the same word stands there (names; a line beginning
+# with "-" is German only, one beginning with "+" English only).
+#
+#   [page]
+#   old => new
+
+[39]
+-Lehens => Lebens
+-(1550—-1800) => (1550—1800)
+Wladyslaw IV. => Władysław IV.
+Slonsk => Słońsk
+-gegründet *). => gegründet 1).
+-hervorgegangenen **) Albert Ritsdil => hervorgegangenen 44) Albert Ritschl
+Kaminska => Kamińska
+-*) Emü Mielke => 1) Emil Mielke
+
+[40]
+Bogpomöz => Bógpomóż
+Neu-Bögpomöz => Neu-Bógpomóż
+Nowydwör => Nowydwór
+Kazun => Kazuń
+Husen => Hilsen
+Michalki => Michałki
+Bialowiezyn => Białowieżyn
+Sinogac => Sinogać
+-Volksfr.-Kal, => Volksfr.-Kal.,
+-Hau-ländereien => Hauländereien
+-: 8) Albert Breyer => : 3) Albert Breyer
+
+[41]
+-sehen Dialekts => schen Dialekts
+-fälschlich,Kaschube 6 genannt => fälschlich ‚Kaschube‘ genannt
+Slawsk => Sławsk
+Stanislaw => Stanisław
+Chelmno => Chełmno
+Trombezyn => Trombczyn
+Lazinsk => Łazinsk
+Prazuehy => Prażuchy
+Wagrowski => Wągrowski
+Bialobloty => Białobłoty
+-des18. => des 18.
+Sieraköw => Sieraków
+Wir sitz => Wirsitz
+Chobrzynski => Chobrzyński
+Bruzyca => Brużyca
+-„Holländisch-Rude 66 => „Holländisch-Rude"
+-„Dorfétablissement" => „Dorfetablissement"
+-Prämonstraten-serinnen => Prämonstratenserinnen
+Sokolowska => Sokołowska
+Brzyczka => Bróżyczka
+-„Gerechtsame66. => „Gerechtsame".
+-„Holländer 6 6 => „Holländer"
+-Siedlungen 66, => Siedlungen",
+
+[42]
+-sei festgestellt:1. => sei festgestellt: 1.
+-Staates zu Werden => Staates zu werden
+
+[45]
+-anf ewige => auf ewige
+Bögpomöz => Bógpomóż
+Michalki => Michałki
+Klosno => Kłośno
+Wo Ischen => Wolschen
+Bialowiezyn => Białowieżyn
+Wladyslawow => Władysławow
+Prazuchy => Prażuchy
+Bialobloty => Białobłoty
+Lazinsk => Łazinsk
+-Groß- Bruzyca => Groß-Brużyca
+Bruzyca => Brużyca
+Kaly => Kały
+Slowik => Słowik
+Glogowiec => Głogowiec
+Domaradzyn => Domaradzyń
+
+[89]
++Plozk => Płozk
++Bialystok => Białystok
+-Süd-und => Süd- und
+-Plozker => Płozker
+-Bialystoker => Białystoker
+-Warschan => Warschau
+-*) Hugo Sommer => 1) Hugo Sommer
+
+[90]
+-Golonisten => Colonisten
+-Dember Holl, bei => Dember Holl. bei
+-ku ja wischen => kujawischen
+-Czarnocice8) => Czarnocice 3)
+Zabie-niec => Żabieniec
+Wozniki => Woźniki
+Gtogowiec => Głogowiec
+Glombie => Głombie
+Plichtow => Plichtów
+Kaly => Kały
+-Rodung, östlich von Brzeziny => Rodung. Östlich von Brzeziny
+Przylek => Przyłęk
+Kielbasa => Kiełbasa
+Beichatow => Bełchatow
+Kalduny => Kałduny
+Lqczkowice => Łączkowice
+-. östlich von Radomsko => . Östlich von Radomsko
+Maksymow => Maksymów
+Feliksöw => Feliksów
+Cieszqtka => Cieszątka
+Kaminsk => Kamińsk
+Laznowska => Łaznowska
+Laznow => Łaznow
+Görny => Górny
+Göra => Góra
+Kleingorne => Kleingórne
+Efhngshausen => Effingshausen
+Markowka => Markówka
+-A) Kossmann => 4) Kossmann
+-*) D. Wiss. => 5) D. Wiss.
+-Audi: Die => Auch: Die
+-Volksfr.-KaL, => Volksfr.-Kal.,
+-Volksfr.-Kal, 1930 => Volksfr.-Kal., 1930
+
+[91]
+-angesiedelt» => angesiedelt.
+-Wohn-und => Wohn- und
+Lask => Łask
+Wojslawice => Wojsławice
+Zamlynie => Zamłynie
+Bedon => Bedoń
+Ka,ty => Kąty
+Lubienski => Łubieński
+Guzow => Guzów
+Bieganow => Bieganów
+-Anto-niew => Antoniew
+Franciszkow => Franciszków
+Kawa => Rawa
+Strobow => Strobów
+Erdmanns weiler => Erdmannsweiler
+Brzozow => Brzozów
+Plozk => Płozk
+Wyszogrod => Wyszogród
+Plonsk => Płońsk
+Lomza => Łomża
+Bialystok => Białystok
+-stammten °) => stammten 6)
+Brzeznica => Brzeźnica
+Paproc Duza => Paproć Duża
+Sokolowy Ka,t => Sokołowy Kąt
+-1795—-1807 => 1795—1807
+
+[92]
+Wladyslawow => Władysławow
+Zagö-röw => Zagórów
+Kolo. => Koło.
+-Stadt grenze => Stadtgrenze
+Plozk => Płozk
+Bialystok => Białystok
+Kaiwar ja => Kalwarja
+Wilkowyszki => Wiłkowyszki
+Wyszogrod => Wyszogród
+-Tilsit er => Tilsiter
+Milanöwek => Milanówek
+-»Der => „Der
+-VIH 2 => VIII 2
+
+[93]
+Wölka-Turzynska => Wólka-Turzyńska
+Chinow; => Chinów;
+Kazun => Kazuń
+Famuiki => Famułki
+-Smol-nik => Smolnik
+Hower => Iłower
+üower => Iłower
+Slowik => Słowik
+Bruzyca => Brużyca
+Kaly => Kały
+Swendow => Swendów
+Glogowiec => Głogowiec
+Domaradzyn => Domaradzyń
+
+[94]
+-Kirchensystems46. => Kirchensystems".
+Wieloleka => Wielołęka
+Bialobloty => Białobłoty
+-„preußischen Mauer 4 4 => „preußischen Mauer"
+Raczynski => Raczyński
+Bialowiezyn => Białowieżyn
+Plozk => Płozk
+Ossowka => Ossówka
+
+[102]
+-aas Stawiszyn => aus Stawiszyn
+Prazuchy => Prażuchy
+-Durch* märschen => Durchmärschen
+-18436). => 1843 6).
+Wezyk => Wężyk
+Lask => Łask
+Chorzeszöw => Chorzeszów
+Rembow => Rembów
+Erywangrod => Erywangród
+Mierzqczka => Mierzączka
+Zabloty => Zabłoty
+Gzolchanski => Czołchański
+Zdunska => Zduńska
+Wielun => Wieluń
+-Sarchenältesten => Kirchenältesten
+Maslaki => Maślaki
+
+[112]
+Blendow => Błendow
+Plonsk => Płońsk
+Feliksow => Feliksów
+-Ra-domsko => Radomsko
+Konska => Końska
+Maslaki => Maślaki
+Sadoles-Platkownica => Sadoleś-Płatkownica
+Pultusk => Pułtusk
+Kolo, => Koło,
+-Czarny-las => Czarnylas
+-Lentschiitz => Lentschütz
+-Kaiser Nikolaus L => Kaiser Nikolaus I.
+Bögpomöz => Bógpomóż
+Wymysle => Wymyśle
+Kladow => Śladow
+Wladyslawow => Władysławow
+Zagörow => Zagórow
+Prazuchy => Prażuchy
+Lazinsk => Łazińsk
+-15,18 => 15, 18
+
+[123]
+-Plocker => Płocker
+Plock, => Płock,
++Plozk => Płock
+Belcha-tow => Bełchatow
+Pozdzienice => Poździenice
+Piotrköw => Piotrków
+-Modi; => Modl;
+Sadolei => Sadoleś
+Konskawola => Końskawola
+Nowydwör => Nowydwór
+-Wis-kitki => Wiskitki
+Lowicz => Łowicz
+Dow, => Iłow,
+Blendow => Błendow
+-Pf arr- => Pfarr-
+-Pfarr-und => Pfarr- und
+Wielun => Wieluń
+Zagörow => Zagórow
+Maslaki => Maślaki
+Wladyslawow => Władysławow
+Kolo, => Koło,
+Bardzinska => Bardzińska
+Zdunska => Zduńska
+Lask, => Łask,
+Jözef 6w => Józefów
+Kleszczöw => Kleszczów
+Dziepölc => Dziepółć
+Czejstochowa => Częstochowa
+Prazuchy => Prażuchy
+
+[165]
+Ilow => Iłow
+-1» Advent => 1. Advent
+-10* Juni => 10. Juni
++10* June => 10. June
+Lowicz => Łowicz
+Wloclawek => Włocławek
+Belchatow => Bełchatow
+Bruzyca => Brużyca
+Zloty => Złoty
+Wladyslawow => Władysławow
+-in Kolo => in Koło
++Kolo => Koło
+-Wiehln => Wieluń
+Wielun => Wieluń
+-Mar janow => Marjanow
+Maslaki => Maślaki
+Zdunska => Zduńska
+-Kir chenpersonal => Kirchenpersonal
+
+[166]
+-Advents-sonntag => Adventssonntag
+-Filiáis => Filials
+Kolo, => Koło,
+Koscielec => Kościelec
+-Augusto wo => Augustowo
+Wladyslawow => Władysławow
+
+[179]
+Maslaki => Maślaki
+
+[226]
+-Maczew-ski => Maczewski
+Maslaki => Maślaki
+Zdunska => Zduńska
+-Aufschwung 4 Ö ). => Aufschwung 49).
+Zagörow => Zagórów
+
+[235]
+Lazinsk => Łazinsk
+Zagörow => Zagórow
+
+[236]
+Lazinsk => Łazinsk
+
+[256]
+Zagorow => Zagórow
+
+[257]
+Zagöröw => Zagórów
+D ob erst ein => Doberstein

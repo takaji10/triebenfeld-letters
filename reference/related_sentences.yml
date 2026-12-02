@@ -1,0 +1,210 @@
+# The sentences of "Related documents" (pipeline/build/related_site.py) for a relation inside one
+# holding whose kind's own sentence does not say enough. Keyed "<document> <target>", as the relation
+# stands in the holding's rulings.yml: en, de on the document's page; back_en, back_de on the target's.
+# Each from the relation's `note` there.
+
+app5314550221-3 app5314550221-2:
+  en: >-
+    The resignation of 1461 of the same three mansi of Łukom, with the forest
+    of Grądzyń.
+  de: >-
+    Der Verzicht von 1461 auf dieselben drei Hufen von Łukom mit dem Wald
+    Grądzyń.
+  back_en: >-
+    King Kazimierz's confirmation of 1447 of the abbey's purchase of the same
+    three mansi of Łukom, with the forest of Grądzyń.
+  back_de: >-
+    König Kasimirs Bestätigung von 1447 über den Kauf derselben drei Hufen von
+    Łukom mit dem Wald Grądzyń durch das Kloster.
+
+app5314550221-5 app5314550221-4:
+  en: >-
+    The exchange of 1362 by which the abbey got the forest whose colonists are
+    freed here.
+  de: >-
+    Der Tausch von 1362, durch den das Kloster den Wald erhielt, dessen
+    Ansiedler hier befreit werden.
+  back_en: >-
+    The King's grant of freedom to the colonists in the forest the abbey got
+    by this exchange.
+  back_de: >-
+    Die Freiheit, die der König den Ansiedlern in dem durch diesen Tausch
+    erworbenen Wald erteilt.
+
+ihagrrep7cnr421-4 ihagrrep7cnr421-1:
+  en: >-
+    The complaint that Mondro presses again here.
+  de: >-
+    Die Beschwerde, auf der Mondro hier erneut besteht.
+  back_en: >-
+    Chełmski's lawyer, Mondro, presses this complaint again, having been sent no ruling.
+  back_de: >-
+    Chełmskis Anwalt Mondro bringt diese Beschwerde erneut vor, da ihm kein Bescheid zugegangen war.
+
+ihagrrep7cnr3709-9 ihagrrep7cnr3709-6:
+  en: >-
+    The letter that announced the order which, as the Prince is told here,
+    came too late for the first instance.
+  de: >-
+    Das Schreiben, das die Anordnung ankündigte, die, wie der Fürst hier
+    erfährt, für die erste Instanz zu spät kam.
+  back_en: >-
+    Tells the Prince that the order announced here came too late for the first
+    instance.
+  back_de: >-
+    Teilt dem Fürsten mit, dass die hier angekündigte Anordnung für die erste
+    Instanz zu spät kam.
+
+app539680801-1 app539680801-3:
+  en: >-
+    The lease Triebenfeld made under this power of attorney.
+  de: >-
+    Der Pachtvertrag, den Triebenfeld kraft dieser Vollmacht schloss.
+  back_en: >-
+    The power of attorney under which Triebenfeld made this lease.
+  back_de: >-
+    Die Vollmacht, kraft der Triebenfeld diesen Pachtvertrag schloss.
+
+app539680801-2 app539680801-3:
+  en: >-
+    The lease of a hundred Hufen of the forest of Drzewce, the manor farm
+    whose parcelling is allowed here.
+  de: >-
+    Der Pachtvertrag über hundert Hufen des Waldes von Drzewce, dem Vorwerk,
+    dessen Zerschlagung hier erlaubt wird.
+  back_en: >-
+    The chamber's consent to the parcelling of the manor farm of Drzewce, part
+    of whose forest is leased here.
+  back_de: >-
+    Die Genehmigung der Kammer zur Zerschlagung des Vorwerks Drzewce, von
+    dessen Wald hier ein Teil verpachtet wird.
+
+agad1174016-2 agad1174016-1:
+  en: >-
+    The order carrying out the Emperor's decree for Wybicki, which this
+    resolution extends to three more owners.
+  de: >-
+    Die Anordnung zur Ausführung des kaiserlichen Dekrets für Wybicki, das
+    diese Resolution auf drei weitere Eigentümer erstreckt.
+  back_en: >-
+    Extends the Emperor's decree, whose execution is ordered here, to three
+    more owners.
+  back_de: >-
+    Erstreckt das kaiserliche Dekret, dessen Ausführung hier angeordnet wird,
+    auf drei weitere Eigentümer.
+
+iharep162nr295-3 iharep162nr295-1:
+  en: >-
+    The bond whose 50,000 Reichsthaler this certificate enters.
+  de: >-
+    Die Schuldverschreibung, deren 50.000 Reichstaler dieser Schein einträgt.
+  back_en: >-
+    The mortgage certificate that enters the 50,000 Reichsthaler of this bond.
+  back_de: >-
+    Der Hypothekenschein, der die 50.000 Reichstaler dieser
+    Schuldverschreibung einträgt.
+
+iharep162nr295-2 iharep162nr295-1:
+  en: >-
+    The bond that Triebenfeld acknowledges here a second time.
+  de: >-
+    Die Schuldverschreibung, die Triebenfeld hier ein zweites Mal anerkennt.
+  back_en: >-
+    Triebenfeld acknowledges this bond a second time, before the court at
+    Kalisz.
+  back_de: >-
+    Triebenfeld erkennt diese Schuldverschreibung ein zweites Mal an, vor dem
+    Gericht in Kalisz.
+
+oe1bu14525-15 oe1bu14525-10:
+  en: >-
+    The grant under which this certificate enters the Prince's title.
+  de: >-
+    Die Verleihung, aufgrund deren dieser Schein den Besitztitel des Fürsten
+    einträgt.
+  back_en: >-
+    The mortgage certificate that enters the Prince's title under this grant.
+  back_de: >-
+    Der Hypothekenschein, der den Besitztitel des Fürsten aufgrund dieser
+    Verleihung einträgt.
+
+oe1bu14525-15 oe1bu14525-11:
+  en: >-
+    The second grant under which this certificate enters the Prince's title.
+  de: >-
+    Die zweite Verleihung, aufgrund deren dieser Schein den Besitztitel des
+    Fürsten einträgt.
+  back_en: >-
+    The mortgage certificate that enters the Prince's title under this grant.
+  back_de: >-
+    Der Hypothekenschein, der den Besitztitel des Fürsten aufgrund dieser
+    Verleihung einträgt.
+
+oe1bu14525-16 oe1bu14525-10:
+  en: >-
+    The grant on which the Treasury's resignation of the estates rests.
+  de: >-
+    Die Verleihung, auf der die Abtretung der Güter durch den Fiskus beruht.
+  back_en: >-
+    The Treasury's resignation of the estates, made on the strength of this
+    grant.
+  back_de: >-
+    Die Abtretung der Güter durch den Fiskus, aufgrund dieser Verleihung.
+
+oe1bu14525-16 oe1bu14525-11:
+  en: >-
+    The supplementary grant on which the Treasury's resignation also rests.
+  de: >-
+    Die ergänzende Verleihung, auf der die Abtretung durch den Fiskus
+    ebenfalls beruht.
+  back_en: >-
+    The Treasury's resignation of the estates, made on the strength of this
+    grant too.
+  back_de: >-
+    Die Abtretung der Güter durch den Fiskus, auch aufgrund dieser Verleihung.
+
+oe1bu14526-21 oe1bu14526-2:
+  en: >-
+    The sale of Witów to Martin Honrichs, which this document replaces once it
+    is annulled.
+  de: >-
+    Der Verkauf von Witów an Martin Honrichs, den dieses Dokument ersetzt,
+    sobald er aufgehoben ist.
+  back_en: >-
+    Replaces this sale of Witów, once it is annulled.
+  back_de: >-
+    Ersetzt diesen Verkauf von Witów, sobald er aufgehoben ist.
+
+oe1bu14526-16 oe1bu14526-17:
+  en: >-
+    Kunkel's contract over the same ten Hufen, annulled and replaced by this
+    one.
+  de: >-
+    Kunkels Vertrag über dieselben zehn Hufen, der aufgehoben und durch diesen
+    ersetzt wurde.
+  back_en: >-
+    A later contract over the same ten Hufen, which records that this one was
+    handed back and annulled.
+  back_de: >-
+    Ein späterer Vertrag über dieselben zehn Hufen, der festhält, dass dieser
+    zurückgegeben und aufgehoben wurde.
+
+app536017-2 app536017-1:
+  en: >-
+    The same suit over the same pond, against Thomas Łukomski.
+  de: >-
+    Dieselbe Klage um denselben Teich, gegen Thomas Łukomski.
+  back_en: >-
+    The same suit over the same pond, against Stanislaus Łukomski.
+  back_de: >-
+    Dieselbe Klage um denselben Teich, gegen Stanislaus Łukomski.
+
+app536017-4 app536017-3:
+  en: >-
+    The same brothers' suit against Albertus Trąmpczyński over their half of the pond that bounds the farm here.
+  de: >-
+    Die Klage derselben Brüder gegen Albertus Trąmpczyński um ihre Hälfte des Teichs, der hier das Vorwerk begrenzt.
+  back_en: >-
+    The same brothers' suit against Albertus Trąmpczyński over the manor farm of Drzezgi.
+  back_de: >-
+    Die Klage derselben Brüder gegen Albertus Trąmpczyński um das Vorwerk Drzezgi.
