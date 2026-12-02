@@ -216,7 +216,7 @@
   js.onload = function () {
     var L = window.L;
     L.Icon.Default.imagePath = B + 'images/';
-    map = L.map(el, { scrollWheelZoom: false }).setView([52.2, 18.0], 10);
+    map = L.map(el, { scrollWheelZoom: true }).setView([52.2, 18.0], 10);
     var street = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(map);
