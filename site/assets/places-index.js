@@ -166,10 +166,10 @@
   }
 
   /* the map pin: a teardrop whose tip is the place; the group's icon sits in its round head */
-  function pin(g) {
+  function pin(g, color) {
     return '<svg viewBox="0 0 30 40" width="30" height="40" aria-hidden="true" focusable="false">' +
-      '<path class="pm-body" style="fill:' + COLORS[g] + '" d="M15 39C15 39 2 24 2 15a13 13 0 0 1 26 0C28 24 15 39 15 39Z" stroke-width="1.6" stroke-linejoin="round"/>' +
-      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + ICONS[g] + '"/></g></svg>';
+      '<path class="pm-body" style="fill:' + (color || COLORS[g]) + '" d="M15 39C15 39 2 24 2 15a13 13 0 0 1 26 0C28 24 15 39 15 39Z" stroke-width="1.6" stroke-linejoin="round"/>' +
+      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + (ICONS[g] || 'M12 4v16M7 9h10') + '"/></g></svg>';
   }
 
   /* the legend: a checkbox per group that has markers */
@@ -188,8 +188,16 @@
     var t = e.target;
     if (t.dataset.tier) tierOn[t.dataset.tier] = t.checked;
     if (t.dataset.group) groupOn[t.dataset.group] = t.checked;
+    if (t.dataset.cem) setCems(t.checked);
     updateMap();
   });
+
+  /* the cemeteries: a grey layer, off until the box is ticked */
+  var cemLayer = null;
+  function setCems(on) {
+    if (!map || !cemLayer) return;
+    if (on) map.addLayer(cemLayer); else map.removeLayer(cemLayer);
+  }
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
 
@@ -249,6 +257,18 @@
         (p.kind ? '<br><span class="pm-kind">' + esc(p.kind) + '</span>' : ''));
       markers[p.slug] = m;
     });
+    cemLayer = L.layerGroup();
+    (window.PLACES_CEMS || []).forEach(function (c) {
+      var icon = L.divIcon({
+        className: 'pm pm-cem',
+        html: pin('cem', '#8a8a8a'), iconSize: [30, 40], iconAnchor: [15, 39], popupAnchor: [0, -36]
+      });
+      L.marker([c.lat, c.lon], { icon: icon, title: c.name, alt: c.name, keyboard: true })
+        .bindPopup('<strong><a href="' + esc(c.url) + '">' + esc(c.name) + '</a></strong>')
+        .addTo(cemLayer);
+    });
+    var cemBox = document.querySelector('#places-legend input[data-cem]');
+    if (cemBox) setCems(cemBox.checked);
     el.classList.add('is-ready');
     fitArea();
     updateMap();

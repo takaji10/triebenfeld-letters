@@ -180,7 +180,7 @@ en:
   places_t1_lede: >-
     Every place of the neighbourhood, whether or not it is named
     in the documents.
-  places_t2_h2: Every other place
+  places_t2_h2: Other places
   places_tier_kind: Kind
   places_docs_h2: References in documents
   place_citations_h2: Citations
@@ -733,7 +733,7 @@ de:
   places_t1_lede: >-
     Jeder Ort der Gegend, ob in den Dokumenten
     genannt oder nicht.
-  places_t2_h2: Alle übrigen Orte
+  places_t2_h2: Übrige Orte
   places_tier_kind: Art
   places_docs_h2: Verweise in Dokumenten
   place_citations_h2: Belege
