@@ -108,7 +108,8 @@ def build(rows, answers, corpus, slug, stem='open_queries'):
             where = ref + ', document'
         a = answers.get(r['key'], {})
         v = a.get('reading', '')
-        text = html.escape(corpus[n - 1])
+        # A `context` column replaces the corpus line, where the line is a whole paragraph (Poznań Gr.1181).
+        text = html.escape(r.get('context') or corpus[n - 1])
         w = html.escape(r['word'])
         text = text.replace(w, f'<span class=w>{w}</span>', 1)
         if r.get('summary'):

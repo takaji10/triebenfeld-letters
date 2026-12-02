@@ -872,3 +872,49 @@ corrections:
 - {pad: iiihamdaiiinr12765-006, page: 3, find: 'alt. 1,094. and 1527.', replace: alt. 1094. and 1527., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
 - {pad: ihagrrep7cnr3709-001, page: 1, find: '5,021. B. 2786.', replace: 5021. B. 2786., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
 - {pad: app53170koningr136-001, page: 1, find: 'the first letter perhaps P (2,026-12-02).]', replace: 'the first letter perhaps P.]', why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 1, find: 'by the
+
+    proclamation of the ministerial of the court, the apparitor notified
+
+    the parties [ending doubtful];', replace: 'by the proclamation of the noble apparitor of the court, notified to the parties;', why: 'per acclamationem N[o]b[i]lis Judicii apparitoris (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 1, find: 'to Ignacy Ensifer
+
+    Przedecz [the office title and the name both doubtful in part] and to
+
+    Ludwik, judge [doubtful] territorial of Brześć', replace: 'to Ignacy, sword-bearer of Przedecz, and to Ludwik, son of the territorial judge [written "Judicida"] of Brześć', why: 'Ignatio Ensifer~ Predecen~ et Ludovico Judicida Terrae Brestensis (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 1, find: the Magnificent Ignacy Ensifer Przedecz and Ludwik Zakrzewski, replace: 'the Magnificent Ignacy, sword-bearer of Przedecz, and Ludwik Zakrzewski', why: 'Ensifer~ Predecen~ (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 2, find: 'for
+
+    the bringing of documents [written "documentorium"]', replace: for the bringing of documents, why: 'documentorum (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 3, find: 'Dziembowski men twenty [doubtful] three thousand', replace: Dziembowski men twenty-three thousand, why: 'viginti (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 5, find: 'by the successors [doubtful] of the late Generous Kazimierz', replace: by the successors of the late Generous Kazimierz, why: 'successores (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 8, find: 'Jan Prusimski, to have ceased;', replace: 'Jan Prusimski, to have passed to him;', why: 'cessisse (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 8, find: 'and by the other method, that the
+
+    estates divided [garbled], exchanged', replace: 'and in such a manner that the classes of the estates divided, exchanged', why: 'talique methodo classibus (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 6, find: 'on Monday after Laetare Sunday [doubtful] of the year 1674', replace: on Monday after Laetare Sunday of the year 1674, why: 'post Dominicam Letare (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 7, find: 'fourth seven [written "Septum"] thousand', replace: fourth seven thousand, why: 'Septem (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 8, find: 'not to be referred back
+
+    [written "irreferibilittem"]', replace: not to be referred back, why: 'irreferibilitter (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 10, find: ' [written "Chrisophorum"]', replace: '', why: 'Christophorum (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 10, find: 'the
+
+    conditional court deduced [written "deducidem"] the Magni', replace: the conditional court deduces the Magni, why: 'deducit (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'he
+
+    arbitrates [written "arbitradem"]', replace: he judges, why: 'arbitratur (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'with its appurtenances
+
+    [ending doubtful]; the seco', replace: with its appurtenances; the seco, why: 'attinen~ (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'referable back [written
+
+    "res[s?]ibilibus"]', replace: pertaining, why: 'respicibilibus (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'regulated
+
+    [written "regulatuum"]', replace: regulated, why: 'regulatam (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'his mother
+
+    [written "matis"]', replace: his mother, why: 'matri (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: ' [written "Decentos" for ducentos]', replace: '', why: 'Ducentos (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'transactions [written "nibus"]', replace: transactions, why: 'transactionibus (the scan check, 2026-12-02)'}

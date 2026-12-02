@@ -122,6 +122,8 @@ translation_note: >-
 prepared:
   transcription:
   - t-editor
+  - en: Claude and AI readers compared the whole transcription with the scans in November and December 2026 and corrected it where the page is plain.
+    de: Claude und KI-Leser verglichen die gesamte Transkription im November und Dezember 2026 mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
   translation:
   - l-claude
   - s-claude

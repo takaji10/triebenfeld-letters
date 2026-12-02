@@ -6135,3 +6135,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **Adding lines to a corpus**: `scratch/scan_check/g2/marks.py` (desktop scratch, not committed) inserts lines by anchor, shifts
   `page_scan_map.csv`, widens the `office_notes.yml` block they fall into (found by its first line *and
   page*: a first line such as "den 18 Juni" can stand in two documents) and logs each line.
+- **A literal comparison of two readers undercounts their agreement** (the scan check of Poznań Gr.1181,
+  2026-12-02): the Latin audit's script classed as "differ" every pair whose letters differed, so "Illmi"
+  against "Illustrissimi", or "ejusq~" against "ejusque", and even identical readings with a note, were
+  left; 97 of its 118 leftovers were settled at once on the strips. Compare readings in substance (expand
+  the abbreviations, drop the notes) before leaving a place to the editor.
+- **`queries.py` takes a `context` column**, shown in place of the corpus line, for holdings whose lines
+  are whole paragraphs (2026-12-02).

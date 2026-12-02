@@ -612,7 +612,7 @@ items:
     (170) and Konin Gr.136 (540)'
   - 'Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain"
     in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)'
-  - 'Group 3: Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin
+  - 'Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin
     audit'
   - 'Group 4: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570
     (22), Nr. 3705 (17), Oe 1 U 199 (15)'
@@ -656,6 +656,25 @@ items:
   - type: unit
     slug: oe1u199
     label: Oe 1 U 199
+  nc: ''
+  audit_note: ''
+- id: t957-scan-check-group3-questions
+  group: The holdings (found 2026-12-01)
+  title: 'The scan check, group 3: sixteen readings in Poznań Gr.1181 the scans do not settle'
+  kind: question
+  text: 'The scan check of Poznań Gr.1181 (docs/SCAN_CHECK_PLAN.md) took the 118 places the Latin audit
+    had left because its two readers did not agree word for word, and corrected 97 of them where both
+    readers and the strip agree. These sixteen remain, each standing as transcribed: abbreviations whose
+    ending the readers read differently (provenient-, adnumerat-), a name (Obarzamkowski or Obarzankowski)
+    and a few words. They are on a spot sheet with the strip of each page: python pipeline/review/queries.py
+    --unit app5320pozgr1181 --sheet scan_check_g3.csv'
+  options:
+  - Answered on the spot sheet
+  - Leave them as they are
+  links:
+  - type: unit
+    slug: app5320pozgr1181
+    label: Poznań Gr.1181
   nc: ''
   audit_note: ''
 done:

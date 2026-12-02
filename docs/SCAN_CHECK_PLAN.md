@@ -78,3 +78,12 @@ The editor answered the sheet on 2026-12-02 (all 24 rows); t955 and t956 are clo
 marks: "Add the marks where they stand". The registry marks and receipt stamps of Nr. 12765 and Nr. 3709
 are now in the transcription, and a later group's check adds them as it reads (a receiving office's marks
 join its document's block in `office_notes.yml`, a draft's marks stand with the draft).
+
+| Poznań Gr.1181 | 2026-12-02, on the Latin audit's strips and readings (Claude) | 97 corrections; 16 questions (t957) | 2026-12-02 |
+
+Group 3 used the Latin audit's work of 2026-11-27 (its strips, two readers per place, the comparison
+`review/latin_audit/app5320pozgr1181/compare.tsv`) rather than new readers: the audit had taken only its
+readers' literal agreements, and the rest had substance in common far more often than the comparison saw.
+The sheet: `review/app5320pozgr1181/scan_check_g3.csv`, served by `python pipeline/review/queries.py --unit
+app5320pozgr1181 --sheet scan_check_g3.csv`; a `context` column shows the words around each place, since
+this holding's lines are whole paragraphs.
