@@ -162,6 +162,13 @@
     return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="' + ICONS[g] + '"/></svg>';
   }
 
+  /* the map pin: a teardrop whose tip is the place; the group's icon sits in its round head */
+  function pin(g) {
+    return '<svg viewBox="0 0 30 40" width="30" height="40" aria-hidden="true" focusable="false">' +
+      '<path class="pm-body" d="M15 39C15 39 2 24 2 15a13 13 0 0 1 26 0C28 24 15 39 15 39Z" stroke-width="1.6" stroke-linejoin="round"/>' +
+      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + ICONS[g] + '"/></g></svg>';
+  }
+
   /* the legend: a checkbox per group that has markers */
   var present = {};
   D.forEach(function (p) { if (p.lat !== null && !p.approx) present[p.group] = true; });
@@ -230,7 +237,7 @@
       if (p.lat === null || p.approx) return;
       var icon = L.divIcon({
         className: 'pm pm-' + (p.tier === 'tier1' ? 't1' : 't2'),
-        html: svg(p.group, 16), iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -13]
+        html: pin(p.group), iconSize: [30, 40], iconAnchor: [15, 39], popupAnchor: [0, -36]
       });
       var m = L.marker([p.lat, p.lon], { icon: icon, title: p.name, alt: p.name, keyboard: true });
       m.bindPopup('<strong>' + (p.url ? '<a href="' + esc(p.url) + '">' + esc(p.name) + '</a>' : esc(p.name)) + '</strong>' +
