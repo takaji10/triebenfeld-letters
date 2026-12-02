@@ -402,22 +402,6 @@ items:
     label: Wąsicki (1953)
   nc: ''
   audit_note: ''
-- id: t935-adwl85-added-pages-sheet
-  group: ADWł 85 - the visitation of the Konin deanery, 1790-1791
-  title: 'ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages'
-  kind: task
-  text: 'On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole visitation
-    of Zagórów), 107 places stay doubtful (words marked [?] or unreadable); each row of the spot sheet
-    shows a picture of the lines around the word, the two readers'' readings and Claude''s: python pipeline/review/queries.py
-    --unit adwl85 --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers go
-    into the text afterwards.'
-  options: []
-  links:
-  - type: unit
-    slug: adwl85
-    label: ADWł 85
-  nc: ''
-  audit_note: ''
 - id: t948-cross-corpus-findings-sweep
   group: Cross-project synthesis and era essays
   title: Run a cross-corpus findings sweep across all eras for the era essays
@@ -498,6 +482,13 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t935-adwl85-added-pages-sheet
+  title: 'ADWł 85: answer the spot sheet of 21 remaining doubtful readings on the added pages'
+  date: '2026-12-02'
+  answer: Readings applied; three remain uncertain
+  note: 'Sixteen readings applied, metesierne and blisku kept tentative, and Hołompilich, staroświecki and
+    Szulakowskiego left unresolved. Orczykowskiego did not resolve Szulakowskiego: the line separately names
+    Konstantego Orczykowskiego and Jana Szulakowskiego. See units/adwl85/notes.md.'
 - id: t947-augustynow-inhabitants
   title: 'Augustynów inhabitants: 358 or 368?'
   date: '2026-12-02'
@@ -547,13 +538,6 @@ done:
   date: '2026-12-01'
   answer: 'Yes, correct the ott~/olim parts'
   note: 'All 21 places of document 24 seen on the scan and expanded; the English of documents 14 and 24 corrected.'
-- id: t935-adwl85-added-pages-sheet
-  title: 'ADWł 85: answer the spot sheet of 21 remaining doubtful readings on the added pages'
-  date: '2026-12-02'
-  answer: Readings applied; three remain uncertain
-  note: 'Sixteen readings applied, metesierne and blisku kept tentative, and Hołompilich, staroświecki and
-    Szulakowskiego left unresolved. Orczykowskiego did not resolve Szulakowskiego: the line separately names
-    Konstantego Orczykowskiego and Jana Szulakowskiego. See units/adwl85/notes.md.'
 - id: t945-konin-gr150-spot-sheet
   title: 'Konin Gr.150: check the transcription of leaf 294 on the spot sheet'
   date: '2026-11-29'

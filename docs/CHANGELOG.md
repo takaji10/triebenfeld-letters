@@ -6735,3 +6735,8 @@ sources-icon.html`).
 - The scan check, group 3: the editor's spot sheet for Poznań Gr.1181 applied (t957 closed): thirteen readings, among them Obarzankowski, "illaesa manente" and "assecuratam"; the English follows.
 - The sources online (t912 closed): the editor's addresses added for the GStA PK files, the Hohenlohe holdings, the Ossolineum codex, the Kodeks volumes (WBC) and Skanoteka for Konin Gr.115-121; unit.yml `online:` may now be a list, and the holding page shows each link.
 - Oe 1 Bü 9454, the four words of the sweep (t946 closed): the editor's readings on a spot sheet; "Königl." (39) and "Wüsten" (170) restored, "Dem" (303) confirmed, "Geuerſter[?]" (21); the English follows.
+
+## 2026-12-02 - ADWł 85: the added-page spot sheet answered
+
+- The editor's 21 answers were applied: 16 readings adopted, with `metesierne` and `blisku` retained as tentative, and three readings left unresolved (`Hołompilich`, `staroświecki` and `Szulakowskiego`). The answer `Orczykowskiego` names the preceding person in the line and does not settle `Szulakowskiego`.
+- The English was brought into line with the supported readings; the two references to the municipal court use the glossary's required rendering, clearing a blocking translation check. t935 is closed. The remaining uncertainties and the exact rulings are recorded in `units/adwl85/notes.md`.

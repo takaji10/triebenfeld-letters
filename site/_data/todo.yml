@@ -449,25 +449,6 @@ groups:
     note: ''
     editor_note: ''
     h: 2a700dcc
-- name: ADWł 85 - the visitation of the Konin deanery, 1790-1791
-  items:
-  - id: t935-adwl85-added-pages-sheet
-    title: 'ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages'
-    kind: task
-    text: 'On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole visitation
-      of Zagórów), 107 places stay doubtful (words marked [?] or unreadable); each row of the spot sheet
-      shows a picture of the lines around the word, the two readers'' readings and Claude''s: python pipeline/review/queries.py
-      --unit adwl85 --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
-      go into the text afterwards.'
-    points: []
-    options: []
-    links:
-    - label: ADWł 85
-      href: /sources/adwl85/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 87e04eeb
 - name: Cross-project synthesis and era essays
   items:
   - id: t948-cross-corpus-findings-sweep
@@ -546,7 +527,7 @@ groups:
 counts:
   question: 0
   decision: 2
-  task: 6
+  task: 5
   claude: 12
   waiting: 8
-total: 28
+total: 27

@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-28 open: 2 decision, 6 task, 12 claude, 8 waiting.
+27 open: 2 decision, 5 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -215,16 +215,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       1807-1808 transition, or fine to leave out.
       Options: Add the Honrichs 1808 entry / Leave the Honrichs 1808 entry out
       Concerns: [Breyer's notebook, July 1936](/sources/app539680669/), [Honrichs](/people/honrichs/)
-
-## ADWł 85 - the visitation of the Konin deanery, 1790-1791
-
-- [ ] **ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole
-      visitation of Zagórów), 107 places stay doubtful (words marked [?] or unreadable);
-      each row of the spot sheet shows a picture of the lines around the word, the two
-      readers' readings and Claude's: python pipeline/review/queries.py --unit adwl85
-      --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
-      go into the text afterwards.
-      Concerns: [ADWł 85](/sources/adwl85/)
 
 ## Cross-project synthesis and era essays
 
