@@ -6704,3 +6704,8 @@ sources-icon.html`).
   - 53/6/0/-/17 untranscribed entries (t926): wrote a focused reading plan in units/app536017/notes.md skipping the standard inspection-order boilerplate and pinpointing the 4-5 unique substantive spots per entry (leaves 27v-29).
   - Breyer other notebooks (t925): IMG_5189 placed on hold; item updated with the relevance of Honrichs's 1808 Sophiental permission.
   - Cross-corpus findings sweep (t948): added a project-wide to-do item to run an era-by-era synthesis sweep for historical findings across holdings (docs/FINDINGS.md), and added the standing habit to docs/WORKING_NOTES.md and docs/NEW_UNIT.md.
+
+## 2026-12-02 - ADWł 85: the added-page spot sheet answered
+
+- The editor's 21 answers were applied: 16 readings adopted, with `metesierne` and `blisku` retained as tentative, and three readings left unresolved (`Hołompilich`, `staroświecki` and `Szulakowskiego`). The answer `Orczykowskiego` names the preceding person in the line and does not settle `Szulakowskiego`.
+- The English was brought into line with the supported readings; the two references to the municipal court use the glossary's required rendering, clearing a blocking translation check. t935 is closed. The remaining uncertainties and the exact rulings are recorded in `units/adwl85/notes.md`.

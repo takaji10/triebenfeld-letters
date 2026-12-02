@@ -205,7 +205,7 @@ TEXT = {
   'przygodzie nie zwykło bywać. Bractwo Szkaplerza S. w Roku 1662. Dnia 14 lutego za dozwoleniem Illustriss: '
   'Offic: Gnezn: uprowadzone przez Andrzeia Kaliszkowskiego Karmelitę S.T.D. nakładem WW: JMci PP: Władysława '
   'Trąmbczyńskiego i Anny Zony iego. tudziez Jana i Anny Polinskich do tegoz Bractwa z wyrazney woli JO. Xcia '
-  'JMci Michała Poniatowskiego Arcy Biskupa Gnieznin: i Prymasa mocą Wizyty ninieyszey Bractwo metzierne[?] iest '
+  'JMci Michała Poniatowskiego Arcy Biskupa Gnieznin: i Prymasa mocą Wizyty ninieyszey Bractwo metesierne[?] iest '
   'przyłączone Exekwie, Pogrzeby podług Rytuału Rzymskiego odprawuią się od ktorych i od Administracyi SS. '
   'Sakramentow tudziez Sacramentalium zadnego Zdzierstwa i Extorsyi z ludzi ubogich nie bywaią.',
   'Inwentarz Sprzętow i Apparatow Kościoła tego.',
@@ -224,7 +224,7 @@ TEXT = {
   'S. potroyne cenowe 1. do chorych poiedyncze 1. Kociołek w Chrzcielnicy koprowy pobielenia potrzebuiący z '
   'przykryciem takimze dobrym 1. Kociołkow Koprowych do wody swięconey 2. Kotły pomierne na chorze z ktorych '
   'skory przebite 2. Dzwonow na Dzwonicy z ktorych 1. przelania potrzebuie 2. Sygnarek na Wiezce 1. Dzwonkow '
-  'małych przy Ołtarzach 8. Dzwonkow przy Zakrystyi i Bramie[?] małych 2. Ampułek szklanych par 2 Zelazo do '
+  'małych przy Ołtarzach 8. Dzwonkow przy Zakrystyi i Bursie małych 2. Ampułek szklanych par 2 Zelazo do '
   'opłatkow pieczenia 1. cyrkuł zelazny do wyciskania Hostyi 1. Kłotek zelaznych Kościelnych 4. Ornatow Białych '
   'solennych Bogatych 7. Ornatow czerwonych solennych 6. Ornatow białych i czerwonych 2do clasis 6. Ornatow '
   'znacznie uzywanych w roznych Kolorach zdatnych i dobrych 1. Ornatow odłozonych do naprawy i przerobienia 12. '
@@ -320,16 +320,16 @@ TEXT = {
   'bla:',
  ],
  '0031_a': [
-  'blaszana 1. Skrzynia z Zamkiem 1. Szafa z [...] szufladami 1. Spizarnia 1. Kopanka, Sito, Przetak, Kłody do '
+  'blaszana 1. Skrzynia z Zamkiem 1. Szafa z 11 szufladami 1. Spizarnia 1. Kopanka, Sito, Przetak, Kłody do '
   'kapusty 2. Drybus 1. Szkopek 1. Szklenica i kieliszek 1. Kłotek od stodoł 4.',
   'Uposażenie Kościoła tego.',
   'pierwsza płosa na wschod wielki długa stay 7. szeroka składow 5. z prawey strony tey płosy Rola kmiecia '
-  'Tomasza Kuluty[?] z lewey Woyciecha zbierska. Druga płosa na wschod wielki długa stay 7 szeroka składow 10. z '
-  'prawey strony Rola Stefana rymarczyka z lewey Tomasza Kuluty[?]. Trzecia płosa na wschod wielki długa stay 8 '
-  'szeroka składow 5. z prawey strony folwark Pański z lewey Macieja Kuluty[?]. Te 3 płosy zaczynaią się od drogi'
+  'Tomasza Kukoły z lewey Woyciecha zbierska. Druga płosa na wschod wielki długa stay 7 szeroka składow 10. z '
+  'prawey strony Rola Stefana rymarczyka z lewey Tomasza Kukuły. Trzecia płosa na wschod wielki długa stay 8 '
+  'szeroka składow 5. z prawey strony folwark Pański z lewey Macieja Kukuły. Te 3 płosy zaczynaią się od drogi'
   ' Kopoyskiey ciągną się przez drogę Tarszewską rowno z innemi Chłopskiemi płosami dobiiaią do Folwarku '
-  'Pańskiego. Czwarta Płosa w tymze polu na pułza[?] długa stay 8. szeroka składow 5 z prawey strony rola '
-  'owczarska z lewey folwarka Pański potok zwany w końcu tey płosy iest ogrod bliski[?] staiowy. w Drugim polu na'
+  'Pańskiego. Czwarta Płosa w tymze polu na pułna długa stay 8. szeroka składow 5 z prawey strony rola '
+  'owczarska z lewey folwarka Pański potok zwany w końcu tey płosy iest ogrod blisku[?] staiowy. w Drugim polu na'
   ' południe pierwsza płosa długa stay 5 i puł szeroka składow 5. z prawey strony rola Wincentego Pułrolnika, z '
   'lewey Woyciecha Zbierzka kmiecia, w końcu tey roli ogrod organisty. Druga płosa długa stay 5. szeroka składow '
   '10. z prawey strony folwark Pański, z lewey Rola Franciszka Małolepszego. Trzecia płosa długa stay 8. szeroka '
@@ -342,16 +342,16 @@ TEXT = {
   'iest rola Wałkowa zwana Kościelna.',
   'w Trzecim Polu na Zachod słońca pierwsza płosa od nowey Wsi zwana Smutkowska długa stay 6. szeroka składow 5. '
   'z prawey strony rola Tomasza Chałupnika z nowey Wsi, z lewey Filipa pułrolnika z nowy Wsi. Druga płosa stay 8 '
-  'długa, szeroka składow 5. z prawey strony Rola Franciszka Ciswickiego[?] przed tym chałupnika, teraz Na Pana siana, z lewey strony do połowy większey Rocha Chałupnika z Trąbczyna daley do granic z Hołompilich[?] '
+  'długa, szeroka składow 5. z prawey strony Rola Franciszka Ciswickiego przed tym chałupnika, teraz Na Pana siana, z lewey strony do połowy większey Rocha Chałupnika z Trąbczyna daley do granic z Hołompilich[?] '
   'Stanisława Chałupnika z nowey Wsi Trzecia płosa zwana szeroka, długa stay 9 szeroka składow 10. z prawey '
-  'strony Rola Tomasza Kmiecia, z lewey Woyciecha Zwierzka[?] kmiecia. Czwarta Płosa długa stay 9 szeroka składow'
+  'strony Rola Tomasza Kmiecia, z lewey Woyciecha Zwieszka kmiecia. Czwarta Płosa długa stay 9 szeroka składow'
   ' 5. z prawey strony Rola Franciszka Pułrolnika zwanego Małolepszy, z lewey Marcina Chałupnika przez stay 4. do'
   ' rowu, za rowem do granic Stanisława Pułrolnika. Łąki ma 2. pierwsza za Borkiem Wielka zwana od Porąbkow do '
   'Brodnicy ciągnąca się. szeroka od niw Komornicych strugi nowobitey druga taka Gralewska zwa-',
   'na.',
  ],
  '0032_a': [
-  'na od strugi starey do tafi[?] Pańskiey wszerz, ciągnie się w dłuz od tafi[?] Pańskiey takze do strugi starey.',
+  'na od strugi starey do łąki Pańskiey wszerz, ciągnie się w dłuz od łąki Pańskiey takze do strugi starey.',
   'Na grunta Plebańskie wysiewai się zwykło zyta Wierteli 32. Pszenicy Wierteli 2. Ięczmienia Wierteli 15. Owsa '
   'Wierteli 10. Grochu 3. Tatarki 1. Prosa Garcy 4 Lnu wier: 1. Rzepiku garniec 1. Z tego było Zyta Kop 22 '
   'Snopow 9. Ięczminia Kop Mędel 1. Owsa Kop 12 Mędel 1. Snopow 10. Grochu Wozow 6. Tatarki wozow 3. Prosa '
@@ -403,7 +403,7 @@ TEXT = {
   'Lędzkiemu inkorporowane od S.P. JWo JMci X. Benedykta Lubstowskiego Opata Klaustralnego i całego Konwentu '
   'Lędzkiego a przez Dekret Officij Gnalis Gnezn: instytuowany w Roku 1779. Rzeczony JMci X. Proboszcz mieysca '
   'tuteyszego iako i inni przed nim dawniey będący, utrzymuie dwuch XX. Wikaryuszow zakonu i Klasztoru swego '
-  'professow, a ci są X. Bernard Chatmicki[?], Profes: Lędzki urodzony w Roku 1739. na Kapłaństwo poświęcony od '
+  'professow, a ci są X. Bernard Chałmicki, Profes: Lędzki urodzony w Roku 1739. na Kapłaństwo poświęcony od '
   'JWo JMci X. Krzysztofa Dobinskiego Suffragana Gniezn: w Ru 1765. lat 10. tu zostaiący. Drugi X. Niward '
   'Zielenski takze Profes: Lędzki urodzony w Ru 1747 na Kapłaństwo poświęcony od JWo JMci X. Jana Karskiego '
   'Suffragana Gnieznin: w Roku 1749 lat 2. takze zostaiący Approbacyą do słuchania spowiedzi JMci X. Proboszcz '
@@ -474,7 +474,7 @@ TEXT = {
   'Holendry Wrąbczyn | — | — | — | — | 37 | 35 | 13 | 14 | Sumă Sumar:',
   'Summa | 1028 | 1030 | 270 | 246 | 57 | 55 | 27 | 27 | 2734',
   'Kościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie '
-  '[...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od '
+  'zrysowane maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od '
   'Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki '
   'takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey podłoga z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,',
   'z szu:',
@@ -507,7 +507,7 @@ TEXT = {
   'Kaplicy z strony południowey przeniesiony,* [margin: * Na mieysce tego nowo zmurowany Ołtarz na podobieństwo '
   'Wielkiego w ktorym Obrazy dwa S: Bernarda i Benedykta sukienką srebrną ozdobione.] drugi w części Krzyzowey '
   'Kościoła drewniany staroświecki[?] czerwony nieco wyzłacany, z ktorego wyięty obraz tenże N. M. Panny teraz '
-  'iest SS. Ap. Piotra i Pawła, przy tymże Ołtarzu w szafach do muru przysztukowanych[?] były Busta roznych SS. z'
+  'iest SS. Ap. Piotra i Pawła, przy tymże Ołtarzu w szafach do muru przysztukowanych były Busta roznych SS. z'
   ' Relikwiami bez autentyku z wizerunku swego bardzo deformuiące dla tego Wizyta ta są anichilowane i '
   'zniesione. Ten Ołtarz i Kaplica wymurowana Kosztem Jmci X. Krystyana Dybowiusza Proboszcza Zagurowskiego Rku 1606 trzeci w drugiey części Krzyzowey Kościoła od',
   'puł',
@@ -581,7 +581,7 @@ TEXT = {
  '0038_a': [
   'zwoitey Offerty niebywa.',
   'Summy Funduszowe Xiądz Proboszcz ma dwie: Pierwsza Zło 1000. przez Xa Walentego Zagorowiusza Plebana '
-  'Kamięzinskiego[?], na Dobrach y Kamienicy, niegdyś Kaspra Niesmiatka, Mieszczanina Kaliskiego w Grodzie '
+  'Pamięcińskiego, na Dobrach y Kamienicy, niegdyś Kaspra Niesmiatka, Mieszczanina Kaliskiego w Grodzie '
   'Kaliskim Fa 5ta post Fm S. Petri in Vincutis 1646. po 7 od sta, na potrzeby Kościoła Zagorowskiego zapisane, '
   'poźniey w Roku 1722 Dnia 6 Maia, w Pyzdrach na Synagoge Pyzdrską przeniesiona, teraz po pół czwarta od sta, z '
   'trudnością Prowizyą płacą y od lat 3. teraz zatrzymuia. Druga Zło 2000. przez Xa Andrzeja Bienickiego Proboszcza Zagorowskiego ex Patrimonio na Wsi Szetlewo Mnieysze w Grodzie Pyzdrskim po 7 od sta 1661. na '
@@ -653,7 +653,7 @@ TEXT = {
   'Antyfonarz z Psałterzem 1. Biblioteki mieyscowey tu niemasz poniewaz Xx. Swoie, lub z Klasztorney Biblioteki '
   'miewaią.',
   'Summaryusz Praw y Dokumentow Kościoła tego.',
-  '1463. Bulla Inkorporacyi Kościoła tego Farnego Zagurowskiego Klasztorowi Lędzkiemu Zakonu Cysterskiego[?] od '
+  '1463. Bulla Inkorporacyi Kościoła tego Farnego Zagurowskiego Klasztorowi Lędzkiemu Zakonu Cystercyińskiego od '
   'Piusa II Papieza dana przepisana i legalizowana przy',
   'Ko:',
  ],
@@ -751,7 +751,7 @@ TEXT = {
   'stodoły ktore teraz po wyreperowaniu przez teraznieyszego Proboszcza są dobre i nie w złym stanie Oraz '
   'rzeczeni Opaci przyłączyli dwie nowiny do Rol Plebańskich przy drodze do Łukomia idącey a przy drodze do Lędu '
   'takze z Jeziorkiem Płoczne zwanym, inne takze od początku rozmiedzane są: Karczemna Plebańska zprzeczem, '
-  'Obonyńska przy drodze Obonyńskiey, Lauretka, Turkowy[?] y Starłowce Wielkie y małe przy graniey Wrąbczyńskiey '
+  'Obonyńska przy drodze Obonyńskiey, Lauretka, Kurkowy y Starłowce Wielkie y małe przy graniey Wrąbczyńskiey '
   'z tych wszystkich których rozmiar y opis w Xięgach Mieyskich teraznieyszy X Proboszcz podług opisu nineyszego '
   'używa spokoynie. Podług Wizyty de Lasco Mieszczanie role maiący płacili stołowego po groszy 2 lub 1. dawney '
   'monety 1538. z Wsiow zaś Oleśnicy Łukomia Kopayna, Drzewic, Wrąbczyna Wielkiego y Łomowa procz Łukomia za '

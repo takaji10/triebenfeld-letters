@@ -1820,6 +1820,12 @@ written until there is a witness or a better scan.
   remain, all looked at by the editor: Kozierog[?] (the word before the
   bishop's surname on leaf 23v), the farm Uła[?] (leaf 24) and
   podciorze[?] (the gardens of the parsonage, leaf 29v; not understood).
+  The editor also answered the spot sheet for the pages added on
+  2026-11-28. Their guesses `metesierne[?]` and `blisku[?]` remain
+  tentative. Three readings could not be resolved: `Hołompilich[?]` (the
+  editor sees a possible correction ending `okompskich`), `staroświecki[?]`
+  and `Szulakowskiego[?]` (the answer `Orczykowskiego` names the person
+  immediately before it). The rulings are in `units/adwl85/notes.md`.
   The clerk's own totals of the Zagórów table do not agree with his
   figures (women 1030 against 1040, all 2734 against 2740): transcribed
   as written.

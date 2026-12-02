@@ -248,8 +248,22 @@ crops for every non-unanimous item, crop miss, figure, name and context fix.
     across a line end); `nawiozne[?]` -> `nawiosnę` (in spring).
   - Leaf 45: `nio[?] z pochwały` -> `niosą pochwały`; `zyskowane[?]` ->
     `zrysowane` (cracked vault over the choir); `[...]ani` -> `obrani`.
-- **21 unresolved** remain on the trimmed spot sheet
-  `review/adwl85/added_pages_2026-11-28.csv` (and its copy in
-  `intake/reading_2026-11-28/`), with crops in `review/adwl85/spot_img/` and
-  updated options from both readers.
+- The editor answered the 21-row spot sheet on 2026-12-02. Sixteen readings
+  were adopted: `Bursie`, `11`, `Kukoły`, `Kukuły` (twice), `Ciswickiego`,
+  `Zwieszka`, `łąki` (twice), `zrysowane`, `Chałmicki`,
+  `przysztukowanych`, `Pamięcińskiego`, `Cystercyińskiego`, `pułna` and
+  `Kurkowy`. The answer `metesierne` remains `metesierne[?]`, and
+  `blisku?` is recorded as `blisku[?]`.
+- Three readings remain unresolved and marked in the transcription:
+  `Hołompilich[?]` (the editor notes a possible corrected form ending
+  `okompskich`), `staroświecki[?]`, and `Szulakowskiego[?]`. The answer
+  `Orczykowskiego` does not resolve the last reading: the line separately
+  names `Konstantego Orczykowskiego` and `Jana Szulakowskiego`.
+- The supported English readings were updated in `intake/english85.py`, and
+  the relevant catchword `next` texts in `catchwords.yml` now reflect the
+  eleven-drawer, meadow and Chałmicki readings. The three unresolved words remain
+  flagged in the English where they affect the translation. The two
+  references to the Kalisz and Pyzdry municipal courts now use the glossary's
+  rendering, clearing the translation's blocking forbidden-render check.
+  The answer sheet is complete; no further editor review is requested.
 
