@@ -50,10 +50,12 @@
   <div class="places-legend filters" id="places-legend" role="group" aria-label="{% if lang == 'de' %}Karte: Auswahl{% else %}Map: what is shown{% endif %}">
     <div class="pl-row" id="pl-tiers">
       <span class="pl-h">{% if lang == 'de' %}Auf der Karte{% else %}On the map{% endif %}</span>
-      <label class="chk"><input type="checkbox" data-tier="tier1" checked><span>{{ t.places_t1_h2 }}</span></label>
-      <label class="chk"><input type="checkbox" data-tier="tier2" checked><span>{{ t.places_t2_h2 }}</span></label>
+      <div class="pl-items">
+        <label class="chk"><input type="checkbox" data-tier="tier1" checked><span>{{ t.places_t1_h2 }}</span></label>
+        <label class="chk"><input type="checkbox" data-tier="tier2" checked><span>{{ t.places_t2_h2 }}</span></label>
+      </div>
     </div>
-    <div class="pl-row" id="pl-groups"><span class="pl-h">{% if lang == 'de' %}Art{% else %}Type{% endif %}</span></div>
+    <div class="pl-row"><span class="pl-h">{% if lang == 'de' %}Art{% else %}Type{% endif %}</span><div class="pl-items" id="pl-groups"></div></div>
   </div>
 </section>
 

@@ -1307,9 +1307,12 @@ body.tf-german li.tf-v-none { box-shadow: inset 3px 0 0 var(--ink-soft); }
   border: 1px solid var(--rule); border-radius: 4px; background: var(--paper-2); z-index: 0; }
 @media (max-width: 40rem) { .places-map { height: 50vh; } }
 .places-map .leaflet-control-layers { font-family: var(--sans); font-size: .8rem; }
-.places-legend { margin: .6rem 0 0; padding: .6rem .9rem; }
-.pl-row { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; align-items: center; }
-.pl-row + .pl-row { margin-top: .4rem; }
+.places-legend { margin: .6rem 0 0; padding: .8rem 1rem; }
+.pl-row { display: grid; grid-template-columns: 6.5rem 1fr; gap: .5rem 1rem; align-items: start; }
+.pl-row + .pl-row { margin-top: .7rem; padding-top: .7rem; border-top: 1px solid var(--rule); }
+.pl-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: .45rem 1rem; }
+.pl-h { padding-top: .1rem; }
+@media (max-width: 40rem) { .pl-row { grid-template-columns: 1fr; gap: .4rem; } }
 .pl-h { font-family: var(--sans); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-faint); }
 .places-legend label.chk { flex-direction: row; }
 .places-legend label.chk span { text-transform: none; letter-spacing: 0; }
