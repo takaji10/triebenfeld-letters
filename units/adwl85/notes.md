@@ -200,10 +200,56 @@ Królików".
 - **Readings that matter**: Skokum in the parish list ("Sko-kom", the readers
   had Dłokom and Klokom); "z Młynem Tarszewo"; "3 Krowy" for the hospital's
   poor (the readers had "z Hrowy"); "Xięzy" (the priest's plot); the
-  founded sum's priest "Zagorowiusz" (not Zagorowicz) on leaf 38, "Zagorowicz"
-  on leaf 41 as written; "Szetlewo Mnieysze" (Szetlew Mniejszy) as the seat of
+  founded sum's priest "Zagorowiusz" (not Zagorowicz) on leaf 38 and leaf 41
+  alike (settled on leaf 41 in the 2026-12-02 audit); "Szetlewo Mnieysze" (Szetlew Mniejszy) as the seat of
   the second sum. The year of the Primate's reduction reads 1703 on leaf 38
   and 1783 on leaf 41 (Ostrowski was primate from 1777): kept as written.
 - **Summary** of document 2 rewritten for the whole visitation (German and
   English, 22 statements claim-checked); the holding's pages describe it.
+
+## Doubtful-readings audit (2026-12-02, to-do t935)
+
+At the editor's request, all 107 doubtful readings on the added pages
+(`added_pages_2026-11-28.csv`) were audited using the Latin-audit method: two
+independent readers (one context-aware, one blind with the target word blanked
+out) on crops from the web scans (`site/assets/scans/ADWl_85_*.jpg`, 1100 x
+1816 px, as the `J:` drive was not mounted), followed by direct inspection of
+crops for every non-unanimous item, crop miss, figure, name and context fix.
+
+- **86 resolved** and applied to `intake/text85.py` and `intake/english85.py`
+  (with `catchwords.yml` kept in sync). Notable corrections from the ink:
+  - Leaf 26: `pociemz[?]` -> `pocienty` (across a line break, `pocien=/ty`),
+    `ustawiony[?]` -> `wstawiony`.
+  - Leaf 26v: `140[?]` -> `40` parishioners confirmed at Ciążeń.
+  - Leaf 28: `1[?]` -> `7.` twice (7 white solemn rich chasubles; 7
+    gold-embroidered altar cloths); `2do dla [...] 6.` -> `2do clasis 6.`;
+    `Sublorcostow[?]` -> `subkorporałow`.
+  - Leaf 30: `zbudowane[?]` -> `zdezelowane` (dilapidated henhouses);
+    `zypanie[?]` -> `sypanie`.
+  - Leaf 30v: `Zaiąc[?]` -> `Zaciąg` (labour service); `Tarzma[?]` ->
+    `Jarzma` (yokes); `połurywai[?]` -> `pokrywą i` (brandy still with lid
+    and pipes).
+  - Leaf 31v: `lakowskiey[?]` -> `laskowskiey`; `Krzeusiny[?]` -> `Krzewiny`;
+    `potoku[?]` -> `połowy`.
+  - Leaf 32: `Jasey[?]` -> `Garcy` (4 garnce of millet); `Słuzdensu[?]
+    Kościelnego ex Jurebg[?] Zola[?]` -> `Akcydensu Kościelnego ex Juribus
+    stola`; `Expens Inwentarza[?]` -> `Expens Gruntowa`; `Subsidij Charitativi
+    Zło [...]` -> `45.`; `Zomałowi[?]` -> `Fornalowi`.
+  - Leaf 34: `Morowilkiego[?]` -> `Morowskiego` (confirmed by plain
+    `Morowskiego` on leaf 42v).
+  - Leaf 34a & 34av: `[...]toya[?]` -> `podłoga`; `ozowemi[?]` -> `osowemi`
+    (aspen shingles, matching leaf 42).
+  - Leaf 40v & 41: `tychkaterych[?]` -> `tych czterych`; `niezony[?]` ->
+    `rzeczony`; `[...]iego` -> `kiego` (completing `Opata Lędz=` / `kiego`
+    from leaf 40v's catchword); `Zagorowicza[?]` -> `Zagorowiusza`;
+    `Re[...]ku` -> `Szetlewku`.
+  - Leaf 42: `Kamniki[?]` -> `karmniki` (pigsties).
+  - Leaf 44: `Tercyana[?]` -> `Fory siana` (2 or 3 cartloads of hay, broken
+    across a line end); `nawiozne[?]` -> `nawiosnę` (in spring).
+  - Leaf 45: `nio[?] z pochwały` -> `niosą pochwały`; `zyskowane[?]` ->
+    `zrysowane` (cracked vault over the choir); `[...]ani` -> `obrani`.
+- **21 unresolved** remain on the trimmed spot sheet
+  `review/adwl85/added_pages_2026-11-28.csv` (and its copy in
+  `intake/reading_2026-11-28/`), with crops in `review/adwl85/spot_img/` and
+  updated options from both readers.
 

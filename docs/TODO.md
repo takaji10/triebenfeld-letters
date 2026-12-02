@@ -266,12 +266,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## ADWł 85 - the visitation of the Konin deanery, 1790-1791
 
-- [ ] **ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole
-      visitation of Zagórów), 107 places stay doubtful (words marked [?] or unreadable);
-      each row of the spot sheet shows a picture of the lines around the word, the two
-      readers' readings and Claude's: python pipeline/review/queries.py --unit adwl85
-      --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
-      go into the text afterwards.
+- [ ] **ADWł 85: answer the spot sheet of 21 remaining doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole
+      visitation of Zagórów), a two-reader audit on 2026-12-02 resolved 86 of the 107
+      doubtful readings on the page images and applied them to the text and English.
+      Only 21 genuinely ambiguous readings remain on the spot sheet (mostly proper names
+      where t and ł look identical, or faded gutter edges); each row shows a picture of
+      the lines around the word and the options: python pipeline/review/queries.py
+      --unit adwl85 --sheet added_pages_2026-11-28.csv, then open
+      http://127.0.0.1:4101/. The answers go into the text afterwards.
       Concerns: [ADWł 85](/sources/adwl85/)
 
 ## Oe 1 Bü 9454

@@ -16452,7 +16452,7 @@
    },
    {
     "uid": "adwl85-2",
-    "surface": "Zagorowicza",
+    "surface": "Zagorowiusza",
     "page": 18,
     "page_id": "0041_a",
     "scan": "ADWl_85_0041_a-L2_18.jpg",
@@ -37016,7 +37016,7 @@
  {
   "entity": "szetlewek",
   "display": "Szetlewek",
-  "count": 104,
+  "count": 105,
   "documents": [
    "adwl85-2",
    "agad1169011745-1",
@@ -37416,6 +37416,15 @@
     "scan": "ADWl_85_0040_b-L2_17.jpg",
     "line": 221,
     "doc_line": 86
+   },
+   {
+    "uid": "adwl85-2",
+    "surface": "Szetlewku",
+    "page": 18,
+    "page_id": "0041_a",
+    "scan": "ADWl_85_0041_a-L2_18.jpg",
+    "line": 223,
+    "doc_line": 87
    },
    {
     "uid": "oe1bu14525-39",

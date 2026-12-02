@@ -154,8 +154,8 @@ TEXT = {
   'brnemi, tamze na zasuwie obraz Nayswiętszey Maryi Panny Mensa drzewiana trzema obrusami przykryta Portatel '
   'dobry Kanony. Obok od Strony Ewangelij w rozpoczęciu wielkiego choru; Ołtarz drugi w ktorym Obraz S: Jozefa '
   'Ołtarz trzeci z strony Epistoły naprzeciw drugiego, w ktorym Obraz S: Stanisława Kostki, w Kaplicy na południe'
-  ' Ołtarz czwarty S: Aloyzego Gonzagi. Obraz ten dla przybrania nieprzyzwoitego pociemz[?] głowe same i ręce '
-  'tylko maiący przeto ninieysza Wizyta aby usuniony a inny przystoyny na mieysce iego ustawiony[?] był zaleca '
+  ' Ołtarz czwarty S: Aloyzego Gonzagi. Obraz ten dla przybrania nieprzyzwoitego pocienty głowe same i ręce '
+  'tylko maiący przeto ninieysza Wizyta aby usuniony a inny przystoyny na mieysce iego wstawiony był zaleca '
   'się. w Drugiey Kaplicy naprzeciw tey Ołtarz piąty w ktorym Obraz S: Marcina Biskupa Patrona Tytularnego. '
   'Wszystkie te drzewiane snycerska robota malowane mieyscami wyzłacane przystoyne, z mensami i gradusami '
   'podobnemi dość wygodnemi, maiące wszystkie potrzeby ochędoznie i biało w obrusach utrzymywane obrazy tak w '
@@ -170,7 +170,7 @@ TEXT = {
  '0026_b': [
   'lenia starych Olejow S: niemasz. Reliquij oprocz tych ktore są w Krzyzu recznym zadnych niemasz w tym '
   'Kościele. Ambona przy Ołtarzu S: Jozefa drzewiana malowana dosyć wyniosła dla kazacego i słuchaiących wygodna '
-  'dosyć wśrod Kościoła na Wierzchu iest Wiezyka[?] dosyć wyniosła z perspolityua[?] i krzyzem dachu potrzebuiąca'
+  'dosyć wśrod Kościoła na Wierzchu iest Wieżka dosyć wyniosła z perspolitywą i krzyzem dachu potrzebuiąca'
   ' w ktorey sygnarek nadpsuty, w tymze Kościele pod Wielkim Ołtarzem iest sklep murowany, do ktorego weyście pod'
   ' gradusami Wielkiego Ołtarza. Dyssydenci w Dobrach JWo Kollatora Kościoła tego na olędrach starych i nowych '
   'maią szkołkę. Zydow zaś ani Eremitow w całey tey Parafij niemasz.',
@@ -179,8 +179,7 @@ TEXT = {
   'zbawienia potrzebnych, Swięta, Posty przypadaiące i rozrządzenia Pasterskie Zapowiadane bywaią. Sakramentow S.'
   ' Administracya przez Pasterza Mieyscowego z Wygodą zupełną Parafij z ochotą pilnością i przystoynością bywa. '
   'Chrzest S. Daie się w samym tylko Kościele bezodwłoki i natychmiast zapisuie się w Metryki Bierzmowanie od JWo'
-  ' Antoniego Okęckiego Biskupa Poznanskiego Roku zeszłego w Dzień Zielonych Swiątek w Dobrach swych Ciazeniu '
-  'około 140[?] Parafianow, wprzod nalezycie o tym Sakramencie Swiętym wyuczonych Przyięto. Nayswiętszy',
+  ' Antoniego Okęckiego Biskupa Poznanskiego Roku zeszłego w Dzień Zielonych Swiątek w Dobrach swych Ciazeniu około 40 Parafianow, wprzod nalezycie o tym Sakramencie Swiętym wyuczonych Przyięto. Nayswiętszy',
   'Sakra:',
  ],
  '0027_a': [
@@ -188,14 +187,14 @@ TEXT = {
   'młodym pierwszy raz do Komunij S. przystępuiącym administruie się. Do chorych zaś w naczyniach srebrnych '
   'wyzłacanych z wszelką przystoynością wozony bywa. Sakrament Pokuty S. codziennie gdy tego Potrzeba i w dni '
   'Uroczyste odpustami Bractwa Szkaplerza S. uprzywilejowane Parafianom i innym przybywaiącym w Konfessyonatach z'
-  ' łatwością administruie się, toz z spowiedz[?] z Wielkonocna przyposobionemu Ludowi przez nauki bez tamowania '
+  ' łatwością administruie się, toz spowiedz Wielkonocna przyposobionemu Ludowi przez nauki bez tamowania '
   'z pomocą Kapelana dworskiego ostatnie Olejem swiętym namazenie zadaiącym lub za perswazyą Duchowną '
   'zezwalaiącym Parafianom Administruie się. Oleum infirmor: w naczyniu cenowym bespiecznie zamkniętym noszone i '
   'wozone bywa. Błogosławieństwo Małzeństwa za poprzedzaiącemi podług prawa Zapowiedziami w Niedzielę '
   'spowiadaiącym się i Komunią S. przyimuiącym dawane bywa a zabieraiącym się do Stanu Małzeńskiego o '
   'przeszkodach i nauce chrześciańskiey zapytuią się. Sluby zaś natychmiast w Metryki zapisywane bywaią. Mszy S. '
   'codzień w Swięta zaś Jutrznia, Rozaniec, Summa, niekiedy Nieszpory spiewane bywaią. Msza takze Parafialna w '
-  'Swięta i Niedziele za Parafianow i Dobrodz:[?] Kościoła tego odprawia się.',
+  'Swięta i Niedziele za Parafianow i Dobrz: Kościoła tego odprawia się.',
   'Wystawienie Nayswiętszego Sakramentu przed wielkim tylko ołtarzem w swięta Uroczyste iako to Nayswiętszey '
   'Maryi Panny Szkaplerzney S: Marcina Patrona Kościoła tego i inne zwyczayne dni przy paleniu się na',
   'Ołta:',
@@ -203,16 +202,16 @@ TEXT = {
  '0027_b': [
   'Ołtarzu 6 swiec Woskowych i assystowaniu z Swiecami gorącemi Bractwa tu będącego: w tez dni bywaią cum Smo '
   'Processye po cmętarzu znaczna liczba ludu assystuiącego z obrazami i chorągwiami. Wynoszenie zas Smi w zadney '
-  'przygodzie nie zwykło[?] bywać. Bractwo Szkaplerza S. w Roku 1662. Dnia 14 lutego za dozwoleniem Illustriss: '
+  'przygodzie nie zwykło bywać. Bractwo Szkaplerza S. w Roku 1662. Dnia 14 lutego za dozwoleniem Illustriss: '
   'Offic: Gnezn: uprowadzone przez Andrzeia Kaliszkowskiego Karmelitę S.T.D. nakładem WW: JMci PP: Władysława '
   'Trąmbczyńskiego i Anny Zony iego. tudziez Jana i Anny Polinskich do tegoz Bractwa z wyrazney woli JO. Xcia '
   'JMci Michała Poniatowskiego Arcy Biskupa Gnieznin: i Prymasa mocą Wizyty ninieyszey Bractwo metzierne[?] iest '
   'przyłączone Exekwie, Pogrzeby podług Rytuału Rzymskiego odprawuią się od ktorych i od Administracyi SS. '
   'Sakramentow tudziez Sacramentalium zadnego Zdzierstwa i Extorsyi z ludzi ubogich nie bywaią.',
   'Inwentarz Sprzętow i Apparatow Kościoła tego.',
-  'Monstrancya srebrna staroswiecka[?] roboty po części wyzłacana z melchizedechem całko złoconym 1. Krzyz całko '
+  'Monstrancya srebrna staroswiecką robotą po części wyzłacana z melchizedechem całko złoconym 1. Krzyz całko '
   'wyzłacany 1. Krzyz po części wyzłacany 1. Kielichow całko złoconych z patenami 3. Kielichow w srod tylko '
-  'wyzłacanych z patenami 2. Puszka po części złocona 1. Puszka malenka[?] z patenką dla noszenia Smi do chorych '
+  'wyzłacanych z patenami 2. Puszka po części złocona 1. Puszka malinka z patenką dla noszenia Smi do chorych '
   'całko złocona 1. Ampułki nieco złocone 2. Turybularz srebrny z łodką takąz 1. Lampa srebrna z potroynym '
   'łancuszkiem takim 1. Sukienka na obrazie Matki Boskiey srebrna wyzłacana 1. na tymze obrazie Koron srebrnych '
   'wyzłacanych kamieńmi czeskiemi wysadzanych 2. Item ko-',
@@ -227,11 +226,11 @@ TEXT = {
   'skory przebite 2. Dzwonow na Dzwonicy z ktorych 1. przelania potrzebuie 2. Sygnarek na Wiezce 1. Dzwonkow '
   'małych przy Ołtarzach 8. Dzwonkow przy Zakrystyi i Bramie[?] małych 2. Ampułek szklanych par 2 Zelazo do '
   'opłatkow pieczenia 1. cyrkuł zelazny do wyciskania Hostyi 1. Kłotek zelaznych Kościelnych 4. Ornatow Białych '
-  'solennych Bogatych 1[?] Ornatow czerwonych solennych 6. Ornatow białych i czerwonych 2do dla [...] 6. Ornatow '
+  'solennych Bogatych 7. Ornatow czerwonych solennych 6. Ornatow białych i czerwonych 2do clasis 6. Ornatow '
   'znacznie uzywanych w roznych Kolorach zdatnych i dobrych 1. Ornatow odłozonych do naprawy i przerobienia 12. '
-  'Kapow w roznych Kolorach 8. Wela 2. z ktorych 1. iest z Korona[?] srebrna na 6 palcy szeroka Antepediow '
-  'Roznych 25. Baldachim 1. Albow dobrych Holinskich 9, Komzy dobrych 9 Tuwalni złotem szytych 1[?] Tuwalnia '
-  'srebrem szyta 1. Tuwalni iedwabiem szytych 11[?]. Obrusow Roznych 29. Chumeratow 20. Sublorcostow[?] 13. '
+  'Kapow w roznych Kolorach 8. Wela 2. z ktorych 1. iest z Koroną srebrna na 6 palcy szeroka Antepediow '
+  'Roznych 25. Baldachim 1. Albow dobrych Holinskich 9, Komzy dobrych 9 Tuwalni złotem szytych 7. Tuwalnia '
+  'srebrem szyta 1. Tuwalni iedwabiem szytych 11. Obrusow Roznych 29. Chumeratow 20. subkorporałow 13. '
   'Korporatow 30. Puryfikaterzy 100. Ręcznikow większych i',
   'mniey:',
  ],
@@ -296,9 +295,9 @@ TEXT = {
   'ten bowiem z gruntu zły przy tey, iest sadzawka pusta w ogrodzie, od tey ku południowi na krokow przeszło 40. '
   'staynia z komorą wygodna na koni 6 przy tey daley ku stronie teyże chlewy dość dobre, daley stodoła za tąż '
   'owczarnią w klamrę to iest od wschodu ku zachodowi obory, przy tych stodoły dwie stare po między ktoremi wrota'
-  ' nowe i wyiazd na pole, od zachodu przy tych stodołach spicherek dolne i gorne zypanie[?] maiacy. Parkan od '
-  'tey strony dobrze[?] zrębiony, gdzie obok Plebanij kurniki zbudowane[?], od strony połnocney iest nad drogą '
-  'publiczną parkan nowy z błoszkow[?] z daszkiem wrotami porządnemi i fortka przez teraznieyszego Rządcę dany. '
+  ' nowe i wyiazd na pole, od zachodu przy tych stodołach spicherek dolne i gorne sypanie maiacy. Parkan od '
+  'tey strony dobrze zrębiony, gdzie obok Plebanij kurniki zdezelowane, od strony połnocney iest nad drogą '
+  'publiczną parkan nowy z bloszkow z daszkiem wrotami porządnemi i fortka przez teraznieyszego Rządcę dany. '
   'Budynki te po znaczney części w dachach poprawiane zamknięcia dobre maiące. Studnie 2. w podworzu. Kościoł ten'
   ' wychodząc z podworza ma ieszcze ku wschodowi dwa domy na przeciw siebie przy drodze publiczney przez Wieś '
   'idącey ieden dla Organisty, drugi dla Komornika z oborkami i chlewami obydwa te znaczney potrzebuią reperacyi.'
@@ -307,30 +306,28 @@ TEXT = {
  ],
  '0030_b': [
   'Organisty na pułnoc iest takze chałupka dobra z oborką i ogrodem wedle cmętarza w tey mieszka komornik. Tenze '
-  'Kościoł i Jego Rządca ma Puskowie[?] porębki nadane sobie od fundatorow borek sosnowy długości na stay około '
+  'Kościoł i Jego Rządca ma Puskowie porębki nadane sobie od fundatorow borek sosnowy długości na stay około '
   '4. szerokości na stay około 6. przy tym od strony zachodniey ku Wsi zwaney Łazy są zabudowani 3. osiedli '
-  'Komornicy maiący niwy i ogrody na ktorych na zimę wysiewaią do 6. wierteli. maią takze przy tych i Łączki. '
-  'Zaiąc[?] z tego zwyczayny swemu zarabiaią Pasterowi tamże iest łąka i płosa na organistę. (Szpitala przy tym '
+  'Komornicy maiący niwy i ogrody na ktorych na zimę wysiewaią do 6. wierteli. maią takze przy tych i Łączki. Zaciąg z tego zwyczayny swemu zarabiaią Pasterowi tamże iest łąka i płosa na organistę. (Szpitala przy tym '
   'Kościele niemasz ani funduszu nań. Miał takze Kościoł ten podawniey Karczemkę i wolny szynk, lecz za tę miała '
   'nastąpić iakaś kommutacya, ktorey dowodu ani śladu niemasz.)',
   'Inwentarz Ekonomiczny.',
   'Wołow Roboczych 6. Koni para 1. Krow uzythkowych 4. Swini maciot 2. Warchlakow 6 Gęsi 3. Kaczek 5. Kur z '
   'Kogutem 5 Wozy oprawne dobre 2. pługi z wszystkiemi potrzebami zelaznemi 2. Radło z radlicą 1. Lusnie oprawne '
-  'w zelazo 2. Tarzma[?] z zelaznemi wiciami[?] 3. Klucz z witką zelazną 1. Siekier 2. Kosy trawne dobre 2. Dłoto'
-  ' 1. Sierpy 3. widły zelazne 2. Kosa do sieczki 1. Klamrow 2. Wiertel oprawny 1. Garniec beczkowy gorzałczany z'
-  ' połurywai[?] rurami 1. rozen 1. Duszlak 1. Tartka 1. Patelka 1. Rost 1. Rądel 1. noz kuchenny 1. Mozdzierz '
+  'w zelazo 2. Jarzma z zelaznemi wiciami 3. Klucz z witką zelazną 1. Siekier 2. Kosy trawne dobre 2. Dłoto'
+  ' 1. Sierpy 3. widły zelazne 2. Kosa do sieczki 1. Klamrow 2. Wiertel oprawny 1. Garniec beczkowy gorzałczany z pokrywą i rurami 1. rozen 1. Duszlak 1. Tartka 1. Patelka 1. Rost 1. Rądel 1. noz kuchenny 1. Mozdzierz '
   'zelazny 1. Babka z młotkiem 1. Zarna 1. nozy par 3. Łyzek cenowych 3. Kwarta',
   'bla:',
  ],
  '0031_a': [
   'blaszana 1. Skrzynia z Zamkiem 1. Szafa z [...] szufladami 1. Spizarnia 1. Kopanka, Sito, Przetak, Kłody do '
-  'kapusty 2. Dybus[?] 1. Szkopek 1. Szklenica i kieliszek 1. Kłotek[?] od stodoł 4.',
+  'kapusty 2. Drybus 1. Szkopek 1. Szklenica i kieliszek 1. Kłotek od stodoł 4.',
   'Uposażenie Kościoła tego.',
   'pierwsza płosa na wschod wielki długa stay 7. szeroka składow 5. z prawey strony tey płosy Rola kmiecia '
   'Tomasza Kuluty[?] z lewey Woyciecha zbierska. Druga płosa na wschod wielki długa stay 7 szeroka składow 10. z '
   'prawey strony Rola Stefana rymarczyka z lewey Tomasza Kuluty[?]. Trzecia płosa na wschod wielki długa stay 8 '
   'szeroka składow 5. z prawey strony folwark Pański z lewey Macieja Kuluty[?]. Te 3 płosy zaczynaią się od drogi'
-  ' Kopoyskiey ciągną się przez drogę Tarszewską rowno z innemi Chłopskiemi płosami dobiiaią[?] do Folwarku '
+  ' Kopoyskiey ciągną się przez drogę Tarszewską rowno z innemi Chłopskiemi płosami dobiiaią do Folwarku '
   'Pańskiego. Czwarta Płosa w tymze polu na pułza[?] długa stay 8. szeroka składow 5 z prawey strony rola '
   'owczarska z lewey folwarka Pański potok zwany w końcu tey płosy iest ogrod bliski[?] staiowy. w Drugim polu na'
   ' południe pierwsza płosa długa stay 5 i puł szeroka składow 5. z prawey strony rola Wincentego Pułrolnika, z '
@@ -341,13 +338,11 @@ TEXT = {
  ],
  '0031_b': [
   'ka Kmiecia z lewey strony Folwark Pański. Czwarta płosa podlaskami zwana długa stay 7. szeroka składow 5. z '
-  'prawey strony od drogi nowo Wieyskiey między folwarkiem Pańskim są dwa staia, od Drogi lakowskiey[?] zwaney do'
-  ' Rozanki Krzeusiny[?] z prawey strony rola Stanisława Pułrolnika, z lewey Stefana Rymarczyka. w tymze polu '
+  'prawey strony od drogi nowo Wieyskiey między folwarkiem Pańskim są dwa staia, od Drogi laskowskiey zwaney do Rozanki Krzewiny z prawey strony rola Stanisława Pułrolnika, z lewey Stefana Rymarczyka. w tymze polu '
   'iest rola Wałkowa zwana Kościelna.',
   'w Trzecim Polu na Zachod słońca pierwsza płosa od nowey Wsi zwana Smutkowska długa stay 6. szeroka składow 5. '
   'z prawey strony rola Tomasza Chałupnika z nowey Wsi, z lewey Filipa pułrolnika z nowy Wsi. Druga płosa stay 8 '
-  'długa, szeroka składow 5. z prawey strony Rola Franciszka Ciswickiego[?] przed tym chałupnika, teraz Na Pana '
-  'Siana[?], z lewey strony do potoku[?] większey Rocha Chałupnika z Trąbczyna daley do granic z Hołompilich[?] '
+  'długa, szeroka składow 5. z prawey strony Rola Franciszka Ciswickiego[?] przed tym chałupnika, teraz Na Pana siana, z lewey strony do połowy większey Rocha Chałupnika z Trąbczyna daley do granic z Hołompilich[?] '
   'Stanisława Chałupnika z nowey Wsi Trzecia płosa zwana szeroka, długa stay 9 szeroka składow 10. z prawey '
   'strony Rola Tomasza Kmiecia, z lewey Woyciecha Zwierzka[?] kmiecia. Czwarta Płosa długa stay 9 szeroka składow'
   ' 5. z prawey strony Rola Franciszka Pułrolnika zwanego Małolepszy, z lewey Marcina Chałupnika przez stay 4. do'
@@ -358,18 +353,16 @@ TEXT = {
  '0032_a': [
   'na od strugi starey do tafi[?] Pańskiey wszerz, ciągnie się w dłuz od tafi[?] Pańskiey takze do strugi starey.',
   'Na grunta Plebańskie wysiewai się zwykło zyta Wierteli 32. Pszenicy Wierteli 2. Ięczmienia Wierteli 15. Owsa '
-  'Wierteli 10. Grochu 3. Tatarki 1. Prosa Jasey[?] 4 Lnu wier: 1. Rzepiku garniec 1. Z tego było Zyta Kop 22 '
+  'Wierteli 10. Grochu 3. Tatarki 1. Prosa Garcy 4 Lnu wier: 1. Rzepiku garniec 1. Z tego było Zyta Kop 22 '
   'Snopow 9. Ięczminia Kop Mędel 1. Owsa Kop 12 Mędel 1. Snopow 10. Grochu Wozow 6. Tatarki wozow 3. Prosa '
-  'Mendeli 3. Lnu pękow mędeli 3. Rzepiku woz 1. Siana[?] Wozow 10. Z Dziesięciny wytyczney[?] z folwarkow '
+  'Mendeli 3. Lnu pękow mędeli 3. Rzepiku woz 1. Siana Wozow 10. Z Dziesięciny wytyczney z folwarkow '
   'Pańskich na Trąbczynie Rządca Kościoła bierze Pszenicy Kop 5. Zyta Kop 33. Ięczmienia Kop 20 Owsa Kop 3. '
   'Grochu wozow 9 Tatarki wozow 2. Prosa snopow 40. Dziesięciny pieniężny od Olędrow Trąbczyńskich bierze Zło 37. '
   'gr 12 Od Sum w czwartym artykule wytkniętych bierze Rządca Kościoła Zło 187. gr 7. za propinacyą ktorą przedtym'
-  ' miał Kościoł Trąbczyński w Dobrach tych ze Wsi Trąbczyna bierze teraz od Dworu corocznie Zło 90[?] od summy na'
-  ' Kunowie będącey Zło: Pol: 250. Bierze Prowizyi Zło 8. gr 22 i puł Słuzdensu[?] Kościelnego ex Jurebg[?] Zola[?]'
-  ' wynosi do Zło 100.',
-  'Expens Inwentarza[?]',
-  'Podatku dziesiątego grosza Zło 58. 4 i puł. Subsidij Charitativi Zło [...] Dymowego Zło 50. Parobku 100. '
-  'Zomałowi[?] Zło 60. Owczar-',
+  ' miał Kościoł Trąbczyński w Dobrach tych ze Wsi Trąbczyna bierze teraz od Dworu corocznie Zło 90 od summy na'
+  ' Kunowie będącey Zło: Pol: 250. Bierze Prowizyi Zło 8. gr 22 i puł Akcydensu Kościelnego ex Juribus stola wynosi do Zło 100.',
+  'Expens Gruntowa',
+  'Podatku dziesiątego grosza Zło 58. 4 i puł. Subsidij Charitativi Zło 45. Dymowego Zło 50. Parobku 100. Fornalowi Zło 60. Owczar-',
   'kowi',
  ],
  '0032_b': [
@@ -385,11 +378,10 @@ TEXT = {
   'Summa z trzech Lat. | 166 | 29 | 118 | 166 | 943 | 27 | —',
   'Summa Proventu Okazuie się — „ — „ — | — | — | — | — | 500 | 4 | 9',
   'Z tego wypada grosz dziesiąty na podatek ziemianski Zło 58.',
-  'Stefan Zielonacki, Kom. Prezyd: Antoni Bojanowski Kom. Adam Bendkowski[?] Kom. Ignacy Rapacki Kom. Adam '
+  'Stefan Zielonacki, Kom. Prezyd: Antoni Bojanowski Kom. Adam Bendkowski Kom. Ignacy Rapacki Kom. Adam '
   'Bronikowski Kom. Franciszek Zaborzecki Kom. mpp.',
   'Decretum Reformationis.',
-  'Ten iest naywiększy zaszczyt kazdego tym ktory zadosyć czyni obowiązkom, ktore dopełniać powinien, lecz ze JMć'
-  ' X. Pasterz Mieyscowego[?] iest nader obciązony Mszami funduszowemi, tak iz niemoze bydz sposobnym do '
+  'Ten iest naywiększy zaszczyt kazdego tym ktory zadosyć czyni obowiązkom, ktore dopełniać powinien, lecz ze JMć X. Pasterz Mieysca tego iest nader obciązony Mszami funduszowemi, tak iz niemoze bydz sposobnym do '
   'uskutecznienia my-',
   'śli',
  ],
@@ -423,7 +415,7 @@ TEXT = {
  '0034_a': [
   '1787. Przez JWo JMci X. Zurawskiego Audytora Generalnego pisanym Dyspensę otrzymaną złozył; ktore w Klasztorze'
   ' swym z XX. Wikaryuszami swemi corocznie odprawuie.',
-  'Organistę przy tym Kościele swym nakładem utrzymuie, Staw: Teodora Morowilkiego[?] lat 60 i więcey wieku swego'
+  'Organistę przy tym Kościele swym nakładem utrzymuie, Staw: Teodora Morowskiego lat 60 i więcey wieku swego'
   ' sobie rachuiącego ktory przeszło lat 30 temu Kościołowi wiernie i pilnie służy.',
   'Innych sług Kościelnych niemasz, sami ubodzy w szpitalu będący posługę czynią.',
   'Szkoła w miasteczku przy Kościele zdawna, nakładem Mieszczan utrzymuie się, w ktorey obojey płci Dzieci '
@@ -431,8 +423,7 @@ TEXT = {
   ' składow 14 staiowych.',
   'Stan Fary.',
   'Kościoł ten w Miasteczku Zagurowie do Opactwa Klaustralnego i Klasztoru Lędzkiego należący, lezy w '
-  'Woiewodztwie Kaliskim Powiecie Konin w Archi Diakonacie Gnieznin: w Dekanacie Konińskim Odległe od Gniezna mil'
-  ' 6. Łowicza[?] mil 22. Kalisza mil 6. Konina mil 3.',
+  'Woiewodztwie Kaliskim Powiecie Konin w Archi Diakonacie Gnieznin: w Dekanacie Konińskim Odległe od Gniezna mil 6. Łowicza mil 22. Kalisza mil 6. Konina mil 3.',
   'Zamyka w sobie prawem Parafialnym Miasteczko Zagurowo, i Wsie następuiące. Olesnica, Skokom, Kopoyno z Młynem '
   'Tarszewo, Wrąbczyn, Drzewce, i Grądzień Pustkowie, do Opactwa Klaustralnego i Klasztoru Lędzkiego '
   'należące: Łukom, Łomowo, Myszakow,',
@@ -485,8 +476,7 @@ TEXT = {
   'Kościoł ten Krzyzowa formą z Kaplicami Wieżą i Chorem figuralnym murowany zasklepiony ponad chorem sklepienie '
   '[...]iswane[?] maiący wewnątrz wytynkowany i pobielony iest zadney skazy niema drzwia: wielkiemi dębowemi od '
   'Wieży, od południa i bocznemi zelaznemi z zamkiem i Kłotkami dwiema, posadzka w tafle niedawna i dobra Ławki '
-  'takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey '
-  '[...]toya[?] z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,',
+  'takze nowe, Zakrystya murowana sklepiona, do ktorey drzwi z Kościoła zelazne z zamkiem i Kłotkami w tey podłoga z tarcic okno 1. kratą zelazną ubezpieczone toż dwie mensy porządne dębowe,',
   'z szu:',
  ],
  '0034_d': [
@@ -496,7 +486,7 @@ TEXT = {
   'ktorym za okno 1. Skrzynie zelazem obite do Argenteryi i innych ozdobnych rzeczy z tego Skarbcu dalsze drzwi '
   'do gornego nad nim i Zakrystyą schowania prowadzą.',
   'Dach Kościoła dachowką karpiowką nakryty; wieżka na środku Kościoła z sygnarkiem i rynny na dachu Krzyzowym, '
-  'miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami ozowemi[?] pobita, '
+  'miedzią obite są. Wielka zaś Wieża z Perspektywą w facyacie Kościoła stoiąca, szkudełkami osowemi pobita, '
   'reperacyi w Dachu i Wyprostowania Krzyza na niey pochylonego potrzebuie, na tey wieży są 4. Dzwony wdzięczne '
   'Konsekrowane, cmętarz oparkaniony i zamknięty, w ktorym stoi Kapliczka S. Antoniego stara, dach dobry i '
   'zamknięcie dobre maiąca, przy tey obok kosnica razem zbudowana iest.',
@@ -508,19 +498,18 @@ TEXT = {
  ],
  '0035_a': [
   'cium zakonne temuz Konwentowi w Rku 1463. od Piusa drugiego Papieża inkorporowane, a dla niedoszłey exekucyi '
-  'tey Bulli Rku dopiero 1473[?] z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica'
+  'tey Bulli Rku dopiero 1473 z wyrazney Komissyi Marka Kardynała Patryarchy Alexandryiskiego Sedit Apostolica'
   ' Legata, przez Jana Arcy Biskupa Gnie: uskuteczniona zaś 1490 od Innocentyusza VIII ztwierdzona, i do tąd to '
   'Beneficium posiada pod tytułem SS. App. Piotra i Pawła.',
   'W tym Kościele iest Ołtarzy 7. Wielki z mensą wspaniałą robotą w Rku 1767. wymurowany, biało polerowany z '
   'Kapitelami sztukateryami wyzłoconemi. Tabernaculum drewniane, snycerską kształtną robotą, biało polerowane i '
-  'wyzłacane w tym Ołtarzu Obraz Nayswiętszey Maryi Panny iest 1780[?]. in vigilia SS. Ap. Piotra i Pawła z '
+  'wyzłacane w tym Ołtarzu Obraz Nayswiętszey Maryi Panny iest 1780. in vigilia SS. Ap. Piotra i Pawła z '
   'Kaplicy z strony południowey przeniesiony,* [margin: * Na mieysce tego nowo zmurowany Ołtarz na podobieństwo '
   'Wielkiego w ktorym Obrazy dwa S: Bernarda i Benedykta sukienką srebrną ozdobione.] drugi w części Krzyzowey '
   'Kościoła drewniany staroświecki[?] czerwony nieco wyzłacany, z ktorego wyięty obraz tenże N. M. Panny teraz '
   'iest SS. Ap. Piotra i Pawła, przy tymże Ołtarzu w szafach do muru przysztukowanych[?] były Busta roznych SS. z'
-  ' Relikwiami bez autentyku z wizerunku swego bardzo deformuiące dla tego Wizyta ta ie[?] anichilowane i '
-  'zniesione. Ten Ołtarz i Kaplica wymurowana Kosztem Jmci X. Krystyana Dybowiusza Proboszcza Zagurowskiego Rku '
-  '1606[?] trzeci w drugiey części Krzyzowey Kościoła od',
+  ' Relikwiami bez autentyku z wizerunku swego bardzo deformuiące dla tego Wizyta ta są anichilowane i '
+  'zniesione. Ten Ołtarz i Kaplica wymurowana Kosztem Jmci X. Krystyana Dybowiusza Proboszcza Zagurowskiego Rku 1606 trzeci w drugiey części Krzyzowey Kościoła od',
   'puł',
  ],
  '0035_b': [
@@ -575,14 +564,13 @@ TEXT = {
   'Wystawienie Nayś. Sakramentu przed wielkim tylko Ołtarzem w Swięta Uroczyste Nayś: Panny, w Niedziele '
   'Miesięczne Bractwa Rożańca S: w Dzień SS. Ap. Piotra y Pawła z przyczyny Odpustow w Dni te nadanych bywa, przy'
   ' paleniu się na Ołtarzu Swiec Woskowych Sześciu, lub Ośmiu, y Assystowaniu z Swiecami goreiącemi Bractwu '
-  'będących Osob kilkunastu, na co zezwolenie iest od JP: Andrzeja Arcy Biskupa Gnieznin 19 Lipca Roku 1657[?]. '
-  'ktore Originaliter znaydują się w tez Dni bywaią cum Sanctissimo Procesyę po Cmętarzu lub w Kościele z znaczną'
+  'będących Osob kilkunastu, na co zezwolenie iest od JP: Andrzeja Arcy Biskupa Gnieznin 19 Lipca Roku 1657. ktore Originaliter znaydują się w tez Dni bywaią cum Sanctissimo Procesyę po Cmętarzu lub w Kościele z znaczną'
   ' liczbą ludu Assystującego z Swiecami, Proporcami, Obrazami i Chorągwiami, Wynoszenie zas Sanctissimi w zadny '
   'przygodzie niezwykło bywać.',
   'Bractwo Rożańca S. w Roku 1619 Dnia 29 Czerwca cum Consensu Illmi Officyi wprowadzone przez X. Bernarda '
   'Wolskiego Zakonu Kaznodzieyskiego tegoż Bractwa Promotora za zezwoleniem Xa Łukasza Samotulskiego. S. T. D. '
   'Konwentu Poznańskiego Przeora, nakładem JPP. Jchm PP. Piotra i Katarzyny z Łukomia Łukomskich, y innych '
-  'utrzymywane było. Teraz Bracia i Siostry z Składkow Jałmuzny Swiatło i na Msze prostuią[?] reszte wydatkow Sam'
+  'utrzymywane było. Teraz Bracia i Siostry z Składkow Jałmuzny Swiatło i na Msze prokuruią reszte wydatkow Sam'
   ' Xiądz Proboszcz podeymuie, i iest Promotorem.',
   'Odpusty Bractwu temu są pozwolone w Dzień Rosarii, w Niedziele Pierwszą każdego Miesiąca, y inne Dni Uroczyste'
   ' Nayś: Panny Maryi, także à Sede Aplica Wyrobiony ab Offo Gnieźn dopuszczony odpust zupełny w Dzień i całą '
@@ -596,10 +584,8 @@ TEXT = {
   'Kamięzinskiego[?], na Dobrach y Kamienicy, niegdyś Kaspra Niesmiatka, Mieszczanina Kaliskiego w Grodzie '
   'Kaliskim Fa 5ta post Fm S. Petri in Vincutis 1646. po 7 od sta, na potrzeby Kościoła Zagorowskiego zapisane, '
   'poźniey w Roku 1722 Dnia 6 Maia, w Pyzdrach na Synagoge Pyzdrską przeniesiona, teraz po pół czwarta od sta, z '
-  'trudnością Prowizyą płaciąc[?] y od lat 3. teraz zatrzymuia. Druga Zło 2000. przez Xa Andrzeja Bieniekiego[?] '
-  'Proboszcza Zagorowskiego ex Patrimonio na Wsi Szetlewo Mnieysze w Grodzie Pyzdrskim po 7 od sta 1661. na '
-  'odprawienie dwuch Mszy SS. w tydzień e animabus Jego i Rodzicow: Ktory Procent od lat 10 Zatrzymany nie '
-  'dany[?] a według Nowelli niedostarczaiący zaczym Onus Dwoch Mszy SS. w każdy tydzień odprawowania na Mszy 36. '
+  'trudnością Prowizyą płacą y od lat 3. teraz zatrzymuia. Druga Zło 2000. przez Xa Andrzeja Bienickiego Proboszcza Zagorowskiego ex Patrimonio na Wsi Szetlewo Mnieysze w Grodzie Pyzdrskim po 7 od sta 1661. na '
+  'odprawienie dwuch Mszy SS. w tydzień e animabus Jego i Rodzicow: Ktory Procent od lat 10 Zatrzymany nie dany a według Nowelli niedostarczaiący zaczym Onus Dwoch Mszy SS. w każdy tydzień odprawowania na Mszy 36. '
   'w Roku 1703. przez SP. JO Xcia Prymasa Ostrowskiego zredukowane iest: Innych funduszow za Obligi lub Spiewania'
   ' Rozańca niemasz, i ten z samego Nabożeństwa Bracia y Siostry Spiewaią. Exekwie, Pogrzeby &c. podług Rytuału '
   'Rzymskiego odprawuią się, o ktorych y Administracyi SS. Sakramentow, tudziez Sakramentalium żadnego zdzierstwa'
@@ -614,8 +600,7 @@ TEXT = {
   'Obrazow w Kościele dziwacznych, ani Figur przy drodze nie całych, lub w szmaty odzianych niemasz w tey '
   'Parafij.',
   'Inwentarz Sprzętow y Ruchomości Kościoła tego.',
-  'Monstrancya mieyscami pozłacana z melchizedechem złoconym 1. Puszka cała złocista srebrna, z Kamykami y '
-  'Portrecikami[?] roznemi 1. Kielichow srebrnych Całko wyzłacanych z patenami 3. Pacyfikał srebrny w Promienie '
+  'Monstrancya mieyscami pozłacana z melchizedechem złoconym 1. Puszka cała złocista srebrna, z Kamykami y Portrecikami roznemi 1. Kielichow srebrnych Całko wyzłacanych z patenami 3. Pacyfikał srebrny w Promienie '
   'robiony z Reliquią autentyczną Drzewa Krzyza S: 1. Krzyzyk krysztalowy w srebro oprawny takze z Reliquią '
   'autentyczną Drzewa Krzyza S: 1. Krzyz do Ręku srebrny z sztuczkami pozłacanemi 1. Turybularz z łodką srebrny '
   '1. Ampułek z tacą srebrnych 8. Lichtarzy srebrnych pomnieyszych 6. na przystawę talize Srebrnych 2. Na Mszale '
@@ -627,20 +612,20 @@ TEXT = {
   ' srebrna mieyscami złocona z dwiema złoconemi Koronami 1. Około Ramow obwodka Srebrna z Kwiatkami 1. Przy '
   'Obrazie za zasuwą Wotow 36. na Tabernaculum niedawne małe wota 2. Na Obrazie S: Anioła Stroza w Kaplicy na '
   'pułnoc Sukienka 1. Na tymze Obrazie in Effigie Smae Trinitatis Sukienka Srebrna mała 1. Na S: Izydorze w '
-  'Kapliczce Promienie, Pług[?] woty, Pasyika[?] y Sukienka Srebrna 1. w Kaplicy S: Antoniego na Cmętarzu w '
+  'Kapliczce Promienie, Pług woty, Pasyika y Sukienka Srebrna 1. w Kaplicy S: Antoniego na Cmętarzu w '
   'Obrazie Malenkim, Ramiki, Votum małe srebrne, y Sukienka srebrna 1. Na Obrazie SS: Benedykta y Bernarda w '
   'Ołtarzu będących Sukienki srebrne 2. Na Figurze Pana Jezusa nad S: Bernardem Votum srebrne 1. Kościoł ten ma '
   'więcey sreber ktorych przedaz na Fabrykę Jego za pozwoleniem Illmi Offici Gnezn: danym w Roku 1789 D: 19 '
   '9bris. Jako Calculo dozwolona iest, ktore podobno nie są ieszcze sprzedane, nie były iednak okazane, przeto iz'
   ' się tu nieznayduią. Lichtarzy cenowych Par 13. Mosięznych para 1. Lampa cenowa 1. Lawaterz z nalewką 1. Tace '
-  'cenowe 3. Naczka[?] w Chrzcielnicy 1. Kociełek Cenowy w Chrzcielnicy z pokrywą 1. Puzdełko do Chostyi Cenowe '
-  '1. Kociełek miedziany do Wody swięconey 1. Wanna[?] miedziana duza z konewką 1. Do lania Swiec Kociełek '
+  'cenowe 3. Nalewka w Chrzcielnicy 1. Kociełek Cenowy w Chrzcielnicy z pokrywą 1. Puzdełko do Chostyi Cenowe '
+  '1. Kociełek miedziany do Wody swięconey 1. Wanna miedziana duza z konewką 1. Do lania Swiec Kociełek '
   'miedziany 1. Kapelusz 1. Cyrkuły do Chostyi i Kommunikantow 2. Zelaza do Opłatkow 2 Koło zelazne do swiec 1. '
   'Łyszka',
   'Bla:',
  ],
  '0039_b': [
-  'Blaszana 1. Dzwonkow małych do Ołtarzy 10. Kotłow miedzianych chorowych[?] 2. Na szyi N: P: Maryi w Ołtarzu '
+  'Blaszana 1. Dzwonkow małych do Ołtarzy 10. Kotłow miedzianych chorowych 2. Na szyi N: P: Maryi w Ołtarzu '
   'Wielkim Perel prawdziwych sznurkow 7. Na szyi P: Jezusa Perel prawdziwych Sznurkow 4. Kapa Materyi Złotey z '
   'listwami srebrn: 1. Kapa druga z Kwiatami złotem i listwami zielonemi Parterowemi 1. Ornat złotem suto '
   'haftowany 1. Ornat złotey materyi z Kolumną srebrną 1. Ornat na lamie haftowaney 1. Ornaty nowe w Kwiatki '
@@ -660,8 +645,8 @@ TEXT = {
   'Alba w złote Kwiaty haftowana 1. Alby Rąbkowe 2. Ordynaryinych 8. Alby z szerokiemi Koronkami kiteyką czerwoną'
   ' podbitemi 2. Komzy Rąbkowych 4. Komze z Koronkami szerokiemi 2. z Płotna cienkiego 4. Tuwalni roznych '
   'iedwabiem y złotem haftow: 5. Obrusow 26. Humeratow 15. Ręcznikow wielkich 5. małych do Ołtarzy 13. '
-  'Purifikatery 50. Korporatow z Subkorporatami[?] 16. haftowanych 6. Zasłony złotem y Jedwabiem haftowane 2. '
-  'Bursy do Chorych Srebrem haftowane 2. Portatelkow[?] Konsekrowanych nienaruszonych 8. Baldachim z Materyi w '
+  'Purifikatery 50. Korporatow z Subkorporałami 16. haftowanych 6. Zasłony złotem y Jedwabiem haftowane 2. '
+  'Bursy do Chorych Srebrem haftowane 2. Portatelow Konsekrowanych nienaruszonych 8. Baldachim z Materyi w '
   'Kwiatki złote 1. Chorągwie Czerwone Wielkie 2. Białe wielkie 2. Czarna 1. Małe 2. Proporce Niebieskie 2. '
   'Czerwony 1. Złoty 1. Zielony 1. Feretra do Noszenia Processyi 3. Tych Feretrach y Chorągwiach Obrazy są '
   'przystoyne. Mszałow Wielkich 5. Mszałow rekwialnych 2. Agendy 3. Apostołki 3. Processyonał 1. Graduał 1. '
@@ -674,47 +659,46 @@ TEXT = {
  ],
  '0040_b': [
   'Kościele tymze zostaie.',
-  '1473. Bulli niezony[?] exekucya z Komisyi Marka Kardynała Patryarchy Alexandryiskiego stolicy Apostolskiey '
+  '1473. Bulli rzeczony exekucya z Komisyi Marka Kardynała Patryarchy Alexandryiskiego stolicy Apostolskiey '
   'Legata na Osobę Jana Arcy Biskupa Gnieznin: zleconą takze przepisana y Legalizowana przy Kościele. 1473. '
   'Instrument wykonywaiący wspomniony Komis przez Jana Arcy Biskupa Gnieznin: przepisany y Legalizowany przy '
   'Kościele.',
   '1490. Bulla Innocentego VIII potwierdzaiąca Inkorporacyą y iey exekucyą przepisana y legalizowana przy '
-  'Kościele. Oryginały tychkaterych[?] dowodow tu okazane w Archiwum Klasztornym Lędzkim chowane bywaią i tam się'
+  'Kościele. Oryginały tych czterych dowodow tu okazane w Archiwum Klasztornym Lędzkim chowane bywaią i tam się'
   ' znaydować będą. 1521. Extrakt Wizyty Generalney Jana de Lasco, Arcy Biskupa Gnieźn: tu przy Kościele, '
   'Oryginał zaś w Archiwum Gnieznin: znayduie się. 1640. Instrument Oryginalny tenże przepisany i Legalizowany '
   'Jana Madalinskiego Opata Lędzkiego na Dziesięcinę Zagurowską z wolnym Łowieniem Ryb. na ustępie Lubiec zwanym '
   'Xu Proboszczowi Zagurowskiemu dany znayduie się przy Kościele. 1661 Feria 6ta in Crastino Ascensionis Dni Nri '
-  'Jesu Xti in Pyzdry Summa 2000 Zło: Pol: po 7 od sta przez Xta Andrzeja Bieniechiego[?] Proboszcza '
+  'Jesu Xti in Pyzdry Summa 2000 Zło: Pol: po 7 od sta przez Xta Andrzeja Bienieckiego Proboszcza '
   'Zagurowskiego, na dwie Msze w tydzień za Duszę iego y Rodzicow ex Patrimonio na Szetlewku Lokowana y zapisana,'
   ' extrakt tego iest przy Kościele. 1668 Instrument Oryginalny tenże przepisany i Legalizowany Jana Zapolskiego,'
   ' Opata Lędzkiego',
  ],
  '0041_a': [
-  '[...]iego Dziesięcinę na Zagurowie, y pozwolenie łowienia ryb przez Jana Madalinskiego potwierdzaiącey, a '
+  'kiego Dziesięcinę na Zagurowie, y pozwolenie łowienia ryb przez Jana Madalinskiego potwierdzaiącey, a '
   'robienie piwa y Gorzałki y tych Propinacya na Gruncie Kościelnym Xu Proboszczowi Zagurowskiemu pozwalaiącey. '
-  'Co takze znayduie się przy Kościele. 1722. Dnia 6 Maja w Pyzdrach Summa 1000 Zło Pol: przez Xa Walentego '
-  'Zagorowicza[?] na Dobrach niegdyś Niemiatka Mieszczanina Kaliskiego na potrzeby Kościoła lokowana na Synagogę '
+  'Co takze znayduie się przy Kościele. 1722. Dnia 6 Maja w Pyzdrach Summa 1000 Zło Pol: przez Xa Walentego Zagorowiusza na Dobrach niegdyś Niemiatka Mieszczanina Kaliskiego na potrzeby Kościoła lokowana na Synagogę '
   'Pyzdrską przeniesiona, Extrakt znayduie się przy Kościele 1730. Dnia 19 Maja Nadanie y opisanie Circumferencyi'
   ' gruntu Kościołkowo zwanego Jeziorka i Łąki przy nim przez Antoniego Mikołaja Łukomskiego Opata Lędzkiego '
   'Proboszczom Zagorowskim danego, Oryginał w Xiędze Kościelney znayduie się. 1754. 20 Czerwca Skrypt reczny WW '
   'Chełmskich Dobr Łukomia Dziedzicow zaspokoienie y ugodzenie się za Dziesięcinę z Łukomia Kościołowi '
   'Zagorowskiemu należącą przyrzekaiącey. 1756 Feria 2da post Dm Sma Trinitatis in Konin Dekret nakazuiący '
   'uproszenie y sprowadzenie JJWW Prałatow Archi katedry Gnieżn: do ułożenia Kompozyty za Dziesięcinę Łukomską. '
-  '1783. Redukcya Mszy SS: do liczby 35 z Prowentu od summy 2000 Zło Pol: na Re[...]ku lokowanych od JO. Xcia '
+  '1783. Redukcya Mszy SS: do liczby 35 z Prowentu od summy 2000 Zło Pol: na Szetlewku lokowanych od JO. Xcia '
   'Ostrowskiego Prymasa y Arcy Biskupa Gnieznin: uczyniona Originaliter okazana iest.',
  ],
  '0041_b': [
   'Summaryusz Papierow należących do Bractwa Rozańca Swię: 1617 D: 20 Czerwca Konsens wprowadzenia Bractwa '
-  'Rozańca S: do Kościoła Farnego Zagorowskiego przez Jmę X. Łukasza Szamotulskiego S.T.D. y Preora[?] Klasztoru '
+  'Rozańca S: do Kościoła Farnego Zagorowskiego przez Jmę X. Łukasza Szamotulskiego S.T.D. y Preora Klasztoru '
   'Poznań: Zakonu Kaznodzieyskiego, Jmę Xa Wolskiemu Tegoż Bractwa Promotorowi, dany Oryginalny znayduie się. '
-  '1617 D: 29 Czerwca Zaświadczenie wprowadzonego, wyzey rzeczonego[?] Bractwa przez Jmę Xa Bernarda Wolskiego: '
+  '1617 D: 29 Czerwca Zaświadczenie wprowadzonego, wyzey rzeczonego Bractwa przez Jmę Xa Bernarda Wolskiego: '
   'dane, także oryginalne znayduie się. 1619 D: 17 Pazdziernika Potwierdzenie wprowadzonego Bractwa tego przez '
   'Jmę Xa Jerzego Trebnica Prowincyała Prowincyi Pol: Zako: Kaznodzieyskiego, oryginalne znayduie się. 1657 D: 15'
   ' Lipca Konsens Illmi Offi Gnalis Gnesnen. na wystawienie Naysw: Sakramentu y czynienia Processyi w dni '
   'uroczyste N: P: Maryi, i w każdą Niedzielę Miesięczną: oryginalny znayduie się.',
   'Stan Ekonomiczny y Dochodowy Kościoła Farnego Zagurowskiego.',
   'Od południa z strony Kościoła z Cmętarza wychodząc iest plac dosyć obszerny, Ogrodzony, y zamknięty na ktorym '
-  'są 3 ogrody, sad i 2 sadzawki, y całe tu budowanie Probostwa; a nayprzod. Rezydencya Drewniana[?] stara, lecz '
+  'są 3 ogrody, sad i 2 sadzawki, y całe tu budowanie Probostwa; a nayprzod. Rezydencya Drewniana stara, lecz '
   'przed lat 5 zu-',
   'pełnie',
  ],
@@ -723,12 +707,12 @@ TEXT = {
   'Proboszcza, Po drugiey stronie z Czeladnica y dwiema Komorami, po Trzeci stronie idąc do sadu są dwie Izdebki '
   'dla XX. Wikaryuszow wygodne, za ktoremi iest Spizarnia dobra guntami pobita, z komory maiąca od rezydencyi na '
   'zakąt idąc ku sadzawkom iest Gorzalenka nowa za teraznieyszego Proboszcza także z statkami wszystkiemi przy '
-  'studni wystawiona, Dranicami pobita, przy tey także są Kamniki[?] wystawione, a przeciwko Gorzalenki iest '
-  'piwnica murowana przed lat 2. zreperowana Guntami osowemi[?] pobita, daley nad sadzawką iest Mielcuszek dobry '
+  'studni wystawiona, Dranicami pobita, przy tey także są karmniki wystawione, a przeciwko Gorzalenki iest '
+  'piwnica murowana przed lat 2. zreperowana Guntami osowemi pobita, daley nad sadzawką iest Mielcuszek dobry '
   'dranicami pobity w nim Kocieł y inne statki potrzebne, Suszarnia porządna a w Izbie do Zalewu koryto murowane.'
   ' Od tey Rezydencyi na południe są obory w Okolnym z owczarnia Wozownia y Stayniami przed lat 6, z gruntu '
-  'wyreperowane, a po większey części nowe; Przy tych w Linij rowney Chlewy[?], Kurniki y Oborki przed rokiem '
-  'znowu wystawione, wszystkie te Budynki pod zamknięciem dobrym. Od tych[?] na Zachod prosto iest szpichlerz nie'
+  'wyreperowane, a po większey części nowe; Przy tych w Linij rowney chlewy, Kurniki y Oborki przed rokiem '
+  'znowu wystawione, wszystkie te Budynki pod zamknięciem dobrym. Od tych na Zachod prosto iest szpichlerz nie'
   ' zły dobrze poszyty stodoła nowa, y druga stara zreperowana. Od pułnocy i zachodu z drugiey stron Kościoła Ku '
   'Miasteczku iest plac dosyć także obszerny poczynaiący się w Gorze przy Placach Staw:',
   'Kon:',
@@ -736,8 +720,7 @@ TEXT = {
  '0042_b': [
   'Konstantego Orczykowskiego, i Jana Szulakowskiego[?] ciągnie się Juz nizinie wedle placu Morowskiego, y '
   'Kamienia na to będącego do rowu czyli strugi ktora daley zwrociwszy ku południowi plac Xięzy od Gruntu '
-  'Mieyskiego dzieli czego opis iest w Xięgach Mieyskich. Na tym placu stoi Karczemka z Staynią, wiezna[?] '
-  'Kuznica z statkami wszystkiemi potrzebnemi, osobnym regestrem y Kontraktem opisanemi; Cztery Domki Dla Kowala '
+  'Mieyskiego dzieli czego opis iest w Xięgach Mieyskich. Na tym placu stoi Karczemka z Staynią, wiezną Kuznica z statkami wszystkiemi potrzebnemi, osobnym regestrem y Kontraktem opisanemi; Cztery Domki Dla Kowala '
   'y Zagrodnikow a piąty dla Organisty: te wszystkie reperacyi osoblliwie w Dachach iakiey kolwiek potrzebuią, '
   'ktora w krotce nastąpi, do tych domkow maią sobie przyłączone Ogrodki przy cmętarzu przy samych domkach y '
   'między ogrodami Mieyskiemi będące. Na tym placu stoi także szpital blisko Kościoła, stary reperacyi potrzebny '
@@ -759,7 +742,7 @@ TEXT = {
   'w Koninie 1756 nakazuiący stronom upuszenie y sprowadzenie JJWW Jchm XX. Prałatow Archi katedry Gnieżn: do '
   'ułożenia kompozyty justa Bullam Urbani VIII. Lecz do tąd nieuskuteczniony. Poźniey nadali drugą Dziesięcinę na'
   ' Zagorowie pozwolili wolnego Ryb łowienia na ustępie Lubies zwanym i innych wylewach, Robienie i szynkowanie '
-  'Piwa i gorzałki na gruncie Plebańskim i pewne mieysce zarosłe[?] pod Borem, przy granicy Wrabczynskiey '
+  'Piwa i gorzałki na gruncie Plebańskim i pewne mieysce zarosłe pod Borem, przy granicy Wrabczynskiey '
   'Jeziorkiem blisko będącym, ktore XX Proboszczowie zakonni wyrudo-',
   'wali',
  ],
@@ -780,13 +763,13 @@ TEXT = {
   'tąd',
  ],
  '0044_a': [
-  'tąd posiada, biorąc z niey 2 lub 3 Tercyana[?] a zatym niemasz proporcyi do Dziesięciny snopkowey. Inwentarz '
+  'tąd posiada, biorąc z niey 2 lub 3 Fory siana a zatym niemasz proporcyi do Dziesięciny snopkowey. Inwentarz '
   'gruntowy z przychowkiem tak w Plebanij iako i na gruncie nowo wyrudowanym Kościołkowo zwanym iest takowy: Koni'
   ' 6. Wołow 12. Krow 12. Jałowego bydła rożnego sztuk 15 Owiec 100. Świni starych 10. gęsi starych 20. Kaczek '
   'starych 12. Kur 30. y ten iest dostateczny; Porządki zaś są Wozy wołowe 3. Fornalski 1. dobrze oprawne w '
   'zelazo Pługi 3. Radeł 6. zewszystkiemi żelaznemi należytościami y inne które zawsze bywaią na gruncie '
   'zostawione. gdy Zakonnik po Zakonniku odbiera w Possesya Probostwo; Wysiew wszystkiego na zimę wychodzi Zyta '
-  'Korcy 14. mniey lub więcey według Pola. Pszenicy także Korcy 2. nawiozne[?] Jęczminia Korcy 6. Grochu Korcy 2.'
+  'Korcy 14. mniey lub więcey według Pola. Pszenicy także Korcy 2. nawiosnę Jęczminia Korcy 6. Grochu Korcy 2.'
   ' Prosa Korzec 1. Lnu Korzec 1. Owsa i Tatarki rowno po Korcy 2. Siana z łąk zwyz Opisanych podług pory Roku '
   'dobrey sprząta się formiennych Fornalskich 25. lecz w tym Rku ledwo 12. co często dla suchości albo wylewów '
   'rzeki przytrafia się co roku X. Proboszcz dokupuie trawy na for 8. lub więcey. z Dziesięciny Zagorowskiey '
@@ -827,13 +810,12 @@ TEXT = {
   'Komornik Ziemski Kom: mpp. Adam Bronikowski Szamb: Kom: mpp. Franciszek Zabohrzecki Kom: mpp. Ludwik '
   'Zychliński Kom: mpp. Antoni Mierzejewski Kom: mpp.',
   'Decretum Reformationis',
-  'Wieloletnie w Kościele S. Prace nio[?] z pochwały Jmu Xu Pawłowi Wybieralskiemu Jegoz usilne w Ekonomice '
+  'Wieloletnie w Kościele S. Prace niosą pochwały Jmu Xu Pawłowi Wybieralskiemu Jegoz usilne w Ekonomice '
   'gospodarskiey wrządzenia się uwinczaią go. Ktorymi gdy znayduie sposob zaszczycić go, znayduie też i nie mniey'
-  ' zalecić Jemuz do uskutecznienia w przeciągu lat 3. Nayprzod w Roku pierwszym Ulepszenie zyskowane[?] ponad '
-  'Chorem aby zreperowane było, dach na Wieży lub nowo dany lub stary wyreperowany był: toż Krzyz wyprostowany, '
+  ' zalecić Jemuz do uskutecznienia w przeciągu lat 3. Nayprzod w Roku pierwszym Ulepszenie zrysowane ponad Chorem aby zreperowane było, dach na Wieży lub nowo dany lub stary wyreperowany był: toż Krzyz wyprostowany, '
   'Kapa adamaszkowa wyreperowana była, staroswieckie busta bez autentycznemi Relikwiami iakotez i innych roznych '
   'Swiętych Kości niemaiących autentyku, exponowanie ku czci i chwale mocą Wizyty zabrania się. Prowizores podług'
-  ' listu JOo Xp: Xcia Mci aby przy Kościele byli do odbierania akcydensow kościelnych [...]ani mocno zaleca się '
+  ' listu JOo Xp: Xcia Mci aby przy Kościele byli do odbierania akcydensow kościelnych obrani mocno zaleca się '
   'aby więcey zaskarzenia i zazalenia od Para-',
   'fia:',
  ],
@@ -853,7 +835,7 @@ TEXT = {
  ],
  '0046_a': [
   'Wizyty Gney rewidowany podpisany i zapieczętowany 1. Ampułek szklanych para 1. Mszał dobry 1. Capella deserta '
-  'in Villa Myszakow 6 Parochia Zagurowien Heredit: Mgci[?] Stanislai Chełmski Thesaurarii Vchoven: in qua nihil '
+  'in Villa Myszakow 6 Parochia Zagurowien Heredit: Mgci Stanislai Chełmski Thesaurarii Vchoven: in qua nihil '
   'praeter Campanulam reperit: in Villa Drzewce, ac in Kopoyno Capella parva priuata.',
  ],
 }

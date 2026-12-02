@@ -19,7 +19,7 @@
 1,14,80,82,,Orga,Organisty,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,Orga: || Organisty na pułnoc iest takze chałupka do
 1,16,89,90,-,Matusz,ka,Matuszka,join,high,head is not a word on its own,False,0,10,0,173,2,,ładow 5. z prawey strony Rola Jana Matusz- || ka
 1,17,93,94,-,zwa,na,zwana,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,188,,strugi nowobitey druga taka Gralewska zwa- || na.
-1,18,99,100,-,Owczar,kowi,Owczarkowi,join,high,head is not a word on its own,False,0,0,0,0,2,,. Parobku 100. Zomałowi[?] Zło 60. Owczar- || kowi
+1,18,99,100,-,Owczar,kowi,Owczarkowi,join,high,head is not a word on its own,False,0,0,0,0,2,,50. Parobku 100. Fornalowi Zło 60. Owczar- || kowi
 1,18,100,102,,kowi,kowi,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,kowi || kowi Zło 30 Gospedyni i Dziewkom Zło 100. 
 1,19,114,115,-,my,śli,myśli,split,high,joined form unattested; both halves are real words,False,0,16,0,1247114,2,0,emoze bydz sposobnym do uskutecznienia my- || śli
 1,19,115,117,,śli,śli,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,śli || śli fundatorow a przez to obowiązek na sum
@@ -32,12 +32,12 @@
 2,11,195,197,,zwoi,zwoitey,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,zwoi: || zwoitey Offerty niebywa.
 2,12,199,201,-,cze,Częstokro,czeCzęstokro,split,review,crosses a page break - check by hand,True,0,0,0,996,1,0,cze- || Częstokroć takowe usługi Duchowne darmo be
 2,15,211,213,,inne,inne,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,inne || inne rekwizyta.
-2,19,227,228,-,zu,pełnie,zupełnie,split,high,joined form unattested; both halves are real words,False,0,0,0,403356332,2,0,"a Drewniana[?] stara, lecz przed lat 5 zu- || pełnie"
+2,19,227,228,-,zu,pełnie,zupełnie,split,high,joined form unattested; both halves are real words,False,0,0,0,403356332,2,0,"ncya Drewniana stara, lecz przed lat 5 zu- || pełnie"
 2,19,228,230,,pełnie,pełnie,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,"pełnie || pełnie zreperowana, Guntami pobita po iedn"
 2,21,234,236,,Probo,Probostwa,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,Probo: || Probostwa na Południe po prawey stronie dr
 2,22,236,237,-,wyrudo,wali,wyrudowali,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,"ym, ktore XX Proboszczowie zakonni wyrudo- || wali"
 2,22,237,239,,wali,wali,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,wali || wali a teraznieyszy dokończył rowy odnowił
-2,23,240,242,,tąd,tąd,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,"tąd || tąd posiada, biorąc z niey 2 lub 3 Tercyan"
+2,23,240,242,,tąd,tąd,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,"tąd || tąd posiada, biorąc z niey 2 lub 3 Fory si"
 2,24,243,245,,Zło,Zło,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,Zło: || Zło: 36. a Akcydensu Kościelnego ex Juribu
 2,25,260,262,,Stefan,Stefan,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,Stefan || Stefan Zielonacki Podkomorzy Kaliski Kom: 
 2,26,264,265,-,Para,fia,Parafia,join,high,joined form occurs elsewhere in this corpus,False,4,,3,,1,,by więcey zaskarzenia i zazalenia od Para- || fia:
