@@ -418,22 +418,6 @@ items:
     label: ADWł 85
   nc: ''
   audit_note: ''
-- id: t947-augustynow-inhabitants
-  group: The gazetteer
-  title: 'Augustynów inhabitants: 358 or 368?'
-  kind: question
-  text: Split from t117 (Orliny and Czarna Góra are settled). Augustynów's inhabitants are 358 in the
-    gazetteer and 368 in the converted Słownik geograficzny text (t. XV, p. 51); checking the page image
-    will settle which figure the print gives.
-  options:
-  - '358'
-  - '368'
-  links:
-  - type: place
-    slug: augustinow
-    label: Augustynów
-  nc: The gazetteer's candidate places (2026-11-21)
-  audit_note: ''
 - id: t948-cross-corpus-findings-sweep
   group: Cross-project synthesis and era essays
   title: Run a cross-corpus findings sweep across all eras for the era essays
@@ -514,6 +498,12 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t947-augustynow-inhabitants
+  title: 'Augustynów inhabitants: 358 or 368?'
+  date: '2026-12-02'
+  answer: '358'
+  note: 'The editor: 358, as the gazetteer already gives it (reference/gazetteer/augustinow.yml); nothing
+    changed. NEEDS_CONFIRMATION updated.'
 - id: t946-oe1bu9454-scan-words-checked
   title: Check four words from the sweep of Oe 1 Bü 9454 against the scans
   date: '2026-12-02'

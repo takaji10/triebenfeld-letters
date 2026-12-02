@@ -2335,10 +2335,9 @@ The one finding that touches the edition:
 
 **Answered and applied 2026-11-21.** Still open:
 
-- **Augustynów's inhabitants**: the gazetteer gives 358 (the corrected
-  citation text of 2026-10-27, read on the page image); the converted text
-  of the Słownik (t. XV, p. 51) reads 368. Left at 358; the page image
-  settles it.
+- **Augustynów's inhabitants: settled 2026-12-02** (the editor: "the answer is 358"; to-do t947). The
+  print gives 358, as the gazetteer has it; the 368 of the converted Słownik text (t. XV, p. 51) is a
+  conversion error.
 - **The audit of 2026-11-21** corrected 15 of the dictionary sentences of
   2026-10-26 (CHANGELOG, same day); the readers' "ok" verdicts on the other
   38 were not each re-read by Claude, and the editor's own 11 citations

@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-29 open: 1 question, 2 decision, 6 task, 12 claude, 8 waiting.
+28 open: 2 decision, 6 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -225,15 +225,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
       go into the text afterwards.
       Concerns: [ADWł 85](/sources/adwl85/)
-
-## The gazetteer
-
-- [ ] **Augustynów inhabitants: 358 or 368?** (`t947-augustynow-inhabitants`, question). Split from t117 (Orliny and Czarna Góra are settled). Augustynów's inhabitants are 358
-      in the gazetteer and 368 in the converted Słownik geograficzny text (t. XV, p.
-      51); checking the page image will settle which figure the print gives.
-      Options: 358 / 368
-      Concerns: [Augustynów](/places/augustinow/)
-      Full discussion: NEEDS_CONFIRMATION, "The gazetteer's candidate places (2026-11-21)".
 
 ## Cross-project synthesis and era essays
 
