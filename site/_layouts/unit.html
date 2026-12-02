@@ -28,7 +28,7 @@ layout: default
     {%- if u.listed_in == "literature" -%}
     <p class="eyebrow"><a href="{{ u_lit | relative_url }}">{{ t.lit_h1 }}</a></p>
     {%- else -%}
-    <p class="eyebrow"><a href="{{ u_sources | relative_url }}">{{ t.sources_h1 }}</a></p>
+    <p class="eyebrow"><a href="{{ u_sources_arch | relative_url }}">{{ t.sources_arch_h2 }}</a></p>
     {%- endif -%}
     <h1>{{ u_head }}</h1>
     {% if u.original_title and u.original_title != u_head %}<p class="unit-original"><em>{{ u.original_title }}</em></p>{% endif %}
