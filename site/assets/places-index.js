@@ -235,6 +235,8 @@
     layer = L.layerGroup().addTo(map);
     D.forEach(function (p) {
       if (p.lat === null || p.approx) return;
+      /* the estate Łukomia is placed at the village Łukom (reference/place_coords.yml, `at:`): one pin, named Łukom (the editor, 2026-12-02) */
+      if (p.slug === 'lukomia') return;
       var icon = L.divIcon({
         className: 'pm pm-' + (p.tier === 'tier1' ? 't1' : 't2'),
         html: pin(p.group), iconSize: [30, 40], iconAnchor: [15, 39], popupAnchor: [0, -36]
