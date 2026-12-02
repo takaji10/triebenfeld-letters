@@ -20,8 +20,8 @@
  "place": "Berlin",
  "sender": "Balan",
  "recipient": "",
- "line_start": 453,
- "line_end": 470,
+ "line_start": 484,
+ "line_end": 501,
  "uncertainty_count": 0,
  "has_damage": 0,
  "rough_transcription": 1,
@@ -40,8 +40,8 @@
   {
    "page": 1,
    "page_id": "0020_a2",
-   "line_start": 455,
-   "line_end": 470,
+   "line_start": 486,
+   "line_end": 501,
    "n_lines": 16,
    "diplomatic": "ad No. 2278. C.\n1. Committat dem, v. Schöler zu St. Petersburg\nnach dem Antrage des v. Zerboni\nmit dem Eröfnen, da das Gesuch des\nv Hohenlohe eine reine Gnaden sache\nbetreffe dessen Wunsch ganz im\nAllgemeinen zur Kenntniss S. Kais.\nMaj. zu bringen: ohne directe Unter-\nstützung.\n2. Notificatus dem Fürsten v. Hohenlohe\nNahmens S. Durchlaucht; dass sein\nEntschädigungsgesuch, durch die\nKönigliche Gesandschaft zur Kenntniss\nS. Maj. dem Kayser. v. R. werde gebracht\nwerden. H.\nd. 20 Apr [18]16",
    "transcription": "ad No. 2278. C.\n1. Committat dem, v. Schöler zu St. Petersburg\nnach dem Antrage des v. Zerboni\nmit dem Eröfnen, da das Gesuch des\nv Hohenlohe eine reine Gnaden sache\nbetreffe dessen Wunsch ganz im\nAllgemeinen zur Kenntniss S. Kais.\nMaj. zu bringen: ohne directe Unter-\nstützung.\n2. Notificatus dem Fürsten v. Hohenlohe\nNahmens S. Durchlaucht; dass sein\nEntschädigungsgesuch, durch die\nKönigliche Gesandschaft zur Kenntniss\nS. Maj. dem Kayser. v. R. werde gebracht\nwerden. H.\nd. 20 Apr [18]16",
@@ -75,7 +75,7 @@
    "page": 1,
    "page_id": "0020_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-   "line": 456,
+   "line": 487,
    "doc_line": 2
   },
   {
@@ -86,7 +86,7 @@
    "page": 1,
    "page_id": "0020_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-   "line": 457,
+   "line": 488,
    "doc_line": 3
   },
   {
@@ -97,7 +97,7 @@
    "page": 1,
    "page_id": "0020_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-   "line": 459,
+   "line": 490,
    "doc_line": 5
   },
   {
@@ -108,7 +108,7 @@
    "page": 1,
    "page_id": "0020_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-   "line": 464,
+   "line": 495,
    "doc_line": 10
   }
  ],
@@ -172,7 +172,7 @@
    "page": 1,
    "page_id": "0020_a2",
    "scan": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg",
-   "line": 456,
+   "line": 487,
    "doc_line": 2
   }
  ],

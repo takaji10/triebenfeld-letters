@@ -6123,3 +6123,15 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   `hand_notes.yml` and a hand row of `paragraph_decisions.csv` ("Was Kämen betrift") had to be given the new
   wording, and build_db's "first line found 0 times" warnings are where to look; removing a line means
   shifting `page_scan_map.csv` by hand.
+- **An English correction that appends to its anchor ("X" -> "X + new") is guarded only while its
+  replacement stands verbatim in the text** (`english_forms.apply_page`). The thousands rule runs after the
+  corrections: when it rewrote a registry number in the addition ("C. 1094." -> "C. 1,094."), the guard no
+  longer saw the replacement and every `--apply` added the lines again (2026-12-02, Nr. 12765, documents 4
+  and 6). After adding such rules, run `--apply` twice: the second run must change nothing. A figure in a
+  note ("2026-12-02") is grouped too; keep dates out of translator's notes.
+- **The heredoc trap again, in a new form**: a Python heredoc that wrote `\b` into a regex left a literal
+  backspace character (0x08) in `pipeline/numerals.py`, which `git diff` shows as nothing. Edit source code
+  with the Edit or Write tool, never through a shell heredoc (2026-12-02).
+- **Adding lines to a corpus**: `scratch/scan_check/g2/marks.py` (desktop scratch, not committed) inserts lines by anchor, shifts
+  `page_scan_map.csv`, widens the `office_notes.yml` block they fall into (found by its first line *and
+  page*: a first line such as "den 18 Juni" can stand in two documents) and logs each line.

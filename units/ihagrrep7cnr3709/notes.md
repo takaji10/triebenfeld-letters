@@ -294,3 +294,12 @@ removed, page_scan_map shifted), the registry marks B. 5957 and B. 6334, the cle
 (0012_a2, 0017_a2), "acc. d. 7.", "bereits remittirt" and "die publication" (0020_a2): 30 places in
 `transcription_decisions.csv`. Left with the editor (to-do t956): "per Post u. zum Inh." and "Schroener"
 (0012_a2).
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+Confirmed: "per Post u. zum Inh." and "Schroener". **The registry marks added** at the editor's word:
+"5021. B. 2786." at the foot of the report of 18 June 1800, "Süd-Pr:" at the head of the King's orders
+of 7 and 31 December 1800, "2091." and "22." at their feet, "d. 18 Juny." before the order of 31
+December, "B. 6334." at the foot of Goldbeck's draft, "176" at the foot of Michalina's petition. Also
+read on the crops: "h qu B." for "H[?]B[?]" (as on documents 2 and 3), "3. B. 6334.", and the order of
+the signatures of 18 December 1800, which v Götz heads.

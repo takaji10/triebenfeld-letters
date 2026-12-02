@@ -1,259 +1,293 @@
 ﻿letter,line,decision,confidence,cue,ratio,prev_len,page_measure,prev_line,context
-1,23,break,held,short_line,0.43,13,30,v Triebenfeld,Wien den 25ten Octobr.
-1,25,run,held,short_line,0.17,5,30,1814.,An des Gen. Geh. St. R. Stägemann hochw.
-1,28,break,held,short_line+column,0.2,6,30,Küster,No. 569
-1,29,break,high,short_line+column,0.23,7,30,No. 569,Wien d. 25 Nov [18]14
-1,30,break,high,short_line+column,0.7,21,30,Wien d. 25 Nov [18]14,An
-1,31,break,high,rubric+short_line,0.07,2,30,An,d. H[err]. K[riegs]. u. F[orst]. R[ath]. v. Triebenfeld Hochwol.
-1,33,run,review,short_line,0.3,9,30,hieselbst,In p. benachrichtige ich auf Ihr Gesuch vom 25 v M. daß die Angelegenh
-1,39,break,high,short_line,0.43,13,30,W. d. Nov 14.,St[ä]g[emann].
-1,40,break,high,short_line,0.47,14,30,St[ä]g[emann].,H[arden]b[er]g.
-1,43,run,review,short_line,0.16,9,57,Abschrift,Die Ansprüche des Herrn Fürsten von Hohenlohe auf die ihm im Jahre 179
-1,52,break,high,short_line,0.44,25,57,Paris den 14ten May 1814.,Hardenberg
-1,53,break,high,short_line+column,0.18,10,57,Hardenberg,An
-1,54,break,high,short_line+column,0.04,2,57,An,den Königlichen Kriegesrath
-1,55,break,high,short_line+column,0.47,27,57,den Königlichen Kriegesrath,Herrn von Triebenfeld
-1,56,break,high,short_line+column,0.37,21,57,Herrn von Triebenfeld,Hochwohlgeborn
-1,57,break,high,short_line+column,0.25,14,57,Hochwohlgeborn,hier.
-2,61,break,high,short_line+column,0.26,23,90,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
-2,62,break,high,short_line,0.29,26,90,Gnädigster Fürst und Herr!,Des Höchstseeligen Königes von Preußen Majestät verliehen in Jahr 1796
-2,68,break,high,short_line,0.71,64,90,"confissirt, und dem Herrn Fürsten zu Hohenlohe verliehen wur","Der Fürst besaß diese Güter, außer Brzyze, welches die Tochter des Pru"
-2,72,break,high,short_line,0.62,56,90,"Güter, welche der p Leixner auch 3 Jahr ungestört besaß.","Erst 1807, und zwar 14 Wochen nach den Tillsitter Frieden, fiel es der"
-2,92,run,review,short_line,0.62,56,90,"genommen hat, Geruhen Allerhöchst dieselben zu befehlen,","daß dem p. Leixner Kulm und Kaemen wieder gegeben wird, um die Königl."
-2,97,break,high,short_line,0.71,64,90,"36500 rttlr betragen, von derselben zurück gegeben werden mü",Ewr Hochfürstliche Durchlaucht beglücken durch die Gewährung dieser ge
-2,99,break,high,short_line,0.69,62,90,"Menschen, und die Königliche Bank erhält auch ihr Geld zurüc",In tiefster Ehrfurcht ersterbe
-2,100,break,high,short_line+column,0.33,30,90,In tiefster Ehrfurcht ersterbe,Ewr Hochfürstliche Durchlaucht
-2,101,break,held,short_line+column,0.33,30,90,Ewr Hochfürstliche Durchlaucht,untertänigster Diener
-2,102,break,high,rubric+short_line,0.23,21,90,untertänigster Diener,v. Triebenfeld
-2,104,run,held,short_line+column,0.21,19,90,Wien den 2ten Mertz,1815
-2,105,break,held,short_line+column,0.04,4,90,1815,Herrn Geh. StaatsRath
-2,106,break,high,short_line+column,0.23,21,90,Herrn Geh. StaatsRath,Stägemann vorzulegen
-2,107,break,high,short_line+column,0.22,20,90,Stägemann vorzulegen,H[arden]b[er]g 14/3
-3,111,break,high,short_line+column,0.54,22,41,W[ien]. d. 17. März 15,An
-3,112,run,review,short_line,0.05,2,41,An,der H. Kriegsraths v. Triebenfeld
-3,114,break,high,short_line+column,0.2,8,41,Hochwolg,hie selbst
-3,115,break,high,short_line+column,0.24,10,41,hie selbst,No. 1915.
-3,116,break,high,short_line,0.22,9,41,No. 1915.,Ew. p. erwiedere ich auf die Vorstellung vom 2 dM
-3,125,run,review,short_line,0.51,21,41,Was den Rendanten der,"Frankfurtſchen Bank H[?] Leixner betrift, so ist"
-3,138,break,high,short_line,0.29,12,41,bekannt war.,W[ien]. d. 17. März [18]15.
-3,139,break,high,short_line,0.66,27,41,W[ien]. d. 17. März [18]15.,Ns. S. D.
-3,140,break,high,short_line,0.22,9,41,Ns. S. D.,St[ä]g[emann].
-3,141,break,high,short_line,0.34,14,41,St[ä]g[emann].,H[arden]b[er]g.
-4,145,break,high,by_paragraph,0,18,0,Monsieur le Baron!,En 1796 Sa Majesté le Roi de Prusse de glorieuse mémoire me conféra le
-4,146,break,high,by_paragraph,0,273,0,En 1796 Sa Majesté le Roi de Prusse de glorieuse mémoire me ,En 1807 quatorze semaines après la paix de Tilsit il plut au fisc polo
-4,147,break,high,by_paragraph,0,242,0,En 1807 quatorze semaines après la paix de Tilsit il plut au,Toutes mes démarches pour revendiquer mes droits sont restées sans auc
-4,148,break,high,by_paragraph,0,277,0,Toutes mes démarches pour revendiquer mes droits sont restée,Je me vois donc dans la nécessité de recourir aux bons offices de Votr
-4,149,break,high,by_paragraph,0,101,0,Je me vois donc dans la nécessité de recourir aux bons offic,Repondre qu’il faudra attendre le règlement définitif des affaires de 
-4,152,break,high,by_paragraph,0,365,0,par sa puissante intervention une indemnité convenable pour ,Monsieur de Prussimsky ayant avant sa fuite engagé ces terres pour une
-4,153,break,high,by_paragraph,0,411,0,Monsieur de Prussimsky ayant avant sa fuite engagé ces terre,"D'après une taxe faite de ces terres par la régence de Kalisz, leur va"
-4,156,break,high,by_paragraph,0,54,0,a ce qui porterait ma perte à la somme de 325400 écus.,L'intérêt que Votre Excellence a toujours daigné prendre à mes affaire
-4,157,break,high,by_paragraph,0,306,0,L'intérêt que Votre Excellence a toujours daigné prendre à m,"Agréez, Monsieur le Baron, les assurances de la plus haute considérati"
-4,158,break,high,by_paragraph,0,108,0,"Agréez, Monsieur le Baron, les assurances de la plus haute c",Monsieur le Baron
-4,159,break,high,by_paragraph,0,17,0,Monsieur le Baron,de Votre Excellence
-4,160,break,held,by_paragraph,0,19,0,de Votre Excellence,"Votre trés hûmble, et trés obeissant Serviteur,"
-4,161,break,high,by_paragraph,0,47,0,"Votre trés hûmble, et trés obeissant Serviteur,",Frederic Louis Pr. de Hohenlohe.
-4,162,break,held,by_paragraph,0,32,0,Frederic Louis Pr. de Hohenlohe.,Slawenziz le 12. Avril
-4,163,run,held,by_paragraph,0,22,0,Slawenziz le 12. Avril,1815.
-5,167,break,high,by_paragraph,0,18,0,Vienne le Mai 1815,A.S.A.S Msgr. le Prince
-5,168,break,high,by_paragraph,0,23,0,A.S.A.S Msgr. le Prince,Frederic Louis de Hohenlohe
-5,169,break,high,by_paragraph,0,27,0,Frederic Louis de Hohenlohe,à Slawenzitz
-5,170,break,high,by_paragraph,0,12,0,à Slawenzitz,S.E. Mons. le Baron de Stein m’a communiqué la lettre que Votre Altess
-5,171,break,high,by_paragraph,0,105,0,S.E. Mons. le Baron de Stein m’a communiqué la lettre que Vo,"Mon Prince,"
-5,172,break,high,by_paragraph,0,11,0,"Mon Prince,",Je connois la reclamation qu’elle forme sur les terres de Kaemen et de
-5,173,break,high,by_paragraph,0,424,0,Je connois la reclamation qu’elle forme sur les terres de Ka,"Je prie Votre Altesse S., d’agréer l’expression de ma haute considérat"
-5,174,break,high,by_paragraph,0,74,0,"Je prie Votre Altesse S., d’agréer l’expression de ma haute ",Vienne le Mai 1815
-6,178,break,high,short_line,0.51,24,47,Durchlauchtigster Fürst!,"Pohlens Schicksal ist nun entschieden, und die"
-6,189,break,high,short_line,0.43,20,47,gegeben werden soll.,der Höchsten Wahrscheinlichkeit nach müste ich mein de
-6,211,break,high,short_line,0.67,32,48,und der Entschädiget werden muß.,Euer Durchlaucht genehmigen die
-6,212,run,review,short_line,0.65,31,48,Euer Durchlaucht genehmigen die,Versicherung der hohen Verehrung mit welcher ich
-6,214,break,high,short_line,0.17,8,48,beharre.,Euer Durchlaucht
-6,215,break,held,short_line+column,0.33,16,48,Euer Durchlaucht,"ganz gehorſamer Diener,"
-6,216,run,review,short_line,0.48,23,48,"ganz gehorſamer Diener,",F[riedrich]. L[udwig]. F[ürst]. z[u]. Hohenlohe.
-6,218,run,held,short_line+column,0.29,14,48,Schlawenschitz,den 12 May 1815.
-6,221,break,held,short_line+column,0.42,20,48,W[ien]. d. 6 Juni 15,An
-6,222,break,high,short_line+column,0.04,2,48,An,des Herrn Fürsten zu Hohenlohe
-6,223,break,high,short_line+column,0.62,30,48,des Herrn Fürsten zu Hohenlohe,Durchl.
-6,224,break,high,short_line,0.15,7,48,Durchl.,zu Schlawentzitz
-6,225,break,high,short_line+column,0.33,16,48,zu Schlawentzitz,No. 3205.
-6,226,break,high,short_line,0.19,9,48,No. 3205.,Indem ich Ew. Durchl. den Empfang Ihres geneigtesten[?]
-6,248,break,high,short_line+column,0.48,23,48,Wien d 6ten Jun. [18]15,Ns. S. D.
-6,249,break,held,short_line,0.19,9,48,Ns. S. D.,An
-6,250,run,review,short_line,0.04,2,48,An,dringl.[?] p H. v. Zerboni di Sposetti
-6,252,break,high,short_line,0.46,22,48,Hochwohlgeb. in Posen.,Ew. Hochwohlg. übersende ich urschriftl. zwei Schreiben
-6,257,break,high,short_line+column,0.69,33,48,entzogenen Güter Kämen u Trąbczyn,geltend zu machen sucht.
-6,258,break,high,short_line,0.5,24,48,geltend zu machen sucht.,Da Ew Hochwohlg. mit der Lage dieser Sachen vollständig
-6,270,break,high,short_line+column,0.39,20,51,als möglich entgegen,W[ien]. den 6ten Jun [18]15
-6,271,break,high,short_line+column,0.53,27,51,W[ien]. den 6ten Jun [18]15,Ns. S. D.
-6,272,break,high,short_line,0.18,9,51,Ns. S. D.,Von Sr Durchlaucht in mundis vollzogen.
-7,276,run,review,short_line,0.68,23,34,Wien den __ten Mai 1815,An des pp. Herrn Fürsten zu Hohenlohe
-7,278,break,high,short_line+column,0.68,23,34,Durchlaucht und Liebden,auf
-7,279,break,high,short_line+column,0.09,3,34,auf,Schlawenschitz
-7,280,break,high,short_line+column,0.41,14,34,Schlawenschitz,Nr. 3132
-7,281,break,high,short_line+column,0.24,8,34,Nr. 3132,R. 28/5 nach Rthl 28/5.
-7,282,break,high,short_line,0.68,23,34,R. 28/5 nach Rthl 28/5.,"Ceſsat et vid. die anderweite,"
-7,313,break,high,short_line+column,0.19,7,36,Wien pp,N. Sr. Durchl
-7,314,break,high,short_line+column,0.36,13,36,N. Sr. Durchl,H[arden]b[er]g 21/5
-8,318,break,high,short_line,0.33,24,74,Durchlauchtigster Fürst!,"Ew Durchlaucht beehre ich mich, in ergebenster Beantwortung Dero sehr "
-8,333,break,high,short_line+column,0.2,15,74,Ew: Durchlaucht,Wien
-8,334,break,high,short_line+column,0.05,4,74,Wien,den __ten May 1815.
-8,335,break,high,short_line,0.26,19,74,den __ten May 1815.,An des Herrn Fürsten zu Hohenlohe Durchlaucht.
-9,339,run,held,by_paragraph,0,11,0,"Mon Prince,",Son Excellence Mr. le Baron de Stein m’a communiqué la lettre que Votr
-9,340,break,high,by_paragraph,0,540,0,Son Excellence Mr. le Baron de Stein m’a communiqué la lettr,J’ai l’honneur d’offrir à Votre Altesse l’expression de ma haute consi
-9,341,break,high,by_paragraph,0,79,0,J’ai l’honneur d’offrir à Votre Altesse l’expression de ma h,Vienne le Mai 1815.
-9,342,break,high,by_paragraph,0,19,0,Vienne le Mai 1815.,À Son Altesse
-9,343,run,held,by_paragraph,0,13,0,À Son Altesse,Monsieur le Prince Fréderic Louis de Hohenlohe à Slawenziz.
-10,347,break,high,short_line,0.67,29,43,Posen den 2ten November 1815.,Euer Durchlaucht haben mir mit dem Erlaß vom
-10,351,break,high,rubric,1.14,49,43,sters Freiherrn von Stein Excellenz vom 12ten May,d. J. mit dem Befehle zugefertiget: mich über
-10,355,break,high,short_line,0.65,28,43,nette zu machen sein würden.,der Fürst Hohenlohe erhielt von des höchstseeli¬
-10,363,break,high,short_line,0.37,16,43,anheim gefallen.,Die Güter Kolno und Kaemen hat der Fürst
-10,373,break,high,short_line,0.26,11,43,neigt sind.,Nachdem der Fürst Hohenlohe wegen die¬
-10,375,break,high,rubric,1.3,56,43,ser Entschädigung verschiedentlich theils mündlich durch,c. 3278 fr: Paris 18. Nov 1815.
-10,377,run,review,short_line,0.4,17,43,Herrn L. R. Balan,"Die Güter Kolno u. Kähmen, welche"
-10,395,break,high,short_line,0.6,26,43,kommt jetzt nur darauf an:,daß sich das Königl Ministerium der
-10,415,break,high,short_line,0.07,3,44,de.,In Rücksicht der Güter Kolno und Kaemen
-10,419,break,high,short_line,0.45,20,44,mer zu fordern habe.,"Die mir vorgelegten Berechnungen sind,"
-10,427,break,high,short_line,0.45,20,44,mehr zu fordern hat.,Bey dieser Lage der Sache dürfte das was
-10,437,run,review,short_line,0.5,17,34,"zu entschädigen,""",und es hiernächst Sr Durchlaucht selbst zu über¬
-10,439,break,high,short_line,0.18,6,34,laßen.,"das, wofür dieselben zu entschädigen,"
-10,448,break,high,short_line+column,0.56,19,34,Zerboni di Sposetti,Sr Durchlaucht
-10,449,run,review,short_line,0.41,14,34,Sr Durchlaucht,dem Königlich Preußischen Staats Canzler
-10,452,break,high,short_line+column,0.06,2,34,zu,Paris
-11,456,break,high,rubric+short_line,0.44,15,34,ad No. 2278. C.,"1. Committat dem, v. Schöler zu St. Petersburg"
-11,464,break,high,rubric+short_line,0.26,9,34,stützung.,2. Notificatus dem Fürsten v. Hohenlohe
-11,470,break,high,rubric+short_line,0.29,10,34,werden. H.,d. 20 Apr [18]16
-12,477,break,high,short_line+column,0.13,3,23,auf,Schlawenzitz.
-12,478,break,high,short_line,0.57,13,23,Schlawenzitz.,den 30. z. Post.
-12,479,break,high,salutation+short_line,0.7,16,23,den 30. z. Post.,Durchlauchtigster Fürst.
-12,483,run,review,short_line,0.61,14,23,Schreibens vom,6ten Juny v. J. in ganz ergebenster Beklag[?] zu eröff¬
-12,501,break,high,short_line,0.57,13,23,unterstützen.,Indem ich Ew. Durchlaucht
-12,512,run,review,short_line,0.57,13,23,bitte ich Sie,die Versicherung meiner
-12,516,break,high,short_line,0.35,8,23,N. S. D.,H[arden]b[er]g 28/4
-13,524,break,high,rubric+short_line,0.42,10,24,Hofe Herrn,v. Schoeler
-13,526,break,high,short_line+column,0.62,15,24,Hochwohlgeboren,zu St. Peters¬
-13,528,break,high,short_line,0.21,5,24,burg.,(Entschädigungs-Gesuch des
-13,532,break,high,short_line,0.67,16,24,den 30. z. Post.,2960.
-13,533,break,high,short_line,0.21,5,24,2960.,Der Fürſt Friedrich Ludwig
-13,552,break,high,rubric,1.04,25,24,vorigen Eigenthümers Frau,v. Miączyńska zurückge¬
-13,565,break,high,short_line,0.24,6,24,haben.,Da inzwischen einige dona¬
-13,569,run,review,short_line,0.69,17,24,"ist, so macht nun",ebenfalls der p Fürst von
-13,572,break,high,short_line,0.29,7,24,spruch.,Indem ich dann Ew. Hochwohlgeboren
-13,574,run,review,short_line,0.24,6,24,dessen,Wunsche mittheile er¬
-13,587,run,review,short_line,0.38,10,26,Berlin den,Ministerium der auswärtigen
-14,597,run,review,short_line,0.38,3,8,3/5,ist beigefügt cum actis
-15,604,run,review,short_line,0.52,15,29,Gnädigſter Herr,Mein verstorbenen Bruder der König. Preußen
-15,615,break,high,short_line+column,0.62,18,29,pr. d. 1. May 1816,Num. 4705.
-15,616,break,high,short_line,0.34,10,29,Num. 4705.,Am Bureau Journal zu löschen
-15,619,run,review,short_line,0.66,19,29,Dec: G. L. R. Balan,"appon. der Bericht, den der H. v. Zerboni über die"
-15,623,break,high,short_line+column,0.17,5,29,2 Mai,dem H. G[?] v Jordan
-15,624,break,high,short_line+column,0.69,20,29,dem H. G[?] v Jordan,vorzulegen.
-15,625,break,high,short_line,0.38,11,29,vorzulegen.,Szettlewek ist ein zu Trąbczyn gehörendes Gut. Nach dem Bericht des
-15,631,run,review,short_line,0.52,15,29,sondern dem auf,die Güter ingrossirten
-15,634,break,high,short_line,0.45,13,29,kommen müßen.,St[ä]g[e]m[ann]
-15,635,break,high,short_line+column,0.52,15,29,St[ä]g[e]m[ann],7 Mai 16
-15,662,break,high,short_line,0.17,6,35,halte.,Mit den größten Respect beharre ich
-15,664,break,held,short_line+column,0.43,15,35,Ew: Durchlaucht,unterthänigst
-15,665,break,high,short_line+column,0.37,13,35,unterthänigst,die verwitwete Oberstin
-15,666,break,high,short_line+column,0.66,23,35,die verwitwete Oberstin,von Brehmer.
-15,667,break,held,short_line,0.34,12,35,von Brehmer.,Sommerfeld
-15,668,run,held,rubric+short_line,0.29,10,35,Sommerfeld,d. 26ten April 1816.
-16,691,break,high,short_line+column,0.26,10,39,Zugewähren,B[erlin]. 15. Juny [18]16.
-16,692,break,high,short_line,0.67,26,39,B[erlin]. 15. Juny [18]16.,B[alan].
-16,693,break,high,rubric+short_line,0.21,8,39,B[alan].,2. dem Herrn von Schoeler zu St. Petersburg
-16,695,break,high,rubric,1.03,40,39,mit Bezug auf das Schreiben vom 29 April,d. J. zu eröfnen: daß da der Fürst von
-16,713,break,high,short_line,0.15,6,41,könne.,B[erlin]. 15 Juny [18]16.
-16,714,break,high,short_line,0.61,25,41,B[erlin]. 15 Juny [18]16.,B[alan].
-17,718,break,high,short_line,0.7,25,36,Berlin den 29. Juni 1816.,An
-17,719,run,review,short_line,0.06,2,36,An,Die Verw. Frau Obrist von Brehmer
-17,721,break,high,short_line,0.34,12,36,Hochwohlgeb.,v Sommerfeldt
-17,722,run,review,short_line,0.37,13,36,v Sommerfeldt,betr: die Entschädigung des Fürsten
-17,725,break,high,short_line,0.48,17,36,Hg. 3. July mund.,den 6ten Julius beydes zu Post
-17,727,break,high,short_line,0.23,8,36,N. 3997.,Die von Ewr Hochwohlgl. an den Herrn Staats¬
-17,750,break,high,short_line,0.39,14,36,bei verlangen.,Berlin d. 22 Juni 1816.
-17,751,break,held,short_line,0.65,23,36,Berlin d. 22 Juni 1816.,4277.
-17,752,break,high,short_line,0.14,5,36,4277.,An
-17,753,run,review,short_line,0.06,2,36,An,des Königl. General Major und Gesandten
-17,756,break,high,short_line+column,0.51,18,36,Schöler Hochwohlgl,zu Petersburg
-17,757,break,high,short_line+column,0.37,13,36,zu Petersburg,Hg. 3t mund.
-17,758,break,high,short_line,0.34,12,36,Hg. 3t mund.,Mit Bezug auf mein Schreiben vom
-17,786,break,high,short_line,0.2,7,35,können.,Berlin d. 22 Juni 1816.
-17,787,break,high,short_line,0.66,23,35,Berlin d. 22 Juni 1816.,M. d. a. A. 3te S.
-17,788,break,high,short_line,0.51,18,35,M. d. a. A. 3te S.,Hoffm[ann].
-17,789,break,high,short_line,0.31,11,35,Hoffm[ann].,B[alan].
-17,790,break,high,short_line,0.23,8,35,B[alan].,17 Jul
-18,810,break,high,rubric,1.84,46,25,"mit Zuversicht die ganz gehorsamste Bitte, daß",E. Hohes Ministerium geruhen werden sich wegen
-18,815,break,high,rubric+short_line,0.44,11,25,von Brehmer,H. L. R. Balan
-18,818,break,high,short_line+column,0.16,4,25,1816,Bittsteller
-18,819,break,high,short_line+column,0.44,11,25,Bittsteller,ist mit dem
-18,820,break,high,short_line+column,0.44,11,25,ist mit dem,was an die
-18,821,break,high,short_line+column,0.4,10,25,was an die,konigl Gesandt¬
-18,823,break,high,short_line+column,0.48,12,25,schaft unter,den 22 Juny
-18,824,break,high,short_line+column,0.44,11,25,den 22 Juny,erlassen worden
-18,825,break,high,short_line+column,0.6,15,25,erlassen worden,bekannt zu
-18,826,break,high,short_line+column,0.4,10,25,bekannt zu,"machen, und"
-18,827,break,high,short_line+column,0.44,11,25,"machen, und",der zu röhen
-18,828,break,high,short_line+column,0.48,12,25,der zu röhen,dass nach
-18,829,break,high,short_line+column,0.36,9,25,dass nach,Lage der
-18,830,break,high,short_line+column,0.32,8,25,Lage der,Umstände
-18,831,break,high,short_line+column,0.32,8,25,Umstände,ein Mehres
-18,832,break,high,short_line+column,0.4,10,25,ein Mehres,nichts geschehen
-18,833,break,high,short_line+column,0.64,16,25,nichts geschehen,könne
-18,834,run,review,short_line,0.2,5,25,könne,B[erlin]. 3 Aug [18]16. B[alan].
-19,840,break,high,short_line+column,0.29,10,35,Hochwohlgl,in
-19,841,break,high,short_line+column,0.06,2,35,in,Sommerfeld
-19,842,break,high,short_line+column,0.29,10,35,Sommerfeld,den 13. zu Post.
-19,843,break,high,short_line,0.46,16,35,den 13. zu Post.,N 6360
-19,844,run,review,short_line,0.17,6,35,N 6360,Schon durch Ewr Hochw. Zuschrift vom 26
-19,869,break,high,short_line+column,0.17,6,35,Berlin,M. d. a. A. 3te S.
-19,870,break,high,short_line,0.51,18,35,M. d. a. A. 3te S.,Hoffm[ann] 12/8.
-19,871,break,high,short_line,0.46,16,35,Hoffm[ann] 12/8.,B[alan].
-20,884,run,review,short_line,0.33,15,45,Fr. von Schöler,An Eine Hochlöbliche 3te Section des Königlichen
-20,887,break,high,rubric+short_line,0.29,13,45,H L. R. Balan,c. a.
-20,889,break,high,short_line,0.64,29,45,No 9882. B. pr. 8. Dec: 1816.,Dem H. Fürst zu Hohenlohe
-20,890,break,high,short_line+column,0.56,25,45,Dem H. Fürst zu Hohenlohe,Abschrift des Anlage
-20,891,break,high,short_line+column,0.44,20,45,Abschrift des Anlage,B[erlin] 9/12 [18]16
-21,897,break,high,short_line,0.22,7,32,Durchl.,auf Schlawenzitz
-21,898,run,review,short_line,0.5,16,32,auf Schlawenzitz,den 24ten c. alleg: Spost.
-21,900,break,high,short_line,0.31,10,32,N 9882. B.,"Indem ich mich beehre, E. Durchl. in"
-21,914,break,high,short_line,0.69,22,32,Erfolg herbeizuführen.,M. d. a. A. 3te S.
-21,915,break,high,short_line,0.56,18,32,M. d. a. A. 3te S.,H[arden]b[er]g 21/12 B[alan].
-22,919,break,high,by_paragraph,0,20,0,à Mr. Ancillon p. p.,Son Altesse Royale Monseigneur le Duc Eugène de Wurtemberg a fait reco
-22,920,break,high,by_paragraph,0,645,0,Son Altesse Royale Monseigneur le Duc Eugène de Wurtemberg a,Le Prince du Hohenlohe a reçu en 1796 à titre du donation une partie d
-22,921,break,high,by_paragraph,0,348,0,Le Prince du Hohenlohe a reçu en 1796 à titre du donation un,Balan
-22,922,break,high,by_paragraph,0,5,0,Balan,"No. 716, 5. Febr: 1820."
-22,925,break,high,by_paragraph,0,41,0,aux successeurs de l’ancien propriétaire.,Aujourd’hui les héritiers du Prince de Hohenlohe réclament à ce titre 
-22,926,break,high,by_paragraph,0,395,0,Aujourd’hui les héritiers du Prince de Hohenlohe réclament à,Cette affaire a déjà dans le courant de l’année 1816 fait l’objet des 
-22,927,break,high,by_paragraph,0,353,0,Cette affaire a déjà dans le courant de l’année 1816 fait l’,"Aux motifs, qui s’y trouvent indiqués, il y a à ajouter que le fait al"
-22,930,break,high,by_paragraph,0,67,0,du Roi à l’appui des réclamations de Madame la Comtesse Miac,"Malgré que cette question fut ainsi depuis longtemps décidée, le Minis"
-22,931,break,high,by_paragraph,0,417,0,Malgré que cette question fut ainsi depuis longtemps décidée,"Le Comte Ernest d’Hue de Bethusy, possédant des propriétés dans le Roy"
-22,932,break,high,by_paragraph,0,266,0,"Le Comte Ernest d’Hue de Bethusy, possédant des propriétés d",Cette demande a été soumise par ordre de l’Empereur à l'examen du Gouv
-22,935,break,high,by_paragraph,0,330,0,"de l’article 18. du traité de Vienne, ne concernent que les ",Tels sont les résultats qu’a fourni au Ministère Impérial un examen sc
-22,936,break,high,by_paragraph,0,107,0,Tels sont les résultats qu’a fourni au Ministère Impérial un,"L’Empereur a regretté de ne pas se trouver à même, vu les considératio"
-22,937,break,high,by_paragraph,0,171,0,"L’Empereur a regretté de ne pas se trouver à même, vu les co",Le Soussigné reclame les bons offices du Ministère du Roi pour faire c
-22,938,break,high,by_paragraph,0,184,0,Le Soussigné reclame les bons offices du Ministère du Roi po,"Il saisit cette occasion pour renouveler à Monsieur Ancillon, Conseill"
-22,939,break,high,by_paragraph,0,155,0,Il saisit cette occasion pour renouveler à Monsieur Ancillon,Berlin a 31. Janvier 1820.
-22,940,break,high,by_paragraph,0,26,0,Berlin a 31. Janvier 1820.,Alopeus
-22,943,break,high,by_paragraph,0,62,0,Copie d’un rapport du Prince Zajączek à Sa Majesté l’Empereu,sub No. 2432. Varsovie 23. Mai/4. Juin 1819.
-22,944,break,high,by_paragraph,0,44,0,sub No. 2432. Varsovie 23. Mai/4. Juin 1819.,"Sire, Le Ministre Secrétaire d’Etat par son office du 1/13. Avril dern"
-22,945,break,high,by_paragraph,0,553,0,"Sire, Le Ministre Secrétaire d’Etat par son office du 1/13. ",Le Comte Bethusy possède des terres dans le Royaume de Pologne et dans
-22,948,break,high,by_paragraph,0,218,0,lieu en vertu de ce même Traité et notamment les bienfaits s,Il s’ensuit par conséquent que les stipulations du Traité mentionné ne
-22,949,break,high,by_paragraph,0,144,0,Il s’ensuit par conséquent que les stipulations du Traité me,"D’ailleurs, en réclamant les avantages accordés aux propriétaires mixt"
-23,953,break,high,short_line,0.68,23,34,Berlin d. 13. Mai 1820.,An des Kgl. Geh. Staats Ministers und Ministers
-23,956,break,high,short_line,0.18,6,34,716 B.,Die Erben des zu Schlawenzitz in Schlesien
-23,1000,break,high,short_line,0.65,20,31,vinzen gelegen sind.,"Da, wenn die k. rußische Regierung nicht"
-23,1017,break,high,short_line+column,0.13,4,31,Blin,In Alu[?]s.
-23,1018,break,high,short_line,0.35,11,31,In Alu[?]s.,"Hoffm[ann], Bal[an] 12/5"
-24,1036,break,high,short_line,0.4,29,72,Einspruch gemacht seyn würde.,Ein König. Hochlöbliches Ministerium der auswärtigen Angelegenheiten
-24,1039,break,high,short_line+column,0.36,26,72,"Berlin, den 19ten May 1820",Schuckmann
-24,1040,break,high,short_line+column,0.14,10,72,Schuckmann,An
-24,1041,break,high,short_line+column,0.03,2,72,An,Ein Königl. Hochlöbliches Ministerium der
-24,1042,break,high,short_line+column,0.57,41,72,Ein Königl. Hochlöbliches Ministerium der,auswärtigen Angelegenheiten
-24,1043,break,high,short_line+column,0.38,27,72,auswärtigen Angelegenheiten,R[...] Balan
-24,1044,break,high,rubric+short_line,0.17,12,72,R[...] Balan,C. A.
-24,1046,break,high,short_line,0.42,30,72,Nr. 3053. B. pr. 28. May 1820.,Ad acta
-24,1047,break,high,short_line+column,0.1,7,72,Ad acta,Hoffm[ann] 30/5
-24,1048,break,high,short_line+column,0.21,15,72,Hoffm[ann] 30/5,B[erlin]. 29/5 [18]20
-2,103,break,held,hand,0,0,0,v. Triebenfeld,Wien den 2ten Mertz
-6,217,break,held,hand,0,0,0,F[riedrich]. L[udwig]. F[ürst]. z[u]. Hohenlohe.,Schlawenschitz
+1,23,break,held,short_line,0.5,13,26,v Triebenfeld,Wien den 25ten Octobr.
+1,25,run,held,short_line,0.19,5,26,1814.,An des Gen. Geh. St. R. Stägemann hochw.
+1,28,break,high,rubric+short_line,0.23,6,26,Küster,C. 558. pr: 31. Dec. 1814.
+1,30,break,held,short_line,0.35,9,26,Warschau.,No. 569
+1,31,break,high,short_line+column,0.27,7,26,No. 569,J 23/11.
+1,32,break,high,short_line,0.31,8,26,J 23/11.,Z. 23/11.
+1,33,break,high,short_line,0.35,9,26,Z. 23/11.,abgez 25/11.
+1,34,break,high,short_line,0.46,12,26,abgez 25/11.,Wien d. 25 Nov [18]14
+1,36,break,high,rubric+short_line,0.08,2,26,An,d. H[err]. K[riegs]. u. F[orst]. R[ath]. v. Triebenfeld Hochwol.
+1,38,run,review,short_line,0.35,9,26,hieselbst,In p. benachrichtige ich auf Ihr Gesuch vom 25 v M. daß die Angelegenh
+1,44,break,high,short_line,0.5,13,26,W. d. Nov 14.,St[ä]g[emann].
+1,45,break,high,short_line,0.54,14,26,St[ä]g[emann].,H[arden]b[er]g.
+1,48,run,review,short_line,0.16,9,57,Abschrift,Die Ansprüche des Herrn Fürsten von Hohenlohe auf die ihm im Jahre 179
+1,57,break,high,short_line,0.44,25,57,Paris den 14ten May 1814.,Hardenberg
+1,58,break,high,short_line+column,0.18,10,57,Hardenberg,An
+1,59,break,high,short_line+column,0.04,2,57,An,den Königlichen Kriegesrath
+1,60,break,high,short_line+column,0.47,27,57,den Königlichen Kriegesrath,Herrn von Triebenfeld
+1,61,break,high,short_line+column,0.37,21,57,Herrn von Triebenfeld,Hochwohlgeborn
+1,62,break,high,short_line+column,0.25,14,57,Hochwohlgeborn,hier.
+2,66,break,high,short_line+column,0.26,23,89,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
+2,67,break,high,short_line,0.29,26,89,Gnädigster Fürst und Herr!,Des Höchstseeligen Königes von Preußen Majestät verliehen in Jahr 1796
+2,73,break,high,short_line,0.72,64,89,"confissirt, und dem Herrn Fürsten zu Hohenlohe verliehen wur","Der Fürst besaß diese Güter, außer Brzyze, welches die Tochter des Pru"
+2,77,break,high,short_line,0.63,56,89,"Güter, welche der p Leixner auch 3 Jahr ungestört besaß.","Erst 1807, und zwar 14 Wochen nach den Tillsitter Frieden, fiel es der"
+2,97,run,review,short_line,0.63,56,89,"genommen hat, Geruhen Allerhöchst dieselben zu befehlen,","daß dem p. Leixner Kulm und Kaemen wieder gegeben wird, um die Königl."
+2,102,break,high,short_line,0.72,64,89,"36500 rttlr betragen, von derselben zurück gegeben werden mü",Ewr Hochfürstliche Durchlaucht beglücken durch die Gewährung dieser ge
+2,104,break,high,short_line,0.7,62,89,"Menschen, und die Königliche Bank erhält auch ihr Geld zurüc",In tiefster Ehrfurcht ersterbe
+2,105,break,high,short_line+column,0.34,30,89,In tiefster Ehrfurcht ersterbe,Ewr Hochfürstliche Durchlaucht
+2,106,break,held,short_line+column,0.34,30,89,Ewr Hochfürstliche Durchlaucht,untertänigster Diener
+2,107,break,high,rubric+short_line,0.24,21,89,untertänigster Diener,v. Triebenfeld
+2,109,run,held,short_line+column,0.21,19,89,Wien den 2ten Mertz,1815
+2,110,break,held,short_line+column,0.04,4,89,1815,Herrn Geh. StaatsRath
+2,111,break,high,short_line+column,0.24,21,89,Herrn Geh. StaatsRath,Stägemann vorzulegen
+2,112,break,high,short_line+column,0.22,20,89,Stägemann vorzulegen,H[arden]b[er]g 14/3
+2,113,break,high,rubric+short_line,0.21,19,89,H[arden]b[er]g 14/3,C. 605. pr: 10. März 1815.
+3,117,break,high,short_line+column,0.55,22,40,W[ien]. d. 17. März 15,An
+3,118,run,review,short_line,0.05,2,40,An,der H. Kriegsraths v. Triebenfeld
+3,120,break,high,short_line+column,0.2,8,40,Hochwolg,hie selbst
+3,121,break,high,short_line+column,0.25,10,40,hie selbst,No. 1915.
+3,122,break,high,rubric+short_line,0.23,9,40,No. 1915.,C. 605.
+3,123,break,high,rubric,0.17,7,40,C. 605.,C. 16/3.
+3,125,break,high,short_line,0.35,14,40,Mund.[?] 16/3.,17/3. ind.
+3,126,break,high,short_line,0.25,10,40,17/3. ind.,Ew. p. erwiedere ich auf die Vorstellung vom 2 dM
+3,135,run,review,short_line,0.53,21,40,Was den Rendanten der,"Frankfurtſchen Bank H[?] Leixner betrift, so ist"
+3,148,break,high,short_line,0.3,12,40,bekannt war.,W[ien]. d. 17. März [18]15.
+3,149,break,high,short_line,0.68,27,40,W[ien]. d. 17. März [18]15.,Ns. S. D.
+3,150,break,high,short_line,0.23,9,40,Ns. S. D.,St[ä]g[emann].
+3,151,break,high,short_line,0.35,14,40,St[ä]g[emann].,H[arden]b[er]g.
+4,155,break,high,by_paragraph,0,18,0,Monsieur le Baron!,En 1796 Sa Majesté le Roi de Prusse de glorieuse mémoire me conféra le
+4,156,break,high,by_paragraph,0,273,0,En 1796 Sa Majesté le Roi de Prusse de glorieuse mémoire me ,En 1807 quatorze semaines après la paix de Tilsit il plut au fisc polo
+4,157,break,high,by_paragraph,0,242,0,En 1807 quatorze semaines après la paix de Tilsit il plut au,Toutes mes démarches pour revendiquer mes droits sont restées sans auc
+4,158,break,high,by_paragraph,0,277,0,Toutes mes démarches pour revendiquer mes droits sont restée,Je me vois donc dans la nécessité de recourir aux bons offices de Votr
+4,159,break,high,by_paragraph,0,101,0,Je me vois donc dans la nécessité de recourir aux bons offic,Repondre qu’il faudra attendre le règlement définitif des affaires de 
+4,160,break,high,by_paragraph,0,206,0,Repondre qu’il faudra attendre le règlement définitif des af,C. 1094. pr: 23. April 1815.
+4,161,break,high,by_paragraph,0,28,0,C. 1094. pr: 23. April 1815.,Vom Minister Stein erhalten.
+4,162,break,high,by_paragraph,0,28,0,Vom Minister Stein erhalten.,Hg. 28/4.
+4,165,break,high,by_paragraph,0,365,0,par sa puissante intervention une indemnité convenable pour ,Monsieur de Prussimsky ayant avant sa fuite engagé ces terres pour une
+4,166,break,high,by_paragraph,0,411,0,Monsieur de Prussimsky ayant avant sa fuite engagé ces terre,"D'après une taxe faite de ces terres par la régence de Kalisz, leur va"
+4,169,break,high,by_paragraph,0,54,0,a ce qui porterait ma perte à la somme de 325400 écus.,L'intérêt que Votre Excellence a toujours daigné prendre à mes affaire
+4,170,break,high,by_paragraph,0,306,0,L'intérêt que Votre Excellence a toujours daigné prendre à m,"Agréez, Monsieur le Baron, les assurances de la plus haute considérati"
+4,171,break,high,by_paragraph,0,108,0,"Agréez, Monsieur le Baron, les assurances de la plus haute c",Monsieur le Baron
+4,172,break,high,by_paragraph,0,17,0,Monsieur le Baron,de Votre Excellence
+4,173,break,held,by_paragraph,0,19,0,de Votre Excellence,"Votre trés hûmble, et trés obeissant Serviteur,"
+4,174,break,high,by_paragraph,0,47,0,"Votre trés hûmble, et trés obeissant Serviteur,",Frederic Louis Pr. de Hohenlohe.
+4,175,break,held,by_paragraph,0,32,0,Frederic Louis Pr. de Hohenlohe.,Slawenziz le 12. Avril
+4,176,run,held,by_paragraph,0,22,0,Slawenziz le 12. Avril,1815.
+5,180,break,high,by_paragraph,0,18,0,Vienne le Mai 1815,A.S.A.S Msgr. le Prince
+5,181,break,high,by_paragraph,0,23,0,A.S.A.S Msgr. le Prince,Frederic Louis de Hohenlohe
+5,182,break,high,by_paragraph,0,27,0,Frederic Louis de Hohenlohe,à Slawenzitz
+5,183,break,high,by_paragraph,0,12,0,à Slawenzitz,Ad 1094. C.
+5,184,break,high,by_paragraph,0,11,0,Ad 1094. C.,S.E. Mons. le Baron de Stein m’a communiqué la lettre que Votre Altess
+5,185,break,high,by_paragraph,0,105,0,S.E. Mons. le Baron de Stein m’a communiqué la lettre que Vo,N. 2666.
+5,186,break,high,by_paragraph,0,8,0,N. 2666.,Z. 30/4.
+5,187,break,high,by_paragraph,0,8,0,Z. 30/4.,J. 30/4.
+5,188,break,high,by_paragraph,0,8,0,J. 30/4.,Cesar.
+5,189,break,high,by_paragraph,0,6,0,Cesar.,"Mon Prince,"
+5,190,break,high,by_paragraph,0,11,0,"Mon Prince,",Je connois la reclamation qu’elle forme sur les terres de Kaemen et de
+5,191,break,high,by_paragraph,0,424,0,Je connois la reclamation qu’elle forme sur les terres de Ka,"Je prie Votre Altesse S., d’agréer l’expression de ma haute considérat"
+5,192,break,high,by_paragraph,0,74,0,"Je prie Votre Altesse S., d’agréer l’expression de ma haute ",Vienne le Mai 1815
+5,193,break,high,by_paragraph,0,18,0,Vienne le Mai 1815,Hg. 30/4.
+6,197,break,high,short_line,0.51,24,47,Durchlauchtigster Fürst!,"Pohlens Schicksal ist nun entschieden, und die"
+6,208,break,high,short_line,0.43,20,47,gegeben werden soll.,der Höchsten Wahrscheinlichkeit nach müste ich mein de
+6,230,break,high,short_line,0.67,32,48,und der Entschädiget werden muß.,Euer Durchlaucht genehmigen die
+6,231,run,review,short_line,0.65,31,48,Euer Durchlaucht genehmigen die,Versicherung der hohen Verehrung mit welcher ich
+6,233,break,high,short_line,0.17,8,48,beharre.,Euer Durchlaucht
+6,234,break,held,short_line+column,0.33,16,48,Euer Durchlaucht,"ganz gehorſamer Diener,"
+6,235,run,review,short_line,0.48,23,48,"ganz gehorſamer Diener,",F[riedrich]. L[udwig]. F[ürst]. z[u]. Hohenlohe.
+6,237,run,held,short_line+column,0.29,14,48,Schlawenschitz,den 12 May 1815.
+6,240,break,held,short_line+column,0.44,20,45,W[ien]. d. 6 Juni 15,An
+6,241,break,high,short_line+column,0.04,2,45,An,des Herrn Fürsten zu Hohenlohe
+6,242,break,high,short_line+column,0.67,30,45,des Herrn Fürsten zu Hohenlohe,Durchl.
+6,243,break,high,short_line,0.16,7,45,Durchl.,zu Schlawentzitz
+6,244,break,high,rubric+short_line,0.36,16,45,zu Schlawentzitz,C. 1527.
+6,246,break,high,short_line,0.2,9,45,No. 3205.,Z. 4/6.
+6,247,break,high,short_line,0.16,7,45,Z. 4/6.,J. 4/6.
+6,248,break,high,short_line,0.16,7,45,J. 4/6.,abgez. 7/6.
+6,249,break,high,short_line,0.24,11,45,abgez. 7/6.,Indem ich Ew. Durchl. den Empfang Ihres geneigtesten[?]
+6,271,break,high,short_line+column,0.51,23,45,Wien d 6ten Jun. [18]15,Ns. S. D.
+6,272,break,held,short_line,0.2,9,45,Ns. S. D.,An
+6,273,run,review,short_line,0.04,2,45,An,dringl.[?] p H. v. Zerboni di Sposetti
+6,275,break,high,short_line,0.49,22,45,Hochwohlgeb. in Posen.,mund.
+6,276,break,high,short_line,0.11,5,45,mund.,abg. 15/6 c. alt.
+6,277,break,high,short_line,0.38,17,45,abg. 15/6 c. alt.,1094. u 1527.
+6,278,break,high,short_line,0.29,13,45,1094. u 1527.,Ew. Hochwohlg. übersende ich urschriftl. zwei Schreiben
+6,284,break,high,short_line,0.53,24,45,geltend zu machen sucht.,Da Ew Hochwohlg. mit der Lage dieser Sachen vollständig
+6,296,break,high,short_line+column,0.39,20,51,als möglich entgegen,W[ien]. den 6ten Jun [18]15
+6,297,break,high,short_line+column,0.53,27,51,W[ien]. den 6ten Jun [18]15,Ns. S. D.
+6,298,break,high,short_line,0.18,9,51,Ns. S. D.,Von Sr Durchlaucht in mundis vollzogen.
+7,302,run,review,short_line,0.68,23,34,Wien den __ten Mai 1815,An des pp. Herrn Fürsten zu Hohenlohe
+7,304,break,high,short_line+column,0.68,23,34,Durchlaucht und Liebden,auf
+7,305,break,high,short_line+column,0.09,3,34,auf,Schlawenschitz
+7,306,break,high,rubric+short_line,0.41,14,34,Schlawenschitz,C. 1527.
+7,308,break,high,short_line+column,0.24,8,34,Nr. 3132,R. 28/5 nach Rthl 28/5.
+7,309,break,high,short_line,0.68,23,34,R. 28/5 nach Rthl 28/5.,"Ceſsat et vid. die anderweite,"
+7,340,break,high,short_line+column,0.19,7,36,Wien pp,N. Sr. Durchl
+7,341,break,high,short_line+column,0.36,13,36,N. Sr. Durchl,H[arden]b[er]g 21/5
+8,345,break,high,short_line,0.33,24,72,Durchlauchtigster Fürst!,cessat.
+8,346,break,high,short_line,0.1,7,72,cessat.,St.
+8,347,break,high,short_line,0.04,3,72,St.,"Ew Durchlaucht beehre ich mich, in ergebenster Beantwortung Dero sehr "
+8,362,break,high,short_line+column,0.21,15,72,Ew: Durchlaucht,Wien
+8,363,break,high,short_line+column,0.06,4,72,Wien,den __ten May 1815.
+8,364,break,high,short_line,0.26,19,72,den __ten May 1815.,An des Herrn Fürsten zu Hohenlohe Durchlaucht.
+9,368,break,high,by_paragraph,0,11,0,"Mon Prince,",cessat.
+9,369,break,high,by_paragraph,0,7,0,cessat.,St.
+9,370,run,held,by_paragraph,0,3,0,St.,Son Excellence Mr. le Baron de Stein m’a communiqué la lettre que Votr
+9,371,break,high,by_paragraph,0,540,0,Son Excellence Mr. le Baron de Stein m’a communiqué la lettr,J’ai l’honneur d’offrir à Votre Altesse l’expression de ma haute consi
+9,372,break,high,by_paragraph,0,79,0,J’ai l’honneur d’offrir à Votre Altesse l’expression de ma h,Vienne le Mai 1815.
+9,373,break,high,by_paragraph,0,19,0,Vienne le Mai 1815.,À Son Altesse
+9,374,run,held,by_paragraph,0,13,0,À Son Altesse,Monsieur le Prince Fréderic Louis de Hohenlohe à Slawenziz.
+10,378,break,high,short_line,0.67,29,43,Posen den 2ten November 1815.,Euer Durchlaucht haben mir mit dem Erlaß vom
+10,382,break,high,rubric,1.14,49,43,sters Freiherrn von Stein Excellenz vom 12ten May,d. J. mit dem Befehle zugefertiget: mich über
+10,386,break,high,short_line,0.65,28,43,nette zu machen sein würden.,der Fürst Hohenlohe erhielt von des höchstseeli¬
+10,394,break,high,short_line,0.37,16,43,anheim gefallen.,Die Güter Kolno und Kaemen hat der Fürst
+10,404,break,high,short_line,0.26,11,43,neigt sind.,Nachdem der Fürst Hohenlohe wegen die¬
+10,406,break,high,rubric,1.3,56,43,ser Entschädigung verschiedentlich theils mündlich durch,c. 3278 fr: Paris 18. Nov 1815.
+10,408,run,review,short_line,0.4,17,43,Herrn L. R. Balan,"Die Güter Kolno u. Kähmen, welche"
+10,426,break,high,short_line,0.6,26,43,kommt jetzt nur darauf an:,daß sich das Königl Ministerium der
+10,446,break,high,short_line,0.07,3,44,de.,In Rücksicht der Güter Kolno und Kaemen
+10,450,break,high,short_line,0.45,20,44,mer zu fordern habe.,"Die mir vorgelegten Berechnungen sind,"
+10,458,break,high,short_line,0.45,20,44,mehr zu fordern hat.,Bey dieser Lage der Sache dürfte das was
+10,468,run,review,short_line,0.5,17,34,"zu entschädigen,""",und es hiernächst Sr Durchlaucht selbst zu über¬
+10,470,break,high,short_line,0.18,6,34,laßen.,"das, wofür dieselben zu entschädigen,"
+10,479,break,high,short_line+column,0.56,19,34,Zerboni di Sposetti,Sr Durchlaucht
+10,480,run,review,short_line,0.41,14,34,Sr Durchlaucht,dem Königlich Preußischen Staats Canzler
+10,483,break,high,short_line+column,0.06,2,34,zu,Paris
+11,487,break,high,rubric+short_line,0.44,15,34,ad No. 2278. C.,"1. Committat dem, v. Schöler zu St. Petersburg"
+11,495,break,high,rubric+short_line,0.26,9,34,stützung.,2. Notificatus dem Fürsten v. Hohenlohe
+11,501,break,high,rubric+short_line,0.29,10,34,werden. H.,d. 20 Apr [18]16
+12,508,break,high,short_line+column,0.13,3,23,auf,Schlawenzitz.
+12,509,break,high,short_line,0.57,13,23,Schlawenzitz.,md.
+12,510,break,high,short_line,0.13,3,23,md.,den 30. z. Post.
+12,511,break,high,short_line,0.7,16,23,den 30. z. Post.,2961.
+12,512,break,high,salutation+short_line,0.22,5,23,2961.,Durchlauchtigster Fürst.
+12,516,run,review,short_line,0.61,14,23,Schreibens vom,6ten Juny v. J. in ganz ergebenster Beklag[?] zu eröff¬
+12,534,break,high,short_line,0.57,13,23,unterstützen.,Indem ich Ew. Durchlaucht
+12,545,run,review,short_line,0.57,13,23,bitte ich Sie,die Versicherung meiner
+12,549,break,high,short_line,0.35,8,23,N. S. D.,H[arden]b[er]g 28/4
+13,557,break,high,rubric+short_line,0.42,10,24,Hofe Herrn,v. Schoeler
+13,559,break,high,short_line+column,0.62,15,24,Hochwohlgeboren,zu St. Peters¬
+13,561,break,high,short_line,0.21,5,24,burg.,(Entschädigungs-Gesuch des
+13,565,break,high,short_line,0.67,16,24,den 30. z. Post.,2960.
+13,566,break,high,short_line,0.21,5,24,2960.,Der Fürſt Friedrich Ludwig
+13,585,break,high,rubric,1.04,25,24,vorigen Eigenthümers Frau,v. Miączyńska zurückge¬
+13,598,break,high,short_line,0.24,6,24,haben.,Da inzwischen einige dona¬
+13,602,run,review,short_line,0.69,17,24,"ist, so macht nun",ebenfalls der p Fürst von
+13,605,break,high,short_line,0.29,7,24,spruch.,Indem ich dann Ew. Hochwohlgeboren
+13,607,run,review,short_line,0.24,6,24,dessen,Wunsche mittheile er¬
+13,620,run,review,short_line,0.38,10,26,Berlin den,Ministerium der auswärtigen
+14,630,run,review,short_line,0.38,3,8,3/5,ist beigefügt cum actis
+15,637,run,review,short_line,0.53,15,28,Gnädigſter Herr,Mein verstorbenen Bruder der König. Preußen
+15,646,break,high,rubric,1.47,42,28,"und verpflichtet sich, ihn auf eine andere",c. a.
+15,649,break,high,short_line+column,0.63,18,28,pr. d. 1. May 1816,Num. 4705.
+15,650,break,high,short_line,0.35,10,28,Num. 4705.,Am Bureau Journal zu löschen
+15,653,run,review,short_line,0.67,19,28,Dec: G. L. R. Balan,"appon. der Bericht, den der H. v. Zerboni über die"
+15,657,break,high,short_line+column,0.18,5,28,2 Mai,dem H. G[?] v Jordan
+15,658,break,high,short_line+column,0.7,20,28,dem H. G[?] v Jordan,vorzulegen.
+15,659,break,high,short_line,0.39,11,28,vorzulegen.,Szettlewek ist ein zu Trąbczyn gehörendes Gut. Nach dem Bericht des
+15,665,run,review,short_line,0.53,15,28,sondern dem auf,die Güter ingrossirten
+15,668,break,high,short_line,0.46,13,28,kommen müßen.,St[ä]g[e]m[ann]
+15,669,break,high,short_line+column,0.53,15,28,St[ä]g[e]m[ann],7 Mai 16
+15,696,break,high,short_line,0.17,6,35,halte.,Mit den größten Respect beharre ich
+15,698,break,held,short_line+column,0.43,15,35,Ew: Durchlaucht,unterthänigst
+15,699,break,high,short_line+column,0.37,13,35,unterthänigst,die verwitwete Oberstin
+15,700,break,high,short_line+column,0.66,23,35,die verwitwete Oberstin,von Brehmer.
+15,701,break,held,short_line,0.34,12,35,von Brehmer.,Sommerfeld
+15,702,run,held,rubric+short_line,0.29,10,35,Sommerfeld,d. 26ten April 1816.
+16,706,break,high,short_line,0.36,15,42,ad Nro 3997. B.,Der verwittweten Obristen von Brehmer zur Resolution:
+16,726,break,high,short_line+column,0.26,10,39,Zugewähren,B[erlin]. 15. Juny [18]16.
+16,727,break,high,short_line,0.67,26,39,B[erlin]. 15. Juny [18]16.,B[alan].
+16,728,break,high,rubric+short_line,0.21,8,39,B[alan].,2. dem Herrn von Schoeler zu St. Petersburg
+16,730,break,high,rubric,1.03,40,39,mit Bezug auf das Schreiben vom 29 April,d. J. zu eröfnen: daß da der Fürst von
+16,748,break,high,short_line,0.15,6,41,könne.,B[erlin]. 15 Juny [18]16.
+16,749,break,high,short_line,0.61,25,41,B[erlin]. 15 Juny [18]16.,B[alan].
+17,753,break,high,short_line,0.7,25,36,Berlin den 29. Juni 1816.,An
+17,754,run,review,short_line,0.06,2,36,An,Die Verw. Frau Obrist von Brehmer
+17,756,break,high,short_line,0.34,12,36,Hochwohlgeb.,v Sommerfeldt
+17,757,run,review,short_line,0.37,13,36,v Sommerfeldt,betr: die Entschädigung des Fürsten
+17,760,break,high,short_line,0.48,17,36,Hg. 3. July mund.,den 6ten Julius beydes zu Post
+17,762,break,high,short_line,0.23,8,36,N. 3997.,Die von Ewr Hochwohlgl. an den Herrn Staats¬
+17,785,break,high,short_line,0.39,14,36,bei verlangen.,Berlin d. 22 Juni 1816.
+17,786,break,held,short_line,0.65,23,36,Berlin d. 22 Juni 1816.,4277.
+17,787,break,high,short_line,0.14,5,36,4277.,An
+17,788,run,review,short_line,0.06,2,36,An,des Königl. General Major und Gesandten
+17,791,break,high,short_line+column,0.51,18,36,Schöler Hochwohlgl,zu Petersburg
+17,792,break,high,short_line+column,0.37,13,36,zu Petersburg,Hg. 3t mund.
+17,793,break,high,short_line,0.34,12,36,Hg. 3t mund.,Mit Bezug auf mein Schreiben vom
+17,821,break,high,short_line,0.2,7,35,können.,Berlin d. 22 Juni 1816.
+17,822,break,high,short_line,0.66,23,35,Berlin d. 22 Juni 1816.,M. d. a. A. 3te S.
+17,823,break,high,short_line,0.51,18,35,M. d. a. A. 3te S.,Hoffm[ann].
+17,824,break,high,short_line,0.31,11,35,Hoffm[ann].,B[alan].
+17,825,break,high,short_line,0.23,8,35,B[alan].,17 Jul
+18,845,break,high,rubric,1.84,46,25,"mit Zuversicht die ganz gehorsamste Bitte, daß",E. Hohes Ministerium geruhen werden sich wegen
+18,850,break,high,rubric+short_line,0.44,11,25,von Brehmer,H. L. R. Balan
+18,853,break,high,short_line+column,0.16,4,25,1816,Bittsteller
+18,854,break,high,short_line+column,0.44,11,25,Bittsteller,ist mit dem
+18,855,break,high,short_line+column,0.44,11,25,ist mit dem,was an die
+18,856,break,high,short_line+column,0.4,10,25,was an die,konigl Gesandt¬
+18,858,break,high,short_line+column,0.48,12,25,schaft unter,den 22 Juny
+18,859,break,high,short_line+column,0.44,11,25,den 22 Juny,erlassen worden
+18,860,break,high,short_line+column,0.6,15,25,erlassen worden,bekannt zu
+18,861,break,high,short_line+column,0.4,10,25,bekannt zu,"machen, und"
+18,862,break,high,short_line+column,0.44,11,25,"machen, und",der zu röhen
+18,863,break,high,short_line+column,0.48,12,25,der zu röhen,dass nach
+18,864,break,high,short_line+column,0.36,9,25,dass nach,Lage der
+18,865,break,high,short_line+column,0.32,8,25,Lage der,Umstände
+18,866,break,high,short_line+column,0.32,8,25,Umstände,ein Mehres
+18,867,break,high,short_line+column,0.4,10,25,ein Mehres,nichts geschehen
+18,868,break,high,short_line+column,0.64,16,25,nichts geschehen,könne
+18,869,run,review,short_line,0.2,5,25,könne,B[erlin]. 3 Aug [18]16. B[alan].
+19,875,break,high,short_line+column,0.29,10,35,Hochwohlgl,in
+19,876,break,high,short_line+column,0.06,2,35,in,Sommerfeld
+19,877,break,high,short_line+column,0.29,10,35,Sommerfeld,W[?]. 12. md.
+19,878,break,high,short_line,0.37,13,35,W[?]. 12. md.,den 13. zu Post.
+19,879,break,high,short_line,0.46,16,35,den 13. zu Post.,N 6360
+19,880,run,review,short_line,0.17,6,35,N 6360,Schon durch Ewr Hochw. Zuschrift vom 26
+19,905,break,high,short_line+column,0.17,6,35,Berlin,M. d. a. A. 3te S.
+19,906,break,high,short_line,0.51,18,35,M. d. a. A. 3te S.,Hoffm[ann] 12/8.
+19,907,break,high,short_line,0.46,16,35,Hoffm[ann] 12/8.,B[alan].
+19,908,break,high,short_line,0.23,8,35,B[alan].,5034.
+20,921,run,review,short_line,0.33,15,45,Fr. von Schöler,An Eine Hochlöbliche 3te Section des Königlichen
+20,924,break,high,rubric+short_line,0.29,13,45,H L. R. Balan,c. a.
+20,926,break,high,short_line,0.64,29,45,No 9882. B. pr. 8. Dec: 1816.,Dem H. Fürst zu Hohenlohe
+20,927,break,high,short_line+column,0.56,25,45,Dem H. Fürst zu Hohenlohe,Abschrift des Anlage
+20,928,break,high,short_line+column,0.44,20,45,Abschrift des Anlage,B[erlin] 9/12 [18]16
+21,934,break,high,short_line,0.22,7,32,Durchl.,auf Schlawenzitz
+21,935,break,high,short_line+column,0.5,16,32,auf Schlawenzitz,Hg. eod. mund.
+21,936,run,held,short_line,0.44,14,32,Hg. eod. mund.,den 24ten c. alleg: Spost.
+21,938,break,high,short_line,0.31,10,32,N 9882. B.,"Indem ich mich beehre, E. Durchl. in"
+21,952,break,high,short_line,0.69,22,32,Erfolg herbeizuführen.,M. d. a. A. 3te S.
+21,953,break,high,short_line,0.56,18,32,M. d. a. A. 3te S.,H[arden]b[er]g 21/12 B[alan].
+22,958,break,high,by_paragraph,0,20,0,à Mr. Ancillon p. p.,Son Altesse Royale Monseigneur le Duc Eugène de Wurtemberg a fait reco
+22,959,break,high,by_paragraph,0,645,0,Son Altesse Royale Monseigneur le Duc Eugène de Wurtemberg a,Le Prince du Hohenlohe a reçu en 1796 à titre du donation une partie d
+22,960,break,high,by_paragraph,0,348,0,Le Prince du Hohenlohe a reçu en 1796 à titre du donation un,Balan
+22,961,break,high,by_paragraph,0,5,0,Balan,"No. 716, 5. Febr: 1820."
+22,964,break,high,by_paragraph,0,41,0,aux successeurs de l’ancien propriétaire.,Aujourd’hui les héritiers du Prince de Hohenlohe réclament à ce titre 
+22,965,break,high,by_paragraph,0,395,0,Aujourd’hui les héritiers du Prince de Hohenlohe réclament à,Cette affaire a déjà dans le courant de l’année 1816 fait l’objet des 
+22,966,break,high,by_paragraph,0,353,0,Cette affaire a déjà dans le courant de l’année 1816 fait l’,"Aux motifs, qui s’y trouvent indiqués, il y a à ajouter que le fait al"
+22,969,break,high,by_paragraph,0,67,0,du Roi à l’appui des réclamations de Madame la Comtesse Miac,"Malgré que cette question fut ainsi depuis longtemps décidée, le Minis"
+22,970,break,high,by_paragraph,0,417,0,Malgré que cette question fut ainsi depuis longtemps décidée,"Le Comte Ernest d’Hue de Bethusy, possédant des propriétés dans le Roy"
+22,971,break,high,by_paragraph,0,266,0,"Le Comte Ernest d’Hue de Bethusy, possédant des propriétés d",Cette demande a été soumise par ordre de l’Empereur à l'examen du Gouv
+22,974,break,high,by_paragraph,0,330,0,"de l’article 18. du traité de Vienne, ne concernent que les ",Tels sont les résultats qu’a fourni au Ministère Impérial un examen sc
+22,975,break,high,by_paragraph,0,107,0,Tels sont les résultats qu’a fourni au Ministère Impérial un,"L’Empereur a regretté de ne pas se trouver à même, vu les considératio"
+22,976,break,high,by_paragraph,0,171,0,"L’Empereur a regretté de ne pas se trouver à même, vu les co",Le Soussigné reclame les bons offices du Ministère du Roi pour faire c
+22,977,break,high,by_paragraph,0,184,0,Le Soussigné reclame les bons offices du Ministère du Roi po,"Il saisit cette occasion pour renouveler à Monsieur Ancillon, Conseill"
+22,978,break,high,by_paragraph,0,155,0,Il saisit cette occasion pour renouveler à Monsieur Ancillon,Berlin a 31. Janvier 1820.
+22,979,break,high,by_paragraph,0,26,0,Berlin a 31. Janvier 1820.,Alopeus
+22,982,break,high,by_paragraph,0,62,0,Copie d’un rapport du Prince Zajączek à Sa Majesté l’Empereu,sub No. 2432. Varsovie 23. Mai/4. Juin 1819.
+22,983,break,high,by_paragraph,0,44,0,sub No. 2432. Varsovie 23. Mai/4. Juin 1819.,"Sire, Le Ministre Secrétaire d’Etat par son office du 1/13. Avril dern"
+22,984,break,high,by_paragraph,0,553,0,"Sire, Le Ministre Secrétaire d’Etat par son office du 1/13. ",Le Comte Bethusy possède des terres dans le Royaume de Pologne et dans
+22,987,break,high,by_paragraph,0,218,0,lieu en vertu de ce même Traité et notamment les bienfaits s,Il s’ensuit par conséquent que les stipulations du Traité mentionné ne
+22,988,break,high,by_paragraph,0,144,0,Il s’ensuit par conséquent que les stipulations du Traité me,"D’ailleurs, en réclamant les avantages accordés aux propriétaires mixt"
+23,992,break,high,short_line,0.69,23,34,Berlin d. 13. Mai 1820.,An des Kgl. Geh. Staats Ministers und Ministers
+23,995,break,high,short_line,0.18,6,34,716 B.,Die Erben des zu Schlawenzitz in Schlesien
+23,1026,break,high,short_line,0.57,19,34,sichtigt geblieben.,Z[?]. P. mit 16. den 16ten insin:
+23,1041,break,high,short_line,0.65,20,31,vinzen gelegen sind.,"Da, wenn die k. rußische Regierung nicht"
+23,1058,break,high,short_line+column,0.13,4,31,Blin,In Alu[?]s.
+23,1059,break,high,short_line,0.35,11,31,In Alu[?]s.,"Hoffm[ann], Bal[an] 12/5"
+24,1077,break,high,short_line,0.4,29,72,Einspruch gemacht seyn würde.,Ein König. Hochlöbliches Ministerium der auswärtigen Angelegenheiten
+24,1080,break,high,short_line+column,0.36,26,72,"Berlin, den 19ten May 1820",Schuckmann
+24,1081,break,high,short_line+column,0.14,10,72,Schuckmann,An
+24,1082,break,high,short_line+column,0.03,2,72,An,Ein Königl. Hochlöbliches Ministerium der
+24,1083,break,high,short_line+column,0.57,41,72,Ein Königl. Hochlöbliches Ministerium der,auswärtigen Angelegenheiten
+24,1084,break,high,short_line+column,0.38,27,72,auswärtigen Angelegenheiten,R[...] Balan
+24,1085,break,high,rubric+short_line,0.17,12,72,R[...] Balan,C. A.
+24,1087,break,high,short_line,0.42,30,72,Nr. 3053. B. pr. 28. May 1820.,Ad acta
+24,1088,break,high,short_line+column,0.1,7,72,Ad acta,Hoffm[ann] 30/5
+24,1089,break,high,short_line+column,0.21,15,72,Hoffm[ann] 30/5,B[erlin]. 29/5 [18]20
+24,1090,break,high,rubric+short_line,0.29,21,72,B[erlin]. 29/5 [18]20,805.
+2,108,break,held,hand,0,0,0,v. Triebenfeld,Wien den 2ten Mertz
+6,236,break,held,hand,0,0,0,F[riedrich]. L[udwig]. F[ürst]. z[u]. Hohenlohe.,Schlawenschitz
 1,21,run,held,hand,0,0,0,Ewr Hochfürstliche Durchlaucht,treu gehorsamster Knecht
-6,220,break,held,hand,0,0,0,,W[ien]. d. 6 Juni 15
-6,263,break,held,hand,0,0,0,,"Was Kähmen betrift, so sind dieses unstreitig dieselben"
+6,239,break,held,hand,0,0,0,,W[ien]. d. 6 Juni 15
+6,289,break,held,hand,0,0,0,,"Was Kähmen betrift, so sind dieses unstreitig dieselben"

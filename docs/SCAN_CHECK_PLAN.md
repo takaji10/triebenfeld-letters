@@ -73,3 +73,8 @@ The spot sheet for groups 1 and 2 (t955, t956; 24 rows across six holdings, each
 and `spot_img/g1*.jpg`, `g2*.jpg`; served by `python pipeline/review/queries.py --unit
 iiihamdaiiinr12765 --sheet scan_check_g12.csv`; the answers go to `scan_check_g12_answers.json` beside it
 (`--read` prints them). Rows from other holdings carry a `unit` column.
+
+The editor answered the sheet on 2026-12-02 (all 24 rows); t955 and t956 are closed. Their ruling on the
+marks: "Add the marks where they stand". The registry marks and receipt stamps of Nr. 12765 and Nr. 3709
+are now in the transcription, and a later group's check adds them as it reads (a receiving office's marks
+join its document's block in `office_notes.yml`, a draft's marks stand with the draft).

@@ -63,3 +63,13 @@ changes:
   what: 'The rest of the file read on the scans (December 2026): about a hundred further words, struck words left out (laut, nicht, sich, ergebensten, wor-den) and words above the line put in (zur Kenntniß, auf); the list is in transcription_decisions.csv and the holding''s notes.'
   was: jetzt im Wort / Ewohnfrau / Beständigung in / Caier[?] / Ingenähmen[?] / B. 18. Juny / Sobolowski / ...
   now: 'jetzt im Werk / Ew Hochwohlgeb. / Befriedigung nach / Cour: / Zugewähren / B. 15. Juny / Sobolewski / ...'
+- importance: wording
+  new: '2026-12-02'
+  what: The editor's readings on the spot sheet.
+  was: auch in hiesige Ihren / Guth Szettlewek (twice)
+  now: auch hierin[?] Ihren / Guth Szettlebeck (twice)
+- importance: fact
+  new: '2026-12-02'
+  what: 'The registry marks and receipt stamps in the margins added at the editor''s word (about 40 lines): among them the receipt dates of the letters and "cessat." on both fair copies of May 1815, which were not sent.'
+  was: (not transcribed)
+  now: 'C. 558. pr: 31. Dec. 1814. / Warschau. / J 23/11. / Z. 23/11. / ... / cessat. St. / ... / 805.'

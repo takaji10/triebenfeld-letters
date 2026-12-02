@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 3 question, 2 decision, 8 task, 12 claude, 8 waiting.
+31 open: 1 question, 2 decision, 8 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -308,32 +308,3 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Group 4: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570 (22), Nr. 3705 (17), Oe 1 U 199 (15)
       - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
-
-- [ ] **The scan check, group 1: the readings the page does not settle** (`t955-scan-check-group1-questions`, question). Reading group 1 against the scans (docs/SCAN_CHECK_PLAN.md) corrected what the page
-      shows plainly. These places it does not settle: the readers disagree, or the word
-      is overwritten. Each now stands as transcribed. Claude's reading is given first.
-      - 53/968/0/-/545, sheet 0033, last line: "Uns Deutschen Polens" (Claude) or "Aus Deutschen Polens" (as transcribed, and a reader)
-      - 545, sheet 0032: "darf man sie jedoch als Deutsche ansprechen" has "nicht" pencilled above "jedoch"; is "jedoch" struck (then "nicht", as transcribed) or kept?
-      - 545, sheet 0032: "wenn sie zu[?] der polnische Schreibweise": a reader sees "in die" written above a struck word
-      - 545, sheet 0033: "Gassewicz" or "Hassewicz"; "Kulitzki" (overwritten); "Muhnerowski" (Claude) or "Mühnerowski"; a reader doubts Kurzmanowski, Lenzewicz, Reinowski
-      - Konin Gr.136, leaf 121 verso: "snopkami posproszy" (a reader: "poszyty" above the line); "Stodoły poge od dworu" (first word of the line); "Kup dla ruczenia wieprzy" (Kub/Hub? tuczenia?); "Garce do[20.?]" (2?); "pruską roboty" (pruskiey?)
-      - Kalisz Gr.414: "jurevicentis" (the page begins p- or pr-: praevalentis?); "Łomowa" (a reader: Łomerva); "Samól Frinderberg" (a reader: Frynderberk)
-      - Kalisz Gr.425: "Limituiemy" (two readers: Limiduiemy)
-      Options: Take Claude's readings / Show me a spot sheet with the crops / Leave them as they are
-      Concerns: [53/968/0/-/545](/sources/app539680545/), [Konin Gr.136](/sources/app53170koningr136/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/)
-
-- [ ] **The scan check, group 2: the readings the page does not settle, and the registry marks** (`t956-scan-check-group2-questions`, question). Reading group 2 against the scans (docs/SCAN_CHECK_PLAN.md) corrected what the page
-      shows plainly in the Hohenlohe compensation file (III. HA MdA, III Nr. 12765: 120
-      places) and in the file on Michalina's suit (I. HA GR, Rep. 7 C, Nr. 3709: 30
-      places). These places it does not settle; each now stands as transcribed (or with
-      Claude's reading marked [?]). The last point is a question of policy: both
-      transcriptions leave out most registry marks and receipt stamps in the margins.
-      - Nr. 12765, Hardenberg's draft of 6 June 1815 (0012_a2): "Ihres geneigtesten[?] Schreibens" (Claude) or "geehrtesten" (a reader); and "auch in hiesige Ihren Wünschen", a word written above struck words (perhaps "hierin")
-      - Nr. 12765, the fair copy to the Prince of May 1815 (0015_a2): a small "3" is pencilled into the blank day ("den 3ten May 1815"), but the letter answers the Prince's of 12 May; left blank
-      - Nr. 12765, Hardenberg's draft of 20 April 1816 (0022_a1): "zu erneuern[?]", the word written above the struck "genehmigen" (readers: vermögte, vermögen)
-      - Nr. 12765, the widow von Brehmer's petition (0026_a2, 0027_a1): she writes "Szettlebeck", plainly; the transcription has the edition's Szettlewek. Keep, or print as written?
-      - Nr. 12765, the draft to Schöler of 29 April 1816 (0023_a1): "gelegenheit lediglich als Gnadensache / betrachten muss": a word above struck words, and "zu betrachten ist" with "ist" perhaps struck; "muss" is not on the page
-      - Nr. 3709, the King's order of 7 December 1800 (0012_a2): "d. 13. sämmtl. per Post u. zum Inh." (the readers: zur Post; zum Inf.) and the signature "Schroener" (or Schroeder)
-      - Both files: the registry marks and receipt stamps in the margins are left out by the transcriptions (in Nr. 12765 for example "C. 558. pr. 31. Dec. 1814" and "Z. 23/11" on document 1, the numbers 5034, 8003 and 805; in Nr. 3709 "5021. B. 2786"). Add them where they stand, or leave them out as now?
-      Options: Take Claude's readings, and leave the marks out / Take Claude's readings, and add the marks / Show me a spot sheet with the crops / Leave them as they are
-      Concerns: [III. HA MdA, III Nr. 12765](/sources/iiihamdaiiinr12765/), [I. HA GR, Rep. 7 C, Nr. 3709](/sources/ihagrrep7cnr3709/)

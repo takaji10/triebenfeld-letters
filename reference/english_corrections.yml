@@ -636,3 +636,239 @@ corrections:
 - {pad: ihagrrep7cnr3709-009, page: 2, find: 'so that, [uncertain: finden] in accordance with Your Serene Highness''s request, the Poznań Government takes no [text lost] part in the decision.', replace: 'so that in future, in accordance with Your Serene Highness''s request, the Poznań Government takes no disturbing part in the decision.', why: 'so daß für die Folge ... keinen störenden Antheil nimmt (scan check, 2026-12-02)'}
 - {pad: ihagrrep7cnr3709-010, page: 1, find: 'Baron [uncertain: Freyht] von der Reck', replace: Baron von der Reck, why: 'Freyh. v. d. Reck (scan check, 2026-12-02)'}
 - {pad: ihagrrep7cnr3709-010, page: 1, find: 'has been [uncertain: beim] sent back by the Superior Appeal Senate, and that she is [?] therefore has its publication to await.', replace: 'has already been sent back by the Superior Appeal Senate, and that she therefore has to await its publication.', why: 'bereits remittirt sey, und sie also die publication abzuwarten habe (scan check, 2026-12-02)'}
+- {pad: app539680545-007, page: 2, find: 'Of German Poland''s [the sentence breaks off]', replace: 'Ans [as written] German Poland''s [the sentence breaks off]', why: 'Ans deutschen Polens (the editor, 2026-12-02)'}
+- {pad: app539680545-007, page: 2, find: 'Gutwiński, Gottlibowski, Gassewicz,', replace: 'Gutwiński, Gottlibowski, Hassewicz,', why: 'Hassewicz (the editor, 2026-12-02)'}
+- {pad: app539680545-007, page: 1, find: 'recorded in [written "zu[?]"] the', replace: recorded in the, why: 'zu der (the editor, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: 'The barns are [away] from the new manor, in the farmyard.', replace: 'The barns [illegible] from the new manor, in the farmyard.', why: '[?]oga (the editor, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: '[Translator''s note: ''[Away].'' Poge is an unresolved reading in the source transcription. The most contextually plausible sense is ''away from'' or ''at some distance from,'' locating the barn complex away from the manor house proper. The manuscript requires re-examination.]', replace: '[Translator''s note: the word after Stodoły is not read: the editor sees "[?]oga", the first letter perhaps P.]', why: 'the editor, 2026-12-02'}
+- {pad: app53170koningr136-001, page: 1, find: 'A pen for pigs, of split plank,', replace: 'A sty for fattening pigs, of split plank,', why: 'Kub dla tuczenia (the editor, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: '[Translator''s note: ''Pen for pigs.'' Kup dla ruczenia wieprzy. Kup (pen, sty). Ruczenia is uncertain — possibly dialectal from rucić (to cast or throw) or from ruch (movement, roaming). Translated as ''for pigs'' as a working rendering; the structure houses boars (wieprze) for fattening or keeping.]', replace: '[Translator''s note: ''Sty for fattening.'' Kub dla tuczenia wieprzy: kub (a sty or pen); tuczenie, fattening.]', why: 'Kub dla tuczenia (the editor, 2026-12-02)'}
+- {pad: app53150kaliszgr414-001, page: 2, find: Samuel Frinderberg, replace: Samuel Frynderberk, why: 'Frynderberk (the editor, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: to meet your wishes in this place also., replace: to meet your wishes in this also., why: 'hierin[?] (the editor, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-001, page: 1, find: 'Vienna, 20 Nov. 1814. Küster', replace: 'Vienna, 20 Nov. 1814. Küster
+
+
+    C. 558. received 31 Dec. 1814.
+
+
+    Warsaw.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-001, page: 1, find: 'No. 569
+
+
+    Vienna, 25 Nov.', replace: 'No. 569
+
+
+    J 23/11. Z. 23/11. abgez. 25/11.
+
+
+    Vienna, 25 Nov.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-002, page: 1, find: 'Stägemann
+
+
+    H[arden]b[er]g 14/3', replace: 'Stägemann
+
+
+    H[arden]b[er]g 14/3
+
+
+    C. 605. received 10 March 1815.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: No. 1915., replace: 'No. 1915.
+
+
+    C. 605. C. 16/3. Mund.[?] 16/3. 17/3. ind.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-004, page: 1, find: to support the claims of His Highness., replace: 'to support the claims of His Highness.
+
+
+    C. 1094. received 23 April 1815.
+
+
+    Received from Minister Stein.
+
+
+    Hg. 28/4.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'at Sławięcice
+
+
+    His Excellency', replace: 'at Sławięcice
+
+
+    Ad 1094. C.
+
+
+    His Excellency', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'on the 12th of last month.
+
+
+    My Prince,', replace: 'on the 12th of last month.
+
+
+    N. 2666. Z. 30/4. J. 30/4. Cesar.
+
+
+    My Prince,', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'high consideration.
+
+
+    Vienna, the    of May 1815', replace: 'high consideration.
+
+
+    Vienna, the    of May 1815
+
+
+    Hg. 30/4.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'at Sławięcice
+
+
+    No. 3205.', replace: 'at Sławięcice
+
+
+    C. 1527.
+
+
+    No. 3205.
+
+
+    Z. 4/6. J. 4/6. abgez. 7/6.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'Right Honourable, at Poznań.', replace: 'Right Honourable, at Poznań.
+
+
+    Fair copy made. abg. 15/6 c. alt. 1094. and 1527.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-007, page: 1, find: 'Sławięcice
+
+
+    No. 3132', replace: 'Sławięcice
+
+
+    C. 1527.
+
+
+    No. 3132', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-008, page: 1, find: 'Most Serene Prince!
+
+
+    I have the honour', replace: 'Most Serene Prince!
+
+
+    Cancelled. St.
+
+
+    I have the honour', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-009, page: 1, find: 'My Prince, His Excellency', replace: 'My Prince,
+
+
+    Cancelled. St.
+
+
+    His Excellency', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 1, find: 'Sławięcice.
+
+
+    the 30th, to the post.', replace: 'Sławięcice.
+
+
+    Fair copy made.
+
+
+    the 30th, to the post.
+
+
+    2961.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: No. 3997. B. received 13 May 1816., replace: c. a. No. 3997. B. received 13 May 1816., why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 1, find: 'To the widowed Colonel''s wife von Brehmer, by way of resolution:', replace: 'ad No. 3997. B.
+
+
+    To the widowed Colonel''s wife von Brehmer, by way of resolution:', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-019, page: 1, find: 'Sommerfeld
+
+
+    the 13th, to the post.', replace: 'Sommerfeld
+
+
+    W[?]. 12. fair copy made.
+
+
+    the 13th, to the post.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-019, page: 1, find: 'Hoffm[ann], 12/8.
+
+
+    B[alan].', replace: 'Hoffm[ann], 12/8.
+
+
+    B[alan].
+
+
+    5034.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'at Sławięcice, the 24th, to the post', replace: 'at Sławięcice, Hg. the same day, fair copy made. The 24th, to the post', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'H[arden]b[er]g 21/12 B[alan].', replace: 'H[arden]b[er]g 21/12 B[alan].
+
+
+    8003.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 1, find: likewise remained unregarded., replace: 'likewise remained unregarded.
+
+
+    Z[?]. P. mit 16. den 16ten insin:
+
+
+    1893.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-024, page: 1, find: 'B[erlin]. 29/5 [18]20', replace: 'B[erlin]. 29/5 [18]20
+
+
+    805.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-001, page: 1, find: 'G[oldbeck] H[illegible] B[illegible]', replace: 'G[oldbeck] h qu B.
+
+
+    5021. B. 2786.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 1, find: 'ex officio
+
+
+    Friedrich Wilhelm, King, etc. Our, etc. Since most', replace: 'ex officio
+
+
+    South Prussia: Friedrich Wilhelm, King, etc. Our, etc. Since most', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 1, find: 10 Dec. Friedrich Wilhelm, replace: '10 Dec.
+
+
+    2091.
+
+
+    Friedrich Wilhelm', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-007, page: 1, find: 'Dühring
+
+
+    Hering
+
+
+    v. Götz', replace: 'v. Götz
+
+
+    Dühring
+
+
+    Hering', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-007, page: 1, find: No. 6334., replace: 3. B. 6334., why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'Berlin, 31 December 1800. To the South Prussian Government at Warsaw.', replace: '18 June. Berlin, 31 December 1800. To the South Prussian Government at Warsaw.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'ex officio Friedrich Wilhelm, King, etc. Our, etc. By the rescript', replace: 'ex officio South Prussia: Friedrich Wilhelm, King, etc. Our, etc. By the rescript', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'Bamuzut[illegible]', replace: Baumgart, why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-008, page: 1, find: 'the 4th Schroener
+
+
+    3 Jan.', replace: 'the 4th Schroener
+
+
+    3 Jan.
+
+
+    22.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 1, find: 'by the one side or the other,', replace: 'by the one side or the other,
+
+
+    B. 6334.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-010, page: 1, find: the 31st of the same month., replace: 'the 31st of the same month.
+
+
+    176', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'Ad 1,094. C.', replace: Ad 1094. C., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'N. 2,666.', replace: N. 2666., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'alt. 1,094. and 1527.', replace: alt. 1094. and 1527., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-001, page: 1, find: '5,021. B. 2786.', replace: 5021. B. 2786., why: 'a registry number, not a sum (the scan check, 2026-12-02)'}
+- {pad: app53170koningr136-001, page: 1, find: 'the first letter perhaps P (2,026-12-02).]', replace: 'the first letter perhaps P.]', why: 'a registry number, not a sum (the scan check, 2026-12-02)'}

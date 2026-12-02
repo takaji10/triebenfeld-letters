@@ -12,23 +12,23 @@ blocks:
 - letter: '1'
   page: 0003_a2
   first: An des Gen. Geh. St. R. Stägemann hochw.
-  lines: 3
+  lines: 5
 - letter: '2'
   page: 0005_a2
   first: Herrn Geh. StaatsRath
-  lines: 3
+  lines: 4
 - letter: '4'
   page: 0007_a2
   first: Repondre qu’il faudra attendre le règlement définitif des affaires de Pologne que ce moment ne parait pas eloigné, que le Prince fera alors tout ce qui dependra de lui pour appuyer les réclamations de S. A.
-  lines: 1
+  lines: 4
 - letter: '10'
   page: 0018_a2
   first: 'c. 3278 fr: Paris 18. Nov 1815.'
   lines: 24
 - letter: '15'
   page: 0026_a2
-  first: N 3997. B. pr. 13. May 1816.
-  lines: 23
+  first: c. a.
+  lines: 24
 - letter: '18'
   page: 0032_a2
   first: H. L. R. Balan
@@ -44,4 +44,4 @@ blocks:
 - letter: '24'
   page: 0044_a2
   first: R[...] Balan
-  lines: 6
+  lines: 7

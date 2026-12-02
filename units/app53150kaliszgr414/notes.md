@@ -82,3 +82,9 @@ two Sonnet readers and held against the two copies of the same act in Konin Gr.1
 plenariam". Not taken: a reader's "Las" for "teraz zaś" (both copies have "teraz zas"), and the raised-o
 forms of "obtent° et publicat°", which belong to the Latin audit's expansions. Left with the editor
 (to-do t955): "jurevicentis" (the page begins p- or pr-), "Łomowa", "Frinderberg" (a reader: Frynderberk).
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+The editor read "Frynderberk" (as the first copy in Konin Gr.142; the second copy has Frinderberg).
+Confirmed: "Łomowa". "jurevicentis" stays: the editor offered "previcentis" only as an unsure
+alternative, and the first copy in Konin Gr.142 also reads "jurevicentis".

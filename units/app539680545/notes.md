@@ -273,3 +273,9 @@ Fun-kiewicz", "Henschlewski", "Heymowski", "Licznerowski", "Weynerowski", "Wilma
 "Gottlibowski" line was Breyer's insertion, already in its place. Left with the editor (to-do t955):
 "Uns" or "Aus Deutschen Polens", the struck "jedoch" and pencilled "nicht" on 0032, "zu[?] der",
 "Gassewicz", "Kulitzki", "Muhnerowski", and the readers' doubts on other names of 0033.
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+The editor read the crops: "Ans deutschen Polens" (they read "Ans", as written; the sentence breaks off),
+"zu der" (the [?] dropped), "Hassewicz" (not Gassewicz). Confirmed as transcribed: "nicht als" (the
+pencilled "nicht" stands for the struck "jedoch"), Kulitzki, Lenzewicz, Reinowski.

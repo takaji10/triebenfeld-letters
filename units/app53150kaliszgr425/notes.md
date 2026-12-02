@@ -70,3 +70,7 @@ The body of the adjournment, not compared before, was read against the scans by 
 readers: "Miesiąca", "Uczynioney", "kładamy" corrected; otherwise the transcription stands. Left with the
 editor (to-do t955): "Limituiemy" (two readers see Limiduiemy). The signatures' "manu propria" is the
 expansion of "mppria", for the Latin audit.
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+The editor confirmed "Limituiemy".

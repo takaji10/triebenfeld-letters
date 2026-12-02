@@ -95,3 +95,9 @@ ziemię"; "pogniłe i ściany powyprężane"; "w dyle łupane"; "rurami"; "Kumin
 drybusek 1". The English and the summaries follow. Left with the editor (to-do t955): "posproszy",
 "Stodoły poge", "Kup dla ruczenia", "Garce do[20.?]", "pruską", the readings of "rurnicami" and
 "om~a". The houses of the village on leaves 122 and 122 verso stay untranscribed, as before.
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+The editor read the crops: "Stodoły [?]oga od dworu" (the first letter a capital, perhaps P, unsure),
+"Kub dla tuczenia" (a sty for fattening). Confirmed: "posproszy", "pruską". Not settled: "Garce
+do[20.?]" (the editor cannot tell). The English follows.

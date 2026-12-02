@@ -12,7 +12,7 @@ blocks:
 - letter: '1'
   page: 0002_a2
   first: den 18 Juni
-  lines: 5
+  lines: 6
 - letter: '2'
   page: 0004_a2
   first: d. 27. Juli 1800.
@@ -28,4 +28,4 @@ blocks:
 - letter: '10'
   page: 0020_a2
   first: 29 Jan.
-  lines: 15
+  lines: 16

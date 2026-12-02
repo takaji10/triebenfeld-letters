@@ -403,3 +403,25 @@ The registry marks and receipt stamps in the margins (C. 558. pr. 31. Dec. 1814,
 (to-do t956). Left with the editor (t956): "geneigtesten[?]" (0012_a2), "hiesige" (0012_a2), the pencilled
 "3" in the fair copy's date (0015_a2), "zu erneuern[?]" (0022_a1), "Szettlebeck" as the widow writes it
 (0026_a2, 0027_a1), "betrachten muss" (0023_a1).
+
+### The editor's spot sheet of 2026-12-02 (to-do t955, t956)
+
+Readings: "auch hierin[?] Ihren Wünschen" (0012_a2; the editor reads "hierin", not certain; the "in"
+before it is struck with "diese Angelegenheit"); "Szettlebeck" twice in the widow von Brehmer's
+petition, as she writes it (the place pattern of Szetlewek takes the form); confirmed: the blank day of
+the fair copy of May 1815, "betrachten muss", "Schroener"; not settled: "geneigtesten[?]", "zu
+erneuern[?]".
+
+**The registry marks added** (the editor: "Add the marks where they stand"): every mark and stamp the
+two readers found in the margins, read by Claude on the crops: the receipt marks at the head of the
+letters ("C. 558. pr: 31. Dec. 1814.", "C. 605. pr: 10. März 1815.", "C. 1094. pr: 23. April 1815."
+with "Vom Minister Stein erhalten." and Hardenberg's "Hg. 28/4."), the red pencil "Warschau." on
+Triebenfeld's letter, the drafts' journal marks ("J 23/11.", the oval stamp "Z. 23/11.", "abgez
+25/11.", "C. 16/3.", "17/3. ind.", "Z. 4/6.", "abg. 15/6 c. alt.", "md.", "2961."), "cessat." with
+"St." on both fair copies of May 1815 (the two letters were not sent; the draft says why: "Ceſsat et
+vid. die anderweite Verfügung vom 6. Juny 1815"), and the registry numbers at the feet of the later
+drafts (5034, 8003, 1893, 805). A receiving office's mark joins its document's block in
+`office_notes.yml`; a draft's marks stand with the draft. Left out: the diagonal note in the margin of
+the draft of 13 May 1820 ("in Abschrift ..."), only partly legible, and a paraph beside the address of
+the draft of 6 June 1815. Uncertain letters keep their [?] ("Mund.[?] 16/3.", "W[?]. 12. md.",
+"Z[?]. P. mit 16."). The English carries the marks, "pr." as "received".
