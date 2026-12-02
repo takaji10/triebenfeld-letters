@@ -157,6 +157,9 @@
     land: 'M12 3l5 8h-3l4 6H6l4-6H7zM12 17v4',
     other: 'M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v3M12 19v3M2 12h3M19 12h3'
   };
+  /* one colour per kind of place: the pin's fill and the legend's icon */
+  var COLORS = { town: '#b3392f', village: '#2e7d32', colony: '#1565c0', manor: '#7b3fa0',
+    craft: '#d97706', church: '#00838f', land: '#8a6234', other: '#5f6368' };
   var ORDER = ['town', 'village', 'colony', 'manor', 'craft', 'church', 'land', 'other'];
   function svg(g, size) {
     return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="' + ICONS[g] + '"/></svg>';
@@ -165,8 +168,8 @@
   /* the map pin: a teardrop whose tip is the place; the group's icon sits in its round head */
   function pin(g) {
     return '<svg viewBox="0 0 30 40" width="30" height="40" aria-hidden="true" focusable="false">' +
-      '<path class="pm-body" d="M15 39C15 39 2 24 2 15a13 13 0 0 1 26 0C28 24 15 39 15 39Z" stroke-width="1.6" stroke-linejoin="round"/>' +
-      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + ICONS[g] + '"/></g></svg>';
+      '<path class="pm-body" style="fill:' + COLORS[g] + '" d="M15 39C15 39 2 24 2 15a13 13 0 0 1 26 0C28 24 15 39 15 39Z" stroke-width="1.6" stroke-linejoin="round"/>' +
+      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + ICONS[g] + '"/></g></svg>';
   }
 
   /* the legend: a checkbox per group that has markers */
