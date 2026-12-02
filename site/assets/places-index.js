@@ -159,7 +159,8 @@
   };
   /* one colour per kind of place: the pin's fill and the legend's icon */
   var COLORS = { town: '#b3392f', village: '#2e7d32', colony: '#1565c0', manor: '#7b3fa0',
-    craft: '#d97706', church: '#00838f', land: '#8a6234', other: '#5f6368' };
+    craft: '#d97706', church: '#00838f', land: '#8a6234', other: '#5f6368', cem: '#c2185b' };
+  ICONS.cem = 'M12 4v16M7 9h10';
   var ORDER = ['town', 'village', 'colony', 'manor', 'craft', 'church', 'land', 'other'];
   function svg(g, size) {
     return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="' + ICONS[g] + '"/></svg>';
@@ -169,7 +170,7 @@
   function pin(g, color) {
     return '<svg viewBox="0 0 30 40" width="30" height="40" aria-hidden="true" focusable="false">' +
       '<path class="pm-body" style="fill:' + (color || COLORS[g]) + '" d="M15 39C15 39 2 24 2 15a13 13 0 0 1 26 0C28 24 15 39 15 39Z" stroke-width="1.6" stroke-linejoin="round"/>' +
-      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + (ICONS[g] || 'M12 4v16M7 9h10') + '"/></g></svg>';
+      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + ICONS[g] + '"/></g></svg>';
   }
 
   /* the legend: a checkbox per group that has markers */
@@ -184,6 +185,12 @@
     lab.lastChild.textContent = (C.groups || {})[g] || g;
     lg.appendChild(lab);
   });
+  if ((window.PLACES_CEMS || []).length) {
+    var cl = document.createElement('label'); cl.className = 'chk';
+    cl.innerHTML = '<input type="checkbox" data-cem="1" checked><span class="pl-ico" style="color:' + COLORS.cem + '">' + svg('cem', 18) + '</span><span></span>';
+    cl.lastChild.textContent = C.cem || 'Cemeteries';
+    lg.appendChild(cl);
+  }
   document.getElementById('places-legend').addEventListener('change', function (e) {
     var t = e.target;
     if (t.dataset.tier) tierOn[t.dataset.tier] = t.checked;
@@ -261,7 +268,7 @@
     (window.PLACES_CEMS || []).forEach(function (c) {
       var icon = L.divIcon({
         className: 'pm pm-cem',
-        html: pin('cem', '#8a8a8a'), iconSize: [30, 40], iconAnchor: [15, 39], popupAnchor: [0, -36]
+        html: pin('cem'), iconSize: [30, 40], iconAnchor: [15, 39], popupAnchor: [0, -36]
       });
       L.marker([c.lat, c.lon], { icon: icon, title: c.name, alt: c.name, keyboard: true })
         .bindPopup('<strong><a href="' + esc(c.url) + '">' + esc(c.name) + '</a></strong>')

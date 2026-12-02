@@ -53,7 +53,6 @@
       <div class="pl-items">
         <label class="chk"><input type="checkbox" data-tier="tier1" checked><span>{{ t.places_t1_h2 }}</span></label>
         <label class="chk"><input type="checkbox" data-tier="tier2" checked><span>{{ t.places_t2_h2 }}</span></label>
-        <label class="chk"><input type="checkbox" data-cem="1"><span class="pl-cem-sw" aria-hidden="true"></span><span>{{ t.places_cem_h2 }}</span></label>
       </div>
     </div>
     <div class="pl-row"><span class="pl-h">{% if lang == 'de' %}Art{% else %}Type{% endif %}</span><div class="pl-items" id="pl-groups"></div></div>
@@ -103,7 +102,7 @@ window.PLACES_CEMS = [];
 {%- for c in site.data.cemeteries_list %}{% assign cc = site.data.place_coords[c.place] %}{% if cc and cc.size == 2 %}
 PLACES_CEMS.push({slug: {{ c.slug | jsonify }}, name: {% if lang == 'de' %}{{ c.title_de | jsonify }}{% else %}{{ c.title | jsonify }}{% endif %}, url: {{ u_cem | append: c.slug | append: '/' | relative_url | jsonify }}, lat: {{ cc[0] }}, lon: {{ cc[1] }}});
 {%- endif %}{% endfor %}
-window.PLACES_CFG = { lang: {{ lang | jsonify }}, km: {% if lang == 'de' %}"km"{% else %}"km"{% endif %},
+window.PLACES_CFG = { cem: {{ t.places_cem_h2 | jsonify }}, lang: {{ lang | jsonify }}, km: {% if lang == 'de' %}"km"{% else %}"km"{% endif %},
   street: {% if lang == 'de' %}"Karte"{% else %}"Map"{% endif %}, sat: {% if lang == 'de' %}"Satellit"{% else %}"Satellite"{% endif %},
   n_places: {% if lang == 'de' %}"Orte"{% else %}"places"{% endif %}, n_map: {% if lang == 'de' %}"auf der Karte"{% else %}"on the map"{% endif %},
   none: {% if lang == 'de' %}"Keine Orte."{% else %}"No places."{% endif %},
@@ -113,7 +112,7 @@ window.PLACES_CFG = { lang: {{ lang | jsonify }}, km: {% if lang == 'de' %}"km"{
 
 {%- comment -%}
   The cemeteries (the editor's survey of 2023) stand before "Other places"
-  (the editor, 2026-12-02) and are a grey layer of the map, off until the
-  reader switches it on; the cemetery whose place has no exact position
+  (the editor, 2026-12-02) and are a layer of the map with its own colour and a switch
+  among the map's symbols, on by default (the editor, 2026-12-02); the cemetery whose place has no exact position
   (Huta Łazińska) has no pin.
 {%- endcomment -%}
