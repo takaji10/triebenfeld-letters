@@ -2334,7 +2334,8 @@ entries:
   head_de: Wiener Kongress
   orig: Congress
   match_de: '\bCongre(ß|ss)\w*'
-  match_en: '\bCongress\b'
+  # Not "Congress Poland" (the Kingdom made at the Congress; 53/968/0/-/545, 2026-12-01).
+  match_en: '\bCongress\b(?! Poland)'
   short_en: >-
     The meeting of the European powers in 1814–15 that redrew the map after
     Napoleon. Peter Friedrich von Triebenfeld was there for Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, petitioning for the Polish estates he had lost in 1807.
