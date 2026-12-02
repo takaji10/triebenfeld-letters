@@ -87,3 +87,5 @@ readers' literal agreements, and the rest had substance in common far more often
 The sheet: `review/app5320pozgr1181/scan_check_g3.csv`, served by `python pipeline/review/queries.py --unit
 app5320pozgr1181 --sheet scan_check_g3.csv`; a `context` column shows the words around each place, since
 this holding's lines are whole paragraphs.
+
+The editor answered the group 3 sheet the same day (t957 closed): thirteen readings applied, three left.

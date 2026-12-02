@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-32 open: 2 question, 2 decision, 8 task, 12 claude, 8 waiting.
+31 open: 1 question, 2 decision, 8 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -308,13 +308,3 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Group 4: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570 (22), Nr. 3705 (17), Oe 1 U 199 (15)
       - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
-
-- [ ] **The scan check, group 3: sixteen readings in Poznań Gr.1181 the scans do not settle** (`t957-scan-check-group3-questions`, question). The scan check of Poznań Gr.1181 (docs/SCAN_CHECK_PLAN.md) took the 118 places the Latin
-      audit had left because its two readers did not agree word for word, and corrected
-      97 of them where both readers and the strip agree. These sixteen remain, each
-      standing as transcribed: abbreviations whose ending the readers read differently
-      (provenient-, adnumerat-), a name (Obarzamkowski or Obarzankowski) and a few
-      words. They are on a spot sheet with the strip of each page: python
-      pipeline/review/queries.py --unit app5320pozgr1181 --sheet scan_check_g3.csv
-      Options: Answered on the spot sheet / Leave them as they are
-      Concerns: [Poznań Gr.1181](/sources/app5320pozgr1181/)

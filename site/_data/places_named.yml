@@ -1435,12 +1435,12 @@
   letters: [{id: "1", uid: "oe1u199-1", url: "/documents/oe1u199/1/", unit_label: "HZAN Oe 1 U 199", n: 4}]
 - slug: "oporowo"
   name: "Oporowo"
-  count: 19
+  count: 18
   lat: 51.8145953
   lon: 16.8490595
   docs: 1
   span: "1784"
-  letters: [{id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 19}]
+  letters: [{id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 18}]
 - slug: "orzeszkowo"
   name: "Orzeszkowo"
   count: 1

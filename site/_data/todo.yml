@@ -686,30 +686,10 @@ groups:
     note: ''
     editor_note: ''
     h: 039ffd47
-  - id: t957-scan-check-group3-questions
-    title: 'The scan check, group 3: sixteen readings in Poznań Gr.1181 the scans do not settle'
-    kind: question
-    text: 'The scan check of Poznań Gr.1181 (docs/SCAN_CHECK_PLAN.md) took the 118 places the Latin audit
-      had left because its two readers did not agree word for word, and corrected 97 of them where both
-      readers and the strip agree. These sixteen remain, each standing as transcribed: abbreviations whose
-      ending the readers read differently (provenient-, adnumerat-), a name (Obarzamkowski or Obarzankowski)
-      and a few words. They are on a spot sheet with the strip of each page: python pipeline/review/queries.py
-      --unit app5320pozgr1181 --sheet scan_check_g3.csv'
-    points: []
-    options:
-    - Answered on the spot sheet
-    - Leave them as they are
-    links:
-    - label: Poznań Gr.1181
-      href: /sources/app5320pozgr1181/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 61d6ff3e
 counts:
-  question: 2
+  question: 1
   decision: 2
   task: 8
   claude: 12
   waiting: 8
-total: 32
+total: 31

@@ -56601,187 +56601,6 @@
   ]
  },
  {
-  "entity": "oporowo",
-  "display": "Oporowo",
-  "count": 19,
-  "documents": [
-   "app5320pozgr1181-1"
-  ],
-  "mentions": [
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 6,
-    "page_id": "0163_b",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
-    "line": 56,
-    "doc_line": 43
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowka",
-    "page": 6,
-    "page_id": "0163_b",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
-    "line": 56,
-    "doc_line": 43
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Kałowa",
-    "page": 6,
-    "page_id": "0163_b",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
-    "line": 56,
-    "doc_line": 43
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 7,
-    "page_id": "0164_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-    "line": 59,
-    "doc_line": 44
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowa",
-    "page": 7,
-    "page_id": "0164_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-    "line": 59,
-    "doc_line": 44
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowka",
-    "page": 7,
-    "page_id": "0164_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-    "line": 59,
-    "doc_line": 44
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Kałowa",
-    "page": 7,
-    "page_id": "0164_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-    "line": 59,
-    "doc_line": 44
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 7,
-    "page_id": "0164_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
-    "line": 59,
-    "doc_line": 44
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 9,
-    "page_id": "0165_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-    "line": 65,
-    "doc_line": 46
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowka",
-    "page": 9,
-    "page_id": "0165_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-    "line": 65,
-    "doc_line": 46
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Kałowa",
-    "page": 9,
-    "page_id": "0165_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-    "line": 65,
-    "doc_line": 46
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 9,
-    "page_id": "0165_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-    "line": 65,
-    "doc_line": 46
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 9,
-    "page_id": "0165_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
-    "line": 65,
-    "doc_line": 46
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 11,
-    "page_id": "0166_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-    "line": 71,
-    "doc_line": 48
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 11,
-    "page_id": "0166_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-    "line": 71,
-    "doc_line": 48
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowka",
-    "page": 11,
-    "page_id": "0166_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-    "line": 71,
-    "doc_line": 48
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Kałowa",
-    "page": 11,
-    "page_id": "0166_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-    "line": 71,
-    "doc_line": 48
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporow",
-    "page": 11,
-    "page_id": "0166_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
-    "line": 71,
-    "doc_line": 48
-   },
-   {
-    "uid": "app5320pozgr1181-1",
-    "surface": "Oporowo",
-    "page": 13,
-    "page_id": "0167_a",
-    "scan": "APP_53_20_0_Poznan_Gr_1181_0167_a-L1_13.jpg",
-    "line": 77,
-    "doc_line": 50
-   }
-  ]
- },
- {
   "entity": "stolun",
   "display": "Stołuń (Stalluhn)",
   "count": 19,
@@ -57339,6 +57158,178 @@
     "scan": "Oe_1_Bu_14525_0108_a2-L23_10.jpg",
     "line": 3185,
     "doc_line": 234
+   }
+  ]
+ },
+ {
+  "entity": "oporowo",
+  "display": "Oporowo",
+  "count": 18,
+  "documents": [
+   "app5320pozgr1181-1"
+  ],
+  "mentions": [
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 6,
+    "page_id": "0163_b",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
+    "line": 56,
+    "doc_line": 43
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowka",
+    "page": 6,
+    "page_id": "0163_b",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
+    "line": 56,
+    "doc_line": 43
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Kałowa",
+    "page": 6,
+    "page_id": "0163_b",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0163_b-L1_06.jpg",
+    "line": 56,
+    "doc_line": 43
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 7,
+    "page_id": "0164_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
+    "line": 59,
+    "doc_line": 44
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowa",
+    "page": 7,
+    "page_id": "0164_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
+    "line": 59,
+    "doc_line": 44
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowka",
+    "page": 7,
+    "page_id": "0164_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
+    "line": 59,
+    "doc_line": 44
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Kałowa",
+    "page": 7,
+    "page_id": "0164_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
+    "line": 59,
+    "doc_line": 44
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 7,
+    "page_id": "0164_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
+    "line": 59,
+    "doc_line": 44
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 9,
+    "page_id": "0165_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
+    "line": 65,
+    "doc_line": 46
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowka",
+    "page": 9,
+    "page_id": "0165_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
+    "line": 65,
+    "doc_line": 46
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Kałowa",
+    "page": 9,
+    "page_id": "0165_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
+    "line": 65,
+    "doc_line": 46
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 9,
+    "page_id": "0165_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
+    "line": 65,
+    "doc_line": 46
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 9,
+    "page_id": "0165_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0165_a-L1_09.jpg",
+    "line": 65,
+    "doc_line": 46
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 11,
+    "page_id": "0166_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
+    "line": 71,
+    "doc_line": 48
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 11,
+    "page_id": "0166_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
+    "line": 71,
+    "doc_line": 48
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowka",
+    "page": 11,
+    "page_id": "0166_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
+    "line": 71,
+    "doc_line": 48
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Kałowa",
+    "page": 11,
+    "page_id": "0166_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0166_a-L1_11.jpg",
+    "line": 71,
+    "doc_line": 48
+   },
+   {
+    "uid": "app5320pozgr1181-1",
+    "surface": "Oporowo",
+    "page": 13,
+    "page_id": "0167_a",
+    "scan": "APP_53_20_0_Poznan_Gr_1181_0167_a-L1_13.jpg",
+    "line": 77,
+    "doc_line": 50
    }
   ]
  },

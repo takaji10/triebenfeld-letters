@@ -918,3 +918,17 @@ corrections:
     [written "matis"]', replace: his mother, why: 'matri (the scan check, 2026-12-02)'}
 - {pad: app5320pozgr1181-001, page: 12, find: ' [written "Decentos" for ducentos]', replace: '', why: 'Ducentos (the scan check, 2026-12-02)'}
 - {pad: app5320pozgr1181-001, page: 12, find: 'transactions [written "nibus"]', replace: transactions, why: 'transactionibus (the scan check, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 7, find: 'out of Oporowo
+
+    [word doubtful];', replace: out of Oporowo;, why: 'Oporovien~ (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'mixed
+
+    [doubtful], into the constituted price', replace: 'mixed in, into the constituted price', why: 'pro immixta (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'to the
+
+    two schedas adnumerated [doubtful], deducting', replace: 'to the two schedas adnumerated, deducting', why: 'adnumeratis (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 11, find: 'in the year 1654, assumed [doubtful];', replace: 'in the year 1654, secured;', why: 'assecuratam (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 12, find: 'as to the fortune of either kind remaining, and only', replace: 'the fortune of either kind remaining intact, and only', why: 'ad fortunam utramque illaesa manente (the editor on the spot sheet, 2026-12-02)'}
+- {pad: app5320pozgr1181-001, page: 14, find: 'in the one original sum
+
+    [ending doubtful], for enumerated', replace: 'in the one original sum, for enumerated', why: 'originali summae (the editor on the spot sheet, 2026-12-02)'}

@@ -326,3 +326,12 @@ quinquagesimae", where the text had "Decretum"). The English follows (20 correct
 where the readers' forms are only expansions of the same abbreviation (eisdem/eisq~, Illustrissimi/Illmi,
 Magnifici/Mni, Prusimski/Prusimskie). The 16 places neither reader nor strip settles are on the spot sheet
 `review/app5320pozgr1181/scan_check_g3.csv` (to-do t957).
+
+### The editor's spot sheet of 2026-12-02 (to-do t957)
+
+All sixteen rows answered; applied by `intake/scan_check_g3_sheet.json`. Taken: Obarzankowski,
+"conjuges et Generosum", Oporovien~, "illaesa manente", "pro immixta", adnumeratis, superrestantem,
+"assecuratam" (the editor: the minims look the same, so the word goes by the sense). The editor's own
+readings: "ad prostandum", "prostita[?] Judiciorum", "consuite~[?]", "eisdem[?]" (for "eunden"), "cuique[?]"
+(for "auque"); the [?] stands where they were not sure. Left as transcribed: "simil~r[que?]",
+"provenient[?]" (the editor cannot tell) and "in uni originali" (as it looks). The English follows (six places).
