@@ -109,15 +109,12 @@
 </main>
 
 <footer class="site-foot">
+  <p>{{ t.foot | replace: '%d', site.data.stats.total }}</p>
   <p>
-    {{ t.foot | replace: '%d', site.data.stats.total }}
     <a data-i18n="foot_link" data-href-en="{{ '/about/' | relative_url }}"
        data-href-de="{{ '/de/ueber/' | relative_url }}"
        href="{% if lang == 'de' %}{{ '/de/ueber/' | relative_url }}{% else %}{{ '/about/' | relative_url }}{% endif %}">{{ t.foot_link }}</a>
-    {{ t.foot_tail }}
-  </p>
-  <p>
-    <a data-i18n="foot_rights" data-href-en="{{ '/rights/' | relative_url }}"
+    &middot; <a data-i18n="foot_rights" data-href-en="{{ '/rights/' | relative_url }}"
        data-href-de="{{ '/de/rechte/' | relative_url }}"
        href="{% if lang == 'de' %}{{ '/de/rechte/' | relative_url }}{% else %}{{ '/rights/' | relative_url }}{% endif %}">{{ t.foot_rights }}</a>
     &middot; <a data-i18n="foot_todo" href="{{ '/todo/' | relative_url }}">{{ t.foot_todo }}</a>
