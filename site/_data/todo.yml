@@ -468,23 +468,6 @@ groups:
     note: ''
     editor_note: ''
     h: 87e04eeb
-- name: Oe 1 Bü 9454
-  items:
-  - id: t946-oe1bu9454-scan-words
-    title: Check four words from the sweep of Oe 1 Bü 9454 against the scans
-    kind: task
-    text: Split from t114 (Massow is settled). Four words from the sweep of Oe 1 Bü 9454 still need a
-      check against the scans, chiefly letter 21's "an die Genuenſter Fürſt", where both readers read
-      "Fürſt" but could not settle the word before it.
-    points: []
-    options: []
-    links:
-    - label: Oe 1 Bü 9454
-      href: /sources/oe1bu9454/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 317603b4
 - name: The gazetteer
   items:
   - id: t947-augustynow-inhabitants
@@ -582,7 +565,7 @@ groups:
 counts:
   question: 1
   decision: 2
-  task: 7
+  task: 6
   claude: 12
   waiting: 8
-total: 30
+total: 29

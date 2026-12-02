@@ -932,3 +932,5 @@ corrections:
 - {pad: app5320pozgr1181-001, page: 14, find: 'in the one original sum
 
     [ending doubtful], for enumerated', replace: 'in the one original sum, for enumerated', why: 'originali summae (the editor on the spot sheet, 2026-12-02)'}
+- {pad: oe1bu9454-039, page: 1, find: "unhindered to Königsberg[?]. To raise", replace: "unhindered to Königl. [as written]. To raise", why: "nach Königl. reisen: the editor on the spot sheet, 2026-12-02 (t946), restoring the reading before 2026-11-22"}
+- {pad: oe1bu9454-170, page: 2, find: "the crates go off", replace: "the [...] go off", why: "die Wüsten: the editor on the spot sheet, 2026-12-02 (t946), restoring the reading before 2026-11-22; the word gives no sense, and the original's letters stay out of the English"}

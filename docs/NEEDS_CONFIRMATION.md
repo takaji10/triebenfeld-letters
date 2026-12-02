@@ -2418,12 +2418,11 @@ Read `units/ihagrrep7cnr421/notes.md` first.
    not being certain: "Resd.", "acc.", "qu:", "Gr.", "O.", "Ra.", "cop.",
    "instr.", "SüdPreußl.", "v. T. Ets.", "Gen. D. Etc." (the English "[...]"
    for "acc." and "Ra.").
-10. **The sweep's words read on the scans** (Oe 1 Bü 9454, two readers,
-   2026-11-22; `units/oe1bu9454/intake/scripts/four_words_2026_11_22.py`):
-   39 "nach Königs: reisen" (Königsberg[?] in the English), 170 "die
-   Kisten" (crates), 303 "Dem p Über" (a surname) - settled. Open: 21, "an
-   die Genuenſter Fürſt": both readers read "Fürſt", neither the word
-   before; the English "the [...] Prince".
+10. **The sweep's words read on the scans** (Oe 1 Bü 9454): settled by the editor on the spot sheet of
+   2026-12-02 (to-do t946; `units/oe1bu9454/intake/scripts/four_words_2026_12_02.py`): 39 "nach Königl.
+   reisen" and 170 "die Wüsten" (the readings before the readers' change of 2026-11-22 restored), 303 "Dem p
+   Über" confirmed, 21 "an die Geuerſter[?] Fürſt" (the editor: "looks like. I'm not sure"; the English keeps
+   "the [...] Prince").
 
 ## I. HA GR, Rep. 7 C, Nr. 3132: Prusimski's and Jezierski's leave to return, 1803 (added 2026-11-20, branch `trampczynski-family`, published 2026-11-20)
 

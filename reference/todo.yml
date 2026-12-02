@@ -418,20 +418,6 @@ items:
     label: ADWł 85
   nc: ''
   audit_note: ''
-- id: t946-oe1bu9454-scan-words
-  group: Oe 1 Bü 9454
-  title: Check four words from the sweep of Oe 1 Bü 9454 against the scans
-  kind: task
-  text: Split from t114 (Massow is settled). Four words from the sweep of Oe 1 Bü 9454 still need a check
-    against the scans, chiefly letter 21's "an die Genuenſter Fürſt", where both readers read "Fürſt"
-    but could not settle the word before it.
-  options: []
-  links:
-  - type: unit
-    slug: oe1bu9454
-    label: Oe 1 Bü 9454
-  nc: ''
-  audit_note: ''
 - id: t947-augustynow-inhabitants
   group: The gazetteer
   title: 'Augustynów inhabitants: 358 or 368?'
@@ -528,6 +514,12 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t946-oe1bu9454-scan-words-checked
+  title: Check four words from the sweep of Oe 1 Bü 9454 against the scans
+  date: '2026-12-02'
+  answer: Answered on the spot sheet
+  note: 39 "Königl." and 170 "Wüsten" restored (the readers of 2026-11-22 overruled), 303 "Dem" confirmed,
+    21 "die Geuerſter[?] Fürſt" (the editor unsure). The English follows.
 - id: t912-online-addresses
   title: Give the web addresses of the sources that are online
   date: '2026-12-02'

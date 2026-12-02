@@ -6147,3 +6147,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   (the scans); the Kodeks one entry per volume it draws on. Labels are proper names (they show unchanged on the
   German pages): "Archivdatenbank GStA PK", "Landesarchiv Baden-Württemberg", "Wielkopolska Biblioteka Cyfrowa, T. 1".
   Whether the GStA and Landesarchiv pages show images was not checked, so they carry no "catalogue" note.
+- **Two readers agreeing is not proof on a page of 1,400 pixels** (Oe 1 Bü 9454, 2026-12-02): two Sonnet
+  readers had changed "Königl." to "Königs:" (letter 39) and "Wüsten" to "Kisten" (170) on 2026-11-22; on the
+  spot sheet the editor kept the original readings. Where the scan is the archive's low-resolution copy, a
+  change two readers propose goes to the editor before it is applied, unless the sense proves it.

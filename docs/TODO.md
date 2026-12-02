@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 1 question, 2 decision, 7 task, 12 claude, 8 waiting.
+29 open: 1 question, 2 decision, 6 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -225,13 +225,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
       go into the text afterwards.
       Concerns: [ADWł 85](/sources/adwl85/)
-
-## Oe 1 Bü 9454
-
-- [ ] **Check four words from the sweep of Oe 1 Bü 9454 against the scans** (`t946-oe1bu9454-scan-words`, task). Split from t114 (Massow is settled). Four words from the sweep of Oe 1 Bü 9454 still
-      need a check against the scans, chiefly letter 21's "an die Genuenſter Fürſt",
-      where both readers read "Fürſt" but could not settle the word before it.
-      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
 
 ## The gazetteer
 
