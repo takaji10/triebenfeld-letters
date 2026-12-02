@@ -10846,7 +10846,7 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0003_a2-L1_02.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -11321,7 +11321,7 @@
   "sender": "Goldbeck",
   "recipient": "Südpreußische Regierung zu Posen",
   "n_pages": 2,
-  "n_lines": 90,
+  "n_lines": 89,
   "scans": [
    {
     "page": 1,
@@ -11334,8 +11334,8 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
-  "has_damage": true,
+  "uncertainty_count": 0,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
   "places_named": 5,
@@ -11462,7 +11462,7 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -11508,8 +11508,8 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0019_a1-L9_02.jpg"
    }
   ],
-  "uncertainty_count": 7,
-  "has_damage": true,
+  "uncertainty_count": 3,
+  "has_damage": false,
   "rough_transcription": true,
   "mentions": 3,
   "places_named": 5,
@@ -11864,7 +11864,7 @@
     "image": "I_HA_Rep_7_C_Nr_3709_0021_a1-L10_02.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -29755,7 +29755,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0006_a2-L3_01.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 7,
@@ -30414,7 +30414,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0010_a2-L5_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 2,
@@ -30704,7 +30704,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0013_a1-L6_04.jpg"
    }
   ],
-  "uncertainty_count": 5,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 4,
@@ -31411,7 +31411,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0020_a2-L11_01.jpg"
    }
   ],
-  "uncertainty_count": 6,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 3,
@@ -31508,11 +31508,11 @@
     "image": "III_HA_MdA_III_Nr_12765_0027_a2-L15_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
-  "places_named": 6,
+  "places_named": 7,
   "estates": [
    "szetlewek"
   ],
@@ -31651,7 +31651,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0029_a2-L16_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 4,
@@ -31698,7 +31698,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0031_a1-L17_02.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 6,
@@ -31740,7 +31740,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0032_a2-L18_01.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -32202,7 +32202,7 @@
     "image": "III_HA_MdA_III_Nr_12765_0043_a1-L23_02.jpg"
    }
   ],
-  "uncertainty_count": 6,
+  "uncertainty_count": 4,
   "has_damage": true,
   "rough_transcription": true,
   "mentions": 6,

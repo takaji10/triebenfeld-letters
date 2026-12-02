@@ -538,3 +538,101 @@ corrections:
 - {pad: app539680545-007, page: 2, find: "Licznow-\nski, Lernazinski", replace: "Licznerow-\nski, Lernaziński", why: "the scan (2026-12-01)"}
 - {pad: app539680545-007, page: 2, find: "Mühne-\nrowski", replace: "Muhne-\nrowski", why: "the scan (2026-12-01)"}
 - {pad: app539680545-007, page: 2, find: "Wegnerowski,\nWilmanski.", replace: "Weynerowski,\nWilmański.", why: "the scan (2026-12-01)"}
+- {pad: iiihamdaiiinr12765-001, page: 1, find: 'as soon as the general settlement and agreement concerning the Duchy of Warsaw, now in [uncertain: word / progress], comes', replace: 'as soon as the general settlement and negotiation concerning the Duchy of Warsaw, now in progress, comes', why: 'im Werk begriffene ... Auseinandersezung u Unterhandlung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'To Your [etc.] I [uncertain: again I also] the representation', replace: 'To Your [etc.] I reply to the representation', why: 'erwiedere ich auf die Vorstellung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'in due course to the [uncertain: of the cost] Prince of Hohenlohe.', replace: in due course to His Serene Highness the Prince of Hohenlohe., why: 'des Herrn Fürsten v Hohenlohe Durchl. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'As concerns the [uncertain: Bedeuten] of the Frankfurt bank, Mr [illegible] Leixner', replace: 'As concerns the cashier of the Frankfurt bank, Mr Leixner', why: 'den Rendanten der Frankfurtschen Bank (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'into the judicial investigation and the [uncertain: Vorzug / preference],', replace: 'into the judicial investigation and into arrest,', why: 'in die gerichtliche Untersuchung und den Verhaft (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-003, page: 1, find: 'whereby he borrowed upon the asset registered on Kolno and Kamionna for the merchant Simon at its full [uncertain: value] and [...] still to me at a time when the [uncertain: taking of possession] of the estates by [uncertain: the lady] von Miączyńska was already known to him.', replace: 'whereby he lent upon the asset registered on Kolno and Kamionna for the merchant Simon its full value, and out of the bank''s cash holdings, at a time when the seizure of the estates by Frau von Miączyńska was already known to him.', why: 'mit dem vollen Werthe und den baaren Beständen der Bank zu einer Zeit beliehen hat, da ihm die Wegnahme der Güter durch die Frau v. Miączyńska bereits bekannt war (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'on the 12th of [uncertain: en ire] last.', replace: on the 12th of last month., why: 'le 12 du passé mois (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-005, page: 1, find: 'upon the estates of Kamionna and Trąbczyn, in order to press them, the definitive settlement', replace: 'upon the estates of Kamionna and Trąbczyn, but I urge you to await, in order to press them, the definitive settlement', why: 'mais je l''engage à attendre, the words the transcription had skipped (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'In [uncertain: most dutifully reporting] to Your Serene Highness the receipt of your least [uncertain: esteemed] letter of the 12th of last month concerning the reclamation of the Trąbczyn estate, hitherto I at the same time [take the occasion] to [uncertain: empower/notify] you that the [illegible] Minister of State has communicated to me, for further action, your letter addressed to him of < April, in which Your Serene Highness raised your claims respecting Kamionna and Trąbczyn. I have requested the Privy Councillor von Zerboni, in order also to be able to let a further intercession be entered upon on behalf of Your Serene Highness''s claims, to put me fully in possession of the present [uncertain: renunciations/circumstances] with regard to both estates, and I reserve to myself, upon receipt of the [uncertain: information] required thereupon, to send Your Serene Highness word of the steps which I shall thereafter be in a position to take. With the most sincere sympathy and the [uncertain: truest] [uncertain: Vorhaus] for Your Serene Highness, it will be only a matter of earnest duty to meet your wishes in this place also. — Be pleased, Your Excellency, to accept', replace: 'In most obediently reporting to Your Serene Highness the receipt of your most [uncertain: kind] letter of the 12th of last month concerning the reclamation of the Trąbczyn estates, I hasten at the same time to inform you that the Minister of State Baron vom Stein has communicated to me, for further action, your letter addressed to him of 12 April, in which Your Serene Highness raised your claims respecting Kamionna and Trąbczyn. I have requested the Privy Councillor von Zerboni, in order to be able to let a further intercession be entered upon on behalf of Your Serene Highness''s claims, to put me fully in possession of the present circumstances with regard to both estates, and I reserve to myself, upon receipt of the information required thereupon, to give Your Serene Highness word of the steps which I shall thereafter be in a position to take. With the most sincere sympathy and the truest veneration for Your Serene Highness, it will be my earnest duty to meet your wishes in this place also. — Be pleased to accept', why: 'Ihres geneigtesten[?] Schreibens ... gehorsamst melden, beeile ich mich zugleich, Sie zu benachrichtigen, daß mir der H. St. M. Frhr. v. Stein Ihr an ihn gerichtetes Schreiben vom 12 April ... um für die Ansprüche ... gegenwärtigen Verhältnißen ... Auskünfte ... Verehrung ... wird es mir eine angelegentliche Pflicht seyn ... Genehmigen Sie (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'To the urgent[?] Mr von Zerboni Sposetti, [uncertain: Zahlrungen] at Poznań.', replace: 'To the urgent[?] Mr von Zerboni di Sposetti, Right Honourable, at Poznań.', why: 'Zerboni di Sposetti Hochwohlgeb. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 3, find: 'two letters of the Royal Prince of Hohenlohe, to me of 12 Rthl. and to the Minister of State Baron von [uncertain: Stein] of 12 April,', replace: 'two letters of the Prince of Hohenlohe, to me of the 12th of last month and to the Minister of State Baron vom Stein of 12 April,', why: 'des H. Fürsten z Hohenlohe an mich vom 12 v. M. und an den Hr St. M. Frhr. v. Stein (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-006, page: 4, find: 'the [uncertain: Magistel] of the 55,000 Rthl.', replace: 'the capital of the 55,000 Rthl.', why: 'das Capital der 55000 rt. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-011, page: 1, find: 'with the [uncertain: opening], since the request of Hohenlohe concerns a pure matter of grace, that his wish be brought to the knowledge of His [uncertain: Lieut.] Majesty quite in general terms: without direct [uncertain: lecter] [uncertain: sterghung]', replace: 'with the instruction, since the request of Hohenlohe concerns a pure matter of grace, that his wish be brought to the knowledge of His Imperial Majesty quite in general terms: without direct support.', why: 'mit dem Eröfnen ... S. Kais. Maj. ... ohne directe Unter-stützung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-011, page: 1, find: 'will be [uncertain: brought/pressed] to the knowledge of His Majesty the Emperor [uncertain: of H.] through the Royal Legation [uncertain: other].', replace: will be brought to the knowledge of His Majesty the Emperor of Russia through the Royal Legation. H., why: 'S. Maj. dem Kayser v. R. werde gebracht werden. H. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 1, find: 'to support [uncertain: Your] [illegible] application to the best of his ability.', replace: to support your application in this regard to the best of his ability., why: 'und Ihre desfallsigen Antrage bestens zu unterstützen (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 1, find: 'I take this opportunity with pleasure to [text continues, garbled] you a', replace: I take this opportunity with pleasure to, why: 'ergreife ich mit Vergnügen diese Gelegenheit Ihnen (the catchword "einem" belongs to a passage struck out with vertical strokes) (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-012, page: 2, find: 'concerning it, to [illegible/garbled: ''vermögte''] you the assurance of my unaltered and distinguished high esteem and devotion.', replace: 'renew to you the assurance of my unaltered and distinguished high esteem and devotion. [Translator''s note: "renew" (erneuern) is written above a struck word and is not certain; "bitte ich Sie", I ask you, stands above struck words at the head of the page.]', why: 'bitte ich Sie ... zu erneuern[?] (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-013, page: 2, find: 'have been compensated [...], the Prince', replace: 'have been compensated, the Prince', why: 'Entschädigung geworden ist (the struck "worden") (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-013, page: 2, find: 'In that I then [uncertain: Indem ich dann] communicate to Your Right Honourable his wish, I therefore request [illegible] you at the same time to bring the Prince''s request, [...], to the knowledge', replace: 'In communicating his wish to Your Right Honourable, I request you at the same time kindly to bring the Prince''s request to the knowledge', why: 'des Fürsten gefälligst zur Kenntniß und Entscheidung (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: 'Hohenlohe-Ingelfingen, and obligation of 26 March 1803, a capital of 5,000 Rthl [uncertain: Caier]:; the debtor', replace: 'Hohenlohe-Ingelfingen, by a bond of 26 March 1803, a capital of 5,000 Rthl in current money; the debtor', why: 'laut Obligation ... 5000 rt Cour:, der Herr Debitor (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: 'Assigned to: Councillor of Legation Balan.', replace: 'Assigned to: Privy Councillor of Legation Balan.', why: 'Dec: G. L. R. Balan (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 1, find: 'should be pleased to [uncertain: h] declare himself inclined', replace: should be pleased to declare himself inclined, why: 'z erklären[?] (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 2, find: dated Beschr. 21 July 1807, replace: 'dated Dresden, 21 July 1807', why: 'd. d. Dresden (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-015, page: 3, find: 'that I may [uncertain: obtain] my satisfaction', replace: that I may obtain my satisfaction, why: 'er-halte (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 1, find: 'it is [uncertain: Inverderst] necessary', replace: it is first of all necessary, why: 'Zuvörderst (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 1, find: 'and may be [uncertain: berüber.] adjusted,', replace: 'and may be taken into account,', why: 'berück-sichtigt (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 2, find: 'inclined [uncertain: Ingenähmen] the Prince some compensation', replace: inclined to grant the Prince some compensation, why: 'Zugewähren (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 2, find: 'B[erlin], 18 June [18]16.', replace: 'B[erlin], 15 June [18]16.', why: 'B. 15. Juny (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 2, find: 'To Mr von Schöler [uncertain: in] St Petersburg', replace: To Mr von Schöler at St Petersburg, why: 'zu St. Petersburg (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-016, page: 3, find: at the same time etc. he is requested, replace: 'at the same time, however, he is requested', why: 'Zugleich aber ersuche (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 1, find: 'If [uncertain: Ewohnfrau] therein declares', replace: If Your Right Honourable therein declares, why: 'Wenn Ew Hochwohlgeb. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 1, find: 'for the loss of Szetlewek and Trąbczyn, without consideration here, [text lost] desire thereby.', replace: 'for the loss of Szetlewek and Trąbczyn, desire your claim to be considered therein.', why: 'Ihre Berücksichtigung hier-bei verlangen (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 2, find: 'the information [illegible] received later', replace: the information received later, why: 'die später eingegangene Nachricht (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 2, find: 'request [uncertain: Your] Right Honourable', replace: request Your Right Honourable, why: 'Ew Hoch-wohlgebohren (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-017, page: 2, find: '1 Jul[illegible]', replace: 17 Jul, why: '17 Jul (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-018, page: 1, find: No 360. B. received, replace: No 6360. B. received, why: 'No 6360 (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-018, page: 1, find: 'The petitioner
+
+
+    is to be made acquainted with
+
+
+    what to [uncertain: thee]
+
+
+    royal out
+
+
+    ship under
+
+
+    the 22 June
+
+
+    [uncertain: were succumbed]
+
+
+    is to be made
+
+
+    known, and
+
+
+    the to [uncertain: röhen]
+
+
+    that according to
+
+
+    the situation of
+
+
+    the circumstances
+
+
+    nothing more
+
+
+    can be done
+
+
+    [...]', replace: 'The petitioner is to be made acquainted with what was issued to the royal legation under the 22nd of June, and [uncertain: told] that according to the situation of the circumstances nothing more can be done.', why: 'an die konigl Gesandt-schaft unter den 22 Juny erlassen worden ... nichts geschehen könne (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'to communicate to His Serene Highness, in the enclosure,', replace: 'to communicate to Your Serene Highness, in the enclosure,', why: 'E. Durchl. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-021, page: 1, find: 'sought by Your [Serene Highness] for the estates', replace: sought by Your Serene Highness for the estates, why: 'von E. Durchl. nachgesuchten (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 1, find: 'Mr von Schuckmann, c[illegible] 716 B.', replace: 'Mr von Schuckmann, Your Excellency. 716 B.', why: 'Herrn v Schuckmann Exc. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 1, find: 'which I have the honour most obediently to communicate to Your Excellency herewith in copy, entire, and', replace: 'which I have the honour most obediently to communicate to Your Excellency herewith in copy, and', why: 'ganz ergebenst mitzutheilen (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 2, find: 'had [uncertain: nonetheless] granted', replace: had nonetheless granted, why: 'nicht desto weniger (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-023, page: 2, find: 'the more so as only the whereabouts of the petitioners, whose possessions lie in the district of the government at Opole, is not more precisely known,', replace: 'the more so as the whereabouts of the petitioners, whose possessions lie in the district of the government at Opole, is not more precisely known to me,', why: 'als mir der Aufenthalt der Bittsteller ... nicht näher bekannt ist (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-024, page: 1, find: 'As to what was to Count von Bethusy the claim, derived', replace: 'As to the claim of Count von Bethusy, derived', why: 'Was der von dem Grafen von Bethusy ... hergeleiteter Anspruch (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-024, page: 1, find: No. 3053. 13. received, replace: No. 3053. B. received, why: 'Nr. 3053. B. (scan check, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-022, page: 5, find: Sup. No. 2432., replace: Sub No. 2432., why: 'sub No. 2432 (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 1, find: 'md Bamg[text lost]t', replace: md Baumgart, why: 'Baumgart (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-005, page: 2, find: acc. the 3rd., replace: acc. the 7th., why: 'acc. d. 7. (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 1, find: '[illegible] the files were to be sent to Warsaw [illegible]. [illegible] the decision of the first instance [illegible] the Government has not reported; Your Serene Highness''s authorised agent will also [uncertain: hoch] have been informed already, or will be informed without delay. In [illegible]sching[illegible] [illegible] from the one side or the other', replace: 'according to which the files were to be sent to Warsaw for the drawing up of the judgment. How the decision of the first instance turned out the Government has not reported; but Your Serene Highness will already have been informed of it by your authorised agent, or will be informed without delay. As regards the appeal to be lodged by the one side or the other,', why: 'the insertion in the margin: nach welcher die Acten zur Abfassung des Urthels nach Warschau versendet werden sollten. Wie die Entscheidung erster Instanz ausgefallen sey, hat die Regierung nicht angezeigt, Ew. Durchlaucht werden aber durch hoch[?] Herrn Mandatarium ... In Ansehung der von der einen oder andern Seite zu ergreifenden Appellation (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 2, find: '[illegible] to the appellant. Meanwhile the order stands', replace: the order meanwhile stands, why: 'zu ergreifenden Appellation verbleibt es indeßen bey der Verfügung (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-009, page: 2, find: 'so that, [uncertain: finden] in accordance with Your Serene Highness''s request, the Poznań Government takes no [text lost] part in the decision.', replace: 'so that in future, in accordance with Your Serene Highness''s request, the Poznań Government takes no disturbing part in the decision.', why: 'so daß für die Folge ... keinen störenden Antheil nimmt (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-010, page: 1, find: 'Baron [uncertain: Freyht] von der Reck', replace: Baron von der Reck, why: 'Freyh. v. d. Reck (scan check, 2026-12-02)'}
+- {pad: ihagrrep7cnr3709-010, page: 1, find: 'has been [uncertain: beim] sent back by the Superior Appeal Senate, and that she is [?] therefore has its publication to await.', replace: 'has already been sent back by the Superior Appeal Senate, and that she therefore has to await its publication.', why: 'bereits remittirt sey, und sie also die publication abzuwarten habe (scan check, 2026-12-02)'}

@@ -65,3 +65,5 @@ Free: the readers are part of the session; no paid model run.
 | Kalisz Gr.414 | 2026-12-01, with the copies in Konin Gr.142 | 7 corrections; 3 questions | 2026-12-02 |
 | Kalisz Gr.425 | 2026-12-01 | 3 corrections; 1 question | 2026-12-02 |
 | Konin Gr.136 (leaves 121v, 122) | 2026-12-01 | a skipped line and word, 6 more; 5 questions | 2026-12-02 |
+| Nr. 12765 (all but doc. 10, done 2026-12-01) | 2026-12-02, Claude and two readers | 120 corrections; 6 questions (t956) | 2026-12-02 |
+| Nr. 3709 | 2026-12-02, Claude and two readers (docs 1-3 read again) | 30 corrections; 2 questions (t956) | 2026-12-02 |

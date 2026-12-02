@@ -7952,7 +7952,7 @@ dormowo:
     unit_label: Oe 1 Bü 14525
     n: 1
 dresden:
-  docs: 24
+  docs: 25
   span: 1799–1827
   letters:
   - id: '97'
@@ -8064,6 +8064,11 @@ dresden:
     uid: oe1bu9454-274
     url: /documents/oe1bu9454/274/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '15'
+    uid: iiihamdaiiinr12765-15
+    url: /documents/iiihamdaiiinr12765/15/
+    unit_label: III. HA MdA, III Nr. 12765
     n: 1
   - id: '5'
     uid: iiihamdaiiinr12366-5

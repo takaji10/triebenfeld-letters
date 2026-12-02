@@ -53,7 +53,7 @@ Letters of Triebenfeld to Hohenlohe-Ingelfingen, including those written from Vi
 
 The text was transcribed from the scans by an AI system and supplied by the editor. Claude proposed corrections to the transcription. A word was changed only where an independent witness supported the change, such as a second copy of the text, the same word written clearly elsewhere or a fixed formula. Words that remain doubtful were left as transcribed. The editor checked a random twenty of the changes against the scans and found all twenty right.
 
-Claude cropped every set of initials from the scans and laid them side by side. They sort into four hands, which the editor confirmed as Hardenberg, Stägemann, Hoffmann and Balan; the names are filled out in square brackets.
+Claude cropped every set of initials from the scans and laid them side by side. They sort into four hands, which the editor confirmed as Hardenberg, Stägemann, Hoffmann and Balan; the names are filled out in square brackets. In December 2026 Claude and two AI readers compared the whole transcription word by word with the scans and corrected it where the page is plain.
 
 ### Translation and summaries
 

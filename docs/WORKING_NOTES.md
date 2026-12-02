@@ -6111,3 +6111,15 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   SendMessage; it had written a partial file.
 - **A Python script that holds backslashes is written with the Write tool**: a heredoc halved the `\\` of
   a replacement again (2026-12-01).
+- **The scan check, group 2** (2026-12-02): four batches, a led and a blind Sonnet reader each. (1) **A
+  reader that opens many images at once can lose them to a request limit and then write the page "from
+  context"**: the blind reader of Nr. 3709 did so for 26 bands and said so; its pages were deleted and read
+  again by a reader told to open one band per message. Always read the "bands-not-opened" line and the
+  report before using a reader's file. (2) **Vertical strokes through a draft's passage are a deletion**:
+  both readers reported "skipped lines" in Hardenberg's draft of 20 April 1816 that are a struck passage
+  replaced by a margin insertion; look before inserting. (3) **A figure is settled by the document's own
+  arithmetic** where it can be (55000 + 6000 = 61,000 écus against a reader's 53000). (4) **Changing a
+  corpus line breaks every record keyed on its text**: after the corrections, `office_notes.yml`,
+  `hand_notes.yml` and a hand row of `paragraph_decisions.csv` ("Was Kämen betrift") had to be given the new
+  wording, and build_db's "first line found 0 times" warnings are where to look; removing a line means
+  shifting `page_scan_map.csv` by hand.

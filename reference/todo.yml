@@ -610,7 +610,7 @@ items:
   - 'Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen");
     53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425
     (170) and Konin Gr.136 (540)'
-  - 'Group 2: Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain"
+  - 'Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain"
     in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)'
   - 'Group 3: Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin
     audit'
@@ -697,6 +697,47 @@ items:
   - type: unit
     slug: app53150kaliszgr425
     label: Kalisz Gr.425
+  nc: ''
+  audit_note: ''
+- id: t956-scan-check-group2-questions
+  group: The holdings (found 2026-12-01)
+  title: 'The scan check, group 2: the readings the page does not settle, and the registry marks'
+  kind: question
+  text: 'Reading group 2 against the scans (docs/SCAN_CHECK_PLAN.md) corrected what the page shows plainly
+    in the Hohenlohe compensation file (III. HA MdA, III Nr. 12765: 120 places) and in the file on Michalina''s
+    suit (I. HA GR, Rep. 7 C, Nr. 3709: 30 places). These places it does not settle; each now stands as
+    transcribed (or with Claude''s reading marked [?]). The last point is a question of policy: both transcriptions
+    leave out most registry marks and receipt stamps in the margins.'
+  points:
+  - 'Nr. 12765, Hardenberg''s draft of 6 June 1815 (0012_a2): "Ihres geneigtesten[?] Schreibens" (Claude)
+    or "geehrtesten" (a reader); and "auch in hiesige Ihren Wünschen", a word written above struck words
+    (perhaps "hierin")'
+  - 'Nr. 12765, the fair copy to the Prince of May 1815 (0015_a2): a small "3" is pencilled into the blank
+    day ("den 3ten May 1815"), but the letter answers the Prince''s of 12 May; left blank'
+  - 'Nr. 12765, Hardenberg''s draft of 20 April 1816 (0022_a1): "zu erneuern[?]", the word written above
+    the struck "genehmigen" (readers: vermögte, vermögen)'
+  - 'Nr. 12765, the widow von Brehmer''s petition (0026_a2, 0027_a1): she writes "Szettlebeck", plainly;
+    the transcription has the edition''s Szettlewek. Keep, or print as written?'
+  - 'Nr. 12765, the draft to Schöler of 29 April 1816 (0023_a1): "gelegenheit lediglich als Gnadensache
+    / betrachten muss": a word above struck words, and "zu betrachten ist" with "ist" perhaps struck;
+    "muss" is not on the page'
+  - 'Nr. 3709, the King''s order of 7 December 1800 (0012_a2): "d. 13. sämmtl. per Post u. zum Inh." (the
+    readers: zur Post; zum Inf.) and the signature "Schroener" (or Schroeder)'
+  - 'Both files: the registry marks and receipt stamps in the margins are left out by the transcriptions
+    (in Nr. 12765 for example "C. 558. pr. 31. Dec. 1814" and "Z. 23/11" on document 1, the numbers 5034,
+    8003 and 805; in Nr. 3709 "5021. B. 2786"). Add them where they stand, or leave them out as now?'
+  options:
+  - Take Claude's readings, and leave the marks out
+  - Take Claude's readings, and add the marks
+  - Show me a spot sheet with the crops
+  - Leave them as they are
+  links:
+  - type: unit
+    slug: iiihamdaiiinr12765
+    label: III. HA MdA, III Nr. 12765
+  - type: unit
+    slug: ihagrrep7cnr3709
+    label: I. HA GR, Rep. 7 C, Nr. 3709
   nc: ''
   audit_note: ''
 done:

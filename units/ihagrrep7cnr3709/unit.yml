@@ -134,6 +134,8 @@ prepared:
     de: Der Herausgeber transkribierte die Akte mit einem Handschriftenerkennungsmodell und las die französische Bittschrift ein zweites Mal. Die Transkription wurde danach korrigiert, wo etwas die Lesung beweist, etwa derselbe Satz im Urteil und in den daraus geschriebenen Entwürfen, eine feste Formel oder eine Form, die kein Wort ist. Die Unterschriften der Räte in Posen wurden mit dem Verzeichnis dieses Gerichts im preußischen Staatshandbuch für 1800 und 1801 gelesen.
   - en: The initials on the papers issued in the Grand Chancellor's name are one hand throughout and are given as "G[oldbeck]".
     de: Die Paraphen auf den im Namen des Großkanzlers ausgefertigten Papieren stammen durchgehend von einer Hand und sind als „G[oldbeck]“ gegeben.
+  - en: In December 2026 Claude and two AI readers compared the whole transcription word by word with the scans and corrected it where the page is plain.
+    de: Im Dezember 2026 verglichen Claude und zwei KI-Leser die gesamte Transkription Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
   translation:
   - l-claude
   - l-auto-check

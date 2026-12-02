@@ -1446,8 +1446,8 @@
   initial_en: "R"
   sort_de: "rendant"
   initial_de: "R"
-  docs: 8
-  docs_list: [{"url": "/documents/oe1bu14526/5/", "text": "Oe 1 Bü 14526, 5"}, {"url": "/documents/oe1bu14526/4/", "text": "Oe 1 Bü 14526, 4"}, {"url": "/documents/oe1bu9454/163/", "text": "Oe 1 Bü 9454, 163"}, {"url": "/documents/oe1bu9454/174/", "text": "Oe 1 Bü 9454, 174"}, {"url": "/documents/oe1bu14526/22/", "text": "Oe 1 Bü 14526, 22"}, {"url": "/documents/oe1bu9454/173/", "text": "Oe 1 Bü 9454, 173"}, {"url": "/documents/iiihamdaiiinr12765/6/", "text": "III. HA MdA, III Nr. 12765, 6"}, {"url": "/documents/iiihamdaiiinr12765/10/", "text": "III. HA MdA, III Nr. 12765, 10"}]
+  docs: 9
+  docs_list: [{"url": "/documents/oe1bu14526/5/", "text": "Oe 1 Bü 14526, 5"}, {"url": "/documents/oe1bu14526/4/", "text": "Oe 1 Bü 14526, 4"}, {"url": "/documents/oe1bu9454/163/", "text": "Oe 1 Bü 9454, 163"}, {"url": "/documents/oe1bu9454/174/", "text": "Oe 1 Bü 9454, 174"}, {"url": "/documents/oe1bu14526/22/", "text": "Oe 1 Bü 14526, 22"}, {"url": "/documents/oe1bu9454/173/", "text": "Oe 1 Bü 9454, 173"}, {"url": "/documents/iiihamdaiiinr12765/3/", "text": "III. HA MdA, III Nr. 12765, 3"}, {"url": "/documents/iiihamdaiiinr12765/6/", "text": "III. HA MdA, III Nr. 12765, 6"}, {"url": "/documents/iiihamdaiiinr12765/10/", "text": "III. HA MdA, III Nr. 12765, 10"}]
 - id: "conducteur"
   kind: "law"
   lang: "de_fr"

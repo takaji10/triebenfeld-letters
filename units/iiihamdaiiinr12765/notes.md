@@ -377,3 +377,29 @@ The model translated each document with its reading notes and doubtful words in 
 ### Open points
 
 Some words remain unread and are listed for the editor. A few clauses and office marks that are on the scans but not in the transcription have not been added. No themes have been assigned to these documents.
+
+## The scan check of 2026-12-02 (docs/SCAN_CHECK_PLAN.md, group 2)
+
+Every page but Stägemann's note of 1815 (corrected 2026-12-01) was read against the scans by Claude and two
+Sonnet readers (one led, one blind) and corrected where the page is plain: 120 places, the record in
+`transcription_decisions.csv` and `intake/changes.yml`; the English (53 corrections in
+`reference/english_corrections.yml`) and the summaries follow. The worst page was Hardenberg's draft of
+6 June 1815 (0012_a2), whose transcription was barely German ("Ihrer geringsten Schreibes", "Vorhaus"); the
+Minister of State there is Stein ("H. St. M. Frhr. v. Stein ... vom 12 April", as the cover to Zerboni below
+it and the French draft say). Skipped words put back: "mais je l'engage à attendre" (0010_a2), "zur
+Kenntniß" (0033_a2), "auf" (0037_a2). Struck words taken out (laut, the first nicht, sich, ergebensten,
+wor-den, "ich daher von"). The figure 55000 écus (0008_a1) stands against a reader's 53000: the letter's
+own sum, 6000 + 55000 = 61,000, proves it. The date of the decree of June 1816 is the 15th, as the rulings
+already had it. Kept as the edition's: the standardised Trąbczyn (EDITORIAL_RULES), the Polish names.
+
+Not a gap: in Hardenberg's draft of 20 April 1816 (0021_a2, 0022_a1) a passage in the main column ("da
+dieselbe dem königlichen Gesandten vorerst nur im Allgemeinen hat angekündigt werden können, wird es mir
+jedoch zu einem besondern Vergnügen gereichen ... förderlich werden zu können") is struck through with
+vertical strokes and replaced by the insertion E in the margin; both readers reported it as skipped lines.
+The catchword "einem" at the foot of 0021_a2 belongs to it.
+
+The registry marks and receipt stamps in the margins (C. 558. pr. 31. Dec. 1814, Z. 23/11, the numbers
+5034, 8003, 805 and others) were left out by the transcription and are not added; the editor is asked
+(to-do t956). Left with the editor (t956): "geneigtesten[?]" (0012_a2), "hiesige" (0012_a2), the pencilled
+"3" in the fair copy's date (0015_a2), "zu erneuern[?]" (0022_a1), "Szettlebeck" as the widow writes it
+(0026_a2, 0027_a1), "betrachten muss" (0023_a1).

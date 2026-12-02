@@ -37,7 +37,7 @@ Die Verleihung von 1796: <a href="{{ '/de/quellen/ihagrrep7cnr3570/' | relative_
 
 ### Transkription
 
-Der Herausgeber transkribierte die Akte mit einem Handschriftenerkennungsmodell und las die französische Bittschrift ein zweites Mal. Die Transkription wurde danach korrigiert, wo etwas die Lesung beweist, etwa derselbe Satz im Urteil und in den daraus geschriebenen Entwürfen, eine feste Formel oder eine Form, die kein Wort ist. Die Unterschriften der Räte in Posen wurden mit dem Verzeichnis dieses Gerichts im preußischen Staatshandbuch für 1800 und 1801 gelesen. Die Paraphen auf den im Namen des Großkanzlers ausgefertigten Papieren stammen durchgehend von einer Hand und sind als „G[oldbeck]“ gegeben.
+Der Herausgeber transkribierte die Akte mit einem Handschriftenerkennungsmodell und las die französische Bittschrift ein zweites Mal. Die Transkription wurde danach korrigiert, wo etwas die Lesung beweist, etwa derselbe Satz im Urteil und in den daraus geschriebenen Entwürfen, eine feste Formel oder eine Form, die kein Wort ist. Die Unterschriften der Räte in Posen wurden mit dem Verzeichnis dieses Gerichts im preußischen Staatshandbuch für 1800 und 1801 gelesen. Die Paraphen auf den im Namen des Großkanzlers ausgefertigten Papieren stammen durchgehend von einer Hand und sind als „G[oldbeck]“ gegeben. Im Dezember 2026 verglichen Claude und zwei KI-Leser die gesamte Transkription Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
 
 ### Übersetzung und Zusammenfassungen
 
