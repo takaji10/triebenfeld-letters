@@ -375,27 +375,6 @@ groups:
     note: ''
     editor_note: ''
     h: 4731a57f
-  - id: t122-open-points-from-the
-    title: Rule on the open points found in the rewritten summaries
-    kind: task
-    text: 'When all 649 English summaries were rewritten, these points came up. Letter 64 is dated 6 December
-      1809 but reports Queen Louise''s death, which was on 19 July 1810. Letter 232 is dated 16 June 1811
-      but its content belongs to 1812, and letter 257 (7 October 1814) cites a representation of 23 October.
-      Recipients or writers do not fit the text in letters 001a, 036, 047, 224 and 072. In letter 74c,
-      the "Court of Appeal" is the Superior Court of Justice at Berlin. Nr. 421 gives the cabinet order
-      as 14 September 1796 in document 1 but "the 16th" in documents 4 and 5. Oe 1 Bü 14525, document
-      14: the base is 199,463 Reichsthaler, not 186,943. Please rule on each.'
-    points: []
-    options: []
-    links:
-    - label: Oe 1 Bü 9454
-      href: /sources/oe1bu9454/
-    - label: Nr. 421
-      href: /sources/ihagrrep7cnr421/
-    nc: The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)
-    note: ''
-    editor_note: ''
-    h: 1ef91abc
   - id: t123-write-glossary-entries-for
     title: Write glossary entries for desiatin, sazhen and mansi
     kind: claude
@@ -527,7 +506,7 @@ groups:
 counts:
   question: 0
   decision: 2
-  task: 5
+  task: 4
   claude: 12
   waiting: 8
-total: 27
+total: 26

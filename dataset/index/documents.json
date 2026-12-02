@@ -21344,8 +21344,8 @@
   "date_precision": "day",
   "date_source": "signature",
   "place": "Öhringen[?]",
-  "sender": "",
-  "recipient": "",
+  "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "von Triebenfeld",
   "n_pages": 8,
   "n_lines": 281,
   "scans": [
@@ -21390,7 +21390,7 @@
     "image": "Oe_1_Bu_9454_0069_a-L36_08.jpg"
    }
   ],
-  "uncertainty_count": 12,
+  "uncertainty_count": 11,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 5,
@@ -22174,7 +22174,7 @@
   "date_source": "supplied",
   "place": "Kontop[?]",
   "sender": "von Triebenfeld",
-  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "",
   "n_pages": 5,
   "n_lines": 133,
   "scans": [
@@ -23146,76 +23146,6 @@
   "permalink": "/documents/oe1bu9454/65/"
  },
  {
-  "uid": "oe1bu9454-64",
-  "unit": "oe1bu9454",
-  "letter_id": "64",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1809-12-06",
-  "date_precision": "day",
-  "date_source": "signature",
-  "place": "Unknown",
-  "sender": "von Triebenfeld",
-  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
-  "n_pages": 6,
-  "n_lines": 162,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0120_b",
-    "image": "Oe_1_Bu_9454_0120_b-L64_01.jpg"
-   },
-   {
-    "page": 2,
-    "page_id": "0121_a2",
-    "image": "Oe_1_Bu_9454_0121_a2-L64_02.jpg"
-   },
-   {
-    "page": 3,
-    "page_id": "0122_a1",
-    "image": "Oe_1_Bu_9454_0122_a1-L64_03.jpg"
-   },
-   {
-    "page": 4,
-    "page_id": "0123_a2",
-    "image": "Oe_1_Bu_9454_0123_a2-L64_04.jpg"
-   },
-   {
-    "page": 5,
-    "page_id": "0124_a1",
-    "image": "Oe_1_Bu_9454_0124_a1-L64_05.jpg"
-   },
-   {
-    "page": 6,
-    "page_id": "0124_a2",
-    "image": "Oe_1_Bu_9454_0124_a2-L64_06.jpg"
-   }
-  ],
-  "uncertainty_count": 10,
-  "has_damage": true,
-  "rough_transcription": false,
-  "mentions": 9,
-  "places_named": 9,
-  "estates": [
-   "koschentin",
-   "bischdorf",
-   "mollna",
-   "zagorowo",
-   "witow"
-  ],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "partly garbled",
-  "title": "letter 64",
-  "path": "documents/oe1bu9454-64.json",
-  "text_path": "text/oe1bu9454-64.txt",
-  "permalink": "/documents/oe1bu9454/64/"
- },
- {
   "uid": "oe1bu9454-63",
   "unit": "oe1bu9454",
   "letter_id": "63",
@@ -24038,6 +23968,76 @@
   "path": "documents/oe1bu9454-198.json",
   "text_path": "text/oe1bu9454-198.txt",
   "permalink": "/documents/oe1bu9454/198/"
+ },
+ {
+  "uid": "oe1bu9454-64",
+  "unit": "oe1bu9454",
+  "letter_id": "64",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1810-07",
+  "date_precision": "inferred",
+  "date_source": "inferred",
+  "place": "Unknown",
+  "sender": "von Triebenfeld",
+  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "n_pages": 6,
+  "n_lines": 161,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0120_b",
+    "image": "Oe_1_Bu_9454_0120_b-L64_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0121_a2",
+    "image": "Oe_1_Bu_9454_0121_a2-L64_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0122_a1",
+    "image": "Oe_1_Bu_9454_0122_a1-L64_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0123_a2",
+    "image": "Oe_1_Bu_9454_0123_a2-L64_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0124_a1",
+    "image": "Oe_1_Bu_9454_0124_a1-L64_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0124_a2",
+    "image": "Oe_1_Bu_9454_0124_a2-L64_06.jpg"
+   }
+  ],
+  "uncertainty_count": 10,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 9,
+  "places_named": 9,
+  "estates": [
+   "koschentin",
+   "bischdorf",
+   "mollna",
+   "zagorowo",
+   "witow"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "partly garbled",
+  "title": "letter 64",
+  "path": "documents/oe1bu9454-64.json",
+  "text_path": "text/oe1bu9454-64.txt",
+  "permalink": "/documents/oe1bu9454/64/"
  },
  {
   "uid": "oe1bu9454-203",
@@ -25453,8 +25453,8 @@
   "date_precision": "inferred",
   "date_source": "inferred",
   "place": "Unknown",
-  "sender": "",
-  "recipient": "",
+  "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "von Triebenfeld",
   "n_pages": 4,
   "n_lines": 121,
   "scans": [
@@ -26022,8 +26022,8 @@
   "date_precision": "day",
   "date_source": "supplied",
   "place": "Unknown",
-  "sender": "",
-  "recipient": "",
+  "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "von Triebenfeld",
   "n_pages": 4,
   "n_lines": 102,
   "scans": [
@@ -26377,7 +26377,7 @@
   "repository": "hzan-neuenstein",
   "date_iso": "1812-06-16",
   "date_precision": "day",
-  "date_source": "supplied",
+  "date_source": "dateline",
   "place": "Kopojno",
   "sender": "von Triebenfeld",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
@@ -27046,49 +27046,6 @@
   "path": "documents/oe1bu9454-241.json",
   "text_path": "text/oe1bu9454-241.txt",
   "permalink": "/documents/oe1bu9454/241/"
- },
- {
-  "uid": "oe1bu9454-257",
-  "unit": "oe1bu9454",
-  "letter_id": "257",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1814-10-07",
-  "date_precision": "day",
-  "date_source": "signature",
-  "place": "Unknown",
-  "sender": "",
-  "recipient": "",
-  "n_pages": 1,
-  "n_lines": 17,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0472_b",
-    "image": "Oe_1_Bu_9454_0472_b-L257_01.jpg"
-   }
-  ],
-  "uncertainty_count": 6,
-  "has_damage": true,
-  "rough_transcription": false,
-  "mentions": 1,
-  "places_named": 0,
-  "estates": [
-   "schlawenschitz",
-   "lassowitz",
-   "oppurg"
-  ],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "partly garbled",
-  "title": "letter 257",
-  "path": "documents/oe1bu9454-257.json",
-  "text_path": "text/oe1bu9454-257.txt",
-  "permalink": "/documents/oe1bu9454/257/"
  },
  {
   "uid": "oe1bu9454-242",
@@ -27909,6 +27866,49 @@
   "path": "documents/oe1bu9454-256.json",
   "text_path": "text/oe1bu9454-256.txt",
   "permalink": "/documents/oe1bu9454/256/"
+ },
+ {
+  "uid": "oe1bu9454-257",
+  "unit": "oe1bu9454",
+  "letter_id": "257",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1814-12-07",
+  "date_precision": "day",
+  "date_source": "signature",
+  "place": "Unknown",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 1,
+  "n_lines": 17,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0472_b",
+    "image": "Oe_1_Bu_9454_0472_b-L257_01.jpg"
+   }
+  ],
+  "uncertainty_count": 6,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 0,
+  "estates": [
+   "schlawenschitz",
+   "lassowitz",
+   "oppurg"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "partly garbled",
+  "title": "letter 257",
+  "path": "documents/oe1bu9454-257.json",
+  "text_path": "text/oe1bu9454-257.txt",
+  "permalink": "/documents/oe1bu9454/257/"
  },
  {
   "uid": "oe1bu9454-258",
@@ -28953,7 +28953,7 @@
   "date_source": "dateline",
   "place": "Wien",
   "sender": "von Triebenfeld",
-  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "Hardenberg",
   "n_pages": 1,
   "n_lines": 25,
   "scans": [

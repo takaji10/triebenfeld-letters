@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-27 open: 2 decision, 5 task, 12 claude, 8 waiting.
+26 open: 2 decision, 4 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -178,18 +178,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **Supply the literature's title pages for thumbnails** (`t119-supply-the-literature-s`, waiting). On the redesigned Literature page each work is meant to show a thumbnail of its title
       page. You said you would supply the title pages that exist; until then no typeset
       tiles are shown instead. Nothing to do until you send them.
-
-- [ ] **Rule on the open points found in the rewritten summaries** (`t122-open-points-from-the`, task). When all 649 English summaries were rewritten, these points came up. Letter 64 is dated
-      6 December 1809 but reports Queen Louise's death, which was on 19 July 1810.
-      Letter 232 is dated 16 June 1811 but its content belongs to 1812, and letter 257
-      (7 October 1814) cites a representation of 23 October. Recipients or writers do
-      not fit the text in letters 001a, 036, 047, 224 and 072. In letter 74c, the "Court
-      of Appeal" is the Superior Court of Justice at Berlin. Nr. 421 gives the cabinet
-      order as 14 September 1796 in document 1 but "the 16th" in documents 4 and 5. Oe 1
-      Bü 14525, document 14: the base is 199,463 Reichsthaler, not 186,943. Please rule
-      on each.
-      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/), [Nr. 421](/sources/ihagrrep7cnr421/)
-      Full discussion: NEEDS_CONFIRMATION, "The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)".
 
 - [ ] **Write glossary entries for desiatin, sazhen and mansi** (`t123-write-glossary-entries-for`, claude). The Russian land measures desiatin and sazhen, and the Latin land measure mansus (plural
       mansi), appear in documents and summaries but have no glossary entry yet. Claude

@@ -108,7 +108,6 @@ dates:
     "276": [1815, 3, 4, "day"]
     "109": [1801, 1, 31, "day"]
     "186": [1810, 8, 29, "day"]
-    "232": [1812, 6, 16, "day"]
     "72": [1812, 2, 23, "day"]
     "72b": [1812, 3, 12, "day"]
     "72c": [1812, 3, 8, "day"]
@@ -137,7 +136,8 @@ dates:
     "8": [1814, 12, null, "inferred", "early December 1814: written on receiving three letters of 8, 25 and 27 November, from Vienna, where the Courland heirs' 112,000 rt and Kircheisen as guardian are the business of those weeks. The first page may be missing"]
     "9": [1815, 1, null, "inferred", "about January 1815, at Vienna: like letter 265a (8 Jan 1815) it waits only for the advance of 112/m Rthl to be granted, after the Transact of 1811; Beguelin, Barbe and the Koschentin business are those of the Vienna letters of that winter (8, 13). A single damaged leaf; its beginning, date and signature are lost"]
     "254": [1814, 11, null, "inferred", "late November 1814: filed between 253 (26 Nov 1814) and 255 (30 Nov 1814); he has been in Vienna about 12 weeks. Enclosure 254 b (Breslau, 2 May 1809) is a separate receipt"]
-    "62": [1809, 9, null, "inferred", "between L61 (31 Aug 1809) and L64 (6 Dec 1809)"]
+    "62": [1809, 9, null, "inferred", "between L61 (31 Aug 1809) and L63 (16 Dec 1809)"]
+    "64": [1810, 7, null, "inferred", "late July 1810: opens with news that Queen Louise died at Strelitz on the 19th at 9 a.m. (19 July 1810); the pencil '1809' at bottom-left is an archivist's error"]
     "183": [1806, 5, null, "inferred", "between L182 (May 1806) and L184 (15 May 1806)"]
     "215": [1811, 7, null, "inferred", "between L214 (21 Jul 1811) and L216 (29 Jul 1811)"]
     "224": [1811, 12, null, "inferred", "between L223 (4 Dec 1811) and L226 (20 Dec 1811)"]
@@ -151,6 +151,7 @@ dates:
     "4": [1815, 3, 19, "day"]    # "19ten Mertz 1815"
     "13": [1815, 2, 21, "day"]
     "247": [1814, 10, 28, "day"]  # "Wien den 28ten Octob. 1814."; the parser took 1799 from the enclosure (editor checked the scan, 2026-09-30)
+    "232": [1812, 6, 16, "day"]   # "Kopojno d. 16t Juny 1812" (checked on scan, 2026-12-02, t122)
     "300": [1816, 1, 20, "day"]   # "d 20t Januar", the year torn away; the archive's pencil note on page 1 reads "20. Jan 1816" (new crop, 2026-10-15)
 
   # Undated and left so.

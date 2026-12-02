@@ -318,27 +318,6 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t122-open-points-from-the
-  group: Places, people and the glossary (site overhaul, planned 2026-11-24)
-  title: Rule on the open points found in the rewritten summaries
-  kind: task
-  text: 'When all 649 English summaries were rewritten, these points came up. Letter 64 is dated 6 December
-    1809 but reports Queen Louise''s death, which was on 19 July 1810. Letter 232 is dated 16 June 1811
-    but its content belongs to 1812, and letter 257 (7 October 1814) cites a representation of 23 October.
-    Recipients or writers do not fit the text in letters 001a, 036, 047, 224 and 072. In letter 74c, the
-    "Court of Appeal" is the Superior Court of Justice at Berlin. Nr. 421 gives the cabinet order as 14
-    September 1796 in document 1 but "the 16th" in documents 4 and 5. Oe 1 Bü 14525, document 14: the
-    base is 199,463 Reichsthaler, not 186,943. Please rule on each.'
-  options: []
-  links:
-  - type: unit
-    slug: oe1bu9454
-    label: Oe 1 Bü 9454
-  - type: unit
-    slug: ihagrrep7cnr421
-    label: Nr. 421
-  nc: The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)
-  audit_note: ''
 - id: t123-write-glossary-entries-for
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
   title: Write glossary entries for desiatin, sazhen and mansi
@@ -482,6 +461,17 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t122-open-points-from-the
+  title: Rule on the open points found in the rewritten summaries
+  date: '2026-12-02'
+  answer: All recommendations approved
+  note: 'Oe 1 Bü 9454: L64 phantom "6 Xbr 1809" removed and inferred [1810-07] (Queen Louise died 19 July
+    1810); L232 "1811" -> "1812"; L257 "7. Oct." -> "7. Xbr. 1814" (1814-12-07); L36 "Concept",
+    "Hochwohlgebohrner", "Nichts" (draft from Prince Hohenlohe to Triebenfeld, not Charlotte); correspondents
+    and summaries updated for 1a (to Hardenberg), 36, 47 (recipient cleared), 72, 224; L74c summary aligned
+    to "Royal Prussian Superior Court of Justice at Berlin". Nr. 421 docs 1/4/5 kept as written with Mondro''s
+    date slips noted. Oe 1 Bü 14525 doc 14 summary corrected to 199,463 Reichsthaler (186,943 + 12,520).
+    Small items settled ("1 St." in 53/968/0/-/782 already corrected to "1 fl." under t953).'
 - id: t935-adwl85-added-pages-sheet
   title: 'ADWł 85: answer the spot sheet of 21 remaining doubtful readings on the added pages'
   date: '2026-12-02'

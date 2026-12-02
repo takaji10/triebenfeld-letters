@@ -352,3 +352,7 @@ Massow gets no person entry (the editor).
   discrepancy with Triebenfeld's 1815 memorandum (36,000 ducats — the
   government file is likely right, though the reason for Triebenfeld's figure
   is unknown).
+- **Internal date discrepancy (2026-12-02, t122)**: Document 1 is dated 8
+  October 1799 and cites the cabinet order of 14 September 1796; Mondro's
+  follow-ups (documents 4 and 5, December 1799) cite Chełmski's complaint as
+  9 October and the cabinet order as "the 16th". All three stay as written.

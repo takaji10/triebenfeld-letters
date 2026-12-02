@@ -20,8 +20,8 @@
  "place": "Erfurt",
  "sender": "Hahn",
  "recipient": "von Triebenfeld",
- "line_start": 12136,
- "line_end": 12171,
+ "line_start": 12135,
+ "line_end": 12170,
  "uncertainty_count": 0,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -38,8 +38,8 @@
   {
    "page": 1,
    "page_id": "0320_a2",
-   "line_start": 12138,
-   "line_end": 12152,
+   "line_start": 12137,
+   "line_end": 12151,
    "n_lines": 15,
    "diplomatic": "171\nHochwohlgebohrner Herr\nHochzuverehrender Herr Krieges und Forst Rath\nDa ich weis, Euer Hochwohlgebohren intressiren\nNachrichten von meinem gnädigsten Herrn\nso erlaube ich mir, denenselben, die Versiche¬\nrung zuertheilen, daß Sr Durchlaucht\nfast vollkommen, von dem Bibel am Fuße\ngeheilt, und im übrigen vollkommen, wol\nsind, der Fuß ist nur wenig mehr ge¬\nschwollen, und verursacht keine Schmer¬\nzen. Sr durchlaucht wollen sich bestens empfehlen,\nder Andreas Orden hat Freude, doch das\nartige Benehmen Sr Majestät, des Kay¬\nsers noch mehr Vergnügen hervorgebracht",
    "transcription": "171\nHochwohlgebohrner Herr\nHochzuverehrender Herr Krieges und Forst Rath\nDa ich weis, Euer Hochwohlgebohren intressiren\nNachrichten von meinem gnädigsten Herrn\nso erlaube ich mir, denenselben, die Versiche-\nrung zuertheilen, daß Sr Durchlaucht\nfast vollkommen, von dem Bibel am Fuße\ngeheilt, und im übrigen vollkommen, wol\nsind, der Fuß ist nur wenig mehr ge-\nschwollen, und verursacht keine Schmer-\nzen. Sr durchlaucht wollen sich bestens empfehlen,\nder Andreas Orden hat Freude, doch das\nartige Benehmen Sr Majestät, des Kay-\nsers noch mehr Vergnügen hervorgebracht",
@@ -62,8 +62,8 @@
   {
    "page": 2,
    "page_id": "0321_a1",
-   "line_start": 12154,
-   "line_end": 12171,
+   "line_start": 12153,
+   "line_end": 12170,
    "n_lines": 18,
    "diplomatic": "der Fürst, ist ganz bezaubert von diesem\njungen artigen Monarchen Auch in\nbreslau soll der Kayser mit den schmeichel¬\nhaftesten Ausdrüken von Sr. Durchlaucht\ngesprochen haben.\nHeute marschirte das Regiment Hohen¬\nlohe hier durch, der Fürst war ihm entge¬\ngengeritten. Morgen wird der Herzog\nvon Weimar hier erwartet.\nIch empfehle mich Euer Hochwohlgebohren\nzu Gnaden und habe die Ehre in der\nunbegrenztesten Hochachtung zu behar¬\nren.\nEuer Hochwohlgebohren,\nunterthäniger Diener\nA. Hahn\nErfurt d. 24. Nov.\n1805",
    "transcription": "der Fürst, ist ganz bezaubert von diesem\njungen artigen Monarchen Auch in\nbreslau soll der Kayser mit den schmeichel-\nhaftesten Ausdrüken von Sr. Durchlaucht\ngesprochen haben.\nHeute marschirte das Regiment Hohen-\nlohe hier durch, der Fürst war ihm entge-\ngengeritten. Morgen wird der Herzog\nvon Weimar hier erwartet.\nIch empfehle mich Euer Hochwohlgebohren\nzu Gnaden und habe die Ehre in der\nunbegrenztesten Hochachtung zu behar-\nren.\nEuer Hochwohlgebohren,\nunterthäniger Diener\nA. Hahn\nErfurt d. 24. Nov.\n1805",
@@ -101,7 +101,7 @@
    "page": 2,
    "page_id": "0321_a1",
    "scan": "Oe_1_Bu_9454_0321_a1-L171_02.jpg",
-   "line": 12159,
+   "line": 12158,
    "doc_line": 21
   }
  ],
@@ -221,7 +221,7 @@
    "page": 2,
    "page_id": "0321_a1",
    "scan": "Oe_1_Bu_9454_0321_a1-L171_02.jpg",
-   "line": 12162,
+   "line": 12161,
    "doc_line": 24
   },
   {
@@ -232,7 +232,7 @@
    "page": 2,
    "page_id": "0321_a1",
    "scan": "Oe_1_Bu_9454_0321_a1-L171_02.jpg",
-   "line": 12170,
+   "line": 12169,
    "doc_line": 32
   }
  ],

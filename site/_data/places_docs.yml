@@ -6933,11 +6933,6 @@ berlin:
     url: /documents/oe1bu9454/65/
     unit_label: HZAN Oe 1 Bü 9454
     n: 3
-  - id: '64'
-    uid: oe1bu9454-64
-    url: /documents/oe1bu9454/64/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 3
   - id: '63'
     uid: oe1bu9454-63
     url: /documents/oe1bu9454/63/
@@ -6988,6 +6983,11 @@ berlin:
     url: /documents/oe1bu9454/198/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '64'
+    uid: oe1bu9454-64
+    url: /documents/oe1bu9454/64/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 3
   - id: '203'
     uid: oe1bu9454-203
     url: /documents/oe1bu9454/203/
@@ -7329,7 +7329,7 @@ birawa:
     n: 1
 bischdorf:
   docs: 3
-  span: 1809–1816
+  span: 1810–1816
   letters:
   - id: '64'
     uid: oe1bu9454-64
@@ -10779,7 +10779,7 @@ miedzyrzecz:
     n: 1
 mollna:
   docs: 1
-  span: '1809'
+  span: '1810'
   letters:
   - id: '64'
     uid: oe1bu9454-64
@@ -15352,11 +15352,6 @@ witow:
     url: /documents/oe1bu9454/31/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
-  - id: '64'
-    uid: oe1bu9454-64
-    url: /documents/oe1bu9454/64/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
   - id: '22'
     uid: oe1bu9454-22
     url: /documents/oe1bu9454/22/
@@ -15365,6 +15360,11 @@ witow:
   - id: '23'
     uid: oe1bu9454-23
     url: /documents/oe1bu9454/23/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '64'
+    uid: oe1bu9454-64
+    url: /documents/oe1bu9454/64/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '215'
