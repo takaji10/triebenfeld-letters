@@ -201,9 +201,12 @@ session (WORKING_NOTES, "Working with the editor").
   and no `place`, the type "Cemetery" (button **M**) and the survey's title as
   the form. `import_labels.py` checks the slug against that list, writes the
   `cemetery` key only on such labels, and does not touch the gazetteer for
-  them; `map_pages.py` carries the key through and shows the type as Cemetery /
-  Friedhof. A cemetery label has no gazetteer place, so it gets no position
-  from `georef.py`; linking it to the cemetery's page on the map is not built.
+  them. A cemetery is a map place like any other (the editor, 2026-12-02):
+  `georef.py` gives its label a position from the map's fit (the `cemetery` key
+  is kept in `positions.yml`; the survey's coordinates are not control points,
+  being those of the nearest place), and `map_pages.py` names it with the
+  cemetery's title, shows the type as Cemetery / Friedhof, and the map page's
+  list of marks links it to the cemetery's page.
 - **The labelling page's type from the gazetteer** (the editor's word,
   2026-10-31): choosing a place fills the label's type from the place's
   `kind`, and the last step keeps only the form — the type is shown as

@@ -143,6 +143,10 @@ def main():
             if item.get('label'):
                 refs_of[item['label']] = item.get('refs') or []
 
+    # The survey's cemeteries are map places too (the editor, 2026-12-02): a label with
+    # `cemetery: <slug>` is named and linked like a place, to the cemetery's page.
+    cem_of = {c['slug']: c for c in (read_yaml(os.path.join(ROOT, 'site', '_data', 'cemeteries_list.yml')) or [])}
+
     out_maps = {}
     for key, m in sorted(in_project.items()):
         where = f'map {key}'
@@ -169,8 +173,7 @@ def main():
                 'id': lid,
                 'role': role,
                 'place': place,
-                'cemetery': lb.get('cemetery'),
-                'place_name': headings.get(place) if place else None,
+                'place_name': headings.get(place) if place else (cem_of.get(lb.get('cemetery')) or {}).get('title'),
                 # a label the editor named with a form the gazetteer does not
                 # carry yet (new_place): the modern name it is to have, shown
                 # upright with the map's own spelling under it in italics
@@ -186,13 +189,18 @@ def main():
                 'lat': pp.get('lat'),
                 'lon': pp.get('lon'),
                 'refs': refs_of.get(lid) or lb.get('refs') or [],
-                'sort_name': (headings.get(place) if place else None) or lb.get('form'),
+                'sort_name': (headings.get(place) if place else (cem_of.get(lb.get('cemetery')) or {}).get('title')) or lb.get('form'),
                 'letter': lb.get('letter'),
                 'from': lb.get('from'),
                 'to': lb.get('to'),
                 'n': lb.get('n'),
                 'skipped': bool(lb.get('skipped')),
             })
+            if lb.get('cemetery'):    # marks a cemetery of the survey: named and linked like a place
+                c = cem_of.get(lb['cemetery'])
+                if not c:
+                    die(f'{where}: label {lid} names the cemetery {lb["cemetery"]}, which the survey does not list')
+                labels[-1].update(cemetery=lb['cemetery'], cemetery_name_de=c.get('title_de'))
         kind = (m.get('kind') or 'unknown').lower()
         out_maps[key] = {
             'slug': key,
@@ -229,7 +237,7 @@ def main():
             'height': disp_h,
             'rms_m': rms,
             'n_labels': len(labels),
-            'n_places': len({l['place'] for l in labels if l['place']}),
+            'n_places': len({l['place'] or l.get('cemetery') for l in labels if l['place'] or l.get('cemetery')}),
             'labels': labels,
         }
         legend_p = os.path.join(MAPS_DIR, key, 'legend.yml')
