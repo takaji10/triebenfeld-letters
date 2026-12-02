@@ -194,6 +194,16 @@ session (WORKING_NOTES, "Working with the editor").
   map_pages.py and rendered by the map layout's "Texts on the sheet"
   section; the page's language carries its own translation, the Russian
   stands as transcribed (Pełzucki 1896, the pattern).
+- **The cemeteries on the labelling page** (the editor's word, 2026-12-02):
+  the Place field also offers the ten cemeteries of the editor's survey
+  (`site/_data/cemeteries_list.yml`), each written "<title> [cemetery]". They are
+  not gazetteer entries, so choosing one gives the label `cemetery: <slug>`
+  and no `place`, the type "Cemetery" (button **M**) and the survey's title as
+  the form. `import_labels.py` checks the slug against that list, writes the
+  `cemetery` key only on such labels, and does not touch the gazetteer for
+  them; `map_pages.py` carries the key through and shows the type as Cemetery /
+  Friedhof. A cemetery label has no gazetteer place, so it gets no position
+  from `georef.py`; linking it to the cemetery's page on the map is not built.
 - **The labelling page's type from the gazetteer** (the editor's word,
   2026-10-31): choosing a place fills the label's type from the place's
   `kind`, and the last step keeps only the form — the type is shown as

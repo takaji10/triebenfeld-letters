@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-28 open: 2 decision, 4 task, 14 claude, 8 waiting.
+27 open: 2 decision, 4 task, 13 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -118,19 +118,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       historical maps the edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and
       the others). Where a cemetery's place appears on a map, mark its location there,
       with the labelling page, so that a reader of the map can see where the burial
-      ground lay. This waits on the item below, which lets the labelling page offer the
-      cemeteries by name.
-
-- [ ] **Offer the cemeteries as auto-fill choices on the map labelling page** (`t951-cemeteries-in-the-labelling-page`, claude). The labelling page (pipeline/maps/label_page.py, docs/ADDING_A_MAP.md step 5) fills its
-      Place field from the gazetteer's entries only, and the cemeteries are not
-      gazetteer entries, so a cemetery cannot be chosen by name when its mark is made.
-      Add the ten cemeteries (reference/cemeteries list, the survey's titles) to the
-      page's suggestions, filling the type of place as a cemetery, and teach
-      import_labels.py to accept a label that points to a cemetery instead of a
-      gazetteer place. The first design question is whether each cemetery becomes a
-      gazetteer entry of its own (kind Cemetery) or stays a separate list; the plan is
-      the separate list, so that the gazetteer, which is the editor's own index of
-      places, is not changed.
+      ground lay. The labelling page already offers the ten cemeteries by name in its
+      Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
 
 ## The place pages: Chodyła and the documents' own figures (2026-10-28)
 

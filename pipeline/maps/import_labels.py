@@ -20,20 +20,20 @@ from common import (GAZETTEER_DIR, ROOT, Flow, die, dump_yaml, header_of, load_g
                     load_map, map_dir, read_yaml, utf8_stdout)
 
 SHOWS = {"village", "town", "city", "oleder-settlement", "folwark", "tavern", "water-mill", "windmill", "forest", "hill",
-         "field", "water", "road", "church", "other", "unsure"}
+         "field", "water", "road", "church", "cemetery", "other", "unsure"}
 # `role` is absent (a place label, the original kind) or "letter" / "boundary":
 # the stamped letter of the adjoining-lands list (a point at the stamp) and a
 # stretch of the boundary walk (a trace from one letter to the next, or
 # skipped: true where the stretch is drawn in the sub-map). A letter keeps its
 # place rules off; a boundary stretch gets no crop (a line is not lettering)
 # and no gazetteer item.
-FIELDS = ["id", "role", "place", "new_place", "form", "point", "trace", "height",
+FIELDS = ["id", "role", "place", "cemetery", "new_place", "form", "point", "trace", "height",
           "shows", "note", "refs", "letter", "from", "to", "n", "skipped"]
 MAX_W, MAX_H = 600, 200
 WHITE = [255, 255, 255]
 
 
-def validate(m, data, gaz):
+def validate(m, data, gaz, cems=frozenset()):
     errs = []
     key = m["key"]
     if data.get("map") != key:
@@ -69,8 +69,11 @@ def validate(m, data, gaz):
             if lb.get("place"):
                 if lb["place"] not in gaz:
                     errs.append(f"{where}: place {lb['place']!r} is not in the gazetteer")
+            elif lb.get("cemetery"):
+                if lb["cemetery"] not in cems:
+                    errs.append(f"{where}: cemetery {lb['cemetery']!r} is not one of the survey's cemeteries")
             elif not lb.get("new_place"):
-                errs.append(f"{where}: neither a place nor a new_place")
+                errs.append(f"{where}: neither a place, a cemetery nor a new_place")
             if lb.get("shows") not in SHOWS:
                 errs.append(f"{where}: shows {lb.get('shows')!r} is not one of {sorted(SHOWS)}")
         for name in ("point", "trace"):
@@ -199,12 +202,15 @@ def main():
     m = load_map(key)
     gaz = load_gazetteer()
     data = json.loads(saved.read_text(encoding="utf-8"))
-    errs = validate(m, data, gaz)
+    cems = {c['slug'] for c in (read_yaml(ROOT / 'site' / '_data' / 'cemeteries_list.yml') or [])}
+    errs = validate(m, data, gaz, cems)
     if errs:
         die("the saved file has problems:\n  - " + "\n  - ".join(errs))
     labels = []
     for src in data["labels"]:
         lb = {f: src.get(f) for f in FIELDS}
+        if lb["cemetery"] is None:
+            del lb["cemetery"]    # only a label that marks a cemetery of the survey carries the key
         if src.get("breaks"):
             lb["breaks"] = Flow(int(i) for i in src["breaks"])
         labels.append(lb)
@@ -258,7 +264,7 @@ def main():
     for lb in labels:
         if lb.get("role") in ("letter", "boundary"):
             continue    # letters and stretches belong to the boundary walk, not to places
-        if lb["new_place"] and not lb["place"]:
+        if lb["new_place"] and not lb["place"] and not lb.get("cemetery"):
             news.append(f"{lb['id']}: new place {lb['new_place']!r} (form {lb['form']!r})")
         if not lb["place"]:
             continue

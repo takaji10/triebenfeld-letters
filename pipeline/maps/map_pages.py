@@ -55,7 +55,7 @@ SHOWS_EN = {
     'mill': 'Mill', 'forest': 'Forest', 'hill': 'Hill or mound', 'field': 'Field',
     'field-or-meadow': 'Field or meadow', 'meadow': 'Meadow', 'water': 'Water',
     'road': 'Road', 'road-or-crossing': 'Road or crossing', 'crossing': 'Crossing',
-    'church': 'Church', 'other': 'Other', 'unsure': 'Unsure',
+    'church': 'Church', 'cemetery': 'Cemetery', 'other': 'Other', 'unsure': 'Unsure',
 }
 SHOWS_DE = {
     'village': 'Dorf', 'town': 'Stadt', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
@@ -64,7 +64,7 @@ SHOWS_DE = {
     'windmill': 'Windmühle', 'mill': 'Mühle', 'forest': 'Wald', 'hill': 'Hügel', 'field': 'Flur',
     'field-or-meadow': 'Flur oder Wiese', 'meadow': 'Wiese', 'water': 'Gewässer',
     'road': 'Weg', 'road-or-crossing': 'Weg oder Übergang', 'crossing': 'Übergang',
-    'church': 'Kirche', 'other': 'Sonstiges', 'unsure': 'Unsicher',
+    'church': 'Kirche', 'cemetery': 'Friedhof', 'other': 'Sonstiges', 'unsure': 'Unsicher',
 }
 
 # The register's `kind` values (the head of reference/maps.yml), for the card.
@@ -169,6 +169,7 @@ def main():
                 'id': lid,
                 'role': role,
                 'place': place,
+                'cemetery': lb.get('cemetery'),
                 'place_name': headings.get(place) if place else None,
                 # a label the editor named with a form the gazetteer does not
                 # carry yet (new_place): the modern name it is to have, shown

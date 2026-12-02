@@ -241,33 +241,15 @@ groups:
       Places page's map as a layer of their own, but they are not yet marked on the historical maps the
       edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and the others). Where a cemetery's place
       appears on a map, mark its location there, with the labelling page, so that a reader of the map
-      can see where the burial ground lay. This waits on the item below, which lets the labelling page
-      offer the cemeteries by name.
+      can see where the burial ground lay. The labelling page already offers the ten cemeteries by name
+      in its Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
     points: []
     options: []
     links: []
     nc: ''
     note: ''
     editor_note: ''
-    h: 8a2ff130
-  - id: t951-cemeteries-in-the-labelling-page
-    title: Offer the cemeteries as auto-fill choices on the map labelling page
-    kind: claude
-    text: The labelling page (pipeline/maps/label_page.py, docs/ADDING_A_MAP.md step 5) fills its Place
-      field from the gazetteer's entries only, and the cemeteries are not gazetteer entries, so a cemetery
-      cannot be chosen by name when its mark is made. Add the ten cemeteries (reference/cemeteries list,
-      the survey's titles) to the page's suggestions, filling the type of place as a cemetery, and teach
-      import_labels.py to accept a label that points to a cemetery instead of a gazetteer place. The first
-      design question is whether each cemetery becomes a gazetteer entry of its own (kind Cemetery) or
-      stays a separate list; the plan is the separate list, so that the gazetteer, which is the editor's
-      own index of places, is not changed.
-    points: []
-    options: []
-    links: []
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: e9e4eb84
+    h: 6186ac45
 - name: 'The place pages: Chodyła and the documents'' own figures (2026-10-28)'
   items:
   - id: t091-add-the-documents-own
@@ -541,6 +523,6 @@ counts:
   question: 0
   decision: 2
   task: 4
-  claude: 14
+  claude: 13
   waiting: 8
-total: 28
+total: 27
