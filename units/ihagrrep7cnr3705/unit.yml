@@ -125,3 +125,8 @@ prepared:
   translation:
   - l-claude
   - s-claude
+
+# Where the source can be seen online (the editor's links, 2026-12-02).
+online:
+- url: https://archive.spk-berlin.de/actaproweb/document/Vz_bf4ed57a-c927-41b6-8eb9-41e3abbec398
+  label: Archivdatenbank GStA PK

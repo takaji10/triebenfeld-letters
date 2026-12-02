@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 1 question, 2 decision, 8 task, 12 claude, 8 waiting.
+30 open: 1 question, 2 decision, 7 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -199,42 +199,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **German summaries to be written all at once, later** (`t124-german-summaries-to-be`, waiting). The English summaries were rewritten to the new house style on 2026-11-25, but the
       German ones were not. At your word they will be redone together in one German
       pass. Nothing to do until you give that word.
-
-## Links to the sources online
-
-- [ ] **Give the web addresses of the sources that are online** (`t912-online-addresses`, task). Every holding of the Polish state archives (Poznań, Łódź, AGAD) has its address in
-      Szukaj w Archiwach since 2026-12-01. The holdings below still lack the address of
-      a place where the source, or at least its catalogue entry, can be seen. Send the
-      addresses you have, holding by holding, and Claude adds them
-      (units/<slug>/unit.yml, "online:").
-      - Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 1414
-      - Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3067
-      - Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3132
-      - Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3570
-      - Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3705
-      - Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3709
-      - Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 421
-      - Geheimes Staatsarchiv, Berlin: I. HA Rep. 162, Nr. 295
-      - Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12366
-      - Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12367
-      - Geheimes Staatsarchiv, Berlin: III. HA MdA, III Nr. 12765
-      - Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14525
-      - Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14526
-      - Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 9454
-      - Hohenlohe-Zentralarchiv Neuenstein: Oe 1 U 199
-      - Diocesan Archive, Włocławek: 85
-      - Ossolineum, Wrocław: B. Ossol. rkp. 2289 II
-      - Kórnik Library: Kodeks Dyplomatyczny Wielkopolski (each volume is in the Wielkopolska Biblioteka Cyfrowa; the addresses of the volumes are wanted)
-      - Skanoteka, the volume's own address: 53/15/0/-/Kalisz Gr.424 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/15/0/-/Kalisz Gr.425 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.115 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.116 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.117 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.118 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.119 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.120 (has its Szukaj w Archiwach entry, without scans)
-      - Skanoteka, the volume's own address: 53/17/0/-/Konin Gr.121 (has its Szukaj w Archiwach entry, without scans)
-      Concerns: [I. HA GR, Rep. 7 C, Nr. 1414](/sources/ihagrrep7cnr1414/), [I. HA GR, Rep. 7 C, Nr. 3067](/sources/ihagrrep7cnr3067/), [I. HA GR, Rep. 7 C, Nr. 3132](/sources/ihagrrep7cnr3132/), [I. HA GR, Rep. 7 C, Nr. 3570](/sources/ihagrrep7cnr3570/), [I. HA GR, Rep. 7 C, Nr. 3705](/sources/ihagrrep7cnr3705/), [I. HA GR, Rep. 7 C, Nr. 3709](/sources/ihagrrep7cnr3709/), [I. HA GR, Rep. 7 C, Nr. 421](/sources/ihagrrep7cnr421/), [I. HA Rep. 162, Nr. 295](/sources/iharep162nr295/), [III. HA MdA, III. Nr. 12366](/sources/iiihamdaiiinr12366/), [III. HA MdA, III. Nr. 12367](/sources/iiihamdaiiinr12367/), [III. HA MdA, III Nr. 12765](/sources/iiihamdaiiinr12765/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/), [Oe 1 Bü 9454](/sources/oe1bu9454/), [Oe 1 U 199](/sources/oe1u199/), [85](/sources/adwl85/), [B. Ossol. rkp. 2289 II](/sources/ossol2289/), [Kodeks Dyplomatyczny Wielkopolski](/sources/kdw/), [53/15/0/-/Kalisz Gr.424](/sources/app53150kaliszgr424/), [53/15/0/-/Kalisz Gr.425](/sources/app53150kaliszgr425/), [53/17/0/-/Konin Gr.115](/sources/app53170koningr115/), [53/17/0/-/Konin Gr.116](/sources/app53170koningr116/), [53/17/0/-/Konin Gr.117](/sources/app53170koningr117/), [53/17/0/-/Konin Gr.118](/sources/app53170koningr118/), [53/17/0/-/Konin Gr.119](/sources/app53170koningr119/), [53/17/0/-/Konin Gr.120](/sources/app53170koningr120/), [53/17/0/-/Konin Gr.121](/sources/app53170koningr121/)
 
 ## APP 53/968/0/-/669 - Breyer's notebooks
 

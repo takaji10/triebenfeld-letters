@@ -47,9 +47,11 @@ repository: app-poznan
 # The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
 # browser). A catalogue entry: the archive had no scans of it online.
 online:
-  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982199
+- url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982199
   label: Szukaj w Archiwach
   scans: false
+- url: https://skanoteka.genealodzy.pl/id2098-sy116-se
+  label: Skanoteka
 
 # Nine openings, each cut at the fold; thirteen of the halves are pages of
 # the edition (intake/holding.py). The editor approves or moves the folds on

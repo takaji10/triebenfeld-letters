@@ -6142,3 +6142,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   the abbreviations, drop the notes) before leaving a place to the editor.
 - **`queries.py` takes a `context` column**, shown in place of the corpus line, for holdings whose lines
   are whole paragraphs (2026-12-02).
+- **`online:` in unit.yml may be a list** (2026-12-02): each entry a URL or {url, label, scans}; `scans: false`
+  marks a catalogue entry without images. Konin Gr.115-121 carry Szukaj w Archiwach (catalogue) and Skanoteka
+  (the scans); the Kodeks one entry per volume it draws on. Labels are proper names (they show unchanged on the
+  German pages): "Archivdatenbank GStA PK", "Landesarchiv Baden-Württemberg", "Wielkopolska Biblioteka Cyfrowa, T. 1".
+  Whether the GStA and Landesarchiv pages show images was not checked, so they carry no "catalogue" note.

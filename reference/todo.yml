@@ -361,137 +361,6 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t912-online-addresses
-  group: Links to the sources online
-  title: Give the web addresses of the sources that are online
-  kind: task
-  text: Every holding of the Polish state archives (Poznań, Łódź, AGAD) has its address in Szukaj w Archiwach
-    since 2026-12-01. The holdings below still lack the address of a place where the source, or at least
-    its catalogue entry, can be seen. Send the addresses you have, holding by holding, and Claude adds
-    them (units/<slug>/unit.yml, "online:").
-  points:
-  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 1414'
-  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3067'
-  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3132'
-  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3570'
-  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3705'
-  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 3709'
-  - 'Geheimes Staatsarchiv, Berlin: I. HA GR, Rep. 7 C, Nr. 421'
-  - 'Geheimes Staatsarchiv, Berlin: I. HA Rep. 162, Nr. 295'
-  - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12366'
-  - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III. Nr. 12367'
-  - 'Geheimes Staatsarchiv, Berlin: III. HA MdA, III Nr. 12765'
-  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14525'
-  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 14526'
-  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 Bü 9454'
-  - 'Hohenlohe-Zentralarchiv Neuenstein: Oe 1 U 199'
-  - 'Diocesan Archive, Włocławek: 85'
-  - 'Ossolineum, Wrocław: B. Ossol. rkp. 2289 II'
-  - 'Kórnik Library: Kodeks Dyplomatyczny Wielkopolski (each volume is in the Wielkopolska Biblioteka
-    Cyfrowa; the addresses of the volumes are wanted)'
-  - 'Skanoteka, the volume''s own address: 53/15/0/-/Kalisz Gr.424 (has its Szukaj w Archiwach entry,
-    without scans)'
-  - 'Skanoteka, the volume''s own address: 53/15/0/-/Kalisz Gr.425 (has its Szukaj w Archiwach entry,
-    without scans)'
-  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.115 (has its Szukaj w Archiwach entry, without
-    scans)'
-  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.116 (has its Szukaj w Archiwach entry, without
-    scans)'
-  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.117 (has its Szukaj w Archiwach entry, without
-    scans)'
-  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.118 (has its Szukaj w Archiwach entry, without
-    scans)'
-  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.119 (has its Szukaj w Archiwach entry, without
-    scans)'
-  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.120 (has its Szukaj w Archiwach entry, without
-    scans)'
-  - 'Skanoteka, the volume''s own address: 53/17/0/-/Konin Gr.121 (has its Szukaj w Archiwach entry, without
-    scans)'
-  options: []
-  links:
-  - type: unit
-    slug: ihagrrep7cnr1414
-    label: I. HA GR, Rep. 7 C, Nr. 1414
-  - type: unit
-    slug: ihagrrep7cnr3067
-    label: I. HA GR, Rep. 7 C, Nr. 3067
-  - type: unit
-    slug: ihagrrep7cnr3132
-    label: I. HA GR, Rep. 7 C, Nr. 3132
-  - type: unit
-    slug: ihagrrep7cnr3570
-    label: I. HA GR, Rep. 7 C, Nr. 3570
-  - type: unit
-    slug: ihagrrep7cnr3705
-    label: I. HA GR, Rep. 7 C, Nr. 3705
-  - type: unit
-    slug: ihagrrep7cnr3709
-    label: I. HA GR, Rep. 7 C, Nr. 3709
-  - type: unit
-    slug: ihagrrep7cnr421
-    label: I. HA GR, Rep. 7 C, Nr. 421
-  - type: unit
-    slug: iharep162nr295
-    label: I. HA Rep. 162, Nr. 295
-  - type: unit
-    slug: iiihamdaiiinr12366
-    label: III. HA MdA, III. Nr. 12366
-  - type: unit
-    slug: iiihamdaiiinr12367
-    label: III. HA MdA, III. Nr. 12367
-  - type: unit
-    slug: iiihamdaiiinr12765
-    label: III. HA MdA, III Nr. 12765
-  - type: unit
-    slug: oe1bu14525
-    label: Oe 1 Bü 14525
-  - type: unit
-    slug: oe1bu14526
-    label: Oe 1 Bü 14526
-  - type: unit
-    slug: oe1bu9454
-    label: Oe 1 Bü 9454
-  - type: unit
-    slug: oe1u199
-    label: Oe 1 U 199
-  - type: unit
-    slug: adwl85
-    label: '85'
-  - type: unit
-    slug: ossol2289
-    label: B. Ossol. rkp. 2289 II
-  - type: unit
-    slug: kdw
-    label: Kodeks Dyplomatyczny Wielkopolski
-  - type: unit
-    slug: app53150kaliszgr424
-    label: 53/15/0/-/Kalisz Gr.424
-  - type: unit
-    slug: app53150kaliszgr425
-    label: 53/15/0/-/Kalisz Gr.425
-  - type: unit
-    slug: app53170koningr115
-    label: 53/17/0/-/Konin Gr.115
-  - type: unit
-    slug: app53170koningr116
-    label: 53/17/0/-/Konin Gr.116
-  - type: unit
-    slug: app53170koningr117
-    label: 53/17/0/-/Konin Gr.117
-  - type: unit
-    slug: app53170koningr118
-    label: 53/17/0/-/Konin Gr.118
-  - type: unit
-    slug: app53170koningr119
-    label: 53/17/0/-/Konin Gr.119
-  - type: unit
-    slug: app53170koningr120
-    label: 53/17/0/-/Konin Gr.120
-  - type: unit
-    slug: app53170koningr121
-    label: 53/17/0/-/Konin Gr.121
-  nc: ''
-  audit_note: ''
 - id: t925-add-the-bruntsch-list
   group: APP 53/968/0/-/669 - Breyer's notebooks
   title: Add Honrichs's 1808 permission at Sophiental? (IMG_5189 on hold)
@@ -659,6 +528,16 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t912-online-addresses
+  title: Give the web addresses of the sources that are online
+  date: '2026-12-02'
+  answer: The editor sent the addresses (links.txt)
+  note: 'Added 2026-12-02 to each holding''s unit.yml `online:`: the Archivdatenbank of the GStA PK for
+    its eleven files, the Landesarchiv Baden-Württemberg for the four Hohenlohe holdings, the Ossolineum''s
+    catalogue (Omnis) for rkp. 2289 II, the eight volumes of the Kodeks in the Wielkopolska Biblioteka
+    Cyfrowa that the edition draws on (T. 1, 2, 3, 5, 6, 7, 10, 11), and Skanoteka beside Szukaj w Archiwach
+    for Konin Gr.115 to Gr.121; a holding page now shows several links. Nothing online, by the editor''s
+    word: ADWł 85 (no description online), Kalisz Gr.424 and Gr.425 (not on Skanoteka).'
 - id: t957-scan-check-group3-questions
   title: 'The scan check, group 3: sixteen readings in Poznań Gr.1181 the scans do not settle'
   date: '2026-12-02'

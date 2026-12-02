@@ -14,9 +14,7 @@
   listed_in: null
   types: [church-records]
   languages: [pl, la]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: []
   description_de: ""
   repository: "adwl-wloclawek"
   era: "prusimski-boundary"
@@ -41,9 +39,7 @@
   listed_in: null
   types: [registers-tables]
   languages: [de, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "agad-warszawa"
   era: "hohenlohe"
@@ -68,9 +64,7 @@
   listed_in: null
   types: [government-files]
   languages: [pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734843"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734843", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "restitution"
@@ -95,9 +89,7 @@
   listed_in: null
   types: [government-files]
   languages: [pl, fr]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "restitution"
@@ -122,9 +114,7 @@
   listed_in: null
   types: [court-records, government-files]
   languages: [fr]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17736538"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17736538", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "restitution"
@@ -149,9 +139,7 @@
   listed_in: null
   types: [church-records]
   languages: [de]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "agad-warszawa"
   era: "wlodzimierz"
@@ -176,9 +164,7 @@
   listed_in: null
   types: [government-files, registers-tables]
   languages: [pl, ru]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29823613"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29823613", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "apl-lodz"
   era: "wlodzimierz"
@@ -203,9 +189,7 @@
   listed_in: null
   types: [registers-tables]
   languages: [ru]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "apl-lodz"
   era: "wlodzimierz"
@@ -230,9 +214,7 @@
   listed_in: null
   types: [charters-privileges]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "medieval"
@@ -257,9 +239,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981789"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981789", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -284,9 +264,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981800"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981800", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -311,9 +289,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl, la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981801"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/981801", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -338,9 +314,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982197"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982197", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -365,9 +339,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982198"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982198", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy115-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -392,9 +364,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982199"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982199", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy116-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -419,9 +389,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982200"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982200", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy117-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -446,9 +414,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982201"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982201", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy118-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -473,9 +439,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982202"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982202", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy119-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -500,9 +464,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982204"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982204", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy120-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -527,9 +489,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982205"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982205", label: "Szukaj w Archiwach", scans: false}, {url: "https://skanoteka.genealodzy.pl/id2098-sy121-se", label: "Skanoteka", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -554,9 +514,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl, la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982221"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982221", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -581,9 +539,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982228", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -608,9 +564,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl, la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982231"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982231", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -635,9 +589,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982237"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982237", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -662,9 +614,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982240"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982240", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -689,9 +639,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/983002"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/983002", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -716,9 +664,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/984641"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/984641", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -743,9 +689,7 @@
   listed_in: null
   types: [court-records]
   languages: [la, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/984716"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/984716", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -770,9 +714,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/980058"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/980058", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -797,9 +739,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980150"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980150", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -824,9 +764,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980171"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980171", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -851,9 +789,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980176"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980176", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -878,9 +814,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980181"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980181", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -905,9 +839,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980182"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980182", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -932,9 +864,7 @@
   listed_in: null
   types: [court-records]
   languages: [la]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980183"
-  online_label: "Szukaj w Archiwach"
-  online_scans: true
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980183", label: "Szukaj w Archiwach", scans: true}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -959,9 +889,7 @@
   listed_in: null
   types: [registers-tables]
   languages: [pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985285"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985285", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "prusimski-boundary"
@@ -986,9 +914,7 @@
   listed_in: null
   types: [deeds-contracts, court-records]
   languages: [de, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "hohenlohe"
@@ -1013,9 +939,7 @@
   listed_in: null
   types: [researchers-papers]
   languages: [de, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "twentieth-century"
@@ -1040,9 +964,7 @@
   listed_in: null
   types: [researchers-papers]
   languages: [de]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242507"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242507", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "twentieth-century"
@@ -1067,9 +989,7 @@
   listed_in: null
   types: [researchers-papers]
   languages: [ru, de, pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242560"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242560", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "twentieth-century"
@@ -1094,9 +1014,7 @@
   listed_in: null
   types: [deeds-contracts]
   languages: [de]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242633"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242633", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "restitution"
@@ -1121,9 +1039,7 @@
   listed_in: null
   types: [court-records]
   languages: [pl]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242634"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242634", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "wlodzimierz"
@@ -1148,9 +1064,7 @@
   listed_in: null
   types: [deeds-contracts]
   languages: [de]
-  online_url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242655"
-  online_label: "Szukaj w Archiwach"
-  online_scans: false
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242655", label: "Szukaj w Archiwach", scans: false}]
   description_de: ""
   repository: "app-poznan"
   era: "hohenlohe"
@@ -1175,9 +1089,7 @@
   listed_in: null
   types: [government-files, correspondence]
   languages: [fr, de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_2ef1b1b3-623f-4825-84b8-cb9500f59b75", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1202,9 +1114,7 @@
   listed_in: null
   types: [government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_71ff7085-e500-4ca6-bc4e-533eae21cd2b", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1229,9 +1139,7 @@
   listed_in: null
   types: [government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_6100e97d-e91f-4a73-ac70-1d5fcce11243", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1256,9 +1164,7 @@
   listed_in: null
   types: [deeds-contracts, government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_26288940-f114-4863-b720-d115428271a3", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1283,9 +1189,7 @@
   listed_in: null
   types: [government-files, deeds-contracts]
   languages: [de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_bf4ed57a-c927-41b6-8eb9-41e3abbec398", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1310,9 +1214,7 @@
   listed_in: null
   types: [government-files]
   languages: [de, fr]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_0824cad2-558c-42ef-94fc-9f178f641d98", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1337,9 +1239,7 @@
   listed_in: null
   types: [government-files]
   languages: [de, pl]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_a513f8da-104e-48a0-9755-fb253e039118", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1364,9 +1264,7 @@
   listed_in: null
   types: [deeds-contracts, government-files]
   languages: [de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_40b09488-2454-48c7-9cae-2bc1d54dba0a", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1391,9 +1289,7 @@
   listed_in: null
   types: [government-files, correspondence]
   languages: [fr, pl]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_1d1a3601-1edc-403e-8cfe-575d94d6f4b7", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "restitution"
@@ -1418,9 +1314,7 @@
   listed_in: null
   types: [government-files, correspondence]
   languages: [fr, pl, de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_c3f1f88b-f8fe-40ba-b645-710d00ddf5a0", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "restitution"
@@ -1445,9 +1339,7 @@
   listed_in: null
   types: [government-files]
   languages: [de, fr]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_3ebaeab5-ed62-4210-ae98-db094e02da60", label: "Archivdatenbank GStA PK", scans: true}]
   description_de: ""
   repository: "gstapk-berlin"
   era: "hohenlohe"
@@ -1472,9 +1364,7 @@
   listed_in: "literature"
   types: []
   languages: [la]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://www.wbc.poznan.pl/dlibra/publication/12458/edition/20061", label: "Wielkopolska Biblioteka Cyfrowa, T. 1", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12462/edition/20067", label: "Wielkopolska Biblioteka Cyfrowa, T. 2", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12472/edition/20085", label: "Wielkopolska Biblioteka Cyfrowa, T. 3", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12498/edition/20103", label: "Wielkopolska Biblioteka Cyfrowa, T. 5", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12507/edition/20109", label: "Wielkopolska Biblioteka Cyfrowa, T. 6", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12514/edition/20111", label: "Wielkopolska Biblioteka Cyfrowa, T. 7", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12517/edition/20117", label: "Wielkopolska Biblioteka Cyfrowa, T. 10", scans: true}, {url: "https://www.wbc.poznan.pl/dlibra/publication/12518/edition/20119", label: "Wielkopolska Biblioteka Cyfrowa, T. 11", scans: true}]
   description_de: ""
   repository: "bkpan-kornik"
   era: "medieval"
@@ -1499,9 +1389,7 @@
   listed_in: null
   types: [deeds-contracts, government-files]
   languages: [de, pl]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-567105", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1526,9 +1414,7 @@
   listed_in: null
   types: [deeds-contracts]
   languages: [de, pl, la]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-567106", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1553,9 +1439,7 @@
   listed_in: null
   types: [correspondence]
   languages: [de, fr, pl]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-291580", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1580,9 +1464,7 @@
   listed_in: null
   types: [charters-privileges]
   languages: [de]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "http://www.landesarchiv-bw.de/plink/?f=3-165181", label: "Landesarchiv Baden-Württemberg", scans: true}]
   description_de: ""
   repository: "hzan-neuenstein"
   era: "hohenlohe"
@@ -1607,9 +1489,7 @@
   listed_in: null
   types: [correspondence]
   languages: [pl]
-  online_url: ""
-  online_label: ""
-  online_scans: true
+  online_links: [{url: "https://omnis-zno.primo.exlibrisgroup.com/permalink/48OMNIS_ZNO/2tq6d6/alma991003814907207663", label: "Omnis (Ossolineum)", scans: false}]
   description_de: ""
   repository: "ossolineum-wroclaw"
   era: "insurgency"

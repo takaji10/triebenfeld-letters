@@ -98,3 +98,22 @@ prepared:
   - en: Claude translated each entry into English, the editors' parts as well as the document. Places are given in their modern Polish forms where the editors identify them, and the medieval spellings stand in the Latin.
     de: Claude übersetzte jeden Eintrag ins Englische, die Teile der Herausgeber ebenso wie die Urkunde. Orte stehen in ihren heutigen polnischen Formen, wo die Herausgeber sie bestimmen, und die mittelalterlichen Schreibungen stehen im Latein.
   - s-claude
+
+# Where the source can be seen online (the editor's links, 2026-12-02).
+online:
+- url: https://www.wbc.poznan.pl/dlibra/publication/12458/edition/20061
+  label: Wielkopolska Biblioteka Cyfrowa, T. 1
+- url: https://www.wbc.poznan.pl/dlibra/publication/12462/edition/20067
+  label: Wielkopolska Biblioteka Cyfrowa, T. 2
+- url: https://www.wbc.poznan.pl/dlibra/publication/12472/edition/20085
+  label: Wielkopolska Biblioteka Cyfrowa, T. 3
+- url: https://www.wbc.poznan.pl/dlibra/publication/12498/edition/20103
+  label: Wielkopolska Biblioteka Cyfrowa, T. 5
+- url: https://www.wbc.poznan.pl/dlibra/publication/12507/edition/20109
+  label: Wielkopolska Biblioteka Cyfrowa, T. 6
+- url: https://www.wbc.poznan.pl/dlibra/publication/12514/edition/20111
+  label: Wielkopolska Biblioteka Cyfrowa, T. 7
+- url: https://www.wbc.poznan.pl/dlibra/publication/12517/edition/20117
+  label: Wielkopolska Biblioteka Cyfrowa, T. 10
+- url: https://www.wbc.poznan.pl/dlibra/publication/12518/edition/20119
+  label: Wielkopolska Biblioteka Cyfrowa, T. 11

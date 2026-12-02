@@ -44,9 +44,11 @@ repository: app-poznan
 # The unit in Szukaj w Archiwach, found by its reference on 2026-12-01 (Claude, the editor's
 # browser). A catalogue entry: the archive had no scans of it online.
 online:
-  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982204
+- url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/982204
   label: Szukaj w Archiwach
   scans: false
+- url: https://skanoteka.genealodzy.pl/id2098-sy120-se
+  label: Skanoteka
 
 # The scans are cut at the fold by intake/holding.py --crop. The editor
 # approves or moves the folds on review/app53170koningr120/folds/ before the

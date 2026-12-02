@@ -155,3 +155,8 @@ prepared:
   - l-claude
   - l-auto-check
   - s-claude
+
+# Where the source can be seen online (the editor's links, 2026-12-02).
+online:
+- url: https://archive.spk-berlin.de/actaproweb/document/Vz_40b09488-2454-48c7-9cae-2bc1d54dba0a
+  label: Archivdatenbank GStA PK
