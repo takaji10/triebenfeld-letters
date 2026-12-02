@@ -30,3 +30,8 @@ changes:
   what: "Leaf 403: \"Condescesionis\" as the clerk wrote it, without an n; the doubt \"[n?]\" is lifted. Latin audit, read on the original scan."
   was: "in termino Condesce[n?]sionis"
   now: "in termino Condescesionis"
+- importance: wording
+  new: '2026-12-01'
+  what: 'Leaves 402 verso and 403: the recital read on the scan and held against the two copies in Konin Gr.142.'
+  was: exequindis / paenam Banitionum / 1ma / in haerendo / tum Decreto / ac aliis / uti post
+  now: exequendis / paenarum Banitionum / 1mae / inhaerendo / tum Decreti / ac alios / ubi post

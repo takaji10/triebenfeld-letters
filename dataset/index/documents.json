@@ -1893,7 +1893,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 4,
-  "n_lines": 46,
+  "n_lines": 47,
   "scans": [
    {
     "page": 1,
@@ -1916,7 +1916,7 @@
     "image": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -35161,7 +35161,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 3,
-  "n_lines": 51,
+  "n_lines": 50,
   "scans": [
    {
     "page": 1,

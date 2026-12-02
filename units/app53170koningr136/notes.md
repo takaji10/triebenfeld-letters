@@ -84,3 +84,14 @@ The summary was written in German from the Polish and Latin and translated into 
 ## The Latin audit (2026-11-27)
 
 Only the Latin record at the end (leaf 123 verso) is in the audit; the Polish survey above it is for the later Polish audit (the led reader's findings on it are kept in review/latin_audit/app53170koningr136/reader_a.json, not committed). Read by a Sonnet led reader and a Sonnet blind reader; Claude settled on band s05. Corrected: "Sanctae Margaretha" (not "Margarithae"), "habens secum" (not "habitis").
+
+## The scan check of 2026-12-01 (docs/SCAN_CHECK_PLAN.md, group 1)
+
+The description of the manor buildings (leaves 121 verso and 122), not compared before, was read against
+the scans by Claude and two Sonnet readers. Corrected: a whole line the transcription had skipped,
+"Kurniki dla drobiazgow z przegrodami 5 w dyle y słupy stawiane Stare" (hen-houses, after the second
+stable), and on leaf 122 the word "dawny" ("Mielcuch wielki nie bardzo dawny"); "które upadają na
+ziemię"; "pogniłe i ściany powyprężane"; "w dyle łupane"; "rurami"; "Kumin lepiony"; "kadzie 2 dobre
+drybusek 1". The English and the summaries follow. Left with the editor (to-do t955): "posproszy",
+"Stodoły poge", "Kup dla ruczenia", "Garce do[20.?]", "pruską", the readings of "rurnicami" and
+"om~a". The houses of the village on leaves 122 and 122 verso stay untranscribed, as before.

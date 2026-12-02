@@ -73,3 +73,12 @@ The summary was written in German from the Latin and Polish and translated into 
 ## The Latin audit (2026-11-27)
 
 Read by a Sonnet led reader and a Sonnet blind reader on the original scans; Claude settled on band s02 of leaf 403. Corrected: "Condescesionis" (the doubt lifted). The other findings were "unsure" names (Łomowa, Klinczper, Welner, Serlatkowski) and stay as transcribed.
+
+## The scan check of 2026-12-01 (docs/SCAN_CHECK_PLAN.md, group 1)
+
+The recital of the Tribunal's decrees, not compared before, was read against the scans by Claude and
+two Sonnet readers and held against the two copies of the same act in Konin Gr.142. Corrected:
+"exequendis", "paenarum Banitionum", "1mae quidem", "inhaerendo", "tum Decreti", "ac alios", "ubi post
+plenariam". Not taken: a reader's "Las" for "teraz zaś" (both copies have "teraz zas"), and the raised-o
+forms of "obtent° et publicat°", which belong to the Latin audit's expansions. Left with the editor
+(to-do t955): "jurevicentis" (the page begins p- or pr-), "Łomowa", "Frinderberg" (a reader: Frynderberk).

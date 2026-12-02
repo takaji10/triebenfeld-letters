@@ -6103,3 +6103,11 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **Which holdings were compared with their scans** is in each unit.yml's `prepared:` (`c-claude-full`,
   `c-editor-full`; `c-claude-witness` means only where a second witness proved it). The survey of 2026-12-01
   is the to-do t954; the count of `[?]`, "[uncertain" and "[written" per document shows where to look first.
+- **The scan check, group 1** (2026-12-01): a led and a blind Sonnet reader per page, on bands cut by
+  `scratch/scan_check/bands.py`, and Claude reading the same bands. The two readers agreed with Claude on
+  nearly every plain correction; each found one thing the others missed (a skipped line, a struck word).
+  A third copy of the same act (Konin Gr.142 for Kalisz Gr.414) settles what the readers do not, and
+  outvotes a reader: "Las" against "teraz zas". A reader cut off by a usage limit is resumed with
+  SendMessage; it had written a partial file.
+- **A Python script that holds backslashes is written with the Write tool**: a heredoc halved the `\\` of
+  a replacement again (2026-12-01).

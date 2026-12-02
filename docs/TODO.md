@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 1 question, 2 decision, 8 task, 12 claude, 8 waiting.
+32 open: 2 question, 2 decision, 8 task, 12 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -302,9 +302,22 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       you say so. The plan, with the method and the progress, is
       docs/SCAN_CHECK_PLAN.md. After each group Claude reports and asks whether to go
       on.
-      - Group 1 (begun): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
+      - Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
       - Group 2: Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
       - Group 3: Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
       - Group 4: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570 (22), Nr. 3705 (17), Oe 1 U 199 (15)
       - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
+
+- [ ] **The scan check, group 1: the readings the page does not settle** (`t955-scan-check-group1-questions`, question). Reading group 1 against the scans (docs/SCAN_CHECK_PLAN.md) corrected what the page
+      shows plainly. These places it does not settle: the readers disagree, or the word
+      is overwritten. Each now stands as transcribed. Claude's reading is given first.
+      - 53/968/0/-/545, sheet 0033, last line: "Uns Deutschen Polens" (Claude) or "Aus Deutschen Polens" (as transcribed, and a reader)
+      - 545, sheet 0032: "darf man sie jedoch als Deutsche ansprechen" has "nicht" pencilled above "jedoch"; is "jedoch" struck (then "nicht", as transcribed) or kept?
+      - 545, sheet 0032: "wenn sie zu[?] der polnische Schreibweise": a reader sees "in die" written above a struck word
+      - 545, sheet 0033: "Gassewicz" or "Hassewicz"; "Kulitzki" (overwritten); "Muhnerowski" (Claude) or "Mühnerowski"; a reader doubts Kurzmanowski, Lenzewicz, Reinowski
+      - Konin Gr.136, leaf 121 verso: "snopkami posproszy" (a reader: "poszyty" above the line); "Stodoły poge od dworu" (first word of the line); "Kup dla ruczenia wieprzy" (Kub/Hub? tuczenia?); "Garce do[20.?]" (2?); "pruską roboty" (pruskiey?)
+      - Kalisz Gr.414: "jurevicentis" (the page begins p- or pr-: praevalentis?); "Łomowa" (a reader: Łomerva); "Samól Frinderberg" (a reader: Frynderberk)
+      - Kalisz Gr.425: "Limituiemy" (two readers: Limiduiemy)
+      Options: Take Claude's readings / Show me a spot sheet with the crops / Leave them as they are
+      Concerns: [53/968/0/-/545](/sources/app539680545/), [Konin Gr.136](/sources/app53170koningr136/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/)

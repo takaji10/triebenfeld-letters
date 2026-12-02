@@ -60,4 +60,8 @@ Free: the readers are part of the session; no paid model run.
 
 | Holding | Read | Settled | Committed |
 |---|---|---|---|
-| Group 1 | 2026-12-01: Claude and the blind reader; the led reader at work | - | - |
+| 53/968/0/-/545 (0031-0033) | 2026-12-01, Claude and two readers | about 45 corrections; 4 questions (t955) | 2026-12-02 |
+| 53/4/0/-/62 | 2026-12-01 | nothing to change | - |
+| Kalisz Gr.414 | 2026-12-01, with the copies in Konin Gr.142 | 7 corrections; 3 questions | 2026-12-02 |
+| Kalisz Gr.425 | 2026-12-01 | 3 corrections; 1 question | 2026-12-02 |
+| Konin Gr.136 (leaves 121v, 122) | 2026-12-01 | a skipped line and word, 6 more; 5 questions | 2026-12-02 |

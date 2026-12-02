@@ -1,0 +1,30 @@
+# What changed in the transcription, for the page of changes
+# (pipeline/review/changes_page.py). importance: significant | fact | wording.
+
+unit: Albert Breyer's research sheets on the Polonisation of German surnames in the commune of Zagórów (1930s).
+changes:
+- importance: significant
+  new: '2026-12-01'
+  what: 'Document 6, sheet 0031: the last sentences read on the scan. The going-it-alone of the schools "and so of the teachers" would have been "effectively" checked; the interest is that "of the Germans of former Congress Poland"; the word is "very soon".'
+  was: und tölllich Lehrkräften wirtham gesteuert. An Interessen des ehmalig Frugerspielnischen Deutschtums wäre es nun wenn wir garbeli- Kunde
+  now: und folglich Lehrkräften wirksam gesteuert. Im Interesse des ehmalig kongreßpolnischen Deutschtums wäre es nun, wenn wir garbald Kunde
+- importance: fact
+  new: '2026-12-01'
+  what: 'Document 6: the judgement of the teachers is "a voice in" the decision, not the deciding one; the majority, the co-educational gymnasiums.'
+  was: Kaldukationsgymnasien / Musezahl / auf jeden Fall bestimmend
+  now: Koedukationsgymnasien / Mehrzahl / auf jeden Fall mitbestimmend
+- importance: fact
+  new: '2026-12-01'
+  what: 'Document 7, sheet 0032: the town is Radom; the name is Hahn (a cock), made into Koguziński; "usw.".'
+  was: Lieb lin, Stadoni / Jahn ein Koguziński / Kwiat-kowski uhr.
+  now: Lub-lin, Radom / Hahn ein Koguziński / Kwiat-kowski usw.
+- importance: fact
+  new: '2026-12-01'
+  what: 'Document 7, sheet 0033: names in the list read on the scan.'
+  was: Donarscki, Fin- Gottlibowski kiewicz, Festerkewicz / Henschlewisch / Heymonatli / Licznow-ski, Lernazinski / Mühne-rowski / Wegnerowski, Wilmanski
+  now: Donarski, Fun-kiewicz, Festerkiewicz / Henschlewski / Heymowski / Licznerow-ski, Lernaziński / Muhne-rowski / Weynerowski, Wilmański
+- importance: wording
+  new: '2026-12-01'
+  what: 'Documents 6 and 7: some thirty further words read on the scan (grammar, spelling, words run together); the list is in transcription_decisions.csv and the holding''s notes.'
+  was: Zustand kommen / Direktorenkonkernz / Ostmals beschreibet man die Rechtsweg / ...
+  now: Zustandekommen / Direktorenkonferenz / Oftmals beschreitet man den Rechtsweg / ...

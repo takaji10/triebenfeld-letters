@@ -607,7 +607,7 @@ items:
     you say so. The plan, with the method and the progress, is docs/SCAN_CHECK_PLAN.md. After each group
     Claude reports and asks whether to go on.'
   points:
-  - 'Group 1 (begun): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen");
+  - 'Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen");
     53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425
     (170) and Konin Gr.136 (540)'
   - 'Group 2: Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain"
@@ -656,6 +656,47 @@ items:
   - type: unit
     slug: oe1u199
     label: Oe 1 U 199
+  nc: ''
+  audit_note: ''
+- id: t955-scan-check-group1-questions
+  group: The holdings (found 2026-12-01)
+  title: 'The scan check, group 1: the readings the page does not settle'
+  kind: question
+  text: 'Reading group 1 against the scans (docs/SCAN_CHECK_PLAN.md) corrected what the page shows plainly.
+    These places it does not settle: the readers disagree, or the word is overwritten. Each now stands
+    as transcribed. Claude''s reading is given first.'
+  points:
+  - '53/968/0/-/545, sheet 0033, last line: "Uns Deutschen Polens" (Claude) or "Aus Deutschen Polens"
+    (as transcribed, and a reader)'
+  - '545, sheet 0032: "darf man sie jedoch als Deutsche ansprechen" has "nicht" pencilled above "jedoch";
+    is "jedoch" struck (then "nicht", as transcribed) or kept?'
+  - '545, sheet 0032: "wenn sie zu[?] der polnische Schreibweise": a reader sees "in die" written above
+    a struck word'
+  - '545, sheet 0033: "Gassewicz" or "Hassewicz"; "Kulitzki" (overwritten); "Muhnerowski" (Claude) or
+    "Mühnerowski"; a reader doubts Kurzmanowski, Lenzewicz, Reinowski'
+  - 'Konin Gr.136, leaf 121 verso: "snopkami posproszy" (a reader: "poszyty" above the line); "Stodoły
+    poge od dworu" (first word of the line); "Kup dla ruczenia wieprzy" (Kub/Hub? tuczenia?); "Garce do[20.?]"
+    (2?); "pruską roboty" (pruskiey?)'
+  - 'Kalisz Gr.414: "jurevicentis" (the page begins p- or pr-: praevalentis?); "Łomowa" (a reader: Łomerva);
+    "Samól Frinderberg" (a reader: Frynderberk)'
+  - 'Kalisz Gr.425: "Limituiemy" (two readers: Limiduiemy)'
+  options:
+  - Take Claude's readings
+  - Show me a spot sheet with the crops
+  - Leave them as they are
+  links:
+  - type: unit
+    slug: app539680545
+    label: 53/968/0/-/545
+  - type: unit
+    slug: app53170koningr136
+    label: Konin Gr.136
+  - type: unit
+    slug: app53150kaliszgr414
+    label: Kalisz Gr.414
+  - type: unit
+    slug: app53150kaliszgr425
+    label: Kalisz Gr.425
   nc: ''
   audit_note: ''
 done:
