@@ -12,8 +12,7 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Possibly a site of windmills which existed south of Łukom. Only one map noted
-  this feature (Richter 1843, Fig. 76).
+text_en: Possibly a site of windmills which existed south of Łukom. Only one map noted this feature (Richter 1843, Fig. 76).
 names:
 - form: Łutow
   year: null
@@ -24,6 +23,7 @@ maps:
 - map: richter1843
   form: null
   note: Only one map noted this feature
+  label: richter1843-034
 footnotes: []
 review:
 - 'figure: refers to a figure of the editor''s book: Fig. 76'

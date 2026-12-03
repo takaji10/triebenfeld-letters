@@ -32,6 +32,7 @@ maps:
 - map: gilly1802
   form: Eisenhammer
   note: A wrought iron workshop (Ger. ) and a watermill were located in the same vicinity on
+  label: gilly1802-044
 - map: kozlowski1861
   form: Maryantów
   note: null
@@ -44,6 +45,10 @@ maps:
   form: Maryantow
   note: null
   label: reymann1834-067
+- map: richter1843
+  form: Maryantow
+  note: null
+  label: richter1843-145
 footnotes:
 - n: 1
   text: Nazwy miejscowe Polski, t. 6, p. 523

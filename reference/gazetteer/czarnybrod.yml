@@ -35,13 +35,23 @@ maps:
 - map: gilly1802
   form: Czarnybrod Hol.
   note: null
+  label: gilly1802-011
 - map: richter1843
   form: Kol. Czarnybrod
   note: null
+  label: richter1843-012
 - map: reymann1834
   form: Czarny Brod
   note: null
   label: reymann1834-079
+- map: perthees1798
+  form: Holendry Czarnybrod
+  note: null
+  label: perthees1798-052
+- map: bildplan1944
+  form: Czarny Brod
+  note: null
+  label: bildplan1944-002
 footnotes:
 - n: 10
   text: '*Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796,"* 127 (Image 255)'

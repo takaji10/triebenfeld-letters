@@ -1,0 +1,1158 @@
+# The editor's marks on the map richter1843, from the labelling page, imported from
+# labels_richter1843_20261202-2025.json on 2026-12-03 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: richter1843
+width: 13894
+height: 19915
+saved: '2026-12-02T19:25:09.844Z'
+labels:
+- id: richter1843-003
+  role: place
+  place: bezslug
+  new_place: null
+  form: Kar. Beźsług
+  point: [6672, 10156]
+  trace:
+  - [6677, 10178]
+  - [6920, 10183]
+  height: 60
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-005
+  role: place
+  place: bieganszczyzna
+  new_place: null
+  form: Bieganszczyzna, Osada
+  point: [5358, 9180]
+  trace:
+  - [5363, 9191]
+  - [5820, 9191]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-008
+  role: place
+  place: dluga-gorka
+  new_place: null
+  form: Osada Dlugagórka
+  point: [5849, 9194]
+  trace:
+  - [5874, 9207]
+  - [6266, 9211]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-010
+  role: place
+  place: budy
+  new_place: null
+  form: Lukamske Budy
+  point: [5491, 10137]
+  trace:
+  - [5371, 10063]
+  - [5595, 10061]
+  - [5488, 10107]
+  - [5605, 10107]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-012
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Kol. Czarnybrod
+  point: [7063, 10519]
+  trace:
+  - [7096, 10573]
+  - [7533, 10576]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-014
+  role: place
+  place: grabina
+  new_place: null
+  form: Osada Grabina
+  point: [6584, 10147]
+  trace:
+  - [6272, 10128]
+  - [6592, 10127]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-016
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grazin
+  point: [5663, 10165]
+  trace:
+  - [5643, 10145]
+  - [5802, 10147]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-018
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Huta Lakomska
+  point: [5738, 10311]
+  trace:
+  - [5770, 10333]
+  - [6145, 10337]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-020
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: H. Stara Huta
+  point: [6872, 10332]
+  trace:
+  - [6899, 10337]
+  - [7225, 10338]
+  height: 60
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-022
+  role: place
+  place: imielanka
+  new_place: null
+  form: Jemielanka
+  point: [5832, 9402]
+  trace:
+  - [5849, 9418]
+  - [6101, 9416]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-024
+  role: place
+  place: imielno
+  new_place: null
+  form: Jemielna
+  point: [5830, 9507]
+  trace:
+  - [5843, 9497]
+  - [6049, 9501]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-026
+  role: place
+  place: jeziorko
+  new_place: null
+  form: Fol. Jeziorko
+  point: [6129, 9283]
+  trace:
+  - [6151, 9270]
+  - [6416, 9273]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-028
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: Hol. Koszelewska Ląka
+  point: [4893, 10010]
+  trace:
+  - [4782, 10059]
+  - [5159, 10061]
+  - [4817, 10121]
+  - [4950, 10122]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-030
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Hol. Lazinskie
+  point: [6915, 10208]
+  trace:
+  - [6871, 10275]
+  - [7300, 10275]
+  height: 60
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-032
+  role: place
+  place: lukom
+  new_place: null
+  form: Łukom
+  point: [5766, 9793]
+  trace:
+  - [5793, 9774]
+  - [6012, 9776]
+  height: 60
+  shows: village
+  note: Shown with manor house
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-034
+  role: place
+  place: lutow
+  new_place: null
+  form: Łutow
+  point: [5786, 9967]
+  trace:
+  - [5803, 9979]
+  - [5957, 9981]
+  height: 40
+  shows: windmill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-036
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Małgorzatów
+  point: [5513, 9622]
+  trace:
+  - [5525, 9642]
+  - [5796, 9643]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-038
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Hol. Michalinowo
+  point: [6489, 10398]
+  trace:
+  - [6198, 10205]
+  - [6311, 10259]
+  - [6388, 10311]
+  - [6477, 10366]
+  - [6569, 10434]
+  - [6655, 10510]
+  - [6725, 10598]
+  height: 60
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-040
+  role: place
+  place: olesnica
+  new_place: null
+  form: Oleśnica
+  point: [6712, 9154]
+  trace:
+  - [6535, 9258]
+  - [6781, 9261]
+  - [6781, 9262]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-042
+  role: place
+  place: przybyslaw
+  new_place: null
+  form: Przybysław
+  point: [7006, 9815]
+  trace:
+  - [7025, 9816]
+  - [7371, 9817]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-044
+  role: place
+  place: rosciszewo
+  new_place: null
+  form: Fol. Roscisewo
+  point: [5957, 10610]
+  trace:
+  - [5966, 10655]
+  - [6273, 10650]
+  - [6274, 10650]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-047
+  role: place
+  place: stawisko
+  new_place: null
+  form: Fol. Stawisko
+  point: [6137, 10222]
+  trace:
+  - [5822, 10246]
+  - [6116, 10247]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-050
+  role: place
+  place: tarszew-mlyn
+  new_place: null
+  form: Osada Tarszew
+  point: [7711, 9296]
+  trace:
+  - [7291, 9340]
+  - [7661, 9340]
+  height: 40
+  shows: village
+  note: Shown with a water mill.
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-052
+  role: place
+  place: trabczyn-dworski
+  new_place: null
+  form: Trąbczyn
+  point: [7144, 9642]
+  trace:
+  - [7238, 9643]
+  - [7501, 9640]
+  height: 60
+  shows: village
+  note: Shown with manor house
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-054
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: Fol. Włodzimierowo
+  point: [6591, 10036]
+  trace:
+  - [6503, 10051]
+  - [6948, 10050]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-057
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [5940, 9044]
+  trace:
+  - [5973, 9029]
+  - [6248, 9030]
+  height: 60
+  shows: village
+  note: Shown with a manor house
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-060
+  role: place
+  place: wygoda
+  new_place: null
+  form: Wygoda
+  point: [5881, 9537]
+  trace:
+  - [5886, 9579]
+  - [6167, 9581]
+  height: 60
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-063
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagórów
+  point: [6452, 9092]
+  trace:
+  - [5976, 9162]
+  - [6314, 9162]
+  height: 60
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-066
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokum
+  point: [7174, 9143]
+  trace:
+  - [6979, 9216]
+  - [7205, 9218]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-069
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [7492, 9178]
+  trace:
+  - [7316, 9243]
+  - [7559, 9240]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-072
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Kol. Ludwigslust
+  point: [7030, 9006]
+  trace:
+  - [7105, 9037]
+  - [7570, 9038]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-075
+  role: place
+  place: olchowo
+  new_place: null
+  form: Kol. Sofiethal
+  point: [7105, 8860]
+  trace:
+  - [6872, 8867]
+  - [6971, 8828]
+  - [7054, 8812]
+  - [7150, 8804]
+  - [7229, 8808]
+  - [7292, 8822]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-078
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymysłów
+  point: [6497, 8825]
+  trace:
+  - [6513, 8863]
+  - [6719, 8867]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-081
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Kol. Frydrychsfeld
+  point: [7843, 8917]
+  trace:
+  - [7612, 8846]
+  - [7648, 8917]
+  - [7708, 8991]
+  - [7776, 9028]
+  - [7884, 9054]
+  - [7990, 9054]
+  - [8059, 9035]
+  - [8110, 9007]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-084
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swiątniki
+  point: [7992, 9422]
+  trace:
+  - [7607, 9451]
+  - [7893, 9458]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-087
+  role: place
+  place: chrusciki
+  new_place: null
+  form: Kol. Adelów
+  point: [7756, 9220]
+  trace:
+  - [7800, 9285]
+  - [8104, 9281]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-090
+  role: place
+  place: kolonia-wrabczyn
+  new_place: null
+  form: Kol. Wrąbczyn
+  point: [5767, 8782]
+  trace:
+  - [5641, 8878]
+  - [5742, 8871]
+  - [5821, 8846]
+  - [5911, 8833]
+  - [6006, 8833]
+  - [6068, 8832]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-092
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Kosciolkow
+  point: [5960, 9266]
+  trace:
+  - [5663, 9292]
+  - [5938, 9293]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-095
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [5224, 9423]
+  trace:
+  - [5247, 9413]
+  - [5455, 9418]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-098
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszaków
+  point: [5291, 9571]
+  trace:
+  - [5327, 9559]
+  - [5616, 9558]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-101
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoleniec
+  point: [5054, 9852]
+  trace:
+  - [5065, 9874]
+  - [5370, 9876]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-104
+  role: place
+  place: anielewo
+  new_place: null
+  form: Kol. Jngelfingen
+  point: [5347, 10204]
+  trace:
+  - [5238, 10278]
+  - [5675, 10279]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-106
+  role: place
+  place: studzianka
+  new_place: null
+  form: Hol. Studzienka
+  point: [6136, 10914]
+  trace:
+  - [6025, 10994]
+  - [6483, 10996]
+  height: 60
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-109
+  role: place
+  place: null
+  new_place: Kopczyk
+  form: Kar. Kopczyk
+  point: [6748, 10671]
+  trace:
+  - [6755, 10705]
+  - [7031, 10706]
+  height: 60
+  shows: other
+  note: Forester's hut
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-112
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Hol. Michalinowo
+  point: [7001, 10076]
+  trace:
+  - [7041, 10101]
+  - [7435, 10104]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-115
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [6877, 9946]
+  trace:
+  - [6632, 9961]
+  - [6796, 9967]
+  - [6797, 9967]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-118
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Kol. Emilienhain
+  point: [6495, 9785]
+  trace:
+  - [6490, 9851]
+  - [6964, 9853]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-121
+  role: place
+  place: augustinow
+  new_place: null
+  form: Kol. Augustinow
+  point: [6186, 9731]
+  trace:
+  - [6197, 9730]
+  - [6659, 9730]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-124
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [6398, 9617]
+  trace:
+  - [6428, 9679]
+  - [6676, 9682]
+  - [6678, 9682]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-127
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowawies
+  point: [6909, 9618]
+  trace:
+  - [6572, 9638]
+  - [6861, 9639]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-130
+  role: place
+  place: zalesie
+  new_place: null
+  form: Kol. Adolfsberg
+  point: [6784, 9538]
+  trace:
+  - [6827, 9549]
+  - [7144, 9550]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-133
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukowe
+  point: [6015, 9819]
+  trace:
+  - [6049, 9887]
+  - [6276, 9885]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-136
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomow
+  point: [5850, 10014]
+  trace:
+  - [5587, 10048]
+  - [5790, 10046]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-139
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [7042, 9957]
+  trace:
+  - [7059, 9971]
+  - [7202, 9970]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-142
+  role: place
+  place: porabki
+  new_place: null
+  form: Porąbki
+  point: [7109, 9915]
+  trace:
+  - [6894, 9916]
+  - [7091, 9916]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-145
+  role: place
+  place: mariantow
+  new_place: null
+  form: Maryantow
+  point: [7266, 9858]
+  trace:
+  - [7285, 9881]
+  - [7596, 9879]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-148
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiel
+  point: [7469, 9754]
+  trace:
+  - [7500, 9765]
+  - [7725, 9766]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-150
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlewek
+  point: [7504, 9811]
+  trace:
+  - [7565, 9820]
+  - [7870, 9817]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-152
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [7532, 10043]
+  trace:
+  - [7556, 10144]
+  - [7867, 10144]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-155
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Hol. Wrąbczynskie
+  point: [5056, 9145]
+  trace:
+  - [4713, 9179]
+  - [4787, 9125]
+  - [4878, 9091]
+  - [4991, 9080]
+  - [5086, 9097]
+  - [5187, 9129]
+  - [5257, 9171]
+  - [5272, 9190]
+  height: 80
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-158
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynek
+  point: [5522, 8895]
+  trace:
+  - [5574, 8938]
+  - [5912, 8937]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-161
+  role: place
+  place: null
+  new_place: Jasniczy
+  form: Jasniczy
+  point: [5623, 9130]
+  trace:
+  - [5628, 9142]
+  - [5822, 9144]
+  height: 40
+  shows: unsure
+  note: Name uncertain due to printing error
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

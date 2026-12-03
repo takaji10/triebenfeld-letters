@@ -46,9 +46,11 @@ maps:
 - map: gilly1802
   form: null
   note: with a windmill
+  label: gilly1802-070
 - map: richter1843
   form: null
   note: with a manor house
+  label: richter1843-057
 - map: mapadrogi1890
   form: Вромбчинъ
   note: null
@@ -57,6 +59,10 @@ maps:
   form: Wrąbczyn
   note: null
   label: reymann1834-029
+- map: perthees1798
+  form: Wrąbczyn
+  note: null
+  label: perthees1798-060
 footnotes:
 - n: 98
   text: Zakrzewski, vol. 1, No. 222

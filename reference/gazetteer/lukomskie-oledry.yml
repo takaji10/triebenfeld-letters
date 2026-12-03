@@ -12,10 +12,7 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Olęder settlement which existed west of Łukom. Not to be confused with the
-  short-lived Lusnie/Łukomskie Olędry which existed on the southwest corner of the
-  Trąbczyn estate from 1771-1775 (see *Lusnie Olędry*). First appeared on Perthées
-  1798; *Lukomer Holendry* (Gilly 1802).
+text_en: Olęder settlement which existed west of Łukom. Not to be confused with the short-lived Lusnie/Łukomskie Olędry which existed on the southwest corner of the Trąbczyn estate from 1771-1775 (see *Lusnie Olędry*). First appeared on Perthées 1798; *Lukomer Holendry* (Gilly 1802).
 names:
 - form: Łukomskie Olędry
   year: null
@@ -26,8 +23,10 @@ maps:
 - map: perthees1798
   form: null
   note: First appeared on
+  label: perthees1798-010
 - map: gilly1802
   form: Lukomer Holendry
   note: null
+  label: gilly1802-042
 footnotes: []
 review: []

@@ -27,13 +27,19 @@ maps:
 - map: gilly1802
   form: Tarszew M.
   note: null
+  label: gilly1802-059
 - map: richter1843
   form: Osada Tarszew Ml. [Młyn]
   note: null
+  label: richter1843-050
 - map: reymann1834
   form: Tarszewo Młyn
   note: null
   label: reymann1834-089
+- map: perthees1798
+  form: Mlyn Tarszew
+  note: null
+  label: perthees1798-042
 footnotes:
 - n: 80
   text: '*Parafja Trąbczyn (Słupca): Akta Urodzeń 1691-1762; 1764-1784; 1762-1764* Page 134/Image 199'

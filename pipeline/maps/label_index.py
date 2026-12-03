@@ -8,12 +8,14 @@ Writes review/maps/index.html (review/ is not in the repository), served at
 http://localhost:8780/ (the `map-labelling` configuration in
 .claude/launch.json) so the editor can move between the sheets.
 
-A map leaves the list once it is published: when the register on
-origin/main (the branch the live site is built from) has `in_project: true`
-for it (the editor, 2026-11-14: "When I finish with a map and it gets
-published to the site, let's remove it from this to-do list"). Run this
-after every publish that carries a map. If git cannot read origin/main,
-the working copy's register is used.
+Every map with tiles is listed, the published ones too (the editor,
+2026-12-03: "include the full list of maps once again", to add cemetery
+marks to sheets already published; it replaces the rule of 2026-11-14 that
+a published map leaves the list). A map counts as published when the
+register on origin/main (the branch the live site is built from) has
+`in_project: true` for it and it has marks; its row says so and counts its
+marks. Run this after every publish that carries a map. If git cannot read
+origin/main, the working copy's register is used.
 """
 import subprocess
 import sys
@@ -40,12 +42,10 @@ ORDER = [
     ("reymann1834", "The Peisern sheet is the map of record; its file's own "
      "name says ca. 1850 — the year is open (NEEDS_CONFIRMATION). No control "
      "points yet: your marks georeference it."),
-    ("richter1843", "<b>To address:</b> the fit's control point "
-     "<b>mw759848 sits 844 m off</b> — a possible misidentification; look at "
-     "the warp (takaji10.github.io/triebenfeld-maps/warp.html?map=richter1843) "
-     "and, if the point is wrong, it comes off the record. The composite "
-     "carries both sheets (Kol. I, Sek. II and III); the editor's points from "
-     "the two trimmed PNGs were carried in through pixel fits."),
+    ("richter1843", "The composite carries both sheets (Kol. I, Sek. II and "
+     "III); your points from the two trimmed PNGs were carried in through "
+     "pixel fits. Hol. Michalinowo (label 038) sits 2.4 km off the fit "
+     "(to-do t958)."),
     ("blaeu1665", "Dated ca. 1664 per your reference; the short form keeps "
      "'Blaeu 1665' (the gazetteer's citation). No control points yet."),
     ("vonpfau1770", "The full sheet is the map of record (your _crop.jpg is "
@@ -59,11 +59,11 @@ ORDER = [
     ("bildplan1944", "The source is open (MISSING_SOURCES). No control "
      "points yet. The short form 'Bildplan 1944' is proposed, not yet yours."),
     ("ams1962", "No control points yet: your marks georeference it."),
-    ("gilly1802", "Georeferenced without MapWarper at your word (the 83446 "
-     "reference was a different version): BII correlated against the warped "
-     "tiles of MapWarper 63625 — BII's meridian is tilted ~16°, which is why "
-     "the earlier searches found nothing. 43 synthetic points, fit RMS "
-     "165 m; your marks sharpen it."),
+    ("gilly1802", "Georeferenced by your marks alone since 2026-12-03: the "
+     "synthetic points of 2026-11-06 lay in a mirrored frame and were taken "
+     "off (maps/gilly1802/notes.md)."),
+    ("kozlowski1861", ""),
+    ("pelzucki1896", ""),
     ("pambo1803", "Dated 1801 per your reference (drawn 'after Pambo'); the "
      "short form keeps 'Pambo 1803' (the gazetteer's citation)."),
     ("weydner1804", ""),
@@ -106,10 +106,14 @@ def main():
         # a map shown without marks (labels: []) is not finished: it stays
         # on the list until it has marks (Trójwiorstówki 1880, 2026-11-14)
         lab = ROOT / "maps" / key / "labels.yml"
-        marked = lab.is_file() and bool((yaml.safe_load(lab.read_text(encoding="utf-8")) or {}).get("labels"))
-        if key in done and marked:
+        nmarks = len((yaml.safe_load(lab.read_text(encoding="utf-8")) or {}).get("labels") or []) if lab.is_file() else 0
+        if key in done and nmarks:
             left_out.append(maps[key].get("cited_as") or key)
-            continue
+            status = f"<span class='pub'>published</span><div class='y'>{nmarks} marks</div>"
+        elif nmarks:
+            status = f"marked, not yet published<div class='y'>{nmarks} marks</div>"
+        else:
+            status = "<span class='todo'>to mark</span>"
         m = maps[key]
         n = find.get(key, 0)
         rms = None
@@ -133,6 +137,7 @@ def main():
             f"<tr><td class='m'><b>{m.get('cited_as')}</b>"
             f"<div class='y'>{m.get('year')} · {m.get('kind', '—')}"
             f"{', crop' if m.get('crop') else ''}</div></td>"
+            f"<td class='s'>{status}</td>"
             f"<td><a href='{key}/'>open the sheet</a></td>"
             f"<td class='o'>{overlay}</td>"
             f"<td class='n'>{n}</td>"
@@ -140,7 +145,7 @@ def main():
             f"<td class='x'>{note_html}</td></tr>")
     html = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>The bulk batch: label the maps</title>
+<title>Label the maps</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body{font:14px/1.45 system-ui,Segoe UI,Arial,sans-serif;color:#222;margin:24px auto;max-width:1100px;padding:0 16px}
@@ -156,16 +161,19 @@ td.x{font-size:13px}
 .y{font-size:12px;color:#777}
 .note{color:#444}
 a{color:#0a5da8;text-decoration:none}a:hover{text-decoration:underline}
+td.s{width:130px;font-size:13px}
+.pub{color:#2a7a2a;font-weight:600}.todo{color:#a8551e;font-weight:600}
 .warn{background:#fff3f0;border:1px solid #e0b3a8;border-radius:4px;padding:8px 12px;margin:10px 0;font-size:13px}
 </style></head><body>
-<h1>The bulk batch: label the maps</h1>
-<div class="sub">The maps still to be marked. Work through them in any
+<h1>Label the maps</h1>
+<div class="sub">Every map, the published ones too, so that marks (the
+cemeteries among them) can be added to any sheet. Work through them in any
 order; the work is kept in the browser per sheet. <b>Save</b> each sheet's
 file when it is done and tell Claude the file names. <kbd>N</kbd> marks a
 name with no symbol; the form field takes the lettering as the map spells it.
-A map leaves this list once it is published on the site.</div>
+A published sheet opens with its marks already on it.</div>
 <table>
-<tr><th>Map</th><th>Label page</th><th>Overlay</th><th>To find</th><th>Georeference</th><th>Notes</th></tr>
+<tr><th>Map</th><th>Status</th><th>Label page</th><th>Overlay</th><th>To find</th><th>Georeference</th><th>Notes</th></tr>
 ROWS
 </table>
 </body></html>
@@ -175,7 +183,14 @@ ROWS
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(html)
     print(f"{len(rows)} rows -> {out}")
-    print(f"published, left out (from {src}): {', '.join(left_out) or 'none'}")
+    print(f"published (from {src}): {', '.join(left_out) or 'none'}")
+    missing = [k for k in tiled_maps(maps) if k not in {k2 for k2, _ in ORDER}]
+    if missing:
+        print(f"WARNING: maps with tiles not in ORDER, not listed: {', '.join(missing)}")
+
+
+def tiled_maps(maps):
+    return [k for k, m in maps.items() if (m or {}).get("tiles")]
 
 
 main()

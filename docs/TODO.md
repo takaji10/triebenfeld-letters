@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-27 open: 2 decision, 4 task, 13 claude, 8 waiting.
+28 open: 3 decision, 4 task, 13 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -120,6 +120,16 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       with the labelling page, so that a reader of the map can see where the burial
       ground lay. The labelling page already offers the ten cemeteries by name in its
       Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
+
+- [ ] **Richter 1843: which Hol. Michalinowo is the colony, and is the first Szetlewek Szetlew?** (`t958-richter-marks-michalinowo-szetlewek`, decision). Your marks on Richter 1843 (imported 2026-12-03) link two labels each to one place. Hol.
+      Michalinowo is marked twice, both to Michalinów Olędry: label 112 fits the map at
+      955 m, label 038 sits 2.4 km off, which georef.py flags as a possible
+      misidentification; while it stays it pulls the fit (RMS 623 m). And the map
+      letters "Szetlewek" twice: label 150, just under Podbiel, is linked to Szetlew,
+      label 152 to Szetlewek. The map pages and the place pages show what the links say,
+      so a wrong link puts a place in the wrong spot for readers.
+      Options: Both as marked; keep label 038 in the fit / Label 038 is another place or none; take it out of the fit / Label 150 is Szetlewek too, not Szetlew
+      Concerns: [Richter 1843](/maps/richter1843/)
 
 ## The place pages: Chodyła and the documents' own figures (2026-10-28)
 

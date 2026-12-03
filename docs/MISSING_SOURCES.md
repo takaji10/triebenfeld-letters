@@ -144,7 +144,7 @@ In the edition: 31 entries, the holding kdw; the volumes as HTML on the editor's
 
 Wanted: the entries cited and not yet in the holding (the volumes are on the editor's drive: kdw_source.py reads them)
 
-- vol. 2, no. 1204 (1341) - Pyzdry
+- vol. 2, no. 1204 - Pyzdry
 
 ### Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775
 
@@ -282,19 +282,15 @@ The maps the gazetteer cites and the edition does not hold. They are not all wan
 
 | Map | Places citing it | Headings |
 |---|---|---|
-| Perthées 1798 | 13 | Biskupice, Grądzeń, Kopojno, Łomów, Łukomskie Olędry, Myszakówek, Osiny, Smoleniec, Szetlew, Trąbczyn, Trąbczyńskie Stare Olędry, Wrąbczynkowskie Holendry, Wymysłów |
 | Królików 1800 | 2 | Cygany, Rosciszewo |
 | Slupetsk 1800 | 1 | Michalinów Trąbczyński |
-| Gilly 1802 | 29 | Beźsług, Biskupice, Bukowe, Czarna Struga, Czarnybród, Długa Górka, Dziadolina, Grądzeń, Huta Łukomska, Koczogowa, Kopojno, Kościołków, Koszelewska Łąka, Łomów, Łukom, Łukomskie Olędry, Mariantów, Myszakówek, Oleśnica, Sklanna Huta, Szetlewek, Tarszew, Trąbczyn, Trąbczyńskie Nowe Olędry, Trąbczyńskie Stare Olędry, Wrąbczyn, Wymysłów, Zagórów, Zagórowskie Olędry |
 | Weydner 1804 | 2 | Koszelewska Łąka, Ostrowiec |
 | Colberg 1827 | 1 | Michalinów Trąbczyński |
-| Richter 1843 | 29 | Beźsług, Bieganszczyzna, Osada, Budy, Czarnybród, Długa Górka, Grabina, Grądzeń, Huta Łukomska, Huta Trąbczyńska, Imielanka, Imielno, Jeziorko, Koszelewska Łąka, Łazińskie Olędry, Łukom, Łutow, Małgorzatów, Michalinów Trąbczyński, Oleśnica, Przybysław, Rosciszewo, Skokamskie Olędry, Stawisko, Tarszew, Trąbczyn Dworski, Włodzimirów, Wrąbczyn, Wygoda, Zagórów |
 | Chrzanowski 1858 | 6 | Biskupice, Grądzeń, Huta Łukomska, Huta Trąbczyńska, Kopojno, Koszelewska Łąka |
 | Wreschen 1901 | 5 | Kopojno, Myszaków, Podbiel, Stanisławów, Wrąbczynek |
 | Wojskowy Instytut Geograficzny 1933 | 1 | Wincentowo |
 | Messtischblatt 1940 | 11 | Grądzeń-Las, Huta Trąbczyńska, Imielanka, Kirchol, Łazińskie Olędry, Mały Las, Maradz, Michalinów Trąbczyński, Rydlowa Góra, Stanisławów, Wincentowo |
 | Hohensalza 1942 | 3 | Oleśnica, Trąbczyn, Zagórów |
-| Bildplan 1944 | 0 |  |
 | Słupca 1957 | 5 | Budy, Kopojno-Parcele, Królestwo, Oleśnica-Folwark, Wrąbczyn Górski |
 | Army Map Service 1962 | 1 | Stawisko |
 

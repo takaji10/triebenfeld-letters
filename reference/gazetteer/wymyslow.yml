@@ -24,6 +24,7 @@ maps:
 - map: perthees1798
   form: Stary Przewoz Wymysław
   note: null
+  label: perthees1798-026
 - map: zagorowo1799
   form: Wimislaw
   note: as a tavern
@@ -31,10 +32,15 @@ maps:
 - map: gilly1802
   form: null
   note: with a tavern and folwark
+  label: gilly1802-073
 - map: zagorow1841
   form: Wymysłów
   note: null
   label: zagorow1841-008
+- map: richter1843
+  form: Wymysłów
+  note: null
+  label: richter1843-078
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XIV, p. 98

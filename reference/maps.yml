@@ -145,7 +145,7 @@ maps:
     crop: [6302, 2849, 6848, 7536]
     mapwarper: 83433
     tiles: "https://takaji10.github.io/triebenfeld-maps/perthees1798/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-02/03 imported, published 2026-12-03
   zagorowo1799:
     cited_as: "Zagorowo 1799"
     year: 1799
@@ -199,19 +199,14 @@ maps:
     year: 1802
     kind: regional
     # Brought in with the bulk batch of 2026-11-06; the map of record is
-    # BII.jpg (the editor's word). Georeferenced 2026-11-06 by Claude's
-    # correlation of BII against the warped tiles of MapWarper 63625 ("South
-    # Prussia, Kalisz Region, 1802-1803" - the same cartography, whose
-    # Web-Mercator geometry is exact): 43 synthetic control points, affine
-    # RMS 132 m, the fit's RMS 165 m (maps/gilly1802/georef.yml, from:
-    # synthetic; the matcher proven on a self-match first). The editor's own
-    # MapWarper georeference (83446, "Map of South Prussia - Zagórów Region")
-    # is NOT used: it was made on a different version of the map (the
-    # editor's word, 2026-11-06), and BII matches neither that warp nor
-    # img_65802.jpg at any scale or turn (scratch/maps_bulk/gilly_fit.py,
-    # gilly_bii_scan.py). BII is drawn with its meridian tilted about
-    # 16 deg (the match's rotation) - the warp carries the tilt; no
-    # view_rotation is set.
+    # BII.jpg (the editor's word). The editor's own MapWarper georeference
+    # (83446, "Map of South Prussia - Zagorow Region") is NOT used: it was
+    # made on a different version of the map (the editor's word, 2026-11-06).
+    # The 43 synthetic points of 2026-11-06 (correlation against MapWarper
+    # 63625) were taken off on 2026-12-03: they lay in a mirrored frame and
+    # put the map about 170 km west. Since then the editor's marks alone
+    # georeference it (23 marks, RMS 347 m; maps/gilly1802/notes.md). BII is
+    # drawn with its meridian tilted about 13 deg; no view_rotation is set.
     title: "Special Karte von Südpreussen"
     title_en: "Special Map of South Prussia"
     maker: "David Gilly"
@@ -226,7 +221,7 @@ maps:
     tile_quality: 78    # the set is large; the viewer only (the crops are cut from the original)
     crop: null
     tiles: "https://takaji10.github.io/triebenfeld-maps/gilly1802/info.json"
-    in_project: false   # tiles and georeference published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-02/03 imported, published 2026-12-03
   pambo1803:
     cited_as: "Pambo 1803"
     year: 1801
@@ -390,7 +385,7 @@ maps:
     mapwarper_image: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Topographic Map of the Kingdom of Poland (1843, Richter)/TKKP_1_2_trimmed.png'
     mapwarper_fit: [1.001822015911487112, 742.6491182954719, 1.010798214729419876, 855.3863100501173]
     tiles: "https://takaji10.github.io/triebenfeld-maps/richter1843/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-02/03 imported, published 2026-12-03
   chrzanowski1858:
     cited_as: "Chrzanowski 1858"
     year: 1858
@@ -588,7 +583,7 @@ maps:
     height: 14425
     crop: null
     tiles: "https://takaji10.github.io/triebenfeld-maps/bildplan1944/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-02/03 imported, published 2026-12-03
   hohensalza1942:
     cited_as: "Hohensalza 1942"
     year: 1942

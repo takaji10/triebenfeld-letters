@@ -12,9 +12,7 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Settlement which existed west of Łomów, possibly in the same location as
-  Budy. *Huta* was a common Polish name for a place where iron ore was found. Only
-  one map noted this feature (Gilly 1802).
+text_en: Settlement which existed west of Łomów, possibly in the same location as Budy. *Huta* was a common Polish name for a place where iron ore was found. Only one map noted this feature (Gilly 1802).
 names:
 - form: Sklanna Huta
   year: null
@@ -25,5 +23,6 @@ maps:
 - map: gilly1802
   form: null
   note: Only one map noted this feature
+  label: gilly1802-053
 footnotes: []
 review: []

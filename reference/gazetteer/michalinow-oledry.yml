@@ -36,6 +36,7 @@ maps:
 - map: richter1843
   form: Hol. Michalinowo
   note: with its location erroneously switched with Łazińskie Olędry on
+  label: richter1843-038
 - map: slupetsk1800
   form: Hol. Michalinowo
   note: with its location erroneously switched with Łazińskie Olędry on Richter 1843 and
@@ -54,6 +55,10 @@ maps:
   form: Holendry Michalinowo
   note: null
   label: reymann1834-073
+- map: richter1843
+  form: Hol. Michalinowo
+  note: null
+  label: richter1843-112
 footnotes:
 - n: 48
   text: '*Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, Page 45/Image 264'

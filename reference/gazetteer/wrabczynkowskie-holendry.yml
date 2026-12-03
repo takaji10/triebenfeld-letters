@@ -13,10 +13,10 @@ location:
   lat: 52.1666667
   lon: 17.8
   check: 'OSM (Nominatim) 2026-11-06: Wrąbczynkowskie Holendry, gmina Pyzdry, powiat wrzesiński, województwo wielkopolskie, 62-311, Polska — the entry''s own point confirmed to the meter'
-text_en: >-
-  Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land with the aim of bringing the starosty (an administrative district governed by a royal official called a starosta) and the village of Wrąbczyn into good condition.[^113] In 1886, Wrąbczynkowskie Holendry consisted of 32 households and belonged to the Pietrzyków estate which also included the villages of Pietrzyków and Białobrzeg.[^114] *Holendry Wrąbczyneckie* (Perthées 1798). In 1791 its 99 inhabitants were all dissenters.[^115] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^116] The sołtys held an extra five morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest. In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^117] A chapel built beside the school still stands, as do the remains of the cemetery.[^118]
-additions_de: >-
-  Im Jahr 1791 waren alle seine 99 Einwohner Dissidenten. Szczepan Turno, Starost von Pietrzyków, erteilte Wrąbczynek und den Wrąbczynkowskie Olędry am 20. Oktober 1781 in Pietrzyków ein gemeinsames Privileg: Wrąbczynek erhielt das Vorwerk mit 11 Hufen und 16 Morgen Wiese, die Hauländerei 9½ Hufen, die sie im Wald gerodet hatte, mit Jakub Krysa (Kriese) als Schulzen sowie Wojciech Kurtz und Krzysztof Szultz als Schöffen. König Stanisław August bestätigte das Privileg am 2. Februar 1787. Der Schulze besaß zusätzlich je fünf Morgen in jedem der drei Felder, die Krüger je eine halbe Hufe zinsfrei, und Schule und Friedhof wurden gemeinsam genutzt; die Siedler schuldeten drei Morgen Pflugdienst, zwei Tage Mistfahren und drei Tage Handdienst in der Ernte. Im Jahr 1789 zählte Wrąbczynek 14 Bauern auf 11 Hufen, die Hauländerei 17 Bauern auf 9½ Hufen mit 17½ Morgen Wiese und einer neu erbauten Schule. Eine neben der Schule errichtete Kapelle steht noch heute, ebenso die Überreste des Friedhofs.
+text_en: 'Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków in 1781 on overgrown land with the aim of bringing the starosty (an administrative district governed by a royal official called a starosta) and the village of Wrąbczyn into good condition.[^113] In 1886, Wrąbczynkowskie Holendry consisted of 32 households and belonged to the Pietrzyków estate which also included the villages of Pietrzyków and Białobrzeg.[^114] *Holendry Wrąbczyneckie* (Perthées 1798). In 1791 its 99 inhabitants were all dissenters.[^115] Szczepan Turno, starost of Pietrzyków, gave Wrąbczynek and the Wrąbczynkowskie Olędry a joint charter at Pietrzyków on 20 October 1781: Wrąbczynek received the demesne farm with 11 hubas and 16 morgen of meadow, the Olędry 9½ hubas they had cleared in the forest, with Jakub Krysa (Kriese) as sołtys and Wojciech Kurtz and Krzysztof Szultz as assessors. King Stanisław August confirmed the charter on 2 February 1787.[^116] The sołtys held an extra five
+  morgen in each of the three fields, the innkeepers half a huba each free of rent, and the school and cemetery were shared; the settlers owed three morgen of ploughing, two days of carting dung and three days of hand work at harvest. In 1789 Wrąbczynek had 14 farmers on 11 hubas, the Olędry 17 farmers on 9½ hubas with 17½ morgen of meadow and a newly built school.[^117] A chapel built beside the school still stands, as do the remains of the cemetery.[^118]'
+additions_de: 'Im Jahr 1791 waren alle seine 99 Einwohner Dissidenten. Szczepan Turno, Starost von Pietrzyków, erteilte Wrąbczynek und den Wrąbczynkowskie Olędry am 20. Oktober 1781 in Pietrzyków ein gemeinsames Privileg: Wrąbczynek erhielt das Vorwerk mit 11 Hufen und 16 Morgen Wiese, die Hauländerei 9½ Hufen, die sie im Wald gerodet hatte, mit Jakub Krysa (Kriese) als Schulzen sowie Wojciech Kurtz und Krzysztof Szultz als Schöffen. König Stanisław August bestätigte das Privileg am 2. Februar 1787. Der Schulze besaß zusätzlich je fünf Morgen in jedem der drei Felder, die Krüger je eine halbe Hufe zinsfrei, und Schule und Friedhof wurden gemeinsam genutzt; die Siedler schuldeten drei Morgen Pflugdienst, zwei Tage Mistfahren und drei Tage Handdienst in der Ernte. Im Jahr 1789 zählte Wrąbczynek 14 Bauern auf 11 Hufen, die Hauländerei 17 Bauern auf 9½ Hufen mit 17½ Morgen Wiese und einer neu erbauten Schule. Eine neben der Schule errichtete Kapelle steht noch heute, ebenso die Überreste des
+  Friedhofs.'
 names:
 - form: Wrąbczynkowskie Holendry
   year: null
@@ -27,6 +27,7 @@ maps:
 - map: perthees1798
   form: Holendry Wrąbczyneckie
   note: null
+  label: perthees1798-024
 - map: mapadrogi1890
   form: Вромбчинковские Голендры
   note: null
@@ -35,6 +36,14 @@ maps:
   form: Holendry Wrąbczynkowskie
   note: null
   label: reymann1834-103
+- map: gilly1802
+  form: Wrąbczynkowskie Holendry
+  note: null
+  label: gilly1802-112
+- map: richter1843
+  form: Hol. Wrąbczynskie
+  note: null
+  label: richter1843-155
 footnotes:
 - n: 113
   text: Ibid

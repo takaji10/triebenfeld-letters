@@ -36,10 +36,19 @@ maps:
 - map: richter1843
   form: Roscisewo
   note: null
+  label: richter1843-044
 - map: reymann1834
   form: Rosciszewo
   note: null
   label: reymann1834-051
+- map: gilly1802
+  form: Rosciszewo
+  note: null
+  label: gilly1802-085
+- map: perthees1798
+  form: Pustkowie Rosciszewo
+  note: null
+  label: perthees1798-056
 footnotes:
 - n: 64
   text: Minakowska, “Helena Zielonacka”

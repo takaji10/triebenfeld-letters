@@ -6748,3 +6748,10 @@ sources-icon.html`).
 - **I. HA GR, Rep. 7 C, Nr. 421**: documents 1, 4 and 5 kept as written; Mondro's date slips (9 October for 8 October; 16 September for 14 September 1796) noted in `units/ihagrrep7cnr421/notes.md`.
 - **Oe 1 Bü 14525, document 14**: English and German summaries corrected from `186,943` to `199,463 Reichsthaler` (`186,943` on West Prussian principles plus `12,520`).
 - **Small items**: `Szeptycki [Szepczyński]` (`app53170koningr136-1`), `18 dgl` as `18 groschen` (`app5371057-1`), and `7 Böhm` (`app539680782-1`, where `1 St.` was already corrected to `1 fl.` under t953) closed. t122 closed and `docs/NEEDS_CONFIRMATION.md` updated.
+
+## 2026-12-03 - Four maps marked and published; the labelling list whole again
+
+- The editor's label files for Gilly 1802 (41 marks), Perthées 1798 (30), Richter 1843 (62) and Bildplan 1944 (2) imported, the crops cut, the gazetteer linked, the fits made, `in_project: true`; Perthées RMS 632 m, Richter 623 m (one mark flagged, t958), Bildplan without a fit (no surveyed places among its marks).
+- Gilly 1802's synthetic control points of 2026-11-06 found to lie in a mirrored frame (the published warp stood about 170 km west); taken off, the map now georeferenced by the editor's 23 marks alone (RMS 347 m).
+- The labelling list (`review/maps/index.html`) lists every map again, the published ones marked, at the editor's word; every sheet's labelling page rebuilt with its current marks.
+- Messtischblatt 1940: the editor's new six-sheet mosaic (3872, 3873, 3874, 3972, 3973, 3974) is the map of record, the tiles cut again.

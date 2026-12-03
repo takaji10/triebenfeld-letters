@@ -37,9 +37,11 @@ maps:
 - map: perthees1798
   form: Biskupski
   note: Appeared (erroneously?) north of the southern part of Trąbczyńskie Stare Olędry
+  label: perthees1798-002
 - map: gilly1802
   form: Biskupicer Kr[ug]
   note: null
+  label: gilly1802-003
 - map: pambo1803
   form: Biskupice
   note: labelled as a tavern and field belonging to Biskupice [estate]

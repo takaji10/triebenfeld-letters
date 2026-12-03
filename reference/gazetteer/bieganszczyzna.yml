@@ -12,9 +12,7 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Settlement which existed east of Wrąbczynkowskie Holendry. A forestkeeper’s
-  house (Pl. *leśniczówka*) was located nearby in the forest next to the settlement.
-  Only one map noted these features (Richter 1843).
+text_en: Settlement which existed east of Wrąbczynkowskie Holendry. A forestkeeper’s house (Pl. *leśniczówka*) was located nearby in the forest next to the settlement. Only one map noted these features (Richter 1843).
 names:
 - form: Bieganszczyzna, Osada
   year: null
@@ -25,5 +23,6 @@ maps:
 - map: richter1843
   form: null
   note: Only one map noted these features
+  label: richter1843-005
 footnotes: []
 review: []

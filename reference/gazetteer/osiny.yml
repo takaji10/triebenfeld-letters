@@ -45,6 +45,7 @@ maps:
 - map: perthees1798
   form: Oszin
   note: von Pfau 1770)
+  label: perthees1798-014
 - map: kozlowski1861
   form: Osiny
   note: null
@@ -61,6 +62,14 @@ maps:
   form: Osiny
   note: null
   label: reymann1834-071
+- map: gilly1802
+  form: Osiny
+  note: null
+  label: gilly1802-088
+- map: richter1843
+  form: Osiny
+  note: null
+  label: richter1843-115
 footnotes:
 - n: 56
   text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 8/Image 342'

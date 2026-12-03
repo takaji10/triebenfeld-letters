@@ -31,6 +31,7 @@ maps:
 - map: perthees1798
   form: Smoliniec
   note: null
+  label: perthees1798-016
 - map: vonpfau1770
   form: Smoleniec
   note: null
@@ -39,6 +40,10 @@ maps:
   form: Jmoleniec
   note: null
   label: reymann1834-045
+- map: richter1843
+  form: Smoleniec
+  note: null
+  label: richter1843-101
 footnotes:
 - n: 67
   text: Szwiec 11

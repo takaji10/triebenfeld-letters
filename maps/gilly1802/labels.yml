@@ -1,0 +1,767 @@
+# The editor's marks on the map gilly1802, from the labelling page, imported from
+# labels_gilly1802_20261203-0815.json on 2026-12-03 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: gilly1802
+width: 10807
+height: 8112
+saved: '2026-12-03T07:15:34.178Z'
+labels:
+- id: gilly1802-003
+  role: place
+  place: biskupice-karczma
+  new_place: null
+  form: Biskupicer Kr[ug]
+  point: [6963, 5267]
+  trace:
+  - [6829, 5255]
+  - [6983, 5250]
+  - [6971, 5282]
+  - [7013, 5280]
+  height: 40
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-006
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukower Hol.
+  point: [6721, 4723]
+  trace:
+  - [6740, 4730]
+  - [6967, 4725]
+  - [6967, 4726]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-009
+  role: place
+  place: czarna-struga
+  new_place: null
+  form: Frischfeuer
+  point: [7388, 4963]
+  trace:
+  - [7270, 4999]
+  - [7427, 4996]
+  height: 40
+  shows: other
+  note: Forge
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-011
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarnybrod Hol.
+  point: [7187, 5231]
+  trace:
+  - [7095, 5298]
+  - [7303, 5292]
+  - [7220, 5334]
+  - [7285, 5331]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-014
+  role: place
+  place: dluga-gorka
+  new_place: null
+  form: Siodmagorka
+  point: [6703, 4383]
+  trace:
+  - [6634, 4365]
+  - [6847, 4360]
+  - [6847, 4361]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-017
+  role: place
+  place: dziadolina
+  new_place: null
+  form: Dziadowy
+  point: [6697, 4938]
+  trace:
+  - [6493, 4949]
+  - [6677, 4944]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-020
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grondzyn
+  point: [6445, 4846]
+  trace:
+  - [6247, 4873]
+  - [6435, 4870]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-023
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Stara Huta
+  point: [6644, 4788]
+  trace:
+  - [6665, 4803]
+  - [6836, 4797]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-027
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopoyno
+  point: [7585, 4537]
+  trace:
+  - [7469, 4509]
+  - [7646, 4501]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-029
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Koscialkowo
+  point: [6766, 4421]
+  trace:
+  - [6562, 4437]
+  - [6757, 4429]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-032
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: Kozialewskalonka
+  point: [6099, 4687]
+  trace:
+  - [6114, 4695]
+  - [6401, 4693]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-034
+  role: place
+  place: bezslug
+  new_place: null
+  form: Beźsług
+  point: [7005, 4997]
+  trace:
+  - [7014, 5016]
+  - [7062, 5014]
+  height: 40
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-037
+  role: place
+  place: lomow
+  new_place: null
+  form: Lomow
+  point: [6570, 4792]
+  trace:
+  - [6499, 4844]
+  - [6637, 4842]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-040
+  role: place
+  place: lukom
+  new_place: null
+  form: Lukom
+  point: [6560, 4677]
+  trace:
+  - [6587, 4685]
+  - [6754, 4681]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-042
+  role: place
+  place: lukomskie-oledry
+  new_place: null
+  form: Lukomer Holendry
+  point: [6550, 4524]
+  trace:
+  - [6453, 4551]
+  - [6626, 4546]
+  - [6513, 4588]
+  - [6571, 4587]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-044
+  role: place
+  place: mariantow
+  new_place: null
+  form: Eisenhammer
+  point: [7376, 4865]
+  trace:
+  - [7210, 4850]
+  - [7375, 4844]
+  height: 40
+  shows: village
+  note: Hammer mill for shaping iron
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-047
+  role: place
+  place: myszakowek
+  new_place: null
+  form: Myszakowko
+  point: [6245, 4536]
+  trace:
+  - [6116, 4575]
+  - [6320, 4569]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-050
+  role: place
+  place: olesnica
+  new_place: null
+  form: Olesnice
+  point: [7161, 4456]
+  trace:
+  - [7064, 4501]
+  - [7196, 4496]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-053
+  role: place
+  place: sklanna-huta
+  new_place: null
+  form: Sklanna Huta
+  point: [6380, 4748]
+  trace:
+  - [6219, 4758]
+  - [6362, 4752]
+  - [6298, 4787]
+  - [6392, 4783]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-056
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szedlewek
+  point: [7504, 5044]
+  trace:
+  - [7465, 5016]
+  - [7661, 5016]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-059
+  role: place
+  place: tarszew-mlyn
+  new_place: null
+  form: Tarszew M.
+  point: [7627, 4657]
+  trace:
+  - [7516, 4644]
+  - [7664, 4643]
+  height: 40
+  shows: water-mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-062
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trombczyn
+  point: [7318, 4744]
+  trace:
+  - [7192, 4799]
+  - [7403, 4791]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-065
+  role: place
+  place: trabczynskie-nowe-oledry
+  new_place: null
+  form: Neue
+  point: [7038, 5149]
+  trace:
+  - [7042, 5155]
+  - [7120, 5154]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-068
+  role: place
+  place: trabczynskie-stare-oledry
+  new_place: null
+  form: Alte Trombczyner Hol.
+  point: [6840, 5025]
+  trace:
+  - [6810, 5009]
+  - [6867, 5007]
+  - [6719, 5079]
+  - [7023, 5074]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-070
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrombczyn
+  point: [6760, 4301]
+  trace:
+  - [6767, 4292]
+  - [6967, 4287]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-073
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymyslow
+  point: [7083, 4249]
+  trace:
+  - [6994, 4295]
+  - [7138, 4290]
+  - [7138, 4291]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-076
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagorowo
+  point: [7020, 4394]
+  trace:
+  - [6846, 4456]
+  - [7111, 4454]
+  height: 80
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-079
+  role: place
+  place: zagorowskie-oledry
+  new_place: null
+  form: Zagorower Hol.
+  point: [6692, 4487]
+  trace:
+  - [6692, 4510]
+  - [6874, 4510]
+  - [6692, 4541]
+  - [6747, 4540]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-082
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [6911, 4646]
+  trace:
+  - [6819, 4622]
+  - [6990, 4622]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-085
+  role: place
+  place: rosciszewo
+  new_place: null
+  form: Rosciszewo
+  point: [6539, 5041]
+  trace:
+  - [6338, 5048]
+  - [6527, 5044]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-088
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [7150, 4913]
+  trace:
+  - [7044, 4897]
+  - [7145, 4896]
+  - [7145, 4897]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-091
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Lazy
+  point: [7231, 4938]
+  trace:
+  - [7149, 4985]
+  - [7254, 4983]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-094
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowawies
+  point: [7208, 4705]
+  trace:
+  - [7122, 4687]
+  - [7289, 4681]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-097
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiele
+  point: [7483, 4867]
+  trace:
+  - [7475, 4851]
+  - [7637, 4852]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-100
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szedlew
+  point: [7521, 4921]
+  trace:
+  - [7546, 4937]
+  - [7697, 4936]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-103
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokum
+  point: [7368, 4511]
+  trace:
+  - [7282, 4480]
+  - [7439, 4470]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-106
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszakow
+  point: [6341, 4493]
+  trace:
+  - [6311, 4476]
+  - [6510, 4475]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-109
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynek
+  point: [6554, 4159]
+  trace:
+  - [6439, 4209]
+  - [6681, 4202]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-112
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Wrąbczynkowskie Holendry
+  point: [6383, 4315]
+  trace:
+  - [6324, 4269]
+  - [6586, 4262]
+  - [6404, 4302]
+  - [6471, 4301]
+  height: 60
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-115
+  role: place
+  place: adamierz
+  new_place: null
+  form: Jadamierz Hol.
+  point: [6348, 4405]
+  trace:
+  - [6145, 4401]
+  - [6334, 4399]
+  - [6359, 4415]
+  - [6419, 4412]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-118
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swiontniki
+  point: [7768, 4746]
+  trace:
+  - [7565, 4756]
+  - [7755, 4749]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

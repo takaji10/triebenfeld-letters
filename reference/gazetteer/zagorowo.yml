@@ -38,9 +38,11 @@ maps:
 - map: gilly1802
   form: null
   note: Appeared with two windmills on
+  label: gilly1802-076
 - map: richter1843
   form: null
   note: with a customs office
+  label: richter1843-063
 - map: reymann1834
   form: Zagórów
   note: with four windmills
@@ -72,6 +74,10 @@ maps:
   form: Zagorowo
   note: null
   label: vonpfau1770-043
+- map: perthees1798
+  form: Zagorowo
+  note: null
+  label: perthees1798-038
 footnotes:
 - n: 115
   text: Zakrzewski, vol. 1, No. 222

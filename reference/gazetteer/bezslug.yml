@@ -12,8 +12,7 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Tavern which existed north of Łazińsk Pierwszy. Possibly depicted as an unlabeled
-  tavern east of Trąbczyńskie Stare Olędry (Gilly 1802); *Beźsług* (Richter 1843).
+text_en: Tavern which existed north of Łazińsk Pierwszy. Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry (Gilly 1802); *Beźsług* (Richter 1843).
 names:
 - form: Beźsług
   year: null
@@ -24,8 +23,10 @@ maps:
 - map: gilly1802
   form: null
   note: Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry
+  label: gilly1802-034
 - map: richter1843
   form: Beźsług
   note: null
+  label: richter1843-003
 footnotes: []
 review: []

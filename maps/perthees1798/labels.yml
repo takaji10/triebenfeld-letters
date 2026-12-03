@@ -1,0 +1,563 @@
+# The editor's marks on the map perthees1798, from the labelling page, imported from
+# labels_perthees1798_20261202-2035.json on 2026-12-03 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: perthees1798
+width: 19027
+height: 17531
+saved: '2026-12-02T19:35:51.033Z'
+labels:
+- id: perthees1798-002
+  role: place
+  place: biskupice-karczma
+  new_place: null
+  form: Biskupski
+  point: [9748, 6083]
+  trace:
+  - [9661, 6114]
+  - [9841, 6118]
+  - [9842, 6118]
+  height: 40
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-004
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Pustkowie Grądzin
+  point: [9005, 6155]
+  trace:
+  - [8877, 6138]
+  - [9147, 6153]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-006
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopanie
+  point: [10137, 5220]
+  trace:
+  - [10010, 5257]
+  - [10135, 5262]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-008
+  role: place
+  place: lomow
+  new_place: null
+  form: Lumow
+  point: [9268, 5933]
+  trace:
+  - [9145, 5977]
+  - [9267, 5981]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-010
+  role: place
+  place: lukomskie-oledry
+  new_place: null
+  form: Hol. Lukomskie
+  point: [9101, 5708]
+  trace:
+  - [8977, 5730]
+  - [9292, 5742]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-012
+  role: place
+  place: myszakowek
+  new_place: null
+  form: Myszakówek
+  point: [8804, 5861]
+  trace:
+  - [8669, 5887]
+  - [8838, 5905]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-014
+  role: place
+  place: osiny
+  new_place: null
+  form: Ossiny
+  point: [9923, 5732]
+  trace:
+  - [9782, 5726]
+  - [9889, 5726]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-016
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoliniec
+  point: [8797, 5967]
+  trace:
+  - [8837, 5980]
+  - [8966, 5988]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-018
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlewo
+  point: [10354, 5638]
+  trace:
+  - [10381, 5652]
+  - [10517, 5650]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-020
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąpczin
+  point: [9987, 5562]
+  trace:
+  - [9955, 5505]
+  - [10120, 5512]
+  - [10120, 5511]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-022
+  role: place
+  place: trabczynskie-stare-oledry
+  new_place: null
+  form: Holendry Stare Trąbczynskie
+  point: [9582, 6126]
+  trace:
+  - [9435, 6013]
+  - [9576, 6016]
+  - [9477, 6224]
+  - [9557, 6222]
+  - [9668, 6268]
+  - [9882, 6265]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-024
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Holendry Wrąbczyneckie
+  point: [8901, 5555]
+  trace:
+  - [8885, 5521]
+  - [9231, 5538]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-026
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Stary Przewoz Wymysłow
+  point: [9620, 5215]
+  trace:
+  - [9531, 5244]
+  - [9855, 5260]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-028
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszakow
+  point: [8838, 5744]
+  trace:
+  - [8718, 5786]
+  - [8883, 5799]
+  - [8883, 5798]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-030
+  role: place
+  place: lukom
+  new_place: null
+  form: Lukom
+  point: [9164, 5831]
+  trace:
+  - [9191, 5871]
+  - [9319, 5870]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-032
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [9534, 5683]
+  trace:
+  - [9374, 5677]
+  - [9508, 5677]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-034
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowawies
+  point: [9821, 5549]
+  trace:
+  - [9756, 5587]
+  - [9908, 5597]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-036
+  role: place
+  place: olesnica
+  new_place: null
+  form: Olesnica
+  point: [9736, 5422]
+  trace:
+  - [9706, 5462]
+  - [9831, 5464]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-038
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagorowo
+  point: [9564, 5392]
+  trace:
+  - [9575, 5359]
+  - [9759, 5371]
+  height: 40
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-040
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokom
+  point: [9960, 5334]
+  trace:
+  - [9904, 5379]
+  - [10032, 5381]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-042
+  role: place
+  place: tarszew-mlyn
+  new_place: null
+  form: Mlyn Tarszew
+  point: [10203, 5353]
+  trace:
+  - [10121, 5350]
+  - [10193, 5351]
+  - [10078, 5375]
+  - [10186, 5381]
+  height: 20
+  shows: water-mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-044
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swiętniki
+  point: [10382, 5325]
+  trace:
+  - [10303, 5302]
+  - [10429, 5309]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-046
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiele
+  point: [10255, 5548]
+  trace:
+  - [10131, 5578]
+  - [10235, 5578]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-048
+  role: place
+  place: porabki
+  new_place: null
+  form: Porąbki
+  point: [10064, 5725]
+  trace:
+  - [10036, 5762]
+  - [10146, 5760]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-050
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Lazy
+  point: [9988, 5757]
+  trace:
+  - [9937, 5802]
+  - [10002, 5799]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-052
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Holendry Czarnybrod
+  point: [9938, 6097]
+  trace:
+  - [9838, 6014]
+  - [9987, 6018]
+  - [9899, 6180]
+  - [10092, 6180]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-054
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewko
+  point: [10237, 5811]
+  trace:
+  - [10278, 5837]
+  - [10417, 5838]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-056
+  role: place
+  place: rosciszewo
+  new_place: null
+  form: Pustkowie Rosciszewo
+  point: [9204, 6252]
+  trace:
+  - [9024, 6235]
+  - [9175, 6241]
+  - [9236, 6242]
+  - [9392, 6249]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-058
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynek
+  point: [9025, 5257]
+  trace:
+  - [8896, 5288]
+  - [9080, 5292]
+  - [9080, 5293]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-060
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [9306, 5304]
+  trace:
+  - [9313, 5286]
+  - [9493, 5285]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

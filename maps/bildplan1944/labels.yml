@@ -1,0 +1,45 @@
+# The editor's marks on the map bildplan1944, from the labelling page, imported from
+# labels_bildplan1944_20261202-2101.json on 2026-12-03 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: bildplan1944
+width: 14405
+height: 14425
+saved: '2026-12-02T20:01:56.221Z'
+labels:
+- id: bildplan1944-002
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarny Brod
+  point: [9916, 3600]
+  trace:
+  - [9596, 3527]
+  - [10013, 3524]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: bildplan1944-004
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studzienka
+  point: [4260, 4742]
+  trace:
+  - [3932, 5088]
+  - [4299, 5091]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

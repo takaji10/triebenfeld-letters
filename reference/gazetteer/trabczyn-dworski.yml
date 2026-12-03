@@ -12,9 +12,7 @@ location:
   precision: identified
   lat: 52.146944
   lon: 17.953889
-text_en: Village northwest of Trąbczyn. Originally the location of a manor house.
-  First mentioned in a 1795 birth record from Trąbczyn Catholic parish metrical records
-  as *Trąmbczyn Dwor*.[^92] *[Trąbczyn] Dw. [Dwór]* (Richter 1843).
+text_en: Village northwest of Trąbczyn. Originally the location of a manor house. First mentioned in a 1795 birth record from Trąbczyn Catholic parish metrical records as *Trąmbczyn Dwor*.[^92] *[Trąbczyn] Dw. [Dwór]* (Richter 1843).
 names:
 - form: Trąbczyn Dworski
   year: null
@@ -29,10 +27,10 @@ maps:
 - map: richter1843
   form: '[Trąbczyn] Dw. [Dwór]'
   note: null
+  label: richter1843-052
 footnotes:
 - n: 92
-  text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1776-1793 -- Akta Urodzeń 1784-1797*
-    Page 97/Image 549'
+  text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1776-1793 -- Akta Urodzeń 1784-1797* Page 97/Image 549'
   refs:
   - source: trabczyn-marriages-births-1776-1797
     locator: Page 97/Image 549

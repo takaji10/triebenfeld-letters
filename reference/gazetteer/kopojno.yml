@@ -44,9 +44,11 @@ maps:
 - map: perthees1798
   form: Kopanie
   note: null
+  label: perthees1798-006
 - map: gilly1802
   form: null
   note: with a windmill
+  label: gilly1802-027
 - map: chrzanowski1858
   form: Kopiec
   note: null
@@ -61,6 +63,10 @@ maps:
   form: Kopoino
   note: null
   label: reymann1834-087
+- map: richter1843
+  form: Kopojno
+  note: null
+  label: richter1843-069
 footnotes:
 - n: 32
   text: Zakrzewski, vol. 1, No. 222

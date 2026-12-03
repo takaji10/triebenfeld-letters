@@ -36,6 +36,7 @@ maps:
 - map: gilly1802
   form: Szedlewek
   note: null
+  label: gilly1802-056
 - map: kozlowski1861
   form: Szetlewek
   note: null
@@ -48,6 +49,14 @@ maps:
   form: Szetlewek
   note: null
   label: reymann1834-099
+- map: perthees1798
+  form: Szetlewko
+  note: null
+  label: perthees1798-054
+- map: richter1843
+  form: Szetlewek
+  note: null
+  label: richter1843-152
 footnotes:
 - n: 76
   text: “Relationes [protocollon],” 1786, 163v

@@ -56,6 +56,21 @@
   reference: Sygn. 5975 (V), vol. 5, p. 131 (image 263)
   n_places: 14
   thumb: /assets/thumbs/map-trabczyn1790.jpg
+- slug: perthees1798
+  cited_as: Perthées 1798
+  year: 1798
+  kind_en: Regional map
+  kind_de: Regionalkarte
+  title: Mappa szczególna województwa Kaliskiego zrządzona z innych wielu mapp mieyscowych tak dawniey
+    jak y swieżo odrysowanych tudzież goscincowych y niewątpliwych wiadomości wszystko według reguł geograficznych
+    i obserwacyi astronomicznych
+  title_en: A particular map of the Kalisz Voivodeship
+  title_de: null
+  maker: Karol de Perthées
+  holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
+  reference: 1/403/0/-/AK 102
+  n_places: 30
+  thumb: null
 - slug: zagorowo1799
   cited_as: Zagorowo 1799
   year: 1799
@@ -82,6 +97,19 @@
   reference: 1/402/0/-/306-30, Warsaw, Poland. Map
   n_places: 3
   thumb: /assets/thumbs/map-pambo1803.jpg
+- slug: gilly1802
+  cited_as: Gilly 1802
+  year: 1802
+  kind_en: Regional map
+  kind_de: Regionalkarte
+  title: Special Karte von Südpreussen
+  title_en: Special Map of South Prussia
+  title_de: null
+  maker: David Gilly
+  holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
+  reference: 1/402/0/-/6-1
+  n_places: 41
+  thumb: null
 - slug: hollring1804
   cited_as: Hollring 1804
   year: 1805
@@ -123,6 +151,19 @@
   reference: 39/98/0/-/9856
   n_places: 6
   thumb: /assets/thumbs/map-zagorow1841.jpg
+- slug: richter1843
+  cited_as: Richter 1843
+  year: 1843
+  kind_en: Topographic map
+  kind_de: Topographische Karte
+  title: Topograficzna Karta Królestwa Polskiego, 1:126 000, Kol. I, Sek. II-III
+  title_en: Topographic Map of the Kingdom of Poland, 1:126,000, Col. I, Sect. II-III
+  title_de: null
+  maker: Karol Richter (the Russian General Staff)
+  holder: Archiwum Państwowe w Poznaniu (APP)
+  reference: Sygn. M.Pol. 47, Kol. I, Sek. II-III
+  n_places: 59
+  thumb: null
 - slug: kozlowski1861
   cited_as: Kozłowski 1861
   year: 1861
@@ -196,3 +237,16 @@
   reference: 39/98/0/-/10091
   n_places: 3
   thumb: /assets/thumbs/map-pelzucki1901.jpg
+- slug: bildplan1944
+  cited_as: Bildplan 1944
+  year: 1944
+  kind_en: Topographic map
+  kind_de: Topographische Karte
+  title: Bildplan 3973 Białobłoty (Niemieckie fotomapy w cięciu TK25, 1939-1944)
+  title_en: German photomap on the TK25 cut, sheet 3973 Białobłoty
+  title_de: null
+  maker: null
+  holder: null
+  reference: null
+  n_places: 2
+  thumb: null

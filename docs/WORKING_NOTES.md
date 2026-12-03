@@ -5795,6 +5795,26 @@ things learned while measuring it:
   Carl Ferdinand", and the 1860 summons's "Bogumił Karol Wejgel"): grep the
   corpus and the English for the given names before calling a person unknown.
 
+## Four maps from the editor's label files (2026-12-03)
+
+- **A synthetic georeference must be checked against the image's own frame.**
+  Gilly 1802's 43 points of 2026-11-06, cut by correlating BII against another
+  map's warped tiles, fitted each other at RMS 165 m and looked sound, but lay
+  in a mirrored frame (x from -14370 to -2154 on a 10807-pixel image; a fit of
+  the opposite handedness), so the published warp stood some 170 km west for a
+  month. The editor's first marks showed it (RMS 27.7 km with both sets). Before
+  trusting points made by a script: every x and y inside the image, and the
+  affine's determinant of the same sign as a fit of a few known marks. Fitting
+  the two sets apart and comparing (scale, turn, handedness) finds the fault in
+  one run.
+- **The labelling list shows every map** (the editor, 2026-12-03, to add the
+  cemeteries to sheets already published): `label_index.py` no longer drops a
+  published map; its row says "published" and counts the marks, and it warns
+  of a tiled map missing from its `ORDER`. After an import, rebuild the sheet's
+  page (`label_page.py <map>`) so it opens with the marks just brought in.
+- **The forms typed stand** (t927's standing rule): the contact sheet is still
+  read, but only links and crops that miss the lettering go to the editor, not
+  spellings.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into

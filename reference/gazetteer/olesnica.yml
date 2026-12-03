@@ -40,9 +40,11 @@ maps:
 - map: gilly1802
   form: null
   note: First appeared with a windmill
+  label: gilly1802-050
 - map: richter1843
   form: null
   note: with a manor house
+  label: richter1843-040
 - map: hohensalza1942
   form: Erlenbruch
   note: renamed to during Nazi Germany occupation
@@ -62,6 +64,10 @@ maps:
   form: Olesnica
   note: null
   label: reymann1834-081
+- map: perthees1798
+  form: Olesnica
+  note: null
+  label: perthees1798-036
 footnotes:
 - n: 55
   text: Zakrzewski, vol. 1, No. 393

@@ -10,8 +10,7 @@ location:
   relative_to: lukom
   belongs_to: null
   precision: described
-text_en: Tavern which existed north of Łukom. Only one map noted this feature (Richter
-  1843).
+text_en: Tavern which existed north of Łukom. Only one map noted this feature (Richter 1843).
 names:
 - form: Wygoda
   year: null
@@ -22,5 +21,6 @@ maps:
 - map: richter1843
   form: null
   note: Only one map noted this feature
+  label: richter1843-060
 footnotes: []
 review: []

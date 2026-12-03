@@ -28,6 +28,7 @@ maps:
 - map: perthees1798
   form: Szetlewo
   note: null
+  label: perthees1798-018
 - map: trabczyn1790
   form: Szelkow
   note: null
@@ -40,6 +41,14 @@ maps:
   form: Szetlewo
   note: null
   label: reymann1834-097
+- map: gilly1802
+  form: Szedlew
+  note: null
+  label: gilly1802-100
+- map: richter1843
+  form: Szetlewek
+  note: null
+  label: richter1843-150
 footnotes:
 - n: 70
   text: Zakrzewski, vol. 1, No. 222

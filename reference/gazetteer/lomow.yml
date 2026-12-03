@@ -49,9 +49,11 @@ maps:
 - map: perthees1798
   form: Lumow
   note: null
+  label: perthees1798-008
 - map: gilly1802
   form: null
   note: with a windmill
+  label: gilly1802-037
 - map: reymann1834
   form: Łamowo
   note: null
@@ -60,6 +62,10 @@ maps:
   form: Ломувъ
   note: null
   label: mapadrogi1890-026
+- map: richter1843
+  form: Łomow
+  note: null
+  label: richter1843-136
 footnotes:
 - n: 41
   text: Klasztor cystersów w Lądzie 13-14

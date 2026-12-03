@@ -4,6 +4,15 @@
 # section 4).
 adamierz:
   appearances:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Jadamierz Hol.
+    note: null
+    label: gilly1802-115
+    crop: /assets/maps/crops/gilly1802/gilly1802-115.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -13,10 +22,25 @@ adamierz:
     label: reymann1834-041
     crop: /assets/maps/crops/reymann1834/reymann1834-041.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Adamierz
+    note: null
+    label: richter1843-095
+    crop: /assets/maps/crops/richter1843/richter1843-095.jpg
+    refs: []
   maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-115
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-041
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-095
 anielewo:
   appearances:
   - map: reymann1834
@@ -27,6 +51,15 @@ anielewo:
     note: null
     label: reymann1834-049
     crop: /assets/maps/crops/reymann1834/reymann1834-049.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Jngelfingen
+    note: null
+    label: richter1843-104
+    crop: /assets/maps/crops/richter1843/richter1843-104.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -41,6 +74,9 @@ anielewo:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-049
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-104
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-030
@@ -55,6 +91,15 @@ augustinow:
     label: reymann1834-003
     crop: /assets/maps/crops/reymann1834/reymann1834-003.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Augustinow
+    note: null
+    label: richter1843-121
+    crop: /assets/maps/crops/richter1843/richter1843-121.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -68,6 +113,9 @@ augustinow:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-003
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-121
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-016
@@ -76,44 +124,53 @@ bezslug:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry
-    label: null
-    crop: null
+    label: gilly1802-034
+    crop: /assets/maps/crops/gilly1802/gilly1802-034.jpg
     refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Beźsług
     note: null
-    label: null
-    crop: null
+    label: richter1843-003
+    crop: /assets/maps/crops/richter1843/richter1843-003.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-034
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-003
 bieganszczyzna:
   appearances:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted these features
-    label: null
-    crop: null
+    label: richter1843-005
+    crop: /assets/maps/crops/richter1843/richter1843-005.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-005
 biskupice-karczma:
   appearances:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Biskupski
     note: Appeared (erroneously?) north of the southern part of Trąbczyńskie Stare Olędry
-    label: null
-    crop: null
+    label: perthees1798-002
+    crop: /assets/maps/crops/perthees1798/perthees1798-002.jpg
     refs: []
   - map: pambo1803
     cited_as: Pambo 1803
@@ -127,11 +184,11 @@ biskupice-karczma:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Biskupicer Kr[ug]
     note: null
-    label: null
-    crop: null
+    label: gilly1802-003
+    crop: /assets/maps/crops/gilly1802/gilly1802-003.jpg
     refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
@@ -143,9 +200,15 @@ biskupice-karczma:
     crop: null
     refs: []
   maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-002
   - map: pambo1803
     cited_as: Pambo 1803
     label: pambo1803-002
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-003
 budy:
   appearances:
   - map: lukom1766
@@ -178,11 +241,11 @@ budy:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Lukamske Budy
     note: null
-    label: null
-    crop: null
+    label: richter1843-010
+    crop: /assets/maps/crops/richter1843/richter1843-010.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -212,6 +275,9 @@ budy:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-047
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-010
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-028
@@ -220,11 +286,11 @@ bukowe:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Bukower Hol.
     note: null
-    label: null
-    crop: null
+    label: gilly1802-006
+    crop: /assets/maps/crops/gilly1802/gilly1802-006.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -234,6 +300,15 @@ bukowe:
     note: null
     label: reymann1834-057
     crop: /assets/maps/crops/reymann1834/reymann1834-057.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Bukowe
+    note: null
+    label: richter1843-133
+    crop: /assets/maps/crops/richter1843/richter1843-133.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -245,9 +320,15 @@ bukowe:
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-018.jpg
     refs: []
   maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-006
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-057
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-133
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-018
@@ -262,10 +343,22 @@ chrusciki:
     label: reymann1834-091
     crop: /assets/maps/crops/reymann1834/reymann1834-091.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Adelów
+    note: null
+    label: richter1843-087
+    crop: /assets/maps/crops/richter1843/richter1843-087.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-091
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-087
 cygany:
   appearances:
   - map: krolikow1800
@@ -283,24 +376,36 @@ czarna-struga:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Frischfeuer
     note: A hammer mill (Ger. ) existed along the Czarna Struga river south of Mariantów and was depicted
       on
-    label: null
-    crop: null
+    label: gilly1802-009
+    crop: /assets/maps/crops/gilly1802/gilly1802-009.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-009
 czarnybrod:
   appearances:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Holendry Czarnybrod
+    note: null
+    label: perthees1798-052
+    crop: /assets/maps/crops/perthees1798/perthees1798-052.jpg
+    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Czarnybrod Hol.
     note: null
-    label: null
-    crop: null
+    label: gilly1802-011
+    crop: /assets/maps/crops/gilly1802/gilly1802-011.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -314,16 +419,37 @@ czarnybrod:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Kol. Czarnybrod
     note: null
-    label: null
-    crop: null
+    label: richter1843-012
+    crop: /assets/maps/crops/richter1843/richter1843-012.jpg
+    refs: []
+  - map: bildplan1944
+    cited_as: Bildplan 1944
+    year: 1944
+    in_project: true
+    form: Czarny Brod
+    note: null
+    label: bildplan1944-002
+    crop: /assets/maps/crops/bildplan1944/bildplan1944-002.jpg
     refs: []
   maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-052
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-011
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-079
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-012
+  - map: bildplan1944
+    cited_as: Bildplan 1944
+    label: bildplan1944-002
 czerwonka:
   appearances:
   - map: kozlowski1861
@@ -344,11 +470,11 @@ dluga-gorka:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Siodmagorka
     note: Possibly appeared as
-    label: null
-    crop: null
+    label: gilly1802-014
+    crop: /assets/maps/crops/gilly1802/gilly1802-014.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -371,19 +497,25 @@ dluga-gorka:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Osada Dlugagórka
     note: null
-    label: null
-    crop: null
+    label: richter1843-008
+    crop: /assets/maps/crops/richter1843/richter1843-008.jpg
     refs: []
   maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-014
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-031
   - map: zagorow1841
     cited_as: Zagórów 1841
     label: zagorow1841-004
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-008
 drzewce:
   appearances:
   - map: vonpfau1770
@@ -395,6 +527,24 @@ drzewce:
     label: vonpfau1770-003
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-003.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Drzewce
+    note: null
+    label: perthees1798-032
+    crop: /assets/maps/crops/perthees1798/perthees1798-032.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Drzewce
+    note: null
+    label: gilly1802-082
+    crop: /assets/maps/crops/gilly1802/gilly1802-082.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -403,6 +553,15 @@ drzewce:
     note: null
     label: reymann1834-059
     crop: /assets/maps/crops/reymann1834/reymann1834-059.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Drzewce
+    note: null
+    label: richter1843-124
+    crop: /assets/maps/crops/richter1843/richter1843-124.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -417,9 +576,18 @@ drzewce:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-003
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-032
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-082
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-059
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-124
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-014
@@ -455,11 +623,11 @@ dziadolina:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Dziadowy
     note: null
-    label: null
-    crop: null
+    label: gilly1802-017
+    crop: /assets/maps/crops/gilly1802/gilly1802-017.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -490,6 +658,9 @@ dziadolina:
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-004.jpg
     refs: []
   maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-017
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-005
@@ -534,11 +705,11 @@ grabina:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Osada Grabina
     note: null
-    label: null
-    crop: null
+    label: richter1843-014
+    crop: /assets/maps/crops/richter1843/richter1843-014.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -568,6 +739,9 @@ grabina:
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-014.jpg
     refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-014
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-067
@@ -603,20 +777,20 @@ gradzyn:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Pustkowie Grądzin
     note: null
-    label: null
-    crop: null
+    label: perthees1798-004
+    crop: /assets/maps/crops/perthees1798/perthees1798-004.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Grondzyn
     note: null
-    label: null
-    crop: null
+    label: gilly1802-020
+    crop: /assets/maps/crops/gilly1802/gilly1802-020.jpg
     refs: []
   - map: hollring1804
     cited_as: Hollring 1804
@@ -639,11 +813,11 @@ gradzyn:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Grazin
     note: with a customs office as
-    label: null
-    crop: null
+    label: richter1843-016
+    crop: /assets/maps/crops/richter1843/richter1843-016.jpg
     refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
@@ -658,12 +832,21 @@ gradzyn:
   - map: lukom1766
     cited_as: Łukom 1766
     label: lukom1766-004
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-004
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-020
   - map: hollring1804
     cited_as: Hollring 1804
     label: hollring1804-004
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-055
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-016
 huta-lukomska:
   appearances:
   - map: lukom1766
@@ -678,20 +861,20 @@ huta-lukomska:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Stara Huta
     note: null
-    label: null
-    crop: null
+    label: gilly1802-023
+    crop: /assets/maps/crops/gilly1802/gilly1802-023.jpg
     refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Huta Lakomska
     note: null
-    label: null
-    crop: null
+    label: richter1843-018
+    crop: /assets/maps/crops/richter1843/richter1843-018.jpg
     refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
@@ -706,6 +889,12 @@ huta-lukomska:
   - map: lukom1766
     cited_as: Łukom 1766
     label: lukom1766-006
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-023
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-018
 huta-trabczynska:
   appearances:
   - map: reymann1834
@@ -720,11 +909,11 @@ huta-trabczynska:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: H.[olendry] Stara Huta
     note: null
-    label: null
-    crop: null
+    label: richter1843-020
+    crop: /assets/maps/crops/richter1843/richter1843-020.jpg
     refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
@@ -757,6 +946,9 @@ huta-trabczynska:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-075
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-020
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-053
@@ -774,11 +966,11 @@ imielanka:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted this feature
-    label: null
-    crop: null
+    label: richter1843-022
+    crop: /assets/maps/crops/richter1843/richter1843-022.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -793,6 +985,9 @@ imielanka:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-035
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-022
 imielno:
   appearances:
   - map: lukom1766
@@ -825,11 +1020,11 @@ imielno:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Iemielna
     note: null
-    label: null
-    crop: null
+    label: richter1843-024
+    crop: /assets/maps/crops/richter1843/richter1843-024.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -841,18 +1036,24 @@ imielno:
   - map: zagorow1841
     cited_as: Zagórów 1841
     label: zagorow1841-006
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-024
 jeziorko:
   appearances:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted this feature
-    label: null
-    crop: null
+    label: richter1843-026
+    crop: /assets/maps/crops/richter1843/richter1843-026.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-026
 kirchol:
   appearances:
   - map: messtischblatt1940
@@ -879,7 +1080,7 @@ koczogowa:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: Possibly located at Łukom, which was recorded as having a mill
     label: null
@@ -889,8 +1090,20 @@ koczogowa:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-005
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: null
 kolonia-wrabczyn:
   appearances:
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Wrąbczyn
+    note: null
+    label: richter1843-090
+    crop: /assets/maps/crops/richter1843/richter1843-090.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -901,6 +1114,9 @@ kolonia-wrabczyn:
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-008.jpg
     refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-090
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-008
@@ -918,20 +1134,20 @@ kopojno:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Kopanie
     note: null
-    label: null
-    crop: null
+    label: perthees1798-006
+    crop: /assets/maps/crops/perthees1798/perthees1798-006.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: with a windmill
-    label: null
-    crop: null
+    label: gilly1802-027
+    crop: /assets/maps/crops/gilly1802/gilly1802-027.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -941,6 +1157,15 @@ kopojno:
     note: null
     label: reymann1834-087
     crop: /assets/maps/crops/reymann1834/reymann1834-087.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kopojno
+    note: null
+    label: richter1843-069
+    crop: /assets/maps/crops/richter1843/richter1843-069.jpg
     refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
@@ -973,9 +1198,18 @@ kopojno:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-007
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-006
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-027
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-087
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-069
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-062
@@ -996,11 +1230,11 @@ kosciolkow:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Koscialkowo
     note: null
-    label: null
-    crop: null
+    label: gilly1802-029
+    crop: /assets/maps/crops/gilly1802/gilly1802-029.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -1020,6 +1254,15 @@ kosciolkow:
     label: zagorow1841-002
     crop: /assets/maps/crops/zagorow1841/zagorow1841-002.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kosciolkow
+    note: null
+    label: richter1843-092
+    crop: /assets/maps/crops/richter1843/richter1843-092.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1030,12 +1273,18 @@ kosciolkow:
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-012.jpg
     refs: []
   maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-029
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-007
   - map: zagorow1841
     cited_as: Zagórów 1841
     label: zagorow1841-002
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-092
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-012
@@ -1044,11 +1293,11 @@ koszelewska-laka:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Kozialewskalonka
     note: null
-    label: null
-    crop: null
+    label: gilly1802-032
+    crop: /assets/maps/crops/gilly1802/gilly1802-032.jpg
     refs: []
   - map: weydner1804
     cited_as: Weydner 1804
@@ -1062,11 +1311,11 @@ koszelewska-laka:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Hol. Koszelewska Ląka
     note: null
-    label: null
-    crop: null
+    label: richter1843-028
+    crop: /assets/maps/crops/richter1843/richter1843-028.jpg
     refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
@@ -1077,7 +1326,13 @@ koszelewska-laka:
     label: null
     crop: null
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-032
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-028
 krolestwo:
   appearances:
   - map: slupca1957
@@ -1134,11 +1389,11 @@ lazinskie-oledry:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Hol. Lazinskie
     note: location erroneously switched with )
-    label: null
-    crop: null
+    label: richter1843-030
+    crop: /assets/maps/crops/richter1843/richter1843-030.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -1171,6 +1426,9 @@ lazinskie-oledry:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-009
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-030
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-011
@@ -1197,6 +1455,33 @@ lazy-trabczyn:
     label: trabczyn1790-002
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-002.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Lazy
+    note: null
+    label: perthees1798-050
+    crop: /assets/maps/crops/perthees1798/perthees1798-050.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Lazy
+    note: null
+    label: gilly1802-091
+    crop: /assets/maps/crops/gilly1802/gilly1802-091.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Łazy
+    note: null
+    label: richter1843-139
+    crop: /assets/maps/crops/richter1843/richter1843-139.jpg
+    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -1222,6 +1507,15 @@ lazy-trabczyn:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-002
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-050
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-091
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-139
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-043
@@ -1266,20 +1560,20 @@ lomow:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Lumow
     note: null
-    label: null
-    crop: null
+    label: perthees1798-008
+    crop: /assets/maps/crops/perthees1798/perthees1798-008.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: with a windmill
-    label: null
-    crop: null
+    label: gilly1802-037
+    crop: /assets/maps/crops/gilly1802/gilly1802-037.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -1289,6 +1583,15 @@ lomow:
     note: null
     label: reymann1834-011
     crop: /assets/maps/crops/reymann1834/reymann1834-011.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Łomow
+    note: null
+    label: richter1843-136
+    crop: /assets/maps/crops/richter1843/richter1843-136.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1306,9 +1609,18 @@ lomow:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-013
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-008
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-037
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-011
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-136
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-026
@@ -1322,6 +1634,15 @@ ludwigslust:
     note: null
     label: reymann1834-085
     crop: /assets/maps/crops/reymann1834/reymann1834-085.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Ludwigslust
+    note: null
+    label: richter1843-072
+    crop: /assets/maps/crops/richter1843/richter1843-072.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1345,6 +1666,9 @@ ludwigslust:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-085
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-072
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-068
@@ -1359,14 +1683,23 @@ lukom:
     label: lukom1766-014
     crop: /assets/maps/crops/lukom1766/lukom1766-014.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Lukom
+    note: null
+    label: perthees1798-030
+    crop: /assets/maps/crops/perthees1798/perthees1798-030.jpg
+    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: with a chapel and water mill
-    label: null
-    crop: null
+    label: gilly1802-040
+    crop: /assets/maps/crops/gilly1802/gilly1802-040.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -1380,11 +1713,11 @@ lukom:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: with a manor house
-    label: null
-    crop: null
+    label: richter1843-032
+    crop: /assets/maps/crops/richter1843/richter1843-032.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1399,9 +1732,18 @@ lukom:
   - map: lukom1766
     cited_as: Łukom 1766
     label: lukom1766-014
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-030
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-040
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-013
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-032
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-020
@@ -1410,34 +1752,43 @@ lukomskie-oledry:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: null
     note: First appeared on
-    label: null
-    crop: null
+    label: perthees1798-010
+    crop: /assets/maps/crops/perthees1798/perthees1798-010.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Lukomer Holendry
     note: null
-    label: null
-    crop: null
+    label: gilly1802-042
+    crop: /assets/maps/crops/gilly1802/gilly1802-042.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-010
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-042
 lutow:
   appearances:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted this feature
-    label: null
-    crop: null
+    label: richter1843-034
+    crop: /assets/maps/crops/richter1843/richter1843-034.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-034
 malgorzatow:
   appearances:
   - map: reymann1834
@@ -1452,11 +1803,11 @@ malgorzatow:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: First appeared on
-    label: null
-    crop: null
+    label: richter1843-036
+    crop: /assets/maps/crops/richter1843/richter1843-036.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1471,6 +1822,9 @@ malgorzatow:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-039
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-036
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-024
@@ -1518,11 +1872,11 @@ mariantow:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Eisenhammer
     note: A wrought iron workshop (Ger. ) and a watermill were located in the same vicinity on
-    label: null
-    crop: null
+    label: gilly1802-044
+    crop: /assets/maps/crops/gilly1802/gilly1802-044.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -1532,6 +1886,15 @@ mariantow:
     note: null
     label: reymann1834-067
     crop: /assets/maps/crops/reymann1834/reymann1834-067.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Maryantow
+    note: null
+    label: richter1843-145
+    crop: /assets/maps/crops/richter1843/richter1843-145.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -1552,9 +1915,15 @@ mariantow:
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-054.jpg
     refs: []
   maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-044
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-067
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-145
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-065
@@ -1593,11 +1962,20 @@ michalinow-oledry:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Hol. Michalinowo
     note: with its location erroneously switched with Łazińskie Olędry on
-    label: null
-    crop: null
+    label: richter1843-038
+    crop: /assets/maps/crops/richter1843/richter1843-038.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Hol. Michalinowo
+    note: null
+    label: richter1843-112
+    crop: /assets/maps/crops/richter1843/richter1843-112.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -1630,6 +2008,9 @@ michalinow-oledry:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-073
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-038
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-015
@@ -1647,6 +2028,15 @@ michalinow-olesnicki:
     label: reymann1834-017
     crop: /assets/maps/crops/reymann1834/reymann1834-017.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Emilienhain
+    note: null
+    label: richter1843-118
+    crop: /assets/maps/crops/richter1843/richter1843-118.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1660,6 +2050,9 @@ michalinow-olesnicki:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-017
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-118
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-044
@@ -1683,6 +2076,24 @@ myszakow:
     label: vonpfau1770-015
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-015.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Myszakow
+    note: null
+    label: perthees1798-028
+    crop: /assets/maps/crops/perthees1798/perthees1798-028.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Myszakow
+    note: null
+    label: gilly1802-106
+    crop: /assets/maps/crops/gilly1802/gilly1802-106.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -1691,6 +2102,15 @@ myszakow:
     note: null
     label: reymann1834-043
     crop: /assets/maps/crops/reymann1834/reymann1834-043.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Myszaków
+    note: null
+    label: richter1843-098
+    crop: /assets/maps/crops/richter1843/richter1843-098.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1717,9 +2137,18 @@ myszakow:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-015
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-028
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-106
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-043
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-098
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-022
@@ -1728,22 +2157,28 @@ myszakowek:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: null
     note: First appeared on
-    label: null
-    crop: null
+    label: perthees1798-012
+    crop: /assets/maps/crops/perthees1798/perthees1798-012.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Myszakowko
     note: as
-    label: null
-    crop: null
+    label: gilly1802-047
+    crop: /assets/maps/crops/gilly1802/gilly1802-047.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-012
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-047
 noga:
   appearances:
   - map: kozlowski1861
@@ -1791,6 +2226,24 @@ nowawies-trabczyn:
     label: trabczyn1790-020
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-020.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Nowawies
+    note: null
+    label: perthees1798-034
+    crop: /assets/maps/crops/perthees1798/perthees1798-034.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Nowawies
+    note: null
+    label: gilly1802-094
+    crop: /assets/maps/crops/gilly1802/gilly1802-094.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -1799,6 +2252,15 @@ nowawies-trabczyn:
     note: null
     label: reymann1834-063
     crop: /assets/maps/crops/reymann1834/reymann1834-063.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Nowawies
+    note: null
+    label: richter1843-127
+    crop: /assets/maps/crops/richter1843/richter1843-127.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -1825,9 +2287,18 @@ nowawies-trabczyn:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-020
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-034
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-094
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-063
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-127
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-037
@@ -1845,6 +2316,15 @@ olchowo:
     label: reymann1834-019
     crop: /assets/maps/crops/reymann1834/reymann1834-019.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Sofiethal
+    note: null
+    label: richter1843-075
+    crop: /assets/maps/crops/richter1843/richter1843-075.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1858,6 +2338,9 @@ olchowo:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-019
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-075
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-070
@@ -1881,14 +2364,23 @@ olesnica:
     label: trabczyn1790-018
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-018.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Olesnica
+    note: null
+    label: perthees1798-036
+    crop: /assets/maps/crops/perthees1798/perthees1798-036.jpg
+    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: First appeared with a windmill
-    label: null
-    crop: null
+    label: gilly1802-050
+    crop: /assets/maps/crops/gilly1802/gilly1802-050.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -1902,11 +2394,11 @@ olesnica:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: with a manor house
-    label: null
-    crop: null
+    label: richter1843-040
+    crop: /assets/maps/crops/richter1843/richter1843-040.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1933,9 +2425,18 @@ olesnica:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-018
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-036
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-050
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-081
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-040
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-066
@@ -1974,11 +2475,20 @@ osiny:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Oszin
     note: von Pfau 1770)
-    label: null
-    crop: null
+    label: perthees1798-014
+    crop: /assets/maps/crops/perthees1798/perthees1798-014.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Osiny
+    note: null
+    label: gilly1802-088
+    crop: /assets/maps/crops/gilly1802/gilly1802-088.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -1988,6 +2498,15 @@ osiny:
     note: null
     label: reymann1834-071
     crop: /assets/maps/crops/reymann1834/reymann1834-071.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Osiny
+    note: null
+    label: richter1843-115
+    crop: /assets/maps/crops/richter1843/richter1843-115.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -2014,9 +2533,18 @@ osiny:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-014
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-014
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-088
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-071
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-115
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-039
@@ -2055,6 +2583,24 @@ podbiel:
     label: trabczyn1790-028
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-028.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Podbiele
+    note: null
+    label: perthees1798-046
+    crop: /assets/maps/crops/perthees1798/perthees1798-046.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Podbiele
+    note: null
+    label: gilly1802-097
+    crop: /assets/maps/crops/gilly1802/gilly1802-097.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -2063,6 +2609,15 @@ podbiel:
     note: null
     label: reymann1834-095
     crop: /assets/maps/crops/reymann1834/reymann1834-095.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Podbiel
+    note: null
+    label: richter1843-148
+    crop: /assets/maps/crops/richter1843/richter1843-148.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -2089,9 +2644,18 @@ podbiel:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-028
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-046
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-097
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-095
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-148
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-052
@@ -2106,6 +2670,15 @@ porabki:
     label: trabczyn1790-010
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-010.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Porąbki
+    note: null
+    label: perthees1798-048
+    crop: /assets/maps/crops/perthees1798/perthees1798-048.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -2114,6 +2687,15 @@ porabki:
     note: null
     label: reymann1834-069
     crop: /assets/maps/crops/reymann1834/reymann1834-069.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Porąbki
+    note: null
+    label: richter1843-142
+    crop: /assets/maps/crops/richter1843/richter1843-142.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -2128,9 +2710,15 @@ porabki:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-010
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-048
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-069
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-142
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-034
@@ -2139,11 +2727,11 @@ przybyslaw:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Appeared as a folwark on
-    label: null
-    crop: null
+    label: richter1843-042
+    crop: /assets/maps/crops/richter1843/richter1843-042.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -2173,6 +2761,9 @@ przybyslaw:
     crop: null
     refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-042
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-041
@@ -2232,6 +2823,15 @@ rosciszewo:
     label: vonpfau1770-019
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-019.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Pustkowie Rosciszewo
+    note: null
+    label: perthees1798-056
+    crop: /assets/maps/crops/perthees1798/perthees1798-056.jpg
+    refs: []
   - map: krolikow1800
     cited_as: Królików 1800
     year: 1800
@@ -2250,6 +2850,15 @@ rosciszewo:
     label: pambo1803-004
     crop: /assets/maps/crops/pambo1803/pambo1803-004.jpg
     refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Rosciszewo
+    note: null
+    label: gilly1802-085
+    crop: /assets/maps/crops/gilly1802/gilly1802-085.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -2262,11 +2871,11 @@ rosciszewo:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Roscisewo
     note: null
-    label: null
-    crop: null
+    label: richter1843-044
+    crop: /assets/maps/crops/richter1843/richter1843-044.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -2275,12 +2884,21 @@ rosciszewo:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-019
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-056
   - map: pambo1803
     cited_as: Pambo 1803
     label: pambo1803-004
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-085
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-051
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-044
 rydlowa-gora:
   appearances:
   - map: messtischblatt1940
@@ -2328,13 +2946,16 @@ sklanna-huta:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted this feature
-    label: null
-    crop: null
+    label: gilly1802-053
+    crop: /assets/maps/crops/gilly1802/gilly1802-053.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-053
 skokamskie-oledry:
   appearances:
   - map: reymann1834
@@ -2349,7 +2970,7 @@ skokamskie-oledry:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Skokamskie
     note: did not appear on
     label: null
@@ -2359,6 +2980,9 @@ skokamskie-oledry:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-023
+  - map: richter1843
+    cited_as: Richter 1843
+    label: null
 skokum:
   appearances:
   - map: vonpfau1770
@@ -2370,6 +2994,24 @@ skokum:
     label: vonpfau1770-041
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-041.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Skokom
+    note: null
+    label: perthees1798-040
+    crop: /assets/maps/crops/perthees1798/perthees1798-040.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Skokum
+    note: null
+    label: gilly1802-103
+    crop: /assets/maps/crops/gilly1802/gilly1802-103.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -2378,6 +3020,15 @@ skokum:
     note: null
     label: reymann1834-083
     crop: /assets/maps/crops/reymann1834/reymann1834-083.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Skokum
+    note: null
+    label: richter1843-066
+    crop: /assets/maps/crops/richter1843/richter1843-066.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -2392,9 +3043,18 @@ skokum:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-041
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-040
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-103
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-083
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-066
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-064
@@ -2412,11 +3072,11 @@ smoleniec:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Smoliniec
     note: null
-    label: null
-    crop: null
+    label: perthees1798-016
+    crop: /assets/maps/crops/perthees1798/perthees1798-016.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -2427,13 +3087,28 @@ smoleniec:
     label: reymann1834-045
     crop: /assets/maps/crops/reymann1834/reymann1834-045.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Smoleniec
+    note: null
+    label: richter1843-101
+    crop: /assets/maps/crops/richter1843/richter1843-101.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-033
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-016
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-045
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-101
 stanislawow:
   appearances:
   - map: kozlowski1861
@@ -2490,11 +3165,11 @@ stawisko:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Appeared as a folwark
-    label: null
-    crop: null
+    label: richter1843-047
+    crop: /assets/maps/crops/richter1843/richter1843-047.jpg
     refs: []
   - map: ams1962
     cited_as: Army Map Service 1962
@@ -2513,6 +3188,9 @@ stawisko:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-053
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-047
 studzianka:
   appearances:
   - map: lukom1766
@@ -2542,6 +3220,15 @@ studzianka:
     label: reymann1834-101
     crop: /assets/maps/crops/reymann1834/reymann1834-101.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Hol. Studzienka
+    note: null
+    label: richter1843-106
+    crop: /assets/maps/crops/richter1843/richter1843-106.jpg
+    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -2550,6 +3237,15 @@ studzianka:
     note: null
     label: pelzucki1896-006
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-006.jpg
+    refs: []
+  - map: bildplan1944
+    cited_as: Bildplan 1944
+    year: 1944
+    in_project: true
+    form: Studzienka
+    note: null
+    label: bildplan1944-004
+    crop: /assets/maps/crops/bildplan1944/bildplan1944-004.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -2561,9 +3257,15 @@ studzianka:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-101
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-106
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-006
+  - map: bildplan1944
+    cited_as: Bildplan 1944
+    label: bildplan1944-004
 swiatniki:
   appearances:
   - map: vonpfau1770
@@ -2584,6 +3286,24 @@ swiatniki:
     label: trabczyn1790-026
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-026.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Swiętniki
+    note: null
+    label: perthees1798-044
+    crop: /assets/maps/crops/perthees1798/perthees1798-044.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Swiontniki
+    note: null
+    label: gilly1802-118
+    crop: /assets/maps/crops/gilly1802/gilly1802-118.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -2592,6 +3312,15 @@ swiatniki:
     note: null
     label: reymann1834-093
     crop: /assets/maps/crops/reymann1834/reymann1834-093.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Swiątniki
+    note: null
+    label: richter1843-084
+    crop: /assets/maps/crops/richter1843/richter1843-084.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -2609,9 +3338,18 @@ swiatniki:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-026
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-044
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-118
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-093
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-084
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-060
@@ -2638,11 +3376,20 @@ szetlew:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Szetlewo
     note: null
-    label: null
-    crop: null
+    label: perthees1798-018
+    crop: /assets/maps/crops/perthees1798/perthees1798-018.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Szedlew
+    note: null
+    label: gilly1802-100
+    crop: /assets/maps/crops/gilly1802/gilly1802-100.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -2653,6 +3400,15 @@ szetlew:
     label: reymann1834-097
     crop: /assets/maps/crops/reymann1834/reymann1834-097.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Szetlewek
+    note: null
+    label: richter1843-150
+    crop: /assets/maps/crops/richter1843/richter1843-150.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -2660,9 +3416,18 @@ szetlew:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-024
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-018
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-100
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-097
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-150
 szetlewek:
   appearances:
   - map: vonpfau1770
@@ -2683,14 +3448,23 @@ szetlewek:
     label: trabczyn1790-004
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-004.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Szetlewko
+    note: null
+    label: perthees1798-054
+    crop: /assets/maps/crops/perthees1798/perthees1798-054.jpg
+    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Szedlewek
     note: null
-    label: null
-    crop: null
+    label: gilly1802-056
+    crop: /assets/maps/crops/gilly1802/gilly1802-056.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -2700,6 +3474,15 @@ szetlewek:
     note: null
     label: reymann1834-099
     crop: /assets/maps/crops/reymann1834/reymann1834-099.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Szetlewek
+    note: null
+    label: richter1843-152
+    crop: /assets/maps/crops/richter1843/richter1843-152.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -2726,9 +3509,18 @@ szetlewek:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-004
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-054
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-056
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-099
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-152
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-030
@@ -2761,14 +3553,23 @@ tarszew-mlyn:
     label: trabczyn1790-006
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-006.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Mlyn Tarszew
+    note: null
+    label: perthees1798-042
+    crop: /assets/maps/crops/perthees1798/perthees1798-042.jpg
+    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Tarszew M.
     note: null
-    label: null
-    crop: null
+    label: gilly1802-059
+    crop: /assets/maps/crops/gilly1802/gilly1802-059.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -2782,19 +3583,28 @@ tarszew-mlyn:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: Osada Tarszew Ml. [Młyn]
     note: null
-    label: null
-    crop: null
+    label: richter1843-050
+    crop: /assets/maps/crops/richter1843/richter1843-050.jpg
     refs: []
   maps_on_site:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-006
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-042
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-059
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-089
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-050
 tarszewo:
   appearances:
   - map: reymann1834
@@ -2805,6 +3615,15 @@ tarszewo:
     note: null
     label: reymann1834-108
     crop: /assets/maps/crops/reymann1834/reymann1834-108.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Frydrychsfeld
+    note: null
+    label: richter1843-081
+    crop: /assets/maps/crops/richter1843/richter1843-081.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -2819,6 +3638,9 @@ tarszewo:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-108
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-081
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-072
@@ -2854,20 +3676,20 @@ trabczyn:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Trąpczin
     note: null
-    label: null
-    crop: null
+    label: perthees1798-020
+    crop: /assets/maps/crops/perthees1798/perthees1798-020.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: with a windmill and chapel/church
-    label: null
-    crop: null
+    label: gilly1802-062
+    crop: /assets/maps/crops/gilly1802/gilly1802-062.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -2924,6 +3746,12 @@ trabczyn:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-022
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-020
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-062
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-065
@@ -2941,13 +3769,16 @@ trabczyn-dworski:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: '[Trąbczyn] Dw. [Dwór]'
     note: null
-    label: null
-    crop: null
+    label: richter1843-052
+    crop: /assets/maps/crops/richter1843/richter1843-052.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-052
 trabczyn-f:
   appearances:
   - map: pelzucki1901
@@ -2983,11 +3814,11 @@ trabczynskie-nowe-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Neue [Trombczyner Holendry]
     note: null
-    label: null
-    crop: null
+    label: gilly1802-065
+    crop: /assets/maps/crops/gilly1802/gilly1802-065.jpg
     refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
@@ -2999,6 +3830,9 @@ trabczynskie-nowe-oledry:
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-010.jpg
     refs: []
   maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-065
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-010
@@ -3025,20 +3859,20 @@ trabczynskie-stare-oledry:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Holendry Stare Trąbczynskie
     note: null
-    label: null
-    crop: null
+    label: perthees1798-022
+    crop: /assets/maps/crops/perthees1798/perthees1798-022.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: Alte Trombczyner Hol[endry]
     note: null
-    label: null
-    crop: null
+    label: gilly1802-068
+    crop: /assets/maps/crops/gilly1802/gilly1802-068.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -3047,6 +3881,12 @@ trabczynskie-stare-oledry:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-008
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-022
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-068
 trzcianne:
   appearances:
   - map: kozlowski1861
@@ -3130,11 +3970,11 @@ wlodzimirow:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Appeared as a folwark
-    label: null
-    crop: null
+    label: richter1843-054
+    crop: /assets/maps/crops/richter1843/richter1843-054.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -3155,6 +3995,9 @@ wlodzimirow:
     crop: null
     refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-054
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-059
@@ -3214,14 +4057,23 @@ wrabczyn:
     label: vonpfau1770-029
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-029.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Wrąbczyn
+    note: null
+    label: perthees1798-060
+    crop: /assets/maps/crops/perthees1798/perthees1798-060.jpg
+    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: with a windmill
-    label: null
-    crop: null
+    label: gilly1802-070
+    crop: /assets/maps/crops/gilly1802/gilly1802-070.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -3235,11 +4087,11 @@ wrabczyn:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: with a manor house
-    label: null
-    crop: null
+    label: richter1843-057
+    crop: /assets/maps/crops/richter1843/richter1843-057.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -3254,9 +4106,18 @@ wrabczyn:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-029
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-060
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-070
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-029
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-057
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-004
@@ -3283,6 +4144,24 @@ wrabczynek:
     label: vonpfau1770-031
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-031.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Wrąbczynek
+    note: null
+    label: perthees1798-058
+    crop: /assets/maps/crops/perthees1798/perthees1798-058.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Wrąbczynek
+    note: null
+    label: gilly1802-109
+    crop: /assets/maps/crops/gilly1802/gilly1802-109.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -3291,6 +4170,15 @@ wrabczynek:
     note: null
     label: reymann1834-033
     crop: /assets/maps/crops/reymann1834/reymann1834-033.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Wrąbczynek
+    note: null
+    label: richter1843-158
+    crop: /assets/maps/crops/richter1843/richter1843-158.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -3314,9 +4202,18 @@ wrabczynek:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-031
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-058
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-109
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-033
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-158
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-010
@@ -3325,11 +4222,20 @@ wrabczynkowskie-holendry:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Holendry Wrąbczyneckie
     note: null
-    label: null
-    crop: null
+    label: perthees1798-024
+    crop: /assets/maps/crops/perthees1798/perthees1798-024.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Wrąbczynkowskie Holendry
+    note: null
+    label: gilly1802-112
+    crop: /assets/maps/crops/gilly1802/gilly1802-112.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -3339,6 +4245,15 @@ wrabczynkowskie-holendry:
     note: null
     label: reymann1834-103
     crop: /assets/maps/crops/reymann1834/reymann1834-103.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Hol. Wrąbczynskie
+    note: null
+    label: richter1843-155
+    crop: /assets/maps/crops/richter1843/richter1843-155.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -3350,9 +4265,18 @@ wrabczynkowskie-holendry:
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-074.jpg
     refs: []
   maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-024
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-112
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-103
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-155
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-074
@@ -3361,23 +4285,26 @@ wygoda:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted this feature
-    label: null
-    crop: null
+    label: richter1843-060
+    crop: /assets/maps/crops/richter1843/richter1843-060.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-060
 wymyslow:
   appearances:
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
-    in_project: false
+    in_project: true
     form: Stary Przewoz Wymysław
     note: null
-    label: null
-    crop: null
+    label: perthees1798-026
+    crop: /assets/maps/crops/perthees1798/perthees1798-026.jpg
     refs: []
   - map: zagorowo1799
     cited_as: Zagorowo 1799
@@ -3391,11 +4318,11 @@ wymyslow:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: with a tavern and folwark
-    label: null
-    crop: null
+    label: gilly1802-073
+    crop: /assets/maps/crops/gilly1802/gilly1802-073.jpg
     refs: []
   - map: zagorow1841
     cited_as: Zagórów 1841
@@ -3406,13 +4333,31 @@ wymyslow:
     label: zagorow1841-008
     crop: /assets/maps/crops/zagorow1841/zagorow1841-008.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Wymysłów
+    note: null
+    label: richter1843-078
+    crop: /assets/maps/crops/richter1843/richter1843-078.jpg
+    refs: []
   maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-026
   - map: zagorowo1799
     cited_as: Zagorowo 1799
     label: zagorowo1799-002
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-073
   - map: zagorow1841
     cited_as: Zagórów 1841
     label: zagorow1841-008
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-078
 zagorowo:
   appearances:
   - map: blaeu1665
@@ -3442,6 +4387,15 @@ zagorowo:
     label: trabczyn1790-016
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-016.jpg
     refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Zagorowo
+    note: null
+    label: perthees1798-038
+    crop: /assets/maps/crops/perthees1798/perthees1798-038.jpg
+    refs: []
   - map: zagorowo1799
     cited_as: Zagorowo 1799
     year: 1799
@@ -3454,11 +4408,11 @@ zagorowo:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: Appeared with two windmills on
-    label: null
-    crop: null
+    label: gilly1802-076
+    crop: /assets/maps/crops/gilly1802/gilly1802-076.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -3481,11 +4435,11 @@ zagorowo:
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
-    in_project: false
+    in_project: true
     form: null
     note: with a customs office
-    label: null
-    crop: null
+    label: richter1843-063
+    crop: /assets/maps/crops/richter1843/richter1843-063.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -3515,15 +4469,24 @@ zagorowo:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-016
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-038
   - map: zagorowo1799
     cited_as: Zagorowo 1799
     label: zagorowo1799-004
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-076
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-027
   - map: zagorow1841
     cited_as: Zagórów 1841
     label: zagorow1841-012
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-063
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-002
@@ -3532,13 +4495,16 @@ zagorowskie-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted this feature
-    label: null
-    crop: null
+    label: gilly1802-079
+    crop: /assets/maps/crops/gilly1802/gilly1802-079.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-079
 zalesie:
   appearances:
   - map: reymann1834
@@ -3549,6 +4515,15 @@ zalesie:
     note: null
     label: reymann1834-061
     crop: /assets/maps/crops/reymann1834/reymann1834-061.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. Adolfsberg
+    note: null
+    label: richter1843-130
+    crop: /assets/maps/crops/richter1843/richter1843-130.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -3563,6 +4538,9 @@ zalesie:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-061
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-130
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-048

@@ -34,6 +34,7 @@ maps:
 - map: gilly1802
   form: Bukower Hol.
   note: null
+  label: gilly1802-006
 - map: mapadrogi1890
   form: Букове
   note: null
@@ -42,6 +43,10 @@ maps:
   form: Bukowo
   note: null
   label: reymann1834-057
+- map: richter1843
+  form: Bukowe
+  note: null
+  label: richter1843-133
 footnotes:
 - n: 6
   text: Chodyła 70

@@ -52,9 +52,11 @@ maps:
 - map: perthees1798
   form: Pustkowie Grądzin
   note: null
+  label: perthees1798-004
 - map: gilly1802
   form: Grondzyn
   note: null
+  label: gilly1802-020
 - map: hollring1804
   form: Haulanderei Grądzyn
   note: as part of the Kopojno estate
@@ -62,6 +64,7 @@ maps:
 - map: richter1843
   form: Grazin
   note: with a customs office as
+  label: richter1843-016
 - map: chrzanowski1858
   form: Hol. Grądzeń
   note: null

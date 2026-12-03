@@ -474,6 +474,26 @@ items:
   links: []
   nc: ''
   audit_note: ''
+- id: t958-richter-marks-michalinowo-szetlewek
+  group: The maps (planned 2026-10-23)
+  title: 'Richter 1843: which Hol. Michalinowo is the colony, and is the first Szetlewek Szetlew?'
+  kind: decision
+  text: 'Your marks on Richter 1843 (imported 2026-12-03) link two labels each to one place. Hol. Michalinowo
+    is marked twice, both to Michalinów Olędry: label 112 fits the map at 955 m, label 038 sits 2.4 km off,
+    which georef.py flags as a possible misidentification; while it stays it pulls the fit (RMS 623 m).
+    And the map letters "Szetlewek" twice: label 150, just under Podbiel, is linked to Szetlew, label 152
+    to Szetlewek. The map pages and the place pages show what the links say, so a wrong link puts a place
+    in the wrong spot for readers.'
+  options:
+  - Both as marked; keep label 038 in the fit
+  - Label 038 is another place or none; take it out of the fit
+  - Label 150 is Szetlewek too, not Szetlew
+  links:
+  - type: map
+    slug: richter1843
+    label: Richter 1843
+  nc: ''
+  audit_note: ''
 done:
 - id: t122-open-points-from-the
   title: Rule on the open points found in the rewritten summaries
