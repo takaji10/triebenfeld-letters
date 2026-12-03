@@ -157,9 +157,20 @@
     land: 'M12 3l5 8h-3l4 6H6l4-6H7zM12 17v4',
     other: 'M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v3M12 19v3M2 12h3M19 12h3'
   };
+  /* one colour per kind of place: the pin's fill and the legend's icon */
+  var COLORS = { town: '#b3392f', village: '#2e7d32', colony: '#1565c0', manor: '#7b3fa0',
+    craft: '#d97706', church: '#00838f', land: '#8a6234', other: '#5f6368', cem: '#c2185b' };
+  ICONS.cem = 'M12 4v16M7 9h10';
   var ORDER = ['town', 'village', 'colony', 'manor', 'craft', 'church', 'land', 'other'];
   function svg(g, size) {
     return '<svg viewBox="0 0 24 24" width="' + size + '" height="' + size + '" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="' + ICONS[g] + '"/></svg>';
+  }
+
+  /* the map pin: a teardrop whose tip is the place; the group's icon sits in its round head */
+  function pin(g, color) {
+    return '<svg viewBox="0 0 30 40" width="30" height="40" aria-hidden="true" focusable="false">' +
+      '<path class="pm-body" style="fill:' + (color || COLORS[g]) + '" d="M15 39C15 39 2 24 2 15a13 13 0 0 1 26 0C28 24 15 39 15 39Z" stroke-width="1.6" stroke-linejoin="round"/>' +
+      '<g transform="translate(7 7) scale(.6667)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + ICONS[g] + '"/></g></svg>';
   }
 
   /* the legend: a checkbox per group that has markers */
@@ -174,12 +185,26 @@
     lab.lastChild.textContent = (C.groups || {})[g] || g;
     lg.appendChild(lab);
   });
+  if ((window.PLACES_CEMS || []).length) {
+    var cl = document.createElement('label'); cl.className = 'chk';
+    cl.innerHTML = '<input type="checkbox" data-cem="1" checked><span class="pl-ico" style="color:' + COLORS.cem + '">' + svg('cem', 18) + '</span><span></span>';
+    cl.lastChild.textContent = C.cem || 'Cemeteries';
+    lg.appendChild(cl);
+  }
   document.getElementById('places-legend').addEventListener('change', function (e) {
     var t = e.target;
     if (t.dataset.tier) tierOn[t.dataset.tier] = t.checked;
     if (t.dataset.group) groupOn[t.dataset.group] = t.checked;
+    if (t.dataset.cem) setCems(t.checked);
     updateMap();
   });
+
+  /* the cemeteries: a grey layer, off until the box is ticked */
+  var cemLayer = null;
+  function setCems(on) {
+    if (!map || !cemLayer) return;
+    if (on) map.addLayer(cemLayer); else map.removeLayer(cemLayer);
+  }
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
 
@@ -196,8 +221,11 @@
     if (!list.length) return;
     map.fitBounds(list.map(function (p) { return [p.lat, p.lon]; }), { padding: [30, 30], maxZoom: 14 });
   }
+  /* the default view (the editor, 2026-12-03): the Trąbczyn/Zagórów area with Pyzdry
+     (west) and Słupca (north) inside it; the rest of the first list is a pan away */
+  var AREA = [[52.06, 17.64], [52.32, 18.06]];
   function fitArea() {
-    fitTo(D.filter(function (p) { return p.tier === 'tier1' && p.lat !== null && !p.approx; }));
+    map.fitBounds(AREA, { padding: [10, 10] });
   }
   function fitVisible() {
     var origin = nearSel.value ? bySlug[nearSel.value] : null;
@@ -216,7 +244,7 @@
   js.onload = function () {
     var L = window.L;
     L.Icon.Default.imagePath = B + 'images/';
-    map = L.map(el, { scrollWheelZoom: false }).setView([52.2, 18.0], 10);
+    map = L.map(el, { scrollWheelZoom: true }).setView([52.2, 18.0], 10);
     var street = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(map);
@@ -228,15 +256,29 @@
     layer = L.layerGroup().addTo(map);
     D.forEach(function (p) {
       if (p.lat === null || p.approx) return;
+      /* the estate Łukomia is placed at the village Łukom (reference/place_coords.yml, `at:`): one pin, named Łukom (the editor, 2026-12-02) */
+      if (p.slug === 'lukomia') return;
       var icon = L.divIcon({
         className: 'pm pm-' + (p.tier === 'tier1' ? 't1' : 't2'),
-        html: svg(p.group, 16), iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -13]
+        html: pin(p.group), iconSize: [30, 40], iconAnchor: [15, 39], popupAnchor: [0, -36]
       });
       var m = L.marker([p.lat, p.lon], { icon: icon, title: p.name, alt: p.name, keyboard: true });
       m.bindPopup('<strong>' + (p.url ? '<a href="' + esc(p.url) + '">' + esc(p.name) + '</a>' : esc(p.name)) + '</strong>' +
         (p.kind ? '<br><span class="pm-kind">' + esc(p.kind) + '</span>' : ''));
       markers[p.slug] = m;
     });
+    cemLayer = L.layerGroup();
+    (window.PLACES_CEMS || []).forEach(function (c) {
+      var icon = L.divIcon({
+        className: 'pm pm-cem',
+        html: pin('cem'), iconSize: [30, 40], iconAnchor: [15, 39], popupAnchor: [0, -36]
+      });
+      L.marker([c.lat, c.lon], { icon: icon, title: c.name, alt: c.name, keyboard: true })
+        .bindPopup('<strong><a href="' + esc(c.url) + '">' + esc(c.name) + '</a></strong>')
+        .addTo(cemLayer);
+    });
+    var cemBox = document.querySelector('#places-legend input[data-cem]');
+    if (cemBox) setCems(cemBox.checked);
     el.classList.add('is-ready');
     fitArea();
     updateMap();

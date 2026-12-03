@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-28 open: 2 decision, 6 task, 12 claude, 8 waiting.
+27 open: 2 decision, 4 task, 13 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -113,6 +113,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       This is Claude's work.
       Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
 
+- [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
+      the Places page's map as a layer of their own, but they are not yet marked on the
+      historical maps the edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and
+      the others). Where a cemetery's place appears on a map, mark its location there,
+      with the labelling page, so that a reader of the map can see where the burial
+      ground lay. The labelling page already offers the ten cemeteries by name in its
+      Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
+
 ## The place pages: Chodyła and the documents' own figures (2026-10-28)
 
 - [ ] **Add the documents' own population figures to place pages (later)** (`t091-add-the-documents-own`, waiting). You said the documents' own figures for places should be looked into "at a later point".
@@ -179,18 +187,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       page. You said you would supply the title pages that exist; until then no typeset
       tiles are shown instead. Nothing to do until you send them.
 
-- [ ] **Rule on the open points found in the rewritten summaries** (`t122-open-points-from-the`, task). When all 649 English summaries were rewritten, these points came up. Letter 64 is dated
-      6 December 1809 but reports Queen Louise's death, which was on 19 July 1810.
-      Letter 232 is dated 16 June 1811 but its content belongs to 1812, and letter 257
-      (7 October 1814) cites a representation of 23 October. Recipients or writers do
-      not fit the text in letters 001a, 036, 047, 224 and 072. In letter 74c, the "Court
-      of Appeal" is the Superior Court of Justice at Berlin. Nr. 421 gives the cabinet
-      order as 14 September 1796 in document 1 but "the 16th" in documents 4 and 5. Oe 1
-      Bü 14525, document 14: the base is 199,463 Reichsthaler, not 186,943. Please rule
-      on each.
-      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/), [Nr. 421](/sources/ihagrrep7cnr421/)
-      Full discussion: NEEDS_CONFIRMATION, "The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)".
-
 - [ ] **Write glossary entries for desiatin, sazhen and mansi** (`t123-write-glossary-entries-for`, claude). The Russian land measures desiatin and sazhen, and the Latin land measure mansus (plural
       mansi), appear in documents and summaries but have no glossary entry yet. Claude
       will write them, checked against a reference work, with no answer needed from you.
@@ -215,16 +211,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       1807-1808 transition, or fine to leave out.
       Options: Add the Honrichs 1808 entry / Leave the Honrichs 1808 entry out
       Concerns: [Breyer's notebook, July 1936](/sources/app539680669/), [Honrichs](/people/honrichs/)
-
-## ADWł 85 - the visitation of the Konin deanery, 1790-1791
-
-- [ ] **ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages** (`t935-adwl85-added-pages-sheet`, task). On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole
-      visitation of Zagórów), 107 places stay doubtful (words marked [?] or unreadable);
-      each row of the spot sheet shows a picture of the lines around the word, the two
-      readers' readings and Claude's: python pipeline/review/queries.py --unit adwl85
-      --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
-      go into the text afterwards.
-      Concerns: [ADWł 85](/sources/adwl85/)
 
 ## Cross-project synthesis and era essays
 

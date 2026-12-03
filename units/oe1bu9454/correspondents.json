@@ -672,9 +672,9 @@
     "sender": "von Triebenfeld"
   },
   "1a": {
-    "basis": "ruling 2026-09-28: his hand and business: money pleas, his children, his estates Kontop/Schweinern, the Vienna mission; unsigned or signature lost",
+    "basis": "ruling 2026-12-02 (t122): Vienna, 12 Feb 1815, pleads to a prince for the sorely pressed Prince of Hohenlohe (third person) for a 112,000 Rthl advance; Karl August von Hardenberg at the Congress of Vienna",
     "confidence": "high",
-    "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+    "recipient": "Hardenberg",
     "sender": "von Triebenfeld"
   },
   "2": {
@@ -846,10 +846,10 @@
     "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen"
   },
   "224": {
-    "basis": "unmatched",
-    "confidence": "none",
-    "recipient": "",
-    "sender": ""
+    "basis": "ruling 2026-12-02 (t122): draft from the Prince to Triebenfeld on selling Zagórów to Schimmelpfennig",
+    "confidence": "high",
+    "recipient": "von Triebenfeld",
+    "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen"
   },
   "226": {
     "basis": "sig:(Kriegs\\s*Rath\\s+)?v\\.?\\|sal:Durchlauchtigster?\\s+F(ü",
@@ -1410,10 +1410,10 @@
     "sender": "von Triebenfeld"
   },
   "36": {
-    "basis": "ruling 2026-09-28: draft of a letter to the Krieges Rath v. Triebenfeld's wife, from Öhringen",
-    "confidence": "partial",
-    "recipient": "Charlotte von Triebenfeld",
-    "sender": ""
+    "basis": "ruling 2026-12-02 (t122): draft from Öhringen to Kriegsrat von Triebenfeld (\"Hochwohlgebohrner\", not \"Ehefrau\")",
+    "confidence": "high",
+    "recipient": "von Triebenfeld",
+    "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen"
   },
   "37": {
     "basis": "sig:(Kriegs\\s*Rath\\s+)?v\\.?\\|sal:Durchlauchtigster?\\s+F(ü",
@@ -1482,9 +1482,9 @@
     "sender": "Amelang"
   },
   "47": {
-    "basis": "sig:(Kriegs\\s*Rath\\s+)?v\\.?\\|sal:Hochf(ü|ue)rstliche\\s+Du",
+    "basis": "ruling 2026-12-02 (t122): addressed to \"Herr Hoffrath\", referring to the Prince in the third person",
     "confidence": "high",
-    "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+    "recipient": "",
     "sender": "von Triebenfeld"
   },
   "48": {
@@ -1650,10 +1650,10 @@
     "sender": "von Triebenfeld"
   },
   "72": {
-    "basis": "sig:|sal:Hochwohlgeb\\w*\\s+Herr",
-    "confidence": "partial",
+    "basis": "ruling 2026-12-02 (t122): draft from the Prince to Triebenfeld on the Schimmelpfennig exchange, Brzechffa lease and Trąbczyn",
+    "confidence": "high",
     "recipient": "von Triebenfeld",
-    "sender": ""
+    "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen"
   },
   "72a": {
     "basis": "sig:(Kriegs\\s*Rath\\s+)?v\\.?\\|sal:Durchlauchtigster?\\s+F(ü",

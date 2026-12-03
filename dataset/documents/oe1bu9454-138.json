@@ -20,8 +20,8 @@
  "place": "Berlin",
  "sender": "Amelang",
  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
- "line_start": 10138,
- "line_end": 10166,
+ "line_start": 10137,
+ "line_end": 10165,
  "uncertainty_count": 1,
  "has_damage": 0,
  "rough_transcription": 1,
@@ -41,8 +41,8 @@
   {
    "page": 1,
    "page_id": "0270_a",
-   "line_start": 10140,
-   "line_end": 10156,
+   "line_start": 10139,
+   "line_end": 10155,
    "n_lines": 17,
    "diplomatic": "138\nDurchlauchtigſter Fürſt\nGnädigster Fürst u Herr!\nIn der v. Broniewskische taht ist der nochmahligen\nerste Versuch zur deposition fruchtniß ab\ngelauffen wie E. Hoch Fürstl. Durchlaucht als\nder Beygeschlafen Resolution vom 25 Juny zu\nersehen geruhen werden.\nIch ſaunte nicht noch einmahl alles Angeschrey\num zu recession. H v Triebenfeld hatte mir\ngefaß, daß E. Hochfürstlg. Durchlaucht, eine\nCaution allenfals mit deponiren wurden, um\nnur zum Besitz der Güter zu gelangen. Diese\nfels ich offeriret, sie ist zu 10000 rthl. deter¬\nminirt[?], u darauf ist nach der angesetzten Ver¬\nfügung reflectirt u die deposition so wei\ndie Räumig von Kolno u. Kaemen der Regierung",
    "transcription": "138\nDurchlauchtigſter Fürſt\nGnädigster Fürst u Herr!\nIn der v. Broniewskische taht ist der nochmahligen\nerste Versuch zur deposition fruchtniß ab\ngelauffen wie E. Hoch Fürstl. Durchlaucht als\nder Beygeschlafen Resolution vom 25 Juny zu\nersehen geruhen werden.\nIch ſaunte nicht noch einmahl alles Angeschrey\num zu recession. H v Triebenfeld hatte mir\ngefaß, daß E. Hochfürstlg. Durchlaucht, eine\nCaution allenfals mit deponiren wurden, um\nnur zum Besitz der Güter zu gelangen. Diese\nfels ich offeriret, sie ist zu 10000 rthl. deter-\nminirt[?], u darauf ist nach der angesetzten Ver-\nfügung reflectirt u die deposition so wei\ndie Räumig von Kolno u. Kaemen der Regierung",
@@ -71,8 +71,8 @@
   {
    "page": 2,
    "page_id": "0271_a1",
-   "line_start": 10158,
-   "line_end": 10166,
+   "line_start": 10157,
+   "line_end": 10165,
    "n_lines": 9,
    "diplomatic": "zu Posen anbefohlen.\nIch zweifle nicht daß E. Hochfürstlichen\nDurchlaucht diese Verfügung angenehm seyn und\nu in dieser Voraussetzung wenn ich mich mit\nEhrpfängt u. Ergebenheit\nE. Hochfürſtlichen Durchlaucht\nUnterthäniger diener\nAmelang\nBer[lin] d. 3. July 1804",
    "transcription": "zu Posen anbefohlen.\nIch zweifle nicht daß E. Hochfürstlichen\nDurchlaucht diese Verfügung angenehm seyn und\nu in dieser Voraussetzung wenn ich mich mit\nEhrpfängt u. Ergebenheit\nE. Hochfürſtlichen Durchlaucht\nUnterthäniger diener\nAmelang\nBer[lin] d. 3. July 1804",
@@ -104,7 +104,7 @@
    "page": 1,
    "page_id": "0270_a",
    "scan": "Oe_1_Bu_9454_0270_a-L138_01.jpg",
-   "line": 10143,
+   "line": 10142,
    "doc_line": 4
   },
   {
@@ -115,7 +115,7 @@
    "page": 1,
    "page_id": "0270_a",
    "scan": "Oe_1_Bu_9454_0270_a-L138_01.jpg",
-   "line": 10149,
+   "line": 10148,
    "doc_line": 10
   },
   {
@@ -126,7 +126,7 @@
    "page": 2,
    "page_id": "0271_a1",
    "scan": "Oe_1_Bu_9454_0271_a1-L138_02.jpg",
-   "line": 10165,
+   "line": 10164,
    "doc_line": 25
   }
  ],
@@ -206,7 +206,7 @@
    "page": 1,
    "page_id": "0270_a",
    "scan": "Oe_1_Bu_9454_0270_a-L138_01.jpg",
-   "line": 10156,
+   "line": 10155,
    "doc_line": 17
   },
   {
@@ -217,7 +217,7 @@
    "page": 1,
    "page_id": "0270_a",
    "scan": "Oe_1_Bu_9454_0270_a-L138_01.jpg",
-   "line": 10156,
+   "line": 10155,
    "doc_line": 17
   },
   {
@@ -228,7 +228,7 @@
    "page": 2,
    "page_id": "0271_a1",
    "scan": "Oe_1_Bu_9454_0271_a1-L138_02.jpg",
-   "line": 10158,
+   "line": 10157,
    "doc_line": 18
   },
   {
@@ -239,7 +239,7 @@
    "page": 2,
    "page_id": "0271_a1",
    "scan": "Oe_1_Bu_9454_0271_a1-L138_02.jpg",
-   "line": 10166,
+   "line": 10165,
    "doc_line": 26
   }
  ],

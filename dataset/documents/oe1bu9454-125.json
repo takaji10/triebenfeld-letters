@@ -20,8 +20,8 @@
  "place": "Breslau",
  "sender": "von Triebenfeld",
  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
- "line_start": 9168,
- "line_end": 9181,
+ "line_start": 9167,
+ "line_end": 9180,
  "uncertainty_count": 0,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -40,8 +40,8 @@
   {
    "page": 1,
    "page_id": "0244_a2",
-   "line_start": 9170,
-   "line_end": 9181,
+   "line_start": 9169,
+   "line_end": 9180,
    "n_lines": 12,
    "diplomatic": "125\nSeiner Hochfürstliche\nDurchlaucht\nDie Leute aus Olesnica sind mit die Gelder an\ngekommen — Sie wollen im 4 Uhr bey Ewr Hoch¬\nfürstliche Durchlaucht sein.\nIch habe hier etwas mit sie verhandelt, darü¬\nber werde ich Euer Durchlaucht Nachmittag\nVortrag machen — ich glaube es wird Ewr\nDurchlaucht nicht unlieb sein\nv Triebenfeld\nBreslau den 28ten April 1804",
    "transcription": "125\nSeiner Hochfürstliche\nDurchlaucht\nDie Leute aus Olesnica sind mit die Gelder an\ngekommen — Sie wollen im 4 Uhr bey Ewr Hoch-\nfürstliche Durchlaucht sein.\nIch habe hier etwas mit sie verhandelt, darü-\nber werde ich Euer Durchlaucht Nachmittag\nVortrag machen — ich glaube es wird Ewr\nDurchlaucht nicht unlieb sein\nv Triebenfeld\nBreslau den 28ten April 1804",
@@ -71,7 +71,7 @@
    "page": 1,
    "page_id": "0244_a2",
    "scan": "Oe_1_Bu_9454_0244_a2-L125_01.jpg",
-   "line": 9180,
+   "line": 9179,
    "doc_line": 11
   }
  ],
@@ -111,7 +111,7 @@
    "page": 1,
    "page_id": "0244_a2",
    "scan": "Oe_1_Bu_9454_0244_a2-L125_01.jpg",
-   "line": 9173,
+   "line": 9172,
    "doc_line": 4
   },
   {
@@ -122,7 +122,7 @@
    "page": 1,
    "page_id": "0244_a2",
    "scan": "Oe_1_Bu_9454_0244_a2-L125_01.jpg",
-   "line": 9181,
+   "line": 9180,
    "doc_line": 12
   }
  ],

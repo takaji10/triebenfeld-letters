@@ -318,27 +318,6 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t122-open-points-from-the
-  group: Places, people and the glossary (site overhaul, planned 2026-11-24)
-  title: Rule on the open points found in the rewritten summaries
-  kind: task
-  text: 'When all 649 English summaries were rewritten, these points came up. Letter 64 is dated 6 December
-    1809 but reports Queen Louise''s death, which was on 19 July 1810. Letter 232 is dated 16 June 1811
-    but its content belongs to 1812, and letter 257 (7 October 1814) cites a representation of 23 October.
-    Recipients or writers do not fit the text in letters 001a, 036, 047, 224 and 072. In letter 74c, the
-    "Court of Appeal" is the Superior Court of Justice at Berlin. Nr. 421 gives the cabinet order as 14
-    September 1796 in document 1 but "the 16th" in documents 4 and 5. Oe 1 Bü 14525, document 14: the
-    base is 199,463 Reichsthaler, not 186,943. Please rule on each.'
-  options: []
-  links:
-  - type: unit
-    slug: oe1bu9454
-    label: Oe 1 Bü 9454
-  - type: unit
-    slug: ihagrrep7cnr421
-    label: Nr. 421
-  nc: The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)
-  audit_note: ''
 - id: t123-write-glossary-entries-for
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
   title: Write glossary entries for desiatin, sazhen and mansi
@@ -400,22 +379,6 @@ items:
   - type: lit
     slug: wasicki1953
     label: Wąsicki (1953)
-  nc: ''
-  audit_note: ''
-- id: t935-adwl85-added-pages-sheet
-  group: ADWł 85 - the visitation of the Konin deanery, 1790-1791
-  title: 'ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages'
-  kind: task
-  text: 'On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole visitation
-    of Zagórów), 107 places stay doubtful (words marked [?] or unreadable); each row of the spot sheet
-    shows a picture of the lines around the word, the two readers'' readings and Claude''s: python pipeline/review/queries.py
-    --unit adwl85 --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers go
-    into the text afterwards.'
-  options: []
-  links:
-  - type: unit
-    slug: adwl85
-    label: ADWł 85
   nc: ''
   audit_note: ''
 - id: t948-cross-corpus-findings-sweep
@@ -497,7 +460,39 @@ items:
     label: Oe 1 U 199
   nc: ''
   audit_note: ''
+- id: t950-cemeteries-on-the-maps
+  group: The maps (planned 2026-10-23)
+  title: Mark the locations of the cemeteries on the various maps
+  kind: claude
+  text: The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on the Places
+    page's map as a layer of their own, but they are not yet marked on the historical maps the edition carries
+    (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and the others). Where a cemetery's place appears on a map,
+    mark its location there, with the labelling page, so that a reader of the map can see where the burial
+    ground lay. The labelling page already offers the ten cemeteries by name in its Place field (written
+    "<title> [cemetery]"), with the type "Cemetery" filled in.
+  options: []
+  links: []
+  nc: ''
+  audit_note: ''
 done:
+- id: t122-open-points-from-the
+  title: Rule on the open points found in the rewritten summaries
+  date: '2026-12-02'
+  answer: All recommendations approved
+  note: 'Oe 1 Bü 9454: L64 phantom "6 Xbr 1809" removed and inferred [1810-07] (Queen Louise died 19 July
+    1810); L232 "1811" -> "1812"; L257 "7. Oct." -> "7. Xbr. 1814" (1814-12-07); L36 "Concept",
+    "Hochwohlgebohrner", "Nichts" (draft from Prince Hohenlohe to Triebenfeld, not Charlotte); correspondents
+    and summaries updated for 1a (to Hardenberg), 36, 47 (recipient cleared), 72, 224; L74c summary aligned
+    to "Royal Prussian Superior Court of Justice at Berlin". Nr. 421 docs 1/4/5 kept as written with Mondro''s
+    date slips noted. Oe 1 Bü 14525 doc 14 summary corrected to 199,463 Reichsthaler (186,943 + 12,520).
+    Small items settled ("1 St." in 53/968/0/-/782 already corrected to "1 fl." under t953).'
+- id: t935-adwl85-added-pages-sheet
+  title: 'ADWł 85: answer the spot sheet of 21 remaining doubtful readings on the added pages'
+  date: '2026-12-02'
+  answer: Readings applied; three remain uncertain
+  note: 'Sixteen readings applied, metesierne and blisku kept tentative, and Hołompilich, staroświecki and
+    Szulakowskiego left unresolved. Orczykowskiego did not resolve Szulakowskiego: the line separately names
+    Konstantego Orczykowskiego and Jana Szulakowskiego. See units/adwl85/notes.md.'
 - id: t947-augustynow-inhabitants
   title: 'Augustynów inhabitants: 358 or 368?'
   date: '2026-12-02'

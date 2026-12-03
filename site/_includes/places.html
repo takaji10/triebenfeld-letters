@@ -50,10 +50,12 @@
   <div class="places-legend filters" id="places-legend" role="group" aria-label="{% if lang == 'de' %}Karte: Auswahl{% else %}Map: what is shown{% endif %}">
     <div class="pl-row" id="pl-tiers">
       <span class="pl-h">{% if lang == 'de' %}Auf der Karte{% else %}On the map{% endif %}</span>
-      <label class="chk"><input type="checkbox" data-tier="tier1" checked><span>{{ t.places_t1_h2 }}</span></label>
-      <label class="chk"><input type="checkbox" data-tier="tier2" checked><span>{{ t.places_t2_h2 }}</span></label>
+      <div class="pl-items">
+        <label class="chk"><input type="checkbox" data-tier="tier1" checked><span>{{ t.places_t1_h2 }}</span></label>
+        <label class="chk"><input type="checkbox" data-tier="tier2" checked><span>{{ t.places_t2_h2 }}</span></label>
+      </div>
     </div>
-    <div class="pl-row" id="pl-groups"><span class="pl-h">{% if lang == 'de' %}Art{% else %}Type{% endif %}</span></div>
+    <div class="pl-row"><span class="pl-h">{% if lang == 'de' %}Art{% else %}Type{% endif %}</span><div class="pl-items" id="pl-groups"></div></div>
   </div>
 </section>
 
@@ -68,6 +70,9 @@
 {%- capture and_word -%}{% if lang == 'de' %}und{% else %}and{% endif %}{%- endcapture -%}
 {%- assign tiers = "tier1,tier2" | split: "," -%}
 {%- for tier in tiers %}
+{%- if tier == 'tier2' %}
+{% include cemeteries.html %}
+{%- endif %}
 <section class="place-tier" id="places-{{ tier }}">
 <div class="prose place-tier-head">
   <h2>{% if tier == 'tier1' %}{{ t.places_t1_h2 }}{% else %}{{ t.places_t2_h2 }}{% endif %}</h2>
@@ -93,7 +98,11 @@ window.PLACES_DATA = [];
 {%- for tier in tiers %}{% for p in site.data.places_index[tier] %}{% unless p.see %}{% assign pc = site.data.place_coords[p.slug] %}
 PLACES_DATA.push({slug: {{ p.slug | jsonify }}, tier: "{{ tier }}", name: {% if lang == 'de' %}{{ p.name_de | jsonify }}{% else %}{{ p.name | jsonify }}{% endif %}, kind: {% if lang == 'de' %}{{ p.kind_de | jsonify }}{% else %}{{ p.kind_en | jsonify }}{% endif %}, kind_en: {{ p.kind_en | jsonify }}, german: {{ p.german | jsonify }}, url: {% if site.data.places_pages[p.slug] %}{{ u_places | append: p.slug | append: '/' | relative_url | jsonify }}{% else %}""{% endif %}, lat: {% if pc %}{{ pc[0] }}{% else %}null{% endif %}, lon: {% if pc %}{{ pc[1] }}{% else %}null{% endif %}, approx: {% if pc.size > 2 %}true{% else %}false{% endif %}});
 {%- endunless %}{% endfor %}{% endfor %}
-window.PLACES_CFG = { lang: {{ lang | jsonify }}, km: {% if lang == 'de' %}"km"{% else %}"km"{% endif %},
+window.PLACES_CEMS = [];
+{%- for c in site.data.cemeteries_list %}{% assign cc = site.data.place_coords[c.place] %}{% if cc and cc.size == 2 %}
+PLACES_CEMS.push({slug: {{ c.slug | jsonify }}, name: {% if lang == 'de' %}{{ c.title_de | jsonify }}{% else %}{{ c.title | jsonify }}{% endif %}, url: {{ u_cem | append: c.slug | append: '/' | relative_url | jsonify }}, lat: {{ cc[0] }}, lon: {{ cc[1] }}});
+{%- endif %}{% endfor %}
+window.PLACES_CFG = { cem: {{ t.places_cem_h2 | jsonify }}, lang: {{ lang | jsonify }}, km: {% if lang == 'de' %}"km"{% else %}"km"{% endif %},
   street: {% if lang == 'de' %}"Karte"{% else %}"Map"{% endif %}, sat: {% if lang == 'de' %}"Satellit"{% else %}"Satellite"{% endif %},
   n_places: {% if lang == 'de' %}"Orte"{% else %}"places"{% endif %}, n_map: {% if lang == 'de' %}"auf der Karte"{% else %}"on the map"{% endif %},
   none: {% if lang == 'de' %}"Keine Orte."{% else %}"No places."{% endif %},
@@ -102,7 +111,8 @@ window.PLACES_CFG = { lang: {{ lang | jsonify }}, km: {% if lang == 'de' %}"km"{
 <script src="{{ '/assets/places-index.js' | relative_url }}"></script>
 
 {%- comment -%}
-  The cemeteries, the editor's own survey of 2023, as a subset of Places
-  (the editor, 2026-10-27): a section of its own at the foot of the page.
+  The cemeteries (the editor's survey of 2023) stand before "Other places"
+  (the editor, 2026-12-02) and are a layer of the map with its own colour and a switch
+  among the map's symbols, on by default (the editor, 2026-12-02); the cemetery whose place has no exact position
+  (Huta Łazińska) has no pin.
 {%- endcomment -%}
-{% include cemeteries.html %}

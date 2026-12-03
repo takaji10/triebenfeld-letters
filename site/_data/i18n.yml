@@ -29,13 +29,11 @@ en:
     newspapers: Newspapers
     literature: Literature
     about: About
-  foot: >-
-    %d documents from the Trąbczyn estate, transcribed from the originals in
-    archives at Neuenstein, Berlin, Poznań and Warsaw.
+  foot: Traces in the Sand - Copyright 2026 J. Lacko
   foot_link: About
   foot_tail: ""
   foot_rights: Licences, credits and privacy
-  foot_todo: Editor's to-do list
+  foot_todo: To-do
   to_top: Back to top
   sources_online: Online
   sources_online_catalogue: catalogue entry, no scans
@@ -180,7 +178,7 @@ en:
   places_t1_lede: >-
     Every place of the neighbourhood, whether or not it is named
     in the documents.
-  places_t2_h2: Every other place
+  places_t2_h2: Other places
   places_tier_kind: Kind
   places_docs_h2: References in documents
   place_citations_h2: Citations
@@ -583,13 +581,11 @@ de:
     newspapers: Zeitungen
     literature: Literatur
     about: Über
-  foot: >-
-    %d Dokumente zum Gut Trąbczyn, transkribiert nach den Originalen in Archiven in
-    Neuenstein, Berlin, Posen und Warschau.
+  foot: Traces in the Sand - Copyright 2026 J. Lacko
   foot_link: Über
   foot_tail: ""
   foot_rights: Lizenzen, Nachweise und Datenschutz
-  foot_todo: To-do-Liste des Herausgebers (englisch)
+  foot_todo: To-do
   to_top: Nach oben
   sources_online: Online
   sources_online_catalogue: Katalogeintrag, ohne Scans
@@ -733,7 +729,7 @@ de:
   places_t1_lede: >-
     Jeder Ort der Gegend, ob in den Dokumenten
     genannt oder nicht.
-  places_t2_h2: Alle übrigen Orte
+  places_t2_h2: Übrige Orte
   places_tier_kind: Art
   places_docs_h2: Verweise in Dokumenten
   place_citations_h2: Belege

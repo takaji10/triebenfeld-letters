@@ -19,7 +19,7 @@ this is the one page for the job: do not build another.
 
 Saved format (fixed; import_labels.py reads it):
   {"map", "width", "height", "saved",
-   "labels": [{"id", "place", "new_place", "form", "point", "trace",
+   "labels": [{"id", "place", "cemetery", "new_place", "form", "point", "trace",
                "height", "shows", "note", ["breaks"]}]}
 all coordinates integers in the ORIGINAL image's pixels (for a map with a
 `crop` in reference/maps.yml, the offsets of the crop are added on the way
@@ -90,6 +90,14 @@ def build_data(key):
             if (it or {}).get("map") == key and not it.get("absent"):
                 find.append({"place": slug, "heading": heading,
                              "form": it.get("form"), "note": it.get("note")})
+    # The editor's ten cemeteries (site/_data/cemeteries_list.yml) are offered
+    # beside the gazetteer's places (2026-12-02): they are not gazetteer entries,
+    # so a label that marks one carries `cemetery: <slug>` and no `place`.
+    cemeteries = []
+    cp = ROOT / "site" / "_data" / "cemeteries_list.yml"
+    if cp.exists():
+        for c in load_yaml(cp) or []:
+            cemeteries.append({"slug": c["slug"], "title": c["title"]})
     labels = []
     lp = ROOT / "maps" / key / "labels.yml"
     if lp.exists():
@@ -119,7 +127,7 @@ def build_data(key):
                     if L and L not in letters:
                         letters.append(L)
             boundary = {"letters": letters, "pairs": pairs}
-    return {"map": mapinfo, "find": find, "places": places, "labels": labels,
+    return {"map": mapinfo, "find": find, "places": places, "cemeteries": cemeteries, "labels": labels,
             "boundary": boundary}
 
 
@@ -232,7 +240,7 @@ var M = DATA.map, KEY = M.key;
 var CROP = M.crop || null, CX = CROP ? CROP[0] : 0, CY = CROP ? CROP[1] : 0;
 var SHOWS = [["1","village","Village"],["t","town","Town"],["c","city","City"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark or manor"],
   ["4","tavern","Tavern"],["5","water-mill","Water mill"],["6","windmill","Windmill"],["7","forest","Forest"],["h","hill","Hill or mound"],
-  ["8","field","Field or meadow"],["9","water","Water"],["0","road","Road or crossing"],["-","church","Church"],
+  ["8","field","Field or meadow"],["9","water","Water"],["0","road","Road or crossing"],["-","church","Church"],["m","cemetery","Cemetery"],
   ["=","other","Other"],["u","unsure","Unsure"]];
 // The gazetteer's kind of a place, filled in as the label's type when the
 // place is known (the editor's word, 2026-10-31: choosing the name fills in
@@ -255,6 +263,8 @@ var tmpBreaks = [];   // indices into tmp where a new line starts (key L)
 var pendingBreak = false; // L pressed: the next click starts a new line
 var placeMap = {};    // datalist string -> slug
 var headingOf = {};
+var cemTitle = {};    // cemetery slug -> the survey's title
+var cemMap = {};      // datalist string -> cemetery slug
 var kindOf = {};      // slug -> the gazetteer's kind
 var BOUNDARY = DATA.boundary || null;   // {letters, pairs} when the map's texts carry the adjoining-lands list
 var walkIndex = -1;   // the pair being walked (index into BOUNDARY.pairs; -1 = not walking)
@@ -295,7 +305,7 @@ function splitLines(trace,breaks){
 // ---------- storage ----------
 function normLabel(l){
   var role=l.role||"place";
-  var o={id:l.id, role:role, place:l.place||null, new_place:l.new_place||null, form:l.form||"",
+  var o={id:l.id, role:role, place:l.place||null, cemetery:l.cemetery||null, new_place:l.new_place||null, form:l.form||"",
     point:l.point?[rnd(l.point[0]),rnd(l.point[1])]:null,
     trace:(l.trace&&l.trace.length)?l.trace.map(function(p){return [rnd(p[0]),rnd(p[1])];}):null};
   if(o.trace&&l.breaks&&l.breaks.length) o.breaks=l.breaks.map(rnd);
@@ -521,7 +531,7 @@ function traceInfo(){
   var n=splitLines(tmp,tmpBreaks).length+(pendingBreak?1:0);
   return " ("+tmp.length+" points, line "+Math.max(1,n)+(pendingBreak?": click its start":"")+")";
 }
-function curHeading(){ return cur&&cur.place?headingOf[cur.place]:null; }
+function curHeading(){ return cur&&cur.place?headingOf[cur.place]:(cur&&cur.cemetery?cemTitle[cur.cemetery]:null); }
 function autoShowsFor(slug){
   // The type of place from the gazetteer's kind (the editor's word, 2026-10-31).
   // A type the editor chose by hand is never overwritten.
@@ -551,7 +561,7 @@ function render(){
   if(!a.other.length){o.innerHTML='<li class="h" style="cursor:default">none yet</li>';}
   a.other.forEach(function(l){
     var li=document.createElement("li"); li.className="done"+(cur===l?" sel":"");
-    li.innerHTML='<div class="t">'+esc(l.form||"(no form)")+'</div><div class="h">'+esc(l.place?headingOf[l.place]:(l.new_place?"new place: "+l.new_place:"no place"))+(l.shows?" · "+esc(l.shows):"")+'</div>';
+    li.innerHTML='<div class="t">'+esc(l.form||"(no form)")+'</div><div class="h">'+esc(l.place?headingOf[l.place]:(l.cemetery?cemTitle[l.cemetery]+" (cemetery)":l.new_place?"new place: "+l.new_place:"no place"))+(l.shows?" · "+esc(l.shows):"")+'</div>';
     li.onclick=function(){selectLabel(l);};
     o.appendChild(li);
   });
@@ -597,10 +607,10 @@ function renderWork(){
     h+='<div class="small">'+esc(pairDesc(cur.n))+'</div>';
   } else if(isDraft && !cur.fromItem && cur.fromItem!==0){
     h+='<label class="f">Place (type to search the gazetteer)</label><input id="f-place" list="placelist" value="'+esc(cur._placeText||"")+'" autocomplete="off">';
-    h+='<div class="small" id="f-placeinfo">'+(cur.place?"Place chosen: <b>"+esc(headingOf[cur.place])+"</b>":"No gazetteer place chosen.")+'</div>';
+    h+='<div class="small" id="f-placeinfo">'+(cur.place?"Place chosen: <b>"+esc(headingOf[cur.place])+"</b>":(cur.cemetery?"Cemetery chosen: <b>"+esc(cemTitle[cur.cemetery])+"</b>":"No gazetteer place chosen."))+'</div>';
     h+='<label class="f">New place (only if no place above fits)</label><input id="f-newplace" value="'+esc(cur.new_place||"")+'">';
   } else {
-    h+='<div class="small">Place: <b>'+esc(cur.place?headingOf[cur.place]:(cur.new_place||"none"))+'</b></div>';
+    h+='<div class="small">Place: <b>'+esc(cur.place?headingOf[cur.place]:(cur.cemetery?cemTitle[cur.cemetery]:(cur.new_place||"none")))+'</b></div>';
   }
   if(role==="place"){
     h+='<label class="f">Form as written on the map</label><input id="f-form" value="'+esc(cur.form)+'">';
@@ -660,6 +670,17 @@ function renderWork(){
     fp.oninput=function(){
       cur._placeText=fp.value;
       var v=fp.value;
+      var cem=cemMap[v]||null;
+      if(cem){
+        // a cemetery of the editor's survey, not a gazetteer place: no `place`, a `cemetery`
+        cur.place=null; cur.cemetery=cem;
+        $("f-placeinfo").innerHTML="Cemetery chosen: <b>"+esc(cemTitle[cem])+"</b>";
+        if(!cur.showsTouched){ cur.shows="cemetery"; cur.autoShows=true; }
+        var fc=$("f-form"); if(fc&&(!fc.value||fc.dataset.auto)){ fc.value=cemTitle[cem]; fc.dataset.auto="1"; cur.form=cemTitle[cem]; }
+        refreshShowsDisplay();
+        return;
+      }
+      cur.cemetery=null;
       var slug=placeMap[v]||placeMapLC[v.toLowerCase()]||null; cur.place=slug;
       $("f-placeinfo").innerHTML=slug?"Place chosen: <b>"+esc(headingOf[slug])+"</b>"+(v!==headingOf[slug]&&placeMap[v]!==slug?" <span class='small'>(matched from your spelling)</span>":""):"No gazetteer place chosen.";
       if(!slug && cur.autoShows){ cur.shows="unsure"; cur.autoShows=false; }
@@ -1070,6 +1091,12 @@ function afterLoad(){
     };
     add(p.heading);
     p.forms.forEach(function(f){ if(f!==p.heading) add(f+" → "+p.heading); });
+  });
+  (DATA.cemeteries||[]).forEach(function(c){
+    cemTitle[c.slug]=c.title;
+    var s=c.title+" [cemetery]";
+    cemMap[s]=c.slug;
+    var o=document.createElement("option"); o.value=s; dl.appendChild(o);
   });
   if(BOUNDARY){
     var ll=$("letterlist");

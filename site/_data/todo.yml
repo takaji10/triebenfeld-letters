@@ -234,6 +234,22 @@ groups:
     note: ''
     editor_note: ''
     h: c77d8182
+  - id: t950-cemeteries-on-the-maps
+    title: Mark the locations of the cemeteries on the various maps
+    kind: claude
+    text: The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on the
+      Places page's map as a layer of their own, but they are not yet marked on the historical maps the
+      edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and the others). Where a cemetery's place
+      appears on a map, mark its location there, with the labelling page, so that a reader of the map
+      can see where the burial ground lay. The labelling page already offers the ten cemeteries by name
+      in its Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
+    points: []
+    options: []
+    links: []
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 6186ac45
 - name: 'The place pages: Chodyła and the documents'' own figures (2026-10-28)'
   items:
   - id: t091-add-the-documents-own
@@ -375,27 +391,6 @@ groups:
     note: ''
     editor_note: ''
     h: 4731a57f
-  - id: t122-open-points-from-the
-    title: Rule on the open points found in the rewritten summaries
-    kind: task
-    text: 'When all 649 English summaries were rewritten, these points came up. Letter 64 is dated 6 December
-      1809 but reports Queen Louise''s death, which was on 19 July 1810. Letter 232 is dated 16 June 1811
-      but its content belongs to 1812, and letter 257 (7 October 1814) cites a representation of 23 October.
-      Recipients or writers do not fit the text in letters 001a, 036, 047, 224 and 072. In letter 74c,
-      the "Court of Appeal" is the Superior Court of Justice at Berlin. Nr. 421 gives the cabinet order
-      as 14 September 1796 in document 1 but "the 16th" in documents 4 and 5. Oe 1 Bü 14525, document
-      14: the base is 199,463 Reichsthaler, not 186,943. Please rule on each.'
-    points: []
-    options: []
-    links:
-    - label: Oe 1 Bü 9454
-      href: /sources/oe1bu9454/
-    - label: Nr. 421
-      href: /sources/ihagrrep7cnr421/
-    nc: The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)
-    note: ''
-    editor_note: ''
-    h: 1ef91abc
   - id: t123-write-glossary-entries-for
     title: Write glossary entries for desiatin, sazhen and mansi
     kind: claude
@@ -449,25 +444,6 @@ groups:
     note: ''
     editor_note: ''
     h: 2a700dcc
-- name: ADWł 85 - the visitation of the Konin deanery, 1790-1791
-  items:
-  - id: t935-adwl85-added-pages-sheet
-    title: 'ADWł 85: answer the spot sheet of 107 doubtful readings on the added pages'
-    kind: task
-    text: 'On the added pages of ADWł 85 (the rest of the visitation of Trąbczyn and the whole visitation
-      of Zagórów), 107 places stay doubtful (words marked [?] or unreadable); each row of the spot sheet
-      shows a picture of the lines around the word, the two readers'' readings and Claude''s: python pipeline/review/queries.py
-      --unit adwl85 --sheet added_pages_2026-11-28.csv, then open http://127.0.0.1:4101/. The answers
-      go into the text afterwards.'
-    points: []
-    options: []
-    links:
-    - label: ADWł 85
-      href: /sources/adwl85/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 87e04eeb
 - name: Cross-project synthesis and era essays
   items:
   - id: t948-cross-corpus-findings-sweep
@@ -546,7 +522,7 @@ groups:
 counts:
   question: 0
   decision: 2
-  task: 6
-  claude: 12
+  task: 4
+  claude: 13
   waiting: 8
-total: 28
+total: 27

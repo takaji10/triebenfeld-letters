@@ -1307,18 +1307,20 @@ body.tf-german li.tf-v-none { box-shadow: inset 3px 0 0 var(--ink-soft); }
   border: 1px solid var(--rule); border-radius: 4px; background: var(--paper-2); z-index: 0; }
 @media (max-width: 40rem) { .places-map { height: 50vh; } }
 .places-map .leaflet-control-layers { font-family: var(--sans); font-size: .8rem; }
-.places-legend { margin: .6rem 0 0; padding: .6rem .9rem; }
-.pl-row { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; align-items: center; }
-.pl-row + .pl-row { margin-top: .4rem; }
+.places-legend { margin: .6rem 0 0; padding: .8rem 1rem; }
+.pl-row { display: grid; grid-template-columns: 6.5rem 1fr; gap: .5rem 1rem; align-items: start; }
+.pl-row + .pl-row { margin-top: .7rem; padding-top: .7rem; border-top: 1px solid var(--rule); }
+.pl-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: .45rem 1rem; }
+.pl-h { padding-top: .1rem; }
+@media (max-width: 40rem) { .pl-row { grid-template-columns: 1fr; gap: .4rem; } }
 .pl-h { font-family: var(--sans); font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-faint); }
 .places-legend label.chk { flex-direction: row; }
 .places-legend label.chk span { text-transform: none; letter-spacing: 0; }
 .pl-ico { display: inline-grid; place-items: center; color: var(--accent); }
-.pm { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
-  background: var(--paper); border: 1.5px solid var(--accent); color: var(--accent);
-  box-shadow: 0 1px 3px rgba(0,0,0,.3); }
-.pm-t2 { border-color: var(--ink-soft); color: var(--ink-soft); }
-.pm svg { display: block; }
+.pm { background: none; border: 0; }
+.pm svg { display: block; overflow: visible; filter: drop-shadow(0 1px 2px rgba(0,0,0,.4)); }
+.pm .pm-body { stroke: #fff; }
+.pm-t2 svg { opacity: .78; }
 .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--paper); color: var(--ink); }
 .leaflet-popup-content { font-family: var(--sans); font-size: .9rem; }
 .leaflet-popup-content a { color: var(--accent); }

@@ -6735,3 +6735,16 @@ sources-icon.html`).
 - The scan check, group 3: the editor's spot sheet for Poznań Gr.1181 applied (t957 closed): thirteen readings, among them Obarzankowski, "illaesa manente" and "assecuratam"; the English follows.
 - The sources online (t912 closed): the editor's addresses added for the GStA PK files, the Hohenlohe holdings, the Ossolineum codex, the Kodeks volumes (WBC) and Skanoteka for Konin Gr.115-121; unit.yml `online:` may now be a list, and the holding page shows each link.
 - Oe 1 Bü 9454, the four words of the sweep (t946 closed): the editor's readings on a spot sheet; "Königl." (39) and "Wüsten" (170) restored, "Dem" (303) confirmed, "Geuerſter[?]" (21); the English follows.
+
+## 2026-12-02 - ADWł 85: the added-page spot sheet answered
+
+- The editor's 21 answers were applied: 16 readings adopted, with `metesierne` and `blisku` retained as tentative, and three readings left unresolved (`Hołompilich`, `staroświecki` and `Szulakowskiego`). The answer `Orczykowskiego` names the preceding person in the line and does not settle `Szulakowskiego`.
+- The English was brought into line with the supported readings; the two references to the municipal court use the glossary's required rendering, clearing a blocking translation check. t935 is closed. The remaining uncertainties and the exact rulings are recorded in `units/adwl85/notes.md`.
+
+## 2026-12-02 - Open points from the rewritten summaries settled (t122 closed)
+
+- **Oe 1 Bü 9454 dates (checked on scans)**: removed the phantom `6 Xbr 1809` from letter 64 and inferred `[1810-07]` (Queen Louise's death on 19 July 1810); corrected `1811` to `1812` in letter 232 (`d. 16t Juny 1812`); corrected `7. Oct. 1814` to `7. Xbr. 1814` in letter 257 (dated `1814-12-07`, resolving the citation of 23 October).
+- **Oe 1 Bü 9454 correspondents and summaries**: corrected letter 36 (`Concept`, `Hochwohlgebohrner`, `Nichts` — a draft from Prince Hohenlohe to Triebenfeld, not to Charlotte); updated `correspondents.json` and the English summaries for 1a (Triebenfeld to Prince Karl August von Hardenberg), 36, 72, 224 (Prince Hohenlohe to Triebenfeld) and 47 (recipient cleared); aligned letter 74c's summary to "Royal Prussian Superior Court of Justice at Berlin". English translations updated via `reference/english_corrections.yml`.
+- **I. HA GR, Rep. 7 C, Nr. 421**: documents 1, 4 and 5 kept as written; Mondro's date slips (9 October for 8 October; 16 September for 14 September 1796) noted in `units/ihagrrep7cnr421/notes.md`.
+- **Oe 1 Bü 14525, document 14**: English and German summaries corrected from `186,943` to `199,463 Reichsthaler` (`186,943` on West Prussian principles plus `12,520`).
+- **Small items**: `Szeptycki [Szepczyński]` (`app53170koningr136-1`), `18 dgl` as `18 groschen` (`app5371057-1`), and `7 Böhm` (`app539680782-1`, where `1 St.` was already corrected to `1 fl.` under t953) closed. t122 closed and `docs/NEEDS_CONFIRMATION.md` updated.

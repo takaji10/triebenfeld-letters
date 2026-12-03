@@ -20,8 +20,8 @@
  "place": "Kontop",
  "sender": "Bally",
  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
- "line_start": 5443,
- "line_end": 5471,
+ "line_start": 5442,
+ "line_end": 5470,
  "uncertainty_count": 0,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -38,8 +38,8 @@
   {
    "page": 1,
    "page_id": "0134_a",
-   "line_start": 5445,
-   "line_end": 5454,
+   "line_start": 5444,
+   "line_end": 5453,
    "n_lines": 10,
    "diplomatic": "69\nDurchlauchtigſter Fürſt,\nGnädigster Fürst und Herr!\nEuer Hochfürstlichen Durchlaucht werden durch den H.\nH. Lombardini schon erfahren haben, daß ich das Geld\nnicht sogleich in Breslau habe empfangen können und\nnoch ohne die großen Hinderniße der unbeschreiblichen Wege\nund Wetters bin aufgehalten worden. Demohngeachtet\naber von Breslau aus meine Reise so beschleuniget, daß\nden 25ten zu Mittag hier war und Honrichs und Cabanis",
    "transcription": "69\nDurchlauchtigſter Fürſt,\nGnädigster Fürst und Herr!\nEuer Hochfürstlichen Durchlaucht werden durch den H.\nH. Lombardini schon erfahren haben, daß ich das Geld\nnicht sogleich in Breslau habe empfangen können und\nnoch ohne die großen Hinderniße der unbeschreiblichen Wege\nund Wetters bin aufgehalten worden. Demohngeachtet\naber von Breslau aus meine Reise so beschleuniget, daß\nden 25ten zu Mittag hier war und Honrichs und Cabanis",
@@ -68,8 +68,8 @@
   {
    "page": 2,
    "page_id": "0135_a1",
-   "line_start": 5456,
-   "line_end": 5471,
+   "line_start": 5455,
+   "line_end": 5470,
    "n_lines": 16,
    "diplomatic": "noch angetroffen, welche dann auch, nachdem Honrichs\n6000 rt. und die Schenkungs Urkunden in original mit den\nFrohesten Aussichten, noch denselben Tag abgefahren.\nDen Herr K[rieges]. R[ath]. von Triebenfeld befinden sich am rechtl. Arm\nsehr leydend, doch haben Sie mir versprochen, so bald Sie nur\nhier Ihre eigene Geschäften zur beendiget haben würden, sogleich\nauf einigen Wochen nach Schlawentz zu kommen.\nNachdem hierüber aller erhaltenen Gnädigst Aufträgen werden antworte erhalte\nhaben werde ich eylen zurück zu kommen.\nIn tiefsten Unterwerfung ersterben als\nEuer Hochfürstlich Durchlaucht\nunterthänigst treu gehorsamte\nBally\nKontop\nd. 26ten febr.\n1810.",
    "transcription": "noch angetroffen, welche dann auch, nachdem Honrichs\n6000 rt. und die Schenkungs Urkunden in original mit den\nFrohesten Aussichten, noch denselben Tag abgefahren.\nDen Herr K[rieges]. R[ath]. von Triebenfeld befinden sich am rechtl. Arm\nsehr leydend, doch haben Sie mir versprochen, so bald Sie nur\nhier Ihre eigene Geschäften zur beendiget haben würden, sogleich\nauf einigen Wochen nach Schlawentz zu kommen.\nNachdem hierüber aller erhaltenen Gnädigst Aufträgen werden antworte erhalte\nhaben werde ich eylen zurück zu kommen.\nIn tiefsten Unterwerfung ersterben als\nEuer Hochfürstlich Durchlaucht\nunterthänigst treu gehorsamte\nBally\nKontop\nd. 26ten febr.\n1810.",
@@ -103,7 +103,7 @@
    "page": 1,
    "page_id": "0134_a",
    "scan": "Oe_1_Bu_9454_0134_a-L69_01.jpg",
-   "line": 5449,
+   "line": 5448,
    "doc_line": 5
   },
   {
@@ -114,7 +114,7 @@
    "page": 1,
    "page_id": "0134_a",
    "scan": "Oe_1_Bu_9454_0134_a-L69_01.jpg",
-   "line": 5454,
+   "line": 5453,
    "doc_line": 10
   },
   {
@@ -125,7 +125,7 @@
    "page": 1,
    "page_id": "0134_a",
    "scan": "Oe_1_Bu_9454_0134_a-L69_01.jpg",
-   "line": 5454,
+   "line": 5453,
    "doc_line": 10
   },
   {
@@ -136,7 +136,7 @@
    "page": 2,
    "page_id": "0135_a1",
    "scan": "Oe_1_Bu_9454_0135_a1-L69_02.jpg",
-   "line": 5456,
+   "line": 5455,
    "doc_line": 11
   },
   {
@@ -147,7 +147,7 @@
    "page": 2,
    "page_id": "0135_a1",
    "scan": "Oe_1_Bu_9454_0135_a1-L69_02.jpg",
-   "line": 5459,
+   "line": 5458,
    "doc_line": 14
   },
   {
@@ -158,7 +158,7 @@
    "page": 2,
    "page_id": "0135_a1",
    "scan": "Oe_1_Bu_9454_0135_a1-L69_02.jpg",
-   "line": 5468,
+   "line": 5467,
    "doc_line": 23
   }
  ],
@@ -254,7 +254,7 @@
    "page": 1,
    "page_id": "0134_a",
    "scan": "Oe_1_Bu_9454_0134_a-L69_01.jpg",
-   "line": 5450,
+   "line": 5449,
    "doc_line": 6
   },
   {
@@ -265,7 +265,7 @@
    "page": 1,
    "page_id": "0134_a",
    "scan": "Oe_1_Bu_9454_0134_a-L69_01.jpg",
-   "line": 5453,
+   "line": 5452,
    "doc_line": 9
   },
   {
@@ -276,7 +276,7 @@
    "page": 2,
    "page_id": "0135_a1",
    "scan": "Oe_1_Bu_9454_0135_a1-L69_02.jpg",
-   "line": 5469,
+   "line": 5468,
    "doc_line": 24
   }
  ],
