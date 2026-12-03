@@ -53,7 +53,7 @@ ORDER = [
     ("perthees1798", "Cropped to the gazetteer's area (the full sheet stays "
      "the record; the marks are stored in its pixels). No control points yet."),
     ("trabczyn1790", "The parish sketch. No control points yet."),
-    ("messtischblatt1940", "Your four-sheet mosaic is the map of record; no "
+    ("messtischblatt1940", "Your six-sheet mosaic is the map of record; no "
      "control points yet — your marks georeference it."),
     ("slupca1957", ""),
     ("bildplan1944", "The source is open (MISSING_SOURCES). No control "

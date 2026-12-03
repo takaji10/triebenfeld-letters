@@ -545,7 +545,7 @@ maps:
     year: 1940
     kind: topographic
     # Brought in with the bulk batch of 2026-11-06. The map of record is the
-    # editor's mosaic of the four sheets (their word: "Use Mosaic.jpg"); the
+    # editor's mosaic of the sheets (six since 2026-12-03; their word: "Use Mosaic.jpg"); the
     # sheets' years differ (Zagorow 1940, Slawsk and Bialobloty X.1944) - the
     # mosaic is one map of record for the edition. The folder's single
     # sheets are not used by the pipeline. No MapWarper points yet: the
@@ -553,8 +553,8 @@ maps:
     # 2026-12-03: the editor replaced Mosaic.jpg with a new mosaic (33288 x
     # 22044, was 22387 x 21812) and the tiles were cut again; no marks or
     # crops were held in the old image's pixels.
-    title: "Meßtischblatt 3872 Pyzdry, 3873 Zagorow, 3874 Slawsk, 3973 Bialobloty (the mosaic)"
-    title_en: "Topographic map 1:25,000 (Meßtischblatt), sheets 3872 Pyzdry, 3873 Zagorow, 3874 Slawsk, 3973 Bialobloty — the editor's mosaic"
+    title: "Meßtischblatt 3872 Pyzdry, 3873 Zagorow, 3874 Slawsk, 3972 Robakow, 3973 Bialobloty, 3974 Grodziec (the mosaic)"
+    title_en: "Topographic map 1:25,000 (Meßtischblatt), sheets 3872 Pyzdry, 3873 Zagorow, 3874 Slawsk, 3972 Robakow, 3973 Bialobloty, 3974 Grodziec — the editor's mosaic"
     maker: "Reichsamt für Landesaufnahme"
     holder: "Archiwum Państwowe w Poznaniu (APP)"
     reference: "M.top.25-1578 (Zagorow) and the sheets' own signatures"
