@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-28 open: 1 question, 2 decision, 4 task, 13 claude, 8 waiting.
+29 open: 1 question, 2 decision, 4 task, 14 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -258,3 +258,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       line, at http://127.0.0.1:4101/ (Claude has it running).
       Options: Answered on the spot sheet / Leave them as transcribed
       Concerns: [Oe 1 U 199](/sources/oe1u199/)
+
+- [ ] **Check whether the other "Ruthen" (rods) in the documents are square rods** (`t961-rods-or-square-rods`, claude). In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to
+      read "14 □R.": the square sign before the R makes it square rods (Quadratruthen),
+      a measure of area, not rods, a measure of length (the scan check of 2026-12-03).
+      The same slip may stand wherever the documents give an area in Morgen and rods:
+      the transcriptions of 53/71/0/-/57, 53/968/0/-/801, Nr. 3705 (a second place, p.
+      10), Oe 1 Bü 14525 and Oe 1 Bü 14526 name Ruthen or R[ute] 15 times, and the
+      English says "rods" in 25 documents. Claude reads each one on its scan: where a
+      square sign stands, or the figure is part of an area, the transcription and the
+      English become square rods; a true length stays rods. Each change is logged and
+      reported to you by document.
+      Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)

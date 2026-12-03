@@ -484,6 +484,37 @@ items:
     label: Oe 1 U 199
   nc: ''
   audit_note: ''
+- id: t961-rods-or-square-rods
+  group: The holdings (found 2026-12-01)
+  title: 'Check whether the other "Ruthen" (rods) in the documents are square rods'
+  kind: claude
+  text: 'In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to read "14 □R.":
+    the square sign before the R makes it square rods (Quadratruthen), a measure of area, not rods, a measure
+    of length (the scan check of 2026-12-03). The same slip may stand wherever the documents give an area in
+    Morgen and rods: the transcriptions of 53/71/0/-/57, 53/968/0/-/801, Nr. 3705 (a second place, p. 10),
+    Oe 1 Bü 14525 and Oe 1 Bü 14526 name Ruthen or R[ute] 15 times, and the English says "rods" in 25 documents.
+    Claude reads each one on its scan: where a square sign stands, or the figure is part of an area, the
+    transcription and the English become square rods; a true length stays rods. Each change is logged and
+    reported to you by document.'
+  options: []
+  links:
+  - type: unit
+    slug: ihagrrep7cnr3705
+    label: Nr. 3705
+  - type: unit
+    slug: app5371057
+    label: 53/71/0/-/57
+  - type: unit
+    slug: app539680801
+    label: 53/968/0/-/801
+  - type: unit
+    slug: oe1bu14525
+    label: Oe 1 Bü 14525
+  - type: unit
+    slug: oe1bu14526
+    label: Oe 1 Bü 14526
+  nc: ''
+  audit_note: ''
 - id: t950-cemeteries-on-the-maps
   group: The maps (planned 2026-10-23)
   title: Mark the locations of the cemeteries on the various maps

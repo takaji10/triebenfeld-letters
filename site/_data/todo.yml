@@ -547,10 +547,38 @@ groups:
     note: ''
     editor_note: ''
     h: dde0b56b
+  - id: t961-rods-or-square-rods
+    title: Check whether the other "Ruthen" (rods) in the documents are square rods
+    kind: claude
+    text: 'In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to read
+      "14 □R.": the square sign before the R makes it square rods (Quadratruthen), a measure of area,
+      not rods, a measure of length (the scan check of 2026-12-03). The same slip may stand wherever the
+      documents give an area in Morgen and rods: the transcriptions of 53/71/0/-/57, 53/968/0/-/801, Nr.
+      3705 (a second place, p. 10), Oe 1 Bü 14525 and Oe 1 Bü 14526 name Ruthen or R[ute] 15 times, and
+      the English says "rods" in 25 documents. Claude reads each one on its scan: where a square sign
+      stands, or the figure is part of an area, the transcription and the English become square rods;
+      a true length stays rods. Each change is logged and reported to you by document.'
+    points: []
+    options: []
+    links:
+    - label: Nr. 3705
+      href: /sources/ihagrrep7cnr3705/
+    - label: 53/71/0/-/57
+      href: /sources/app5371057/
+    - label: 53/968/0/-/801
+      href: /sources/app539680801/
+    - label: Oe 1 Bü 14525
+      href: /sources/oe1bu14525/
+    - label: Oe 1 Bü 14526
+      href: /sources/oe1bu14526/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 9fbbea4b
 counts:
   question: 1
   decision: 2
   task: 4
-  claude: 13
+  claude: 14
   waiting: 8
-total: 28
+total: 29
