@@ -527,14 +527,14 @@ groups:
     title: 'The scan check, Oe 1 U 199: nine readings in the King''s confirmation of the Hohenlohe entail
       that the scans do not settle'
     kind: question
-    text: 'Oe 1 U 199 is Friedrich Wilhelm III''s charter of 19 December 1805 confirming the family entail
+    text: Oe 1 U 199 is Friedrich Wilhelm III's charter of 19 December 1805 confirming the family entail
       of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, the deed that bound Zagórów, Trąbczyn and the
       other South Prussian estates to one heir. Its transcription was read word by word against the scans
       on 2026-12-03 (two Sonnet readers per page and Claude; docs/SCAN_CHECK_PLAN.md) and corrected in
       21 places where the page is plain. Nine places the page does not settle, among them a place name
       (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and four words that change
-      a sentence. Each is on a spot sheet with a picture of the line: python pipeline/review/queries.py
-      --unit oe1u199 --sheet scan_check_u199.csv (Claude serves it), at http://127.0.0.1:4101/.'
+      a sentence. Each is on a spot sheet with a picture of the line, at http://127.0.0.1:4101/ (Claude
+      has it running).
     points: []
     options:
     - Answered on the spot sheet
@@ -545,7 +545,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: '18030045'
+    h: dde0b56b
 counts:
   question: 1
   decision: 2

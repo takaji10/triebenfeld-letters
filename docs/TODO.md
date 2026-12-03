@@ -255,7 +255,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       where the page is plain. Nine places the page does not settle, among them a place
       name (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and
       four words that change a sentence. Each is on a spot sheet with a picture of the
-      line: python pipeline/review/queries.py --unit oe1u199 --sheet scan_check_u199.csv
-      (Claude serves it), at http://127.0.0.1:4101/.
+      line, at http://127.0.0.1:4101/ (Claude has it running).
       Options: Answered on the spot sheet / Leave them as transcribed
       Concerns: [Oe 1 U 199](/sources/oe1u199/)

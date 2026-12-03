@@ -37,6 +37,11 @@ files it points to.
   never filled in. A sub-agent's file is checked for this before use. Work
   that reads images or sources goes one document at a time, not in large
   batches (WORKING_NOTES, "Never fill in from context").
+- **Claude serves the spot sheets** (the editor, 2026-12-03: "Stop asking me to
+  make my own spot sheets with python commands. That's your job."). Claude
+  starts the sheet's server itself (in the background) and gives the editor
+  only the address to open; no command for the editor to run, in a report or
+  in a to-do item.
 - **Sub-agents first** (the editor, 2026-11-22): every step is first offered
   to a script, then to a Sonnet sub-agent (Haiku for purely mechanical work
   with a machine check), to save the main session's tokens, never at the
