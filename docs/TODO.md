@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-29 open: 1 question, 2 decision, 4 task, 14 claude, 8 waiting.
+28 open: 1 question, 2 decision, 4 task, 13 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -255,19 +255,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       where the page is plain. Nine places the page does not settle, among them a place
       name (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and
       four words that change a sentence. Each is on a spot sheet with a picture of the
-      line: python pipeline/review/queries.py --unit oe1u199 --sheet
-      scan_check_u199.csv, then open http://127.0.0.1:4111/.
+      line: python pipeline/review/queries.py --unit oe1u199 --sheet scan_check_u199.csv
+      (Claude serves it), at http://127.0.0.1:4101/.
       Options: Answered on the spot sheet / Leave them as transcribed
       Concerns: [Oe 1 U 199](/sources/oe1u199/)
-
-- [ ] **Years before 1500 shown with a thousands comma ("in the year 1,399") in the Ląd copy-book and in summaries** (`t960-years-grouped-as-sums`, claude). The rule that writes sums with a thousands comma (pipeline/numerals.py, at your word of
-      2026-10-03) treats a four-digit number as a year only from 1500 on, except in the
-      Kodeks Dyplomatyczny. So the published English of the Ląd copy-book (APP
-      53/1455/0/2/21) reads "in the year 1,399", "1,461", "1,447" and "1,362", and every
-      run of english_forms.py --apply would write "1,173" and "1,399" into the
-      summaries, which happened on 2026-12-03 and was undone. Claude's proposal: give
-      the copy-book the same year floor as the Kodeks, and pass each summary's document
-      to the rule, so a year stays a year; then rebuild and check that only those
-      numbers change.
-      Options: Fix it as proposed / Something else
-      Concerns: [53/1455/0/2/21](/sources/app5314550221/), [Kodeks Dyplomatyczny Wielkopolski](/sources/kdw/)

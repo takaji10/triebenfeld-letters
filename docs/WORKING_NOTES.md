@@ -6217,9 +6217,11 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   before the day's work, and not touched: `literature_index.py --check` (unruled Polish forms of Łukom,
   Rogal, Zagórów and others), `glossary_candidates.py --check` (Hg., mpp., md., mund. from the registry marks
   of 2026-12-02), and `verify_site.py` on a link inside `genealogy/node_modules/` (a local folder).
-- **`english_forms.py --apply` groups years before 1500 as sums** (found 2026-12-03, to-do t960): it rewrites
+- **`english_forms.py --apply` grouped years before 1500 as sums** (found 2026-12-03, to-do t960): it rewrites
   `site/_data/summaries.yml` without the document id, so every year under 1500 becomes "1,399", "1,173" (and
   an article number "1302" becomes "1,302"); and the Ląd copy-book (app5314550221) is not in
   `numerals.YEARS_FROM`, so its published English already reads "in the year 1,399", "1,461", "1,447",
   "1,362". After any `--apply`, run `git diff site/_data/summaries.yml` and restore it if only digit groups
-  changed, until t960 is done.
+  changed. Fixed the same day (t960): numerals.py reads the context of a year before 1500, and
+  english_forms.py passes each summary its document; a change to numerals.py is checked by running the old
+  and the new rule over every English page, summary and corpus line and reading every difference.

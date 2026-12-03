@@ -534,7 +534,7 @@ groups:
       21 places where the page is plain. Nine places the page does not settle, among them a place name
       (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and four words that change
       a sentence. Each is on a spot sheet with a picture of the line: python pipeline/review/queries.py
-      --unit oe1u199 --sheet scan_check_u199.csv, then open http://127.0.0.1:4111/.'
+      --unit oe1u199 --sheet scan_check_u199.csv (Claude serves it), at http://127.0.0.1:4101/.'
     points: []
     options:
     - Answered on the spot sheet
@@ -545,35 +545,11 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 457bf2f1
-  - id: t960-years-grouped-as-sums
-    title: Years before 1500 shown with a thousands comma ("in the year 1,399") in the Ląd copy-book and
-      in summaries
-    kind: claude
-    text: 'The rule that writes sums with a thousands comma (pipeline/numerals.py, at your word of 2026-10-03)
-      treats a four-digit number as a year only from 1500 on, except in the Kodeks Dyplomatyczny. So the
-      published English of the Ląd copy-book (APP 53/1455/0/2/21) reads "in the year 1,399", "1,461",
-      "1,447" and "1,362", and every run of english_forms.py --apply would write "1,173" and "1,399" into
-      the summaries, which happened on 2026-12-03 and was undone. Claude''s proposal: give the copy-book
-      the same year floor as the Kodeks, and pass each summary''s document to the rule, so a year stays
-      a year; then rebuild and check that only those numbers change.'
-    points: []
-    options:
-    - Fix it as proposed
-    - Something else
-    links:
-    - label: 53/1455/0/2/21
-      href: /sources/app5314550221/
-    - label: Kodeks Dyplomatyczny Wielkopolski
-      href: /sources/kdw/
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: aaa816ba
+    h: '18030045'
 counts:
   question: 1
   decision: 2
   task: 4
-  claude: 14
+  claude: 13
   waiting: 8
-total: 29
+total: 28

@@ -150,7 +150,8 @@ def main():
     raw = open(sp, encoding='utf-8').read()
     s = yaml.safe_load(raw) or {}
     sc = collections.Counter()
-    new = {k: apply(v, sc) if isinstance(v, str) else v for k, v in s.items()}
+    # each summary with its document, so the rule knows the holding's years (t960)
+    new = {k: apply(v, sc, k) if isinstance(v, str) else v for k, v in s.items()}
     if sum(sc.values()) and a.apply:
         # exactly as summarise.py writes it, header included
         head = ''.join(l for l in raw.splitlines(True)[:20] if l.startswith('#'))
