@@ -8,3 +8,23 @@ changes:
   what: 'Document 1, page 0018_a: the date moved from between the closing''s salutation and the rest of the closing to after the signature (the editor, 2026-11-23: the date goes after the signature). No word changed.'
   was: Ew. Königl. Majestaet / Breslau / den 18 Septbr. / 1805. / allerunterthänigst treu gehorsamster / v. Triebenfeld / als General Bevollmächtigter
   now: Ew. Königl. Majestaet / allerunterthänigst treu gehorsamster / v. Triebenfeld / als General Bevollmächtigter / Breslau / den 18 Septbr. / 1805.
+- importance: fact
+  new: '2026-12-03'
+  what: "Page 0003_a2 (the Chamber's execution): the second sum is 11 Reichsthaler, not 17, and the first abbreviation is gg. (Groschen) as after 21. Read on the scan (December 2026)."
+  was: '431 rt; 17. gl. 11. pf. und 17 rt. 21. gg.'
+  now: '431 rt; 17. gg. 11. pf. und 11 rt. 21. gg.'
+- importance: significant
+  new: '2026-12-03'
+  what: "Page 0014: the lessees' title can never be entered in the mortgage book while their contract is void (nie, read as nur); page 0002 (the opening): the damage is done to the Prince (mir, read as nur)."
+  was: 'weil sein Contract nichtig bleibt, nur be¬[richtiget] ... welcher nur durch die bisherige Weigerung'
+  now: 'weil sein Contract nichtig bleibt, nie be¬[richtiget] ... welcher mir durch die bisherige Weigerung'
+- importance: fact
+  new: '2026-12-03'
+  what: "Page 0002_a: the receiving office's marks added at the editor's ruling of 2026-12-02: the date of receipt (26 September 1805), a word under the stamp, the 10 beside the address, the registry marks at the foot; what is not plain is [...]."
+  was: '(none)'
+  now: 'd. 26. Sept[?] 1805 / antenen[?] / 10 / [...]geschrieben[?] / [...] eingegeben den 28[?] / [...] 3719. Anl: von A. bis H. / II / 708.'
+- importance: wording
+  new: '2026-12-03'
+  what: "The rest of the petition read on the scans (December 2026): the area 14 square rods (□R., not R[ute].), single words and the raised -ten of three dates; the full list is in transcription_decisions.csv."
+  was: 'rthtr; / rthll: / ei¬ / zugefügen / eignen / angeseßen / Gründ¬ / hätte / an Tage / Schon aber ... erwehnt / nun¬ / chen / wurde / de / Revencie / h halte'
+  now: 'rthlr: / rthlr: / ein¬ / zuzufügen / eigenen / angesehen / Grün¬ / hätten / zu Tage / Schon oben ... erwähnt / nim¬ / gehen / würde / da / Revenue / ich halte'

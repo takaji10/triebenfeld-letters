@@ -27,7 +27,7 @@ Letters of Triebenfeld to Hohenlohe-Ingelfingen from the same years: <a href="{{
 
 ### Transcription
 
-The text was transcribed from the scans by an AI system and supplied by the editor. Claude proposed corrections to the transcription. A word was changed only where an independent witness supported the change, such as a second copy of the text, the same word written clearly elsewhere or a fixed formula. Words that remain doubtful were left as transcribed.
+The text was transcribed from the scans by an AI system and supplied by the editor. Claude proposed corrections to the transcription. A word was changed only where an independent witness supported the change, such as a second copy of the text, the same word written clearly elsewhere or a fixed formula. Words that remain doubtful were left as transcribed. In December 2026 Claude and two AI readers compared the whole transcription word by word with the scans and corrected it where the page is plain.
 
 ### Translation and summaries
 

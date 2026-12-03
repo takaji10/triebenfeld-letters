@@ -6225,3 +6225,12 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   changed. Fixed the same day (t960): numerals.py reads the context of a year before 1500, and
   english_forms.py passes each summary its document; a change to numerals.py is checked by running the old
   and the new rule over every English page, summary and corpus line and reading every difference.
+- **Nr. 3705, the scan check of a two-page opening** (2026-12-03). (1) Its bands are 2000 by 350 pixels
+  across two leaves, too small to settle at band scale: crop the half-band (the leaf) and read it at full
+  size; a stack of four half-bands in one image settles several places at once. (2) A blind reader that
+  misreads a passage misreads it throughout (p. 13: "geringste" for "zweyte" twice, a garbled sentence); when
+  one of its readings is refuted on the page, distrust its others nearby. (3) **The English of an added mark
+  must survive the comma rule**: the appended marks ("... 3719. Encl. A to H.") were appended twice, because
+  the rule turned 3719 into 3,719 and the correction no longer found its own replacement. numerals.py now
+  keeps a registry number before "Anl:" or "Encl." ungrouped. After adding an appending correction, run
+  `english_forms.py --apply` twice: the second run must change nothing.

@@ -65,7 +65,8 @@ _NUM = re.compile(r'(?<![\d.,/])(\d{4,})(?![\d/]|[.,]\d)')
 # "c. alt. 1094.") or before the looped B. ("5021. B. 2786."): four digits, case as written
 # (the scan check of 2026-12-02, Nr. 12765 and Nr. 3709).
 _REG_PREFIX = re.compile(r'(?:(?<![A-Za-z])(?:C|N|Ad)\.?|\balt\.)\s*$')
-_REG_B_AFTER = re.compile(r'\.\s+B\.')
+# ... or before "Anl:" (Anlagen, the enclosures: "3719. Anl: von A. bis H.", Nr. 3705, 2026-12-03)
+_REG_B_AFTER = re.compile(r'\.\s+(?:B\.|Anl[.:]|Encl\.)')
 
 
 # A year before 1500 outside the medieval holdings (t960, 2026-12-03: the Ląd

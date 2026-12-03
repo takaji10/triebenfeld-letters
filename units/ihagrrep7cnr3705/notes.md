@@ -93,3 +93,28 @@ An AI model (Claude) proposed corrections to the transcription. A word was chang
 ### Summary and translation
 
 The model read the document whole and wrote a German summary. A second, separate run of the model checked the summary against the text. It removed the lessees' first names, which are known from another holding and not from this petition. The English summary is a translation of the checked German one. The model also translated the document. Three corrections it proposed during translation rested on sense alone and were not applied.
+
+## The scan check (2026-12-03)
+
+The whole petition read word by word against the scans (docs/SCAN_CHECK_PLAN.md, group 4), one holding at
+a time: five pairs of Sonnet readers (a led reader with the transcription, a blind reader with only the
+images), at most four pages each, one pair at a time, every band opened (tool-use counts checked); Claude
+settled every difference on enlarged crops of the bands. The readings of 2026-12-02 (written after a
+usage-limit break) and the script built on them were not used.
+
+- 23 corrections, each logged in transcription_decisions.csv. The ones that change the sense: "welcher
+  **mir** durch die bisherige Weigerung" (p. 2, not "nur"); "nie be¬[richtiget]" (p. 14, not "nur": the
+  lessees' title can never be entered); the Chamber's execution "17. gg. 11. pf. und **11** rt." (p. 3, a
+  figure); "14. □R." (square rods, not "R[ute]."); "Schon oben habe ich erwähnt" (p. 11). The English follows
+  in seven places (reference/english_corrections.yml).
+- **The receiving office's marks on the first page** added as an office-notes block (office_notes.yml), at
+  the editor's ruling of 2026-12-02: "d. 26. Sept[?] 1805", "antenen[?]" under the stamp, "10", and at the
+  foot "[...]geschrieben[?]", "[...] eingegeben den 28[?]", "[...] 3719. Anl: von A. bis H.", "II", "708.".
+  The prefix before 3719 and the first words of the foot lines are not plain and are not guessed.
+  pipeline/numerals.py keeps a registry number before "Anl:" (or "Encl." in the English) ungrouped.
+- "Mag¬ / deburgl." joined by hand in linebreak_decisions.csv (it was split before the check too).
+- **Noted, not filled in**: on p. 7 (leaf 0008_a) a vertical stroke follows "im gesetzlichen Sinne", as if a
+  word were to be inserted; no inserted word is visible on the opening.
+- Kept as transcribed: one reader's readings the page does not show (among them the blind reader's
+  "geringste" for "zweyte" twice on p. 13, in a passage it misread throughout); "ggl." on p. 12, its last
+  letter not plain; the ą of "Trąbczyn", written with a descender.

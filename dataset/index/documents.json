@@ -18971,7 +18971,7 @@
   "sender": "von Triebenfeld",
   "recipient": "Friedrich Wilhelm III, King of Prussia",
   "n_pages": 17,
-  "n_lines": 666,
+  "n_lines": 674,
   "scans": [
    {
     "page": 1,
@@ -19059,8 +19059,8 @@
     "image": "I_HA_Rep_7_C_Nr_3705_0018_a-L1_17.jpg"
    }
   ],
-  "uncertainty_count": 0,
-  "has_damage": false,
+  "uncertainty_count": 7,
+  "has_damage": true,
   "rough_transcription": false,
   "mentions": 9,
   "places_named": 7,

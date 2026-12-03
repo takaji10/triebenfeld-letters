@@ -1,0 +1,12 @@
+# Text the receiving office wrote on someone else's letter: received marks,
+# journal numbers, paraphs (format: units/ihagrrep7cnr3709/office_notes.yml).
+# Each block stands at the end of its document's part of the page (editor,
+# 2026-10-01), wherever it is written on the sheet. Added by the scan check of
+# 2026-12-03 at the editor's ruling of 2026-12-02 (add the marks where they stand):
+# the date of receipt at the head, a word under the stamp, the 10 beside the
+# address, and the registry marks at the foot; what is not plain is [...].
+blocks:
+- letter: '1'
+  page: 0002_a
+  first: 'd. 26. Sept[?] 1805'
+  lines: 8

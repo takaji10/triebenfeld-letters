@@ -945,3 +945,13 @@ corrections:
 - {pad: oe1u199-001, page: 8, find: "the most solid Revencirch funds", replace: "the most solid revenue funds", why: "die solidesten Revenuen fonds: Revenuen in Latin script (scan check, 2026-12-03)"}
 - {pad: oe1u199-001, page: 9, find: "1. The estates of Sławięcice", replace: "I. The estates of Sławięcice", why: "I. Die Güter: the Roman numeral, as II.-IV. (scan check, 2026-12-03)"}
 - {pad: oe1u199-001, page: 10, find: "the 200,000 fr [illegible] has", replace: "the 200,000 florins has", why: "der 200,000 fl: the florins abbreviation (scan check, 2026-12-03)"}
+
+# I. HA GR, Rep. 7 C, Nr. 3705, the scan check of 2026-12-03 (Claude and two readers): the English follows the German.
+- {pad: ihagrrep7cnr3705-001, page: 1, find: "to lay a petition before Your Most High Self, of", replace: "to lay a petition before Your Most High Self, of\n\n26 Sept[?] 1805. antenen[?]\n\n10\n\n[...]geschrieben[?] [...] submitted on the 28th[?] [...] 3719. Encl. A to H. II 708.", why: "the receiving office's marks added at the editor's ruling of 2026-12-02 (scan check, 2026-12-03); Anl: = Anlagen, enclosures"}
+- {pad: ihagrrep7cnr3705-001, page: 2, find: "which is being inflicted merely by the hitherto refusal", replace: "which is being inflicted on me by the hitherto refusal", why: "welcher mir durch die bisherige Weigerung ... zugefügt wird: mir, not nur (scan check, 2026-12-03)"}
+- {pad: ihagrrep7cnr3705-001, page: 2, find: "2,000. rthtr;", replace: "2,000. Rthl.;", why: "rthlr: (scan check, 2026-12-03)"}
+- {pad: ihagrrep7cnr3705-001, page: 3, find: "with 10,000 rthll:,", replace: "with 10,000 Rthl.,", why: "rthlr: (scan check, 2026-12-03)"}
+- {pad: ihagrrep7cnr3705-001, page: 3, find: "3,338. Morgen 14. rods Magdeburg", replace: "3,338. Morgen 14. square rods Magdeburg", why: "14. □R.: square rods (scan check, 2026-12-03)"}
+- {pad: ihagrrep7cnr3705-001, page: 3, find: "11. Pfennig and 17 Rthl. 21. Groschen", replace: "11. Pfennig and 11 Rthl. 21. Groschen", why: "und 11 rt. 21. gg.: the second sum is 11 (scan check, 2026-12-03)"}
+- {pad: ihagrrep7cnr3705-001, page: 11, find: "But I have already mentioned that", replace: "I have already mentioned above that", why: "Schon oben habe ich erwähnt (scan check, 2026-12-03)"}
+- {pad: ihagrrep7cnr3705-001, page: 14, find: "because his contract remains void, can only be so entered", replace: "because his contract remains void, can never be so entered", why: "nie berichtiget werden kann: nie, not nur (scan check, 2026-12-03)"}

@@ -81,6 +81,7 @@ join its document's block in `office_notes.yml`, a draft's marks stand with the 
 
 | Poznań Gr.1181 | 2026-12-02, on the Latin audit's strips and readings (Claude) | 97 corrections; 16 questions (t957) | 2026-12-02 |
 | Oe 1 U 199 | 2026-12-03, Claude and four pairs of readers (four pages each, one pair at a time) | 21 corrections, a line joined, 14 catchwords; 9 questions (t959) | 2026-12-03 |
+| Nr. 3705 | 2026-12-03, Claude and five pairs of readers | 23 corrections, the office marks of p. 1 added; no question | 2026-12-03 |
 
 Group 3 used the Latin audit's work of 2026-11-27 (its strips, two readers per place, the comparison
 `review/latin_audit/app5320pozgr1181/compare.tsv`) rather than new readers: the audit had taken only its
@@ -108,3 +109,8 @@ reader, starting with Oe 1 U 199. Each holding is settled and committed before t
 `apply_u199.py`, `sheet_u199.py`). Each reader's tool-use count was checked against its bands before its
 file was used. The sheet: `review/oe1u199/scan_check_u199.csv`, served by `python pipeline/review/queries.py
 --unit oe1u199 --sheet scan_check_u199.csv`. Next: Nr. 3705, then 53/71/0/-/57 and Nr. 3570, each the same way.
+
+**Group 4, Nr. 3705 (2026-12-03).** The same way (`scratch/scan_check/g4/n3705/`: briefs, `settled.tsv`,
+`apply_n3705.py`). The pages are two-page openings cut into six bands each, too small to settle at band
+scale: Claude settled each difference on a half-band crop. Every difference was settled on the page or kept
+as transcribed, so this holding has no spot sheet. Next: 53/71/0/-/57, then Nr. 3570.
