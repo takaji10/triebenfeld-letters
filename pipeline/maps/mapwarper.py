@@ -83,6 +83,8 @@ def main():
             "mapwarper_fit": fit if image != m.get("original") else None,
             "width": m["width"], "height": m["height"],
             "gcps": new + kept}
+    if old and old.get("exclude_marks"):
+        data["exclude_marks"] = old["exclude_marks"]
     if old and old.get("fit"):
         data["fit"] = old["fit"]
     dump_yaml(path, data, HEADER)

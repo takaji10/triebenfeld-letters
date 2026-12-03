@@ -5812,6 +5812,7 @@ things learned while measuring it:
   published map; its row says "published" and counts the marks, and it warns
   of a tiled map missing from its `ORDER`. After an import, rebuild the sheet's
   page (`label_page.py <map>`) so it opens with the marks just brought in.
+- **A mark kept out of the fit** (the editor, t958, Richter 1843 label 038): `exclude_marks:` in the map's `georef.yml`, not a flag in `labels.yml`, which every import rewrites from the editor's saved file. `mapwarper.py` rebuilds georef.yml from scratch, so it had to be taught to carry the list over; any new key there needs the same.
 - **The forms typed stand** (t927's standing rule): the contact sheet is still
   read, but only links and crops that miss the lettering go to the editor, not
   spellings.

@@ -44,8 +44,8 @@ ORDER = [
      "points yet: your marks georeference it."),
     ("richter1843", "The composite carries both sheets (Kol. I, Sek. II and "
      "III); your points from the two trimmed PNGs were carried in through "
-     "pixel fits. Hol. Michalinowo (label 038) sits 2.4 km off the fit "
-     "(to-do t958)."),
+     "pixel fits. Label 038 (Hol. Michalinowo) is kept out of the fit "
+     "at your word (t958)."),
     ("blaeu1665", "Dated ca. 1664 per your reference; the short form keeps "
      "'Blaeu 1665' (the gazetteer's citation). No control points yet."),
     ("vonpfau1770", "The full sheet is the map of record (your _crop.jpg is "

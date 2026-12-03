@@ -6755,3 +6755,4 @@ sources-icon.html`).
 - Gilly 1802's synthetic control points of 2026-11-06 found to lie in a mirrored frame (the published warp stood about 170 km west); taken off, the map now georeferenced by the editor's 23 marks alone (RMS 347 m).
 - The labelling list (`review/maps/index.html`) lists every map again, the published ones marked, at the editor's word; every sheet's labelling page rebuilt with its current marks.
 - Messtischblatt 1940: the editor's new six-sheet mosaic (3872, 3873, 3874, 3972, 3973, 3974) is the map of record, the tiles cut again.
+- Richter 1843 (t958 closed): label 150 stands as Szetlew; label 038, the second Hol. Michalinowo, kept out of the fit at the editor's word (`exclude_marks` in georef.yml, read by georef.py, kept by mapwarper.py); RMS 623 m to 526 m.

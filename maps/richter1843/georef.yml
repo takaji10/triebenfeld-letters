@@ -12,6 +12,8 @@ mapwarper_fit:
 - 855.3863100501173
 width: 13894
 height: 19915
+exclude_marks:
+- richter1843-038
 gcps:
 - id: mw759841
   x: 12163.34
@@ -128,59 +130,58 @@ gcps:
 fit:
   transformation: polynomial
   order: 1
-  n: 52
-  rms_m: 623.11
-  inverse_rms_px: 115.1
+  n: 51
+  rms_m: 526.44
+  inverse_rms_px: 97.4
   residuals_m:
-    mw759841: 533.19
-    mw759842: 570.11
-    mw759844: 223.76
-    mw759845: 127.89
-    mw759846: 325.44
-    mw759847: 498.21
-    mw759848: 911.56
-    mw759850: 273.7
-    mw759854: 533.59
-    mw759862: 180.69
-    mw2759855: 746.13
-    mw2759856: 461.61
-    mw2759857: 111.92
-    mw2759858: 299.25
-    mw2759860: 705.07
-    mw2759861: 355.69
-    mk-richter1843-008: 359.14
-    mk-richter1843-010: 855.46
-    mk-richter1843-014: 583.65
-    mk-richter1843-024: 532.24
-    mk-richter1843-032: 163.85
-    mk-richter1843-036: 464.54
-    mk-richter1843-038: 2432.54
-    mk-richter1843-040: 374.86
-    mk-richter1843-042: 340.55
-    mk-richter1843-057: 345.53
-    mk-richter1843-063: 267.68
-    mk-richter1843-066: 577.38
-    mk-richter1843-069: 106.75
-    mk-richter1843-072: 525.27
-    mk-richter1843-075: 348.37
-    mk-richter1843-078: 95.03
-    mk-richter1843-081: 757.78
-    mk-richter1843-084: 614.36
-    mk-richter1843-092: 450.31
-    mk-richter1843-098: 523.91
-    mk-richter1843-104: 854.57
-    mk-richter1843-112: 955.08
-    mk-richter1843-115: 398.57
-    mk-richter1843-118: 182.82
-    mk-richter1843-121: 199.64
-    mk-richter1843-124: 314.1
-    mk-richter1843-127: 187.34
-    mk-richter1843-130: 207.89
-    mk-richter1843-133: 242.44
-    mk-richter1843-136: 395.66
-    mk-richter1843-139: 256.77
-    mk-richter1843-145: 313.88
-    mk-richter1843-148: 726.38
-    mk-richter1843-152: 1196.54
-    mk-richter1843-155: 1228.1
-    mk-richter1843-158: 520.14
+    mw759841: 563.86
+    mw759842: 583.45
+    mw759844: 210.29
+    mw759845: 104.62
+    mw759846: 267.41
+    mw759847: 431.96
+    mw759848: 928.97
+    mw759850: 270.91
+    mw759854: 534.4
+    mw759862: 225.89
+    mw2759855: 824.07
+    mw2759856: 413.14
+    mw2759857: 124.49
+    mw2759858: 232.15
+    mw2759860: 647.22
+    mw2759861: 298.23
+    mk-richter1843-008: 410.74
+    mk-richter1843-010: 845.38
+    mk-richter1843-014: 548.46
+    mk-richter1843-024: 541.26
+    mk-richter1843-032: 197.12
+    mk-richter1843-036: 425.78
+    mk-richter1843-040: 421.39
+    mk-richter1843-042: 292.05
+    mk-richter1843-057: 393.08
+    mk-richter1843-063: 315.16
+    mk-richter1843-066: 558.63
+    mk-richter1843-069: 146.97
+    mk-richter1843-072: 546.65
+    mk-richter1843-075: 381.53
+    mk-richter1843-078: 122.94
+    mk-richter1843-081: 775.77
+    mk-richter1843-084: 604.05
+    mk-richter1843-092: 502.61
+    mk-richter1843-098: 466.54
+    mk-richter1843-104: 793.87
+    mk-richter1843-112: 910.39
+    mk-richter1843-115: 348.67
+    mk-richter1843-118: 203.43
+    mk-richter1843-121: 199.31
+    mk-richter1843-124: 266.17
+    mk-richter1843-127: 154.86
+    mk-richter1843-130: 190.96
+    mk-richter1843-133: 196.75
+    mk-richter1843-136: 343.2
+    mk-richter1843-139: 211.01
+    mk-richter1843-145: 285.48
+    mk-richter1843-148: 742.17
+    mk-richter1843-152: 1194.43
+    mk-richter1843-155: 1285.35
+    mk-richter1843-158: 559.9

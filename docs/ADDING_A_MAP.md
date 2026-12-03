@@ -106,7 +106,7 @@ one (or where the environment variable `TRIEBENFELD_MAPS` points).
 7. **The fit again.** `python pipeline/maps/georef.py <map>`: the marks of
    places that have coordinates join the control points, and every marked
    place gets a position (`maps/<map>/positions.yml`). A point flagged as a
-   misfit is a question for the editor, not a correction. A map not on
+   misfit is a question for the editor, not a correction. When the editor rules that a mark is not to align the map, its label id goes in georef.yml's `exclude_marks:` list (georef.py skips it, mapwarper.py keeps the list; Richter 1843, label 038). A map not on
    MapWarper has no georef.yml yet: create it empty (the header comment,
    `gcps: []`) and the marks fit alone — the mk-* rows are the only control
    points (mapadrogi1890, 2026-11-06). That needs the marked places'

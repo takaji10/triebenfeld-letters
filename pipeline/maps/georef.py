@@ -4,7 +4,10 @@
 
 Control points: maps/<key>/georef.yml's gcps, plus every label of
 maps/<key>/labels.yml with a `point` whose gazetteer place is `surveyed`
-(lat/lon).  Writes the `fit:` block of georef.yml, maps/<key>/positions.yml
+(lat/lon), except the labels named in georef.yml's `exclude_marks:` (the
+editor's word that a mark is not to align the map; the label keeps its
+position from the fit, and the list survives a re-import of the labels and a
+re-fetch from MapWarper).  Writes the `fit:` block of georef.yml, maps/<key>/positions.yml
 (when there are labels) and MAPS_REPO/<key>/georef.json.
 """
 import argparse
@@ -63,8 +66,14 @@ def main():
     if lpath.is_file():
         labels = (read_yaml(lpath) or {}).get("labels", []) or []
         gaz = load_gazetteer()
+        excluded = set(geo.get("exclude_marks") or [])
+        unknown = excluded - {lb["id"] for lb in labels}
+        if unknown:
+            die(f"exclude_marks names labels not in labels.yml: {', '.join(sorted(unknown))}")
         for lb in labels:
             if not lb.get("point") or not lb.get("place"):
+                continue
+            if lb["id"] in excluded:
                 continue
             loc = (gaz.get(lb["place"]) or {}).get("location") or {}
             # a settlement of scattered farms has no centre a map's mark could match
