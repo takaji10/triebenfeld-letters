@@ -89,3 +89,13 @@ app5320pozgr1181 --sheet scan_check_g3.csv`; a `context` column shows the words 
 this holding's lines are whole paragraphs.
 
 The editor answered the group 3 sheet the same day (t957 closed): thirteen readings applied, three left.
+
+**Group 4, begun 2026-12-02 and set aside 2026-12-03 (nothing applied, nothing committed).** The bands
+were cut (`scratch/scan_check/g4/bands/`, 293 images) and a led and a blind reader started on all four
+holdings at 13:07. By 13:09 they had written only a few pages: Nr. 3705 pp. 1-6 and U 199 pp. 5-7. The work
+then stopped, it seems on the usage limit. Every other reader file is dated 16:21-16:26, after the resume.
+The U 199 pages came about one every eight seconds, though each needs three or four bands opened one at a
+time. Their "bands-not-opened: none" cannot be trusted. Under the editor's rule of 2026-12-03 ("NEVER
+make ANYTHING up", CLAUDE.md), **none of group 4's reader files is used**, and `apply_3705.py` (ten edits
+resting on them) is not run. Group 4 is read again, one holding at a time and at most four pages per
+reader, starting with Oe 1 U 199. Each holding is settled and committed before the next begins.
