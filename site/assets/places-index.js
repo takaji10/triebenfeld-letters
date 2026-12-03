@@ -221,8 +221,11 @@
     if (!list.length) return;
     map.fitBounds(list.map(function (p) { return [p.lat, p.lon]; }), { padding: [30, 30], maxZoom: 14 });
   }
+  /* the default view (the editor, 2026-12-03): the Trąbczyn/Zagórów area with Pyzdry
+     (west) and Słupca (north) inside it; the rest of the first list is a pan away */
+  var AREA = [[52.06, 17.64], [52.32, 18.06]];
   function fitArea() {
-    fitTo(D.filter(function (p) { return p.tier === 'tier1' && p.lat !== null && !p.approx; }));
+    map.fitBounds(AREA, { padding: [10, 10] });
   }
   function fitVisible() {
     var origin = nearSel.value ? bySlug[nearSel.value] : null;
