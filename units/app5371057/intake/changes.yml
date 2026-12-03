@@ -1,0 +1,25 @@
+# What changed in the transcription, for the page of changes
+# (pipeline/review/changes_page.py). importance: significant | fact | wording.
+
+unit: "A court record of 1806 by which Triebenfeld, for Prince Hohenlohe-Ingelfingen, let a parcel of the Trąbczyn forest to the settler Christoph Erbet in hereditary lease, with the papers of 1806 and 1811 that followed it."
+changes:
+- importance: fact
+  new: '2026-12-03'
+  what: "Page 5, § VI: the dues the lessee takes on are the royal and the ecclesiastical ones (a garbled line read on the scan)."
+  was: 'treffenden gesonnen / ten pänglichen und andern / gleitlichen Abgaben'
+  now: 'treffenden gesamm- / ten königlichen und andern / geistlichen Abgaben'
+- importance: fact
+  new: '2026-12-03'
+  what: "Page 14, the statement of costs of 1811: row 7's expenses are 2 groschen and the fee column totals 5 Tal. 16 groschen, as the page's totals require (9 Tal. 18)."
+  was: '12. / = 5 Tal. 6 dgl.'
+  now: '2. / = 5 Tal. 16 dgl.'
+- importance: fact
+  new: '2026-12-03'
+  what: "Pages 20 and 21: the patrimonial court's fees, written in the margin beside its papers Nro 1730-1733 of 23 May 1806, added at the editor's ruling of 2026-12-02; page 12: 'exped' under the court's signature."
+  was: '(none)'
+  now: 'Taxe 1 rt[?] 8 gg Stempel 1 — 10 gg Mund. — 6. / Taxe 1 rt[?] 8 gg Stempel — 6. Mund. — 6. / Taxe 8 gg Stempel 6. Mund. 2. pro ins: 2. / Taxe 8 gg Stempel 6. Mund. 2. / exped'
+- importance: wording
+  new: '2026-12-03'
+  what: "The rest of the file read on the scans (December 2026), the power of attorney also against Breyer's copy of it (53/968/0/-/801, doc. 1); the full list is in transcription_decisions.csv. Not changed: whether the lease was of one Hufe or nine, which is put to the editor."
+  was: 'Magdeburgischen zu / Einkaufs Geld, bereits / erhalt Erbpachter / auf eigene / erhält [p?] In / da / herrschaft / aus den Kruge zu / standen / Erbe[r]t / im meinem / tere ... seyen / am angemeßen zufinden / Krieges / a. u. [d?]. / bey F [z?] / mut: mit'
+  now: 'Magdeburgisch, zu / Einkaufs Geld, / erhält Erbpächter / mit eigenen / erhält, Je- / doch / herrschaftl. / aus dem Kruge / tenden / Erbert / in meinem / tern ... setzen / am angemeßensten finden / Kriegs / a. u. s. / bey E. / mut: mut:'

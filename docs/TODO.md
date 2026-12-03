@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-29 open: 1 question, 2 decision, 4 task, 14 claude, 8 waiting.
+30 open: 2 question, 2 decision, 4 task, 14 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -243,7 +243,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
       - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
       - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
-      - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) and Nr. 3705 (17; read 2026-12-03, nothing left to ask); next 53/71/0/-/57 (21), then Nr. 3570 (22). The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
+      - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) and 53/71/0/-/57 (21; read 2026-12-03, questions in t962); next Nr. 3570 (22). The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
       - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
 
@@ -270,3 +270,16 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       English become square rods; a true length stays rods. Each change is logged and
       reported to you by document.
       Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
+
+- [ ] **APP 53/71/0/-/57: did Christoph Erbet lease one Hufe of the Trąbczyn forest in 1806, or nine?** (`t962-erbet-one-hufe-or-nine`, question). APP 53/71/0/-/57 is the court record of 31 March 1806 by which Triebenfeld, for Prince
+      Hohenlohe-Ingelfingen, let a parcel of the Trąbczyn forest to the settler
+      Christoph Erbet in hereditary lease. The edition says one Hufe (30 Morgen). On the
+      scan check of 2026-12-03 one reader read "neun Hufen schreiben Neun Hufen" (nine)
+      in the contract and twice in the court's papers of 23 May; the other kept "eine
+      Hufe". In this hand a final e and an n look alike, and the contract's own sums fit
+      one Hufe (a yearly rent of 30 Reichsthaler, "15 Reichsthaler pro Hufe"). Erbet's
+      biography, the summaries and the holding's page wait on your answer. Seven places,
+      each with a picture, and the clerk's signature, are on a spot sheet at
+      http://127.0.0.1:4102/ (Claude has it running).
+      Options: Answered on the spot sheet / Leave it as one Hufe
+      Concerns: [53/71/0/-/57](/sources/app5371057/)

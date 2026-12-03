@@ -5741,26 +5741,6 @@
  },
  {
   "uid": "app5371057-1",
-  "marker": "[p?]",
-  "page": 5,
-  "page_id": "0006_a",
-  "scan": "APP_53_71_0_57_0006_a-L1_05.jpg",
-  "line": 138,
-  "doc_line": 123,
-  "context": "oder sonstige Bauhülfe erhält [p?] In"
- },
- {
-  "uid": "app5371057-1",
-  "marker": "[d?]",
-  "page": 11,
-  "page_id": "0012_a",
-  "scan": "APP_53_71_0_57_0012_a-L1_11.jpg",
-  "line": 285,
-  "doc_line": 264,
-  "context": "a. u. [d?]."
- },
- {
-  "uid": "app5371057-1",
   "marker": "[...?]",
   "page": 11,
   "page_id": "0012_a",
@@ -5771,13 +5751,33 @@
  },
  {
   "uid": "app5371057-1",
-  "marker": "[z?]",
-  "page": 12,
-  "page_id": "0013_a",
-  "scan": "APP_53_71_0_57_0013_a-L1_12.jpg",
-  "line": 295,
-  "doc_line": 273,
-  "context": "bey F [z?] Hochlöbl. Reg. in Kalische nachgesucht werden"
+  "marker": "[?]",
+  "page": 15,
+  "page_id": "0016_a",
+  "scan": "APP_53_71_0_57_0016_a-L1_15.jpg",
+  "line": 371,
+  "doc_line": 346,
+  "context": "Herrn Fürsten zu Hohenlohe Ingelfingen durch[?] auf den"
+ },
+ {
+  "uid": "app5371057-1",
+  "marker": "[?]",
+  "page": 20,
+  "page_id": "0022_a",
+  "scan": "APP_53_71_0_57_0022_a-L1_20.jpg",
+  "line": 520,
+  "doc_line": 490,
+  "context": "Taxe 1 rt[?] 8 gg Stempel 1 — 10 gg Mund. — 6."
+ },
+ {
+  "uid": "app5371057-1",
+  "marker": "[?]",
+  "page": 20,
+  "page_id": "0022_a",
+  "scan": "APP_53_71_0_57_0022_a-L1_20.jpg",
+  "line": 521,
+  "doc_line": 491,
+  "context": "Taxe 1 rt[?] 8 gg Stempel — 6. Mund. — 6."
  },
  {
   "uid": "oe1bu9454-190",

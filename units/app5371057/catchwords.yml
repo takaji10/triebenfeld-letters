@@ -19,7 +19,7 @@
 # kept in step by reference/english_corrections.yml.
 
 - {letter: "1", page: 8, line: 215, drop: "line",
-   text: "standen",
+   text: "tenden",
    next: "tenden Fällen, weder eine Boni¬"}
 - {letter: "1", page: 9, line: 239, drop: "line",
    text: "zu",
@@ -27,9 +27,14 @@
 - {letter: "1", page: 11, line: 292, drop: "line",
    text: "zu",
    next: "zu communiciren, daß die Confirmation deßelben"}
-- {letter: "1", page: 17, line: 417, drop: "line",
+- {letter: "1", page: 17, line: 418, drop: "line",
    text: "zu",
    next: "zu suspendiren und überhaupt uneingeschränkt"}
-- {letter: "1", page: 18, line: 447, drop: "line",
+- {letter: "1", page: 18, line: 448, drop: "line",
    text: "und",
    next: "und rothen Adler Ordens p. p. Hl. Friedrich"}
+# The scan check of 2026-12-03 read the foot of page 5 as "erhält, Je¬" with "doch" written below as the
+# catchword (the transcription had "erhält [p?] In / da"); page 6 opens with the whole word, "Jedoch".
+- {letter: "1", page: 5, line: 139, drop: "line",
+   text: "doch",
+   next: "Jedoch gehört ihm das auf seinen"}

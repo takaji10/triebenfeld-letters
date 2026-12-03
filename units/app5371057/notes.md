@@ -126,3 +126,30 @@ An AI model (Claude) proposed corrections to the transcription. A word was chang
 ### Summary and translation
 
 The model read the document whole and wrote a German summary. A second, separate run of the model checked the summary against the text and shortened it. The English summary is a translation of the checked German one. The model also translated the document. Two corrections it proposed during translation had a witness in the file and were applied, and the document was then translated again from the corrected text. The English marks two garbled passages as uncertain.
+
+## The scan check (2026-12-03)
+
+The whole file read word by word against the scans (docs/SCAN_CHECK_PLAN.md, group 4), one holding at a
+time: six pairs of Sonnet readers (a led and a blind reader, at most four pages, one pair at a time, every
+band opened); Claude settled every difference on the bands. The readings of 2026-12-02 were not used.
+
+- 33 corrections, each logged in transcription_decisions.csv: the garbled dues of § VI ("gesammten
+  königlichen und andern geistlichen Abgaben"); a struck "bereits"; "mit eigenen Kosten"; the foot of p. 5
+  "erhält, Je- / doch" (catchword, catchwords.yml); "aus dem Kruge" ("dem" above the line, "zu" struck); the
+  catchword "tenden"; "a. u. s."; "bey E. Hochlöbl. Reg."; in the statement of costs of 1811 "2." and
+  "5 Tal. 16 dgl." (the page's arithmetic); "Erbert"; "durch[?]" above the line on the printed form.
+- **The power of attorney of 19 February 1805** (pp. 17-19) read also against Albert Breyer's copy of it
+  (53/968/0/-/801, document 1): "in meinem Nahmen", "auseinander zu setzen", "am angemeßensten finden",
+  "unverbrüchlich", "Kriegs". The copies differ on the patrimonial court's certificate: this one reads
+  **31** March 1806 on the page, Breyer's 21 March. Kept as the page has it.
+- **Added**: the court's fee notes in the margins of pp. 20-21 (office_notes.yml, one line per paper,
+  Nro 1730-1733), at the editor's ruling of 2026-12-02; "exped" under Schenck's signature on p. 12.
+- **Not changed, put to the editor (spot sheet review/app5371057/scan_check_57.csv): one Hufe or nine.**
+  The blind reader read "neun Hufen schreiben Neun Hufen" (§ I), "die neun Hufen" (§ II) and "über neun
+  Hufen" twice on p. 20; the led reader kept "eine Hufe". In this hand a final e and an n look alike; Claude
+  first read "neun" on p. 2 and withdrew it: the contract's sums fit one Hufe (rent 30 Rthl a year, first
+  half-year 15, the unredeemable half "15 Reichsthaler pro Hufe"), and p. 2 also has "von dieser einen
+  Hufe". Erbet's biography, the summaries and the holding's page say one Hufe and wait on the answer.
+- Also asked: the Protocollant's signature (p. 11, "Myrodow[...?]").
+- Noted, not filled in: a vertical note in the left margin of p. 17, read in part by one reader only
+  ("General[?] mit [...] 18 ggl[?] Stempel[?]"); p. 13's "Trąbczyn" may be written "Trąpczyn".

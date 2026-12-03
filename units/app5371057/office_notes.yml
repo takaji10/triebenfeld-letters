@@ -1,0 +1,14 @@
+# Text the receiving office wrote on a paper (format: units/ihagrrep7cnr3709/office_notes.yml).
+# Each block stands at the end of its document's part of the page (editor, 2026-10-01).
+# Added by the scan check of 2026-12-03 at the editor's ruling of 2026-12-02 (add the marks where
+# they stand): the patrimonial court's fees, written in the left margin beside its outgoing papers
+# Nro 1730-1733 of 23 May 1806 (Taxe, Stempel, Mund[um], pro ins[inuatione]), in their order, one line for each paper (Nro 1730, 1731, 1732; 1733).
+blocks:
+- letter: '1'
+  page: 0022_a
+  first: 'Taxe 1 rt[?] 8 gg Stempel 1 — 10 gg Mund. — 6.'
+  lines: 3
+- letter: '1'
+  page: 0023_a
+  first: 'Taxe 8 gg Stempel 6. Mund. 2.'
+  lines: 1

@@ -6237,3 +6237,12 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **"R." after Morgen may be square rods** (Nr. 3705, 2026-12-03): an area written "14. □R." was transcribed
   "14. R[ute]."; the small square before the R is easily lost. Where an area in Morgen is followed by rods,
   look for the square sign before expanding; the other places are to-do t961.
+- **53/71/0/-/57: a reading that changes a fact is checked against the document's own arithmetic before it
+  is called plain** (2026-12-03). The blind reader read "neun Hufen" (nine) where the transcription had "eine
+  Hufe"; Claude looked, called it plain and told the editor; the rent clauses (30 Rthl a year, "15 Reichsthaler
+  pro Hufe") fit one Hufe, and in this hand a final e and an n look alike. Claude withdrew it, and the question
+  went to the editor's sheet (t962) with nothing changed. Tell the readers of such a hand that e and n look
+  alike, and say so in the brief. Also: the office-notes check needs each block's first line to be unique (two
+  identical fee lines failed it: one line per paper); an office block inserted after a page's catchword hides
+  the catchword from the line-break pass (put the block before it); an appended English correction must be
+  written in its final house form ("Groschen", "Rthl"), or the next `--apply` appends it again.

@@ -420,7 +420,7 @@ items:
   - 'Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin
     audit'
   - 'Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions
-    in t959) and Nr. 3705 (17; read 2026-12-03, nothing left to ask); next 53/71/0/-/57 (21), then Nr. 3570 (22). The readings of 2026-12-02 for this
+    in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) and 53/71/0/-/57 (21; read 2026-12-03, questions in t962); next Nr. 3570 (22). The readings of 2026-12-02 for this
     group, written after a usage-limit break, are set aside unused'
   - 'Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454
     (870)'
@@ -513,6 +513,27 @@ items:
   - type: unit
     slug: oe1bu14526
     label: Oe 1 Bü 14526
+  nc: ''
+  audit_note: ''
+- id: t962-erbet-one-hufe-or-nine
+  group: The holdings (found 2026-12-01)
+  title: 'APP 53/71/0/-/57: did Christoph Erbet lease one Hufe of the Trąbczyn forest in 1806, or nine?'
+  kind: question
+  text: 'APP 53/71/0/-/57 is the court record of 31 March 1806 by which Triebenfeld, for Prince Hohenlohe-Ingelfingen,
+    let a parcel of the Trąbczyn forest to the settler Christoph Erbet in hereditary lease. The edition says one
+    Hufe (30 Morgen). On the scan check of 2026-12-03 one reader read "neun Hufen schreiben Neun Hufen" (nine)
+    in the contract and twice in the court''s papers of 23 May; the other kept "eine Hufe". In this hand a final
+    e and an n look alike, and the contract''s own sums fit one Hufe (a yearly rent of 30 Reichsthaler, "15
+    Reichsthaler pro Hufe"). Erbet''s biography, the summaries and the holding''s page wait on your answer. Seven
+    places, each with a picture, and the clerk''s signature, are on a spot sheet at http://127.0.0.1:4102/ (Claude
+    has it running).'
+  options:
+  - Answered on the spot sheet
+  - Leave it as one Hufe
+  links:
+  - type: unit
+    slug: app5371057
+    label: 53/71/0/-/57
   nc: ''
   audit_note: ''
 - id: t950-cemeteries-on-the-maps

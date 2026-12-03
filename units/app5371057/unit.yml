@@ -132,8 +132,10 @@ prepared:
   transcription:
   - t-ai-supplied
   - c-claude-witness
+  - en: In December 2026 Claude and two AI readers compared the whole transcription word by word with the scans and corrected it where the page is plain; the copy of the power of attorney was also read against a second copy of it in Albert Breyer's papers.
+    de: Im Dezember 2026 verglichen Claude und zwei KI-Leser die gesamte Transkription Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist; die Abschrift der Vollmacht wurde zudem mit einer zweiten Abschrift in den Papieren Albert Breyers verglichen.
   translation:
   - l-claude
-  - en: The English marks two garbled passages as uncertain.
-    de: Die englische Fassung kennzeichnet zwei verderbte Stellen als unsicher.
+  - en: The English marks one word as uncertain.
+    de: Die englische Fassung kennzeichnet ein Wort als unsicher.
   - s-claude

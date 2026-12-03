@@ -2403,6 +2403,8 @@ excluded:
   - {word: "Oct.", reason: "October after the day in an official's note (d. 18 Oct., Massow, I. HA GR, Rep. 7 C, Nr. 421); a month, plain"}
   - {word: "Octbr.", reason: "October in datelines (Kalisch den 8.ten Octobr, d. 9ten Octbr. d. J.); a month, plain"}
   - {word: "huj.", reason: "huius (mensis), of this month, after a day in the decrees (vom 10ten huj., per Cop. huj. Decr., Nr. 421); rendered in the English"}
+  - {word: "Mund.", reason: "mundum, the fair copy, an office abbreviation in fee notes and registry marks (Mund. 2., 53/71/0/-/57; Mund. und zu P., Nr. 12765); rendered fair copy in the English"}
+  - {word: "mund.", reason: "mundum, fair copy, as Mund. (mund. abg., Nr. 12765); rendered fair copy in the English"}
   - {word: "praes.", reason: "praesentatum, presented, the office's mark of the day a paper came in (praes. d 5. Octobr. 1799, Nr. 421); rendered presented in the English, as pr. is received"}
   - {word: "Südpr.", reason: "short for Südpreußen (Südpr. General Domainen Departement; the docket Südpr. of I. HA GR, Rep. 7 C, Nr. 3132), rendered South Prussia, which the glossary entry south-prussia explains"}
   - {word: May, reason: "the month written out in German datelines (pr den 21. May 1803, I. HA GR, Rep. 7 C, Nr. 3132), plain in English as May; not an abbreviation"}

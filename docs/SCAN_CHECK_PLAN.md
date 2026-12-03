@@ -82,6 +82,7 @@ join its document's block in `office_notes.yml`, a draft's marks stand with the 
 | Poznań Gr.1181 | 2026-12-02, on the Latin audit's strips and readings (Claude) | 97 corrections; 16 questions (t957) | 2026-12-02 |
 | Oe 1 U 199 | 2026-12-03, Claude and four pairs of readers (four pages each, one pair at a time) | 21 corrections, a line joined, 14 catchwords; 9 questions (t959) | 2026-12-03 |
 | Nr. 3705 | 2026-12-03, Claude and five pairs of readers | 23 corrections, the office marks of p. 1 added; no question | 2026-12-03 |
+| 53/71/0/-/57 | 2026-12-03, Claude and six pairs of readers; the power of attorney against Breyer's copy | 33 corrections, the fee notes and "exped" added; 8 questions (t962): one Hufe or nine | 2026-12-03 |
 
 Group 3 used the Latin audit's work of 2026-11-27 (its strips, two readers per place, the comparison
 `review/latin_audit/app5320pozgr1181/compare.tsv`) rather than new readers: the audit had taken only its
@@ -114,3 +115,8 @@ file was used. The sheet: `review/oe1u199/scan_check_u199.csv`, served by `pytho
 `apply_n3705.py`). The pages are two-page openings cut into six bands each, too small to settle at band
 scale: Claude settled each difference on a half-band crop. Every difference was settled on the page or kept
 as transcribed, so this holding has no spot sheet. Next: 53/71/0/-/57, then Nr. 3570.
+
+**Group 4, 53/71/0/-/57 (2026-12-03).** The same way (`scratch/scan_check/g4/b57/`). A lesson: a reading
+that changes a fact (here the size of the lease, one Hufe or nine) is checked against the document's own
+arithmetic before it is called plain; Claude called "nine" plain on page 2 and withdrew it when the rent
+clauses fitted one. The sheet: `review/app5371057/scan_check_57.csv`, served on port 4102. Next: Nr. 3570.
