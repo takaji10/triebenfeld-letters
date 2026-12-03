@@ -457,14 +457,17 @@ groups:
       decades, (3) meaningful discrepancies between witnesses, and (4) micro-level local witnesses of
       macro events. Output a working ledger (docs/FINDINGS.md) giving each finding in 1-2 sentences, the
       exact documents that prove it, and where it belongs (era essay, person page, or connections.yml)
-      for the editor to select for the era essays.'
+      for the editor to select for the era essays. Worked one holding at a time (the editor, 2026-12-03),
+      never as a large batch: one sub-agent reads one holding''s files and writes its findings, Claude
+      checks them against the files and commits, then the next; nothing is ever filled in from context
+      after a usage limit or a resume (CLAUDE.md, "NEVER MAKE ANYTHING UP").'
     points: []
     options: []
     links: []
     nc: ''
     note: ''
     editor_note: ''
-    h: ccceb0de
+    h: fc8dc30d
 - name: The holdings (found 2026-12-01)
   items:
   - id: t954-check-against-scans

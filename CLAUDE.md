@@ -28,6 +28,15 @@ files it points to.
   once, and the traps in the tools. **Read it.**
 - No paid model run without the editor's agreement to that run; free checks
   need none (WORKING_NOTES, "Working with the editor").
+- **NEVER MAKE ANYTHING UP** (the editor, 2026-12-03, in capitals: "a VERY
+  GRAVE ERROR"). No reading, word, figure, date, name or finding is ever
+  supplied from context, memory, a summary or what "must" be there. After a
+  usage limit, a resume, a context summary or "media removed", the page
+  crops are gone: stop, open every image again from its file before a word
+  is read from it, and a page not seen in that turn is written "not read",
+  never filled in. A sub-agent's file is checked for this before use. Work
+  that reads images or sources goes one document at a time, not in large
+  batches (WORKING_NOTES, "Never fill in from context").
 - **Sub-agents first** (the editor, 2026-11-22): every step is first offered
   to a script, then to a Sonnet sub-agent (Haiku for purely mechanical work
   with a machine check), to save the main session's tokens, never at the

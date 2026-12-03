@@ -197,6 +197,30 @@ sub-agent's error that reaches the site costs more than it saved. So:
    - A sub-agent **writes only where the brief says** (`scratch/`,
      `review/`, a named script), never the editor's files (`folds.json`,
      answers, transcriptions they supplied), and **never commits**.
+   - **Never fill in from context** (the editor, 2026-12-03: "in this
+     project you must NEVER make ANYTHING up ... a VERY GRAVE ERROR"). The
+     danger: a session or a sub-agent stops on the usage limit, is resumed,
+     and the page crops it had open are dropped; it then goes on writing
+     readings, summaries or findings "from context" that no image or file
+     in front of it shows (the blind reader of Nr. 3709 did so for 26 bands,
+     2026-12-02, group 2 of the scan check). The rule, for the main session
+     and every sub-agent:
+     1. After a usage limit, a resume (SendMessage), a context summary, or a
+        "media removed" / request-limit notice, **stop and re-open every
+        image or source file from disk** before writing anything read from
+        it. What was seen before the break does not count.
+     2. A page, band, line or source not opened in the turn that writes it
+        is recorded as **"not read"** (and listed), never filled in. A gap
+        is honest; a guess is a fabrication.
+     3. Every brief says this in words, and asks for a "not opened" list.
+        Before a sub-agent's file is used, Claude reads that list and the
+        report, compares the file against its batch, and throws out any part
+        written after a break without the images re-opened.
+     4. **One document at a time** (the editor, 2026-12-03): work that reads
+        images or sources goes in small units, one document (or one holding
+        for a synthesis pass) per agent and per step, checked and committed
+        before the next, so that a limit costs one unit and nothing is
+        carried over from memory.
 4. **Spending fewer tokens without losing anything.**
    - Give **paths, not pasted text**, in a brief; the agent reads the files.
    - Ask for the result **in a file** (TSV or YAML) and a **short reply**:

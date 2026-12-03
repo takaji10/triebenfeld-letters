@@ -224,7 +224,11 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       local witnesses of macro events. Output a working ledger (docs/FINDINGS.md) giving
       each finding in 1-2 sentences, the exact documents that prove it, and where it
       belongs (era essay, person page, or connections.yml) for the editor to select for
-      the era essays.
+      the era essays. Worked one holding at a time (the editor, 2026-12-03), never as a
+      large batch: one sub-agent reads one holding's files and writes its findings,
+      Claude checks them against the files and commits, then the next; nothing is ever
+      filled in from context after a usage limit or a resume (CLAUDE.md, "NEVER MAKE
+      ANYTHING UP").
 
 ## The holdings (found 2026-12-01)
 
