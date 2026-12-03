@@ -6234,3 +6234,6 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   the rule turned 3719 into 3,719 and the correction no longer found its own replacement. numerals.py now
   keeps a registry number before "Anl:" or "Encl." ungrouped. After adding an appending correction, run
   `english_forms.py --apply` twice: the second run must change nothing.
+- **"R." after Morgen may be square rods** (Nr. 3705, 2026-12-03): an area written "14. □R." was transcribed
+  "14. R[ute]."; the small square before the R is easily lost. Where an area in Morgen is followed by rods,
+  look for the square sign before expanding; the other places are to-do t961.
