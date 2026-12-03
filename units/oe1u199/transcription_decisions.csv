@@ -37,3 +37,39 @@ ae02bf10,oe1u199-001,1,Lübsfeld,Eichsfeld,@12 Lübsfeld -> Eichsfeld,editor on 
 095b5191,oe1u199-001,1,Rücklinbüro,Quedlinburg,@12 Rücklinbüro -> Quedlinburg,editor on the scan (title_queries k3)
 e74a0dc0,oe1u199-001,1,Ellen,Elten,@13 Ellen -> Elten,editor on the scan (title_queries k4)
 c1700d48,oe1u199-001,1,Strden,[W?]erden,@15 Strden -> [W?]erden,editor on the scan (title_queries k5): first letter unsure
+a6d5e314,oe1u199-001,2,verbundenen Güter,verbundenen Gütern,@31 verbundenen Güter -> verbundenen Gütern,the scan check of 2026-12-03 (Claude and two readers): both readers; the n plain at the edge
+7e16e7f2,oe1u199-001,2,Harbultowitz,Harblutowitz,@32 Harbultowitz -> Harblutowitz,"the scan check of 2026-12-03 (Claude and two readers): both readers; Latin script, every letter plain: the scribe's spelling on this page (Harbultowitz on pp. 6 and 7); reverses the change of 2026-09-30"
+71e45771,oe1u199-001,2,möchten; um,möchten; und,@39 möchten; um -> möchten; und,the scan check of 2026-12-03 (Claude and two readers): both readers
+c0030066,oe1u199-001,2,überreicht,überreichten,@44 überreicht -> überreichten,"the scan check of 2026-12-03 (Claude and two readers): reader A; -ten at the edge, and the grammar (den ... überreichten ... Extract)"
+24f7bfd0,oe1u199-001,3,des Floris Meines,des Flors Meines,@59 des Floris Meines -> des Flors Meines,the scan check of 2026-12-03 (Claude and two readers): both readers; the genitive of Flor
+2b73dfcb,oe1u199-001,3,Wohnhauser,Wohnhäuser,@66 Wohnhauser -> Wohnhäuser,the scan check of 2026-12-03 (Claude and two readers): both readers; the umlaut plain
+6d35c6d5,oe1u199-001,4,"zu Scheitnig, son¬","zu Scheitnig, so wi[e]","@72 zu Scheitnig, son¬ -> zu Scheitnig, so wi[e]","the scan check of 2026-12-03 (Claude and two readers): both readers; ""so wi"" plain, the e beyond the edge"
+db40a704,oe1u199-001,4,Ameublemente,Ameublement,@73 Ameublemente -> Ameublement,the scan check of 2026-12-03 (Claude and two readers): both readers
+79ed1ac7,oe1u199-001,4,u s. v.,u. s. w.,@78 u s. v. -> u. s. w.,the scan check of 2026-12-03 (Claude and two readers): both readers
+c4826e66,oe1u199-001,4,"Kammer schlag,",Kammer schlage,"@81 Kammer schlag, -> Kammer schlage",the scan check of 2026-12-03 (Claude and two readers): both readers
+85d38bb5,oe1u199-001,5,das Nachpflanzen der Ge,"das Nachpflanzen der Gehölze sich empfohlen seyn zu laßen, und","@94 das Nachpflanzen der Ge -> das Nachpflanzen der Gehölze sich empfohlen seyn zu laßen, und","the scan check of 2026-12-03 (Claude and two readers): both readers; one line on the page, Gehölze whole (line 91 ""tze sich empfohlen seyn zu laßen, und"" joined to it)"
+0a774fb0,oe1u199-001,5,von Preußen welchen,von Preußen welchen Ich,@95 von Preußen welchen -> von Preußen welchen Ich,the scan check of 2026-12-03 (Claude and two readers): both readers; Ich at the line end
+89f7334b,oe1u199-001,5,Jedoch kann jeder,Indeß kann jeder,@101 Jedoch kann jeder -> Indeß kann jeder,the scan check of 2026-12-03 (Claude and two readers): reader B and Claude; the word plain
+68989e82,oe1u199-001,7,ob? wenn und wie vieler da,ob? wann und wie viel er da,@145 ob? wenn und wie vieler da -> ob? wann und wie viel er da,the scan check of 2026-12-03 (Claude and two readers): both readers
+3adba3b1,oe1u199-001,7,auch zuerst in,auch zunächst in,@152 auch zuerst in -> auch zunächst in,the scan check of 2026-12-03 (Claude and two readers): both readers
+264e81da,oe1u199-001,8,"die bestmöglichst,",die bestmöglichste,"@161 die bestmöglichst, -> die bestmöglichste","the scan check of 2026-12-03 (Claude and two readers): reader A and Claude; -ste at the line end, no comma"
+b6514c14,oe1u199-001,8,die solidesten Revencirch,die solidesten Revenuen,@163 die solidesten Revencirch -> die solidesten Revenuen,the scan check of 2026-12-03 (Claude and two readers): both readers; Latin script
+1fb9f1fb,oe1u199-001,9,1. Die Güter,I. Die Güter,@187 1. Die Güter -> I. Die Güter,"the scan check of 2026-12-03 (Claude and two readers): reader A and Claude; the Roman I. with serifs, as II.-IV."
+4b355315,oe1u199-001,10,sin Adelheid meiner,sin Adelhaid meiner,@207 sin Adelheid meiner -> sin Adelhaid meiner,the scan check of 2026-12-03 (Claude and two readers): both readers; Latin script: the scribe's spelling on this page (Adelheid on p. 9)
+0e94a71c,oe1u199-001,10,"200,000 fr[?]","200,000 fl","@212 200,000 fr[?] -> 200,000 fl",the scan check of 2026-12-03 (Claude and two readers): both readers; the fl abbreviation (florins)
+109f95a3,oe1u199-001,14,und die Su-,und die Suc-,@296 und die Su- -> und die Suc-,the scan check of 2026-12-03 (Claude and two readers): reader A (certain) and reader B; the c before the break
+e51e0d77,oe1u199-001,5,"tze sich empfohlen seyn zu laßen, und",,"@91 (removed: joined to the line before) tze sich empfohlen seyn zu laßen, und",the scan check of 2026-12-03 (Claude and two readers): one line on the page
+bbddfa62,oe1u199-001,1,,aller,@23 (added) aller,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+4c4970e6,oe1u199-001,2,,ob,@45 (added) ob,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+de1f8721,oe1u199-001,3,,des,@67 (added) des,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+dcab7fff,oe1u199-001,4,,er¬,@89 (added) er¬,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+8928bba8,oe1u199-001,5,,be,@111 (added) be,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+48a36932,oe1u199-001,6,,und,@133 (added) und,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+038d74e7,oe1u199-001,7,,bey,@155 (added) bey,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+56d513fa,oe1u199-001,8,,den,@177 (added) den,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+2ea54a5a,oe1u199-001,9,,Des¬,@199 (added) Des¬,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+78e1c066,oe1u199-001,10,,bey,@221 (added) bey,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+68ad8356,oe1u199-001,11,,stammes,@243 (added) stammes,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+dac9961a,oe1u199-001,12,,fidem,@264 (added) fidem,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+5eda4e66,oe1u199-001,13,,auf,@286 (added) auf,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"
+1a3f7831,oe1u199-001,14,,Des,@308 (added) Des,"the scan check of 2026-12-03 (Claude and two readers): the catchword at the foot of the page (EDITORIAL_RULES, Catchwords)"

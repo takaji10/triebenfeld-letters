@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-27 open: 2 decision, 4 task, 13 claude, 8 waiting.
+29 open: 1 question, 2 decision, 4 task, 14 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -243,6 +243,31 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
       - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
       - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
-      - Group 4: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr. 3570 (22), Nr. 3705 (17), Oe 1 U 199 (15)
+      - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959); next Nr. 3705 (17), then 53/71/0/-/57 (21) and Nr. 3570 (22). The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
       - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
+
+- [ ] **The scan check, Oe 1 U 199: nine readings in the King's confirmation of the Hohenlohe entail that the scans do not settle** (`t959-scan-check-u199-questions`, question). Oe 1 U 199 is Friedrich Wilhelm III's charter of 19 December 1805 confirming the family
+      entail of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, the deed that bound
+      Zagórów, Trąbczyn and the other South Prussian estates to one heir. Its
+      transcription was read word by word against the scans on 2026-12-03 (two Sonnet
+      readers per page and Claude; docs/SCAN_CHECK_PLAN.md) and corrected in 21 places
+      where the page is plain. Nine places the page does not settle, among them a place
+      name (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and
+      four words that change a sentence. Each is on a spot sheet with a picture of the
+      line: python pipeline/review/queries.py --unit oe1u199 --sheet
+      scan_check_u199.csv, then open http://127.0.0.1:4111/.
+      Options: Answered on the spot sheet / Leave them as transcribed
+      Concerns: [Oe 1 U 199](/sources/oe1u199/)
+
+- [ ] **Years before 1500 shown with a thousands comma ("in the year 1,399") in the Ląd copy-book and in summaries** (`t960-years-grouped-as-sums`, claude). The rule that writes sums with a thousands comma (pipeline/numerals.py, at your word of
+      2026-10-03) treats a four-digit number as a year only from 1500 on, except in the
+      Kodeks Dyplomatyczny. So the published English of the Ląd copy-book (APP
+      53/1455/0/2/21) reads "in the year 1,399", "1,461", "1,447" and "1,362", and every
+      run of english_forms.py --apply would write "1,173" and "1,399" into the
+      summaries, which happened on 2026-12-03 and was undone. Claude's proposal: give
+      the copy-book the same year floor as the Kodeks, and pass each summary's document
+      to the rule, so a year stays a year; then rebuild and check that only those
+      numbers change.
+      Options: Fix it as proposed / Something else
+      Concerns: [53/1455/0/2/21](/sources/app5314550221/), [Kodeks Dyplomatyczny Wielkopolski](/sources/kdw/)

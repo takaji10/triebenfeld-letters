@@ -118,6 +118,8 @@ prepared:
   transcription:
   - t-ai-supplied
   - c-claude-witness
+  - en: In December 2026 Claude and two AI readers compared the whole transcription word by word with the scans and corrected it where the page is plain.
+    de: Im Dezember 2026 verglichen Claude und zwei KI-Leser die gesamte Transkription Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
   translation:
   - l-claude
   - s-claude

@@ -87,3 +87,32 @@ An AI model (Claude) proposed corrections to the transcription. A word was chang
 ### Summary and translation
 
 The model read the document whole and wrote a German summary. A second, separate run of the model checked the summary against the text and found no statement the text does not support. The English summary is a translation of the checked German one. The model also translated the document. It proposed five further corrections to the German during translation; none had a witness and none was applied.
+
+## The scan check (2026-12-03)
+
+The whole charter read word by word against the scans (docs/SCAN_CHECK_PLAN.md, group 4), at
+the editor's word, one holding at a time: four pairs of Sonnet readers (a led reader with the
+transcription, a blind reader with only the images), at most four pages each, one pair at a time,
+every band opened (the tool-use counts checked against the bands); Claude settled every
+difference on the bands. The readings of 2026-12-02, written after a usage-limit break, were not
+used (CLAUDE.md, "NEVER MAKE ANYTHING UP").
+
+- 21 corrections, one line joined and fourteen catchwords put in (EDITORIAL_RULES, "Catchwords");
+  each logged in transcription_decisions.csv. Among them: the line of § XII split in two by the
+  transcription is one line on the page, "das Nachpflanzen der Gehölze", and "welchen Ich" (p. 5);
+  "Indeß" for "Jedoch" (p. 5); "200,000 fl", florins (p. 10); "Revenuen" (p. 8); the Roman "I." (p. 9).
+  The translator's proposals of 2026-09-30, Gehölze and Revenüen, are confirmed by the page.
+- **The scribe's own spellings stand as written, page by page**: Harblutowitz on p. 2 (the change
+  of 2026-09-30 to Harbultowitz there is reversed), Harbultowitz on pp. 6, 7 and 9; Adelhaid on
+  p. 10, Adelheid on p. 9. The English keeps the standard forms.
+- **ą is written as a letter with a descender** in Latin script ("Trąbczyn", "Bątkowo", p. 8 and
+  p. 2): the readers read "Trybczyn, Bolkowo"; the transcription stands.
+- Three catchwords that are the first syllable of the next page's word ("ob", "be", "auf") are in
+  catchwords.yml; "Suc- / cessoren" is joined by hand in linebreak_decisions.csv.
+- The English follows in four places (reference/english_corrections.yml).
+- Kept as transcribed: "[W?]erden", the editor's own reading of 2026-09-30; the blind reader's "th"
+  spellings (unterthänigst, ertheilen), which the page does not show.
+- Asked on the spot sheet (t959): "wie / zu er" (wie, wo or und, p. 2); "bestimme" or "bestimmen"
+  (p. 2); "Wohnhäuser" or "Wohnhäusern" (p. 3); "vor Allem" or "von Allen" (p. 5); "daher", "dafür"
+  or "dahin" (p. 7); "Byttkow" or "Byllkow" (p. 9); "in der Fortpflanzung" (ihr or ihm, p. 11);
+  "Unsere" or "Unseren" (p. 14); the countersignature "Rech" or "Reck" (p. 15).

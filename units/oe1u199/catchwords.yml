@@ -1,0 +1,16 @@
+# Catchwords the line-break pass does not find (format: units/oe1bu14526/catchwords.yml).
+#
+# The scan check of 2026-12-03 put the charter's fourteen catchwords into the
+# transcription (EDITORIAL_RULES, "Catchwords"). The pass takes eleven; these
+# three are the first syllable of the next page's opening word, which it does
+# not take.
+
+- {letter: "1", page: 2, line: 45, drop: "line",
+   text: "ob",
+   next: "obgenanntes Familien Majorat und Fideicommiss enthal¬"}
+- {letter: "1", page: 5, line: 111, drop: "line",
+   text: "be",
+   next: "befördern und gelangen laßen."}
+- {letter: "1", page: 13, line: 286, drop: "line",
+   text: "auf",
+   next: "aufhalten darf, auch von dem jedesmaligen Besitzer"}

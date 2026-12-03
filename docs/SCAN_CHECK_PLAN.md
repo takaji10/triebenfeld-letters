@@ -80,6 +80,7 @@ are now in the transcription, and a later group's check adds them as it reads (a
 join its document's block in `office_notes.yml`, a draft's marks stand with the draft).
 
 | Poznań Gr.1181 | 2026-12-02, on the Latin audit's strips and readings (Claude) | 97 corrections; 16 questions (t957) | 2026-12-02 |
+| Oe 1 U 199 | 2026-12-03, Claude and four pairs of readers (four pages each, one pair at a time) | 21 corrections, a line joined, 14 catchwords; 9 questions (t959) | 2026-12-03 |
 
 Group 3 used the Latin audit's work of 2026-11-27 (its strips, two readers per place, the comparison
 `review/latin_audit/app5320pozgr1181/compare.tsv`) rather than new readers: the audit had taken only its
@@ -94,8 +95,16 @@ The editor answered the group 3 sheet the same day (t957 closed): thirteen readi
 were cut (`scratch/scan_check/g4/bands/`, 293 images) and a led and a blind reader started on all four
 holdings at 13:07. By 13:09 they had written only a few pages: Nr. 3705 pp. 1-6 and U 199 pp. 5-7. The work
 then stopped, it seems on the usage limit. Every other reader file is dated 16:21-16:26, after the resume.
-The U 199 pages came about one every eight seconds, though each needs three or four bands opened one at a
-time. Their "bands-not-opened: none" cannot be trusted. Under the editor's rule of 2026-12-03 ("NEVER
+Nothing shows that the resumed readers opened their images again, so their "bands-not-opened: none"
+cannot be trusted. (Speed alone proves nothing: the new U 199 reader of 2026-12-03 opened all twelve
+bands of four pages in 61 seconds, at 10-16 seconds a page. The check that counts is the agent's tool-use
+count against its bands, which the completion notice gives.) Under the editor's rule of 2026-12-03 ("NEVER
 make ANYTHING up", CLAUDE.md), **none of group 4's reader files is used**, and `apply_3705.py` (ten edits
 resting on them) is not run. Group 4 is read again, one holding at a time and at most four pages per
 reader, starting with Oe 1 U 199. Each holding is settled and committed before the next begins.
+
+**Group 4, Oe 1 U 199 (2026-12-03).** Read again from fresh, one pair of readers at a time
+(`scratch/scan_check/g4/u199/`: the briefs with the never-make-anything-up paragraph, `settled.tsv`,
+`apply_u199.py`, `sheet_u199.py`). Each reader's tool-use count was checked against its bands before its
+file was used. The sheet: `review/oe1u199/scan_check_u199.csv`, served by `python pipeline/review/queries.py
+--unit oe1u199 --sheet scan_check_u199.csv`. Next: Nr. 3705, then 53/71/0/-/57 and Nr. 3570, each the same way.

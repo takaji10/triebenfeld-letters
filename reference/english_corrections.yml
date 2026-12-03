@@ -939,3 +939,9 @@ corrections:
 - {pad: oe1bu9454-064, page: 1, find: "Your Serene Highness's\n\n6 December 1809\n\nmost faithful servant", replace: "Your Serene Highness's\n\nmost faithful servant", why: "No '6 Xbr 1809' appears on scan Oe_1_Bu_9454_0120_b-L64_01.jpg; the letter reports Queen Louise's death on 19 July 1810 (t122)"}
 - {pad: oe1bu9454-232, page: 4, find: "Kopojno, the 16th of June 1811", replace: "Kopojno, the 16th of June 1812", why: "Scan Oe_1_Bu_9454_0438_a-L232_04.jpg reads 'd. 16t Juny 1812' (t122)"}
 - {pad: oe1bu9454-257, page: 1, find: "[text lost] 7 October 1814", replace: "[text lost] 7 December 1814", why: "Scan Oe_1_Bu_9454_0472_b-L257_01.jpg reads '7. Xbr. 1814' (pencil 'ad 7. Xber 1814'), matching the cited representation of 23 Oct. d. J. (t122)"}
+
+# Oe 1 U 199, the scan check of 2026-12-03 (Claude and two readers): the English follows the German.
+- {pad: oe1u199-001, page: 5, find: "the replanting of the [word defective in the transcription: Ge…tze] commended", replace: "the replanting of the trees and shrubs commended", why: "das Nachpflanzen der Gehölze: one line on the page, the word whole (scan check, 2026-12-03)"}
+- {pad: oe1u199-001, page: 8, find: "the most solid Revencirch funds", replace: "the most solid revenue funds", why: "die solidesten Revenuen fonds: Revenuen in Latin script (scan check, 2026-12-03)"}
+- {pad: oe1u199-001, page: 9, find: "1. The estates of Sławięcice", replace: "I. The estates of Sławięcice", why: "I. Die Güter: the Roman numeral, as II.-IV. (scan check, 2026-12-03)"}
+- {pad: oe1u199-001, page: 10, find: "the 200,000 fr [illegible] has", replace: "the 200,000 florins has", why: "der 200,000 fl: the florins abbreviation (scan check, 2026-12-03)"}

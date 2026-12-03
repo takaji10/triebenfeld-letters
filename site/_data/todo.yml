@@ -488,8 +488,9 @@ groups:
       14 marks of doubt)'
     - 'Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its
       61 open rows are prepared for the Latin audit'
-    - 'Group 4: corrected only where a second witness proved the reading: 53/71/0/-/57 (21 pages), Nr.
-      3570 (22), Nr. 3705 (17), Oe 1 U 199 (15)'
+    - 'Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03,
+      questions in t959); next Nr. 3705 (17), then 53/71/0/-/57 (21) and Nr. 3570 (22). The readings of
+      2026-12-02 for this group, written after a usage-limit break, are set aside unused'
     - 'Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454
       (870)'
     options: []
@@ -522,10 +523,57 @@ groups:
     note: ''
     editor_note: ''
     h: 039ffd47
+  - id: t959-scan-check-u199-questions
+    title: 'The scan check, Oe 1 U 199: nine readings in the King''s confirmation of the Hohenlohe entail
+      that the scans do not settle'
+    kind: question
+    text: 'Oe 1 U 199 is Friedrich Wilhelm III''s charter of 19 December 1805 confirming the family entail
+      of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, the deed that bound Zagórów, Trąbczyn and the
+      other South Prussian estates to one heir. Its transcription was read word by word against the scans
+      on 2026-12-03 (two Sonnet readers per page and Claude; docs/SCAN_CHECK_PLAN.md) and corrected in
+      21 places where the page is plain. Nine places the page does not settle, among them a place name
+      (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and four words that change
+      a sentence. Each is on a spot sheet with a picture of the line: python pipeline/review/queries.py
+      --unit oe1u199 --sheet scan_check_u199.csv, then open http://127.0.0.1:4111/.'
+    points: []
+    options:
+    - Answered on the spot sheet
+    - Leave them as transcribed
+    links:
+    - label: Oe 1 U 199
+      href: /sources/oe1u199/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 457bf2f1
+  - id: t960-years-grouped-as-sums
+    title: Years before 1500 shown with a thousands comma ("in the year 1,399") in the Ląd copy-book and
+      in summaries
+    kind: claude
+    text: 'The rule that writes sums with a thousands comma (pipeline/numerals.py, at your word of 2026-10-03)
+      treats a four-digit number as a year only from 1500 on, except in the Kodeks Dyplomatyczny. So the
+      published English of the Ląd copy-book (APP 53/1455/0/2/21) reads "in the year 1,399", "1,461",
+      "1,447" and "1,362", and every run of english_forms.py --apply would write "1,173" and "1,399" into
+      the summaries, which happened on 2026-12-03 and was undone. Claude''s proposal: give the copy-book
+      the same year floor as the Kodeks, and pass each summary''s document to the rule, so a year stays
+      a year; then rebuild and check that only those numbers change.'
+    points: []
+    options:
+    - Fix it as proposed
+    - Something else
+    links:
+    - label: 53/1455/0/2/21
+      href: /sources/app5314550221/
+    - label: Kodeks Dyplomatyczny Wielkopolski
+      href: /sources/kdw/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: aaa816ba
 counts:
-  question: 0
+  question: 1
   decision: 2
   task: 4
-  claude: 13
+  claude: 14
   waiting: 8
-total: 27
+total: 29

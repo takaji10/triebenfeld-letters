@@ -1,0 +1,30 @@
+# What changed in the transcription, for the page of changes
+# (pipeline/review/changes_page.py). importance: significant | fact | wording.
+
+unit: "Friedrich Wilhelm III's charter of 19 December 1805 confirming the family entail of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, with the extract of his will of 7 October 1805."
+changes:
+- importance: fact
+  new: '2026-12-03'
+  what: "Page 5 (§ XII, the park at Scheitnig): the line the transcription had split in two is one line on the page, with the word whole: the Prince commends the replanting of the trees and shrubs (Gehölze). Two words further down: \"welchen Ich gedienet habe\" (the Kings whom I served) and \"Indeß\" for \"Jedoch\"."
+  was: 'das Nachpflanzen der Ge / tze sich empfohlen seyn zu laßen ... Königen von Preußen welchen / gedienet habe ... Jedoch kann jeder Besitzer'
+  now: 'das Nachpflanzen der Gehölze sich empfohlen seyn zu laßen ... Königen von Preußen welchen Ich / gedienet habe ... Indeß kann jeder Besitzer'
+- importance: fact
+  new: '2026-12-03'
+  what: "Page 10 (§ XXIV): the Öhringen fideicommiss capital is 200,000 florins (fl)."
+  was: 'Capital der 200,000 fr[?]'
+  now: 'Capital der 200,000 fl'
+- importance: fact
+  new: '2026-12-03'
+  what: "Page 8 (§ XIV): the ironworks give \"die solidesten Revenuen fonds\", the most solid revenue funds."
+  was: 'die solidesten Revencirch'
+  now: 'die solidesten Revenuen'
+- importance: wording
+  new: '2026-12-03'
+  what: "Names as the scribe wrote them on these pages: Harblutowitz on page 2 (Harbultowitz on pages 6, 7 and 9, unchanged), Adelhaid on page 10 (Adelheid on page 9, unchanged)."
+  was: 'Boronow, Harbultowitz, Olschin (p. 2) / sin Adelheid meiner ältesten Toch (p. 10)'
+  now: 'Boronow, Harblutowitz, Olschin (p. 2) / sin Adelhaid meiner ältesten Toch (p. 10)'
+- importance: wording
+  new: '2026-12-03'
+  what: "The rest of the charter read on the scans (December 2026): single words, the Roman I. of the first heir's item, and the fourteen catchwords at the feet of the pages, which the transcription had left out; the full list is in transcription_decisions.csv."
+  was: 'Güter / um / überreicht / Floris / Wohnhauser / son¬ / Ameublemente / u s. v. / schlag, / wenn ... vieler / zuerst / bestmöglichst, / 1. / Su-'
+  now: 'Gütern / und / überreichten / Flors / Wohnhäuser / so wi[e] / Ameublement / u. s. w. / schlage / wann ... viel er / zunächst / bestmöglichste / I. / Suc-'

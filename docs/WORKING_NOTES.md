@@ -6196,3 +6196,30 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   readers had changed "Königl." to "Königs:" (letter 39) and "Wüsten" to "Kisten" (170) on 2026-11-22; on the
   spot sheet the editor kept the original readings. Where the scan is the archive's low-resolution copy, a
   change two readers propose goes to the editor before it is applied, unless the sense proves it.
+- **The scan check of Oe 1 U 199, one holding at a time** (2026-12-03, after the editor's rule "NEVER make
+  ANYTHING up"; CLAUDE.md). (1) **Check a reader by its tool-use count, not its speed**: a reader that opens
+  every band one at a time still writes a page every 10-16 seconds, so speed proves nothing either way; the
+  completion notice's tool-use count against the bands (plus one write per page) does. (2) **One pair of
+  readers at a time, at most four pages each**: four pairs ran clean in sequence, where eight readers at once
+  had hit the usage limit on 2026-12-02. (3) **A blind reader normalises**: it wrote "unterthänigst",
+  "ertheilen", "Bestandtheile" where the page has no h; a reading only the blind reader gives is looked at
+  before it is believed. (4) **ą in Latin script is written as a letter with a descender** ("Trąbczyn",
+  "Bątkowo"): both readers read "Trybczyn, Bolkowo". (5) **The scribe's spellings differ from page to page**
+  (Harblutowitz on p. 2, Harbultowitz on pp. 6-9; Adelhaid on p. 10): each page keeps its own, and a change
+  "from the charter's own spelling elsewhere" (2026-09-30) was reversed. (6) **Joining two corpus lines**:
+  `scratch/scan_check/g4/u199/apply_u199.py` removes a line and shifts the page map (lines.py only inserts).
+  (7) A catchword that is the first syllable of the next page's word ("ob", "be", "auf") needs
+  catchwords.yml; a broken word the pass splits ("Suc- / cessoren") is joined by setting the row's decision
+  to join in linebreak_decisions.csv (held across rebuilds).
+- **`pipeline/regenerate.py` stops at its self-check** (2026-12-03: 31 problems in pipeline/review/ scripts
+  that name a holding, none from the day's work). Run the per-unit steps (resolve_linebreaks,
+  resolve_paragraphs, build_db, match_scans with `--unit`) and then the MERGED list directly. Also failing
+  before the day's work, and not touched: `literature_index.py --check` (unruled Polish forms of Łukom,
+  Rogal, Zagórów and others), `glossary_candidates.py --check` (Hg., mpp., md., mund. from the registry marks
+  of 2026-12-02), and `verify_site.py` on a link inside `genealogy/node_modules/` (a local folder).
+- **`english_forms.py --apply` groups years before 1500 as sums** (found 2026-12-03, to-do t960): it rewrites
+  `site/_data/summaries.yml` without the document id, so every year under 1500 becomes "1,399", "1,173" (and
+  an article number "1302" becomes "1,302"); and the Ląd copy-book (app5314550221) is not in
+  `numerals.YEARS_FROM`, so its published English already reads "in the year 1,399", "1,461", "1,447",
+  "1,362". After any `--apply`, run `git diff site/_data/summaries.yml` and restore it if only digit groups
+  changed, until t960 is done.
