@@ -6246,3 +6246,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   identical fee lines failed it: one line per paper); an office block inserted after a page's catchword hides
   the catchword from the line-break pass (put the block before it); an appended English correction must be
   written in its final house form ("Groschen", "Rthl"), or the next `--apply` appends it again.
+- **`build_site_data.py` alone breaks the deploy** (2026-12-04): it rewrites site/_data/stats.yml without
+  the search bar's year range, which `search_indexes.py` adds after it; the Pages workflow then stops
+  ("the year range selector is None-None"). After running `build_site_data.py`, always run
+  `search_indexes.py`, or run the whole MERGED list.
