@@ -6283,3 +6283,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   English correction may span the page's paragraphs: write the `find` in double quotes with `\n\n` between
   them (the signatures at the foot of Nr. 3570's charter). Removing a corpus line shifts the page map: the
   pattern is `scratch/scan_check/g4/apply_sheet_answers.py` (after apply_u199.py).
+- **"Group 4" is the scan check's group, not the Latin audit's** (2026-12-04): the editor called it "the group 4
+  review of Latin documents", but group 4 (Oe 1 U 199, Nr. 3705, 53/71/0/-/57, Nr. 3570) is German and the
+  Latin audit has no groups (docs/LATIN_AUDIT_PLAN.md, section 10). Say which workstream is meant before
+  answering "what's next". A plan for a large holding (SCAN_CHECK_PLAN, section 5) names the standardisation
+  rulings already in the transcription and asks the editor whether to restore the scribes' forms (as for
+  Nr. 3570) before any reader starts.

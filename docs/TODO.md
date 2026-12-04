@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-28 open: 1 decision, 5 task, 14 claude, 8 waiting.
+29 open: 2 decision, 5 task, 14 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -239,7 +239,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
       - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
       - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03, questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
-      - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
+      - Large, each a project of its own: Oe 1 Bü 14525 (165 pages; planned 2026-12-04, SCAN_CHECK_PLAN section 5, questions in t965), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
 
 - [ ] **Check whether the other "Ruthen" (rods) in the documents are square rods** (`t961-rods-or-square-rods`, claude). In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to
@@ -253,3 +253,20 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       English become square rods; a true length stays rods. Each change is logged and
       reported to you by document.
       Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
+
+## The holdings (found 2026-12-04)
+
+- [ ] **Oe 1 Bü 14525, before its scan check: restore the scribes' spellings of names, or keep the standard forms?** (`t965-scan-check-14525-standardised-names`, decision). The scan check of Oe 1 Bü 14525 (165 pages, planned in docs/SCAN_CHECK_PLAN.md, section
+      5) has not begun. This holding's transcription was standardised at your word in
+      2026-09: 102 lines carry one spelling for surnames, the Prince's name and the
+      King's titles, and 97 lines the edition's spelling of Polish place names, where
+      the scribes wrote them differently. For Nr. 3570 you ruled on 2026-12-04 that the
+      scribes' own spellings be restored where the scan shows them and the index be
+      taught the variants. Whether 14525 is treated the same way decides how the readers
+      are briefed and how large the job is: keeping the standard forms is the cheaper
+      course, restoring them means a matcher variant for every restored form and a
+      before-and-after check of the index. The catchwords you had removed in 2026-09
+      stay out unless you say otherwise. Also open for the same holding: one spot sheet
+      per batch of about 17 pages, or one at the end.
+      Options: Keep the standard forms in the transcription; read the scans for everything else / Restore the scribes' spellings where the scan shows them, as for Nr. 3570 / Something else
+      Concerns: [Oe 1 Bü 14525](/sources/oe1bu14525/)
