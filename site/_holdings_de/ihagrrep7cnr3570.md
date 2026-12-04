@@ -31,7 +31,7 @@ Die Hohenlohe-Ingelfingen ausgestellte Urkunde mit ihren beglaubigten Abschrifte
 
 ### Transkription
 
-Der Text wurde von einem KI-System nach den Scans transkribiert und vom Herausgeber geliefert. Claude schlug Korrekturen an der Transkription vor. Ein Wort wurde nur geändert, wenn ein unabhängiger Beleg die Änderung stützte, etwa eine zweite Abschrift des Textes, dasselbe Wort an anderer Stelle deutlich geschrieben oder eine feste Formel. Zweifelhafte Wörter blieben wie transkribiert. Zwölf Seiten, die dieselbe Urkundenform für die übrigen sechs Empfänger wiederholen, blieben auf Wunsch des Herausgebers untranskribiert.
+Der Text wurde von einem KI-System nach den Scans transkribiert und vom Herausgeber geliefert. Claude schlug Korrekturen an der Transkription vor. Ein Wort wurde nur geändert, wenn ein unabhängiger Beleg die Änderung stützte, etwa eine zweite Abschrift des Textes, dasselbe Wort an anderer Stelle deutlich geschrieben oder eine feste Formel. Zweifelhafte Wörter blieben wie transkribiert. Zwölf Seiten, die dieselbe Urkundenform für die übrigen sechs Empfänger wiederholen, blieben auf Wunsch des Herausgebers untranskribiert. Im Dezember 2026 verglichen Claude und zwei KI-Leser die transkribierten Seiten Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
 
 ### Übersetzung und Zusammenfassungen
 

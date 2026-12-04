@@ -31,7 +31,7 @@ The charter as issued to Hohenlohe-Ingelfingen, with its certified copies: <a hr
 
 ### Transcription
 
-The text was transcribed from the scans by an AI system and supplied by the editor. Claude proposed corrections to the transcription. A word was changed only where an independent witness supported the change, such as a second copy of the text, the same word written clearly elsewhere or a fixed formula. Words that remain doubtful were left as transcribed. Twelve pages repeating one form of charter for the other six recipients were left untranscribed at the editor's choice.
+The text was transcribed from the scans by an AI system and supplied by the editor. Claude proposed corrections to the transcription. A word was changed only where an independent witness supported the change, such as a second copy of the text, the same word written clearly elsewhere or a fixed formula. Words that remain doubtful were left as transcribed. Twelve pages repeating one form of charter for the other six recipients were left untranscribed at the editor's choice. In December 2026 Claude and two AI readers compared the transcribed pages word by word with the scans and corrected them where the page is plain.
 
 ### Translation and summaries
 

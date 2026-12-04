@@ -243,7 +243,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Group 1 (read 2026-12-01; questions in t955): 53/968/0/-/545, the three prose sheets kept as typed ("garbeli-Kunde", "Frugerspielnischen"); 53/4/0/-/62 (51 words); the parts never compared of Kalisz Gr.414 (about 200 words), Kalisz Gr.425 (170) and Konin Gr.136 (540)
       - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
       - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
-      - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) and 53/71/0/-/57 (21; read 2026-12-03, questions in t962); next Nr. 3570 (22). The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
+      - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03, questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
       - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
 
@@ -292,8 +292,11 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       six other officers; it is the last holding of group 4 of the scan check
       (docs/SCAN_CHECK_PLAN.md). Claude reads it against the scans after 53/71/0/-/57
       (begun 2026-12-04) and puts the places the page does not settle on a spot sheet,
-      each with a picture of the line. When it is ready this item says so; to answer,
-      ask Claude to open the spot sheet for Nr. 3570 (it starts it on this computer at
+      each with a picture of the line. The sheet is ready (2026-12-04): four questions,
+      the first whether to keep the edition's standard forms of the names (Prusimski,
+      Trąbczyn, Oszny ...) or restore the scribes' own spellings (Prusiemski, Trobczyn,
+      Osny ...), the others two unread signatures and one word. To answer, ask Claude to
+      open the spot sheet for Nr. 3570 (it starts it on this computer at
       http://127.0.0.1:4103/).
       Options: Answered on the spot sheet / Leave them as transcribed
       Concerns: [Nr. 3570](/sources/ihagrrep7cnr3570/)

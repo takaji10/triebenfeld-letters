@@ -6250,3 +6250,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   the search bar's year range, which `search_indexes.py` adds after it; the Pages workflow then stops
   ("the year range selector is None-None"). After running `build_site_data.py`, always run
   `search_indexes.py`, or run the whole MERGED list.
+- **Nr. 3570: check which pages carry text before setting readers on them** (2026-12-04). Pages 9-20 of
+  the holding are "(not transcribed)" by its own choice; a led reader was set on four of them and only
+  reported that they were untranscribed, and the blind reader started transcribing them before it was
+  stopped (its partial files deleted). Look at `text/<key>.txt` first and batch only pages with text.
+  And: the check of 2026-09-30 standardised the scribes' names in some transcriptions (Nr. 3570 notes,
+  "Corrections"); under the rule that a transcription is not tidied, whether to restore them is put to the
+  editor (t963), since the index of people and places matches the standard forms.

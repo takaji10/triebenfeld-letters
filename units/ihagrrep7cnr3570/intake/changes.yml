@@ -1,0 +1,15 @@
+# What changed in the transcription, for the page of changes
+# (pipeline/review/changes_page.py). importance: significant | fact | wording.
+
+unit: "The Prussian administration's file on the royal charters of August 1796 giving confiscated estates to Prince Hohenlohe-Ingelfingen and six other officers."
+changes:
+- importance: significant
+  new: '2026-12-04'
+  what: "Garbled words of the transcription read on the scans (December 2026): Hoym writes of estates for deserving officers (not 'sold-off'), of South Prussia's want of mortgage records; the charter reserves the sovereign taxes laid on the King's South Prussian vassals, and lets the Prince one day bequeath the estates."
+  was: 'zum Besten verkauft / voller Officiers ... in Suprensten ... Süd-Preußischen Re- / sollen ... Landesherrl. Neu / ern ... solchen darinnß verarben ... inter vivos an-'
+  now: 'zum Besten verdienst- / voller Officiers ... in Südpreußen ... Süd-Preußischen Va- / sallen ... Landesherrl. Steu- / ern ... solchen dereinst vererben ... inter vivos aut'
+- importance: wording
+  new: '2026-12-04'
+  what: "The rest of the transcribed pages read on the scans; the item letters c, d, e of Hoym's report; office marks both readers read alike added (cito, 965., 707., 706., 699., 8. Munda / 8 Concepte). The scribes' own spellings of the names are not restored: the editor's question (t963). Full list in transcription_decisions.csv."
+  was: 'mir noch / raque / zigen / a, b, c (items) / submettern / haben / ben / Heimath / un- / Parteinenzum / Höchsteigenhand / Munde / volgigen jede[?]'
+  now: 'nur noch / vague / Ewr. jezzigen / c, d., e.) / submittire / ha- / ben / Gemüth / um / Pertinenzien / Höchsteigenhändig / Munda / vollzogen und[?]'

@@ -1,0 +1,26 @@
+# Text the receiving office wrote on a paper (format: units/ihagrrep7cnr3709/office_notes.yml).
+# Each block stands at the end of its document's part of the page (editor, 2026-10-01).
+# Added by the scan check of 2026-12-04 at the editor's ruling of 2026-12-02 (add the marks where they
+# stand), only where both readers read them alike: "cito" and the journal number on the first page, the
+# registry numbers at the foot of the drafts of 9 August, and "8. Munda / 8 Concepte" beside Hoym's letter.
+blocks:
+- letter: '1'
+  page: 0004_a2
+  first: 'cito'
+  lines: 2
+- letter: '1'
+  page: 0009_a2
+  first: '707.'
+  lines: 1
+- letter: '1'
+  page: 0010_a2
+  first: '706.'
+  lines: 1
+- letter: '1'
+  page: 0011_a2
+  first: '699.'
+  lines: 1
+- letter: '1'
+  page: 0025_a2
+  first: '8. Munda'
+  lines: 2

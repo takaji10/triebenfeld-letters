@@ -3686,8 +3686,8 @@
     "page": 2,
     "page_id": "0005_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 113,
-    "doc_line": 67
+    "line": 115,
+    "doc_line": 69
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -3695,8 +3695,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 151,
-    "doc_line": 104
+    "line": 153,
+    "doc_line": 106
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -3704,8 +3704,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 226,
-    "doc_line": 178
+    "line": 228,
+    "doc_line": 180
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -3713,8 +3713,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 229,
-    "doc_line": 181
+    "line": 231,
+    "doc_line": 183
    },
    {
     "uid": "ihagrrep7cnr1414-2",
@@ -14453,8 +14453,8 @@
     "page": 2,
     "page_id": "0005_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 111,
-    "doc_line": 65
+    "line": 113,
+    "doc_line": 67
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14462,8 +14462,8 @@
     "page": 2,
     "page_id": "0005_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 139,
-    "doc_line": 93
+    "line": 141,
+    "doc_line": 95
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14471,8 +14471,8 @@
     "page": 2,
     "page_id": "0005_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 145,
-    "doc_line": 99
+    "line": 147,
+    "doc_line": 101
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14480,8 +14480,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 222,
-    "doc_line": 174
+    "line": 224,
+    "doc_line": 176
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14489,8 +14489,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 227,
-    "doc_line": 179
+    "line": 229,
+    "doc_line": 181
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14498,17 +14498,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 264,
-    "doc_line": 215
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Hohenlohe",
-    "page": 6,
-    "page_id": "0010_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 298,
-    "doc_line": 248
+    "line": 266,
+    "doc_line": 217
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14522,11 +14513,11 @@
    {
     "uid": "ihagrrep7cnr3570-1",
     "surface": "Hohenlohe",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 322,
-    "doc_line": 271
+    "page": 6,
+    "page_id": "0010_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
+    "line": 304,
+    "doc_line": 254
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14534,8 +14525,17 @@
     "page": 7,
     "page_id": "0011_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 350,
-    "doc_line": 299
+    "line": 326,
+    "doc_line": 275
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Hohenlohe",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 354,
+    "doc_line": 303
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14543,8 +14543,8 @@
     "page": 8,
     "page_id": "0012_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0012_a-L1_08.jpg",
-    "line": 380,
-    "doc_line": 328
+    "line": 385,
+    "doc_line": 333
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14552,8 +14552,8 @@
     "page": 8,
     "page_id": "0012_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0012_a-L1_08.jpg",
-    "line": 407,
-    "doc_line": 355
+    "line": 412,
+    "doc_line": 360
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14561,8 +14561,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 465,
-    "doc_line": 400
+    "line": 470,
+    "doc_line": 405
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14570,8 +14570,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 495,
-    "doc_line": 429
+    "line": 502,
+    "doc_line": 436
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -14579,8 +14579,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 496,
-    "doc_line": 430
+    "line": 503,
+    "doc_line": 437
    },
    {
     "uid": "oe1bu14525-10",
@@ -40440,8 +40440,8 @@
     "page": 2,
     "page_id": "0005_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 96,
-    "doc_line": 50
+    "line": 98,
+    "doc_line": 52
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40449,16 +40449,7 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 215,
-    "doc_line": 168
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Hoym",
-    "page": 4,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 218,
+    "line": 217,
     "doc_line": 170
    },
    {
@@ -40467,8 +40458,17 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 247,
-    "doc_line": 199
+    "line": 220,
+    "doc_line": 172
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Hoym",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 249,
+    "doc_line": 201
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40476,8 +40476,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 251,
-    "doc_line": 202
+    "line": 253,
+    "doc_line": 204
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40485,8 +40485,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 278,
-    "doc_line": 229
+    "line": 280,
+    "doc_line": 231
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40494,8 +40494,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 287,
-    "doc_line": 237
+    "line": 290,
+    "doc_line": 240
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40503,8 +40503,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 314,
-    "doc_line": 264
+    "line": 317,
+    "doc_line": 267
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40512,8 +40512,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 316,
-    "doc_line": 266
+    "line": 319,
+    "doc_line": 269
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40521,8 +40521,8 @@
     "page": 8,
     "page_id": "0012_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0012_a-L1_08.jpg",
-    "line": 431,
-    "doc_line": 379
+    "line": 436,
+    "doc_line": 384
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40530,8 +40530,8 @@
     "page": 8,
     "page_id": "0012_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0012_a-L1_08.jpg",
-    "line": 435,
-    "doc_line": 383
+    "line": 440,
+    "doc_line": 388
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40539,8 +40539,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 479,
-    "doc_line": 414
+    "line": 484,
+    "doc_line": 419
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40548,8 +40548,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 487,
-    "doc_line": 421
+    "line": 494,
+    "doc_line": 428
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -40557,8 +40557,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 505,
-    "doc_line": 439
+    "line": 512,
+    "doc_line": 446
    },
    {
     "uid": "ihagrrep7cnr1414-2",
@@ -44682,8 +44682,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 245,
-    "doc_line": 197
+    "line": 247,
+    "doc_line": 199
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -44691,8 +44691,8 @@
     "page": 7,
     "page_id": "0011_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 335,
-    "doc_line": 284
+    "line": 339,
+    "doc_line": 288
    },
    {
     "uid": "ihagrrep7cnr3067-1",
@@ -49226,8 +49226,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 313,
-    "doc_line": 263
+    "line": 316,
+    "doc_line": 266
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -49235,8 +49235,8 @@
     "page": 8,
     "page_id": "0012_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0012_a-L1_08.jpg",
-    "line": 430,
-    "doc_line": 378
+    "line": 435,
+    "doc_line": 383
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -49244,8 +49244,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 482,
-    "doc_line": 417
+    "line": 487,
+    "doc_line": 422
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -49253,8 +49253,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 506,
-    "doc_line": 440
+    "line": 513,
+    "doc_line": 447
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -49262,8 +49262,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 509,
-    "doc_line": 443
+    "line": 516,
+    "doc_line": 450
    },
    {
     "uid": "ihagrrep7cnr1414-1",
@@ -53828,8 +53828,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 149,
-    "doc_line": 102
+    "line": 151,
+    "doc_line": 104
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -53837,8 +53837,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 159,
-    "doc_line": 112
+    "line": 161,
+    "doc_line": 114
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -53846,8 +53846,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 228,
-    "doc_line": 180
+    "line": 230,
+    "doc_line": 182
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -53855,8 +53855,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 266,
-    "doc_line": 217
+    "line": 268,
+    "doc_line": 219
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -53864,8 +53864,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 302,
-    "doc_line": 252
+    "line": 305,
+    "doc_line": 255
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -53873,8 +53873,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 466,
-    "doc_line": 401
+    "line": 471,
+    "doc_line": 406
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -53882,8 +53882,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 497,
-    "doc_line": 431
+    "line": 504,
+    "doc_line": 438
    },
    {
     "uid": "ihagrrep7cnr3132-5",
@@ -69281,8 +69281,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 174,
-    "doc_line": 127
+    "line": 176,
+    "doc_line": 129
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -69290,8 +69290,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 232,
-    "doc_line": 184
+    "line": 234,
+    "doc_line": 186
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -69299,8 +69299,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 268,
-    "doc_line": 219
+    "line": 270,
+    "doc_line": 221
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -69308,8 +69308,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 304,
-    "doc_line": 254
+    "line": 307,
+    "doc_line": 257
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -69317,8 +69317,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 468,
-    "doc_line": 403
+    "line": 473,
+    "doc_line": 408
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -69326,8 +69326,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 499,
-    "doc_line": 433
+    "line": 506,
+    "doc_line": 440
    }
   ]
  },
@@ -71381,8 +71381,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 183,
-    "doc_line": 136
+    "line": 185,
+    "doc_line": 138
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71390,8 +71390,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 234,
-    "doc_line": 186
+    "line": 236,
+    "doc_line": 188
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71399,8 +71399,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 269,
-    "doc_line": 220
+    "line": 271,
+    "doc_line": 222
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71408,8 +71408,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 305,
-    "doc_line": 255
+    "line": 308,
+    "doc_line": 258
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71417,8 +71417,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 469,
-    "doc_line": 404
+    "line": 474,
+    "doc_line": 409
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71426,8 +71426,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 500,
-    "doc_line": 434
+    "line": 507,
+    "doc_line": 441
    }
   ]
  },
@@ -71445,8 +71445,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 185,
-    "doc_line": 138
+    "line": 187,
+    "doc_line": 140
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71454,8 +71454,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 193,
-    "doc_line": 146
+    "line": 195,
+    "doc_line": 148
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71463,8 +71463,8 @@
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 236,
-    "doc_line": 188
+    "line": 238,
+    "doc_line": 190
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71472,8 +71472,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 270,
-    "doc_line": 221
+    "line": 272,
+    "doc_line": 223
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71481,8 +71481,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 306,
-    "doc_line": 256
+    "line": 309,
+    "doc_line": 259
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71490,8 +71490,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 470,
-    "doc_line": 405
+    "line": 475,
+    "doc_line": 410
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -71499,8 +71499,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 501,
-    "doc_line": 435
+    "line": 508,
+    "doc_line": 442
    }
   ]
  },
@@ -73996,8 +73996,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 166,
-    "doc_line": 119
+    "line": 168,
+    "doc_line": 121
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74005,8 +74005,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 267,
-    "doc_line": 218
+    "line": 269,
+    "doc_line": 220
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74014,8 +74014,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 303,
-    "doc_line": 253
+    "line": 306,
+    "doc_line": 256
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74023,8 +74023,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 467,
-    "doc_line": 402
+    "line": 472,
+    "doc_line": 407
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74032,8 +74032,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 498,
-    "doc_line": 432
+    "line": 505,
+    "doc_line": 439
    }
   ]
  },
@@ -74051,8 +74051,8 @@
     "page": 3,
     "page_id": "0006_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 205,
-    "doc_line": 158
+    "line": 207,
+    "doc_line": 160
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74060,8 +74060,8 @@
     "page": 5,
     "page_id": "0009_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 271,
-    "doc_line": 222
+    "line": 273,
+    "doc_line": 224
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74069,8 +74069,8 @@
     "page": 6,
     "page_id": "0010_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 307,
-    "doc_line": 257
+    "line": 310,
+    "doc_line": 260
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74078,8 +74078,8 @@
     "page": 21,
     "page_id": "0025_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 471,
-    "doc_line": 406
+    "line": 476,
+    "doc_line": 411
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -74087,8 +74087,8 @@
     "page": 22,
     "page_id": "0026_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 502,
-    "doc_line": 436
+    "line": 509,
+    "doc_line": 443
    }
   ]
  },
@@ -75585,8 +75585,8 @@
     "page": 2,
     "page_id": "0005_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 100,
-    "doc_line": 54
+    "line": 102,
+    "doc_line": 56
    },
    {
     "uid": "ihagrrep7cnr3709-10",

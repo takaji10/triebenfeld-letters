@@ -965,3 +965,16 @@ corrections:
 - {pad: app5371057-001, page: 14, find: "7. for the liquidation\n\n12. = 5 Tal. 6 dgl.", replace: "7. for the liquidation\n\n2. = 5 Tal. 16 dgl.", why: "row 7's expenses 2. and the fee column 5 Tal. 16, as the page's totals require (scan check, 2026-12-03)"}
 - {pad: app5371057-001, page: 20, find: "the confirmation of this contract must be sought from", replace: "the confirmation of this contract must be sought from\n\nFees: 1 Rthl[?] 8 Groschen, stamp 1 — 10 Groschen, fair copy — 6. | 1 Rthl[?] 8 Groschen, stamp — 6., fair copy — 6. | 8 Groschen, stamp 6., fair copy 2., service 2.", why: "the court's fee notes for Nro 1730-1732, in the margin (scan check, 2026-12-03)"}
 - {pad: app5371057-001, page: 21, find: "Princely Hohenlohe Patrimonial Court. Liquidation of costs", replace: "Princely Hohenlohe Patrimonial Court. Liquidation of costs\n\nFees: 8 Groschen, stamp 6., fair copy 2.", why: "the court's fee note for Nro 1733, in the margin (scan check, 2026-12-03)"}
+
+# I. HA GR, Rep. 7 C, Nr. 3570, the scan check of 2026-12-04 (Claude and two readers): the English follows the German.
+- {pad: ihagrrep7cnr3570-001, page: 1, find: "for the benefit of sold-off full officers", replace: "for the benefit of deserving officers", why: "zum Besten verdienst- / voller Officiers (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 1, find: "in Suprensten", replace: "in South Prussia", why: "in Südpreußen (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 1, find: "I note besides that", replace: "I note only further that", why: "Ich bemerke dabey nur noch (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 2, find: "at Your disposal", replace: "at Your present disposal", why: "zu Ewr. jezzigen Disposition (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 3, find: "a, Further, by death", replace: "c, Further, by death", why: "the item letter c (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 3, find: "b, In the same manner", replace: "d. In the same manner", why: "the item letter d (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 3, find: "c, the estates granted by royal favour of Dziejorzew", replace: "e.) the estates granted by royal favour of Dziejorzew", why: "the item letter e (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 7, find: "We have considered the important", replace: "We have considered in Our Royal mind the important", why: "in Unserm Königl. Gemüth erwogen (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 7, find: "to Us and to Our Royal House in Our Royal Heimath by the High-Born Prince", replace: "to Us and to Our Royal House by the High-Born Prince", why: "Gemüth, not Heimath: the phrase belongs with erwogen (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 8, find: "like other estates of Our South Prussian [uncertain: territories]", replace: "like the other estates of Our South Prussian vassals", why: "Unserer Süd-Preußischen Vasallen (scan check, 2026-12-04)"}
+- {pad: ihagrrep7cnr3570-001, page: 8, find: "he may bequeath the same therein", replace: "he may one day bequeath the same", why: "dereinst vererben (scan check, 2026-12-04)"}

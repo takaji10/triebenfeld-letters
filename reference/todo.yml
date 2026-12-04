@@ -420,7 +420,7 @@ items:
   - 'Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin
     audit'
   - 'Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions
-    in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) and 53/71/0/-/57 (21; read 2026-12-03, questions in t962); next Nr. 3570 (22). The readings of 2026-12-02 for this
+    in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03, questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in t963): group 4 done The readings of 2026-12-02 for this
     group, written after a usage-limit break, are set aside unused'
   - 'Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454
     (870)'
@@ -545,8 +545,10 @@ items:
     Ludwig of Hohenlohe-Ingelfingen and six other officers; it is the last holding of group 4 of the scan check
     (docs/SCAN_CHECK_PLAN.md). Claude reads it against the scans after 53/71/0/-/57
     (begun 2026-12-04) and puts the places the page does not settle on a spot sheet, each with a picture of the
-    line. When it is ready this item says so; to answer, ask Claude to open the spot sheet for Nr. 3570 (it
-    starts it on this computer at http://127.0.0.1:4103/).'
+    line. The sheet is ready (2026-12-04): four questions, the first whether to keep the edition''s standard
+    forms of the names (Prusimski, Trąbczyn, Oszny ...) or restore the scribes'' own spellings (Prusiemski,
+    Trobczyn, Osny ...), the others two unread signatures and one word. To answer, ask Claude to open the spot
+    sheet for Nr. 3570 (it starts it on this computer at http://127.0.0.1:4103/).'
   options:
   - Answered on the spot sheet
   - Leave them as transcribed

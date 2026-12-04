@@ -137,3 +137,21 @@ An AI model (Claude) proposed corrections to the transcription. A word was chang
 ### Summary and translation
 
 The model read the document whole and wrote a German summary. A second, separate run of the model checked the summary against the text and found no statement the text does not support. The English summary is a translation of the checked German one. The model also translated the transcribed pages. Eight corrections it proposed during translation rested on sense alone and were not applied; the English marks those words as uncertain.
+
+## The scan check (2026-12-04)
+
+The transcribed pages read word by word against the scans (docs/SCAN_CHECK_PLAN.md, group 4): five
+pairs of Sonnet readers, one pair at a time, every band opened; Claude settled the differences. Pages
+9-20 (the other officers' charters, never transcribed) were not read.
+
+- 34 corrections, each logged in transcription_decisions.csv; the English in eleven places. The
+  transcription was heavily garbled: "in Suprensten" (Südpreußen), "zum Besten verkauft voller" (verdienst-
+  voller), "Heimath ... un-" (Gemüth ... um), "Re- / sollen ... Neu / ern" (Va- / sallen ... Steu- / ern),
+  "Parteinenzum" (Pertinenzien), "darinnß verarben" (dereinst vererben), the item letters c, d, e.
+- Office marks added where both readers read them alike (office_notes.yml): "cito", "965." (p. 1), the
+  registry numbers 707., 706., 699. (pp. 5-7), "8. Munda / 8 Concepte" (p. 21). Others (the "Süd-Pr."
+  headings, a note "ad acta" under Hoym's signature on p. 21) one reader only or not legible: not added.
+- **Asked (t963)**: the names. The check of 2026-09-30 standardised the scribes' spellings in the
+  transcription (Prusiemski, Trobczyn, Szettlewel, Komiono, Osny/Ozny, Saniz, Duniow); restore them or
+  not. Also the signature under the letter of 9 August to Hoym (p. 5, transcribed "Hoym", which it cannot
+  be), the signatures at the foot of the charter (p. 8), and "enforeseten[??]" (read "vorerwehnten").

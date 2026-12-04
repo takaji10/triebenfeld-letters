@@ -133,6 +133,8 @@ prepared:
   - c-claude-witness
   - en: Twelve pages repeating one form of charter for the other six recipients were left untranscribed at the editor's choice.
     de: Zwölf Seiten, die dieselbe Urkundenform für die übrigen sechs Empfänger wiederholen, blieben auf Wunsch des Herausgebers untranskribiert.
+  - en: In December 2026 Claude and two AI readers compared the transcribed pages word by word with the scans and corrected them where the page is plain.
+    de: Im Dezember 2026 verglichen Claude und zwei KI-Leser die transkribierten Seiten Wort für Wort mit den Scans und korrigierten sie, wo die Seite eindeutig ist.
   translation:
   - l-claude
   - en: Corrections that Claude proposed during translation and that rested on sense alone were not applied, and the English marks those words as uncertain.
