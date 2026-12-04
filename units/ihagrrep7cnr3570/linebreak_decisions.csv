@@ -74,19 +74,19 @@
 1,8,425,426,¬,ge,schehn,geschehn,join,high,"joined form attested in DWDS (4,127 hits)",False,0,4127,0,,1,,"chts thun, noch daß solches von andern ge¬ || schehn veranlaßen oder gestatten, bey Ver¬"
 1,8,426,427,¬,Ver,meidung,Vermeidung,join,high,"joined form attested in DWDS (302,063 hits)",False,0,302063,0,,1,,"schehn veranlaßen oder gestatten, bey Ver¬ || meidung Unserer Allerhöchsten Ungnade und"
 1,8,429,430,-,gegenwär,tigen,gegenwärtigen,join,high,"joined form attested in DWDS (1,460,442 hits)",False,0,1460442,0,,1,,des zu Urkund haben Wir gegenwär- || tigen Donations-Brief Höchsteigenhändig
-1,8,438,439,¬,Mitcontra,signatur,Mitcontrasignatur,join,high,head is not a word on its own,False,0,0,0,0,1,,Zur gefälligen Mitzeichnung und Mitcontra¬ || signatur des Königl. pp Ministri Herrn
-1,9,443,445,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,10,445,447,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,11,447,449,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,12,449,451,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,13,451,453,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,14,453,455,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,15,455,457,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,16,457,459,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,17,459,461,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,18,461,463,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,19,463,465,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
-1,21,468,469,¬,Schenkungs,Urkunden,SchenkungsUrkunden,split,high,joined form unattested; both halves are real words,False,0,0,2,22,7,734991,en vom 9ten hujus habe ich die Schenkungs¬ || Urkunden
-1,22,493,494,-,Staats,Minister,StaatsMinister,join,high,"joined form attested in DWDS (104,039 hits)",False,0,104039,1,,3,,"3. vorigen Monats die von mir, dem Staats- || Minister Grafen von Hoym, wegen Verleihung"
-1,22,497,498,¬,allerunterthä,nigste,allerunterthänigste,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"nd andre Officiere, gethane allerunterthä¬ || nigste Vorschläge, huldreichst zu approbir"
-1,22,499,500,¬,Depar,tement,Departement,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,preußische Provinzial- und das Lehn-Depar¬ || tement hiebey zu Eurer Königlichen Majesta
+1,8,437,438,¬,Mitcontra,signatur,Mitcontrasignatur,join,high,head is not a word on its own,False,0,0,0,0,1,,Zur gefälligen Mitzeichnung und Mitcontra¬ || signatur des Königl. pp Ministri Herrn
+1,9,442,444,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,10,444,446,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,11,446,448,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,12,448,450,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,13,450,452,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,14,452,454,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,15,454,456,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,16,456,458,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,17,458,460,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,18,460,462,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,19,462,464,,not,not,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,(not transcribed) || (not transcribed)
+1,21,467,468,¬,Schenkungs,Urkunden,SchenkungsUrkunden,split,high,joined form unattested; both halves are real words,False,0,0,2,22,7,734991,en vom 9ten hujus habe ich die Schenkungs¬ || Urkunden
+1,22,492,493,-,Staats,Minister,StaatsMinister,join,high,"joined form attested in DWDS (104,039 hits)",False,0,104039,1,,3,,"3. vorigen Monats die von mir, dem Staats- || Minister Grafen von Hoym, wegen Verleihung"
+1,22,496,497,¬,allerunterthä,nigste,allerunterthänigste,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"nd andre Officiere, gethane allerunterthä¬ || nigste Vorschläge, huldreichst zu approbir"
+1,22,498,499,¬,Depar,tement,Departement,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,preußische Provinzial- und das Lehn-Depar¬ || tement hiebey zu Eurer Königlichen Majesta

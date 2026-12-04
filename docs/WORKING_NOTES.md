@@ -6278,3 +6278,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   refuses any command whose heredoc body holds a backslash, quoted delimiter or not, and says to use the Write
   tool. A heredoc without a backslash, a here-string (<<<) and a backslash outside a heredoc pass. Tested on
   seven cases and proved to fire in the session that added it. CLAUDE.md, "Lessons go into the repository", 4.
+- **Applying a spot sheet's answers that keep the transcription** (group 4, 2026-12-04): most answers
+  confirm what is written and change nothing; apply only the ones that differ, and say which were kept. An
+  English correction may span the page's paragraphs: write the `find` in double quotes with `\n\n` between
+  them (the signatures at the foot of Nr. 3570's charter). Removing a corpus line shifts the page map: the
+  pattern is `scratch/scan_check/g4/apply_sheet_answers.py` (after apply_u199.py).

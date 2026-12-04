@@ -153,3 +153,8 @@ band opened); Claude settled every difference on the bands. The readings of 2026
 - Also asked: the Protocollant's signature (p. 11, "Myrodow[...?]").
 - Noted, not filled in: a vertical note in the left margin of p. 17, read in part by one reader only
   ("General[?] mit [...] 18 ggl[?] Stempel[?]"); p. 13's "Trąbczyn" may be written "Trąpczyn".
+- **The spot sheet answered** (the editor, 2026-12-04, t962): **one Hufe**, in all seven places (§ I
+  "eine Hufe schreibe Eine Hufe", § II, § III, § VI, "pro Hufe" on p. 5, and the court's two papers of
+  23 May on p. 20). The transcription stands, and with it Erbet's biography, the summaries and the
+  holding's page. The Protocollant's signature (p. 11) is "Ogrodowicz", the editor's own reading under
+  "Something else", for "Myrodow[...?]"; the English follows.

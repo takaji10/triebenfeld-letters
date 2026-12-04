@@ -133,3 +133,8 @@ Group 4 is done; what remains of the plan is the large holdings (Oe 1 Bü 14525,
 **The three sheets of group 4 as one** (2026-12-04, the editor's word): `spot_sheets/scan_check_group4/`
 (committed; 21 questions, t959, t962, t963), served at http://127.0.0.1:4110/ by `queries.py --dir`. The
 sheets in `review/` that it was built from are superseded.
+
+**The sheet answered** (2026-12-04): applied by `scratch/scan_check/g4/apply_sheet_answers.py`. Oe 1 U 199:
+"dahin", "Unserer", "Reck"; 53/71/0/-/57: one Hufe throughout, the Protocollant Ogrodowicz; Nr. 3570: two
+signatures at the charter's foot, Hoym and Goldbeck. Two readings the editor could not settle stand as
+transcribed (NEEDS_CONFIRMATION). t959, t962 and t963 closed.

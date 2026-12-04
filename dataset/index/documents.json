@@ -7443,7 +7443,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 22,
-  "n_lines": 452,
+  "n_lines": 451,
   "scans": [
    {
     "page": 1,
@@ -7556,7 +7556,7 @@
     "image": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg"
    }
   ],
-  "uncertainty_count": 8,
+  "uncertainty_count": 6,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -19778,10 +19778,10 @@
     "image": "APP_53_71_0_57_0023_a-L1_21.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 7,
+  "mentions": 8,
   "places_named": 12,
   "estates": [
    "trabczyn"

@@ -40,7 +40,7 @@
 1,8,162,163,-,Ver,besserung,Verbesserung,join,high,"joined form attested in DWDS (2,107,208 hits)",False,0,2107208,0,,1,,schaft und immer steigende Cultur und Ver- || besserung des Hütten Wesens gleichfalls di
 1,8,177,179,,den,den,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,den || den Fall des Ausganges Meines Mannsstammes
 1,9,180,181,-,Vor,behaltes,Vorbehaltes,join,high,"joined form attested in DWDS (358,734 hits)",False,0,358734,2,,1,,"ey zu verfügen. Theils vermöge dieses Vor- || behaltes, theils vermöge Meines eigenen Re"
-1,9,181,182,-,Rech,tes,Rechtes,join,high,"joined form attested in DWDS (5,918,341 hits)",False,0,5918341,1,,1,,"altes, theils vermöge Meines eigenen Rech- || tes verordne Ich daher, daß Falls Meine mä"
+1,9,181,182,-,Rech,tes,Rechtes,join,high,"joined form attested in DWDS (5,918,341 hits)",False,0,5918341,0,,1,,"altes, theils vermöge Meines eigenen Rech- || tes verordne Ich daher, daß Falls Meine mä"
 1,9,182,183,-,männ,liche,männliche,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,," verordne Ich daher, daß Falls Meine männ- || liche Descendenz in allen dreien Linien Me"
 1,9,187,188,-,Altham,mer,Althammer,join,high,"joined form attested in DWDS (6,574 hits)",False,0,6574,0,,1,,"I. Die Güter Schlawentziz, Byrawa, Altham- || mer, Lassowitz nebst denen dazu gehörigen"
 1,9,190,191,-,zuzu,kaufendem,zuzukaufendem,split,high,joined form unattested; both halves are real words,False,0,63,0,1874,1,6538,"ute Byttkow, und dem allenfalls noch zuzu- || kaufendem Gute Landsberg, meiner älte-"
@@ -64,7 +64,7 @@
 1,12,258,259,¬,vorge,legten,vorgelegten,join,high,"joined form attested in DWDS (352,714 hits)",False,0,352714,0,,1,,tein Ingelfingen mit dem Subscripto vorge¬ || legten Originali nach erfolgter genauen
 1,12,264,266,,fidem,Fidem,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,fidem || Fidem publicam beglaubigt und attestiret.
 1,13,270,271,-,Audi,teur,Auditeur,split,high,joined form unattested; both halves are real words,False,0,302,0,819348,1,720,Königl. Gouvernements Audi- || teur alhier.
-1,13,272,273,¬,Rech,te,Rechte,join,high,joined form occurs elsewhere in this corpus,False,1,,1,,1,,zen Innhalte und der darin̄ nach dem Rech¬ || te der Erstgeburt vorgeschriebenen Success
+1,13,272,273,¬,Rech,te,Rechte,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,zen Innhalte und der darin̄ nach dem Rech¬ || te der Erstgeburt vorgeschriebenen Success
 1,13,273,274,¬,Ord,nung,Ordnung,join,high,"joined form attested in DWDS (2,099,451 hits)",False,0,2099451,0,,1,,stgeburt vorgeschriebenen Successions-Ord¬ || nung aus Königlicher Macht Vollkommenheit 
 1,13,278,279,-,Un,sern,Unsern,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,"wige Zeiten gelten soll; jedoch Uns an Un- || sern Rechten und den Verbindlichkeiten, we"
 1,14,290,291,-,sämtli,chen,sämtlichen,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,"fehlen und gebieten demnach Unsern sämtli- || chen Ober Landes Collegiis, wie auch allen"

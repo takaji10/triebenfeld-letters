@@ -1626,6 +1626,14 @@ written until there is a witness or a better scan.
 
 ## Readings, the other holdings
 
+- **The scan check, group 4: two readings the editor could not settle** (the spot sheet, answered
+  2026-12-04; t959, t963). **Oe 1 U 199**, p. 2: the last word of the line before "zu er seine Häuser"
+  stands as transcribed, "wie". One reader of the scan check read "wo" (giving "wozu er ... bestimme",
+  the sense the English follows: "for which he designates"), the other "und". **I. HA GR, Rep. 7 C,
+  Nr. 3570**, p. 5: the signature under the letter of 9 August 1796 from Berlin to Count Hoym stands as
+  transcribed, "Hoym / [Glodk?]", though a letter addressed to Hoym is not signed by him; neither reader
+  could read it. A fresh look at the scan, or a second copy of the letter, would settle either.
+
 - **APP 53/968/0/-/782** (the contract of 1820 with the teacher Samuel
   Adolph, added 2026-10-25; `units/app539680782/notes.md`): the transcription
   is the editor's own, corrected against the scan 2026-12-01 (t953). The line division was ruled by the

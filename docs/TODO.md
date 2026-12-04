@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 3 question, 2 decision, 4 task, 14 claude, 8 waiting.
+28 open: 2 decision, 4 task, 14 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -247,21 +247,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Large, each a project of its own: Oe 1 Bü 14525 (165 pages), Oe 1 Bü 14526 (287) and Oe 1 Bü 9454 (870)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
 
-- [ ] **The scan check, Oe 1 U 199: nine readings in the King's confirmation of the Hohenlohe entail that the scans do not settle** (`t959-scan-check-u199-questions`, question). Oe 1 U 199 is Friedrich Wilhelm III's charter of 19 December 1805 confirming the family
-      entail of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, the deed that bound
-      Zagórów, Trąbczyn and the other South Prussian estates to one heir. Its
-      transcription was read word by word against the scans on 2026-12-03 (two Sonnet
-      readers per page and Claude; docs/SCAN_CHECK_PLAN.md) and corrected in 21 places
-      where the page is plain. Nine places the page does not settle, among them a place
-      name (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and
-      four words that change a sentence. Each is on a spot sheet with a picture of the
-      line. All three sheets of the scan check's group 4 are served as one (21
-      questions; the folder spot_sheets/scan_check_group4/): ask Claude to open the spot
-      sheet, at http://127.0.0.1:4110/, or on this computer double-click
-      spot_sheets/scan_check_group4/open.cmd.
-      Options: Answered on the spot sheet / Leave them as transcribed
-      Concerns: [Oe 1 U 199](/sources/oe1u199/)
-
 - [ ] **Check whether the other "Ruthen" (rods) in the documents are square rods** (`t961-rods-or-square-rods`, claude). In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to
       read "14 □R.": the square sign before the R makes it square rods (Quadratruthen),
       a measure of area, not rods, a measure of length (the scan check of 2026-12-03).
@@ -273,37 +258,3 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       English become square rods; a true length stays rods. Each change is logged and
       reported to you by document.
       Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
-
-- [ ] **APP 53/71/0/-/57: did Christoph Erbet lease one Hufe of the Trąbczyn forest in 1806, or nine?** (`t962-erbet-one-hufe-or-nine`, question). APP 53/71/0/-/57 is the court record of 31 March 1806 by which Triebenfeld, for Prince
-      Hohenlohe-Ingelfingen, let a parcel of the Trąbczyn forest to the settler
-      Christoph Erbet in hereditary lease. The edition says one Hufe (30 Morgen). On the
-      scan check of 2026-12-03 one reader read "neun Hufen schreiben Neun Hufen" (nine)
-      in the contract and twice in the court's papers of 23 May; the other kept "eine
-      Hufe". In this hand a final e and an n look alike, and the contract's own sums fit
-      one Hufe (a yearly rent of 30 Reichsthaler, "15 Reichsthaler pro Hufe"). Erbet's
-      biography, the summaries and the holding's page wait on your answer. Seven places,
-      each with a picture, and the clerk's signature, are on a spot sheet. All three
-      sheets of the scan check's group 4 are served as one (21 questions; the folder
-      spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at
-      http://127.0.0.1:4110/, or on this computer double-click
-      spot_sheets/scan_check_group4/open.cmd.
-      Options: Answered on the spot sheet / Leave it as one Hufe
-      Concerns: [53/71/0/-/57](/sources/app5371057/)
-
-- [ ] **The scan check, Nr. 3570: the readings in the file on the King's gifts of 1796 that the scans do not settle** (`t963-scan-check-3570-questions`, question). I. HA GR, Rep. 7 C, Nr. 3570 is the Prussian administration's file on the charters of
-      August 1796 by which Friedrich Wilhelm II gave estates confiscated after the
-      Polish uprising of 1794 to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen and
-      six other officers; it is the last holding of group 4 of the scan check
-      (docs/SCAN_CHECK_PLAN.md). Claude reads it against the scans after 53/71/0/-/57
-      (begun 2026-12-04) and puts the places the page does not settle on a spot sheet,
-      each with a picture of the line. The sheet is ready (2026-12-04). The first
-      question is answered (the editor, 2026-12-04: restore the scribes' spellings and
-      teach the index the variants; done the same day: Prusiemski, Trobczyn, Osny, Ozny,
-      Komiono, Saniz, Duniow, Szettlewel and Szettlewell restored where the earlier
-      transcription or both readers had them). Open: two unread signatures and one word.
-      All three sheets of the scan check's group 4 are served as one (21 questions; the
-      folder spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at
-      http://127.0.0.1:4110/, or on this computer double-click
-      spot_sheets/scan_check_group4/open.cmd.
-      Options: Answered on the spot sheet / Leave them as transcribed
-      Concerns: [Nr. 3570](/sources/ihagrrep7cnr3570/)

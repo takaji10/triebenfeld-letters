@@ -9,6 +9,7 @@ sheets so that I can easily access them. Serve all three as one").
   holdings: Oe 1 U 199 (to-do t959), 53/71/0/-/57 (t962) and I. HA GR, Rep. 7 C, Nr. 3570 (t963).
   `sheet.csv` holds the questions (each row names its holding in the `unit` column), `spot_img/` the
   pictures, and `sheet_answers.json` the answers as they are given.
+  Answered by the editor and applied on 2026-12-04 (t959, t962, t963 closed).
 
 Claude serves a sheet for the editor (CLAUDE.md, "Claude serves the spot sheets"):
 

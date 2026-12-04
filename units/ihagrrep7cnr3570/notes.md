@@ -164,3 +164,9 @@ pairs of Sonnet readers, one pair at a time, every band opened; Claude settled t
   Oszyny, Hauland Trąbczyński; p. 7 Trąbczyn). The index matches them all: Trobcz[yi]n added to Trąbczyn,
   Komiono to Kamionna, Saniz to Sanitz (Prusiemski and Szettlewel it already matched; ſ is read as s).
   No place or person found in the document before is lost. The English keeps the standard forms.
+- **The rest of the spot sheet answered** (the editor, 2026-12-04, t963). The foot of the charter (p. 8)
+  has two signatures, Hoym and Goldbeck: the third line "Me[?]od[k?]" is removed, the two names stand in
+  that order, and the English follows. "enforeseten[??]" (p. 8) is kept as transcribed at the editor's
+  word (Claude and one reader read "vorerwehnten"). Left open: the signature under the letter of 9 August
+  1796 to Count Hoym (p. 5), transcribed "Hoym / [Glodk?]", which the editor could not read either; it
+  stands as transcribed (NEEDS_CONFIRMATION, "Readings, the other holdings").

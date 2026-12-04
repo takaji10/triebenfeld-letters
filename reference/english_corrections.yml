@@ -978,3 +978,6 @@ corrections:
 - {pad: ihagrrep7cnr3570-001, page: 7, find: "to Us and to Our Royal House in Our Royal Heimath by the High-Born Prince", replace: "to Us and to Our Royal House by the High-Born Prince", why: "Gemüth, not Heimath: the phrase belongs with erwogen (scan check, 2026-12-04)"}
 - {pad: ihagrrep7cnr3570-001, page: 8, find: "like other estates of Our South Prussian [uncertain: territories]", replace: "like the other estates of Our South Prussian vassals", why: "Unserer Süd-Preußischen Vasallen (scan check, 2026-12-04)"}
 - {pad: ihagrrep7cnr3570-001, page: 8, find: "he may bequeath the same therein", replace: "he may one day bequeath the same", why: "dereinst vererben (scan check, 2026-12-04)"}
+- {pad: oe1u199-001, page: 15, find: "\n\nRech", replace: "\n\nReck", why: "the countersignature read Reck (the editor's answer on the spot sheet, 2026-12-04, t959)"}
+- {pad: app5371057-001, page: 11, find: "Myrodow[text lost]", replace: "Ogrodowicz", why: "the Protocollant's signature read Ogrodowicz (the editor's answer on the spot sheet, 2026-12-04, t962)"}
+- {pad: ihagrrep7cnr3570-001, page: 8, find: "Ad contrasignandum\n\nGoldbeck\n\nHoym\n\nMe[?]od[k?] For the obliging", replace: "Ad contrasignandum\n\nHoym\n\nGoldbeck\n\nFor the obliging", why: "two signatures, Hoym and Goldbeck (the editor's answer on the spot sheet, 2026-12-04, t963)"}

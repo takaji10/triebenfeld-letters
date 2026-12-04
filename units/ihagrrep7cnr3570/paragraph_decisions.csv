@@ -83,29 +83,28 @@
 1,375,break,high,rubric,0.9,35,39,"Namenhaben wie sie wollen, erb- und",699.
 1,379,break,high,short_line,0.17,7,40,eignen.,Wir thun auch solches hiemit und in
 1,434,break,high,short_line,0.65,26,40,"Berlin, d. 9. August 1796.",Ad contrasignandum
-1,435,break,high,short_line+column,0.45,18,40,Ad contrasignandum,Goldbeck
-1,436,break,high,short_line+column,0.2,8,40,Goldbeck,Hoym
-1,437,break,high,short_line+column,0.1,4,40,Hoym,Me[?]od[k?]
-1,438,run,review,short_line,0.28,11,40,Me[?]od[k?],Zur gefälligen Mitzeichnung und Mitcontra¬
-1,470,break,high,rubric+short_line,0.21,8,39,Urkunden,"1. Für den Fürsten zu Hohenlohe Ingelfingen,"
-1,471,break,high,rubric,1.13,44,39,"1. Für den Fürsten zu Hohenlohe Ingelfingen,","2. für den Obristen und Commandeur v Sanitz,"
-1,472,break,high,rubric,1.13,44,39,"2. für den Obristen und Commandeur v Sanitz,",3. für den General Major v. Blücher
-1,473,break,high,rubric,0.9,35,39,3. für den General Major v. Blücher,4. für den General Lieutenant v. Dolffs
-1,474,break,high,rubric,1.0,39,39,4. für den General Lieutenant v. Dolffs,5. für den Major v. Pontanus
-1,475,break,high,rubric,0.72,28,39,5. für den Major v. Pontanus,6. für den Lieutenant v. Holzendorff
-1,476,break,high,rubric,0.92,36,39,6. für den Lieutenant v. Holzendorff,"7. für den General Major v. Larisch,"
-1,484,break,high,short_line,0.69,27,39,Breslau d. 20. August 1796.,Hoym
-1,485,break,high,short_line+column,0.1,4,39,Hoym,An
-1,486,run,review,short_line,0.05,2,39,An,des Königl. Würklich Geheimen Etats und Justitz
-1,489,break,high,rubric+short_line,0.23,9,39,Excellenz,8. Munda
-1,502,break,high,rubric,0.73,36,49,Vollziehung die Schenckungs-Urkunden,"1, für den Fürsten von Hohenlohe-Ingelfingen;"
-1,503,break,high,rubric,0.92,45,49,"1, für den Fürsten von Hohenlohe-Ingelfingen;","2, für den bey dem Regiment Fürst von Hohenlohe stehenden"
-1,505,break,high,rubric+short_line,0.71,35,49,Obristen und Commandeur von Sanitz;,"3, für den General-Major von Blücher,"
-1,506,break,high,rubric,0.76,37,49,"3, für den General-Major von Blücher,","4, für den General-Lieutenant von Dolffs;"
-1,507,break,high,rubric,0.84,41,49,"4, für den General-Lieutenant von Dolffs;","5, für den Major von Pontanus;"
-1,508,break,high,rubric,0.61,30,49,"5, für den Major von Pontanus;","6, für den Lieutenant von Holtzendorff; und"
-1,509,break,high,rubric,0.88,43,49,"6, für den Lieutenant von Holtzendorff; und","7, für den General-Major von Larisch;"
-1,513,break,high,short_line+column,0.08,4,49,Hoym,Goldbeck
-1,514,run,review,short_line,0.16,8,49,Goldbeck,Berlin den 9ten und Breslau den 20ten August 1796.
-1,516,break,high,short_line+column,0.69,34,49,vollzogen und[?]. d. 26. Aug. 1796,Goldbeck
-1,517,break,high,short_line+column,0.16,8,49,Goldbeck,An Seine Königliche Majestaet.
+1,435,break,high,short_line+column,0.45,18,40,Ad contrasignandum,Hoym
+1,436,break,high,short_line+column,0.1,4,40,Hoym,Goldbeck
+1,437,run,review,short_line,0.2,8,40,Goldbeck,Zur gefälligen Mitzeichnung und Mitcontra¬
+1,469,break,high,rubric+short_line,0.21,8,39,Urkunden,"1. Für den Fürsten zu Hohenlohe Ingelfingen,"
+1,470,break,high,rubric,1.13,44,39,"1. Für den Fürsten zu Hohenlohe Ingelfingen,","2. für den Obristen und Commandeur v Sanitz,"
+1,471,break,high,rubric,1.13,44,39,"2. für den Obristen und Commandeur v Sanitz,",3. für den General Major v. Blücher
+1,472,break,high,rubric,0.9,35,39,3. für den General Major v. Blücher,4. für den General Lieutenant v. Dolffs
+1,473,break,high,rubric,1.0,39,39,4. für den General Lieutenant v. Dolffs,5. für den Major v. Pontanus
+1,474,break,high,rubric,0.72,28,39,5. für den Major v. Pontanus,6. für den Lieutenant v. Holzendorff
+1,475,break,high,rubric,0.92,36,39,6. für den Lieutenant v. Holzendorff,"7. für den General Major v. Larisch,"
+1,483,break,high,short_line,0.69,27,39,Breslau d. 20. August 1796.,Hoym
+1,484,break,high,short_line+column,0.1,4,39,Hoym,An
+1,485,run,review,short_line,0.05,2,39,An,des Königl. Würklich Geheimen Etats und Justitz
+1,488,break,high,rubric+short_line,0.23,9,39,Excellenz,8. Munda
+1,501,break,high,rubric,0.73,36,49,Vollziehung die Schenckungs-Urkunden,"1, für den Fürsten von Hohenlohe-Ingelfingen;"
+1,502,break,high,rubric,0.92,45,49,"1, für den Fürsten von Hohenlohe-Ingelfingen;","2, für den bey dem Regiment Fürst von Hohenlohe stehenden"
+1,504,break,high,rubric+short_line,0.71,35,49,Obristen und Commandeur von Sanitz;,"3, für den General-Major von Blücher,"
+1,505,break,high,rubric,0.76,37,49,"3, für den General-Major von Blücher,","4, für den General-Lieutenant von Dolffs;"
+1,506,break,high,rubric,0.84,41,49,"4, für den General-Lieutenant von Dolffs;","5, für den Major von Pontanus;"
+1,507,break,high,rubric,0.61,30,49,"5, für den Major von Pontanus;","6, für den Lieutenant von Holtzendorff; und"
+1,508,break,high,rubric,0.88,43,49,"6, für den Lieutenant von Holtzendorff; und","7, für den General-Major von Larisch;"
+1,512,break,high,short_line+column,0.08,4,49,Hoym,Goldbeck
+1,513,run,review,short_line,0.16,8,49,Goldbeck,Berlin den 9ten und Breslau den 20ten August 1796.
+1,515,break,high,short_line+column,0.69,34,49,vollzogen und[?]. d. 26. Aug. 1796,Goldbeck
+1,516,break,high,short_line+column,0.16,8,49,Goldbeck,An Seine Königliche Majestaet.

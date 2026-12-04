@@ -116,3 +116,11 @@ used (CLAUDE.md, "NEVER MAKE ANYTHING UP").
   (p. 2); "Wohnhäuser" or "Wohnhäusern" (p. 3); "vor Allem" or "von Allen" (p. 5); "daher", "dafür"
   or "dahin" (p. 7); "Byttkow" or "Byllkow" (p. 9); "in der Fortpflanzung" (ihr or ihm, p. 11);
   "Unsere" or "Unseren" (p. 14); the countersignature "Rech" or "Reck" (p. 15).
+- **The spot sheet answered** (the editor, 2026-12-04, t959). Applied: "dahin" (p. 7, "dahin gearbeitet
+  ... daß"), "Unserer" (p. 14, the editor's own reading under "Something else"), "Reck" (p. 15, the
+  countersignature; the English follows). The English already read "worked towards" and "Our vassals", and
+  is not changed for those two. Kept as transcribed at the editor's word: "bestimme" (p. 2), "Wohnhäuser"
+  (p. 3), "vor Allem" (p. 5), "Byttkow" (p. 9, though both readers read "Byllkow" there), "der" (p. 11).
+  Left open: "wie" (p. 2), which the editor could not tell from "wo" or "und"; it stands as transcribed
+  (NEEDS_CONFIRMATION, "Readings, the other holdings"). Reck is very probably the minister of justice of
+  these years (Claude); nothing in the edition confirms it, and no person entry is made.

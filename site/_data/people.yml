@@ -2641,15 +2641,15 @@
   name: "Ogrodowicz"
   heading: "Ogrodowicz"
   heading_de: "Ogrodowicz"
-  count: 3
-  docs: 3
+  count: 4
+  docs: 4
   eras: ["hohenlohe"]
   life: "documented 1806"
   life_de: "belegt 1806"
   bio: "Official who certified the hereditary leases of 1806 by which Prince Hohenlohe-Ingelfingen let the land of his Zagórów estates to settlers."
   bio_de: "Ein Beamter, der in den Beglaubigungen der Erbpachtverträge von 1806 genannt wird."
   span: "1806"
-  letters: [{id: "8", uid: "oe1bu14526-8", url: "/documents/oe1bu14526/8/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "7", uid: "oe1bu14526-7", url: "/documents/oe1bu14526/7/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "6", uid: "oe1bu14526-6", url: "/documents/oe1bu14526/6/", unit_label: "Oe 1 Bü 14526", n: 1}]
+  letters: [{id: "8", uid: "oe1bu14526-8", url: "/documents/oe1bu14526/8/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "1", uid: "app5371057-1", url: "/documents/app5371057/1/", unit_label: "APP 53/71/0/-/57", n: 1}, {id: "7", uid: "oe1bu14526-7", url: "/documents/oe1bu14526/7/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "6", uid: "oe1bu14526-6", url: "/documents/oe1bu14526/6/", unit_label: "Oe 1 Bü 14526", n: 1}]
 - slug: "oppenheimer"
   name: "Oppenheimer"
   heading: "Oppenheimer"
