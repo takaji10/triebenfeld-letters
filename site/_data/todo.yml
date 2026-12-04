@@ -535,8 +535,9 @@ groups:
       on 2026-12-03 (two Sonnet readers per page and Claude; docs/SCAN_CHECK_PLAN.md) and corrected in
       21 places where the page is plain. Nine places the page does not settle, among them a place name
       (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and four words that change
-      a sentence. Each is on a spot sheet with a picture of the line. To answer, ask Claude to open the
-      spot sheet for Oe 1 U 199: it starts it on this computer at http://127.0.0.1:4101/.'
+      a sentence. Each is on a spot sheet with a picture of the line. All three sheets of the scan check''s
+      group 4 are served as one (21 questions; the folder spot_sheets/scan_check_group4/): ask Claude
+      to open the spot sheet, at http://127.0.0.1:4110/, or on this computer double-click spot_sheets/scan_check_group4/open.cmd.'
     points: []
     options:
     - Answered on the spot sheet
@@ -547,7 +548,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: d9f27916
+    h: 6477dfce
   - id: t961-rods-or-square-rods
     title: Check whether the other "Ruthen" (rods) in the documents are square rods
     kind: claude
@@ -586,8 +587,9 @@ groups:
       Hufe". In this hand a final e and an n look alike, and the contract''s own sums fit one Hufe (a
       yearly rent of 30 Reichsthaler, "15 Reichsthaler pro Hufe"). Erbet''s biography, the summaries and
       the holding''s page wait on your answer. Seven places, each with a picture, and the clerk''s signature,
-      are on a spot sheet. To answer, ask Claude to open the spot sheet for 53/71/0/-/57: it starts it
-      on this computer at http://127.0.0.1:4102/.'
+      are on a spot sheet. All three sheets of the scan check''s group 4 are served as one (21 questions;
+      the folder spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at http://127.0.0.1:4110/,
+      or on this computer double-click spot_sheets/scan_check_group4/open.cmd.'
     points: []
     options:
     - Answered on the spot sheet
@@ -598,7 +600,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: d56ea5fd
+    h: 30d8d14f
   - id: t963-scan-check-3570-questions
     title: 'The scan check, Nr. 3570: the readings in the file on the King''s gifts of 1796 that the scans
       do not settle'
@@ -611,8 +613,9 @@ groups:
       with a picture of the line. The sheet is ready (2026-12-04): four questions, the first whether to
       keep the edition''s standard forms of the names (Prusimski, Trąbczyn, Oszny ...) or restore the
       scribes'' own spellings (Prusiemski, Trobczyn, Osny ...), the others two unread signatures and one
-      word. To answer, ask Claude to open the spot sheet for Nr. 3570 (it starts it on this computer at
-      http://127.0.0.1:4103/).'
+      word. All three sheets of the scan check''s group 4 are served as one (21 questions; the folder
+      spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at http://127.0.0.1:4110/, or
+      on this computer double-click spot_sheets/scan_check_group4/open.cmd.'
     points: []
     options:
     - Answered on the spot sheet
@@ -623,7 +626,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: a1a56d00
+    h: ccf94fed
 counts:
   question: 3
   decision: 2

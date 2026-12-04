@@ -6257,3 +6257,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   And: the check of 2026-09-30 standardised the scribes' names in some transcriptions (Nr. 3570 notes,
   "Corrections"); under the rule that a transcription is not tidied, whether to restore them is put to the
   editor (t963), since the index of people and places matches the standard forms.
+- **Spot sheets can be committed** (the editor, 2026-12-04: "build and commit the spot sheets so that I can
+  easily access them. Serve all three as one"). `pipeline/review/queries.py --dir <folder>` serves a sheet
+  kept outside `review/`: its pictures in `<folder>/spot_img/`, its answers beside it; rows from several
+  holdings name theirs in a `unit` column (`--unit` then only names a home holding). The group 4 sheets are
+  one sheet in `spot_sheets/scan_check_group4/` (README there; `open.cmd` for a double-click on the
+  desktop), served at http://127.0.0.1:4110/. Commit `sheet_answers.json` when the answers are applied.

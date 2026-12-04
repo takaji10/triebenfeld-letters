@@ -129,3 +129,7 @@ charters, were never transcribed (the holding's own choice) and were not read; a
 stopped. The check of 2026-09-30 had standardised the scribes' names in the transcription; whether to
 restore them is the editor's question (t963). Sheet: `review/ihagrrep7cnr3570/scan_check_3570.csv`, port 4103.
 Group 4 is done; what remains of the plan is the large holdings (Oe 1 Bü 14525, 14526, 9454).
+
+**The three sheets of group 4 as one** (2026-12-04, the editor's word): `spot_sheets/scan_check_group4/`
+(committed; 21 questions, t959, t962, t963), served at http://127.0.0.1:4110/ by `queries.py --dir`. The
+sheets in `review/` that it was built from are superseded.

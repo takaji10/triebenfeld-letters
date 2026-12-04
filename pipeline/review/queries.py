@@ -217,10 +217,13 @@ def main():
     ap.add_argument('--sheet', default='open_queries.csv',
                     help='a question sheet in review/<slug>/; its answers go to '
                          '<sheet>_answers.json (open_queries.csv keeps query_answers.json)')
+    ap.add_argument('--dir', help='serve a sheet kept in this folder (its pictures in <dir>/spot_img/, its '
+                                  'answers beside it) instead of review/<slug>/: a sheet committed to the '
+                                  'repository, its rows naming their holding in a `unit` column (2026-12-04)')
     a = ap.parse_args()
     slug = unitlib.resolve_unit(a.unit)
     unit = unitlib.one_unit(slug)
-    rev = unitlib.review_dir(slug)
+    rev = os.path.abspath(a.dir) if a.dir else unitlib.review_dir(slug)
     sheet = os.path.join(rev, a.sheet)
     stem = os.path.splitext(a.sheet)[0]
     store = os.path.join(rev, 'query_answers.json' if stem == 'open_queries'

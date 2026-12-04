@@ -474,7 +474,7 @@ items:
     2026-12-03 (two Sonnet readers per page and Claude; docs/SCAN_CHECK_PLAN.md) and corrected in 21 places
     where the page is plain. Nine places the page does not settle, among them a place name (Byttkow or
     Byllkow), the countersignature at the foot (Rech or Reck) and four words that change a sentence. Each
-    is on a spot sheet with a picture of the line. To answer, ask Claude to open the spot sheet for Oe 1 U 199: it starts it on this computer at http://127.0.0.1:4101/.'
+    is on a spot sheet with a picture of the line. All three sheets of the scan check''s group 4 are served as one (21 questions; the folder spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at http://127.0.0.1:4110/, or on this computer double-click spot_sheets/scan_check_group4/open.cmd.'
   options:
   - Answered on the spot sheet
   - Leave them as transcribed
@@ -525,8 +525,7 @@ items:
     in the contract and twice in the court''s papers of 23 May; the other kept "eine Hufe". In this hand a final
     e and an n look alike, and the contract''s own sums fit one Hufe (a yearly rent of 30 Reichsthaler, "15
     Reichsthaler pro Hufe"). Erbet''s biography, the summaries and the holding''s page wait on your answer. Seven
-    places, each with a picture, and the clerk''s signature, are on a spot sheet. To answer, ask Claude to open
-    the spot sheet for 53/71/0/-/57: it starts it on this computer at http://127.0.0.1:4102/.'
+    places, each with a picture, and the clerk''s signature, are on a spot sheet. All three sheets of the scan check''s group 4 are served as one (21 questions; the folder spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at http://127.0.0.1:4110/, or on this computer double-click spot_sheets/scan_check_group4/open.cmd.'
   options:
   - Answered on the spot sheet
   - Leave it as one Hufe
@@ -547,8 +546,7 @@ items:
     (begun 2026-12-04) and puts the places the page does not settle on a spot sheet, each with a picture of the
     line. The sheet is ready (2026-12-04): four questions, the first whether to keep the edition''s standard
     forms of the names (Prusimski, Trąbczyn, Oszny ...) or restore the scribes'' own spellings (Prusiemski,
-    Trobczyn, Osny ...), the others two unread signatures and one word. To answer, ask Claude to open the spot
-    sheet for Nr. 3570 (it starts it on this computer at http://127.0.0.1:4103/).'
+    Trobczyn, Osny ...), the others two unread signatures and one word. All three sheets of the scan check''s group 4 are served as one (21 questions; the folder spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at http://127.0.0.1:4110/, or on this computer double-click spot_sheets/scan_check_group4/open.cmd.'
   options:
   - Answered on the spot sheet
   - Leave them as transcribed
