@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-28 open: 2 decision, 4 task, 14 claude, 8 waiting.
+28 open: 1 decision, 5 task, 14 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -198,19 +198,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## APP 53/968/0/-/669 - Breyer's notebooks
 
-- [ ] **Add Honrichs's 1808 permission at Sophiental? (IMG_5189 on hold)** (`t925-add-the-bruntsch-list`, decision). IMG_5189 (the 1838 Bruntsch list) is on hold until you look at it again. On IMG_5190 /
-      IMG_5208 (Honrichs, 1808): the entry records the 1808 marriage banns at Sophiental
-      (Olchowo, one of Prince Hohenlohe's 1805 colonies) of schoolmaster Peter Abraham
-      Piper, with "die Erlaubnis hierzu" granted by Honrichs as "Fürstl. Hohenlohescher
-      Comissarius Trompczin 1808". Its relevance is modest but concrete: it is a dated
-      witness that Hohenlohe's estate commissary at Trąbczyn was still exercising
-      authority over the colonies in 1808, after the Governing Commission returned the
-      estates to Michalina Dąbska in July 1807 (corroborating the January 1808
-      patrimonial court papers already noted in the Hohenlohe era). It is supporting
-      detail rather than essential — worth adding if you want every trace of the
-      1807-1808 transition, or fine to leave out.
-      Options: Add the Honrichs 1808 entry / Leave the Honrichs 1808 entry out
-      Concerns: [Breyer's notebook, July 1936](/sources/app539680669/), [Honrichs](/people/honrichs/)
+- [ ] **IMG_5189, the Bruntsch list of 1838 in another of Breyer's notebooks: on hold until you look at it again** (`t964-bruntsch-list-on-hold`, task). In another of Albert Breyer's notebooks, IMG_5189 (right page, under the line) holds a
+      list of 1838 that names a Bruntsch, "okup. Tromp. Hol." (your expansion: okup[nik]
+      Tromp[czyner] Hol[endry]). Claude and two readers read it on 2026-11-28
+      (units/app539680669/intake/other_notebooks_2026-11-28.md); you put it on hold
+      until you look at it again, and nothing of it is in the edition. Say whether to
+      add it once you have looked. (Split from t925 on 2026-12-04, when you ruled the
+      Honrichs entry of 1808 out.)
+      Concerns: [Breyer's notebook, July 1936](/sources/app539680669/)
 
 ## Cross-project synthesis and era essays
 

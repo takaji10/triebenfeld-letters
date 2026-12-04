@@ -241,3 +241,8 @@ The English was written by the AI model from the reading, note by note. It keeps
 ### Summary
 
 The summaries were written in German from the reading and translated into English. Each of their statements was then checked against the document. In the second notebook's, three were weakened: the teachers of 1895 to 1928 are not placed by the page, the years on its last page are not called founding years, and a word read with doubt was cut. In the first notebook's 16 statements, two were weakened: the notebook carries the village mayor's stamp but does not say who put it there, and the note of 170 pupils with one teacher does not name the school. Nothing in the summary rests on a word read with doubt.
+
+- **The Honrichs entry of 1808 left out** (the editor, 2026-12-04, t925): the permission Honrichs gave
+  as "Fürstl. Hohenlohescher Comissarius Trompczin 1808" for the marriage banns at Sophiental (IMG_5190,
+  IMG_5208, in another of Breyer's notebooks) is not added to the edition; the reading stays in
+  `intake/other_notebooks_2026-11-28.md`. The Bruntsch list of 1838 (IMG_5189) stays on hold (t964).
