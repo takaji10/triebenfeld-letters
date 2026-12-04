@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 2 question, 2 decision, 4 task, 14 claude, 8 waiting.
+31 open: 3 question, 2 decision, 4 task, 14 claude, 8 waiting.
 
 ## The reading guide to the court books
 
@@ -255,7 +255,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       where the page is plain. Nine places the page does not settle, among them a place
       name (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and
       four words that change a sentence. Each is on a spot sheet with a picture of the
-      line, at http://127.0.0.1:4101/ (Claude has it running).
+      line. To answer, ask Claude to open the spot sheet for Oe 1 U 199: it starts it on
+      this computer at http://127.0.0.1:4101/.
       Options: Answered on the spot sheet / Leave them as transcribed
       Concerns: [Oe 1 U 199](/sources/oe1u199/)
 
@@ -279,7 +280,20 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Hufe". In this hand a final e and an n look alike, and the contract's own sums fit
       one Hufe (a yearly rent of 30 Reichsthaler, "15 Reichsthaler pro Hufe"). Erbet's
       biography, the summaries and the holding's page wait on your answer. Seven places,
-      each with a picture, and the clerk's signature, are on a spot sheet at
-      http://127.0.0.1:4102/ (Claude has it running).
+      each with a picture, and the clerk's signature, are on a spot sheet. To answer,
+      ask Claude to open the spot sheet for 53/71/0/-/57: it starts it on this computer
+      at http://127.0.0.1:4102/.
       Options: Answered on the spot sheet / Leave it as one Hufe
       Concerns: [53/71/0/-/57](/sources/app5371057/)
+
+- [ ] **The scan check, Nr. 3570: the readings in the file on the King's gifts of 1796 that the scans do not settle** (`t963-scan-check-3570-questions`, question). I. HA GR, Rep. 7 C, Nr. 3570 is the Prussian administration's file on the charters of
+      August 1796 by which Friedrich Wilhelm II gave estates confiscated after the
+      Polish uprising of 1794 to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen and
+      six other officers; it is the last holding of group 4 of the scan check
+      (docs/SCAN_CHECK_PLAN.md). Claude reads it against the scans after 53/71/0/-/57
+      (begun 2026-12-04) and puts the places the page does not settle on a spot sheet,
+      each with a picture of the line. When it is ready this item says so; to answer,
+      ask Claude to open the spot sheet for Nr. 3570 (it starts it on this computer at
+      http://127.0.0.1:4103/).
+      Options: Answered on the spot sheet / Leave them as transcribed
+      Concerns: [Nr. 3570](/sources/ihagrrep7cnr3570/)

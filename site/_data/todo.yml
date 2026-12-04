@@ -528,14 +528,14 @@ groups:
     title: 'The scan check, Oe 1 U 199: nine readings in the King''s confirmation of the Hohenlohe entail
       that the scans do not settle'
     kind: question
-    text: Oe 1 U 199 is Friedrich Wilhelm III's charter of 19 December 1805 confirming the family entail
+    text: 'Oe 1 U 199 is Friedrich Wilhelm III''s charter of 19 December 1805 confirming the family entail
       of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, the deed that bound Zagórów, Trąbczyn and the
       other South Prussian estates to one heir. Its transcription was read word by word against the scans
       on 2026-12-03 (two Sonnet readers per page and Claude; docs/SCAN_CHECK_PLAN.md) and corrected in
       21 places where the page is plain. Nine places the page does not settle, among them a place name
       (Byttkow or Byllkow), the countersignature at the foot (Rech or Reck) and four words that change
-      a sentence. Each is on a spot sheet with a picture of the line, at http://127.0.0.1:4101/ (Claude
-      has it running).
+      a sentence. Each is on a spot sheet with a picture of the line. To answer, ask Claude to open the
+      spot sheet for Oe 1 U 199: it starts it on this computer at http://127.0.0.1:4101/.'
     points: []
     options:
     - Answered on the spot sheet
@@ -546,7 +546,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: dde0b56b
+    h: d9f27916
   - id: t961-rods-or-square-rods
     title: Check whether the other "Ruthen" (rods) in the documents are square rods
     kind: claude
@@ -578,14 +578,15 @@ groups:
   - id: t962-erbet-one-hufe-or-nine
     title: 'APP 53/71/0/-/57: did Christoph Erbet lease one Hufe of the Trąbczyn forest in 1806, or nine?'
     kind: question
-    text: APP 53/71/0/-/57 is the court record of 31 March 1806 by which Triebenfeld, for Prince Hohenlohe-Ingelfingen,
+    text: 'APP 53/71/0/-/57 is the court record of 31 March 1806 by which Triebenfeld, for Prince Hohenlohe-Ingelfingen,
       let a parcel of the Trąbczyn forest to the settler Christoph Erbet in hereditary lease. The edition
       says one Hufe (30 Morgen). On the scan check of 2026-12-03 one reader read "neun Hufen schreiben
-      Neun Hufen" (nine) in the contract and twice in the court's papers of 23 May; the other kept "eine
-      Hufe". In this hand a final e and an n look alike, and the contract's own sums fit one Hufe (a yearly
-      rent of 30 Reichsthaler, "15 Reichsthaler pro Hufe"). Erbet's biography, the summaries and the holding's
-      page wait on your answer. Seven places, each with a picture, and the clerk's signature, are on a
-      spot sheet at http://127.0.0.1:4102/ (Claude has it running).
+      Neun Hufen" (nine) in the contract and twice in the court''s papers of 23 May; the other kept "eine
+      Hufe". In this hand a final e and an n look alike, and the contract''s own sums fit one Hufe (a
+      yearly rent of 30 Reichsthaler, "15 Reichsthaler pro Hufe"). Erbet''s biography, the summaries and
+      the holding''s page wait on your answer. Seven places, each with a picture, and the clerk''s signature,
+      are on a spot sheet. To answer, ask Claude to open the spot sheet for 53/71/0/-/57: it starts it
+      on this computer at http://127.0.0.1:4102/.'
     points: []
     options:
     - Answered on the spot sheet
@@ -596,11 +597,33 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 9447c39c
+    h: d56ea5fd
+  - id: t963-scan-check-3570-questions
+    title: 'The scan check, Nr. 3570: the readings in the file on the King''s gifts of 1796 that the scans
+      do not settle'
+    kind: question
+    text: I. HA GR, Rep. 7 C, Nr. 3570 is the Prussian administration's file on the charters of August
+      1796 by which Friedrich Wilhelm II gave estates confiscated after the Polish uprising of 1794 to
+      Prince Friedrich Ludwig of Hohenlohe-Ingelfingen and six other officers; it is the last holding
+      of group 4 of the scan check (docs/SCAN_CHECK_PLAN.md). Claude reads it against the scans after
+      53/71/0/-/57 (begun 2026-12-04) and puts the places the page does not settle on a spot sheet, each
+      with a picture of the line. When it is ready this item says so; to answer, ask Claude to open the
+      spot sheet for Nr. 3570 (it starts it on this computer at http://127.0.0.1:4103/).
+    points: []
+    options:
+    - Answered on the spot sheet
+    - Leave them as transcribed
+    links:
+    - label: Nr. 3570
+      href: /sources/ihagrrep7cnr3570/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: e31098e4
 counts:
-  question: 2
+  question: 3
   decision: 2
   task: 4
   claude: 14
   waiting: 8
-total: 30
+total: 31
