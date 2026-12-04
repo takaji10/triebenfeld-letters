@@ -296,12 +296,13 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       six other officers; it is the last holding of group 4 of the scan check
       (docs/SCAN_CHECK_PLAN.md). Claude reads it against the scans after 53/71/0/-/57
       (begun 2026-12-04) and puts the places the page does not settle on a spot sheet,
-      each with a picture of the line. The sheet is ready (2026-12-04): four questions,
-      the first whether to keep the edition's standard forms of the names (Prusimski,
-      Trąbczyn, Oszny ...) or restore the scribes' own spellings (Prusiemski, Trobczyn,
-      Osny ...), the others two unread signatures and one word. All three sheets of the
-      scan check's group 4 are served as one (21 questions; the folder
-      spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at
+      each with a picture of the line. The sheet is ready (2026-12-04). The first
+      question is answered (the editor, 2026-12-04: restore the scribes' spellings and
+      teach the index the variants; done the same day: Prusiemski, Trobczyn, Osny, Ozny,
+      Komiono, Saniz, Duniow, Szettlewel and Szettlewell restored where the earlier
+      transcription or both readers had them). Open: two unread signatures and one word.
+      All three sheets of the scan check's group 4 are served as one (21 questions; the
+      folder spot_sheets/scan_check_group4/): ask Claude to open the spot sheet, at
       http://127.0.0.1:4110/, or on this computer double-click
       spot_sheets/scan_check_group4/open.cmd.
       Options: Answered on the spot sheet / Leave them as transcribed

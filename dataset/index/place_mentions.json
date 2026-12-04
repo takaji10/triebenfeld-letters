@@ -2,7 +2,7 @@
  {
   "entity": "trabczyn",
   "display": "Trąbczyn",
-  "count": 928,
+  "count": 931,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -5122,7 +5122,7 @@
    },
    {
     "uid": "ihagrrep7cnr3570-1",
-    "surface": "Trąbczyn",
+    "surface": "Trabczyn",
     "page": 2,
     "page_id": "0005_a",
     "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
@@ -5131,12 +5131,21 @@
    },
    {
     "uid": "ihagrrep7cnr3570-1",
-    "surface": "Trąbczyn",
+    "surface": "Trobczyn",
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
     "line": 225,
     "doc_line": 177
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Trobczynski",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 226,
+    "doc_line": 178
    },
    {
     "uid": "ihagrrep7cnr3570-1",
@@ -5149,12 +5158,30 @@
    },
    {
     "uid": "ihagrrep7cnr3570-1",
+    "surface": "Trobczinski",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 332,
+    "doc_line": 281
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
     "surface": "Trąbczyn",
     "page": 7,
     "page_id": "0011_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
     "line": 369,
     "doc_line": 318
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Trobczinski",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 370,
+    "doc_line": 319
    },
    {
     "uid": "agad1169011745-1",
@@ -32137,7 +32164,7 @@
    },
    {
     "uid": "ihagrrep7cnr3570-1",
-    "surface": "Kamiono",
+    "surface": "Komiono",
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
@@ -37642,7 +37669,7 @@
    },
    {
     "uid": "ihagrrep7cnr3570-1",
-    "surface": "Szettlewek",
+    "surface": "Szettlewel",
     "page": 4,
     "page_id": "0008_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
@@ -37651,7 +37678,7 @@
    },
    {
     "uid": "ihagrrep7cnr3570-1",
-    "surface": "Szettlewek",
+    "surface": "Szettlewell",
     "page": 7,
     "page_id": "0011_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
@@ -37660,7 +37687,7 @@
    },
    {
     "uid": "ihagrrep7cnr3570-1",
-    "surface": "Szettlewek",
+    "surface": "Szettlewell",
     "page": 7,
     "page_id": "0011_a2",
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",

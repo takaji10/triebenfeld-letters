@@ -6263,3 +6263,11 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   holdings name theirs in a `unit` column (`--unit` then only names a home holding). The group 4 sheets are
   one sheet in `spot_sheets/scan_check_group4/` (README there; `open.cmd` for a double-click on the
   desktop), served at http://127.0.0.1:4110/. Commit `sheet_answers.json` when the answers are applied.
+- **Restoring a scribe's spelling** (Nr. 3570, the editor, 2026-12-04: "Teach the index the place name
+  variants and restore the scribe's spellings"). Restore only a form the page is known to show: one an
+  earlier transcription had before a check standardised it (transcription_decisions.csv), or one both
+  readers read alike; where they disagree, keep the standard form. Before rebuilding, record which people
+  and places the document is found under (dataset/index/place_mentions.json, people.json), and after it,
+  check none is lost; add each new form to the entity's `match:` and `variants:`. The entity matcher reads ſ
+  as s. The English keeps the standard forms. (The heredoc halved a regex's backslashes once more in this
+  work: write any edit that holds a backslash as a script with the Write tool.)

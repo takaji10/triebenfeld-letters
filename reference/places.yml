@@ -39,7 +39,7 @@ places:
       source: Rolf Jehke, Territoriale Veränderungen in Deutschland und deutsch verwalteten
         Gebieten 1874-1945, s.v. Amtsbezirk Drommin (last changed 7 February 2021)
       url: https://www.territorial.de/wart//konin/drommin.htm
-    match: Tr[ąa][bmp]c?z[yi]n\w*|Tr[ąa]mbczyn\w*|Trampcz[iy]n\w*|Trompczyn\w*|Tromb(?:czin|schino)\w*|Trabryn\w*|Tr(?:ä|ae)bczyn\w*|Prosrzyner|Тромбчин\w*
+    match: Tr[ąa][bmp]c?z[yi]n\w*|Trobcz[yi]n\w*|Tr[ąa]mbczyn\w*|Trampcz[iy]n\w*|Trompczyn\w*|Tromb(?:czin|schino)\w*|Trabryn\w*|Tr(?:ä|ae)bczyn\w*|Prosrzyner|Тромбчин\w*
     tier: Book-confirmed
     variants:
     - Trąbczin
@@ -71,6 +71,10 @@ places:
       match: true
       seen_in:
       - ostdeutscherbeobachter19420197-1
+    - form: Trobczyn
+      match: true
+      seen_in:
+      - ihagrrep7cnr3570-1
     distinct_from:
     - wrabczyn
     - wrabczynek
@@ -332,7 +336,7 @@ places:
     kind: estate
     not_in:
     - app53640kalisztab21-1
-    match: Kamionn\w*|Kamienno\b|Kamiono\b|(?<!\[)(?:Ka(?:e|eh|h)men\w*|Keemen\w*|Klemen\b)|(?<=Güter
+    match: Kamionn\w*|Kamienno\b|Kamiono\b|Komiono\b|(?<!\[)(?:Ka(?:e|eh|h)men\w*|Keemen\w*|Klemen\b)|(?<=Güter
       )K[aä]men\b|(?<=und )Kamen\b|(?<=Was )Kämen\b|Kamener\b
     tier: Book-confirmed
     variants:
@@ -352,6 +356,10 @@ places:
       match: false
     - Kähmen
     - Kamienne
+    - form: Komiono
+      match: true
+      seen_in:
+      - ihagrrep7cnr3570-1
   kolno:
     display: Kolno
     german: Kulm

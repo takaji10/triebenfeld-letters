@@ -1791,7 +1791,7 @@ people:
     render: "Sanitz"
     # Zanitz is Michalina Dąbska's spelling in her petitions of 1807 (AGAD
     # 1/174/0/2/73).
-    match: '(?<!Generalin v\. )(?:Sanitz|Zanitz)(?![a-zà-ÿ])'
+    match: '(?<!Generalin v\. )(?:Sanitz|Zanitz|Saniz)(?![a-zà-ÿ])'
     tier: "Text-confirmed"
     variants: []
     identity: "Colonel and commander in the Prince's regiment, granted the confiscated estates of Pawłów, Dzwonów and Burenbusch in 1796 (I. HA GR, Rep. 7 C, Nr. 3570; 14525); later General-Major, whose claim for his lost South Prussian estates brought the file out again in 1826. His wife, 'die Frau Generalin v. Sanitz' (9454), is not matched. Added 2026-09-30."

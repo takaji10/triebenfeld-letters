@@ -155,3 +155,12 @@ pairs of Sonnet readers, one pair at a time, every band opened; Claude settled t
   transcription (Prusiemski, Trobczyn, Szettlewel, Komiono, Osny/Ozny, Saniz, Duniow); restore them or
   not. Also the signature under the letter of 9 August to Hoym (p. 5, transcribed "Hoym", which it cannot
   be), the signatures at the foot of the charter (p. 8), and "enforeseten[??]" (read "vorerwehnten").
+- **The names restored** (the editor, 2026-12-04, t963: "Teach the index the place name variants and restore
+  the scribe's spellings"). Sixteen places (scratch/scan_check/g4/n3570/restore_names.py, logged in
+  transcription_decisions.csv): Prusſiemski, Prusiemski, Prussiemski; Trabczyn, Trobczyn, Hauland
+  Trobczynski / Trobczinski; Szettlewel, Szettlewell; Osny, Ozny; Komiono; Saniz; Duniow. A form was
+  restored where the transcription of 2026-09-30 had it before that day standardised it, or where both
+  readers of the scan check read it alike; where they disagree the standard form stays (p. 2 Szettlewek,
+  Oszyny, Hauland Trąbczyński; p. 7 Trąbczyn). The index matches them all: Trobcz[yi]n added to Trąbczyn,
+  Komiono to Kamionna, Saniz to Sanitz (Prusiemski and Szettlewel it already matched; ſ is read as s).
+  No place or person found in the document before is lost. The English keeps the standard forms.
