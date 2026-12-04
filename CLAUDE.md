@@ -72,7 +72,12 @@ memory folder is on their machine and no cloud session can read it. So:
    that did not change `docs/WORKING_NOTES.md`, and the reply has no
    "Lessons:" line, it stops Claude from finishing once and says so. Do not
    remove or weaken the check without the editor's word.
-4. A lesson that is only committed is not yet in the other kind of session:
+4. **A second check holds the heredoc rule** (the editor, 2026-12-04: "The heredoc causes a lot of
+   problems. Can't you do something about this so it doesn't happen each time?"). `.claude/hooks/heredoc_check.py`
+   runs before every Bash command and refuses one whose heredoc body holds a backslash: a heredoc can halve
+   or change backslashes here, whatever the delimiter's quoting. Write such a script or file with the Write
+   tool and run it. Do not remove or weaken the check without the editor's word.
+5. A lesson that is only committed is not yet in the other kind of session:
    it travels when the work is pushed. Say so if a session ends with
    unpushed lessons.
 

@@ -6271,3 +6271,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   check none is lost; add each new form to the entity's `match:` and `variants:`. The entity matcher reads ſ
   as s. The English keeps the standard forms. (The heredoc halved a regex's backslashes once more in this
   work: write any edit that holds a backslash as a script with the Write tool.)
+- **The heredoc rule is now a hook** (the editor, 2026-12-04: "The heredoc causes a lot of problems. Can't you
+  do something about this so it doesn't happen each time?"). The written rule (2026-12-01) was broken three
+  more times: a halved "\\", a backspace written into numerals.py for "\b", a regex and a "\r" in a path
+  changed (2026-12-02 to 12-04). `.claude/hooks/heredoc_check.py` (PreToolUse on Bash, in .claude/settings.json)
+  refuses any command whose heredoc body holds a backslash, quoted delimiter or not, and says to use the Write
+  tool. A heredoc without a backslash, a here-string (<<<) and a backslash outside a heredoc pass. Tested on
+  seven cases and proved to fire in the session that added it. CLAUDE.md, "Lessons go into the repository", 4.
