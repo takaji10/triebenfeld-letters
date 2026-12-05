@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Sadornicz*.
-
 Unknown place which existed between Wrąbczynek and Myszaków. Only one map noted this feature (von Pfau 1770).
 
 </div>

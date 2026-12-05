@@ -69,6 +69,45 @@
     render();
   });
 
+  // The search bar: every card (a person in two eras has two) is shown or
+  // hidden by its name and description; an era with no card left is hidden,
+  // and an era's "Other people" opens while a search finds someone in it.
+  var sbox = document.querySelector('.people-search');
+  var q = document.getElementById('people-q');
+  if (sbox && q) {
+    sbox.hidden = false;
+    var allCards = Array.prototype.slice.call(list.querySelectorAll('.person'));
+    var fold = function (s) {
+      return (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
+        .replace(/ł/g, 'l').replace(/Ł/g, 'L').toLowerCase();
+    };
+    var hay = allCards.map(function (c) {
+      var bio = c.querySelector('.bio');
+      return fold(c.getAttribute('data-name') + ' ' + (bio ? bio.textContent : ''));
+    });
+    var nOut = sbox.querySelector('.people-search-n');
+    var wasOpen = new Map();
+    q.addEventListener('input', function () {
+      var words = fold(q.value).split(/\s+/).filter(Boolean);
+      var shown = {};
+      allCards.forEach(function (c, i) {
+        var hit = words.every(function (w) { return hay[i].indexOf(w) !== -1; });
+        c.classList.toggle('people-miss', !hit);
+        if (hit) shown[c.getAttribute('data-slug')] = 1;
+      });
+      Array.prototype.forEach.call(list.querySelectorAll('.people-others'), function (d) {
+        if (!wasOpen.has(d)) wasOpen.set(d, d.open);
+        d.open = words.length ? !!d.querySelector('.person:not(.people-miss)') : wasOpen.get(d);
+        if (!words.length) wasOpen.delete(d);
+      });
+      Array.prototype.forEach.call(list.querySelectorAll('.people-era'), function (s) {
+        s.classList.toggle('people-miss', words.length > 0 && !s.querySelector('.person:not(.people-miss)'));
+      });
+      var n = Object.keys(shown).length;
+      nOut.textContent = words.length ? n + ' / ' + cards.length : '';
+    });
+  }
+
   // Arriving at /people/#slug: show the card (its era's "others" may be
   // folded) and its document list opens (doc-list.js).
   function fromHash() {

@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Miąsykąt*.
-
 Forest located in the southwest corner of the Trąbczyn estate. Exact location unknown. Mentioned in a 1775 border commission report which detailed a boundary dispute between the estates of Trąbczyn and Łukom. According to the source, Trąbczyńskie Stare Olędry was founded in the forests of *Miąsykąt*, *Dziadulina*, and *Lusnie*.[^47] The boundary decree of 1775 names Miąsykąt with the woods Lusnie, Dziadulina and Ostrowiec and the Stawisko marsh, the ground claimed by both Trąbczyn and Łukom on the south-west of the Trąbczyn estate: it lay among them, between Stawisko and the Łukom and Drzewce boundaries.[^48]
 
 [^47]: [“Relationes-oblatae [protocollon],” 1776, 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})

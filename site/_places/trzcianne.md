@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Trzcianne*.
-
 Field which existed north of Osiny. Only one map noted this feature (Kozłowski 1861).
 
 </div>

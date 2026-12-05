@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Trąbczyn G*.
-
 Locale which existed northeast of Trąbczyn. Likely created after the parcelling of Trąbczyn estate property in the late 19th century. Only one map noted this feature (Pełzucki 1901).
 
 </div>

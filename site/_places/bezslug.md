@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Beźsług*.
-
 Tavern which existed north of Łazińsk Pierwszy. Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry (Gilly 1802); *Beźsług* (Richter 1843).
 
 </div>

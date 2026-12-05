@@ -5863,6 +5863,31 @@ things learned while measuring it:
   Microsoft Store stub, which answers in Polish); the editor installed 3.15,
   which runs the map scripts. It has no J: drive: marking works without it,
   but `import_labels.py` cuts its crops from the originals on J:.
+- **No Ruby on the second PC**: Jekyll cannot build the site there, so
+  `verify_site.py` (which reads `site/_site/`) cannot run and nothing can be
+  seen before a push; the Pages workflow's own verify is then the only gate.
+  Say so in the report.
+
+## The editor's notes of 2026-12-05, phase 1 (docs/EDITOR_NOTES_2026-12-05_PLAN.md)
+
+- **A person's era can be set by hand**: `eras:` in
+  `reference/people_relevant.yml` (slug: [era, ...]) wins over the eras of the
+  person's documents (Jezierski under the insurgency; Głowiecki and
+  Lidmanowski, named only in the press, given eras). The People page has no
+  "Named only in the literature" section any more: build_site_data warns of a
+  person with no era. Taking a slug off `relevant:` puts the person under
+  "Other people".
+- **The "documented 1276" line** is left out where the bio already gives the
+  first and last years of the documents (Mikołaj).
+- **A sitting's date is not repeated under the title**: build_site_data drops
+  `date_basis` when the date comes from the heading of the sitting (the basis
+  stays in the dataset). The heading itself stands above the text, in italics,
+  with no label.
+- **The place pages no longer show "Dated forms of the name"**; a footnote
+  only those forms cited is dropped with them (place_pages.py).
+- **Historical places** (`status: historical` in the gazetteer) carry
+  `historical: true` in `places_index.yml` and are set in italics, with a note
+  under the lists.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into

@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Oleśnica-Folwark*.
-
 Hamlet southeast of and belonging to Oleśnica. Likely the site of a previous folwark. Likely appeared in the later half of the 20th century (not present on Słupca 1957).
 
 </div>

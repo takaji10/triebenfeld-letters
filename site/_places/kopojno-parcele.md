@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Kopojno-Parcele*.
-
 Hamlet south of and belonging to Kopojno. Likely appeared in the later half of the 20th century (not present on Słupca 1957).
 
 </div>

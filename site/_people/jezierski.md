@@ -1,7 +1,7 @@
 ---
 layout: person
 person: "jezierski"
-title: "Xaver Jezierski"
+title: "Jezierski, Xaver"
 lang: en
 permalink: "/people/jezierski/"
 alt_url: "/de/personen/jezierski/"

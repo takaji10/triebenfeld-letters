@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Włodzimirow Obręb*.
-
 Historical forest precinct which existed east of Włodzimirów. The precinct included the districts (*okręg*) of *Grabina* (north of Grabina), *Garbinck* (northwest of Stanisławów), and *Osiny* (southwest of Osiny). Only one map noted this feature (Kozłowski 1861).
 
 </div>

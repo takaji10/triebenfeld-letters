@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Jeziorko*.
-
 Folwark which existed southwest of Zagórów. Today part of the southwest outskirts of Zagórów. Only one map noted this feature (Richter 1843).
 
 </div>

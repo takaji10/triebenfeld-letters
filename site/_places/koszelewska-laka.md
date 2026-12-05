@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Koszelewska Łąka*.
-
 Village southwest of Łukom. Founded between 1794 and 1800 as the last village established in the Zagórów Evangelical-Augsburg parish under Olęder law.[^34] An inn was noted here (Weydner 1804). Remains of a Lutheran cemetery still exist but are poorly preserved. *Kozialewskalonka* (Gilly 1802); *Hol. Koszelewska Ląka* (Richter 1843); *Kozialąka* (Chrzanowski 1858). The Słownik geograficzny records it as a colony, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^35]
 
 [^34]: [Słowiński and Połom 62.]({% endraw %}{{ '/literature/slowinskipolom2024/' | relative_url }}{% raw %})

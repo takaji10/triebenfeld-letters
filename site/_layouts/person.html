@@ -40,8 +40,9 @@ heading, the bio and the life-line from the genealogy block itself.
 {%- endif %}
 
 <div class="prose person-page">
-  <p class="eyebrow"><a href="{{ u_people | relative_url }}">{{ t.people_h1 }}</a></p>
-  <h1>{{ p_heading }}{% if p_life %} <span class="life">{{ p_life }}</span>{% endif %}</h1>
+  <nav class="letter-nav person-nav" aria-label="{{ t.nav.people }}"><a class="nav-holding" href="{{ u_people | relative_url }}">&lsaquo; {{ t.nav.people }}</a></nav>
+  <h1>{{ p_heading }}</h1>
+  {%- if p_life %}<p class="person-life-line">{{ p_life }}</p>{% endif %}
   {% if p_bio %}<p class="bio">{{ p_bio }}</p>{% endif %}
   {%- if g.biography and lang != 'de' %}
   <section class="person-life">

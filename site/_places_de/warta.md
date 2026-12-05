@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Warta River*.
-
 River running east to west along the northern border of Zagórów Gmina.
 
 </div>

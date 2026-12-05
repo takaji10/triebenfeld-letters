@@ -24,8 +24,6 @@ hits_docs_count: 30
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Pyzdry*.
-
 Town in Września Gmina west of Zagórów. Mentioned as early as 1232 when the army of Duke Henry I the Bearded entered Greater Poland. The Lisewo-Pyzdry branch of the newly-formed Zagórów Evangelical-Augsburg Lutheran parish was established here in 1842. A document of 14 October 1341 records Casimir the Great granting Jakub, a burgher of Pyzdry, a third share of the mill he had built on the Warta, past the town's castle; the king kept the other two thirds.[^1] The Słownik geograficzny records it as a town on the Warta, powiat słupecki, gmina and parish of Pyzdry, with 232 houses and 3151 inhabitants at the time of the Słownik.[^2] A Słownik supplement adds that Mieszko of Poland stayed here in 1186 and issued an act for Ląd Abbey from Pyzdry, and that the town received German law early.[^3]
 
 [^1]: Kodeks Dyplomatyczny Wielkopolski, vol. 2, no. 1204.

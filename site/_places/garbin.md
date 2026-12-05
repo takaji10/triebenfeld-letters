@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Garbin*.
-
 West of Stanisławów. Listed as a village in the Geographical Dictionary of the Kingdom of Poland in 1881.[^19] Only one map noted this feature, as a field (Kozłowski 1861).
 
 [^19]: “Garbin” 484.

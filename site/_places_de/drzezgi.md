@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Drzęzgi*.
-
 Water mill which existed south of Maryantów. First mentioned in a 1630 marriage record from Trąbczyn Catholic parish metrical records.[^16] Only one map noted this feature (Reymann 1834).
 
 [^16]: *Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 25/Image 357.

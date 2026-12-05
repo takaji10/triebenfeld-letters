@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Wrąbczyn Górski*.
-
 Village northwest of Wrąbczyn. First appeared on Słupca 1957.
 
 </div>

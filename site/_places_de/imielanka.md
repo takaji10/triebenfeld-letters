@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Imielanka*.
-
 Settlement which existed north of Łukom. Only one map noted this feature (Richter 1843). Possibly *Kol. Imielno* (Messtischblatt 1940).
 
 </div>

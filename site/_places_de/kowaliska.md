@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Kowaliska*.
-
 Location unknown. Listed as an area or subdivision of the Trąbczyn estate by The Geographical Dictionary of the Kingdom of Poland in 1892.[^35]
 
 [^35]: “Trąbczyn” 448-449.

@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Małgorzatów*.
-
 Hamlet east of and belonging to Myszaków. First appeared on Richter 1843.
 
 </div>

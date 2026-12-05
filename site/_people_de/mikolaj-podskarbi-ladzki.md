@@ -1,7 +1,7 @@
 ---
 layout: person
 person: "mikolaj-podskarbi-ladzki"
-title: "Mikołaj (treasurer of Ląd)"
+title: "Mikołaj"
 lang: de
 permalink: "/de/personen/mikolaj-podskarbi-ladzki/"
 alt_url: "/people/mikolaj-podskarbi-ladzki/"

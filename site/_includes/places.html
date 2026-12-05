@@ -88,11 +88,12 @@
   {%- for sx in p.sees %}{% if forloop.index > 1 %}{% if forloop.last %} {{ and_word }}{% else %},{% endif %}{% endif %} {% if site.data.places_pages[sx.slug] %}<a href="{{ u_places | append: sx.slug | append: '/' | relative_url }}">{{ sx.name }}</a>{% else %}{{ sx.name }}{% endif %}{% endfor %}</li>
 {%- continue %}
 {%- endif %}
-  <li id="place-{{ p.slug }}" data-slug="{{ p.slug }}" data-tier="{{ tier }}" data-name="{{ p.name | escape }}">{% if site.data.places_pages[p.slug] %}<a href="{{ u_places | append: p.slug | append: '/' | relative_url }}">{% if lang == 'de' %}{{ p.name_de }}{% else %}{{ p.name }}{% endif %}</a>{% if p.german and p.german.size > 0 %} ({{ p.german }}){% endif %}{% else %}{% if lang == 'de' %}{{ p.name_de }}{% else %}{{ p.name }}{% endif %}{% endif %}{% if p.kind_en != "" %} <span class="kind">— {% if lang == 'de' %}{{ p.kind_de }}{% else %}{{ p.kind_en }}{% endif %}</span>{% endif %}</li>
+  <li id="place-{{ p.slug }}"{% if p.historical %} class="historical"{% endif %} data-slug="{{ p.slug }}" data-tier="{{ tier }}" data-name="{{ p.name | escape }}">{% if site.data.places_pages[p.slug] %}<a href="{{ u_places | append: p.slug | append: '/' | relative_url }}">{% if lang == 'de' %}{{ p.name_de }}{% else %}{{ p.name }}{% endif %}</a>{% if p.german and p.german.size > 0 %} ({{ p.german }}){% endif %}{% else %}{% if lang == 'de' %}{{ p.name_de }}{% else %}{{ p.name }}{% endif %}{% endif %}{% if p.kind_en != "" %} <span class="kind">— {% if lang == 'de' %}{{ p.kind_de }}{% else %}{{ p.kind_en }}{% endif %}</span>{% endif %}</li>
 {%- endfor %}
 </ul>
 </section>
 {%- endfor %}
+<p class="prose places-historical-note">{{ t.places_historical_note }}</p>
 <script>
 window.PLACES_DATA = [];
 {%- for tier in tiers %}{% for p in site.data.places_index[tier] %}{% unless p.see %}{% assign pc = site.data.place_coords[p.slug] %}

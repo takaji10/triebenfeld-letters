@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Rydlowa Góra*.
-
 Earthen mound north of Zagórów. Once a historic settlement built around the 9th/10th century. Appeared on Messtischblatt 1940.
 
 </div>

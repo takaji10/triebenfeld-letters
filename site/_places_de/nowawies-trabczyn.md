@@ -24,8 +24,6 @@ hits_docs_count: 24
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Nowa Wieś*; *Trąbczyn Mały*; *Trąbczyn Mały* 1775 [^54].
-
 Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^53] According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^54]
 
 [^53]: *Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 1/Image 334.

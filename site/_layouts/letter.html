@@ -168,9 +168,9 @@ layout: default
     {% assign related = site.data.related[page.uid] %}
     {%- if related %}
     <section class="related-docs">
-    <h2 data-i18n="related_h">{{ t.related_h }}</h2>
+    <h2><span data-i18n="related_h">{{ t.related_h }}</span> ({{ related.size }})</h2>
     <details>
-    <summary><span data-i18n="related_show">{{ t.related_show }}</span> ({{ related.size }})</summary>
+    <summary><span class="rd-show" data-i18n="related_show">{{ t.related_show }}</span><span class="rd-hide" data-i18n="related_hide">{{ t.related_hide }}</span></summary>
     <ul>
       {%- for e in related %}
       <li class="rd-{{ e.kind }}">

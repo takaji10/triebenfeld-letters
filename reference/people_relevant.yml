@@ -17,19 +17,28 @@ relevant:
   - jezierski
   - hohenlohe
   - triebenfeld
-  - glenck
   - prusimska
   - koeckritz
   - hoym
   - voss
   - hardenberg
-  - hawich
-  - honrichs
-  - zerboni
   - miaczynski
   - weigel
-  - lubecki
   - miaczynski-wlodzimierz
   - zelmer
-  - erdmann
   - mielke
+
+# Glenck, Hawich, Honrichs, Zerboni di Sposetti, Drucki-Lubecki and Pastor
+# Erdmann taken off the list above (the editor, 2026-12-05): they stand under
+# "Other people" in their eras.
+#
+# The era a person is shown under where the documents' eras do not say it
+# (the editor, 2026-12-05): Jezierski belongs with the insurgency and the
+# emigration though his documents are Hohenlohe-era files; the people named
+# only in the literature or the newspapers go into their eras, and the section
+# "Named only in the literature" is no more. Read by build_site_data.py; a
+# person here is shown under these eras only.
+eras:
+  jezierski: [insurgency]
+  glowiecki: [prusimski-boundary]
+  lidmanowski: [twentieth-century]

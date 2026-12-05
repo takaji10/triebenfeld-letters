@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Zwierzyniec*.
-
 Folwark which existed east of Szetlewek. Only one map noted this feature (Kozłowski 1861).
 
 </div>

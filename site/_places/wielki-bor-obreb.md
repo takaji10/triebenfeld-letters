@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Wielki-Bór Obręb*.
-
 Historical forest precinct which existed southwest of Łazińsk Pierwszy. The precinct included the districts (Pl. *okręg*) of *Studienka,* and *Wypalanki*. Only one map noted this feature (Kozłowski 1861).
 
 </div>

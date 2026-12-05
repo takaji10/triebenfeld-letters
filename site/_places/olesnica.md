@@ -24,8 +24,6 @@ hits_docs_count: 61
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Oleśnica*; *Oleszyno* 1261 [^55]; *Erlenbruch* 1802; *Oliesznycza* 1507 [^56]; *Olesnicza* 1579 [^56].
-
 Village east of Zagórów. First mentioned as *Oleszyno* in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery in Ląd made by Mieszko III and donated additional villages including Oleśnica.[^55] First appeared with a windmill (Gilly 1802); with a manor house (Richter 1843); renamed to *Erlenbruch* during Nazi Germany occupation (Hohensalza 1942). Nazwy miejscowe Polski records the name as *Oliesznycza* by 1507, later as *Oleśnica* (1827).[^56]
 
 [^55]: [Zakrzewski, vol. 1, No. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})

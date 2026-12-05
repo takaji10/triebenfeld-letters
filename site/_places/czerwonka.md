@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Czerwonka*.
-
 Hamlet south of and belonging to Łazy. The Geographical Dictionary of the Kingdom of Poland in 1892 listed Grabina and Czerwonka as the same place (pl. “*Grabina al[bo] Czerwonka*”),[^11] though the two places are in separate locations on modern-day maps. Appeared as a folwark (Kozłowski 1861).
 
 [^11]: “Trąbczyn” 448-449.

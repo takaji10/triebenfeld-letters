@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Łomów*; *Łomowo* 1461 [^41]; *Lomowo* 1462 [^43]; *Łamowu* 1658 [^43]; *Łomy* 1724 [^43].
-
 Village south of Łukom. First mentioned as *Łomowo* in a 1461 privilege document where Ląd Abbey received Łomów for *Pustkowie Grądziem*.[^41] *Lomaw* (Łukom 1766); *Lumowo* (von Pfau 1770); *Lumow* (Perthées 1798); with a windmill (Gilly 1802); *Łamowo* (Reymann 1834). The Słownik geograficzny records it as a village, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^42] Nazwy miejscowe Polski records the name as *Lomowo* by 1462, later as *Łomowo wś* (1884).[^43] In 1791 the grain-levy table entered *Łomowo z Holl.* (Łomów with its Olędry) with 19 hearths.[^44]
 
 [^41]: [Klasztor cystersów w Lądzie 13-14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})

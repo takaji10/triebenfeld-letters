@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Łutow*.
-
 Possibly a site of windmills which existed south of Łukom. Only one map noted this feature (Richter 1843, Fig. 76).
 
 </div>

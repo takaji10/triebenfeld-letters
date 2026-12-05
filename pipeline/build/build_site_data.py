@@ -62,7 +62,6 @@ def sitting_heading_html(slug, lid):
     la, en, page = html.escape(h['la']), html.escape(h['en']), html.escape(str(h['page']))
     return ('<div class="sitting-head">'
             f'<p class="leaf-mark">[p. {page}]</p>'
-            '<div class="sitting-note" data-i18n="sitting_head">The heading of the sitting</div>'
             f'<p class="text-view" data-view="diplomatic">{la}</p>'
             f'<p class="text-view" data-view="reading" hidden>{la}</p>'
             f'<p class="text-view" data-view="translation" hidden>{en}</p>'
@@ -638,6 +637,11 @@ def main():
         fm.append(f'date_source_label: {yaml_opt(SOURCE_LABEL.get(r["date_source"], ""))}')
         # Only carry the basis when it says more than the source label already does.
         basis = r['date_inferred_from'] if r['date_source'] in ('inferred', 'sitting', 'none') else ''
+        # A date from the heading of the sitting is not repeated under the title: the
+        # title gives it, and the heading itself stands above the text (the editor,
+        # 2026-12-05). The basis stays in the dataset.
+        if r['date_source'] == 'sitting' and basis.startswith('The heading of the sitting'):
+            basis = ''
         fm.append(f'date_basis: {yaml_opt(basis)}')
         fm.append(f'date_source_label_de: {yaml_opt(SOURCE_LABEL_DE.get(r["date_source"], ""))}')
         fm.append(f'date_basis_de: {yaml_opt(note_de(basis))}')
@@ -1082,10 +1086,17 @@ def main():
                                         key=lambda kv: kv[1].get('order', 99))]
     _rel_path = os.path.join(ROOT, 'reference', 'people_relevant.yml')
     RELEVANT = []
+    ERA_OF = {}   # the editor's era for a person, over the documents' (2026-12-05)
     if os.path.isfile(_rel_path):
         import yaml as _yrel
         with open(_rel_path, encoding='utf-8') as _fr:
-            RELEVANT = (_yrel.safe_load(_fr) or {}).get('relevant') or []
+            _relf = _yrel.safe_load(_fr) or {}
+        RELEVANT = _relf.get('relevant') or []
+        ERA_OF = _relf.get('eras') or {}
+        for _s, _es in ERA_OF.items():
+            for _e in _es:
+                if _e not in _era_order:
+                    raise SystemExit(f'people_relevant.yml: {_s}: no era {_e!r} in reference/eras.yml')
     _plmc_by_uid = {r['uid']: r.get('_plmc') or {} for r in recs}
 
     # The holding's label for the fallback lists of the doc-list include
@@ -1161,6 +1172,12 @@ def main():
             f.write(f'  count: {sum(_pmc_by_uid[i].get(slug, 0) for i in ids)}\n')
             f.write(f'  docs: {len(ids)}\n')
             _eras = [e for e in _era_order if any(_era_by_uid.get(i) == e for i in ids)]
+            if slug in ERA_OF:
+                _eras = [e for e in _era_order if e in ERA_OF[slug]]
+            if not _eras:
+                # The People page has no section for a person without an era
+                # (the editor, 2026-12-05): give one in people_relevant.yml.
+                print(f'  people: {slug!r} has no era; add it under eras: in reference/people_relevant.yml')
             f.write('  eras: [' + ', '.join(yaml_str(e) for e in _eras) + ']\n')
             if slug in RELEVANT:
                 f.write('  relevant: true\n')
@@ -1169,7 +1186,10 @@ def main():
             _b = dict(BIOS.get(slug) or {})
             # No dates known: say in which years the documents name them.
             _yrs = sorted(_date_by_uid[i][:4] for i in ids if _date_by_uid.get(i))
-            if not _b.get('life') and _yrs:
+            # Not where the bio already gives those years (the editor, 2026-12-05:
+            # "Mikołaj ... documented 1276" over a bio that dates the grant).
+            if not _b.get('life') and _yrs and not all(
+                    y in str(_b.get('bio') or '') for y in {_yrs[0], _yrs[-1]}):
                 _span = _yrs[0] if _yrs[0] == _yrs[-1] else _yrs[0] + '-' + _yrs[-1]
                 _b['life'] = 'documented ' + _span
             if _b.get('life') and not _b.get('life_de'):
@@ -1297,6 +1317,9 @@ def main():
         _k = (_k or 'unknown').lower()
         return _KIND_EN.get(_k, _k or 'Place'), _KIND_DE.get(_k, _k or 'Ort')
 
+    _gaz_by_register = {(_gv or {}).get('register'): _gv for _gv in _gaz.values()
+                        if (_gv or {}).get('register')}
+
     def _row(_slug, _name):
         _ken, _kde = _kind_pair(_slug)
         _g = _gaz.get(_slug)
@@ -1307,10 +1330,14 @@ def main():
         # name, not as a parenthetical.
         _ggr = (_g or {}).get('german')
         _rgr = (_place_recs.get(_slug) or {}).get('german')
+        # A place that no longer exists (the gazetteer's status: historical) is
+        # set in italics in the lists (the editor, 2026-12-05).
+        _ge = _g or _gaz_by_register.get(_slug) or {}
         return {'slug': _slug, 'name': _name,
                 'name_de': _rgr or _name,
                 'kind_en': _ken, 'kind_de': _kde,
-                'german': _ggr or ''}
+                'german': _ggr or '',
+                'historical': _ge.get('status') == 'historical'}
 
     _tier1, _seen = [], set()
     for _slug in sorted(_t1_manifest):

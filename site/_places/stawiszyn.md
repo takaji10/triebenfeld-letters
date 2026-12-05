@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Stawiszyn*.
-
 Town south of Zagórów. Its Evangelical cemetery appears to have continued to be used after World War II, with some recent burials recorded there; the survey of the cemeteries records three Zelmer graves in it.
 
 </div>

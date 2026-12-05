@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Łazińsk Pierwszy*.
-
 Village south of Łazy, the area of the former Trąbczyńskie Stare Olędry. One of the two villages into which Łazińskie Olędry was separated in the later half of the 20th century, the other being Łazińsk Drugi. Known in German as Lazinsk.
 
 </div>

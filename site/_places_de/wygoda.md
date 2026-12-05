@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Wygoda*.
-
 Tavern which existed north of Łukom. Only one map noted this feature (Richter 1843).
 
 </div>

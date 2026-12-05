@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Długa Górka*; *Siodmagorka*.
-
 Isolated dwellings south of and belonging to Wrąbczyn. Possibly appeared as *Siodmagorka* (Gilly 1802); *Osada Dlugagórka* (Richter 1843). Nazwy miejscowe Polski derives the name from the descriptive phrase *długa górka* 'long hill'.[^1]
 
 [^1]: [Nazwy miejscowe Polski, t. 2, p. 347.]({% endraw %}{{ '/literature/nmpol/#p-c10' | relative_url }}{% raw %})

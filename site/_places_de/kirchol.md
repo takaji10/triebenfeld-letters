@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Kirchol*.
-
 Isolated dwellings south of and belonging to Kościołków. First appeared on Messtischblatt 1940.
 
 </div>

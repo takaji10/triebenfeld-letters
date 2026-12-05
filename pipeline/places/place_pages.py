@@ -492,14 +492,14 @@ def main():
             if names or text_en or fns:
                 body += ['{% raw %}',
                          '<div class="place-desc" lang="en" markdown="1">', '']
+                # "Dated forms of the name" is no longer shown (the editor,
+                # 2026-12-05): the page shows the names on the maps ("References
+                # on maps"), not the many spellings of the documents. A footnote
+                # only the forms cited is left out with them.
                 if names:
-                    items = []
-                    for n in names:
-                        y = f' {n["year"]}' if n.get('year') else ''
-                        fn = (f' [^{n["footnote"]}]' if n.get('footnote') else '')
-                        items.append(f'*{n["form"]}*{y}{fn}')
-                    body += ['*Dated forms of the name:* ' + '; '.join(items)
-                             + '.', '']
+                    _cited = set(re.findall(r'\[\^(\d+)\]', text_en))
+                    _form_only = {str(n['footnote']) for n in names if n.get('footnote')} - _cited
+                    fns = [f_ for f_ in fns if str(f_['n']) not in _form_only]
                 if text_en:
                     body += [text_en, '']
                 for f_ in fns:

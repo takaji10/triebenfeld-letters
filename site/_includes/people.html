@@ -15,6 +15,13 @@
   <h1>{{ t.people_h1 }}</h1>
 </div>
 
+{%- comment -%} The search bar (the editor, 2026-12-05): filters the cards of
+the page by name and description as the reader types (assets/people-index.js);
+the cards are all in the page, so it needs no index. {%- endcomment %}
+<div class="people-search" hidden>
+  <input type="search" id="people-q" placeholder="{{ t.people_search_ph }}" aria-label="{{ t.people_search_ph }}" autocomplete="off">
+  <span class="people-search-n" aria-live="polite"></span>
+</div>
 <div class="viewbar people-views" role="group" aria-label="{{ t.people_view_label }}" hidden>
   <button type="button" class="vbtn is-on" data-view="era" aria-pressed="true">{{ t.people_view_era }}</button>
   <button type="button" class="vbtn" data-view="az" aria-pressed="false">{{ t.people_view_az }}</button>
@@ -52,17 +59,6 @@
   </section>
   {%- endif %}
 {%- endif %}{% endfor %}
-{%- assign no_era = all_people | where_exp: "p", "p.eras.size == 0" %}
-{%- if no_era.size > 0 %}
-  <section class="people-era" id="era-none">
-    <h2 class="people-era-h">{{ t.people_lit_only }}</h2>
-    <div class="people-era-list">
-    {%- for p in no_era %}
-      {% include people-card.html p=p primary=true %}
-    {%- endfor %}
-    </div>
-  </section>
-{%- endif %}
 </div>
 
 <script src="{{ '/assets/people-index.js' | relative_url }}"></script>

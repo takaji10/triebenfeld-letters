@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Tarczewo*.
-
 Folwark which existed south of Kopojno. Only one map noted this feature (Reymann 1834).
 
 </div>

@@ -19,8 +19,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Maradz Olędry*.
-
 Olęder settlement which existed southwest of Stanisławów. First mentioned in a 1808 birth record from Trąbczyn Catholic parish metrical records.[^46]
 
 [^46]: *Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, 1808/#44 Page 16/Image 249.

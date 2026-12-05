@@ -134,20 +134,21 @@ en:
   settlement: Settlement
   amendment: Amendment
   attestation: Attestation
-  notarial_attestation: Notarial attestation
+  notarial_attestation: Notarial Attestation
   certification: Certification
-  certified_copy: Certified copy
+  certified_copy: Certified Copy
   confirmation: Confirmation
   ratification: Ratification
-  power_of_attorney: Power of attorney
+  power_of_attorney: Power of Attorney
   privilege: Privilege
   protocol: Protocol
-  royal_consent: Royal consent
-  royal_rescript: Royal rescript
+  royal_consent: Royal Consent
+  royal_rescript: Royal Rescript
   decree: Decree
   report: Report
-  delivery: Delivery of possession
+  delivery: Delivery of Possession
   protest: Protest
+  transfer: Transfer
   summons: Summons
   visitation: Visitation
   newspaper: Newspaper report
@@ -236,8 +237,9 @@ en:
   map_farms_layer: Farmsteads
   map_reds_layer: Field numbers
   place_maps_h2: References on maps
+  places_historical_note: Places in italics no longer exist.
   place_on_maps: on
-  nav_archival: Archival order
+  nav_archival: Archival Order
   nav_chrono: Chronological
   view_diplomatic: Transcription
   view_reading: Reading
@@ -274,10 +276,11 @@ en:
   gl_lang_de_fr: German, from French
   hint_translation_none: "Not yet translated."
   related_h: Related documents
-  related_show: Details
+  related_show: Show
+  related_hide: Hide
   related_in_series: "Document %s in this series"
   summary_more: Read more
-  nav_by_date: By date
+  nav_by_date: By Date
   summary_less: Show less
   open_full: Open full size
   archival_number: Archival number
@@ -559,7 +562,8 @@ en:
   people_view_az: A–Z
   people_view_mentions: By mentions
   people_view_label: View
-  people_others: "Show the others (%d)"
+  people_others: "Other people (%d)"
+  people_search_ph: Search people by name or description
   people_lit_only: Named only in the literature
   people_no_era: Not placed in an era
 
@@ -699,6 +703,7 @@ de:
   report: Bericht
   delivery: Besitzeinweisung
   protest: Protest
+  transfer: Übertragung
   summons: Vorladung
   visitation: Visitation
   newspaper: Zeitungsbericht
@@ -787,6 +792,7 @@ de:
   map_farms_layer: Gehöfte
   map_reds_layer: Flurnummern
   place_maps_h2: Verweise auf Karten
+  places_historical_note: Kursiv gesetzte Orte bestehen heute nicht mehr.
   place_on_maps: auf
   nav_archival: Archivalische Ordnung
   nav_chrono: Chronologisch
@@ -825,7 +831,8 @@ de:
   gl_lang_de_fr: Deutsch, aus dem Französischen
   hint_translation_none: "Noch nicht übersetzt."
   related_h: Verwandte Dokumente
-  related_show: Einzelheiten
+  related_show: Anzeigen
+  related_hide: Ausblenden
   related_in_series: "Dokument %s in dieser Reihe"
   summary_more: Weiterlesen
   nav_by_date: Nach Datum
@@ -1109,6 +1116,7 @@ de:
   people_view_az: A–Z
   people_view_mentions: Nach Nennungen
   people_view_label: Ansicht
-  people_others: "Die übrigen zeigen (%d)"
+  people_others: "Weitere Personen (%d)"
+  people_search_ph: Personen nach Name oder Beschreibung suchen
   people_lit_only: Nur in der Literatur genannt
   people_no_era: Keiner Epoche zugeordnet

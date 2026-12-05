@@ -24,8 +24,6 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-*Dated forms of the name:* *Grądzeń-Las*.
-
 Hamlet south of and belonging to Grądzeń. *Las* is “forest” in Polish and likely refers to the name of the forest outside Grądzeń. First appeared on Messtischblatt 1940.
 
 </div>
