@@ -6,19 +6,16 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-29 open: 1 question, 1 decision, 5 task, 14 claude, 8 waiting.
+29 open: 1 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
-- [ ] **Mark Białobrzeg on every map where it appears** (`t965-mark-bialobrzeg-on-maps`, question). You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be
+- [ ] **Mark Białobrzeg on every map where it appears** (`t965-mark-bialobrzeg-on-maps`, task). You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be
       marked on all of them, so that its place page shows how each map writes its name.
-      The gazetteer's Białobrzeg, a village on the Warta 10 kilometres west of Zagórów
-      in the gmina of Pyzdry, is already in the labelling page's list of places and can
-      be chosen there now. Your note names it "Białobrzeg, Ląd": say whether that is the
-      same place or another one near Ląd, which would need an entry of its own in the
-      gazetteer before it can be marked (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section
-      7).
-      Options: The gazetteer's Białobrzeg (gmina Pyzdry) is the one meant / Another Białobrzeg near Ląd, which needs a gazetteer entry
+      It is the gazetteer's Białobrzeg, a village on the Warta 10 kilometres west of
+      Zagórów in the gmina of Pyzdry (your word, 2026-12-05), and it is already in the
+      labelling page's list of places: open each map from the list of maps, mark it,
+      save, and hand the files over.
       Concerns: [Białobrzeg](/places/bialobrzeg/)
 
 - [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded

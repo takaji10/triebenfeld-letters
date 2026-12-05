@@ -4,16 +4,13 @@ items:
 - id: t965-mark-bialobrzeg-on-maps
   group: The maps (planned 2026-10-23)
   title: Mark Białobrzeg on every map where it appears
-  kind: question
+  kind: task
   text: 'You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be marked
-    on all of them, so that its place page shows how each map writes its name. The gazetteer''s Białobrzeg,
-    a village on the Warta 10 kilometres west of Zagórów in the gmina of Pyzdry, is already in the labelling
-    page''s list of places and can be chosen there now. Your note names it "Białobrzeg, Ląd": say whether
-    that is the same place or another one near Ląd, which would need an entry of its own in the gazetteer
-    before it can be marked (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 7).'
-  options:
-  - The gazetteer's Białobrzeg (gmina Pyzdry) is the one meant
-  - Another Białobrzeg near Ląd, which needs a gazetteer entry
+    on all of them, so that its place page shows how each map writes its name. It is the gazetteer''s
+    Białobrzeg, a village on the Warta 10 kilometres west of Zagórów in the gmina of Pyzdry (your word,
+    2026-12-05), and it is already in the labelling page''s list of places: open each map from the list
+    of maps, mark it, save, and hand the files over.'
+  options: []
   links:
   - type: place
     slug: bialobrzeg

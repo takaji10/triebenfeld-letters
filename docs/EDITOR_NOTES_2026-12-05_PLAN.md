@@ -93,9 +93,10 @@ page. The work goes holding by holding:
 3. `verify_site.py` gains two checks: no sentence over 45 words, and none
    beginning "The ".
 
-The colon rule over the whole site (summaries, bios, era pages) is a larger
-sweep. It goes into HOUSE_STYLE now and is applied page by page as each page
-is next touched, unless the editor wants a sweep of its own (section 7).
+The colon rule over the whole site (summaries, bios, era pages, holding
+pages, place pages) is a sweep of its own (the editor's answer, section 7):
+a script lists every sentence that strings clauses together with a colon,
+and they are rewritten holding by holding, page by page.
 
 ## 4. The People page and the bios (People 8, 9, 12, 14-17; Person 5)
 
@@ -196,6 +197,16 @@ is next touched, unless the editor wants a sweep of its own (section 7).
 6. **Place types.** Accept the proposal above (finer kinds in the gazetteer,
    a short fixed list for the map labels)?
 7. **Italics** for historical places and **folwark** kept: agreed?
+
+### The editor's answers (2026-12-05)
+
+1. Białobrzeg: the gazetteer's Białobrzeg (gmina Pyzdry) is the one meant.
+2. Edit mode: every text in paragraphs on person and place pages is editable.
+3. The German bios follow each English change as it is made.
+4. The colon rule: a sweep of all the prose on the site now, not page by page.
+5. Hohenlohe and Zelmer: at most twice on the whole People page.
+6. The place-type proposal, italics for historical places, and *folwark*
+   kept: all agreed.
 
 ## Order of work
 
