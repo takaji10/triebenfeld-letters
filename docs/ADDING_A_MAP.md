@@ -97,7 +97,16 @@ one (or where the environment variable `TRIEBENFELD_MAPS` points).
    `ORDER` (the script warns of a tiled map missing from it). Every map stays
    on the list; one published with marks is shown as published (the editor,
    2026-12-03, replacing the rule of 2026-11-14 that it leave the list) - run
-   it after every publish that carries a map.
+   it after every publish that carries a map. **It also makes every listed
+   sheet's labelling page, and the pages work offline** (the editor,
+   2026-12-05: label with no internet, save, hand the files over later):
+   opened straight from disk (`review/maps/index.html`, file://), a page
+   takes its tiles from the local triebenfeld-maps folder, whose info.json
+   is embedded when the page is made. So the folder must be beside this one
+   (or at `TRIEBENFELD_MAPS`) when the pages are made, and the pages made
+   again if it moves. `review/` is not in the repository: on another PC,
+   run `label_index.py` there (the work in a browser stays in that browser;
+   carry a saved file across).
 6. **The marks.** `python pipeline/maps/import_labels.py <map>
    <saved file>`: checks the file, writes `maps/<map>/labels.yml`, cuts the
    crops of the lettering into `site/assets/maps/crops/<map>/`, and links

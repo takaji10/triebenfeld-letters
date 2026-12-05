@@ -7,10 +7,15 @@ Writes review/maps/<key>/index.html (review/ is not in the repository) and
 copies the vendored OpenSeadragon to review/maps/vendor/openseadragon.min.js.
 The page is one self-contained HTML file; its data (the map, the gazetteer's
 "to find" list for this map, every place, and any labels already made) is
-embedded as JSON. It is served locally, because the tiles come over HTTP:
+embedded as JSON. It can be served locally:
 
     python -m http.server 8765 --directory review/maps
     http://localhost:8765/<key>/
+
+or opened straight from disk, offline (review/maps/index.html, then a map):
+opened as file://, the page takes its tiles from the local triebenfeld-maps
+folder (common.MAPS_REPO), whose info.json is embedded at build time with its
+id pointed at that folder. Remake the page if that folder moves.
 
 The work is kept in the browser's localStorage as the editor goes
 ("maplabels:<key>"); "Save" downloads labels_<key>_<date>.json, the file
@@ -41,6 +46,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import MAPS_REPO  # noqa: E402  (the triebenfeld-maps folder)
 VENDOR = ROOT / "pipeline" / "maps" / "vendor" / "openseadragon" / "openseadragon.min.js"
 
 
@@ -69,6 +76,18 @@ def build_data(key):
         # original's pixels. The page converts at its two edges (s2i, i2s).
         "crop": m.get("crop"),
     }
+    # Offline (the editor's word, 2026-12-05): the page also works opened
+    # straight from disk (file://), with no server and no internet. A browser
+    # will not fetch info.json from disk, so its contents are embedded here,
+    # its id turned to the tiles in the local triebenfeld-maps folder.
+    info = MAPS_REPO / key / "info.json"
+    if info.exists():
+        li = json.loads(info.read_text(encoding="utf-8"))
+        li["id"] = (MAPS_REPO / key).resolve().as_uri()
+        li.pop("@id", None)
+        mapinfo["local_info"] = li
+    else:
+        print("Note: no %s; the page works only online." % info)
     find, places = [], []
     for p in sorted((ROOT / "reference" / "gazetteer").glob("*.yml")):
         g = load_yaml(p) or {}
@@ -134,7 +153,13 @@ def build_data(key):
 def main():
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    key = sys.argv[1]
+    write_page(sys.argv[1])
+    print("To open it, offline: review/maps/index.html from disk; or served:")
+    print("  python -m http.server 8765 --directory review/maps")
+    print("  http://localhost:8765/%s/" % sys.argv[1])
+
+
+def write_page(key):
     data = build_data(key)
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = TEMPLATE.replace("/*DATA*/null", blob).replace("%%TITLE%%", data["map"]["cited_as"])
@@ -147,9 +172,6 @@ def main():
     shutil.copyfile(VENDOR, vend / "openseadragon.min.js")
     print("Wrote", out / "index.html", "(%d to find, %d places, %d labels)" % (
         len(data["find"]), len(data["places"]), len(data["labels"])))
-    print("To open it:")
-    print("  python -m http.server 8765 --directory review/maps")
-    print("  http://localhost:8765/%s/" % key)
 
 
 TEMPLATE = r"""<!doctype html>
@@ -409,10 +431,14 @@ function nextFree(){
 }
 
 // ---------- viewer ----------
+// Opened from disk (file://): the tiles come from the local triebenfeld-maps
+// folder, through the embedded info.json, and without a CORS request (a
+// browser refuses one on file://).
+var LOCAL=location.protocol==="file:" && !!M.local_info;
 var viewer=OpenSeadragon({
-  id:"viewer", prefixUrl:"", showNavigationControl:false, tileSources:M.tiles,
+  id:"viewer", prefixUrl:"", showNavigationControl:false, tileSources:LOCAL?M.local_info:M.tiles,
   gestureSettingsMouse:{clickToZoom:false,dblClickToZoom:false},
-  crossOriginPolicy:"Anonymous", maxZoomPixelRatio:4, visibilityRatio:0.5, animationTime:0.6
+  crossOriginPolicy:LOCAL?false:"Anonymous", maxZoomPixelRatio:4, visibilityRatio:0.5, animationTime:0.6
 });
 var canvas=$("overlay"), ctx=canvas.getContext("2d");
 viewer.addHandler("open",function(){
@@ -420,7 +446,7 @@ viewer.addHandler("open",function(){
   draw();
 });
 viewer.addHandler("open-failed",function(e){
-  setStatus("The map tiles did not load ("+esc(e.message||"")+"). Is the tile server published and this page opened through http://localhost:8765/ ?",true);
+  setStatus("The map tiles did not load ("+esc(e.message||"")+"). "+(LOCAL?"Opened from disk: is the triebenfeld-maps folder where it was when the page was made ("+esc(M.local_info.id)+")?":"Is the tile server published and this page opened through http://localhost:8765/ ?"),true);
 });
 ["animation","update-viewport","resize","rotate","open"].forEach(function(ev){viewer.addHandler(ev,draw);});
 window.addEventListener("resize",function(){sizeCanvas();draw();});

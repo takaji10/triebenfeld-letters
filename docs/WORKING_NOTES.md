@@ -5840,6 +5840,29 @@ things learned while measuring it:
 - **The forms typed stand** (t927's standing rule): the contact sheet is still
   read, but only links and crops that miss the lettering go to the editor, not
   spellings.
+
+## The labelling pages offline, and on a second PC (2026-12-05)
+
+- **`review/` is per machine.** The editor looked for the labelling pages on
+  their second PC and found no `review/`: it is in `.gitignore` and is made by
+  the scripts on each machine. Say so at once when asked, and rebuild
+  (`label_index.py` now makes the list and every sheet). A sheet's unsaved
+  work lives in that PC's browser only.
+- **Offline labelling** (the editor's word: open `review/maps/index.html`
+  with no internet, label, save, hand the file over later). Opened as file://,
+  a browser will not fetch `info.json` and refuses CORS requests, so
+  `label_page.py` embeds the local triebenfeld-maps `info.json` (its `id` the
+  folder's file:// URI) and the page uses it, with `crossOriginPolicy: false`,
+  when `location.protocol` is `file:`. Served over http nothing changes. The
+  list links `<map>/index.html`, not `<map>/` (a folder link opens a listing
+  from disk). Checked in headless Edge from disk (Słupca 1957 drew its tiles).
+  OpenSeadragon 4.1.1 draws on a 2D canvas, so tainted tiles are fine; a
+  WebGL drawer (OSD 5) would refuse them: set `drawer: "canvas"` if the
+  vendored copy is ever upgraded.
+- **The second PC** (`D:\Justin\Projects`) had no Python at first (only the
+  Microsoft Store stub, which answers in Polish); the editor installed 3.15,
+  which runs the map scripts. It has no J: drive: marking works without it,
+  but `import_labels.py` cuts its crops from the originals on J:.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into

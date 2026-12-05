@@ -6,7 +6,10 @@ gazetteer (first made for the bulk batch of 2026-11-06).
 
 Writes review/maps/index.html (review/ is not in the repository), served at
 http://localhost:8780/ (the `map-labelling` configuration in
-.claude/launch.json) so the editor can move between the sheets.
+.claude/launch.json) so the editor can move between the sheets. It also
+makes every listed sheet's labelling page (label_page.write_page), so the
+folder works opened from disk, offline, with no server (the editor,
+2026-12-05: label offline, save, hand the files over later).
 
 Every map with tiles is listed, the published ones too (the editor,
 2026-12-03: "include the full list of maps once again", to add cemetery
@@ -25,6 +28,8 @@ import yaml
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import label_page  # noqa: E402  (each sheet's page is made with the list)
 
 # the editor's list order, with the notes the batch carries
 ORDER = [
@@ -138,7 +143,7 @@ def main():
             f"<div class='y'>{m.get('year')} · {m.get('kind', '—')}"
             f"{', crop' if m.get('crop') else ''}</div></td>"
             f"<td class='s'>{status}</td>"
-            f"<td><a href='{key}/'>open the sheet</a></td>"
+            f"<td><a href='{key}/index.html'>open the sheet</a></td>"
             f"<td class='o'>{overlay}</td>"
             f"<td class='n'>{n}</td>"
             f"<td class='g'>{gstat}</td>"
@@ -180,6 +185,11 @@ ROWS
 """
     html = html.replace("ROWS", "\n".join(rows))
     out = ROOT / "review" / "maps" / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    # Every listed sheet's labelling page is made with the list, so that the
+    # whole folder can be opened from disk, offline (the editor, 2026-12-05).
+    for key, _ in ORDER:
+        label_page.write_page(key)
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(html)
     print(f"{len(rows)} rows -> {out}")
