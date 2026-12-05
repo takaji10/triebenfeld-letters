@@ -6,7 +6,42 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-28 open: 1 decision, 5 task, 14 claude, 8 waiting.
+29 open: 1 question, 1 decision, 5 task, 14 claude, 8 waiting.
+
+## The maps (planned 2026-10-23)
+
+- [ ] **Mark Białobrzeg on every map where it appears** (`t965-mark-bialobrzeg-on-maps`, question). You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be
+      marked on all of them, so that its place page shows how each map writes its name.
+      The gazetteer's Białobrzeg, a village on the Warta 10 kilometres west of Zagórów
+      in the gmina of Pyzdry, is already in the labelling page's list of places and can
+      be chosen there now. Your note names it "Białobrzeg, Ląd": say whether that is the
+      same place or another one near Ląd, which would need an entry of its own in the
+      gazetteer before it can be marked (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section
+      7).
+      Options: The gazetteer's Białobrzeg (gmina Pyzdry) is the one meant / Another Białobrzeg near Ląd, which needs a gazetteer entry
+      Concerns: [Białobrzeg](/places/bialobrzeg/)
+
+- [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded
+      in reference/maps.yml. Łukom 1766 has none, and the register also lacks one for
+      zagorow1841, pelzucki1901 and mapadrogi1890 (Kozłowski 1861, Pełzucki 1896 and the
+      Trójwiorstówka have theirs). Claude can add them from the maps' own legends. No
+      answer from you is needed.
+      Concerns: [Łukom 1766](/maps/lukom1766/), [Zagórów 1841](/maps/zagorow1841/), [Pełzucki 1901](/maps/pelzucki1901/), [Map of roads 1890](/maps/mapadrogi1890/)
+      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
+
+- [ ] **Build the interactive /map/ page** (`t079-build-the-interactive-map`, claude). The maps plan (docs/MAPS_SITE_PLAN.md) includes one interactive map page at /map/
+      showing the georeferenced old maps and the places together. It does not exist yet
+      (no site/map.html), but the place coordinates it needs are now in the register.
+      This is Claude's work.
+      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
+
+- [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
+      the Places page's map as a layer of their own, but they are not yet marked on the
+      historical maps the edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and
+      the others). Where a cemetery's place appears on a map, mark its location there,
+      with the labelling page, so that a reader of the map can see where the burial
+      ground lay. The labelling page already offers the ten cemeteries by name in its
+      Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
 
 ## The reading guide to the court books
 
@@ -96,30 +131,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       was made. Claude offers to read the site's existing pages for such talk, beginning
       with the Zagórów page, at your word.
       Concerns: [Zagórów](/places/zagorowo/)
-
-## The maps (planned 2026-10-23)
-
-- [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded
-      in reference/maps.yml. Łukom 1766 has none, and the register also lacks one for
-      zagorow1841, pelzucki1901 and mapadrogi1890 (Kozłowski 1861, Pełzucki 1896 and the
-      Trójwiorstówka have theirs). Claude can add them from the maps' own legends. No
-      answer from you is needed.
-      Concerns: [Łukom 1766](/maps/lukom1766/), [Zagórów 1841](/maps/zagorow1841/), [Pełzucki 1901](/maps/pelzucki1901/), [Map of roads 1890](/maps/mapadrogi1890/)
-      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
-
-- [ ] **Build the interactive /map/ page** (`t079-build-the-interactive-map`, claude). The maps plan (docs/MAPS_SITE_PLAN.md) includes one interactive map page at /map/
-      showing the georeferenced old maps and the places together. It does not exist yet
-      (no site/map.html), but the place coordinates it needs are now in the register.
-      This is Claude's work.
-      Full discussion: NEEDS_CONFIRMATION, "The maps (the bulk batch of 2026-11-06)".
-
-- [ ] **Mark the locations of the cemeteries on the various maps** (`t950-cemeteries-on-the-maps`, claude). The ten Evangelical cemeteries of the editor's survey (/places/cemeteries/) now stand on
-      the Places page's map as a layer of their own, but they are not yet marked on the
-      historical maps the edition carries (Łukom 1766, Kozłowski 1861, Pełzucki 1896 and
-      the others). Where a cemetery's place appears on a map, mark its location there,
-      with the labelling page, so that a reader of the map can see where the burial
-      ground lay. The labelling page already offers the ten cemeteries by name in its
-      Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
 
 ## The place pages: Chodyła and the documents' own figures (2026-10-28)
 

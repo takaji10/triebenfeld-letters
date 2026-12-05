@@ -1,6 +1,25 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t965-mark-bialobrzeg-on-maps
+  group: The maps (planned 2026-10-23)
+  title: Mark Białobrzeg on every map where it appears
+  kind: question
+  text: 'You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be marked
+    on all of them, so that its place page shows how each map writes its name. The gazetteer''s Białobrzeg,
+    a village on the Warta 10 kilometres west of Zagórów in the gmina of Pyzdry, is already in the labelling
+    page''s list of places and can be chosen there now. Your note names it "Białobrzeg, Ląd": say whether
+    that is the same place or another one near Ląd, which would need an entry of its own in the gazetteer
+    before it can be marked (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 7).'
+  options:
+  - The gazetteer's Białobrzeg (gmina Pyzdry) is the one meant
+  - Another Białobrzeg near Ląd, which needs a gazetteer entry
+  links:
+  - type: place
+    slug: bialobrzeg
+    label: Białobrzeg
+  nc: ''
+  audit_note: ''
 - id: t940-guide-voice-chapters-3-4
   group: The reading guide to the court books
   title: Read chapters 3 and 4 of the court-books guide and rule on their voice
