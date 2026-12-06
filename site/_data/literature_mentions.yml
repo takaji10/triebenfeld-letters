@@ -172,8 +172,8 @@ person:
     cite: Dorow (1843)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: '13'
       en: p. 13
       de: S. 13
@@ -181,8 +181,8 @@ person:
     cite: Materialien (1861)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: '56'
       en: p. 56
       de: S. 56
@@ -1383,8 +1383,8 @@ person:
     cite: Muszyńska-Zygmańska (1947)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: '23'
       en: p. 23
       de: S. 23
@@ -1588,17 +1588,17 @@ person:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: c02
-      en: Przodkowie
-      de: Przodkowie
+      en: Ancestors
+      de: Vorfahren
   - work: minakowska2026prusimski
     cite: Minakowska (2026, Antoni Prusimski)
     pages:
     - key: c03
-      en: śluby i dzieci, wnuki, i do prawnuków
-      de: śluby i dzieci, wnuki, i do prawnuków
+      en: Marriages, children, grandchildren and great-grandchildren
+      de: Ehen, Kinder, Enkel und Urenkel
   napoleon:
   - work: feuerbraende1807
     cite: Neue Feuerbrände (1807)
@@ -1940,8 +1940,8 @@ person:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
   pontanus:
   - work: feuerbraende1807
     cite: Neue Feuerbrände (1807)
@@ -2038,14 +2038,14 @@ person:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: c03
-      en: śluby i dzieci, wnuki, i do prawnuków
-      de: śluby i dzieci, wnuki, i do prawnuków
+      en: Marriages, children, grandchildren and great-grandchildren
+      de: Ehen, Kinder, Enkel und Urenkel
   - work: minakowska2026prusimski
     cite: Minakowska (2026, Antoni Prusimski)
     pages:
     - key: c03
-      en: śluby i dzieci, wnuki, i do prawnuków
-      de: śluby i dzieci, wnuki, i do prawnuków
+      en: Marriages, children, grandchildren and great-grandchildren
+      de: Ehen, Kinder, Enkel und Urenkel
   prusimska-katarzyna:
   - work: chodyla2015
     cite: Chodyła (2015)
@@ -2100,17 +2100,17 @@ person:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: c03
-      en: śluby i dzieci, wnuki, i do prawnuków
-      de: śluby i dzieci, wnuki, i do prawnuków
+      en: Marriages, children, grandchildren and great-grandchildren
+      de: Ehen, Kinder, Enkel und Urenkel
   - work: minakowska2026prusimski
     cite: Minakowska (2026, Antoni Prusimski)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: c02
-      en: Przodkowie
-      de: Przodkowie
+      en: Ancestors
+      de: Vorfahren
   - work: tekidworzaczka
     cite: Teki Dworzaczka
     pages:
@@ -2482,8 +2482,8 @@ person:
     cite: Held (1801)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: '12'
       en: p. 12
       de: S. 12
@@ -2619,11 +2619,11 @@ person:
     cite: Minakowska (2026, Wojciech Otto-Trąmpczyński)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: c01
-      en: śluby i dzieci, wnuki, i do prawnuków
-      de: śluby i dzieci, wnuki, i do prawnuków
+      en: Marriages, children, grandchildren and great-grandchildren
+      de: Ehen, Kinder, Enkel und Urenkel
   - work: tekidworzaczka
     cite: Teki Dworzaczka
     pages:
@@ -2888,8 +2888,8 @@ person:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: c04
-      en: Wnuki
-      de: Wnuki
+      en: Grandchildren
+      de: Enkel
   voss:
   - work: dorow1843
     cite: Dorow (1843)
@@ -3643,23 +3643,23 @@ place:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: c03
-      en: śluby i dzieci, wnuki, i do prawnuków
-      de: śluby i dzieci, wnuki, i do prawnuków
+      en: Marriages, children, grandchildren and great-grandchildren
+      de: Ehen, Kinder, Enkel und Urenkel
   - work: minakowska2026prusimski
     cite: Minakowska (2026, Antoni Prusimski)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: c01
-      en: Rodzice
-      de: Rodzice
+      en: Parents
+      de: Eltern
     - key: c02
-      en: Przodkowie
-      de: Przodkowie
+      en: Ancestors
+      de: Vorfahren
     - key: c03
-      en: śluby i dzieci, wnuki, i do prawnuków
-      de: śluby i dzieci, wnuki, i do prawnuków
+      en: Marriages, children, grandchildren and great-grandchildren
+      de: Ehen, Kinder, Enkel und Urenkel
   - work: tekidworzaczka
     cite: Teki Dworzaczka
     pages:
@@ -3738,8 +3738,8 @@ place:
     cite: Held (1801)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: '2'
       en: p. 2
       de: S. 2
@@ -4470,8 +4470,8 @@ place:
     cite: Szwiec (2009)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: '6'
       en: p. 6
       de: S. 6
@@ -4488,8 +4488,8 @@ place:
     cite: Chodyła (2015)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
     - key: '5'
       en: p. 5
       de: S. 5
@@ -5200,8 +5200,8 @@ place:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
   - work: tekidworzaczka
     cite: Teki Dworzaczka
     pages:
@@ -5252,8 +5252,8 @@ place:
     cite: Minakowska (2026, Stanisław Adam Miączyński)
     pages:
     - key: front
-      en: Before the first page
-      de: Vor der ersten Seite
+      en: Title page
+      de: Titelseite
   wrabczyn:
   - work: slownik
     cite: Słownik geograficzny Królestwa Polskiego

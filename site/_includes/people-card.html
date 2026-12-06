@@ -26,11 +26,7 @@
   {%- if site.data.genealogy.people[p.slug] %}
   <p class="refs"><a class="person-page-link" href="{{ u_people | append: p.slug | append: '/' | relative_url }}">{{ t.gen_person_page }}</a></p>
   {%- endif %}
-  {% if p.docs > 0 %}{% include doc-list.html letters=p.letters docs=p.docs self=p.slug heading="h3" %}{% endif %}
-  {%- assign lit_works = site.data.literature_mentions.person[p.slug] %}
-  {% include lit-mentions.html works=lit_works heading="h3" %}
-  {%- assign np_works = site.data.newspapers_mentions.person[p.slug] %}
-  {% include np-mentions.html works=np_works heading="h3" %}
-  {%- assign pl_works = site.data.places_mentions.person[p.slug] %}
-  {% include pl-mentions.html works=pl_works heading="h3" %}
+  {%- comment -%} The references, in the one standard form (references.html; the editor, 2026-12-05). {%- endcomment %}
+  {%- assign p_refs = site.data.references.person[p.slug] %}
+  {% include references.html refs=p_refs heading="h3" collapsed=true %}
 </div>

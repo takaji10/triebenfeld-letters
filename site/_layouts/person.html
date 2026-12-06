@@ -137,28 +137,23 @@ heading, the bio and the life-line from the genealogy block itself.
   </section>
   {%- endif %}
 
-  {%- if p.letters %}
-  <section class="person-docs">
-    {% include doc-list.html letters=p.letters docs=p.docs self=p.slug heading="h2" %}
-  </section>
-  {%- endif %}
-
-  {%- comment -%} The literature: the automatic box where the index knows
-  the person, and, for a standalone person, the passages named by hand in
-  the genealogy block. {%- endcomment -%}
-  {%- if p -%}
-    {%- assign lit_works = site.data.literature_mentions.person[page.person] %}
-    {% include lit-mentions.html works=lit_works heading="h2" %}
+  {%- comment -%} The references, in the one standard form (references.html; the editor, 2026-12-05):
+  the documents by type, the literature, the newspapers, the place pages. {%- endcomment -%}
+  {%- if p %}
+  {%- assign p_refs = site.data.references.person[page.person] %}
+  {% include references.html refs=p_refs heading="h2" %}
   {%- endif %}
   {%- assign g_lit = g.literature_en -%}
   {%- if lang == 'de' %}{% assign g_lit = g.literature_de %}{% endif -%}
-  {%- if g_lit %}
-  <section class="person-lit">
-    <h2 class="refs-h">{{ t.refs_in_lit | replace: '%d', g_lit.size }}</h2>
-    <details class="litlist"><summary>{{ t.doclist_show_short }}</summary>
-    <div class="litlist-body"><p class="refs reflist">
-      {%- for s in g_lit %}<a class="gen-src" href="{{ s.url | relative_url }}">{{ s.text }}</a>{% endfor %}
-    </p></div></details>
+  {%- comment -%} A standalone person (no entry of the edition): the passages
+  the genealogy block names by hand, in the same form. {%- endcomment -%}
+  {%- if g_lit and p == nil %}
+  <section class="refs-block">
+    <h2>{{ t.refs_h | replace: '%d', g_lit.size }}</h2>
+    <h3 class="refs-group-h">{% if lang == 'de' %}Literatur{% else %}Literature{% endif %} ({{ g_lit.size }})</h3>
+    <ul class="refs-list">
+      {%- for s in g_lit %}<li><a href="{{ s.url | relative_url }}">{{ s.text }}</a></li>{% endfor %}
+    </ul>
   </section>
   {%- endif %}
 </div>

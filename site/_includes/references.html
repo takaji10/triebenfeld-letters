@@ -1,0 +1,46 @@
+{%- comment -%}
+  The one way references are shown (the editor, 2026-12-05;
+  docs/EDITOR_NOTES_2026-12-05_PLAN.md, phase 2; HOUSE_STYLE, "References"):
+  "References (n)", n the total over every kind; a group per kind (the
+  documents by their type, then the literature, the newspapers, the place
+  pages), each with its own count; each reference a bullet, the link first,
+  then the line that says how it bears on the person. A group shows its first
+  five; the rest open with "Show more" inside that group alone.
+
+  include.refs      site.data.references.person[slug]
+                    (pipeline/build/references_site.py)
+  include.heading   the tag of the "References (n)" heading (h2, h3); the
+                    groups' headings are one level below
+  include.collapsed true on the People page: the groups sit behind "Show"
+  Needs urls.html.
+{%- endcomment -%}
+{%- assign R = include.refs -%}
+{%- if R -%}
+{%- assign hn = include.heading | default: "h2" -%}
+{%- assign hsub = "h3" -%}{%- if hn == "h3" %}{% assign hsub = "h4" %}{% endif -%}
+{%- assign shown = 5 -%}
+<section class="refs-block">
+<{{ hn }}{% if hn == "h3" %} class="refs-h"{% endif %}>{{ t.refs_h | replace: '%d', R.total }}</{{ hn }}>
+{%- if include.collapsed %}
+<details class="refs-all"><summary>{{ t.doclist_show_short }}</summary>
+{%- endif %}
+{%- for g in R.groups %}
+<{{ hsub }} class="refs-group-h">{% if lang == 'de' %}{{ g.de }}{% else %}{{ g.en }}{% endif %} ({{ g.n }})</{{ hsub }}>
+<ul class="refs-list">
+{%- for e in g.items limit: shown %}{% include references-item.html e=e %}{% endfor %}
+</ul>
+{%- if g.items.size > shown %}
+{%- assign rest = g.items.size | minus: shown %}
+<details class="refs-more">
+<summary><span class="rm-show">{{ t.refs_more | replace: '%d', rest }}</span><span class="rm-hide">{{ t.refs_fewer }}</span></summary>
+<ul class="refs-list">
+{%- for e in g.items offset: shown %}{% include references-item.html e=e %}{% endfor %}
+</ul>
+</details>
+{%- endif %}
+{%- endfor %}
+{%- if include.collapsed %}
+</details>
+{%- endif %}
+</section>
+{%- endif -%}

@@ -107,6 +107,10 @@ MERGED = [
      'site/_data/related.yml - the "Related documents" list of each document'),
     ('pipeline/build/build_site_data.py', 'website data',
      'site/_letters/ and the search index'),
+    # A person's references in the one standard form (the editor, 2026-12-05):
+    # after the website data (the people, the cards) and the three indexes.
+    ('pipeline/build/references_site.py', 'references',
+     'site/_data/references.yml - each person\'s "References (n)", by kind'),
     # The people who have their own page (docs/LITERATURE_PLAN.md, section
     # 22). After the website data (the people) and the index (the "In the
     # literature" lists it carries).

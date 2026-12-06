@@ -830,7 +830,43 @@ Ranges written before then have a hyphen (8,000-9,000).
 The German pages keep the spaced Gedankenstrich, which is the same mark
 ( – ) and correct German typography.
 
-Straight quotes. Sentence case in headings, not Title Case.
+Straight quotes. Sentence case in headings, not Title Case. The exception
+(the editor, 2026-12-05): the small labels of a document page, the eyebrow
+("Document 3 · Protest"), the document types and the "Archival Order" and
+"By Date" navigation, are in title case, and never in capitals.
+
+## No lists strung together with colons
+
+A sentence does not string clauses or a list together with colons (the
+editor, 2026-12-05). Their example of what not to write: "He lacks the papers
+he needs: they are with the heirs of his uncle's widow, and he has sued for
+them but not yet received them." Write it as sentences that say how the
+parts connect ("He lacks the papers he needs, because they are with the heirs
+of his uncle's widow; he has sued for them but has not yet received them").
+A colon still introduces a quotation or a defined list set out as a list. The
+rule holds for every prose text of the site, and a sweep brought the old
+prose to it (docs/EDITOR_NOTES_2026-12-05_PLAN.md).
+
+## References
+
+Every list of references on the site (a person's documents, literature,
+newspapers and place sources) is shown one way (the editor, 2026-12-05),
+except on the top pages of the Literature, Manuscripts and Newspapers:
+
+- one section, **"References (n)"**, n the total over every kind;
+- a group per kind, with its own count: the documents by their type
+  ("Protests (2)"), then the literature, the newspapers, the place pages;
+- each reference a bullet, **the link first, then a line** saying how it
+  bears on the person, as "Related documents" on a document page;
+- a document's link gives its date, its holding and its number; a book's
+  gives the author and year, the English title and the page;
+- a group shows its first five, and "Show more" opens the rest of that group
+  alone.
+
+It is drawn by `site/_includes/references.html` from
+`site/_data/references.yml` (`pipeline/build/references_site.py`). The line
+under a document is, for now, the sentence of its summary that names the
+person, cut to about forty words; a line written for the person replaces it.
 
 ## Before it ships
 

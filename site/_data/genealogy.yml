@@ -71,25 +71,25 @@ people:
       note: son of Krzysztof Prusimski and Teresa née Łoś-Golińska
       note_source: minakowska2026prusimski/c02
       sources_en:
-      - text: Minakowska (2026, Antoni Prusimski), Rodzice
+      - text: Minakowska (2026, Antoni Prusimski), Parents
         url: /literature/minakowska2026prusimski/#p-c01
       note_sources_en:
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Ancestors
         url: /literature/minakowska2026prusimski/#p-c02
       sources_de:
-      - text: Minakowska (2026, Antoni Prusimski), Rodzice
+      - text: Minakowska (2026, Antoni Prusimski), Eltern
         url: /de/literatur/minakowska2026prusimski/#p-c01
       note_sources_de:
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Vorfahren
         url: /de/literatur/minakowska2026prusimski/#p-c02
     - name: Wiktoria née Malczewska
       dates: 1722–1780
       source: minakowska2026prusimski/c01
       sources_en:
-      - text: Minakowska (2026, Antoni Prusimski), Rodzice
+      - text: Minakowska (2026, Antoni Prusimski), Parents
         url: /literature/minakowska2026prusimski/#p-c01
       sources_de:
-      - text: Minakowska (2026, Antoni Prusimski), Rodzice
+      - text: Minakowska (2026, Antoni Prusimski), Eltern
         url: /de/literatur/minakowska2026prusimski/#p-c01
     marriages:
     - name: Marianna née Dąmbska
@@ -98,7 +98,7 @@ people:
       note_source: pachonski1982/584; ihagrrep7cnr1414-2
       source: minakowska2026prusimski/c03; pachonski1982/584
       sources_en:
-      - text: Minakowska (2026, Antoni Prusimski), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Antoni Prusimski), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026prusimski/#p-c03
       - text: Pachoński (1982), p. 584
         url: /literature/pachonski1982/#p-584
@@ -108,7 +108,7 @@ people:
       - text: I. HA GR, Rep. 7 C, Nr. 1414, document 2
         url: /documents/ihagrrep7cnr1414/2/
       sources_de:
-      - text: Minakowska (2026, Antoni Prusimski), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Antoni Prusimski), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026prusimski/#p-c03
       - text: Pachoński (1982), S. 584
         url: /de/literatur/pachonski1982/#p-584
@@ -167,21 +167,21 @@ people:
         - name: Maria Miączyńska
           dates: 1862–1919
       sources_en:
-      - text: Minakowska (2026, Antoni Prusimski), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Antoni Prusimski), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026prusimski/#p-c03
       - text: Pachoński (1982), p. 584
         url: /literature/pachonski1982/#p-584
       sources_de:
-      - text: Minakowska (2026, Antoni Prusimski), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Antoni Prusimski), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026prusimski/#p-c03
       - text: Pachoński (1982), S. 584
         url: /de/literatur/pachonski1982/#p-584
       children_source: minakowska2026prusimski/c04
       children_sources_en:
-      - text: Minakowska (2026, Antoni Prusimski), Wnuki
+      - text: Minakowska (2026, Antoni Prusimski), Grandchildren
         url: /literature/minakowska2026prusimski/#p-c04
       children_sources_de:
-      - text: Minakowska (2026, Antoni Prusimski), Wnuki
+      - text: Minakowska (2026, Antoni Prusimski), Enkel
         url: /de/literatur/minakowska2026prusimski/#p-c04
     notes: 'The database''s page names its own sources in its Uwagi: Boniecki''s Herbarz polski (t. IV,
       the Dąmbscy article), the Polski Słownik Biograficzny entry, the Czartoryski database, Konarski''s
@@ -203,12 +203,12 @@ people:
     born_sources_en:
     - text: Pachoński (1982), p. 582
       url: /literature/pachonski1982/#p-582
-    - text: Minakowska (2026, Antoni Prusimski), before the first page
+    - text: Minakowska (2026, Antoni Prusimski), title page
       url: /literature/minakowska2026prusimski/#p-front
     born_sources_de:
     - text: Pachoński (1982), S. 582
       url: /de/literatur/pachonski1982/#p-582
-    - text: Minakowska (2026, Antoni Prusimski), vor der ersten Seite
+    - text: Minakowska (2026, Antoni Prusimski), Titelseite
       url: /de/literatur/minakowska2026prusimski/#p-front
     died_sources_en:
     - text: III. HA MdA, III. Nr. 12366, document 2
@@ -594,13 +594,13 @@ people:
       source: minakowska2026miaczynski/c01
       note_source: minakowska2026miaczynski
       sources_en:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Rodzice
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Parents
         url: /literature/minakowska2026miaczynski/#p-c01
       note_sources_en:
       - text: Minakowska (2026, Stanisław Adam Miączyński)
         url: /literature/minakowska2026miaczynski/
       sources_de:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Rodzice
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Eltern
         url: /de/literatur/minakowska2026miaczynski/#p-c01
       note_sources_de:
       - text: Minakowska (2026, Stanisław Adam Miączyński)
@@ -612,13 +612,13 @@ people:
       source: minakowska2026miaczynski/c01
       note_source: minakowska2026miaczynski
       sources_en:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Rodzice
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Parents
         url: /literature/minakowska2026miaczynski/#p-c01
       note_sources_en:
       - text: Minakowska (2026, Stanisław Adam Miączyński)
         url: /literature/minakowska2026miaczynski/
       sources_de:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Rodzice
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Eltern
         url: /de/literatur/minakowska2026miaczynski/#p-c01
       note_sources_de:
       - text: Minakowska (2026, Stanisław Adam Miączyński)
@@ -634,13 +634,13 @@ people:
       source: minakowska2026miaczynski/c03
       note_source: minakowska2026miaczynski
       sources_en:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026miaczynski/#p-c03
       note_sources_en:
       - text: Minakowska (2026, Stanisław Adam Miączyński)
         url: /literature/minakowska2026miaczynski/
       sources_de:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026miaczynski/#p-c03
       note_sources_de:
       - text: Minakowska (2026, Stanisław Adam Miączyński)
@@ -673,10 +673,10 @@ people:
         - name: Jerzy Bernard Miączyński
           dates: 1860–1913
       sources_en:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Grandchildren
         url: /literature/minakowska2026miaczynski/#p-c04
       sources_de:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Enkel
         url: /de/literatur/minakowska2026miaczynski/#p-c04
     - name: Włodzimierz Miączyński
       dates: 1811–1879
@@ -685,12 +685,12 @@ people:
       link: miaczynski-wlodzimierz
       note_source: editor
       sources_en:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Grandchildren
         url: /literature/minakowska2026miaczynski/#p-c04
       note_sources_en:
       - text: the editor
       sources_de:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Enkel
         url: /de/literatur/minakowska2026miaczynski/#p-c04
       note_sources_de:
       - text: der Herausgeber
@@ -711,10 +711,10 @@ people:
         - name: Zdzisława Dzierżykraj-Morawska
           dates: 1876–1973
       sources_en:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Grandchildren
         url: /literature/minakowska2026miaczynski/#p-c04
       sources_de:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Enkel
         url: /de/literatur/minakowska2026miaczynski/#p-c04
     - name: Witold Michał Miączyński
       dates: 1823–1880
@@ -755,10 +755,10 @@ people:
         - name: Olga Klementyna Maria Miączyńska
           dates: ca 1888–
       sources_en:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Grandchildren
         url: /literature/minakowska2026miaczynski/#p-c04
       sources_de:
-      - text: Minakowska (2026, Stanisław Adam Miączyński), Wnuki
+      - text: Minakowska (2026, Stanisław Adam Miączyński), Enkel
         url: /de/literatur/minakowska2026miaczynski/#p-c04
     notes: 'The page''s Uwagi name Boniecki''s Herbarz polski (t. IV, s. 157, the article Dąmbscy v. Dąbscy
       h. Godziemba – his wife''s family), Sęczys''s Szlachta wylegitymowana (le.2259.3.8, his legitymacja
@@ -777,16 +777,16 @@ people:
       Warschau ASC Cyrkuł IV 67/1810 mit ihrem Archivverweis. Die ganze Seite, diese eingeschlossen, liegt
       im Ordner des Werks; nichts davon wird hier gezeigt.'
     born_sources_en:
-    - text: Minakowska (2026, Stanisław Adam Miączyński), before the first page
+    - text: Minakowska (2026, Stanisław Adam Miączyński), title page
       url: /literature/minakowska2026miaczynski/#p-front
     born_sources_de:
-    - text: Minakowska (2026, Stanisław Adam Miączyński), vor der ersten Seite
+    - text: Minakowska (2026, Stanisław Adam Miączyński), Titelseite
       url: /de/literatur/minakowska2026miaczynski/#p-front
     died_sources_en:
-    - text: Minakowska (2026, Stanisław Adam Miączyński), before the first page
+    - text: Minakowska (2026, Stanisław Adam Miączyński), title page
       url: /literature/minakowska2026miaczynski/#p-front
     died_sources_de:
-    - text: Minakowska (2026, Stanisław Adam Miączyński), vor der ersten Seite
+    - text: Minakowska (2026, Stanisław Adam Miączyński), Titelseite
       url: /de/literatur/minakowska2026miaczynski/#p-front
   trampczynski:
     biography:
@@ -940,10 +940,10 @@ people:
     - name: Anna Cerekwicka
       source: minakowska2026ottotrampczynski/c01
       sources_en:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026ottotrampczynski/#p-c01
       sources_de:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
     children:
     - name: Stanisław
@@ -965,12 +965,12 @@ people:
     - minakowska2026ottotrampczynski/c01
     - tekidworzaczka/c01
     literature_en:
-    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
       url: /literature/minakowska2026ottotrampczynski/#p-c01
     - text: Teki Dworzaczka, Nr 137 (1614)
       url: /literature/tekidworzaczka/#p-c01
     literature_de:
-    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
       url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
     - text: Teki Dworzaczka, Nr 137 (1614)
       url: /de/literatur/tekidworzaczka/#p-c01
@@ -1016,10 +1016,10 @@ people:
     - name: Anna née Cerekwicka
       source: minakowska2026ottotrampczynski/c01
       sources_en:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026ottotrampczynski/#p-c01
       sources_de:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
     marriages:
     - name: Anna née Słonecka (Anna z Słończyc)
@@ -1060,12 +1060,12 @@ people:
       sources_en:
       - text: 53/6/0/-/36, document 1
         url: /documents/app536036/1/
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026ottotrampczynski/#p-c01
       sources_de:
       - text: 53/6/0/-/36, Dokument 1
         url: /documents/app536036/1/
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
     - name: Władysław
       link: wladyslaw-otto-trampczynski
@@ -1088,10 +1088,10 @@ people:
       note: married Maciej Debrzyński
       source: minakowska2026ottotrampczynski/c01
       sources_en:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026ottotrampczynski/#p-c01
       sources_de:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
     literature_passages:
     - tekidworzaczka/c01
@@ -1112,14 +1112,14 @@ people:
       url: /literature/tekidworzaczka/#p-c01
     - text: Teki Dworzaczka, Nr. 1420 (1642)
       url: /literature/tekidworzaczka/#p-c02
-    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
       url: /literature/minakowska2026ottotrampczynski/#p-c01
     literature_de:
     - text: Teki Dworzaczka, Nr 137 (1614)
       url: /de/literatur/tekidworzaczka/#p-c01
     - text: Teki Dworzaczka, Nr. 1420 (1642)
       url: /de/literatur/tekidworzaczka/#p-c02
-    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
       url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
   wladyslaw-otto-trampczynski:
     standalone: true
@@ -1227,10 +1227,10 @@ people:
     - name: Anna
       source: minakowska2026ottotrampczynski/c01
       sources_en:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
         url: /literature/minakowska2026ottotrampczynski/#p-c01
       sources_de:
-      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+      - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
         url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
     literature_passages:
     - tekidworzaczka/c03
@@ -1251,14 +1251,14 @@ people:
       url: /literature/tekidworzaczka/#p-c03
     - text: Teki Dworzaczka, Nr. 1123 IV (1692)
       url: /literature/tekidworzaczka/#p-c04
-    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Marriages, children, grandchildren and great-grandchildren
       url: /literature/minakowska2026ottotrampczynski/#p-c01
     literature_de:
     - text: Teki Dworzaczka, Nr. 1425 (1663)
       url: /de/literatur/tekidworzaczka/#p-c03
     - text: Teki Dworzaczka, Nr. 1123 IV (1692)
       url: /de/literatur/tekidworzaczka/#p-c04
-    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), śluby i dzieci, wnuki, i do prawnuków
+    - text: Minakowska (2026, Wojciech Otto-Trąmpczyński), Ehen, Kinder, Enkel und Urenkel
       url: /de/literatur/minakowska2026ottotrampczynski/#p-c01
   jan-otto-trampczynski:
     standalone: true
@@ -1394,7 +1394,7 @@ people:
         url: /documents/app5320pozgr1181/1/
       - text: Teki Dworzaczka, Nr. 1123 IV (1692)
         url: /literature/tekidworzaczka/#p-c04
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Ancestors
         url: /literature/minakowska2026prusimski/#p-c02
       sources_de:
       - text: Teki Dworzaczka, Nr. 68 (1673)
@@ -1403,7 +1403,7 @@ people:
         url: /documents/app5320pozgr1181/1/
       - text: Teki Dworzaczka, Nr. 1123 IV (1692)
         url: /de/literatur/tekidworzaczka/#p-c04
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Vorfahren
         url: /de/literatur/minakowska2026prusimski/#p-c02
     children:
     - name: Sebastian
@@ -1430,12 +1430,12 @@ people:
       sources_en:
       - text: 53/20/0/-/Poznań Gr.1181, document 1
         url: /documents/app5320pozgr1181/1/
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Ancestors
         url: /literature/minakowska2026prusimski/#p-c02
       sources_de:
       - text: 53/20/0/-/Poznań Gr.1181, Dokument 1
         url: /documents/app5320pozgr1181/1/
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Vorfahren
         url: /de/literatur/minakowska2026prusimski/#p-c02
     - name: Ludwik
       note: died childless before the brothers' second division, made at Kamionna on 23 July 1708
@@ -1480,7 +1480,7 @@ people:
       url: /literature/tekidworzaczka/#p-c07
     - text: Teki Dworzaczka, Nr. 1176 (1720)
       url: /literature/tekidworzaczka/#p-c10
-    - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+    - text: Minakowska (2026, Antoni Prusimski), Ancestors
       url: /literature/minakowska2026prusimski/#p-c02
     literature_de:
     - text: Teki Dworzaczka, Nr. 1123 IV (1692)
@@ -1491,7 +1491,7 @@ people:
       url: /de/literatur/tekidworzaczka/#p-c07
     - text: Teki Dworzaczka, Nr. 1176 (1720)
       url: /de/literatur/tekidworzaczka/#p-c10
-    - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+    - text: Minakowska (2026, Antoni Prusimski), Vorfahren
       url: /de/literatur/minakowska2026prusimski/#p-c02
   prusimski-krzysztof:
     biography:
@@ -1524,24 +1524,24 @@ people:
       sources_en:
       - text: 53/20/0/-/Poznań Gr.1181, document 1
         url: /documents/app5320pozgr1181/1/
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Ancestors
         url: /literature/minakowska2026prusimski/#p-c02
       sources_de:
       - text: 53/20/0/-/Poznań Gr.1181, Dokument 1
         url: /documents/app5320pozgr1181/1/
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Vorfahren
         url: /de/literatur/minakowska2026prusimski/#p-c02
     - name: Teresa née Gajewska
       source: app5320pozgr1181-1; minakowska2026prusimski/c02
       sources_en:
       - text: 53/20/0/-/Poznań Gr.1181, document 1
         url: /documents/app5320pozgr1181/1/
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Ancestors
         url: /literature/minakowska2026prusimski/#p-c02
       sources_de:
       - text: 53/20/0/-/Poznań Gr.1181, Dokument 1
         url: /documents/app5320pozgr1181/1/
-      - text: Minakowska (2026, Antoni Prusimski), Przodkowie
+      - text: Minakowska (2026, Antoni Prusimski), Vorfahren
         url: /de/literatur/minakowska2026prusimski/#p-c02
     marriages:
     - name: Teresa née Golińska

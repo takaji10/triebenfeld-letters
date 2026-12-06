@@ -160,10 +160,27 @@ def label(p, s):
     return t[:1].upper() + t[1:] if p['key'].endswith('front') else t
 
 
+# The Polish section headings of Minakowska's genealogy pages, in English and
+# German wherever a passage is named by its heading (the editor, 2026-12-05:
+# "'Przodkowie' is not translated into English!").
+SECTION_TITLES = {
+    'Przodkowie': ('Ancestors', 'Vorfahren'),
+    'Rodzice': ('Parents', 'Eltern'),
+    'Wnuki': ('Grandchildren', 'Enkel'),
+    'Rodzeństwo': ('Siblings', 'Geschwister'),
+    'śluby i dzieci, wnuki, i do prawnuków':
+        ('Marriages, children, grandchildren and great-grandchildren',
+         'Ehen, Kinder, Enkel und Urenkel'),
+}
+
+
 def _label(p, s):
     if p['key'] == 'notes':
         return s['lit_notes']
     if p.get('title'):
+        tr = SECTION_TITLES.get(p['title'].strip())
+        if tr:
+            return tr[1] if s.get('name') == 'Deutsch' else tr[0]
         return p['title']
     part = s['lit_part'].replace('%d', str(p['part'])) + ', ' if p['part'] else ''
     if p['key'].endswith('front'):

@@ -118,7 +118,12 @@ def main():
                 if p is None:
                     raise ValueError(f'{where}: source {part!r}: no passage of {work}')
                 if p.get('title'):
-                    label = p['title']
+                    # Minakowska's Polish section headings in English and German
+                    # (the editor, 2026-12-05; literature_site.SECTION_TITLES)
+                    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'literature'))
+                    from literature_site import SECTION_TITLES
+                    tr = SECTION_TITLES.get(p['title'].strip())
+                    label = (tr[0] if lang == 'en' else tr[1]) if tr else p['title']
                 elif key == 'front':
                     label = s['lit_front']
                 else:

@@ -5900,6 +5900,23 @@ things learned while measuring it:
 - **Historical places** (`status: historical` in the gazetteer) carry
   `historical: true` in `places_index.yml` and are set in italics, with a note
   under the lists.
+
+## Phase 2: the references in one form (2026-12-06)
+
+- **Jekyll 3's `include` takes no bracketed expression as a parameter**
+  (`refs=site.data.references.person[p.slug]` fails the whole build with
+  "Invalid syntax for include tag"): `assign` it first, pass the variable.
+- **A `.prose h3` beats a single-class rule**: the group headings of the
+  references needed `.refs-block .refs-group-h`.
+- **Headless Edge keeps its cache in its `--user-data-dir`**: a screenshot
+  after a CSS change can show the old stylesheet. Delete the profile folder
+  before retaking.
+- **Minakowska's Polish section headings** are translated in one table,
+  `literature_site.SECTION_TITLES`, used by the literature labels and by the
+  person pages' family sources (person_pages.py); add a new heading there.
+- `literature_index.py --check` already failed before this work on three
+  unruled place hits (Trabczyn, Drommin, Zagórowem); it still writes the
+  mentions file. They wait on a ruling in `literature/index.yml`.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into

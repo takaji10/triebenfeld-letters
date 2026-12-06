@@ -1,0 +1,4 @@
+{%- comment -%} One reference of references.html: the links, then the line. {%- endcomment -%}
+{%- assign e = include.e %}
+<li>{% for l in e.links %}{% if lang == 'de' and l.url_de %}{% assign lu = l.url_de %}{% else %}{% assign lu = l.url %}{% endif %}<a href="{{ lu | relative_url }}">{% if lang == 'de' %}{{ l.de }}{% else %}{{ l.en }}{% endif %}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
+{%- if lang == 'de' %}{% if e.why_de != '' %}<span class="rd-why">{{ e.why_de }}</span>{% endif %}{% elsif e.why_en != '' %}<span class="rd-why">{{ e.why_en }}</span>{% endif %}</li>

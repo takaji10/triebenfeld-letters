@@ -1415,3 +1415,22 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 
 /* A person card's footnote on where the life dates come from (people_bios.yml, life_note). */
 .person .life-note { font-family: var(--sans); font-size: .78rem; color: var(--ink-faint); margin: .2rem 0 .4rem; }
+/* References, in the one standard form (references.html; the editor, 2026-12-05): a group per kind,
+   each reference a bullet, the link first and then the line, as "Related documents" on a document. */
+.refs-block { margin-top: 1rem; font-family: var(--sans); }
+.person-page .refs-block { margin-top: 1.6rem; }
+.person-page .refs-block > h2 { font-family: var(--serif); }
+/* specific enough to win over .prose h3 / h4 */
+.refs-block .refs-group-h { font-family: var(--sans); font-size: .85rem; font-weight: 600; color: var(--ink-soft); margin: .9rem 0 .3rem; }
+.person-page .refs-block .refs-group-h { font-size: .92rem; }
+.refs-list { margin: 0; padding: 0 0 0 1.1rem; }
+.refs-list li { margin: 0 0 .55rem; font-size: .85rem; line-height: 1.5; max-width: 52rem; }
+.refs-list li a { font-weight: 600; }
+.refs-list .rd-why { display: block; color: var(--ink-soft); }
+.refs-all > summary, .refs-more > summary { cursor: pointer; width: max-content; font-size: .85rem; color: var(--accent); margin: .2rem 0 .4rem; }
+.refs-all > summary:hover, .refs-more > summary:hover { text-decoration: underline; }
+.refs-more { margin-left: 1.1rem; }
+.refs-more .refs-list { padding-left: 0; }
+.refs-more .rm-hide, .refs-more[open] .rm-show { display: none; }
+.refs-more[open] .rm-hide { display: inline; }
+.refs-more[open] > summary { order: 2; }

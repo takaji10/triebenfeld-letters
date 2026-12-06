@@ -278,6 +278,9 @@ en:
   related_h: Related documents
   related_show: Show
   related_hide: Hide
+  refs_h: References (%d)
+  refs_more: Show more (%d)
+  refs_fewer: Show fewer
   related_in_series: "Document %s in this series"
   summary_more: Read more
   nav_by_date: By Date
@@ -492,7 +495,7 @@ en:
   lit_pages: Pages
   lit_page: "p. %s"
   lit_part: "Part %d"
-  lit_front: before the first page
+  lit_front: title page
   lit_front_short: front
   lit_unnumbered: "unnumbered page after p. %s"
   lit_notes: Notes
@@ -833,6 +836,9 @@ de:
   related_h: Verwandte Dokumente
   related_show: Anzeigen
   related_hide: Ausblenden
+  refs_h: Verweise (%d)
+  refs_more: Mehr zeigen (%d)
+  refs_fewer: Weniger zeigen
   related_in_series: "Dokument %s in dieser Reihe"
   summary_more: Weiterlesen
   nav_by_date: Nach Datum
@@ -1046,7 +1052,7 @@ de:
   lit_pages: Seiten
   lit_page: "S. %s"
   lit_part: "Heft %d"
-  lit_front: vor der ersten Seite
+  lit_front: Titelseite
   lit_front_short: Titel
   lit_unnumbered: "ungezählte Seite nach S. %s"
   lit_notes: Anmerkungen
