@@ -5917,6 +5917,18 @@ things learned while measuring it:
 - `literature_index.py --check` already failed before this work on three
   unruled place hits (Trabczyn, Drommin, Zagórowem); it still writes the
   mentions file. They wait on a ruling in `literature/index.yml`.
+- **The place pages take the same references** (`references.place` in
+  references_site.py). A place page's own sources are left out of its own
+  list, since they are already on the page.
+- **The "Related documents" sentences are written in four places**: the
+  templates of related_site.py, `reference/related_sentences.yml`, the
+  `link:`/`on_page:` blocks of `reference/connections.yml` and the `beside:`
+  blocks of `literature/links.yml`. `pipeline/review/related_sentences_sheet.py`
+  lists every distinct sentence once with its pages, and
+  `related_sentences_apply.py` writes approved rewrites back by their exact
+  words. It never touches the participants' older `en`/`de` notes, which are
+  a record. A dry run that maps every sentence to itself must find each one
+  exactly once.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into
