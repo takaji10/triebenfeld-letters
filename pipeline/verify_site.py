@@ -872,6 +872,23 @@ def main():
                         if t is None or (anchor and f'id="{anchor}"' not in t):
                             fail(f'related: {uid} links {u}, which is not there')
         print(f'  {n} related links checked ({len(per_doc)} documents)')
+        # the sentences' form (the editor, 2026-12-05; HOUSE_STYLE, "References"
+        # and "No lists strung together with colons"): never "The ...", at most
+        # forty words, no colon but before a quotation
+        seen = set()
+        for uid, entries in per_doc.items():
+            for e in entries:
+                s = ' '.join(e['en'].split())
+                if s in seen:
+                    continue
+                seen.add(s)
+                if s.startswith('The '):
+                    fail(f'related: a sentence begins "The": "{s[:70]}"')
+                if len(s.split()) > 40:
+                    fail(f'related: a sentence of {len(s.split())} words (40 at most): "{s[:70]}"')
+                # a quoted title (a timeline event's) is the title's own matter
+                if re.search(r'\w: (?!["„“\'])', re.sub(r'"[^"]*"', '""', s)):
+                    fail(f'related: a sentence strings clauses with a colon: "{s[:70]}"')
 
     # ---- the places (docs/PLACES_PLAN.md, section 8) ----------------------
     # Every place of the index has its page in both languages; no built page

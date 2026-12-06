@@ -40,34 +40,35 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(ROOT, 'site', '_data', 'related.yml')
 
 # kind: (on the document that has the relation, on its target), English and German.
+# None begins "The" (the editor, 2026-12-05: "A transfer of ...", not "The transfer ...").
 RELATION = {
     'answers':    (('This document answers it.', 'Dieses Dokument beantwortet es.'),
                    ('It answers this document.', 'Es beantwortet dieses Dokument.')),
-    'transmits':  (('Sent with this document.', 'Mit diesem Dokument übersandt.'),
-                   ('The document this one was sent with.', 'Das Schreiben, mit dem dieses Dokument übersandt wurde.')),
-    'copies':     (('The document this one is a copy of.', 'Das Dokument, von dem dieses eine Abschrift ist.'),
+    'transmits':  (('It was sent with this document.', 'Es wurde mit diesem Dokument übersandt.'),
+                   ('This document was sent with it.', 'Dieses Dokument wurde mit ihm übersandt.')),
+    'copies':     (('This document is a copy of it.', 'Dieses Dokument ist eine Abschrift davon.'),
                    ('A copy of this document.', 'Eine Abschrift dieses Dokuments.')),
-    'confirms':   (('The document this one confirms.', 'Das Dokument, das dieses bestätigt.'),
-                   ('Confirms this document.', 'Bestätigt dieses Dokument.')),
-    'certifies':  (('The document this one certifies.', 'Das Dokument, das dieses beglaubigt.'),
-                   ('Certifies this document.', 'Beglaubigt dieses Dokument.')),
-    'refuses':    (('The document this one refuses consent to.', 'Das Dokument, dem dieses die Genehmigung verweigert.'),
-                   ('Refuses consent to this document.', 'Verweigert diesem Dokument die Genehmigung.')),
-    'supersedes': (('The document this one replaces.', 'Das Dokument, das durch dieses ersetzt wird.'),
-                   ('Replaces this document.', 'Ersetzt dieses Dokument.')),
-    'supplements': (('The grant this document adds appurtenances to.', 'Die Verleihung, die dieses Dokument um Zubehör ergänzt.'),
-                    ('Adds appurtenances to the grant in this document.', 'Ergänzt die Verleihung in diesem Dokument um Zubehör.')),
-    'registers':  (('The document this one enters the title or debt under.', 'Das Dokument, aufgrund dessen dieses den Titel oder die Schuld einträgt.'),
-                   ('Enters the title or debt of this document in the mortgage register.',
-                    'Trägt den Titel oder die Schuld aus diesem Dokument ins Hypothekenbuch ein.')),
+    'confirms':   (('This document confirms it.', 'Dieses Dokument bestätigt es.'),
+                   ('It confirms this document.', 'Es bestätigt dieses Dokument.')),
+    'certifies':  (('This document certifies it.', 'Dieses Dokument beglaubigt es.'),
+                   ('It certifies this document.', 'Es beglaubigt dieses Dokument.')),
+    'refuses':    (('This document refuses it consent.', 'Dieses Dokument verweigert ihm die Genehmigung.'),
+                   ('It refuses this document consent.', 'Es verweigert diesem Dokument die Genehmigung.')),
+    'supersedes': (('This document replaces it.', 'Dieses Dokument ersetzt es.'),
+                   ('It replaces this document.', 'Es ersetzt dieses Dokument.')),
+    'supplements': (('This document adds appurtenances to its grant.', 'Dieses Dokument ergänzt seine Verleihung um Zubehör.'),
+                    ('It adds appurtenances to the grant in this document.', 'Es ergänzt die Verleihung in diesem Dokument um Zubehör.')),
+    'registers':  (('This document enters in the mortgage register the title or debt that it creates.', 'Dieses Dokument trägt den Titel oder die Schuld, die es begründet, ins Hypothekenbuch ein.'),
+                   ('It enters the title or debt of this document in the mortgage register.',
+                    'Es trägt den Titel oder die Schuld aus diesem Dokument ins Hypothekenbuch ein.')),
     'entered_in': (('This document is entered in it.', 'Dieses Dokument ist darin eingetragen.'),
-                   ('Entered in this document.', 'In diesem Dokument eingetragen.')),
+                   ('It is entered in this document.', 'Es ist in diesem Dokument eingetragen.')),
 }
-DUPLICATE = ('The same document, kept in the holding a second time.',
-             'Dasselbe Dokument, im Bestand ein zweites Mal vorhanden.')
-SIBLING = ('Kept under the same archival number, %s.', 'Liegt unter derselben archivalischen Nummer, %s.')
-EVENT = ('The event "%s", which rests on this document.',
-         'Das Ereignis „%s“, das auf diesem Dokument beruht.')
+DUPLICATE = ('A second copy of this document, kept in the same holding.',
+             'Ein zweites Stück dieses Dokuments im selben Bestand.')
+SIBLING = ('It is kept under the same archival number, %s.', 'Es liegt unter derselben archivalischen Nummer, %s.')
+EVENT = ('An event of the timeline, "%s", rests on this document.',
+         'Ein Ereignis der Zeitleiste, „%s“, beruht auf diesem Dokument.')
 
 
 from connections_site import doc_date   # it also sets stdout to UTF-8

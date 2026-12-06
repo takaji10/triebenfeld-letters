@@ -5929,6 +5929,23 @@ things learned while measuring it:
   words. It never touches the participants' older `en`/`de` notes, which are
   a record. A dry run that maps every sentence to itself must find each one
   exactly once.
+
+## Phase 3: the related sentences rewritten (2026-12-06)
+
+- All 271 sentences now keep the rules (no "The ...", forty words at most,
+  no colon but before a quotation); `verify_site.py` holds them to it. A
+  timeline title quoted in a sentence is left to the timeline's own sweep.
+- The templates and the in-holding sentences take the form "It answers this
+  document." / "It is the lease Triebenfeld made under ...": "It" is the
+  linked side, "this document" the page.
+- **The Sonnet drafter (81 sentences) needed checking in three ways.** A
+  script compared every figure and capitalised name, old against new, and
+  then every pair was read. It had dropped first-mention identifications to
+  save words (the black register's "of gifted estates" put back where it
+  fits), dropped a "not here" that carried the point, left a sentence with
+  no subject, and, not seeing the link labels, written "This is the first
+  printing" under a link to the first printing. The work list now carries
+  the links.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into
