@@ -5863,10 +5863,22 @@ things learned while measuring it:
   Microsoft Store stub, which answers in Polish); the editor installed 3.15,
   which runs the map scripts. It has no J: drive: marking works without it,
   but `import_labels.py` cuts its crops from the originals on J:.
-- **No Ruby on the second PC**: Jekyll cannot build the site there, so
-  `verify_site.py` (which reads `site/_site/`) cannot run and nothing can be
-  seen before a push; the Pages workflow's own verify is then the only gate.
-  Say so in the report.
+- **Ruby on the second PC** (installed 2026-12-06 at the editor's word:
+  `winget install RubyInstallerTeam.RubyWithDevKit.3.3`, in `C:\Ruby33-x64`).
+  It is not on the PATH of a shell opened before the install: prefix
+  `$env:Path = "C:\Ruby33-x64\bin;" + $env:Path`. Then `bundle config set
+  --local path vendor/bundle`, `bundle install`, `bundle exec jekyll build`
+  in `site/` (about two minutes), and `verify_site.py`.
+- **Previewing the local build**: a local build has an empty baseurl (the
+  Pages workflow sets `/triebenfeld-letters` at deploy), so serve `site/_site`
+  at the root (`python -m http.server 4001 --directory site/_site`), not under
+  `/triebenfeld-letters/`, or the stylesheet does not load. Headless Edge
+  (`msedge --headless --screenshot=... --window-size=1300,1300
+  --virtual-time-budget=6000 <url>`, a separate `--user-data-dir`) takes the
+  screenshots.
+- **PowerShell 5.1 breaks `git commit -m` with double quotes** inside the
+  here-string (it splits the message into pathspecs). Write the message to a
+  file and `git commit -F <file>`.
 
 ## The editor's notes of 2026-12-05, phase 1 (docs/EDITOR_NOTES_2026-12-05_PLAN.md)
 
