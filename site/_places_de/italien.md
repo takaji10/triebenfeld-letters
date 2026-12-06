@@ -20,9 +20,6 @@ hits_docs_count: 12
 
 {% include place-maps.html %}
 
-<section class="place-docs">
-<h2>{{ t.places_docs_h2 }} ({{ page.hits_docs_count }})</h2>
-
-{% include doc-list.html letters=page.hits_docs docs=page.hits_docs_count short=true %}
-</section>
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
 

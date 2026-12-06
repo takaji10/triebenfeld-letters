@@ -33,3 +33,6 @@ Earthen mound north of Zagórów. Once a historic settlement built around the 9t
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

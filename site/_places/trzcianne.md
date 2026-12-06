@@ -28,3 +28,6 @@ Field which existed north of Osiny. Only one map noted this feature (Kozłowski 
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

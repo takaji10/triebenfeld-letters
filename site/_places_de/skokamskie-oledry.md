@@ -28,3 +28,6 @@ Olęder settlement which existed north of Skokum. First appeared on Reymann 1834
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

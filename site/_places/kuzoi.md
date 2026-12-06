@@ -28,3 +28,6 @@ Unknown place which existed south of Myszaków. Only one map noted this feature 
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

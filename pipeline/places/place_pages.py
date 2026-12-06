@@ -340,13 +340,11 @@ def main():
             hit = named.get(slug) or {}
             # the maps come before the documents (the editor, 2026-11-24)
             body += ['{% include place-maps.html %}', '']
+            # the references, in the one standard form (references.html;
+            # the editor, 2026-12-05): documents by type, literature, press
+            body += ['{% assign p_refs = site.data.references.place[page.place] %}',
+                     '{% include references.html refs=p_refs heading="h2" %}', '']
             if hit.get('letters'):
-                body += ['<section class="place-docs">',
-                         '<h2>{{ t.places_docs_h2 }} ({{ page.hits_docs_count }})</h2>',
-                         '',
-                         '{% include doc-list.html letters=page.hits_docs '
-                         'docs=page.hits_docs_count short=true %}',
-                         '</section>', '']
                 fm = ['---',
                       'layout: place',
                       f'place: {yaml_str(slug)}',
@@ -510,13 +508,10 @@ def main():
             # the documents that name the place
             # the maps that show the place, above the documents
             body += ['{% include place-maps.html %}', '']
-            if a['letters']:
-                body += ['<section class="place-docs">',
-                         '<h2>{{ t.places_docs_h2 }} ({{ page.hits_docs_count }})</h2>',
-                         '',
-                         '{% include doc-list.html letters=page.hits_docs '
-                         'docs=page.hits_docs_count short=true %}',
-                         '</section>', '']
+            # the references, in the one standard form (references.html;
+            # the editor, 2026-12-05): documents by type, literature, press
+            body += ['{% assign p_refs = site.data.references.place[page.place] %}',
+                     '{% include references.html refs=p_refs heading="h2" %}', '']
             # kramdown puts the footnotes at the end of the page: the
             # heading is the last thing before them
             if fns:

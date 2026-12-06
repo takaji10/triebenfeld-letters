@@ -28,3 +28,6 @@ Forest southwest of Stanisławów. Appeared as a forest (Kozłowski 1861) and as
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

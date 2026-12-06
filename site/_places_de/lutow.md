@@ -28,3 +28,6 @@ Possibly a site of windmills which existed south of Łukom. Only one map noted t
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

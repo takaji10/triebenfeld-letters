@@ -39,5 +39,8 @@ Village northeast of Zagórów. Originally named *Kolonia Sophienthal* and found
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+
 <h2 class="place-cite-h">{{ t.place_citations_h2 }}</h2>
 

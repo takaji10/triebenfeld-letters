@@ -33,3 +33,6 @@ Hill northwest of Wymysłów, north of Zagórów. The name is Polish for a small
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

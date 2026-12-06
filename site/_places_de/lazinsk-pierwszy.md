@@ -33,3 +33,6 @@ Village south of Łazy, the area of the former Trąbczyńskie Stare Olędry. One
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

@@ -33,3 +33,6 @@ Hamlet north of and belonging to Grądzeń. *Budy do Huty* (Łukom 1766); *Budy 
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

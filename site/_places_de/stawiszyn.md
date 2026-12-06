@@ -33,3 +33,6 @@ Town south of Zagórów. Its Evangelical cemetery appears to have continued to b
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

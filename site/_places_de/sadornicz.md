@@ -28,3 +28,6 @@ Unknown place which existed between Wrąbczynek and Myszaków. Only one map note
 
 {% include place-maps.html %}
 
+{% assign p_refs = site.data.references.place[page.place] %}
+{% include references.html refs=p_refs heading="h2" %}
+

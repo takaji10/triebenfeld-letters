@@ -212,11 +212,11 @@ and they are rewritten holding by holding, page by page.
 
 - Phase 1: done and published 2026-12-06 (the place pages' map references
   were already in the asked form; the editor was asked which page differed).
-- Phase 2: done for the People page and the person pages, 2026-12-06
+- Phase 2: done for the People page, the person pages (published 2026-12-06)
+  and the place pages, 2026-12-06
   (`references_site.py`, `references.html`; HOUSE_STYLE "References"). The
   line under a document is the summary's sentence that names the person
-  until phase 3 writes one. Still to do: the place pages' references in the
-  same form.
+  until phase 3 writes one. The place pages followed the same day.
 
 ## Order of work
 
