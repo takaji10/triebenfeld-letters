@@ -2,7 +2,7 @@ In 1806 Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, through his agent Pete
 
 ### Historical background
 
-Hohenlohe-Ingelfingen held the Trąbczyn estates in South Prussia by a royal grant of 1796. As lord of the estates he maintained a patrimonial court, which sat at Mariantów and recorded contracts made with the settlers. His general agent, Peter Friedrich von Triebenfeld, let parcels of forest and waste land in hereditary lease: the lessee paid a sum on entry and a fixed annual rent, and held the land heritably. After 1807 the district belonged to the Duchy of Warsaw, and its courts worked in Polish. <!-- context -->
+Hohenlohe-Ingelfingen held the Trąbczyn estates in South Prussia by a royal grant of 1796. As lord of the estates he maintained a patrimonial court, which sat at Mariantów and recorded contracts made with the settlers. His general agent, Peter Friedrich von Triebenfeld, let parcels of forest and waste land in hereditary lease; the lessee paid a sum on entry and a fixed annual rent, and held the land heritably. After 1807 the district belonged to the Duchy of Warsaw, and its courts worked in Polish. <!-- context -->
 
 ### Contents
 
@@ -12,4 +12,4 @@ In 1811 an official, Hawich, handed the file to the peace court of the Konin dis
 
 ### Related holdings
 
-Further hereditary leases made before the same court in the same weeks, in the copies kept by Hohenlohe-Ingelfingen: [[unit:oe1bu14526]]. Letters of Triebenfeld to Hohenlohe-Ingelfingen: [[unit:oe1bu9454]]. A lease of forest at Drzewce engrossed by the same court ten days earlier, with another copy of the power of attorney and with the Chamber's consent to the parcelling, in copies made about 1930: [[unit:app539680801]]. <!-- context -->
+Further hereditary leases made before the same court in the same weeks, in the copies kept by Hohenlohe-Ingelfingen ([[unit:oe1bu14526]]). Letters of Triebenfeld to Hohenlohe-Ingelfingen ([[unit:oe1bu9454]]). A lease of forest at Drzewce engrossed by the same court ten days earlier, with another copy of the power of attorney and with the Chamber's consent to the parcelling, in copies made about 1930 ([[unit:app539680801]]). <!-- context -->

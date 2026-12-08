@@ -2,7 +2,7 @@ Prince Friedrich Ludwig of Hohenlohe-Ingelfingen needed money, and he raised it 
 
 ### Historical background
 
-The estates lay in the province formed from Prussia's share of the partitions of Poland: Kamionna and Kolno, Pszczew, Witów, and the lordships of Trąbczyn and Zagórów. Hohenlohe-Ingelfingen did not live on them. They were managed first by Johann Wilhelm Glenck, his building and economy councillor, and from about 1805 by Peter Friedrich von Triebenfeld as general agent. From 1798 the estates were sold or divided. Whole estates were sold to single buyers. Farms and forest land were let in parcels to settlers in hereditary lease: the lessee paid a sum on entry and a fixed annual rent, and held the land heritably. A sale of noble land required the consent of the crown. <!-- context -->
+The estates lay in the province formed from Prussia's share of the partitions of Poland, namely Kamionna and Kolno, Pszczew, Witów, and the lordships of Trąbczyn and Zagórów. Hohenlohe-Ingelfingen did not live on them. They were managed first by Johann Wilhelm Glenck, his building and economy councillor, and from about 1805 by Peter Friedrich von Triebenfeld as general agent. From 1798 the estates were sold or divided. Whole estates were sold to single buyers. Farms and forest land were let in parcels to settlers in hereditary lease. The lessee paid a sum on entry and a fixed annual rent, and held the land heritably. A sale of noble land required the consent of the crown. <!-- context -->
 
 ### Contents
 
@@ -20,9 +20,9 @@ Preliminary terms record a sale of Witów to Martin Honrichs and Valentin von Kw
 
 #### Trąbczyn and Zagórów
 
-Most of the contracts were made before the patrimonial court of the Trąbczyn estates, with Triebenfeld acting for Hohenlohe-Ingelfingen. Six grant single holdings of between one and six Hufen to named lessees [[6, 7, 8, 11, 12, 14]]. Others cover larger areas: 20 Hufen to the bailiff Tschachmann, with the right to resell in parcels; 270 Hufen at Trąbczyn, Łazy, Osiny, Nowawies and Przybysław to named settlers; and the farm of Althütte to six settlers, in two contracts [[13, 15, 16, 17]]. A lease of land at Drzewce was cancelled three months after it was made [[10]]. The farm of Kopojno was let for six years, from 1805 to 1811 [[9]]. A separate grant conveys the manor house at Swięcia [[20]].
+Most of the contracts were made before the patrimonial court of the Trąbczyn estates, with Triebenfeld acting for Hohenlohe-Ingelfingen. Six grant single holdings of between one and six Hufen to named lessees [[6, 7, 8, 11, 12, 14]]. Others cover larger areas, namely 20 Hufen to the bailiff Tschachmann, with the right to resell in parcels; 270 Hufen at Trąbczyn, Łazy, Osiny, Nowawies and Przybysław to named settlers; and the farm of Althütte to six settlers, in two contracts [[13, 15, 16, 17]]. A lease of land at Drzewce was cancelled three months after it was made [[10]]. The farm of Kopojno was let for six years, from 1805 to 1811 [[9]]. A separate grant conveys the manor house at Swięcia [[20]].
 
-The hereditary leases share a set of terms: entry money and an annual rent, the lessee's liability for taxes, an obligation to buy drink from the lordship, a fee of one tenth on any later sale, and forfeiture after two years' arrears [[8, 11, 13]].
+The hereditary leases share a set of terms, namely entry money and an annual rent, the lessee's liability for taxes, an obligation to buy drink from the lordship, a fee of one tenth on any later sale, and forfeiture after two years' arrears [[8, 11, 13]].
 
 #### Szetlewek
 
@@ -30,4 +30,4 @@ Glenck sold the farm of Szetlewek to the miller Samuel Lucke for 12,333 Rthl, of
 
 ### Related holdings
 
-The grants of 1796 and 1797 and the registration of title: [[unit:oe1bu14525]]. A court file of one hereditary lease in the Trąbczyn forest: [[unit:app5371057]]. A petition of 1805 concerning lessees in arrears at Oleśnica: [[unit:ihagrrep7cnr3705]]. Letters of Triebenfeld to Hohenlohe-Ingelfingen: [[unit:oe1bu9454]]. Copies made about 1930 of the power of attorney, of the Chamber's consent of 1806 to the parcelling, and of a further lease, of forest at Drzewce: [[unit:app539680801]]. <!-- context -->
+The grants of 1796 and 1797 and the registration of title ([[unit:oe1bu14525]]). A court file of one hereditary lease in the Trąbczyn forest ([[unit:app5371057]]). A petition of 1805 concerning lessees in arrears at Oleśnica ([[unit:ihagrrep7cnr3705]]). Letters of Triebenfeld to Hohenlohe-Ingelfingen ([[unit:oe1bu9454]]). Copies made about 1930 of the power of attorney, of the Chamber's consent of 1806 to the parcelling, and of a further lease, of forest at Drzewce ([[unit:app539680801]]). <!-- context -->

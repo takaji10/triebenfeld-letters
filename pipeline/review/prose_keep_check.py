@@ -27,7 +27,10 @@ Damit Dass Nicht Kein Keine Noch Auch Nur Schon Erst Zwei Drei Beide'''.split())
 
 def tokens(t):
     links = re.findall(r"\{\{\s*'([^']+)'\s*\|\s*relative_url\s*\}\}", t)
-    t2 = re.sub(r'\{\{.*?\}\}|\{%.*?%\}', ' ', t)
+    # a holding page's citations and holding links: [[41, 44]], [[unit:slug]];
+    # and its markers <!-- context -->
+    links += re.findall(r'\[\[[^\]]+\]\]|<!--.*?-->', t)
+    t2 = re.sub(r'\{\{.*?\}\}|\{%.*?%\}|\[\[[^\]]+\]\]|<!--.*?-->', ' ', t)
     nums = [n.rstrip('.,') for n in re.findall(r'\d[\d.,]*\d|\d', t2)]
     caps = [w for w in re.findall(r"[A-ZÀ-ÖØ-ÞĄĆĘŁŃÓŚŹŻ][\w'’-]*", t2) if w not in STOP]
     quotes = [' '.join(q.split()) for q in re.findall(r'["„“]([^"“”]{3,})["“”]', t2)]

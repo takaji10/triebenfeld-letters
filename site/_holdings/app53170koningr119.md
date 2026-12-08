@@ -13,7 +13,7 @@ Marking the boundary between Trąbczyn and Łukomia on the ground in 1782 did no
 
 ### Historical background
 
-In December 1782 a boundary officer raised forty-one mounds along the line the Crown Tribunal had drawn between Antoni Prusimski's Trąbczyn and Stanisław Ścibor Chełmski's Łukom: <a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>. Days later Prusimski's steward protested that Chełmski's people had cut 221 pines on the Trąbczyn side of it: <a href="{{ '/sources/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>. Three months later both sides were suing in the municipal court of Kalisz, the court of the Starost General of Greater Poland, which heard charges of violence. <!-- context -->
+In December 1782 a boundary officer raised forty-one mounds (<a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>) along the line the Crown Tribunal had drawn between Antoni Prusimski's Trąbczyn and Stanisław Ścibor Chełmski's Łukom. Days later Prusimski's steward protested (<a href="{{ '/sources/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>) that Chełmski's people had cut 221 pines on the Trąbczyn side of it. Three months later both sides were suing in the municipal court of Kalisz, the court of the Starost General of Greater Poland, which heard charges of violence. <!-- context -->
  A court messenger served each summons and then declared at the court office in Konin where and when he had left it. <!-- context -->
 
 ### Contents
@@ -22,13 +22,13 @@ In December 1782 a boundary officer raised forty-one mounds along the line the C
 
 **Counter-summonses.** Chełmski's messenger found that of two summonses of Prusimski's against Chełmski only one, of November 1782, had been declared at Konin <span class="cite">[<a href="{{ '/documents/app53170koningr119/3/' | relative_url }}">3</a>]</span>. On 18 March 1783 Prusimski, Maszewski and Franciszek Liberacki summoned Chełmski in their turn <span class="cite">[<a href="{{ '/documents/app53170koningr119/4/' | relative_url }}">4</a>]</span>, and in May Prusimski asked to be freed of a fine of fourteen marks and of the proceedings for it, which Chełmski had had entered against him <span class="cite">[<a href="{{ '/documents/app53170koningr119/5/' | relative_url }}">5</a>]</span>; Chełmski summoned him again the same month <span class="cite">[<a href="{{ '/documents/app53170koningr119/6/' | relative_url }}">6</a>]</span>.
 
-**Prusimski's protest, October 1783.** Cited before the land court to produce certain men and to answer for an act of violence, Prusimski protested that, if those men did it, it was done without his knowledge or order; that he could produce only two of the men named, Gregory and Thomas; and that the arrest had not reached the others <span class="cite">[<a href="{{ '/documents/app53170koningr119/7/' | relative_url }}">7</a>]</span>. The land court's decree in that cause, on the beating of an Olęder settler at Smoleniec, cites this protest: <a href="{{ '/sources/app536047/' | relative_url }}">53/6/0/-/47</a>.
+**Prusimski's protest, October 1783.** Cited before the land court to produce certain men and to answer for an act of violence, Prusimski protested that, if those men did it, it was done without his knowledge or order; that he could produce only two of the men named, Gregory and Thomas; and that the arrest had not reached the others <span class="cite">[<a href="{{ '/documents/app53170koningr119/7/' | relative_url }}">7</a>]</span>. The land court's decree in that cause (<a href="{{ '/sources/app536047/' | relative_url }}">53/6/0/-/47</a>), on the beating of an Olęder settler at Smoleniec, cites this protest.
 
 **1784.** In September 1784 Chełmski summoned Prusimski before the Crown Tribunal; Maszewski, now commissioner of the Trąbczyn estates, found a week later that the summons had not been declared at Konin <span class="cite">[<a href="{{ '/documents/app53170koningr119/8/' | relative_url }}">8</a>]</span>.
 
 ### Related holdings
 
-The boundary as marked in 1782: <a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>. The register before this one: <a href="{{ '/sources/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>. The land court's decree of autumn 1783: <a href="{{ '/sources/app536047/' | relative_url }}">53/6/0/-/47</a>. <!-- context -->
+The boundary as marked in 1782 (<a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>). The register before this one (<a href="{{ '/sources/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>). The land court's decree of autumn 1783 (<a href="{{ '/sources/app536047/' | relative_url }}">53/6/0/-/47</a>). <!-- context -->
 
 <!--prepared-->
 

@@ -220,8 +220,8 @@ and they are rewritten holding by holding, page by page.
 - Phase 3: the "Related documents" sentences done 2026-12-06 (all 271 keep
   the rules; verify_site checks them). The colon sweep: the timeline done
   2026-12-08 (checked by verify_site); the era pages, the bios and family
-  entries, and all the summaries 2026-12-08. Still to sweep, English with
-  the German following: the holding pages (about 340).
+  entries, all the summaries and the holding pages 2026-12-08. The sweep is
+  complete.
 
 ## Order of work
 

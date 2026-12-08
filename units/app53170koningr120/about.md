@@ -2,7 +2,7 @@ The quarrel between Antoni Prusimski of Trąbczyn and Stanisław Ścibor Chełms
 
 ### Historical background
 
-Chełmski had bought from the merchant Jan Tracholz a claim that went back to a contract of 1744 for oak timber with Paweł Prusimski, Antoni's uncle, and had pursued it since 1777 through the land court, sittings on the ground and the Crown Tribunal: [[unit:app53170koningr117]], [[unit:app53170koningr118]]. Prusimski had always answered that the papers were not in his hands. In 1786 Chełmski said that the contract itself had stayed with Prusimski. <!-- context -->
+Chełmski had bought from the merchant Jan Tracholz a claim that went back to a contract of 1744 for oak timber with Paweł Prusimski, Antoni's uncle, and had pursued it since 1777 through the land court, sittings on the ground and the Crown Tribunal ([[unit:app53170koningr117]], [[unit:app53170koningr118]]). Prusimski had always answered that the papers were not in his hands. In 1786 Chełmski said that the contract itself had stayed with Prusimski. <!-- context -->
 
 A person who had been beaten could come to the court office and have his injuries seen and recorded, as proof for a later suit. <!-- context -->
 
@@ -14,4 +14,4 @@ A person who had been beaten could come to the court office and have his injurie
 
 ### Related holdings
 
-The suit on the Tracholz debt: [[unit:app53170koningr117]], [[unit:app53170koningr118]], [[unit:app536047]]. The register before this one: [[unit:app53170koningr119]]. <!-- context -->
+The suit on the Tracholz debt ([[unit:app53170koningr117]], [[unit:app53170koningr118]], [[unit:app536047]]). The register before this one ([[unit:app53170koningr119]]). <!-- context -->

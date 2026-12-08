@@ -2,9 +2,9 @@
 
 ### Historischer Hintergrund
 
-Die Siedler des Gutes waren Olęder, Kolonisten, die ihr Land auf Kontrakt vom Besitzer hielten; ihre Dörfer hielten deutsche Schulmeister, und der Schulmeisterlohn kam von der Gemeinde und den Eltern, nicht vom Gutshof. Der Historiker Breyer besuchte die Kolonien ein Jahrhundert später und schrieb auf, woran sich die Siedler von ihren Schulen und Lehrern erinnerten: [[unit:app539680669]]. <!-- context -->
+Die Siedler des Gutes waren Olęder, Kolonisten, die ihr Land auf Kontrakt vom Besitzer hielten; ihre Dörfer hielten deutsche Schulmeister, und der Schulmeisterlohn kam von der Gemeinde und den Eltern, nicht vom Gutshof. Der Historiker Breyer besuchte die Kolonien ein Jahrhundert später und schrieb auf, woran sich die Siedler von ihren Schulen und Lehrern erinnerten ([[unit:app539680669]]). <!-- context -->
 
-Nach 1815 lag das Gut im Königreich Polen unter dem russischen Kaiser und gehörte Michalina Prusimska, die es 1807 zurückerhielt und später Gräfin Miączyńska war: [[unit:agad1174016]]. <!-- context -->
+Nach 1815 lag das Gut im Königreich Polen unter dem russischen Kaiser und gehörte Michalina Prusimska, die es 1807 zurückerhielt und später Gräfin Miączyńska war ([[unit:agad1174016]]). <!-- context -->
 
 ### Inhalt
 
@@ -22,10 +22,10 @@ Es folgen neun Punkte, von 1 bis 10 gezählt, ohne einen siebten [[1]]:
 - 9: an den hohen Festtagen von Weihnachten, Ostern und Pfingsten ein Opfertorium von jedem Wirt, 6 gl.;
 - 10: ein Neujahrsumgang, Neujahr 6 gr. "pohl." und Grüner Donnerstag 3 gr. "pohl". [[1]]
 
-Auf diesen Kontrakt verobligiert sich der Schul Lehrer, sein Amt als ein rechtschaffener Mann fortzusetzen, die Sonntags Schule so wie auch Kinder Lehre. Die Gemeinde stellt den Kontrakt auf ein Jahr und verobligiert sich, ihre Seite treulich zu erfüllen. Die drei unterschreiben: Johann George Lindner als Schulze, Christoph Rimpel als Beisitzer, Samuel Gellert "gerichten" [[1]].
+Auf diesen Kontrakt verobligiert sich der Schul Lehrer, sein Amt als ein rechtschaffener Mann fortzusetzen, die Sonntags Schule so wie auch Kinder Lehre. Die Gemeinde stellt den Kontrakt auf ein Jahr und verobligiert sich, ihre Seite treulich zu erfüllen. Die drei unterschreiben, nämlich Johann George Lindner als Schulze, Christoph Rimpel als Beisitzer, Samuel Gellert "gerichten" [[1]].
 
 "pohl." nach einer Summe bezeichnet polnisches Geld [[1]].
 
 ### Verwandte Bestände
 
-Breyers Notizbuch über Łazińsk, Emilienheim und Orliny, mit seinen Tabellen der Kolonie: [[unit:app539680716]] und [[unit:app539680669]]. Seine Arbeitsblätter zur Polonisierung der Familiennamen der Gemeinde: [[unit:app539680545]]. Die Klage der Kolonisten von 1859 und die Widerklage des Grafen Włodzimierz Miączyński von 1860, die die Kontrakte der Kolonien vor Gericht brachten: [[unit:app539680783]]. <!-- context -->
+Breyers Notizbuch über Łazińsk, Emilienheim und Orliny, mit seinen Tabellen der Kolonie ([[unit:app539680716]] und [[unit:app539680669]]). Seine Arbeitsblätter zur Polonisierung der Familiennamen der Gemeinde ([[unit:app539680545]]). Die Klage der Kolonisten von 1859 und die Widerklage des Grafen Włodzimierz Miączyński von 1860, die die Kontrakte der Kolonien vor Gericht brachten ([[unit:app539680783]]). <!-- context -->

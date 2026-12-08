@@ -1,4 +1,4 @@
-In 1644, more than fifty years after the suit over the pond at Łukom, the owners of Łukom were again at law with the Trąmpczyński family, who then owned Trąbczyn. At the land court's sitting at Konin, Jerzy Chełmski of Łukom obtained two judgments by default against the four Trąmpczyński brothers and their widowed mother: one for notches cut into his trees like boundary marks, the other for timber felled in his wood. <!-- context -->
+In 1644, more than fifty years after the suit over the pond at Łukom, the owners of Łukom were again at law with the Trąmpczyński family, who then owned Trąbczyn. At the land court's sitting at Konin, Jerzy Chełmski of Łukom obtained two judgments by default against the four Trąmpczyński brothers and their widowed mother, one for notches cut into his trees like boundary marks, the other for timber felled in his wood. <!-- context -->
 
 ### Historical background
 
@@ -20,4 +20,4 @@ The land court gave both judgments at its sitting at Konin on 6 June 1644. <!-- 
 
 ### Related holdings
 
-The decree of the commission that fixed the boundary between Trąbczyn and Łukomia in 1775: [[unit:app53170koningr145]]. A later suit between the two estates, over potash: [[unit:app536045]]. <!-- context -->
+The decree of the commission that fixed the boundary between Trąbczyn and Łukomia in 1775 ([[unit:app53170koningr145]]). A later suit between the two estates, over potash ([[unit:app536045]]). <!-- context -->

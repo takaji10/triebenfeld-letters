@@ -2,7 +2,7 @@ Der Streit zwischen Antoni Prusimski aus Trąbczyn und Stanisław Ścibor Chełm
 
 ### Historischer Hintergrund
 
-Chełmski hatte vom Kaufmann Jan Tracholz eine Forderung gekauft, die auf einen Vertrag von 1744 über Eichenholz mit Paweł Prusimski, Antonis Onkel, zurückging, und sie seit 1777 vor dem Landgericht, bei Ortsterminen und vor dem Krontribunal verfolgt: [[unit:app53170koningr117]], [[unit:app53170koningr118]]. Prusimski hatte stets entgegnet, die Urkunden seien nicht in seiner Hand. Der zweite Eintrag hier zeigt den Prozess neun Jahre später noch im Gang, und Chełmski behauptet nun, der Vertrag selbst sei bei Prusimski verblieben. <!-- context -->
+Chełmski hatte vom Kaufmann Jan Tracholz eine Forderung gekauft, die auf einen Vertrag von 1744 über Eichenholz mit Paweł Prusimski, Antonis Onkel, zurückging, und sie seit 1777 vor dem Landgericht, bei Ortsterminen und vor dem Krontribunal verfolgt ([[unit:app53170koningr117]], [[unit:app53170koningr118]]). Prusimski hatte stets entgegnet, die Urkunden seien nicht in seiner Hand. Der zweite Eintrag hier zeigt den Prozess neun Jahre später noch im Gang, und Chełmski behauptet nun, der Vertrag selbst sei bei Prusimski verblieben. <!-- context -->
 
 Wer geschlagen worden war, konnte zum Burgamt kommen und seine Verletzungen besichtigen und aufschreiben lassen; der Eintrag diente in einem späteren Prozess als Beweis. Ein solcher Eintrag ist mit „obduxit“ überschrieben. <!-- context -->
 
@@ -16,4 +16,4 @@ Wer geschlagen worden war, konnte zum Burgamt kommen und seine Verletzungen besi
 
 ### Verwandte Bestände
 
-Der Prozess um die Forderung Tracholz: [[unit:app53170koningr117]], [[unit:app53170koningr118]], [[unit:app536047]]. Das vorangehende Register: [[unit:app53170koningr119]]. <!-- context -->
+Der Prozess um die Forderung Tracholz ([[unit:app53170koningr117]], [[unit:app53170koningr118]], [[unit:app536047]]). Das vorangehende Register ([[unit:app53170koningr119]]). <!-- context -->

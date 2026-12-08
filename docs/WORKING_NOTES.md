@@ -5975,6 +5975,20 @@ things learned while measuring it:
   asserts a cause the source does not give; a vague "Er schreibt dazu
   Folgendes". Tell the drafter to keep the mood and never to add a causal
   word the old text did not imply.
+- **The holding pages** (2026-12-08): about 770 colons in the 60 holdings'
+  `about.md` and `about_de.md`, five Sonnet drafters of twelve holdings each
+  (`scratch/colon_sweep/PROMPT_about.md`), then `prose_keep_check.py`
+  (it now also counts `[[41]]`, `[[unit:...]]` and `<!-- ... -->`, which a
+  rewrite must keep) and a full word diff (`scratch/colon_sweep/read_diff.py`).
+  Two thirds of the colons stood before a holding link, now in parentheses
+  (HOUSE_STYLE). What the reading caught: **an English colon after
+  "protested", "argued her case" or "refuses" turned into a full stop or a
+  semicolon, so that what a party claimed read as fact** (the German kept
+  its Konjunktiv, so only the English showed it): write "protested that",
+  "saying that", "holding that". Also "namely" after a noun the list does
+  not name ("received estates, namely von Sanitz, Blücher" lists officers);
+  quotation marks put round a paraphrase that is not the document's wording;
+  a link guessed onto the wrong noun (check which holding holds what).
 - **After `build_site_data.py`, run `search_indexes.py`** before the site
   build, or verify_site fails on the year range of the search ("None-None").
 ## ADWł 85: the rest of the visitation (2026-11-28)

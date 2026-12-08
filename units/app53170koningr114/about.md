@@ -2,7 +2,7 @@ Water was one of the weapons in the quarrel between Trąbczyn and Łukom. In 176
 
 ### Historical background
 
-By 1767 Trąbczyn belonged to Antoni Prusimski, later Starost of Niszczewice. In its woods, towards the boundary with Łukom, he and his predecessors had settled Olęder farmers. On that boundary lay the pond-ground (stawisko), the bed of a former pond, which both estates claimed. An embankment across its outlet held the water back onto whoever lay upstream. The commission of 1775 judged the pond-ground to be Trąbczyn's and awarded Prusimski damages for the flooding: [[unit:app53170koningr145]]. <!-- context -->
+By 1767 Trąbczyn belonged to Antoni Prusimski, later Starost of Niszczewice. In its woods, towards the boundary with Łukom, he and his predecessors had settled Olęder farmers. On that boundary lay the pond-ground (stawisko), the bed of a former pond, which both estates claimed. An embankment across its outlet held the water back onto whoever lay upstream. The commission of 1775 ([[unit:app53170koningr145]]) judged the pond-ground to be Trąbczyn's and awarded Prusimski damages for the flooding. <!-- context -->
 
 The municipal court and office of Konin was the starost's court for the nobility of the district. Its office, open every day, registered the business they brought to it, sales, debts, the reports of the court's messengers and their suits, and what was entered in its books was accepted as proof. <!-- context -->
 
@@ -14,4 +14,4 @@ The municipal court and office of Konin was the starost's court for the nobility
 
 ### Related holdings
 
-The inspection of the same estate in 1754: [[unit:app53170koningr136]]. The decree of 1775, which ruled on the pond-ground and the flooding: [[unit:app53170koningr145]]. <!-- context -->
+The inspection of the same estate in 1754 ([[unit:app53170koningr136]]). The decree of 1775 ([[unit:app53170koningr145]]) ruled on the pond-ground and the flooding. <!-- context -->

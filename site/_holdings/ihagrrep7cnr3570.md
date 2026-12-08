@@ -19,13 +19,13 @@ South Prussia was the province formed from Prussia's share of the first and seco
 
 On 14 July 1796 Hoym proposed the grants to the King, who approved them by a cabinet order of 23 July. On 30 July Hoym asked that each deed of gift be drawn "cum appertinentia", with everything belonging to the estate, and on 20 August he returned the deeds, signed, for the King <span class="cite">[<a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">1</a>]</span>.
 
-For Hohenlohe-Ingelfingen Hoym proposed the estates confiscated from Anton von Prusimski: Kamionna, Kolno, Trąbczyn, Szetlewek, Nowawies, Łazy, Old and New Laski, Osiny, the Trąbczyn Hauland and Brzyce <span class="cite">[<a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">1</a>]</span>. Six other officers received estates: von Sanitz, Blücher, von Dolffs, von Pontanus, von Holtzendorff and von Larisch <span class="cite">[<a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">1</a>]</span>.
+For Hohenlohe-Ingelfingen Hoym proposed the estates confiscated from Anton von Prusimski, namely Kamionna, Kolno, Trąbczyn, Szetlewek, Nowawies, Łazy, Old and New Laski, Osiny, the Trąbczyn Hauland and Brzyce <span class="cite">[<a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">1</a>]</span>. The six other officers who received estates were von Sanitz, Blücher, von Dolffs, von Pontanus, von Holtzendorff and von Larisch <span class="cite">[<a href="{{ '/documents/ihagrrep7cnr3570/1/' | relative_url }}">1</a>]</span>.
 
 In 1826 the papers were looked out again when von Sanitz claimed compensation for the estates he had lost. The deeds for the six other officers are shown as scans only. <!-- context -->
 
 ### Related holdings
 
-The charter as issued to Hohenlohe-Ingelfingen, with its certified copies: <a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>. Complaints of Prusimski's daughter against Hohenlohe-Ingelfingen, 1800 to 1802: <a href="{{ '/sources/ihagrrep7cnr3709/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3709</a>. The claim for compensation after the loss of the estates in 1807: <a href="{{ '/sources/iiihamdaiiinr12765/' | relative_url }}">III. HA MdA, III Nr. 12765</a>. Papers of the winter of 1796 to 1797 on Antoni Prusimski, the former owner, then at Venice: <a href="{{ '/sources/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>. <!-- context -->
+The charter as issued to Hohenlohe-Ingelfingen, with its certified copies (<a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>). Complaints of Prusimski's daughter against Hohenlohe-Ingelfingen, 1800 to 1802 (<a href="{{ '/sources/ihagrrep7cnr3709/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3709</a>). The claim for compensation after the loss of the estates in 1807 (<a href="{{ '/sources/iiihamdaiiinr12765/' | relative_url }}">III. HA MdA, III Nr. 12765</a>). Papers of the winter of 1796 to 1797 on Antoni Prusimski, the former owner, then at Venice (<a href="{{ '/sources/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>). <!-- context -->
 
 <!--prepared-->
 

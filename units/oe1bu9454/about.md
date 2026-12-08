@@ -2,7 +2,7 @@ Peter Friedrich von Triebenfeld, a Prussian Councillor of War and Forests, manag
 
 ### Historical background
 
-Hohenlohe-Ingelfingen owned estates and ironworks in Upper Silesia, among them Sławięcice and Koszęcin. In 1796 and 1797 the Prussian crown granted him estates in South Prussia, the province formed from Prussia's share of the partitions of Poland: Trąbczyn, Kamionna and Kolno, confiscated from the Starost Prusimski; and Zagórów, Pszczew and other estates formerly owned by the church. He did not live on them and was heavily in debt throughout the period of the correspondence. <!-- context -->
+Hohenlohe-Ingelfingen owned estates and ironworks in Upper Silesia, among them Sławięcice and Koszęcin. In 1796 and 1797 the Prussian crown granted him estates in South Prussia, the province formed from Prussia's share of the partitions of Poland, namely Trąbczyn, Kamionna and Kolno, confiscated from the Starost Prusimski; and Zagórów, Pszczew and other estates formerly owned by the church. He did not live on them and was heavily in debt throughout the period of the correspondence. <!-- context -->
 
 Triebenfeld acted for him from 1798 and held his general power of attorney from 1805. He owned estates of his own, Świniary and Konotop in Silesia and later Blizanów near Kalisz, and stood surety for several of the debts he negotiated. <!-- context -->
 
@@ -74,4 +74,4 @@ Triebenfeld wrote in haste and often when ill. <!-- context -->
 
 ### Related holdings
 
-The grants of the estates: [[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]. The contracts of sale and lease to which the letters of 1804 to 1806 refer: [[unit:oe1bu14526]] and [[unit:app5371057]]. A petition of 1805 concerning the lessees of Oleśnica: [[unit:ihagrrep7cnr3705]]. The ministry's file on the claim for Trąbczyn, 1814 to 1820: [[unit:iiihamdaiiinr12765]]. The entail of 1805: [[unit:oe1u199]]. The Chamber's consent of January 1806 to the division of Zagórów and Trąbczyn, and a lease of forest at Drzewce: [[unit:app539680801]]. Copies of Triebenfeld's bond to the Invalids' Fund of 28 January 1805 and of the mortgage certificate for Zagórów: [[unit:iharep162nr295]]. <!-- context -->
+The grants of the estates ([[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]). The contracts of sale and lease to which the letters of 1804 to 1806 refer ([[unit:oe1bu14526]] and [[unit:app5371057]]). A petition of 1805 concerning the lessees of Oleśnica ([[unit:ihagrrep7cnr3705]]). The ministry's file on the claim for Trąbczyn, 1814 to 1820 ([[unit:iiihamdaiiinr12765]]). The entail of 1805 ([[unit:oe1u199]]). The Chamber's consent of January 1806 to the division of Zagórów and Trąbczyn, and a lease of forest at Drzewce ([[unit:app539680801]]). Copies of Triebenfeld's bond to the Invalids' Fund of 28 January 1805 and of the mortgage certificate for Zagórów ([[unit:iharep162nr295]]). <!-- context -->

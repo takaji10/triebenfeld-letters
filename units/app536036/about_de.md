@@ -1,4 +1,4 @@
-1644, mehr als fünfzig Jahre nach der Klage um den Teich bei Łukom, standen die Besitzer von Łukom erneut vor Gericht gegen die Familie Trąmpczyński, der Trąbczyn damals gehörte. In der Sitzung des Landgerichts in Konin erwirkte Jerzy Chełmski aus Łukom zwei Versäumnisurteile gegen die vier Brüder Trąmpczyński und ihre verwitwete Mutter: eines wegen Kerben, die wie Grenzzeichen in seine Bäume geschlagen worden waren, das andere wegen in seinem Wald gefällten Holzes. <!-- context -->
+1644, mehr als fünfzig Jahre nach der Klage um den Teich bei Łukom, standen die Besitzer von Łukom erneut vor Gericht gegen die Familie Trąmpczyński, der Trąbczyn damals gehörte. In der Sitzung des Landgerichts in Konin erwirkte Jerzy Chełmski aus Łukom zwei Versäumnisurteile gegen die vier Brüder Trąmpczyński und ihre verwitwete Mutter, eines wegen Kerben, die wie Grenzzeichen in seine Bäume geschlagen worden waren, das andere wegen in seinem Wald gefällten Holzes. <!-- context -->
 
 ### Historischer Hintergrund
 
@@ -16,8 +16,8 @@ Der Band gehört zum Bestand „Księgi sądu ziemskiego w Koninie“ des Archiv
 
 **Das Holz.** Der zweite Eintrag ist ein gleiches Urteil gegen dieselben Beklagten. Ihnen wird vorgeworfen, sie hätten vor kurzem in den Wäldern von Łukom etwa hundert zum Bauen taugliche Bäume, vor allem Kiefern, und etwa dreihundert Fuhren Brennholz gefällt und nach Belieben verwendet. Der Schaden wird auf dreihundert polnische Mark angesetzt. Für alles Übrige verweist der Eintrag auf den vorangehenden [[2]].
 
-**Datierung.** Die Einträge tragen kein eigenes Datum. Die Überschrift der Sitzung steht auf Blatt 612, das der Herausgeber transkribiert hat, das aber nicht unter den Aufnahmen ist: „Actum in Terminis Terrestribus Particularibus Coninensibus feria Secunda post Octavas Festi Sacratissimi Corporis Christi proxima Anno Domini Millesimo Sexcentesimo Quadragesimo Quarta in Conin Celebratis“. Das heißt: geschehen in den besonderen Landgerichtsterminen von Konin, gehalten in Konin, am Montag nach der Oktav von Fronleichnam 1644, dem 6. Juni. Das Jahr der Dokumente ist dieser Überschrift entnommen. <!-- context -->
+**Datierung.** Die Einträge tragen kein eigenes Datum. Die Überschrift der Sitzung steht auf Blatt 612, das der Herausgeber transkribiert hat, das aber nicht unter den Aufnahmen ist: „Actum in Terminis Terrestribus Particularibus Coninensibus feria Secunda post Octavas Festi Sacratissimi Corporis Christi proxima Anno Domini Millesimo Sexcentesimo Quadragesimo Quarta in Conin Celebratis“. Das heißt, es geschah in den besonderen Landgerichtsterminen von Konin, gehalten in Konin, am Montag nach der Oktav von Fronleichnam 1644, dem 6. Juni. Das Jahr der Dokumente ist dieser Überschrift entnommen. <!-- context -->
 
 ### Verwandte Bestände
 
-Das Dekret der Kommission, die 1775 die Grenze zwischen Trąbczyn und Łukomia festlegte: [[unit:app53170koningr145]]. Ein späterer Rechtsstreit zwischen den beiden Gütern, um Pottasche: [[unit:app536045]]. <!-- context -->
+Das Dekret der Kommission, die 1775 die Grenze zwischen Trąbczyn und Łukomia festlegte ([[unit:app53170koningr145]]). Ein späterer Rechtsstreit zwischen den beiden Gütern, um Pottasche ([[unit:app536045]]). <!-- context -->

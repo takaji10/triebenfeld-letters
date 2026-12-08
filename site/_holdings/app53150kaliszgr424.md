@@ -13,11 +13,11 @@ A boundary decree had to be entered in the court books before it could be enforc
 
 ### Historical background
 
-The decree of the commission that fixed the boundary between Trąbczyn and Łukomia was entered in the court records at Brześć Kujawski on 23 September 1776 and from there in the book of the municipal court of Konin: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. A judgment gained its public standing from such an entry, and a party who meant to contest one had reason to establish where it had been entered and where not. A municipal court office would search its books on request and certify what it found. <!-- context -->
+The decree of the commission that fixed the boundary between Trąbczyn and Łukomia was entered in the court records at Brześć Kujawski on 23 September 1776 and from there in the book of the municipal court of Konin (<a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>). A judgment gained its public standing from such an entry, and a party who meant to contest one had reason to establish where it had been entered and where not. A municipal court office would search its books on request and certify what it found. <!-- context -->
 
-Antoni Leszczyc Mierzewski, who asked for the search, bears the same name and arms as Maciej Leszczyc Mierzewski, one of the five commissioners who, two months earlier, had adjourned the cause as still open: <a href="{{ '/sources/app53150kaliszgr425/' | relative_url }}">53/15/0/-/Kalisz Gr.425</a>. <!-- context -->
+Antoni Leszczyc Mierzewski, who asked for the search, bears the same name and arms as Maciej Leszczyc Mierzewski, one of the five commissioners who, two months earlier, had adjourned the cause as still open (<a href="{{ '/sources/app53150kaliszgr425/' | relative_url }}">53/15/0/-/Kalisz Gr.425</a>). <!-- context -->
 
-The municipal court took shape at the end of the fourteenth century. For the nobility it first heard criminal cases under the four "castle articles": arson, an attack on a nobleman's house, robbery on the public road, and rape. In time its competence changed and came to include the other criminal cases, and suits over land and over sums of money, and it took over appeals from the town courts. Beside the court grew the municipal court office, where the court books were kept. The office was open every day for the entry of uncontested business, and what was entered in its books was accepted as proof. <!-- context -->
+The municipal court took shape at the end of the fourteenth century. For the nobility it first heard criminal cases under the four "castle articles", namely arson, an attack on a nobleman's house, robbery on the public road, and rape. In time its competence changed and came to include the other criminal cases, and suits over land and over sums of money, and it took over appeals from the town courts. Beside the court grew the municipal court office, where the court books were kept. The office was open every day for the entry of uncontested business, and what was entered in its books was accepted as proof. <!-- context -->
 
 ### Contents
 
@@ -27,7 +27,7 @@ The municipal court took shape at the end of the fourteenth century. For the nob
 
 ### Related holdings
 
-The decree that was looked for: <a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. The adjournment of 28 September 1776: <a href="{{ '/sources/app53150kaliszgr425/' | relative_url }}">53/15/0/-/Kalisz Gr.425</a>. <!-- context -->
+The decree that was looked for (<a href="{{ '/sources/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>). The adjournment of 28 September 1776 (<a href="{{ '/sources/app53150kaliszgr425/' | relative_url }}">53/15/0/-/Kalisz Gr.425</a>). <!-- context -->
 
 <!--prepared-->
 

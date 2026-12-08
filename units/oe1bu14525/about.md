@@ -16,11 +16,11 @@ A second charter, of 19 June 1797, grants sixteen villages formerly owned by the
 
 #### Handover of the estates
 
-The estates were at first handed over only on paper: those who held parts of them on pledge or lease stayed where they were. The King ordered the war and domains chambers at Poznań and Petrikau, which administered the crown's property in the province, to examine their claims and put the Prince's agents in possession [[40]]. Hoym explained the delay, and the position of the clergy, who had been managing the former church estates for the Treasury [[41]].
+The estates were at first handed over only on paper; those who held parts of them on pledge or lease stayed where they were. The King ordered the war and domains chambers at Poznań and Petrikau, which administered the crown's property in the province, to examine their claims and put the Prince's agents in possession [[40]]. Hoym explained the delay, and the position of the clergy, who had been managing the former church estates for the Treasury [[41]].
 
 #### Registration of title
 
-Hohenlohe-Ingelfingen was registered as owner of Szetlewek, Kolno, Pszczew, Zagórów and Bątkowo, and the debts on them with him [[2, 12, 15, 21, 25, 28]]: on Zagórów 250,000 Rthl owed to von Triebenfeld, parts of it passed on to other creditors [[21]], on Pszczew debts to Johann Wilhelm Glenck and others [[25, 26]].
+Hohenlohe-Ingelfingen was registered as owner of Szetlewek, Kolno, Pszczew, Zagórów and Bątkowo, and the debts on them with him [[2, 12, 15, 21, 25, 28]]. On Zagórów these were 250,000 Rthl owed to von Triebenfeld, parts of it passed on to other creditors [[21]]; on Pszczew they were debts to Johann Wilhelm Glenck and others [[25, 26]].
 
 Glenck, the Prince's building and economy councillor at Wrocław, saw to the registration. The governments at Kalisz and Poznań set and extended deadlines for proving the Prince's title, and Glenck pressed for the Treasury's resignation of the estates of Pszczew and Kuyavia [[19, 20, 29, 30, 33, 34, 35, 36, 37, 38]]. The government at Kalisz wanted a certified copy of the judgment confiscating Prusimski's property, which Poznań could not give, the judgment having been given at Toruń [[31, 42, 43, 44]]. Hohenlohe-Ingelfingen was also to swear the oath of homage for the granted estates [[32]].
 
@@ -32,4 +32,4 @@ Most of these papers are certified copies, and the date and place given for one 
 
 ### Related holdings
 
-The ministry's file on the charters of August 1796: [[unit:ihagrrep7cnr3570]]. Contracts by which the estates were sold and leased: [[unit:oe1bu14526]]. The entail of 1805, which includes the South Prussian estates: [[unit:oe1u199]]. Letters of the agent Peter Friedrich von Triebenfeld to Hohenlohe-Ingelfingen: [[unit:oe1bu9454]]. Copies of the bond by which Triebenfeld pledged part of the loan on Zagórów to the Invalids' Fund in 1805, and of the mortgage certificate issued for it: [[unit:iharep162nr295]]. <!-- context -->
+The ministry's file on the charters of August 1796 ([[unit:ihagrrep7cnr3570]]). Contracts by which the estates were sold and leased ([[unit:oe1bu14526]]). The entail of 1805 ([[unit:oe1u199]]), which includes the South Prussian estates. Letters of the agent Peter Friedrich von Triebenfeld to Hohenlohe-Ingelfingen ([[unit:oe1bu9454]]). Copies of the bond by which Triebenfeld pledged part of the loan on Zagórów to the Invalids' Fund in 1805, and of the mortgage certificate issued for it ([[unit:iharep162nr295]]). <!-- context -->

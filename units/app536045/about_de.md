@@ -18,8 +18,8 @@ Der Band gehört zum Bestand „Księgi sądu ziemskiego w Koninie“ des Archiv
 
 **Das Dekret.** Das Gericht entscheidet den Anspruch nicht. Der Streit um die Grenze zwischen Trąbczyn und Łukom ist zwischen denselben Parteien vor dem Krontribunal anhängig, und erst die Festlegung dieser Grenze wird zeigen, auf wessen Grund die Pottasche hergestellt wurde. Das Gericht setzt die Sache deshalb aus, bis über die Grenze entschieden ist, und ordnet an, den Parteien die Aussagen aus seiner Kanzlei in verschlossener Rolle herauszugeben [[1]].
 
-**Datierung.** Der Eintrag trägt kein eigenes Datum. Die Überschrift der Sitzung steht auf Blatt 638, das der Herausgeber transkribiert hat, das aber nicht unter den Aufnahmen ist: „Actum in Judiciis Terrestribus Palatinatus Calissiensis Districtualibus Feria Secunda post Festum Sanctissimae et Individuae Trinitatis proxima Anno Domini Millesimo Septingentesimo Sexagesimo Tertio in Conin in propria Cadentia Celebratis“. Das heißt: geschehen im Bezirkslandgericht der Woiwodschaft Kalisz, gehalten in Konin zu seinem eigenen Termin, am Montag nach Trinitatis 1763, dem 30. Mai. Das Jahr des Dokuments ist dieser Überschrift entnommen. <!-- context -->
+**Datierung.** Der Eintrag trägt kein eigenes Datum. Die Überschrift der Sitzung steht auf Blatt 638, das der Herausgeber transkribiert hat, das aber nicht unter den Aufnahmen ist: „Actum in Judiciis Terrestribus Palatinatus Calissiensis Districtualibus Feria Secunda post Festum Sanctissimae et Individuae Trinitatis proxima Anno Domini Millesimo Septingentesimo Sexagesimo Tertio in Conin in propria Cadentia Celebratis“. Das heißt, es geschah im Bezirkslandgericht der Woiwodschaft Kalisz, gehalten in Konin zu seinem eigenen Termin, am Montag nach Trinitatis 1763, dem 30. Mai. Das Jahr des Dokuments ist dieser Überschrift entnommen. <!-- context -->
 
 ### Verwandte Bestände
 
-Das Dekret der Kommission, die 1775 die Grenze zwischen Trąbczyn und Łukomia festlegte: [[unit:app53170koningr145]]. <!-- context -->
+Das Dekret der Kommission, die 1775 die Grenze zwischen Trąbczyn und Łukomia festlegte ([[unit:app53170koningr145]]). <!-- context -->

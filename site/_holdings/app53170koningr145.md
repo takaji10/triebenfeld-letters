@@ -17,7 +17,7 @@ Trąbczyn lay in the district of Konin in the province of Kalisz, in the west of
 
 Estates of this kind were bounded by earthen mounds raised at intervals and by marks cut into trees. Where three estates met stood a corner mound, from which each stretch of boundary was reckoned. A boundary was proved by leading a court along it on the ground, by older court records, and by the sworn testimony of old inhabitants. A judgment was entered in the records of a municipal court, which gave it public standing, and copies were then drawn from those records. <!-- context -->
 
-The municipal court took shape at the end of the fourteenth century. For the nobility it first heard criminal cases under the four "castle articles": arson, an attack on a nobleman's house, robbery on the public road, and rape. In time it came to hear other criminal cases, and suits over land and sums of money, and it took over appeals from the town courts. Beside the court grew the municipal court office, where the court books were kept. The office was open every day for the entry of uncontested matters, and what was entered in its books was accepted as proof: what stood in them counted as proved. <!-- context -->
+The municipal court took shape at the end of the fourteenth century. For the nobility it first heard criminal cases under the four "castle articles", namely arson, an attack on a nobleman's house, robbery on the public road, and rape. In time it came to hear other criminal cases, and suits over land and sums of money, and it took over appeals from the town courts. Beside the court grew the municipal court office, where the court books were kept. The office was open every day for the entry of uncontested matters, and what was entered in its books was accepted as proof. What stood in them counted as proved. <!-- context -->
 
 ### Contents
 
@@ -35,7 +35,7 @@ The municipal court took shape at the end of the fourteenth century. For the nob
 
 ### Related holdings
 
-Twenty years after this decree Prussia confiscated Prusimski's estates and granted them to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen: <a href="{{ '/sources/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a> and <a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>. Prusimski in exile at Venice in 1796: <a href="{{ '/sources/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>. The return of the estates to his daughter in 1807: <a href="{{ '/sources/agad11740273/' | relative_url }}">1/174/0/2/73</a> and <a href="{{ '/sources/agad1174016/' | relative_url }}">1/174/0/1/6</a>. <!-- context -->
+Twenty years after this decree Prussia confiscated Prusimski's estates and granted them to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen (<a href="{{ '/sources/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a> and <a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>). Prusimski in exile at Venice in 1796 (<a href="{{ '/sources/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>). The return of the estates to his daughter in 1807 (<a href="{{ '/sources/agad11740273/' | relative_url }}">1/174/0/2/73</a> and <a href="{{ '/sources/agad1174016/' | relative_url }}">1/174/0/1/6</a>). <!-- context -->
 
 <!--prepared-->
 

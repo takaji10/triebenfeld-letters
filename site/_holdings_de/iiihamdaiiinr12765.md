@@ -47,7 +47,7 @@ Die Akte enthält zwölf Entwürfe ausgehender Schreiben mit den Paraphen der Be
 
 ### Verwandte Bestände
 
-Briefe Triebenfelds an Hohenlohe-Ingelfingen, darunter die 1814 und 1815 aus Wien geschriebenen: <a href="{{ '/de/quellen/oe1bu9454/' | relative_url }}">Oe 1 Bü 9454</a>. Die Verleihung von 1796: <a href="{{ '/de/quellen/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a> und <a href="{{ '/de/quellen/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a>. Beschwerden der Tochter Prusimskis gegen Hohenlohe-Ingelfingen, 1800 bis 1802: <a href="{{ '/de/quellen/ihagrrep7cnr3709/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3709</a>. Zwei in der Akte erwähnte Schriftstücke liegen ihr nicht bei: der Brief Hohenlohe-Ingelfingens an den russischen Kaiser von 1814 und die russische Note vom November 1816. <!-- context -->
+Briefe Triebenfelds an Hohenlohe-Ingelfingen, darunter die 1814 und 1815 aus Wien geschriebenen (<a href="{{ '/de/quellen/oe1bu9454/' | relative_url }}">Oe 1 Bü 9454</a>). Die Verleihung von 1796 (<a href="{{ '/de/quellen/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a> und <a href="{{ '/de/quellen/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a>). Beschwerden der Tochter Prusimskis gegen Hohenlohe-Ingelfingen, 1800 bis 1802 (<a href="{{ '/de/quellen/ihagrrep7cnr3709/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3709</a>). Zwei in der Akte erwähnte Schriftstücke liegen ihr nicht bei, nämlich der Brief Hohenlohe-Ingelfingens an den russischen Kaiser von 1814 und die russische Note vom November 1816. <!-- context -->
 
 <!--prepared-->
 

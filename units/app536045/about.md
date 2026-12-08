@@ -18,4 +18,4 @@ The land court at Konin was a court of the nobility. The starost or his deputy, 
 
 ### Related holdings
 
-The decree of the commission that fixed the boundary between Trąbczyn and Łukomia in 1775: [[unit:app53170koningr145]]. <!-- context -->
+The decree of the commission that fixed the boundary between Trąbczyn and Łukomia in 1775 ([[unit:app53170koningr145]]). <!-- context -->

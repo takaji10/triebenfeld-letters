@@ -16,4 +16,4 @@ Albert Breyer (1889-1939), a teacher at the German school in Sompolno and a hist
 
 ### Related holdings
 
-The summons of 1860 against the colonists of the two Łazińska colonies, from the same papers of Albert Breyer: [[unit:app539680783]]. Breyer's copies on the parcelling of Zagórów and Trąbczyn in 1806: [[unit:app539680801]]. <!-- context -->
+The summons of 1860 against the colonists of the two Łazińska colonies, from the same papers of Albert Breyer ([[unit:app539680783]]). Breyer's copies on the parcelling of Zagórów and Trąbczyn in 1806 ([[unit:app539680801]]). <!-- context -->

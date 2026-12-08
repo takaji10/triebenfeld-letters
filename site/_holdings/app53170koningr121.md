@@ -13,7 +13,7 @@ On 9 June 1788 a servant of Antoni Prusimski brought before the court office the
 
 ### Historical background
 
-The boundary between Trąbczyn and Łukom had been marked on the ground in December 1782: <a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>. Things taken from a trespasser were shown to the court office at Konin, described in its register as proof of the trespass, and given back to their owner against a receipt; in the years of the quarrel each side had brought the other's axes and weapons there: <a href="{{ '/sources/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/sources/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. The wood was now said to belong to Trąbczyn "and never in any dispute". <!-- context -->
+The boundary between Trąbczyn and Łukom had been marked on the ground in December 1782 (<a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>). Things taken from a trespasser were shown to the court office at Konin, described in its register as proof of the trespass, and given back to their owner against a receipt; in the years of the quarrel each side had brought the other's axes and weapons there (<a href="{{ '/sources/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/sources/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>). The wood was now said to belong to Trąbczyn "and never in any dispute". <!-- context -->
 
 ### Contents
 
@@ -21,7 +21,7 @@ Ludwik Żurawski, in Prusimski's service, presented a cart, two oxen, a cow and 
 
 ### Related holdings
 
-The boundary as marked in 1782: <a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>. Earlier presentations of seized things: <a href="{{ '/sources/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/sources/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. The register before this one: <a href="{{ '/sources/app53170koningr120/' | relative_url }}">53/17/0/-/Konin Gr.120</a>. <!-- context -->
+The boundary as marked in 1782 (<a href="{{ '/sources/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>). Earlier presentations of seized things (<a href="{{ '/sources/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/sources/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>). The register before this one (<a href="{{ '/sources/app53170koningr120/' | relative_url }}">53/17/0/-/Konin Gr.120</a>). <!-- context -->
 
 <!--prepared-->
 

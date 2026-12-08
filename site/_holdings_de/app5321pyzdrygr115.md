@@ -17,7 +17,7 @@ Das Archiv beschreibt den Inhalt des Bestandes als Resignationen,
 Inskriptionen, Relationen, Urteile, Oblaten, Regestren der Sachen,
 Plenipotenzien und Dissoluta. Das Burggericht bildete sich Ende des
 vierzehnten Jahrhunderts heraus und umfasste gegenüber dem Adel die
-Strafsachen der sogenannten vier grodischen Artikel: Brandstiftung, Überfall
+Strafsachen der sogenannten vier grodischen Artikel, nämlich Brandstiftung, Überfall
 auf das Haus eines Adligen, Raub auf öffentlichem Wege und Notzucht. Mit der
 Zeit veränderten sich seine Zuständigkeiten und kamen auch zu den übrigen
 Strafsachen, sowie zu Sachen um Land und um Geldsummen; das Gericht übernahm
@@ -30,10 +30,10 @@ den Wert der sogenannten öffentlichen Glaubwürdigkeit (wiara publiczna).
 ### Inhalt
 
 Die Seite trägt den Kopf einer Tabelle der Pfarrei Trąbczyn, in polnischer
-Sprache: fünf Spalten, die Pfarrei, die Namen der Städte, Dörfer und
+Sprache. Sie hat fünf Spalten, nämlich die Pfarrei, die Namen der Städte, Dörfer und
 Vorwerke, die Rauchfangstände (dymy rolne) und zwei Spalten von Abgaben,
 deren Köpfe „gara zyta“ und „gara owcza“ lesen <span class="cite">[<a href="{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}">1</a>]</span>. Sieben Zeilen stehen
-unter der Pfarrei: das Dorf Trąbczyn selbst, 21 Rauchfangstände, 22 und 84;
+unter der Pfarrei, nämlich das Dorf Trąbczyn selbst, 21 Rauchfangstände, 22 und 84;
 die Pfarrei (Plebania), 4, 8 und 16; Nowawieś, 5, 10 und 20; Osiny, 6, 12
 und 24; Łazy, 5, 10 und 20; Kuznia Maryantów, die Schmiede, 1, 2 und 4; und
 „Hollendry Luzne Stare i nowe z Hutą“, die verstreuten Holländersiedlungen
@@ -57,13 +57,13 @@ Bestimmung des Herausgebers <span class="cite">[<a href="{{ '/documents/app5321p
 nowe z Hutą“ nennt beide Olęder-Kolonien des Gutes zusammen, die alte und
 die neue <span class="cite">[<a href="{{ '/documents/app5321pyzdrygr115/1/' | relative_url }}">1</a>]</span>.
 
-Die Visitation der Pfarrei von 1791 führt dieselben Orte an: die Kirche im
+Die Visitation der Pfarrei von 1791 (<a href="{{ '/de/quellen/adwl85/' | relative_url }}">85</a>) führt dieselben Orte an, nämlich die Kirche im
 Dorf Trąbczyn, dem Erbgut des Antoni Prusimski, Starost von Niszczewice, und
 in ihrer Pfarrei Maryanton, Porąbki, das Vorwerk, die Olęder-Kolonien alte
-und neue, Łazy, Osiny und Nowa Wieś <a href="{{ '/de/quellen/adwl85/' | relative_url }}">85</a>. Das
-Rauchfangsteuerregister von 1789 trägt dieselbe Gruppe mit den Summen ein,
-die sie zahlten: Trąbczyn, die Untertanen der Pfarrei, Łazy, Osiny, Nowa
-Wieś und die „Olendry Trąbczynskie“ <a href="{{ '/de/quellen/app53640kalisztab21/' | relative_url }}">53/64/0/-/Kalisz Tab.21</a>.
+und neue, Łazy, Osiny und Nowa Wieś. Das
+Rauchfangsteuerregister von 1789 (<a href="{{ '/de/quellen/app53640kalisztab21/' | relative_url }}">53/64/0/-/Kalisz Tab.21</a>) trägt dieselbe Gruppe mit den Summen ein,
+die sie zahlten, nämlich Trąbczyn, die Untertanen der Pfarrei, Łazy, Osiny, Nowa
+Wieś und die „Olendry Trąbczynskie“.
 <!-- context -->
 
 <!--prepared-->

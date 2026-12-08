@@ -14,4 +14,4 @@ A land court's messenger (woźny) was the officer who carried its citations and 
 
 ### Related holdings
 
-The messenger reports of the same village in the years of the boundary dispute: [[unit:app53170koningr117]]. The estate the citation was served at: Szetlew, beside Szetlewek, both among the neighbours of Trąbczyn named in the boundary decree of 1775, [[unit:app53170koningr145]]. <!-- context -->
+The messenger reports of the same village in the years of the boundary dispute ([[unit:app53170koningr117]]). The estate the citation was served at was Szetlew, beside Szetlewek, both among the neighbours of Trąbczyn named in the boundary decree of 1775 ([[unit:app53170koningr145]]). <!-- context -->

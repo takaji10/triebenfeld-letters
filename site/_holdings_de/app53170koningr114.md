@@ -13,9 +13,9 @@ Wasser war eine der Waffen im Streit zwischen Trąbczyn und Łukom. 1767 meldete
 
 ### Historischer Hintergrund
 
-1767 gehörte Trąbczyn Antoni Prusimski, dem späteren Starosten von Niszczewice. In den Wäldern des Gutes, zur Grenze mit Łukom hin, hatten er und seine Vorgänger Olęder-Bauern angesiedelt. An dieser Grenze lag der Teichgrund (stawisko), das Bett eines früheren Teichs, den beide Güter beanspruchten. Ein Damm quer vor seinem Abfluss staute das Wasser auf den zurück, der oberhalb lag. Die Kommission von 1775 sprach den Teichgrund Trąbczyn zu und Prusimski Schadenersatz für die Überschwemmung: <a href="{{ '/de/quellen/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. <!-- context -->
+1767 gehörte Trąbczyn Antoni Prusimski, dem späteren Starosten von Niszczewice. In den Wäldern des Gutes, zur Grenze mit Łukom hin, hatten er und seine Vorgänger Olęder-Bauern angesiedelt. An dieser Grenze lag der Teichgrund (stawisko), das Bett eines früheren Teichs, den beide Güter beanspruchten. Ein Damm quer vor seinem Abfluss staute das Wasser auf den zurück, der oberhalb lag. Die Kommission von 1775 (<a href="{{ '/de/quellen/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>) sprach den Teichgrund Trąbczyn zu und Prusimski Schadenersatz für die Überschwemmung. <!-- context -->
 
-Der Band gehört zum Bestand „Księgi sądu i urzędu grodzkiego w Koninie“ des Archivs, den Büchern des Burggerichts und des Burgamts Konin. Ein Bericht (relatio) war die häufigste Art von Eintrag in diesen Büchern: Ein vereidigter Gerichtsbote erschien vor dem Amt und erklärte, was er gesehen oder getan hatte, und die Erklärung wurde niedergeschrieben. Wer wegen eines Schadens klagen wollte, ließ ihn zuerst auf diese Weise besichtigen und melden, damit der Zustand an einem bestimmten Tag in einem öffentlichen Buch stand. <!-- context -->
+Der Band gehört zum Bestand „Księgi sądu i urzędu grodzkiego w Koninie“ des Archivs, den Büchern des Burggerichts und des Burgamts Konin. Ein Bericht (relatio) war die häufigste Art von Eintrag in diesen Büchern. Ein vereidigter Gerichtsbote erschien vor dem Amt und erklärte, was er gesehen oder getan hatte, und die Erklärung wurde niedergeschrieben. Wer wegen eines Schadens klagen wollte, ließ ihn zuerst auf diese Weise besichtigen und melden, damit der Zustand an einem bestimmten Tag in einem öffentlichen Buch stand. <!-- context -->
 
 ### Inhalt
 
@@ -25,7 +25,7 @@ Der Band gehört zum Bestand „Księgi sądu i urzędu grodzkiego w Koninie“ 
 
 ### Verwandte Bestände
 
-Die Besichtigung desselben Gutes 1754: <a href="{{ '/de/quellen/app53170koningr136/' | relative_url }}">53/17/0/-/Konin Gr.136</a>. Das Dekret von 1775, das über den Teichgrund und die Überschwemmung entschied: <a href="{{ '/de/quellen/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>. <!-- context -->
+Die Besichtigung desselben Gutes 1754 (<a href="{{ '/de/quellen/app53170koningr136/' | relative_url }}">53/17/0/-/Konin Gr.136</a>). Das Dekret von 1775 (<a href="{{ '/de/quellen/app53170koningr145/' | relative_url }}">53/17/0/-/Konin Gr.145</a>) entschied über den Teichgrund und die Überschwemmung. <!-- context -->
 
 <!--prepared-->
 

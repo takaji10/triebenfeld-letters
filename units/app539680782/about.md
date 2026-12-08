@@ -2,9 +2,9 @@ In 1820 the elected heads of the old Olęder colony on the Trąbczyn estate enga
 
 ### Historical background
 
-The estate's settlers were Olęders, colonists who held their land by contract with the owner; their villages kept German schoolmasters, and the schoolmaster's pay came from the village board and the parents, not from the manor. The historian Breyer visited the colonies a century later and wrote down what the settlers remembered of their schools and their teachers: [[unit:app539680669]]. <!-- context -->
+The estate's settlers were Olęders, colonists who held their land by contract with the owner; their villages kept German schoolmasters, and the schoolmaster's pay came from the village board and the parents, not from the manor. The historian Breyer visited the colonies a century later and wrote down what the settlers remembered of their schools and their teachers ([[unit:app539680669]]). <!-- context -->
 
-After 1815 the estate lay in the Kingdom of Poland, under the Russian emperor, and belonged to Michalina Prusimska, who had recovered it in 1807 and was later Countess Miączyńska: [[unit:agad1174016]]. <!-- context -->
+After 1815 the estate lay in the Kingdom of Poland, under the Russian emperor, and belonged to Michalina Prusimska, who had recovered it in 1807 and was later Countess Miączyńska ([[unit:agad1174016]]). <!-- context -->
 
 ### Contents
 
@@ -16,4 +16,4 @@ Adolph bound himself to keep the Sunday school and teach the children as an hone
 
 ### Related holdings
 
-Breyer's notebook on Łazińsk, Emilienheim and Orliny, with its tables of the colony: [[unit:app539680716]] and [[unit:app539680669]]. His research sheets on the Polonisation of the German surnames of the gmina: [[unit:app539680545]]. The colonists' lawsuit of 1859 and Count Włodzimierz Miączyński's counterclaim of 1860, which carried the colonies' contracts into court: [[unit:app539680783]]. <!-- context -->
+Breyer's notebook on Łazińsk, Emilienheim and Orliny, with its tables of the colony ([[unit:app539680716]] and [[unit:app539680669]]). His research sheets on the Polonisation of the German surnames of the gmina ([[unit:app539680545]]). The colonists' lawsuit of 1859 and Count Włodzimierz Miączyński's counterclaim of 1860, which carried the colonies' contracts into court ([[unit:app539680783]]). <!-- context -->

@@ -14,4 +14,4 @@ Prince Friedrich Ludwig of Hohenlohe-Ingelfingen (1746-1818), a Prussian general
 
 ### Related holdings
 
-The mortgage register extract for Zagórów, which records the same 250,000 Reichsthaler and the parts of it ceded to other creditors, and the grant of 1797: [[unit:oe1bu14525]]. Triebenfeld's letters on the Invalids' Fund loan and its consequences for him: [[unit:oe1bu9454]]. The petition of 1805 about the three lessees of Oleśnica named in the certificate: [[unit:ihagrrep7cnr3705]]. The later claims of Lichnowski and other creditors against the estates: [[unit:iiihamdaiiinr12366]]. <!-- context -->
+The mortgage register extract for Zagórów, which records the same 250,000 Reichsthaler and the parts of it ceded to other creditors, and the grant of 1797 ([[unit:oe1bu14525]]). Triebenfeld's letters on the Invalids' Fund loan and its consequences for him ([[unit:oe1bu9454]]). The petition of 1805 about the three lessees of Oleśnica named in the certificate ([[unit:ihagrrep7cnr3705]]). The later claims of Lichnowski and other creditors against the estates ([[unit:iiihamdaiiinr12366]]). <!-- context -->

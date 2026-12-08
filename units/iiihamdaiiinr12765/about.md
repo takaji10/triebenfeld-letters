@@ -34,4 +34,4 @@ In the same note Russia refused a request of Count Ernst Bethusy, a landowner in
 
 ### Related holdings
 
-Letters of Triebenfeld to Hohenlohe-Ingelfingen, including those written from Vienna in 1814 and 1815: [[unit:oe1bu9454]]. The grant of 1796: [[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]. Complaints of Prusimski's daughter against Hohenlohe-Ingelfingen, 1800 to 1802: [[unit:ihagrrep7cnr3709]]. Two documents mentioned in the file are not in it: the letter of Hohenlohe-Ingelfingen to the Russian Emperor of 1814, and the Russian note of November 1816. <!-- context -->
+Letters of Triebenfeld to Hohenlohe-Ingelfingen, including those written from Vienna in 1814 and 1815 ([[unit:oe1bu9454]]). The grant of 1796 ([[unit:oe1bu14525]] and [[unit:ihagrrep7cnr3570]]). Complaints of Prusimski's daughter against Hohenlohe-Ingelfingen, 1800 to 1802 ([[unit:ihagrrep7cnr3709]]). Two documents mentioned in the file are not in it, namely the letter of Hohenlohe-Ingelfingen to the Russian Emperor of 1814 and the Russian note of November 1816. <!-- context -->

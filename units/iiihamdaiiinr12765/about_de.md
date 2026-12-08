@@ -36,4 +36,4 @@ Die Akte enthält zwölf Entwürfe ausgehender Schreiben mit den Paraphen der Be
 
 ### Verwandte Bestände
 
-Briefe Triebenfelds an Hohenlohe-Ingelfingen, darunter die 1814 und 1815 aus Wien geschriebenen: [[unit:oe1bu9454]]. Die Verleihung von 1796: [[unit:oe1bu14525]] und [[unit:ihagrrep7cnr3570]]. Beschwerden der Tochter Prusimskis gegen Hohenlohe-Ingelfingen, 1800 bis 1802: [[unit:ihagrrep7cnr3709]]. Zwei in der Akte erwähnte Schriftstücke liegen ihr nicht bei: der Brief Hohenlohe-Ingelfingens an den russischen Kaiser von 1814 und die russische Note vom November 1816. <!-- context -->
+Briefe Triebenfelds an Hohenlohe-Ingelfingen, darunter die 1814 und 1815 aus Wien geschriebenen ([[unit:oe1bu9454]]). Die Verleihung von 1796 ([[unit:oe1bu14525]] und [[unit:ihagrrep7cnr3570]]). Beschwerden der Tochter Prusimskis gegen Hohenlohe-Ingelfingen, 1800 bis 1802 ([[unit:ihagrrep7cnr3709]]). Zwei in der Akte erwähnte Schriftstücke liegen ihr nicht bei, nämlich der Brief Hohenlohe-Ingelfingens an den russischen Kaiser von 1814 und die russische Note vom November 1816. <!-- context -->

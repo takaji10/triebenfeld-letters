@@ -2,7 +2,7 @@ Marking the boundary between Trąbczyn and Łukomia on the ground in 1782 did no
 
 ### Historical background
 
-In December 1782 a boundary officer raised forty-one mounds along the line the Crown Tribunal had drawn between Antoni Prusimski's Trąbczyn and Stanisław Ścibor Chełmski's Łukom: [[unit:app53170koningr153]]. Days later Prusimski's steward protested that Chełmski's people had cut 221 pines on the Trąbczyn side of it: [[unit:app53170koningr118]]. Three months later both sides were suing in the municipal court of Kalisz, the court of the Starost General of Greater Poland, which heard charges of violence. <!-- context -->
+In December 1782 a boundary officer raised forty-one mounds ([[unit:app53170koningr153]]) along the line the Crown Tribunal had drawn between Antoni Prusimski's Trąbczyn and Stanisław Ścibor Chełmski's Łukom. Days later Prusimski's steward protested ([[unit:app53170koningr118]]) that Chełmski's people had cut 221 pines on the Trąbczyn side of it. Three months later both sides were suing in the municipal court of Kalisz, the court of the Starost General of Greater Poland, which heard charges of violence. <!-- context -->
  A court messenger served each summons and then declared at the court office in Konin where and when he had left it. <!-- context -->
 
 ### Contents
@@ -11,10 +11,10 @@ In December 1782 a boundary officer raised forty-one mounds along the line the C
 
 **Counter-summonses.** Chełmski's messenger found that of two summonses of Prusimski's against Chełmski only one, of November 1782, had been declared at Konin [[3]]. On 18 March 1783 Prusimski, Maszewski and Franciszek Liberacki summoned Chełmski in their turn [[4]], and in May Prusimski asked to be freed of a fine of fourteen marks and of the proceedings for it, which Chełmski had had entered against him [[5]]; Chełmski summoned him again the same month [[6]].
 
-**Prusimski's protest, October 1783.** Cited before the land court to produce certain men and to answer for an act of violence, Prusimski protested that, if those men did it, it was done without his knowledge or order; that he could produce only two of the men named, Gregory and Thomas; and that the arrest had not reached the others [[7]]. The land court's decree in that cause, on the beating of an Olęder settler at Smoleniec, cites this protest: [[unit:app536047]].
+**Prusimski's protest, October 1783.** Cited before the land court to produce certain men and to answer for an act of violence, Prusimski protested that, if those men did it, it was done without his knowledge or order; that he could produce only two of the men named, Gregory and Thomas; and that the arrest had not reached the others [[7]]. The land court's decree in that cause ([[unit:app536047]]), on the beating of an Olęder settler at Smoleniec, cites this protest.
 
 **1784.** In September 1784 Chełmski summoned Prusimski before the Crown Tribunal; Maszewski, now commissioner of the Trąbczyn estates, found a week later that the summons had not been declared at Konin [[8]].
 
 ### Related holdings
 
-The boundary as marked in 1782: [[unit:app53170koningr153]]. The register before this one: [[unit:app53170koningr118]]. The land court's decree of autumn 1783: [[unit:app536047]]. <!-- context -->
+The boundary as marked in 1782 ([[unit:app53170koningr153]]). The register before this one ([[unit:app53170koningr118]]). The land court's decree of autumn 1783 ([[unit:app536047]]). <!-- context -->

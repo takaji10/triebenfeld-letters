@@ -45,7 +45,7 @@ In the same note Russia refused a request of Count Ernst Bethusy, a landowner in
 
 ### Related holdings
 
-Letters of Triebenfeld to Hohenlohe-Ingelfingen, including those written from Vienna in 1814 and 1815: <a href="{{ '/sources/oe1bu9454/' | relative_url }}">Oe 1 Bü 9454</a>. The grant of 1796: <a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a> and <a href="{{ '/sources/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a>. Complaints of Prusimski's daughter against Hohenlohe-Ingelfingen, 1800 to 1802: <a href="{{ '/sources/ihagrrep7cnr3709/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3709</a>. Two documents mentioned in the file are not in it: the letter of Hohenlohe-Ingelfingen to the Russian Emperor of 1814, and the Russian note of November 1816. <!-- context -->
+Letters of Triebenfeld to Hohenlohe-Ingelfingen, including those written from Vienna in 1814 and 1815 (<a href="{{ '/sources/oe1bu9454/' | relative_url }}">Oe 1 Bü 9454</a>). The grant of 1796 (<a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a> and <a href="{{ '/sources/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a>). Complaints of Prusimski's daughter against Hohenlohe-Ingelfingen, 1800 to 1802 (<a href="{{ '/sources/ihagrrep7cnr3709/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3709</a>). Two documents mentioned in the file are not in it, namely the letter of Hohenlohe-Ingelfingen to the Russian Emperor of 1814 and the Russian note of November 1816. <!-- context -->
 
 <!--prepared-->
 

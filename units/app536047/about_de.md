@@ -2,7 +2,7 @@
 
 ### Historischer Hintergrund
 
-Die Grenze zwischen Prusimskis Trąbczyn und Chełmskis Łukom war im November und Dezember 1782 nach dem Urteil des Krontribunals im Gelände bezeichnet worden: [[unit:app53170koningr153]]. Dieses Dekret zeigt die beiden Nachbarn binnen eines Jahres wieder vor Gericht, nun wegen einer Schlägerei. Die Olęder waren freie Zinsbauern, die beide Güter in den Wäldern entlang der alten Grenze angesetzt hatten; wem sie gehörten, war Teil des Grenzstreits gewesen. <!-- context -->
+Die Grenze zwischen Prusimskis Trąbczyn und Chełmskis Łukom war im November und Dezember 1782 nach dem Urteil des Krontribunals im Gelände bezeichnet worden ([[unit:app53170koningr153]]). Dieses Dekret zeigt die beiden Nachbarn binnen eines Jahres wieder vor Gericht, nun wegen einer Schlägerei. Die Olęder waren freie Zinsbauern, die beide Güter in den Wäldern entlang der alten Grenze angesetzt hatten; wem sie gehörten, war Teil des Grenzstreits gewesen. <!-- context -->
 
 Das Dekret beginnt mit einer älteren Sache. 1780 hatte Chełmski bei einem Ortstermin in Grab eine Verurteilung Prusimskis erwirkt [[unit:app53170koningr117]], [[unit:app53170koningr118]] – die Verurteilung, mit der dieses Dekret beginnt. Ein „Arrest“ ist in diesen Prozessen die mit einer Ladung verbundene Auflage an einen Herrn, genannte Untertanen zur Stellung vor Gericht bereitzuhalten. Wer unter einer solchen Verurteilung stand, musste zuerst nachweisen, dass er überhaupt gehört werden durfte, ehe er sich auf eine neue Klage einlassen konnte. <!-- context -->
 
@@ -22,4 +22,4 @@ Der Band gehört zum Bestand „Księgi sądu ziemskiego w Koninie“ des Archiv
 
 ### Verwandte Bestände
 
-Die 1782 bezeichnete Grenze: [[unit:app53170koningr153]]. Der Prozess um die Forderung Tracholz und der Ortstermin in Grab: [[unit:app53170koningr117]], [[unit:app53170koningr118]]. Ein früheres Dekret desselben Gerichts, von 1777: [[unit:app536046]]. <!-- context -->
+Die 1782 bezeichnete Grenze ([[unit:app53170koningr153]]). Der Prozess um die Forderung Tracholz und der Ortstermin in Grab ([[unit:app53170koningr117]], [[unit:app53170koningr118]]). Ein früheres Dekret desselben Gerichts, von 1777 ([[unit:app536046]]). <!-- context -->

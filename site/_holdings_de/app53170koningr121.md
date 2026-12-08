@@ -13,7 +13,7 @@ Am 9. Juni 1788 brachte ein Diener Antoni Prusimskis Wagen und Tiere eines Bauer
 
 ### Historischer Hintergrund
 
-Die Grenze zwischen Trąbczyn und Łukom war im Dezember 1782 im Gelände bezeichnet worden: <a href="{{ '/de/quellen/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>. In den Jahren davor hatte jede Seite Äxte und Waffen der anderen vor dieses Amt gebracht, als Beweis für Übergriffe: <a href="{{ '/de/quellen/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. Dieser Eintrag zeigt dieselbe Übung sechs Jahre nach der Festlegung der Grenze. Der Wald wird nun als zu Trąbczyn gehörig „und nie strittig“ beschrieben. <!-- context -->
+Die Grenze zwischen Trąbczyn und Łukom war im Dezember 1782 im Gelände bezeichnet worden (<a href="{{ '/de/quellen/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>). In den Jahren davor hatte jede Seite Äxte und Waffen der anderen vor dieses Amt gebracht, als Beweis für Übergriffe (<a href="{{ '/de/quellen/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>). Dieser Eintrag zeigt dieselbe Übung sechs Jahre nach der Festlegung der Grenze. Der Wald wird nun als zu Trąbczyn gehörig „und nie strittig“ beschrieben. <!-- context -->
 
 Was einem Eindringling abgenommen wurde, zeigte man dem Burgamt, es wurde im Register beschrieben und dem Eigentümer gegen Quittung zurückgegeben; der Eintrag diente dann als Beweis für den Übergriff. <!-- context -->
 
@@ -25,7 +25,7 @@ Der Schreiber beschreibt Wagen und Tiere lateinisch und wiederholt jede Beschrei
 
 ### Verwandte Bestände
 
-Die 1782 bezeichnete Grenze: <a href="{{ '/de/quellen/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>. Frühere Vorführungen beschlagnahmter Dinge: <a href="{{ '/de/quellen/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>. Das vorangehende Register: <a href="{{ '/de/quellen/app53170koningr120/' | relative_url }}">53/17/0/-/Konin Gr.120</a>. <!-- context -->
+Die 1782 bezeichnete Grenze (<a href="{{ '/de/quellen/app53170koningr153/' | relative_url }}">53/17/0/-/Konin Gr.153</a>). Frühere Vorführungen beschlagnahmter Dinge (<a href="{{ '/de/quellen/app53170koningr115/' | relative_url }}">53/17/0/-/Konin Gr.115</a>, <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>). Das vorangehende Register (<a href="{{ '/de/quellen/app53170koningr120/' | relative_url }}">53/17/0/-/Konin Gr.120</a>). <!-- context -->
 
 <!--prepared-->
 

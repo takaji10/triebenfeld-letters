@@ -843,7 +843,12 @@ he needs: they are with the heirs of his uncle's widow, and he has sued for
 them but not yet received them." Write it as sentences that say how the
 parts connect ("He lacks the papers he needs, because they are with the heirs
 of his uncle's widow; he has sued for them but has not yet received them").
-A colon still introduces a quotation or a defined list set out as a list. The
+A colon still introduces a quotation or a defined list set out as a list. A
+link to another holding (`[[unit:<slug>]]`) stands in parentheses after the
+words it names ("The hearth-tax register of 1789 ([[unit:app53640kalisztab21]])
+enters Trąbczyn"), not after a colon. What a person said, protested or
+reported is joined with "that", never set after a full stop, or the claim
+reads as the edition's own statement. The
 rule holds for every prose text of the site, and a sweep brought the old
 prose to it (docs/EDITOR_NOTES_2026-12-05_PLAN.md).
 

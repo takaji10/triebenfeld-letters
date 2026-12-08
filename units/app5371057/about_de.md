@@ -2,7 +2,7 @@
 
 ### Historischer Hintergrund
 
-Hohenlohe-Ingelfingen besaß die Trąbczyner Güter in Südpreußen durch königliche Verleihung von 1796. Als Gutsherr unterhielt er ein Patrimonialgericht, das in Mariantów tagte und die mit den Siedlern geschlossenen Verträge aufnahm. Sein Generalbevollmächtigter Peter Friedrich von Triebenfeld gab Stücke von Wald und Ödland in Erbpacht: Der Pächter zahlte ein Einstandsgeld und einen festen jährlichen Zins und besaß das Land erblich. Nach 1807 gehörte die Gegend zum Herzogtum Warschau, dessen Gerichte polnisch arbeiteten. <!-- context -->
+Hohenlohe-Ingelfingen besaß die Trąbczyner Güter in Südpreußen durch königliche Verleihung von 1796. Als Gutsherr unterhielt er ein Patrimonialgericht, das in Mariantów tagte und die mit den Siedlern geschlossenen Verträge aufnahm. Sein Generalbevollmächtigter Peter Friedrich von Triebenfeld gab Stücke von Wald und Ödland in Erbpacht; der Pächter zahlte ein Einstandsgeld und einen festen jährlichen Zins und besaß das Land erblich. Nach 1807 gehörte die Gegend zum Herzogtum Warschau, dessen Gerichte polnisch arbeiteten. <!-- context -->
 
 ### Inhalt
 
@@ -12,4 +12,4 @@ Dem Vertrag liegen die Generalvollmacht für Triebenfeld vom 19. Februar 1805 in
 
 ### Verwandte Bestände
 
-Weitere Erbpachtverträge, in denselben Wochen vor demselben Gericht geschlossen, in den bei Hohenlohe-Ingelfingen aufbewahrten Abschriften: [[unit:oe1bu14526]]. Briefe Triebenfelds an Hohenlohe-Ingelfingen: [[unit:oe1bu9454]]. Eine Erbpacht von Wald in Drzewce, zehn Tage zuvor von demselben Gericht ausgefertigt, mit einer weiteren Abschrift der Vollmacht und dem Konsens der Kammer zur Parzellierung, in Abschriften von etwa 1930: [[unit:app539680801]]. <!-- context -->
+Weitere Erbpachtverträge, in denselben Wochen vor demselben Gericht geschlossen, in den bei Hohenlohe-Ingelfingen aufbewahrten Abschriften ([[unit:oe1bu14526]]). Briefe Triebenfelds an Hohenlohe-Ingelfingen ([[unit:oe1bu9454]]). Eine Erbpacht von Wald in Drzewce, zehn Tage zuvor von demselben Gericht ausgefertigt, mit einer weiteren Abschrift der Vollmacht und dem Konsens der Kammer zur Parzellierung, in Abschriften von etwa 1930 ([[unit:app539680801]]). <!-- context -->

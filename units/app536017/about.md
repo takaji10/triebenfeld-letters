@@ -2,11 +2,11 @@ The owners of Trąbczyn and of the neighbouring estate of Łukom quarrelled in t
 
 ### Historical background
 
-In the sixteenth century Trąbczyn belonged to the family that took its name from it, the Trąmpczyńskis, who bore the by-name Otto, and the neighbouring village of Łukom to the Łukomskis. The quarrel between the two estates over woods, water and the line between them ran on under later owners for two hundred years, until a commission fixed the boundary in 1775: [[unit:app53170koningr145]]. <!-- context -->
+In the sixteenth century Trąbczyn belonged to the family that took its name from it, the Trąmpczyńskis, who bore the by-name Otto, and the neighbouring village of Łukom to the Łukomskis. The quarrel between the two estates over woods, water and the line between them ran on under later owners for two hundred years, until a commission fixed the boundary in 1775 ([[unit:app53170koningr145]]). <!-- context -->
 
 The decree of 1775 cites "four Kalisz land decrees in the Konin land court on Monday before Saint Vitus of 1589" between Wojciech (in Latin Albertus) Trąmpczyński and the heirs of Łukomia, Tomasz, Jan and Stanisław Łukomski among them, over the flooding caused by a newly built pond; two of the four are here, against Tomasz [[1]] and against Stanisław [[2]]. The inspection it orders was held on the ground on the eve of Saint James in 1589 and entered in the court records at Konin only in 1592. In 1775 the Chełmskis rested their whole boundary line on that inspection, and Prusimski argued that it was worthless, because Wojciech had owned only a share of Trąbczyn and had acted as guardian of his nephews to their harm. <!-- context -->
 
-A land court heard the civil suits of the nobility of its district. Where a claim turned on what had been done on the ground, the court ordered an inspection (visio): one of its sworn messengers went out, saw the place in the presence of both sides, and reported to the court at its next terms. A defendant who had ignored a first citation was "in contumacy" and was cited a second time. <!-- context -->
+A land court heard the civil suits of the nobility of its district. Where a claim turned on what had been done on the ground, the court ordered an inspection (visio); one of its sworn messengers went out, saw the place in the presence of both sides, and reported to the court at its next terms. A defendant who had ignored a first citation was "in contumacy" and was cited a second time. <!-- context -->
 
 The land court at Konin was a court of the nobility. The starost or his deputy, as the king's lieutenant, had the leading part in it, with the judge, the sub-judge, the voivode, the chamberlain and the standard-bearer. The court travelled round the palatinate and held its sittings in the district; the terms at which it sat were called "roczki". It was competent in every suit in which a nobleman was the defendant, except those assigned to other courts, such as the dietine courts or the royal court, and except uncontested business. In 1792 its competence passed to a new land court, the "sąd ziemiański". <!-- context -->
 
@@ -22,4 +22,4 @@ The court sat at Konin in the week before St Vitus's day 1589; the decree of 177
 
 ### Related holdings
 
-Later suits between the two estates before the same court: [[unit:app536036]] and [[unit:app536045]]. The decree that ended the dispute in 1775: [[unit:app53170koningr145]]. <!-- context -->
+Later suits between the two estates before the same court ([[unit:app536036]] and [[unit:app536045]]). The decree that ended the dispute in 1775 ([[unit:app53170koningr145]]). <!-- context -->

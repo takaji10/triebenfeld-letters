@@ -2,7 +2,7 @@
 
 ### Der Eintrag
 
-Der allgemeine königliche Bote Sebastian Szetlewicz aus dem Dorf Szetlewko trägt dem Gericht vor, dass er eine Ladung zum Gut des Dorfes Szetlew, an die Wohnung des Geladenen gebracht und am vorvergangenen Donnerstag dort auf dem Tisch im beheizten Raum niedergelegt und zurückgelassen hat, vor dem „Conte~" des Geladenen [[1]]. Der Eintrag nennt weder die Sache noch die Parteien: Der Empfänger der Ladung erscheint nur als „der Geladene". Die Eingangsformel des Berichts ergibt sich in der Abschrift nicht ganz – das Verb des Berichtens, das die Parallelformeln führen, steht so nicht auf der Seite -, und der Eintrag schließt mit der Wendung „von diesem, der vorliegende Bericht" [[1]].
+Der allgemeine königliche Bote Sebastian Szetlewicz aus dem Dorf Szetlewko trägt dem Gericht vor, dass er eine Ladung zum Gut des Dorfes Szetlew, an die Wohnung des Geladenen gebracht und am vorvergangenen Donnerstag dort auf dem Tisch im beheizten Raum niedergelegt und zurückgelassen hat, vor dem „Conte~" des Geladenen [[1]]. Der Eintrag nennt weder die Sache noch die Parteien; der Empfänger der Ladung erscheint nur als „der Geladene". Die Eingangsformel des Berichts ergibt sich in der Abschrift nicht ganz – das Verb des Berichtens, das die Parallelformeln führen, steht so nicht auf der Seite -, und der Eintrag schließt mit der Wendung „von diesem, der vorliegende Bericht" [[1]].
 
 Der Eintrag hat kein eigenes Datum - nur „am vorvergangenen Donnerstag", auf die Sitzung bezogen. Das Jahr 1727 ist aus dem Titel des Bandes zugeordnet; das Datum der Sitzung soll von den vorherigen Seiten des Buches gelesen werden. <!-- context -->
 
@@ -18,4 +18,4 @@ Der Bote (woźny) trug die Ladungen des Gerichts; wurde der Geladene nicht anget
 
 ### Verwandte Bestände
 
-Der Bote desselben Dorfes in den Jahren des Grenzstreits: [[unit:app53170koningr117]]. Das Gut, an dem die Ladung zugestellt wurde: Szetlew, neben Szetlewek, beide unter den Nachbarn Trąbczyns, die das Grenzdekret von 1775 nennt, [[unit:app53170koningr145]]. <!-- context -->
+Der Bote desselben Dorfes in den Jahren des Grenzstreits ([[unit:app53170koningr117]]). Das Gut, an dem die Ladung zugestellt wurde, war Szetlew, neben Szetlewek, beide unter den Nachbarn Trąbczyns, die das Grenzdekret von 1775 nennt ([[unit:app53170koningr145]]). <!-- context -->

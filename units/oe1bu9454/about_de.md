@@ -1,4 +1,4 @@
-Peter Friedrich von Triebenfeld, preußischer Kriegs- und Forstrat, verwaltete die Güter des Fürsten Friedrich Ludwig zu Hohenlohe-Ingelfingen in Südpreußen – Preußens Anteil am geteilten Polen – und schrieb dem Fürsten achtzehn Jahre lang darüber, von 1798 bis 1816. Triebenfelds Briefe, etwa 240, erzählen die Geschichte der Güter des Fürsten: die Verkäufe, Darlehen und Prozesse von Trąbczyn, Zagórów und den anderen Gütern des Fürsten, erzählt, während sie geschahen. Dazu kommen Briefe anderer Personen, Entwürfe des Fürsten und die den Briefen beigelegten Stücke. <!-- context -->
+Peter Friedrich von Triebenfeld, preußischer Kriegs- und Forstrat, verwaltete die Güter des Fürsten Friedrich Ludwig zu Hohenlohe-Ingelfingen in Südpreußen – Preußens Anteil am geteilten Polen – und schrieb dem Fürsten achtzehn Jahre lang darüber, von 1798 bis 1816. Triebenfelds Briefe, etwa 240, erzählen die Geschichte der Güter des Fürsten, nämlich die Verkäufe, Darlehen und Prozesse von Trąbczyn, Zagórów und den anderen Gütern des Fürsten, erzählt, während sie geschahen. Dazu kommen Briefe anderer Personen, Entwürfe des Fürsten und die den Briefen beigelegten Stücke. <!-- context -->
 
 ### Historischer Hintergrund
 
@@ -68,12 +68,12 @@ Die letzten Briefe sind zwischen November 1815 und Januar 1816 aus Poznań (Pose
 
 #### Gläubigerverzeichnis
 
-Ein Dokument ist kein Brief: ein Auszug aus den Liquidationsprotokollen über die Forderungen gegen Hohenlohe-Ingelfingen mit 142 Forderungen [[303]].
+Ein Dokument ist kein Brief, sondern ein Auszug aus den Liquidationsprotokollen über die Forderungen gegen Hohenlohe-Ingelfingen mit 142 Forderungen [[303]].
 
-Der Bestand behält die Zählung des Archivs, die nicht chronologisch ist: Die Nummern 1 bis 74 enthalten Briefe von 1806 bis 1815 ohne Ordnung, und die Nummern 75 bis 301 laufen von 1798 an. Mehrere Nummern enthalten einen Brief mit Beilagen, die als eigene Dokumente unter derselben Nummer mit einem Buchstaben geführt werden. Vier Nummern fehlen im Bestand. Drei Dokumente liegen in zwei Abschriften vor. <!-- context -->
+Der Bestand behält die Zählung des Archivs, die nicht chronologisch ist. Die Nummern 1 bis 74 enthalten Briefe von 1806 bis 1815 ohne Ordnung, und die Nummern 75 bis 301 laufen von 1798 an. Mehrere Nummern enthalten einen Brief mit Beilagen, die als eigene Dokumente unter derselben Nummer mit einem Buchstaben geführt werden. Vier Nummern fehlen im Bestand. Drei Dokumente liegen in zwei Abschriften vor. <!-- context -->
 
 Triebenfeld schrieb in Eile und oft krank. <!-- context -->
 
 ### Verwandte Bestände
 
-Die Verleihungen der Güter: [[unit:oe1bu14525]] und [[unit:ihagrrep7cnr3570]]. Die Kauf- und Pachtverträge, auf die sich die Briefe von 1804 bis 1806 beziehen: [[unit:oe1bu14526]] und [[unit:app5371057]]. Eine Bittschrift von 1805 wegen der Pächter von Oleśnica: [[unit:ihagrrep7cnr3705]]. Die Akte des Ministeriums über den Anspruch auf Trąbczyn, 1814 bis 1820: [[unit:iiihamdaiiinr12765]]. Das Majorat von 1805: [[unit:oe1u199]]. Der Konsens der Kammer vom Januar 1806 zur Aufteilung von Zagórów und Trąbczyn und eine Erbpacht von Wald in Drzewce: [[unit:app539680801]]. Abschriften von Triebenfelds Schuldverschreibung an die Invalidenkasse vom 28. Januar 1805 und des Hypothekenscheins für Zagórów: [[unit:iharep162nr295]]. <!-- context -->
+Die Verleihungen der Güter ([[unit:oe1bu14525]] und [[unit:ihagrrep7cnr3570]]). Die Kauf- und Pachtverträge, auf die sich die Briefe von 1804 bis 1806 beziehen ([[unit:oe1bu14526]] und [[unit:app5371057]]). Eine Bittschrift von 1805 wegen der Pächter von Oleśnica ([[unit:ihagrrep7cnr3705]]). Die Akte des Ministeriums über den Anspruch auf Trąbczyn, 1814 bis 1820 ([[unit:iiihamdaiiinr12765]]). Das Majorat von 1805 ([[unit:oe1u199]]). Der Konsens der Kammer vom Januar 1806 zur Aufteilung von Zagórów und Trąbczyn und eine Erbpacht von Wald in Drzewce ([[unit:app539680801]]). Abschriften von Triebenfelds Schuldverschreibung an die Invalidenkasse vom 28. Januar 1805 und des Hypothekenscheins für Zagórów ([[unit:iharep162nr295]]). <!-- context -->

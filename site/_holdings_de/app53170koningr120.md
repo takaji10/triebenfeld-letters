@@ -13,7 +13,7 @@ Der Streit zwischen Antoni Prusimski aus Trąbczyn und Stanisław Ścibor Chełm
 
 ### Historischer Hintergrund
 
-Chełmski hatte vom Kaufmann Jan Tracholz eine Forderung gekauft, die auf einen Vertrag von 1744 über Eichenholz mit Paweł Prusimski, Antonis Onkel, zurückging, und sie seit 1777 vor dem Landgericht, bei Ortsterminen und vor dem Krontribunal verfolgt: <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>, <a href="{{ '/de/quellen/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>. Prusimski hatte stets entgegnet, die Urkunden seien nicht in seiner Hand. Der zweite Eintrag hier zeigt den Prozess neun Jahre später noch im Gang, und Chełmski behauptet nun, der Vertrag selbst sei bei Prusimski verblieben. <!-- context -->
+Chełmski hatte vom Kaufmann Jan Tracholz eine Forderung gekauft, die auf einen Vertrag von 1744 über Eichenholz mit Paweł Prusimski, Antonis Onkel, zurückging, und sie seit 1777 vor dem Landgericht, bei Ortsterminen und vor dem Krontribunal verfolgt (<a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>, <a href="{{ '/de/quellen/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>). Prusimski hatte stets entgegnet, die Urkunden seien nicht in seiner Hand. Der zweite Eintrag hier zeigt den Prozess neun Jahre später noch im Gang, und Chełmski behauptet nun, der Vertrag selbst sei bei Prusimski verblieben. <!-- context -->
 
 Wer geschlagen worden war, konnte zum Burgamt kommen und seine Verletzungen besichtigen und aufschreiben lassen; der Eintrag diente in einem späteren Prozess als Beweis. Ein solcher Eintrag ist mit „obduxit“ überschrieben. <!-- context -->
 
@@ -27,7 +27,7 @@ Wer geschlagen worden war, konnte zum Burgamt kommen und seine Verletzungen besi
 
 ### Verwandte Bestände
 
-Der Prozess um die Forderung Tracholz: <a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>, <a href="{{ '/de/quellen/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>, <a href="{{ '/de/quellen/app536047/' | relative_url }}">53/6/0/-/47</a>. Das vorangehende Register: <a href="{{ '/de/quellen/app53170koningr119/' | relative_url }}">53/17/0/-/Konin Gr.119</a>. <!-- context -->
+Der Prozess um die Forderung Tracholz (<a href="{{ '/de/quellen/app53170koningr117/' | relative_url }}">53/17/0/-/Konin Gr.117</a>, <a href="{{ '/de/quellen/app53170koningr118/' | relative_url }}">53/17/0/-/Konin Gr.118</a>, <a href="{{ '/de/quellen/app536047/' | relative_url }}">53/6/0/-/47</a>). Das vorangehende Register (<a href="{{ '/de/quellen/app53170koningr119/' | relative_url }}">53/17/0/-/Konin Gr.119</a>). <!-- context -->
 
 <!--prepared-->
 

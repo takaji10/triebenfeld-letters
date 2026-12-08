@@ -6,7 +6,7 @@ By the 1720s Trąbczyn belonged to Krzysztof Prusimski and the neighbouring esta
 
 A land court heard suits over wrongs done, but not the question of where a boundary ran, which belonged to the sub-chamberlain's court. Where the two were bound up together it could send a sworn commissioner onto the ground, with friends named by each side, to hear old witnesses on oath and decide. <!-- context -->
 
-This decree was used again half a century later. The commission that fixed the boundary in 1775 had before it "the Konin land court decree ... on Monday after the Sunday Septuagesime in 1728, concerning that same stawisko and the transgressions committed upon it, with a field session assigned to the ground", and it read the sworn testimony taken in 1728 beside its own: [[unit:app53170koningr145]]. That decree calls Krzysztof Prusimski the grandfather of Antoni Prusimski, the Starost of Niszczewice, and the Antoni named here, Krzysztof's son, the Starost's uncle. <!-- context -->
+This decree was used again half a century later. The commission that fixed the boundary in 1775 had before it "the Konin land court decree ... on Monday after the Sunday Septuagesime in 1728, concerning that same stawisko and the transgressions committed upon it, with a field session assigned to the ground", and it read the sworn testimony taken in 1728 beside its own ([[unit:app53170koningr145]]). That decree calls Krzysztof Prusimski the grandfather of Antoni Prusimski, the Starost of Niszczewice, and the Antoni named here, Krzysztof's son, the Starost's uncle. <!-- context -->
 
 The land court at Konin was a court of the nobility. The starost or his deputy, as the king's lieutenant, had the leading part in it, with the judge, the sub-judge, the voivode, the chamberlain and the standard-bearer. The court travelled round the palatinate and held its sittings in the district; the terms at which it sat were called "roczki". It was competent in every suit in which a nobleman was the defendant, except those assigned to other courts, such as the dietine courts or the royal court, and except uncontested business. In 1792 its competence passed to a new land court, the "sąd ziemiański". <!-- context -->
 
@@ -20,4 +20,4 @@ The land court at Konin was a court of the nobility. The starost or his deputy, 
 
 ### Related holdings
 
-Earlier suits between the two estates before the same court: [[unit:app536017]] and [[unit:app536036]]. A later one, over potash: [[unit:app536045]]. The decree of 1775 that ended the dispute and cites this one: [[unit:app53170koningr145]]. <!-- context -->
+Earlier suits between the two estates before the same court ([[unit:app536017]] and [[unit:app536036]]). A later one, over potash ([[unit:app536045]]). The decree of 1775 that ended the dispute and cites this one ([[unit:app53170koningr145]]). <!-- context -->

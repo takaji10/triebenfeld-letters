@@ -2,7 +2,7 @@ Fürst Friedrich Ludwig zu Hohenlohe-Ingelfingen brauchte Geld, und er beschafft
 
 ### Historischer Hintergrund
 
-Die Güter lagen in der Provinz, die aus dem preußischen Anteil an den Teilungen Polens gebildet worden war: Kamionna und Kolno, Pszczew, Witów und die Herrschaften Trąbczyn und Zagórów. Hohenlohe-Ingelfingen lebte nicht auf ihnen. Verwaltet wurden sie zunächst von Johann Wilhelm Glenck, seinem Bau- und Ökonomierat, und von etwa 1805 an von Peter Friedrich von Triebenfeld als Generalbevollmächtigtem. Von 1798 an wurden die Güter verkauft oder geteilt. Ganze Güter gingen an einzelne Käufer. Vorwerke und Waldland wurden stückweise an Siedler in Erbpacht gegeben: Der Pächter zahlte ein Einstandsgeld und einen festen jährlichen Zins und besaß das Land erblich. Der Verkauf adligen Grundbesitzes bedurfte der Zustimmung der Krone. <!-- context -->
+Die Güter lagen in der Provinz, die aus dem preußischen Anteil an den Teilungen Polens gebildet worden war, nämlich Kamionna und Kolno, Pszczew, Witów und die Herrschaften Trąbczyn und Zagórów. Hohenlohe-Ingelfingen lebte nicht auf ihnen. Verwaltet wurden sie zunächst von Johann Wilhelm Glenck, seinem Bau- und Ökonomierat, und von etwa 1805 an von Peter Friedrich von Triebenfeld als Generalbevollmächtigtem. Von 1798 an wurden die Güter verkauft oder geteilt. Ganze Güter gingen an einzelne Käufer. Vorwerke und Waldland wurden stückweise an Siedler in Erbpacht gegeben. Der Pächter zahlte ein Einstandsgeld und einen festen jährlichen Zins und besaß das Land erblich. Der Verkauf adligen Grundbesitzes bedurfte der Zustimmung der Krone. <!-- context -->
 
 ### Inhalt
 
@@ -20,9 +20,9 @@ Eine Punktation hält den Verkauf von Witów an Martin Honrichs und Valentin von
 
 #### Trąbczyn und Zagórów
 
-Die meisten Verträge wurden vor dem Patrimonialgericht der Trąbczyner Güter geschlossen; Triebenfeld handelte für Hohenlohe-Ingelfingen. Sechs überlassen einzelne Stellen von einer bis sechs Hufen an namentlich genannte Pächter [[6, 7, 8, 11, 12, 14]]. Andere betreffen größere Flächen: 20 Hufen an den Amtmann Tschachmann, mit dem Recht, sie stückweise weiterzuverkaufen; 270 Hufen in Trąbczyn, Łazy, Osiny, Nowawies und Przybysław an namentlich genannte Siedler; und das Vorwerk Althütte an sechs Siedler, in zwei Verträgen [[13, 15, 16, 17]]. Einem Vertrag über Land in Drzewce liegt seine Aufhebung drei Monate später bei [[10]]. Das Vorwerk Kopojno wurde auf sechs Jahre verpachtet, von 1805 bis 1811 [[9]]. Eine eigene Urkunde überträgt das herrschaftliche Wohnhaus in Swięcia [[20]].
+Die meisten Verträge wurden vor dem Patrimonialgericht der Trąbczyner Güter geschlossen; Triebenfeld handelte für Hohenlohe-Ingelfingen. Sechs überlassen einzelne Stellen von einer bis sechs Hufen an namentlich genannte Pächter [[6, 7, 8, 11, 12, 14]]. Andere betreffen größere Flächen, nämlich 20 Hufen an den Amtmann Tschachmann, mit dem Recht, sie stückweise weiterzuverkaufen; 270 Hufen in Trąbczyn, Łazy, Osiny, Nowawies und Przybysław an namentlich genannte Siedler; und das Vorwerk Althütte an sechs Siedler, in zwei Verträgen [[13, 15, 16, 17]]. Einem Vertrag über Land in Drzewce liegt seine Aufhebung drei Monate später bei [[10]]. Das Vorwerk Kopojno wurde auf sechs Jahre verpachtet, von 1805 bis 1811 [[9]]. Eine eigene Urkunde überträgt das herrschaftliche Wohnhaus in Swięcia [[20]].
 
-Die Erbpachtverträge haben gemeinsame Bedingungen: Einstandsgeld und jährlicher Zins, die Haftung des Pächters für die Abgaben, die Pflicht, Getränke von der Herrschaft zu beziehen, eine Abgabe von einem Zehntel bei jedem späteren Verkauf und der Verlust der Stelle nach zwei Jahren Rückstand [[8, 11, 13]].
+Die Erbpachtverträge haben gemeinsame Bedingungen, nämlich Einstandsgeld und jährlicher Zins, die Haftung des Pächters für die Abgaben, die Pflicht, Getränke von der Herrschaft zu beziehen, eine Abgabe von einem Zehntel bei jedem späteren Verkauf und der Verlust der Stelle nach zwei Jahren Rückstand [[8, 11, 13]].
 
 #### Szetlewek
 
@@ -32,4 +32,4 @@ Vollmachten, königliche Bestätigungen und notarielle Beglaubigungen liegen bei
 
 ### Verwandte Bestände
 
-Die Verleihungen von 1796 und 1797 und die Eintragung des Besitztitels: [[unit:oe1bu14525]]. Eine Gerichtsakte über eine Erbpacht im Trąbczyner Forst: [[unit:app5371057]]. Eine Bittschrift von 1805 wegen säumiger Pächter in Oleśnica: [[unit:ihagrrep7cnr3705]]. Briefe Triebenfelds an Hohenlohe-Ingelfingen: [[unit:oe1bu9454]]. Um 1930 angefertigte Abschriften der Vollmacht, des Konsenses der Kammer von 1806 zur Parzellierung und einer weiteren Erbpacht, von Wald in Drzewce: [[unit:app539680801]]. <!-- context -->
+Die Verleihungen von 1796 und 1797 und die Eintragung des Besitztitels ([[unit:oe1bu14525]]). Eine Gerichtsakte über eine Erbpacht im Trąbczyner Forst ([[unit:app5371057]]). Eine Bittschrift von 1805 wegen säumiger Pächter in Oleśnica ([[unit:ihagrrep7cnr3705]]). Briefe Triebenfelds an Hohenlohe-Ingelfingen ([[unit:oe1bu9454]]). Um 1930 angefertigte Abschriften der Vollmacht, des Konsenses der Kammer von 1806 zur Parzellierung und einer weiteren Erbpacht, von Wald in Drzewce ([[unit:app539680801]]). <!-- context -->
