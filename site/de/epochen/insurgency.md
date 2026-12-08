@@ -12,7 +12,7 @@ era: insurgency
 1794 erhoben sich die Polen gegen die Teilungsmächte, und Antoni Prusimski —
 [Starost]({{ '/de/glossar/#starost' | relative_url }}) von Niszczewice, Besitzer von Trąbczyn, Kamionna und
 Kolno — schloss sich ihnen an. Der Aufstand scheiterte, und die preußische Krone zog die
-Güter derer ein, die sich an ihm beteiligt hatten: Prusimski wurde von den preußischen
+Güter derer ein, die sich an ihm beteiligt hatten. Prusimski wurde von den preußischen
 Behörden als einer ihrer Anführer genannt, und er floh
 ([der Hypothekenschein, der es verzeichnet]({{ '/documents/oe1bu14525/12/' | relative_url }})).
 Trąbczyn, Kamionna und Kolno, die Güter, die Preußen Prusimski nahm, sind die Güter, die der König von Preußen zwei Jahre später einem seiner Generäle schenken wird, Fürst Friedrich Ludwig zu Hohenlohe-Ingelfingen.
@@ -34,7 +34,7 @@ bestimmt, die ihn aufgefordert hatten, seine Ausreise zu rechtfertigen.
 1803 war er noch im Ausland, und am Leben. Am 27. Januar dieses Jahres baten er und
 Xaver Jezierski, ein Domherr von Włocławek, der mit ihm am Aufstand in Kujawien gewirkt
 haben sollte, den König von Dresden aus um die Erlaubnis zur Heimkehr. Der Bericht der
-Minister fasste den Fall zusammen: Der kujawische Aufstand sei auf seinen Smiłowicer
+Minister fasste den Fall zusammen. Der kujawische Aufstand sei auf seinen Smiłowicer
 Gütern im August 1794 zum Abschluss gekommen, eine nicht genau untersuchte Beschuldigung;
 seine Frau sei in Italien gestorben; seine Trąbczyner Güter seien an Hohenlohe-Ingelfingen
 gegangen, seine Pawłower an General von Sanitz und seine Smiłowicer an General von

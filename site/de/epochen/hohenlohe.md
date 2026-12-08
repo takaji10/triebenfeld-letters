@@ -24,7 +24,7 @@ Angelegenheiten des Besitzers. Die Seite [Quellen]({{ '/de/quellen/' | relative_
 beschreibt jeden Bestand.
 
 Briefe und Verträge beantworten verschiedene Fragen. Die Verträge halten fest, was
-vereinbart wurde: wer welches Land nahm, zu welchem Preis und unter welchen Bedingungen. Die
+vereinbart wurde, nämlich wer welches Land nahm, zu welchem Preis und unter welchen Bedingungen. Die
 Briefe berichten, was danach geschah. Die Ministerialakten zeigen, wie sich die Sache von
 Berlin aus darstellte.
 
@@ -38,7 +38,7 @@ von Poznań (Posen), mit entfernteren Teilen weiter westlich. Er lebte nie dort 
 ganze Zeit verschuldet.
 
 **Johann Wilhelm Glenck**, sein Bau- und Wirtschaftsrat in Wrocław, betreute die Güter
-zuerst: er besorgte die Eintragung des Besitztitels und schloss einige der frühesten
+zuerst. Er besorgte die Eintragung des Besitztitels und schloss einige der frühesten
 Verkäufe.
 
 **Peter Friedrich von Triebenfeld**, preußischer Kriegs- und Forstrat mit eigenen Gütern in Schlesien,
@@ -58,10 +58,10 @@ Miączyńska, erhielt die Güter 1807 zurück.
 zog die preußische Krone die Güter der Gutsbesitzer ein, die daran teilgenommen hatten. Die
 preußischen Behörden nannten Antoni Prusimski einen der Hauptinsurgenten; er floh. Seine
 Güter wurden durch ein in Toruń (Thorn) gefälltes Urteil dem Fiskus zugesprochen. Im
-Dezember 1796 war er in Venedig: Der preußische Resident dort berichtete, er sei krank und
+Dezember 1796 war er in Venedig. Der preußische Resident dort berichtete, er sei krank und
 durch den Tod seiner Frau gebrochen zu ihm gekommen und habe um ein Attest gebeten, dass er
 nicht reisen könne ([Auszug]({{ '/documents/ihagrrep7cnr1414/2/' | relative_url }})). Die
-Forderung seiner Tochter von 1818 sagt, wozu es diente: Die preußischen Behörden hatten ihn
+Forderung seiner Tochter von 1818 sagt, wozu es diente. Die preußischen Behörden hatten ihn
 aufgefordert, seine Ausreise zu rechtfertigen, die Aufforderungen erreichten ihn spät, und er
 übersandte das Attest, um eine längere Frist zu erbitten; er starb, bevor er Antwort erhielt
 ([Darstellung der Forderung]({{ '/documents/iiihamdaiiinr12366/1/' | relative_url }})). Ein Aufsatz
@@ -77,13 +77,13 @@ gegangen waren, Trąbczyn an Hohenlohe-Ingelfingen, und die Konfiskation blieb i
 
 Im Sommer 1796 schlug Graf Hoym, der für Schlesien und Südpreußen zuständige Minister, vor,
 einen Teil dieser Güter zusammen mit anderen, die frei geworden waren, an Offiziere zu
-verleihen. Die Akte der Berliner Zentralverwaltung enthält den Ablauf: Hoyms Bericht an den
+verleihen. Die Akte der Berliner Zentralverwaltung enthält den Ablauf, nämlich Hoyms Bericht an den
 König vom 14. Juli, die Kabinettsordre vom 23. Juli, die ihn billigte, und die Urkunde für
 Hohenlohe-Ingelfingen vom 9. August 1796
 ([Nr. 3570]({{ '/documents/ihagrrep7cnr3570/1/' | relative_url }})). Sechs weitere Offiziere
 erhielten zur selben Zeit Güter, unter ihnen Blücher.
 
-Die Urkunde gab Hohenlohe-Ingelfingen, was Prusimski gehört hatte: die Stadt Kamionna und
+Die Urkunde gab Hohenlohe-Ingelfingen, was Prusimski gehört hatte, nämlich die Stadt Kamionna und
 den Marktflecken Kolno im Kreis Poznań, die Dörfer Trąbczyn, Szetlewek, Nowawies, Łazy, Alt-
 und Neu-Laski und Osiny samt dem Trąbczyner Hauland bei Konin, und Brzyce in Kujawien. Hoym,
 der die Entscheidung des Königs mitteilte, schätzte ihren jährlichen Ertrag auf 4.000 Taler
@@ -114,7 +114,7 @@ waren belastet und von Schlesien aus schwer zu verwalten. Hohenlohe-Ingelfingen 
 mit der Krone gegen zwei geschlossene preußische Domänen tauschen, Krotoszyn und Polajewo,
 und so seine Schulden tilgen.
 
-Triebenfeld verbrachte den Herbst 1798 in Berlin und wandte sich an jeden, der helfen konnte:
+Triebenfeld verbrachte den Herbst 1798 in Berlin und wandte sich an jeden, der helfen konnte, nämlich
 an [Kabinettsrat Beyme]({{ '/documents/oe1bu9454/77/' | relative_url }}), an Minister
 [Struensee]({{ '/documents/oe1bu9454/79/' | relative_url }}), an Graf Hoym und an Oberst von
 Köckritz, den Generaladjutanten des Königs, der Hohenlohe-Ingelfingens nützlichster Freund am
@@ -170,7 +170,7 @@ beschleunigen und einen Vergleich zu versuchen
 [2]({{ '/documents/ihagrrep7cnr3709/2/' | relative_url }})). Im November bat
 Hohenlohe-Ingelfingen den Großkanzler um andere Richter, weil die Räte in Poznań zugleich dem
 Pupillenkollegium angehörten, das ihren Prozess betrieb. Die Verfügung, die die Sache der
-Regierung in Warschau übertrug, kam zu spät: In Poznań war am 9. Dezember 1800 schon geurteilt
+Regierung in Warschau übertrug, kam zu spät. In Poznań war am 9. Dezember 1800 schon geurteilt
 ([7]({{ '/documents/ihagrrep7cnr3709/7/' | relative_url }})). Wie das Gericht entschied,
 sagt die Akte nicht. Im Januar 1802 bat die Prusimska den König aus Dresden, die Appellation
 zu beschleunigen ([10]({{ '/documents/ihagrrep7cnr3709/10/' | relative_url }})).
@@ -247,7 +247,7 @@ Staatsarchiv Poznań, weil der Gutsbeamte Hawich sie 1811 dem Friedensgericht de
 
 Nicht jede Pacht brachte etwas ein. Das Gut Oleśnica war an drei Bürger, Giese, Bagans und
 Gietzinger, für 20.000 Reichstaler Einkaufsgeld ausgetan. Im September 1805 wandte sich
-Triebenfeld an den König: die Pächter hätten 10.000 gezahlt, aufgebracht von ihren eigenen
+Triebenfeld an den König und berichtete, die Pächter hätten 10.000 gezahlt, aufgebracht von ihren eigenen
 Unterpächtern, seither weder Zins noch Steuern, und Teile des Guts verkauft. Die Regierung in
 Kalisz habe die Sequestration zweimal abgelehnt; er bat den König, sie anzuordnen
 ([Bittschrift]({{ '/documents/ihagrrep7cnr3705/1/' | relative_url }})). Eine Antwort enthält
@@ -291,7 +291,7 @@ Dann erledigte er die Geschäfte des Briefs.
 ## IV. Das Majorat von 1805
 
 In seinem Testament vom 7. Oktober 1805 stiftete Hohenlohe-Ingelfingen über seine wichtigsten
-Besitzungen ein Familienmajorat: sie sollten ungeteilt an einen Erben übergehen und durften
+Besitzungen ein Familienmajorat. Sie sollten ungeteilt an einen Erben übergehen und durften
 weder verkauft noch geteilt werden. Der König bestätigte die Stiftung durch eine Urkunde vom
 19. Dezember 1805 ([Urkunde]({{ '/documents/oe1u199/1/' | relative_url }})). Das Majorat
 umfasste seine Häuser in Wrocław und den Park in Szczytniki, das Gut Bytków, die Herrschaft
@@ -323,20 +323,20 @@ Tochter Michalina Dąbska folgte ihr nach Dresden. Am 20. und 21. Juli bat sie
 [den Kaiser]({{ '/documents/agad11740273/3/' | relative_url }}) um die Güter ihres Vaters und berief
 sich auf ein Dekret Napoleons, das Józef Wybicki, einem Mitglied der Kommission, seine
 konfiszierten Güter zurückgegeben hatte. Am 21. Juli 1807
-[dehnte die Kommission dieses Dekret auf sie aus]({{ '/documents/agad1174016/2/' | relative_url }}): Die
+[dehnte die Kommission dieses Dekret auf sie aus]({{ '/documents/agad1174016/2/' | relative_url }}). Die
 Güter sollten an ihre wahren Eigentümer zurückfallen. Am 5. Oktober 1807 meldete der Gutsbeamte Hawich aus Pyzdry, die
 Trąbczyner Güter seien
 [von einem Appellationsrichter aus Kalisz übernommen]({{ '/documents/oe1bu9454/28/' | relative_url }})
 und den Erben des früheren Besitzers übergeben worden; zwei Wochen später schrieb Triebenfeld,
 mit Kamionna sei
 [ebenso verfahren worden]({{ '/documents/oe1bu9454/27/' | relative_url }}). Triebenfelds
-Bittschrift vom März 1815 gibt den Ablauf an: vierzehn Wochen nach dem Frieden nahm eine
+Bittschrift vom März 1815 gibt den Ablauf an. Vierzehn Wochen nach dem Frieden nahm eine
 polnische Verwaltungskommission ohne jedes gerichtliche Urteil alle Güter in Besitz und gab
 sie Prusimskis Tochter
 ([Bittschrift]({{ '/documents/iiihamdaiiinr12765/2/' | relative_url }});
 [Brief 265b]({{ '/documents/oe1bu9454/265b/' | relative_url }})).
 
-Die Klägerin war Michalina Prusimska, die in den Briefen unter mehreren Namen erscheint:
+Die Klägerin war Michalina Prusimska, die in den Briefen unter mehreren Namen erscheint, nämlich
 Prusimska, dann Dąbska, und nach einer zweiten Ehe um 1814 Miączyńska, in den Briefen auch
 Moscinska und Moszynska geschrieben. 1810 lehnte der König von Sachsen als Herzog von Warschau
 [eine Bittschrift von ihr]({{ '/documents/oe1bu9454/198/' | relative_url }}) wegen Trąbczyn
@@ -350,7 +350,7 @@ Schulden sind der Gegenstand der [nächsten Epoche]({{ '/de/epochen/restitution/
 
 Die Verträge fügen eine Einzelheit hinzu. Am 28. Januar 1808, drei Monate nach der
 Besitznahme, stellte das Gericht der Güter den Siedlern noch ihre Papiere aus. Zwei
-Erbpachtverträge tragen Ausfertigungen von diesem Tag: eine
+Erbpachtverträge tragen Ausfertigungen von diesem Tag, nämlich eine
 [in Alexandrien]({{ '/documents/oe1bu14526/6/' | relative_url }}) unter dem Siegel des
 „Hohenlohesches Patrimonial Gericht amt Zagorow“, die andere
 [in Pyzdry]({{ '/documents/oe1bu14526/7/' | relative_url }}) auf Polnisch, als *Sąd
@@ -374,7 +374,7 @@ Wert von 800 Reichstalern, und hatte die Exekutoren im Haus.
 {: .pull}
 
 Am 7. März 1809 stellte er in Konotop (Kontop) dem Gutsbeamten Hawich dreizehn Vollmachten
-aus, um im Herzogtum Warschau zu handeln: auf die Entfernung Michalina Dąbskas aus Trąbczyn zu
+aus, um im Herzogtum Warschau zu handeln, nämlich auf die Entfernung Michalina Dąbskas aus Trąbczyn zu
 klagen; die gerichtliche Verwaltung aufheben zu lassen, die wegen unbezahlter Zinsen über die
 übrigen Güter verhängt war, da der König von Sachsen den Schuldnern drei Jahre Aufschub gewährt
 hatte; Honrichs abzusetzen, der sich zu ihrem Verwalter hatte bestellen lassen und ohne Befugnis
@@ -389,7 +389,7 @@ Departement, erklärte sich für nicht befugt, die Anordnung der Kommission aufz
 
 Im Januar 1811 führte Triebenfeld nach eigener Zählung
 [einunddreißig Prozesse zugleich]({{ '/documents/oe1bu9454/212/' | relative_url }}) und brachte
-fast nichts von dem ein, was man Hohenlohe-Ingelfingen schuldete: Die Kolonisten zahlten
+fast nichts von dem ein, was man Hohenlohe-Ingelfingen schuldete. Die Kolonisten zahlten
 keinen Jahreszins, die Pächter von Oleśnica, Kopojno und Drzewce keine Pacht, während Steuern
 und Zinsen auf die Schulden der Güter weiter fällig wurden. Er schrieb diesen Brief aus einer Bauernhütte in Świątniki, während er sich
 von einer schweren Krankheit erholte.
@@ -399,14 +399,14 @@ Jahreszins nicht zahlen. Die Getreidepreise waren gefallen, und Triebenfelds Bea
 rieten, einen Teil der Rückstände zu erlassen. 1811 schlug Triebenfeld vor, ein Drittel der
 Jahreszinsen [als fürstliche Gnade zu erlassen]({{ '/documents/oe1bu9454/215/' | relative_url }}), weil sonst,
 wie er schrieb, „die Leute aus halsstarrigkeit gar nichts geben“. Im selben Jahr, als er abwog, ob
-Hohenlohe-Ingelfingen die Güter überhaupt behalten solle, schlug er das Gegenteil vor: die
+Hohenlohe-Ingelfingen die Güter überhaupt behalten solle, schlug er das Gegenteil vor, nämlich die
 Hauländer oder Kolonisten
 [„gröstentheils durch gericht\[l.\] Erkenntniße“]({{ '/documents/oe1bu9454/216/' | relative_url }})
 vertreiben zu lassen und das Land wieder zu Vorwerken zu machen.
 
 Die säumigen Siedler hatten in ihren Verträgen auf jeden Nachlass verzichtet. Die Verträge
 nennen sie mit Namen. Der [Vertrag über Althütte]({{ '/documents/oe1bu14526/17/' | relative_url }})
-führt sechs auf, mit den Dörfern, aus denen sie kamen: Martin Giering aus Racotten, Wilhelm
+führt sechs auf, mit den Dörfern, aus denen sie kamen, nämlich Martin Giering aus Racotten, Wilhelm
 Daniel Schulz aus Krolikower Holländ, Gottfried und Michael Dumel aus Razoten, Gottfried Damt
 und Christoph Schoenfisch aus Trąbczyner Holländ. Unterzeichnet ist er mit Handzeichen.
 
@@ -420,7 +420,7 @@ Wiener Kongress.
 
 Er [kam im Oktober 1814 an]({{ '/documents/oe1bu9454/242/' | relative_url }}), nach drei Tagen
 Reise, und fand die Preise weit über seinen Mitteln. Ein Brief
-[führt seine Ausgaben einzeln auf]({{ '/documents/oe1bu9454/243/' | relative_url }}): das
+[führt seine Ausgaben einzeln auf]({{ '/documents/oe1bu9454/243/' | relative_url }}), nämlich das
 Zimmer, den Kaffee, das eine Glas Wein, das er des Anstands wegen trank, den Diener und den
 Wagen, um eine Bitte um weitere 300 Reichstaler in Gold zu begründen. Als Adresse nennt er die
 Goldene Ente in der Schulerstraße.
@@ -456,8 +456,8 @@ Nachrichten, er stehe
 [fast am Rhein mit 200.000 Mann]({{ '/documents/oe1bu9454/286/' | relative_url }}).
 
 In Berlin forderte Hardenberg einen Bericht von Zerboni di Sposetti an, dem obersten
-preußischen Beamten in Poznań. Er kam am 2. November 1815 und fiel gegen die Forderung aus:
-er verwarf die für Hohenlohe-Ingelfingen vorgelegten Berechnungen, erklärte, dieser habe
+preußischen Beamten in Poznań. Er kam am 2. November 1815 und fiel gegen die Forderung aus.
+Er verwarf die für Hohenlohe-Ingelfingen vorgelegten Berechnungen, erklärte, dieser habe
 Trąbczyn verkommen lassen und mit Schulden belastet, und schloss, Preußen könne nur die
 russische Regierung um eine Entscheidung bitten
 ([Bericht]({{ '/documents/iiihamdaiiinr12765/10/' | relative_url }})). Im April 1816 wies das
@@ -520,7 +520,7 @@ preußische Ministerium unternahm nichts weiter und gab die Sache an den Ministe
 
 Die Schulden, die Hohenlohe-Ingelfingen auf Trąbczyn hatte eintragen lassen, überdauerten ihn.
 Im Januar 1819 verlangte Prusimskis Tochter, inzwischen Gräfin Miączyńska, über den russischen
-Gesandten von Preußen, sie zu tilgen: nach ihrer Rechnung 156.000 Taler auf Trąbczyn und
+Gesandten von Preußen, sie zu tilgen, nach ihrer Rechnung 156.000 Taler auf Trąbczyn und
 Szetlewek ([Bericht]({{ '/documents/iiihamdaiiinr12366/1/' | relative_url }})). Das preußische Ministerium lehnte
 im Mai ab ([Antwortentwurf]({{ '/documents/iiihamdaiiinr12366/2/' | relative_url }})). Die polnischen Gerichte
 nahmen danach an, die Rückgabe der Güter 1807 habe die in der Zwischenzeit darauf aufgenommenen
@@ -547,7 +547,7 @@ Hinter dem Zweifel des Ministeriums an der Zuständigkeit der Gerichte stand ein
 Schritt. Am 4. Oktober 1829 ermächtigte der Verwaltungsrat, den Antrag Lubeckis annehmend, die
 Finanz- und Schatzkommission, in der Sache Weigels wegen der Unzuständigkeit der Gerichte einen
 Kompetenzkonflikt zu erheben, und im Juli 1830 legte die Kommission dem Staatsrat ihren Bericht
-vor. Die Instruktionskommission des Staatsrats antwortete darauf erst am 28. Oktober 1834: ein
+vor. Die Instruktionskommission des Staatsrats antwortete darauf erst am 28. Oktober 1834. Ein
 Kompetenzkonflikt habe nicht bestanden und bestehe nicht, denn die Zuständigkeit der Gerichte
 folge aus der Natur des Streitgegenstandes, einer Hypothekforderung, und keine der vier
 Bedingungen, die die Organisation des Staatsrats an einen solchen Konflikt setzt, sei erfüllt;
@@ -565,8 +565,8 @@ Miączyński. Er antwortete im Oktober 1860 mit einer Widerklage gegen 97 von ih
 Kolonien des Gutes. Ein Vertrag vom 18. Mai 1805 zwischen Hohenlohe-Ingelfingen und vierzehn
 Kolonisten hatte ihnen Wald und Bruch verkauft und ihnen freie Weide und das Holzsammeln in
 einem Teil seines Waldes gegeben. Miączyński verlangte vom Zivilgericht in Kalisch die
-Feststellung, dass dieser Vertrag ihn nicht binde, nach dem Grundsatz von 1826: Was
-Hohenlohe-Ingelfingen eingegangen war, sei mit seinem Titel gefallen, als das Gut 1807
+Feststellung, dass dieser Vertrag ihn nicht binde, nach dem Grundsatz von 1826, wonach das, was
+Hohenlohe-Ingelfingen eingegangen war, mit seinem Titel gefallen sei, als das Gut 1807
 zurückgegeben wurde
 ([Vorladung]({{ '/documents/app539680783/1/' | relative_url }})). Wie das Gericht entschied,
 ist nicht überliefert.

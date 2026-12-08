@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Trąbczyn in the Middle Ages
-standfirst: How Trąbczyn and its neighbours entered the written record — the gifts, tithes and exchanges by which the abbey of Ląd took hold of the country around it, and the knights who held Trąbczyn itself.
+standfirst: How Trąbczyn and its neighbours entered the written record, through the gifts, tithes and exchanges by which the abbey of Ląd took hold of the country around it, and the knights who held Trąbczyn itself.
 permalink: /eras/medieval/
 lang: en
 alt_url: /de/epochen/medieval/
@@ -17,26 +17,26 @@ Gniezno gives the same abbey the tithes, the tenth of the harvest owed to the ch
 Trąbczyn, Szetlew, Łukom and Wrąbczyn, "whether the villages are divided or moved or
 called by another name"
 ([the tithes]({{ '/documents/kdw/2/' | relative_url }})). The clause was written for the
-future, and it worked: a century and a half later the Archbishop's successor is still
+future, and it worked. A century and a half later the Archbishop's successor is still
 adjudging Trąbczyn's sheaf tithe to the abbey, against the protests of Trąbczyn's own
 parish priest ([the judgment of 1399]({{ '/documents/kdw/13/' | relative_url }})).
 
-Trąbczyn itself was the duke's to give, and he had given it twice before it stuck: first
+Trąbczyn itself was the duke's to give, and he had given it twice before it stuck, first
 to Count Janko, then to a priest Mikołaj, both dead without heirs. In 1276 Duke Bolesław
 gives it to Count Mikołaj, his treasurer at Ląd, and his heirs, free of the ducal dues
-([the gift]({{ '/documents/kdw/5/' | relative_url }})) — the first owners of Trąbczyn
+([the gift]({{ '/documents/kdw/5/' | relative_url }})). They were the first owners of Trąbczyn
 whose family can be followed. Their heirs appear in the lawsuits of the next two
-centuries, and not always successfully: in 1346 the land judge at Pyzdry adjudges
+centuries, and not always successfully. In 1346 the land judge at Pyzdry adjudges
 Stropiszyn and Pępocin to the archbishopric of Gniezno against the brothers Jan and Przedpełk,
 heirs of Trąbczyn, and forbids them ever to raise the claim again
 ([the judgments]({{ '/documents/kdw/9/' | relative_url }})).
 
 The abbey's own share of the country grew by purchase and exchange, and in 1407 it bore
-its most lasting fruit: King Władysław allows the abbey to found a town at its village of
+its most lasting fruit. King Władysław allows the abbey to found a town at its village of
 Zagórów under the law of Magdeburg, the German town law that gave the townspeople their own
 court and council, with a weekly market on Wednesdays
-([the town privilege]({{ '/documents/kdw/14/' | relative_url }})). The town of Zagórów —
-not Trąbczyn — is what the abbey's lordship left on the map.
+([the town privilege]({{ '/documents/kdw/14/' | relative_url }})). The town of Zagórów,
+not Trąbczyn, is what the abbey's lordship left on the map.
 
 The charters are known from their printed edition, the Kodeks Dyplomatyczny Wielkopolski.
 After the 1430s nothing is known of Trąbczyn until 1589, when its owners were at law with

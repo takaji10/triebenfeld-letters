@@ -16,7 +16,7 @@ era: hohenlohe
 In 1796 the King of Prussia gave the confiscated estates of Trąbczyn to one of his generals,
 Prince Friedrich Ludwig of Hohenlohe-Ingelfingen. The Prince was deep in debt, and for
 eleven years he and his agent, Peter Friedrich von Triebenfeld, tried to turn the land into
-money: they sold parts of it, let the rest to settlers, and borrowed on all of it. In 1807,
+money. They sold parts of it, let the rest to settlers, and borrowed on all of it. In 1807,
 after Napoleon had driven Prussia out, the estates went back to the daughter of their
 Polish owner, and the Prince spent the rest of his life trying to recover them or to be
 compensated. Triebenfeld told the Prince of all this in his letters, from 1798 to 1816;
@@ -32,7 +32,7 @@ share of the partitions of Poland. They lay around Konin, east of Poznań, with 
 parts further west. He never lived on them, and he was in debt throughout.
 
 **Johann Wilhelm Glenck**, his building and economy councillor at Wrocław, saw to the
-estates first: he had the Prince registered as their owner and made some of the earliest
+estates first. He had the Prince registered as their owner and made some of the earliest
 sales.
 
 **Peter Friedrich von Triebenfeld**, a Prussian Councillor of War and Forests (*Kriegs- und
@@ -76,7 +76,7 @@ officers. The King approved on 23 July, and Hohenlohe-Ingelfingen's deed of gift
 9 August 1796 ([the grant]({{ '/documents/ihagrrep7cnr3570/1/' | relative_url }})). Six
 other officers were granted estates at the same time, among them Blücher.
 
-Hohenlohe-Ingelfingen received what had been Prusimski's: the town of Kamionna and the
+Hohenlohe-Ingelfingen received what had been Prusimski's, namely the town of Kamionna and the
 market town of Kolno in the district of Poznań, the villages of Trąbczyn, Szetlewek,
 Nowawies, Łazy, Old and New Laski and Osiny with the Trąbczyn Hauland near Konin, and Brzyce
 in Kuyavia, the region around Włocławek. Hoym put their yearly income at 4,000 Thaler
@@ -91,7 +91,7 @@ pay the crown a fixed sum each year and to keep the clergy who had held the chur
 
 Putting him in possession was slow. In October 1797 the King ordered the war and domains
 chambers at Poznań and Petrikau, which administered the crown's property in the province,
-to finish the business: the handover had been a mere formality, and those who held parts
+to finish the business. The handover had been a mere formality, and those who held parts
 of the estates on pledge or lease had stayed where they were
 ([the King's order]({{ '/documents/oe1bu14525/40/' | relative_url }})). Registering the
 Prince as owner took years. The government at Kalisz wanted a certified copy of the judgment
@@ -104,7 +104,7 @@ The Prince's first plan was to be rid of the estates. They were scattered, burde
 debts and hard to manage from Silesia, and he wanted to exchange them with the crown for two
 compact Prussian royal estates, Krotoszyn and Polajewo, and so clear his debts.
 
-Triebenfeld spent the autumn of 1798 in Berlin calling on everyone who could help:
+Triebenfeld spent the autumn of 1798 in Berlin calling on everyone who could help, namely
 [Cabinet Councillor Beyme]({{ '/documents/oe1bu9454/77/' | relative_url }}), the finance
 minister [Struensee]({{ '/documents/oe1bu9454/79/' | relative_url }}), Count Hoym, and
 Colonel von Köckritz, the King's adjutant-general, who became the Prince's most useful
@@ -154,7 +154,7 @@ settlement tried ([1]({{ '/documents/ihagrrep7cnr3709/1/' | relative_url }}),
 [2]({{ '/documents/ihagrrep7cnr3709/2/' | relative_url }})). In November the Prince asked
 the Grand Chancellor, the head of the Prussian judiciary, for other judges, since the
 councillors at Poznań also sat on the board that supervised guardianships, which conducted
-the orphan's suit. The order giving the case to the Government at Warsaw came too late:
+the orphan's suit. The order giving the case to the Government at Warsaw came too late.
 Poznań had given judgment on 9 December 1800
 ([7]({{ '/documents/ihagrrep7cnr3709/7/' | relative_url }})); how it decided is not known.
 In January 1802 Michalina petitioned the King from Dresden to hasten the appeal
@@ -225,7 +225,7 @@ make him pay.
 
 Not every lease paid. The estate of Oleśnica had been let to three townsmen, Giese, Bagans
 and Gietzinger, for 20,000 Reichsthaler entry money. In September 1805 Triebenfeld
-petitioned the King: the lessees had paid 10,000, raised from their own sub-lessees, and
+petitioned the King, reporting that the lessees had paid 10,000, raised from their own sub-lessees, and
 since then neither rent nor taxes, and had sold off parts of the estate. The government at
 Kalisz had twice refused to have the court take over the estate's management, and he asked
 the King to order it ([the petition]({{ '/documents/ihagrrep7cnr3705/1/' | relative_url }}));
@@ -266,7 +266,7 @@ The rest of the letter is business.
 ## IV. The entail of 1805
 
 In his will of 7 October 1805 Hohenlohe-Ingelfingen placed his principal properties under
-entail: they were to pass undivided to one heir and could not be sold or divided. The King
+entail. They were to pass undivided to one heir and could not be sold or divided. The King
 confirmed it on 19 December 1805
 ([the confirmation]({{ '/documents/oe1u199/1/' | relative_url }})). The entail covered his houses at
 Wrocław and the park at Szczytniki, the estate of Bytków, the lordship of Koszęcin, and the
@@ -280,7 +280,7 @@ In October 1806 Prussia was defeated at Jena and Auerstedt. Hohenlohe-Ingelfinge
 at Jena and surrendered at Prenzlau at the end of the month, and held no further command.
 
 Triebenfeld never names the battle. At the end of October 1806 he wrote from Wrocław
-[in relief]({{ '/documents/oe1bu9454/26/' | relative_url }}): he had learned through a
+[in relief]({{ '/documents/oe1bu9454/26/' | relative_url }}) that he had learned through a
 secretary that the Prince was alive, after rumours, presumably of Jena and Prenzlau, had made
 things sound worse.
 
@@ -296,7 +296,7 @@ Michalina Dąbska, followed it to Dresden, where Napoleon was then dictating the
 [the Emperor]({{ '/documents/agad11740273/3/' | relative_url }}) for her father's estates, pointing to
 a decree of Napoleon that had given Józef Wybicki, a member of the commission, his confiscated
 estates back. On 21 July 1807 the commission
-[extended that decree to her]({{ '/documents/agad1174016/2/' | relative_url }}): the estates were to return
+[extended that decree to her]({{ '/documents/agad1174016/2/' | relative_url }}). The estates were to return
 to their true owners. On 5 October 1807 Hawich, an official of the Prince's estates, reported from Pyzdry that
 the Trąbczyn estates had been
 [taken over by an appellate judge from Kalisz]({{ '/documents/oe1bu9454/28/' | relative_url }})
@@ -307,7 +307,7 @@ and gave them to Prusimski's daughter
 ([his petition of 1815]({{ '/documents/iiihamdaiiinr12765/2/' | relative_url }});
 [a letter]({{ '/documents/oe1bu9454/265b/' | relative_url }})).
 
-Michalina Prusimska went by several surnames: Prusimska, then Dąbska, and after her second
+Michalina Prusimska went by several surnames, namely Prusimska, then Dąbska, and after her second
 marriage Miączyńska, which Triebenfeld also wrote Moscinska and Moszynska. In 1810 the King of Saxony, as Duke of Warsaw,
 [refused a petition of hers]({{ '/documents/oe1bu9454/198/' | relative_url }}) concerning
 Trąbczyn. In August 1811 von Sanitz, another of the officers granted estates in 1796, wrote
@@ -315,11 +315,11 @@ that he had heard from the Saxon court that Polish commissioners, on her petitio
 [ordered the estates returned to her]({{ '/documents/oe1bu9454/217/' | relative_url }}). Triebenfeld's
 objection was always that she had taken possession
 ["without any decrees or judgments whatever"]({{ '/documents/oe1bu9454/215/' | relative_url }}).
-Her own tenure of the estates, and the thirty years' dispute over the debts left on them, are
-the next era: [The Miączyńska restitution]({{ '/eras/restitution/' | relative_url }}).
+Her own tenure of the estates, and the thirty years' dispute over the debts left on them, belong to
+the next era, [The Miączyńska restitution]({{ '/eras/restitution/' | relative_url }}).
 
 Even so, on 28 January 1808, three months after the estates were taken, the Prince's estate
-court was still issuing settlers their papers:
+court was still issuing settlers their papers;
 [at Alexandrien]({{ '/documents/oe1bu14526/6/' | relative_url }}) under the seal of the
 "Hohenlohesches Patrimonial Gericht amt Zagorow", and
 [at Pyzdry]({{ '/documents/oe1bu14526/7/' | relative_url }}) in Polish, as *Sąd Patrimonialny
@@ -342,7 +342,7 @@ worth 800 Reichsthaler, and had bailiffs in his house.
 {: .pull}
 
 On 7 March 1809, at Konotop, he gave Hawich thirteen powers of attorney to act for the
-Prince in the Duchy of Warsaw: to sue to have Michalina Dąbska removed from Trąbczyn; to have
+Prince in the Duchy of Warsaw, namely to sue to have Michalina Dąbska removed from Trąbczyn; to have
 the court's management of the estates left to the Prince, imposed for unpaid interest,
 lifted, the King of
 Saxony having granted debtors three years' grace; to remove Honrichs, an estate official who had had himself
@@ -358,7 +358,7 @@ for the department, declared that it had no authority to set aside the commissio
 
 By January 1811 Triebenfeld was, on his own count,
 [conducting thirty-one lawsuits at once]({{ '/documents/oe1bu9454/212/' | relative_url }}) and
-recovering almost nothing of what was owed to Hohenlohe-Ingelfingen: the colonists paid none
+recovering almost nothing of what was owed to Hohenlohe-Ingelfingen, because the colonists paid none
 of their yearly rent, and the tenants of Oleśnica, Kopojno and Drzewce none of their lease
 money, while taxes and interest on the estates' debts still fell due. He wrote from a peasant's
 house at Świątniki, where he was recovering from a serious illness.
@@ -370,12 +370,12 @@ that a third of the year's rent be
 [remitted as an act of princely grace]({{ '/documents/oe1bu9454/215/' | relative_url }}),
 because otherwise, he wrote, "the people out of obstinacy give nothing at all". In the same
 year, weighing whether Hohenlohe-Ingelfingen should keep the estates at all, he proposed the
-opposite: to have most of the colonists
+opposite, to have most of the colonists
 [removed by court judgments]({{ '/documents/oe1bu9454/216/' | relative_url }})
 and the land turned back into demesne farms.
 
 The settlers in arrears had signed away any claim to relief in their contracts. Six of them
-had taken the farm of Althütte: Martin Giering from Racotten, Wilhelm Daniel Schulz from
+had taken the farm of Althütte, namely Martin Giering from Racotten, Wilhelm Daniel Schulz from
 Krolikower Holländ, Gottfried and Michael Dumel from Razoten, Gottfried Damt, and Christoph
 Schoenfisch from Trąbczyner Holländ, none of whom could write their names
 ([their contract]({{ '/documents/oe1bu14526/17/' | relative_url }})).
@@ -391,7 +391,7 @@ Congress of Vienna.
 He [reached Vienna in October 1814]({{ '/documents/oe1bu9454/242/' | relative_url }}), after
 three days on the road, lodged at the Golden Duck in the Schulerstraße, and found prices far
 beyond his means. Asking the Prince for another 300 Reichsthaler in gold, he
-[listed his expenses]({{ '/documents/oe1bu9454/243/' | relative_url }}) line by line: the
+[listed his expenses]({{ '/documents/oe1bu9454/243/' | relative_url }}) line by line, namely the
 room, the coffee, the one glass of wine he took for the sake of appearances, the servant and
 the carriage.
 
@@ -424,7 +424,7 @@ that Napoleon stood
 [almost at the Rhine with 200,000 men]({{ '/documents/oe1bu9454/286/' | relative_url }}).
 
 In Berlin, Hardenberg asked Zerboni di Sposetti, the senior Prussian official at Poznań, for
-a report. Zerboni went against the claim on 2 November 1815: the Prince's figures were wrong, he
+a report. Zerboni went against the claim on 2 November 1815. The Prince's figures were wrong, he
 had let Trąbczyn decline and loaded it with debt, and Prussia could do no more than ask the
 Russian government to decide
 ([his report]({{ '/documents/iiihamdaiiinr12765/10/' | relative_url }})). In April 1816 the
@@ -487,7 +487,7 @@ in 1819 to pay them off, 156,000 Reichsthaler by her count, and was refused
 ([her claim]({{ '/documents/iiihamdaiiinr12366/1/' | relative_url }}),
 [the refusal]({{ '/documents/iiihamdaiiinr12366/2/' | relative_url }})). The Polish courts then
 held that the return of the estates in 1807 had cancelled the debts raised on them in the
-years between: the mortgage of Weigel, a merchant at Wrocław, was struck out in 1819 and
+years between; the mortgage of Weigel, a merchant at Wrocław, was struck out in 1819 and
 finally in 1826, and those of the Lichnowski brothers and of Grotowski's widow in 1827
 ([the judgment of 1827]({{ '/documents/iiihamdaiiinr12366/5/' | relative_url }})). Prussia
 protested on Weigel's behalf for years, in St Petersburg and at Warsaw, and the Kingdom's
@@ -501,7 +501,7 @@ of Trąbczyn sued its owner, Count Włodzimierz Miączyński, over their rights 
 October 1860 he answered with a counterclaim against 97 of them, asking the Civil Tribunal at
 Kalisz to hold that the contract Hohenlohe-Ingelfingen had made with fourteen colonists on 18
 May 1805, which had sold them forest and marsh and given them free pasture and wood in his
-forest, did not bind him: what the Prince had undertaken had fallen with his title in 1807
+forest, did not bind him, because what the Prince had undertaken had fallen with his title in 1807
 ([the summons]({{ '/documents/app539680783/1/' | relative_url }})). How the court decided is
 not known.
 
@@ -534,7 +534,7 @@ In the order of the story:
 3. [Triebenfeld in Berlin, 1798]({{ '/documents/oe1bu9454/77/' | relative_url }}), the plan to exchange the estates
 4. [The King's refusal of the exchange]({{ '/documents/oe1bu9454/85/' | relative_url }}), December 1798
 5. [The agreement of April 1805]({{ '/documents/oe1bu14526/15/' | relative_url }}), 270 *Hufen* let to settlers
-6. [The refusal of May 1805]({{ '/documents/oe1bu14526/23/' | relative_url }}): the authorities refuse the lease of Pszczew to its own people
+6. [The refusal of May 1805]({{ '/documents/oe1bu14526/23/' | relative_url }}), the authorities refuse the lease of Pszczew to its own people
 7. [Christoph Erbet's lease]({{ '/documents/app5371057/1/' | relative_url }}), one settler's holding
 8. [The Oleśnica petition]({{ '/documents/ihagrrep7cnr3705/1/' | relative_url }}), a lease that did not pay
 9. [The entail of 1805]({{ '/documents/oe1u199/1/' | relative_url }})

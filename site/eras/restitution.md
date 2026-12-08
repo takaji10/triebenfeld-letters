@@ -15,7 +15,7 @@ Friedrich Ludwig of Hohenlohe-Ingelfingen, who borrowed heavily against it. When
 drove Prussia out, the estates came back to Prusimski's daughter without a court's judgment.
 In July 1807 the Governing Commission, the provisional Polish government of the new Duchy
 of Warsaw, extended to Michalina Dąbska, born Prusimska, the decree by which Napoleon had
-returned Józef Wybicki's confiscated estates to him: the estates were to return to their
+returned Józef Wybicki's confiscated estates to him. The estates were to return to their
 true owners
 ([the resolution]({{ '/documents/agad1174016/2/' | relative_url }})). The resolution named no estate and said nothing of the
 Prince's debts. In October a judge took Trąbczyn from the Prince's officials; he never got
@@ -37,7 +37,7 @@ interest on a mortgage of 30,000 Reichsthaler, and the Tribunal of Kalisz had st
 mortgage from the register instead. The Court of Appeal at Poznań set that judgment aside in
 1820, but in 1821 the Tsar ordered that the courts be left to decide, and in July 1826 the
 Supreme Tribunal at Warsaw struck the mortgage out for good, on grounds that outlived the
-case: the return of the estates was to restore the owner to the fullness of her rights, not
+case, namely that the return of the estates was to restore the owner to the fullness of her rights, not
 burden her with debts she had never contracted
 ([the report]({{ '/documents/agad118501169/1/' | relative_url }})).
 
@@ -55,7 +55,7 @@ November 1830 against Russian rule interrupted everything; in March 1832 the val
 Trąbczyn was ordered again, and the president of the Bank of Poland was charged with settling
 the claim
 ([the order]({{ '/documents/iiihamdaiiinr12367/8/' | relative_url }})). Only in October 1834
-did the Council's reporting committee answer: the courts had been entitled to judge, what
+did the Council's reporting committee answer. The courts had been entitled to judge, what
 the finance commission wanted was a further appeal, and the Council of State was no court of
 appeal; the demand should be rejected
 ([the report]({{ '/documents/agad118501169/1/' | relative_url }})). Whether Weigel was ever

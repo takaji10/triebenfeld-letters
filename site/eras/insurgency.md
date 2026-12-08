@@ -12,11 +12,10 @@ era: insurgency
 In 1793 Russia and Prussia took a second share of Poland's lands; Prussia made the country
 around Konin, with Trąbczyn and Zagórów, part of its new province of
 [South Prussia]({{ '/glossary/#south-prussia' | relative_url }}). In 1794 the Poles rose against Russia and
-Prussia under Tadeusz Kościuszko, and Antoni Prusimski —
-[starost]({{ '/glossary/#starost' | relative_url }}) of Niszczewice, owner of Trąbczyn, Kamionna and Kolno —
+Prussia under Tadeusz Kościuszko, and Antoni Prusimski,
+[starost]({{ '/glossary/#starost' | relative_url }}) of Niszczewice, owner of Trąbczyn, Kamionna and Kolno,
 joined them. The rising failed, and in 1795 Russia, Prussia and Austria divided what was
-left of Poland. The Prussian crown confiscated the estates of those who had taken part:
-the Prussian authorities named Prusimski as one of the rising's leaders, and he fled
+left of Poland. The Prussian crown confiscated the estates of those who had taken part. The Prussian authorities named Prusimski as one of the rising's leaders, and he fled
 ([the mortgage certificate]({{ '/documents/oe1bu14525/12/' | relative_url }})). In 1796
 the King of Prussia gave Trąbczyn, Kamionna and Kolno to one of his generals, Prince
 Friedrich Ludwig of Hohenlohe-Ingelfingen.
@@ -31,7 +30,7 @@ authorities, who had summoned him to justify his leaving the country.
 He was still abroad, and alive, in 1803. On 27 January of that year he and Xaver Jezierski,
 a canon of Włocławek who was said to have worked with him in the rising in Kuyavia, the
 region around Włocławek, petitioned the King from Dresden to be allowed home. Two
-ministers, the Grand Chancellor Goldbeck and Count Haugwitz, reported on the case: the
+ministers, the Grand Chancellor Goldbeck and Count Haugwitz, reported on the case. The
 rising in Kuyavia was said to have been agreed at his Smiłowice estates in August 1794,
 an accusation never closely examined; his wife had died in Italy; his Trąbczyn estates had
 gone to Hohenlohe-Ingelfingen, his Pawłów estates to General von Sanitz and his Smiłowice

@@ -12,7 +12,7 @@ era: restitution
 Die Güter kamen ohne Urteil an ihre rechtmäßige Besitzerin zurück. Im Juli 1807 dehnte
 die Regierungskommission des neuen Herzogtums Warschau auf Michalina Dąbska, geborene
 Prusimska, das Dekret aus, mit dem Napoleon Józef Wybicki seine eingezogenen Güter
-zurückgegeben hatte: die Güter sollten an ihre wahren Eigentümer zurückfallen — ein
+zurückgegeben hatte. Die Güter sollten an ihre wahren Eigentümer zurückfallen — ein
 Beschluss, der kein Gut nannte und kein Wort über die Schulden sagte, die
 Hohenlohe-Ingelfingen auf sie hatte eintragen lassen. Im Oktober nahm ein Richter
 Trąbczyn den Beamten des Fürsten ab; er erhielt es nie zurück.
@@ -20,7 +20,7 @@ Trąbczyn den Beamten des Fürsten ab; er erhielt es nie zurück.
 Was mit dem Land kam, war das Papier. Die Hypotheken, die der Fürst auf die Güter
 aufgenommen hatte — nach Michalinas Rechnung 156.000 Reichsthaler —, standen noch in den
 Registern, und die Männer, die sie hielten, wollten bezahlt werden. Ihre Antwort, und die
-ihrer Familie dreißig Jahre lang, war die Lehre, die zur Doktrin der Epoche wurde:
+ihrer Familie dreißig Jahre lang, war die Lehre, die zur Doktrin der Epoche wurde.
 Konfiskation und Schenkung dauerten nur, solange die Ordnung dauerte, die sie
 hervorbrachte, also fielen die Schulden des Zwischenbesitzers mit seinem Titel, wenn die
 Güter zurückgegeben wurden.
@@ -35,7 +35,7 @@ gehöre vor die Gerichte, und hob das Urteil des Tribunals in Kalisch gegen sie 
 ([der Bericht, der es verzeichnet]({{ '/documents/agad118501169/1/' | relative_url }}));
 1821 gebot Zar Alexander, den Rechtsweg nicht zu hemmen; und im Juli 1826 bestätigte das
 Oberste Tribunal in Warschau das Löschen der Hypothek des Kaufmanns Weigel aus Breslau
-mit Gründen, die den Fall überdauerten: die Restitution sei dazu bestimmt gewesen, den
+mit Gründen, die den Fall überdauerten, nämlich dass die Restitution dazu bestimmt gewesen sei, den
 Besitzer in die Fülle seiner Rechte zurückzusetzen, nicht ihn mit Schulden zu belasten,
 die er nie geschlossen hatte
 ([das Urteil]({{ '/documents/agad118501169/1/' | relative_url }})).
@@ -55,7 +55,7 @@ wieder angeordnet, und der Präsident der Bank von Polen mit der Regelung der Fo
 beauftragt
 ([der zweite Band der Akte]({{ '/documents/iiihamdaiiinr12367/8/' | relative_url }})). Die
 Instruktionskommission des Staatsrats beantwortete den Kompetenzkonflikt erst im Oktober
-1834: keiner habe bestanden und keiner bestehe, der Rekurs sei in der Sache eine
+1834. Keiner habe bestanden und keiner bestehe, der Rekurs sei in der Sache eine
 Kassationsbeschwerde, als deren Gericht der Staatsrat nach seiner Organisation nicht
 gelte, und das Begehren sei als auf keinem Rechtssatz beruhend abzuweisen
 ([der Bericht]({{ '/documents/agad118501169/1/' | relative_url }})). Die Aufnahmen enden

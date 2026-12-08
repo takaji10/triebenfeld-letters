@@ -5954,6 +5954,15 @@ things learned while measuring it:
   *parsed* value equals the old text, never by matching one quoting style.
   The timeline still has 39 em dashes outside the notes touched (HOUSE_STYLE,
   "Typography"); not part of this sweep.
+- **The era pages** (2026-12-08): a Sonnet sub-agent rewrote them in place,
+  English and German, about 90 colons each and the English em dashes. They
+  were checked by `pipeline/review/prose_keep_check.py`, which compares a
+  file with its committed version and reports any link target, figure, name
+  or quotation that has gone or appeared, and then the whole word diff was
+  read. Use the same two steps for every later part of the sweep. The
+  drafter leans on "namely"/"nämlich"; that is acceptable where the colon
+  introduced a list, and not where a "because" or a full stop says more.
+  A colon before a block quotation or a Markdown list stays.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into

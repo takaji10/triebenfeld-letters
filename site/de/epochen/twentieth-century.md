@@ -19,13 +19,13 @@ ihnen — waren nun Dörfer der Gemeinde Trąbczyn im polnischen Staat.
 
 Was von ihnen in diesem Archiv erhalten ist, ist das Werk eines Besuchers. Albert Breyer,
 ein Historiker der deutschen Siedlungen in Polen aus Königsberg, ging im Juli 1936 nach
-Łazińsk und Emilienheim und schrieb auf, was die Siedler ihm erzählten: von ihrem Land
-und ihren Schulen, wer nach Wolhynien, Russland, Amerika oder Brasilien gegangen war, wie
+Łazińsk und Emilienheim und schrieb auf, was die Siedler ihm erzählten, und zwar von ihrem Land
+und ihren Schulen, davon, wer nach Wolhynien, Russland, Amerika oder Brasilien gegangen war, wie
 sie sprachen und wie sie ihre Gräber bezeichneten
 ([seine Notizbücher]({{ '/sources/app539680669/' | relative_url }})). In einem Notizbuch
 von 1935 und 1936 zählte er die Bauern von Łazińsk — 87 im Jahr 1840, 146 im Jahr 1935
 ([seine Tabelle]({{ '/documents/app539680716/7/' | relative_url }})) — und machte Notizen
-über Orlin und Józefów: ihre Sprache, ihre Häuser und Gebräuche, ihre Armut und ihre
+über Orlin und Józefów, und zwar über ihre Sprache, ihre Häuser und Gebräuche, ihre Armut und ihre
 Verkehr mit den Polen
 ([das Notizbuch]({{ '/sources/app539680716/' | relative_url }})).
 
