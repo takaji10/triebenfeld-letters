@@ -224,8 +224,11 @@ and they are rewritten holding by holding, page by page.
   complete.
 - Phase 4: the moves and the Kościuszko sentence were done with phase 1.
   The bios: the medieval era done 2026-12-08 (headings the names, German
-  following, Gelanski's false match and wrong bio corrected); waiting for
-  the editor's look before the next era. "The edition" removed from readers'
+  following, Gelanski's false match and wrong bio corrected); the
+  Hohenlohe era done 2026-12-08 (243 people; no bio of the era names
+  Hohenlohe or Zelmer; the old bios corrected against the documents where
+  they differed). Waiting for the editor's look before the next era
+  (prusimski-boundary). "The edition" removed from readers'
   pages and checked by verify_site.
 
 ## Order of work

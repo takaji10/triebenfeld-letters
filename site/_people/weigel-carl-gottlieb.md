@@ -1,7 +1,7 @@
 ---
 layout: person
 person: "weigel-carl-gottlieb"
-title: "Carl Gottlieb Weigel"
+title: "Weigel, Carl Gottlieb"
 lang: en
 permalink: "/people/weigel-carl-gottlieb/"
 alt_url: "/de/personen/weigel-carl-gottlieb/"

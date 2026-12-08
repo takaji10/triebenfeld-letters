@@ -6003,6 +6003,32 @@ things learned while measuring it:
   exchange of 1362, and his bio named the wrong document ("the affairs of
   Szetlewek"; it is the Dormowo sale of 1799). A first name alone as a match
   pattern needs a `not_in:` for every other bearer.
+- **The Hohenlohe era's bios** (2026-12-08, 243 people in six batches,
+  `scratch/bios/make_batches.py`, `PROMPT_bios.md`, one Sonnet drafter per
+  batch). What the checking found:
+  - **Two scripts before the reading**: `check_batch.py <new.yml> --diff`
+    (lost figures and names, Hohenlohe, Zelmer, "the edition", dashes,
+    colons) and `verify_new.py <batch>` (every figure and capitalised word a
+    new bio adds, looked for in that person's documents). Then read every
+    bio. `apply_batch.py` writes a checked batch.
+  - **A drafter's flag can be wrong both ways.** One said it had put a
+    lampoon's title in "from memory": the title is in the letter
+    (oe1bu9454-183, "Preußischer Charaktüre"). Another softened "the Prince
+    feared" where the letter says Triebenfeld feared. Grep the text before
+    acting on a flag.
+  - **The drafters correct the old bios against the documents** (Otto's
+    78,000 was the revised valuation, not his own; Radzinski's lease ran
+    1799-1805; Tschachmann was an Amtmann, not a Landrat). Keep those, and
+    keep a well-known fact of the old bio only where the old bio had it.
+  - **Words about the page, not the person**: ", whose dates are given
+    here" stood in five bios. It is gone, and a bio never refers to the card
+    it stands on.
+  - **The family's headings keep their surname** ("Hohenlohe-Ingelfingen,
+    Adolf, Prince of"): a heading is the name. The limit of two mentions is
+    for the prose.
+  - **Windows trap**: `open(p).read()` left unclosed makes the next write to
+    the same file fail with `OSError: [Errno 22] Invalid argument`. Use
+    `with`. `bios_lib.py` does now.
 - **No "the edition" on readers' pages** (Person 5): verify_site now fails on
   "the edition" / "die Edition" unless "of" / "der" follows (a printed
   edition); write "the documents here", "the copy used here".
