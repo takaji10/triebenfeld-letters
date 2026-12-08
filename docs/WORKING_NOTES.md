@@ -5963,6 +5963,20 @@ things learned while measuring it:
   drafter leans on "namely"/"nämlich"; that is acceptable where the colon
   introduced a list, and not where a "because" or a full stop says more.
   A colon before a block quotation or a Markdown list stays.
+- **The summaries** (2026-12-08): 317 summaries, about 470 texts in both
+  languages, in eight batches of forty, each drafted by a Sonnet sub-agent
+  (the shared instructions in `scratch/colon_sweep/PROMPT_summaries.md`, not
+  committed), checked by `pipeline/review/summary_batch_check.py --diff` and
+  read whole, then applied by `set_summaries.py`, which carries a summary
+  into every place it is kept. What the reading caught, and what to watch
+  for next time: a doubled verb ("soll Cabanis soll"); a German subjunctive
+  of report silently turned indicative, so that a claim became a fact;
+  "because" put where the colon only set two statements side by side, which
+  asserts a cause the source does not give; a vague "Er schreibt dazu
+  Folgendes". Tell the drafter to keep the mood and never to add a causal
+  word the old text did not imply.
+- **After `build_site_data.py`, run `search_indexes.py`** before the site
+  build, or verify_site fails on the year range of the search ("None-None").
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into
