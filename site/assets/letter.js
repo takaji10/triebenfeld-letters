@@ -225,7 +225,10 @@
   }
   // ---- the layout editor (docs/ENGLISH_EDITOR_PLAN.md): `?edit` in the address ----
   window.tfShowView = apply;
-  if (/[?&]edit(?:[=&]|$)/.test(location.search) && SELF) {
+  // Edit mode in the footer (editmode.js) opens it too, without ?edit.
+  var editMode = false;
+  try { editMode = localStorage.getItem('tf-edit-mode') === '1'; } catch (e) { editMode = false; }
+  if ((editMode || /[?&]edit(?:[=&]|$)/.test(location.search)) && SELF) {
     var ed = document.createElement('script');
     ed.src = SELF.replace(/letter\.js(\?.*)?$/, 'layout-editor.js');
     document.body.appendChild(ed);

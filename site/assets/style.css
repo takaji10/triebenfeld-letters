@@ -1434,3 +1434,21 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 .refs-more .rm-hide, .refs-more[open] .rm-show { display: none; }
 .refs-more[open] .rm-hide { display: inline; }
 .refs-more[open] > summary { order: 2; }
+/* Edit mode (assets/editmode.js, page-text-editor.js) */
+.site-foot .editmode-toggle {
+  font: inherit; color: inherit; background: none; border: 0; padding: 0;
+  cursor: pointer; text-decoration: underline; text-decoration-color: var(--rule);
+}
+.site-foot .editmode-toggle.is-on { color: var(--accent, #8a3b12); font-weight: 600; }
+.site-foot .editmode-toggle.is-on::after { content: " \2713"; }
+.editmode-bar {
+  position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; gap: .6rem;
+  align-items: center; margin: 0 0 1rem; padding: .5rem .75rem;
+  background: #fff7e0; border: 1px solid #e3c873; border-radius: 4px;
+  font-family: var(--sans); font-size: .85rem;
+}
+.editmode-bar span { flex: 1 1 20rem; }
+.editmode-bar button { font: inherit; padding: .2rem .6rem; cursor: pointer; }
+.editable-text { outline: 1px dashed #d9c27a; outline-offset: 3px; }
+.editable-text:focus { outline: 2px solid #c79a1e; }
+.text-changed { background: #fff3c4; }

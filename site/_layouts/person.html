@@ -43,12 +43,15 @@ heading, the bio and the life-line from the genealogy block itself.
   <nav class="letter-nav person-nav" aria-label="{{ t.nav.people }}"><a class="nav-holding" href="{{ u_people | relative_url }}">&lsaquo; {{ t.nav.people }}</a></nav>
   <h1>{{ p_heading }}</h1>
   {%- if p_life %}<p class="person-life-line">{{ p_life }}</p>{% endif %}
-  {% if p_bio %}<p class="bio">{{ p_bio }}</p>{% endif %}
+  {%- comment -%} data-origin: where the paragraph's text lives, for Edit mode (assets/page-text-editor.js,
+  pipeline/review/import_page_texts.py): file|key|key... {%- endcomment -%}
+  {%- if lang == 'de' %}{% assign bio_key = 'bio_de' %}{% else %}{% assign bio_key = 'bio' %}{% endif %}
+  {% if p_bio %}<p class="bio" data-origin="{% if p %}reference/people_bios.yml|{{ page.person }}|{{ bio_key }}{% else %}reference/genealogy.yml|people|{{ page.person }}|{{ bio_key }}{% endif %}">{{ p_bio }}</p>{% endif %}
   {%- if g.biography and lang != 'de' %}
   <section class="person-life">
     <h2>{{ t.person_life_h2 }}</h2>
     {%- for para in g.biography %}
-    <p>{{ para.text }} <span class="life-src">{% for s in para.sources_en %}<a href="{{ s.url | relative_url }}">{{ s.text }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</span></p>
+    <p data-origin="reference/genealogy.yml|people|{{ page.person }}|biography|{{ forloop.index0 }}|text">{{ para.text }} <span class="life-src">{% for s in para.sources_en %}<a href="{{ s.url | relative_url }}">{{ s.text }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</span></p>
     {%- endfor %}
   </section>
   {%- endif %}

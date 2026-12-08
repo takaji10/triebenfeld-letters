@@ -6042,6 +6042,18 @@ things learned while measuring it:
   - **Windows trap**: `open(p).read()` left unclosed makes the next write to
     the same file fail with `OSError: [Errno 22] Invalid argument`. Use
     `with`. `bios_lib.py` does now.
+- **Edit mode and the page texts** (phase 5, 2026-12-08). When the editor
+  hands over `page_texts_<date>.json`: run
+  `python pipeline/review/import_page_texts.py <file>` (check), read what it
+  lists as NOT PLACED, then `--write`, read the diff, rebuild, verify and
+  commit. A paragraph is found by its `data-origin` (file|key|key..., set in
+  the layout) and by its original text, never by its position. Only that one
+  value's span is rewritten, as a one-line YAML scalar, so a folded `>-`
+  block becomes one line. That is expected, and the rest of the file stays
+  as it was. A German edit changes only the German: the English that goes
+  with it is Claude's to bring into line. **Trap**: verify_site's link
+  check reads any attribute ending in `src="..."` as an image source, so a
+  `data-src` attribute fails it. Hence `data-origin`.
 - **No "the edition" on readers' pages** (Person 5): verify_site now fails on
   "the edition" / "die Edition" unless "of" / "der" follows (a printed
   edition); write "the documents here", "the copy used here".

@@ -118,6 +118,7 @@
        data-href-de="{{ '/de/rechte/' | relative_url }}"
        href="{% if lang == 'de' %}{{ '/de/rechte/' | relative_url }}{% else %}{{ '/rights/' | relative_url }}{% endif %}">{{ t.foot_rights }}</a>
     &middot; <a data-i18n="foot_todo" href="{{ '/todo/' | relative_url }}">{{ t.foot_todo }}</a>
+    &middot; <button type="button" class="editmode-toggle" id="editmode-toggle" aria-pressed="false" data-i18n="foot_edit">{{ t.foot_edit }}</button>
   </p>
 </footer>
 
@@ -127,5 +128,6 @@
 <script src="{{ '/assets/totop.js' | relative_url }}"></script>
 <script src="{{ '/assets/nav.js' | relative_url }}"></script>
 <script src="{{ '/assets/notejump.js' | relative_url }}"></script>
+<script src="{{ '/assets/editmode.js' | relative_url }}"></script>
 </body>
 </html>

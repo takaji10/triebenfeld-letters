@@ -229,7 +229,14 @@ and they are rewritten holding by holding, page by page.
   Hohenlohe or Zelmer; the old bios corrected against the documents where
   they differed); at the editor's "Continue", the boundary-dispute era
   (35) and the four small eras (22) the same day. Every bio on the People
-  page has now been read against its documents. "The edition" removed from readers'
+  page has now been read against its documents.
+- Phase 5: built 2026-12-08. The footer's "Edit mode" button
+  (`assets/editmode.js`, kept in localStorage `tf-edit-mode`) opens the
+  layout editor on every document page and, on person and place pages,
+  `assets/page-text-editor.js`: every paragraph editable, a bar with Export
+  (`page_texts_<date>.json`) and "Discard this page's changes".
+  `pipeline/review/import_page_texts.py <file>` (check, then `--write`)
+  writes the changes into the reference files. Waiting for the editor to try it. "The edition" removed from readers'
   pages and checked by verify_site.
 
 ## Order of work
