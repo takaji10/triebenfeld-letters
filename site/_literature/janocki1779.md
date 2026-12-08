@@ -82,7 +82,7 @@ FOR PUBLIC USE, WITH AN ADDITION OF THE LAWS AND CONSTITUTIONS OF THE KINGDOM.
 
 BY MARTINUS PACIORKOWSKI, SWORN SUB-DELEGATE OF THE MUNICIPAL COURT OFFICE OF OPOCZNO. AT THE PRESS OF JASNA GÓRA, CZĘSTOCHOWA. 1749. QUARTO. AND AT LUBLIN, AT THE PRESS OF THE COLLEGE OF THE SOCIETY OF JESUS OF HIS SACRED ROYAL MAJESTY. 1760. IN THE SAME FORMAT.
 
-[T.N. 1] Janocki quotes the title of the first edition of 1749. The edition's copy is the second edition of 1776, whose title page adds "Editio secunda ab ipso authore aucta" (second edition, enlarged by the author himself) and omits Janocki's "Ad usum publicum, cum Additamento Legum et Constitutionum Regni" as a separate line; the edition's English renders "Terrestria" as "noble estates". Janocki's dates for the two editions are 1749 and 1760; the edition's copy is dated 1776.
+[T.N. 1] Janocki quotes the title of the first edition of 1749. The copy used here is the second edition of 1776, whose title page adds "Editio secunda ab ipso authore aucta" (second edition, enlarged by the author himself) and omits Janocki's "Ad usum publicum, cum Additamento Legum et Constitutionum Regni" as a separate line; the English here renders "Terrestria" as "noble estates". Janocki's dates for the two editions are 1749 and 1760; the copy used here is dated 1776.
 
 III.) ON THE CORRECTION OF THE LAWS, AND A COMPENDIUM OF THE TERRESTRIAL JUDICIAL PROCESS: A BRIEF DISCOURSE. By Stanisław Lochowski, notary of the castle of Opoczno. Cracow, in the printing shop of Franciscus Caesarius. In the year of the Lord 1641. Quarto. A book exceedingly rare.
 

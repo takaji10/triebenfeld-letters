@@ -9,7 +9,7 @@ has_process: true
 about_lang: de
 process_lang: de
 ---
-Im Juni 1794, wenige Wochen bevor er sich dem Aufstand anschloss, lieh sich der Starost Antoni Prusimski bei seinem Nachbarn Stanisław Chełmski auf Łukom 12.000 Dukaten und verschrieb ihm, er dürfe, wenn das Geld nicht bis Johanni 1795 zurückgezahlt sei, in Trąbczyn und seine Dörfer eintreten und sie besitzen, bis er bezahlt sei. Prusimski floh, sein Vermögen wurde eingezogen, und Trąbczyn wurde dem Fürsten von Hohenlohe-Ingelfingen geschenkt. Diese Akte des preußischen Ministeriums ist Chełmskis Versuch vom Herbst 1799, die Schuld vom Fiskus einzutreiben, und die Abweisung durch den König. Sie enthält die einzige Abschrift von Prusimskis Verschreibung in der Edition, in seinem eigenen Polnisch. <!-- context -->
+Im Juni 1794, wenige Wochen bevor er sich dem Aufstand anschloss, lieh sich der Starost Antoni Prusimski bei seinem Nachbarn Stanisław Chełmski auf Łukom 12.000 Dukaten und verschrieb ihm, er dürfe, wenn das Geld nicht bis Johanni 1795 zurückgezahlt sei, in Trąbczyn und seine Dörfer eintreten und sie besitzen, bis er bezahlt sei. Prusimski floh, sein Vermögen wurde eingezogen, und Trąbczyn wurde dem Fürsten von Hohenlohe-Ingelfingen geschenkt. Diese Akte des preußischen Ministeriums ist Chełmskis Versuch vom Herbst 1799, die Schuld vom Fiskus einzutreiben, und die Abweisung durch den König. Sie enthält die einzige hier erhaltene Abschrift von Prusimskis Verschreibung, in seinem eigenen Polnisch. <!-- context -->
 
 ### Historischer Hintergrund
 

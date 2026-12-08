@@ -222,6 +222,11 @@ and they are rewritten holding by holding, page by page.
   2026-12-08 (checked by verify_site); the era pages, the bios and family
   entries, all the summaries and the holding pages 2026-12-08. The sweep is
   complete.
+- Phase 4: the moves and the Kościuszko sentence were done with phase 1.
+  The bios: the medieval era done 2026-12-08 (headings the names, German
+  following, Gelanski's false match and wrong bio corrected); waiting for
+  the editor's look before the next era. "The edition" removed from readers'
+  pages and checked by verify_site.
 
 ## Order of work
 

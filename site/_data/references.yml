@@ -6911,7 +6911,7 @@ person:
         why_de: Auszug aus den Fürstlich Hohenloheschen Liquidationsprotokollen mit 142 Kapitalforderungen,
           zusammen 17,874 Rthl Gold und 1,414,377 Rthl 7 g 11 d Courant.
   gelanski:
-    total: 2
+    total: 1
     groups:
     - key: confirmation
       en: Confirmations
@@ -6925,19 +6925,6 @@ person:
         why_en: The court office at Pszczew of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen confirms
           a sale.
         why_de: Das fürstliche Gerichtsamt zu Pszczew bestätigt einen Kaufvertrag.
-    - key: privilege
-      en: Privileges
-      de: Privilegien
-      n: 1
-      items:
-      - links:
-        - url: /documents/app5314550221/4/
-          en: 18 January 1362 · APP 53/1455/0/2/21, document 4
-          de: 18. Januar 1362 · APP 53/1455/0/2/21, Dokument 4
-        why_en: Among the witnesses are Albert, voivode of Brześć, Wyrzbięta, castellan of Poznań, and
-          Florian, chancellor of Łęczyca.
-        why_de: Unter den Zeugen sind Albert, Woiwode von Brześć, Wyrzbięta, Kastellan von Posen, und
-          Florian, Kanzler von Łęczyca.
   prinz-george:
     total: 13
     groups:
@@ -14214,6 +14201,22 @@ person:
           to Prince George and Kalckreuth.
         why_de: Triebenfeld wartet auf die Berliner Resolution und führt die neue Taxenrevision auf Prinz
           George und Kalckreuth zurück.
+  jan-pleban-trabczyna:
+    total: 1
+    groups:
+    - key: decree
+      en: Decrees
+      de: Dekrete
+      n: 1
+      items:
+      - links:
+        - url: /documents/kdw/13/
+          en: 13 October 1399 · Kodeks Dyplomatyczny Wielkopolski, document 13
+          de: 13. Oktober 1399 · Kodeks Dyplomatyczny Wielkopolski, Dokument 13
+        why_en: In the stone room of the Cistercian abbey of Ląd, on 13 October 1399, Archbishop Dobrogost
+          of Gniezno decides the dispute between the abbey and Jan, parish priest of Trąbczyn.
+        why_de: Erzbischof Dobrogost von Gnesen entscheidet im Streit zwischen dem Kloster Ląd und Jan,
+          dem Pfarrer von Trąbczyn.
   jan-z-trabczyna-1346:
     total: 1
     groups:
@@ -14232,22 +14235,6 @@ person:
         why_de: Dobiesław, Richter der Länder Gnesen und Kalisch, spricht der Kirche von Gnesen die Güter
           Stropiszyn und Pępocin zu, gegen die Ansprüche der Brüder Jan und Przedpełk, Erben von Trąbczyn,
           und das Gut Kokanin gegen die Klage des Pietrasz, Erben von …
-  jan-pleban-trabczyna:
-    total: 1
-    groups:
-    - key: decree
-      en: Decrees
-      de: Dekrete
-      n: 1
-      items:
-      - links:
-        - url: /documents/kdw/13/
-          en: 13 October 1399 · Kodeks Dyplomatyczny Wielkopolski, document 13
-          de: 13. Oktober 1399 · Kodeks Dyplomatyczny Wielkopolski, Dokument 13
-        why_en: In the stone room of the Cistercian abbey of Ląd, on 13 October 1399, Archbishop Dobrogost
-          of Gniezno decides the dispute between the abbey and Jan, parish priest of Trąbczyn.
-        why_de: Erzbischof Dobrogost von Gnesen entscheidet im Streit zwischen dem Kloster Ląd und Jan,
-          dem Pfarrer von Trąbczyn.
   jan-z-trabczyna-1434:
     total: 1
     groups:
@@ -14377,6 +14364,22 @@ person:
         why_de: Der Kaufmann Jan Tracholz aus Witkowo erklärt vor dem Burggericht in Pyzdry, dass er an
           Stanisław Chełmski, Besitzer von Łukom neben Trąbczyn, der ihn dafür bezahlt, seine eigenen
           Forderungen an den verstorbenen Paweł Prusimski, den Erben von Trąbczyn, abtritt.
+  janko-syn-szymona:
+    total: 1
+    groups:
+    - key: donation
+      en: Donations
+      de: Schenkungen
+      n: 1
+      items:
+      - links:
+        - url: /documents/kdw/5/
+          en: 27 March 1276 · Kodeks Dyplomatyczny Wielkopolski, document 5
+          de: 27. März 1276 · Kodeks Dyplomatyczny Wielkopolski, Dokument 5
+        why_en: The duke had given the village before to Count Janko son of Szymon and then to a priest
+          Mikołaj, both of whom died without heirs.
+        why_de: Das Dorf hatte der Herzog zuvor dem Grafen Janko, Sohn des Szymon, und dann einem Priester
+          Mikołaj gegeben, die beide ohne Erben starben.
   jankowski:
     total: 2
     groups:
@@ -18377,7 +18380,7 @@ person:
           de: Ostdeutscher Beobachter (1942), 225 Jahre alte deutsche Siedlung im Wartheland
         why_en: ''
         why_de: ''
-  mikolaj-podskarbi-ladzki:
+  mikolaj-pleban-sroda:
     total: 1
     groups:
     - key: donation
@@ -18393,7 +18396,7 @@ person:
           to Count Mikołaj, treasurer of Ląd, and his heirs, free of the ducal dues.
         why_de: Herzog Bolesław von Polen gibt das Dorf Trąbczyn („Trupcino“) dem Grafen Mikołaj, Schatzmeister
           von Ląd, und seinen Erben, frei von den herzoglichen Lasten.
-  mikolaj-pleban-sroda:
+  mikolaj-podskarbi-ladzki:
     total: 1
     groups:
     - key: donation
@@ -27092,22 +27095,6 @@ person:
           in his cause with Antoni Prusimski, owner of Trąbczyn …
         why_de: Er legt ihn vorsorglich ein, damit ihm die Aussagen von Bartłomiej Szepczyński und Mateusz
           Wąchnicki in seiner Sache mit Prusimski vor dem Kalischer Landgericht in Konin nicht schaden.
-  janko-syn-szymona:
-    total: 1
-    groups:
-    - key: donation
-      en: Donations
-      de: Schenkungen
-      n: 1
-      items:
-      - links:
-        - url: /documents/kdw/5/
-          en: 27 March 1276 · Kodeks Dyplomatyczny Wielkopolski, document 5
-          de: 27. März 1276 · Kodeks Dyplomatyczny Wielkopolski, Dokument 5
-        why_en: The duke had given the village before to Count Janko son of Szymon and then to a priest
-          Mikołaj, both of whom died without heirs.
-        why_de: Das Dorf hatte der Herzog zuvor dem Grafen Janko, Sohn des Szymon, und dann einem Priester
-          Mikołaj gegeben, die beide ohne Erben starben.
   talleyrand:
     total: 8
     groups:

@@ -900,6 +900,27 @@ def main():
                 if re.search(r'\w: (?!["„“\'])', s):
                     fail(f'timeline: {ev.get("id")} {fld} strings clauses with a colon')
 
+    # No readers' page calls the project "the edition" / "die Edition" (the
+    # editor, 2026-12-05, Person 5). A printed edition ("the edition of 1931",
+    # "der Edition der großpolnischen Urkunden") is followed by "of"/"der" and
+    # passes; the to-do page is the editor's own and is not checked.
+    ed_pat = re.compile(r"(?i)\bthe edition(?:'s|’s)?\b(?! of )|\b(?:die|der) Edition\b(?! der | des | von )")
+    ed_hits = []
+    for dirpath, _, filenames in os.walk(SITE):
+        if os.sep + 'todo' in dirpath:
+            continue
+        for fn in filenames:
+            if not fn.endswith('.html'):
+                continue
+            with io.open(os.path.join(dirpath, fn), encoding='utf-8') as f:
+                t = f.read()
+            t = re.sub(r'<script.*?</script>|<style.*?</style>', '', t, flags=re.S)
+            t = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t))
+            for m in ed_pat.finditer(t):
+                ed_hits.append(f'{os.path.relpath(dirpath, SITE)}: "...{t[max(0, m.start() - 40):m.end() + 20]}..."')
+    for h in ed_hits[:10]:
+        fail(f'"the edition" on a readers\' page: {h}')
+
     # ---- the places (docs/PLACES_PLAN.md, section 8) ----------------------
     # Every place of the index has its page in both languages; no built page
     # links the old estate anchors; the index itself is intact.

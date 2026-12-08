@@ -704,8 +704,8 @@ bewert:
   bio: Named in a contract of 1805 on Prince Hohenlohe-Ingelfingen's Polish estates; who he was is not known.
   bio_de: Einmal in einem Vertrag von 1805 genannt.
 gelanski:
-  bio: Named in 1799 in the affairs of Szetlewek, a farm of Prince Hohenlohe-Ingelfingen's Zagórów estates; who he was is not known.
-  bio_de: Florian Gelanski, einmal in einem Dokument von 1799 über Szetlewek genannt.
+  bio: With his sister Jadwiga Galanska he sold the free mayor's holding at Dormowo near Pszczew to Joseph von Jankowski by a deed of 19 June 1787, which Jankowski's own sale of the holding recites in 1799.
+  bio_de: Er verkaufte mit seiner Schwester Jadwiga Galanska das Freischulzengut in Dormowo bei Pszczew an Joseph von Jankowski, mit einer Urkunde vom 19. Juni 1787, die Jankowskis eigener Verkauf des Gutes 1799 anführt.
 gunter:
   bio: Named in 1799 in the affairs of Prince Hohenlohe-Ingelfingen's Polish estates; who he was is not known.
   bio_de: Einmal in einem Dokument von 1799 genannt.
@@ -984,14 +984,14 @@ glowiecki:
   bio: Cistercian abbot of Ląd on the Warta, invited to sing the High Mass at Paweł Prusimski's funeral at Trąbczyn in December 1754; a sudden frost kept him from crossing the river.
   bio_de: Zisterzienserabt von Ląd an der Warthe. Er war eingeladen, beim Begräbnis Paweł Prusimskis in Trąbczyn im Dezember 1754 das Hochamt zu singen, doch ein unerwarteter Frost hinderte ihn, den Fluss zu überqueren.
 janko-syn-szymona:
-  bio: Count, to whom Duke Bolesław had given Trąbczyn before 1276. He died without children, and the village returned to the duke.
-  bio_de: "Graf Janko, Sohn des Szymon, dem Herzog Bolesław Trąbczyn vor 1276 gegeben hatte. Er starb kinderlos, und das Dorf fiel an den Herzog zurück (Kodeks Dyplomatyczny Wielkopolski, 1276)."
+  bio: Count, to whom Duke Bolesław had given Trąbczyn before 1276. He died without heirs, and the village returned to the duke.
+  bio_de: Graf, dem Herzog Bolesław Trąbczyn vor 1276 gegeben hatte. Er starb ohne Erben, und das Dorf fiel an den Herzog zurück.
 mikolaj-pleban-sroda:
-  bio: Former parish priest of Środa, to whom Duke Bolesław gave Trąbczyn after Count Janko, son of Szymon; he too died without heirs, before 1276.
-  bio_de: "Ein früherer Pfarrer von Środa, dem Herzog Bolesław Trąbczyn nach Janko, dem Sohn des Szymon, gab; auch er starb ohne Erben (Kodeks Dyplomatyczny Wielkopolski, 1276)."
+  bio: Former parish priest of Środa, to whom Duke Bolesław gave Trąbczyn after Count Janko, son of Szymon. He too died without heirs, before 1276.
+  bio_de: Früherer Pfarrer von Środa, dem Herzog Bolesław Trąbczyn nach dem Grafen Janko, dem Sohn des Szymon, gab. Auch er starb ohne Erben, vor 1276.
 mikolaj-podskarbi-ladzki:
-  bio: Count, the duke's treasurer at Ląd, to whom Duke Bolesław gave the village of Trąbczyn by hereditary right, free of the ducal dues, at Dłusk on 27 March 1276.
-  bio_de: "Graf Mikołaj, Schatzmeister des Herzogs in Ląd, dem Herzog Bolesław am 27. März 1276 in Dłusk das Dorf Trąbczyn zu Erbrecht gab, frei von den herzoglichen Abgaben."
+  bio: Count and treasurer of Ląd, to whom Duke Bolesław gave the village of Trąbczyn by hereditary right, free of the ducal dues, at Dłusk on 27 March 1276.
+  bio_de: Graf und Schatzmeister von Ląd, dem Herzog Bolesław am 27. März 1276 in Dłusk das Dorf Trąbczyn zu Erbrecht gab, frei von den herzoglichen Abgaben.
 jan-z-trabczyna-1346:
   bio: Owner of Trąbczyn with his brother Przedpełk. On 13 November 1346 the land judge at Pyzdry rejected their claim to the villages of Stropiszyn and Pępocin and adjudged them to the church of Gniezno.
   bio_de: "Erbe von Trąbczyn mit seinem Bruder Przedpełk. Ihr Anspruch auf Stropiszyn und Pępocin wurde am 13. November 1346 vom Landrichter in Pyzdry abgewiesen und die Dörfer der Kirche von Gnesen zugesprochen."
@@ -1005,14 +1005,14 @@ jan-pleban-trabczyna:
   bio: Parish priest of Trąbczyn, against whom the Archbishop of Gniezno adjudged the sheaf tithe of Trąbczyn to the abbey of Ląd on 13 October 1399.
   bio_de: "Pfarrer von Trąbczyn, gegen den der Erzbischof von Gnesen am 13. Oktober 1399 den Garbenzehnten von Trąbczyn dem Kloster Ląd zusprach."
 mikolaj-z-trabczyna-1415:
-  bio: Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415; he is found from 1402, and later as deputy standard-bearer of Gniezno from 1434 to 1440.
-  bio_de: "Zeuge in Gnesen am 16. April 1415. Die Herausgeber des Kodeks finden ihn seit 1402 und später als Vizebannerträger von Gnesen, 1434 bis 1440."
+  bio: Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415. He is recorded from 1402, and from 1434 to 1440 as deputy standard-bearer of Gniezno.
+  bio_de: Adliger von Trąbczyn, am 16. April 1415 in Gnesen Zeuge. Er ist seit 1402 belegt, von 1434 bis 1440 als Vizebannerträger von Gnesen.
 andrzej-z-trabczyna-1415:
-  bio: Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415 beside Mikołaj of Trąbczyn; he is found from 1414 to 1428.
-  bio_de: "Zeuge in Gnesen am 16. April 1415 neben Mikołaj von Trąbczyn; die Herausgeber des Kodeks finden ihn von 1414 bis 1428."
+  bio: Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415 beside Mikołaj of Trąbczyn. He is recorded from 1414 to 1428.
+  bio_de: Adliger von Trąbczyn, am 16. April 1415 in Gnesen Zeuge neben Mikołaj von Trąbczyn. Er ist von 1414 bis 1428 belegt.
 otto-z-trabczyna:
-  bio: Owner of Trąbczyn, found until 1426, in whose house there his son Wojciech made his brother Jan his proxy on 15 May 1434. The Trąmpczyński family's by-name Otto goes back to him.
-  bio_de: "Erbe von Trąbczyn, in dessen Haus dort sein Sohn Wojciech am 15. Mai 1434 seinen Bruder Jan zum Bevollmächtigten machte. Die Herausgeber des Kodeks finden ihn bis 1426."
+  bio: Owner of Trąbczyn, recorded until 1426, in whose house there his son Wojciech made his brother Jan his proctor on 15 May 1434. The Trąmpczyński family's by-name Otto goes back to him.
+  bio_de: Erbe von Trąbczyn, bis 1426 belegt, in dessen Haus dort sein Sohn Wojciech am 15. Mai 1434 seinen Bruder Jan zum Bevollmächtigten machte. Der Beiname Otto der Familie Trąmpczyński geht auf ihn zurück.
 mscichna-z-trabczyna:
   bio: Wife of Otto, owner of Trąbczyn; the act of 15 May 1434 between their sons was made in her house there.
   bio_de: "Ehefrau Ottos, des Erben von Trąbczyn; die Urkunde vom 15. Mai 1434 wurde in ihrem Haus dort ausgestellt."
@@ -1020,11 +1020,11 @@ wojciech-z-trabczyna:
   bio: Son of Otto of Trąbczyn and canon of Kruszwica, who at Trąbczyn on 15 May 1434 made his brother Jan his proxy to collect 70 Hungarian florins from Jarand, scholastic of Kruszwica.
   bio_de: "Sohn Ottos von Trąbczyn und Kanoniker von Kruschwitz, der am 15. Mai 1434 in Trąbczyn seinen Bruder Jan bevollmächtigte, 70 ungarische Gulden von Jarand, dem Scholaster von Kruschwitz, einzuziehen."
 jan-z-trabczyna-1434:
-  bio: Son of Otto of Trąbczyn, made his brother Wojciech's proxy on 15 May 1434; he is hard to tell apart from a namesake at Trąbczyn at the same time.
-  bio_de: "Sohn Ottos von Trąbczyn, am 15. Mai 1434 von seinem Bruder Wojciech bevollmächtigt. Die Herausgeber des Kodeks halten ihn für schwer von einem gleichnamigen Zeitgenossen in Trąbczyn zu unterscheiden."
+  bio: Son of Otto of Trąbczyn and heir in Trąbczyn, whom his brother Wojciech made his proctor on 15 May 1434. He is hard to tell apart from a namesake at Trąbczyn at the same time.
+  bio_de: Sohn Ottos von Trąbczyn und Erbe in Trąbczyn, den sein Bruder Wojciech am 15. Mai 1434 zum Bevollmächtigten machte. Er ist schwer von einem gleichnamigen Zeitgenossen in Trąbczyn zu unterscheiden.
 tomasz-ocic:
   bio: Younger son of Otto of Trąbczyn, brother of Wojciech and Jan.
-  bio_de: "Der jüngere Sohn Ottos von Trąbczyn, von den Herausgebern des Kodeks neben seinen Brüdern Wojciech und Jan genannt."
+  bio_de: Jüngerer Sohn Ottos von Trąbczyn, Bruder von Wojciech und Jan.
 
 faltz:
   bio: President of the Commission of Instruction of the Council of State of the Kingdom of Poland, who signed its report of 28 October 1834 on the conflict of jurisdiction over the banker Weigel's mortgage on Trąbczyn. Not to be confused with Falz, the lawyer of Prince Hohenlohe-Ingelfingen at Kalisz in 1810 and 1811.

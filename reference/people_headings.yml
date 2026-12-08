@@ -306,19 +306,19 @@ strzalkowski: "Strzałkowski"
 boguslawski: "Bogusławski"
 golinska: "Golińska"
 glowiecki: "Głowiecki"
-janko-syn-szymona: "Szymon, Janko syn"
-mikolaj-pleban-sroda: "Mikołaj (pleban of Środa)"
+janko-syn-szymona: {en: 'Janko, son of Szymon', de: 'Janko, Sohn des Szymon'}
+mikolaj-pleban-sroda: Mikołaj
 mikolaj-podskarbi-ladzki: "Mikołaj"
-jan-z-trabczyna-1346: "Jan (heir of Trąbczyn, 1346)"
-przedpelk-z-trabczyna: "Przedpełk (heir of Trąbczyn)"
-andrzej-z-trabczyna-1346: "Andrzej (heir of Trąbczyn, 1346)"
-jan-pleban-trabczyna: "Jan (parish priest of Trąbczyn, 1399)"
-mikolaj-z-trabczyna-1415: "Mikołaj of Trąbczyn (1415)"
-andrzej-z-trabczyna-1415: "Andrzej of Trąbczyn (1415)"
-otto-z-trabczyna: "Otto (heir of Trąbczyn)"
-mscichna-z-trabczyna: "Mścichna (wife of Otto of Trąbczyn)"
-wojciech-z-trabczyna: "Wojciech of Trąbczyn"
-jan-z-trabczyna-1434: "Jan of Trąbczyn (1434)"
+jan-z-trabczyna-1346: {en: Jan of Trąbczyn, de: Jan von Trąbczyn}
+przedpelk-z-trabczyna: {en: Przedpełk of Trąbczyn, de: Przedpełk von Trąbczyn}
+andrzej-z-trabczyna-1346: {en: Andrzej of Trąbczyn, de: Andrzej von Trąbczyn}
+jan-pleban-trabczyna: Jan
+mikolaj-z-trabczyna-1415: {en: Mikołaj of Trąbczyn, de: Mikołaj von Trąbczyn}
+andrzej-z-trabczyna-1415: {en: Andrzej of Trąbczyn, de: Andrzej von Trąbczyn}
+otto-z-trabczyna: {en: Otto of Trąbczyn, de: Otto von Trąbczyn}
+mscichna-z-trabczyna: Mścichna
+wojciech-z-trabczyna: {en: Wojciech of Trąbczyn, de: Wojciech von Trąbczyn}
+jan-z-trabczyna-1434: {en: Jan of Trąbczyn, de: Jan von Trąbczyn}
 tomasz-ocic: "Ocic, Tomasz"
 # added 2026-10-22, with Słowiński 2023 and the Mielke ruling
 mielke: "Mielke, Gustav Adolf"

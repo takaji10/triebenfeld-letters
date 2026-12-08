@@ -74611,53 +74611,6 @@
   ]
  },
  {
-  "entity": "gelanski",
-  "display": "Florian Gelanski",
-  "count": 4,
-  "documents": [
-   "app5314550221-4",
-   "oe1bu14526-3"
-  ],
-  "mentions": [
-   {
-    "uid": "app5314550221-4",
-    "surface": "Florian",
-    "page": 2,
-    "page_id": "0026_a",
-    "scan": "APP_53_1455_0_2_21_0026_a-L5_01.jpg",
-    "line": 26,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu14526-3",
-    "surface": "Florian Gelanski",
-    "page": 2,
-    "page_id": "0010_a1",
-    "scan": "Oe_1_Bu_14526_0010_a1-L3_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu14526-3",
-    "surface": "Florian",
-    "page": 2,
-    "page_id": "0010_a1",
-    "scan": "Oe_1_Bu_14526_0010_a1-L3_02.jpg",
-    "line": 388,
-    "doc_line": 44
-   },
-   {
-    "uid": "oe1bu14526-3",
-    "surface": "Gelanski",
-    "page": 2,
-    "page_id": "0010_a1",
-    "scan": "Oe_1_Bu_14526_0010_a1-L3_02.jpg",
-    "line": 389,
-    "doc_line": 45
-   }
-  ]
- },
- {
   "entity": "lukomski",
   "display": "Łukomski",
   "count": 4,
@@ -75653,6 +75606,43 @@
     "scan": "Oe_1_Bu_9454_0176_a1-L84_02.jpg",
     "line": 6813,
     "doc_line": 34
+   }
+  ]
+ },
+ {
+  "entity": "gelanski",
+  "display": "Florian Gelanski",
+  "count": 3,
+  "documents": [
+   "oe1bu14526-3"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14526-3",
+    "surface": "Florian Gelanski",
+    "page": 2,
+    "page_id": "0010_a1",
+    "scan": "Oe_1_Bu_14526_0010_a1-L3_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu14526-3",
+    "surface": "Florian",
+    "page": 2,
+    "page_id": "0010_a1",
+    "scan": "Oe_1_Bu_14526_0010_a1-L3_02.jpg",
+    "line": 388,
+    "doc_line": 44
+   },
+   {
+    "uid": "oe1bu14526-3",
+    "surface": "Gelanski",
+    "page": 2,
+    "page_id": "0010_a1",
+    "scan": "Oe_1_Bu_14526_0010_a1-L3_02.jpg",
+    "line": 389,
+    "doc_line": 45
    }
   ]
  },

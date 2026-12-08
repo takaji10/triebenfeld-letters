@@ -170,7 +170,8 @@ people:
     match: "Florian|Gelanski"
     # In the decree of 1776 "Florian" is Florian Junosza Drewnowski, secretary of the parliament of 1774.
     # "beati Floriani", the saint, in the Kodeks Dyplomatyczny Wielkopolski (1243).
-    not_in: [app53170koningr145-1, kdw-3]
+    # "Floriano Cancellario Lancicien.", the chancellor of Łęczyca, in the exchange of 1362 (app5314550221-4).
+    not_in: [app53170koningr145-1, kdw-3, app5314550221-4]
     tier: ""
     variants:
       - {form: "Florian", canon: false}   # a given name, not a misspelling

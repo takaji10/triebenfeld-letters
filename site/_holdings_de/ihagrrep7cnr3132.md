@@ -9,7 +9,7 @@ has_process: true
 about_lang: de
 process_lang: de
 ---
-Neun Jahre nach dem polnischen Aufstand von 1794 waren zwei seiner kujawischen Teilnehmer noch im Ausland. Im Januar 1803 baten Antoni Prusimski, der ehemalige Starost, dessen Güter Preußen eingezogen und verschenkt hatte, und der Domherr Xaver Jezierski König Friedrich Wilhelm III. von Dresden aus, in ihr Vaterland Südpreußen zurückkehren zu dürfen. Die Akte verfolgt das Gesuch über die beiden Minister, die darüber berichteten, den Großkanzler Goldbeck und den Grafen Haugwitz, bis zur Bewilligung des Königs vom 10. Mai 1803 und den Verfügungen, die sie ausführten. Ihr Bericht ist die ausführlichste Darstellung der Edition über die Beschuldigungen gegen Prusimski und den Verbleib seiner Güter, nämlich Trąbczyn an den Fürsten zu Hohenlohe-Ingelfingen, Pawłów an General von Sanitz, Smiłowice an General von Bischofswerder. <!-- context -->
+Neun Jahre nach dem polnischen Aufstand von 1794 waren zwei seiner kujawischen Teilnehmer noch im Ausland. Im Januar 1803 baten Antoni Prusimski, der ehemalige Starost, dessen Güter Preußen eingezogen und verschenkt hatte, und der Domherr Xaver Jezierski König Friedrich Wilhelm III. von Dresden aus, in ihr Vaterland Südpreußen zurückkehren zu dürfen. Die Akte verfolgt das Gesuch über die beiden Minister, die darüber berichteten, den Großkanzler Goldbeck und den Grafen Haugwitz, bis zur Bewilligung des Königs vom 10. Mai 1803 und den Verfügungen, die sie ausführten. Ihr Bericht ist die ausführlichste Darstellung über die Beschuldigungen gegen Prusimski und den Verbleib seiner Güter, nämlich Trąbczyn an den Fürsten zu Hohenlohe-Ingelfingen, Pawłów an General von Sanitz, Smiłowice an General von Bischofswerder. <!-- context -->
 
 ### Historischer Hintergrund
 

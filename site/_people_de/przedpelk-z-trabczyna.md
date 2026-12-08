@@ -1,7 +1,7 @@
 ---
 layout: person
 person: "przedpelk-z-trabczyna"
-title: "Przedpełk (heir of Trąbczyn)"
+title: "Przedpełk von Trąbczyn"
 lang: de
 permalink: "/de/personen/przedpelk-z-trabczyna/"
 alt_url: "/people/przedpelk-z-trabczyna/"

@@ -5989,6 +5989,23 @@ things learned while measuring it:
   not name ("received estates, namely von Sanitz, Blücher" lists officers);
   quotation marks put round a paraphrase that is not the document's wording;
   a link guessed onto the wrong noun (check which holding holds what).
+- **The bios, era by era (phase 4), began with the medieval era**
+  (2026-12-08; `scratch/bios/medieval.py`, `scratch/bios/bios_lib.py`, which
+  writes one bio or heading in place). A heading is the name and its by-name
+  ("Jan of Trąbczyn", German "Jan von Trąbczyn"), never a role or a year:
+  where two headings are alike the bios tell them apart, and a card whose
+  bio gives the date shows no "documented" line. The German headings had
+  been left in English ("Andrzej (heir of Trąbczyn, 1346)"): a heading that
+  differs between the languages is written `{en: ..., de: ...}`. **Read each
+  bio against its documents' text, not only the bio**: Florian Gelanski
+  stood in the medieval era with "documented 1362-1799" because his
+  `match: "Florian|..."` caught "Floriano Cancellario Lancicien." in the
+  exchange of 1362, and his bio named the wrong document ("the affairs of
+  Szetlewek"; it is the Dormowo sale of 1799). A first name alone as a match
+  pattern needs a `not_in:` for every other bearer.
+- **No "the edition" on readers' pages** (Person 5): verify_site now fails on
+  "the edition" / "die Edition" unless "of" / "der" follows (a printed
+  edition); write "the documents here", "the copy used here".
 - **After `build_site_data.py`, run `search_indexes.py`** before the site
   build, or verify_site fails on the year range of the search ("None-None").
 ## ADWł 85: the rest of the visitation (2026-11-28)

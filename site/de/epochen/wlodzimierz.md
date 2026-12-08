@@ -10,7 +10,7 @@ era: wlodzimierz
 *Eine der sieben Epochen der [Zeitleiste]({{ '/de/zeitleiste/' | relative_url }}).*
 
 Spätestens 1860 besaß Michalina Miączyńskas Sohn, Graf Włodzimierz Miączyński, das
-Gut; wie es an ihn kam, sagt kein Dokument der Edition (nach Żychliński, 1891, kaufte er
+Gut; wie es an ihn kam, sagt keines der Dokumente hier (nach Żychliński, 1891, kaufte er
 es von seinem Bruder Mieczysław). Was er besaß, war eine Siedlungslandschaft mit einem Makel im Titel, denn die
 [Olęder]({{ '/de/glossar/#haulaender' | relative_url }})-Kolonien des Gutes — Staro-Łazińska und Nowo-Łazińska —
 hielten ihre Höfe auf Verträgen, die die Jahre Hohenlohe-Ingelfingens geschlossen

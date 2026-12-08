@@ -90,8 +90,8 @@
   letters: [{id: "22", uid: "iiihamdaiiinr12765-22", url: "/documents/iiihamdaiiinr12765/22/", unit_label: "III. HA MdA, III Nr. 12765", n: 2}]
 - slug: "andrzej-z-trabczyna-1346"
   name: "Andrzej, heir of Trąbczyn (1346)"
-  heading: "Andrzej (heir of Trąbczyn, 1346)"
-  heading_de: "Andrzej (heir of Trąbczyn, 1346)"
+  heading: "Andrzej of Trąbczyn"
+  heading_de: "Andrzej von Trąbczyn"
   count: 2
   docs: 1
   eras: ["medieval"]
@@ -101,13 +101,13 @@
   letters: [{id: "10", uid: "kdw-10", url: "/documents/kdw/10/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "andrzej-z-trabczyna-1415"
   name: "Andrzej of Trąbczyn (1415)"
-  heading: "Andrzej of Trąbczyn (1415)"
-  heading_de: "Andrzej of Trąbczyn (1415)"
+  heading: "Andrzej of Trąbczyn"
+  heading_de: "Andrzej von Trąbczyn"
   count: 2
   docs: 1
   eras: ["medieval"]
-  bio: "Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415 beside Mikołaj of Trąbczyn; he is found from 1414 to 1428."
-  bio_de: "Zeuge in Gnesen am 16. April 1415 neben Mikołaj von Trąbczyn; die Herausgeber des Kodeks finden ihn von 1414 bis 1428."
+  bio: "Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415 beside Mikołaj of Trąbczyn. He is recorded from 1414 to 1428."
+  bio_de: "Adliger von Trąbczyn, am 16. April 1415 in Gnesen Zeuge neben Mikołaj von Trąbczyn. Er ist von 1414 bis 1428 belegt."
   span: "1415"
   letters: [{id: "17", uid: "kdw-17", url: "/documents/kdw/17/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "asch"
@@ -1002,15 +1002,13 @@
   name: "Florian Gelanski"
   heading: "Gelanski, Florian"
   heading_de: "Gelanski, Florian"
-  count: 3
-  docs: 2
-  eras: ["medieval", "hohenlohe"]
-  life: "documented 1362-1799"
-  life_de: "belegt 1362-1799"
-  bio: "Named in 1799 in the affairs of Szetlewek, a farm of Prince Hohenlohe-Ingelfingen's Zagórów estates; who he was is not known."
-  bio_de: "Florian Gelanski, einmal in einem Dokument von 1799 über Szetlewek genannt."
-  span: "1362–1799"
-  letters: [{id: "4", uid: "app5314550221-4", url: "/documents/app5314550221/4/", unit_label: "APP 53/1455/0/2/21", n: 1}, {id: "3", uid: "oe1bu14526-3", url: "/documents/oe1bu14526/3/", unit_label: "Oe 1 Bü 14526", n: 2}]
+  count: 2
+  docs: 1
+  eras: ["hohenlohe"]
+  bio: "With his sister Jadwiga Galanska he sold the free mayor's holding at Dormowo near Pszczew to Joseph von Jankowski by a deed of 19 June 1787, which Jankowski's own sale of the holding recites in 1799."
+  bio_de: "Er verkaufte mit seiner Schwester Jadwiga Galanska das Freischulzengut in Dormowo bei Pszczew an Joseph von Jankowski, mit einer Urkunde vom 19. Juni 1787, die Jankowskis eigener Verkauf des Gutes 1799 anführt."
+  span: "1799"
+  letters: [{id: "3", uid: "oe1bu14526-3", url: "/documents/oe1bu14526/3/", unit_label: "Oe 1 Bü 14526", n: 2}]
 - slug: "prinz-george"
   name: "Prinz George"
   heading: "George, Prince"
@@ -1560,10 +1558,21 @@
   bio_de: "Ein jüdischer Gläubiger, bei dem Amelang 1805 18.000 Rthl kündigte; der Name ist unsicher gelesen. Vermutlich aus der Berliner Bankiersfamilie Itzig."
   span: "1805"
   letters: [{id: "164", uid: "oe1bu9454-164", url: "/documents/oe1bu9454/164/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "jan-pleban-trabczyna"
+  name: "Jan, parish priest of Trąbczyn (1399)"
+  heading: "Jan"
+  heading_de: "Jan"
+  count: 3
+  docs: 1
+  eras: ["medieval"]
+  bio: "Parish priest of Trąbczyn, against whom the Archbishop of Gniezno adjudged the sheaf tithe of Trąbczyn to the abbey of Ląd on 13 October 1399."
+  bio_de: "Pfarrer von Trąbczyn, gegen den der Erzbischof von Gnesen am 13. Oktober 1399 den Garbenzehnten von Trąbczyn dem Kloster Ląd zusprach."
+  span: "1399"
+  letters: [{id: "13", uid: "kdw-13", url: "/documents/kdw/13/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 3}]
 - slug: "jan-z-trabczyna-1346"
   name: "Jan, heir of Trąbczyn (1346)"
-  heading: "Jan (heir of Trąbczyn, 1346)"
-  heading_de: "Jan (heir of Trąbczyn, 1346)"
+  heading: "Jan of Trąbczyn"
+  heading_de: "Jan von Trąbczyn"
   count: 2
   docs: 1
   eras: ["medieval"]
@@ -1573,26 +1582,15 @@
   bio_de: "Erbe von Trąbczyn mit seinem Bruder Przedpełk. Ihr Anspruch auf Stropiszyn und Pępocin wurde am 13. November 1346 vom Landrichter in Pyzdry abgewiesen und die Dörfer der Kirche von Gnesen zugesprochen."
   span: "1346"
   letters: [{id: "9", uid: "kdw-9", url: "/documents/kdw/9/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
-- slug: "jan-pleban-trabczyna"
-  name: "Jan, parish priest of Trąbczyn (1399)"
-  heading: "Jan (parish priest of Trąbczyn, 1399)"
-  heading_de: "Jan (parish priest of Trąbczyn, 1399)"
-  count: 3
-  docs: 1
-  eras: ["medieval"]
-  bio: "Parish priest of Trąbczyn, against whom the Archbishop of Gniezno adjudged the sheaf tithe of Trąbczyn to the abbey of Ląd on 13 October 1399."
-  bio_de: "Pfarrer von Trąbczyn, gegen den der Erzbischof von Gnesen am 13. Oktober 1399 den Garbenzehnten von Trąbczyn dem Kloster Ląd zusprach."
-  span: "1399"
-  letters: [{id: "13", uid: "kdw-13", url: "/documents/kdw/13/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 3}]
 - slug: "jan-z-trabczyna-1434"
   name: "Jan of Trąbczyn, son of Otto"
-  heading: "Jan of Trąbczyn (1434)"
-  heading_de: "Jan of Trąbczyn (1434)"
+  heading: "Jan of Trąbczyn"
+  heading_de: "Jan von Trąbczyn"
   count: 3
   docs: 1
   eras: ["medieval"]
-  bio: "Son of Otto of Trąbczyn, made his brother Wojciech's proxy on 15 May 1434; he is hard to tell apart from a namesake at Trąbczyn at the same time."
-  bio_de: "Sohn Ottos von Trąbczyn, am 15. Mai 1434 von seinem Bruder Wojciech bevollmächtigt. Die Herausgeber des Kodeks halten ihn für schwer von einem gleichnamigen Zeitgenossen in Trąbczyn zu unterscheiden."
+  bio: "Son of Otto of Trąbczyn and heir in Trąbczyn, whom his brother Wojciech made his proctor on 15 May 1434. He is hard to tell apart from a namesake at Trąbczyn at the same time."
+  bio_de: "Sohn Ottos von Trąbczyn und Erbe in Trąbczyn, den sein Bruder Wojciech am 15. Mai 1434 zum Bevollmächtigten machte. Er ist schwer von einem gleichnamigen Zeitgenossen in Trąbczyn zu unterscheiden."
   span: "1434"
   letters: [{id: "19", uid: "kdw-19", url: "/documents/kdw/19/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 3}]
 - slug: "tracholz"
@@ -1606,6 +1604,17 @@
   life_de: "belegt 1768-1786"
   span: "1768–1786"
   letters: [{id: "1", uid: "app5321pyzdrygr75-1", url: "/documents/app5321pyzdrygr75/1/", unit_label: "53/21/0/-/Pyzdry Gr.75", n: 6}, {id: "2", uid: "app536046-2", url: "/documents/app536046/2/", unit_label: "APP 53/6/0/-/46", n: 3}, {id: "3", uid: "app53170koningr117-3", url: "/documents/app53170koningr117/3/", unit_label: "53/17/0/-/Konin Gr.117", n: 3}, {id: "2", uid: "app53170koningr117-2", url: "/documents/app53170koningr117/2/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 3}, {id: "9", uid: "app53170koningr117-9", url: "/documents/app53170koningr117/9/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "14", uid: "app53170koningr118-14", url: "/documents/app53170koningr118/14/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "2", uid: "app53170koningr120-2", url: "/documents/app53170koningr120/2/", unit_label: "53/17/0/-/Konin Gr.120", n: 1}]
+- slug: "janko-syn-szymona"
+  name: "Janko, son of Szymon"
+  heading: "Janko, son of Szymon"
+  heading_de: "Janko, Sohn des Szymon"
+  count: 2
+  docs: 1
+  eras: ["medieval"]
+  bio: "Count, to whom Duke Bolesław had given Trąbczyn before 1276. He died without heirs, and the village returned to the duke."
+  bio_de: "Graf, dem Herzog Bolesław Trąbczyn vor 1276 gegeben hatte. Er starb ohne Erben, und das Dorf fiel an den Herzog zurück."
+  span: "1276"
+  letters: [{id: "5", uid: "kdw-5", url: "/documents/kdw/5/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "jankowski"
   name: "Jankowski"
   heading: "Jankowski, Joseph von"
@@ -2315,6 +2324,17 @@
   bio_de: "Lehrer der deutschen Kolonieschule in Łazińsk seit 1925, den der Historiker Albert Breyer dort 1936 antraf."
   span: "1936"
   letters: [{id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 3}]
+- slug: "mikolaj-pleban-sroda"
+  name: "Mikołaj, parish priest of Środa"
+  heading: "Mikołaj"
+  heading_de: "Mikołaj"
+  count: 2
+  docs: 1
+  eras: ["medieval"]
+  bio: "Former parish priest of Środa, to whom Duke Bolesław gave Trąbczyn after Count Janko, son of Szymon. He too died without heirs, before 1276."
+  bio_de: "Früherer Pfarrer von Środa, dem Herzog Bolesław Trąbczyn nach dem Grafen Janko, dem Sohn des Szymon, gab. Auch er starb ohne Erben, vor 1276."
+  span: "1276"
+  letters: [{id: "5", uid: "kdw-5", url: "/documents/kdw/5/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "mikolaj-podskarbi-ladzki"
   name: "Mikołaj, treasurer of Ląd"
   heading: "Mikołaj"
@@ -2324,30 +2344,19 @@
   eras: ["medieval"]
   relevant: true
   relevant_rank: 0
-  bio: "Count, the duke's treasurer at Ląd, to whom Duke Bolesław gave the village of Trąbczyn by hereditary right, free of the ducal dues, at Dłusk on 27 March 1276."
-  bio_de: "Graf Mikołaj, Schatzmeister des Herzogs in Ląd, dem Herzog Bolesław am 27. März 1276 in Dłusk das Dorf Trąbczyn zu Erbrecht gab, frei von den herzoglichen Abgaben."
-  span: "1276"
-  letters: [{id: "5", uid: "kdw-5", url: "/documents/kdw/5/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
-- slug: "mikolaj-pleban-sroda"
-  name: "Mikołaj, parish priest of Środa"
-  heading: "Mikołaj (pleban of Środa)"
-  heading_de: "Mikołaj (pleban of Środa)"
-  count: 2
-  docs: 1
-  eras: ["medieval"]
-  bio: "Former parish priest of Środa, to whom Duke Bolesław gave Trąbczyn after Count Janko, son of Szymon; he too died without heirs, before 1276."
-  bio_de: "Ein früherer Pfarrer von Środa, dem Herzog Bolesław Trąbczyn nach Janko, dem Sohn des Szymon, gab; auch er starb ohne Erben (Kodeks Dyplomatyczny Wielkopolski, 1276)."
+  bio: "Count and treasurer of Ląd, to whom Duke Bolesław gave the village of Trąbczyn by hereditary right, free of the ducal dues, at Dłusk on 27 March 1276."
+  bio_de: "Graf und Schatzmeister von Ląd, dem Herzog Bolesław am 27. März 1276 in Dłusk das Dorf Trąbczyn zu Erbrecht gab, frei von den herzoglichen Abgaben."
   span: "1276"
   letters: [{id: "5", uid: "kdw-5", url: "/documents/kdw/5/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "mikolaj-z-trabczyna-1415"
   name: "Mikołaj of Trąbczyn (1415)"
-  heading: "Mikołaj of Trąbczyn (1415)"
-  heading_de: "Mikołaj of Trąbczyn (1415)"
+  heading: "Mikołaj of Trąbczyn"
+  heading_de: "Mikołaj von Trąbczyn"
   count: 2
   docs: 1
   eras: ["medieval"]
-  bio: "Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415; he is found from 1402, and later as deputy standard-bearer of Gniezno from 1434 to 1440."
-  bio_de: "Zeuge in Gnesen am 16. April 1415. Die Herausgeber des Kodeks finden ihn seit 1402 und später als Vizebannerträger von Gnesen, 1434 bis 1440."
+  bio: "Nobleman of Trąbczyn, a witness at Gniezno on 16 April 1415. He is recorded from 1402, and from 1434 to 1440 as deputy standard-bearer of Gniezno."
+  bio_de: "Adliger von Trąbczyn, am 16. April 1415 in Gnesen Zeuge. Er ist seit 1402 belegt, von 1434 bis 1440 als Vizebannerträger von Gnesen."
   span: "1415"
   letters: [{id: "17", uid: "kdw-17", url: "/documents/kdw/17/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "mitschke"
@@ -2400,8 +2409,8 @@
   letters: [{id: "2", uid: "ihagrrep7cnr421-2", url: "/documents/ihagrrep7cnr421/2/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "5", uid: "ihagrrep7cnr421-5", url: "/documents/ihagrrep7cnr421/5/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 1}, {id: "4", uid: "ihagrrep7cnr421-4", url: "/documents/ihagrrep7cnr421/4/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "7", uid: "ihagrrep7cnr421-7", url: "/documents/ihagrrep7cnr421/7/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 1}, {id: "1", uid: "ihagrrep7cnr3705-1", url: "/documents/ihagrrep7cnr3705/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3705", n: 1}]
 - slug: "mscichna-z-trabczyna"
   name: "Mścichna, wife of Otto of Trąbczyn"
-  heading: "Mścichna (wife of Otto of Trąbczyn)"
-  heading_de: "Mścichna (wife of Otto of Trąbczyn)"
+  heading: "Mścichna"
+  heading_de: "Mścichna"
   count: 2
   docs: 1
   eras: ["medieval"]
@@ -2506,7 +2515,7 @@
   life: "documented 1434"
   life_de: "belegt 1434"
   bio: "Younger son of Otto of Trąbczyn, brother of Wojciech and Jan."
-  bio_de: "Der jüngere Sohn Ottos von Trąbczyn, von den Herausgebern des Kodeks neben seinen Brüdern Wojciech und Jan genannt."
+  bio_de: "Jüngerer Sohn Ottos von Trąbczyn, Bruder von Wojciech und Jan."
   span: "1434"
   letters: [{id: "19", uid: "kdw-19", url: "/documents/kdw/19/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 1}]
 - slug: "ogrodowicz"
@@ -2572,13 +2581,13 @@
   letters: [{id: "134", uid: "oe1bu9454-134", url: "/documents/oe1bu9454/134/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "136", uid: "oe1bu9454-136", url: "/documents/oe1bu9454/136/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "284", uid: "oe1bu9454-284", url: "/documents/oe1bu9454/284/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "288", uid: "oe1bu9454-288", url: "/documents/oe1bu9454/288/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}]
 - slug: "otto-z-trabczyna"
   name: "Otto, heir of Trąbczyn"
-  heading: "Otto (heir of Trąbczyn)"
-  heading_de: "Otto (heir of Trąbczyn)"
+  heading: "Otto of Trąbczyn"
+  heading_de: "Otto von Trąbczyn"
   count: 2
   docs: 1
   eras: ["medieval"]
-  bio: "Owner of Trąbczyn, found until 1426, in whose house there his son Wojciech made his brother Jan his proxy on 15 May 1434. The Trąmpczyński family's by-name Otto goes back to him."
-  bio_de: "Erbe von Trąbczyn, in dessen Haus dort sein Sohn Wojciech am 15. Mai 1434 seinen Bruder Jan zum Bevollmächtigten machte. Die Herausgeber des Kodeks finden ihn bis 1426."
+  bio: "Owner of Trąbczyn, recorded until 1426, in whose house there his son Wojciech made his brother Jan his proctor on 15 May 1434. The Trąmpczyński family's by-name Otto goes back to him."
+  bio_de: "Erbe von Trąbczyn, bis 1426 belegt, in dessen Haus dort sein Sohn Wojciech am 15. Mai 1434 seinen Bruder Jan zum Bevollmächtigten machte. Der Beiname Otto der Familie Trąmpczyński geht auf ihn zurück."
   span: "1434"
   letters: [{id: "19", uid: "kdw-19", url: "/documents/kdw/19/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "paprocki"
@@ -2739,8 +2748,8 @@
   letters: [{id: "1", uid: "app53170koningr136-1", url: "/documents/app53170koningr136/1/", unit_label: "53/17/0/-/Konin Gr.136", n: 1}, {id: "1", uid: "app5321pyzdrygr75-1", url: "/documents/app5321pyzdrygr75/1/", unit_label: "53/21/0/-/Pyzdry Gr.75", n: 9}, {id: "3", uid: "app53170koningr117-3", url: "/documents/app53170koningr117/3/", unit_label: "53/17/0/-/Konin Gr.117", n: 5}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 4}, {id: "24", uid: "app53170koningr118-24", url: "/documents/app53170koningr118/24/", unit_label: "53/17/0/-/Konin Gr.118", n: 7}, {id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 1}]
 - slug: "przedpelk-z-trabczyna"
   name: "Przedpełk, heir of Trąbczyn"
-  heading: "Przedpełk (heir of Trąbczyn)"
-  heading_de: "Przedpełk (heir of Trąbczyn)"
+  heading: "Przedpełk of Trąbczyn"
+  heading_de: "Przedpełk von Trąbczyn"
   count: 2
   docs: 1
   eras: ["medieval"]
@@ -3431,17 +3440,6 @@
   bio_de: "Bartłomiej Szepczyński von Trąbczyn, vereidigter Gerichtsbote. Er besichtigte 1754 das Gut Trąbczyn für Katarzyna Prusimska und berichtete 1767 zweimal für Antoni Prusimski über den Damm, der die Olęder-Siedler überschwemmte."
   span: "1754–1783"
   letters: [{id: "1", uid: "app53170koningr136-1", url: "/documents/app53170koningr136/1/", unit_label: "53/17/0/-/Konin Gr.136", n: 2}, {id: "1", uid: "app53170koningr114-1", url: "/documents/app53170koningr114/1/", unit_label: "53/17/0/-/Konin Gr.114", n: 1}, {id: "2", uid: "app53170koningr114-2", url: "/documents/app53170koningr114/2/", unit_label: "53/17/0/-/Konin Gr.114", n: 1}, {id: "8", uid: "app53170koningr115-8", url: "/documents/app53170koningr115/8/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "8", uid: "app53170koningr116-8", url: "/documents/app53170koningr116/8/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "2", uid: "app53170koningr117-2", url: "/documents/app53170koningr117/2/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "6", uid: "app53170koningr117-6", url: "/documents/app53170koningr117/6/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "11", uid: "app53170koningr117-11", url: "/documents/app53170koningr117/11/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "12", uid: "app53170koningr117-12", url: "/documents/app53170koningr117/12/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "24", uid: "app53170koningr118-24", url: "/documents/app53170koningr118/24/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "1", uid: "app53170koningr153-1", url: "/documents/app53170koningr153/1/", unit_label: "53/17/0/-/Konin Gr.153", n: 1}, {id: "2", uid: "app53170koningr153-2", url: "/documents/app53170koningr153/2/", unit_label: "53/17/0/-/Konin Gr.153", n: 1}, {id: "27", uid: "app53170koningr118-27", url: "/documents/app53170koningr118/27/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "4", uid: "app53170koningr119-4", url: "/documents/app53170koningr119/4/", unit_label: "53/17/0/-/Konin Gr.119", n: 1}, {id: "5", uid: "app53170koningr119-5", url: "/documents/app53170koningr119/5/", unit_label: "53/17/0/-/Konin Gr.119", n: 1}]
-- slug: "janko-syn-szymona"
-  name: "Janko, son of Szymon"
-  heading: "Szymon, Janko syn"
-  heading_de: "Szymon, Janko syn"
-  count: 2
-  docs: 1
-  eras: ["medieval"]
-  bio: "Count, to whom Duke Bolesław had given Trąbczyn before 1276. He died without children, and the village returned to the duke."
-  bio_de: "Graf Janko, Sohn des Szymon, dem Herzog Bolesław Trąbczyn vor 1276 gegeben hatte. Er starb kinderlos, und das Dorf fiel an den Herzog zurück (Kodeks Dyplomatyczny Wielkopolski, 1276)."
-  span: "1276"
-  letters: [{id: "5", uid: "kdw-5", url: "/documents/kdw/5/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 2}]
 - slug: "talleyrand"
   name: "Talleyrand"
   heading: "Talleyrand-Périgord, Charles-Maurice de"
@@ -3760,7 +3758,7 @@
 - slug: "wojciech-z-trabczyna"
   name: "Wojciech of Trąbczyn, canon of Kruszwica"
   heading: "Wojciech of Trąbczyn"
-  heading_de: "Wojciech of Trąbczyn"
+  heading_de: "Wojciech von Trąbczyn"
   count: 5
   docs: 1
   eras: ["medieval"]
