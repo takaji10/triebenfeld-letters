@@ -249,17 +249,6 @@
    "doc_line": 62
   },
   {
-   "entity": "gaertner",
-   "display": "Gärtner (Geh. Rath)",
-   "kind": "person",
-   "surface": "Gärtner",
-   "page": 3,
-   "page_id": "0105_a2",
-   "scan": "Oe_1_Bu_9454_0105_a2-L55_03.jpg",
-   "line": 4149,
-   "doc_line": 64
-  },
-  {
    "entity": "goetzen",
    "display": "Graf Götzen",
    "kind": "person",
@@ -658,8 +647,8 @@
    "page": 3
   },
   {
-   "entity": "gaertner",
-   "display": "Gärtner (Geh. Rath)",
+   "entity": "",
+   "display": "Gärtner",
    "kind": "person",
    "surface_de": "Gärtner",
    "surface_en": "Gärtner",

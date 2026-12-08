@@ -104,17 +104,6 @@
  ],
  "mentions": [
   {
-   "entity": "kuester",
-   "display": "Küster",
-   "kind": "person",
-   "surface": "Küster",
-   "page": 1,
-   "page_id": "0318_a",
-   "scan": "AGAD_1_432_0_1_139_0318_a-L1_01.jpg",
-   "line": 25,
-   "doc_line": 23
-  },
-  {
    "entity": "manitius",
    "display": "Superintendent Pastor Manitius",
    "kind": "person",

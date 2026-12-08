@@ -232,8 +232,8 @@
   eras: ["restitution"]
   life: "1769-1835"
   life_de: "1769-1835"
-  bio: "Count, Prussian minister of foreign affairs from 1818 to 1832. In 1819 the Russian envoy Alopeus sent him a report from Warsaw supporting Michalina Miączyńska's claim against Prussia, and Prussia's refusal was drafted in his name."
-  bio_de: "Graf Christian Günther von Bernstorff, preußischer Außenminister von 1818 bis 1832. 1819 übersandte ihm der russische Gesandte Alopeus einen Bericht aus Warschau, der die Forderung der Michalina Miączyńska unterstützte, und die Ablehnung wurde in seinem Namen entworfen."
+  bio: "Prussian minister of foreign affairs from 1818 to 1832. In 1819 the Russian envoy Alopeus sent him a report from Warsaw supporting Michalina Miączyńska's claim against Prussia, and Prussia's refusal was drafted in his name."
+  bio_de: "Preußischer Außenminister von 1818 bis 1832. 1819 übersandte ihm der russische Gesandte Alopeus einen Bericht aus Warschau, der die Forderung der Michalina Miączyńska unterstützte, und die Ablehnung wurde in seinem Namen entworfen."
   span: "1819"
   letters: [{id: "1", uid: "iiihamdaiiinr12366-1", url: "/documents/iiihamdaiiinr12366/1/", unit_label: "III. HA MdA, III. Nr. 12366", n: 2}]
 - slug: "bertrand"
@@ -347,13 +347,13 @@
   letters: [{id: "1", uid: "ihagrrep7cnr3570-1", url: "/documents/ihagrrep7cnr3570/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3570", n: 5}]
 - slug: "boerner"
   name: "Superintendent von Boerner"
-  heading: "Boerner, Superintendent von"
-  heading_de: "Boerner, Superintendent von"
+  heading: "Boerner"
+  heading_de: "Boerner"
   count: 2
   docs: 2
   eras: ["wlodzimierz"]
-  bio: "Superintendent at Płock, who received the collections of the Evangelical parishes of Zagórów and Pyzdry for the widows' and orphans' fund in 1882. Probably Ignatius Karl Wilhelm Boerner, superintendent of the Płock diocese."
-  bio_de: "Superintendent von Boerner in Płock erhielt 1882 die Kollekten für die Witwen- und Waisenkasse aus Zagórów und Pyzdry. Kneifel nennt Ignatius Karl Wilhelm Boerner als Superintendenten der Plocker Diözese; die Gleichsetzung wird in den Dokumenten nicht vorgenommen."
+  bio: "Superintendent at Płock, who received the collection of the Evangelical parishes of Zagórów and Pyzdry for the widows' and orphans' fund in 1882. Kneifel (1964) names an Ignatius Karl Wilhelm Boerner as superintendent of the Płock diocese; whether he is the same man is not settled."
+  bio_de: "Superintendent in Płock, der 1882 die Kollekten der evangelischen Gemeinden Zagórów und Pyzdry für die Witwen- und Waisenkasse erhielt. Kneifel (1964) nennt einen Ignatius Karl Wilhelm Boerner als Superintendenten der Plocker Diözese; ob er derselbe Mann ist, steht nicht fest."
   span: "1882"
   letters: [{id: "1", uid: "agad14320139-1", url: "/documents/agad14320139/1/", unit_label: "1/432/0/1/139, scans 128-130", n: 1}, {id: "2", uid: "agad14320139-2", url: "/documents/agad14320139/2/", unit_label: "1/432/0/1/139, scans 128-130", n: 1}]
 - slug: "boguslawski"
@@ -365,8 +365,8 @@
   eras: ["prusimski-boundary"]
   life: "documented 1791"
   life_de: "belegt 1791"
-  bio: "Benefactor of the church of Trąbczyn, who placed 250 złoty for Masses there."
-  bio_de: "Ein Wohltäter der Kirche von Trąbczyn, durch den 250 Gulden für Messen angelegt wurden, wie die Visitation von 1791 festhält."
+  bio: "Benefactor of the church of Trąbczyn, who placed 250 złoty there in or about 1668, from which 21 złoty is due for saying 52 Masses. Who he was is not known."
+  bio_de: "Wohltäter der Kirche von Trąbczyn, der dort um 1668 250 Gulden anlegte, von denen 21 Gulden für 52 heilige Messen geschuldet werden. Wer er war, ist nicht bekannt."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "boidelang"
@@ -513,8 +513,8 @@
   eras: ["prusimski-boundary"]
   life: "documented 1644-1791"
   life_de: "belegt 1644-1791"
-  bio: "The family that owned Łukom, the estate next to Trąbczyn, and was at law with the owners of Trąbczyn over the boundary for two centuries, among them Jerzy in 1644, the brothers Franciszek and Józef Ścibor in 1728, and the brothers Stanisław Ścibor, Treasurer of Wschowa, and Heliodor, a canon, from the 1760s until the Crown Tribunal fixed the boundary in 1782. Each has his own entry; this one gathers the mentions of the family that name no one in particular."
-  bio_de: "Die Familie, der Łukomia gehörte, das Nachbargut von Trąbczyn, und die zwei Jahrhunderte lang mit dessen Besitzern um die Grenze stritt. Jerzy Chełmski erwirkte 1644 Versäumnisurteile gegen die Trąmpczyński. Stanisław Ścibor Chełmski hielt 1761 in Pyzdry die Pottasche der Katarzyna Prusimska an. Die Brüder Heliodor und Stanisław Chełmski waren die Gegenseite im Grenzstreit, den eine Kommission 1775 gegen sie entschied. Stanisław, Schatzmeister von Wschowa, der einen eigenen Eintrag hat, lieh Antoni Prusimski 1794 12.000 Dukaten auf Trąbczyn und stritt darum bis 1799 mit Hohenlohe-Ingelfingen und dem Fiskus."
+  bio: "The family that owned Łukom and Łomowo, the estates next to Trąbczyn, and quarrelled with the owners of Trąbczyn over ground and boundary from 1644 to 1782. In 1644 Jerzy Chełmski won a judgment by default against the Trąmpczyński brothers of Trąbczyn, and in 1728 the brothers Franciszek and Józef Ścibor Chełmski sued Krzysztof Prusimski of Trąbczyn and his son Antoni. In 1761 Stanisław Ścibor Chełmski had the potash of Katarzyna Prusimska seized near Pyzdry. From the 1760s Stanisław, Treasurer of Wschowa, and his brother Heliodor, a canon of Chełmno, stood against Antoni Prusimski until the Crown Tribunal fixed the boundary in 1782. In 1794 Stanisław lent Antoni Prusimski 12,000 ducats on Trąbczyn and pursued the Prussian treasury for the sum until the King refused his claim in 1799."
+  bio_de: "Die Familie, der Łukom und Łomowo gehörten, die Nachbargüter von Trąbczyn, und die von 1644 bis 1782 mit den Besitzern von Trąbczyn um Grund und Grenze stritt. 1644 erwirkte Jerzy Chełmski ein Versäumnisurteil gegen die Brüder Trąmpczyński von Trąbczyn, und 1728 verklagten die Brüder Franciszek und Józef Ścibor Chełmski Krzysztof Prusimski von Trąbczyn und dessen Sohn Antoni. 1761 ließ Stanisław Ścibor Chełmski bei Pyzdry die Pottasche der Katarzyna Prusimska beschlagnahmen. Seit den 1760er Jahren standen Stanisław, Schatzmeister von Wschowa, und sein Bruder Heliodor, ein Domherr von Chełmno, gegen Antoni Prusimski, bis das Krontribunal 1782 die Grenze festlegte. 1794 lieh Stanisław Antoni Prusimski 12.000 Dukaten auf Trąbczyn und verfolgte den preußischen Fiskus um diese Summe, bis der König 1799 seinen Anspruch abwies."
   span: "1644–1791"
   letters: [{id: "1", uid: "app536036-1", url: "/documents/app536036/1/", unit_label: "APP 53/6/0/-/36", n: 1}, {id: "1", uid: "app536040-1", url: "/documents/app536040/1/", unit_label: "APP 53/6/0/-/40", n: 3}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 4}, {id: "21", uid: "app53170koningr118-21", url: "/documents/app53170koningr118/21/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}]
 - slug: "franciszek-chelmski"
@@ -524,8 +524,8 @@
   count: 4
   docs: 1
   eras: ["prusimski-boundary"]
-  bio: "Owner of Łukom and Łomowo with his brother Józef. In 1728 the brothers sued Krzysztof Prusimski of Trąbczyn and his son Antoni for burning their shingles and a hut, seizing four oxen and carting off hay from the ground both estates claimed, and the land court at Konin sent a sworn commissioner to decide whose it was."
-  bio_de: "Erbe von Łukom und Łomowo mit seinem Bruder Józef. 1728 verklagten die Brüder Krzysztof Prusimski von Trąbczyn und dessen Sohn Antoni wegen verbrannter Schindeln, geraubter Ochsen und weggefahrenen Heus vom strittigen Grund; das Landgericht Konin schickte einen vereidigten Kommissar, der über das Eigentum entscheiden sollte."
+  bio: "Joint heir of Łukom and Łomowo with his brother Józef. In 1728 the brothers accused Krzysztof Prusimski of Trąbczyn and his son Antoni of having shingles and a hut on their ground burned, four oxen seized and hay carted away from ground that, the brothers said, had belonged to Łukom from of old. The land court at Konin ruled that a sworn commissioner, on whom both sides agreed, was to go onto the disputed ground with two friends of each side, examine witnesses on oath and decide the ownership and the damage; Józef appeared in court for them both."
+  bio_de: "Miterbe von Łukom und Łomowo mit seinem Bruder Józef. 1728 beschuldigten die Brüder Krzysztof Prusimski von Trąbczyn und dessen Sohn Antoni, Schindeln und eine Hütte auf ihrem Grund haben verbrennen, vier Ochsen wegnehmen und Heu abfahren zu lassen von Boden, der nach Angabe der Brüder seit alters zu Łukom gehörte. Das Landgericht Konin entschied, dass ein vereidigter Kommissar, auf den sich beide Seiten geeinigt hatten, mit je zwei Vertrauensleuten beider Seiten auf den strittigen Grund gehen, Zeugen unter Eid verhören und über das Eigentum und den Schaden entscheiden sollte; Józef erschien für beide Brüder vor Gericht."
   span: "1728"
   letters: [{id: "1", uid: "app536040-1", url: "/documents/app536040/1/", unit_label: "APP 53/6/0/-/40", n: 4}]
 - slug: "heliodor-chelmski"
@@ -537,8 +537,8 @@
   eras: ["prusimski-boundary"]
   life: "documented 1776"
   life_de: "belegt 1776"
-  bio: "Canon, brother of Stanisław Ścibor Chełmski of Łukom, and with him the losing party when a commission appointed by the Polish parliament fixed the boundary between Trąbczyn and Łukom in 1775."
-  bio_de: "Domherr, Bruder des Stanisław Ścibor Chełmski auf Łukom und mit ihm die Gegenseite, als eine vom polnischen Reichstag eingesetzte Kommission 1775 die Grenze zwischen Trąbczyn und Łukomia festlegte und gegen sie entschied."
+  bio: "Canon of Chełmno and, with his brother Stanisław Ścibor Chełmski, joint heir of Łukomia, the estate beside Trąbczyn. In 1775 Antoni Prusimski, Starost of Niszczewice and owner of Trąbczyn, cited both brothers before the commission appointed by parliament to fix the boundary between the two estates. The decree speaks of them as joint heirs only 'at that time', names Stanisław alone as the heir of Łukomia, and lays its sentences on him alone."
+  bio_de: "Domherr von Chełmno und mit seinem Bruder Stanisław Ścibor Chełmski Miterbe von Łukomia, dem Nachbargut von Trąbczyn. 1775 lud Antoni Prusimski, Starost von Niszczewice und Besitzer von Trąbczyn, beide Brüder vor die vom Reichstag eingesetzte Kommission zur Festlegung der Grenze zwischen den beiden Gütern. Das Dekret nennt sie nur „damals“ Miterben, bezeichnet Stanisław allein als Erben von Łukomia und legt seine Strafen allein ihm auf."
   span: "1776"
   letters: [{id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 2}]
 - slug: "jerzy-chelmski"
@@ -550,8 +550,8 @@
   eras: ["prusimski-boundary"]
   life: "documented 1644-1776"
   life_de: "belegt 1644-1776"
-  bio: "Owner of Łukom, the estate next to Trąbczyn, in 1644 and an ancestor of Stanisław Chełmski. He sued the four Otto-Trąmpczyński brothers of Trąbczyn and their mother for cutting boundary marks into the trees of his wood to claim his ground and for felling his timber, and the land court at Konin gave judgment against them by default."
-  bio_de: "Besitzer von Łukom, dem Nachbargut von Trąbczyn, im Jahr 1644. Er verklagte die vier Brüder Otto-Trąmpczyński von Trąbczyn und ihre Mutter, weil sie Grenzzeichen in die Bäume seines Waldes hatten schneiden lassen und sein Holz fällten; das Landgericht Konin urteilte in ihrer Abwesenheit gegen sie."
+  bio: "Owner of Łukom, the estate next to Trąbczyn, in 1644. That year he sued the four Otto-Trąmpczyński brothers of Trąbczyn, sons of Stanisław, and their mother Anna for having had about eighty notches cut into the trees of his pinewood in the manner of boundary marks, to add a great part of his ground to theirs, and the land court at Konin condemned them by default when they did not appear. The Trąmpczyński side in turn obtained default decrees against him in 1644 for hunting game and cutting timber in the Trąbczyn woodland."
+  bio_de: "Besitzer von Łukom, dem Nachbargut von Trąbczyn, im Jahr 1644. In diesem Jahr verklagte er die vier Brüder Otto-Trąmpczyński von Trąbczyn, Söhne des Stanisław, und ihre Mutter Anna, weil sie in die Bäume seines Kiefernwaldes etwa achtzig Kerben nach Art von Grenzzeichen hatten schneiden lassen, um einen großen Teil seines Grundes zu dem ihren zu schlagen; das Landgericht Konin verurteilte sie in Abwesenheit, da sie nicht erschienen. Die Seite der Trąmpczyński erwirkte ihrerseits im selben Jahr Versäumnisurteile gegen ihn wegen Jagens von Wild und Fällens von Holz im Wald von Trąbczyn."
   span: "1644–1776"
   letters: [{id: "1", uid: "app536036-1", url: "/documents/app536036/1/", unit_label: "APP 53/6/0/-/36", n: 1}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 3}]
 - slug: "jozef-chelmski"
@@ -563,8 +563,8 @@
   eras: ["prusimski-boundary"]
   life: "documented 1728-1776"
   life_de: "belegt 1728-1776"
-  bio: "Owner of Łukom and Łomowo with his brother Franciszek, for whom he appeared in person in their suit of 1728 against Krzysztof and Antoni Prusimski of Trąbczyn over the ground between Łukom and Trąbczyn that both estates claimed."
-  bio_de: "Erbe von Łukom und Łomowo mit seinem Bruder Franciszek, für den er 1728 im Prozess gegen Krzysztof und Antoni Prusimski um den strittigen Grund zwischen Łukom und Trąbczyn persönlich erschien."
+  bio: "Joint heir of Łukom and Łomowo with his brother Franciszek. In 1728 he appeared in person at the land court of Konin, for himself and for Franciszek, in their suit against Krzysztof Prusimski of Trąbczyn and his son Antoni over the ground between Łukom and Trąbczyn that both estates claimed. The brothers charged Prusimski, among other things, with having plotted against Józef's life."
+  bio_de: "Miterbe von Łukom und Łomowo mit seinem Bruder Franciszek. 1728 erschien er persönlich vor dem Landgericht Konin, für sich und für Franciszek, in ihrem Prozess gegen Krzysztof Prusimski von Trąbczyn und dessen Sohn Antoni um den Grund zwischen Łukom und Trąbczyn, den beide Güter beanspruchten. Die Brüder beschuldigten Prusimski unter anderem, einen Anschlag auf Józefs Leben geplant zu haben."
   span: "1728–1776"
   letters: [{id: "1", uid: "app536040-1", url: "/documents/app536040/1/", unit_label: "APP 53/6/0/-/40", n: 4}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 1}]
 - slug: "stanislaw-chelmski"
@@ -578,8 +578,8 @@
   relevant_rank: 7
   life: "documented 1763-1815"
   life_de: "belegt 1763-1815"
-  bio: "Treasurer of Wschowa, owner of Łukom, Łomowo, Imielno and Bukowo, the estates next to Trąbczyn, and for thirty years Antoni Prusimski's adversary at law. From 1766 to 1788 the two fought over woods, boundary mounds and the line between their lands before the courts of Konin and Kalisz, and with his brother, the canon Heliodor, he was the other party when a royal commission fixed the boundary between Trąbczyn and Łukom in 1775. In June 1794 he lent Prusimski 12,000 ducats and was to hold Trąbczyn until repaid (Triebenfeld's memorandum of 1815 gives 36,000 ducats; the government file's 12,000 is likely right, and why Triebenfeld wrote another sum is unknown). After Prussia confiscated the estate he had to give it up to Prince Hohenlohe-Ingelfingen; he sued the Prussian treasury, and the King refused his claim in 1799."
-  bio_de: "Stanisław Ścibor Chełmski auf Łukom, Schatzmeister von Wschowa, Erbe von Łukomia, Łomowo, Imielno und Bukowo, den Nachbargütern von Trąbczyn, und dreißig Jahre lang Antoni Prusimskis Nachbar vor Gericht. Die Gerichtsbücher von Konin und Kalisch verzeichnen ihre Prozesse um Wälder, Grenzhügel und Grenzen von 1766 bis 1788, und mit seinem Bruder, dem Domherrn Heliodor, war er die Gegenseite, als eine Kommission 1775 die Grenze zwischen Trąbczyn und Łukomia festlegte. Im Juni 1794 lieh er Prusimski 12.000 Dukaten mit dem Recht, Trąbczyn bis zur Rückzahlung zu besitzen (Triebenfelds Denkschrift von 1815 nennt 36.000 Dukaten; wahrscheinlich ist die Zahl der Regierungsakte richtig, doch ist unbekannt, weshalb Triebenfeld eine andere Summe schrieb). Nach der Konfiskation musste er das Gut Hohenlohe-Ingelfingen räumen, verklagte den Fiskus und wurde 1799 vom König abgewiesen."
+  bio: "Treasurer of Wschowa and owner of Łukom, Łomów, Imielno and Bukowo, the estates next to Trąbczyn, and from the 1760s to 1788 the adversary at law of Antoni Prusimski, Starost of Niszczewice and owner of Trąbczyn. They fought before the courts of Konin and Kalisz and the Crown Tribunal over woods, boundary mounds, the Lusnia wood with its twelve Olęder settlers, which was handed to Chełmski in 1771, and the line between their lands. With his brother, the canon Heliodor, he was the other party when the commission appointed by parliament split in 1775 and gave two contradictory decrees, and the Crown Tribunal fixed the line in 1782. In June 1794 he lent Prusimski 12,000 ducats and was to hold Trąbczyn until repaid (in a memorandum of 1815 the Prussian war councillor Peter Friedrich von Triebenfeld gave the sum as 36,000 ducats). After Prusimski was charged with taking part in the uprising of 1794 and Prussia confiscated his estates, Chełmski had to give Trąbczyn up to the Prussian general to whom the King had given it; he sued the Prussian treasury, and the King refused his claim in 1799."
+  bio_de: "Schatzmeister von Wschowa und Besitzer von Łukom, Łomów, Imielno und Bukowo, den Nachbargütern von Trąbczyn, und von den 1760er Jahren bis 1788 der Gegner Antoni Prusimskis, des Starosten von Niszczewice und Besitzers von Trąbczyn, vor Gericht. Sie stritten vor den Gerichten von Konin und Kalisch und vor dem Krontribunal um Wälder, Grenzhügel, den Lusnia-Wald mit seinen zwölf Olęder-Siedlern, der Chełmski 1771 übergeben wurde, und den Verlauf der Grenze zwischen ihren Ländereien. Mit seinem Bruder, dem Domherrn Heliodor, war er die Gegenseite, als sich die vom Reichstag eingesetzte Kommission 1775 spaltete und zwei einander widersprechende Dekrete erließ, und das Krontribunal legte die Grenze 1782 fest. Im Juni 1794 lieh er Prusimski 12.000 Dukaten und sollte Trąbczyn bis zur Rückzahlung innehaben (in einer Denkschrift von 1815 nannte der preußische Kriegsrat Peter Friedrich von Triebenfeld die Summe 36.000 Dukaten). Nachdem Prusimski der Teilnahme am Aufstand von 1794 beschuldigt worden war und Preußen seine Güter eingezogen hatte, musste Chełmski Trąbczyn dem preußischen General herausgeben, dem der König es geschenkt hatte; er verklagte den preußischen Fiskus, und der König wies seinen Anspruch 1799 ab."
   span: "1763–1815"
   letters: [{id: "1", uid: "app536045-1", url: "/documents/app536045/1/", unit_label: "APP 53/6/0/-/45", n: 2}, {id: "1", uid: "app53170koningr115-1", url: "/documents/app53170koningr115/1/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "2", uid: "app53170koningr115-2", url: "/documents/app53170koningr115/2/", unit_label: "53/17/0/-/Konin Gr.115", n: 3}, {id: "1", uid: "app5321pyzdrygr75-1", url: "/documents/app5321pyzdrygr75/1/", unit_label: "53/21/0/-/Pyzdry Gr.75", n: 1}, {id: "1", uid: "app53150kaliszgr414-1", url: "/documents/app53150kaliszgr414/1/", unit_label: "53/15/0/-/Kalisz Gr.414", n: 7}, {id: "1", uid: "app53170koningr142-1", url: "/documents/app53170koningr142/1/", unit_label: "53/17/0/-/Konin Gr.142", n: 3}, {id: "2", uid: "app53170koningr142-2", url: "/documents/app53170koningr142/2/", unit_label: "53/17/0/-/Konin Gr.142", n: 2}, {id: "4", uid: "app53170koningr115-4", url: "/documents/app53170koningr115/4/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "5", uid: "app53170koningr115-5", url: "/documents/app53170koningr115/5/", unit_label: "53/17/0/-/Konin Gr.115", n: 3}, {id: "6", uid: "app53170koningr115-6", url: "/documents/app53170koningr115/6/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "7", uid: "app53170koningr115-7", url: "/documents/app53170koningr115/7/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "8", uid: "app53170koningr115-8", url: "/documents/app53170koningr115/8/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "9", uid: "app53170koningr115-9", url: "/documents/app53170koningr115/9/", unit_label: "53/17/0/-/Konin Gr.115", n: 4}, {id: "10", uid: "app53170koningr115-10", url: "/documents/app53170koningr115/10/", unit_label: "53/17/0/-/Konin Gr.115", n: 3}, {id: "2", uid: "app53170koningr116-2", url: "/documents/app53170koningr116/2/", unit_label: "53/17/0/-/Konin Gr.116", n: 2}, {id: "3", uid: "app53170koningr116-3", url: "/documents/app53170koningr116/3/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "4", uid: "app53170koningr116-4", url: "/documents/app53170koningr116/4/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "7", uid: "app53170koningr116-7", url: "/documents/app53170koningr116/7/", unit_label: "53/17/0/-/Konin Gr.116", n: 3}, {id: "9", uid: "app53170koningr116-9", url: "/documents/app53170koningr116/9/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "10", uid: "app53170koningr116-10", url: "/documents/app53170koningr116/10/", unit_label: "53/17/0/-/Konin Gr.116", n: 2}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 152}, {id: "1", uid: "app53150kaliszgr425-1", url: "/documents/app53150kaliszgr425/1/", unit_label: "53/15/0/-/Kalisz Gr.425", n: 2}, {id: "11", uid: "app53170koningr116-11", url: "/documents/app53170koningr116/11/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "12", uid: "app53170koningr116-12", url: "/documents/app53170koningr116/12/", unit_label: "53/17/0/-/Konin Gr.116", n: 3}, {id: "1", uid: "app536046-1", url: "/documents/app536046/1/", unit_label: "APP 53/6/0/-/46", n: 5}, {id: "2", uid: "app536046-2", url: "/documents/app536046/2/", unit_label: "APP 53/6/0/-/46", n: 2}, {id: "1", uid: "app53170koningr117-1", url: "/documents/app53170koningr117/1/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "3", uid: "app53170koningr117-3", url: "/documents/app53170koningr117/3/", unit_label: "53/17/0/-/Konin Gr.117", n: 8}, {id: "2", uid: "app53170koningr117-2", url: "/documents/app53170koningr117/2/", unit_label: "53/17/0/-/Konin Gr.117", n: 6}, {id: "4", uid: "app53170koningr117-4", url: "/documents/app53170koningr117/4/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "5", uid: "app53170koningr117-5", url: "/documents/app53170koningr117/5/", unit_label: "53/17/0/-/Konin Gr.117", n: 3}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 7}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 7}, {id: "9", uid: "app53170koningr117-9", url: "/documents/app53170koningr117/9/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "10", uid: "app53170koningr117-10", url: "/documents/app53170koningr117/10/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "12", uid: "app53170koningr117-12", url: "/documents/app53170koningr117/12/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "1", uid: "app53170koningr118-1", url: "/documents/app53170koningr118/1/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "3", uid: "app53170koningr118-3", url: "/documents/app53170koningr118/3/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "5", uid: "app53170koningr118-5", url: "/documents/app53170koningr118/5/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "7", uid: "app53170koningr118-7", url: "/documents/app53170koningr118/7/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "8", uid: "app53170koningr118-8", url: "/documents/app53170koningr118/8/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "9", uid: "app53170koningr118-9", url: "/documents/app53170koningr118/9/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "26", uid: "app53170koningr118-26", url: "/documents/app53170koningr118/26/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "11", uid: "app53170koningr118-11", url: "/documents/app53170koningr118/11/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "13", uid: "app53170koningr118-13", url: "/documents/app53170koningr118/13/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "14", uid: "app53170koningr118-14", url: "/documents/app53170koningr118/14/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "15", uid: "app53170koningr118-15", url: "/documents/app53170koningr118/15/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "16", uid: "app53170koningr118-16", url: "/documents/app53170koningr118/16/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "17", uid: "app53170koningr118-17", url: "/documents/app53170koningr118/17/", unit_label: "53/17/0/-/Konin Gr.118", n: 4}, {id: "18", uid: "app53170koningr118-18", url: "/documents/app53170koningr118/18/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "20", uid: "app53170koningr118-20", url: "/documents/app53170koningr118/20/", unit_label: "53/17/0/-/Konin Gr.118", n: 4}, {id: "21", uid: "app53170koningr118-21", url: "/documents/app53170koningr118/21/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "23", uid: "app53170koningr118-23", url: "/documents/app53170koningr118/23/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "22", uid: "app53170koningr118-22", url: "/documents/app53170koningr118/22/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "1", uid: "app53170koningr153-1", url: "/documents/app53170koningr153/1/", unit_label: "53/17/0/-/Konin Gr.153", n: 50}, {id: "2", uid: "app53170koningr153-2", url: "/documents/app53170koningr153/2/", unit_label: "53/17/0/-/Konin Gr.153", n: 4}, {id: "29", uid: "app53170koningr118-29", url: "/documents/app53170koningr118/29/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "27", uid: "app53170koningr118-27", url: "/documents/app53170koningr118/27/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "28", uid: "app53170koningr118-28", url: "/documents/app53170koningr118/28/", unit_label: "53/17/0/-/Konin Gr.118", n: 6}, {id: "1", uid: "app53170koningr119-1", url: "/documents/app53170koningr119/1/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "2", uid: "app53170koningr119-2", url: "/documents/app53170koningr119/2/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "3", uid: "app53170koningr119-3", url: "/documents/app53170koningr119/3/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "4", uid: "app53170koningr119-4", url: "/documents/app53170koningr119/4/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "5", uid: "app53170koningr119-5", url: "/documents/app53170koningr119/5/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "6", uid: "app53170koningr119-6", url: "/documents/app53170koningr119/6/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "1", uid: "app536047-1", url: "/documents/app536047/1/", unit_label: "APP 53/6/0/-/47", n: 7}, {id: "7", uid: "app53170koningr119-7", url: "/documents/app53170koningr119/7/", unit_label: "53/17/0/-/Konin Gr.119", n: 5}, {id: "8", uid: "app53170koningr119-8", url: "/documents/app53170koningr119/8/", unit_label: "53/17/0/-/Konin Gr.119", n: 1}, {id: "2", uid: "app53170koningr120-2", url: "/documents/app53170koningr120/2/", unit_label: "53/17/0/-/Konin Gr.120", n: 2}, {id: "1", uid: "app53170koningr121-1", url: "/documents/app53170koningr121/1/", unit_label: "53/17/0/-/Konin Gr.121", n: 2}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 2}, {id: "75", uid: "oe1bu9454-75", url: "/documents/oe1bu9454/75/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "102", uid: "oe1bu9454-102", url: "/documents/oe1bu9454/102/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "6", uid: "ihagrrep7cnr421-6", url: "/documents/ihagrrep7cnr421/6/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 5}, {id: "2", uid: "ihagrrep7cnr421-2", url: "/documents/ihagrrep7cnr421/2/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 3}, {id: "1", uid: "ihagrrep7cnr421-1", url: "/documents/ihagrrep7cnr421/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 1}, {id: "3", uid: "ihagrrep7cnr421-3", url: "/documents/ihagrrep7cnr421/3/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "5", uid: "ihagrrep7cnr421-5", url: "/documents/ihagrrep7cnr421/5/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 3}, {id: "4", uid: "ihagrrep7cnr421-4", url: "/documents/ihagrrep7cnr421/4/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 3}, {id: "7", uid: "ihagrrep7cnr421-7", url: "/documents/ihagrrep7cnr421/7/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 3}, {id: "286", uid: "oe1bu9454-286", url: "/documents/oe1bu9454/286/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "chmara"
@@ -637,10 +637,8 @@
   count: 2
   docs: 1
   eras: ["restitution"]
-  life: "documented 1834"
-  life_de: "belegt 1834"
-  bio: "Prince, a minister of the Kingdom of Poland. In 1818, sharing the view of the commission that settled the Duchy of Warsaw's debts, he laid before the Emperor and King a report on Michalina Miączyńska's petition that the debts charged on Trąbczyn while Prussia held it be laid to Prussia's account. Not further identified, so no dates are given."
-  bio_de: "Fürst Czapski, ein Minister des Königreichs Polen. 1818 legte er, der Meinung der Liquidationskommission folgend, dem Kaiser und König einen entsprechenden Bericht über das Gesuch Miączyńskas vor, die Schulden auf Trąbczyn Preußen auferlegen zu lassen. Der Bericht von 1834 schreibt seinen Namen auf einer Seite Czapyski, auf der nächsten Czapski; beide meinen denselben Mann. Hier nicht weiter festgelegt, darum ohne Jahreszahlen."
+  bio: "Prince and a minister of the Kingdom of Poland, dead by 1834. In 1818 the liquidation commission reported to him on Michalina Miączyńska's petition that the debts charged on Trąbczyn be laid to Prussia's account, and, sharing its opinion in all points, he presented an analogous report to the Emperor and King."
+  bio_de: "Fürst und Minister des Königreichs Polen, 1834 bereits verstorben. 1818 legte ihm die Liquidationskommission ihren Bericht über das Gesuch der Michalina Miączyńska vor, die auf Trąbczyn lastenden Schulden Preußen aufzuerlegen, und er legte, ihrer Meinung in allen Punkten folgend, dem Kaiser und König einen entsprechenden Bericht vor."
   span: "1834"
   letters: [{id: "1", uid: "agad118501169-1", url: "/documents/agad118501169/1/", unit_label: "AGAD 1/185/0/1/169", n: 2}]
 - slug: "czartoryski-teodor"
@@ -653,7 +651,7 @@
   life: "documented 1791"
   life_de: "belegt 1791"
   bio: "Bishop of Poznań, Count of Klewań and Żuków, who in December 1766 gave Józef Zurkowski, later parish priest of Trąbczyn, letters dimissory for his ordination."
-  bio_de: "Teodor Czartoryski, Bischof von Posen, in der Visitation von 1791 „Graf auf Klewań und Żuków“; sie berichtet, dass er dem späteren Pfarrer von Trąbczyn, Józef Zurkowski, im Dezember 1766 das Entlassschreiben für seine Weihe gab."
+  bio_de: "Bischof von Posen, Graf auf Klewań und Żuków, der dem späteren Pfarrer von Trąbczyn, Józef Zurkowski, im Dezember 1766 das Entlassschreiben für seine Weihe gab."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "dabrowski"
@@ -678,8 +676,8 @@
   relevant_rank: 9
   life: "documented 1775-1776"
   life_de: "belegt 1775-1776"
-  bio: "Count of Lubraniec and voivode of Brześć Kujawski. He presided over the royal commission that fixed the boundary between Trąbczyn and its neighbour Łukom in 1775, after two centuries of quarrels between their owners, and signed its decree."
-  bio_de: "Ludwik Dąmbski, Graf von Lubraniec und Woiwode von Brześć Kujawski. Er führte den Vorsitz der Kommission, die 1775 die Grenze zwischen Trąbczyn und Łukomia festlegte, und unterzeichnete ihr Dekret."
+  bio: "Count of Lubraniec, voivode of Brześć Kujawski and Starost of Dybów and Gniewkowo. He presided over the commission appointed by parliament that sat in 1775 on the decades-old boundary dispute between Trąbczyn and its neighbour Łukom, and signed its decree first, as president. In September 1775 he and four fellow commissioners protested at Konin against an act that Stanisław Chełmski of Łukom and the commissioners on his side had made on the disputed ground."
+  bio_de: "Graf von Lubraniec, Woiwode von Brześć Kujawski und Starost von Dybów und Gniewkowo. Er führte den Vorsitz der vom Reichstag eingesetzten Kommission, die 1775 über den jahrzehntealten Grenzstreit zwischen Trąbczyn und dem Nachbargut Łukom verhandelte, und unterzeichnete als Präsident als Erster ihr Dekret. Im September 1775 protestierte er mit vier Mitkommissaren in Konin gegen eine Handlung, die Stanisław Chełmski von Łukom und die Kommissare auf seiner Seite auf dem strittigen Grund vorgenommen hatten."
   span: "1775–1776"
   letters: [{id: "3", uid: "app53170koningr116-3", url: "/documents/app53170koningr116/3/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 4}]
 - slug: "danckelmann"
@@ -748,8 +746,8 @@
   eras: ["restitution"]
   life: "1778-1846"
   life_de: "1778-1846"
-  bio: "Prince, minister of finance of the Kingdom of Poland from 1821 to 1830. In September and November 1830 he answered the banker Weigel himself. He found Weigel's demand of 63,100 thalers for his lost mortgage on Trąbczyn excessive and had the estate valued afresh, because the court valuation Weigel relied on dated from 1803, when land was dear."
-  bio_de: "Fürst Franciszek Ksawery Drucki-Lubecki, von 1821 bis 1830 Finanzminister des Königreichs Polen. Im September und November 1830 antwortete er dem Bankier Weigel selbst. Er hielt die Forderung von 63.100 Talern für überhöht und ließ die Güter von Trąbczyn schätzen, weil die gerichtliche Taxe, auf die Weigel sich stützte, 1803 aufgenommen worden war, als Land teuer war."
+  bio: "Minister of finance of the Kingdom of Poland from 1821 to 1830. In September and November 1830 he answered the banker Weigel himself. He found Weigel's demand of 63,100 thalers for his lost mortgage on Trąbczyn excessive and had the estate valued afresh, because the court valuation Weigel relied on dated from 1803, when land was dear."
+  bio_de: "Finanzminister des Königreichs Polen von 1821 bis 1830. Im September und November 1830 antwortete er dem Bankier Weigel selbst. Er hielt die Forderung von 63.100 Talern für überhöht und ließ die Güter von Trąbczyn schätzen, weil die gerichtliche Taxe, auf die Weigel sich stützte, 1803 aufgenommen worden war, als Land teuer war."
   span: "1830–1834"
   letters: [{id: "6", uid: "iiihamdaiiinr12367-6", url: "/documents/iiihamdaiiinr12367/6/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "7", uid: "iiihamdaiiinr12367-7", url: "/documents/iiihamdaiiinr12367/7/", unit_label: "III. HA MdA, III. Nr. 12367", n: 2}, {id: "8", uid: "iiihamdaiiinr12367-8", url: "/documents/iiihamdaiiinr12367/8/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "1", uid: "agad118501169-1", url: "/documents/agad118501169/1/", unit_label: "AGAD 1/185/0/1/169", n: 1}]
 - slug: "eberhard"
@@ -794,10 +792,8 @@
   count: 2
   docs: 2
   eras: ["restitution"]
-  life: "documented 1830"
-  life_de: "belegt 1830"
-  bio: "Partner of the banker Weigel at Wrocław; the Warsaw authorities called Weigel's claim over Trąbczyn the affair of \"Weigel & Eisenhardt\"."
-  bio_de: "Der Teilhaber des Bankiers Weigel in Wrocław (Breslau). Baron Mohrenheim nennt die von den polnischen Gerichten gelöschte Forderung die Sache „Weigel & Eisenhardt“."
+  bio: "Banker named with the Wrocław banker Weigel in the claim over the mortgage on Trąbczyn that the Polish courts struck out. Baron Mohrenheim spoke in 1830 of the affair of the bankers Weigel and Eisenhardt; who Eisenhardt was beyond that is not known."
+  bio_de: "Bankier, der zusammen mit dem Breslauer Bankier Weigel im Streit um die von den polnischen Gerichten gelöschte Hypothek auf Trąbczyn genannt wird. Baron Mohrenheim sprach 1830 von der Sache der Bankiers Weigel und Eisenhardt; wer Eisenhardt darüber hinaus war, ist nicht bekannt."
   span: "1830"
   letters: [{id: "4", uid: "iiihamdaiiinr12367-4", url: "/documents/iiihamdaiiinr12367/4/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "2", uid: "iiihamdaiiinr12367-2", url: "/documents/iiihamdaiiinr12367/2/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}]
 - slug: "engel"
@@ -808,7 +804,7 @@
   docs: 1
   eras: ["restitution"]
   bio: "President of the Provisional Government that Russia set over the Kingdom of Poland after the rising of 1830 and 1831. On 13 March 1832 he told the Prussian consul general Schmidt that Józef Lubowidzki was to settle the banker Weigel's claim over Trąbczyn."
-  bio_de: "Fjodor Engel, Präsident der Provisorischen Regierung, die Russland nach dem Aufstand von 1830 und 1831 im Königreich Polen einsetzte. Am 13. März 1832 teilte er dem preußischen Generalkonsul Schmidt mit, dass Józef Lubowidzki die Forderung des Bankiers Weigel regeln solle."
+  bio_de: "Präsident der Provisorischen Regierung, die Russland nach dem Aufstand von 1830 und 1831 im Königreich Polen einsetzte. Am 13. März 1832 teilte er dem preußischen Generalkonsul Schmidt mit, dass Józef Lubowidzki die Forderung des Bankiers Weigel regeln solle."
   span: "1832"
   letters: [{id: "9", uid: "iiihamdaiiinr12367-9", url: "/documents/iiihamdaiiinr12367/9/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}]
 - slug: "erbet"
@@ -824,13 +820,13 @@
   letters: [{id: "1", uid: "app5371057-1", url: "/documents/app5371057/1/", unit_label: "APP 53/71/0/-/57", n: 14}]
 - slug: "erdmann"
   name: "Pastor E. Erdmann"
-  heading: "Erdmann, E., Pastor"
-  heading_de: "Erdmann, E., Pastor"
+  heading: "Erdmann, E."
+  heading_de: "Erdmann, E."
   count: 2
   docs: 2
   eras: ["wlodzimierz"]
-  bio: "Pastor-administrator of the Evangelical-Augsburg parish of Zagórów, which served the German colonists of the Trąbczyn and Zagórów estates, who wrote its annual report for 1882, and that of its filial parish of Lissewo-Pyzdry, to the consistory at Warsaw. His first name is not known."
-  bio_de: "E. Erdmann, Pastor-Administrator der evangelisch-augsburgischen Gemeinde Zagórów, schrieb deren Jahresbericht für 1882 und den ihres Filials Lissewo-Pyzdry an das Warschauer Konsistorium. Sein Vorname steht nicht in den Dokumenten."
+  bio: "Pastor-administrator of the Evangelical-Augsburg parish of Zagórów and of its filial congregation of Lissewo-Pyzdry in 1882, when he reported on both to the General Superintendent of the Warsaw consistorial district and forwarded their collections to the consistory and the superintendents."
+  bio_de: "Im Jahr 1882 Pastor-Administrator der evangelisch-augsburgischen Gemeinde Zagórów und ihres Filials Lissewo-Pyzdry; er berichtete über beide an den Generalsuperintendenten des Warschauer Konsistorialbezirks und leitete deren Kollekten an das Konsistorium und die Superintendenten weiter."
   span: "1882"
   letters: [{id: "1", uid: "agad14320139-1", url: "/documents/agad14320139/1/", unit_label: "1/432/0/1/139, scans 128-130", n: 1}, {id: "2", uid: "agad14320139-2", url: "/documents/agad14320139/2/", unit_label: "1/432/0/1/139, scans 128-130", n: 1}]
 - slug: "eysenhardt"
@@ -864,8 +860,8 @@
   count: 1
   docs: 1
   eras: ["restitution"]
-  bio: "President of the Commission of Instruction of the Council of State of the Kingdom of Poland, who signed its report of 28 October 1834 on the conflict of jurisdiction over the banker Weigel's mortgage on Trąbczyn. Not to be confused with Falz, the lawyer of Prince Hohenlohe-Ingelfingen at Kalisz in 1810 and 1811."
-  bio_de: "Präsident der Instruktionskommission des Staatsrats des Königreichs Polen, unterzeichnet ihren Bericht über den Kompetenzkonflikt Weigel/Miączyńska vom 28. Oktober 1834, das eine Dokument hier, das ihn nennt. Nicht zu verwechseln mit Falz, dem Anwalt, der 1810/11 die Prozesse des Fürsten vor dem Tribunal in Kalisz führte; dessen Schreibung ist dort selbst ungeklärt."
+  bio: "President of the Commission of Instruction of the Council of State of the Kingdom of Poland, which prepared the Council's decisions. On 28 October 1834 he signed its report on the conflict of jurisdiction over the banker Weigel's mortgage on Trąbczyn, which advised rejecting the finance commission's demand. Not to be confused with Falz, the Prince's lawyer at Kalisz in 1810 and 1811."
+  bio_de: "Präsident der Instruktionskommission des Staatsrats des Königreichs Polen, die dessen Beschlüsse vorbereitete. Am 28. Oktober 1834 unterzeichnete er ihren Bericht über den Kompetenzkonflikt um die Hypothek des Bankiers Weigel auf Trąbczyn, in dem sie empfahl, das Verlangen der Finanzkommission abzulehnen. Nicht zu verwechseln mit Falz, dem Anwalt des Fürsten in Kalisch 1810 und 1811."
   span: "1834"
   letters: [{id: "1", uid: "agad118501169-1", url: "/documents/agad118501169/1/", unit_label: "AGAD 1/185/0/1/169", n: 1}]
 - slug: "falz"
@@ -966,15 +962,13 @@
   name: "Gärtner (Geh. Rath)"
   heading: "Gärtner"
   heading_de: "Gärtner"
-  count: 16
-  docs: 12
+  count: 15
+  docs: 11
   eras: ["hohenlohe"]
-  life: "documented 1809-1815"
-  life_de: "belegt 1809-1815"
   bio: "Privy councillor in Vienna in 1814 and 1815, an author whose writings against Württemberg, Baden and Nassau were circulating there, and whom Triebenfeld thought one of the foremost heads. He was to submit a paper to the Congress on the grievances of the mediatised princes, among them the Prince, and he told Triebenfeld that the Prince's case stood very well."
   bio_de: "Geheimer Rat in Wien 1814 und 1815, ein Autor, dessen Schriften gegen Württemberg, Baden und Nassau dort umliefen und den Triebenfeld für einen der ersten Köpfe hielt. Er sollte beim Kongress eine Schrift über die Beschwerden der mediatisierten Fürsten einreichen, darunter des Fürsten, und sagte Triebenfeld, dessen Sache stehe sehr gut."
-  span: "1809–1815"
-  letters: [{id: "55", uid: "oe1bu9454-55", url: "/documents/oe1bu9454/55/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "242", uid: "oe1bu9454-242", url: "/documents/oe1bu9454/242/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "244", uid: "oe1bu9454-244", url: "/documents/oe1bu9454/244/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "246", uid: "oe1bu9454-246", url: "/documents/oe1bu9454/246/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "249", uid: "oe1bu9454-249", url: "/documents/oe1bu9454/249/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "259", uid: "oe1bu9454-259", url: "/documents/oe1bu9454/259/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "260", uid: "oe1bu9454-260", url: "/documents/oe1bu9454/260/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "261", uid: "oe1bu9454-261", url: "/documents/oe1bu9454/261/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "262", uid: "oe1bu9454-262", url: "/documents/oe1bu9454/262/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "268", uid: "oe1bu9454-268", url: "/documents/oe1bu9454/268/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "274", uid: "oe1bu9454-274", url: "/documents/oe1bu9454/274/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "303", uid: "oe1bu9454-303", url: "/documents/oe1bu9454/303/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+  span: "1814–1815"
+  letters: [{id: "242", uid: "oe1bu9454-242", url: "/documents/oe1bu9454/242/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "244", uid: "oe1bu9454-244", url: "/documents/oe1bu9454/244/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "246", uid: "oe1bu9454-246", url: "/documents/oe1bu9454/246/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "249", uid: "oe1bu9454-249", url: "/documents/oe1bu9454/249/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "259", uid: "oe1bu9454-259", url: "/documents/oe1bu9454/259/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "260", uid: "oe1bu9454-260", url: "/documents/oe1bu9454/260/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "261", uid: "oe1bu9454-261", url: "/documents/oe1bu9454/261/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "262", uid: "oe1bu9454-262", url: "/documents/oe1bu9454/262/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "268", uid: "oe1bu9454-268", url: "/documents/oe1bu9454/268/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "274", uid: "oe1bu9454-274", url: "/documents/oe1bu9454/274/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "303", uid: "oe1bu9454-303", url: "/documents/oe1bu9454/303/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "gelanski"
   name: "Florian Gelanski"
   heading: "Gelanski, Florian"
@@ -1043,8 +1037,8 @@
   count: 0
   docs: 0
   eras: ["prusimski-boundary"]
-  bio: "Cistercian abbot of Ląd on the Warta, invited to sing the High Mass at Paweł Prusimski's funeral at Trąbczyn in December 1754; a sudden frost kept him from crossing the river."
-  bio_de: "Zisterzienserabt von Ląd an der Warthe. Er war eingeladen, beim Begräbnis Paweł Prusimskis in Trąbczyn im Dezember 1754 das Hochamt zu singen, doch ein unerwarteter Frost hinderte ihn, den Fluss zu überqueren."
+  bio: "Cistercian abbot of Ląd, invited to sing the High Mass at the funeral of Paweł Prusimski at Trąbczyn in December 1754; an unexpected frost kept him from crossing the river Warta."
+  bio_de: "Zisterzienserabt von Ląd. Er war eingeladen, beim Begräbnis Paweł Prusimskis in Trąbczyn im Dezember 1754 das Hochamt zu singen, doch ein unerwarteter Frost hinderte ihn, die Warthe zu überqueren."
   letters: []
 - slug: "gneisenau"
   name: "Gneisenau"
@@ -1118,8 +1112,8 @@
   eras: ["prusimski-boundary"]
   life: "documented 1791"
   life_de: "belegt 1791"
-  bio: "Benefactress of the church of Trąbczyn, who charged 2,000 złoty on the estate of Przespolew for 104 Masses a year. Two other women of the name appear in the Prusimski family's lawsuits; she is not shown to be either."
-  bio_de: "Eine Wohltäterin der Kirche von Trąbczyn, die 2.000 Gulden auf dem Gut Przespolew für jährlich 104 Messen verschrieb, wie die Visitation von 1791 festhält. Zwei andere Frauen dieses Namens sind aus den Gerichtsbüchern der Prusimski-Zeit bekannt; sie ist mit keiner von ihnen gleichgesetzt."
+  bio: "Benefactress of the church of Trąbczyn, who in 1670 charged 2,000 złoty on the estate of Przespolew so that 104 Masses would be said every year. Two other women of the name appear in the Prusimski family's lawsuits, Teresa, the wife of Krzysztof Prusimski, and Anna, born Bojanowska, who was first married to a Trąmpczyński and later bore the name Golińska; she is not shown to be either."
+  bio_de: "Wohltäterin der Kirche von Trąbczyn, die 1670 eine Summe von 2.000 Gulden auf dem Gut Przespolew verschrieb, damit jedes Jahr 104 Messen gelesen würden. Zwei andere Frauen dieses Namens kommen in den Prozessen der Familie Prusimski vor, Teresa, die Frau von Krzysztof Prusimski, und Anna, geborene Bojanowska, die zuerst mit einem Trąmpczyński verheiratet war und später den Namen Golińska trug; mit keiner von beiden ist sie gleichgesetzt."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "goeschel"
@@ -1564,17 +1558,6 @@
   bio_de: "Sohn Ottos von Trąbczyn und Erbe in Trąbczyn, den sein Bruder Wojciech am 15. Mai 1434 zum Bevollmächtigten machte. Er ist schwer von einem gleichnamigen Zeitgenossen in Trąbczyn zu unterscheiden."
   span: "1434"
   letters: [{id: "19", uid: "kdw-19", url: "/documents/kdw/19/", unit_label: "Kodeks Dyplomatyczny Wielkopolski", n: 3}]
-- slug: "tracholz"
-  name: "Jan Tracholz"
-  heading: "Jan Tracholz"
-  heading_de: "Jan Tracholz"
-  count: 21
-  docs: 9
-  eras: ["prusimski-boundary"]
-  life: "documented 1768-1786"
-  life_de: "belegt 1768-1786"
-  span: "1768–1786"
-  letters: [{id: "1", uid: "app5321pyzdrygr75-1", url: "/documents/app5321pyzdrygr75/1/", unit_label: "53/21/0/-/Pyzdry Gr.75", n: 6}, {id: "2", uid: "app536046-2", url: "/documents/app536046/2/", unit_label: "APP 53/6/0/-/46", n: 3}, {id: "3", uid: "app53170koningr117-3", url: "/documents/app53170koningr117/3/", unit_label: "53/17/0/-/Konin Gr.117", n: 3}, {id: "2", uid: "app53170koningr117-2", url: "/documents/app53170koningr117/2/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 3}, {id: "9", uid: "app53170koningr117-9", url: "/documents/app53170koningr117/9/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "14", uid: "app53170koningr118-14", url: "/documents/app53170koningr118/14/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "2", uid: "app53170koningr120-2", url: "/documents/app53170koningr120/2/", unit_label: "53/17/0/-/Konin Gr.120", n: 1}]
 - slug: "janko-syn-szymona"
   name: "Janko, son of Szymon"
   heading: "Janko, son of Szymon"
@@ -1590,15 +1573,13 @@
   name: "Jankowski"
   heading: "Jankowski, Joseph von"
   heading_de: "Jankowski, Joseph von"
-  count: 12
-  docs: 2
-  eras: ["prusimski-boundary", "hohenlohe"]
-  life: "documented 1761-1799"
-  life_de: "belegt 1761-1799"
-  bio: "Landowner of Ninino, who sold the free mayor's holding at Dormowo, in the lordship of Pszczew, to Captain Gneust in 1797."
-  bio_de: "Joseph von Jankowski aus Ninino, der 1797 das Freischulzengut in Dormowo an Hauptmann Gneust verkaufte."
-  span: "1761–1799"
-  letters: [{id: "6", uid: "app5314550221-6", url: "/documents/app5314550221/6/", unit_label: "APP 53/1455/0/2/21", n: 1}, {id: "3", uid: "oe1bu14526-3", url: "/documents/oe1bu14526/3/", unit_label: "Oe 1 Bü 14526", n: 11}]
+  count: 11
+  docs: 1
+  eras: ["hohenlohe"]
+  bio: "Joseph von Jankowski of Ninino, called a lessee there in 1799. In 1787 he bought the free mayor's holding at Dormowo near Birnbaum, in the lordship of Pszczew, and in 1797 he sold it to Captain Andreas Ernst Gneust, the district tax collector, for 2,000 Reichsthaler. He did not understand German, and the sale was read to him in Polish when it was confirmed at Pszczew in 1799."
+  bio_de: "Joseph von Jankowski aus Ninino, 1799 dort als Pächter bezeichnet. 1787 kaufte er das Freischulzengut in Dormowo bei Birnbaum in der Herrschaft Pszczew, und 1797 verkaufte er es für 2.000 Reichstaler an Hauptmann Andreas Ernst Gneust, den Kreissteuereinnehmer. Er verstand kein Deutsch, und der Verkauf wurde ihm bei der Bestätigung 1799 in Pszczew auf Polnisch vorgelesen."
+  span: "1799"
+  letters: [{id: "3", uid: "oe1bu14526-3", url: "/documents/oe1bu14526/3/", unit_label: "Oe 1 Bü 14526", n: 11}]
 - slug: "jezierski"
   name: "Xaver Jezierski"
   heading: "Jezierski, Xaver"
@@ -1610,8 +1591,8 @@
   relevant_rank: 11
   life: "documented 1797-1803"
   life_de: "belegt 1797-1803"
-  bio: "Canon of Włocławek and parish priest at Neustadt, who helped Antoni Prusimski raise the Kuyavian insurrection of 1794 and fled with him; Pachoński (1973) names him among the Polish émigrés at Venice as General Xavier Jezierski. In 1803 the King gave him and Prusimski leave to return from Dresden, without restoring their property. In 1807 he took over Trąbczyn as the agent of Prusimski's daughter Michalina."
-  bio_de: "Domherr von Włocławek und Pfarrer in Neustadt, der Antoni Prusimski 1794 half, den kujawischen Aufstand zu entfachen, und mit ihm floh; Pachoński (1973) nennt ihn als General Xavier Jezierski unter den polnischen Emigranten in Venedig. 1803 erlaubte der König ihm und Prusimski die Rückkehr aus Dresden, ohne ihnen ihr Vermögen zurückzugeben. 1807 übernahm er Trąbczyn als Bevollmächtigter von Prusimskis Tochter Michalina."
+  bio: "Canon of Włocławek and parish priest at Neustadt, accused of having stayed most often with Antoni Prusimski at Smiłowice before the Kuyavian insurrection of 1794 and of having worked most actively to bring it about. He left the country, and Pachoński (1973) names a General Xavier Jezierski among the Polish émigrés at Venice. In 1803 the King gave him and Prusimski leave to return from Dresden, without restoring their property, and in October 1807 he took over Trąbczyn as general attorney of Prusimski's daughter Michalina."
+  bio_de: "Domherr von Włocławek und Pfarrer in Neustadt, beschuldigt, vor dem kujawischen Aufstand von 1794 am häufigsten bei Antoni Prusimski in Smiłowice gewesen zu sein und am tätigsten auf den Aufstand hingearbeitet zu haben. Er verließ das Land, und Pachoński (1973) nennt einen General Xavier Jezierski unter den polnischen Emigranten in Venedig. 1803 erlaubte der König ihm und Prusimski die Rückkehr aus Dresden, ohne ihnen ihr Vermögen zurückzugeben, und im Oktober 1807 übernahm er Trąbczyn als Generalbevollmächtigter von Prusimskis Tochter Michalina."
   span: "1797–1803"
   letters: [{id: "1", uid: "ihagrrep7cnr3067-1", url: "/documents/ihagrrep7cnr3067/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3067", n: 1}, {id: "1", uid: "ihagrrep7cnr3132-1", url: "/documents/ihagrrep7cnr3132/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "2", uid: "ihagrrep7cnr3132-2", url: "/documents/ihagrrep7cnr3132/2/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "3", uid: "ihagrrep7cnr3132-3", url: "/documents/ihagrrep7cnr3132/3/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "5", uid: "ihagrrep7cnr3132-5", url: "/documents/ihagrrep7cnr3132/5/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 2}, {id: "6", uid: "ihagrrep7cnr3132-6", url: "/documents/ihagrrep7cnr3132/6/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "4", uid: "ihagrrep7cnr3132-4", url: "/documents/ihagrrep7cnr3132/4/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "7", uid: "ihagrrep7cnr3132-7", url: "/documents/ihagrrep7cnr3132/7/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 4}, {id: "8", uid: "ihagrrep7cnr3132-8", url: "/documents/ihagrrep7cnr3132/8/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 2}, {id: "9", uid: "ihagrrep7cnr3132-9", url: "/documents/ihagrrep7cnr3132/9/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}]
 - slug: "jordan"
@@ -1662,8 +1643,8 @@
   eras: ["prusimski-boundary", "hohenlohe"]
   life: "documented 1784-1811"
   life_de: "belegt 1784-1811"
-  bio: "President of the tribunal at Kalisz in the Duchy of Warsaw in 1811, while it heard the case over Trąbczyn."
-  bio_de: "Präsident des Tribunals in Kalisz (Kalisch) im Herzogtum Warschau, 1811 genannt."
+  bio: "President of the tribunal at Kalisz in the Duchy of Warsaw. Triebenfeld reported in 1811 that the petition of Dąbska, the daughter of Antoni Prusimski, to be entered in the mortgage book as owner of the Trąbczyn estates had been refused three times, the last time by Kiełczewski himself, with the words that she held them unlawfully. An Antoni Kiełczewski leased Szetlewko from Krzysztof Prusimski in 1721 for 1,600 florins a year; the documents do not say whether the two are related."
+  bio_de: "Präsident des Tribunals in Kalisch im Herzogtum Warschau. Triebenfeld berichtete 1811, die Bitte der Dąbska, der Tochter Antoni Prusimskis, sie als Eigentümerin der Güter von Trąbczyn ins Hypothekenbuch einzutragen, sei dreimal abgewiesen worden, zuletzt von Kiełczewski selbst mit den Worten, sie besitze die Güter widerrechtlich. Ein Antoni Kiełczewski pachtete 1721 von Krzysztof Prusimski Szetlewko für 1.600 Gulden im Jahr; die Dokumente sagen nicht, ob beide verwandt sind."
   span: "1784–1811"
   letters: [{id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 1}, {id: "215", uid: "oe1bu9454-215", url: "/documents/oe1bu9454/215/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}]
 - slug: "kircheisen"
@@ -1800,7 +1781,7 @@
   life: "1746-1817"
   life_de: "1746-1817"
   bio: "General, and as Naczelnik the commander-in-chief of the national forces in the Polish uprising of 1794 against Russia and Prussia. Wounded and taken prisoner at Maciejowice, he lived abroad after the last partition, from 1798 in Paris, as the chief figure of the Polish emigration."
-  bio_de: "Tadeusz Kościuszko, General und als Naczelnik Oberbefehlshaber der Nationalstreitkräfte im Aufstand von 1794 gegen Russland und Preußen; bei Maciejowice verwundet und gefangen genommen, blieb er nach der Teilung im Ausland, ab 1798 in Paris, die Leitfigur der polnischen Emigration."
+  bio_de: "General und als Naczelnik Oberbefehlshaber der Nationalstreitkräfte im Aufstand von 1794 gegen Russland und Preußen. Bei Maciejowice verwundet und gefangen genommen, lebte er nach der letzten Teilung im Ausland, ab 1798 in Paris, als Leitfigur der polnischen Emigration."
   span: "1798"
   letters: [{id: "1", uid: "ossol2289-1", url: "/documents/ossol2289/1/", unit_label: "B. Ossol. rkp. 2289 II", n: 2}]
 - slug: "kozierowski"
@@ -1812,8 +1793,8 @@
   eras: ["prusimski-boundary"]
   life: "documented 1791"
   life_de: "belegt 1791"
-  bio: "Bishop, who ordained Józef Zurkowski, later parish priest of Trąbczyn, in February 1767; his title reads \"Adratyński\", with a word before the surname uncertain."
-  bio_de: "Der Bischof, der Józef Zurkowski, den späteren Pfarrer von Trąbczyn, im Februar 1767 weihte, in der Visitation von 1791 Ignacy Augustyn Kozierowski, Bischof „Adratyński“ genannt; ein Wort vor dem Familiennamen ist unsicher gelesen."
+  bio: "Bishop with the title Adratyński, who on 24 February 1767 ordained Józef Zurkowski, later parish priest of Trąbczyn, a priest. Nothing more is recorded of him."
+  bio_de: "Bischof mit dem Titel „Adratyński“, der Józef Zurkowski, den späteren Pfarrer von Trąbczyn, am 24. Februar 1767 zum Priester weihte. Mehr ist über ihn nicht überliefert."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "kuh"
@@ -1853,15 +1834,13 @@
   name: "Küster"
   heading: "Küster"
   heading_de: "Küster"
-  count: 2
-  docs: 2
-  eras: ["hohenlohe", "wlodzimierz"]
-  life: "documented 1814-1882"
-  life_de: "belegt 1814-1882"
+  count: 1
+  docs: 1
+  eras: ["hohenlohe"]
   bio: "Official in the Vienna office of the Prussian State Chancellor, who noted on 20 November 1814 that Triebenfeld's petition for the Prince had been delivered to Stägemann."
   bio_de: "Beamter im Wiener Büro des preußischen Staatskanzlers, der am 20. November 1814 vermerkte, dass Triebenfelds Eingabe für den Fürsten an Stägemann abgegeben worden war."
-  span: "1814–1882"
-  letters: [{id: "1", uid: "iiihamdaiiinr12765-1", url: "/documents/iiihamdaiiinr12765/1/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "1", uid: "agad14320139-1", url: "/documents/agad14320139/1/", unit_label: "1/432/0/1/139, scans 128-130", n: 1}]
+  span: "1814"
+  letters: [{id: "1", uid: "iiihamdaiiinr12765-1", url: "/documents/iiihamdaiiinr12765/1/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}]
 - slug: "kwilecki"
   name: "Kwilecki"
   heading: "Kwilecki"
@@ -1871,8 +1850,8 @@
   eras: ["prusimski-boundary", "hohenlohe"]
   life: "documented 1775-1812"
   life_de: "belegt 1775-1812"
-  bio: "Justice of the peace at Konin in the Duchy of Warsaw, before whom the suit over Trąbczyn between Michalina Prusimska and Prince Hohenlohe-Ingelfingen opened in 1810. A von Kwilecki also appears in 1805 in a dispute over timber rights at Kamionna."
-  bio_de: "Friedensrichter in Konin im Herzogtum Warschau, vor dem 1810 die Klage auf Rückgabe von Trąbczyn begann. Ein von Kwilecki erscheint auch 1805 in einem Streit um Holzrechte bei Kamionna (Kaemen)."
+  bio: "Jan Kwilecki of Kwilcz, Cup-bearer of Wschowa, was one of the commissioners who in 1775 sat in judgment on the boundary between Trąbczyn and Łukom, and signed the commission's decree. A Kwilecki, called Count in 1811, was justice of the peace at Konin in the Duchy of Warsaw; in 1810 a hearing in the suit over the Trąbczyn estates was set before him, and in 1811 the matter lay before him again. A von Kwilecki was the opposing party in a suit, mentioned in 1804 and 1805, over a right to take timber in the Krobilaw forests, which belonged to the estates of Kolno and Kamionna. The documents do not say whether these are one man."
+  bio_de: "Jan Kwilecki von Kwilcz, Mundschenk von Wschowa, war 1775 einer der Kommissare, die über die Grenze zwischen Trąbczyn und Łukom verhandelten, und unterzeichnete das Dekret der Kommission. Ein Kwilecki, 1811 Graf genannt, war Friedensrichter in Konin im Herzogtum Warschau; 1810 wurde vor ihm ein Termin im Prozess um die Güter von Trąbczyn angesetzt, und 1811 lag ihm die Sache wieder vor. Ein von Kwilecki war 1804 und 1805 die Gegenpartei in einem Prozess um ein Holzungsrecht in den Krobilawer Wäldern, die zu den Gütern Kolno und Kamionna gehörten. Die Dokumente sagen nicht, ob es sich um einen Mann handelt."
   span: "1775–1812"
   letters: [{id: "3", uid: "app53170koningr116-3", url: "/documents/app53170koningr116/3/", unit_label: "53/17/0/-/Konin Gr.116", n: 2}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 3}, {id: "5", uid: "oe1bu14526-5", url: "/documents/oe1bu14526/5/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "4", uid: "oe1bu14526-4", url: "/documents/oe1bu14526/4/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "22", uid: "oe1bu14526-22", url: "/documents/oe1bu14526/22/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "68", uid: "oe1bu9454-68", url: "/documents/oe1bu9454/68/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "70", uid: "oe1bu9454-70", url: "/documents/oe1bu9454/70/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "207", uid: "oe1bu9454-207", url: "/documents/oe1bu9454/207/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "215", uid: "oe1bu9454-215", url: "/documents/oe1bu9454/215/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "232", uid: "oe1bu9454-232", url: "/documents/oe1bu9454/232/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "lahr"
@@ -1960,8 +1939,8 @@
   eras: ["twentieth-century"]
   life: "1865-1943"
   life_de: "1865-1943"
-  bio: "Physician of Zagórów, where he settled in 1893 and practised until his death. The newspapers carry his articles on the nutrition of the people of the Słupca powiat (Zdrowie, 1912) and on their dwellings (Zdrowie, 1914), and a digest of his article on their dress (Jutrzenka, 1913)."
-  bio_de: "Arzt in Zagórów, wo er sich 1893 niederließ und bis zu seinem Tod praktizierte. Die Zeitungen bringen seine Aufsätze über die Ernährung der Bevölkerung des Kreises Słupca (Zdrowie, 1912) und über ihre Wohnungen (Zdrowie, 1914) sowie einen Auszug aus seinem Aufsatz über ihre Kleidung (Jutrzenka, 1913)."
+  bio: "Physician of Zagórów, where he settled in 1893 and practised until his death. He wrote on the nutrition of the people of the Słupca powiat (Zdrowie, 1912), on their dwellings (Zdrowie, 1914) and on their dress (a digest in Jutrzenka, 1913)."
+  bio_de: "Arzt in Zagórów, wo er sich 1893 niederließ und bis zu seinem Tod praktizierte. Er schrieb über die Ernährung der Bevölkerung des Kreises Słupca (Zdrowie, 1912), über ihre Wohnungen (Zdrowie, 1914) und über ihre Kleidung (ein Auszug in Jutrzenka, 1913)."
   life_note: "Born 30 March 1865 at Słupca, died 6 January 1943 at Zagórów, according to the Polish Wikipedia, \"Konstanty Lidmanowski\", and the Encyklopedia Cyfrowa, \"Konstanty Kwiryn Lidmanowski\", both after S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim (Zagórów 1992)."
   life_note_de: "Geboren am 30. März 1865 in Słupca, gestorben am 6. Januar 1943 in Zagórów, nach der polnischen Wikipedia, „Konstanty Lidmanowski“, und der Encyklopedia Cyfrowa, „Konstanty Kwiryn Lidmanowski“, beide nach S. Kumosa, Lekarze medycyny i stomatologii pracujący w lecznictwie zagórowskim (Zagórów 1992)."
   letters: []
@@ -1999,7 +1978,7 @@
   docs: 1
   eras: ["restitution"]
   bio: "Councillor of state and president of the Bank of Poland. In March 1832 he was charged with carrying out the convention between Russia and Prussia of 29 May 1830 and with settling the banker Weigel's claim over Trąbczyn."
-  bio_de: "Józef Lubowidzki, Staatsrat und Präsident der Bank von Polen. Im März 1832 wurde er beauftragt, die Konvention zwischen Russland und Preußen vom 29. Mai 1830 auszuführen und die Forderung des Bankiers Weigel zu regeln."
+  bio_de: "Staatsrat und Präsident der Bank von Polen. Im März 1832 wurde er beauftragt, die Konvention zwischen Russland und Preußen vom 29. Mai 1830 auszuführen und die Forderung des Bankiers Weigel zu regeln."
   span: "1832"
   letters: [{id: "9", uid: "iiihamdaiiinr12367-9", url: "/documents/iiihamdaiiinr12367/9/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}]
 - slug: "luka"
@@ -2031,8 +2010,8 @@
   count: 4
   docs: 2
   eras: ["prusimski-boundary"]
-  bio: "The family named from Łukom, the estate next to Trąbczyn, which it held in the sixteenth century. In 1589 Thomas Łukomski was sued by Albertus Trąmpczyński for building a pond at Łukom that flooded the woods and meadows of Trąbczyn."
-  bio_de: "Die Familie, die sich nach Łukom nannte, dem Nachbargut von Trąbczyn, das ihr im 16. Jahrhundert gehörte. 1589 wurde Thomas Łukomski verklagt, weil er dort einen Teich angelegt hatte, der Wälder und Wiesen von Trąbczyn überschwemmte."
+  bio: "Family of Łukom, the estate next to Trąbczyn. In 1589 Albertus Trąmpczyński of Trąbczyn cited Thomas and Stanislaus Łukomski before the land court at Konin, charging that with other neighbours they had built a pond at Łukom whose held-back water flooded woodland, pine forest and meadow of Trąbczyn, Nowa Wieś and Osiny. He valued the harm at ten thousand Hungarian gold florins, and the court ordered an inspection of the ground."
+  bio_de: "Familie von Łukom, dem Nachbargut von Trąbczyn. 1589 lud Albertus Trąmpczyński von Trąbczyn Thomas und Stanislaus Łukomski vor das Landgericht Konin und beschuldigte sie, mit anderen Nachbarn in Łukom einen Teich angelegt zu haben, dessen aufgestautes Wasser Wald, Kiefernwald und Wiesen von Trąbczyn, Nowa Wieś und Osiny überschwemmte. Den Schaden bezifferte er auf zehntausend ungarische Goldgulden, und das Gericht ordnete eine Besichtigung des Grundes an."
   span: "1589"
   letters: [{id: "1", uid: "app536017-1", url: "/documents/app536017/1/", unit_label: "APP 53/6/0/-/17", n: 2}, {id: "2", uid: "app536017-2", url: "/documents/app536017/2/", unit_label: "APP 53/6/0/-/17", n: 2}]
 - slug: "luszczewski"
@@ -2044,8 +2023,8 @@
   eras: ["restitution"]
   life: "1764-1812"
   life_de: "1764-1812"
-  bio: "Secretary general of the Governing Commission in 1807 and afterwards minister of the interior of the Duchy of Warsaw. He countersigned the commission's order of 12 July and its resolution of 21 July 1807 returning the Prusimski estates to Michalina Dąbska."
-  bio_de: "Jan Paweł Łuszczewski, 1807 Generalsekretär der Regierungskommission und danach Innenminister des Herzogtums Warschau. Sein Name steht mit dem des Präsidenten unter der Anordnung der Kommission vom 12. Juli und dem Beschluss vom 21. Juli 1807."
+  bio: "Secretary general of the Governing Commission in 1807 and afterwards minister of the interior of the Duchy of Warsaw. He signed, beneath the president, the commission's order of 12 July 1807 returning Józef Wybicki's confiscated estates and its resolution of 21 July extending that judgment to Michalina Dąbska, Antoni Prusimski's daughter, whose hereditary estates Prussia had confiscated."
+  bio_de: "Generalsekretär der Regierungskommission 1807 und danach Innenminister des Herzogtums Warschau. Er unterzeichnete unter dem Präsidenten die Anordnung der Kommission vom 12. Juli 1807, die Józef Wybicki seine konfiszierten Güter zurückgab, und ihren Beschluss vom 21. Juli, der dieses Urteil auf Michalina Dąbska ausdehnte, die Tochter Antoni Prusimskis, deren Erbgüter Preußen konfisziert hatte."
   span: "1807"
   letters: [{id: "1", uid: "agad1174016-1", url: "/documents/agad1174016/1/", unit_label: "AGAD 1/174/0/1/6", n: 1}, {id: "2", uid: "agad1174016-2", url: "/documents/agad1174016/2/", unit_label: "AGAD 1/174/0/1/6", n: 1}]
 - slug: "magnuski"
@@ -2068,14 +2047,14 @@
   eras: ["restitution"]
   life: "1736-1809"
   life_de: "1736-1809"
-  bio: "President of the Governing Commission, the provisional Polish government that Napoleon set up in January 1807. Its resolution of 21 July 1807, which returned the confiscated Prusimski estates to Michalina Dąbska, was issued under his name, and her petition to the Emperor was addressed to him."
-  bio_de: "Stanisław Małachowski, Präsident der Regierungskommission, der provisorischen polnischen Regierung, die Napoleon im Januar 1807 einsetzte. Der Beschluss der Kommission vom 21. Juli 1807, der die konfiszierten Güter der Prusimski an Michalina Dąbska zurückgab, erging unter seinem Namen, und ihre Bittschrift an den Kaiser war an ihn adressiert."
+  bio: "President of the Governing Commission, the provisional Polish government that Napoleon set up in January 1807. Under his presidency the commission resolved at Dresden on 21 July 1807 to return the confiscated estates to Michalina Dąbska, Antoni Prusimski's daughter, and he initialled the draft; her petition to Napoleon of the same day was sent to him for presentation."
+  bio_de: "Präsident der Regierungskommission, der provisorischen polnischen Regierung, die Napoleon im Januar 1807 einsetzte. Unter seinem Vorsitz beschloss die Kommission am 21. Juli 1807 in Dresden, die konfiszierten Güter an Michalina Dąbska, die Tochter Antoni Prusimskis, zurückzugeben, und er zeichnete den Entwurf mit seinen Initialen ab; ihre Bittschrift an Napoleon vom selben Tag wurde ihm zur Vorlage zugesandt."
   span: "1807"
   letters: [{id: "1", uid: "agad1174016-1", url: "/documents/agad1174016/1/", unit_label: "AGAD 1/174/0/1/6", n: 1}, {id: "2", uid: "agad1174016-2", url: "/documents/agad1174016/2/", unit_label: "AGAD 1/174/0/1/6", n: 1}, {id: "1", uid: "agad11740273-1", url: "/documents/agad11740273/1/", unit_label: "AGAD 1/174/0/2/73", n: 1}, {id: "3", uid: "agad11740273-3", url: "/documents/agad11740273/3/", unit_label: "AGAD 1/174/0/2/73", n: 2}]
 - slug: "manitius"
   name: "Superintendent Pastor Manitius"
-  heading: "Manitius, Superintendent Pastor"
-  heading_de: "Manitius, Superintendent Pastor"
+  heading: "Manitius"
+  heading_de: "Manitius"
   count: 2
   docs: 2
   eras: ["wlodzimierz"]
@@ -2242,7 +2221,7 @@
   life: "d. 1879"
   life_de: "gest. 1879"
   bio: "Count, owner of the Trąbczyn estate, where he lived, by 1860; the son of Michalina Miączyńska, born Prusimska, who held it from 1807. How it came to him the documents do not say; Żychliński (1891) has him buy it from his brother Mieczysław. When the colonists of his estate sued him in 1859, he counterclaimed before the Civil Tribunal at Kalisz to have their pasture and wood-gathering in his forest cut back, and had 97 of them summoned. He died at Trąbczyn on 18 December 1879, and his nephew Władysław Miączyński became heir of the estate."
-  bio_de: "Graf Włodzimierz Miączyński, Erbherr des Gutes Trąbczyn, wo er 1860 wohnte. 1859 von den Kolonisten seines Gutes verklagt, erhob er vor dem Zivilgericht in Kalisch Widerklage, um ihre Weide und ihr Holzsammeln in seinem Wald einschränken zu lassen, und ließ 97 von ihnen vorladen. Er war der Sohn von Michalina Miączyńska, geborene Prusimska, der das Gut seit 1807 gehörte; wie es an ihn kam, sagen die Dokumente nicht (nach Żychliński, 1891, kaufte er es von seinem Bruder Mieczysław). Er starb am 18. Dezember 1879, und sein Neffe Władysław Miączyński wurde Erbe des Gutes Trąbczyn."
+  bio_de: "Graf und Erbherr des Gutes Trąbczyn, wo er 1860 wohnte. 1859 von den Kolonisten seines Gutes verklagt, erhob er vor dem Zivilgericht in Kalisch Widerklage, um ihre Weide und ihr Holzsammeln in seinem Wald einschränken zu lassen, und ließ 97 von ihnen vorladen. Er war der Sohn von Michalina Miączyńska, geborene Prusimska, der das Gut seit 1807 gehörte; wie es an ihn kam, sagen die Dokumente nicht (nach Żychliński, 1891, kaufte er es von seinem Bruder Mieczysław). Er starb am 18. Dezember 1879 in Trąbczyn, und sein Neffe Władysław Miączyński wurde Erbe des Gutes."
   span: "1860–1870"
   letters: [{id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 3}, {id: "4", uid: "apl399801333-4", url: "/documents/apl399801333/4/", unit_label: "APŁ 39/98/0/-/1333", n: 1}, {id: "3", uid: "apl399801333-3", url: "/documents/apl399801333/3/", unit_label: "APŁ 39/98/0/-/1333", n: 1}, {id: "1", uid: "apl399801333-1", url: "/documents/apl399801333/1/", unit_label: "APŁ 39/98/0/-/1333", n: 6}]
 - slug: "michaelis-hoffiskal"
@@ -2289,8 +2268,8 @@
   eras: ["twentieth-century"]
   relevant: true
   relevant_rank: 23
-  bio: "Teacher of the German colony school at Łazińsk from 1925, whom the historian Albert Breyer met there in 1936."
-  bio_de: "Lehrer der deutschen Kolonieschule in Łazińsk seit 1925, den der Historiker Albert Breyer dort 1936 antraf."
+  bio: "Teacher at the colony school of Łazińsk from 1925, as the historian Albert Breyer noted in July 1936 when he listed the village's teachers."
+  bio_de: "Lehrer an der Kolonieschule in Łazińsk seit 1925, wie der Historiker Albert Breyer im Juli 1936 vermerkte, als er die Lehrer des Dorfes aufzählte."
   span: "1936"
   letters: [{id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 3}]
 - slug: "mikolaj-pleban-sroda"
@@ -2361,8 +2340,8 @@
   eras: ["restitution"]
   life: "1785-1832"
   life_de: "1785-1832"
-  bio: "Baron, general secretary and director of the diplomatic office of Grand Duke Constantine at Warsaw. In 1828 and 1830 he answered the Prussian consul general Schmidt on the claim of the banker Weigel, whose mortgage on Trąbczyn the Polish courts had struck out, and once told Schmidt privately that the council had agreed that Weigel must be paid."
-  bio_de: "Baron Paul von Mohrenheim, Generalsekretär und Leiter der diplomatischen Kanzlei des Großfürsten Konstantin in Warschau. 1828 und 1830 antwortete er dem preußischen Generalkonsul Schmidt wegen der Forderung des Bankiers Weigel, dessen Hypothek auf Trąbczyn die polnischen Gerichte gelöscht hatten. Eines seiner beiden privaten Billetts an Schmidt berichtet, der Rat habe anerkannt, dass Weigel bezahlt werden müsse."
+  bio: "General secretary and director of the diplomatic office of Grand Duke Constantine at Warsaw. In 1828 and 1830 he answered the Prussian consul general Schmidt on the claim of the banker Weigel, whose mortgage on Trąbczyn the Polish courts had struck out, and once told Schmidt privately that the council had agreed that Weigel must be paid."
+  bio_de: "Generalsekretär und Leiter der diplomatischen Kanzlei des Großfürsten Konstantin in Warschau. 1828 und 1830 antwortete er dem preußischen Generalkonsul Schmidt wegen der Forderung des Bankiers Weigel, dessen Hypothek auf Trąbczyn die polnischen Gerichte gelöscht hatten, und teilte ihm einmal privat mit, der Rat habe anerkannt, dass Weigel bezahlt werden müsse."
   span: "1828–1830"
   letters: [{id: "1", uid: "iiihamdaiiinr12367-1", url: "/documents/iiihamdaiiinr12367/1/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "4", uid: "iiihamdaiiinr12367-4", url: "/documents/iiihamdaiiinr12367/4/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "2", uid: "iiihamdaiiinr12367-2", url: "/documents/iiihamdaiiinr12367/2/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "3", uid: "iiihamdaiiinr12367-3", url: "/documents/iiihamdaiiinr12367/3/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}]
 - slug: "mondro"
@@ -2569,7 +2548,7 @@
   docs: 1
   eras: ["prusimski-boundary"]
   bio: "Former parish priest of Trąbczyn, who died before 1791 in debt; books of the parish were then handed to his creditors, by a trick and because no one knew to whom they belonged."
-  bio_de: "Ein verstorbener Pfarrer von Trąbczyn. Die Visitation von 1791 hält fest, dass Bücher der Pfarrei durch einen Betrug, und weil man nicht wusste, wem sie gehörten, seinen Gläubigern gegeben wurden."
+  bio_de: "Früherer Pfarrer von Trąbczyn, der vor 1791 verschuldet starb. Bücher der Pfarrei wurden danach durch einen Betrug und weil man nicht wusste, wem sie gehörten, seinen Gläubigern übergeben."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "pirch"
@@ -2598,15 +2577,15 @@
   name: "Poniatowski"
   heading: "Poniatowski, Józef"
   heading_de: "Poniatowski, Józef"
-  count: 2
-  docs: 2
-  eras: ["prusimski-boundary", "hohenlohe"]
+  count: 1
+  docs: 1
+  eras: ["hohenlohe"]
   life: "1763-1813"
   life_de: "1763-1813"
-  bio: "Prince, minister of war of the Duchy of Warsaw. A letter of his in 1811 led the tribunal at Kalisz to refer Prince Hohenlohe-Ingelfingen's case over Trąbczyn to higher authority."
-  bio_de: "Fürst Józef Poniatowski, Kriegsminister des Herzogtums Warschau. Ein Schreiben von ihm veranlasste 1811 das Tribunal in Kalisz (Kalisch), die Trąbczyner Sache an eine höhere Stelle zu verweisen."
-  span: "1791–1811"
-  letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}, {id: "212", uid: "oe1bu9454-212", url: "/documents/oe1bu9454/212/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+  bio: "Prince and minister of war of the Duchy of Warsaw. In 1811 he wrote secretly to the tribunal at Kalisz that it should not rule on the dispute over the Trąbczyn estates but, if it could not refuse them to Dąbska, refer the matter to a higher authority, which the tribunal did after the fiercest debates."
+  bio_de: "Fürst und Kriegsminister des Herzogtums Warschau. 1811 schrieb er heimlich an das Tribunal in Kalisz (Kalisch), es solle in der Streitsache um die Trąbczyner Güter nicht entscheiden, sondern sie, wenn es sie der Dąbska nicht verweigern dürfe, an eine höhere Stelle verweisen, was das Tribunal nach den heftigsten Debatten tat."
+  span: "1811"
+  letters: [{id: "212", uid: "oe1bu9454-212", url: "/documents/oe1bu9454/212/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "pontanus"
   name: "Major von Pontanus"
   heading: "Pontanus, von"
@@ -2653,8 +2632,8 @@
   relevant_rank: 5
   life: "documented 1754-1860"
   life_de: "belegt 1754-1860"
-  bio: "Widow of Paweł Prusimski, the King's chamberlain and owner of Trąbczyn, who held the estate for life after his death in 1754. That year she had it inspected, building by building. In 1763 she was at law with her neighbour Stanisław Ścibor Chełmski of Łukom before the land court at Konin over potash he had stopped at Pyzdry in 1761. She enlarged the parish church of Trąbczyn."
-  bio_de: "Katarzyna Prusimska, geborene Rozdrażewska, Witwe des Paweł Prusimski, die Trąbczyn nach seinem Tod auf Lebenszeit innehatte. 1754 ließ sie das Gut Gebäude für Gebäude besichtigen. 1763 stand sie vor dem Landgericht in Konin im Rechtsstreit mit Stanisław Ścibor Chełmski von Łukomia um Pottasche, die er 1761 in Pyzdry angehalten hatte. Die Visitation von 1791 berichtet, dass sie, „die Kammerherrin“, die Kirche von Trąbczyn erweiterte, wann, wusste man damals nicht."
+  bio: "Widow of Paweł Prusimski, the King's chamberlain and owner of Trąbczyn, who held the estate for life after his death in 1754. That year she had it inspected, building by building. In 1763 she was at law with her neighbour Stanisław Ścibor Chełmski of Łukom before the land court at Konin over potash he had stopped at Pyzdry in 1761. She enlarged the parish church of Trąbczyn, at a time that is not known. She was dead by 1768, and in 1782 Teresa Bogdańska, born Rozdrażewska, was named as her heiress."
+  bio_de: "Witwe des Paweł Prusimski, des königlichen Kämmerers und Besitzers von Trąbczyn, die das Gut nach seinem Tod 1754 auf Lebenszeit innehatte. In jenem Jahr ließ sie es Gebäude für Gebäude besichtigen. 1763 stand sie vor dem Landgericht in Konin im Rechtsstreit mit ihrem Nachbarn Stanisław Ścibor Chełmski von Łukom um Pottasche, die er 1761 in Pyzdry angehalten hatte. Sie erweiterte die Pfarrkirche von Trąbczyn, wann, ist nicht bekannt. 1768 war sie tot, und 1782 wurde Teresa Bogdańska, geborene Rozdrażewska, als ihre Erbin genannt."
   span: "1754–1860"
   letters: [{id: "1", uid: "app53170koningr136-1", url: "/documents/app53170koningr136/1/", unit_label: "53/17/0/-/Konin Gr.136", n: 1}, {id: "1", uid: "app536045-1", url: "/documents/app536045/1/", unit_label: "APP 53/6/0/-/45", n: 2}, {id: "1", uid: "app53170koningr115-1", url: "/documents/app53170koningr115/1/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "1", uid: "app53170koningr150-1", url: "/documents/app53170koningr150/1/", unit_label: "53/17/0/-/Konin Gr.150", n: 2}, {id: "14", uid: "app53170koningr118-14", url: "/documents/app53170koningr118/14/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}, {id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 1}]
 - slug: "prusimska"
@@ -2683,8 +2662,8 @@
   relevant_rank: 3
   life: "1744–1803"
   life_de: "1744–1803"
-  bio: "Starost of Niszczewice and owner of Trąbczyn, Kamionna and Kolno, also called Ostroróg-Prusimski. Prussia counted him one of the leading insurgents of the Polish uprising of 1794; he fled abroad, the crown confiscated his estates, and in 1796 the King gave them to Prince Hohenlohe-Ingelfingen. In 1800 the Prince argued that Prusimski's life interest in his late wife's property had passed to the crown with the rest. He lived in exile at Venice and Dresden and died in 1803. In 1807 the Duchy of Warsaw gave his estates back to his daughter Michalina. Mentions of his heirs and of the estates named after him are counted here."
-  bio_de: "Antoni Prusimski (Ostroróg-Prusimski), Starost von Niszczewice und Besitzer von Trąbczyn, Kamionna (Kaemen) und Kolno. Die preußischen Akten nennen ihn einen der Hauptinsurgenten des polnischen Aufstands von 1794; er floh, die Krone konfiszierte seine Güter, und 1796 schenkte der König sie Hohenlohe-Ingelfingen. 1807 gab eine Kommission des Herzogtums Warschau sie seiner Tochter Michalina zurück, die einen eigenen Eintrag hat. 1800 schrieb Hohenlohe-Ingelfingen von ihm als noch lebend und machte geltend, sein lebenslanges Nutzungsrecht am Vermögen seiner verstorbenen Frau sei mit seinem übrigen konfiszierten Vermögen an die Krone gefallen. Erwähnungen seiner Erben und der nach ihm benannten Güter sind hier mitgezählt."
+  bio: "Starost of Niszczewice and owner of Trąbczyn, Kamionna and Kolno, also called Ostroróg-Prusimski. He was the son of Stefan Prusimski and Wiktoria Malczewska and, after his childless uncles Antoni and Paweł died, their sole successor, and he fought Stanisław Ścibor Chełmski of Łukom over the boundary between Trąbczyn and Łukom, which was marked on the ground in 1782. Prussia counted him one of the leading insurgents of the Polish uprising of 1794; he fled abroad, and his estates were confiscated and in 1796 given away by the King. He lived in exile in Italy, where his wife died, and at Dresden, and in 1800 it was argued that his lifetime right in her property had passed to the crown with the rest. The King gave him leave to return in May 1803, and he died abroad that year. In 1807 the Duchy of Warsaw gave his estates back to his daughter Michalina."
+  bio_de: "Starost von Niszczewice und Besitzer von Trąbczyn, Kamionna (Kaemen) und Kolno, auch Ostroróg-Prusimski genannt. Er war der Sohn des Stefan Prusimski und der Wiktoria Malczewska und nach dem Tod seiner kinderlosen Onkel Antoni und Paweł deren alleiniger Nachfolger, und er stritt mit Stanisław Ścibor Chełmski von Łukom um die Grenze zwischen Trąbczyn und Łukom, die 1782 im Gelände abgesteckt wurde. Preußen zählte ihn zu den Hauptinsurgenten des polnischen Aufstands von 1794; er floh ins Ausland, seine Güter wurden konfisziert und 1796 vom König verschenkt. Er lebte im Exil in Italien, wo seine Frau starb, und in Dresden, und 1800 wurde geltend gemacht, sein lebenslanges Nutzungsrecht am Vermögen seiner Frau sei mit dem übrigen an die Krone gefallen. Im Mai 1803 gestattete ihm der König die Rückkehr, und er starb in jenem Jahr im Ausland. 1807 gab das Herzogtum Warschau seine Güter seiner Tochter Michalina zurück."
   span: "1767–1860"
   letters: [{id: "1", uid: "app53170koningr114-1", url: "/documents/app53170koningr114/1/", unit_label: "53/17/0/-/Konin Gr.114", n: 2}, {id: "2", uid: "app53170koningr114-2", url: "/documents/app53170koningr114/2/", unit_label: "53/17/0/-/Konin Gr.114", n: 1}, {id: "1", uid: "app53170koningr115-1", url: "/documents/app53170koningr115/1/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "2", uid: "app53170koningr115-2", url: "/documents/app53170koningr115/2/", unit_label: "53/17/0/-/Konin Gr.115", n: 3}, {id: "3", uid: "app53170koningr115-3", url: "/documents/app53170koningr115/3/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "1", uid: "app53150kaliszgr414-1", url: "/documents/app53150kaliszgr414/1/", unit_label: "53/15/0/-/Kalisz Gr.414", n: 3}, {id: "1", uid: "app53170koningr142-1", url: "/documents/app53170koningr142/1/", unit_label: "53/17/0/-/Konin Gr.142", n: 3}, {id: "2", uid: "app53170koningr142-2", url: "/documents/app53170koningr142/2/", unit_label: "53/17/0/-/Konin Gr.142", n: 3}, {id: "5", uid: "app53170koningr115-5", url: "/documents/app53170koningr115/5/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "6", uid: "app53170koningr115-6", url: "/documents/app53170koningr115/6/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "7", uid: "app53170koningr115-7", url: "/documents/app53170koningr115/7/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "8", uid: "app53170koningr115-8", url: "/documents/app53170koningr115/8/", unit_label: "53/17/0/-/Konin Gr.115", n: 2}, {id: "9", uid: "app53170koningr115-9", url: "/documents/app53170koningr115/9/", unit_label: "53/17/0/-/Konin Gr.115", n: 3}, {id: "2", uid: "app53170koningr116-2", url: "/documents/app53170koningr116/2/", unit_label: "53/17/0/-/Konin Gr.116", n: 2}, {id: "4", uid: "app53170koningr116-4", url: "/documents/app53170koningr116/4/", unit_label: "53/17/0/-/Konin Gr.116", n: 3}, {id: "7", uid: "app53170koningr116-7", url: "/documents/app53170koningr116/7/", unit_label: "53/17/0/-/Konin Gr.116", n: 2}, {id: "8", uid: "app53170koningr116-8", url: "/documents/app53170koningr116/8/", unit_label: "53/17/0/-/Konin Gr.116", n: 3}, {id: "1", uid: "app53170koningr145-1", url: "/documents/app53170koningr145/1/", unit_label: "53/17/0/-/Konin Gr.145", n: 81}, {id: "1", uid: "app53150kaliszgr425-1", url: "/documents/app53150kaliszgr425/1/", unit_label: "53/15/0/-/Kalisz Gr.425", n: 1}, {id: "1", uid: "app53150kaliszgr424-1", url: "/documents/app53150kaliszgr424/1/", unit_label: "53/15/0/-/Kalisz Gr.424", n: 3}, {id: "11", uid: "app53170koningr116-11", url: "/documents/app53170koningr116/11/", unit_label: "53/17/0/-/Konin Gr.116", n: 2}, {id: "12", uid: "app53170koningr116-12", url: "/documents/app53170koningr116/12/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "1", uid: "app536046-1", url: "/documents/app536046/1/", unit_label: "APP 53/6/0/-/46", n: 4}, {id: "2", uid: "app536046-2", url: "/documents/app536046/2/", unit_label: "APP 53/6/0/-/46", n: 5}, {id: "1", uid: "app53170koningr117-1", url: "/documents/app53170koningr117/1/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "3", uid: "app53170koningr117-3", url: "/documents/app53170koningr117/3/", unit_label: "53/17/0/-/Konin Gr.117", n: 5}, {id: "2", uid: "app53170koningr117-2", url: "/documents/app53170koningr117/2/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "4", uid: "app53170koningr117-4", url: "/documents/app53170koningr117/4/", unit_label: "53/17/0/-/Konin Gr.117", n: 6}, {id: "5", uid: "app53170koningr117-5", url: "/documents/app53170koningr117/5/", unit_label: "53/17/0/-/Konin Gr.117", n: 6}, {id: "6", uid: "app53170koningr117-6", url: "/documents/app53170koningr117/6/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 4}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "9", uid: "app53170koningr117-9", url: "/documents/app53170koningr117/9/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "10", uid: "app53170koningr117-10", url: "/documents/app53170koningr117/10/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "11", uid: "app53170koningr117-11", url: "/documents/app53170koningr117/11/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "12", uid: "app53170koningr117-12", url: "/documents/app53170koningr117/12/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "13", uid: "app53170koningr117-13", url: "/documents/app53170koningr117/13/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "1", uid: "app53170koningr150-1", url: "/documents/app53170koningr150/1/", unit_label: "53/17/0/-/Konin Gr.150", n: 1}, {id: "2", uid: "app53170koningr118-2", url: "/documents/app53170koningr118/2/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "3", uid: "app53170koningr118-3", url: "/documents/app53170koningr118/3/", unit_label: "53/17/0/-/Konin Gr.118", n: 3}, {id: "4", uid: "app53170koningr118-4", url: "/documents/app53170koningr118/4/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "5", uid: "app53170koningr118-5", url: "/documents/app53170koningr118/5/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "6", uid: "app53170koningr118-6", url: "/documents/app53170koningr118/6/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "7", uid: "app53170koningr118-7", url: "/documents/app53170koningr118/7/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "8", uid: "app53170koningr118-8", url: "/documents/app53170koningr118/8/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "9", uid: "app53170koningr118-9", url: "/documents/app53170koningr118/9/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "26", uid: "app53170koningr118-26", url: "/documents/app53170koningr118/26/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "10", uid: "app53170koningr118-10", url: "/documents/app53170koningr118/10/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "11", uid: "app53170koningr118-11", url: "/documents/app53170koningr118/11/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "12", uid: "app53170koningr118-12", url: "/documents/app53170koningr118/12/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "13", uid: "app53170koningr118-13", url: "/documents/app53170koningr118/13/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "14", uid: "app53170koningr118-14", url: "/documents/app53170koningr118/14/", unit_label: "53/17/0/-/Konin Gr.118", n: 4}, {id: "16", uid: "app53170koningr118-16", url: "/documents/app53170koningr118/16/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "17", uid: "app53170koningr118-17", url: "/documents/app53170koningr118/17/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "18", uid: "app53170koningr118-18", url: "/documents/app53170koningr118/18/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "19", uid: "app53170koningr118-19", url: "/documents/app53170koningr118/19/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "20", uid: "app53170koningr118-20", url: "/documents/app53170koningr118/20/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "21", uid: "app53170koningr118-21", url: "/documents/app53170koningr118/21/", unit_label: "53/17/0/-/Konin Gr.118", n: 3}, {id: "23", uid: "app53170koningr118-23", url: "/documents/app53170koningr118/23/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "22", uid: "app53170koningr118-22", url: "/documents/app53170koningr118/22/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "24", uid: "app53170koningr118-24", url: "/documents/app53170koningr118/24/", unit_label: "53/17/0/-/Konin Gr.118", n: 7}, {id: "25", uid: "app53170koningr118-25", url: "/documents/app53170koningr118/25/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "1", uid: "app53170koningr153-1", url: "/documents/app53170koningr153/1/", unit_label: "53/17/0/-/Konin Gr.153", n: 43}, {id: "2", uid: "app53170koningr153-2", url: "/documents/app53170koningr153/2/", unit_label: "53/17/0/-/Konin Gr.153", n: 7}, {id: "29", uid: "app53170koningr118-29", url: "/documents/app53170koningr118/29/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "30", uid: "app53170koningr118-30", url: "/documents/app53170koningr118/30/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "27", uid: "app53170koningr118-27", url: "/documents/app53170koningr118/27/", unit_label: "53/17/0/-/Konin Gr.118", n: 2}, {id: "28", uid: "app53170koningr118-28", url: "/documents/app53170koningr118/28/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "1", uid: "app53170koningr119-1", url: "/documents/app53170koningr119/1/", unit_label: "53/17/0/-/Konin Gr.119", n: 3}, {id: "2", uid: "app53170koningr119-2", url: "/documents/app53170koningr119/2/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "3", uid: "app53170koningr119-3", url: "/documents/app53170koningr119/3/", unit_label: "53/17/0/-/Konin Gr.119", n: 1}, {id: "4", uid: "app53170koningr119-4", url: "/documents/app53170koningr119/4/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "5", uid: "app53170koningr119-5", url: "/documents/app53170koningr119/5/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "6", uid: "app53170koningr119-6", url: "/documents/app53170koningr119/6/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "1", uid: "app536047-1", url: "/documents/app536047/1/", unit_label: "APP 53/6/0/-/47", n: 10}, {id: "7", uid: "app53170koningr119-7", url: "/documents/app53170koningr119/7/", unit_label: "53/17/0/-/Konin Gr.119", n: 3}, {id: "1", uid: "app5320pozgr1181-1", url: "/documents/app5320pozgr1181/1/", unit_label: "53/20/0/-/Poznań Gr.1181", n: 73}, {id: "8", uid: "app53170koningr119-8", url: "/documents/app53170koningr119/8/", unit_label: "53/17/0/-/Konin Gr.119", n: 2}, {id: "2", uid: "app53170koningr120-2", url: "/documents/app53170koningr120/2/", unit_label: "53/17/0/-/Konin Gr.120", n: 2}, {id: "1", uid: "app53170koningr121-1", url: "/documents/app53170koningr121/1/", unit_label: "53/17/0/-/Konin Gr.121", n: 3}, {id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 3}, {id: "39", uid: "oe1bu14525-39", url: "/documents/oe1bu14525/39/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "1", uid: "ihagrrep7cnr3570-1", url: "/documents/ihagrrep7cnr3570/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3570", n: 3}, {id: "2", uid: "ihagrrep7cnr1414-2", url: "/documents/ihagrrep7cnr1414/2/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1414", n: 1}, {id: "1", uid: "ihagrrep7cnr1414-1", url: "/documents/ihagrrep7cnr1414/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1414", n: 1}, {id: "3", uid: "ihagrrep7cnr1414-3", url: "/documents/ihagrrep7cnr1414/3/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1414", n: 2}, {id: "1", uid: "ihagrrep7cnr3067-1", url: "/documents/ihagrrep7cnr3067/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3067", n: 1}, {id: "10", uid: "oe1bu14525-10", url: "/documents/oe1bu14525/10/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "8", uid: "oe1bu14525-8", url: "/documents/oe1bu14525/8/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "31", uid: "oe1bu14525-31", url: "/documents/oe1bu14525/31/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "44", uid: "oe1bu14525-44", url: "/documents/oe1bu14525/44/", unit_label: "Oe 1 Bü 14525", n: 2}, {id: "43", uid: "oe1bu14525-43", url: "/documents/oe1bu14525/43/", unit_label: "Oe 1 Bü 14525", n: 3}, {id: "102", uid: "oe1bu9454-102", url: "/documents/oe1bu9454/102/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "103", uid: "oe1bu9454-103", url: "/documents/oe1bu9454/103/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "6", uid: "ihagrrep7cnr421-6", url: "/documents/ihagrrep7cnr421/6/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 4}, {id: "105", uid: "oe1bu9454-105", url: "/documents/oe1bu9454/105/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "27", uid: "oe1bu14526-27", url: "/documents/oe1bu14526/27/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "2", uid: "ihagrrep7cnr421-2", url: "/documents/ihagrrep7cnr421/2/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "1", uid: "ihagrrep7cnr421-1", url: "/documents/ihagrrep7cnr421/1/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "3", uid: "ihagrrep7cnr421-3", url: "/documents/ihagrrep7cnr421/3/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "2", uid: "oe1bu14525-2", url: "/documents/oe1bu14525/2/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "5", uid: "ihagrrep7cnr421-5", url: "/documents/ihagrrep7cnr421/5/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "4", uid: "ihagrrep7cnr421-4", url: "/documents/ihagrrep7cnr421/4/", unit_label: "I. HA GR, Rep. 7 C, Nr. 421", n: 2}, {id: "3", uid: "ihagrrep7cnr3709-3", url: "/documents/ihagrrep7cnr3709/3/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3709", n: 1}, {id: "9", uid: "oe1bu14525-9", url: "/documents/oe1bu14525/9/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "17", uid: "oe1bu14525-17", url: "/documents/oe1bu14525/17/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "5", uid: "oe1bu14525-5", url: "/documents/oe1bu14525/5/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "2", uid: "ihagrrep7cnr3132-2", url: "/documents/ihagrrep7cnr3132/2/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "3", uid: "ihagrrep7cnr3132-3", url: "/documents/ihagrrep7cnr3132/3/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 2}, {id: "5", uid: "ihagrrep7cnr3132-5", url: "/documents/ihagrrep7cnr3132/5/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 3}, {id: "6", uid: "ihagrrep7cnr3132-6", url: "/documents/ihagrrep7cnr3132/6/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "4", uid: "ihagrrep7cnr3132-4", url: "/documents/ihagrrep7cnr3132/4/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "7", uid: "ihagrrep7cnr3132-7", url: "/documents/ihagrrep7cnr3132/7/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 3}, {id: "8", uid: "ihagrrep7cnr3132-8", url: "/documents/ihagrrep7cnr3132/8/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 2}, {id: "9", uid: "ihagrrep7cnr3132-9", url: "/documents/ihagrrep7cnr3132/9/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3132", n: 1}, {id: "12", uid: "oe1bu14525-12", url: "/documents/oe1bu14525/12/", unit_label: "Oe 1 Bü 14525", n: 4}, {id: "22", uid: "oe1bu14525-22", url: "/documents/oe1bu14525/22/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "164", uid: "oe1bu9454-164", url: "/documents/oe1bu9454/164/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "179", uid: "oe1bu9454-179", url: "/documents/oe1bu9454/179/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "191", uid: "oe1bu9454-191", url: "/documents/oe1bu9454/191/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "27", uid: "oe1bu9454-27", url: "/documents/oe1bu9454/27/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "31", uid: "oe1bu9454-31", url: "/documents/oe1bu9454/31/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "265b", uid: "oe1bu9454-265b", url: "/documents/oe1bu9454/265b/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "2", uid: "iiihamdaiiinr12765-2", url: "/documents/iiihamdaiiinr12765/2/", unit_label: "III. HA MdA, III Nr. 12765", n: 2}, {id: "285", uid: "oe1bu9454-285", url: "/documents/oe1bu9454/285/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "286", uid: "oe1bu9454-286", url: "/documents/oe1bu9454/286/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "4", uid: "iiihamdaiiinr12765-4", url: "/documents/iiihamdaiiinr12765/4/", unit_label: "III. HA MdA, III Nr. 12765", n: 3}, {id: "10", uid: "iiihamdaiiinr12765-10", url: "/documents/iiihamdaiiinr12765/10/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "297", uid: "oe1bu9454-297", url: "/documents/oe1bu9454/297/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "13", uid: "iiihamdaiiinr12765-13", url: "/documents/iiihamdaiiinr12765/13/", unit_label: "III. HA MdA, III Nr. 12765", n: 1}, {id: "1", uid: "iiihamdaiiinr12366-1", url: "/documents/iiihamdaiiinr12366/1/", unit_label: "III. HA MdA, III. Nr. 12366", n: 6}, {id: "2", uid: "iiihamdaiiinr12366-2", url: "/documents/iiihamdaiiinr12366/2/", unit_label: "III. HA MdA, III. Nr. 12366", n: 2}, {id: "4", uid: "iiihamdaiiinr12366-4", url: "/documents/iiihamdaiiinr12366/4/", unit_label: "III. HA MdA, III. Nr. 12366", n: 2}, {id: "1", uid: "agad118501169-1", url: "/documents/agad118501169/1/", unit_label: "AGAD 1/185/0/1/169", n: 2}, {id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 2}]
 - slug: "prusimski-krzysztof"
@@ -2698,8 +2677,8 @@
   relevant_rank: 6
   life: "documented 1728-1782"
   life_de: "belegt 1728-1782"
-  bio: "Owner of Trąbczyn in the 1720s and grandfather of Antoni Prusimski, the Starost. In 1728 the Chełmski brothers of Łukom sued him, his son Antoni and their people for burning, cattle-taking and an armed raid on the disputed boundary ground, and the land court at Konin sent a commissioner onto it."
-  bio_de: "Krzysztof Prusimski, in den 1720er Jahren Erbherr von Trąbczyn und Großvater des Starosten Antoni Prusimski. 1728 verklagten ihn, seinen Sohn Antoni und ihre Leute die Brüder Chełmski von Łukom wegen Brandstiftung, Viehwegnahme und eines bewaffneten Überfalls, und das Landgericht in Konin schickte einen Kommissar auf den strittigen Grund."
+  bio: "Owner of Trąbczyn in the 1720s and father of Antoni, Paweł and Stefan Prusimski, and so grandfather, through Stefan, of Antoni Prusimski, Starost of Niszczewice. In 1728 the Chełmski brothers of Łukom sued him, his son Antoni and their people, charging burning, cattle-taking and an armed raid on the disputed boundary ground, and the land court at Konin sent a sworn commissioner onto it."
+  bio_de: "Erbherr von Trąbczyn in den 1720er Jahren und Vater des Antoni, des Paweł und des Stefan Prusimski, damit über Stefan Großvater des Antoni Prusimski, Starost von Niszczewice. 1728 verklagten ihn, seinen Sohn Antoni und ihre Leute die Brüder Chełmski von Łukom und beschuldigten sie der Brandstiftung, der Viehwegnahme und eines bewaffneten Überfalls auf den strittigen Grenzgrund, und das Landgericht in Konin schickte einen vereidigten Kommissar auf den Grund."
   span: "1728–1782"
   letters: [{id: "1", uid: "app536040-1", url: "/documents/app536040/1/", unit_label: "APP 53/6/0/-/40", n: 6}, {id: "24", uid: "app53170koningr118-24", url: "/documents/app53170koningr118/24/", unit_label: "53/17/0/-/Konin Gr.118", n: 8}]
 - slug: "prusimski-pawel"
@@ -2713,8 +2692,8 @@
   relevant_rank: 4
   life: "documented 1754-1860"
   life_de: "belegt 1754-1860"
-  bio: "Owner of Trąbczyn, called the King's chamberlain in the Warsaw press report of 1754 and sub-chamberlain (subcamerarius) in the Poznań decree of 1784. With his wife Katarzyna, born Rozdrażewska, he founded Trąbczyn's first Olęder settlement in 1746. He died shortly before July 1754; his widow then held the estate for life, and his funeral at Trąbczyn on 5 December 1754, at which his nephew Antoni gave the oration, was reported in the Warsaw press."
-  bio_de: "Paweł Prusimski, Erbherr von Trąbczyn, im Warschauer Pressebericht von 1754 königlicher Kämmerer und im Posener Dekret von 1784 Unterkämmerer (subcamerarius) genannt. Mit seiner Frau Katarzyna, geborene Rozdrażewska, gründete er 1746 die erste Olęder-Siedlung des Gutes. Er starb kurz vor Juli 1754; seine Witwe hatte das Gut danach auf Lebenszeit, und der Kuryer Polski berichtete über sein Begräbnis in Trąbczyn am 5. Dezember 1754, bei dem sein Neffe Antoni die Leichenrede hielt."
+  bio: "Owner of Trąbczyn and chamberlain (subcamerarius) of the King, a son of Krzysztof Prusimski. With his wife Katarzyna, born Rozdrażewska, he granted the Olęder settlers on the Trąbczyn lands their privilege in 1746. He died childless shortly before July 1754, and his widow held the estate for life. His nephew Antoni Prusimski gave the oration at his funeral, which the Warsaw newspaper Kuryer Polski reported in December 1754."
+  bio_de: "Erbherr von Trąbczyn und Kämmerer (subcamerarius) des Königs, ein Sohn des Krzysztof Prusimski. Mit seiner Frau Katarzyna, geborene Rozdrażewska, gewährte er 1746 den Olęder-Siedlern auf den Trąbczyner Gründen ihr Privileg. Er starb kinderlos kurz vor Juli 1754, und seine Witwe hatte das Gut danach auf Lebenszeit. Sein Neffe Antoni Prusimski hielt bei seinem Begräbnis die Leichenrede, über das der Warschauer Kuryer Polski im Dezember 1754 berichtete."
   span: "1754–1860"
   letters: [{id: "1", uid: "app53170koningr136-1", url: "/documents/app53170koningr136/1/", unit_label: "53/17/0/-/Konin Gr.136", n: 1}, {id: "1", uid: "app5321pyzdrygr75-1", url: "/documents/app5321pyzdrygr75/1/", unit_label: "53/21/0/-/Pyzdry Gr.75", n: 9}, {id: "3", uid: "app53170koningr117-3", url: "/documents/app53170koningr117/3/", unit_label: "53/17/0/-/Konin Gr.117", n: 5}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 4}, {id: "24", uid: "app53170koningr118-24", url: "/documents/app53170koningr118/24/", unit_label: "53/17/0/-/Konin Gr.118", n: 7}, {id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 1}]
 - slug: "przedpelk-z-trabczyna"
@@ -2739,8 +2718,8 @@
   eras: ["prusimski-boundary", "hohenlohe"]
   life: "documented 1789-1808"
   life_de: "belegt 1789-1808"
-  bio: "Creditor of Antoni Prusimski, the former owner of the Zagórów and Trąbczyn estates, with a claim of 30,000 Polish złoty registered on Szetlewek. In 1804 he obtained an order of execution for it against the new owner, Prince Hohenlohe-Ingelfingen."
-  bio_de: "Jacob von Przespolewski, für den eine Forderung von 30.000 polnischen Gulden gegen den früheren Besitzer Prusimski auf Szetlewek eingetragen war und der 1804 eine Exekution gegen Hohenlohe-Ingelfingen erwirkte."
+  bio: "Creditor of Antoni Prusimski, the former owner of the Trąbczyn estates. In 1799 he entered a protest to keep his claim of 30,000 Polish złoty under a bond that Prusimski had given on 25 June 1789 and that was entered on Trąbczyn as well. In 1804 an execution for 6,500 Reichsthaler was sent on his account against the new owner of the estates, whose agent objected that Przespolewski had ceded the claim to a certain Magnuski, and who later reported that a receipt showed Prusimski had paid him long before."
+  bio_de: "Gläubiger des Antoni Prusimski, des früheren Besitzers der Güter von Trąbczyn. 1799 legte er Protest ein, um seine Forderung von 30.000 polnischen Gulden aus einer Verschreibung zu wahren, die Prusimski am 25. Juni 1789 ausgestellt hatte und die auch auf Trąbczyn eingetragen war. 1804 wurde seinetwegen eine Exekution über 6.500 Reichstaler gegen den neuen Besitzer der Güter verfügt; dessen Verwalter wandte ein, Przespolewski habe die Forderung an einen gewissen Magnuski abgetreten, und meldete später, eine Quittung zeige, dass Prusimski ihn längst bezahlt habe."
   span: "1789–1808"
   letters: [{id: "1", uid: "app53640kalisztab21-1", url: "/documents/app53640kalisztab21/1/", unit_label: "53/64/0/-/Kalisz Tab.21", n: 1}, {id: "2", uid: "oe1bu14525-2", url: "/documents/oe1bu14525/2/", unit_label: "Oe 1 Bü 14525", n: 1}, {id: "146", uid: "oe1bu9454-146", url: "/documents/oe1bu9454/146/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "169", uid: "oe1bu9454-169", url: "/documents/oe1bu9454/169/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "154", uid: "oe1bu9454-154", url: "/documents/oe1bu9454/154/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "163", uid: "oe1bu9454-163", url: "/documents/oe1bu9454/163/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "31", uid: "oe1bu9454-31", url: "/documents/oe1bu9454/31/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}]
 - slug: "radzinski"
@@ -2776,10 +2755,8 @@
   count: 8
   docs: 6
   eras: ["prusimski-boundary", "hohenlohe"]
-  life: "documented 1791-1806"
-  life_de: "belegt 1791-1806"
-  bio: "Polish agent or lawyer who supplied documents and evidence for Prince Hohenlohe-Ingelfingen in his disputes with Broniewski and with Michalina Prusimska between 1799 and 1806."
-  bio_de: "Ein polnischer Bevollmächtigter oder Anwalt, der zwischen 1799 und 1806 in den Streitigkeiten mit Broniewski und der Prusimska Urkunden und Beweise beibrachte."
+  bio: "Ignacy Rapacki signed as a commissioner the decrees of the visitations of the parishes of Trąbczyn and Zagórów in 1790 and 1791, and is named as an officer of the land court. A Rapacki also procured documents and evidence between 1799 and 1806 for the new owner of the Prusimski estates, in his dispute with Broniewski and over the dowry claimed by Prusimska, and brought forward prospective buyers for the estates; the documents do not say whether he is the same man."
+  bio_de: "Ignacy Rapacki unterzeichnete 1790 und 1791 als Kommissar die Dekrete der Visitationen der Pfarreien Trąbczyn und Zagórów und wird als Beamter des Landgerichts genannt. Ein Rapacki beschaffte außerdem zwischen 1799 und 1806 für den neuen Besitzer der Prusimski-Güter Urkunden und Beweise, in dessen Streit mit Broniewski und wegen des von der Prusimska geforderten Heiratsguts, und brachte Kaufinteressenten für die Güter bei; ob es derselbe Mann ist, sagen die Dokumente nicht."
   span: "1791–1806"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}, {id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}, {id: "103", uid: "oe1bu9454-103", url: "/documents/oe1bu9454/103/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "119", uid: "oe1bu9454-119", url: "/documents/oe1bu9454/119/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "9", uid: "oe1bu14526-9", url: "/documents/oe1bu14526/9/", unit_label: "Oe 1 Bü 14526", n: 2}, {id: "191", uid: "oe1bu9454-191", url: "/documents/oe1bu9454/191/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "raumer"
@@ -3046,8 +3023,8 @@
   count: 7
   docs: 7
   eras: ["restitution"]
-  bio: "Prussian consul general in the Kingdom of Poland at Warsaw from 1817 to 1832, with the rank of privy councillor of legation. From 1828 to 1832 he pressed the Warsaw authorities to compensate the banker Weigel for the mortgage on Trąbczyn that the Polish courts had struck out, and Mohrenheim, Fuhrmann and Engel answered him."
-  bio_de: "Julius Schmidt, von 1817 bis 1832 preußischer Generalkonsul im Königreich Polen in Warschau, Geheimer Legationsrat. Von 1828 bis 1832 drängte er die Warschauer Behörden, den Bankier Weigel zu entschädigen; die Antworten Mohrenheims, Fuhrmanns und Engels sind an ihn gerichtet."
+  bio: "Prussian consul general in the Kingdom of Poland at Warsaw from 1817 to 1832, with the rank of privy councillor of legation. From 1828 to 1832 he pressed the Warsaw authorities to compensate the banker Weigel for the mortgage on Trąbczyn that the Polish courts had struck out, and in 1830 he warned the Polish administration in good time of an unfavourable outcome of the suits between Michalina Miączyńska and her creditors over the Prince's debts."
+  bio_de: "Von 1817 bis 1832 preußischer Generalkonsul im Königreich Polen in Warschau, Geheimer Legationsrat. Von 1828 bis 1832 drängte er die Warschauer Behörden, den Bankier Weigel für die von den polnischen Gerichten gelöschte Hypothek auf Trąbczyn zu entschädigen, und 1830 warnte er die polnische Verwaltung rechtzeitig vor einem ungünstigen Ausgang der Prozesse zwischen Michalina Miączyńska und ihren Gläubigern über die Schulden des Fürsten."
   span: "1828–1832"
   letters: [{id: "1", uid: "iiihamdaiiinr12367-1", url: "/documents/iiihamdaiiinr12367/1/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "5", uid: "iiihamdaiiinr12367-5", url: "/documents/iiihamdaiiinr12367/5/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "8", uid: "iiihamdaiiinr12367-8", url: "/documents/iiihamdaiiinr12367/8/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "9", uid: "iiihamdaiiinr12367-9", url: "/documents/iiihamdaiiinr12367/9/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "10", uid: "iiihamdaiiinr12367-10", url: "/documents/iiihamdaiiinr12367/10/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "2", uid: "iiihamdaiiinr12367-2", url: "/documents/iiihamdaiiinr12367/2/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}, {id: "3", uid: "iiihamdaiiinr12367-3", url: "/documents/iiihamdaiiinr12367/3/", unit_label: "III. HA MdA, III. Nr. 12367", n: 1}]
 - slug: "schoeler"
@@ -3146,17 +3123,6 @@
   bio_de: "Geheimer Finanzrat im südpreußischen Departement in Berlin, der 1798 den Vorschlag bearbeitete, die polnischen Güter des Fürsten gegen Krotoszyn zu tauschen, und dazu mit Minister von Voss im Briefwechsel stand."
   span: "1798"
   letters: [{id: "78", uid: "oe1bu9454-78", url: "/documents/oe1bu9454/78/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "79", uid: "oe1bu9454-79", url: "/documents/oe1bu9454/79/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "81", uid: "oe1bu9454-81", url: "/documents/oe1bu9454/81/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "83", uid: "oe1bu9454-83", url: "/documents/oe1bu9454/83/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}]
-- slug: "szetlewicz"
-  name: "Sebastian Szetlewicz, court messenger"
-  heading: "Sebastian Szetlewicz, court messenger"
-  heading_de: "Sebastian Szetlewicz, court messenger"
-  count: 1
-  docs: 1
-  eras: ["prusimski-boundary"]
-  bio: "General royal messenger of Szetlewko (Szetlewek), the village next to Szetlew south of Zagórów. In 1727 he reported to the land court at Kalisz that he had carried a citation to the estate of Szetlew and left it on the table in the heated room. He shows a family of the name living at Szetlewek in the 1720s."
-  bio_de: "Sebastian Szetlewicz von Szetlewko (Szetlewek), ein allgemeiner königlicher Bote. Er berichtete dem Landgericht in Kalisz 1727, dass er eine Ladung zum Gut Szetlew gebracht und auf dem Tisch im beheizten Raum zurückgelassen habe. Der Eintrag steht um seines Namens willen, denn er zeigt eine Familie Szetlewicz, die in den 1720er Jahren in Szetlewek wohnte."
-  span: "1727"
-  letters: [{id: "1", uid: "app534062-1", url: "/documents/app534062/1/", unit_label: "APP 53/4/0/-/62", n: 1}]
 - slug: "seegebarth"
   name: "Seegebarth"
   heading: "Seegebarth"
@@ -3382,7 +3348,7 @@
   life: "documented 1791"
   life_de: "belegt 1791"
   bio: "Benefactor of the church of Trąbczyn, who in 1670 secured 500 złoty for it on Strzałkowo, the interest to pay for Masses."
-  bio_de: "Ein Wohltäter der Kirche von Trąbczyn, der ihr 1670 500 polnische Gulden auf Strzałkowo sicherte, wie die Visitation von 1791 festhält."
+  bio_de: "Ein Wohltäter der Kirche von Trąbczyn, der ihr 1670 500 polnische Gulden auf Strzałkowo sicherte, deren Zinsen für Messen bestimmt waren."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "szczucki"
@@ -3405,12 +3371,21 @@
   count: 19
   docs: 16
   eras: ["prusimski-boundary"]
-  life: "documented 1754-1783"
-  life_de: "belegt 1754-1783"
-  bio: "Sworn court messenger of Trąbczyn. He inspected the Trąbczyn estate for Katarzyna Prusimska, its life tenant, in 1754, and reported twice in 1767, for Antoni Prusimski, on the embankment that flooded the land of Trąbczyn's Olęder settlers."
-  bio_de: "Bartłomiej Szepczyński von Trąbczyn, vereidigter Gerichtsbote. Er besichtigte 1754 das Gut Trąbczyn für Katarzyna Prusimska und berichtete 1767 zweimal für Antoni Prusimski über den Damm, der die Olęder-Siedler überschwemmte."
+  bio: "Court messenger of Trąbczyn. In 1754 he inspected the Trąbczyn estate at the request of Katarzyna Prusimska, its life tenant. From 1767 to 1783 he acted for Antoni Prusimski, reporting twice in 1767 on the embankment that flooded the land of Trąbczyn's Olęder settlers, counting felled pines in the Trąbczyn woods, and serving citations on Stanisław Chełmski of Łukom."
+  bio_de: "Gerichtsbote von Trąbczyn. 1754 besichtigte er auf Bitte der Katarzyna Prusimska, der Nutznießerin auf Lebenszeit, das Gut Trąbczyn. Von 1767 bis 1783 handelte er für Antoni Prusimski, berichtete 1767 zweimal über den Damm, der das Land der Olęder-Siedler von Trąbczyn überschwemmte, zählte gefällte Kiefern in den Wäldern von Trąbczyn und stellte Stanisław Chełmski von Łukom Ladungen zu."
   span: "1754–1783"
   letters: [{id: "1", uid: "app53170koningr136-1", url: "/documents/app53170koningr136/1/", unit_label: "53/17/0/-/Konin Gr.136", n: 2}, {id: "1", uid: "app53170koningr114-1", url: "/documents/app53170koningr114/1/", unit_label: "53/17/0/-/Konin Gr.114", n: 1}, {id: "2", uid: "app53170koningr114-2", url: "/documents/app53170koningr114/2/", unit_label: "53/17/0/-/Konin Gr.114", n: 1}, {id: "8", uid: "app53170koningr115-8", url: "/documents/app53170koningr115/8/", unit_label: "53/17/0/-/Konin Gr.115", n: 1}, {id: "8", uid: "app53170koningr116-8", url: "/documents/app53170koningr116/8/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "2", uid: "app53170koningr117-2", url: "/documents/app53170koningr117/2/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "6", uid: "app53170koningr117-6", url: "/documents/app53170koningr117/6/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "11", uid: "app53170koningr117-11", url: "/documents/app53170koningr117/11/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "12", uid: "app53170koningr117-12", url: "/documents/app53170koningr117/12/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "24", uid: "app53170koningr118-24", url: "/documents/app53170koningr118/24/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "1", uid: "app53170koningr153-1", url: "/documents/app53170koningr153/1/", unit_label: "53/17/0/-/Konin Gr.153", n: 1}, {id: "2", uid: "app53170koningr153-2", url: "/documents/app53170koningr153/2/", unit_label: "53/17/0/-/Konin Gr.153", n: 1}, {id: "27", uid: "app53170koningr118-27", url: "/documents/app53170koningr118/27/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "4", uid: "app53170koningr119-4", url: "/documents/app53170koningr119/4/", unit_label: "53/17/0/-/Konin Gr.119", n: 1}, {id: "5", uid: "app53170koningr119-5", url: "/documents/app53170koningr119/5/", unit_label: "53/17/0/-/Konin Gr.119", n: 1}]
+- slug: "szetlewicz"
+  name: "Sebastian Szetlewicz, court messenger"
+  heading: "Szetlewicz, Sebastian"
+  heading_de: "Szetlewicz, Sebastian"
+  count: 1
+  docs: 1
+  eras: ["prusimski-boundary"]
+  bio: "General royal messenger of Szetlewko (Szetlewek). In 1727 he reported to the land court at Kalisz that he had carried a citation to the estate of Szetlew and left it on the table in the heated room. His name shows that a family called Szetlewicz lived at Szetlewek in the 1720s."
+  bio_de: "Allgemeiner königlicher Bote von Szetlewko (Szetlewek). Er berichtete dem Landgericht in Kalisz 1727, dass er eine Ladung zum Gut Szetlew gebracht und auf dem Tisch im beheizten Raum zurückgelassen habe. Sein Name zeigt, dass in den 1720er Jahren eine Familie Szetlewicz in Szetlewek wohnte."
+  span: "1727"
+  letters: [{id: "1", uid: "app534062-1", url: "/documents/app534062/1/", unit_label: "APP 53/4/0/-/62", n: 1}]
 - slug: "talleyrand"
   name: "Talleyrand"
   heading: "Talleyrand-Périgord, Charles-Maurice de"
@@ -3432,7 +3407,7 @@
   docs: 1
   eras: ["restitution"]
   bio: "Advocate at Warsaw. In November 1819 he reported to a client on a suit against Michalina Miączyńska, the owner of Trąbczyn, that was going to the court of appeal, and asked for the mortgage certificates in the original or in certified copies."
-  bio_de: "Ein Advokat in Warschau, der mit „M. Tarczewski“ unterschreibt. Im November 1819 berichtete er einem Mandanten über einen Prozess gegen Michalina Miączyńska, der vor das Appellationsgericht ging, und bat um die Hypothekenscheine im Original oder in beglaubigter Abschrift."
+  bio_de: "Ein Advokat in Warschau. Im November 1819 berichtete er einem Mandanten über einen Prozess gegen Michalina Miączyńska, der vor das Appellationsgericht ging, und bat um die Hypothekenscheine im Original oder in beglaubigter Abschrift."
   span: "1819"
   letters: [{id: "3", uid: "iiihamdaiiinr12366-3", url: "/documents/iiihamdaiiinr12366/3/", unit_label: "III. HA MdA, III. Nr. 12366", n: 1}]
 - slug: "tesmar"
@@ -3472,6 +3447,17 @@
   bio_de: "Carl Titz, Forstinspektor auf den Gütern Trąbczyn und Zagórów, auch Tietz geschrieben. Mit Schatzmann war er Pächter des Vorwerks Drzewce, und 1805 nahm er fünf Hufen des Vorwerks Trąbczyn in Erbzins."
   span: "1798–1808"
   letters: [{id: "77", uid: "oe1bu9454-77", url: "/documents/oe1bu9454/77/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "26", uid: "oe1bu14526-26", url: "/documents/oe1bu14526/26/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "163", uid: "oe1bu9454-163", url: "/documents/oe1bu9454/163/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "173", uid: "oe1bu9454-173", url: "/documents/oe1bu9454/173/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "15", uid: "oe1bu14526-15", url: "/documents/oe1bu14526/15/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "14", uid: "oe1bu14526-14", url: "/documents/oe1bu14526/14/", unit_label: "Oe 1 Bü 14526", n: 5}, {id: "13", uid: "oe1bu14526-13", url: "/documents/oe1bu14526/13/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "10", uid: "oe1bu14526-10", url: "/documents/oe1bu14526/10/", unit_label: "Oe 1 Bü 14526", n: 1}, {id: "179a", uid: "oe1bu9454-179a", url: "/documents/oe1bu9454/179a/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "191", uid: "oe1bu9454-191", url: "/documents/oe1bu9454/191/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "31", uid: "oe1bu9454-31", url: "/documents/oe1bu9454/31/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "34", uid: "oe1bu9454-34", url: "/documents/oe1bu9454/34/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+- slug: "tracholz"
+  name: "Jan Tracholz"
+  heading: "Tracholz, Jan"
+  heading_de: "Tracholz, Jan"
+  count: 21
+  docs: 9
+  eras: ["prusimski-boundary"]
+  bio: "Merchant of Witkowo who bought trees in the pine forests of Trąbczyn from Paweł Prusimski under a written contract and declared that Prusimski seized them by force and sold them to a merchant of Szczecin. In 1768 he made over his claims against the late Paweł Prusimski to Stanisław Chełmski of Łukom, who pursued them against Paweł's nephew Antoni Prusimski, Starost of Niszczewice, in lawsuits from 1777 to 1786. Antoni Prusimski called the claim unlawful, and by 1778 the documents speak of Tracholz as dead."
+  bio_de: "Kaufmann aus Witkowo, der von Paweł Prusimski in den Kiefernwäldern von Trąbczyn Bäume aufgrund eines schriftlichen Vertrags kaufte und erklärte, Prusimski habe sie ihm gewaltsam weggenommen und an einen Kaufmann aus Stettin verkauft. 1768 trat er seine Forderungen gegen den verstorbenen Paweł Prusimski an Stanisław Chełmski von Łukom ab, der sie in Prozessen von 1777 bis 1786 gegen Pawełs Neffen Antoni Prusimski, den Starosten von Niszczewice, verfolgte. Antoni Prusimski nannte den Anspruch unrechtmäßig, und 1778 sprechen die Dokumente von Tracholz schon als von einem Verstorbenen."
+  span: "1768–1786"
+  letters: [{id: "1", uid: "app5321pyzdrygr75-1", url: "/documents/app5321pyzdrygr75/1/", unit_label: "53/21/0/-/Pyzdry Gr.75", n: 6}, {id: "2", uid: "app536046-2", url: "/documents/app536046/2/", unit_label: "APP 53/6/0/-/46", n: 3}, {id: "3", uid: "app53170koningr117-3", url: "/documents/app53170koningr117/3/", unit_label: "53/17/0/-/Konin Gr.117", n: 3}, {id: "2", uid: "app53170koningr117-2", url: "/documents/app53170koningr117/2/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "7", uid: "app53170koningr117-7", url: "/documents/app53170koningr117/7/", unit_label: "53/17/0/-/Konin Gr.117", n: 2}, {id: "8", uid: "app53170koningr117-8", url: "/documents/app53170koningr117/8/", unit_label: "53/17/0/-/Konin Gr.117", n: 3}, {id: "9", uid: "app53170koningr117-9", url: "/documents/app53170koningr117/9/", unit_label: "53/17/0/-/Konin Gr.117", n: 1}, {id: "14", uid: "app53170koningr118-14", url: "/documents/app53170koningr118/14/", unit_label: "53/17/0/-/Konin Gr.118", n: 1}, {id: "2", uid: "app53170koningr120-2", url: "/documents/app53170koningr120/2/", unit_label: "53/17/0/-/Konin Gr.120", n: 1}]
 - slug: "trampczynski"
   name: "Trąmpczyński (Otto-Trąmpczyński)"
   heading: "Trąmpczyński (family)"
@@ -3483,8 +3469,8 @@
   relevant_rank: 8
   life: "documented 1589-1791"
   life_de: "belegt 1589-1791"
-  bio: "The family that held Trąbczyn in the sixteenth and seventeenth centuries and took its name from it, with the by-name Otto. In 1589 Albertus Trąmpczyński sued his neighbour Thomas Łukomski over a pond that flooded his woods. In 1644 four brothers of the family and their widowed mother were condemned by default at the suit of their neighbour Jerzy Chełmski of Łukom."
-  bio_de: "Die Familie, der Trąbczyn im 16. und 17. Jahrhundert gehörte und die sich nach dem Gut nannte, mit dem Beinamen Otto. 1589 verklagte Albertus Trąmpczyński seinen Nachbarn Thomas Łukomski wegen eines Teichs, der seine Wälder überschwemmte. 1644 wurden vier Brüder der Familie und ihre verwitwete Mutter auf Klage ihres Nachbarn Jerzy Chełmski von Łukom in Abwesenheit verurteilt."
+  bio: "The family that held Trąbczyn in the sixteenth and seventeenth centuries and took its name from it, with the by-name Otto. In 1589 Albertus Trąmpczyński sued his neighbour Thomas Łukomski over a pond that, he said, flooded his woods, and was himself sued over a shared pond and a manor farm by Nicolaus and Joannes Trąmpczyński. In 1644 four brothers of the family and their widowed mother were condemned by default at the suit of their neighbour Jerzy Chełmski of Łukom, who charged that they had cut notches into his trees as boundary marks. The family helped to build the church of Trąbczyn, and a Stanisław Otto-Trąmpczyński sat in 1776 among the commissioners of the boundary cause between Trąbczyn and Łukom."
+  bio_de: "Die Familie, der Trąbczyn im 16. und 17. Jahrhundert gehörte und die sich nach dem Gut nannte, mit dem Beinamen Otto. 1589 verklagte Albertus Trąmpczyński seinen Nachbarn Thomas Łukomski wegen eines Teichs, der nach seiner Aussage seine Wälder überschwemmte, und wurde selbst von Nicolaus und Joannes Trąmpczyński wegen eines gemeinsamen Teichs und eines Vorwerks verklagt. 1644 wurden vier Brüder der Familie und ihre verwitwete Mutter auf Klage ihres Nachbarn Jerzy Chełmski von Łukom in Abwesenheit verurteilt, der ihnen vorwarf, Kerben in seine Bäume als Grenzzeichen geschnitten zu haben. Die Familie baute an der Kirche von Trąbczyn mit, und ein Stanisław Otto-Trąmpczyński saß 1776 unter den Kommissaren im Grenzprozess zwischen Trąbczyn und Łukom."
   span: "1589–1791"
   letters: [{id: "1", uid: "app536017-1", url: "/documents/app536017/1/", unit_label: "APP 53/6/0/-/17", n: 1}, {id: "2", uid: "app536017-2", url: "/documents/app536017/2/", unit_label: "APP 53/6/0/-/17", n: 1}, {id: "3", uid: "app536017-3", url: "/documents/app536017/3/", unit_label: "APP 53/6/0/-/17", n: 3}, {id: "4", uid: "app536017-4", url: "/documents/app536017/4/", unit_label: "APP 53/6/0/-/17", n: 3}, {id: "1", uid: "app536036-1", url: "/documents/app536036/1/", unit_label: "APP 53/6/0/-/36", n: 3}, {id: "1", uid: "app53150kaliszgr425-1", url: "/documents/app53150kaliszgr425/1/", unit_label: "53/15/0/-/Kalisz Gr.425", n: 1}, {id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 3}]
 - slug: "triebenfeld"
@@ -3535,10 +3521,8 @@
   count: 5
   docs: 2
   eras: ["prusimski-boundary", "hohenlohe"]
-  life: "documented 1775-1804"
-  life_de: "belegt 1775-1804"
-  bio: "Prospective buyer of Prince Hohenlohe-Ingelfingen's estates of Kamionna in 1804, who thought the price too high."
-  bio_de: "Ein Kaufinteressent für die Güter von Kamionna (Kaemen) im Jahr 1804, der den Preis zu hoch fand."
+  bio: "Prospective buyer in 1804 of the Kamionna estates, who according to Prince Biron found the price too high but wanted to view them. A commissioner named Umiński was among the five who protested at Konin in September 1775 on behalf of the commission fixing the boundary between Trąbczyn and Łukom; the documents do not say whether he is the same man."
+  bio_de: "Kaufinteressent für die Güter von Kamionna (Kaemen) im Jahr 1804, der nach Auskunft des Fürsten Biron den Preis zu hoch fand, die Güter aber besichtigen wollte. Ein Kommissar namens Umiński gehörte im September 1775 zu den fünf, die in Konin im Namen der Kommission zur Festlegung der Grenze zwischen Trąbczyn und Łukom Protest einlegten; ob es derselbe Mann ist, sagen die Dokumente nicht."
   span: "1775–1804"
   letters: [{id: "3", uid: "app53170koningr116-3", url: "/documents/app53170koningr116/3/", unit_label: "53/17/0/-/Konin Gr.116", n: 1}, {id: "119", uid: "oe1bu9454-119", url: "/documents/oe1bu9454/119/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}]
 - slug: "valentini"
@@ -3588,7 +3572,7 @@
   life: "documented 1791"
   life_de: "belegt 1791"
   bio: "Benefactor of the church of Trąbczyn, who in 1668 secured 350 złoty for it on part of Kurów, the interest to pay for Masses."
-  bio_de: "Ein Wohltäter der Kirche von Trąbczyn, der ihr 1668 350 polnische Gulden auf einem Teil von Kurów sicherte, wie die Visitation von 1791 festhält."
+  bio_de: "Ein Wohltäter der Kirche von Trąbczyn, der ihr 1668 350 polnische Gulden auf einem Teil von Kurów sicherte, deren Zinsen für Messen bestimmt waren."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "wartensleben"
@@ -3674,8 +3658,8 @@
   eras: ["restitution"]
   life: "documented 1807-1819"
   life_de: "belegt 1807-1819"
-  bio: "Landowner who in 1807 recovered his estate, written Beskyn, free of debt. In 1818 the commission at Warsaw cited his case in support of Michalina Miączyńska's claim that Trąbczyn had come back to her free of the debts charged on it."
-  bio_de: "Wichrowski, der 1807 sein Gut, im Bericht Beskyn genannt, schuldenfrei zurückerhielt. Der Warschauer Bericht von 1818 führt seinen Fall zugunsten der Michalina Miączyńska an."
+  bio: "Landowner whose confiscated hereditary estates the Governing Commission ordered returned on 21 July 1807, together with those of Michalina Dąbska and General Niemojewski. A report of 1818 says he recovered his estate, written Beskyn, free of debt, and cites his case in support of Michalina Miączyńska's claim that Trąbczyn had come back to her free of the debts charged on it."
+  bio_de: "Gutsbesitzer, dessen konfiszierte Erbgüter die Regierungskommission am 21. Juli 1807 zurückzugeben beschloss, zusammen mit denen der Michalina Dąbska und des Generals Niemojewski. Ein Bericht von 1818 sagt, er habe sein Gut, dort Beskyn genannt, schuldenfrei zurückerhalten, und führt seinen Fall zugunsten der Forderung der Michalina Miączyńska an, dass Trąbczyn schuldenfrei an sie zurückgekommen sei."
   span: "1807–1819"
   letters: [{id: "2", uid: "agad1174016-2", url: "/documents/agad1174016/2/", unit_label: "AGAD 1/174/0/1/6", n: 2}, {id: "1", uid: "agad11740273-1", url: "/documents/agad11740273/1/", unit_label: "AGAD 1/174/0/2/73", n: 1}, {id: "1", uid: "iiihamdaiiinr12366-1", url: "/documents/iiihamdaiiinr12366/1/", unit_label: "III. HA MdA, III. Nr. 12366", n: 3}]
 - slug: "wiener"
@@ -3848,10 +3832,8 @@
   eras: ["prusimski-boundary", "wlodzimierz", "twentieth-century"]
   relevant: true
   relevant_rank: 22
-  life: "documented 1771-1936"
-  life_de: "belegt 1771-1936"
-  bio: "A family of Olęder settlers on the Trąbczyn estate, also written Celmer. In 1860 Henryk Celmer, the widow and five children of Daniel Celmer, and August and Michał Celmer were among the colonists of the Staro- and Nowo-Łazińska colonies whom Count Włodzimierz Miączyński, the estate's owner, summoned over their pasture and wood-gathering in his forest. When the colony's land was assigned to the settlers in 1868, five holdings stood under the name, namely those of Gottfried, Heinrich, Michael and August and of Daniel's heirs."
-  bio_de: "Eine Familie von Olędern auf dem Gut Trąbczyn, auch Celmer geschrieben. In der Vorladung von 1860 stehen Henryk Celmer sowie die Witwe und die fünf Kinder des Daniel Celmer unter den Kolonisten der Kolonie Staro-Łazińska, August und Michał Celmer unter denen der Kolonie Nowo-Łazińska, die Graf Włodzimierz Miączyński wegen der Weide und des Holzsammelns in seinem Wald laden ließ. In der Liquidationstabelle der Kolonie Łazińsk, 1868 bestätigt, ist der Name Цельмеръ geschrieben, und fünf Stellen stehen darunter, die von Gottfried, Heinrich, Michael und August und die der Erben Daniels (Nr. 37, 50, 53, 65 und 67)."
+  bio: "A family of Olęder settlers on the Trąbczyn estate, also written Celmer. A Bogusław of the name was among the twelve Olęder settlers handed over to Stanisław Ścibor Chełmski with the Lusnia wood in 1771. In 1860 Henryk Celmer, the widow and five children of Daniel Celmer, and August and Michał Celmer were among the colonists of the Staro- and Nowo-Łazińska colonies whom Count Włodzimierz Miączyński, the estate's owner, summoned over their pasture and wood-gathering in his forest. When the colony's land was assigned to the settlers in 1868, five holdings (nos. 37, 50, 53, 65 and 67) stood under the name, those of Gottfried, Heinrich, Michael and August and of Daniel's heirs. In 1936 Albert Breyer noted a teacher of the name, Eduard, who had taught at Łazińsk for 34 years."
+  bio_de: "Eine Familie von Olędern auf dem Gut Trąbczyn, auch Celmer geschrieben. Ein Bogusław des Namens gehörte 1771 zu den zwölf Olęder-Siedlern, die mit dem Wald Lusnia an Stanisław Ścibor Chełmski übergeben wurden. In der Vorladung von 1860 stehen Henryk Celmer sowie die Witwe und die fünf Kinder des Daniel Celmer unter den Kolonisten der Kolonie Staro-Łazińska, August und Michał Celmer unter denen der Kolonie Nowo-Łazińska, die Graf Włodzimierz Miączyński, der Besitzer des Gutes, wegen der Weide und des Holzsammelns in seinem Wald laden ließ. Als das Land der Kolonie 1868 den Siedlern zugewiesen wurde, standen fünf Stellen unter dem Namen (Nr. 37, 50, 53, 65 und 67), die von Gottfried, Heinrich, Michael und August und die der Erben Daniels. Albert Breyer notierte 1936 einen Lehrer des Namens, Eduard, der 34 Jahre in Łazińsk unterrichtet hatte."
   span: "1771–1936"
   letters: [{id: "1", uid: "app53150kaliszgr414-1", url: "/documents/app53150kaliszgr414/1/", unit_label: "53/15/0/-/Kalisz Gr.414", n: 1}, {id: "1", uid: "app53170koningr142-1", url: "/documents/app53170koningr142/1/", unit_label: "53/17/0/-/Konin Gr.142", n: 1}, {id: "2", uid: "app53170koningr142-2", url: "/documents/app53170koningr142/2/", unit_label: "53/17/0/-/Konin Gr.142", n: 1}, {id: "1", uid: "app539680783-1", url: "/documents/app539680783/1/", unit_label: "APP 53/968/0/-/783", n: 6}, {id: "1", uid: "apl399806603-1", url: "/documents/apl399806603/1/", unit_label: "APŁ 39/98/0/-/6603", n: 5}, {id: "4", uid: "app539680716-4", url: "/documents/app539680716/4/", unit_label: "APP 53/968/0/-/716", n: 5}, {id: "2", uid: "apl399806603-2", url: "/documents/apl399806603/2/", unit_label: "APŁ 39/98/0/-/6603", n: 5}, {id: "1", uid: "apl399801333-1", url: "/documents/apl399801333/1/", unit_label: "APŁ 39/98/0/-/1333", n: 1}, {id: "6", uid: "apl399806603-6", url: "/documents/apl399806603/6/", unit_label: "APŁ 39/98/0/-/6603", n: 5}, {id: "1", uid: "app539680669-1", url: "/documents/app539680669/1/", unit_label: "APP 53/968/0/-/669", n: 1}]
 - slug: "zerboni"
@@ -3885,8 +3867,8 @@
   count: 1
   docs: 1
   eras: ["prusimski-boundary"]
-  bio: "Parish priest of Trąbczyn at the archbishop's visitation of 1790 and 1791. Born in the diocese of Poznań in 1740 and ordained priest in 1767, he was instituted to Trąbczyn in 1785 on the presentation of Antoni Prusimski, the estate's owner and the church's patron."
-  bio_de: "Pfarrer von Trąbczyn bei der Visitation von 1790 und 1791. 1740 in der Diözese Posen geboren und 1767 zum Priester geweiht, wurde er 1785 auf die Präsentation Antoni Prusimskis, des Erbherrn und Patrons des Gutes, in Trąbczyn eingesetzt."
+  bio: "Parish priest of Trąbczyn from 1785, and still in office in 1790 and 1791. Born in the diocese of Poznań in 1740 and ordained priest in 1767, he was instituted on the presentation of Antoni Prusimski, the owner of Trąbczyn and patron of the church."
+  bio_de: "Pfarrer von Trąbczyn seit 1785, der 1790 und 1791 noch im Amt war. 1740 in der Diözese Posen geboren und 1767 zum Priester geweiht, wurde er auf die Präsentation Antoni Prusimskis, des Besitzers von Trąbczyn und Patrons der Kirche, eingesetzt."
   span: "1791"
   letters: [{id: "1", uid: "adwl85-1", url: "/documents/adwl85/1/", unit_label: "ADWł 85", n: 1}]
 - slug: "zychlinski"
@@ -3898,7 +3880,7 @@
   eras: ["prusimski-boundary", "hohenlohe"]
   life: "documented 1791-1810"
   life_de: "belegt 1791-1810"
-  bio: "Former district administrator, later sub-prefect at Kalisz in the Duchy of Warsaw."
-  bio_de: "Ein früherer Landrat, später Unterpräfekt in Kalisz (Kalisch) im Herzogtum Warschau."
+  bio: "Formerly a district councillor (Landrat), and by 1809 sub-prefect at Kalisz in the Duchy of Warsaw. A Ludwik Żychliński signed as a commissioner the visitation decrees for the parish of Zagórów in 1791; the documents do not say whether he is the same man."
+  bio_de: "Früher Landrat (Kreisrat), 1809 Unterpräfekt in Kalisz (Kalisch) im Herzogtum Warschau. Ein Ludwik Żychliński unterzeichnete 1791 als Kommissar die Visitationsdekrete für die Pfarrei Zagórów; ob es derselbe Mann ist, sagen die Dokumente nicht."
   span: "1791–1810"
   letters: [{id: "2", uid: "adwl85-2", url: "/documents/adwl85/2/", unit_label: "ADWł 85", n: 1}, {id: "58", uid: "oe1bu9454-58", url: "/documents/oe1bu9454/58/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "63", uid: "oe1bu9454-63", url: "/documents/oe1bu9454/63/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "196", uid: "oe1bu9454-196", url: "/documents/oe1bu9454/196/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]

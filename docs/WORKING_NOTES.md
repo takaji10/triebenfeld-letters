@@ -6026,6 +6026,19 @@ things learned while measuring it:
   - **The family's headings keep their surname** ("Hohenlohe-Ingelfingen,
     Adolf, Prince of"): a heading is the name. The limit of two mentions is
     for the prose.
+  - **The other eras followed the same day** (prusimski-boundary in two
+    batches, the four small eras in one, `PROMPT_bios_prusimski.md`,
+    `PROMPT_bios_late.md`). Eras that stand before the Hohenlohe era on the
+    page (the boundary dispute, the insurgency) do not say "the Prince"
+    either, since he is not yet introduced: "his estates were confiscated
+    and given away by the King in 1796". Reading the drafts found three
+    more wrong tags, now `not_in:` in reference/people.yml (Poniatowski of
+    1791 is Michał the Primate; the Jankowski of 1761 a Zagórów councillor;
+    Gärtner of 1809 and the Küster of 1882 other men), and old bios that
+    had turned charges into facts (the Chełmski brothers' charges of 1728,
+    Jezierski "helped raise the insurrection"). A sentence such as "who he
+    was beyond this is not known" after a bio that says who he was, or "his
+    first name is not known", is talk about the record: cut it.
   - **Windows trap**: `open(p).read()` left unclosed makes the next write to
     the same file fail with `OSError: [Errno 22] Invalid argument`. Use
     `with`. `bios_lib.py` does now.

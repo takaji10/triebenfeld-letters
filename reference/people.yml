@@ -162,6 +162,8 @@ people:
   gaertner:
     display: "Gärtner (Geh. Rath)"
     match: "Gärtner"
+    # The Gärtner of 1809 (oe1bu9454-55) is one of those to give back the Colonna inheritance.
+    not_in: [oe1bu9454-55]
     tier: "Context-inferred"
     variants: []
   gelanski:
@@ -532,8 +534,9 @@ people:
     display: "Jankowski"
     match: "Jankowski"
     # Joseph von Jankowski of the Oe 1 Bü 14526 deeds. The court messenger Jan
-    # Jankowski of Łukom (Konin register, 1778) is another man.
-    not_in: [app53170koningr117-1, app53170koningr117-9]
+    # Jankowski of Łukom (Konin register, 1778) is another man, and so is the
+    # Zagórów councillor Antoni Jankowski of 1761 (the Ląd copy-book).
+    not_in: [app53170koningr117-1, app53170koningr117-9, app5314550221-6]
     tier: ""
     variants: []
   kaleschke:
@@ -1364,6 +1367,8 @@ people:
   poniatowski:
     display: "Poniatowski"
     match: 'Poniatowski\w*'
+    # The Poniatowski of the visitation of 1790-1791 is Michał, the Primate.
+    not_in: [adwl85-1]
     tier: "Context-inferred"
     variants: []
     identity: "Prince Józef Poniatowski (letter 212). Added 2026-09-28 in the names pass."
@@ -1869,7 +1874,8 @@ people:
     display: "Küster"
     match: 'Küster(?![a-zà-ÿ])'
     # "Küster" in Breyer's notebook of 1936 is the sexton of Józefów.
-    not_in: [app539680669-2]
+    # The Küster of the 1882 consistory report is the sexton.
+    not_in: [app539680669-2, agad14320139-1]
     tier: "Text-confirmed"
     variants: ["Küsler"]
     identity: "An official of the State Chancellor's chancery at Vienna, who noted on 20 November 1814 that Triebenfeld's petition had been handed to Stägemann. The transcription read Küsler; the scan has Küster (III. HA MdA, III Nr. 12765). Added 2026-10-01."

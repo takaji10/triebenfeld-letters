@@ -227,8 +227,9 @@ and they are rewritten holding by holding, page by page.
   following, Gelanski's false match and wrong bio corrected); the
   Hohenlohe era done 2026-12-08 (243 people; no bio of the era names
   Hohenlohe or Zelmer; the old bios corrected against the documents where
-  they differed). Waiting for the editor's look before the next era
-  (prusimski-boundary). "The edition" removed from readers'
+  they differed); at the editor's "Continue", the boundary-dispute era
+  (35) and the four small eras (22) the same day. Every bio on the People
+  page has now been read against its documents. "The edition" removed from readers'
   pages and checked by verify_site.
 
 ## Order of work

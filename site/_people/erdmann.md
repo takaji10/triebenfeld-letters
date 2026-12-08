@@ -1,7 +1,7 @@
 ---
 layout: person
 person: "erdmann"
-title: "Erdmann, E., Pastor"
+title: "Erdmann, E."
 lang: en
 permalink: "/people/erdmann/"
 alt_url: "/de/personen/erdmann/"

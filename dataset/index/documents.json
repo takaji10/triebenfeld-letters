@@ -1960,7 +1960,7 @@
   "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 1,
+  "mentions": 0,
   "places_named": 7,
   "estates": [
    "lukom",
@@ -7092,7 +7092,7 @@
   "uncertainty_count": 6,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 14,
+  "mentions": 13,
   "places_named": 10,
   "estates": [
    "trabczyn"
@@ -22594,7 +22594,7 @@
   "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 13,
+  "mentions": 12,
   "places_named": 10,
   "estates": [
    "kontop"
@@ -33903,7 +33903,7 @@
   "uncertainty_count": 23,
   "has_damage": true,
   "rough_transcription": false,
-  "mentions": 4,
+  "mentions": 3,
   "places_named": 2,
   "estates": [
    "zagorowo"

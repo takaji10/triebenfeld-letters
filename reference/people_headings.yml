@@ -324,9 +324,11 @@ tomasz-ocic: "Ocic, Tomasz"
 mielke: "Mielke, Gustav Adolf"
 # added 2026-10-22, with the Lidmanowski texts in the Newspapers
 lidmanowski: "Lidmanowski, Konstanty"
-erdmann: "Erdmann, E., Pastor"
-manitius: "Manitius, Superintendent Pastor"
-boerner: "Boerner, Superintendent von"
+erdmann: Erdmann, E.
+manitius: Manitius
+boerner: Boerner
 jezierski: "Jezierski, Xaver"
 stanislaw-chelmski: "Chełmski, Stanisław"
 weigel-carl-gottlieb: Weigel, Carl Gottlieb
+tracholz: Tracholz, Jan
+szetlewicz: {en: 'Szetlewicz, Sebastian', de: 'Szetlewicz, Sebastian'}

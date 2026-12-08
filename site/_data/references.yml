@@ -6644,20 +6644,13 @@ person:
         why_de: Triebenfeld wehrt sich gegen den Vorwurf, den General Kleist vor Prefect Graf Garczynski
           in Kalisz erhob.
   gaertner:
-    total: 12
+    total: 11
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 11
+      n: 10
       items:
-      - links:
-        - url: /documents/oe1bu9454/55/
-          en: 12 April 1809 · HZAN Oe 1 Bü 9454, document 55
-          de: 12. April 1809 · HZAN Oe 1 Bü 9454, Dokument 55
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
-          Prince that van der Lahr, a creditor, is now proceeding against him in Wrocław as well.
-        why_de: Triebenfeld berichtet, van der Lahr gehe nun auch in Breslau gegen ihn vor.
       - links:
         - url: /documents/oe1bu9454/242/
           en: 12 October 1814 · HZAN Oe 1 Bü 9454, document 242
@@ -14092,116 +14085,6 @@ person:
           Mutter Mścichna in Trąbczyn seinen Bruder Jan, Erben in Trąbczyn, zum Bevollmächtigten, um von
           Jarand, Scholaster von Kruszwica, siebzig ungarische Gulden einzuziehen, die ihm aus einem Vergleich
           …
-  tracholz:
-    total: 9
-    groups:
-    - key: report
-      en: Reports
-      de: Berichte
-      n: 5
-      items:
-      - links:
-        - url: /documents/app53170koningr117/2/
-          en: 30 March 1778 · 53/17/0/-/Konin Gr.117, document 2
-          de: 30. März 1778 · 53/17/0/-/Konin Gr.117, Dokument 2
-        why_en: The land court's decree of 20 October of the year before, said to contradict its earlier
-          one, is to be lifted and the cause sent to the Tribunal; Prusimski asks to be freed from the
-          claim that Chełmski bought from …
-        why_de: Das Dekret des Landgerichts vom 20. Oktober des Vorjahres, das dem früheren widerspreche,
-          soll aufgehoben und die Sache an das Tribunal verwiesen werden; Prusimski verlangt, von der
-          Forderung befreit zu werden, die Chełmski von Jan Tracholz erworben hat.
-      - links:
-        - url: /documents/app53170koningr117/8/
-          en: 15 April 1778 · 53/17/0/-/Konin Gr.117, document 8
-          de: 15. April 1778 · 53/17/0/-/Konin Gr.117, Dokument 8
-        why_en: At the instance of Antoni Prusimski, Starost of Niszczewice and owner of Trąbczyn, the
-          suit over the claim Chełmski bought from Jan Tracholz is to be sent to the Tribunal and the
-          decree of 20 October of the year before …
-        why_de: Erweise sich daraus die Forderung von Tracholz und Chełmski als unrechtmäßig, soll die
-          Übertragung aufgehoben werden; ergebe sich vielmehr eine Schuld von Tracholz gegenüber dem Onkel,
-          soll Chełmski sie samt Zinsen zahlen.
-      - links:
-        - url: /documents/app53170koningr117/9/
-          en: 25 April 1778 · 53/17/0/-/Konin Gr.117, document 9
-          de: 25. April 1778 · 53/17/0/-/Konin Gr.117, Dokument 9
-        why_en: Prusimski is to hear the decree by which the court of the sitting on the ground at Trąbczyn
-          sent the cause to the full court; Chełmski asks that the sum made over to him by Jan Tracholz
-          be adjudged to …
-        why_de: Prusimski soll das Dekret hören, mit dem das Gericht des Ortstermins in Trąbczyn die Sache
-          an das volle Gericht verwiesen hat; Chełmski verlangt, dass ihm die von Jan Tracholz auf ihn
-          übertragene Summe samt Zinsen und Kosten zugesprochen wird.
-      - links:
-        - url: /documents/app53170koningr118/14/
-          en: 6 May 1782 · 53/17/0/-/Konin Gr.118, document 14
-          de: 6. Mai 1782 · 53/17/0/-/Konin Gr.118, Dokument 14
-        why_en: Chełmski claims payment of the sum that the merchant Tracholz made over to him, with interest;
-          four subjects from Nowa Wieś are to be produced as witnesses.
-        why_de: Chełmski verlangt die Zahlung der Summe, die der Kaufmann Tracholz ihm abgetreten hat,
-          samt Zinsen; vier Untertanen aus Nowa Wieś sollen als Zeugen gestellt werden.
-      - links:
-        - url: /documents/app53170koningr120/2/
-          en: 5 October 1786 · 53/17/0/-/Konin Gr.120, document 2
-          de: 5. Oktober 1786 · 53/17/0/-/Konin Gr.120, Dokument 2
-        why_en: Prusimski is to be bound under oath to produce a particular document said to have stayed
-          with him, namely the contract made with the merchant Jan Tracholz for the sale of an oak wood,
-          from which Chełmski's claim comes.
-        why_de: Prusimski soll unter Eid angehalten werden, eine bestimmte Urkunde vorzulegen, die bei
-          ihm verblieben sei, nämlich den mit dem Kaufmann Jan Tracholz geschlossenen Vertrag über den
-          Verkauf eines Eichenwaldes.
-    - key: protest
-      en: Protests
-      de: Proteste
-      n: 2
-      items:
-      - links:
-        - url: /documents/app53170koningr117/3/
-          en: 27 March 1778 · 53/17/0/-/Konin Gr.117, document 3
-          de: 27. März 1778 · 53/17/0/-/Konin Gr.117, Dokument 3
-        why_en: Chełmski, he says, has acquired from the townsman Jan Tracholz an unlawful claim arising
-          from a contract for oak timber made in 1744 with Prusimski's late uncle Paweł Prusimski, and
-          now pursues it against him.
-        why_de: Chełmski habe von dem Bürger Jan Tracholz eine unrechtmäßige Forderung erworben, die aus
-          einem 1744 mit Prusimskis verstorbenem Onkel Paweł Prusimski geschlossenen Geschäft über Eichenholz
-          stamme, und verfolge sie nun gegen ihn.
-      - links:
-        - url: /documents/app53170koningr117/7/
-          en: 15 April 1778 · 53/17/0/-/Konin Gr.117, document 7
-          de: 15. April 1778 · 53/17/0/-/Konin Gr.117, Dokument 7
-        why_en: His suit for the surrender of the papers, against the heirs of the widow of his uncle
-          Paweł Prusimski, is pending before the Crown Tribunal; without those papers the claim that Chełmski
-          bought from Jan Tracholz cannot be judged.
-        why_de: Der Streit um die Herausgabe der Urkunden mit den Erben der Witwe seines Onkels Paweł
-          Prusimski sei beim Tribunal anhängig; ohne diese Urkunden könne über die Forderung, die Chełmski
-          von Jan Tracholz erworben hat, nicht entschieden werden.
-    - key: decree
-      en: Decrees
-      de: Dekrete
-      n: 1
-      items:
-      - links:
-        - url: /documents/app536046/2/
-          en: 20 October 1777 · APP 53/6/0/-/46, document 2
-          de: 20. Oktober 1777 · APP 53/6/0/-/46, Dokument 2
-        why_en: Chełmski relied on a transfer acknowledged before the municipal court of Pyzdry on the
-          Wednesday, the eve of the Nativity of the Virgin, 1768, by which the merchant Jan Tracholz made
-          over to him various sums that he claimed from …
-        why_de: Der Kaufmann Jan Tracholz hat ihm darin verschiedene Summen abgetreten, die er vom verstorbenen
-          Paweł Prusimski forderte.
-    - key: transfer
-      en: Transfers
-      de: Übertragungen
-      n: 1
-      items:
-      - links:
-        - url: /documents/app5321pyzdrygr75/1/
-          en: 7 September 1768 · 53/21/0/-/Pyzdry Gr.75, document 1
-          de: 7. September 1768 · 53/21/0/-/Pyzdry Gr.75, Dokument 1
-        why_en: The merchant Jan Tracholz of Witkowo declares before the municipal court of Pyzdry that
-          he makes over to Stanisław Chełmski, owner of Łukom beside Trąbczyn, who pays him for them,
-          his own claims against the late Paweł Prusimski, heir of …
-        why_de: Der Kaufmann Jan Tracholz aus Witkowo erklärt vor dem Burggericht in Pyzdry, dass er an
-          Stanisław Chełmski, Besitzer von Łukom neben Trąbczyn, der ihn dafür bezahlt, seine eigenen
-          Forderungen an den verstorbenen Paweł Prusimski, den Erben von Trąbczyn, abtritt.
   janko-syn-szymona:
     total: 1
     groups:
@@ -14219,7 +14102,7 @@ person:
         why_de: Das Dorf hatte der Herzog zuvor dem Grafen Janko, Sohn des Szymon, und dann einem Priester
           Mikołaj gegeben, die beide ohne Erben starben.
   jankowski:
-    total: 2
+    total: 1
     groups:
     - key: confirmation
       en: Confirmations
@@ -14234,20 +14117,6 @@ person:
           Reichsthaler, paid in cash, to the captain and district tax collector Andreas Ernst Gneust.
         why_de: Joseph von Jankowski hat das Freischulzengut in Dormowo bei Birnbaum für 2000 Rthl, bar
           bezahlt, an den Hauptmann und Kreissteuereinnehmer Andreas Ernst Gneust verkauft.
-    - key: decree
-      en: Decrees
-      de: Dekrete
-      n: 1
-      items:
-      - links:
-        - url: /documents/app5314550221/6/
-          en: 10 April 1761 · APP 53/1455/0/2/21, document 6
-          de: 10. April 1761 · APP 53/1455/0/2/21, Dokument 6
-        why_en: In 1761 arbitrators gave the Cistercian abbey of Ląd a piece of ground in the estate of
-          Łukom, on the boundary of the abbey's village of Drzewce, and marked it out.
-        why_de: Eine Seite (S. 66) aus der Abschrift (Nr. 46 des Kopialbuchs, beginnend auf S. 63) des
-          Dekrets eines Schiedsgerichts, durch das nach der Überschrift des Eintrags ein Stück Grund im
-          Gut Łukom am Rand der Güter von Drzewce dem Konvent …
   jezierski:
     total: 11
     groups:
@@ -15830,7 +15699,7 @@ person:
         why_de: Triebenfeld will in Pszczew mit Leixner in Międzyrzecz die aufgefundene Quittung geltend
           machen und die Schuld löschen lassen.
   kuester:
-    total: 2
+    total: 1
     groups:
     - key: letter
       en: Letters
@@ -15846,20 +15715,6 @@ person:
           letter from the Prince to the Russian Emperor.
         why_de: Triebenfeld erinnert Hardenberg daran, dass er ihm am 6. Mai in Paris ein Schreiben des
           Fürsten Hohenlohe an den russischen Kaiser übergeben hat.
-    - key: report
-      en: Reports
-      de: Berichte
-      n: 1
-      items:
-      - links:
-        - url: /documents/agad14320139/1/
-          en: 1882 · 1/432/0/1/139, scans 128-130, document 1
-          de: 1882 · 1/432/0/1/139, scans 128-130, Dokument 1
-        why_en: In his annual report for 1882 to the General Superintendent of the Warsaw Evangelical-Augsburg
-          (Lutheran) consistorial district, Pastor E. Erdmann describes the parish of Zagórów.
-        why_de: Außer der Religionsschule in Zagórow gibt es noch 7 Schulen mit Bethäusern, darunter eine
-          Elementarschule in Michalinowo; die 8 Schulen haben etwa 240 Kinder, der Küster [die Lesung
-          „Küster“ ist unsicher] hat keine eigene Wohnung, und die Gemeinde hat 8 …
   kwilecki:
     total: 10
     groups:
@@ -19954,7 +19809,7 @@ person:
         why_de: Er bittet erneut um eine Vollmacht für Hof Fiscal Pochammer, 2 gerichtlich attestierte
           Blankovollmachten und einige Blanquets.
   poniatowski:
-    total: 12
+    total: 11
     groups:
     - key: letter
       en: Letters
@@ -19968,21 +19823,6 @@ person:
         why_en: After a letter from Prince Poniatowski, the tribunal at Kalisz referred the Trąbczyn matter
           to the higher authority.
         why_de: Die Trąbczyner Sache verwies das Tribunal nach Poniatowskis Schreiben an die höhere Magistratur.
-    - key: visitation
-      en: Visitations
-      de: Visitationen
-      n: 1
-      items:
-      - links:
-        - url: /documents/adwl85/1/
-          en: 1791 · ADWł 85, document 1
-          de: 1791 · ADWł 85, Dokument 1
-        why_en: Its priest, Józef Zurkowski, born in the diocese of Poznań in 1740 and ordained in 1767,
-          had been instituted in 1785 on the presentation of Antoni Prusimski, Starost of Niszczewice,
-          the owner of Trąbczyn and lay patron of the church.
-        why_de: Der Pfarrer Józef Zurkowski, 1740 in der Diözese Posen geboren und 1767 zum Priester geweiht,
-          wurde 1785 auf die Präsentation Antoni Prusimskis, Starosten von Niszczewice, Erbherrn und Patrons
-          von Trąbczyn, eingesetzt; für einen Vikar, einen Organisten und einen Schulmeister gibt …
     - key: literature
       en: Literature
       de: Literatur
@@ -25277,24 +25117,6 @@ person:
           despite the resistance of the chambers.
         why_de: Finanzrat Schulze versichere, auch dies sei zu erhalten; dort seien 100/m Rthl zu gewinnen,
           trotz Widerstand der Kammern.
-  szetlewicz:
-    total: 1
-    groups:
-    - key: report
-      en: Reports
-      de: Berichte
-      n: 1
-      items:
-      - links:
-        - url: /documents/app534062/1/
-          en: 1727 · APP 53/4/0/-/62, document 1
-          de: 1727 · APP 53/4/0/-/62, Dokument 1
-        why_en: In 1727 the court messenger Sebastian Szetlewicz of Szetlewko (Szetlewek) reported to
-          the land court at Kalisz that he had carried a summons to the estate of the village of Szetlew,
-          to the residence of the person summoned, and that …
-        why_de: Der Bericht des Gerichtsboten Sebastian Szetlewicz von Szetlewko (Szetlewek), ein Eintrag
-          am Fuß von Seite 222 des Relations- und Zitationsbuchs des Landgerichts in Kalisz für 1726-1727,
-          aus dem Titel des Bandes auf das Jahr 1727 datiert.
   seegebarth:
     total: 2
     groups:
@@ -26933,6 +26755,24 @@ person:
           in his cause with Antoni Prusimski, owner of Trąbczyn …
         why_de: Er legt ihn vorsorglich ein, damit ihm die Aussagen von Bartłomiej Szepczyński und Mateusz
           Wąchnicki in seiner Sache mit Prusimski vor dem Kalischer Landgericht in Konin nicht schaden.
+  szetlewicz:
+    total: 1
+    groups:
+    - key: report
+      en: Reports
+      de: Berichte
+      n: 1
+      items:
+      - links:
+        - url: /documents/app534062/1/
+          en: 1727 · APP 53/4/0/-/62, document 1
+          de: 1727 · APP 53/4/0/-/62, Dokument 1
+        why_en: In 1727 the court messenger Sebastian Szetlewicz of Szetlewko (Szetlewek) reported to
+          the land court at Kalisz that he had carried a summons to the estate of the village of Szetlew,
+          to the residence of the person summoned, and that …
+        why_de: Der Bericht des Gerichtsboten Sebastian Szetlewicz von Szetlewko (Szetlewek), ein Eintrag
+          am Fuß von Seite 222 des Relations- und Zitationsbuchs des Landgerichts in Kalisz für 1726-1727,
+          aus dem Titel des Bandes auf das Jahr 1727 datiert.
   talleyrand:
     total: 8
     groups:
@@ -27231,6 +27071,116 @@ person:
           Schatzmann.
         why_de: Wollenhaupt räumt das Wohnhaus in Drzewce bis Michaelis für die Vorwerkspächter Titz und
           Schatzmann.
+  tracholz:
+    total: 9
+    groups:
+    - key: report
+      en: Reports
+      de: Berichte
+      n: 5
+      items:
+      - links:
+        - url: /documents/app53170koningr117/2/
+          en: 30 March 1778 · 53/17/0/-/Konin Gr.117, document 2
+          de: 30. März 1778 · 53/17/0/-/Konin Gr.117, Dokument 2
+        why_en: The land court's decree of 20 October of the year before, said to contradict its earlier
+          one, is to be lifted and the cause sent to the Tribunal; Prusimski asks to be freed from the
+          claim that Chełmski bought from …
+        why_de: Das Dekret des Landgerichts vom 20. Oktober des Vorjahres, das dem früheren widerspreche,
+          soll aufgehoben und die Sache an das Tribunal verwiesen werden; Prusimski verlangt, von der
+          Forderung befreit zu werden, die Chełmski von Jan Tracholz erworben hat.
+      - links:
+        - url: /documents/app53170koningr117/8/
+          en: 15 April 1778 · 53/17/0/-/Konin Gr.117, document 8
+          de: 15. April 1778 · 53/17/0/-/Konin Gr.117, Dokument 8
+        why_en: At the instance of Antoni Prusimski, Starost of Niszczewice and owner of Trąbczyn, the
+          suit over the claim Chełmski bought from Jan Tracholz is to be sent to the Tribunal and the
+          decree of 20 October of the year before …
+        why_de: Erweise sich daraus die Forderung von Tracholz und Chełmski als unrechtmäßig, soll die
+          Übertragung aufgehoben werden; ergebe sich vielmehr eine Schuld von Tracholz gegenüber dem Onkel,
+          soll Chełmski sie samt Zinsen zahlen.
+      - links:
+        - url: /documents/app53170koningr117/9/
+          en: 25 April 1778 · 53/17/0/-/Konin Gr.117, document 9
+          de: 25. April 1778 · 53/17/0/-/Konin Gr.117, Dokument 9
+        why_en: Prusimski is to hear the decree by which the court of the sitting on the ground at Trąbczyn
+          sent the cause to the full court; Chełmski asks that the sum made over to him by Jan Tracholz
+          be adjudged to …
+        why_de: Prusimski soll das Dekret hören, mit dem das Gericht des Ortstermins in Trąbczyn die Sache
+          an das volle Gericht verwiesen hat; Chełmski verlangt, dass ihm die von Jan Tracholz auf ihn
+          übertragene Summe samt Zinsen und Kosten zugesprochen wird.
+      - links:
+        - url: /documents/app53170koningr118/14/
+          en: 6 May 1782 · 53/17/0/-/Konin Gr.118, document 14
+          de: 6. Mai 1782 · 53/17/0/-/Konin Gr.118, Dokument 14
+        why_en: Chełmski claims payment of the sum that the merchant Tracholz made over to him, with interest;
+          four subjects from Nowa Wieś are to be produced as witnesses.
+        why_de: Chełmski verlangt die Zahlung der Summe, die der Kaufmann Tracholz ihm abgetreten hat,
+          samt Zinsen; vier Untertanen aus Nowa Wieś sollen als Zeugen gestellt werden.
+      - links:
+        - url: /documents/app53170koningr120/2/
+          en: 5 October 1786 · 53/17/0/-/Konin Gr.120, document 2
+          de: 5. Oktober 1786 · 53/17/0/-/Konin Gr.120, Dokument 2
+        why_en: Prusimski is to be bound under oath to produce a particular document said to have stayed
+          with him, namely the contract made with the merchant Jan Tracholz for the sale of an oak wood,
+          from which Chełmski's claim comes.
+        why_de: Prusimski soll unter Eid angehalten werden, eine bestimmte Urkunde vorzulegen, die bei
+          ihm verblieben sei, nämlich den mit dem Kaufmann Jan Tracholz geschlossenen Vertrag über den
+          Verkauf eines Eichenwaldes.
+    - key: protest
+      en: Protests
+      de: Proteste
+      n: 2
+      items:
+      - links:
+        - url: /documents/app53170koningr117/3/
+          en: 27 March 1778 · 53/17/0/-/Konin Gr.117, document 3
+          de: 27. März 1778 · 53/17/0/-/Konin Gr.117, Dokument 3
+        why_en: Chełmski, he says, has acquired from the townsman Jan Tracholz an unlawful claim arising
+          from a contract for oak timber made in 1744 with Prusimski's late uncle Paweł Prusimski, and
+          now pursues it against him.
+        why_de: Chełmski habe von dem Bürger Jan Tracholz eine unrechtmäßige Forderung erworben, die aus
+          einem 1744 mit Prusimskis verstorbenem Onkel Paweł Prusimski geschlossenen Geschäft über Eichenholz
+          stamme, und verfolge sie nun gegen ihn.
+      - links:
+        - url: /documents/app53170koningr117/7/
+          en: 15 April 1778 · 53/17/0/-/Konin Gr.117, document 7
+          de: 15. April 1778 · 53/17/0/-/Konin Gr.117, Dokument 7
+        why_en: His suit for the surrender of the papers, against the heirs of the widow of his uncle
+          Paweł Prusimski, is pending before the Crown Tribunal; without those papers the claim that Chełmski
+          bought from Jan Tracholz cannot be judged.
+        why_de: Der Streit um die Herausgabe der Urkunden mit den Erben der Witwe seines Onkels Paweł
+          Prusimski sei beim Tribunal anhängig; ohne diese Urkunden könne über die Forderung, die Chełmski
+          von Jan Tracholz erworben hat, nicht entschieden werden.
+    - key: decree
+      en: Decrees
+      de: Dekrete
+      n: 1
+      items:
+      - links:
+        - url: /documents/app536046/2/
+          en: 20 October 1777 · APP 53/6/0/-/46, document 2
+          de: 20. Oktober 1777 · APP 53/6/0/-/46, Dokument 2
+        why_en: Chełmski relied on a transfer acknowledged before the municipal court of Pyzdry on the
+          Wednesday, the eve of the Nativity of the Virgin, 1768, by which the merchant Jan Tracholz made
+          over to him various sums that he claimed from …
+        why_de: Der Kaufmann Jan Tracholz hat ihm darin verschiedene Summen abgetreten, die er vom verstorbenen
+          Paweł Prusimski forderte.
+    - key: transfer
+      en: Transfers
+      de: Übertragungen
+      n: 1
+      items:
+      - links:
+        - url: /documents/app5321pyzdrygr75/1/
+          en: 7 September 1768 · 53/21/0/-/Pyzdry Gr.75, document 1
+          de: 7. September 1768 · 53/21/0/-/Pyzdry Gr.75, Dokument 1
+        why_en: The merchant Jan Tracholz of Witkowo declares before the municipal court of Pyzdry that
+          he makes over to Stanisław Chełmski, owner of Łukom beside Trąbczyn, who pays him for them,
+          his own claims against the late Paweł Prusimski, heir of …
+        why_de: Der Kaufmann Jan Tracholz aus Witkowo erklärt vor dem Burggericht in Pyzdry, dass er an
+          Stanisław Chełmski, Besitzer von Łukom neben Trąbczyn, der ihn dafür bezahlt, seine eigenen
+          Forderungen an den verstorbenen Paweł Prusimski, den Erben von Trąbczyn, abtritt.
   trampczynski:
     total: 14
     groups:
