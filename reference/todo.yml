@@ -1,6 +1,33 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t966-map-label-types-against-gazetteer
+  group: The maps (planned 2026-10-23)
+  title: Rule on the 88 map labels whose type differs from the gazetteer
+  kind: decision
+  text: 'The labelling page now offers the short list of label types you agreed on 2026-12-05 (town, village,
+    hamlet, Olęder settlement, folwark, mill, tavern, forest, water, field or hill, other). Labels saved under
+    the old types are read under the new ones (water mill and windmill as mill, hill as field or hill), so
+    nothing you saved has changed. Of the labels that name a place, 88 have a type that differs from the
+    place''s kind in the gazetteer. Most of them are Olęder colonies the gazetteer calls villages (22), and
+    hamlets, settlements and isolated dwellings you labelled as villages (43). The report also lists eleven
+    gazetteer entries whose kind is missing or looks wrong, among them Michalinów Trąbczyński and
+    Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing is changed in your gazetteer or
+    your labels without your word. The report is the page "Label types against the gazetteer", which Claude
+    serves.'
+  options:
+  - The gazetteer's kinds are right; change the labels to match
+  - The labels are right; change the gazetteer's kinds to match
+  - Leave both; I will rule pair by pair on the report
+  links:
+  - type: place
+    slug: michalinow-oledry
+    label: Michalinów Trąbczyński
+  - type: place
+    slug: wrabczynkowskie-holendry
+    label: Wrąbczynkowskie Holendry
+  nc: ''
+  audit_note: ''
 - id: t965-mark-bialobrzeg-on-maps
   group: The maps (planned 2026-10-23)
   title: Mark Białobrzeg on every map where it appears

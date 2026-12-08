@@ -19,8 +19,13 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import (GAZETTEER_DIR, ROOT, Flow, die, dump_yaml, header_of, load_gazetteer,
                     load_map, map_dir, read_yaml, utf8_stdout)
 
-SHOWS = {"village", "town", "city", "oleder-settlement", "folwark", "tavern", "water-mill", "windmill", "forest", "hill",
-         "field", "water", "road", "church", "cemetery", "other", "unsure"}
+# The short fixed list (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; the
+# editor's yes, 2026-12-05); a file saved under the older, finer types is read
+# under the new ones (LEGACY_SHOWS).
+SHOWS = {"village", "town", "hamlet", "oleder-settlement", "folwark", "tavern", "mill", "forest", "water", "field",
+         "other", "unsure"}
+LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "hill": "field", "city": "town",
+                "road": "other", "church": "other", "cemetery": "other"}
 # `role` is absent (a place label, the original kind) or "letter" / "boundary":
 # the stamped letter of the adjoining-lands list (a point at the stamp) and a
 # stretch of the boundary walk (a trace from one letter to the next, or
@@ -74,6 +79,8 @@ def validate(m, data, gaz, cems=frozenset()):
                     errs.append(f"{where}: cemetery {lb['cemetery']!r} is not one of the survey's cemeteries")
             elif not lb.get("new_place"):
                 errs.append(f"{where}: neither a place, a cemetery nor a new_place")
+            if lb.get("shows") in LEGACY_SHOWS:
+                lb["shows"] = LEGACY_SHOWS[lb["shows"]]
             if lb.get("shows") not in SHOWS:
                 errs.append(f"{where}: shows {lb.get('shows')!r} is not one of {sorted(SHOWS)}")
         for name in ("point", "trace"):

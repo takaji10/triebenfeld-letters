@@ -236,7 +236,17 @@ and they are rewritten holding by holding, page by page.
   `assets/page-text-editor.js`: every paragraph editable, a bar with Export
   (`page_texts_<date>.json`) and "Discard this page's changes".
   `pipeline/review/import_page_texts.py <file>` (check, then `--write`)
-  writes the changes into the reference files. Waiting for the editor to try it. "The edition" removed from readers'
+  writes the changes into the reference files. Waiting for the editor to try it.
+- Phase 6: done 2026-12-08. The italics for historical places were already
+  built (51 places, the note at the foot). The map-label types are the agreed
+  short list in the labelling page, `import_labels.py` and `map_pages.py`;
+  labels saved under the old types are read under the new ones
+  (`LEGACY_SHOWS`), so no saved file changed. `pipeline/maps/label_kinds_report.py`
+  writes the report (88 labels differ from the gazetteer, 11 gazetteer kinds
+  to look at), to-do t966. Nothing changed in the gazetteer or the labels.
+  *Folwark* kept: its first mention glossed in the three passages of Claude's
+  prose (APŁ 39/98/0/-/1333's page and its summaries 3 and 4); the
+  gazetteer's uses are the editor's text and stay. Białobrzeg: to-do t965. "The edition" removed from readers'
   pages and checked by verify_site.
 
 ## Order of work

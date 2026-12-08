@@ -638,9 +638,9 @@ gilly1802:
     place_name: Tarszew
     name: null
     form: Tarszew M.
-    shows: water-mill
-    shows_en: Water mill
-    shows_de: Wassermühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 7627
@@ -1268,8 +1268,8 @@ kozlowski1861:
     name: null
     form: Garbin
     shows: field
-    shows_en: Field
-    shows_de: Flur
+    shows_en: Field or hill
+    shows_de: Flur oder Hügel
     note: null
     point:
     - 8764
@@ -1429,8 +1429,8 @@ kozlowski1861:
     name: null
     form: Trzcianne
     shows: field
-    shows_en: Field
-    shows_de: Flur
+    shows_en: Field or hill
+    shows_de: Flur oder Hügel
     note: null
     point:
     - 5489
@@ -2340,8 +2340,8 @@ lukom1766:
     name: Tres mansi Conventûs Landensis
     form: Tres Mansi Conventûs Landensis
     shows: field
-    shows_en: Field
-    shows_de: Flur
+    shows_en: Field or hill
+    shows_de: Flur oder Hügel
     note: Three mansi held by the abbey of Ląd
     point:
     - 476
@@ -8689,9 +8689,9 @@ perthees1798:
     place_name: Tarszew
     name: null
     form: Mlyn Tarszew
-    shows: water-mill
-    shows_en: Water mill
-    shows_de: Wassermühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 3901
@@ -8968,9 +8968,9 @@ reymann1834:
     place_name: Drzęzgi
     name: null
     form: Drzęzgi
-    shows: water-mill
-    shows_en: Water mill
-    shows_de: Wassermühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 6607
@@ -9934,9 +9934,9 @@ reymann1834:
     place_name: Tarszew
     name: null
     form: Tarszewo Młyn
-    shows: water-mill
-    shows_en: Water mill
-    shows_de: Wassermühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 6805
@@ -10535,9 +10535,9 @@ richter1843:
     place_name: Łutow
     name: null
     form: Łutow
-    shows: windmill
-    shows_en: Windmill
-    shows_de: Windmühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 5786
@@ -11690,9 +11690,9 @@ trabczyn1790:
     place_name: Tarszew
     name: null
     form: Mł. Tarszewo
-    shows: water-mill
-    shows_en: Water mill
-    shows_de: Wassermühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 2542
@@ -11759,9 +11759,9 @@ trabczyn1790:
     place_name: Drzęzgi
     name: null
     form: Dręzgi
-    shows: water-mill
-    shows_en: Water mill
-    shows_de: Wassermühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 2378
@@ -12069,9 +12069,9 @@ vonpfau1770:
     place_name: Koczogowa
     name: null
     form: Koczogowa
-    shows: water-mill
-    shows_en: Water mill
-    shows_de: Wassermühle
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
     note: null
     point:
     - 1771
@@ -12718,9 +12718,9 @@ zagorow1841:
     place_name: Lipowa Górka
     name: null
     form: Lipowa Górka
-    shows: hill
-    shows_en: Hill or mound
-    shows_de: Hügel
+    shows: field
+    shows_en: Field or hill
+    shows_de: Flur oder Hügel
     note: null
     point:
     - 4183

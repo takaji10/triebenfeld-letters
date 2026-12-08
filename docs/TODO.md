@@ -6,9 +6,24 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-29 open: 1 decision, 6 task, 14 claude, 8 waiting.
+30 open: 2 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
+
+- [ ] **Rule on the 88 map labels whose type differs from the gazetteer** (`t966-map-label-types-against-gazetteer`, decision). The labelling page now offers the short list of label types you agreed on 2026-12-05
+      (town, village, hamlet, Olęder settlement, folwark, mill, tavern, forest, water,
+      field or hill, other). Labels saved under the old types are read under the new
+      ones (water mill and windmill as mill, hill as field or hill), so nothing you
+      saved has changed. Of the labels that name a place, 88 have a type that differs
+      from the place's kind in the gazetteer. Most of them are Olęder colonies the
+      gazetteer calls villages (22), and hamlets, settlements and isolated dwellings you
+      labelled as villages (43). The report also lists eleven gazetteer entries whose
+      kind is missing or looks wrong, among them Michalinów Trąbczyński and
+      Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing is changed
+      in your gazetteer or your labels without your word. The report is the page "Label
+      types against the gazetteer", which Claude serves.
+      Options: The gazetteer's kinds are right; change the labels to match / The labels are right; change the gazetteer's kinds to match / Leave both; I will rule pair by pair on the report
+      Concerns: [Michalinów Trąbczyński](/places/michalinow-oledry/), [Wrąbczynkowskie Holendry](/places/wrabczynkowskie-holendry/)
 
 - [ ] **Mark Białobrzeg on every map where it appears** (`t965-mark-bialobrzeg-on-maps`, task). You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be
       marked on all of them, so that its place page shows how each map writes its name.

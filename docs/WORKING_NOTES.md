@@ -6054,6 +6054,16 @@ things learned while measuring it:
   with it is Claude's to bring into line. **Trap**: verify_site's link
   check reads any attribute ending in `src="..."` as an image source, so a
   `data-src` attribute fails it. Hence `data-origin`.
+- **The map-label types** (phase 6, 2026-12-08). The short list is written
+  three times, in `label_page.py` (SHOWS, KIND2SHOWS, LEGACY_SHOWS),
+  `import_labels.py` and `map_pages.py` (with `label_kinds_report.py`
+  repeating KIND2SHOWS): change all four together. An old type is never
+  rewritten in a labels.yml or in the editor's saved file. It is read under
+  its new name (LEGACY_SHOWS), because the saved file is the editor's and
+  wins. A difference between a label and the gazetteer goes on the report
+  for the editor, never silently into either. After changing the page,
+  regenerate every labelling page (`label_page.py <key>` for each folder of
+  review/maps; `vendor` is not a map).
 - **No "the edition" on readers' pages** (Person 5): verify_site now fails on
   "the edition" / "die Edition" unless "of" / "der" follows (a printed
   edition); write "the documents here", "the copy used here".

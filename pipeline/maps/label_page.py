@@ -260,17 +260,22 @@ var M = DATA.map, KEY = M.key;
 // A cropped map: the tiles show the crop, the labels are stored in the
 // original's pixels. CX, CY convert between the two at the page's edges.
 var CROP = M.crop || null, CX = CROP ? CROP[0] : 0, CY = CROP ? CROP[1] : 0;
-var SHOWS = [["1","village","Village"],["t","town","Town"],["c","city","City"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark or manor"],
-  ["4","tavern","Tavern"],["5","water-mill","Water mill"],["6","windmill","Windmill"],["7","forest","Forest"],["h","hill","Hill or mound"],
-  ["8","field","Field or meadow"],["9","water","Water"],["0","road","Road or crossing"],["-","church","Church"],["m","cemetery","Cemetery"],
+var SHOWS = [["1","village","Village"],["t","town","Town"],["k","hamlet","Hamlet"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark or manor"],
+  ["4","tavern","Tavern"],["5","mill","Mill"],["7","forest","Forest"],["9","water","Water"],["8","field","Field or hill"],
   ["=","other","Other"],["u","unsure","Unsure"]];
+// The short fixed list of what a label shows (docs/EDITOR_NOTES_2026-12-05_PLAN.md,
+// section 6; the editor's yes, 2026-12-05). Labels saved under the older,
+// finer types are read under the new ones.
+var LEGACY_SHOWS = {"water-mill":"mill", "windmill":"mill", "hill":"field", "city":"town",
+  "road":"other", "church":"other", "cemetery":"other"};
 // The gazetteer's kind of a place, filled in as the label's type when the
 // place is known (the editor's word, 2026-10-31: choosing the name fills in
 // the type). Kinds the gazetteer holds that no button covers stay "unsure".
-var KIND2SHOWS = {village:"village", hamlet:"village", settlement:"village", town:"town", city:"city",
-  "isolated-dwellings":"village", "oleder-settlement":"oleder-settlement", folwark:"folwark",
-  tavern:"tavern", "water-mill":"water-mill", windmills:"windmill", forest:"forest", hill:"hill", mound:"hill", mounds:"hill",
-  "forest-precinct":"forest", river:"water", stream:"water", field:"field"};
+var KIND2SHOWS = {village:"village", town:"town", city:"town",
+  hamlet:"hamlet", settlement:"hamlet", "isolated-dwellings":"hamlet", "oleder-settlement":"oleder-settlement",
+  folwark:"folwark", tavern:"tavern", "water-mill":"mill", windmill:"mill", windmills:"mill",
+  forest:"forest", "forest-precinct":"forest", river:"water", stream:"water",
+  field:"field", hill:"field", mound:"field", mounds:"field"};
 var PLKEYS = null; // retired 2026-11-06 (the editor's clarification: the want was accent-insensitive matching, not letter insertion)
 var LSKEY = "maplabels:" + KEY;
 
@@ -337,7 +342,7 @@ function normLabel(l){
     if(l.skipped) o.skipped=true;
     o.shows=null; o.height=null;
   } else {
-    o.height=rnd(l.height||80); o.shows=l.shows||"unsure";
+    o.height=rnd(l.height||80); o.shows=LEGACY_SHOWS[l.shows]||l.shows||"unsure";
   }
   o.note=l.note||null;
   return o;

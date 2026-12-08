@@ -49,23 +49,28 @@ MAPS_DIR = os.path.join(ROOT, 'maps')
 # The label's `shows` values (docs/MAPS_PLAN.md, section 4), for the page in
 # both languages. The editor's list, with the simple kinds the marking uses.
 SHOWS_EN = {
-    'village': 'Village', 'town': 'Town', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
+    'village': 'Village', 'town': 'Town', 'hamlet': 'Hamlet', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
     'folwark': 'Folwark', 'folwark-or-manor': 'Folwark or manor', 'manor': 'Manor',
     'tavern': 'Tavern', 'water-mill': 'Water mill', 'windmill': 'Windmill',
-    'mill': 'Mill', 'forest': 'Forest', 'hill': 'Hill or mound', 'field': 'Field',
+    'mill': 'Mill', 'forest': 'Forest', 'hill': 'Hill or mound', 'field': 'Field or hill',
     'field-or-meadow': 'Field or meadow', 'meadow': 'Meadow', 'water': 'Water',
     'road': 'Road', 'road-or-crossing': 'Road or crossing', 'crossing': 'Crossing',
     'church': 'Church', 'cemetery': 'Cemetery', 'other': 'Other', 'unsure': 'Unsure',
 }
 SHOWS_DE = {
-    'village': 'Dorf', 'town': 'Stadt', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
+    'village': 'Dorf', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
     'folwark': 'Vorwerk', 'folwark-or-manor': 'Vorwerk oder Herrenhaus',
     'manor': 'Herrenhaus', 'tavern': 'Kretscham', 'water-mill': 'Wassermühle',
-    'windmill': 'Windmühle', 'mill': 'Mühle', 'forest': 'Wald', 'hill': 'Hügel', 'field': 'Flur',
+    'windmill': 'Windmühle', 'mill': 'Mühle', 'forest': 'Wald', 'hill': 'Hügel', 'field': 'Flur oder Hügel',
     'field-or-meadow': 'Flur oder Wiese', 'meadow': 'Wiese', 'water': 'Gewässer',
     'road': 'Weg', 'road-or-crossing': 'Weg oder Übergang', 'crossing': 'Übergang',
     'church': 'Kirche', 'cemetery': 'Friedhof', 'other': 'Sonstiges', 'unsure': 'Unsicher',
 }
+
+# Labels saved under the older, finer types show under the short fixed list
+# (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; as in import_labels.py).
+LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'hill': 'field', 'city': 'town',
+                'road': 'other', 'church': 'other', 'cemetery': 'other'}
 
 # The register's `kind` values (the head of reference/maps.yml), for the card.
 KIND_EN = {
@@ -180,9 +185,9 @@ def main():
                 # (docs/MAPS_PLAN.md, section 4)
                 'name': lb.get('new_place') or None,
                 'form': lb.get('form'),
-                'shows': lb.get('shows'),
-                'shows_en': SHOWS_EN.get(lb.get('shows'), lb.get('shows')) if role == 'place' else None,
-                'shows_de': SHOWS_DE.get(lb.get('shows'), lb.get('shows')) if role == 'place' else None,
+                'shows': LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')),
+                'shows_en': SHOWS_EN.get(LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')), LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows'))) if role == 'place' else None,
+                'shows_de': SHOWS_DE.get(LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')), LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows'))) if role == 'place' else None,
                 'note': lb.get('note'),
                 'point': label_point(lb, crop),
                 'crop': f'/assets/maps/crops/{key}/{lid}.jpg' if role != 'boundary' else None,
