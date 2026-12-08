@@ -886,9 +886,19 @@ def main():
                     fail(f'related: a sentence begins "The": "{s[:70]}"')
                 if len(s.split()) > 40:
                     fail(f'related: a sentence of {len(s.split())} words (40 at most): "{s[:70]}"')
-                # a quoted title (a timeline event's) is the title's own matter
+                # a quoted title (a timeline event's) is checked with the timeline below
                 if re.search(r'\w: (?!["„“\'])', re.sub(r'"[^"]*"', '""', s)):
                     fail(f'related: a sentence strings clauses with a colon: "{s[:70]}"')
+
+    # The timeline's titles and notes string no clauses with a colon (the
+    # editor, 2026-12-05; HOUSE_STYLE, "No lists strung together with colons")
+    import yaml
+    with io.open(os.path.join(ROOT, 'site', '_data', 'timeline.yml'), encoding='utf-8') as f:
+        for ev in yaml.safe_load(f) or []:
+            for fld in ('title', 'title_de', 'note', 'note_de'):
+                s = re.sub(r'["„“][^"“”]*["“”]', '""', ev.get(fld) or '')
+                if re.search(r'\w: (?!["„“\'])', s):
+                    fail(f'timeline: {ev.get("id")} {fld} strings clauses with a colon')
 
     # ---- the places (docs/PLACES_PLAN.md, section 8) ----------------------
     # Every place of the index has its page in both languages; no built page

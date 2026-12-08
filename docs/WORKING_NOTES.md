@@ -5946,6 +5946,14 @@ things learned while measuring it:
   no subject, and, not seeing the link labels, written "This is the first
   printing" under a link to the first printing. The work list now carries
   the links.
+- **The colon sweep, the timeline first** (2026-12-08): 30 events' titles and
+  notes, both languages, by hand; `verify_site.py` now checks the timeline
+  too. Its anchors come from each event's fixed `id:`, so a title can change
+  freely. `site/_data/timeline.yml` mixes plain, single- and double-quoted
+  values on one line each: replace a value by finding the line whose
+  *parsed* value equals the old text, never by matching one quoting style.
+  The timeline still has 39 em dashes outside the notes touched (HOUSE_STYLE,
+  "Typography"); not part of this sweep.
 ## ADWł 85: the rest of the visitation (2026-11-28)
 
 - **Settling two blind readings of a cursive page**: cut the text column into
