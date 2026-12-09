@@ -128,7 +128,7 @@ A **label** (one mark):
   point: [20311, 14882]         # the place's symbol, original pixels; null if none
   trace: [[20240, 14830], [20398, 14826]]   # along the lettering
   height: 38                    # the band's height in pixels
-  shows: village                # what the map shows there, or unsure
+  shows: village                # what the map shows there, or unknown
   note: null                    # the editor's words ("with a windmill")
 ```
 
@@ -155,7 +155,7 @@ project, no outside dependency), reading the map's tiles.
    point, and a square round it is the crop.
 4. **What it is**: one key from a short list (village, Olęder settlement,
    folwark or manor, tavern, water mill, windmill, forest, field or meadow,
-   water, road or crossing, church, other, **unsure**), defaulting to the
+   water, road or crossing, church, other, **unknown**), defaulting to the
    place's kind. A note field for the rest.
 5. Arrow keys move between labels; a mark can be dragged or deleted; the
    marks already made show on the map.

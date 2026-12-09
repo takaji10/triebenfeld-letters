@@ -55,7 +55,7 @@ SHOWS_EN = {
     'mill': 'Mill', 'forest': 'Forest', 'hill': 'Hill or mound', 'field': 'Field or hill',
     'field-or-meadow': 'Field or meadow', 'meadow': 'Meadow', 'water': 'Water',
     'road': 'Road', 'road-or-crossing': 'Road or crossing', 'crossing': 'Crossing',
-    'church': 'Church', 'cemetery': 'Cemetery', 'other': 'Other', 'unsure': 'Unsure',
+    'church': 'Church', 'cemetery': 'Cemetery', 'other': 'Other', 'unknown': 'Unknown',
 }
 SHOWS_DE = {
     'village': 'Dorf', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
@@ -64,13 +64,13 @@ SHOWS_DE = {
     'windmill': 'Windmühle', 'mill': 'Mühle', 'forest': 'Wald', 'hill': 'Hügel', 'field': 'Flur oder Hügel',
     'field-or-meadow': 'Flur oder Wiese', 'meadow': 'Wiese', 'water': 'Gewässer',
     'road': 'Weg', 'road-or-crossing': 'Weg oder Übergang', 'crossing': 'Übergang',
-    'church': 'Kirche', 'cemetery': 'Friedhof', 'other': 'Sonstiges', 'unsure': 'Unsicher',
+    'church': 'Kirche', 'cemetery': 'Friedhof', 'other': 'Sonstiges', 'unknown': 'Unbekannt',
 }
 
 # Labels saved under the older, finer types show under the short fixed list
 # (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; as in import_labels.py).
 LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'hill': 'field', 'city': 'town',
-                'road': 'other', 'church': 'other', 'cemetery': 'other'}
+                'road': 'other', 'church': 'other', 'cemetery': 'other', 'unsure': 'unknown'}
 
 # The register's `kind` values (the head of reference/maps.yml), for the card.
 KIND_EN = {

@@ -1911,9 +1911,9 @@ kozlowski1861:
     place_name: Grabina
     name: null
     form: Grabina
-    shows: unsure
-    shows_en: Unsure
-    shows_de: Unsicher
+    shows: unknown
+    shows_en: Unknown
+    shows_de: Unbekannt
     note: Erroneously placed southwest of the actual location.
     point:
     - 4742
@@ -11593,9 +11593,9 @@ richter1843:
     place_name: null
     name: Jasniczy
     form: Jasniczy
-    shows: unsure
-    shows_en: Unsure
-    shows_de: Unsicher
+    shows: unknown
+    shows_en: Unknown
+    shows_de: Unbekannt
     note: Name uncertain due to printing error
     point:
     - 5623
@@ -12115,9 +12115,9 @@ vonpfau1770:
     place_name: Kuzoi
     name: null
     form: Kuzoi
-    shows: unsure
-    shows_en: Unsure
-    shows_de: Unsicher
+    shows: unknown
+    shows_en: Unknown
+    shows_de: Unbekannt
     note: Might be Huta Łukomska? (Kuźnia?)
     point:
     - 1819
@@ -12253,9 +12253,9 @@ vonpfau1770:
     place_name: Sadornicz
     name: null
     form: Sadornicz
-    shows: unsure
-    shows_en: Unsure
-    shows_de: Unsicher
+    shows: unknown
+    shows_en: Unknown
+    shows_de: Unbekannt
     note: null
     point:
     - 1216

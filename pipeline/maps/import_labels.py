@@ -23,9 +23,9 @@ from common import (GAZETTEER_DIR, ROOT, Flow, die, dump_yaml, header_of, load_g
 # editor's yes, 2026-12-05); a file saved under the older, finer types is read
 # under the new ones (LEGACY_SHOWS).
 SHOWS = {"village", "town", "hamlet", "oleder-settlement", "folwark", "tavern", "mill", "forest", "water", "field",
-         "other", "unsure"}
+         "other", "unknown"}
 LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "hill": "field", "city": "town",
-                "road": "other", "church": "other", "cemetery": "other"}
+                "road": "other", "church": "other", "cemetery": "other", "unsure": "unknown"}
 # `role` is absent (a place label, the original kind) or "letter" / "boundary":
 # the stamped letter of the adjoining-lands list (a point at the stamp) and a
 # stretch of the boundary walk (a trace from one letter to the next, or

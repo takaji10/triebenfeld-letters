@@ -245,7 +245,7 @@ session (WORKING_NOTES, "Working with the editor").
   **A place with a symbol and no lettering (2026-11-14, the editor's word):**
   after the symbol is clicked, **Submit** beside Cancel makes the label from
   the point alone (no trace; the import crops around the point), with the
-  type from the gazetteer or unsure.
+  type from the gazetteer or unknown.
   **A sheet open in the browser keeps the page it loaded:** after the page is
   rebuilt, reload it (Ctrl+F5) before testing a change; an old page showed no
   new type buttons.

@@ -267,20 +267,20 @@ var M = DATA.map, KEY = M.key;
 var CROP = M.crop || null, CX = CROP ? CROP[0] : 0, CY = CROP ? CROP[1] : 0;
 var SHOWS = [["1","village","Village"],["t","town","Town"],["k","hamlet","Hamlet"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark or manor"],
   ["4","tavern","Tavern"],["5","mill","Mill"],["7","forest","Forest"],["9","water","Water"],["8","field","Field or hill"],
-  ["=","other","Other"],["u","unsure","Unsure"]];
+  ["=","other","Other"],["u","unknown","Unknown"]];
 // The short fixed list of what a label shows (docs/EDITOR_NOTES_2026-12-05_PLAN.md,
 // section 6; the editor's yes, 2026-12-05). Labels saved under the older,
 // finer types are read under the new ones.
 var LEGACY_SHOWS = {"water-mill":"mill", "windmill":"mill", "hill":"field", "city":"town",
-  "road":"other", "church":"other", "cemetery":"other"};
+  "road":"other", "church":"other", "cemetery":"other", "unsure":"unknown"};
 // The gazetteer's kind of a place, filled in as the label's type when the
 // place is known (the editor's word, 2026-10-31: choosing the name fills in
-// the type). Kinds the gazetteer holds that no button covers stay "unsure".
+// the type). Kinds the gazetteer holds that no button covers stay "unknown".
 var KIND2SHOWS = {village:"village", town:"town", city:"town",
   hamlet:"hamlet", settlement:"hamlet", "isolated-dwellings":"hamlet", "oleder-settlement":"oleder-settlement",
   folwark:"folwark", tavern:"tavern", "water-mill":"mill", windmill:"mill", windmills:"mill",
   forest:"forest", "forest-precinct":"forest", river:"water", stream:"water",
-  field:"field", hill:"field", mound:"field", mounds:"field"};
+  field:"field", hill:"field", mound:"field", mounds:"field", unknown:"unknown"};
 var PLKEYS = null; // retired 2026-11-06 (the editor's clarification: the want was accent-insensitive matching, not letter insertion)
 var LSKEY = "maplabels:" + KEY;
 
@@ -349,7 +349,7 @@ function normLabel(l){
     if(l.skipped) o.skipped=true;
     o.shows=null; o.height=null;
   } else {
-    o.height=rnd(l.height||80); o.shows=LEGACY_SHOWS[l.shows]||l.shows||"unsure";
+    o.height=rnd(l.height||80); o.shows=LEGACY_SHOWS[l.shows]||l.shows||"unknown";
   }
   o.note=l.note||null;
   return o;
@@ -380,7 +380,7 @@ function isDirty(){
 function refreshShowsDisplay(){
   // the Place field can still be filled in at step 3 (a place picked after the
   // trace): the type the gazetteer fills in must show at once, not only in the
-  // label (the editor's report, 2026-11-14: Trąbczyn and Nowa Wieś "unsure")
+  // label (the editor's report, 2026-11-14: Trąbczyn and Nowa Wieś "unsure", now "unknown")
   var n=$("shows-now"); if(!n||!cur) return;
   n.innerHTML='What the map shows here: <b>'+esc(cur.shows)+'</b>'+(cur.autoShows?' <span class="small">(from the gazetteer)</span>':'');
   var b=$("shows-btns"); if(b) Array.prototype.forEach.call(b.querySelectorAll("button"),function(x){ x.className=(x.dataset.code===cur.shows?"on":""); });
@@ -721,7 +721,7 @@ function renderWork(){
       cur.cemetery=null;
       var slug=placeMap[v]||placeMapLC[v.toLowerCase()]||null; cur.place=slug;
       $("f-placeinfo").innerHTML=slug?"Place chosen: <b>"+esc(headingOf[slug])+"</b>"+(v!==headingOf[slug]&&placeMap[v]!==slug?" <span class='small'>(matched from your spelling)</span>":""):"No gazetteer place chosen.";
-      if(!slug && cur.autoShows){ cur.shows="unsure"; cur.autoShows=false; }
+      if(!slug && cur.autoShows){ cur.shows="unknown"; cur.autoShows=false; }
       if(slug){ var ff=$("f-form"); var m=/^(.*) → /.exec(fp.value); var v=m?m[1]:headingOf[slug]; if(!ff.value||ff.dataset.auto){ff.value=v;ff.dataset.auto="1";cur.form=v;} autoShowsFor(slug); }
       refreshShowsDisplay();
     };
@@ -744,7 +744,7 @@ function renderWork(){
 
 // ---------- the work ----------
 function newDraft(base){
-  cur=Object.assign({id:nextFree(),place:null,new_place:null,form:"",point:null,trace:null,height:80,shows:"unsure",note:null},base||{});
+  cur=Object.assign({id:nextFree(),place:null,new_place:null,form:"",point:null,trace:null,height:80,shows:"unknown",note:null},base||{});
   isDraft=true;
   step=(cur.role==="boundary")?"trace":"point";
   resetTmp();

@@ -188,7 +188,7 @@ gives a file to bring in):
 4. **What it is.** A short list of what the map shows there, with keys:
    village, Olęder settlement, folwark or manor, tavern, water mill,
    windmill, forest, field or meadow, water, road or crossing, church,
-   other, **unsure**. It defaults to the place's kind; "unsure" is a full
+   other, **unknown**. It defaults to the place's kind; "unknown" is a full
    answer and never blocks the save. The editor's own notes ("with a
    windmill", "appeared as a folwark") stay as the appearance's note.
 

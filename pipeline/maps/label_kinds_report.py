@@ -24,9 +24,9 @@ KIND2SHOWS = {'village': 'village', 'town': 'town', 'city': 'town', 'hamlet': 'h
               'isolated-dwellings': 'hamlet', 'oleder-settlement': 'oleder-settlement', 'folwark': 'folwark',
               'tavern': 'tavern', 'water-mill': 'mill', 'windmill': 'mill', 'windmills': 'mill', 'forest': 'forest',
               'forest-precinct': 'forest', 'river': 'water', 'stream': 'water', 'field': 'field', 'hill': 'field',
-              'mound': 'field', 'mounds': 'field'}
+              'mound': 'field', 'mounds': 'field', 'unknown': 'unknown'}
 LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'hill': 'field', 'city': 'town',
-                'road': 'other', 'church': 'other', 'cemetery': 'other'}
+                'road': 'other', 'church': 'other', 'cemetery': 'other', 'unsure': 'unknown'}
 
 
 def load(p):
@@ -155,7 +155,7 @@ document.querySelectorAll(".row").forEach(row=>{
   function show(){const a=A[k]||{};row.classList.toggle("done",!!a.v);bs.forEach(b=>b.classList.toggle("on",b.dataset.v===a.v));
     other.hidden=a.v!=="__other__"&&!a.other;other.value=a.other||"";note.value=a.note||"";}
   function save(){localStorage.setItem(KEY,JSON.stringify(A));count();}
-  bs.forEach(b=>b.onclick=()=>{A[k]=Object.assign(A[k]||{},{v:b.dataset.v});if(b.dataset.v==="__other__")other.hidden=false;show();save();});
+  bs.forEach(b=>b.onclick=()=>{const cur=(A[k]||{}).v;if(cur===b.dataset.v){A[k]=Object.assign(A[k]||{},{v:""});}else{A[k]=Object.assign(A[k]||{},{v:b.dataset.v});if(b.dataset.v==="__other__")other.hidden=false;}show();save();});
   other.oninput=()=>{A[k]=Object.assign(A[k]||{},{other:other.value});save();};
   note.oninput=()=>{A[k]=Object.assign(A[k]||{},{note:note.value});save();};
   show();
@@ -170,7 +170,7 @@ document.getElementById("copy").onclick=()=>{const t=document.getElementById("ou
          f'dwellings were changed to “hamlet”. <b>{len(rows)} labels</b> still differ from the gazetteer’s kind, in '
          f'{len(pairs)} groups below, and <b>{len(odd)} gazetteer entries</b> have a kind that is missing or looks wrong. '
          'Nothing is changed in your gazetteer or your labels without your answer. Answers save in this browser as you go; '
-         'at the end press “Copy answers” and paste them into the chat.</p>',
+         'click a chosen button again to clear it; at the end press “Copy answers” and paste them into the chat.</p>',
          '<div id="status"></div>', f'<h2>1. Label type against the gazetteer’s kind ({len(pairs)} groups)</h2>']
     h += parts
     h.append(f'<h2>2. Gazetteer kinds to look at ({len(odd)})</h2>')
