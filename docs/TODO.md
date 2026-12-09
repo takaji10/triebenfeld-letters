@@ -14,20 +14,18 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       (town, village, hamlet, Olęder settlement, folwark, mill, tavern, forest, water,
       field or hill, other). Labels saved under the old types are read under the new
       ones (water mill and windmill as mill, hill as field or hill), so nothing you
-      saved has changed. On 2026-12-09 you ruled that the 43 labels you had typed as
-      villages, where the gazetteer says hamlet, settlement or isolated dwellings, take
-      the gazetteer's type (hamlet); Claude changed them. 45 labels still differ from
-      the gazetteer's kind, of which 22 are Olęder colonies the gazetteer calls
-      villages, which you left for later. Earlier text: of the labels that name a place,
-      88 had a type that differs from the place's kind in the gazetteer. Most of them
-      are Olęder colonies the gazetteer calls villages (22), and hamlets, settlements
-      and isolated dwellings you labelled as villages (43). The report also lists eleven
-      gazetteer entries whose kind is missing or looks wrong, among them Michalinów
-      Trąbczyński and Wrąbczynkowskie Holendry, which the gazetteer calls villages.
-      Nothing is changed in your gazetteer or your labels without your word. A place can
-      now have more than one kind (an Olęder settlement that became a village): say
-      which places do, and Claude adds them to the gazetteer as a list of kinds. The
-      report is the page "Label types against the gazetteer", which Claude serves.
+      saved has changed. Of the labels that name a place, 88 have a type that differs
+      from the place's kind in the gazetteer. Most of them are Olęder colonies the
+      gazetteer calls villages (22), and hamlets, settlements and isolated dwellings you
+      labelled as villages (43); the short list has no separate type for settlements or
+      isolated dwellings, so whether to add them is part of the question. The report
+      also lists eleven gazetteer entries whose kind is missing or looks wrong, among
+      them Michalinów Trąbczyński and Wrąbczynkowskie Holendry, which the gazetteer
+      calls villages. Nothing is changed in your gazetteer or your labels without your
+      word. A place can now have more than one kind (an Olęder settlement that became a
+      village): say which places do, and Claude adds them to the gazetteer as a list of
+      kinds. The report is the page "Label types against the gazetteer", which Claude
+      serves.
       Options: The gazetteer's kinds are right; change the labels to match / The labels are right; change the gazetteer's kinds to match / Leave both; I will rule pair by pair on the report
       Concerns: [Michalinów Trąbczyński](/places/michalinow-oledry/), [Wrąbczynkowskie Holendry](/places/wrabczynkowskie-holendry/)
 

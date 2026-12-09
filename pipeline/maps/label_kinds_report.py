@@ -166,8 +166,8 @@ document.getElementById("copy").onclick=()=>{const t=document.getElementById("ou
     h = ['<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
          '<title>Label types against the gazetteer</title>', f'<style>{css}</style>',
          '<h1>Map label types against the gazetteer</h1>',
-         f'<p>On 2026-12-09 the 43 labels typed “village” on places the gazetteer calls hamlets, settlements or isolated '
-         f'dwellings were changed to “hamlet”. <b>{len(rows)} labels</b> still differ from the gazetteer’s kind, in '
+         f'<p>The label list has no separate type for settlements or isolated dwellings (it counts both as hamlet), so those groups also ask whether to add them. '
+         f'<b>{len(rows)} labels</b> differ from the gazetteer’s kind, in '
          f'{len(pairs)} groups below, and <b>{len(odd)} gazetteer entries</b> have a kind that is missing or looks wrong. '
          'Nothing is changed in your gazetteer or your labels without your answer. Answers save in this browser as you go; '
          'click a chosen button again to clear it; at the end press “Copy answers” and paste them into the chat.</p>',

@@ -35,7 +35,7 @@ labels:
   - [5363, 9191]
   - [5820, 9191]
   height: 40
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -53,7 +53,7 @@ labels:
   - [5874, 9207]
   - [6266, 9211]
   height: 60
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -73,7 +73,7 @@ labels:
   - [5488, 10107]
   - [5605, 10107]
   height: 40
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -109,7 +109,7 @@ labels:
   - [6272, 10128]
   - [6592, 10127]
   height: 40
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -181,7 +181,7 @@ labels:
   - [5849, 9418]
   - [6101, 9416]
   height: 40
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -309,7 +309,7 @@ labels:
   - [5525, 9642]
   - [5796, 9643]
   height: 60
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -369,7 +369,7 @@ labels:
   - [7025, 9816]
   - [7371, 9817]
   height: 40
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -608,7 +608,7 @@ labels:
   - [6513, 8863]
   - [6719, 8867]
   height: 60
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -690,7 +690,7 @@ labels:
   - [6006, 8833]
   - [6068, 8832]
   height: 80
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -762,7 +762,7 @@ labels:
   - [5065, 9874]
   - [5370, 9876]
   height: 60
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
@@ -1016,7 +1016,7 @@ labels:
   - [6894, 9916]
   - [7091, 9916]
   height: 40
-  shows: hamlet
+  shows: village
   note: null
   refs: null
   letter: null
