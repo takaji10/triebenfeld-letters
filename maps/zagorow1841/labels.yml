@@ -35,7 +35,7 @@ labels:
   - [2994, 3586]
   - [3399, 3585]
   height: 80
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -71,7 +71,7 @@ labels:
   - [4786, 1293]
   - [5215, 1305]
   height: 100
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null

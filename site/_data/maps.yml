@@ -270,9 +270,9 @@ gilly1802:
     place_name: Długa Górka
     name: null
     form: Siodmagorka
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 6703
@@ -592,9 +592,9 @@ gilly1802:
     place_name: Sklanna Huta
     name: null
     form: Sklanna Huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 6380
@@ -753,9 +753,9 @@ gilly1802:
     place_name: Wymysłów
     name: null
     form: Wymyslow
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 7083
@@ -1147,9 +1147,9 @@ hollring1804:
     place_name: Budy
     name: null
     form: Budy Łukomskie
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 9930
@@ -1566,9 +1566,9 @@ kozlowski1861:
     place_name: Porąbki
     name: null
     form: Porąbki
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 8205
@@ -2109,9 +2109,9 @@ lukom1766:
     place_name: Budy
     name: null
     form: Budy do Huty
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 4534
@@ -2293,9 +2293,9 @@ lukom1766:
     place_name: Stawisko
     name: null
     form: Brod Kaliski
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 678
@@ -2442,9 +2442,9 @@ mapadrogi1890:
     place_name: Kolonia Wrąbczyn
     name: null
     form: Колонія Вромбчинъ
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 3201
@@ -2626,9 +2626,9 @@ mapadrogi1890:
     place_name: Małgorzatów
     name: null
     form: Малгожатовъ
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 3192
@@ -2672,9 +2672,9 @@ mapadrogi1890:
     place_name: Budy
     name: null
     form: Лукомские Буды
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 3299
@@ -2718,9 +2718,9 @@ mapadrogi1890:
     place_name: Grabina
     name: null
     form: Грабина
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 4333
@@ -2994,9 +2994,9 @@ mapadrogi1890:
     place_name: Przybysław
     name: null
     form: Пржибыславъ
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 4710
@@ -3371,9 +3371,9 @@ pelzucki1896:
     place_name: Glinianki
     name: null
     form: Glinianki
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 9416
@@ -3509,9 +3509,9 @@ pelzucki1896:
     place_name: Grabina
     name: null
     form: Grabina
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 10619
@@ -8390,9 +8390,9 @@ perthees1798:
     place_name: Smoleniec
     name: null
     form: Smoliniec
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 2495
@@ -8505,9 +8505,9 @@ perthees1798:
     place_name: Wymysłów
     name: null
     form: Stary Przewoz Wymysłow
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 3318
@@ -8758,9 +8758,9 @@ perthees1798:
     place_name: Porąbki
     name: null
     form: Porąbki
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 3762
@@ -9083,9 +9083,9 @@ reymann1834:
     place_name: Maly
     name: null
     form: Maly
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5263
@@ -9152,9 +9152,9 @@ reymann1834:
     place_name: Ryjew
     name: null
     form: Ryiewo
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5585
@@ -9267,9 +9267,9 @@ reymann1834:
     place_name: Długa Górka
     name: null
     form: Długa Górka
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5584
@@ -9313,9 +9313,9 @@ reymann1834:
     place_name: Imielanka
     name: null
     form: Jemielanka
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5545
@@ -9359,9 +9359,9 @@ reymann1834:
     place_name: Małgorzatów
     name: null
     form: Małgorsatów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5387
@@ -9428,9 +9428,9 @@ reymann1834:
     place_name: Smoleniec
     name: null
     form: Jmoleniec
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5131
@@ -9451,9 +9451,9 @@ reymann1834:
     place_name: Budy
     name: null
     form: Lukomskie budy
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5420
@@ -9520,9 +9520,9 @@ reymann1834:
     place_name: Stawisko
     name: null
     form: Stawisko
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5862
@@ -9704,9 +9704,9 @@ reymann1834:
     place_name: Porąbki
     name: null
     form: Porabki
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 6483
@@ -9773,9 +9773,9 @@ reymann1834:
     place_name: Huta Trąbczyńska
     name: null
     form: Stara Huta Olędry
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 6262
@@ -10213,9 +10213,9 @@ richter1843:
     place_name: Bieganszczyzna, Osada
     name: null
     form: Bieganszczyzna, Osada
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5358
@@ -10236,9 +10236,9 @@ richter1843:
     place_name: Długa Górka
     name: null
     form: Osada Dlugagórka
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5849
@@ -10259,9 +10259,9 @@ richter1843:
     place_name: Budy
     name: null
     form: Lukamske Budy
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5491
@@ -10305,9 +10305,9 @@ richter1843:
     place_name: Grabina
     name: null
     form: Osada Grabina
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 6584
@@ -10397,9 +10397,9 @@ richter1843:
     place_name: Imielanka
     name: null
     form: Jemielanka
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5832
@@ -10558,9 +10558,9 @@ richter1843:
     place_name: Małgorzatów
     name: null
     form: Małgorzatów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5513
@@ -10627,9 +10627,9 @@ richter1843:
     place_name: Przybysław
     name: null
     form: Przybysław
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 7006
@@ -10926,9 +10926,9 @@ richter1843:
     place_name: Wymysłów
     name: null
     form: Wymysłów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 6497
@@ -11018,9 +11018,9 @@ richter1843:
     place_name: Kolonia Wrąbczyn
     name: null
     form: Kol. Wrąbczyn
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5767
@@ -11110,9 +11110,9 @@ richter1843:
     place_name: Smoleniec
     name: null
     form: Smoleniec
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5054
@@ -11432,9 +11432,9 @@ richter1843:
     place_name: Porąbki
     name: null
     form: Porąbki
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 7109
@@ -11736,9 +11736,9 @@ trabczyn1790:
     place_name: Porąbki
     name: null
     form: Porąbki
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 2311
@@ -12391,9 +12391,9 @@ vonpfau1770:
     place_name: Smoleniec
     name: null
     form: Smoleniec
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 950
@@ -12649,9 +12649,9 @@ zagorow1841:
     place_name: Długa Górka
     name: null
     form: Długa Górka
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 3236
@@ -12695,9 +12695,9 @@ zagorow1841:
     place_name: Wymysłów
     name: null
     form: Wymysłów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 5087
@@ -12790,9 +12790,9 @@ zagorowo1799:
     place_name: Wymysłów
     name: null
     form: Wimislaw
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     point:
     - 4441
