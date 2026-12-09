@@ -254,3 +254,5 @@ description (title, maker, scale, holder, reference) goes into
    Las), so each pattern is narrow and its hits are read before it stands.
    Then Claude adds to each entry what the edition says that it lacks, with
    footnotes, marked as Claude's addition.
+
+**`kinds:`** (optional, the editor's word 2026-12-09: "some places might have changed their type over time - like an Oledry becoming a village"): a place can have had more than one kind. `kind` stays the main one; `kinds:` lists the others, each `{kind, from, until, note}` (years and note optional). The labelling page and `pipeline/maps/label_kinds_report.py` read all of them: a label's type is no difference if it fits any of the place's kinds. No entry has the list yet; the editor rules which places do (to-do t966).

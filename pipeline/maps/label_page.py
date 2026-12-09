@@ -101,8 +101,13 @@ def build_data(key):
         for a in g.get("aliases") or []:
             if a and a not in forms:
                 forms.append(a)
+        # A place can have had several kinds over time (an Olęder settlement
+        # that became a village): `kind` is the main one, the optional `kinds:`
+        # list (each {kind, from, until, note}) the others (editor, 2026-12-09).
+        kinds = [g.get("kind")] + [(k or {}).get("kind") for k in g.get("kinds") or []]
+        kinds = [k for i, k in enumerate(kinds) if k and k not in kinds[:i]]
         places.append({"slug": slug, "heading": heading, "forms": forms,
-                       "kind": g.get("kind")})
+                       "kind": g.get("kind"), "kinds": kinds})
         for it in g.get("maps") or []:
             # absent: true records that the entry says the place is NOT on
             # this map (Myszakówek on Łukom 1766): nothing to find.
@@ -292,7 +297,9 @@ var placeMap = {};    // datalist string -> slug
 var headingOf = {};
 var cemTitle = {};    // cemetery slug -> the survey's title
 var cemMap = {};      // datalist string -> cemetery slug
-var kindOf = {};      // slug -> the gazetteer's kind
+var kindOf = {};      // slug -> the gazetteer's main kind
+var kindsOf = {};     // slug -> all its kinds (a place can change kind over time)
+function fitsGazetteer(slug,shows){ return (kindsOf[slug]||[]).some(function(k){return KIND2SHOWS[k]===shows;}); }
 var BOUNDARY = DATA.boundary || null;   // {letters, pairs} when the map's texts carry the adjoining-lands list
 var walkIndex = -1;   // the pair being walked (index into BOUNDARY.pairs; -1 = not walking)
 
@@ -671,7 +678,7 @@ function renderWork(){
       h+='<div class="small">'+(cur.skipped?'<b>Skipped</b>'+(cur.trace?'':' — no line drawn'):'Line drawn'+(cur.trace?' ('+cur.trace.length+' points)':''))+'</div>';
       h+='<div><button data-act="goto">Go to</button><button data-act="redotrace">'+(cur.skipped?'Draw the line':'Redo the line')+'</button><button data-act="delete" class="danger">Delete label</button></div>';
     } else {
-      h+='<div class="step">What the map shows here: <b>'+esc(cur.shows)+'</b>'+(cur.place&&KIND2SHOWS[kindOf[cur.place]]===cur.shows?' <span class="small">(from the gazetteer)</span>':'')+'; band height '+cur.height+'</div>';
+      h+='<div class="step">What the map shows here: <b>'+esc(cur.shows)+'</b>'+(cur.place&&fitsGazetteer(cur.place,cur.shows)?' <span class="small">(from the gazetteer)</span>':'')+'; band height '+cur.height+'</div>';
       h+='<div class="shows">';
       SHOWS.forEach(function(s){ h+='<button data-act="setshows" data-code="'+s[1]+'" class="'+(cur.shows===s[1]?"on":"")+'">'+esc(s[2])+'</button>'; });
       h+='</div>';
@@ -1094,7 +1101,7 @@ function afterLoad(){
   var placeMapLC={};   // lowercase, de-accented: "trabczyn" -> slug
   DATA.places.forEach(function(p){
     headingOf[p.slug]=p.heading;
-    kindOf[p.slug]=p.kind;
+    kindOf[p.slug]=p.kind; kindsOf[p.slug]=p.kinds||[p.kind];
     var add=function(s){
       if(s in placeMap) return;
       placeMap[s]=p.slug;

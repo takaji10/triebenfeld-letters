@@ -6512,3 +6512,5 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   English correction may span the page's paragraphs: write the `find` in double quotes with `\n\n` between
   them (the signatures at the foot of Nr. 3570's charter). Removing a corpus line shifts the page map: the
   pattern is `scratch/scan_check/g4/apply_sheet_answers.py` (after apply_u199.py).
+
+- **A place can have several kinds** (the editor, 2026-12-09). The gazetteer's optional `kinds:` list (see GAZETTEER_PLAN) is read by `label_page.py` (`kindsOf`, `fitsGazetteer`) and `label_kinds_report.py` (`kinds_of`). When the label types are changed, change those with the three copies of the short list. Never write `kinds:` into the editor's gazetteer text without their word. The labelling page's default type still comes from the main `kind`.

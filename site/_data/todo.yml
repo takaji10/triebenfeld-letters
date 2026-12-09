@@ -5,16 +5,18 @@ groups:
   - id: t966-map-label-types-against-gazetteer
     title: Rule on the 88 map labels whose type differs from the gazetteer
     kind: decision
-    text: The labelling page now offers the short list of label types you agreed on 2026-12-05 (town,
+    text: 'The labelling page now offers the short list of label types you agreed on 2026-12-05 (town,
       village, hamlet, Olęder settlement, folwark, mill, tavern, forest, water, field or hill, other).
       Labels saved under the old types are read under the new ones (water mill and windmill as mill, hill
       as field or hill), so nothing you saved has changed. Of the labels that name a place, 88 have a
-      type that differs from the place's kind in the gazetteer. Most of them are Olęder colonies the gazetteer
-      calls villages (22), and hamlets, settlements and isolated dwellings you labelled as villages (43).
-      The report also lists eleven gazetteer entries whose kind is missing or looks wrong, among them
-      Michalinów Trąbczyński and Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing
-      is changed in your gazetteer or your labels without your word. The report is the page "Label types
-      against the gazetteer", which Claude serves.
+      type that differs from the place''s kind in the gazetteer. Most of them are Olęder colonies the
+      gazetteer calls villages (22), and hamlets, settlements and isolated dwellings you labelled as villages
+      (43). The report also lists eleven gazetteer entries whose kind is missing or looks wrong, among
+      them Michalinów Trąbczyński and Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing
+      is changed in your gazetteer or your labels without your word. A place can now have more than one
+      kind (an Olęder settlement that became a village): say which places do, and Claude adds them to
+      the gazetteer as a list of kinds. The report is the page "Label types against the gazetteer", which
+      Claude serves.'
     points: []
     options:
     - The gazetteer's kinds are right; change the labels to match
@@ -28,7 +30,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 003785aa
+    h: 7a511b6b
   - id: t965-mark-bialobrzeg-on-maps
     title: Mark Białobrzeg on every map where it appears
     kind: task

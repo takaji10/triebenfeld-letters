@@ -35,6 +35,13 @@ def load(p):
         return yaml.safe_load(f)
 
 
+def kinds_of(g):
+    """All the kinds a place has had: `kind` and the optional `kinds:` list
+    (each {kind, from, until, note}), for a place that changed over time."""
+    ks = [g.get('kind')] + [(k or {}).get('kind') for k in g.get('kinds') or []]
+    return [k for i, k in enumerate(ks) if k and k not in ks[:i]]
+
+
 def main():
     gaz, by_register = {}, {}
     for p in sorted(glob.glob(str(ROOT / 'reference/gazetteer/*.yml'))):
@@ -55,17 +62,19 @@ def main():
             g = gaz.get(slug)
             if not g:
                 continue
-            kind = g.get('kind')
+            ks = kinds_of(g)
+            kind = ' / '.join(ks) if ks else g.get('kind')
             shows = LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows'))
-            expect = KIND2SHOWS.get(kind)
-            if expect != shows:
-                rows.append((key, lb.get('id'), g.get('heading') or slug, slug, lb.get('form') or '', shows, kind, expect))
+            expects = [KIND2SHOWS.get(k) for k in ks]
+            if shows not in expects:
+                rows.append((key, lb.get('id'), g.get('heading') or slug, slug, lb.get('form') or '', shows, kind,
+                             ' / '.join(x for x in expects if x) or None))
     odd = []
     for slug, g in gaz.items():
         kind = g.get('kind')
         if kind in (None, 'unknown'):
             odd.append((slug, g.get('heading') or slug, kind, 'no kind given'))
-        elif kind == 'village' and any(w in (g.get('heading') or '') + ' ' + slug for w in ('Olędr', 'Holendr', 'Hauland', 'oledry', 'holendry')):
+        elif kind == 'village' and len(kinds_of(g)) == 1 and any(w in (g.get('heading') or '') + ' ' + slug for w in ('Olędr', 'Holendr', 'Hauland', 'oledry', 'holendry')):
             odd.append((slug, g.get('heading') or slug, kind, 'the name says an Olęder settlement'))
         elif kind in ('mounds', 'windmills'):
             odd.append((slug, g.get('heading') or slug, kind, 'plural beside the singular kind'))

@@ -20,8 +20,10 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       labelled as villages (43). The report also lists eleven gazetteer entries whose
       kind is missing or looks wrong, among them Michalinów Trąbczyński and
       Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing is changed
-      in your gazetteer or your labels without your word. The report is the page "Label
-      types against the gazetteer", which Claude serves.
+      in your gazetteer or your labels without your word. A place can now have more than
+      one kind (an Olęder settlement that became a village): say which places do, and
+      Claude adds them to the gazetteer as a list of kinds. The report is the page
+      "Label types against the gazetteer", which Claude serves.
       Options: The gazetteer's kinds are right; change the labels to match / The labels are right; change the gazetteer's kinds to match / Leave both; I will rule pair by pair on the report
       Concerns: [Michalinów Trąbczyński](/places/michalinow-oledry/), [Wrąbczynkowskie Holendry](/places/wrabczynkowskie-holendry/)
 
