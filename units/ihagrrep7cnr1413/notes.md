@@ -100,4 +100,7 @@ Claude settles each difference on an enlarged crop.
   the family name is written so that both read "v Niadzynszkisch-" (the same
   hand writes a clear "Pruszinska" on 0004). Kept as read, marked [?]: for the
   spot sheet.
+- Drafts 0010 right, 0011 left and 0014 right: settled. 0014 is stained and
+  keeps several doubtful words, among them the family name ("Prudzinska[?]"
+  in the first line, "Prusinska" lower down).
 
