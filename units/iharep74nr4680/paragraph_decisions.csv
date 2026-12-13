@@ -1,0 +1,214 @@
+﻿letter,line,decision,confidence,cue,ratio,prev_len,page_measure,prev_line,context
+1,13,break,high,short_line,0.68,26,38,Berlin d. 10. Julius 1817.,An
+1,14,run,review,short_line,0.05,2,38,An,des K. Staats und Justitz Ministers
+1,16,break,high,short_line+column,0.5,19,38,Herrn v. Kircheisen,Excellenz.
+1,17,break,high,short_line,0.26,10,38,Excellenz.,Indem ich Ew Excellenz anliegend das Gesuch
+1,36,break,high,short_line+column,0.34,13,38,N. Pr. D. [?],6640.
+1,37,break,high,short_line,0.13,5,38,6640.,No. 3516.
+1,38,break,high,rubric+short_line,0.24,9,38,No. 3516.,F. 9/7.
+2,55,break,high,short_line,0.55,26,47,Ew. Durchlaucht zu äußern.,"Berlin, den 15' July 1817."
+2,56,break,high,short_line,0.55,26,47,"Berlin, den 15' July 1817.",Kircheisen
+2,57,break,high,short_line+column,0.21,10,47,Kircheisen,An
+2,58,break,high,short_line+column,0.04,2,47,An,"des Königlichen Staats-Kanzlers,"
+2,59,break,high,short_line+column,0.68,32,47,"des Königlichen Staats-Kanzlers,","Herrn Fürsten von Hardenberg,"
+2,60,break,high,short_line+column,0.62,29,47,"Herrn Fürsten von Hardenberg,",Durchlaucht.
+2,61,break,high,short_line,0.26,12,47,Durchlaucht.,pr. 26. Juli 1817.
+2,62,break,high,short_line,0.38,18,47,pr. 26. Juli 1817.,Num: 7470.
+2,63,break,high,short_line,0.21,10,47,Num: 7470.,Zu den Acten.
+2,64,break,high,short_line,0.28,13,47,Zu den Acten.,Berl. 29/7 17.
+3,68,break,high,short_line,0.2,12,60,Monseigneur!,La bonté avec la quelle Vous avez bien voulu permettre de Vous
+3,79,break,high,short_line+column,0.1,6,60,mot. —,pr. 20 Aug 1817.
+3,80,break,high,short_line,0.27,16,60,pr. 20 Aug 1817.,8052.
+3,89,break,high,short_line+column,0.48,12,25,"Monseigneur,",de Votre Altesse:
+3,90,break,high,short_line,0.68,17,25,de Votre Altesse:,Berlin Ce 5 Juillet 1817.
+3,93,break,high,short_line,0.56,14,25,hôtel de Rome.,Micheline C.tse de Miączyńska.
+4,97,break,high,short_line,0.68,27,40,"Nürnberg, d. 28. Aug: 1817.",An
+4,98,break,high,short_line+column,0.05,2,40,An,die Frau Gräfin v. Mia¬
+4,101,break,high,short_line+column,0.35,14,40,ka Hochgebohrn,zu Berlin
+4,102,break,high,short_line+column,0.23,9,40,zu Berlin,im Gasthofe zur Stadt Rom.
+4,103,break,high,short_line,0.65,26,40,im Gasthofe zur Stadt Rom.,"Ich würde nicht unterlassen haben, Ew pp noch"
+4,120,break,high,short_line,0.33,13,40,einzufordern.,"Indem ich mich beehre, Ew pp hievon auf das ge¬"
+4,129,break,high,short_line,0.12,5,40,8052.,abg: 1/9.
+4,130,break,high,short_line,0.23,9,40,abg: 1/9.,Nach vier Wochen wieder¬
+4,132,break,high,short_line+column,0.68,27,40,"vorzulegen, wenn inzwischen",die Antwort d. H. Justitz¬
+4,134,break,high,short_line+column,0.68,27,40,Ministers nicht eingegangen,sein sollte.
+5,150,break,high,short_line,0.22,13,59,hin eröffnen:,daß das ganze Gesuch von allem Rechts-Fundamente ent¬
+5,152,break,high,short_line,0.17,10,59,blößt ist.,"Die Supplikantin behauptet zwar, daß ihr Vater, der Sta¬"
+5,166,break,high,short_line+column,0.08,5,59,nahme,Pr: d. 11. Septbr 1817.
+5,167,break,high,short_line,0.39,23,59,Pr: d. 11. Septbr 1817.,Num: 8489.
+5,216,break,high,rubric,0.97,56,58,Anführen des von Prusimski selbst. Er bat nemlich unterm,27. Januar 1803. von Dresden aus mit einem gewissen Insur¬
+5,221,break,high,short_line,0.59,34,58,memoria kömmt folgende Stelle vor:,„Nous
+5,228,run,review,short_line,0.56,31,55,"„ dans la dernière revolution.""",Von einer Krankheit als Ursache zur Reise oder
+5,240,break,high,short_line,0.56,31,55,Krankheit erst angefangen habe.,So unrichtig als hiernach die Behauptung der Supplikantin
+5,271,break,high,short_line,0.12,7,60,worden.,"Endlich ist es völlig erdichtet, wenn die Supplikantin anführt,"
+5,288,break,high,short_line,0.47,29,62,"Confiscation, erhalten hatte.",Nach Erledigung dieser von der Supplikantin angeführten
+5,291,break,high,rubric+short_line,0.47,29,62,Nebengründe sehr kurz fassen.,"ad 1., hat Supplikantin ihre Behauptung, daß sie von den Gläubi¬"
+5,309,break,high,rubric+short_line,0.69,42,61,netsordre vom 3. Januar 1805. zu erinnern.,"ad 2., ergiebt zwar der Hypothekenschein, daß Kollno von dem Fürsten"
+5,315,break,high,rubric,1.05,64,61,den Verbrechen ihres Vaters kein zu großes Opfer gebracht ha,"ad 3., attestirt der Herr Ober Präsident von Zerboni in seinem Gut¬"
+5,325,break,high,short_line,0.23,14,61,Grund abgeben.,"Man mag hiernach das Gesuch der Supplikantin, die sich"
+5,352,break,high,short_line,0.26,16,61,der Hand weisen.,Berlin den 6ten September 1817.
+5,353,break,high,short_line,0.51,31,61,Berlin den 6ten September 1817.,Kircheisen
+5,354,break,high,short_line+column,0.16,10,61,Kircheisen,Den
+5,355,break,high,short_line+column,0.05,3,61,Den,des Königl. Staats-Kanzlers pp.
+5,356,break,high,short_line,0.51,31,61,des Königl. Staats-Kanzlers pp.,"Herrn Fürsten von Hardenberg,"
+5,357,break,high,short_line+column,0.48,29,61,"Herrn Fürsten von Hardenberg,",Durchlaucht.
+5,360,break,high,short_line,0.15,10,67,Abschrift.,Auszug
+5,361,run,review,short_line,0.09,6,67,Auszug,aus dem Memoire raisonné über die Südpreußl. Insurrection
+5,374,break,high,rubric,1.0,67,67,sondere verdächtige Umstände aber nicht wahrzunehmen waren; ,20. August hielten sich selbst noch Classifications-Commissarien zu
+5,380,break,high,rubric,0.96,64,67,Anzettelung der Insurrection zum Zweck gehabt haben. Der Sta,"v. Prusimski gehört zu jenen Edelleuten, die im Winter 1793–94."
+5,392,break,high,rubric,0.8,46,58,schiedentlich bei demselben eingefunden haben:,"1., der Major v. Chrzanowski, obenerwähnter Emissarius des Kosziusko,"
+5,394,break,high,rubric+short_line,0.37,21,58,unbekannten Wohnorts.,"2., der Castellan Dyonisius v. Mniewski, vordem Rittmeister der Naro¬"
+5,396,break,high,rubric,0.87,50,58,"dowa zu Radoszewice bei Brdow, Kowalschen Kreises,","3., der Cujavische Domherr v. Jezierski aus Wraclaweck,"
+5,397,break,high,rubric,0.96,55,58,"3., der Cujavische Domherr v. Jezierski aus Wraclaweck,","4., der Graf Anton v. Sierakowski auf Wierzbic."
+5,398,break,high,rubric,0.82,47,58,"4., der Graf Anton v. Sierakowski auf Wierzbic.","5., der Kowalsche Starost Michael v. Sokolowski auf Dębice."
+5,399,break,high,rubric,1.03,59,58,"5., der Kowalsche Starost Michael v. Sokolowski auf Dębice.","6., die Gebrüdere v. Ciechowski zu Zadawa."
+5,400,break,high,rubric,0.73,42,58,"6., die Gebrüdere v. Ciechowski zu Zadawa.","7., der Woiwode v. Dombski auf Grabia,"
+5,401,break,high,rubric,0.66,38,58,"7., der Woiwode v. Dombski auf Grabia,","8., der Podkomorzy v. Dombski zu Wilkowice,"
+5,402,break,high,rubric,0.75,43,58,"8., der Podkomorzy v. Dombski zu Wilkowice,","9., der Rittmeister v. Dombski auf Ryddicz u. Jaliszewo bei Lubraniec."
+5,403,break,high,rubric,1.22,70,58,"9., der Rittmeister v. Dombski auf Ryddicz u. Jaliszewo bei ","10., der Landrath v. Bolewski zu Zydowko bei Lubraniec."
+5,404,break,high,rubric,0.96,55,58,"10., der Landrath v. Bolewski zu Zydowko bei Lubraniec.","11., der v. Kozinski, unbekannten Auffenthalts."
+5,413,break,high,rubric,0.97,56,58,tafel befanden sich bei den v. Prusimskischen Eheleuten:,"1, der Major v. Chrzanowski."
+5,414,break,high,rubric,0.49,28,58,"1, der Major v. Chrzanowski.","2, der Castellan v. Mniewski."
+5,415,break,high,rubric,0.5,29,58,"2, der Castellan v. Mniewski.","3, der Canonicus v. Jezierski."
+5,416,break,high,rubric,0.52,30,58,"3, der Canonicus v. Jezierski.","4,"
+5,419,break,high,rubric,0.37,23,63,"4., der v. Sierakowski.","5., der Podkomorzy v. Dombski,"
+5,420,break,high,rubric,0.48,30,63,"5., der Podkomorzy v. Dombski,","6., der v. Milewski auf Boczanowo."
+5,434,break,high,rubric+short_line,0.13,8,63,benannt:,"1., die Gebrüder Michael, Eugenius u. Caspar v. Skarbek,"
+5,435,break,high,rubric,0.89,56,63,"1., die Gebrüder Michael, Eugenius u. Caspar v. Skarbek,","2., der Woiwodzie Stanislaus v. Dombski,"
+5,436,break,high,rubric,0.63,40,63,"2., der Woiwodzie Stanislaus v. Dombski,","3., der v. Mierzynski,"
+5,437,break,high,rubric,0.35,22,63,"3., der v. Mierzynski,","4., der Rittmeister v. Dombski,"
+5,438,break,high,rubric,0.49,31,63,"4., der Rittmeister v. Dombski,","5., der v. Gzowski auf Kusznice,"
+5,439,break,high,rubric,0.51,32,63,"5., der v. Gzowski auf Kusznice,","6., der v. Madalinski auf Rogemowice,"
+6,458,run,review,short_line,0.06,2,31,An,"den Königlichen Staats Kanzler,"
+6,461,run,review,short_line,0.35,11,31,Durchlaucht,Ew. Durchlaucht haben mir mit¬
+6,482,break,high,rubric+short_line,0.45,14,31,legenen Gütern,1. Trąbczyn mit Zubehör
+6,483,break,high,rubric,0.74,23,31,1. Trąbczyn mit Zubehör,2. Pawlowo mit Zubehör
+6,485,break,high,short_line,0.68,21,31,Pr: d. 30. Juny 1817.,Num: 6640.
+6,501,break,high,short_line,0.64,21,33,May 1815. bestätiget.,Trąbczyn liegt im jetzigen Königreiche
+6,508,break,high,short_line,0.55,18,33,Vorstellung nicht.,Pawlowo mit Zubehör hat sie in
+6,526,break,high,short_line,0.32,11,34,verhandelt.,Kolno und Kaemen hat die Bitt¬
+6,539,break,high,short_line,0.47,16,34,Rückstande sind.,Die Frau von Miączynska hat
+6,543,break,high,short_line,0.67,22,33,Nichts zurückerhalten.,"Dies veranlaßt sie, Sr. Majestät"
+6,551,break,high,short_line,0.42,14,33,gen zu dürfen.,Die Bittstellerin unterstützt ihr
+6,604,break,high,short_line,0.64,21,33,rechtskräftig werden.,Das Verfahren gegen die Südpreu¬
+6,617,break,high,short_line,0.55,18,33,den Weg der Gnade.,Ew. Durchlaucht werden nach
+6,623,break,high,short_line,0.69,22,32,Majestät zu empfehlen.,Für diesen Fall bemerke ich ganz
+6,629,break,high,rubric,0.97,31,32,und dem p Leixner aufgenommenen,"160,000 rtl: circa 40,000 rtl: an einen"
+6,651,break,high,short_line,0.22,6,27,steht.,Berlin den 28ten Juny 1817.
+7,656,break,high,short_line+column,0.55,24,44,"Durchlauchtigster Fürst,","Gnädigster Herr Staatskanzler,"
+7,657,run,review,short_line,0.68,30,44,"Gnädigster Herr Staatskanzler,",Meine Mutter die Starostin v Pruszinska
+7,667,break,high,short_line,0.45,20,44,pr d. 27. Juny 1817.,Num. 6505.
+7,668,break,high,short_line,0.23,10,44,Num. 6505.,dem Herrn Geheimen Rath und Oberpräsidenten
+7,671,break,high,short_line+column,0.52,23,44,Berlin den 27 Juny 1817,CFvHardenberg
+7,691,break,high,short_line,0.57,27,47,losen Schmerzen und Leiden.,"Mein Vater, der aus Liebe und Anhänglichkeit"
+7,711,break,high,short_line,0.45,19,42,Vermögens bestraft.,Von der gegen ihn angebrachten Klage
+7,736,break,high,short_line,0.56,23,41,niß gesetzt worden ist.,"Sobald mein Vater dies erfuhr, meldete"
+7,784,break,high,rubric,0.8,37,46,noch drükkender als zuvor wurde. Denn,"1, traten alle Gläubiger meines Vaters, welche"
+7,798,break,high,rubric,1.07,49,46,higsten väterlichen Creditoren sicher zu stellen.,"2, darf ich es unbedingt zu den größten mich betrof¬"
+7,815,break,high,rubric+short_line,0.09,4,45,hat.,"3, Hat der General v Sanitz das Gut Pawlowo,"
+7,872,run,review,short_line,0.04,2,49,20,"am Thron des gerechten Monarchen erflehen, und"
+7,886,break,high,short_line,0.29,14,49,ten zu dürfen.,Ew. Durchlaucht sind der menschenfreund¬
+7,894,break,high,short_line,0.71,35,49,Durchlaucht die unterthänige Bitte:,mir
+7,906,run,review,short_line,0.41,18,44,"Fall, so würde ich",die Cassation und Löschung dieser Verschreibun¬
+7,912,break,high,short_line,0.3,13,44,zu empfehlen.,Als Gattin und bekümmerte Mutter lege ich die
+7,917,break,high,short_line+column,0.37,16,44,heit zu beharren,Ew. Durchlaucht
+7,918,break,high,short_line+column,0.34,15,44,Ew. Durchlaucht,ganz gehorsamste Dienerin
+7,919,break,high,short_line+column,0.57,25,44,ganz gehorsamste Dienerin,"Berlin,"
+7,920,break,high,short_line+column,0.16,7,44,"Berlin,",den 18ten Junius
+7,921,break,high,short_line+column,0.37,16,44,den 18ten Junius,1817.
+7,922,break,high,short_line,0.11,5,44,1817.,Michalina Gräf= von Miaczynska.
+8,927,run,review,short_line,0.07,2,29,An,die Frau Gräfin v. Mianczynska
+8,935,run,review,short_line,0.59,17,29,bei Zurücksendung,der jener Vorstellung beygefügt
+8,939,break,high,short_line,0.45,13,29,mitzutheilen.,Ewr p werden sich bey den
+8,942,break,high,short_line+column,0.34,10,29,erörterten,Verhältnissen
+8,943,run,review,short_line,0.45,13,29,Verhältnissen,"gewiß selbst überzeugen, daß ich mich"
+8,949,break,high,short_line,0.48,14,29,sam zu werden.,8489.
+8,950,break,high,short_line,0.17,5,29,8489.,abgeg cal[?] 5/10.
+8,951,break,high,short_line,0.62,18,29,abgeg cal[?] 5/10.,Das Gutachten d. H. Justiz Ministers
+8,960,run,review,short_line,0.04,2,48,An,des Herrn Geheimen Raths und Ober Präsi¬
+8,962,break,high,short_line+column,0.48,23,48,denten Herrn v. Zerboni,Hochwolb[?] zu Posen.
+8,963,break,high,short_line,0.44,21,48,Hochwolb[?] zu Posen.,"Ich ersuche Ew pp die Versicherung anzunehmen,"
+8,971,break,high,short_line,0.13,6,48,werde.,"Ew pp ersuche ich ergebenst, der Frau Gräfin v. Mi¬"
+8,979,break,high,short_line,0.19,9,48,N. Pr. d.,abgeg: c. all
+8,980,break,high,short_line+column,0.27,13,48,abgeg: c. all,5/10.
+8,981,break,high,short_line,0.11,5,48,5/10.,Rother[?] 24/9
+9,985,break,high,short_line,0.24,12,50,Monseigneur!,La lettre que Votre Altesse m'a fait l'honneur de m'
+9,993,break,high,short_line+column,0.36,18,50,"ces sentimens, que",Præ. 7. October 1817.
+9,994,break,high,short_line,0.42,21,50,Præ. 7. October 1817.,Num. 9053.
+9,995,break,high,short_line,0.2,10,50,Num. 9053.,"Zu den Acten, da die Bittstellerin inzwischen be-"
+9,1001,run,review,short_line,0.57,12,21,"Monseigneur,",Votre très humble et
+10,1009,break,high,short_line,0.63,31,49,Allergnädigster König und Herr!,"Das Vermögen meines verstorbenen Vaters, wurde we¬"
+10,1026,break,high,short_line+column,0.18,9,49,übergeben,Num 10463.
+10,1027,break,high,short_line,0.2,10,49,Num 10463.,dem K. Gh LegRt[?]
+10,1028,break,high,short_line+column,0.37,18,49,dem K. Gh LegRt[?],Herrn Eichhorn[?] Hw[?]
+10,1029,break,high,short_line+column,0.47,23,49,Herrn Eichhorn[?] Hw[?],vorzulegen
+10,1030,break,high,short_line+column,0.2,10,49,vorzulegen,Rother
+10,1031,break,high,short_line+column,0.12,6,49,Rother,23/11 17[?]
+10,1032,break,high,short_line+column,0.22,11,49,23/11 17[?],Nach 3 Wochen wied[?]
+10,1033,break,high,short_line+column,0.43,21,49,Nach 3 Wochen wied[?],einzulegen.
+10,1037,break,high,rubric,0.94,50,53,dadurch Ausgesprochen: Die Generäle v. Zastrow und,"v. Sanitz, für gehabte confiscirte Donationen entschädi¬"
+10,1055,break,high,short_line,0.6,32,53,welche ich so demuthsvoll bitte.,Geruhen Euer Königliche Majestät die Gesinnung der
+10,1058,break,high,short_line+column,0.32,17,53,cher ich ersterbe,Euer Königlichen Majestät
+10,1059,break,high,short_line+column,0.47,25,53,Euer Königlichen Majestät,Posen den 31ten October
+10,1060,break,high,short_line+column,0.43,23,53,Posen den 31ten October,1817
+10,1061,break,high,short_line+column,0.08,4,53,1817,allerunterthänigste treugehorsamst[?]
+10,1062,break,high,short_line+column,0.7,37,53,allerunterthänigste treugehorsamst[?],Michalina Gräfin v. Miaczyńska
+10,1063,break,high,short_line+column,0.57,30,53,Michalina Gräfin v. Miaczyńska,geb. von Prusimska.
+11,1067,break,high,short_line+column,0.49,23,47,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
+11,1068,run,review,short_line,0.53,25,47,Gnädigster Fürst und Herr,Während ich mit großer Zuversicht der Erfüllung meiner
+11,1088,break,high,short_line+column,0.04,2,47,zu,prsd: 12 Novbr 1817.
+11,1089,break,high,short_line,0.43,20,47,prsd: 12 Novbr 1817.,Num 10164.
+11,1090,break,high,short_line,0.21,10,47,Num 10164.,Mit der Entscheidung Sr M[?] des
+11,1091,break,high,short_line+column,0.68,32,47,Mit der Entscheidung Sr M[?] des,Königs wieder vorzulegen
+11,1092,run,review,short_line,0.51,24,47,Königs wieder vorzulegen,Nach der Cab. Extr. ist eine Immediat Vorstellung der
+11,1097,break,high,short_line,0.13,6,47,21/11.,Das Immediat Gesuch ist
+11,1098,break,high,short_line+column,0.49,23,47,Das Immediat Gesuch ist,Eur Hochwohlgeb. gestern
+11,1099,break,high,short_line+column,0.51,24,47,Eur Hochwohlgeb. gestern,"sub N. 10,463. des Journals"
+11,1100,break,high,short_line+column,0.57,27,47,"sub N. 10,463. des Journals",vorgelegt worden. Hoogeweg
+11,1101,break,high,short_line+column,0.55,26,47,vorgelegt worden. Hoogeweg,23/11[?].
+11,1102,break,high,short_line,0.19,9,47,23/11[?].,Nach Sr: Durchlaucht
+11,1103,break,high,short_line+column,0.43,20,47,Nach Sr: Durchlaucht,Bestimmung sind die
+11,1104,break,high,short_line+column,0.4,19,47,Bestimmung sind die,sämmtlichen Verhandlungen
+11,1105,break,high,short_line+column,0.53,25,47,sämmtlichen Verhandlungen,in dieser Angelegenheit
+11,1106,break,high,short_line+column,0.49,23,47,in dieser Angelegenheit,dH GhLegRt[?] Eichhorn[?]
+11,1107,break,high,short_line+column,0.53,25,47,dH GhLegRt[?] Eichhorn[?],H[?] zum gefälligen
+11,1108,break,high,short_line+column,0.4,19,47,H[?] zum gefälligen,Gutachten vorzulegen
+11,1133,break,high,short_line,0.32,18,57,ohne Gränzen sein.,Geruhen Ew Durchlaucht die Gesinnungen der innigsten
+11,1136,break,high,short_line+column,0.14,8,57,verharre,Ew Durchlaucht
+11,1137,break,high,short_line+column,0.25,14,57,Ew Durchlaucht,Posen den 1ten October
+11,1138,break,high,short_line+column,0.39,22,57,Posen den 1ten October,1817.
+11,1139,break,high,short_line,0.09,5,57,1817.,unterthänigste
+11,1140,break,high,short_line+column,0.25,14,57,unterthänigste,Michalina Gräfin v. Miaczyńska
+11,1141,break,high,short_line+column,0.53,30,57,Michalina Gräfin v. Miaczyńska,geb. v. Prusimska.
+12,1145,break,high,short_line+column,0.45,19,42,Posen 2 de 9be 1817,Mon Prince!
+12,1146,break,high,short_line,0.26,11,42,Mon Prince!,Votre altesse voudra bien croire a tout le
+12,1153,break,high,short_line,0.38,16,42,mon attachement.,Votre altesse voudra bien dans l'absence
+12,1208,break,high,short_line,0.1,7,71,Madame!,"Je prends la liberté d'envoyer à Votre Altesse Royale, les papiers, qu"
+13,1237,run,review,short_line,0.06,2,31,An,die Gräfin Michalina von Miaczynska
+13,1239,break,high,short_line+column,0.68,21,31,geborne von Prusimska,in
+13,1240,break,high,short_line+column,0.06,2,31,in,Posen.
+13,1241,break,high,short_line,0.19,6,31,Posen.,"Die vielfachen Forderungen,"
+13,1258,break,high,short_line,0.29,9,31,ren kann.,Eine große Zahl meiner Unter¬
+13,1266,break,high,short_line,0.39,12,31,hinreichten.,Wenn Ich übrigens die Generale
+13,1268,break,high,short_line+column,0.1,3,31,von,No: 10463. & 10164.
+13,1269,break,high,short_line,0.61,19,31,No: 10463. & 10164.,abgg. 4/2. 18.
+13,1270,break,high,short_line,0.45,14,31,abgg. 4/2. 18.,Acta sind nach dem Abgang
+14,1292,run,review,short_line,0.06,2,35,An,die Frau Fürstin von Radziwill
+14,1294,break,high,short_line+column,0.4,14,35,Königl. Hoheit,in Posen
+14,1295,break,high,short_line+column,0.23,8,35,in Posen,Tit.
+14,1296,break,high,short_line,0.11,4,35,Tit.,"Die Beantwortung der gnädigen Zuschrift,"
+14,1298,break,high,rubric,1.23,43,35,womit Ew. K. Hoheit mich unterm 2ten Novbr.,"v. J. beehrt haben, glaubte ich so lange"
+14,1302,run,review,short_line,0.57,20,35,Michalina Miaczynska,"um Entschädigung für den Verlust, welchen"
+14,1316,run,review,short_line,0.46,16,35,dieselben werden,aber gewiß das Gewicht der Gründe
+14,1321,break,high,short_line,0.34,12,35,zu gewähren.,pp
+14,1322,break,high,short_line+column,0.06,2,35,pp,N. S. d.
+14,1323,break,high,short_line,0.23,8,35,N. S. d.,R. J. No. 1745.
+14,1324,break,high,short_line,0.43,15,35,R. J. No. 1745.,Nom. 10463 & 10164.
+14,1325,break,high,short_line,0.54,19,35,Nom. 10463 & 10164.,d: 3/3 abgg.
+15,1329,break,high,short_line,0.67,26,39,Posen den 14ten März 1818.,Ich habe dankbar die Beweise des Andenkens
+15,1339,break,high,short_line+column,0.49,19,39,habe Ew Durchlaucht,ganz ergebene
+15,1340,break,high,short_line+column,0.33,13,39,ganz ergebene,Luise von Preußen
+15,1341,break,high,short_line+column,0.44,17,39,Luise von Preußen,Radziwill
+15,1342,break,high,short_line+column,0.23,9,39,Radziwill,pr: 22 März 1818
+15,1343,break,high,short_line+column,0.41,16,39,pr: 22 März 1818,N. 2501. RJ.
+15,1344,break,high,short_line,0.31,12,39,N. 2501. RJ.,Zu den Akten. Schloß[?] Engers[?] den

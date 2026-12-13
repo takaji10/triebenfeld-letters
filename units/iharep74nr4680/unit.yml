@@ -4,64 +4,72 @@
 slug: iharep74nr4680
 ref: I. HA Rep. 74, Nr. 4680
 archive: Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)
-# One sentence on what the holding is about, in English and in German. It is
-# the line under the reference on the Sources page and opens the translator's
-# prompt. Not the archive's own title: keep that, if wanted, as archive_title.
 title: >-
-  TODO: one sentence on what this holding is about.
+  The State Chancellor's file of 1817 and 1818 on the request of Michalina
+  Miączyńska, born Prusimska, to be compensated for the debts with which her
+  father's confiscated estates, returned to her, had been burdened while
+  others held them; the King refused it.
 title_de: >-
-  TODO: derselbe Satz auf Deutsch.
-# The holding's titles (editor, 2026-10-29). original_title: the archive's own
-# title, in its own language, whole (a court book without the court). The card
-# and the holding's page show a translation with the original in italics under
-# it: card_title / card_title_de, English and German, shortened with [...] if
-# long; full_title / full_title_de where the page's is the whole title;
-# original_title_card the shortened original, where the card's differs.
-original_title: >-
-  Entschädigung der [Micheline] von Miaczynska wegen konfiszierter Güter
+  Die Akte des Staatskanzlers von 1817 und 1818 über das Gesuch Michalina
+  Miączyńskas, geborener Prusimska, um Entschädigung für die Schulden, mit
+  denen die eingezogenen und an sie zurückgelangten Güter ihres Vaters
+  unterdessen belastet worden waren; der König lehnte es ab.
 archive_title: >-
   Entschädigung der [Micheline] von Miaczynska wegen konfiszierter Güter
+original_title: "Entschädigung der [Micheline] von Miaczynska wegen konfiszierter Güter"
+card_title: "Compensation of Michalina von Miączyńska for confiscated estates"
+card_title_de: "Entschädigung der Michalina von Miaczynska wegen konfiszierter Güter"
+short_title: "Miączyńska's request for compensation"
+short_title_de: "Miaczynskas Entschädigungsgesuch"
+types: [government-files, correspondence]
+languages: [de, fr]
+date_span: 1817-1818
+status: draft              # draft | transcribed | translated | published
+published_tag: ""
+
 era: restitution
 repository: gstapk-berlin
 # Where the source can be seen online (the editor's link, 2026-12-13).
 online:
 - url: https://archive.spk-berlin.de/actaproweb/document/Vz_6da9d0e4-a15b-49cc-9c29-94abaf6e4fc5
   label: Archivdatenbank GStA PK
-# The kind of material: one or two slugs of reference/unit_types.yml, the dominant
-# one first.
-types: [TODO]
-# The languages of the documents, the main one first - reference/languages.yml.
-languages: [TODO]
-card_title: TODO
-card_title_de: TODO
-date_span: TODO
-status: draft              # draft | transcribed | translated | published
 
-# Raw scans live outside the project. crop_scans.py reads from raw_dir and
-# writes single pages into raw_dir/processed/.
+# The scans are the archive's order 74371; the editor files them on J:
+# themselves. intake/holding.py cuts the pages with the editor's folds.
 scans:
   raw_dir: C:/Users/Tersnaus/Downloads/74371_Lacko/I_HA_Rep_74_Nr_4680
   raw_glob: I_HA_Rep_74_Nr_4680_*.jpg
-
-  # Web derivatives are copied into site/assets/scans/ under an ASCII-safe
-  # prefix, because source names carry spaces and umlauts. Later stages parse
-  # this prefix, so it must not change once the unit is published.
   ascii_prefix: I_HA_Rep_74_Nr_4680
 
-# The transcription. Documents are delimited by [DOC N] on its own line.
+# The transcription (intake/assemble.py from intake/reading/).
 corpus: corpus.txt
 
-# What the holding is, in a paragraph: the opening of the translator's and the
-# summariser's prompts. The reader sees the holding's own page instead, written
-# in about.md beside this file, and the "Method" tab is written from
-# `prepared:` below (docs/NEW_UNIT.md).
 description: >-
-  TODO: a paragraph on what this holding is.
-
-# What the "Method" tab says: only what an AI decided that affected
-# the text (reference/prepared.yml, docs/HOUSE_STYLE.md "A holding's own page").
-# Each list holds keys of reference/prepared.yml and, where this holding needs
-# it, a hand-written {en: ..., de: ...}. Fill in when the work is done.
+  A file of the Prussian State Chancellor Prince Hardenberg, 1817 to 1818, on
+  Michalina Miączyńska, born Prusimska. Her father's estates had been
+  confiscated after the rising of 1794 and given away, Trąbczyn, Kolno and
+  Kamionna (written Kaemen) to Prince Hohenlohe; she had them back in 1807.
+  She asked the State Chancellor and the King to be compensated for the
+  160,000 Reichsthaler of debts with which Kolno and Kamionna had been
+  burdened. The file holds her petitions in German and French, the drafts of
+  Hardenberg's answers, the report of the president of the Grand Duchy of
+  Posen, Zerboni di Sposetti, the opposing report of the Justice Minister
+  Kircheisen with an extract on the rising of 1794, and letters of Princess
+  Luise Radziwill, who spoke for her. The King refused the request.
+translation_note: >-
+  A ministry file: reports, petitions, drafts. A draft's date and address
+  stand at the head of its page; the office's marks stand at the foot and are
+  not part of the text. "pp" and "p" stand for formulas left out; "N. Pr. D."
+  is the office's signature formula under a draft. "rtl", "rthl", "Thl." are
+  Reichsthaler. "Ew. Durchlaucht" is the State Chancellor. Writers spell the
+  family name Miączyńska in several ways (Mianczynska, Mieczynska,
+  Miouczynska) and the estate Kaemen (Kremen, Koemen); the English keeps the
+  edition's forms Miączyńska and Kamionna. The French keeps the writers'
+  mistakes; it is translated by its sense.
 prepared:
-  transcription: []
-  translation: []
+  transcription:
+  - c-claude-full
+  translation:
+  - l-claude
+  - l-auto-check
+  - s-claude

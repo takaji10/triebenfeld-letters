@@ -59,7 +59,7 @@ HEAD_OFFICE = {
                      'sub N. 10,463. des Journals', 'vorgelegt worden. Hoogeweg', '23/11[?].', 'Nach Sr: Durchlaucht',
                      'Bestimmung sind die', 'sämmtlichen Verhandlungen', 'in dieser Angelegenheit',
                      'dH GhLegRt[?] Eichhorn[?]', 'H[?] zum gefälligen', 'Gutachten vorzulegen']),
-    '0038_a2': (['Berlin den 31t[?] Januar 1818.', 'An', 'die Gräfin Michalina von Miaczynska',
+    '0038_a2': (['Berlin den 31t Januar 1818.', 'An', 'die Gräfin Michalina von Miaczynska',
                  'geborne von Prusimska', 'in', 'Posen.'],
                 ['No: 10463. & 10164.', 'abgg. 4/2. 18.', 'Acta sind nach dem Abgang', 'dieser Kab. Ordre wieder',
                  'vorzulegen, um auch das', 'Schreiben des Fürsten[?] Radziwil', 'k. H. alsdan̄ zu beantworten']),

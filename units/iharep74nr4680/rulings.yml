@@ -1,41 +1,113 @@
-# Editorial rulings for I. HA Rep. 74, Nr. 4680.
+# Editorial rulings for I. HA Rep. 74, Nr. 4680 (GStA PK).
 #
-# Keyed by the archive's own document number, which is what letter_id stays.
-# Nothing here is derived: each entry is a decision taken against evidence and
-# recorded so a rebuild reproduces it. Start empty and fill in from the review
-# sheets in review/ as you work through them.
+# Fifteen documents (Claude, 2026-12-13, at the editor's word to decide from what was
+# sent with what). The cover (0001_a) is front matter.
 
 places:
-  # Place of writing, where the dateline is absent, illegible or misleading.
-  # A trailing [?] marks a reading that is probable rather than settled.
-  #   "12": Berlin
-  overrides: {}
+  overrides:
+    "1": Berlin
+    "2": Berlin
+    "3": Berlin
+    "4": Nürnberg
+    "5": Berlin
+    "6": Berlin
+    "7": Berlin
+    "8": Pyrmont
+    "10": Posen
+    "11": Posen
+    "12": Posen
+    "13": Berlin
+    "14": Engers
+    "15": Posen
 
 dates:
-  # [year, month, day, precision]; null where that element is unknown.
-  #   "3": [1815, 2, 9, "day"]
-  supplied: {}
-
-  # Taken from the document's own duplicate.
-  twin: {}
-
-  # [year, month, day, precision, basis]; the basis is shown to the reader.
+  # [year, month, day, precision]; read off each document.
+  read:
+    "1": [1817, 7, 10, "day"]
+    "2": [1817, 7, 15, "day"]
+    "3": [1817, 7, 5, "day"]
+    "4": [1817, 8, 28, "day"]
+    "5": [1817, 9, 6, "day"]
+    "6": [1817, 6, 28, "day"]
+    "7": [1817, 6, 18, "day"]
+    "8": [1817, 9, 26, "day"]
+    "9": [1817, 9, 20, "day"]
+    "10": [1817, 10, 31, "day"]
+    "11": [1817, 10, 1, "day"]
+    "12": [1817, 11, 2, "day"]
+    "13": [1818, 1, 31, "day"]
+    "14": [1818, 2, 28, "day"]
+    "15": [1818, 3, 14, "day"]
   inferred: {}
-
-  # Undated and left so.
+  supplied: {}
+  twin: {}
   no_date: []
 
 documents:
-  # Anything that is not an ordinary letter, e.g. "register".
-  doc_type: {}
+  doc_type:
+    "1": draft
+    "2": letter
+    "3": letter
+    "4": draft
+    "5": report
+    "6": report
+    "7": petition
+    "8": draft
+    "9": letter
+    "10": petition
+    "11": petition
+    "12": letter
+    "13": draft
+    "14": draft
+    "15": letter
 
-  # Same document, transcribed twice.
+  language:
+    "3": fr
+    "9": fr
+    "12": fr
   duplicate_of: {}
-
-  # Why a sub-record exists, shown on the document.
   split_note: {}
 
+  relations:
+    "2":
+      - kind: answers
+        target: "1"
+        note: "Kircheisen acknowledges Hardenberg's letter of the 10th."
+    "4":
+      - kind: answers
+        target: "3"
+        note: "Hardenberg tells her that the Justice Minister's opinion is being awaited."
+    "5":
+      - kind: answers
+        target: "1"
+        note: "The opinion Hardenberg asked for."
+    "6":
+      - kind: answers
+        target: "7"
+        note: "The report on her petition of 18 June, sent to the president on 27 June."
+    "8":
+      - kind: answers
+        target: "7"
+        note: "The refusal, with the Justice Minister's opinion, answers her petition of 18 June."
+    "11":
+      - kind: answers
+        target: "8"
+        note: "She writes again on receiving the refusal of the 26th of last month."
+    "13":
+      - kind: answers
+        target: "10"
+        note: "The refusal answers her petition of 31 October."
+    "14":
+      - kind: answers
+        target: "12"
+        note: "Hardenberg answers the Princess's letter of 2 November."
+    "15":
+      - kind: answers
+        target: "14"
+        note: "The Princess acknowledges the refusal."
+
 damage:
-  # Damage is read from the text's own [...] markers. List document numbers
-  # here only for damage the transcription does not mark.
+  letters: []
+
+rough:
   letters: []

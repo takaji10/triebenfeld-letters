@@ -1,0 +1,92 @@
+{
+ "1": {
+  "sender": "Hardenberg",
+  "recipient": "Kircheisen",
+  "basis": "ruling 2026-12-13: draft addressed to the Justice Minister",
+  "confidence": "high"
+ },
+ "2": {
+  "sender": "Kircheisen",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed Kircheisen, addressed to the State Chancellor",
+  "confidence": "high"
+ },
+ "3": {
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed by her; to Monseigneur, whose office journalled it",
+  "confidence": "high"
+ },
+ "4": {
+  "sender": "Hardenberg",
+  "recipient": "Michalina Miączyńska",
+  "basis": "ruling 2026-12-13: draft addressed to her",
+  "confidence": "high"
+ },
+ "5": {
+  "sender": "Kircheisen",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed Kircheisen, addressed to the State Chancellor",
+  "confidence": "high"
+ },
+ "6": {
+  "sender": "Zerboni di Sposetti",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed, addressed to the State Chancellor",
+  "confidence": "high"
+ },
+ "7": {
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: her signed petition",
+  "confidence": "high"
+ },
+ "8": {
+  "sender": "Hardenberg",
+  "recipient": "Michalina Miączyńska und Zerboni di Sposetti",
+  "basis": "ruling 2026-12-13: drafts addressed to both",
+  "confidence": "high"
+ },
+ "9": {
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed by her",
+  "confidence": "high"
+ },
+ "10": {
+  "sender": "Michalina Miączyńska",
+  "recipient": "König Friedrich Wilhelm III",
+  "basis": "ruling 2026-12-13: to the King, signed by her",
+  "confidence": "high"
+ },
+ "11": {
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed by her",
+  "confidence": "high"
+ },
+ "12": {
+  "sender": "Luise Radziwill",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed Louise, with Michalina's letter to her enclosed",
+  "confidence": "high"
+ },
+ "13": {
+  "sender": "Hardenberg",
+  "recipient": "Michalina Miączyńska",
+  "basis": "ruling 2026-12-13: draft addressed to her",
+  "confidence": "high"
+ },
+ "14": {
+  "sender": "Hardenberg",
+  "recipient": "Luise Radziwill",
+  "basis": "ruling 2026-12-13: draft addressed to the Princess",
+  "confidence": "high"
+ },
+ "15": {
+  "sender": "Luise Radziwill",
+  "recipient": "Hardenberg",
+  "basis": "ruling 2026-12-13: signed Luise von Preussen Radziwill",
+  "confidence": "high"
+ }
+}
