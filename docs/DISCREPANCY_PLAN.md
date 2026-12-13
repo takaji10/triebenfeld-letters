@@ -1,0 +1,72 @@
+# Finding where the sources disagree: plan
+
+Asked for by the editor on 2026-12-13, after Michalina's account of her father's death (I. HA Rep. 74,
+Nr. 4680) was set against the other documents: "find more discrepancies like this and note them ... important
+observations that helps set the story straight." **Not started.** The decisions at the end are the editor's.
+
+## What is in scope
+
+About 690 documents in 64 holdings (roughly 420,000 words in the original languages, 490,000 in English), the
+holding descriptions, summaries, person and place pages, era essays, timeline and literature.
+
+A finding is a fact the story turns on, given differently in two places:
+
+1. **One document against another** (a petition against the official's answer to it).
+2. **One person against themselves**, at different times or to different recipients.
+3. **A document against the literature.**
+4. **A document against what the site says** in its own prose. This is a mistake to correct, not a finding
+   to publish.
+
+Not findings: spellings, a clerk's slip with no bearing, rounded figures. Lawsuits disagree by nature, so for
+the court books only differences about facts are taken (dates, deaths, marriages, sums, who held what and
+when), not the two sides' opposing claims of right.
+
+## Method
+
+Reading documents in pairs would be too costly and would miss things. Each document is read once for what it
+claims, and the claims are then compared.
+
+1. **Claim list.** Sonnet readers take one holding at a time and write, for each document, every checkable
+   statement: who says it, about whom or what, the date or figure given, whether it is asserted, reported
+   from someone else or disputed, and the exact words. A script checks that the quoted words are in the text
+   of that document.
+2. **Grouping.** A script sorts the claims by person, estate and kind of fact, using the names the index
+   already knows, so that all statements about one death, sale, debt or journey stand together.
+3. **Comparison.** A reader goes through each group and marks the conflicts, and also every place where one
+   writer says another is wrong ("sie vergisst", "plus d'art que de verite"): these are the richest.
+4. **Check.** Claude opens both documents, and the page images where a figure, date or name decides it, and
+   settles what the difference is: our own transcription or translation error, a slip, different knowledge at
+   the time, or an account that serves the writer. The last is always marked as an inference.
+5. **Already noticed?** Before a finding is called new, the officials' answers, the literature, the holding's
+   description and `NEEDS_CONFIRMATION.md` are read for it. (Kircheisen had made the point about Michalina in
+   1817.)
+
+## Where findings go
+
+- **One register**, `reference/discrepancies.yml`: the question, each version with its document, what speaks
+  for each, and the status (open, settled, not worth noting). Nothing is recorded only in a chat.
+- **For readers**, once approved: a short section in the description of the holding concerned, as in
+  Nr. 4680, and a link between the documents on their own pages.
+- **Questions only the editor can settle** become to-do items.
+
+## Order
+
+1. **Pilot: Prusimski, Michalina and the confiscated estates** (the Berlin files and the two Warsaw ones,
+   about 70 documents). Interested parties, officials who answer them, and a biography to set beside them.
+2. **Hohenlohe and Triebenfeld:** the letters against the ministry files.
+3. **The Prusimski court books:** family, deaths, sums and title to Trąbczyn.
+4. **The Olęder colonies and the nineteenth century:** contracts, tables, Breyer's notebooks, the literature.
+5. **The medieval documents and what remains.**
+6. **The site's own prose** against the claim list: person pages, place pages, era essays, timeline.
+
+After the pilot the editor sees the findings and what they cost in usage, and decides whether and how to go
+on. A rough guess for the whole corpus is several million sub-agent tokens, spread over many sittings; the
+pilot will replace the guess with a figure. No paid model runs: the sub-agents run on the editor's
+subscription. Each holding's claim list is committed when done, so that a usage limit loses nothing.
+
+## For the editor to decide
+
+1. Where readers see findings: in each holding's description with links between documents (proposed), or also
+   on one page listing all of them.
+2. Whether the pilot starts with the Prusimski group (proposed).
+3. How findings are reviewed: in one list at the end of each step (proposed), or one by one.
