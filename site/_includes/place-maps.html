@@ -32,7 +32,7 @@
         <i>{% if a.form %}{{ a.form }}{% else %}&mdash;{% endif %}</i>
         &mdash; {{ a.cited_as }}
       {%- endif -%}
-      {%- if a.note %} <span class="map-appearance-note">({{ a.note }})</span>{% endif -%}
+      {%- if a.note %} <span class="map-appearance-note">({% if page.lang == 'de' and a.note == 'uncertain' %}unsicher{% else %}{{ a.note }}{% endif %})</span>{% endif -%}
       {%- for r in a.refs %}
       <a class="map-ref" href="{{ r.link | relative_url }}">{{ r.quote }}</a>
       {%- endfor %}

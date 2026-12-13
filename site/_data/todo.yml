@@ -84,13 +84,11 @@ groups:
     editor_note: ''
     h: 6186ac45
   - id: t967-labels-2026-12-12-open-points
-    title: Check one doubtful mark and the alignment of two maps
+    title: Rule on the alignment of two maps
     kind: decision
-    text: 'One of the marks you handed over on 12 December lies far from where the rest of its map puts
-      it, which may mean the wrong symbol was clicked or the gazetteer position is off: Szetlewek on the
-      Słupca map of 1957. On the Słupca map and Trójwiorstówki 1880, your MapWarper points alone lay the
-      old map over the modern one more closely than with your marks added. Claude can leave the marks
-      out of the alignment on those two maps; the marks would still be shown.'
+    text: On the Słupca map and Trójwiorstówki 1880, your MapWarper points alone lay the old map over
+      the modern one more closely than with your marks added. Claude can leave the marks out of the alignment
+      on those two maps; the marks would still be shown.
     points: []
     options:
     - Leave the marks out of the alignment on those two maps
@@ -99,7 +97,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 4aa164dc
+    h: 101e4509
 - name: The reading guide to the court books
   items:
   - id: t940-guide-voice-chapters-3-4

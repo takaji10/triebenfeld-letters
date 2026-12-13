@@ -1,11 +1,11 @@
 # The editor's marks on the map slupca1957, from the labelling page, imported from
-# labels_slupca1957_20261212-1755.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# labels_slupca1957_20261213-1117.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: slupca1957
 width: 6132
 height: 8286
-saved: '2026-12-12T16:55:33.305Z'
+saved: '2026-12-13T10:17:46.816Z'
 labels:
 - id: slupca1957-003
   role: place
@@ -633,24 +633,6 @@ labels:
   to: null
   n: null
   skipped: null
-- id: slupca1957-106
-  role: place
-  place: szetlewek
-  new_place: null
-  form: Szetlewek
-  point: [3350, 5788]
-  trace:
-  - [3367, 5814]
-  - [3489, 5812]
-  height: 40
-  shows: village
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
 - id: slupca1957-109
   role: place
   place: lazy-trabczyn
@@ -1204,6 +1186,24 @@ labels:
   trace:
   - [2321, 6298]
   - [2449, 6296]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-200
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [3490, 5722]
+  trace:
+  - [3368, 5815]
+  - [3490, 5811]
   height: 40
   shows: village
   note: null

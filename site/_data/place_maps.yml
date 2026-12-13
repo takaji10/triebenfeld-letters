@@ -5986,8 +5986,8 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
-    label: slupca1957-106
-    crop: /assets/maps/crops/slupca1957/slupca1957-106.jpg
+    label: slupca1957-200
+    crop: /assets/maps/crops/slupca1957/slupca1957-200.jpg
     refs: []
   - map: ams1962
     cited_as: Army Map Service 1962
@@ -6031,7 +6031,7 @@ szetlewek:
     label: messtischblatt1940-033
   - map: slupca1957
     cited_as: Słupca 1957
-    label: slupca1957-106
+    label: slupca1957-200
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-081
@@ -7083,7 +7083,7 @@ wrabczynkowskie-holendry:
     year: 1770
     in_project: true
     form: Holl.
-    note: null
+    note: uncertain
     label: vonpfau1770-051
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-051.jpg
     refs: []

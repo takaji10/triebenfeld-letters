@@ -51,12 +51,9 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       ground lay. The labelling page already offers the ten cemeteries by name in its
       Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
 
-- [ ] **Check one doubtful mark and the alignment of two maps** (`t967-labels-2026-12-12-open-points`, decision). One of the marks you handed over on 12 December lies far from where the rest of its map
-      puts it, which may mean the wrong symbol was clicked or the gazetteer position is
-      off: Szetlewek on the Słupca map of 1957. On the Słupca map and Trójwiorstówki
-      1880, your MapWarper points alone lay the old map over the modern one more closely
-      than with your marks added. Claude can leave the marks out of the alignment on
-      those two maps; the marks would still be shown.
+- [ ] **Rule on the alignment of two maps** (`t967-labels-2026-12-12-open-points`, decision). On the Słupca map and Trójwiorstówki 1880, your MapWarper points alone lay the old map
+      over the modern one more closely than with your marks added. Claude can leave the
+      marks out of the alignment on those two maps; the marks would still be shown.
       Options: Leave the marks out of the alignment on those two maps / Keep the alignment as it is
 
 ## The reading guide to the court books

@@ -14771,7 +14771,7 @@ slupca1957:
   view_rotation: 0
   width: 6132
   height: 8286
-  rms_m: 309.05
+  rms_m: 228.04
   n_labels: 66
   n_places: 66
   labels:
@@ -14789,8 +14789,8 @@ slupca1957:
     - 2681
     - 5088
     crop: /assets/maps/crops/slupca1957/slupca1957-003.jpg
-    lat: 52.168502
-    lon: 17.897309
+    lat: 52.168403
+    lon: 17.896953
     refs: []
     sort_name: Zagórów
     letter: null
@@ -14812,8 +14812,8 @@ slupca1957:
     - 2351
     - 5050
     crop: /assets/maps/crops/slupca1957/slupca1957-006.jpg
-    lat: 52.171654
-    lon: 17.856059
+    lat: 52.171629
+    lon: 17.855935
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -14835,8 +14835,8 @@ slupca1957:
     - 2091
     - 4943
     crop: /assets/maps/crops/slupca1957/slupca1957-009.jpg
-    lat: 52.180006
-    lon: 17.823533
+    lat: 52.180046
+    lon: 17.823618
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -14858,8 +14858,8 @@ slupca1957:
     - 2028
     - 5024
     crop: /assets/maps/crops/slupca1957/slupca1957-012.jpg
-    lat: 52.173887
-    lon: 17.815688
+    lat: 52.173933
+    lon: 17.815788
     refs: []
     sort_name: Wrąbczynek-Dwór
     letter: null
@@ -14881,8 +14881,8 @@ slupca1957:
     - 1840
     - 4942
     crop: /assets/maps/crops/slupca1957/slupca1957-015.jpg
-    lat: 52.180278
-    lon: 17.792168
+    lat: 52.180372
+    lon: 17.79242
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -14904,8 +14904,8 @@ slupca1957:
     - 2222
     - 5006
     crop: /assets/maps/crops/slupca1957/slupca1957-018.jpg
-    lat: 52.175106
-    lon: 17.839924
+    lat: 52.175112
+    lon: 17.839901
     refs: []
     sort_name: Wrąbczyn Górski
     letter: null
@@ -14927,8 +14927,8 @@ slupca1957:
     - 1876
     - 5172
     crop: /assets/maps/crops/slupca1957/slupca1957-021.jpg
-    lat: 52.162735
-    lon: 17.796745
+    lat: 52.162801
+    lon: 17.796895
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -14950,8 +14950,8 @@ slupca1957:
     - 2241
     - 5068
     crop: /assets/maps/crops/slupca1957/slupca1957-024.jpg
-    lat: 52.17037
-    lon: 17.84232
+    lat: 52.170367
+    lon: 17.842263
     refs: []
     sort_name: Rogal
     letter: null
@@ -14973,8 +14973,8 @@ slupca1957:
     - 2522
     - 5226
     crop: /assets/maps/crops/slupca1957/slupca1957-027.jpg
-    lat: 52.158118
-    lon: 17.877487
+    lat: 52.15804
+    lon: 17.87719
     refs: []
     sort_name: Jeziorko
     letter: null
@@ -14996,8 +14996,8 @@ slupca1957:
     - 2419
     - 5207
     crop: /assets/maps/crops/slupca1957/slupca1957-029.jpg
-    lat: 52.159645
-    lon: 17.86461
+    lat: 52.159592
+    lon: 17.864388
     refs: []
     sort_name: Kościołków
     letter: null
@@ -15019,8 +15019,8 @@ slupca1957:
     - 2349
     - 5425
     crop: /assets/maps/crops/slupca1957/slupca1957-032.jpg
-    lat: 52.143099
-    lon: 17.855937
+    lat: 52.14304
+    lon: 17.855687
     refs: []
     sort_name: Imielno
     letter: null
@@ -15042,8 +15042,8 @@ slupca1957:
     - 2317
     - 5312
     crop: /assets/maps/crops/slupca1957/slupca1957-035.jpg
-    lat: 52.151729
-    lon: 17.8519
+    lat: 52.151688
+    lon: 17.85171
     refs: []
     sort_name: Imielanka
     letter: null
@@ -15065,8 +15065,8 @@ slupca1957:
     - 2512
     - 5289
     crop: /assets/maps/crops/slupca1957/slupca1957-038.jpg
-    lat: 52.153328
-    lon: 17.876259
+    lat: 52.153247
+    lon: 17.875947
     refs: []
     sort_name: Kirchol
     letter: null
@@ -15088,8 +15088,8 @@ slupca1957:
     - 2112
     - 5493
     crop: /assets/maps/crops/slupca1957/slupca1957-041.jpg
-    lat: 52.138106
-    lon: 17.826345
+    lat: 52.138092
+    lon: 17.826229
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -15111,8 +15111,8 @@ slupca1957:
     - 1802
     - 5479
     crop: /assets/maps/crops/slupca1957/slupca1957-044.jpg
-    lat: 52.139415
-    lon: 17.787603
+    lat: 52.139468
+    lon: 17.787697
     refs: []
     sort_name: Myszakówek
     letter: null
@@ -15134,8 +15134,8 @@ slupca1957:
     - 1915
     - 5470
     crop: /assets/maps/crops/slupca1957/slupca1957-047.jpg
-    lat: 52.140012
-    lon: 17.80172
+    lat: 52.140042
+    lon: 17.801743
     refs: []
     sort_name: Myszaków
     letter: null
@@ -15157,8 +15157,8 @@ slupca1957:
     - 1657
     - 5418
     crop: /assets/maps/crops/slupca1957/slupca1957-050.jpg
-    lat: 52.144174
-    lon: 17.769463
+    lat: 52.144263
+    lon: 17.769674
     refs: []
     sort_name: Glinianki
     letter: null
@@ -15180,8 +15180,8 @@ slupca1957:
     - 1773
     - 5682
     crop: /assets/maps/crops/slupca1957/slupca1957-053.jpg
-    lat: 52.123979
-    lon: 17.784048
+    lat: 52.12402
+    lon: 17.784093
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -15203,8 +15203,8 @@ slupca1957:
     - 1739
     - 5758
     crop: /assets/maps/crops/slupca1957/slupca1957-055.jpg
-    lat: 52.118218
-    lon: 17.779825
+    lat: 52.118259
+    lon: 17.779867
     refs: []
     sort_name: Koszelewska Łąka
     letter: null
@@ -15226,8 +15226,8 @@ slupca1957:
     - 1948
     - 5933
     crop: /assets/maps/crops/slupca1957/slupca1957-058.jpg
-    lat: 52.104728
-    lon: 17.806002
+    lat: 52.104709
+    lon: 17.805845
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -15249,8 +15249,8 @@ slupca1957:
     - 2059
     - 5840
     crop: /assets/maps/crops/slupca1957/slupca1957-061.jpg
-    lat: 52.111723
-    lon: 17.81984
+    lat: 52.111689
+    lon: 17.819642
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -15272,8 +15272,8 @@ slupca1957:
     - 2015
     - 5741
     crop: /assets/maps/crops/slupca1957/slupca1957-064.jpg
-    lat: 52.119297
-    lon: 17.814308
+    lat: 52.119281
+    lon: 17.814173
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -15295,8 +15295,8 @@ slupca1957:
     - 2250
     - 5936
     crop: /assets/maps/crops/slupca1957/slupca1957-067.jpg
-    lat: 52.104263
-    lon: 17.843741
+    lat: 52.104179
+    lon: 17.843383
     refs: []
     sort_name: Grądzeń-Las
     letter: null
@@ -15318,8 +15318,8 @@ slupca1957:
     - 2326
     - 5745
     crop: /assets/maps/crops/slupca1957/slupca1957-070.jpg
-    lat: 52.118749
-    lon: 17.853172
+    lat: 52.118666
+    lon: 17.852829
     refs: []
     sort_name: Łomów
     letter: null
@@ -15341,8 +15341,8 @@ slupca1957:
     - 2465
     - 5861
     crop: /assets/maps/crops/slupca1957/slupca1957-073.jpg
-    lat: 52.109807
-    lon: 17.870581
+    lat: 52.109683
+    lon: 17.870106
     refs: []
     sort_name: Stawisko
     letter: null
@@ -15364,8 +15364,8 @@ slupca1957:
     - 2419
     - 5595
     crop: /assets/maps/crops/slupca1957/slupca1957-076.jpg
-    lat: 52.130099
-    lon: 17.864742
+    lat: 52.13001
+    lon: 17.864388
     refs: []
     sort_name: Bukowe
     letter: null
@@ -15387,8 +15387,8 @@ slupca1957:
     - 2227
     - 5592
     crop: /assets/maps/crops/slupca1957/slupca1957-079.jpg
-    lat: 52.130477
-    lon: 17.840749
+    lat: 52.13043
+    lon: 17.840523
     refs: []
     sort_name: Łukom
     letter: null
@@ -15410,8 +15410,8 @@ slupca1957:
     - 2567
     - 6150
     crop: /assets/maps/crops/slupca1957/slupca1957-082.jpg
-    lat: 52.087719
-    lon: 17.883426
+    lat: 52.087548
+    lon: 17.882785
     refs: []
     sort_name: Trąbczyn B
     letter: null
@@ -15433,8 +15433,8 @@ slupca1957:
     - 2867
     - 5987
     crop: /assets/maps/crops/slupca1957/slupca1957-088.jpg
-    lat: 52.099897
-    lon: 17.920858
+    lat: 52.099676
+    lon: 17.920073
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -15456,8 +15456,8 @@ slupca1957:
     - 3229
     - 6176
     crop: /assets/maps/crops/slupca1957/slupca1957-091.jpg
-    lat: 52.085221
-    lon: 17.966158
+    lat: 52.084906
+    lon: 17.965069
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -15479,8 +15479,8 @@ slupca1957:
     - 3373
     - 6058
     crop: /assets/maps/crops/slupca1957/slupca1957-094.jpg
-    lat: 52.094095
-    lon: 17.984112
+    lat: 52.093759
+    lon: 17.982967
     refs: []
     sort_name: Maradz
     letter: null
@@ -15502,8 +15502,8 @@ slupca1957:
     - 2993
     - 5934
     crop: /assets/maps/crops/slupca1957/slupca1957-097.jpg
-    lat: 52.103835
-    lon: 17.936585
+    lat: 52.103592
+    lon: 17.935735
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -15525,8 +15525,8 @@ slupca1957:
     - 3060
     - 5756
     crop: /assets/maps/crops/slupca1957/slupca1957-100.jpg
-    lat: 52.117337
-    lon: 17.944897
+    lat: 52.117096
+    lon: 17.944062
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -15548,33 +15548,10 @@ slupca1957:
     - 3273
     - 5826
     crop: /assets/maps/crops/slupca1957/slupca1957-103.jpg
-    lat: 52.11184
-    lon: 17.971537
+    lat: 52.111547
+    lon: 17.970537
     refs: []
     sort_name: Stanisławów
-    letter: null
-    from: null
-    to: null
-    n: null
-    skipped: false
-  - id: slupca1957-106
-    role: place
-    place: szetlewek
-    place_name: Szetlewek
-    name: null
-    form: Szetlewek
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
-    note: null
-    point:
-    - 3350
-    - 5788
-    crop: /assets/maps/crops/slupca1957/slupca1957-106.jpg
-    lat: 52.114673
-    lon: 17.981146
-    refs: []
-    sort_name: Szetlewek
     letter: null
     from: null
     to: null
@@ -15594,8 +15571,8 @@ slupca1957:
     - 3084
     - 5647
     crop: /assets/maps/crops/slupca1957/slupca1957-109.jpg
-    lat: 52.125619
-    lon: 17.947859
+    lat: 52.125383
+    lon: 17.947045
     refs: []
     sort_name: Łazy
     letter: null
@@ -15617,8 +15594,8 @@ slupca1957:
     - 2811
     - 5819
     crop: /assets/maps/crops/slupca1957/slupca1957-112.jpg
-    lat: 52.112734
-    lon: 17.913803
+    lat: 52.112541
+    lon: 17.913112
     refs: []
     sort_name: Grabina
     letter: null
@@ -15640,8 +15617,8 @@ slupca1957:
     - 2942
     - 5646
     crop: /assets/maps/crops/slupca1957/slupca1957-115.jpg
-    lat: 52.125806
-    lon: 17.930114
+    lat: 52.1256
+    lon: 17.929395
     refs: []
     sort_name: Osiny
     letter: null
@@ -15663,8 +15640,8 @@ slupca1957:
     - 3487
     - 5564
     crop: /assets/maps/crops/slupca1957/slupca1957-118.jpg
-    lat: 52.131624
-    lon: 17.998189
+    lat: 52.131309
+    lon: 17.997136
     refs: []
     sort_name: Szetlew
     letter: null
@@ -15686,8 +15663,8 @@ slupca1957:
     - 2626
     - 5712
     crop: /assets/maps/crops/slupca1957/slupca1957-121.jpg
-    lat: 52.121027
-    lon: 17.890649
+    lat: 52.120883
+    lon: 17.890118
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -15709,8 +15686,8 @@ slupca1957:
     - 3192
     - 5628
     crop: /assets/maps/crops/slupca1957/slupca1957-124.jpg
-    lat: 52.126981
-    lon: 17.961348
+    lat: 52.126724
+    lon: 17.960469
     refs: []
     sort_name: Porąbki
     letter: null
@@ -15732,8 +15709,8 @@ slupca1957:
     - 3253
     - 5579
     crop: /assets/maps/crops/slupca1957/slupca1957-127.jpg
-    lat: 52.130665
-    lon: 17.968954
+    lat: 52.130399
+    lon: 17.968051
     refs: []
     sort_name: Mariantów
     letter: null
@@ -15755,8 +15732,8 @@ slupca1957:
     - 2959
     - 5577
     crop: /assets/maps/crops/slupca1957/slupca1957-130.jpg
-    lat: 52.131047
-    lon: 17.932215
+    lat: 52.130844
+    lon: 17.931508
     refs: []
     sort_name: Wincentowo
     letter: null
@@ -15778,8 +15755,8 @@ slupca1957:
     - 3045
     - 5559
     crop: /assets/maps/crops/slupca1957/slupca1957-133.jpg
-    lat: 52.13235
-    lon: 17.942955
+    lat: 52.132131
+    lon: 17.942197
     refs: []
     sort_name: Przybysław
     letter: null
@@ -15801,8 +15778,8 @@ slupca1957:
     - 2964
     - 5415
     crop: /assets/maps/crops/slupca1957/slupca1957-136.jpg
-    lat: 52.14338
-    lon: 17.932784
+    lat: 52.14319
+    lon: 17.932129
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -15824,8 +15801,8 @@ slupca1957:
     - 2708
     - 5550
     crop: /assets/maps/crops/slupca1957/slupca1957-139.jpg
-    lat: 52.133299
-    lon: 17.900841
+    lat: 52.133153
+    lon: 17.90031
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -15847,8 +15824,8 @@ slupca1957:
     - 2823
     - 5741
     crop: /assets/maps/crops/slupca1957/slupca1957-142.jpg
-    lat: 52.118665
-    lon: 17.915276
+    lat: 52.118476
+    lon: 17.914604
     refs: []
     sort_name: Trąbczyn D
     letter: null
@@ -15870,8 +15847,8 @@ slupca1957:
     - 2512
     - 5490
     crop: /assets/maps/crops/slupca1957/slupca1957-145.jpg
-    lat: 52.138022
-    lon: 17.876328
+    lat: 52.137922
+    lon: 17.875948
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -15893,8 +15870,8 @@ slupca1957:
     - 2635
     - 5433
     crop: /assets/maps/crops/slupca1957/slupca1957-148.jpg
-    lat: 52.142266
-    lon: 17.891679
+    lat: 52.142146
+    lon: 17.891236
     refs: []
     sort_name: Drzewce
     letter: null
@@ -15916,8 +15893,8 @@ slupca1957:
     - 3183
     - 5430
     crop: /assets/maps/crops/slupca1957/slupca1957-151.jpg
-    lat: 52.142066
-    lon: 17.960156
+    lat: 52.141829
+    lon: 17.95935
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -15939,8 +15916,8 @@ slupca1957:
     - 3448
     - 5518
     crop: /assets/maps/crops/slupca1957/slupca1957-154.jpg
-    lat: 52.135157
-    lon: 17.9933
+    lat: 52.134855
+    lon: 17.992289
     refs: []
     sort_name: Podbiel
     letter: null
@@ -15962,8 +15939,8 @@ slupca1957:
     - 3732
     - 5303
     crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
-    lat: 52.151308
-    lon: 18.028715
+    lat: 52.150964
+    lon: 18.027589
     refs: []
     sort_name: Świątniki
     letter: null
@@ -15985,8 +15962,8 @@ slupca1957:
     - 3409
     - 5116
     crop: /assets/maps/crops/slupca1957/slupca1957-160.jpg
-    lat: 52.165801
-    lon: 17.988289
+    lat: 52.165544
+    lon: 17.987441
     refs: []
     sort_name: Kopojno
     letter: null
@@ -16008,8 +15985,8 @@ slupca1957:
     - 3159
     - 5136
     crop: /assets/maps/crops/slupca1957/slupca1957-163.jpg
-    lat: 52.164473
-    lon: 17.957056
+    lat: 52.164268
+    lon: 17.956367
     refs: []
     sort_name: Skokum
     letter: null
@@ -16031,8 +16008,8 @@ slupca1957:
     - 3262
     - 5085
     crop: /assets/maps/crops/slupca1957/slupca1957-166.jpg
-    lat: 52.168276
-    lon: 17.96991
+    lat: 52.168053
+    lon: 17.969169
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -16054,8 +16031,8 @@ slupca1957:
     - 2927
     - 5127
     crop: /assets/maps/crops/slupca1957/slupca1957-169.jpg
-    lat: 52.16534
-    lon: 17.928062
+    lat: 52.165185
+    lon: 17.92753
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -16077,8 +16054,8 @@ slupca1957:
     - 2739
     - 4932
     crop: /assets/maps/crops/slupca1957/slupca1957-172.jpg
-    lat: 52.180337
-    lon: 17.904503
+    lat: 52.180239
+    lon: 17.904162
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -16100,8 +16077,8 @@ slupca1957:
     - 2773
     - 4808
     crop: /assets/maps/crops/slupca1957/slupca1957-175.jpg
-    lat: 52.189753
-    lon: 17.90871
+    lat: 52.18966
+    lon: 17.908388
     refs: []
     sort_name: Rydlowa Góra
     letter: null
@@ -16123,8 +16100,8 @@ slupca1957:
     - 2579
     - 4819
     crop: /assets/maps/crops/slupca1957/slupca1957-178.jpg
-    lat: 52.189067
-    lon: 17.884471
+    lat: 52.189014
+    lon: 17.884275
     refs: []
     sort_name: Lipowa Górka
     letter: null
@@ -16146,8 +16123,8 @@ slupca1957:
     - 3163
     - 5012
     crop: /assets/maps/crops/slupca1957/slupca1957-181.jpg
-    lat: 52.173913
-    lon: 17.957514
+    lat: 52.173718
+    lon: 17.956864
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -16169,8 +16146,8 @@ slupca1957:
     - 3165
     - 4948
     crop: /assets/maps/crops/slupca1957/slupca1957-184.jpg
-    lat: 52.178785
-    lon: 17.957742
+    lat: 52.178595
+    lon: 17.957112
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -16192,8 +16169,8 @@ slupca1957:
     - 3517
     - 5154
     crop: /assets/maps/crops/slupca1957/slupca1957-187.jpg
-    lat: 52.162822
-    lon: 18.001798
+    lat: 52.162539
+    lon: 18.000865
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -16215,8 +16192,8 @@ slupca1957:
     - 3546
     - 4937
     crop: /assets/maps/crops/slupca1957/slupca1957-190.jpg
-    lat: 52.179325
-    lon: 18.005348
+    lat: 52.179054
+    lon: 18.004469
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -16238,8 +16215,8 @@ slupca1957:
     - 990
     - 5110
     crop: /assets/maps/crops/slupca1957/slupca1957-193.jpg
-    lat: 52.16815
-    lon: 17.686009
+    lat: 52.16841
+    lon: 17.686768
     refs: []
     sort_name: Pyzdry
     letter: null
@@ -16261,8 +16238,8 @@ slupca1957:
     - 1826
     - 5303
     crop: /assets/maps/crops/slupca1957/slupca1957-196.jpg
-    lat: 52.152799
-    lon: 17.790541
+    lat: 52.152863
+    lon: 17.79068
     refs: []
     sort_name: Adamierz
     letter: null
@@ -16284,10 +16261,33 @@ slupca1957:
     - 2445
     - 6305
     crop: /assets/maps/crops/slupca1957/slupca1957-198.jpg
-    lat: 52.076011
-    lon: 17.868234
+    lat: 52.075852
+    lon: 17.867621
     refs: []
     sort_name: Studzianka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: slupca1957-200
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: Szetlewek
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    note: null
+    point:
+    - 3490
+    - 5722
+    crop: /assets/maps/crops/slupca1957/slupca1957-200.jpg
+    lat: 52.11926
+    lon: 17.997509
+    refs: []
+    sort_name: Szetlewek
     letter: null
     from: null
     to: null

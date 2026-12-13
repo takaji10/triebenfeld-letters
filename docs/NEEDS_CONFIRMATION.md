@@ -2594,10 +2594,10 @@ Thirteen saved files, imported 2026-12-13. Open:
   most maps, 7 km or more from Huta Łukomska); Pełzucki's Выпалѣнки = the
   Wypalanki district of Wielki-Bór Obręb (the editor's ruling for Kozłowski).
   The Łukom plan's *Tres mansi* is writing about land, so no entry.
-- **Flagged points** (Michalinów on the roads map SETTLED 2026-12-13: a
-  distributed settlement, now `dispersed: true` like Łazińskie Olędry):
-  Szetlewek on the Słupca map of
-  1957 (1.3 km).
+- **Flagged points, all SETTLED 2026-12-13**: Michalinów and Tarszewo are
+  distributed settlements (`dispersed: true`); Szetlewek on the Słupca map was
+  marked again by the editor. The *Holl.* of von Pfau 1770 is Wrąbczynkowskie
+  Holendry, uncertain (the editor: probably this one).
 - **The fit where MapWarper points exist**: the marks pull the alignment away
   from them on the Słupca map of 1957 (38 m to 95 m at those points) and on
   Trójwiorstówki 1880 (188 m to 290 m).
