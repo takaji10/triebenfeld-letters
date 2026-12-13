@@ -145,7 +145,7 @@ dluga-gorka:
   span: ''
   letters: []
 trabczyn:
-  docs: 260
+  docs: 261
   span: 1240–1936
   letters:
   - id: '2'
@@ -1333,6 +1333,11 @@ trabczyn:
     url: /documents/iiihamdaiiinr12765/21/
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 3
   - id: '1'
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
@@ -1867,7 +1872,7 @@ jeziorko:
   span: ''
   letters: []
 kalisz:
-  docs: 158
+  docs: 159
   span: 1280–1897
   letters:
   - id: '6'
@@ -2584,6 +2589,11 @@ kalisz:
     uid: iiihamdaiiinr12765-18
     url: /documents/iiihamdaiiinr12765/18/
     unit_label: III. HA MdA, III Nr. 12765
+    n: 1
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
     n: 1
   - id: '1'
     uid: iiihamdaiiinr12366-1
@@ -6221,7 +6231,7 @@ batkowo:
     unit_label: HZAN Oe 1 U 199
     n: 2
 berlin:
-  docs: 238
+  docs: 248
   span: 1794–1936
   letters:
   - id: '13'
@@ -7374,6 +7384,56 @@ berlin:
     url: /documents/iiihamdaiiinr12765/21/
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 3
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '3'
+    uid: iharep74nr4680-3
+    url: /documents/iharep74nr4680/3/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '1'
+    uid: iharep74nr4680-1
+    url: /documents/iharep74nr4680/1/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '2'
+    uid: iharep74nr4680-2
+    url: /documents/iharep74nr4680/2/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '4'
+    uid: iharep74nr4680-4
+    url: /documents/iharep74nr4680/4/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '9'
+    uid: iharep74nr4680-9
+    url: /documents/iharep74nr4680/9/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '13'
+    uid: iharep74nr4680-13
+    url: /documents/iharep74nr4680/13/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '15'
+    uid: iharep74nr4680-15
+    url: /documents/iharep74nr4680/15/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
   - id: '1'
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
@@ -7795,8 +7855,8 @@ brieg:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 brzesc:
-  docs: 5
-  span: 1280–1809
+  docs: 6
+  span: 1280–1817
   letters:
   - id: '6'
     uid: kdw-6
@@ -7823,6 +7883,11 @@ brzesc:
     url: /documents/oe1bu9454/56/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 3
 brzesc-kujawski:
   docs: 2
   span: 1776–1782
@@ -8063,7 +8128,7 @@ dormowo:
     unit_label: Oe 1 Bü 14525
     n: 1
 dresden:
-  docs: 32
+  docs: 33
   span: 1796–1827
   letters:
   - id: '5'
@@ -8216,6 +8281,11 @@ dresden:
     url: /documents/iiihamdaiiinr12765/15/
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 3
   - id: '5'
     uid: iiihamdaiiinr12366-5
     url: /documents/iiihamdaiiinr12366/5/
@@ -8812,8 +8882,8 @@ ingelfingen:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 italien:
-  docs: 12
-  span: 1803–1815
+  docs: 15
+  span: 1803–1817
   letters:
   - id: '5'
     uid: ihagrrep7cnr3132-5
@@ -8875,6 +8945,21 @@ italien:
     url: /documents/oe1bu9454/288/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
 jaryszki:
   docs: 1
   span: '1784'
@@ -8894,7 +8979,7 @@ jena:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kamionno:
-  docs: 58
+  docs: 63
   span: 1784–1820
   letters:
   - id: '1'
@@ -9177,6 +9262,31 @@ kamionno:
     url: /documents/iiihamdaiiinr12765/21/
     unit_label: III. HA MdA, III Nr. 12765
     n: 1
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 4
+  - id: '11'
+    uid: iharep74nr4680-11
+    url: /documents/iharep74nr4680/11/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '10'
+    uid: iharep74nr4680-10
+    url: /documents/iharep74nr4680/10/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '13'
+    uid: iharep74nr4680-13
+    url: /documents/iharep74nr4680/13/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '14'
+    uid: iharep74nr4680-14
+    url: /documents/iharep74nr4680/14/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
   - id: '1'
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
@@ -9347,7 +9457,7 @@ coblenz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kolno:
-  docs: 68
+  docs: 75
   span: 1767–1819
   letters:
   - id: '1'
@@ -9684,6 +9794,41 @@ kolno:
     uid: oe1bu9454-299
     url: /documents/oe1bu9454/299/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 6
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '11'
+    uid: iharep74nr4680-11
+    url: /documents/iharep74nr4680/11/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '10'
+    uid: iharep74nr4680-10
+    url: /documents/iharep74nr4680/10/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '13'
+    uid: iharep74nr4680-13
+    url: /documents/iharep74nr4680/13/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '14'
+    uid: iharep74nr4680-14
+    url: /documents/iharep74nr4680/14/
+    unit_label: I. HA Rep. 74, Nr. 4680
     n: 1
   - id: '1'
     uid: iiihamdaiiinr12366-1
@@ -11441,7 +11586,7 @@ paris:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 pawlow:
-  docs: 11
+  docs: 14
   span: 1243–1827
   letters:
   - id: '3'
@@ -11489,6 +11634,21 @@ pawlow:
     url: /documents/agad11740273/2/
     unit_label: AGAD 1/174/0/2/73
     n: 1
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 4
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 4
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
   - id: '1'
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
@@ -11669,7 +11829,7 @@ potsdam:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 posen:
-  docs: 88
+  docs: 100
   span: 1362–1936
   letters:
   - id: '4'
@@ -12087,6 +12247,66 @@ posen:
     url: /documents/oe1bu9454/301/
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '1'
+    uid: iharep74nr4680-1
+    url: /documents/iharep74nr4680/1/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '2'
+    uid: iharep74nr4680-2
+    url: /documents/iharep74nr4680/2/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '4'
+    uid: iharep74nr4680-4
+    url: /documents/iharep74nr4680/4/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '8'
+    uid: iharep74nr4680-8
+    url: /documents/iharep74nr4680/8/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '11'
+    uid: iharep74nr4680-11
+    url: /documents/iharep74nr4680/11/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '10'
+    uid: iharep74nr4680-10
+    url: /documents/iharep74nr4680/10/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '12'
+    uid: iharep74nr4680-12
+    url: /documents/iharep74nr4680/12/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '13'
+    uid: iharep74nr4680-13
+    url: /documents/iharep74nr4680/13/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '14'
+    uid: iharep74nr4680-14
+    url: /documents/iharep74nr4680/14/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '15'
+    uid: iharep74nr4680-15
+    url: /documents/iharep74nr4680/15/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
   - id: '1'
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
@@ -12532,7 +12752,7 @@ ruschinowitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 russland:
-  docs: 34
+  docs: 35
   span: 1798–1936
   letters:
   - id: '84'
@@ -12684,6 +12904,11 @@ russland:
     uid: iiihamdaiiinr12765-19
     url: /documents/iiihamdaiiinr12765/19/
     unit_label: III. HA MdA, III Nr. 12765
+    n: 1
+  - id: '11'
+    uid: iharep74nr4680-11
+    url: /documents/iharep74nr4680/11/
+    unit_label: I. HA Rep. 74, Nr. 4680
     n: 1
   - id: '23'
     uid: iiihamdaiiinr12765-23
@@ -13379,8 +13604,8 @@ schlawenschitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
 smilowice:
-  docs: 6
-  span: 1796–1803
+  docs: 8
+  span: 1796–1817
   letters:
   - id: '1'
     uid: ihagrrep7cnr1413-1
@@ -13412,6 +13637,16 @@ smilowice:
     url: /documents/ihagrrep7cnr3132/5/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3132
     n: 3
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 12
 sommerfeld:
   docs: 6
   span: 1805–1816
@@ -13682,7 +13917,7 @@ strelitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 suedpreussen:
-  docs: 43
+  docs: 47
   span: 1794–1819
   letters:
   - id: '13'
@@ -13894,6 +14129,26 @@ suedpreussen:
     uid: oe1bu9454-265b
     url: /documents/oe1bu9454/265b/
     unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '10'
+    uid: iharep74nr4680-10
+    url: /documents/iharep74nr4680/10/
+    unit_label: I. HA Rep. 74, Nr. 4680
     n: 1
   - id: '1'
     uid: iiihamdaiiinr12366-1
@@ -14451,8 +14706,8 @@ toplitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 torun:
-  docs: 13
-  span: 1796–1815
+  docs: 16
+  span: 1796–1817
   letters:
   - id: '1'
     uid: ihagrrep7cnr1413-1
@@ -14519,6 +14774,21 @@ torun:
     url: /documents/oe1bu9454/271/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
 toulon:
   docs: 2
   span: 1804–1815
@@ -14571,7 +14841,7 @@ ungarn:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 venedig:
-  docs: 5
+  docs: 8
   span: 1796–1819
   letters:
   - id: '2'
@@ -14594,6 +14864,21 @@ venedig:
     url: /documents/ihagrrep7cnr1413/13/
     unit_label: I. HA GR, Rep. 7 C, Nr. 1413
     n: 1
+  - id: '7'
+    uid: iharep74nr4680-7
+    url: /documents/iharep74nr4680/7/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 4
+  - id: '6'
+    uid: iharep74nr4680-6
+    url: /documents/iharep74nr4680/6/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 1
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 2
   - id: '1'
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
@@ -15649,8 +15934,8 @@ witow:
     unit_label: Oe 1 Bü 14526
     n: 1
 wloclawek:
-  docs: 3
-  span: 1797–1803
+  docs: 4
+  span: 1797–1817
   letters:
   - id: '1'
     uid: ihagrrep7cnr3067-1
@@ -15667,6 +15952,11 @@ wloclawek:
     url: /documents/ihagrrep7cnr3132/5/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3132
     n: 1
+  - id: '5'
+    uid: iharep74nr4680-5
+    url: /documents/iharep74nr4680/5/
+    unit_label: I. HA Rep. 74, Nr. 4680
+    n: 3
 wolica:
   docs: 7
   span: 1797–1804

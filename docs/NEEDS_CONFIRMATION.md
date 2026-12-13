@@ -2614,3 +2614,8 @@ Thirteen saved files, imported 2026-12-13. Open:
 - **Struck passages** of the drafts of 26 September 1817 and 28 February 1818 are not transcribed; the editor was
   asked whether they want them.
 - **Connection** `prusimski-wife-italy`: document 7 added as Claude's proposal.
+- **Her petition to the Chancellor** (document 11) is dated "1ten October" on the page, but mentions her petition to
+  the King of 31 October and was received 12 November: probably the writer's slip for 1 November.
+- **Prusimski's death**: Kircheisen says Dresden, October 1803; Michalina (document 7) says Italy, the year after her
+  mother. Kept as each document has it.
+

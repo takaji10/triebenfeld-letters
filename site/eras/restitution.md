@@ -27,7 +27,7 @@ wanted to be paid. Her answer, and her family's for thirty years, was that the c
 and the grant had lasted only as long as the Prussian rule that made them, so the debts of
 the Prince fell with his title when the estates were returned.
 
-She turned first to Prussia itself. In June 1817 she asked the State Chancellor, Prince Hardenberg, to compensate her for the debts on the estates she had back ([her petition]({{ '/documents/iharep74nr4680/7/' | relative_url }})); in January 1818 he answered that the King could not grant it ([the answer]({{ '/documents/iharep74nr4680/13/' | relative_url }})). In January 1819 the Russian envoy in Berlin, speaking
+She turned first to Prussia itself. In June 1817 she asked the State Chancellor, Prince Hardenberg, to compensate her for the debts on the estates she had back ([her petition]({{ '/documents/iharep74nr4680/7/' | relative_url }})); in January 1818 the King answered that he could not grant it ([the answer]({{ '/documents/iharep74nr4680/13/' | relative_url }})). In January 1819 the Russian envoy in Berlin, speaking
 for her as a subject of the Kingdom of Poland, which the Tsar ruled, asked that Prussia,
 which had confiscated the estates and given them away, pay the mortgages off; the Prussian
 foreign ministry refused in May

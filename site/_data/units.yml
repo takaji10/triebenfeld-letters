@@ -1299,6 +1299,31 @@
   last: "1805-03-13"
   span: "1805"
   thumb: "/assets/thumbs/holding-iharep162nr295.jpg"
+- slug: "iharep74nr4680"
+  ref: "I. HA Rep. 74, Nr. 4680"
+  archive: "Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)"
+  title: "The State Chancellor's file of 1817 and 1818 on the request of Michalina Miączyńska, born Prusimska, to be compensated for the debts with which her father's confiscated estates, returned to her, had been burdened while others held them; the King refused it."
+  description: "A file of the Prussian State Chancellor Prince Hardenberg, 1817 to 1818, on Michalina Miączyńska, born Prusimska. Her father's estates had been confiscated after the rising of 1794 and given away, Trąbczyn, Kolno and Kamionna (written Kaemen) to Prince Hohenlohe; she had them back in 1807. She asked the State Chancellor and the King to be compensated for the 160,000 Reichsthaler of debts with which Kolno and Kamionna had been burdened. The file holds her petitions in German and French, the drafts of Hardenberg's answers, the report of the president of the Grand Duchy of Posen, Zerboni di Sposetti, the opposing report of the Justice Minister Kircheisen with an extract on the rising of 1794, and letters of Princess Luise Radziwill, who spoke for her. The King refused the request."
+  title_de: "Die Akte des Staatskanzlers von 1817 und 1818 über das Gesuch Michalina Miączyńskas, geborener Prusimska, um Entschädigung für die Schulden, mit denen die eingezogenen und an sie zurückgelangten Güter ihres Vaters unterdessen belastet worden waren; der König lehnte es ab."
+  card_title: "Compensation of Michalina von Miączyńska for confiscated estates"
+  card_title_de: "Entschädigung der Michalina von Miaczynska wegen konfiszierter Güter"
+  full_title: null
+  full_title_de: null
+  original_title: "Entschädigung der [Micheline] von Miaczynska wegen konfiszierter Güter"
+  original_title_card: null
+  listed_in: null
+  types: [government-files, correspondence]
+  languages: [de, fr]
+  online_links: [{url: "https://archive.spk-berlin.de/actaproweb/document/Vz_6da9d0e4-a15b-49cc-9c29-94abaf6e4fc5", label: "Archivdatenbank GStA PK", scans: true}]
+  description_de: ""
+  repository: "gstapk-berlin"
+  era: "restitution"
+  count: 15
+  pages: 57
+  first: "1817-06-18"
+  last: "1818-03-14"
+  span: "1817–1818"
+  thumb: "/assets/thumbs/holding-iharep74nr4680.jpg"
 - slug: "iiihamdaiiinr12366"
   ref: "III. HA MdA, III. Nr. 12366"
   archive: "Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)"

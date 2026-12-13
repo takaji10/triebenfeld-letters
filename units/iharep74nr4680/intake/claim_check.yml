@@ -1,0 +1,280 @@
+documents:
+  "1":
+    statements:
+      - claim: "Hardenberg to Kircheisen, Berlin, 10 July 1817"
+        verdict: SUPPORTED
+        evidence: "Berlin d. 10. Julius 1817; An ... Herrn v. Kircheisen; the file is the State Chancellor's"
+      - claim: "He sends Michalina's request for compensation for the loss on her father's estates in Posen, confiscated and since returned"
+        verdict: SUPPORTED
+        evidence: "das Gesuch der Frau v. Mianczynska ... um Entschädigung für den Verlust bei ihren confiscirt gewesenen und ... zurückgelangten väterlichen Güthern"
+      - claim: "With the report of president Zerboni"
+        verdict: SUPPORTED
+        evidence: "den ... erstatteten Bericht des ... v. Zerboni di Sposetti beifüge"
+      - claim: "He asks him to examine her claims in law and give his opinion"
+        verdict: SUPPORTED
+        evidence: "in rechtlicher Beziehung einer näheren Prüfung ... gutachtlichen Meinung"
+  "2":
+    statements:
+      - claim: "Kircheisen to Hardenberg, Berlin, 15 July 1817"
+        verdict: SUPPORTED
+        evidence: "Berlin, den 15' July 1817. Kircheisen"
+      - claim: "He has asked President von Schönermarck for the files"
+        verdict: SUPPORTED
+        evidence: "die betreffenden Acten von dem Präsidenten von Schoenermarck eingefordert"
+      - claim: "He will give his view once he has examined the claim"
+        verdict: SUPPORTED
+        evidence: "näher zu prüfen, welchemnächst ich ... mich ... zu äußern"
+  "3":
+    statements:
+      - claim: "Michalina to Hardenberg, Berlin, 5 July 1817, in French"
+        verdict: SUPPORTED
+        evidence: "Berlin Ce 5 Juillet 1817"
+      - claim: "She reminds him of their affair"
+        verdict: SUPPORTED
+        evidence: "me porte à me rapeller avec confiance à Son souvenir"
+      - claim: "Urgent business calls her and her husband home"
+        verdict: SUPPORTED
+        evidence: "Des affaires préssantes nous rapellent dans notre pays; mon Mari"
+      - claim: "She asks for a word before he leaves"
+        verdict: SUPPORTED
+        evidence: "une reponse avant Son depart; nous honorer d'un mot"
+      - claim: "The well-being of her family depends on it"
+        verdict: SUPPORTED
+        evidence: "Ce mot, doit decider dela tranquilité et du bien etre de notre famille"
+  "4":
+    statements:
+      - claim: "Hardenberg to Michalina, Nuremberg, 28 August 1817"
+        verdict: SUPPORTED
+        evidence: "Nürnberg, d. 28. Aug: 1817"
+      - claim: "He could not decide before leaving Berlin"
+        verdict: SUPPORTED
+        evidence: "wenn es möglich gewesen wäre die Sache bis dahin zur Entscheidung zu fördern"
+      - claim: "After Zerboni's report he has had to ask for the Justice Minister's opinion, who has had to call for the files"
+        verdict: SUPPORTED
+        evidence: "nach eingezogenem Berichte ... Gutachten des Herrn Justitz Ministers zu verlangen, der sich ... genöthigt gesehen ... Acten ... einzufordern"
+      - claim: "He will act as soon as the opinion arrives"
+        verdict: SUPPORTED
+        evidence: "gleich nach Eingange ... das Weitere ... zu veranlassen"
+  "5":
+    statements:
+      - claim: "Kircheisen to Hardenberg, Berlin, 6 September 1817, with an extract from a report on the rising of 1794"
+        verdict: SUPPORTED
+        evidence: "Berlin den 6ten September 1817; Auszug aus dem Memoire raisonné ... im Jahre 1794"
+      - claim: "He finds the request without any legal foundation"
+        verdict: SUPPORTED
+        evidence: "von allem Rechts-Fundamente entblößt"
+      - claim: "Prusimski, he says, was a chief insurgent, on whose estate Smiłowice the rising in Kuyavia was plotted"
+        verdict: SUPPORTED
+        evidence: "ein Haupt-Insurgent, auf dessen Besitzung (Smilowice) die Brzesc-Cujavische Insurrection angezettelt"
+      - claim: "He fled"
+        verdict: SUPPORTED
+        evidence: "durch eine zeitige Flucht ... entzogen"
+      - claim: "The defence of illness and absence is contradicted by Prusimski's own petition of 1803"
+        verdict: SUPPORTED
+        evidence: "Von einer Krankheit als Ursache ... ist hier nicht aufs entfernteste die Rede. The defence is the daughter's, made for her father; the English \"his\" can be read that way"
+      - claim: "His daughter has been treated leniently already"
+        verdict: SUPPORTED
+        evidence: "cabinet order of 3 January 1805 pardoned her future property"
+      - claim: "She keeps the confiscated estates"
+        verdict: SUPPORTED
+        evidence: "durch die Großmuth Sr. Majestät ... im Besitz der confiscirten Güter geblieben"
+      - claim: "She asks a present of 160,000 Reichsthaler from the state her father fought"
+        verdict: SUPPORTED
+        evidence: "ein Geschenk von 160,000 rtl. ... welchem sich ihr verstorbener Vater als offenbarer Feind entgegenstellte"
+      - claim: "He rejects the president's proposal and any compensation"
+        verdict: SUPPORTED
+        evidence: "ganz entschieden gegen alle Entschädigung"
+      - claim: "The extract names the nobles who met at Smiłowice in August 1794"
+        verdict: SUPPORTED
+        evidence: "diejenigen Edelleute zu benennen ... bis zum 20. Aug"
+      - claim: "It tells how the insurgents set out from there"
+        verdict: SUPPORTED
+        evidence: "brach denn sofort mit selbigen nach Brzesc auf"
+  "6":
+    statements:
+      - claim: "Zerboni to Hardenberg, Berlin, 28 June 1817"
+        verdict: SUPPORTED
+        evidence: "Berlin den 28ten Juny 1817; Zerboni di Sposetti"
+      - claim: "Prussia gave Trąbczyn, Kolno and Kamionna to Hohenlohe and Pawłów to Sanitz"
+        verdict: SUPPORTED
+        evidence: "von des Höchstseeligen Königs Majestät verschenkt (Kaemen/Kremen = Kamionna)"
+      - claim: "Michalina had them back through the events of 1806"
+        verdict: SUPPORTED
+        evidence: "Durch die politischen Begebenheiten vom Jahre 180 6/7"
+      - claim: "Kolno and Kamionna are worth about 120,000 and burdened with 160,000"
+        verdict: SUPPORTED
+        evidence: "nur 120,000 rthl werth ... mit 160,000 rthl Schulden belastet"
+      - claim: "The judgment rested chiefly on his absence, which a medical certificate excuses; no legal remedy is now open"
+        verdict: OVERSTATED
+        evidence: "es das Ansehn gewinnt, als ob nur vorzüglich wegen seines ungesetzlichen Aufenthaltes außer Landes; he says he does not have the files"
+        en:
+          old: "The judgment against her father rested chiefly on his absence, which a medical certificate excuses, but no legal remedy is now open."
+          new: "The judgment against her father appears to him to have rested chiefly on his absence, which he holds a medical certificate excuses, but no legal remedy is now open."
+        de:
+          old: "Das Urteil gegen den Vater beruhte vor allem auf seiner Abwesenheit, die ein ärztliches Zeugnis entschuldigt, doch steht kein Rechtsmittel mehr offen."
+          new: "Das Urteil gegen den Vater scheint ihm vor allem auf seiner Abwesenheit zu beruhen, die nach seiner Ansicht ein ärztliches Zeugnis entschuldigt, doch steht kein Rechtsmittel mehr offen."
+      - claim: "He suggests she be recommended to the King's grace"
+        verdict: SUPPORTED
+        evidence: "sie der Allerhöchsten Gnade ... zu empfehlen (put as what Hardenberg may feel moved to do)"
+      - claim: "The bank, which holds the debt, might cancel 100,000 against 60,000 in compensation"
+        verdict: SUPPORTED
+        evidence: "gehören jetzt der Bank ... mit 100,000 rl: löschen ... bei einer Entschädigung von 60,000 rl"
+  "7":
+    statements:
+      - claim: "Michalina's petition to Hardenberg, Berlin, 18 June 1817"
+        verdict: SUPPORTED
+        evidence: "Berlin, den 18ten Junius 1817"
+      - claim: "Parents to Italy 1795 for the mother's illness; father took no part, condemned in absence, died before learning of the confiscation"
+        verdict: OVERSTATED
+        evidence: "her own account, stated in the summary as fact"
+        en:
+          old: "Her parents went to Italy in 1795 for her mother's illness; her father took no part in the unrest, was condemned in his absence and died before learning of the confiscation."
+          new: "She writes that her parents went to Italy in 1795 for her mother's illness, and that her father took no part in the unrest, was condemned in his absence and died before learning of the confiscation."
+        de:
+          old: "Ihre Eltern gingen 1795 der kranken Mutter wegen nach Italien; der Vater hatte an den Unruhen keinen Anteil, wurde in Abwesenheit verurteilt und starb, ehe er von der Konfiskation erfuhr."
+          new: "Sie schreibt, ihre Eltern seien 1795 der kranken Mutter wegen nach Italien gegangen; der Vater habe an den Unruhen keinen Anteil gehabt, sei in Abwesenheit verurteilt worden und gestorben, ehe er von der Konfiskation erfahren habe."
+      - claim: "She got the estates back in 1806, burdened with debts, the 160,000 on Kolno and the felling at Pawłów by Sanitz, who now sues her"
+        verdict: SUPPORTED
+        evidence: "brach ... der Krieg von 1806 aus, und ich erhielt ... die Güther zurük; her own account. \"burdened with ... the timber cut\" reads wrongly in English (the German has \"verwüstet\"): wording, not a verdict"
+      - claim: "She asks for compensation from the King"
+        verdict: SUPPORTED
+        evidence: "bei Sr. Majestät dem Könige eine angemessene Entschädigung ... auswirken"
+      - claim: "She proposes that the debt on Kolno, now held by the Royal Bank, be cancelled"
+        verdict: OVERSTATED
+        evidence: "Dem Vernehmen nach sollen die Obligationen ... jetzt ein Eigenthum der Königl. Hauptbank sein. Wäre dies der Fall"
+        en:
+          old: "and proposes that the debt on Kolno, now held by the Royal Bank, be cancelled."
+          new: "and proposes that the debt on Kolno be cancelled if, as she has heard, the Royal Bank now holds it."
+        de:
+          old: "und schlägt vor, die Schuld auf Kolno, die jetzt der Königlichen Hauptbank gehöre, zu löschen."
+          new: "und schlägt vor, die Schuld auf Kolno zu löschen, falls sie, wie sie gehört habe, jetzt der Königlichen Hauptbank gehöre."
+  "8":
+    statements:
+      - claim: "Hardenberg's drafts, Pyrmont, 26 September 1817"
+        verdict: SUPPORTED
+        evidence: "Pyrmont d. 26. Sept. 1817"
+      - claim: "To Michalina: on the Justice Minister's opinion, which he sends her, he cannot act for the compensation"
+        verdict: SUPPORTED
+        evidence: "solches ... mitzutheilen; außer Stande ... wirksam zu werden; note: a copy of the Justice Minister's opinion, pencilled passages left out"
+      - claim: "To Zerboni: he cannot meet his wishes"
+        verdict: SUPPORTED
+        evidence: "zur Erfüllung Ihrer Wünsche nicht beizutragen vermag"
+      - claim: "He asks him to deliver the decision to her"
+        verdict: SUPPORTED
+        evidence: "den beigeschlossenen ... Bescheid ... gefällig zugehen zu lassen"
+  "9":
+    statements:
+      - claim: "Michalina to Hardenberg, 20 September 1817, in French"
+        verdict: SUPPORTED
+        evidence: "Ce 20 7bre 1817"
+      - claim: "She thanks him for concerning himself with their affair"
+        verdict: SUPPORTED
+        evidence: "ma reconnaissance pour la bienveillance ... s'occuper de notre affaire"
+      - claim: "Before so just a judge they await the decision"
+        verdict: SUPPORTED
+        evidence: "un Juge aussi équitable ... nous attendons la décision"
+  "10":
+    statements:
+      - claim: "Michalina's petition to the King, Poznań, 31 October 1817"
+        verdict: SUPPORTED
+        evidence: "Posen den 31ten October 1817"
+      - claim: "Kolno and Kamionna came back burdened with 160,000 Thaler, more than they are worth"
+        verdict: SUPPORTED
+        evidence: "mit 160,000 Thl. Schulden belastet, welche bei weitem den Werth derselben übersteigen (her petition)"
+      - claim: "Others have had property back unencumbered, and Zastrow and Sanitz were compensated"
+        verdict: OVERSTATED
+        evidence: "her own claims, stated in the English as fact (the German has the subjunctive)"
+        en:
+          old: "; others have had confiscated property back unencumbered, and Generals von Zastrow and von Sanitz were compensated."
+          new: "; others, she writes, have had confiscated property back unencumbered, and Generals von Zastrow and von Sanitz were compensated."
+      - claim: "She asks for some compensation, if only in land"
+        verdict: SUPPORTED
+        evidence: "einige Entschädigung, wenn auch nur in Grundstücken"
+  "11":
+    statements:
+      - claim: "Michalina's petition to Hardenberg, Poznań, 1 October 1817"
+        verdict: SUPPORTED
+        evidence: "Posen den 1ten October 1817, as written (scan looked at); see the report on the date"
+      - claim: "She has received his refusal"
+        verdict: SUPPORTED
+        evidence: "erhielt ich Ew Durchlaucht Bescheid ... vom 26ten v. M."
+      - claim: "The events held against her father took place in her childhood"
+        verdict: SUPPORTED
+        evidence: "in meiner Kindheit haben sich alle die Begebenheiten, zugetragen"
+      - claim: "Others have kept or recovered their property, and Zastrow and Sanitz were compensated"
+        verdict: OVERSTATED
+        evidence: "her own claims, stated in the English as fact (the German has the subjunctive)"
+        en:
+          old: "Others have kept or recovered their property, and Generals von Zastrow and von Sanitz were compensated; she asks again"
+          new: "She writes that others have kept or recovered their property and that Generals von Zastrow and von Sanitz were compensated; she asks again"
+      - claim: "She asks again for compensation, if only in other estates"
+        verdict: SUPPORTED
+        evidence: "wenn auch nur mit andern Gütern"
+      - claim: "She says she has also written to the King"
+        verdict: SUPPORTED
+        evidence: "Sr Majestät AllerHöchst selbst meine Wünsche vorzutragen"
+  "12":
+    statements:
+      - claim: "Princess Luise Radziwill to Hardenberg, Poznań, 2 November 1817, in French"
+        verdict: SUPPORTED
+        evidence: "Posen 2 de 9be 1817"
+      - claim: "With a letter from Michalina to her"
+        verdict: SUPPORTED
+        evidence: "ainsi que la lettre que Md Miouczynska viens de m'écrire"
+      - claim: "She asks him to undo the effect of the Justice Minister's refusal"
+        verdict: SUPPORTED
+        evidence: "détruise le mauvais effet ... la résolution du Ministre de la Justice"
+      - claim: "The refusal reproaches Michalina with her father's faults although the King has promised to forget"
+        verdict: SUPPORTED
+        evidence: "lui reproche les torts de Son Pere ... le Roi ... a daigner prometer d'oublier"
+      - claim: "She suggests an indemnity such as other Prussians received"
+        verdict: SUPPORTED
+        evidence: "un dédomagement comme Sa Majesté a daigner en donner aux Messieurs Prussiens"
+      - claim: "Michalina asks the Princess to forward a note to the King"
+        verdict: OVERSTATED
+        evidence: "en suppliant Votre Altesse de nous dire, si Elle voudra bien se charger de la faire parvenir à Sa Majesté, ou si nous devons la Lui adresser directement"
+        en:
+          old: "Michalina asks the Princess to forward a note to the King;"
+          new: "Michalina asks whether the Princess will forward a note to the King;"
+        de:
+          old: "Michalina bittet die Prinzessin, eine Eingabe an den König zu befördern;"
+          new: "Michalina fragt, ob die Prinzessin eine Eingabe an den König befördern wolle;"
+      - claim: "She asks neither land nor money, only not to have to pay Hohenlohe's debts"
+        verdict: SUPPORTED
+        evidence: "Nous ne demandons d'ailleurs ni terres, ni argent"
+  "13":
+    statements:
+      - claim: "Hardenberg to Michalina, Berlin, 31 January 1818"
+        verdict: UNSUPPORTED
+        evidence: "the letter is in the King's name: \"nom: Sr: Majestät\", \"Ihrem, Mir unterm 31sten Oktober ... vorgetragenen Gesuche\", \"meiner Unterthanen\", \"dieser Kab. Ordre\"; document 14 calls it the Cabinets-Order of the 31st"
+        en:
+          old: "Hardenberg to Michalina, Berlin, 31 January 1818."
+          new: "Cabinet order in the King's name to Michalina, Berlin, 31 January 1818."
+        de:
+          old: "Hardenberg an Michalina, Berlin, 31. Januar 1818."
+          new: "Kabinettsorder im Namen des Königs an Michalina, Berlin, 31. Januar 1818."
+      - claim: "The claims on the state are so many that her request for compensation for Kolno and Kamionna cannot be granted"
+        verdict: SUPPORTED
+        evidence: "Die vielfachen Forderungen ... nicht willfahren kann"
+      - claim: "The generals were compensated for donations they lost, without regard to the former owners"
+        verdict: SUPPORTED
+        evidence: "außer aller Beziehung auf deren vorige Eigenthümer"
+  "14":
+    statements:
+      - claim: "Hardenberg to Princess Radziwill, Engers, 28 February 1818"
+        verdict: SUPPORTED
+        evidence: "Schloß Engers am 28. Februar 1818; unsigned draft in the Chancellor's file"
+      - claim: "The King has refused Michalina's request"
+        verdict: SUPPORTED
+        evidence: "außer Stande gesehn, diesem Gesuche zu willfahren"
+      - claim: "On the grounds in his order of 31 January, which is enclosed"
+        verdict: SUPPORTED
+        evidence: "abschriftlich beigefügten Cabinets-Order vom 31sten v. M."
+  "15":
+    statements:
+      - claim: "Princess Luise Radziwill to Hardenberg, Poznań, 14 March 1818"
+        verdict: SUPPORTED
+        evidence: "Posen den 14ten März 1818; Luise von Preußen Radziwill"
+      - claim: "She has received the news that the King has decided against Frau von Miączyńska"
+        verdict: SUPPORTED
+        evidence: "ersehe ... daß Sr: M: der König die Angelegenheit ... ungünstig entschieden haben"

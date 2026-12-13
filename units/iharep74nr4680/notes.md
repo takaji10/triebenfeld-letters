@@ -112,3 +112,14 @@ when rulings.yml is written.
 - 0027 right is struck through from top to bottom and is not a page of the
   holding (2026-12-13; it has no transcribed text). Offered to the editor with
   the other struck passages.
+
+### Claim check (2026-12-13; intake/claim_check.yml)
+
+71 statements, 6 overstated, 1 unsupported; all applied. Document 13 is a cabinet
+order in the King's name, not Hardenberg's letter (correspondents, type,
+summary, about, timeline and era page corrected). Left as written: "Nous n'avons
+fais" (a pencil "ui" above corrects it to "fuis"); "vom 5. d. M.[?]" in the
+letter of 28 August; "quoiqu'elle n'aye par". Disagreement to know about:
+Kircheisen has Prusimski die at Dresden in October 1803; Michalina and Zerboni
+have him die in Italy the year after his wife.
+

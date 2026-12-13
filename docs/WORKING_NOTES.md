@@ -6613,3 +6613,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   the money sign ("rtl." / "rthl.") and one catchword.
 - **Brief readers to write after their FIRST page**: four readers cut off by the limit before
   finishing page one saved nothing (2026-12-13); those that had written per page lost little.
+- **A draft closing "nom: Sr: Majestät" or "N. S. M." and saying "Meiner Unterthanen" is a cabinet
+  order in the King's name**, not the minister's letter (Nr. 4680, document 13: the claim check found
+  it). Read the close of every ministry draft before writing its correspondents.
+- **New literature works arrive without index rulings** (the dictionaries of December 2026): run
+  `literature_index.py --sheet` and rule the "none" sections; one-line entries in index.yml must be
+  written out before a row can be added under them.

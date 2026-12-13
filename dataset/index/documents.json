@@ -32577,6 +32577,801 @@
   "permalink": "/documents/iiihamdaiiinr12765/21/"
  },
  {
+  "uid": "iharep74nr4680-7",
+  "unit": "iharep74nr4680",
+  "letter_id": "7",
+  "doc_type": "petition",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-06-18",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "n_pages": 12,
+  "n_lines": 257,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0020_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0020_a2-L7_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0021_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0021_a1-L7_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0021_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0021_a2-L7_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0022_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0022_a1-L7_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0022_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0022_a2-L7_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0023_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0023_a1-L7_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0023_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0023_a2-L7_07.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0024_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0024_a1-L7_08.jpg"
+   },
+   {
+    "page": 9,
+    "page_id": "0024_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0024_a2-L7_09.jpg"
+   },
+   {
+    "page": 10,
+    "page_id": "0025_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0025_a1-L7_10.jpg"
+   },
+   {
+    "page": 11,
+    "page_id": "0025_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0025_a2-L7_11.jpg"
+   },
+   {
+    "page": 12,
+    "page_id": "0026_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0026_a1-L7_12.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 6,
+  "places_named": 8,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "petition 7",
+  "path": "documents/iharep74nr4680-7.json",
+  "text_path": "text/iharep74nr4680-7.txt",
+  "permalink": "/documents/iharep74nr4680/7/"
+ },
+ {
+  "uid": "iharep74nr4680-6",
+  "unit": "iharep74nr4680",
+  "letter_id": "6",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-06-28",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Zerboni di Sposetti",
+  "recipient": "Hardenberg",
+  "n_pages": 8,
+  "n_lines": 190,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0016_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0016_a2-L6_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0017_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0017_a1-L6_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0017_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0017_a2-L6_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0018_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0018_a1-L6_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0018_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0018_a2-L6_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0019_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0019_a1-L6_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0019_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0019_a2-L6_07.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0020_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0020_a1-L6_08.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 6,
+  "places_named": 10,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 6",
+  "path": "documents/iharep74nr4680-6.json",
+  "text_path": "text/iharep74nr4680-6.txt",
+  "permalink": "/documents/iharep74nr4680/6/"
+ },
+ {
+  "uid": "iharep74nr4680-3",
+  "unit": "iharep74nr4680",
+  "letter_id": "3",
+  "doc_type": "letter",
+  "language": "fr",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-07-05",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "n_pages": 2,
+  "n_lines": 26,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0005_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0005_a2-L3_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0006_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0006_a1-L3_02.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 3",
+  "path": "documents/iharep74nr4680-3.json",
+  "text_path": "text/iharep74nr4680-3.txt",
+  "permalink": "/documents/iharep74nr4680/3/"
+ },
+ {
+  "uid": "iharep74nr4680-1",
+  "unit": "iharep74nr4680",
+  "letter_id": "1",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-07-10",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Hardenberg",
+  "recipient": "Kircheisen",
+  "n_pages": 1,
+  "n_lines": 27,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0003_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0003_a2-L1_01.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 2,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 1",
+  "path": "documents/iharep74nr4680-1.json",
+  "text_path": "text/iharep74nr4680-1.txt",
+  "permalink": "/documents/iharep74nr4680/1/"
+ },
+ {
+  "uid": "iharep74nr4680-2",
+  "unit": "iharep74nr4680",
+  "letter_id": "2",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-07-15",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Kircheisen",
+  "recipient": "Hardenberg",
+  "n_pages": 1,
+  "n_lines": 24,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0004_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0004_a2-L2_01.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 2,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 2",
+  "path": "documents/iharep74nr4680-2.json",
+  "text_path": "text/iharep74nr4680-2.txt",
+  "permalink": "/documents/iharep74nr4680/2/"
+ },
+ {
+  "uid": "iharep74nr4680-4",
+  "unit": "iharep74nr4680",
+  "letter_id": "4",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-08-28",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Nürnberg",
+  "sender": "Hardenberg",
+  "recipient": "Michalina Miączyńska",
+  "n_pages": 2,
+  "n_lines": 42,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0006_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0006_a2-L4_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0007_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0007_a1-L4_02.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 2,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 4",
+  "path": "documents/iharep74nr4680-4.json",
+  "text_path": "text/iharep74nr4680-4.txt",
+  "permalink": "/documents/iharep74nr4680/4/"
+ },
+ {
+  "uid": "iharep74nr4680-5",
+  "unit": "iharep74nr4680",
+  "letter_id": "5",
+  "doc_type": "report",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-09-06",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Kircheisen",
+  "recipient": "Hardenberg",
+  "n_pages": 12,
+  "n_lines": 302,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0007_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0007_a2-L5_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0008_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0008_a1-L5_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0008_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0008_a2-L5_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0009_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0009_a1-L5_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0009_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0009_a2-L5_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0010_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0010_a1-L5_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0010_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0010_a2-L5_07.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0011_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0011_a1-L5_08.jpg"
+   },
+   {
+    "page": 9,
+    "page_id": "0014_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0014_a2-L5_09.jpg"
+   },
+   {
+    "page": 10,
+    "page_id": "0015_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0015_a1-L5_10.jpg"
+   },
+   {
+    "page": 11,
+    "page_id": "0015_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0015_a2-L5_11.jpg"
+   },
+   {
+    "page": 12,
+    "page_id": "0016_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0016_a1-L5_12.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 11,
+  "places_named": 13,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "report 5",
+  "path": "documents/iharep74nr4680-5.json",
+  "text_path": "text/iharep74nr4680-5.txt",
+  "permalink": "/documents/iharep74nr4680/5/"
+ },
+ {
+  "uid": "iharep74nr4680-9",
+  "unit": "iharep74nr4680",
+  "letter_id": "9",
+  "doc_type": "letter",
+  "language": "fr",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-09-20",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Præ. 7",
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "n_pages": 2,
+  "n_lines": 20,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0028_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0028_a2-L9_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0029_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0029_a1-L9_02.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 9",
+  "path": "documents/iharep74nr4680-9.json",
+  "text_path": "text/iharep74nr4680-9.txt",
+  "permalink": "/documents/iharep74nr4680/9/"
+ },
+ {
+  "uid": "iharep74nr4680-8",
+  "unit": "iharep74nr4680",
+  "letter_id": "8",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-09-26",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Pyrmont",
+  "sender": "Hardenberg",
+  "recipient": "Michalina Miączyńska und Zerboni di Sposetti",
+  "n_pages": 3,
+  "n_lines": 55,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0026_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0026_a2-L8_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0027_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0027_a1-L8_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0028_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0028_a1-L8_03.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 8",
+  "path": "documents/iharep74nr4680-8.json",
+  "text_path": "text/iharep74nr4680-8.txt",
+  "permalink": "/documents/iharep74nr4680/8/"
+ },
+ {
+  "uid": "iharep74nr4680-11",
+  "unit": "iharep74nr4680",
+  "letter_id": "11",
+  "doc_type": "petition",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-10-01",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Posen",
+  "sender": "Michalina Miączyńska",
+  "recipient": "Hardenberg",
+  "n_pages": 2,
+  "n_lines": 75,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0032_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0032_a2-L11_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0033_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0033_a1-L11_02.jpg"
+   }
+  ],
+  "uncertainty_count": 6,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 6,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "petition 11",
+  "path": "documents/iharep74nr4680-11.json",
+  "text_path": "text/iharep74nr4680-11.txt",
+  "permalink": "/documents/iharep74nr4680/11/"
+ },
+ {
+  "uid": "iharep74nr4680-10",
+  "unit": "iharep74nr4680",
+  "letter_id": "10",
+  "doc_type": "petition",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-10-31",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Posen",
+  "sender": "Michalina Miączyńska",
+  "recipient": "König Friedrich Wilhelm III",
+  "n_pages": 2,
+  "n_lines": 56,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0031_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0031_a2-L10_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0032_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0032_a1-L10_02.jpg"
+   }
+  ],
+  "uncertainty_count": 6,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 5,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "petition 10",
+  "path": "documents/iharep74nr4680-10.json",
+  "text_path": "text/iharep74nr4680-10.txt",
+  "permalink": "/documents/iharep74nr4680/10/"
+ },
+ {
+  "uid": "iharep74nr4680-12",
+  "unit": "iharep74nr4680",
+  "letter_id": "12",
+  "doc_type": "letter",
+  "language": "fr",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1817-11-02",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Posen",
+  "sender": "Luise Radziwill",
+  "recipient": "Hardenberg",
+  "n_pages": 6,
+  "n_lines": 84,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0033_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0033_a2-L12_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0034_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0034_a1-L12_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0034_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0034_a2-L12_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0035_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0035_a1-L12_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0037_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0037_a2-L12_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0038_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0038_a1-L12_06.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 5,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 12",
+  "path": "documents/iharep74nr4680-12.json",
+  "text_path": "text/iharep74nr4680-12.txt",
+  "permalink": "/documents/iharep74nr4680/12/"
+ },
+ {
+  "uid": "iharep74nr4680-13",
+  "unit": "iharep74nr4680",
+  "letter_id": "13",
+  "doc_type": "royal_rescript",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1818-01-31",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "König Friedrich Wilhelm III",
+  "recipient": "Michalina Miączyńska",
+  "n_pages": 2,
+  "n_lines": 52,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0038_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0039_a1",
+    "image": "I_HA_Rep_74_Nr_4680_0039_a1-L13_02.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "royal rescript 13",
+  "path": "documents/iharep74nr4680-13.json",
+  "text_path": "text/iharep74nr4680-13.txt",
+  "permalink": "/documents/iharep74nr4680/13/"
+ },
+ {
+  "uid": "iharep74nr4680-14",
+  "unit": "iharep74nr4680",
+  "letter_id": "14",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1818-02-28",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Engers",
+  "sender": "Hardenberg",
+  "recipient": "Luise Radziwill",
+  "n_pages": 1,
+  "n_lines": 36,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0039_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0039_a2-L14_01.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 3,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "draft 14",
+  "path": "documents/iharep74nr4680-14.json",
+  "text_path": "text/iharep74nr4680-14.txt",
+  "permalink": "/documents/iharep74nr4680/14/"
+ },
+ {
+  "uid": "iharep74nr4680-15",
+  "unit": "iharep74nr4680",
+  "letter_id": "15",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "restitution",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1818-03-14",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Posen",
+  "sender": "Luise Radziwill",
+  "recipient": "Hardenberg",
+  "n_pages": 1,
+  "n_lines": 19,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0040_a2",
+    "image": "I_HA_Rep_74_Nr_4680_0040_a2-L15_01.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 2,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 15",
+  "path": "documents/iharep74nr4680-15.json",
+  "text_path": "text/iharep74nr4680-15.txt",
+  "permalink": "/documents/iharep74nr4680/15/"
+ },
+ {
   "uid": "iiihamdaiiinr12366-1",
   "unit": "iiihamdaiiinr12366",
   "letter_id": "1",

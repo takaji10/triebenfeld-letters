@@ -1,0 +1,238 @@
+{
+ "letter_id": "13",
+ "seq_archival": 13,
+ "parent_letter": "",
+ "unit": "iharep74nr4680",
+ "uid": "iharep74nr4680-13",
+ "pad": "iharep74nr4680-013",
+ "permalink": "/documents/iharep74nr4680/13/",
+ "doc_type": "royal_rescript",
+ "era": "restitution",
+ "themes": [],
+ "date_iso": "1818-01-31",
+ "date_precision": "day",
+ "date_source": "dateline",
+ "date_display": "1818-01-31",
+ "date_inferred_from": "read from the document's own dateline",
+ "year": 1818,
+ "month": 1,
+ "day": 31,
+ "place": "Berlin",
+ "sender": "König Friedrich Wilhelm III",
+ "recipient": "Michalina Miączyńska",
+ "line_start": 1233,
+ "line_end": 1287,
+ "uncertainty_count": 2,
+ "has_damage": 1,
+ "rough_transcription": 0,
+ "language": "de",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "answers",
+   "target": "10",
+   "note": "The refusal answers her petition of 31 October."
+  }
+ ],
+ "estates": [],
+ "is_missing": 0,
+ "n_lines": 52,
+ "n_pages": 2,
+ "text": "Berlin den 31t Januar 1818.\nAn\ndie Gräfin Michalina von Miaczynska\ngeborne von Prusimska\nin\nPosen.\nDie vielfachen Forderungen,\nwelche in den wiedererworbenen und\nneuen Provinzen von allen\nSeiten gegen den Staat erhoben wer¬\nden, sind so bedeutend und nehmen die\nStaatsfonds dergestalt in Anspruch,\ndaß Ich Ihrem, Mir unterm 31sten\nOktober v: J: vorgetragenen Ge¬\nsuche um Entschädigung für den\nVerlust, welchen Sie bey den Ihrer\nFamilie wieder zugefallenen Gütern\nKolno und Kaemen erlitten\nhaben, bey allem Antheil, welchen Ich\nauch an der wenigstens von Ihnen\nnicht verschuldeten Schmälerung Ihres\nväterlichen Erbe nehme, nicht willfah¬\nren kann.\nEine große Zahl meiner Unter¬\nthanen hat für die Vertheidigung\ndes Staats den Zeitereignißen die\nbedeutendsten Opfer gebracht, de¬\nren Vergütigung mit noch größerer\nBilligkeit gefordert werden könnte,\nwenn die Kräfte des Staats dazu\nhinreichten.\nWenn Ich übrigens die Generale\nvon\nNo: 10463. & 10164.\nabgg. 4/2. 18.\nActa sind nach dem Abgang\ndieser Kab. Ordre wieder\nvorzulegen, um auch das\nSchreiben des Fürsten[?] Radziwil\nk. H. alsdan̄ zu beantworten\nvon Zastrow und von Sanitz für\nihre verlorenen Donationen entschädig[...]\nhabe, so geschahe dieß außer aller\nBeziehung auf deren vorige Eigenthü¬\nmer, denen ich zwar den durch die Zeit¬\nereigniße wiedergewonnenen Besitz\ngerne gönnte, aber nie die Absicht ha¬\nben konnte, einen Schaden, welchen si[e]\nallein als Folge ihrer eigenen Hand¬\nlung betrachten müssen, sogar auf\nKosten des Staats zu ersetzen.\nnom: Sr: Majestät.",
+ "text_reading": "Berlin den 31t Januar 1818. An die Gräfin Michalina von Miaczynska geborne von Prusimska\n\nin\n\nPosen.\n\nDie vielfachen Forderungen, welche in den wiedererworbenen und neuen Provinzen von allen Seiten gegen den Staat erhoben werden, sind so bedeutend und nehmen die Staatsfonds dergestalt in Anspruch, daß Ich Ihrem, Mir unterm 31sten Oktober v: J: vorgetragenen Gesuche um Entschädigung für den Verlust, welchen Sie bey den Ihrer Familie wieder zugefallenen Gütern Kolno und Kaemen erlitten haben, bey allem Antheil, welchen Ich auch an der wenigstens von Ihnen nicht verschuldeten Schmälerung Ihres väterlichen Erbe nehme, nicht willfahren kann.\n\nEine große Zahl meiner Unterthanen hat für die Vertheidigung des Staats den Zeitereignißen die bedeutendsten Opfer gebracht, deren Vergütigung mit noch größerer Billigkeit gefordert werden könnte, wenn die Kräfte des Staats dazu hinreichten.\n\nWenn Ich übrigens die Generale von\n\nNo: 10,463. & 10,164.\n\nabgg. 4/2. 18.\n\nActa sind nach dem Abgang dieser Kab. Ordre wieder vorzulegen, um auch das Schreiben des Fürsten[?] Radziwil k. H. alsdan̄ zu beantworten\n\nvon Zastrow und von Sanitz für ihre verlorenen Donationen entschädig[...] habe, so geschahe dieß außer aller Beziehung auf deren vorige Eigenthümer, denen ich zwar den durch die Zeitereigniße wiedergewonnenen Besitz gerne gönnte, aber nie die Absicht haben konnte, einen Schaden, welchen si[e] allein als Folge ihrer eigenen Handlung betrachten müssen, sogar auf Kosten des Staats zu ersetzen. nom: Sr: Majestät.",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0038_a2",
+   "line_start": 1235,
+   "line_end": 1274,
+   "n_lines": 40,
+   "diplomatic": "Berlin den 31t Januar 1818.\nAn\ndie Gräfin Michalina von Miaczynska\ngeborne von Prusimska\nin\nPosen.\nDie vielfachen Forderungen,\nwelche in den wiedererworbenen und\nneuen Provinzen von allen\nSeiten gegen den Staat erhoben wer¬\nden, sind so bedeutend und nehmen die\nStaatsfonds dergestalt in Anspruch,\ndaß Ich Ihrem, Mir unterm 31sten\nOktober v: J: vorgetragenen Ge¬\nsuche um Entschädigung für den\nVerlust, welchen Sie bey den Ihrer\nFamilie wieder zugefallenen Gütern\nKolno und Kaemen erlitten\nhaben, bey allem Antheil, welchen Ich\nauch an der wenigstens von Ihnen\nnicht verschuldeten Schmälerung Ihres\nväterlichen Erbe nehme, nicht willfah¬\nren kann.\nEine große Zahl meiner Unter¬\nthanen hat für die Vertheidigung\ndes Staats den Zeitereignißen die\nbedeutendsten Opfer gebracht, de¬\nren Vergütigung mit noch größerer\nBilligkeit gefordert werden könnte,\nwenn die Kräfte des Staats dazu\nhinreichten.\nWenn Ich übrigens die Generale\nvon\nNo: 10463. & 10164.\nabgg. 4/2. 18.\nActa sind nach dem Abgang\ndieser Kab. Ordre wieder\nvorzulegen, um auch das\nSchreiben des Fürsten[?] Radziwil\nk. H. alsdan̄ zu beantworten",
+   "transcription": "Berlin den 31t Januar 1818.\nAn\ndie Gräfin Michalina von Miaczynska\ngeborne von Prusimska\nin\nPosen.\nDie vielfachen Forderungen,\nwelche in den wiedererworbenen und\nneuen Provinzen von allen\nSeiten gegen den Staat erhoben wer-\nden, sind so bedeutend und nehmen die\nStaatsfonds dergestalt in Anspruch,\ndaß Ich Ihrem, Mir unterm 31sten\nOktober v: J: vorgetragenen Ge-\nsuche um Entschädigung für den\nVerlust, welchen Sie bey den Ihrer\nFamilie wieder zugefallenen Gütern\nKolno und Kaemen erlitten\nhaben, bey allem Antheil, welchen Ich\nauch an der wenigstens von Ihnen\nnicht verschuldeten Schmälerung Ihres\nväterlichen Erbe nehme, nicht willfah-\nren kann.\nEine große Zahl meiner Unter-\nthanen hat für die Vertheidigung\ndes Staats den Zeitereignißen die\nbedeutendsten Opfer gebracht, de-\nren Vergütigung mit noch größerer\nBilligkeit gefordert werden könnte,\nwenn die Kräfte des Staats dazu\nhinreichten.\nWenn Ich übrigens die Generale\nvon\nNo: 10463. & 10164.\nabgg. 4/2. 18.\nActa sind nach dem Abgang\ndieser Kab. Ordre wieder\nvorzulegen, um auch das\nSchreiben des Fürsten[?] Radziwil\nk. H. alsdan̄ zu beantworten",
+   "reading": "Berlin den 31t Januar 1818. An die Gräfin Michalina von Miaczynska geborne von Prusimska\n\nin\n\nPosen.\n\nDie vielfachen Forderungen, welche in den wiedererworbenen und neuen Provinzen von allen Seiten gegen den Staat erhoben werden, sind so bedeutend und nehmen die Staatsfonds dergestalt in Anspruch, daß Ich Ihrem, Mir unterm 31sten Oktober v: J: vorgetragenen Gesuche um Entschädigung für den Verlust, welchen Sie bey den Ihrer Familie wieder zugefallenen Gütern Kolno und Kaemen erlitten haben, bey allem Antheil, welchen Ich auch an der wenigstens von Ihnen nicht verschuldeten Schmälerung Ihres väterlichen Erbe nehme, nicht willfahren kann.\n\nEine große Zahl meiner Unterthanen hat für die Vertheidigung des Staats den Zeitereignißen die bedeutendsten Opfer gebracht, deren Vergütigung mit noch größerer Billigkeit gefordert werden könnte, wenn die Kräfte des Staats dazu hinreichten.\n\nWenn Ich übrigens die Generale von\n\nNo: 10,463. & 10,164.\n\nabgg. 4/2. 18.\n\nActa sind nach dem Abgang dieser Kab. Ordre wieder vorzulegen, um auch das Schreiben des Fürsten[?] Radziwil k. H. alsdan̄ zu beantworten",
+   "paragraphs": [
+    "Berlin den 31t Januar 1818. An die Gräfin Michalina von Miaczynska geborne von Prusimska",
+    "in",
+    "Posen.",
+    "Die vielfachen Forderungen, welche in den wiedererworbenen und neuen Provinzen von allen Seiten gegen den Staat erhoben werden, sind so bedeutend und nehmen die Staatsfonds dergestalt in Anspruch, daß Ich Ihrem, Mir unterm 31sten Oktober v: J: vorgetragenen Gesuche um Entschädigung für den Verlust, welchen Sie bey den Ihrer Familie wieder zugefallenen Gütern Kolno und Kaemen erlitten haben, bey allem Antheil, welchen Ich auch an der wenigstens von Ihnen nicht verschuldeten Schmälerung Ihres väterlichen Erbe nehme, nicht willfahren kann.",
+    "Eine große Zahl meiner Unterthanen hat für die Vertheidigung des Staats den Zeitereignißen die bedeutendsten Opfer gebracht, deren Vergütigung mit noch größerer Billigkeit gefordert werden könnte, wenn die Kräfte des Staats dazu hinreichten.",
+    "Wenn Ich übrigens die Generale von",
+    "No: 10,463. & 10,164.",
+    "abgg. 4/2. 18.",
+    "Acta sind nach dem Abgang dieser Kab. Ordre wieder vorzulegen, um auch das Schreiben des Fürsten[?] Radziwil k. H. alsdan̄ zu beantworten"
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": true,
+   "para_lines": [
+    4,
+    5,
+    6,
+    23,
+    31,
+    33,
+    34,
+    35
+   ],
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "office_lines": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "office_paragraphs": [
+    6,
+    7,
+    8
+   ],
+   "doc_line_start": 1,
+   "doc_line_end": 40
+  },
+  {
+   "page": 2,
+   "page_id": "0039_a1",
+   "line_start": 1276,
+   "line_end": 1287,
+   "n_lines": 12,
+   "diplomatic": "von Zastrow und von Sanitz für\nihre verlorenen Donationen entschädig[...]\nhabe, so geschahe dieß außer aller\nBeziehung auf deren vorige Eigenthü¬\nmer, denen ich zwar den durch die Zeit¬\nereigniße wiedergewonnenen Besitz\ngerne gönnte, aber nie die Absicht ha¬\nben konnte, einen Schaden, welchen si[e]\nallein als Folge ihrer eigenen Hand¬\nlung betrachten müssen, sogar auf\nKosten des Staats zu ersetzen.\nnom: Sr: Majestät.",
+   "transcription": "von Zastrow und von Sanitz für\nihre verlorenen Donationen entschädig[...]\nhabe, so geschahe dieß außer aller\nBeziehung auf deren vorige Eigenthü-\nmer, denen ich zwar den durch die Zeit-\nereigniße wiedergewonnenen Besitz\ngerne gönnte, aber nie die Absicht ha-\nben konnte, einen Schaden, welchen si[e]\nallein als Folge ihrer eigenen Hand-\nlung betrachten müssen, sogar auf\nKosten des Staats zu ersetzen.\nnom: Sr: Majestät.",
+   "reading": "von Zastrow und von Sanitz für ihre verlorenen Donationen entschädig[...] habe, so geschahe dieß außer aller Beziehung auf deren vorige Eigenthümer, denen ich zwar den durch die Zeitereigniße wiedergewonnenen Besitz gerne gönnte, aber nie die Absicht haben konnte, einen Schaden, welchen si[e] allein als Folge ihrer eigenen Handlung betrachten müssen, sogar auf Kosten des Staats zu ersetzen. nom: Sr: Majestät.",
+   "paragraphs": [
+    "von Zastrow und von Sanitz für ihre verlorenen Donationen entschädig[...] habe, so geschahe dieß außer aller Beziehung auf deren vorige Eigenthümer, denen ich zwar den durch die Zeitereigniße wiedergewonnenen Besitz gerne gönnte, aber nie die Absicht haben konnte, einen Schaden, welchen si[e] allein als Folge ihrer eigenen Handlung betrachten müssen, sogar auf Kosten des Staats zu ersetzen. nom: Sr: Majestät."
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": true,
+   "continues_next": false,
+   "para_lines": [],
+   "scan": "I_HA_Rep_74_Nr_4680_0039_a1-L13_02.jpg",
+   "doc_line_start": 41,
+   "doc_line_end": 52
+  }
+ ],
+ "mentions": [
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Miaczynska",
+   "page": 1,
+   "page_id": "0038_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "line": 1237,
+   "doc_line": 3
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Prusimska",
+   "page": 1,
+   "page_id": "0038_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "line": 1238,
+   "doc_line": 4
+  },
+  {
+   "entity": "radziwill",
+   "display": "Antoni Radziwiłł",
+   "kind": "person",
+   "surface": "Radziwil",
+   "page": 1,
+   "page_id": "0038_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "line": 1273,
+   "doc_line": 39
+  },
+  {
+   "entity": "sanitz",
+   "display": "von Sanitz",
+   "kind": "person",
+   "surface": "Sanitz",
+   "page": 2,
+   "page_id": "0039_a1",
+   "scan": "I_HA_Rep_74_Nr_4680_0039_a1-L13_02.jpg",
+   "line": 1276,
+   "doc_line": 41
+  },
+  {
+   "entity": "zastrow",
+   "display": "Zastrow",
+   "kind": "person",
+   "surface": "Zastrow",
+   "page": 2,
+   "page_id": "0039_a1",
+   "scan": "I_HA_Rep_74_Nr_4680_0039_a1-L13_02.jpg",
+   "line": 1276,
+   "doc_line": 41
+  }
+ ],
+ "mentions_english": [],
+ "place_canonical": "Berlin",
+ "place_mentions": [
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0038_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "line": 1235,
+   "doc_line": 1
+  },
+  {
+   "entity": "posen",
+   "display": "Poznań (Posen)",
+   "kind": "place",
+   "surface": "Posen",
+   "page": 1,
+   "page_id": "0038_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "line": 1240,
+   "doc_line": 6
+  },
+  {
+   "entity": "kamionno",
+   "display": "Kamionna (Kaemen)",
+   "kind": "place",
+   "surface": "Kaemen",
+   "page": 1,
+   "page_id": "0038_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "line": 1252,
+   "doc_line": 18
+  },
+  {
+   "entity": "kolno",
+   "display": "Kolno (Kulm)",
+   "kind": "place",
+   "surface": "Kolno",
+   "page": 1,
+   "page_id": "0038_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0038_a2-L13_01.jpg",
+   "line": 1252,
+   "doc_line": 18
+  }
+ ],
+ "translation_status": "draft",
+ "translation": [
+  {
+   "page": 1,
+   "en": "Berlin, 31 January 1818.\nTo\nCountess Michalina von Miączyńska,\nborn von Prusimska,\nat\nPoznań.\nThe many claims which are being raised against the state from all sides in the regained and new provinces are so considerable, and make such demands on the state funds, that I cannot comply with your request, put to me under 31 October of last year, for compensation for the loss which you have suffered on the estates of Kolno and Kamionna which have fallen again to your family, for all the sympathy I feel for the diminution of your paternal inheritance, which was at least not brought about by your fault.\nA great number of my subjects have made the most considerable sacrifices to the events of the time for the defence of the state, the compensation of which could be demanded with still greater equity if the resources of the state were sufficient for it.\nIf, moreover, I have compensated Generals\nNo. 10463 and 10,164.\nDispatched 4/2. 18.\nThe files are to be laid before me again after this cabinet order has gone out, in order then also to answer the letter of Prince [uncertain: Radziwill], Royal Highness."
+  },
+  {
+   "page": 2,
+   "en": "von Zastrow and von Sanitz for their lost donations [text lost], this was done without any reference to their former owners, to whom I indeed gladly granted the possession regained through the events of the time, but could never have the intention of making good, even at the cost of the state, a damage which they must regard solely as the consequence of their own action.\nIn the name of His Majesty."
+  }
+ ],
+ "text_english": "Berlin, 31 January 1818.\nTo\nCountess Michalina von Miączyńska,\nborn von Prusimska,\nat\nPoznań.\nThe many claims which are being raised against the state from all sides in the regained and new provinces are so considerable, and make such demands on the state funds, that I cannot comply with your request, put to me under 31 October of last year, for compensation for the loss which you have suffered on the estates of Kolno and Kamionna which have fallen again to your family, for all the sympathy I feel for the diminution of your paternal inheritance, which was at least not brought about by your fault.\nA great number of my subjects have made the most considerable sacrifices to the events of the time for the defence of the state, the compensation of which could be demanded with still greater equity if the resources of the state were sufficient for it.\nIf, moreover, I have compensated Generals\nNo. 10463 and 10,164.\nDispatched 4/2. 18.\nThe files are to be laid before me again after this cabinet order has gone out, in order then also to answer the letter of Prince [uncertain: Radziwill], Royal Highness.\n\nvon Zastrow and von Sanitz for their lost donations [text lost], this was done without any reference to their former owners, to whom I indeed gladly granted the possession regained through the events of the time, but could never have the intention of making good, even at the cost of the state, a damage which they must regard solely as the consequence of their own action.\nIn the name of His Majesty.",
+ "summary_en": "Cabinet order in the King's name to Michalina, drafted for Hardenberg, Berlin, 31 January 1818. The claims on the state are so many that her request for compensation for Kolno and Kamionna cannot be granted; the generals were compensated for donations they lost, without regard to the former owners.",
+ "summary_de": "Kabinettsorder im Namen des Königs an Michalina, Konzept, Berlin, 31. Januar 1818. Die Forderungen an den Staat seien so zahlreich, dass ihr Gesuch um Entschädigung für Kolno und Kamionna nicht erfüllt werden könne; die Generale seien für verlorene Donationen ohne Rücksicht auf die früheren Eigentümer entschädigt worden.",
+ "reading": {}
+}

@@ -1,7 +1,7 @@
 [
  {
   "place": "Berlin",
-  "count": 106,
+  "count": 113,
   "documents": [
    "ihagrrep7cnr3570-1",
    "ihagrrep7cnr1413-1",
@@ -104,6 +104,13 @@
    "iiihamdaiiinr12765-17",
    "iiihamdaiiinr12765-19",
    "iiihamdaiiinr12765-21",
+   "iharep74nr4680-7",
+   "iharep74nr4680-6",
+   "iharep74nr4680-3",
+   "iharep74nr4680-1",
+   "iharep74nr4680-2",
+   "iharep74nr4680-5",
+   "iharep74nr4680-13",
    "iiihamdaiiinr12366-1",
    "iiihamdaiiinr12366-2",
    "iiihamdaiiinr12765-22",
@@ -388,6 +395,39 @@
   ]
  },
  {
+  "place": "Posen",
+  "count": 27,
+  "documents": [
+   "ihagrrep7cnr1413-12",
+   "oe1bu14525-44",
+   "oe1bu14525-43",
+   "ihagrrep7cnr3709-1",
+   "ihagrrep7cnr3709-2",
+   "ihagrrep7cnr3709-7",
+   "oe1bu14525-37",
+   "oe1bu14525-38",
+   "oe1bu14525-27",
+   "oe1bu14525-35",
+   "oe1bu14525-34",
+   "oe1bu14525-15",
+   "oe1bu14525-16",
+   "oe1bu14525-17",
+   "oe1bu14525-28",
+   "oe1bu14525-26",
+   "oe1bu14525-12",
+   "oe1bu9454-139",
+   "oe1bu9454-141",
+   "oe1bu14526-22",
+   "oe1bu14526-23",
+   "iiihamdaiiinr12765-10",
+   "oe1bu9454-295",
+   "iharep74nr4680-11",
+   "iharep74nr4680-10",
+   "iharep74nr4680-12",
+   "iharep74nr4680-15"
+  ]
+ },
+ {
   "place": "Kalisz",
   "count": 26,
   "documents": [
@@ -417,35 +457,6 @@
    "apl399806603-3",
    "apl399806603-4",
    "apl399806603-5"
-  ]
- },
- {
-  "place": "Posen",
-  "count": 23,
-  "documents": [
-   "ihagrrep7cnr1413-12",
-   "oe1bu14525-44",
-   "oe1bu14525-43",
-   "ihagrrep7cnr3709-1",
-   "ihagrrep7cnr3709-2",
-   "ihagrrep7cnr3709-7",
-   "oe1bu14525-37",
-   "oe1bu14525-38",
-   "oe1bu14525-27",
-   "oe1bu14525-35",
-   "oe1bu14525-34",
-   "oe1bu14525-15",
-   "oe1bu14525-16",
-   "oe1bu14525-17",
-   "oe1bu14525-28",
-   "oe1bu14525-26",
-   "oe1bu14525-12",
-   "oe1bu9454-139",
-   "oe1bu9454-141",
-   "oe1bu14526-22",
-   "oe1bu14526-23",
-   "iiihamdaiiinr12765-10",
-   "oe1bu9454-295"
   ]
  },
  {
@@ -1004,6 +1015,34 @@
   "count": 1,
   "documents": [
    "iiihamdaiiinr12765-2"
+  ]
+ },
+ {
+  "place": "Nürnberg",
+  "count": 1,
+  "documents": [
+   "iharep74nr4680-4"
+  ]
+ },
+ {
+  "place": "Præ. 7",
+  "count": 1,
+  "documents": [
+   "iharep74nr4680-9"
+  ]
+ },
+ {
+  "place": "Pyrmont",
+  "count": 1,
+  "documents": [
+   "iharep74nr4680-8"
+  ]
+ },
+ {
+  "place": "Engers",
+  "count": 1,
+  "documents": [
+   "iharep74nr4680-14"
   ]
  },
  {

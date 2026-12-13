@@ -25,7 +25,7 @@ Konfiskation und Schenkung dauerten nur, solange die Ordnung dauerte, die sie
 hervorbrachte, also fielen die Schulden des Zwischenbesitzers mit seinem Titel, wenn die
 Güter zurückgegeben wurden.
 
-Sie eröffnete den Feldzug gegen Preußen selbst. Im Juni 1817 bat sie den Staatskanzler Fürst Hardenberg um Entschädigung für die Schulden auf den zurückerhaltenen Gütern ([ihre Bittschrift]({{ '/documents/iharep74nr4680/7/' | relative_url }})); im Januar 1818 antwortete er, der König könne sie nicht gewähren ([die Antwort]({{ '/documents/iharep74nr4680/13/' | relative_url }})). Im Januar 1819 verlangte sie, über den
+Sie eröffnete den Feldzug gegen Preußen selbst. Im Juni 1817 bat sie den Staatskanzler Fürst Hardenberg um Entschädigung für die Schulden auf den zurückerhaltenen Gütern ([ihre Bittschrift]({{ '/documents/iharep74nr4680/7/' | relative_url }})); im Januar 1818 antwortete der König, er könne sie nicht gewähren ([die Antwort]({{ '/documents/iharep74nr4680/13/' | relative_url }})). Im Januar 1819 verlangte sie, über den
 russischen Gesandten in Berlin, dass Preußen — das die Güter eingezogen und verschenkt
 hatte — die Hypotheken tilge; das Ministerium lehnte im Mai ab
 ([die Akte über ihre Forderung]({{ '/documents/iiihamdaiiinr12366/1/' | relative_url }})).

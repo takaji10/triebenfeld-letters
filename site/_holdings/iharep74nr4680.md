@@ -1,0 +1,36 @@
+---
+unit: "iharep74nr4680"
+title: "Miączyńska's request for compensation"
+lang: en
+permalink: "/sources/iharep74nr4680/"
+alt_url: "/de/quellen/iharep74nr4680/"
+has_about: true
+has_process: true
+about_lang: en
+process_lang: en
+---
+In 1807 Michalina Prusimska had her father's estates back, but two of them came back with other people's debts on them. Ten years later, now Countess Miączyńska, she asked the Prussian State Chancellor, Prince Hardenberg, and the King to make good the loss. This file of 1817 and 1818 holds her petitions, the opinions of two officials who disagreed, and the refusal. <!-- context -->
+
+### Historical background
+
+Antoni Prusimski's property had been confiscated after the rising of 1794 and given away in 1796, Trąbczyn, Kolno and Kamionna among it to Prince Hohenlohe, Pawłów to General von Sanitz. The new state that Napoleon set up in 1807 returned it to his daughter, and the Congress of Vienna of 1815 confirmed the property as it then stood. Prussia meanwhile had the Grand Duchy of Poznań back, with a president at Poznań. <!-- context -->
+
+### Contents
+
+**The request, June and July 1817.** Michalina told the story of her parents: her mother's illness, the journey to Italy, her father's condemnation in his absence and his death. She had the estates back burdened with 160,000 Reichsthaler charged on Kolno, the woods of Pawłów cut down, and a suit from General von Sanitz <span class="cite">[<a href="{{ '/documents/iharep74nr4680/7/' | relative_url }}">7</a>]</span>. She also wrote in French before leaving Berlin <span class="cite">[<a href="{{ '/documents/iharep74nr4680/3/' | relative_url }}">3</a>]</span>. Hardenberg passed the petition to the Justice Minister Kircheisen <span class="cite">[<a href="{{ '/documents/iharep74nr4680/1/' | relative_url }}">1</a>, <a href="{{ '/documents/iharep74nr4680/2/' | relative_url }}">2</a>]</span>.
+
+**Two opinions.** The president at Poznań, Zerboni di Sposetti, found that Kolno and Kamionna were worth about 120,000 Reichsthaler and burdened with 160,000, and suggested that the bank holding the debt cancel part of it against compensation <span class="cite">[<a href="{{ '/documents/iharep74nr4680/6/' | relative_url }}">6</a>]</span>. Kircheisen rejected this and the whole request: Prusimski had been a chief insurgent, his daughter had been treated leniently, and she was asking a present from the state her father had fought <span class="cite">[<a href="{{ '/documents/iharep74nr4680/5/' | relative_url }}">5</a>]</span>. He sent with it an extract naming the nobles who met at Smiłowice in August 1794, from where the rising in Kuyavia set out <span class="cite">[<a href="{{ '/documents/iharep74nr4680/5/' | relative_url }}">5</a>]</span>.
+
+**Refusal and appeal.** Hardenberg first put her off <span class="cite">[<a href="{{ '/documents/iharep74nr4680/4/' | relative_url }}">4</a>]</span> and then refused, sending her Kircheisen's opinion <span class="cite">[<a href="{{ '/documents/iharep74nr4680/8/' | relative_url }}">8</a>]</span>. She thanked him before she had it <span class="cite">[<a href="{{ '/documents/iharep74nr4680/9/' | relative_url }}">9</a>]</span>, then wrote to the King <span class="cite">[<a href="{{ '/documents/iharep74nr4680/10/' | relative_url }}">10</a>]</span> and again to Hardenberg, saying that the events held against her father had happened in her childhood and that others had been compensated <span class="cite">[<a href="{{ '/documents/iharep74nr4680/11/' | relative_url }}">11</a>]</span>. Princess Luise Radziwill took up her cause and enclosed Michalina's own letter to her <span class="cite">[<a href="{{ '/documents/iharep74nr4680/12/' | relative_url }}">12</a>]</span>.
+
+**The end, 1818.** A cabinet order in the King's name, drafted for Hardenberg, answered that the claims on the state were too many and that the generals had been compensated without regard to former owners <span class="cite">[<a href="{{ '/documents/iharep74nr4680/13/' | relative_url }}">13</a>]</span>. He told the Princess that the King had refused <span class="cite">[<a href="{{ '/documents/iharep74nr4680/14/' | relative_url }}">14</a>]</span>, and she acknowledged it <span class="cite">[<a href="{{ '/documents/iharep74nr4680/15/' | relative_url }}">15</a>]</span>.
+
+<!--prepared-->
+
+### Transcription
+
+Claude then compared the whole transcription with the scans and corrected it where the page is plain.
+
+### Translation and summaries
+
+Claude translated the documents into English. An automatic check confirms that every figure, name and mark of doubt survives into the English. Claude wrote the summaries, and a separate pass checked every statement against the document; a statement the document does not support was cut or weakened.

@@ -12,4 +12,4 @@ Antoni Prusimskis Vermögen war nach dem Aufstand von 1794 eingezogen und 1796 v
 
 **Ablehnung und Einspruch.** Hardenberg vertröstete sie zunächst [[4]] und lehnte dann ab, mit Kircheisens Gutachten [[8]]. Sie dankte ihm, ehe sie die Ablehnung hatte [[9]], schrieb dann an den König [[10]] und erneut an Hardenberg: Die ihrem Vater vorgehaltenen Ereignisse seien in ihre Kindheit gefallen, und andere seien entschädigt worden [[11]]. Prinzessin Luise Radziwill nahm sich ihrer an und legte Michalinas Schreiben an sie bei [[12]].
 
-**Das Ende, 1818.** Hardenberg antwortete, die Forderungen an den Staat seien zu zahlreich, und die Generale seien ohne Rücksicht auf frühere Eigentümer entschädigt worden [[13]]. Der Prinzessin teilte er mit, der König habe abgelehnt [[14]], und sie bestätigte den Empfang [[15]].
+**Das Ende, 1818.** Eine für Hardenberg entworfene Kabinettsorder im Namen des Königs antwortete, die Forderungen an den Staat seien zu zahlreich, und die Generale seien ohne Rücksicht auf frühere Eigentümer entschädigt worden [[13]]. Der Prinzessin teilte er mit, der König habe abgelehnt [[14]], und sie bestätigte den Empfang [[15]].

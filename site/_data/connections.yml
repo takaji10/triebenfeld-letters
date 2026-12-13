@@ -422,6 +422,10 @@ ihagrrep7cnr1413-13:
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
     permalink: /documents/ihagrrep7cnr3132/5/
     uid: ihagrrep7cnr3132-5
+  - label_de: I. HA Rep. 74, Nr. 4680, Dokument 7 (18. Juni 1817)
+    label_en: I. HA Rep. 74, Nr. 4680, document 7 (18 June 1817)
+    permalink: /documents/iharep74nr4680/7/
+    uid: iharep74nr4680-7
   - label_de: I. HA GR, Rep. 7 C, Nr. 1414, Dokument 2 (14. Dezember 1796)
     label_en: I. HA GR, Rep. 7 C, Nr. 1414, document 2 (14 December 1796)
     permalink: /documents/ihagrrep7cnr1414/2/
@@ -444,6 +448,10 @@ ihagrrep7cnr1414-2:
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
     permalink: /documents/ihagrrep7cnr3132/5/
     uid: ihagrrep7cnr3132-5
+  - label_de: I. HA Rep. 74, Nr. 4680, Dokument 7 (18. Juni 1817)
+    label_en: I. HA Rep. 74, Nr. 4680, document 7 (18 June 1817)
+    permalink: /documents/iharep74nr4680/7/
+    uid: iharep74nr4680-7
   - label_de: I. HA GR, Rep. 7 C, Nr. 1413, Dokument 13 (17. Februar 1798)
     label_en: I. HA GR, Rep. 7 C, Nr. 1413, document 13 (17 February 1798)
     permalink: /documents/ihagrrep7cnr1413/13/
@@ -484,6 +492,10 @@ ihagrrep7cnr3067-1:
 ihagrrep7cnr3132-5:
 - id: prusimski-wife-italy
   others:
+  - label_de: I. HA Rep. 74, Nr. 4680, Dokument 7 (18. Juni 1817)
+    label_en: I. HA Rep. 74, Nr. 4680, document 7 (18 June 1817)
+    permalink: /documents/iharep74nr4680/7/
+    uid: iharep74nr4680-7
   - label_de: I. HA GR, Rep. 7 C, Nr. 1413, Dokument 13 (17. Februar 1798)
     label_en: I. HA GR, Rep. 7 C, Nr. 1413, document 13 (17 February 1798)
     permalink: /documents/ihagrrep7cnr1413/13/
@@ -567,6 +579,25 @@ ihagrrep7cnr421-4:
     label_en: Oe 1 Bü 9454, document 286 (31 March 1815)
     permalink: /documents/oe1bu9454/286/
     uid: oe1bu9454-286
+iharep74nr4680-7:
+- id: prusimski-wife-italy
+  others:
+  - label_de: I. HA GR, Rep. 7 C, Nr. 3132, Dokument 5 (30. April 1803)
+    label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
+    permalink: /documents/ihagrrep7cnr3132/5/
+    uid: ihagrrep7cnr3132-5
+  - label_de: I. HA GR, Rep. 7 C, Nr. 1413, Dokument 13 (17. Februar 1798)
+    label_en: I. HA GR, Rep. 7 C, Nr. 1413, document 13 (17 February 1798)
+    permalink: /documents/ihagrrep7cnr1413/13/
+    uid: ihagrrep7cnr1413-13
+  - label_de: I. HA GR, Rep. 7 C, Nr. 1414, Dokument 2 (14. Dezember 1796)
+    label_en: I. HA GR, Rep. 7 C, Nr. 1414, document 2 (14 December 1796)
+    permalink: /documents/ihagrrep7cnr1414/2/
+    uid: ihagrrep7cnr1414-2
+  - label_de: III. HA MdA, III. Nr. 12366, Dokument 1 (20. Januar 1819)
+    label_en: III. HA MdA, III. Nr. 12366, document 1 (20 January 1819)
+    permalink: /documents/iiihamdaiiinr12366/1/
+    uid: iiihamdaiiinr12366-1
 iiihamdaiiinr12366-1:
 - id: fled-ringleaders-restitution-1807
   others:
@@ -584,6 +615,10 @@ iiihamdaiiinr12366-1:
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
     permalink: /documents/ihagrrep7cnr3132/5/
     uid: ihagrrep7cnr3132-5
+  - label_de: I. HA Rep. 74, Nr. 4680, Dokument 7 (18. Juni 1817)
+    label_en: I. HA Rep. 74, Nr. 4680, document 7 (18 June 1817)
+    permalink: /documents/iharep74nr4680/7/
+    uid: iharep74nr4680-7
   - label_de: I. HA GR, Rep. 7 C, Nr. 1413, Dokument 13 (17. Februar 1798)
     label_en: I. HA GR, Rep. 7 C, Nr. 1413, document 13 (17 February 1798)
     permalink: /documents/ihagrrep7cnr1413/13/

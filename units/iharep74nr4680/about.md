@@ -12,4 +12,4 @@ Antoni Prusimski's property had been confiscated after the rising of 1794 and gi
 
 **Refusal and appeal.** Hardenberg first put her off [[4]] and then refused, sending her Kircheisen's opinion [[8]]. She thanked him before she had it [[9]], then wrote to the King [[10]] and again to Hardenberg, saying that the events held against her father had happened in her childhood and that others had been compensated [[11]]. Princess Luise Radziwill took up her cause and enclosed Michalina's own letter to her [[12]].
 
-**The end, 1818.** Hardenberg answered that the claims on the state were too many and that the generals had been compensated without regard to former owners [[13]]. He told the Princess that the King had refused [[14]], and she acknowledged it [[15]].
+**The end, 1818.** A cabinet order in the King's name, drafted for Hardenberg, answered that the claims on the state were too many and that the generals had been compensated without regard to former owners [[13]]. He told the Princess that the King had refused [[14]], and she acknowledged it [[15]].

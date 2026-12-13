@@ -126,16 +126,20 @@ people:
     # Teki Dworzaczka c09 (1706): "Róży Trąmpczyńskiej, żony Andrzeja Otto
     # Tr." - Róża née Karśnicka, the family's by marriage.
     Trąmpczyńskiej: yes
-  amelang: {Amelang: yes}
-  beguelin: {Beguelin: yes}
+  amelang:
+    Amelang: yes
+  beguelin:
+    Beguelin: yes
   bernhard:
     Bernhard: "no: the Great St Bernard pass (Feuerbrände) and St Bernard of Clairvaux (Materialien), not the edition's Bernhard"
   bernhardi:
     Bernhardi: "no: Görne's Kriegsrath Bernhardi in Berlin before 1782 (Held), not the edition's Bergrath Bernhardi"
   bertrand:
     Bertrand: "no: the building inspector von Bertrand at Krotoszyn (Held), not Napoleon's General Bertrand"
-  beyme: {Beyme: yes}
-  bluecher: {Blücher: yes}
+  beyme:
+    Beyme: yes
+  bluecher:
+    Blücher: yes
   broniewski:
     # Minakowska (2026, Helena Zielonacka): the Bronisz family her page
     # carries - Wojciech Bronisz, cup-bearer (cześnik) of Żytomierz, and his
@@ -161,7 +165,8 @@ people:
     Danckelmanna: "no: the Silesian minister of justice Danckelmann, the King's commissioner at the takeover of 1793 (Muszyńska-Zygmańska 1947, p. 18), not the edition's vice-president at Poznań"
   dabrowski:
     Dąbrowski: "no: General Jan Henryk Dąbrowski and his son (Pachoński 1973), not the lessee Dąbrowski of Oe 1 Bü 9454"
-  dolffs: {Dolffs: yes}
+  dolffs:
+    Dolffs: yes
   friedrich-wilhelm-ii:
     Friedrich Wilhelm II.: yes
     Friedrich Wilhelms II.: yes
@@ -235,7 +240,8 @@ people:
     # on the schools of the Kalisch land for the Posen consistory about 1800 -
     # not the letters' Grimm either.
     Grimm: "no: Grimms Wörterbuch (Guradze) and the word Grimm, wrath (Feuerbrände 3-51); also Pastor Grimm of Stawiszyn (Kneifel 1964, p. 93), not the letters' Grimm"
-  hardenberg: {Hardenberg: yes}
+  hardenberg:
+    Hardenberg: yes
   haugwitz:
     Haugwitz:
       default: yes
@@ -274,6 +280,7 @@ people:
   knoblauch:
     Knoblauch: "no: Geheimer Finanzrath von Knoblauch in Berlin, once president at Białystok (Materialien p. 124); not shown to be the Knoblauch of 1803 in the edition"
   chemski:
+    "Chełmskie": "no: the Chełmskie Olędry near Pniewy (Rusiński 1947), a colony, not the family"
     # Chodyła (2015): Stanisław Chełmski, owner of Łukomia (Łukom) and Łomowo,
     # to whom part of Trąbczyn was handed over in 1771, and the party against
     # Antoni Prusimski in 1782: the family of the edition's entry.
@@ -310,7 +317,8 @@ people:
     # Ignacy's sale of 1766 "Stanisławowi Chełmskiemu". All four are he.
     Chełmskiemu: yes
     Chełmskim: yes
-  koeckritz: {Köck: yes}
+  koeckritz:
+    Köck: yes
   kosciuszko:
     # The person entry was added 2026-11-01 with the holding ossol2289
     # (the Kościuszko letter of 3 IX 1798); the pattern's hits in the
@@ -336,7 +344,8 @@ people:
     Kuh: "no: the word for a cow (Materialien p. 195)"
   kwilecki:
     Kwileck: "no: Count Kwilecki of Dobrojewo in the 1790s; not shown to be the justice of the peace at Konin of 1810"
-  larisch: {Larisch: yes}
+  larisch:
+    Larisch: yes
   lichnowski:
     # Muszyńska-Zygmańska (1947): the Prussian general and the infantry
     # regiment named for him in 1794 (pp. 34-35, 89, 130), not the edition's
@@ -397,7 +406,8 @@ people:
     Miączyńskiego: yes
     Miączyńskiemu: yes
     Miączyńskim: yes
-  napoleon: {Napoleon: yes}
+  napoleon:
+    Napoleon: yes
   neumann:
     Neumann: "no: the chamber assessor Neumann, the legation councillor Neumann and others; not shown to be Triebenfeld's steward at Bojadła"
   niemojewski:
@@ -438,8 +448,10 @@ people:
         # and Land Reforms, in the citation of his speech to the Sejm's budget
         # commission of 20 January 1938 (note 18); not Prince Józef.
         mielewczyk2017/52: "Juliusz Poniatowski, the minister of agriculture of 1938, in the citation of his speech; not Prince Józef"
-  pontanus: {Pontanus: yes}
-  prinz-george: {George: yes}
+  pontanus:
+    Pontanus: yes
+  prinz-george:
+    George: yes
   prittwitz:
     Prittwitz: "no: Frederick the Great's general and a lieutenant-colonel of the trains in 1806; not the official of the exchange of 1799"
   prusimska:
@@ -535,10 +547,12 @@ people:
     Repnin: yes
   koppe:
     Koppe: "no: Wilhelm Koppe, the SS and police leader in the Wartheland 1939-1943 (Encyclopedia of Camps and Ghettos 2012); not the secretary Koppe of the letters"
-  ruechel: {Rüchel: yes}
+  ruechel:
+    Rüchel: yes
   sacken:
     Sacken: "no: the grenadier battalion Sacken in 1806"
-  scharnhorst: {Scharnhorst: yes}
+  scharnhorst:
+    Scharnhorst: yes
   schenck:
     Schenk: "no: the word Schenk-Haus, an inn (Held p. 158)"
   schroeder:
@@ -568,7 +582,8 @@ people:
     Sommers: "no: the season, des Sommers, in summer"
   stade:
     Stade: "no: the editor Stadelmann (Preussens Könige ...), cited by Wąsicki (1953)"
-  stein: {v. Stein: yes}
+  stein:
+    v. Stein: yes
   stenger:
     # Claude's identification, accepted by the editor (2026-10-19): Guradze's
     # Justizkommissarius Stenger "in Unruhstadt" (1798) is the Criminal Rath
@@ -657,7 +672,8 @@ people:
       except:
         feuerbraende1807/1-101: "the regiment Zastrow, not the general"
         feuerbraende1807/1-115: "the battalion Zastrow, not the general"
-  zerboni: {Zerboni: yes}
+  zerboni:
+    Zerboni: yes
   kalckreuth:
     # Łukasiewicz (1997), p. 45: a name in the list of the donataries' debts
     # (345 375 thalers), no first name. Not read as the edition's General
@@ -778,6 +794,7 @@ people:
     # Triebenfeld (oe1bu9454).
     Kunkel: "no: Gottfried Kunkel, church elder at Slesin (Kneifel 1937); not the Kunckel of the Triebenfeld correspondence"
   zelmer:
+    "Cellmer": "no: the cantor E. Cellmer of 1912-1918 (Słowiński 2023); nothing shows he belongs to the Zelmer family of the edition"
     # Kneifel (1937) pp. 253 and 256: Heinrich Zelmer, elder of the church
     # council of Zagórów (1875, elected again 1882) — the parish of the
     # Trąbczyn Olęder settlement, so presumably of the family the edition
@@ -802,7 +819,8 @@ places:
   # The town in the Dobrzyń land (added as a place 2026-11-19 for I. HA GR,
   # Rep. 7 C, Nr. 3067): every hit is that town - Breyer (1935), Kneifel
   # (1964), Muszyńska (1947), the Słownik geograficzny ("pow. rypiński").
-  rypin: {Rypin: yes}
+  rypin:
+    Rypin: yes
   wierzbno:
     # Teki Dworzaczka c10 (1720): "Wierzbno i Brzezno w p. pozn." - the Prusimski estates of the decree of 1784; the regest puts them in the district of Poznań, which bears on the open question of which Wierzbno (reference/places.yml).
     Wierzbno: yes
@@ -813,7 +831,9 @@ places:
   # Kraus (2001) p. 42: "die Herrschaften Betsche, Zogorowo, Trobczyn, Botkowo
   # und Winiec weit unter Wert wieder verkauft" — the lordships the prince
   # sold; the edition's documents write the village's name Botkowo as well.
-  batkowo: {Botkowo: yes}
+  batkowo:
+    "Bądkowo": "no: the parish of Bądkowo in the Lipno district"
+    Botkowo: yes
   betsche:
     Betsche: yes
     # Rusiński (1947), the annex table (p. 123): Pszczew as the estate of the
@@ -834,7 +854,8 @@ places:
     # Kneifel (1937) p. 55: "der Grieche Claudius Ptolomaios aus Alexandrien",
     # Ptolemy of Alexandria, not the settlement.
     Alexandrien: "no: Claudius Ptolemy of Alexandria (Kneifel 1937), not the settlement"
-  dormowo: {Dormowo: yes}
+  dormowo:
+    Dormowo: yes
   brzezno:
     # Breyer (1938) p. 17: the hamlets "Briesner Buden" on the road
     # Koło-Konin arose after 1830 "vom Gute Brzezno aus" - an estate in the
@@ -845,8 +866,10 @@ places:
   drzewce:
     Drzewce: yes
     Drzewiecki: "no: a surname in the list of the Pyzdry Olęders (Chodyła 2015)"
-  glazewo: {Gloszewo: yes}
+  glazewo:
+    Gloszewo: yes
   lisewska-kolonia:
+    "Lisewska Kolonia": true
     # Chodyła (2015) p. 319 [the passage]: "wieś zwana dziś Kolonia Lisewo",
     # founded with German Lutheran settlers in the South Prussian years, not
     # an Olęder settlement - the colony itself. The bare "Lissewo" of Kneifel
@@ -854,11 +877,19 @@ places:
     # editor, 2026-10-28).
     Kolonia Lisewo: yes
   gradzyn:
+    "Grądzynlia": true
+    "Grądzyn": true
+    "Grądziki": "no: Grądziki in the Ostrów district"
+    "Grądzik": "no: Grądzik near Żmigród"
+    "Grądzie": "no: a cross-reference to Grądy in the place-name dictionary"
+    "Grądzice": "no: Grądzice in the Ostrów district"
+    "Grądzeii": true
     # Grądzeń is the modern name of the place, Grądzyń a variant (the
     # editor, 2026-10-28): Chodyła (2015), the list of the Olęder
     # settlements; Nazwy miejscowe Polski, the name's history.
     Grądzeń: yes
-  heilbronn: {Heilbronn: yes}
+  heilbronn:
+    Heilbronn: yes
   grodziec:
     # Added as a place 2026-10-21 (editor). Every hit read: the village near
     # Rychwał, its Catholic and Lutheran parishes, the estate ("dóbr Grójca
@@ -869,6 +900,8 @@ places:
     Grodźca: yes
     Grodźcu: yes
   rogal:
+    "Rogale": "no: villages named Rogale elsewhere"
+    "Rogal": true
     # Breyer (1935, "Mutterland") pp. 85 and 97: "des Thorner und Rogaler
     # (Königsberger) Gesangbuches" - the Königsberg hymn-book named after
     # the pietist Georg Friedrich Rogall, not the place.
@@ -885,6 +918,7 @@ places:
     Rzgów: yes
     Rzgowo: yes
   imielno:
+    "Imielna": true
     # Chodyła (2015): the Olęder settlement Imielno in the parish of Zagórów,
     # on the Łukom estate: the edition's Imielno, Łukom's neighbour.
     Imielno: yes
@@ -985,7 +1019,8 @@ places:
     # and the administration of Schlawentzitz — the edition's Sławięcice of
     # the Prince's majorat; the form is among its listed variants.
     Schlawentzitz: yes
-  polajewo: {Polajewo: yes}
+  polajewo:
+    Polajewo: yes
   stoki:
     Stocki: yes
     Stoki: yes
@@ -1019,6 +1054,8 @@ places:
   tarmowo:
     Tarnowo: "no: the Tarnowo two miles from Posen given to Lüttichau and Grävenitz; not shown to be the Tarnowo of the Prince's grant of 1797"
   trabczyn:
+    "Trabczyn": true
+    "Drommin": true
     # The Słownik geograficzny's old forms in the head of its Trąbczyn entry
     # (c22: "r. 1240 Trampczino ... w XVI w. Trampczyno"), matched since the
     # register's pattern was widened (the editor, 2026-11-27).
@@ -1100,10 +1137,15 @@ places:
     Wolicki: "no: the family name Wolicki"
 
   # Other places (not shown on the site).
-  ansbach: {Ansbach: yes}
-  bayern: {Baiern: yes, Bayern: yes}
-  bayreuth: {Bayreuth: yes}
+  ansbach:
+    Ansbach: yes
+  bayern:
+    Baiern: yes
+    Bayern: yes
+  bayreuth:
+    Bayreuth: yes
   berlin:
+    "Berling": "no: Reinhold Berling, an author, not the city"
     Berl: "no: the Berlin bushel, a measure"
     Berlin: yes
     # Muszyńska-Zygmańska (1947): the city.
@@ -1133,6 +1175,7 @@ places:
     # Łukasiewicz (1997), p. 32 n. 6: the imprint of Bussenius's book.
     Heidelberg: "no: the imprint of a cited book"
   bialobrzeg:
+    "Bialobrzeg": true
     # Chodyła (2015), Tab. 2: "Hollendry Wrąbczyńskie z młynem Białobrzeg",
     # the mill by Wrąbczynek: the edition's Biala Brzig bey Wrąbczynek.
     Białobrzeg: yes
@@ -1143,7 +1186,8 @@ places:
     # Muszyńska-Zygmańska (1947): "pod Białobrzegami" in the retreat of 1794
     # (p. 124); not shown to be the edition's village by Wrąbczynek.
     Białobrzegami: "no: a place in the retreat of 1794 (Muszyńska-Zygmańska 1947, p. 124), not shown to be the edition's Białobrzeg by Wrąbczynek"
-  boehmen: {Böhmen: yes}
+  boehmen:
+    Böhmen: yes
   breslau:
     Breslau: yes
     Breslauer:
@@ -1168,7 +1212,8 @@ places:
     Brzeg: "no: the Polish word brzegi, banks (Paciorkowski)"
   bruenn:
     Brünn: "no: the author von Brünneck, cited by Guradze"
-  bologna: {Bologna: yes}
+  bologna:
+    Bologna: yes
   brzesc:
     Brzesc: yes
     Brześć: yes
@@ -1186,16 +1231,24 @@ places:
     # NEEDS_CONFIRMATION). The pattern takes the stem, so the surface is
     # "Brześc"; it is found in this work only.
     Brześc: "no: Brześć on the Bug (Brest), not Brześć Kujawski"
-  charlottenburg: {Charlottenburg: yes}
-  cosel: {Cosel: yes}
-  crossen: {Crossen: yes}
-  czestochowa: {Czenstochau: yes}
-  dolsk: {Dolzig: yes, Dolskiem: yes}
+  charlottenburg:
+    Charlottenburg: yes
+  cosel:
+    Cosel: yes
+  crossen:
+    Crossen: yes
+  czestochowa:
+    Czenstochau: yes
+  dolsk:
+    Dolzig: yes
+    Dolskiem: yes
   dresden:
     Dresde: yes
     Dresden: yes
     Drezna: yes
-  erfurt: {Erfurt: yes, Erfurth: yes}
+  erfurt:
+    Erfurt: yes
+    Erfurth: yes
   frankfurt-an-der-oder:
     Frankfurt:
       default: yes
@@ -1211,8 +1264,11 @@ places:
       default: yes
       except:
         feuerbraende1807/3-10: "Frankfurt am Main"
-  frankreich: {Frankreich: yes, Frankreichs: yes}
-  glatz: {Glatz: yes}
+  frankreich:
+    Frankreich: yes
+    Frankreichs: yes
+  glatz:
+    Glatz: yes
   glogau:
     Glogau: yes
     Glogauer: yes
@@ -1220,7 +1276,8 @@ places:
     Glogauischen: yes
     Glogaus: yes
     Glogauschen: yes
-  havelberg: {Havelberg: yes}
+  havelberg:
+    Havelberg: yes
   holland:
     # Kneifel (1964) p. 40: "Dembina-Holland" and "Koneck-Holland", colonies
     # whose names carry the word, not the country.
@@ -1228,9 +1285,13 @@ places:
       default: yes
       except:
         kneifel1964/40: "the colonies Dembina-Holland and Koneck-Holland, named with the word, not the country"
-  ingelfingen: {Ingelfingen: yes}
-  italien: {Italien: yes}
-  jena: {Jena: yes}
+  ingelfingen:
+    "Ingelfingel": "no: the colony Ingelfingen near Zagórów, later Anielewo, not the town in Württemberg"
+    Ingelfingen: yes
+  italien:
+    Italien: yes
+  jena:
+    Jena: yes
   kalisz:
     # The Latin and older forms the place index learnt on 2026-11-27 (the editor: index the Latin adjectives).
     Calisch: yes
@@ -1254,11 +1315,16 @@ places:
     # the Izydorek map's own title (p. 56); the Governorate named from the
     # town, as the other works' "Guberni Kaliskiej" would be.
     Kaliszskoj: yes
-  karge: {Karge: yes}
+  karge:
+    Karge: yes
   kempen:
     Kempen: yes
-  kiew: {Kijow: yes}
-  koenigsberg: {Königsberg: yes, Königsberger: yes, Königsbergischen: yes}
+  kiew:
+    Kijow: yes
+  koenigsberg:
+    Königsberg: yes
+    Königsberger: yes
+    Königsbergischen: yes
   konin:
     Konin: yes
     Koninko: "no: Koninko Olędry, a settlement near Poznań that did not exist (Rusiński 1947, p. 15), not Konin"
@@ -1279,8 +1345,11 @@ places:
     # Grabienice map's own title (p. 56) - the district the village lies in,
     # a statement of geography and not a heading; unlike "Koniński" above.
     Konińskim: yes
-  ladek: {Lądek: yes}
+  ladek:
+    Lądek: yes
   kopojno:
+    "Kopoyno": true
+    "Kopayno": true
     Kopojno: yes
   lad:
     # Kneifel (1937) pp. 248 f.: the Cistercian monastery of Ląd on the
@@ -1303,6 +1372,13 @@ places:
       except:
         werner1904/423: "only the birthplace and government district of the parish's pastors, an incidental mention"
   lukom:
+    "Łukomską": "no: Huta Łukomska, a village named after Łukom; not Łukom itself"
+    "Łukomla": "no: Łukomla in the government of Mohylew"
+    "Łukoml": "no: Łukoml, another place"
+    "Łukomką": "no: the river of Łukoml in the government of Mohylew"
+    "Łukomko": "no: Łukomko in the Rypin district"
+    "Łukomka": "no: a river in the Sienno district"
+    "Lukome": true
     Lukomska: "no: Huta Łukomska, a village named after Łukom; not Łukom itself"
     Łukomska: "no: Huta Łukomska, a village named after Łukom; not Łukom itself (Szwiec 2009)"
     Łukom: yes
@@ -1314,26 +1390,42 @@ places:
     Łukomski: "no: Ksawery Łukomski, the partisan of 1794 (Muszyńska-Zygmańska 1947), a surname, not the settlement"
     Łukomskiego: "no: Ksawery Łukomski, the partisan of 1794 (Muszyńska-Zygmańska 1947), a surname, not the settlement"
   lukomia:
+    "Łukomin": "no: the mill settlement Łukomin, ruled under Łukomin"
+    "Łukomiem": "no: a meadow name of 1578; the form does not show whether Łukom or Łukomia is meant"
+    "Łukomie": "no: the parish of Łukomie in the Rypin district"
     Łukomia: yes
     # Boniecki (1900): "części Łukomi", "nabywca Łukomi", "właściciela Łukomi",
     # the genitive of the estate.
     Łukomi: yes
-  magdeburg: {Magdeburg: yes}
+  magdeburg:
+    Magdeburg: yes
   mariantow:
+    "Maryantów": true
+    "Maryantowem": true
     Mariantów: yes
-  mecklenburg: {Mecklenburg: yes}
-  memel: {Memel: yes}
-  miedzyrzecz: {Meseritz: yes, Meseritzer: yes, Międzyrzecz: yes, Międzyrzecza: yes}
+  mecklenburg:
+    Mecklenburg: yes
+  memel:
+    Memel: yes
+  miedzyrzecz:
+    Meseritz: yes
+    Meseritzer: yes
+    Międzyrzecz: yes
+    Międzyrzecza: yes
   myslowice:
     # Muszyńska-Zygmańska (1947): the town in Silesia, the Prussian battalion
     # sent there from Namysłów in 1794 (p. 27).
     Mysłowic: yes
-  naumburg: {Naumburg: yes}
-  neuchatel: {Neufchatel: yes}
-  neusalz: {Neusalz: yes}
+  naumburg:
+    Naumburg: yes
+  neuchatel:
+    Neufchatel: yes
+  neusalz:
+    Neusalz: yes
   neustadt:
     Neustadt: "no: Neustadt an der Dosse in Brandenburg (the mirror works); not shown to be the edition's Neustadt"
   olesnica:
+    "Olesnicza": true
     Oleśnica: yes
     # Muszyńska-Zygmańska (1947): the Silesian town Oleśnica (Oels), the
     # cavalry moved from there and the town in the list of Silesian border
@@ -1348,13 +1440,15 @@ places:
         chodyla2015/34: "Adam Oppeln Bronikowski, owner of Żychlin: a family name, not the town"
         muszynska1947/17: "Oppeln Bronikowski, president of the Piotrków Chamber: a family name, not the town"
   osiny:
+    "Osina": "no: Osina near Bychawa"
     # Chodyła (2015): Osiny, a village of the Trąbczyn estate (the inspection of 1754).
     Osin: yes
     Osiny: yes
   ostrow:
     Ostrow: "no: the district of Ostrów, a settler's home in Breyer's table of 1860; not shown to be the edition's Ostrów"
     Ostrów: "no: Ostrów by Sławsk, an island in the Warta marsh (Breyer 1938)"
-  paris: {Paris: yes}
+  paris:
+    Paris: yes
   pommern:
     # The settlers' Pomerania of Breyer's tables stands; Werner (1904) names
     # it only as the birthplace of one pastor of the parish of Wreschen.
@@ -1391,7 +1485,10 @@ places:
         # province - none the town as the edition's place.
         werner1904/front: "the title page: the province and the Consistory's province, and the reviser's church, not the town"
         werner1904/422: "the heading's Diözese Posen I., the church district of the evangelical church province, not the town"
-  potsdam: {Potsdam: yes, Potsdammer: yes, Potsdamscher: yes}
+  potsdam:
+    Potsdam: yes
+    Potsdammer: yes
+    Potsdamscher: yes
   prag:
     # Muszyńska-Zygmańska (1947): Praga, the suburb of Warsaw stormed by
     # Suvorov on 4 November 1794 (p. 123), not Prague.
@@ -1399,7 +1496,8 @@ places:
       default: yes
       except:
         muszynska1947/123: "Praga, the suburb of Warsaw stormed in 1794 (Muszyńska-Zygmańska 1947), not Prague"
-  pressburg: {Preßburg: yes}
+  pressburg:
+    Preßburg: yes
   pyzdry:
     # The Latin and Polish case forms, 2026-11-27.
     Pyzdrach: yes
@@ -1427,9 +1525,12 @@ places:
     Rußlands: yes
     Rußlandsoperationslinie: yes
     Russlandfieber: "no: the \"Russia fever\", the emigration to Russia; names no place"
-  sachsen: {Sachsen: yes}
-  sagan: {Sagan: yes}
-  schlesien: {Schlesien: yes}
+  sachsen:
+    Sachsen: yes
+  sagan:
+    Sagan: yes
+  schlesien:
+    Schlesien: yes
   skokum:
     Skokom: yes
     # Kneifel (1937) p. 258, the print's spelling "Skokum" in the list of
@@ -1444,24 +1545,40 @@ places:
     Sokolnik: "no: a village of the parish of Wreschen near Września; not the edition's Amt Sokolnik by Wieruszów"
   sommerfeld:
     Sommerfeld: "no: the surname of settlers in Breyer's tables"
-  st-petersburg: {Petersbourg: yes, Petersburg: yes, Petersburger: yes, Petersburgu: yes}
-  stettin: {Stettin: yes}
-  suedpreussen: {Süd-Preussen: yes, Süd-Preußen: yes, Südpreussen: yes, Südpreußen: yes}
+  st-petersburg:
+    Petersbourg: yes
+    Petersburg: yes
+    Petersburger: yes
+    Petersburgu: yes
+  stettin:
+    Stettin: yes
+  suedpreussen:
+    Süd-Preussen: yes
+    Süd-Preußen: yes
+    Südpreussen: yes
+    Südpreußen: yes
   swiatniki:
     # Breyer 1938, p. 10: the service village of the Ląd monastery, as the
     # edition's own note on the "sanctuarii" of 1261 takes it; the Świątniki
     # by Zagórów (the editor, 2026-11-28, to-do t934)
     Swiątniki: yes
     Świątniki: yes
-  teutschland: {Deutschland: yes, Deutschlande: yes, Deutschlands: yes, Teutschlande: yes}
-  torun: {Thorn: yes}
+  teutschland:
+    Deutschland: yes
+    Deutschlande: yes
+    Deutschlands: yes
+    Teutschlande: yes
+  torun:
+    Thorn: yes
   ulm:
     Ulm:
       default: yes
       except:
         materialien1861/182: "Neu-Ulm, a colonists' village"
-  ungarn: {Ungarn: yes}
-  unruhstadt: {Unruhstadt: yes}
+  ungarn:
+    Ungarn: yes
+  unruhstadt:
+    Unruhstadt: yes
   venedig:
     Venedig: yes
     Venise:
@@ -1490,15 +1607,19 @@ places:
       default: "no: a place of publication in the bibliographies and notes (Mączak 1968, Szwiec 2009)"
       except:
         wasicki1953/161: "the domain office of Warsaw in the table of colonies"
-  wartenberg: {Wartenberg: yes, Wartenbergu: yes}
-  weimar: {Weimar: yes}
+  wartenberg:
+    Wartenberg: yes
+    Wartenbergu: yes
+  weimar:
+    Weimar: yes
   wielun:
     Vielun: yes
     Wieluń: yes
     # Guradze: a field near a place Wielun in a Latin charter, not shown to
     # be the town. (Kneifel 1964 prints the town Wieluń, pp. 102, 123, 165.)
     Wielun: "no: a field near a place Wielun in a Latin charter quoted by Guradze; not shown to be the town"
-  wien: {Wien: yes}
+  wien:
+    Wien: yes
   wieruszow:
     Wieruszów: "no: the village of Wieruszów in the commune of Gosławice by Konin (Breyer); not the town by Sokolniki of the edition's letters"
     # Kneifel (1937) p. 173 writes the same village Wieruszew, in the list
@@ -1548,6 +1669,7 @@ places:
     # state acting.
     Wurtemberg: "no: the Prince of Württemberg, the donatary debtor, not the state"
   zagorowo:
+    "Zagórowem": true
     Zagorow: yes
     Zagorów: yes
     Zagórow: yes
@@ -1593,3 +1715,7 @@ places:
   smilowice:
     # Antoni Prusimski's Kuyavian estate (Pachoński 1982). Added 2026-12-01 (t111).
     Śmiłowicach: yes
+  kassel:
+    "Kassel": "no: Kassel as the place of publication of a hymn book"
+  lukomin:
+    "Łukomin": true
