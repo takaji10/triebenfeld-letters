@@ -109,3 +109,6 @@ when rulings.yml is written.
   with text; 0027 right is wholly struck) and the spot sheet of 12 rows put to
   the editor (intake/spot_sheet.py). Next: apply the answers, unit.yml and
   rulings.yml, English, summaries, claim check, site pieces, push both holdings.
+- 0027 right is struck through from top to bottom and is not a page of the
+  holding (2026-12-13; it has no transcribed text). Offered to the editor with
+  the other struck passages.
