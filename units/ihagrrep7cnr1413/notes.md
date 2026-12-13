@@ -84,3 +84,16 @@ Claude settles each difference on an enlarged crop.
   the page decides. The writer's mistakes stand ("conffiée", "risource",
   "soutient", "Quelque soit", "négligeance").
 
+### Where the reading stands (2026-12-13)
+
+- intake/readers/: the sub-agents' files as they wrote them (two per set of
+  pages; pilot = test pages, g1 to g3, g2a/g2b, fr_reader, d1 and d2 = drafts).
+  A file there is not settled text.
+- intake/reading/: the settled pages, one file each, notes in <page>_note.txt.
+- Settled: all written pages but the nine drafts (0002, 0004, 0010 right, 0011
+  left, 0014, 0019, 0020, 0021, 0030 right) and the cover. A page with no file
+  in intake/reading/ is not read.
+- To settle a set: compare the two files line by line (intake/compare.py), cut
+  strips (intake/bands.py) and read the disputed lines from the page images.
+- Nr. 4680: pages cut; nothing read.
+
