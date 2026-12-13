@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 3 decision, 5 task, 14 claude, 8 waiting.
+29 open: 2 decision, 5 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -50,16 +50,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       with the labelling page, so that a reader of the map can see where the burial
       ground lay. The labelling page already offers the ten cemeteries by name in its
       Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
-
-- [ ] **Change the Lusnie Olędry sentence about maps** (`t968-lusnie-text-and-von-pfau`, decision). You linked the lower "Holl." on von Pfau 1770 to Lusnie Olędry, as uncertain. The
-      entry's own text still says that no known map records the place, apart from the
-      lost map drawn for the border commission of 1775, so the page now says two
-      different things. The proposed sentence: "No known map names Lusnie Olędry; an
-      unnamed Holl. on von Pfau 1770 may show it, and a map drawn for the 1775 border
-      commission by Reverend Benedict Woronowski has not survived." The map is also a
-      year older than 1771, the date the entry gives for the settlement.
-      Options: Use the proposed sentence / Leave the text as it is
-      Concerns: [Lusnie Olędry](/places/lusnie-oledry/)
 
 ## The reading guide to the court books
 

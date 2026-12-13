@@ -2602,8 +2602,3 @@ Thirteen saved files, imported 2026-12-13. Open:
   from them on the Słupca map of 1957 (38 m to 95 m at those points) and on
   Trójwiorstówki 1880 (188 m to 290 m).
 
-- **Lusnie Olędry and von Pfau 1770** (2026-12-13): the entry's text says the
-  place is on no known map but the lost map of 1775, and dates the settlement
-  from 1771; von Pfau, now linked as uncertain, is of 1770. The editor's text is
-  unchanged.
-

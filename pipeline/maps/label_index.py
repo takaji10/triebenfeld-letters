@@ -122,11 +122,20 @@ def main():
         m = maps[key]
         n = find.get(key, 0)
         rms = None
+        warped = 0    # control points from the editor's georeferencing on MapWarper
         geo = ROOT / "maps" / key / "georef.yml"
         if geo.is_file():
             g = yaml.safe_load(geo.read_text(encoding="utf-8")) or {}
             f = g.get("fit") or {}
             rms = f.get("rms_m")
+            # `hand` rows are a second MapWarper sheet's points (Richter 1843)
+            warped = sum(1 for p in g.get("gcps") or [] if p.get("from") in ("mapwarper", "hand"))
+        if warped >= 3:
+            mw = f"<span class='pub'>yes</span><div class='y'>{warped} points</div>"
+        elif warped:
+            mw = f"<span class='todo'>too few</span><div class='y'>{warped} points, 3 needed</div>"
+        else:
+            mw = "<span class='todo'>no, to geolocate</span>"
         if rms is not None:
             gstat = f"fitted (RMS {rms} m)"
         else:
@@ -143,6 +152,7 @@ def main():
             f"<div class='y'>{m.get('year')} · {m.get('kind', '—')}"
             f"{', crop' if m.get('crop') else ''}</div></td>"
             f"<td class='s'>{status}</td>"
+            f"<td class='w'>{mw}</td>"
             f"<td><a href='{key}/index.html'>open the sheet</a></td>"
             f"<td class='o'>{overlay}</td>"
             f"<td class='n'>{n}</td>"
@@ -153,7 +163,7 @@ def main():
 <title>Label the maps</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body{font:14px/1.45 system-ui,Segoe UI,Arial,sans-serif;color:#222;margin:24px auto;max-width:1100px;padding:0 16px}
+body{font:14px/1.45 system-ui,Segoe UI,Arial,sans-serif;color:#222;margin:24px auto;max-width:1240px;padding:0 16px}
 h1{font-size:20px;margin:0 0 4px}
 .sub{color:#666;margin-bottom:14px}
 table{border-collapse:collapse;width:100%}
@@ -166,7 +176,7 @@ td.x{font-size:13px}
 .y{font-size:12px;color:#777}
 .note{color:#444}
 a{color:#0a5da8;text-decoration:none}a:hover{text-decoration:underline}
-td.s{width:130px;font-size:13px}
+td.s{width:130px;font-size:13px}td.w{width:110px;font-size:13px}
 .pub{color:#2a7a2a;font-weight:600}.todo{color:#a8551e;font-weight:600}
 .warn{background:#fff3f0;border:1px solid #e0b3a8;border-radius:4px;padding:8px 12px;margin:10px 0;font-size:13px}
 </style></head><body>
@@ -176,9 +186,11 @@ cemeteries among them) can be added to any sheet. Work through them in any
 order; the work is kept in the browser per sheet. <b>Save</b> each sheet's
 file when it is done and tell Claude the file names. <kbd>N</kbd> marks a
 name with no symbol; the form field takes the lettering as the map spells it.
-A published sheet opens with its marks already on it.</div>
+A published sheet opens with its marks already on it. <b>MapWarper</b>
+says whether the map has your control points there; a map marked "no" is
+still to be geolocated (tell Claude its MapWarper number afterwards).</div>
 <table>
-<tr><th>Map</th><th>Status</th><th>Label page</th><th>Overlay</th><th>To find</th><th>Georeference</th><th>Notes</th></tr>
+<tr><th>Map</th><th>Status</th><th>MapWarper</th><th>Label page</th><th>Overlay</th><th>To find</th><th>Georeference</th><th>Notes</th></tr>
 ROWS
 </table>
 </body></html>

@@ -2209,35 +2209,6 @@ kirchol:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-045
-koczogowa:
-  appearances:
-  - map: vonpfau1770
-    cited_as: von Pfau 1770
-    year: 1770
-    in_project: true
-    form: Koczogowa
-    note: Only one map noted this feature
-    note_de: null
-    label: vonpfau1770-005
-    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-005.jpg
-    refs: []
-  - map: gilly1802
-    cited_as: Gilly 1802
-    year: 1802
-    in_project: true
-    form: null
-    note: Possibly located at Łukom, which was recorded as having a mill
-    note_de: null
-    label: null
-    crop: null
-    refs: []
-  maps_on_site:
-  - map: vonpfau1770
-    cited_as: von Pfau 1770
-    label: vonpfau1770-005
-  - map: gilly1802
-    cited_as: Gilly 1802
-    label: null
 kolonia-wrabczyn:
   appearances:
   - map: richter1843
@@ -3265,6 +3236,16 @@ lukom:
     label: lukom1766-014
     crop: /assets/maps/crops/lukom1766/lukom1766-014.jpg
     refs: []
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    year: 1770
+    in_project: true
+    form: Koczogowa
+    note: 'uncertain: "Koczogowa" could be the name of the mill at Łukom'
+    note_de: 'unsicher: „Koczogowa“ könnte der Name der Mühle von Łukom sein'
+    label: vonpfau1770-005
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-005.jpg
+    refs: []
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
@@ -3359,6 +3340,9 @@ lukom:
   - map: lukom1766
     cited_as: Łukom 1766
     label: lukom1766-014
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    label: vonpfau1770-005
   - map: perthees1798
     cited_as: Perthées 1798
     label: perthees1798-030

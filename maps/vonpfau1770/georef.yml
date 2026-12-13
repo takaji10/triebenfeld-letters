@@ -12,25 +12,26 @@ gcps: []
 fit:
   transformation: polynomial
   order: 1
-  n: 17
-  rms_m: 1134.68
+  n: 18
+  rms_m: 1125.86
   from: marks
-  inverse_rms_px: 150.9
+  inverse_rms_px: 147.6
   residuals_m:
-    mk-vonpfau1770-003: 429.79
-    mk-vonpfau1770-007: 538.58
-    mk-vonpfau1770-011: 1237.84
-    mk-vonpfau1770-013: 2170.3
-    mk-vonpfau1770-015: 1766.0
-    mk-vonpfau1770-017: 346.54
-    mk-vonpfau1770-023: 814.24
-    mk-vonpfau1770-025: 708.75
-    mk-vonpfau1770-029: 797.58
-    mk-vonpfau1770-031: 1363.67
-    mk-vonpfau1770-037: 250.4
-    mk-vonpfau1770-039: 1873.04
-    mk-vonpfau1770-041: 435.21
-    mk-vonpfau1770-043: 788.61
-    mk-vonpfau1770-045: 780.93
-    mk-vonpfau1770-047: 1590.57
-    mk-vonpfau1770-051: 865.14
+    mk-vonpfau1770-003: 357.96
+    mk-vonpfau1770-005: 901.96
+    mk-vonpfau1770-007: 504.3
+    mk-vonpfau1770-011: 1254.42
+    mk-vonpfau1770-013: 2229.03
+    mk-vonpfau1770-015: 1630.7
+    mk-vonpfau1770-017: 304.7
+    mk-vonpfau1770-023: 880.81
+    mk-vonpfau1770-025: 696.93
+    mk-vonpfau1770-029: 855.74
+    mk-vonpfau1770-031: 1380.17
+    mk-vonpfau1770-037: 247.29
+    mk-vonpfau1770-039: 1859.61
+    mk-vonpfau1770-041: 456.75
+    mk-vonpfau1770-043: 824.58
+    mk-vonpfau1770-045: 782.28
+    mk-vonpfau1770-047: 1580.24
+    mk-vonpfau1770-051: 954.01

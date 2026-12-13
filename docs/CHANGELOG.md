@@ -6790,3 +6790,10 @@ sources-icon.html`).
 - von Pfau 1770, all marked uncertain: Kuzoi = Huta Łukomska; the upper
   "Holl." = Trąbczyńskie Stare Olędry; the lower = Lusnie Olędry. The Kuzoi and
   Hollendry pages removed (the editor: no pages of their own).
+
+## 2026-12-13: Koczogowa, Lusnie Olędry, the list of maps
+
+- Koczogowa (von Pfau) linked to Łukom as uncertain; its page removed.
+- The Lusnie Olędry page says that von Pfau is older than the settlement and
+  that the link is an assumption.
+- The list of maps to label has a MapWarper column.

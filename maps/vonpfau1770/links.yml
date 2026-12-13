@@ -1,7 +1,9 @@
 # Which place a label of this map is, where the editor ruled after marking it
 # (read by pipeline/maps/import_labels.py; wins over the saved file).
 # The editor, 2026-12-13, all uncertain: Kuzoi = Huta Łukomska; the lower
-# "Holl." = Lusnie Olędry; the upper "Holl." = Trąbczyńskie Stare Olędry.
+# "Holl." = Lusnie Olędry; the upper "Holl." = Trąbczyńskie Stare Olędry;
+# Koczogowa = Łukom (perhaps the name of its mill).
+vonpfau1770-005: lukom
 vonpfau1770-009: huta-lukomska
 vonpfau1770-027: lusnie-oledry
 vonpfau1770-049: trabczynskie-stare-oledry
