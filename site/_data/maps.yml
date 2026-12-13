@@ -22,7 +22,7 @@ ams1962:
   view_rotation: 0
   width: 13528
   height: 17841
-  rms_m: 348.17
+  rms_m: 302.68
   n_labels: 59
   n_places: 59
   labels:
@@ -40,8 +40,8 @@ ams1962:
     - 5248
     - 6751
     crop: /assets/maps/crops/ams1962/ams1962-003.jpg
-    lat: 52.14051
-    lon: 17.783978
+    lat: 52.140545
+    lon: 17.783879
     refs: []
     sort_name: Myszakówek
     letter: null
@@ -63,8 +63,8 @@ ams1962:
     - 4921
     - 6587
     crop: /assets/maps/crops/ams1962/ams1962-006.jpg
-    lat: 52.143758
-    lon: 17.77395
+    lat: 52.143843
+    lon: 17.773709
     refs: []
     sort_name: Glinianki
     letter: null
@@ -86,8 +86,8 @@ ams1962:
     - 5779
     - 6768
     crop: /assets/maps/crops/ams1962/ams1962-009.jpg
-    lat: 52.140041
-    lon: 17.800349
+    lat: 52.14004
+    lon: 17.800352
     refs: []
     sort_name: Myszaków
     letter: null
@@ -109,8 +109,8 @@ ams1962:
     - 5498
     - 6083
     crop: /assets/maps/crops/ams1962/ams1962-012.jpg
-    lat: 52.15332
-    lon: 17.791921
+    lat: 52.153461
+    lon: 17.791519
     refs: []
     sort_name: Adamierz
     letter: null
@@ -132,8 +132,8 @@ ams1962:
     - 5587
     - 5556
     crop: /assets/maps/crops/ams1962/ams1962-015.jpg
-    lat: 52.163455
-    lon: 17.794849
+    lat: 52.163686
+    lon: 17.794189
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -155,8 +155,8 @@ ams1962:
     - 8040
     - 8367
     crop: /assets/maps/crops/ams1962/ams1962-017.jpg
-    lat: 52.108616
-    lon: 17.869527
+    lat: 52.108186
+    lon: 17.870756
     refs: []
     sort_name: Stawisko
     letter: null
@@ -178,8 +178,8 @@ ams1962:
     - 7428
     - 7874
     crop: /assets/maps/crops/ams1962/ams1962-019.jpg
-    lat: 52.118282
-    lon: 17.850823
+    lat: 52.117979
+    lon: 17.851689
     refs: []
     sort_name: Łomów
     letter: null
@@ -201,8 +201,8 @@ ams1962:
     - 6945
     - 8230
     crop: /assets/maps/crops/ams1962/ams1962-021.jpg
-    lat: 52.111549
-    lon: 17.835803
+    lat: 52.11121
+    lon: 17.836769
     refs: []
     sort_name: Grądzeń-Las
     letter: null
@@ -224,8 +224,8 @@ ams1962:
     - 6277
     - 8099
     crop: /assets/maps/crops/ams1962/ams1962-023.jpg
-    lat: 52.114252
-    lon: 17.815246
+    lat: 52.113978
+    lon: 17.816027
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -247,8 +247,8 @@ ams1962:
     - 6270
     - 7816
     crop: /assets/maps/crops/ams1962/ams1962-025.jpg
-    lat: 52.119709
-    lon: 17.815128
+    lat: 52.119487
+    lon: 17.815761
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -270,8 +270,8 @@ ams1962:
     - 6002
     - 8573
     crop: /assets/maps/crops/ams1962/ams1962-027.jpg
-    lat: 52.105188
-    lon: 17.806599
+    lat: 52.104845
+    lon: 17.807578
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -293,8 +293,8 @@ ams1962:
     - 5190
     - 7928
     crop: /assets/maps/crops/ams1962/ams1962-029.jpg
-    lat: 52.117837
-    lon: 17.78178
+    lat: 52.117661
+    lon: 17.782282
     refs: []
     sort_name: Koszelewska Łąka
     letter: null
@@ -316,8 +316,8 @@ ams1962:
     - 5429
     - 7518
     crop: /assets/maps/crops/ams1962/ams1962-031.jpg
-    lat: 52.125677
-    lon: 17.789294
+    lat: 52.125561
+    lon: 17.789625
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -339,8 +339,8 @@ ams1962:
     - 6651
     - 6845
     crop: /assets/maps/crops/ams1962/ams1962-033.jpg
-    lat: 52.138325
-    lon: 17.827217
+    lat: 52.138256
+    lon: 17.827412
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -362,8 +362,8 @@ ams1962:
     - 7097
     - 7268
     crop: /assets/maps/crops/ams1962/ams1962-035.jpg
-    lat: 52.130052
-    lon: 17.840825
+    lat: 52.129879
+    lon: 17.841318
     refs: []
     sort_name: Łukom
     letter: null
@@ -385,8 +385,8 @@ ams1962:
     - 7797
     - 7235
     crop: /assets/maps/crops/ams1962/ams1962-037.jpg
-    lat: 52.130502
-    lon: 17.862426
+    lat: 52.130292
+    lon: 17.863025
     refs: []
     sort_name: Bukowe
     letter: null
@@ -408,8 +408,8 @@ ams1962:
     - 8203
     - 6879
     crop: /assets/maps/crops/ams1962/ams1962-039.jpg
-    lat: 52.137256
-    lon: 17.875072
+    lat: 52.137087
+    lon: 17.875556
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -431,8 +431,8 @@ ams1962:
     - 7784
     - 6535
     crop: /assets/maps/crops/ams1962/ams1962-041.jpg
-    lat: 52.143999
-    lon: 17.862269
+    lat: 52.143917
+    lon: 17.862501
     refs: []
     sort_name: Imielno
     letter: null
@@ -454,8 +454,8 @@ ams1962:
     - 7417
     - 6120
     crop: /assets/maps/crops/ams1962/ams1962-043.jpg
-    lat: 52.152096
-    lon: 17.851094
+    lat: 52.152113
+    lon: 17.851047
     refs: []
     sort_name: Imielanka
     letter: null
@@ -477,8 +477,8 @@ ams1962:
     - 8090
     - 6027
     crop: /assets/maps/crops/ams1962/ams1962-045.jpg
-    lat: 52.15371
-    lon: 17.871884
+    lat: 52.153702
+    lon: 17.871906
     refs: []
     sort_name: Kirchol
     letter: null
@@ -500,8 +500,8 @@ ams1962:
     - 8698
     - 6631
     crop: /assets/maps/crops/ams1962/ams1962-047.jpg
-    lat: 52.141905
-    lon: 17.890425
+    lat: 52.14175
+    lon: 17.890867
     refs: []
     sort_name: Drzewce
     letter: null
@@ -523,8 +523,8 @@ ams1962:
     - 9085
     - 7083
     crop: /assets/maps/crops/ams1962/ams1962-049.jpg
-    lat: 52.133089
-    lon: 17.902204
+    lat: 52.132828
+    lon: 17.902948
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -546,8 +546,8 @@ ams1962:
     - 9013
     - 7715
     crop: /assets/maps/crops/ams1962/ams1962-051.jpg
-    lat: 52.120925
-    lon: 17.899764
+    lat: 52.120554
+    lon: 17.900823
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -569,8 +569,8 @@ ams1962:
     - 10004
     - 7197
     crop: /assets/maps/crops/ams1962/ams1962-053.jpg
-    lat: 52.130647
-    lon: 17.930508
+    lat: 52.130309
+    lon: 17.931473
     refs: []
     sort_name: Wincentowo
     letter: null
@@ -592,8 +592,8 @@ ams1962:
     - 9985
     - 7464
     crop: /assets/maps/crops/ams1962/ams1962-055.jpg
-    lat: 52.125505
-    lon: 17.92983
+    lat: 52.12512
+    lon: 17.930929
     refs: []
     sort_name: Osiny
     letter: null
@@ -615,8 +615,8 @@ ams1962:
     - 9421
     - 8178
     crop: /assets/maps/crops/ams1962/ams1962-057.jpg
-    lat: 52.111892
-    lon: 17.912186
+    lat: 52.111412
+    lon: 17.913558
     refs: []
     sort_name: Grabina
     letter: null
@@ -638,8 +638,8 @@ ams1962:
     - 10378
     - 7166
     crop: /assets/maps/crops/ams1962/ams1962-059.jpg
-    lat: 52.131145
-    lon: 17.942054
+    lat: 52.13079
+    lon: 17.943068
     refs: []
     sort_name: Przybysław
     letter: null
@@ -661,8 +661,8 @@ ams1962:
     - 10564
     - 7497
     crop: /assets/maps/crops/ams1962/ams1962-061.jpg
-    lat: 52.124715
-    lon: 17.947676
+    lat: 52.124288
+    lon: 17.948893
     refs: []
     sort_name: Łazy
     letter: null
@@ -684,8 +684,8 @@ ams1962:
     - 10485
     - 7976
     crop: /assets/maps/crops/ams1962/ams1962-063.jpg
-    lat: 52.115503
-    lon: 17.945072
+    lat: 52.114994
+    lon: 17.946525
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -707,8 +707,8 @@ ams1962:
     - 9317
     - 9115
     crop: /assets/maps/crops/ams1962/ams1962-065.jpg
-    lat: 52.093858
-    lon: 17.908652
+    lat: 52.093213
+    lon: 17.910492
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -730,8 +730,8 @@ ams1962:
     - 10174
     - 8655
     crop: /assets/maps/crops/ams1962/ams1962-067.jpg
-    lat: 52.102497
-    lon: 17.935244
+    lat: 52.101884
+    lon: 17.936995
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -753,8 +753,8 @@ ams1962:
     - 7998
     - 9981
     crop: /assets/maps/crops/ams1962/ams1962-069.jpg
-    lat: 52.077516
-    lon: 17.86767
+    lat: 52.076794
+    lon: 17.869729
     refs: []
     sort_name: Studzianka
     letter: null
@@ -776,8 +776,8 @@ ams1962:
     - 11178
     - 9352
     crop: /assets/maps/crops/ams1962/ams1962-071.jpg
-    lat: 52.088794
-    lon: 17.965967
+    lat: 52.087993
+    lon: 17.968256
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -799,8 +799,8 @@ ams1962:
     - 11582
     - 8047
     crop: /assets/maps/crops/ams1962/ams1962-073.jpg
-    lat: 52.113842
-    lon: 17.978882
+    lat: 52.113253
+    lon: 17.980563
     refs: []
     sort_name: Stanisławów
     letter: null
@@ -822,8 +822,8 @@ ams1962:
     - 11086
     - 7386
     crop: /assets/maps/crops/ams1962/ams1962-075.jpg
-    lat: 52.126716
-    lon: 17.963814
+    lat: 52.126277
+    lon: 17.965065
     refs: []
     sort_name: Porąbki
     letter: null
@@ -845,8 +845,8 @@ ams1962:
     - 11209
     - 7214
     crop: /assets/maps/crops/ams1962/ams1962-077.jpg
-    lat: 52.129998
-    lon: 17.967667
+    lat: 52.129584
+    lon: 17.968851
     refs: []
     sort_name: Mariantów
     letter: null
@@ -868,8 +868,8 @@ ams1962:
     - 12102
     - 7780
     crop: /assets/maps/crops/ams1962/ams1962-081.jpg
-    lat: 52.11885
-    lon: 17.995013
+    lat: 52.118278
+    lon: 17.996646
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -891,8 +891,8 @@ ams1962:
     - 12119
     - 7137
     crop: /assets/maps/crops/ams1962/ams1962-083.jpg
-    lat: 52.13124
-    lon: 17.995761
+    lat: 52.130784
+    lon: 17.997063
     refs: []
     sort_name: Szetlew
     letter: null
@@ -914,8 +914,8 @@ ams1962:
     - 11921
     - 6691
     crop: /assets/maps/crops/ams1962/ams1962-085.jpg
-    lat: 52.13989
-    lon: 17.989809
+    lat: 52.139527
+    lon: 17.990845
     refs: []
     sort_name: Podbiel
     letter: null
@@ -937,8 +937,8 @@ ams1962:
     - 10878
     - 6602
     crop: /assets/maps/crops/ams1962/ams1962-087.jpg
-    lat: 52.141884
-    lon: 17.957672
+    lat: 52.141601
+    lon: 17.958479
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -960,8 +960,8 @@ ams1962:
     - 9935
     - 6575
     crop: /assets/maps/crops/ams1962/ams1962-089.jpg
-    lat: 52.142655
-    lon: 17.928597
+    lat: 52.142435
+    lon: 17.929226
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -983,8 +983,8 @@ ams1962:
     - 9860
     - 6410
     crop: /assets/maps/crops/ams1962/ams1962-091.jpg
-    lat: 52.145856
-    lon: 17.926341
+    lat: 52.14567
+    lon: 17.926871
     refs: []
     sort_name: Kolonia Adolfsberg (Zalesie)
     letter: null
@@ -1006,8 +1006,8 @@ ams1962:
     - 8875
     - 5236
     crop: /assets/maps/crops/ams1962/ams1962-093.jpg
-    lat: 52.168748
-    lon: 17.89637
+    lat: 52.168836
+    lon: 17.896118
     refs: []
     sort_name: Zagórów
     letter: null
@@ -1029,8 +1029,8 @@ ams1962:
     - 9747
     - 5298
     crop: /assets/maps/crops/ams1962/ams1962-095.jpg
-    lat: 52.167321
-    lon: 17.923243
+    lat: 52.167344
+    lon: 17.923176
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -1052,8 +1052,8 @@ ams1962:
     - 8242
     - 5802
     crop: /assets/maps/crops/ams1962/ams1962-097.jpg
-    lat: 52.158006
-    lon: 17.87665
+    lat: 52.15803
+    lon: 17.876582
     refs: []
     sort_name: Jeziorko
     letter: null
@@ -1075,8 +1075,8 @@ ams1962:
     - 7794
     - 5671
     crop: /assets/maps/crops/ams1962/ams1962-099.jpg
-    lat: 52.160651
-    lon: 17.862878
+    lat: 52.160726
+    lon: 17.862664
     refs: []
     sort_name: Kościołków
     letter: null
@@ -1098,8 +1098,8 @@ ams1962:
     - 7449
     - 5481
     crop: /assets/maps/crops/ams1962/ams1962-101.jpg
-    lat: 52.164405
-    lon: 17.852304
+    lat: 52.164536
+    lon: 17.85193
     refs: []
     sort_name: Długa Górka
     letter: null
@@ -1121,8 +1121,8 @@ ams1962:
     - 7538
     - 5094
     crop: /assets/maps/crops/ams1962/ams1962-103.jpg
-    lat: 52.171841
-    lon: 17.855183
+    lat: 52.172037
+    lon: 17.854624
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -1144,8 +1144,8 @@ ams1962:
     - 6294
     - 5416
     crop: /assets/maps/crops/ams1962/ams1962-105.jpg
-    lat: 52.165966
-    lon: 17.816704
+    lat: 52.166179
+    lon: 17.816094
     refs: []
     sort_name: Wrąbczynek-Dwór
     letter: null
@@ -1167,8 +1167,8 @@ ams1962:
     - 6901
     - 5009
     crop: /assets/maps/crops/ams1962/ams1962-107.jpg
-    lat: 52.173649
-    lon: 17.835566
+    lat: 52.1739
+    lon: 17.834852
     refs: []
     sort_name: Rogal
     letter: null
@@ -1190,8 +1190,8 @@ ams1962:
     - 6517
     - 4667
     crop: /assets/maps/crops/ams1962/ams1962-109.jpg
-    lat: 52.180344
-    lon: 17.823842
+    lat: 52.18068
+    lon: 17.822883
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -1213,8 +1213,8 @@ ams1962:
     - 5419
     - 4629
     crop: /assets/maps/crops/ams1962/ams1962-111.jpg
-    lat: 52.181369
-    lon: 17.789991
+    lat: 52.181779
+    lon: 17.78882
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -1236,8 +1236,8 @@ ams1962:
     - 9105
     - 4640
     crop: /assets/maps/crops/ams1962/ams1962-113.jpg
-    lat: 52.180176
-    lon: 17.903671
+    lat: 52.180358
+    lon: 17.90315
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -1259,8 +1259,8 @@ ams1962:
     - 8608
     - 4173
     crop: /assets/maps/crops/ams1962/ams1962-115.jpg
-    lat: 52.18931
-    lon: 17.888505
+    lat: 52.189608
+    lon: 17.887655
     refs: []
     sort_name: Lipowa Górka
     letter: null
@@ -1282,8 +1282,8 @@ ams1962:
     - 9197
     - 4122
     crop: /assets/maps/crops/ams1962/ams1962-117.jpg
-    lat: 52.190136
-    lon: 17.906689
+    lat: 52.190407
+    lon: 17.905915
     refs: []
     sort_name: Rydlowa Góra
     letter: null
@@ -1305,8 +1305,8 @@ ams1962:
     - 10712
     - 4717
     crop: /assets/maps/crops/ams1962/ams1962-119.jpg
-    lat: 52.178264
-    lon: 17.953208
+    lat: 52.178334
+    lon: 17.953008
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -1328,8 +1328,8 @@ ams1962:
     - 10505
     - 4917
     crop: /assets/maps/crops/ams1962/ams1962-121.jpg
-    lat: 52.174463
-    lon: 17.946754
+    lat: 52.17451
+    lon: 17.946621
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -1351,8 +1351,8 @@ ams1962:
     - 10875
     - 5440
     crop: /assets/maps/crops/ams1962/ams1962-123.jpg
-    lat: 52.164283
-    lon: 17.957983
+    lat: 52.164212
+    lon: 17.958187
     refs: []
     sort_name: Skokum
     letter: null
@@ -1374,8 +1374,8 @@ ams1962:
     - 11829
     - 5338
     crop: /assets/maps/crops/ams1962/ams1962-125.jpg
-    lat: 52.165996
-    lon: 17.987442
+    lat: 52.165884
+    lon: 17.98776
     refs: []
     sort_name: Kopojno
     letter: null
@@ -2663,7 +2663,7 @@ kozlowski1861:
   view_rotation: 0
   width: 15757
   height: 12140
-  rms_m: 294.82
+  rms_m: 162.47
   n_labels: 31
   n_places: 25
   labels:
@@ -2681,8 +2681,8 @@ kozlowski1861:
     - 8464
     - 6263
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-003.jpg
-    lat: 52.117138
-    lon: 17.957767
+    lat: 52.116224
+    lon: 17.958577
     refs: []
     sort_name: Czerwonka
     letter: null
@@ -2704,8 +2704,8 @@ kozlowski1861:
     - 1993
     - 7747
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-005.jpg
-    lat: 52.10632
-    lon: 17.878852
+    lat: 52.105435
+    lon: 17.879636
     refs: []
     sort_name: Dziadolina
     letter: null
@@ -2727,8 +2727,8 @@ kozlowski1861:
     - 8764
     - 6431
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-007.jpg
-    lat: 52.115854
-    lon: 17.961349
+    lat: 52.114876
+    lon: 17.962216
     refs: []
     sort_name: Garbin
     letter: null
@@ -2750,8 +2750,8 @@ kozlowski1861:
     - 7761
     - 3080
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-009.jpg
-    lat: 52.141172
-    lon: 17.95027
+    lat: 52.141153
+    lon: 17.950287
     refs: []
     sort_name: Laski
     letter: null
@@ -2773,8 +2773,8 @@ kozlowski1861:
     - 3879
     - 7848
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-011.jpg
-    lat: 52.105451
-    lon: 17.90168
+    lat: 52.104415
+    lon: 17.902598
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -2796,8 +2796,8 @@ kozlowski1861:
     - 9202
     - 7359
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-013.jpg
-    lat: 52.108834
-    lon: 17.966359
+    lat: 52.10758
+    lon: 17.967471
     refs: []
     sort_name: Maradz
     letter: null
@@ -2819,8 +2819,8 @@ kozlowski1861:
     - 6908
     - 6809
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-015.jpg
-    lat: 52.11311
-    lon: 17.93873
+    lat: 52.112153
+    lon: 17.939579
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -2842,8 +2842,8 @@ kozlowski1861:
     - 5517
     - 7433
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-017.jpg
-    lat: 52.108486
-    lon: 17.921668
+    lat: 52.107454
+    lon: 17.922584
     refs: []
     sort_name: Noga
     letter: null
@@ -2865,8 +2865,8 @@ kozlowski1861:
     - 9921
     - 2589
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-019.jpg
-    lat: 52.14475
-    lon: 17.97661
+    lat: 52.144721
+    lon: 17.976636
     refs: []
     sort_name: Przycierz
     letter: null
@@ -2888,8 +2888,8 @@ kozlowski1861:
     - 5489
     - 4353
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-021.jpg
-    lat: 52.131705
-    lon: 17.92232
+    lat: 52.131496
+    lon: 17.922506
     refs: []
     sort_name: Trzcianne
     letter: null
@@ -2911,8 +2911,8 @@ kozlowski1861:
     - 2774
     - 9833
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-023.jpg
-    lat: 52.09055
-    lon: 17.887647
+    lat: 52.089058
+    lon: 17.88897
     refs: []
     sort_name: Wielki-Bór Obręb
     letter: null
@@ -2934,8 +2934,8 @@ kozlowski1861:
     - 4741
     - 5289
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-025.jpg
-    lat: 52.124692
-    lon: 17.912952
+    lat: 52.124282
+    lon: 17.913316
     refs: []
     sort_name: Włodzimirow Obręb
     letter: null
@@ -2957,8 +2957,8 @@ kozlowski1861:
     - 11408
     - 5547
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-027.jpg
-    lat: 52.122367
-    lon: 17.993682
+    lat: 52.121452
+    lon: 17.994494
     refs: []
     sort_name: Zwierzyniec
     letter: null
@@ -2980,8 +2980,8 @@ kozlowski1861:
     - 11601
     - 5957
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-030.jpg
-    lat: 52.119266
-    lon: 17.99589
+    lat: 52.118228
+    lon: 17.99681
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -3003,8 +3003,8 @@ kozlowski1861:
     - 10308
     - 6476
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-032.jpg
-    lat: 52.115427
-    lon: 17.98005
+    lat: 52.114336
+    lon: 17.981017
     refs: []
     sort_name: Stanisławów
     letter: null
@@ -3026,8 +3026,8 @@ kozlowski1861:
     - 8205
     - 5081
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-034.jpg
-    lat: 52.126063
-    lon: 17.955008
+    lat: 52.125481
+    lon: 17.955523
     refs: []
     sort_name: Porąbki
     letter: null
@@ -3049,8 +3049,8 @@ kozlowski1861:
     - 6420
     - 2822
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-037.jpg
-    lat: 52.143193
-    lon: 17.934098
+    lat: 52.143331
+    lon: 17.933976
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -3072,8 +3072,8 @@ kozlowski1861:
     - 5992
     - 5026
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-039.jpg
-    lat: 52.126603
-    lon: 17.928201
+    lat: 52.126182
+    lon: 17.928575
     refs: []
     sort_name: Osiny
     letter: null
@@ -3095,8 +3095,8 @@ kozlowski1861:
     - 7012
     - 4417
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-041.jpg
-    lat: 52.131136
-    lon: 17.94076
+    lat: 52.13081
+    lon: 17.94105
     refs: []
     sort_name: Przybysław
     letter: null
@@ -3118,8 +3118,8 @@ kozlowski1861:
     - 7623
     - 5114
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-043.jpg
-    lat: 52.125847
-    lon: 17.947942
+    lat: 52.125295
+    lon: 17.948432
     refs: []
     sort_name: Łazy
     letter: null
@@ -3141,8 +3141,8 @@ kozlowski1861:
     - 8588
     - 2998
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-045.jpg
-    lat: 52.141743
-    lon: 17.96032
+    lat: 52.141692
+    lon: 17.960366
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -3164,8 +3164,8 @@ kozlowski1861:
     - 5076
     - 6029
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-049.jpg
-    lat: 52.119095
-    lon: 17.916775
+    lat: 52.118466
+    lon: 17.917333
     refs: []
     sort_name: Włodzimirow Obręb
     letter: null
@@ -3187,8 +3187,8 @@ kozlowski1861:
     - 4232
     - 5354
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-051.jpg
-    lat: 52.124231
-    lon: 17.906762
+    lat: 52.123837
+    lon: 17.907111
     refs: []
     sort_name: Włodzimirow Obręb
     letter: null
@@ -3210,8 +3210,8 @@ kozlowski1861:
     - 6536
     - 7888
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-053.jpg
-    lat: 52.104998
-    lon: 17.933874
+    lat: 52.103778
+    lon: 17.934956
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -3233,8 +3233,8 @@ kozlowski1861:
     - 1930
     - 9881
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-055.jpg
-    lat: 52.090236
-    lon: 17.877401
+    lat: 52.088787
+    lon: 17.878687
     refs: []
     sort_name: Wielki-Bór Obręb
     letter: null
@@ -3256,8 +3256,8 @@ kozlowski1861:
     - 3566
     - 10046
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-057.jpg
-    lat: 52.088899
-    lon: 17.897179
+    lat: 52.087299
+    lon: 17.898598
     refs: []
     sort_name: Wielki-Bór Obręb
     letter: null
@@ -3279,8 +3279,8 @@ kozlowski1861:
     - 3820
     - 5660
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-059.jpg
-    lat: 52.121948
-    lon: 17.901669
+    lat: 52.1215
+    lon: 17.902067
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -3302,8 +3302,8 @@ kozlowski1861:
     - 7133
     - 9445
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-061.jpg
-    lat: 52.093227
-    lon: 17.940609
+    lat: 52.091552
+    lon: 17.942094
     refs: []
     sort_name: Wielki-Bór Obręb
     letter: null
@@ -3325,8 +3325,8 @@ kozlowski1861:
     - 9441
     - 5926
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-063.jpg
-    lat: 52.119622
-    lon: 17.969718
+    lat: 52.118735
+    lon: 17.970505
     refs: []
     sort_name: Włodzimirow Obręb
     letter: null
@@ -3348,8 +3348,8 @@ kozlowski1861:
     - 9419
     - 4479
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-065.jpg
-    lat: 52.130532
-    lon: 17.969917
+    lat: 52.130031
+    lon: 17.970361
     refs: []
     sort_name: Mariantów
     letter: null
@@ -3371,8 +3371,8 @@ kozlowski1861:
     - 4742
     - 6846
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-067.jpg
-    lat: 52.112955
-    lon: 17.912463
+    lat: 52.11213
+    lon: 17.913195
     refs: []
     sort_name: Grabina
     letter: null
@@ -3910,7 +3910,7 @@ mapadrogi1890:
   view_rotation: 0
   width: 11009
   height: 14250
-  rms_m: 676.84
+  rms_m: 392.16
   n_labels: 38
   n_places: 38
   labels:
@@ -3928,8 +3928,8 @@ mapadrogi1890:
     - 4042
     - 9323
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-002.jpg
-    lat: 52.167569
-    lon: 17.899475
+    lat: 52.168246
+    lon: 17.90084
     refs: []
     sort_name: Zagórów
     letter: null
@@ -3951,8 +3951,8 @@ mapadrogi1890:
     - 3519
     - 9352
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-004.jpg
-    lat: 52.169502
-    lon: 17.856154
+    lat: 52.170279
+    lon: 17.857719
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -3974,8 +3974,8 @@ mapadrogi1890:
     - 3201
     - 9154
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-008.jpg
-    lat: 52.181152
-    lon: 17.831795
+    lat: 52.182563
+    lon: 17.834639
     refs: []
     sort_name: Kolonia Wrąbczyn
     letter: null
@@ -3997,8 +3997,8 @@ mapadrogi1890:
     - 3077
     - 9251
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-010.jpg
-    lat: 52.177233
-    lon: 17.820696
+    lat: 52.178427
+    lon: 17.823104
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -4020,8 +4020,8 @@ mapadrogi1890:
     - 3585
     - 9578
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-012.jpg
-    lat: 52.158103
-    lon: 17.859511
+    lat: 52.158256
+    lon: 17.859819
     refs: []
     sort_name: Kościołków
     letter: null
@@ -4043,8 +4043,8 @@ mapadrogi1890:
     - 4053
     - 9862
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-014.jpg
-    lat: 52.141317
-    lon: 17.895428
+    lat: 52.140556
+    lon: 17.893895
     refs: []
     sort_name: Drzewce
     letter: null
@@ -4066,8 +4066,8 @@ mapadrogi1890:
     - 3868
     - 9981
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-016.jpg
-    lat: 52.136719
-    lon: 17.879105
+    lat: 52.135704
+    lon: 17.877059
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -4089,8 +4089,8 @@ mapadrogi1890:
     - 3725
     - 10117
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-018.jpg
-    lat: 52.131027
-    lon: 17.866083
+    lat: 52.129698
+    lon: 17.863405
     refs: []
     sort_name: Bukowe
     letter: null
@@ -4112,8 +4112,8 @@ mapadrogi1890:
     - 3456
     - 10121
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-020.jpg
-    lat: 52.132551
-    lon: 17.843901
+    lat: 52.131303
+    lon: 17.841386
     refs: []
     sort_name: Łukom
     letter: null
@@ -4135,8 +4135,8 @@ mapadrogi1890:
     - 2924
     - 9987
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-022.jpg
-    lat: 52.14246
-    lon: 17.801337
+    lat: 52.141748
+    lon: 17.799902
     refs: []
     sort_name: Myszaków
     letter: null
@@ -4158,8 +4158,8 @@ mapadrogi1890:
     - 3192
     - 9961
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-024.jpg
-    lat: 52.14201
-    lon: 17.823639
+    lat: 52.141277
+    lon: 17.822161
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -4181,8 +4181,8 @@ mapadrogi1890:
     - 3574
     - 10347
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-026.jpg
-    lat: 52.12082
-    lon: 17.851539
+    lat: 52.11893
+    lon: 17.847731
     refs: []
     sort_name: Łomów
     letter: null
@@ -4204,8 +4204,8 @@ mapadrogi1890:
     - 3299
     - 10522
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-028.jpg
-    lat: 52.114076
-    lon: 17.827292
+    lat: 52.111814
+    lon: 17.822733
     refs: []
     sort_name: Budy
     letter: null
@@ -4227,8 +4227,8 @@ mapadrogi1890:
     - 3196
     - 10597
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-030.jpg
-    lat: 52.111092
-    lon: 17.818124
+    lat: 52.108664
+    lon: 17.813232
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -4250,8 +4250,8 @@ mapadrogi1890:
     - 4333
     - 10351
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-032.jpg
-    lat: 52.115775
-    lon: 17.913984
+    lat: 52.113619
+    lon: 17.909638
     refs: []
     sort_name: Grabina
     letter: null
@@ -4273,8 +4273,8 @@ mapadrogi1890:
     - 4178
     - 10638
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-034.jpg
-    lat: 52.102825
-    lon: 17.898587
+    lat: 52.099957
+    lon: 17.892807
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -4296,8 +4296,8 @@ mapadrogi1890:
     - 4651
     - 10478
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-036.jpg
-    lat: 52.107574
-    lon: 17.938996
+    lat: 52.104973
+    lon: 17.933752
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -4319,8 +4319,8 @@ mapadrogi1890:
     - 4637
     - 10359
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-038.jpg
-    lat: 52.113444
-    lon: 17.938937
+    lat: 52.111164
+    lon: 17.934341
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -4342,8 +4342,8 @@ mapadrogi1890:
     - 4756
     - 10100
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-040.jpg
-    lat: 52.125264
-    lon: 17.951113
+    lat: 52.123633
+    lon: 17.947825
     refs: []
     sort_name: Łazy
     letter: null
@@ -4365,8 +4365,8 @@ mapadrogi1890:
     - 4593
     - 10083
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-042.jpg
-    lat: 52.127132
-    lon: 17.937851
+    lat: 52.125601
+    lon: 17.934765
     refs: []
     sort_name: Osiny
     letter: null
@@ -4388,8 +4388,8 @@ mapadrogi1890:
     - 4162
     - 9982
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-044.jpg
-    lat: 52.134792
-    lon: 17.903298
+    lat: 52.133675
+    lon: 17.901047
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -4411,8 +4411,8 @@ mapadrogi1890:
     - 4565
     - 9763
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-046.jpg
-    lat: 52.142854
-    lon: 17.938486
+    lat: 52.142184
+    lon: 17.937136
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -4434,8 +4434,8 @@ mapadrogi1890:
     - 4427
     - 9703
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-048.jpg
-    lat: 52.146651
-    lon: 17.927677
+    lat: 52.146187
+    lon: 17.926742
     refs: []
     sort_name: Kolonia Adolfsberg (Zalesie)
     letter: null
@@ -4457,8 +4457,8 @@ mapadrogi1890:
     - 4825
     - 9739
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-050.jpg
-    lat: 52.142359
-    lon: 17.96011
+    lat: 52.141665
+    lon: 17.958712
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -4480,8 +4480,8 @@ mapadrogi1890:
     - 5130
     - 9813
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-052.jpg
-    lat: 52.136815
-    lon: 17.984539
+    lat: 52.135821
+    lon: 17.982536
     refs: []
     sort_name: Podbiel
     letter: null
@@ -4503,8 +4503,8 @@ mapadrogi1890:
     - 4981
     - 9978
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-054.jpg
-    lat: 52.129753
-    lon: 17.970756
+    lat: 52.12837
+    lon: 17.96797
     refs: []
     sort_name: Mariantów
     letter: null
@@ -4526,8 +4526,8 @@ mapadrogi1890:
     - 4710
     - 9937
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-056.jpg
-    lat: 52.133476
-    lon: 17.948824
+    lat: 52.132294
+    lon: 17.946442
     refs: []
     sort_name: Przybysław
     letter: null
@@ -4549,8 +4549,8 @@ mapadrogi1890:
     - 5283
     - 10112
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-058.jpg
-    lat: 52.121314
-    lon: 17.994386
+    lat: 52.119473
+    lon: 17.990676
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -4572,8 +4572,8 @@ mapadrogi1890:
     - 5595
     - 9432
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-060.jpg
-    lat: 52.152351
-    lon: 18.02632
+    lat: 52.152213
+    lon: 18.026043
     refs: []
     sort_name: Świątniki
     letter: null
@@ -4595,8 +4595,8 @@ mapadrogi1890:
     - 5166
     - 9224
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-062.jpg
-    lat: 52.165195
-    lon: 17.992915
+    lat: 52.165757
+    lon: 17.994046
     refs: []
     sort_name: Kopojno
     letter: null
@@ -4618,8 +4618,8 @@ mapadrogi1890:
     - 4768
     - 9259
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-064.jpg
-    lat: 52.166038
-    lon: 17.959829
+    lat: 52.166641
+    lon: 17.961043
     refs: []
     sort_name: Skokum
     letter: null
@@ -4641,8 +4641,8 @@ mapadrogi1890:
     - 4363
     - 9353
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-066.jpg
-    lat: 52.16406
-    lon: 17.925625
+    lat: 52.16455
+    lon: 17.92661
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -4664,8 +4664,8 @@ mapadrogi1890:
     - 4608
     - 9142
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-068.jpg
-    lat: 52.172744
-    lon: 17.947733
+    lat: 52.173712
+    lon: 17.949683
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -4687,8 +4687,8 @@ mapadrogi1890:
     - 4612
     - 9011
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-070.jpg
-    lat: 52.179082
-    lon: 17.949266
+    lat: 52.180397
+    lon: 17.951916
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -4710,8 +4710,8 @@ mapadrogi1890:
     - 5413
     - 8957
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-072.jpg
-    lat: 52.176586
-    lon: 18.015702
+    lat: 52.177775
+    lon: 18.018097
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -4733,8 +4733,8 @@ mapadrogi1890:
     - 2749
     - 9558
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-074.jpg
-    lat: 52.164416
-    lon: 17.790873
+    lat: 52.164905
+    lon: 17.791858
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -4756,8 +4756,8 @@ mapadrogi1890:
     - 1447
     - 9610
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-076.jpg
-    lat: 52.17021
-    lon: 17.683212
+    lat: 52.171
+    lon: 17.684804
     refs: []
     sort_name: Pyzdry
     letter: null
@@ -4779,8 +4779,8 @@ mapadrogi1890:
     - 2698
     - 9289
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-078.jpg
-    lat: 52.177809
-    lon: 17.789147
+    lat: 52.17903
+    lon: 17.791608
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -4812,7 +4812,7 @@ messtischblatt1940:
   view_rotation: 0
   width: 33288
   height: 22044
-  rms_m: 305.5
+  rms_m: 294.07
   n_labels: 60
   n_places: 60
   labels:
@@ -4830,8 +4830,8 @@ messtischblatt1940:
     - 17713
     - 7627
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-002.jpg
-    lat: 52.131338
-    lon: 17.930885
+    lat: 52.131071
+    lon: 17.931314
     refs: []
     sort_name: Wincentowo
     letter: null
@@ -4853,8 +4853,8 @@ messtischblatt1940:
     - 17648
     - 8194
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-005.jpg
-    lat: 52.125996
-    lon: 17.929808
+    lat: 52.125686
+    lon: 17.930306
     refs: []
     sort_name: Osiny
     letter: null
@@ -4876,8 +4876,8 @@ messtischblatt1940:
     - 18180
     - 7677
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-008.jpg
-    lat: 52.130817
-    lon: 17.938041
+    lat: 52.130538
+    lon: 17.938488
     refs: []
     sort_name: Przybysław
     letter: null
@@ -4899,8 +4899,8 @@ messtischblatt1940:
     - 18856
     - 8235
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-011.jpg
-    lat: 52.12548
-    lon: 17.94833
+    lat: 52.125148
+    lon: 17.948865
     refs: []
     sort_name: Łazy
     letter: null
@@ -4922,8 +4922,8 @@ messtischblatt1940:
     - 11424
     - 11035
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-013.jpg
-    lat: 52.099853
-    lon: 17.833943
+    lat: 52.099426
+    lon: 17.83463
     refs: []
     sort_name: Grądzeń-Las
     letter: null
@@ -4945,8 +4945,8 @@ messtischblatt1940:
     - 18165
     - 10599
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-015.jpg
-    lat: 52.10325
-    lon: 17.937397
+    lat: 52.102746
+    lon: 17.938208
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -4968,8 +4968,8 @@ messtischblatt1940:
     - 11978
     - 5485
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-017.jpg
-    lat: 52.152156
-    lon: 17.843226
+    lat: 52.152149
+    lon: 17.843237
     refs: []
     sort_name: Imielanka
     letter: null
@@ -4991,8 +4991,8 @@ messtischblatt1940:
     - 13837
     - 5361
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-019.jpg
-    lat: 52.153128
-    lon: 17.871756
+    lat: 52.1531
+    lon: 17.871801
     refs: []
     sort_name: Kirchol
     letter: null
@@ -5014,8 +5014,8 @@ messtischblatt1940:
     - 15898
     - 10986
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-021.jpg
-    lat: 52.09984
-    lon: 17.902572
+    lat: 52.099343
+    lon: 17.903371
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -5037,8 +5037,8 @@ messtischblatt1940:
     - 19140
     - 3122
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-023.jpg
-    lat: 52.173689
-    lon: 17.95341
+    lat: 52.173747
+    lon: 17.953316
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -5060,8 +5060,8 @@ messtischblatt1940:
     - 20403
     - 10817
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-025.jpg
-    lat: 52.100956
-    lon: 17.971693
+    lat: 52.100398
+    lon: 17.972589
     refs: []
     sort_name: Maradz
     letter: null
@@ -5083,8 +5083,8 @@ messtischblatt1940:
     - 18208
     - 9204
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-027.jpg
-    lat: 52.116407
-    lon: 17.938254
+    lat: 52.11601
+    lon: 17.938893
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -5106,8 +5106,8 @@ messtischblatt1940:
     - 15968
     - 1520
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-029.jpg
-    lat: 52.18914
-    lon: 17.904985
+    lat: 52.189374
+    lon: 17.904608
     refs: []
     sort_name: Rydlowa Góra
     letter: null
@@ -5129,8 +5129,8 @@ messtischblatt1940:
     - 20995
     - 9354
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-031.jpg
-    lat: 52.114696
-    lon: 17.98098
+    lat: 52.114242
+    lon: 17.98171
     refs: []
     sort_name: Stanisławów
     letter: null
@@ -5152,8 +5152,8 @@ messtischblatt1940:
     - 22023
     - 8876
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-033.jpg
-    lat: 52.119096
-    lon: 17.996815
+    lat: 52.118662
+    lon: 17.997513
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -5175,8 +5175,8 @@ messtischblatt1940:
     - 21397
     - 8546
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-035.jpg
-    lat: 52.122276
-    lon: 17.98726
+    lat: 52.121878
+    lon: 17.9879
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -5198,8 +5198,8 @@ messtischblatt1940:
     - 22033
     - 7574
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-037.jpg
-    lat: 52.131379
-    lon: 17.997152
+    lat: 52.131046
+    lon: 17.997689
     refs: []
     sort_name: Szetlew
     letter: null
@@ -5221,8 +5221,8 @@ messtischblatt1940:
     - 21780
     - 7222
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-039.jpg
-    lat: 52.134727
-    lon: 17.993322
+    lat: 52.134425
+    lon: 17.993808
     refs: []
     sort_name: Podbiel
     letter: null
@@ -5244,8 +5244,8 @@ messtischblatt1940:
     - 20192
     - 7690
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-041.jpg
-    lat: 52.13048
-    lon: 17.968899
+    lat: 52.130168
+    lon: 17.969401
     refs: []
     sort_name: Mariantów
     letter: null
@@ -5267,8 +5267,8 @@ messtischblatt1940:
     - 19305
     - 8205
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-043.jpg
-    lat: 52.125716
-    lon: 17.955221
+    lat: 52.125378
+    lon: 17.955764
     refs: []
     sort_name: Porąbki
     letter: null
@@ -5290,8 +5290,8 @@ messtischblatt1940:
     - 14653
     - 8556
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-045.jpg
-    lat: 52.122898
-    lon: 17.88382
+    lat: 52.12261
+    lon: 17.884284
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -5313,8 +5313,8 @@ messtischblatt1940:
     - 13747
     - 10001
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-047.jpg
-    lat: 52.109362
-    lon: 17.869719
+    lat: 52.108976
+    lon: 17.870339
     refs: []
     sort_name: Stawisko
     letter: null
@@ -5336,8 +5336,8 @@ messtischblatt1940:
     - 12574
     - 8995
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-049.jpg
-    lat: 52.118977
-    lon: 17.85187
+    lat: 52.118689
+    lon: 17.852334
     refs: []
     sort_name: Łomów
     letter: null
@@ -5359,8 +5359,8 @@ messtischblatt1940:
     - 9891
     - 10426
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-051.jpg
-    lat: 52.105761
-    lon: 17.810516
+    lat: 52.105406
+    lon: 17.811087
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -5382,8 +5382,8 @@ messtischblatt1940:
     - 10247
     - 8939
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-053.jpg
-    lat: 52.119753
-    lon: 17.816187
+    lat: 52.119507
+    lon: 17.816582
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -5405,8 +5405,8 @@ messtischblatt1940:
     - 10789
     - 9914
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-055.jpg
-    lat: 52.110497
-    lon: 17.824362
+    lat: 52.110166
+    lon: 17.824893
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -5428,8 +5428,8 @@ messtischblatt1940:
     - 7825
     - 9145
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-057.jpg
-    lat: 52.118067
-    lon: 17.779009
+    lat: 52.117844
+    lon: 17.779367
     refs: []
     sort_name: Koszelewska Łąka
     letter: null
@@ -5451,8 +5451,8 @@ messtischblatt1940:
     - 8295
     - 8416
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-059.jpg
-    lat: 52.124894
-    lon: 17.786321
+    lat: 52.124721
+    lon: 17.7866
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -5474,8 +5474,8 @@ messtischblatt1940:
     - 8356
     - 6792
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-061.jpg
-    lat: 52.14021
-    lon: 17.787487
+    lat: 52.140161
+    lon: 17.787565
     refs: []
     sort_name: Myszakówek
     letter: null
@@ -5497,8 +5497,8 @@ messtischblatt1940:
     - 9090
     - 6810
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-063.jpg
-    lat: 52.139962
-    lon: 17.798742
+    lat: 52.1399
+    lon: 17.798842
     refs: []
     sort_name: Myszaków
     letter: null
@@ -5520,8 +5520,8 @@ messtischblatt1940:
     - 7379
     - 6300
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-065.jpg
-    lat: 52.144955
-    lon: 17.772571
+    lat: 52.144961
+    lon: 17.772563
     refs: []
     sort_name: Glinianki
     letter: null
@@ -5543,8 +5543,8 @@ messtischblatt1940:
     - 8858
     - 5390
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-067.jpg
-    lat: 52.153384
-    lon: 17.795385
+    lat: 52.153435
+    lon: 17.795302
     refs: []
     sort_name: Adamierz
     letter: null
@@ -5566,8 +5566,8 @@ messtischblatt1940:
     - 8959
     - 4420
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-069.jpg
-    lat: 52.162524
-    lon: 17.797071
+    lat: 52.162649
+    lon: 17.796871
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -5589,8 +5589,8 @@ messtischblatt1940:
     - 10230
     - 3213
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-071.jpg
-    lat: 52.173777
-    lon: 17.816736
+    lat: 52.173974
+    lon: 17.816419
     refs: []
     sort_name: Wrąbczynek-Dwór
     letter: null
@@ -5612,8 +5612,8 @@ messtischblatt1940:
     - 10677
     - 2572
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-073.jpg
-    lat: 52.179777
-    lon: 17.823683
+    lat: 52.180017
+    lon: 17.823298
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -5635,8 +5635,8 @@ messtischblatt1940:
     - 8595
     - 2550
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-075.jpg
-    lat: 52.180206
-    lon: 17.791753
+    lat: 52.180481
+    lon: 17.79131
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -5658,8 +5658,8 @@ messtischblatt1940:
     - 12928
     - 3450
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-077.jpg
-    lat: 52.171254
-    lon: 17.858084
+    lat: 52.171389
+    lon: 17.857868
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -5681,8 +5681,8 @@ messtischblatt1940:
     - 12611
     - 4221
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-079.jpg
-    lat: 52.164014
-    lon: 17.853113
+    lat: 52.164094
+    lon: 17.852984
     refs: []
     sort_name: Długa Górka
     letter: null
@@ -5704,8 +5704,8 @@ messtischblatt1940:
     - 13156
     - 4598
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-081.jpg
-    lat: 52.160399
-    lon: 17.861419
+    lat: 52.160441
+    lon: 17.861351
     refs: []
     sort_name: Kościołków
     letter: null
@@ -5727,8 +5727,8 @@ messtischblatt1940:
     - 15492
     - 3758
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-085.jpg
-    lat: 52.168076
-    lon: 17.897367
+    lat: 52.168145
+    lon: 17.897256
     refs: []
     sort_name: Zagórów
     letter: null
@@ -5750,8 +5750,8 @@ messtischblatt1940:
     - 15120
     - 6572
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-087.jpg
-    lat: 52.141567
-    lon: 17.891263
+    lat: 52.141424
+    lon: 17.891493
     refs: []
     sort_name: Drzewce
     letter: null
@@ -5773,8 +5773,8 @@ messtischblatt1940:
     - 14137
     - 7045
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-089.jpg
-    lat: 52.137209
-    lon: 17.876119
+    lat: 52.137046
+    lon: 17.876382
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -5796,8 +5796,8 @@ messtischblatt1940:
     - 15732
     - 7425
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-091.jpg
-    lat: 52.133454
-    lon: 17.900529
+    lat: 52.133235
+    lon: 17.900881
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -5819,8 +5819,8 @@ messtischblatt1940:
     - 17428
     - 6122
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-093.jpg
-    lat: 52.145567
-    lon: 17.926727
+    lat: 52.145422
+    lon: 17.926961
     refs: []
     sort_name: Kolonia Adolfsberg (Zalesie)
     letter: null
@@ -5842,8 +5842,8 @@ messtischblatt1940:
     - 18172
     - 6430
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-095.jpg
-    lat: 52.142582
-    lon: 17.938095
+    lat: 52.142401
+    lon: 17.938387
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -5865,8 +5865,8 @@ messtischblatt1940:
     - 19516
     - 6531
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-097.jpg
-    lat: 52.141487
-    lon: 17.958694
+    lat: 52.141275
+    lon: 17.959035
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -5888,8 +5888,8 @@ messtischblatt1940:
     - 17225
     - 3840
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-099.jpg
-    lat: 52.167119
-    lon: 17.923936
+    lat: 52.167153
+    lon: 17.923881
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -5911,8 +5911,8 @@ messtischblatt1940:
     - 19529
     - 4160
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-101.jpg
-    lat: 52.163855
-    lon: 17.959229
+    lat: 52.163826
+    lon: 17.959275
     refs: []
     sort_name: Skokum
     letter: null
@@ -5934,8 +5934,8 @@ messtischblatt1940:
     - 19377
     - 2287
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-103.jpg
-    lat: 52.181542
-    lon: 17.957163
+    lat: 52.181661
+    lon: 17.956972
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -5957,8 +5957,8 @@ messtischblatt1940:
     - 15944
     - 2515
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-105.jpg
-    lat: 52.179755
-    lon: 17.904476
+    lat: 52.179913
+    lon: 17.904222
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -5980,8 +5980,8 @@ messtischblatt1940:
     - 22550
     - 2623
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-107.jpg
-    lat: 52.178035
-    lon: 18.005782
+    lat: 52.178076
+    lon: 18.005717
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -6003,8 +6003,8 @@ messtischblatt1940:
     - 21456
     - 3891
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-109.jpg
-    lat: 52.166188
-    lon: 17.988823
+    lat: 52.166149
+    lon: 17.988887
     refs: []
     sort_name: Kopojno
     letter: null
@@ -6026,8 +6026,8 @@ messtischblatt1940:
     - 22347
     - 4290
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-111.jpg
-    lat: 52.162329
-    lon: 18.002433
+    lat: 52.162244
+    lon: 18.002569
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -6049,8 +6049,8 @@ messtischblatt1940:
     - 24043
     - 5511
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-113.jpg
-    lat: 52.150629
-    lon: 18.028273
+    lat: 52.150422
+    lon: 18.028606
     refs: []
     sort_name: Świątniki
     letter: null
@@ -6072,8 +6072,8 @@ messtischblatt1940:
     - 19446
     - 12048
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-115.jpg
-    lat: 52.089444
-    lon: 17.95684
+    lat: 52.088806
+    lon: 17.957865
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -6095,8 +6095,8 @@ messtischblatt1940:
     - 17735
     - 12881
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-117.jpg
-    lat: 52.081767
-    lon: 17.930479
+    lat: 52.081093
+    lon: 17.931562
     refs: []
     sort_name: Wielki-Bór Obręb
     letter: null
@@ -6118,8 +6118,8 @@ messtischblatt1940:
     - 13535
     - 13440
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-119.jpg
-    lat: 52.076939
-    lon: 17.865981
+    lat: 52.076291
+    lon: 17.867023
     refs: []
     sort_name: Studzianka
     letter: null
@@ -6141,8 +6141,8 @@ messtischblatt1940:
     - 11881
     - 7830
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-121.jpg
-    lat: 52.130042
-    lon: 17.841406
+    lat: 52.129855
+    lon: 17.841706
     refs: []
     sort_name: Łukom
     letter: null
@@ -6164,8 +6164,8 @@ messtischblatt1940:
     - 13273
     - 7742
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-123.jpg
-    lat: 52.130725
-    lon: 17.862769
+    lat: 52.130522
+    lon: 17.863095
     refs: []
     sort_name: Bukowe
     letter: null
@@ -6187,8 +6187,8 @@ messtischblatt1940:
     - 12843
     - 6373
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-125.jpg
-    lat: 52.143686
-    lon: 17.856367
+    lat: 52.143596
+    lon: 17.856512
     refs: []
     sort_name: Imielno
     letter: null
@@ -11936,7 +11936,7 @@ reymann1834:
   view_rotation: 0
   width: 9722
   height: 7260
-  rms_m: 515.38
+  rms_m: 501.25
   n_labels: 56
   n_places: 56
   labels:
@@ -11954,8 +11954,8 @@ reymann1834:
     - 5871
     - 4280
     crop: /assets/maps/crops/reymann1834/reymann1834-003.jpg
-    lat: 52.135819
-    lon: 17.879359
+    lat: 52.135385
+    lon: 17.87952
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -11977,8 +11977,8 @@ reymann1834:
     - 6607
     - 4309
     crop: /assets/maps/crops/reymann1834/reymann1834-005.jpg
-    lat: 52.126365
-    lon: 17.966983
+    lat: 52.125563
+    lon: 17.96728
     refs: []
     sort_name: Drzęzgi
     letter: null
@@ -12000,8 +12000,8 @@ reymann1834:
     - 5655
     - 4011
     crop: /assets/maps/crops/reymann1834/reymann1834-007.jpg
-    lat: 52.159891
-    lon: 17.859373
+    lat: 52.159982
+    lon: 17.859339
     refs: []
     sort_name: Kościołków
     letter: null
@@ -12023,8 +12023,8 @@ reymann1834:
     - 6082
     - 4669
     crop: /assets/maps/crops/reymann1834/reymann1834-009.jpg
-    lat: 52.101986
-    lon: 17.896106
+    lat: 52.100836
+    lon: 17.896532
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -12046,8 +12046,8 @@ reymann1834:
     - 5658
     - 4496
     crop: /assets/maps/crops/reymann1834/reymann1834-011.jpg
-    lat: 52.12021
-    lon: 17.849065
+    lat: 52.119523
+    lon: 17.849319
     refs: []
     sort_name: Łomów
     letter: null
@@ -12069,8 +12069,8 @@ reymann1834:
     - 5606
     - 4347
     crop: /assets/maps/crops/reymann1834/reymann1834-013.jpg
-    lat: 52.132892
-    lon: 17.846106
+    lat: 52.132467
+    lon: 17.846263
     refs: []
     sort_name: Łukom
     letter: null
@@ -12092,8 +12092,8 @@ reymann1834:
     - 5263
     - 4678
     crop: /assets/maps/crops/reymann1834/reymann1834-015.jpg
-    lat: 52.109132
-    lon: 17.797692
+    lat: 52.108326
+    lon: 17.797991
     refs: []
     sort_name: Maly
     letter: null
@@ -12115,8 +12115,8 @@ reymann1834:
     - 6044
     - 4326
     crop: /assets/maps/crops/reymann1834/reymann1834-017.jpg
-    lat: 52.130394
-    lon: 17.899093
+    lat: 52.12981
+    lon: 17.899309
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -12138,8 +12138,8 @@ reymann1834:
     - 6473
     - 3622
     crop: /assets/maps/crops/reymann1834/reymann1834-019.jpg
-    lat: 52.183821
-    lon: 17.966024
+    lat: 52.184178
+    lon: 17.965893
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -12161,8 +12161,8 @@ reymann1834:
     - 5585
     - 4673
     crop: /assets/maps/crops/reymann1834/reymann1834-021.jpg
-    lat: 52.106442
-    lon: 17.836417
+    lat: 52.105503
+    lon: 17.836765
     refs: []
     sort_name: Ryjew
     letter: null
@@ -12184,8 +12184,8 @@ reymann1834:
     - 6451
     - 3714
     crop: /assets/maps/crops/reymann1834/reymann1834-023.jpg
-    lat: 52.176511
-    lon: 17.961363
+    lat: 52.17673
+    lon: 17.961282
     refs: []
     sort_name: Skokamskie Olędry
     letter: null
@@ -12207,8 +12207,8 @@ reymann1834:
     - 6764
     - 3853
     crop: /assets/maps/crops/reymann1834/reymann1834-025.jpg
-    lat: 52.162135
-    lon: 17.995841
+    lat: 52.161994
+    lon: 17.995893
     refs: []
     sort_name: Tarczewo
     letter: null
@@ -12230,8 +12230,8 @@ reymann1834:
     - 5994
     - 3870
     crop: /assets/maps/crops/reymann1834/reymann1834-027.jpg
-    lat: 52.168156
-    lon: 17.903127
+    lat: 52.168325
+    lon: 17.903065
     refs: []
     sort_name: Zagórów
     letter: null
@@ -12253,8 +12253,8 @@ reymann1834:
     - 5610
     - 3876
     crop: /assets/maps/crops/reymann1834/reymann1834-029.jpg
-    lat: 52.171361
-    lon: 17.856946
+    lat: 52.171688
+    lon: 17.856824
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -12276,8 +12276,8 @@ reymann1834:
     - 5584
     - 3984
     crop: /assets/maps/crops/reymann1834/reymann1834-031.jpg
-    lat: 52.162781
-    lon: 17.851452
+    lat: 52.162947
+    lon: 17.851391
     refs: []
     sort_name: Długa Górka
     letter: null
@@ -12299,8 +12299,8 @@ reymann1834:
     - 5261
     - 3787
     crop: /assets/maps/crops/reymann1834/reymann1834-033.jpg
-    lat: 52.181996
-    lon: 17.817051
+    lat: 52.182618
+    lon: 17.81682
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -12322,8 +12322,8 @@ reymann1834:
     - 5545
     - 4164
     crop: /assets/maps/crops/reymann1834/reymann1834-035.jpg
-    lat: 52.148441
-    lon: 17.842816
+    lat: 52.148335
+    lon: 17.842855
     refs: []
     sort_name: Imielanka
     letter: null
@@ -12345,8 +12345,8 @@ reymann1834:
     - 5560
     - 4204
     crop: /assets/maps/crops/reymann1834/reymann1834-037.jpg
-    lat: 52.145026
-    lon: 17.843735
+    lat: 52.14485
+    lon: 17.8438
     refs: []
     sort_name: Imielno
     letter: null
@@ -12368,8 +12368,8 @@ reymann1834:
     - 5387
     - 4303
     crop: /assets/maps/crops/reymann1834/reymann1834-039.jpg
-    lat: 52.138597
-    lon: 17.820811
+    lat: 52.138338
+    lon: 17.820907
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -12391,8 +12391,8 @@ reymann1834:
     - 5188
     - 4211
     crop: /assets/maps/crops/reymann1834/reymann1834-041.jpg
-    lat: 52.148034
-    lon: 17.79897
+    lat: 52.148009
+    lon: 17.798979
     refs: []
     sort_name: Adamierz
     letter: null
@@ -12414,8 +12414,8 @@ reymann1834:
     - 5205
     - 4292
     crop: /assets/maps/crops/reymann1834/reymann1834-043.jpg
-    lat: 52.141248
-    lon: 17.799227
+    lat: 52.141086
+    lon: 17.799287
     refs: []
     sort_name: Myszaków
     letter: null
@@ -12437,8 +12437,8 @@ reymann1834:
     - 5131
     - 4492
     crop: /assets/maps/crops/reymann1834/reymann1834-045.jpg
-    lat: 52.125609
-    lon: 17.785954
+    lat: 52.125159
+    lon: 17.786121
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -12460,8 +12460,8 @@ reymann1834:
     - 5420
     - 4577
     crop: /assets/maps/crops/reymann1834/reymann1834-047.jpg
-    lat: 52.115878
-    lon: 17.818742
+    lat: 52.115166
+    lon: 17.819005
     refs: []
     sort_name: Budy
     letter: null
@@ -12483,8 +12483,8 @@ reymann1834:
     - 5378
     - 4692
     crop: /assets/maps/crops/reymann1834/reymann1834-049.jpg
-    lat: 52.106881
-    lon: 17.811176
+    lat: 52.106002
+    lon: 17.811501
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -12506,8 +12506,8 @@ reymann1834:
     - 5746
     - 4849
     crop: /assets/maps/crops/reymann1834/reymann1834-051.jpg
-    lat: 52.090503
-    lon: 17.851853
+    lat: 52.089212
+    lon: 17.852331
     refs: []
     sort_name: Rosciszewo
     letter: null
@@ -12529,8 +12529,8 @@ reymann1834:
     - 5862
     - 4596
     crop: /assets/maps/crops/reymann1834/reymann1834-053.jpg
-    lat: 52.110071
-    lon: 17.871329
+    lat: 52.109135
+    lon: 17.871676
     refs: []
     sort_name: Stawisko
     letter: null
@@ -12552,8 +12552,8 @@ reymann1834:
     - 5530
     - 4650
     crop: /assets/maps/crops/reymann1834/reymann1834-055.jpg
-    lat: 52.108852
-    lon: 17.830327
+    lat: 52.107974
+    lon: 17.830652
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -12575,8 +12575,8 @@ reymann1834:
     - 5836
     - 4352
     crop: /assets/maps/crops/reymann1834/reymann1834-057.jpg
-    lat: 52.13027
-    lon: 17.873578
+    lat: 52.129736
+    lon: 17.873776
     refs: []
     sort_name: Bukowe
     letter: null
@@ -12598,8 +12598,8 @@ reymann1834:
     - 5967
     - 4214
     crop: /assets/maps/crops/reymann1834/reymann1834-059.jpg
-    lat: 52.140291
-    lon: 17.892323
+    lat: 52.139921
+    lon: 17.89246
     refs: []
     sort_name: Drzewce
     letter: null
@@ -12621,8 +12621,8 @@ reymann1834:
     - 6273
     - 4120
     crop: /assets/maps/crops/reymann1834/reymann1834-061.jpg
-    lat: 52.145032
-    lon: 17.931086
+    lat: 52.144678
+    lon: 17.931217
     refs: []
     sort_name: Kolonia Adolfsberg (Zalesie)
     letter: null
@@ -12644,8 +12644,8 @@ reymann1834:
     - 6343
     - 4149
     crop: /assets/maps/crops/reymann1834/reymann1834-063.jpg
-    lat: 52.141987
-    lon: 17.938843
+    lat: 52.141556
+    lon: 17.939003
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -12667,8 +12667,8 @@ reymann1834:
     - 6474
     - 4153
     crop: /assets/maps/crops/reymann1834/reymann1834-065.jpg
-    lat: 52.140399
-    lon: 17.954465
+    lat: 52.139905
+    lon: 17.954648
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -12690,8 +12690,8 @@ reymann1834:
     - 6568
     - 4236
     crop: /assets/maps/crops/reymann1834/reymann1834-067.jpg
-    lat: 52.132709
-    lon: 17.963912
+    lat: 52.13204
+    lon: 17.964159
     refs: []
     sort_name: Mariantów
     letter: null
@@ -12713,8 +12713,8 @@ reymann1834:
     - 6483
     - 4328
     crop: /assets/maps/crops/reymann1834/reymann1834-069.jpg
-    lat: 52.126005
-    lon: 17.951695
+    lat: 52.125226
+    lon: 17.951983
     refs: []
     sort_name: Porąbki
     letter: null
@@ -12736,8 +12736,8 @@ reymann1834:
     - 6382
     - 4364
     crop: /assets/maps/crops/reymann1834/reymann1834-071.jpg
-    lat: 52.124034
-    lon: 17.938791
+    lat: 52.123242
+    lon: 17.939084
     refs: []
     sort_name: Osiny
     letter: null
@@ -12759,8 +12759,8 @@ reymann1834:
     - 6379
     - 4502
     crop: /assets/maps/crops/reymann1834/reymann1834-073.jpg
-    lat: 52.112781
-    lon: 17.935396
+    lat: 52.111769
+    lon: 17.935771
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -12782,8 +12782,8 @@ reymann1834:
     - 6262
     - 4591
     crop: /assets/maps/crops/reymann1834/reymann1834-075.jpg
-    lat: 52.10663
-    lon: 17.919408
+    lat: 52.105527
+    lon: 17.919816
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -12805,8 +12805,8 @@ reymann1834:
     - 6333
     - 4780
     crop: /assets/maps/crops/reymann1834/reymann1834-077.jpg
-    lat: 52.090495
-    lon: 17.923765
+    lat: 52.089058
+    lon: 17.924297
     refs: []
     sort_name: Kopczyk
     letter: null
@@ -12828,8 +12828,8 @@ reymann1834:
     - 6505
     - 4790
     crop: /assets/maps/crops/reymann1834/reymann1834-079.jpg
-    lat: 52.088022
-    lon: 17.944171
+    lat: 52.086494
+    lon: 17.944737
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -12851,8 +12851,8 @@ reymann1834:
     - 6161
     - 3903
     crop: /assets/maps/crops/reymann1834/reymann1834-081.jpg
-    lat: 52.163851
-    lon: 17.922428
+    lat: 52.163893
+    lon: 17.922412
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -12874,8 +12874,8 @@ reymann1834:
     - 6445
     - 3860
     crop: /assets/maps/crops/reymann1834/reymann1834-083.jpg
-    lat: 52.164633
-    lon: 17.957432
+    lat: 52.16462
+    lon: 17.957436
     refs: []
     sort_name: Skokum
     letter: null
@@ -12897,8 +12897,8 @@ reymann1834:
     - 6319
     - 3789
     crop: /assets/maps/crops/reymann1834/reymann1834-085.jpg
-    lat: 52.17165
-    lon: 17.943883
+    lat: 52.171806
+    lon: 17.943825
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -12920,8 +12920,8 @@ reymann1834:
     - 6725
     - 3797
     crop: /assets/maps/crops/reymann1834/reymann1834-087.jpg
-    lat: 52.167089
-    lon: 17.992395
+    lat: 52.167055
+    lon: 17.992408
     refs: []
     sort_name: Kopojno
     letter: null
@@ -12943,8 +12943,8 @@ reymann1834:
     - 6805
     - 3927
     crop: /assets/maps/crops/reymann1834/reymann1834-089.jpg
-    lat: 52.155691
-    lon: 17.99913
+    lat: 52.155413
+    lon: 17.999233
     refs: []
     sort_name: Tarszew
     letter: null
@@ -12966,8 +12966,8 @@ reymann1834:
     - 6802
     - 3827
     crop: /assets/maps/crops/reymann1834/reymann1834-091.jpg
-    lat: 52.163895
-    lon: 18.00097
+    lat: 52.163779
+    lon: 18.001013
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -12989,8 +12989,8 @@ reymann1834:
     - 6978
     - 3929
     crop: /assets/maps/crops/reymann1834/reymann1834-093.jpg
-    lat: 52.153862
-    lon: 18.019832
+    lat: 52.153506
+    lon: 18.019964
     refs: []
     sort_name: Świątniki
     letter: null
@@ -13012,8 +13012,8 @@ reymann1834:
     - 6703
     - 4152
     crop: /assets/maps/crops/reymann1834/reymann1834-095.jpg
-    lat: 52.138277
-    lon: 17.981949
+    lat: 52.137684
+    lon: 17.982168
     refs: []
     sort_name: Podbiel
     letter: null
@@ -13035,8 +13035,8 @@ reymann1834:
     - 6765
     - 4203
     crop: /assets/maps/crops/reymann1834/reymann1834-097.jpg
-    lat: 52.133511
-    lon: 17.988262
+    lat: 52.132809
+    lon: 17.988522
     refs: []
     sort_name: Szetlew
     letter: null
@@ -13058,8 +13058,8 @@ reymann1834:
     - 6821
     - 4309
     crop: /assets/maps/crops/reymann1834/reymann1834-099.jpg
-    lat: 52.124306
-    lon: 17.992646
+    lat: 52.123409
+    lon: 17.992978
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -13081,8 +13081,8 @@ reymann1834:
     - 5962
     - 5084
     crop: /assets/maps/crops/reymann1834/reymann1834-101.jpg
-    lat: 52.069212
-    lon: 17.872587
+    lat: 52.06745
+    lon: 17.87324
     refs: []
     sort_name: Studzianka
     letter: null
@@ -13104,8 +13104,8 @@ reymann1834:
     - 5136
     - 4020
     crop: /assets/maps/crops/reymann1834/reymann1834-103.jpg
-    lat: 52.16415
-    lon: 17.796935
+    lat: 52.164454
+    lon: 17.796823
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -13127,8 +13127,8 @@ reymann1834:
     - 5249
     - 4019
     crop: /assets/maps/crops/reymann1834/reymann1834-106.jpg
-    lat: 52.163144
-    lon: 17.810509
+    lat: 52.1634
+    lon: 17.810414
     refs: []
     sort_name: Buda
     letter: null
@@ -13150,8 +13150,8 @@ reymann1834:
     - 6965
     - 3719
     crop: /assets/maps/crops/reymann1834/reymann1834-108.jpg
-    lat: 52.171156
-    lon: 18.022892
+    lat: 52.171142
+    lon: 18.022898
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -13173,8 +13173,8 @@ reymann1834:
     - 5057
     - 3784
     crop: /assets/maps/crops/reymann1834/reymann1834-110.jpg
-    lat: 52.184204
-    lon: 17.792653
+    lat: 52.184921
+    lon: 17.792387
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -13196,8 +13196,8 @@ reymann1834:
     - 4772
     - 3884
     crop: /assets/maps/crops/reymann1834/reymann1834-112.jpg
-    lat: 52.178771
-    lon: 17.756275
+    lat: 52.179453
+    lon: 17.756023
     refs: []
     sort_name: Białobrzeg Młyn
     letter: null
@@ -13219,8 +13219,8 @@ reymann1834:
     - 4237
     - 4072
     crop: /assets/maps/crops/reymann1834/reymann1834-114.jpg
-    lat: 52.16855
-    lon: 17.687982
+    lat: 52.169165
+    lon: 17.687755
     refs: []
     sort_name: Pyzdry
     letter: null
@@ -13250,7 +13250,7 @@ richter1843:
   view_rotation: 0
   width: 13894
   height: 19915
-  rms_m: 526.9
+  rms_m: 516.22
   n_labels: 65
   n_places: 64
   labels:
@@ -13268,8 +13268,8 @@ richter1843:
     - 6672
     - 10156
     crop: /assets/maps/crops/richter1843/richter1843-003.jpg
-    lat: 52.11685
-    lon: 17.919554
+    lat: 52.116889
+    lon: 17.919821
     refs: []
     sort_name: Beźsług
     letter: null
@@ -13291,8 +13291,8 @@ richter1843:
     - 5358
     - 9180
     crop: /assets/maps/crops/richter1843/richter1843-005.jpg
-    lat: 52.159435
-    lon: 17.809111
+    lat: 52.15947
+    lon: 17.809352
     refs: []
     sort_name: Bieganszczyzna, Osada
     letter: null
@@ -13314,8 +13314,8 @@ richter1843:
     - 5849
     - 9194
     crop: /assets/maps/crops/richter1843/richter1843-008.jpg
-    lat: 52.160267
-    lon: 17.848829
+    lat: 52.160302
+    lon: 17.849072
     refs: []
     sort_name: Długa Górka
     letter: null
@@ -13337,8 +13337,8 @@ richter1843:
     - 5491
     - 10137
     crop: /assets/maps/crops/richter1843/richter1843-010.jpg
-    lat: 52.114148
-    lon: 17.824086
+    lat: 52.114187
+    lon: 17.82435
     refs: []
     sort_name: Budy
     letter: null
@@ -13360,8 +13360,8 @@ richter1843:
     - 7063
     - 10519
     crop: /assets/maps/crops/richter1843/richter1843-012.jpg
-    lat: 52.100713
-    lon: 17.952739
+    lat: 52.100753
+    lon: 17.953016
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -13383,8 +13383,8 @@ richter1843:
     - 6584
     - 10147
     crop: /assets/maps/crops/richter1843/richter1843-014.jpg
-    lat: 52.117011
-    lon: 17.912407
+    lat: 52.11705
+    lon: 17.912674
     refs: []
     sort_name: Grabina
     letter: null
@@ -13406,8 +13406,8 @@ richter1843:
     - 5663
     - 10165
     crop: /assets/maps/crops/richter1843/richter1843-016.jpg
-    lat: 52.113337
-    lon: 17.838101
+    lat: 52.113375
+    lon: 17.838366
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -13429,8 +13429,8 @@ richter1843:
     - 5738
     - 10311
     crop: /assets/maps/crops/richter1843/richter1843-018.jpg
-    lat: 52.106595
-    lon: 17.844804
+    lat: 52.106634
+    lon: 17.845073
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -13452,8 +13452,8 @@ richter1843:
     - 6872
     - 10332
     crop: /assets/maps/crops/richter1843/richter1843-020.jpg
-    lat: 52.109058
-    lon: 17.936486
+    lat: 52.109097
+    lon: 17.936757
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -13475,8 +13475,8 @@ richter1843:
     - 5832
     - 9402
     crop: /assets/maps/crops/richter1843/richter1843-022.jpg
-    lat: 52.150284
-    lon: 17.848376
+    lat: 52.15032
+    lon: 17.848624
     refs: []
     sort_name: Imielanka
     letter: null
@@ -13498,8 +13498,8 @@ richter1843:
     - 5830
     - 9507
     crop: /assets/maps/crops/richter1843/richter1843-024.jpg
-    lat: 52.145265
-    lon: 17.848679
+    lat: 52.145301
+    lon: 17.848929
     refs: []
     sort_name: Imielno
     letter: null
@@ -13521,8 +13521,8 @@ richter1843:
     - 6129
     - 9283
     crop: /assets/maps/crops/richter1843/richter1843-026.jpg
-    lat: 52.156874
-    lon: 17.871837
+    lat: 52.156909
+    lon: 17.872083
     refs: []
     sort_name: Jeziorko
     letter: null
@@ -13544,8 +13544,8 @@ richter1843:
     - 4893
     - 10010
     crop: /assets/maps/crops/richter1843/richter1843-028.jpg
-    lat: 52.118385
-    lon: 17.775226
+    lat: 52.118422
+    lon: 17.775486
     refs: []
     sort_name: Koszelewska Łąka
     letter: null
@@ -13567,8 +13567,8 @@ richter1843:
     - 6915
     - 10208
     crop: /assets/maps/crops/richter1843/richter1843-030.jpg
-    lat: 52.11511
-    lon: 17.93941
+    lat: 52.115149
+    lon: 17.939679
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -13590,8 +13590,8 @@ richter1843:
     - 5766
     - 9793
     crop: /assets/maps/crops/richter1843/richter1843-032.jpg
-    lat: 52.131414
-    lon: 17.844775
+    lat: 52.131451
+    lon: 17.845031
     refs: []
     sort_name: Łukom
     letter: null
@@ -13613,8 +13613,8 @@ richter1843:
     - 5786
     - 9967
     crop: /assets/maps/crops/richter1843/richter1843-034.jpg
-    lat: 52.123167
-    lon: 17.84716
+    lat: 52.123204
+    lon: 17.84742
     refs: []
     sort_name: Łutow
     letter: null
@@ -13636,8 +13636,8 @@ richter1843:
     - 5513
     - 9622
     crop: /assets/maps/crops/richter1843/richter1843-036.jpg
-    lat: 52.138805
-    lon: 17.823585
+    lat: 52.138841
+    lon: 17.823837
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -13659,8 +13659,8 @@ richter1843:
     - 6489
     - 10398
     crop: /assets/maps/crops/richter1843/richter1843-038.jpg
-    lat: 52.104737
-    lon: 17.905844
+    lat: 52.104776
+    lon: 17.906117
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -13682,8 +13682,8 @@ richter1843:
     - 6712
     - 9154
     crop: /assets/maps/crops/richter1843/richter1843-040.jpg
-    lat: 52.164815
-    lon: 17.918353
+    lat: 52.16485
+    lon: 17.918597
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -13705,8 +13705,8 @@ richter1843:
     - 7006
     - 9815
     crop: /assets/maps/crops/richter1843/richter1843-042.jpg
-    lat: 52.134153
-    lon: 17.945022
+    lat: 52.13419
+    lon: 17.945282
     refs: []
     sort_name: Przybysław
     letter: null
@@ -13728,8 +13728,8 @@ richter1843:
     - 5957
     - 10610
     crop: /assets/maps/crops/richter1843/richter1843-044.jpg
-    lat: 52.092988
-    lon: 17.863814
+    lat: 52.093028
+    lon: 17.864091
     refs: []
     sort_name: Rosciszewo
     letter: null
@@ -13751,8 +13751,8 @@ richter1843:
     - 6137
     - 10222
     crop: /assets/maps/crops/richter1843/richter1843-047.jpg
-    lat: 52.112064
-    lon: 17.876636
+    lat: 52.112103
+    lon: 17.876904
     refs: []
     sort_name: Stawisko
     letter: null
@@ -13774,8 +13774,8 @@ richter1843:
     - 7711
     - 9296
     crop: /assets/maps/crops/richter1843/richter1843-050.jpg
-    lat: 52.161088
-    lon: 17.999667
+    lat: 52.161124
+    lon: 17.999916
     refs: []
     sort_name: Tarszew
     letter: null
@@ -13797,8 +13797,8 @@ richter1843:
     - 7144
     - 9642
     crop: /assets/maps/crops/richter1843/richter1843-052.jpg
-    lat: 52.142835
-    lon: 17.955403
+    lat: 52.142872
+    lon: 17.955658
     refs: []
     sort_name: Trąbczyn Dworski
     letter: null
@@ -13820,8 +13820,8 @@ richter1843:
     - 6591
     - 10036
     crop: /assets/maps/crops/richter1843/richter1843-054.jpg
-    lat: 52.122332
-    lon: 17.912482
+    lat: 52.122371
+    lon: 17.912745
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -13843,8 +13843,8 @@ richter1843:
     - 5940
     - 9044
     crop: /assets/maps/crops/richter1843/richter1843-057.jpg
-    lat: 52.167707
-    lon: 17.855516
+    lat: 52.167742
+    lon: 17.855755
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -13866,8 +13866,8 @@ richter1843:
     - 5881
     - 9537
     crop: /assets/maps/crops/richter1843/richter1843-060.jpg
-    lat: 52.143988
-    lon: 17.852931
+    lat: 52.144024
+    lon: 17.853181
     refs: []
     sort_name: Wygoda
     letter: null
@@ -13889,8 +13889,8 @@ richter1843:
     - 6452
     - 9092
     crop: /assets/maps/crops/richter1843/richter1843-063.jpg
-    lat: 52.16698
-    lon: 17.89708
+    lat: 52.167015
+    lon: 17.897321
     refs: []
     sort_name: Zagórów
     letter: null
@@ -13912,8 +13912,8 @@ richter1843:
     - 7174
     - 9143
     crop: /assets/maps/crops/richter1843/richter1843-066.jpg
-    lat: 52.166752
-    lon: 17.955619
+    lat: 52.166787
+    lon: 17.955863
     refs: []
     sort_name: Skokum
     letter: null
@@ -13935,8 +13935,8 @@ richter1843:
     - 7492
     - 9178
     crop: /assets/maps/crops/richter1843/richter1843-069.jpg
-    lat: 52.166052
-    lon: 17.981457
+    lat: 52.166088
+    lon: 17.981703
     refs: []
     sort_name: Kopojno
     letter: null
@@ -13958,8 +13958,8 @@ richter1843:
     - 7030
     - 9006
     crop: /assets/maps/crops/richter1843/richter1843-072.jpg
-    lat: 52.172853
-    lon: 17.943382
+    lat: 52.172888
+    lon: 17.943623
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -13981,8 +13981,8 @@ richter1843:
     - 7105
     - 8860
     crop: /assets/maps/crops/richter1843/richter1843-075.jpg
-    lat: 52.180053
-    lon: 17.948794
+    lat: 52.180087
+    lon: 17.949032
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -14004,8 +14004,8 @@ richter1843:
     - 6497
     - 8825
     crop: /assets/maps/crops/richter1843/richter1843-078.jpg
-    lat: 52.179866
-    lon: 17.899534
+    lat: 52.1799
+    lon: 17.899769
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -14027,8 +14027,8 @@ richter1843:
     - 7843
     - 8917
     crop: /assets/maps/crops/richter1843/richter1843-081.jpg
-    lat: 52.179587
-    lon: 18.008652
+    lat: 52.179622
+    lon: 18.008892
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -14050,8 +14050,8 @@ richter1843:
     - 7992
     - 9422
     crop: /assets/maps/crops/richter1843/richter1843-084.jpg
-    lat: 52.15593
-    lon: 18.022919
+    lat: 52.155967
+    lon: 18.023172
     refs: []
     sort_name: Świątniki
     letter: null
@@ -14073,8 +14073,8 @@ richter1843:
     - 7756
     - 9220
     crop: /assets/maps/crops/richter1843/richter1843-087.jpg
-    lat: 52.164854
-    lon: 18.002965
+    lat: 52.16489
+    lon: 18.003212
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -14096,8 +14096,8 @@ richter1843:
     - 5767
     - 8782
     crop: /assets/maps/crops/richter1843/richter1843-090.jpg
-    lat: 52.179688
-    lon: 17.840384
+    lat: 52.179722
+    lon: 17.840617
     refs: []
     sort_name: Kolonia Wrąbczyn
     letter: null
@@ -14119,8 +14119,8 @@ richter1843:
     - 5960
     - 9266
     crop: /assets/maps/crops/richter1843/richter1843-092.jpg
-    lat: 52.157169
-    lon: 17.858113
+    lat: 52.157204
+    lon: 17.858357
     refs: []
     sort_name: Kościołków
     letter: null
@@ -14142,8 +14142,8 @@ richter1843:
     - 5224
     - 9423
     crop: /assets/maps/crops/richter1843/richter1843-095.jpg
-    lat: 52.147423
-    lon: 17.799363
+    lat: 52.147459
+    lon: 17.79961
     refs: []
     sort_name: Adamierz
     letter: null
@@ -14165,8 +14165,8 @@ richter1843:
     - 5291
     - 9571
     crop: /assets/maps/crops/richter1843/richter1843-098.jpg
-    lat: 52.140562
-    lon: 17.805429
+    lat: 52.140598
+    lon: 17.805679
     refs: []
     sort_name: Myszaków
     letter: null
@@ -14188,8 +14188,8 @@ richter1843:
     - 5054
     - 9852
     crop: /assets/maps/crops/richter1843/richter1843-101.jpg
-    lat: 52.126421
-    lon: 17.78753
+    lat: 52.126458
+    lon: 17.787787
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -14211,8 +14211,8 @@ richter1843:
     - 5347
     - 10204
     crop: /assets/maps/crops/richter1843/richter1843-104.jpg
-    lat: 52.110509
-    lon: 17.812752
+    lat: 52.110548
+    lon: 17.813017
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -14234,8 +14234,8 @@ richter1843:
     - 6136
     - 10914
     crop: /assets/maps/crops/richter1843/richter1843-106.jpg
-    lat: 52.079021
-    lon: 17.879616
+    lat: 52.079062
+    lon: 17.8799
     refs: []
     sort_name: Studzianka
     letter: null
@@ -14257,8 +14257,8 @@ richter1843:
     - 6748
     - 10671
     crop: /assets/maps/crops/richter1843/richter1843-109.jpg
-    lat: 52.092493
-    lon: 17.92797
+    lat: 52.092534
+    lon: 17.928249
     refs: []
     sort_name: Kopczyk
     letter: null
@@ -14280,8 +14280,8 @@ richter1843:
     - 7001
     - 10076
     crop: /assets/maps/crops/richter1843/richter1843-112.jpg
-    lat: 52.121676
-    lon: 17.945773
+    lat: 52.121714
+    lon: 17.946038
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -14303,8 +14303,8 @@ richter1843:
     - 6877
     - 9946
     crop: /assets/maps/crops/richter1843/richter1843-115.jpg
-    lat: 52.127504
-    lon: 17.935183
+    lat: 52.127542
+    lon: 17.935445
     refs: []
     sort_name: Osiny
     letter: null
@@ -14326,8 +14326,8 @@ richter1843:
     - 6495
     - 9785
     crop: /assets/maps/crops/richter1843/richter1843-118.jpg
-    lat: 52.134023
-    lon: 17.903618
+    lat: 52.134061
+    lon: 17.903876
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -14349,8 +14349,8 @@ richter1843:
     - 6186
     - 9731
     crop: /assets/maps/crops/richter1843/richter1843-121.jpg
-    lat: 52.135657
-    lon: 17.878422
+    lat: 52.135694
+    lon: 17.878678
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -14372,8 +14372,8 @@ richter1843:
     - 6398
     - 9617
     crop: /assets/maps/crops/richter1843/richter1843-124.jpg
-    lat: 52.141748
-    lon: 17.895041
+    lat: 52.141785
+    lon: 17.895294
     refs: []
     sort_name: Drzewce
     letter: null
@@ -14395,8 +14395,8 @@ richter1843:
     - 6909
     - 9618
     crop: /assets/maps/crops/richter1843/richter1843-127.jpg
-    lat: 52.143262
-    lon: 17.936316
+    lat: 52.143299
+    lon: 17.936571
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -14418,8 +14418,8 @@ richter1843:
     - 6784
     - 9538
     crop: /assets/maps/crops/richter1843/richter1843-130.jpg
-    lat: 52.1467
-    lon: 17.925867
+    lat: 52.146736
+    lon: 17.92612
     refs: []
     sort_name: Kolonia Adolfsberg (Zalesie)
     letter: null
@@ -14441,8 +14441,8 @@ richter1843:
     - 6015
     - 9819
     crop: /assets/maps/crops/richter1843/richter1843-133.jpg
-    lat: 52.130933
-    lon: 17.865001
+    lat: 52.13097
+    lon: 17.865258
     refs: []
     sort_name: Bukowe
     letter: null
@@ -14464,8 +14464,8 @@ richter1843:
     - 5850
     - 10014
     crop: /assets/maps/crops/richter1843/richter1843-136.jpg
-    lat: 52.121118
-    lon: 17.852537
+    lat: 52.121156
+    lon: 17.852798
     refs: []
     sort_name: Łomów
     letter: null
@@ -14487,8 +14487,8 @@ richter1843:
     - 7042
     - 9957
     crop: /assets/maps/crops/richter1843/richter1843-139.jpg
-    lat: 52.127483
-    lon: 17.948558
+    lat: 52.127521
+    lon: 17.948821
     refs: []
     sort_name: Łazy
     letter: null
@@ -14510,8 +14510,8 @@ richter1843:
     - 7109
     - 9915
     crop: /assets/maps/crops/richter1843/richter1843-142.jpg
-    lat: 52.129693
-    lon: 17.953783
+    lat: 52.129731
+    lon: 17.954045
     refs: []
     sort_name: Porąbki
     letter: null
@@ -14533,8 +14533,8 @@ richter1843:
     - 7266
     - 9858
     crop: /assets/maps/crops/richter1843/richter1843-145.jpg
-    lat: 52.132894
-    lon: 17.966211
+    lat: 52.132932
+    lon: 17.966473
     refs: []
     sort_name: Mariantów
     letter: null
@@ -14556,8 +14556,8 @@ richter1843:
     - 7469
     - 9754
     crop: /assets/maps/crops/richter1843/richter1843-148.jpg
-    lat: 52.13848
-    lon: 17.982147
+    lat: 52.138518
+    lon: 17.982406
     refs: []
     sort_name: Podbiel
     letter: null
@@ -14579,8 +14579,8 @@ richter1843:
     - 7504
     - 9811
     crop: /assets/maps/crops/richter1843/richter1843-150.jpg
-    lat: 52.135866
-    lon: 17.985226
+    lat: 52.135903
+    lon: 17.985486
     refs: []
     sort_name: Szetlew
     letter: null
@@ -14602,8 +14602,8 @@ richter1843:
     - 7532
     - 10043
     crop: /assets/maps/crops/richter1843/richter1843-152.jpg
-    lat: 52.124874
-    lon: 17.988513
+    lat: 52.124912
+    lon: 17.988779
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -14625,8 +14625,8 @@ richter1843:
     - 5056
     - 9145
     crop: /assets/maps/crops/richter1843/richter1843-155.jpg
-    lat: 52.160183
-    lon: 17.784565
+    lat: 52.160218
+    lon: 17.784805
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -14648,8 +14648,8 @@ richter1843:
     - 5522
     - 8895
     crop: /assets/maps/crops/richter1843/richter1843-158.jpg
-    lat: 52.173544
-    lon: 17.821096
+    lat: 52.173578
+    lon: 17.821331
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -14671,8 +14671,8 @@ richter1843:
     - 5623
     - 9130
     crop: /assets/maps/crops/richter1843/richter1843-161.jpg
-    lat: 52.162632
-    lon: 17.830293
+    lat: 52.162667
+    lon: 17.830534
     refs: []
     sort_name: Jasniczy
     letter: null
@@ -14694,8 +14694,8 @@ richter1843:
     - 5068
     - 8869
     crop: /assets/maps/crops/richter1843/richter1843-164.jpg
-    lat: 52.173398
-    lon: 17.784314
+    lat: 52.173432
+    lon: 17.784547
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -14717,8 +14717,8 @@ richter1843:
     - 3881
     - 8974
     crop: /assets/maps/crops/richter1843/richter1843-167.jpg
-    lat: 52.164757
-    lon: 17.688909
+    lat: 52.164791
+    lon: 17.689142
     refs: []
     sort_name: Pyzdry
     letter: null
@@ -14740,8 +14740,8 @@ richter1843:
     - 7733
     - 11150
     crop: /assets/maps/crops/richter1843/richter1843-170.jpg
-    lat: 52.072633
-    lon: 18.009643
+    lat: 52.072675
+    lon: 18.009936
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -14771,7 +14771,7 @@ slupca1957:
   view_rotation: 0
   width: 6132
   height: 8286
-  rms_m: 380.78
+  rms_m: 361.71
   n_labels: 66
   n_places: 66
   labels:
@@ -14789,8 +14789,8 @@ slupca1957:
     - 2681
     - 5088
     crop: /assets/maps/crops/slupca1957/slupca1957-003.jpg
-    lat: 52.168558
-    lon: 17.897044
+    lat: 52.168511
+    lon: 17.897276
     refs: []
     sort_name: Zagórów
     letter: null
@@ -14812,8 +14812,8 @@ slupca1957:
     - 2351
     - 5050
     crop: /assets/maps/crops/slupca1957/slupca1957-006.jpg
-    lat: 52.171707
-    lon: 17.855772
+    lat: 52.171676
+    lon: 17.855923
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -14835,8 +14835,8 @@ slupca1957:
     - 2091
     - 4943
     crop: /assets/maps/crops/slupca1957/slupca1957-009.jpg
-    lat: 52.180053
-    lon: 17.823243
+    lat: 52.180038
+    lon: 17.823316
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -14858,8 +14858,8 @@ slupca1957:
     - 2028
     - 5024
     crop: /assets/maps/crops/slupca1957/slupca1957-012.jpg
-    lat: 52.173937
-    lon: 17.815376
+    lat: 52.173921
+    lon: 17.815452
     refs: []
     sort_name: Wrąbczynek-Dwór
     letter: null
@@ -14881,8 +14881,8 @@ slupca1957:
     - 1840
     - 4942
     crop: /assets/maps/crops/slupca1957/slupca1957-015.jpg
-    lat: 52.180324
-    lon: 17.791854
+    lat: 52.180321
+    lon: 17.791872
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -14904,8 +14904,8 @@ slupca1957:
     - 2222
     - 5006
     crop: /assets/maps/crops/slupca1957/slupca1957-018.jpg
-    lat: 52.175156
-    lon: 17.839634
+    lat: 52.175133
+    lon: 17.839748
     refs: []
     sort_name: Wrąbczyn Górski
     letter: null
@@ -14927,8 +14927,8 @@ slupca1957:
     - 1876
     - 5172
     crop: /assets/maps/crops/slupca1957/slupca1957-021.jpg
-    lat: 52.162789
-    lon: 17.796389
+    lat: 52.162774
+    lon: 17.796463
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -14950,8 +14950,8 @@ slupca1957:
     - 2241
     - 5068
     crop: /assets/maps/crops/slupca1957/slupca1957-024.jpg
-    lat: 52.170422
-    lon: 17.842018
+    lat: 52.170395
+    lon: 17.84215
     refs: []
     sort_name: Rogal
     letter: null
@@ -14973,8 +14973,8 @@ slupca1957:
     - 2522
     - 5226
     crop: /assets/maps/crops/slupca1957/slupca1957-027.jpg
-    lat: 52.158177
-    lon: 17.877181
+    lat: 52.158131
+    lon: 17.877406
     refs: []
     sort_name: Jeziorko
     letter: null
@@ -14996,8 +14996,8 @@ slupca1957:
     - 2419
     - 5207
     crop: /assets/maps/crops/slupca1957/slupca1957-029.jpg
-    lat: 52.159703
-    lon: 17.864298
+    lat: 52.159663
+    lon: 17.864497
     refs: []
     sort_name: Kościołków
     letter: null
@@ -15019,8 +15019,8 @@ slupca1957:
     - 2349
     - 5425
     crop: /assets/maps/crops/slupca1957/slupca1957-032.jpg
-    lat: 52.143164
-    lon: 17.855575
+    lat: 52.143118
+    lon: 17.855804
     refs: []
     sort_name: Imielno
     letter: null
@@ -15042,8 +15042,8 @@ slupca1957:
     - 2317
     - 5312
     crop: /assets/maps/crops/slupca1957/slupca1957-035.jpg
-    lat: 52.15179
-    lon: 17.851557
+    lat: 52.15175
+    lon: 17.851756
     refs: []
     sort_name: Imielanka
     letter: null
@@ -15065,8 +15065,8 @@ slupca1957:
     - 2512
     - 5289
     crop: /assets/maps/crops/slupca1957/slupca1957-038.jpg
-    lat: 52.15339
-    lon: 17.875939
+    lat: 52.153342
+    lon: 17.876176
     refs: []
     sort_name: Kirchol
     letter: null
@@ -15088,8 +15088,8 @@ slupca1957:
     - 2112
     - 5493
     crop: /assets/maps/crops/slupca1957/slupca1957-041.jpg
-    lat: 52.138172
-    lon: 17.825948
+    lat: 52.138133
+    lon: 17.826139
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -15111,8 +15111,8 @@ slupca1957:
     - 1802
     - 5479
     crop: /assets/maps/crops/slupca1957/slupca1957-044.jpg
-    lat: 52.139479
-    lon: 17.78718
+    lat: 52.139454
+    lon: 17.7873
     refs: []
     sort_name: Myszakówek
     letter: null
@@ -15134,8 +15134,8 @@ slupca1957:
     - 1915
     - 5470
     crop: /assets/maps/crops/slupca1957/slupca1957-047.jpg
-    lat: 52.140076
-    lon: 17.801309
+    lat: 52.140047
+    lon: 17.801453
     refs: []
     sort_name: Myszaków
     letter: null
@@ -15157,8 +15157,8 @@ slupca1957:
     - 1657
     - 5418
     crop: /assets/maps/crops/slupca1957/slupca1957-050.jpg
-    lat: 52.144234
-    lon: 17.769038
+    lat: 52.144219
+    lon: 17.769115
     refs: []
     sort_name: Glinianki
     letter: null
@@ -15180,8 +15180,8 @@ slupca1957:
     - 1773
     - 5682
     crop: /assets/maps/crops/slupca1957/slupca1957-053.jpg
-    lat: 52.124049
-    lon: 17.783582
+    lat: 52.124018
+    lon: 17.783739
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -15203,8 +15203,8 @@ slupca1957:
     - 1739
     - 5758
     crop: /assets/maps/crops/slupca1957/slupca1957-055.jpg
-    lat: 52.118291
-    lon: 17.779342
+    lat: 52.118257
+    lon: 17.779506
     refs: []
     sort_name: Koszelewska Łąka
     letter: null
@@ -15226,8 +15226,8 @@ slupca1957:
     - 1948
     - 5933
     crop: /assets/maps/crops/slupca1957/slupca1957-058.jpg
-    lat: 52.104808
-    lon: 17.805503
+    lat: 52.104758
+    lon: 17.805749
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -15249,8 +15249,8 @@ slupca1957:
     - 2059
     - 5840
     crop: /assets/maps/crops/slupca1957/slupca1957-061.jpg
-    lat: 52.111801
-    lon: 17.81937
+    lat: 52.11175
+    lon: 17.819621
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -15272,8 +15272,8 @@ slupca1957:
     - 2015
     - 5741
     crop: /assets/maps/crops/slupca1957/slupca1957-064.jpg
-    lat: 52.11937
-    lon: 17.813853
+    lat: 52.119326
+    lon: 17.814075
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -15295,8 +15295,8 @@ slupca1957:
     - 2250
     - 5936
     crop: /assets/maps/crops/slupca1957/slupca1957-067.jpg
-    lat: 52.104345
-    lon: 17.843269
+    lat: 52.104281
+    lon: 17.843582
     refs: []
     sort_name: Grądzeń-Las
     letter: null
@@ -15318,8 +15318,8 @@ slupca1957:
     - 2326
     - 5745
     crop: /assets/maps/crops/slupca1957/slupca1957-070.jpg
-    lat: 52.118824
-    lon: 17.852745
+    lat: 52.118766
+    lon: 17.853035
     refs: []
     sort_name: Łomów
     letter: null
@@ -15341,8 +15341,8 @@ slupca1957:
     - 2465
     - 5861
     crop: /assets/maps/crops/slupca1957/slupca1957-073.jpg
-    lat: 52.109887
-    lon: 17.870144
+    lat: 52.109817
+    lon: 17.870488
     refs: []
     sort_name: Stawisko
     letter: null
@@ -15364,8 +15364,8 @@ slupca1957:
     - 2419
     - 5595
     crop: /assets/maps/crops/slupca1957/slupca1957-076.jpg
-    lat: 52.13017
-    lon: 17.864353
+    lat: 52.130113
+    lon: 17.864633
     refs: []
     sort_name: Bukowe
     letter: null
@@ -15387,8 +15387,8 @@ slupca1957:
     - 2227
     - 5592
     crop: /assets/maps/crops/slupca1957/slupca1957-079.jpg
-    lat: 52.130547
-    lon: 17.840343
+    lat: 52.130499
+    lon: 17.84058
     refs: []
     sort_name: Łukom
     letter: null
@@ -15410,8 +15410,8 @@ slupca1957:
     - 2567
     - 6150
     crop: /assets/maps/crops/slupca1957/slupca1957-082.jpg
-    lat: 52.08781
-    lon: 17.882941
+    lat: 52.087723
+    lon: 17.883367
     refs: []
     sort_name: Trąbczyn B
     letter: null
@@ -15433,8 +15433,8 @@ slupca1957:
     - 2867
     - 5987
     crop: /assets/maps/crops/slupca1957/slupca1957-088.jpg
-    lat: 52.099984
-    lon: 17.920433
+    lat: 52.099891
+    lon: 17.920891
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -15456,8 +15456,8 @@ slupca1957:
     - 3229
     - 6176
     crop: /assets/maps/crops/slupca1957/slupca1957-091.jpg
-    lat: 52.085316
-    lon: 17.965729
+    lat: 52.085199
+    lon: 17.966306
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -15479,8 +15479,8 @@ slupca1957:
     - 3373
     - 6058
     crop: /assets/maps/crops/slupca1957/slupca1957-094.jpg
-    lat: 52.094186
-    lon: 17.98372
+    lat: 52.094068
+    lon: 17.984303
     refs: []
     sort_name: Maradz
     letter: null
@@ -15502,8 +15502,8 @@ slupca1957:
     - 2993
     - 5934
     crop: /assets/maps/crops/slupca1957/slupca1957-097.jpg
-    lat: 52.10392
-    lon: 17.936182
+    lat: 52.103824
+    lon: 17.936657
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -15525,8 +15525,8 @@ slupca1957:
     - 3060
     - 5756
     crop: /assets/maps/crops/slupca1957/slupca1957-100.jpg
-    lat: 52.117417
-    lon: 17.944535
+    lat: 52.117325
+    lon: 17.944988
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -15548,8 +15548,8 @@ slupca1957:
     - 3273
     - 5826
     crop: /assets/maps/crops/slupca1957/slupca1957-103.jpg
-    lat: 52.111923
-    lon: 17.971181
+    lat: 52.111819
+    lon: 17.971695
     refs: []
     sort_name: Stanisławów
     letter: null
@@ -15571,8 +15571,8 @@ slupca1957:
     - 3350
     - 5788
     crop: /assets/maps/crops/slupca1957/slupca1957-106.jpg
-    lat: 52.114756
-    lon: 17.980805
+    lat: 52.11465
+    lon: 17.981327
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -15594,8 +15594,8 @@ slupca1957:
     - 3084
     - 5647
     crop: /assets/maps/crops/slupca1957/slupca1957-109.jpg
-    lat: 52.125695
-    lon: 17.947521
+    lat: 52.125607
+    lon: 17.947956
     refs: []
     sort_name: Łazy
     letter: null
@@ -15617,8 +15617,8 @@ slupca1957:
     - 2811
     - 5819
     crop: /assets/maps/crops/slupca1957/slupca1957-112.jpg
-    lat: 52.112815
-    lon: 17.913406
+    lat: 52.112732
+    lon: 17.913817
     refs: []
     sort_name: Grabina
     letter: null
@@ -15640,8 +15640,8 @@ slupca1957:
     - 2942
     - 5646
     crop: /assets/maps/crops/slupca1957/slupca1957-115.jpg
-    lat: 52.125882
-    lon: 17.929763
+    lat: 52.1258
+    lon: 17.930167
     refs: []
     sort_name: Osiny
     letter: null
@@ -15663,8 +15663,8 @@ slupca1957:
     - 3487
     - 5564
     crop: /assets/maps/crops/slupca1957/slupca1957-118.jpg
-    lat: 52.1317
-    lon: 17.997905
+    lat: 52.131597
+    lon: 17.998411
     refs: []
     sort_name: Szetlew
     letter: null
@@ -15686,8 +15686,8 @@ slupca1957:
     - 2626
     - 5712
     crop: /assets/maps/crops/slupca1957/slupca1957-121.jpg
-    lat: 52.121103
-    lon: 17.890256
+    lat: 52.121032
+    lon: 17.890605
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -15709,8 +15709,8 @@ slupca1957:
     - 3192
     - 5628
     crop: /assets/maps/crops/slupca1957/slupca1957-124.jpg
-    lat: 52.127058
-    lon: 17.961023
+    lat: 52.126965
+    lon: 17.961478
     refs: []
     sort_name: Porąbki
     letter: null
@@ -15732,8 +15732,8 @@ slupca1957:
     - 3253
     - 5579
     crop: /assets/maps/crops/slupca1957/slupca1957-127.jpg
-    lat: 52.13074
-    lon: 17.968645
+    lat: 52.130647
+    lon: 17.969103
     refs: []
     sort_name: Mariantów
     letter: null
@@ -15755,8 +15755,8 @@ slupca1957:
     - 2959
     - 5577
     crop: /assets/maps/crops/slupca1957/slupca1957-130.jpg
-    lat: 52.131121
-    lon: 17.931879
+    lat: 52.131041
+    lon: 17.932273
     refs: []
     sort_name: Wincentowo
     letter: null
@@ -15778,8 +15778,8 @@ slupca1957:
     - 3045
     - 5559
     crop: /assets/maps/crops/slupca1957/slupca1957-133.jpg
-    lat: 52.132424
-    lon: 17.942631
+    lat: 52.132341
+    lon: 17.94304
     refs: []
     sort_name: Przybysław
     letter: null
@@ -15801,8 +15801,8 @@ slupca1957:
     - 2964
     - 5415
     crop: /assets/maps/crops/slupca1957/slupca1957-136.jpg
-    lat: 52.143448
-    lon: 17.932481
+    lat: 52.143374
+    lon: 17.932842
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -15824,8 +15824,8 @@ slupca1957:
     - 2708
     - 5550
     crop: /assets/maps/crops/slupca1957/slupca1957-139.jpg
-    lat: 52.133371
-    lon: 17.900487
+    lat: 52.133303
+    lon: 17.90082
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -15847,8 +15847,8 @@ slupca1957:
     - 2823
     - 5741
     crop: /assets/maps/crops/slupca1957/slupca1957-142.jpg
-    lat: 52.118743
-    lon: 17.914896
+    lat: 52.118662
+    lon: 17.915293
     refs: []
     sort_name: Trąbczyn D
     letter: null
@@ -15870,8 +15870,8 @@ slupca1957:
     - 2512
     - 5490
     crop: /assets/maps/crops/slupca1957/slupca1957-145.jpg
-    lat: 52.13809
-    lon: 17.875968
+    lat: 52.138034
+    lon: 17.876246
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -15893,8 +15893,8 @@ slupca1957:
     - 2635
     - 5433
     crop: /assets/maps/crops/slupca1957/slupca1957-148.jpg
-    lat: 52.142333
-    lon: 17.891341
+    lat: 52.142274
+    lon: 17.891634
     refs: []
     sort_name: Drzewce
     letter: null
@@ -15916,8 +15916,8 @@ slupca1957:
     - 3183
     - 5430
     crop: /assets/maps/crops/slupca1957/slupca1957-151.jpg
-    lat: 52.142136
-    lon: 17.95987
+    lat: 52.142052
+    lon: 17.960282
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -15939,8 +15939,8 @@ slupca1957:
     - 3448
     - 5518
     crop: /assets/maps/crops/slupca1957/slupca1957-154.jpg
-    lat: 52.135232
-    lon: 17.993021
+    lat: 52.135133
+    lon: 17.993509
     refs: []
     sort_name: Podbiel
     letter: null
@@ -15962,8 +15962,8 @@ slupca1957:
     - 3732
     - 5303
     crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
-    lat: 52.151376
-    lon: 18.028505
+    lat: 52.151274
+    lon: 18.029011
     refs: []
     sort_name: Świątniki
     letter: null
@@ -15985,8 +15985,8 @@ slupca1957:
     - 3409
     - 5116
     crop: /assets/maps/crops/slupca1957/slupca1957-160.jpg
-    lat: 52.165861
-    lon: 17.988086
+    lat: 52.165781
+    lon: 17.988483
     refs: []
     sort_name: Kopojno
     letter: null
@@ -16008,8 +16008,8 @@ slupca1957:
     - 3159
     - 5136
     crop: /assets/maps/crops/slupca1957/slupca1957-163.jpg
-    lat: 52.164533
-    lon: 17.956826
+    lat: 52.164463
+    lon: 17.957172
     refs: []
     sort_name: Skokum
     letter: null
@@ -16031,8 +16031,8 @@ slupca1957:
     - 3262
     - 5085
     crop: /assets/maps/crops/slupca1957/slupca1957-166.jpg
-    lat: 52.168335
-    lon: 17.969699
+    lat: 52.168262
+    lon: 17.970057
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -16054,8 +16054,8 @@ slupca1957:
     - 2927
     - 5127
     crop: /assets/maps/crops/slupca1957/slupca1957-169.jpg
-    lat: 52.165398
-    lon: 17.927813
+    lat: 52.165339
+    lon: 17.928106
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -16077,8 +16077,8 @@ slupca1957:
     - 2739
     - 4932
     crop: /assets/maps/crops/slupca1957/slupca1957-172.jpg
-    lat: 52.180387
-    lon: 17.904275
+    lat: 52.180344
+    lon: 17.904487
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -16100,8 +16100,8 @@ slupca1957:
     - 2773
     - 4808
     crop: /assets/maps/crops/slupca1957/slupca1957-175.jpg
-    lat: 52.189799
-    lon: 17.908509
+    lat: 52.18976
+    lon: 17.908703
     refs: []
     sort_name: Rydlowa Góra
     letter: null
@@ -16123,8 +16123,8 @@ slupca1957:
     - 2579
     - 4819
     crop: /assets/maps/crops/slupca1957/slupca1957-178.jpg
-    lat: 52.189113
-    lon: 17.88425
+    lat: 52.189082
+    lon: 17.884404
     refs: []
     sort_name: Lipowa Górka
     letter: null
@@ -16146,8 +16146,8 @@ slupca1957:
     - 3163
     - 5012
     crop: /assets/maps/crops/slupca1957/slupca1957-181.jpg
-    lat: 52.173969
-    lon: 17.957308
+    lat: 52.173903
+    lon: 17.95763
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -16169,8 +16169,8 @@ slupca1957:
     - 3165
     - 4948
     crop: /assets/maps/crops/slupca1957/slupca1957-184.jpg
-    lat: 52.178839
-    lon: 17.957549
+    lat: 52.178776
+    lon: 17.957858
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -16192,8 +16192,8 @@ slupca1957:
     - 3517
     - 5154
     crop: /assets/maps/crops/slupca1957/slupca1957-187.jpg
-    lat: 52.162885
-    lon: 18.001597
+    lat: 52.162798
+    lon: 18.002025
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -16215,8 +16215,8 @@ slupca1957:
     - 3546
     - 4937
     crop: /assets/maps/crops/slupca1957/slupca1957-190.jpg
-    lat: 52.17938
-    lon: 18.005192
+    lat: 52.179301
+    lon: 18.005582
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -16238,8 +16238,8 @@ slupca1957:
     - 990
     - 5110
     crop: /assets/maps/crops/slupca1957/slupca1957-193.jpg
-    lat: 52.168197
-    lon: 17.685584
+    lat: 52.168224
+    lon: 17.685451
     refs: []
     sort_name: Pyzdry
     letter: null
@@ -16261,8 +16261,8 @@ slupca1957:
     - 1826
     - 5303
     crop: /assets/maps/crops/slupca1957/slupca1957-196.jpg
-    lat: 52.152857
-    lon: 17.790156
+    lat: 52.152839
+    lon: 17.790245
     refs: []
     sort_name: Adamierz
     letter: null
@@ -16284,8 +16284,8 @@ slupca1957:
     - 2445
     - 6305
     crop: /assets/maps/crops/slupca1957/slupca1957-198.jpg
-    lat: 52.076106
-    lon: 17.867707
+    lat: 52.076018
+    lon: 17.868139
     refs: []
     sort_name: Studzianka
     letter: null
@@ -16691,7 +16691,7 @@ trojwiorstowki1880:
   view_rotation: 0
   width: 9763
   height: 7173
-  rms_m: 344.63
+  rms_m: 331.38
   n_labels: 54
   n_places: 54
   labels:
@@ -16709,8 +16709,8 @@ trojwiorstowki1880:
     - 5471
     - 5316
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-003.jpg
-    lat: 52.142399
-    lon: 17.961736
+    lat: 52.142196
+    lon: 17.961625
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -16732,8 +16732,8 @@ trojwiorstowki1880:
     - 5169
     - 5485
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-006.jpg
-    lat: 52.12678
-    lon: 17.930155
+    lat: 52.12656
+    lon: 17.930035
     refs: []
     sort_name: Osiny
     letter: null
@@ -16755,8 +16755,8 @@ trojwiorstowki1880:
     - 4945
     - 5346
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-009.jpg
-    lat: 52.134042
-    lon: 17.90138
+    lat: 52.133851
+    lon: 17.901276
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -16778,8 +16778,8 @@ trojwiorstowki1880:
     - 4737
     - 5273
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-012.jpg
-    lat: 52.136788
-    lon: 17.875795
+    lat: 52.136615
+    lon: 17.875701
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -16801,8 +16801,8 @@ trojwiorstowki1880:
     - 5686
     - 5464
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-016.jpg
-    lat: 52.134389
-    lon: 17.98965
+    lat: 52.134156
+    lon: 17.989523
     refs: []
     sort_name: Podbiel
     letter: null
@@ -16824,8 +16824,8 @@ trojwiorstowki1880:
     - 5740
     - 5513
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-019.jpg
-    lat: 52.131533
-    lon: 17.9969
+    lat: 52.131291
+    lon: 17.996768
     refs: []
     sort_name: Szetlew
     letter: null
@@ -16847,8 +16847,8 @@ trojwiorstowki1880:
     - 5556
     - 5718
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-022.jpg
-    lat: 52.114742
-    lon: 17.979723
+    lat: 52.114475
+    lon: 17.979577
     refs: []
     sort_name: Stanisławów
     letter: null
@@ -16870,8 +16870,8 @@ trojwiorstowki1880:
     - 5702
     - 5682
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-025.jpg
-    lat: 52.119035
-    lon: 17.995916
+    lat: 52.118768
+    lon: 17.99577
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -16893,8 +16893,8 @@ trojwiorstowki1880:
     - 5447
     - 5518
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-028.jpg
-    lat: 52.127713
-    lon: 17.963043
+    lat: 52.12748
+    lon: 17.962915
     refs: []
     sort_name: Mariantów
     letter: null
@@ -16916,8 +16916,8 @@ trojwiorstowki1880:
     - 5227
     - 5279
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-031.jpg
-    lat: 52.142152
-    lon: 17.932708
+    lat: 52.141963
+    lon: 17.932604
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -16939,8 +16939,8 @@ trojwiorstowki1880:
     - 4994
     - 5646
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-034.jpg
-    lat: 52.113232
-    lon: 17.913131
+    lat: 52.112994
+    lon: 17.913
     refs: []
     sort_name: Grabina
     letter: null
@@ -16962,8 +16962,8 @@ trojwiorstowki1880:
     - 4904
     - 5510
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-037.jpg
-    lat: 52.121865
-    lon: 17.899947
+    lat: 52.12165
+    lon: 17.89983
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -16985,8 +16985,8 @@ trojwiorstowki1880:
     - 4865
     - 5766
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-040.jpg
-    lat: 52.103152
-    lon: 17.900608
+    lat: 52.102899
+    lon: 17.90047
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -17008,8 +17008,8 @@ trojwiorstowki1880:
     - 5135
     - 5657
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-043.jpg
-    lat: 52.114115
-    lon: 17.929695
+    lat: 52.11387
+    lon: 17.929561
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -17031,8 +17031,8 @@ trojwiorstowki1880:
     - 5171
     - 5801
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-046.jpg
-    lat: 52.104274
-    lon: 17.936782
+    lat: 52.104005
+    lon: 17.936635
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -17054,8 +17054,8 @@ trojwiorstowki1880:
     - 5680
     - 5930
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-049.jpg
-    lat: 52.101093
-    lon: 17.998386
+    lat: 52.100789
+    lon: 17.998219
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -17077,8 +17077,8 @@ trojwiorstowki1880:
     - 5362
     - 6037
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-052.jpg
-    lat: 52.089706
-    lon: 17.963695
+    lat: 52.089394
+    lon: 17.963525
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -17100,8 +17100,8 @@ trojwiorstowki1880:
     - 5164
     - 6033
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-055.jpg
-    lat: 52.08765
-    lon: 17.940666
+    lat: 52.087346
+    lon: 17.9405
     refs: []
     sort_name: Kopczyk
     letter: null
@@ -17123,8 +17123,8 @@ trojwiorstowki1880:
     - 4536
     - 6044
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-058.jpg
-    lat: 52.079442
-    lon: 17.868103
+    lat: 52.079157
+    lon: 17.867948
     refs: []
     sort_name: Studzianka
     letter: null
@@ -17146,8 +17146,8 @@ trojwiorstowki1880:
     - 4611
     - 5635
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-061.jpg
-    lat: 52.109489
-    lon: 17.868518
+    lat: 52.109264
+    lon: 17.868396
     refs: []
     sort_name: Stawisko
     letter: null
@@ -17169,8 +17169,8 @@ trojwiorstowki1880:
     - 4571
     - 5609
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-064.jpg
-    lat: 52.11087
-    lon: 17.863356
+    lat: 52.110651
+    lon: 17.863236
     refs: []
     sort_name: Dziadolina
     letter: null
@@ -17192,8 +17192,8 @@ trojwiorstowki1880:
     - 4502
     - 5502
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-066.jpg
-    lat: 52.117683
-    lon: 17.853193
+    lat: 52.117482
+    lon: 17.853084
     refs: []
     sort_name: Łomów
     letter: null
@@ -17215,8 +17215,8 @@ trojwiorstowki1880:
     - 4446
     - 5313
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-068.jpg
-    lat: 52.130496
-    lon: 17.842878
+    lat: 52.130327
+    lon: 17.842785
     refs: []
     sort_name: Łukom
     letter: null
@@ -17238,8 +17238,8 @@ trojwiorstowki1880:
     - 4310
     - 5491
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-070.jpg
-    lat: 52.116198
-    lon: 17.830718
+    lat: 52.116005
+    lon: 17.830613
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -17261,8 +17261,8 @@ trojwiorstowki1880:
     - 4084
     - 5605
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-072.jpg
-    lat: 52.105398
-    lon: 17.806832
+    lat: 52.105195
+    lon: 17.806721
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -17284,8 +17284,8 @@ trojwiorstowki1880:
     - 3896
     - 5396
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-074.jpg
-    lat: 52.118077
-    lon: 17.780813
+    lat: 52.117912
+    lon: 17.780723
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -17307,8 +17307,8 @@ trojwiorstowki1880:
     - 4179
     - 5121
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-076.jpg
-    lat: 52.141029
-    lon: 17.808047
+    lat: 52.140898
+    lon: 17.807975
     refs: []
     sort_name: Myszaków
     letter: null
@@ -17330,8 +17330,8 @@ trojwiorstowki1880:
     - 4133
     - 4990
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-078.jpg
-    lat: 52.149825
-    lon: 17.800064
+    lat: 52.149715
+    lon: 17.800005
     refs: []
     sort_name: Adamierz
     letter: null
@@ -17353,8 +17353,8 @@ trojwiorstowki1880:
     - 4558
     - 5133
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-080.jpg
-    lat: 52.144653
-    lon: 17.852216
+    lat: 52.144508
+    lon: 17.852137
     refs: []
     sort_name: Imielno
     letter: null
@@ -17376,8 +17376,8 @@ trojwiorstowki1880:
     - 4338
     - 5182
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-082.jpg
-    lat: 52.138559
-    lon: 17.82771
+    lat: 52.138413
+    lon: 17.82763
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -17399,8 +17399,8 @@ trojwiorstowki1880:
     - 4629
     - 5344
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-084.jpg
-    lat: 52.130449
-    lon: 17.864715
+    lat: 52.130269
+    lon: 17.864617
     refs: []
     sort_name: Bukowe
     letter: null
@@ -17422,8 +17422,8 @@ trojwiorstowki1880:
     - 4869
     - 5233
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-086.jpg
-    lat: 52.1412
-    lon: 17.890284
+    lat: 52.141029
+    lon: 17.890191
     refs: []
     sort_name: Drzewce
     letter: null
@@ -17445,8 +17445,8 @@ trojwiorstowki1880:
     - 4651
     - 4949
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-088.jpg
-    lat: 52.158871
-    lon: 17.859271
+    lat: 52.158752
+    lon: 17.859205
     refs: []
     sort_name: Kościołków
     letter: null
@@ -17468,8 +17468,8 @@ trojwiorstowki1880:
     - 4786
     - 4996
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-090.jpg
-    lat: 52.157116
-    lon: 17.875868
+    lat: 52.156985
+    lon: 17.875797
     refs: []
     sort_name: Jeziorko
     letter: null
@@ -17491,8 +17491,8 @@ trojwiorstowki1880:
     - 5017
     - 4886
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-092.jpg
-    lat: 52.16769
-    lon: 17.900415
+    lat: 52.167568
+    lon: 17.900348
     refs: []
     sort_name: Zagórów
     letter: null
@@ -17514,8 +17514,8 @@ trojwiorstowki1880:
     - 4658
     - 4795
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-094.jpg
-    lat: 52.169934
-    lon: 17.856965
+    lat: 52.169838
+    lon: 17.856913
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -17537,8 +17537,8 @@ trojwiorstowki1880:
     - 4142
     - 4826
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-098.jpg
-    lat: 52.161624
-    lon: 17.797788
+    lat: 52.16154
+    lon: 17.797742
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -17560,8 +17560,8 @@ trojwiorstowki1880:
     - 4405
     - 4606
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-100.jpg
-    lat: 52.180418
-    lon: 17.823817
+    lat: 52.180359
+    lon: 17.823785
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -17583,8 +17583,8 @@ trojwiorstowki1880:
     - 4519
     - 4575
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-102.jpg
-    lat: 52.183976
-    lon: 17.836402
+    lat: 52.183918
+    lon: 17.836371
     refs: []
     sort_name: Kolonia Wrąbczyn
     letter: null
@@ -17606,8 +17606,8 @@ trojwiorstowki1880:
     - 4124
     - 4533
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-104.jpg
-    lat: 52.182301
-    lon: 17.789772
+    lat: 52.182263
+    lon: 17.789751
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -17629,8 +17629,8 @@ trojwiorstowki1880:
     - 5054
     - 4685
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-106.jpg
-    lat: 52.182458
-    lon: 17.900635
+    lat: 52.182366
+    lon: 17.900585
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -17652,8 +17652,8 @@ trojwiorstowki1880:
     - 5472
     - 4795
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-108.jpg
-    lat: 52.179556
-    lon: 17.951307
+    lat: 52.179434
+    lon: 17.951241
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -17675,8 +17675,8 @@ trojwiorstowki1880:
     - 5459
     - 4912
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-110.jpg
-    lat: 52.171061
-    lon: 17.952169
+    lat: 52.170921
+    lon: 17.952092
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -17698,8 +17698,8 @@ trojwiorstowki1880:
     - 5200
     - 4936
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-112.jpg
-    lat: 52.166288
-    lon: 17.922636
+    lat: 52.166153
+    lon: 17.922563
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -17721,8 +17721,8 @@ trojwiorstowki1880:
     - 5467
     - 5020
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-114.jpg
-    lat: 52.163455
-    lon: 17.955282
+    lat: 52.163299
+    lon: 17.955196
     refs: []
     sort_name: Skokum
     letter: null
@@ -17744,8 +17744,8 @@ trojwiorstowki1880:
     - 5941
     - 4893
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-116.jpg
-    lat: 52.178113
-    lon: 18.007648
+    lat: 52.177961
+    lon: 18.007565
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -17767,8 +17767,8 @@ trojwiorstowki1880:
     - 5738
     - 5043
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-118.jpg
-    lat: 52.165019
-    lon: 17.987156
+    lat: 52.16485
+    lon: 17.987064
     refs: []
     sort_name: Kopojno
     letter: null
@@ -17790,8 +17790,8 @@ trojwiorstowki1880:
     - 5871
     - 5104
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-120.jpg
-    lat: 52.162242
-    lon: 18.003805
+    lat: 52.162059
+    lon: 18.003705
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -17813,8 +17813,8 @@ trojwiorstowki1880:
     - 6077
     - 5278
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-122.jpg
-    lat: 52.152272
-    lon: 18.031202
+    lat: 52.152055
+    lon: 18.031084
     refs: []
     sort_name: Świątniki
     letter: null
@@ -17836,8 +17836,8 @@ trojwiorstowki1880:
     - 5337
     - 5413
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-124.jpg
-    lat: 52.133899
-    lon: 17.948169
+    lat: 52.133685
+    lon: 17.948052
     refs: []
     sort_name: Przybysław
     letter: null
@@ -17859,8 +17859,8 @@ trojwiorstowki1880:
     - 5328
     - 5531
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-126.jpg
-    lat: 52.12538
-    lon: 17.949514
+    lat: 52.125148
+    lon: 17.949387
     refs: []
     sort_name: Łazy
     letter: null
@@ -17882,8 +17882,8 @@ trojwiorstowki1880:
     - 5361
     - 5627
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-128.jpg
-    lat: 52.118925
-    lon: 17.955281
+    lat: 52.118678
+    lon: 17.955146
     refs: []
     sort_name: Czerwonka
     letter: null
@@ -17905,8 +17905,8 @@ trojwiorstowki1880:
     - 3236
     - 4557
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-130.jpg
-    lat: 52.170093
-    lon: 17.687339
+    lat: 52.170079
+    lon: 17.687331
     refs: []
     sort_name: Pyzdry
     letter: null
@@ -17928,8 +17928,8 @@ trojwiorstowki1880:
     - 4439
     - 5092
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-132.jpg
-    lat: 52.14617
-    lon: 17.837594
+    lat: 52.146035
+    lon: 17.83752
     refs: []
     sort_name: Imielanka
     letter: null

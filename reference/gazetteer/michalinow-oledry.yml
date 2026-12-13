@@ -9,6 +9,8 @@ location:
   relation: southwest-of
   relative_to: lazy-trabczyn
   belongs_to: null
+  dispersed: true
+  dispersed_note: 'The editor, 2026-12-13: a distributed settlement, like Łazińskie Olędry, so its mark may move between maps; the point is not used to align maps (pipeline/maps/georef.py skips it).'
   precision: surveyed
   lat: 52.119801
   lon: 17.932797

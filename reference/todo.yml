@@ -535,11 +535,10 @@ items:
   audit_note: ''
 - id: t967-labels-2026-12-12-open-points
   group: The maps (planned 2026-10-23)
-  title: Check three doubtful marks and the alignment of two maps
+  title: Check two doubtful marks and the alignment of two maps
   kind: decision
-  text: 'Three of the marks you handed over on 12 December lie far from where the rest of their map puts
-    them, which may mean the wrong symbol was clicked or the gazetteer position is off: Michalinów on
-    the roads map of about 1890, Tarszewo on the Messtischblatt of 1940 and Szetlewek on the Słupca map
+  text: 'Two of the marks you handed over on 12 December lie far from where the rest of their map puts
+    them, which may mean the wrong symbol was clicked or the gazetteer position is off: Tarszewo on the Messtischblatt of 1940 and Szetlewek on the Słupca map
     of 1957. On the Słupca map and Trójwiorstówki 1880, your MapWarper points alone lay the old map over
     the modern one more closely than with your marks added. Claude can leave the marks out of the alignment
     on those two maps; the marks would still be shown.'
