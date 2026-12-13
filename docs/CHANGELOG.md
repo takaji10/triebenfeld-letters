@@ -6804,3 +6804,5 @@ sources-icon.html`).
   entry's quotation corrected to *Gegend des Ostrowiec*, as the sheet reads.
 - Later the same day, the editor: Weydner 1804 off the site, and the Ostrowiec
   entry's link to it and sentence about it removed.
+- Koszelewska Łąka: the sentence on an inn in Weydner 1804 removed (the editor:
+  the burnt inn on that plan is not at Koszelewska Łąka).

@@ -283,7 +283,7 @@ The maps the gazetteer cites and the edition does not hold. They are not all wan
 | Map | Places citing it | Headings |
 |---|---|---|
 | Slupetsk 1800 | 1 | Michalinów Trąbczyński |
-| Weydner 1804 | 1 | Koszelewska Łąka |
+| Weydner 1804 | 0 |  |
 | Colberg 1827 | 1 | Michalinów Trąbczyński |
 | Chrzanowski 1858 | 6 | Biskupice, Grądzeń, Huta Łukomska, Huta Trąbczyńska, Kopojno, Koszelewska Łąka |
 | Wreschen 1901 | 5 | Kopojno, Myszaków, Podbiel, Stanisławów, Wrąbczynek |
