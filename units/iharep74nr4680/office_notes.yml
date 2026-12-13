@@ -1,0 +1,62 @@
+# The office's marks, at the end of their page (intake/assemble.py).
+blocks:
+  - letter: '1'
+    page: '0003_a2'
+    first: '6640.'
+    lines: 3
+  - letter: '2'
+    page: '0004_a2'
+    first: 'pr. 26. Juli 1817.'
+    lines: 4
+  - letter: '3'
+    page: '0005_a2'
+    first: 'pr. 20 Aug 1817.'
+    lines: 2
+  - letter: '4'
+    page: '0006_a2'
+    first: '8052.'
+    lines: 7
+  - letter: '5'
+    page: '0007_a2'
+    first: 'Pr: d. 11. Septbr 1817.'
+    lines: 2
+  - letter: '6'
+    page: '0016_a2'
+    first: 'Pr: d. 30. Juny 1817.'
+    lines: 2
+  - letter: '7'
+    page: '0020_a2'
+    first: 'pr d. 27. Juny 1817.'
+    lines: 6
+  - letter: '8'
+    page: '0026_a2'
+    first: '8489.'
+    lines: 7
+  - letter: '8'
+    page: '0028_a1'
+    first: 'abgeg: c. all'
+    lines: 3
+  - letter: '9'
+    page: '0028_a2'
+    first: 'Præ. 7. October 1817.'
+    lines: 4
+  - letter: '10'
+    page: '0031_a2'
+    first: 'Num 10463.'
+    lines: 8
+  - letter: '11'
+    page: '0032_a2'
+    first: 'prsd: 12 Novbr 1817.'
+    lines: 21
+  - letter: '13'
+    page: '0038_a2'
+    first: 'No: 10463. & 10164.'
+    lines: 7
+  - letter: '14'
+    page: '0039_a2'
+    first: 'R. J. No. 1745.'
+    lines: 3
+  - letter: '15'
+    page: '0040_a2'
+    first: 'pr: 22 März 1818'
+    lines: 4
