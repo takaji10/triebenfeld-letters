@@ -28,9 +28,9 @@ from common import (GAZETTEER_DIR, MAPS_REPO, ROOT, Flow, die, dump_yaml, header
 # editor's yes, 2026-12-05); a file saved under the older, finer types is read
 # under the new ones (LEGACY_SHOWS).
 SHOWS = {"village", "town", "hamlet", "oleder-settlement", "folwark", "tavern", "mill", "forest", "water", "field",
-         "other", "unknown"}
+         "cemetery", "other", "unknown"}
 LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "hill": "field", "city": "town",
-                "road": "other", "church": "other", "cemetery": "other", "unsure": "unknown"}
+                "road": "other", "church": "other", "unsure": "unknown"}
 # `role` is absent (a place label, the original kind) or "letter" / "boundary":
 # the stamped letter of the adjoining-lands list (a point at the stamp) and a
 # stretch of the boundary walk (a trace from one letter to the next, or
@@ -86,6 +86,8 @@ def validate(m, data, gaz, cems=frozenset()):
                 errs.append(f"{where}: neither a place, a cemetery nor a new_place")
             if lb.get("shows") in LEGACY_SHOWS:
                 lb["shows"] = LEGACY_SHOWS[lb["shows"]]
+            if lb.get("cemetery") and lb.get("shows") == "other":
+                lb["shows"] = "cemetery"    # saved while the list had no Cemetery type
             if lb.get("shows") not in SHOWS:
                 errs.append(f"{where}: shows {lb.get('shows')!r} is not one of {sorted(SHOWS)}")
         for name in ("point", "trace"):

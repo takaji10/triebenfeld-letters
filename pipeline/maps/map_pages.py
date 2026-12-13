@@ -70,7 +70,7 @@ SHOWS_DE = {
 # Labels saved under the older, finer types show under the short fixed list
 # (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; as in import_labels.py).
 LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'hill': 'field', 'city': 'town',
-                'road': 'other', 'church': 'other', 'cemetery': 'other', 'unsure': 'unknown'}
+                'road': 'other', 'church': 'other', 'unsure': 'unknown'}
 
 # The register's `kind` values (the head of reference/maps.yml), for the card.
 KIND_EN = {

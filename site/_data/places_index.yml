@@ -1151,6 +1151,13 @@ tier1:
   kind_de: Stadt
   german: ''
   historical: false
+- slug: zagorow-cemetery
+  name: Zagórów Lutheran Cemetery
+  name_de: Zagórów Lutheran Cemetery
+  kind_en: Cemetery
+  kind_de: Friedhof
+  german: ''
+  historical: false
 - slug: zalesie
   name: Zalesie
   name_de: Zalesie

@@ -267,12 +267,12 @@ var M = DATA.map, KEY = M.key;
 var CROP = M.crop || null, CX = CROP ? CROP[0] : 0, CY = CROP ? CROP[1] : 0;
 var SHOWS = [["1","village","Village"],["t","town","Town"],["k","hamlet","Hamlet"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark or manor"],
   ["4","tavern","Tavern"],["5","mill","Mill"],["7","forest","Forest"],["9","water","Water"],["8","field","Field or hill"],
-  ["=","other","Other"],["u","unknown","Unknown"]];
+  ["6","cemetery","Cemetery"],["=","other","Other"],["u","unknown","Unknown"]];
 // The short fixed list of what a label shows (docs/EDITOR_NOTES_2026-12-05_PLAN.md,
 // section 6; the editor's yes, 2026-12-05). Labels saved under the older,
 // finer types are read under the new ones.
 var LEGACY_SHOWS = {"water-mill":"mill", "windmill":"mill", "hill":"field", "city":"town",
-  "road":"other", "church":"other", "cemetery":"other", "unsure":"unknown"};
+  "road":"other", "church":"other", "unsure":"unknown"};
 // The gazetteer's kind of a place, filled in as the label's type when the
 // place is known (the editor's word, 2026-10-31: choosing the name fills in
 // the type). Kinds the gazetteer holds that no button covers stay "unknown".
@@ -280,7 +280,7 @@ var KIND2SHOWS = {village:"village", town:"town", city:"town",
   hamlet:"hamlet", settlement:"hamlet", "isolated-dwellings":"hamlet", "oleder-settlement":"oleder-settlement",
   folwark:"folwark", tavern:"tavern", "water-mill":"mill", windmill:"mill", windmills:"mill",
   forest:"forest", "forest-precinct":"forest", river:"water", stream:"water",
-  field:"field", hill:"field", mound:"field", mounds:"field", unknown:"unknown"};
+  field:"field", hill:"field", mound:"field", mounds:"field", cemetery:"cemetery", unknown:"unknown"};
 var PLKEYS = null; // retired 2026-11-06 (the editor's clarification: the want was accent-insensitive matching, not letter insertion)
 var LSKEY = "maplabels:" + KEY;
 
@@ -350,6 +350,8 @@ function normLabel(l){
     o.shows=null; o.height=null;
   } else {
     o.height=rnd(l.height||80); o.shows=LEGACY_SHOWS[l.shows]||l.shows||"unknown";
+    // a cemetery of the survey saved while the list had no Cemetery type
+    if(o.cemetery && o.shows==="other") o.shows="cemetery";
   }
   o.note=l.note||null;
   return o;

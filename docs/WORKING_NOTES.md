@@ -6537,3 +6537,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   Follow both rules by hand until the PATH puts
   `AppData/Local/Python/bin` first.
 - `make_thumbs.py` needs the `requests` package (installed 2026-12-13).
+- **The label types have a Cemetery button again** (the editor, 2026-12-13).
+  The short list of 2026-12-08 left it out and read "cemetery" as "other",
+  although the page still set it for a cemetery. When a type is dropped from
+  the list, search the page for code that still sets it.

@@ -1297,7 +1297,7 @@ def main():
                 'mill': 'Mill', 'locale': 'Locale', 'river': 'River',
                 'stream': 'Stream', 'mound': 'Mound', 'mounds': 'Mounds',
                 'field': 'Field', 'windmills': 'Windmills',
-                'unknown': 'Place'}
+                'cemetery': 'Cemetery', 'unknown': 'Place'}
     _KIND_DE = {'village': 'Dorf', 'estate': 'Gut', 'town': 'Stadt',
                 'city': 'Stadt', 'country': 'Land', 'region': 'Region',
                 'settlement': 'Siedlung', 'colony': 'Kolonie',
@@ -1309,7 +1309,7 @@ def main():
                 'mill': 'Mühle', 'locale': 'Örtlichkeit', 'river': 'Fluss',
                 'stream': 'Bach', 'mound': 'Hügel', 'mounds': 'Hügel',
                 'field': 'Flur', 'windmills': 'Windmühlen',
-                'unknown': 'Ort'}
+                'cemetery': 'Friedhof', 'unknown': 'Ort'}
 
     def _kind_pair(_slug):
         _g = _gaz.get(_slug)
