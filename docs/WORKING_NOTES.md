@@ -6587,3 +6587,6 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **It worked** (2026-12-13): two draft readers cut off by the limit had saved two finished pages
   each, so those pages were settled without a second reading. Two Sonnet readers agree closely even
   on a small Berlin office draft hand when given the text column at full resolution.
+- **This clerk's "Pr" looks like "N"** (the Berlin drafts of Nr. 1413): both readers gave "Niadzyn..."
+  and "Nusinska" for the family name; the fair copy of the same order settled it. Where a draft and
+  its fair copy are both in the file, compare them before putting a doubtful name to the editor.
