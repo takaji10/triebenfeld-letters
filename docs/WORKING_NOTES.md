@@ -6579,3 +6579,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   A French text the editor has transcribed needs one blind reader, the editor's being the other.
 - **For a small draft hand** cut the text column at full resolution and the margin separately.
 
+- **Usage limit and sub-agents** (the editor, 2026-12-13): Claude cannot see the limit, so keep
+  readers' files safe without waiting for it: brief every reader to write its file after each page,
+  copy finished files from the temporary folder into the unit's `intake/readers/` and commit, and run
+  few readers at once. When the editor reports the limit is close, stop whole pairs that cannot
+  finish and keep one.
