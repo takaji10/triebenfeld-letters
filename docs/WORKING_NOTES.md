@@ -6590,3 +6590,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **This clerk's "Pr" looks like "N"** (the Berlin drafts of Nr. 1413): both readers gave "Niadzyn..."
   and "Nusinska" for the family name; the fair copy of the same order settled it. Where a draft and
   its fair copy are both in the file, compare them before putting a doubtful name to the editor.
+- **A chancery signature both readers give alike can still be wrong** (the editor's sheet on
+  Nr. 1413, 2026-12-13): "Goetz", read by every reader under the Berlin drafts, is Goldbeck's. Put a
+  recurring signature on the spot sheet, one row for all. Document counts: decide enclosures from the
+  text's own references (the editor left that to Claude).

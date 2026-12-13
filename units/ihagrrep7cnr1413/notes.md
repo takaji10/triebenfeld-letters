@@ -121,3 +121,20 @@ the report of 10 February, as in the file. 0020 and 0021 are one document.
 0025 and 0026 (copy of the order of 25 October 1797) are kept with the report
 of 14 March 1798, which names it as an enclosure.
 
+### The spot sheet answered (2026-12-13; intake/spot_sheet_answers.json)
+
+All 14 answered and applied (intake/apply_sheet.py, then assemble.py).
+"Prudzynskischen" (also the same word elsewhere on 0002), "Smilowice",
+"Engeström", "Rebellien"; the official read as "Goetz" or "Goed..." who signs
+the drafts is Goldbeck. Left open: the word after "ungeachtet" on 0014 (the
+editor: "wird" or "und"?), "Küchler[?]", "vGaldenberg[?]", "Jaronowek[?]".
+
+### The documents (the editor, 2026-12-13)
+
+"Decide if a report was attached to a specific letter, etc. to determine the
+document count." Claude decided from the text's own references: the only paper
+in the file sent with another is the copy of the orders of 25 October 1797
+(0025, 0026), which the report of 14 March 1798 encloses; it stays in that
+document. The French petition (0027, 0028) was sent to Posen with the order of
+1 March and returned with the report, but it is her own letter, with its own
+date, and filed apart: its own document. Fifteen documents.
