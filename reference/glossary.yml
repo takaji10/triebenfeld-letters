@@ -2600,3 +2600,5 @@ excluded:
   - {word: "Suppl.", reason: "Supplicant or Supplicantin, the petitioner; rendered petitioner in the English"}
   - {word: "md.", reason: "mundum, the fair copy (Gr. in triplo md.); as Mund., rendered fair copy"}
   - {word: "dergl.", reason: "dergleichen, the like; rendered or the like in the English"}
+  - {word: "Num", reason: "Numero, the office's journal number after it (Num. 9053); plain as No. in the English"}
+  - {word: "rl", reason: "Reichsthaler written rl after a figure; rendered Reichsthaler in the English"}

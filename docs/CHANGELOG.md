@@ -6,7 +6,7 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ## 2026-12-13: I. HA GR, Rep. 7 C, Nr. 1413 added (not published)
 
-The file on Michalina Prusimska's guardianship, 1796-1798: 37 pages read from the scans by two Sonnet readers each and settled by Claude, fifteen documents, the English and summaries in session, claim-checked; a holding page, two timeline events and a paragraph in the Hohenlohe era page. I. HA Rep. 74, Nr. 4680 has its pages cut and is not read yet.
+The file on Michalina Prusimska's guardianship, 1796-1798: 37 pages read from the scans by two Sonnet readers each and settled by Claude, fifteen documents, the English and summaries in session, claim-checked; a holding page, two timeline events and a paragraph in the Hohenlohe era page. I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's request for compensation, 1817-1818) added the same day: 57 pages read, fifteen documents, the same steps.
 
 ## Phase 1 â€” Structural cleanup
 

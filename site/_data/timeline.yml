@@ -943,6 +943,34 @@
   when_de: 23. November 1816
   title_de: Russland lehnt ab
   note_de: Das russische Ministerium beantwortet die Noten des Gesandten mit einer Ablehnung, und Preußen sendet Hohenlohe-Ingelfingen eine Abschrift mit seinem Bedauern — nachdem es geraten war, den Anspruch nur im Allgemeinen vorzubringen, da eine Entschädigung Gnade und kein Recht sei.
+- date: '1817-06-18'
+  id: 1817-michalina-asks-prussia-for-compensation
+  when: 18 June 1817
+  era: restitution
+  title: Michalina asks Prussia for compensation
+  note: Countess Miączyńska asks the State Chancellor and the King to make good the debts of 160,000 Reichsthaler on Kolno and Kamionna, raised while Prince Hohenlohe and his successor held them.
+  sources:
+  - text: her petition
+    url: /documents/iharep74nr4680/7/
+    text_de: ihre Bittschrift
+  kind: estate
+  when_de: 18. Juni 1817
+  title_de: Michalina bittet Preußen um Entschädigung
+  note_de: Gräfin Miączyńska bittet den Staatskanzler und den König um Ersatz für die Schulden von 160.000 Reichstalern auf Kolno und Kamionna, die unter dem Fürsten Hohenlohe und seinem Nachfolger aufgenommen wurden.
+- date: '1818-01-31'
+  id: 1818-the-king-refuses-compensation
+  when: 31 January 1818
+  era: restitution
+  title: Prussia refuses the compensation
+  note: Hardenberg answers that the claims on the state are too many and that the officers given her father's estates were compensated without regard to former owners.
+  sources:
+  - text: the answer
+    url: /documents/iharep74nr4680/13/
+    text_de: die Antwort
+  kind: estate
+  when_de: 31. Januar 1818
+  title_de: Preußen lehnt die Entschädigung ab
+  note_de: Hardenberg antwortet, die Forderungen an den Staat seien zu zahlreich, und die mit den Gütern ihres Vaters Beschenkten seien ohne Rücksicht auf die früheren Eigentümer entschädigt worden.
 - date: '1818-02-15'
   id: 1818-friedrich-ludwig-dies-at-slawiecice
   when: 15 February 1818

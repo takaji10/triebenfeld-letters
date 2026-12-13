@@ -79,8 +79,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv
 
-- [ ] **Supply the remaining Geheimes Staatsarchiv files** (`t017-supply-the-remaining-geheimes`, task). Nr. 1413 was added on 2026-12-13 (not yet published). One file from the Geheimes
-      Staatsarchiv (Berlin) remains: I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's
+- [ ] **Supply the remaining Geheimes Staatsarchiv files** (`t017-supply-the-remaining-geheimes`, task). Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13; no file of this list
+      remains. The last of them was I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's
       compensation for the confiscation, which you will supply later; its era is to be
       confirmed when it comes). Your scans of both are in your folders, with no
       transcription. The table is in docs/HOHENLOHE_ERA_PLAN.md.

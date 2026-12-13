@@ -24,7 +24,7 @@ short_title_de: "Miaczynskas Entschädigungsgesuch"
 types: [government-files, correspondence]
 languages: [de, fr]
 date_span: 1817-1818
-status: draft              # draft | transcribed | translated | published
+status: translated         # draft | transcribed | translated | published
 published_tag: ""
 
 era: restitution

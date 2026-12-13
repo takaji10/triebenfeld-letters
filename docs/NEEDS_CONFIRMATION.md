@@ -2608,3 +2608,9 @@ Thirteen saved files, imported 2026-12-13. Open:
 - **Readings** left doubtful after the spot sheet: the word after "ungeachtet" on scan 0014 (the editor: "wird" or
   "und"?), "Küchler", "vGaldenberg", "Jaronowek"; see the holding's notes.md.
 - **The division into fifteen documents** is Claude's, at the editor's word to decide it from the enclosures.
+
+## I. HA Rep. 74, Nr. 4680 (added 2026-12-13)
+
+- **Struck passages** of the drafts of 26 September 1817 and 28 February 1818 are not transcribed; the editor was
+  asked whether they want them.
+- **Connection** `prusimski-wife-italy`: document 7 added as Claude's proposal.
