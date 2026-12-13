@@ -6584,3 +6584,6 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   copy finished files from the temporary folder into the unit's `intake/readers/` and commit, and run
   few readers at once. When the editor reports the limit is close, stop whole pairs that cannot
   finish and keep one.
+- **It worked** (2026-12-13): two draft readers cut off by the limit had saved two finished pages
+  each, so those pages were settled without a second reading. Two Sonnet readers agree closely even
+  on a small Berlin office draft hand when given the text column at full resolution.
