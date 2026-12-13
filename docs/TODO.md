@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-29 open: 2 decision, 5 task, 14 claude, 8 waiting.
+30 open: 3 decision, 5 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -271,3 +271,23 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       English become square rods; a true length stays rods. Each change is logged and
       reported to you by document.
       Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
+
+## People (found 2026-12-13)
+
+- [ ] **When and where did Antoni Prusimski die?** (`t969-prusimski-death`, decision). Antoni Prusimski, the former owner of Trąbczyn, has a person page that gives "1803,
+      abroad", on the Prussian foreign ministry's reply of 1819. The sources do not
+      agree. For 1803: he petitioned from Dresden in January 1803 and was allowed home
+      that May (I. HA GR, Rep. 7 C, Nr. 3132); and the Justice Minister Kircheisen wrote
+      in September 1817 that he died at Dresden in October 1803 (I. HA Rep. 74, Nr.
+      4680, document 5, added today), which adds a month and a town. For an earlier
+      death: his daughter Michalina's petition of 1817 (document 7 of the same file)
+      says he died hurrying home from Italy after her mother's death of September 1796,
+      without learning that his property was confiscated; the president at Poznań
+      repeats this as her account, dating it 1797 (document 6); her claim of 1818 says
+      he survived her mother only a short time (III. HA MdA, III. Nr. 12366). The
+      judgment against him is of March 1796 and his petition of 1803 is in the same
+      matter, so Claude holds her account to be mistaken, or written to help her case;
+      that is Claude's reading and no document says so. The Polish Biographical
+      Dictionary gives "about 1806". The decision is what the person page states.
+      Options: State "October 1803, Dresden", on Kircheisen, and note his daughter's different account / Keep "1803, abroad" and note the different accounts / Something else
+      Concerns: [Antoni Prusimski](/people/prusimski/), [Kircheisen's report, 1817](/documents/iharep74nr4680/5/), [Michalina's petition, 1817](/documents/iharep74nr4680/7/), [the ministers' report, 1803](/documents/ihagrrep7cnr3132/5/)
