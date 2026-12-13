@@ -2602,3 +2602,7 @@ Thirteen saved files, imported 2026-12-13. Open:
   from them on the Słupca map of 1957 (38 m to 95 m at those points) and on
   Trójwiorstówki 1880 (188 m to 290 m).
 
+- **Ostrowiec on Weydner 1804** (2026-12-13): the editor takes it for the
+  forest of the 1775 decree. The lettering stands about 4 km west of Łukom and
+  the decree's wood lies east of it, so either the words point the way to the
+  wood or they mean another Ostrowiec. Marked uncertain on the site.

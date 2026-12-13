@@ -6797,3 +6797,8 @@ sources-icon.html`).
 - The Lusnie Olędry page says that von Pfau is older than the settlement and
   that the link is an assumption.
 - The list of maps to label has a MapWarper column.
+
+## 2026-12-13: Weydner 1804
+
+- The map is on the site with its one label, Ostrowiec, marked uncertain. The
+  entry's quotation corrected to *Gegend des Ostrowiec*, as the sheet reads.

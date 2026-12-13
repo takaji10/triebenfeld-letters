@@ -293,7 +293,7 @@ maps:
     crop: null
     mapwarper: 75553
     tiles: "https://takaji10.github.io/triebenfeld-maps/weydner1804/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's mark of 2026-12-13 imported
   colberg1827:
     cited_as: "Colberg 1827"
     year: 1827
