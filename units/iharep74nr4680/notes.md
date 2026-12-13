@@ -61,3 +61,14 @@ The fold page (review/iharep74nr4680/folds/index.html) is with the editor. No te
   de notre sort ...", dated "Le 20 7bre 1817").
 - The French file dates Louise's letter "2 de Septembre"; the page (0033 right)
   has "2 de 9bre 1817", 2 November.
+
+### Where the reading stands (2026-12-13)
+
+- Settled in intake/reading/ (31 pages): 0004; 0005, 0006 left (French); 0007 right to 0011 left
+  (the Justice Minister's report); 0014 right to 0020 left (memoir extract, the Posen president's
+  letter); 0028 right, 0029, 0033 right to 0035, 0037, 0038 left (French letters).
+- intake/readers/ holds the readers' files; m5 (petition, 0020 right to 0023 left) and m6 (0023
+  right to 0026 left) may be partial and are not settled.
+- Not read: the petitions 0031-0033 left, 0040, the drafts 0003, 0006 right, 0007 left, 0026 right,
+  0027, 0028 left, 0038 right, 0039, and the cover.
+- For the spot sheet: the sum on 0019 right ("100,000" or "109,000").
