@@ -1,0 +1,63 @@
+# I. HA Rep. 74, Nr. 4680
+
+TODO: how many documents, how many pages, what date span.
+
+## Provenance
+
+Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK). TODO: how many archival scans, how they were photographed, and what
+the cropping produced.
+
+## Transcription
+
+TODO: how the text was produced, and what that means for reading it.
+
+## Quirks worth knowing
+
+TODO: numbering that is not chronological, bundled numbers, duplicates,
+languages other than German, archival numbers with no surviving text.
+
+## Damage
+
+TODO, or "none recorded".
+
+## Added 2026-12-13
+
+The editor's rulings: the title and the GStA link as in unit.yml; the era; the
+covers are kept as front matter; the transcription is Claude's to make from the
+scans; the editor files the scans (on J:) themselves, so `raw_dir` still points
+at Downloads and is to be moved when they say where. `Auftragsblatt_0001.jpg`
+in the order's folder is ignored.
+
+### Pages (intake/holding.py)
+
+- 42 scans; 60 pages cut (the cover and 59 written sides).
+- Left out: blank sides; the archive's slip (0041); 0002, a second photograph
+  of the cover (its inner strip carries the numbers "10463" and "7129/13");
+  0030, which repeats the upper margin of 0028 under a loose sheet; the back
+  cover (0042).
+- 0013 left is the address panel of the report, to Hardenberg, photographed
+  upside down: the page image is turned 180 degrees (holding.py).
+- The page edges are a fixed distance inside the scan (30 px left, 150 px from
+  the right, short of the ruler): measuring the dark ground failed on openings
+  with a black backing sheet.
+- On some left pages the facing leaf covers the last letters of the lines. They
+  are not in the photograph; nothing is to be supplied there by guess.
+
+The fold page (review/iharep74nr4680/folds/index.html) is with the editor. No text yet.
+
+### The editor's instructions for the reading (2026-12-13)
+
+- Pages that carry only a line or a small label, of no consequence to the
+  documents, are left out. (A page whose few lines finish a text's sentence is
+  kept.)
+- Where a rough draft precedes a fair copy of the same letter, the fair copy is
+  transcribed first and the draft then read with its help.
+- intake/french_editor.md is the editor's transcription of the French: a second
+  witness to check against the images, not the final text (it has slips such as
+  "bouté" for "bonté").
+- 0013 left, the address panel to Hardenberg, is left out under the first rule.
+- The French file notes a back side not photographed (after "C'est avec ces
+  sentimens, que"): it is in the scans, 0029 left ("nous attendons la décision
+  de notre sort ...", dated "Le 20 7bre 1817").
+- The French file dates Louise's letter "2 de Septembre"; the page (0033 right)
+  has "2 de 9bre 1817", 2 November.

@@ -1,0 +1,67 @@
+# One archival unit. Everything the pipeline needs to know about where this
+# material came from and how its files are named.
+
+slug: iharep74nr4680
+ref: I. HA Rep. 74, Nr. 4680
+archive: Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)
+# One sentence on what the holding is about, in English and in German. It is
+# the line under the reference on the Sources page and opens the translator's
+# prompt. Not the archive's own title: keep that, if wanted, as archive_title.
+title: >-
+  TODO: one sentence on what this holding is about.
+title_de: >-
+  TODO: derselbe Satz auf Deutsch.
+# The holding's titles (editor, 2026-10-29). original_title: the archive's own
+# title, in its own language, whole (a court book without the court). The card
+# and the holding's page show a translation with the original in italics under
+# it: card_title / card_title_de, English and German, shortened with [...] if
+# long; full_title / full_title_de where the page's is the whole title;
+# original_title_card the shortened original, where the card's differs.
+original_title: >-
+  Entschädigung der [Micheline] von Miaczynska wegen konfiszierter Güter
+archive_title: >-
+  Entschädigung der [Micheline] von Miaczynska wegen konfiszierter Güter
+era: restitution
+repository: gstapk-berlin
+# Where the source can be seen online (the editor's link, 2026-12-13).
+online:
+- url: https://archive.spk-berlin.de/actaproweb/document/Vz_6da9d0e4-a15b-49cc-9c29-94abaf6e4fc5
+  label: Archivdatenbank GStA PK
+# The kind of material: one or two slugs of reference/unit_types.yml, the dominant
+# one first.
+types: [TODO]
+# The languages of the documents, the main one first - reference/languages.yml.
+languages: [TODO]
+card_title: TODO
+card_title_de: TODO
+date_span: TODO
+status: draft              # draft | transcribed | translated | published
+
+# Raw scans live outside the project. crop_scans.py reads from raw_dir and
+# writes single pages into raw_dir/processed/.
+scans:
+  raw_dir: C:/Users/Tersnaus/Downloads/74371_Lacko/I_HA_Rep_74_Nr_4680
+  raw_glob: I_HA_Rep_74_Nr_4680_*.jpg
+
+  # Web derivatives are copied into site/assets/scans/ under an ASCII-safe
+  # prefix, because source names carry spaces and umlauts. Later stages parse
+  # this prefix, so it must not change once the unit is published.
+  ascii_prefix: I_HA_Rep_74_Nr_4680
+
+# The transcription. Documents are delimited by [DOC N] on its own line.
+corpus: corpus.txt
+
+# What the holding is, in a paragraph: the opening of the translator's and the
+# summariser's prompts. The reader sees the holding's own page instead, written
+# in about.md beside this file, and the "Method" tab is written from
+# `prepared:` below (docs/NEW_UNIT.md).
+description: >-
+  TODO: a paragraph on what this holding is.
+
+# What the "Method" tab says: only what an AI decided that affected
+# the text (reference/prepared.yml, docs/HOUSE_STYLE.md "A holding's own page").
+# Each list holds keys of reference/prepared.yml and, where this holding needs
+# it, a hand-written {en: ..., de: ...}. Fill in when the work is done.
+prepared:
+  transcription: []
+  translation: []

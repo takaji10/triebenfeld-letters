@@ -6560,3 +6560,22 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   HEAD` shows the editor's list as it will stand once pushed; without the
   argument it reads origin/main. A map taken off the site goes in that
   script's `NOT_USED`.
+
+## Nr. 1413 and Nr. 4680: cutting and reading from scans (2026-12-13)
+
+- **The editor's rules for these two files**: a page with only a line or a small label that bears
+  on nothing is left out (a page whose few lines finish a sentence stays); where a draft precedes a
+  fair copy of the same letter, read the fair copy first; covers stay; the editor files the scans
+  themselves.
+- **Page edges on the GStA order scans**: the ruler stands a fixed distance from the right edge of
+  every scan (keep 30 px at the left, cut 150 px at the right). Measuring the dark ground failed on
+  openings with a black backing sheet.
+- **A flap or loose sheet puts one side on two or three scans**: list every side by eye before the
+  fold page, and put the scans with no page on it too, marked "left out", so the editor sees them.
+- **Two Sonnet readers from strips read a fair chancery Kurrent very well** (differences about one
+  phrase in a page, figures agreeing). Give each reader at most about 70 strips, one document or a
+  few short ones; Claude settles from strips of just the disputed lines
+  (`scratch` pattern: compare the two files line by line, then stack the strips).
+  A French text the editor has transcribed needs one blind reader, the editor's being the other.
+- **For a small draft hand** cut the text column at full resolution and the margin separately.
+
