@@ -1,0 +1,211 @@
+{
+ "letter_id": "15",
+ "seq_archival": 15,
+ "parent_letter": "",
+ "unit": "ihagrrep7cnr1413",
+ "uid": "ihagrrep7cnr1413-15",
+ "pad": "ihagrrep7cnr1413-015",
+ "permalink": "/documents/ihagrrep7cnr1413/15/",
+ "doc_type": "draft",
+ "era": "hohenlohe",
+ "themes": [],
+ "date_iso": "1798-04-24",
+ "date_precision": "day",
+ "date_source": "dateline",
+ "date_display": "1798-04-24",
+ "date_inferred_from": "read from the document's own dateline",
+ "year": 1798,
+ "month": 4,
+ "day": 24,
+ "place": "Berlin",
+ "sender": "Goldbeck",
+ "recipient": "Michalina Prusimska",
+ "line_start": 954,
+ "line_end": 988,
+ "uncertainty_count": 3,
+ "has_damage": 0,
+ "rough_transcription": 0,
+ "language": "de",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "answers",
+   "target": "13",
+   "note": "The resolution answers the petition to the King of 17 February."
+  },
+  {
+   "kind": "answers",
+   "target": "14",
+   "note": "The resolution answers the letter of 22 March too."
+  }
+ ],
+ "estates": [],
+ "is_missing": 0,
+ "n_lines": 33,
+ "n_pages": 1,
+ "text": "Berlin den 24t April 1798.\nAn\ndie Michalina von Prusimska[?]\nzu\nDresden.\nSüd Preußen.\nDer Michalina v Prusimska[?] wird auf die am 17t Febr\nbei des Koenigs Majestaet unmittelbar, ingleichen auf\ndie am 22t Maerz c. alhier eingereichte Vorstellung\ndie Sicherstellung ihres aelterlichen Vermoegens\nbetreffend,\nhiermit zur Resolution ertheilt, daß nach einem\ndieserhalb auf Erfordern erstatteten Bericht des\nPupillen Collegii zu Posen zum Besten der Sup¬\nplicantin die nöthigen Verfügungen bereits\nerlaßen worden, deren Erfolg sie daher abzu¬\nwarten und darüber künftig von dem derselben\nzu Posen bestellten Curator, den Criminal Rath\nKünzel sich Nachricht zu erbitten hat.\nWas dagegen die von der Supplicantin zugleich\ngewünschte Begnadigung ihres Vaters betrifft,\nso befindet sich nach den Acten, und den strafbaren\nHandlungen, so derselbe sich bei der Insurrection\nin Südpreußen zu Schulden komen laßen, die Sache\nnicht in der Lage, daß deshalb Sr Koeniglichen Ma¬\njestaet ein den Wünschen der Supplicantin ge¬\nmäßer Antrag gemacht werden könnte.\nBerlin d 24t April 1798\nad mandat.\nGoldbeck\nMund. u. z. P. d. 27ten ej:\nVil[?].",
+ "text_reading": "Berlin den 24t April 1798.\n\nAn\n\ndie Michalina von Prusimska[?]\n\nzu\n\nDresden.\n\nSüd Preußen.\n\nDer Michalina v Prusimska[?] wird auf die am 17t Febr bei des Koenigs Majestaet unmittelbar, ingleichen auf die am 22t Maerz c. alhier eingereichte Vorstellung die Sicherstellung ihres aelterlichen Vermoegens betreffend, hiermit zur Resolution ertheilt, daß nach einem dieserhalb auf Erfordern erstatteten Bericht des Pupillen Collegii zu Posen zum Besten der Supplicantin die nöthigen Verfügungen bereits erlaßen worden, deren Erfolg sie daher abzuwarten und darüber künftig von dem derselben zu Posen bestellten Curator, den Criminal Rath Künzel sich Nachricht zu erbitten hat. Was dagegen die von der Supplicantin zugleich gewünschte Begnadigung ihres Vaters betrifft, so befindet sich nach den Acten, und den strafbaren Handlungen, so derselbe sich bei der Insurrection in Südpreußen zu Schulden komen laßen, die Sache nicht in der Lage, daß deshalb Sr Koeniglichen Majestaet ein den Wünschen der Supplicantin gemäßer Antrag gemacht werden könnte. Berlin d 24t April 1798\n\nad mandat.\n\nGoldbeck\n\nMund. u. z. P. d. 27ten ej:\n\nVil[?].",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0030_a2",
+   "line_start": 956,
+   "line_end": 987,
+   "n_lines": 32,
+   "diplomatic": "Berlin den 24t April 1798.\nAn\ndie Michalina von Prusimska[?]\nzu\nDresden.\nSüd Preußen.\nDer Michalina v Prusimska[?] wird auf die am 17t Febr\nbei des Koenigs Majestaet unmittelbar, ingleichen auf\ndie am 22t Maerz c. alhier eingereichte Vorstellung\ndie Sicherstellung ihres aelterlichen Vermoegens\nbetreffend,\nhiermit zur Resolution ertheilt, daß nach einem\ndieserhalb auf Erfordern erstatteten Bericht des\nPupillen Collegii zu Posen zum Besten der Sup¬\nplicantin die nöthigen Verfügungen bereits\nerlaßen worden, deren Erfolg sie daher abzu¬\nwarten und darüber künftig von dem derselben\nzu Posen bestellten Curator, den Criminal Rath\nKünzel sich Nachricht zu erbitten hat.\nWas dagegen die von der Supplicantin zugleich\ngewünschte Begnadigung ihres Vaters betrifft,\nso befindet sich nach den Acten, und den strafbaren\nHandlungen, so derselbe sich bei der Insurrection\nin Südpreußen zu Schulden komen laßen, die Sache\nnicht in der Lage, daß deshalb Sr Koeniglichen Ma¬\njestaet ein den Wünschen der Supplicantin ge¬\nmäßer Antrag gemacht werden könnte.\nBerlin d 24t April 1798\nad mandat.\nGoldbeck\nMund. u. z. P. d. 27ten ej:\nVil[?].",
+   "transcription": "Berlin den 24t April 1798.\nAn\ndie Michalina von Prusimska[?]\nzu\nDresden.\nSüd Preußen.\nDer Michalina v Prusimska[?] wird auf die am 17t Febr\nbei des Koenigs Majestaet unmittelbar, ingleichen auf\ndie am 22t Maerz c. alhier eingereichte Vorstellung\ndie Sicherstellung ihres aelterlichen Vermoegens\nbetreffend,\nhiermit zur Resolution ertheilt, daß nach einem\ndieserhalb auf Erfordern erstatteten Bericht des\nPupillen Collegii zu Posen zum Besten der Sup-\nplicantin die nöthigen Verfügungen bereits\nerlaßen worden, deren Erfolg sie daher abzu-\nwarten und darüber künftig von dem derselben\nzu Posen bestellten Curator, den Criminal Rath\nKünzel sich Nachricht zu erbitten hat.\nWas dagegen die von der Supplicantin zugleich\ngewünschte Begnadigung ihres Vaters betrifft,\nso befindet sich nach den Acten, und den strafbaren\nHandlungen, so derselbe sich bei der Insurrection\nin Südpreußen zu Schulden komen laßen, die Sache\nnicht in der Lage, daß deshalb Sr Koeniglichen Ma-\njestaet ein den Wünschen der Supplicantin ge-\nmäßer Antrag gemacht werden könnte.\nBerlin d 24t April 1798\nad mandat.\nGoldbeck\nMund. u. z. P. d. 27ten ej:\nVil[?].",
+   "reading": "Berlin den 24t April 1798.\n\nAn\n\ndie Michalina von Prusimska[?]\n\nzu\n\nDresden.\n\nSüd Preußen.\n\nDer Michalina v Prusimska[?] wird auf die am 17t Febr bei des Koenigs Majestaet unmittelbar, ingleichen auf die am 22t Maerz c. alhier eingereichte Vorstellung die Sicherstellung ihres aelterlichen Vermoegens betreffend, hiermit zur Resolution ertheilt, daß nach einem dieserhalb auf Erfordern erstatteten Bericht des Pupillen Collegii zu Posen zum Besten der Supplicantin die nöthigen Verfügungen bereits erlaßen worden, deren Erfolg sie daher abzuwarten und darüber künftig von dem derselben zu Posen bestellten Curator, den Criminal Rath Künzel sich Nachricht zu erbitten hat. Was dagegen die von der Supplicantin zugleich gewünschte Begnadigung ihres Vaters betrifft, so befindet sich nach den Acten, und den strafbaren Handlungen, so derselbe sich bei der Insurrection in Südpreußen zu Schulden komen laßen, die Sache nicht in der Lage, daß deshalb Sr Koeniglichen Majestaet ein den Wünschen der Supplicantin gemäßer Antrag gemacht werden könnte. Berlin d 24t April 1798\n\nad mandat.\n\nGoldbeck\n\nMund. u. z. P. d. 27ten ej:\n\nVil[?].",
+   "paragraphs": [
+    "Berlin den 24t April 1798.",
+    "An",
+    "die Michalina von Prusimska[?]",
+    "zu",
+    "Dresden.",
+    "Süd Preußen.",
+    "Der Michalina v Prusimska[?] wird auf die am 17t Febr bei des Koenigs Majestaet unmittelbar, ingleichen auf die am 22t Maerz c. alhier eingereichte Vorstellung die Sicherstellung ihres aelterlichen Vermoegens betreffend, hiermit zur Resolution ertheilt, daß nach einem dieserhalb auf Erfordern erstatteten Bericht des Pupillen Collegii zu Posen zum Besten der Supplicantin die nöthigen Verfügungen bereits erlaßen worden, deren Erfolg sie daher abzuwarten und darüber künftig von dem derselben zu Posen bestellten Curator, den Criminal Rath Künzel sich Nachricht zu erbitten hat. Was dagegen die von der Supplicantin zugleich gewünschte Begnadigung ihres Vaters betrifft, so befindet sich nach den Acten, und den strafbaren Handlungen, so derselbe sich bei der Insurrection in Südpreußen zu Schulden komen laßen, die Sache nicht in der Lage, daß deshalb Sr Koeniglichen Majestaet ein den Wünschen der Supplicantin gemäßer Antrag gemacht werden könnte. Berlin d 24t April 1798",
+    "ad mandat.",
+    "Goldbeck",
+    "Mund. u. z. P. d. 27ten ej:",
+    "Vil[?]."
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": false,
+   "para_lines": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    28,
+    29,
+    30,
+    31
+   ],
+   "scan": "",
+   "office_lines": [
+    30,
+    31
+   ],
+   "office_paragraphs": [
+    9,
+    10
+   ],
+   "doc_line_start": 1,
+   "doc_line_end": 32
+  }
+ ],
+ "mentions": [
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Prusimska",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 958,
+   "doc_line": 3
+  },
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Prusimska",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 962,
+   "doc_line": 7
+  }
+ ],
+ "mentions_english": [],
+ "place_canonical": "Berlin",
+ "place_mentions": [
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 956,
+   "doc_line": 1
+  },
+  {
+   "entity": "dresden",
+   "display": "Dresden",
+   "kind": "place",
+   "surface": "Dresden",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 960,
+   "doc_line": 5
+  },
+  {
+   "entity": "suedpreussen",
+   "display": "Südpreußen",
+   "kind": "place",
+   "surface": "Süd Preußen",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 961,
+   "doc_line": 6
+  },
+  {
+   "entity": "posen",
+   "display": "Poznań (Posen)",
+   "kind": "place",
+   "surface": "Posen",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 969,
+   "doc_line": 14
+  },
+  {
+   "entity": "posen",
+   "display": "Poznań (Posen)",
+   "kind": "place",
+   "surface": "Posen",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 973,
+   "doc_line": 18
+  },
+  {
+   "entity": "suedpreussen",
+   "display": "Südpreußen",
+   "kind": "place",
+   "surface": "Südpreußen",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 979,
+   "doc_line": 24
+  },
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "",
+   "line": 983,
+   "doc_line": 28
+  }
+ ],
+ "translation_status": "untranslated",
+ "translation": [],
+ "text_english": "",
+ "summary_en": "",
+ "summary_de": "",
+ "reading": {}
+}

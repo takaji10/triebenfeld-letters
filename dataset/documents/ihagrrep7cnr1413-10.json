@@ -1,0 +1,135 @@
+{
+ "letter_id": "10",
+ "seq_archival": 10,
+ "parent_letter": "",
+ "unit": "ihagrrep7cnr1413",
+ "uid": "ihagrrep7cnr1413-10",
+ "pad": "ihagrrep7cnr1413-010",
+ "permalink": "/documents/ihagrrep7cnr1413/10/",
+ "doc_type": "draft",
+ "era": "hohenlohe",
+ "themes": [],
+ "date_iso": "1797-02-22",
+ "date_precision": "day",
+ "date_source": "dateline",
+ "date_display": "1797-02-22",
+ "date_inferred_from": "read from the document's own dateline",
+ "year": 1797,
+ "month": 2,
+ "day": 22,
+ "place": "Berlin",
+ "sender": "Goldbeck",
+ "recipient": "Regierungs-Deputation Thorn",
+ "line_start": 575,
+ "line_end": 601,
+ "uncertainty_count": 4,
+ "has_damage": 0,
+ "rough_transcription": 0,
+ "language": "de",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "answers",
+   "target": "9",
+   "note": "The order replies to the report of the 10th."
+  }
+ ],
+ "estates": [],
+ "is_missing": 0,
+ "n_lines": 25,
+ "n_pages": 1,
+ "text": "Berlin d 22t Febr. 1797.\nAn\ndie Regierungs Deputation zu Thorn.\nVon G. G. Friedrich Wilhelm,\nUnsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusins¬\nkischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen\nersehen, und finden dabey im Wesentlichen nichts zu erinnern.\nWir bemerken jedoch, daß, da der Vater der Curandin ohne Zwei¬\nfel den Usumfructum an dem + seiner Frau gehabt, und dieser\nUsusfructus zu dem confiscirten Complexu seines Vermögens gehört\nhat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch\nnur bis zum Todestage der Mutter, sich nicht recht gedenken\nlaße; und daß andern theils, da die Prusinska beschuldigt wird,\nauch für ihre Person an der Cujavisch Insurrection Theil genommen,\nund dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß\nerwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco\nipso iure verfallen seyn würden, der Vormundschaft nicht\nanzurathen stehen müße, einem gütlichen Accommodement über\ndiese Güter mit dem Donatarius derselben, wenn dazu billige\nVorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p\nAd Mandat.\nGoldbeck\n+ Gütern\nMund. u z[?]. P. d 28 ej.\nNot Spei[?]",
+ "text_reading": "Berlin d 22t Febr. 1797.\n\nAn\n\ndie Regierungs Deputation zu Thorn.\n\nVon G. G. Friedrich Wilhelm, Unsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusinskischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen ersehen, und finden dabey im Wesentlichen nichts zu erinnern. Wir bemerken jedoch, daß, da der Vater der Curandin ohne Zweifel den Usumfructum an dem + seiner Frau gehabt, und dieser Ususfructus zu dem confiscirten Complexu seines Vermögens gehört hat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch nur bis zum Todestage der Mutter, sich nicht recht gedenken laße; und daß andern theils, da die Prusinska beschuldigt wird, auch für ihre Person an der Cujavisch Insurrection Theil genommen, und dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß erwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco ipso iure verfallen seyn würden, der Vormundschaft nicht anzurathen stehen müße, einem gütlichen Accommodement über diese Güter mit dem Donatarius derselben, wenn dazu billige Vorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p Ad Mandat.\n\nGoldbeck\n\n+ Gütern\n\nMund. u z[?]. P. d 28 ej.\n\nNot Spei[?]",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0019_a2",
+   "line_start": 577,
+   "line_end": 601,
+   "n_lines": 25,
+   "diplomatic": "Berlin d 22t Febr. 1797.\nAn\ndie Regierungs Deputation zu Thorn.\nVon G. G. Friedrich Wilhelm,\nUnsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusins¬\nkischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen\nersehen, und finden dabey im Wesentlichen nichts zu erinnern.\nWir bemerken jedoch, daß, da der Vater der Curandin ohne Zwei¬\nfel den Usumfructum an dem + seiner Frau gehabt, und dieser\nUsusfructus zu dem confiscirten Complexu seines Vermögens gehört\nhat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch\nnur bis zum Todestage der Mutter, sich nicht recht gedenken\nlaße; und daß andern theils, da die Prusinska beschuldigt wird,\nauch für ihre Person an der Cujavisch Insurrection Theil genommen,\nund dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß\nerwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco\nipso iure verfallen seyn würden, der Vormundschaft nicht\nanzurathen stehen müße, einem gütlichen Accommodement über\ndiese Güter mit dem Donatarius derselben, wenn dazu billige\nVorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p\nAd Mandat.\nGoldbeck\n+ Gütern\nMund. u z[?]. P. d 28 ej.\nNot Spei[?]",
+   "transcription": "Berlin d 22t Febr. 1797.\nAn\ndie Regierungs Deputation zu Thorn.\nVon G. G. Friedrich Wilhelm,\nUnsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusins-\nkischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen\nersehen, und finden dabey im Wesentlichen nichts zu erinnern.\nWir bemerken jedoch, daß, da der Vater der Curandin ohne Zwei-\nfel den Usumfructum an dem + seiner Frau gehabt, und dieser\nUsusfructus zu dem confiscirten Complexu seines Vermögens gehört\nhat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch\nnur bis zum Todestage der Mutter, sich nicht recht gedenken\nlaße; und daß andern theils, da die Prusinska beschuldigt wird,\nauch für ihre Person an der Cujavisch Insurrection Theil genommen,\nund dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß\nerwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco\nipso iure verfallen seyn würden, der Vormundschaft nicht\nanzurathen stehen müße, einem gütlichen Accommodement über\ndiese Güter mit dem Donatarius derselben, wenn dazu billige\nVorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p\nAd Mandat.\nGoldbeck\n+ Gütern\nMund. u z[?]. P. d 28 ej.\nNot Spei[?]",
+   "reading": "Berlin d 22t Febr. 1797.\n\nAn\n\ndie Regierungs Deputation zu Thorn.\n\nVon G. G. Friedrich Wilhelm, Unsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusinskischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen ersehen, und finden dabey im Wesentlichen nichts zu erinnern. Wir bemerken jedoch, daß, da der Vater der Curandin ohne Zweifel den Usumfructum an dem + seiner Frau gehabt, und dieser Ususfructus zu dem confiscirten Complexu seines Vermögens gehört hat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch nur bis zum Todestage der Mutter, sich nicht recht gedenken laße; und daß andern theils, da die Prusinska beschuldigt wird, auch für ihre Person an der Cujavisch Insurrection Theil genommen, und dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß erwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco ipso iure verfallen seyn würden, der Vormundschaft nicht anzurathen stehen müße, einem gütlichen Accommodement über diese Güter mit dem Donatarius derselben, wenn dazu billige Vorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p Ad Mandat.\n\nGoldbeck\n\n+ Gütern\n\nMund. u z[?]. P. d 28 ej.\n\nNot Spei[?]",
+   "paragraphs": [
+    "Berlin d 22t Febr. 1797.",
+    "An",
+    "die Regierungs Deputation zu Thorn.",
+    "Von G. G. Friedrich Wilhelm, Unsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusinskischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen ersehen, und finden dabey im Wesentlichen nichts zu erinnern. Wir bemerken jedoch, daß, da der Vater der Curandin ohne Zweifel den Usumfructum an dem + seiner Frau gehabt, und dieser Ususfructus zu dem confiscirten Complexu seines Vermögens gehört hat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch nur bis zum Todestage der Mutter, sich nicht recht gedenken laße; und daß andern theils, da die Prusinska beschuldigt wird, auch für ihre Person an der Cujavisch Insurrection Theil genommen, und dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß erwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco ipso iure verfallen seyn würden, der Vormundschaft nicht anzurathen stehen müße, einem gütlichen Accommodement über diese Güter mit dem Donatarius derselben, wenn dazu billige Vorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p Ad Mandat.",
+    "Goldbeck",
+    "+ Gütern",
+    "Mund. u z[?]. P. d 28 ej.",
+    "Not Spei[?]"
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": false,
+   "para_lines": [
+    1,
+    2,
+    3,
+    21,
+    22,
+    23,
+    24
+   ],
+   "scan": "",
+   "office_lines": [
+    22,
+    23,
+    24
+   ],
+   "office_paragraphs": [
+    5,
+    6,
+    7
+   ],
+   "doc_line_start": 1,
+   "doc_line_end": 25
+  }
+ ],
+ "mentions": [],
+ "mentions_english": [],
+ "place_canonical": "Berlin",
+ "place_mentions": [
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0019_a2",
+   "scan": "",
+   "line": 577,
+   "doc_line": 1
+  },
+  {
+   "entity": "torun",
+   "display": "Toruń (Thorn)",
+   "kind": "place",
+   "surface": "Thorn",
+   "page": 1,
+   "page_id": "0019_a2",
+   "scan": "",
+   "line": 579,
+   "doc_line": 3
+  },
+  {
+   "entity": "smilowice",
+   "display": "Smiłowice",
+   "kind": "place",
+   "surface": "Smilowicer",
+   "page": 1,
+   "page_id": "0019_a2",
+   "scan": "",
+   "line": 587,
+   "doc_line": 11
+  }
+ ],
+ "translation_status": "untranslated",
+ "translation": [],
+ "text_english": "",
+ "summary_en": "",
+ "summary_de": "",
+ "reading": {}
+}

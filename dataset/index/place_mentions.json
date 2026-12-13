@@ -2,7 +2,7 @@
  {
   "entity": "trabczyn",
   "display": "Trąbczyn",
-  "count": 931,
+  "count": 933,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -102,6 +102,7 @@
    "app539680801-1",
    "app539680801-2",
    "app539680801-3",
+   "ihagrrep7cnr1413-4",
    "ihagrrep7cnr3132-5",
    "ihagrrep7cnr3570-1",
    "ihagrrep7cnr3705-1",
@@ -5184,6 +5185,24 @@
     "doc_line": 319
    },
    {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Trąbzyn",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 163,
+    "doc_line": 12
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Trąbzinski",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 164,
+    "doc_line": 13
+   },
+   {
     "uid": "agad1169011745-1",
     "surface": "Trąmpczyn",
     "page": 2,
@@ -8653,10 +8672,22 @@
  {
   "entity": "berlin",
   "display": "Berlin",
-  "count": 372,
+  "count": 389,
   "documents": [
    "agad118501169-1",
    "app539680669-2",
+   "ihagrrep7cnr1413-1",
+   "ihagrrep7cnr1413-10",
+   "ihagrrep7cnr1413-11",
+   "ihagrrep7cnr1413-12",
+   "ihagrrep7cnr1413-13",
+   "ihagrrep7cnr1413-15",
+   "ihagrrep7cnr1413-3",
+   "ihagrrep7cnr1413-4",
+   "ihagrrep7cnr1413-5",
+   "ihagrrep7cnr1413-6",
+   "ihagrrep7cnr1413-7",
+   "ihagrrep7cnr1413-8",
    "ihagrrep7cnr1414-1",
    "ihagrrep7cnr1414-3",
    "ihagrrep7cnr3067-1",
@@ -8971,6 +9002,69 @@
     "doc_line": 447
    },
    {
+    "uid": "ihagrrep7cnr1413-1",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0002_a2",
+    "scan": "",
+    "line": 12,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr1413-3",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0004_a2",
+    "scan": "",
+    "line": 110,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 180,
+    "doc_line": 29
+   },
+   {
+    "uid": "ihagrrep7cnr1413-5",
+    "surface": "Berlin",
+    "page": 2,
+    "page_id": "0007_a1",
+    "scan": "",
+    "line": 225,
+    "doc_line": 38
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "",
+    "line": 276,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "",
+    "line": 306,
+    "doc_line": 31
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Berlin",
+    "page": 2,
+    "page_id": "0011_a1",
+    "scan": "",
+    "line": 333,
+    "doc_line": 57
+   },
+   {
     "uid": "ihagrrep7cnr1414-1",
     "surface": "Berlin",
     "page": 1,
@@ -8998,6 +9092,15 @@
     "doc_line": 10
    },
    {
+    "uid": "ihagrrep7cnr1413-7",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0011_a2",
+    "scan": "",
+    "line": 340,
+    "doc_line": 1
+   },
+   {
     "uid": "ihagrrep7cnr3067-1",
     "surface": "Berlin",
     "page": 3,
@@ -9005,6 +9108,24 @@
     "scan": "I_HA_Rep_7_C_Nr_3067_0006_a2-L1_03.jpg",
     "line": 97,
     "doc_line": 93
+   },
+   {
+    "uid": "ihagrrep7cnr1413-8",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0014_a2",
+    "scan": "",
+    "line": 399,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr1413-10",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0019_a2",
+    "scan": "",
+    "line": 577,
+    "doc_line": 1
    },
    {
     "uid": "oe1bu14525-10",
@@ -9025,6 +9146,15 @@
     "doc_line": 80
    },
    {
+    "uid": "ihagrrep7cnr1413-13",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0027_a2",
+    "scan": "",
+    "line": 865,
+    "doc_line": 9
+   },
+   {
     "uid": "oe1bu14525-8",
     "surface": "Berlin",
     "page": 3,
@@ -9034,6 +9164,42 @@
     "doc_line": 69
    },
    {
+    "uid": "ihagrrep7cnr1413-11",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0020_a2",
+    "scan": "",
+    "line": 604,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr1413-11",
+    "surface": "Berlin",
+    "page": 2,
+    "page_id": "0021_a2",
+    "scan": "",
+    "line": 627,
+    "doc_line": 23
+   },
+   {
+    "uid": "ihagrrep7cnr1413-11",
+    "surface": "Berlin",
+    "page": 2,
+    "page_id": "0021_a2",
+    "scan": "",
+    "line": 662,
+    "doc_line": 58
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0022_a2",
+    "scan": "",
+    "line": 696,
+    "doc_line": 24
+   },
+   {
     "uid": "oe1bu9454-75",
     "surface": "Berlin",
     "page": 2,
@@ -9041,6 +9207,24 @@
     "scan": "Oe_1_Bu_9454_0160_a1-L75_02.jpg",
     "line": 6307,
     "doc_line": 21
+   },
+   {
+    "uid": "ihagrrep7cnr1413-15",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0030_a2",
+    "scan": "",
+    "line": 956,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr1413-15",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0030_a2",
+    "scan": "",
+    "line": 983,
+    "doc_line": 28
    },
    {
     "uid": "oe1bu9454-76",
@@ -18337,13 +18521,15 @@
  {
   "entity": "breslau",
   "display": "Wrocław (Breslau)",
-  "count": 264,
+  "count": 266,
   "documents": [
    "app5371057-1",
    "app539680545-4",
    "app539680669-1",
    "app539680801-1",
    "app539680801-2",
+   "ihagrrep7cnr1413-2",
+   "ihagrrep7cnr1413-4",
    "ihagrrep7cnr3570-1",
    "ihagrrep7cnr3705-1",
    "ihagrrep7cnr3709-3",
@@ -18558,6 +18744,24 @@
     "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
     "line": 513,
     "doc_line": 447
+   },
+   {
+    "uid": "ihagrrep7cnr1413-2",
+    "surface": "Breslau",
+    "page": 1,
+    "page_id": "0003_a2",
+    "scan": "",
+    "line": 98,
+    "doc_line": 16
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Breslau",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 174,
+    "doc_line": 23
    },
    {
     "uid": "oe1bu14525-10",
@@ -27184,7 +27388,7 @@
  {
   "entity": "posen",
   "display": "Poznań (Posen)",
-  "count": 181,
+  "count": 188,
   "documents": [
    "agad118501169-1",
    "app5314550221-2",
@@ -27199,6 +27403,10 @@
    "app536040-1",
    "app536045-1",
    "app539680669-2",
+   "ihagrrep7cnr1413-11",
+   "ihagrrep7cnr1413-12",
+   "ihagrrep7cnr1413-13",
+   "ihagrrep7cnr1413-15",
    "ihagrrep7cnr3067-1",
    "ihagrrep7cnr3132-1",
    "ihagrrep7cnr3132-2",
@@ -27640,6 +27848,69 @@
     "scan": "Oe_1_Bu_14525_0148_a2-L40_03.jpg",
     "line": 3947,
     "doc_line": 91
+   },
+   {
+    "uid": "ihagrrep7cnr1413-13",
+    "surface": "Posen",
+    "page": 3,
+    "page_id": "0028_a2",
+    "scan": "",
+    "line": 898,
+    "doc_line": 40
+   },
+   {
+    "uid": "ihagrrep7cnr1413-11",
+    "surface": "Posen",
+    "page": 2,
+    "page_id": "0021_a2",
+    "scan": "",
+    "line": 629,
+    "doc_line": 25
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Posen",
+    "page": 1,
+    "page_id": "0022_a2",
+    "scan": "",
+    "line": 675,
+    "doc_line": 3
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Posen",
+    "page": 7,
+    "page_id": "0026_a2",
+    "scan": "",
+    "line": 836,
+    "doc_line": 158
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Posen",
+    "page": 7,
+    "page_id": "0026_a2",
+    "scan": "",
+    "line": 852,
+    "doc_line": 174
+   },
+   {
+    "uid": "ihagrrep7cnr1413-15",
+    "surface": "Posen",
+    "page": 1,
+    "page_id": "0030_a2",
+    "scan": "",
+    "line": 969,
+    "doc_line": 14
+   },
+   {
+    "uid": "ihagrrep7cnr1413-15",
+    "surface": "Posen",
+    "page": 1,
+    "page_id": "0030_a2",
+    "scan": "",
+    "line": 973,
+    "doc_line": 18
    },
    {
     "uid": "oe1bu14526-29",
@@ -33481,7 +33752,7 @@
  {
   "entity": "kolno",
   "display": "Kolno (Kulm)",
-  "count": 139,
+  "count": 140,
   "documents": [
    "agad11740273-2",
    "app53150kaliszgr414-1",
@@ -33521,6 +33792,7 @@
    "app53170koningr153-2",
    "app5320pozgr1181-1",
    "app536047-1",
+   "ihagrrep7cnr1413-4",
    "ihagrrep7cnr3570-1",
    "iiihamdaiiinr12366-1",
    "iiihamdaiiinr12765-10",
@@ -34064,6 +34336,15 @@
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
     "line": 368,
     "doc_line": 317
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Kulm",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 162,
+    "doc_line": 11
    },
    {
     "uid": "oe1bu14525-3",
@@ -34802,6 +35083,1257 @@
     "scan": "III_HA_MdA_III_Nr_12366_0007_a1-L1_07.jpg",
     "line": 53,
     "doc_line": 42
+   }
+  ]
+ },
+ {
+  "entity": "warschau",
+  "display": "Warszawa (Warschau)",
+  "count": 129,
+  "documents": [
+   "agad1174016-1",
+   "agad118501169-1",
+   "agad14320139-1",
+   "agad14320139-2",
+   "apl399801333-6",
+   "app53150kaliszgr425-1",
+   "app53170koningr145-1",
+   "app539680545-7",
+   "ihagrrep7cnr1413-9",
+   "ihagrrep7cnr3570-1",
+   "ihagrrep7cnr3709-4",
+   "ihagrrep7cnr3709-5",
+   "ihagrrep7cnr3709-6",
+   "ihagrrep7cnr3709-7",
+   "ihagrrep7cnr3709-8",
+   "ihagrrep7cnr3709-9",
+   "iiihamdaiiinr12366-1",
+   "iiihamdaiiinr12366-2",
+   "iiihamdaiiinr12366-3",
+   "iiihamdaiiinr12366-4",
+   "iiihamdaiiinr12367-1",
+   "iiihamdaiiinr12367-10",
+   "iiihamdaiiinr12367-4",
+   "iiihamdaiiinr12367-5",
+   "iiihamdaiiinr12367-6",
+   "iiihamdaiiinr12367-7",
+   "iiihamdaiiinr12367-8",
+   "iiihamdaiiinr12367-9",
+   "iiihamdaiiinr12765-1",
+   "iiihamdaiiinr12765-15",
+   "iiihamdaiiinr12765-22",
+   "iiihamdaiiinr12765-7",
+   "iiihamdaiiinr12765-8",
+   "kdw-11",
+   "kdw-16",
+   "kdw-20",
+   "kdw-21",
+   "kdw-22",
+   "kdw-23",
+   "kdw-25",
+   "kdw-26",
+   "kdw-27",
+   "kdw-29",
+   "kdw-30",
+   "kdw-31",
+   "kdw-8",
+   "oe1bu14526-29",
+   "oe1bu9454-141",
+   "oe1bu9454-19",
+   "oe1bu9454-198",
+   "oe1bu9454-205",
+   "oe1bu9454-213",
+   "oe1bu9454-226",
+   "oe1bu9454-227",
+   "oe1bu9454-232",
+   "oe1bu9454-246",
+   "oe1bu9454-248",
+   "oe1bu9454-252",
+   "oe1bu9454-265b",
+   "oe1bu9454-269",
+   "oe1bu9454-28",
+   "oe1bu9454-295",
+   "oe1bu9454-297",
+   "oe1bu9454-298",
+   "oe1bu9454-302",
+   "oe1bu9454-41",
+   "oe1bu9454-42",
+   "oe1bu9454-48",
+   "oe1bu9454-50",
+   "oe1bu9454-57",
+   "oe1bu9454-63",
+   "oe1bu9454-66",
+   "oe1bu9454-68",
+   "oe1bu9454-72",
+   "oe1bu9454-72a",
+   "oe1bu9454-72b",
+   "oe1bu9454-72c",
+   "oe1bu9454-72d",
+   "oe1bu9454-72e",
+   "oe1bu9454-72f",
+   "oe1bu9454-74a"
+  ],
+  "mentions": [
+   {
+    "uid": "kdw-22",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0022_a",
+    "scan": "",
+    "line": 265,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-23",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0023_a",
+    "scan": "",
+    "line": 272,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-8",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0008_a",
+    "scan": "",
+    "line": 88,
+    "doc_line": 4
+   },
+   {
+    "uid": "kdw-25",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0025_a",
+    "scan": "",
+    "line": 286,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-26",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0026_a",
+    "scan": "",
+    "line": 293,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-27",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0027_a",
+    "scan": "",
+    "line": 300,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-29",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0029_a",
+    "scan": "",
+    "line": 314,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-30",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0030_a",
+    "scan": "",
+    "line": 321,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-31",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0031_a",
+    "scan": "",
+    "line": 328,
+    "doc_line": 3
+   },
+   {
+    "uid": "kdw-11",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0011_a",
+    "scan": "",
+    "line": 110,
+    "doc_line": 4
+   },
+   {
+    "uid": "kdw-16",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0016_a",
+    "scan": "",
+    "line": 161,
+    "doc_line": 4
+   },
+   {
+    "uid": "kdw-20",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0020_a",
+    "scan": "",
+    "line": 229,
+    "doc_line": 4
+   },
+   {
+    "uid": "kdw-21",
+    "surface": "Warszawa",
+    "page": 1,
+    "page_id": "0021_a",
+    "scan": "",
+    "line": 246,
+    "doc_line": 4
+   },
+   {
+    "uid": "app53170koningr145-1",
+    "surface": "Warszawie",
+    "page": 4,
+    "page_id": "0656_a2",
+    "scan": "APP_53_17_0_Konin_Gr_145_0656_a2-L1_04.jpg",
+    "line": 15,
+    "doc_line": 10
+   },
+   {
+    "uid": "app53150kaliszgr425-1",
+    "surface": "Warszawie",
+    "page": 1,
+    "page_id": "0497_a2",
+    "scan": "APP_53_15_0_Kalisz_Gr_425_0497_a2-L1_01.jpg",
+    "line": 3,
+    "doc_line": 1
+   },
+   {
+    "uid": "app53150kaliszgr425-1",
+    "surface": "Warszawie",
+    "page": 1,
+    "page_id": "0497_a2",
+    "scan": "APP_53_15_0_Kalisz_Gr_425_0497_a2-L1_01.jpg",
+    "line": 3,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0005_a",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
+    "line": 105,
+    "doc_line": 59
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0006_a",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
+    "line": 198,
+    "doc_line": 151
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 241,
+    "doc_line": 193
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0017_a1",
+    "scan": "",
+    "line": 528,
+    "doc_line": 82
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Warschau",
+    "page": 5,
+    "page_id": "0017_a2",
+    "scan": "",
+    "line": 534,
+    "doc_line": 87
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Warschau",
+    "page": 5,
+    "page_id": "0017_a2",
+    "scan": "",
+    "line": 541,
+    "doc_line": 94
+   },
+   {
+    "uid": "oe1bu14526-29",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0166_a2",
+    "scan": "Oe_1_Bu_14526_0166_a2-L29_01.jpg",
+    "line": 8044,
+    "doc_line": 14
+   },
+   {
+    "uid": "ihagrrep7cnr3709-4",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
+    "line": 222,
+    "doc_line": 14
+   },
+   {
+    "uid": "ihagrrep7cnr3709-4",
+    "surface": "Warſchau",
+    "page": 1,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
+    "line": 229,
+    "doc_line": 21
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+    "line": 255,
+    "doc_line": 20
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+    "line": 266,
+    "doc_line": 31
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0013_a",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
+    "line": 316,
+    "doc_line": 80
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0013_a",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
+    "line": 320,
+    "doc_line": 84
+   },
+   {
+    "uid": "ihagrrep7cnr3709-6",
+    "surface": "Warſchau",
+    "page": 1,
+    "page_id": "0014_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0014_a2-L6_01.jpg",
+    "line": 358,
+    "doc_line": 29
+   },
+   {
+    "uid": "ihagrrep7cnr3709-6",
+    "surface": "Warſchau",
+    "page": 2,
+    "page_id": "0015_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0015_a1-L6_02.jpg",
+    "line": 363,
+    "doc_line": 33
+   },
+   {
+    "uid": "ihagrrep7cnr3709-7",
+    "surface": "Warſchau",
+    "page": 1,
+    "page_id": "0016_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0016_a2-L7_01.jpg",
+    "line": 420,
+    "doc_line": 34
+   },
+   {
+    "uid": "ihagrrep7cnr3709-8",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0017_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
+    "line": 431,
+    "doc_line": 4
+   },
+   {
+    "uid": "ihagrrep7cnr3709-9",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0018_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0018_a2-L9_01.jpg",
+    "line": 495,
+    "doc_line": 31
+   },
+   {
+    "uid": "oe1bu9454-141",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0278_b",
+    "scan": "Oe_1_Bu_9454_0278_b-L141_01.jpg",
+    "line": 10438,
+    "doc_line": 13
+   },
+   {
+    "uid": "agad1174016-1",
+    "surface": "Warszawie",
+    "page": 2,
+    "page_id": "0029_a1",
+    "scan": "AGAD_1_174_0_1_6_0029_a1-L1_02.jpg",
+    "line": 8,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-28",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0050_a1",
+    "scan": "Oe_1_Bu_9454_0050_a1-L28_02.jpg",
+    "line": 1902,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu9454-41",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0077_a",
+    "scan": "Oe_1_Bu_9454_0077_a-L41_04.jpg",
+    "line": 3091,
+    "doc_line": 77
+   },
+   {
+    "uid": "oe1bu9454-41",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0077_a",
+    "scan": "Oe_1_Bu_9454_0077_a-L41_04.jpg",
+    "line": 3094,
+    "doc_line": 80
+   },
+   {
+    "uid": "oe1bu9454-42",
+    "surface": "Warschau",
+    "page": 5,
+    "page_id": "0079_b",
+    "scan": "Oe_1_Bu_9454_0079_b-L42_05.jpg",
+    "line": 3222,
+    "doc_line": 97
+   },
+   {
+    "uid": "oe1bu9454-48",
+    "surface": "Warschauer",
+    "page": 1,
+    "page_id": "0093_a",
+    "scan": "Oe_1_Bu_9454_0093_a-L48_01.jpg",
+    "line": 3658,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-48",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0094_a1",
+    "scan": "Oe_1_Bu_9454_0094_a1-L48_02.jpg",
+    "line": 3697,
+    "doc_line": 42
+   },
+   {
+    "uid": "oe1bu9454-302",
+    "surface": "Warschauischer",
+    "page": 1,
+    "page_id": "0540_a",
+    "scan": "Oe_1_Bu_9454_0540_a-L302_01.jpg",
+    "line": 21454,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-302",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0541_a",
+    "scan": "Oe_1_Bu_9454_0541_a-L302_02.jpg",
+    "line": 21493,
+    "doc_line": 42
+   },
+   {
+    "uid": "oe1bu9454-50",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0095_b",
+    "scan": "Oe_1_Bu_9454_0095_b-L50_01.jpg",
+    "line": 3768,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-57",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0108_b",
+    "scan": "Oe_1_Bu_9454_0108_b-L57_01.jpg",
+    "line": 4295,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-63",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0119_a2",
+    "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
+    "line": 4845,
+    "doc_line": 65
+   },
+   {
+    "uid": "oe1bu9454-63",
+    "surface": "Warschauer",
+    "page": 4,
+    "page_id": "0120_a",
+    "scan": "Oe_1_Bu_9454_0120_a-L63_04.jpg",
+    "line": 4866,
+    "doc_line": 85
+   },
+   {
+    "uid": "oe1bu9454-66",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0128_a2",
+    "scan": "Oe_1_Bu_9454_0128_a2-L66_03.jpg",
+    "line": 5190,
+    "doc_line": 62
+   },
+   {
+    "uid": "oe1bu9454-66",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0129_a",
+    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
+    "line": 5231,
+    "doc_line": 102
+   },
+   {
+    "uid": "oe1bu9454-68",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0133_a1",
+    "scan": "Oe_1_Bu_9454_0133_a1-L68_02.jpg",
+    "line": 5393,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu9454-68",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0133_a1",
+    "scan": "Oe_1_Bu_9454_0133_a1-L68_02.jpg",
+    "line": 5401,
+    "doc_line": 45
+   },
+   {
+    "uid": "oe1bu9454-198",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0377_a1",
+    "scan": "Oe_1_Bu_9454_0377_a1-L198_02.jpg",
+    "line": 14282,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-205",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0386_a1",
+    "scan": "Oe_1_Bu_9454_0386_a1-L205_02.jpg",
+    "line": 14642,
+    "doc_line": 30
+   },
+   {
+    "uid": "oe1bu9454-213",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0399_a",
+    "scan": "Oe_1_Bu_9454_0399_a-L213_04.jpg",
+    "line": 15213,
+    "doc_line": 123
+   },
+   {
+    "uid": "oe1bu9454-74a",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0155_a",
+    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
+    "line": 6136,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-74a",
+    "surface": "Warschauer",
+    "page": 1,
+    "page_id": "0155_a",
+    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
+    "line": 6138,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-74a",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0155_a",
+    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
+    "line": 6143,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu9454-226",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0426_a1",
+    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
+    "line": 16531,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0428_a1",
+    "scan": "Oe_1_Bu_9454_0428_a1-L227_02.jpg",
+    "line": 16616,
+    "doc_line": 32
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0429_a",
+    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
+    "line": 16656,
+    "doc_line": 70
+   },
+   {
+    "uid": "oe1bu9454-72",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0141_a2",
+    "scan": "Oe_1_Bu_9454_0141_a2-L72_03.jpg",
+    "line": 5656,
+    "doc_line": 72
+   },
+   {
+    "uid": "oe1bu9454-72a",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0142_b",
+    "scan": "Oe_1_Bu_9454_0142_b-L72a_01.jpg",
+    "line": 5697,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-72a",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0143_a2",
+    "scan": "Oe_1_Bu_9454_0143_a2-L72a_03.jpg",
+    "line": 5730,
+    "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-72a",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0144_a",
+    "scan": "Oe_1_Bu_9454_0144_a-L72a_04.jpg",
+    "line": 5750,
+    "doc_line": 58
+   },
+   {
+    "uid": "oe1bu9454-72a",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0144_a",
+    "scan": "Oe_1_Bu_9454_0144_a-L72a_04.jpg",
+    "line": 5754,
+    "doc_line": 62
+   },
+   {
+    "uid": "oe1bu9454-72a",
+    "surface": "Warschau",
+    "page": 4,
+    "page_id": "0144_a",
+    "scan": "Oe_1_Bu_9454_0144_a-L72a_04.jpg",
+    "line": 5758,
+    "doc_line": 66
+   },
+   {
+    "uid": "oe1bu9454-72d",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0147_a2",
+    "scan": "Oe_1_Bu_9454_0147_a2-L72d_01.jpg",
+    "line": 5874,
+    "doc_line": 1
+   },
+   {
+    "uid": "oe1bu9454-72d",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0147_a2",
+    "scan": "Oe_1_Bu_9454_0147_a2-L72d_01.jpg",
+    "line": 5878,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-72e",
+    "surface": "Warszawie",
+    "page": 1,
+    "page_id": "0148_a2",
+    "scan": "Oe_1_Bu_9454_0148_a2-L72e_01.jpg",
+    "line": 5889,
+    "doc_line": 1
+   },
+   {
+    "uid": "oe1bu9454-72e",
+    "surface": "Warszawy",
+    "page": 1,
+    "page_id": "0148_a2",
+    "scan": "Oe_1_Bu_9454_0148_a2-L72e_01.jpg",
+    "line": 5893,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-72c",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0146_b",
+    "scan": "Oe_1_Bu_9454_0146_b-L72c_01.jpg",
+    "line": 5860,
+    "doc_line": 9
+   },
+   {
+    "uid": "oe1bu9454-72b",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0144_b",
+    "scan": "Oe_1_Bu_9454_0144_b-L72b_01.jpg",
+    "line": 5776,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-72b",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0145_a1",
+    "scan": "Oe_1_Bu_9454_0145_a1-L72b_02.jpg",
+    "line": 5798,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-72b",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0145_a2",
+    "scan": "Oe_1_Bu_9454_0145_a2-L72b_03.jpg",
+    "line": 5820,
+    "doc_line": 47
+   },
+   {
+    "uid": "oe1bu9454-72f",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0151_a2",
+    "scan": "Oe_1_Bu_9454_0151_a2-L72f_03.jpg",
+    "line": 5971,
+    "doc_line": 62
+   },
+   {
+    "uid": "oe1bu9454-232",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0437_a1",
+    "scan": "Oe_1_Bu_9454_0437_a1-L232_02.jpg",
+    "line": 16945,
+    "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-19",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0031_a2",
+    "scan": "Oe_1_Bu_9454_0031_a2-L19_03.jpg",
+    "line": 1157,
+    "doc_line": 44
+   },
+   {
+    "uid": "iiihamdaiiinr12765-1",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0003_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0003_a2-L1_01.jpg",
+    "line": 29,
+    "doc_line": 19
+   },
+   {
+    "uid": "iiihamdaiiinr12765-1",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0003_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0003_a2-L1_01.jpg",
+    "line": 42,
+    "doc_line": 32
+   },
+   {
+    "uid": "iiihamdaiiinr12765-1",
+    "surface": "Warschauer",
+    "page": 2,
+    "page_id": "0004_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0004_a2-L1_02.jpg",
+    "line": 51,
+    "doc_line": 40
+   },
+   {
+    "uid": "oe1bu9454-246",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0457_a1",
+    "scan": "Oe_1_Bu_9454_0457_a1-L246_02.jpg",
+    "line": 17841,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-248",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0460_a1",
+    "scan": "Oe_1_Bu_9454_0460_a1-L248_02.jpg",
+    "line": 17980,
+    "doc_line": 33
+   },
+   {
+    "uid": "oe1bu9454-252",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0463_b",
+    "scan": "Oe_1_Bu_9454_0463_b-L252_01.jpg",
+    "line": 18115,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-265b",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0484_a2",
+    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
+    "line": 18893,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-269",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0490_a1",
+    "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
+    "line": 19136,
+    "doc_line": 32
+   },
+   {
+    "uid": "iiihamdaiiinr12765-7",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0013_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0013_a2-L7_01.jpg",
+    "line": 316,
+    "doc_line": 16
+   },
+   {
+    "uid": "iiihamdaiiinr12765-8",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0015_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0015_a2-L8_01.jpg",
+    "line": 349,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-295",
+    "surface": "Warschau",
+    "page": 3,
+    "page_id": "0529_a2",
+    "scan": "Oe_1_Bu_9454_0529_a2-L295_03.jpg",
+    "line": 21002,
+    "doc_line": 48
+   },
+   {
+    "uid": "oe1bu9454-297",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0532_b",
+    "scan": "Oe_1_Bu_9454_0532_b-L297_01.jpg",
+    "line": 21075,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-297",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0533_a1",
+    "scan": "Oe_1_Bu_9454_0533_a1-L297_02.jpg",
+    "line": 21095,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-298",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0534_b",
+    "scan": "Oe_1_Bu_9454_0534_b-L298_01.jpg",
+    "line": 21190,
+    "doc_line": 4
+   },
+   {
+    "uid": "iiihamdaiiinr12765-15",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0026_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0026_a2-L15_01.jpg",
+    "line": 654,
+    "doc_line": 20
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Varsovie",
+    "page": 2,
+    "page_id": "0003_a",
+    "scan": "III_HA_MdA_III_Nr_12366_0003_a-L1_02.jpg",
+    "line": 14,
+    "doc_line": 8
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Varsovie",
+    "page": 2,
+    "page_id": "0003_a",
+    "scan": "III_HA_MdA_III_Nr_12366_0003_a-L1_02.jpg",
+    "line": 15,
+    "doc_line": 9
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Varsovie",
+    "page": 5,
+    "page_id": "0006_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0006_a1-L1_05.jpg",
+    "line": 39,
+    "doc_line": 30
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Varsovie",
+    "page": 5,
+    "page_id": "0006_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0006_a1-L1_05.jpg",
+    "line": 40,
+    "doc_line": 31
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Varsovie",
+    "page": 6,
+    "page_id": "0006_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0006_a2-L1_06.jpg",
+    "line": 48,
+    "doc_line": 38
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Varsovie",
+    "page": 9,
+    "page_id": "0008_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0008_a1-L1_09.jpg",
+    "line": 69,
+    "doc_line": 56
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Varsovie",
+    "page": 11,
+    "page_id": "0009_a",
+    "scan": "III_HA_MdA_III_Nr_12366_0009_a-L1_11.jpg",
+    "line": 77,
+    "doc_line": 62
+   },
+   {
+    "uid": "iiihamdaiiinr12366-2",
+    "surface": "Warsovie",
+    "page": 1,
+    "page_id": "0010_a",
+    "scan": "III_HA_MdA_III_Nr_12366_0010_a-L2_01.jpg",
+    "line": 86,
+    "doc_line": 7
+   },
+   {
+    "uid": "iiihamdaiiinr12366-3",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0012_a",
+    "scan": "III_HA_MdA_III_Nr_12366_0012_a-L3_01.jpg",
+    "line": 97,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12765-22",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0039_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0039_a2-L22_01.jpg",
+    "line": 959,
+    "doc_line": 3
+   },
+   {
+    "uid": "iiihamdaiiinr12765-22",
+    "surface": "Varsovie",
+    "page": 2,
+    "page_id": "0040_a1",
+    "scan": "III_HA_MdA_III_Nr_12765_0040_a1-L22_02.jpg",
+    "line": 966,
+    "doc_line": 9
+   },
+   {
+    "uid": "iiihamdaiiinr12765-22",
+    "surface": "Varsovie",
+    "page": 5,
+    "page_id": "0041_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0041_a2-L22_05.jpg",
+    "line": 982,
+    "doc_line": 22
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Varsovie",
+    "page": 2,
+    "page_id": "0014_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
+    "line": 112,
+    "doc_line": 8
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Varsovie",
+    "page": 4,
+    "page_id": "0015_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
+    "line": 124,
+    "doc_line": 18
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Varsovie",
+    "page": 4,
+    "page_id": "0015_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
+    "line": 126,
+    "doc_line": 20
+   },
+   {
+    "uid": "iiihamdaiiinr12366-4",
+    "surface": "Varsovie",
+    "page": 6,
+    "page_id": "0016_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0016_a1-L4_06.jpg",
+    "line": 135,
+    "doc_line": 27
+   },
+   {
+    "uid": "iiihamdaiiinr12367-1",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0002_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0002_a-L1_01.jpg",
+    "line": 5,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12367-4",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0005_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0005_a-L4_01.jpg",
+    "line": 25,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12367-6",
+    "surface": "Warszawie",
+    "page": 1,
+    "page_id": "0008_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0008_a-L6_01.jpg",
+    "line": 49,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12367-5",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0007_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0007_a-L5_01.jpg",
+    "line": 38,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12367-7",
+    "surface": "Warszawie",
+    "page": 2,
+    "page_id": "0009_a2",
+    "scan": "III_HA_MdA_III_Nr_12367_0009_a2-L7_02.jpg",
+    "line": 116,
+    "doc_line": 55
+   },
+   {
+    "uid": "iiihamdaiiinr12367-8",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0011_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
+    "line": 124,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12367-9",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0013_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0013_a-L9_01.jpg",
+    "line": 136,
+    "doc_line": 1
+   },
+   {
+    "uid": "iiihamdaiiinr12367-10",
+    "surface": "Varsovie",
+    "page": 1,
+    "page_id": "0014_a",
+    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
+    "line": 144,
+    "doc_line": 1
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Varsovie",
+    "page": 10,
+    "page_id": "0166_a1",
+    "scan": "AGAD_1_185_0_1_169_0166_a1-L1_10.jpg",
+    "line": 67,
+    "doc_line": 33
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Varsovie",
+    "page": 11,
+    "page_id": "0167_a2",
+    "scan": "AGAD_1_185_0_1_169_0167_a2-L1_11.jpg",
+    "line": 77,
+    "doc_line": 39
+   },
+   {
+    "uid": "agad118501169-1",
+    "surface": "Varsovie",
+    "page": 42,
+    "page_id": "0198_a1",
+    "scan": "AGAD_1_185_0_1_169_0198_a1-L1_42.jpg",
+    "line": 298,
+    "doc_line": 150
+   },
+   {
+    "uid": "apl399801333-6",
+    "surface": "Warszawie",
+    "page": 1,
+    "page_id": "0176_a",
+    "scan": "APL_39_98_0_1333_0176_a-L6_01.jpg",
+    "line": 244,
+    "doc_line": 2
+   },
+   {
+    "uid": "apl399801333-6",
+    "surface": "Warszawy",
+    "page": 3,
+    "page_id": "0177_a",
+    "scan": "APL_39_98_0_1333_0177_a-L6_03.jpg",
+    "line": 254,
+    "doc_line": 10
+   },
+   {
+    "uid": "agad14320139-1",
+    "surface": "Warschauer",
+    "page": 1,
+    "page_id": "0318_a",
+    "scan": "AGAD_1_432_0_1_139_0318_a-L1_01.jpg",
+    "line": 5,
+    "doc_line": 3
+   },
+   {
+    "uid": "agad14320139-1",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0322_a",
+    "scan": "AGAD_1_432_0_1_139_0322_a-L1_02.jpg",
+    "line": 39,
+    "doc_line": 36
+   },
+   {
+    "uid": "agad14320139-1",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0322_a",
+    "scan": "AGAD_1_432_0_1_139_0322_a-L1_02.jpg",
+    "line": 52,
+    "doc_line": 49
+   },
+   {
+    "uid": "agad14320139-2",
+    "surface": "Warschauer",
+    "page": 1,
+    "page_id": "0322_b",
+    "scan": "AGAD_1_432_0_1_139_0322_b-L2_01.jpg",
+    "line": 62,
+    "doc_line": 3
+   },
+   {
+    "uid": "agad14320139-2",
+    "surface": "Warschau",
+    "page": 2,
+    "page_id": "0345_a",
+    "scan": "AGAD_1_432_0_1_139_0345_a-L2_02.jpg",
+    "line": 96,
+    "doc_line": 36
+   },
+   {
+    "uid": "agad14320139-2",
+    "surface": "W]arschau",
+    "page": 2,
+    "page_id": "0345_a",
+    "scan": "AGAD_1_432_0_1_139_0345_a-L2_02.jpg",
+    "line": 109,
+    "doc_line": 49
+   },
+   {
+    "uid": "app539680545-7",
+    "surface": "Warschau",
+    "page": 1,
+    "page_id": "0032_a",
+    "scan": "APP_53_968_0_545_0032_a.jpg",
+    "line": 197,
+    "doc_line": 2
    }
   ]
  },
@@ -35994,1232 +37526,9 @@
   ]
  },
  {
-  "entity": "warschau",
-  "display": "Warszawa (Warschau)",
-  "count": 126,
-  "documents": [
-   "agad1174016-1",
-   "agad118501169-1",
-   "agad14320139-1",
-   "agad14320139-2",
-   "apl399801333-6",
-   "app53150kaliszgr425-1",
-   "app53170koningr145-1",
-   "app539680545-7",
-   "ihagrrep7cnr3570-1",
-   "ihagrrep7cnr3709-4",
-   "ihagrrep7cnr3709-5",
-   "ihagrrep7cnr3709-6",
-   "ihagrrep7cnr3709-7",
-   "ihagrrep7cnr3709-8",
-   "ihagrrep7cnr3709-9",
-   "iiihamdaiiinr12366-1",
-   "iiihamdaiiinr12366-2",
-   "iiihamdaiiinr12366-3",
-   "iiihamdaiiinr12366-4",
-   "iiihamdaiiinr12367-1",
-   "iiihamdaiiinr12367-10",
-   "iiihamdaiiinr12367-4",
-   "iiihamdaiiinr12367-5",
-   "iiihamdaiiinr12367-6",
-   "iiihamdaiiinr12367-7",
-   "iiihamdaiiinr12367-8",
-   "iiihamdaiiinr12367-9",
-   "iiihamdaiiinr12765-1",
-   "iiihamdaiiinr12765-15",
-   "iiihamdaiiinr12765-22",
-   "iiihamdaiiinr12765-7",
-   "iiihamdaiiinr12765-8",
-   "kdw-11",
-   "kdw-16",
-   "kdw-20",
-   "kdw-21",
-   "kdw-22",
-   "kdw-23",
-   "kdw-25",
-   "kdw-26",
-   "kdw-27",
-   "kdw-29",
-   "kdw-30",
-   "kdw-31",
-   "kdw-8",
-   "oe1bu14526-29",
-   "oe1bu9454-141",
-   "oe1bu9454-19",
-   "oe1bu9454-198",
-   "oe1bu9454-205",
-   "oe1bu9454-213",
-   "oe1bu9454-226",
-   "oe1bu9454-227",
-   "oe1bu9454-232",
-   "oe1bu9454-246",
-   "oe1bu9454-248",
-   "oe1bu9454-252",
-   "oe1bu9454-265b",
-   "oe1bu9454-269",
-   "oe1bu9454-28",
-   "oe1bu9454-295",
-   "oe1bu9454-297",
-   "oe1bu9454-298",
-   "oe1bu9454-302",
-   "oe1bu9454-41",
-   "oe1bu9454-42",
-   "oe1bu9454-48",
-   "oe1bu9454-50",
-   "oe1bu9454-57",
-   "oe1bu9454-63",
-   "oe1bu9454-66",
-   "oe1bu9454-68",
-   "oe1bu9454-72",
-   "oe1bu9454-72a",
-   "oe1bu9454-72b",
-   "oe1bu9454-72c",
-   "oe1bu9454-72d",
-   "oe1bu9454-72e",
-   "oe1bu9454-72f",
-   "oe1bu9454-74a"
-  ],
-  "mentions": [
-   {
-    "uid": "kdw-22",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0022_a",
-    "scan": "",
-    "line": 265,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-23",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0023_a",
-    "scan": "",
-    "line": 272,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-8",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0008_a",
-    "scan": "",
-    "line": 88,
-    "doc_line": 4
-   },
-   {
-    "uid": "kdw-25",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0025_a",
-    "scan": "",
-    "line": 286,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-26",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0026_a",
-    "scan": "",
-    "line": 293,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-27",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0027_a",
-    "scan": "",
-    "line": 300,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-29",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0029_a",
-    "scan": "",
-    "line": 314,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-30",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0030_a",
-    "scan": "",
-    "line": 321,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-31",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0031_a",
-    "scan": "",
-    "line": 328,
-    "doc_line": 3
-   },
-   {
-    "uid": "kdw-11",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0011_a",
-    "scan": "",
-    "line": 110,
-    "doc_line": 4
-   },
-   {
-    "uid": "kdw-16",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0016_a",
-    "scan": "",
-    "line": 161,
-    "doc_line": 4
-   },
-   {
-    "uid": "kdw-20",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0020_a",
-    "scan": "",
-    "line": 229,
-    "doc_line": 4
-   },
-   {
-    "uid": "kdw-21",
-    "surface": "Warszawa",
-    "page": 1,
-    "page_id": "0021_a",
-    "scan": "",
-    "line": 246,
-    "doc_line": 4
-   },
-   {
-    "uid": "app53170koningr145-1",
-    "surface": "Warszawie",
-    "page": 4,
-    "page_id": "0656_a2",
-    "scan": "APP_53_17_0_Konin_Gr_145_0656_a2-L1_04.jpg",
-    "line": 15,
-    "doc_line": 10
-   },
-   {
-    "uid": "app53150kaliszgr425-1",
-    "surface": "Warszawie",
-    "page": 1,
-    "page_id": "0497_a2",
-    "scan": "APP_53_15_0_Kalisz_Gr_425_0497_a2-L1_01.jpg",
-    "line": 3,
-    "doc_line": 1
-   },
-   {
-    "uid": "app53150kaliszgr425-1",
-    "surface": "Warszawie",
-    "page": 1,
-    "page_id": "0497_a2",
-    "scan": "APP_53_15_0_Kalisz_Gr_425_0497_a2-L1_01.jpg",
-    "line": 3,
-    "doc_line": 1
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0005_a",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 105,
-    "doc_line": 59
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0006_a",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0006_a-L1_03.jpg",
-    "line": 198,
-    "doc_line": 151
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 241,
-    "doc_line": 193
-   },
-   {
-    "uid": "oe1bu14526-29",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0166_a2",
-    "scan": "Oe_1_Bu_14526_0166_a2-L29_01.jpg",
-    "line": 8044,
-    "doc_line": 14
-   },
-   {
-    "uid": "ihagrrep7cnr3709-4",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
-    "line": 222,
-    "doc_line": 14
-   },
-   {
-    "uid": "ihagrrep7cnr3709-4",
-    "surface": "Warſchau",
-    "page": 1,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
-    "line": 229,
-    "doc_line": 21
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
-    "line": 255,
-    "doc_line": 20
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
-    "line": 266,
-    "doc_line": 31
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0013_a",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
-    "line": 316,
-    "doc_line": 80
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0013_a",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
-    "line": 320,
-    "doc_line": 84
-   },
-   {
-    "uid": "ihagrrep7cnr3709-6",
-    "surface": "Warſchau",
-    "page": 1,
-    "page_id": "0014_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0014_a2-L6_01.jpg",
-    "line": 358,
-    "doc_line": 29
-   },
-   {
-    "uid": "ihagrrep7cnr3709-6",
-    "surface": "Warſchau",
-    "page": 2,
-    "page_id": "0015_a1",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0015_a1-L6_02.jpg",
-    "line": 363,
-    "doc_line": 33
-   },
-   {
-    "uid": "ihagrrep7cnr3709-7",
-    "surface": "Warſchau",
-    "page": 1,
-    "page_id": "0016_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0016_a2-L7_01.jpg",
-    "line": 420,
-    "doc_line": 34
-   },
-   {
-    "uid": "ihagrrep7cnr3709-8",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0017_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-    "line": 431,
-    "doc_line": 4
-   },
-   {
-    "uid": "ihagrrep7cnr3709-9",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0018_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0018_a2-L9_01.jpg",
-    "line": 495,
-    "doc_line": 31
-   },
-   {
-    "uid": "oe1bu9454-141",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0278_b",
-    "scan": "Oe_1_Bu_9454_0278_b-L141_01.jpg",
-    "line": 10438,
-    "doc_line": 13
-   },
-   {
-    "uid": "agad1174016-1",
-    "surface": "Warszawie",
-    "page": 2,
-    "page_id": "0029_a1",
-    "scan": "AGAD_1_174_0_1_6_0029_a1-L1_02.jpg",
-    "line": 8,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-28",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0050_a1",
-    "scan": "Oe_1_Bu_9454_0050_a1-L28_02.jpg",
-    "line": 1902,
-    "doc_line": 37
-   },
-   {
-    "uid": "oe1bu9454-41",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0077_a",
-    "scan": "Oe_1_Bu_9454_0077_a-L41_04.jpg",
-    "line": 3091,
-    "doc_line": 77
-   },
-   {
-    "uid": "oe1bu9454-41",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0077_a",
-    "scan": "Oe_1_Bu_9454_0077_a-L41_04.jpg",
-    "line": 3094,
-    "doc_line": 80
-   },
-   {
-    "uid": "oe1bu9454-42",
-    "surface": "Warschau",
-    "page": 5,
-    "page_id": "0079_b",
-    "scan": "Oe_1_Bu_9454_0079_b-L42_05.jpg",
-    "line": 3222,
-    "doc_line": 97
-   },
-   {
-    "uid": "oe1bu9454-48",
-    "surface": "Warschauer",
-    "page": 1,
-    "page_id": "0093_a",
-    "scan": "Oe_1_Bu_9454_0093_a-L48_01.jpg",
-    "line": 3658,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-48",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0094_a1",
-    "scan": "Oe_1_Bu_9454_0094_a1-L48_02.jpg",
-    "line": 3697,
-    "doc_line": 42
-   },
-   {
-    "uid": "oe1bu9454-302",
-    "surface": "Warschauischer",
-    "page": 1,
-    "page_id": "0540_a",
-    "scan": "Oe_1_Bu_9454_0540_a-L302_01.jpg",
-    "line": 21454,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-302",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0541_a",
-    "scan": "Oe_1_Bu_9454_0541_a-L302_02.jpg",
-    "line": 21493,
-    "doc_line": 42
-   },
-   {
-    "uid": "oe1bu9454-50",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0095_b",
-    "scan": "Oe_1_Bu_9454_0095_b-L50_01.jpg",
-    "line": 3768,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-57",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0108_b",
-    "scan": "Oe_1_Bu_9454_0108_b-L57_01.jpg",
-    "line": 4295,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-63",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0119_a2",
-    "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
-    "line": 4845,
-    "doc_line": 65
-   },
-   {
-    "uid": "oe1bu9454-63",
-    "surface": "Warschauer",
-    "page": 4,
-    "page_id": "0120_a",
-    "scan": "Oe_1_Bu_9454_0120_a-L63_04.jpg",
-    "line": 4866,
-    "doc_line": 85
-   },
-   {
-    "uid": "oe1bu9454-66",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0128_a2",
-    "scan": "Oe_1_Bu_9454_0128_a2-L66_03.jpg",
-    "line": 5190,
-    "doc_line": 62
-   },
-   {
-    "uid": "oe1bu9454-66",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0129_a",
-    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
-    "line": 5231,
-    "doc_line": 102
-   },
-   {
-    "uid": "oe1bu9454-68",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0133_a1",
-    "scan": "Oe_1_Bu_9454_0133_a1-L68_02.jpg",
-    "line": 5393,
-    "doc_line": 37
-   },
-   {
-    "uid": "oe1bu9454-68",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0133_a1",
-    "scan": "Oe_1_Bu_9454_0133_a1-L68_02.jpg",
-    "line": 5401,
-    "doc_line": 45
-   },
-   {
-    "uid": "oe1bu9454-198",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0377_a1",
-    "scan": "Oe_1_Bu_9454_0377_a1-L198_02.jpg",
-    "line": 14282,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-205",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0386_a1",
-    "scan": "Oe_1_Bu_9454_0386_a1-L205_02.jpg",
-    "line": 14642,
-    "doc_line": 30
-   },
-   {
-    "uid": "oe1bu9454-213",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0399_a",
-    "scan": "Oe_1_Bu_9454_0399_a-L213_04.jpg",
-    "line": 15213,
-    "doc_line": 123
-   },
-   {
-    "uid": "oe1bu9454-74a",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0155_a",
-    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
-    "line": 6136,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-74a",
-    "surface": "Warschauer",
-    "page": 1,
-    "page_id": "0155_a",
-    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
-    "line": 6138,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-74a",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0155_a",
-    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
-    "line": 6143,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu9454-226",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0426_a1",
-    "scan": "Oe_1_Bu_9454_0426_a1-L226_02.jpg",
-    "line": 16531,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0428_a1",
-    "scan": "Oe_1_Bu_9454_0428_a1-L227_02.jpg",
-    "line": 16616,
-    "doc_line": 32
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0429_a",
-    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
-    "line": 16656,
-    "doc_line": 70
-   },
-   {
-    "uid": "oe1bu9454-72",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0141_a2",
-    "scan": "Oe_1_Bu_9454_0141_a2-L72_03.jpg",
-    "line": 5656,
-    "doc_line": 72
-   },
-   {
-    "uid": "oe1bu9454-72a",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0142_b",
-    "scan": "Oe_1_Bu_9454_0142_b-L72a_01.jpg",
-    "line": 5697,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-72a",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0143_a2",
-    "scan": "Oe_1_Bu_9454_0143_a2-L72a_03.jpg",
-    "line": 5730,
-    "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-72a",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0144_a",
-    "scan": "Oe_1_Bu_9454_0144_a-L72a_04.jpg",
-    "line": 5750,
-    "doc_line": 58
-   },
-   {
-    "uid": "oe1bu9454-72a",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0144_a",
-    "scan": "Oe_1_Bu_9454_0144_a-L72a_04.jpg",
-    "line": 5754,
-    "doc_line": 62
-   },
-   {
-    "uid": "oe1bu9454-72a",
-    "surface": "Warschau",
-    "page": 4,
-    "page_id": "0144_a",
-    "scan": "Oe_1_Bu_9454_0144_a-L72a_04.jpg",
-    "line": 5758,
-    "doc_line": 66
-   },
-   {
-    "uid": "oe1bu9454-72d",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0147_a2",
-    "scan": "Oe_1_Bu_9454_0147_a2-L72d_01.jpg",
-    "line": 5874,
-    "doc_line": 1
-   },
-   {
-    "uid": "oe1bu9454-72d",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0147_a2",
-    "scan": "Oe_1_Bu_9454_0147_a2-L72d_01.jpg",
-    "line": 5878,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-72e",
-    "surface": "Warszawie",
-    "page": 1,
-    "page_id": "0148_a2",
-    "scan": "Oe_1_Bu_9454_0148_a2-L72e_01.jpg",
-    "line": 5889,
-    "doc_line": 1
-   },
-   {
-    "uid": "oe1bu9454-72e",
-    "surface": "Warszawy",
-    "page": 1,
-    "page_id": "0148_a2",
-    "scan": "Oe_1_Bu_9454_0148_a2-L72e_01.jpg",
-    "line": 5893,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-72c",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0146_b",
-    "scan": "Oe_1_Bu_9454_0146_b-L72c_01.jpg",
-    "line": 5860,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-72b",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0144_b",
-    "scan": "Oe_1_Bu_9454_0144_b-L72b_01.jpg",
-    "line": 5776,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-72b",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0145_a1",
-    "scan": "Oe_1_Bu_9454_0145_a1-L72b_02.jpg",
-    "line": 5798,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-72b",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0145_a2",
-    "scan": "Oe_1_Bu_9454_0145_a2-L72b_03.jpg",
-    "line": 5820,
-    "doc_line": 47
-   },
-   {
-    "uid": "oe1bu9454-72f",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0151_a2",
-    "scan": "Oe_1_Bu_9454_0151_a2-L72f_03.jpg",
-    "line": 5971,
-    "doc_line": 62
-   },
-   {
-    "uid": "oe1bu9454-232",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0437_a1",
-    "scan": "Oe_1_Bu_9454_0437_a1-L232_02.jpg",
-    "line": 16945,
-    "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-19",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0031_a2",
-    "scan": "Oe_1_Bu_9454_0031_a2-L19_03.jpg",
-    "line": 1157,
-    "doc_line": 44
-   },
-   {
-    "uid": "iiihamdaiiinr12765-1",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0003_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0003_a2-L1_01.jpg",
-    "line": 29,
-    "doc_line": 19
-   },
-   {
-    "uid": "iiihamdaiiinr12765-1",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0003_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0003_a2-L1_01.jpg",
-    "line": 42,
-    "doc_line": 32
-   },
-   {
-    "uid": "iiihamdaiiinr12765-1",
-    "surface": "Warschauer",
-    "page": 2,
-    "page_id": "0004_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0004_a2-L1_02.jpg",
-    "line": 51,
-    "doc_line": 40
-   },
-   {
-    "uid": "oe1bu9454-246",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0457_a1",
-    "scan": "Oe_1_Bu_9454_0457_a1-L246_02.jpg",
-    "line": 17841,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu9454-248",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0460_a1",
-    "scan": "Oe_1_Bu_9454_0460_a1-L248_02.jpg",
-    "line": 17980,
-    "doc_line": 33
-   },
-   {
-    "uid": "oe1bu9454-252",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0463_b",
-    "scan": "Oe_1_Bu_9454_0463_b-L252_01.jpg",
-    "line": 18115,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-265b",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0484_a2",
-    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
-    "line": 18893,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-269",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0490_a1",
-    "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
-    "line": 19136,
-    "doc_line": 32
-   },
-   {
-    "uid": "iiihamdaiiinr12765-7",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0013_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0013_a2-L7_01.jpg",
-    "line": 316,
-    "doc_line": 16
-   },
-   {
-    "uid": "iiihamdaiiinr12765-8",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0015_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0015_a2-L8_01.jpg",
-    "line": 349,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-295",
-    "surface": "Warschau",
-    "page": 3,
-    "page_id": "0529_a2",
-    "scan": "Oe_1_Bu_9454_0529_a2-L295_03.jpg",
-    "line": 21002,
-    "doc_line": 48
-   },
-   {
-    "uid": "oe1bu9454-297",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0532_b",
-    "scan": "Oe_1_Bu_9454_0532_b-L297_01.jpg",
-    "line": 21075,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-297",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0533_a1",
-    "scan": "Oe_1_Bu_9454_0533_a1-L297_02.jpg",
-    "line": 21095,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu9454-298",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0534_b",
-    "scan": "Oe_1_Bu_9454_0534_b-L298_01.jpg",
-    "line": 21190,
-    "doc_line": 4
-   },
-   {
-    "uid": "iiihamdaiiinr12765-15",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0026_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0026_a2-L15_01.jpg",
-    "line": 654,
-    "doc_line": 20
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Varsovie",
-    "page": 2,
-    "page_id": "0003_a",
-    "scan": "III_HA_MdA_III_Nr_12366_0003_a-L1_02.jpg",
-    "line": 14,
-    "doc_line": 8
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Varsovie",
-    "page": 2,
-    "page_id": "0003_a",
-    "scan": "III_HA_MdA_III_Nr_12366_0003_a-L1_02.jpg",
-    "line": 15,
-    "doc_line": 9
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Varsovie",
-    "page": 5,
-    "page_id": "0006_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0006_a1-L1_05.jpg",
-    "line": 39,
-    "doc_line": 30
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Varsovie",
-    "page": 5,
-    "page_id": "0006_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0006_a1-L1_05.jpg",
-    "line": 40,
-    "doc_line": 31
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Varsovie",
-    "page": 6,
-    "page_id": "0006_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0006_a2-L1_06.jpg",
-    "line": 48,
-    "doc_line": 38
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Varsovie",
-    "page": 9,
-    "page_id": "0008_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0008_a1-L1_09.jpg",
-    "line": 69,
-    "doc_line": 56
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Varsovie",
-    "page": 11,
-    "page_id": "0009_a",
-    "scan": "III_HA_MdA_III_Nr_12366_0009_a-L1_11.jpg",
-    "line": 77,
-    "doc_line": 62
-   },
-   {
-    "uid": "iiihamdaiiinr12366-2",
-    "surface": "Warsovie",
-    "page": 1,
-    "page_id": "0010_a",
-    "scan": "III_HA_MdA_III_Nr_12366_0010_a-L2_01.jpg",
-    "line": 86,
-    "doc_line": 7
-   },
-   {
-    "uid": "iiihamdaiiinr12366-3",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0012_a",
-    "scan": "III_HA_MdA_III_Nr_12366_0012_a-L3_01.jpg",
-    "line": 97,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12765-22",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0039_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0039_a2-L22_01.jpg",
-    "line": 959,
-    "doc_line": 3
-   },
-   {
-    "uid": "iiihamdaiiinr12765-22",
-    "surface": "Varsovie",
-    "page": 2,
-    "page_id": "0040_a1",
-    "scan": "III_HA_MdA_III_Nr_12765_0040_a1-L22_02.jpg",
-    "line": 966,
-    "doc_line": 9
-   },
-   {
-    "uid": "iiihamdaiiinr12765-22",
-    "surface": "Varsovie",
-    "page": 5,
-    "page_id": "0041_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0041_a2-L22_05.jpg",
-    "line": 982,
-    "doc_line": 22
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Varsovie",
-    "page": 2,
-    "page_id": "0014_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0014_a1-L4_02.jpg",
-    "line": 112,
-    "doc_line": 8
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Varsovie",
-    "page": 4,
-    "page_id": "0015_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
-    "line": 124,
-    "doc_line": 18
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Varsovie",
-    "page": 4,
-    "page_id": "0015_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0015_a1-L4_04.jpg",
-    "line": 126,
-    "doc_line": 20
-   },
-   {
-    "uid": "iiihamdaiiinr12366-4",
-    "surface": "Varsovie",
-    "page": 6,
-    "page_id": "0016_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0016_a1-L4_06.jpg",
-    "line": 135,
-    "doc_line": 27
-   },
-   {
-    "uid": "iiihamdaiiinr12367-1",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0002_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0002_a-L1_01.jpg",
-    "line": 5,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12367-4",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0005_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0005_a-L4_01.jpg",
-    "line": 25,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12367-6",
-    "surface": "Warszawie",
-    "page": 1,
-    "page_id": "0008_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0008_a-L6_01.jpg",
-    "line": 49,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12367-5",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0007_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0007_a-L5_01.jpg",
-    "line": 38,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12367-7",
-    "surface": "Warszawie",
-    "page": 2,
-    "page_id": "0009_a2",
-    "scan": "III_HA_MdA_III_Nr_12367_0009_a2-L7_02.jpg",
-    "line": 116,
-    "doc_line": 55
-   },
-   {
-    "uid": "iiihamdaiiinr12367-8",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0011_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0011_a-L8_01.jpg",
-    "line": 124,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12367-9",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0013_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0013_a-L9_01.jpg",
-    "line": 136,
-    "doc_line": 1
-   },
-   {
-    "uid": "iiihamdaiiinr12367-10",
-    "surface": "Varsovie",
-    "page": 1,
-    "page_id": "0014_a",
-    "scan": "III_HA_MdA_III_Nr_12367_0014_a-L10_01.jpg",
-    "line": 144,
-    "doc_line": 1
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Varsovie",
-    "page": 10,
-    "page_id": "0166_a1",
-    "scan": "AGAD_1_185_0_1_169_0166_a1-L1_10.jpg",
-    "line": 67,
-    "doc_line": 33
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Varsovie",
-    "page": 11,
-    "page_id": "0167_a2",
-    "scan": "AGAD_1_185_0_1_169_0167_a2-L1_11.jpg",
-    "line": 77,
-    "doc_line": 39
-   },
-   {
-    "uid": "agad118501169-1",
-    "surface": "Varsovie",
-    "page": 42,
-    "page_id": "0198_a1",
-    "scan": "AGAD_1_185_0_1_169_0198_a1-L1_42.jpg",
-    "line": 298,
-    "doc_line": 150
-   },
-   {
-    "uid": "apl399801333-6",
-    "surface": "Warszawie",
-    "page": 1,
-    "page_id": "0176_a",
-    "scan": "APL_39_98_0_1333_0176_a-L6_01.jpg",
-    "line": 244,
-    "doc_line": 2
-   },
-   {
-    "uid": "apl399801333-6",
-    "surface": "Warszawy",
-    "page": 3,
-    "page_id": "0177_a",
-    "scan": "APL_39_98_0_1333_0177_a-L6_03.jpg",
-    "line": 254,
-    "doc_line": 10
-   },
-   {
-    "uid": "agad14320139-1",
-    "surface": "Warschauer",
-    "page": 1,
-    "page_id": "0318_a",
-    "scan": "AGAD_1_432_0_1_139_0318_a-L1_01.jpg",
-    "line": 5,
-    "doc_line": 3
-   },
-   {
-    "uid": "agad14320139-1",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0322_a",
-    "scan": "AGAD_1_432_0_1_139_0322_a-L1_02.jpg",
-    "line": 39,
-    "doc_line": 36
-   },
-   {
-    "uid": "agad14320139-1",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0322_a",
-    "scan": "AGAD_1_432_0_1_139_0322_a-L1_02.jpg",
-    "line": 52,
-    "doc_line": 49
-   },
-   {
-    "uid": "agad14320139-2",
-    "surface": "Warschauer",
-    "page": 1,
-    "page_id": "0322_b",
-    "scan": "AGAD_1_432_0_1_139_0322_b-L2_01.jpg",
-    "line": 62,
-    "doc_line": 3
-   },
-   {
-    "uid": "agad14320139-2",
-    "surface": "Warschau",
-    "page": 2,
-    "page_id": "0345_a",
-    "scan": "AGAD_1_432_0_1_139_0345_a-L2_02.jpg",
-    "line": 96,
-    "doc_line": 36
-   },
-   {
-    "uid": "agad14320139-2",
-    "surface": "W]arschau",
-    "page": 2,
-    "page_id": "0345_a",
-    "scan": "AGAD_1_432_0_1_139_0345_a-L2_02.jpg",
-    "line": 109,
-    "doc_line": 49
-   },
-   {
-    "uid": "app539680545-7",
-    "surface": "Warschau",
-    "page": 1,
-    "page_id": "0032_a",
-    "scan": "APP_53_968_0_545_0032_a.jpg",
-    "line": 197,
-    "doc_line": 2
-   }
-  ]
- },
- {
   "entity": "szetlewek",
   "display": "Szetlewek",
-  "count": 107,
+  "count": 108,
   "documents": [
    "adwl85-2",
    "agad1169011745-1",
@@ -37235,6 +37544,7 @@
    "app536017-4",
    "app53640kalisztab21-1",
    "app539680801-2",
+   "ihagrrep7cnr1413-4",
    "ihagrrep7cnr3570-1",
    "iiihamdaiiinr12366-1",
    "iiihamdaiiinr12366-5",
@@ -37693,6 +38003,15 @@
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
     "line": 369,
     "doc_line": 318
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Szettlewe",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 163,
+    "doc_line": 12
    },
    {
     "uid": "agad1169011745-1",
@@ -43294,6 +43613,690 @@
   ]
  },
  {
+  "entity": "suedpreussen",
+  "display": "Südpreußen",
+  "count": 70,
+  "documents": [
+   "app5371057-1",
+   "app539680801-1",
+   "app539680801-2",
+   "ihagrrep7cnr1413-15",
+   "ihagrrep7cnr1413-5",
+   "ihagrrep7cnr1413-8",
+   "ihagrrep7cnr1414-3",
+   "ihagrrep7cnr3570-1",
+   "iharep162nr295-1",
+   "iharep162nr295-3",
+   "iiihamdaiiinr12366-1",
+   "iiihamdaiiinr12765-15",
+   "oe1bu14525-12",
+   "oe1bu14525-13",
+   "oe1bu14525-15",
+   "oe1bu14525-2",
+   "oe1bu14525-21",
+   "oe1bu14525-22",
+   "oe1bu14525-23",
+   "oe1bu14525-25",
+   "oe1bu14525-28",
+   "oe1bu14525-41",
+   "oe1bu14525-7",
+   "oe1bu14526-22",
+   "oe1bu14526-4",
+   "oe1bu14526-6",
+   "oe1bu14526-8",
+   "oe1bu9454-101",
+   "oe1bu9454-102",
+   "oe1bu9454-119",
+   "oe1bu9454-129",
+   "oe1bu9454-134",
+   "oe1bu9454-135",
+   "oe1bu9454-140",
+   "oe1bu9454-153",
+   "oe1bu9454-158",
+   "oe1bu9454-177",
+   "oe1bu9454-179a",
+   "oe1bu9454-24",
+   "oe1bu9454-26",
+   "oe1bu9454-265b",
+   "oe1bu9454-33",
+   "oe1bu9454-44",
+   "oe1bu9454-57",
+   "oe1u199-1"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14525-13",
+    "surface": "SüdPreußen",
+    "page": 1,
+    "page_id": "0036_a2",
+    "scan": "Oe_1_Bu_14525_0036_a2-L13_01.jpg",
+    "line": 1400,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu14525-13",
+    "surface": "SüdPreußen",
+    "page": 2,
+    "page_id": "0037_a2",
+    "scan": "Oe_1_Bu_14525_0037_a2-L13_02.jpg",
+    "line": 1425,
+    "doc_line": 29
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0004_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0004_a2-L1_01.jpg",
+    "line": 71,
+    "doc_line": 26
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Südpreußen",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 221,
+    "doc_line": 173
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Süd-Preußen",
+    "page": 5,
+    "page_id": "0009_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
+    "line": 260,
+    "doc_line": 211
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Süd-Preußen",
+    "page": 6,
+    "page_id": "0010_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
+    "line": 290,
+    "doc_line": 240
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Südpreußen",
+    "page": 21,
+    "page_id": "0025_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
+    "line": 476,
+    "doc_line": 411
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Südpreußen",
+    "page": 22,
+    "page_id": "0026_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
+    "line": 494,
+    "doc_line": 428
+   },
+   {
+    "uid": "ihagrrep7cnr1413-5",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0007_a1",
+    "scan": "",
+    "line": 237,
+    "doc_line": 50
+   },
+   {
+    "uid": "ihagrrep7cnr1414-3",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "I_HA_Rep_7_C_Nr_1414_0005_a2-L3_01.jpg",
+    "line": 59,
+    "doc_line": 9
+   },
+   {
+    "uid": "ihagrrep7cnr1413-8",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0014_a2",
+    "scan": "",
+    "line": 422,
+    "doc_line": 24
+   },
+   {
+    "uid": "ihagrrep7cnr1413-15",
+    "surface": "Süd Preußen",
+    "page": 1,
+    "page_id": "0030_a2",
+    "scan": "",
+    "line": 961,
+    "doc_line": 6
+   },
+   {
+    "uid": "ihagrrep7cnr1413-15",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0030_a2",
+    "scan": "",
+    "line": 979,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Südpreußen",
+    "page": 4,
+    "page_id": "0213_a",
+    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
+    "line": 8076,
+    "doc_line": 64
+   },
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Südpreußen",
+    "page": 4,
+    "page_id": "0213_a",
+    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
+    "line": 8077,
+    "doc_line": 65
+   },
+   {
+    "uid": "oe1bu14525-2",
+    "surface": "Sued Preußen",
+    "page": 1,
+    "page_id": "0006_a2",
+    "scan": "Oe_1_Bu_14525_0006_a2-L2_01.jpg",
+    "line": 188,
+    "doc_line": 1
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "SüdPreußen",
+    "page": 1,
+    "page_id": "0207_a",
+    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
+    "line": 7825,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "SüdPreussen",
+    "page": 1,
+    "page_id": "0207_a",
+    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
+    "line": 7830,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Süd Preussen",
+    "page": 4,
+    "page_id": "0209_a1",
+    "scan": "Oe_1_Bu_9454_0209_a1-L101_04.jpg",
+    "line": 7917,
+    "doc_line": 94
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "SüdPreussen",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7983,
+    "doc_line": 158
+   },
+   {
+    "uid": "oe1bu14525-41",
+    "surface": "Südpreussen",
+    "page": 2,
+    "page_id": "0150_a1",
+    "scan": "Oe_1_Bu_14525_0150_a1-L41_02.jpg",
+    "line": 3993,
+    "doc_line": 42
+   },
+   {
+    "uid": "oe1bu14525-15",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0061_b",
+    "scan": "Oe_1_Bu_14525_0061_b-L15_01.jpg",
+    "line": 1815,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu14525-15",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0062_a1",
+    "scan": "Oe_1_Bu_14525_0062_a1-L15_02.jpg",
+    "line": 1842,
+    "doc_line": 48
+   },
+   {
+    "uid": "oe1bu14525-7",
+    "surface": "Süd-Preußen",
+    "page": 7,
+    "page_id": "0021_a2",
+    "scan": "Oe_1_Bu_14525_0021_a2-L7_07.jpg",
+    "line": 827,
+    "doc_line": 162
+   },
+   {
+    "uid": "oe1bu14525-28",
+    "surface": "Südpreussen",
+    "page": 1,
+    "page_id": "0121_b",
+    "scan": "Oe_1_Bu_14525_0121_b-L28_01.jpg",
+    "line": 3453,
+    "doc_line": 16
+   },
+   {
+    "uid": "oe1bu14525-28",
+    "surface": "Südpreußen",
+    "page": 4,
+    "page_id": "0123_a1",
+    "scan": "Oe_1_Bu_14525_0123_a1-L28_04.jpg",
+    "line": 3497,
+    "doc_line": 57
+   },
+   {
+    "uid": "oe1bu14525-23",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0091_b",
+    "scan": "Oe_1_Bu_14525_0091_b-L23_01.jpg",
+    "line": 2954,
+    "doc_line": 12
+   },
+   {
+    "uid": "oe1bu14525-23",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0092_a2",
+    "scan": "Oe_1_Bu_14525_0092_a2-L23_02.jpg",
+    "line": 2967,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu14525-12",
+    "surface": "Süd-Preußen",
+    "page": 1,
+    "page_id": "0032_a2",
+    "scan": "Oe_1_Bu_14525_0032_a2-L12_01.jpg",
+    "line": 1279,
+    "doc_line": 14
+   },
+   {
+    "uid": "oe1bu14525-25",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0112_a2",
+    "scan": "Oe_1_Bu_14525_0112_a2-L25_01.jpg",
+    "line": 3242,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu14525-21",
+    "surface": "Süd Preußen",
+    "page": 1,
+    "page_id": "0081_b",
+    "scan": "Oe_1_Bu_14525_0081_b-L21_01.jpg",
+    "line": 2436,
+    "doc_line": 2
+   },
+   {
+    "uid": "oe1bu9454-119",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0240_a1",
+    "scan": "Oe_1_Bu_9454_0240_a1-L119_02.jpg",
+    "line": 9046,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-129",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0249_a1",
+    "scan": "Oe_1_Bu_9454_0249_a1-L129_02.jpg",
+    "line": 9349,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu9454-135",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0260_b",
+    "scan": "Oe_1_Bu_9454_0260_b-L135_01.jpg",
+    "line": 9764,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-135",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0261_a1",
+    "scan": "Oe_1_Bu_9454_0261_a1-L135_02.jpg",
+    "line": 9798,
+    "doc_line": 38
+   },
+   {
+    "uid": "oe1bu9454-134",
+    "surface": "Südpreußen",
+    "page": 3,
+    "page_id": "0257_a2",
+    "scan": "Oe_1_Bu_9454_0257_a2-L134_03.jpg",
+    "line": 9643,
+    "doc_line": 44
+   },
+   {
+    "uid": "oe1bu9454-140",
+    "surface": "Südpreußen",
+    "page": 7,
+    "page_id": "0277_a2",
+    "scan": "Oe_1_Bu_9454_0277_a2-L140_07.jpg",
+    "line": 10418,
+    "doc_line": 158
+   },
+   {
+    "uid": "oe1bu14525-22",
+    "surface": "SüdPreußen",
+    "page": 10,
+    "page_id": "0090_a1",
+    "scan": "Oe_1_Bu_14525_0090_a1-L22_10.jpg",
+    "line": 2929,
+    "doc_line": 273
+   },
+   {
+    "uid": "oe1bu9454-153",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0293_a2",
+    "scan": "Oe_1_Bu_9454_0293_a2-L153_01.jpg",
+    "line": 10996,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-153",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0293_a2",
+    "scan": "Oe_1_Bu_9454_0293_a2-L153_01.jpg",
+    "line": 10999,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu14526-4",
+    "surface": "Süd-Preußen",
+    "page": 1,
+    "page_id": "0015_b",
+    "scan": "Oe_1_Bu_14526_0015_b-L4_01.jpg",
+    "line": 614,
+    "doc_line": 11
+   },
+   {
+    "uid": "oe1bu14526-4",
+    "surface": "Südpreussen",
+    "page": 8,
+    "page_id": "0019_a",
+    "scan": "Oe_1_Bu_14526_0019_a-L4_08.jpg",
+    "line": 853,
+    "doc_line": 243
+   },
+   {
+    "uid": "oe1bu9454-158",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0300_a2",
+    "scan": "Oe_1_Bu_9454_0300_a2-L158_01.jpg",
+    "line": 11249,
+    "doc_line": 15
+   },
+   {
+    "uid": "iharep162nr295-1",
+    "surface": "Südpreussen",
+    "page": 2,
+    "page_id": "0003_a",
+    "scan": "I_HA_Rep_162_Nr_295_0003_a-L1_02.jpg",
+    "line": 49,
+    "doc_line": 32
+   },
+   {
+    "uid": "app539680801-1",
+    "surface": "Südpreussen",
+    "page": 1,
+    "page_id": "0036_a",
+    "scan": "APP_53_968_0_801_0036_a-L1_01.jpg",
+    "line": 12,
+    "doc_line": 3
+   },
+   {
+    "uid": "iharep162nr295-3",
+    "surface": "Südpreussen",
+    "page": 1,
+    "page_id": "0008_a",
+    "scan": "I_HA_Rep_162_Nr_295_0008_a-L3_01.jpg",
+    "line": 187,
+    "doc_line": 2
+   },
+   {
+    "uid": "iharep162nr295-3",
+    "surface": "Südpreussen",
+    "page": 5,
+    "page_id": "0012_a",
+    "scan": "I_HA_Rep_162_Nr_295_0012_a-L3_05.jpg",
+    "line": 313,
+    "doc_line": 124
+   },
+   {
+    "uid": "oe1bu14526-22",
+    "surface": "Südpreussen",
+    "page": 3,
+    "page_id": "0140_a1",
+    "scan": "Oe_1_Bu_14526_0140_a1-L22_03.jpg",
+    "line": 7002,
+    "doc_line": 62
+   },
+   {
+    "uid": "oe1bu14526-22",
+    "surface": "Südpreussen",
+    "page": 14,
+    "page_id": "0145_a2",
+    "scan": "Oe_1_Bu_14526_0145_a2-L22_14.jpg",
+    "line": 7282,
+    "doc_line": 331
+   },
+   {
+    "uid": "oe1bu9454-177",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0330_b",
+    "scan": "Oe_1_Bu_9454_0330_b-L177_01.jpg",
+    "line": 12493,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-177",
+    "surface": "SüdPreußen",
+    "page": 2,
+    "page_id": "0331_a1",
+    "scan": "Oe_1_Bu_9454_0331_a1-L177_02.jpg",
+    "line": 12534,
+    "doc_line": 45
+   },
+   {
+    "uid": "oe1u199-1",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0004_a",
+    "scan": "Oe_1_U_199_0004_a-L1_02.jpg",
+    "line": 33,
+    "doc_line": 30
+   },
+   {
+    "uid": "oe1u199-1",
+    "surface": "Südpreußen",
+    "page": 8,
+    "page_id": "0007_a",
+    "scan": "Oe_1_U_199_0007_a-L1_08.jpg",
+    "line": 167,
+    "doc_line": 158
+   },
+   {
+    "uid": "app539680801-2",
+    "surface": "Südpreussen",
+    "page": 1,
+    "page_id": "0039_a",
+    "scan": "APP_53_968_0_801_0039_a-L2_01.jpg",
+    "line": 33,
+    "doc_line": 2
+   },
+   {
+    "uid": "oe1bu14526-8",
+    "surface": "SüdPreußen",
+    "page": 12,
+    "page_id": "0043_a1",
+    "scan": "Oe_1_Bu_14526_0043_a1-L8_12.jpg",
+    "line": 2194,
+    "doc_line": 402
+   },
+   {
+    "uid": "oe1bu14526-8",
+    "surface": "SüdPreußen",
+    "page": 16,
+    "page_id": "0045_a1",
+    "scan": "Oe_1_Bu_14526_0045_a1-L8_16.jpg",
+    "line": 2327,
+    "doc_line": 531
+   },
+   {
+    "uid": "app5371057-1",
+    "surface": "Südpreußen",
+    "page": 17,
+    "page_id": "0018_a",
+    "scan": "APP_53_71_0_57_0018_a-L1_17.jpg",
+    "line": 395,
+    "doc_line": 368
+   },
+   {
+    "uid": "oe1bu9454-179a",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0340_b",
+    "scan": "Oe_1_Bu_9454_0340_b-L179a_01.jpg",
+    "line": 12907,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-179a",
+    "surface": "Südpreußen",
+    "page": 3,
+    "page_id": "0342_a2",
+    "scan": "Oe_1_Bu_9454_0342_a2-L179a_03.jpg",
+    "line": 12974,
+    "doc_line": 71
+   },
+   {
+    "uid": "oe1bu14526-6",
+    "surface": "Südpreußen",
+    "page": 11,
+    "page_id": "0028_a2",
+    "scan": "Oe_1_Bu_14526_0028_a2-L6_11.jpg",
+    "line": 1404,
+    "doc_line": 279
+   },
+   {
+    "uid": "oe1bu9454-24",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0041_a2",
+    "scan": "Oe_1_Bu_9454_0041_a2-L24_02.jpg",
+    "line": 1605,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-26",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0045_a",
+    "scan": "Oe_1_Bu_9454_0045_a-L26_01.jpg",
+    "line": 1745,
+    "doc_line": 12
+   },
+   {
+    "uid": "oe1bu9454-26",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0046_a1",
+    "scan": "Oe_1_Bu_9454_0046_a1-L26_02.jpg",
+    "line": 1766,
+    "doc_line": 32
+   },
+   {
+    "uid": "oe1bu9454-26",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0046_a1",
+    "scan": "Oe_1_Bu_9454_0046_a1-L26_02.jpg",
+    "line": 1768,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-33",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0060_a1",
+    "scan": "Oe_1_Bu_9454_0060_a1-L33_02.jpg",
+    "line": 2338,
+    "doc_line": 44
+   },
+   {
+    "uid": "oe1bu9454-44",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0084_a1",
+    "scan": "Oe_1_Bu_9454_0084_a1-L44_02.jpg",
+    "line": 3382,
+    "doc_line": 41
+   },
+   {
+    "uid": "oe1bu9454-57",
+    "surface": "Südpreußen",
+    "page": 3,
+    "page_id": "0109_a2",
+    "scan": "Oe_1_Bu_9454_0109_a2-L57_03.jpg",
+    "line": 4336,
+    "doc_line": 63
+   },
+   {
+    "uid": "oe1bu9454-265b",
+    "surface": "Südpreußen",
+    "page": 1,
+    "page_id": "0484_a2",
+    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
+    "line": 18890,
+    "doc_line": 3
+   },
+   {
+    "uid": "iiihamdaiiinr12765-15",
+    "surface": "SüdPreußen",
+    "page": 2,
+    "page_id": "0027_a1",
+    "scan": "III_HA_MdA_III_Nr_12765_0027_a1-L15_02.jpg",
+    "line": 676,
+    "doc_line": 41
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Südpreußen",
+    "page": 2,
+    "page_id": "0003_a",
+    "scan": "III_HA_MdA_III_Nr_12366_0003_a-L1_02.jpg",
+    "line": 18,
+    "doc_line": 12
+   }
+  ]
+ },
+ {
   "entity": "kopojno",
   "display": "Kopojno (Kopoyno)",
   "count": 69,
@@ -43961,651 +44964,6 @@
     "scan": "APP_53_968_0_716_5161_a-L1_02.jpg",
     "line": 52,
     "doc_line": 38
-   }
-  ]
- },
- {
-  "entity": "suedpreussen",
-  "display": "Südpreußen",
-  "count": 66,
-  "documents": [
-   "app5371057-1",
-   "app539680801-1",
-   "app539680801-2",
-   "ihagrrep7cnr1414-3",
-   "ihagrrep7cnr3570-1",
-   "iharep162nr295-1",
-   "iharep162nr295-3",
-   "iiihamdaiiinr12366-1",
-   "iiihamdaiiinr12765-15",
-   "oe1bu14525-12",
-   "oe1bu14525-13",
-   "oe1bu14525-15",
-   "oe1bu14525-2",
-   "oe1bu14525-21",
-   "oe1bu14525-22",
-   "oe1bu14525-23",
-   "oe1bu14525-25",
-   "oe1bu14525-28",
-   "oe1bu14525-41",
-   "oe1bu14525-7",
-   "oe1bu14526-22",
-   "oe1bu14526-4",
-   "oe1bu14526-6",
-   "oe1bu14526-8",
-   "oe1bu9454-101",
-   "oe1bu9454-102",
-   "oe1bu9454-119",
-   "oe1bu9454-129",
-   "oe1bu9454-134",
-   "oe1bu9454-135",
-   "oe1bu9454-140",
-   "oe1bu9454-153",
-   "oe1bu9454-158",
-   "oe1bu9454-177",
-   "oe1bu9454-179a",
-   "oe1bu9454-24",
-   "oe1bu9454-26",
-   "oe1bu9454-265b",
-   "oe1bu9454-33",
-   "oe1bu9454-44",
-   "oe1bu9454-57",
-   "oe1u199-1"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu14525-13",
-    "surface": "SüdPreußen",
-    "page": 1,
-    "page_id": "0036_a2",
-    "scan": "Oe_1_Bu_14525_0036_a2-L13_01.jpg",
-    "line": 1400,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu14525-13",
-    "surface": "SüdPreußen",
-    "page": 2,
-    "page_id": "0037_a2",
-    "scan": "Oe_1_Bu_14525_0037_a2-L13_02.jpg",
-    "line": 1425,
-    "doc_line": 29
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0004_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0004_a2-L1_01.jpg",
-    "line": 71,
-    "doc_line": 26
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Südpreußen",
-    "page": 4,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 221,
-    "doc_line": 173
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Süd-Preußen",
-    "page": 5,
-    "page_id": "0009_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0009_a2-L1_05.jpg",
-    "line": 260,
-    "doc_line": 211
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Süd-Preußen",
-    "page": 6,
-    "page_id": "0010_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0010_a2-L1_06.jpg",
-    "line": 290,
-    "doc_line": 240
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Südpreußen",
-    "page": 21,
-    "page_id": "0025_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0025_a2-L1_21.jpg",
-    "line": 476,
-    "doc_line": 411
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Südpreußen",
-    "page": 22,
-    "page_id": "0026_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0026_a2-L1_22.jpg",
-    "line": 494,
-    "doc_line": 428
-   },
-   {
-    "uid": "ihagrrep7cnr1414-3",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "I_HA_Rep_7_C_Nr_1414_0005_a2-L3_01.jpg",
-    "line": 59,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-102",
-    "surface": "Südpreußen",
-    "page": 4,
-    "page_id": "0213_a",
-    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
-    "line": 8076,
-    "doc_line": 64
-   },
-   {
-    "uid": "oe1bu9454-102",
-    "surface": "Südpreußen",
-    "page": 4,
-    "page_id": "0213_a",
-    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
-    "line": 8077,
-    "doc_line": 65
-   },
-   {
-    "uid": "oe1bu14525-2",
-    "surface": "Sued Preußen",
-    "page": 1,
-    "page_id": "0006_a2",
-    "scan": "Oe_1_Bu_14525_0006_a2-L2_01.jpg",
-    "line": 188,
-    "doc_line": 1
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "SüdPreußen",
-    "page": 1,
-    "page_id": "0207_a",
-    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
-    "line": 7825,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "SüdPreussen",
-    "page": 1,
-    "page_id": "0207_a",
-    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
-    "line": 7830,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Süd Preussen",
-    "page": 4,
-    "page_id": "0209_a1",
-    "scan": "Oe_1_Bu_9454_0209_a1-L101_04.jpg",
-    "line": 7917,
-    "doc_line": 94
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "SüdPreussen",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7983,
-    "doc_line": 158
-   },
-   {
-    "uid": "oe1bu14525-41",
-    "surface": "Südpreussen",
-    "page": 2,
-    "page_id": "0150_a1",
-    "scan": "Oe_1_Bu_14525_0150_a1-L41_02.jpg",
-    "line": 3993,
-    "doc_line": 42
-   },
-   {
-    "uid": "oe1bu14525-15",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0061_b",
-    "scan": "Oe_1_Bu_14525_0061_b-L15_01.jpg",
-    "line": 1815,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu14525-15",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0062_a1",
-    "scan": "Oe_1_Bu_14525_0062_a1-L15_02.jpg",
-    "line": 1842,
-    "doc_line": 48
-   },
-   {
-    "uid": "oe1bu14525-7",
-    "surface": "Süd-Preußen",
-    "page": 7,
-    "page_id": "0021_a2",
-    "scan": "Oe_1_Bu_14525_0021_a2-L7_07.jpg",
-    "line": 827,
-    "doc_line": 162
-   },
-   {
-    "uid": "oe1bu14525-28",
-    "surface": "Südpreussen",
-    "page": 1,
-    "page_id": "0121_b",
-    "scan": "Oe_1_Bu_14525_0121_b-L28_01.jpg",
-    "line": 3453,
-    "doc_line": 16
-   },
-   {
-    "uid": "oe1bu14525-28",
-    "surface": "Südpreußen",
-    "page": 4,
-    "page_id": "0123_a1",
-    "scan": "Oe_1_Bu_14525_0123_a1-L28_04.jpg",
-    "line": 3497,
-    "doc_line": 57
-   },
-   {
-    "uid": "oe1bu14525-23",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0091_b",
-    "scan": "Oe_1_Bu_14525_0091_b-L23_01.jpg",
-    "line": 2954,
-    "doc_line": 12
-   },
-   {
-    "uid": "oe1bu14525-23",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0092_a2",
-    "scan": "Oe_1_Bu_14525_0092_a2-L23_02.jpg",
-    "line": 2967,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu14525-12",
-    "surface": "Süd-Preußen",
-    "page": 1,
-    "page_id": "0032_a2",
-    "scan": "Oe_1_Bu_14525_0032_a2-L12_01.jpg",
-    "line": 1279,
-    "doc_line": 14
-   },
-   {
-    "uid": "oe1bu14525-25",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0112_a2",
-    "scan": "Oe_1_Bu_14525_0112_a2-L25_01.jpg",
-    "line": 3242,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu14525-21",
-    "surface": "Süd Preußen",
-    "page": 1,
-    "page_id": "0081_b",
-    "scan": "Oe_1_Bu_14525_0081_b-L21_01.jpg",
-    "line": 2436,
-    "doc_line": 2
-   },
-   {
-    "uid": "oe1bu9454-119",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0240_a1",
-    "scan": "Oe_1_Bu_9454_0240_a1-L119_02.jpg",
-    "line": 9046,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-129",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0249_a1",
-    "scan": "Oe_1_Bu_9454_0249_a1-L129_02.jpg",
-    "line": 9349,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu9454-135",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0260_b",
-    "scan": "Oe_1_Bu_9454_0260_b-L135_01.jpg",
-    "line": 9764,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-135",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0261_a1",
-    "scan": "Oe_1_Bu_9454_0261_a1-L135_02.jpg",
-    "line": 9798,
-    "doc_line": 38
-   },
-   {
-    "uid": "oe1bu9454-134",
-    "surface": "Südpreußen",
-    "page": 3,
-    "page_id": "0257_a2",
-    "scan": "Oe_1_Bu_9454_0257_a2-L134_03.jpg",
-    "line": 9643,
-    "doc_line": 44
-   },
-   {
-    "uid": "oe1bu9454-140",
-    "surface": "Südpreußen",
-    "page": 7,
-    "page_id": "0277_a2",
-    "scan": "Oe_1_Bu_9454_0277_a2-L140_07.jpg",
-    "line": 10418,
-    "doc_line": 158
-   },
-   {
-    "uid": "oe1bu14525-22",
-    "surface": "SüdPreußen",
-    "page": 10,
-    "page_id": "0090_a1",
-    "scan": "Oe_1_Bu_14525_0090_a1-L22_10.jpg",
-    "line": 2929,
-    "doc_line": 273
-   },
-   {
-    "uid": "oe1bu9454-153",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0293_a2",
-    "scan": "Oe_1_Bu_9454_0293_a2-L153_01.jpg",
-    "line": 10996,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-153",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0293_a2",
-    "scan": "Oe_1_Bu_9454_0293_a2-L153_01.jpg",
-    "line": 10999,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu14526-4",
-    "surface": "Süd-Preußen",
-    "page": 1,
-    "page_id": "0015_b",
-    "scan": "Oe_1_Bu_14526_0015_b-L4_01.jpg",
-    "line": 614,
-    "doc_line": 11
-   },
-   {
-    "uid": "oe1bu14526-4",
-    "surface": "Südpreussen",
-    "page": 8,
-    "page_id": "0019_a",
-    "scan": "Oe_1_Bu_14526_0019_a-L4_08.jpg",
-    "line": 853,
-    "doc_line": 243
-   },
-   {
-    "uid": "oe1bu9454-158",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0300_a2",
-    "scan": "Oe_1_Bu_9454_0300_a2-L158_01.jpg",
-    "line": 11249,
-    "doc_line": 15
-   },
-   {
-    "uid": "iharep162nr295-1",
-    "surface": "Südpreussen",
-    "page": 2,
-    "page_id": "0003_a",
-    "scan": "I_HA_Rep_162_Nr_295_0003_a-L1_02.jpg",
-    "line": 49,
-    "doc_line": 32
-   },
-   {
-    "uid": "app539680801-1",
-    "surface": "Südpreussen",
-    "page": 1,
-    "page_id": "0036_a",
-    "scan": "APP_53_968_0_801_0036_a-L1_01.jpg",
-    "line": 12,
-    "doc_line": 3
-   },
-   {
-    "uid": "iharep162nr295-3",
-    "surface": "Südpreussen",
-    "page": 1,
-    "page_id": "0008_a",
-    "scan": "I_HA_Rep_162_Nr_295_0008_a-L3_01.jpg",
-    "line": 187,
-    "doc_line": 2
-   },
-   {
-    "uid": "iharep162nr295-3",
-    "surface": "Südpreussen",
-    "page": 5,
-    "page_id": "0012_a",
-    "scan": "I_HA_Rep_162_Nr_295_0012_a-L3_05.jpg",
-    "line": 313,
-    "doc_line": 124
-   },
-   {
-    "uid": "oe1bu14526-22",
-    "surface": "Südpreussen",
-    "page": 3,
-    "page_id": "0140_a1",
-    "scan": "Oe_1_Bu_14526_0140_a1-L22_03.jpg",
-    "line": 7002,
-    "doc_line": 62
-   },
-   {
-    "uid": "oe1bu14526-22",
-    "surface": "Südpreussen",
-    "page": 14,
-    "page_id": "0145_a2",
-    "scan": "Oe_1_Bu_14526_0145_a2-L22_14.jpg",
-    "line": 7282,
-    "doc_line": 331
-   },
-   {
-    "uid": "oe1bu9454-177",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0330_b",
-    "scan": "Oe_1_Bu_9454_0330_b-L177_01.jpg",
-    "line": 12493,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-177",
-    "surface": "SüdPreußen",
-    "page": 2,
-    "page_id": "0331_a1",
-    "scan": "Oe_1_Bu_9454_0331_a1-L177_02.jpg",
-    "line": 12534,
-    "doc_line": 45
-   },
-   {
-    "uid": "oe1u199-1",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0004_a",
-    "scan": "Oe_1_U_199_0004_a-L1_02.jpg",
-    "line": 33,
-    "doc_line": 30
-   },
-   {
-    "uid": "oe1u199-1",
-    "surface": "Südpreußen",
-    "page": 8,
-    "page_id": "0007_a",
-    "scan": "Oe_1_U_199_0007_a-L1_08.jpg",
-    "line": 167,
-    "doc_line": 158
-   },
-   {
-    "uid": "app539680801-2",
-    "surface": "Südpreussen",
-    "page": 1,
-    "page_id": "0039_a",
-    "scan": "APP_53_968_0_801_0039_a-L2_01.jpg",
-    "line": 33,
-    "doc_line": 2
-   },
-   {
-    "uid": "oe1bu14526-8",
-    "surface": "SüdPreußen",
-    "page": 12,
-    "page_id": "0043_a1",
-    "scan": "Oe_1_Bu_14526_0043_a1-L8_12.jpg",
-    "line": 2194,
-    "doc_line": 402
-   },
-   {
-    "uid": "oe1bu14526-8",
-    "surface": "SüdPreußen",
-    "page": 16,
-    "page_id": "0045_a1",
-    "scan": "Oe_1_Bu_14526_0045_a1-L8_16.jpg",
-    "line": 2327,
-    "doc_line": 531
-   },
-   {
-    "uid": "app5371057-1",
-    "surface": "Südpreußen",
-    "page": 17,
-    "page_id": "0018_a",
-    "scan": "APP_53_71_0_57_0018_a-L1_17.jpg",
-    "line": 395,
-    "doc_line": 368
-   },
-   {
-    "uid": "oe1bu9454-179a",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0340_b",
-    "scan": "Oe_1_Bu_9454_0340_b-L179a_01.jpg",
-    "line": 12907,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-179a",
-    "surface": "Südpreußen",
-    "page": 3,
-    "page_id": "0342_a2",
-    "scan": "Oe_1_Bu_9454_0342_a2-L179a_03.jpg",
-    "line": 12974,
-    "doc_line": 71
-   },
-   {
-    "uid": "oe1bu14526-6",
-    "surface": "Südpreußen",
-    "page": 11,
-    "page_id": "0028_a2",
-    "scan": "Oe_1_Bu_14526_0028_a2-L6_11.jpg",
-    "line": 1404,
-    "doc_line": 279
-   },
-   {
-    "uid": "oe1bu9454-24",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0041_a2",
-    "scan": "Oe_1_Bu_9454_0041_a2-L24_02.jpg",
-    "line": 1605,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu9454-26",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0045_a",
-    "scan": "Oe_1_Bu_9454_0045_a-L26_01.jpg",
-    "line": 1745,
-    "doc_line": 12
-   },
-   {
-    "uid": "oe1bu9454-26",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0046_a1",
-    "scan": "Oe_1_Bu_9454_0046_a1-L26_02.jpg",
-    "line": 1766,
-    "doc_line": 32
-   },
-   {
-    "uid": "oe1bu9454-26",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0046_a1",
-    "scan": "Oe_1_Bu_9454_0046_a1-L26_02.jpg",
-    "line": 1768,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu9454-33",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0060_a1",
-    "scan": "Oe_1_Bu_9454_0060_a1-L33_02.jpg",
-    "line": 2338,
-    "doc_line": 44
-   },
-   {
-    "uid": "oe1bu9454-44",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0084_a1",
-    "scan": "Oe_1_Bu_9454_0084_a1-L44_02.jpg",
-    "line": 3382,
-    "doc_line": 41
-   },
-   {
-    "uid": "oe1bu9454-57",
-    "surface": "Südpreußen",
-    "page": 3,
-    "page_id": "0109_a2",
-    "scan": "Oe_1_Bu_9454_0109_a2-L57_03.jpg",
-    "line": 4336,
-    "doc_line": 63
-   },
-   {
-    "uid": "oe1bu9454-265b",
-    "surface": "Südpreußen",
-    "page": 1,
-    "page_id": "0484_a2",
-    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
-    "line": 18890,
-    "doc_line": 3
-   },
-   {
-    "uid": "iiihamdaiiinr12765-15",
-    "surface": "SüdPreußen",
-    "page": 2,
-    "page_id": "0027_a1",
-    "scan": "III_HA_MdA_III_Nr_12765_0027_a1-L15_02.jpg",
-    "line": 676,
-    "doc_line": 41
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Südpreußen",
-    "page": 2,
-    "page_id": "0003_a",
-    "scan": "III_HA_MdA_III_Nr_12366_0003_a-L1_02.jpg",
-    "line": 18,
-    "doc_line": 12
    }
   ]
  },
@@ -48724,6 +49082,443 @@
   ]
  },
  {
+  "entity": "dresden",
+  "display": "Dresden",
+  "count": 44,
+  "documents": [
+   "agad1174016-2",
+   "agad11740273-1",
+   "agad11740273-2",
+   "agad11740273-3",
+   "agad11740273-4",
+   "ihagrrep7cnr1413-12",
+   "ihagrrep7cnr1413-13",
+   "ihagrrep7cnr1413-14",
+   "ihagrrep7cnr1413-15",
+   "ihagrrep7cnr1413-5",
+   "ihagrrep7cnr1413-6",
+   "ihagrrep7cnr1413-9",
+   "ihagrrep7cnr3132-5",
+   "ihagrrep7cnr3132-7",
+   "ihagrrep7cnr3709-10",
+   "iiihamdaiiinr12366-5",
+   "iiihamdaiiinr12765-15",
+   "oe1bu9454-178",
+   "oe1bu9454-2",
+   "oe1bu9454-217",
+   "oe1bu9454-227",
+   "oe1bu9454-237",
+   "oe1bu9454-238",
+   "oe1bu9454-242",
+   "oe1bu9454-266",
+   "oe1bu9454-270",
+   "oe1bu9454-271",
+   "oe1bu9454-274",
+   "oe1bu9454-3",
+   "oe1bu9454-303",
+   "oe1bu9454-36",
+   "oe1bu9454-97"
+  ],
+  "mentions": [
+   {
+    "uid": "ihagrrep7cnr1413-5",
+    "surface": "Dreßden",
+    "page": 4,
+    "page_id": "0008_a1",
+    "scan": "",
+    "line": 269,
+    "doc_line": 80
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "",
+    "line": 285,
+    "doc_line": 10
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "",
+    "line": 311,
+    "doc_line": 36
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Dresden",
+    "page": 3,
+    "page_id": "0016_a2",
+    "scan": "",
+    "line": 491,
+    "doc_line": 46
+   },
+   {
+    "uid": "ihagrrep7cnr1413-13",
+    "surface": "Dresde",
+    "page": 2,
+    "page_id": "0028_a1",
+    "scan": "",
+    "line": 874,
+    "doc_line": 17
+   },
+   {
+    "uid": "ihagrrep7cnr1413-13",
+    "surface": "Dresde",
+    "page": 3,
+    "page_id": "0028_a2",
+    "scan": "",
+    "line": 910,
+    "doc_line": 52
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0023_a1",
+    "scan": "",
+    "line": 712,
+    "doc_line": 39
+   },
+   {
+    "uid": "ihagrrep7cnr1413-14",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0030_a1",
+    "scan": "",
+    "line": 949,
+    "doc_line": 32
+   },
+   {
+    "uid": "ihagrrep7cnr1413-15",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0030_a2",
+    "scan": "",
+    "line": 960,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-97",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0201_a",
+    "scan": "Oe_1_Bu_9454_0201_a-L97_01.jpg",
+    "line": 7615,
+    "doc_line": 8
+   },
+   {
+    "uid": "ihagrrep7cnr3709-10",
+    "surface": "Dresde",
+    "page": 2,
+    "page_id": "0021_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0021_a1-L10_02.jpg",
+    "line": 576,
+    "doc_line": 40
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
+    "line": 157,
+    "doc_line": 6
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
+    "line": 174,
+    "doc_line": 23
+   },
+   {
+    "uid": "ihagrrep7cnr3132-7",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0013_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0013_a1-L7_02.jpg",
+    "line": 316,
+    "doc_line": 40
+   },
+   {
+    "uid": "oe1bu9454-178",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0336_a1",
+    "scan": "Oe_1_Bu_9454_0336_a1-L178_02.jpg",
+    "line": 12678,
+    "doc_line": 23
+   },
+   {
+    "uid": "agad11740273-2",
+    "surface": "Dreznie",
+    "page": 1,
+    "page_id": "0006_a2",
+    "scan": "AGAD_1_174_0_2_73_0006_a2-L2_01.jpg",
+    "line": 9,
+    "doc_line": 2
+   },
+   {
+    "uid": "agad1174016-2",
+    "surface": "Dreznie",
+    "page": 1,
+    "page_id": "0180_a2",
+    "scan": "AGAD_1_174_0_1_6_0180_a2-L2_01.jpg",
+    "line": 14,
+    "doc_line": 2
+   },
+   {
+    "uid": "agad1174016-2",
+    "surface": "Dreznie",
+    "page": 1,
+    "page_id": "0180_a2",
+    "scan": "AGAD_1_174_0_1_6_0180_a2-L2_01.jpg",
+    "line": 18,
+    "doc_line": 6
+   },
+   {
+    "uid": "agad11740273-1",
+    "surface": "Dreznie",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "AGAD_1_174_0_2_73_0005_a2-L1_01.jpg",
+    "line": 4,
+    "doc_line": 2
+   },
+   {
+    "uid": "agad11740273-3",
+    "surface": "Dresde",
+    "page": 1,
+    "page_id": "0007_a2",
+    "scan": "AGAD_1_174_0_2_73_0007_a2-L3_01.jpg",
+    "line": 21,
+    "doc_line": 8
+   },
+   {
+    "uid": "agad11740273-3",
+    "surface": "Dreznie",
+    "page": 1,
+    "page_id": "0007_a2",
+    "scan": "AGAD_1_174_0_2_73_0007_a2-L3_01.jpg",
+    "line": 22,
+    "doc_line": 9
+   },
+   {
+    "uid": "agad11740273-3",
+    "surface": "Dreznie",
+    "page": 2,
+    "page_id": "0008_a1",
+    "scan": "AGAD_1_174_0_2_73_0008_a1-L3_02.jpg",
+    "line": 25,
+    "doc_line": 11
+   },
+   {
+    "uid": "agad11740273-4",
+    "surface": "Drezno",
+    "page": 1,
+    "page_id": "0047_a2",
+    "scan": "AGAD_1_174_0_2_73_0047_a2-L4_01.jpg",
+    "line": 32,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-36",
+    "surface": "Dresden",
+    "page": 8,
+    "page_id": "0069_a",
+    "scan": "Oe_1_Bu_9454_0069_a-L36_08.jpg",
+    "line": 2791,
+    "doc_line": 250
+   },
+   {
+    "uid": "oe1bu9454-217",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0407_b",
+    "scan": "Oe_1_Bu_9454_0407_b-L217_01.jpg",
+    "line": 15693,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-227",
+    "surface": "Dresden",
+    "page": 4,
+    "page_id": "0429_a",
+    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
+    "line": 16658,
+    "doc_line": 72
+   },
+   {
+    "uid": "oe1bu9454-237",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0444_a2",
+    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
+    "line": 17293,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-237",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0444_a2",
+    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
+    "line": 17295,
+    "doc_line": 12
+   },
+   {
+    "uid": "oe1bu9454-237",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0444_a2",
+    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
+    "line": 17296,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-237",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0444_a2",
+    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
+    "line": 17297,
+    "doc_line": 14
+   },
+   {
+    "uid": "oe1bu9454-237",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0445_a1",
+    "scan": "Oe_1_Bu_9454_0445_a1-L237_02.jpg",
+    "line": 17308,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-238",
+    "surface": "Dresden",
+    "page": 3,
+    "page_id": "0446_a2",
+    "scan": "Oe_1_Bu_9454_0446_a2-L238_03.jpg",
+    "line": 17388,
+    "doc_line": 69
+   },
+   {
+    "uid": "oe1bu9454-242",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0451_a1",
+    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
+    "line": 17593,
+    "doc_line": 47
+   },
+   {
+    "uid": "oe1bu9454-266",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0485_b",
+    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
+    "line": 18943,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-266",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0485_b",
+    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
+    "line": 18944,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-266",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0485_b",
+    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
+    "line": 18947,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu9454-3",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0004_b",
+    "scan": "Oe_1_Bu_9454_0004_b-L3_01.jpg",
+    "line": 244,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-270",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0491_b",
+    "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
+    "line": 19210,
+    "doc_line": 19
+   },
+   {
+    "uid": "oe1bu9454-2",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0002_b",
+    "scan": "Oe_1_Bu_9454_0002_b-L2_01.jpg",
+    "line": 133,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-271",
+    "surface": "Dresden",
+    "page": 1,
+    "page_id": "0493_b",
+    "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
+    "line": 19267,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-274",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0500_a1",
+    "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
+    "line": 19543,
+    "doc_line": 32
+   },
+   {
+    "uid": "iiihamdaiiinr12765-15",
+    "surface": "Dresden",
+    "page": 2,
+    "page_id": "0027_a1",
+    "scan": "III_HA_MdA_III_Nr_12765_0027_a1-L15_02.jpg",
+    "line": 679,
+    "doc_line": 44
+   },
+   {
+    "uid": "iiihamdaiiinr12366-5",
+    "surface": "Dreznie",
+    "page": 7,
+    "page_id": "0020_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0020_a2-L5_07.jpg",
+    "line": 176,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-303",
+    "surface": "Dresden",
+    "page": 6,
+    "page_id": "0545_a1",
+    "scan": "Oe_1_Bu_9454_0545_a1-L303_06.jpg",
+    "line": 21624,
+    "doc_line": 101
+   }
+  ]
+ },
+ {
   "entity": "blizanow",
   "display": "Blizanów",
   "count": 42,
@@ -50664,355 +51459,6 @@
   ]
  },
  {
-  "entity": "dresden",
-  "display": "Dresden",
-  "count": 35,
-  "documents": [
-   "agad1174016-2",
-   "agad11740273-1",
-   "agad11740273-2",
-   "agad11740273-3",
-   "agad11740273-4",
-   "ihagrrep7cnr3132-5",
-   "ihagrrep7cnr3132-7",
-   "ihagrrep7cnr3709-10",
-   "iiihamdaiiinr12366-5",
-   "iiihamdaiiinr12765-15",
-   "oe1bu9454-178",
-   "oe1bu9454-2",
-   "oe1bu9454-217",
-   "oe1bu9454-227",
-   "oe1bu9454-237",
-   "oe1bu9454-238",
-   "oe1bu9454-242",
-   "oe1bu9454-266",
-   "oe1bu9454-270",
-   "oe1bu9454-271",
-   "oe1bu9454-274",
-   "oe1bu9454-3",
-   "oe1bu9454-303",
-   "oe1bu9454-36",
-   "oe1bu9454-97"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-97",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0201_a",
-    "scan": "Oe_1_Bu_9454_0201_a-L97_01.jpg",
-    "line": 7615,
-    "doc_line": 8
-   },
-   {
-    "uid": "ihagrrep7cnr3709-10",
-    "surface": "Dresde",
-    "page": 2,
-    "page_id": "0021_a1",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0021_a1-L10_02.jpg",
-    "line": 576,
-    "doc_line": 40
-   },
-   {
-    "uid": "ihagrrep7cnr3132-5",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
-    "line": 157,
-    "doc_line": 6
-   },
-   {
-    "uid": "ihagrrep7cnr3132-5",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
-    "line": 174,
-    "doc_line": 23
-   },
-   {
-    "uid": "ihagrrep7cnr3132-7",
-    "surface": "Dresden",
-    "page": 2,
-    "page_id": "0013_a1",
-    "scan": "I_HA_Rep_7_C_Nr_3132_0013_a1-L7_02.jpg",
-    "line": 316,
-    "doc_line": 40
-   },
-   {
-    "uid": "oe1bu9454-178",
-    "surface": "Dresden",
-    "page": 2,
-    "page_id": "0336_a1",
-    "scan": "Oe_1_Bu_9454_0336_a1-L178_02.jpg",
-    "line": 12678,
-    "doc_line": 23
-   },
-   {
-    "uid": "agad11740273-2",
-    "surface": "Dreznie",
-    "page": 1,
-    "page_id": "0006_a2",
-    "scan": "AGAD_1_174_0_2_73_0006_a2-L2_01.jpg",
-    "line": 9,
-    "doc_line": 2
-   },
-   {
-    "uid": "agad1174016-2",
-    "surface": "Dreznie",
-    "page": 1,
-    "page_id": "0180_a2",
-    "scan": "AGAD_1_174_0_1_6_0180_a2-L2_01.jpg",
-    "line": 14,
-    "doc_line": 2
-   },
-   {
-    "uid": "agad1174016-2",
-    "surface": "Dreznie",
-    "page": 1,
-    "page_id": "0180_a2",
-    "scan": "AGAD_1_174_0_1_6_0180_a2-L2_01.jpg",
-    "line": 18,
-    "doc_line": 6
-   },
-   {
-    "uid": "agad11740273-1",
-    "surface": "Dreznie",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "AGAD_1_174_0_2_73_0005_a2-L1_01.jpg",
-    "line": 4,
-    "doc_line": 2
-   },
-   {
-    "uid": "agad11740273-3",
-    "surface": "Dresde",
-    "page": 1,
-    "page_id": "0007_a2",
-    "scan": "AGAD_1_174_0_2_73_0007_a2-L3_01.jpg",
-    "line": 21,
-    "doc_line": 8
-   },
-   {
-    "uid": "agad11740273-3",
-    "surface": "Dreznie",
-    "page": 1,
-    "page_id": "0007_a2",
-    "scan": "AGAD_1_174_0_2_73_0007_a2-L3_01.jpg",
-    "line": 22,
-    "doc_line": 9
-   },
-   {
-    "uid": "agad11740273-3",
-    "surface": "Dreznie",
-    "page": 2,
-    "page_id": "0008_a1",
-    "scan": "AGAD_1_174_0_2_73_0008_a1-L3_02.jpg",
-    "line": 25,
-    "doc_line": 11
-   },
-   {
-    "uid": "agad11740273-4",
-    "surface": "Drezno",
-    "page": 1,
-    "page_id": "0047_a2",
-    "scan": "AGAD_1_174_0_2_73_0047_a2-L4_01.jpg",
-    "line": 32,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-36",
-    "surface": "Dresden",
-    "page": 8,
-    "page_id": "0069_a",
-    "scan": "Oe_1_Bu_9454_0069_a-L36_08.jpg",
-    "line": 2791,
-    "doc_line": 250
-   },
-   {
-    "uid": "oe1bu9454-217",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0407_b",
-    "scan": "Oe_1_Bu_9454_0407_b-L217_01.jpg",
-    "line": 15693,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-227",
-    "surface": "Dresden",
-    "page": 4,
-    "page_id": "0429_a",
-    "scan": "Oe_1_Bu_9454_0429_a-L227_04.jpg",
-    "line": 16658,
-    "doc_line": 72
-   },
-   {
-    "uid": "oe1bu9454-237",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0444_a2",
-    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
-    "line": 17293,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-237",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0444_a2",
-    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
-    "line": 17295,
-    "doc_line": 12
-   },
-   {
-    "uid": "oe1bu9454-237",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0444_a2",
-    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
-    "line": 17296,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-237",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0444_a2",
-    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
-    "line": 17297,
-    "doc_line": 14
-   },
-   {
-    "uid": "oe1bu9454-237",
-    "surface": "Dresden",
-    "page": 2,
-    "page_id": "0445_a1",
-    "scan": "Oe_1_Bu_9454_0445_a1-L237_02.jpg",
-    "line": 17308,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-238",
-    "surface": "Dresden",
-    "page": 3,
-    "page_id": "0446_a2",
-    "scan": "Oe_1_Bu_9454_0446_a2-L238_03.jpg",
-    "line": 17388,
-    "doc_line": 69
-   },
-   {
-    "uid": "oe1bu9454-242",
-    "surface": "Dresden",
-    "page": 2,
-    "page_id": "0451_a1",
-    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
-    "line": 17593,
-    "doc_line": 47
-   },
-   {
-    "uid": "oe1bu9454-266",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0485_b",
-    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-    "line": 18943,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-266",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0485_b",
-    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-    "line": 18944,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-266",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0485_b",
-    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-    "line": 18947,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu9454-3",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0004_b",
-    "scan": "Oe_1_Bu_9454_0004_b-L3_01.jpg",
-    "line": 244,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-270",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0491_b",
-    "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
-    "line": 19210,
-    "doc_line": 19
-   },
-   {
-    "uid": "oe1bu9454-2",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0002_b",
-    "scan": "Oe_1_Bu_9454_0002_b-L2_01.jpg",
-    "line": 133,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-271",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0493_b",
-    "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
-    "line": 19267,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-274",
-    "surface": "Dresden",
-    "page": 2,
-    "page_id": "0500_a1",
-    "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
-    "line": 19543,
-    "doc_line": 32
-   },
-   {
-    "uid": "iiihamdaiiinr12765-15",
-    "surface": "Dresden",
-    "page": 2,
-    "page_id": "0027_a1",
-    "scan": "III_HA_MdA_III_Nr_12765_0027_a1-L15_02.jpg",
-    "line": 679,
-    "doc_line": 44
-   },
-   {
-    "uid": "iiihamdaiiinr12366-5",
-    "surface": "Dreznie",
-    "page": 7,
-    "page_id": "0020_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0020_a2-L5_07.jpg",
-    "line": 176,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-303",
-    "surface": "Dresden",
-    "page": 6,
-    "page_id": "0545_a1",
-    "scan": "Oe_1_Bu_9454_0545_a1-L303_06.jpg",
-    "line": 21624,
-    "doc_line": 101
-   }
-  ]
- },
- {
   "entity": "swiatniki",
   "display": "Świątniki",
   "count": 33,
@@ -51346,7 +51792,7 @@
  {
   "entity": "nowawies-trabczyn",
   "display": "Nowawies",
-  "count": 32,
+  "count": 33,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -51363,6 +51809,7 @@
    "app536017-1",
    "app536017-2",
    "app539680801-2",
+   "ihagrrep7cnr1413-4",
    "ihagrrep7cnr3570-1",
    "iiihamdaiiinr12367-7",
    "iiihamdaiiinr12765-2",
@@ -51526,6 +51973,15 @@
     "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
     "line": 369,
     "doc_line": 318
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Nowawies",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 163,
+    "doc_line": 12
    },
    {
     "uid": "agad1169011745-1",
@@ -52606,6 +53062,303 @@
   ]
  },
  {
+  "entity": "brzyce",
+  "display": "Brzyce",
+  "count": 30,
+  "documents": [
+   "ihagrrep7cnr1413-4",
+   "ihagrrep7cnr3570-1",
+   "ihagrrep7cnr3709-3",
+   "ihagrrep7cnr3709-4",
+   "ihagrrep7cnr3709-5",
+   "ihagrrep7cnr3709-8",
+   "iiihamdaiiinr12765-2",
+   "oe1bu14525-1",
+   "oe1bu14525-3",
+   "oe1bu14525-39",
+   "oe1bu14525-4",
+   "oe1bu9454-102",
+   "oe1bu9454-103",
+   "oe1bu9454-106",
+   "oe1bu9454-134",
+   "oe1bu9454-164",
+   "oe1bu9454-21",
+   "oe1bu9454-215"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14525-39",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0145_b",
+    "scan": "Oe_1_Bu_14525_0145_b-L39_01.jpg",
+    "line": 3809,
+    "doc_line": 7
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 2,
+    "page_id": "0005_a",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
+    "line": 129,
+    "doc_line": 83
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 227,
+    "doc_line": 179
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 333,
+    "doc_line": 282
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 372,
+    "doc_line": 321
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 165,
+    "doc_line": 14
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 169,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu14525-3",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "Oe_1_Bu_14525_0010_a2-L3_01.jpg",
+    "line": 300,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu14525-3",
+    "surface": "Brzyce",
+    "page": 3,
+    "page_id": "0011_a2",
+    "scan": "Oe_1_Bu_14525_0011_a2-L3_03.jpg",
+    "line": 355,
+    "doc_line": 80
+   },
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0212_a1",
+    "scan": "Oe_1_Bu_9454_0212_a1-L102_02.jpg",
+    "line": 8034,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0213_b",
+    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
+    "line": 8109,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0214_a1",
+    "scan": "Oe_1_Bu_9454_0214_a1-L103_02.jpg",
+    "line": 8115,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Brzyze",
+    "page": 3,
+    "page_id": "0214_a2",
+    "scan": "Oe_1_Bu_9454_0214_a2-L103_03.jpg",
+    "line": 8150,
+    "doc_line": 61
+   },
+   {
+    "uid": "oe1bu9454-106",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0220_a1",
+    "scan": "Oe_1_Bu_9454_0220_a1-L106_02.jpg",
+    "line": 8344,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu14525-1",
+    "surface": "Brzyce",
+    "page": 3,
+    "page_id": "0003_a2",
+    "scan": "Oe_1_Bu_14525_0003_a2-L1_03.jpg",
+    "line": 66,
+    "doc_line": 45
+   },
+   {
+    "uid": "ihagrrep7cnr3709-3",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0007_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
+    "line": 134,
+    "doc_line": 5
+   },
+   {
+    "uid": "ihagrrep7cnr3709-4",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
+    "line": 216,
+    "doc_line": 8
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+    "line": 248,
+    "doc_line": 13
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+    "line": 279,
+    "doc_line": 44
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Brzezier",
+    "page": 2,
+    "page_id": "0013_a",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
+    "line": 306,
+    "doc_line": 70
+   },
+   {
+    "uid": "ihagrrep7cnr3709-8",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0017_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
+    "line": 441,
+    "doc_line": 14
+   },
+   {
+    "uid": "oe1bu14525-4",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "Oe_1_Bu_14525_0012_a2-L4_01.jpg",
+    "line": 393,
+    "doc_line": 28
+   },
+   {
+    "uid": "oe1bu14525-4",
+    "surface": "Brzyce",
+    "page": 3,
+    "page_id": "0013_a2",
+    "scan": "Oe_1_Bu_14525_0013_a2-L4_03.jpg",
+    "line": 458,
+    "doc_line": 91
+   },
+   {
+    "uid": "oe1bu9454-134",
+    "surface": "Brzyze",
+    "page": 3,
+    "page_id": "0257_a2",
+    "scan": "Oe_1_Bu_9454_0257_a2-L134_03.jpg",
+    "line": 9651,
+    "doc_line": 52
+   },
+   {
+    "uid": "oe1bu9454-164",
+    "surface": "Brzyze",
+    "page": 4,
+    "page_id": "0311_a",
+    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
+    "line": 11703,
+    "doc_line": 91
+   },
+   {
+    "uid": "oe1bu9454-164",
+    "surface": "Brzyze",
+    "page": 4,
+    "page_id": "0311_a",
+    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
+    "line": 11705,
+    "doc_line": 93
+   },
+   {
+    "uid": "oe1bu9454-21",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0034_b",
+    "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
+    "line": 1303,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-215",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0402_a1",
+    "scan": "Oe_1_Bu_9454_0402_a1-L215_02.jpg",
+    "line": 15388,
+    "doc_line": 74
+   },
+   {
+    "uid": "iiihamdaiiinr12765-2",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
+    "line": 70,
+    "doc_line": 6
+   },
+   {
+    "uid": "iiihamdaiiinr12765-2",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
+    "line": 73,
+    "doc_line": 9
+   }
+  ]
+ },
+ {
   "entity": "lowyn",
   "display": "Łowyń (Lowin)",
   "count": 29,
@@ -53169,284 +53922,6 @@
     "scan": "Oe_1_Bu_9454_0119_a1-L63_02.jpg",
     "line": 4802,
     "doc_line": 23
-   }
-  ]
- },
- {
-  "entity": "brzyce",
-  "display": "Brzyce",
-  "count": 28,
-  "documents": [
-   "ihagrrep7cnr3570-1",
-   "ihagrrep7cnr3709-3",
-   "ihagrrep7cnr3709-4",
-   "ihagrrep7cnr3709-5",
-   "ihagrrep7cnr3709-8",
-   "iiihamdaiiinr12765-2",
-   "oe1bu14525-1",
-   "oe1bu14525-3",
-   "oe1bu14525-39",
-   "oe1bu14525-4",
-   "oe1bu9454-102",
-   "oe1bu9454-103",
-   "oe1bu9454-106",
-   "oe1bu9454-134",
-   "oe1bu9454-164",
-   "oe1bu9454-21",
-   "oe1bu9454-215"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu14525-39",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0145_b",
-    "scan": "Oe_1_Bu_14525_0145_b-L39_01.jpg",
-    "line": 3809,
-    "doc_line": 7
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 2,
-    "page_id": "0005_a",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 129,
-    "doc_line": 83
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 4,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 227,
-    "doc_line": 179
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 333,
-    "doc_line": 282
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 372,
-    "doc_line": 321
-   },
-   {
-    "uid": "oe1bu14525-3",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0010_a2",
-    "scan": "Oe_1_Bu_14525_0010_a2-L3_01.jpg",
-    "line": 300,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu14525-3",
-    "surface": "Brzyce",
-    "page": 3,
-    "page_id": "0011_a2",
-    "scan": "Oe_1_Bu_14525_0011_a2-L3_03.jpg",
-    "line": 355,
-    "doc_line": 80
-   },
-   {
-    "uid": "oe1bu9454-102",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0212_a1",
-    "scan": "Oe_1_Bu_9454_0212_a1-L102_02.jpg",
-    "line": 8034,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0213_b",
-    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
-    "line": 8109,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0214_a1",
-    "scan": "Oe_1_Bu_9454_0214_a1-L103_02.jpg",
-    "line": 8115,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Brzyze",
-    "page": 3,
-    "page_id": "0214_a2",
-    "scan": "Oe_1_Bu_9454_0214_a2-L103_03.jpg",
-    "line": 8150,
-    "doc_line": 61
-   },
-   {
-    "uid": "oe1bu9454-106",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0220_a1",
-    "scan": "Oe_1_Bu_9454_0220_a1-L106_02.jpg",
-    "line": 8344,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu14525-1",
-    "surface": "Brzyce",
-    "page": 3,
-    "page_id": "0003_a2",
-    "scan": "Oe_1_Bu_14525_0003_a2-L1_03.jpg",
-    "line": 66,
-    "doc_line": 45
-   },
-   {
-    "uid": "ihagrrep7cnr3709-3",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0007_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
-    "line": 134,
-    "doc_line": 5
-   },
-   {
-    "uid": "ihagrrep7cnr3709-4",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
-    "line": 216,
-    "doc_line": 8
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
-    "line": 248,
-    "doc_line": 13
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
-    "line": 279,
-    "doc_line": 44
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Brzezier",
-    "page": 2,
-    "page_id": "0013_a",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
-    "line": 306,
-    "doc_line": 70
-   },
-   {
-    "uid": "ihagrrep7cnr3709-8",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0017_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-    "line": 441,
-    "doc_line": 14
-   },
-   {
-    "uid": "oe1bu14525-4",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "Oe_1_Bu_14525_0012_a2-L4_01.jpg",
-    "line": 393,
-    "doc_line": 28
-   },
-   {
-    "uid": "oe1bu14525-4",
-    "surface": "Brzyce",
-    "page": 3,
-    "page_id": "0013_a2",
-    "scan": "Oe_1_Bu_14525_0013_a2-L4_03.jpg",
-    "line": 458,
-    "doc_line": 91
-   },
-   {
-    "uid": "oe1bu9454-134",
-    "surface": "Brzyze",
-    "page": 3,
-    "page_id": "0257_a2",
-    "scan": "Oe_1_Bu_9454_0257_a2-L134_03.jpg",
-    "line": 9651,
-    "doc_line": 52
-   },
-   {
-    "uid": "oe1bu9454-164",
-    "surface": "Brzyze",
-    "page": 4,
-    "page_id": "0311_a",
-    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
-    "line": 11703,
-    "doc_line": 91
-   },
-   {
-    "uid": "oe1bu9454-164",
-    "surface": "Brzyze",
-    "page": 4,
-    "page_id": "0311_a",
-    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
-    "line": 11705,
-    "doc_line": 93
-   },
-   {
-    "uid": "oe1bu9454-21",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0034_b",
-    "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
-    "line": 1303,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-215",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0402_a1",
-    "scan": "Oe_1_Bu_9454_0402_a1-L215_02.jpg",
-    "line": 15388,
-    "doc_line": 74
-   },
-   {
-    "uid": "iiihamdaiiinr12765-2",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
-    "line": 70,
-    "doc_line": 6
-   },
-   {
-    "uid": "iiihamdaiiinr12765-2",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
-    "line": 73,
-    "doc_line": 9
    }
   ]
  },
@@ -56646,6 +57121,199 @@
   ]
  },
  {
+  "entity": "torun",
+  "display": "Toruń (Thorn)",
+  "count": 19,
+  "documents": [
+   "ihagrrep7cnr1413-1",
+   "ihagrrep7cnr1413-10",
+   "ihagrrep7cnr1413-11",
+   "ihagrrep7cnr1413-12",
+   "ihagrrep7cnr1413-5",
+   "ihagrrep7cnr1413-6",
+   "ihagrrep7cnr1413-8",
+   "ihagrrep7cnr1413-9",
+   "oe1bu14525-43",
+   "oe1bu14525-44",
+   "oe1bu9454-246",
+   "oe1bu9454-266",
+   "oe1bu9454-271"
+  ],
+  "mentions": [
+   {
+    "uid": "ihagrrep7cnr1413-1",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0002_a2",
+    "scan": "",
+    "line": 14,
+    "doc_line": 3
+   },
+   {
+    "uid": "ihagrrep7cnr1413-5",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0006_a2",
+    "scan": "",
+    "line": 199,
+    "doc_line": 13
+   },
+   {
+    "uid": "ihagrrep7cnr1413-5",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0006_a2",
+    "scan": "",
+    "line": 210,
+    "doc_line": 24
+   },
+   {
+    "uid": "ihagrrep7cnr1413-5",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0006_a2",
+    "scan": "",
+    "line": 219,
+    "doc_line": 33
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "",
+    "line": 278,
+    "doc_line": 3
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "",
+    "line": 317,
+    "doc_line": 42
+   },
+   {
+    "uid": "ihagrrep7cnr1413-6",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "",
+    "line": 324,
+    "doc_line": 49
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0015_a2",
+    "scan": "",
+    "line": 444,
+    "doc_line": 1
+   },
+   {
+    "uid": "ihagrrep7cnr1413-8",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0014_a2",
+    "scan": "",
+    "line": 405,
+    "doc_line": 7
+   },
+   {
+    "uid": "ihagrrep7cnr1413-10",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0019_a2",
+    "scan": "",
+    "line": 579,
+    "doc_line": 3
+   },
+   {
+    "uid": "ihagrrep7cnr1413-11",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0020_a2",
+    "scan": "",
+    "line": 619,
+    "doc_line": 16
+   },
+   {
+    "uid": "ihagrrep7cnr1413-11",
+    "surface": "Thorn",
+    "page": 2,
+    "page_id": "0021_a2",
+    "scan": "",
+    "line": 656,
+    "doc_line": 52
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0022_a2",
+    "scan": "",
+    "line": 687,
+    "doc_line": 15
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Thorn",
+    "page": 2,
+    "page_id": "0023_a1",
+    "scan": "",
+    "line": 705,
+    "doc_line": 32
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4128,
+    "doc_line": 19
+   },
+   {
+    "uid": "oe1bu14525-43",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0152_a2",
+    "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
+    "line": 4099,
+    "doc_line": 17
+   },
+   {
+    "uid": "oe1bu9454-246",
+    "surface": "Thoren",
+    "page": 1,
+    "page_id": "0456_b",
+    "scan": "Oe_1_Bu_9454_0456_b-L246_01.jpg",
+    "line": 17821,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-266",
+    "surface": "Thoren",
+    "page": 1,
+    "page_id": "0485_b",
+    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
+    "line": 18925,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-271",
+    "surface": "Thorenſchen",
+    "page": 1,
+    "page_id": "0493_b",
+    "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
+    "line": 19263,
+    "doc_line": 4
+   }
+  ]
+ },
+ {
   "entity": "stolun",
   "display": "Stołuń (Stalluhn)",
   "count": 19,
@@ -58992,6 +59660,121 @@
   ]
  },
  {
+  "entity": "laske",
+  "display": "Laske",
+  "count": 11,
+  "documents": [
+   "ihagrrep7cnr1413-4",
+   "ihagrrep7cnr3570-1",
+   "iiihamdaiiinr12765-2",
+   "oe1bu14525-1",
+   "oe1bu14525-3",
+   "oe1bu14525-39",
+   "oe1bu14525-4"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14525-39",
+    "surface": "Laske",
+    "page": 1,
+    "page_id": "0145_b",
+    "scan": "Oe_1_Bu_14525_0145_b-L39_01.jpg",
+    "line": 3808,
+    "doc_line": 6
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Laske",
+    "page": 2,
+    "page_id": "0005_a",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
+    "line": 125,
+    "doc_line": 79
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Laske",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 226,
+    "doc_line": 178
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Laske",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 331,
+    "doc_line": 280
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Laske",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 370,
+    "doc_line": 319
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Laske",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 164,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu14525-3",
+    "surface": "Laske",
+    "page": 3,
+    "page_id": "0011_a2",
+    "scan": "Oe_1_Bu_14525_0011_a2-L3_03.jpg",
+    "line": 353,
+    "doc_line": 78
+   },
+   {
+    "uid": "oe1bu14525-1",
+    "surface": "Laske",
+    "page": 3,
+    "page_id": "0003_a2",
+    "scan": "Oe_1_Bu_14525_0003_a2-L1_03.jpg",
+    "line": 64,
+    "doc_line": 43
+   },
+   {
+    "uid": "oe1bu14525-1",
+    "surface": "Laske",
+    "page": 7,
+    "page_id": "0005_a2",
+    "scan": "Oe_1_Bu_14525_0005_a2-L1_07.jpg",
+    "line": 160,
+    "doc_line": 135
+   },
+   {
+    "uid": "oe1bu14525-4",
+    "surface": "Laske",
+    "page": 3,
+    "page_id": "0013_a2",
+    "scan": "Oe_1_Bu_14525_0013_a2-L4_03.jpg",
+    "line": 456,
+    "doc_line": 89
+   },
+   {
+    "uid": "iiihamdaiiinr12765-2",
+    "surface": "Laske",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
+    "line": 69,
+    "doc_line": 5
+   }
+  ]
+ },
+ {
   "entity": "glogau",
   "display": "Głogów (Glogau)",
   "count": 11,
@@ -59328,111 +60111,6 @@
     "scan": "ADWl_85_0045_b-L2_27.jpg",
     "line": 267,
     "doc_line": 122
-   }
-  ]
- },
- {
-  "entity": "laske",
-  "display": "Laske",
-  "count": 10,
-  "documents": [
-   "ihagrrep7cnr3570-1",
-   "iiihamdaiiinr12765-2",
-   "oe1bu14525-1",
-   "oe1bu14525-3",
-   "oe1bu14525-39",
-   "oe1bu14525-4"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu14525-39",
-    "surface": "Laske",
-    "page": 1,
-    "page_id": "0145_b",
-    "scan": "Oe_1_Bu_14525_0145_b-L39_01.jpg",
-    "line": 3808,
-    "doc_line": 6
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Laske",
-    "page": 2,
-    "page_id": "0005_a",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 125,
-    "doc_line": 79
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Laske",
-    "page": 4,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 226,
-    "doc_line": 178
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Laske",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 331,
-    "doc_line": 280
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Laske",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 370,
-    "doc_line": 319
-   },
-   {
-    "uid": "oe1bu14525-3",
-    "surface": "Laske",
-    "page": 3,
-    "page_id": "0011_a2",
-    "scan": "Oe_1_Bu_14525_0011_a2-L3_03.jpg",
-    "line": 353,
-    "doc_line": 78
-   },
-   {
-    "uid": "oe1bu14525-1",
-    "surface": "Laske",
-    "page": 3,
-    "page_id": "0003_a2",
-    "scan": "Oe_1_Bu_14525_0003_a2-L1_03.jpg",
-    "line": 64,
-    "doc_line": 43
-   },
-   {
-    "uid": "oe1bu14525-1",
-    "surface": "Laske",
-    "page": 7,
-    "page_id": "0005_a2",
-    "scan": "Oe_1_Bu_14525_0005_a2-L1_07.jpg",
-    "line": 160,
-    "doc_line": 135
-   },
-   {
-    "uid": "oe1bu14525-4",
-    "surface": "Laske",
-    "page": 3,
-    "page_id": "0013_a2",
-    "scan": "Oe_1_Bu_14525_0013_a2-L4_03.jpg",
-    "line": 456,
-    "doc_line": 89
-   },
-   {
-    "uid": "iiihamdaiiinr12765-2",
-    "surface": "Laske",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
-    "line": 69,
-    "doc_line": 5
    }
   ]
  },
@@ -60147,6 +60825,92 @@
   ]
  },
  {
+  "entity": "brzesc",
+  "display": "Brześć",
+  "count": 8,
+  "documents": [
+   "ihagrrep7cnr1413-12",
+   "ihagrrep7cnr1413-9",
+   "kdw-6",
+   "oe1bu14525-28",
+   "oe1bu9454-56"
+  ],
+  "mentions": [
+   {
+    "uid": "kdw-6",
+    "surface": "Brześc",
+    "page": 1,
+    "page_id": "0006_a",
+    "scan": "",
+    "line": 52,
+    "doc_line": 13
+   },
+   {
+    "uid": "kdw-6",
+    "surface": "Brześc",
+    "page": 1,
+    "page_id": "0006_a",
+    "scan": "",
+    "line": 62,
+    "doc_line": 23
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Brzesc",
+    "page": 2,
+    "page_id": "0016_a1",
+    "scan": "",
+    "line": 475,
+    "doc_line": 31
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Brzesc",
+    "page": 6,
+    "page_id": "0018_a1",
+    "scan": "",
+    "line": 557,
+    "doc_line": 109
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Brzesc",
+    "page": 6,
+    "page_id": "0018_a1",
+    "scan": "",
+    "line": 559,
+    "doc_line": 111
+   },
+   {
+    "uid": "ihagrrep7cnr1413-12",
+    "surface": "Brzesc",
+    "page": 2,
+    "page_id": "0023_a1",
+    "scan": "",
+    "line": 710,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu14525-28",
+    "surface": "Brześć",
+    "page": 1,
+    "page_id": "0121_b",
+    "scan": "Oe_1_Bu_14525_0121_b-L28_01.jpg",
+    "line": 3443,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-56",
+    "surface": "Brześć",
+    "page": 1,
+    "page_id": "0106_b",
+    "scan": "Oe_1_Bu_9454_0106_b-L56_01.jpg",
+    "line": 4227,
+    "doc_line": 22
+   }
+  ]
+ },
+ {
   "entity": "prusinowo",
   "display": "Prusinowo",
   "count": 8,
@@ -60226,6 +60990,179 @@
     "scan": "AGAD_1_169_0_1_1745_0404_a2-L1_04.jpg",
     "line": 108,
     "doc_line": 103
+   }
+  ]
+ },
+ {
+  "entity": "smilowice",
+  "display": "Smiłowice",
+  "count": 8,
+  "documents": [
+   "ihagrrep7cnr1413-1",
+   "ihagrrep7cnr1413-10",
+   "ihagrrep7cnr1413-4",
+   "ihagrrep7cnr1413-8",
+   "ihagrrep7cnr1413-9",
+   "ihagrrep7cnr3132-5"
+  ],
+  "mentions": [
+   {
+    "uid": "ihagrrep7cnr1413-1",
+    "surface": "Smilowice",
+    "page": 1,
+    "page_id": "0002_a2",
+    "scan": "",
+    "line": 75,
+    "doc_line": 64
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Smilowice",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "",
+    "line": 159,
+    "doc_line": 8
+   },
+   {
+    "uid": "ihagrrep7cnr1413-9",
+    "surface": "Smilowice",
+    "page": 4,
+    "page_id": "0017_a1",
+    "scan": "",
+    "line": 516,
+    "doc_line": 70
+   },
+   {
+    "uid": "ihagrrep7cnr1413-8",
+    "surface": "Smilowice",
+    "page": 1,
+    "page_id": "0014_a2",
+    "scan": "",
+    "line": 430,
+    "doc_line": 32
+   },
+   {
+    "uid": "ihagrrep7cnr1413-10",
+    "surface": "Smilowicer",
+    "page": 1,
+    "page_id": "0019_a2",
+    "scan": "",
+    "line": 587,
+    "doc_line": 11
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Smilowicer",
+    "page": 1,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
+    "line": 166,
+    "doc_line": 15
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Smilowicer",
+    "page": 2,
+    "page_id": "0009_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+    "line": 201,
+    "doc_line": 49
+   },
+   {
+    "uid": "ihagrrep7cnr3132-5",
+    "surface": "Smilowice",
+    "page": 2,
+    "page_id": "0009_a1",
+    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
+    "line": 210,
+    "doc_line": 58
+   }
+  ]
+ },
+ {
+  "entity": "venedig",
+  "display": "Venice (Venedig)",
+  "count": 8,
+  "documents": [
+   "ihagrrep7cnr1413-13",
+   "ihagrrep7cnr1414-1",
+   "ihagrrep7cnr1414-2",
+   "ihagrrep7cnr1414-3",
+   "iiihamdaiiinr12366-1"
+  ],
+  "mentions": [
+   {
+    "uid": "ihagrrep7cnr1414-2",
+    "surface": "Venise",
+    "page": 2,
+    "page_id": "0004_a2",
+    "scan": "I_HA_Rep_7_C_Nr_1414_0004_a2-L2_02.jpg",
+    "line": 36,
+    "doc_line": 8
+   },
+   {
+    "uid": "ihagrrep7cnr1414-1",
+    "surface": "Venedig",
+    "page": 1,
+    "page_id": "0002_a",
+    "scan": "I_HA_Rep_7_C_Nr_1414_0002_a-L1_01.jpg",
+    "line": 13,
+    "doc_line": 11
+   },
+   {
+    "uid": "ihagrrep7cnr1414-1",
+    "surface": "Venedig",
+    "page": 1,
+    "page_id": "0002_a",
+    "scan": "I_HA_Rep_7_C_Nr_1414_0002_a-L1_01.jpg",
+    "line": 17,
+    "doc_line": 15
+   },
+   {
+    "uid": "ihagrrep7cnr1414-3",
+    "surface": "Venedig",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "I_HA_Rep_7_C_Nr_1414_0005_a2-L3_01.jpg",
+    "line": 54,
+    "doc_line": 4
+   },
+   {
+    "uid": "ihagrrep7cnr1413-13",
+    "surface": "Venise",
+    "page": 2,
+    "page_id": "0028_a1",
+    "scan": "",
+    "line": 894,
+    "doc_line": 37
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Venedig",
+    "page": 3,
+    "page_id": "0004_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0004_a1-L1_03.jpg",
+    "line": 25,
+    "doc_line": 18
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Venise",
+    "page": 3,
+    "page_id": "0004_a1",
+    "scan": "III_HA_MdA_III_Nr_12366_0004_a1-L1_03.jpg",
+    "line": 26,
+    "doc_line": 19
+   },
+   {
+    "uid": "iiihamdaiiinr12366-1",
+    "surface": "Venise",
+    "page": 4,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12366_0005_a2-L1_04.jpg",
+    "line": 28,
+    "doc_line": 20
    }
   ]
  },
@@ -60392,78 +61329,80 @@
   ]
  },
  {
-  "entity": "venedig",
-  "display": "Venice (Venedig)",
+  "entity": "lazy-trabczyn",
+  "display": "Łazy",
   "count": 7,
   "documents": [
-   "ihagrrep7cnr1414-1",
-   "ihagrrep7cnr1414-2",
-   "ihagrrep7cnr1414-3",
-   "iiihamdaiiinr12366-1"
+   "adwl85-1",
+   "app5321pyzdrygr115-1",
+   "app53640kalisztab21-1",
+   "ihagrrep7cnr1413-4",
+   "ihagrrep7cnr3570-1",
+   "iiihamdaiiinr12765-2"
   ],
   "mentions": [
    {
-    "uid": "ihagrrep7cnr1414-2",
-    "surface": "Venise",
+    "uid": "app53640kalisztab21-1",
+    "surface": "Łazy",
+    "page": 12,
+    "page_id": "0020_a",
+    "scan": "APP_53_64_0_Kalisz_Tab_21_0020_a-L1_12.jpg",
+    "line": 353,
+    "doc_line": 333
+   },
+   {
+    "uid": "adwl85-1",
+    "surface": "Łazy",
     "page": 2,
-    "page_id": "0004_a2",
-    "scan": "I_HA_Rep_7_C_Nr_1414_0004_a2-L2_02.jpg",
-    "line": 36,
-    "doc_line": 8
+    "page_id": "0024_a",
+    "scan": "ADWl_85_0024_a-L1_02.jpg",
+    "line": 9,
+    "doc_line": 6
    },
    {
-    "uid": "ihagrrep7cnr1414-1",
-    "surface": "Venedig",
-    "page": 1,
-    "page_id": "0002_a",
-    "scan": "I_HA_Rep_7_C_Nr_1414_0002_a-L1_01.jpg",
-    "line": 13,
-    "doc_line": 11
-   },
-   {
-    "uid": "ihagrrep7cnr1414-1",
-    "surface": "Venedig",
-    "page": 1,
-    "page_id": "0002_a",
-    "scan": "I_HA_Rep_7_C_Nr_1414_0002_a-L1_01.jpg",
-    "line": 17,
-    "doc_line": 15
-   },
-   {
-    "uid": "ihagrrep7cnr1414-3",
-    "surface": "Venedig",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "I_HA_Rep_7_C_Nr_1414_0005_a2-L3_01.jpg",
-    "line": 54,
-    "doc_line": 4
-   },
-   {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Venedig",
+    "uid": "adwl85-1",
+    "surface": "Łazy",
     "page": 3,
-    "page_id": "0004_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0004_a1-L1_03.jpg",
-    "line": 25,
+    "page_id": "0024_b",
+    "scan": "ADWl_85_0024_b-L1_03.jpg",
+    "line": 22,
     "doc_line": 18
    },
    {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Venise",
-    "page": 3,
-    "page_id": "0004_a1",
-    "scan": "III_HA_MdA_III_Nr_12366_0004_a1-L1_03.jpg",
-    "line": 26,
-    "doc_line": 19
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Lazy",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 369,
+    "doc_line": 318
    },
    {
-    "uid": "iiihamdaiiinr12366-1",
-    "surface": "Venise",
-    "page": 4,
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Lazy",
+    "page": 1,
     "page_id": "0005_a2",
-    "scan": "III_HA_MdA_III_Nr_12366_0005_a2-L1_04.jpg",
-    "line": 28,
-    "doc_line": 20
+    "scan": "",
+    "line": 163,
+    "doc_line": 12
+   },
+   {
+    "uid": "iiihamdaiiinr12765-2",
+    "surface": "Lazy",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
+    "line": 69,
+    "doc_line": 5
+   },
+   {
+    "uid": "app5321pyzdrygr115-1",
+    "surface": "Łazy",
+    "page": 1,
+    "page_id": "0543_a",
+    "scan": "APP_53_21_0_Pyzdry_Gr_115_0543_a-L1_01.jpg",
+    "line": 8,
+    "doc_line": 6
    }
   ]
  },
@@ -60900,74 +61839,6 @@
     "scan": "APP_53_20_0_Poznan_Gr_1181_0164_a-L1_07.jpg",
     "line": 59,
     "doc_line": 44
-   }
-  ]
- },
- {
-  "entity": "lazy-trabczyn",
-  "display": "Łazy",
-  "count": 6,
-  "documents": [
-   "adwl85-1",
-   "app5321pyzdrygr115-1",
-   "app53640kalisztab21-1",
-   "ihagrrep7cnr3570-1",
-   "iiihamdaiiinr12765-2"
-  ],
-  "mentions": [
-   {
-    "uid": "app53640kalisztab21-1",
-    "surface": "Łazy",
-    "page": 12,
-    "page_id": "0020_a",
-    "scan": "APP_53_64_0_Kalisz_Tab_21_0020_a-L1_12.jpg",
-    "line": 353,
-    "doc_line": 333
-   },
-   {
-    "uid": "adwl85-1",
-    "surface": "Łazy",
-    "page": 2,
-    "page_id": "0024_a",
-    "scan": "ADWl_85_0024_a-L1_02.jpg",
-    "line": 9,
-    "doc_line": 6
-   },
-   {
-    "uid": "adwl85-1",
-    "surface": "Łazy",
-    "page": 3,
-    "page_id": "0024_b",
-    "scan": "ADWl_85_0024_b-L1_03.jpg",
-    "line": 22,
-    "doc_line": 18
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Lazy",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 369,
-    "doc_line": 318
-   },
-   {
-    "uid": "iiihamdaiiinr12765-2",
-    "surface": "Lazy",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
-    "line": 69,
-    "doc_line": 5
-   },
-   {
-    "uid": "app5321pyzdrygr115-1",
-    "surface": "Łazy",
-    "page": 1,
-    "page_id": "0543_a",
-    "scan": "APP_53_21_0_Pyzdry_Gr_115_0543_a-L1_01.jpg",
-    "line": 8,
-    "doc_line": 6
    }
   ]
  },
@@ -61498,65 +62369,6 @@
     "scan": "Oe_1_Bu_9454_0449_a2-L241_01.jpg",
     "line": 17528,
     "doc_line": 16
-   }
-  ]
- },
- {
-  "entity": "torun",
-  "display": "Toruń (Thorn)",
-  "count": 5,
-  "documents": [
-   "oe1bu14525-43",
-   "oe1bu14525-44",
-   "oe1bu9454-246",
-   "oe1bu9454-266",
-   "oe1bu9454-271"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu14525-44",
-    "surface": "Thorn",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4128,
-    "doc_line": 19
-   },
-   {
-    "uid": "oe1bu14525-43",
-    "surface": "Thorn",
-    "page": 1,
-    "page_id": "0152_a2",
-    "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
-    "line": 4099,
-    "doc_line": 17
-   },
-   {
-    "uid": "oe1bu9454-246",
-    "surface": "Thoren",
-    "page": 1,
-    "page_id": "0456_b",
-    "scan": "Oe_1_Bu_9454_0456_b-L246_01.jpg",
-    "line": 17821,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-266",
-    "surface": "Thoren",
-    "page": 1,
-    "page_id": "0485_b",
-    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-    "line": 18925,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-271",
-    "surface": "Thorenſchen",
-    "page": 1,
-    "page_id": "0493_b",
-    "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
-    "line": 19263,
-    "doc_line": 4
    }
   ]
  },
@@ -62427,54 +63239,6 @@
   ]
  },
  {
-  "entity": "brzesc",
-  "display": "Brześć",
-  "count": 4,
-  "documents": [
-   "kdw-6",
-   "oe1bu14525-28",
-   "oe1bu9454-56"
-  ],
-  "mentions": [
-   {
-    "uid": "kdw-6",
-    "surface": "Brześc",
-    "page": 1,
-    "page_id": "0006_a",
-    "scan": "",
-    "line": 52,
-    "doc_line": 13
-   },
-   {
-    "uid": "kdw-6",
-    "surface": "Brześc",
-    "page": 1,
-    "page_id": "0006_a",
-    "scan": "",
-    "line": 62,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu14525-28",
-    "surface": "Brześć",
-    "page": 1,
-    "page_id": "0121_b",
-    "scan": "Oe_1_Bu_14525_0121_b-L28_01.jpg",
-    "line": 3443,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-56",
-    "surface": "Brześć",
-    "page": 1,
-    "page_id": "0106_b",
-    "scan": "Oe_1_Bu_9454_0106_b-L56_01.jpg",
-    "line": 4227,
-    "doc_line": 22
-   }
-  ]
- },
- {
   "entity": "brzezno",
   "display": "Brzezno",
   "count": 4,
@@ -63264,43 +64028,6 @@
     "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
     "line": 20517,
     "doc_line": 95
-   }
-  ]
- },
- {
-  "entity": "smilowice",
-  "display": "Smiłowice",
-  "count": 3,
-  "documents": [
-   "ihagrrep7cnr3132-5"
-  ],
-  "mentions": [
-   {
-    "uid": "ihagrrep7cnr3132-5",
-    "surface": "Smilowicer",
-    "page": 1,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3132_0008_a2-L5_01.jpg",
-    "line": 166,
-    "doc_line": 15
-   },
-   {
-    "uid": "ihagrrep7cnr3132-5",
-    "surface": "Smilowicer",
-    "page": 2,
-    "page_id": "0009_a1",
-    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
-    "line": 201,
-    "doc_line": 49
-   },
-   {
-    "uid": "ihagrrep7cnr3132-5",
-    "surface": "Smilowice",
-    "page": 2,
-    "page_id": "0009_a1",
-    "scan": "I_HA_Rep_7_C_Nr_3132_0009_a1-L5_02.jpg",
-    "line": 210,
-    "doc_line": 58
    }
   ]
  },

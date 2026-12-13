@@ -1,0 +1,148 @@
+{
+ "letter_id": "14",
+ "seq_archival": 14,
+ "parent_letter": "",
+ "unit": "ihagrrep7cnr1413",
+ "uid": "ihagrrep7cnr1413-14",
+ "pad": "ihagrrep7cnr1413-014",
+ "permalink": "/documents/ihagrrep7cnr1413/14/",
+ "doc_type": "letter",
+ "era": "hohenlohe",
+ "themes": [],
+ "date_iso": "1798-03-22",
+ "date_precision": "day",
+ "date_source": "dateline",
+ "date_display": "1798-03-22",
+ "date_inferred_from": "read from the document's own dateline",
+ "year": 1798,
+ "month": 3,
+ "day": 22,
+ "place": "Dresden",
+ "sender": "Michalina Prusimska",
+ "recipient": "Goldbeck",
+ "line_start": 915,
+ "line_end": 953,
+ "uncertainty_count": 2,
+ "has_damage": 1,
+ "rough_transcription": 0,
+ "language": "de",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "supplements",
+   "target": "13",
+   "note": "She writes to the Grand Chancellor about the petition she sent the King on the 17th."
+  }
+ ],
+ "estates": [],
+ "is_missing": 0,
+ "n_lines": 36,
+ "n_pages": 2,
+ "text": "Hochgebohrner Herr,\nGnädigster Herr Großkanzler!\nVoll Vertrauen auf Ew. Exzellenz allge¬\nmein anerkante Gnade und Huld wage\nich es, Denenselben diese Zeilen unter¬\nthänigst vorzulegen. Ich habe Ihro Königl.\nMajestät unter dem 17ten des vorigen\nMonats ein unterthänigstes Memorial\nzu übergeben mich unterstanden, worinnen\nich, gestützt auf die huldreichen Gesinnungen\ndieses allgemein verehrten Monarchen\nd 20. Apr 98[?]\nan[...]\nS. 1082.\nals eine verlaßne Waise, um Gnade und\nSchutz in Betref meiner Güter flehe, und\nda ich weiß, daß der gnädigste Monarch\ndiese Sache in Ew. Exzellenz Hände nieder¬\ngelegt und die Entscheidung derselben Ew.\nHochgeb. gnädigst übertragen hat, so wende\nich mich, voll des gerechtesten Vertrauens\nan Ew. Exzellenz und empfehle mich und mei¬\nne Angelegenheiten Denenselben zu gnä¬\ndiger Entscheidung. Ich befürchte nicht, eine\nFehlbitte zu thun, da mir bekant ist, daß Ew.\nExzellenz sich ein Vergnügen daraus machen,\nder Unschuld zu helfen und der verlaßnen\nWaisen Sich gnädigst anzunehmen. In\ndieser Hofnung habe ich die Ehre, mit unbe¬\ngränzter Hochachtung zu beharren,\nEw. Exzellenz\nDresden\nam 22sten März\n1798.\nunterthänigste Dienerin\nMichalina Prusimska",
+ "text_reading": "Hochgebohrner Herr, Gnädigster Herr Großkanzler! Voll Vertrauen auf Ew. Exzellenz allgemein anerkante Gnade und Huld wage ich es, Denenselben diese Zeilen unterthänigst vorzulegen. Ich habe Ihro Königl. Majestät unter dem 17ten des vorigen Monats ein unterthänigstes Memorial zu übergeben mich unterstanden, worinnen ich, gestützt auf die huldreichen Gesinnungen dieses allgemein verehrten Monarchen\n\nd 20. Apr 98[?]\n\nan[...]\n\nS. 1082.\n\nals eine verlaßne Waise, um Gnade und Schutz in Betref meiner Güter flehe, und da ich weiß, daß der gnädigste Monarch diese Sache in Ew. Exzellenz Hände niedergelegt und die Entscheidung derselben Ew. Hochgeb. gnädigst übertragen hat, so wende ich mich, voll des gerechtesten Vertrauens an Ew. Exzellenz und empfehle mich und mei ne Angelegenheiten Denenselben zu gnädiger Entscheidung. Ich befürchte nicht, eine Fehlbitte zu thun, da mir bekant ist, daß Ew. Exzellenz sich ein Vergnügen daraus machen, der Unschuld zu helfen und der verlaßnen Waisen Sich gnädigst anzunehmen. In dieser Hofnung habe ich die Ehre, mit unbe gränzter Hochachtung zu beharren, Ew. Exzellenz\n\nDresden\n\nam 22sten März\n\n1798.\n\nunterthänigste Dienerin\n\nMichalina Prusimska",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0029_a2",
+   "line_start": 917,
+   "line_end": 930,
+   "n_lines": 14,
+   "diplomatic": "Hochgebohrner Herr,\nGnädigster Herr Großkanzler!\nVoll Vertrauen auf Ew. Exzellenz allge¬\nmein anerkante Gnade und Huld wage\nich es, Denenselben diese Zeilen unter¬\nthänigst vorzulegen. Ich habe Ihro Königl.\nMajestät unter dem 17ten des vorigen\nMonats ein unterthänigstes Memorial\nzu übergeben mich unterstanden, worinnen\nich, gestützt auf die huldreichen Gesinnungen\ndieses allgemein verehrten Monarchen\nd 20. Apr 98[?]\nan[...]\nS. 1082.",
+   "transcription": "Hochgebohrner Herr,\nGnädigster Herr Großkanzler!\nVoll Vertrauen auf Ew. Exzellenz allge-\nmein anerkante Gnade und Huld wage\nich es, Denenselben diese Zeilen unter-\nthänigst vorzulegen. Ich habe Ihro Königl.\nMajestät unter dem 17ten des vorigen\nMonats ein unterthänigstes Memorial\nzu übergeben mich unterstanden, worinnen\nich, gestützt auf die huldreichen Gesinnungen\ndieses allgemein verehrten Monarchen\nd 20. Apr 98[?]\nan[...]\nS. 1082.",
+   "reading": "Hochgebohrner Herr, Gnädigster Herr Großkanzler! Voll Vertrauen auf Ew. Exzellenz allgemein anerkante Gnade und Huld wage ich es, Denenselben diese Zeilen unterthänigst vorzulegen. Ich habe Ihro Königl. Majestät unter dem 17ten des vorigen Monats ein unterthänigstes Memorial zu übergeben mich unterstanden, worinnen ich, gestützt auf die huldreichen Gesinnungen dieses allgemein verehrten Monarchen\n\nd 20. Apr 98[?]\n\nan[...]\n\nS. 1082.",
+   "paragraphs": [
+    "Hochgebohrner Herr, Gnädigster Herr Großkanzler! Voll Vertrauen auf Ew. Exzellenz allgemein anerkante Gnade und Huld wage ich es, Denenselben diese Zeilen unterthänigst vorzulegen. Ich habe Ihro Königl. Majestät unter dem 17ten des vorigen Monats ein unterthänigstes Memorial zu übergeben mich unterstanden, worinnen ich, gestützt auf die huldreichen Gesinnungen dieses allgemein verehrten Monarchen",
+    "d 20. Apr 98[?]",
+    "an[...]",
+    "S. 1082."
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": true,
+   "para_lines": [
+    12,
+    13
+   ],
+   "scan": "",
+   "office_lines": [
+    11,
+    12,
+    13
+   ],
+   "office_paragraphs": [
+    1,
+    2,
+    3
+   ],
+   "doc_line_start": 1,
+   "doc_line_end": 14
+  },
+  {
+   "page": 2,
+   "page_id": "0030_a1",
+   "line_start": 932,
+   "line_end": 953,
+   "n_lines": 22,
+   "diplomatic": "als eine verlaßne Waise, um Gnade und\nSchutz in Betref meiner Güter flehe, und\nda ich weiß, daß der gnädigste Monarch\ndiese Sache in Ew. Exzellenz Hände nieder¬\ngelegt und die Entscheidung derselben Ew.\nHochgeb. gnädigst übertragen hat, so wende\nich mich, voll des gerechtesten Vertrauens\nan Ew. Exzellenz und empfehle mich und mei¬\nne Angelegenheiten Denenselben zu gnä¬\ndiger Entscheidung. Ich befürchte nicht, eine\nFehlbitte zu thun, da mir bekant ist, daß Ew.\nExzellenz sich ein Vergnügen daraus machen,\nder Unschuld zu helfen und der verlaßnen\nWaisen Sich gnädigst anzunehmen. In\ndieser Hofnung habe ich die Ehre, mit unbe¬\ngränzter Hochachtung zu beharren,\nEw. Exzellenz\nDresden\nam 22sten März\n1798.\nunterthänigste Dienerin\nMichalina Prusimska",
+   "transcription": "als eine verlaßne Waise, um Gnade und\nSchutz in Betref meiner Güter flehe, und\nda ich weiß, daß der gnädigste Monarch\ndiese Sache in Ew. Exzellenz Hände nieder-\ngelegt und die Entscheidung derselben Ew.\nHochgeb. gnädigst übertragen hat, so wende\nich mich, voll des gerechtesten Vertrauens\nan Ew. Exzellenz und empfehle mich und mei\nne Angelegenheiten Denenselben zu gnä-\ndiger Entscheidung. Ich befürchte nicht, eine\nFehlbitte zu thun, da mir bekant ist, daß Ew.\nExzellenz sich ein Vergnügen daraus machen,\nder Unschuld zu helfen und der verlaßnen\nWaisen Sich gnädigst anzunehmen. In\ndieser Hofnung habe ich die Ehre, mit unbe\ngränzter Hochachtung zu beharren,\nEw. Exzellenz\nDresden\nam 22sten März\n1798.\nunterthänigste Dienerin\nMichalina Prusimska",
+   "reading": "als eine verlaßne Waise, um Gnade und Schutz in Betref meiner Güter flehe, und da ich weiß, daß der gnädigste Monarch diese Sache in Ew. Exzellenz Hände niedergelegt und die Entscheidung derselben Ew. Hochgeb. gnädigst übertragen hat, so wende ich mich, voll des gerechtesten Vertrauens an Ew. Exzellenz und empfehle mich und mei ne Angelegenheiten Denenselben zu gnädiger Entscheidung. Ich befürchte nicht, eine Fehlbitte zu thun, da mir bekant ist, daß Ew. Exzellenz sich ein Vergnügen daraus machen, der Unschuld zu helfen und der verlaßnen Waisen Sich gnädigst anzunehmen. In dieser Hofnung habe ich die Ehre, mit unbe gränzter Hochachtung zu beharren, Ew. Exzellenz\n\nDresden\n\nam 22sten März\n\n1798.\n\nunterthänigste Dienerin\n\nMichalina Prusimska",
+   "paragraphs": [
+    "als eine verlaßne Waise, um Gnade und Schutz in Betref meiner Güter flehe, und da ich weiß, daß der gnädigste Monarch diese Sache in Ew. Exzellenz Hände niedergelegt und die Entscheidung derselben Ew. Hochgeb. gnädigst übertragen hat, so wende ich mich, voll des gerechtesten Vertrauens an Ew. Exzellenz und empfehle mich und mei ne Angelegenheiten Denenselben zu gnädiger Entscheidung. Ich befürchte nicht, eine Fehlbitte zu thun, da mir bekant ist, daß Ew. Exzellenz sich ein Vergnügen daraus machen, der Unschuld zu helfen und der verlaßnen Waisen Sich gnädigst anzunehmen. In dieser Hofnung habe ich die Ehre, mit unbe gränzter Hochachtung zu beharren, Ew. Exzellenz",
+    "Dresden",
+    "am 22sten März",
+    "1798.",
+    "unterthänigste Dienerin",
+    "Michalina Prusimska"
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": true,
+   "continues_next": false,
+   "para_lines": [
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "scan": "",
+   "doc_line_start": 15,
+   "doc_line_end": 36
+  }
+ ],
+ "mentions": [
+  {
+   "entity": "prusimska",
+   "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
+   "kind": "person",
+   "surface": "Prusimska",
+   "page": 2,
+   "page_id": "0030_a1",
+   "scan": "",
+   "line": 953,
+   "doc_line": 36
+  }
+ ],
+ "mentions_english": [],
+ "place_canonical": "Dresden",
+ "place_mentions": [
+  {
+   "entity": "dresden",
+   "display": "Dresden",
+   "kind": "place",
+   "surface": "Dresden",
+   "page": 2,
+   "page_id": "0030_a1",
+   "scan": "",
+   "line": 949,
+   "doc_line": 32
+  }
+ ],
+ "translation_status": "untranslated",
+ "translation": [],
+ "text_english": "",
+ "summary_en": "",
+ "summary_de": "",
+ "reading": {}
+}

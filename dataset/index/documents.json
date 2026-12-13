@@ -7579,6 +7579,162 @@
   "permalink": "/documents/ihagrrep7cnr3570/1/"
  },
  {
+  "uid": "ihagrrep7cnr1413-1",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "1",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1796-11-10",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Goldbeck",
+  "recipient": "Regierungs-Deputation Thorn, Skarbek und Hoym",
+  "n_pages": 1,
+  "n_lines": 69,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0002_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 6,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 3,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "draft 1",
+  "path": "documents/ihagrrep7cnr1413-1.json",
+  "text_path": "text/ihagrrep7cnr1413-1.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/1/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-2",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "2",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1796-11-19",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Breslau",
+  "sender": "Hoym",
+  "recipient": "Goldbeck",
+  "n_pages": 1,
+  "n_lines": 25,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0003_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "letter 2",
+  "path": "documents/ihagrrep7cnr1413-2.json",
+  "text_path": "text/ihagrrep7cnr1413-2.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/2/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-3",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "3",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1796-12-02",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Goldbeck",
+  "recipient": "Hoym",
+  "n_pages": 1,
+  "n_lines": 40,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0004_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "draft 3",
+  "path": "documents/ihagrrep7cnr1413-3.json",
+  "text_path": "text/ihagrrep7cnr1413-3.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/3/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-4",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "4",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1796-12-10",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Breslau",
+  "sender": "Hoym",
+  "recipient": "Goldbeck",
+  "n_pages": 1,
+  "n_lines": 33,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0005_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 10,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "letter 4",
+  "path": "documents/ihagrrep7cnr1413-4.json",
+  "text_path": "text/ihagrrep7cnr1413-4.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/4/"
+ },
+ {
   "uid": "ihagrrep7cnr1414-2",
   "unit": "ihagrrep7cnr1414",
   "letter_id": "2",
@@ -7621,6 +7777,60 @@
   "path": "documents/ihagrrep7cnr1414-2.json",
   "text_path": "text/ihagrrep7cnr1414-2.txt",
   "permalink": "/documents/ihagrrep7cnr1414/2/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-5",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "5",
+  "doc_type": "petition",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1796-12-19",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Dresden",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 4,
+  "n_lines": 84,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0006_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0007_a1",
+    "image": ""
+   },
+   {
+    "page": 3,
+    "page_id": "0007_a2",
+    "image": ""
+   },
+   {
+    "page": 4,
+    "page_id": "0008_a1",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 6,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 2,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "petition 5",
+  "path": "documents/ihagrrep7cnr1413-5.json",
+  "text_path": "text/ihagrrep7cnr1413-5.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/5/"
  },
  {
   "uid": "agad1169011745-1",
@@ -7687,6 +7897,50 @@
   "path": "documents/agad1169011745-1.json",
   "text_path": "text/agad1169011745-1.txt",
   "permalink": "/documents/agad1169011745/1/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-6",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "6",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1797-01-05",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Goldbeck",
+  "recipient": "Regierungs-Deputation Thorn und Michalina Prusimska",
+  "n_pages": 2,
+  "n_lines": 61,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0010_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0011_a1",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 0,
+  "places_named": 3,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "draft 6",
+  "path": "documents/ihagrrep7cnr1413-6.json",
+  "text_path": "text/ihagrrep7cnr1413-6.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/6/"
  },
  {
   "uid": "ihagrrep7cnr1414-1",
@@ -7767,6 +8021,124 @@
   "permalink": "/documents/ihagrrep7cnr1414/3/"
  },
  {
+  "uid": "ihagrrep7cnr1413-9",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "9",
+  "doc_type": "report",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1797-02-10",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Thorn",
+  "sender": "Pupillen-Collegium Thorn",
+  "recipient": "König Friedrich Wilhelm II",
+  "n_pages": 6,
+  "n_lines": 126,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0015_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0016_a1",
+    "image": ""
+   },
+   {
+    "page": 3,
+    "page_id": "0016_a2",
+    "image": ""
+   },
+   {
+    "page": 4,
+    "page_id": "0017_a1",
+    "image": ""
+   },
+   {
+    "page": 5,
+    "page_id": "0017_a2",
+    "image": ""
+   },
+   {
+    "page": 6,
+    "page_id": "0018_a1",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 9,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 5,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "report 9",
+  "path": "documents/ihagrrep7cnr1413-9.json",
+  "text_path": "text/ihagrrep7cnr1413-9.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/9/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-7",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "7",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1797-02-13",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Brinckman",
+  "recipient": "Goldbeck",
+  "n_pages": 4,
+  "n_lines": 54,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0011_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0012_a1",
+    "image": ""
+   },
+   {
+    "page": 3,
+    "page_id": "0012_a2",
+    "image": ""
+   },
+   {
+    "page": 4,
+    "page_id": "0013_a1",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "letter 7",
+  "path": "documents/ihagrrep7cnr1413-7.json",
+  "text_path": "text/ihagrrep7cnr1413-7.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/7/"
+ },
+ {
   "uid": "ihagrrep7cnr3067-1",
   "unit": "ihagrrep7cnr3067",
   "letter_id": "1",
@@ -7829,6 +8201,84 @@
   "path": "documents/ihagrrep7cnr3067-1.json",
   "text_path": "text/ihagrrep7cnr3067-1.txt",
   "permalink": "/documents/ihagrrep7cnr3067/1/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-8",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "8",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1797-02-18",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Goldbeck",
+  "recipient": "Brinckman",
+  "n_pages": 1,
+  "n_lines": 43,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0014_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 17,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "draft 8",
+  "path": "documents/ihagrrep7cnr1413-8.json",
+  "text_path": "text/ihagrrep7cnr1413-8.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/8/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-10",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "10",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1797-02-22",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Goldbeck",
+  "recipient": "Regierungs-Deputation Thorn",
+  "n_pages": 1,
+  "n_lines": 25,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0019_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 4,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 0,
+  "places_named": 3,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "draft 10",
+  "path": "documents/ihagrrep7cnr1413-10.json",
+  "text_path": "text/ihagrrep7cnr1413-10.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/10/"
  },
  {
   "uid": "oe1bu14525-10",
@@ -8064,6 +8514,55 @@
   "permalink": "/documents/oe1bu14525/3/"
  },
  {
+  "uid": "ihagrrep7cnr1413-13",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "13",
+  "doc_type": "petition",
+  "language": "fr",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1798-02-17",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Dresden",
+  "sender": "Michalina Prusimska",
+  "recipient": "König Friedrich Wilhelm III",
+  "n_pages": 3,
+  "n_lines": 56,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0027_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0028_a1",
+    "image": ""
+   },
+   {
+    "page": 3,
+    "page_id": "0028_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "petition 13",
+  "path": "documents/ihagrrep7cnr1413-13.json",
+  "text_path": "text/ihagrrep7cnr1413-13.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/13/"
+ },
+ {
   "uid": "oe1bu14525-8",
   "unit": "oe1bu14525",
   "letter_id": "8",
@@ -8130,6 +8629,163 @@
   "permalink": "/documents/oe1bu14525/8/"
  },
  {
+  "uid": "ihagrrep7cnr1413-11",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "11",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1798-03-01",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Goldbeck",
+  "recipient": "Pupillen-Collegium Posen",
+  "n_pages": 2,
+  "n_lines": 66,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0020_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0021_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 10,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 3,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "draft 11",
+  "path": "documents/ihagrrep7cnr1413-11.json",
+  "text_path": "text/ihagrrep7cnr1413-11.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/11/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-12",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "12",
+  "doc_type": "report",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1798-03-14",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Posen",
+  "sender": "Pupillen-Collegium Posen",
+  "recipient": "König Friedrich Wilhelm III",
+  "n_pages": 7,
+  "n_lines": 176,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0022_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0023_a1",
+    "image": ""
+   },
+   {
+    "page": 3,
+    "page_id": "0023_a2",
+    "image": ""
+   },
+   {
+    "page": 4,
+    "page_id": "0024_a1",
+    "image": ""
+   },
+   {
+    "page": 5,
+    "page_id": "0025_a2",
+    "image": ""
+   },
+   {
+    "page": 6,
+    "page_id": "0026_a1",
+    "image": ""
+   },
+   {
+    "page": 7,
+    "page_id": "0026_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 16,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 5,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "report 12",
+  "path": "documents/ihagrrep7cnr1413-12.json",
+  "text_path": "text/ihagrrep7cnr1413-12.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/12/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-14",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "14",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1798-03-22",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Dresden",
+  "sender": "Michalina Prusimska",
+  "recipient": "Goldbeck",
+  "n_pages": 2,
+  "n_lines": 36,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0029_a2",
+    "image": ""
+   },
+   {
+    "page": 2,
+    "page_id": "0030_a1",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": true,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "letter 14",
+  "path": "documents/ihagrrep7cnr1413-14.json",
+  "text_path": "text/ihagrrep7cnr1413-14.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/14/"
+ },
+ {
   "uid": "oe1bu9454-75",
   "unit": "oe1bu9454",
   "letter_id": "75",
@@ -8177,6 +8833,45 @@
   "path": "documents/oe1bu9454-75.json",
   "text_path": "text/oe1bu9454-75.txt",
   "permalink": "/documents/oe1bu9454/75/"
+ },
+ {
+  "uid": "ihagrrep7cnr1413-15",
+  "unit": "ihagrrep7cnr1413",
+  "letter_id": "15",
+  "doc_type": "draft",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "gstapk-berlin",
+  "date_iso": "1798-04-24",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Berlin",
+  "sender": "Goldbeck",
+  "recipient": "Michalina Prusimska",
+  "n_pages": 1,
+  "n_lines": 33,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0030_a2",
+    "image": ""
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "untranslated",
+  "has_summary": false,
+  "has_summary_de": false,
+  "legibility": "",
+  "title": "draft 15",
+  "path": "documents/ihagrrep7cnr1413-15.json",
+  "text_path": "text/ihagrrep7cnr1413-15.txt",
+  "permalink": "/documents/ihagrrep7cnr1413/15/"
  },
  {
   "uid": "oe1bu9454-76",

@@ -1,0 +1,123 @@
+{
+ "letter_id": "3",
+ "seq_archival": 3,
+ "parent_letter": "",
+ "unit": "ihagrrep7cnr1413",
+ "uid": "ihagrrep7cnr1413-3",
+ "pad": "ihagrrep7cnr1413-003",
+ "permalink": "/documents/ihagrrep7cnr1413/3/",
+ "doc_type": "draft",
+ "era": "hohenlohe",
+ "themes": [],
+ "date_iso": "1796-12-02",
+ "date_precision": "day",
+ "date_source": "dateline",
+ "date_display": "1796-12-02",
+ "date_inferred_from": "read from the document's own dateline",
+ "year": 1796,
+ "month": 12,
+ "day": 2,
+ "place": "Berlin",
+ "sender": "Goldbeck",
+ "recipient": "Hoym",
+ "line_start": 108,
+ "line_end": 149,
+ "uncertainty_count": 1,
+ "has_damage": 0,
+ "rough_transcription": 0,
+ "language": "de",
+ "duplicate_of": "",
+ "relations": [
+  {
+   "kind": "answers",
+   "target": "2",
+   "note": "Goldbeck answers Hoym's letter of the 19th of last month."
+  }
+ ],
+ "estates": [],
+ "is_missing": 0,
+ "n_lines": 40,
+ "n_pages": 1,
+ "text": "Berlin den 2ten Decbr: 1796.\nAn\ndHn EtMl[?] Grafen von Hoym Excell.\nIn ergebenster Antwort auf Ew p geehrtes\nSchreiben vom 19ten v. M. muß ich bemerken\ndaß das ergangne Confiscations Urtel nur\ndie Güther und das eigne Vermögen des von\nPruszinski dem Fisco zuerkannt habe, daß\naber diejenigen Güther, welche der Graf von\nSkarbeck für seine unmündige Niece recla¬\nmirt, solche sind, die der verehl. Frau von\nPruszinska als ihr Privat Eigenthum zu¬\ngestanden haben, und nach deren Tode auf diese\nihre Tochter durch Erbrecht übergegang seyn\nsollen.\nAuf solche Güter würde das von Pruszynski\nsche Confiscations Urtel nicht extendirt werden\nkönnen; und wenn darüber von Sr. Kgl. Mjtt.\nwürklich disponirt wäre, wovon ich gleichwohl\nin meinen Akten keine bestimmte Nachricht finde,\nso würde nichts übrig bleiben, als daß Fiscus\nin Vertretung seines Donatarii die Confisca¬\ntions Klage gegen die von Pruszinska mo¬\ndo deren Erben noch jetzt anstellen müßte,\nin so fern Erstere sich einer würkl. Theilnahme\nan den Verbrechen ihres Mannes und eines\nstrafbaren Ausbleibens auf die ergangen\nPatente schuldig gemacht hätte.\nEw p stelle daher ergebenst anheim: ob es\nnicht gut seyn mögte über die eine solche Kla¬\nge begründenden Umstände, wegen welcher\ndem Fisco in der Verfügung vom 10ten v. M.\nseine Rechte bereits vorbehalten sind, durch die\ncompetente Cammer und fiscalische Bedienten\ndie erforderlichen Nachrichten schon von nun an\neinziehen zu laßen.\nGoldbeck\nMund. u z. P. den 3. ejd\nPr.\nVol. XII. Ins Acten",
+ "text_reading": "Berlin den 2ten Decbr: 1796.\n\nAn dHn EtMl[?] Grafen von Hoym Excell. In ergebenster Antwort auf Ew p geehrtes Schreiben vom 19ten v. M. muß ich bemerken daß das ergangne Confiscations Urtel nur die Güther und das eigne Vermögen des von Pruszinski dem Fisco zuerkannt habe, daß aber diejenigen Güther, welche der Graf von Skarbeck für seine unmündige Niece reclamirt, solche sind, die der verehl. Frau von Pruszinska als ihr Privat Eigenthum zugestanden haben, und nach deren Tode auf diese ihre Tochter durch Erbrecht übergegang seyn sollen.\n\nAuf solche Güter würde das von Pruszynski sche Confiscations Urtel nicht extendirt werden können; und wenn darüber von Sr. Kgl. Mjtt. würklich disponirt wäre, wovon ich gleichwohl in meinen Akten keine bestimmte Nachricht finde, so würde nichts übrig bleiben, als daß Fiscus in Vertretung seines Donatarii die Confiscations Klage gegen die von Pruszinska modo deren Erben noch jetzt anstellen müßte, in so fern Erstere sich einer würkl. Theilnahme an den Verbrechen ihres Mannes und eines strafbaren Ausbleibens auf die ergangen Patente schuldig gemacht hätte. Ew p stelle daher ergebenst anheim: ob es nicht gut seyn mögte über die eine solche Klage begründenden Umstände, wegen welcher dem Fisco in der Verfügung vom 10ten v. M. seine Rechte bereits vorbehalten sind, durch die competente Cammer und fiscalische Bedienten die erforderlichen Nachrichten schon von nun an einziehen zu laßen.\n\nGoldbeck\n\nMund. u z. P. den 3. ejd\n\nPr.\n\nVol. XII. Ins Acten",
+ "pages": [
+  {
+   "page": 1,
+   "page_id": "0004_a2",
+   "line_start": 110,
+   "line_end": 149,
+   "n_lines": 40,
+   "diplomatic": "Berlin den 2ten Decbr: 1796.\nAn\ndHn EtMl[?] Grafen von Hoym Excell.\nIn ergebenster Antwort auf Ew p geehrtes\nSchreiben vom 19ten v. M. muß ich bemerken\ndaß das ergangne Confiscations Urtel nur\ndie Güther und das eigne Vermögen des von\nPruszinski dem Fisco zuerkannt habe, daß\naber diejenigen Güther, welche der Graf von\nSkarbeck für seine unmündige Niece recla¬\nmirt, solche sind, die der verehl. Frau von\nPruszinska als ihr Privat Eigenthum zu¬\ngestanden haben, und nach deren Tode auf diese\nihre Tochter durch Erbrecht übergegang seyn\nsollen.\nAuf solche Güter würde das von Pruszynski\nsche Confiscations Urtel nicht extendirt werden\nkönnen; und wenn darüber von Sr. Kgl. Mjtt.\nwürklich disponirt wäre, wovon ich gleichwohl\nin meinen Akten keine bestimmte Nachricht finde,\nso würde nichts übrig bleiben, als daß Fiscus\nin Vertretung seines Donatarii die Confisca¬\ntions Klage gegen die von Pruszinska mo¬\ndo deren Erben noch jetzt anstellen müßte,\nin so fern Erstere sich einer würkl. Theilnahme\nan den Verbrechen ihres Mannes und eines\nstrafbaren Ausbleibens auf die ergangen\nPatente schuldig gemacht hätte.\nEw p stelle daher ergebenst anheim: ob es\nnicht gut seyn mögte über die eine solche Kla¬\nge begründenden Umstände, wegen welcher\ndem Fisco in der Verfügung vom 10ten v. M.\nseine Rechte bereits vorbehalten sind, durch die\ncompetente Cammer und fiscalische Bedienten\ndie erforderlichen Nachrichten schon von nun an\neinziehen zu laßen.\nGoldbeck\nMund. u z. P. den 3. ejd\nPr.\nVol. XII. Ins Acten",
+   "transcription": "Berlin den 2ten Decbr: 1796.\nAn\ndHn EtMl[?] Grafen von Hoym Excell.\nIn ergebenster Antwort auf Ew p geehrtes\nSchreiben vom 19ten v. M. muß ich bemerken\ndaß das ergangne Confiscations Urtel nur\ndie Güther und das eigne Vermögen des von\nPruszinski dem Fisco zuerkannt habe, daß\naber diejenigen Güther, welche der Graf von\nSkarbeck für seine unmündige Niece recla-\nmirt, solche sind, die der verehl. Frau von\nPruszinska als ihr Privat Eigenthum zu-\ngestanden haben, und nach deren Tode auf diese\nihre Tochter durch Erbrecht übergegang seyn\nsollen.\nAuf solche Güter würde das von Pruszynski\nsche Confiscations Urtel nicht extendirt werden\nkönnen; und wenn darüber von Sr. Kgl. Mjtt.\nwürklich disponirt wäre, wovon ich gleichwohl\nin meinen Akten keine bestimmte Nachricht finde,\nso würde nichts übrig bleiben, als daß Fiscus\nin Vertretung seines Donatarii die Confisca-\ntions Klage gegen die von Pruszinska mo-\ndo deren Erben noch jetzt anstellen müßte,\nin so fern Erstere sich einer würkl. Theilnahme\nan den Verbrechen ihres Mannes und eines\nstrafbaren Ausbleibens auf die ergangen\nPatente schuldig gemacht hätte.\nEw p stelle daher ergebenst anheim: ob es\nnicht gut seyn mögte über die eine solche Kla-\nge begründenden Umstände, wegen welcher\ndem Fisco in der Verfügung vom 10ten v. M.\nseine Rechte bereits vorbehalten sind, durch die\ncompetente Cammer und fiscalische Bedienten\ndie erforderlichen Nachrichten schon von nun an\neinziehen zu laßen.\nGoldbeck\nMund. u z. P. den 3. ejd\nPr.\nVol. XII. Ins Acten",
+   "reading": "Berlin den 2ten Decbr: 1796.\n\nAn dHn EtMl[?] Grafen von Hoym Excell. In ergebenster Antwort auf Ew p geehrtes Schreiben vom 19ten v. M. muß ich bemerken daß das ergangne Confiscations Urtel nur die Güther und das eigne Vermögen des von Pruszinski dem Fisco zuerkannt habe, daß aber diejenigen Güther, welche der Graf von Skarbeck für seine unmündige Niece reclamirt, solche sind, die der verehl. Frau von Pruszinska als ihr Privat Eigenthum zugestanden haben, und nach deren Tode auf diese ihre Tochter durch Erbrecht übergegang seyn sollen.\n\nAuf solche Güter würde das von Pruszynski sche Confiscations Urtel nicht extendirt werden können; und wenn darüber von Sr. Kgl. Mjtt. würklich disponirt wäre, wovon ich gleichwohl in meinen Akten keine bestimmte Nachricht finde, so würde nichts übrig bleiben, als daß Fiscus in Vertretung seines Donatarii die Confiscations Klage gegen die von Pruszinska modo deren Erben noch jetzt anstellen müßte, in so fern Erstere sich einer würkl. Theilnahme an den Verbrechen ihres Mannes und eines strafbaren Ausbleibens auf die ergangen Patente schuldig gemacht hätte. Ew p stelle daher ergebenst anheim: ob es nicht gut seyn mögte über die eine solche Klage begründenden Umstände, wegen welcher dem Fisco in der Verfügung vom 10ten v. M. seine Rechte bereits vorbehalten sind, durch die competente Cammer und fiscalische Bedienten die erforderlichen Nachrichten schon von nun an einziehen zu laßen.\n\nGoldbeck\n\nMund. u z. P. den 3. ejd\n\nPr.\n\nVol. XII. Ins Acten",
+   "paragraphs": [
+    "Berlin den 2ten Decbr: 1796.",
+    "An dHn EtMl[?] Grafen von Hoym Excell. In ergebenster Antwort auf Ew p geehrtes Schreiben vom 19ten v. M. muß ich bemerken daß das ergangne Confiscations Urtel nur die Güther und das eigne Vermögen des von Pruszinski dem Fisco zuerkannt habe, daß aber diejenigen Güther, welche der Graf von Skarbeck für seine unmündige Niece reclamirt, solche sind, die der verehl. Frau von Pruszinska als ihr Privat Eigenthum zugestanden haben, und nach deren Tode auf diese ihre Tochter durch Erbrecht übergegang seyn sollen.",
+    "Auf solche Güter würde das von Pruszynski sche Confiscations Urtel nicht extendirt werden können; und wenn darüber von Sr. Kgl. Mjtt. würklich disponirt wäre, wovon ich gleichwohl in meinen Akten keine bestimmte Nachricht finde, so würde nichts übrig bleiben, als daß Fiscus in Vertretung seines Donatarii die Confiscations Klage gegen die von Pruszinska modo deren Erben noch jetzt anstellen müßte, in so fern Erstere sich einer würkl. Theilnahme an den Verbrechen ihres Mannes und eines strafbaren Ausbleibens auf die ergangen Patente schuldig gemacht hätte. Ew p stelle daher ergebenst anheim: ob es nicht gut seyn mögte über die eine solche Klage begründenden Umstände, wegen welcher dem Fisco in der Verfügung vom 10ten v. M. seine Rechte bereits vorbehalten sind, durch die competente Cammer und fiscalische Bedienten die erforderlichen Nachrichten schon von nun an einziehen zu laßen.",
+    "Goldbeck",
+    "Mund. u z. P. den 3. ejd",
+    "Pr.",
+    "Vol. XII. Ins Acten"
+   ],
+   "sideways_lines": [],
+   "sideways_paragraphs": [],
+   "continues_previous": false,
+   "continues_next": false,
+   "para_lines": [
+    1,
+    15,
+    36,
+    37,
+    38,
+    39
+   ],
+   "scan": "",
+   "office_lines": [
+    37,
+    38,
+    39
+   ],
+   "office_paragraphs": [
+    4,
+    5,
+    6
+   ],
+   "doc_line_start": 1,
+   "doc_line_end": 40
+  }
+ ],
+ "mentions": [
+  {
+   "entity": "hoym",
+   "display": "Hoym",
+   "kind": "person",
+   "surface": "Hoym",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "",
+   "line": 112,
+   "doc_line": 3
+  }
+ ],
+ "mentions_english": [],
+ "place_canonical": "Berlin",
+ "place_mentions": [
+  {
+   "entity": "berlin",
+   "display": "Berlin",
+   "kind": "place",
+   "surface": "Berlin",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "",
+   "line": 110,
+   "doc_line": 1
+  }
+ ],
+ "translation_status": "untranslated",
+ "translation": [],
+ "text_english": "",
+ "summary_en": "",
+ "summary_de": "",
+ "reading": {}
+}

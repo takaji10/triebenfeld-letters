@@ -1,12 +1,20 @@
 [
  {
   "place": "Berlin",
-  "count": 98,
+  "count": 106,
   "documents": [
    "ihagrrep7cnr3570-1",
+   "ihagrrep7cnr1413-1",
+   "ihagrrep7cnr1413-3",
+   "ihagrrep7cnr1413-6",
    "ihagrrep7cnr1414-1",
    "ihagrrep7cnr1414-3",
+   "ihagrrep7cnr1413-7",
    "ihagrrep7cnr3067-1",
+   "ihagrrep7cnr1413-8",
+   "ihagrrep7cnr1413-10",
+   "ihagrrep7cnr1413-11",
+   "ihagrrep7cnr1413-15",
    "oe1bu9454-77",
    "oe1bu9454-79",
    "oe1bu9454-80",
@@ -205,9 +213,11 @@
  },
  {
   "place": "Breslau",
-  "count": 69,
+  "count": 71,
   "documents": [
    "oe1bu14525-39",
+   "ihagrrep7cnr1413-2",
+   "ihagrrep7cnr1413-4",
    "oe1bu14525-10",
    "oe1bu14525-40",
    "oe1bu14525-11",
@@ -411,8 +421,9 @@
  },
  {
   "place": "Posen",
-  "count": 22,
+  "count": 23,
   "documents": [
+   "ihagrrep7cnr1413-12",
    "oe1bu14525-44",
    "oe1bu14525-43",
    "ihagrrep7cnr3709-1",
@@ -544,6 +555,22 @@
   ]
  },
  {
+  "place": "Dresden",
+  "count": 10,
+  "documents": [
+   "ihagrrep7cnr1413-5",
+   "ihagrrep7cnr1413-13",
+   "ihagrrep7cnr1413-14",
+   "ihagrrep7cnr3709-10",
+   "oe1bu9454-178",
+   "agad11740273-2",
+   "agad1174016-2",
+   "agad11740273-1",
+   "agad11740273-3",
+   "agad11740273-4"
+  ]
+ },
+ {
   "place": "Pyzdry",
   "count": 8,
   "documents": [
@@ -569,19 +596,6 @@
    "kdw-15",
    "kdw-16",
    "kdw-18"
-  ]
- },
- {
-  "place": "Dresden",
-  "count": 7,
-  "documents": [
-   "ihagrrep7cnr3709-10",
-   "oe1bu9454-178",
-   "agad11740273-2",
-   "agad1174016-2",
-   "agad11740273-1",
-   "agad11740273-3",
-   "agad11740273-4"
   ]
  },
  {
@@ -836,6 +850,13 @@
   "count": 1,
   "documents": [
    "ihagrrep7cnr1414-2"
+  ]
+ },
+ {
+  "place": "Thorn",
+  "count": 1,
+  "documents": [
+   "ihagrrep7cnr1413-9"
   ]
  },
  {
