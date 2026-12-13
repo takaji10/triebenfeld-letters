@@ -1,0 +1,92 @@
+{
+ "1": {
+  "sender": "Goldbeck",
+  "recipient": "Regierungs-Deputation Thorn, Skarbek und Hoym",
+  "basis": "ruling 2026-12-13: three drafts on one sheet, signed Goldbeck",
+  "confidence": "high"
+ },
+ "2": {
+  "sender": "Hoym",
+  "recipient": "Goldbeck",
+  "basis": "ruling 2026-12-13: signed Hoym, addressed at the foot to Goldbeck",
+  "confidence": "high"
+ },
+ "3": {
+  "sender": "Goldbeck",
+  "recipient": "Hoym",
+  "basis": "ruling 2026-12-13: headed to Count von Hoym, signed Goldbeck",
+  "confidence": "high"
+ },
+ "4": {
+  "sender": "Hoym",
+  "recipient": "Goldbeck",
+  "basis": "ruling 2026-12-13: signed Hoym, addressed at the foot to Goldbeck",
+  "confidence": "high"
+ },
+ "5": {
+  "sender": "Michalina Prusimska",
+  "recipient": "Goldbeck",
+  "basis": "ruling 2026-12-13: signed by her; addressed to an Excellency, and answered by the Grand Chancellor's department",
+  "confidence": "medium"
+ },
+ "6": {
+  "sender": "Goldbeck",
+  "recipient": "Regierungs-Deputation Thorn und Michalina Prusimska",
+  "basis": "ruling 2026-12-13: signed Goldbeck, in the King's name",
+  "confidence": "high"
+ },
+ "7": {
+  "sender": "Brinckman",
+  "recipient": "Goldbeck",
+  "basis": "ruling 2026-12-13: signed von Brinckman, addressed to the Grand Chancellor",
+  "confidence": "high"
+ },
+ "8": {
+  "sender": "Goldbeck",
+  "recipient": "Brinckman",
+  "basis": "ruling 2026-12-13: addressed to Herr v Brinckmann, signed Goldbeck",
+  "confidence": "high"
+ },
+ "9": {
+  "sender": "Pupillen-Collegium Thorn",
+  "recipient": "König Friedrich Wilhelm II",
+  "basis": "ruling 2026-12-13: the court's report to the King",
+  "confidence": "high"
+ },
+ "10": {
+  "sender": "Goldbeck",
+  "recipient": "Regierungs-Deputation Thorn",
+  "basis": "ruling 2026-12-13: addressed to the deputation, signed Goldbeck",
+  "confidence": "high"
+ },
+ "11": {
+  "sender": "Goldbeck",
+  "recipient": "Pupillen-Collegium Posen",
+  "basis": "ruling 2026-12-13: addressed to the court, signed Goldbeck",
+  "confidence": "high"
+ },
+ "12": {
+  "sender": "Pupillen-Collegium Posen",
+  "recipient": "König Friedrich Wilhelm III",
+  "basis": "ruling 2026-12-13: the court's report to the King",
+  "confidence": "high"
+ },
+ "13": {
+  "sender": "Michalina Prusimska",
+  "recipient": "König Friedrich Wilhelm III",
+  "basis": "ruling 2026-12-13: to the King, signed by her",
+  "confidence": "high"
+ },
+ "14": {
+  "sender": "Michalina Prusimska",
+  "recipient": "Goldbeck",
+  "basis": "ruling 2026-12-13: to the Grand Chancellor, signed by her",
+  "confidence": "high"
+ },
+ "15": {
+  "sender": "Goldbeck",
+  "recipient": "Michalina Prusimska",
+  "basis": "ruling 2026-12-13: addressed to her at Dresden, signed Goldbeck",
+  "confidence": "high"
+ }
+}

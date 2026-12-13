@@ -4,64 +4,74 @@
 slug: ihagrrep7cnr1413
 ref: I. HA GR, Rep. 7 C, Nr. 1413
 archive: Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)
-# One sentence on what the holding is about, in English and in German. It is
-# the line under the reference on the Sources page and opens the translator's
-# prompt. Not the archive's own title: keep that, if wanted, as archive_title.
 title: >-
-  TODO: one sentence on what this holding is about.
+  The Prussian file of 1796 to 1798 on the guardianship of Antoni Prusimski's
+  daughter Michalina, a minor living at Dresden, and on her claims to the
+  estates confiscated from her father, among them the estates her mother had
+  brought to the marriage.
 title_de: >-
-  TODO: derselbe Satz auf Deutsch.
-# The holding's titles (editor, 2026-10-29). original_title: the archive's own
-# title, in its own language, whole (a court book without the court). The card
-# and the holding's page show a translation with the original in italics under
-# it: card_title / card_title_de, English and German, shortened with [...] if
-# long; full_title / full_title_de where the page's is the whole title;
-# original_title_card the shortened original, where the card's differs.
-original_title: >-
-  Die Vormundschaft der minorennen Michaline v. Prusimska und deren Ansprüche an die konfiszierten Güter ihres Vaters
+  Die preußische Akte von 1796 bis 1798 über die Vormundschaft für Michalina,
+  die minderjährige, in Dresden lebende Tochter Antoni Prusimskis, und über
+  ihre Ansprüche an die ihrem Vater eingezogenen Güter, darunter die Güter,
+  die ihre Mutter in die Ehe eingebracht hatte.
 archive_title: >-
-  Die Vormundschaft der minorennen Michaline v. Prusimska und deren Ansprüche an die konfiszierten Güter ihres Vaters
+  Die Vormundschaft der minorennen Michaline v. Prusimska und deren Ansprüche
+  an die konfiszierten Güter ihres Vaters
+original_title: "Die Vormundschaft der minorennen Michaline v. Prusimska und deren Ansprüche an die konfiszierten Güter ihres Vaters"
+card_title: "The guardianship of the minor Michalina von Prusimska and her claims to her father's confiscated estates"
+card_title_de: "Die Vormundschaft der minorennen Michaline v. Prusimska und deren Ansprüche an die konfiszierten Güter ihres Vaters"
+short_title: "Michalina's claims to her father's estates"
+short_title_de: "Michalinas Ansprüche an die väterlichen Güter"
+types: [government-files, correspondence]
+languages: [de, fr]
+date_span: 1796-1798
+status: draft              # draft | transcribed | translated | published
+published_tag: ""
+
 era: hohenlohe
 repository: gstapk-berlin
 # Where the source can be seen online (the editor's link, 2026-12-13).
 online:
 - url: https://archive.spk-berlin.de/actaproweb/document/Vz_7323fc88-0080-430a-968a-37070f38fe53
   label: Archivdatenbank GStA PK
-# The kind of material: one or two slugs of reference/unit_types.yml, the dominant
-# one first.
-types: [TODO]
-# The languages of the documents, the main one first - reference/languages.yml.
-languages: [TODO]
-card_title: TODO
-card_title_de: TODO
-date_span: TODO
-status: draft              # draft | transcribed | translated | published
 
-# Raw scans live outside the project. crop_scans.py reads from raw_dir and
-# writes single pages into raw_dir/processed/.
+# The scans are the archive's order 74371; the editor files them on J:
+# themselves. intake/holding.py cuts the pages with the editor's folds.
 scans:
   raw_dir: C:/Users/Tersnaus/Downloads/74371_Lacko/I_HA_Rep_7_C_Nr_1413
   raw_glob: I_HA_Rep_7_C_Nr_1413_*.jpg
-
-  # Web derivatives are copied into site/assets/scans/ under an ASCII-safe
-  # prefix, because source names carry spaces and umlauts. Later stages parse
-  # this prefix, so it must not change once the unit is published.
   ascii_prefix: I_HA_Rep_7_C_Nr_1413
 
-# The transcription. Documents are delimited by [DOC N] on its own line.
+# The transcription (intake/assemble.py from intake/reading/).
 corpus: corpus.txt
 
-# What the holding is, in a paragraph: the opening of the translator's and the
-# summariser's prompts. The reader sees the holding's own page instead, written
-# in about.md beside this file, and the "Method" tab is written from
-# `prepared:` below (docs/NEW_UNIT.md).
 description: >-
-  TODO: a paragraph on what this holding is.
-
-# What the "Method" tab says: only what an AI decided that affected
-# the text (reference/prepared.yml, docs/HOUSE_STYLE.md "A holding's own page").
-# Each list holds keys of reference/prepared.yml and, where this holding needs
-# it, a hand-written {en: ..., de: ...}. Fill in when the work is done.
+  A file of the Prussian ministry of justice and of South Prussia, November
+  1796 to April 1798, on Michalina Prusimska, the daughter of the former
+  starost Antoni Prusimski (the Prussian papers also write Pruszinski,
+  Prusiemsky, Prudzynski). Her father had taken part in the insurrection of
+  1794 and his estates had been confiscated and given away, Trąbczyn and others
+  to Prince Hohenlohe; her mother had died in Italy. She lived at Dresden, aged
+  fifteen in 1798. Her uncle Count Skarbek claimed for her the estates Brzezie,
+  Dubielewo and Jaronowek in Kuyavia as her mother's own property. The file
+  holds the Grand Chancellor Goldbeck's drafts, letters of the South Prussian
+  minister Hoym, the girl's petitions in German and French, a letter of the
+  Swedish secretary of legation Brinckman, the reports of the guardianship
+  courts (Pupillen-Collegium) at Thorn and at Posen, and copies of the Posen
+  court's orders of October 1797.
+translation_note: >-
+  A ministry file: letters between ministers, petitions, court reports and
+  drafts. A draft's dateline and address stand at the head of its page; the
+  receiving office's marks stand at the foot of the page and are not part of
+  the text. "p", "pp" and "p p" stand for formulas the clerk left out.
+  "Curandin" is the ward; "Pupillen-Collegium" the guardianship court;
+  "Donatarius" the person the confiscated estates were given to; "Fiscus" the
+  treasury. "fl. pohl" are Polish florins. "dHn" is "dem Herrn" or "des
+  Herrn". The French keeps the writer's spelling and mistakes.
 prepared:
-  transcription: []
-  translation: []
+  transcription:
+  - c-claude-full
+  translation:
+  - l-claude
+  - l-auto-check
+  - s-claude

@@ -1,41 +1,123 @@
-# Editorial rulings for I. HA GR, Rep. 7 C, Nr. 1413.
+# Editorial rulings for I. HA GR, Rep. 7 C, Nr. 1413 (GStA PK).
 #
-# Keyed by the archive's own document number, which is what letter_id stays.
-# Nothing here is derived: each entry is a decision taken against evidence and
-# recorded so a rebuild reproduces it. Start empty and fill in from the review
-# sheets in review/ as you work through them.
+# Fifteen documents (the editor, 2026-12-13: Claude decides from whether a paper
+# was sent with a letter). The cover (0001_a) is front matter.
 
 places:
-  # Place of writing, where the dateline is absent, illegible or misleading.
-  # A trailing [?] marks a reading that is probable rather than settled.
-  #   "12": Berlin
-  overrides: {}
+  overrides:
+    "1": Berlin
+    "2": Breslau
+    "3": Berlin
+    "4": Breslau
+    "5": Dresden
+    "6": Berlin
+    "7": Berlin
+    "8": Berlin
+    "9": Thorn
+    "10": Berlin
+    "11": Berlin
+    "12": Posen
+    "13": Dresden
+    "14": Dresden
+    "15": Berlin
 
 dates:
-  # [year, month, day, precision]; null where that element is unknown.
-  #   "3": [1815, 2, 9, "day"]
-  supplied: {}
-
-  # Taken from the document's own duplicate.
-  twin: {}
-
-  # [year, month, day, precision, basis]; the basis is shown to the reader.
+  # [year, month, day, precision]; read off each document.
+  read:
+    "1": [1796, 11, 10, "day"]
+    "2": [1796, 11, 19, "day"]
+    "3": [1796, 12, 2, "day"]
+    "4": [1796, 12, 10, "day"]
+    "5": [1796, 12, 19, "day"]
+    "6": [1797, 1, 5, "day"]
+    "7": [1797, 2, 13, "day"]
+    "8": [1797, 2, 18, "day"]
+    "9": [1797, 2, 10, "day"]
+    "10": [1797, 2, 22, "day"]
+    "11": [1798, 3, 1, "day"]
+    "12": [1798, 3, 14, "day"]
+    "13": [1798, 2, 17, "day"]
+    "14": [1798, 3, 22, "day"]
+    "15": [1798, 4, 24, "day"]
   inferred: {}
-
-  # Undated and left so.
+  supplied: {}
+  twin: {}
   no_date: []
 
 documents:
-  # Anything that is not an ordinary letter, e.g. "register".
-  doc_type: {}
+  doc_type:
+    "1": draft
+    "2": letter
+    "3": draft
+    "4": letter
+    "5": petition
+    "6": draft
+    "7": letter
+    "8": draft
+    "9": report
+    "10": draft
+    "11": draft
+    "12": report
+    "13": petition
+    "14": letter
+    "15": draft
 
-  # Same document, transcribed twice.
+  language:
+    "13": fr
   duplicate_of: {}
-
-  # Why a sub-record exists, shown on the document.
   split_note: {}
 
+  relations:
+    "2":
+      - kind: answers
+        target: "1"
+        note: "Hoym thanks Goldbeck for the communication of the 10th about Count Skarbek and the daughter."
+    "3":
+      - kind: answers
+        target: "2"
+        note: "Goldbeck answers Hoym's letter of the 19th of last month."
+    "4":
+      - kind: answers
+        target: "3"
+        note: "Hoym answers Goldbeck's letter of the 2nd."
+    "6":
+      - kind: answers
+        target: "5"
+        note: "The resolution answers her petition of 19 December."
+    "8":
+      - kind: answers
+        target: "7"
+        note: "The reply to the questions of Brinckman's letter."
+    "9":
+      - kind: answers
+        target: "6"
+        note: "The court reports on the rescript of the 5th of last month."
+    "10":
+      - kind: answers
+        target: "9"
+        note: "The order replies to the report of the 10th."
+    "11":
+      - kind: transmits
+        target: "13"
+        note: "The order sends her petition to the court at Posen in the original."
+    "12":
+      - kind: answers
+        target: "11"
+        note: "The court reports on the rescript of 1 March and returns her petition of the 17th of last month."
+    "14":
+      - kind: supplements
+        target: "13"
+        note: "She writes to the Grand Chancellor about the petition she sent the King on the 17th."
+    "15":
+      - kind: answers
+        target: "13"
+        note: "The resolution answers the petition to the King of 17 February."
+      - kind: answers
+        target: "14"
+        note: "The resolution answers the letter of 22 March too."
+
 damage:
-  # Damage is read from the text's own [...] markers. List document numbers
-  # here only for damage the transcription does not mark.
+  letters: []
+
+rough:
   letters: []

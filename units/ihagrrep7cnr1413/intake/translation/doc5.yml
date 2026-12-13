@@ -1,0 +1,77 @@
+pages:
+- page: 1
+  confidence: high
+  marker_count: 5
+  en: 'Right Honourable Sir,
+
+    Gracious Sir!
+
+
+    Your Excellency''s high reputation for benevolent grace towards the oppressed and those in need of
+    help lets me too hope for pardon if I venture most humbly to ask Your Excellency to take up the cause
+    of me, the under-age
+
+    [text lost]
+
+    S. 3029.
+
+    To be communicated to the Royal Deputation at Toruń, with reference to the order issued some time
+    ago concerning the guardianship of the petitioner, with the command to report most promptly: what
+    has been done to comply with it; who has been appointed guardian to the petitioner; and how far the
+    settlement of the matter has advanced. It is also to be reported: what appears in the files about
+    the decease of the widowed Prusimska and the date of it; likewise whether and how Count Skarbek has
+    further documented the claim to the private estates allegedly belonging to her.
+
+    Let the petitioner be given as a resolution: the Royal Deputation at Toruń, in whose jurisdiction
+    her parents last lived, was instructed some time ago to appoint her a guardian and to have her rights
+    looked after through him. This will now be done shortly. The guardian appointed will make himself
+    known to her, and she is to await his further directions. 5 January 1797.
+
+    Goldbeck
+
+    [text lost] 17[uncertain: ?]. [uncertain: De] [uncertain: 96]
+
+    3 gr. postage paid.
+
+    To be recovered on the order to Toruń.'
+  flagged:
+  - de: Anweisung Anweisungen
+    en: direction, directions
+- page: 2
+  confidence: high
+  marker_count: 0
+  en: and only child of the former Polish starost Antonius Prusimski, and to give the Royal Prussian Most
+    Praiseworthy Court of Wards at Berlin, since after my mother's death, and with news of my father's
+    life or death wholly lacking, I am to be regarded as an orphaned, under-age Royal Prussian subject,
+    the most gracious commission to take under its mildest care, in my stead, the property coming from
+    my parents and the estates belonging to it which have come under the Royal Prussian sceptre in South
+    Prussia, to take the necessary measures for their administration, and to furnish me
+- page: 3
+  confidence: high
+  marker_count: 0
+  en: both in this and in other matters concerning me with directions and orders serving my best interest,
+    which, being wholly innocent towards my most gracious King, I am all the more ready to fulfil with
+    the most reverent devotion, as I also never before took the remotest part in any of the events that
+    occurred in my fatherland, and may venture to say, with a troubled heart indeed, but nevertheless
+    truthfully, that I have done nothing to make myself unworthy of Your Royal Majesty's highest grace.
+  flagged:
+  - de: Anweisung Anweisungen
+    en: direction, directions
+- page: 4
+  confidence: high
+  marker_count: 1
+  en: 'I pray to God for the preservation of Your Excellency''s precious life, and remain to my last [uncertain:
+    breath] in most submissive veneration
+
+    Your Excellency''s
+
+    Dresden,
+
+    19 December
+
+    1796.
+
+    humble
+
+    Michalina Prusimska'
+names: []
