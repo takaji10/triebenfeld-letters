@@ -6604,3 +6604,10 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - On this PC `verify_site.py` reports one link in `genealogy/node_modules` (a local folder, not in
   the repository); `literature_index.py --check` also stopped here on 38 unruled spellings that no
   holding added (2026-12-13): the site steps were run without it.
+- **A tool's failure told to the editor needs saying whose job it is** (the editor, 2026-12-13): the
+  38 unruled spellings of the literature index are Claude's to rule (match by match, in
+  literature/index.yml), not a to-do for the editor. Put a to-do only where the editor must act, and
+  say what is needed. Their publishing word for this session: push once both Nr. 1413 and Nr. 4680
+  are done.
+- **The 1817 ministry fair hand** (Nr. 4680): two readers on five pages of a report differed only in
+  the money sign ("rtl." / "rthl.") and one catchword.
