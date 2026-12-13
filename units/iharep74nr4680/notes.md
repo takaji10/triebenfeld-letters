@@ -105,3 +105,7 @@ English, summaries and claim check, the site pieces; then push both holdings.
 15. 0040 right: the Princess to Hardenberg, 14 March 1818.
 The dates above are as read from the headings; check each against its page
 when rulings.yml is written.
+- 2026-12-13: the text is assembled (intake/assemble.py, 15 documents, 57 pages
+  with text; 0027 right is wholly struck) and the spot sheet of 12 rows put to
+  the editor (intake/spot_sheet.py). Next: apply the answers, unit.yml and
+  rulings.yml, English, summaries, claim check, site pieces, push both holdings.
