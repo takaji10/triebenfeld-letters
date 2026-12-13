@@ -103,4 +103,10 @@ Claude settles each difference on an enlarged crop.
 - Drafts 0010 right, 0011 left and 0014 right: settled. 0014 is stained and
   keeps several doubtful words, among them the family name ("Prudzinska[?]"
   in the first line, "Prusinska" lower down).
+- Drafts 0019, 0020, 0021 and 0030 right: settled. 0020 is faint; its
+  signature is not Goetz's and stays doubtful.
+
+Every written page of Nr. 1413 now has a settled reading. Still to do: the
+cover (0001), the spot sheet of doubtful words, the division into documents,
+and the joining of intake/reading/ into corpus.txt.
 
