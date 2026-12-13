@@ -17,6 +17,7 @@ fit:
   order: 1
   n: 5
   rms_m: 376.49
+  from: marks
   inverse_rms_px: 223.3
   residuals_m:
     mk-zagorow1841-002: 339.32

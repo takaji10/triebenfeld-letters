@@ -142,10 +142,13 @@ def main():
     # The label refs: the gazetteer item of each label may carry the
     # documents the appearance belongs to (the inscription of Łukom 1766:
     # the Ląd copy-book's two documents).
-    refs_of = {}
+    refs_of, doubt_of = {}, {}
     for g in gaz.values():
         for item in (g.get('maps') or []):
             if item.get('label'):
+                if str(item.get('note') or '').startswith('uncertain'):
+                    doubt_of[item['label']] = (item['note'], item.get('note_de')
+                                               or item['note'].replace('uncertain', 'unsicher', 1))
                 refs_of[item['label']] = item.get('refs') or []
 
     # The survey's cemeteries are map places too (the editor, 2026-12-02): a label with
@@ -189,6 +192,8 @@ def main():
                 'shows_en': SHOWS_EN.get(LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')), LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows'))) if role == 'place' else None,
                 'shows_de': SHOWS_DE.get(LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')), LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows'))) if role == 'place' else None,
                 'note': lb.get('note'),
+                'doubt_en': doubt_of.get(lid, (None, None))[0],
+                'doubt_de': doubt_of.get(lid, (None, None))[1],
                 'point': label_point(lb, crop),
                 'crop': f'/assets/maps/crops/{key}/{lid}.jpg' if role != 'boundary' else None,
                 'lat': pp.get('lat'),
@@ -389,6 +394,7 @@ def main():
                 'in_project': inproj,
                 'form': item.get('form'),
                 'note': item.get('note'),
+                'note_de': item.get('note_de') or ('unsicher' if item.get('note') == 'uncertain' else None),
                 'label': lid,
                 'crop': (f'/assets/maps/crops/{item["map"]}/{lid}.jpg'
                          if inproj and lid else None),

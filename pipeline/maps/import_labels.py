@@ -256,6 +256,14 @@ def main():
     gaz = load_gazetteer()
     data = json.loads(saved.read_text(encoding="utf-8"))
     cems = {c['slug'] for c in (read_yaml(ROOT / 'site' / '_data' / 'cemeteries_list.yml') or [])}
+    # maps/<key>/links.yml: which place a label is, where the editor has since
+    # ruled otherwise than the saved file says ({label id: gazetteer slug}).
+    ruled = ROOT / "maps" / key / "links.yml"
+    if ruled.is_file():
+        links = read_yaml(ruled) or {}
+        for lb in data.get("labels") or []:
+            if lb.get("id") in links:
+                lb["place"], lb["new_place"] = links[lb["id"]], None
     errs = validate(m, data, gaz, cems)
     if errs:
         die("the saved file has problems:\n  - " + "\n  - ".join(errs))

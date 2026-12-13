@@ -27,6 +27,7 @@ fit:
   order: 1
   n: 24
   rms_m: 345.13
+  from: marks
   inverse_rms_px: 32.8
   residuals_m:
     mk-gilly1802-006: 317.49

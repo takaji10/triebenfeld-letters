@@ -50,6 +50,7 @@ fit:
   order: 1
   n: 4
   rms_m: 41.19
+  from: mapwarper
   inverse_rms_px: 46.5
   residuals_m:
     mw690753: 27.89

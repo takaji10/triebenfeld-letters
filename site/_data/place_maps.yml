@@ -10,6 +10,7 @@ adamierz:
     in_project: true
     form: Jadamierz Hol.
     note: null
+    note_de: null
     label: gilly1802-115
     crop: /assets/maps/crops/gilly1802/gilly1802-115.jpg
     refs: []
@@ -19,6 +20,7 @@ adamierz:
     in_project: true
     form: Adamierz
     note: null
+    note_de: null
     label: reymann1834-041
     crop: /assets/maps/crops/reymann1834/reymann1834-041.jpg
     refs: []
@@ -28,6 +30,7 @@ adamierz:
     in_project: true
     form: Adamierz
     note: null
+    note_de: null
     label: richter1843-095
     crop: /assets/maps/crops/richter1843/richter1843-095.jpg
     refs: []
@@ -37,6 +40,7 @@ adamierz:
     in_project: true
     form: Adamierz
     note: null
+    note_de: null
     label: trojwiorstowki1880-078
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-078.jpg
     refs: []
@@ -46,6 +50,7 @@ adamierz:
     in_project: true
     form: Adamierz
     note: null
+    note_de: null
     label: messtischblatt1940-067
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-067.jpg
     refs: []
@@ -55,6 +60,7 @@ adamierz:
     in_project: true
     form: Adamierz
     note: null
+    note_de: null
     label: slupca1957-196
     crop: /assets/maps/crops/slupca1957/slupca1957-196.jpg
     refs: []
@@ -64,6 +70,7 @@ adamierz:
     in_project: true
     form: Adamierz
     note: null
+    note_de: null
     label: ams1962-012
     crop: /assets/maps/crops/ams1962/ams1962-012.jpg
     refs: []
@@ -97,6 +104,7 @@ anielewo:
     in_project: true
     form: Engelfingen
     note: null
+    note_de: null
     label: reymann1834-049
     crop: /assets/maps/crops/reymann1834/reymann1834-049.jpg
     refs: []
@@ -106,6 +114,7 @@ anielewo:
     in_project: true
     form: Kol. Jngelfingen
     note: null
+    note_de: null
     label: richter1843-104
     crop: /assets/maps/crops/richter1843/richter1843-104.jpg
     refs: []
@@ -115,6 +124,7 @@ anielewo:
     in_project: true
     form: Jngelfęgen
     note: null
+    note_de: null
     label: trojwiorstowki1880-072
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-072.jpg
     refs: []
@@ -124,6 +134,7 @@ anielewo:
     in_project: true
     form: Колонія Ингельфингенъ
     note: null
+    note_de: null
     label: mapadrogi1890-030
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-030.jpg
     refs: []
@@ -133,6 +144,7 @@ anielewo:
     in_project: true
     form: Anielewo
     note: null
+    note_de: null
     label: messtischblatt1940-051
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-051.jpg
     refs: []
@@ -142,6 +154,7 @@ anielewo:
     in_project: true
     form: Anielewo
     note: null
+    note_de: null
     label: slupca1957-058
     crop: /assets/maps/crops/slupca1957/slupca1957-058.jpg
     refs: []
@@ -151,6 +164,7 @@ anielewo:
     in_project: true
     form: Anielewo
     note: null
+    note_de: null
     label: ams1962-027
     crop: /assets/maps/crops/ams1962/ams1962-027.jpg
     refs: []
@@ -184,6 +198,7 @@ augustinow:
     in_project: true
     form: Hol. Augustinow
     note: null
+    note_de: null
     label: reymann1834-003
     crop: /assets/maps/crops/reymann1834/reymann1834-003.jpg
     refs: []
@@ -193,6 +208,7 @@ augustinow:
     in_project: true
     form: Kol. Augustinow
     note: null
+    note_de: null
     label: richter1843-121
     crop: /assets/maps/crops/richter1843/richter1843-121.jpg
     refs: []
@@ -202,6 +218,7 @@ augustinow:
     in_project: true
     form: Augustynow
     note: null
+    note_de: null
     label: trojwiorstowki1880-012
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-012.jpg
     refs: []
@@ -211,6 +228,7 @@ augustinow:
     in_project: true
     form: Августинувъ
     note: null
+    note_de: null
     label: mapadrogi1890-016
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-016.jpg
     refs: []
@@ -220,6 +238,7 @@ augustinow:
     in_project: true
     form: Augustynów
     note: null
+    note_de: null
     label: messtischblatt1940-089
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-089.jpg
     refs: []
@@ -229,6 +248,7 @@ augustinow:
     in_project: true
     form: Augustynów
     note: null
+    note_de: null
     label: slupca1957-145
     crop: /assets/maps/crops/slupca1957/slupca1957-145.jpg
     refs: []
@@ -238,6 +258,7 @@ augustinow:
     in_project: true
     form: Augustynów
     note: null
+    note_de: null
     label: ams1962-039
     crop: /assets/maps/crops/ams1962/ams1962-039.jpg
     refs: []
@@ -271,6 +292,7 @@ bezslug:
     in_project: true
     form: null
     note: Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry
+    note_de: null
     label: gilly1802-034
     crop: /assets/maps/crops/gilly1802/gilly1802-034.jpg
     refs: []
@@ -280,6 +302,7 @@ bezslug:
     in_project: true
     form: Beźsług
     note: null
+    note_de: null
     label: richter1843-003
     crop: /assets/maps/crops/richter1843/richter1843-003.jpg
     refs: []
@@ -298,6 +321,7 @@ bialobrzeg:
     in_project: true
     form: Bialobrzeg
     note: null
+    note_de: null
     label: reymann1834-110
     crop: /assets/maps/crops/reymann1834/reymann1834-110.jpg
     refs: []
@@ -307,6 +331,7 @@ bialobrzeg:
     in_project: true
     form: Białobrżeg
     note: null
+    note_de: null
     label: richter1843-164
     crop: /assets/maps/crops/richter1843/richter1843-164.jpg
     refs: []
@@ -316,6 +341,7 @@ bialobrzeg:
     in_project: true
     form: Białobrzely
     note: null
+    note_de: null
     label: trojwiorstowki1880-104
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-104.jpg
     refs: []
@@ -325,6 +351,7 @@ bialobrzeg:
     in_project: true
     form: Бялобржегъ
     note: null
+    note_de: null
     label: mapadrogi1890-078
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-078.jpg
     refs: []
@@ -334,6 +361,7 @@ bialobrzeg:
     in_project: true
     form: Białobrzeg
     note: null
+    note_de: null
     label: messtischblatt1940-075
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-075.jpg
     refs: []
@@ -343,6 +371,7 @@ bialobrzeg:
     in_project: true
     form: Białobrzeg
     note: null
+    note_de: null
     label: slupca1957-015
     crop: /assets/maps/crops/slupca1957/slupca1957-015.jpg
     refs: []
@@ -352,6 +381,7 @@ bialobrzeg:
     in_project: true
     form: Białobrzeg
     note: null
+    note_de: null
     label: ams1962-111
     crop: /assets/maps/crops/ams1962/ams1962-111.jpg
     refs: []
@@ -385,6 +415,7 @@ bialobrzeg-mlyn:
     in_project: true
     form: Młyn Białobrzeg
     note: null
+    note_de: null
     label: perthees1798-064
     crop: /assets/maps/crops/perthees1798/perthees1798-064.jpg
     refs: []
@@ -394,6 +425,7 @@ bialobrzeg-mlyn:
     in_project: true
     form: Biallobrzeg M.
     note: null
+    note_de: null
     label: gilly1802-121
     crop: /assets/maps/crops/gilly1802/gilly1802-121.jpg
     refs: []
@@ -403,6 +435,7 @@ bialobrzeg-mlyn:
     in_project: true
     form: Białobrzeg M.
     note: null
+    note_de: null
     label: reymann1834-112
     crop: /assets/maps/crops/reymann1834/reymann1834-112.jpg
     refs: []
@@ -424,6 +457,7 @@ bieganszczyzna:
     in_project: true
     form: null
     note: Only one map noted these features
+    note_de: null
     label: richter1843-005
     crop: /assets/maps/crops/richter1843/richter1843-005.jpg
     refs: []
@@ -439,6 +473,7 @@ biskupice-karczma:
     in_project: true
     form: Biskupski
     note: Appeared (erroneously?) north of the southern part of Trąbczyńskie Stare Olędry
+    note_de: null
     label: perthees1798-002
     crop: /assets/maps/crops/perthees1798/perthees1798-002.jpg
     refs: []
@@ -448,6 +483,7 @@ biskupice-karczma:
     in_project: true
     form: Biskupice
     note: labelled as a tavern and field belonging to Biskupice [estate]
+    note_de: null
     label: pambo1803-002
     crop: /assets/maps/crops/pambo1803/pambo1803-002.jpg
     refs: []
@@ -457,6 +493,7 @@ biskupice-karczma:
     in_project: true
     form: Biskupicer Kr[ug]
     note: null
+    note_de: null
     label: gilly1802-003
     crop: /assets/maps/crops/gilly1802/gilly1802-003.jpg
     refs: []
@@ -466,6 +503,7 @@ biskupice-karczma:
     in_project: false
     form: Biskupie
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -487,6 +525,7 @@ buda-wrabczynek:
     in_project: true
     form: Buda
     note: null
+    note_de: null
     label: reymann1834-106
     crop: /assets/maps/crops/reymann1834/reymann1834-106.jpg
     refs: []
@@ -502,6 +541,7 @@ budy:
     in_project: true
     form: Budy do Huty
     note: null
+    note_de: null
     label: lukom1766-002
     crop: /assets/maps/crops/lukom1766/lukom1766-002.jpg
     refs: []
@@ -511,6 +551,7 @@ budy:
     in_project: true
     form: Budy Łukomskie
     note: null
+    note_de: null
     label: hollring1804-002
     crop: /assets/maps/crops/hollring1804/hollring1804-002.jpg
     refs: []
@@ -520,6 +561,7 @@ budy:
     in_project: true
     form: Lukomskie budy
     note: null
+    note_de: null
     label: reymann1834-047
     crop: /assets/maps/crops/reymann1834/reymann1834-047.jpg
     refs: []
@@ -529,6 +571,7 @@ budy:
     in_project: true
     form: Lukamske Budy
     note: null
+    note_de: null
     label: richter1843-010
     crop: /assets/maps/crops/richter1843/richter1843-010.jpg
     refs: []
@@ -538,6 +581,7 @@ budy:
     in_project: true
     form: Лукомские Буды
     note: null
+    note_de: null
     label: mapadrogi1890-028
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-028.jpg
     refs: []
@@ -547,6 +591,7 @@ budy:
     in_project: true
     form: null
     note: as part of Huta Łukomska
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -577,6 +622,7 @@ bukowe:
     in_project: true
     form: Bukower Hol.
     note: null
+    note_de: null
     label: gilly1802-006
     crop: /assets/maps/crops/gilly1802/gilly1802-006.jpg
     refs: []
@@ -586,6 +632,7 @@ bukowe:
     in_project: true
     form: Bukowo
     note: null
+    note_de: null
     label: reymann1834-057
     crop: /assets/maps/crops/reymann1834/reymann1834-057.jpg
     refs: []
@@ -595,6 +642,7 @@ bukowe:
     in_project: true
     form: Bukowe
     note: null
+    note_de: null
     label: richter1843-133
     crop: /assets/maps/crops/richter1843/richter1843-133.jpg
     refs: []
@@ -604,6 +652,7 @@ bukowe:
     in_project: true
     form: Bukow
     note: null
+    note_de: null
     label: trojwiorstowki1880-084
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-084.jpg
     refs: []
@@ -613,6 +662,7 @@ bukowe:
     in_project: true
     form: Букове
     note: null
+    note_de: null
     label: mapadrogi1890-018
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-018.jpg
     refs: []
@@ -622,6 +672,7 @@ bukowe:
     in_project: true
     form: Bukowo
     note: null
+    note_de: null
     label: messtischblatt1940-123
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-123.jpg
     refs: []
@@ -631,6 +682,7 @@ bukowe:
     in_project: true
     form: Bukowo
     note: null
+    note_de: null
     label: slupca1957-076
     crop: /assets/maps/crops/slupca1957/slupca1957-076.jpg
     refs: []
@@ -640,6 +692,7 @@ bukowe:
     in_project: true
     form: Bukowo
     note: null
+    note_de: null
     label: ams1962-037
     crop: /assets/maps/crops/ams1962/ams1962-037.jpg
     refs: []
@@ -676,6 +729,7 @@ chrusciki:
     in_project: true
     form: Adelow
     note: null
+    note_de: null
     label: reymann1834-091
     crop: /assets/maps/crops/reymann1834/reymann1834-091.jpg
     refs: []
@@ -685,6 +739,7 @@ chrusciki:
     in_project: true
     form: Kol. Adelów
     note: null
+    note_de: null
     label: richter1843-087
     crop: /assets/maps/crops/richter1843/richter1843-087.jpg
     refs: []
@@ -694,6 +749,7 @@ chrusciki:
     in_project: true
     form: Adelhof
     note: null
+    note_de: null
     label: trojwiorstowki1880-120
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-120.jpg
     refs: []
@@ -703,6 +759,7 @@ chrusciki:
     in_project: true
     form: Chruściki
     note: null
+    note_de: null
     label: messtischblatt1940-111
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-111.jpg
     refs: []
@@ -712,6 +769,7 @@ chrusciki:
     in_project: true
     form: Chruściki
     note: null
+    note_de: null
     label: slupca1957-187
     crop: /assets/maps/crops/slupca1957/slupca1957-187.jpg
     refs: []
@@ -739,6 +797,7 @@ cygany:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: krolikow1800-003
     crop: /assets/maps/crops/krolikow1800/krolikow1800-003.jpg
     refs: []
@@ -755,6 +814,7 @@ czarna-struga:
     form: Frischfeuer
     note: A hammer mill (Ger. ) existed along the Czarna Struga river south of Mariantów and was depicted
       on
+    note_de: null
     label: gilly1802-009
     crop: /assets/maps/crops/gilly1802/gilly1802-009.jpg
     refs: []
@@ -764,6 +824,7 @@ czarna-struga:
     in_project: true
     form: Czarna Struga
     note: null
+    note_de: null
     label: richter1843-170
     crop: /assets/maps/crops/richter1843/richter1843-170.jpg
     refs: []
@@ -773,6 +834,7 @@ czarna-struga:
     in_project: true
     form: F. Czarna struga
     note: null
+    note_de: null
     label: trojwiorstowki1880-049
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-049.jpg
     refs: []
@@ -782,6 +844,7 @@ czarna-struga:
     in_project: true
     form: Czarna Struga
     note: null
+    note_de: null
     label: messtischblatt1940-035
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-035.jpg
     refs: []
@@ -791,6 +854,7 @@ czarna-struga:
     in_project: true
     form: Czarna Struga
     note: null
+    note_de: null
     label: slupca1957-166
     crop: /assets/maps/crops/slupca1957/slupca1957-166.jpg
     refs: []
@@ -800,6 +864,7 @@ czarna-struga:
     in_project: true
     form: Czarna Struga
     note: null
+    note_de: null
     label: ams1962-121
     crop: /assets/maps/crops/ams1962/ams1962-121.jpg
     refs: []
@@ -830,6 +895,7 @@ czarnybrod:
     in_project: true
     form: Holendry Czarnybrod
     note: null
+    note_de: null
     label: perthees1798-052
     crop: /assets/maps/crops/perthees1798/perthees1798-052.jpg
     refs: []
@@ -839,6 +905,7 @@ czarnybrod:
     in_project: true
     form: Czarnybrod Hol.
     note: null
+    note_de: null
     label: gilly1802-011
     crop: /assets/maps/crops/gilly1802/gilly1802-011.jpg
     refs: []
@@ -848,6 +915,7 @@ czarnybrod:
     in_project: true
     form: Czarny Brod
     note: null
+    note_de: null
     label: reymann1834-079
     crop: /assets/maps/crops/reymann1834/reymann1834-079.jpg
     refs: []
@@ -857,6 +925,7 @@ czarnybrod:
     in_project: true
     form: Kol. Czarnybrod
     note: null
+    note_de: null
     label: richter1843-012
     crop: /assets/maps/crops/richter1843/richter1843-012.jpg
     refs: []
@@ -866,6 +935,7 @@ czarnybrod:
     in_project: true
     form: Czarny Brod
     note: null
+    note_de: null
     label: trojwiorstowki1880-052
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-052.jpg
     refs: []
@@ -875,6 +945,7 @@ czarnybrod:
     in_project: true
     form: Czarny Bród
     note: null
+    note_de: null
     label: messtischblatt1940-115
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-115.jpg
     refs: []
@@ -884,6 +955,7 @@ czarnybrod:
     in_project: true
     form: Czarny Brod
     note: null
+    note_de: null
     label: bildplan1944-002
     crop: /assets/maps/crops/bildplan1944/bildplan1944-002.jpg
     refs: []
@@ -893,6 +965,7 @@ czarnybrod:
     in_project: true
     form: Czarny Bród
     note: null
+    note_de: null
     label: slupca1957-091
     crop: /assets/maps/crops/slupca1957/slupca1957-091.jpg
     refs: []
@@ -902,6 +975,7 @@ czarnybrod:
     in_project: true
     form: Czarny Bród
     note: null
+    note_de: null
     label: ams1962-071
     crop: /assets/maps/crops/ams1962/ams1962-071.jpg
     refs: []
@@ -941,6 +1015,7 @@ czerwonka:
     in_project: true
     form: null
     note: Appeared as a folwark
+    note_de: null
     label: kozlowski1861-003
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-003.jpg
     refs: []
@@ -950,6 +1025,7 @@ czerwonka:
     in_project: true
     form: Czerwaka
     note: null
+    note_de: null
     label: trojwiorstowki1880-128
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-128.jpg
     refs: []
@@ -968,6 +1044,7 @@ dluga-gorka:
     in_project: true
     form: Siodmagorka
     note: Possibly appeared as
+    note_de: null
     label: gilly1802-014
     crop: /assets/maps/crops/gilly1802/gilly1802-014.jpg
     refs: []
@@ -977,6 +1054,7 @@ dluga-gorka:
     in_project: true
     form: Długa Górka
     note: null
+    note_de: null
     label: reymann1834-031
     crop: /assets/maps/crops/reymann1834/reymann1834-031.jpg
     refs: []
@@ -986,6 +1064,7 @@ dluga-gorka:
     in_project: true
     form: Długa Górka
     note: null
+    note_de: null
     label: zagorow1841-004
     crop: /assets/maps/crops/zagorow1841/zagorow1841-004.jpg
     refs: []
@@ -995,6 +1074,7 @@ dluga-gorka:
     in_project: true
     form: Osada Dlugagórka
     note: null
+    note_de: null
     label: richter1843-008
     crop: /assets/maps/crops/richter1843/richter1843-008.jpg
     refs: []
@@ -1004,6 +1084,7 @@ dluga-gorka:
     in_project: true
     form: Długa Górka
     note: null
+    note_de: null
     label: messtischblatt1940-079
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-079.jpg
     refs: []
@@ -1013,6 +1094,7 @@ dluga-gorka:
     in_project: true
     form: Długa Górka
     note: null
+    note_de: null
     label: ams1962-101
     crop: /assets/maps/crops/ams1962/ams1962-101.jpg
     refs: []
@@ -1043,6 +1125,7 @@ drzewce:
     in_project: true
     form: Drziwza
     note: null
+    note_de: null
     label: vonpfau1770-003
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-003.jpg
     refs: []
@@ -1052,6 +1135,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: perthees1798-032
     crop: /assets/maps/crops/perthees1798/perthees1798-032.jpg
     refs: []
@@ -1061,6 +1145,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: gilly1802-082
     crop: /assets/maps/crops/gilly1802/gilly1802-082.jpg
     refs: []
@@ -1070,6 +1155,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: reymann1834-059
     crop: /assets/maps/crops/reymann1834/reymann1834-059.jpg
     refs: []
@@ -1079,6 +1165,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: richter1843-124
     crop: /assets/maps/crops/richter1843/richter1843-124.jpg
     refs: []
@@ -1088,6 +1175,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: trojwiorstowki1880-086
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-086.jpg
     refs: []
@@ -1097,6 +1185,7 @@ drzewce:
     in_project: true
     form: Джевце
     note: null
+    note_de: null
     label: mapadrogi1890-014
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-014.jpg
     refs: []
@@ -1106,6 +1195,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: messtischblatt1940-087
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-087.jpg
     refs: []
@@ -1115,6 +1205,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: slupca1957-148
     crop: /assets/maps/crops/slupca1957/slupca1957-148.jpg
     refs: []
@@ -1124,6 +1215,7 @@ drzewce:
     in_project: true
     form: Drzewce
     note: null
+    note_de: null
     label: ams1962-047
     crop: /assets/maps/crops/ams1962/ams1962-047.jpg
     refs: []
@@ -1166,6 +1258,7 @@ drzezgi:
     in_project: true
     form: Dręzgi
     note: null
+    note_de: null
     label: trabczyn1790-012
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-012.jpg
     refs: []
@@ -1175,6 +1268,7 @@ drzezgi:
     in_project: true
     form: Drzęzgi
     note: Only one map noted this feature
+    note_de: null
     label: reymann1834-005
     crop: /assets/maps/crops/reymann1834/reymann1834-005.jpg
     refs: []
@@ -1193,6 +1287,7 @@ dziadolina:
     in_project: true
     form: Dziadowy
     note: null
+    note_de: null
     label: gilly1802-017
     crop: /assets/maps/crops/gilly1802/gilly1802-017.jpg
     refs: []
@@ -1202,6 +1297,7 @@ dziadolina:
     in_project: true
     form: Dziadulina
     note: as a forest called
+    note_de: null
     label: kozlowski1861-005
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-005.jpg
     refs: []
@@ -1212,6 +1308,7 @@ dziadolina:
     form: osada
     note: Listed as a settlement (Pl. ) in the Geographical Dictionary of the Kingdom of Poland in 1881
       and shown on
+    note_de: null
     label: trojwiorstowki1880-064
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-064.jpg
     refs: []
@@ -1221,6 +1318,7 @@ dziadolina:
     in_project: true
     form: Dziadolina
     note: null
+    note_de: null
     label: pelzucki1896-004
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-004.jpg
     refs: []
@@ -1245,6 +1343,7 @@ garbin:
     in_project: true
     form: null
     note: Only one map noted this feature, as a field
+    note_de: null
     label: kozlowski1861-007
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-007.jpg
     refs: []
@@ -1260,6 +1359,7 @@ glinianki:
     in_project: true
     form: Glinianki
     note: Only one map noted this feature
+    note_de: null
     label: pelzucki1896-002
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-002.jpg
     refs: []
@@ -1269,6 +1369,7 @@ glinianki:
     in_project: true
     form: Glinianki
     note: null
+    note_de: null
     label: messtischblatt1940-065
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-065.jpg
     refs: []
@@ -1278,6 +1379,7 @@ glinianki:
     in_project: true
     form: Glinianki
     note: null
+    note_de: null
     label: slupca1957-050
     crop: /assets/maps/crops/slupca1957/slupca1957-050.jpg
     refs: []
@@ -1287,6 +1389,7 @@ glinianki:
     in_project: true
     form: Glinianki
     note: null
+    note_de: null
     label: ams1962-006
     crop: /assets/maps/crops/ams1962/ams1962-006.jpg
     refs: []
@@ -1311,6 +1414,7 @@ grabina:
     in_project: true
     form: Osada Grabina
     note: null
+    note_de: null
     label: richter1843-014
     crop: /assets/maps/crops/richter1843/richter1843-014.jpg
     refs: []
@@ -1320,6 +1424,7 @@ grabina:
     in_project: true
     form: Grabina
     note: null
+    note_de: null
     label: kozlowski1861-067
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-067.jpg
     refs: []
@@ -1329,6 +1434,7 @@ grabina:
     in_project: true
     form: Grabina
     note: null
+    note_de: null
     label: trojwiorstowki1880-034
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-034.jpg
     refs: []
@@ -1338,6 +1444,7 @@ grabina:
     in_project: true
     form: Грабина
     note: null
+    note_de: null
     label: mapadrogi1890-032
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-032.jpg
     refs: []
@@ -1347,6 +1454,7 @@ grabina:
     in_project: true
     form: Grabina
     note: null
+    note_de: null
     label: pelzucki1896-014
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-014.jpg
     refs: []
@@ -1356,6 +1464,7 @@ grabina:
     in_project: true
     form: Grabina
     note: null
+    note_de: null
     label: slupca1957-112
     crop: /assets/maps/crops/slupca1957/slupca1957-112.jpg
     refs: []
@@ -1365,6 +1474,7 @@ grabina:
     in_project: true
     form: Grabina
     note: null
+    note_de: null
     label: ams1962-057
     crop: /assets/maps/crops/ams1962/ams1962-057.jpg
     refs: []
@@ -1398,6 +1508,7 @@ gradzen-las:
     in_project: true
     form: null
     note: First appeared on
+    note_de: null
     label: messtischblatt1940-013
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-013.jpg
     refs: []
@@ -1407,6 +1518,7 @@ gradzen-las:
     in_project: true
     form: Grądzeń-Las
     note: null
+    note_de: null
     label: slupca1957-067
     crop: /assets/maps/crops/slupca1957/slupca1957-067.jpg
     refs: []
@@ -1416,6 +1528,7 @@ gradzen-las:
     in_project: true
     form: Grądzeń-Las
     note: null
+    note_de: null
     label: ams1962-021
     crop: /assets/maps/crops/ams1962/ams1962-021.jpg
     refs: []
@@ -1437,6 +1550,7 @@ gradzyn:
     in_project: true
     form: Grązien
     note: null
+    note_de: null
     label: lukom1766-004
     crop: /assets/maps/crops/lukom1766/lukom1766-004.jpg
     refs: []
@@ -1446,6 +1560,7 @@ gradzyn:
     in_project: true
     form: Pustkowie Grądzin
     note: null
+    note_de: null
     label: perthees1798-004
     crop: /assets/maps/crops/perthees1798/perthees1798-004.jpg
     refs: []
@@ -1455,6 +1570,7 @@ gradzyn:
     in_project: true
     form: Grondzyn
     note: null
+    note_de: null
     label: gilly1802-020
     crop: /assets/maps/crops/gilly1802/gilly1802-020.jpg
     refs: []
@@ -1464,6 +1580,7 @@ gradzyn:
     in_project: true
     form: Haulanderei Grądzyn
     note: as part of the Kopojno estate
+    note_de: null
     label: hollring1804-004
     crop: /assets/maps/crops/hollring1804/hollring1804-004.jpg
     refs: []
@@ -1473,6 +1590,7 @@ gradzyn:
     in_project: true
     form: Gradzin
     note: null
+    note_de: null
     label: reymann1834-055
     crop: /assets/maps/crops/reymann1834/reymann1834-055.jpg
     refs: []
@@ -1482,6 +1600,7 @@ gradzyn:
     in_project: true
     form: Grazin
     note: with a customs office as
+    note_de: null
     label: richter1843-016
     crop: /assets/maps/crops/richter1843/richter1843-016.jpg
     refs: []
@@ -1491,6 +1610,7 @@ gradzyn:
     in_project: false
     form: Hol. Grądzeń
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -1500,6 +1620,7 @@ gradzyn:
     in_project: true
     form: Grądzeń
     note: null
+    note_de: null
     label: messtischblatt1940-055
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-055.jpg
     refs: []
@@ -1509,6 +1630,7 @@ gradzyn:
     in_project: true
     form: Grądzeń
     note: null
+    note_de: null
     label: slupca1957-061
     crop: /assets/maps/crops/slupca1957/slupca1957-061.jpg
     refs: []
@@ -1518,6 +1640,7 @@ gradzyn:
     in_project: true
     form: Grądzeń
     note: null
+    note_de: null
     label: ams1962-023
     crop: /assets/maps/crops/ams1962/ams1962-023.jpg
     refs: []
@@ -1549,21 +1672,6 @@ gradzyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-023
-hollendry-lukom:
-  appearances:
-  - map: vonpfau1770
-    cited_as: von Pfau 1770
-    year: 1770
-    in_project: true
-    form: Hollendry
-    note: null
-    label: vonpfau1770-049
-    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-049.jpg
-    refs: []
-  maps_on_site:
-  - map: vonpfau1770
-    cited_as: von Pfau 1770
-    label: vonpfau1770-049
 huta-lukomska:
   appearances:
   - map: lukom1766
@@ -1572,8 +1680,21 @@ huta-lukomska:
     in_project: true
     form: Huta
     note: null
+    note_de: null
     label: lukom1766-006
     crop: /assets/maps/crops/lukom1766/lukom1766-006.jpg
+    refs: []
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    year: 1770
+    in_project: true
+    form: Kuzoi
+    note: 'uncertain: "Kuzoi" could be derived from Kuźnia, an ironworks, which would likely have existed
+      at Huta Łukomska'
+    note_de: 'unsicher: „Kuzoi“ könnte von Kuźnia, Eisenhütte, abgeleitet sein; eine solche gab es in
+      Huta Łukomska wahrscheinlich'
+    label: vonpfau1770-009
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-009.jpg
     refs: []
   - map: gilly1802
     cited_as: Gilly 1802
@@ -1581,6 +1702,7 @@ huta-lukomska:
     in_project: true
     form: Stara Huta
     note: null
+    note_de: null
     label: gilly1802-023
     crop: /assets/maps/crops/gilly1802/gilly1802-023.jpg
     refs: []
@@ -1590,6 +1712,7 @@ huta-lukomska:
     in_project: true
     form: Huta Lakomska
     note: null
+    note_de: null
     label: richter1843-018
     crop: /assets/maps/crops/richter1843/richter1843-018.jpg
     refs: []
@@ -1599,6 +1722,7 @@ huta-lukomska:
     in_project: false
     form: Stara Huta
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -1608,6 +1732,7 @@ huta-lukomska:
     in_project: true
     form: Guta
     note: null
+    note_de: null
     label: trojwiorstowki1880-070
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-070.jpg
     refs: []
@@ -1617,6 +1742,7 @@ huta-lukomska:
     in_project: true
     form: Lukomska Huta
     note: null
+    note_de: null
     label: messtischblatt1940-053
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-053.jpg
     refs: []
@@ -1626,6 +1752,7 @@ huta-lukomska:
     in_project: true
     form: Łukomska Huta
     note: null
+    note_de: null
     label: slupca1957-064
     crop: /assets/maps/crops/slupca1957/slupca1957-064.jpg
     refs: []
@@ -1635,6 +1762,7 @@ huta-lukomska:
     in_project: true
     form: Łukomska Huta
     note: null
+    note_de: null
     label: ams1962-025
     crop: /assets/maps/crops/ams1962/ams1962-025.jpg
     refs: []
@@ -1642,6 +1770,9 @@ huta-lukomska:
   - map: lukom1766
     cited_as: Łukom 1766
     label: lukom1766-006
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    label: vonpfau1770-009
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-023
@@ -1668,6 +1799,7 @@ huta-trabczynska:
     in_project: true
     form: Stara Huta Olędry
     note: null
+    note_de: null
     label: reymann1834-075
     crop: /assets/maps/crops/reymann1834/reymann1834-075.jpg
     refs: []
@@ -1677,6 +1809,7 @@ huta-trabczynska:
     in_project: true
     form: H.[olendry] Stara Huta
     note: null
+    note_de: null
     label: richter1843-020
     crop: /assets/maps/crops/richter1843/richter1843-020.jpg
     refs: []
@@ -1686,6 +1819,7 @@ huta-trabczynska:
     in_project: false
     form: Stara Huta
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -1695,6 +1829,7 @@ huta-trabczynska:
     in_project: true
     form: Huta
     note: null
+    note_de: null
     label: kozlowski1861-053
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-053.jpg
     refs: []
@@ -1704,6 +1839,7 @@ huta-trabczynska:
     in_project: true
     form: Huta
     note: null
+    note_de: null
     label: trojwiorstowki1880-046
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-046.jpg
     refs: []
@@ -1713,6 +1849,7 @@ huta-trabczynska:
     in_project: true
     form: Стара Гута
     note: null
+    note_de: null
     label: mapadrogi1890-036
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-036.jpg
     refs: []
@@ -1722,6 +1859,7 @@ huta-trabczynska:
     in_project: true
     form: Trąbczynska-Huta
     note: null
+    note_de: null
     label: messtischblatt1940-015
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-015.jpg
     refs: []
@@ -1731,6 +1869,7 @@ huta-trabczynska:
     in_project: true
     form: Trąbczyńska-Huta
     note: null
+    note_de: null
     label: slupca1957-097
     crop: /assets/maps/crops/slupca1957/slupca1957-097.jpg
     refs: []
@@ -1740,6 +1879,7 @@ huta-trabczynska:
     in_project: true
     form: Trąbczyńska Huta
     note: null
+    note_de: null
     label: ams1962-067
     crop: /assets/maps/crops/ams1962/ams1962-067.jpg
     refs: []
@@ -1776,6 +1916,7 @@ imielanka:
     in_project: true
     form: Jemielanka
     note: null
+    note_de: null
     label: reymann1834-035
     crop: /assets/maps/crops/reymann1834/reymann1834-035.jpg
     refs: []
@@ -1785,6 +1926,7 @@ imielanka:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: richter1843-022
     crop: /assets/maps/crops/richter1843/richter1843-022.jpg
     refs: []
@@ -1794,6 +1936,7 @@ imielanka:
     in_project: true
     form: G. Jmelno
     note: null
+    note_de: null
     label: trojwiorstowki1880-132
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-132.jpg
     refs: []
@@ -1803,6 +1946,7 @@ imielanka:
     in_project: true
     form: Kol. Imielno
     note: Possibly
+    note_de: null
     label: messtischblatt1940-017
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-017.jpg
     refs: []
@@ -1812,6 +1956,7 @@ imielanka:
     in_project: true
     form: Imielano
     note: null
+    note_de: null
     label: slupca1957-035
     crop: /assets/maps/crops/slupca1957/slupca1957-035.jpg
     refs: []
@@ -1821,6 +1966,7 @@ imielanka:
     in_project: true
     form: Kolonja Imielno
     note: null
+    note_de: null
     label: ams1962-043
     crop: /assets/maps/crops/ams1962/ams1962-043.jpg
     refs: []
@@ -1851,6 +1997,7 @@ imielno:
     in_project: true
     form: Dezerta Jemielno
     note: 'shown as deserted (the entry: "dezerta is Polish for an abandoned place")'
+    note_de: null
     label: lukom1766-009
     crop: /assets/maps/crops/lukom1766/lukom1766-009.jpg
     refs: []
@@ -1860,6 +2007,7 @@ imielno:
     in_project: true
     form: Jemielna
     note: null
+    note_de: null
     label: reymann1834-037
     crop: /assets/maps/crops/reymann1834/reymann1834-037.jpg
     refs: []
@@ -1869,6 +2017,7 @@ imielno:
     in_project: true
     form: Imielno
     note: null
+    note_de: null
     label: zagorow1841-006
     crop: /assets/maps/crops/zagorow1841/zagorow1841-006.jpg
     refs: []
@@ -1878,6 +2027,7 @@ imielno:
     in_project: true
     form: Iemielna
     note: null
+    note_de: null
     label: richter1843-024
     crop: /assets/maps/crops/richter1843/richter1843-024.jpg
     refs: []
@@ -1887,6 +2037,7 @@ imielno:
     in_project: true
     form: Jmelno
     note: null
+    note_de: null
     label: trojwiorstowki1880-080
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-080.jpg
     refs: []
@@ -1896,6 +2047,7 @@ imielno:
     in_project: true
     form: Imielno
     note: null
+    note_de: null
     label: messtischblatt1940-125
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-125.jpg
     refs: []
@@ -1905,6 +2057,7 @@ imielno:
     in_project: true
     form: Imielno
     note: null
+    note_de: null
     label: slupca1957-032
     crop: /assets/maps/crops/slupca1957/slupca1957-032.jpg
     refs: []
@@ -1914,6 +2067,7 @@ imielno:
     in_project: true
     form: Imielno
     note: null
+    note_de: null
     label: ams1962-041
     crop: /assets/maps/crops/ams1962/ams1962-041.jpg
     refs: []
@@ -1950,6 +2104,7 @@ jasniczy:
     in_project: true
     form: Jasniczy
     note: null
+    note_de: null
     label: richter1843-161
     crop: /assets/maps/crops/richter1843/richter1843-161.jpg
     refs: []
@@ -1965,6 +2120,7 @@ jeziorko:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: richter1843-026
     crop: /assets/maps/crops/richter1843/richter1843-026.jpg
     refs: []
@@ -1974,6 +2130,7 @@ jeziorko:
     in_project: true
     form: Jeziorko
     note: null
+    note_de: null
     label: trojwiorstowki1880-090
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-090.jpg
     refs: []
@@ -1983,6 +2140,7 @@ jeziorko:
     in_project: true
     form: Jeziorko
     note: null
+    note_de: null
     label: slupca1957-027
     crop: /assets/maps/crops/slupca1957/slupca1957-027.jpg
     refs: []
@@ -1992,6 +2150,7 @@ jeziorko:
     in_project: true
     form: Jeziorko
     note: null
+    note_de: null
     label: ams1962-097
     crop: /assets/maps/crops/ams1962/ams1962-097.jpg
     refs: []
@@ -2016,6 +2175,7 @@ kirchol:
     in_project: true
     form: null
     note: First appeared on
+    note_de: null
     label: messtischblatt1940-019
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-019.jpg
     refs: []
@@ -2025,6 +2185,7 @@ kirchol:
     in_project: true
     form: Kirhol
     note: null
+    note_de: null
     label: slupca1957-038
     crop: /assets/maps/crops/slupca1957/slupca1957-038.jpg
     refs: []
@@ -2034,6 +2195,7 @@ kirchol:
     in_project: true
     form: Kirhol
     note: null
+    note_de: null
     label: ams1962-045
     crop: /assets/maps/crops/ams1962/ams1962-045.jpg
     refs: []
@@ -2055,6 +2217,7 @@ koczogowa:
     in_project: true
     form: Koczogowa
     note: Only one map noted this feature
+    note_de: null
     label: vonpfau1770-005
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-005.jpg
     refs: []
@@ -2064,6 +2227,7 @@ koczogowa:
     in_project: true
     form: null
     note: Possibly located at Łukom, which was recorded as having a mill
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -2082,6 +2246,7 @@ kolonia-wrabczyn:
     in_project: true
     form: Kol. Wrąbczyn
     note: null
+    note_de: null
     label: richter1843-090
     crop: /assets/maps/crops/richter1843/richter1843-090.jpg
     refs: []
@@ -2091,6 +2256,7 @@ kolonia-wrabczyn:
     in_project: true
     form: Chol. Wrąbczyn
     note: null
+    note_de: null
     label: trojwiorstowki1880-102
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-102.jpg
     refs: []
@@ -2100,6 +2266,7 @@ kolonia-wrabczyn:
     in_project: true
     form: Колонія Вромбчинъ
     note: null
+    note_de: null
     label: mapadrogi1890-008
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-008.jpg
     refs: []
@@ -2121,6 +2288,7 @@ kopczyk:
     in_project: true
     form: Kopczyk
     note: null
+    note_de: null
     label: reymann1834-077
     crop: /assets/maps/crops/reymann1834/reymann1834-077.jpg
     refs: []
@@ -2130,6 +2298,7 @@ kopczyk:
     in_project: true
     form: Kar. Kopczyk
     note: null
+    note_de: null
     label: richter1843-109
     crop: /assets/maps/crops/richter1843/richter1843-109.jpg
     refs: []
@@ -2139,6 +2308,7 @@ kopczyk:
     in_project: true
     form: Bn H. Kapczik
     note: null
+    note_de: null
     label: trojwiorstowki1880-055
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-055.jpg
     refs: []
@@ -2160,6 +2330,7 @@ kopojno:
     in_project: true
     form: Kopaino
     note: null
+    note_de: null
     label: vonpfau1770-007
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-007.jpg
     refs: []
@@ -2169,6 +2340,7 @@ kopojno:
     in_project: true
     form: Kopanie
     note: null
+    note_de: null
     label: perthees1798-006
     crop: /assets/maps/crops/perthees1798/perthees1798-006.jpg
     refs: []
@@ -2178,6 +2350,7 @@ kopojno:
     in_project: true
     form: null
     note: with a windmill
+    note_de: null
     label: gilly1802-027
     crop: /assets/maps/crops/gilly1802/gilly1802-027.jpg
     refs: []
@@ -2187,6 +2360,7 @@ kopojno:
     in_project: true
     form: Kopoino
     note: null
+    note_de: null
     label: reymann1834-087
     crop: /assets/maps/crops/reymann1834/reymann1834-087.jpg
     refs: []
@@ -2196,6 +2370,7 @@ kopojno:
     in_project: true
     form: Kopojno
     note: null
+    note_de: null
     label: richter1843-069
     crop: /assets/maps/crops/richter1843/richter1843-069.jpg
     refs: []
@@ -2205,6 +2380,7 @@ kopojno:
     in_project: false
     form: Kopiec
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -2214,6 +2390,7 @@ kopojno:
     in_project: true
     form: Kopojno
     note: null
+    note_de: null
     label: trojwiorstowki1880-118
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-118.jpg
     refs: []
@@ -2223,6 +2400,7 @@ kopojno:
     in_project: true
     form: Копойно
     note: null
+    note_de: null
     label: mapadrogi1890-062
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-062.jpg
     refs: []
@@ -2232,6 +2410,7 @@ kopojno:
     in_project: false
     form: null
     note: with a manor house
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -2241,6 +2420,7 @@ kopojno:
     in_project: true
     form: Kopojno
     note: null
+    note_de: null
     label: messtischblatt1940-109
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-109.jpg
     refs: []
@@ -2250,6 +2430,7 @@ kopojno:
     in_project: true
     form: Kopojno
     note: null
+    note_de: null
     label: slupca1957-160
     crop: /assets/maps/crops/slupca1957/slupca1957-160.jpg
     refs: []
@@ -2259,6 +2440,7 @@ kopojno:
     in_project: true
     form: Kopojno
     note: null
+    note_de: null
     label: ams1962-125
     crop: /assets/maps/crops/ams1962/ams1962-125.jpg
     refs: []
@@ -2301,6 +2483,7 @@ kopojno-parcele:
     in_project: true
     form: null
     note: Likely appeared in the later half of the 20th century (not present on
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -2316,6 +2499,7 @@ kosciolkow:
     in_project: true
     form: Koscialkowo
     note: null
+    note_de: null
     label: gilly1802-029
     crop: /assets/maps/crops/gilly1802/gilly1802-029.jpg
     refs: []
@@ -2325,6 +2509,7 @@ kosciolkow:
     in_project: true
     form: Kosciółki
     note: null
+    note_de: null
     label: reymann1834-007
     crop: /assets/maps/crops/reymann1834/reymann1834-007.jpg
     refs: []
@@ -2334,6 +2519,7 @@ kosciolkow:
     in_project: true
     form: Kościołków
     note: null
+    note_de: null
     label: zagorow1841-002
     crop: /assets/maps/crops/zagorow1841/zagorow1841-002.jpg
     refs: []
@@ -2343,6 +2529,7 @@ kosciolkow:
     in_project: true
     form: Kosciolkow
     note: null
+    note_de: null
     label: richter1843-092
     crop: /assets/maps/crops/richter1843/richter1843-092.jpg
     refs: []
@@ -2352,6 +2539,7 @@ kosciolkow:
     in_project: true
     form: Kosciolkow
     note: null
+    note_de: null
     label: trojwiorstowki1880-088
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-088.jpg
     refs: []
@@ -2361,6 +2549,7 @@ kosciolkow:
     in_project: true
     form: Косьцёлковъ
     note: null
+    note_de: null
     label: mapadrogi1890-012
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-012.jpg
     refs: []
@@ -2370,6 +2559,7 @@ kosciolkow:
     in_project: true
     form: Kościołków
     note: null
+    note_de: null
     label: messtischblatt1940-081
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-081.jpg
     refs: []
@@ -2379,6 +2569,7 @@ kosciolkow:
     in_project: true
     form: Kościołków
     note: null
+    note_de: null
     label: slupca1957-029
     crop: /assets/maps/crops/slupca1957/slupca1957-029.jpg
     refs: []
@@ -2388,6 +2579,7 @@ kosciolkow:
     in_project: true
     form: Kościołków
     note: null
+    note_de: null
     label: ams1962-099
     crop: /assets/maps/crops/ams1962/ams1962-099.jpg
     refs: []
@@ -2427,6 +2619,7 @@ koszelewska-laka:
     in_project: true
     form: Kozialewskalonka
     note: null
+    note_de: null
     label: gilly1802-032
     crop: /assets/maps/crops/gilly1802/gilly1802-032.jpg
     refs: []
@@ -2436,6 +2629,7 @@ koszelewska-laka:
     in_project: false
     form: null
     note: An inn was noted here
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -2445,6 +2639,7 @@ koszelewska-laka:
     in_project: true
     form: Hol. Koszelewska Ląka
     note: null
+    note_de: null
     label: richter1843-028
     crop: /assets/maps/crops/richter1843/richter1843-028.jpg
     refs: []
@@ -2454,6 +2649,7 @@ koszelewska-laka:
     in_project: false
     form: Kozialąka
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -2463,6 +2659,7 @@ koszelewska-laka:
     in_project: true
     form: Koszelewska Łąka
     note: null
+    note_de: null
     label: messtischblatt1940-057
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-057.jpg
     refs: []
@@ -2472,6 +2669,7 @@ koszelewska-laka:
     in_project: true
     form: Koszelewska Łąka
     note: null
+    note_de: null
     label: slupca1957-055
     crop: /assets/maps/crops/slupca1957/slupca1957-055.jpg
     refs: []
@@ -2481,6 +2679,7 @@ koszelewska-laka:
     in_project: true
     form: Koszelewska Łąka
     note: null
+    note_de: null
     label: ams1962-029
     crop: /assets/maps/crops/ams1962/ams1962-029.jpg
     refs: []
@@ -2508,6 +2707,7 @@ krolestwo:
     in_project: true
     form: null
     note: Likely appeared in the later half of the 20th century (not present on
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -2515,21 +2715,6 @@ krolestwo:
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
-kuzoi:
-  appearances:
-  - map: vonpfau1770
-    cited_as: von Pfau 1770
-    year: 1770
-    in_project: true
-    form: Kuzoi
-    note: Only one map noted this feature
-    label: vonpfau1770-009
-    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-009.jpg
-    refs: []
-  maps_on_site:
-  - map: vonpfau1770
-    cited_as: von Pfau 1770
-    label: vonpfau1770-009
 laski:
   appearances:
   - map: kozlowski1861
@@ -2538,6 +2723,7 @@ laski:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: kozlowski1861-009
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-009.jpg
     refs: []
@@ -2553,6 +2739,7 @@ lazinskie-oledry:
     in_project: true
     form: Lazinskie Hol.
     note: null
+    note_de: null
     label: reymann1834-009
     crop: /assets/maps/crops/reymann1834/reymann1834-009.jpg
     refs: []
@@ -2562,6 +2749,7 @@ lazinskie-oledry:
     in_project: true
     form: Hol. Lazinskie
     note: location erroneously switched with )
+    note_de: null
     label: richter1843-030
     crop: /assets/maps/crops/richter1843/richter1843-030.jpg
     refs: []
@@ -2571,6 +2759,7 @@ lazinskie-oledry:
     in_project: true
     form: Łazinskie [Kolonie]
     note: null
+    note_de: null
     label: kozlowski1861-011
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-011.jpg
     refs: []
@@ -2580,6 +2769,7 @@ lazinskie-oledry:
     in_project: true
     form: Hol. Łazinske
     note: null
+    note_de: null
     label: trojwiorstowki1880-040
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-040.jpg
     refs: []
@@ -2589,6 +2779,7 @@ lazinskie-oledry:
     in_project: true
     form: Лазинскіе Олендры
     note: null
+    note_de: null
     label: mapadrogi1890-038
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-038.jpg
     refs: []
@@ -2598,6 +2789,7 @@ lazinskie-oledry:
     in_project: true
     form: Łazińska Kolonja
     note: null
+    note_de: null
     label: messtischblatt1940-021
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-021.jpg
     refs: []
@@ -2607,6 +2799,7 @@ lazinskie-oledry:
     in_project: true
     form: Łazińska Kolonia
     note: null
+    note_de: null
     label: slupca1957-088
     crop: /assets/maps/crops/slupca1957/slupca1957-088.jpg
     refs: []
@@ -2616,6 +2809,7 @@ lazinskie-oledry:
     in_project: true
     form: Kolonja Łazińska
     note: null
+    note_de: null
     label: ams1962-065
     crop: /assets/maps/crops/ams1962/ams1962-065.jpg
     refs: []
@@ -2652,6 +2846,7 @@ lazy-trabczyn:
     in_project: true
     form: Lase
     note: null
+    note_de: null
     label: vonpfau1770-011
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-011.jpg
     refs: []
@@ -2661,6 +2856,7 @@ lazy-trabczyn:
     in_project: true
     form: Lasy
     note: null
+    note_de: null
     label: trabczyn1790-002
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-002.jpg
     refs: []
@@ -2670,6 +2866,7 @@ lazy-trabczyn:
     in_project: true
     form: Lazy
     note: null
+    note_de: null
     label: perthees1798-050
     crop: /assets/maps/crops/perthees1798/perthees1798-050.jpg
     refs: []
@@ -2679,6 +2876,7 @@ lazy-trabczyn:
     in_project: true
     form: Lazy
     note: null
+    note_de: null
     label: gilly1802-091
     crop: /assets/maps/crops/gilly1802/gilly1802-091.jpg
     refs: []
@@ -2688,6 +2886,7 @@ lazy-trabczyn:
     in_project: true
     form: Łazy
     note: null
+    note_de: null
     label: richter1843-139
     crop: /assets/maps/crops/richter1843/richter1843-139.jpg
     refs: []
@@ -2697,6 +2896,7 @@ lazy-trabczyn:
     in_project: true
     form: Łazy
     note: null
+    note_de: null
     label: kozlowski1861-043
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-043.jpg
     refs: []
@@ -2706,6 +2906,7 @@ lazy-trabczyn:
     in_project: true
     form: Łazy
     note: null
+    note_de: null
     label: trojwiorstowki1880-126
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-126.jpg
     refs: []
@@ -2715,6 +2916,7 @@ lazy-trabczyn:
     in_project: true
     form: Лазы
     note: null
+    note_de: null
     label: mapadrogi1890-040
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-040.jpg
     refs: []
@@ -2724,6 +2926,7 @@ lazy-trabczyn:
     in_project: true
     form: Łazy
     note: null
+    note_de: null
     label: messtischblatt1940-011
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-011.jpg
     refs: []
@@ -2733,6 +2936,7 @@ lazy-trabczyn:
     in_project: true
     form: Łazy
     note: null
+    note_de: null
     label: slupca1957-109
     crop: /assets/maps/crops/slupca1957/slupca1957-109.jpg
     refs: []
@@ -2742,6 +2946,7 @@ lazy-trabczyn:
     in_project: true
     form: Łazy
     note: null
+    note_de: null
     label: ams1962-061
     crop: /assets/maps/crops/ams1962/ams1962-061.jpg
     refs: []
@@ -2787,6 +2992,7 @@ lipowa-gorka:
     in_project: true
     form: Lipowa Górka
     note: null
+    note_de: null
     label: zagorow1841-010
     crop: /assets/maps/crops/zagorow1841/zagorow1841-010.jpg
     refs: []
@@ -2796,6 +3002,7 @@ lipowa-gorka:
     in_project: true
     form: Lipowa Górka
     note: null
+    note_de: null
     label: slupca1957-178
     crop: /assets/maps/crops/slupca1957/slupca1957-178.jpg
     refs: []
@@ -2805,6 +3012,7 @@ lipowa-gorka:
     in_project: true
     form: Lipowa Górka
     note: null
+    note_de: null
     label: ams1962-115
     crop: /assets/maps/crops/ams1962/ams1962-115.jpg
     refs: []
@@ -2826,6 +3034,7 @@ lomow:
     in_project: true
     form: Lomaw
     note: null
+    note_de: null
     label: lukom1766-012
     crop: /assets/maps/crops/lukom1766/lukom1766-012.jpg
     refs: []
@@ -2835,6 +3044,7 @@ lomow:
     in_project: true
     form: Lumowo
     note: null
+    note_de: null
     label: vonpfau1770-013
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-013.jpg
     refs: []
@@ -2844,6 +3054,7 @@ lomow:
     in_project: true
     form: Lumow
     note: null
+    note_de: null
     label: perthees1798-008
     crop: /assets/maps/crops/perthees1798/perthees1798-008.jpg
     refs: []
@@ -2853,6 +3064,7 @@ lomow:
     in_project: true
     form: null
     note: with a windmill
+    note_de: null
     label: gilly1802-037
     crop: /assets/maps/crops/gilly1802/gilly1802-037.jpg
     refs: []
@@ -2862,6 +3074,7 @@ lomow:
     in_project: true
     form: Łamowo
     note: null
+    note_de: null
     label: reymann1834-011
     crop: /assets/maps/crops/reymann1834/reymann1834-011.jpg
     refs: []
@@ -2871,6 +3084,7 @@ lomow:
     in_project: true
     form: Łomow
     note: null
+    note_de: null
     label: richter1843-136
     crop: /assets/maps/crops/richter1843/richter1843-136.jpg
     refs: []
@@ -2880,6 +3094,7 @@ lomow:
     in_project: true
     form: Łomów
     note: null
+    note_de: null
     label: trojwiorstowki1880-066
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-066.jpg
     refs: []
@@ -2889,6 +3104,7 @@ lomow:
     in_project: true
     form: Ломувъ
     note: null
+    note_de: null
     label: mapadrogi1890-026
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-026.jpg
     refs: []
@@ -2898,6 +3114,7 @@ lomow:
     in_project: true
     form: Łomowo
     note: null
+    note_de: null
     label: messtischblatt1940-049
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-049.jpg
     refs: []
@@ -2907,6 +3124,7 @@ lomow:
     in_project: true
     form: Łomów
     note: null
+    note_de: null
     label: slupca1957-070
     crop: /assets/maps/crops/slupca1957/slupca1957-070.jpg
     refs: []
@@ -2916,6 +3134,7 @@ lomow:
     in_project: true
     form: Łomowo
     note: null
+    note_de: null
     label: ams1962-019
     crop: /assets/maps/crops/ams1962/ams1962-019.jpg
     refs: []
@@ -2961,6 +3180,7 @@ ludwigslust:
     in_project: true
     form: Kolonia Ludwigslust
     note: null
+    note_de: null
     label: reymann1834-085
     crop: /assets/maps/crops/reymann1834/reymann1834-085.jpg
     refs: []
@@ -2970,6 +3190,7 @@ ludwigslust:
     in_project: true
     form: Kol. Ludwigslust
     note: null
+    note_de: null
     label: richter1843-072
     crop: /assets/maps/crops/richter1843/richter1843-072.jpg
     refs: []
@@ -2979,6 +3200,7 @@ ludwigslust:
     in_project: true
     form: Kol. Ludwigslust
     note: null
+    note_de: null
     label: trojwiorstowki1880-110
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-110.jpg
     refs: []
@@ -2988,6 +3210,7 @@ ludwigslust:
     in_project: true
     form: Колонія Людвигслюстъ
     note: null
+    note_de: null
     label: mapadrogi1890-068
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-068.jpg
     refs: []
@@ -2997,6 +3220,7 @@ ludwigslust:
     in_project: true
     form: null
     note: First appeared on
+    note_de: null
     label: messtischblatt1940-023
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-023.jpg
     refs: []
@@ -3006,6 +3230,7 @@ ludwigslust:
     in_project: true
     form: Mł. Las
     note: null
+    note_de: null
     label: slupca1957-181
     crop: /assets/maps/crops/slupca1957/slupca1957-181.jpg
     refs: []
@@ -3036,6 +3261,7 @@ lukom:
     in_project: true
     form: Lukom
     note: null
+    note_de: null
     label: lukom1766-014
     crop: /assets/maps/crops/lukom1766/lukom1766-014.jpg
     refs: []
@@ -3045,6 +3271,7 @@ lukom:
     in_project: true
     form: Lukom
     note: null
+    note_de: null
     label: perthees1798-030
     crop: /assets/maps/crops/perthees1798/perthees1798-030.jpg
     refs: []
@@ -3054,6 +3281,7 @@ lukom:
     in_project: true
     form: null
     note: with a chapel and water mill
+    note_de: null
     label: gilly1802-040
     crop: /assets/maps/crops/gilly1802/gilly1802-040.jpg
     refs: []
@@ -3063,6 +3291,7 @@ lukom:
     in_project: true
     form: Łukom
     note: with a tavern
+    note_de: null
     label: reymann1834-013
     crop: /assets/maps/crops/reymann1834/reymann1834-013.jpg
     refs: []
@@ -3072,6 +3301,7 @@ lukom:
     in_project: true
     form: null
     note: with a manor house
+    note_de: null
     label: richter1843-032
     crop: /assets/maps/crops/richter1843/richter1843-032.jpg
     refs: []
@@ -3081,6 +3311,7 @@ lukom:
     in_project: true
     form: Lukom
     note: null
+    note_de: null
     label: trojwiorstowki1880-068
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-068.jpg
     refs: []
@@ -3090,6 +3321,7 @@ lukom:
     in_project: true
     form: Лукомъ
     note: null
+    note_de: null
     label: mapadrogi1890-020
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-020.jpg
     refs: []
@@ -3099,6 +3331,7 @@ lukom:
     in_project: true
     form: D. Lukom
     note: null
+    note_de: null
     label: messtischblatt1940-121
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-121.jpg
     refs: []
@@ -3108,6 +3341,7 @@ lukom:
     in_project: true
     form: Łukom
     note: null
+    note_de: null
     label: slupca1957-079
     crop: /assets/maps/crops/slupca1957/slupca1957-079.jpg
     refs: []
@@ -3117,6 +3351,7 @@ lukom:
     in_project: true
     form: Dwór Łukom
     note: null
+    note_de: null
     label: ams1962-035
     crop: /assets/maps/crops/ams1962/ams1962-035.jpg
     refs: []
@@ -3159,6 +3394,7 @@ lukomskie-oledry:
     in_project: true
     form: null
     note: First appeared on
+    note_de: null
     label: perthees1798-010
     crop: /assets/maps/crops/perthees1798/perthees1798-010.jpg
     refs: []
@@ -3168,6 +3404,7 @@ lukomskie-oledry:
     in_project: true
     form: Lukomer Holendry
     note: null
+    note_de: null
     label: gilly1802-042
     crop: /assets/maps/crops/gilly1802/gilly1802-042.jpg
     refs: []
@@ -3178,6 +3415,22 @@ lukomskie-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-042
+lusnie-oledry:
+  appearances:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    year: 1770
+    in_project: true
+    form: Hollendry
+    note: uncertain
+    note_de: unsicher
+    label: vonpfau1770-027
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-027.jpg
+    refs: []
+  maps_on_site:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    label: vonpfau1770-027
 lutow:
   appearances:
   - map: richter1843
@@ -3186,6 +3439,7 @@ lutow:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: richter1843-034
     crop: /assets/maps/crops/richter1843/richter1843-034.jpg
     refs: []
@@ -3201,6 +3455,7 @@ malgorzatow:
     in_project: true
     form: Małgorsatów
     note: null
+    note_de: null
     label: reymann1834-039
     crop: /assets/maps/crops/reymann1834/reymann1834-039.jpg
     refs: []
@@ -3210,6 +3465,7 @@ malgorzatow:
     in_project: true
     form: null
     note: First appeared on
+    note_de: null
     label: richter1843-036
     crop: /assets/maps/crops/richter1843/richter1843-036.jpg
     refs: []
@@ -3219,6 +3475,7 @@ malgorzatow:
     in_project: true
     form: Malgożata
     note: null
+    note_de: null
     label: trojwiorstowki1880-082
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-082.jpg
     refs: []
@@ -3228,6 +3485,7 @@ malgorzatow:
     in_project: true
     form: Малгожатовъ
     note: null
+    note_de: null
     label: mapadrogi1890-024
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-024.jpg
     refs: []
@@ -3237,6 +3495,7 @@ malgorzatow:
     in_project: true
     form: Małgorzatów
     note: null
+    note_de: null
     label: slupca1957-041
     crop: /assets/maps/crops/slupca1957/slupca1957-041.jpg
     refs: []
@@ -3246,6 +3505,7 @@ malgorzatow:
     in_project: true
     form: Folwark Małgorzatów
     note: null
+    note_de: null
     label: ams1962-033
     crop: /assets/maps/crops/ams1962/ams1962-033.jpg
     refs: []
@@ -3276,6 +3536,7 @@ maly:
     in_project: true
     form: Maly
     note: Only one map noted this feature
+    note_de: null
     label: reymann1834-015
     crop: /assets/maps/crops/reymann1834/reymann1834-015.jpg
     refs: []
@@ -3291,6 +3552,7 @@ maradz:
     in_project: true
     form: null
     note: Appeared as a forest
+    note_de: null
     label: kozlowski1861-013
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-013.jpg
     refs: []
@@ -3300,6 +3562,7 @@ maradz:
     in_project: true
     form: null
     note: Appeared as a forest (Kozłowski 1861) and as a settlement
+    note_de: null
     label: messtischblatt1940-025
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-025.jpg
     refs: []
@@ -3309,6 +3572,7 @@ maradz:
     in_project: true
     form: Maradz
     note: null
+    note_de: null
     label: slupca1957-094
     crop: /assets/maps/crops/slupca1957/slupca1957-094.jpg
     refs: []
@@ -3330,6 +3594,7 @@ mariantow:
     in_project: true
     form: Eisenhammer
     note: A wrought iron workshop (Ger. ) and a watermill were located in the same vicinity on
+    note_de: null
     label: gilly1802-044
     crop: /assets/maps/crops/gilly1802/gilly1802-044.jpg
     refs: []
@@ -3339,6 +3604,7 @@ mariantow:
     in_project: true
     form: Maryantow
     note: null
+    note_de: null
     label: reymann1834-067
     crop: /assets/maps/crops/reymann1834/reymann1834-067.jpg
     refs: []
@@ -3348,6 +3614,7 @@ mariantow:
     in_project: true
     form: Maryantow
     note: null
+    note_de: null
     label: richter1843-145
     crop: /assets/maps/crops/richter1843/richter1843-145.jpg
     refs: []
@@ -3357,6 +3624,7 @@ mariantow:
     in_project: true
     form: Maryantów
     note: null
+    note_de: null
     label: kozlowski1861-065
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-065.jpg
     refs: []
@@ -3366,6 +3634,7 @@ mariantow:
     in_project: true
     form: Mariantów
     note: null
+    note_de: null
     label: trojwiorstowki1880-028
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-028.jpg
     refs: []
@@ -3375,6 +3644,7 @@ mariantow:
     in_project: true
     form: Марьяновъ
     note: null
+    note_de: null
     label: mapadrogi1890-054
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-054.jpg
     refs: []
@@ -3384,6 +3654,7 @@ mariantow:
     in_project: true
     form: Mariantów
     note: null
+    note_de: null
     label: messtischblatt1940-041
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-041.jpg
     refs: []
@@ -3393,6 +3664,7 @@ mariantow:
     in_project: true
     form: Mariantów
     note: null
+    note_de: null
     label: slupca1957-127
     crop: /assets/maps/crops/slupca1957/slupca1957-127.jpg
     refs: []
@@ -3402,6 +3674,7 @@ mariantow:
     in_project: true
     form: Marjantów
     note: null
+    note_de: null
     label: ams1962-077
     crop: /assets/maps/crops/ams1962/ams1962-077.jpg
     refs: []
@@ -3441,6 +3714,7 @@ michalinow-oledry:
     in_project: false
     form: Hol. Michalinowo
     note: with its location erroneously switched with Łazińskie Olędry on Richter 1843 and
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -3450,6 +3724,7 @@ michalinow-oledry:
     in_project: false
     form: Michalinowo
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -3459,6 +3734,7 @@ michalinow-oledry:
     in_project: true
     form: Holendry Michalinowo
     note: null
+    note_de: null
     label: reymann1834-073
     crop: /assets/maps/crops/reymann1834/reymann1834-073.jpg
     refs: []
@@ -3468,6 +3744,7 @@ michalinow-oledry:
     in_project: true
     form: Hol. Michalinowo
     note: with its location erroneously switched with Łazińskie Olędry on
+    note_de: null
     label: richter1843-038
     crop: /assets/maps/crops/richter1843/richter1843-038.jpg
     refs: []
@@ -3477,6 +3754,7 @@ michalinow-oledry:
     in_project: true
     form: Hol. Michalinowo
     note: null
+    note_de: null
     label: richter1843-112
     crop: /assets/maps/crops/richter1843/richter1843-112.jpg
     refs: []
@@ -3486,6 +3764,7 @@ michalinow-oledry:
     in_project: true
     form: '[Kolonia]'
     note: null
+    note_de: null
     label: kozlowski1861-015
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-015.jpg
     refs: []
@@ -3495,6 +3774,7 @@ michalinow-oledry:
     in_project: true
     form: Michalinowo
     note: null
+    note_de: null
     label: trojwiorstowki1880-043
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-043.jpg
     refs: []
@@ -3504,6 +3784,7 @@ michalinow-oledry:
     in_project: true
     form: Олендры Михалиново
     note: null
+    note_de: null
     label: mapadrogi1890-034
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-034.jpg
     refs: []
@@ -3513,6 +3794,7 @@ michalinow-oledry:
     in_project: true
     form: Michalinów
     note: null
+    note_de: null
     label: messtischblatt1940-027
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-027.jpg
     refs: []
@@ -3522,6 +3804,7 @@ michalinow-oledry:
     in_project: true
     form: Kol.-Michalinów
     note: null
+    note_de: null
     label: slupca1957-100
     crop: /assets/maps/crops/slupca1957/slupca1957-100.jpg
     refs: []
@@ -3531,6 +3814,7 @@ michalinow-oledry:
     in_project: true
     form: Kolonja Michalinów
     note: null
+    note_de: null
     label: ams1962-063
     crop: /assets/maps/crops/ams1962/ams1962-063.jpg
     refs: []
@@ -3567,6 +3851,7 @@ michalinow-olesnicki:
     in_project: true
     form: Hol. Emilienhain
     note: null
+    note_de: null
     label: reymann1834-017
     crop: /assets/maps/crops/reymann1834/reymann1834-017.jpg
     refs: []
@@ -3576,6 +3861,7 @@ michalinow-olesnicki:
     in_project: true
     form: Kol. Emilienhain
     note: null
+    note_de: null
     label: richter1843-118
     crop: /assets/maps/crops/richter1843/richter1843-118.jpg
     refs: []
@@ -3585,6 +3871,7 @@ michalinow-olesnicki:
     in_project: true
     form: Emilienheim
     note: null
+    note_de: null
     label: trojwiorstowki1880-009
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-009.jpg
     refs: []
@@ -3594,6 +3881,7 @@ michalinow-olesnicki:
     in_project: true
     form: Эмилиенгейм
     note: null
+    note_de: null
     label: mapadrogi1890-044
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-044.jpg
     refs: []
@@ -3603,6 +3891,7 @@ michalinow-olesnicki:
     in_project: true
     form: Michalinów
     note: null
+    note_de: null
     label: messtischblatt1940-091
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-091.jpg
     refs: []
@@ -3612,6 +3901,7 @@ michalinow-olesnicki:
     in_project: true
     form: Michalinów
     note: null
+    note_de: null
     label: slupca1957-139
     crop: /assets/maps/crops/slupca1957/slupca1957-139.jpg
     refs: []
@@ -3621,6 +3911,7 @@ michalinow-olesnicki:
     in_project: true
     form: Michalinów
     note: null
+    note_de: null
     label: ams1962-049
     crop: /assets/maps/crops/ams1962/ams1962-049.jpg
     refs: []
@@ -3654,6 +3945,7 @@ myszakow:
     in_project: true
     form: Myszaków
     note: null
+    note_de: null
     label: lukom1766-016
     crop: /assets/maps/crops/lukom1766/lukom1766-016.jpg
     refs: []
@@ -3663,6 +3955,7 @@ myszakow:
     in_project: true
     form: Miszokowo
     note: null
+    note_de: null
     label: vonpfau1770-015
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-015.jpg
     refs: []
@@ -3672,6 +3965,7 @@ myszakow:
     in_project: true
     form: Myszakow
     note: null
+    note_de: null
     label: perthees1798-028
     crop: /assets/maps/crops/perthees1798/perthees1798-028.jpg
     refs: []
@@ -3681,6 +3975,7 @@ myszakow:
     in_project: true
     form: Myszakow
     note: null
+    note_de: null
     label: gilly1802-106
     crop: /assets/maps/crops/gilly1802/gilly1802-106.jpg
     refs: []
@@ -3690,6 +3985,7 @@ myszakow:
     in_project: true
     form: Myszakow
     note: null
+    note_de: null
     label: reymann1834-043
     crop: /assets/maps/crops/reymann1834/reymann1834-043.jpg
     refs: []
@@ -3699,6 +3995,7 @@ myszakow:
     in_project: true
     form: Myszaków
     note: null
+    note_de: null
     label: richter1843-098
     crop: /assets/maps/crops/richter1843/richter1843-098.jpg
     refs: []
@@ -3708,6 +4005,7 @@ myszakow:
     in_project: true
     form: Myszakow
     note: null
+    note_de: null
     label: trojwiorstowki1880-076
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-076.jpg
     refs: []
@@ -3717,6 +4015,7 @@ myszakow:
     in_project: true
     form: Мышаковъ
     note: null
+    note_de: null
     label: mapadrogi1890-022
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-022.jpg
     refs: []
@@ -3726,6 +4025,7 @@ myszakow:
     in_project: false
     form: null
     note: with a windmill
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -3735,6 +4035,7 @@ myszakow:
     in_project: true
     form: Myszaków
     note: null
+    note_de: null
     label: messtischblatt1940-063
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-063.jpg
     refs: []
@@ -3744,6 +4045,7 @@ myszakow:
     in_project: true
     form: Myszaków
     note: null
+    note_de: null
     label: slupca1957-047
     crop: /assets/maps/crops/slupca1957/slupca1957-047.jpg
     refs: []
@@ -3753,6 +4055,7 @@ myszakow:
     in_project: true
     form: Myszaków
     note: null
+    note_de: null
     label: ams1962-009
     crop: /assets/maps/crops/ams1962/ams1962-009.jpg
     refs: []
@@ -3798,6 +4101,7 @@ myszakowek:
     in_project: true
     form: null
     note: First appeared on
+    note_de: null
     label: perthees1798-012
     crop: /assets/maps/crops/perthees1798/perthees1798-012.jpg
     refs: []
@@ -3807,6 +4111,7 @@ myszakowek:
     in_project: true
     form: Myszakowko
     note: as
+    note_de: null
     label: gilly1802-047
     crop: /assets/maps/crops/gilly1802/gilly1802-047.jpg
     refs: []
@@ -3816,6 +4121,7 @@ myszakowek:
     in_project: true
     form: Myszakówek
     note: null
+    note_de: null
     label: messtischblatt1940-061
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-061.jpg
     refs: []
@@ -3825,6 +4131,7 @@ myszakowek:
     in_project: true
     form: Myszakówek
     note: null
+    note_de: null
     label: slupca1957-044
     crop: /assets/maps/crops/slupca1957/slupca1957-044.jpg
     refs: []
@@ -3834,6 +4141,7 @@ myszakowek:
     in_project: true
     form: Myszakówek
     note: null
+    note_de: null
     label: ams1962-003
     crop: /assets/maps/crops/ams1962/ams1962-003.jpg
     refs: []
@@ -3861,6 +4169,7 @@ noga:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: kozlowski1861-017
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-017.jpg
     refs: []
@@ -3870,6 +4179,7 @@ noga:
     in_project: true
     form: Noga
     note: null
+    note_de: null
     label: pelzucki1896-012
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-012.jpg
     refs: []
@@ -3888,6 +4198,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowawies
     note: null
+    note_de: null
     label: vonpfau1770-047
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-047.jpg
     refs: []
@@ -3897,6 +4208,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowawies
     note: null
+    note_de: null
     label: trabczyn1790-020
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-020.jpg
     refs: []
@@ -3906,6 +4218,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowawies
     note: null
+    note_de: null
     label: perthees1798-034
     crop: /assets/maps/crops/perthees1798/perthees1798-034.jpg
     refs: []
@@ -3915,6 +4228,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowawies
     note: null
+    note_de: null
     label: gilly1802-094
     crop: /assets/maps/crops/gilly1802/gilly1802-094.jpg
     refs: []
@@ -3924,6 +4238,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowawies
     note: null
+    note_de: null
     label: reymann1834-063
     crop: /assets/maps/crops/reymann1834/reymann1834-063.jpg
     refs: []
@@ -3933,6 +4248,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowawies
     note: null
+    note_de: null
     label: richter1843-127
     crop: /assets/maps/crops/richter1843/richter1843-127.jpg
     refs: []
@@ -3942,6 +4258,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowa Wieś
     note: null
+    note_de: null
     label: kozlowski1861-037
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-037.jpg
     refs: []
@@ -3951,6 +4268,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowawieś
     note: null
+    note_de: null
     label: trojwiorstowki1880-031
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-031.jpg
     refs: []
@@ -3960,6 +4278,7 @@ nowawies-trabczyn:
     in_project: true
     form: Нова Весь
     note: null
+    note_de: null
     label: mapadrogi1890-046
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-046.jpg
     refs: []
@@ -3969,6 +4288,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nw. Wieś
     note: null
+    note_de: null
     label: messtischblatt1940-095
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-095.jpg
     refs: []
@@ -3978,6 +4298,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowa Wieś
     note: null
+    note_de: null
     label: slupca1957-136
     crop: /assets/maps/crops/slupca1957/slupca1957-136.jpg
     refs: []
@@ -3987,6 +4308,7 @@ nowawies-trabczyn:
     in_project: true
     form: Nowa Wieś
     note: null
+    note_de: null
     label: ams1962-089
     crop: /assets/maps/crops/ams1962/ams1962-089.jpg
     refs: []
@@ -4035,6 +4357,7 @@ olchowo:
     in_project: true
     form: Hol. Sophienthal
     note: null
+    note_de: null
     label: reymann1834-019
     crop: /assets/maps/crops/reymann1834/reymann1834-019.jpg
     refs: []
@@ -4044,6 +4367,7 @@ olchowo:
     in_project: true
     form: Kol. Sofiethal
     note: null
+    note_de: null
     label: richter1843-075
     crop: /assets/maps/crops/richter1843/richter1843-075.jpg
     refs: []
@@ -4053,6 +4377,7 @@ olchowo:
     in_project: true
     form: Kol. Sofienthal
     note: null
+    note_de: null
     label: trojwiorstowki1880-108
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-108.jpg
     refs: []
@@ -4062,6 +4387,7 @@ olchowo:
     in_project: true
     form: Колонія Софиенталь
     note: null
+    note_de: null
     label: mapadrogi1890-070
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-070.jpg
     refs: []
@@ -4071,6 +4397,7 @@ olchowo:
     in_project: true
     form: Olchowo
     note: null
+    note_de: null
     label: messtischblatt1940-103
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-103.jpg
     refs: []
@@ -4080,6 +4407,7 @@ olchowo:
     in_project: true
     form: Olchowo
     note: null
+    note_de: null
     label: slupca1957-184
     crop: /assets/maps/crops/slupca1957/slupca1957-184.jpg
     refs: []
@@ -4089,6 +4417,7 @@ olchowo:
     in_project: true
     form: Olchowo
     note: null
+    note_de: null
     label: ams1962-119
     crop: /assets/maps/crops/ams1962/ams1962-119.jpg
     refs: []
@@ -4122,6 +4451,7 @@ olesnica:
     in_project: true
     form: Olisniza
     note: null
+    note_de: null
     label: vonpfau1770-045
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-045.jpg
     refs: []
@@ -4131,6 +4461,7 @@ olesnica:
     in_project: true
     form: Olesnica
     note: null
+    note_de: null
     label: trabczyn1790-018
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-018.jpg
     refs: []
@@ -4140,6 +4471,7 @@ olesnica:
     in_project: true
     form: Olesnica
     note: null
+    note_de: null
     label: perthees1798-036
     crop: /assets/maps/crops/perthees1798/perthees1798-036.jpg
     refs: []
@@ -4149,6 +4481,7 @@ olesnica:
     in_project: true
     form: null
     note: First appeared with a windmill
+    note_de: null
     label: gilly1802-050
     crop: /assets/maps/crops/gilly1802/gilly1802-050.jpg
     refs: []
@@ -4158,6 +4491,7 @@ olesnica:
     in_project: true
     form: Olesnica
     note: null
+    note_de: null
     label: reymann1834-081
     crop: /assets/maps/crops/reymann1834/reymann1834-081.jpg
     refs: []
@@ -4167,6 +4501,7 @@ olesnica:
     in_project: true
     form: null
     note: with a manor house
+    note_de: null
     label: richter1843-040
     crop: /assets/maps/crops/richter1843/richter1843-040.jpg
     refs: []
@@ -4176,6 +4511,7 @@ olesnica:
     in_project: true
     form: Olesnica
     note: null
+    note_de: null
     label: trojwiorstowki1880-112
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-112.jpg
     refs: []
@@ -4185,6 +4521,7 @@ olesnica:
     in_project: true
     form: Олесьница
     note: null
+    note_de: null
     label: mapadrogi1890-066
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-066.jpg
     refs: []
@@ -4194,6 +4531,7 @@ olesnica:
     in_project: true
     form: Oleśnica
     note: null
+    note_de: null
     label: messtischblatt1940-099
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-099.jpg
     refs: []
@@ -4203,6 +4541,7 @@ olesnica:
     in_project: false
     form: Erlenbruch
     note: renamed to during Nazi Germany occupation
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -4212,6 +4551,7 @@ olesnica:
     in_project: true
     form: Oleśnica
     note: null
+    note_de: null
     label: slupca1957-169
     crop: /assets/maps/crops/slupca1957/slupca1957-169.jpg
     refs: []
@@ -4221,6 +4561,7 @@ olesnica:
     in_project: true
     form: Oleśnica
     note: null
+    note_de: null
     label: ams1962-095
     crop: /assets/maps/crops/ams1962/ams1962-095.jpg
     refs: []
@@ -4266,6 +4607,7 @@ olesnica-folwark:
     in_project: true
     form: null
     note: Likely appeared in the later half of the 20th century (not present on
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -4281,6 +4623,7 @@ osiny:
     in_project: true
     form: Oszin
     note: null
+    note_de: null
     label: vonpfau1770-017
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-017.jpg
     refs: []
@@ -4290,6 +4633,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: trabczyn1790-014
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-014.jpg
     refs: []
@@ -4299,6 +4643,7 @@ osiny:
     in_project: true
     form: Oszin
     note: von Pfau 1770)
+    note_de: null
     label: perthees1798-014
     crop: /assets/maps/crops/perthees1798/perthees1798-014.jpg
     refs: []
@@ -4308,6 +4653,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: gilly1802-088
     crop: /assets/maps/crops/gilly1802/gilly1802-088.jpg
     refs: []
@@ -4317,6 +4663,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: reymann1834-071
     crop: /assets/maps/crops/reymann1834/reymann1834-071.jpg
     refs: []
@@ -4326,6 +4673,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: richter1843-115
     crop: /assets/maps/crops/richter1843/richter1843-115.jpg
     refs: []
@@ -4335,6 +4683,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: kozlowski1861-039
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-039.jpg
     refs: []
@@ -4344,6 +4693,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: trojwiorstowki1880-006
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-006.jpg
     refs: []
@@ -4353,6 +4703,7 @@ osiny:
     in_project: true
     form: Осины
     note: null
+    note_de: null
     label: mapadrogi1890-042
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-042.jpg
     refs: []
@@ -4362,6 +4713,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: messtischblatt1940-005
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-005.jpg
     refs: []
@@ -4371,6 +4723,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: slupca1957-115
     crop: /assets/maps/crops/slupca1957/slupca1957-115.jpg
     refs: []
@@ -4380,6 +4733,7 @@ osiny:
     in_project: true
     form: Osiny
     note: null
+    note_de: null
     label: ams1962-055
     crop: /assets/maps/crops/ams1962/ams1962-055.jpg
     refs: []
@@ -4428,6 +4782,7 @@ ostrowiec:
     in_project: false
     form: null
     note: Noted as far east as Koszelewska Łąka on
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -4440,6 +4795,7 @@ podbiel:
     in_project: true
     form: Podbialla
     note: null
+    note_de: null
     label: vonpfau1770-037
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-037.jpg
     refs: []
@@ -4449,6 +4805,7 @@ podbiel:
     in_project: true
     form: Podbiele
     note: null
+    note_de: null
     label: trabczyn1790-028
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-028.jpg
     refs: []
@@ -4458,6 +4815,7 @@ podbiel:
     in_project: true
     form: Podbiele
     note: null
+    note_de: null
     label: perthees1798-046
     crop: /assets/maps/crops/perthees1798/perthees1798-046.jpg
     refs: []
@@ -4467,6 +4825,7 @@ podbiel:
     in_project: true
     form: Podbiele
     note: null
+    note_de: null
     label: gilly1802-097
     crop: /assets/maps/crops/gilly1802/gilly1802-097.jpg
     refs: []
@@ -4476,6 +4835,7 @@ podbiel:
     in_project: true
     form: Podbiel
     note: null
+    note_de: null
     label: reymann1834-095
     crop: /assets/maps/crops/reymann1834/reymann1834-095.jpg
     refs: []
@@ -4485,6 +4845,7 @@ podbiel:
     in_project: true
     form: Podbiel
     note: null
+    note_de: null
     label: richter1843-148
     crop: /assets/maps/crops/richter1843/richter1843-148.jpg
     refs: []
@@ -4494,6 +4855,7 @@ podbiel:
     in_project: true
     form: Podbele
     note: null
+    note_de: null
     label: trojwiorstowki1880-016
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-016.jpg
     refs: []
@@ -4503,6 +4865,7 @@ podbiel:
     in_project: true
     form: Подбель
     note: null
+    note_de: null
     label: mapadrogi1890-052
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-052.jpg
     refs: []
@@ -4512,6 +4875,7 @@ podbiel:
     in_project: false
     form: null
     note: Depicted as a folwark on
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -4521,6 +4885,7 @@ podbiel:
     in_project: true
     form: Podbiel
     note: null
+    note_de: null
     label: messtischblatt1940-039
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-039.jpg
     refs: []
@@ -4530,6 +4895,7 @@ podbiel:
     in_project: true
     form: Podbiel
     note: null
+    note_de: null
     label: slupca1957-154
     crop: /assets/maps/crops/slupca1957/slupca1957-154.jpg
     refs: []
@@ -4539,6 +4905,7 @@ podbiel:
     in_project: true
     form: Podbiel
     note: null
+    note_de: null
     label: ams1962-085
     crop: /assets/maps/crops/ams1962/ams1962-085.jpg
     refs: []
@@ -4584,6 +4951,7 @@ porabki:
     in_project: true
     form: Porąbki
     note: null
+    note_de: null
     label: trabczyn1790-010
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-010.jpg
     refs: []
@@ -4593,6 +4961,7 @@ porabki:
     in_project: true
     form: Porąbki
     note: null
+    note_de: null
     label: perthees1798-048
     crop: /assets/maps/crops/perthees1798/perthees1798-048.jpg
     refs: []
@@ -4602,6 +4971,7 @@ porabki:
     in_project: true
     form: Porabki
     note: null
+    note_de: null
     label: reymann1834-069
     crop: /assets/maps/crops/reymann1834/reymann1834-069.jpg
     refs: []
@@ -4611,6 +4981,7 @@ porabki:
     in_project: true
     form: Porąbki
     note: null
+    note_de: null
     label: richter1843-142
     crop: /assets/maps/crops/richter1843/richter1843-142.jpg
     refs: []
@@ -4620,6 +4991,7 @@ porabki:
     in_project: true
     form: Porąbki
     note: null
+    note_de: null
     label: kozlowski1861-034
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-034.jpg
     refs: []
@@ -4629,6 +5001,7 @@ porabki:
     in_project: true
     form: Porąbki
     note: null
+    note_de: null
     label: messtischblatt1940-043
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-043.jpg
     refs: []
@@ -4638,6 +5011,7 @@ porabki:
     in_project: true
     form: Porąbki
     note: null
+    note_de: null
     label: slupca1957-124
     crop: /assets/maps/crops/slupca1957/slupca1957-124.jpg
     refs: []
@@ -4647,6 +5021,7 @@ porabki:
     in_project: true
     form: Porąbki
     note: null
+    note_de: null
     label: ams1962-075
     crop: /assets/maps/crops/ams1962/ams1962-075.jpg
     refs: []
@@ -4683,6 +5058,7 @@ przybyslaw:
     in_project: true
     form: null
     note: Appeared as a folwark on
+    note_de: null
     label: richter1843-042
     crop: /assets/maps/crops/richter1843/richter1843-042.jpg
     refs: []
@@ -4692,6 +5068,7 @@ przybyslaw:
     in_project: true
     form: Przybysław
     note: null
+    note_de: null
     label: kozlowski1861-041
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-041.jpg
     refs: []
@@ -4701,6 +5078,7 @@ przybyslaw:
     in_project: true
     form: M.H. Pribysław
     note: null
+    note_de: null
     label: trojwiorstowki1880-124
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-124.jpg
     refs: []
@@ -4710,6 +5088,7 @@ przybyslaw:
     in_project: true
     form: Пржибыславъ
     note: null
+    note_de: null
     label: mapadrogi1890-056
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-056.jpg
     refs: []
@@ -4719,6 +5098,7 @@ przybyslaw:
     in_project: true
     form: null
     note: similarly on
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -4728,6 +5108,7 @@ przybyslaw:
     in_project: true
     form: Przybysław
     note: null
+    note_de: null
     label: messtischblatt1940-008
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-008.jpg
     refs: []
@@ -4737,6 +5118,7 @@ przybyslaw:
     in_project: true
     form: Przybysław
     note: null
+    note_de: null
     label: slupca1957-133
     crop: /assets/maps/crops/slupca1957/slupca1957-133.jpg
     refs: []
@@ -4746,6 +5128,7 @@ przybyslaw:
     in_project: true
     form: Przybysław
     note: null
+    note_de: null
     label: ams1962-059
     crop: /assets/maps/crops/ams1962/ams1962-059.jpg
     refs: []
@@ -4782,6 +5165,7 @@ przycierz:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: kozlowski1861-019
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-019.jpg
     refs: []
@@ -4797,6 +5181,7 @@ pyzdry:
     in_project: true
     form: P. Pisdri/G. Peisern
     note: null
+    note_de: null
     label: blaeu1665-006
     crop: /assets/maps/crops/blaeu1665/blaeu1665-006.jpg
     refs: []
@@ -4806,6 +5191,7 @@ pyzdry:
     in_project: true
     form: Pyzdry
     note: null
+    note_de: null
     label: trabczyn1790-030
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-030.jpg
     refs: []
@@ -4815,6 +5201,7 @@ pyzdry:
     in_project: true
     form: Pyzdry
     note: null
+    note_de: null
     label: perthees1798-062
     crop: /assets/maps/crops/perthees1798/perthees1798-062.jpg
     refs: []
@@ -4824,6 +5211,7 @@ pyzdry:
     in_project: true
     form: Peisern
     note: null
+    note_de: null
     label: gilly1802-124
     crop: /assets/maps/crops/gilly1802/gilly1802-124.jpg
     refs: []
@@ -4833,6 +5221,7 @@ pyzdry:
     in_project: true
     form: Peisern
     note: null
+    note_de: null
     label: reymann1834-114
     crop: /assets/maps/crops/reymann1834/reymann1834-114.jpg
     refs: []
@@ -4842,6 +5231,7 @@ pyzdry:
     in_project: true
     form: Pyzdry
     note: null
+    note_de: null
     label: richter1843-167
     crop: /assets/maps/crops/richter1843/richter1843-167.jpg
     refs: []
@@ -4851,6 +5241,7 @@ pyzdry:
     in_project: true
     form: Pyzdry
     note: null
+    note_de: null
     label: trojwiorstowki1880-130
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-130.jpg
     refs: []
@@ -4860,6 +5251,7 @@ pyzdry:
     in_project: true
     form: Пиздры
     note: null
+    note_de: null
     label: mapadrogi1890-076
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-076.jpg
     refs: []
@@ -4869,6 +5261,7 @@ pyzdry:
     in_project: true
     form: Pyzdry
     note: null
+    note_de: null
     label: slupca1957-193
     crop: /assets/maps/crops/slupca1957/slupca1957-193.jpg
     refs: []
@@ -4908,6 +5301,7 @@ rogal:
     in_project: true
     form: Rogal
     note: null
+    note_de: null
     label: slupca1957-024
     crop: /assets/maps/crops/slupca1957/slupca1957-024.jpg
     refs: []
@@ -4917,6 +5311,7 @@ rogal:
     in_project: true
     form: Gajówka Rogal
     note: null
+    note_de: null
     label: ams1962-107
     crop: /assets/maps/crops/ams1962/ams1962-107.jpg
     refs: []
@@ -4935,6 +5330,7 @@ rosciszewo:
     in_project: true
     form: Rosciszew
     note: null
+    note_de: null
     label: lukom1766-018
     crop: /assets/maps/crops/lukom1766/lukom1766-018.jpg
     refs: []
@@ -4944,6 +5340,7 @@ rosciszewo:
     in_project: true
     form: Rostrziczewo
     note: null
+    note_de: null
     label: vonpfau1770-019
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-019.jpg
     refs: []
@@ -4953,6 +5350,7 @@ rosciszewo:
     in_project: true
     form: Pustkowie Rosciszewo
     note: null
+    note_de: null
     label: perthees1798-056
     crop: /assets/maps/crops/perthees1798/perthees1798-056.jpg
     refs: []
@@ -4962,6 +5360,7 @@ rosciszewo:
     in_project: true
     form: null
     note: as part of the Łukom estate
+    note_de: null
     label: krolikow1800-005
     crop: /assets/maps/crops/krolikow1800/krolikow1800-005.jpg
     refs: []
@@ -4971,6 +5370,7 @@ rosciszewo:
     in_project: true
     form: Vorwerk Rosciszew
     note: null
+    note_de: null
     label: pambo1803-004
     crop: /assets/maps/crops/pambo1803/pambo1803-004.jpg
     refs: []
@@ -4980,6 +5380,7 @@ rosciszewo:
     in_project: true
     form: Rosciszewo
     note: null
+    note_de: null
     label: gilly1802-085
     crop: /assets/maps/crops/gilly1802/gilly1802-085.jpg
     refs: []
@@ -4989,6 +5390,7 @@ rosciszewo:
     in_project: true
     form: Rosciszewo
     note: null
+    note_de: null
     label: reymann1834-051
     crop: /assets/maps/crops/reymann1834/reymann1834-051.jpg
     refs: []
@@ -4998,6 +5400,7 @@ rosciszewo:
     in_project: true
     form: Roscisewo
     note: null
+    note_de: null
     label: richter1843-044
     crop: /assets/maps/crops/richter1843/richter1843-044.jpg
     refs: []
@@ -5034,6 +5437,7 @@ rydlowa-gora:
     in_project: true
     form: null
     note: Appeared on
+    note_de: null
     label: messtischblatt1940-029
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-029.jpg
     refs: []
@@ -5043,6 +5447,7 @@ rydlowa-gora:
     in_project: true
     form: Rydlowa Góra
     note: null
+    note_de: null
     label: slupca1957-175
     crop: /assets/maps/crops/slupca1957/slupca1957-175.jpg
     refs: []
@@ -5052,6 +5457,7 @@ rydlowa-gora:
     in_project: true
     form: Rydlowa Góra
     note: null
+    note_de: null
     label: ams1962-117
     crop: /assets/maps/crops/ams1962/ams1962-117.jpg
     refs: []
@@ -5073,6 +5479,7 @@ ryjew:
     in_project: true
     form: Ryiewo
     note: null
+    note_de: null
     label: reymann1834-021
     crop: /assets/maps/crops/reymann1834/reymann1834-021.jpg
     refs: []
@@ -5088,6 +5495,7 @@ sadornicz:
     in_project: true
     form: Sadornicz
     note: Only one map noted this feature
+    note_de: null
     label: vonpfau1770-021
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-021.jpg
     refs: []
@@ -5103,6 +5511,7 @@ sklanna-huta:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: gilly1802-053
     crop: /assets/maps/crops/gilly1802/gilly1802-053.jpg
     refs: []
@@ -5118,6 +5527,7 @@ skokamskie-oledry:
     in_project: true
     form: Skokamskie Olędry
     note: First appeared on
+    note_de: null
     label: reymann1834-023
     crop: /assets/maps/crops/reymann1834/reymann1834-023.jpg
     refs: []
@@ -5127,6 +5537,7 @@ skokamskie-oledry:
     in_project: true
     form: Skokamskie
     note: did not appear on
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -5145,6 +5556,7 @@ skokum:
     in_project: true
     form: Skokum
     note: null
+    note_de: null
     label: vonpfau1770-041
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-041.jpg
     refs: []
@@ -5154,6 +5566,7 @@ skokum:
     in_project: true
     form: Skokom
     note: null
+    note_de: null
     label: perthees1798-040
     crop: /assets/maps/crops/perthees1798/perthees1798-040.jpg
     refs: []
@@ -5163,6 +5576,7 @@ skokum:
     in_project: true
     form: Skokum
     note: null
+    note_de: null
     label: gilly1802-103
     crop: /assets/maps/crops/gilly1802/gilly1802-103.jpg
     refs: []
@@ -5172,6 +5586,7 @@ skokum:
     in_project: true
     form: Skokum
     note: null
+    note_de: null
     label: reymann1834-083
     crop: /assets/maps/crops/reymann1834/reymann1834-083.jpg
     refs: []
@@ -5181,6 +5596,7 @@ skokum:
     in_project: true
     form: Skokum
     note: null
+    note_de: null
     label: richter1843-066
     crop: /assets/maps/crops/richter1843/richter1843-066.jpg
     refs: []
@@ -5190,6 +5606,7 @@ skokum:
     in_project: true
     form: Skokom
     note: null
+    note_de: null
     label: trojwiorstowki1880-114
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-114.jpg
     refs: []
@@ -5199,6 +5616,7 @@ skokum:
     in_project: true
     form: Скокумъ
     note: null
+    note_de: null
     label: mapadrogi1890-064
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-064.jpg
     refs: []
@@ -5208,6 +5626,7 @@ skokum:
     in_project: true
     form: Skokum
     note: null
+    note_de: null
     label: messtischblatt1940-101
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-101.jpg
     refs: []
@@ -5217,6 +5636,7 @@ skokum:
     in_project: true
     form: Skokum
     note: null
+    note_de: null
     label: slupca1957-163
     crop: /assets/maps/crops/slupca1957/slupca1957-163.jpg
     refs: []
@@ -5226,6 +5646,7 @@ skokum:
     in_project: true
     form: Skokum
     note: null
+    note_de: null
     label: ams1962-123
     crop: /assets/maps/crops/ams1962/ams1962-123.jpg
     refs: []
@@ -5268,6 +5689,7 @@ smoleniec:
     in_project: true
     form: Smoleniec
     note: null
+    note_de: null
     label: vonpfau1770-033
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-033.jpg
     refs: []
@@ -5277,6 +5699,7 @@ smoleniec:
     in_project: true
     form: Smoliniec
     note: null
+    note_de: null
     label: perthees1798-016
     crop: /assets/maps/crops/perthees1798/perthees1798-016.jpg
     refs: []
@@ -5286,6 +5709,7 @@ smoleniec:
     in_project: true
     form: Jmoleniec
     note: null
+    note_de: null
     label: reymann1834-045
     crop: /assets/maps/crops/reymann1834/reymann1834-045.jpg
     refs: []
@@ -5295,6 +5719,7 @@ smoleniec:
     in_project: true
     form: Smoleniec
     note: null
+    note_de: null
     label: richter1843-101
     crop: /assets/maps/crops/richter1843/richter1843-101.jpg
     refs: []
@@ -5304,6 +5729,7 @@ smoleniec:
     in_project: true
     form: Smoleniec
     note: null
+    note_de: null
     label: trojwiorstowki1880-074
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-074.jpg
     refs: []
@@ -5313,6 +5739,7 @@ smoleniec:
     in_project: true
     form: Smoleniec
     note: null
+    note_de: null
     label: messtischblatt1940-059
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-059.jpg
     refs: []
@@ -5322,6 +5749,7 @@ smoleniec:
     in_project: true
     form: Smoleniec
     note: null
+    note_de: null
     label: slupca1957-053
     crop: /assets/maps/crops/slupca1957/slupca1957-053.jpg
     refs: []
@@ -5331,6 +5759,7 @@ smoleniec:
     in_project: true
     form: Smoleniec
     note: null
+    note_de: null
     label: ams1962-031
     crop: /assets/maps/crops/ams1962/ams1962-031.jpg
     refs: []
@@ -5367,6 +5796,7 @@ stanislawow:
     in_project: true
     form: Stanisławów
     note: null
+    note_de: null
     label: kozlowski1861-032
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-032.jpg
     refs: []
@@ -5376,6 +5806,7 @@ stanislawow:
     in_project: true
     form: Stanisławow
     note: null
+    note_de: null
     label: trojwiorstowki1880-022
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-022.jpg
     refs: []
@@ -5385,6 +5816,7 @@ stanislawow:
     in_project: false
     form: null
     note: Appeared as a folwark
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -5394,6 +5826,7 @@ stanislawow:
     in_project: true
     form: Stanisławów
     note: null
+    note_de: null
     label: messtischblatt1940-031
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-031.jpg
     refs: []
@@ -5403,6 +5836,7 @@ stanislawow:
     in_project: true
     form: Stanisławów
     note: null
+    note_de: null
     label: slupca1957-103
     crop: /assets/maps/crops/slupca1957/slupca1957-103.jpg
     refs: []
@@ -5412,6 +5846,7 @@ stanislawow:
     in_project: true
     form: Stanisławów
     note: null
+    note_de: null
     label: ams1962-073
     crop: /assets/maps/crops/ams1962/ams1962-073.jpg
     refs: []
@@ -5439,6 +5874,7 @@ stawisko:
     in_project: true
     form: Brod Kaliski
     note: the swamp crossing west of Stawisko, not Stawisko itself
+    note_de: null
     label: lukom1766-020
     crop: /assets/maps/crops/lukom1766/lukom1766-020.jpg
     refs: []
@@ -5448,6 +5884,7 @@ stawisko:
     in_project: true
     form: Stawisko
     note: null
+    note_de: null
     label: reymann1834-053
     crop: /assets/maps/crops/reymann1834/reymann1834-053.jpg
     refs: []
@@ -5457,6 +5894,7 @@ stawisko:
     in_project: true
     form: null
     note: Appeared as a folwark
+    note_de: null
     label: richter1843-047
     crop: /assets/maps/crops/richter1843/richter1843-047.jpg
     refs: []
@@ -5466,6 +5904,7 @@ stawisko:
     in_project: true
     form: Stawisko
     note: null
+    note_de: null
     label: trojwiorstowki1880-061
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-061.jpg
     refs: []
@@ -5475,6 +5914,7 @@ stawisko:
     in_project: true
     form: Stawisko
     note: null
+    note_de: null
     label: messtischblatt1940-047
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-047.jpg
     refs: []
@@ -5484,6 +5924,7 @@ stawisko:
     in_project: true
     form: Stawisko
     note: null
+    note_de: null
     label: slupca1957-073
     crop: /assets/maps/crops/slupca1957/slupca1957-073.jpg
     refs: []
@@ -5494,6 +5935,7 @@ stawisko:
     form: null
     note: The low-lying, marshy area north of Stawisko was being used for peat cuttings as late as the
       1960s
+    note_de: null
     label: ams1962-017
     crop: /assets/maps/crops/ams1962/ams1962-017.jpg
     refs: []
@@ -5527,6 +5969,7 @@ studzianka:
     in_project: true
     form: Studzienka
     note: null
+    note_de: null
     label: lukom1766-022
     crop: /assets/maps/crops/lukom1766/lukom1766-022.jpg
     refs: []
@@ -5536,6 +5979,7 @@ studzianka:
     in_project: true
     form: Olędry Studzinska
     note: null
+    note_de: null
     label: pambo1803-006
     crop: /assets/maps/crops/pambo1803/pambo1803-006.jpg
     refs: []
@@ -5545,6 +5989,7 @@ studzianka:
     in_project: true
     form: Holendry Studzianka
     note: null
+    note_de: null
     label: reymann1834-101
     crop: /assets/maps/crops/reymann1834/reymann1834-101.jpg
     refs: []
@@ -5554,6 +5999,7 @@ studzianka:
     in_project: true
     form: Hol. Studzienka
     note: null
+    note_de: null
     label: richter1843-106
     crop: /assets/maps/crops/richter1843/richter1843-106.jpg
     refs: []
@@ -5563,6 +6009,7 @@ studzianka:
     in_project: true
     form: Studenka
     note: null
+    note_de: null
     label: trojwiorstowki1880-058
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-058.jpg
     refs: []
@@ -5572,6 +6019,7 @@ studzianka:
     in_project: true
     form: Studzianka
     note: null
+    note_de: null
     label: pelzucki1896-006
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-006.jpg
     refs: []
@@ -5581,6 +6029,7 @@ studzianka:
     in_project: true
     form: Studzienka
     note: null
+    note_de: null
     label: messtischblatt1940-119
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-119.jpg
     refs: []
@@ -5590,6 +6039,7 @@ studzianka:
     in_project: true
     form: Studzienka
     note: null
+    note_de: null
     label: bildplan1944-004
     crop: /assets/maps/crops/bildplan1944/bildplan1944-004.jpg
     refs: []
@@ -5599,6 +6049,7 @@ studzianka:
     in_project: true
     form: Studzienka
     note: null
+    note_de: null
     label: slupca1957-198
     crop: /assets/maps/crops/slupca1957/slupca1957-198.jpg
     refs: []
@@ -5608,6 +6059,7 @@ studzianka:
     in_project: true
     form: Studzienka
     note: null
+    note_de: null
     label: ams1962-069
     crop: /assets/maps/crops/ams1962/ams1962-069.jpg
     refs: []
@@ -5650,6 +6102,7 @@ swiatniki:
     in_project: true
     form: Swontniki
     note: null
+    note_de: null
     label: vonpfau1770-039
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-039.jpg
     refs: []
@@ -5659,6 +6112,7 @@ swiatniki:
     in_project: true
     form: Swiątniki
     note: null
+    note_de: null
     label: trabczyn1790-026
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-026.jpg
     refs: []
@@ -5668,6 +6122,7 @@ swiatniki:
     in_project: true
     form: Swiętniki
     note: null
+    note_de: null
     label: perthees1798-044
     crop: /assets/maps/crops/perthees1798/perthees1798-044.jpg
     refs: []
@@ -5677,6 +6132,7 @@ swiatniki:
     in_project: true
     form: Swiontniki
     note: null
+    note_de: null
     label: gilly1802-118
     crop: /assets/maps/crops/gilly1802/gilly1802-118.jpg
     refs: []
@@ -5686,6 +6142,7 @@ swiatniki:
     in_project: true
     form: Swiatniki
     note: null
+    note_de: null
     label: reymann1834-093
     crop: /assets/maps/crops/reymann1834/reymann1834-093.jpg
     refs: []
@@ -5695,6 +6152,7 @@ swiatniki:
     in_project: true
     form: Swiątniki
     note: null
+    note_de: null
     label: richter1843-084
     crop: /assets/maps/crops/richter1843/richter1843-084.jpg
     refs: []
@@ -5704,6 +6162,7 @@ swiatniki:
     in_project: true
     form: Swątniki
     note: null
+    note_de: null
     label: trojwiorstowki1880-122
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-122.jpg
     refs: []
@@ -5713,6 +6172,7 @@ swiatniki:
     in_project: true
     form: Свентники
     note: null
+    note_de: null
     label: mapadrogi1890-060
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-060.jpg
     refs: []
@@ -5722,6 +6182,7 @@ swiatniki:
     in_project: true
     form: Świątniki
     note: null
+    note_de: null
     label: messtischblatt1940-113
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-113.jpg
     refs: []
@@ -5731,6 +6192,7 @@ swiatniki:
     in_project: true
     form: Świątniki
     note: null
+    note_de: null
     label: slupca1957-157
     crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
     refs: []
@@ -5773,6 +6235,7 @@ szetlew:
     in_project: true
     form: Szetlew
     note: null
+    note_de: null
     label: vonpfau1770-035
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-035.jpg
     refs: []
@@ -5782,6 +6245,7 @@ szetlew:
     in_project: true
     form: Szelkow
     note: null
+    note_de: null
     label: trabczyn1790-024
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-024.jpg
     refs: []
@@ -5791,6 +6255,7 @@ szetlew:
     in_project: true
     form: Szetlewo
     note: null
+    note_de: null
     label: perthees1798-018
     crop: /assets/maps/crops/perthees1798/perthees1798-018.jpg
     refs: []
@@ -5800,6 +6265,7 @@ szetlew:
     in_project: true
     form: Szedlew
     note: null
+    note_de: null
     label: gilly1802-100
     crop: /assets/maps/crops/gilly1802/gilly1802-100.jpg
     refs: []
@@ -5809,6 +6275,7 @@ szetlew:
     in_project: true
     form: Szetlewo
     note: null
+    note_de: null
     label: reymann1834-097
     crop: /assets/maps/crops/reymann1834/reymann1834-097.jpg
     refs: []
@@ -5818,6 +6285,7 @@ szetlew:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: richter1843-150
     crop: /assets/maps/crops/richter1843/richter1843-150.jpg
     refs: []
@@ -5827,6 +6295,7 @@ szetlew:
     in_project: true
     form: Szetlew
     note: null
+    note_de: null
     label: trojwiorstowki1880-019
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-019.jpg
     refs: []
@@ -5836,6 +6305,7 @@ szetlew:
     in_project: true
     form: Szetlew
     note: null
+    note_de: null
     label: messtischblatt1940-037
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-037.jpg
     refs: []
@@ -5845,6 +6315,7 @@ szetlew:
     in_project: true
     form: Szetlew
     note: null
+    note_de: null
     label: slupca1957-118
     crop: /assets/maps/crops/slupca1957/slupca1957-118.jpg
     refs: []
@@ -5854,6 +6325,7 @@ szetlew:
     in_project: true
     form: Szetlew
     note: null
+    note_de: null
     label: ams1962-083
     crop: /assets/maps/crops/ams1962/ams1962-083.jpg
     refs: []
@@ -5896,6 +6368,7 @@ szetlewek:
     in_project: true
     form: Szetlewka
     note: null
+    note_de: null
     label: vonpfau1770-023
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-023.jpg
     refs: []
@@ -5905,6 +6378,7 @@ szetlewek:
     in_project: true
     form: Szelkowek
     note: null
+    note_de: null
     label: trabczyn1790-004
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-004.jpg
     refs: []
@@ -5914,6 +6388,7 @@ szetlewek:
     in_project: true
     form: Szetlewko
     note: null
+    note_de: null
     label: perthees1798-054
     crop: /assets/maps/crops/perthees1798/perthees1798-054.jpg
     refs: []
@@ -5923,6 +6398,7 @@ szetlewek:
     in_project: true
     form: Szedlewek
     note: null
+    note_de: null
     label: gilly1802-056
     crop: /assets/maps/crops/gilly1802/gilly1802-056.jpg
     refs: []
@@ -5932,6 +6408,7 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: reymann1834-099
     crop: /assets/maps/crops/reymann1834/reymann1834-099.jpg
     refs: []
@@ -5941,6 +6418,7 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: richter1843-152
     crop: /assets/maps/crops/richter1843/richter1843-152.jpg
     refs: []
@@ -5950,6 +6428,7 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: kozlowski1861-030
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-030.jpg
     refs: []
@@ -5959,6 +6438,7 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: trojwiorstowki1880-025
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-025.jpg
     refs: []
@@ -5968,6 +6448,7 @@ szetlewek:
     in_project: true
     form: Шетлевекъ
     note: null
+    note_de: null
     label: mapadrogi1890-058
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-058.jpg
     refs: []
@@ -5977,6 +6458,7 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: messtischblatt1940-033
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-033.jpg
     refs: []
@@ -5986,6 +6468,7 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: slupca1957-200
     crop: /assets/maps/crops/slupca1957/slupca1957-200.jpg
     refs: []
@@ -5995,6 +6478,7 @@ szetlewek:
     in_project: true
     form: Szetlewek
     note: null
+    note_de: null
     label: ams1962-081
     crop: /assets/maps/crops/ams1962/ams1962-081.jpg
     refs: []
@@ -6043,6 +6527,7 @@ tarczewo:
     in_project: true
     form: Tarczewo
     note: Only one map noted this feature
+    note_de: null
     label: reymann1834-025
     crop: /assets/maps/crops/reymann1834/reymann1834-025.jpg
     refs: []
@@ -6058,6 +6543,7 @@ tarszew-mlyn:
     in_project: true
     form: Mł. Tarszewo
     note: First appeared on
+    note_de: null
     label: trabczyn1790-006
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-006.jpg
     refs: []
@@ -6067,6 +6553,7 @@ tarszew-mlyn:
     in_project: true
     form: Mlyn Tarszew
     note: null
+    note_de: null
     label: perthees1798-042
     crop: /assets/maps/crops/perthees1798/perthees1798-042.jpg
     refs: []
@@ -6076,6 +6563,7 @@ tarszew-mlyn:
     in_project: true
     form: Tarszew M.
     note: null
+    note_de: null
     label: gilly1802-059
     crop: /assets/maps/crops/gilly1802/gilly1802-059.jpg
     refs: []
@@ -6085,6 +6573,7 @@ tarszew-mlyn:
     in_project: true
     form: Tarszewo Młyn
     note: null
+    note_de: null
     label: reymann1834-089
     crop: /assets/maps/crops/reymann1834/reymann1834-089.jpg
     refs: []
@@ -6094,6 +6583,7 @@ tarszew-mlyn:
     in_project: true
     form: Osada Tarszew Ml. [Młyn]
     note: null
+    note_de: null
     label: richter1843-050
     crop: /assets/maps/crops/richter1843/richter1843-050.jpg
     refs: []
@@ -6121,6 +6611,7 @@ tarszewo:
     in_project: true
     form: Friedrichsfeld
     note: null
+    note_de: null
     label: reymann1834-108
     crop: /assets/maps/crops/reymann1834/reymann1834-108.jpg
     refs: []
@@ -6130,6 +6621,7 @@ tarszewo:
     in_project: true
     form: Kol. Frydrychsfeld
     note: null
+    note_de: null
     label: richter1843-081
     crop: /assets/maps/crops/richter1843/richter1843-081.jpg
     refs: []
@@ -6139,6 +6631,7 @@ tarszewo:
     in_project: true
     form: Kol. Fridrichsfeld
     note: null
+    note_de: null
     label: trojwiorstowki1880-116
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-116.jpg
     refs: []
@@ -6148,6 +6641,7 @@ tarszewo:
     in_project: true
     form: Колонія Фридрихсфельдъ
     note: null
+    note_de: null
     label: mapadrogi1890-072
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-072.jpg
     refs: []
@@ -6157,6 +6651,7 @@ tarszewo:
     in_project: true
     form: Tarszewo
     note: null
+    note_de: null
     label: messtischblatt1940-107
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-107.jpg
     refs: []
@@ -6166,6 +6661,7 @@ tarszewo:
     in_project: true
     form: Tarszewo
     note: null
+    note_de: null
     label: slupca1957-190
     crop: /assets/maps/crops/slupca1957/slupca1957-190.jpg
     refs: []
@@ -6196,6 +6692,7 @@ trabczyn:
     in_project: true
     form: Trąmbczino
     note: null
+    note_de: null
     label: blaeu1665-002
     crop: /assets/maps/crops/blaeu1665/blaeu1665-002.jpg
     refs: []
@@ -6205,6 +6702,7 @@ trabczyn:
     in_project: true
     form: Trompzin
     note: null
+    note_de: null
     label: vonpfau1770-025
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-025.jpg
     refs: []
@@ -6214,6 +6712,7 @@ trabczyn:
     in_project: true
     form: Trąpczyn
     note: null
+    note_de: null
     label: trabczyn1790-022
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-022.jpg
     refs: []
@@ -6223,6 +6722,7 @@ trabczyn:
     in_project: true
     form: Trąpczin
     note: null
+    note_de: null
     label: perthees1798-020
     crop: /assets/maps/crops/perthees1798/perthees1798-020.jpg
     refs: []
@@ -6232,6 +6732,7 @@ trabczyn:
     in_project: true
     form: null
     note: with a windmill and chapel/church
+    note_de: null
     label: gilly1802-062
     crop: /assets/maps/crops/gilly1802/gilly1802-062.jpg
     refs: []
@@ -6241,6 +6742,7 @@ trabczyn:
     in_project: true
     form: Trąbczyn
     note: null
+    note_de: null
     label: reymann1834-065
     crop: /assets/maps/crops/reymann1834/reymann1834-065.jpg
     refs: []
@@ -6250,6 +6752,7 @@ trabczyn:
     in_project: true
     form: Trąbczyn
     note: null
+    note_de: null
     label: kozlowski1861-045
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-045.jpg
     refs: []
@@ -6259,6 +6762,7 @@ trabczyn:
     in_project: true
     form: Trąbczin
     note: null
+    note_de: null
     label: trojwiorstowki1880-003
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-003.jpg
     refs: []
@@ -6268,6 +6772,7 @@ trabczyn:
     in_project: true
     form: Тромбчинъ
     note: null
+    note_de: null
     label: mapadrogi1890-050
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-050.jpg
     refs: []
@@ -6277,6 +6782,7 @@ trabczyn:
     in_project: true
     form: Тромбчинъ
     note: In the early 20th century, Trąbczyn was surrounded by a folwark with the same name as the town
+    note_de: null
     label: pelzucki1901-003
     crop: /assets/maps/crops/pelzucki1901/pelzucki1901-003.jpg
     refs: []
@@ -6286,6 +6792,7 @@ trabczyn:
     in_project: true
     form: Trąbczyn
     note: null
+    note_de: null
     label: messtischblatt1940-097
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-097.jpg
     refs: []
@@ -6295,6 +6802,7 @@ trabczyn:
     in_project: false
     form: Drommin
     note: Renamed to during Nazi Germany occupation
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -6304,6 +6812,7 @@ trabczyn:
     in_project: true
     form: Trąbczyn
     note: null
+    note_de: null
     label: slupca1957-151
     crop: /assets/maps/crops/slupca1957/slupca1957-151.jpg
     refs: []
@@ -6313,6 +6822,7 @@ trabczyn:
     in_project: true
     form: Trąbczyn
     note: null
+    note_de: null
     label: ams1962-087
     crop: /assets/maps/crops/ams1962/ams1962-087.jpg
     refs: []
@@ -6364,6 +6874,7 @@ trabczyn-b:
     in_project: true
     form: Trąbczyn B
     note: null
+    note_de: null
     label: slupca1957-082
     crop: /assets/maps/crops/slupca1957/slupca1957-082.jpg
     refs: []
@@ -6379,6 +6890,7 @@ trabczyn-d:
     in_project: true
     form: Trąbczyn D
     note: null
+    note_de: null
     label: slupca1957-142
     crop: /assets/maps/crops/slupca1957/slupca1957-142.jpg
     refs: []
@@ -6394,6 +6906,7 @@ trabczyn-dworski:
     in_project: true
     form: '[Trąbczyn] Dw. [Dwór]'
     note: null
+    note_de: null
     label: richter1843-052
     crop: /assets/maps/crops/richter1843/richter1843-052.jpg
     refs: []
@@ -6409,6 +6922,7 @@ trabczyn-f:
     in_project: true
     form: Тромбчинъ Ф
     note: Only one map noted this feature
+    note_de: null
     label: pelzucki1901-008
     crop: /assets/maps/crops/pelzucki1901/pelzucki1901-008.jpg
     refs: []
@@ -6424,6 +6938,7 @@ trabczyn-g:
     in_project: true
     form: Тромбчинъ Г
     note: Only one map noted this feature
+    note_de: null
     label: pelzucki1901-006
     crop: /assets/maps/crops/pelzucki1901/pelzucki1901-006.jpg
     refs: []
@@ -6439,6 +6954,7 @@ trabczynskie-nowe-oledry:
     in_project: true
     form: Neue [Trombczyner Holendry]
     note: null
+    note_de: null
     label: gilly1802-065
     crop: /assets/maps/crops/gilly1802/gilly1802-065.jpg
     refs: []
@@ -6448,6 +6964,7 @@ trabczynskie-nowe-oledry:
     in_project: true
     form: Новые Голендры
     note: null
+    note_de: null
     label: pelzucki1896-010
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-010.jpg
     refs: []
@@ -6465,9 +6982,10 @@ trabczynskie-stare-oledry:
     year: 1770
     in_project: true
     form: Hollendry
-    note: First appeared as an unlabeled
-    label: vonpfau1770-027
-    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-027.jpg
+    note: uncertain
+    note_de: unsicher
+    label: vonpfau1770-049
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-049.jpg
     refs: []
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
@@ -6475,6 +6993,7 @@ trabczynskie-stare-oledry:
     in_project: true
     form: Holendry Lusnia Stara z Hutą
     note: null
+    note_de: null
     label: trabczyn1790-008
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-008.jpg
     refs: []
@@ -6484,6 +7003,7 @@ trabczynskie-stare-oledry:
     in_project: true
     form: Holendry Stare Trąbczynskie
     note: null
+    note_de: null
     label: perthees1798-022
     crop: /assets/maps/crops/perthees1798/perthees1798-022.jpg
     refs: []
@@ -6493,13 +7013,14 @@ trabczynskie-stare-oledry:
     in_project: true
     form: Alte Trombczyner Hol[endry]
     note: null
+    note_de: null
     label: gilly1802-068
     crop: /assets/maps/crops/gilly1802/gilly1802-068.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
-    label: vonpfau1770-027
+    label: vonpfau1770-049
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
     label: trabczyn1790-008
@@ -6517,6 +7038,7 @@ trzcianne:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: kozlowski1861-021
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-021.jpg
     refs: []
@@ -6532,6 +7054,7 @@ wielki-bor-obreb:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: kozlowski1861-023
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-023.jpg
     refs: []
@@ -6541,6 +7064,7 @@ wielki-bor-obreb:
     in_project: true
     form: Studzienka Okręg
     note: A district (okręg) of the precinct
+    note_de: null
     label: kozlowski1861-055
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-055.jpg
     refs: []
@@ -6550,6 +7074,7 @@ wielki-bor-obreb:
     in_project: true
     form: Wypalanki Okręg
     note: A district (okręg) of the precinct
+    note_de: null
     label: kozlowski1861-057
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-057.jpg
     refs: []
@@ -6559,6 +7084,7 @@ wielki-bor-obreb:
     in_project: true
     form: Noga Okręg
     note: A district (okręg) of the precinct
+    note_de: null
     label: kozlowski1861-061
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-061.jpg
     refs: []
@@ -6568,6 +7094,7 @@ wielki-bor-obreb:
     in_project: true
     form: Выпалѣнки
     note: null
+    note_de: null
     label: pelzucki1896-008
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-008.jpg
     refs: []
@@ -6577,6 +7104,7 @@ wielki-bor-obreb:
     in_project: true
     form: Wlk. Bor
     note: null
+    note_de: null
     label: messtischblatt1940-117
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-117.jpg
     refs: []
@@ -6598,6 +7126,7 @@ wincentowo:
     in_project: false
     form: Siergiejewo
     note: Only one map noted this feature as
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -6607,6 +7136,7 @@ wincentowo:
     in_project: true
     form: Wincentowo
     note: First appeared as on
+    note_de: null
     label: messtischblatt1940-002
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-002.jpg
     refs: []
@@ -6616,6 +7146,7 @@ wincentowo:
     in_project: true
     form: Wincentowo
     note: null
+    note_de: null
     label: slupca1957-130
     crop: /assets/maps/crops/slupca1957/slupca1957-130.jpg
     refs: []
@@ -6625,6 +7156,7 @@ wincentowo:
     in_project: true
     form: Wincentowo
     note: null
+    note_de: null
     label: ams1962-053
     crop: /assets/maps/crops/ams1962/ams1962-053.jpg
     refs: []
@@ -6646,6 +7178,7 @@ wlodzimirow:
     in_project: true
     form: null
     note: Appeared as a folwark
+    note_de: null
     label: richter1843-054
     crop: /assets/maps/crops/richter1843/richter1843-054.jpg
     refs: []
@@ -6655,6 +7188,7 @@ wlodzimirow:
     in_project: true
     form: Włodzimirów
     note: null
+    note_de: null
     label: kozlowski1861-059
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-059.jpg
     refs: []
@@ -6664,6 +7198,7 @@ wlodzimirow:
     in_project: true
     form: MH. Władimirowo
     note: null
+    note_de: null
     label: trojwiorstowki1880-037
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-037.jpg
     refs: []
@@ -6673,6 +7208,7 @@ wlodzimirow:
     in_project: true
     form: Kolonia Włodzimirów
     note: null
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -6682,6 +7218,7 @@ wlodzimirow:
     in_project: true
     form: Włodzimirów
     note: null
+    note_de: null
     label: messtischblatt1940-045
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-045.jpg
     refs: []
@@ -6691,6 +7228,7 @@ wlodzimirow:
     in_project: true
     form: Włodzimirów
     note: null
+    note_de: null
     label: slupca1957-121
     crop: /assets/maps/crops/slupca1957/slupca1957-121.jpg
     refs: []
@@ -6700,6 +7238,7 @@ wlodzimirow:
     in_project: true
     form: Włodzimirów
     note: null
+    note_de: null
     label: ams1962-051
     crop: /assets/maps/crops/ams1962/ams1962-051.jpg
     refs: []
@@ -6733,6 +7272,7 @@ wlodzimirow-obreb:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: kozlowski1861-025
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-025.jpg
     refs: []
@@ -6742,6 +7282,7 @@ wlodzimirow-obreb:
     in_project: true
     form: Osiny Okręg
     note: A district (okręg) of the precinct
+    note_de: null
     label: kozlowski1861-049
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-049.jpg
     refs: []
@@ -6751,6 +7292,7 @@ wlodzimirow-obreb:
     in_project: true
     form: Grabina Okręg
     note: A district (okręg) of the precinct
+    note_de: null
     label: kozlowski1861-051
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-051.jpg
     refs: []
@@ -6760,6 +7302,7 @@ wlodzimirow-obreb:
     in_project: true
     form: Garbinck Okręg
     note: A district (okręg) of the precinct
+    note_de: null
     label: kozlowski1861-063
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-063.jpg
     refs: []
@@ -6775,6 +7318,7 @@ wrabczyn:
     in_project: true
     form: Wromszin
     note: null
+    note_de: null
     label: vonpfau1770-029
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-029.jpg
     refs: []
@@ -6784,6 +7328,7 @@ wrabczyn:
     in_project: true
     form: Wrąbczyn
     note: null
+    note_de: null
     label: perthees1798-060
     crop: /assets/maps/crops/perthees1798/perthees1798-060.jpg
     refs: []
@@ -6793,6 +7338,7 @@ wrabczyn:
     in_project: true
     form: null
     note: with a windmill
+    note_de: null
     label: gilly1802-070
     crop: /assets/maps/crops/gilly1802/gilly1802-070.jpg
     refs: []
@@ -6802,6 +7348,7 @@ wrabczyn:
     in_project: true
     form: Wrąbczyn
     note: null
+    note_de: null
     label: reymann1834-029
     crop: /assets/maps/crops/reymann1834/reymann1834-029.jpg
     refs: []
@@ -6811,6 +7358,7 @@ wrabczyn:
     in_project: true
     form: null
     note: with a manor house
+    note_de: null
     label: richter1843-057
     crop: /assets/maps/crops/richter1843/richter1843-057.jpg
     refs: []
@@ -6820,6 +7368,7 @@ wrabczyn:
     in_project: true
     form: Wrabczyn
     note: null
+    note_de: null
     label: trojwiorstowki1880-094
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-094.jpg
     refs: []
@@ -6829,6 +7378,7 @@ wrabczyn:
     in_project: true
     form: Вромбчинъ
     note: null
+    note_de: null
     label: mapadrogi1890-004
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-004.jpg
     refs: []
@@ -6838,6 +7388,7 @@ wrabczyn:
     in_project: true
     form: Wrąbczyn
     note: null
+    note_de: null
     label: messtischblatt1940-077
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-077.jpg
     refs: []
@@ -6847,6 +7398,7 @@ wrabczyn:
     in_project: true
     form: Wrąbczyn
     note: null
+    note_de: null
     label: slupca1957-006
     crop: /assets/maps/crops/slupca1957/slupca1957-006.jpg
     refs: []
@@ -6856,6 +7408,7 @@ wrabczyn:
     in_project: true
     form: Wrąbczyn
     note: null
+    note_de: null
     label: ams1962-103
     crop: /assets/maps/crops/ams1962/ams1962-103.jpg
     refs: []
@@ -6898,6 +7451,7 @@ wrabczyn-gorski:
     in_project: true
     form: null
     note: First appeared on
+    note_de: null
     label: slupca1957-018
     crop: /assets/maps/crops/slupca1957/slupca1957-018.jpg
     refs: []
@@ -6913,6 +7467,7 @@ wrabczynek:
     in_project: true
     form: Wromsziniek
     note: null
+    note_de: null
     label: vonpfau1770-031
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-031.jpg
     refs: []
@@ -6922,6 +7477,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynek
     note: null
+    note_de: null
     label: perthees1798-058
     crop: /assets/maps/crops/perthees1798/perthees1798-058.jpg
     refs: []
@@ -6931,6 +7487,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynek
     note: null
+    note_de: null
     label: gilly1802-109
     crop: /assets/maps/crops/gilly1802/gilly1802-109.jpg
     refs: []
@@ -6940,6 +7497,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynek
     note: null
+    note_de: null
     label: reymann1834-033
     crop: /assets/maps/crops/reymann1834/reymann1834-033.jpg
     refs: []
@@ -6949,6 +7507,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynek
     note: null
+    note_de: null
     label: richter1843-158
     crop: /assets/maps/crops/richter1843/richter1843-158.jpg
     refs: []
@@ -6958,6 +7517,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynske
     note: null
+    note_de: null
     label: trojwiorstowki1880-100
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-100.jpg
     refs: []
@@ -6967,6 +7527,7 @@ wrabczynek:
     in_project: true
     form: Вромбчинекъ
     note: null
+    note_de: null
     label: mapadrogi1890-010
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-010.jpg
     refs: []
@@ -6976,6 +7537,7 @@ wrabczynek:
     in_project: false
     form: null
     note: with a windmill
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -6985,6 +7547,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynek
     note: null
+    note_de: null
     label: messtischblatt1940-073
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-073.jpg
     refs: []
@@ -6994,6 +7557,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynek
     note: null
+    note_de: null
     label: slupca1957-009
     crop: /assets/maps/crops/slupca1957/slupca1957-009.jpg
     refs: []
@@ -7003,6 +7567,7 @@ wrabczynek:
     in_project: true
     form: Wrąbczynek
     note: null
+    note_de: null
     label: ams1962-109
     crop: /assets/maps/crops/ams1962/ams1962-109.jpg
     refs: []
@@ -7045,6 +7610,7 @@ wrabczynek-dwor:
     in_project: true
     form: Wrąbczynek-Dwór
     note: null
+    note_de: null
     label: messtischblatt1940-071
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-071.jpg
     refs: []
@@ -7054,6 +7620,7 @@ wrabczynek-dwor:
     in_project: true
     form: Wrąbczynek-Dwór
     note: null
+    note_de: null
     label: slupca1957-012
     crop: /assets/maps/crops/slupca1957/slupca1957-012.jpg
     refs: []
@@ -7063,6 +7630,7 @@ wrabczynek-dwor:
     in_project: true
     form: Wrąbczynek Dwór
     note: null
+    note_de: null
     label: ams1962-105
     crop: /assets/maps/crops/ams1962/ams1962-105.jpg
     refs: []
@@ -7084,6 +7652,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Holl.
     note: uncertain
+    note_de: unsicher
     label: vonpfau1770-051
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-051.jpg
     refs: []
@@ -7093,6 +7662,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Holendry Wrąbczyneckie
     note: null
+    note_de: null
     label: perthees1798-024
     crop: /assets/maps/crops/perthees1798/perthees1798-024.jpg
     refs: []
@@ -7102,6 +7672,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Wrąbczynkowskie Holendry
     note: null
+    note_de: null
     label: gilly1802-112
     crop: /assets/maps/crops/gilly1802/gilly1802-112.jpg
     refs: []
@@ -7111,6 +7682,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Holendry Wrąbczynkowskie
     note: null
+    note_de: null
     label: reymann1834-103
     crop: /assets/maps/crops/reymann1834/reymann1834-103.jpg
     refs: []
@@ -7120,6 +7692,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Hol. Wrąbczynskie
     note: null
+    note_de: null
     label: richter1843-155
     crop: /assets/maps/crops/richter1843/richter1843-155.jpg
     refs: []
@@ -7129,6 +7702,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Hol. Wrąbczynske
     note: null
+    note_de: null
     label: trojwiorstowki1880-098
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-098.jpg
     refs: []
@@ -7138,6 +7712,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Вромбчинковские Голендры
     note: null
+    note_de: null
     label: mapadrogi1890-074
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-074.jpg
     refs: []
@@ -7147,6 +7722,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Wrąbczynkowskie Holendry
     note: null
+    note_de: null
     label: messtischblatt1940-069
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-069.jpg
     refs: []
@@ -7156,6 +7732,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Wrąbczynkowskie Holendry
     note: null
+    note_de: null
     label: slupca1957-021
     crop: /assets/maps/crops/slupca1957/slupca1957-021.jpg
     refs: []
@@ -7165,6 +7742,7 @@ wrabczynkowskie-holendry:
     in_project: true
     form: Wrąbczynkowskie Holendry
     note: null
+    note_de: null
     label: ams1962-015
     crop: /assets/maps/crops/ams1962/ams1962-015.jpg
     refs: []
@@ -7207,6 +7785,7 @@ wygoda:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: richter1843-060
     crop: /assets/maps/crops/richter1843/richter1843-060.jpg
     refs: []
@@ -7222,6 +7801,7 @@ wymyslow:
     in_project: true
     form: Stary Przewoz Wymysław
     note: null
+    note_de: null
     label: perthees1798-026
     crop: /assets/maps/crops/perthees1798/perthees1798-026.jpg
     refs: []
@@ -7231,6 +7811,7 @@ wymyslow:
     in_project: true
     form: Wimislaw
     note: as a tavern
+    note_de: null
     label: zagorowo1799-002
     crop: /assets/maps/crops/zagorowo1799/zagorowo1799-002.jpg
     refs: []
@@ -7240,6 +7821,7 @@ wymyslow:
     in_project: true
     form: null
     note: with a tavern and folwark
+    note_de: null
     label: gilly1802-073
     crop: /assets/maps/crops/gilly1802/gilly1802-073.jpg
     refs: []
@@ -7249,6 +7831,7 @@ wymyslow:
     in_project: true
     form: Wymysłów
     note: null
+    note_de: null
     label: zagorow1841-008
     crop: /assets/maps/crops/zagorow1841/zagorow1841-008.jpg
     refs: []
@@ -7258,6 +7841,7 @@ wymyslow:
     in_project: true
     form: Wymysłów
     note: null
+    note_de: null
     label: richter1843-078
     crop: /assets/maps/crops/richter1843/richter1843-078.jpg
     refs: []
@@ -7267,6 +7851,7 @@ wymyslow:
     in_project: true
     form: Wymysłów
     note: null
+    note_de: null
     label: trojwiorstowki1880-106
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-106.jpg
     refs: []
@@ -7276,6 +7861,7 @@ wymyslow:
     in_project: true
     form: Wymysłów
     note: null
+    note_de: null
     label: messtischblatt1940-105
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-105.jpg
     refs: []
@@ -7285,6 +7871,7 @@ wymyslow:
     in_project: true
     form: Wymysłów
     note: null
+    note_de: null
     label: slupca1957-172
     crop: /assets/maps/crops/slupca1957/slupca1957-172.jpg
     refs: []
@@ -7294,6 +7881,7 @@ wymyslow:
     in_project: true
     form: Wymysłów
     note: null
+    note_de: null
     label: ams1962-113
     crop: /assets/maps/crops/ams1962/ams1962-113.jpg
     refs: []
@@ -7333,6 +7921,7 @@ zagorowo:
     in_project: true
     form: Zagorowo
     note: null
+    note_de: null
     label: blaeu1665-004
     crop: /assets/maps/crops/blaeu1665/blaeu1665-004.jpg
     refs: []
@@ -7342,6 +7931,7 @@ zagorowo:
     in_project: true
     form: Zagorowo
     note: null
+    note_de: null
     label: vonpfau1770-043
     crop: /assets/maps/crops/vonpfau1770/vonpfau1770-043.jpg
     refs: []
@@ -7351,6 +7941,7 @@ zagorowo:
     in_project: true
     form: Zagorowo
     note: null
+    note_de: null
     label: trabczyn1790-016
     crop: /assets/maps/crops/trabczyn1790/trabczyn1790-016.jpg
     refs: []
@@ -7360,6 +7951,7 @@ zagorowo:
     in_project: true
     form: Zagorowo
     note: null
+    note_de: null
     label: perthees1798-038
     crop: /assets/maps/crops/perthees1798/perthees1798-038.jpg
     refs: []
@@ -7369,6 +7961,7 @@ zagorowo:
     in_project: true
     form: Zagórów
     note: null
+    note_de: null
     label: zagorowo1799-004
     crop: /assets/maps/crops/zagorowo1799/zagorowo1799-004.jpg
     refs: []
@@ -7378,6 +7971,7 @@ zagorowo:
     in_project: true
     form: null
     note: Appeared with two windmills on
+    note_de: null
     label: gilly1802-076
     crop: /assets/maps/crops/gilly1802/gilly1802-076.jpg
     refs: []
@@ -7387,6 +7981,7 @@ zagorowo:
     in_project: true
     form: Zagórów
     note: with four windmills
+    note_de: null
     label: reymann1834-027
     crop: /assets/maps/crops/reymann1834/reymann1834-027.jpg
     refs: []
@@ -7396,6 +7991,7 @@ zagorowo:
     in_project: true
     form: Zagórów
     note: null
+    note_de: null
     label: zagorow1841-012
     crop: /assets/maps/crops/zagorow1841/zagorow1841-012.jpg
     refs: []
@@ -7405,6 +8001,7 @@ zagorowo:
     in_project: true
     form: null
     note: with a customs office
+    note_de: null
     label: richter1843-063
     crop: /assets/maps/crops/richter1843/richter1843-063.jpg
     refs: []
@@ -7414,6 +8011,7 @@ zagorowo:
     in_project: true
     form: Zagorow
     note: null
+    note_de: null
     label: trojwiorstowki1880-092
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-092.jpg
     refs: []
@@ -7423,6 +8021,7 @@ zagorowo:
     in_project: true
     form: Загорувъ
     note: null
+    note_de: null
     label: mapadrogi1890-002
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-002.jpg
     refs: []
@@ -7432,6 +8031,7 @@ zagorowo:
     in_project: true
     form: Zagórów
     note: null
+    note_de: null
     label: messtischblatt1940-085
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-085.jpg
     refs: []
@@ -7441,6 +8041,7 @@ zagorowo:
     in_project: false
     form: Hinterberg
     note: renamed to during Nazi Germany occupation
+    note_de: null
     label: null
     crop: null
     refs: []
@@ -7450,6 +8051,7 @@ zagorowo:
     in_project: true
     form: Zagórów
     note: null
+    note_de: null
     label: slupca1957-003
     crop: /assets/maps/crops/slupca1957/slupca1957-003.jpg
     refs: []
@@ -7459,6 +8061,7 @@ zagorowo:
     in_project: true
     form: Zagórów
     note: null
+    note_de: null
     label: ams1962-093
     crop: /assets/maps/crops/ams1962/ams1962-093.jpg
     refs: []
@@ -7513,6 +8116,7 @@ zagorowskie-oledry:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: gilly1802-079
     crop: /assets/maps/crops/gilly1802/gilly1802-079.jpg
     refs: []
@@ -7528,6 +8132,7 @@ zalesie:
     in_project: true
     form: Adolpsberg
     note: null
+    note_de: null
     label: reymann1834-061
     crop: /assets/maps/crops/reymann1834/reymann1834-061.jpg
     refs: []
@@ -7537,6 +8142,7 @@ zalesie:
     in_project: true
     form: Kol. Adolfsberg
     note: null
+    note_de: null
     label: richter1843-130
     crop: /assets/maps/crops/richter1843/richter1843-130.jpg
     refs: []
@@ -7546,6 +8152,7 @@ zalesie:
     in_project: true
     form: Колонія Адольфсбергъ
     note: null
+    note_de: null
     label: mapadrogi1890-048
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-048.jpg
     refs: []
@@ -7555,6 +8162,7 @@ zalesie:
     in_project: true
     form: Zalesie
     note: null
+    note_de: null
     label: messtischblatt1940-093
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-093.jpg
     refs: []
@@ -7564,6 +8172,7 @@ zalesie:
     in_project: true
     form: Zalesie
     note: null
+    note_de: null
     label: ams1962-091
     crop: /assets/maps/crops/ams1962/ams1962-091.jpg
     refs: []
@@ -7591,6 +8200,7 @@ zwierzyniec:
     in_project: true
     form: null
     note: Only one map noted this feature
+    note_de: null
     label: kozlowski1861-027
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-027.jpg
     refs: []

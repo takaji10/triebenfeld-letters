@@ -62,33 +62,14 @@ gcps:
 fit:
   transformation: polynomial
   order: 1
-  n: 26
-  rms_m: 620.5
-  inverse_rms_px: 63.1
+  n: 6
+  rms_m: 314.15
+  from: mapwarper
+  inverse_rms_px: 30.7
   residuals_m:
-    mw757182: 57.55
-    mw757183: 531.15
-    mw757184: 418.88
-    mw757185: 186.46
-    mw757186: 796.81
-    mw757187: 555.17
-    mk-perthees1798-006: 424.16
-    mk-perthees1798-008: 359.94
-    mk-perthees1798-014: 1390.76
-    mk-perthees1798-020: 133.07
-    mk-perthees1798-024: 898.76
-    mk-perthees1798-026: 530.94
-    mk-perthees1798-028: 704.55
-    mk-perthees1798-030: 441.52
-    mk-perthees1798-032: 332.3
-    mk-perthees1798-034: 467.83
-    mk-perthees1798-036: 987.41
-    mk-perthees1798-038: 628.97
-    mk-perthees1798-040: 192.86
-    mk-perthees1798-044: 972.91
-    mk-perthees1798-046: 688.62
-    mk-perthees1798-050: 871.03
-    mk-perthees1798-054: 232.58
-    mk-perthees1798-058: 558.17
-    mk-perthees1798-060: 485.29
-    mk-perthees1798-062: 107.51
+    mw757182: 100.07
+    mw757183: 364.13
+    mw757184: 363.38
+    mw757185: 284.85
+    mw757186: 214.85
+    mw757187: 436.09

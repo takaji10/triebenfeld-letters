@@ -302,13 +302,6 @@ tier1:
   sees:
   - slug: zagorowo
     name: Zagórów
-- slug: hollendry-lukom
-  name: Hollendry
-  name_de: Hollendry
-  kind_en: Olęder settlement
-  kind_de: Haulandsiedlung
-  german: ''
-  historical: false
 - slug: huta-lukomska
   name: Huta Łukomska
   name_de: Huta Łukomska
@@ -465,13 +458,6 @@ tier1:
   kind_de: Weiler
   german: ''
   historical: false
-- slug: kuzoi
-  name: Kuzoi
-  name_de: Kuzoi
-  kind_en: Place
-  kind_de: Ort
-  german: ''
-  historical: true
 - slug: laski
   name: Laski
   name_de: Laski

@@ -2,9 +2,12 @@
 
     python pipeline/maps/georef.py <key> [--order 1|2]
 
-Control points: maps/<key>/georef.yml's gcps, plus every label of
-maps/<key>/labels.yml with a `point` whose gazetteer place is `surveyed`
-(lat/lon), except the labels named in georef.yml's `exclude_marks:` (the
+Control points: maps/<key>/georef.yml's gcps (the editor's MapWarper points).
+Where those are enough for the fit, they alone make it (the editor,
+2026-12-13: matched geographical references come before marks, which are
+estimates of the centres of places), and the marks are only measured against
+it. Where they are not enough, every label of maps/<key>/labels.yml with a
+`point` whose gazetteer place is `surveyed` (lat/lon) joins them, except the labels named in georef.yml's `exclude_marks:` (the
 editor's word that a mark is not to align the map; the label keeps its
 position from the fit, and the list survives a re-import of the labels and a
 re-fetch from MapWarper).  Writes the `fit:` block of georef.yml, maps/<key>/positions.yml
@@ -62,6 +65,9 @@ def main():
            for g in geo.get("gcps", [])]
 
     lpath = map_dir(key) / "labels.yml"
+    need = 3 if order == 1 else 6
+    referenced = len(pts) >= need    # MapWarper points alone carry the fit
+    marks = []
     labels = []
     if lpath.is_file():
         labels = (read_yaml(lpath) or {}).get("labels", []) or []
@@ -82,9 +88,11 @@ def main():
             if loc.get("dispersed"):
                 continue
             if loc.get("precision") == "surveyed" and loc.get("lat") is not None and loc.get("lon") is not None:
-                pts.append({"id": "mk-" + lb["id"], "x": lb["point"][0], "y": lb["point"][1],
+                marks.append({"id": "mk-" + lb["id"], "x": lb["point"][0], "y": lb["point"][1],
                             "lon": loc["lon"], "lat": loc["lat"], "from": "marks"})
-    need = 3 if order == 1 else 6
+    if not referenced:
+        pts += marks
+        marks = []
     if len(pts) < need:
         die(f"{len(pts)} control points; order {order} needs at least {need}")
 
@@ -106,9 +114,20 @@ def main():
         flag = "  <-- over 3 x RMS: a possible misidentification" if rms > 0 and r > 3 * rms else ""
         print(f"  {p['id']:>14}  {r:8.2f} m{flag}")
     print(f"RMS {rms:.2f} m (inverse fit RMS {inv_rms:.1f} px)")
+    if marks:
+        # not part of the fit: how far each mark lands from its place
+        msrc = np.array([[p["x"], p["y"]] for p in marks], float)
+        mdst = np.array([[(p["lon"] - lon0) * kx, (p["lat"] - lat0) * ky] for p in marks], float)
+        off = np.hypot(*(apply(coef, msrc, order) - mdst).T)
+        mrms = float(math.sqrt(np.mean(off ** 2)))
+        print(f"{len(marks)} marks measured against the fit, RMS {mrms:.0f} m")
+        for p, r in zip(marks, off):
+            if r > 3 * mrms:
+                print(f"  {p['id']:>14}  {r:8.0f} m  <-- far from its place: a possible misidentification")
 
     geo["fit"] = {"transformation": "polynomial", "order": order, "n": len(pts),
-                  "rms_m": round(rms, 2), "inverse_rms_px": round(inv_rms, 1),
+                  "rms_m": round(rms, 2), "from": "mapwarper" if referenced else "marks",
+                  "inverse_rms_px": round(inv_rms, 1),
                   "residuals_m": {p["id"]: round(float(r), 2) for p, r in zip(pts, res)}}
     dump_yaml(gpath, geo, header_of(gpath))
 

@@ -63,7 +63,7 @@ labels:
   skipped: null
 - id: vonpfau1770-009
   role: place
-  place: kuzoi
+  place: huta-lukomska
   new_place: null
   form: Kuzoi
   point: [1819, 5969]
@@ -225,7 +225,7 @@ labels:
   skipped: null
 - id: vonpfau1770-027
   role: place
-  place: trabczynskie-stare-oledry
+  place: lusnie-oledry
   new_place: null
   form: Hollendry
   point: [1985, 6124]
@@ -423,7 +423,7 @@ labels:
   skipped: null
 - id: vonpfau1770-049
   role: place
-  place: hollendry-lukom
+  place: trabczynskie-stare-oledry
   new_place: null
   form: Hollendry
   point: [2081, 5857]

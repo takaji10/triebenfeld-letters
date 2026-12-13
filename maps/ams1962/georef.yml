@@ -13,6 +13,7 @@ fit:
   order: 1
   n: 30
   rms_m: 284.7
+  from: marks
   inverse_rms_px: 134.0
   residuals_m:
     mk-ams1962-009: 212.45

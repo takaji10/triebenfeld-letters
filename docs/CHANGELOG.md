@@ -6783,3 +6783,10 @@ sources-icon.html`).
   Młyn, Wrąbczynek-Dwór, Kopczyk, Buda, Jasniczy, Hollendry. Fourteen labels
   linked, two of them to entries that existed (Huta Trąbczyńska, Wielki-Bór
   Obręb).
+
+## 2026-12-13: MapWarper points first; von Pfau's unnamed places
+
+- Maps with MapWarper points are aligned by them alone.
+- von Pfau 1770, all marked uncertain: Kuzoi = Huta Łukomska; the upper
+  "Holl." = Trąbczyńskie Stare Olędry; the lower = Lusnie Olędry. The Kuzoi and
+  Hollendry pages removed (the editor: no pages of their own).

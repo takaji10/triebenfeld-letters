@@ -51,10 +51,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       ground lay. The labelling page already offers the ten cemeteries by name in its
       Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
 
-- [ ] **Rule on the alignment of two maps** (`t967-labels-2026-12-12-open-points`, decision). On the Słupca map and Trójwiorstówki 1880, your MapWarper points alone lay the old map
-      over the modern one more closely than with your marks added. Claude can leave the
-      marks out of the alignment on those two maps; the marks would still be shown.
-      Options: Leave the marks out of the alignment on those two maps / Keep the alignment as it is
+- [ ] **Change the Lusnie Olędry sentence about maps** (`t968-lusnie-text-and-von-pfau`, decision). You linked the lower "Holl." on von Pfau 1770 to Lusnie Olędry, as uncertain. The
+      entry's own text still says that no known map records the place, apart from the
+      lost map drawn for the border commission of 1775, so the page now says two
+      different things. The proposed sentence: "No known map names Lusnie Olędry; an
+      unnamed Holl. on von Pfau 1770 may show it, and a map drawn for the 1775 border
+      commission by Reverend Benedict Woronowski has not survived." The map is also a
+      year older than 1771, the date the entry gives for the settlement.
+      Options: Use the proposed sentence / Leave the text as it is
+      Concerns: [Lusnie Olędry](/places/lusnie-oledry/)
 
 ## The reading guide to the court books
 

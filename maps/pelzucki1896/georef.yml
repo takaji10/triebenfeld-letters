@@ -51,12 +51,12 @@ gcps:
 fit:
   transformation: polynomial
   order: 1
-  n: 5
-  rms_m: 4.09
-  inverse_rms_px: 11.4
+  n: 4
+  rms_m: 2.71
+  from: mapwarper
+  inverse_rms_px: 7.6
   residuals_m:
-    mw925967: 2.57
-    mw925968: 1.8
-    mw925969: 1.29
-    mw925971: 6.71
-    mk-pelzucki1896-014: 5.23
+    mw925967: 3.72
+    mw925968: 1.06
+    mw925969: 1.01
+    mw925971: 3.67

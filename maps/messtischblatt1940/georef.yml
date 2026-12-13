@@ -13,6 +13,7 @@ fit:
   order: 1
   n: 29
   rms_m: 225.25
+  from: marks
   inverse_rms_px: 215.4
   residuals_m:
     mk-messtischblatt1940-005: 42.77

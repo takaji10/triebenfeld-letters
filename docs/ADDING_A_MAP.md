@@ -256,3 +256,16 @@ session (WORKING_NOTES, "Working with the editor").
   (a gazetteer town or city fills in its own type; before, a town filled in as
   a village). Add a type in `label_page.py` (SHOWS, KIND2SHOWS),
   `import_labels.py` (SHOWS) and `map_pages.py` (SHOWS_EN, SHOWS_DE) together.
+
+## Which points align a map (the editor, 2026-12-13)
+
+**MapWarper points come first**: they tie the map to matched geographical
+references, while a mark is an estimate of a place's centre. Where a map has
+enough MapWarper points (three), `georef.py` fits it from them alone, only
+measures the marks against that fit, and still reports a mark that lands far
+from its place. The marks align a map only where MapWarper does not.
+
+**A ruling on which place a label is** goes in `maps/<map>/links.yml`
+(`<label id>: <gazetteer slug>`), so that a later import of the editor's saved
+file cannot undo it. An uncertain one has a gazetteer map item whose `note`
+begins "uncertain" (`note_de` for the German).

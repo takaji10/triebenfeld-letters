@@ -44,19 +44,12 @@ gcps:
 fit:
   transformation: polynomial
   order: 1
-  n: 12
-  rms_m: 162.47
-  inverse_rms_px: 191.4
+  n: 4
+  rms_m: 5.77
+  from: mapwarper
+  inverse_rms_px: 6.9
   residuals_m:
-    mw653246: 80.88
-    mw653247: 92.62
-    mw653248: 45.7
-    mw653249: 71.16
-    mk-kozlowski1861-030: 277.84
-    mk-kozlowski1861-037: 249.87
-    mk-kozlowski1861-039: 154.19
-    mk-kozlowski1861-041: 159.82
-    mk-kozlowski1861-043: 74.41
-    mk-kozlowski1861-045: 210.26
-    mk-kozlowski1861-065: 235.09
-    mk-kozlowski1861-067: 22.65
+    mw653246: 6.91
+    mw653247: 0.42
+    mw653248: 2.42
+    mw653249: 8.91

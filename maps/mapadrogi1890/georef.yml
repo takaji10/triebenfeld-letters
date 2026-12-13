@@ -15,6 +15,7 @@ fit:
   order: 1
   n: 30
   rms_m: 402.71
+  from: marks
   inverse_rms_px: 71.0
   residuals_m:
     mk-mapadrogi1890-002: 98.7

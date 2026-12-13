@@ -43,6 +43,7 @@ fit:
   order: 1
   n: 3
   rms_m: 0.0
+  from: mapwarper
   inverse_rms_px: 0.0
   residuals_m:
     mw690521: 0.0

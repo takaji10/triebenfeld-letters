@@ -53,6 +53,11 @@ aliases:
 - Stara Huta
 - Stara Huta Olędry
 maps:
+- map: vonpfau1770
+  form: Kuzoi
+  note: 'uncertain: "Kuzoi" could be derived from Kuźnia, an ironworks, which would likely have existed at Huta Łukomska'
+  label: vonpfau1770-009
+  note_de: 'unsicher: „Kuzoi“ könnte von Kuźnia, Eisenhütte, abgeleitet sein; eine solche gab es in Huta Łukomska wahrscheinlich'
 - map: lukom1766
   form: Huta
   note: null
