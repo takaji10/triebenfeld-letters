@@ -292,10 +292,13 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       to return in 1803. This and the 1803 file show that her account of an early death
       is wrong. Pachoński dates the death "about 1806" and says that he did not live to
       see the French arrive, which 1803 also fits; the entry names no source for the
-      year. Her own earlier petitions also speak against her account: in December 1796
-      she had no news whether he lived, and in February 1798 she asked the King's grace
-      for him, writing that he had gone abroad for fear of the government's severity (I.
-      HA GR, Rep. 7 C, Nr. 1413, documents 5 and 13). The decision is what the person
-      page states.
+      year. Kircheisens report also quotes Prusimskis own petition of 1803, that he had
+      gone abroad for fear of the penalties, and answers her account with the 1803 date.
+      The description of Nr. 4680 now sets all this out and says she may have changed
+      the facts to strengthen her case. Her own earlier petitions also speak against her
+      account: in December 1796 she had no news whether he lived, and in February 1798
+      she asked the King's grace for him, writing that he had gone abroad for fear of
+      the government's severity (I. HA GR, Rep. 7 C, Nr. 1413, documents 5 and 13). The
+      decision is what the person page states.
       Options: State "October 1803, Dresden", on Kircheisen, and note his daughter's different account / Keep "1803, abroad" and note the different accounts / Something else
       Concerns: [Michalina's petition, 1798](/documents/ihagrrep7cnr1413/13/), [Pachoński's life of Prusimski](/literature/pachonski1982/), [Antoni Prusimski](/people/prusimski/), [Kircheisen's report, 1817](/documents/iharep74nr4680/5/), [Michalina's petition, 1817](/documents/iharep74nr4680/7/), [the ministers' report, 1803](/documents/ihagrrep7cnr3132/5/)

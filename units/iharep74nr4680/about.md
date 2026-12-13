@@ -13,3 +13,13 @@ Antoni Prusimski's property had been confiscated after the rising of 1794 and gi
 **Refusal and appeal.** Hardenberg first put her off [[4]] and then refused, sending her Kircheisen's opinion [[8]]. She thanked him before she had it [[9]], then wrote to the King [[10]] and again to Hardenberg, saying that the events held against her father had happened in her childhood and that others had been compensated [[11]]. Princess Luise Radziwill took up her cause and enclosed Michalina's own letter to her [[12]].
 
 **The end, 1818.** A cabinet order in the King's name, drafted for Hardenberg, answered that the claims on the state were too many and that the generals had been compensated without regard to former owners [[13]]. He told the Princess that the King had refused [[14]], and she acknowledged it [[15]].
+
+### Her account and the other documents
+
+In her petition of June 1817 Michalina wrote that her father had gone to Italy in 1795 only for her mother's illness, had taken no part in the rising, and had died on his hurried way home before he knew for certain that his property was confiscated. Her mother had died at Padua in September 1796, so the account places his death soon after [[7]].
+
+He lived for some years more. In January 1803 he petitioned from Dresden to be allowed home, and the King agreed that May ([[unit:ihagrrep7cnr3132]]). Kircheisen put this to the State Chancellor in 1817: she wished it to be believed that her father would have proved his innocence had he not died too soon, but he had asked only in 1803, seven years after losing his estates, to return and to be spared further punishment, and he died at Dresden that October [[5]]. Kircheisen also quoted the petition of 1803, in which Prusimski and the canon Jezierski wrote that they had gone abroad when their cause failed, for fear of the penalties [[5]].
+
+Her own earlier petitions differ too. In December 1796 she had no news whether her father was alive or dead, and in February 1798 she asked the King to show him grace, writing that he had gone abroad for fear of the government's severity ([[unit:ihagrrep7cnr1413]]). In 1819 the Prussian foreign ministry, answering a later memorandum on her behalf, wrote that she had presented facts with more art than truth, and that her father had died abroad in 1803 ([[unit:iiihamdaiiinr12366]]). <!-- context -->
+
+It is therefore possible that in 1817 she changed the facts to strengthen her case: a man condemned in his absence, who died before he could answer, had a better claim to pity than one who had lived to plead and had not got his estates back. This is an inference; no document says why she wrote as she did, or what she knew of her father's last years. <!-- context -->

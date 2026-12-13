@@ -123,3 +123,11 @@ letter of 28 August; "quoiqu'elle n'aye par". Disagreement to know about:
 Kircheisen has Prusimski die at Dresden in October 1803; Michalina and Zerboni
 have him die in Italy the year after his wife.
 
+
+## Michalina's account of her father (2026-12-13)
+
+The editor asked for the description to give the discrepancy and the possibility
+that she misrepresented facts. Kircheisen (document 5) had made the argument in
+1817, quoting Prusimski's and Jezierski's petition of 1803 ("Nous n'avons fais[fuis]
+a l'etranger"); her petitions of 1796 and 1798 (Nr. 1413, documents 5 and 13) are
+set beside it.

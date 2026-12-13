@@ -6624,3 +6624,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   documents and gave Pachoński only as a year, though his entry follows Prusimski from Venice through
   Milan, Paris, England and Dresden, which answers it.
 
+
+- **Read the officials' answers to a petition in full before summarising them or calling a point new**
+  (2026-12-13): Claude offered the reason Michalina misdated her father's death as its own observation;
+  Kircheisen's report in the same file had made it in 1817, and neither the summary nor the holding's
+  description said so.
