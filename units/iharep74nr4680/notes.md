@@ -81,3 +81,27 @@ passages of the drafts 0026 right, 0027, 0028 left and 0039 right are not
 transcribed (the standing rule); offered to the editor. Still to do: the
 documents (which paper was sent with which), the spot sheet, corpus.txt, the
 English, summaries and claim check, the site pieces; then push both holdings.
+
+### The documents (Claude, 2026-12-13, the editor's rule: decide from what was sent with what)
+
+1. 0003 right: Hardenberg to the Justice Minister, 10 July 1817 (draft).
+2. 0004 right: Kircheisen's answer, 15 July 1817.
+3. 0005 right, 0006 left: Michalina to Hardenberg, 5 July 1817 (French).
+4. 0006 right, 0007 left: Hardenberg to Michalina, Nuernberg, 28 August 1817 (draft).
+5. 0007 right to 0011 left, 0014 right to 0016 left: Kircheisen's report of
+   6 September 1817 with the memoir extract he says he sends with it.
+6. 0016 right to 0020 left: Zerboni di Sposetti's report, 28 June 1817.
+7. 0020 right to 0026 left: Michalina's petition, 18 June 1817. It went to
+   Zerboni and Kircheisen with covering orders, but is her own paper: its own
+   document.
+8. 0026 right, 0027 left, 0028 left: the draft of Pyrmont, 26 September 1817.
+9. 0028 right, 0029 left: Michalina to Hardenberg, 20 September 1817 (French).
+10. 0031 right, 0032 left: her petition to the King, 31 October 1817.
+11. 0032 right, 0033 left: her petition to Hardenberg, 1 November 1817.
+12. 0033 right to 0035 left, 0037 right, 0038 left: Luise Radziwill's letter of
+    2 November 1817 with Michalina's letter to her, which she says she encloses.
+13. 0038 right, 0039 left: Hardenberg to Michalina, 31 January 1818 (draft).
+14. 0039 right: Hardenberg to Princess Radziwill, 28 February 1818 (draft).
+15. 0040 right: the Princess to Hardenberg, 14 March 1818.
+The dates above are as read from the headings; check each against its page
+when rulings.yml is written.
