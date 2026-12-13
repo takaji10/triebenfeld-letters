@@ -71,7 +71,8 @@ ORDER = [
     ("pelzucki1896", ""),
     ("pambo1803", "Dated 1801 per your reference (drawn 'after Pambo'); the "
      "short form keeps 'Pambo 1803' (the gazetteer's citation)."),
-    ("weydner1804", ""),
+    ("weydner1804", "Off the site at your word (2026-12-13): the plan of the "
+     "Grądzeń and Myszaków dispute is not used. Nothing to mark."),
     ("hollring1804", "Dated 1805 per your reference; the short form keeps "
      "'Hollring 1804'. Your reference names unit 122-27; the scan file on "
      "J: is numbered 388-14."),
@@ -81,16 +82,20 @@ ORDER = [
 ]
 
 
-def published_maps():
+# sheets looked at and left out: listed so that they are not marked again
+NOT_USED = {"weydner1804"}
+
+
+def published_maps(ref):
     """The maps with in_project: true in the register on origin/main."""
     try:
         txt = subprocess.run(
-            ["git", "show", "origin/main:reference/maps.yml"], cwd=ROOT,
+            ["git", "show", ref + ":reference/maps.yml"], cwd=ROOT,
             capture_output=True, check=True).stdout.decode("utf-8")
-        src = "origin/main"
+        src = ref
     except (subprocess.CalledProcessError, OSError):
         txt = (ROOT / "reference" / "maps.yml").read_text(encoding="utf-8")
-        src = "the working copy (origin/main could not be read)"
+        src = f"the working copy ({ref} could not be read)"
     reg = (yaml.safe_load(txt) or {}).get("maps") or {}
     return {k for k, m in reg.items() if (m or {}).get("in_project")}, src
 
@@ -98,7 +103,8 @@ def published_maps():
 def main():
     maps = (yaml.safe_load((ROOT / "reference" / "maps.yml").read_text(encoding="utf-8"))
             or {})["maps"]
-    done, src = published_maps()
+    # `label_index.py HEAD` shows the list as it will stand once HEAD is published
+    done, src = published_maps(sys.argv[1] if len(sys.argv) > 1 else "origin/main")
     find = {}
     for p in (ROOT / "reference" / "gazetteer").glob("*.yml"):
         g = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
@@ -112,7 +118,9 @@ def main():
         # on the list until it has marks (Trójwiorstówki 1880, 2026-11-14)
         lab = ROOT / "maps" / key / "labels.yml"
         nmarks = len((yaml.safe_load(lab.read_text(encoding="utf-8")) or {}).get("labels") or []) if lab.is_file() else 0
-        if key in done and nmarks:
+        if key in NOT_USED:
+            status = "<span class='dim'>not used</span>"
+        elif key in done and nmarks:
             left_out.append(maps[key].get("cited_as") or key)
             status = f"<span class='pub'>published</span><div class='y'>{nmarks} marks</div>"
         elif nmarks:

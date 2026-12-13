@@ -2601,11 +2601,3 @@ Thirteen saved files, imported 2026-12-13. Open:
 - **The fit where MapWarper points exist**: the marks pull the alignment away
   from them on the Słupca map of 1957 (38 m to 95 m at those points) and on
   Trójwiorstówki 1880 (188 m to 290 m).
-
-- **Ostrowiec on Weydner 1804** (2026-12-13): the editor takes it for the
-  forest of the 1775 decree. The lettering stands about 4 km west of Łukom and
-  the decree's wood lies east of it, so either the words point the way to the
-  wood or they mean another Ostrowiec. Marked uncertain on the site. Later the same day: both *Gegend* names (*Zamnica*, *Ostrowiec*)
-  stand on Myszaków's undisputed land, so a Myszaków tract is now the likelier
-  reading. Waiting: whether to drop the Ostrowiec link, or the map
-  (`maps/weydner1804/notes.md`).

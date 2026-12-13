@@ -24,3 +24,9 @@ Myszaków locality than the Trąbczyn wood. No other trace of *Zamnica* was foun
 in the edition or on OpenStreetMap. Put to the editor: keep the map for Myszaków
 and Grądzeń and drop the Ostrowiec link, or take the map off.
 
+## Taken off the site (the editor, 2026-12-13)
+
+The editor's word after the above: take the map off and remove the Ostrowiec
+link. The entry's sentence about this plan is gone; `labels.yml` and
+`positions.yml` are removed (commit history keeps them). The MapWarper points
+in `georef.yml` stay, should the plan be wanted again.

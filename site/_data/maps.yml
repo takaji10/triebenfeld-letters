@@ -19745,59 +19745,6 @@ vonpfau1770:
     n: null
     skipped: false
   orig_lang: pl
-weydner1804:
-  slug: weydner1804
-  cited_as: Weydner 1804
-  title: Mapa sporu granicznego między wsiami Grądzeń i Myszaków
-  title_en: Map of the boundary dispute between the villages of Grądzeń and Myszaków
-  title_de: null
-  maker: Weydner
-  scale: null
-  year: 1804
-  kind: estate
-  kind_en: Estate plan
-  kind_de: Gutsplan
-  holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
-  reference: 1/402/0/-/173-11
-  url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17928748
-  tiles: https://takaji10.github.io/triebenfeld-maps/weydner1804/info.json
-  warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=weydner1804
-  sat_warp: null
-  view_rotation: 0
-  width: 13759
-  height: 11670
-  rms_m: 0.0
-  n_labels: 1
-  n_places: 1
-  labels:
-  - id: weydner1804-003
-    role: place
-    place: ostrowiec
-    place_name: Ostrowiec
-    name: null
-    form: Ostrowiec
-    shows: forest
-    shows_en: Forest
-    shows_de: Wald
-    note: null
-    doubt_en: 'uncertain: the map writes “Gegend des Ostrowiec” (district of Ostrowiec) well west of Łukom,
-      outside the plan, and may not mean this forest'
-    doubt_de: 'unsicher: Die Karte schreibt „Gegend des Ostrowiec“ weit westlich von Łukom, außerhalb
-      des Plans, und meint damit vielleicht nicht diesen Wald'
-    point:
-    - 10370
-    - 4044
-    crop: /assets/maps/crops/weydner1804/weydner1804-003.jpg
-    lat: 52.119766
-    lon: 17.792011
-    refs: []
-    sort_name: Ostrowiec
-    letter: null
-    from: null
-    to: null
-    n: null
-    skipped: false
-  orig_lang: pl
 zagorow1841:
   slug: zagorow1841
   cited_as: Zagórów 1841

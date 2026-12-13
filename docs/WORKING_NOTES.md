@@ -6556,3 +6556,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   `location.dispersed: true`, which keeps it out of every map's fit. When a
   scattered colony is flagged, ask whether it is one before asking about the
   mark.
+- **Before publishing maps** (2026-12-13): `python pipeline/maps/label_index.py
+  HEAD` shows the editor's list as it will stand once pushed; without the
+  argument it reads origin/main. A map taken off the site goes in that
+  script's `NOT_USED`.

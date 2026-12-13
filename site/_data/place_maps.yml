@@ -2610,7 +2610,7 @@ koszelewska-laka:
   - map: weydner1804
     cited_as: Weydner 1804
     year: 1804
-    in_project: true
+    in_project: false
     form: null
     note: An inn was noted here
     note_de: null
@@ -2671,9 +2671,6 @@ koszelewska-laka:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-032
-  - map: weydner1804
-    cited_as: Weydner 1804
-    label: null
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-028
@@ -4774,24 +4771,6 @@ osiny:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-055
-ostrowiec:
-  appearances:
-  - map: weydner1804
-    cited_as: Weydner 1804
-    year: 1804
-    in_project: true
-    form: Ostrowiec
-    note: 'uncertain: the map writes “Gegend des Ostrowiec” (district of Ostrowiec) well west of Łukom,
-      outside the plan, and may not mean this forest'
-    note_de: 'unsicher: Die Karte schreibt „Gegend des Ostrowiec“ weit westlich von Łukom, außerhalb des
-      Plans, und meint damit vielleicht nicht diesen Wald'
-    label: weydner1804-003
-    crop: /assets/maps/crops/weydner1804/weydner1804-003.jpg
-    refs: []
-  maps_on_site:
-  - map: weydner1804
-    cited_as: Weydner 1804
-    label: weydner1804-003
 podbiel:
   appearances:
   - map: vonpfau1770

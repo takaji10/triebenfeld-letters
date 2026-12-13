@@ -6802,3 +6802,5 @@ sources-icon.html`).
 
 - The map is on the site with its one label, Ostrowiec, marked uncertain. The
   entry's quotation corrected to *Gegend des Ostrowiec*, as the sheet reads.
+- Later the same day, the editor: Weydner 1804 off the site, and the Ostrowiec
+  entry's link to it and sentence about it removed.
