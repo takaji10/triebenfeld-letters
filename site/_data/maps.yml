@@ -19089,8 +19089,8 @@ vonpfau1770:
   width: 12556
   height: 8304
   rms_m: 1125.86
-  n_labels: 25
-  n_places: 25
+  n_labels: 26
+  n_places: 26
   labels:
   - id: vonpfau1770-003
     role: place
@@ -19714,6 +19714,31 @@ vonpfau1770:
     lon: 17.786049
     refs: []
     sort_name: Wrąbczynkowskie Holendry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: vonpfau1770-054
+    role: place
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
+    form: Bialabruk
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 526
+    - 5258
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-054.jpg
+    lat: 52.170045
+    lon: 17.731765
+    refs: []
+    sort_name: Białobrzeg Młyn
     letter: null
     from: null
     to: null

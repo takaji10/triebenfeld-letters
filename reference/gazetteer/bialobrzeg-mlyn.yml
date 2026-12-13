@@ -12,8 +12,8 @@ location:
   precision: from_map
   lat: 52.1785
   lon: 17.7561
-text_en: Mill about 5 km east of Pyzdry. *Młyn Białobrzeg* (Perthées 1798); *Biallobrzeg M.* (Gilly 1802); *Białobrzeg M.* (Reymann 1834).
-additions_de: Mühle etwa 5 km östlich von Pyzdry. *Młyn Białobrzeg* (Perthées 1798); *Biallobrzeg M.* (Gilly 1802); *Białobrzeg M.* (Reymann 1834).
+text_en: Mill about 5 km east of Pyzdry. *Bialabruk* (von Pfau 1770); *Młyn Białobrzeg* (Perthées 1798); *Biallobrzeg M.* (Gilly 1802); *Białobrzeg M.* (Reymann 1834).
+additions_de: Mühle etwa 5 km östlich von Pyzdry. *Bialabruk* (von Pfau 1770); *Młyn Białobrzeg* (Perthées 1798); *Biallobrzeg M.* (Gilly 1802); *Białobrzeg M.* (Reymann 1834).
 names:
 - form: Białobrzeg Młyn
   year: null
@@ -33,4 +33,8 @@ maps:
   form: Białobrzeg M.
   note: null
   label: reymann1834-112
+- map: vonpfau1770
+  form: Bialabruk
+  note: null
+  label: vonpfau1770-054
 footnotes: []

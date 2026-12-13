@@ -409,6 +409,16 @@ bialobrzeg:
     label: ams1962-111
 bialobrzeg-mlyn:
   appearances:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    year: 1770
+    in_project: true
+    form: Bialabruk
+    note: null
+    note_de: null
+    label: vonpfau1770-054
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-054.jpg
+    refs: []
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
@@ -440,6 +450,9 @@ bialobrzeg-mlyn:
     crop: /assets/maps/crops/reymann1834/reymann1834-112.jpg
     refs: []
   maps_on_site:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    label: vonpfau1770-054
   - map: perthees1798
     cited_as: Perthées 1798
     label: perthees1798-064
