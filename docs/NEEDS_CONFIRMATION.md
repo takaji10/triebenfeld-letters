@@ -2622,3 +2622,6 @@ Thirteen saved files, imported 2026-12-13. Open:
   fifteen, and ten two years before 1794, so born about 1782; her person page gives 1778 (the genealogy
   database). Not ruled.
 
+
+- **Michalina's first marriage** (discrepancy pilot, to-do t975): Pachoński has Józef Dąmbski die in 1798, but
+  she signs Prusimska in March 1798 (Nr. 1413, 14) and January 1802 (Nr. 3709, 10).

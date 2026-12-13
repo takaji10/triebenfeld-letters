@@ -50,10 +50,12 @@ anerkannt, dass gezahlt werden müsse
 auf 63.100 Taler mit Zinsen gewachsen; der Finanzminister, Fürst Lubecki, hielt die Summe
 für überhöht und ließ die Güter schätzen
 ([die Schreiben]({{ '/documents/iiihamdaiiinr12367/6/' | relative_url }})). Der
-Novemberaufstand von 1830 unterbrach alles; im März 1832 wurde die Schätzung Trąbczyns
-wieder angeordnet, und der Präsident der Bank von Polen mit der Regelung der Forderung
-beauftragt
-([der zweite Band der Akte]({{ '/documents/iiihamdaiiinr12367/8/' | relative_url }})). Die
+Novemberaufstand von 1830 unterbrach alles; im Februar 1832 wurde die Schätzung Trąbczyns
+wieder angeordnet
+([die Nachricht davon]({{ '/documents/iiihamdaiiinr12367/10/' | relative_url }})), und im März
+wurde der Präsident der Bank von Polen, der eine Konvention zwischen beiden Staaten
+auszuführen hatte, auch zur Klärung der Fragen dieser Forderung ermächtigt
+([die Mitteilung]({{ '/documents/iiihamdaiiinr12367/9/' | relative_url }})). Die
 Instruktionskommission des Staatsrats beantwortete den Kompetenzkonflikt erst im Oktober
 1834. Keiner habe bestanden und keiner bestehe, der Rekurs sei in der Sache eine
 Kassationsbeschwerde, als deren Gericht der Staatsrat nach seiner Organisation nicht

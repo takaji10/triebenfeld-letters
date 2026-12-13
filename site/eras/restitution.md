@@ -51,10 +51,12 @@ Council of State that the courts had had no right to decide the case
 to 63,100 Thaler with interest; the finance minister, Prince Lubecki, called the sum
 excessive and had the estates valued
 ([the letters]({{ '/documents/iiihamdaiiinr12367/6/' | relative_url }})). The rising of
-November 1830 against Russian rule interrupted everything; in March 1832 the valuation of
-Trąbczyn was ordered again, and the president of the Bank of Poland was charged with settling
-the claim
-([the order]({{ '/documents/iiihamdaiiinr12367/8/' | relative_url }})). Only in October 1834
+November 1830 against Russian rule interrupted everything; in February 1832 the valuation of
+Trąbczyn was ordered again
+([the news of the order]({{ '/documents/iiihamdaiiinr12367/10/' | relative_url }})), and in March
+the president of the Bank of Poland, charged with carrying out a convention between the two
+states, was empowered to settle the questions of the claim as well
+([the notice]({{ '/documents/iiihamdaiiinr12367/9/' | relative_url }})). Only in October 1834
 did the Council's reporting committee answer. The courts had been entitled to judge, what
 the finance commission wanted was a further appeal, and the Council of State was no court of
 appeal; the demand should be rejected

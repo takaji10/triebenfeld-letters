@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 3 decision, 6 task, 14 claude, 8 waiting.
+36 open: 8 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -314,3 +314,54 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       pilot cost, is docs/DISCREPANCY_PLAN.md. To start it, say "run the next stage of
       the discrepancy plan".
       Concerns: [The kind of finding it looks for](/documents/iharep74nr4680/5/)
+
+## Where the sources disagree (pilot, 2026-12-13)
+
+- [ ] **Note that Prusimskis going abroad and his knowledge of the case are told differently?** (`t971-flight-and-summons`, decision). Antoni Prusimskis going abroad is told four ways. In 1798 his daughter Michalina wrote
+      that he left for fear of the governments severity, and his own petition of 1803
+      says much the same. In 1817 she wrote that he went in early 1795 only for his
+      wifes cure and first heard of the case in November 1796; a Warsaw report of 1818
+      or 1819 giving her account says 1794, for the health of both. The Justice Minister
+      answered that summonses were served from June 1795 and that an agent wrote for him
+      that August. It matters because the confiscation turned on whether he stayed away
+      knowingly. The description of Nr. 4680 gives the first part; the question of when
+      he learned is not stated.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [Her petition, 1817](/documents/iharep74nr4680/7/), [The Ministers answer](/documents/iharep74nr4680/5/), [The Warsaw report](/documents/iiihamdaiiinr12366/1/)
+
+- [ ] **Note how differently Prusimskis and his wifes part in the rising of 1794 is told?** (`t972-part-in-the-rising`, decision). Michalina wrote that her father never bore arms. The Justice Minister and the Polish
+      Biographical Dictionary make him an organiser of the rising in Kuyavia, and the
+      Grand Chancellor Goldbeck called him one of its chief authors in 1798; in 1803
+      Goldbeck and Haugwitz wrote that the accusations rested mostly on an anonymous
+      memoir not closely examined. Goldbeck also wrote in 1797 that her mother was a
+      mainspring of the rising, more guilty than her husband, which her daughters
+      account of an invalid does not mention. It matters because it is the ground of the
+      confiscation.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [The ministers, 1803](/documents/ihagrrep7cnr3132/5/), [Goldbeck on the mother](/documents/ihagrrep7cnr1413/8/), [The Minister, 1817](/documents/iharep74nr4680/5/)
+
+- [ ] **Note that Michalina had guardians, against the account that she had none?** (`t973-michalina-guardian`, decision). A Warsaw report of 1818 or 1819 on Michalinas claim says she was left an orphan without
+      any legal guardianship and so could not defend her rights. The guardianship file
+      of 1796 to 1798 shows a guardian appointed and sworn in who sued the Prince of
+      Hohenlohe for her, and in 1817 she herself wrote that she was placed under
+      guardianship. The description of III. HA MdA, III. Nr. 12366 says a Prussian
+      official denied it but not that the file bears him out.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [The Warsaw report](/documents/iiihamdaiiinr12366/1/), [The guardians suit](/documents/ihagrrep7cnr1413/12/)
+
+- [ ] **Note that the Prussian authorities disagreed whether her mothers estates had been given away?** (`t974-mothers-estates`, decision). Michalina claimed Brzezie and Dubielewo as her dead mothers property. The minister Hoym
+      wrote in December 1796 that they were not on the list of estates given away; the
+      Grand Chancellor Goldbeck wrote in February 1797 that the King had given these
+      very estates to the Prince of Hohenlohe; the court of wards at Posen held that
+      they could not be confiscated, and her guardians sued. It matters because it was
+      her one claim that did not depend on her father.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [Hoym](/documents/ihagrrep7cnr1413/4/), [Goldbeck](/documents/ihagrrep7cnr1413/8/), [The court](/documents/ihagrrep7cnr1413/12/)
+
+- [ ] **Michalinas birth year and first marriage: the documents do not fit what the site says** (`t975-michalina-age-marriage`, decision). Michalinas person page gives her birth as 1778, but in February 1798 she wrote that she
+      was fifteen, which puts it about 1782. The Polish Biographical Dictionary says she
+      married Józef Dąmbski, who died in 1798, but she still signs herself Prusimska in
+      March 1798 and in January 1802. Either the marriage or his year of death is wrong.
+      It matters for her age when the estates were taken and for the sites family pages.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [Her petition, 1798](/documents/ihagrrep7cnr1413/13/), [Her petition, 1802](/documents/ihagrrep7cnr3709/10/)

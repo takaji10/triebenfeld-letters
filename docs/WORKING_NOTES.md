@@ -6629,3 +6629,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   (2026-12-13): Claude offered the reason Michalina misdated her father's death as its own observation;
   Kircheisen's report in the same file had made it in 1817, and neither the summary nor the holding's
   description said so.
+
+- **Finding where sources disagree** (docs/DISCREPANCY_PLAN.md): a claim list with verbatim quotes, checked
+  by `pipeline/review/claims_group.py`, grouped by subject, then compared by the main session. The pilot
+  cost about 8,000 sub-agent tokens a document. A signature (Prusimska or Dąbska) is evidence; an era page's
+  cited document is worth checking against the date of its sentence.

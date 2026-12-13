@@ -2,7 +2,8 @@
 
 Asked for by the editor on 2026-12-13, after Michalina's account of her father's death (I. HA Rep. 74,
 Nr. 4680) was set against the other documents: "find more discrepancies like this and note them ... important
-observations that helps set the story straight." **Not started.** The decisions at the end are the editor's.
+observations that helps set the story straight." **The pilot is done (2026-12-13); the rest waits for the
+editor's word (to-do t970).**
 
 ## What is in scope
 
@@ -70,3 +71,23 @@ subscription. Each holding's claim list is committed when done, so that a usage 
    on one page listing all of them.
 2. Whether the pilot starts with the Prusimski group (proposed).
 3. How findings are reviewed: in one list at the end of each step (proposed), or one by one.
+
+## The pilot (2026-12-13)
+
+71 documents of ten holdings, Pachoński's entry and the site's prose about the family. Three Sonnet readers
+wrote 563 claims (`reference/discrepancies/claims/`), every quote found in its source by
+`pipeline/review/claims_group.py`; Claude compared the grouped list and checked each candidate in the
+documents. The register is `reference/discrepancies.yml`: one finding already on the site, five put to the
+editor (t971 to t975), three noted as minor, and one error of the site's own, corrected.
+
+**Cost:** about 585,000 sub-agent tokens for the reading (some 8,000 a document), and one reading of the
+grouped list by the main session (about 40,000). For the whole corpus that suggests 5 to 9 million
+sub-agent tokens: the pilot holds a fourteenth of the original text and a tenth of the documents.
+
+**What worked:** documents in which one writer answers another; a petitioner's earlier and later petitions
+set side by side; a signature as a fact. **For the next stage:** give readers the official's name where the
+document's head lacks it, and keep claims about third parties (the list of condemned in Nr. 3067 gave some
+forty claims of no use) to the persons the group is about.
+
+**Decisions taken by default** (the editor did not answer them): findings go to the holding's description
+once approved; they are reviewed in one batch after each stage.

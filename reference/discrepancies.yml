@@ -1,0 +1,80 @@
+# Places where the sources disagree (docs/DISCREPANCY_PLAN.md). One entry a question.
+# status: published (on the site) | to_review (a to-do asks the editor) | noted (not worth
+# publishing) | corrected (an error of the site's own). Documents are given by uid.
+findings:
+- id: prusimski-death
+  question: When and where did Antoni Prusimski die?
+  status: published
+  where: units/iharep74nr4680/about.md; to-do t969 for the person page
+  versions:
+  - {says: October 1803 at Dresden, by: [iharep74nr4680-5, iiihamdaiiinr12366-1]}
+  - {says: 1803 abroad, by: [iiihamdaiiinr12366-2]}
+  - {says: soon after his wife, on the way home, by: [iharep74nr4680-7, iharep74nr4680-6, iiihamdaiiinr12366-1]}
+  - {says: about 1806, by: ['lit:pachonski1982']}
+- id: prusimski-flight-and-summons
+  question: Why and when did he go abroad, and when did he learn of the proceedings?
+  status: to_review
+  todo: t971
+  versions:
+  - {says: 'Fear of the government''s severity (his daughter, 1798); when the cause failed, from fear of penalties (his own petition of 1803, quoted)', by: [ihagrrep7cnr1413-13, iharep74nr4680-5]}
+  - {says: 'Early 1795, only for his wife''s cure; first told of the case in November 1796 at Venice', by: [iharep74nr4680-7]}
+  - {says: '1794, for the health of both; he learned of the summonses only some months late', by: [iiihamdaiiinr12366-1]}
+  - {says: At Venice with his wife by the end of 1794, by: ['lit:pachonski1982']}
+  - {says: 'Summonses served from June 1795; his agent wrote in August 1795, a lawyer appeared for him in July 1796', by: [iharep74nr4680-5]}
+- id: prusimski-part-in-rising
+  question: What part did Prusimski, and his wife, take in the rising of 1794?
+  status: to_review
+  todo: t972
+  versions:
+  - {says: None; he never bore arms, by: [iharep74nr4680-7]}
+  - {says: 'A chief insurgent: member of the High Council, armed men, the Kuyavian rising begun at Smiłowice', by: [iharep74nr4680-5, ihagrrep7cnr1413-11, ihagrrep7cnr3067-1, 'lit:pachonski1982']}
+  - {says: The accusations rest mostly on an anonymous memoir and were not closely examined, by: [ihagrrep7cnr3132-5]}
+  - {says: The judgment names no specific crime, by: [iharep74nr4680-6]}
+  - {says: 'His wife was a mainspring of the rising, more guilty than he', by: [ihagrrep7cnr1413-8, ihagrrep7cnr1413-10]}
+- id: michalina-guardian
+  question: Was Michalina left without a legal guardian?
+  status: to_review
+  todo: t973
+  versions:
+  - {says: 'An orphan without any legal guardianship, so unable to pursue her rights (the Warsaw report giving her account)', by: [iiihamdaiiinr12366-1]}
+  - {says: 'A guardian was appointed, sworn in and sued the Prince for her; she herself wrote in 1817 that she was placed under guardianship', by: [ihagrrep7cnr1413-12, iharep74nr4680-7]}
+- id: brzezie-given-away
+  question: Were her mother's estates Brzezie and Dubielewo given away with her father's?
+  status: to_review
+  todo: t974
+  versions:
+  - {says: They are not on the list of estates given away, by: [ihagrrep7cnr1413-4]}
+  - {says: The King gave these very estates to Prince Hohenlohe, by: [ihagrrep7cnr1413-8]}
+  - {says: 'They were not and could not be subject to confiscation; the guardians sued', by: [ihagrrep7cnr1413-12]}
+- id: michalina-age-and-first-marriage
+  question: When was Michalina born, and when did she marry Józef Dąmbski?
+  status: to_review
+  todo: t975
+  versions:
+  - {says: Born 1778, by: ['prose:genealogy']}
+  - {says: 'Fifteen in February 1798, so born about 1782', by: [ihagrrep7cnr1413-13]}
+  - {says: Married to Józef Dąmbski, who died in 1798, by: ['lit:pachonski1982']}
+  - {says: 'Still signing Prusimska in March 1798 and January 1802', by: [ihagrrep7cnr1413-14, ihagrrep7cnr3709-10]}
+- id: mother-death-year
+  question: When did her mother die?
+  status: noted
+  versions:
+  - {says: 'September 1796 (ruled earlier with the Venice dispatch)', by: [iharep74nr4680-7]}
+  - {says: 'End of 1795, from the medical certificate as the president at Poznań reports it', by: [iharep74nr4680-6]}
+- id: revenues-sixteen-years
+  question: How long did the Prince enjoy the revenues?
+  status: noted
+  versions:
+  - {says: 'More than sixteen years (Michalina to Princess Radziwill, 1817); the estates were hers again in 1807, eleven years after the grant', by: [iharep74nr4680-12]}
+- id: slips-of-date
+  question: Small differences of date
+  status: noted
+  versions:
+  - {says: 'Napoleon''s decree for Wybicki is of 5 June 1807; the Warsaw report has 5 July', by: [agad1174016-1, iiihamdaiiinr12366-1]}
+  - {says: 'The Commission''s order is of 21 July 1807; a copy of the Kalisz judgment''s reasons has 1 July', by: [agad1174016-2, iiihamdaiiinr12366-4]}
+  - {says: 'Chełmski''s cabinet order and complaint are dated a day or two apart', by: [ihagrrep7cnr421-1, ihagrrep7cnr421-4]}
+- id: site-restitution-1832
+  question: The restitution page cited the letter of December 1831 for an order of 1832
+  status: corrected
+  versions:
+  - {says: 'Corrected on 2026-12-13 to documents 10 and 9', by: [iiihamdaiiinr12367-10, iiihamdaiiinr12367-9]}
