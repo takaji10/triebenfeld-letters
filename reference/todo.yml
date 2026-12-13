@@ -580,6 +580,24 @@ items:
     label: the ministers' report, 1803
   nc: ''
   audit_note: ''
+- id: t970-discrepancies-rest
+  group: Where the sources disagree (planned 2026-12-13)
+  title: 'Run the rest of the search for places where the sources disagree, after the pilot'
+  kind: task
+  text: 'You asked for a search of the whole site for facts that are told differently in two places, like
+    Michalina''s account of her father''s death against the Justice Minister''s. The pilot on the Prusimski and
+    confiscation files is run first; the rest waits until you ask for it: the Hohenlohe and Triebenfeld letters
+    against the ministry files, the Prusimski court books, the Olęder colonies and the nineteenth century, the
+    medieval documents, and the site''s own pages. The plan, with what the pilot cost, is docs/DISCREPANCY_PLAN.md.
+    To start it, say "run the next stage of the discrepancy plan".'
+  options: []
+  links:
+  - type: doc
+    slug: iharep74nr4680
+    n: 5
+    label: The kind of finding it looks for
+  nc: ''
+  audit_note: ''
 done:
 - id: t968-lusnie-text-and-von-pfau
   title: Change the Lusnie Olędry sentence about maps

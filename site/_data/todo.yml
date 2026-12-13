@@ -624,10 +624,31 @@ groups:
     note: ''
     editor_note: ''
     h: 8db0fdc3
+- name: Where the sources disagree (planned 2026-12-13)
+  items:
+  - id: t970-discrepancies-rest
+    title: Run the rest of the search for places where the sources disagree, after the pilot
+    kind: task
+    text: 'You asked for a search of the whole site for facts that are told differently in two places,
+      like Michalina''s account of her father''s death against the Justice Minister''s. The pilot on the
+      Prusimski and confiscation files is run first; the rest waits until you ask for it: the Hohenlohe
+      and Triebenfeld letters against the ministry files, the Prusimski court books, the Olęder colonies
+      and the nineteenth century, the medieval documents, and the site''s own pages. The plan, with what
+      the pilot cost, is docs/DISCREPANCY_PLAN.md. To start it, say "run the next stage of the discrepancy
+      plan".'
+    points: []
+    options: []
+    links:
+    - label: The kind of finding it looks for
+      href: /documents/iharep74nr4680/5/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 6d401f38
 counts:
   question: 0
   decision: 3
-  task: 5
+  task: 6
   claude: 14
   waiting: 8
-total: 30
+total: 31

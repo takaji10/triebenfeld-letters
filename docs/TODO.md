@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 3 decision, 5 task, 14 claude, 8 waiting.
+31 open: 3 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -302,3 +302,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       decision is what the person page states.
       Options: State "October 1803, Dresden", on Kircheisen, and note his daughter's different account / Keep "1803, abroad" and note the different accounts / Something else
       Concerns: [Michalina's petition, 1798](/documents/ihagrrep7cnr1413/13/), [Pachoński's life of Prusimski](/literature/pachonski1982/), [Antoni Prusimski](/people/prusimski/), [Kircheisen's report, 1817](/documents/iharep74nr4680/5/), [Michalina's petition, 1817](/documents/iharep74nr4680/7/), [the ministers' report, 1803](/documents/ihagrrep7cnr3132/5/)
+
+## Where the sources disagree (planned 2026-12-13)
+
+- [ ] **Run the rest of the search for places where the sources disagree, after the pilot** (`t970-discrepancies-rest`, task). You asked for a search of the whole site for facts that are told differently in two
+      places, like Michalina's account of her father's death against the Justice
+      Minister's. The pilot on the Prusimski and confiscation files is run first; the
+      rest waits until you ask for it: the Hohenlohe and Triebenfeld letters against the
+      ministry files, the Prusimski court books, the Olęder colonies and the nineteenth
+      century, the medieval documents, and the site's own pages. The plan, with what the
+      pilot cost, is docs/DISCREPANCY_PLAN.md. To start it, say "run the next stage of
+      the discrepancy plan".
+      Concerns: [The kind of finding it looks for](/documents/iharep74nr4680/5/)
