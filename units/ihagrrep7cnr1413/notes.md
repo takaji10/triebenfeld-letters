@@ -96,4 +96,8 @@ Claude settles each difference on an enlarged crop.
 - To settle a set: compare the two files line by line (intake/compare.py), cut
   strips (intake/bands.py) and read the disputed lines from the page images.
 - Nr. 4680: pages cut; nothing read.
+- Drafts 0002 right and 0004 right: the two readers agreed closely. On 0002
+  the family name is written so that both read "v Niadzynszkisch-" (the same
+  hand writes a clear "Pruszinska" on 0004). Kept as read, marked [?]: for the
+  spot sheet.
 
