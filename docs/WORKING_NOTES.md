@@ -6619,3 +6619,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **New literature works arrive without index rulings** (the dictionaries of December 2026): run
   `literature_index.py --sheet` and rule the "none" sections; one-line entries in index.yml must be
   written out before a row can be added under them.
+- **A to-do or summary on a disputed fact of a person's life reads the literature's whole account of
+  them first** (the editor, 2026-12-13): t969 set Michalina's account of her father's death against the
+  documents and gave Pachoński only as a year, though his entry follows Prusimski from Venice through
+  Milan, Paris, England and Dresden, which answers it.
+

@@ -279,15 +279,19 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       agree. For 1803: he petitioned from Dresden in January 1803 and was allowed home
       that May (I. HA GR, Rep. 7 C, Nr. 3132); and the Justice Minister Kircheisen wrote
       in September 1817 that he died at Dresden in October 1803 (I. HA Rep. 74, Nr.
-      4680, document 5, added today), which adds a month and a town. For an earlier
-      death: his daughter Michalina's petition of 1817 (document 7 of the same file)
-      says he died hurrying home from Italy after her mother's death of September 1796,
-      without learning that his property was confiscated; the president at Poznań
-      repeats this as her account, dating it 1797 (document 6); her claim of 1818 says
-      he survived her mother only a short time (III. HA MdA, III. Nr. 12366). The
-      judgment against him is of March 1796 and his petition of 1803 is in the same
-      matter, so Claude holds her account to be mistaken, or written to help her case;
-      that is Claude's reading and no document says so. The Polish Biographical
-      Dictionary gives "about 1806". The decision is what the person page states.
+      4680, document 5), which adds a month and a town. For an earlier death: his
+      daughter Michalina's petition of 1817 (document 7 of the same file) says he died
+      hurrying home from Italy after her mother's death of September 1796, without
+      learning that his property was confiscated; the president at Poznań repeats this
+      as her account (document 6); her claim of 1818 says he survived her mother only a
+      short time (III. HA MdA, III. Nr. 12366). Jan Pachoński's life of him in the
+      Polish Biographical Dictionary (1982) shows him active for years after Venice:
+      Mantua and Milan in March 1797, then Paris; seven months in England in 1797 on a
+      mission to Kościuszko; Dresden from the beginning of 1798; a letter to Kościuszko
+      in August 1798; news sent to the republicans in Warsaw, still in July 1800; leave
+      to return in 1803. This and the 1803 file show that her account of an early death
+      is wrong. Pachoński dates the death "about 1806" and says that he did not live to
+      see the French arrive, which 1803 also fits; the entry names no source for the
+      year. The decision is what the person page states.
       Options: State "October 1803, Dresden", on Kircheisen, and note his daughter's different account / Keep "1803, abroad" and note the different accounts / Something else
-      Concerns: [Antoni Prusimski](/people/prusimski/), [Kircheisen's report, 1817](/documents/iharep74nr4680/5/), [Michalina's petition, 1817](/documents/iharep74nr4680/7/), [the ministers' report, 1803](/documents/ihagrrep7cnr3132/5/)
+      Concerns: [Pachoński's life of Prusimski](/literature/pachonski1982/), [Antoni Prusimski](/people/prusimski/), [Kircheisen's report, 1817](/documents/iharep74nr4680/5/), [Michalina's petition, 1817](/documents/iharep74nr4680/7/), [the ministers' report, 1803](/documents/ihagrrep7cnr3132/5/)
