@@ -30,6 +30,7 @@ maps:
 - map: messtischblatt1940
   form: null
   note: First appeared on
+  label: messtischblatt1940-023
 - map: mapadrogi1890
   form: Колонія Людвигслюстъ
   note: null
@@ -42,6 +43,14 @@ maps:
   form: Kol. Ludwigslust
   note: null
   label: richter1843-072
+- map: slupca1957
+  form: Mł. Las
+  note: null
+  label: slupca1957-181
+- map: trojwiorstowki1880
+  form: Kol. Ludwigslust
+  note: null
+  label: trojwiorstowki1880-110
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 298

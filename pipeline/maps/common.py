@@ -76,7 +76,9 @@ def load_map(key, check_file=True):
     # checked against MapWarper's is that image's, named `mapwarper_image`
     # with the mapping `mapwarper_fit: [scale, tx, ty]` into the original's
     # pixels.
-    if m.get("mapwarper_image"):
+    # A caller that does not need the files (check_file False: the georeference
+    # fit, a crop from the tiles) must run on a machine without the originals.
+    if m.get("mapwarper_image") and (check_file or Path(m["mapwarper_image"]).is_file()):
         if not Path(m["mapwarper_image"]).is_file():
             die(f"the mapwarper_image of '{key}' is not there: {m['mapwarper_image']}")
         w, h = image_size(m["mapwarper_image"])

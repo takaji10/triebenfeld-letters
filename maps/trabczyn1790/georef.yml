@@ -12,16 +12,17 @@ gcps: []
 fit:
   transformation: polynomial
   order: 1
-  n: 9
-  rms_m: 776.69
-  inverse_rms_px: 54.5
+  n: 10
+  rms_m: 1091.07
+  inverse_rms_px: 73.8
   residuals_m:
-    mk-trabczyn1790-002: 702.75
-    mk-trabczyn1790-004: 861.11
-    mk-trabczyn1790-014: 926.24
-    mk-trabczyn1790-016: 936.13
-    mk-trabczyn1790-018: 846.26
-    mk-trabczyn1790-020: 1117.72
-    mk-trabczyn1790-022: 263.29
-    mk-trabczyn1790-026: 459.68
-    mk-trabczyn1790-028: 462.05
+    mk-trabczyn1790-002: 1241.32
+    mk-trabczyn1790-004: 917.45
+    mk-trabczyn1790-014: 1251.94
+    mk-trabczyn1790-016: 1251.46
+    mk-trabczyn1790-018: 612.85
+    mk-trabczyn1790-020: 1482.65
+    mk-trabczyn1790-022: 213.45
+    mk-trabczyn1790-026: 1106.24
+    mk-trabczyn1790-028: 1028.25
+    mk-trabczyn1790-030: 1219.72

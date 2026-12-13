@@ -1,0 +1,58 @@
+# The editor's marks on the map krolikow1800, from the labelling page, imported from
+# labels_krolikow1800_20261212-1725.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: krolikow1800
+width: 18824
+height: 15343
+saved: '2026-12-12T16:25:30.149Z'
+labels:
+- id: krolikow1800-003
+  role: place
+  place: cygany
+  new_place: null
+  form: Kopce czyli pagorki zwane Cygany na boru Trąbczynskim no. 9
+  point: [11684, 2227]
+  trace:
+  - [11052, 2596]
+  - [11306, 2524]
+  - [11567, 2424]
+  - [11807, 2324]
+  - [11890, 2301]
+  - [11993, 2287]
+  - [12107, 2264]
+  - [12227, 2210]
+  - [12439, 2084]
+  - [12636, 1958]
+  - [12796, 1835]
+  - [13016, 1618]
+  - [13248, 1381]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: krolikow1800-005
+  role: place
+  place: rosciszewo
+  new_place: null
+  form: Rosciszewo
+  point: [8799, 3528]
+  trace:
+  - [8676, 3657]
+  - [8870, 3396]
+  - [8790, 3611]
+  - [8842, 3534]
+  height: 80
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

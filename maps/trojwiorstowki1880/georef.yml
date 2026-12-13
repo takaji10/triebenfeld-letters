@@ -55,12 +55,46 @@ gcps:
 fit:
   transformation: polynomial
   order: 1
-  n: 5
-  rms_m: 187.92
-  inverse_rms_px: 23.5
+  n: 39
+  rms_m: 344.63
+  inverse_rms_px: 43.0
   residuals_m:
-    mw757175: 232.86
-    mw757176: 157.18
-    mw757177: 285.25
-    mw757180: 59.7
-    mw757181: 112.7
+    mw757175: 476.56
+    mw757176: 63.69
+    mw757177: 98.38
+    mw757180: 78.7
+    mw757181: 414.92
+    mk-trojwiorstowki1880-003: 240.45
+    mk-trojwiorstowki1880-006: 110.02
+    mk-trojwiorstowki1880-009: 358.72
+    mk-trojwiorstowki1880-012: 72.48
+    mk-trojwiorstowki1880-016: 200.76
+    mk-trojwiorstowki1880-025: 382.27
+    mk-trojwiorstowki1880-028: 389.06
+    mk-trojwiorstowki1880-031: 270.52
+    mk-trojwiorstowki1880-034: 142.5
+    mk-trojwiorstowki1880-043: 663.29
+    mk-trojwiorstowki1880-066: 157.4
+    mk-trojwiorstowki1880-068: 308.8
+    mk-trojwiorstowki1880-072: 142.67
+    mk-trojwiorstowki1880-076: 655.31
+    mk-trojwiorstowki1880-080: 335.42
+    mk-trojwiorstowki1880-082: 700.49
+    mk-trojwiorstowki1880-084: 174.61
+    mk-trojwiorstowki1880-086: 82.77
+    mk-trojwiorstowki1880-088: 335.58
+    mk-trojwiorstowki1880-092: 144.8
+    mk-trojwiorstowki1880-094: 120.69
+    mk-trojwiorstowki1880-098: 577.54
+    mk-trojwiorstowki1880-100: 250.34
+    mk-trojwiorstowki1880-106: 190.09
+    mk-trojwiorstowki1880-108: 426.94
+    mk-trojwiorstowki1880-110: 80.83
+    mk-trojwiorstowki1880-112: 111.48
+    mk-trojwiorstowki1880-114: 268.8
+    mk-trojwiorstowki1880-116: 812.79
+    mk-trojwiorstowki1880-118: 318.71
+    mk-trojwiorstowki1880-122: 298.11
+    mk-trojwiorstowki1880-124: 443.37
+    mk-trojwiorstowki1880-126: 141.65
+    mk-trojwiorstowki1880-130: 74.23

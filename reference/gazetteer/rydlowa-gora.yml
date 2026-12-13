@@ -12,8 +12,7 @@ location:
   precision: identified
   lat: 52.189722
   lon: 17.903611
-text_en: Earthen mound north of Zagórów. Once a historic settlement built around the
-  9th/10th century. Appeared on Messtischblatt 1940.
+text_en: Earthen mound north of Zagórów. Once a historic settlement built around the 9th/10th century. Appeared on Messtischblatt 1940.
 names:
 - form: Rydlowa Góra
   year: null
@@ -24,5 +23,14 @@ maps:
 - map: messtischblatt1940
   form: null
   note: Appeared on
+  label: messtischblatt1940-029
+- map: ams1962
+  form: Rydlowa Góra
+  note: null
+  label: ams1962-117
+- map: slupca1957
+  form: Rydlowa Góra
+  note: null
+  label: slupca1957-175
 footnotes: []
 review: []

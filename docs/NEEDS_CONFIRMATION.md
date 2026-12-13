@@ -2581,3 +2581,18 @@ was changed on a page before you ruled:
   **53/6/0/-/46**: 1773-1775 and 1777. The edition's titles give the outer years only.
 - **53/968/0/-/716**: the archive's title is now "Łazińsk [woj. poznańskie][Emalienheim] -
   [notatki różnej treści, zestawienia]"; the edition has an earlier form of it.
+
+## The labels handed over on 2026-12-12
+
+Thirteen saved files, imported 2026-12-13. Open:
+
+- **New places with no gazetteer entry**: Białobrzeg Młyn, a mill (Gilly
+  1802, Perthées 1798, Reymann 1834); Wrąbczynek-Dwór (AMS 1962,
+  Messtischblatt 1940, Słupca 1957); Kopczyk (Reymann 1834, Richter 1843,
+  Trójwiorstówki 1880).
+- **Flagged points**: Michalinów on the roads map of about 1890 (3.0 km),
+  Tarszewo on the Messtischblatt (939 m), Szetlewek on the Słupca map of
+  1957 (1.3 km).
+- **The fit where MapWarper points exist**: the marks pull the alignment away
+  from them on the Słupca map of 1957 (38 m to 95 m at those points) and on
+  Trójwiorstówki 1880 (188 m to 290 m).

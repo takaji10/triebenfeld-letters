@@ -69,6 +69,22 @@ maps:
   form: Myszaków
   note: null
   label: richter1843-098
+- map: ams1962
+  form: Myszaków
+  note: null
+  label: ams1962-009
+- map: messtischblatt1940
+  form: Myszaków
+  note: null
+  label: messtischblatt1940-063
+- map: slupca1957
+  form: Myszaków
+  note: null
+  label: slupca1957-047
+- map: trojwiorstowki1880
+  form: Myszakow
+  note: null
+  label: trojwiorstowki1880-076
 footnotes:
 - n: 49
   text: Chodyła 70

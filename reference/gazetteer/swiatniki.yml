@@ -73,6 +73,18 @@ maps:
   form: Swiątniki
   note: null
   label: richter1843-084
+- map: messtischblatt1940
+  form: Świątniki
+  note: null
+  label: messtischblatt1940-113
+- map: slupca1957
+  form: Świątniki
+  note: null
+  label: slupca1957-157
+- map: trojwiorstowki1880
+  form: Swątniki
+  note: null
+  label: trojwiorstowki1880-122
 footnotes:
 - n: 1
   text: Zakrzewski, vol. 1, No. 393

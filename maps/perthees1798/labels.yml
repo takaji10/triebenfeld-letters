@@ -1,11 +1,11 @@
 # The editor's marks on the map perthees1798, from the labelling page, imported from
-# labels_perthees1798_20261202-2035.json on 2026-12-03 by pipeline/maps/import_labels.py.
+# labels_perthees1798_20261212-1644.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: perthees1798
 width: 19027
 height: 17531
-saved: '2026-12-02T19:35:51.033Z'
+saved: '2026-12-12T15:44:22.091Z'
 labels:
 - id: perthees1798-002
   role: place
@@ -386,7 +386,7 @@ labels:
   - [10078, 5375]
   - [10186, 5381]
   height: 20
-  shows: water-mill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -554,6 +554,42 @@ labels:
   - [9493, 5285]
   height: 40
   shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-062
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Pyzdry
+  point: [8114, 5568]
+  trace:
+  - [7923, 5501]
+  - [8141, 5506]
+  height: 60
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-064
+  role: place
+  place: null
+  new_place: Białobrzeg Młyn
+  form: Młyn Białobrzeg
+  point: [8580, 5394]
+  trace:
+  - [8592, 5419]
+  - [8872, 5426]
+  height: 40
+  shows: mill
   note: null
   refs: null
   letter: null

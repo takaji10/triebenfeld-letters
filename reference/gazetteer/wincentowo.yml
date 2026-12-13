@@ -12,14 +12,7 @@ location:
   precision: identified
   lat: 52.131111
   lon: 17.931667
-text_en: Village northwest of Łazy. Previously known as *Siergiejewo*, and listed
-  as part of Osiny and containing five households in the Geographical Dictionary of
-  the Kingdom of Poland in 1889.[^95] The same source also stated that both Siergiejewo
-  and a folwark with the same name were established recently at the time of writing.
-  The name change may have occurred in the early 20th century after the decline of
-  Russian influence on culture and language in Poland. Only one map noted this feature
-  as *Siergiejewo* (Wojskowy Instytut Geograficzny 1933). First appeared as *Wincentowo*
-  on Messtischblatt 1940.
+text_en: Village northwest of Łazy. Previously known as *Siergiejewo*, and listed as part of Osiny and containing five households in the Geographical Dictionary of the Kingdom of Poland in 1889.[^95] The same source also stated that both Siergiejewo and a folwark with the same name were established recently at the time of writing. The name change may have occurred in the early 20th century after the decline of Russian influence on culture and language in Poland. Only one map noted this feature as *Siergiejewo* (Wojskowy Instytut Geograficzny 1933). First appeared as *Wincentowo* on Messtischblatt 1940.
 names:
 - form: Wincentowo
   year: null
@@ -42,6 +35,15 @@ maps:
 - map: messtischblatt1940
   form: Wincentowo
   note: First appeared as on
+  label: messtischblatt1940-002
+- map: ams1962
+  form: Wincentowo
+  note: null
+  label: ams1962-053
+- map: slupca1957
+  form: Wincentowo
+  note: null
+  label: slupca1957-130
 footnotes:
 - n: 95
   text: “Siergiejewo” 588

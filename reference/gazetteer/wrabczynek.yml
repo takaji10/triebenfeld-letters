@@ -59,6 +59,22 @@ maps:
   form: Wrąbczynek
   note: null
   label: richter1843-158
+- map: ams1962
+  form: Wrąbczynek
+  note: null
+  label: ams1962-109
+- map: messtischblatt1940
+  form: Wrąbczynek
+  note: null
+  label: messtischblatt1940-073
+- map: slupca1957
+  form: Wrąbczynek
+  note: null
+  label: slupca1957-009
+- map: trojwiorstowki1880
+  form: Wrąbczynske
+  note: null
+  label: trojwiorstowki1880-100
 footnotes:
 - n: 109
   text: Zakrzewski, vol. 1, No. 20

@@ -66,6 +66,22 @@ maps:
   form: Łomow
   note: null
   label: richter1843-136
+- map: ams1962
+  form: Łomowo
+  note: null
+  label: ams1962-019
+- map: messtischblatt1940
+  form: Łomowo
+  note: null
+  label: messtischblatt1940-049
+- map: slupca1957
+  form: Łomów
+  note: null
+  label: slupca1957-070
+- map: trojwiorstowki1880
+  form: Łomów
+  note: null
+  label: trojwiorstowki1880-066
 footnotes:
 - n: 41
   text: Klasztor cystersów w Lądzie 13-14

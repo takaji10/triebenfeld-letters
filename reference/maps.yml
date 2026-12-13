@@ -189,7 +189,7 @@ maps:
     crop: null
     mapwarper: 75589
     tiles: "https://takaji10.github.io/triebenfeld-maps/krolikow1800/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-12 imported
   slupetsk1800:
     cited_as: "Slupetsk 1800"
     year: 1800
@@ -563,7 +563,7 @@ maps:
     tile_quality: 78    # the set is large; the viewer only (the crops are cut from the original)
     crop: null          # the mosaic whole; a crop may follow with the marks
     tiles: "https://takaji10.github.io/triebenfeld-maps/messtischblatt1940/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-12 imported
   bildplan1944:
     cited_as: "Bildplan 1944"
     year: 1944
@@ -608,7 +608,7 @@ maps:
     crop: null          # the powiat map whole
     mapwarper: 64085
     tiles: "https://takaji10.github.io/triebenfeld-maps/slupca1957/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-12 imported
   ams1962:
     cited_as: "Army Map Service 1962"
     year: 1962
@@ -629,4 +629,4 @@ maps:
     tile_quality: 78    # the set is large; the viewer only (the crops are cut from the original)
     crop: null          # the sheet whole
     tiles: "https://takaji10.github.io/triebenfeld-maps/ams1962/info.json"
-    in_project: false   # tiles published; the editor's marks pending (2026-11-06)
+    in_project: true    # the editor's marks of 2026-12-12 imported

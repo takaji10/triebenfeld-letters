@@ -37,10 +37,23 @@ maps:
 - map: ams1962
   form: null
   note: The low-lying, marshy area north of Stawisko was being used for peat cuttings as late as the 1960s
+  label: ams1962-017
 - map: reymann1834
   form: Stawisko
   note: null
   label: reymann1834-053
+- map: messtischblatt1940
+  form: Stawisko
+  note: null
+  label: messtischblatt1940-047
+- map: slupca1957
+  form: Stawisko
+  note: null
+  label: slupca1957-073
+- map: trojwiorstowki1880
+  form: Stawisko
+  note: null
+  label: trojwiorstowki1880-061
 footnotes:
 - n: 68
   text: Arct, “Stawisko,” 774

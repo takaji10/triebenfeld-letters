@@ -57,6 +57,22 @@ maps:
   form: Skokum
   note: null
   label: richter1843-066
+- map: ams1962
+  form: Skokum
+  note: null
+  label: ams1962-123
+- map: messtischblatt1940
+  form: Skokum
+  note: null
+  label: messtischblatt1940-101
+- map: slupca1957
+  form: Skokum
+  note: null
+  label: slupca1957-163
+- map: trojwiorstowki1880
+  form: Skokom
+  note: null
+  label: trojwiorstowki1880-114
 footnotes:
 - n: 65
   text: Zakrzewski, vol. 1, No. 222

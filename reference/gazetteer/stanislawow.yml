@@ -30,10 +30,23 @@ maps:
 - map: messtischblatt1940
   form: Stanisławów
   note: null
+  label: messtischblatt1940-031
 - map: kozlowski1861
   form: Stanisławów
   note: null
   label: kozlowski1861-032
+- map: ams1962
+  form: Stanisławów
+  note: null
+  label: ams1962-073
+- map: slupca1957
+  form: Stanisławów
+  note: null
+  label: slupca1957-103
+- map: trojwiorstowki1880
+  form: Stanisławow
+  note: null
+  label: trojwiorstowki1880-022
 footnotes:
 - n: 1
   text: Nazwy miejscowe Polski, t. 15, p. 139

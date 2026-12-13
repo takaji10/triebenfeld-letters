@@ -6516,3 +6516,24 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **A place can have several kinds** (the editor, 2026-12-09). The gazetteer's optional `kinds:` list (see GAZETTEER_PLAN) is read by `label_page.py` (`kindsOf`, `fitsGazetteer`) and `label_kinds_report.py` (`kinds_of`). When the label types are changed, change those with the three copies of the short list. Never write `kinds:` into the editor's gazetteer text without their word. The labelling page's default type still comes from the main `kind`.
 - **The 43 village labels were NOT retyped as hamlet** (the editor, 2026-12-09). Claude changed them to hamlet, folding gazetteer kinds settlement (7) and isolated-dwellings (15) into hamlet because the short list has no such types; the editor wanted each to match the gazetteer's own kind, so it was put back (git history has both). Do not map several gazetteer kinds onto one label type without asking. Open: add Settlement and Isolated dwellings types, or keep hamlet (t966).
 - **"Unsure" became "unknown" as a label type** (the editor, 2026-12-09: the same thing). The labelling page's button, import_labels.py (SHOWS) and map_pages.py (SHOWS_EN/DE: Unknown, Unbekannt) say unknown; an old "unsure" is read as unknown (LEGACY_SHOWS in the page, the import, map_pages and the report); a gazetteer kind "unknown" now matches it. The 4 saved labels typed unsure (Kozłowski 1861, Richter 1843, von Pfau 1770 x2) were rewritten by line on their word. The reds' `unsure:` flag in reds.yml is another thing and stays. The kinds sheet's buttons toggle off when clicked again.
+
+## Map labels imported on the second PC (2026-12-13)
+
+- **No J: drive is needed to import.** `import_labels.py` cuts new and moved
+  marks from the scale-1 tiles in triebenfeld-maps; crops already cut from the
+  originals stay.
+- **A re-import used to drop what a session had added** to `labels.yml`
+  (`form_standard`, `form_map_conf`, the notes at the head of the road map's
+  file). It keeps them now. After any import, read `git diff maps/` for lines
+  lost, not only lines added.
+- **On this PC the triebenfeld-maps folder is not a git checkout.** A changed
+  `georef.json` is published by cloning the repository (sparse, without the
+  tiles: `git clone --filter=blob:none --sparse --depth 1`) and copying the
+  `georef.json` files in. Push it with `main`, or the new maps' overlay links
+  lead nowhere.
+- **The two hooks in `.claude/` do nothing on this PC** when `python` resolves
+  to the Microsoft Store stub: the wrapper finds no interpreter and lets every
+  command through. A heredoc with backslashes ran unrefused on 2026-12-13.
+  Follow both rules by hand until the PATH puts
+  `AppData/Local/Python/bin` first.
+- `make_thumbs.py` needs the `requests` package (installed 2026-12-13).

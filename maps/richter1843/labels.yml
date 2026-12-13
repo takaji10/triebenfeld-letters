@@ -1,11 +1,11 @@
 # The editor's marks on the map richter1843, from the labelling page, imported from
-# labels_richter1843_20261202-2025.json on 2026-12-03 by pipeline/maps/import_labels.py.
+# labels_richter1843_20261212-1637.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: richter1843
 width: 13894
 height: 19915
-saved: '2026-12-02T19:25:09.844Z'
+saved: '2026-12-12T15:37:38.965Z'
 labels:
 - id: richter1843-003
   role: place
@@ -291,7 +291,7 @@ labels:
   - [5803, 9979]
   - [5957, 9981]
   height: 40
-  shows: windmill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -1150,6 +1150,62 @@ labels:
   height: 40
   shows: unknown
   note: Name uncertain due to printing error
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-164
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Białobrżeg
+  point: [5068, 8869]
+  trace:
+  - [4737, 8860]
+  - [5030, 8867]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-167
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Pyzdry
+  point: [3881, 8974]
+  trace:
+  - [3461, 9079]
+  - [3728, 9076]
+  height: 60
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-170
+  role: place
+  place: czarna-struga
+  new_place: null
+  form: Czarna Struga
+  point: [7733, 11150]
+  trace:
+  - [7661, 11276]
+  - [7725, 11155]
+  - [7774, 11057]
+  - [7764, 10978]
+  height: 80
+  shows: water
+  note: null
   refs: null
   letter: null
   from: null

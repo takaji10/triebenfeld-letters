@@ -51,6 +51,22 @@ maps:
   form: Kol. Augustinow
   note: null
   label: richter1843-121
+- map: ams1962
+  form: Augustynów
+  note: null
+  label: ams1962-039
+- map: messtischblatt1940
+  form: Augustynów
+  note: null
+  label: messtischblatt1940-089
+- map: slupca1957
+  form: Augustynów
+  note: null
+  label: slupca1957-145
+- map: trojwiorstowki1880
+  form: Augustynow
+  note: null
+  label: trojwiorstowki1880-012
 footnotes:
 - n: 3
   text: “[Odpis dokumentów w sprawie parcelacji majątków Zagórowo, Witów i Trąbczyn z lat 1805-1806] - woj. poznańskie,” 7-16

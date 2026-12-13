@@ -27,9 +27,22 @@ maps:
 - map: messtischblatt1940
   form: Kol. Imielno
   note: Possibly
+  label: messtischblatt1940-017
 - map: reymann1834
   form: Jemielanka
   note: null
   label: reymann1834-035
+- map: ams1962
+  form: Kolonja Imielno
+  note: null
+  label: ams1962-043
+- map: slupca1957
+  form: Imielano
+  note: null
+  label: slupca1957-035
+- map: trojwiorstowki1880
+  form: G. Jmelno
+  note: null
+  label: trojwiorstowki1880-132
 footnotes: []
 review: []

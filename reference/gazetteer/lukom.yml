@@ -51,6 +51,22 @@ maps:
   form: Lukom
   note: null
   label: perthees1798-030
+- map: ams1962
+  form: Dwór Łukom
+  note: null
+  label: ams1962-035
+- map: messtischblatt1940
+  form: D. Lukom
+  note: null
+  label: messtischblatt1940-121
+- map: slupca1957
+  form: Łukom
+  note: null
+  label: slupca1957-079
+- map: trojwiorstowki1880
+  form: Lukom
+  note: null
+  label: trojwiorstowki1880-068
 footnotes:
 - n: 42
   text: Zakrzewski, vol. 1, No. 222

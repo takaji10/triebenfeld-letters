@@ -49,6 +49,22 @@ maps:
   form: Szetlewek
   note: null
   label: richter1843-150
+- map: ams1962
+  form: Szetlew
+  note: null
+  label: ams1962-083
+- map: messtischblatt1940
+  form: Szetlew
+  note: null
+  label: messtischblatt1940-037
+- map: slupca1957
+  form: Szetlew
+  note: null
+  label: slupca1957-118
+- map: trojwiorstowki1880
+  form: Szetlew
+  note: null
+  label: trojwiorstowki1880-019
 footnotes:
 - n: 70
   text: Zakrzewski, vol. 1, No. 222

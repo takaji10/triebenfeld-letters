@@ -1,11 +1,11 @@
 # The editor's marks on the map gilly1802, from the labelling page, imported from
-# labels_gilly1802_20261203-0815.json on 2026-12-03 by pipeline/maps/import_labels.py.
+# labels_gilly1802_20261212-1721.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: gilly1802
 width: 10807
 height: 8112
-saved: '2026-12-03T07:15:34.178Z'
+saved: '2026-12-12T16:21:40.239Z'
 labels:
 - id: gilly1802-003
   role: place
@@ -387,7 +387,7 @@ labels:
   - [7516, 4644]
   - [7664, 4643]
   height: 40
-  shows: water-mill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -758,6 +758,44 @@ labels:
   - [7755, 4749]
   height: 40
   shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-121
+  role: place
+  place: null
+  new_place: Białobrzeg Młyn
+  form: Biallobrzeg M.
+  point: [6160, 4053]
+  trace:
+  - [6173, 4063]
+  - [6338, 4061]
+  - [6200, 4086]
+  - [6240, 4082]
+  height: 80
+  shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-124
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Peisern
+  point: [5688, 4022]
+  trace:
+  - [5432, 4042]
+  - [5654, 4041]
+  height: 40
+  shows: town
   note: null
   refs: null
   letter: null

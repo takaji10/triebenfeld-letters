@@ -49,6 +49,22 @@ maps:
   form: Maryantow
   note: null
   label: richter1843-145
+- map: ams1962
+  form: Marjantów
+  note: null
+  label: ams1962-077
+- map: messtischblatt1940
+  form: Mariantów
+  note: null
+  label: messtischblatt1940-041
+- map: slupca1957
+  form: Mariantów
+  note: null
+  label: slupca1957-127
+- map: trojwiorstowki1880
+  form: Mariantów
+  note: null
+  label: trojwiorstowki1880-028
 footnotes:
 - n: 1
   text: Nazwy miejscowe Polski, t. 6, p. 523

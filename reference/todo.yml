@@ -3,14 +3,14 @@
 items:
 - id: t966-map-label-types-against-gazetteer
   group: The maps (planned 2026-10-23)
-  title: Rule on the 88 map labels whose type differs from the gazetteer
+  title: Rule on the 103 map labels whose type differs from the gazetteer
   kind: decision
   text: 'The labelling page now offers the short list of label types you agreed on 2026-12-05 (town, village,
     hamlet, Olęder settlement, folwark, mill, tavern, forest, water, field or hill, other). Labels saved under
     the old types are read under the new ones (water mill and windmill as mill, hill as field or hill), so
     nothing you saved has changed. Of the labels that name a place, 88 have a type that differs from the
-    place''s kind in the gazetteer. Most of them are Olęder colonies the gazetteer calls villages (22), and
-    hamlets, settlements and isolated dwellings you labelled as villages (43); the short list has no separate
+    place''s kind in the gazetteer. Most of them are Olęder colonies the gazetteer calls villages, and
+    hamlets, settlements and isolated dwellings you labelled as villages; the short list has no separate
     type for settlements or isolated dwellings, so whether to add them is part of the question. The report also lists eleven
     gazetteer entries whose kind is missing or looks wrong, among them Michalinów Trąbczyński and
     Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing is changed in your gazetteer or
@@ -29,22 +29,6 @@ items:
   - type: place
     slug: wrabczynkowskie-holendry
     label: Wrąbczynkowskie Holendry
-  nc: ''
-  audit_note: ''
-- id: t965-mark-bialobrzeg-on-maps
-  group: The maps (planned 2026-10-23)
-  title: Mark Białobrzeg on every map where it appears
-  kind: task
-  text: 'You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be marked
-    on all of them, so that its place page shows how each map writes its name. It is the gazetteer''s
-    Białobrzeg, a village on the Warta 10 kilometres west of Zagórów in the gmina of Pyzdry (your word,
-    2026-12-05), and it is already in the labelling page''s list of places: open each map from the list
-    of maps, mark it, save, and hand the files over.'
-  options: []
-  links:
-  - type: place
-    slug: bialobrzeg
-    label: Białobrzeg
   nc: ''
   audit_note: ''
 - id: t940-guide-voice-chapters-3-4
@@ -549,7 +533,32 @@ items:
   links: []
   nc: ''
   audit_note: ''
+- id: t967-labels-2026-12-12-open-points
+  group: The maps (planned 2026-10-23)
+  title: Rule on the new places and doubtful points from your map labels of 12 December
+  kind: decision
+  text: 'Your thirteen label files are on the site. Three names you labelled have no gazetteer entry, so
+    they have no place page: the mill Białobrzeg Młyn (Gilly 1802, Perthées 1798, Reymann 1834), Wrąbczynek-Dwór
+    (the Army map of 1962, the Messtischblatt of 1940, the Słupca map of 1957) and Kopczyk (Reymann, Richter,
+    Trójwiorstówki). Three marks lie far from where the rest of their map puts them, which may mean the
+    wrong symbol was clicked or the gazetteer position is off: Michalinów on the roads map of about 1890,
+    Tarszewo on the Messtischblatt and Szetlewek on the Słupca map. On the Słupca map and Trójwiorstówki,
+    your MapWarper points alone lay the map over the modern one more closely than with the marks added.
+    Claude can leave the marks out of the alignment on those two maps; they would still be shown.'
+  options:
+  - Add the three places, and leave the marks out of the alignment on those two maps
+  - Add the three places, and keep the alignment as it is
+  - Leave the places out for now
+  links: []
+  nc: ''
+  audit_note: ''
 done:
+- id: t965-mark-bialobrzeg-on-maps
+  title: Mark Białobrzeg on every map where it appears
+  date: '2026-12-13'
+  answer: Marked and handed over on 2026-12-12
+  note: 'The village is labelled on the Army map of 1962, the roads map, the Messtischblatt, Reymann, Richter,
+    the Słupca map and Trójwiorstówki; the mill of the name on Gilly, Perthées and Reymann.'
 - id: t963-scan-check-3570-questions
   title: 'The scan check, Nr. 3570: the readings in the file on the King''s gifts of 1796 that the scans
     do not settle'

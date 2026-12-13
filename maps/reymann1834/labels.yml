@@ -1,11 +1,11 @@
 # The editor's marks on the map reymann1834, from the labelling page, imported from
-# labels_reymann1834_relinked_20261128.json on 2026-11-28 by pipeline/maps/import_labels.py.
+# labels_reymann1834_20261212-1634.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: reymann1834
 width: 9722
 height: 7260
-saved: '2026-11-27T15:49:09.615Z'
+saved: '2026-12-12T15:34:40.989Z'
 labels:
 - id: reymann1834-003
   role: place
@@ -35,7 +35,7 @@ labels:
   - [6552, 4305]
   - [6744, 4292]
   height: 40
-  shows: water-mill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -803,7 +803,7 @@ labels:
   - [6741, 3924]
   - [6772, 3920]
   height: 40
-  shows: water-mill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -968,6 +968,62 @@ labels:
   - [7144, 3672]
   height: 40
   shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: reymann1834-110
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Bialobrzeg
+  point: [5057, 3784]
+  trace:
+  - [5001, 3773]
+  - [5215, 3755]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: reymann1834-112
+  role: place
+  place: null
+  new_place: Białobrzeg Młyn
+  form: Białobrzeg M.
+  point: [4772, 3884]
+  trace:
+  - [4788, 3893]
+  - [4977, 3882]
+  - [4806, 3919]
+  - [4850, 3919]
+  height: 40
+  shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: reymann1834-114
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Peisern
+  point: [4237, 4072]
+  trace:
+  - [3844, 4179]
+  - [4148, 4151]
+  height: 80
+  shows: town
   note: null
   refs: null
   letter: null

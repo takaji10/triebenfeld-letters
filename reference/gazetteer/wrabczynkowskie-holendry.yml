@@ -44,6 +44,26 @@ maps:
   form: Hol. Wrąbczynskie
   note: null
   label: richter1843-155
+- map: ams1962
+  form: Wrąbczynkowskie Holendry
+  note: null
+  label: ams1962-015
+- map: messtischblatt1940
+  form: Wrąbczynkowskie Holendry
+  note: null
+  label: messtischblatt1940-069
+- map: slupca1957
+  form: Wrąbczynkowskie Holendry
+  note: null
+  label: slupca1957-021
+- map: trojwiorstowki1880
+  form: Hol. Wrąbczynske
+  note: null
+  label: trojwiorstowki1880-098
+- map: vonpfau1770
+  form: Holl.
+  note: null
+  label: vonpfau1770-051
 footnotes:
 - n: 113
   text: Ibid

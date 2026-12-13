@@ -6764,3 +6764,14 @@ sources-icon.html`).
 - Nr. 3570: the scribes' spellings of the names restored at the editor's word (t963, 2026-12-04): Prusiemski, Trobczyn, Hauland Trobczynski, Osny/Ozny, Komiono, Saniz, Duniow, Szettlewel/Szettlewell, in sixteen places where the earlier transcription or both readers of the scan check had them; the index taught the new forms (Trąbczyn, Kamionna, Sanitz), nothing lost.
 - The scan check, group 4: the editor's answers on its spot sheet applied (2026-12-04; t959, t962, t963). Oe 1 U 199: "dahin" (p. 7), "Unserer" (p. 14), the countersignature "Reck" (p. 15); 53/71/0/-/57: Christoph Erbet's lease is one Hufe, as the edition had it, and the Protocollant's signature reads "Ogrodowicz"; Nr. 3570: the charter's foot has two signatures, Hoym and Goldbeck, and the third line is removed. The English follows. "wie" (U 199, p. 2) and the signature under the letter to Hoym (Nr. 3570, p. 5) stay as transcribed, open in NEEDS_CONFIRMATION.
 - The editor's to-do answers of 2026-12-04 applied: t925, the Honrichs permission of 1808 at Sophiental, left out of the edition (the reading kept in the holding's intake); the hold on the Bruntsch list of 1838 (IMG_5189) made its own item, t964.
+
+## 2026-12-13: the map labels of 2026-12-12
+
+- Thirteen of the editor's label files imported. Four maps are on the site for
+  the first time (AMS 1962, Messtischblatt 1940, Słupca 1957, Królików 1800),
+  and Trójwiorstówki 1880 has its first labels. New labels on Blaeu, Gilly,
+  Perthées, Reymann, Richter, Trąbczyn 1790, von Pfau and the roads map.
+- The one new name on the Russian roads map read as Бялобржегъ (Claude and a
+  Sonnet reader agreeing).
+- `import_labels.py` works without the original images (crops from the tiles),
+  and keeps the fields and head notes a session added to `labels.yml`.

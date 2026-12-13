@@ -25,30 +25,31 @@ gcps: []
 fit:
   transformation: polynomial
   order: 1
-  n: 23
-  rms_m: 346.63
+  n: 24
+  rms_m: 345.13
   inverse_rms_px: 32.8
   residuals_m:
-    mk-gilly1802-006: 312.91
-    mk-gilly1802-014: 157.19
-    mk-gilly1802-027: 381.78
-    mk-gilly1802-029: 120.06
-    mk-gilly1802-037: 448.9
-    mk-gilly1802-040: 309.7
-    mk-gilly1802-044: 286.29
-    mk-gilly1802-050: 239.35
-    mk-gilly1802-056: 345.52
-    mk-gilly1802-062: 175.79
-    mk-gilly1802-070: 99.99
-    mk-gilly1802-073: 298.44
-    mk-gilly1802-076: 152.99
-    mk-gilly1802-082: 148.56
-    mk-gilly1802-088: 602.98
-    mk-gilly1802-091: 450.8
-    mk-gilly1802-094: 217.68
-    mk-gilly1802-097: 430.09
-    mk-gilly1802-103: 354.8
-    mk-gilly1802-106: 604.22
-    mk-gilly1802-109: 149.37
-    mk-gilly1802-112: 621.38
-    mk-gilly1802-118: 225.13
+    mk-gilly1802-006: 317.49
+    mk-gilly1802-014: 194.37
+    mk-gilly1802-027: 380.44
+    mk-gilly1802-029: 124.32
+    mk-gilly1802-037: 416.8
+    mk-gilly1802-040: 328.43
+    mk-gilly1802-044: 303.34
+    mk-gilly1802-050: 245.62
+    mk-gilly1802-056: 378.22
+    mk-gilly1802-062: 164.8
+    mk-gilly1802-070: 103.84
+    mk-gilly1802-073: 288.39
+    mk-gilly1802-076: 169.6
+    mk-gilly1802-082: 134.35
+    mk-gilly1802-088: 593.97
+    mk-gilly1802-091: 432.2
+    mk-gilly1802-094: 222.57
+    mk-gilly1802-097: 425.63
+    mk-gilly1802-103: 365.86
+    mk-gilly1802-106: 541.37
+    mk-gilly1802-109: 106.37
+    mk-gilly1802-112: 694.39
+    mk-gilly1802-118: 252.15
+    mk-gilly1802-124: 246.51

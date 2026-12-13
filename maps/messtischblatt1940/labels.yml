@@ -1,0 +1,1108 @@
+# The editor's marks on the map messtischblatt1940, from the labelling page, imported from
+# labels_messtischblatt1940_20261212-1720.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: messtischblatt1940
+width: 33288
+height: 22044
+saved: '2026-12-12T16:20:03.660Z'
+labels:
+- id: messtischblatt1940-002
+  role: place
+  place: wincentowo
+  new_place: null
+  form: Wincentowo
+  point: [17713, 7627]
+  trace:
+  - [17511, 7744]
+  - [17893, 7738]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-005
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [17648, 8194]
+  trace:
+  - [17509, 8091]
+  - [17721, 8083]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-008
+  role: place
+  place: przybyslaw
+  new_place: null
+  form: Przybysław
+  point: [18180, 7677]
+  trace:
+  - [18079, 7562]
+  - [18434, 7564]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-011
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [18856, 8235]
+  trace:
+  - [18757, 8372]
+  - [18929, 8376]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-013
+  role: place
+  place: gradzen-las
+  new_place: null
+  form: Grądzeń-Las
+  point: [11424, 11035]
+  trace:
+  - [11266, 10926]
+  - [11670, 10916]
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-015
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: Trąbczynska-Huta
+  point: [18165, 10599]
+  trace:
+  - [18053, 10419]
+  - [18463, 10426]
+  - [18329, 10706]
+  - [18514, 10700]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-017
+  role: place
+  place: imielanka
+  new_place: null
+  form: Kol. Imielno
+  point: [11978, 5485]
+  trace:
+  - [12052, 5528]
+  - [12440, 5528]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-019
+  role: place
+  place: kirchol
+  new_place: null
+  form: Kirhol
+  point: [13837, 5361]
+  trace:
+  - [13970, 5405]
+  - [14173, 5403]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-021
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Łazińska Kolonja
+  point: [15898, 10986]
+  trace:
+  - [15470, 10876]
+  - [16250, 10887]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-023
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Mł. Las
+  point: [19140, 3122]
+  trace:
+  - [19020, 3184]
+  - [19243, 3187]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-025
+  role: place
+  place: maradz
+  new_place: null
+  form: Maradz
+  point: [20403, 10817]
+  trace:
+  - [20392, 10744]
+  - [20624, 10740]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-027
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Michalinów
+  point: [18208, 9204]
+  trace:
+  - [17988, 9291]
+  - [18421, 9284]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-029
+  role: place
+  place: rydlowa-gora
+  new_place: null
+  form: Rydlowa Góra
+  point: [15968, 1520]
+  trace:
+  - [15854, 1502]
+  - [15922, 1451]
+  - [15983, 1443]
+  - [16051, 1458]
+  - [16096, 1489]
+  - [15916, 1618]
+  - [15962, 1604]
+  - [16009, 1602]
+  - [16059, 1620]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-031
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Stanisławów
+  point: [20995, 9354]
+  trace:
+  - [20879, 9541]
+  - [21357, 9536]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-033
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [22023, 8876]
+  trace:
+  - [21571, 9156]
+  - [22010, 9156]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-035
+  role: place
+  place: czarna-struga
+  new_place: null
+  form: Czarna Struga
+  point: [21397, 8546]
+  trace:
+  - [21037, 8564]
+  - [21117, 8591]
+  - [21183, 8598]
+  - [21241, 8620]
+  - [21307, 8620]
+  - [21384, 8643]
+  - [21444, 8680]
+  - [21513, 8754]
+  height: 60
+  shows: water
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-037
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlew
+  point: [22033, 7574]
+  trace:
+  - [21584, 7560]
+  - [21872, 7552]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-039
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiel
+  point: [21780, 7222]
+  trace:
+  - [21690, 7130]
+  - [21970, 7122]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-041
+  role: place
+  place: mariantow
+  new_place: null
+  form: Mariantów
+  point: [20192, 7690]
+  trace:
+  - [20058, 7806]
+  - [20390, 7811]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-043
+  role: place
+  place: porabki
+  new_place: null
+  form: Porąbki
+  point: [19305, 8205]
+  trace:
+  - [19347, 8245]
+  - [19603, 8250]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-045
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: Włodzimirów
+  point: [14653, 8556]
+  trace:
+  - [14677, 8506]
+  - [15102, 8501]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-047
+  role: place
+  place: stawisko
+  new_place: null
+  form: Stawisko
+  point: [13747, 10001]
+  trace:
+  - [13639, 9906]
+  - [13929, 9903]
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-049
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomowo
+  point: [12574, 8995]
+  trace:
+  - [12503, 8871]
+  - [12828, 8855]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-051
+  role: place
+  place: anielewo
+  new_place: null
+  form: Anielewo
+  point: [9891, 10426]
+  trace:
+  - [9648, 10572]
+  - [10065, 10574]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-053
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Lukomska Huta
+  point: [10247, 8939]
+  trace:
+  - [10485, 8981]
+  - [11000, 8984]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-055
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grądzeń
+  point: [10789, 9914]
+  trace:
+  - [10667, 10004]
+  - [10939, 10009]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-057
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: Koszelewska Łąka
+  point: [7825, 9145]
+  trace:
+  - [7389, 9325]
+  - [8266, 9330]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-059
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoleniec
+  point: [8295, 8416]
+  trace:
+  - [8224, 8588]
+  - [8617, 8591]
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-061
+  role: place
+  place: myszakowek
+  new_place: null
+  form: Myszakówek
+  point: [8356, 6792]
+  trace:
+  - [7960, 7014]
+  - [8435, 7003]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-063
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszaków
+  point: [9090, 6810]
+  trace:
+  - [9199, 6966]
+  - [9595, 6977]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-065
+  role: place
+  place: glinianki
+  new_place: null
+  form: Glinianki
+  point: [7379, 6300]
+  trace:
+  - [7247, 6443]
+  - [7527, 6440]
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-067
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [8858, 5390]
+  trace:
+  - [9067, 5387]
+  - [9432, 5387]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-069
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Wrąbczynkowskie Holendry
+  point: [8959, 4420]
+  trace:
+  - [8592, 4281]
+  - [9394, 4281]
+  - [8557, 4566]
+  - [9010, 4569]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-071
+  role: place
+  place: null
+  new_place: Wrąbczynek-Dwór
+  form: Wrąbczynek-Dwór
+  point: [10230, 3213]
+  trace:
+  - [10351, 3038]
+  - [10959, 3038]
+  - [10157, 3596]
+  - [10459, 3596]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-073
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynek
+  point: [10677, 2572]
+  trace:
+  - [10424, 2430]
+  - [10890, 2427]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-075
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Białobrzeg
+  point: [8595, 2550]
+  trace:
+  - [8379, 2388]
+  - [8737, 2395]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-077
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [12928, 3450]
+  trace:
+  - [12880, 3247]
+  - [13302, 3254]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-079
+  role: place
+  place: dluga-gorka
+  new_place: null
+  form: Długa Górka
+  point: [12611, 4221]
+  trace:
+  - [12620, 4148]
+  - [13029, 4144]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-081
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Kościołków
+  point: [13156, 4598]
+  trace:
+  - [13264, 4623]
+  - [13701, 4620]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-085
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagórów
+  point: [15492, 3758]
+  trace:
+  - [14605, 3938]
+  - [15039, 3935]
+  height: 100
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-087
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [15120, 6572]
+  trace:
+  - [15282, 6617]
+  - [15653, 6614]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-089
+  role: place
+  place: augustinow
+  new_place: null
+  form: Augustynów
+  point: [14137, 7045]
+  trace:
+  - [14207, 7054]
+  - [14749, 7061]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-091
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Michalinów
+  point: [15732, 7425]
+  trace:
+  - [15370, 7612]
+  - [15795, 7609]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-093
+  role: place
+  place: zalesie
+  new_place: null
+  form: Zalesie
+  point: [17428, 6122]
+  trace:
+  - [17478, 6097]
+  - [17707, 6097]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-095
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nw. Wieś
+  point: [18172, 6430]
+  trace:
+  - [17925, 6671]
+  - [18293, 6668]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-097
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczyn
+  point: [19516, 6531]
+  trace:
+  - [20011, 6420]
+  - [20401, 6411]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-099
+  role: place
+  place: olesnica
+  new_place: null
+  form: Oleśnica
+  point: [17225, 3840]
+  trace:
+  - [17329, 3761]
+  - [17694, 3758]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-101
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokum
+  point: [19529, 4160]
+  trace:
+  - [19811, 4192]
+  - [20169, 4186]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-103
+  role: place
+  place: olchowo
+  new_place: null
+  form: Olchowo
+  point: [19377, 2287]
+  trace:
+  - [19215, 2201]
+  - [19542, 2201]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-105
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymysłów
+  point: [15944, 2515]
+  trace:
+  - [15874, 2446]
+  - [16207, 2439]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-107
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Tarszewo
+  point: [22550, 2623]
+  trace:
+  - [22578, 2813]
+  - [22914, 2816]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-109
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [21456, 3891]
+  trace:
+  - [21513, 3710]
+  - [21887, 3701]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-111
+  role: place
+  place: chrusciki
+  new_place: null
+  form: Chruściki
+  point: [22347, 4290]
+  trace:
+  - [22040, 4411]
+  - [22353, 4414]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-113
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Świątniki
+  point: [24043, 5511]
+  trace:
+  - [23605, 5362]
+  - [24011, 5355]
+  height: 120
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-115
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarny Bród
+  point: [19446, 12048]
+  trace:
+  - [19184, 12212]
+  - [19728, 12196]
+  height: 100
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-117
+  role: place
+  place: wielki-bor-obreb
+  new_place: null
+  form: Wlk. Bor
+  point: [17735, 12881]
+  trace:
+  - [17259, 13007]
+  - [18214, 13014]
+  height: 80
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-119
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studzienka
+  point: [13535, 13440]
+  trace:
+  - [13307, 13604]
+  - [13722, 13604]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-121
+  role: place
+  place: lukom
+  new_place: null
+  form: D. Lukom
+  point: [11881, 7830]
+  trace:
+  - [12086, 7898]
+  - [12356, 7891]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-123
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukowo
+  point: [13273, 7742]
+  trace:
+  - [12885, 7894]
+  - [13235, 7902]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-125
+  role: place
+  place: imielno
+  new_place: null
+  form: Imielno
+  point: [12843, 6373]
+  trace:
+  - [12444, 6411]
+  - [12748, 6403]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

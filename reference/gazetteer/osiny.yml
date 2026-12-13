@@ -70,6 +70,22 @@ maps:
   form: Osiny
   note: null
   label: richter1843-115
+- map: ams1962
+  form: Osiny
+  note: null
+  label: ams1962-055
+- map: messtischblatt1940
+  form: Osiny
+  note: null
+  label: messtischblatt1940-005
+- map: slupca1957
+  form: Osiny
+  note: null
+  label: slupca1957-115
+- map: trojwiorstowki1880
+  form: Osiny
+  note: null
+  label: trojwiorstowki1880-006
 footnotes:
 - n: 56
   text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 8/Image 342'

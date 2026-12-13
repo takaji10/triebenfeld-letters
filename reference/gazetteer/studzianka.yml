@@ -44,6 +44,22 @@ maps:
   form: Studzienka
   note: null
   label: bildplan1944-004
+- map: ams1962
+  form: Studzienka
+  note: null
+  label: ams1962-069
+- map: messtischblatt1940
+  form: Studzienka
+  note: null
+  label: messtischblatt1940-119
+- map: slupca1957
+  form: Studzienka
+  note: null
+  label: slupca1957-198
+- map: trojwiorstowki1880
+  form: Studenka
+  note: null
+  label: trojwiorstowki1880-058
 footnotes:
 - n: 69
   text: “Relationes-oblatae [protocollon],” 1776, 693

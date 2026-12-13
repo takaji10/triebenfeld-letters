@@ -1,11 +1,11 @@
 # The editor's marks on the map vonpfau1770, from the labelling page, imported from
-# labels_vonpfau1770_20261127-1718.json on 2026-11-28 by pipeline/maps/import_labels.py.
+# labels_vonpfau1770_20261212-1643.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: vonpfau1770
 width: 12556
 height: 8304
-saved: '2026-11-27T16:18:08.164Z'
+saved: '2026-12-12T15:43:08.402Z'
 labels:
 - id: vonpfau1770-003
   role: place
@@ -35,7 +35,7 @@ labels:
   - [1807, 5579]
   - [2059, 5581]
   height: 80
-  shows: water-mill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -433,6 +433,24 @@ labels:
   height: 60
   shows: oleder-settlement
   note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: vonpfau1770-051
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Holl.
+  point: [996, 5248]
+  trace:
+  - [1038, 5246]
+  - [1154, 5244]
+  height: 60
+  shows: oleder-settlement
+  note: Uncertain
   refs: null
   letter: null
   from: null

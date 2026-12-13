@@ -47,6 +47,7 @@ maps:
 - map: messtischblatt1940
   form: Michalinów
   note: null
+  label: messtischblatt1940-027
 - map: mapadrogi1890
   form: Олендры Михалиново
   note: null
@@ -59,6 +60,18 @@ maps:
   form: Hol. Michalinowo
   note: null
   label: richter1843-112
+- map: ams1962
+  form: Kolonja Michalinów
+  note: null
+  label: ams1962-063
+- map: slupca1957
+  form: Kol.-Michalinów
+  note: null
+  label: slupca1957-100
+- map: trojwiorstowki1880
+  form: Michalinowo
+  note: null
+  label: trojwiorstowki1880-043
 footnotes:
 - n: 48
   text: '*Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, Page 45/Image 264'

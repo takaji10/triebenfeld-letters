@@ -62,6 +62,22 @@ maps:
   form: Nowawies
   note: null
   label: richter1843-127
+- map: ams1962
+  form: Nowa Wieś
+  note: null
+  label: ams1962-089
+- map: messtischblatt1940
+  form: Nw. Wieś
+  note: null
+  label: messtischblatt1940-095
+- map: slupca1957
+  form: Nowa Wieś
+  note: null
+  label: slupca1957-136
+- map: trojwiorstowki1880
+  form: Nowawieś
+  note: null
+  label: trojwiorstowki1880-031
 footnotes:
 - n: 53
   text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 1/Image 334'

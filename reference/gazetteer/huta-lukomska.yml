@@ -68,6 +68,22 @@ maps:
 - map: chrzanowski1858
   form: Stara Huta
   note: null
+- map: ams1962
+  form: Łukomska Huta
+  note: null
+  label: ams1962-025
+- map: messtischblatt1940
+  form: Lukomska Huta
+  note: null
+  label: messtischblatt1940-053
+- map: slupca1957
+  form: Łukomska Huta
+  note: null
+  label: slupca1957-064
+- map: trojwiorstowki1880
+  form: Guta
+  note: null
+  label: trojwiorstowki1880-070
 footnotes:
 - n: 25
   text: Klasztor cystersów w Lądzie 66

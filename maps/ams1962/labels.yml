@@ -1,0 +1,1072 @@
+# The editor's marks on the map ams1962, from the labelling page, imported from
+# labels_ams1962_20261212-1833.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: ams1962
+width: 13528
+height: 17841
+saved: '2026-12-12T17:33:08.566Z'
+labels:
+- id: ams1962-003
+  role: place
+  place: myszakowek
+  new_place: null
+  form: Myszakówek
+  point: [5248, 6751]
+  trace:
+  - [5013, 6872]
+  - [5360, 6866]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-006
+  role: place
+  place: glinianki
+  new_place: null
+  form: Glinianki
+  point: [4921, 6587]
+  trace:
+  - [4985, 6574]
+  - [5221, 6568]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-009
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszaków
+  point: [5779, 6768]
+  trace:
+  - [5800, 6868]
+  - [6079, 6868]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-012
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [5498, 6083]
+  trace:
+  - [5666, 6068]
+  - [5927, 6068]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-015
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Wrąbczynkowskie Holendry
+  point: [5587, 5556]
+  trace:
+  - [5156, 5475]
+  - [5895, 5460]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-017
+  role: place
+  place: stawisko
+  new_place: null
+  form: Stawisko
+  point: [8040, 8367]
+  trace:
+  - [7957, 8321]
+  - [8190, 8313]
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-019
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomowo
+  point: [7428, 7874]
+  trace:
+  - [7359, 7790]
+  - [7570, 7790]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-021
+  role: place
+  place: gradzen-las
+  new_place: null
+  form: Grądzeń-Las
+  point: [6945, 8230]
+  trace:
+  - [6814, 8301]
+  - [7143, 8303]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-023
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grądzeń
+  point: [6277, 8099]
+  trace:
+  - [6389, 8145]
+  - [6614, 8144]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-025
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Łukomska Huta
+  point: [6270, 7816]
+  trace:
+  - [6195, 7730]
+  - [6581, 7726]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-027
+  role: place
+  place: anielewo
+  new_place: null
+  form: Anielewo
+  point: [6002, 8573]
+  trace:
+  - [5923, 8709]
+  - [6164, 8711]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-029
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: Koszelewska Łąka
+  point: [5190, 7928]
+  trace:
+  - [4948, 8053]
+  - [5433, 8051]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-031
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoleniec
+  point: [5429, 7518]
+  trace:
+  - [5502, 7553]
+  - [5764, 7553]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-033
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Folwark Małgorzatów
+  point: [6651, 6845]
+  trace:
+  - [6443, 6781]
+  - [6909, 6770]
+  height: 60
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-035
+  role: place
+  place: lukom
+  new_place: null
+  form: Dwór Łukom
+  point: [7097, 7268]
+  trace:
+  - [7163, 7378]
+  - [7484, 7376]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-037
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukowo
+  point: [7797, 7235]
+  trace:
+  - [7915, 7195]
+  - [8121, 7191]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-039
+  role: place
+  place: augustinow
+  new_place: null
+  form: Augustynów
+  point: [8203, 6879]
+  trace:
+  - [8296, 6893]
+  - [8602, 6889]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-041
+  role: place
+  place: imielno
+  new_place: null
+  form: Imielno
+  point: [7784, 6535]
+  trace:
+  - [7774, 6504]
+  - [7955, 6508]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-043
+  role: place
+  place: imielanka
+  new_place: null
+  form: Kolonja Imielno
+  point: [7417, 6120]
+  trace:
+  - [7492, 6179]
+  - [7892, 6183]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-045
+  role: place
+  place: kirchol
+  new_place: null
+  form: Kirhol
+  point: [8090, 6027]
+  trace:
+  - [8167, 6062]
+  - [8325, 6058]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-047
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [8698, 6631]
+  trace:
+  - [8631, 6479]
+  - [8854, 6477]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-049
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Michalinów
+  point: [9085, 7083]
+  trace:
+  - [8965, 7197]
+  - [9329, 7193]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-051
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: Włodzimirów
+  point: [9013, 7715]
+  trace:
+  - [8902, 7790]
+  - [9246, 7797]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-053
+  role: place
+  place: wincentowo
+  new_place: null
+  form: Wincentowo
+  point: [10004, 7197]
+  trace:
+  - [9779, 7168]
+  - [10099, 7164]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-055
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [9985, 7464]
+  trace:
+  - [9925, 7395]
+  - [10081, 7403]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-057
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [9421, 8178]
+  trace:
+  - [9596, 7963]
+  - [9820, 7967]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-059
+  role: place
+  place: przybyslaw
+  new_place: null
+  form: Przybysław
+  point: [10378, 7166]
+  trace:
+  - [10393, 7191]
+  - [10693, 7183]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-061
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [10564, 7497]
+  trace:
+  - [10533, 7434]
+  - [10647, 7439]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-063
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Kolonja Michalinów
+  point: [10485, 7976]
+  trace:
+  - [10247, 8053]
+  - [10755, 8053]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-065
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Kolonja Łazińska
+  point: [9317, 9115]
+  trace:
+  - [9085, 9067]
+  - [9521, 9063]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-067
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: Trąbczyńska Huta
+  point: [10174, 8655]
+  trace:
+  - [10220, 8613]
+  - [10693, 8615]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-069
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studzienka
+  point: [7998, 9981]
+  trace:
+  - [8161, 9973]
+  - [8442, 9966]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-071
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarny Bród
+  point: [11178, 9352]
+  trace:
+  - [11276, 9363]
+  - [11619, 9354]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-073
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Stanisławów
+  point: [11582, 8047]
+  trace:
+  - [11672, 8109]
+  - [12001, 8105]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-075
+  role: place
+  place: porabki
+  new_place: null
+  form: Porąbki
+  point: [11086, 7386]
+  trace:
+  - [11003, 7461]
+  - [11207, 7459]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-077
+  role: place
+  place: mariantow
+  new_place: null
+  form: Marjantów
+  point: [11209, 7214]
+  trace:
+  - [11207, 7137]
+  - [11488, 7139]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-081
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [12102, 7780]
+  trace:
+  - [11721, 7728]
+  - [11978, 7716]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-083
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlew
+  point: [12119, 7137]
+  trace:
+  - [11953, 7262]
+  - [12155, 7264]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-085
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiel
+  point: [11921, 6691]
+  trace:
+  - [11975, 6695]
+  - [12190, 6695]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-087
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczyn
+  point: [10878, 6602]
+  trace:
+  - [10712, 6547]
+  - [11011, 6543]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-089
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowa Wieś
+  point: [9935, 6575]
+  trace:
+  - [9716, 6704]
+  - [10045, 6701]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-091
+  role: place
+  place: zalesie
+  new_place: null
+  form: Zalesie
+  point: [9860, 6410]
+  trace:
+  - [9902, 6356]
+  - [10087, 6358]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-093
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagórów
+  point: [8875, 5236]
+  trace:
+  - [8977, 5467]
+  - [9269, 5465]
+  height: 60
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-095
+  role: place
+  place: olesnica
+  new_place: null
+  form: Oleśnica
+  point: [9747, 5298]
+  trace:
+  - [9899, 5296]
+  - [10177, 5300]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-097
+  role: place
+  place: jeziorko
+  new_place: null
+  form: Jeziorko
+  point: [8242, 5802]
+  trace:
+  - [8267, 5827]
+  - [8492, 5823]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-099
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Kościołków
+  point: [7794, 5671]
+  trace:
+  - [7851, 5679]
+  - [8140, 5677]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-101
+  role: place
+  place: dluga-gorka
+  new_place: null
+  form: Długa Górka
+  point: [7449, 5481]
+  trace:
+  - [7501, 5467]
+  - [7842, 5467]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-103
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [7538, 5094]
+  trace:
+  - [7695, 5057]
+  - [8030, 5052]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-105
+  role: place
+  place: null
+  new_place: Wrąbczynek-Dwór
+  form: Wrąbczynek Dwór
+  point: [6294, 5416]
+  trace:
+  - [6399, 5392]
+  - [6917, 5394]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-107
+  role: place
+  place: rogal
+  new_place: null
+  form: Gajówka Rogal
+  point: [6901, 5009]
+  trace:
+  - [6623, 5084]
+  - [6945, 5078]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-109
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynek
+  point: [6517, 4667]
+  trace:
+  - [6625, 4610]
+  - [7045, 4611]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-111
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Białobrzeg
+  point: [5419, 4629]
+  trace:
+  - [5350, 4578]
+  - [5642, 4579]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-113
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymysłów
+  point: [9105, 4640]
+  trace:
+  - [9156, 4688]
+  - [9439, 4685]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-115
+  role: place
+  place: lipowa-gorka
+  new_place: null
+  form: Lipowa Górka
+  point: [8608, 4173]
+  trace:
+  - [8382, 4215]
+  - [8833, 4220]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-117
+  role: place
+  place: rydlowa-gora
+  new_place: null
+  form: Rydlowa Góra
+  point: [9197, 4122]
+  trace:
+  - [9104, 4188]
+  - [9469, 4181]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-119
+  role: place
+  place: olchowo
+  new_place: null
+  form: Olchowo
+  point: [10712, 4717]
+  trace:
+  - [10575, 4699]
+  - [10793, 4691]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-121
+  role: place
+  place: czarna-struga
+  new_place: null
+  form: Czarna Struga
+  point: [10505, 4917]
+  trace:
+  - [10333, 4826]
+  - [10502, 4903]
+  - [10670, 5028]
+  height: 60
+  shows: water
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-123
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokum
+  point: [10875, 5440]
+  trace:
+  - [11072, 5406]
+  - [11321, 5408]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-125
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [11829, 5338]
+  trace:
+  - [11784, 5535]
+  - [12052, 5533]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

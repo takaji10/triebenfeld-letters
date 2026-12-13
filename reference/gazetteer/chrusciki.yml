@@ -62,6 +62,18 @@ maps:
   form: Kol. Adelów
   note: null
   label: richter1843-087
+- map: messtischblatt1940
+  form: Chruściki
+  note: null
+  label: messtischblatt1940-111
+- map: slupca1957
+  form: Chruściki
+  note: null
+  label: slupca1957-187
+- map: trojwiorstowki1880
+  form: Adelhof
+  note: null
+  label: trojwiorstowki1880-120
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XV, p. 328

@@ -52,6 +52,22 @@ maps:
   form: Podbiel
   note: null
   label: richter1843-148
+- map: ams1962
+  form: Podbiel
+  note: null
+  label: ams1962-085
+- map: messtischblatt1940
+  form: Podbiel
+  note: null
+  label: messtischblatt1940-039
+- map: slupca1957
+  form: Podbiel
+  note: null
+  label: slupca1957-154
+- map: trojwiorstowki1880
+  form: Podbele
+  note: null
+  label: trojwiorstowki1880-016
 footnotes:
 - n: 59
   text: Ibid 659

@@ -51,6 +51,22 @@ maps:
   form: Kol. Emilienhain
   note: null
   label: richter1843-118
+- map: ams1962
+  form: Michalinów
+  note: null
+  label: ams1962-049
+- map: messtischblatt1940
+  form: Michalinów
+  note: null
+  label: messtischblatt1940-091
+- map: slupca1957
+  form: Michalinów
+  note: null
+  label: slupca1957-139
+- map: trojwiorstowki1880
+  form: Emilienheim
+  note: null
+  label: trojwiorstowki1880-009
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XV, p. 471

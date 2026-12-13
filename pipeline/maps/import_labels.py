@@ -5,6 +5,11 @@
 Validates the file, writes maps/<key>/labels.yml, cuts the crops into
 site/assets/maps/crops/<key>/<id>.jpg and fills the gazetteer's `maps:` items
 with `label:`.  The saved file is the editor's and wins.
+
+The crops are cut from the original image.  On a machine without it (no J:
+drive), they are cut from the full-resolution tiles in triebenfeld-maps, and
+only for marks that are new or moved: a crop already cut from the original
+stays.
 """
 import json
 import math
@@ -16,8 +21,8 @@ import numpy as np
 import pyvips
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import (GAZETTEER_DIR, ROOT, Flow, die, dump_yaml, header_of, load_gazetteer,
-                    load_map, map_dir, read_yaml, utf8_stdout)
+from common import (GAZETTEER_DIR, MAPS_REPO, ROOT, Flow, die, dump_yaml, header_of,
+                    load_gazetteer, load_map, map_dir, read_yaml, utf8_stdout)
 
 # The short fixed list (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; the
 # editor's yes, 2026-12-05); a file saved under the older, finer types is read
@@ -113,6 +118,42 @@ def load_image(path):
     return im
 
 
+class TileImage:
+    """The map read from its scale-1 IIIF tiles, addressed in the original's pixels.
+
+    It answers what the two crop functions ask of an image: width, height and
+    crop().  What lies outside the tiled part (a cropped map) is white."""
+
+    SIZE = 512
+
+    def __init__(self, m):
+        self.dir = MAPS_REPO / m["key"]
+        info = self.dir / "info.json"
+        if not info.is_file():
+            die(f"neither the original of '{m['key']}' nor its tiles ({self.dir}) are here")
+        self.width, self.height = m["width"], m["height"]
+        c = m.get("crop") or [0, 0, self.width, self.height]
+        self.x0, self.y0, self.tw, self.th = c
+        meta = json.loads(info.read_text(encoding="utf-8"))
+        if (meta["width"], meta["height"]) != (self.tw, self.th):
+            die(f"the tiles of '{m['key']}' are {meta['width']} x {meta['height']}, "
+                f"maps.yml gives {self.tw} x {self.th}")
+
+    def crop(self, left, top, width, height):
+        out = pyvips.Image.black(width, height, bands=3).new_from_image(WHITE).copy(interpretation="srgb")
+        s = self.SIZE
+        l, t = left - self.x0, top - self.y0    # in the tiled image's pixels
+        for ty in range(max(0, t) // s * s, min(self.th, t + height), s):
+            for tx in range(max(0, l) // s * s, min(self.tw, l + width), s):
+                w, h = min(s, self.tw - tx), min(s, self.th - ty)
+                path = self.dir / f"{tx},{ty},{w},{h}" / f"{w},{h}" / "0" / "default.jpg"
+                if not path.is_file():
+                    die(f"missing tile {path}")
+                tile = load_image(str(path))
+                out = out.insert(tile, tx - l, ty - t)
+        return out.copy_memory()
+
+
 def rotate_xy(p, theta):
     """Rotate vector p so that a vector at angle theta (image coords, y down) points +x."""
     c, s = math.cos(theta), math.sin(theta)
@@ -206,7 +247,10 @@ def main():
     if len(sys.argv) != 3:
         die("usage: import_labels.py <key> <saved.json>")
     key, saved = sys.argv[1], Path(sys.argv[2])
-    m = load_map(key)
+    m = load_map(key, check_file=False)
+    from_tiles = not Path(m.get("original") or "").is_file()
+    if not from_tiles:
+        m = load_map(key)
     gaz = load_gazetteer()
     data = json.loads(saved.read_text(encoding="utf-8"))
     cems = {c['slug'] for c in (read_yaml(ROOT / 'site' / '_data' / 'cemeteries_list.yml') or [])}
@@ -233,17 +277,43 @@ def main():
               f"# {saved.name} on {date.today().isoformat()} by pipeline/maps/import_labels.py.\n"
               f"# The saved file is the editor's and wins; marks are in the pixels of the\n"
               f"# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.\n")
-    dump_yaml(map_dir(key) / "labels.yml",
+    lpath = map_dir(key) / "labels.yml"
+    before = {l["id"]: l for l in (read_yaml(lpath) or {}).get("labels") or []} if lpath.is_file() else {}
+
+    # What a session added to labels.yml beside the page's fields (the OCR's
+    # form_standard and form_map_conf on the Russian road map) is not in the
+    # saved file: keep it while the form it belongs to stands.
+    for lb in labels:
+        old = before.get(lb["id"])
+        if old and old.get("form") == lb.get("form"):
+            lb.update({k: v for k, v in old.items() if k not in FIELDS and k not in lb and k != "breaks"})
+
+    def geometry(l):
+        return (l.get("point"), l.get("trace"), l.get("height"), l.get("breaks"))
+
+    # notes a session wrote under the standard header stay with the file
+    last = "sections 3-4.\n"
+    old_header = header_of(lpath) if lpath.is_file() else ""
+    if last in old_header:
+        header += "".join(l for l in old_header.split(last, 1)[1].splitlines(True) if l.startswith("#"))
+
+    dump_yaml(lpath,
               {"map": key, "width": m["width"], "height": m["height"],
                "saved": data.get("saved"), "labels": labels}, header)
 
-    im = load_image(m["original"])
+    im = TileImage(m) if from_tiles else load_image(m["original"])
+    if from_tiles:
+        print("  the original is not here: new and moved marks are cut from the tiles")
     cdir = ROOT / "site" / "assets" / "maps" / "crops" / key
     cdir.mkdir(parents=True, exist_ok=True)
     made = 0
     for lb in labels:
         if lb.get("role") == "boundary":
             continue    # a boundary line is not lettering: no crop
+        out = cdir / f"{lb['id']}.jpg"
+        old = before.get(lb["id"])
+        if from_tiles and old and out.is_file() and geometry(old) == geometry(lb):
+            continue
         if lb["trace"]:
             c = crop_trace(im, lb["trace"], lb["height"], lb.get("breaks"))
         elif lb["point"]:
@@ -251,7 +321,6 @@ def main():
         else:
             continue
         c = shrink(c)
-        out = cdir / f"{lb['id']}.jpg"
         c.write_to_file(str(out), Q=85)
         made += 1
         print(f"  crop {lb['id']}: {c.width} x {c.height}, {out.stat().st_size} bytes")

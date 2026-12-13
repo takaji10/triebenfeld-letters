@@ -12,9 +12,7 @@ location:
   precision: identified
   lat: 52.103889
   lon: 17.825556
-text_en: Hamlet south of and belonging to Grądzeń. *Las* is “forest” in Polish and
-  likely refers to the name of the forest outside Grądzeń. First appeared on Messtischblatt
-  1940.
+text_en: Hamlet south of and belonging to Grądzeń. *Las* is “forest” in Polish and likely refers to the name of the forest outside Grądzeń. First appeared on Messtischblatt 1940.
 names:
 - form: Grądzeń-Las
   year: null
@@ -25,5 +23,14 @@ maps:
 - map: messtischblatt1940
   form: null
   note: First appeared on
+  label: messtischblatt1940-013
+- map: ams1962
+  form: Grądzeń-Las
+  note: null
+  label: ams1962-021
+- map: slupca1957
+  form: Grądzeń-Las
+  note: null
+  label: slupca1957-067
 footnotes: []
 review: []

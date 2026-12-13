@@ -5,35 +5,63 @@ status: extant
 kind: village
 kind_text: Village
 location:
-  text: "on the Warta River, 10 kilometres west of Zagórów, in the gmina of Pyzdry"
+  text: on the Warta River, 10 kilometres west of Zagórów, in the gmina of Pyzdry
   relation: null
   relative_to: null
   belongs_to: null
   precision: described
-text_en: "Village on the Warta River, 10 kilometres west of Zagórów, today in the gmina of Pyzdry, with the settlement of Białobrzeg Ratajski beside it. First mentioned in 1547 for its mill on the Warta (*molendino ... vulgo Biało-Brzeski*); the name means \"white bank\", and the second parts of *Białobrzeg Pietrzykowski* and *Białobrzeg Ratajski* come from the neighbouring villages of Pietrzyków and Rataje.[^1] In 1798 the miller Samuel Lucke of the mill *Białobrzeg bey Wrąbczynek* contracted to buy 1,000 Morgen of the home farm of Szetlewek from the Prince of Hohenlohe-Ingelfingen's agent.[^2] The Słownik geograficzny records Białobrzeg Pietrzykowski as a village and Białobrzeg Ratajski as a settlement on the Warta, gmina Dłusk, parish of Zagórów, powiat słupecki, the first with 6 houses and 112 inhabitants, the second with 1 house and 5 inhabitants.[^3]"
+text_en: Village on the Warta River, 10 kilometres west of Zagórów, today in the gmina of Pyzdry, with the settlement of Białobrzeg Ratajski beside it. First mentioned in 1547 for its mill on the Warta (*molendino ... vulgo Biało-Brzeski*); the name means "white bank", and the second parts of *Białobrzeg Pietrzykowski* and *Białobrzeg Ratajski* come from the neighbouring villages of Pietrzyków and Rataje.[^1] In 1798 the miller Samuel Lucke of the mill *Białobrzeg bey Wrąbczynek* contracted to buy 1,000 Morgen of the home farm of Szetlewek from the Prince of Hohenlohe-Ingelfingen's agent.[^2] The Słownik geograficzny records Białobrzeg Pietrzykowski as a village and Białobrzeg Ratajski as a settlement on the Warta, gmina Dłusk, parish of Zagórów, powiat słupecki, the first with 6 houses and 112 inhabitants, the second with 1 house and 5 inhabitants.[^3]
 names:
-- form: "Białobrzeg"
+- form: Białobrzeg
   year: null
-  note: "heading"
+  note: heading
   footnote: null
-- form: "Biało-Brzeski"
+- form: Biało-Brzeski
   year: 1547
-  note: "the mill"
+  note: the mill
   footnote: 1
-- form: "Białobrzeg"
+- form: Białobrzeg
   year: 1798
   note: null
   footnote: 2
-- form: "Białobrzeg Pietrzykowski"
+- form: Białobrzeg Pietrzykowski
   year: null
   note: null
   footnote: 3
-- form: "Białobrzeg Ratajski"
+- form: Białobrzeg Ratajski
   year: null
   note: null
   footnote: 3
 aliases: []
-maps: []
+maps:
+- map: ams1962
+  form: Białobrzeg
+  note: null
+  label: ams1962-111
+- map: mapadrogi1890
+  form: Бялобржегъ
+  note: null
+  label: mapadrogi1890-078
+- map: messtischblatt1940
+  form: Białobrzeg
+  note: null
+  label: messtischblatt1940-075
+- map: reymann1834
+  form: Bialobrzeg
+  note: null
+  label: reymann1834-110
+- map: richter1843
+  form: Białobrżeg
+  note: null
+  label: richter1843-164
+- map: slupca1957
+  form: Białobrzeg
+  note: null
+  label: slupca1957-015
+- map: trojwiorstowki1880
+  form: Białobrzely
+  note: null
+  label: trojwiorstowki1880-104
 footnotes:
 - n: 1
   text: Nazwy miejscowe Polski, t. 1, p. 192

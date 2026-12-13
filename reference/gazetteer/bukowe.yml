@@ -47,6 +47,22 @@ maps:
   form: Bukowe
   note: null
   label: richter1843-133
+- map: ams1962
+  form: Bukowo
+  note: null
+  label: ams1962-037
+- map: messtischblatt1940
+  form: Bukowo
+  note: null
+  label: messtischblatt1940-123
+- map: slupca1957
+  form: Bukowo
+  note: null
+  label: slupca1957-076
+- map: trojwiorstowki1880
+  form: Bukow
+  note: null
+  label: trojwiorstowki1880-084
 footnotes:
 - n: 6
   text: Chodyła 70

@@ -48,6 +48,22 @@ maps:
   form: Adamierz
   note: null
   label: richter1843-095
+- map: ams1962
+  form: Adamierz
+  note: null
+  label: ams1962-012
+- map: messtischblatt1940
+  form: Adamierz
+  note: null
+  label: messtischblatt1940-067
+- map: slupca1957
+  form: Adamierz
+  note: null
+  label: slupca1957-196
+- map: trojwiorstowki1880
+  form: Adamierz
+  note: null
+  label: trojwiorstowki1880-078
 footnotes:
 - n: 1
   text: Zakrzewski, vol. 3, No. 1739

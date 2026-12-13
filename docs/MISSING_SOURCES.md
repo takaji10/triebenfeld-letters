@@ -282,16 +282,12 @@ The maps the gazetteer cites and the edition does not hold. They are not all wan
 
 | Map | Places citing it | Headings |
 |---|---|---|
-| Królików 1800 | 2 | Cygany, Rosciszewo |
 | Slupetsk 1800 | 1 | Michalinów Trąbczyński |
 | Weydner 1804 | 2 | Koszelewska Łąka, Ostrowiec |
 | Colberg 1827 | 1 | Michalinów Trąbczyński |
 | Chrzanowski 1858 | 6 | Biskupice, Grądzeń, Huta Łukomska, Huta Trąbczyńska, Kopojno, Koszelewska Łąka |
 | Wreschen 1901 | 5 | Kopojno, Myszaków, Podbiel, Stanisławów, Wrąbczynek |
 | Wojskowy Instytut Geograficzny 1933 | 1 | Wincentowo |
-| Messtischblatt 1940 | 11 | Grądzeń-Las, Huta Trąbczyńska, Imielanka, Kirchol, Łazińskie Olędry, Mały Las, Maradz, Michalinów Trąbczyński, Rydlowa Góra, Stanisławów, Wincentowo |
 | Hohensalza 1942 | 3 | Oleśnica, Trąbczyn, Zagórów |
-| Słupca 1957 | 5 | Budy, Kopojno-Parcele, Królestwo, Oleśnica-Folwark, Wrąbczyn Górski |
-| Army Map Service 1962 | 1 | Stawisko |
 
 <!-- END generated -->

@@ -6,18 +6,18 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 2 decision, 6 task, 14 claude, 8 waiting.
+30 open: 3 decision, 5 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
-- [ ] **Rule on the 88 map labels whose type differs from the gazetteer** (`t966-map-label-types-against-gazetteer`, decision). The labelling page now offers the short list of label types you agreed on 2026-12-05
+- [ ] **Rule on the 103 map labels whose type differs from the gazetteer** (`t966-map-label-types-against-gazetteer`, decision). The labelling page now offers the short list of label types you agreed on 2026-12-05
       (town, village, hamlet, Olęder settlement, folwark, mill, tavern, forest, water,
       field or hill, other). Labels saved under the old types are read under the new
       ones (water mill and windmill as mill, hill as field or hill), so nothing you
       saved has changed. Of the labels that name a place, 88 have a type that differs
       from the place's kind in the gazetteer. Most of them are Olęder colonies the
-      gazetteer calls villages (22), and hamlets, settlements and isolated dwellings you
-      labelled as villages (43); the short list has no separate type for settlements or
+      gazetteer calls villages, and hamlets, settlements and isolated dwellings you
+      labelled as villages; the short list has no separate type for settlements or
       isolated dwellings, so whether to add them is part of the question. The report
       also lists eleven gazetteer entries whose kind is missing or looks wrong, among
       them Michalinów Trąbczyński and Wrąbczynkowskie Holendry, which the gazetteer
@@ -28,14 +28,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       serves.
       Options: The gazetteer's kinds are right; change the labels to match / The labels are right; change the gazetteer's kinds to match / Leave both; I will rule pair by pair on the report
       Concerns: [Michalinów Trąbczyński](/places/michalinow-oledry/), [Wrąbczynkowskie Holendry](/places/wrabczynkowskie-holendry/)
-
-- [ ] **Mark Białobrzeg on every map where it appears** (`t965-mark-bialobrzeg-on-maps`, task). You skipped Białobrzeg when you labelled the maps, and asked on 2026-12-05 for it to be
-      marked on all of them, so that its place page shows how each map writes its name.
-      It is the gazetteer's Białobrzeg, a village on the Warta 10 kilometres west of
-      Zagórów in the gmina of Pyzdry (your word, 2026-12-05), and it is already in the
-      labelling page's list of places: open each map from the list of maps, mark it,
-      save, and hand the files over.
-      Concerns: [Białobrzeg](/places/bialobrzeg/)
 
 - [ ] **Record a scale in the register for maps that lack one** (`t077-record-a-scale-in`, claude). On 30 October 2026 you asked that every map entering the project have its scale recorded
       in reference/maps.yml. Łukom 1766 has none, and the register also lacks one for
@@ -58,6 +50,18 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       with the labelling page, so that a reader of the map can see where the burial
       ground lay. The labelling page already offers the ten cemeteries by name in its
       Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
+
+- [ ] **Rule on the new places and doubtful points from your map labels of 12 December** (`t967-labels-2026-12-12-open-points`, decision). Your thirteen label files are on the site. Three names you labelled have no gazetteer
+      entry, so they have no place page: the mill Białobrzeg Młyn (Gilly 1802, Perthées
+      1798, Reymann 1834), Wrąbczynek-Dwór (the Army map of 1962, the Messtischblatt of
+      1940, the Słupca map of 1957) and Kopczyk (Reymann, Richter, Trójwiorstówki).
+      Three marks lie far from where the rest of their map puts them, which may mean the
+      wrong symbol was clicked or the gazetteer position is off: Michalinów on the roads
+      map of about 1890, Tarszewo on the Messtischblatt and Szetlewek on the Słupca map.
+      On the Słupca map and Trójwiorstówki, your MapWarper points alone lay the map over
+      the modern one more closely than with the marks added. Claude can leave the marks
+      out of the alignment on those two maps; they would still be shown.
+      Options: Add the three places, and leave the marks out of the alignment on those two maps / Add the three places, and keep the alignment as it is / Leave the places out for now
 
 ## The reading guide to the court books
 

@@ -41,6 +41,22 @@ maps:
   form: Wymysłów
   note: null
   label: richter1843-078
+- map: ams1962
+  form: Wymysłów
+  note: null
+  label: ams1962-113
+- map: messtischblatt1940
+  form: Wymysłów
+  note: null
+  label: messtischblatt1940-105
+- map: slupca1957
+  form: Wymysłów
+  note: null
+  label: slupca1957-172
+- map: trojwiorstowki1880
+  form: Wymysłów
+  note: null
+  label: trojwiorstowki1880-106
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XIV, p. 98

@@ -67,6 +67,22 @@ maps:
   form: Kopojno
   note: null
   label: richter1843-069
+- map: ams1962
+  form: Kopojno
+  note: null
+  label: ams1962-125
+- map: messtischblatt1940
+  form: Kopojno
+  note: null
+  label: messtischblatt1940-109
+- map: slupca1957
+  form: Kopojno
+  note: null
+  label: slupca1957-160
+- map: trojwiorstowki1880
+  form: Kopojno
+  note: null
+  label: trojwiorstowki1880-118
 footnotes:
 - n: 32
   text: Zakrzewski, vol. 1, No. 222

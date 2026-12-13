@@ -1,5 +1,989 @@
-# No marks yet: the sheet is shown with its abbreviations table; the editor's marks follow.
+# The editor's marks on the map trojwiorstowki1880, from the labelling page, imported from
+# labels_trojwiorstowki1880_20261212-1650.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: trojwiorstowki1880
 width: 9763
 height: 7173
-labels: []
+saved: '2026-12-12T15:50:38.730Z'
+labels:
+- id: trojwiorstowki1880-003
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczin
+  point: [5471, 5316]
+  trace:
+  - [5220, 5361]
+  - [5429, 5363]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-006
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [5169, 5485]
+  trace:
+  - [5066, 5475]
+  - [5171, 5475]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-009
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Emilienheim
+  point: [4945, 5346]
+  trace:
+  - [4866, 5398]
+  - [5129, 5400]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-012
+  role: place
+  place: augustinow
+  new_place: null
+  form: Augustynow
+  point: [4737, 5273]
+  trace:
+  - [4754, 5294]
+  - [5000, 5299]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-016
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbele
+  point: [5686, 5464]
+  trace:
+  - [5705, 5457]
+  - [5874, 5467]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-019
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlew
+  point: [5740, 5513]
+  trace:
+  - [5752, 5532]
+  - [5883, 5528]
+  - [5936, 5523]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-022
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Stanisławow
+  point: [5556, 5718]
+  trace:
+  - [5569, 5731]
+  - [5836, 5735]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-025
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [5702, 5682]
+  trace:
+  - [5520, 5677]
+  - [5691, 5680]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-028
+  role: place
+  place: mariantow
+  new_place: null
+  form: Mariantów
+  point: [5447, 5518]
+  trace:
+  - [5447, 5529]
+  - [5686, 5533]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-031
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowawieś
+  point: [5227, 5279]
+  trace:
+  - [5216, 5269]
+  - [5423, 5274]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-034
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [4994, 5646]
+  trace:
+  - [4922, 5630]
+  - [5079, 5629]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-037
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: MH. Władimirowo
+  point: [4904, 5510]
+  trace:
+  - [4795, 5548]
+  - [5122, 5551]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-040
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Hol. Łazinske
+  point: [4865, 5766]
+  trace:
+  - [4650, 5740]
+  - [4945, 5742]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-043
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Michalinowo
+  point: [5135, 5657]
+  trace:
+  - [5064, 5701]
+  - [5352, 5707]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-046
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: Huta
+  point: [5171, 5801]
+  trace:
+  - [5193, 5793]
+  - [5291, 5799]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-049
+  role: place
+  place: czarna-struga
+  new_place: null
+  form: F. Czarna struga
+  point: [5680, 5930]
+  trace:
+  - [5731, 6057]
+  - [5686, 5735]
+  height: 40
+  shows: water
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-052
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarny Brod
+  point: [5362, 6037]
+  trace:
+  - [5084, 6005]
+  - [5356, 6009]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-055
+  role: place
+  place: null
+  new_place: Kopczyk
+  form: Bn H. Kapczik
+  point: [5164, 6033]
+  trace:
+  - [5013, 6063]
+  - [5266, 6074]
+  height: 40
+  shows: other
+  note: Forester's house
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-058
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studenka
+  point: [4536, 6044]
+  trace:
+  - [4487, 6116]
+  - [4699, 6122]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-061
+  role: place
+  place: stawisko
+  new_place: null
+  form: Stawisko
+  point: [4611, 5635]
+  trace:
+  - [4460, 5669]
+  - [4643, 5672]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-064
+  role: place
+  place: dziadolina
+  new_place: null
+  form: G. Diadolina
+  point: [4571, 5609]
+  trace:
+  - [4321, 5612]
+  - [4557, 5615]
+  height: 40
+  shows: unknown
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-066
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomów
+  point: [4502, 5502]
+  trace:
+  - [4473, 5478]
+  - [4625, 5481]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-068
+  role: place
+  place: lukom
+  new_place: null
+  form: Lukom
+  point: [4446, 5313]
+  trace:
+  - [4348, 5358]
+  - [4504, 5363]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-070
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Guta
+  point: [4310, 5491]
+  trace:
+  - [4207, 5473]
+  - [4311, 5473]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-072
+  role: place
+  place: anielewo
+  new_place: null
+  form: Jngelfęgen
+  point: [4084, 5605]
+  trace:
+  - [3852, 5651]
+  - [4144, 5654]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-074
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoleniec
+  point: [3896, 5396]
+  trace:
+  - [3766, 5432]
+  - [4006, 5444]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-076
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszakow
+  point: [4179, 5121]
+  trace:
+  - [3980, 5172]
+  - [4190, 5175]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-078
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [4133, 4990]
+  trace:
+  - [4092, 4977]
+  - [4291, 4976]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-080
+  role: place
+  place: imielno
+  new_place: null
+  form: Jmelno
+  point: [4558, 5133]
+  trace:
+  - [4591, 5135]
+  - [4734, 5137]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-082
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Malgożata
+  point: [4338, 5182]
+  trace:
+  - [4354, 5210]
+  - [4573, 5213]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-084
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukow
+  point: [4629, 5344]
+  trace:
+  - [4555, 5328]
+  - [4708, 5326]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-086
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [4869, 5233]
+  trace:
+  - [4754, 5223]
+  - [4919, 5217]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-088
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Kosciolkow
+  point: [4651, 4949]
+  trace:
+  - [4388, 4944]
+  - [4617, 4946]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-090
+  role: place
+  place: jeziorko
+  new_place: null
+  form: Jeziorko
+  point: [4786, 4996]
+  trace:
+  - [4604, 4989]
+  - [4780, 4995]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-092
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagorow
+  point: [5017, 4886]
+  trace:
+  - [4902, 4946]
+  - [5121, 4944]
+  height: 40
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-094
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrabczyn
+  point: [4658, 4795]
+  trace:
+  - [4714, 4810]
+  - [4927, 4821]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-098
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Hol. Wrąbczynske
+  point: [4142, 4826]
+  trace:
+  - [4020, 4752]
+  - [4168, 4749]
+  - [4177, 4797]
+  - [4432, 4808]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-100
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynske
+  point: [4405, 4606]
+  trace:
+  - [4270, 4646]
+  - [4577, 4650]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-102
+  role: place
+  place: kolonia-wrabczyn
+  new_place: null
+  form: Chol. Wrąbczyn
+  point: [4519, 4575]
+  trace:
+  - [4459, 4559]
+  - [4766, 4568]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-104
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Białobrzely
+  point: [4124, 4533]
+  trace:
+  - [4072, 4510]
+  - [4310, 4521]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-106
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymysłów
+  point: [5054, 4685]
+  trace:
+  - [5110, 4752]
+  - [5311, 4751]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-108
+  role: place
+  place: olchowo
+  new_place: null
+  form: Kol. Sofienthal
+  point: [5472, 4795]
+  trace:
+  - [5283, 4722]
+  - [5390, 4727]
+  - [5610, 4738]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-110
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Kol. Ludwigslust
+  point: [5459, 4912]
+  trace:
+  - [5247, 4872]
+  - [5599, 4884]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-112
+  role: place
+  place: olesnica
+  new_place: null
+  form: Olesnica
+  point: [5200, 4936]
+  trace:
+  - [5251, 4948]
+  - [5428, 4958]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-114
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokom
+  point: [5467, 5020]
+  trace:
+  - [5388, 5000]
+  - [5564, 5011]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-116
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Kol. Fridrichsfeld
+  point: [5941, 4893]
+  trace:
+  - [5723, 4877]
+  - [6149, 4878]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-118
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [5738, 5043]
+  trace:
+  - [5748, 5058]
+  - [5893, 5065]
+  - [5927, 5059]
+  - [5954, 5057]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-120
+  role: place
+  place: chrusciki
+  new_place: null
+  form: Adelhof
+  point: [5871, 5104]
+  trace:
+  - [5909, 5099]
+  - [6084, 5103]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-122
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swątniki
+  point: [6077, 5278]
+  trace:
+  - [5854, 5253]
+  - [5893, 5254]
+  - [5918, 5245]
+  - [6077, 5248]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-124
+  role: place
+  place: przybyslaw
+  new_place: null
+  form: M.H. Pribysław
+  point: [5337, 5413]
+  trace:
+  - [5154, 5450]
+  - [5496, 5456]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-126
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [5328, 5531]
+  trace:
+  - [5219, 5516]
+  - [5330, 5520]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-128
+  role: place
+  place: czerwonka
+  new_place: null
+  form: Czerwaka
+  point: [5361, 5627]
+  trace:
+  - [5294, 5656]
+  - [5497, 5660]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-130
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Pyzdry
+  point: [3236, 4557]
+  trace:
+  - [3261, 4566]
+  - [3434, 4568]
+  height: 40
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-132
+  role: place
+  place: imielanka
+  new_place: null
+  form: G. Jmelno
+  point: [4439, 5092]
+  trace:
+  - [4332, 5075]
+  - [4518, 5086]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

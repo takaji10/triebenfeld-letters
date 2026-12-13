@@ -41,5 +41,21 @@ maps:
   form: Kosciolkow
   note: null
   label: richter1843-092
+- map: ams1962
+  form: Kościołków
+  note: null
+  label: ams1962-099
+- map: messtischblatt1940
+  form: Kościołków
+  note: null
+  label: messtischblatt1940-081
+- map: slupca1957
+  form: Kościołków
+  note: null
+  label: slupca1957-029
+- map: trojwiorstowki1880
+  form: Kosciolkow
+  note: null
+  label: trojwiorstowki1880-088
 footnotes: []
 review: []

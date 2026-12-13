@@ -47,6 +47,22 @@ maps:
   form: Kol. Sofiethal
   note: null
   label: richter1843-075
+- map: ams1962
+  form: Olchowo
+  note: null
+  label: ams1962-119
+- map: messtischblatt1940
+  form: Olchowo
+  note: null
+  label: messtischblatt1940-103
+- map: slupca1957
+  form: Olchowo
+  note: null
+  label: slupca1957-184
+- map: trojwiorstowki1880
+  form: Kol. Sofienthal
+  note: null
+  label: trojwiorstowki1880-108
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 405

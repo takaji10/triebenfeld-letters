@@ -47,6 +47,18 @@ maps:
   form: Kol. Frydrychsfeld
   note: null
   label: richter1843-081
+- map: messtischblatt1940
+  form: Tarszewo
+  note: null
+  label: messtischblatt1940-107
+- map: slupca1957
+  form: Tarszewo
+  note: null
+  label: slupca1957-190
+- map: trojwiorstowki1880
+  form: Kol. Fridrichsfeld
+  note: null
+  label: trojwiorstowki1880-116
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 653

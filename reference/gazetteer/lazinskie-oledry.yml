@@ -48,10 +48,23 @@ maps:
 - map: messtischblatt1940
   form: Łazińska Kolonja
   note: null
+  label: messtischblatt1940-021
 - map: mapadrogi1890
   form: Лазинскіе Олендры
   note: null
   label: mapadrogi1890-038
+- map: ams1962
+  form: Kolonja Łazińska
+  note: null
+  label: ams1962-065
+- map: slupca1957
+  form: Łazińska Kolonia
+  note: null
+  label: slupca1957-088
+- map: trojwiorstowki1880
+  form: Hol. Łazinske
+  note: null
+  label: trojwiorstowki1880-040
 footnotes: []
 review:
 - 'maps: more than one italic form in the clause of Richter 1843 (Hol. Lazinskie; Michalinów Olędry)'

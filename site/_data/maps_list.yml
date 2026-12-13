@@ -13,7 +13,7 @@
   reference: 'Blaeus grooten atlas, oft werelt-beschryving, in welcke ''t aerdryck, de zee, en hemel,
     wort vertoont en beschreven: eerste deel des aerdkloots-beschryving, inhoudende de afbeeldingen en
     beschryvingen der landen op het aerdryck. 1648-1665'
-  n_places: 2
+  n_places: 3
   thumb: /assets/thumbs/map-blaeu1665.jpg
 - slug: lukom1766
   cited_as: Łukom 1766
@@ -39,7 +39,7 @@
   maker: Theodor Philip von Pfau
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/447/0/-/658
-  n_places: 23
+  n_places: 24
   thumb: /assets/thumbs/map-vonpfau1770.jpg
 - slug: trabczyn1790
   cited_as: Trąbczyn 1790
@@ -54,7 +54,7 @@
   maker: Karol de Perthées
   holder: V. I. Vernadsky National Library of Ukraine, Kyiv
   reference: Sygn. 5975 (V), vol. 5, p. 131 (image 263)
-  n_places: 14
+  n_places: 15
   thumb: /assets/thumbs/map-trabczyn1790.jpg
 - slug: perthees1798
   cited_as: Perthées 1798
@@ -69,7 +69,7 @@
   maker: Karol de Perthées
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/403/0/-/AK 102
-  n_places: 30
+  n_places: 31
   thumb: null
 - slug: zagorowo1799
   cited_as: Zagorowo 1799
@@ -84,6 +84,19 @@
   reference: 1/402/0/-/412-100
   n_places: 2
   thumb: /assets/thumbs/map-zagorowo1799.jpg
+- slug: krolikow1800
+  cited_as: Królików 1800
+  year: 1800
+  kind_en: Estate plan
+  kind_de: Gutsplan
+  title: Mapa terenów obejmująca wsie Królików, Rzegocin, Grab i Łukom (1800-1815)
+  title_en: Map of the lands taking in the villages of Królików, Rzegocin, Grab and Łukom (1800-1815)
+  title_de: null
+  maker: null
+  holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
+  reference: 1/402/0/-/127-12
+  n_places: 2
+  thumb: /assets/thumbs/map-krolikow1800.jpg
 - slug: pambo1803
   cited_as: Pambo 1803
   year: 1801
@@ -108,7 +121,7 @@
   maker: David Gilly
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/6-1
-  n_places: 41
+  n_places: 42
   thumb: /assets/thumbs/map-gilly1802.jpg
 - slug: hollring1804
   cited_as: Hollring 1804
@@ -134,7 +147,7 @@
   maker: Daniel Gottlob Reymann
   holder: Biblioteka Narodowa, Warsaw
   reference: Sygn. ZZK S-5 070 A, sheet 283 (96) Peisern (the file's own name; ca. 1850)
-  n_places: 51
+  n_places: 53
   thumb: /assets/thumbs/map-reymann1834.jpg
 - slug: zagorow1841
   cited_as: Zagórów 1841
@@ -162,7 +175,7 @@
   maker: Karol Richter (the Russian General Staff)
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: Sygn. M.Pol. 47, Kol. I, Sek. II-III
-  n_places: 59
+  n_places: 62
   thumb: /assets/thumbs/map-richter1843.jpg
 - slug: kozlowski1861
   cited_as: Kozłowski 1861
@@ -193,7 +206,7 @@
   holder: null
   reference: 'Râd XVII List D (Mapster 1761425, Archiwum Map WIG); the series: Library of Congress, LCCN
     2017588176, G7010 s126 .R8'
-  n_places: 0
+  n_places: 53
   thumb: /assets/thumbs/map-trojwiorstowki1880.jpg
 - slug: mapadrogi1890
   cited_as: Mapa dróg 1890
@@ -206,7 +219,7 @@
   maker: null
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/491-93
-  n_places: 36
+  n_places: 37
   thumb: /assets/thumbs/map-mapadrogi1890.jpg
 - slug: pelzucki1896
   cited_as: Pełzucki 1896
@@ -237,6 +250,21 @@
   reference: 39/98/0/-/10091
   n_places: 3
   thumb: /assets/thumbs/map-pelzucki1901.jpg
+- slug: messtischblatt1940
+  cited_as: Messtischblatt 1940
+  year: 1940
+  kind_en: Topographic map
+  kind_de: Topographische Karte
+  title: Meßtischblatt 3872 Pyzdry, 3873 Zagorow, 3874 Slawsk, 3972 Robakow, 3973 Bialobloty, 3974 Grodziec
+    (the mosaic)
+  title_en: Topographic map 1:25,000 (Meßtischblatt), sheets 3872 Pyzdry, 3873 Zagorow, 3874 Slawsk, 3972
+    Robakow, 3973 Bialobloty, 3974 Grodziec — the editor's mosaic
+  title_de: null
+  maker: Reichsamt für Landesaufnahme
+  holder: Archiwum Państwowe w Poznaniu (APP)
+  reference: M.top.25-1578 (Zagorow) and the sheets' own signatures
+  n_places: 59
+  thumb: /assets/thumbs/map-messtischblatt1940.jpg
 - slug: bildplan1944
   cited_as: Bildplan 1944
   year: 1944
@@ -250,3 +278,29 @@
   reference: null
   n_places: 2
   thumb: /assets/thumbs/map-bildplan1944.jpg
+- slug: slupca1957
+  cited_as: Słupca 1957
+  year: 1957
+  kind_en: Topographic map
+  kind_de: Topographische Karte
+  title: Mapa powiatu Słupca
+  title_en: Map of the Słupca poviat
+  title_de: null
+  maker: Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych
+  holder: Archiwum Państwowe w Poznaniu (APP)
+  reference: 53/992/0/2/M.p.502_1_4
+  n_places: 65
+  thumb: /assets/thumbs/map-slupca1957.jpg
+- slug: ams1962
+  cited_as: Army Map Service 1962
+  year: 1962
+  kind_en: Military map
+  kind_de: Militärkarte
+  title: Pyzdry, Poland, Series M751, Sheet 2722 II
+  title_en: Pyzdry (the Army Map Service's 1:50,000 series M751, sheet 2722 II)
+  title_de: null
+  maker: Army Map Service, US Army
+  holder: null
+  reference: Series M751, Sheet 2722 II
+  n_places: 58
+  thumb: /assets/thumbs/map-ams1962.jpg

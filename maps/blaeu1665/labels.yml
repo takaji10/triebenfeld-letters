@@ -1,11 +1,11 @@
 # The editor's marks on the map blaeu1665, from the labelling page, imported from
-# labels_blaeu1665_20261127-1650.json on 2026-11-28 by pipeline/maps/import_labels.py.
+# labels_blaeu1665_20261212-1638.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: blaeu1665
 width: 7588
 height: 6573
-saved: '2026-11-27T15:50:39.552Z'
+saved: '2026-12-12T15:38:38.559Z'
 labels:
 - id: blaeu1665-002
   role: place
@@ -34,6 +34,26 @@ labels:
   trace:
   - [5987, 3920]
   - [6141, 3916]
+  height: 40
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: blaeu1665-006
+  role: place
+  place: pyzdry
+  new_place: null
+  form: P. Pisdri/G. Peisern
+  point: [5782, 3936]
+  trace:
+  - [5604, 3915]
+  - [5751, 3915]
+  - [5585, 3948]
+  - [5728, 3949]
   height: 40
   shows: town
   note: null

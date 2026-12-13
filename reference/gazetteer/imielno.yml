@@ -52,6 +52,22 @@ maps:
   form: Jemielna
   note: null
   label: reymann1834-037
+- map: ams1962
+  form: Imielno
+  note: null
+  label: ams1962-041
+- map: messtischblatt1940
+  form: Imielno
+  note: null
+  label: messtischblatt1940-125
+- map: slupca1957
+  form: Imielno
+  note: null
+  label: slupca1957-032
+- map: trojwiorstowki1880
+  form: Jmelno
+  note: null
+  label: trojwiorstowki1880-080
 footnotes:
 - n: 27
   text: Zakrzewski, vol. 1, No. 238

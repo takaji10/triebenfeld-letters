@@ -47,6 +47,14 @@ maps:
   form: Kol. Adolfsberg
   note: null
   label: richter1843-130
+- map: ams1962
+  form: Zalesie
+  note: null
+  label: ams1962-091
+- map: messtischblatt1940
+  form: Zalesie
+  note: null
+  label: messtischblatt1940-093
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 711, sub 1

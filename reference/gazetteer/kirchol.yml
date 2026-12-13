@@ -12,8 +12,7 @@ location:
   precision: identified
   lat: 52.153654
   lon: 17.866208
-text_en: Isolated dwellings south of and belonging to Kościołków. First appeared on
-  Messtischblatt 1940.
+text_en: Isolated dwellings south of and belonging to Kościołków. First appeared on Messtischblatt 1940.
 names:
 - form: Kirchol
   year: null
@@ -24,5 +23,14 @@ maps:
 - map: messtischblatt1940
   form: null
   note: First appeared on
+  label: messtischblatt1940-019
+- map: ams1962
+  form: Kirhol
+  note: null
+  label: ams1962-045
+- map: slupca1957
+  form: Kirhol
+  note: null
+  label: slupca1957-038
 footnotes: []
 review: []

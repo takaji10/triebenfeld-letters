@@ -1,0 +1,49 @@
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). ams1962 has no MapWarper
+# georeference: the map is placed from the editor's marks alone, which
+# georef.py appends here as mk-* rows. `fit:` is written by
+# pipeline/maps/georef.py.
+map: ams1962
+fetched: '2026-12-13'
+width: 13528
+height: 17841
+gcps: []
+fit:
+  transformation: polynomial
+  order: 1
+  n: 32
+  rms_m: 348.17
+  inverse_rms_px: 164.0
+  residuals_m:
+    mk-ams1962-009: 192.3
+    mk-ams1962-015: 499.84
+    mk-ams1962-019: 31.44
+    mk-ams1962-027: 121.39
+    mk-ams1962-033: 670.31
+    mk-ams1962-035: 427.2
+    mk-ams1962-037: 26.03
+    mk-ams1962-039: 122.57
+    mk-ams1962-041: 518.95
+    mk-ams1962-047: 130.72
+    mk-ams1962-049: 295.32
+    mk-ams1962-055: 75.28
+    mk-ams1962-057: 59.71
+    mk-ams1962-059: 93.44
+    mk-ams1962-061: 100.55
+    mk-ams1962-063: 963.85
+    mk-ams1962-077: 58.29
+    mk-ams1962-081: 417.34
+    mk-ams1962-085: 505.65
+    mk-ams1962-087: 152.85
+    mk-ams1962-089: 556.77
+    mk-ams1962-091: 106.59
+    mk-ams1962-093: 260.29
+    mk-ams1962-095: 21.84
+    mk-ams1962-099: 116.73
+    mk-ams1962-101: 149.74
+    mk-ams1962-103: 247.45
+    mk-ams1962-109: 243.58
+    mk-ams1962-113: 279.39
+    mk-ams1962-119: 601.69
+    mk-ams1962-123: 266.45
+    mk-ams1962-125: 290.65

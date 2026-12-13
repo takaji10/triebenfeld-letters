@@ -1,0 +1,1215 @@
+# The editor's marks on the map slupca1957, from the labelling page, imported from
+# labels_slupca1957_20261212-1755.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: slupca1957
+width: 6132
+height: 8286
+saved: '2026-12-12T16:55:33.305Z'
+labels:
+- id: slupca1957-003
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagórów
+  point: [2681, 5088]
+  trace:
+  - [2389, 5126]
+  - [2596, 5123]
+  height: 40
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-006
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [2351, 5050]
+  trace:
+  - [2396, 5057]
+  - [2518, 5055]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-009
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynek
+  point: [2091, 4943]
+  trace:
+  - [1990, 4920]
+  - [2141, 4923]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-012
+  role: place
+  place: null
+  new_place: Wrąbczynek-Dwór
+  form: Wrąbczynek-Dwór
+  point: [2028, 5024]
+  trace:
+  - [1946, 5062]
+  - [2089, 5067]
+  - [1990, 5096]
+  - [2055, 5099]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-015
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Białobrzeg
+  point: [1840, 4942]
+  trace:
+  - [1793, 4922]
+  - [1924, 4922]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-018
+  role: place
+  place: wrabczyn-gorski
+  new_place: null
+  form: Wrąbczyn-Górski
+  point: [2222, 5006]
+  trace:
+  - [2179, 4962]
+  - [2320, 4963]
+  - [2229, 4997]
+  - [2320, 4995]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-021
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Wrąbczynkowskie Holendry
+  point: [1876, 5172]
+  trace:
+  - [1682, 5153]
+  - [1984, 5153]
+  - [1749, 5214]
+  - [1902, 5211]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-024
+  role: place
+  place: rogal
+  new_place: null
+  form: Rogal
+  point: [2241, 5068]
+  trace:
+  - [2208, 5107]
+  - [2272, 5108]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-027
+  role: place
+  place: jeziorko
+  new_place: null
+  form: Jeziorko
+  point: [2522, 5226]
+  trace:
+  - [2470, 5217]
+  - [2554, 5216]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-029
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Kościołków
+  point: [2419, 5207]
+  trace:
+  - [2311, 5234]
+  - [2436, 5234]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-032
+  role: place
+  place: imielno
+  new_place: null
+  form: Imielno
+  point: [2349, 5425]
+  trace:
+  - [2296, 5480]
+  - [2380, 5479]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-035
+  role: place
+  place: imielanka
+  new_place: null
+  form: Imielano
+  point: [2317, 5312]
+  trace:
+  - [2289, 5344]
+  - [2363, 5343]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-038
+  role: place
+  place: kirchol
+  new_place: null
+  form: Kirhol
+  point: [2512, 5289]
+  trace:
+  - [2521, 5301]
+  - [2584, 5301]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-041
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Małgorzatów
+  point: [2112, 5493]
+  trace:
+  - [2005, 5473]
+  - [2142, 5470]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-044
+  role: place
+  place: myszakowek
+  new_place: null
+  form: Myszakówek
+  point: [1802, 5479]
+  trace:
+  - [1744, 5448]
+  - [1901, 5448]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-047
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszaków
+  point: [1915, 5470]
+  trace:
+  - [1875, 5511]
+  - [1992, 5506]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-050
+  role: place
+  place: glinianki
+  new_place: null
+  form: Glinianki
+  point: [1657, 5418]
+  trace:
+  - [1585, 5448]
+  - [1678, 5444]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-053
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoleniec
+  point: [1773, 5682]
+  trace:
+  - [1785, 5696]
+  - [1899, 5696]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-055
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: Koszelewska Łąka
+  point: [1739, 5758]
+  trace:
+  - [1669, 5807]
+  - [1900, 5805]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-058
+  role: place
+  place: anielewo
+  new_place: null
+  form: Anielewo
+  point: [1948, 5933]
+  trace:
+  - [1900, 5978]
+  - [2010, 5977]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-061
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grądzeń
+  point: [2059, 5840]
+  trace:
+  - [2037, 5836]
+  - [2141, 5834]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-064
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Łukomska Huta
+  point: [2015, 5741]
+  trace:
+  - [1941, 5723]
+  - [2130, 5723]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-067
+  role: place
+  place: gradzen-las
+  new_place: null
+  form: Grądzeń-Las
+  point: [2250, 5936]
+  trace:
+  - [2176, 5977]
+  - [2331, 5974]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-070
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomów
+  point: [2326, 5745]
+  trace:
+  - [2279, 5795]
+  - [2367, 5794]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-073
+  role: place
+  place: stawisko
+  new_place: null
+  form: Stawisko
+  point: [2465, 5861]
+  trace:
+  - [2427, 5849]
+  - [2513, 5844]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-076
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukowo
+  point: [2419, 5595]
+  trace:
+  - [2433, 5651]
+  - [2524, 5649]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-079
+  role: place
+  place: lukom
+  new_place: null
+  form: Łukom
+  point: [2227, 5592]
+  trace:
+  - [2254, 5628]
+  - [2360, 5628]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-082
+  role: place
+  place: trabczyn-b
+  new_place: null
+  form: Trąbczyn B
+  point: [2567, 6150]
+  trace:
+  - [2524, 6185]
+  - [2662, 6184]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-088
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Łazińska Kolonia
+  point: [2867, 5987]
+  trace:
+  - [2585, 6044]
+  - [3084, 6041]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-091
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarny Bród
+  point: [3229, 6176]
+  trace:
+  - [3148, 6166]
+  - [3241, 6167]
+  - [3194, 6213]
+  - [3253, 6214]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-094
+  role: place
+  place: maradz
+  new_place: null
+  form: Maradz
+  point: [3373, 6058]
+  trace:
+  - [3361, 6047]
+  - [3445, 6046]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-097
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: Trąbczyńska-Huta
+  point: [2993, 5934]
+  trace:
+  - [2956, 5898]
+  - [3093, 5897]
+  - [3005, 5933]
+  - [3063, 5932]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-100
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Kol.-Michalinów
+  point: [3060, 5756]
+  trace:
+  - [3028, 5745]
+  - [3083, 5744]
+  - [2979, 5789]
+  - [3124, 5789]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-103
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Stanisławów
+  point: [3273, 5826]
+  trace:
+  - [3202, 5807]
+  - [3298, 5802]
+  - [3283, 5858]
+  - [3345, 5858]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-106
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [3350, 5788]
+  trace:
+  - [3367, 5814]
+  - [3489, 5812]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-109
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [3084, 5647]
+  trace:
+  - [3065, 5631]
+  - [3119, 5631]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-112
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [2811, 5819]
+  trace:
+  - [2729, 5792]
+  - [2856, 5791]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-115
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [2942, 5646]
+  trace:
+  - [2895, 5703]
+  - [2966, 5705]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-118
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlew
+  point: [3487, 5564]
+  trace:
+  - [3395, 5610]
+  - [3491, 5607]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-121
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: Włodzimirów
+  point: [2626, 5712]
+  trace:
+  - [2564, 5764]
+  - [2716, 5765]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-124
+  role: place
+  place: porabki
+  new_place: null
+  form: Porąbki
+  point: [3192, 5628]
+  trace:
+  - [3132, 5615]
+  - [3210, 5616]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-127
+  role: place
+  place: mariantow
+  new_place: null
+  form: Mariantów
+  point: [3253, 5579]
+  trace:
+  - [3231, 5561]
+  - [3343, 5554]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-130
+  role: place
+  place: wincentowo
+  new_place: null
+  form: Wincentowo
+  point: [2959, 5577]
+  trace:
+  - [2850, 5606]
+  - [2980, 5604]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-133
+  role: place
+  place: przybyslaw
+  new_place: null
+  form: Przybysław
+  point: [3045, 5559]
+  trace:
+  - [2965, 5551]
+  - [3075, 5549]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-136
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowa Wieś
+  point: [2964, 5415]
+  trace:
+  - [2892, 5476]
+  - [3039, 5476]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-139
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Michalinów
+  point: [2708, 5550]
+  trace:
+  - [2629, 5596]
+  - [2754, 5595]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-142
+  role: place
+  place: trabczyn-d
+  new_place: null
+  form: Trąbczyn D
+  point: [2823, 5741]
+  trace:
+  - [2785, 5736]
+  - [2912, 5735]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-145
+  role: place
+  place: augustinow
+  new_place: null
+  form: Augustynów
+  point: [2512, 5490]
+  trace:
+  - [2497, 5458]
+  - [2574, 5458]
+  - [2538, 5519]
+  - [2629, 5516]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-148
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [2635, 5433]
+  trace:
+  - [2653, 5470]
+  - [2760, 5470]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-151
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczyn
+  point: [3183, 5430]
+  trace:
+  - [3139, 5362]
+  - [3277, 5359]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-154
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiel
+  point: [3448, 5518]
+  trace:
+  - [3410, 5496]
+  - [3488, 5496]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-157
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Świątniki
+  point: [3732, 5303]
+  trace:
+  - [3614, 5270]
+  - [3715, 5269]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-160
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [3409, 5116]
+  trace:
+  - [3257, 5183]
+  - [3378, 5181]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-163
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokum
+  point: [3159, 5136]
+  trace:
+  - [3098, 5207]
+  - [3193, 5205]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-166
+  role: place
+  place: czarna-struga
+  new_place: null
+  form: Czarna Struga
+  point: [3262, 5085]
+  trace:
+  - [3198, 5097]
+  - [3312, 5106]
+  height: 20
+  shows: water
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-169
+  role: place
+  place: olesnica
+  new_place: null
+  form: Oleśnica
+  point: [2927, 5127]
+  trace:
+  - [2839, 5185]
+  - [2947, 5184]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-172
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymysłów
+  point: [2739, 4932]
+  trace:
+  - [2714, 4968]
+  - [2824, 4968]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-175
+  role: place
+  place: rydlowa-gora
+  new_place: null
+  form: Rydlowa Góra
+  point: [2773, 4808]
+  trace:
+  - [2728, 4799]
+  - [2815, 4805]
+  - [2780, 4825]
+  - [2822, 4825]
+  height: 20
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-178
+  role: place
+  place: lipowa-gorka
+  new_place: null
+  form: Lipowa Górka
+  point: [2579, 4819]
+  trace:
+  - [2515, 4812]
+  - [2632, 4812]
+  height: 20
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-181
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Mł. Las
+  point: [3163, 5012]
+  trace:
+  - [3127, 5035]
+  - [3211, 5036]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-184
+  role: place
+  place: olchowo
+  new_place: null
+  form: Olchowo
+  point: [3165, 4948]
+  trace:
+  - [3035, 4939]
+  - [3260, 4938]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-187
+  role: place
+  place: chrusciki
+  new_place: null
+  form: Chruściki
+  point: [3517, 5154]
+  trace:
+  - [3554, 5153]
+  - [3649, 5152]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-190
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Tarszewo
+  point: [3546, 4937]
+  trace:
+  - [3530, 4914]
+  - [3646, 4916]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-193
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Pyzdry
+  point: [990, 5110]
+  trace:
+  - [854, 4975]
+  - [998, 4975]
+  height: 40
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-196
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [1826, 5303]
+  trace:
+  - [1711, 5273]
+  - [1826, 5272]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-198
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studzienka
+  point: [2445, 6305]
+  trace:
+  - [2321, 6298]
+  - [2449, 6296]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

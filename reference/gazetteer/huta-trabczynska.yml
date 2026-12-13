@@ -67,6 +67,7 @@ maps:
 - map: messtischblatt1940
   form: Trąbczynska-Huta
   note: null
+  label: messtischblatt1940-015
 - map: kozlowski1861
   form: Huta
   note: null
@@ -75,6 +76,18 @@ maps:
   form: Stara Huta Olędry
   note: null
   label: reymann1834-075
+- map: ams1962
+  form: Trąbczyńska Huta
+  note: null
+  label: ams1962-067
+- map: slupca1957
+  form: Trąbczyńska-Huta
+  note: null
+  label: slupca1957-097
+- map: trojwiorstowki1880
+  form: Huta
+  note: null
+  label: trojwiorstowki1880-046
 footnotes:
 - n: 24
   text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 101/Image 422'

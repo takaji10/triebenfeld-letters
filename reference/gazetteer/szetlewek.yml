@@ -57,6 +57,22 @@ maps:
   form: Szetlewek
   note: null
   label: richter1843-152
+- map: ams1962
+  form: Szetlewek
+  note: null
+  label: ams1962-081
+- map: messtischblatt1940
+  form: Szetlewek
+  note: null
+  label: messtischblatt1940-033
+- map: slupca1957
+  form: Szetlewek
+  note: null
+  label: slupca1957-106
+- map: trojwiorstowki1880
+  form: Szetlewek
+  note: null
+  label: trojwiorstowki1880-025
 footnotes:
 - n: 76
   text: “Relationes [protocollon],” 1786, 163v

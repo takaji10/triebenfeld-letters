@@ -1,11 +1,11 @@
 # The editor's marks on the map trabczyn1790, from the labelling page, imported from
-# labels_trabczyn1790_20261127-2146.json on 2026-11-28 by pipeline/maps/import_labels.py.
+# labels_trabczyn1790_20261212-1645.json on 2026-12-13 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: trabczyn1790
 width: 4590
 height: 5319
-saved: '2026-11-27T20:46:21.751Z'
+saved: '2026-12-12T15:45:00.725Z'
 labels:
 - id: trabczyn1790-002
   role: place
@@ -56,7 +56,7 @@ labels:
   - [2482, 2245]
   - [2518, 2246]
   height: 80
-  shows: water-mill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -112,7 +112,7 @@ labels:
   - [2389, 2348]
   - [2478, 2322]
   height: 40
-  shows: water-mill
+  shows: mill
   note: null
   refs: null
   letter: null
@@ -257,6 +257,24 @@ labels:
   - [2633, 2304]
   height: 40
   shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1790-030
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Pyzdry
+  point: [1052, 2170]
+  trace:
+  - [963, 2323]
+  - [1109, 2285]
+  height: 80
+  shows: town
   note: null
   refs: null
   letter: null

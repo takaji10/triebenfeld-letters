@@ -44,6 +44,22 @@ maps:
   form: Smoleniec
   note: null
   label: richter1843-101
+- map: ams1962
+  form: Smoleniec
+  note: null
+  label: ams1962-031
+- map: messtischblatt1940
+  form: Smoleniec
+  note: null
+  label: messtischblatt1940-059
+- map: slupca1957
+  form: Smoleniec
+  note: null
+  label: slupca1957-053
+- map: trojwiorstowki1880
+  form: Smoleniec
+  note: null
+  label: trojwiorstowki1880-074
 footnotes:
 - n: 67
   text: Szwiec 11

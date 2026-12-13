@@ -12,20 +12,18 @@ location:
   precision: identified
   lat: 52.088254
   lon: 17.875948
-text_en: Hamlet southwest of Łazińsk Pierwszy. Appeared in Zagórów Evangelical-Augsburg
-  Lutheran parish metrical records around 1920.[^90] Likely created after the parcelling
-  of Trąbczyn estate property in the late 19th century. Breyer noted that Trąbczyn
-  D was forest land that was initially part of the Trąbczyn estate, which was bought
-  by a Jewish person and then sold to Germans 5-6 years before World War I. Breyer
-  cited the *Bocheński, Kinast, Winterfeld, Retzlaff, Schwarz, Lipelt*, and *Schmechel*
-  families living here around 1936.[^91]
+text_en: Hamlet southwest of Łazińsk Pierwszy. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^90] Likely created after the parcelling of Trąbczyn estate property in the late 19th century. Breyer noted that Trąbczyn D was forest land that was initially part of the Trąbczyn estate, which was bought by a Jewish person and then sold to Germans 5-6 years before World War I. Breyer cited the *Bocheński, Kinast, Winterfeld, Retzlaff, Schwarz, Lipelt*, and *Schmechel* families living here around 1936.[^91]
 names:
 - form: Trąbczyn D
   year: null
   note: heading
   footnote: null
 aliases: []
-maps: []
+maps:
+- map: slupca1957
+  form: Trąbczyn D
+  note: null
+  label: slupca1957-142
 footnotes:
 - n: 90
   text: Ibid 1920/#13 Page 135/Image 311

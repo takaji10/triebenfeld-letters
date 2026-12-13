@@ -52,6 +52,22 @@ maps:
   form: Czarny Brod
   note: null
   label: bildplan1944-002
+- map: ams1962
+  form: Czarny Bród
+  note: null
+  label: ams1962-071
+- map: messtischblatt1940
+  form: Czarny Bród
+  note: null
+  label: messtischblatt1940-115
+- map: slupca1957
+  form: Czarny Bród
+  note: null
+  label: slupca1957-091
+- map: trojwiorstowki1880
+  form: Czarny Brod
+  note: null
+  label: trojwiorstowki1880-052
 footnotes:
 - n: 10
   text: '*Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796,"* 127 (Image 255)'

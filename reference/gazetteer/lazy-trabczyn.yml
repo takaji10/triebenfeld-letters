@@ -50,6 +50,22 @@ maps:
   form: Łazy
   note: null
   label: richter1843-139
+- map: ams1962
+  form: Łazy
+  note: null
+  label: ams1962-061
+- map: messtischblatt1940
+  form: Łazy
+  note: null
+  label: messtischblatt1940-011
+- map: slupca1957
+  form: Łazy
+  note: null
+  label: slupca1957-109
+- map: trojwiorstowki1880
+  form: Łazy
+  note: null
+  label: trojwiorstowki1880-126
 footnotes:
 - n: 36
   text: Breyer, "Deutsche Gaue in Mittelpolen," 39

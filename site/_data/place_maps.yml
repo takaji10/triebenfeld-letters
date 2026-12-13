@@ -31,6 +31,42 @@ adamierz:
     label: richter1843-095
     crop: /assets/maps/crops/richter1843/richter1843-095.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Adamierz
+    note: null
+    label: trojwiorstowki1880-078
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-078.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Adamierz
+    note: null
+    label: messtischblatt1940-067
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-067.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Adamierz
+    note: null
+    label: slupca1957-196
+    crop: /assets/maps/crops/slupca1957/slupca1957-196.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Adamierz
+    note: null
+    label: ams1962-012
+    crop: /assets/maps/crops/ams1962/ams1962-012.jpg
+    refs: []
   maps_on_site:
   - map: gilly1802
     cited_as: Gilly 1802
@@ -41,6 +77,18 @@ adamierz:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-095
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-078
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-067
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-196
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-012
 anielewo:
   appearances:
   - map: reymann1834
@@ -61,6 +109,15 @@ anielewo:
     label: richter1843-104
     crop: /assets/maps/crops/richter1843/richter1843-104.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Jngelfęgen
+    note: null
+    label: trojwiorstowki1880-072
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-072.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -70,6 +127,33 @@ anielewo:
     label: mapadrogi1890-030
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-030.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Anielewo
+    note: null
+    label: messtischblatt1940-051
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-051.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Anielewo
+    note: null
+    label: slupca1957-058
+    crop: /assets/maps/crops/slupca1957/slupca1957-058.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Anielewo
+    note: null
+    label: ams1962-027
+    crop: /assets/maps/crops/ams1962/ams1962-027.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -77,9 +161,21 @@ anielewo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-104
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-072
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-030
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-051
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-058
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-027
 augustinow:
   appearances:
   - map: reymann1834
@@ -100,6 +196,15 @@ augustinow:
     label: richter1843-121
     crop: /assets/maps/crops/richter1843/richter1843-121.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Augustynow
+    note: null
+    label: trojwiorstowki1880-012
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-012.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -109,6 +214,33 @@ augustinow:
     label: mapadrogi1890-016
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-016.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Augustynów
+    note: null
+    label: messtischblatt1940-089
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-089.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Augustynów
+    note: null
+    label: slupca1957-145
+    crop: /assets/maps/crops/slupca1957/slupca1957-145.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Augustynów
+    note: null
+    label: ams1962-039
+    crop: /assets/maps/crops/ams1962/ams1962-039.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -116,9 +248,21 @@ augustinow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-121
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-012
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-016
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-089
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-145
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-039
 bezslug:
   appearances:
   - map: gilly1802
@@ -146,6 +290,93 @@ bezslug:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-003
+bialobrzeg:
+  appearances:
+  - map: reymann1834
+    cited_as: Reymann 1834
+    year: 1834
+    in_project: true
+    form: Bialobrzeg
+    note: null
+    label: reymann1834-110
+    crop: /assets/maps/crops/reymann1834/reymann1834-110.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Białobrżeg
+    note: null
+    label: richter1843-164
+    crop: /assets/maps/crops/richter1843/richter1843-164.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Białobrzely
+    note: null
+    label: trojwiorstowki1880-104
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-104.jpg
+    refs: []
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    year: 1890
+    in_project: true
+    form: Бялобржегъ
+    note: null
+    label: mapadrogi1890-078
+    crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-078.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Białobrzeg
+    note: null
+    label: messtischblatt1940-075
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-075.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Białobrzeg
+    note: null
+    label: slupca1957-015
+    crop: /assets/maps/crops/slupca1957/slupca1957-015.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Białobrzeg
+    note: null
+    label: ams1962-111
+    crop: /assets/maps/crops/ams1962/ams1962-111.jpg
+    refs: []
+  maps_on_site:
+  - map: reymann1834
+    cited_as: Reymann 1834
+    label: reymann1834-110
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-164
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-104
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    label: mapadrogi1890-078
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-075
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-015
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-111
 bieganszczyzna:
   appearances:
   - map: richter1843
@@ -259,7 +490,7 @@ budy:
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
-    in_project: false
+    in_project: true
     form: null
     note: as part of Huta Łukomska
     label: null
@@ -281,6 +512,9 @@ budy:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-028
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: null
 bukowe:
   appearances:
   - map: gilly1802
@@ -310,6 +544,15 @@ bukowe:
     label: richter1843-133
     crop: /assets/maps/crops/richter1843/richter1843-133.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Bukow
+    note: null
+    label: trojwiorstowki1880-084
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-084.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -318,6 +561,33 @@ bukowe:
     note: null
     label: mapadrogi1890-018
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-018.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Bukowo
+    note: null
+    label: messtischblatt1940-123
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-123.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Bukowo
+    note: null
+    label: slupca1957-076
+    crop: /assets/maps/crops/slupca1957/slupca1957-076.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Bukowo
+    note: null
+    label: ams1962-037
+    crop: /assets/maps/crops/ams1962/ams1962-037.jpg
     refs: []
   maps_on_site:
   - map: gilly1802
@@ -329,9 +599,21 @@ bukowe:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-133
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-084
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-018
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-123
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-076
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-037
 chrusciki:
   appearances:
   - map: reymann1834
@@ -352,6 +634,33 @@ chrusciki:
     label: richter1843-087
     crop: /assets/maps/crops/richter1843/richter1843-087.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Adelhof
+    note: null
+    label: trojwiorstowki1880-120
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-120.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Chruściki
+    note: null
+    label: messtischblatt1940-111
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-111.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Chruściki
+    note: null
+    label: slupca1957-187
+    crop: /assets/maps/crops/slupca1957/slupca1957-187.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -359,18 +668,30 @@ chrusciki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-087
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-120
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-111
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-187
 cygany:
   appearances:
   - map: krolikow1800
     cited_as: Królików 1800
     year: 1800
-    in_project: false
+    in_project: true
     form: null
     note: Only one map noted this feature
-    label: null
-    crop: null
+    label: krolikow1800-003
+    crop: /assets/maps/crops/krolikow1800/krolikow1800-003.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: krolikow1800
+    cited_as: Królików 1800
+    label: krolikow1800-003
 czarna-struga:
   appearances:
   - map: gilly1802
@@ -383,10 +704,70 @@ czarna-struga:
     label: gilly1802-009
     crop: /assets/maps/crops/gilly1802/gilly1802-009.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Czarna Struga
+    note: null
+    label: richter1843-170
+    crop: /assets/maps/crops/richter1843/richter1843-170.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: F. Czarna struga
+    note: null
+    label: trojwiorstowki1880-049
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-049.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Czarna Struga
+    note: null
+    label: messtischblatt1940-035
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-035.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Czarna Struga
+    note: null
+    label: slupca1957-166
+    crop: /assets/maps/crops/slupca1957/slupca1957-166.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Czarna Struga
+    note: null
+    label: ams1962-121
+    crop: /assets/maps/crops/ams1962/ams1962-121.jpg
+    refs: []
   maps_on_site:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-009
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-170
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-049
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-035
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-166
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-121
 czarnybrod:
   appearances:
   - map: perthees1798
@@ -425,6 +806,24 @@ czarnybrod:
     label: richter1843-012
     crop: /assets/maps/crops/richter1843/richter1843-012.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Czarny Brod
+    note: null
+    label: trojwiorstowki1880-052
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-052.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Czarny Bród
+    note: null
+    label: messtischblatt1940-115
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-115.jpg
+    refs: []
   - map: bildplan1944
     cited_as: Bildplan 1944
     year: 1944
@@ -433,6 +832,24 @@ czarnybrod:
     note: null
     label: bildplan1944-002
     crop: /assets/maps/crops/bildplan1944/bildplan1944-002.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Czarny Bród
+    note: null
+    label: slupca1957-091
+    crop: /assets/maps/crops/slupca1957/slupca1957-091.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Czarny Bród
+    note: null
+    label: ams1962-071
+    crop: /assets/maps/crops/ams1962/ams1962-071.jpg
     refs: []
   maps_on_site:
   - map: perthees1798
@@ -447,9 +864,21 @@ czarnybrod:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-012
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-052
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-115
   - map: bildplan1944
     cited_as: Bildplan 1944
     label: bildplan1944-002
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-091
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-071
 czerwonka:
   appearances:
   - map: kozlowski1861
@@ -461,10 +890,22 @@ czerwonka:
     label: kozlowski1861-003
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-003.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Czerwaka
+    note: null
+    label: trojwiorstowki1880-128
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-128.jpg
+    refs: []
   maps_on_site:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-003
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-128
 dluga-gorka:
   appearances:
   - map: gilly1802
@@ -503,6 +944,24 @@ dluga-gorka:
     label: richter1843-008
     crop: /assets/maps/crops/richter1843/richter1843-008.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Długa Górka
+    note: null
+    label: messtischblatt1940-079
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-079.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Długa Górka
+    note: null
+    label: ams1962-101
+    crop: /assets/maps/crops/ams1962/ams1962-101.jpg
+    refs: []
   maps_on_site:
   - map: gilly1802
     cited_as: Gilly 1802
@@ -516,6 +975,12 @@ dluga-gorka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-008
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-079
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-101
 drzewce:
   appearances:
   - map: vonpfau1770
@@ -563,6 +1028,15 @@ drzewce:
     label: richter1843-124
     crop: /assets/maps/crops/richter1843/richter1843-124.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Drzewce
+    note: null
+    label: trojwiorstowki1880-086
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-086.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -571,6 +1045,33 @@ drzewce:
     note: null
     label: mapadrogi1890-014
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-014.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Drzewce
+    note: null
+    label: messtischblatt1940-087
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-087.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Drzewce
+    note: null
+    label: slupca1957-148
+    crop: /assets/maps/crops/slupca1957/slupca1957-148.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Drzewce
+    note: null
+    label: ams1962-047
+    crop: /assets/maps/crops/ams1962/ams1962-047.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -588,9 +1089,21 @@ drzewce:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-124
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-086
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-014
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-087
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-148
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-047
 drzezgi:
   appearances:
   - map: trabczyn1790
@@ -645,8 +1158,8 @@ dziadolina:
     form: osada
     note: Listed as a settlement (Pl. ) in the Geographical Dictionary of the Kingdom of Poland in 1881
       and shown on
-    label: null
-    crop: null
+    label: trojwiorstowki1880-064
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-064.jpg
     refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
@@ -666,7 +1179,7 @@ dziadolina:
     label: kozlowski1861-005
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
-    label: null
+    label: trojwiorstowki1880-064
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-004
@@ -696,10 +1209,46 @@ glinianki:
     label: pelzucki1896-002
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-002.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Glinianki
+    note: null
+    label: messtischblatt1940-065
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-065.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Glinianki
+    note: null
+    label: slupca1957-050
+    crop: /assets/maps/crops/slupca1957/slupca1957-050.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Glinianki
+    note: null
+    label: ams1962-006
+    crop: /assets/maps/crops/ams1962/ams1962-006.jpg
+    refs: []
   maps_on_site:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-002
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-065
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-050
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-006
 grabina:
   appearances:
   - map: richter1843
@@ -720,6 +1269,15 @@ grabina:
     label: kozlowski1861-067
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-067.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Grabina
+    note: null
+    label: trojwiorstowki1880-034
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-034.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -738,6 +1296,24 @@ grabina:
     label: pelzucki1896-014
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-014.jpg
     refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Grabina
+    note: null
+    label: slupca1957-112
+    crop: /assets/maps/crops/slupca1957/slupca1957-112.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Grabina
+    note: null
+    label: ams1962-057
+    crop: /assets/maps/crops/ams1962/ams1962-057.jpg
+    refs: []
   maps_on_site:
   - map: richter1843
     cited_as: Richter 1843
@@ -745,24 +1321,60 @@ grabina:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-067
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-034
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-032
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-014
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-112
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-057
 gradzen-las:
   appearances:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: null
     note: First appeared on
-    label: null
-    crop: null
+    label: messtischblatt1940-013
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-013.jpg
     refs: []
-  maps_on_site: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Grądzeń-Las
+    note: null
+    label: slupca1957-067
+    crop: /assets/maps/crops/slupca1957/slupca1957-067.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Grądzeń-Las
+    note: null
+    label: ams1962-021
+    crop: /assets/maps/crops/ams1962/ams1962-021.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-013
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-067
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-021
 gradzyn:
   appearances:
   - map: lukom1766
@@ -828,6 +1440,33 @@ gradzyn:
     label: null
     crop: null
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Grądzeń
+    note: null
+    label: messtischblatt1940-055
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-055.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Grądzeń
+    note: null
+    label: slupca1957-061
+    crop: /assets/maps/crops/slupca1957/slupca1957-061.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Grądzeń
+    note: null
+    label: ams1962-023
+    crop: /assets/maps/crops/ams1962/ams1962-023.jpg
+    refs: []
   maps_on_site:
   - map: lukom1766
     cited_as: Łukom 1766
@@ -847,6 +1486,15 @@ gradzyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-016
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-055
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-061
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-023
 huta-lukomska:
   appearances:
   - map: lukom1766
@@ -885,6 +1533,42 @@ huta-lukomska:
     label: null
     crop: null
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Guta
+    note: null
+    label: trojwiorstowki1880-070
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-070.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Lukomska Huta
+    note: null
+    label: messtischblatt1940-053
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-053.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Łukomska Huta
+    note: null
+    label: slupca1957-064
+    crop: /assets/maps/crops/slupca1957/slupca1957-064.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Łukomska Huta
+    note: null
+    label: ams1962-025
+    crop: /assets/maps/crops/ams1962/ams1962-025.jpg
+    refs: []
   maps_on_site:
   - map: lukom1766
     cited_as: Łukom 1766
@@ -895,6 +1579,18 @@ huta-lukomska:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-018
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-070
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-053
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-064
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-025
 huta-trabczynska:
   appearances:
   - map: reymann1834
@@ -933,14 +1629,41 @@ huta-trabczynska:
     label: kozlowski1861-053
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-053.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Huta
+    note: null
+    label: trojwiorstowki1880-046
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-046.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: Trąbczynska-Huta
     note: null
-    label: null
-    crop: null
+    label: messtischblatt1940-015
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-015.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Trąbczyńska-Huta
+    note: null
+    label: slupca1957-097
+    crop: /assets/maps/crops/slupca1957/slupca1957-097.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Trąbczyńska Huta
+    note: null
+    label: ams1962-067
+    crop: /assets/maps/crops/ams1962/ams1962-067.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -952,6 +1675,18 @@ huta-trabczynska:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-053
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-046
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-015
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-097
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-067
 imielanka:
   appearances:
   - map: reymann1834
@@ -972,14 +1707,41 @@ imielanka:
     label: richter1843-022
     crop: /assets/maps/crops/richter1843/richter1843-022.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: G. Jmelno
+    note: null
+    label: trojwiorstowki1880-132
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-132.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: Kol. Imielno
     note: Possibly
-    label: null
-    crop: null
+    label: messtischblatt1940-017
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-017.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Imielano
+    note: null
+    label: slupca1957-035
+    crop: /assets/maps/crops/slupca1957/slupca1957-035.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kolonja Imielno
+    note: null
+    label: ams1962-043
+    crop: /assets/maps/crops/ams1962/ams1962-043.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -988,6 +1750,18 @@ imielanka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-022
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-132
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-017
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-035
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-043
 imielno:
   appearances:
   - map: lukom1766
@@ -1026,6 +1800,42 @@ imielno:
     label: richter1843-024
     crop: /assets/maps/crops/richter1843/richter1843-024.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Jmelno
+    note: null
+    label: trojwiorstowki1880-080
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-080.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Imielno
+    note: null
+    label: messtischblatt1940-125
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-125.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Imielno
+    note: null
+    label: slupca1957-032
+    crop: /assets/maps/crops/slupca1957/slupca1957-032.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Imielno
+    note: null
+    label: ams1962-041
+    crop: /assets/maps/crops/ams1962/ams1962-041.jpg
+    refs: []
   maps_on_site:
   - map: lukom1766
     cited_as: Łukom 1766
@@ -1039,6 +1849,18 @@ imielno:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-024
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-080
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-125
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-032
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-041
 jeziorko:
   appearances:
   - map: richter1843
@@ -1050,22 +1872,85 @@ jeziorko:
     label: richter1843-026
     crop: /assets/maps/crops/richter1843/richter1843-026.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Jeziorko
+    note: null
+    label: trojwiorstowki1880-090
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-090.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Jeziorko
+    note: null
+    label: slupca1957-027
+    crop: /assets/maps/crops/slupca1957/slupca1957-027.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Jeziorko
+    note: null
+    label: ams1962-097
+    crop: /assets/maps/crops/ams1962/ams1962-097.jpg
+    refs: []
   maps_on_site:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-026
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-090
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-027
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-097
 kirchol:
   appearances:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: null
     note: First appeared on
-    label: null
-    crop: null
+    label: messtischblatt1940-019
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-019.jpg
     refs: []
-  maps_on_site: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Kirhol
+    note: null
+    label: slupca1957-038
+    crop: /assets/maps/crops/slupca1957/slupca1957-038.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kirhol
+    note: null
+    label: ams1962-045
+    crop: /assets/maps/crops/ams1962/ams1962-045.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-019
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-038
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-045
 koczogowa:
   appearances:
   - map: vonpfau1770
@@ -1104,6 +1989,15 @@ kolonia-wrabczyn:
     label: richter1843-090
     crop: /assets/maps/crops/richter1843/richter1843-090.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Chol. Wrąbczyn
+    note: null
+    label: trojwiorstowki1880-102
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-102.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1117,6 +2011,9 @@ kolonia-wrabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-090
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-102
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-008
@@ -1176,6 +2073,15 @@ kopojno:
     label: null
     crop: null
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Kopojno
+    note: null
+    label: trojwiorstowki1880-118
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-118.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1194,6 +2100,33 @@ kopojno:
     label: null
     crop: null
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Kopojno
+    note: null
+    label: messtischblatt1940-109
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-109.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Kopojno
+    note: null
+    label: slupca1957-160
+    crop: /assets/maps/crops/slupca1957/slupca1957-160.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kopojno
+    note: null
+    label: ams1962-125
+    crop: /assets/maps/crops/ams1962/ams1962-125.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -1210,21 +2143,36 @@ kopojno:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-069
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-118
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-062
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-109
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-160
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-125
 kopojno-parcele:
   appearances:
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
-    in_project: false
+    in_project: true
     form: null
     note: Likely appeared in the later half of the 20th century (not present on
     label: null
     crop: null
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: null
 kosciolkow:
   appearances:
   - map: gilly1802
@@ -1263,6 +2211,15 @@ kosciolkow:
     label: richter1843-092
     crop: /assets/maps/crops/richter1843/richter1843-092.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Kosciolkow
+    note: null
+    label: trojwiorstowki1880-088
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-088.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1271,6 +2228,33 @@ kosciolkow:
     note: null
     label: mapadrogi1890-012
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-012.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Kościołków
+    note: null
+    label: messtischblatt1940-081
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-081.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Kościołków
+    note: null
+    label: slupca1957-029
+    crop: /assets/maps/crops/slupca1957/slupca1957-029.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kościołków
+    note: null
+    label: ams1962-099
+    crop: /assets/maps/crops/ams1962/ams1962-099.jpg
     refs: []
   maps_on_site:
   - map: gilly1802
@@ -1285,9 +2269,21 @@ kosciolkow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-092
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-088
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-012
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-081
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-029
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-099
 koszelewska-laka:
   appearances:
   - map: gilly1802
@@ -1326,6 +2322,33 @@ koszelewska-laka:
     label: null
     crop: null
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Koszelewska Łąka
+    note: null
+    label: messtischblatt1940-057
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-057.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Koszelewska Łąka
+    note: null
+    label: slupca1957-055
+    crop: /assets/maps/crops/slupca1957/slupca1957-055.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Koszelewska Łąka
+    note: null
+    label: ams1962-029
+    crop: /assets/maps/crops/ams1962/ams1962-029.jpg
+    refs: []
   maps_on_site:
   - map: gilly1802
     cited_as: Gilly 1802
@@ -1333,18 +2356,30 @@ koszelewska-laka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-028
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-057
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-055
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-029
 krolestwo:
   appearances:
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
-    in_project: false
+    in_project: true
     form: null
     note: Likely appeared in the later half of the 20th century (not present on
     label: null
     crop: null
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: null
 kuzoi:
   appearances:
   - map: vonpfau1770
@@ -1404,6 +2439,15 @@ lazinskie-oledry:
     label: kozlowski1861-011
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-011.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Hol. Łazinske
+    note: null
+    label: trojwiorstowki1880-040
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-040.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1416,11 +2460,29 @@ lazinskie-oledry:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: Łazińska Kolonja
     note: null
-    label: null
-    crop: null
+    label: messtischblatt1940-021
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-021.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Łazińska Kolonia
+    note: null
+    label: slupca1957-088
+    crop: /assets/maps/crops/slupca1957/slupca1957-088.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kolonja Łazińska
+    note: null
+    label: ams1962-065
+    crop: /assets/maps/crops/ams1962/ams1962-065.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -1432,9 +2494,21 @@ lazinskie-oledry:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-011
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-040
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-038
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-021
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-088
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-065
 lazy-trabczyn:
   appearances:
   - map: vonpfau1770
@@ -1491,6 +2565,15 @@ lazy-trabczyn:
     label: kozlowski1861-043
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-043.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Łazy
+    note: null
+    label: trojwiorstowki1880-126
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-126.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1499,6 +2582,33 @@ lazy-trabczyn:
     note: null
     label: mapadrogi1890-040
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-040.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Łazy
+    note: null
+    label: messtischblatt1940-011
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-011.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Łazy
+    note: null
+    label: slupca1957-109
+    crop: /assets/maps/crops/slupca1957/slupca1957-109.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Łazy
+    note: null
+    label: ams1962-061
+    crop: /assets/maps/crops/ams1962/ams1962-061.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -1519,9 +2629,21 @@ lazy-trabczyn:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-043
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-126
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-040
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-011
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-109
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-061
 lipowa-gorka:
   appearances:
   - map: zagorow1841
@@ -1533,10 +2655,34 @@ lipowa-gorka:
     label: zagorow1841-010
     crop: /assets/maps/crops/zagorow1841/zagorow1841-010.jpg
     refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Lipowa Górka
+    note: null
+    label: slupca1957-178
+    crop: /assets/maps/crops/slupca1957/slupca1957-178.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Lipowa Górka
+    note: null
+    label: ams1962-115
+    crop: /assets/maps/crops/ams1962/ams1962-115.jpg
+    refs: []
   maps_on_site:
   - map: zagorow1841
     cited_as: Zagórów 1841
     label: zagorow1841-010
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-178
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-115
 lomow:
   appearances:
   - map: lukom1766
@@ -1593,6 +2739,15 @@ lomow:
     label: richter1843-136
     crop: /assets/maps/crops/richter1843/richter1843-136.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Łomów
+    note: null
+    label: trojwiorstowki1880-066
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-066.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1601,6 +2756,33 @@ lomow:
     note: null
     label: mapadrogi1890-026
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-026.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Łomowo
+    note: null
+    label: messtischblatt1940-049
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-049.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Łomów
+    note: null
+    label: slupca1957-070
+    crop: /assets/maps/crops/slupca1957/slupca1957-070.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Łomowo
+    note: null
+    label: ams1962-019
+    crop: /assets/maps/crops/ams1962/ams1962-019.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -1621,9 +2803,21 @@ lomow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-136
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-066
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-026
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-049
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-070
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-019
 ludwigslust:
   appearances:
   - map: reymann1834
@@ -1644,6 +2838,15 @@ ludwigslust:
     label: richter1843-072
     crop: /assets/maps/crops/richter1843/richter1843-072.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Kol. Ludwigslust
+    note: null
+    label: trojwiorstowki1880-110
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-110.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1656,11 +2859,20 @@ ludwigslust:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: null
     note: First appeared on
-    label: null
-    crop: null
+    label: messtischblatt1940-023
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-023.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Mł. Las
+    note: null
+    label: slupca1957-181
+    crop: /assets/maps/crops/slupca1957/slupca1957-181.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -1669,9 +2881,18 @@ ludwigslust:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-072
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-110
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-068
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-023
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-181
 lukom:
   appearances:
   - map: lukom1766
@@ -1719,6 +2940,15 @@ lukom:
     label: richter1843-032
     crop: /assets/maps/crops/richter1843/richter1843-032.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Lukom
+    note: null
+    label: trojwiorstowki1880-068
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-068.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1727,6 +2957,33 @@ lukom:
     note: null
     label: mapadrogi1890-020
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-020.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: D. Lukom
+    note: null
+    label: messtischblatt1940-121
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-121.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Łukom
+    note: null
+    label: slupca1957-079
+    crop: /assets/maps/crops/slupca1957/slupca1957-079.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Dwór Łukom
+    note: null
+    label: ams1962-035
+    crop: /assets/maps/crops/ams1962/ams1962-035.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -1744,9 +3001,21 @@ lukom:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-032
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-068
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-020
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-121
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-079
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-035
 lukomskie-oledry:
   appearances:
   - map: perthees1798
@@ -1809,6 +3078,15 @@ malgorzatow:
     label: richter1843-036
     crop: /assets/maps/crops/richter1843/richter1843-036.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Malgożata
+    note: null
+    label: trojwiorstowki1880-082
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-082.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1818,6 +3096,24 @@ malgorzatow:
     label: mapadrogi1890-024
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-024.jpg
     refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Małgorzatów
+    note: null
+    label: slupca1957-041
+    crop: /assets/maps/crops/slupca1957/slupca1957-041.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Folwark Małgorzatów
+    note: null
+    label: ams1962-033
+    crop: /assets/maps/crops/ams1962/ams1962-033.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -1825,9 +3121,18 @@ malgorzatow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-036
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-082
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-024
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-041
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-033
 maly:
   appearances:
   - map: reymann1834
@@ -1857,16 +3162,31 @@ maradz:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: null
     note: Appeared as a forest (Kozłowski 1861) and as a settlement
-    label: null
-    crop: null
+    label: messtischblatt1940-025
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-025.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Maradz
+    note: null
+    label: slupca1957-094
+    crop: /assets/maps/crops/slupca1957/slupca1957-094.jpg
     refs: []
   maps_on_site:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-013
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-025
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-094
 mariantow:
   appearances:
   - map: gilly1802
@@ -1905,6 +3225,15 @@ mariantow:
     label: kozlowski1861-065
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-065.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Mariantów
+    note: null
+    label: trojwiorstowki1880-028
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-028.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1913,6 +3242,33 @@ mariantow:
     note: null
     label: mapadrogi1890-054
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-054.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Mariantów
+    note: null
+    label: messtischblatt1940-041
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-041.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Mariantów
+    note: null
+    label: slupca1957-127
+    crop: /assets/maps/crops/slupca1957/slupca1957-127.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Marjantów
+    note: null
+    label: ams1962-077
+    crop: /assets/maps/crops/ams1962/ams1962-077.jpg
     refs: []
   maps_on_site:
   - map: gilly1802
@@ -1927,9 +3283,21 @@ mariantow:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-065
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-028
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-054
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-041
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-127
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-077
 michalinow-oledry:
   appearances:
   - map: slupetsk1800
@@ -1986,6 +3354,15 @@ michalinow-oledry:
     label: kozlowski1861-015
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-015.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Michalinowo
+    note: null
+    label: trojwiorstowki1880-043
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-043.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -1998,11 +3375,29 @@ michalinow-oledry:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: Michalinów
     note: null
-    label: null
-    crop: null
+    label: messtischblatt1940-027
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-027.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Kol.-Michalinów
+    note: null
+    label: slupca1957-100
+    crop: /assets/maps/crops/slupca1957/slupca1957-100.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kolonja Michalinów
+    note: null
+    label: ams1962-063
+    crop: /assets/maps/crops/ams1962/ams1962-063.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -2014,9 +3409,21 @@ michalinow-oledry:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-015
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-043
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-034
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-027
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-100
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-063
 michalinow-olesnicki:
   appearances:
   - map: reymann1834
@@ -2037,6 +3444,15 @@ michalinow-olesnicki:
     label: richter1843-118
     crop: /assets/maps/crops/richter1843/richter1843-118.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Emilienheim
+    note: null
+    label: trojwiorstowki1880-009
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-009.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2046,6 +3462,33 @@ michalinow-olesnicki:
     label: mapadrogi1890-044
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-044.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Michalinów
+    note: null
+    label: messtischblatt1940-091
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-091.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Michalinów
+    note: null
+    label: slupca1957-139
+    crop: /assets/maps/crops/slupca1957/slupca1957-139.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Michalinów
+    note: null
+    label: ams1962-049
+    crop: /assets/maps/crops/ams1962/ams1962-049.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -2053,9 +3496,21 @@ michalinow-olesnicki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-118
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-009
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-044
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-091
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-139
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-049
 myszakow:
   appearances:
   - map: lukom1766
@@ -2112,6 +3567,15 @@ myszakow:
     label: richter1843-098
     crop: /assets/maps/crops/richter1843/richter1843-098.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Myszakow
+    note: null
+    label: trojwiorstowki1880-076
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-076.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2129,6 +3593,33 @@ myszakow:
     note: with a windmill
     label: null
     crop: null
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Myszaków
+    note: null
+    label: messtischblatt1940-063
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-063.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Myszaków
+    note: null
+    label: slupca1957-047
+    crop: /assets/maps/crops/slupca1957/slupca1957-047.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Myszaków
+    note: null
+    label: ams1962-009
+    crop: /assets/maps/crops/ams1962/ams1962-009.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -2149,9 +3640,21 @@ myszakow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-098
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-076
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-022
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-063
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-047
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-009
 myszakowek:
   appearances:
   - map: perthees1798
@@ -2172,6 +3675,33 @@ myszakowek:
     label: gilly1802-047
     crop: /assets/maps/crops/gilly1802/gilly1802-047.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Myszakówek
+    note: null
+    label: messtischblatt1940-061
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-061.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Myszakówek
+    note: null
+    label: slupca1957-044
+    crop: /assets/maps/crops/slupca1957/slupca1957-044.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Myszakówek
+    note: null
+    label: ams1962-003
+    crop: /assets/maps/crops/ams1962/ams1962-003.jpg
+    refs: []
   maps_on_site:
   - map: perthees1798
     cited_as: Perthées 1798
@@ -2179,6 +3709,15 @@ myszakowek:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-047
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-061
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-044
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-003
 noga:
   appearances:
   - map: kozlowski1861
@@ -2271,6 +3810,15 @@ nowawies-trabczyn:
     label: kozlowski1861-037
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-037.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Nowawieś
+    note: null
+    label: trojwiorstowki1880-031
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-031.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2279,6 +3827,33 @@ nowawies-trabczyn:
     note: null
     label: mapadrogi1890-046
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-046.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Nw. Wieś
+    note: null
+    label: messtischblatt1940-095
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-095.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Nowa Wieś
+    note: null
+    label: slupca1957-136
+    crop: /assets/maps/crops/slupca1957/slupca1957-136.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Nowa Wieś
+    note: null
+    label: ams1962-089
+    crop: /assets/maps/crops/ams1962/ams1962-089.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -2302,9 +3877,21 @@ nowawies-trabczyn:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-037
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-031
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-046
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-095
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-136
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-089
 olchowo:
   appearances:
   - map: reymann1834
@@ -2325,6 +3912,15 @@ olchowo:
     label: richter1843-075
     crop: /assets/maps/crops/richter1843/richter1843-075.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Kol. Sofienthal
+    note: null
+    label: trojwiorstowki1880-108
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-108.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2334,6 +3930,33 @@ olchowo:
     label: mapadrogi1890-070
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-070.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Olchowo
+    note: null
+    label: messtischblatt1940-103
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-103.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Olchowo
+    note: null
+    label: slupca1957-184
+    crop: /assets/maps/crops/slupca1957/slupca1957-184.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Olchowo
+    note: null
+    label: ams1962-119
+    crop: /assets/maps/crops/ams1962/ams1962-119.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -2341,9 +3964,21 @@ olchowo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-075
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-108
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-070
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-103
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-184
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-119
 olesnica:
   appearances:
   - map: vonpfau1770
@@ -2400,6 +4035,15 @@ olesnica:
     label: richter1843-040
     crop: /assets/maps/crops/richter1843/richter1843-040.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Olesnica
+    note: null
+    label: trojwiorstowki1880-112
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-112.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2409,6 +4053,15 @@ olesnica:
     label: mapadrogi1890-066
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-066.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Oleśnica
+    note: null
+    label: messtischblatt1940-099
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-099.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -2417,6 +4070,24 @@ olesnica:
     note: renamed to during Nazi Germany occupation
     label: null
     crop: null
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Oleśnica
+    note: null
+    label: slupca1957-169
+    crop: /assets/maps/crops/slupca1957/slupca1957-169.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Oleśnica
+    note: null
+    label: ams1962-095
+    crop: /assets/maps/crops/ams1962/ams1962-095.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -2437,21 +4108,36 @@ olesnica:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-040
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-112
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-066
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-099
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-169
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-095
 olesnica-folwark:
   appearances:
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
-    in_project: false
+    in_project: true
     form: null
     note: Likely appeared in the later half of the 20th century (not present on
     label: null
     crop: null
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: null
 osiny:
   appearances:
   - map: vonpfau1770
@@ -2517,6 +4203,15 @@ osiny:
     label: kozlowski1861-039
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-039.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Osiny
+    note: null
+    label: trojwiorstowki1880-006
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-006.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2525,6 +4220,33 @@ osiny:
     note: null
     label: mapadrogi1890-042
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-042.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Osiny
+    note: null
+    label: messtischblatt1940-005
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-005.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Osiny
+    note: null
+    label: slupca1957-115
+    crop: /assets/maps/crops/slupca1957/slupca1957-115.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Osiny
+    note: null
+    label: ams1962-055
+    crop: /assets/maps/crops/ams1962/ams1962-055.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -2548,9 +4270,21 @@ osiny:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-039
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-006
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-042
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-005
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-115
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-055
 ostrowiec:
   appearances:
   - map: weydner1804
@@ -2619,6 +4353,15 @@ podbiel:
     label: richter1843-148
     crop: /assets/maps/crops/richter1843/richter1843-148.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Podbele
+    note: null
+    label: trojwiorstowki1880-016
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-016.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2636,6 +4379,33 @@ podbiel:
     note: Depicted as a folwark on
     label: null
     crop: null
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Podbiel
+    note: null
+    label: messtischblatt1940-039
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-039.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Podbiel
+    note: null
+    label: slupca1957-154
+    crop: /assets/maps/crops/slupca1957/slupca1957-154.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Podbiel
+    note: null
+    label: ams1962-085
+    crop: /assets/maps/crops/ams1962/ams1962-085.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -2656,9 +4426,21 @@ podbiel:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-148
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-016
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-052
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-039
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-154
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-085
 porabki:
   appearances:
   - map: trabczyn1790
@@ -2706,6 +4488,33 @@ porabki:
     label: kozlowski1861-034
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-034.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Porąbki
+    note: null
+    label: messtischblatt1940-043
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-043.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Porąbki
+    note: null
+    label: slupca1957-124
+    crop: /assets/maps/crops/slupca1957/slupca1957-124.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Porąbki
+    note: null
+    label: ams1962-075
+    crop: /assets/maps/crops/ams1962/ams1962-075.jpg
+    refs: []
   maps_on_site:
   - map: trabczyn1790
     cited_as: Trąbczyn 1790
@@ -2722,6 +4531,15 @@ porabki:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-034
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-043
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-124
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-075
 przybyslaw:
   appearances:
   - map: richter1843
@@ -2742,6 +4560,15 @@ przybyslaw:
     label: kozlowski1861-041
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-041.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. Pribysław
+    note: null
+    label: trojwiorstowki1880-124
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-124.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2760,6 +4587,33 @@ przybyslaw:
     label: null
     crop: null
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Przybysław
+    note: null
+    label: messtischblatt1940-008
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-008.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Przybysław
+    note: null
+    label: slupca1957-133
+    crop: /assets/maps/crops/slupca1957/slupca1957-133.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Przybysław
+    note: null
+    label: ams1962-059
+    crop: /assets/maps/crops/ams1962/ams1962-059.jpg
+    refs: []
   maps_on_site:
   - map: richter1843
     cited_as: Richter 1843
@@ -2767,12 +4621,24 @@ przybyslaw:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-041
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-124
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-056
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     label: null
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-008
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-133
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-059
 przycierz:
   appearances:
   - map: kozlowski1861
@@ -2790,6 +4656,69 @@ przycierz:
     label: kozlowski1861-019
 pyzdry:
   appearances:
+  - map: blaeu1665
+    cited_as: Blaeu 1665
+    year: 1664
+    in_project: true
+    form: P. Pisdri/G. Peisern
+    note: null
+    label: blaeu1665-006
+    crop: /assets/maps/crops/blaeu1665/blaeu1665-006.jpg
+    refs: []
+  - map: trabczyn1790
+    cited_as: Trąbczyn 1790
+    year: 1790
+    in_project: true
+    form: Pyzdry
+    note: null
+    label: trabczyn1790-030
+    crop: /assets/maps/crops/trabczyn1790/trabczyn1790-030.jpg
+    refs: []
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Pyzdry
+    note: null
+    label: perthees1798-062
+    crop: /assets/maps/crops/perthees1798/perthees1798-062.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Peisern
+    note: null
+    label: gilly1802-124
+    crop: /assets/maps/crops/gilly1802/gilly1802-124.jpg
+    refs: []
+  - map: reymann1834
+    cited_as: Reymann 1834
+    year: 1834
+    in_project: true
+    form: Peisern
+    note: null
+    label: reymann1834-114
+    crop: /assets/maps/crops/reymann1834/reymann1834-114.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Pyzdry
+    note: null
+    label: richter1843-167
+    crop: /assets/maps/crops/richter1843/richter1843-167.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Pyzdry
+    note: null
+    label: trojwiorstowki1880-130
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-130.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -2799,10 +4728,70 @@ pyzdry:
     label: mapadrogi1890-076
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-076.jpg
     refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Pyzdry
+    note: null
+    label: slupca1957-193
+    crop: /assets/maps/crops/slupca1957/slupca1957-193.jpg
+    refs: []
   maps_on_site:
+  - map: blaeu1665
+    cited_as: Blaeu 1665
+    label: blaeu1665-006
+  - map: trabczyn1790
+    cited_as: Trąbczyn 1790
+    label: trabczyn1790-030
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-062
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-124
+  - map: reymann1834
+    cited_as: Reymann 1834
+    label: reymann1834-114
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-167
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-130
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-076
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-193
+rogal:
+  appearances:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Rogal
+    note: null
+    label: slupca1957-024
+    crop: /assets/maps/crops/slupca1957/slupca1957-024.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Gajówka Rogal
+    note: null
+    label: ams1962-107
+    crop: /assets/maps/crops/ams1962/ams1962-107.jpg
+    refs: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-024
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-107
 rosciszewo:
   appearances:
   - map: lukom1766
@@ -2835,11 +4824,11 @@ rosciszewo:
   - map: krolikow1800
     cited_as: Królików 1800
     year: 1800
-    in_project: false
+    in_project: true
     form: null
     note: as part of the Łukom estate
-    label: null
-    crop: null
+    label: krolikow1800-005
+    crop: /assets/maps/crops/krolikow1800/krolikow1800-005.jpg
     refs: []
   - map: pambo1803
     cited_as: Pambo 1803
@@ -2887,6 +4876,9 @@ rosciszewo:
   - map: perthees1798
     cited_as: Perthées 1798
     label: perthees1798-056
+  - map: krolikow1800
+    cited_as: Królików 1800
+    label: krolikow1800-005
   - map: pambo1803
     cited_as: Pambo 1803
     label: pambo1803-004
@@ -2904,13 +4896,40 @@ rydlowa-gora:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: null
     note: Appeared on
-    label: null
-    crop: null
+    label: messtischblatt1940-029
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-029.jpg
     refs: []
-  maps_on_site: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Rydlowa Góra
+    note: null
+    label: slupca1957-175
+    crop: /assets/maps/crops/slupca1957/slupca1957-175.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Rydlowa Góra
+    note: null
+    label: ams1962-117
+    crop: /assets/maps/crops/ams1962/ams1962-117.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-029
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-175
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-117
 ryjew:
   appearances:
   - map: reymann1834
@@ -3030,6 +5049,15 @@ skokum:
     label: richter1843-066
     crop: /assets/maps/crops/richter1843/richter1843-066.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Skokom
+    note: null
+    label: trojwiorstowki1880-114
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-114.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -3038,6 +5066,33 @@ skokum:
     note: null
     label: mapadrogi1890-064
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-064.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Skokum
+    note: null
+    label: messtischblatt1940-101
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-101.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Skokum
+    note: null
+    label: slupca1957-163
+    crop: /assets/maps/crops/slupca1957/slupca1957-163.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Skokum
+    note: null
+    label: ams1962-123
+    crop: /assets/maps/crops/ams1962/ams1962-123.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -3055,9 +5110,21 @@ skokum:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-066
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-114
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-064
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-101
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-163
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-123
 smoleniec:
   appearances:
   - map: vonpfau1770
@@ -3096,6 +5163,42 @@ smoleniec:
     label: richter1843-101
     crop: /assets/maps/crops/richter1843/richter1843-101.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Smoleniec
+    note: null
+    label: trojwiorstowki1880-074
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-074.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Smoleniec
+    note: null
+    label: messtischblatt1940-059
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-059.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Smoleniec
+    note: null
+    label: slupca1957-053
+    crop: /assets/maps/crops/slupca1957/slupca1957-053.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Smoleniec
+    note: null
+    label: ams1962-031
+    crop: /assets/maps/crops/ams1962/ams1962-031.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -3109,6 +5212,18 @@ smoleniec:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-101
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-074
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-059
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-053
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-031
 stanislawow:
   appearances:
   - map: kozlowski1861
@@ -3119,6 +5234,15 @@ stanislawow:
     note: null
     label: kozlowski1861-032
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-032.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Stanisławow
+    note: null
+    label: trojwiorstowki1880-022
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-022.jpg
     refs: []
   - map: wreschen1901
     cited_as: Wreschen 1901
@@ -3132,16 +5256,46 @@ stanislawow:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: Stanisławów
     note: null
-    label: null
-    crop: null
+    label: messtischblatt1940-031
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-031.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Stanisławów
+    note: null
+    label: slupca1957-103
+    crop: /assets/maps/crops/slupca1957/slupca1957-103.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Stanisławów
+    note: null
+    label: ams1962-073
+    crop: /assets/maps/crops/ams1962/ams1962-073.jpg
     refs: []
   maps_on_site:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-032
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-022
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-031
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-103
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-073
 stawisko:
   appearances:
   - map: lukom1766
@@ -3171,15 +5325,42 @@ stawisko:
     label: richter1843-047
     crop: /assets/maps/crops/richter1843/richter1843-047.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Stawisko
+    note: null
+    label: trojwiorstowki1880-061
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-061.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Stawisko
+    note: null
+    label: messtischblatt1940-047
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-047.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Stawisko
+    note: null
+    label: slupca1957-073
+    crop: /assets/maps/crops/slupca1957/slupca1957-073.jpg
+    refs: []
   - map: ams1962
     cited_as: Army Map Service 1962
     year: 1962
-    in_project: false
+    in_project: true
     form: null
     note: The low-lying, marshy area north of Stawisko was being used for peat cuttings as late as the
       1960s
-    label: null
-    crop: null
+    label: ams1962-017
+    crop: /assets/maps/crops/ams1962/ams1962-017.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -3191,6 +5372,18 @@ stawisko:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-047
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-061
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-047
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-073
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-017
 studzianka:
   appearances:
   - map: lukom1766
@@ -3229,6 +5422,15 @@ studzianka:
     label: richter1843-106
     crop: /assets/maps/crops/richter1843/richter1843-106.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Studenka
+    note: null
+    label: trojwiorstowki1880-058
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-058.jpg
+    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -3238,6 +5440,15 @@ studzianka:
     label: pelzucki1896-006
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-006.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Studzienka
+    note: null
+    label: messtischblatt1940-119
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-119.jpg
+    refs: []
   - map: bildplan1944
     cited_as: Bildplan 1944
     year: 1944
@@ -3246,6 +5457,24 @@ studzianka:
     note: null
     label: bildplan1944-004
     crop: /assets/maps/crops/bildplan1944/bildplan1944-004.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Studzienka
+    note: null
+    label: slupca1957-198
+    crop: /assets/maps/crops/slupca1957/slupca1957-198.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Studzienka
+    note: null
+    label: ams1962-069
+    crop: /assets/maps/crops/ams1962/ams1962-069.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -3260,12 +5489,24 @@ studzianka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-106
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-058
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-006
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-119
   - map: bildplan1944
     cited_as: Bildplan 1944
     label: bildplan1944-004
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-198
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-069
 swiatniki:
   appearances:
   - map: vonpfau1770
@@ -3322,6 +5563,15 @@ swiatniki:
     label: richter1843-084
     crop: /assets/maps/crops/richter1843/richter1843-084.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Swątniki
+    note: null
+    label: trojwiorstowki1880-122
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-122.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -3330,6 +5580,24 @@ swiatniki:
     note: null
     label: mapadrogi1890-060
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-060.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Świątniki
+    note: null
+    label: messtischblatt1940-113
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-113.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Świątniki
+    note: null
+    label: slupca1957-157
+    crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -3350,9 +5618,18 @@ swiatniki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-084
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-122
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-060
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-113
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-157
 szetlew:
   appearances:
   - map: vonpfau1770
@@ -3409,6 +5686,42 @@ szetlew:
     label: richter1843-150
     crop: /assets/maps/crops/richter1843/richter1843-150.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Szetlew
+    note: null
+    label: trojwiorstowki1880-019
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-019.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Szetlew
+    note: null
+    label: messtischblatt1940-037
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-037.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Szetlew
+    note: null
+    label: slupca1957-118
+    crop: /assets/maps/crops/slupca1957/slupca1957-118.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Szetlew
+    note: null
+    label: ams1962-083
+    crop: /assets/maps/crops/ams1962/ams1962-083.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -3428,6 +5741,18 @@ szetlew:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-150
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-019
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-037
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-118
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-083
 szetlewek:
   appearances:
   - map: vonpfau1770
@@ -3493,6 +5818,15 @@ szetlewek:
     label: kozlowski1861-030
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-030.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Szetlewek
+    note: null
+    label: trojwiorstowki1880-025
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-025.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -3501,6 +5835,33 @@ szetlewek:
     note: null
     label: mapadrogi1890-058
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-058.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Szetlewek
+    note: null
+    label: messtischblatt1940-033
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-033.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Szetlewek
+    note: null
+    label: slupca1957-106
+    crop: /assets/maps/crops/slupca1957/slupca1957-106.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Szetlewek
+    note: null
+    label: ams1962-081
+    crop: /assets/maps/crops/ams1962/ams1962-081.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -3524,9 +5885,21 @@ szetlewek:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-030
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-025
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-058
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-033
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-106
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-081
 tarczewo:
   appearances:
   - map: reymann1834
@@ -3625,6 +5998,15 @@ tarszewo:
     label: richter1843-081
     crop: /assets/maps/crops/richter1843/richter1843-081.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Kol. Fridrichsfeld
+    note: null
+    label: trojwiorstowki1880-116
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-116.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -3634,6 +6016,24 @@ tarszewo:
     label: mapadrogi1890-072
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-072.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Tarszewo
+    note: null
+    label: messtischblatt1940-107
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-107.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Tarszewo
+    note: null
+    label: slupca1957-190
+    crop: /assets/maps/crops/slupca1957/slupca1957-190.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -3641,9 +6041,18 @@ tarszewo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-081
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-116
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-072
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-107
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-190
 trabczyn:
   appearances:
   - map: blaeu1665
@@ -3709,6 +6118,15 @@ trabczyn:
     label: kozlowski1861-045
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-045.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Trąbczin
+    note: null
+    label: trojwiorstowki1880-003
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-003.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -3727,6 +6145,15 @@ trabczyn:
     label: pelzucki1901-003
     crop: /assets/maps/crops/pelzucki1901/pelzucki1901-003.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Trąbczyn
+    note: null
+    label: messtischblatt1940-097
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-097.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -3735,6 +6162,24 @@ trabczyn:
     note: Renamed to during Nazi Germany occupation
     label: null
     crop: null
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Trąbczyn
+    note: null
+    label: slupca1957-151
+    crop: /assets/maps/crops/slupca1957/slupca1957-151.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Trąbczyn
+    note: null
+    label: ams1962-087
+    crop: /assets/maps/crops/ams1962/ams1962-087.jpg
     refs: []
   maps_on_site:
   - map: blaeu1665
@@ -3758,12 +6203,54 @@ trabczyn:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-045
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-003
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-050
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     label: pelzucki1901-003
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-097
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-151
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-087
+trabczyn-b:
+  appearances:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Trąbczyn B
+    note: null
+    label: slupca1957-082
+    crop: /assets/maps/crops/slupca1957/slupca1957-082.jpg
+    refs: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-082
+trabczyn-d:
+  appearances:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Trąbczyn D
+    note: null
+    label: slupca1957-142
+    crop: /assets/maps/crops/slupca1957/slupca1957-142.jpg
+    refs: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-142
 trabczyn-dworski:
   appearances:
   - map: richter1843
@@ -3940,10 +6427,22 @@ wielki-bor-obreb:
     label: kozlowski1861-061
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-061.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Wlk. Bor
+    note: null
+    label: messtischblatt1940-117
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-117.jpg
+    refs: []
   maps_on_site:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-023
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-117
 wincentowo:
   appearances:
   - map: wig1933
@@ -3958,13 +6457,40 @@ wincentowo:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
-    in_project: false
+    in_project: true
     form: Wincentowo
     note: First appeared as on
-    label: null
-    crop: null
+    label: messtischblatt1940-002
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-002.jpg
     refs: []
-  maps_on_site: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Wincentowo
+    note: null
+    label: slupca1957-130
+    crop: /assets/maps/crops/slupca1957/slupca1957-130.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Wincentowo
+    note: null
+    label: ams1962-053
+    crop: /assets/maps/crops/ams1962/ams1962-053.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-002
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-130
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-053
 wlodzimirow:
   appearances:
   - map: richter1843
@@ -3985,6 +6511,15 @@ wlodzimirow:
     label: kozlowski1861-059
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-059.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: MH. Władimirowo
+    note: null
+    label: trojwiorstowki1880-037
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-037.jpg
+    refs: []
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     year: 1901
@@ -3994,6 +6529,33 @@ wlodzimirow:
     label: null
     crop: null
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Włodzimirów
+    note: null
+    label: messtischblatt1940-045
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-045.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Włodzimirów
+    note: null
+    label: slupca1957-121
+    crop: /assets/maps/crops/slupca1957/slupca1957-121.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Włodzimirów
+    note: null
+    label: ams1962-051
+    crop: /assets/maps/crops/ams1962/ams1962-051.jpg
+    refs: []
   maps_on_site:
   - map: richter1843
     cited_as: Richter 1843
@@ -4001,9 +6563,21 @@ wlodzimirow:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-059
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-037
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     label: null
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-045
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-121
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-051
 wlodzimirow-obreb:
   appearances:
   - map: kozlowski1861
@@ -4093,6 +6667,15 @@ wrabczyn:
     label: richter1843-057
     crop: /assets/maps/crops/richter1843/richter1843-057.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Wrabczyn
+    note: null
+    label: trojwiorstowki1880-094
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-094.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -4101,6 +6684,33 @@ wrabczyn:
     note: null
     label: mapadrogi1890-004
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-004.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Wrąbczyn
+    note: null
+    label: messtischblatt1940-077
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-077.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Wrąbczyn
+    note: null
+    label: slupca1957-006
+    crop: /assets/maps/crops/slupca1957/slupca1957-006.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Wrąbczyn
+    note: null
+    label: ams1962-103
+    crop: /assets/maps/crops/ams1962/ams1962-103.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -4118,21 +6728,36 @@ wrabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-057
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-094
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-004
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-077
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-006
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-103
 wrabczyn-gorski:
   appearances:
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
-    in_project: false
+    in_project: true
     form: null
     note: First appeared on
-    label: null
-    crop: null
+    label: slupca1957-018
+    crop: /assets/maps/crops/slupca1957/slupca1957-018.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-018
 wrabczynek:
   appearances:
   - map: vonpfau1770
@@ -4180,6 +6805,15 @@ wrabczynek:
     label: richter1843-158
     crop: /assets/maps/crops/richter1843/richter1843-158.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Wrąbczynske
+    note: null
+    label: trojwiorstowki1880-100
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-100.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -4198,6 +6832,33 @@ wrabczynek:
     label: null
     crop: null
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Wrąbczynek
+    note: null
+    label: messtischblatt1940-073
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-073.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Wrąbczynek
+    note: null
+    label: slupca1957-009
+    crop: /assets/maps/crops/slupca1957/slupca1957-009.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Wrąbczynek
+    note: null
+    label: ams1962-109
+    crop: /assets/maps/crops/ams1962/ams1962-109.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -4214,11 +6875,32 @@ wrabczynek:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-158
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-100
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-010
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-073
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-009
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-109
 wrabczynkowskie-holendry:
   appearances:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    year: 1770
+    in_project: true
+    form: Holl.
+    note: null
+    label: vonpfau1770-051
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-051.jpg
+    refs: []
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
@@ -4255,6 +6937,15 @@ wrabczynkowskie-holendry:
     label: richter1843-155
     crop: /assets/maps/crops/richter1843/richter1843-155.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Hol. Wrąbczynske
+    note: null
+    label: trojwiorstowki1880-098
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-098.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -4264,7 +6955,37 @@ wrabczynkowskie-holendry:
     label: mapadrogi1890-074
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-074.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Wrąbczynkowskie Holendry
+    note: null
+    label: messtischblatt1940-069
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-069.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Wrąbczynkowskie Holendry
+    note: null
+    label: slupca1957-021
+    crop: /assets/maps/crops/slupca1957/slupca1957-021.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Wrąbczynkowskie Holendry
+    note: null
+    label: ams1962-015
+    crop: /assets/maps/crops/ams1962/ams1962-015.jpg
+    refs: []
   maps_on_site:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    label: vonpfau1770-051
   - map: perthees1798
     cited_as: Perthées 1798
     label: perthees1798-024
@@ -4277,9 +6998,21 @@ wrabczynkowskie-holendry:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-155
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-098
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-074
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-069
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-021
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-015
 wygoda:
   appearances:
   - map: richter1843
@@ -4342,6 +7075,42 @@ wymyslow:
     label: richter1843-078
     crop: /assets/maps/crops/richter1843/richter1843-078.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Wymysłów
+    note: null
+    label: trojwiorstowki1880-106
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-106.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Wymysłów
+    note: null
+    label: messtischblatt1940-105
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-105.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Wymysłów
+    note: null
+    label: slupca1957-172
+    crop: /assets/maps/crops/slupca1957/slupca1957-172.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Wymysłów
+    note: null
+    label: ams1962-113
+    crop: /assets/maps/crops/ams1962/ams1962-113.jpg
+    refs: []
   maps_on_site:
   - map: perthees1798
     cited_as: Perthées 1798
@@ -4358,6 +7127,18 @@ wymyslow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-078
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-106
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-105
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-172
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-113
 zagorowo:
   appearances:
   - map: blaeu1665
@@ -4441,6 +7222,15 @@ zagorowo:
     label: richter1843-063
     crop: /assets/maps/crops/richter1843/richter1843-063.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Zagorow
+    note: null
+    label: trojwiorstowki1880-092
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-092.jpg
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -4450,6 +7240,15 @@ zagorowo:
     label: mapadrogi1890-002
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-002.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Zagórów
+    note: null
+    label: messtischblatt1940-085
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-085.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -4458,6 +7257,24 @@ zagorowo:
     note: renamed to during Nazi Germany occupation
     label: null
     crop: null
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Zagórów
+    note: null
+    label: slupca1957-003
+    crop: /assets/maps/crops/slupca1957/slupca1957-003.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Zagórów
+    note: null
+    label: ams1962-093
+    crop: /assets/maps/crops/ams1962/ams1962-093.jpg
     refs: []
   maps_on_site:
   - map: blaeu1665
@@ -4487,9 +7304,21 @@ zagorowo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-063
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-092
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-002
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-085
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-003
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-093
 zagorowskie-oledry:
   appearances:
   - map: gilly1802
@@ -4534,6 +7363,24 @@ zalesie:
     label: mapadrogi1890-048
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-048.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Zalesie
+    note: null
+    label: messtischblatt1940-093
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-093.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Zalesie
+    note: null
+    label: ams1962-091
+    crop: /assets/maps/crops/ams1962/ams1962-091.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -4544,6 +7391,12 @@ zalesie:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-048
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-093
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-091
 zwierzyniec:
   appearances:
   - map: kozlowski1861
