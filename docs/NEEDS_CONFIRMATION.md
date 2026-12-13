@@ -2618,4 +2618,7 @@ Thirteen saved files, imported 2026-12-13. Open:
   the King of 31 October and was received 12 November: probably the writer's slip for 1 November.
 - **Prusimski's death**: Kircheisen says Dresden, October 1803; Michalina (document 7) says Italy, the year after her
   mother. Kept as each document has it.
+- **Michalina's age.** Her petition of 17 February 1798 (I. HA GR, Rep. 7 C, Nr. 1413, document 13) calls her
+  fifteen, and ten two years before 1794, so born about 1782; her person page gives 1778 (the genealogy
+  database). Not ruled.
 

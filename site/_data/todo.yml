@@ -595,14 +595,19 @@ groups:
       the beginning of 1798; a letter to Kościuszko in August 1798; news sent to the republicans in Warsaw,
       still in July 1800; leave to return in 1803. This and the 1803 file show that her account of an
       early death is wrong. Pachoński dates the death "about 1806" and says that he did not live to see
-      the French arrive, which 1803 also fits; the entry names no source for the year. The decision is
-      what the person page states.'
+      the French arrive, which 1803 also fits; the entry names no source for the year. Her own earlier
+      petitions also speak against her account: in December 1796 she had no news whether he lived, and
+      in February 1798 she asked the King''s grace for him, writing that he had gone abroad for fear of
+      the government''s severity (I. HA GR, Rep. 7 C, Nr. 1413, documents 5 and 13). The decision is what
+      the person page states.'
     points: []
     options:
     - State "October 1803, Dresden", on Kircheisen, and note his daughter's different account
     - Keep "1803, abroad" and note the different accounts
     - Something else
     links:
+    - label: Michalina's petition, 1798
+      href: /documents/ihagrrep7cnr1413/13/
     - label: Pachoński's life of Prusimski
       href: /literature/pachonski1982/
     - label: Antoni Prusimski
@@ -616,7 +621,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: c22c2415
+    h: 08375062
 counts:
   question: 0
   decision: 3
