@@ -6550,3 +6550,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   `mobile_check.py` runs, and the labelling page can be click-tested in
   headless Edge with the puppeteer-core it installs (a fresh profile, so the
   editor's saved marks are not touched).
+- **A flagged mark may be a settlement with no core** (the editor,
+  2026-12-13, of Michalinów Trąbczyński, Tarszewo, Olchowo, Mały Las and
+  Czarnybród, after Łazińskie Olędry). Such a place gets
+  `location.dispersed: true`, which keeps it out of every map's fit. When a
+  scattered colony is flagged, ask whether it is one before asking about the
+  mark.

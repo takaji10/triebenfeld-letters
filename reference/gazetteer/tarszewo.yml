@@ -10,6 +10,8 @@ location:
   relation: northeast-of
   relative_to: kopojno
   belongs_to: null
+  dispersed: true
+  dispersed_note: 'The editor, 2026-12-13: a distributed settlement without a defined core, so its point is not used to align maps (pipeline/maps/georef.py skips it).'
   precision: surveyed
   lat: 52.177447
   lon: 18.0195

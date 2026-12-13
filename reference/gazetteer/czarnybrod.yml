@@ -9,6 +9,8 @@ location:
   relation: south-of
   relative_to: lazinskie-oledry
   belongs_to: null
+  dispersed: true
+  dispersed_note: 'The editor, 2026-12-13: a distributed settlement without a defined core, so its point is not used to align maps (pipeline/maps/georef.py skips it).'
   precision: identified
   lat: 52.083274
   lon: 17.957606

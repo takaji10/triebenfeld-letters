@@ -2596,7 +2596,7 @@ Thirteen saved files, imported 2026-12-13. Open:
   The Łukom plan's *Tres mansi* is writing about land, so no entry.
 - **Flagged points** (Michalinów on the roads map SETTLED 2026-12-13: a
   distributed settlement, now `dispersed: true` like Łazińskie Olędry):
-  Tarszewo on the Messtischblatt (939 m), Szetlewek on the Słupca map of
+  Szetlewek on the Słupca map of
   1957 (1.3 km).
 - **The fit where MapWarper points exist**: the marks pull the alignment away
   from them on the Słupca map of 1957 (38 m to 95 m at those points) and on
