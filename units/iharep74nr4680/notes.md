@@ -72,3 +72,12 @@ The fold page (review/iharep74nr4680/folds/index.html) is with the editor. No te
 - Not read: the petitions 0031-0033 left, 0040, the drafts 0003, 0006 right, 0007 left, 0026 right,
   0027, 0028 left, 0038 right, 0039, and the cover.
 - For the spot sheet: the sum on 0019 right ("100,000" or "109,000").
+
+### All pages read (2026-12-13, after the limit)
+
+Every page has a settled reading in intake/reading/ (cover, 58 pages; 0027 left
+and right are struck through, only a catchword stands on the left). Struck
+passages of the drafts 0026 right, 0027, 0028 left and 0039 right are not
+transcribed (the standing rule); offered to the editor. Still to do: the
+documents (which paper was sent with which), the spot sheet, corpus.txt, the
+English, summaries and claim check, the site pieces; then push both holdings.
