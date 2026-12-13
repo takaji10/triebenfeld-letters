@@ -1,0 +1,17 @@
+After the Polish rising of 1794, Prussia confiscated the property of the starost Antoni Prusimski, who had fled, and in 1796 gave his estates away, Trąbczyn among them. He left behind the claims of a child: his daughter Michalina, living with a lady at Dresden. This file of 1796 to 1798 follows how the Prussian authorities placed her under guardianship and what they allowed she might recover. <!-- context -->
+
+### Historical background
+
+A guardian for a minor was appointed and supervised by a court of wards (Pupillen-Collegium). The Grand Chancellor Goldbeck headed the Prussian judiciary; Count von Hoym was the minister for South Prussia, the province formed from Prussia's share of the second partition. The Treasury (Fiscus) acted for the crown, and stood in for those who had received confiscated estates. <!-- context -->
+
+### Contents
+
+**The claim, November and December 1796.** Michalina's uncle, Count Caspar von Skarbek, claimed for her the estates Brzezie, Dubielewo and Jaranoweck in Kuyavia as her dead mother's own property. Goldbeck had the deputation at Toruń place her under guardianship, but not with Skarbek, who said he was also her creditor [[1]]. Hoym answered that the King had already given away all the Prusimski estates [[2]]. Goldbeck replied that the confiscation judgment reached only the father's property, so that the Treasury would have to sue the mother's heirs if it wanted hers [[3]]. Hoym found that the mother's estates were not on the list of those given away, whereas Trąbczyn had gone to the Prince of Hohenlohe [[4]].
+
+**Her petition and the guardianship, December 1796 and January 1797.** Michalina asked from Dresden that the court of wards take charge of her parents' property for her, saying that she had never taken any part in the events in Poland [[5]]. She was told that the deputation at Toruń had been instructed to appoint a guardian [[6]].
+
+**A Swedish enquiry, February 1797.** The Swedish secretary of legation Brinckman asked on behalf of the court chancellor von Engeström, whose wife was a relation of hers, what claims she had against the present owners and whether she might hope for some compensation [[7]]. Goldbeck answered that she claimed her mother's estates and a dowry, but that the mother could probably be shown to have been a mainspring of the rising [[8]].
+
+**The court at Toruń.** It reported that Skarbek could not produce the certificates of her birth and her mother's death, proposed Count Michael von Dombski as guardian and listed what a family division of 1784 had given her mother, with the debts notified against it [[9]]. Goldbeck approved, and advised against expecting anything from Smiłowice [[10]].
+
+**The suit and the last petition, 1798.** On 17 February 1798 Michalina, now fifteen, wrote to the King in French: she had learned only the year before that everything was confiscated and could no longer pay for her keep [[13]]. She wrote to the Grand Chancellor as well [[14]]. Goldbeck sent her petition to the court of wards at Posen, saying that her father could not be pardoned but that her claims through her mother should be examined [[11]]. The court reported that Count Michael von Dąbski had been sworn in as guardian and that the guardians had brought suit against the Prince of Hohenlohe for Brzezie, Dobielewo and Jaronowek [[12]]. In April 1798 Michalina was told to await the outcome, and that her father's pardon could not be proposed to the King [[15]].

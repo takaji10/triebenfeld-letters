@@ -17,7 +17,7 @@ ams1962:
   reference: Series M751, Sheet 2722 II
   url: http://igrek.amzp.pl/11764582
   tiles: https://takaji10.github.io/triebenfeld-maps/ams1962/info.json
-  warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=ams1962
+  warp: null
   sat_warp: null
   view_rotation: 0
   width: 13528
@@ -5189,7 +5189,7 @@ messtischblatt1940:
   reference: M.top.25-1578 (Zagorow) and the sheets' own signatures
   url: http://igrek.amzp.pl/details.php?id=11812119
   tiles: https://takaji10.github.io/triebenfeld-maps/messtischblatt1940/info.json
-  warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=messtischblatt1940
+  warp: null
   sat_warp: null
   view_rotation: 0
   width: 33288

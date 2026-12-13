@@ -496,6 +496,20 @@
   when_de: 9. August 1796
   title_de: Der König verleiht die Güter Prusimskis
   note_de: Auf Vorschlag des Ministers von Hoym verleiht Friedrich Wilhelm II. Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen, Kamionna und Kolno, Trąbczyn mit seinen Dörfern und Brzyce — eingezogen vom geflohenen Besitzer — und veranschlagt den Jahresertrag auf 4.000 Taler.
+- date: '1796-11-10'
+  id: 1796-a-guardian-for-michalina
+  when: 10 November 1796
+  era: hohenlohe
+  title: A guardian for Michalina Prusimska
+  note: Her uncle claims for her the Kuyavian estates of her dead mother; the Grand Chancellor has the daughter of the dispossessed owner, a child at Dresden, placed under guardianship.
+  sources:
+  - text: the orders
+    url: /documents/ihagrrep7cnr1413/1/
+    text_de: die Verfügungen
+  kind: personal
+  when_de: 10. November 1796
+  title_de: Ein Vormund für Michalina Prusimska
+  note_de: Ihr Onkel beansprucht für sie die kujawischen Güter ihrer verstorbenen Mutter; der Großkanzler lässt die Tochter des enteigneten Besitzers, ein Kind in Dresden, unter Vormundschaft stellen.
 - date: '1797-06-19'
   id: 1797-a-second-grant-the-church-villages
   when: 19 June 1797
@@ -510,6 +524,20 @@
   when_de: 19. Juni 1797
   title_de: 'Eine zweite Verleihung, die der geistlichen Dörfer'
   note_de: Die Güter erweisen sich als hoch verschuldet, darum fügt der König sechzehn vormals geistliche Dörfer hinzu — darunter Zagórów, Kopojno und Drzewce.
+- date: '1798-03-14'
+  id: 1798-michalinas-guardians-sue-the-prince
+  when: 14 March 1798
+  era: hohenlohe
+  title: Michalina's guardians sue the Prince
+  note: The court of wards at Posen reports to the King that the guardians have brought suit against the Prince of Hohenlohe for the estates Brzezie, Dobielewo and Jaronowek, as her mother's property that the confiscation did not reach.
+  sources:
+  - text: the court's report
+    url: /documents/ihagrrep7cnr1413/12/
+    text_de: der Bericht des Kollegiums
+  kind: estate
+  when_de: 14. März 1798
+  title_de: Michalinas Vormundschaft verklagt den Fürsten
+  note_de: Das Pupillenkollegium zu Posen berichtet dem König, die Vormundschaft habe den Fürsten zu Hohenlohe auf die Güter Brzezie, Dobielewo und Jaronowek verklagt, als Eigentum der Mutter, das die Konfiskation nicht erfasst habe.
 - date: '1798-04-01'
   id: 1798-the-correspondence-opens
   when: 1 April 1798

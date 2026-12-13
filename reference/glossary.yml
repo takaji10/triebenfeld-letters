@@ -2583,3 +2583,20 @@ excluded:
   - {word: "Ins.", reason: "a head in a court's note of its fees, left abbreviated in the English; its expansion is not settled"}
   # ruled 2026-10-13, from APP 53/64/0/-/Kalisz Tab.21 (the hearth-tax register of 1789)
   - {word: "JP.", reason: "Jegomość Pan, the Polish courtesy before a nobleman's name; the English gives it as Mr"}
+  - {word: "skarbek", reason: "a family name (Count Skarbek, I. HA GR, Rep. 7 C, Nr. 1413), not a term"}
+  - {word: "eigenthum", reason: "period spelling of Eigentum, property; translated in the English"}
+  - {word: "eigenthums", reason: "genitive or compound form of Eigentum (Eigenthums-Anspruch); translated in the English"}
+  - {word: "Sr.", reason: "Seiner, of His (bey Sr. Kgl. May:); rendered His in the English"}
+  - {word: "z.", reason: "z. B., zum Beispiel; rendered for instance in the English"}
+  - {word: "att.", reason: "attestatum or attested, an office mark (att. d. 2.) in a docket of Nr. 1413; rendered attested"}
+  - {word: "sionis", reason: "the second half of remissionis broken at a line end (sub lege remissionis), not a word"}
+  - {word: "seye.", reason: "period spelling of sei, be, at the end of a sentence; translated in the English"}
+  - {word: "acc.", reason: "accepimus or acceptum, received, an office mark on a docket (acc. d. 6.); rendered Received in the English"}
+  - {word: "Apr", reason: "April abbreviated after a day in an office date; a month, plain in English"}
+  - {word: "Hg.", reason: "an official initial or paraph beside a date (Hg. 28/4.), not an abbreviation to explain"}
+  - {word: "mpp.", reason: "manu propria, with his own hand, after a signature; plain legal usage, left as written"}
+  - {word: "Kgl.", reason: "koeniglich, royal (Sr. Kgl. May:); rendered Royal in the English"}
+  - {word: "würkl.", reason: "wirklich, actual; translated in the English"}
+  - {word: "Suppl.", reason: "Supplicant or Supplicantin, the petitioner; rendered petitioner in the English"}
+  - {word: "md.", reason: "mundum, the fair copy (Gr. in triplo md.); as Mund., rendered fair copy"}
+  - {word: "dergl.", reason: "dergleichen, the like; rendered or the like in the English"}

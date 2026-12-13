@@ -145,7 +145,7 @@ dluga-gorka:
   span: ''
   letters: []
 trabczyn:
-  docs: 259
+  docs: 260
   span: 1240–1936
   letters:
   - id: '2'
@@ -583,6 +583,11 @@ trabczyn:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 6
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
   - id: '1'
     uid: agad1169011745-1
     url: /documents/agad1169011745/1/
@@ -3698,7 +3703,7 @@ lazinskie-oledry:
   span: ''
   letters: []
 lazy-trabczyn:
-  docs: 5
+  docs: 6
   span: 1789–1815
   letters:
   - id: '1'
@@ -3715,6 +3720,11 @@ lazy-trabczyn:
     uid: ihagrrep7cnr3570-1
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
+    n: 1
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
     n: 1
   - id: '2'
     uid: iiihamdaiiinr12765-2
@@ -4177,7 +4187,7 @@ noga:
   span: ''
   letters: []
 nowawies-trabczyn:
-  docs: 24
+  docs: 25
   span: 1589–1870
   letters:
   - id: '1'
@@ -4240,6 +4250,11 @@ nowawies-trabczyn:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 3
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '1'
     uid: agad1169011745-1
     url: /documents/agad1169011745/1/
@@ -5186,7 +5201,7 @@ szetlew:
     unit_label: ADWł 85
     n: 2
 szetlewek:
-  docs: 46
+  docs: 47
   span: 1589–1827
   letters:
   - id: '3'
@@ -5259,6 +5274,11 @@ szetlewek:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 4
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '1'
     uid: agad1169011745-1
     url: /documents/agad1169011745/1/
@@ -6201,7 +6221,7 @@ batkowo:
     unit_label: HZAN Oe 1 U 199
     n: 2
 berlin:
-  docs: 226
+  docs: 238
   span: 1794–1936
   letters:
   - id: '13'
@@ -6215,6 +6235,31 @@ berlin:
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 8
   - id: '1'
+    uid: ihagrrep7cnr1413-1
+    url: /documents/ihagrrep7cnr1413/1/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '3'
+    uid: ihagrrep7cnr1413-3
+    url: /documents/ihagrrep7cnr1413/3/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '5'
+    uid: ihagrrep7cnr1413-5
+    url: /documents/ihagrrep7cnr1413/5/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '6'
+    uid: ihagrrep7cnr1413-6
+    url: /documents/ihagrrep7cnr1413/6/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 3
+  - id: '1'
     uid: ihagrrep7cnr1414-1
     url: /documents/ihagrrep7cnr1414/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 1414
@@ -6224,10 +6269,25 @@ berlin:
     url: /documents/ihagrrep7cnr1414/3/
     unit_label: I. HA GR, Rep. 7 C, Nr. 1414
     n: 1
+  - id: '7'
+    uid: ihagrrep7cnr1413-7
+    url: /documents/ihagrrep7cnr1413/7/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '1'
     uid: ihagrrep7cnr3067-1
     url: /documents/ihagrrep7cnr3067/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3067
+    n: 1
+  - id: '8'
+    uid: ihagrrep7cnr1413-8
+    url: /documents/ihagrrep7cnr1413/8/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '10'
+    uid: ihagrrep7cnr1413-10
+    url: /documents/ihagrrep7cnr1413/10/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
     n: 1
   - id: '10'
     uid: oe1bu14525-10
@@ -6239,16 +6299,36 @@ berlin:
     url: /documents/oe1bu14525/11/
     unit_label: Oe 1 Bü 14525
     n: 1
+  - id: '13'
+    uid: ihagrrep7cnr1413-13
+    url: /documents/ihagrrep7cnr1413/13/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '8'
     uid: oe1bu14525-8
     url: /documents/oe1bu14525/8/
     unit_label: Oe 1 Bü 14525
+    n: 1
+  - id: '11'
+    uid: ihagrrep7cnr1413-11
+    url: /documents/ihagrrep7cnr1413/11/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 3
+  - id: '12'
+    uid: ihagrrep7cnr1413-12
+    url: /documents/ihagrrep7cnr1413/12/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
     n: 1
   - id: '75'
     uid: oe1bu9454-75
     url: /documents/oe1bu9454/75/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '15'
+    uid: ihagrrep7cnr1413-15
+    url: /documents/ihagrrep7cnr1413/15/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
   - id: '76'
     uid: oe1bu9454-76
     url: /documents/oe1bu9454/76/
@@ -7715,7 +7795,7 @@ brieg:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 brzesc:
-  docs: 3
+  docs: 5
   span: 1280–1809
   letters:
   - id: '6'
@@ -7723,6 +7803,16 @@ brzesc:
     url: /documents/kdw/6/
     unit_label: Kodeks Dyplomatyczny Wielkopolski
     n: 2
+  - id: '9'
+    uid: ihagrrep7cnr1413-9
+    url: /documents/ihagrrep7cnr1413/9/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 3
+  - id: '12'
+    uid: ihagrrep7cnr1413-12
+    url: /documents/ihagrrep7cnr1413/12/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '28'
     uid: oe1bu14525-28
     url: /documents/oe1bu14525/28/
@@ -7757,7 +7847,7 @@ brzezno:
     unit_label: 53/20/0/-/Poznań Gr.1181
     n: 4
 brzyce:
-  docs: 17
+  docs: 18
   span: 1796–1815
   letters:
   - id: '39'
@@ -7770,6 +7860,11 @@ brzyce:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 4
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
   - id: '3'
     uid: oe1bu14525-3
     url: /documents/oe1bu14525/3/
@@ -7968,9 +8063,44 @@ dormowo:
     unit_label: Oe 1 Bü 14525
     n: 1
 dresden:
-  docs: 25
-  span: 1799–1827
+  docs: 32
+  span: 1796–1827
   letters:
+  - id: '5'
+    uid: ihagrrep7cnr1413-5
+    url: /documents/ihagrrep7cnr1413/5/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '6'
+    uid: ihagrrep7cnr1413-6
+    url: /documents/ihagrrep7cnr1413/6/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
+  - id: '9'
+    uid: ihagrrep7cnr1413-9
+    url: /documents/ihagrrep7cnr1413/9/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '13'
+    uid: ihagrrep7cnr1413-13
+    url: /documents/ihagrrep7cnr1413/13/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
+  - id: '12'
+    uid: ihagrrep7cnr1413-12
+    url: /documents/ihagrrep7cnr1413/12/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '14'
+    uid: ihagrrep7cnr1413-14
+    url: /documents/ihagrrep7cnr1413/14/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '15'
+    uid: ihagrrep7cnr1413-15
+    url: /documents/ihagrrep7cnr1413/15/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '97'
     uid: oe1bu9454-97
     url: /documents/oe1bu9454/97/
@@ -9217,7 +9347,7 @@ coblenz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kolno:
-  docs: 67
+  docs: 68
   span: 1767–1819
   letters:
   - id: '1'
@@ -9420,6 +9550,11 @@ kolno:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 4
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '3'
     uid: oe1bu14525-3
     url: /documents/oe1bu14525/3/
@@ -10261,7 +10396,7 @@ langenburg:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 laske:
-  docs: 6
+  docs: 7
   span: 1796–1815
   letters:
   - id: '39'
@@ -10274,6 +10409,11 @@ laske:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 4
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '3'
     uid: oe1bu14525-3
     url: /documents/oe1bu14525/3/
@@ -11529,7 +11669,7 @@ potsdam:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 posen:
-  docs: 84
+  docs: 88
   span: 1362–1936
   letters:
   - id: '4'
@@ -11607,6 +11747,26 @@ posen:
     url: /documents/oe1bu14525/40/
     unit_label: Oe 1 Bü 14525
     n: 1
+  - id: '13'
+    uid: ihagrrep7cnr1413-13
+    url: /documents/ihagrrep7cnr1413/13/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '11'
+    uid: ihagrrep7cnr1413-11
+    url: /documents/ihagrrep7cnr1413/11/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '12'
+    uid: ihagrrep7cnr1413-12
+    url: /documents/ihagrrep7cnr1413/12/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 3
+  - id: '15'
+    uid: ihagrrep7cnr1413-15
+    url: /documents/ihagrrep7cnr1413/15/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
   - id: '29'
     uid: oe1bu14526-29
     url: /documents/oe1bu14526/29/
@@ -13219,9 +13379,34 @@ schlawenschitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
 smilowice:
-  docs: 1
-  span: '1803'
+  docs: 6
+  span: 1796–1803
   letters:
+  - id: '1'
+    uid: ihagrrep7cnr1413-1
+    url: /documents/ihagrrep7cnr1413/1/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '9'
+    uid: ihagrrep7cnr1413-9
+    url: /documents/ihagrrep7cnr1413/9/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '8'
+    uid: ihagrrep7cnr1413-8
+    url: /documents/ihagrrep7cnr1413/8/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '10'
+    uid: ihagrrep7cnr1413-10
+    url: /documents/ihagrrep7cnr1413/10/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '5'
     uid: ihagrrep7cnr3132-5
     url: /documents/ihagrrep7cnr3132/5/
@@ -13497,7 +13682,7 @@ strelitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 suedpreussen:
-  docs: 40
+  docs: 43
   span: 1794–1819
   letters:
   - id: '13'
@@ -13510,11 +13695,26 @@ suedpreussen:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 6
+  - id: '5'
+    uid: ihagrrep7cnr1413-5
+    url: /documents/ihagrrep7cnr1413/5/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '3'
     uid: ihagrrep7cnr1414-3
     url: /documents/ihagrrep7cnr1414/3/
     unit_label: I. HA GR, Rep. 7 C, Nr. 1414
     n: 1
+  - id: '8'
+    uid: ihagrrep7cnr1413-8
+    url: /documents/ihagrrep7cnr1413/8/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '15'
+    uid: ihagrrep7cnr1413-15
+    url: /documents/ihagrrep7cnr1413/15/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
   - id: '102'
     uid: oe1bu9454-102
     url: /documents/oe1bu9454/102/
@@ -14251,9 +14451,49 @@ toplitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 torun:
-  docs: 5
-  span: 1799–1815
+  docs: 13
+  span: 1796–1815
   letters:
+  - id: '1'
+    uid: ihagrrep7cnr1413-1
+    url: /documents/ihagrrep7cnr1413/1/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '5'
+    uid: ihagrrep7cnr1413-5
+    url: /documents/ihagrrep7cnr1413/5/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 3
+  - id: '6'
+    uid: ihagrrep7cnr1413-6
+    url: /documents/ihagrrep7cnr1413/6/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 3
+  - id: '9'
+    uid: ihagrrep7cnr1413-9
+    url: /documents/ihagrrep7cnr1413/9/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '8'
+    uid: ihagrrep7cnr1413-8
+    url: /documents/ihagrrep7cnr1413/8/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '10'
+    uid: ihagrrep7cnr1413-10
+    url: /documents/ihagrrep7cnr1413/10/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '11'
+    uid: ihagrrep7cnr1413-11
+    url: /documents/ihagrrep7cnr1413/11/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
+  - id: '12'
+    uid: ihagrrep7cnr1413-12
+    url: /documents/ihagrrep7cnr1413/12/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 2
   - id: '44'
     uid: oe1bu14525-44
     url: /documents/oe1bu14525/44/
@@ -14331,7 +14571,7 @@ ungarn:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 venedig:
-  docs: 4
+  docs: 5
   span: 1796–1819
   letters:
   - id: '2'
@@ -14349,13 +14589,18 @@ venedig:
     url: /documents/ihagrrep7cnr1414/3/
     unit_label: I. HA GR, Rep. 7 C, Nr. 1414
     n: 1
+  - id: '13'
+    uid: ihagrrep7cnr1413-13
+    url: /documents/ihagrrep7cnr1413/13/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '1'
     uid: iiihamdaiiinr12366-1
     url: /documents/iiihamdaiiinr12366/1/
     unit_label: III. HA MdA, III. Nr. 12366
     n: 3
 warschau:
-  docs: 78
+  docs: 79
   span: 1241–1882
   letters:
   - id: '22'
@@ -14437,6 +14682,11 @@ warschau:
     uid: ihagrrep7cnr3570-1
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
+    n: 3
+  - id: '9'
+    uid: ihagrrep7cnr1413-9
+    url: /documents/ihagrrep7cnr1413/9/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
     n: 3
   - id: '29'
     uid: oe1bu14526-29
@@ -15471,7 +15721,7 @@ konstadt:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 breslau:
-  docs: 154
+  docs: 156
   span: 1796–1936
   letters:
   - id: '39'
@@ -15484,6 +15734,16 @@ breslau:
     url: /documents/ihagrrep7cnr3570/1/
     unit_label: I. HA GR, Rep. 7 C, Nr. 3570
     n: 5
+  - id: '2'
+    uid: ihagrrep7cnr1413-2
+    url: /documents/ihagrrep7cnr1413/2/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
+  - id: '4'
+    uid: ihagrrep7cnr1413-4
+    url: /documents/ihagrrep7cnr1413/4/
+    unit_label: I. HA GR, Rep. 7 C, Nr. 1413
+    n: 1
   - id: '10'
     uid: oe1bu14525-10
     url: /documents/oe1bu14525/10/

@@ -2601,3 +2601,10 @@ Thirteen saved files, imported 2026-12-13. Open:
 - **The fit where MapWarper points exist**: the marks pull the alignment away
   from them on the Słupca map of 1957 (38 m to 95 m at those points) and on
   Trójwiorstówki 1880 (188 m to 290 m).
+
+## I. HA GR, Rep. 7 C, Nr. 1413 (added 2026-12-13)
+
+- **Connection** `prusimski-wife-italy`: document 13 added as Claude's proposal (her account of her mother's death).
+- **Readings** left doubtful after the spot sheet: the word after "ungeachtet" on scan 0014 (the editor: "wird" or
+  "und"?), "Küchler", "vGaldenberg", "Jaronowek"; see the holding's notes.md.
+- **The division into fifteen documents** is Claude's, at the editor's word to decide it from the enclosures.

@@ -160,6 +160,8 @@ die 12.000 Dukaten der Ministerialakte, gestützt durch die Abschrift von Prusim
 Verschreibung, sind wahrscheinlich die richtige Summe, doch ist nicht bekannt, warum
 Triebenfeld eine andere Zahl schrieb.
 
+Auch sein Besitzrecht wurde früh bestritten: Als Michalinas Onkel im November 1796 die Güter ihrer Mutter für sie beanspruchte, ließ der Großkanzler sie unter Vormundschaft stellen ([die Verfügungen]({{ '/documents/ihagrrep7cnr1413/1/' | relative_url }})), und im März 1798 berichtete das Pupillenkollegium zu Posen, die Vormundschaft habe den Fürsten auf die kujawischen Güter verklagt ([sein Bericht]({{ '/documents/ihagrrep7cnr1413/12/' | relative_url }})).
+
 Auch von der anderen Seite wurde die Schenkung angefochten. Die noch minderjährige Michalina
 Prusimska klagte durch ihren Vormund vor der Regierung in Poznań (Posen) gegen
 Hohenlohe-Ingelfingen auf die Güter Brzyce, die sie als mütterliches Vermögen beanspruchte

@@ -145,7 +145,7 @@ memorandum of 1815 Triebenfeld recalled the pledge of Trąbczyn to Chełmski as 
 government file's 12,000 ducats, backed by the copy of Prusimski's own bond, is likely the
 right figure, though it is not known why Triebenfeld wrote a different sum.
 
-His title was challenged too. Michalina Prusimska, Antoni Prusimski's daughter and still a
+His title was challenged too. In November 1796, when Michalina's uncle claimed her mother's estates for her, the Grand Chancellor had her placed under guardianship ([the orders]({{ '/documents/ihagrrep7cnr1413/1/' | relative_url }})), and in March 1798 the court of wards at Posen reported that the guardians had sued the Prince for the Kuyavian estates ([its report]({{ '/documents/ihagrrep7cnr1413/12/' | relative_url }})). Michalina Prusimska, Antoni Prusimski's daughter and still a
 minor, sued him through her guardian before the Government at Poznań, the province's high
 court, for the Brzyce estates, which she claimed as her mother's property
 ([the Prince's letter]({{ '/documents/ihagrrep7cnr3709/3/' | relative_url }})). On her

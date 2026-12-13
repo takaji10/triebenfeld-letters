@@ -6598,3 +6598,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   otherwise** (Nr. 1413, 2026-12-13): "nicht anzurathen", twice, was "nicht unzurathen". Both readers
   had differed on it once; where one reading makes a negation senseless, look again.
 
+- **A new holding built step by step**: after the fold page's `courtbook.py folds`, run
+  `relabel_scans.py --apply`, `make_scan_derivatives.py`, then `match_scans` and `build_db` twice, or
+  the site's image links break. The German era pages link documents as `/documents/...`.
+- On this PC `verify_site.py` reports one link in `genealogy/node_modules` (a local folder, not in
+  the repository); `literature_index.py --check` also stopped here on 38 unruled spellings that no
+  holding added (2026-12-13): the site steps were run without it.
