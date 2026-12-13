@@ -1,0 +1,82 @@
+# The receiving office's marks, at the end of their page (intake/assemble.py).
+blocks:
+  - letter: '1'
+    page: '0002_a2'
+    first: '6 gl. Stpl.[?]'
+    lines: 3
+  - letter: '2'
+    page: '0003_a2'
+    first: 'd 29. Nov 96[?]'
+    lines: 3
+  - letter: '3'
+    page: '0004_a2'
+    first: 'Mund. u z. P. den 3. ejd'
+    lines: 3
+  - letter: '4'
+    page: '0005_a2'
+    first: 'd 20. Dec 96[?]'
+    lines: 4
+  - letter: '5'
+    page: '0006_a2'
+    first: '[...] 17[?]. De[?] 96[?]'
+    lines: 4
+  - letter: '6'
+    page: '0010_a2'
+    first: 'NB. Drey ggl.[?] ausgelegtes Porto für die'
+    lines: 6
+  - letter: '6'
+    page: '0011_a1'
+    first: 'acc. d. 6.'
+    lines: 2
+  - letter: '7'
+    page: '0011_a2'
+    first: 'p[?]. 16. febr 97[?]'
+    lines: 2
+  - letter: '8'
+    page: '0014_a2'
+    first: 'Mund. und befördl.[?] eodem'
+    lines: 3
+  - letter: '9'
+    page: '0015_a2'
+    first: 'g. 16. febr 97'
+    lines: 3
+  - letter: '9'
+    page: '0018_a1'
+    first: 'No 1068.'
+    lines: 1
+  - letter: '10'
+    page: '0019_a2'
+    first: '+ Gütern'
+    lines: 3
+  - letter: '11'
+    page: '0020_a2'
+    first: 'P. 615[?].'
+    lines: 1
+  - letter: '11'
+    page: '0021_a2'
+    first: 'gratis'
+    lines: 6
+  - letter: '12'
+    page: '0022_a2'
+    first: 'd. 8. Apr[?] 798[?]'
+    lines: 6
+  - letter: '12'
+    page: '0023_a1'
+    first: 'Origl.[?]'
+    lines: 1
+  - letter: '12'
+    page: '0024_a1'
+    first: '3970.'
+    lines: 1
+  - letter: '13'
+    page: '0027_a2'
+    first: 'Antenoia[?]'
+    lines: 4
+  - letter: '14'
+    page: '0029_a2'
+    first: 'd 20. Apr 98[?]'
+    lines: 3
+  - letter: '15'
+    page: '0030_a2'
+    first: 'Mund. u. z. P. d. 27ten ej:'
+    lines: 2

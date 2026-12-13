@@ -109,4 +109,15 @@ Claude settles each difference on an enlarged crop.
 Every written page of Nr. 1413 now has a settled reading. Still to do: the
 cover (0001), the spot sheet of doubtful words, the division into documents,
 and the joining of intake/reading/ into corpus.txt.
+- Draft and fair copy (the editor's point of 2026-12-13): the decree beside the
+  petition (0006) is written out on 0010 and 0011; 0020 is the draft of 0021.
+  The fair copy shows that the clerk's "Pr" looks like "N": "Prusinska" in the
+  note, and "Pruszynszk..[?]" on 0002 where both readers gave "Niadzyn..".
+
+## Documents (Claude's proposal, 2026-12-13; intake/assemble.py)
+
+15 documents, in file order. 0014 (reply of 18 February 1797) stands before
+the report of 10 February, as in the file. 0020 and 0021 are one document.
+0025 and 0026 (copy of the order of 25 October 1797) are kept with the report
+of 14 March 1798, which names it as an enclosure.
 
