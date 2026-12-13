@@ -6611,3 +6611,5 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   are done.
 - **The 1817 ministry fair hand** (Nr. 4680): two readers on five pages of a report differed only in
   the money sign ("rtl." / "rthl.") and one catchword.
+- **Brief readers to write after their FIRST page**: four readers cut off by the limit before
+  finishing page one saved nothing (2026-12-13); those that had written per page lost little.
