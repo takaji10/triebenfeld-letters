@@ -6545,3 +6545,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **A `new_place` label given an entry later** (2026-12-13): set `place:` in
   `labels.yml`, add the map item to the entry, and the importer keeps the link
   when the editor's next saved file still says `new_place`.
+- **Node is on the second PC** (the editor installed it, 2026-12-13, in
+  `C:/Program Files/nodejs`; a shell opened before needs that on its PATH).
+  `mobile_check.py` runs, and the labelling page can be click-tested in
+  headless Edge with the puppeteer-core it installs (a fresh profile, so the
+  editor's saved marks are not touched).
