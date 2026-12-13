@@ -5,15 +5,16 @@ status: extant
 kind: cemetery
 kind_text: Cemetery
 location:
-  text: at Zagórów
-  relation: in
+  text: southwest of the centre of Zagórów
+  relation: southwest-of
   relative_to: zagorowo
   belongs_to: null
-  precision: described
-  lat: null
-  lon: null
-text_en: The Lutheran (Evangelical) cemetery of Zagórów.
-additions_de: Der lutherische (evangelische) Friedhof von Zagórów.
+  precision: surveyed
+  lat: 52.161194
+  lon: 17.886389
+  check: "The editor's coordinates, 2026-12-13: 52°09'40.3\"N 17°53'11.0\"E"
+text_en: Lutheran (Evangelical) cemetery about 1 km southwest of the centre of Zagórów.
+additions_de: Lutherischer (evangelischer) Friedhof etwa 1 km südwestlich des Zentrums von Zagórów.
 names:
 - form: Zagórów Lutheran Cemetery
   year: null

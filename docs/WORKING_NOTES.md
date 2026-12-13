@@ -6541,3 +6541,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   The short list of 2026-12-08 left it out and read "cemetery" as "other",
   although the page still set it for a cemetery. When a type is dropped from
   the list, search the page for code that still sets it.
+
+- **A `new_place` label given an entry later** (2026-12-13): set `place:` in
+  `labels.yml`, add the map item to the entry, and the importer keeps the link
+  when the editor's next saved file still says `new_place`.

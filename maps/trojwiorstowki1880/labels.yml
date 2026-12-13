@@ -316,8 +316,8 @@ labels:
   skipped: null
 - id: trojwiorstowki1880-055
   role: place
-  place: null
-  new_place: Kopczyk
+  place: kopczyk
+  new_place: null
   form: Bn H. Kapczik
   point: [5164, 6033]
   trace:

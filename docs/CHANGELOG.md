@@ -6775,3 +6775,11 @@ sources-icon.html`).
   Sonnet reader agreeing).
 - `import_labels.py` works without the original images (crops from the tiles),
   and keeps the fields and head notes a session added to `labels.yml`.
+
+## 2026-12-13: places for everything labelled on the maps
+
+- The label tool has its Cemetery type again; gazetteer kind `mill` fills in Mill.
+- New entries: Zagórów Lutheran Cemetery (the editor's coordinates), Białobrzeg
+  Młyn, Wrąbczynek-Dwór, Kopczyk, Buda, Jasniczy, Hollendry. Fourteen labels
+  linked, two of them to entries that existed (Huta Trąbczyńska, Wielki-Bór
+  Obręb).

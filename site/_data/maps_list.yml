@@ -39,7 +39,7 @@
   maker: Theodor Philip von Pfau
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/447/0/-/658
-  n_places: 24
+  n_places: 25
   thumb: /assets/thumbs/map-vonpfau1770.jpg
 - slug: trabczyn1790
   cited_as: Trąbczyn 1790
@@ -69,7 +69,7 @@
   maker: Karol de Perthées
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/403/0/-/AK 102
-  n_places: 31
+  n_places: 32
   thumb: null
 - slug: zagorowo1799
   cited_as: Zagorowo 1799
@@ -121,7 +121,7 @@
   maker: David Gilly
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/6-1
-  n_places: 42
+  n_places: 43
   thumb: /assets/thumbs/map-gilly1802.jpg
 - slug: hollring1804
   cited_as: Hollring 1804
@@ -147,7 +147,7 @@
   maker: Daniel Gottlob Reymann
   holder: Biblioteka Narodowa, Warsaw
   reference: Sygn. ZZK S-5 070 A, sheet 283 (96) Peisern (the file's own name; ca. 1850)
-  n_places: 53
+  n_places: 56
   thumb: /assets/thumbs/map-reymann1834.jpg
 - slug: zagorow1841
   cited_as: Zagórów 1841
@@ -175,7 +175,7 @@
   maker: Karol Richter (the Russian General Staff)
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: Sygn. M.Pol. 47, Kol. I, Sek. II-III
-  n_places: 62
+  n_places: 64
   thumb: /assets/thumbs/map-richter1843.jpg
 - slug: kozlowski1861
   cited_as: Kozłowski 1861
@@ -206,7 +206,7 @@
   holder: null
   reference: 'Râd XVII List D (Mapster 1761425, Archiwum Map WIG); the series: Library of Congress, LCCN
     2017588176, G7010 s126 .R8'
-  n_places: 53
+  n_places: 54
   thumb: /assets/thumbs/map-trojwiorstowki1880.jpg
 - slug: mapadrogi1890
   cited_as: Mapa dróg 1890
@@ -219,7 +219,7 @@
   maker: null
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/491-93
-  n_places: 37
+  n_places: 38
   thumb: /assets/thumbs/map-mapadrogi1890.jpg
 - slug: pelzucki1896
   cited_as: Pełzucki 1896
@@ -235,7 +235,7 @@
   maker: Г. А. Пелзуцкій (G. A. Pełzucki)
   holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
   reference: AN-4456
-  n_places: 6
+  n_places: 7
   thumb: /assets/thumbs/map-pelzucki1896.jpg
 - slug: pelzucki1901
   cited_as: Pełzucki 1901
@@ -263,7 +263,7 @@
   maker: Reichsamt für Landesaufnahme
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: M.top.25-1578 (Zagorow) and the sheets' own signatures
-  n_places: 59
+  n_places: 60
   thumb: /assets/thumbs/map-messtischblatt1940.jpg
 - slug: bildplan1944
   cited_as: Bildplan 1944
@@ -289,7 +289,7 @@
   maker: Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: 53/992/0/2/M.p.502_1_4
-  n_places: 65
+  n_places: 66
   thumb: /assets/thumbs/map-slupca1957.jpg
 - slug: ams1962
   cited_as: Army Map Service 1962
@@ -302,5 +302,5 @@
   maker: Army Map Service, US Army
   holder: null
   reference: Series M751, Sheet 2722 II
-  n_places: 58
+  n_places: 59
   thumb: /assets/thumbs/map-ams1962.jpg

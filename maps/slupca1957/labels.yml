@@ -63,8 +63,8 @@ labels:
   skipped: null
 - id: slupca1957-012
   role: place
-  place: null
-  new_place: Wrąbczynek-Dwór
+  place: wrabczynek-dwor
+  new_place: null
   form: Wrąbczynek-Dwór
   point: [2028, 5024]
   trace:

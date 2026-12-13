@@ -423,8 +423,8 @@ labels:
   skipped: null
 - id: vonpfau1770-049
   role: place
-  place: null
-  new_place: Hollendry
+  place: hollendry-lukom
+  new_place: null
   form: Hollendry
   point: [2081, 5857]
   trace:

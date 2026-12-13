@@ -51,17 +51,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       ground lay. The labelling page already offers the ten cemeteries by name in its
       Place field (written "<title> [cemetery]"), with the type "Cemetery" filled in.
 
-- [ ] **Rule on the new places and doubtful points from your map labels of 12 December** (`t967-labels-2026-12-12-open-points`, decision). Your thirteen label files are on the site. Three names you labelled have no gazetteer
-      entry, so they have no place page: the mill Białobrzeg Młyn (Gilly 1802, Perthées
-      1798, Reymann 1834), Wrąbczynek-Dwór (the Army map of 1962, the Messtischblatt of
-      1940, the Słupca map of 1957) and Kopczyk (Reymann, Richter, Trójwiorstówki).
-      Three marks lie far from where the rest of their map puts them, which may mean the
-      wrong symbol was clicked or the gazetteer position is off: Michalinów on the roads
-      map of about 1890, Tarszewo on the Messtischblatt and Szetlewek on the Słupca map.
-      On the Słupca map and Trójwiorstówki, your MapWarper points alone lay the map over
-      the modern one more closely than with the marks added. Claude can leave the marks
-      out of the alignment on those two maps; they would still be shown.
-      Options: Add the three places, and leave the marks out of the alignment on those two maps / Add the three places, and keep the alignment as it is / Leave the places out for now
+- [ ] **Check three doubtful marks and the alignment of two maps** (`t967-labels-2026-12-12-open-points`, decision). Three of the marks you handed over on 12 December lie far from where the rest of their
+      map puts them, which may mean the wrong symbol was clicked or the gazetteer
+      position is off: Michalinów on the roads map of about 1890, Tarszewo on the
+      Messtischblatt of 1940 and Szetlewek on the Słupca map of 1957. On the Słupca map
+      and Trójwiorstówki 1880, your MapWarper points alone lay the old map over the
+      modern one more closely than with your marks added. Claude can leave the marks out
+      of the alignment on those two maps; the marks would still be shown.
+      Options: Leave the marks out of the alignment on those two maps / Keep the alignment as it is
 
 ## The reading guide to the court books
 

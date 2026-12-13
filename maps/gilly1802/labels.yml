@@ -767,8 +767,8 @@ labels:
   skipped: null
 - id: gilly1802-121
   role: place
-  place: null
-  new_place: Białobrzeg Młyn
+  place: bialobrzeg-mlyn
+  new_place: null
   form: Biallobrzeg M.
   point: [6160, 4053]
   trace:

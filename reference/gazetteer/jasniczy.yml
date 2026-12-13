@@ -1,0 +1,28 @@
+slug: jasniczy
+heading: Jasniczy
+register: null
+status: unknown
+kind: unknown
+kind_text: Place
+location:
+  text: west of Długa Górka
+  relation: west-of
+  relative_to: dluga-gorka
+  belongs_to: null
+  precision: from_map
+  lat: 52.1626
+  lon: 17.8303
+text_en: Place about 1.5 km west of Długa Górka. Only one map noted this feature (*Jasniczy*, Richter 1843), and a printing error leaves the name uncertain.
+additions_de: Ort etwa 1,5 km westlich von Długa Górka. Nur eine Karte verzeichnet ihn (*Jasniczy*, Richter 1843); wegen eines Druckfehlers ist der Name unsicher.
+names:
+- form: Jasniczy
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: richter1843
+  form: Jasniczy
+  note: null
+  label: richter1843-161
+footnotes: []

@@ -130,6 +130,14 @@ bialobrzeg:
   intro_en: ''
   intro_de: ''
   sources: []
+bialobrzeg-mlyn:
+  heading: Białobrzeg Młyn
+  heading_de: Białobrzeg Młyn
+  standfirst_en: Mill east of Pyzdry.
+  standfirst_de: Mühle.
+  intro_en: ''
+  intro_de: ''
+  sources: []
 bieganszczyzna:
   heading: Bieganszczyzna, Osada
   heading_de: Bieganszczyzna, Osada
@@ -262,6 +270,14 @@ brzyce:
   heading: Brzyce
   heading_de: Brzyce
   standfirst_en: Village.
+  standfirst_de: Dorf.
+  intro_en: ''
+  intro_de: ''
+  sources: []
+buda-wrabczynek:
+  heading: Buda
+  heading_de: Buda
+  standfirst_en: Village southeast of Wrąbczynkowskie Holendry.
   standfirst_de: Dorf.
   intro_en: ''
   intro_de: ''
@@ -666,6 +682,14 @@ holland:
   intro_en: ''
   intro_de: ''
   sources: []
+hollendry-lukom:
+  heading: Hollendry
+  heading_de: Hollendry
+  standfirst_en: Olęder settlement southeast of Łukom.
+  standfirst_de: Haulandsiedlung.
+  intro_en: ''
+  intro_de: ''
+  sources: []
 huta-lukomska:
   heading: Stara Huta Olędry
   heading_de: Stara Huta Olędry
@@ -719,6 +743,14 @@ jaryszki:
   heading_de: Jaryszki
   standfirst_en: Estate.
   standfirst_de: Gut.
+  intro_en: ''
+  intro_de: ''
+  sources: []
+jasniczy:
+  heading: Jasniczy
+  heading_de: Jasniczy
+  standfirst_en: Place west of Długa Górka.
+  standfirst_de: Ort.
   intro_en: ''
   intro_de: ''
   sources: []
@@ -887,6 +919,14 @@ konty:
   heading_de: Konty
   standfirst_en: Village.
   standfirst_de: Dorf.
+  intro_en: ''
+  intro_de: ''
+  sources: []
+kopczyk:
+  heading: Kopczyk
+  heading_de: Kopczyk
+  standfirst_en: Locale southwest of Łazińsk Drugi.
+  standfirst_de: Örtlichkeit.
   intro_en: ''
   intro_de: ''
   sources: []
@@ -2418,6 +2458,14 @@ wrabczynek:
   intro_en: ''
   intro_de: ''
   sources: []
+wrabczynek-dwor:
+  heading: Wrąbczynek-Dwór
+  heading_de: Wrąbczynek-Dwór
+  standfirst_en: Hamlet southwest of Wrąbczynek.
+  standfirst_de: Weiler.
+  intro_en: ''
+  intro_de: ''
+  sources: []
 wrabczynkowskie-holendry:
   heading: Wrąbczynkowskie Holendry
   heading_de: Wrąbczynkowskie Holendry
@@ -2453,7 +2501,7 @@ wymyslow:
 zagorow-cemetery:
   heading: Zagórów Lutheran Cemetery
   heading_de: Zagórów Lutheran Cemetery
-  standfirst_en: Cemetery.
+  standfirst_en: Cemetery southwest of the centre of Zagórów.
   standfirst_de: Friedhof.
   intro_en: ''
   intro_de: ''

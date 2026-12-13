@@ -1,0 +1,36 @@
+slug: kopczyk
+heading: Kopczyk
+register: null
+status: unknown
+kind: locale
+kind_text: Forester's house
+location:
+  text: southwest of Łazińsk Drugi
+  relation: southwest-of
+  relative_to: lazinsk-drugi
+  belongs_to: null
+  precision: from_map
+  lat: 52.0902
+  lon: 17.9307
+text_en: Forester's house about 2 km southwest of Łazińsk Drugi. *Kopczyk* (Reymann 1834); *Kar. Kopczyk* (Richter 1843); *Bn H. Kapczik* (Trójwiorstówki 1880).
+additions_de: Försterhaus etwa 2 km südwestlich von Łazińsk Drugi. *Kopczyk* (Reymann 1834); *Kar. Kopczyk* (Richter 1843); *Bn H. Kapczik* (Trójwiorstówki 1880).
+names:
+- form: Kopczyk
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: reymann1834
+  form: Kopczyk
+  note: null
+  label: reymann1834-077
+- map: richter1843
+  form: Kar. Kopczyk
+  note: null
+  label: richter1843-109
+- map: trojwiorstowki1880
+  form: Bn H. Kapczik
+  note: null
+  label: trojwiorstowki1880-055
+footnotes: []

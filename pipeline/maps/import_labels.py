@@ -290,6 +290,13 @@ def main():
         if old and old.get("form") == lb.get("form"):
             lb.update({k: v for k, v in old.items() if k not in FIELDS and k not in lb and k != "breaks"})
 
+    # A new_place a session has since given a gazetteer entry stays linked,
+    # though the saved file (or an older browser copy) still says new_place.
+    for lb in labels:
+        old = before.get(lb["id"])
+        if old and old.get("place") and lb.get("new_place") and not lb.get("place"):
+            lb["place"], lb["new_place"] = old["place"], None
+
     def geometry(l):
         return (l.get("point"), l.get("trace"), l.get("height"), l.get("breaks"))
 

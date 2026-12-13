@@ -96,11 +96,19 @@ bialobrzeg:
     url: /documents/oe1bu14526/25/
     unit_label: Oe 1 Bü 14526
     n: 1
+bialobrzeg-mlyn:
+  docs: 0
+  span: ''
+  letters: []
 bieganszczyzna:
   docs: 0
   span: ''
   letters: []
 biskupice-karczma:
+  docs: 0
+  span: ''
+  letters: []
+buda-wrabczynek:
   docs: 0
   span: ''
   letters: []
@@ -1804,6 +1812,10 @@ hagrowo:
   docs: 0
   span: ''
   letters: []
+hollendry-lukom:
+  docs: 0
+  span: ''
+  letters: []
 huta-lukomska:
   docs: 0
   span: ''
@@ -1845,6 +1857,10 @@ imielno:
     url: /documents/adwl85/2/
     unit_label: ADWł 85
     n: 1
+jasniczy:
+  docs: 0
+  span: ''
+  letters: []
 jeziorko:
   docs: 0
   span: ''
@@ -3194,6 +3210,10 @@ konin:
     url: /documents/app539680669/1/
     unit_label: APP 53/968/0/-/669
     n: 1
+kopczyk:
+  docs: 0
+  span: ''
+  letters: []
 kopojno:
   docs: 40
   span: 1240–1858
@@ -5985,6 +6005,10 @@ wrabczynek:
     url: /documents/app539680669/1/
     unit_label: APP 53/968/0/-/669
     n: 1
+wrabczynek-dwor:
+  docs: 0
+  span: ''
+  letters: []
 wrabczynkowskie-holendry:
   docs: 0
   span: ''

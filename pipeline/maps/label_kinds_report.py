@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).parent))
 
 # As in label_page.py and import_labels.py.
-KIND2SHOWS = {'cemetery': 'cemetery', 'village': 'village', 'town': 'town', 'city': 'town', 'hamlet': 'hamlet', 'settlement': 'hamlet',
+KIND2SHOWS = {'cemetery': 'cemetery', 'mill': 'mill', 'village': 'village', 'town': 'town', 'city': 'town', 'hamlet': 'hamlet', 'settlement': 'hamlet',
               'isolated-dwellings': 'hamlet', 'oleder-settlement': 'oleder-settlement', 'folwark': 'folwark',
               'tavern': 'tavern', 'water-mill': 'mill', 'windmill': 'mill', 'windmills': 'mill', 'forest': 'forest',
               'forest-precinct': 'forest', 'river': 'water', 'stream': 'water', 'field': 'field', 'hill': 'field',

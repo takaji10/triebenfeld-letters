@@ -808,8 +808,8 @@ labels:
   skipped: null
 - id: richter1843-109
   role: place
-  place: null
-  new_place: Kopczyk
+  place: kopczyk
+  new_place: null
   form: Kar. Kopczyk
   point: [6748, 10671]
   trace:
@@ -1140,8 +1140,8 @@ labels:
   skipped: null
 - id: richter1843-161
   role: place
-  place: null
-  new_place: Jasniczy
+  place: jasniczy
+  new_place: null
   form: Jasniczy
   point: [5623, 9130]
   trace:

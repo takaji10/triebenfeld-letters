@@ -24,7 +24,7 @@ ams1962:
   height: 17841
   rms_m: 348.17
   n_labels: 59
-  n_places: 58
+  n_places: 59
   labels:
   - id: ams1962-003
     role: place
@@ -1132,9 +1132,9 @@ ams1962:
     skipped: false
   - id: ams1962-105
     role: place
-    place: null
-    place_name: null
-    name: Wrąbczynek-Dwór
+    place: wrabczynek-dwor
+    place_name: Wrąbczynek-Dwór
+    name: null
     form: Wrąbczynek Dwór
     shows: hamlet
     shows_en: Hamlet
@@ -1147,7 +1147,7 @@ ams1962:
     lat: 52.165966
     lon: 17.816704
     refs: []
-    sort_name: Wrąbczynek Dwór
+    sort_name: Wrąbczynek-Dwór
     letter: null
     from: null
     to: null
@@ -1576,7 +1576,7 @@ gilly1802:
   height: 8112
   rms_m: 345.13
   n_labels: 43
-  n_places: 42
+  n_places: 43
   labels:
   - id: gilly1802-003
     role: place
@@ -2523,9 +2523,9 @@ gilly1802:
     skipped: false
   - id: gilly1802-121
     role: place
-    place: null
-    place_name: null
-    name: Białobrzeg Młyn
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
     form: Biallobrzeg M.
     shows: mill
     shows_en: Mill
@@ -2538,7 +2538,7 @@ gilly1802:
     lat: 52.179464
     lon: 17.75813
     refs: []
-    sort_name: Biallobrzeg M.
+    sort_name: Białobrzeg Młyn
     letter: null
     from: null
     to: null
@@ -3912,7 +3912,7 @@ mapadrogi1890:
   height: 14250
   rms_m: 676.84
   n_labels: 38
-  n_places: 37
+  n_places: 38
   labels:
   - id: mapadrogi1890-002
     role: place
@@ -4284,9 +4284,9 @@ mapadrogi1890:
     skipped: false
   - id: mapadrogi1890-036
     role: place
-    place: null
-    place_name: null
-    name: Stara Huta
+    place: huta-trabczynska
+    place_name: Huta Trąbczyńska
+    name: null
     form: Стара Гута
     shows: oleder-settlement
     shows_en: Olęder settlement
@@ -4299,7 +4299,7 @@ mapadrogi1890:
     lat: 52.107574
     lon: 17.938996
     refs: []
-    sort_name: Стара Гута
+    sort_name: Huta Trąbczyńska
     letter: null
     from: null
     to: null
@@ -4814,7 +4814,7 @@ messtischblatt1940:
   height: 22044
   rms_m: 305.5
   n_labels: 60
-  n_places: 59
+  n_places: 60
   labels:
   - id: messtischblatt1940-002
     role: place
@@ -5577,9 +5577,9 @@ messtischblatt1940:
     skipped: false
   - id: messtischblatt1940-071
     role: place
-    place: null
-    place_name: null
-    name: Wrąbczynek-Dwór
+    place: wrabczynek-dwor
+    place_name: Wrąbczynek-Dwór
+    name: null
     form: Wrąbczynek-Dwór
     shows: village
     shows_en: Village
@@ -6316,9 +6316,9 @@ pelzucki1896:
   view_rotation: 0
   width: 21715
   height: 14206
-  rms_m: 2.71
+  rms_m: 4.09
   n_labels: 7
-  n_places: 6
+  n_places: 7
   labels:
   - id: pelzucki1896-002
     role: place
@@ -6334,8 +6334,8 @@ pelzucki1896:
     - 9416
     - 4596
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-002.jpg
-    lat: 52.116919
-    lon: 17.905495
+    lat: 52.116982
+    lon: 17.905501
     refs: []
     sort_name: Glinianki
     letter: null
@@ -6357,8 +6357,8 @@ pelzucki1896:
     - 3791
     - 7739
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-004.jpg
-    lat: 52.104404
-    lon: 17.878442
+    lat: 52.104433
+    lon: 17.878445
     refs: []
     sort_name: Dziadolina
     letter: null
@@ -6380,8 +6380,8 @@ pelzucki1896:
     - 3704
     - 10034
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-006.jpg
-    lat: 52.097018
-    lon: 17.879664
+    lat: 52.097025
+    lon: 17.879665
     refs: []
     sort_name: Studzianka
     letter: null
@@ -6391,9 +6391,9 @@ pelzucki1896:
     skipped: false
   - id: pelzucki1896-008
     role: place
-    place: null
-    place_name: null
-    name: Wypalanki
+    place: wielki-bor-obreb
+    place_name: Wielki-Bór Obręb
+    name: null
     form: Выпалѣнки
     shows: forest
     shows_en: Forest
@@ -6403,10 +6403,10 @@ pelzucki1896:
     - 9934
     - 13576
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-008.jpg
-    lat: 52.088393
-    lon: 17.914753
+    lat: 52.088368
+    lon: 17.91475
     refs: []
-    sort_name: Выпалѣнки
+    sort_name: Wielki-Bór Obręb
     letter: null
     from: null
     to: null
@@ -6426,7 +6426,7 @@ pelzucki1896:
     - 17580
     - 11195
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-010.jpg
-    lat: 52.099349
+    lat: 52.099352
     lon: 17.952906
     refs: []
     sort_name: Trąbczyńskie Nowe Olędry
@@ -6449,8 +6449,8 @@ pelzucki1896:
     - 12508
     - 9820
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-012.jpg
-    lat: 52.101541
-    lon: 17.92544
+    lat: 52.101555
+    lon: 17.925441
     refs: []
     sort_name: Noga
     letter: null
@@ -6472,8 +6472,8 @@ pelzucki1896:
     - 10619
     - 6343
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-014.jpg
-    lat: 52.11185
-    lon: 17.913046
+    lat: 52.111897
+    lon: 17.913051
     refs: []
     sort_name: Grabina
     letter: null
@@ -11176,7 +11176,7 @@ perthees1798:
   height: 7536
   rms_m: 620.5
   n_labels: 32
-  n_places: 31
+  n_places: 32
   labels:
   - id: perthees1798-002
     role: place
@@ -11893,9 +11893,9 @@ perthees1798:
     skipped: false
   - id: perthees1798-064
     role: place
-    place: null
-    place_name: null
-    name: Białobrzeg Młyn
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
     form: Młyn Białobrzeg
     shows: mill
     shows_en: Mill
@@ -11908,7 +11908,7 @@ perthees1798:
     lat: 52.177314
     lon: 17.754246
     refs: []
-    sort_name: Młyn Białobrzeg
+    sort_name: Białobrzeg Młyn
     letter: null
     from: null
     to: null
@@ -11938,7 +11938,7 @@ reymann1834:
   height: 7260
   rms_m: 515.38
   n_labels: 56
-  n_places: 53
+  n_places: 56
   labels:
   - id: reymann1834-003
     role: place
@@ -12793,9 +12793,9 @@ reymann1834:
     skipped: false
   - id: reymann1834-077
     role: place
-    place: null
-    place_name: null
-    name: Kopczyk
+    place: kopczyk
+    place_name: Kopczyk
+    name: null
     form: Kopczyk
     shows: other
     shows_en: Other
@@ -13115,9 +13115,9 @@ reymann1834:
     skipped: false
   - id: reymann1834-106
     role: place
-    place: null
-    place_name: null
-    name: Buda
+    place: buda-wrabczynek
+    place_name: Buda
+    name: null
     form: Buda
     shows: village
     shows_en: Village
@@ -13184,9 +13184,9 @@ reymann1834:
     skipped: false
   - id: reymann1834-112
     role: place
-    place: null
-    place_name: null
-    name: Białobrzeg Młyn
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
     form: Białobrzeg M.
     shows: mill
     shows_en: Mill
@@ -13199,7 +13199,7 @@ reymann1834:
     lat: 52.178771
     lon: 17.756275
     refs: []
-    sort_name: Białobrzeg M.
+    sort_name: Białobrzeg Młyn
     letter: null
     from: null
     to: null
@@ -13252,7 +13252,7 @@ richter1843:
   height: 19915
   rms_m: 526.9
   n_labels: 65
-  n_places: 62
+  n_places: 64
   labels:
   - id: richter1843-003
     role: place
@@ -14245,9 +14245,9 @@ richter1843:
     skipped: false
   - id: richter1843-109
     role: place
-    place: null
-    place_name: null
-    name: Kopczyk
+    place: kopczyk
+    place_name: Kopczyk
+    name: null
     form: Kar. Kopczyk
     shows: other
     shows_en: Other
@@ -14260,7 +14260,7 @@ richter1843:
     lat: 52.092493
     lon: 17.92797
     refs: []
-    sort_name: Kar. Kopczyk
+    sort_name: Kopczyk
     letter: null
     from: null
     to: null
@@ -14659,9 +14659,9 @@ richter1843:
     skipped: false
   - id: richter1843-161
     role: place
-    place: null
-    place_name: null
-    name: Jasniczy
+    place: jasniczy
+    place_name: Jasniczy
+    name: null
     form: Jasniczy
     shows: unknown
     shows_en: Unknown
@@ -14773,7 +14773,7 @@ slupca1957:
   height: 8286
   rms_m: 380.78
   n_labels: 66
-  n_places: 65
+  n_places: 66
   labels:
   - id: slupca1957-003
     role: place
@@ -14846,9 +14846,9 @@ slupca1957:
     skipped: false
   - id: slupca1957-012
     role: place
-    place: null
-    place_name: null
-    name: Wrąbczynek-Dwór
+    place: wrabczynek-dwor
+    place_name: Wrąbczynek-Dwór
+    name: null
     form: Wrąbczynek-Dwór
     shows: hamlet
     shows_en: Hamlet
@@ -16693,7 +16693,7 @@ trojwiorstowki1880:
   height: 7173
   rms_m: 344.63
   n_labels: 54
-  n_places: 53
+  n_places: 54
   labels:
   - id: trojwiorstowki1880-003
     role: place
@@ -17088,9 +17088,9 @@ trojwiorstowki1880:
     skipped: false
   - id: trojwiorstowki1880-055
     role: place
-    place: null
-    place_name: null
-    name: Kopczyk
+    place: kopczyk
+    place_name: Kopczyk
+    name: null
     form: Bn H. Kapczik
     shows: other
     shows_en: Other
@@ -17103,7 +17103,7 @@ trojwiorstowki1880:
     lat: 52.08765
     lon: 17.940666
     refs: []
-    sort_name: Bn H. Kapczik
+    sort_name: Kopczyk
     letter: null
     from: null
     to: null
@@ -17986,7 +17986,7 @@ vonpfau1770:
   height: 8304
   rms_m: 1134.68
   n_labels: 25
-  n_places: 24
+  n_places: 25
   labels:
   - id: vonpfau1770-003
     role: place
@@ -18519,9 +18519,9 @@ vonpfau1770:
     skipped: false
   - id: vonpfau1770-049
     role: place
-    place: null
-    place_name: null
-    name: Hollendry
+    place: hollendry-lukom
+    place_name: Hollendry
+    name: null
     form: Hollendry
     shows: oleder-settlement
     shows_en: Olęder settlement

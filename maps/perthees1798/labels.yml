@@ -581,8 +581,8 @@ labels:
   skipped: null
 - id: perthees1798-064
   role: place
-  place: null
-  new_place: Białobrzeg Młyn
+  place: bialobrzeg-mlyn
+  new_place: null
   form: Młyn Białobrzeg
   point: [8580, 5394]
   trace:

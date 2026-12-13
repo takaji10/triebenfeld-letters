@@ -88,6 +88,13 @@ tier1:
   kind_de: Dorf
   german: ''
   historical: false
+- slug: bialobrzeg-mlyn
+  name: Białobrzeg Młyn
+  name_de: Białobrzeg Młyn
+  kind_en: Mill
+  kind_de: Mühle
+  german: ''
+  historical: false
 - slug: czarna-struga
   name: Biały
   name_de: Biały
@@ -112,6 +119,13 @@ tier1:
   kind_de: Kretscham
   german: ''
   historical: true
+- slug: buda-wrabczynek
+  name: Buda
+  name_de: Buda
+  kind_en: Village
+  kind_de: Dorf
+  german: ''
+  historical: false
 - slug: budy
   name: Budy
   name_de: Budy
@@ -288,6 +302,13 @@ tier1:
   sees:
   - slug: zagorowo
     name: Zagórów
+- slug: hollendry-lukom
+  name: Hollendry
+  name_de: Hollendry
+  kind_en: Olęder settlement
+  kind_de: Haulandsiedlung
+  german: ''
+  historical: false
 - slug: huta-lukomska
   name: Huta Łukomska
   name_de: Huta Łukomska
@@ -336,6 +357,13 @@ tier1:
   sees:
   - slug: anielewo
     name: Anielewo
+- slug: jasniczy
+  name: Jasniczy
+  name_de: Jasniczy
+  kind_en: Place
+  kind_de: Ort
+  german: ''
+  historical: false
 - slug: jeziorko
   name: Jeziorko
   name_de: Jeziorko
@@ -386,6 +414,13 @@ tier1:
   name_de: Konin
   kind_en: City
   kind_de: Stadt
+  german: ''
+  historical: false
+- slug: kopczyk
+  name: Kopczyk
+  name_de: Kopczyk
+  kind_en: Locale
+  kind_de: Örtlichkeit
   german: ''
   historical: false
 - slug: kopojno
@@ -1114,6 +1149,13 @@ tier1:
   name_de: Wrąbczynek
   kind_en: Village
   kind_de: Dorf
+  german: ''
+  historical: false
+- slug: wrabczynek-dwor
+  name: Wrąbczynek-Dwór
+  name_de: Wrąbczynek-Dwór
+  kind_en: Hamlet
+  kind_de: Weiler
   german: ''
   historical: false
 - slug: wrabczynkowskie-holendry

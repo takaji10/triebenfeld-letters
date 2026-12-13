@@ -684,8 +684,8 @@ labels:
   skipped: null
 - id: reymann1834-077
   role: place
-  place: null
-  new_place: Kopczyk
+  place: kopczyk
+  new_place: null
   form: Kopczyk
   point: [6333, 4780]
   trace:
@@ -941,8 +941,8 @@ labels:
   skipped: null
 - id: reymann1834-106
   role: place
-  place: null
-  new_place: Buda
+  place: buda-wrabczynek
+  new_place: null
   form: Buda
   point: [5249, 4019]
   trace:
@@ -995,8 +995,8 @@ labels:
   skipped: null
 - id: reymann1834-112
   role: place
-  place: null
-  new_place: Białobrzeg Młyn
+  place: bialobrzeg-mlyn
+  new_place: null
   form: Białobrzeg M.
   point: [4772, 3884]
   trace:

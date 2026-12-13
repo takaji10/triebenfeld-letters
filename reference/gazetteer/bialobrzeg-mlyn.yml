@@ -1,0 +1,36 @@
+slug: bialobrzeg-mlyn
+heading: Białobrzeg Młyn
+register: null
+status: unknown
+kind: mill
+kind_text: Mill
+location:
+  text: east of Pyzdry
+  relation: east-of
+  relative_to: pyzdry
+  belongs_to: null
+  precision: from_map
+  lat: 52.1785
+  lon: 17.7561
+text_en: Mill about 5 km east of Pyzdry. *Młyn Białobrzeg* (Perthées 1798); *Biallobrzeg M.* (Gilly 1802); *Białobrzeg M.* (Reymann 1834).
+additions_de: Mühle etwa 5 km östlich von Pyzdry. *Młyn Białobrzeg* (Perthées 1798); *Biallobrzeg M.* (Gilly 1802); *Białobrzeg M.* (Reymann 1834).
+names:
+- form: Białobrzeg Młyn
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: gilly1802
+  form: Biallobrzeg M.
+  note: null
+  label: gilly1802-121
+- map: perthees1798
+  form: Młyn Białobrzeg
+  note: null
+  label: perthees1798-064
+- map: reymann1834
+  form: Białobrzeg M.
+  note: null
+  label: reymann1834-112
+footnotes: []

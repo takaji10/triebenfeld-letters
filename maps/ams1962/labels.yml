@@ -873,8 +873,8 @@ labels:
   skipped: null
 - id: ams1962-105
   role: place
-  place: null
-  new_place: Wrąbczynek-Dwór
+  place: wrabczynek-dwor
+  new_place: null
   form: Wrąbczynek Dwór
   point: [6294, 5416]
   trace:

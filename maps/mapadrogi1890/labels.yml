@@ -349,8 +349,8 @@ labels:
   form_standard: Olędry Michalinówo
 - id: mapadrogi1890-036
   role: place
-  place: null
-  new_place: Stara Huta
+  place: huta-trabczynska
+  new_place: null
   form: Стара Гута
   point: [4651, 10478]
   trace:

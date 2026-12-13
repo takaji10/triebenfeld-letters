@@ -280,7 +280,7 @@ var KIND2SHOWS = {village:"village", town:"town", city:"town",
   hamlet:"hamlet", settlement:"hamlet", "isolated-dwellings":"hamlet", "oleder-settlement":"oleder-settlement",
   folwark:"folwark", tavern:"tavern", "water-mill":"mill", windmill:"mill", windmills:"mill",
   forest:"forest", "forest-precinct":"forest", river:"water", stream:"water",
-  field:"field", hill:"field", mound:"field", mounds:"field", cemetery:"cemetery", unknown:"unknown"};
+  mill:"mill", field:"field", hill:"field", mound:"field", mounds:"field", cemetery:"cemetery", unknown:"unknown"};
 var PLKEYS = null; // retired 2026-11-06 (the editor's clarification: the want was accent-insensitive matching, not letter insertion)
 var LSKEY = "maplabels:" + KEY;
 

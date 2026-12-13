@@ -1,0 +1,36 @@
+slug: wrabczynek-dwor
+heading: Wrąbczynek-Dwór
+register: null
+status: unknown
+kind: hamlet
+kind_text: Hamlet
+location:
+  text: southwest of Wrąbczynek
+  relation: southwest-of
+  relative_to: wrabczynek
+  belongs_to: null
+  precision: from_map
+  lat: 52.17386
+  lon: 17.816
+text_en: Small settlement just southwest of Wrąbczynek. *Wrąbczynek-Dwór* (Messtischblatt 1940, Słupca 1957); *Wrąbczynek Dwór* (Army Map Service 1962).
+additions_de: Kleine Siedlung unmittelbar südwestlich von Wrąbczynek. *Wrąbczynek-Dwór* (Messtischblatt 1940, Słupca 1957); *Wrąbczynek Dwór* (Army Map Service 1962).
+names:
+- form: Wrąbczynek-Dwór
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: ams1962
+  form: Wrąbczynek Dwór
+  note: null
+  label: ams1962-105
+- map: messtischblatt1940
+  form: Wrąbczynek-Dwór
+  note: null
+  label: messtischblatt1940-071
+- map: slupca1957
+  form: Wrąbczynek-Dwór
+  note: null
+  label: slupca1957-012
+footnotes: []

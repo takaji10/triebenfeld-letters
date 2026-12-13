@@ -377,6 +377,45 @@ bialobrzeg:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-111
+bialobrzeg-mlyn:
+  appearances:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Młyn Białobrzeg
+    note: null
+    label: perthees1798-064
+    crop: /assets/maps/crops/perthees1798/perthees1798-064.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Biallobrzeg M.
+    note: null
+    label: gilly1802-121
+    crop: /assets/maps/crops/gilly1802/gilly1802-121.jpg
+    refs: []
+  - map: reymann1834
+    cited_as: Reymann 1834
+    year: 1834
+    in_project: true
+    form: Białobrzeg M.
+    note: null
+    label: reymann1834-112
+    crop: /assets/maps/crops/reymann1834/reymann1834-112.jpg
+    refs: []
+  maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-064
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-121
+  - map: reymann1834
+    cited_as: Reymann 1834
+    label: reymann1834-112
 bieganszczyzna:
   appearances:
   - map: richter1843
@@ -440,6 +479,21 @@ biskupice-karczma:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-003
+buda-wrabczynek:
+  appearances:
+  - map: reymann1834
+    cited_as: Reymann 1834
+    year: 1834
+    in_project: true
+    form: Buda
+    note: null
+    label: reymann1834-106
+    crop: /assets/maps/crops/reymann1834/reymann1834-106.jpg
+    refs: []
+  maps_on_site:
+  - map: reymann1834
+    cited_as: Reymann 1834
+    label: reymann1834-106
 budy:
   appearances:
   - map: lukom1766
@@ -1495,6 +1549,21 @@ gradzyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-023
+hollendry-lukom:
+  appearances:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    year: 1770
+    in_project: true
+    form: Hollendry
+    note: null
+    label: vonpfau1770-049
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-049.jpg
+    refs: []
+  maps_on_site:
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    label: vonpfau1770-049
 huta-lukomska:
   appearances:
   - map: lukom1766
@@ -1638,6 +1707,15 @@ huta-trabczynska:
     label: trojwiorstowki1880-046
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-046.jpg
     refs: []
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    year: 1890
+    in_project: true
+    form: Стара Гута
+    note: null
+    label: mapadrogi1890-036
+    crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-036.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -1678,6 +1756,9 @@ huta-trabczynska:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-046
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    label: mapadrogi1890-036
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-015
@@ -1861,6 +1942,21 @@ imielno:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-041
+jasniczy:
+  appearances:
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Jasniczy
+    note: null
+    label: richter1843-161
+    crop: /assets/maps/crops/richter1843/richter1843-161.jpg
+    refs: []
+  maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-161
 jeziorko:
   appearances:
   - map: richter1843
@@ -2017,6 +2113,45 @@ kolonia-wrabczyn:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-008
+kopczyk:
+  appearances:
+  - map: reymann1834
+    cited_as: Reymann 1834
+    year: 1834
+    in_project: true
+    form: Kopczyk
+    note: null
+    label: reymann1834-077
+    crop: /assets/maps/crops/reymann1834/reymann1834-077.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kar. Kopczyk
+    note: null
+    label: richter1843-109
+    crop: /assets/maps/crops/richter1843/richter1843-109.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Bn H. Kapczik
+    note: null
+    label: trojwiorstowki1880-055
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-055.jpg
+    refs: []
+  maps_on_site:
+  - map: reymann1834
+    cited_as: Reymann 1834
+    label: reymann1834-077
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-109
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-055
 kopojno:
   appearances:
   - map: vonpfau1770
@@ -6427,6 +6562,15 @@ wielki-bor-obreb:
     label: kozlowski1861-061
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-061.jpg
     refs: []
+  - map: pelzucki1896
+    cited_as: Pełzucki 1896
+    year: 1896
+    in_project: true
+    form: Выпалѣнки
+    note: null
+    label: pelzucki1896-008
+    crop: /assets/maps/crops/pelzucki1896/pelzucki1896-008.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -6440,6 +6584,9 @@ wielki-bor-obreb:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-023
+  - map: pelzucki1896
+    cited_as: Pełzucki 1896
+    label: pelzucki1896-008
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-117
@@ -6890,6 +7037,45 @@ wrabczynek:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-109
+wrabczynek-dwor:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Wrąbczynek-Dwór
+    note: null
+    label: messtischblatt1940-071
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-071.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Wrąbczynek-Dwór
+    note: null
+    label: slupca1957-012
+    crop: /assets/maps/crops/slupca1957/slupca1957-012.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Wrąbczynek Dwór
+    note: null
+    label: ams1962-105
+    crop: /assets/maps/crops/ams1962/ams1962-105.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-071
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-012
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-105
 wrabczynkowskie-holendry:
   appearances:
   - map: vonpfau1770

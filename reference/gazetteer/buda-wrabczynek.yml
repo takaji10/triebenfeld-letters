@@ -1,0 +1,28 @@
+slug: buda-wrabczynek
+heading: Buda
+register: null
+status: unknown
+kind: village
+kind_text: Village
+location:
+  text: southeast of Wrąbczynkowskie Holendry
+  relation: southeast-of
+  relative_to: wrabczynkowskie-holendry
+  belongs_to: null
+  precision: from_map
+  lat: 52.1631
+  lon: 17.8105
+text_en: Village about 1 km southeast of Wrąbczynkowskie Holendry. Only one map noted this feature (Reymann 1834).
+additions_de: Dorf etwa 1 km südöstlich von Wrąbczynkowskie Holendry. Nur eine Karte verzeichnet den Ort (Reymann 1834).
+names:
+- form: Buda
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: reymann1834
+  form: Buda
+  note: null
+  label: reymann1834-106
+footnotes: []

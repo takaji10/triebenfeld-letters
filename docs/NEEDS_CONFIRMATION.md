@@ -2586,10 +2586,14 @@ was changed on a page before you ruled:
 
 Thirteen saved files, imported 2026-12-13. Open:
 
-- **New places with no gazetteer entry**: Białobrzeg Młyn, a mill (Gilly
-  1802, Perthées 1798, Reymann 1834); Wrąbczynek-Dwór (AMS 1962,
-  Messtischblatt 1940, Słupca 1957); Kopczyk (Reymann 1834, Richter 1843,
-  Trójwiorstówki 1880).
+- **SETTLED 2026-12-13 (the editor: a page for everything labelled)**: entries
+  made for Białobrzeg Młyn, Wrąbczynek-Dwór, Kopczyk, Buda (Reymann),
+  Jasniczy (Richter) and the unnamed Hollendry (von Pfau); positions from the
+  map fits (`from_map`). **Claude's identifications, the editor's to overturn**:
+  the roads map's Стара Гута = Huta Trąbczyńska (within 0.6 km of its mark on
+  most maps, 7 km or more from Huta Łukomska); Pełzucki's Выпалѣнки = the
+  Wypalanki district of Wielki-Bór Obręb (the editor's ruling for Kozłowski).
+  The Łukom plan's *Tres mansi* is writing about land, so no entry.
 - **Flagged points**: Michalinów on the roads map of about 1890 (3.0 km),
   Tarszewo on the Messtischblatt (939 m), Szetlewek on the Słupca map of
   1957 (1.3 km).

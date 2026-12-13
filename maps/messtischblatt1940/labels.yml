@@ -620,8 +620,8 @@ labels:
   skipped: null
 - id: messtischblatt1940-071
   role: place
-  place: null
-  new_place: Wrąbczynek-Dwór
+  place: wrabczynek-dwor
+  new_place: null
   form: Wrąbczynek-Dwór
   point: [10230, 3213]
   trace:
