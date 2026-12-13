@@ -138,3 +138,12 @@ in the file sent with another is the copy of the orders of 25 October 1797
 document. The French petition (0027, 0028) was sent to Posen with the order of
 1 March and returned with the report, but it is her own letter, with its own
 date, and filed apart: its own document. Fifteen documents.
+
+### Translation, summaries and claim check (2026-12-13)
+
+English in intake/translation/ (english.txt), summaries in intake/summaries.txt,
+the claim check in intake/claim_check.yml (Sonnet: 78 statements; 10 overstated,
+5 unsupported, all weakened or cut). The check found the sense reversed in two
+places: "nicht anzurathen" on 0014 and 0019 is "nicht unzurathen" on the page
+("u" read as "a"); corrected.
+

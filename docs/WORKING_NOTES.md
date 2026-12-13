@@ -6594,3 +6594,7 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   Nr. 1413, 2026-12-13): "Goetz", read by every reader under the Berlin drafts, is Goldbeck's. Put a
   recurring signature on the spot sheet, one row for all. Document counts: decide enclosures from the
   text's own references (the editor left that to Claude).
+- **A claim check that says the text means the opposite is a reading error until the page says
+  otherwise** (Nr. 1413, 2026-12-13): "nicht anzurathen", twice, was "nicht unzurathen". Both readers
+  had differed on it once; where one reading makes a negation senseless, look again.
+

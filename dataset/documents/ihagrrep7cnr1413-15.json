@@ -84,7 +84,7 @@
     30,
     31
    ],
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "office_lines": [
     30,
     31
@@ -105,7 +105,7 @@
    "surface": "Prusimska",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 958,
    "doc_line": 3
   },
@@ -116,7 +116,7 @@
    "surface": "Prusimska",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 962,
    "doc_line": 7
   }
@@ -131,7 +131,7 @@
    "surface": "Berlin",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 956,
    "doc_line": 1
   },
@@ -142,7 +142,7 @@
    "surface": "Dresden",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 960,
    "doc_line": 5
   },
@@ -153,7 +153,7 @@
    "surface": "Süd Preußen",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 961,
    "doc_line": 6
   },
@@ -164,7 +164,7 @@
    "surface": "Posen",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 969,
    "doc_line": 14
   },
@@ -175,7 +175,7 @@
    "surface": "Posen",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 973,
    "doc_line": 18
   },
@@ -186,7 +186,7 @@
    "surface": "Südpreußen",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 979,
    "doc_line": 24
   },
@@ -197,15 +197,20 @@
    "surface": "Berlin",
    "page": 1,
    "page_id": "0030_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2.jpg",
    "line": 983,
    "doc_line": 28
   }
  ],
- "translation_status": "untranslated",
- "translation": [],
- "text_english": "",
- "summary_en": "",
- "summary_de": "",
+ "translation_status": "draft",
+ "translation": [
+  {
+   "page": 1,
+   "en": "Berlin, 24 April 1798.\nTo\nMichalina von [uncertain: Prusimska]\nat\nDresden.\nSouth Prussia.\nMichalina von [uncertain: Prusimska] is hereby given as a resolution, on the representation concerning the securing of her parental property which she submitted on the 17th of February immediately to His Majesty the King, and likewise on that submitted here on the 22nd of March of this year, that, following a report made on this by the Court of Wards at Poznań at its request, the necessary orders for the petitioner's good have already been issued, the result of which she is therefore to await, and about which she is in future to seek information from the curator appointed for her at Poznań, criminal-court councillor Künzel.\nAs for the pardon of her father which the petitioner at the same time desires, the matter, according to the files and the punishable acts of which he made himself guilty in the insurrection in South Prussia, does not stand in such a way that a proposal in accordance with the petitioner's wishes could be made on it to His Royal Majesty.\nBerlin, 24 April 1798.\nBy order.\nGoldbeck\nFair copy and to the post on the 27th of the same:\n[uncertain: Vil]."
+  }
+ ],
+ "text_english": "Berlin, 24 April 1798.\nTo\nMichalina von [uncertain: Prusimska]\nat\nDresden.\nSouth Prussia.\nMichalina von [uncertain: Prusimska] is hereby given as a resolution, on the representation concerning the securing of her parental property which she submitted on the 17th of February immediately to His Majesty the King, and likewise on that submitted here on the 22nd of March of this year, that, following a report made on this by the Court of Wards at Poznań at its request, the necessary orders for the petitioner's good have already been issued, the result of which she is therefore to await, and about which she is in future to seek information from the curator appointed for her at Poznań, criminal-court councillor Künzel.\nAs for the pardon of her father which the petitioner at the same time desires, the matter, according to the files and the punishable acts of which he made himself guilty in the insurrection in South Prussia, does not stand in such a way that a proposal in accordance with the petitioner's wishes could be made on it to His Royal Majesty.\nBerlin, 24 April 1798.\nBy order.\nGoldbeck\nFair copy and to the post on the 27th of the same:\n[uncertain: Vil].",
+ "summary_en": "Goldbeck's draft answer to Michalina, Berlin, 24 April 1798. The necessary orders for her good have been issued on the report of the Court of Wards at Posen; she is to await the result and ask her curator there, Künzel. Her father cannot be recommended to the King for pardon, on account of his punishable acts in the rising.",
+ "summary_de": "Goldbecks Konzept der Antwort an Michalina, Berlin, 24. April 1798. Auf den Bericht des Pupillenkollegiums zu Posen sind die nötigen Verfügungen zu ihrem Besten ergangen; sie soll den Erfolg abwarten und sich bei ihrem dortigen Kurator Künzel erkundigen. Für eine Begnadigung ihres Vaters kann dem König wegen dessen strafbarer Handlungen im Aufstand kein Antrag gemacht werden.",
  "reading": {}
 }

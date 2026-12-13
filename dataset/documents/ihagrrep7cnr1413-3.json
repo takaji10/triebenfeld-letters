@@ -71,7 +71,7 @@
     38,
     39
    ],
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0004_a2.jpg",
    "office_lines": [
     37,
     38,
@@ -94,7 +94,7 @@
    "surface": "Hoym",
    "page": 1,
    "page_id": "0004_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0004_a2.jpg",
    "line": 112,
    "doc_line": 3
   }
@@ -109,15 +109,20 @@
    "surface": "Berlin",
    "page": 1,
    "page_id": "0004_a2",
-   "scan": "",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0004_a2.jpg",
    "line": 110,
    "doc_line": 1
   }
  ],
- "translation_status": "untranslated",
- "translation": [],
- "text_english": "",
- "summary_en": "",
- "summary_de": "",
+ "translation_status": "draft",
+ "translation": [
+  {
+   "page": 1,
+   "en": "Berlin, 2 December 1796.\n\nTo\n[uncertain: His Excellency the Minister of State] Count von Hoym\n\nIn most respectful answer to Your Excellency's esteemed letter of the 19th of last month I must remark that the confiscation judgment given has awarded to the Treasury only the estates and the own property of von Prusimski, but that those estates which Count von Skarbek claims for his minor niece are such as are said to have belonged to the married lady von Prusimska as her private property, and after her death to have passed to this her daughter by right of inheritance.\nThe confiscation judgment against von Prusimski could not be extended to such estates; and if they had in fact been disposed of by His Royal Majesty, of which, however, I find no definite information in my files, nothing would remain but for the Treasury, representing its donee, still to bring the action for confiscation now against von Prusimska or her heirs, in so far as she had made herself guilty of actual participation in her husband's crimes and of a punishable failure to appear in response to the public summonses.\nI therefore most respectfully leave it to Your Excellency whether it would not be well to have the necessary information on the circumstances that would ground such an action, on account of which the Treasury's rights were already reserved in the order of the 10th of last month, gathered from now on by the competent Chamber and the officers of the Treasury.\nGoldbeck\n\nFair copy and to the post on the 3rd of the same\nReceived.\nVol. XII. To the files"
+  }
+ ],
+ "text_english": "Berlin, 2 December 1796.\n\nTo\n[uncertain: His Excellency the Minister of State] Count von Hoym\n\nIn most respectful answer to Your Excellency's esteemed letter of the 19th of last month I must remark that the confiscation judgment given has awarded to the Treasury only the estates and the own property of von Prusimski, but that those estates which Count von Skarbek claims for his minor niece are such as are said to have belonged to the married lady von Prusimska as her private property, and after her death to have passed to this her daughter by right of inheritance.\nThe confiscation judgment against von Prusimski could not be extended to such estates; and if they had in fact been disposed of by His Royal Majesty, of which, however, I find no definite information in my files, nothing would remain but for the Treasury, representing its donee, still to bring the action for confiscation now against von Prusimska or her heirs, in so far as she had made herself guilty of actual participation in her husband's crimes and of a punishable failure to appear in response to the public summonses.\nI therefore most respectfully leave it to Your Excellency whether it would not be well to have the necessary information on the circumstances that would ground such an action, on account of which the Treasury's rights were already reserved in the order of the 10th of last month, gathered from now on by the competent Chamber and the officers of the Treasury.\nGoldbeck\n\nFair copy and to the post on the 3rd of the same\nReceived.\nVol. XII. To the files",
+ "summary_en": "Goldbeck's draft answer to Hoym, Berlin, 2 December 1796. The confiscation judgment gave the Treasury only Prusimski's own estates and property, while the estates Skarbek claims are said to have been his wife's and to have passed to her daughter. The judgment cannot be extended to them. If the King has nevertheless given them away, the Treasury, standing in for the man who received them, would have to sue the mother's heirs for confiscation, if she took part in her husband's offences. Goldbeck asks Hoym to have the evidence for such an action gathered.",
+ "summary_de": "Goldbecks Konzept der Antwort an Hoym, Berlin, 2. Dezember 1796. Das Konfiskationsurteil hat dem Fiskus nur Prusimskis eigene Güter und Vermögen zugesprochen; die von Skarbek beanspruchten Güter sollen dagegen seiner Frau gehört und auf die Tochter übergegangen sein. Auf sie lässt sich das Urteil nicht ausdehnen. Hat der König dennoch über sie verfügt, so müsste der Fiskus in Vertretung des Beschenkten noch gegen die Erben der Mutter auf Konfiskation klagen, wenn sie an den Verbrechen ihres Mannes teilgenommen hat. Goldbeck bittet Hoym, die Unterlagen für eine solche Klage einziehen zu lassen.",
  "reading": {}
 }

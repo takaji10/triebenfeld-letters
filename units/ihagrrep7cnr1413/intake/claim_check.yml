@@ -1,0 +1,361 @@
+documents:
+  "1":
+    statements:
+      - claim: "Three orders drafted on one sheet for the Grand Chancellor Goldbeck, Berlin, 10 November 1796."
+        verdict: SUPPORTED
+        evidence: "Berlin d. 10t Novbr. 1796; An die Regierungs Deputation zu Thorn; An den Caspar Gr. v Skarbeck; An des p. Herrn Grafen v Hoym; signed Goldbeck"
+        note: "The title Grand Chancellor is not in this document's text (it is in documents 2 and 7)."
+      - claim: "Count Caspar von Skarbek has claimed, for the minor daughter of Antoni Prusimski, the estates Brzezie, Dubielewo and Jaranoweck as her dead mother's property, and has lodged claims of his own."
+        verdict: SUPPORTED
+        evidence: "was der Caspar Graf v Skarbeck wg der auf die Güter Brzezie, Dubielewo und Jaranoweck[?] ... angeblich zustehend Eigenthums- und ihm selbst competirenden Real Ansprüche; die Mutter der Curandin der Anzeige nach verstorben"
+      - claim: "The Government Deputation at Toruń is to place the girl under guardianship, but not with Skarbek, who says he is her creditor."
+        verdict: SUPPORTED
+        evidence: "sofort unter Curatel gesetzt ... wozu jedoch der Graf v Skarbeck nicht wird genommen werden kön, da er selbst Creditor der Curandin zu seyn behauptet"
+      - claim: "It is to make him produce the deeds, and to inform the Treasury, which may claim the ownership and use of the estates for as long as her father lives."
+        verdict: SUPPORTED
+        evidence: "die Urkunden ... herbey schaffe; Dem Fisco aber muß davon Nachricht gegeben, und sodann abgewartet werden: ob dieser auf das Eigenthum u. den Nießbrauch der Güter, so lange der Prudzynski am Leben ist, rechtliche Ansprüche formiren werde"
+      - claim: "Skarbek is told to hand in his documents."
+        verdict: SUPPORTED
+        evidence: "daß er die allegirt Documente fordersamst herbey zu schaffen und der Deputation einzureichen habe"
+      - claim: "The South Prussian minister Count von Hoym is informed of the claim in case anyone asks the King to dispose of the estates before it is cleared up."
+        verdict: SUPPORTED
+        evidence: "Falls etwa in der Zwischenzeit und ehe dieselbe ins Licht gesetzt ist ... Dispositiones über die Güter irgend woher bey Sr. Kgl. May: angebracht werden müßte"
+        note: "'South Prussian minister' is an identification, not in this document's text."
+  "2":
+    statements:
+      - claim: "Hoym to Goldbeck, Wrocław, 19 November 1796."
+        verdict: SUPPORTED
+        evidence: "Breslau den 19ten Novbr: 1796. Hoym[?]; An ... Herrn von Goldbeck Excellenz"
+      - claim: "He thanks Goldbeck for the news of Count Skarbek's claim for the daughter of the insurgent Prusimski."
+        verdict: SUPPORTED
+        evidence: "für die ... Communication von der Vorstellung des Grafen v. Skarbek wegen des angeblichen Eigenthums-Anspruchs der minorennen Tochter des ausgetretenen Insurgenten ... den verbindlichsten Dank abstatte"
+      - claim: "The King has already given away all the Prusimski estates, among others to Lieutenant General von Bischofswerder, to the Prince of Hohenlohe and to Colonel von Sanitz."
+        verdict: SUPPORTED
+        evidence: "über sämtliche v. Pruszinskische Güter bereits zum Vorteil verschiedener Donatarien, z. B. ... disponirt haben"
+  "3":
+    statements:
+      - claim: "Goldbeck's draft answer to Hoym, Berlin, 2 December 1796."
+        verdict: SUPPORTED
+        evidence: "Berlin den 2ten Decbr: 1796. An dHn EtMl[?] Grafen von Hoym; Goldbeck"
+      - claim: "The confiscation judgment gave the Treasury only Prusimski's own estates and property, while the estates Skarbek claims are said to have been his wife's and to have passed to her daughter."
+        verdict: SUPPORTED
+        evidence: "nur die Güther und das eigne Vermögen des von Pruszinski dem Fisco zuerkannt habe ... zugestanden haben, und nach deren Tode auf diese ihre Tochter durch Erbrecht übergegang seyn sollen"
+      - claim: "The judgment cannot be extended to them."
+        verdict: SUPPORTED
+        evidence: "Auf solche Güter würde das von Pruszynskische Confiscations Urtel nicht extendirt werden können"
+      - claim: "If the King has nevertheless given them away, the Treasury, standing in for the man who received them, would have to sue the mother's heirs for confiscation, if she took part in her husband's offences."
+        verdict: OVERSTATED
+        evidence: "in so fern Erstere sich einer würkl. Theilnahme an den Verbrechen ihres Mannes und eines strafbaren Ausbleibens auf die ergangen Patente schuldig gemacht hätte (two conditions; the summary gives one)"
+        proposed_en:
+          old: "if she took part in her husband's offences."
+          new: "if she took part in her husband's offences and culpably stayed away despite the summonses."
+        proposed_de:
+          old: "wenn sie an den Verbrechen ihres Mannes teilgenommen hat."
+          new: "wenn sie an den Verbrechen ihres Mannes teilgenommen hat und auf die Patente strafbar ausgeblieben ist."
+      - claim: "Goldbeck asks Hoym to have the evidence for such an action gathered."
+        verdict: OVERSTATED
+        evidence: "Ew p stelle daher ergebenst anheim: ob es nicht gut seyn mögte ... die erforderlichen Nachrichten schon von nun an einziehen zu laßen (a suggestion left to Hoym)"
+        proposed_en:
+          old: "Goldbeck asks Hoym to have the evidence for such an action gathered."
+          new: "Goldbeck suggests that Hoym might have the evidence for such an action gathered."
+        proposed_de:
+          old: "Goldbeck bittet Hoym, die Unterlagen für eine solche Klage einziehen zu lassen."
+          new: "Goldbeck stellt Hoym anheim, die Unterlagen für eine solche Klage einziehen zu lassen."
+  "4":
+    statements:
+      - claim: "Hoym to Goldbeck, Wrocław, 10 December 1796."
+        verdict: SUPPORTED
+        evidence: "Breslau den 10t December 1796. Hoym[?]; An ... Herrn von Goldbeck"
+      - claim: "He has told the Posen Chamber to guard the Treasury's rights."
+        verdict: SUPPORTED
+        evidence: "habe ich die Posensche Kammer umständlich instruiret, die jura Fisci bey den v. Pruszinskischen Gütern zu beobachten"
+      - claim: "The estates Brzezie, Dubielewo and Taranoweck are not on the list of the Prusimski estates given away."
+        verdict: SUPPORTED
+        evidence: "Brzezie, Dubielewo, und Taranoweck stehen gar nicht auf der Liste der verschenkten von Pruszinskischen Güter"
+      - claim: "That list is: Smiłowice to Lieutenant General von Bischofswerder; Trąbczyn and its neighbouring villages, with the village of Brzyce in Kuyavia, to the Prince of Hohenlohe; three further villages to Colonel von Sanitz."
+        verdict: OVERSTATED
+        evidence: "B., die Stadt Kamion oder Kemen, der Marcktflecken Kulm, die Dörfer Trąbzyn ... (the list given as complete leaves out a town and a market town; 'neighbouring' is not in the text)"
+        proposed_en:
+          old: "That list is: Smiłowice to Lieutenant General von Bischofswerder; Trąbczyn and its neighbouring villages,"
+          new: "The list includes Smiłowice for Lieutenant General von Bischofswerder; Trąbczyn and other places,"
+        proposed_de:
+          old: "Diese ist: Smiłowice an den Generalleutnant von Bischofswerder; Trąbczyn mit den benachbarten Dörfern"
+          new: "Auf ihr stehen unter anderem: Smiłowice an den Generalleutnant von Bischofswerder; Trąbczyn mit weiteren Orten"
+      - claim: "Brzyce is probably among the estates Skarbek claims."
+        verdict: SUPPORTED
+        evidence: "Wahrscheinlich wird das Dorf Brzyce nebst Zubehör unter jenen 3. Dörfern verstanden seyn, welche der Graf von Skarbeck für seine Niece reclamirt"
+  "5":
+    statements:
+      - claim: "Michalina Prusimska, from Dresden, 19 December 1796, asks to be taken, as an orphaned and under-age Prussian subject, under the care of the Court of Wards at Berlin, which is to take charge of the property that came from her parents."
+        verdict: OVERSTATED
+        evidence: "dem ... Pupillen-Collegio zu Berlin ... den gnädigsten Auftrag zu ertheilen, das von meinen Eltern herstammende Vermögen ... statt meiner in mildeste Obhut zu nehmen (the court's care is asked for the property, not for her person)"
+        proposed_en:
+          old: "asks to be taken, as an orphaned and under-age Prussian subject, under the care of the Court of Wards at Berlin, which is to take charge of the property that came from her parents;"
+          new: "asks, as an orphaned and under-age Prussian subject, that the Court of Wards at Berlin take charge for her of the property that came from her parents;"
+        proposed_de:
+          old: "bittet aus Dresden am 19. Dezember 1796, als verwaiste und minderjährige preußische Untertanin unter die Obhut des Pupillenkollegiums zu Berlin genommen zu werden, das ihr elterliches Vermögen verwalten soll;"
+          new: "bittet aus Dresden am 19. Dezember 1796 als verwaiste und minderjährige preußische Untertanin, das Pupillenkollegium zu Berlin möge an ihrer Stelle ihr elterliches Vermögen in Obhut nehmen;"
+      - claim: "Her mother is dead and she has no news of her father."
+        verdict: SUPPORTED
+        evidence: "nach dem Tode meiner Mutter, und bey den gänzlich ermangelnden Nachrichten von dem Leben oder Tode meines Vaters"
+      - claim: "She says she never took any part in the events in Poland."
+        verdict: SUPPORTED
+        evidence: "an den sämmtlichen in meinem Vaterlande vorgefallenen Eräugnißen nie den entferntesten Antheil genommen habe"
+      - claim: "Written beside her petition is the draft of the answer of 5 January 1797: the Deputation at Toruń is to report on her guardianship, and she is to be told that it was instructed to appoint her a guardian."
+        verdict: SUPPORTED
+        evidence: "Comm: der Reg: Deputation zu Thorn ... anzuzeigen: was zu deren Befolgung geschehn ... Detur der Suppl. zur Resolution: ... aufgegeben word, ihr einen Vormund zu bestellen ... d. 5t Jan: 1797"
+  "6":
+    statements:
+      - claim: "The order and the answer to Michalina, Berlin, 5 January 1797, in the King's name, signed by Goldbeck."
+        verdict: SUPPORTED
+        evidence: "Friedrich Wilhelm König p ... Berlin, d. 5ten Januar 1797. Ad Mandatum ... Goldbeck"
+      - claim: "The Deputation at Toruń is to report who has been appointed her guardian, when her mother died, and how Count Skarbek has proved her claim to the private estates."
+        verdict: OVERSTATED
+        evidence: "was von dem Ableben ... und dem Zeit-Punkte desselben ad Acta constiret; imgleichen, ob und wie der Graf von Skarbeck den Anspruch ... näher documentirt hat (whether he has proved it is itself asked)"
+        proposed_en:
+          old: "and how Count Skarbek has proved her claim to the private estates."
+          new: "and whether and how Count Skarbek has documented the claim to the private estates."
+        proposed_de:
+          old: "und wie Graf Skarbek den Anspruch auf die Privatgüter belegt hat."
+          new: "und ob und wie Graf Skarbek den Anspruch auf die Privatgüter belegt hat."
+      - claim: "Michalina is told that the Deputation was instructed some time ago to appoint a guardian, who will make himself known to her."
+        verdict: SUPPORTED
+        evidence: "schon vor einiger Zeit ... aufgegeben worden, ihr einen Vormund zu bestellen ... Der ernannte Vormund wird sich der Supplicantin bekannt machen"
+  "7":
+    statements:
+      - claim: "Brinckman, the Swedish secretary of legation, to Goldbeck, Berlin, 13 February 1797, on the inheritance of Fräulein von Prusimska."
+        verdict: SUPPORTED
+        evidence: "Berlin den 13. Februar 1797; Herr Großcanzler; Erbschaftsangelegenheit des Fräuleins von Prusiemsky; von Brinckman"
+        note: "'Swedish secretary of legation' comes from the address of document 8, not from this document's text."
+      - claim: "He asks whether the estates now held by the Prince of Hohenlohe count as her father's property alone or whether she still has claims for what her mother brought into the marriage."
+        verdict: SUPPORTED
+        evidence: "blos als Prusiemskysches Eigenthum zu betrachten? oder hat die Tochter noch wegen des Eingebrachten ihrer Mutter einige Ansprüche"
+      - claim: "Whether her mother's property is being administered and a guardian appointed."
+        verdict: SUPPORTED
+        evidence: "wegen der Verwaltung des mütterlichen Vermögens gesezmässige Maaßregeln genommen? ... dem Fräulein schon ein Vormund gesezt worden?"
+      - claim: "Whether she may hope for some compensation, such as a small annuity."
+        verdict: UNSUPPORTED
+        evidence: "einige Schadloshaltung ... als ein kleines Jahrgeld[?] oder dergl. (the annuity rests on a doubtful word only)"
+        proposed_en:
+          old: ", such as a small annuity."
+          new: "."
+        proposed_de:
+          old: ", etwa ein kleines Jahrgeld."
+          new: "."
+      - claim: "He says the Prince is reported to have made her generous offers."
+        verdict: SUPPORTED
+        evidence: "in einem Brief an das Fräulein sehr edelmütige Anerbietungen gemacht haben soll"
+      - claim: "The Swedish Court Chancellor von Engeström, whose wife she is related to, has asked him to find out."
+        verdict: SUPPORTED
+        evidence: "da der Hofkanzler von Engeström mir sehr angelegentlich aufgetragen ... als einer Verwandten seiner Gemahlin"
+        note: "'Swedish' is an identification; the text says Hofkanzler."
+  "8":
+    statements:
+      - claim: "Goldbeck's draft answer to Brinckman, Berlin, 18 February 1797."
+        verdict: SUPPORTED
+        evidence: "Berlin d. 18t[?] Febr. 1797 ... Herrn v Brinckmann[?]; Goldbeck"
+        note: "The day, 18, is marked doubtful in the text."
+      - claim: "Count von Dembski is being appointed guardian."
+        verdict: SUPPORTED
+        evidence: "es wird ihr der Graf v Dembski auf Walliszewo in Cujavien zum Vormunde bestellt"
+      - claim: "Claimed for her are the estates Brzezie and Dubrelewo, valued at 167,000 Polish gulden and heavily indebted, and a dowry of 100,000 gulden."
+        verdict: UNSUPPORTED
+        evidence: "die auf 167/m[?] Polnische Gulden angeschlagen, aber auch mit beträchtlichen Schulden belastet sind (the figure is doubtful; the rest of the statement is supported)"
+        proposed_en:
+          old: "valued at 167,000 Polish gulden and heavily indebted"
+          new: "which are heavily indebted"
+        proposed_de:
+          old: "auf 167.000 polnische Gulden geschätzt und stark verschuldet"
+          new: "die stark verschuldet sind"
+      - claim: "The King has given these estates to the Prince of Hohenlohe as forfeited."
+        verdict: SUPPORTED
+        evidence: "welche Sr. Kghn.[?] May: als eingezogen, dHn Fürsten von Hohenlohe geschenkt haben"
+      - claim: "There is no confiscation judgment against the mother, but it could probably be proved that she was a mainspring of the rising in South Prussia and guilty of high treason in a higher degree than her husband."
+        verdict: SUPPORTED
+        evidence: "Ein Confiscations-Urtel gegen die Mutter ist zwar noch nicht vorhanden ... würde vermuthl. ... erwiesen werden können"
+      - claim: "If the Prince offers a fair settlement, the ward should accept it."
+        verdict: UNSUPPORTED
+        evidence: "so dürfte deren Annahme der Curandin nicht anzurath, seyn (as transcribed this says the opposite)"
+        note: "Check the scan before changing the summary: the sense of the passage calls for 'abzurathen' (not to be advised against). If the scan reads so, correct the text and keep the summary."
+        proposed_en:
+          old: "; if the Prince offers a fair settlement, the ward should accept it."
+          new: "."
+        proposed_de:
+          old: "; bietet der Fürst einen billigen Vergleich, sollte die Mündel ihn annehmen."
+          new: "."
+      - claim: "To the royal estates of Smiłowice she has no claim at all."
+        verdict: SUPPORTED
+        evidence: "kan die Comtesse Prusinska sowenig aus diesem als aus irgend einem andern Fundament Anspruch machen"
+  "9":
+    statements:
+      - claim: "The Court of Wards at Toruń to the King, 10 February 1797."
+        verdict: SUPPORTED
+        evidence: "Thorn den 10ten Februar 1797 ... Pupillen Collegio verordnete Director und Räthe"
+      - claim: "Skarbek says he cannot obtain the certificates of Michalina's birth and her mother's death, has proposed Count Michael von Dombski as guardian and has handed in a family division of 1784."
+        verdict: SUPPORTED
+        evidence: "Todten und Taufscheine herbey zu schaffen außer Stande sey; Michael Grafen von Dombski ... in Vorschlag gebracht; Decretum compromissoriale vom Jahre 1784 ... eine Erbtheilung enthält"
+      - claim: "By it the mother received Brzezie with Dubielewo, valued at 140,000 gulden, and Jaronowek, at 24,000."
+        verdict: SUPPORTED
+        evidence: "die Güter Brzezie cum Dubielewo in einem Werthe von 140000. fl. pohl und Jaronowek in dem Werthe von 24000. fl. pohl eigenthümlich"
+      - claim: "Both Prusimskis also received in 1783 a privilege for Smiłowice."
+        verdict: SUPPORTED
+        evidence: "beyde v Pruszinskische Eheleute ein Privilegium vom 16n Januar 1783"
+      - claim: "So the daughter may have an interest there up to her mother's death."
+        verdict: SUPPORTED
+        evidence: "dürfte also die Curandin ... ein Interesse auch bey diesen Gütern, wenigstens bis zum Todes-Tage ihrer Mutter haben"
+        note: "The text says 'at least' up to the death; the summary does not."
+      - claim: "A marriage contract secured 100,000 gulden for the mother on Prusimski's estates."
+        verdict: SUPPORTED
+        evidence: "der Mutter der Curandin ein Dos von 100000. fl. auf den Gütern des Anton von Pruszinski versichert worden ist"
+      - claim: "The court has asked Warsaw for the contract."
+        verdict: SUPPORTED
+        evidence: "an die Regierung zu Warschau gewendet, und dieselbe ersuchet, uns das ... Instrument zu verschaffen"
+      - claim: "It lists the debts registered against the mother's estates."
+        verdict: OVERSTATED
+        evidence: "bis jezt folgende Schulden angemeldet worden sind (notified to the mortgage commission, not said to be entered)"
+        proposed_en:
+          old: "lists the debts registered against the mother's estates."
+          new: "lists the debts so far notified against the mother's estates."
+        proposed_de: "no change (angemeldeten is right)"
+  "10":
+    statements:
+      - claim: "Goldbeck's draft order to the Deputation at Toruń, Berlin, 22 February 1797."
+        verdict: SUPPORTED
+        evidence: "Berlin d 22t Febr. 1797. An die Regierungs Deputation zu Thorn; Goldbeck"
+      - claim: "He approves its steps."
+        verdict: SUPPORTED
+        evidence: "finden dabey im Wesentlichen nichts zu erinnern"
+      - claim: "A claim by the girl to Smiłowice, even up to her mother's death, can hardly be conceived, since her father had the use of his wife's property and that was confiscated with his own."
+        verdict: SUPPORTED
+        evidence: "Usumfructum an dem Gütern seiner Frau gehabt, und dieser Ususfructus zu dem confiscirten Complexu seines Vermögens gehört hat ... sich nicht recht gedenken laße"
+      - claim: "Her mother is moreover accused of having played a leading part in the Kuyavian rising; if that could be proved, her estates too would belong to the Treasury."
+        verdict: SUPPORTED
+        evidence: "beschuldigt wird ... eine Haupt Rolle gespielt zu haben; wenn aber dieß erwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco ipso iure verfallen seyn würden"
+      - claim: "So the guardians should not refuse a fair settlement with the person who was given them."
+        verdict: UNSUPPORTED
+        evidence: "der Vormundschaft nicht anzurathen stehen müße, einem gütlichen Accommodement ... die Hände zu bieten (as transcribed this says the opposite)"
+        note: "Check the scan before changing the summary: the sense calls for 'abzurathen', as in document 8."
+        proposed_en:
+          old: ", so the guardians should not refuse a fair settlement with the person who was given them."
+          new: "."
+        proposed_de:
+          old: ", weshalb die Vormünder einen billigen Vergleich mit dem Beschenkten nicht ausschlagen sollten."
+          new: "."
+  "11":
+    statements:
+      - claim: "Goldbeck's order to the Court of Wards at Posen, 1 March 1798, first as a short draft and then written out."
+        verdict: SUPPORTED
+        evidence: "Berlin, d. 1. März 1798 ... dem Posensch. Pupillen Collegio; An das Pupillen Collegium zu Posen; Goldbeck"
+      - claim: "It sends the court Michalina's petition to the King."
+        verdict: SUPPORTED
+        evidence: "beykommenden Immediat Vorstellung"
+      - claim: "Her father cannot be pardoned, as one of the chief authors of the rising."
+        verdict: SUPPORTED
+        evidence: "da derselbe als einer der Haupt Urheber der Insurrection zu einem Antrage darauf sich in keinem Falle qualificiret"
+      - claim: "Her own claims through her mother are to be examined and, if need be, settled with those who received the confiscated estates."
+        verdict: OVERSTATED
+        evidence: "ein Versuch gemacht werden sollen, ihr allenfals im Wege des Vergleichs zu einer Abfindung von den Donatariis ... zu verhelfen (only an attempt)"
+        proposed_en:
+          old: "are to be examined and, if need be, settled with those who received the confiscated estates."
+          new: "are to be examined, and an attempt made, if need be, to get her a settlement from those who received the confiscated estates."
+        proposed_de:
+          old: "sollen geprüft und nötigenfalls durch Vergleich mit den Beschenkten befriedigt werden."
+          new: "sollen geprüft werden, und es soll versucht werden, ihr allenfalls durch Vergleich eine Abfindung von den Beschenkten zu verschaffen."
+      - claim: "The court is to report what has been done since the report from Toruń."
+        verdict: SUPPORTED
+        evidence: "was in Gefolge des ... unter dem 10. Febr: 1797. erstatteten Berichts in der Sache weiter gethan worden"
+  "12":
+    statements:
+      - claim: "The Court of Wards at Posen to the King, 14 March 1798."
+        verdict: SUPPORTED
+        evidence: "Posen den 14ten März 1798. das Pupillen-Collegium berichtet allerunterthänigst"
+      - claim: "Count Michael von Dąbski has been sworn in as guardian, late because he had been at Dresden."
+        verdict: SUPPORTED
+        evidence: "erst spät geschehen können, da der Graf Michael v. Dąbski ... sich bis dahin in Dresden aufgehalten. Dieser hat bei seiner Verpflichtung"
+      - claim: "The Criminal Councillor Künzel has been appointed to conduct her lawsuit."
+        verdict: SUPPORTED
+        evidence: "einen litis Curator in der Person des Criminal-Rath Künzel beyzuordnen. Dies ist geschehen"
+      - claim: "The guardians have now sued the Prince of Hohenlohe for her mother's estates Brzezie, Dobielewo and Jaronowek, which were never subject to confiscation."
+        verdict: OVERSTATED
+        evidence: "indem solche der Confiscation nicht unterworfen gewesen, noch sein können (the court's ground for the suit, stated by the summary as fact)"
+        proposed_en:
+          old: "which were never subject to confiscation."
+          new: "which, the court holds, were never subject to confiscation."
+        proposed_de:
+          old: "die der Konfiskation nie unterlagen."
+          new: "die nach Ansicht des Kollegiums der Konfiskation nie unterlagen."
+      - claim: "Enclosed are the court's orders of 25 October 1797: to Künzel, to bring that action and to claim the fruits of the estates."
+        verdict: SUPPORTED
+        evidence: "auf Vindication der Güter ... cum fructibus perceptis ... zu klagen; An den Criminal Rath Küntzel"
+      - claim: "Künzel is to claim the dowry of 100,000 gulden and further sums."
+        verdict: OVERSTATED
+        evidence: "ad 3 ... kann solche so lange ausgesetzt bleiben, bis ... Quittung ... herbeigeschafft worden; ad 4 ... ausgesetzt bleiben (these suits are put off for the present)"
+        proposed_en:
+          old: "to bring that action and to claim the fruits of the estates, the dowry of 100,000 gulden and further sums,"
+          new: "to bring that action and to claim the fruits of the estates, to leave the suits for the dowry of 100,000 gulden and further sums until later,"
+        proposed_de:
+          old: "diese Klage zu erheben, die Früchte der Güter, den Brautschatz von 100.000 Gulden und weitere Summen einzufordern"
+          new: "diese Klage zu erheben und die Früchte der Güter einzufordern, die Klagen auf den Brautschatz von 100.000 Gulden und weitere Summen vorerst auszusetzen"
+      - claim: "He is to have her title entered at the mortgage commission."
+        verdict: SUPPORTED
+        evidence: "den Titulum possessionis ... für die Michaelinae v Prusimska[?] bei der ... Hypothecken Commission zu berichtigen"
+      - claim: "Count Skarbek is ordered to hand over the documents he holds."
+        verdict: SUPPORTED
+        evidence: "befehlen Wir Euch alle solche Documente ... zu fort zu extradiren ... An den Grafen Casper v Skarbek"
+  "13":
+    statements:
+      - claim: "Michalina Prusimska, aged fifteen, to the King, Dresden, 17 February 1798, in French."
+        verdict: SUPPORTED
+        evidence: "Sire! ... une jeune personne de quinze ans ... Dresde ce 17 fevrier 1798"
+      - claim: "Placed at ten with a lady at Dresden, she learned only last year that all her parents' property had been confiscated."
+        verdict: SUPPORTED
+        evidence: "A l'áge de dix ans ... une dame de Dresde ... ce n'a été qu'à cette epoque que j'ai appris ... tous leurs biens ont été confisqués"
+      - claim: "She can no longer pay for her keep and lives with a relation."
+        verdict: SUPPORTED
+        evidence: "n'étant plus en état de payer ma pension ... reclamer l'hospitalité chez un de mes parens"
+      - claim: "Her father, she writes, left the country for fear of the government's severity and was preparing to return as the edicts required when her mother's long illness and death prevented him."
+        verdict: SUPPORTED
+        evidence: "Il se disposa Sire à obeir aux edits ... lorsqu'une longue maladie de la quelle ma mere est morte l'empecha de se rendre dans le delai prescrit"
+      - claim: "Doctors' certificates, endorsed by the government of Venice and the Prussian ambassador, arrived too late and lie at Posen."
+        verdict: UNSUPPORTED
+        evidence: "visés par le gouvernement de Venise et par l'ambassadeur[?] de Sa Majesté dans cette ville (the rank rests on a doubtful word)"
+        proposed_en:
+          old: "and the Prussian ambassador,"
+          new: "and on the King of Prussia's behalf there,"
+        proposed_de:
+          old: "und dem preußischen Gesandten beglaubigt,"
+          new: "und von preußischer Seite dort beglaubigt,"
+      - claim: "She asks the King to soften her lot."
+        verdict: SUPPORTED
+        evidence: "Le cœur paternel et juste de Votre Majesté saura ce qu'il doit y porter d'adoucissement"
+  "14":
+    statements:
+      - claim: "Michalina Prusimska to the Grand Chancellor, Dresden, 22 March 1798."
+        verdict: SUPPORTED
+        evidence: "Gnädigster Herr Großkanzler ... Dresden am 22sten März 1798 ... Michalina Prusimska"
+      - claim: "She tells him of the memorial she sent the King on 17 February."
+        verdict: SUPPORTED
+        evidence: "unter dem 17ten des vorigen Monats ein unterthänigstes Memorial zu übergeben mich unterstanden"
+      - claim: "Knowing that the King has put the matter in his hands, she asks him, as a forsaken orphan, for protection for her estates."
+        verdict: OVERSTATED
+        evidence: "the plea as a forsaken orphan for protection was made in the memorial to the King (worinnen ich ... flehe); to the Chancellor: empfehle mich und meine Angelegenheiten Denenselben zu gnädiger Entscheidung"
+        proposed_en:
+          old: "asks him, as a forsaken orphan, for protection for her estates."
+          new: "commends herself and her affairs to him for a gracious decision."
+        proposed_de:
+          old: "und bittet ihn, da der König ihm die Sache übertragen habe, als verlassene Waise um Schutz für ihre Güter."
+          new: "und empfiehlt, da der König ihm die Sache übertragen habe, sich und ihre Angelegenheiten seiner gnädigen Entscheidung."
+  "15":
+    statements:
+      - claim: "Goldbeck's draft answer to Michalina, Berlin, 24 April 1798."
+        verdict: SUPPORTED
+        evidence: "Berlin den 24t April 1798 ... Goldbeck"
+      - claim: "The necessary orders for her good have been issued on the report of the Court of Wards at Posen."
+        verdict: SUPPORTED
+        evidence: "nach einem ... Bericht des Pupillen Collegii zu Posen zum Besten der Supplicantin die nöthigen Verfügungen bereits erlaßen worden"
+      - claim: "She is to await the result and ask her curator there, Künzel."
+        verdict: SUPPORTED
+        evidence: "deren Erfolg sie daher abzuwarten und ... von dem ... Curator, den Criminal Rath Künzel sich Nachricht zu erbitten hat"
+      - claim: "Her father cannot be recommended to the King for pardon, on account of his punishable acts in the rising."
+        verdict: SUPPORTED
+        evidence: "den strafbaren Handlungen, so derselbe sich bei der Insurrection ... zu Schulden komen laßen ... kein ... Antrag gemacht werden könnte"
