@@ -6642,6 +6642,11 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   The quote check casefolds, so a reader typing "s" for the printed long s is not rejected.
   Compare each list's count and claims per long letter with the other chunks: one reader gave 51 where
   others gave 66 to 94, and a second pass by the same agent found 31 more.
+- **A stage with very long documents** (stage 3, the court books): `claims_export.py` cuts a document
+  longer than a chunk between pages, takes `news:<slug>` and `lit:<work>` as sources, and holds a
+  smaller chunk size per stage (`SIZES`; 9,000 words for Latin court acts). Each stage may have its own
+  brief (`reference/discrepancies/BRIEF_s3.md`): court books want kinship, title and recited deeds, and a
+  claim count per page, not per document.
 - **Read the whole document before reporting a disagreement** (stage 2, 2026-12-14): the pilot set Hoym
   against Goldbeck on the first sentence of Hoym's letter; the next sentence took most of it back, and the
   holding's description had the same gap. The claim list is for finding places, not for proving them.
