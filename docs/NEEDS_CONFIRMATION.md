@@ -15,6 +15,13 @@ Six findings wait in the to-do list (t976 to t981), the corrected t974, and thre
 Oe 1 Bü 9454 (t982). Flagged under "the documents first": Łukasiewicz has Triebenfeld sell his estates for
 450,000 talers, his own letter 108 says 280,000; the document stands.
 
+## Where the sources disagree, stage 3 (2026-12-14)
+
+The Polish Biographical Dictionary (`pachonski1982`) makes Stefan Prusimski owner of Trąbczyn and has
+Antoni get Kolno from his uncle Paweł; the decree of 1784 (Poznań Gr.1181) gives Trąbczyn to Paweł and
+Kolno to Stefan in the division of 1740. The document stands (t983). "Zabricki" in the same decree may
+be Zakrzewski (t984).
+
 ## 53/6/0/-/17: the entries of 1589 (documents 2 to 4 added 2026-12-01)
 
 - Settled 2026-12-01 (the editor): the readings of t950 ("alias", "Ex Certis",

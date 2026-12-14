@@ -155,3 +155,27 @@ findings:
   status: corrected
   versions:
   - {says: Corrected on 2026-12-14, by: [ihagrrep7cnr1413-4]}
+- id: psb-stefan-trabczyn
+  question: Did Antoni Prusimski's father Stefan own Trąbczyn?
+  status: to_review
+  todo: t983
+  versions:
+  - {says: 'Stefan owned Kamionna, Kolno and Trąbczyn; Antoni inherited from his uncle Paweł a fortune with Kolno and Prusinów (Polish Biographical Dictionary, 1982)', by: ['lit:pachonski1982']}
+  - {says: 'In the division of 1740 Trąbczyn and Prusinowo went to Paweł, Kolno and Kamionna to Stefan (decree of 1784)', by: [app5320pozgr1181-1]}
+- id: adwl85-masses
+  question: The year and number of masses on the Zagórów parish's 2,000 złoty
+  status: corrected
+  versions:
+  - {says: 'The edition printed 36 masses, 1703; the page reads 35 masses, 1783, as leaf 41 does (corrected 2026-12-14)', by: [adwl85-2]}
+- id: antoni-age
+  question: When was Antoni Prusimski the starost born?
+  status: noted
+  versions:
+  - {says: 'Born 4 March 1744 (Polish Biographical Dictionary, Minakowska)', by: ['lit:pachonski1982', 'lit:minakowska2026prusimski']}
+  - {says: 'Gave the funeral oration for his uncle in December 1754, when he would have been ten', by: ['news:kuryerpolski1754075']}
+  - {says: 'Of full age and managing his own property in 1761, when he would have been 17; this may be legal majority and no conflict', by: [app53170koningr145-1]}
+- id: olender-rent-sum
+  question: Four years of the Olęder rent in the decree of 1775
+  status: noted
+  versions:
+  - {says: 'A year''s rent of 670 złoty 26 groszy; four years written as 2,688 złoty 14, the 88 added at the foot of the page. The sum is 2,683 złoty 14, which the total awarded (6,169 złoty 14) agrees with: a clerk''s slip.', by: [app53170koningr145-1]}

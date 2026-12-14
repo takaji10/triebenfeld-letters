@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-43 open: 15 decision, 6 task, 14 claude, 8 waiting.
+45 open: 17 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -433,3 +433,22 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       addressed to Hardenberg. I have not checked them against the scans. Shall I?
       Options: Check them against the scans / Leave them / Something else
       Concerns: [Letter 147](/documents/oe1bu9454/147/), [Letter 202](/documents/oe1bu9454/202/), [Letter 258](/documents/oe1bu9454/258/)
+
+## Where the sources disagree (stage 3, 2026-12-14)
+
+- [ ] **Note that the biographical dictionary gives Trąbczyn to the wrong Prusimski brother?** (`t983-psb-trabczyn`, decision). The Polish Biographical Dictionary (1982) says Antoni Prusimski's father Stefan owned
+      Trąbczyn, and that Antoni got Kolno from his uncle Paweł. The court decree of 1784
+      has it the other way round: when the three brothers divided the property in 1740,
+      Trąbczyn went to Paweł and Kolno to Stefan. The edition keeps to the decree. It
+      matters because it is how Antoni came to hold Trąbczyn: from his uncle, not his
+      father.
+      Options: Add a note to the dictionary entry's page and the decree's description / Not worth noting / Something else
+      Concerns: [The decree of 1784](/documents/app5320pozgr1181/1/)
+
+- [ ] **Marianna Prusimska's second husband: is the name Zakrzewski rather than Zabricki?** (`t984-zabricki`, decision). The 1784 decree is transcribed as marrying Marianna Prusimska to Casimir Zabricki, a
+      reading you ruled on when you answered that holding's spot sheet. The rest of the
+      decree, and another summons of 1782, give her husband as Kazimierz Zakrzewski, and
+      the word on the page can be read as a shortened Zakrzewski. That it is the same
+      man is my inference. Shall I correct it?
+      Options: Correct it to Zakrzewski / Keep Zabricki / Something else
+      Concerns: [The decree of 1784](/documents/app5320pozgr1181/1/)

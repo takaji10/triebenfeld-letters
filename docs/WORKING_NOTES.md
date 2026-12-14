@@ -6648,6 +6648,14 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   brief (`reference/discrepancies/BRIEF_s3.md`): court books want kinship, title and recited deeds, and a
   claim count per page, not per document. Readers running side by side share one scratch folder and
   overwrote each other's helper scripts: tell each to put its chunk's number in every file name.
+- **The comparison finds our own misreadings** (stage 3, 2026-12-14): two passages of one holding giving
+  different figures or years sent the check back to the photograph, where leaf 38 of ADWł 85 read "35
+  ... 1783", not the published "36 ... 1703" that two readers and Claude had agreed on. When figures
+  disagree inside one holding, read the page before anything else.
+- **`pipeline/regenerate.py` stops at its self-check** (2026-12-14): `check_pipeline.py` reports holdings
+  named in code in a dozen older one-off scripts, so a rebuild of one holding does not start. Until that
+  is cleared, run the steps from `regenerate`'s own lists (`PER_UNIT`, `MERGED`, `POST_UNIT`) with `R.run`.
+  New scripts keep holding names in a data file.
 - **Read the whole document before reporting a disagreement** (stage 2, 2026-12-14): the pilot set Hoym
   against Goldbeck on the first sentence of Hoym's letter; the next sentence took most of it back, and the
   holding's description had the same gap. The claim list is for finding places, not for proving them.

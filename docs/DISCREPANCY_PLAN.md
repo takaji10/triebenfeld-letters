@@ -104,3 +104,17 @@ by the same agent added about 30 to 45 claims each. The pilot had reported half 
 **For the next stage:** compare each list's count before closing it; before a finding is written up, read
 the whole of each document it rests on, never the claim line alone; where the finding is about what a writer
 meant to say, look at the page: struck-out drafting is not transcribed, and it decided one finding here.
+
+## Stage 3 (2026-12-14)
+
+The Prusimski court books, the visitation of 1790-91, the tax table and the family literature: ten
+Sonnet readers wrote 795 claims (`claims/s3-*.jsonl`), about 1.3 million sub-agent tokens. The yield
+was small: lawsuits disagree by nature, and most differences were the two sides' claims. One finding put
+to the editor (t983, the biographical dictionary on who held Trąbczyn), one reading to rule on (t984),
+one reading error of the edition's own corrected (the visitation of Zagórów: 35 masses in 1783), and
+two noted.
+
+**What went wrong:** a self-check (`pipeline/check_pipeline.py`) had been failing on the stage list
+written into `claims_export.py`; the list is now `stages.yml`. Several candidates were readers'
+misunderstandings (a late "Antoni, brother of Paweł" is the uncle; a partition's year is not a
+guardianship's). **For the next stage:** open the text for every candidate before it is called one.

@@ -110,3 +110,10 @@ the documents first: the Prussian foreign ministry's reply of May 1819
 (III. HA MdA III Nr. 12366, document 2) says he died abroad in 1803, and he
 was alive at Dresden in April and May 1803 (I. HA GR, Rep. 7 C, Nr. 3132).
 The difference is flagged in NEEDS_CONFIRMATION.
+
+## Held against the decree of 1784 (2026-12-14)
+
+Point 1 above checked only who Antoni's father and grandfather were. On the property the entry and the
+decree of 1784 (Poznań Gr.1181) disagree: the entry has Stefan own Trąbczyn and Antoni inherit Kolno
+from Paweł, but in the division of 1740 Stefan took Kolno and Kamionna and Paweł took Trąbczyn and
+Prusinowo. The document stands.

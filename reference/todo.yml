@@ -857,6 +857,38 @@ items:
     label: 'Letter 258'
   nc: ''
   audit_note: ''
+- id: t983-psb-trabczyn
+  group: Where the sources disagree (stage 3, 2026-12-14)
+  title: 'Note that the biographical dictionary gives Trąbczyn to the wrong Prusimski brother?'
+  kind: decision
+  text: 'The Polish Biographical Dictionary (1982) says Antoni Prusimski''s father Stefan owned Trąbczyn, and that Antoni got Kolno from his uncle Paweł. The court decree of 1784 has it the other way round: when the three brothers divided the property in 1740, Trąbczyn went to Paweł and Kolno to Stefan. The edition keeps to the decree. It matters because it is how Antoni came to hold Trąbczyn: from his uncle, not his father.'
+  options:
+  - Add a note to the dictionary entry's page and the decree's description
+  - Not worth noting
+  - Something else
+  links:
+  - type: doc
+    slug: app5320pozgr1181
+    n: 1
+    label: 'The decree of 1784'
+  nc: ''
+  audit_note: ''
+- id: t984-zabricki
+  group: Where the sources disagree (stage 3, 2026-12-14)
+  title: 'Marianna Prusimska''s second husband: is the name Zakrzewski rather than Zabricki?'
+  kind: decision
+  text: 'The 1784 decree is transcribed as marrying Marianna Prusimska to Casimir Zabricki, a reading you ruled on when you answered that holding''s spot sheet. The rest of the decree, and another summons of 1782, give her husband as Kazimierz Zakrzewski, and the word on the page can be read as a shortened Zakrzewski. That it is the same man is my inference. Shall I correct it?'
+  options:
+  - Correct it to Zakrzewski
+  - Keep Zabricki
+  - Something else
+  links:
+  - type: doc
+    slug: app5320pozgr1181
+    n: 1
+    label: 'The decree of 1784'
+  nc: ''
+  audit_note: ''
 done:
 - id: t968-lusnie-text-and-von-pfau
   title: Change the Lusnie Olędry sentence about maps
