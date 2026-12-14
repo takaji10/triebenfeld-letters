@@ -6639,3 +6639,4 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   `pipeline/review/claims_export.py` (it writes the reader chunks), brief each Sonnet reader with
   `reference/discrepancies/BRIEF.md` and its chunk, four at a time, commit each claim list as it comes,
   and group one stage with `claims_group.py s2-`.
+  The quote check casefolds, so a reader typing "s" for the printed long s is not rejected.
