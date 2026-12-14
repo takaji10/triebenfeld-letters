@@ -9,13 +9,16 @@ import glob
 import json
 import os
 import re
+import sys
 import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CLAIMS = os.path.join(ROOT, 'reference', 'discrepancies', 'claims')
 OUT = os.path.join(ROOT, 'review', 'discrepancies')
 # uid prefixes that are not documents, and the files their quotes come from
-OTHER = {'lit:pachonski1982': ['literature/pachonski1982/original.md'],
+OTHER = {'lit:dorow1843': ['literature/dorow1843/original.md'],
+         'lit:lukasiewicz1997': ['literature/lukasiewicz1997/original.md'],
+         'lit:pachonski1982':['literature/pachonski1982/original.md'],
          'prose:genealogy': ['reference/genealogy.yml'],
          'prose:era-restitution': ['site/eras/restitution.md'],
          'prose:era-hohenlohe': ['site/eras/hohenlohe.md']}
@@ -41,7 +44,9 @@ def source_of(uid):
 
 def main():
     cache, good, bad = {}, [], []
-    for path in sorted(glob.glob(os.path.join(CLAIMS, '*.jsonl'))):
+    # an argument (a file-name prefix, e.g. s2-) takes only that stage's lists
+    prefix = sys.argv[1] if sys.argv[1:] else ''
+    for path in sorted(glob.glob(os.path.join(CLAIMS, prefix + '*.jsonl'))):
         with open(path, encoding='utf-8') as f:
             for n, line in enumerate(f, 1):
                 if not line.strip():
