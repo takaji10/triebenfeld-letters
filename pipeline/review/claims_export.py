@@ -48,13 +48,22 @@ def pieces(uid, limit):
                 yield head, f"--- page {p.get('page')} ---\n{body}"
 
 
-def passages(uid):
-    kind, work = uid.split(':', 1)
-    folder = 'newspapers' if kind == 'news' else 'literature'
-    with open(os.path.join(ROOT, folder, work, 'original.md'), encoding='utf-8') as f:
-        text = f.read()
-    for part in re.split(r'\n\s*\n', text):
-        if part.strip():
+def source_text(uid):
+    """The text of a source that is not a document: a work, a press item, a place
+    page (place:<place>/<source>) or a cemetery's account (cem:<cemetery>)."""
+    kind, name = uid.split(':', 1)
+    if kind == 'cem':
+        with open(os.path.join(ROOT, 'cemeteries', name, 'cemetery.yml'), encoding='utf-8') as f:
+            return yaml.safe_load(f).get('account_en') or ''
+    folder = {'lit': 'literature', 'news': 'newspapers', 'place': 'places'}[kind]
+    with open(os.path.join(ROOT, folder, *name.split('/'), 'original.md'), encoding='utf-8') as f:
+        return f.read()
+
+
+def passages(uid, near=None):
+    """The paragraphs of a source; with near (a pattern), only those naming the area."""
+    for part in re.split(r'\n\s*\n', source_text(uid)):
+        if part.strip() and (near is None or near.search(part)):
             yield f'=== {uid} ===', join_breaks(part)
 
 
@@ -64,9 +73,12 @@ def main(stage):
     with open(STAGES, encoding='utf-8') as f:
         plan = yaml.safe_load(f)[stage]
     limit = plan['words']
+    near = re.compile(plan['near']) if plan.get('near') else None
     for unit in plan['sources']:
+        filtered = unit.startswith('near ')
+        unit = unit[5:] if filtered else unit
         last = None
-        for head, text in (passages(unit) if ':' in unit else pieces(unit, limit)):
+        for head, text in (passages(unit, near if filtered else None) if ':' in unit else pieces(unit, limit)):
             n = len(text.split())
             if current and words + n > limit:
                 chunks.append(current)

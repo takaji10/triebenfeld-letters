@@ -12,6 +12,8 @@ import re
 import sys
 import unicodedata
 
+import claims_export
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CLAIMS = os.path.join(ROOT, 'reference', 'discrepancies', 'claims')
 OUT = os.path.join(ROOT, 'review', 'discrepancies')
@@ -33,12 +35,11 @@ def fold(text):
 
 def source_of(uid):
     kind, _, work = uid.partition(':')
-    if uid not in OTHER and kind in ('lit', 'news'):
-        path = os.path.join(ROOT, 'newspapers' if kind == 'news' else 'literature', work, 'original.md')
-        if not os.path.isfile(path):
+    if uid not in OTHER and kind in ('lit', 'news', 'place', 'cem'):
+        try:
+            return fold(claims_export.source_text(uid))
+        except OSError:
             return ''
-        with open(path, encoding='utf-8') as f:
-            return fold(f.read())
     if uid in OTHER:
         return fold(''.join(open(os.path.join(ROOT, p), encoding='utf-8').read() for p in OTHER[uid]))
     path = os.path.join(ROOT, 'dataset', 'documents', uid + '.json')

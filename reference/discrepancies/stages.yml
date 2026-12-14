@@ -53,3 +53,67 @@ s3:
   - lit:minakowska2026ottotrampczynski
   - lit:tekidworzaczka
   - lit:boniecki1900
+s4:
+  words: 11000
+  # "near <source>": only the paragraphs this pattern matches
+  near: 'Tr[aąo]m?bc?[zs]|Trombc|Zag[oóöu]r|Sagorow|Zagurow|[ŁL]azi[nń]s|Lazins|Emilienh|Orlin|[ŁL]ukom|Prusim|Prusin|Mi[aą]c[zZ][yń]|Zelmer|Szetlew|Borowi[ez]|Drzew[ct]|Drommin'
+  sources:
+  - agad1169011745
+  - app539680782
+  - agad118501169
+  - app539680783
+  - apl399801333
+  - apl399806603
+  - agad14320139
+  - app539680716
+  - app539680669
+  - app539680545
+  - cem:anielewo
+  - cem:friedrichsfeld
+  - cem:huta-lazinska
+  - cem:lazinsk-pierwszy
+  - cem:michalinow-olesnicki
+  - cem:michalinow-trabczynski
+  - cem:orlina-duza
+  - cem:stawiszyn
+  - cem:wrabczynkowskie-holendry
+  - cem:zbiersk-kolonia
+  - news:slowo18920104
+  - news:dziennikpoznanski18791220
+  - news:ostdeutscherbeobachter19420197
+  - news:kurjerpoznanski19330712
+  - news:dziennikpoznanski19370807
+  - news:echotureckie1931018
+  - news:luteraniezagorow
+  - news:twojaslupca20150706
+  - near news:zdrowie1912z10
+  - near news:zdrowie1914z6
+  - near news:jutrzenka1913z8
+  - place:zagorowo/zagorowpl20220614
+  - lit:breyer1935gaue
+  - lit:breyer1935mutterland
+  - lit:breyer1938
+  - near lit:chodyla2015
+  - near lit:kneifel1937
+  - near lit:kneifel1964
+  - near lit:wasicki1953
+  - near lit:rusinski1947
+  - near lit:muszynska1947
+  - near lit:mielewczyk2017
+  - near lit:szwiec2009
+  - near lit:slownik
+  - near lit:nmpol
+  - near lit:slowinski2023
+  - near lit:slowinskipolom2024
+  - near lit:seidel2018
+  - near lit:werner1904
+  - near lit:zychlinski1885
+  - near lit:zychlinski1891
+  - near lit:rostworowski1918
+  - near lit:ostensacken2001
+  - near lit:kucharski2023
+  - near lit:dean2012warthegau
+  - near lit:dabrowska1976
+  - near lit:karwowski1900
+  - near lit:pachonski1973
+  - near lit:materialien1861
