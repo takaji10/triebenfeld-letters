@@ -117,3 +117,16 @@ s4:
   - near lit:karwowski1900
   - near lit:pachonski1973
   - near lit:materialien1861
+s5:
+  words: 8000
+  around: 1
+  near: 'Hohenl|Triebenf|Tr[aąo]m?bc?[zs]|Trombc|Zag[oóöu]r|Sagorow|Zagurow|Prusim|Prusin|Cosmar|Glenc?k|Kamien|Kami[eę][nń]|Mi[aą]c[zZ][yń]|D[aą]m?bsk|Weig|Grotowsk|Łazi|Lazin'
+  sources:
+  - ossol2289
+  - doc:app5314550221-6
+  - near lit:held1801
+  - near lit:feuerbraende1807
+  - near lit:guradze1898
+  - near lit:materialien1861
+  - near lit:pachonski1973
+  - near lit:kucharski2023

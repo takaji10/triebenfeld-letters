@@ -48,6 +48,12 @@ def pieces(uid, limit):
                 yield head, f"--- page {p.get('page')} ---\n{body}"
 
 
+def one_document(uid):
+    for head, text in documents(uid.rsplit('-', 1)[0]):
+        if head.split()[1] == uid:
+            yield head, text
+
+
 def source_text(uid):
     """The text of a source that is not a document: a work, a press item, a place
     page (place:<place>/<source>) or a cemetery's account (cem:<cemetery>)."""
@@ -60,11 +66,16 @@ def source_text(uid):
         return f.read()
 
 
-def passages(uid, near=None):
-    """The paragraphs of a source; with near (a pattern), only those naming the area."""
-    for part in re.split(r'\n\s*\n', source_text(uid)):
-        if part.strip() and (near is None or near.search(part)):
-            yield f'=== {uid} ===', join_breaks(part)
+def passages(uid, near=None, around=0):
+    """The paragraphs of a source; with near (a pattern), only those naming the area, each with
+    `around` neighbours on either side."""
+    parts = [p for p in re.split(r'\n\s*\n', source_text(uid)) if p.strip()]
+    keep = range(len(parts))
+    if near is not None:
+        hits = [i for i, p in enumerate(parts) if near.search(p)]
+        keep = sorted({j for i in hits for j in range(i - around, i + around + 1) if 0 <= j < len(parts)})
+    for i in keep:
+        yield f'=== {uid} ===', join_breaks(parts[i])
 
 
 def main(stage):
@@ -78,7 +89,9 @@ def main(stage):
         filtered = unit.startswith('near ')
         unit = unit[5:] if filtered else unit
         last = None
-        for head, text in (passages(unit, near if filtered else None) if ':' in unit else pieces(unit, limit)):
+        for head, text in (one_document(unit[4:]) if unit.startswith('doc:') else
+                           passages(unit, near if filtered else None, plan.get('around', 0)) if ':' in unit
+                           else pieces(unit, limit)):
             n = len(text.split())
             if current and words + n > limit:
                 chunks.append(current)
