@@ -179,3 +179,43 @@ findings:
   status: noted
   versions:
   - {says: 'A year''s rent of 670 złoty 26 groszy; four years written as 2,688 złoty 14, the 88 added at the foot of the page. The sum is 2,683 złoty 14, which the total awarded (6,169 złoty 14) agrees with: a clerk''s slip.', by: [app53170koningr145-1]}
+- id: emilienheim-renamed
+  question: When was Emilienheim renamed Michalinów?
+  status: to_review
+  todo: t985
+  versions:
+  - {says: 'By order of the provincial office at Kalisz of 29 September 1892 (Breyer''s copy; his next line, that it was entered in April, may read 1892 or 1897)', by: [app539680716-3]}
+  - {says: 'In 1891 (the geographical dictionary; seven of the site''s place entries)', by: ['lit:slownik']}
+- id: weigel-capital
+  question: How large was the capital Weigel claimed on Trąbczyn?
+  status: to_review
+  todo: t986
+  versions:
+  - {says: '200,000 złoty (the printed summons of 1860)', by: [app539680783-1]}
+  - {says: '30,000 thalers, which is 180,000 złoty (the government report of 1834; the ministry files)', by: [agad118501169-1, iiihamdaiiinr12366-4]}
+- id: slownik-sale-1802
+  question: Did the Prince sell half the Zagórów lands to Weigel in 1802?
+  status: noted
+  versions:
+  - {says: 'Sold half to Karol Weigel in 1802 (geographical dictionary)', by: ['lit:slownik']}
+  - {says: 'In July 1812 old Weigel was still only considering buying the Zagórów estates', by: [oe1bu9454-235]}
+- id: report-1834-dates
+  question: Two dates in the government report of 1834
+  status: noted
+  versions:
+  - {says: 'Gives the Commission''s return of Trąbczyn as 5 June 1807; that is the date of Napoleon''s decree for Wybicki, the resolution is of 21 July (page checked)', by: [agad118501169-1, agad1174016-2]}
+  - {says: 'Dates the judgment against Weigel 15 and 17 July 1826 (page checked); the summons of 1860 says 7 July', by: [agad118501169-1, app539680783-1]}
+- id: lazinsk-counts
+  question: Figures that differ between copies and tables of Łazińsk
+  status: noted
+  versions:
+  - {says: 'Breyer gives 91 farmers for 1901 on one page and 97 in his table (both as written, pages checked)', by: [app539680716-6, app539680716-7]}
+  - {says: 'Entry 65 is 36 morgen 254 in the 1868 table and 36 234 in the copy of 1869; entry 59 is 16 257 and 16 287 (copyist''s differences, pages checked)', by: [apl399806603-1, apl399806603-2]}
+  - {says: '250 farmers noted in 1936, 146 in the table for 1935', by: [app539680669-1, app539680716-7]}
+- id: book-slips-stage4
+  question: Smaller slips in books and web pages, not checked on any page image
+  status: noted
+  versions:
+  - {says: 'Breyer (1935) dates the Zagórów filial to 1833 against 1840-1843 in Kneifel', by: ['lit:breyer1935gaue', 'lit:kneifel1937']}
+  - {says: 'The 2024 book has Pastor Erdmann serve from 1887 against 1878 in Kneifel, and gives two years for the opening of the senior home', by: ['lit:slowinskipolom2024', 'lit:kneifel1937']}
+  - {says: 'The town website dates the Zagórów church to 1884 against 1882 in the church histories', by: ['place:zagorowo/zagorowpl20220614', 'lit:kneifel1964']}

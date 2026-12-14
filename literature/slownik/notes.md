@@ -36,3 +36,9 @@ Kept from the work's account, which said it on the page until the voice review o
 > checked against the works' own words without opening the volumes; not a
 > republication of the dictionary. No page of text on the site: the work is
 > reference, not narrative.
+
+## Against the documents (2026-12-14)
+
+The entry "Emilienheim" says the Prince sold half of the area to Karol Weigel in 1802. In July 1812 old
+Weigel was still only considering buying the Zagórów estates (Oe 1 Bü 9454, letter 235). The document
+stands.

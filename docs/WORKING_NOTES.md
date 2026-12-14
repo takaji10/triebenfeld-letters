@@ -6648,6 +6648,11 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   brief (`reference/discrepancies/BRIEF_s3.md`): court books want kinship, title and recited deeds, and a
   claim count per page, not per document. Readers running side by side share one scratch folder and
   overwrote each other's helper scripts: tell each to put its chunk's number in every file name.
+- **The comparison itself can go to a sub-agent** (stage 4, 2026-12-14): one Sonnet reader took the
+  grouped list of 1,066 claims, was told to open the source before listing anything, and wrote 21
+  candidates to `review/discrepancies/s4_candidates.md`; the main session checked only those that
+  mattered. For long books, a stage in `stages.yml` can take `near <source>`: only the paragraphs that
+  match the stage's `near` pattern.
 - **The comparison finds our own misreadings** (stage 3, 2026-12-14): two passages of one holding giving
   different figures or years sent the check back to the photograph, where leaf 38 of ADWł 85 read "35
   ... 1783", not the published "36 ... 1703" that two readers and Claude had agreed on. When figures

@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-45 open: 17 decision, 6 task, 14 claude, 8 waiting.
+47 open: 19 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -452,3 +452,21 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       man is my inference. Shall I correct it?
       Options: Correct it to Zakrzewski / Keep Zabricki / Something else
       Concerns: [The decree of 1784](/documents/app5320pozgr1181/1/)
+
+## Where the sources disagree (stage 4, 2026-12-14)
+
+- [ ] **Emilienheim's new name: 1891 on the site, 1892 in Breyer's copy of the order** (`t985-emilienheim-date`, decision). Seven of the place entries say the German colony names were replaced in 1891, as the old
+      geographical dictionary does. Albert Breyer copied the order renaming Emilienheim
+      to Michalinów, by the provincial office at Kalisz, and dated it 29 September 1892.
+      His line beneath it says it was written in during April of a year that can be read
+      1892 or 1897. The copy covers Emilienheim only, not the other colonies.
+      Options: Add the 1892 order to the Emilienheim (Michalinów) entry / Leave the entries as they are / Something else
+      Concerns: [Breyer's copy](/documents/app539680716/3/)
+
+- [ ] **Note that Weigel's capital is given as 200,000 złoty in one paper and 180,000 in the others?** (`t986-weigel-capital`, decision). The banker Weigel sued Michalina for interest on a mortgage the Prince had put on
+      Trąbczyn. The government report of 1834 and the ministry files give the capital as
+      30,000 thalers, which is 180,000 złoty. The printed summons that her son issued in
+      1860 gives it as 200,000 złoty. Which is right is not settled by anything I have
+      read.
+      Options: Add a note to the summons' description / Not worth noting / Something else
+      Concerns: [The summons of 1860](/documents/app539680783/1/), [The report of 1834](/documents/agad118501169/1/)

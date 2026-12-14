@@ -967,10 +967,52 @@ groups:
     note: ''
     editor_note: ''
     h: 377c9750
+- name: Where the sources disagree (stage 4, 2026-12-14)
+  items:
+  - id: t985-emilienheim-date
+    title: 'Emilienheim''s new name: 1891 on the site, 1892 in Breyer''s copy of the order'
+    kind: decision
+    text: Seven of the place entries say the German colony names were replaced in 1891, as the old geographical
+      dictionary does. Albert Breyer copied the order renaming Emilienheim to Michalinów, by the provincial
+      office at Kalisz, and dated it 29 September 1892. His line beneath it says it was written in during
+      April of a year that can be read 1892 or 1897. The copy covers Emilienheim only, not the other colonies.
+    points: []
+    options:
+    - Add the 1892 order to the Emilienheim (Michalinów) entry
+    - Leave the entries as they are
+    - Something else
+    links:
+    - label: Breyer's copy
+      href: /documents/app539680716/3/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 77a18f65
+  - id: t986-weigel-capital
+    title: Note that Weigel's capital is given as 200,000 złoty in one paper and 180,000 in the others?
+    kind: decision
+    text: The banker Weigel sued Michalina for interest on a mortgage the Prince had put on Trąbczyn.
+      The government report of 1834 and the ministry files give the capital as 30,000 thalers, which is
+      180,000 złoty. The printed summons that her son issued in 1860 gives it as 200,000 złoty. Which
+      is right is not settled by anything I have read.
+    points: []
+    options:
+    - Add a note to the summons' description
+    - Not worth noting
+    - Something else
+    links:
+    - label: The summons of 1860
+      href: /documents/app539680783/1/
+    - label: The report of 1834
+      href: /documents/agad118501169/1/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: b7abb3c1
 counts:
   question: 0
-  decision: 17
+  decision: 19
   task: 6
   claude: 14
   waiting: 8
-total: 45
+total: 47

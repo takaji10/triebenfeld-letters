@@ -889,6 +889,42 @@ items:
     label: 'The decree of 1784'
   nc: ''
   audit_note: ''
+- id: t985-emilienheim-date
+  group: Where the sources disagree (stage 4, 2026-12-14)
+  title: 'Emilienheim''s new name: 1891 on the site, 1892 in Breyer''s copy of the order'
+  kind: decision
+  text: 'Seven of the place entries say the German colony names were replaced in 1891, as the old geographical dictionary does. Albert Breyer copied the order renaming Emilienheim to Michalinów, by the provincial office at Kalisz, and dated it 29 September 1892. His line beneath it says it was written in during April of a year that can be read 1892 or 1897. The copy covers Emilienheim only, not the other colonies.'
+  options:
+  - Add the 1892 order to the Emilienheim (Michalinów) entry
+  - Leave the entries as they are
+  - Something else
+  links:
+  - type: doc
+    slug: app539680716
+    n: 3
+    label: 'Breyer''s copy'
+  nc: ''
+  audit_note: ''
+- id: t986-weigel-capital
+  group: Where the sources disagree (stage 4, 2026-12-14)
+  title: 'Note that Weigel''s capital is given as 200,000 złoty in one paper and 180,000 in the others?'
+  kind: decision
+  text: 'The banker Weigel sued Michalina for interest on a mortgage the Prince had put on Trąbczyn. The government report of 1834 and the ministry files give the capital as 30,000 thalers, which is 180,000 złoty. The printed summons that her son issued in 1860 gives it as 200,000 złoty. Which is right is not settled by anything I have read.'
+  options:
+  - Add a note to the summons' description
+  - Not worth noting
+  - Something else
+  links:
+  - type: doc
+    slug: app539680783
+    n: 1
+    label: 'The summons of 1860'
+  - type: doc
+    slug: agad118501169
+    n: 1
+    label: 'The report of 1834'
+  nc: ''
+  audit_note: ''
 done:
 - id: t968-lusnie-text-and-von-pfau
   title: Change the Lusnie Olędry sentence about maps

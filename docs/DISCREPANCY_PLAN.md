@@ -118,3 +118,15 @@ two noted.
 written into `claims_export.py`; the list is now `stages.yml`. Several candidates were readers'
 misunderstandings (a late "Antoni, brother of Paweł" is the uncle; a partition's year is not a
 guardianship's). **For the next stage:** open the text for every candidate before it is called one.
+
+## Stage 4 (2026-12-14)
+
+The nineteenth-century documents, Breyer's notebooks, the cemetery surveys, the press items and the
+passages of the books that name the area: 12 Sonnet readers wrote 1,066 claims (`claims/s4-*.jsonl`),
+about 1.7 million sub-agent tokens, and one more compared them (about 370,000), giving 21 candidates.
+Two put to the editor (t985, t986), two flagged in NEEDS_CONFIRMATION, the rest noted in the register
+or already known.
+
+**What worked:** a sub-agent made the comparison, and the main session only checked candidates.
+`claims_export.py` can now take only the paragraphs of a book that name the area (`near` in
+`stages.yml`).

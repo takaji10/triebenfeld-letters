@@ -22,6 +22,15 @@ Antoni get Kolno from his uncle Paweł; the decree of 1784 (Poznań Gr.1181) giv
 Kolno to Stefan in the division of 1740. The document stands (t983). "Zabricki" in the same decree may
 be Zakrzewski (t984).
 
+## Where the sources disagree, stage 4 (2026-12-14)
+
+Flagged under "the documents first": the geographical dictionary (`slownik`) says the Prince sold half
+of the Zagórów lands to Karol Weigel in 1802, but old Weigel was still only considering a purchase in
+July 1812 (Oe 1 Bü 9454, letter 235); the government report of 1834 (AGAD 1/185/0/1/169) gives the
+Commission's return of Trąbczyn as 5 June 1807, the date of Napoleon's decree, not 21 July. Open for
+the editor: the renaming of Emilienheim (t985), Weigel's capital (t986). Unread for certain: the year in
+the last line of Breyer's extract (APP 53/968/0/-/716, document 3), given as 1892, possibly 1897.
+
 ## 53/6/0/-/17: the entries of 1589 (documents 2 to 4 added 2026-12-01)
 
 - Settled 2026-12-01 (the editor): the readings of t950 ("alias", "Ex Certis",

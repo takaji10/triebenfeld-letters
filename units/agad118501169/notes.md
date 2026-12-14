@@ -111,3 +111,10 @@ The English is the archive's own translation, imported page for page, and read a
 ### Date
 
 The report carries its date in the closing formula: done at the session of the Commission of Instruction, Warsaw, 28 October 1834. <!-- context -->
+
+## Two dates that other papers give differently (2026-12-14)
+
+The report dates the Governing Commission's return of Trąbczyn to 5 June 1807; the resolution is of
+21 July (AGAD 1/174/0/1/6), and 5 June is Napoleon's decree for Wybicki. It dates the Supreme
+Tribunal's judgment 15 and 17 July 1826; the summons of 1860 says 7 July. Both dates read again on the
+photographs: the report says what the transcription says.
