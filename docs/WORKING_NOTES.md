@@ -6640,3 +6640,5 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   `reference/discrepancies/BRIEF.md` and its chunk, four at a time, commit each claim list as it comes,
   and group one stage with `claims_group.py s2-`.
   The quote check casefolds, so a reader typing "s" for the printed long s is not rejected.
+  Compare each list's count and claims per long letter with the other chunks: one reader gave 51 where
+  others gave 66 to 94, and a second pass by the same agent found 31 more.
