@@ -26,7 +26,8 @@ OTHER = {'lit:dorow1843': ['literature/dorow1843/original.md'],
 
 def fold(text):
     """Letters and digits only, so that line breaks, hyphens and punctuation do not decide."""
-    text = unicodedata.normalize('NFC', text or '').lower()
+    # casefold, not lower: a reader's "s" then matches the long s of the text
+    text = unicodedata.normalize('NFC', text or '').casefold()
     return ''.join(c for c in text if c.isalnum())
 
 
