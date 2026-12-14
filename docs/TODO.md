@@ -402,12 +402,13 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Options: Add it to the holding''s description / Not worth noting / Something else
       Concerns: [To the Prince](/documents/oe1bu9454/164/), [To the King](/documents/ihagrrep7cnr3705/1/)
 
-- [ ] **Flag the price Triebenfeld got for his estates?** (`t979-triebenfeld-price`, decision). Three figures: his letter of July 1800 says he sold his estates to Prince George of
+- [ ] **Flag the price Triebenfeld got for his estates?** (`t979-triebenfeld-price`, decision). Four figures: his letter of July 1800 says he sold his estates to Prince George of
       Hessen for 280,000; his memoir says the Prince paid about 230,000, without saying
-      that the writer was the seller; Łukasiewiczs study says 450,000. The site already
-      compares the letters with the memoir but not the price the memoir or Łukasiewicz
-      gives. By your rule the letter stands; the question is whether readers are told of
-      the other two.
+      that the writer was the seller; Łukasiewiczs study says 450,000; a pamphlet of
+      1807, repeated in a collection of 1861, says 400,000. The site already compares
+      the letters with the memoir but not the price the memoir or Łukasiewicz gives. By
+      your rule the letter stands; the question is whether readers are told of the other
+      three.
       Options: Add it to the holding''s description / Not worth noting / Something else
       Concerns: [His letter, 1800](/documents/oe1bu9454/108/)
 

@@ -114,6 +114,7 @@ findings:
   - {says: 280,000 (Triebenfeld, July 1800), by: [oe1bu9454-108]}
   - {says: 'The Prince bought for about 230,000 (his memoir, which does not say from whom)', by: ['lit:dorow1843']}
   - {says: '450,000, after buying for 50,000 in 1797', by: ['lit:lukasiewicz1997']}
+  - {says: '400,000 for all of them to Prince George, who sold them on on 9 March 1801 for 750,000 (New Firebrands, 1807; repeated in the Materials, 1861)', by: ['lit:feuerbraende1807', 'lit:materialien1861']}
 - id: hohenlohe-debts-1806
   question: What did the Prince's debts come to in 1806?
   status: to_review

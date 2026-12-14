@@ -130,3 +130,11 @@ or already known.
 **What worked:** a sub-agent made the comparison, and the main session only checked candidates.
 `claims_export.py` can now take only the paragraphs of a book that name the area (`near` in
 `stages.yml`).
+
+## Stage 5 (2026-12-14): what was left, without the medieval documents
+
+The passages of Held (1801), the Neue Feuerbraende (1807), Guradze, the Materialien (1861), Pachonski
+and Kucharski that name the story's people and estates, the Ossolineum letter and the 1761 page of the
+Lad copy-book: 98 claims (`claims/s5-*.jsonl`), about 140,000 sub-agent tokens. One addition to an open
+question (t979, a fourth price for Triebenfeld's estates). The medieval documents are left out at the
+editor's word; Frost, Maczak and Paciorkowski as general works.
