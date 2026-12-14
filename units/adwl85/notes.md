@@ -202,8 +202,10 @@ Królików".
   poor (the readers had "z Hrowy"); "Xięzy" (the priest's plot); the
   founded sum's priest "Zagorowiusz" (not Zagorowicz) on leaf 38 and leaf 41
   alike (settled on leaf 41 in the 2026-12-02 audit); "Szetlewo Mnieysze" (Szetlew Mniejszy) as the seat of
-  the second sum. The year of the Primate's reduction reads 1703 on leaf 38
-  and 1783 on leaf 41 (Ostrowski was primate from 1777): kept as written.
+  the second sum. The Primate's reduction is "Mszy 35 w Roku 1783" on leaf 38
+  as on leaf 41. Both readers and Claude had read "36" and "1703" on leaf 38,
+  and it was published so until 2026-12-14, when the discrepancy comparison
+  set it against leaf 41 and the photograph was read again.
 - **Summary** of document 2 rewritten for the whole visitation (German and
   English, 22 statements claim-checked); the holding's pages describe it.
 

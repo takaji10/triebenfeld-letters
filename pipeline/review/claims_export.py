@@ -9,27 +9,11 @@ import os
 import re
 import sys
 
+import yaml
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'review', 'discrepancies', 'input')
-CHUNK = 13000
-STAGES = {
-    's2': ['oe1bu9454', 'oe1bu14525', 'oe1bu14526',
-           'ihagrrep7cnr3570', 'ihagrrep7cnr3705', 'ihagrrep7cnr3709', 'iharep162nr295',
-           'app539680801', 'app5371057', 'oe1u199', 'iiihamdaiiinr12765',
-           'lit:dorow1843', 'lit:lukasiewicz1997'],
-    # the Prusimski court books, oldest first, then what the family literature says
-    's3': ['app536017', 'app536036', 'app536040', 'app534062', 'app53170koningr136', 'app536045',
-           'app53170koningr114', 'app5321pyzdrygr75', 'app53170koningr115', 'app53170koningr142',
-           'app53150kaliszgr414', 'app53170koningr145', 'app53150kaliszgr424', 'app53150kaliszgr425',
-           'app53170koningr116', 'app536046', 'app53170koningr117', 'app53170koningr118',
-           'app53170koningr150', 'app53170koningr153', 'app536047', 'app53170koningr119',
-           'app5320pozgr1181', 'app53170koningr120', 'app53170koningr121', 'app53640kalisztab21',
-           'adwl85', 'app5321pyzdrygr115',
-           'news:kuryerpolski1754075', 'lit:minakowska2026prusimski', 'lit:minakowska2026zielonacka',
-           'lit:minakowska2026ottotrampczynski', 'lit:tekidworzaczka', 'lit:boniecki1900'],
-}
-# words a chunk may hold, where a stage differs from CHUNK (Latin and dense court acts)
-SIZES = {'s3': 9000}
+STAGES = os.path.join(ROOT, 'reference', 'discrepancies', 'stages.yml')
 
 
 def join_breaks(text):
@@ -77,8 +61,10 @@ def passages(uid):
 def main(stage):
     os.makedirs(OUT, exist_ok=True)
     chunks, current, words = [], [], 0
-    limit = SIZES.get(stage, CHUNK)
-    for unit in STAGES[stage]:
+    with open(STAGES, encoding='utf-8') as f:
+        plan = yaml.safe_load(f)[stage]
+    limit = plan['words']
+    for unit in plan['sources']:
         last = None
         for head, text in (passages(unit) if ':' in unit else pieces(unit, limit)):
             n = len(text.split())
