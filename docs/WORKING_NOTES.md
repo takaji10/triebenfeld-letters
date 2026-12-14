@@ -6634,3 +6634,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   by `pipeline/review/claims_group.py`, grouped by subject, then compared by the main session. The pilot
   cost about 8,000 sub-agent tokens a document. A signature (Prusimska or Dąbska) is evidence; an era page's
   cited document is worth checking against the date of its sentence.
+
+- **A later stage of the discrepancy plan** (stage 2, 2026-12-14): add its holdings to `STAGES` in
+  `pipeline/review/claims_export.py` (it writes the reader chunks), brief each Sonnet reader with
+  `reference/discrepancies/BRIEF.md` and its chunk, four at a time, commit each claim list as it comes,
+  and group one stage with `claims_group.py s2-`.
