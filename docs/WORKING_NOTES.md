@@ -6646,7 +6646,8 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   longer than a chunk between pages, takes `news:<slug>` and `lit:<work>` as sources, and holds a
   smaller chunk size per stage (`SIZES`; 9,000 words for Latin court acts). Each stage may have its own
   brief (`reference/discrepancies/BRIEF_s3.md`): court books want kinship, title and recited deeds, and a
-  claim count per page, not per document.
+  claim count per page, not per document. Readers running side by side share one scratch folder and
+  overwrote each other's helper scripts: tell each to put its chunk's number in every file name.
 - **Read the whole document before reporting a disagreement** (stage 2, 2026-12-14): the pilot set Hoym
   against Goldbeck on the first sentence of Hoym's letter; the next sentence took most of it back, and the
   holding's description had the same gap. The claim list is for finding places, not for proving them.
