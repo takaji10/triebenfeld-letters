@@ -91,3 +91,16 @@ forty claims of no use) to the persons the group is about.
 
 **Decisions taken by default** (the editor did not answer them): findings go to the holding's description
 once approved; they are reviewed in one batch after each stage.
+
+## Stage 2 (2026-12-14)
+
+Oe 1 Bü 9454, 14525 and 14526, seven ministry and contract holdings, Triebenfeld's memoir in Dorow and
+Łukasiewicz: 23 Sonnet readers wrote 1,726 claims (`claims/s2-*.jsonl`), about 4 million sub-agent tokens;
+the comparison and the checks took the main session about 300,000. Six findings put to the editor (t976 to
+t981), four noted, the pilot's finding on Michalina's mother's estates corrected (t974).
+
+**What went wrong:** five readers gave thin lists (42 to 53 claims where others gave 62 to 94); a second pass
+by the same agent added about 30 to 45 claims each. The pilot had reported half of a two-sentence statement.
+**For the next stage:** compare each list's count before closing it; before a finding is written up, read
+the whole of each document it rests on, never the claim line alone; where the finding is about what a writer
+meant to say, look at the page: struck-out drafting is not transcribed, and it decided one finding here.

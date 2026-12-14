@@ -425,3 +425,13 @@ drafts (5034, 8003, 1893, 805). A receiving office's mark joins its document's b
 the draft of 13 May 1820 ("in Abschrift ..."), only partly legible, and a paraph beside the address of
 the draft of 6 June 1815. Uncertain letters keep their [?] ("Mund.[?] 16/3.", "W[?]. 12. md.",
 "Z[?]. P. mit 16."). The English carries the marks, "pr." as "received".
+
+## Document 12: the struck-out passage (2026-12-14)
+
+Read on the page while checking to-do t976 (not part of the transcription: struck text is not
+transcribed). The draft to Hohenlohe first went on, after "zu verfolgen": "da dieselbe dem Königlichen
+Gesandten vorerst nur im Allgemeinen hat angekündigt werden können, wird es mir jedoch zu einem besondern
+Vergnügen gereichen noch fernerhin Gelegenheit zu finden, der Erfüllung von Ew. Durchlaucht Wünschen
+förderlich werden zu können." It is struck through; the margin supplies the wish for success, and, after
+"zu bringen", the promise "und Ihre desfallsigen Anträge bestens zu unterstützen". The draft and the
+instruction to the envoy (document 13) both carry the signing note "28/4".

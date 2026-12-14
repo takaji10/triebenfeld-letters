@@ -66,11 +66,11 @@ def main():
                     bad.append(f'{os.path.basename(path)}:{n}: quote not in {uid}: {quote[:80]}')
     groups = collections.defaultdict(list)
     for c in good:
-        groups[(c.get('topic') or 'other', c.get('subject') or '?')].append(c)
+        groups[(c.get('subject') or '?', c.get('topic') or 'other')].append(c)
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, 'grouped.md'), 'w', encoding='utf-8', newline='\n') as f:
-        for (topic, subject), cs in sorted(groups.items()):
-            f.write(f'\n## {topic}: {subject}\n\n')
+        for (subject, topic), cs in sorted(groups.items()):
+            f.write(f'\n## {subject}: {topic}\n\n')
             for c in sorted(cs, key=lambda c: (c.get('date_of_fact') or '', c['uid'])):
                 stance = c.get('stance') or ''
                 if c.get('reports_whom'):

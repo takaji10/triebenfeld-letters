@@ -9,6 +9,12 @@ reason to change the text without the editor.
 The `review/<slug>/` files named below are generated and not in the
 repository; they are on the working machine.
 
+## Where the sources disagree, stage 2 (2026-12-14)
+
+Six findings wait in the to-do list (t976 to t981), the corrected t974, and three doubtful headings in
+Oe 1 Bü 9454 (t982). Flagged under "the documents first": Łukasiewicz has Triebenfeld sell his estates for
+450,000 talers, his own letter 108 says 280,000; the document stands.
+
 ## 53/6/0/-/17: the entries of 1589 (documents 2 to 4 added 2026-12-01)
 
 - Settled 2026-12-01 (the editor): the readings of t950 ("alias", "Ex Certis",

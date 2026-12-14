@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-36 open: 8 decision, 6 task, 14 claude, 8 waiting.
+43 open: 15 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -349,12 +349,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Options: Add it to the holding''s description / Not worth noting / Something else
       Concerns: [The Warsaw report](/documents/iiihamdaiiinr12366/1/), [The guardians suit](/documents/ihagrrep7cnr1413/12/)
 
-- [ ] **Note that the Prussian authorities disagreed whether her mothers estates had been given away?** (`t974-mothers-estates`, decision). Michalina claimed Brzezie and Dubielewo as her dead mothers property. The minister Hoym
-      wrote in December 1796 that they were not on the list of estates given away; the
-      Grand Chancellor Goldbeck wrote in February 1797 that the King had given these
-      very estates to the Prince of Hohenlohe; the court of wards at Posen held that
-      they could not be confiscated, and her guardians sued. It matters because it was
-      her one claim that did not depend on her father.
+- [ ] **Her mothers estates: I overstated a disagreement. Note anything?** (`t974-mothers-estates`, decision). Correction of 2026-12-14: I told you Hoym and the Grand Chancellor Goldbeck disagreed
+      whether Michalinas mothers estates had been given away. Hoym did write that
+      Brzezie and Dubielewo were not on the list, but he went on to say that the village
+      of Brzyce on that list was probably one of those claimed, so the two hardly
+      disagree; I have corrected the description of Nr. 1413, which had the same gap.
+      What is left: the court of wards at Posen held the estates could not be
+      confiscated, and Triebenfeld wrote in 1799 that Hoym had the file on the daughter
+      put away so that something could be turned to her. It matters because this was her
+      one claim that did not depend on her father.
       Options: Add it to the holding''s description / Not worth noting / Something else
       Concerns: [Hoym](/documents/ihagrrep7cnr1413/4/), [Goldbeck](/documents/ihagrrep7cnr1413/8/), [The court](/documents/ihagrrep7cnr1413/12/)
 
@@ -365,3 +368,68 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       It matters for her age when the estates were taken and for the sites family pages.
       Options: Add it to the holding''s description / Not worth noting / Something else
       Concerns: [Her petition, 1798](/documents/ihagrrep7cnr1413/13/), [Her petition, 1802](/documents/ihagrrep7cnr3709/10/)
+
+## Where the sources disagree (stage 2, 2026-12-14)
+
+- [ ] **Note that the government told the Prince one thing and its envoy another?** (`t976-support-at-petersburg`, decision). In April 1816 Hardenberg told the Prince of Hohenlohe that the Prussian envoy in St
+      Petersburg had been told to support his request for compensation as well as he
+      could. The instruction to the envoy, signed with the same note of 28 April, said
+      to mention it only in general terms and not to press it. The page of the draft to
+      the Prince shows that it first said the request could for now only be announced in
+      general terms; that was struck out and the promise of support written into the
+      margin. It matters because it is why the Prince got nothing, and the description
+      of III. HA MdA, III. Nr. 12765 does not say it.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [To the Prince](/documents/iiihamdaiiinr12765/12/), [To the envoy](/documents/iiihamdaiiinr12765/13/)
+
+- [ ] **Note that the Prince claimed for estates he had sold?** (`t977-kamien-claimed-after-sale`, decision). In April 1815 the Prince asked Baron vom Stein to have the Tsar compensate him for the
+      Kamień and Trąbczyn estates, and for 55,000 he had paid to free them. He did not
+      say that he had sold Kamień to Leixner in 1804 and 1805 for 142,000, or that the
+      55,000 (a debt to Broniewski, I take it) was paid out of that price. Triebenfelds
+      memorandum of the month before, with the same sums, says he sold them; Hardenberg
+      wrote that the Prince had long been paid. It matters because it was the larger
+      part of his case.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [The Prince to Stein](/documents/iiihamdaiiinr12765/4/), [Triebenfelds memorandum](/documents/oe1bu9454/286/), [The sale of 1804](/documents/oe1bu14526/5/)
+
+- [ ] **Note that Triebenfeld blamed Glenck for a lease he later called his own?** (`t978-olesnica-lease`, decision). In March 1805 Triebenfeld told the Prince that it was devilish of Glenck to keep quiet
+      about two orders of the Kalisz chamber and to let the Oleśnica lease of 22
+      February 1804 be concluded against them. In September 1805 he wrote to the King
+      that he himself had concluded that lease, and that consent was refused under a
+      cabinet order issued after it. He may mean that it was made in his name as the
+      Princes agent; that is my inference. It matters because it bears on how far his
+      accusations against Glenck can be believed.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [To the Prince](/documents/oe1bu9454/164/), [To the King](/documents/ihagrrep7cnr3705/1/)
+
+- [ ] **Flag the price Triebenfeld got for his estates?** (`t979-triebenfeld-price`, decision). Three figures: his letter of July 1800 says he sold his estates to Prince George of
+      Hessen for 280,000; his memoir says the Prince paid about 230,000, without saying
+      that the writer was the seller; Łukasiewiczs study says 450,000. The site already
+      compares the letters with the memoir but not the price the memoir or Łukasiewicz
+      gives. By your rule the letter stands; the question is whether readers are told of
+      the other two.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [His letter, 1800](/documents/oe1bu9454/108/)
+
+- [ ] **Note the two statements of the Princes debts in 1806?** (`t980-debts-1806`, decision). In April 1806 a draft to the King put all the Princes debts without exception at
+      698,000, with a debt of 300,000 to the Courland heirs among them. In September
+      1806 a letter in the Princes name asking for a loan put all his debts without
+      exception at 400,000, and its list leaves the Courland debt out. It matters
+      because the lender was being asked to lend on that figure.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [September 1806](/documents/oe1bu9454/24/)
+
+- [ ] **Note that the 250,000 registered as a loan from Triebenfeld may not have been one?** (`t981-triebenfeld-bond`, decision). The mortgage register records that Triebenfeld had lent the Prince 250,000 on a bond of
+      1 June 1804. His letters show the mortgage being pledged to raise money and speak
+      of it as the Princes, to be got back; in 1809 he used it to claim a say before all
+      other creditors. That it was never money lent is my inference; no document says
+      so. It matters because he was forever short of money himself.
+      Options: Add it to the holding''s description / Not worth noting / Something else
+      Concerns: [The certificate](/documents/iharep162nr295/3/), [His letter, 1806](/documents/oe1bu9454/187/)
+
+- [ ] **Headings the discrepancy readers doubted** (`t982-discrepancy-reading-flags`, decision). The readers of stage 2 noticed headings that may be wrong in Oe 1 Bü 9454: letter 147 is
+      filed as from Glenck but signed by Triebenfeld; letter 202 is dated 30 August 1810
+      where its text reads 20 August; letter 258 is filed as to Hohenlohe but reads as
+      addressed to Hardenberg. I have not checked them against the scans. Shall I?
+      Options: Check them against the scans / Leave them / Something else
+      Concerns: [Letter 147](/documents/oe1bu9454/147/), [Letter 202](/documents/oe1bu9454/202/), [Letter 258](/documents/oe1bu9454/258/)

@@ -42,9 +42,11 @@ findings:
   question: Were her mother's estates Brzezie and Dubielewo given away with her father's?
   status: to_review
   todo: t974
+  # Corrected 2026-12-14: the pilot reported Hoym's first sentence without his second.
   versions:
-  - {says: They are not on the list of estates given away, by: [ihagrrep7cnr1413-4]}
+  - {says: 'None of the three names is on the list of estates given away, but Brzyce, which the Prince of Hohenlohe has, is probably one of those claimed', by: [ihagrrep7cnr1413-4]}
   - {says: The King gave these very estates to Prince Hohenlohe, by: [ihagrrep7cnr1413-8]}
+  - {says: 'Hoym ordered the file on the daughter put away so that something could be turned to her (Triebenfeld, 1799)', by: [oe1bu9454-102]}
   - {says: 'They were not and could not be subject to confiscation; the guardians sued', by: [ihagrrep7cnr1413-12]}
 - id: michalina-age-and-first-marriage
   question: When was Michalina born, and when did she marry Józef Dąmbski?
@@ -78,3 +80,78 @@ findings:
   status: corrected
   versions:
   - {says: 'Corrected on 2026-12-13 to documents 10 and 9', by: [iiihamdaiiinr12367-10, iiihamdaiiinr12367-9]}
+# stage 2 (2026-12-14): Hohenlohe and Triebenfeld
+- id: hohenlohe-support-at-petersburg
+  question: Did the government back the Prince's compensation request in Russia as it told him it would?
+  status: to_review
+  todo: t976
+  versions:
+  - {says: 'The envoy has been told to bring the request to the Emperor and to support it as well as he can (Hardenberg to the Prince; the promise of support written into the margin of the draft)', by: [iiihamdaiiinr12765-12]}
+  - {says: 'Struck out of the same draft: the request could for now only be announced to the envoy in general terms', by: [iiihamdaiiinr12765-12]}
+  - {says: 'Bring it to the Emperor only quite generally and without pressing it (the instruction to the envoy, signed 28 April like the letter to the Prince)', by: [iiihamdaiiinr12765-13, iiihamdaiiinr12765-11]}
+- id: kamien-claimed-after-sale
+  question: Did the Prince claim compensation for the Kamień estates after selling them?
+  status: to_review
+  todo: t977
+  versions:
+  - {says: 'The Prince to Stein, April 1815: the Poles seized Kaemen and Trąbczyn; he had paid 55,000 to free them; no sale mentioned', by: [iiihamdaiiinr12765-4]}
+  - {says: 'Triebenfeld''s memorandum of March 1815, with the same sums: the Prince held them only 1805 to 1807 and sold them to Leixner', by: [oe1bu9454-286]}
+  - {says: 'Sold in 1804 and 1805 to Leixner for 142,000; the 53,139 owed to Broniewski paid out of the price', by: [oe1bu14526-4, oe1bu14526-5]}
+  - {says: The Prince sold them and has long been satisfied, by: [iiihamdaiiinr12765-6, iiihamdaiiinr12765-10]}
+  - {says: He held the estates undisturbed for over 12 years (the Prince to Triebenfeld), by: [oe1bu9454-1]}
+- id: olesnica-lease-who-made-it
+  question: Who concluded the Oleśnica lease of 22 February 1804, and why was it refused?
+  status: to_review
+  todo: t978
+  versions:
+  - {says: 'Glenck let it be concluded, against two orders of the Kalisz chamber of December 1803 and January 1804 that he had kept quiet (Triebenfeld to the Prince, March 1805)', by: [oe1bu9454-164]}
+  - {says: '"I concluded" it; consent was refused under a cabinet order issued after the contract (Triebenfeld to the King, September 1805)', by: [ihagrrep7cnr3705-1]}
+- id: triebenfeld-estate-price
+  question: For how much did Triebenfeld sell his estates to Prince George of Hessen?
+  status: to_review
+  todo: t979
+  versions:
+  - {says: 280,000 (Triebenfeld, July 1800), by: [oe1bu9454-108]}
+  - {says: 'The Prince bought for about 230,000 (his memoir, which does not say from whom)', by: ['lit:dorow1843']}
+  - {says: '450,000, after buying for 50,000 in 1797', by: ['lit:lukasiewicz1997']}
+- id: hohenlohe-debts-1806
+  question: What did the Prince's debts come to in 1806?
+  status: to_review
+  todo: t980
+  versions:
+  - {says: 'All debts without exception 698,000, the Courland 300,000 among them (draft to the King, April)', by: [oe1bu9454-179a]}
+  - {says: 'All debts without exception 400,000; the list adds up to 366,000 and leaves out the Courland debt (to a would-be lender, September)', by: [oe1bu9454-24]}
+- id: triebenfeld-250000-bond
+  question: Was the 250,000 registered for Triebenfeld in 1804 money he had lent?
+  status: to_review
+  todo: t981
+  versions:
+  - {says: A loan under the Prince's bond of 1 June 1804 (mortgage register), by: [iharep162nr295-3, oe1bu14525-21]}
+  - {says: 'The Prince''s mortgage, pledged to Oppenheimer for 98,000, which Triebenfeld wants back', by: [oe1bu9454-25, oe1bu9454-187]}
+  - {says: By it Triebenfeld has a say before all other creditors (1809), by: [oe1bu9454-302, oe1bu9454-48]}
+- id: hohenlohe-loss
+  question: How much did the Prince say he had lost?
+  status: noted
+  versions:
+  - {says: '325,400 (April 1815), over 261,000 (May 1815); the holding''s description gives both', by: [iiihamdaiiinr12765-4, iiihamdaiiinr12765-6]}
+- id: trabczyn-run-down
+  question: Had the Prince run the Trąbczyn estates down?
+  status: noted
+  versions:
+  - {says: 'Run down and overloaded with debt (Zerboni); the holding''s description reports it', by: [iiihamdaiiinr12765-10]}
+  - {says: Valued at 316,000 with 76,000 of debts, by: [iiihamdaiiinr12765-4]}
+- id: majorat-revenues
+  question: What did the Silesian majorat yield?
+  status: noted
+  versions:
+  - {says: '79,000 (the Prince''s own figure); 36,000 (his officials)', by: [oe1bu9454-273]}
+- id: grant-charter-date
+  question: The date of the grant of the church villages
+  status: noted
+  versions:
+  - {says: '10 June, 19 June and 19 July 1797 in different copies', by: [oe1bu14525-9, oe1bu14525-10, oe1bu14525-22]}
+- id: site-1413-brzyce
+  question: The description of Nr. 1413 left out that Hoym thought Brzyce was among the estates claimed
+  status: corrected
+  versions:
+  - {says: Corrected on 2026-12-14, by: [ihagrrep7cnr1413-4]}

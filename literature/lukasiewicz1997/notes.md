@@ -135,3 +135,6 @@ Kept from the work's account, which said it on the page until the voice review o
 > Südpreußen Nr 14. The register's owners sold to Poles despite the rescripts
 > forbidding it; the affairs of Held, Zerboni, Cölln and the arrests of
 > 1796-1797 followed.
+
+- **Triebenfeld's sale price** (2026-12-14): the article says he sold to the Prince of Hessen for 450,000
+  talers; his own letter of July 1800 (Oe 1 Bü 9454, 108) says 280,000. The document stands; to-do t979.
