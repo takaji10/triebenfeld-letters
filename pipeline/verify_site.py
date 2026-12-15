@@ -984,7 +984,10 @@ def main():
     _bad = []
     for _f in (_glob.glob(os.path.join(SITE_SRC, '**', '*.md'), recursive=True)
                + _glob.glob(os.path.join(SITE_SRC, '**', '*.html'), recursive=True)):
-        if os.sep + '_site' + os.sep in _f or os.sep + 'vendor' + os.sep in _f:
+        # node_modules: libraries installed for the genealogy explorer; git-ignored,
+        # never published, and their own READMEs carry links that are theirs
+        if (os.sep + '_site' + os.sep in _f or os.sep + 'vendor' + os.sep in _f
+                or os.sep + 'node_modules' + os.sep in _f):
             continue
         with open(_f, encoding='utf-8', errors='replace') as _fh:
             _txt = _fh.read()
