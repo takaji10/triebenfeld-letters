@@ -1,47 +1,59 @@
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). messtischblatt1940 has no MapWarper
-# georeference: the map is placed from the editor's marks alone, which
-# georef.py appends here as mk-* rows. `fit:` is written by
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
 # pipeline/maps/georef.py.
 map: messtischblatt1940
-fetched: '2026-12-13'
+mapwarper: 115634
+fetched: '2026-12-15'
+mapwarper_title: Topographic Map of Poland (Messtischblatt) (Compilation)
+source_uri: ''
+bbox: 17.6571273,51.9938278,18.1709069,52.2037184
+mapwarper_image: null
+mapwarper_fit: null
 width: 33288
 height: 22044
-gcps: []
+gcps:
+- id: mw1010454
+  x: 30854.34
+  y: 758.91
+  lon: 18.1335997574
+  lat: 52.1961324193
+  error_mapwarper: 29.8
+  from: mapwarper
+- id: mw1010455
+  x: 727.54
+  y: 1222.75
+  lon: 17.6678824418
+  lat: 52.1920746252
+  error_mapwarper: 31.2
+  from: mapwarper
+- id: mw1010456
+  x: 2080.03
+  y: 20925.73
+  lon: 17.6899301999
+  lat: 52.0048635533
+  error_mapwarper: 32.1
+  from: mapwarper
+- id: mw1010457
+  x: 31546.09
+  y: 21367.98
+  lon: 18.1435561173
+  lat: 52.0002582466
+  error_mapwarper: 30.7
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 29
-  rms_m: 225.25
-  from: marks
-  inverse_rms_px: 215.4
+  n: 4
+  rms_m: 32.66
+  from: mapwarper
+  inverse_rms_px: 31.0
   residuals_m:
-    mk-messtischblatt1940-005: 42.77
-    mk-messtischblatt1940-008: 328.12
-    mk-messtischblatt1940-011: 90.94
-    mk-messtischblatt1940-033: 309.07
-    mk-messtischblatt1940-039: 131.23
-    mk-messtischblatt1940-041: 132.81
-    mk-messtischblatt1940-049: 155.79
-    mk-messtischblatt1940-051: 389.38
-    mk-messtischblatt1940-063: 160.38
-    mk-messtischblatt1940-069: 479.18
-    mk-messtischblatt1940-073: 203.67
-    mk-messtischblatt1940-077: 95.83
-    mk-messtischblatt1940-079: 124.9
-    mk-messtischblatt1940-081: 192.98
-    mk-messtischblatt1940-085: 243.32
-    mk-messtischblatt1940-087: 63.34
-    mk-messtischblatt1940-089: 17.62
-    mk-messtischblatt1940-091: 382.06
-    mk-messtischblatt1940-093: 64.61
-    mk-messtischblatt1940-095: 119.94
-    mk-messtischblatt1940-097: 201.13
-    mk-messtischblatt1940-099: 19.44
-    mk-messtischblatt1940-101: 231.47
-    mk-messtischblatt1940-105: 274.48
-    mk-messtischblatt1940-109: 298.81
-    mk-messtischblatt1940-113: 60.26
-    mk-messtischblatt1940-121: 394.7
-    mk-messtischblatt1940-123: 92.22
-    mk-messtischblatt1940-125: 182.87
+    mw1010454: 31.53
+    mw1010455: 33.0
+    mw1010456: 33.77
+    mw1010457: 32.31

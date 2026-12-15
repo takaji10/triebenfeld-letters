@@ -1,50 +1,123 @@
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). mapadrogi1890 has no MapWarper
-# georeference: the map is placed from the editor's marks alone (MAPS_PLAN,
-# section 5 - "the maps not on MapWarper are georeferenced by the marking
-# alone"), which georef.py appends here as mk-* rows. Rows with `from:
-# mapwarper` would be replaced on every fetch (none here); any other rows are
-# kept. `fit:` is written by pipeline/maps/georef.py.
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: mapadrogi1890
-fetched: '2026-11-06'
+mapwarper: 75560
+fetched: '2026-12-15'
+mapwarper_title: Map of roads in the Słupca poviat
+source_uri: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/24675160
+bbox: 17.511716,51.8851648,18.543165,52.629958
+mapwarper_image: null
+mapwarper_fit: null
 width: 11009
 height: 14250
-gcps: []
+gcps:
+- id: mw690589
+  x: 4023.46
+  y: 9310.0
+  lon: 17.8965997688
+  lat: 52.169312547
+  error_mapwarper: 31.1
+  from: mapwarper
+- id: mw690590
+  x: 4773.82
+  y: 9737.5
+  lon: 17.9554152481
+  lat: 52.1421670355
+  error_mapwarper: 30.9
+  from: mapwarper
+- id: mw690591
+  x: 5296.32
+  y: 10102.66
+  lon: 17.9959058754
+  lat: 52.1194848196
+  error_mapwarper: 66.9
+  from: mapwarper
+- id: mw690592
+  x: 3954.44
+  y: 11046.72
+  lon: 17.8682327262
+  lat: 52.0829872836
+  error_mapwarper: 113.4
+  from: mapwarper
+- id: mw690593
+  x: 3088.31
+  y: 9262.5
+  lon: 17.8184509269
+  lat: 52.1776161344
+  error_mapwarper: 53.6
+  from: mapwarper
+- id: mw690594
+  x: 3328.04
+  y: 10643.71
+  lon: 17.8250598899
+  lat: 52.1047654998
+  error_mapwarper: 57.0
+  from: mapwarper
+- id: mw690595
+  x: 1668.5
+  y: 9786.48
+  lon: 17.7044677726
+  lat: 52.1542937252
+  error_mapwarper: 63.7
+  from: mapwarper
+- id: mw690596
+  x: 2186.55
+  y: 11138.75
+  lon: 17.7317619315
+  lat: 52.0853343578
+  error_mapwarper: 39.5
+  from: mapwarper
+- id: mw1009934
+  x: 9234.73
+  y: 1543.75
+  lon: 18.3685030938
+  lat: 52.5204975101
+  error_mapwarper: 106.6
+  from: mapwarper
+- id: mw1009935
+  x: 4299.19
+  y: 5364.53
+  lon: 17.9477610589
+  lat: 52.3617053678
+  error_mapwarper: 27.3
+  from: mapwarper
+- id: mw1009936
+  x: 6225.91
+  y: 11725.08
+  lon: 18.0599203111
+  lat: 52.0381784621
+  error_mapwarper: 33.4
+  from: mapwarper
+- id: mw1009937
+  x: 6317.94
+  y: 6550.55
+  lon: 18.1087579728
+  lat: 52.2998390658
+  error_mapwarper: 175.8
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 30
-  rms_m: 402.71
-  from: marks
-  inverse_rms_px: 71.0
+  n: 12
+  rms_m: 435.34
+  from: mapwarper
+  inverse_rms_px: 79.1
   residuals_m:
-    mk-mapadrogi1890-002: 98.7
-    mk-mapadrogi1890-004: 66.45
-    mk-mapadrogi1890-010: 47.41
-    mk-mapadrogi1890-012: 335.15
-    mk-mapadrogi1890-014: 173.79
-    mk-mapadrogi1890-016: 141.25
-    mk-mapadrogi1890-018: 136.36
-    mk-mapadrogi1890-020: 298.84
-    mk-mapadrogi1890-022: 372.45
-    mk-mapadrogi1890-024: 396.74
-    mk-mapadrogi1890-026: 240.59
-    mk-mapadrogi1890-028: 952.49
-    mk-mapadrogi1890-030: 674.69
-    mk-mapadrogi1890-032: 300.88
-    mk-mapadrogi1890-040: 216.83
-    mk-mapadrogi1890-042: 272.06
-    mk-mapadrogi1890-044: 376.21
-    mk-mapadrogi1890-046: 53.68
-    mk-mapadrogi1890-048: 126.92
-    mk-mapadrogi1890-050: 169.44
-    mk-mapadrogi1890-052: 651.45
-    mk-mapadrogi1890-054: 218.95
-    mk-mapadrogi1890-056: 268.32
-    mk-mapadrogi1890-058: 714.42
-    mk-mapadrogi1890-060: 147.57
-    mk-mapadrogi1890-062: 727.88
-    mk-mapadrogi1890-064: 547.82
-    mk-mapadrogi1890-066: 393.63
-    mk-mapadrogi1890-074: 590.68
-    mk-mapadrogi1890-076: 225.54
+    mw690589: 168.65
+    mw690590: 175.88
+    mw690591: 377.6
+    mw690592: 632.15
+    mw690593: 298.37
+    mw690594: 320.2
+    mw690595: 344.32
+    mw690596: 223.14
+    mw1009934: 562.15
+    mw1009935: 150.73
+    mw1009936: 193.82
+    mw1009937: 967.71

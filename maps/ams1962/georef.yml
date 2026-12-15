@@ -1,48 +1,59 @@
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). ams1962 has no MapWarper
-# georeference: the map is placed from the editor's marks alone, which
-# georef.py appends here as mk-* rows. `fit:` is written by
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
 # pipeline/maps/georef.py.
 map: ams1962
-fetched: '2026-12-13'
+mapwarper: 115640
+fetched: '2026-12-15'
+mapwarper_title: Pyzdry
+source_uri: https://igrek.amzp.pl/11764582
+bbox: 17.6215763,51.9271322,18.040461,52.2684475
+mapwarper_image: null
+mapwarper_fit: null
 width: 13528
 height: 17841
-gcps: []
+gcps:
+- id: mw1010475
+  x: 1492.54
+  y: 1321.81
+  lon: 17.6676973694
+  lat: 52.2429954351
+  error_mapwarper: 15.9
+  from: mapwarper
+- id: mw1010476
+  x: 11671.2
+  y: 1771.09
+  lon: 17.9834738367
+  lat: 52.2346712045
+  error_mapwarper: 16.9
+  from: mapwarper
+- id: mw1010478
+  x: 2189.46
+  y: 13781.55
+  lon: 17.6899489754
+  lat: 52.0049061529
+  error_mapwarper: 18.9
+  from: mapwarper
+- id: mw1010479
+  x: 10825.62
+  y: 13509.75
+  lon: 17.9559490078
+  lat: 52.0099017656
+  error_mapwarper: 19.9
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 30
-  rms_m: 284.7
-  from: marks
-  inverse_rms_px: 134.0
+  n: 4
+  rms_m: 37.99
+  from: mapwarper
+  inverse_rms_px: 18.0
   residuals_m:
-    mk-ams1962-009: 212.45
-    mk-ams1962-015: 520.73
-    mk-ams1962-019: 51.66
-    mk-ams1962-027: 161.44
-    mk-ams1962-033: 676.29
-    mk-ams1962-035: 407.14
-    mk-ams1962-037: 57.81
-    mk-ams1962-039: 86.66
-    mk-ams1962-041: 530.58
-    mk-ams1962-047: 88.45
-    mk-ams1962-049: 249.31
-    mk-ams1962-055: 82.92
-    mk-ams1962-057: 38.13
-    mk-ams1962-059: 148.62
-    mk-ams1962-061: 181.83
-    mk-ams1962-077: 170.04
-    mk-ams1962-081: 277.76
-    mk-ams1962-085: 401.33
-    mk-ams1962-087: 213.27
-    mk-ams1962-089: 496.57
-    mk-ams1962-091: 35.65
-    mk-ams1962-093: 265.21
-    mk-ams1962-095: 73.62
-    mk-ams1962-099: 99.37
-    mk-ams1962-101: 129.79
-    mk-ams1962-103: 251.83
-    mk-ams1962-109: 213.65
-    mk-ams1962-113: 296.7
-    mk-ams1962-123: 183.56
-    mk-ams1962-125: 379.27
+    mw1010475: 33.63
+    mw1010476: 35.84
+    mw1010478: 39.86
+    mw1010479: 42.07

@@ -1,0 +1,59 @@
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
+map: bildplan1944
+mapwarper: 115637
+fetched: '2026-12-15'
+mapwarper_title: Białobłoty & Czarny Bród (ca. 1944)
+source_uri: ''
+bbox: 17.803697,51.9847947,18.0267124,52.1212871
+mapwarper_image: null
+mapwarper_fit: null
+width: 14405
+height: 14425
+gcps:
+- id: mw1010466
+  x: 10093.51
+  y: 11747.36
+  lon: 17.9601144784
+  lat: 52.0101139129
+  error_mapwarper: 9.5
+  from: mapwarper
+- id: mw1010467
+  x: 3243.14
+  y: 11953.22
+  lon: 17.8538238996
+  lat: 52.008211967
+  error_mapwarper: 9.0
+  from: mapwarper
+- id: mw1010468
+  x: 2538.42
+  y: 2930.08
+  lon: 17.8430950636
+  lat: 52.0935481459
+  error_mapwarper: 6.5
+  from: mapwarper
+- id: mw1010469
+  x: 11983.79
+  y: 3259.15
+  lon: 17.989071607
+  lat: 52.0904632086
+  error_mapwarper: 6.9
+  from: mapwarper
+fit:
+  transformation: polynomial
+  order: 1
+  n: 4
+  rms_m: 8.53
+  from: mapwarper
+  inverse_rms_px: 8.1
+  residuals_m:
+    mw1010466: 10.03
+    mw1010467: 9.53
+    mw1010468: 6.82
+    mw1010469: 7.31

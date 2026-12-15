@@ -1,0 +1,59 @@
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
+map: zagorowo1799
+mapwarper: 115642
+fetched: '2026-12-15'
+mapwarper_title: Plan of the Zagorow estate
+source_uri: ''
+bbox: 17.8731045,52.1476239,17.9299303,52.2098274
+mapwarper_image: null
+mapwarper_fit: null
+width: 9729
+height: 10850
+gcps:
+- id: mw1010492
+  x: 5049.85
+  y: 8484.47
+  lon: 17.8972864144
+  lat: 52.167812209
+  error_mapwarper: 60.5
+  from: mapwarper
+- id: mw1010493
+  x: 4437.28
+  y: 4854.24
+  lon: 17.8993892663
+  lat: 52.1807608286
+  error_mapwarper: 501.2
+  from: mapwarper
+- id: mw1010494
+  x: 1113.34
+  y: 974.24
+  lon: 17.8929814689
+  lat: 52.2039806018
+  error_mapwarper: 171.3
+  from: mapwarper
+- id: mw1010495
+  x: 6003.75
+  y: 7764.98
+  lon: 17.9039356106
+  lat: 52.1689076089
+  error_mapwarper: 269.4
+  from: mapwarper
+fit:
+  transformation: polynomial
+  order: 1
+  n: 4
+  rms_m: 102.94
+  from: mapwarper
+  inverse_rms_px: 298.7
+  residuals_m:
+    mw1010492: 49.7
+    mw1010493: 138.12
+    mw1010494: 53.94
+    mw1010495: 133.89

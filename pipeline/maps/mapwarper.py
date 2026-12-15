@@ -36,7 +36,7 @@ HEADER = """\
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "triebenfeld-edition/1.0 (takaji@duck.com)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "triebenfeld-edition-maps/1.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read().decode("utf-8"))
 

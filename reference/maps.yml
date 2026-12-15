@@ -161,6 +161,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Prussia/Plan of the Zagorow estate (1799) (1.402.0.-.412 - 100)/1_402_0_0_412-100_0001.jpg'
     width: 9729
     height: 10850
+    mapwarper: 115642    # the editor's georeference of 2026-12-13/14 (docs/MAPS_UPDATE_PLAN.md)
     crop: null
     tiles: "https://takaji10.github.io/triebenfeld-maps/zagorowo1799/info.json"
     in_project: true
@@ -498,6 +499,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Mapa dróg w powiecie słupeckim (1.402.0.-.491 - 93)/1_402_0_0_491-93_0001.jpg'
     width: 11009
     height: 14250
+    mapwarper: 75560    # the editor's georeference of 2026-12-13/14 (docs/MAPS_UPDATE_PLAN.md)
     crop: null
     tiles: "https://takaji10.github.io/triebenfeld-maps/mapadrogi1890/info.json"
     in_project: true    # the editor's 37 marks imported 2026-11-06, the OCR's forms filled, the fit from the marks alone (RMS 830 m); maps/mapadrogi1890/notes.md
@@ -560,6 +562,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Nazi Germany (1939-1945)/Topographic Map of Poland (Messtischblatt), 1940/Mosaic.jpg'
     width: 33288
     height: 22044
+    mapwarper: 115634    # the editor's georeference of 2026-12-13/14 (docs/MAPS_UPDATE_PLAN.md)
     tile_quality: 78    # the set is large; the viewer only (the crops are cut from the original)
     crop: null          # the mosaic whole; a crop may follow with the marks
     tiles: "https://takaji10.github.io/triebenfeld-maps/messtischblatt1940/info.json"
@@ -581,6 +584,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Poland/Niemieckie fotomapy w cięciu TK25 1939 - 1944/3973_Bialobloty_Bildplan25.jpg'
     width: 14405
     height: 14425
+    mapwarper: 115637    # the editor's georeference of 2026-12-13/14 (docs/MAPS_UPDATE_PLAN.md)
     crop: null
     tiles: "https://takaji10.github.io/triebenfeld-maps/bildplan1944/info.json"
     in_project: true    # the editor's marks of 2026-12-02/03 imported, published 2026-12-03
@@ -626,6 +630,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Poland/Pyzdry (1962)/M751_POLAND_50K_2722_II_PYZDRY_1962_600dpi.jpg'
     width: 13528
     height: 17841
+    mapwarper: 115640    # the editor's georeference of 2026-12-13/14 (docs/MAPS_UPDATE_PLAN.md)
     tile_quality: 78    # the set is large; the viewer only (the crops are cut from the original)
     crop: null          # the sheet whole
     tiles: "https://takaji10.github.io/triebenfeld-maps/ams1962/info.json"

@@ -79,3 +79,10 @@ the flagged one waits on the editor; `in_project: true` and the site page
 built at the import. Open (NEEDS_CONFIRMATION carries the list): the two new
 places; the low-confidence reading; the fit's outliers; the whole set of
 readings at the editor's eye where a crop is doubtful.
+
+## The editor's MapWarper georeference (2026-12-15)
+
+MapWarper 75560, made by the editor on 2026-12-13/14 on the map of record (11,009 x 14,250, the register's size); 12
+control points, `maps/mapadrogi1890/georef.yml`. Fit RMS 435 m (twelve points, one 968 m off); the 30 marks measured against it, RMS 478 m, against 463 m for a fit from the marks alone: the two methods tie, so the editor's points are used. Under the rule of 2026-12-13 the points make the fit and the
+marks are measured against it; `positions.yml` and `triebenfeld-maps/mapadrogi1890/georef.json` are made from it
+(docs/MAPS_UPDATE_PLAN.md).

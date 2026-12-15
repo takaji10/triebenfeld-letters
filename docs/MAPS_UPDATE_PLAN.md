@@ -105,3 +105,16 @@ the reports of step 3 and the check of step 4 stay with Claude. No paid model ru
    von Pfau), if the reports show it.
 4. **Trąbczyn Parish Sketch 1790** is the one map of the project with no MapWarper georeference and no new file;
    it stays placed from its marks. Say if you mean to georeference it too.
+
+## 5. Carried out (2026-12-15), on the editor's word: "Yes"
+
+Applied: Messtischblatt 1940 (115634), AMS 1962 (115640), Zagórów estate 1799 (115642), Bildplan 1944 (115637)
+and the 1890 road map (75560): the numbers in the register, the points fetched, the fit made on the points
+alone, `positions.yml` and `georef.json` written (the corners of each map checked against the ground: all lie in
+the Pyzdry-Zagórów area). **Not applied, as agreed:** Gilly 1802, Reymann 1834, von Pfau 1770 (they keep the fit
+from their marks until they have more points), Zagórów 1841 (the editor to look at it), Blaeu 1665 (the editor to
+check its four points, t991). The held-out test that led to this choice: a curved (second-order) fit, or the points
+and marks together, predicted a place's position no better than the straight fit on most maps (marks only 261 to
+499 m on the five better maps, 1,420 m on von Pfau); the limit is the accuracy of the marks (place centres), so
+more points of the editor's kind (towers, bridges, junctions) are the way to improve the rest.
+Both repositories are committed; `triebenfeld-maps` is not yet pushed, so the warps are not on the live site.

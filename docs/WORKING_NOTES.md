@@ -6648,6 +6648,12 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   brief (`reference/discrepancies/BRIEF_s3.md`): court books want kinship, title and recited deeds, and a
   claim count per page, not per document. Readers running side by side share one scratch folder and
   overwrote each other's helper scripts: tell each to put its chunk's number in every file name.
+- **`mapwarper.py` sent the editor's e-mail address to mapwarper.net** (found 2026-12-15, in its User-Agent):
+  it now sends a generic name (`triebenfeld-edition-maps/1.0`). No script puts a personal detail into a
+  request to an outside service.
+- **Judge a new georeference by held-out error, not by how it fits its own points** (2026-12-15): leave one
+  mark out, predict it, take the RMS (the marks are estimates of place centres, so 250 to 450 m is noise). A
+  second-order fit or points plus marks rarely beat the plain fit on these maps; more good points do.
 - **A prose stage corrects the English only when the editor says so** (2026-12-15): "Don't bother
   updating the German right now." The corrections are listed in `docs/DISCREPANCY_PLAN.md`, stage 6, and
   t987 asks when. A reader's suggested correction is checked against the document before it is applied
