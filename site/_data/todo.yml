@@ -1131,11 +1131,7 @@ groups:
       sheet''s current signature (M.top.100-1093 is outdated).'
     points: []
     options: []
-    links:
-    - label: Trójwiorstówki (LoC)
-      href: /maps/trojwiorstowkiloc/
-    - label: Karte 1:100 000 (1944)
-      href: /maps/karte100k1944/
+    links: []
     nc: ''
     note: ''
     editor_note: ''

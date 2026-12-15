@@ -540,4 +540,3 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       the file names. Still to settle afterwards: the Russian sheet's printed date
       (lower margin), the slugs and short forms (proposals), the 1944 sheet's current
       signature (M.top.100-1093 is outdated).
-      Concerns: [Trójwiorstówki (LoC)](/maps/trojwiorstowkiloc/), [Karte 1:100 000 (1944)](/maps/karte100k1944/)

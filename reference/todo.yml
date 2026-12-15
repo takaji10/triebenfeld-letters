@@ -1001,13 +1001,7 @@ items:
   kind: task
   text: 'Both sheets are georeferenced from your MapWarper points, tiled in the new second tile repository and have labelling pages (http://localhost:8780/trojwiorstowkiloc/ and http://localhost:8780/karte100k1944/ while Claude''s server runs; also from review/maps/index.html). On the Russian sheet (Library of Congress copy of Row XVII, Sheet D) type the Polish standard form for each name; Claude reads the Russian as written afterwards, as on the 1890 road map. On the 1944 German sheet type the form as printed. Save each as labels_<map>_<date>.json and tell Claude the file names. Still to settle afterwards: the Russian sheet''s printed date (lower margin), the slugs and short forms (proposals), the 1944 sheet''s current signature (M.top.100-1093 is outdated).'
   options: []
-  links:
-  - type: map
-    slug: trojwiorstowkiloc
-    label: Trójwiorstówki (LoC)
-  - type: map
-    slug: karte100k1944
-    label: Karte 1:100 000 (1944)
+  links: []
   nc: ''
   audit_note: ''
 done:
