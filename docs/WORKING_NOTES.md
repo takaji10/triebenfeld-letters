@@ -6695,3 +6695,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **Which file is the map of record** is the one whose size equals MapWarper's: for the LoC sheet the
   JPG (7844 x 6045), not the TIF beside it (8132 x 6345).
 - The heredoc hook caught a `\n` inside a Python string; scripts with escapes go through the Write tool.
+- **A to-do item must not link to a page that is not built yet** (2026-12-15): t992 linked the two new maps
+  (`in_project: false`, so no page); `verify_site.py` passed on a stale `_site` and failed after the Jekyll
+  rebuild ("broken link /maps/..."), which would have stopped the Pages gate. Run `jekyll build` before
+  `verify_site.py`, and give an item `links: []` until its pages are published.
+- **The to-do page shows the short id** (`t996:`, `c.id | split: '-' | first`) before each heading
+  (the editor, 2026-12-15); docs/TODO.md already lists the full id after the title.
