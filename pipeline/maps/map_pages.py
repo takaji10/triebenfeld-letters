@@ -40,7 +40,7 @@ import yaml
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
-from common import (GAZETTEER_DIR, MAPS_REPO, MAPS_YML, ROOT, die,
+from common import (GAZETTEER_DIR, maps_repo, tile_base, MAPS_YML, ROOT, die,
                     read_yaml)  # noqa: E402
 
 SITE = os.path.join(ROOT, 'site')
@@ -84,7 +84,6 @@ KIND_DE = {
     'town': 'Stadtplan', 'sketch': 'Skizze', 'atlas': 'Atlas',
 }
 
-TILE_BASE = 'https://takaji10.github.io/triebenfeld-maps'
 
 
 def yaml_str(v):
@@ -231,15 +230,15 @@ def main():
             # the overlay on OpenStreetMap needs the map's annotation in the
             # tiles repository; a map with too few marks for a fit (Blaeu
             # 1665, Zagorowo 1799: two each) has none, and no link
-            'warp': (f'{TILE_BASE}/warp.html?map={key}'
-                     if os.path.isfile(os.path.join(MAPS_REPO, key, 'georef.json'))
+            'warp': (f'{tile_base(key)}/warp.html?map={key}'
+                     if os.path.isfile(os.path.join(maps_repo(key), key, 'georef.json'))
                      else None),
             # the satellite overlay page (pipeline/maps/sat_overlay.py,
             # beside the map's tiles in the tiles repository), linked from
             # the map's page when it has been built - a map with no farms.yml
             # has none
-            'sat_warp': (f'{TILE_BASE}/{key}/sat_overlay.html'
-                         if os.path.isfile(os.path.join(MAPS_REPO, key,
+            'sat_warp': (f'{tile_base(key)}/{key}/sat_overlay.html'
+                         if os.path.isfile(os.path.join(maps_repo(key), key,
                                                         'sat_overlay.html'))
                          else None),
             'view_rotation': m.get('view_rotation') or 0,

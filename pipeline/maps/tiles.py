@@ -12,7 +12,7 @@ import sys
 import pyvips
 
 sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
-from common import MAPS_REPO, TILE_BASE, die, load_map, utf8_stdout
+from common import maps_repo, tile_base, die, load_map, utf8_stdout
 
 
 def main():
@@ -22,12 +22,13 @@ def main():
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     m = load_map(a.key)
-    out = MAPS_REPO / a.key
+    REPO, TILE_BASE = maps_repo(a.key), tile_base(a.key)
+    out = REPO / a.key
     if out.exists():
         if not a.force:
             die(f"{out} exists; use --force to replace it")
         shutil.rmtree(out)
-    MAPS_REPO.mkdir(parents=True, exist_ok=True)
+    REPO.mkdir(parents=True, exist_ok=True)
 
     im = pyvips.Image.new_from_file(m["original"], access="sequential")
     if im.hasalpha():
@@ -46,7 +47,7 @@ def main():
               suffix=f".jpg[Q={m.get('tile_quality') or 85}]",
               id=TILE_BASE + "/" + a.key)
 
-    for stray in (MAPS_REPO / "vips-properties.xml", out / "vips-properties.xml"):
+    for stray in (REPO / "vips-properties.xml", out / "vips-properties.xml"):
         if stray.exists():
             stray.unlink()
     info_path = out / "info.json"

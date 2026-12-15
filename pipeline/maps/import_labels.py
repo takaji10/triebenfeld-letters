@@ -21,7 +21,7 @@ import numpy as np
 import pyvips
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import (GAZETTEER_DIR, MAPS_REPO, ROOT, Flow, die, dump_yaml, header_of,
+from common import (GAZETTEER_DIR, maps_repo, ROOT, Flow, die, dump_yaml, header_of,
                     load_gazetteer, load_map, map_dir, read_yaml, utf8_stdout)
 
 # The short fixed list (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; the
@@ -129,7 +129,7 @@ class TileImage:
     SIZE = 512
 
     def __init__(self, m):
-        self.dir = MAPS_REPO / m["key"]
+        self.dir = maps_repo(m["key"]) / m["key"]
         info = self.dir / "info.json"
         if not info.is_file():
             die(f"neither the original of '{m['key']}' nor its tiles ({self.dir}) are here")

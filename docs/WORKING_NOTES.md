@@ -6677,3 +6677,21 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   holding's description had the same gap. The claim list is for finding places, not for proving them.
 - **A draft's struck-out lines can be the finding** (III. HA MdA 12765, document 12): the transcription
   rightly leaves them out (EDITORIAL_RULES), so look at the page where a draft says more than was sent.
+
+## Two more maps and a second tile repository (2026-12-15)
+
+- **The editor brought in two sheets**: `trojwiorstowkiloc` (the Library of Congress's Russian-lettered
+  copy of Râd XVII List D, the sheet `trojwiorstowki1880` already has in a k.u.k. reprint) and
+  `karte100k1944` (Karte des Deutschen Reiches 1:100 000, Großblatt 81). Whole sheets; MapWarper 115671
+  and 115643; `maps/<key>/notes.md` has the state. The Russian sheet is labelled as `mapadrogi1890` was.
+- **The tile repository was full**: `triebenfeld-maps` held 986 MB against Pages' 1 GB, and the 1:100 000
+  sheet alone came to 92 MB at quality 78. The editor ruled a **second repository, `triebenfeld-maps-2`**
+  (created and Pages enabled the same day). A map names its repository with `tiles_repo:` in
+  `reference/maps.yml`; every map script takes the repository and address from `common.maps_repo(key)` and
+  `common.tile_base(key)`. **A new script must not use `MAPS_REPO` or a hard-coded address**; that was the
+  old pattern, and it now points only at the first repository. ADDING_A_MAP has the rule.
+- **Measure before cutting**: `du -sm` of the tile repository, then the image's megapixels (about 0.27 MB
+  per megapixel at quality 78 for these sheets) tell whether a set fits.
+- **Which file is the map of record** is the one whose size equals MapWarper's: for the LoC sheet the
+  JPG (7844 x 6045), not the TIF beside it (8132 x 6345).
+- The heredoc hook caught a `\n` inside a Python string; scripts with escapes go through the Write tool.

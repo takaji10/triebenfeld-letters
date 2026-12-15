@@ -12,6 +12,17 @@ which holds only the image tiles and the georeference of each map, because
 this repository is too large to take them. The scripts find it beside this
 one (or where the environment variable `TRIEBENFELD_MAPS` points).
 
+**A second tile repository, `triebenfeld-maps-2`** (the editor's word,
+2026-12-15; https://takaji10.github.io/triebenfeld-maps-2/, folder beside this
+one or at `TRIEBENFELD_MAPS_2`). The first held 986 MB, near GitHub Pages' 1 GB
+(a 21 000 x 16 000 px sheet cut to 92 MB would have broken it), so **every map
+added from then on is kept in the second**: its register entry has
+`tiles_repo: triebenfeld-maps-2` and a `tiles:` URL at that address. The
+scripts take the repository from the entry (`common.maps_repo(key)`,
+`common.tile_base(key)`); an entry with no `tiles_repo` is in the first. Check
+the second's size (`du -sm`) before a large set, and start a third the same
+way near 900 MB. Commit and push whichever repository the map is in.
+
 ## What the editor does
 
 1. **Names the map** to Claude: the editor's short form ("Gilly 1802"), and

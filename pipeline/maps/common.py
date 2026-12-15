@@ -13,6 +13,34 @@ TILE_BASE = "https://takaji10.github.io/triebenfeld-maps"
 MAPS_YML = ROOT / "reference" / "maps.yml"
 GAZETTEER_DIR = ROOT / "reference" / "gazetteer"
 
+# The first tile repository holds 986 MB, near GitHub Pages' 1 GB; maps added
+# from 2026-12-15 (the editor's word) go to a second repository, named by
+# `tiles_repo:` in the map's register entry (default "triebenfeld-maps").
+# A repository's folder is beside this one, or where the environment variable
+# TRIEBENFELD_MAPS (first) / TRIEBENFELD_MAPS_2 (second) points.
+DEFAULT_TILES_REPO = "triebenfeld-maps"
+_REPO_ENV = {"triebenfeld-maps": "TRIEBENFELD_MAPS", "triebenfeld-maps-2": "TRIEBENFELD_MAPS_2"}
+
+
+def tiles_repo_name(key):
+    """The name of the tile repository that holds map `key`."""
+    with open(MAPS_YML, encoding="utf-8") as f:
+        entry = (yaml.safe_load(f).get("maps") or {}).get(key) or {}
+    return entry.get("tiles_repo") or DEFAULT_TILES_REPO
+
+
+def maps_repo(key):
+    """The local folder of the tile repository that holds map `key`."""
+    name = tiles_repo_name(key)
+    if name == DEFAULT_TILES_REPO:
+        return MAPS_REPO
+    return Path(os.environ.get(_REPO_ENV.get(name, ""), "") or ROOT.parent / name)
+
+
+def tile_base(key):
+    """The published address (no trailing slash) of the repository that holds `key`."""
+    return "https://takaji10.github.io/" + tiles_repo_name(key)
+
 
 def utf8_stdout():
     if not isinstance(sys.stdout, io.TextIOWrapper) or sys.stdout.encoding.lower() != "utf-8":

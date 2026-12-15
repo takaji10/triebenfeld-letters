@@ -47,7 +47,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import MAPS_REPO  # noqa: E402  (the triebenfeld-maps folder)
+from common import maps_repo  # noqa: E402  (the triebenfeld-maps folder)
 VENDOR = ROOT / "pipeline" / "maps" / "vendor" / "openseadragon" / "openseadragon.min.js"
 
 
@@ -80,10 +80,10 @@ def build_data(key):
     # straight from disk (file://), with no server and no internet. A browser
     # will not fetch info.json from disk, so its contents are embedded here,
     # its id turned to the tiles in the local triebenfeld-maps folder.
-    info = MAPS_REPO / key / "info.json"
+    info = maps_repo(key) / key / "info.json"
     if info.exists():
         li = json.loads(info.read_text(encoding="utf-8"))
-        li["id"] = (MAPS_REPO / key).resolve().as_uri()
+        li["id"] = (maps_repo(key) / key).resolve().as_uri()
         li.pop("@id", None)
         mapinfo["local_info"] = li
     else:

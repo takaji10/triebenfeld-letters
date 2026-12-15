@@ -30,9 +30,17 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import label_page  # noqa: E402  (each sheet's page is made with the list)
+from common import tile_base  # noqa: E402  (the repository that holds a map's tiles)
 
 # the editor's list order, with the notes the batch carries
 ORDER = [
+    ("trojwiorstowkiloc", "NEW 2026-12-15. The Library of Congress's copy of "
+     "the sheet Râd XVII List D, in Russian; the whole sheet. Georeferenced "
+     "(MapWarper 115671). Mark each name with the Polish standard form in the "
+     "form field; Claude reads the Russian afterwards (as mapadrogi1890)."),
+    ("karte100k1944", "NEW 2026-12-15. Karte des Deutschen Reiches 1:100 000, "
+     "Großblatt 81; the whole sheet. Georeferenced (MapWarper 115643). German "
+     "lettering: type the form as printed."),
     ("lukom1766", "To mark again on the archive's JPG as drawn (your word, "
      "2026-11-06): the north-up PNG you georeferenced proved a different "
      "image, so the marks of 2026-10-23 could not carry over. No control "
@@ -150,7 +158,7 @@ def main():
             gstat = "your marks georeference it"
         note_html = f"<div class='note'>{note}</div>" if note else ""
         if rms is not None:
-            warp = "https://takaji10.github.io/triebenfeld-maps/warp.html?map=" + key
+            warp = tile_base(key) + "/warp.html?map=" + key
             overlay = (f"<a href='{warp}'>OSM</a> · "
                        f"<a href='{warp}&amp;base=satellite'>satellite</a>")
         else:

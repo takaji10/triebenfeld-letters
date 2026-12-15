@@ -1118,10 +1118,32 @@ groups:
     note: ''
     editor_note: ''
     h: 775f2ba9
+  - id: t992-label-two-new-sheets
+    title: Label the two new map sheets (Trójwiorstówki LoC and Karte 1:100 000, 1944)
+    kind: task
+    text: 'Both sheets are georeferenced from your MapWarper points, tiled in the new second tile repository
+      and have labelling pages (http://localhost:8780/trojwiorstowkiloc/ and http://localhost:8780/karte100k1944/
+      while Claude''s server runs; also from review/maps/index.html). On the Russian sheet (Library of
+      Congress copy of Row XVII, Sheet D) type the Polish standard form for each name; Claude reads the
+      Russian as written afterwards, as on the 1890 road map. On the 1944 German sheet type the form as
+      printed. Save each as labels_<map>_<date>.json and tell Claude the file names. Still to settle afterwards:
+      the Russian sheet''s printed date (lower margin), the slugs and short forms (proposals), the 1944
+      sheet''s current signature (M.top.100-1093 is outdated).'
+    points: []
+    options: []
+    links:
+    - label: Trójwiorstówki (LoC)
+      href: /maps/trojwiorstowkiloc/
+    - label: Karte 1:100 000 (1944)
+      href: /maps/karte100k1944/
+    nc: ''
+    note: ''
+    editor_note: ''
+    h: 264c75c0
 counts:
   question: 0
   decision: 24
-  task: 6
+  task: 7
   claude: 14
   waiting: 8
-total: 52
+total: 53

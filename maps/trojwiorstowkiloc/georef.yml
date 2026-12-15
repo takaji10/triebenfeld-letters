@@ -1,0 +1,67 @@
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
+map: trojwiorstowkiloc
+mapwarper: 115671
+fetched: '2026-12-15'
+mapwarper_title: Topographic maps of the European part of the Russian Empire at scale 1:126,000 - XVII D
+source_uri: ''
+bbox: 17.1921408,51.9105058,18.539305,52.6037263
+mapwarper_image: null
+mapwarper_fit: null
+width: 7844
+height: 6045
+gcps:
+- id: mw1010838
+  x: 2639.96
+  y: 3766.16
+  lon: 17.6896083348
+  lat: 52.1658972305
+  error_mapwarper: 13.5
+  from: mapwarper
+- id: mw1010839
+  x: 3156.3
+  y: 5454.35
+  lon: 17.8155541412
+  lat: 52.0166446326
+  error_mapwarper: 17.1
+  from: mapwarper
+- id: mw1010840
+  x: 7353.8
+  y: 5242.15
+  lon: 18.4428477279
+  lat: 52.1008970836
+  error_mapwarper: 8.7
+  from: mapwarper
+- id: mw1010841
+  x: 7401.97
+  y: 1273.23
+  lon: 18.3481335632
+  lat: 52.4769843055
+  error_mapwarper: 7.5
+  from: mapwarper
+- id: mw1010842
+  x: 4026.21
+  y: 2728.44
+  lon: 17.8731036179
+  lat: 52.2866490636
+  error_mapwarper: 4.6
+  from: mapwarper
+fit:
+  transformation: polynomial
+  order: 1
+  n: 5
+  rms_m: 117.52
+  from: mapwarper
+  inverse_rms_px: 11.2
+  residuals_m:
+    mw1010838: 142.47
+    mw1010839: 178.38
+    mw1010840: 90.73
+    mw1010841: 79.54
+    mw1010842: 48.82

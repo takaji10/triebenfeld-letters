@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-52 open: 24 decision, 6 task, 14 claude, 8 waiting.
+53 open: 24 decision, 7 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -529,3 +529,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       docs/MAPS_UPDATE_PLAN.md has the table and the steps. Nothing has been changed
       yet.
       Options: Apply your rule to all ten (recommended) / Keep the marks in the fit on the five maps where they disagree / Decide map by map after I show the reports / Something else
+
+- [ ] **Label the two new map sheets (Trójwiorstówki LoC and Karte 1:100 000, 1944)** (`t992-label-two-new-sheets`, task). Both sheets are georeferenced from your MapWarper points, tiled in the new second tile
+      repository and have labelling pages (http://localhost:8780/trojwiorstowkiloc/ and
+      http://localhost:8780/karte100k1944/ while Claude's server runs; also from
+      review/maps/index.html). On the Russian sheet (Library of Congress copy of Row
+      XVII, Sheet D) type the Polish standard form for each name; Claude reads the
+      Russian as written afterwards, as on the 1890 road map. On the 1944 German sheet
+      type the form as printed. Save each as labels_<map>_<date>.json and tell Claude
+      the file names. Still to settle afterwards: the Russian sheet's printed date
+      (lower margin), the slugs and short forms (proposals), the 1944 sheet's current
+      signature (M.top.100-1093 is outdated).
+      Concerns: [Trójwiorstówki (LoC)](/maps/trojwiorstowkiloc/), [Karte 1:100 000 (1944)](/maps/karte100k1944/)

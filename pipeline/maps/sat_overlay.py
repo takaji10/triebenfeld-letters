@@ -39,7 +39,7 @@ import numpy as np
 import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import MAPS_REPO, ROOT, die, load_map, read_yaml, utf8_stdout
+from common import maps_repo, ROOT, die, load_map, read_yaml, utf8_stdout
 
 # The edition's site (the page's note links the map's own page there).
 SITE_BASE = "https://takaji10.github.io/triebenfeld-letters"
@@ -111,7 +111,7 @@ def main():
         "__TITLE__", (m.get("cited_as") or key)).replace(
         "__SLUG__", key).replace(
         "__TODAY__", date.today().isoformat())
-    out = MAPS_REPO / key / "sat_overlay.html"
+    out = maps_repo(key) / key / "sat_overlay.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(page)

@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import (MAPS_REPO, TILE_BASE, die, dump_yaml, header_of, load_gazetteer,
+from common import (maps_repo, tile_base, die, dump_yaml, header_of, load_gazetteer,
                     load_map, map_dir, read_yaml, utf8_stdout)
 
 POSITIONS_HEADER = """\
@@ -154,14 +154,14 @@ def main():
                         "http://iiif.io/api/presentation/3/context.json"],
            "type": "Annotation", "motivation": "georeferencing",
            "target": {"type": "SpecificResource",
-                      "source": {"id": TILE_BASE + "/" + key, "type": "ImageService3",
+                      "source": {"id": tile_base(key) + "/" + key, "type": "ImageService3",
                                  "profile": "level0", "width": W, "height": H},
                       "selector": {"type": "SvgSelector",
                                    "value": f'<svg width="{W}" height="{H}"><polygon points="0,0 {W},0 {W},{H} 0,{H}" /></svg>'}},
            "body": {"type": "FeatureCollection",
                     "transformation": {"type": "polynomial", "options": {"order": order}},
                     "features": feats}}
-    out = MAPS_REPO / key
+    out = maps_repo(key) / key
     out.mkdir(parents=True, exist_ok=True)
     with open(out / "georef.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(ann, f, indent=2, ensure_ascii=False)
