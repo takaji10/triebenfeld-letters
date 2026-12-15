@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-51 open: 23 decision, 6 task, 14 claude, 8 waiting.
+52 open: 24 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -516,3 +516,16 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       no longer says 1800.
       Options: Date it December 1798 / Leave the date / Something else
       Concerns: [Letter 101](/documents/oe1bu9454/101/)
+
+## Maps (2026-12-15)
+
+- [ ] **Use your ten new MapWarper georeferences as the maps' fit, on the rule of 13 December?** (`t991-maps-new-georeferences`, decision). You made ten new georeferences (Blaeu 1665, von Pfau 1770, Zagórów 1799, Gilly 1802,
+      Reymann 1834, Zagórów 1841, the 1890 road map, Messtischblatt 1940, Bildplan 1944,
+      AMS 1962). Your rule of 13 December is that your points make the fit and the marks
+      are only measured against it. On five maps (von Pfau, Gilly, Reymann, Zagórów
+      1841, the road map) the marks sit further from your points' fit than from the fit
+      the marks make alone, by 75 m to 1.5 km. On Blaeu 1665 your four points disagree
+      with each other by about 9 km and the three marks lie 11 km from their places.
+      docs/MAPS_UPDATE_PLAN.md has the table and the steps. Nothing has been changed
+      yet.
+      Options: Apply your rule to all ten (recommended) / Keep the marks in the fit on the five maps where they disagree / Decide map by map after I show the reports / Something else
