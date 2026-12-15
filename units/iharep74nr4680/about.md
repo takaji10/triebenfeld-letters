@@ -1,4 +1,4 @@
-In 1807 Michalina Prusimska had her father's estates back, but two of them came back with other people's debts on them. Ten years later, now Countess Miączyńska, she asked the Prussian State Chancellor, Prince Hardenberg, and the King to make good the loss. This file of 1817 and 1818 holds her petitions, the opinions of two officials who disagreed, and the refusal. <!-- context -->
+In 1807 Michalina Prusimska had her father's estates back, but they came back with other people's debts and claims on them; her petitions complain of those on Kolno and Kamionna and on Pawłów. Ten years later, now Countess Miączyńska, she asked the Prussian State Chancellor, Prince Hardenberg, and the King to make good the loss. This file of 1817 and 1818 holds her petitions, the opinions of two officials who disagreed, and the refusal. <!-- context -->
 
 ### Historical background
 

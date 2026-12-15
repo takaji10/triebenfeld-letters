@@ -20,4 +20,4 @@ The land court at Konin was a court of the nobility. The starost or his deputy, 
 
 ### Related holdings
 
-Earlier suits between the two estates before the same court ([[unit:app536017]] and [[unit:app536036]]). A later one, over potash ([[unit:app536045]]). The decree of 1775 that ended the dispute and cites this one ([[unit:app53170koningr145]]). <!-- context -->
+Earlier suits between the two estates before the same court ([[unit:app536017]] and [[unit:app536036]]). A later one, over potash ([[unit:app536045]]). The decree of 1775 that cites this one ([[unit:app53170koningr145]]); the dispute was ended only by the Tribunal's decree of 1782 ([[unit:app53170koningr153]]). <!-- context -->

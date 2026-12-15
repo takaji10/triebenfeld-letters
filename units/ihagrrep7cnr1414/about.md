@@ -1,4 +1,4 @@
-After the uprising of 1794 failed, Antoni Prusimski, the last Polish owner of Trąbczyn, went abroad, and Prussia confiscated his estates. In December 1796 the Prussian resident at Venice reported that he had certified that Prusimski, ill and broken by his wife's death, could not travel home. Berlin passed the news to the ministers who governed Prussia's Polish provinces. <!-- context -->
+After the uprising of 1794 failed, Antoni Prusimski, the last owner of Trąbczyn before the confiscation, went abroad, and Prussia confiscated his estates. In December 1796 the Prussian resident at Venice reported that he had certified that Prusimski, ill and broken by his wife's death, could not travel home. Berlin passed the news to the ministers who governed Prussia's Polish provinces. <!-- context -->
 
 ### Historical background
 
@@ -12,7 +12,7 @@ Antoni Prusimski, Starost of Niszczewice, owned the Trąbczyn and Kamionna estat
 
 **Schrötter's reply, 29 January 1797.** Schrötter passed the news on to Hoym, since it was not established whether Prusimski belonged to New East Prussia or to South Prussia [[3]].
 
-Why Prusimski wanted the certificate comes out in a later document. The statement of his daughter's claim that the Russian envoy handed to the Prussian government in 1818 says that the Prussian authorities had summoned Prusimski in October 1795 and February 1796 to justify his leaving the country. The summonses reached him at Venice only months later; he sent a certificate, legalised by the Prussian legation councillor at Venice, Count "Cathane", and asked for more time to answer, and he died before he obtained it ([[unit:iiihamdaiiinr12366]], document 2). That statement calls it a certificate of his wife's illness and death; the resident speaks of Prusimski's own condition. <!-- context -->
+Why Prusimski wanted the certificate comes out in a later document. The statement of his daughter's claim, drawn up at Warsaw in 1818, that the Russian envoy handed to the Prussian government in January 1819 says that the Prussian authorities had summoned Prusimski in October 1795 and February 1796 to justify his leaving the country. The summonses reached him at Venice only months later; he sent a certificate, legalised by the Prussian legation councillor at Venice, Count "Cathane", and asked for more time to answer, and he died before he obtained it ([[unit:iiihamdaiiinr12366]], document 2). That statement calls it a certificate of his wife's illness and death; the resident speaks of Prusimski's own condition. <!-- context -->
 
 ### Related holdings
 

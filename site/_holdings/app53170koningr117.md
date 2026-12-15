@@ -29,7 +29,7 @@ Tracholz had a claim from a contract for oak timber made in 1744 with Paweł Pru
 
 The commissioners' decree that Chełmski praises in his two protests is the "unilateral act" against which five of the parliament's commissioners protested in 1775, and for which Prusimski's men searched at Konin in 1776 (<a href="{{ '/sources/app53170koningr116/' | relative_url }}">53/17/0/-/Konin Gr.116</a>). <!-- context -->
 
-Antoni Prusimski calls Paweł Prusimski his "patruus", his father's brother; no other holding says how the two were related. <!-- context -->
+Antoni Prusimski calls Paweł Prusimski his "patruus", his father's brother; his citation of 1782 (Konin Gr.118) and the decree of 1784 (Poznań Gr.1181) say the same. <!-- context -->
 
 ### Related holdings
 

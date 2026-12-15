@@ -2,7 +2,7 @@ Marking the boundary between Trąbczyn and Łukomia on the ground in 1782 did no
 
 ### Historical background
 
-In December 1782 a boundary officer raised forty-one mounds ([[unit:app53170koningr153]]) along the line the Crown Tribunal had drawn between Antoni Prusimski's Trąbczyn and Stanisław Ścibor Chełmski's Łukom. Days later Prusimski's steward protested ([[unit:app53170koningr118]]) that Chełmski's people had cut 221 pines on the Trąbczyn side of it. Three months later both sides were suing in the municipal court of Kalisz, the court of the Starost General of Greater Poland, which heard charges of violence. <!-- context -->
+In December 1782 a boundary officer raised forty-one mounds ([[unit:app53170koningr153]]) along the line the Crown Tribunal had drawn between Antoni Prusimski's Trąbczyn and Stanisław Ścibor Chełmski's Łukom. A court messenger counted 221 pines that Chełmski's people had cut on 28 November on the Trąbczyn side of the staked line, and Prusimski's steward protested ([[unit:app53170koningr118]]). Three months later both sides were suing in the municipal court of Kalisz, the court of the Starost General of Greater Poland, which heard charges of violence. <!-- context -->
  A court messenger served each summons and then declared at the court office in Konin where and when he had left it. <!-- context -->
 
 ### Contents

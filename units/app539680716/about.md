@@ -1,4 +1,4 @@
-Albert Breyer (1889-1939), a teacher at the German school in Sompolno and a historian of the German settlements of central Poland, visited Łazińsk and Emilienheim in July 1935 and July 1936. He copied the Russian liquidation tables of 1868 by which the settlers of three German colonies received their land and their rights in the landowner's forest, and wrote down what the settlers told him; with his notes is a list of the hearth tax due from Emilienheim in 1858. <!-- context -->
+Albert Breyer (1889-1939), a teacher at the German school in Sompolno and a historian of the German settlements of central Poland, visited Łazińsk and Emilienheim in July 1935 and July 1936. He copied three Russian liquidation tables, two of them dated 1868, by which the settlers of three German colonies received their land and their rights in the landowner's forest, and wrote down what the settlers told him; with his notes is a list of the hearth tax due from Emilienheim in 1858. <!-- context -->
 
 ### Historical background
 

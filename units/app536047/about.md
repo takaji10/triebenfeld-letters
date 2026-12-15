@@ -1,4 +1,4 @@
-In 1783, the year after the boundary between Trąbczyn and Łukom was marked, men of Antoni Prusimski's household beat an Olęder settler of Stanisław Chełmski's and a servant at Smoleniec. The decree of the land court at Konin on the assault finds only Prusimski's coachman and under-coachman accused, and puts Prusimski to an oath that he cannot produce them. <!-- context -->
+In October 1783 the land court at Konin heard that men of Antoni Prusimski's household had beaten an Olęder settler of Stanisław Chełmski's and a servant at Smoleniec. The decree of the land court at Konin on the assault finds only Prusimski's coachman and under-coachman accused, and puts Prusimski to an oath that he cannot produce them. <!-- context -->
 
 ### Historical background
 

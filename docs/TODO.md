@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-47 open: 19 decision, 6 task, 14 claude, 8 waiting.
+51 open: 23 decision, 6 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -471,3 +471,48 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       read.
       Options: Add a note to the summons' description / Not worth noting / Something else
       Concerns: [The summons of 1860](/documents/app539680783/1/), [The report of 1834](/documents/agad118501169/1/)
+
+## Where the sources disagree (stage 6, 2026-12-15)
+
+- [ ] **Bring the German pages in line with the corrections made to the English?** (`t987-german-pages-after-stage-6`, decision). Stage 6 corrected about 70 statements on the English pages: the era essays for the
+      Hohenlohe, restitution, Prusimski-boundary, Wlodzimierz and twentieth-century eras
+      (and the insurgency essay), 40 holding descriptions, the person pages, the
+      timeline and one summary. You said not to touch the German for now, so the German
+      pages still say what the English said before. The list is in
+      docs/DISCREPANCY_PLAN.md, stage 6.
+      Options: Update the German pages now / Wait until the German is next reviewed / Something else
+      Concerns: [A holding whose description was corrected](/sources/oe1bu9454/)
+
+- [ ] **Correct seven gazetteer entries that disagree with the documents?** (`t988-gazetteer-disagreements`, decision). The gazetteer entries are your own text, so I have not changed them. The Lusnie and
+      Trąbczyńskie Nowe Olędry entries say Chełmski was forced to return the Olęders in
+      1775 and the dispute was resolved in 1776; the documents show the Crown Tribunal
+      confirmed the decree in January 1782 and the Olęders were handed back in March
+      1782. The Szetlew entry says Nicolaus Otto-Trąmpczyński was sued in 1589 over a
+      mill; in the documents he and his brother Joannes are the plaintiffs, against
+      Albertus of Trąbczyn, over a shared pond and a farm. The Szetlew and Podbiel
+      entries say Zakrzewski owned Szetlew; the 1775 decree says he and his mother held
+      Podbiel and only part of Szetlew. The Łomów entry says the abbey received Łomów in
+      1461; the deed has the abbey buying three mansi at Łukom and some forests. The
+      Wrąbczyn entry says a judge confirmed the abbey as owner in 1384; he gave it
+      possession while leaving the other claimant free to sue. The Adamierz entry says
+      the king bequeathed 500 marks in 1440; two documents charge 300 and 200 marks on
+      it. The Augustinów and Kolonia Wrąbczyn entries tie the same lease of 21 March
+      1806 to different colonies; the lease names neither.
+      Options: Correct them as described / Leave them / Something else
+      Concerns: [The Tribunal decree of 1782](/documents/app53170koningr153/1/)
+
+- [ ] **Call the Kalisz and Inowrocław komornik a boundary surveyor everywhere, not a boundary chamberlain?** (`t989-boundary-surveyor`, decision). The descriptions of Konin Gr.117, 118 and 153 call Czarnecki of Kalisz and Górski of
+      Inowrocław boundary chamberlains. The translation of the documents and the
+      glossary entry for komornik call the same officer a surveyor, and a chamberlain
+      reads as a higher office (the podkomorzy). The era essay uses chamberlain too.
+      Changing it means editing every page that names these officers.
+      Options: Say boundary surveyor everywhere / Keep boundary chamberlain / Something else
+
+- [ ] **Date letter 101 of Oe 1 Bü 9454 to December 1798 instead of May 1800?** (`t990-letter-101-date`, decision). The record dates the Prince's further petition about the Krotoszyn exchange, letter 101,
+      to May 1800, from the words "at the end of the lease in 1800" in its text. The
+      petition answers a letter of Voss of 1 December, which refused the exchange, and
+      speaks of 1800 as still to come, so it was probably written soon after 4 December
+      1798. That is my inference; the letter itself has no date. The holding description
+      no longer says 1800.
+      Options: Date it December 1798 / Leave the date / Something else
+      Concerns: [Letter 101](/documents/oe1bu9454/101/)

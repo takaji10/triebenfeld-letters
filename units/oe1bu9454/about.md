@@ -16,7 +16,7 @@ Triebenfeld writes from Wrocław, Berlin, Kalisz, the estates, his own propertie
 
 #### Proposed exchange for Krotoszyn, 1798 to 1800
 
-In 1798 Hohenlohe-Ingelfingen proposed to exchange his South Prussian estates for the crown estates of Krotoszyn and Polajewo. Triebenfeld and the agents Michaelis and Eysenhardt followed it at Berlin through the King's cabinet and the ministry of Voss, the minister for South Prussia [[77, 78, 79, 81, 82, 83, 84]]. The King refused the exchange in December 1798 on the report of Voss, who calculated a yearly loss to the state of 17400 Rthl [[85]]. Hohenlohe-Ingelfingen contested the calculation in letters to the King, to Köckritz and to Voss, and asked for an impartial valuation [[86, 87, 88]]. The King ordered a further inquiry [[91, 94]]. Triebenfeld still saw favourable prospects in 1799, and a further petition was drafted in 1800, but the exchange never came about [[96, 97, 99, 101, 105, 106]].
+In 1798 Hohenlohe-Ingelfingen proposed to exchange his South Prussian estates for the crown estates of Krotoszyn and Polajewo. Triebenfeld and the agents Michaelis and Eysenhardt followed it at Berlin through the King's cabinet and the ministry of Voss, the minister for South Prussia [[77, 78, 79, 81, 82, 83, 84]]. The King refused the exchange in December 1798 on the report of Voss, who calculated a yearly loss to the state of 17400 Rthl [[85]]. Hohenlohe-Ingelfingen contested the calculation in letters to the King, to Köckritz and to Voss, and asked for an impartial valuation [[86, 87, 88]]. The King ordered a further inquiry [[91, 94]]. Triebenfeld still saw favourable prospects in 1799, and a further petition was drafted, but the exchange never came about [[96, 97, 99, 101, 105, 106]].
 
 #### Debts and creditors, 1800 to 1804
 
@@ -68,7 +68,7 @@ The last letters are written from Poznań and Blizanów between November 1815 an
 
 #### Register of creditors
 
-His creditors registered 142 claims against him [[303]].
+Hohenlohe-Ingelfingen's creditors registered 142 claims against him [[303]].
 
 Triebenfeld wrote in haste and often when ill. <!-- context -->
 

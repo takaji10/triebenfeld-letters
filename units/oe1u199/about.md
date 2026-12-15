@@ -2,7 +2,7 @@ In his will of 7 October 1805 Prince Friedrich Ludwig of Hohenlohe-Ingelfingen b
 
 ### Historical background
 
-Hohenlohe-Ingelfingen owned estates and ironworks in Silesia and, by a royal grant of 1796, estates in South Prussia, the province formed from Prussia's share of the partitions of Poland. An entail bound the named properties to a fixed order of succession. They passed undivided to one heir and could not be sold or divided. An entail needed the King's confirmation to bind the Prince's heirs. <!-- context -->
+Hohenlohe-Ingelfingen owned estates and ironworks in Silesia and, by royal grants of 1796 and 1797, estates in South Prussia, the province formed from Prussia's share of the partitions of Poland. An entail bound the named properties to a fixed order of succession. They passed undivided to one heir and could not be sold or divided. An entail needed the King's confirmation to bind the Prince's heirs. <!-- context -->
 
 ### Contents
 

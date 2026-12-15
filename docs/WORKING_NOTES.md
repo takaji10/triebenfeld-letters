@@ -6648,6 +6648,11 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   brief (`reference/discrepancies/BRIEF_s3.md`): court books want kinship, title and recited deeds, and a
   claim count per page, not per document. Readers running side by side share one scratch folder and
   overwrote each other's helper scripts: tell each to put its chunk's number in every file name.
+- **A prose stage corrects the English only when the editor says so** (2026-12-15): "Don't bother
+  updating the German right now." The corrections are listed in `docs/DISCREPANCY_PLAN.md`, stage 6, and
+  t987 asks when. A reader's suggested correction is checked against the document before it is applied
+  (two stage 3 claims, the tower sentence and the "1693" guardianship, were readers' misreadings).
+  `applylib` style edits (whitespace-tolerant, one match or stop) make a batch of about fifty safe.
 - **The comparison itself can go to a sub-agent** (stage 4, 2026-12-14): one Sonnet reader took the
   grouped list of 1,066 claims, was told to open the source before listing anything, and wrote 21
   candidates to `review/discrepancies/s4_candidates.md`; the main session checked only those that

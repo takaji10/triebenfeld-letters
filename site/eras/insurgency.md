@@ -15,8 +15,7 @@ around Konin, with Trąbczyn and Zagórów, part of its new province of
 Prussia under Tadeusz Kościuszko, and Antoni Prusimski,
 [starost]({{ '/glossary/#starost' | relative_url }}) of Niszczewice, owner of Trąbczyn, Kamionna and Kolno,
 joined them. The rising failed, and in 1795 Russia, Prussia and Austria divided what was
-left of Poland. The Prussian crown confiscated the estates of those who had taken part. The Prussian authorities named Prusimski as one of the rising's leaders, and he fled
-([the mortgage certificate]({{ '/documents/oe1bu14525/12/' | relative_url }})). In 1796
+left of Poland. The Prussian crown confiscated the estates of those who had taken part. The Prussian authorities named Prusimski as one of the rising's leaders, ([the grant proposal]({{ '/documents/ihagrrep7cnr3570/1/' | relative_url }})), and he went abroad to Venice ([the dispatch]({{ '/documents/ihagrrep7cnr1414/2/' | relative_url }})). In 1796
 the King of Prussia gave Trąbczyn, Kamionna and Kolno to one of his generals, Prince
 Friedrich Ludwig of Hohenlohe-Ingelfingen.
 
@@ -43,8 +42,7 @@ Prussian chamber at Poznań was to take their oath of allegiance to him.
 In Paris in September 1798, in exile after the defeat, Kościuszko wrote to an émigré
 correspondent who had written to him from Dresden in August, promising to stand with
 every true republican when the time came to regain the country's independence
-([the letter in copy]({{ '/documents/ossol2289/1/' | relative_url }})). It survives in a
-copy made by the Lwów bibliographer Stanisław Przyłęcki.
+([the letter in copy]({{ '/documents/ossol2289/1/' | relative_url }})). It survives in a copy in the collection of the Lwów bibliographer Stanisław Przyłęcki, who made most of its copies.
 
 ## Events of this era
 

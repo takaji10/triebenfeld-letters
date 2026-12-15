@@ -27,15 +27,14 @@ wanted to be paid. Her answer, and her family's for thirty years, was that the c
 and the grant had lasted only as long as the Prussian rule that made them, so the debts of
 the Prince fell with his title when the estates were returned.
 
-She turned first to Prussia itself. In June 1817 she asked the State Chancellor, Prince Hardenberg, to compensate her for the debts on the estates she had back ([her petition]({{ '/documents/iharep74nr4680/7/' | relative_url }})); in January 1818 the King answered that he could not grant it ([the answer]({{ '/documents/iharep74nr4680/13/' | relative_url }})). In January 1819 the Russian envoy in Berlin, speaking
+In 1811 she had asked the King of Saxony, then Duke of Warsaw, to have the debts struck from the register, and was referred to the courts. In June 1817 she turned to Prussia and asked the State Chancellor, Prince Hardenberg, to compensate her for the debts on the estates she had back ([her petition]({{ '/documents/iharep74nr4680/7/' | relative_url }})); in January 1818 the King answered that he could not grant it ([the answer]({{ '/documents/iharep74nr4680/13/' | relative_url }})). In January 1819 the Russian envoy in Berlin, speaking
 for her as a subject of the Kingdom of Poland, which the Tsar ruled, asked that Prussia,
 which had confiscated the estates and given them away, pay the mortgages off; the Prussian
 foreign ministry refused in May
 ([the claim]({{ '/documents/iiihamdaiiinr12366/1/' | relative_url }})). Her courts proved
 kinder. One of the creditors, Karol Weigel, a merchant of Wrocław, had sued her for the
 interest on a mortgage of 30,000 Reichsthaler, and the Tribunal of Kalisz had struck the
-mortgage from the register instead. The Court of Appeal at Poznań set that judgment aside in
-1820, but in 1821 the Tsar ordered that the courts be left to decide, and in July 1826 the
+mortgage from the register instead. The Court of Appeal set that judgment aside in 1820, but in 1821 the Tsar ordered that the courts be left to decide, and in July 1826 the
 Supreme Tribunal at Warsaw struck the mortgage out for good, on grounds that outlived the
 case, namely that the return of the estates was to restore the owner to the fullness of her rights, not
 burden her with debts she had never contracted
@@ -43,9 +42,7 @@ burden her with debts she had never contracted
 
 Prussia protested. Its envoy at St Petersburg asked in 1827 that the judgment be annulled;
 no answer is known
-([the note]({{ '/documents/iiihamdaiiinr12366/4/' | relative_url }})). At Warsaw the Polish
-government told the Prussian consul that its Administrative Council had agreed unanimously
-that Weigel must be paid, and in 1829 allowed its finance commission to argue before the
+([the note]({{ '/documents/iiihamdaiiinr12366/4/' | relative_url }})). At Warsaw Baron Mohrenheim, an official of Grand Duke Constantine's diplomatic chancellery, wrote privately to the Prussian consul that the Council had agreed unanimously that Weigel must be paid, and the Polish government and in 1829 allowed its finance commission to argue before the
 Council of State that the courts had had no right to decide the case
 ([the report]({{ '/documents/agad118501169/1/' | relative_url }})). Weigel's claim had grown
 to 63,100 Thaler with interest; the finance minister, Prince Lubecki, called the sum

@@ -12,7 +12,7 @@ Hohenlohe-Ingelfingen sold both estates to George Conrad Leixner, an official of
 
 #### Pszczew
 
-By a contract of July 1804 the whole lordship of Pszczew was made over to the townspeople of Pszczew and six villages for 180,000 Rthl and a yearly ground rent of 1,000 Rthl; 137,000 Rthl of the price was met by taking over mortgage debts [[18, 19]]. The authorities at first refused to allow it; the King approved it in 1806 [[18, 23]]. A holding at Głażewo in the lordship went back to a privilege of the Bishop of Poznań of 1766 [[3, 28, 29]].
+By a contract of July 1804 the whole lordship of Pszczew was made over to the townspeople of Pszczew and six villages for 180,000 Rthl and a yearly ground rent of 1,000 Rthl; 137,000 Rthl of the price was met by taking over mortgage debts [[18, 19]]. The authorities at first refused to allow it; the King approved it in 1806 [[18, 23]]. A holding at Głażewo in the lordship went back to a privilege of the Bishop of Poznań of 1766 [[28, 29]].
 
 #### Witów
 
@@ -26,7 +26,7 @@ The hereditary leases share a set of terms, namely entry money and an annual ren
 
 #### Szetlewek
 
-Glenck sold the farm of Szetlewek to the miller Samuel Lucke for 12,333 Rthl, of which 8,333 Rthl was to go to the holder of a pledge on the estate, von Radzinski [[24]]. An earlier agreement on the estate, of 20 November 1798, had been cancelled, and there was a dispute with the pledge holder [[25, 26, 27]].
+Glenck sold the farm of Szetlewek to the miller Samuel Lucke for 12,333 Rthl, of which 8,333 Rthl was to go to the holder of a pledge on the estate, von Radzinski [[24]]. A further agreement of 20 November 1798, to parcel the estate out among settlers, was given up in July 1799 after the pledge holder raised difficulties, and there was a dispute with him [[25, 26, 27]].
 
 ### Related holdings
 

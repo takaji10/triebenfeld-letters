@@ -30,8 +30,7 @@ dealings with the Poles
 
 He also copied the tables of 1868 that had made the settlers owners of their land (see
 [the colonists' land and forest rights]({{ '/eras/wlodzimierz/' | relative_url }})). Three
-years later the war began. In 1940 the German occupation renamed the commune of Trąbczyn
-*Drommin*, an administrative district (Amtsbezirk) under a German official at Grabina; the name was confirmed in
+years later the war began. In November 1939 the German occupation renamed the commune of Trąbczyn *Drommin*, and from April 1940 ran it as an administrative district (Amtsbezirk) under a German official at Grabina; the name was confirmed in
 1943 and lasted, like the occupation, to 1945.
 
 ## Events of this era

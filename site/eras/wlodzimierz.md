@@ -14,8 +14,7 @@ Miączyński; how it came to him none of the documents here says (Żychliński, 
 buy it from his brother Mieczysław). What he held was a settlement landscape with a flaw in its title, because the
 [Olęder]({{ '/glossary/#haulaender' | relative_url }}) colonies on the estate, Staro-Łazińska and
 Nowo-Łazińska, held their farms on contracts made between 1805 and 1807 by Prince Hohenlohe-Ingelfingen,
-to whom Prussia had given the estate before Michalina recovered it, and his family had
-never signed them.
+to whom Prussia had given the estate before Michalina recovered it, and his family had never signed them, though in 1828 Michalina agreed terms with seven of the rent-payers ([the summons]({{ '/documents/app539680783/1/' | relative_url }})).
 
 The colonists sued him in 1859 over their rights of pasture and wood in his forest. His
 answer, in October 1860, was a counterclaim against ninety-seven of them before the Civil
@@ -38,8 +37,7 @@ the settlers what remained of their old rights, namely to graze their cattle in 
 "Studzianka" and gather fallen wood there twice a week, and no other
 ([the copy]({{ '/documents/apl399806603/2/' | relative_url }})).
 
-Even those rights were then measured out. In 1884 the governorate's board fixed the fuel
-each farmstead might take from the forest at 104 cloth-loads a year,
+Even those rights were then measured out. In 1884 the fuel each farmstead might take from the forest, fixed by the governorate's board in 1882, was entered at 104 cloth-loads a year,
 about ten two-horse cartloads,
 ([the inscription]({{ '/documents/apl399806603/3/' | relative_url }})). And in 1892 the
 colonists gave the rights up altogether, for land. By an agreement confirmed

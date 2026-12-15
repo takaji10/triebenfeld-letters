@@ -41,9 +41,7 @@ and twelve settlers) changed hands by force of decree in 1771. Stanisław Chełm
 had won before the Crown Tribunal, the kingdom's highest court, is put in possession of it by a court officer, and the settlers are
 ordered to obey him ([the delivery]({{ '/documents/app53150kaliszgr414/1/' | relative_url }}); [the copies entered at Konin]({{ '/documents/app53170koningr142/1/' | relative_url }})).
 Six weeks later his own messenger reports the dam of a pond on the disputed ground dug through and the fish let out,
-loopholes cut in the tavern's walls and its windows shot to pieces, all the work, he says,
-of more than thirty Trąbczyn subjects in Prusimski's presence
-([the reports]({{ '/documents/app53170koningr115/5/' | relative_url }})).
+which he lays to more than thirty Trąbczyn subjects in Prusimski's presence, and loopholes cut in the tavern's walls and its windows shot to pieces, which he lays to armed followers acting on Prusimski's order ([the reports]({{ '/documents/app53170koningr115/6/' | relative_url }})).
 
 Stanisław Chełmski's claims on Trąbczyn were not only about land. In September 1768 a merchant of Witkowo, Jan Tracholz,
 made over to him, before the municipal court of Pyzdry, what he claimed from the late Paweł Prusimski, Antoni's uncle and
@@ -77,13 +75,11 @@ Polish army's War Department for soldiers to protect the work
 ([the protests]({{ '/documents/app53170koningr118/17/' | relative_url }})). The Tribunal
 quashed both chamberlains' acts, and the boundary chamberlain of Gniezno then did the
 work, with forty-one mounds thrown up along the line, thirty-one stakes driven into the marsh,
-the older mounds of both sides levelled, and Martin Hunt delivered
+Chełmski's older mounds and the wall mounds Prusimski's commissioners had raised levelled, and Martin Hunt delivered
 ([the decree]({{ '/documents/app53170koningr153/2/' | relative_url }})). Two centuries of
 dispute were decided.
 
-The decree of 1782 settled the boundary in law, but the quarrels between the two estates did not end with it. On the day the boundary chamberlain of Gniezno opened his court, Chełmski's people felled
-221 pines on Trąbczyn's side of the new line
-([the protest]({{ '/documents/app53170koningr119/1/' | relative_url }})); suits and
+The decree of 1782 settled the boundary in law, but the quarrels between the two estates did not end with it. On 28 November, two days before the boundary chamberlain of Gniezno began raising the mounds, Chełmski's people felled 221 pines on Trąbczyn's side of the new line, as a court messenger counted ([the inspection]({{ '/documents/app53170koningr118/27/' | relative_url }})); suits and
 counter-suits followed through 1783. In June 1788 Prusimski's forest keeper stops a peasant of Łomowo, one of
 Chełmski's villages, carting a felled building tree out of the pine wood, and cart, oxen,
 cow and mare are shown at the court office at Konin as proof of the theft and given back
@@ -98,8 +94,8 @@ Prusimski died without children, and their whole substance, paternal and materna
 to be divided as they had shared it between them in 1740. The heirs of their three sisters
 sued for their shares; the abbey of Ląd was summoned over the family's jewels and silver
 deposited in its treasury; and a claim of the Radoliński family to 43,000 złoty on
-Trąbczyn, which the other side said rested on a forged letter, the court left undecided. On
-29 March 1784 the castellany court of Poznań sat at Trąbczyn and gave its decree. Their
+Trąbczyn, against which Prusimski laid a receipt that the Radolińskis said Andrzej Radoliński had not written, the court left undecided. On
+29 March 1784 the officers of the Poznań municipal court sat at Trąbczyn and gave its decree. Their
 mother's fortune was shared equally among all six children, and their father's estates went to the brothers' nephew,
 Antoni in Kolno Prusimski, [starost]({{ '/glossary/#starost' | relative_url }}) of Niszczewice
 ([the decree]({{ '/documents/app5320pozgr1181/1/' | relative_url }})).

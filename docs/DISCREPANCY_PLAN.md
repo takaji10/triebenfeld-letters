@@ -138,3 +138,17 @@ and Kucharski that name the story's people and estates, the Ossolineum letter an
 Lad copy-book: 98 claims (`claims/s5-*.jsonl`), about 140,000 sub-agent tokens. One addition to an open
 question (t979, a fourth price for Triebenfeld's estates). The medieval documents are left out at the
 editor's word; Frost, Maczak and Paciorkowski as general works.
+
+## Stage 6 (2026-12-15): the site's own prose
+
+About 70,000 words (era essays, 66 holding descriptions, person pages, gazetteer entries, timeline;
+the medieval ones left out) in ten chunks (`pipeline/review/prose_export.py`), each checked by one
+Sonnet reader against the documents (`review/discrepancies/s6_NN.md`, about 2.8 million sub-agent
+tokens): about 85 candidates. Claude opened the documents behind the chief ones and corrected the
+English directly: the six era essays, 40 holding descriptions, the person pages (`genealogy.yml`,
+`people_bios.yml`), the timeline and one summary, about 100 edits. **Not changed:** the German (the
+editor, 2026-12-15: "Don't bother updating the German right now", t987), the gazetteer entries (the
+editor's own text, t988), the rendering of komornik (t989), the date of letter 101 (t990), and a few
+low-confidence points. Among the errors: the Radolinski claim told the wrong way round, a court
+placed at Poznan, four wrong links, Szetlewek told as sold when the sale fell through, the exchange
+told out of order, the commission of 1775 said to have ended the dispute (the Tribunal did, in 1782).

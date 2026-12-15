@@ -1,8 +1,8 @@
-In August 1796 Friedrich Wilhelm II, King of Prussia, gave estates confiscated after the Polish uprising of 1794 to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, a Prussian general, and to six other officers. The papers of the Prussian administration for South Prussia – Prussia's share of partitioned Poland – show how the King's gift of Trąbczyn and its neighbours was made. <!-- context -->
+In August 1796 Friedrich Wilhelm II, King of Prussia, gave estates that had been confiscated after the Polish uprising of 1794, or had fallen vacant on their holders' deaths, to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, a Prussian general, and to six other officers. The papers of the Prussian administration for South Prussia – Prussia's share of partitioned Poland – show how the King's gift of Trąbczyn and its neighbours was made. <!-- context -->
 
 ### Historical background
 
-South Prussia was the province formed from Prussia's share of the first and second partitions of Poland. After the uprising of 1794 the crown confiscated the estates of landowners who had taken part in it. In 1796 a number of these estates, with others that had fallen vacant, were granted to officers. The grants were proposed by Count Hoym, the minister responsible for Silesia and South Prussia. <!-- context -->
+South Prussia was the province formed from Prussia's share of the second and third partitions of Poland. After the uprising of 1794 the crown confiscated the estates of landowners who had taken part in it. In 1796 a number of these estates, with others that had fallen vacant, were granted to officers. The grants were proposed by Count Hoym, the minister responsible for Silesia and South Prussia. <!-- context -->
 
 ### Contents
 

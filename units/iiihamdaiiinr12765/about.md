@@ -26,7 +26,7 @@ The widow of Colonel von Brehmer petitioned as heir of her brother, Major von Se
 
 #### Claim of the heirs, 1820
 
-After the death of Hohenlohe-Ingelfingen his heirs had their claim recommended to the Russian government by Duke Eugen of Württemberg, a Russian general and the Emperor's cousin, who pointed to two Prussian generals who had been compensated [[22]]. The Russian envoy at Berlin, Alopeus, replied on 31 January 1820 that the claim had been refused in 1816 and that the Emperor could not act on the recommendation [[22]]. The ministry took no further step and referred the matter to the Minister of the Interior, von Schuckmann [[23]].
+After the death of Hohenlohe-Ingelfingen his heirs had their claim recommended to the Russian government by Duke Eugen of Württemberg, a Russian general and the Emperor's cousin; they pointed to two Prussian generals, von Zastrow and von Sanitz, who had been compensated [[22]]. The Russian envoy at Berlin, Alopeus, replied on 31 January 1820 that the claim had been refused in 1816 and that the Emperor could not act on the recommendation [[22]]. The ministry took no further step and referred the matter to the Minister of the Interior, von Schuckmann [[23]].
 
 #### Count Bethusy, 1819 to 1820
 

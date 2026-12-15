@@ -86,8 +86,7 @@ in Kuyavia, the region around Włocławek. Hoym put their yearly income at 4,000
 A second grant, of 19 June 1797, added sixteen villages that the state had taken from the
 church, among them Zagórów, Pszczew (in German, Betsche), Kopojno and Drzewce, because
 Prusimski's estates had turned out to be heavily in debt
-([the grant]({{ '/documents/oe1bu14525/5/' | relative_url }})). For both, the Prince was to
-pay the crown a fixed sum each year and to keep the clergy who had held the church villages.
+([the grant]({{ '/documents/oe1bu14525/5/' | relative_url }})). For the church villages the Prince was to pay the crown a fixed sum each year and to keep the clergy who had held them.
 
 Putting him in possession was slow. In October 1797 the King ordered the war and domains
 chambers at Poznań and Petrikau, which administered the crown's property in the province,
@@ -111,13 +110,7 @@ Colonel von Köckritz, the King's adjutant-general, who became the Prince's most
 friend at court. The report on the exchange had to come from the minister for South
 Prussia, von Voss, and it was slow in coming.
 
-For a few weeks the exchange looked settled. Köckritz sent word that the business
-[could be counted as good as concluded]({{ '/documents/oe1bu9454/96/' | relative_url }}). It
-was not. Voss reported that the state would lose 17,400 Reichsthaler a year, on a valuation
-by a war councillor named Nöldichen who had, Triebenfeld protested,
-[never inspected the properties]({{ '/documents/oe1bu9454/87/' | relative_url }}). In
-December 1798 [the King refused]({{ '/documents/oe1bu9454/85/' | relative_url }}), and the
-Prince was still [petitioning against the refusal two years later]({{ '/documents/oe1bu9454/101/' | relative_url }}).
+Voss reported that the state would lose 17,400 Reichsthaler a year, on a valuation by a war councillor named Nöldichen. On 4 December 1798 [the King refused]({{ '/documents/oe1bu9454/85/' | relative_url }}), and the Prince protested that Nöldichen had [never inspected the properties]({{ '/documents/oe1bu9454/87/' | relative_url }}). On 1 January 1799 Köckritz sent word that the business [could be counted as good as concluded]({{ '/documents/oe1bu9454/96/' | relative_url }}). It was not, and the Prince went on [petitioning against the refusal]({{ '/documents/oe1bu9454/101/' | relative_url }}).
 
 > The honest Cabinet Councillor Beyme let me read the papers in the Cabinet myself.
 > <cite>[Letter 96]({{ '/documents/oe1bu9454/96/' | relative_url }})</cite>
@@ -166,10 +159,7 @@ The Prince's answer to his debts was to sell what would sell and to let the rest
 hereditary lease. Under such a lease the settler paid a sum to enter, then a fixed
 rent every year, and held the land as heritable property.
 
-The outlying estates went first. Glenck sold the farm of Szetlewek to the miller Samuel
-Lucke for 12,333 Rthl, of which 8,333 went to Ignatz von Radzinski, who had lent money on the farm
-and held it as security until he was repaid
-([the sale]({{ '/documents/oe1bu14526/24/' | relative_url }})). Kamionna and Kolno were sold
+The outlying estates went first. In October 1798 Glenck agreed to sell the farm of Szetlewek to the miller Samuel Lucke for 12,333 Rthl, of which 8,333 were to go to Ignatz von Radzinski, who had lent money on the farm and held it as security, subject to the Prince's ratification ([the contract]({{ '/documents/oe1bu14526/24/' | relative_url }})). Lucke and two partners gave up their plan of parcelling the farm out in July 1799, and it was still the Prince's in 1806 ([their renunciation]({{ '/documents/oe1bu14526/25/' | relative_url }})). Kamionna and Kolno were sold
 in 1804 to George Conrad Leixner, an official of the bank at Frankfurt an der Oder, for
 142,000 Rthl ([the sale]({{ '/documents/oe1bu14526/5/' | relative_url }});
 [Triebenfeld's letter]({{ '/documents/oe1bu9454/136/' | relative_url }})). In July 1804 the whole
@@ -181,10 +171,7 @@ Poznań refused to allow it in May 1805
 in 1806.
 
 Trąbczyn and Zagórów were divided among settlers, and Triebenfeld recruited widely.
-Moravian Brethren from Bohemia, whom he called Hussites,
-[came to look at the land]({{ '/documents/oe1bu9454/120/' | relative_url }}) at 300
-Reichsthaler a *Hufe*, then
-[went home to fetch their co-religionists]({{ '/documents/oe1bu9454/126/' | relative_url }}).
+Protestants from Hussinetz and its neighbourhood, whom he called Hussites, [wished to buy]({{ '/documents/oe1bu9454/120/' | relative_url }}) at 300 Reichsthaler a *Hufe* and, having seen the land, [hurried home to gather their co-religionists]({{ '/documents/oe1bu9454/126/' | relative_url }}).
 Mennonites from West Prussia
 [offered to buy Zagórów and Trąbczyn entire]({{ '/documents/oe1bu9454/146/' | relative_url }})
 and divide them among themselves. Alongside them were the *Hauländer*, settlers on a tenure
@@ -225,8 +212,7 @@ make him pay.
 
 Not every lease paid. The estate of Oleśnica had been let to three townsmen, Giese, Bagans
 and Gietzinger, for 20,000 Reichsthaler entry money. In September 1805 Triebenfeld
-petitioned the King, reporting that the lessees had paid 10,000, raised from their own sub-lessees, and
-since then neither rent nor taxes, and had sold off parts of the estate. The government at
+petitioned the King, reporting that the lessees had paid 10,000, raised from their own sub-lessees, and the first year's rent, but in the second year neither rent nor taxes, and had sold off parts of the estate. The government at
 Kalisz had twice refused to have the court take over the estate's management, and he asked
 the King to order it ([the petition]({{ '/documents/ihagrrep7cnr3705/1/' | relative_url }}));
 no reply is known.
@@ -320,10 +306,7 @@ the next era, [The Miączyńska restitution]({{ '/eras/restitution/' | relative_
 
 Even so, on 28 January 1808, three months after the estates were taken, the Prince's estate
 court was still issuing settlers their papers;
-[at Alexandrien]({{ '/documents/oe1bu14526/6/' | relative_url }}) under the seal of the
-"Hohenlohesches Patrimonial Gericht amt Zagorow", and
-[at Pyzdry]({{ '/documents/oe1bu14526/7/' | relative_url }}) in Polish, as *Sąd Patrimonialny
-Maiętnosći Zagurowskiey*, Hawich confirmed a man named Gottlieb Sarre in a *Hufe* and a half
+[at Alexandrien]({{ '/documents/oe1bu14526/6/' | relative_url }}), under the seal of the "Hohenlohesches Patrimonial Gericht amt Zagorow", it confirmed Blazy Kukulski in a *Hufe* at Osiny, and [at Pyzdry]({{ '/documents/oe1bu14526/7/' | relative_url }}), in Polish, as *Sąd Patrimonialny Maiętnosći Zagurowskiey*, Hawich confirmed a man named Gottlieb Sarre in a *Hufe* and a half
 of cleared forest.
 
 ## VI. Lawsuits and arrears, 1808 to 1812
@@ -364,8 +347,7 @@ money, while taxes and interest on the estates' debts still fell due. He wrote f
 house at Świątniki, where he was recovering from a serious illness.
 
 The colonists on the Zagórów estates, who held their farms in hereditary lease, could not
-pay their yearly rent (the "interest" of their contracts). Grain prices had fallen, and
-the estate officials advised letting them off part of the arrears. In 1811 Triebenfeld proposed
+pay their yearly rent (the "interest" of their contracts). Grain prices would not rise, and Triebenfeld thought that part of the arrears might be remitted. In 1811 Triebenfeld proposed
 that a third of the year's rent be
 [remitted as an act of princely grace]({{ '/documents/oe1bu9454/215/' | relative_url }}),
 because otherwise, he wrote, "the people out of obstinacy give nothing at all". In the same
@@ -374,11 +356,9 @@ opposite, to have most of the colonists
 [removed by court judgments]({{ '/documents/oe1bu9454/216/' | relative_url }})
 and the land turned back into demesne farms.
 
-The settlers in arrears had signed away any claim to relief in their contracts. Six of them
-had taken the farm of Althütte, namely Martin Giering from Racotten, Wilhelm Daniel Schulz from
+The settlers' contracts barred any claim to relief. Six of them took the farm of Althütte, namely Martin Giering from Racotten, Wilhelm Daniel Schulz from
 Krolikower Holländ, Gottfried and Michael Dumel from Razoten, Gottfried Damt, and Christoph
-Schoenfisch from Trąbczyner Holländ, none of whom could write their names
-([their contract]({{ '/documents/oe1bu14526/17/' | relative_url }})).
+Schoenfisch from Trąbczyner Holländ, none of whom could write their names ([their contract of May 1804]({{ '/documents/oe1bu14526/17/' | relative_url }})); it was cancelled that December and replaced by [a new one]({{ '/documents/oe1bu14526/16/' | relative_url }}) in which they renounced every remission in cases of misfortune.
 
 ## VII. The claim, 1814 to 1816
 
@@ -441,9 +421,7 @@ of which neither capital nor interest had been paid
 the ministry thought that any compensation from Russia should go to the creditors registered
 on the estates.
 
-By 1815 the Prince's letters to Triebenfeld had turned cold, and he
-[answered three of them point by point]({{ '/documents/oe1bu9454/273/' | relative_url }}),
-defending his conduct and asking for money for his children in Silesia.
+By 1815 the Prince's letters to Triebenfeld had turned cold, and Triebenfeld wrote that in three of them [a very cold tone prevailed]({{ '/documents/oe1bu9454/273/' | relative_url }}), and he answered the latest point by point, defending his conduct and saying that he had nothing to live on.
 
 > Your word was sacred to me, and upon that ground I raised the edifice.
 > <cite>[Letter 273]({{ '/documents/oe1bu9454/273/' | relative_url }})</cite>
@@ -454,7 +432,7 @@ third time, unanswered; she did not know where her father was and could reach hi
 through the Prince:
 
 > My misery has now overstepped all bounds, the more so since I must now also give up the
-> hope of making my situation known to my father.
+> hope of making my situation known to my father by a spoken account of it.
 > ([Letter 7]({{ '/documents/oe1bu9454/7/' | relative_url }}))
 
 In December 1815, back at Blizanów and recovering from an illness, Triebenfeld wrote that a
@@ -474,8 +452,7 @@ not known.
 ## VIII. After Hohenlohe-Ingelfingen's death, 1818 to 1860
 
 Hohenlohe-Ingelfingen died in 1818 at Sławięcice in Upper Silesia. His heirs renewed the
-claim, and Duke Eugen of Württemberg, a Russian general and the Emperor's cousin, recommended
-it to the Russian government, pointing to two Prussian generals who had been compensated. On
+claim, and Duke Eugen of Württemberg, a Russian general and the Emperor's cousin, recommended it to the Russian government; the heirs pointed to two Prussian generals, von Zastrow and von Sanitz, who had been compensated. On
 31 January 1820 the Russian envoy at Berlin, Alopeus, answered that the claim had been refused
 in 1816 and that the Emperor could not act on the recommendation
 ([his note]({{ '/documents/iiihamdaiiinr12765/22/' | relative_url }})). Prussia took no further
@@ -517,7 +494,7 @@ King's adjutant-general, arranged the Invalids' Fund loan. Beyme was cabinet cou
 In the years of the claim come Hardenberg, Humboldt, Stägemann, Zerboni di Sposetti at
 Poznań and Schöler at St Petersburg.
 
-Among the buyers and creditors, Leixner bought Kamionna and Kolno. Cosmar is the lawyer whose
+Among the buyers and creditors, Leixner bought Kamionna and Kolno. Cosmar is the medical councillor whose
 settlement of 1811 with the creditors Triebenfeld thought fraudulent, and whose removal
 he pursued through the Vienna years. Weigel and Stössel are creditors large enough to be
 negotiated with. Oppenheimer, van der Lahr and Schlabrendorff are creditors who went to law.
