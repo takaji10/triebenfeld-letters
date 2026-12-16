@@ -86,9 +86,14 @@ maps:
   note: null
   label: trojwiorstowki1880-122
 - map: trojwiorstowkiloc
-  form: Świątniki
+  form: Свіонтники
   note: null
   label: trojwiorstowkiloc-108
+- map: trojwiorstowkiloc
+  form: Къ Свіонтн.
+  note: null
+  label: trojwiorstowkiloc-133
+  feature: unknown
 footnotes:
 - n: 1
   text: Zakrzewski, vol. 1, No. 393

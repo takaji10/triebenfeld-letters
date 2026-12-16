@@ -80,13 +80,18 @@ maps:
   note: null
   label: trojwiorstowki1880-094
 - map: trojwiorstowkiloc
-  form: Wrąbczyn
+  form: Вромочинъ
   note: null
   label: trojwiorstowkiloc-018
 - map: trojwiorstowki1880
   form: M.H.
   note: null
   label: trojwiorstowki1880-156
+  feature: folwark
+- map: trojwiorstowkiloc
+  form: Ф.
+  note: null
+  label: trojwiorstowkiloc-125
   feature: folwark
 footnotes:
 - n: 98

@@ -64,13 +64,18 @@ maps:
   note: null
   label: trojwiorstowki1880-084
 - map: trojwiorstowkiloc
-  form: Bukowe
+  form: Буковъ
   note: null
   label: trojwiorstowkiloc-048
 - map: trojwiorstowki1880
   form: M.H.
   note: null
   label: trojwiorstowki1880-146
+  feature: folwark
+- map: trojwiorstowkiloc
+  form: Ф.
+  note: null
+  label: trojwiorstowkiloc-113
   feature: folwark
 footnotes:
 - n: 6

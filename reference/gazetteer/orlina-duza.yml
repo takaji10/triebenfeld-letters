@@ -36,6 +36,15 @@ maps:
   form: Orliny Duże
   note: null
   label: trojwiorstowki1880-176
+- map: trojwiorstowkiloc
+  form: Орлины Дуже
+  note: null
+  label: trojwiorstowkiloc-145
+- map: trojwiorstowkiloc
+  form: Кл.
+  note: null
+  label: trojwiorstowkiloc-147
+  feature: cemetery
 footnotes:
 - n: 1
   text: Chodyła 65, 84; APP, SAB 732

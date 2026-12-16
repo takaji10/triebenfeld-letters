@@ -69,13 +69,18 @@ maps:
   note: null
   label: trojwiorstowki1880-080
 - map: trojwiorstowkiloc
-  form: Imielno
+  form: Имельно
   note: null
   label: trojwiorstowkiloc-040
 - map: trojwiorstowki1880
   form: M.H.
   note: null
   label: trojwiorstowki1880-152
+  feature: folwark
+- map: trojwiorstowkiloc
+  form: Ф.
+  note: null
+  label: trojwiorstowkiloc-119
   feature: folwark
 footnotes:
 - n: 27

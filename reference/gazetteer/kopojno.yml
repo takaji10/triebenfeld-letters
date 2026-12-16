@@ -84,13 +84,18 @@ maps:
   note: null
   label: trojwiorstowki1880-118
 - map: trojwiorstowkiloc
-  form: Kopojno
+  form: Коноино
   note: null
   label: trojwiorstowkiloc-004
 - map: trojwiorstowki1880
   form: H.H.
   note: null
   label: trojwiorstowki1880-172
+  feature: manor
+- map: trojwiorstowkiloc
+  form: Госп. д.
+  note: null
+  label: trojwiorstowkiloc-129
   feature: manor
 footnotes:
 - n: 32

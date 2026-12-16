@@ -73,13 +73,18 @@ maps:
   label: vonpfau1770-005
   note_de: 'unsicher: „Koczogowa“ könnte der Name der Mühle von Łukom sein'
 - map: trojwiorstowkiloc
-  form: Łukom
+  form: Люкомъ
   note: null
   label: trojwiorstowkiloc-046
 - map: trojwiorstowki1880
   form: H.H.
   note: null
   label: trojwiorstowki1880-162
+  feature: manor
+- map: trojwiorstowkiloc
+  form: Госп. д.
+  note: null
+  label: trojwiorstowkiloc-151
   feature: manor
 footnotes:
 - n: 42

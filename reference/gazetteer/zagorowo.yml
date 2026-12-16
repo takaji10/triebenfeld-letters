@@ -95,7 +95,7 @@ maps:
   note: null
   label: trojwiorstowki1880-092
 - map: trojwiorstowkiloc
-  form: Zagórów
+  form: ЗАГОРОВЪ
   note: null
   label: trojwiorstowkiloc-016
 - map: trojwiorstowki1880
@@ -113,6 +113,21 @@ maps:
   note: null
   label: trojwiorstowki1880-174
   feature: brickworks
+- map: trojwiorstowkiloc
+  form: Евр. кл.
+  note: null
+  label: trojwiorstowkiloc-115
+  feature: cemetery
+- map: trojwiorstowkiloc
+  form: Кирп.
+  note: null
+  label: trojwiorstowkiloc-117
+  feature: brickworks
+- map: trojwiorstowkiloc
+  form: Кл.
+  note: null
+  label: trojwiorstowkiloc-155
+  feature: cemetery
 footnotes:
 - n: 115
   text: Zakrzewski, vol. 1, No. 222

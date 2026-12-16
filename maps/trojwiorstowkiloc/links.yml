@@ -1,0 +1,4 @@
+# Which place a label of this map is, where the editor ruled after marking it (read by
+# pipeline/maps/import_labels.py; wins over the saved file).
+# The editor, 2026-12-16: the Гаіовы is the forester's house southwest of Stanisławów.
+trojwiorstowkiloc-100: stanislawow-foresters-house

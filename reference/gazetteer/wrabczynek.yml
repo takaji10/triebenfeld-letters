@@ -76,7 +76,7 @@ maps:
   note: null
   label: trojwiorstowki1880-100
 - map: trojwiorstowkiloc
-  form: Wrąbczynek
+  form: Вромочинекъ
   note: null
   label: trojwiorstowkiloc-028
 - map: trojwiorstowki1880
@@ -89,6 +89,16 @@ maps:
   note: null
   label: trojwiorstowki1880-164
   feature: distillery
+- map: trojwiorstowkiloc
+  form: Спир.
+  note: null
+  label: trojwiorstowkiloc-121
+  feature: distillery
+- map: trojwiorstowkiloc
+  form: Госп.
+  note: null
+  label: trojwiorstowkiloc-123
+  feature: manor
 footnotes:
 - n: 109
   text: Zakrzewski, vol. 1, No. 20

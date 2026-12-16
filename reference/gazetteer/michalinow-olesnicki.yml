@@ -68,13 +68,18 @@ maps:
   note: null
   label: trojwiorstowki1880-009
 - map: trojwiorstowkiloc
-  form: Kolonia Emilienheim
+  form: Эмильенгеимъ
   note: null
   label: trojwiorstowkiloc-070
 - map: trojwiorstowki1880
   form: Fr.
   note: null
   label: trojwiorstowki1880-148
+  feature: cemetery
+- map: trojwiorstowkiloc
+  form: Кл.
+  note: null
+  label: trojwiorstowkiloc-153
   feature: cemetery
 footnotes:
 - n: 1

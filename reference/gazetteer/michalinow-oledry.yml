@@ -75,9 +75,14 @@ maps:
   note: null
   label: trojwiorstowki1880-043
 - map: trojwiorstowkiloc
-  form: Michalinów Trąbczyński
+  form: Михалиново
   note: null
   label: trojwiorstowkiloc-076
+- map: trojwiorstowkiloc
+  form: Кл.
+  note: null
+  label: trojwiorstowkiloc-141
+  feature: cemetery
 footnotes:
 - n: 48
   text: '*Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, Page 45/Image 264'

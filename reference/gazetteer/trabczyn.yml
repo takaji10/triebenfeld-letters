@@ -91,7 +91,7 @@ maps:
   note: null
   label: trojwiorstowki1880-003
 - map: trojwiorstowkiloc
-  form: Trąbczyn
+  form: Тромбчинъ
   note: null
   label: trojwiorstowkiloc-090
 - map: trojwiorstowki1880
@@ -104,6 +104,21 @@ maps:
   note: null
   label: trojwiorstowki1880-138
   feature: brickworks
+- map: trojwiorstowkiloc
+  form: Госп. д.
+  note: null
+  label: trojwiorstowkiloc-135
+  feature: manor
+- map: trojwiorstowkiloc
+  form: Кирп.
+  note: null
+  label: trojwiorstowkiloc-137
+  feature: brickworks
+- map: trojwiorstowkiloc
+  form: Кл.
+  note: null
+  label: trojwiorstowkiloc-139
+  feature: cemetery
 footnotes:
 - n: 81
   text: Zakrzewski, vol. 1, No. 222

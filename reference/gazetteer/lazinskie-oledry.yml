@@ -66,13 +66,18 @@ maps:
   note: null
   label: trojwiorstowki1880-040
 - map: trojwiorstowkiloc
-  form: Łazińskie Olędry
+  form: Хол. Лазинске
   note: null
   label: trojwiorstowkiloc-062
 - map: trojwiorstowki1880
   form: '-'
   note: null
   label: trojwiorstowki1880-144
+  feature: cemetery
+- map: trojwiorstowkiloc
+  form: '-'
+  note: null
+  label: trojwiorstowkiloc-157
   feature: cemetery
 footnotes: []
 review:

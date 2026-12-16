@@ -8,7 +8,7 @@ adamierz:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Adamierz
+    form: Ф. [Фольварокъ] Адамир[?]съ
     feature: null
     feature_en: null
     feature_de: null
@@ -144,7 +144,7 @@ anielewo:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kolonia Ingelfingen
+    form: Ингельфенгенъ
     feature: null
     feature_en: null
     feature_de: null
@@ -280,7 +280,7 @@ augustinow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Augustynów
+    form: Августыновъ
     feature: null
     feature_en: null
     feature_de: null
@@ -453,7 +453,7 @@ bialobrzeg:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Białobrzeg
+    form: Бялооржег[?]ъ
     feature: null
     feature_en: null
     feature_de: null
@@ -589,7 +589,7 @@ bialobrzeg-mlyn:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Białobrzeg Młyn
+    form: Ус. [усадьба] Бяло[?]рж[?]чи
     feature: null
     feature_en: null
     feature_de: null
@@ -904,7 +904,7 @@ bukowe:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Bukowe
+    form: Буковъ
     feature: null
     feature_en: null
     feature_de: null
@@ -1026,6 +1026,20 @@ bukowe:
     label: ams1962-037
     crop: /assets/maps/crops/ams1962/ams1962-037.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Ф.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-113
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -1071,7 +1085,7 @@ chrusciki:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kolonia Adelhof
+    form: Адельховъ
     feature: null
     feature_en: null
     feature_de: null
@@ -1193,7 +1207,7 @@ czarna-struga:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Czarna Struga
+    form: Р. Чарна Струга
     feature: null
     feature_en: null
     feature_de: null
@@ -1313,7 +1327,7 @@ czarnybrod:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Czarnybród
+    form: Чарны Бродъ
     feature: null
     feature_en: null
     feature_de: null
@@ -1483,7 +1497,7 @@ czerwonka:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Czerwonka
+    form: Червонка
     feature: null
     feature_en: null
     feature_de: null
@@ -1534,7 +1548,7 @@ dluga-gorka:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Długa Górka
+    form: Длугогорка
     feature: null
     feature_en: null
     feature_de: null
@@ -1653,7 +1667,7 @@ drzewce:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Drzewce
+    form: Држевце
     feature: null
     feature_en: null
     feature_de: null
@@ -1891,7 +1905,7 @@ dziadolina:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Dziadolina
+    form: Ус. [?]домина
     feature: null
     feature_en: null
     feature_de: null
@@ -2067,7 +2081,7 @@ grabina:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Grabina
+    form: Трабина
     feature: null
     feature_en: null
     feature_de: null
@@ -2427,7 +2441,7 @@ huta-lukomska:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Huta Łukomska
+    form: Ф. [Фольварокъ] Гута
     feature: null
     feature_en: null
     feature_de: null
@@ -2596,7 +2610,7 @@ huta-trabczynska:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Huta Trąbczyńska
+    form: Хута
     feature: null
     feature_en: null
     feature_de: null
@@ -2763,7 +2777,7 @@ imielanka:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Imielanka
+    form: Ус. [усадьба] Имельно
     feature: null
     feature_en: null
     feature_de: null
@@ -2882,7 +2896,7 @@ imielno:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Imielno
+    form: Имельно
     feature: null
     feature_en: null
     feature_de: null
@@ -3004,6 +3018,20 @@ imielno:
     label: ams1962-041
     crop: /assets/maps/crops/ams1962/ams1962-041.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Ф.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-119
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -3069,7 +3097,7 @@ jeziorko:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Jeziorko
+    form: Ф. [Фольварокъ] Езіорко
     feature: null
     feature_en: null
     feature_de: null
@@ -3208,7 +3236,7 @@ kolonia-wrabczyn:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kolonia Wrąbczyn
+    form: Хол. [Холендры] Вромочинъ
     feature: null
     feature_en: null
     feature_de: null
@@ -3276,7 +3304,7 @@ kopczyk:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kopczyk
+    form: П. [Пасѣка] Копчикъ
     feature: null
     feature_en: null
     feature_de: null
@@ -3344,7 +3372,7 @@ kopojno:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kopojno
+    form: Коноино
     feature: null
     feature_en: null
     feature_de: null
@@ -3522,6 +3550,20 @@ kopojno:
     label: ams1962-125
     crop: /assets/maps/crops/ams1962/ams1962-125.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Госп. д. [Господскій домъ]
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-129
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -3593,7 +3635,7 @@ kosciolkow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kościołków
+    form: Косціолковъ
     feature: null
     feature_en: null
     feature_de: null
@@ -3905,7 +3947,7 @@ lazinskie-oledry:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Łazińskie Olędry
+    form: Хол. [Холендры] Лазинске
     feature: null
     feature_en: null
     feature_de: null
@@ -4027,6 +4069,20 @@ lazinskie-oledry:
     label: ams1962-065
     crop: /assets/maps/crops/ams1962/ams1962-065.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-157
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -4072,7 +4128,7 @@ lazy-trabczyn:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Łazy
+    form: Лазы
     feature: null
     feature_en: null
     feature_de: null
@@ -4330,7 +4386,7 @@ lomow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Łomów
+    form: Ломовъ
     feature: null
     feature_en: null
     feature_de: null
@@ -4534,7 +4590,7 @@ ludwigslust:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kolonia Ludwigslust
+    form: Кол. [Колонія] Людвигслюстъ
     feature: null
     feature_en: null
     feature_de: null
@@ -4653,7 +4709,7 @@ lukom:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Łukom
+    form: Люкомъ
     feature: null
     feature_en: null
     feature_de: null
@@ -4817,6 +4873,20 @@ lukom:
     label: ams1962-035
     crop: /assets/maps/crops/ams1962/ams1962-035.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Госп. д. [Господскій домъ]
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-151
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -4948,7 +5018,7 @@ malgorzatow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Małgorzatów
+    form: Ф. [Фольварокъ] Малгожата
     feature: null
     feature_en: null
     feature_de: null
@@ -5141,7 +5211,7 @@ mariantow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Mariantów
+    form: Мар[?]антовъ
     feature: null
     feature_en: null
     feature_de: null
@@ -5311,7 +5381,7 @@ michalinow-oledry:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Michalinów Trąbczyński
+    form: Михалиново
     feature: null
     feature_en: null
     feature_de: null
@@ -5475,6 +5545,20 @@ michalinow-oledry:
     label: ams1962-063
     crop: /assets/maps/crops/ams1962/ams1962-063.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кл. [Кладбище]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-141
+    crop: null
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -5506,7 +5590,7 @@ michalinow-olesnicki:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kolonia Emilienheim
+    form: Эмильенгеимъ
     feature: null
     feature_en: null
     feature_de: null
@@ -5614,6 +5698,20 @@ michalinow-olesnicki:
     label: ams1962-049
     crop: /assets/maps/crops/ams1962/ams1962-049.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кл. [Кладбище]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-153
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -5656,7 +5754,7 @@ myszakow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Myszaków
+    form: Мышаковъ
     feature: null
     feature_en: null
     feature_de: null
@@ -6013,7 +6111,7 @@ nowawies-trabczyn:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Nowa Wieś
+    form: Ф. [Фольварокъ] Нова Вѣсь
     feature: null
     feature_en: null
     feature_de: null
@@ -6234,7 +6332,7 @@ olchowo:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kolonia Sophienthal
+    form: Кол. [Колонія] Софіенталь
     feature: null
     feature_en: null
     feature_de: null
@@ -6370,7 +6468,7 @@ olesnica:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Oleśnica
+    form: Олесница
     feature: null
     feature_en: null
     feature_de: null
@@ -6584,6 +6682,20 @@ olesnica:
     label: ams1962-095
 olesnica-folwark:
   appearances:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Ф.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-127
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -6621,6 +6733,20 @@ olesnica-folwark:
     label: null
 orlina-duza:
   appearances:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Орлины Дуже
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-145
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -6634,6 +6760,20 @@ orlina-duza:
     note_de: null
     label: trojwiorstowki1880-176
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-176.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кл. [Кладбище]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-147
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -6659,7 +6799,7 @@ osiny:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Osiny
+    form: Осины
     feature: null
     feature_en: null
     feature_de: null
@@ -6880,7 +7020,7 @@ podbiel:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Podbiel
+    form: Ф. [Фольварокъ] Подбеле
     feature: null
     feature_en: null
     feature_de: null
@@ -7237,7 +7377,7 @@ przybyslaw:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Przybysław
+    form: Ф. [Фольварокъ] При[?]ыславъ
     feature: null
     feature_en: null
     feature_de: null
@@ -7893,7 +8033,7 @@ skokum:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Skokum
+    form: Скокомъ
     feature: null
     feature_en: null
     feature_de: null
@@ -8080,7 +8220,7 @@ smoleniec:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Smoleniec
+    form: Смоленевъ
     feature: null
     feature_en: null
     feature_de: null
@@ -8233,7 +8373,7 @@ stanislawow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Stanisławów
+    form: Ф. [Фольварокъ] Станиславовъ
     feature: null
     feature_en: null
     feature_de: null
@@ -8383,7 +8523,7 @@ stawisko:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Stawisko
+    form: Стависко
     feature: null
     feature_en: null
     feature_de: null
@@ -8516,6 +8656,20 @@ stawisko:
     label: ams1962-017
 studzianka:
   appearances:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Студенка
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-149
+    crop: null
+    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -8693,7 +8847,7 @@ swiatniki:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Świątniki
+    form: Свіонтники
     feature: null
     feature_en: null
     feature_de: null
@@ -8843,6 +8997,20 @@ swiatniki:
     label: slupca1957-157
     crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Къ Свіонтн.
+    feature: unknown
+    feature_en: Unknown
+    feature_de: Unbekannt
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-133
+    crop: null
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -8880,7 +9048,7 @@ szetlew:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Szetlew
+    form: Шетлевъ
     feature: null
     feature_en: null
     feature_de: null
@@ -9067,7 +9235,7 @@ szetlewek:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Szetlewek
+    form: Шетлевекъ
     feature: null
     feature_en: null
     feature_de: null
@@ -9075,6 +9243,20 @@ szetlewek:
     note: null
     note_de: null
     label: trojwiorstowkiloc-096
+    crop: null
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Ф.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-143
     crop: null
     refs: []
   - map: vonpfau1770
@@ -9410,7 +9592,7 @@ tarszewo:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Kolonia Friedrichsfeld
+    form: Кол. [Колонія] Фридрихсфельдъ
     feature: null
     feature_en: null
     feature_de: null
@@ -9504,6 +9686,20 @@ tarszewo:
     label: slupca1957-190
     crop: /assets/maps/crops/slupca1957/slupca1957-190.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кл. [Кладбище]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-131
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -9543,7 +9739,7 @@ trabczyn:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Trąbczyn
+    form: Тромбчинъ
     feature: null
     feature_en: null
     feature_de: null
@@ -9749,6 +9945,20 @@ trabczyn:
     label: ams1962-087
     crop: /assets/maps/crops/ams1962/ams1962-087.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кирп. [Кирпичный]
+    feature: brickworks
+    feature_en: Brickworks
+    feature_de: Ziegelei
+    feature_gloss: ziegelei
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-137
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -9762,6 +9972,34 @@ trabczyn:
     note_de: null
     label: trojwiorstowki1880-138
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-138.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кл. [Кладбище]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-139
+    crop: null
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Госп. д. [Господскій домъ]
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-135
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -10215,7 +10453,7 @@ wlodzimirow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Włodzimirów
+    form: Ф. [Фольварокъ] Владимірово
     feature: null
     feature_en: null
     feature_de: null
@@ -10413,7 +10651,7 @@ wrabczyn:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Wrąbczyn
+    form: Вромочинъ
     feature: null
     feature_en: null
     feature_de: null
@@ -10563,6 +10801,20 @@ wrabczyn:
     label: ams1962-103
     crop: /assets/maps/crops/ams1962/ams1962-103.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Ф.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-125
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -10634,7 +10886,7 @@ wrabczynek:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Wrąbczynek
+    form: Вромочинекъ
     feature: null
     feature_en: null
     feature_de: null
@@ -10798,6 +11050,20 @@ wrabczynek:
     label: ams1962-109
     crop: /assets/maps/crops/ams1962/ams1962-109.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Спир. [Спиртовый]
+    feature: distillery
+    feature_en: Distillery
+    feature_de: Brennerei
+    feature_gloss: gorzelnia
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-121
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -10811,6 +11077,20 @@ wrabczynek:
     note_de: null
     label: trojwiorstowki1880-164
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-164.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Госп.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-123
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -10917,7 +11197,7 @@ wrabczynkowskie-holendry:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Wrąbczynkowskie Holendry
+    form: Хол. [Холендры] Вромбчинске
     feature: null
     feature_en: null
     feature_de: null
@@ -11124,7 +11404,7 @@ wymyslow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Wymysłów
+    form: Вымысловъ
     feature: null
     feature_en: null
     feature_de: null
@@ -11294,7 +11574,7 @@ zagorowo:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Zagórów
+    form: ЗАГОРОВЪ
     feature: null
     feature_en: null
     feature_de: null
@@ -11514,6 +11794,20 @@ zagorowo:
     label: ams1962-093
     crop: /assets/maps/crops/ams1962/ams1962-093.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кирп. [Кирпичный]
+    feature: brickworks
+    feature_en: Brickworks
+    feature_de: Ziegelei
+    feature_gloss: ziegelei
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-117
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -11527,6 +11821,34 @@ zagorowo:
     note_de: null
     label: trojwiorstowki1880-174
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-174.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Евр. кл. [Еврейское кладбище]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-115
+    crop: null
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Кл. [Кладбище]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-155
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880

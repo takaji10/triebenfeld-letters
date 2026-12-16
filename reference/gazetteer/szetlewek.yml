@@ -74,7 +74,7 @@ maps:
   note: null
   label: trojwiorstowki1880-025
 - map: trojwiorstowkiloc
-  form: Szetlewek
+  form: Шетлевекъ
   note: null
   label: trojwiorstowkiloc-096
 - map: trojwiorstowki1880
@@ -82,6 +82,10 @@ maps:
   note: null
   label: trojwiorstowki1880-140
   feature: folwark
+- map: trojwiorstowkiloc
+  form: Ф.
+  note: null
+  label: trojwiorstowkiloc-143
 footnotes:
 - n: 76
   text: “Relationes [protocollon],” 1786, 163v

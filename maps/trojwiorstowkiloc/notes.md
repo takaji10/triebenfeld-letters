@@ -120,3 +120,20 @@ not used.
 ## Features (2026-12-16)
 
 The two 1:126 000 sheets carry many unnamed features (Госп. д., Ф., Кл., Евр. кл., Кирп.; on the German print H.H., M.H., Fr., Jsr. Fr., Z.O.); mark them as features of the place they stand by (to-do t993). Beside Jeziorko: Евр. кл. / Jsr. Fr. is a Jewish cemetery, Кирп. / Z.O. a brickworks.
+
+## The third saved file and the Russian forms (2026-12-16, labels_trojwiorstowkiloc_20261216-1511.json)
+
+- **Imported** (78 labels: 23 new, mostly features). The file again carried the old types for the earlier labels
+  (colony, settlement, apiary, the forester's house of label 100): the import used a copy with the day's rulings
+  put back; `links.yml` ties label 100 to `stanislawow-foresters-house`.
+- **The Russian as written** (the `mapadrogi1890` arrangement: `form` the Russian, `form_standard` the editor's
+  Latin form, `form_map_conf` the confidence). Read by **two independent Sonnet readers**, blind to the Polish
+  forms, from x4 strips with the traced line marked in red (65 of 77 readings identical); Claude opened every
+  disagreement and every low-confidence strip afresh and settled it. A letter that neither reading nor the
+  second look settled stays `[?]`: 004 (Коноино; the road map has Копойно), 032, 034, 036, 058, 060, 088, 094,
+  102, 133. 016 stands in capitals as printed (ЗАГОРОВЪ); 100 is the editor's own reading (Гаіовы: the readers
+  read -вка). The strips and both readers' files: the session's scratchpad only (not kept).
+- **Label 133, "Къ Свіонтн."** is probably a road-direction label ("to Świątniki"), not a cemetery or a feature:
+  its first word is К + ъ-like letter without a full stop, where the six Кл. labels are К + л + stop; it stands
+  by the road into Świątniki; the German print has only "Sroiątn." Awaiting the editor's word on retyping it
+  (Other, with a note) and taking it off Świątniki's feature list.
