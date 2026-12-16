@@ -1009,7 +1009,7 @@ labels:
   role: place
   place: trabczyn
   new_place: null
-  form: Trąbczyn
+  form: H.H.
   point: [5501, 5333]
   trace:
   - [5506, 5346]
@@ -1168,6 +1168,7 @@ labels:
   - [4551, 5119]
   height: 40
   shows: folwark
+  feature: true
   note: null
   refs: null
   letter: null
@@ -1411,7 +1412,7 @@ labels:
   - [4880, 5256]
   - [4974, 5258]
   height: 40
-  shows: cemetery
+  shows: manor
   note: null
   refs: null
   letter: null
