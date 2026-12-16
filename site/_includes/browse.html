@@ -81,6 +81,9 @@
           {%- endif %}
           <option value="az"{% if b_list %} selected{% endif %}>{{ t.f_order_az }}</option>
           <option value="za">{{ t.f_order_za }}</option>
+          {%- if include.archives %}
+          <option value="archive">{{ t.f_order_archive }}</option>
+          {%- endif %}
         </select>
       </label>
     </div>

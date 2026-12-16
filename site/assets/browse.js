@@ -519,6 +519,14 @@
       cards.forEach(function (c) { list.appendChild(c.el); });
       return;
     }
+    if (order === 'archive') {
+      // by the archive's name, then by the reference
+      cards.sort(function (a, b) {
+        return cmpStr(fold(a.archive), fold(b.archive)) || cmpStr(a.ref, b.ref) || cmpStr(a.id, b.id);
+      });
+      cards.forEach(function (c) { list.appendChild(c.el); });
+      return;
+    }
     cards.sort(function (a, b) {
       if (byAz) return (cmpStr(a.az, b.az) || cmpStr(a.id, b.id)) * dir;
       if (a.date == null && b.date == null) return cmpStr(a.az, b.az);

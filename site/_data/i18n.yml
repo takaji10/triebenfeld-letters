@@ -46,6 +46,7 @@ en:
   f_search: Search the text
   f_search_ph: "e.g. Sequestration, Trąbczyn, 112000"
   f_order: Order
+  f_order_archive: Archive
   f_chrono: Chronological
   f_archival: Archival number
   f_year: Year
@@ -609,6 +610,7 @@ de:
   f_search: Text durchsuchen
   f_search_ph: "z. B. Sequestration, Trąbczyn, 112000"
   f_order: Reihenfolge
+  f_order_archive: Archiv
   f_chrono: Chronologisch
   f_archival: Archivnummer
   f_year: Jahr
