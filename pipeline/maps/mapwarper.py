@@ -10,7 +10,8 @@ sheets) names it in `mapwarper_image` and gives the mapping from that image's
 pixels into the original's as `mapwarper_fit` - either the uniform
 [scale, tx, ty] or, when the georeferenced image's pixel grid is stretched
 against the original's (Richter 1843: the trimmed PNGs' y scale differs), the
-anisotropic [sx, tx, sy, ty]. The fetched points are transformed before they
+anisotropic [sx, tx, sy, ty], or the affine [a, b, tx, c, d, ty] when the
+uploaded image is turned against the original (Łukom 1766). The fetched points are transformed before they
 are written, and the fit is recorded in the file.
 """
 import json
@@ -59,16 +60,20 @@ def main():
             f"{m['mapwarper_width']} x {m['mapwarper_height']}")
     gcps = get(f"{API}{n}/gcps")["data"]
     fit = m.get("mapwarper_fit") or [1.0, 0, 0]
-    if len(fit) == 4:            # the anisotropic [sx, tx, sy, ty]
-        sx, tx, sy, ty = (float(v) for v in fit)
+    if len(fit) == 6:            # the affine [a, b, tx, c, d, ty] (a rotated upload)
+        a, b, tx, c, d, ty = (float(v) for v in fit)
+    elif len(fit) == 4:          # the anisotropic [sx, tx, sy, ty]
+        a, tx, d, ty = (float(v) for v in fit)
+        b = c = 0.0
     else:
-        sx = sy = float(fit[0])
+        a = d = float(fit[0])
+        b = c = 0.0
         tx, ty = float(fit[1]), float(fit[2])
-    if image == m.get("original") and (sx, tx, sy, ty) != (1.0, 0, 1.0, 0):
+    if image == m.get("original") and (a, b, tx, c, d, ty) != (1.0, 0, 0, 0, 1.0, 0):
         die(f"'{key}': a mapwarper_fit without a mapwarper_image makes no sense")
     new = [{"id": "mw" + g["id"],
-            "x": round(sx * float(g["attributes"]["x"]) + tx, 2),
-            "y": round(sy * float(g["attributes"]["y"]) + ty, 2),
+            "x": round(a * float(g["attributes"]["x"]) + b * float(g["attributes"]["y"]) + tx, 2),
+            "y": round(c * float(g["attributes"]["x"]) + d * float(g["attributes"]["y"]) + ty, 2),
             "lon": float(g["attributes"]["lon"]), "lat": float(g["attributes"]["lat"]),
             "error_mapwarper": round(float(g["attributes"]["error"]), 1),
             "from": "mapwarper"} for g in gcps]

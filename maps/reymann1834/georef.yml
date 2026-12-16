@@ -1,48 +1,59 @@
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). reymann1834 is not on MapWarper: the map
-# is placed from the editor's marks alone (MAPS_PLAN, section 5), which
-# georef.py appends here as mk-* rows. Rows with `from: mapwarper` would be
-# replaced on every fetch (none here); any other rows are kept. `fit:` is
-# written by pipeline/maps/georef.py.
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: reymann1834
-fetched: '2026-11-28'
+mapwarper: 115601
+fetched: '2026-12-16'
+mapwarper_title: Reymann's topographische Special-Karte von Central Europa
+source_uri: ''
+bbox: 17.1120401,51.8827876,18.4225723,52.5012961
+mapwarper_image: null
+mapwarper_fit: null
 width: 9722
 height: 7260
-gcps: []
+gcps:
+- id: mw1010422
+  x: 8698.67
+  y: 1113.02
+  lon: 18.2873439782
+  lat: 52.3589072156
+  error_mapwarper: 61.5
+  from: mapwarper
+- id: mw1010423
+  x: 1838.05
+  y: 1569.2
+  lon: 17.4131584161
+  lat: 52.3700315178
+  error_mapwarper: 59.8
+  from: mapwarper
+- id: mw1010425
+  x: 9021.07
+  y: 5810.24
+  lon: 18.2462310784
+  lat: 51.9989256075
+  error_mapwarper: 60.6
+  from: mapwarper
+- id: mw1010434
+  x: 1820.6
+  y: 6389.35
+  lon: 17.3577117913
+  lat: 52.0000485204
+  error_mapwarper: 58.9
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 29
-  rms_m: 446.32
-  from: marks
-  inverse_rms_px: 52.2
+  n: 4
+  rms_m: 511.75
+  from: mapwarper
+  inverse_rms_px: 60.2
   residuals_m:
-    mk-reymann1834-003: 249.27
-    mk-reymann1834-007: 249.8
-    mk-reymann1834-011: 286.12
-    mk-reymann1834-013: 66.25
-    mk-reymann1834-017: 644.16
-    mk-reymann1834-027: 349.01
-    mk-reymann1834-029: 71.41
-    mk-reymann1834-031: 37.98
-    mk-reymann1834-033: 510.33
-    mk-reymann1834-037: 832.75
-    mk-reymann1834-039: 205.0
-    mk-reymann1834-043: 338.55
-    mk-reymann1834-047: 388.11
-    mk-reymann1834-049: 327.83
-    mk-reymann1834-057: 763.43
-    mk-reymann1834-059: 150.09
-    mk-reymann1834-061: 338.96
-    mk-reymann1834-063: 223.97
-    mk-reymann1834-065: 461.28
-    mk-reymann1834-067: 217.05
-    mk-reymann1834-071: 632.83
-    mk-reymann1834-081: 450.02
-    mk-reymann1834-083: 231.07
-    mk-reymann1834-087: 799.61
-    mk-reymann1834-093: 382.91
-    mk-reymann1834-095: 629.09
-    mk-reymann1834-099: 833.44
-    mk-reymann1834-103: 299.11
-    mk-reymann1834-114: 40.95
+    mw1010422: 529.3
+    mw1010423: 518.8
+    mw1010425: 504.34
+    mw1010434: 493.84

@@ -1,56 +1,59 @@
-# 2026-12-03: the 43 synthetic points are taken off. They proved to lie in a
-# mirrored frame (x from -14370 to -2154, y to 9901 on a 10807 x 8112 image; the
-# fit of opposite handedness to the editor's marks) and alone put the map about
-# 170 km west; the editor's 23 marks of 2026-12-03 fit alone at RMS 347 m. The
-# synthetic rows are in this file's git history (before commit of 2026-12-03).
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). gilly1802 has no MapWarper
-# georeference of its own (the editor's 83446 was made on a different version
-# of the map, the editor's word 2026-11-06): these points are synthetic, cut
-# by correlating BII.jpg against the warped tiles of MapWarper 63625 ("South
-# Prussia, Kalisz Region, 1802-1803" - the same cartography), whose
-# Web-Mercator geometry is exact. BII is drawn with its meridian tilted
-# ~15 deg (the match's rotation); the method and the fits are in
-# scratch/maps_bulk/gilly63625*.py. Rows with `from: synthetic` are replaced
-# on every run of the cutting script; rows with `from: mapwarper` would be
-# replaced by mapwarper.py (none here); any other rows are kept. `fit:` is
-# written by pipeline/maps/georef.py.
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: gilly1802
-mapwarper: null
-fetched: '2026-11-06'
-method: correlation against the warped tiles of MapWarper 63625 (angle 15 deg; scratch/maps_bulk/gilly63625.py, gilly63625_fine.py)
+mapwarper: 115641
+fetched: '2026-12-16'
+mapwarper_title: Map of South Prussia, Sheet BII
+source_uri: ''
+bbox: 16.6852065,51.6505392,18.6106346,52.6675339
+mapwarper_image: null
+mapwarper_fit: null
 width: 10807
 height: 8112
-gcps: []
+gcps:
+- id: mw1010488
+  x: 10308.51
+  y: 561.93
+  lon: 18.2137119762
+  lat: 52.60272499
+  error_mapwarper: 15.5
+  from: mapwarper
+- id: mw1010489
+  x: 10398.93
+  y: 7617.68
+  lon: 18.5280239574
+  lat: 51.96940586
+  error_mapwarper: 15.2
+  from: mapwarper
+- id: mw1010490
+  x: 407.23
+  y: 7347.27
+  lon: 17.0637524121
+  lat: 51.7293274523
+  error_mapwarper: 16.0
+  from: mapwarper
+- id: mw1010491
+  x: 597.35
+  y: 694.17
+  lon: 16.8003165714
+  lat: 52.3374237455
+  error_mapwarper: 16.3
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 24
-  rms_m: 345.13
-  from: marks
-  inverse_rms_px: 32.8
+  n: 4
+  rms_m: 164.11
+  from: mapwarper
+  inverse_rms_px: 15.8
   residuals_m:
-    mk-gilly1802-006: 317.49
-    mk-gilly1802-014: 194.37
-    mk-gilly1802-027: 380.44
-    mk-gilly1802-029: 124.32
-    mk-gilly1802-037: 416.8
-    mk-gilly1802-040: 328.43
-    mk-gilly1802-044: 303.34
-    mk-gilly1802-050: 245.62
-    mk-gilly1802-056: 378.22
-    mk-gilly1802-062: 164.8
-    mk-gilly1802-070: 103.84
-    mk-gilly1802-073: 288.39
-    mk-gilly1802-076: 169.6
-    mk-gilly1802-082: 134.35
-    mk-gilly1802-088: 593.97
-    mk-gilly1802-091: 432.2
-    mk-gilly1802-094: 222.57
-    mk-gilly1802-097: 425.63
-    mk-gilly1802-103: 365.86
-    mk-gilly1802-106: 541.37
-    mk-gilly1802-109: 106.37
-    mk-gilly1802-112: 694.39
-    mk-gilly1802-118: 252.15
-    mk-gilly1802-124: 246.51
+    mw1010488: 161.59
+    mw1010489: 156.87
+    mw1010490: 166.46
+    mw1010491: 171.18

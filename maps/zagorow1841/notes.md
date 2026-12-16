@@ -10,3 +10,5 @@ lookup of 2026-11-14 confirmed each to the figure, so they became surveyed and j
 fit (five points, RMS 376 m, the class of a boundary map without a scale).
 Lipowa Górka's label type is "unsure" (the editor's choice; there is no type for a hill).
 `in_project: true`.
+
+- **2026-12-16, the editor: fitted from MapWarper** (115591, 4 points, RMS 11 m). The editor's marks no longer move the fit; earlier statements here that the map is placed from the marks are superseded.

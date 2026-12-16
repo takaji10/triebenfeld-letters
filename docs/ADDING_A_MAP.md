@@ -308,3 +308,8 @@ from its place. The marks align a map only where MapWarper does not.
 (`<label id>: <gazetteer slug>`), so that a later import of the editor's saved
 file cannot undo it. An uncertain one has a gazetteer map item whose `note`
 begins "uncertain" (`note_de` for the German).
+
+## MapWarper points fit every map (2026-12-16)
+
+- The editor: "Please use the MapWarper files for fitting all maps, because with those I have used very precise coordinates for matching - the labeling I've been doing is just to show the general location of a place." So a map's fit takes its MapWarper points; label marks never move a fit, they are only measured against it. Marks fit a map only while it has no MapWarper georeference (today: none with marks that the editor has georeferenced).
+- When a map comes in, and when a `.kml` appears beside an original on J: (check the folder), set `mapwarper:` in reference/maps.yml and run mapwarper.py and georef.py. If the upload is another copy of the image (crop, scale, rotation), name it `mapwarper_image` with a `mapwarper_fit` (Łukom 1766 is the rotated case) instead of leaving the points out.

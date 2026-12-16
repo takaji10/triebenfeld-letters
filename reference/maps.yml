@@ -76,6 +76,11 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/First Polish Republic (1314-1793)/Plan dóbr Łukom, 1766 (1.407.0.-.283 - 29)/1_407_0_0_283-29_0001.jpg'
     width: 8808
     height: 7052
+    mapwarper: 75552    # the editor's ruling of 2026-12-16: every map is fitted from its MapWarper points
+    # MapWarper holds the PNG beside the JPG, turned about 171 degrees; the fit matches the two images
+    # (5,600 matched features, 0.43 px).
+    mapwarper_image: 'J:/Documents/Archive/Genealogy/References/Maps/First Polish Republic (1314-1793)/Plan dóbr Łukom, 1766 (1.407.0.-.283 - 29)/1_407_0_0_283-29_0001.png'
+    mapwarper_fit: [-0.988239, -0.152787, 10132.28, 0.152734, -0.988647, 6950.75]
     crop: null          # [left, top, width, height] in original pixels; null for the whole map
     tiles: "https://takaji10.github.io/triebenfeld-maps/lukom1766/info.json"
     in_project: true    # re-marked on the JPG by the editor, imported 2026-11-14
@@ -97,6 +102,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/First Polish Republic (1314-1793)/Supplement a la grande Carte de la Pologne (1770)/Supplement_a_la_grande_Carte_de_la_Pologne_1770_APP_Sygn._M.Pol._18-III.jpg'
     width: 12556
     height: 8304
+    mapwarper: 115632    # the editor's ruling of 2026-12-16: every map is fitted from its MapWarper points
     crop: null          # the full sheet (the editor's word)
     tiles: "https://takaji10.github.io/triebenfeld-maps/vonpfau1770/info.json"
     in_project: true
@@ -201,13 +207,10 @@ maps:
     kind: regional
     # Brought in with the bulk batch of 2026-11-06; the map of record is
     # BII.jpg (the editor's word). The editor's own MapWarper georeference
-    # (83446, "Map of South Prussia - Zagorow Region") is NOT used: it was
-    # made on a different version of the map (the editor's word, 2026-11-06).
-    # The 43 synthetic points of 2026-11-06 (correlation against MapWarper
-    # 63625) were taken off on 2026-12-03: they lay in a mirrored frame and
-    # put the map about 170 km west. Since then the editor's marks alone
-    # georeference it (23 marks, RMS 347 m; maps/gilly1802/notes.md). BII is
-    # drawn with its meridian tilted about 13 deg; no view_rotation is set.
+    # BII.jpg (the editor's word). 83446 was made on a different version of the map and is not used; the
+    # editor's later georeference 115641 is on BII.jpg and fits the map since 2026-12-16 (their marks are
+    # only measured against it). The synthetic points of 2026-11-06 were taken off on 2026-12-03 (mirrored
+    # frame). BII is drawn with its meridian tilted about 13 deg; no view_rotation is set.
     title: "Special Karte von Südpreussen"
     title_en: "Special Map of South Prussia"
     maker: "David Gilly"
@@ -220,6 +223,7 @@ maps:
     width: 10807
     height: 8112
     tile_quality: 78    # the set is large; the viewer only (the crops are cut from the original)
+    mapwarper: 115641    # the editor's ruling of 2026-12-16: every map is fitted from its MapWarper points; made on BII.jpg, unlike 83446
     crop: null
     tiles: "https://takaji10.github.io/triebenfeld-maps/gilly1802/info.json"
     in_project: true    # the editor's marks of 2026-12-02/03 imported, published 2026-12-03
@@ -319,6 +323,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Reymann''s topographische Special-Karte von Central Europa (1834)/Reymanns_Special-Karte_283_(96)_Peisern_ca_1850_nHSkXr6_BN_Sygn._ZZK_S-5_070_A.jpg'
     width: 9722
     height: 7260
+    mapwarper: 115601    # the editor's ruling of 2026-12-16: every map is fitted from its MapWarper points
     crop: null          # the sheet whole
     tiles: "https://takaji10.github.io/triebenfeld-maps/reymann1834/info.json"
     in_project: true
@@ -333,15 +338,9 @@ maps:
     # the one at a weird angle"). The map's own tilt (north not upright) is
     # carried by the georeference once the marks come; no view_rotation.
     # The folder's 39_98_0_0_9856_002.jpg is left out (the editor's word).
-    # NO MAPWARPDER POINTS: the editor's georeference (75688, 11 points)
-    # was made on the rotated derivative, and that file proved to be a
-    # DIFFERENT VERSION from 001.jpg — five independent probes (whole-image
-    # template match, patch NCC at the SIFT consensus's positions, a
-    # rotated-canvas template match, a per-GCP patch search over all of
-    # 001.jpg at all angles and scales, the SIFT lattice's own GCP test)
-    # found no content transfer (scratch/maps_bulk/zagorow_*.py,
-    # 2026-11-06). The map is georeferenced from the editor's marks alone
-    # (MAPS_PLAN, section 5), as mapadrogi1890 was.
+    # The editor's first georeference (75688, 11 points) was made on the rotated derivative, a different
+    # version from 001.jpg, and is not used. Their later one, 115591, is on 001.jpg and fits the map
+    # since 2026-12-16; their marks are only measured against it.
     title: "Mappa nowo uregulowanych granic między miastem Zagórów a wsiami Wrąbaczynem, Augustianowem, Drzewcami i Oleśnicą położonych w obwodzie Konińskim"
     title_en: "Map of the newly settled boundaries between the town of Zagórów and the villages Wrąbaczyn, Augustianów, Drzewce and Oleśnica in the Konin obwód"
     holder: "Archiwum Państwowe w Łodzi (APŁ)"
@@ -352,6 +351,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Mappa nowo uregulowanych granic między miastem Zagórów (39.98.0.-.9856)/39_98_0_0_9856_001.jpg'
     width: 8916
     height: 5470
+    mapwarper: 115591    # the editor's ruling of 2026-12-16: every map is fitted from its MapWarper points; made on 001.jpg, unlike 75688
     crop: null
     tiles: "https://takaji10.github.io/triebenfeld-maps/zagorow1841/info.json"
     in_project: true    # re-marked on 001.jpg by the editor, imported 2026-11-14

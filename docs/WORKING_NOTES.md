@@ -6751,3 +6751,12 @@ other folder of theirs.
 - A patch script never calls `rmtree` or `os.remove` on a path outside the three repositories.
 - The session scratchpad is the one other place Claude may clear.
 - Tidy outside folders by **asking**, never by "it is only a copy I made".
+
+## Dispersed settlements (2026-12-16)
+
+- The editor: a dispersed settlement has no centre, so no map mark of it aligns a map, on any map. The switch is `location.dispersed: true` (with `dispersed_note`) in the gazetteer entry; `georef.py` already skips it. Use it, not a per-map `exclude_marks`. A large difference between such a mark and the gazetteer point is not an error to report.
+
+## MapWarper points fit every map (2026-12-16)
+
+- The editor: "Please use the MapWarper files for fitting all maps, because with those I have used very precise coordinates for matching - the labeling I've been doing is just to show the general location of a place." So a map's fit takes its MapWarper points; label marks never move a fit, they are only measured against it. Marks fit a map only while it has no MapWarper georeference (today: none with marks that the editor has georeferenced).
+- When a map comes in, and when a `.kml` appears beside an original on J: (check the folder), set `mapwarper:` in reference/maps.yml and run mapwarper.py and georef.py. If the upload is another copy of the image (crop, scale, rotation), name it `mapwarper_image` with a `mapwarper_fit` (Łukom 1766 is the rotated case) instead of leaving the points out.

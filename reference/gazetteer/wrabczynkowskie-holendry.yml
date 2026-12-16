@@ -10,6 +10,8 @@ location:
   relative_to: wrabczyn
   belongs_to: null
   precision: surveyed
+  dispersed: true
+  dispersed_note: 'The editor, 2026-12-16: a dispersed settlement with no centre, so its point is approximate and is not used to align maps (pipeline/maps/georef.py skips it).'
   lat: 52.1666667
   lon: 17.8
   check: 'OSM (Nominatim) 2026-11-06: Wrąbczynkowskie Holendry, gmina Pyzdry, powiat wrzesiński, województwo wielkopolskie, 62-311, Polska — the entry''s own point confirmed to the meter'

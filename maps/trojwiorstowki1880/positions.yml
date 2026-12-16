@@ -265,6 +265,7 @@ positions:
   lat: 52.140258
 - label: trojwiorstowki1880-152
   place: imielno
+  feature: true
   lon: 17.85006
   lat: 52.14372
 - label: trojwiorstowki1880-154

@@ -66,8 +66,6 @@ gcps:
   lat: 52.2503476447
   error_mapwarper: 7.4
   from: mapwarper
-exclude_marks:
-- hohensalza1942-020
 fit:
   transformation: polynomial
   order: 1

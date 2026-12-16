@@ -1,27 +1,59 @@
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). zagorow1841 has no MapWarper
-# georeference on this map of record: the editor's 75688 points are in the
-# rotated derivative's pixels, and that file proved to be a different version
-# from 001.jpg (five probes, scratch/maps_bulk/zagorow_*.py, 2026-11-06) — the
-# points cannot be transferred. The map is placed from the editor's marks
-# alone (MAPS_PLAN, section 5), which georef.py appends here as mk-* rows.
-# Rows with `from: mapwarper` would be replaced on every fetch (none here);
-# any other rows are kept. `fit:` is written by pipeline/maps/georef.py.
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: zagorow1841
-fetched: '2026-11-06'
+mapwarper: 115591
+fetched: '2026-12-16'
+mapwarper_title: Mappa nowo uregulowanych granic między miastem Zagórów
+source_uri: ''
+bbox: 17.7871385,52.1184959,17.9699101,52.2196265
+mapwarper_image: null
+mapwarper_fit: null
 width: 8916
 height: 5470
-gcps: []
+gcps:
+- id: mw1009967
+  x: 1748.07
+  y: 2925.74
+  lon: 17.8281873456
+  lat: 52.1739096502
+  error_mapwarper: 1.0
+  from: mapwarper
+- id: mw1009968
+  x: 1953.2
+  y: 4779.5
+  lon: 17.8253656617
+  lat: 52.1474542705
+  error_mapwarper: 0.5
+  from: mapwarper
+- id: mw1009976
+  x: 5512.11
+  y: 3663.25
+  lon: 17.8947034469
+  lat: 52.153296138
+  error_mapwarper: 12.0
+  from: mapwarper
+- id: mw1009977
+  x: 6056.84
+  y: 3655.12
+  lon: 17.9044076791
+  lat: 52.1516776449
+  error_mapwarper: 10.5
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 5
-  rms_m: 376.49
-  from: marks
-  inverse_rms_px: 223.3
+  n: 4
+  rms_m: 11.4
+  from: mapwarper
+  inverse_rms_px: 8.0
   residuals_m:
-    mk-zagorow1841-002: 339.32
-    mk-zagorow1841-004: 313.59
-    mk-zagorow1841-006: 569.73
-    mk-zagorow1841-008: 330.71
-    mk-zagorow1841-012: 247.54
+    mw1009967: 1.27
+    mw1009968: 0.95
+    mw1009976: 17.15
+    mw1009977: 14.94

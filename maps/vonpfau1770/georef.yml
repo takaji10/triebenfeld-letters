@@ -1,37 +1,59 @@
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). vonpfau1770 is not on MapWarper: the map
-# is placed from the editor's marks alone (MAPS_PLAN, section 5), which
-# georef.py appends here as mk-* rows. Rows with `from: mapwarper` would be
-# replaced on every fetch (none here); any other rows are kept. `fit:` is
-# written by pipeline/maps/georef.py.
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: vonpfau1770
-fetched: '2026-11-28'
+mapwarper: 115632
+fetched: '2026-12-16'
+mapwarper_title: Supplement a la grande Carte de la Pologne
+source_uri: ''
+bbox: 17.6945063,51.9271938,19.0929096,52.6125932
+mapwarper_image: null
+mapwarper_fit: null
 width: 12556
 height: 8304
-gcps: []
+gcps:
+- id: mw1010445
+  x: 10030.37
+  y: 7034.18
+  lon: 18.8223266594
+  lat: 52.0880504808
+  error_mapwarper: 145.7
+  from: mapwarper
+- id: mw1010446
+  x: 747.19
+  y: 6828.31
+  lon: 17.7652359002
+  lat: 52.0452061493
+  error_mapwarper: 169.3
+  from: mapwarper
+- id: mw1010447
+  x: 582.84
+  y: 1031.08
+  lon: 17.7710938447
+  lat: 52.439857978
+  error_mapwarper: 146.5
+  from: mapwarper
+- id: mw1010448
+  x: 12035.44
+  y: 676.43
+  lon: 19.025423526
+  lat: 52.5664906582
+  error_mapwarper: 122.9
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 18
-  rms_m: 1125.86
-  from: marks
-  inverse_rms_px: 147.6
+  n: 4
+  rms_m: 1070.57
+  from: mapwarper
+  inverse_rms_px: 147.0
   residuals_m:
-    mk-vonpfau1770-003: 357.96
-    mk-vonpfau1770-005: 901.96
-    mk-vonpfau1770-007: 504.3
-    mk-vonpfau1770-011: 1254.42
-    mk-vonpfau1770-013: 2229.03
-    mk-vonpfau1770-015: 1630.7
-    mk-vonpfau1770-017: 304.7
-    mk-vonpfau1770-023: 880.81
-    mk-vonpfau1770-025: 696.93
-    mk-vonpfau1770-029: 855.74
-    mk-vonpfau1770-031: 1380.17
-    mk-vonpfau1770-037: 247.29
-    mk-vonpfau1770-039: 1859.61
-    mk-vonpfau1770-041: 456.75
-    mk-vonpfau1770-043: 824.58
-    mk-vonpfau1770-045: 782.28
-    mk-vonpfau1770-047: 1580.24
-    mk-vonpfau1770-051: 954.01
+    mw1010445: 1123.46
+    mw1010446: 1218.98
+    mw1010447: 1004.8
+    mw1010448: 909.28

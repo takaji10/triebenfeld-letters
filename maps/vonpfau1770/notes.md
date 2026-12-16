@@ -12,3 +12,5 @@ All uncertain: *Kuzoi* is Huta Łukomska (the word may derive from Kuźnia, an
 ironworks); the upper *Holl.* is Trąbczyńskie Stare Olędry; the lower is Lusnie
 Olędry; the western one is Wrąbczynkowskie Holendry (`links.yml`). No page of
 their own for any of them.
+
+- **2026-12-16, the editor: fitted from MapWarper** (115632, 4 points, RMS 1071 m). The editor's marks no longer move the fit; earlier statements here that the map is placed from the marks are superseded.

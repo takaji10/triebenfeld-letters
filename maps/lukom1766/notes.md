@@ -170,3 +170,5 @@ Kodeks entries (21) do not carry the three mansi, and a search of the eight volu
 on J: for Łukom and Grądzień with mansi or Ląd found no such entry (only the 1240
 tithes, kdw 2, which names Łukom without mansi). Asked of the editor
 (NEEDS_CONFIRMATION).
+
+- **2026-12-16, the editor: fitted from MapWarper** (75552, 5 points, RMS 336 m). The editor's marks no longer move the fit; earlier statements here that the map is placed from the marks are superseded.
