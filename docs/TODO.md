@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-54 open: 24 decision, 8 task, 14 claude, 8 waiting.
+56 open: 25 decision, 8 task, 15 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -549,3 +549,23 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       lettering and a link to the glossary. The forester's house and hunter's lodge
       southwest of Stanisławów are not features: they have their own page. Reload the
       labelling pages (Ctrl+F5) and press "Start from saved file" first.
+
+- [ ] **Show each place's type, small feature icons and type-based map pins on the Places page** (`t994-places-page-types-and-feature-icons`, claude). The main Places page (/places/) lists each place with the one kind the gazetteer gives
+      it, and its map pins are grouped by that kind alone. The maps now record more:
+      every label has a type of its own (village, colony, Olęder settlement, settlement,
+      folwark, manor house, mill, tavern, school and so on), the same place can have
+      different types on different maps, and the features of a place (manor house,
+      folwark, cemetery, Jewish cemetery, brickworks, distillery, tavern...) are marked
+      separately. Claude is to bring the list in line: the correct type beside each
+      place name, a small and simple icon after the name for each kind of feature the
+      place has (so as not to make the list harder to read, each icon with a short text
+      on hover), and map pins whose symbol follows the type shown in the list. The icons
+      are Claude's to design and show you before they are kept. This changes only the
+      Places page, in both languages.
+
+- [ ] **Which type does the Places page show for a place that the maps call by different types?** (`t995-places-page-type-rule`, decision). Some places are a village on one map, a colony on another and an Olęder settlement on a
+      third (Kolonia Wrąbczyn, Imielanka, Dziadolina, Kopczyk, which is a tavern, an
+      apiary and so on). The Places page can show only a short word beside each name and
+      one symbol on the map pin. The rule decides what it shows; the place's own page
+      keeps the whole map-by-map story whichever you choose.
+      Options: The latest map that shows the place decides, with the other types on hover / The gazetteer's own kind decides (your ruling per place), with the maps' types on hover / Show every type that a map gives, in a short row, with the latest first / Something else
