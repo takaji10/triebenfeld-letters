@@ -37,16 +37,15 @@ files it points to.
   never filled in. A sub-agent's file is checked for this before use. Work
   that reads images or sources goes one document at a time, not in large
   batches (WORKING_NOTES, "Never fill in from context").
-- **NEVER DELETE ANYTHING OUTSIDE THE REPOSITORY** (the editor, 2026-12-16: "a project rule to NEVER delete
-  anything outside of the repo"). Not a file, not a folder, not a copy Claude made itself. Outside means
-  everything beyond this working copy: the editor's archive on J:, Downloads and every other folder of the
-  editor's, and the **tile repositories** (`triebenfeld-maps`, `triebenfeld-maps-2`: their folders are
-  outside this repo). The only exception is the session's own scratchpad. When a removal of something outside
-  is wanted (a map's tiles, a copy of its files), **say what it is and where, and let the editor delete it or
-  say "delete it"**; removing a map from the project means its entries inside the repository only. Moving
-  or overwriting an outside file needs the same word. A script that deletes outside the repo (`tiles.py
-  --force` replaces a map's own tile folder) is run only on the editor's word for that map
-  (WORKING_NOTES, "Never delete outside the repository").
+- **NEVER DELETE ANYTHING OUTSIDE THE PROJECT'S REPOSITORIES** (the editor, 2026-12-16: "a project rule to
+  NEVER delete anything outside of the repo"). Not a file, not a folder, not a copy Claude made itself. The
+  project's repositories are this one **and the two tile repositories** (`triebenfeld-maps`,
+  `triebenfeld-maps-2`, which belong to the project: removing a map's tiles there is fine, the editor,
+  2026-12-16, and is committed like any change). **Outside** means everything else: the editor's archive on J:,
+  Downloads and every other folder of the editor's. The only exception is the session's own scratchpad.
+  When a removal of something outside is wanted (a copy of a map's files on J:), **say what it is and where,
+  and let the editor delete it or say "delete it"**. Moving or overwriting an outside file needs the same
+  word (WORKING_NOTES, "Never delete outside the repository").
 - **Claude serves the spot sheets** (the editor, 2026-12-03: "Stop asking me to
   make my own spot sheets with python commands. That's your job."). Claude
   starts the sheet's server itself (in the background) and gives the editor
