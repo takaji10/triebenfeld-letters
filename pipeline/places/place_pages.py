@@ -188,7 +188,29 @@ def yaml_str(v):
 
 sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'cemeteries'))
 import cemetery_section  # noqa: E402
+import html  # noqa: E402
 CEMS = cemetery_section.by_place()
+
+
+def gaz_entry(slug):
+    p = os.path.join(ROOT, 'reference', 'gazetteer', slug + '.yml')
+    if os.path.isfile(p):
+        with open(p, encoding='utf-8') as f:
+            return yaml.safe_load(f) or {}
+    return {}
+
+
+def cemetery_lines(slug, g, lang):
+    """The cemetery section of a place's page: the survey's, or what the gazetteer entry itself tells
+    (cemetery_en / cemetery_de, a cemetery outside the survey)."""
+    if slug in CEMS:
+        return cemetery_section.section_lines(CEMS[slug], lang)
+    if not g.get('cemetery_' + lang):
+        return []
+    return ['<section class="place-cemetery" id="cemetery">',
+            '<h2>{{ t.place_cemetery_h2 }}</h2>',
+            '<p>' + html.escape(g['cemetery_' + lang], quote=False) + '</p>',
+            '</section>', '']
 
 
 def main():
@@ -340,6 +362,7 @@ def main():
                                  render(texts[lg]), '', '</div>']
                 body += ['{% endraw %}', '</blockquote>', '</details>', '',
                          '</section>', '']
+            body += cemetery_lines(slug, gaz_entry(slug), lang)
             # the documents that name the place (section 8: every page
             # carries them, the authored pages included)
             hit = named.get(slug) or {}
@@ -512,8 +535,7 @@ def main():
             body += ['</section>', '']
             # the place's cemetery of the editor's survey, if it has one: a section of this page
             # (the editor, 2026-12-16), not a page of its own
-            if slug in CEMS:
-                body += cemetery_section.section_lines(CEMS[slug], lang)
+            body += cemetery_lines(slug, g, lang)
             # the documents that name the place
             # the maps that show the place, above the documents
             body += ['{% include place-maps.html %}', '']

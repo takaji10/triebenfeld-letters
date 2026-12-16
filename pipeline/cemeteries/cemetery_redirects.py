@@ -57,6 +57,13 @@ def main():
             for fpat, apat in ADDRESSES[lang]:
                 stub(os.path.join(OUT, fpat % c['slug']), apat % c['slug'], target, word)
                 n += 1
+    # a cemetery that was a gazetteer entry of its own until 2026-12-16
+    for lang, word, apat, fname in (
+            ('en', 'This page has moved to', '/places/%s/', 'place-%s.html'),
+            ('de', 'Diese Seite ist umgezogen nach', '/de/orte/%s/', 'place-de-%s.html')):
+        for old, place in (('zagorow-cemetery', 'zagorowo'),):
+            stub(os.path.join(OUT, fname % old), apat % old, PLACE_TO[lang] % place, word)
+            n += 1
     print(f'wrote {n} cemetery redirect stubs to site/redirects-static/')
 
 

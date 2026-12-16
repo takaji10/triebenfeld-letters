@@ -241,6 +241,11 @@ Herb Zagórowa, ukształtowany zapewne w późnym średniowieczu, przedstawia bi
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<p>Lutherischer (evangelischer) Friedhof etwa 1 km südwestlich des Zentrums von Zagórów, bei 52°09'40,3"N 17°53'11,0"O.</p>
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

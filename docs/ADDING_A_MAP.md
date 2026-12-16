@@ -226,7 +226,7 @@ session (WORKING_NOTES, "Working with the editor").
   the form (the short type list of 2026-12-08 had dropped the Cemetery
   button, so such labels saved as "other"; restored 2026-12-13, with a
   gazetteer kind `cemetery` for a cemetery outside the survey, as
-  `zagorow-cemetery`). `import_labels.py` checks the slug against that list, writes the
+  `zagorowo (its cemetery is a section of that page)`). `import_labels.py` checks the slug against that list, writes the
   `cemetery` key only on such labels, and does not touch the gazetteer for
   them. A cemetery is a map place like any other (the editor, 2026-12-02):
   `georef.py` gives its label a position from the map's fit (the `cemetery` key
