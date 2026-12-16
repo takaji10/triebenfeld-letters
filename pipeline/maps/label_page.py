@@ -198,6 +198,10 @@ button.create{background:#c0392b;color:#fff;border-color:#c0392b;font-weight:600
 button.create:disabled{opacity:.4;cursor:default}
 input,select{font:inherit;width:100%;padding:3px 5px;border:1px solid #999;border-radius:3px;margin:1px 0 4px}
 label.f{display:block;font-size:12px;color:#555}
+input[type=checkbox]{width:auto;margin:0;flex:none}
+label.featrow{display:flex;align-items:center;justify-content:flex-start;gap:6px;margin:6px 0 4px;text-align:left}
+#f-place{margin-bottom:6px}
+#f-placeinfo{margin:2px 0 10px}
 #status{margin:8px 0;padding:6px 8px;background:#fff8d8;border:1px solid #d9c96a;border-radius:3px;min-height:34px}
 #counter{font-weight:600}
 ul.items{list-style:none;margin:0;padding:0}
@@ -576,7 +580,7 @@ function traceInfo(){
 // marks beside a place and that has no name of its own. The label keeps the place it stands by and its own type; it
 // does not find the place on the "To find" list, take the gazetteer's type or align the map.
 function featureBox(){
-  return '<label class="f" id="f-feat-row"><input type="checkbox" id="f-feature"'+(cur.feature?' checked':'')+'> A feature of this place, not the place itself (choose its type below)</label>';
+  return '<label class="f featrow" id="f-feat-row"><input type="checkbox" id="f-feature"'+(cur.feature?' checked':'')+'> A feature of this place, not the place itself (choose its type below)</label>';
 }
 function curHeading(){ return cur&&cur.place?headingOf[cur.place]:(cur&&cur.cemetery?cemTitle[cur.cemetery]:null); }
 function autoShowsFor(slug){
@@ -804,8 +808,10 @@ function finishDraft(){
     return;
   }
   if(wasRole==="place"){
-    var n=nextUndone();
-    if(n>=0) startItem(n); else { render(); setStatus("Every place on the list has a label. Press Save to download the file.");}
+    // Nothing is started by itself (the editor, 2026-12-16): the next label begins with New label, or with a click on an
+    // item of the "To find" list, never with a click on the map.
+    render();
+    setStatus(nextUndone()<0 ? "Every place on the list has a label. Press Save to download the file." : "Label made. Press <b>New label</b> (or click an item of the list) to start the next one.");
   } else { render(); }
 }
 // ---------- the boundary walk ----------
@@ -1109,7 +1115,7 @@ $("b-reset").onclick=function(){
   labels=(DATA.labels||[]).map(normLabel); cur=null; step=null; afterLoad();
 };
 function afterLoad(){
-  var n=nextUndone(); if(n>=0) startItem(n); else render();
+  render();    // no label is started by itself (the editor, 2026-12-16)
 }
 
 // ---------- start ----------
