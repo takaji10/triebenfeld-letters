@@ -609,6 +609,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Secret State Archives Prussian Cultural Heritage Foundation/XI_HA_AKS_E_Nr_51545_0001.jpg'
     width: 8973
     height: 8377
+    mapwarper: 115719    # the editor's georeference of 2026-12-16 (the .kml beside the JPG on J:)
     tile_quality: 78
     crop: null          # the sheet whole
     tiles_repo: triebenfeld-maps-2

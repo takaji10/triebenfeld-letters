@@ -1,49 +1,85 @@
 # Control points of one map: a pixel of the original image tied to a point on
-# the ground (docs/MAPS_PLAN.md, section 5). This map is not on MapWarper: it
-# has no points of its own, and the editor's marks of places that have
-# coordinates are its only control points (pipeline/maps/georef.py, step 7 of
-# docs/ADDING_A_MAP.md). `fit:` is written by georef.py.
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: hohensalza1942
-mapwarper: null
+mapwarper: 115719
+fetched: '2026-12-16'
+mapwarper_title: Map of the district of Konin, Regierungsbezirk Hohensalza
+source_uri: https://archive.spk-berlin.de/actaproweb/document/Vz_2e2f7c32-1ea6-4d2f-8fd1-a36c3a72af7e
+bbox: 17.5587356,51.940181,18.6717488,52.5807034
+mapwarper_image: null
+mapwarper_fit: null
 width: 8973
 height: 8377
+gcps:
+- id: mw1011508
+  x: 5133.1
+  y: 5065.47
+  lon: 18.1945610039
+  lat: 52.1945606435
+  error_mapwarper: 5.9
+  from: mapwarper
+- id: mw1011509
+  x: 6250.03
+  y: 1310.65
+  lon: 18.3315038674
+  lat: 52.4815910421
+  error_mapwarper: 6.9
+  from: mapwarper
+- id: mw1011510
+  x: 4633.97
+  y: 1081.16
+  lon: 18.1326985352
+  lat: 52.4980929213
+  error_mapwarper: 10.9
+  from: mapwarper
+- id: mw1011511
+  x: 2689.81
+  y: 3931.95
+  lon: 17.8908705704
+  lat: 52.2825339021
+  error_mapwarper: 15.4
+  from: mapwarper
+- id: mw1011512
+  x: 1373.05
+  y: 6760.06
+  lon: 17.7308607094
+  lat: 52.0657100745
+  error_mapwarper: 12.9
+  from: mapwarper
+- id: mw1011513
+  x: 4301.51
+  y: 7710.33
+  lon: 18.0896329872
+  lat: 51.9930991912
+  error_mapwarper: 12.6
+  from: mapwarper
+- id: mw1011514
+  x: 7525.78
+  y: 4335.1
+  lon: 18.4905481331
+  lat: 52.2503476447
+  error_mapwarper: 7.4
+  from: mapwarper
 exclude_marks:
 - hohensalza1942-020
-gcps: []
 fit:
   transformation: polynomial
   order: 1
-  n: 29
-  rms_m: 291.75
-  from: marks
-  inverse_rms_px: 34.5
+  n: 7
+  rms_m: 91.15
+  from: mapwarper
+  inverse_rms_px: 10.8
   residuals_m:
-    mk-hohensalza1942-008: 137.83
-    mk-hohensalza1942-010: 123.13
-    mk-hohensalza1942-012: 197.26
-    mk-hohensalza1942-028: 197.63
-    mk-hohensalza1942-038: 202.46
-    mk-hohensalza1942-040: 135.1
-    mk-hohensalza1942-042: 332.8
-    mk-hohensalza1942-044: 234.68
-    mk-hohensalza1942-050: 37.43
-    mk-hohensalza1942-058: 112.82
-    mk-hohensalza1942-062: 21.11
-    mk-hohensalza1942-064: 109.44
-    mk-hohensalza1942-068: 105.32
-    mk-hohensalza1942-070: 380.02
-    mk-hohensalza1942-072: 54.07
-    mk-hohensalza1942-074: 798.49
-    mk-hohensalza1942-076: 690.37
-    mk-hohensalza1942-078: 139.45
-    mk-hohensalza1942-080: 186.9
-    mk-hohensalza1942-082: 179.38
-    mk-hohensalza1942-084: 347.1
-    mk-hohensalza1942-086: 322.38
-    mk-hohensalza1942-088: 292.16
-    mk-hohensalza1942-090: 363.41
-    mk-hohensalza1942-092: 325.41
-    mk-hohensalza1942-094: 134.69
-    mk-hohensalza1942-096: 201.92
-    mk-hohensalza1942-098: 334.57
-    mk-hohensalza1942-116: 164.17
+    mw1011508: 49.65
+    mw1011509: 58.65
+    mw1011510: 91.7
+    mw1011511: 130.67
+    mw1011512: 108.22
+    mw1011513: 105.36
+    mw1011514: 62.87
