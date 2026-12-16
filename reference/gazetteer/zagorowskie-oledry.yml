@@ -10,6 +10,8 @@ location:
   relative_to: imielno
   belongs_to: null
   precision: described
+  dispersed: true
+  dispersed_note: 'The editor, 2026-12-16: a dispersed settlement with no centre, so its point is approximate and is not used to align maps (pipeline/maps/georef.py skips it).'
   lat: null
   lon: null
 text_en: '[Olęder settlement](/glossary/#haulaender) which existed north of Imielno. According to Chodyła, Zagórowskie Olędry was established before 1789 on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and Myszakówek.[^119] Only one map noted this feature (Gilly 1802).'
