@@ -14,9 +14,12 @@ rules:
 - {pattern: 'G\.(?=\s+[A-ZŁŚŻŹ])', expand: Gehöft, gloss: gehoft}
 - {pattern: 'Bn\.? H\.', expand: Bienenhaus, gloss: pasieka}
 - {pattern: 'J\.H\.', expand: Jägerhaus, gloss: jagerhaus}
+- {pattern: 'M\.H\.', expand: Meierhof, gloss: vorwerk}
+- {pattern: 'H\.H\.', expand: Herrenhaus, gloss: dwor}
 - {pattern: 'П\.', expand: Пасѣка, gloss: pasieka}
-- {pattern: 'Ус\.(?=\s)', expand: osada, gloss: osada}
+- {pattern: 'Ус\.(?=\s)', expand: усадьба, gloss: osada}
 - {pattern: 'Хол\.(?=\s)', expand: Холендры, gloss: haulaender}
 - {pattern: 'Кол\.(?=\s)', expand: Колонія, gloss: kolonia}
 - {pattern: 'Колон\.(?=\s)', expand: Колонія, gloss: kolonia}
 - {pattern: 'Ф\.(?=\s)', expand: Фольварокъ, gloss: vorwerk}
+- {pattern: 'Госп\. ?д\.', expand: Господскій домъ, gloss: dwor}

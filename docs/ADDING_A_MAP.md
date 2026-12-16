@@ -255,7 +255,9 @@ session (WORKING_NOTES, "Working with the editor").
   and refreshes the list; Cancel or Esc puts the label back; leaving it
   with changes not saved asks. The "To find" list shows a found item's
   label as saved (its form and type), not the gazetteer's form. Redo
-  point and Redo trace still save when done.
+  point and Redo trace still save when done. **Removed 2026-12-16 (the editor: less messy):** a saved place
+  label's panel no longer has Go to, Redo point or Redo trace; only Delete label, Cancel and Save changes
+  remain (a wrong trace is put right by deleting the label and marking it again).
   **A place with a symbol and no lettering (2026-11-14, the editor's word):**
   after the symbol is clicked, **Submit** beside Cancel makes the label from
   the point alone (no trace; the import crops around the point), with the

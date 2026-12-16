@@ -237,7 +237,7 @@ kbd{background:#fff;border:1px solid #bbb;border-radius:3px;padding:0 4px;font-s
     <p><b>Changing the type of a saved label:</b> select it, press <b>Change what it shows</b>, and click the type. A type you chose by hand is never overwritten by the gazetteer's fill.</p>
     <p><kbd>Esc</kbd> cancels the step in progress. <kbd>,</kbd> and <kbd>.</kbd> turn the map by 90&deg;. Click a ticked item, or a mark on the map, to look at a label again.</p>
     <p><b>The Place field matches without the Polish marks</b> (the editor's word, 2026-11-06): type <i>Trabczyn</i> and the page chooses <i>Trąbczyn</i> — the de-accented spellings are in the suggestions as you type, and a form written with its diacritics (<i>Wrąbczyn</i>) is filled in for you once the place is chosen. The form field takes whatever the map's lettering shows, diacritics included when the map has them.</p>
-    <p><b>Changing a label already made:</b> click it in the list or on the map; change the <b>form</b>, the note, the type of place (its buttons) or the band (<kbd>[</kbd> <kbd>]</kbd>); then press the red <b>Save changes</b> (or <kbd>Enter</kbd> in the form or note field). Nothing is kept until then: the list and the map show the change once it is saved. <b>Cancel</b> (or <kbd>Esc</kbd>) puts the label back as it was. If you click elsewhere with changes not saved, the page asks whether to keep them. <b>Redo point</b> and <b>Redo trace</b> are kept as soon as they are done. (A label marked <b>N</b> with its trace skipped has no place on the map, so it draws no name &mdash; it lives in the lists; give it a point with <b>Redo point</b> if you want its name shown.)</p>
+    <p><b>Changing a label already made:</b> click it in the list or on the map; change the <b>form</b>, the note, the type of place (its buttons) or the band (<kbd>[</kbd> <kbd>]</kbd>); then press the red <b>Save changes</b> (or <kbd>Enter</kbd> in the form or note field). Nothing is kept until then: the list and the map show the change once it is saved. <b>Cancel</b> (or <kbd>Esc</kbd>) puts the label back as it was. If you click elsewhere with changes not saved, the page asks whether to keep them. To put a wrong point or trace right, delete the label and mark it again.</p>
     <p><b>The boundary walk</b> (where the map's texts carry the adjoining-lands list): <b>Mark the letters</b> — the letter to mark is shown in the box; click its stamp on the map, repeat (edit the letter in the box for a stamp the sequence doesn't name, <kbd>S</kbd> to leave one unmarked). <b>Walk the boundary</b> — each stretch of the list in order: trace the line from its first letter to its last (click the start, each bend, double-click the end), or <kbd>S</kbd> skips the stretch (a stretch drawn in the sub-map: skip it). Click a stretch in the list to draw it again.</p>
     <p>Your work is kept in this browser as you go. Press <b>Save</b> to download a file to bring into the edition.</p>
   </details>
@@ -684,7 +684,9 @@ function renderWork(){
       h+='<div class="shows">';
       SHOWS.forEach(function(s){ h+='<button data-act="setshows" data-code="'+s[1]+'" class="'+(cur.shows===s[1]?"on":"")+'">'+esc(s[2])+'</button>'; });
       h+='</div>';
-      h+='<div><button data-act="goto">Go to</button><button data-act="redopoint">Redo point</button><button data-act="redotrace">Redo trace</button><button data-act="delete" class="danger">Delete label</button></div>';
+      // Go to, Redo point and Redo trace are gone from a place label's panel (the editor, 2026-12-16: less
+      // messy); a wrong point or trace is put right by deleting the label and marking it again.
+      h+='<div><button data-act="delete" class="danger">Delete label</button></div>';
       h+='<div><button data-act="canceledit">Cancel</button><button id="b-savechg" data-act="savechg" class="create"'+(isDirty()?'':' disabled')+'>Save changes</button></div>';
     }
   } else if(isDraft){

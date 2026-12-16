@@ -1,11 +1,11 @@
 # The editor's marks on the map trojwiorstowki1880, from the labelling page, imported from
-# labels_trojwiorstowki1880_20261212-1650.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# labels_trojwiorstowki1880_20261216-1220_rulings.json on 2026-12-16 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: trojwiorstowki1880
 width: 9763
 height: 7173
-saved: '2026-12-12T15:50:38.730Z'
+saved: '2026-12-16T11:20:56.007Z'
 labels:
 - id: trojwiorstowki1880-003
   role: place
@@ -992,11 +992,11 @@ labels:
   place: stanislawow-foresters-house
   new_place: null
   form: J.H.
-  point: [5471, 5736]
+  point: [5419, 5753]
   trace:
-  - [5419, 5772]
-  - [5492, 5772]
-  height: 26
+  - [5417, 5773]
+  - [5494, 5772]
+  height: 40
   shows: hunters-lodge
   note: null
   refs: null

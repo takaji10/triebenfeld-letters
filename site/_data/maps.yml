@@ -19054,11 +19054,11 @@ trojwiorstowki1880:
     doubt_en: null
     doubt_de: null
     point:
-    - 5471
-    - 5736
+    - 5419
+    - 5753
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-134.jpg
-    lat: 52.110383
-    lon: 17.968669
+    lat: 52.108538
+    lon: 17.963006
     refs: []
     sort_name: Forester's house southwest of Stanisławów
     letter: null
@@ -19068,18 +19068,20 @@ trojwiorstowki1880:
     skipped: false
   orig_lang: pl
   abbreviations:
-    note_en: The meanings of M.H. and H.H. are probable.
-    note_de: Die Bedeutungen von M.H. und H.H. sind wahrscheinlich.
+    note_en: The German print translates the Russian sheet's own abbreviations (checked against the Russian
+      sheet and its key, 2026-12-16).
+    note_de: Der deutsche Druck übersetzt die Abkürzungen des russischen Blattes (am russischen Blatt
+      und seinem Schlüssel geprüft, 16.12.2026).
     rows:
     - abbr: M.H.
-      en: Meierhof (a farm estate, a folwark)
-      de: Meierhof (ein Gutshof, ein Vorwerk)
+      en: Meierhof (a folwark; the Russian Ф., Фольварокъ, as at Przybysław)
+      de: Meierhof (ein Vorwerk; das russische Ф., Фольварокъ)
     - abbr: H.H.
-      en: Herrenhof (a manor house)
-      de: Herrenhof (ein Herrenhaus)
+      en: Herrenhaus (a manor house; the Russian Госп. д., Господскій домъ, as at Kopojno)
+      de: Herrenhaus (das russische Госп. д., Господскій домъ)
     - abbr: Fr.
-      en: Friedhof (a cemetery)
-      de: Friedhof
+      en: Friedhof (a cemetery; the Russian Кл., Кладбище, as at Kopojno)
+      de: Friedhof (das russische Кл., Кладбище)
     - abbr: Jsr. Fr.
       en: Israelitischer Friedhof (a Jewish cemetery)
       de: Israelitischer Friedhof

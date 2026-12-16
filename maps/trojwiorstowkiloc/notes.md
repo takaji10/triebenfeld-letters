@@ -109,3 +109,10 @@ not used.
   linked: Olęder settlement, Settlement/Mill/Forestry/Forester's settlement, German colony, Folwark, Tavern,
   Apiary. Not done: the standfirst's kind word at the head of the page, the German pages (the gazetteer text
   is English on both), the entries whose first sentence is another term.
+
+## 2026-12-16, the second saved file (labels_trojwiorstowki1880_20261216-1220.json)
+
+- Imported for `trojwiorstowki1880` (55 labels). The editor's browser still held the page from before the new types, so the file carried the old ones (apiary as other, three Kol. labels as village, their J.H. label as `new_place: Jägerhus`, unknown): **the import used a copy with today's rulings put back** (055 apiary, 108/110/116 colony, 134 hunter's lodge), the editor's own geometry for label 134 kept, and `maps/trojwiorstowki1880/links.yml` ties 134 to `stanislawow-foresters-house`. A saved file made on a page older than a change of types undoes that change: remake the pages and say so before the editor marks on.
+- **Ус. is усадьба** (the editor): glossary and the bracket say so.
+- **The German print's M.H., H.H., Fr. are the Russian Ф., Госп. д., Кл.** (the same places on both sheets: Przybysław, Kopojno): M.H. = Meierhof (folwark), H.H. = Herrenhaus (manor house; Господскій домъ), Fr. = Friedhof (cemetery; Кладбище); no longer "probable" in the sheet's table. H.H. at Trąbczyn, Kopojno and elsewhere, and the Russian Госп. д., are unlabelled.
+- The labelling panel of a saved place label has only Delete label, Cancel and Save changes (Go to, Redo point and Redo trace removed at the editor's word).
