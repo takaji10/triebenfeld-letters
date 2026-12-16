@@ -60,6 +60,20 @@ adamierz:
     label: richter1843-095
     crop: /assets/maps/crops/richter1843/richter1843-095.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-041
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -346,6 +360,20 @@ augustinow:
     label: richter1843-121
     crop: /assets/maps/crops/richter1843/richter1843-121.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Augustynow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-061
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -533,6 +561,20 @@ bialobrzeg:
     label: richter1843-164
     crop: /assets/maps/crops/richter1843/richter1843-164.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-105
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -711,6 +753,20 @@ bialobrzeg-mlyn:
     label: reymann1834-112
     crop: /assets/maps/crops/reymann1834/reymann1834-112.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-107
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -830,7 +886,7 @@ biskupice-karczma:
     feature_gloss: null
     note: null
     note_de: null
-    label: null
+    label: chrzanowski1858-005
     crop: null
     refs: []
   maps_on_site:
@@ -920,6 +976,20 @@ budy:
     note_de: null
     label: richter1843-010
     crop: /assets/maps/crops/richter1843/richter1843-010.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Budy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-049
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1025,6 +1095,20 @@ bukowe:
     note_de: null
     label: richter1843-133
     crop: /assets/maps/crops/richter1843/richter1843-133.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Bukowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-059
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -1206,6 +1290,20 @@ chrusciki:
     note_de: null
     label: richter1843-087
     crop: /assets/maps/crops/richter1843/richter1843-087.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Adelow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-085
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -1726,6 +1824,20 @@ dluga-gorka:
     label: richter1843-008
     crop: /assets/maps/crops/richter1843/richter1843-008.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Dluga góra
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-101
+    crop: null
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -1858,6 +1970,20 @@ drzewce:
     note_de: null
     label: richter1843-124
     crop: /assets/maps/crops/richter1843/richter1843-124.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-063
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -2245,6 +2371,20 @@ grabina:
     label: richter1843-014
     crop: /assets/maps/crops/richter1843/richter1843-014.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-027
+    crop: null
+    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -2516,7 +2656,7 @@ gradzyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: null
+    label: chrzanowski1858-031
     crop: null
     refs: []
   - map: messtischblatt1940
@@ -2688,7 +2828,7 @@ huta-lukomska:
     feature_gloss: null
     note: null
     note_de: null
-    label: null
+    label: chrzanowski1858-057
     crop: null
     refs: []
   - map: trojwiorstowki1880
@@ -2841,7 +2981,7 @@ huta-trabczynska:
     feature_gloss: null
     note: null
     note_de: null
-    label: null
+    label: chrzanowski1858-021
     crop: null
     refs: []
   - map: kozlowski1861
@@ -3011,6 +3151,20 @@ imielanka:
     label: richter1843-022
     crop: /assets/maps/crops/richter1843/richter1843-022.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Jmielanka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-043
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -3157,6 +3311,20 @@ imielno:
     note_de: null
     label: richter1843-024
     crop: /assets/maps/crops/richter1843/richter1843-024.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Jmielna
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-045
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3470,6 +3638,34 @@ kolonia-wrabczyn:
     label: richter1843-090
     crop: /assets/maps/crops/richter1843/richter1843-090.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-103
+    crop: null
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Wrąbczyńskie Hol.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-109
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -3551,6 +3747,20 @@ kopczyk:
     note_de: null
     label: richter1843-109
     crop: /assets/maps/crops/richter1843/richter1843-109.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Kopczyk
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-011
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3673,7 +3883,7 @@ kopojno:
     feature_gloss: null
     note: null
     note_de: null
-    label: null
+    label: chrzanowski1858-087
     crop: null
     refs: []
   - map: trojwiorstowki1880
@@ -3925,6 +4135,20 @@ kosciolkow:
     label: richter1843-092
     crop: /assets/maps/crops/richter1843/richter1843-092.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Kociołki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-099
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -4078,7 +4302,7 @@ koszelewska-laka:
     feature_gloss: null
     note: null
     note_de: null
-    label: null
+    label: chrzanowski1858-033
     crop: null
     refs: []
   - map: messtischblatt1940
@@ -4236,6 +4460,20 @@ lazinskie-oledry:
     note_de: null
     label: richter1843-030
     crop: /assets/maps/crops/richter1843/richter1843-030.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Hol. [Holendry] Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-023
+    crop: null
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -4473,6 +4711,20 @@ lazy-trabczyn:
     note_de: null
     label: richter1843-139
     crop: /assets/maps/crops/richter1843/richter1843-139.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-025
+    crop: null
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -4760,6 +5012,20 @@ lomow:
     label: richter1843-136
     crop: /assets/maps/crops/richter1843/richter1843-136.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Łomow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-055
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -4921,6 +5187,20 @@ ludwigslust:
     note_de: null
     label: richter1843-072
     crop: /assets/maps/crops/richter1843/richter1843-072.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Ludwigslust
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-091
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -5111,6 +5391,20 @@ lukom:
     label: richter1843-032
     crop: /assets/maps/crops/richter1843/richter1843-032.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-053
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -5287,6 +5581,20 @@ lukomskie-oledry:
     label: gilly1802-042
     crop: /assets/maps/crops/gilly1802/gilly1802-042.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Hol.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-051
+    crop: null
+    refs: []
   maps_on_site:
   - map: perthees1798
     cited_as: Perthées 1798
@@ -5377,6 +5685,20 @@ malgorzatow:
     note_de: null
     label: richter1843-036
     crop: /assets/maps/crops/richter1843/richter1843-036.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Małgorzatow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-047
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -5613,6 +5935,20 @@ mariantow:
     label: richter1843-145
     crop: /assets/maps/crops/richter1843/richter1843-145.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Maryantow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-071
+    crop: null
+    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -5825,6 +6161,20 @@ michalinow-oledry:
     label: richter1843-112
     crop: /assets/maps/crops/richter1843/richter1843-112.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-075
+    crop: null
+    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -6005,6 +6355,20 @@ michalinow-olesnicki:
     note_de: null
     label: richter1843-118
     crop: /assets/maps/crops/richter1843/richter1843-118.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Emilienheim
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-067
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -6240,6 +6604,20 @@ myszakow:
     label: richter1843-098
     crop: /assets/maps/crops/richter1843/richter1843-098.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Myszakow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-039
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -6415,6 +6793,20 @@ myszakowek:
     note_de: null
     label: gilly1802-047
     crop: /assets/maps/crops/gilly1802/gilly1802-047.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Myszakówek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-037
+    crop: null
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -6624,6 +7016,20 @@ nowawies-trabczyn:
     note_de: null
     label: richter1843-127
     crop: /assets/maps/crops/richter1843/richter1843-127.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Nowawieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-069
+    crop: null
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -7355,6 +7761,20 @@ osiny:
     label: richter1843-115
     crop: /assets/maps/crops/richter1843/richter1843-115.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-029
+    crop: null
+    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -7590,6 +8010,20 @@ podbiel:
     label: richter1843-148
     crop: /assets/maps/crops/richter1843/richter1843-148.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Podbiele
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-093
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -7779,6 +8213,20 @@ porabki:
     note_de: null
     label: richter1843-142
     crop: /assets/maps/crops/richter1843/richter1843-142.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-073
+    crop: null
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -8355,6 +8803,20 @@ rosciszewo:
     label: richter1843-044
     crop: /assets/maps/crops/richter1843/richter1843-044.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Rościszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-017
+    crop: null
+    refs: []
   maps_on_site:
   - map: lukom1766
     cited_as: Łukom 1766
@@ -8449,6 +8911,20 @@ ryjew:
     note_de: null
     label: reymann1834-021
     crop: /assets/maps/crops/reymann1834/reymann1834-021.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Ryjewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-019
+    crop: null
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -8616,6 +9092,20 @@ skokum:
     note_de: null
     label: richter1843-066
     crop: /assets/maps/crops/richter1843/richter1843-066.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-089
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -8803,6 +9293,20 @@ smoleniec:
     note_de: null
     label: richter1843-101
     crop: /assets/maps/crops/richter1843/richter1843-101.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Smoliniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-035
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9121,6 +9625,20 @@ stawisko:
     label: richter1843-047
     crop: /assets/maps/crops/richter1843/richter1843-047.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-015
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -9285,6 +9803,34 @@ studzianka:
     note_de: null
     label: richter1843-106
     crop: /assets/maps/crops/richter1843/richter1843-106.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-007
+    crop: null
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-009
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9515,6 +10061,20 @@ swiatniki:
     label: richter1843-084
     crop: /assets/maps/crops/richter1843/richter1843-084.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Swiątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-083
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -9715,6 +10275,20 @@ szetlew:
     note_de: null
     label: richter1843-150
     crop: /assets/maps/crops/richter1843/richter1843-150.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Szetlewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-095
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9930,6 +10504,20 @@ szetlewek:
     note_de: null
     label: richter1843-152
     crop: /assets/maps/crops/richter1843/richter1843-152.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-097
+    crop: null
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -10232,6 +10820,20 @@ tarszewo:
     label: richter1843-081
     crop: /assets/maps/crops/richter1843/richter1843-081.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Tarszew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-081
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -10462,6 +11064,20 @@ trabczyn:
     note_de: null
     label: reymann1834-065
     crop: /assets/maps/crops/reymann1834/reymann1834-065.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-077
+    crop: null
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -11389,6 +12005,20 @@ wrabczyn:
     label: richter1843-057
     crop: /assets/maps/crops/richter1843/richter1843-057.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-113
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -12198,6 +12828,20 @@ wymyslow:
     label: richter1843-078
     crop: /assets/maps/crops/richter1843/richter1843-078.jpg
     refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Wymysłow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-111
+    crop: null
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -12437,6 +13081,20 @@ zagorowo:
     note_de: null
     label: richter1843-063
     crop: /assets/maps/crops/richter1843/richter1843-063.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Zagurow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-002
+    crop: null
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -12698,6 +13356,20 @@ zalesie:
     note_de: null
     label: richter1843-130
     crop: /assets/maps/crops/richter1843/richter1843-130.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: Adolfberg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-065
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890

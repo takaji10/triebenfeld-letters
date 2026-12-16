@@ -129,6 +129,10 @@ maps:
   note: null
   label: trojwiorstowkiloc-155
   feature: cemetery
+- map: chrzanowski1858
+  form: Zagurow
+  note: null
+  label: chrzanowski1858-002
 footnotes:
 - n: 115
   text: Zakrzewski, vol. 1, No. 222
@@ -170,7 +174,5 @@ footnotes:
     status: missing
   note: null
 review: []
-# A cemetery that is not one of the survey's (cemeteries/): its own section of this page
-# (the editor, 2026-12-16: no places of their own for cemeteries).
-cemetery_en: 'Lutheran (Evangelical) cemetery about 1 km southwest of the centre of Zagórów, at 52°09''40.3"N 17°53''11.0"E.'
-cemetery_de: 'Lutherischer (evangelischer) Friedhof etwa 1 km südwestlich des Zentrums von Zagórów, bei 52°09''40,3"N 17°53''11,0"O.'
+cemetery_en: Lutheran (Evangelical) cemetery about 1 km southwest of the centre of Zagórów, at 52°09'40.3"N 17°53'11.0"E.
+cemetery_de: Lutherischer (evangelischer) Friedhof etwa 1 km südwestlich des Zentrums von Zagórów, bei 52°09'40,3"N 17°53'11,0"O.

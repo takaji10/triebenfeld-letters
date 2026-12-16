@@ -68,6 +68,14 @@ maps:
   form: Studzienka
   note: null
   label: hohensalza1942-120
+- map: chrzanowski1858
+  form: '-'
+  note: null
+  label: chrzanowski1858-007
+- map: chrzanowski1858
+  form: Studzienka
+  note: null
+  label: chrzanowski1858-009
 footnotes:
 - n: 69
   text: “Relationes-oblatae [protocollon],” 1776, 693

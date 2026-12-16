@@ -5,3 +5,38 @@ mapwarper: null
 width: 17436
 height: 13816
 gcps: []
+fit:
+  transformation: polynomial
+  order: 1
+  n: 27
+  rms_m: 475.49
+  from: marks
+  inverse_rms_px: 36.6
+  residuals_m:
+    mk-chrzanowski1858-002: 227.83
+    mk-chrzanowski1858-025: 529.23
+    mk-chrzanowski1858-027: 466.01
+    mk-chrzanowski1858-029: 422.65
+    mk-chrzanowski1858-039: 268.07
+    mk-chrzanowski1858-045: 1020.01
+    mk-chrzanowski1858-047: 216.21
+    mk-chrzanowski1858-049: 1031.04
+    mk-chrzanowski1858-053: 553.32
+    mk-chrzanowski1858-055: 238.41
+    mk-chrzanowski1858-059: 572.99
+    mk-chrzanowski1858-061: 546.03
+    mk-chrzanowski1858-063: 164.49
+    mk-chrzanowski1858-065: 269.98
+    mk-chrzanowski1858-067: 314.36
+    mk-chrzanowski1858-069: 46.03
+    mk-chrzanowski1858-071: 524.2
+    mk-chrzanowski1858-077: 191.42
+    mk-chrzanowski1858-083: 426.84
+    mk-chrzanowski1858-087: 510.92
+    mk-chrzanowski1858-089: 512.31
+    mk-chrzanowski1858-093: 438.57
+    mk-chrzanowski1858-097: 352.35
+    mk-chrzanowski1858-099: 583.05
+    mk-chrzanowski1858-101: 305.71
+    mk-chrzanowski1858-111: 332.53
+    mk-chrzanowski1858-113: 294.53

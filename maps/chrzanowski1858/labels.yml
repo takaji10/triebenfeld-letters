@@ -1,0 +1,1012 @@
+# The editor's marks on the map chrzanowski1858, from the labelling page, imported from
+# labels_chrzanowski1858_20261216-2005.json on 2026-12-16 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: chrzanowski1858
+width: 17436
+height: 13816
+saved: '2026-12-16T19:05:21.591Z'
+labels:
+- id: chrzanowski1858-002
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagurow
+  point: [7247, 11361]
+  trace:
+  - [7050, 11458]
+  - [7428, 11461]
+  height: 120
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-005
+  role: place
+  place: biskupice-karczma
+  new_place: null
+  form: biskupie
+  point: [7312, 12023]
+  trace:
+  - [7229, 12057]
+  - [7424, 12053]
+  height: 40
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-007
+  role: place
+  place: studzianka
+  new_place: null
+  form: '-'
+  point: [7078, 12103]
+  trace:
+  - [7068, 12111]
+  - [7087, 12112]
+  height: 60
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-009
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studzienka
+  point: [7057, 12165]
+  trace:
+  - [7071, 12164]
+  - [7110, 12167]
+  - [7171, 12164]
+  - [7246, 12149]
+  - [7300, 12130]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-011
+  role: place
+  place: kopczyk
+  new_place: null
+  form: Kopczyk
+  point: [7473, 11985]
+  trace:
+  - [7324, 11982]
+  - [7367, 12003]
+  - [7429, 12017]
+  - [7482, 12024]
+  - [7518, 12024]
+  height: 40
+  shows: foresters-house
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-015
+  role: place
+  place: stawisko
+  new_place: null
+  form: Stawisko
+  point: [7107, 11811]
+  trace:
+  - [6918, 11852]
+  - [7128, 11852]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-017
+  role: place
+  place: rosciszewo
+  new_place: null
+  form: Rościszewo
+  point: [6920, 11874]
+  trace:
+  - [6683, 11914]
+  - [6945, 11911]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-019
+  role: place
+  place: ryjew
+  new_place: null
+  form: Ryjewo
+  point: [6900, 11820]
+  trace:
+  - [6698, 11845]
+  - [6879, 11844]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-021
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: Stara Huta
+  point: [7219, 11945]
+  trace:
+  - [7072, 11985]
+  - [7307, 11985]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-023
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Hol. Michalinowo
+  point: [7305, 11838]
+  trace:
+  - [7168, 11847]
+  - [7262, 11844]
+  - [7184, 11878]
+  - [7463, 11879]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-025
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [7490, 11766]
+  trace:
+  - [7365, 11795]
+  - [7479, 11799]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-027
+  role: place
+  place: grabina
+  new_place: null
+  form: '-'
+  point: [7313, 11804]
+  trace:
+  - [7299, 11811]
+  - [7321, 11811]
+  height: 40
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-029
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [7401, 11745]
+  trace:
+  - [7247, 11745]
+  - [7379, 11744]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-031
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grądzeń
+  point: [6844, 11761]
+  trace:
+  - [6660, 11797]
+  - [6865, 11797]
+  - [6865, 11796]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-033
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: Koziałąka
+  point: [6464, 11680]
+  trace:
+  - [6464, 11698]
+  - [6695, 11693]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-035
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoliniec
+  point: [6535, 11654]
+  trace:
+  - [6481, 11643]
+  - [6704, 11637]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-037
+  role: place
+  place: myszakowek
+  new_place: null
+  form: Myszakówek
+  point: [6645, 11566]
+  trace:
+  - [6334, 11569]
+  - [6628, 11568]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-039
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszakow
+  point: [6699, 11529]
+  trace:
+  - [6540, 11517]
+  - [6774, 11516]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-041
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [6691, 11469]
+  trace:
+  - [6527, 11457]
+  - [6750, 11457]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-043
+  role: place
+  place: imielanka
+  new_place: null
+  form: Jmielanka
+  point: [6913, 11458]
+  trace:
+  - [6862, 11490]
+  - [7097, 11486]
+  height: 40
+  shows: settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-045
+  role: place
+  place: imielno
+  new_place: null
+  form: Jmielna
+  point: [6904, 11531]
+  trace:
+  - [6918, 11526]
+  - [7097, 11521]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-047
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Małgorzatow
+  point: [6795, 11544]
+  trace:
+  - [6795, 11570]
+  - [7083, 11564]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-049
+  role: place
+  place: budy
+  new_place: null
+  form: Budy
+  point: [6747, 11628]
+  trace:
+  - [6751, 11647]
+  - [6876, 11643]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-051
+  role: place
+  place: lukomskie-oledry
+  new_place: null
+  form: Hol.
+  point: [6708, 11729]
+  trace:
+  - [6678, 11736]
+  - [6758, 11737]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-053
+  role: place
+  place: lukom
+  new_place: null
+  form: Łukom
+  point: [6914, 11647]
+  trace:
+  - [6759, 11702]
+  - [6970, 11702]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-055
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomow
+  point: [6928, 11728]
+  trace:
+  - [6932, 11765]
+  - [7090, 11763]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-057
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Stara huta
+  point: [7008, 11692]
+  trace:
+  - [6965, 11737]
+  - [7204, 11736]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-059
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukowo
+  point: [7061, 11645]
+  trace:
+  - [7066, 11649]
+  - [7244, 11643]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-061
+  role: place
+  place: augustinow
+  new_place: null
+  form: Augustynow
+  point: [7142, 11585]
+  trace:
+  - [6823, 11600]
+  - [7124, 11596]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-063
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [7189, 11580]
+  trace:
+  - [7142, 11560]
+  - [7341, 11559]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-065
+  role: place
+  place: zalesie
+  new_place: null
+  form: Adolfberg
+  point: [7401, 11560]
+  trace:
+  - [7227, 11522]
+  - [7468, 11519]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-067
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Emilienheim
+  point: [7250, 11662]
+  trace:
+  - [7043, 11705]
+  - [7332, 11706]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-069
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowawieś
+  point: [7432, 11590]
+  trace:
+  - [7250, 11629]
+  - [7486, 11630]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-071
+  role: place
+  place: mariantow
+  new_place: null
+  form: Maryantow
+  point: [7581, 11662]
+  trace:
+  - [7297, 11666]
+  - [7553, 11662]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-073
+  role: place
+  place: porabki
+  new_place: null
+  form: Porąbki
+  point: [7537, 11706]
+  trace:
+  - [7391, 11696]
+  - [7558, 11696]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-075
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Michalinowo
+  point: [7539, 11747]
+  trace:
+  - [7560, 11757]
+  - [7840, 11758]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-077
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczyn
+  point: [7545, 11604]
+  trace:
+  - [7456, 11573]
+  - [7727, 11571]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-079
+  role: place
+  place: null
+  new_place: Tarszewo Młyn
+  form: '-'
+  point: [7743, 11507]
+  trace:
+  - [7726, 11520]
+  - [7759, 11519]
+  height: 40
+  shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-081
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Tarszew
+  point: [7760, 11467]
+  trace:
+  - [7541, 11481]
+  - [7746, 11481]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-083
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swiątniki
+  point: [7897, 11551]
+  trace:
+  - [7771, 11531]
+  - [7961, 11528]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-085
+  role: place
+  place: chrusciki
+  new_place: null
+  form: Adelow
+  point: [7809, 11445]
+  trace:
+  - [7825, 11446]
+  - [7999, 11445]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-087
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopiec
+  point: [7737, 11399]
+  trace:
+  - [7744, 11398]
+  - [7905, 11395]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-089
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokum
+  point: [7566, 11399]
+  trace:
+  - [7483, 11374]
+  - [7691, 11371]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-091
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Ludwigslust
+  point: [7542, 11290]
+  trace:
+  - [7571, 11309]
+  - [7868, 11307]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-093
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiele
+  point: [7691, 11667]
+  trace:
+  - [7704, 11666]
+  - [7907, 11668]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-095
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlewo
+  point: [7745, 11718]
+  trace:
+  - [7761, 11719]
+  - [7965, 11720]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-097
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [7729, 11831]
+  trace:
+  - [7746, 11837]
+  - [7999, 11837]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-099
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Kociołki
+  point: [7001, 11412]
+  trace:
+  - [6778, 11420]
+  - [6983, 11418]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-101
+  role: place
+  place: dluga-gorka
+  new_place: null
+  form: Dluga góra
+  point: [6961, 11357]
+  trace:
+  - [6805, 11379]
+  - [7078, 11377]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-103
+  role: place
+  place: kolonia-wrabczyn
+  new_place: null
+  form: Wrąbczynek
+  point: [6727, 11366]
+  trace:
+  - [6678, 11334]
+  - [7003, 11329]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-105
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Białobrzeg
+  point: [6739, 11196]
+  trace:
+  - [6520, 11185]
+  - [6790, 11184]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-107
+  role: place
+  place: bialobrzeg-mlyn
+  new_place: null
+  form: Białobrzeg
+  point: [6653, 11132]
+  trace:
+  - [6521, 11183]
+  - [6791, 11181]
+  height: 40
+  shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-109
+  role: place
+  place: kolonia-wrabczyn
+  new_place: null
+  form: Wrąbczyńskie Hol.
+  point: [6921, 11227]
+  trace:
+  - [6849, 11207]
+  - [6938, 11190]
+  - [7044, 11176]
+  - [7155, 11167]
+  - [6970, 11221]
+  - [7078, 11219]
+  height: 40
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-111
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymysłow
+  point: [7263, 11270]
+  trace:
+  - [6996, 11262]
+  - [7247, 11258]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: chrzanowski1858-113
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [7040, 11319]
+  trace:
+  - [7059, 11315]
+  - [7298, 11315]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

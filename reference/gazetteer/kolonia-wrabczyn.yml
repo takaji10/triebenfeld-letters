@@ -47,6 +47,14 @@ maps:
   form: Хол. Вромочинъ
   note: null
   label: trojwiorstowkiloc-030
+- map: chrzanowski1858
+  form: Wrąbczynek
+  note: null
+  label: chrzanowski1858-103
+- map: chrzanowski1858
+  form: Wrąbczyńskie Hol.
+  note: null
+  label: chrzanowski1858-109
 footnotes:
 - n: 1
   text: APP 53/968/0/-/801, document 3 (the hereditary lease of 21 March 1806)
