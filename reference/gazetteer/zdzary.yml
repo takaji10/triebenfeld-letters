@@ -1,0 +1,30 @@
+slug: zdzary
+heading: Zdżary
+register: null
+status: unknown
+kind: locale
+kind_text: Forester's district office
+location:
+  text: about 1.2 km west of Adamierz
+  relation: west-of
+  relative_to: adamierz
+  belongs_to: null
+  precision: from_map
+  lat: 52.1482
+  lon: 17.7821
+text_en: An *Oberförsterei*, a [forester's](/glossary/#gajowka) district office, about 1.2 km west of Adamierz.
+  The only map in the project that names it is the Konin district map of 1942 (Hohensalza), which letters it *Oberförsterei
+  Zdżary* at this spot.
+names:
+- form: Zdżary
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: hohensalza1942
+  form: Oberförsterei Zdżary
+  note: null
+  label: hohensalza1942-122
+footnotes: []
+review: []

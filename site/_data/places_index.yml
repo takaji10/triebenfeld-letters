@@ -1207,6 +1207,13 @@ tier1:
   kind_de: Siedlung
   german: ''
   historical: false
+- slug: zdzary
+  name: Zdżary
+  name_de: Zdżary
+  kind_en: Locale
+  kind_de: Örtlichkeit
+  german: ''
+  historical: false
 - slug: zwierzyniec
   name: Zwierzyniec
   name_de: Zwierzyniec

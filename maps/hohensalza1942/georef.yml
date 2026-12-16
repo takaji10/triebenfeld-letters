@@ -7,42 +7,43 @@ map: hohensalza1942
 mapwarper: null
 width: 8973
 height: 8377
+exclude_marks:
+- hohensalza1942-020
 gcps: []
 fit:
   transformation: polynomial
   order: 1
-  n: 30
-  rms_m: 300.48
+  n: 29
+  rms_m: 291.75
   from: marks
-  inverse_rms_px: 35.6
+  inverse_rms_px: 34.5
   residuals_m:
-    mk-hohensalza1942-008: 161.19
-    mk-hohensalza1942-010: 141.66
-    mk-hohensalza1942-012: 283.53
-    mk-hohensalza1942-020: 449.28
-    mk-hohensalza1942-028: 261.25
-    mk-hohensalza1942-038: 228.23
-    mk-hohensalza1942-040: 154.73
-    mk-hohensalza1942-042: 296.96
-    mk-hohensalza1942-044: 237.94
-    mk-hohensalza1942-050: 28.39
-    mk-hohensalza1942-058: 120.44
-    mk-hohensalza1942-062: 14.98
-    mk-hohensalza1942-064: 122.79
-    mk-hohensalza1942-068: 99.25
-    mk-hohensalza1942-070: 378.74
-    mk-hohensalza1942-072: 47.16
-    mk-hohensalza1942-074: 823.95
-    mk-hohensalza1942-076: 658.12
-    mk-hohensalza1942-078: 141.89
-    mk-hohensalza1942-080: 190.79
-    mk-hohensalza1942-082: 191.61
-    mk-hohensalza1942-084: 342.25
-    mk-hohensalza1942-086: 286.18
-    mk-hohensalza1942-088: 291.13
-    mk-hohensalza1942-090: 373.55
-    mk-hohensalza1942-092: 311.45
-    mk-hohensalza1942-094: 107.9
-    mk-hohensalza1942-096: 208.98
-    mk-hohensalza1942-098: 333.51
-    mk-hohensalza1942-116: 113.89
+    mk-hohensalza1942-008: 137.83
+    mk-hohensalza1942-010: 123.13
+    mk-hohensalza1942-012: 197.26
+    mk-hohensalza1942-028: 197.63
+    mk-hohensalza1942-038: 202.46
+    mk-hohensalza1942-040: 135.1
+    mk-hohensalza1942-042: 332.8
+    mk-hohensalza1942-044: 234.68
+    mk-hohensalza1942-050: 37.43
+    mk-hohensalza1942-058: 112.82
+    mk-hohensalza1942-062: 21.11
+    mk-hohensalza1942-064: 109.44
+    mk-hohensalza1942-068: 105.32
+    mk-hohensalza1942-070: 380.02
+    mk-hohensalza1942-072: 54.07
+    mk-hohensalza1942-074: 798.49
+    mk-hohensalza1942-076: 690.37
+    mk-hohensalza1942-078: 139.45
+    mk-hohensalza1942-080: 186.9
+    mk-hohensalza1942-082: 179.38
+    mk-hohensalza1942-084: 347.1
+    mk-hohensalza1942-086: 322.38
+    mk-hohensalza1942-088: 292.16
+    mk-hohensalza1942-090: 363.41
+    mk-hohensalza1942-092: 325.41
+    mk-hohensalza1942-094: 134.69
+    mk-hohensalza1942-096: 201.92
+    mk-hohensalza1942-098: 334.57
+    mk-hohensalza1942-116: 164.17

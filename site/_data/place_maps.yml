@@ -12771,6 +12771,23 @@ zalesie:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-091
+zdzary:
+  appearances:
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Oberförsterei Zdżary
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-122
+    crop: null
+    refs: []
+  maps_on_site: []
 zwierzyniec:
   appearances:
   - map: kozlowski1861
