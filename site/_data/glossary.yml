@@ -2351,3 +2351,24 @@
   initial_de: "J"
   docs: 0
   docs_list: []
+- id: "gorzelnia"
+  kind: "land"
+  lang: "pl"
+  head_en: "distillery (gorzelnia)"
+  head_de: "Brennerei (gorzelnia)"
+  orig: "gorzelnia, Brennerei, Wg., Спир."
+  short_en: "A works that distilled spirit, usually from grain or potatoes, and a regular part of a manor's income: the lord's right to make and sell drink (propination) rested on it. Polish gorzelnia, German Brennerei or Spiritusbrennerei. The German print of the three-verst sheet letters one Wg. (Weingeist, spirit of wine); the Russian sheet has Спир., short for спиртовый (of spirit), as the key's list of the adjectives of works and factories gives it."
+  short_de: "Ein Betrieb, der Branntwein brannte, meist aus Getreide oder Kartoffeln, und ein gewöhnlicher Teil der Einkünfte eines Gutes: Das Schankrecht des Gutsherrn (Propination) beruhte darauf. Polnisch gorzelnia, deutsch Brennerei oder Spiritusbrennerei. Der deutsche Druck der Dreiwerstkarte schreibt Wg. (Weingeist); das russische Blatt hat Спир., kurz für спиртовый, wie es die Liste der Eigenschaftswörter der Werke und Fabriken im Schlüssel angibt."
+  long_en: ""
+  long_de: ""
+  source: ""
+  check_against: "Słownik języka polskiego; Gloger, Encyklopedia staropolska"
+  lang_note_en: ""
+  source_html: ""
+  checked: false
+  sort_en: "distillery (gorzelnia)"
+  initial_en: "D"
+  sort_de: "brennerei (gorzelnia)"
+  initial_de: "B"
+  docs: 0
+  docs_list: []

@@ -19,6 +19,8 @@ rules:
 - {pattern: 'Jsr\. Fr\.', expand: Israelitischer Friedhof, gloss: kirkut}
 - {pattern: 'Fr\.', expand: Friedhof, gloss: null}
 - {pattern: 'Z\.O\.', expand: Ziegelofen, gloss: ziegelei}
+- {pattern: 'Wg\.', expand: Weingeist, gloss: gorzelnia}
+- {pattern: 'Спир\.', expand: Спиртовый, gloss: gorzelnia}
 - {pattern: 'Евр\. ?кл\.', expand: Еврейское кладбище, gloss: kirkut}
 - {pattern: 'Кл\.', expand: Кладбище, gloss: null}
 - {pattern: 'Кирп\.', expand: Кирпичный, gloss: ziegelei}
