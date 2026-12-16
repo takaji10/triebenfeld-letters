@@ -1,0 +1,10 @@
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). This map is not on MapWarper: it
+# has no points of its own, and the editor's marks of places that have
+# coordinates are its only control points (pipeline/maps/georef.py, step 7 of
+# docs/ADDING_A_MAP.md). `fit:` is written by georef.py.
+map: hohensalza1942
+mapwarper: null
+width: 8973
+height: 8377
+gcps: []

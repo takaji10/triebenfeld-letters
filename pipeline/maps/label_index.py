@@ -38,9 +38,7 @@ ORDER = [
      "the sheet Râd XVII List D, in Russian; the whole sheet. Georeferenced "
      "(MapWarper 115671). Mark each name with the Polish standard form in the "
      "form field; Claude reads the Russian afterwards (as mapadrogi1890)."),
-    ("karte100k1944", "NEW 2026-12-15. Karte des Deutschen Reiches 1:100 000, "
-     "Großblatt 81; the whole sheet. Georeferenced (MapWarper 115643). German "
-     "lettering: type the form as printed."),
+    ("hohensalza1942", "NEW 2026-12-16. The district map of Konin of 1942 (Katasteramt Konin, GStA PK, XI. HA, AKS, E, Nr. 51545), 1:100 000; the whole sheet. Not georeferenced: your marks place it. German names with the Polish in brackets: type the form as printed."),
     ("lukom1766", "To mark again on the archive's JPG as drawn (your word, "
      "2026-11-06): the north-up PNG you georeferenced proved a different "
      "image, so the marks of 2026-10-23 could not carry over. No control "

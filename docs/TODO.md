@@ -530,18 +530,19 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       yet.
       Options: Apply your rule to all ten (recommended) / Keep the marks in the fit on the five maps where they disagree / Decide map by map after I show the reports / Something else
 
-- [ ] **Label the two new map sheets (Trójwiorstówki LoC and Karte 1:100 000, 1944)** (`t992-label-two-new-sheets`, task). Both sheets are georeferenced from your MapWarper points, tiled in the new second tile
-      repository and have labelling pages (http://localhost:8780/trojwiorstowkiloc/ and
-      http://localhost:8780/karte100k1944/ while Claude's server runs; also from
-      review/maps/index.html). On the Russian sheet (Library of Congress copy of Row
-      XVII, Sheet D) type the Polish standard form for each name; Claude reads the
-      Russian as written afterwards, as on the 1890 road map. On the 1944 German sheet
-      type the form as printed. Save each as labels_<map>_<date>.json and tell Claude
-      the file names. Still to settle afterwards: the Russian sheet's printed date
-      (lower margin), the slugs and short forms (proposals), the 1944 sheet's current
-      signature (M.top.100-1093 is outdated).
+- [ ] **Label the two new map sheets (Trójwiorstówki LoC and the Konin district map of 1942)** (`t992-label-two-new-sheets`, task). The Russian sheet (Library of Congress copy of Row XVII, Sheet D) is georeferenced from
+      your MapWarper points and has been labelled; its Russian forms are read. The
+      district map of Konin of 1942 (GStA PK, XI. HA, AKS, E, Nr. 51545) is tiled in the
+      second tile repository and has a labelling page
+      (http://localhost:8780/hohensalza1942/ while Claude's server runs; also from
+      review/maps/index.html). It has no georeference: your marks place it. Type the
+      form as printed (the German name, with the Polish in brackets if you want it
+      noted), save as labels_hohensalza1942_<date>.json and tell Claude the file name.
+      Still to settle: the Russian sheet's printed date (lower margin), and the slugs
+      and short forms (proposals). The sheet Karte 1:100 000 of 1944 was removed on
+      2026-12-16 at your word.
 
-- [ ] **Mark the unnamed features on the two 1:126 000 sheets and the 1944 map** (`t993-mark-unnamed-features`, task). The marking tool now has "A feature of this place, not the place itself": a label that
+- [ ] **Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942** (`t993-mark-unnamed-features`, task). The marking tool now has "A feature of this place, not the place itself": a label that
       keeps the place it stands beside and its own type (Manor house, Folwark, Cemetery,
       Brickworks, Tavern...). Tick it, choose the place and then the type; the form is
       what the map prints (H.H., M.H., Госп. д., Ф., Fr., Кл., Jsr. Fr., Евр. кл., Z.O.,

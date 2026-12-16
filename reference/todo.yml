@@ -997,16 +997,16 @@ items:
   audit_note: ''
 - id: t992-label-two-new-sheets
   group: Maps (2026-12-15)
-  title: Label the two new map sheets (Trójwiorstówki LoC and Karte 1:100 000, 1944)
+  title: Label the two new map sheets (Trójwiorstówki LoC and the Konin district map of 1942)
   kind: task
-  text: 'Both sheets are georeferenced from your MapWarper points, tiled in the new second tile repository and have labelling pages (http://localhost:8780/trojwiorstowkiloc/ and http://localhost:8780/karte100k1944/ while Claude''s server runs; also from review/maps/index.html). On the Russian sheet (Library of Congress copy of Row XVII, Sheet D) type the Polish standard form for each name; Claude reads the Russian as written afterwards, as on the 1890 road map. On the 1944 German sheet type the form as printed. Save each as labels_<map>_<date>.json and tell Claude the file names. Still to settle afterwards: the Russian sheet''s printed date (lower margin), the slugs and short forms (proposals), the 1944 sheet''s current signature (M.top.100-1093 is outdated).'
+  text: 'The Russian sheet (Library of Congress copy of Row XVII, Sheet D) is georeferenced from your MapWarper points and has been labelled; its Russian forms are read. The district map of Konin of 1942 (GStA PK, XI. HA, AKS, E, Nr. 51545) is tiled in the second tile repository and has a labelling page (http://localhost:8780/hohensalza1942/ while Claude''s server runs; also from review/maps/index.html). It has no georeference: your marks place it. Type the form as printed (the German name, with the Polish in brackets if you want it noted), save as labels_hohensalza1942_<date>.json and tell Claude the file name. Still to settle: the Russian sheet''s printed date (lower margin), and the slugs and short forms (proposals). The sheet Karte 1:100 000 of 1944 was removed on 2026-12-16 at your word.'
   options: []
   links: []
   nc: ''
   audit_note: ''
 - id: t993-mark-unnamed-features
   group: Maps (2026-12-15)
-  title: Mark the unnamed features on the two 1:126 000 sheets and the 1944 map
+  title: Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942
   kind: task
   text: 'The marking tool now has "A feature of this place, not the place itself": a label that keeps the place it stands beside and its own type (Manor house, Folwark, Cemetery, Brickworks, Tavern...). Tick it, choose the place and then the type; the form is what the map prints (H.H., M.H., Госп. д., Ф., Fr., Кл., Jsr. Fr., Евр. кл., Z.O., Кирп.). The place page then lists it under "Features marked on the maps" with the lettering and a link to the glossary. The forester''s house and hunter''s lodge southwest of Stanisławów are not features: they have their own page. Reload the labelling pages (Ctrl+F5) and press "Start from saved file" first.'
   options: []

@@ -591,7 +591,28 @@ maps:
   hohensalza1942:
     cited_as: "Hohensalza 1942"
     year: 1942
-    kind: topographic
+    kind: regional
+    # The district map of Konin of 1942 (the editor, 2026-12-16: "the Hohensalza map", a better source than the 1944
+    # sheet Karte 1:100 000, which was removed): German names with the Polish ones in brackets, the Gemeinde
+    # boundaries coloured. The gazetteer already cites it for the wartime names (Drommin, Hinterberg, Erlenbruch).
+    # No MapWarper points: placed from the editor's marks (docs/ADDING_A_MAP.md). The slug and short form are the
+    # register's old placeholder.
+    title: "Karte des Kreises Konin, Regierungsbezirk Hohensalza"
+    title_en: "Map of the district of Konin, Regierungsbezirk Hohensalza, 1:100,000"
+    maker: "Katasteramt Konin"
+    holder: "Geheimes Staatsarchiv Preußischer Kulturbesitz, Berlin (GStA PK)"
+    reference: "XI. HA, AKS, E, Nr. 51545 (Konin: Landkreis, Katasteramt, 1942)"
+    url: "https://archive.spk-berlin.de/actaproweb/document/Vz_2e2f7c32-1ea6-4d2f-8fd1-a36c3a72af7e"
+    scale: "1:100 000"
+    orientation: north-up
+    view_rotation: 0
+    original: 'J:/Documents/Archive/Genealogy/References/Secret State Archives Prussian Cultural Heritage Foundation/XI_HA_AKS_E_Nr_51545_0001.jpg'
+    width: 8973
+    height: 8377
+    tile_quality: 78
+    crop: null          # the sheet whole
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/hohensalza1942/info.json"
     in_project: false
   slupca1957:
     cited_as: "Słupca 1957"
@@ -662,32 +683,4 @@ maps:
     crop: null          # the sheet whole (the editor, 2026-12-15)
     tiles_repo: triebenfeld-maps-2    # the second tile repository (the first is near 1 GB); pipeline/maps/common.py
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/trojwiorstowkiloc/info.json"
-    in_project: false
-  karte100k1944:
-    cited_as: "Karte 1:100 000 (1944)"
-    year: 1944
-    kind: topographic
-    # NEW (2026-12-15): Karte des Deutschen Reiches 1:100 000 (1-cm-Karte),
-    # Grossblatt 81 Miloslaw-Konin-Koschmin-Kalisch, edition 1943, place names
-    # "Stand VIII.44", with the army's Heeresmeldenetz grid overprinted
-    # (igrek.amzp.pl 11810945). The slug and short form are proposed, not yet
-    # the editor's. The signature M.top.100-1093 is the editor's and is an
-    # outdated one (the catalogue's M.top.100-XXXX) - to be updated.
-    title: "Karte des Deutschen Reiches 1:100 000, Großblatt 81, Miloslaw - Konin - Koschmin - Kalisch"
-    title_en: "Map of the German Reich 1:100,000, sheet 81, Miłosław - Konin - Koźmin - Kalisz"
-    maker: "Reichsamt für Landesaufnahme, Berlin"
-    holder: "Archiwum Państwowe w Poznaniu (APP)"
-    reference: "M.top.100-1093 (an outdated signature)"
-    url: "https://igrek.amzp.pl/details.php?id=11810945"
-    scale: "1:100 000"
-    orientation: north-up
-    view_rotation: 0
-    original: 'J:/Documents/Archive/Genealogy/References/Maps/Nazi Germany (1939-1945)/Karte des Deutschen Reiches 1-100 000, Grossblatt 81 Miloslaw-Konin-Koschmin-Kalisch (1944)/Gb_81_Miloslaw-Konin-Koschmin-Kalisch_(HMN)_VIII.1944_APP_Sygn._M.top.100-1093.jpg'
-    width: 21324
-    height: 16672
-    mapwarper: 115643    # the editor's georeference of 2026-12-14; the size equals the JPG's
-    tile_quality: 78    # large; the viewer only (the crops are cut from the original)
-    crop: null          # the sheet whole (the editor, 2026-12-15)
-    tiles_repo: triebenfeld-maps-2    # the second tile repository (the first is near 1 GB); pipeline/maps/common.py
-    tiles: "https://takaji10.github.io/triebenfeld-maps-2/karte100k1944/info.json"
     in_project: false

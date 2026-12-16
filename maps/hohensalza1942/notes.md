@@ -1,0 +1,28 @@
+# Hohensalza 1942 (`hohensalza1942`)
+
+Brought in 2026-12-16 at the editor's word, **not yet published** (`in_project: false`). It replaces the
+sheet *Karte des Deutschen Reiches 1:100 000, Großblatt 81* (`karte100k1944`), which the editor removed the same
+day ("I have a better one"); the key `hohensalza1942` was the register's placeholder, which the gazetteer already
+cited for the wartime names (Trąbczyn = Drommin, Zagórów = Hinterberg, Oleśnica = Erlenbruch).
+
+**The map**: *Karte des Kreises Konin, Regierungsbezirk Hohensalza*, 1:100 000, "Herausgegeben 1942, Katasteramt
+Konin" ("Vervielfältigung verboten"); Geheimes Staatsarchiv Preußischer Kulturbesitz, XI. HA, AKS, E, Nr. 51545
+(*Konin: Landkreis, Katasteramt*, 1942), https://archive.spk-berlin.de/actaproweb/document/Vz_2e2f7c32-1ea6-4d2f-8fd1-a36c3a72af7e;
+stamped "Berliner Hauptarchiv, Allgem. Ka. Nr. 12". The file: `J:/Documents/Archive/Genealogy/References/Secret State
+Archives Prussian Cultural Heritage Foundation/XI_HA_AKS_E_Nr_51545_0001.jpg`, 8973 x 8377. North is up (the compass).
+The district only, with the Gemeinde boundaries coloured (Stadt- und Großgemeindegrenzen, Kreisgrenzen,
+Regierungsbezirksgrenzen: the sheet's Zeichenerklärung). **Its legend says how the names are printed: "Deutscher
+Name der Stadt oder Großgemeinde" with the "Polnischer Name" in brackets beneath** (Briesen (BRZEZNO), Peisern
+(PYZDRY), Hinterberg (ZAGÓROW), Drommin / (TRĄBCZYN)). The small villages stand in Polish.
+Folded and stained (brown marks south-west of Konin); two punch holes at the left edge.
+
+## State (2026-12-16)
+
+- Tiles in the second tile repository (`tiles_repo: triebenfeld-maps-2`, 16 MB, quality 78).
+- **No georeference**: not on MapWarper; the editor's marks (places with coordinates) will place it, as for
+  `mapadrogi1890` (georef.yml has `gcps: []`).
+- The labelling page is made (review/maps/hohensalza1942/). The names the gazetteer already records for this map
+  are Drommin, Erlenbruch and Hinterberg; the editor labels the German names and, where useful, the Polish ones in
+  brackets.
+- **To do:** the editor's marks; the sheet's Zeichenerklärung and title block as "Texts on the sheet" (transcribed
+  from the full image, read twice, English and German); the slug and the short form are the register's old placeholder.
