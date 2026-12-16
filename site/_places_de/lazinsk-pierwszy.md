@@ -31,6 +31,42 @@ Village south of Łazy, the area of the former Trąbczyńskie Stare Olędry. One
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Lutherischer Friedhof in Łazińsk Pierwszy</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>7</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>Die Überreste des Friedhofs in Łazińsk Pierwszy sind auf einem sehr kleinen Eckgrundstück erhalten, hinter den Gräbern wächst aus einem Hügel ein Dickicht junger Bäume empor. Bei näherer Untersuchung zeigten sich im Gebüsch die Überreste eines Grabes, was auf die Möglichkeit weiterer Gräber tiefer in diesem Bereich hinweist. Die örtliche Evangelisch-Augsburgische Pfarrei in Konin hat 2018 eine Informationstafel aufstellen lassen, zusammen mit einem modernen Gedenkstein und Kreuz, gesetzt „zum Gedenken an die ehemaligen deutschen evangelischen Mitbürger“, auf einem geräumten Eckteil des Friedhofs. Dieselbe Tafel gab an, dass es in den 1930er Jahren über 180 Holzkreuze auf dem Friedhof gab. Das Land steht heute in Privatbesitz.</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>Hohm, August</td><td>1835</td><td>08.03.1920</td><td></td></tr>
+<tr><td>Hohm, Christine</td><td>1846</td><td>04.05.1921</td><td></td></tr>
+<tr><td>Haupt, August</td><td>26.11.1853</td><td>05.03.1931</td><td></td></tr>
+<tr><td>Rosentreter, Gerhart</td><td>10.10.1940</td><td>05.11.1940</td><td></td></tr>
+<tr><td>Zellmer, Eduard (267)</td><td>27.01.1855</td><td>17.06.1915</td><td>"Er war Kantor 34 Jahre in Lazinsk"</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="lit-caveat">{{ t.cem_gid_note }}</p>
+
+<div class="cem-sources" id="cem-sources">
+<h3>{{ t.cem_sources_h2 }}</h3>
+<ul>
+<li>Die Informationstafel von 2018 und der Gedenkstein und das Kreuz, nach Słowiński und Połom (2024), S. 53 — das Werk steht auf der Website als Zusammenfassung seines Inhalts. — <a href="{{ '/literature/slowinskipolom2024/' | relative_url }}">die Seite des Werks</a></li>
+</ul>
+</div>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

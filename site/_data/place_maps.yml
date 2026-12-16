@@ -1808,10 +1808,10 @@ drzewce:
     year: 1880
     in_project: true
     form: H.H. [Herrenhaus]
-    feature: cemetery
-    feature_en: Cemetery
-    feature_de: Friedhof
-    feature_gloss: null
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
     note: null
     note_de: null
     label: trojwiorstowki1880-178
@@ -2962,20 +2962,6 @@ imielno:
     label: trojwiorstowki1880-080
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-080.jpg
     refs: []
-  - map: trojwiorstowki1880
-    cited_as: Trójwiorstówki 1880
-    year: 1880
-    in_project: true
-    form: M.H. [Meierhof]
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowki1880-152
-    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-152.jpg
-    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -3017,6 +3003,20 @@ imielno:
     note_de: null
     label: ams1962-041
     crop: /assets/maps/crops/ams1962/ams1962-041.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. [Meierhof]
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-152
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-152.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -9767,7 +9767,7 @@ trabczyn:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Trąbczyn
+    form: H.H. [Herrenhaus]
     feature: manor
     feature_en: Manor house
     feature_de: Herrenhaus

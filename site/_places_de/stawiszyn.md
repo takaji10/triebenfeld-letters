@@ -31,6 +31,31 @@ Town south of Zagórów. Its Evangelical cemetery appears to have continued to b
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Lutherischer Friedhof in Stawiszyn</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>3</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>Eine vollständige Aufnahme dieses Friedhofs wurde nicht gemacht, außer der Aufzeichnung von drei Zelmer-Gräbern. Der Friedhof in Stawiszyn scheint nach dem Zweiten Weltkrieg weiter benutzt worden zu sein, mit einigen neueren Beerdigungen, die hier verzeichnet sind.</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>Liebich, Ernestine Pauline geb. Ga[r?]tke</td><td>17.09.1848</td><td>30.01.1911</td><td>"unzre liebe Grossmutter"</td></tr>
+<tr><td>Zelmer, Pauline Wanda geb. Liebich</td><td>16.05.1884</td><td>19.05.1953</td><td>"unzre libe Mutter"</td></tr>
+<tr><td>Zelmer, Karl</td><td>27.12.1885</td><td>10.12.1953</td><td>"unzer libe Vater"</td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

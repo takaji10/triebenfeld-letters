@@ -19624,7 +19624,7 @@ trojwiorstowki1880:
     place: trabczyn
     place_name: Trąbczyn
     name: null
-    form: Trąbczyn
+    form: H.H.
     shows: manor
     shows_en: Manor house
     shows_de: Herrenhaus
@@ -19836,7 +19836,7 @@ trojwiorstowki1880:
     shows: folwark
     shows_en: Folwark
     shows_de: Vorwerk
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -20171,9 +20171,9 @@ trojwiorstowki1880:
     place_name: Drzewce
     name: null
     form: H.H.
-    shows: cemetery
-    shows_en: Cemetery
-    shows_de: Friedhof
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
     feature: true
     note: null
     doubt_en: null

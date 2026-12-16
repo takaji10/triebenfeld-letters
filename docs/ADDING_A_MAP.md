@@ -214,6 +214,10 @@ session (WORKING_NOTES, "Working with the editor").
   map_pages.py and rendered by the map layout's "Texts on the sheet"
   section; the page's language carries its own translation, the Russian
   stands as transcribed (Pełzucki 1896, the pattern).
+- **Superseded 2026-12-16 (the editor): cemeteries are no places.** A cemetery is marked as a **feature of its
+  place** (tick the feature box, choose the place, type Cemetery); its account and headstones are a section of
+  that place's page. The labelling page no longer offers the ten cemeteries beside the places; the old
+  `cemetery:` key is still read by the importer but no label carries it. What follows is the earlier rule:
 - **The cemeteries on the labelling page** (the editor's word, 2026-12-02):
   the Place field also offers the ten cemeteries of the editor's survey
   (`site/_data/cemeteries_list.yml`), each written "<title> [cemetery]". They are

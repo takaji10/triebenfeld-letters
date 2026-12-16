@@ -33,6 +33,18 @@ Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a 
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Michalinów Oleśnicki</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>3</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>This cemetery is heavily overgrown by creeping ivy and is located in a very small patch of forest which likely traces the original boundaries of the cemetery. Of the graves that were visible, all were in an advanced state of ruin, and no descriptive nameplates were found.</p>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

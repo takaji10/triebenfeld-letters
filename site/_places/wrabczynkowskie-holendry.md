@@ -43,6 +43,50 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Wrąbczynkowskie Holendry Lutheran Cemetery</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>36</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>Wrąbczynkowskie Holendry cemetery is located on a hill on the western edge of a large area of forest that is west of Zagórów. The condition of the graves is relatively well-preserved, as many are still standing upright, with preserved nameplates.</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?, Sch[?]</td><td></td><td></td><td>metal nameplate that has severely rusted</td></tr>
+<tr><td>[Schmie?], [?]a</td><td>06.04.188[2?]</td><td>14.11.19[??]</td><td></td></tr>
+<tr><td>Celmer, Rudolf (313)</td><td>12.10.1870</td><td>22.02.1927</td><td></td></tr>
+<tr><td>Hefke, Irene</td><td>27.07.1934</td><td>15.[?].193[6?]</td><td></td></tr>
+<tr><td>Hefke, Robert</td><td>01.08.1866</td><td>23[?].04.1939</td><td></td></tr>
+<tr><td>Heider, Wilhelmine geb. Minch</td><td>27.05.1872</td><td>18.02.1929</td><td></td></tr>
+<tr><td>Jeske, Adelgunde geb. Woltmann</td><td>01.01.1886</td><td>23.11.1923</td><td></td></tr>
+<tr><td>Jeske, Ewald</td><td>12.10.1891</td><td>31.12.19[20?]</td><td></td></tr>
+<tr><td>Jeske, Gerhard</td><td>12.10.192[1?]</td><td>[14?].10.192[4?]</td><td></td></tr>
+<tr><td>Müller, Erwin</td><td>[?].05.-</td><td>14.05.[10?]</td><td></td></tr>
+<tr><td>Münch, Kristian</td><td>25.12.1859</td><td>07.09.1932</td><td></td></tr>
+<tr><td>Münch, Martin</td><td>28.09.186[5?]</td><td>[?].11.[1919?]</td><td></td></tr>
+<tr><td>Münch, Pauline geb. Hein</td><td>1[?].03.186[2?]</td><td>05.05.1922</td><td></td></tr>
+<tr><td>Schröter, Karoliene geb. Mundt</td><td>22.11.1854[?]</td><td>14.08.18[8?]2</td><td></td></tr>
+<tr><td>Schröter, Miachael</td><td>23.02.1848</td><td>03.05.1[911?]</td><td></td></tr>
+<tr><td>Weidner, Gottfried</td><td>1843</td><td>19.11.18[9?]5</td><td></td></tr>
+<tr><td>Weidner, Helene</td><td>18[4?]5</td><td>20[?].11.191[9?]</td><td></td></tr>
+<tr><td>Wiesner, Olga</td><td>29.10.1892</td><td>16.08.1940</td><td></td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="lit-caveat">{{ t.cem_gid_note }}</p>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

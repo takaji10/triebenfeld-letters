@@ -526,6 +526,7 @@ en:
   place_forms: Dated forms of the name
   place_on_places: The place in the index of places
   cem_h1: Cemeteries
+  place_cemetery_h2: Cemetery
   places_cem_h2: Cemeteries
   cem_graves: Graves
   cem_visited: Visited
@@ -1085,6 +1086,7 @@ de:
   place_forms: Datierte Namensformen
   place_on_places: Der Ort im Verzeichnis der Orte
   cem_h1: Friedhöfe
+  place_cemetery_h2: Friedhof
   places_cem_h2: Friedhöfe
   cem_graves: Gräber
   cem_visited: Besucht

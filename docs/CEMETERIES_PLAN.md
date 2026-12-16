@@ -1,5 +1,15 @@
 # Plan: the cemeteries
 
+> **Changed 2026-12-16 (the editor: "instead of separate cemetery places, incorporate them into their associated
+> place pages").** A cemetery has no page and no place entry of its own. Its account, headstone table and sources are
+> a **section of the page of the place it belongs to** (address `/places/<place>/#cemetery`, German
+> `/de/orte/<place>/#cemetery`): `pipeline/cemeteries/cemetery_section.py` renders it, `place_pages.py` puts it after
+> the gazetteer's text; `cemetery_pages.py` now writes only the data files (`site/_data/cemeteries*.yml`);
+> `cemetery_redirects.py` sends every old address (`/cemeteries/<slug>/`, `/places/cemeteries/<slug>/` and the
+> German ones) to the place's section. The Places page's cemetery list and its layouts are gone; the map markers
+> of the Places page stay, and link to the section. On a map a cemetery is marked as a **feature of its place**
+> (type Cemetery), not as `cemetery: <slug>`. What follows is the history of the first design.
+
 Status: **built and published 2026-10-26** (the editor's word "Go ahead
 and merge into main and publish"); the five gazetteer entries drafted and
 waiting, the visits' exact date open. The material is the

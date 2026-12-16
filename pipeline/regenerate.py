@@ -141,11 +141,12 @@ MERGED = [
     ('pipeline/build/search_indexes.py', 'search indexes',
      'site/assets/search-*.json and year_min / year_max in site/_data/stats.yml'),
     # The cemeteries (docs/CEMETERIES_PLAN.md): the editor's survey of the
-    # Evangelical cemeteries of the area, a page per cemetery with the
-    # headstones as tables. After the place pages: a cemetery's place link
-    # prefers the place's own page.
-    ('pipeline/cemeteries/cemetery_pages.py --quiet', 'cemetery pages',
-     'site/_cemeteries*/ - the page of each cemetery in cemeteries/'),
+    # Evangelical cemeteries of the area. Since 2026-12-16 a cemetery is a
+    # section of its place's page (place_pages.py writes it, from
+    # cemetery_section.py); this step writes the data the Places page's
+    # map markers and the checks read.
+    ('pipeline/cemeteries/cemetery_pages.py --quiet', 'cemetery data',
+     'site/_data/cemeteries.yml and cemeteries_list.yml'),
     # Each holding's description cites the documents it rests on; this holds
     # every year and sum in it to those documents.
     ('pipeline/review/check_unit_text.py', "holdings' descriptions",

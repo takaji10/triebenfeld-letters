@@ -111,17 +111,15 @@ def build_data(key):
         for it in g.get("maps") or []:
             # absent: true records that the entry says the place is NOT on
             # this map (Myszakówek on Łukom 1766): nothing to find.
-            if (it or {}).get("map") == key and not it.get("absent"):
+            if (it or {}).get("map") == key and not it.get("absent") and not it.get("feature"):
                 find.append({"place": slug, "heading": heading,
                              "form": it.get("form"), "note": it.get("note")})
     # The editor's ten cemeteries (site/_data/cemeteries_list.yml) are offered
     # beside the gazetteer's places (2026-12-02): they are not gazetteer entries,
     # so a label that marks one carries `cemetery: <slug>` and no `place`.
+    # (2026-12-16, the editor: the cemeteries are sections of their places' pages, no places of their own: a
+    # cemetery is marked as a feature of its place, type Cemetery; none is offered here any more)
     cemeteries = []
-    cp = ROOT / "site" / "_data" / "cemeteries_list.yml"
-    if cp.exists():
-        for c in load_yaml(cp) or []:
-            cemeteries.append({"slug": c["slug"], "title": c["title"]})
     labels = []
     lp = ROOT / "maps" / key / "labels.yml"
     if lp.exists():

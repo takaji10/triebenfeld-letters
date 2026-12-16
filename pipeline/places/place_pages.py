@@ -186,6 +186,11 @@ def yaml_str(v):
     return json.dumps(v, ensure_ascii=False)
 
 
+sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'cemeteries'))
+import cemetery_section  # noqa: E402
+CEMS = cemetery_section.by_place()
+
+
 def main():
     quiet = '--quiet' in sys.argv
     estates = {e['slug'] for e in (
@@ -505,6 +510,10 @@ def main():
                     body.append('')
                 body += ['</div>', '{% endraw %}', '']
             body += ['</section>', '']
+            # the place's cemetery of the editor's survey, if it has one: a section of this page
+            # (the editor, 2026-12-16), not a page of its own
+            if slug in CEMS:
+                body += cemetery_section.section_lines(CEMS[slug], lang)
             # the documents that name the place
             # the maps that show the place, above the documents
             body += ['{% include place-maps.html %}', '']

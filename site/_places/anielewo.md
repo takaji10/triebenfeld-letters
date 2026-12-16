@@ -33,6 +33,38 @@ Village southwest of Łukom. Originally named *Kolonia Ingelfingen* and founded 
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Anielewo (Ingelfingen)</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>11 identifiable, a few unidentified</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>This cemetery is located just within the northern edge of the large forest complex that stretches across the southern part of the old Trąbczyn estate through Łazińsk Pierwszy and Łazińsk Drugi and sits on a slightly elevated piece of land. Most of the graves are overgrown with moss, and some are missing their headstones. A large wooden cross (likely installed in recent times) lays on the ground.</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>[?], August</td><td>18[?]</td><td>06.03.[?]</td><td></td></tr>
+<tr><td>[H?]eiser, Elisabet</td><td>14.02.1926</td><td>12.07.1926</td><td></td></tr>
+<tr><td>Lipelt, Karoline</td><td>08.07.1833</td><td>2[?].06.1935</td><td></td></tr>
+<tr><td>Reiser, Reinhard</td><td>17.02.1915</td><td>28.04.1915</td><td></td></tr>
+<tr><td>Schachtschneider, August</td><td></td><td>11.02.192[8?]</td><td>"alt 87 Jahre"</td></tr>
+<tr><td>Schmechel, Kristian</td><td>14.11.1863</td><td>01.07.1928</td><td>"unser Vater"</td></tr>
+<tr><td>Schultz</td><td>1911[?]</td><td>11.8.1915[?]</td><td></td></tr>
+<tr><td>Schultz</td><td>24.12.1908</td><td>28.[?].1932</td><td></td></tr>
+<tr><td>Schwarz, Ludwig</td><td>28.11.1876</td><td>[7?].04.1935</td><td></td></tr>
+<tr><td>Walter, Adolf Otto</td><td></td><td></td><td>"sohn u. bruder"</td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

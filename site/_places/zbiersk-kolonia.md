@@ -35,6 +35,36 @@ hits_docs_count: 0
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Zbiersk Kolonia</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>approximately 10</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>This cemetery is located on the northern edge of a forest complex that is a few square kilometres in area and is east of Stawiszyn. While Zbiersk Kolonia's cemetery is approximately 25 kilometres southeast of the Trąbczyn area, it has been included in this survey of Evangelical cemeteries as some Zelmers from the Trąbczyn area moved to Zbiersk Kolonia and the nearby settlement of Łyczyn. Approximately ten graves were counted, but there may possibly be more. Most graves were damaged, with headstones laying on their sides.</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>—</td><td></td><td></td><td>"Ruhestate der Familie Heinrich"</td></tr>
+<tr><td>[?]</td><td>[?]</td><td>19.01.1[906?]</td><td></td></tr>
+<tr><td>[?]dwill, Paul[?]</td><td>[2?].04.1881</td><td>1[?].01.190[?]</td><td></td></tr>
+<tr><td>Gardke, Daniel</td><td>05.08.1823</td><td>05.11.18[9?]8</td><td>gravestone for "Familje Gardke"</td></tr>
+<tr><td>Heinrich, [Marta?]</td><td>09.02.1895</td><td>15.05.1905</td><td></td></tr>
+<tr><td>Pudewill, August</td><td>[?].07.1854</td><td>14.02.1937</td><td></td></tr>
+<tr><td>Szulc, Gerhardt</td><td>23.[?].193[?]</td><td>2[5?].[?].[?]</td><td></td></tr>
+<tr><td>Weis, Gotlib</td><td>19.09.1838</td><td>26.09.1899</td><td></td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

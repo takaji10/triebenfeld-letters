@@ -33,6 +33,18 @@ Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a 
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Lutherischer Friedhof in Michalinów Oleśnicki</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>3</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>Dieser Friedhof ist stark von kriechendem Efeu überwuchert und liegt in einem sehr kleinen Waldflecken, der vermutlich den ursprünglichen Grenzen des Friedhofs folgt. Von den sichtbaren Gräbern waren alle in fortgeschrittenem Verfall, und es wurden keine nennenden Namensschilder gefunden.</p>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

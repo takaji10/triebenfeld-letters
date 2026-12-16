@@ -34,6 +34,46 @@ Hamlet west of and belonging to Łazińsk Drugi. First mentioned in a 1736 marri
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Huta Łazińska Lutheran Cemetery</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>15</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>This cemetery is well maintained and includes a modern fence that has been installed alongside the road. An information sign was erected by the local Evangelical-Augsburg Parish in Konin in 2018 along with a modern memorial stone and cross placed "in memory of the former German Evangelical fellow citizens."</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
+<tr><td>?</td><td></td><td>1923</td><td></td></tr>
+<tr><td>?, Wanda</td><td>April</td><td></td><td></td></tr>
+<tr><td>?, Rosalie</td><td>15.04.186[?]</td><td>22.12.1938</td><td>Not found when visiting the cemetery in 2023; information taken from "Der evangelische Friedhof in Łazińsk Drugi". — <a class="cem-fn" href="#cem-sources">{{ t.cem_sources_h2 }}</a></td></tr>
+<tr><td>Haupt</td><td></td><td></td><td></td></tr>
+<tr><td>Sch[mechel?], Wilhelmine geb. Steinke</td><td></td><td>15.11.1931</td><td></td></tr>
+<tr><td>Sch[meigel?], Samue[l?]</td><td></td><td>17.01.1936</td><td></td></tr>
+<tr><td>Schmechel, Karl</td><td>01.01.1859</td><td>19.10.1940</td><td></td></tr>
+<tr><td>Schmechel, Pauline</td><td></td><td>04.10.[???]1</td><td></td></tr>
+<tr><td>Schmechel, Selma geb. Gliege</td><td>02.08.1905</td><td>12.07.1947</td><td></td></tr>
+<tr><td>Zich, Härta</td><td>[?].04.1926</td><td>13.05.1927</td><td></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="cem-sources" id="cem-sources">
+<h3>{{ t.cem_sources_h2 }}</h3>
+<ul>
+<li>"Der evangelische Friedhof in Łazińsk Drugi" [The Protestant cemetery in Łazińsk Drugi], Arbeitsgemeinschaft Ostdeutscher Familienforscher (Jürgen Frantz, 31 July 2016) — the article is reserved to the society's registered members. — <a href="https://agoff.de/?p=83943" rel="noopener">agoff.de</a></li>
+</ul>
+</div>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

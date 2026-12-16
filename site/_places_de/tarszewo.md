@@ -33,6 +33,30 @@ Village northeast of Kopojno. Originally named *Kolonia Friedrichsfeld* and foun
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Lutherischer Friedhof in Friedrichsfeld</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>Less than five</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>Der Friedhof in Friedrichsfeld hat wohl auch der nahen Kolonie Adelhof (Chruściki) gedient. Er liegt in einem kleinen sandigen Waldhain nordöstlich von Kopojno. Nur wenige Grabreste sind in einer kleinen Gruppe übrig, überwuchert von Moos und Bäumen, ohne stehende Grabsteine.</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>Hoch, Melida</td><td>1907</td><td>1908</td><td></td></tr>
+<tr><td>Kuk, [Ma?]ria</td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+</div>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}

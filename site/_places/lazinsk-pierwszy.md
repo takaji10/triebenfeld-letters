@@ -31,6 +31,42 @@ Village south of Łazy, the area of the former Trąbczyńskie Stare Olędry. One
 
 </section>
 
+<section class="place-cemetery" id="cemetery">
+<h2>{{ t.place_cemetery_h2 }}</h2>
+<h3>Łazińsk Pierwszy Lutheran Cemetery</h3>
+<dl class="source-facts">
+<div><dt>{{ t.cem_graves }}</dt><dd>7</dd></div>
+<div><dt>{{ t.cem_visited }}</dt><dd>2023</dd></div>
+</dl>
+
+<p>The remains of the cemetery in Łazińsk Pierwszy are preserved on a very small corner piece of land, with a thicket of small trees rising from a hill behind the graves. A closer inspection revealed the remains of one grave in the bush, indicating the possibility of more graves deeper in this area. An information sign has been erected by the local Evangelical-Augsburg Parish in Konin in 2018 along with a modern memorial stone and cross placed "in memory of the former German Evangelical fellow citizens" on a cleared corner portion of the cemetery. The same sign indicated that in the 1930s there were over 180 wooden crosses in the cemetery. Today the land is privately owned.</p>
+
+<div class="cem-table-wrap">
+<h3>{{ t.cem_names_h2 }}</h3>
+
+<table class="cem-table">
+<thead><tr><th>{{ t.cem_th_name }}</th><th>{{ t.cem_th_born }}</th><th>{{ t.cem_th_died }}</th><th>{{ t.cem_th_note }}</th></tr></thead>
+<tbody>
+<tr><td>Hohm, August</td><td>1835</td><td>08.03.1920</td><td></td></tr>
+<tr><td>Hohm, Christine</td><td>1846</td><td>04.05.1921</td><td></td></tr>
+<tr><td>Haupt, August</td><td>26.11.1853</td><td>05.03.1931</td><td></td></tr>
+<tr><td>Rosentreter, Gerhart</td><td>10.10.1940</td><td>05.11.1940</td><td></td></tr>
+<tr><td>Zellmer, Eduard (267)</td><td>27.01.1855</td><td>17.06.1915</td><td>"Er war Kantor 34 Jahre in Lazinsk"</td></tr>
+</tbody>
+</table>
+</div>
+
+<p class="lit-caveat">{{ t.cem_gid_note }}</p>
+
+<div class="cem-sources" id="cem-sources">
+<h3>{{ t.cem_sources_h2 }}</h3>
+<ul>
+<li>The information sign of 2018 and the memorial stone and cross, after Słowiński and Połom (2024), p. 53 — the work stands on the site as a summary of its contents. — <a href="{{ '/literature/slowinskipolom2024/' | relative_url }}">the work's page</a></li>
+</ul>
+</div>
+
+</section>
+
 {% include place-maps.html %}
 
 {% assign p_refs = site.data.references.place[page.place] %}
