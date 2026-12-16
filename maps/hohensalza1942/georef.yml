@@ -8,3 +8,41 @@ mapwarper: null
 width: 8973
 height: 8377
 gcps: []
+fit:
+  transformation: polynomial
+  order: 1
+  n: 30
+  rms_m: 300.48
+  from: marks
+  inverse_rms_px: 35.6
+  residuals_m:
+    mk-hohensalza1942-008: 161.19
+    mk-hohensalza1942-010: 141.66
+    mk-hohensalza1942-012: 283.53
+    mk-hohensalza1942-020: 449.28
+    mk-hohensalza1942-028: 261.25
+    mk-hohensalza1942-038: 228.23
+    mk-hohensalza1942-040: 154.73
+    mk-hohensalza1942-042: 296.96
+    mk-hohensalza1942-044: 237.94
+    mk-hohensalza1942-050: 28.39
+    mk-hohensalza1942-058: 120.44
+    mk-hohensalza1942-062: 14.98
+    mk-hohensalza1942-064: 122.79
+    mk-hohensalza1942-068: 99.25
+    mk-hohensalza1942-070: 378.74
+    mk-hohensalza1942-072: 47.16
+    mk-hohensalza1942-074: 823.95
+    mk-hohensalza1942-076: 658.12
+    mk-hohensalza1942-078: 141.89
+    mk-hohensalza1942-080: 190.79
+    mk-hohensalza1942-082: 191.61
+    mk-hohensalza1942-084: 342.25
+    mk-hohensalza1942-086: 286.18
+    mk-hohensalza1942-088: 291.13
+    mk-hohensalza1942-090: 373.55
+    mk-hohensalza1942-092: 311.45
+    mk-hohensalza1942-094: 107.9
+    mk-hohensalza1942-096: 208.98
+    mk-hohensalza1942-098: 333.51
+    mk-hohensalza1942-116: 113.89

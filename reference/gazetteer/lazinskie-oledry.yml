@@ -79,6 +79,10 @@ maps:
   note: null
   label: trojwiorstowkiloc-157
   feature: cemetery
+- map: hohensalza1942
+  form: Lazinska Kolonja
+  note: null
+  label: hohensalza1942-048
 footnotes: []
 review:
 - 'maps: more than one italic form in the clause of Richter 1843 (Hol. Lazinskie; Michalinów Olędry)'

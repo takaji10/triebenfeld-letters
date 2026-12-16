@@ -75,6 +75,15 @@ maps:
   note: null
   label: trojwiorstowkiloc-131
   feature: cemetery
+- map: hohensalza1942
+  form: Tarszewo
+  note: null
+  label: hohensalza1942-106
+- map: hohensalza1942
+  form: '-'
+  note: null
+  label: hohensalza1942-108
+  feature: cemetery
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 653

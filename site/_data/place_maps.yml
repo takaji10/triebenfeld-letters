@@ -88,6 +88,20 @@ adamierz:
     label: messtischblatt1940-067
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-067.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-124
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -224,6 +238,20 @@ anielewo:
     label: messtischblatt1940-051
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-051.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Anielewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-038
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -359,6 +387,20 @@ augustinow:
     note_de: null
     label: messtischblatt1940-089
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-089.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Augustynów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-080
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -533,6 +575,20 @@ bialobrzeg:
     label: messtischblatt1940-075
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-075.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Bialobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-016
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -668,6 +724,20 @@ bialobrzeg-mlyn:
     note_de: null
     label: trojwiorstowki1880-166
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-166.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Kol. [Kolonia] Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-018
+    crop: null
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -998,6 +1068,20 @@ bukowe:
     label: messtischblatt1940-123
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-123.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Bukowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-044
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -1150,6 +1234,20 @@ chrusciki:
     note_de: null
     label: messtischblatt1940-111
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-111.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Chruściki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-100
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -1420,6 +1518,20 @@ czarnybrod:
     note_de: null
     label: messtischblatt1940-115
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-115.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Czarny Bród
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-112
+    crop: null
     refs: []
   - map: bildplan1944
     cited_as: Bildplan 1944
@@ -1789,6 +1901,20 @@ drzewce:
     label: messtischblatt1940-087
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-087.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-082
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -2034,6 +2160,20 @@ glinianki:
     label: messtischblatt1940-065
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-065.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Glinjanki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-022
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -2160,6 +2300,20 @@ grabina:
     note_de: null
     label: pelzucki1896-014
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-014.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-050
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -2379,6 +2533,20 @@ gradzyn:
     label: messtischblatt1940-055
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-055.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Grądzeń
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-036
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -2551,6 +2719,20 @@ huta-lukomska:
     label: messtischblatt1940-053
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-053.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Łukomska Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-034
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -2717,6 +2899,20 @@ huta-trabczynska:
     note_de: null
     label: messtischblatt1940-015
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-015.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Trąbczyńska Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-054
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -2989,6 +3185,20 @@ imielno:
     note_de: null
     label: messtischblatt1940-125
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-125.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-076
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -3522,6 +3732,20 @@ kopojno:
     label: messtischblatt1940-109
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-109.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Kopojno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-098
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -3743,6 +3967,20 @@ kosciolkow:
     label: messtischblatt1940-081
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-081.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Kościołków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-078
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -3856,6 +4094,20 @@ koszelewska-laka:
     note_de: null
     label: messtischblatt1940-057
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-057.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Koszelewska Łąka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-032
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4040,6 +4292,20 @@ lazinskie-oledry:
     note_de: null
     label: messtischblatt1940-021
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-021.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Lazinska Kolonja
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-048
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4263,6 +4529,20 @@ lazy-trabczyn:
     note_de: null
     label: messtischblatt1940-011
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-011.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Lazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-064
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4522,6 +4802,20 @@ lomow:
     label: messtischblatt1940-049
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-049.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Łomowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-040
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -4669,6 +4963,20 @@ ludwigslust:
     note_de: null
     label: messtischblatt1940-023
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-023.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Mł. Las
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-102
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4844,6 +5152,20 @@ lukom:
     note_de: null
     label: messtischblatt1940-121
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-121.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-042
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5084,6 +5406,20 @@ malgorzatow:
     label: mapadrogi1890-024
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-024.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Vw Małgorzatów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-074
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -5180,6 +5516,20 @@ maradz:
     note_de: null
     label: messtischblatt1940-025
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-025.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Maradz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-114
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5318,6 +5668,20 @@ mariantow:
     note_de: null
     label: messtischblatt1940-041
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-041.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Marjantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-068
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5517,6 +5881,20 @@ michalinow-oledry:
     label: messtischblatt1940-027
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-027.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Hol. [Holendry] Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-056
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -5669,6 +6047,20 @@ michalinow-olesnicki:
     note_de: null
     label: messtischblatt1940-091
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-091.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Michalinów Oleśnicki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-084
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5904,6 +6296,20 @@ myszakow:
     label: messtischblatt1940-063
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-063.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Myszaków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-028
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -6023,6 +6429,20 @@ myszakowek:
     note_de: null
     label: messtischblatt1940-061
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-061.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Myszakówek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-026
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -6261,6 +6681,20 @@ nowawies-trabczyn:
     label: messtischblatt1940-095
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-095.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Nowa Wieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-070
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -6411,6 +6845,20 @@ olchowo:
     note_de: null
     label: messtischblatt1940-103
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-103.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Olchowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-104
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -6608,14 +7056,14 @@ olesnica:
     cited_as: Hohensalza 1942
     year: 1942
     in_project: false
-    form: Erlenbruch
+    form: Erlenbruch (Olesnica)
     feature: null
     feature_en: null
     feature_de: null
     feature_gloss: null
     note: renamed to during Nazi Germany occupation
     note_de: null
-    label: null
+    label: hohensalza1942-088
     crop: null
     refs: []
   - map: slupca1957
@@ -6760,6 +7208,20 @@ orlina-duza:
     note_de: null
     label: trojwiorstowki1880-176
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-176.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Orlina Duża
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-110
+    crop: null
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -6948,6 +7410,20 @@ osiny:
     note_de: null
     label: messtischblatt1940-005
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-005.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-058
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -7169,6 +7645,20 @@ podbiel:
     note_de: null
     label: messtischblatt1940-039
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-039.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Podbiel
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-092
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -7470,6 +7960,20 @@ przybyslaw:
     note_de: null
     label: messtischblatt1940-008
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-008.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Przybysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-062
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -8155,6 +8659,20 @@ skokum:
     label: messtischblatt1940-101
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-101.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-096
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -8314,6 +8832,20 @@ smoleniec:
     label: messtischblatt1940-059
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-059.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-030
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -8438,6 +8970,20 @@ stanislawow:
     note_de: null
     label: messtischblatt1940-031
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-031.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Stanisławów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-066
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -8603,6 +9149,20 @@ stawisko:
     label: messtischblatt1940-047
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-047.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-046
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -8767,6 +9327,20 @@ studzianka:
     note_de: null
     label: messtischblatt1940-119
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-119.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-120
+    crop: null
     refs: []
   - map: bildplan1944
     cited_as: Bildplan 1944
@@ -8983,6 +9557,20 @@ swiatniki:
     label: messtischblatt1940-113
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-113.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Swiątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-094
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -9155,6 +9743,20 @@ szetlew:
     note_de: null
     label: messtischblatt1940-037
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-037.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-118
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -9384,6 +9986,20 @@ szetlewek:
     note_de: null
     label: messtischblatt1940-033
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-033.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-116
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -9658,6 +10274,20 @@ tarszewo:
     label: messtischblatt1940-107
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-107.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Tarszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-106
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -9699,6 +10329,20 @@ tarszewo:
     note_de: null
     label: trojwiorstowki1880-168
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-168.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-108
+    crop: null
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -9893,14 +10537,14 @@ trabczyn:
     cited_as: Hohensalza 1942
     year: 1942
     in_project: false
-    form: Drommin
+    form: Drommin (Trąbczyn)
     feature: null
     feature_en: null
     feature_de: null
     feature_gloss: null
     note: Renamed to during Nazi Germany occupation
     note_de: null
-    label: null
+    label: hohensalza1942-090
     crop: null
     refs: []
   - map: slupca1957
@@ -10395,6 +11039,20 @@ wincentowo:
     label: messtischblatt1940-002
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-002.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Wincentowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-060
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -10518,6 +11176,20 @@ wlodzimirow:
     note_de: null
     label: messtischblatt1940-045
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-045.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-052
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -10758,6 +11430,20 @@ wrabczyn:
     note_de: null
     label: messtischblatt1940-077
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-077.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-010
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -11008,6 +11694,20 @@ wrabczynek:
     label: messtischblatt1940-073
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-073.jpg
     refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-012
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -11138,6 +11838,20 @@ wrabczynek-dwor:
     note_de: null
     label: messtischblatt1940-071
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-071.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Wrąbczynek-Dwór
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-014
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -11304,6 +12018,20 @@ wrabczynkowskie-holendry:
     note_de: null
     label: messtischblatt1940-069
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-069.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Wrąbczynkowskie Holendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-020
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -11497,6 +12225,20 @@ wymyslow:
     note_de: null
     label: messtischblatt1940-105
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-105.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-008
+    crop: null
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -11742,14 +12484,14 @@ zagorowo:
     cited_as: Hohensalza 1942
     year: 1942
     in_project: false
-    form: Hinterberg
+    form: Hinterberg (Zagorow)
     feature: null
     feature_en: null
     feature_de: null
     feature_gloss: null
     note: renamed to during Nazi Germany occupation
     note_de: null
-    label: null
+    label: hohensalza1942-086
     crop: null
     refs: []
   - map: slupca1957
@@ -11984,6 +12726,20 @@ zalesie:
     note_de: null
     label: messtischblatt1940-093
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-093.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: false
+    form: Zalesie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-072
+    crop: null
     refs: []
   - map: ams1962
     cited_as: Army Map Service 1962

@@ -26,3 +26,8 @@ Folded and stained (brown marks south-west of Konin); two punch holes at the lef
   brackets.
 - **To do:** the editor's marks; the sheet's Zeichenerklärung and title block as "Texts on the sheet" (transcribed
   from the full image, read twice, English and German); the slug and the short form are the register's old placeholder.
+
+## The editor's marks (2026-12-16, labels_hohensalza1942_20261216-1616.json)
+
+- **Imported**: 58 labels (the first for this map): 56 places, one tavern-less cemetery symbol at Tarszewo (point only), and the forester's district office of Zdżary (`Oberförsterei Zdżary`, a new place, no gazetteer entry yet). The forms are the editor's (Polish forms for the villages, the German printed forms for the three wartime names: Hinterberg (Zagorow), Erlenbruch (Olesnica), Drommin (Trąbczyn)); the gazetteer's three items for this map now carry those forms.
+- **Fit from the marks alone**: 30 marks of places with coordinates, order 1, RMS 300 m (the sheet is 1:100 000); the largest misfits are Małgorzatów (824 m), Imielno (658 m) and Wrąbczynkowskie Holendry (449 m): possibly marks on another place of the same name or a drawn offset, not corrected. Tiles and georef.json in `triebenfeld-maps-2`.

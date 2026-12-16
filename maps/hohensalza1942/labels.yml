@@ -1,0 +1,1084 @@
+# The editor's marks on the map hohensalza1942, from the labelling page, imported from
+# labels_hohensalza1942_20261216-1616.json on 2026-12-16 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: hohensalza1942
+width: 8973
+height: 8377
+saved: '2026-12-16T15:16:05.609Z'
+labels:
+- id: hohensalza1942-008
+  role: place
+  place: wymyslow
+  new_place: null
+  form: Wymysłów
+  point: [2769, 5254]
+  trace:
+  - [2749, 5283]
+  - [2884, 5280]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-010
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [2405, 5382]
+  trace:
+  - [2295, 5336]
+  - [2474, 5336]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-012
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrąbczynek
+  point: [2138, 5274]
+  trace:
+  - [2087, 5236]
+  - [2329, 5235]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-014
+  role: place
+  place: wrabczynek-dwor
+  new_place: null
+  form: Wrąbczynek-Dwór
+  point: [2072, 5359]
+  trace:
+  - [2085, 5234]
+  - [2376, 5235]
+  - [1940, 5404]
+  - [2102, 5407]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-016
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Bialobrzeg
+  point: [1878, 5264]
+  trace:
+  - [1842, 5245]
+  - [2028, 5254]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-018
+  role: place
+  place: bialobrzeg-mlyn
+  new_place: null
+  form: Kol. Białobrzeg
+  point: [1611, 5337]
+  trace:
+  - [1640, 5331]
+  - [1884, 5327]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-020
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Wrąbczynkowskie Holendry
+  point: [1911, 5506]
+  trace:
+  - [1762, 5469]
+  - [2073, 5475]
+  - [1776, 5554]
+  - [1959, 5563]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-022
+  role: place
+  place: glinianki
+  new_place: null
+  form: Glinjanki
+  point: [1714, 5751]
+  trace:
+  - [1611, 5791]
+  - [1735, 5786]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-026
+  role: place
+  place: myszakowek
+  new_place: null
+  form: Myszakówek
+  point: [1830, 5800]
+  trace:
+  - [1787, 5768]
+  - [1986, 5766]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-028
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszaków
+  point: [1947, 5801]
+  trace:
+  - [1907, 5840]
+  - [2083, 5844]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-030
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoleniec
+  point: [1824, 6010]
+  trace:
+  - [1780, 5990]
+  - [1940, 5991]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-032
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: Koszelewska Łąka
+  point: [1785, 6093]
+  trace:
+  - [1712, 6143]
+  - [1949, 6151]
+  - [1702, 6172]
+  - [1819, 6179]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-034
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Łukomska Huta
+  point: [2070, 6067]
+  trace:
+  - [2011, 6048]
+  - [2182, 6050]
+  - [2097, 6078]
+  - [2187, 6084]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-036
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grądzeń
+  point: [2129, 6190]
+  trace:
+  - [2057, 6166]
+  - [2191, 6169]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-038
+  role: place
+  place: anielewo
+  new_place: null
+  form: Anielewo
+  point: [2014, 6260]
+  trace:
+  - [1934, 6244]
+  - [2084, 6240]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-040
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomowo
+  point: [2363, 6072]
+  trace:
+  - [2273, 6120]
+  - [2398, 6118]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-042
+  role: place
+  place: lukom
+  new_place: null
+  form: Łukom
+  point: [2282, 5920]
+  trace:
+  - [2290, 5953]
+  - [2393, 5953]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-044
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukowo
+  point: [2467, 5926]
+  trace:
+  - [2414, 5967]
+  - [2562, 5964]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-046
+  role: place
+  place: stawisko
+  new_place: null
+  form: Stawisko
+  point: [2505, 6195]
+  trace:
+  - [2447, 6167]
+  - [2562, 6166]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-048
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Lazinska Kolonja
+  point: [2887, 6302]
+  trace:
+  - [2642, 6338]
+  - [3187, 6339]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-050
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [2855, 6150]
+  trace:
+  - [2717, 6160]
+  - [2837, 6159]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-052
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: Włodzimirów
+  point: [2673, 6034]
+  trace:
+  - [2631, 6098]
+  - [2848, 6100]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-054
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: Trąbczyńska Huta
+  point: [3038, 6253]
+  trace:
+  - [2939, 6201]
+  - [3178, 6201]
+  - [3038, 6254]
+  - [3130, 6256]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-056
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Hol. Michalinów
+  point: [3078, 6052]
+  trace:
+  - [3040, 6047]
+  - [3115, 6046]
+  - [2987, 6072]
+  - [3183, 6078]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-058
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [2983, 5970]
+  trace:
+  - [2931, 6004]
+  - [3032, 6007]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-060
+  role: place
+  place: wincentowo
+  new_place: null
+  form: Wincentowo
+  point: [3007, 5901]
+  trace:
+  - [2926, 5929]
+  - [3085, 5938]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-062
+  role: place
+  place: przybyslaw
+  new_place: null
+  form: Przybysław
+  point: [3094, 5884]
+  trace:
+  - [3028, 5881]
+  - [3193, 5883]
+  height: 20
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-064
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Lazy
+  point: [3135, 5979]
+  trace:
+  - [3082, 5954]
+  - [3174, 5959]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-066
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Stanisławów
+  point: [3373, 6139]
+  trace:
+  - [3218, 6136]
+  - [3376, 6139]
+  - [3335, 6174]
+  - [3433, 6171]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-068
+  role: place
+  place: mariantow
+  new_place: null
+  form: Marjantów
+  point: [3301, 5905]
+  trace:
+  - [3265, 5884]
+  - [3465, 5887]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-070
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowa Wieś
+  point: [3001, 5752]
+  trace:
+  - [2902, 5808]
+  - [3046, 5815]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-072
+  role: place
+  place: zalesie
+  new_place: null
+  form: Zalesie
+  point: [2968, 5721]
+  trace:
+  - [2978, 5707]
+  - [3085, 5710]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-074
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Vw Małgorzatów
+  point: [2177, 5812]
+  trace:
+  - [2152, 5771]
+  - [2193, 5776]
+  - [2112, 5790]
+  - [2285, 5798]
+  height: 20
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-076
+  role: place
+  place: imielno
+  new_place: null
+  form: Imielno
+  point: [2310, 5790]
+  trace:
+  - [2326, 5809]
+  - [2457, 5810]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-078
+  role: place
+  place: kosciolkow
+  new_place: null
+  form: Kościołków
+  point: [2446, 5525]
+  trace:
+  - [2267, 5563]
+  - [2469, 5564]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-080
+  role: place
+  place: augustinow
+  new_place: null
+  form: Augustynów
+  point: [2544, 5816]
+  trace:
+  - [2500, 5762]
+  - [2625, 5762]
+  - [2573, 5827]
+  - [2739, 5832]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-082
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [2670, 5757]
+  trace:
+  - [2692, 5704]
+  - [2855, 5707]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-084
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Michalinów Oleśnicki
+  point: [2760, 5871]
+  trace:
+  - [2612, 5905]
+  - [2828, 5903]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-086
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Hinterberg (Zagorow)
+  point: [2722, 5426]
+  trace:
+  - [2584, 5353]
+  - [2833, 5351]
+  - [2568, 5497]
+  - [2793, 5497]
+  height: 60
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-088
+  role: place
+  place: olesnica
+  new_place: null
+  form: Erlenbruch (Olesnica)
+  point: [2966, 5445]
+  trace:
+  - [2884, 5408]
+  - [3131, 5407]
+  - [2919, 5520]
+  - [3115, 5517]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-090
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Drommin (Trąbczyn)
+  point: [3223, 5778]
+  trace:
+  - [3111, 5656]
+  - [3294, 5658]
+  - [3085, 5825]
+  - [3315, 5826]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-092
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiel
+  point: [3475, 5796]
+  trace:
+  - [3471, 5810]
+  - [3596, 5812]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-094
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swiątniki
+  point: [3794, 5614]
+  trace:
+  - [3644, 5605]
+  - [3788, 5601]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-096
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokum
+  point: [3225, 5466]
+  trace:
+  - [3226, 5527]
+  - [3384, 5521]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-098
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [3464, 5435]
+  trace:
+  - [3425, 5395]
+  - [3585, 5397]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-100
+  role: place
+  place: chrusciki
+  new_place: null
+  form: Chruściki
+  point: [3575, 5474]
+  trace:
+  - [3605, 5480]
+  - [3767, 5480]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-102
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Mł. Las
+  point: [3186, 5331]
+  trace:
+  - [3140, 5355]
+  - [3231, 5353]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-104
+  role: place
+  place: olchowo
+  new_place: null
+  form: Olchowo
+  point: [3233, 5265]
+  trace:
+  - [3181, 5232]
+  - [3314, 5229]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-106
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Tarszewo
+  point: [3591, 5262]
+  trace:
+  - [3582, 5242]
+  - [3727, 5236]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-108
+  role: place
+  place: tarszewo
+  new_place: null
+  form: '-'
+  point: [3567, 5367]
+  trace:
+  - [3555, 5377]
+  - [3579, 5379]
+  height: 20
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: hohensalza1942-110
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: Orlina Duża
+  point: [2877, 6731]
+  trace:
+  - [2767, 6714]
+  - [2898, 6714]
+  - [2897, 6747]
+  - [2978, 6752]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-112
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarny Bród
+  point: [3224, 6544]
+  trace:
+  - [3177, 6485]
+  - [3303, 6487]
+  - [3226, 6534]
+  - [3322, 6535]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-114
+  role: place
+  place: maradz
+  new_place: null
+  form: Maradz
+  point: [3301, 6277]
+  trace:
+  - [3325, 6290]
+  - [3449, 6292]
+  height: 20
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-116
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [3562, 6058]
+  trace:
+  - [3555, 6100]
+  - [3733, 6101]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-118
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlew
+  point: [3539, 5892]
+  trace:
+  - [3472, 5934]
+  - [3607, 5942]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-120
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studzienka
+  point: [2482, 6600]
+  trace:
+  - [2322, 6623]
+  - [2492, 6624]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-122
+  role: place
+  place: null
+  new_place: Zdżary
+  form: Oberförsterei Zdżary
+  point: [1798, 5697]
+  trace:
+  - [1829, 5707]
+  - [1989, 5707]
+  - [1936, 5735]
+  - [2025, 5732]
+  height: 20
+  shows: foresters-house
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: hohensalza1942-124
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [1876, 5627]
+  trace:
+  - [1918, 5648]
+  - [2061, 5649]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
