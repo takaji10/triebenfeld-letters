@@ -453,7 +453,7 @@ bialobrzeg:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Бялооржег[?]ъ
+    form: Бялобржегъ
     feature: null
     feature_en: null
     feature_de: null
@@ -3372,7 +3372,7 @@ kopojno:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Коноино
+    form: Копойно
     feature: null
     feature_en: null
     feature_de: null
@@ -5211,7 +5211,7 @@ mariantow:
     cited_as: Trójwiorstówki (LoC)
     year: null
     in_project: false
-    form: Мар[?]антовъ
+    form: Маріантовъ
     feature: null
     feature_en: null
     feature_de: null
@@ -8996,20 +8996,6 @@ swiatniki:
     note_de: null
     label: slupca1957-157
     crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
-    refs: []
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Къ Свіонтн.
-    feature: unknown
-    feature_en: Unknown
-    feature_de: Unbekannt
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-133
-    crop: null
     refs: []
   maps_on_site:
   - map: vonpfau1770

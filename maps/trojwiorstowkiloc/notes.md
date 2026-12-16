@@ -137,3 +137,5 @@ The two 1:126 000 sheets carry many unnamed features (Госп. д., Ф., Кл.,
   its first word is К + ъ-like letter without a full stop, where the six Кл. labels are К + л + stop; it stands
   by the road into Świątniki; the German print has only "Sroiątn." Awaiting the editor's word on retyping it
   (Other, with a note) and taking it off Świątniki's feature list.
+
+- **2026-12-16, the editor settled**: 004 Копойно, 032 Бялобржегъ, 094 Маріантовъ, 102 Р. Чарна Струга, 100 Гаіовы (all `form_map_conf: high`); the road-direction label "Къ Свіонтн." was removed (labels, gazetteer item, crop). Five readings (Białobrzeg Młyn, Adamierz, Smoleniec, Dziadolina, Przybysław) went to the editor on a spot sheet (review/maps/ru-spot-1/, answers downloaded as ru_spot_1_<date>.json); at the sheet's larger size Claude reads Dziadolina as Ус. Дядолина and Przybysław as Ф. Прибыславъ. **A label is named by its place and kind to the editor, never by its number** (the editor cannot see the numbers).

@@ -31,9 +31,9 @@ labels:
   role: place
   place: kopojno
   new_place: null
-  form: Коноино
+  form: Копойно
   form_standard: Kopojno
-  form_map_conf: low
+  form_map_conf: high
   point: [4537, 4091]
   trace:
   - [4552, 4108]
@@ -312,9 +312,9 @@ labels:
   role: place
   place: bialobrzeg
   new_place: null
-  form: Бялооржег[?]ъ
+  form: Бялобржегъ
   form_standard: Białobrzeg
-  form_map_conf: low
+  form_map_conf: high
   point: [3318, 3742]
   trace:
   - [3265, 3721]
@@ -933,9 +933,9 @@ labels:
   role: place
   place: mariantow
   new_place: null
-  form: Мар[?]антовъ
+  form: Маріантовъ
   form_standard: Mariantów
-  form_map_conf: low
+  form_map_conf: high
   point: [4361, 4435]
   trace:
   - [4318, 4466]
@@ -995,7 +995,7 @@ labels:
   new_place: null
   form: Гаіовы
   form_standard: Gajowy
-  form_map_conf: medium
+  form_map_conf: high
   point: [4335, 4639]
   trace:
   - [4295, 4654]
@@ -1015,7 +1015,7 @@ labels:
   new_place: null
   form: Р. Чарна Струга
   form_standard: Czarna Struga
-  form_map_conf: low
+  form_map_conf: high
   point: [4510, 4795]
   trace:
   - [4531, 4873]
@@ -1317,27 +1317,6 @@ labels:
   - [4639, 4069]
   height: 20
   shows: cemetery
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
-  feature: true
-- id: trojwiorstowkiloc-133
-  role: place
-  place: swiatniki
-  new_place: null
-  form: Къ Свіонтн.
-  form_standard: K[c/l?]. Sviontn.
-  form_map_conf: low
-  point: [4792, 4164]
-  trace:
-  - [4773, 4189]
-  - [4928, 4190]
-  height: 20
-  shows: unknown
   note: null
   refs: null
   letter: null
