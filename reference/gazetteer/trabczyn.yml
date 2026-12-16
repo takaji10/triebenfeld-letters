@@ -94,6 +94,16 @@ maps:
   form: Trąbczyn
   note: null
   label: trojwiorstowkiloc-090
+- map: trojwiorstowki1880
+  form: Trąbczyn
+  note: null
+  label: trojwiorstowki1880-136
+  feature: manor
+- map: trojwiorstowki1880
+  form: Z.O.
+  note: null
+  label: trojwiorstowki1880-138
+  feature: brickworks
 footnotes:
 - n: 81
   text: Zakrzewski, vol. 1, No. 222

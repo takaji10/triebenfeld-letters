@@ -12,9 +12,7 @@ location:
   precision: identified
   lat: 52.1575
   lon: 17.934722
-text_en: Hamlet southeast of and belonging to Oleśnica. Likely the site of a previous
-  folwark. Likely appeared in the later half of the 20th century (not present on Słupca
-  1957).
+text_en: Hamlet southeast of and belonging to Oleśnica. Likely the site of a previous folwark. Likely appeared in the later half of the 20th century (not present on Słupca 1957).
 names:
 - form: Oleśnica-Folwark
   year: null
@@ -25,5 +23,9 @@ maps:
 - map: slupca1957
   form: null
   note: Likely appeared in the later half of the 20th century (not present on
+- map: trojwiorstowki1880
+  form: M.H.
+  note: null
+  label: trojwiorstowki1880-170
 footnotes: []
 review: []

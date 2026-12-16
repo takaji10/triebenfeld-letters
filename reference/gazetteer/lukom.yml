@@ -76,6 +76,11 @@ maps:
   form: Łukom
   note: null
   label: trojwiorstowkiloc-046
+- map: trojwiorstowki1880
+  form: H.H.
+  note: null
+  label: trojwiorstowki1880-162
+  feature: manor
 footnotes:
 - n: 42
   text: Zakrzewski, vol. 1, No. 222

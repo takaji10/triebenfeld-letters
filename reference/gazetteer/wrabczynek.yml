@@ -79,6 +79,16 @@ maps:
   form: Wrąbczynek
   note: null
   label: trojwiorstowkiloc-028
+- map: trojwiorstowki1880
+  form: H.H.
+  note: null
+  label: trojwiorstowki1880-158
+  feature: manor
+- map: trojwiorstowki1880
+  form: Wg.
+  note: null
+  label: trojwiorstowki1880-164
+  feature: distillery
 footnotes:
 - n: 109
   text: Zakrzewski, vol. 1, No. 20

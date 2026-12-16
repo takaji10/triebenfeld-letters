@@ -67,6 +67,11 @@ maps:
   form: Bukowe
   note: null
   label: trojwiorstowkiloc-048
+- map: trojwiorstowki1880
+  form: M.H.
+  note: null
+  label: trojwiorstowki1880-146
+  feature: folwark
 footnotes:
 - n: 6
   text: Chodyła 70

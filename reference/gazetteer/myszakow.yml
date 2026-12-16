@@ -89,6 +89,11 @@ maps:
   form: Myszaków
   note: null
   label: trojwiorstowkiloc-038
+- map: trojwiorstowki1880
+  form: M.H.
+  note: null
+  label: trojwiorstowki1880-150
+  feature: folwark
 footnotes:
 - n: 49
   text: Chodyła 70

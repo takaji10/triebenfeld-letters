@@ -655,6 +655,20 @@ bialobrzeg-mlyn:
     label: reymann1834-112
     crop: /assets/maps/crops/reymann1834/reymann1834-112.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: G. [Gehöft] Białobrzski
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-166
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-166.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -668,6 +682,9 @@ bialobrzeg-mlyn:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-112
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-166
 bieganszczyzna:
   appearances:
   - map: richter1843
@@ -1008,6 +1025,20 @@ bukowe:
     note_de: null
     label: ams1962-037
     crop: /assets/maps/crops/ams1962/ams1962-037.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. [Meierhof]
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-146
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-146.jpg
     refs: []
   maps_on_site:
   - map: gilly1802
@@ -1771,6 +1802,20 @@ drzewce:
     note_de: null
     label: ams1962-047
     crop: /assets/maps/crops/ams1962/ams1962-047.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: H.H. [Herrenhaus]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-178
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-178.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -2917,6 +2962,20 @@ imielno:
     label: trojwiorstowki1880-080
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-080.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. [Meierhof]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-152
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-152.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -3463,6 +3522,20 @@ kopojno:
     label: ams1962-125
     crop: /assets/maps/crops/ams1962/ams1962-125.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: H.H. [Herrenhaus]
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-172
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-172.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -3953,6 +4026,20 @@ lazinskie-oledry:
     note_de: null
     label: ams1962-065
     crop: /assets/maps/crops/ams1962/ams1962-065.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-144
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-144.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -4729,6 +4816,20 @@ lukom:
     note_de: null
     label: ams1962-035
     crop: /assets/maps/crops/ams1962/ams1962-035.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: H.H. [Herrenhaus]
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-162
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-162.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -5513,6 +5614,20 @@ michalinow-olesnicki:
     label: ams1962-049
     crop: /assets/maps/crops/ams1962/ams1962-049.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Fr. [Friedhof]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-148
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-148.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -5718,6 +5833,20 @@ myszakow:
     note_de: null
     label: ams1962-009
     crop: /assets/maps/crops/ams1962/ams1962-009.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. [Meierhof]
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-150
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-150.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -6455,6 +6584,20 @@ olesnica:
     label: ams1962-095
 olesnica-folwark:
   appearances:
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. [Meierhof]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-170
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-170.jpg
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -6470,9 +6613,46 @@ olesnica-folwark:
     crop: null
     refs: []
   maps_on_site:
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-170
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
+orlina-duza:
+  appearances:
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Orliny Duże
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-176
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-176.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Fr. [Friedhof]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-142
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-142.jpg
+    refs: []
+  maps_on_site:
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-176
 osiny:
   appearances:
   - map: trojwiorstowkiloc
@@ -9065,6 +9245,20 @@ szetlewek:
     label: ams1962-081
     crop: /assets/maps/crops/ams1962/ams1962-081.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. [Meierhof]
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-140
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-140.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -9310,6 +9504,20 @@ tarszewo:
     label: slupca1957-190
     crop: /assets/maps/crops/slupca1957/slupca1957-190.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Fr. [Friedhof]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-168
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-168.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -9540,6 +9748,34 @@ trabczyn:
     note_de: null
     label: ams1962-087
     crop: /assets/maps/crops/ams1962/ams1962-087.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Z.O. [Ziegelofen]
+    feature: brickworks
+    feature_en: Brickworks
+    feature_de: Ziegelei
+    feature_gloss: ziegelei
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-138
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-138.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Trąbczyn
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-136
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-136.jpg
     refs: []
   maps_on_site:
   - map: blaeu1665
@@ -10327,6 +10563,20 @@ wrabczyn:
     label: ams1962-103
     crop: /assets/maps/crops/ams1962/ams1962-103.jpg
     refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: M.H. [Meierhof]
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-156
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-156.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -10547,6 +10797,34 @@ wrabczynek:
     note_de: null
     label: ams1962-109
     crop: /assets/maps/crops/ams1962/ams1962-109.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Wg. [Weingeist]
+    feature: distillery
+    feature_en: Distillery
+    feature_de: Brennerei
+    feature_gloss: gorzelnia
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-164
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-164.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: H.H. [Herrenhaus]
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-158
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-158.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -11235,6 +11513,48 @@ zagorowo:
     note_de: null
     label: ams1962-093
     crop: /assets/maps/crops/ams1962/ams1962-093.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Z.O. [Ziegelofen]
+    feature: brickworks
+    feature_en: Brickworks
+    feature_de: Ziegelei
+    feature_gloss: ziegelei
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-174
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-174.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Jsr. Fr. [Israelitischer Friedhof]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-154
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-154.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: Fr. [Friedhof]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-160
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-160.jpg
     refs: []
   maps_on_site:
   - map: blaeu1665

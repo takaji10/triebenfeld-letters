@@ -65,6 +65,11 @@ maps:
   form: Kolonia Friedrichsfeld
   note: null
   label: trojwiorstowkiloc-002
+- map: trojwiorstowki1880
+  form: Fr.
+  note: null
+  label: trojwiorstowki1880-168
+  feature: cemetery
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 653

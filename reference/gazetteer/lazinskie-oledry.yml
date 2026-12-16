@@ -69,6 +69,11 @@ maps:
   form: Łazińskie Olędry
   note: null
   label: trojwiorstowkiloc-062
+- map: trojwiorstowki1880
+  form: '-'
+  note: null
+  label: trojwiorstowki1880-144
+  feature: cemetery
 footnotes: []
 review:
 - 'maps: more than one italic form in the clause of Richter 1843 (Hol. Lazinskie; Michalinów Olędry)'

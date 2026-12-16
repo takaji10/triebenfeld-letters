@@ -18186,8 +18186,8 @@ trojwiorstowki1880:
   width: 9763
   height: 7173
   rms_m: 187.92
-  n_labels: 55
-  n_places: 55
+  n_labels: 77
+  n_places: 58
   labels:
   - id: trojwiorstowki1880-003
     role: place
@@ -19614,6 +19614,578 @@ trojwiorstowki1880:
     lon: 17.963006
     refs: []
     sort_name: Forester's house southwest of Stanisławów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-136
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Trąbczyn
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5501
+    - 5333
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-136.jpg
+    lat: 52.139599
+    lon: 17.964184
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-138
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Z.O.
+    shows: brickworks
+    shows_en: Brickworks
+    shows_de: Ziegelei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5456
+    - 5304
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-138.jpg
+    lat: 52.141133
+    lon: 17.958421
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-140
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: M.H.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5737
+    - 5647
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-140.jpg
+    lat: 52.119965
+    lon: 17.997601
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-142
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Fr.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4960
+    - 6193
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-142.jpg
+    lat: 52.071495
+    lon: 17.91873
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-144
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4953
+    - 5787
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-144.jpg
+    lat: 52.10048
+    lon: 17.909917
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-146
+    role: place
+    place: bukowe
+    place_name: Bukowe
+    name: null
+    form: M.H.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4630
+    - 5361
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-146.jpg
+    lat: 52.127084
+    lon: 17.864255
+    refs: []
+    sort_name: Bukowe
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-148
+    role: place
+    place: michalinow-olesnicki
+    place_name: Emilienheim (Michalinów Oleśnicki)
+    name: null
+    form: Fr.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4859
+    - 5343
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-148.jpg
+    lat: 52.131136
+    lon: 17.890318
+    refs: []
+    sort_name: Emilienheim (Michalinów Oleśnicki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-150
+    role: place
+    place: myszakow
+    place_name: Myszaków
+    name: null
+    form: M.H.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4179
+    - 5101
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-150.jpg
+    lat: 52.140258
+    lon: 17.807099
+    refs: []
+    sort_name: Myszaków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-152
+    role: place
+    place: imielno
+    place_name: Imielno
+    name: null
+    form: M.H.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4549
+    - 5115
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-152.jpg
+    lat: 52.14372
+    lon: 17.85006
+    refs: []
+    sort_name: Imielno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-154
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Jsr. Fr.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: Jewish cemetery
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4684
+    - 5040
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-154.jpg
+    lat: 52.150719
+    lon: 17.864155
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-156
+    role: place
+    place: wrabczyn
+    place_name: Wrąbczyn
+    name: null
+    form: M.H.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4665
+    - 4833
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-156.jpg
+    lat: 52.165311
+    lon: 17.857881
+    refs: []
+    sort_name: Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-158
+    role: place
+    place: wrabczynek
+    place_name: Wrąbczynek
+    name: null
+    form: H.H.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4248
+    - 4558
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-158.jpg
+    lat: 52.179969
+    lon: 17.804353
+    refs: []
+    sort_name: Wrąbczynek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-160
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Fr.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4908
+    - 4957
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-160.jpg
+    lat: 52.159365
+    lon: 17.88836
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-162
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: H.H.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4435
+    - 5322
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-162.jpg
+    lat: 52.127524
+    lon: 17.84099
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-164
+    role: place
+    place: wrabczynek
+    place_name: Wrąbczynek
+    name: null
+    form: Wg.
+    shows: distillery
+    shows_en: Distillery
+    shows_de: Brennerei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4332
+    - 4584
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-164.jpg
+    lat: 52.179121
+    lon: 17.814556
+    refs: []
+    sort_name: Wrąbczynek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-166
+    role: place
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
+    form: G. Białobrzski
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3799
+    - 4539
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-166.jpg
+    lat: 52.175912
+    lon: 17.75218
+    refs: []
+    sort_name: Białobrzeg Młyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-168
+    role: place
+    place: tarszewo
+    place_name: Kolonia Friedrichsfeld (Tarszewo)
+    name: null
+    form: Fr.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5867
+    - 5018
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-168.jpg
+    lat: 52.166569
+    lon: 18.000196
+    refs: []
+    sort_name: Kolonia Friedrichsfeld (Tarszewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-170
+    role: place
+    place: olesnica-folwark
+    place_name: Oleśnica-Folwark
+    name: null
+    form: M.H.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5216
+    - 5000
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-170.jpg
+    lat: 52.160003
+    lon: 17.924739
+    refs: []
+    sort_name: Oleśnica-Folwark
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-172
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: H.H.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5704
+    - 5043
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-172.jpg
+    lat: 52.162813
+    lon: 17.981885
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-174
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Z.O.
+    shows: brickworks
+    shows_en: Brickworks
+    shows_de: Ziegelei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4819
+    - 5065
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-174.jpg
+    lat: 52.150558
+    lon: 17.880222
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-176
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Orliny Duże
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4908
+    - 6255
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-176.jpg
+    lat: 52.066429
+    lon: 17.913953
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowki1880-178
+    role: place
+    place: drzewce
+    place_name: Drzewce
+    name: null
+    form: H.H.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4869
+    - 5247
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-178.jpg
+    lat: 52.138131
+    lon: 17.889579
+    refs: []
+    sort_name: Drzewce
     letter: null
     from: null
     to: null

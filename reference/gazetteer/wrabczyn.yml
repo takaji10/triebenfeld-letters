@@ -83,6 +83,11 @@ maps:
   form: Wrąbczyn
   note: null
   label: trojwiorstowkiloc-018
+- map: trojwiorstowki1880
+  form: M.H.
+  note: null
+  label: trojwiorstowki1880-156
+  feature: folwark
 footnotes:
 - n: 98
   text: Zakrzewski, vol. 1, No. 222

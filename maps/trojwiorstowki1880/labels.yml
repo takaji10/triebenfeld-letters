@@ -1,11 +1,11 @@
 # The editor's marks on the map trojwiorstowki1880, from the labelling page, imported from
-# labels_trojwiorstowki1880_20261216-1220_rulings.json on 2026-12-16 by pipeline/maps/import_labels.py.
+# labels_trojwiorstowki1880_20261216-1348.json on 2026-12-16 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: trojwiorstowki1880
 width: 9763
 height: 7173
-saved: '2026-12-16T11:20:56.007Z'
+saved: '2026-12-16T12:48:07.382Z'
 labels:
 - id: trojwiorstowki1880-003
   role: place
@@ -1005,3 +1005,418 @@ labels:
   to: null
   n: null
   skipped: null
+- id: trojwiorstowki1880-136
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczyn
+  point: [5501, 5333]
+  trace:
+  - [5506, 5346]
+  - [5594, 5353]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-138
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Z.O.
+  point: [5456, 5304]
+  trace:
+  - [5444, 5298]
+  - [5514, 5300]
+  height: 40
+  shows: brickworks
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-140
+  role: place
+  place: szetlewek
+  new_place: null
+  form: M.H.
+  point: [5737, 5647]
+  trace:
+  - [5729, 5636]
+  - [5796, 5637]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-142
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: Fr.
+  point: [4960, 6193]
+  trace:
+  - [4894, 6192]
+  - [4952, 6188]
+  height: 40
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-144
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: '-'
+  point: [4953, 5787]
+  trace:
+  - [4941, 5794]
+  - [4960, 5795]
+  height: 20
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-146
+  role: place
+  place: bukowe
+  new_place: null
+  form: M.H.
+  point: [4630, 5361]
+  trace:
+  - [4627, 5377]
+  - [4704, 5379]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-148
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Fr.
+  point: [4859, 5343]
+  trace:
+  - [4804, 5336]
+  - [4868, 5339]
+  height: 40
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-150
+  role: place
+  place: myszakow
+  new_place: null
+  form: M.H.
+  point: [4179, 5101]
+  trace:
+  - [4197, 5116]
+  - [4272, 5114]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-152
+  role: place
+  place: imielno
+  new_place: null
+  form: M.H.
+  point: [4549, 5115]
+  trace:
+  - [4468, 5118]
+  - [4551, 5119]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-154
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Jsr. Fr.
+  point: [4684, 5040]
+  trace:
+  - [4593, 5026]
+  - [4727, 5029]
+  height: 40
+  shows: cemetery
+  note: Jewish cemetery
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-156
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: M.H.
+  point: [4665, 4833]
+  trace:
+  - [4621, 4869]
+  - [4701, 4868]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-158
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: H.H.
+  point: [4248, 4558]
+  trace:
+  - [4207, 4572]
+  - [4289, 4575]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-160
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Fr.
+  point: [4908, 4957]
+  trace:
+  - [4906, 4989]
+  - [4964, 4991]
+  height: 40
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-162
+  role: place
+  place: lukom
+  new_place: null
+  form: H.H.
+  point: [4435, 5322]
+  trace:
+  - [4309, 5308]
+  - [4403, 5309]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-164
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wg.
+  point: [4332, 4584]
+  trace:
+  - [4332, 4578]
+  - [4394, 4579]
+  - [4394, 4578]
+  height: 40
+  shows: distillery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-166
+  role: place
+  place: bialobrzeg-mlyn
+  new_place: null
+  form: G. Białobrzski
+  point: [3799, 4539]
+  trace:
+  - [3789, 4564]
+  - [4095, 4575]
+  height: 40
+  shows: settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-168
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Fr.
+  point: [5867, 5018]
+  trace:
+  - [5818, 5007]
+  - [5879, 5009]
+  height: 40
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-170
+  role: place
+  place: olesnica-folwark
+  new_place: null
+  form: M.H.
+  point: [5216, 5000]
+  trace:
+  - [5167, 4982]
+  - [5241, 4984]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-172
+  role: place
+  place: kopojno
+  new_place: null
+  form: H.H.
+  point: [5704, 5043]
+  trace:
+  - [5642, 5024]
+  - [5728, 5033]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-174
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Z.O.
+  point: [4819, 5065]
+  trace:
+  - [4752, 5069]
+  - [4829, 5058]
+  height: 40
+  shows: brickworks
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trojwiorstowki1880-176
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: Orliny Duże
+  point: [4908, 6255]
+  trace:
+  - [4771, 6256]
+  - [5031, 6257]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowki1880-178
+  role: place
+  place: drzewce
+  new_place: null
+  form: H.H.
+  point: [4869, 5247]
+  trace:
+  - [4880, 5256]
+  - [4974, 5258]
+  height: 40
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

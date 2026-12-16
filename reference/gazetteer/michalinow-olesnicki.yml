@@ -71,6 +71,11 @@ maps:
   form: Kolonia Emilienheim
   note: null
   label: trojwiorstowkiloc-070
+- map: trojwiorstowki1880
+  form: Fr.
+  note: null
+  label: trojwiorstowki1880-148
+  feature: cemetery
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XV, p. 471
