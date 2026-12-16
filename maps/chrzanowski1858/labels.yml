@@ -1,5 +1,5 @@
 # The editor's marks on the map chrzanowski1858, from the labelling page, imported from
-# labels_chrzanowski1858_20261216-2005.json on 2026-12-16 by pipeline/maps/import_labels.py.
+# chrz_fixed.json on 2026-12-16 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: chrzanowski1858
@@ -61,6 +61,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: chrzanowski1858-009
   role: place
   place: studzianka
@@ -95,7 +96,7 @@ labels:
   - [7482, 12024]
   - [7518, 12024]
   height: 40
-  shows: foresters-house
+  shows: apiary
   note: null
   refs: null
   letter: null
@@ -231,6 +232,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: chrzanowski1858-029
   role: place
   place: osiny
@@ -684,8 +686,8 @@ labels:
   skipped: null
 - id: chrzanowski1858-079
   role: place
-  place: null
-  new_place: Tarszewo Młyn
+  place: tarszewo-mlyn
+  new_place: null
   form: '-'
   point: [7743, 11507]
   trace:

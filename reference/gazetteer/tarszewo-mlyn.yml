@@ -1,0 +1,28 @@
+slug: tarszewo-mlyn
+heading: Tarszewo Młyn
+register: null
+status: unknown
+kind: mill
+kind_text: Mill
+location:
+  text: beside Tarszewo
+  relation: near
+  relative_to: tarszewo
+  belongs_to: null
+  precision: from_map
+  lat: 52.1558
+  lon: 17.9927
+text_en: A mill older than the colony of Tarszewo, which was first called Friedrichsfeld. Chrzanowski 1858 draws it without a name.
+names:
+- form: Tarszewo Młyn
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: chrzanowski1858
+  form: '-'
+  note: null
+  label: chrzanowski1858-079
+footnotes: []
+review: []

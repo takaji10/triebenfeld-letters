@@ -8,35 +8,34 @@ gcps: []
 fit:
   transformation: polynomial
   order: 1
-  n: 27
-  rms_m: 475.49
+  n: 26
+  rms_m: 474.53
   from: marks
   inverse_rms_px: 36.6
   residuals_m:
-    mk-chrzanowski1858-002: 227.83
-    mk-chrzanowski1858-025: 529.23
-    mk-chrzanowski1858-027: 466.01
-    mk-chrzanowski1858-029: 422.65
-    mk-chrzanowski1858-039: 268.07
-    mk-chrzanowski1858-045: 1020.01
-    mk-chrzanowski1858-047: 216.21
-    mk-chrzanowski1858-049: 1031.04
-    mk-chrzanowski1858-053: 553.32
-    mk-chrzanowski1858-055: 238.41
-    mk-chrzanowski1858-059: 572.99
-    mk-chrzanowski1858-061: 546.03
-    mk-chrzanowski1858-063: 164.49
-    mk-chrzanowski1858-065: 269.98
-    mk-chrzanowski1858-067: 314.36
-    mk-chrzanowski1858-069: 46.03
-    mk-chrzanowski1858-071: 524.2
-    mk-chrzanowski1858-077: 191.42
-    mk-chrzanowski1858-083: 426.84
-    mk-chrzanowski1858-087: 510.92
-    mk-chrzanowski1858-089: 512.31
-    mk-chrzanowski1858-093: 438.57
-    mk-chrzanowski1858-097: 352.35
-    mk-chrzanowski1858-099: 583.05
-    mk-chrzanowski1858-101: 305.71
-    mk-chrzanowski1858-111: 332.53
-    mk-chrzanowski1858-113: 294.53
+    mk-chrzanowski1858-002: 241.98
+    mk-chrzanowski1858-025: 520.47
+    mk-chrzanowski1858-029: 423.05
+    mk-chrzanowski1858-039: 282.64
+    mk-chrzanowski1858-045: 1008.26
+    mk-chrzanowski1858-047: 229.63
+    mk-chrzanowski1858-049: 1048.1
+    mk-chrzanowski1858-053: 528.63
+    mk-chrzanowski1858-055: 202.99
+    mk-chrzanowski1858-059: 602.46
+    mk-chrzanowski1858-061: 569.09
+    mk-chrzanowski1858-063: 168.06
+    mk-chrzanowski1858-065: 283.51
+    mk-chrzanowski1858-067: 284.83
+    mk-chrzanowski1858-069: 64.37
+    mk-chrzanowski1858-071: 539.78
+    mk-chrzanowski1858-077: 175.47
+    mk-chrzanowski1858-083: 419.95
+    mk-chrzanowski1858-087: 491.12
+    mk-chrzanowski1858-089: 500.8
+    mk-chrzanowski1858-093: 408.9
+    mk-chrzanowski1858-097: 291.04
+    mk-chrzanowski1858-099: 595.37
+    mk-chrzanowski1858-101: 322.63
+    mk-chrzanowski1858-111: 341.43
+    mk-chrzanowski1858-113: 282.01

@@ -1,0 +1,7 @@
+# Control points of one map (docs/MAPS_PLAN.md, section 5). Not on MapWarper yet: the editor's marks of
+# places with coordinates are its only control points until a .kml comes (docs/ADDING_A_MAP.md).
+map: wreschen1901
+mapwarper: null
+width: 8496
+height: 7766
+gcps: []

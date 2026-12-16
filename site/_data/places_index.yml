@@ -987,6 +987,13 @@ tier1:
   kind_de: Dorf
   german: Friedrichsfeld
   historical: false
+- slug: tarszewo-mlyn
+  name: Tarszewo Młyn
+  name_de: Tarszewo Młyn
+  kind_en: Mill
+  kind_de: Mühle
+  german: ''
+  historical: false
 - slug: trabczyn
   name: Trąbczyn
   name_de: Trąbczyn

@@ -2371,20 +2371,6 @@ grabina:
     label: richter1843-014
     crop: /assets/maps/crops/richter1843/richter1843-014.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
-    in_project: false
-    form: '-'
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: chrzanowski1858-027
-    crop: null
-    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -2482,6 +2468,20 @@ grabina:
     note_de: null
     label: ams1962-057
     crop: /assets/maps/crops/ams1962/ams1962-057.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: '-'
+    feature: tavern
+    feature_en: Tavern
+    feature_de: Kretscham
+    feature_gloss: karczma
+    note: null
+    note_de: null
+    label: chrzanowski1858-027
+    crop: null
     refs: []
   maps_on_site:
   - map: richter1843
@@ -6091,20 +6091,6 @@ michalinow-oledry:
     label: trojwiorstowkiloc-076
     crop: null
     refs: []
-  - map: slupetsk1800
-    cited_as: Slupetsk 1800
-    year: 1800
-    in_project: false
-    form: Hol. [Holendry] Michalinowo
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: with its location erroneously switched with Łazińskie Olędry on Richter 1843 and
-    note_de: null
-    label: null
-    crop: null
-    refs: []
   - map: colberg1827
     cited_as: Colberg 1827
     year: 1827
@@ -6212,7 +6198,7 @@ michalinow-oledry:
     feature_en: null
     feature_de: null
     feature_gloss: null
-    note: null
+    note: with its location erroneously switched with Łazińskie Olędry, as on Richter 1843
     note_de: null
     label: mapadrogi1890-034
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-034.jpg
@@ -9808,20 +9794,6 @@ studzianka:
     cited_as: Chrzanowski 1858
     year: 1858
     in_project: false
-    form: '-'
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: chrzanowski1858-007
-    crop: null
-    refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
-    in_project: false
     form: Studzienka
     feature: null
     feature_en: null
@@ -9929,6 +9901,20 @@ studzianka:
     note_de: null
     label: ams1962-069
     crop: /assets/maps/crops/ams1962/ams1962-069.jpg
+    refs: []
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: '-'
+    feature: tavern
+    feature_en: Tavern
+    feature_de: Kretscham
+    feature_gloss: karczma
+    note: null
+    note_de: null
+    label: chrzanowski1858-007
+    crop: null
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -10965,6 +10951,23 @@ tarszewo:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-190
+tarszewo-mlyn:
+  appearances:
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    year: 1858
+    in_project: false
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: chrzanowski1858-079
+    crop: null
+    refs: []
+  maps_on_site: []
 trabczyn:
   appearances:
   - map: trojwiorstowkiloc
