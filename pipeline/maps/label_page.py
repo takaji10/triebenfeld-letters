@@ -268,6 +268,7 @@ var CROP = M.crop || null, CX = CROP ? CROP[0] : 0, CY = CROP ? CROP[1] : 0;
 var SHOWS = [["1","village","Village"],["c","colony","Colony"],["t","town","Town"],["k","hamlet","Hamlet"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark"],["m","manor","Manor house"],["j","foresters-house","Forester's house"],["h","hunters-lodge","Hunter's lodge"],["s","settlement","Settlement (osada)"],
   ["4","tavern","Tavern"],["5","mill","Mill"],["a","apiary","Apiary"],["z","brickworks","Brickworks"],["7","forest","Forest"],["9","water","Water"],["8","field","Field or hill"],
   ["6","cemetery","Cemetery"],["=","other","Other"],["u","unknown","Unknown"]];
+SHOWS.sort(function(a,b){ return a[2].localeCompare(b[2],"en"); });   // the buttons run A to Z (the editor, 2026-12-16)
 // The short fixed list of what a label shows (docs/EDITOR_NOTES_2026-12-05_PLAN.md,
 // section 6; the editor's yes, 2026-12-05). Labels saved under the older,
 // finer types are read under the new ones.
