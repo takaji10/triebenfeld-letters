@@ -104,10 +104,16 @@ def build_data(key):
         # A place can have had several kinds over time (an Olęder settlement
         # that became a village): `kind` is the main one, the optional `kinds:`
         # list (each {kind, from, until, note}) the others (editor, 2026-12-09).
-        kinds = [g.get("kind")] + [(k or {}).get("kind") for k in g.get("kinds") or []]
+        # A "locale" says what it is only in `kind_text` (an apiary, a forester's
+        # house): the label's type is taken from that, not left "unknown".
+        kind = g.get("kind")
+        if kind == "locale":
+            kind = {"Apiary": "apiary", "Forester's house": "foresters-house",
+                    "Forester's district office": "foresters-house"}.get(g.get("kind_text"), kind)
+        kinds = [kind] + [(k or {}).get("kind") for k in g.get("kinds") or []]
         kinds = [k for i, k in enumerate(kinds) if k and k not in kinds[:i]]
         places.append({"slug": slug, "heading": heading, "forms": forms,
-                       "kind": g.get("kind"), "kinds": kinds})
+                       "kind": kind, "kinds": kinds})
         for it in g.get("maps") or []:
             # absent: true records that the entry says the place is NOT on
             # this map (Myszakówek on Łukom 1766): nothing to find.
