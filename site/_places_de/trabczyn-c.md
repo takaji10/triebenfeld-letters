@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Settlement with an unknown location. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records from 1919.[^89] Likely created after the parcelling of Trąbczyn estate property in the late 19th century.
+[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) with an unknown location. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records from 1919.[^89] Likely created after the parcelling of Trąbczyn estate property in the late 19th century.
 
 [^89]: Ibid 1921/#25 Page 220/Image 354.
 
