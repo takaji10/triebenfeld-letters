@@ -306,7 +306,7 @@ labels:
   - [3066, 3764]
   - [3245, 3763]
   height: 40
-  shows: mill
+  shows: settlement
   note: null
   refs: null
   letter: null
@@ -378,7 +378,7 @@ labels:
   - [3459, 4125]
   - [3633, 4124]
   height: 20
-  shows: hamlet
+  shows: settlement
   note: null
   refs: null
   letter: null
@@ -541,7 +541,7 @@ labels:
   - [3448, 4537]
   - [3629, 4537]
   height: 20
-  shows: unknown
+  shows: settlement
   note: null
   refs: null
   letter: null
@@ -895,13 +895,14 @@ labels:
   role: place
   place: null
   new_place: Gaiowy[?]
-  form: Gaiowy[?]
+  form: Гаіовы
+  form_standard: Gaiowy[?]
   point: [4335, 4639]
   trace:
   - [4295, 4654]
   - [4388, 4654]
   height: 20
-  shows: unknown
+  shows: foresters-house
   note: null
   refs: null
   letter: null

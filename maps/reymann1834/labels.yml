@@ -17,7 +17,7 @@ labels:
   - [5884, 4287]
   - [6202, 4262]
   height: 40
-  shows: village
+  shows: oleder-settlement
   note: null
   refs: null
   letter: null
@@ -147,7 +147,7 @@ labels:
   - [5932, 4374]
   - [6181, 4355]
   height: 40
-  shows: village
+  shows: oleder-settlement
   note: null
   refs: null
   letter: null
@@ -167,7 +167,7 @@ labels:
   - [6395, 3621]
   - [6629, 3602]
   height: 40
-  shows: village
+  shows: oleder-settlement
   note: null
   refs: null
   letter: null
@@ -931,7 +931,7 @@ labels:
   - [4922, 4005]
   - [5397, 3958]
   height: 40
-  shows: village
+  shows: oleder-settlement
   note: null
   refs: null
   letter: null

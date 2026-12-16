@@ -226,8 +226,8 @@ tier1:
 - slug: dziadolina
   name: Dziadolina
   name_de: Dziadolina
-  kind_en: Locale
-  kind_de: Örtlichkeit
+  kind_en: Settlement
+  kind_de: Siedlung
   german: ''
   historical: true
 - slug: michalinow-olesnicki

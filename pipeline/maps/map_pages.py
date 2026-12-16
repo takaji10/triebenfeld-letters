@@ -49,8 +49,8 @@ MAPS_DIR = os.path.join(ROOT, 'maps')
 # The label's `shows` values (docs/MAPS_PLAN.md, section 4), for the page in
 # both languages. The editor's list, with the simple kinds the marking uses.
 SHOWS_EN = {
-    'village': 'Village', 'colony': 'Colony', 'apiary': 'Apiary', 'town': 'Town', 'hamlet': 'Hamlet', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
-    'folwark': 'Folwark', 'folwark-or-manor': 'Folwark or manor', 'manor': 'Manor',
+    'village': 'Village', 'colony': 'Colony', 'apiary': 'Apiary', 'foresters-house': 'Jägerhaus', 'settlement': 'Settlement (osada)', 'town': 'Town', 'hamlet': 'Hamlet', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
+    'folwark': 'Folwark', 'folwark-or-manor': 'Folwark or manor', 'manor': 'Manor house',
     'tavern': 'Tavern', 'water-mill': 'Water mill', 'windmill': 'Windmill',
     'mill': 'Mill', 'forest': 'Forest', 'hill': 'Hill or mound', 'field': 'Field or hill',
     'field-or-meadow': 'Field or meadow', 'meadow': 'Meadow', 'water': 'Water',
@@ -58,7 +58,7 @@ SHOWS_EN = {
     'church': 'Church', 'cemetery': 'Cemetery', 'other': 'Other', 'unknown': 'Unknown',
 }
 SHOWS_DE = {
-    'village': 'Dorf', 'colony': 'Kolonie', 'apiary': 'Bienenstand', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
+    'village': 'Dorf', 'colony': 'Kolonie', 'apiary': 'Bienenstand', 'foresters-house': 'Jägerhaus', 'settlement': 'Siedlung (Osada)', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
     'folwark': 'Vorwerk', 'folwark-or-manor': 'Vorwerk oder Herrenhaus',
     'manor': 'Herrenhaus', 'tavern': 'Kretscham', 'water-mill': 'Wassermühle',
     'windmill': 'Windmühle', 'mill': 'Mühle', 'forest': 'Wald', 'hill': 'Hügel', 'field': 'Flur oder Hügel',

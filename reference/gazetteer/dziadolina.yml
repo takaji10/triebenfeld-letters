@@ -2,8 +2,8 @@ slug: dziadolina
 heading: Dziadolina
 register: null
 status: historical
-kind: locale
-kind_text: Locale
+kind: settlement
+kind_text: Settlement
 location:
   text: south of Łomów
   relation: south-of
@@ -12,7 +12,7 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Locale which existed south of Łomów. First mentioned as a forest in a 1775 border commission report which stated that *Trąbczyńskie Stare Olędry* was established on part of the Dziadulina forest on the Trąbczyn estate.[^17] Listed as a settlement (Pl. *osada*) in the Geographical Dictionary of the Kingdom of Poland in 1881[^18] and shown on Trójwiorstówki 1914 as *G[uta?] Diadolina*. *Dziadowy* (Gilly 1802); as a forest called *Dziadulina* (Kozłowski 1861).
+text_en: Settlement (Pl. *osada*) which existed south of Łomów. First mentioned as a forest in a 1775 border commission report which stated that *Trąbczyńskie Stare Olędry* was established on part of the Dziadulina forest on the Trąbczyn estate.[^17] Listed as a settlement (Pl. *osada*) in the Geographical Dictionary of the Kingdom of Poland in 1881[^18]. Shown as *G. Diadolina* on the German print of the three-verst sheet (Trójwiorstówki 1880) and as *Ус. Дядолина* on the Russian one (Trójwiorstówki, Library of Congress copy). *Dziadowy* (Gilly 1802); as a forest called *Dziadulina* (Kozłowski 1861).
 names:
 - form: Dziadolina
   year: null
@@ -21,8 +21,8 @@ names:
 aliases: []
 maps:
 - map: trojwiorstowki1880
-  form: osada
-  note: Listed as a settlement (Pl. ) in the Geographical Dictionary of the Kingdom of Poland in 1881 and shown on
+  form: G. Diadolina
+  note: null
   label: trojwiorstowki1880-064
 - map: gilly1802
   form: Dziadowy

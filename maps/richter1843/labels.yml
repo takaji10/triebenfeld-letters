@@ -35,7 +35,7 @@ labels:
   - [5363, 9191]
   - [5820, 9191]
   height: 40
-  shows: village
+  shows: settlement
   note: null
   refs: null
   letter: null
@@ -53,7 +53,7 @@ labels:
   - [5874, 9207]
   - [6266, 9211]
   height: 60
-  shows: village
+  shows: settlement
   note: null
   refs: null
   letter: null
@@ -109,7 +109,7 @@ labels:
   - [6272, 10128]
   - [6592, 10127]
   height: 40
-  shows: village
+  shows: settlement
   note: null
   refs: null
   letter: null
@@ -424,7 +424,7 @@ labels:
   - [7291, 9340]
   - [7661, 9340]
   height: 40
-  shows: village
+  shows: settlement
   note: Shown with a water mill.
   refs: null
   letter: null

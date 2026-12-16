@@ -61,3 +61,23 @@ not used.
   trojwiorstowki1880, trojwiorstowkiloc); Хол./Hol./Chol. labels are untouched. Kopczyk shows "apiary" on this
   map and the 1880 print, "tavern" on Richter 1843 (was "other" with the note "Forester's hut", which stays).
   The gazetteer's entry Kopczyk now reads "Apiary".
+
+## Further rulings of 2026-12-16
+
+- **Label 100 is a Jägerhaus** (the editor: the German print's "J.H." is Jägerhaus). New label type
+  `foresters-house`, shown as "Jägerhaus" (English and German); label 100's form is the editor's Cyrillic
+  reading Гаіовы, the Latin "Gaiowy[?]" kept as `form_standard`. The place has no name on any map seen
+  (this sheet's Гаіовы is the common noun gajowy, forester; Richter 1843 and AMS 1962 show no name there;
+  Reymann, Messtischblatt and the others not looked at). **No gazetteer entry yet**: proposed, awaiting the
+  editor's yes (see the chat of 2026-12-16): heading "Forester's house southwest of Stanisławów", about
+  0.8 km southwest of the folwark (52.1110 N, 17.9707 E, from this sheet's fit).
+- **Types split and added**: `manor` (Manor house) separate from `folwark` (the button "Folwark or manor" is
+  gone); `settlement` (Settlement, osada) separate from `hamlet`, and the gazetteer's kind "settlement" now
+  fills it in. Relabelled: the four "Dwór" labels to manor (ams1962 035 and 105, messtischblatt1940 071,
+  slupca1957 012); the five Hol. labels of Reymann 1834 and Perthées 1798 to Olęder settlement; the four
+  Richter "Osada" labels (005, 008, 014, 050) and this sheet's three Ус. labels (034 Białobrzeg Młyn, which
+  was "mill", 042 Imielanka, 060 Dziadolina) to settlement. **Dziadolina is a settlement** in the gazetteer.
+  Left for the editor: pelzucki1901 006 "Тромбчинъ Г" (the Г. may be Господскій, a manor), kept as folwark.
+- **"G." on the German print** (G. Jmelno, G. Dziadolina) stands where the Russian has Ус.; probably *Gehöft*
+  (a farmstead), the translation of усадьба, as Bn. H. translates П.; "Guta" (the gazetteer's earlier
+  guess) does not fit, since the Russian sheet writes Хута for a huta (label 078).

@@ -6717,3 +6717,5 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
 - **A first reading of Claude's from a crop is not offered as a fact**: "Лаговъ" (label 100) and "П."
   (apiary, Kopczyk) were both offered too firmly; the editor's eye and the other sheets corrected one and
   supported the other.
+
+- **Label types are the maps' own designations, per label** (the editor, 2026-12-16: "the place name evolution that I am trying to capture"): the same place can be a tavern on one map and an apiary on another, and a place page tells it map by map. Types added: `colony`, `apiary`, `manor`, `foresters-house` (Jägerhaus), `settlement` (osada); "Folwark or manor" was split. A change of the type list means the three scripts (see above) and a relabel of the labels it touches; list them before and after.

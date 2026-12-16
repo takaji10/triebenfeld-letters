@@ -382,9 +382,9 @@ ams1962:
     place_name: Łukom
     name: null
     form: Dwór Łukom
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
     note: null
     doubt_en: null
     doubt_de: null
@@ -1232,9 +1232,9 @@ ams1962:
     place_name: Wrąbczynek-Dwór
     name: null
     form: Wrąbczynek Dwór
-    shows: hamlet
-    shows_en: Hamlet
-    shows_de: Weiler
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
     note: null
     doubt_en: null
     doubt_de: null
@@ -6029,9 +6029,9 @@ messtischblatt1940:
     place_name: Wrąbczynek-Dwór
     name: null
     form: Wrąbczynek-Dwór
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
     note: null
     doubt_en: null
     doubt_de: null
@@ -11987,9 +11987,9 @@ perthees1798:
     place_name: Wrąbczynkowskie Holendry
     name: null
     form: Holendry Wrąbczyneckie
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     note: null
     doubt_en: null
     doubt_de: null
@@ -12538,9 +12538,9 @@ reymann1834:
     place_name: Kolonia Augustinhof (Augustynów)
     name: null
     form: Hol. Augustinow
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     note: null
     doubt_en: null
     doubt_de: null
@@ -12713,9 +12713,9 @@ reymann1834:
     place_name: Emilienheim (Michalinów Oleśnicki)
     name: null
     form: Hol. Emilienhain
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     note: null
     doubt_en: null
     doubt_de: null
@@ -12738,9 +12738,9 @@ reymann1834:
     place_name: Kolonia Sophienthal (Olchowo)
     name: null
     form: Hol. Sophienthal
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     note: null
     doubt_en: null
     doubt_de: null
@@ -13788,9 +13788,9 @@ reymann1834:
     place_name: Wrąbczynkowskie Holendry
     name: null
     form: Holendry Wrąbczynkowskie
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     note: null
     doubt_en: null
     doubt_de: null
@@ -13989,9 +13989,9 @@ richter1843:
     place_name: Bieganszczyzna, Osada
     name: null
     form: Bieganszczyzna, Osada
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
     note: null
     doubt_en: null
     doubt_de: null
@@ -14014,9 +14014,9 @@ richter1843:
     place_name: Długa Górka
     name: null
     form: Osada Dlugagórka
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
     note: null
     doubt_en: null
     doubt_de: null
@@ -14089,9 +14089,9 @@ richter1843:
     place_name: Grabina
     name: null
     form: Osada Grabina
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
     note: null
     doubt_en: null
     doubt_de: null
@@ -14514,9 +14514,9 @@ richter1843:
     place_name: Tarszew
     name: null
     form: Osada Tarszew
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
     note: Shown with a water mill.
     doubt_en: null
     doubt_de: null
@@ -15690,9 +15690,9 @@ slupca1957:
     place_name: Wrąbczynek-Dwór
     name: null
     form: Wrąbczynek-Dwór
-    shows: hamlet
-    shows_en: Hamlet
-    shows_de: Weiler
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
     note: null
     doubt_en: null
     doubt_de: null
@@ -19073,6 +19073,10 @@ trojwiorstowki1880:
       en: Cholendry (an Olęder settlement; the German print's rendering of the Russian Хол.; the editor,
         2026-12-16)
       de: Cholendry (eine Haulandsiedlung; im deutschen Druck die Wiedergabe des russischen Хол.)
+    - abbr: J.H.
+      en: Jägerhaus (a forester's house; the editor, 2026-12-16, at the unnamed place south of Szetlewek,
+        where the Russian sheet has Гаіовы)
+      de: Jägerhaus (ein Forsthaus)
     - abbr: Fähre
       en: ferry
       de: Fähre
