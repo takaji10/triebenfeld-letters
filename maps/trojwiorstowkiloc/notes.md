@@ -81,3 +81,31 @@ not used.
 - **"G." on the German print** (G. Jmelno, G. Dziadolina) stands where the Russian has Ус.; probably *Gehöft*
   (a farmstead), the translation of усадьба, as Bn. H. translates П.; "Guta" (the gazetteer's earlier
   guess) does not fit, since the Russian sheet writes Хута for a huta (label 078).
+
+## Hunter's lodge and forester's house, the glossary, the expansions (2026-12-16, the editor)
+
+- **Two types for the one place**: `foresters-house` ("Forester's house", this sheet's Гаіовы, *gajowy*) and
+  `hunters-lodge` ("Hunter's lodge", the German print's J.H. = Jägerhaus). Label 100 is the first; **a new label
+  `trojwiorstowki1880-134` ("J.H.", point 5471,5736, baseline 5419-5492 at y 5772, height 26) is the second**
+  (made by hand from the editor's word, its crop cut by `scratch`-style script with `import_labels.crop_trace`;
+  the next import of a saved file for that map must contain it: the editor presses "Start from saved file" on
+  the remade 1880 page).
+- **The place**: gazetteer entry `stanislawow-foresters-house`, "Forester's house southwest of Stanisławów"
+  (the editor: "a fine name"), about 0.8 km southwest of the folwark (52.111 N, 17.9707 E from this sheet's
+  fit), no name on any map seen; the text sets the two maps' words side by side.
+- **Wrąbczynek-Dwór is a small settlement, not one manor house** (the editor): its three labels (ams1962-105,
+  messtischblatt1940-071, slupca1957-012) are back to their old types; only "Dwór Łukom" (ams1962-035) is a
+  manor house. **pelzucki1901's "Trąbczyn G" is a subdivision of the Trąbczyn lands (C, D, G...), not a manor**
+  (the editor): it stays as it is.
+- **Glossary** (`reference/glossary.yml`, 8 new unchecked entries: osada, kolonia, dwor, gajowka, jagerhaus,
+  pasieka, karczma, gehoft; `orig:` lists each map variant; the Olęder entry `haulaender` and `vorwerk` gained
+  Holendry/Hol./Chol./Хол. and Fol./Ф.). No pattern, so nothing is underlined in the documents. **G. = Gehöft**
+  on the German print (the editor's assumption).
+- **Place pages link the English terms to the glossary and write each abbreviation out**:
+  `[term](/glossary/#id)` in a gazetteer `text_en` (place_pages.py turns it into a relative_url link; the
+  gazetteer checker holds the id to the glossary), and `reference/map_abbreviations.yml` gives the bracket
+  ("Kol. [Kolonia] Adelów", as the editor's own "Ml. [Młyn]"): applied once to the italic forms in 40
+  gazetteer texts and at build to every form a place page lists (`common.expand_abbr` in map_pages.py). Leads
+  linked: Olęder settlement, Settlement/Mill/Forestry/Forester's settlement, German colony, Folwark, Tavern,
+  Apiary. Not done: the standfirst's kind word at the head of the page, the German pages (the gazetteer text
+  is English on both), the entries whose first sentence is another term.

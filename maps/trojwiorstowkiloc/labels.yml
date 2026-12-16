@@ -893,8 +893,8 @@ labels:
   skipped: null
 - id: trojwiorstowkiloc-100
   role: place
-  place: null
-  new_place: Gaiowy[?]
+  place: stanislawow-foresters-house
+  new_place: null
   form: Гаіовы
   form_standard: Gaiowy[?]
   point: [4335, 4639]

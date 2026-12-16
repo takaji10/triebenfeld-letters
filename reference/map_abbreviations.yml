@@ -1,0 +1,22 @@
+# The abbreviations that stand before a place's name on the maps (the editor, 2026-12-16):
+# the place pages write each one out in square brackets right after it, as the gazetteer
+# already does for "Ml. [Młyn]" - "Kol. [Kolonia] Adelów". Applied by
+# pipeline/maps/common.py (expand_abbr) to the forms a place page shows and, once, to the
+# italic forms in the gazetteer's texts (pipeline/maps/expand_abbreviations.py). Each rule
+# matches at the start of the form only. `gloss:` is the glossary entry that explains the
+# term (/glossary/#id); the gazetteer's checker holds it to the glossary.
+rules:
+- {pattern: 'Kol\.(?=[\s-])', expand: Kolonia, gloss: kolonia}
+- {pattern: 'Hol\.(?=\s)', expand: Holendry, gloss: haulaender}
+- {pattern: 'Chol\.(?=\s)', expand: Cholendry, gloss: haulaender}
+- {pattern: 'Fol\.(?=\s)', expand: Folwark, gloss: vorwerk}
+- {pattern: 'Kar\.(?=\s)', expand: Karczma, gloss: karczma}
+- {pattern: 'G\.(?=\s+[A-ZŁŚŻŹ])', expand: Gehöft, gloss: gehoft}
+- {pattern: 'Bn\.? H\.', expand: Bienenhaus, gloss: pasieka}
+- {pattern: 'J\.H\.', expand: Jägerhaus, gloss: jagerhaus}
+- {pattern: 'П\.', expand: Пасѣка, gloss: pasieka}
+- {pattern: 'Ус\.(?=\s)', expand: osada, gloss: osada}
+- {pattern: 'Хол\.(?=\s)', expand: Холендры, gloss: haulaender}
+- {pattern: 'Кол\.(?=\s)', expand: Колонія, gloss: kolonia}
+- {pattern: 'Колон\.(?=\s)', expand: Колонія, gloss: kolonia}
+- {pattern: 'Ф\.(?=\s)', expand: Фольварокъ, gloss: vorwerk}

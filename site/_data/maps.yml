@@ -1232,9 +1232,9 @@ ams1962:
     place_name: Wrąbczynek-Dwór
     name: null
     form: Wrąbczynek Dwór
-    shows: manor
-    shows_en: Manor house
-    shows_de: Herrenhaus
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     doubt_en: null
     doubt_de: null
@@ -6029,9 +6029,9 @@ messtischblatt1940:
     place_name: Wrąbczynek-Dwór
     name: null
     form: Wrąbczynek-Dwór
-    shows: manor
-    shows_en: Manor house
-    shows_de: Herrenhaus
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
     note: null
     doubt_en: null
     doubt_de: null
@@ -15690,9 +15690,9 @@ slupca1957:
     place_name: Wrąbczynek-Dwór
     name: null
     form: Wrąbczynek-Dwór
-    shows: manor
-    shows_en: Manor house
-    shows_de: Herrenhaus
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     note: null
     doubt_en: null
     doubt_de: null
@@ -17688,8 +17688,8 @@ trojwiorstowki1880:
   width: 9763
   height: 7173
   rms_m: 187.92
-  n_labels: 54
-  n_places: 54
+  n_labels: 55
+  n_places: 55
   labels:
   - id: trojwiorstowki1880-003
     role: place
@@ -19041,6 +19041,31 @@ trojwiorstowki1880:
     to: null
     n: null
     skipped: false
+  - id: trojwiorstowki1880-134
+    role: place
+    place: stanislawow-foresters-house
+    place_name: Forester's house southwest of Stanisławów
+    name: null
+    form: J.H.
+    shows: hunters-lodge
+    shows_en: Hunter's lodge
+    shows_de: Jägerhaus
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5471
+    - 5736
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-134.jpg
+    lat: 52.110383
+    lon: 17.968669
+    refs: []
+    sort_name: Forester's house southwest of Stanisławów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
   abbreviations:
     note_en: The meanings of M.H. and H.H. are probable.
@@ -19073,6 +19098,10 @@ trojwiorstowki1880:
       en: Cholendry (an Olęder settlement; the German print's rendering of the Russian Хол.; the editor,
         2026-12-16)
       de: Cholendry (eine Haulandsiedlung; im deutschen Druck die Wiedergabe des russischen Хол.)
+    - abbr: G.
+      en: Gehöft (a farmstead; read so by the editor, 2026-12-16; where the Russian sheet has Ус., an
+        osada)
+      de: Gehöft (nach dem Herausgeber; wo das russische Blatt Ус. hat, eine Osada)
     - abbr: J.H.
       en: Jägerhaus (a forester's house; the editor, 2026-12-16, at the unnamed place south of Szetlewek,
         where the Russian sheet has Гаіовы)

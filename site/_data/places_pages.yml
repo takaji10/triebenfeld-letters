@@ -461,8 +461,8 @@ drzezgi:
 dziadolina:
   heading: Dziadolina
   heading_de: Dziadolina
-  standfirst_en: Locale south of Łomów.
-  standfirst_de: Örtlichkeit.
+  standfirst_en: Settlement south of Łomów.
+  standfirst_de: Siedlung.
   intro_en: ''
   intro_de: ''
   sources: []
@@ -1919,6 +1919,14 @@ stanislawow:
   heading_de: Stanisławów
   standfirst_en: Village west of Szetlewek.
   standfirst_de: Dorf.
+  intro_en: ''
+  intro_de: ''
+  sources: []
+stanislawow-foresters-house:
+  heading: Forester's house southwest of Stanisławów
+  heading_de: Forester's house southwest of Stanisławów
+  standfirst_en: Locale southwest of Stanisławów.
+  standfirst_de: Örtlichkeit.
   intro_en: ''
   intro_de: ''
   sources: []

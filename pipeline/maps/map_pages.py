@@ -40,7 +40,7 @@ import yaml
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
-from common import (GAZETTEER_DIR, maps_repo, tile_base, MAPS_YML, ROOT, die,
+from common import (expand_abbr, GAZETTEER_DIR, maps_repo, tile_base, MAPS_YML, ROOT, die,
                     read_yaml)  # noqa: E402
 
 SITE = os.path.join(ROOT, 'site')
@@ -49,7 +49,7 @@ MAPS_DIR = os.path.join(ROOT, 'maps')
 # The label's `shows` values (docs/MAPS_PLAN.md, section 4), for the page in
 # both languages. The editor's list, with the simple kinds the marking uses.
 SHOWS_EN = {
-    'village': 'Village', 'colony': 'Colony', 'apiary': 'Apiary', 'foresters-house': 'Jägerhaus', 'settlement': 'Settlement (osada)', 'town': 'Town', 'hamlet': 'Hamlet', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
+    'village': 'Village', 'colony': 'Colony', 'apiary': 'Apiary', 'foresters-house': "Forester's house", 'hunters-lodge': "Hunter's lodge", 'settlement': 'Settlement (osada)', 'town': 'Town', 'hamlet': 'Hamlet', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
     'folwark': 'Folwark', 'folwark-or-manor': 'Folwark or manor', 'manor': 'Manor house',
     'tavern': 'Tavern', 'water-mill': 'Water mill', 'windmill': 'Windmill',
     'mill': 'Mill', 'forest': 'Forest', 'hill': 'Hill or mound', 'field': 'Field or hill',
@@ -58,7 +58,7 @@ SHOWS_EN = {
     'church': 'Church', 'cemetery': 'Cemetery', 'other': 'Other', 'unknown': 'Unknown',
 }
 SHOWS_DE = {
-    'village': 'Dorf', 'colony': 'Kolonie', 'apiary': 'Bienenstand', 'foresters-house': 'Jägerhaus', 'settlement': 'Siedlung (Osada)', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
+    'village': 'Dorf', 'colony': 'Kolonie', 'apiary': 'Bienenstand', 'foresters-house': 'Försterhaus', 'hunters-lodge': 'Jägerhaus', 'settlement': 'Siedlung (Osada)', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
     'folwark': 'Vorwerk', 'folwark-or-manor': 'Vorwerk oder Herrenhaus',
     'manor': 'Herrenhaus', 'tavern': 'Kretscham', 'water-mill': 'Wassermühle',
     'windmill': 'Windmühle', 'mill': 'Mühle', 'forest': 'Wald', 'hill': 'Hügel', 'field': 'Flur oder Hügel',
@@ -391,7 +391,7 @@ def main():
                 'cited_as': mk.get('cited_as') or item['map'],
                 'year': mk.get('year'),
                 'in_project': inproj,
-                'form': item.get('form'),
+                'form': expand_abbr(item.get('form')),
                 'note': item.get('note'),
                 'note_de': item.get('note_de') or ('unsicher' if item.get('note') == 'uncertain' else None),
                 'label': lid,

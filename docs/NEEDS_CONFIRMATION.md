@@ -2647,3 +2647,5 @@ Thirteen saved files, imported 2026-12-13. Open:
 
 - **Michalina's first marriage** (discrepancy pilot, to-do t975): Pachoński has Józef Dąmbski die in 1798, but
   she signs Prusimska in March 1798 (Nr. 1413, 14) and January 1802 (Nr. 3709, 10).
+
+- **The place-name terms (2026-12-16)**: osada, kolonia, dwór, gajówka, Jägerhaus, pasieka, karczma, Gehöft added to the glossary as unchecked drafts (no reference work consulted: Gloger, the Słownik geograficzny, Grimm are the named checks), and Hol./Chol./Хол., Fol./Ф. added to the Olęder and folwark entries. The Russian Ус. is read as osada on the editor's word; G. on the German print as Gehöft (the editor's assumption).

@@ -1,0 +1,32 @@
+slug: stanislawow-foresters-house
+heading: Forester's house southwest of Stanisławów
+register: null
+status: unknown
+kind: locale
+kind_text: Forester's house
+location:
+  text: southwest of Stanisławów
+  relation: southwest-of
+  relative_to: stanislawow
+  belongs_to: null
+  precision: from_map
+  lat: 52.111
+  lon: 17.9707
+text_en: A [forester's house](/glossary/#gajowka) in the forest about 0.8 km southwest of the [folwark](/glossary/#vorwerk) Stanisławów. It has no name on the maps that show it, which name it by what it is. The Russian sheet of the three-verst map (Trójwiorstówki, Library of Congress copy) letters it *Гаіовы*, from *gajowy*, the forester's; the German print of the same sheet (Trójwiorstówki 1880) letters it *J.H.* [Jägerhaus], a [hunter's lodge](/glossary/#jagerhaus). The two maps call the one place by two different words.
+names:
+- form: Forester's house southwest of Stanisławów
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: trojwiorstowkiloc
+  form: Гаіовы
+  note: null
+  label: trojwiorstowkiloc-100
+- map: trojwiorstowki1880
+  form: J.H.
+  note: null
+  label: trojwiorstowki1880-134
+footnotes: []
+review: []

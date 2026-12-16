@@ -104,6 +104,8 @@ def check():
         if d['_file'] != slug + '.yml':
             err(slug, 'file name %s does not match the slug' % d['_file'])
         text = d.get('text_en') or ''
+        for lnk in re.findall(r'\]\((/glossary/#[^)\s]+)\)', text + ' ' + (d.get('additions_de') or '')):
+            check_link(slug, lnk)
         markers = [int(x) for x in re.findall(r'\[\^(\d+)\]', text)]
         items = [f['n'] for f in d.get('footnotes') or []]
         for n in sorted(set(markers) - set(items)):

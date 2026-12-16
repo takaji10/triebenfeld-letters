@@ -499,7 +499,7 @@ def main():
                     _form_only = {str(n['footnote']) for n in names if n.get('footnote')} - _cited
                     fns = [f_ for f_ in fns if str(f_['n']) not in _form_only]
                 if text_en:
-                    body += [text_en, '']
+                    body += [re.sub(r'\]\((/glossary/#[\w-]+)\)', lambda m: '](' + _liquid_url(m.group(1)) + ')', text_en), '']
                 for f_ in fns:
                     body.append(f'[^{f_["n"]}]: ' + footnote_md(f_, g.get('heading') or ''))
                     body.append('')

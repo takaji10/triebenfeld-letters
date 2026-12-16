@@ -132,7 +132,7 @@ anielewo:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Jngelfingen
+    form: Kol. [Kolonia] Jngelfingen
     note: null
     note_de: null
     label: richter1843-104
@@ -226,7 +226,7 @@ augustinow:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: Hol. Augustinow
+    form: Hol. [Holendry] Augustinow
     note: null
     note_de: null
     label: reymann1834-003
@@ -236,7 +236,7 @@ augustinow:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Augustinow
+    form: Kol. [Kolonia] Augustinow
     note: null
     note_de: null
     label: richter1843-121
@@ -820,7 +820,7 @@ chrusciki:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Adelów
+    form: Kol. [Kolonia] Adelów
     note: null
     note_de: null
     label: richter1843-087
@@ -1026,7 +1026,7 @@ czarnybrod:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Czarnybrod
+    form: Kol. [Kolonia] Czarnybrod
     note: null
     note_de: null
     label: richter1843-012
@@ -1448,7 +1448,7 @@ dziadolina:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: G. Diadolina
+    form: G. [Gehöft] Diadolina
     note: null
     note_de: null
     label: trojwiorstowki1880-064
@@ -1760,7 +1760,7 @@ gradzyn:
     cited_as: Chrzanowski 1858
     year: 1858
     in_project: false
-    form: Hol. Grądzeń
+    form: Hol. [Holendry] Grądzeń
     note: null
     note_de: null
     label: null
@@ -2116,7 +2116,7 @@ imielanka:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: G. Jmelno
+    form: G. [Gehöft] Jmelno
     note: null
     note_de: null
     label: trojwiorstowki1880-132
@@ -2126,7 +2126,7 @@ imielanka:
     cited_as: Messtischblatt 1940
     year: 1940
     in_project: true
-    form: Kol. Imielno
+    form: Kol. [Kolonia] Imielno
     note: Possibly
     note_de: null
     label: messtischblatt1940-017
@@ -2427,7 +2427,7 @@ kolonia-wrabczyn:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Wrąbczyn
+    form: Kol. [Kolonia] Wrąbczyn
     note: null
     note_de: null
     label: richter1843-090
@@ -2437,7 +2437,7 @@ kolonia-wrabczyn:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Chol. Wrąbczyn
+    form: Chol. [Cholendry] Wrąbczyn
     note: null
     note_de: null
     label: trojwiorstowki1880-102
@@ -2489,7 +2489,7 @@ kopczyk:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kar. Kopczyk
+    form: Kar. [Karczma] Kopczyk
     note: null
     note_de: null
     label: richter1843-109
@@ -2499,7 +2499,7 @@ kopczyk:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Bn H. Kapczik
+    form: Bn H. [Bienenhaus] Kapczik
     note: null
     note_de: null
     label: trojwiorstowki1880-055
@@ -2840,7 +2840,7 @@ koszelewska-laka:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Hol. Koszelewska Ląka
+    form: Hol. [Holendry] Koszelewska Ląka
     note: null
     note_de: null
     label: richter1843-028
@@ -2960,7 +2960,7 @@ lazinskie-oledry:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Hol. Lazinskie
+    form: Hol. [Holendry] Lazinskie
     note: location erroneously switched with )
     note_de: null
     label: richter1843-030
@@ -2980,7 +2980,7 @@ lazinskie-oledry:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Hol. Łazinske
+    form: Hol. [Holendry] Łazinske
     note: null
     note_de: null
     label: trojwiorstowki1880-040
@@ -3431,7 +3431,7 @@ ludwigslust:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Ludwigslust
+    form: Kol. [Kolonia] Ludwigslust
     note: null
     note_de: null
     label: richter1843-072
@@ -3441,7 +3441,7 @@ ludwigslust:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Kol. Ludwigslust
+    form: Kol. [Kolonia] Ludwigslust
     note: null
     note_de: null
     label: trojwiorstowki1880-110
@@ -4008,7 +4008,7 @@ michalinow-oledry:
     cited_as: Slupetsk 1800
     year: 1800
     in_project: false
-    form: Hol. Michalinowo
+    form: Hol. [Holendry] Michalinowo
     note: with its location erroneously switched with Łazińskie Olędry on Richter 1843 and
     note_de: null
     label: null
@@ -4038,7 +4038,7 @@ michalinow-oledry:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Hol. Michalinowo
+    form: Hol. [Holendry] Michalinowo
     note: with its location erroneously switched with Łazińskie Olędry on
     note_de: null
     label: richter1843-038
@@ -4048,7 +4048,7 @@ michalinow-oledry:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Hol. Michalinowo
+    form: Hol. [Holendry] Michalinowo
     note: null
     note_de: null
     label: richter1843-112
@@ -4098,7 +4098,7 @@ michalinow-oledry:
     cited_as: Słupca 1957
     year: 1957
     in_project: true
-    form: Kol.-Michalinów
+    form: Kol. [Kolonia]-Michalinów
     note: null
     note_de: null
     label: slupca1957-100
@@ -4155,7 +4155,7 @@ michalinow-olesnicki:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: Hol. Emilienhain
+    form: Hol. [Holendry] Emilienhain
     note: null
     note_de: null
     label: reymann1834-017
@@ -4165,7 +4165,7 @@ michalinow-olesnicki:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Emilienhain
+    form: Kol. [Kolonia] Emilienhain
     note: null
     note_de: null
     label: richter1843-118
@@ -4691,7 +4691,7 @@ olchowo:
     cited_as: Reymann 1834
     year: 1834
     in_project: true
-    form: Hol. Sophienthal
+    form: Hol. [Holendry] Sophienthal
     note: null
     note_de: null
     label: reymann1834-019
@@ -4701,7 +4701,7 @@ olchowo:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Sofiethal
+    form: Kol. [Kolonia] Sofiethal
     note: null
     note_de: null
     label: richter1843-075
@@ -4711,7 +4711,7 @@ olchowo:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Kol. Sofienthal
+    form: Kol. [Kolonia] Sofienthal
     note: null
     note_de: null
     label: trojwiorstowki1880-108
@@ -6259,6 +6259,32 @@ stanislawow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-073
+stanislawow-foresters-house:
+  appearances:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: null
+    in_project: false
+    form: Гаіовы
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-100
+    crop: null
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: J.H. [Jägerhaus]
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-134
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-134.jpg
+    refs: []
+  maps_on_site:
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-134
 stawisko:
   appearances:
   - map: trojwiorstowkiloc
@@ -6400,7 +6426,7 @@ studzianka:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Hol. Studzienka
+    form: Hol. [Holendry] Studzienka
     note: null
     note_de: null
     label: richter1843-106
@@ -7062,7 +7088,7 @@ tarszewo:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Frydrychsfeld
+    form: Kol. [Kolonia] Frydrychsfeld
     note: null
     note_de: null
     label: richter1843-081
@@ -7072,7 +7098,7 @@ tarszewo:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Kol. Fridrichsfeld
+    form: Kol. [Kolonia] Fridrichsfeld
     note: null
     note_de: null
     label: trojwiorstowki1880-116
@@ -8183,7 +8209,7 @@ wrabczynkowskie-holendry:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Hol. Wrąbczynskie
+    form: Hol. [Holendry] Wrąbczynskie
     note: null
     note_de: null
     label: richter1843-155
@@ -8193,7 +8219,7 @@ wrabczynkowskie-holendry:
     cited_as: Trójwiorstówki 1880
     year: 1880
     in_project: true
-    form: Hol. Wrąbczynske
+    form: Hol. [Holendry] Wrąbczynske
     note: null
     note_de: null
     label: trojwiorstowki1880-098
@@ -8653,7 +8679,7 @@ zalesie:
     cited_as: Richter 1843
     year: 1843
     in_project: true
-    form: Kol. Adolfsberg
+    form: Kol. [Kolonia] Adolfsberg
     note: null
     note_de: null
     label: richter1843-130

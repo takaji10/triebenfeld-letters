@@ -146,3 +146,31 @@ def map_dir(key):
     d = ROOT / "maps" / key
     d.mkdir(parents=True, exist_ok=True)
     return d
+
+
+_ABBR = None
+
+
+def abbreviation_rules():
+    """The rules of reference/map_abbreviations.yml: (compiled pattern, expansion, glossary id)."""
+    global _ABBR
+    if _ABBR is None:
+        data = read_yaml(ROOT / "reference" / "map_abbreviations.yml")
+        _ABBR = [(re.compile(r["pattern"]), r["expand"], r.get("gloss")) for r in data["rules"]]
+    return _ABBR
+
+
+def expand_abbr(form):
+    """A form as a place page shows it: the abbreviation at its start written out in square
+    brackets right after it ("Kol. [Kolonia] Adelów"), as the gazetteer does for "Ml. [Młyn]"
+    (the editor, 2026-12-16). A form that already has its bracket is left alone."""
+    if not form:
+        return form
+    for pat, exp, _g in abbreviation_rules():
+        m = pat.match(form)
+        if m:
+            rest = form[m.end():]
+            if rest.lstrip().startswith("["):
+                return form
+            return form[:m.end()] + " [" + exp + "]" + rest
+    return form

@@ -240,6 +240,13 @@ tier1:
   sees:
   - slug: michalinow-olesnicki
     name: Michalinów Oleśnicki
+- slug: stanislawow-foresters-house
+  name: Forester's house southwest of Stanisławów
+  name_de: Forester's house southwest of Stanisławów
+  kind_en: Locale
+  kind_de: Örtlichkeit
+  german: ''
+  historical: false
 - slug: tarszewo
   name: Friedrichsfeld, Kolonia
   name_de: Friedrichsfeld, Kolonia

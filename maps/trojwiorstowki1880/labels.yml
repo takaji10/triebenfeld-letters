@@ -987,3 +987,21 @@ labels:
   to: null
   n: null
   skipped: null
+- id: trojwiorstowki1880-134
+  role: place
+  place: stanislawow-foresters-house
+  new_place: null
+  form: J.H.
+  point: [5471, 5736]
+  trace:
+  - [5419, 5772]
+  - [5492, 5772]
+  height: 26
+  shows: hunters-lodge
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

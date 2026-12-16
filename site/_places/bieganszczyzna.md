@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Settlement which existed east of Wrąbczynkowskie Holendry. A forestkeeper’s house (Pl. *leśniczówka*) was located nearby in the forest next to the settlement. Only one map noted these features (Richter 1843).
+[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) which existed east of Wrąbczynkowskie Holendry. A forestkeeper’s house (Pl. *leśniczówka*) was located nearby in the forest next to the settlement. Only one map noted these features (Richter 1843).
 
 </div>
 {% endraw %}
