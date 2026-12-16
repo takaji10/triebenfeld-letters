@@ -332,9 +332,9 @@ labels:
   role: place
   place: bialobrzeg-mlyn
   new_place: null
-  form: Ус. Бяло[?]рж[?]чи
+  form: Ус. Бялобржег
   form_standard: Białobrzeg Młyn
-  form_map_conf: low
+  form_map_conf: high
   point: [3066, 3747]
   trace:
   - [3066, 3764]
@@ -352,9 +352,9 @@ labels:
   role: place
   place: adamierz
   new_place: null
-  form: Ф. Адамир[?]съ
+  form: Ф. Адаміържсъ
   form_standard: Adamierz
-  form_map_conf: low
+  form_map_conf: high
   point: [3306, 4059]
   trace:
   - [3277, 4050]
@@ -573,9 +573,9 @@ labels:
   role: place
   place: smoleniec
   new_place: null
-  form: Смоленевъ
+  form: Смоленецъ
   form_standard: Smoleniec
-  form_map_conf: low
+  form_map_conf: high
   point: [3148, 4373]
   trace:
   - [3056, 4403]
@@ -593,9 +593,9 @@ labels:
   role: place
   place: dziadolina
   new_place: null
-  form: Ус. [?]домина
+  form: Ус. Дядолина
   form_standard: Dziadolina
-  form_map_conf: low
+  form_map_conf: high
   point: [3438, 4525]
   trace:
   - [3448, 4537]
@@ -873,9 +873,9 @@ labels:
   role: place
   place: przybyslaw
   new_place: null
-  form: Ф. При[?]ыславъ
+  form: Ф. Прибыславъ
   form_standard: Przybysław
-  form_map_conf: low
+  form_map_conf: high
   point: [4173, 4401]
   trace:
   - [4171, 4407]
