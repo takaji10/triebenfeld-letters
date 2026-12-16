@@ -1118,25 +1118,6 @@ groups:
     note: ''
     editor_note: ''
     h: 775f2ba9
-  - id: t992-label-two-new-sheets
-    title: Label the two new map sheets (Trójwiorstówki LoC and the Konin district map of 1942)
-    kind: task
-    text: 'The Russian sheet (Library of Congress copy of Row XVII, Sheet D) is georeferenced from your
-      MapWarper points and has been labelled; its Russian forms are read. The district map of Konin of
-      1942 (GStA PK, XI. HA, AKS, E, Nr. 51545) is tiled in the second tile repository and has a labelling
-      page (http://localhost:8780/hohensalza1942/ while Claude''s server runs; also from review/maps/index.html).
-      It has no georeference: your marks place it. Type the form as printed (the German name, with the
-      Polish in brackets if you want it noted), save as labels_hohensalza1942_<date>.json and tell Claude
-      the file name. Still to settle: the Russian sheet''s printed date (lower margin), and the slugs
-      and short forms (proposals). The sheet Karte 1:100 000 of 1944 was removed on 2026-12-16 at your
-      word.'
-    points: []
-    options: []
-    links: []
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: 21015b23
   - id: t993-mark-unnamed-features
     title: Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942
     kind: task
@@ -1195,7 +1176,7 @@ groups:
 counts:
   question: 0
   decision: 25
-  task: 8
+  task: 7
   claude: 15
   waiting: 8
-total: 56
+total: 55

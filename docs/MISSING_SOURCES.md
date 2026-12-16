@@ -282,12 +282,9 @@ The maps the gazetteer cites and the edition does not hold. They are not all wan
 
 | Map | Places citing it | Headings |
 |---|---|---|
-| Trójwiorstówki (LoC) | 58 | Adamierz, Anielewo, Augustynów, Białobrzeg Młyn, Białobrzeg, Bukowe, Chruściki, Czarna Struga, Czarnybród, Czerwonka, Długa Górka, Drzewce, Dziadolina, Grabina, Huta Łukomska, Huta Trąbczyńska, Imielanka, Imielno, Jeziorko, Kolonia Wrąbczyn, Kopczyk, Kopojno, Kościołków, Łazińskie Olędry, Łazy, Łomów, Mały Las, Łukom, Małgorzatów, Mariantów, Michalinów Trąbczyński, Michalinów Oleśnicki, Myszaków, Nowa Wieś, Olchowo, Oleśnica-Folwark, Oleśnica, Orlina Duża, Osiny, Podbiel, Przybysław, Skokum, Smoleniec, Forester's house southwest of Stanisławów, Stanisławów, Stawisko, Studzianka, Świątniki, Szetlew, Szetlewek, Tarszewo, Trąbczyn, Włodzimirów, Wrąbczyn, Wrąbczynek, Wrąbczynkowskie Holendry, Wymysłów, Zagórów |
 | Weydner 1804 | 0 |  |
 | Colberg 1827 | 1 | Michalinów Trąbczyński |
-| Chrzanowski 1858 | 53 | Adamierz, Augustynów, Białobrzeg Młyn, Białobrzeg, Biskupice, Budy, Bukowe, Chruściki, Długa Górka, Drzewce, Grabina, Grądzeń, Huta Łukomska, Huta Trąbczyńska, Imielanka, Imielno, Kolonia Wrąbczyn, Kopczyk, Kopojno, Kościołków, Koszelewska Łąka, Łazińskie Olędry, Łazy, Łomów, Mały Las, Łukom, Łukomskie Olędry, Małgorzatów, Mariantów, Michalinów Trąbczyński, Michalinów Oleśnicki, Myszaków, Myszakówek, Nowa Wieś, Osiny, Podbiel, Porąbki, Rosciszewo, Ryjew, Skokum, Smoleniec, Stawisko, Studzianka, Świątniki, Szetlew, Szetlewek, Tarszewo Młyn, Tarszewo, Trąbczyn, Wrąbczyn, Wymysłów, Zagórów, Zalesie |
 | Wreschen 1901 | 5 | Kopojno, Myszaków, Podbiel, Stanisławów, Wrąbczynek |
 | Wojskowy Instytut Geograficzny 1933 | 1 | Wincentowo |
-| Hohensalza 1942 | 57 | Adamierz, Anielewo, Augustynów, Białobrzeg Młyn, Białobrzeg, Bukowe, Chruściki, Czarnybród, Drzewce, Glinianki, Grabina, Grądzeń, Huta Łukomska, Huta Trąbczyńska, Imielno, Kopojno, Kościołków, Koszelewska Łąka, Łazińskie Olędry, Łazy, Łomów, Mały Las, Łukom, Małgorzatów, Maradz, Mariantów, Michalinów Trąbczyński, Michalinów Oleśnicki, Myszaków, Myszakówek, Nowa Wieś, Olchowo, Oleśnica, Orlina Duża, Osiny, Podbiel, Przybysław, Skokum, Smoleniec, Stanisławów, Stawisko, Studzianka, Świątniki, Szetlew, Szetlewek, Tarszewo, Trąbczyn, Wincentowo, Włodzimirów, Wrąbczyn, Wrąbczynek-Dwór, Wrąbczynek, Wrąbczynkowskie Holendry, Wymysłów, Zagórów, Zalesie, Zdżary |
 
 <!-- END generated -->

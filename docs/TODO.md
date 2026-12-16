@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-56 open: 25 decision, 8 task, 15 claude, 8 waiting.
+55 open: 25 decision, 7 task, 15 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -529,18 +529,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       docs/MAPS_UPDATE_PLAN.md has the table and the steps. Nothing has been changed
       yet.
       Options: Apply your rule to all ten (recommended) / Keep the marks in the fit on the five maps where they disagree / Decide map by map after I show the reports / Something else
-
-- [ ] **Label the two new map sheets (Trójwiorstówki LoC and the Konin district map of 1942)** (`t992-label-two-new-sheets`, task). The Russian sheet (Library of Congress copy of Row XVII, Sheet D) is georeferenced from
-      your MapWarper points and has been labelled; its Russian forms are read. The
-      district map of Konin of 1942 (GStA PK, XI. HA, AKS, E, Nr. 51545) is tiled in the
-      second tile repository and has a labelling page
-      (http://localhost:8780/hohensalza1942/ while Claude's server runs; also from
-      review/maps/index.html). It has no georeference: your marks place it. Type the
-      form as printed (the German name, with the Polish in brackets if you want it
-      noted), save as labels_hohensalza1942_<date>.json and tell Claude the file name.
-      Still to settle: the Russian sheet's printed date (lower margin), and the slugs
-      and short forms (proposals). The sheet Karte 1:100 000 of 1944 was removed on
-      2026-12-16 at your word.
 
 - [ ] **Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942** (`t993-mark-unnamed-features`, task). The marking tool now has "A feature of this place, not the place itself": a label that
       keeps the place it stands beside and its own type (Manor house, Folwark, Cemetery,

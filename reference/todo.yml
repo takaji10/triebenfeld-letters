@@ -995,15 +995,6 @@ items:
   - Something else
   nc: ''
   audit_note: ''
-- id: t992-label-two-new-sheets
-  group: Maps (2026-12-15)
-  title: Label the two new map sheets (Trójwiorstówki LoC and the Konin district map of 1942)
-  kind: task
-  text: 'The Russian sheet (Library of Congress copy of Row XVII, Sheet D) is georeferenced from your MapWarper points and has been labelled; its Russian forms are read. The district map of Konin of 1942 (GStA PK, XI. HA, AKS, E, Nr. 51545) is tiled in the second tile repository and has a labelling page (http://localhost:8780/hohensalza1942/ while Claude''s server runs; also from review/maps/index.html). It has no georeference: your marks place it. Type the form as printed (the German name, with the Polish in brackets if you want it noted), save as labels_hohensalza1942_<date>.json and tell Claude the file name. Still to settle: the Russian sheet''s printed date (lower margin), and the slugs and short forms (proposals). The sheet Karte 1:100 000 of 1944 was removed on 2026-12-16 at your word.'
-  options: []
-  links: []
-  nc: ''
-  audit_note: ''
 - id: t993-mark-unnamed-features
   group: Maps (2026-12-15)
   title: Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942
@@ -1035,6 +1026,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t992-label-two-new-sheets
+  title: Label the two new map sheets (Trójwiorstówki LoC and the Konin district map of 1942)
+  date: '2026-12-16'
+  answer: Labelled
+  note: 'Both labelled and put on the site; the Russian sheet is dated 1872 from the note at its foot.'
 - id: t968-lusnie-text-and-von-pfau
   title: Change the Lusnie Olędry sentence about maps
   date: '2026-12-13'

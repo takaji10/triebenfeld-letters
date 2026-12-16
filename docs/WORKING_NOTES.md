@@ -6762,3 +6762,5 @@ other folder of theirs.
 - When a map comes in, and when a `.kml` appears beside an original on J: (check the folder), set `mapwarper:` in reference/maps.yml and run mapwarper.py and georef.py. If the upload is another copy of the image (crop, scale, rotation), name it `mapwarper_image` with a `mapwarper_fit` (Łukom 1766 is the rotated case) instead of leaving the points out.
 
 - **A cemetery is never a gazetteer place** (2026-12-16; `zagorow-cemetery` was missed when the survey's ten became sections). Outside the survey, give the place's entry `cemetery_en`/`cemetery_de`; mark it on maps as a feature of the place.
+
+- **Putting a labelled map on the site** (2026-12-16): set `in_project: true`; the map needs a `year` (map_pages.py and search_indexes.py read it). Before a place's type on the Places page is changed, the editor settles the places with differing map types on a sheet (review/maps/types-1/).

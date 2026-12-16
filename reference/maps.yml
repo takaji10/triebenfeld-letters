@@ -424,7 +424,7 @@ maps:
     crop: null          # the sheet whole
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/chrzanowski1858/info.json"
-    in_project: false
+    in_project: true
   kozlowski1861:
     cited_as: "Kozłowski 1861"
     year: 1861
@@ -666,7 +666,7 @@ maps:
     crop: null          # the sheet whole
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/hohensalza1942/info.json"
-    in_project: false
+    in_project: true
   slupca1957:
     cited_as: "Słupca 1957"
     year: 1957
@@ -711,6 +711,7 @@ maps:
     in_project: true    # the editor's marks of 2026-12-12 imported
   trojwiorstowkiloc:
     cited_as: "Trójwiorstówki (LoC)"
+    year: 1872    # the foot of the sheet: "Исправлено по рекогносц. 1870-72 г." (corrected by reconnaissance 1870-72); no printing year
     # NEW (2026-12-15): the Library of Congress's copy of the same sheet as
     # trojwiorstowki1880 (Râd XVII List D), a different print, lettered in
     # Russian. The slug and the short form are proposed, not yet the editor's;
@@ -736,4 +737,4 @@ maps:
     crop: null          # the sheet whole (the editor, 2026-12-15)
     tiles_repo: triebenfeld-maps-2    # the second tile repository (the first is near 1 GB); pipeline/maps/common.py
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/trojwiorstowkiloc/info.json"
-    in_project: false
+    in_project: true

@@ -4,20 +4,6 @@
 # section 4).
 adamierz:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Адаміържсъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-036
-    crop: null
-    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
@@ -63,7 +49,7 @@ adamierz:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Adamierz
     feature: null
     feature_en: null
@@ -72,7 +58,21 @@ adamierz:
     note: null
     note_de: null
     label: chrzanowski1858-041
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-041.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Адаміържсъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-036
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-036.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -105,7 +105,7 @@ adamierz:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Adamierz
     feature: null
     feature_en: null
@@ -114,7 +114,7 @@ adamierz:
     note: null
     note_de: null
     label: hohensalza1942-124
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-124.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -154,12 +154,21 @@ adamierz:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-095
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-041
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-036
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-078
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-067
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-124
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-196
@@ -168,20 +177,6 @@ adamierz:
     label: ams1962-012
 anielewo:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ингельфенгенъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-056
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -209,6 +204,20 @@ anielewo:
     note_de: null
     label: richter1843-104
     crop: /assets/maps/crops/richter1843/richter1843-104.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ингельфенгенъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-056
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-056.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -255,7 +264,7 @@ anielewo:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Anielewo
     feature: null
     feature_en: null
@@ -264,7 +273,7 @@ anielewo:
     note: null
     note_de: null
     label: hohensalza1942-038
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-038.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -301,6 +310,9 @@ anielewo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-104
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-056
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-072
@@ -310,6 +322,9 @@ anielewo:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-051
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-038
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-058
@@ -318,20 +333,6 @@ anielewo:
     label: ams1962-027
 augustinow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Августыновъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-072
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -363,7 +364,7 @@ augustinow:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Augustynow
     feature: null
     feature_en: null
@@ -372,7 +373,21 @@ augustinow:
     note: null
     note_de: null
     label: chrzanowski1858-061
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-061.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Августыновъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-072
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-072.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -419,7 +434,7 @@ augustinow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Augustynów
     feature: null
     feature_en: null
@@ -428,7 +443,7 @@ augustinow:
     note: null
     note_de: null
     label: hohensalza1942-080
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-080.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -465,6 +480,12 @@ augustinow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-121
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-061
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-072
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-012
@@ -474,6 +495,9 @@ augustinow:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-089
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-080
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-145
@@ -519,20 +543,6 @@ bezslug:
     label: richter1843-003
 bialobrzeg:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Бялобржегъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-032
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -564,7 +574,7 @@ bialobrzeg:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Białobrzeg
     feature: null
     feature_en: null
@@ -573,7 +583,21 @@ bialobrzeg:
     note: null
     note_de: null
     label: chrzanowski1858-105
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-105.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Бялобржегъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-032
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-032.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -620,7 +644,7 @@ bialobrzeg:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Bialobrzeg
     feature: null
     feature_en: null
@@ -629,7 +653,7 @@ bialobrzeg:
     note: null
     note_de: null
     label: hohensalza1942-016
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-016.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -666,6 +690,12 @@ bialobrzeg:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-164
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-105
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-032
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-104
@@ -675,6 +705,9 @@ bialobrzeg:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-075
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-016
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-015
@@ -683,20 +716,6 @@ bialobrzeg:
     label: ams1962-111
 bialobrzeg-mlyn:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ус. [усадьба] Бялобржег
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-034
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -756,7 +775,7 @@ bialobrzeg-mlyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Białobrzeg
     feature: null
     feature_en: null
@@ -765,7 +784,21 @@ bialobrzeg-mlyn:
     note: null
     note_de: null
     label: chrzanowski1858-107
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-107.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ус. [усадьба] Бялобржег
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-034
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-034.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -784,7 +817,7 @@ bialobrzeg-mlyn:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Kol. [Kolonia] Białobrzeg
     feature: null
     feature_en: null
@@ -793,7 +826,7 @@ bialobrzeg-mlyn:
     note: null
     note_de: null
     label: hohensalza1942-018
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-018.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -808,9 +841,18 @@ bialobrzeg-mlyn:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-112
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-107
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-034
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-166
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-018
 bieganszczyzna:
   appearances:
   - map: richter1843
@@ -878,7 +920,7 @@ biskupice-karczma:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Biskupie
     feature: null
     feature_en: null
@@ -887,7 +929,7 @@ biskupice-karczma:
     note: null
     note_de: null
     label: chrzanowski1858-005
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-005.jpg
     refs: []
   maps_on_site:
   - map: perthees1798
@@ -899,6 +941,9 @@ biskupice-karczma:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-003
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-005
 buda-wrabczynek:
   appearances:
   - map: reymann1834
@@ -980,7 +1025,7 @@ budy:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Budy
     feature: null
     feature_en: null
@@ -989,7 +1034,7 @@ budy:
     note: null
     note_de: null
     label: chrzanowski1858-049
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-049.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1032,6 +1077,9 @@ budy:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-010
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-049
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-028
@@ -1040,20 +1088,6 @@ budy:
     label: null
 bukowe:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Буковъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-048
-    crop: null
-    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
@@ -1099,7 +1133,7 @@ bukowe:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Bukowo
     feature: null
     feature_en: null
@@ -1108,7 +1142,21 @@ bukowe:
     note: null
     note_de: null
     label: chrzanowski1858-059
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-059.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Буковъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-048
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-048.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -1155,7 +1203,7 @@ bukowe:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Bukowo
     feature: null
     feature_en: null
@@ -1164,7 +1212,7 @@ bukowe:
     note: null
     note_de: null
     label: hohensalza1942-044
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-044.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -1196,8 +1244,8 @@ bukowe:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Ф.
     feature: folwark
     feature_en: Folwark
@@ -1206,7 +1254,7 @@ bukowe:
     note: null
     note_de: null
     label: trojwiorstowkiloc-113
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-113.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -1232,6 +1280,12 @@ bukowe:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-133
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-059
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-048
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-084
@@ -1241,6 +1295,9 @@ bukowe:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-123
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-044
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-076
@@ -1249,20 +1306,6 @@ bukowe:
     label: ams1962-037
 chrusciki:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Адельховъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-006
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -1294,7 +1337,7 @@ chrusciki:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Adelow
     feature: null
     feature_en: null
@@ -1303,7 +1346,21 @@ chrusciki:
     note: null
     note_de: null
     label: chrzanowski1858-085
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-085.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Адельховъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-006
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-006.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -1336,7 +1393,7 @@ chrusciki:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Chruściki
     feature: null
     feature_en: null
@@ -1345,7 +1402,7 @@ chrusciki:
     note: null
     note_de: null
     label: hohensalza1942-100
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-100.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -1368,12 +1425,21 @@ chrusciki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-087
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-085
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-006
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-120
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-111
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-100
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-187
@@ -1399,20 +1465,6 @@ cygany:
     label: krolikow1800-003
 czarna-struga:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Р. Чарна Струга
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-102
-    crop: null
-    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
@@ -1441,6 +1493,20 @@ czarna-struga:
     note_de: null
     label: richter1843-170
     crop: /assets/maps/crops/richter1843/richter1843-170.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Р. Чарна Струга
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-102
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-102.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -1505,6 +1571,9 @@ czarna-struga:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-170
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-102
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-049
@@ -1519,20 +1588,6 @@ czarna-struga:
     label: ams1962-121
 czarnybrod:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Чарны Бродъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-080
-    crop: null
-    refs: []
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
@@ -1589,6 +1644,20 @@ czarnybrod:
     label: richter1843-012
     crop: /assets/maps/crops/richter1843/richter1843-012.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Чарны Бродъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-080
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-080.jpg
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -1620,7 +1689,7 @@ czarnybrod:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Czarny Bród
     feature: null
     feature_en: null
@@ -1629,7 +1698,7 @@ czarnybrod:
     note: null
     note_de: null
     label: hohensalza1942-112
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-112.jpg
     refs: []
   - map: bildplan1944
     cited_as: Bildplan 1944
@@ -1686,12 +1755,18 @@ czarnybrod:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-012
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-080
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-052
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-115
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-112
   - map: bildplan1944
     cited_as: Bildplan 1944
     label: bildplan1944-002
@@ -1703,20 +1778,6 @@ czarnybrod:
     label: ams1962-071
 czerwonka:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Червонка
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-084
-    crop: null
-    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -1730,6 +1791,20 @@ czerwonka:
     note_de: null
     label: kozlowski1861-003
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-003.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Червонка
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-084
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-084.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -1749,25 +1824,14 @@ czerwonka:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-003
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-084
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-128
 dluga-gorka:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Длугогорка
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-024
-    crop: null
-    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
@@ -1827,7 +1891,7 @@ dluga-gorka:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Dluga góra
     feature: null
     feature_en: null
@@ -1836,7 +1900,21 @@ dluga-gorka:
     note: null
     note_de: null
     label: chrzanowski1858-101
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-101.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Длугогорка
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-024
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-024.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -1879,6 +1957,12 @@ dluga-gorka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-008
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-101
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-024
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-079
@@ -1887,20 +1971,6 @@ dluga-gorka:
     label: ams1962-101
 drzewce:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Држевце
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-074
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -1974,7 +2044,7 @@ drzewce:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Drzewce
     feature: null
     feature_en: null
@@ -1983,7 +2053,21 @@ drzewce:
     note: null
     note_de: null
     label: chrzanowski1858-063
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-063.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Држевце
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-074
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-074.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -2030,7 +2114,7 @@ drzewce:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Drzewce
     feature: null
     feature_en: null
@@ -2039,7 +2123,7 @@ drzewce:
     note: null
     note_de: null
     label: hohensalza1942-082
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-082.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -2099,6 +2183,12 @@ drzewce:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-124
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-063
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-074
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-086
@@ -2108,6 +2198,9 @@ drzewce:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-087
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-082
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-148
@@ -2153,20 +2246,6 @@ drzezgi:
     label: reymann1834-005
 dziadolina:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ус. [усадьба] Дядолина
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-060
-    crop: null
-    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
@@ -2194,6 +2273,20 @@ dziadolina:
     note_de: null
     label: kozlowski1861-005
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-005.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ус. [усадьба] Дядолина
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-060
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-060.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -2230,6 +2323,9 @@ dziadolina:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-005
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-060
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-064
@@ -2289,7 +2385,7 @@ glinianki:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Glinjanki
     feature: null
     feature_en: null
@@ -2298,7 +2394,7 @@ glinianki:
     note: null
     note_de: null
     label: hohensalza1942-022
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-022.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -2335,6 +2431,9 @@ glinianki:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-065
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-022
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-050
@@ -2343,20 +2442,6 @@ glinianki:
     label: ams1962-006
 grabina:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Трабина
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-064
-    crop: null
-    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -2384,6 +2469,20 @@ grabina:
     note_de: null
     label: kozlowski1861-067
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-067.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Трабина
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-064
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-064.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -2430,7 +2529,7 @@ grabina:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Grabina
     feature: null
     feature_en: null
@@ -2439,7 +2538,7 @@ grabina:
     note: null
     note_de: null
     label: hohensalza1942-050
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-050.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -2472,7 +2571,7 @@ grabina:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: '-'
     feature: tavern
     feature_en: Tavern
@@ -2481,7 +2580,7 @@ grabina:
     note: null
     note_de: null
     label: chrzanowski1858-027
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-027.jpg
     refs: []
   maps_on_site:
   - map: richter1843
@@ -2490,6 +2589,9 @@ grabina:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-067
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-064
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-034
@@ -2499,6 +2601,9 @@ grabina:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-014
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-050
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-112
@@ -2648,7 +2753,7 @@ gradzyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Hol. [Holendry] Grądzeń
     feature: null
     feature_en: null
@@ -2657,7 +2762,7 @@ gradzyn:
     note: null
     note_de: null
     label: chrzanowski1858-031
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-031.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -2676,7 +2781,7 @@ gradzyn:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Grądzeń
     feature: null
     feature_en: null
@@ -2685,7 +2790,7 @@ gradzyn:
     note: null
     note_de: null
     label: hohensalza1942-036
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-036.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -2734,9 +2839,15 @@ gradzyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-016
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-031
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-055
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-036
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-061
@@ -2745,20 +2856,6 @@ gradzyn:
     label: ams1962-023
 huta-lukomska:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Гута
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-052
-    crop: null
-    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -2820,7 +2917,7 @@ huta-lukomska:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Stara Huta
     feature: null
     feature_en: null
@@ -2829,7 +2926,21 @@ huta-lukomska:
     note: null
     note_de: null
     label: chrzanowski1858-057
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-057.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Гута
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-052
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-052.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -2862,7 +2973,7 @@ huta-lukomska:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Łukomska Huta
     feature: null
     feature_en: null
@@ -2871,7 +2982,7 @@ huta-lukomska:
     note: null
     note_de: null
     label: hohensalza1942-034
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-034.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -2914,12 +3025,21 @@ huta-lukomska:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-018
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-057
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-052
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-070
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-053
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-034
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-064
@@ -2928,20 +3048,6 @@ huta-lukomska:
     label: ams1962-025
 huta-trabczynska:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Хута
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-078
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -2973,7 +3079,7 @@ huta-trabczynska:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Stara Huta
     feature: null
     feature_en: null
@@ -2982,7 +3088,7 @@ huta-trabczynska:
     note: null
     note_de: null
     label: chrzanowski1858-021
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-021.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -2997,6 +3103,20 @@ huta-trabczynska:
     note_de: null
     label: kozlowski1861-053
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-053.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Хута
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-078
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-078.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3043,7 +3163,7 @@ huta-trabczynska:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Trąbczyńska Huta
     feature: null
     feature_en: null
@@ -3052,7 +3172,7 @@ huta-trabczynska:
     note: null
     note_de: null
     label: hohensalza1942-054
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-054.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -3089,9 +3209,15 @@ huta-trabczynska:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-020
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-021
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-053
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-078
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-046
@@ -3101,6 +3227,9 @@ huta-trabczynska:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-015
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-054
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-097
@@ -3109,20 +3238,6 @@ huta-trabczynska:
     label: ams1962-067
 imielanka:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ус. [усадьба] Имельно
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-042
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -3154,7 +3269,7 @@ imielanka:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Jmielanka
     feature: null
     feature_en: null
@@ -3163,7 +3278,21 @@ imielanka:
     note: null
     note_de: null
     label: chrzanowski1858-043
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-043.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ус. [усадьба] Имельно
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-042
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-042.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3228,6 +3357,12 @@ imielanka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-022
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-043
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-042
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-132
@@ -3242,20 +3377,6 @@ imielanka:
     label: ams1962-043
 imielno:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Имельно
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-040
-    crop: null
-    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -3315,7 +3436,7 @@ imielno:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Jmielna
     feature: null
     feature_en: null
@@ -3324,7 +3445,21 @@ imielno:
     note: null
     note_de: null
     label: chrzanowski1858-045
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-045.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Имельно
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-040
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-040.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3357,7 +3492,7 @@ imielno:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Imielno
     feature: null
     feature_en: null
@@ -3366,7 +3501,7 @@ imielno:
     note: null
     note_de: null
     label: hohensalza1942-076
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-076.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -3398,8 +3533,8 @@ imielno:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Ф.
     feature: folwark
     feature_en: Folwark
@@ -3408,7 +3543,7 @@ imielno:
     note: null
     note_de: null
     label: trojwiorstowkiloc-119
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-119.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3437,12 +3572,21 @@ imielno:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-024
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-045
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-040
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-080
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-125
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-076
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-032
@@ -3471,20 +3615,6 @@ jasniczy:
     label: richter1843-161
 jeziorko:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Езіорко
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-020
-    crop: null
-    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -3498,6 +3628,20 @@ jeziorko:
     note_de: null
     label: richter1843-026
     crop: /assets/maps/crops/richter1843/richter1843-026.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Езіорко
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-020
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-020.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3545,6 +3689,9 @@ jeziorko:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-026
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-020
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-090
@@ -3610,20 +3757,6 @@ kirchol:
     label: ams1962-045
 kolonia-wrabczyn:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Хол. [Холендры] Вромочинъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-030
-    crop: null
-    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -3641,7 +3774,7 @@ kolonia-wrabczyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Wrąbczynek
     feature: null
     feature_en: null
@@ -3650,12 +3783,12 @@ kolonia-wrabczyn:
     note: null
     note_de: null
     label: chrzanowski1858-103
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-103.jpg
     refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Wrąbczyńskie Hol.
     feature: null
     feature_en: null
@@ -3664,7 +3797,21 @@ kolonia-wrabczyn:
     note: null
     note_de: null
     label: chrzanowski1858-109
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-109.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Хол. [Холендры] Вромочинъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-030
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-030.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3698,6 +3845,12 @@ kolonia-wrabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-090
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-103
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-030
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-102
@@ -3706,20 +3859,6 @@ kolonia-wrabczyn:
     label: mapadrogi1890-008
 kopczyk:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: П. [Пасѣка] Копчикъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-082
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -3751,7 +3890,7 @@ kopczyk:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Kopczyk
     feature: null
     feature_en: null
@@ -3760,7 +3899,21 @@ kopczyk:
     note: null
     note_de: null
     label: chrzanowski1858-011
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-011.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: П. [Пасѣка] Копчикъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-082
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-082.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3783,25 +3936,17 @@ kopczyk:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-109
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-011
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-082
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-055
 kopojno:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Копойно
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-004
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -3875,7 +4020,7 @@ kopojno:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Kopiec
     feature: null
     feature_en: null
@@ -3884,7 +4029,21 @@ kopojno:
     note: null
     note_de: null
     label: chrzanowski1858-087
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-087.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Копойно
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-004
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-004.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -3945,7 +4104,7 @@ kopojno:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Kopojno
     feature: null
     feature_en: null
@@ -3954,7 +4113,7 @@ kopojno:
     note: null
     note_de: null
     label: hohensalza1942-098
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-098.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -3986,8 +4145,8 @@ kopojno:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Госп. д. [Господскій домъ]
     feature: manor
     feature_en: Manor house
@@ -3996,7 +4155,7 @@ kopojno:
     note: null
     note_de: null
     label: trojwiorstowkiloc-129
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-129.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -4028,6 +4187,12 @@ kopojno:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-069
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-087
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-004
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-118
@@ -4037,6 +4202,9 @@ kopojno:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-109
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-098
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-160
@@ -4065,20 +4233,6 @@ kopojno-parcele:
     label: null
 kosciolkow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Косціолковъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-022
-    crop: null
-    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
@@ -4138,7 +4292,7 @@ kosciolkow:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Kociołki
     feature: null
     feature_en: null
@@ -4147,7 +4301,21 @@ kosciolkow:
     note: null
     note_de: null
     label: chrzanowski1858-099
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-099.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Косціолковъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-022
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-022.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -4194,7 +4362,7 @@ kosciolkow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Kościołków
     feature: null
     feature_en: null
@@ -4203,7 +4371,7 @@ kosciolkow:
     note: null
     note_de: null
     label: hohensalza1942-078
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-078.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4246,6 +4414,12 @@ kosciolkow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-092
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-099
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-022
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-088
@@ -4255,6 +4429,9 @@ kosciolkow:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-081
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-078
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-029
@@ -4294,7 +4471,7 @@ koszelewska-laka:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Kozialąka
     feature: null
     feature_en: null
@@ -4303,7 +4480,7 @@ koszelewska-laka:
     note: null
     note_de: null
     label: chrzanowski1858-033
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-033.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -4322,7 +4499,7 @@ koszelewska-laka:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Koszelewska Łąka
     feature: null
     feature_en: null
@@ -4331,7 +4508,7 @@ koszelewska-laka:
     note: null
     note_de: null
     label: hohensalza1942-032
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-032.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4368,9 +4545,15 @@ koszelewska-laka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-028
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-033
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-057
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-032
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-055
@@ -4419,20 +4602,6 @@ laski:
     label: kozlowski1861-009
 lazinskie-oledry:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Хол. [Холендры] Лазинске
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-062
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -4464,7 +4633,7 @@ lazinskie-oledry:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Hol. [Holendry] Michalinowo
     feature: null
     feature_en: null
@@ -4473,7 +4642,7 @@ lazinskie-oledry:
     note: null
     note_de: null
     label: chrzanowski1858-023
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-023.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -4488,6 +4657,20 @@ lazinskie-oledry:
     note_de: null
     label: kozlowski1861-011
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-011.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Хол. [Холендры] Лазинске
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-062
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-062.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -4534,7 +4717,7 @@ lazinskie-oledry:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Lazinska Kolonja
     feature: null
     feature_en: null
@@ -4543,7 +4726,7 @@ lazinskie-oledry:
     note: null
     note_de: null
     label: hohensalza1942-048
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-048.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4575,8 +4758,8 @@ lazinskie-oledry:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: '-'
     feature: cemetery
     feature_en: Cemetery
@@ -4585,7 +4768,7 @@ lazinskie-oledry:
     note: null
     note_de: null
     label: trojwiorstowkiloc-157
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-157.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -4608,9 +4791,15 @@ lazinskie-oledry:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-030
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-023
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-011
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-062
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-040
@@ -4620,6 +4809,9 @@ lazinskie-oledry:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-021
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-048
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-088
@@ -4628,20 +4820,6 @@ lazinskie-oledry:
     label: ams1962-065
 lazy-trabczyn:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Лазы
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-086
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -4715,7 +4893,7 @@ lazy-trabczyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Łazy
     feature: null
     feature_en: null
@@ -4724,7 +4902,7 @@ lazy-trabczyn:
     note: null
     note_de: null
     label: chrzanowski1858-025
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-025.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -4739,6 +4917,20 @@ lazy-trabczyn:
     note_de: null
     label: kozlowski1861-043
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-043.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Лазы
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-086
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-086.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -4785,7 +4977,7 @@ lazy-trabczyn:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Lazy
     feature: null
     feature_en: null
@@ -4794,7 +4986,7 @@ lazy-trabczyn:
     note: null
     note_de: null
     label: hohensalza1942-064
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-064.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -4840,9 +5032,15 @@ lazy-trabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-139
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-025
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-043
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-086
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-126
@@ -4852,6 +5050,9 @@ lazy-trabczyn:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-011
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-064
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-109
@@ -4914,20 +5115,6 @@ lipowa-gorka:
     label: ams1962-115
 lomow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ломовъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-050
-    crop: null
-    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -5015,7 +5202,7 @@ lomow:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Łomow
     feature: null
     feature_en: null
@@ -5024,7 +5211,21 @@ lomow:
     note: null
     note_de: null
     label: chrzanowski1858-055
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-055.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ломовъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-050
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-050.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -5071,7 +5272,7 @@ lomow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Łomowo
     feature: null
     feature_en: null
@@ -5080,7 +5281,7 @@ lomow:
     note: null
     note_de: null
     label: hohensalza1942-040
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-040.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5129,6 +5330,12 @@ lomow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-136
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-055
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-050
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-066
@@ -5138,6 +5345,9 @@ lomow:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-049
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-040
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-070
@@ -5146,20 +5356,6 @@ lomow:
     label: ams1962-019
 ludwigslust:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Кол. [Колонія] Людвигслюстъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-012
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -5191,7 +5387,7 @@ ludwigslust:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Ludwigslust
     feature: null
     feature_en: null
@@ -5200,7 +5396,21 @@ ludwigslust:
     note: null
     note_de: null
     label: chrzanowski1858-091
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-091.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Кол. [Колонія] Людвигслюстъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-012
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-012.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -5247,7 +5457,7 @@ ludwigslust:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Mł. Las
     feature: null
     feature_en: null
@@ -5256,7 +5466,7 @@ ludwigslust:
     note: null
     note_de: null
     label: hohensalza1942-102
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-102.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5279,6 +5489,12 @@ ludwigslust:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-072
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-091
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-012
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-110
@@ -5288,25 +5504,14 @@ ludwigslust:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-023
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-102
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-181
 lukom:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Люкомъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-046
-    crop: null
-    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -5394,7 +5599,7 @@ lukom:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Łukom
     feature: null
     feature_en: null
@@ -5403,7 +5608,21 @@ lukom:
     note: null
     note_de: null
     label: chrzanowski1858-053
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-053.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Люкомъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-046
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-046.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -5450,7 +5669,7 @@ lukom:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Łukom
     feature: null
     feature_en: null
@@ -5459,7 +5678,7 @@ lukom:
     note: null
     note_de: null
     label: hohensalza1942-042
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-042.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5491,8 +5710,8 @@ lukom:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Госп. д. [Господскій домъ]
     feature: manor
     feature_en: Manor house
@@ -5501,7 +5720,7 @@ lukom:
     note: null
     note_de: null
     label: trojwiorstowkiloc-151
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-151.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -5536,6 +5755,12 @@ lukom:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-032
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-053
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-046
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-068
@@ -5545,6 +5770,9 @@ lukom:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-121
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-042
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-079
@@ -5584,7 +5812,7 @@ lukomskie-oledry:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Hol.
     feature: null
     feature_en: null
@@ -5593,7 +5821,7 @@ lukomskie-oledry:
     note: null
     note_de: null
     label: chrzanowski1858-051
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-051.jpg
     refs: []
   maps_on_site:
   - map: perthees1798
@@ -5602,6 +5830,9 @@ lukomskie-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-042
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-051
 lusnie-oledry:
   appearances:
   - map: vonpfau1770
@@ -5644,20 +5875,6 @@ lutow:
     label: richter1843-034
 malgorzatow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Малгожата
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-044
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -5689,7 +5906,7 @@ malgorzatow:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Małgorzatow
     feature: null
     feature_en: null
@@ -5698,7 +5915,21 @@ malgorzatow:
     note: null
     note_de: null
     label: chrzanowski1858-047
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-047.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Малгожата
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-044
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-044.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -5731,7 +5962,7 @@ malgorzatow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Vw Małgorzatów
     feature: null
     feature_en: null
@@ -5740,7 +5971,7 @@ malgorzatow:
     note: null
     note_de: null
     label: hohensalza1942-074
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-074.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5777,12 +6008,21 @@ malgorzatow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-036
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-047
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-044
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-082
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-024
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-074
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-041
@@ -5842,7 +6082,7 @@ maradz:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Maradz
     feature: null
     feature_en: null
@@ -5851,7 +6091,7 @@ maradz:
     note: null
     note_de: null
     label: hohensalza1942-114
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-114.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -5874,25 +6114,14 @@ maradz:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-025
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-114
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-094
 mariantow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Маріантовъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-094
-    crop: null
-    refs: []
   - map: gilly1802
     cited_as: Gilly 1802
     year: 1802
@@ -5938,7 +6167,7 @@ mariantow:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Maryantow
     feature: null
     feature_en: null
@@ -5947,7 +6176,7 @@ mariantow:
     note: null
     note_de: null
     label: chrzanowski1858-071
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-071.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -5962,6 +6191,20 @@ mariantow:
     note_de: null
     label: kozlowski1861-065
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-065.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Маріантовъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-094
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-094.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -6008,7 +6251,7 @@ mariantow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Marjantów
     feature: null
     feature_en: null
@@ -6017,7 +6260,7 @@ mariantow:
     note: null
     note_de: null
     label: hohensalza1942-068
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-068.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -6057,9 +6300,15 @@ mariantow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-145
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-071
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-065
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-094
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-028
@@ -6069,6 +6318,9 @@ mariantow:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-041
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-068
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-127
@@ -6077,20 +6329,6 @@ mariantow:
     label: ams1962-077
 michalinow-oledry:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Михалиново
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-076
-    crop: null
-    refs: []
   - map: colberg1827
     cited_as: Colberg 1827
     year: 1827
@@ -6150,7 +6388,7 @@ michalinow-oledry:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Michalinowo
     feature: null
     feature_en: null
@@ -6159,7 +6397,7 @@ michalinow-oledry:
     note: null
     note_de: null
     label: chrzanowski1858-075
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-075.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -6174,6 +6412,20 @@ michalinow-oledry:
     note_de: null
     label: kozlowski1861-015
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-015.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Михалиново
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-076
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-076.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -6220,7 +6472,7 @@ michalinow-oledry:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Hol. [Holendry] Michalinów
     feature: null
     feature_en: null
@@ -6229,7 +6481,7 @@ michalinow-oledry:
     note: null
     note_de: null
     label: hohensalza1942-056
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-056.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -6261,8 +6513,8 @@ michalinow-oledry:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кл. [Кладбище]
     feature: cemetery
     feature_en: Cemetery
@@ -6271,7 +6523,7 @@ michalinow-oledry:
     note: null
     note_de: null
     label: trojwiorstowkiloc-141
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-141.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -6280,9 +6532,15 @@ michalinow-oledry:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-038
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-075
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-015
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-076
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-043
@@ -6292,6 +6550,9 @@ michalinow-oledry:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-027
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-056
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-100
@@ -6300,20 +6561,6 @@ michalinow-oledry:
     label: ams1962-063
 michalinow-olesnicki:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Эмильенгеимъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-070
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -6345,7 +6592,7 @@ michalinow-olesnicki:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Emilienheim
     feature: null
     feature_en: null
@@ -6354,7 +6601,21 @@ michalinow-olesnicki:
     note: null
     note_de: null
     label: chrzanowski1858-067
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-067.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Эмильенгеимъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-070
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-070.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -6401,7 +6662,7 @@ michalinow-olesnicki:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Michalinów Oleśnicki
     feature: null
     feature_en: null
@@ -6410,7 +6671,7 @@ michalinow-olesnicki:
     note: null
     note_de: null
     label: hohensalza1942-084
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-084.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -6442,8 +6703,8 @@ michalinow-olesnicki:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кл. [Кладбище]
     feature: cemetery
     feature_en: Cemetery
@@ -6452,7 +6713,7 @@ michalinow-olesnicki:
     note: null
     note_de: null
     label: trojwiorstowkiloc-153
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-153.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -6475,6 +6736,12 @@ michalinow-olesnicki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-118
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-067
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-070
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-009
@@ -6484,6 +6751,9 @@ michalinow-olesnicki:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-091
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-084
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-139
@@ -6492,20 +6762,6 @@ michalinow-olesnicki:
     label: ams1962-049
 myszakow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Мышаковъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-038
-    crop: null
-    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -6593,7 +6849,7 @@ myszakow:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Myszakow
     feature: null
     feature_en: null
@@ -6602,7 +6858,21 @@ myszakow:
     note: null
     note_de: null
     label: chrzanowski1858-039
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-039.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Мышаковъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-038
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-038.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -6663,7 +6933,7 @@ myszakow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Myszaków
     feature: null
     feature_en: null
@@ -6672,7 +6942,7 @@ myszakow:
     note: null
     note_de: null
     label: hohensalza1942-028
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-028.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -6735,6 +7005,12 @@ myszakow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-098
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-039
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-038
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-076
@@ -6744,6 +7020,9 @@ myszakow:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-063
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-028
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-047
@@ -6783,7 +7062,7 @@ myszakowek:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Myszakówek
     feature: null
     feature_en: null
@@ -6792,7 +7071,7 @@ myszakowek:
     note: null
     note_de: null
     label: chrzanowski1858-037
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-037.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -6811,7 +7090,7 @@ myszakowek:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Myszakówek
     feature: null
     feature_en: null
@@ -6820,7 +7099,7 @@ myszakowek:
     note: null
     note_de: null
     label: hohensalza1942-026
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-026.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -6857,9 +7136,15 @@ myszakowek:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-047
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-037
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-061
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-026
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-044
@@ -6905,20 +7190,6 @@ noga:
     label: pelzucki1896-012
 nowawies-trabczyn:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Нова Вѣсь
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-092
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -7006,7 +7277,7 @@ nowawies-trabczyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Nowawieś
     feature: null
     feature_en: null
@@ -7015,7 +7286,7 @@ nowawies-trabczyn:
     note: null
     note_de: null
     label: chrzanowski1858-069
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-069.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -7030,6 +7301,20 @@ nowawies-trabczyn:
     note_de: null
     label: kozlowski1861-037
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-037.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Нова Вѣсь
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-092
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-092.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -7076,7 +7361,7 @@ nowawies-trabczyn:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Nowa Wieś
     feature: null
     feature_en: null
@@ -7085,7 +7370,7 @@ nowawies-trabczyn:
     note: null
     note_de: null
     label: hohensalza1942-070
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-070.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -7134,9 +7419,15 @@ nowawies-trabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-127
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-069
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-037
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-092
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-031
@@ -7146,6 +7437,9 @@ nowawies-trabczyn:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-095
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-070
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-136
@@ -7154,20 +7448,6 @@ nowawies-trabczyn:
     label: ams1962-089
 olchowo:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Кол. [Колонія] Софіенталь
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-014
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -7195,6 +7475,20 @@ olchowo:
     note_de: null
     label: richter1843-075
     crop: /assets/maps/crops/richter1843/richter1843-075.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Кол. [Колонія] Софіенталь
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-014
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-014.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -7241,7 +7535,7 @@ olchowo:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Olchowo
     feature: null
     feature_en: null
@@ -7250,7 +7544,7 @@ olchowo:
     note: null
     note_de: null
     label: hohensalza1942-104
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-104.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -7287,6 +7581,9 @@ olchowo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-075
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-014
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-108
@@ -7296,6 +7593,9 @@ olchowo:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-103
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-104
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-184
@@ -7304,20 +7604,6 @@ olchowo:
     label: ams1962-119
 olesnica:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Олесница
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-010
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -7402,6 +7688,20 @@ olesnica:
     label: richter1843-040
     crop: /assets/maps/crops/richter1843/richter1843-040.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Олесница
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-010
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-010.jpg
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -7447,7 +7747,7 @@ olesnica:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Erlenbruch (Olesnica)
     feature: null
     feature_en: null
@@ -7456,7 +7756,7 @@ olesnica:
     note: renamed to during Nazi Germany occupation
     note_de: null
     label: hohensalza1942-088
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-088.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -7505,6 +7805,9 @@ olesnica:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-040
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-010
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-112
@@ -7514,6 +7817,9 @@ olesnica:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-099
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-088
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-169
@@ -7524,8 +7830,8 @@ olesnica-folwark:
   appearances:
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Ф.
     feature: null
     feature_en: null
@@ -7534,7 +7840,7 @@ olesnica-folwark:
     note: null
     note_de: null
     label: trojwiorstowkiloc-127
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-127.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -7565,6 +7871,9 @@ olesnica-folwark:
     crop: null
     refs: []
   maps_on_site:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-127
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-170
@@ -7575,8 +7884,8 @@ orlina-duza:
   appearances:
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Орлины Дуже
     feature: null
     feature_en: null
@@ -7585,7 +7894,7 @@ orlina-duza:
     note: null
     note_de: null
     label: trojwiorstowkiloc-145
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-145.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -7604,7 +7913,7 @@ orlina-duza:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Orlina Duża
     feature: null
     feature_en: null
@@ -7613,12 +7922,12 @@ orlina-duza:
     note: null
     note_de: null
     label: hohensalza1942-110
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-110.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кл. [Кладбище]
     feature: cemetery
     feature_en: Cemetery
@@ -7627,7 +7936,7 @@ orlina-duza:
     note: null
     note_de: null
     label: trojwiorstowkiloc-147
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-147.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -7644,25 +7953,17 @@ orlina-duza:
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-142.jpg
     refs: []
   maps_on_site:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-145
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-176
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-110
 osiny:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Осины
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-068
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -7750,7 +8051,7 @@ osiny:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Osiny
     feature: null
     feature_en: null
@@ -7759,7 +8060,7 @@ osiny:
     note: null
     note_de: null
     label: chrzanowski1858-029
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-029.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -7774,6 +8075,20 @@ osiny:
     note_de: null
     label: kozlowski1861-039
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-039.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Осины
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-068
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-068.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -7820,7 +8135,7 @@ osiny:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Osiny
     feature: null
     feature_en: null
@@ -7829,7 +8144,7 @@ osiny:
     note: null
     note_de: null
     label: hohensalza1942-058
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-058.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -7878,9 +8193,15 @@ osiny:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-115
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-029
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-039
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-068
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-006
@@ -7890,6 +8211,9 @@ osiny:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-005
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-058
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-115
@@ -7898,20 +8222,6 @@ osiny:
     label: ams1962-055
 podbiel:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Подбеле
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-106
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -7999,7 +8309,7 @@ podbiel:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Podbiele
     feature: null
     feature_en: null
@@ -8008,7 +8318,21 @@ podbiel:
     note: null
     note_de: null
     label: chrzanowski1858-093
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-093.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Подбеле
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-106
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-106.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -8069,7 +8393,7 @@ podbiel:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Podbiel
     feature: null
     feature_en: null
@@ -8078,7 +8402,7 @@ podbiel:
     note: null
     note_de: null
     label: hohensalza1942-092
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-092.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -8127,6 +8451,12 @@ podbiel:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-148
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-093
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-106
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-016
@@ -8136,6 +8466,9 @@ podbiel:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-039
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-092
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-154
@@ -8203,7 +8536,7 @@ porabki:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Porąbki
     feature: null
     feature_en: null
@@ -8212,7 +8545,7 @@ porabki:
     note: null
     note_de: null
     label: chrzanowski1858-073
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-073.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -8283,6 +8616,9 @@ porabki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-142
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-073
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-034
@@ -8297,20 +8633,6 @@ porabki:
     label: ams1962-075
 przybyslaw:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Прибыславъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-088
-    crop: null
-    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -8338,6 +8660,20 @@ przybyslaw:
     note_de: null
     label: kozlowski1861-041
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-041.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Прибыславъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-088
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-088.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -8398,7 +8734,7 @@ przybyslaw:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Przybysław
     feature: null
     feature_en: null
@@ -8407,7 +8743,7 @@ przybyslaw:
     note: null
     note_de: null
     label: hohensalza1942-062
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-062.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -8444,6 +8780,9 @@ przybyslaw:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-041
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-088
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-124
@@ -8456,6 +8795,9 @@ przybyslaw:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-008
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-062
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-133
@@ -8792,7 +9134,7 @@ rosciszewo:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Rościszewo
     feature: null
     feature_en: null
@@ -8801,7 +9143,7 @@ rosciszewo:
     note: null
     note_de: null
     label: chrzanowski1858-017
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-017.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -8828,6 +9170,9 @@ rosciszewo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-044
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-017
 rydlowa-gora:
   appearances:
   - map: messtischblatt1940
@@ -8901,7 +9246,7 @@ ryjew:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Ryjewo
     feature: null
     feature_en: null
@@ -8910,12 +9255,15 @@ ryjew:
     note: null
     note_de: null
     label: chrzanowski1858-019
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-019.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-021
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-019
 sadornicz:
   appearances:
   - map: vonpfau1770
@@ -8995,20 +9343,6 @@ skokamskie-oledry:
     label: null
 skokum:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Скокомъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-008
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -9082,7 +9416,7 @@ skokum:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Skokum
     feature: null
     feature_en: null
@@ -9091,7 +9425,21 @@ skokum:
     note: null
     note_de: null
     label: chrzanowski1858-089
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-089.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Скокомъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-008
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-008.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9138,7 +9486,7 @@ skokum:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Skokum
     feature: null
     feature_en: null
@@ -9147,7 +9495,7 @@ skokum:
     note: null
     note_de: null
     label: hohensalza1942-096
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-096.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -9193,6 +9541,12 @@ skokum:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-066
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-089
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-008
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-114
@@ -9202,6 +9556,9 @@ skokum:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-101
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-096
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-163
@@ -9210,20 +9567,6 @@ skokum:
     label: ams1962-123
 smoleniec:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Смоленецъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-058
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -9283,7 +9626,7 @@ smoleniec:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Smoliniec
     feature: null
     feature_en: null
@@ -9292,7 +9635,21 @@ smoleniec:
     note: null
     note_de: null
     label: chrzanowski1858-035
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-035.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Смоленецъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-058
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-058.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9325,7 +9682,7 @@ smoleniec:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Smoleniec
     feature: null
     feature_en: null
@@ -9334,7 +9691,7 @@ smoleniec:
     note: null
     note_de: null
     label: hohensalza1942-030
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-030.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -9377,12 +9734,21 @@ smoleniec:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-101
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-035
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-058
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-074
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-059
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-030
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-053
@@ -9391,20 +9757,6 @@ smoleniec:
     label: ams1962-031
 stanislawow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Станиславовъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-098
-    crop: null
-    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -9418,6 +9770,20 @@ stanislawow:
     note_de: null
     label: kozlowski1861-032
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-032.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Станиславовъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-098
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-098.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9464,7 +9830,7 @@ stanislawow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Stanisławów
     feature: null
     feature_en: null
@@ -9473,7 +9839,7 @@ stanislawow:
     note: null
     note_de: null
     label: hohensalza1942-066
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-066.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -9507,12 +9873,18 @@ stanislawow:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-032
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-098
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-022
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-031
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-066
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-103
@@ -9523,8 +9895,8 @@ stanislawow-foresters-house:
   appearances:
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Гаіовы
     feature: null
     feature_en: null
@@ -9533,7 +9905,7 @@ stanislawow-foresters-house:
     note: null
     note_de: null
     label: trojwiorstowkiloc-100
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-100.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9550,25 +9922,14 @@ stanislawow-foresters-house:
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-134.jpg
     refs: []
   maps_on_site:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-100
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-134
 stawisko:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Стависко
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-054
-    crop: null
-    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -9614,7 +9975,7 @@ stawisko:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Stawisko
     feature: null
     feature_en: null
@@ -9623,7 +9984,21 @@ stawisko:
     note: null
     note_de: null
     label: chrzanowski1858-015
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-015.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Стависко
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-054
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-054.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9656,7 +10031,7 @@ stawisko:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Stawisko
     feature: null
     feature_en: null
@@ -9665,7 +10040,7 @@ stawisko:
     note: null
     note_de: null
     label: hohensalza1942-046
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-046.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -9706,12 +10081,21 @@ stawisko:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-047
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-015
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-054
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-061
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-047
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-046
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-073
@@ -9720,20 +10104,6 @@ stawisko:
     label: ams1962-017
 studzianka:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Студенка
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-149
-    crop: null
-    refs: []
   - map: lukom1766
     cited_as: Łukom 1766
     year: 1766
@@ -9793,7 +10163,7 @@ studzianka:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Studzienka
     feature: null
     feature_en: null
@@ -9802,7 +10172,21 @@ studzianka:
     note: null
     note_de: null
     label: chrzanowski1858-009
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-009.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Студенка
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-149
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-149.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -9849,7 +10233,7 @@ studzianka:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Studzienka
     feature: null
     feature_en: null
@@ -9858,7 +10242,7 @@ studzianka:
     note: null
     note_de: null
     label: hohensalza1942-120
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-120.jpg
     refs: []
   - map: bildplan1944
     cited_as: Bildplan 1944
@@ -9905,7 +10289,7 @@ studzianka:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: '-'
     feature: tavern
     feature_en: Tavern
@@ -9914,7 +10298,7 @@ studzianka:
     note: null
     note_de: null
     label: chrzanowski1858-007
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-007.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -9929,6 +10313,12 @@ studzianka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-106
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-009
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-149
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-058
@@ -9938,6 +10328,9 @@ studzianka:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-119
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-120
   - map: bildplan1944
     cited_as: Bildplan 1944
     label: bildplan1944-004
@@ -9949,20 +10342,6 @@ studzianka:
     label: ams1962-069
 swiatniki:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Свіонтники
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-108
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -10050,7 +10429,7 @@ swiatniki:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Swiątniki
     feature: null
     feature_en: null
@@ -10059,7 +10438,21 @@ swiatniki:
     note: null
     note_de: null
     label: chrzanowski1858-083
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-083.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Свіонтники
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-108
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-108.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -10106,7 +10499,7 @@ swiatniki:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Swiątniki
     feature: null
     feature_en: null
@@ -10115,7 +10508,7 @@ swiatniki:
     note: null
     note_de: null
     label: hohensalza1942-094
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-094.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -10150,6 +10543,12 @@ swiatniki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-084
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-083
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-108
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-122
@@ -10159,25 +10558,14 @@ swiatniki:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-113
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-094
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-157
 szetlew:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Шетлевъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-104
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -10265,7 +10653,7 @@ szetlew:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Szetlewo
     feature: null
     feature_en: null
@@ -10274,7 +10662,21 @@ szetlew:
     note: null
     note_de: null
     label: chrzanowski1858-095
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-095.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Шетлевъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-104
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-104.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -10307,7 +10709,7 @@ szetlew:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Szetlew
     feature: null
     feature_en: null
@@ -10316,7 +10718,7 @@ szetlew:
     note: null
     note_de: null
     label: hohensalza1942-118
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-118.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -10365,12 +10767,21 @@ szetlew:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-150
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-095
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-104
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-019
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-037
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-118
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-118
@@ -10379,34 +10790,6 @@ szetlew:
     label: ams1962-083
 szetlewek:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Шетлевекъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-096
-    crop: null
-    refs: []
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф.
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-143
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -10494,7 +10877,7 @@ szetlewek:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Szetlewek
     feature: null
     feature_en: null
@@ -10503,7 +10886,7 @@ szetlewek:
     note: null
     note_de: null
     label: chrzanowski1858-097
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-097.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -10518,6 +10901,34 @@ szetlewek:
     note_de: null
     label: kozlowski1861-030
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-030.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Шетлевекъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-096
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-096.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-143
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-143.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -10564,7 +10975,7 @@ szetlewek:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Szetlewek
     feature: null
     feature_en: null
@@ -10573,7 +10984,7 @@ szetlewek:
     note: null
     note_de: null
     label: hohensalza1942-116
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-116.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -10636,9 +11047,15 @@ szetlewek:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-152
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-097
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-030
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-096
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-025
@@ -10648,6 +11065,9 @@ szetlewek:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-033
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-116
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-200
@@ -10764,20 +11184,6 @@ tarszew-mlyn:
     label: richter1843-050
 tarszewo:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Кол. [Колонія] Фридрихсфельдъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-002
-    crop: null
-    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -10809,7 +11215,7 @@ tarszewo:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Tarszew
     feature: null
     feature_en: null
@@ -10818,7 +11224,21 @@ tarszewo:
     note: null
     note_de: null
     label: chrzanowski1858-081
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-081.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Кол. [Колонія] Фридрихсфельдъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-002
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-002.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -10865,7 +11285,7 @@ tarszewo:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Tarszewo
     feature: null
     feature_en: null
@@ -10874,7 +11294,7 @@ tarszewo:
     note: null
     note_de: null
     label: hohensalza1942-106
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-106.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -10892,8 +11312,8 @@ tarszewo:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кл. [Кладбище]
     feature: cemetery
     feature_en: Cemetery
@@ -10902,7 +11322,7 @@ tarszewo:
     note: null
     note_de: null
     label: trojwiorstowkiloc-131
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-131.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -10921,7 +11341,7 @@ tarszewo:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: '-'
     feature: cemetery
     feature_en: Cemetery
@@ -10930,7 +11350,7 @@ tarszewo:
     note: null
     note_de: null
     label: hohensalza1942-108
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-108.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
@@ -10939,6 +11359,12 @@ tarszewo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-081
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-081
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-002
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-116
@@ -10948,6 +11374,9 @@ tarszewo:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-107
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-106
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-190
@@ -10956,7 +11385,7 @@ tarszewo-mlyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: '-'
     feature: null
     feature_en: null
@@ -10965,25 +11394,14 @@ tarszewo-mlyn:
     note: null
     note_de: null
     label: chrzanowski1858-079
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-079.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-079
 trabczyn:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Тромбчинъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-090
-    crop: null
-    refs: []
   - map: blaeu1665
     cited_as: Blaeu 1665
     year: 1664
@@ -11071,7 +11489,7 @@ trabczyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Trąbczyn
     feature: null
     feature_en: null
@@ -11080,7 +11498,7 @@ trabczyn:
     note: null
     note_de: null
     label: chrzanowski1858-077
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-077.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -11095,6 +11513,20 @@ trabczyn:
     note_de: null
     label: kozlowski1861-045
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-045.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Тромбчинъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-090
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-090.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -11155,7 +11587,7 @@ trabczyn:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Drommin (Trąbczyn)
     feature: null
     feature_en: null
@@ -11164,7 +11596,7 @@ trabczyn:
     note: Renamed to during Nazi Germany occupation
     note_de: null
     label: hohensalza1942-090
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-090.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -11196,8 +11628,8 @@ trabczyn:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кирп. [Кирпичный]
     feature: brickworks
     feature_en: Brickworks
@@ -11206,7 +11638,7 @@ trabczyn:
     note: null
     note_de: null
     label: trojwiorstowkiloc-137
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-137.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -11224,8 +11656,8 @@ trabczyn:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кл. [Кладбище]
     feature: cemetery
     feature_en: Cemetery
@@ -11234,12 +11666,12 @@ trabczyn:
     note: null
     note_de: null
     label: trojwiorstowkiloc-139
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-139.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Госп. д. [Господскій домъ]
     feature: manor
     feature_en: Manor house
@@ -11248,7 +11680,7 @@ trabczyn:
     note: null
     note_de: null
     label: trojwiorstowkiloc-135
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-135.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -11283,9 +11715,15 @@ trabczyn:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-065
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-077
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-045
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-090
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-003
@@ -11298,6 +11736,9 @@ trabczyn:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-097
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-090
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-151
@@ -11661,7 +12102,7 @@ wincentowo:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Wincentowo
     feature: null
     feature_en: null
@@ -11670,7 +12111,7 @@ wincentowo:
     note: null
     note_de: null
     label: hohensalza1942-060
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-060.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -11704,6 +12145,9 @@ wincentowo:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-002
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-060
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-130
@@ -11712,20 +12156,6 @@ wincentowo:
     label: ams1962-053
 wlodzimirow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Ф. [Фольварокъ] Владимірово
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-066
-    crop: null
-    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -11753,6 +12183,20 @@ wlodzimirow:
     note_de: null
     label: kozlowski1861-059
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-059.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ф. [Фольварокъ] Владимірово
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-066
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-066.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -11799,7 +12243,7 @@ wlodzimirow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Włodzimirów
     feature: null
     feature_en: null
@@ -11808,7 +12252,7 @@ wlodzimirow:
     note: null
     note_de: null
     label: hohensalza1942-052
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-052.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -11845,6 +12289,9 @@ wlodzimirow:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-059
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-066
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-037
@@ -11854,6 +12301,9 @@ wlodzimirow:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-045
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-052
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-121
@@ -11924,20 +12374,6 @@ wlodzimirow-obreb:
     label: kozlowski1861-025
 wrabczyn:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Вромочинъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-018
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -12011,7 +12447,7 @@ wrabczyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Wrąbczyn
     feature: null
     feature_en: null
@@ -12020,7 +12456,21 @@ wrabczyn:
     note: null
     note_de: null
     label: chrzanowski1858-113
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-113.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Вромочинъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-018
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-018.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -12067,7 +12517,7 @@ wrabczyn:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Wrąbczyn
     feature: null
     feature_en: null
@@ -12076,7 +12526,7 @@ wrabczyn:
     note: null
     note_de: null
     label: hohensalza1942-010
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-010.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -12108,8 +12558,8 @@ wrabczyn:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Ф.
     feature: folwark
     feature_en: Folwark
@@ -12118,7 +12568,7 @@ wrabczyn:
     note: null
     note_de: null
     label: trojwiorstowkiloc-125
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-125.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -12150,6 +12600,12 @@ wrabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-057
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-113
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-018
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-094
@@ -12159,6 +12615,9 @@ wrabczyn:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-077
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-010
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-006
@@ -12187,20 +12646,6 @@ wrabczyn-gorski:
     label: slupca1957-018
 wrabczynek:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Вромочинекъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-028
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -12271,6 +12716,20 @@ wrabczynek:
     label: richter1843-158
     crop: /assets/maps/crops/richter1843/richter1843-158.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Вромочинекъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-028
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-028.jpg
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -12330,7 +12789,7 @@ wrabczynek:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Wrąbczynek
     feature: null
     feature_en: null
@@ -12339,7 +12798,7 @@ wrabczynek:
     note: null
     note_de: null
     label: hohensalza1942-012
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-012.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -12371,8 +12830,8 @@ wrabczynek:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Спир. [Спиртовый]
     feature: distillery
     feature_en: Distillery
@@ -12381,7 +12840,7 @@ wrabczynek:
     note: null
     note_de: null
     label: trojwiorstowkiloc-121
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-121.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -12399,8 +12858,8 @@ wrabczynek:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Госп.
     feature: manor
     feature_en: Manor house
@@ -12409,7 +12868,7 @@ wrabczynek:
     note: null
     note_de: null
     label: trojwiorstowkiloc-123
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-123.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -12441,6 +12900,9 @@ wrabczynek:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-158
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-028
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-100
@@ -12450,6 +12912,9 @@ wrabczynek:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-073
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-012
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-009
@@ -12475,7 +12940,7 @@ wrabczynek-dwor:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Wrąbczynek-Dwór
     feature: null
     feature_en: null
@@ -12484,7 +12949,7 @@ wrabczynek-dwor:
     note: null
     note_de: null
     label: hohensalza1942-014
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-014.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -12518,6 +12983,9 @@ wrabczynek-dwor:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-071
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-014
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-012
@@ -12526,20 +12994,6 @@ wrabczynek-dwor:
     label: ams1962-105
 wrabczynkowskie-holendry:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Хол. [Холендры] Вромбчинске
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-026
-    crop: null
-    refs: []
   - map: vonpfau1770
     cited_as: von Pfau 1770
     year: 1770
@@ -12610,6 +13064,20 @@ wrabczynkowskie-holendry:
     label: richter1843-155
     crop: /assets/maps/crops/richter1843/richter1843-155.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Хол. [Холендры] Вромбчинске
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-026
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-026.jpg
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -12655,7 +13123,7 @@ wrabczynkowskie-holendry:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Wrąbczynkowskie Holendry
     feature: null
     feature_en: null
@@ -12664,7 +13132,7 @@ wrabczynkowskie-holendry:
     note: null
     note_de: null
     label: hohensalza1942-020
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-020.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -12710,6 +13178,9 @@ wrabczynkowskie-holendry:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-155
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-026
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-098
@@ -12719,6 +13190,9 @@ wrabczynkowskie-holendry:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-069
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-020
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-021
@@ -12747,20 +13221,6 @@ wygoda:
     label: richter1843-060
 wymyslow:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: Вымысловъ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-110
-    crop: null
-    refs: []
   - map: perthees1798
     cited_as: Perthées 1798
     year: 1798
@@ -12834,7 +13294,7 @@ wymyslow:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Wymysłow
     feature: null
     feature_en: null
@@ -12843,7 +13303,21 @@ wymyslow:
     note: null
     note_de: null
     label: chrzanowski1858-111
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-111.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Вымысловъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-110
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-110.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -12876,7 +13350,7 @@ wymyslow:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Wymysłów
     feature: null
     feature_en: null
@@ -12885,7 +13359,7 @@ wymyslow:
     note: null
     note_de: null
     label: hohensalza1942-008
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-008.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -12931,12 +13405,21 @@ wymyslow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-078
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-111
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-110
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-106
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-105
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-008
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-172
@@ -12945,20 +13428,6 @@ wymyslow:
     label: ams1962-113
 zagorowo:
   appearances:
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
-    form: ЗАГОРОВЪ
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-016
-    crop: null
-    refs: []
   - map: blaeu1665
     cited_as: Blaeu 1665
     year: 1664
@@ -13088,7 +13557,7 @@ zagorowo:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Zagurow
     feature: null
     feature_en: null
@@ -13097,7 +13566,21 @@ zagorowo:
     note: null
     note_de: null
     label: chrzanowski1858-002
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-002.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: ЗАГОРОВЪ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-016
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-016.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -13144,7 +13627,7 @@ zagorowo:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Hinterberg (Zagorow)
     feature: null
     feature_en: null
@@ -13153,7 +13636,7 @@ zagorowo:
     note: renamed to during Nazi Germany occupation
     note_de: null
     label: hohensalza1942-086
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-086.jpg
     refs: []
   - map: slupca1957
     cited_as: Słupca 1957
@@ -13185,8 +13668,8 @@ zagorowo:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кирп. [Кирпичный]
     feature: brickworks
     feature_en: Brickworks
@@ -13195,7 +13678,7 @@ zagorowo:
     note: null
     note_de: null
     label: trojwiorstowkiloc-117
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-117.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -13213,8 +13696,8 @@ zagorowo:
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Евр. кл. [Еврейское кладбище]
     feature: cemetery
     feature_en: Cemetery
@@ -13223,12 +13706,12 @@ zagorowo:
     note: null
     note_de: null
     label: trojwiorstowkiloc-115
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-115.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
-    year: null
-    in_project: false
+    year: 1872
+    in_project: true
     form: Кл. [Кладбище]
     feature: cemetery
     feature_en: Cemetery
@@ -13237,7 +13720,7 @@ zagorowo:
     note: null
     note_de: null
     label: trojwiorstowkiloc-155
-    crop: null
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-155.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -13295,6 +13778,12 @@ zagorowo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-063
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-002
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-016
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-092
@@ -13304,6 +13793,9 @@ zagorowo:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-085
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-086
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-003
@@ -13363,7 +13855,7 @@ zalesie:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
-    in_project: false
+    in_project: true
     form: Adolfberg
     feature: null
     feature_en: null
@@ -13372,7 +13864,7 @@ zalesie:
     note: null
     note_de: null
     label: chrzanowski1858-065
-    crop: null
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-065.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -13405,7 +13897,7 @@ zalesie:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Zalesie
     feature: null
     feature_en: null
@@ -13414,7 +13906,7 @@ zalesie:
     note: null
     note_de: null
     label: hohensalza1942-072
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-072.jpg
     refs: []
   - map: ams1962
     cited_as: Army Map Service 1962
@@ -13437,12 +13929,18 @@ zalesie:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-130
+  - map: chrzanowski1858
+    cited_as: Chrzanowski 1858
+    label: chrzanowski1858-065
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-048
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-093
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-072
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-091
@@ -13451,7 +13949,7 @@ zdzary:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
-    in_project: false
+    in_project: true
     form: Oberförsterei Zdżary
     feature: null
     feature_en: null
@@ -13460,9 +13958,12 @@ zdzary:
     note: null
     note_de: null
     label: hohensalza1942-122
-    crop: null
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-122.jpg
     refs: []
-  maps_on_site: []
+  maps_on_site:
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-122
 zwierzyniec:
   appearances:
   - map: kozlowski1861

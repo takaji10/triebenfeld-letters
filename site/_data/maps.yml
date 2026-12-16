@@ -1745,6 +1745,1462 @@ blaeu1665:
     n: null
     skipped: false
   orig_lang: pl
+chrzanowski1858:
+  slug: chrzanowski1858
+  cited_as: Chrzanowski 1858
+  title: Karta dawnej Polski, XVIII. Poznań
+  title_en: Map of the former Poland, sheet XVIII, Poznań
+  title_de: null
+  maker: Wojciech Chrzanowski
+  scale: 1:300 000
+  year: 1858
+  kind: regional
+  kind_en: Regional map
+  kind_de: Regionalkarte
+  holder: null
+  reference: null
+  url: https://igrek.amzp.pl/details.php?id=11766975
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/chrzanowski1858/info.json
+  warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=chrzanowski1858
+  sat_warp: null
+  view_rotation: 0
+  width: 17436
+  height: 13816
+  rms_m: 474.53
+  n_labels: 55
+  n_places: 53
+  labels:
+  - id: chrzanowski1858-002
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Zagurow
+    shows: town
+    shows_en: Town
+    shows_de: Stadt
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7247
+    - 11361
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-002.jpg
+    lat: 52.166804
+    lon: 17.899963
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-005
+    role: place
+    place: biskupice-karczma
+    place_name: Biskupice
+    name: null
+    form: biskupie
+    shows: tavern
+    shows_en: Tavern
+    shows_de: Kretscham
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7312
+    - 12023
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-005.jpg
+    lat: 52.088411
+    lon: 17.92316
+    refs: []
+    sort_name: Biskupice
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-007
+    role: place
+    place: studzianka
+    place_name: Studzianka
+    name: null
+    form: '-'
+    shows: tavern
+    shows_en: Tavern
+    shows_de: Kretscham
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7078
+    - 12103
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-007.jpg
+    lat: 52.075792
+    lon: 17.881952
+    refs: []
+    sort_name: Studzianka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-009
+    role: place
+    place: studzianka
+    place_name: Studzianka
+    name: null
+    form: Studzienka
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7057
+    - 12165
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-009.jpg
+    lat: 52.068098
+    lon: 17.879195
+    refs: []
+    sort_name: Studzianka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-011
+    role: place
+    place: kopczyk
+    place_name: Kopczyk
+    name: null
+    form: Kopczyk
+    shows: apiary
+    shows_en: Apiary
+    shows_de: Bienenstand
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7473
+    - 11985
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-011.jpg
+    lat: 52.095053
+    lon: 17.951805
+    refs: []
+    sort_name: Kopczyk
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-015
+    role: place
+    place: stawisko
+    place_name: Stawisko
+    name: null
+    form: Stawisko
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7107
+    - 11811
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-015.jpg
+    lat: 52.111121
+    lon: 17.882215
+    refs: []
+    sort_name: Stawisko
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-017
+    role: place
+    place: rosciszewo
+    place_name: Rosciszewo
+    name: null
+    form: Rościszewo
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6920
+    - 11874
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-017.jpg
+    lat: 52.101148
+    lon: 17.849267
+    refs: []
+    sort_name: Rosciszewo
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-019
+    role: place
+    place: ryjew
+    place_name: Ryjew
+    name: null
+    form: Ryjewo
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6900
+    - 11820
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-019.jpg
+    lat: 52.107351
+    lon: 17.8447
+    refs: []
+    sort_name: Ryjew
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-021
+    role: place
+    place: huta-trabczynska
+    place_name: Huta Trąbczyńska
+    name: null
+    form: Stara Huta
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7219
+    - 11945
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-021.jpg
+    lat: 52.096538
+    lon: 17.904897
+    refs: []
+    sort_name: Huta Trąbczyńska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-023
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: Hol. Michalinowo
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7305
+    - 11838
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-023.jpg
+    lat: 52.110464
+    lon: 17.918709
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-025
+    role: place
+    place: lazy-trabczyn
+    place_name: Łazy
+    name: null
+    form: Łazy
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7490
+    - 11766
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-025.jpg
+    lat: 52.121488
+    lon: 17.951138
+    refs: []
+    sort_name: Łazy
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-027
+    role: place
+    place: grabina
+    place_name: Grabina
+    name: null
+    form: '-'
+    shows: tavern
+    shows_en: Tavern
+    shows_de: Kretscham
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7313
+    - 11804
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-027.jpg
+    lat: 52.114637
+    lon: 17.919581
+    refs: []
+    sort_name: Grabina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-029
+    role: place
+    place: osiny
+    place_name: Osiny
+    name: null
+    form: Osiny
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7401
+    - 11745
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-029.jpg
+    lat: 52.122844
+    lon: 17.934582
+    refs: []
+    sort_name: Osiny
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-031
+    role: place
+    place: gradzyn
+    place_name: Grądzeń
+    name: null
+    form: Grądzeń
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6844
+    - 11761
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-031.jpg
+    lat: 52.113685
+    lon: 17.833496
+    refs: []
+    sort_name: Grądzeń
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-033
+    role: place
+    place: koszelewska-laka
+    place_name: Koszelewska Łąka
+    name: null
+    form: Koziałąka
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6464
+    - 11680
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-033.jpg
+    lat: 52.118439
+    lon: 17.762955
+    refs: []
+    sort_name: Koszelewska Łąka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-035
+    role: place
+    place: smoleniec
+    place_name: Smoleniec
+    name: null
+    form: Smoliniec
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6535
+    - 11654
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-035.jpg
+    lat: 52.122474
+    lon: 17.775429
+    refs: []
+    sort_name: Smoleniec
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-037
+    role: place
+    place: myszakowek
+    place_name: Myszakówek
+    name: null
+    form: Myszakówek
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6645
+    - 11566
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-037.jpg
+    lat: 52.134438
+    lon: 17.793935
+    refs: []
+    sort_name: Myszakówek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-039
+    role: place
+    place: myszakow
+    place_name: Myszaków
+    name: null
+    form: Myszakow
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6699
+    - 11529
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-039.jpg
+    lat: 52.139569
+    lon: 17.803126
+    refs: []
+    sort_name: Myszaków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-041
+    role: place
+    place: adamierz
+    place_name: Adamierz
+    name: null
+    form: Adamierz
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6691
+    - 11469
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-041.jpg
+    lat: 52.146647
+    lon: 17.80064
+    refs: []
+    sort_name: Adamierz
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-043
+    role: place
+    place: imielanka
+    place_name: Imielanka
+    name: null
+    form: Jmielanka
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6913
+    - 11458
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-043.jpg
+    lat: 52.15085
+    lon: 17.840849
+    refs: []
+    sort_name: Imielanka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-045
+    role: place
+    place: imielno
+    place_name: Imielno
+    name: null
+    form: Jmielna
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6904
+    - 11531
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-045.jpg
+    lat: 52.141996
+    lon: 17.840465
+    refs: []
+    sort_name: Imielno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-047
+    role: place
+    place: malgorzatow
+    place_name: Małgorzatów
+    name: null
+    form: Małgorzatow
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6795
+    - 11544
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-047.jpg
+    lat: 52.139022
+    lon: 17.820853
+    refs: []
+    sort_name: Małgorzatów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-049
+    role: place
+    place: budy
+    place_name: Budy
+    name: null
+    form: Budy
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6747
+    - 11628
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-049.jpg
+    lat: 52.128343
+    lon: 17.813561
+    refs: []
+    sort_name: Budy
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-051
+    role: place
+    place: lukomskie-oledry
+    place_name: Łukomskie Olędry
+    name: null
+    form: Hol.
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6708
+    - 11729
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-051.jpg
+    lat: 52.115747
+    lon: 17.808198
+    refs: []
+    sort_name: Łukomskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-053
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: Łukom
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6914
+    - 11647
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-053.jpg
+    lat: 52.128241
+    lon: 17.844277
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-055
+    role: place
+    place: lomow
+    place_name: Łomów
+    name: null
+    form: Łomow
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6928
+    - 11728
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-055.jpg
+    lat: 52.118728
+    lon: 17.848216
+    refs: []
+    sort_name: Łomów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-057
+    role: place
+    place: huta-lukomska
+    place_name: Huta Łukomska
+    name: null
+    form: Stara huta
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7008
+    - 11692
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-057.jpg
+    lat: 52.124077
+    lon: 17.862155
+    refs: []
+    sort_name: Huta Łukomska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-059
+    role: place
+    place: bukowe
+    place_name: Bukowe
+    name: null
+    form: Bukowo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7061
+    - 11645
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-059.jpg
+    lat: 52.130392
+    lon: 17.870993
+    refs: []
+    sort_name: Bukowe
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-061
+    role: place
+    place: augustinow
+    place_name: Kolonia Augustinhof (Augustynów)
+    name: null
+    form: Augustynow
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7142
+    - 11585
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-061.jpg
+    lat: 52.138627
+    lon: 17.884702
+    refs: []
+    sort_name: Kolonia Augustinhof (Augustynów)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-063
+    role: place
+    place: drzewce
+    place_name: Drzewce
+    name: null
+    form: Drzewce
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7189
+    - 11580
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-063.jpg
+    lat: 52.139837
+    lon: 17.893169
+    refs: []
+    sort_name: Drzewce
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-065
+    role: place
+    place: zalesie
+    place_name: Kolonia Adolfsberg (Zalesie)
+    name: null
+    form: Adolfberg
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7401
+    - 11560
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-065.jpg
+    lat: 52.144987
+    lon: 17.931405
+    refs: []
+    sort_name: Kolonia Adolfsberg (Zalesie)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-067
+    role: place
+    place: michalinow-olesnicki
+    place_name: Emilienheim (Michalinów Oleśnicki)
+    name: null
+    form: Emilienheim
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7250
+    - 11662
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-067.jpg
+    lat: 52.130815
+    lon: 17.905678
+    refs: []
+    sort_name: Emilienheim (Michalinów Oleśnicki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-069
+    role: place
+    place: nowawies-trabczyn
+    place_name: Nowa Wieś
+    name: null
+    form: Nowawieś
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7432
+    - 11590
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-069.jpg
+    lat: 52.1418
+    lon: 17.937561
+    refs: []
+    sort_name: Nowa Wieś
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-071
+    role: place
+    place: mariantow
+    place_name: Mariantów
+    name: null
+    form: Maryantow
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7581
+    - 11662
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-071.jpg
+    lat: 52.135119
+    lon: 17.965912
+    refs: []
+    sort_name: Mariantów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-073
+    role: place
+    place: porabki
+    place_name: Porąbki
+    name: null
+    form: Porąbki
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7537
+    - 11706
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-073.jpg
+    lat: 52.129281
+    lon: 17.95866
+    refs: []
+    sort_name: Porąbki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-075
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: Michalinowo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7539
+    - 11747
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-075.jpg
+    lat: 52.124399
+    lon: 17.959729
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-077
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Trąbczyn
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7545
+    - 11604
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-077.jpg
+    lat: 52.141594
+    lon: 17.958365
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-079
+    role: place
+    place: tarszewo-mlyn
+    place_name: Tarszewo Młyn
+    name: null
+    form: '-'
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7743
+    - 11507
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-079.jpg
+    lat: 52.155779
+    lon: 17.99273
+    refs: []
+    sort_name: Tarszewo Młyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-081
+    role: place
+    place: tarszewo
+    place_name: Kolonia Friedrichsfeld (Tarszewo)
+    name: null
+    form: Tarszew
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7760
+    - 11467
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-081.jpg
+    lat: 52.160788
+    lon: 17.995136
+    refs: []
+    sort_name: Kolonia Friedrichsfeld (Tarszewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-083
+    role: place
+    place: swiatniki
+    place_name: Świątniki
+    name: null
+    form: Swiątniki
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7897
+    - 11551
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-083.jpg
+    lat: 52.152515
+    lon: 18.02151
+    refs: []
+    sort_name: Świątniki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-085
+    role: place
+    place: chrusciki
+    place_name: Kolonia Adelhof (Chruściki)
+    name: null
+    form: Adelow
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7809
+    - 11445
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-085.jpg
+    lat: 52.164058
+    lon: 18.003675
+    refs: []
+    sort_name: Kolonia Adelhof (Chruściki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-087
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: Kopiec
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7737
+    - 11399
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-087.jpg
+    lat: 52.168628
+    lon: 17.989783
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-089
+    role: place
+    place: skokum
+    place_name: Skokum
+    name: null
+    form: Skokum
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7566
+    - 11399
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-089.jpg
+    lat: 52.166404
+    lon: 17.958665
+    refs: []
+    sort_name: Skokum
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-091
+    role: place
+    place: ludwigslust
+    place_name: Kolonia Ludwigslust (Mały Las)
+    name: null
+    form: Ludwigslust
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7542
+    - 11290
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-091.jpg
+    lat: 52.179139
+    lon: 17.952426
+    refs: []
+    sort_name: Kolonia Ludwigslust (Mały Las)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-093
+    role: place
+    place: podbiel
+    place_name: Podbiel
+    name: null
+    form: Podbiele
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7691
+    - 11667
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-093.jpg
+    lat: 52.135951
+    lon: 17.986015
+    refs: []
+    sort_name: Podbiel
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-095
+    role: place
+    place: szetlew
+    place_name: Szetlew
+    name: null
+    form: Szetlewo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7745
+    - 11718
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-095.jpg
+    lat: 52.130549
+    lon: 17.996717
+    refs: []
+    sort_name: Szetlew
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-097
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: Szetlewek
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7729
+    - 11831
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-097.jpg
+    lat: 52.116815
+    lon: 17.995746
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-099
+    role: place
+    place: kosciolkow
+    place_name: Kościołków
+    name: null
+    form: Kociołki
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7001
+    - 11412
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-099.jpg
+    lat: 52.157501
+    lon: 17.856073
+    refs: []
+    sort_name: Kościołków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-101
+    role: place
+    place: dluga-gorka
+    place_name: Długa Górka
+    name: null
+    form: Dluga góra
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6961
+    - 11357
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-101.jpg
+    lat: 52.163564
+    lon: 17.847849
+    refs: []
+    sort_name: Długa Górka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-103
+    role: place
+    place: kolonia-wrabczyn
+    place_name: Kolonia Wrąbczyn
+    name: null
+    form: Wrąbczynek
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6727
+    - 11366
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-103.jpg
+    lat: 52.159444
+    lon: 17.805422
+    refs: []
+    sort_name: Kolonia Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-105
+    role: place
+    place: bialobrzeg
+    place_name: Białobrzeg
+    name: null
+    form: Białobrzeg
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6739
+    - 11196
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-105.jpg
+    lat: 52.179948
+    lon: 17.804686
+    refs: []
+    sort_name: Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-107
+    role: place
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
+    form: Białobrzeg
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6653
+    - 11132
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-107.jpg
+    lat: 52.18649
+    lon: 17.787937
+    refs: []
+    sort_name: Białobrzeg Młyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-109
+    role: place
+    place: kolonia-wrabczyn
+    place_name: Kolonia Wrąbczyn
+    name: null
+    form: Wrąbczyńskie Hol.
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6921
+    - 11227
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-109.jpg
+    lat: 52.178604
+    lon: 17.838338
+    refs: []
+    sort_name: Kolonia Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-111
+    role: place
+    place: wymyslow
+    place_name: Wymysłów
+    name: null
+    form: Wymysłow
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7263
+    - 11270
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-111.jpg
+    lat: 52.177905
+    lon: 17.901312
+    refs: []
+    sort_name: Wymysłów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: chrzanowski1858-113
+    role: place
+    place: wrabczyn
+    place_name: Wrąbczyn
+    name: null
+    form: Wrąbczyn
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7040
+    - 11319
+    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-113.jpg
+    lat: 52.16914
+    lon: 17.861573
+    refs: []
+    sort_name: Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  orig_lang: pl
 gilly1802:
   slug: gilly1802
   cited_as: Gilly 1802
@@ -2883,6 +4339,1540 @@ gilly1802:
     lon: 17.687908
     refs: []
     sort_name: Pyzdry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  orig_lang: pl
+hohensalza1942:
+  slug: hohensalza1942
+  cited_as: Hohensalza 1942
+  title: Karte des Kreises Konin, Regierungsbezirk Hohensalza
+  title_en: Map of the district of Konin, Regierungsbezirk Hohensalza, 1:100,000
+  title_de: null
+  maker: Katasteramt Konin
+  scale: 1:100 000
+  year: 1942
+  kind: regional
+  kind_en: Regional map
+  kind_de: Regionalkarte
+  holder: Geheimes Staatsarchiv Preußischer Kulturbesitz, Berlin (GStA PK)
+  reference: 'XI. HA, AKS, E, Nr. 51545 (Konin: Landkreis, Katasteramt, 1942)'
+  url: https://archive.spk-berlin.de/actaproweb/document/Vz_2e2f7c32-1ea6-4d2f-8fd1-a36c3a72af7e
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/hohensalza1942/info.json
+  warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=hohensalza1942
+  sat_warp: null
+  view_rotation: 0
+  width: 8973
+  height: 8377
+  rms_m: 91.15
+  n_labels: 58
+  n_places: 57
+  labels:
+  - id: hohensalza1942-008
+    role: place
+    place: wymyslow
+    place_name: Wymysłów
+    name: null
+    form: Wymysłów
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2769
+    - 5254
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-008.jpg
+    lat: 52.180744
+    lon: 17.901861
+    refs: []
+    sort_name: Wymysłów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-010
+    role: place
+    place: wrabczyn
+    place_name: Wrąbczyn
+    name: null
+    form: Wrąbczyn
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2405
+    - 5382
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-010.jpg
+    lat: 52.171023
+    lon: 17.856882
+    refs: []
+    sort_name: Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-012
+    role: place
+    place: wrabczynek
+    place_name: Wrąbczynek
+    name: null
+    form: Wrąbczynek
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2138
+    - 5274
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-012.jpg
+    lat: 52.179297
+    lon: 17.823893
+    refs: []
+    sort_name: Wrąbczynek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-014
+    role: place
+    place: wrabczynek-dwor
+    place_name: Wrąbczynek-Dwór
+    name: null
+    form: Wrąbczynek-Dwór
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2072
+    - 5359
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-014.jpg
+    lat: 52.17282
+    lon: 17.815737
+    refs: []
+    sort_name: Wrąbczynek-Dwór
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-016
+    role: place
+    place: bialobrzeg
+    place_name: Białobrzeg
+    name: null
+    form: Bialobrzeg
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1878
+    - 5264
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-016.jpg
+    lat: 52.180093
+    lon: 17.791767
+    refs: []
+    sort_name: Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-018
+    role: place
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
+    form: Kol. Białobrzeg
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1611
+    - 5337
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-018.jpg
+    lat: 52.174557
+    lon: 17.758775
+    refs: []
+    sort_name: Białobrzeg Młyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-020
+    role: place
+    place: wrabczynkowskie-holendry
+    place_name: Wrąbczynkowskie Holendry
+    name: null
+    form: Wrąbczynkowskie Holendry
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1911
+    - 5506
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-020.jpg
+    lat: 52.161624
+    lon: 17.79584
+    refs: []
+    sort_name: Wrąbczynkowskie Holendry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-022
+    role: place
+    place: glinianki
+    place_name: Glinianki
+    name: null
+    form: Glinjanki
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1714
+    - 5751
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-022.jpg
+    lat: 52.142956
+    lon: 17.771494
+    refs: []
+    sort_name: Glinianki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-026
+    role: place
+    place: myszakowek
+    place_name: Myszakówek
+    name: null
+    form: Myszakówek
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1830
+    - 5800
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-026.jpg
+    lat: 52.139202
+    lon: 17.785827
+    refs: []
+    sort_name: Myszakówek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-028
+    role: place
+    place: myszakow
+    place_name: Myszaków
+    name: null
+    form: Myszaków
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1947
+    - 5801
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-028.jpg
+    lat: 52.139111
+    lon: 17.800283
+    refs: []
+    sort_name: Myszaków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-030
+    role: place
+    place: smoleniec
+    place_name: Smoleniec
+    name: null
+    form: Smoleniec
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1824
+    - 6010
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-030.jpg
+    lat: 52.12318
+    lon: 17.785081
+    refs: []
+    sort_name: Smoleniec
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-032
+    role: place
+    place: koszelewska-laka
+    place_name: Koszelewska Łąka
+    name: null
+    form: Koszelewska Łąka
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1785
+    - 6093
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-032.jpg
+    lat: 52.116852
+    lon: 17.780261
+    refs: []
+    sort_name: Koszelewska Łąka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-034
+    role: place
+    place: huta-lukomska
+    place_name: Huta Łukomska
+    name: null
+    form: Łukomska Huta
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2070
+    - 6067
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-034.jpg
+    lat: 52.1188
+    lon: 17.815477
+    refs: []
+    sort_name: Huta Łukomska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-036
+    role: place
+    place: gradzyn
+    place_name: Grądzeń
+    name: null
+    form: Grądzeń
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2129
+    - 6190
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-036.jpg
+    lat: 52.109407
+    lon: 17.822765
+    refs: []
+    sort_name: Grądzeń
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-038
+    role: place
+    place: anielewo
+    place_name: Kolonia Ingelfingen (Anielewo)
+    name: null
+    form: Anielewo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2014
+    - 6260
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-038.jpg
+    lat: 52.104081
+    lon: 17.808554
+    refs: []
+    sort_name: Kolonia Ingelfingen (Anielewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-040
+    role: place
+    place: lomow
+    place_name: Łomów
+    name: null
+    form: Łomowo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2363
+    - 6072
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-040.jpg
+    lat: 52.118381
+    lon: 17.85168
+    refs: []
+    sort_name: Łomów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-042
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: Łukom
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2282
+    - 5920
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-042.jpg
+    lat: 52.129989
+    lon: 17.841675
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-044
+    role: place
+    place: bukowe
+    place_name: Bukowe
+    name: null
+    form: Bukowo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2467
+    - 5926
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-044.jpg
+    lat: 52.129508
+    lon: 17.864534
+    refs: []
+    sort_name: Bukowe
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-046
+    role: place
+    place: stawisko
+    place_name: Stawisko
+    name: null
+    form: Stawisko
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2505
+    - 6195
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-046.jpg
+    lat: 52.108978
+    lon: 17.869224
+    refs: []
+    sort_name: Stawisko
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-048
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: Lazinska Kolonja
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2887
+    - 6302
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-048.jpg
+    lat: 52.100766
+    lon: 17.916423
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-050
+    role: place
+    place: grabina
+    place_name: Grabina
+    name: null
+    form: Grabina
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2855
+    - 6150
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-050.jpg
+    lat: 52.112368
+    lon: 17.912472
+    refs: []
+    sort_name: Grabina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-052
+    role: place
+    place: wlodzimirow
+    place_name: Włodzimirów
+    name: null
+    form: Włodzimirów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2673
+    - 6034
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-052.jpg
+    lat: 52.121242
+    lon: 17.889986
+    refs: []
+    sort_name: Włodzimirów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-054
+    role: place
+    place: huta-trabczynska
+    place_name: Huta Trąbczyńska
+    name: null
+    form: Trąbczyńska Huta
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3038
+    - 6253
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-054.jpg
+    lat: 52.104486
+    lon: 17.935082
+    refs: []
+    sort_name: Huta Trąbczyńska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-056
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: Hol. Michalinów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3078
+    - 6052
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-056.jpg
+    lat: 52.119817
+    lon: 17.940028
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-058
+    role: place
+    place: osiny
+    place_name: Osiny
+    name: null
+    form: Osiny
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2983
+    - 5970
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-058.jpg
+    lat: 52.126086
+    lon: 17.928291
+    refs: []
+    sort_name: Osiny
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-060
+    role: place
+    place: wincentowo
+    place_name: Wincentowo
+    name: null
+    form: Wincentowo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3007
+    - 5901
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-060.jpg
+    lat: 52.131347
+    lon: 17.931258
+    refs: []
+    sort_name: Wincentowo
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-062
+    role: place
+    place: przybyslaw
+    place_name: Przybysław
+    name: null
+    form: Przybysław
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3094
+    - 5884
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-062.jpg
+    lat: 52.132634
+    lon: 17.942008
+    refs: []
+    sort_name: Przybysław
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-064
+    role: place
+    place: lazy-trabczyn
+    place_name: Łazy
+    name: null
+    form: Lazy
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3135
+    - 5979
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-064.jpg
+    lat: 52.12538
+    lon: 17.947072
+    refs: []
+    sort_name: Łazy
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-066
+    role: place
+    place: stanislawow
+    place_name: Stanisławów
+    name: null
+    form: Stanisławów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3373
+    - 6139
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-066.jpg
+    lat: 52.113142
+    lon: 17.976477
+    refs: []
+    sort_name: Stanisławów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-068
+    role: place
+    place: mariantow
+    place_name: Mariantów
+    name: null
+    form: Marjantów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3301
+    - 5905
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-068.jpg
+    lat: 52.131005
+    lon: 17.967585
+    refs: []
+    sort_name: Mariantów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-070
+    role: place
+    place: nowawies-trabczyn
+    place_name: Nowa Wieś
+    name: null
+    form: Nowa Wieś
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3001
+    - 5752
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-070.jpg
+    lat: 52.142717
+    lon: 17.930519
+    refs: []
+    sort_name: Nowa Wieś
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-072
+    role: place
+    place: zalesie
+    place_name: Kolonia Adolfsberg (Zalesie)
+    name: null
+    form: Zalesie
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2968
+    - 5721
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-072.jpg
+    lat: 52.145086
+    lon: 17.926442
+    refs: []
+    sort_name: Kolonia Adolfsberg (Zalesie)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-074
+    role: place
+    place: malgorzatow
+    place_name: Małgorzatów
+    name: null
+    form: Vw Małgorzatów
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2177
+    - 5812
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-074.jpg
+    lat: 52.138243
+    lon: 17.828702
+    refs: []
+    sort_name: Małgorzatów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-076
+    role: place
+    place: imielno
+    place_name: Imielno
+    name: null
+    form: Imielno
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2310
+    - 5790
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-076.jpg
+    lat: 52.139905
+    lon: 17.845137
+    refs: []
+    sort_name: Imielno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-078
+    role: place
+    place: kosciolkow
+    place_name: Kościołków
+    name: null
+    form: Kościołków
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2446
+    - 5525
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-078.jpg
+    lat: 52.160107
+    lon: 17.861946
+    refs: []
+    sort_name: Kościołków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-080
+    role: place
+    place: augustinow
+    place_name: Kolonia Augustinhof (Augustynów)
+    name: null
+    form: Augustynów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2544
+    - 5816
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-080.jpg
+    lat: 52.137891
+    lon: 17.87405
+    refs: []
+    sort_name: Kolonia Augustinhof (Augustynów)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-082
+    role: place
+    place: drzewce
+    place_name: Drzewce
+    name: null
+    form: Drzewce
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2670
+    - 5757
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-082.jpg
+    lat: 52.142377
+    lon: 17.88962
+    refs: []
+    sort_name: Drzewce
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-084
+    role: place
+    place: michalinow-olesnicki
+    place_name: Emilienheim (Michalinów Oleśnicki)
+    name: null
+    form: Michalinów Oleśnicki
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2760
+    - 5871
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-084.jpg
+    lat: 52.133668
+    lon: 17.900738
+    refs: []
+    sort_name: Emilienheim (Michalinów Oleśnicki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-086
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Hinterberg (Zagorow)
+    shows: town
+    shows_en: Town
+    shows_de: Stadt
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2722
+    - 5426
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-086.jpg
+    lat: 52.167626
+    lon: 17.896051
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-088
+    role: place
+    place: olesnica
+    place_name: Oleśnica
+    name: null
+    form: Erlenbruch (Olesnica)
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2966
+    - 5445
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-088.jpg
+    lat: 52.166146
+    lon: 17.9262
+    refs: []
+    sort_name: Oleśnica
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-090
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Drommin (Trąbczyn)
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3223
+    - 5778
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-090.jpg
+    lat: 52.140705
+    lon: 17.957949
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-092
+    role: place
+    place: podbiel
+    place_name: Podbiel
+    name: null
+    form: Podbiel
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3475
+    - 5796
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-092.jpg
+    lat: 52.1393
+    lon: 17.989087
+    refs: []
+    sort_name: Podbiel
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-094
+    role: place
+    place: swiatniki
+    place_name: Świątniki
+    name: null
+    form: Swiątniki
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3794
+    - 5614
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-094.jpg
+    lat: 52.153146
+    lon: 18.028507
+    refs: []
+    sort_name: Świątniki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-096
+    role: place
+    place: skokum
+    place_name: Skokum
+    name: null
+    form: Skokum
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3225
+    - 5466
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-096.jpg
+    lat: 52.164511
+    lon: 17.958202
+    refs: []
+    sort_name: Skokum
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-098
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: Kopojno
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3464
+    - 5435
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-098.jpg
+    lat: 52.166846
+    lon: 17.987734
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-100
+    role: place
+    place: chrusciki
+    place_name: Kolonia Adelhof (Chruściki)
+    name: null
+    form: Chruściki
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3575
+    - 5474
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-100.jpg
+    lat: 52.163856
+    lon: 18.001449
+    refs: []
+    sort_name: Kolonia Adelhof (Chruściki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-102
+    role: place
+    place: ludwigslust
+    place_name: Kolonia Ludwigslust (Mały Las)
+    name: null
+    form: Mł. Las
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3186
+    - 5331
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-102.jpg
+    lat: 52.174816
+    lon: 17.953386
+    refs: []
+    sort_name: Kolonia Ludwigslust (Mały Las)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-104
+    role: place
+    place: olchowo
+    place_name: Kolonia Sophienthal (Olchowo)
+    name: null
+    form: Olchowo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3233
+    - 5265
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-104.jpg
+    lat: 52.179846
+    lon: 17.959194
+    refs: []
+    sort_name: Kolonia Sophienthal (Olchowo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-106
+    role: place
+    place: tarszewo
+    place_name: Kolonia Friedrichsfeld (Tarszewo)
+    name: null
+    form: Tarszewo
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3591
+    - 5262
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-106.jpg
+    lat: 52.18003
+    lon: 18.00343
+    refs: []
+    sort_name: Kolonia Friedrichsfeld (Tarszewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-108
+    role: place
+    place: tarszewo
+    place_name: Kolonia Friedrichsfeld (Tarszewo)
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3567
+    - 5367
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-108.jpg
+    lat: 52.172021
+    lon: 18.000462
+    refs: []
+    sort_name: Kolonia Friedrichsfeld (Tarszewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-110
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Orlina Duża
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2877
+    - 6731
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-110.jpg
+    lat: 52.068034
+    lon: 17.91518
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-112
+    role: place
+    place: czarnybrod
+    place_name: Czarnybród
+    name: null
+    form: Czarny Bród
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3224
+    - 6544
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-112.jpg
+    lat: 52.082259
+    lon: 17.958059
+    refs: []
+    sort_name: Czarnybród
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-114
+    role: place
+    place: maradz
+    place_name: Maradz
+    name: null
+    form: Maradz
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3301
+    - 6277
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-114.jpg
+    lat: 52.102621
+    lon: 17.967578
+    refs: []
+    sort_name: Maradz
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-116
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: Szetlewek
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3562
+    - 6058
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-116.jpg
+    lat: 52.119298
+    lon: 17.999832
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-118
+    role: place
+    place: szetlew
+    place_name: Szetlew
+    name: null
+    form: Szetlew
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3539
+    - 5892
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-118.jpg
+    lat: 52.131967
+    lon: 17.996993
+    refs: []
+    sort_name: Szetlew
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-120
+    role: place
+    place: studzianka
+    place_name: Studzianka
+    name: null
+    form: Studzienka
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2482
+    - 6600
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-120.jpg
+    lat: 52.07808
+    lon: 17.866375
+    refs: []
+    sort_name: Studzianka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-122
+    role: place
+    place: zdzary
+    place_name: Zdżary
+    name: null
+    form: Oberförsterei Zdżary
+    shows: foresters-house
+    shows_en: Forester's house
+    shows_de: Försterhaus
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1798
+    - 5697
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-122.jpg
+    lat: 52.147065
+    lon: 17.781874
+    refs: []
+    sort_name: Zdżary
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: hohensalza1942-124
+    role: place
+    place: adamierz
+    place_name: Adamierz
+    name: null
+    form: Adamierz
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1876
+    - 5627
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-124.jpg
+    lat: 52.152396
+    lon: 17.791513
+    refs: []
+    sort_name: Adamierz
     letter: null
     from: null
     to: null
@@ -20242,6 +23232,2037 @@ trojwiorstowki1880:
     - abbr: Fähre
       en: ferry
       de: Fähre
+trojwiorstowkiloc:
+  slug: trojwiorstowkiloc
+  cited_as: Trójwiorstówki (LoC)
+  title: Военно-топографическая карта Европейской России, Рядъ XVII Листъ D (г. Калишской и Варшавской)
+  title_en: Military topographic map of European Russia, 1:126 000, Row XVII, Sheet D (Kalisz and Warsaw
+    governorates), the Library of Congress copy
+  title_de: null
+  maker: Kartograficheskoe zavedenie of the General Staff of the Russian Army (Картографическое заведение
+    Главного штаба)
+  scale: 1:126 000
+  year: 1872
+  kind: military
+  kind_en: Military map
+  kind_de: Militärkarte
+  holder: Library of Congress, Geography and Map Division, Washington, D.C.
+  reference: G7010 s126 .R8; LCCN 2017588176; set 'Russia 1:126 000; Sheets 1001-1500', image 406 (file
+    cs001342)
+  url: https://www.loc.gov/resource/gmdsetmaps.2017588176-003/?sp=406
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/trojwiorstowkiloc/info.json
+  warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=trojwiorstowkiloc
+  sat_warp: null
+  view_rotation: 0
+  width: 7844
+  height: 6045
+  rms_m: 117.52
+  n_labels: 77
+  n_places: 58
+  labels:
+  - id: trojwiorstowkiloc-002
+    role: place
+    place: tarszewo
+    place_name: Kolonia Friedrichsfeld (Tarszewo)
+    name: null
+    form: Кол. Фридрихсфельдъ
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4681
+    - 3989
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-002.jpg
+    lat: 52.177797
+    lon: 18.006065
+    refs: []
+    sort_name: Kolonia Friedrichsfeld (Tarszewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-004
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: Копойно
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4537
+    - 4091
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-004.jpg
+    lat: 52.165918
+    lon: 17.986923
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-006
+    role: place
+    place: chrusciki
+    place_name: Kolonia Adelhof (Chruściki)
+    name: null
+    form: Адельховъ
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4643
+    - 4147
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-006.jpg
+    lat: 52.162293
+    lon: 18.004453
+    refs: []
+    sort_name: Kolonia Adelhof (Chruściki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-008
+    role: place
+    place: skokum
+    place_name: Skokum
+    name: null
+    form: Скокомъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4334
+    - 4078
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-008.jpg
+    lat: 52.163967
+    lon: 17.955823
+    refs: []
+    sort_name: Skokum
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-010
+    role: place
+    place: olesnica
+    place_name: Oleśnica
+    name: null
+    form: Олесница
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4138
+    - 4019
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-010.jpg
+    lat: 52.166467
+    lon: 17.924577
+    refs: []
+    sort_name: Oleśnica
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-012
+    role: place
+    place: ludwigslust
+    place_name: Kolonia Ludwigslust (Mały Las)
+    name: null
+    form: Кол. Людвигслюстъ
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4291
+    - 3972
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-012.jpg
+    lat: 52.173297
+    lon: 17.946526
+    refs: []
+    sort_name: Kolonia Ludwigslust (Mały Las)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-014
+    role: place
+    place: olchowo
+    place_name: Kolonia Sophienthal (Olchowo)
+    name: null
+    form: Кол. Софіенталь
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4319
+    - 3892
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-014.jpg
+    lat: 52.181285
+    lon: 17.94867
+    refs: []
+    sort_name: Kolonia Sophienthal (Olchowo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-016
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: ЗАГОРОВЪ
+    shows: town
+    shows_en: Town
+    shows_de: Stadt
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3976
+    - 3975
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-016.jpg
+    lat: 52.168084
+    lon: 17.898876
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-018
+    role: place
+    place: wrabczyn
+    place_name: Wrąbczyn
+    name: null
+    form: Вромочинъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3714
+    - 3918
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-018.jpg
+    lat: 52.169362
+    lon: 17.857683
+    refs: []
+    sort_name: Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-020
+    role: place
+    place: jeziorko
+    place_name: Jeziorko
+    name: null
+    form: Ф. Езіорко
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3807
+    - 4062
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-020.jpg
+    lat: 52.157229
+    lon: 17.875552
+    refs: []
+    sort_name: Jeziorko
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-022
+    role: place
+    place: kosciolkow
+    place_name: Kościołków
+    name: null
+    form: Косціолковъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3706
+    - 4029
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-022.jpg
+    lat: 52.158762
+    lon: 17.859383
+    refs: []
+    sort_name: Kościołków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-024
+    role: place
+    place: dluga-gorka
+    place_name: Długa Górka
+    name: null
+    form: Длугогорка
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3668
+    - 3981
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-024.jpg
+    lat: 52.162697
+    lon: 17.852366
+    refs: []
+    sort_name: Długa Górka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-026
+    role: place
+    place: wrabczynkowskie-holendry
+    place_name: Wrąbczynkowskie Holendry
+    name: null
+    form: Хол. Вромбчинске
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3328
+    - 3928
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-026.jpg
+    lat: 52.162377
+    lon: 17.799458
+    refs: []
+    sort_name: Wrąbczynkowskie Holendry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-028
+    role: place
+    place: wrabczynek
+    place_name: Wrąbczynek
+    name: null
+    form: Вромочинекъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3509
+    - 3796
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-028.jpg
+    lat: 52.177666
+    lon: 17.82342
+    refs: []
+    sort_name: Wrąbczynek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-030
+    role: place
+    place: kolonia-wrabczyn
+    place_name: Kolonia Wrąbczyn
+    name: null
+    form: Хол. Вромочинъ
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3638
+    - 3762
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-030.jpg
+    lat: 52.182893
+    lon: 17.842074
+    refs: []
+    sort_name: Kolonia Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-032
+    role: place
+    place: bialobrzeg
+    place_name: Białobrzeg
+    name: null
+    form: Бялобржегъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3318
+    - 3742
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-032.jpg
+    lat: 52.179772
+    lon: 17.793063
+    refs: []
+    sort_name: Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-034
+    role: place
+    place: bialobrzeg-mlyn
+    place_name: Białobrzeg Młyn
+    name: null
+    form: Ус. Бялобржег
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3066
+    - 3747
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-034.jpg
+    lat: 52.175356
+    lon: 17.755011
+    refs: []
+    sort_name: Białobrzeg Młyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-036
+    role: place
+    place: adamierz
+    place_name: Adamierz
+    name: null
+    form: Ф. Адаміържсъ
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3306
+    - 4059
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-036.jpg
+    lat: 52.14967
+    lon: 17.799562
+    refs: []
+    sort_name: Adamierz
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-038
+    role: place
+    place: myszakow
+    place_name: Myszaków
+    name: null
+    form: Мышаковъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3260
+    - 4167
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-038.jpg
+    lat: 52.138759
+    lon: 17.795426
+    refs: []
+    sort_name: Myszaków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-040
+    role: place
+    place: imielno
+    place_name: Imielno
+    name: null
+    form: Имельно
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3663
+    - 4186
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-040.jpg
+    lat: 52.143274
+    lon: 17.856987
+    refs: []
+    sort_name: Imielno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-042
+    role: place
+    place: imielanka
+    place_name: Imielanka
+    name: null
+    form: Ус. Имельно
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3643
+    - 4111
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-042.jpg
+    lat: 52.150038
+    lon: 17.851988
+    refs: []
+    sort_name: Imielanka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-044
+    role: place
+    place: malgorzatow
+    place_name: Małgorzatów
+    name: null
+    form: Ф. Малгожата
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3462
+    - 4209
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-044.jpg
+    lat: 52.137957
+    lon: 17.827135
+    refs: []
+    sort_name: Małgorzatów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-046
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: Люкомъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3547
+    - 4307
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-046.jpg
+    lat: 52.13004
+    lon: 17.842585
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-048
+    role: place
+    place: bukowe
+    place_name: Bukowe
+    name: null
+    form: Буковъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3681
+    - 4331
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-048.jpg
+    lat: 52.129872
+    lon: 17.863518
+    refs: []
+    sort_name: Bukowe
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-050
+    role: place
+    place: lomow
+    place_name: Łomów
+    name: null
+    form: Ломовъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3584
+    - 4442
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-050.jpg
+    lat: 52.11788
+    lon: 17.851733
+    refs: []
+    sort_name: Łomów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-052
+    role: place
+    place: huta-lukomska
+    place_name: Huta Łukomska
+    name: null
+    form: Ф. Гута
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3438
+    - 4446
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-052.jpg
+    lat: 52.115217
+    lon: 17.829716
+    refs: []
+    sort_name: Huta Łukomska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-054
+    role: place
+    place: stawisko
+    place_name: Stawisko
+    name: null
+    form: Стависко
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3676
+    - 4560
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-054.jpg
+    lat: 52.108184
+    lon: 17.868769
+    refs: []
+    sort_name: Stawisko
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-056
+    role: place
+    place: anielewo
+    place_name: Kolonia Ingelfingen (Anielewo)
+    name: null
+    form: Ингельфенгенъ
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3274
+    - 4534
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-056.jpg
+    lat: 52.104346
+    lon: 17.807176
+    refs: []
+    sort_name: Kolonia Ingelfingen (Anielewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-058
+    role: place
+    place: smoleniec
+    place_name: Smoleniec
+    name: null
+    form: Смоленецъ
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3148
+    - 4373
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-058.jpg
+    lat: 52.117567
+    lon: 17.78386
+    refs: []
+    sort_name: Smoleniec
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-060
+    role: place
+    place: dziadolina
+    place_name: Dziadolina
+    name: null
+    form: Ус. Дядолина
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3438
+    - 4525
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-060.jpg
+    lat: 52.107762
+    lon: 17.831789
+    refs: []
+    sort_name: Dziadolina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-062
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: Хол. Лазинске
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3840
+    - 4645
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-062.jpg
+    lat: 52.10273
+    lon: 17.895848
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-064
+    role: place
+    place: grabina
+    place_name: Grabina
+    name: null
+    form: Трабина
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3970
+    - 4562
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-064.jpg
+    lat: 52.112597
+    lon: 17.913368
+    refs: []
+    sort_name: Grabina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-066
+    role: place
+    place: wlodzimirow
+    place_name: Włodzimirów
+    name: null
+    form: Ф. Владимірово
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3903
+    - 4456
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-066.jpg
+    lat: 52.121551
+    lon: 17.900435
+    refs: []
+    sort_name: Włodzimirów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-068
+    role: place
+    place: osiny
+    place_name: Osiny
+    name: null
+    form: Осины
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4106
+    - 4436
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-068.jpg
+    lat: 52.126616
+    lon: 17.930669
+    refs: []
+    sort_name: Osiny
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-070
+    role: place
+    place: michalinow-olesnicki
+    place_name: Emilienheim (Michalinów Oleśnicki)
+    name: null
+    form: Эмильенгеимъ
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3919
+    - 4334
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-070.jpg
+    lat: 52.133314
+    lon: 17.899659
+    refs: []
+    sort_name: Emilienheim (Michalinów Oleśnicki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-072
+    role: place
+    place: augustinow
+    place_name: Kolonia Augustinhof (Augustynów)
+    name: null
+    form: Августыновъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3774
+    - 4279
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-072.jpg
+    lat: 52.136235
+    lon: 17.876245
+    refs: []
+    sort_name: Kolonia Augustinhof (Augustynów)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-074
+    role: place
+    place: drzewce
+    place_name: Drzewce
+    name: null
+    form: Држевце
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3875
+    - 4239
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-074.jpg
+    lat: 52.14159
+    lon: 17.890499
+    refs: []
+    sort_name: Drzewce
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-076
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: Михалиново
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4142
+    - 4608
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-076.jpg
+    lat: 52.110949
+    lon: 17.940637
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-078
+    role: place
+    place: huta-trabczynska
+    place_name: Huta Trąbczyńska
+    name: null
+    form: Хута
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4107
+    - 4682
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-078.jpg
+    lat: 52.103418
+    lon: 17.937275
+    refs: []
+    sort_name: Huta Trąbczyńska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-080
+    role: place
+    place: czarnybrod
+    place_name: Czarnybród
+    name: null
+    form: Чарны Бродъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4251
+    - 4857
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-080.jpg
+    lat: 52.089158
+    lon: 17.963685
+    refs: []
+    sort_name: Czarnybród
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-082
+    role: place
+    place: kopczyk
+    place_name: Kopczyk
+    name: null
+    form: П. Копчикъ
+    shows: apiary
+    shows_en: Apiary
+    shows_de: Bienenstand
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4007
+    - 4862
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-082.jpg
+    lat: 52.084867
+    lon: 17.926846
+    refs: []
+    sort_name: Kopczyk
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-084
+    role: place
+    place: czerwonka
+    place_name: Czerwonka
+    name: null
+    form: Червонка
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4236
+    - 4541
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-084.jpg
+    lat: 52.118742
+    lon: 17.953122
+    refs: []
+    sort_name: Czerwonka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-086
+    role: place
+    place: lazy-trabczyn
+    place_name: Łazy
+    name: null
+    form: Лазы
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4218
+    - 4469
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-086.jpg
+    lat: 52.125255
+    lon: 17.948505
+    refs: []
+    sort_name: Łazy
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-088
+    role: place
+    place: przybyslaw
+    place_name: Przybysław
+    name: null
+    form: Ф. Прибыславъ
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4173
+    - 4401
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-088.jpg
+    lat: 52.130967
+    lon: 17.939903
+    refs: []
+    sort_name: Przybysław
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-090
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Тромбчинъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4306
+    - 4310
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-090.jpg
+    lat: 52.141636
+    lon: 17.957667
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-092
+    role: place
+    place: nowawies-trabczyn
+    place_name: Nowa Wieś
+    name: null
+    form: Ф. Нова Вѣсь
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4148
+    - 4277
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-092.jpg
+    lat: 52.142277
+    lon: 17.932861
+    refs: []
+    sort_name: Nowa Wieś
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-094
+    role: place
+    place: mariantow
+    place_name: Mariantów
+    name: null
+    form: Маріантовъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4361
+    - 4435
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-094.jpg
+    lat: 52.130702
+    lon: 17.969281
+    refs: []
+    sort_name: Mariantów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-096
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: Шетлевекъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4513
+    - 4577
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-096.jpg
+    lat: 52.119681
+    lon: 17.996037
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-098
+    role: place
+    place: stanislawow
+    place_name: Stanisławów
+    name: null
+    form: Ф. Станиславовъ
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4402
+    - 4609
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-098.jpg
+    lat: 52.114924
+    lon: 17.980058
+    refs: []
+    sort_name: Stanisławów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-100
+    role: place
+    place: stanislawow-foresters-house
+    place_name: Forester's house southwest of Stanisławów
+    name: null
+    form: Гаіовы
+    shows: foresters-house
+    shows_en: Forester's house
+    shows_de: Försterhaus
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4335
+    - 4639
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-100.jpg
+    lat: 52.111044
+    lon: 17.970693
+    refs: []
+    sort_name: Forester's house southwest of Stanisławów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-102
+    role: place
+    place: czarna-struga
+    place_name: Czarna Struga
+    name: null
+    form: Р. Чарна Струга
+    shows: water
+    shows_en: Water
+    shows_de: Gewässer
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4510
+    - 4795
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-102.jpg
+    lat: 52.099062
+    lon: 18.001302
+    refs: []
+    sort_name: Czarna Struga
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-104
+    role: place
+    place: szetlew
+    place_name: Szetlew
+    name: null
+    form: Шетлевъ
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4549
+    - 4456
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-104.jpg
+    lat: 52.131662
+    lon: 17.998317
+    refs: []
+    sort_name: Szetlew
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-106
+    role: place
+    place: podbiel
+    place_name: Podbiel
+    name: null
+    form: Ф. Подбеле
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4519
+    - 4420
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-106.jpg
+    lat: 52.13459
+    lon: 17.992827
+    refs: []
+    sort_name: Podbiel
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-108
+    role: place
+    place: swiatniki
+    place_name: Świątniki
+    name: null
+    form: Свіонтники
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4784
+    - 4271
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-108.jpg
+    lat: 52.152798
+    lon: 18.029071
+    refs: []
+    sort_name: Świątniki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-110
+    role: place
+    place: wymyslow
+    place_name: Wymysłów
+    name: null
+    form: Вымысловъ
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4032
+    - 3874
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-110.jpg
+    lat: 52.178491
+    lon: 17.904712
+    refs: []
+    sort_name: Wymysłów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-113
+    role: place
+    place: bukowe
+    place_name: Bukowe
+    name: null
+    form: Ф.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3691
+    - 4352
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-113.jpg
+    lat: 52.128047
+    lon: 17.865585
+    refs: []
+    sort_name: Bukowe
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-115
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Евр. кл.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: Jewish cemetery
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3747
+    - 4082
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-115.jpg
+    lat: 52.154402
+    lon: 17.866986
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-117
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Кирп.
+    shows: brickworks
+    shows_en: Brickworks
+    shows_de: Ziegelei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3773
+    - 4105
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-117.jpg
+    lat: 52.152639
+    lon: 17.871529
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-119
+    role: place
+    place: imielno
+    place_name: Imielno
+    name: null
+    form: Ф.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3629
+    - 4168
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-119.jpg
+    lat: 52.14444
+    lon: 17.851363
+    refs: []
+    sort_name: Imielno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-121
+    role: place
+    place: wrabczynek
+    place_name: Wrąbczynek
+    name: null
+    form: Спир.
+    shows: distillery
+    shows_en: Distillery
+    shows_de: Brennerei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3455
+    - 3778
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-121.jpg
+    lat: 52.178519
+    lon: 17.814766
+    refs: []
+    sort_name: Wrąbczynek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-123
+    role: place
+    place: wrabczynek
+    place_name: Wrąbczynek
+    name: null
+    form: Госп.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3420
+    - 3777
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-123.jpg
+    lat: 52.178066
+    lon: 17.809436
+    refs: []
+    sort_name: Wrąbczynek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-125
+    role: place
+    place: wrabczyn
+    place_name: Wrąbczyn
+    name: null
+    form: Ф.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3715
+    - 3940
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-125.jpg
+    lat: 52.167301
+    lon: 17.858411
+    refs: []
+    sort_name: Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-127
+    role: place
+    place: olesnica-folwark
+    place_name: Oleśnica-Folwark
+    name: null
+    form: Ф.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4132
+    - 4064
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-127.jpg
+    lat: 52.162127
+    lon: 17.924849
+    refs: []
+    sort_name: Oleśnica-Folwark
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-129
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: Госп. д.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4462
+    - 4086
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-129.jpg
+    lat: 52.165216
+    lon: 17.975427
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-131
+    role: place
+    place: tarszewo
+    place_name: Kolonia Friedrichsfeld (Tarszewo)
+    name: null
+    form: Кл.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4645
+    - 4069
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-131.jpg
+    lat: 52.169684
+    lon: 18.00271
+    refs: []
+    sort_name: Kolonia Friedrichsfeld (Tarszewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-135
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Госп. д.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4360
+    - 4315
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-135.jpg
+    lat: 52.14201
+    lon: 17.965981
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-137
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Кирп.
+    shows: brickworks
+    shows_en: Brickworks
+    shows_de: Ziegelei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4307
+    - 4277
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-137.jpg
+    lat: 52.144766
+    lon: 17.956953
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-139
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Кл.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4326
+    - 4347
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-139.jpg
+    lat: 52.138458
+    lon: 17.961669
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-141
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: Кл.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4171
+    - 4513
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-141.jpg
+    lat: 52.120367
+    lon: 17.942538
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-143
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: Ф.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4536
+    - 4567
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-143.jpg
+    lat: 52.120984
+    lon: 17.99926
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-145
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Орлины Дуже
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3951
+    - 5035
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-145.jpg
+    lat: 52.067665
+    lon: 17.9229
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-147
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Кл.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3942
+    - 4982
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-147.jpg
+    lat: 52.072526
+    lon: 17.920145
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-149
+    role: place
+    place: studzianka
+    place_name: Studzianka
+    name: null
+    form: Студенка
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3618
+    - 4875
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-149.jpg
+    lat: 52.077552
+    lon: 17.868245
+    refs: []
+    sort_name: Studzianka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-151
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: Госп. д.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3541
+    - 4315
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-151.jpg
+    lat: 52.129191
+    lon: 17.841886
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-153
+    role: place
+    place: michalinow-olesnicki
+    place_name: Emilienheim (Michalinów Oleśnicki)
+    name: null
+    form: Кл.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3862
+    - 4331
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-153.jpg
+    lat: 52.132705
+    lon: 17.890943
+    refs: []
+    sort_name: Emilienheim (Michalinów Oleśnicki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-155
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: Кл.
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3890
+    - 4034
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-155.jpg
+    lat: 52.16117
+    lon: 17.887394
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-157
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3935
+    - 4669
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-157.jpg
+    lat: 52.101952
+    lon: 17.910872
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  orig_lang: pl
 vonpfau1770:
   slug: vonpfau1770
   cited_as: von Pfau 1770
