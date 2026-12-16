@@ -9,6 +9,10 @@ adamierz:
     year: null
     in_project: false
     form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-036
@@ -19,6 +23,10 @@ adamierz:
     year: 1802
     in_project: true
     form: Jadamierz Hol.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-115
@@ -29,6 +37,10 @@ adamierz:
     year: 1834
     in_project: true
     form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-041
@@ -39,6 +51,10 @@ adamierz:
     year: 1843
     in_project: true
     form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-095
@@ -49,6 +65,10 @@ adamierz:
     year: 1880
     in_project: true
     form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-078
@@ -59,6 +79,10 @@ adamierz:
     year: 1940
     in_project: true
     form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-067
@@ -69,6 +93,10 @@ adamierz:
     year: 1957
     in_project: true
     form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-196
@@ -79,6 +107,10 @@ adamierz:
     year: 1962
     in_project: true
     form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-012
@@ -113,6 +145,10 @@ anielewo:
     year: null
     in_project: false
     form: Kolonia Ingelfingen
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-056
@@ -123,6 +159,10 @@ anielewo:
     year: 1834
     in_project: true
     form: Engelfingen
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-049
@@ -133,6 +173,10 @@ anielewo:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Jngelfingen
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-104
@@ -143,6 +187,10 @@ anielewo:
     year: 1880
     in_project: true
     form: Jngelfęgen
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-072
@@ -153,6 +201,10 @@ anielewo:
     year: 1890
     in_project: true
     form: Колонія Ингельфингенъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-030
@@ -163,6 +215,10 @@ anielewo:
     year: 1940
     in_project: true
     form: Anielewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-051
@@ -173,6 +229,10 @@ anielewo:
     year: 1957
     in_project: true
     form: Anielewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-058
@@ -183,6 +243,10 @@ anielewo:
     year: 1962
     in_project: true
     form: Anielewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-027
@@ -217,6 +281,10 @@ augustinow:
     year: null
     in_project: false
     form: Augustynów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-072
@@ -227,6 +295,10 @@ augustinow:
     year: 1834
     in_project: true
     form: Hol. [Holendry] Augustinow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-003
@@ -237,6 +309,10 @@ augustinow:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Augustinow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-121
@@ -247,6 +323,10 @@ augustinow:
     year: 1880
     in_project: true
     form: Augustynow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-012
@@ -257,6 +337,10 @@ augustinow:
     year: 1890
     in_project: true
     form: Августинувъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-016
@@ -267,6 +351,10 @@ augustinow:
     year: 1940
     in_project: true
     form: Augustynów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-089
@@ -277,6 +365,10 @@ augustinow:
     year: 1957
     in_project: true
     form: Augustynów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-145
@@ -287,6 +379,10 @@ augustinow:
     year: 1962
     in_project: true
     form: Augustynów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-039
@@ -321,6 +417,10 @@ bezslug:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry
     note_de: null
     label: gilly1802-034
@@ -331,6 +431,10 @@ bezslug:
     year: 1843
     in_project: true
     form: Beźsług
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-003
@@ -350,6 +454,10 @@ bialobrzeg:
     year: null
     in_project: false
     form: Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-032
@@ -360,6 +468,10 @@ bialobrzeg:
     year: 1834
     in_project: true
     form: Bialobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-110
@@ -370,6 +482,10 @@ bialobrzeg:
     year: 1843
     in_project: true
     form: Białobrżeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-164
@@ -380,6 +496,10 @@ bialobrzeg:
     year: 1880
     in_project: true
     form: Białobrzely
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-104
@@ -390,6 +510,10 @@ bialobrzeg:
     year: 1890
     in_project: true
     form: Бялобржегъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-078
@@ -400,6 +524,10 @@ bialobrzeg:
     year: 1940
     in_project: true
     form: Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-075
@@ -410,6 +538,10 @@ bialobrzeg:
     year: 1957
     in_project: true
     form: Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-015
@@ -420,6 +552,10 @@ bialobrzeg:
     year: 1962
     in_project: true
     form: Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-111
@@ -454,6 +590,10 @@ bialobrzeg-mlyn:
     year: null
     in_project: false
     form: Białobrzeg Młyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-034
@@ -464,6 +604,10 @@ bialobrzeg-mlyn:
     year: 1770
     in_project: true
     form: Bialabruk
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-054
@@ -474,6 +618,10 @@ bialobrzeg-mlyn:
     year: 1798
     in_project: true
     form: Młyn Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-064
@@ -484,6 +632,10 @@ bialobrzeg-mlyn:
     year: 1802
     in_project: true
     form: Biallobrzeg M.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-121
@@ -494,6 +646,10 @@ bialobrzeg-mlyn:
     year: 1834
     in_project: true
     form: Białobrzeg M.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-112
@@ -519,6 +675,10 @@ bieganszczyzna:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted these features
     note_de: null
     label: richter1843-005
@@ -535,6 +695,10 @@ biskupice-karczma:
     year: 1798
     in_project: true
     form: Biskupski
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared (erroneously?) north of the southern part of Trąbczyńskie Stare Olędry
     note_de: null
     label: perthees1798-002
@@ -545,6 +709,10 @@ biskupice-karczma:
     year: 1801
     in_project: true
     form: Biskupice
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: labelled as a tavern and field belonging to Biskupice [estate]
     note_de: null
     label: pambo1803-002
@@ -555,6 +723,10 @@ biskupice-karczma:
     year: 1802
     in_project: true
     form: Biskupicer Kr[ug]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-003
@@ -565,6 +737,10 @@ biskupice-karczma:
     year: 1858
     in_project: false
     form: Biskupie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -587,6 +763,10 @@ buda-wrabczynek:
     year: 1834
     in_project: true
     form: Buda
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-106
@@ -603,6 +783,10 @@ budy:
     year: 1766
     in_project: true
     form: Budy do Huty
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-002
@@ -613,6 +797,10 @@ budy:
     year: 1805
     in_project: true
     form: Budy Łukomskie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: hollring1804-002
@@ -623,6 +811,10 @@ budy:
     year: 1834
     in_project: true
     form: Lukomskie budy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-047
@@ -633,6 +825,10 @@ budy:
     year: 1843
     in_project: true
     form: Lukamske Budy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-010
@@ -643,6 +839,10 @@ budy:
     year: 1890
     in_project: true
     form: Лукомские Буды
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-028
@@ -653,6 +853,10 @@ budy:
     year: 1957
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: as part of Huta Łukomska
     note_de: null
     label: null
@@ -684,6 +888,10 @@ bukowe:
     year: null
     in_project: false
     form: Bukowe
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-048
@@ -694,6 +902,10 @@ bukowe:
     year: 1802
     in_project: true
     form: Bukower Hol.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-006
@@ -704,6 +916,10 @@ bukowe:
     year: 1834
     in_project: true
     form: Bukowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-057
@@ -714,6 +930,10 @@ bukowe:
     year: 1843
     in_project: true
     form: Bukowe
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-133
@@ -724,6 +944,10 @@ bukowe:
     year: 1880
     in_project: true
     form: Bukow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-084
@@ -734,6 +958,10 @@ bukowe:
     year: 1890
     in_project: true
     form: Букове
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-018
@@ -744,6 +972,10 @@ bukowe:
     year: 1940
     in_project: true
     form: Bukowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-123
@@ -754,6 +986,10 @@ bukowe:
     year: 1957
     in_project: true
     form: Bukowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-076
@@ -764,6 +1000,10 @@ bukowe:
     year: 1962
     in_project: true
     form: Bukowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-037
@@ -801,6 +1041,10 @@ chrusciki:
     year: null
     in_project: false
     form: Kolonia Adelhof
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-006
@@ -811,6 +1055,10 @@ chrusciki:
     year: 1834
     in_project: true
     form: Adelow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-091
@@ -821,6 +1069,10 @@ chrusciki:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Adelów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-087
@@ -831,6 +1083,10 @@ chrusciki:
     year: 1880
     in_project: true
     form: Adelhof
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-120
@@ -841,6 +1097,10 @@ chrusciki:
     year: 1940
     in_project: true
     form: Chruściki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-111
@@ -851,6 +1111,10 @@ chrusciki:
     year: 1957
     in_project: true
     form: Chruściki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-187
@@ -879,6 +1143,10 @@ cygany:
     year: 1800
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: krolikow1800-003
@@ -895,6 +1163,10 @@ czarna-struga:
     year: null
     in_project: false
     form: Czarna Struga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-102
@@ -905,6 +1177,10 @@ czarna-struga:
     year: 1802
     in_project: true
     form: Frischfeuer
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A hammer mill (Ger. ) existed along the Czarna Struga river south of Mariantów and was depicted
       on
     note_de: null
@@ -916,6 +1192,10 @@ czarna-struga:
     year: 1843
     in_project: true
     form: Czarna Struga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-170
@@ -926,6 +1206,10 @@ czarna-struga:
     year: 1880
     in_project: true
     form: F. Czarna struga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-049
@@ -936,6 +1220,10 @@ czarna-struga:
     year: 1940
     in_project: true
     form: Czarna Struga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-035
@@ -946,6 +1234,10 @@ czarna-struga:
     year: 1957
     in_project: true
     form: Czarna Struga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-166
@@ -956,6 +1248,10 @@ czarna-struga:
     year: 1962
     in_project: true
     form: Czarna Struga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-121
@@ -987,6 +1283,10 @@ czarnybrod:
     year: null
     in_project: false
     form: Czarnybród
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-080
@@ -997,6 +1297,10 @@ czarnybrod:
     year: 1798
     in_project: true
     form: Holendry Czarnybrod
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-052
@@ -1007,6 +1311,10 @@ czarnybrod:
     year: 1802
     in_project: true
     form: Czarnybrod Hol.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-011
@@ -1017,6 +1325,10 @@ czarnybrod:
     year: 1834
     in_project: true
     form: Czarny Brod
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-079
@@ -1027,6 +1339,10 @@ czarnybrod:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Czarnybrod
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-012
@@ -1037,6 +1353,10 @@ czarnybrod:
     year: 1880
     in_project: true
     form: Czarny Brod
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-052
@@ -1047,6 +1367,10 @@ czarnybrod:
     year: 1940
     in_project: true
     form: Czarny Bród
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-115
@@ -1057,6 +1381,10 @@ czarnybrod:
     year: 1944
     in_project: true
     form: Czarny Brod
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: bildplan1944-002
@@ -1067,6 +1395,10 @@ czarnybrod:
     year: 1957
     in_project: true
     form: Czarny Bród
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-091
@@ -1077,6 +1409,10 @@ czarnybrod:
     year: 1962
     in_project: true
     form: Czarny Bród
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-071
@@ -1117,6 +1453,10 @@ czerwonka:
     year: null
     in_project: false
     form: Czerwonka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-084
@@ -1127,6 +1467,10 @@ czerwonka:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared as a folwark
     note_de: null
     label: kozlowski1861-003
@@ -1137,6 +1481,10 @@ czerwonka:
     year: 1880
     in_project: true
     form: Czerwaka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-128
@@ -1156,6 +1504,10 @@ dluga-gorka:
     year: null
     in_project: false
     form: Długa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-024
@@ -1166,6 +1518,10 @@ dluga-gorka:
     year: 1802
     in_project: true
     form: Siodmagorka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Possibly appeared as
     note_de: null
     label: gilly1802-014
@@ -1176,6 +1532,10 @@ dluga-gorka:
     year: 1834
     in_project: true
     form: Długa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-031
@@ -1186,6 +1546,10 @@ dluga-gorka:
     year: 1841
     in_project: true
     form: Długa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: zagorow1841-004
@@ -1196,6 +1560,10 @@ dluga-gorka:
     year: 1843
     in_project: true
     form: Osada Dlugagórka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-008
@@ -1206,6 +1574,10 @@ dluga-gorka:
     year: 1940
     in_project: true
     form: Długa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-079
@@ -1216,6 +1588,10 @@ dluga-gorka:
     year: 1962
     in_project: true
     form: Długa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-101
@@ -1247,6 +1623,10 @@ drzewce:
     year: null
     in_project: false
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-074
@@ -1257,6 +1637,10 @@ drzewce:
     year: 1770
     in_project: true
     form: Drziwza
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-003
@@ -1267,6 +1651,10 @@ drzewce:
     year: 1798
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-032
@@ -1277,6 +1665,10 @@ drzewce:
     year: 1802
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-082
@@ -1287,6 +1679,10 @@ drzewce:
     year: 1834
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-059
@@ -1297,6 +1693,10 @@ drzewce:
     year: 1843
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-124
@@ -1307,6 +1707,10 @@ drzewce:
     year: 1880
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-086
@@ -1317,6 +1721,10 @@ drzewce:
     year: 1890
     in_project: true
     form: Джевце
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-014
@@ -1327,6 +1735,10 @@ drzewce:
     year: 1940
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-087
@@ -1337,6 +1749,10 @@ drzewce:
     year: 1957
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-148
@@ -1347,6 +1763,10 @@ drzewce:
     year: 1962
     in_project: true
     form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-047
@@ -1390,6 +1810,10 @@ drzezgi:
     year: 1790
     in_project: true
     form: Dręzgi
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-012
@@ -1400,6 +1824,10 @@ drzezgi:
     year: 1834
     in_project: true
     form: Drzęzgi
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: reymann1834-005
@@ -1419,6 +1847,10 @@ dziadolina:
     year: null
     in_project: false
     form: Dziadolina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-060
@@ -1429,6 +1861,10 @@ dziadolina:
     year: 1802
     in_project: true
     form: Dziadowy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-017
@@ -1439,6 +1875,10 @@ dziadolina:
     year: 1861
     in_project: true
     form: Dziadulina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: as a forest called
     note_de: null
     label: kozlowski1861-005
@@ -1449,6 +1889,10 @@ dziadolina:
     year: 1880
     in_project: true
     form: G. [Gehöft] Diadolina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-064
@@ -1459,6 +1903,10 @@ dziadolina:
     year: 1896
     in_project: true
     form: Dziadolina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pelzucki1896-004
@@ -1484,6 +1932,10 @@ garbin:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature, as a field
     note_de: null
     label: kozlowski1861-007
@@ -1500,6 +1952,10 @@ glinianki:
     year: 1896
     in_project: true
     form: Glinianki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: pelzucki1896-002
@@ -1510,6 +1966,10 @@ glinianki:
     year: 1940
     in_project: true
     form: Glinianki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-065
@@ -1520,6 +1980,10 @@ glinianki:
     year: 1957
     in_project: true
     form: Glinianki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-050
@@ -1530,6 +1994,10 @@ glinianki:
     year: 1962
     in_project: true
     form: Glinianki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-006
@@ -1555,6 +2023,10 @@ grabina:
     year: null
     in_project: false
     form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-064
@@ -1565,6 +2037,10 @@ grabina:
     year: 1843
     in_project: true
     form: Osada Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-014
@@ -1575,6 +2051,10 @@ grabina:
     year: 1861
     in_project: true
     form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-067
@@ -1585,6 +2065,10 @@ grabina:
     year: 1880
     in_project: true
     form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-034
@@ -1595,6 +2079,10 @@ grabina:
     year: 1890
     in_project: true
     form: Грабина
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-032
@@ -1605,6 +2093,10 @@ grabina:
     year: 1896
     in_project: true
     form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pelzucki1896-014
@@ -1615,6 +2107,10 @@ grabina:
     year: 1957
     in_project: true
     form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-112
@@ -1625,6 +2121,10 @@ grabina:
     year: 1962
     in_project: true
     form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-057
@@ -1659,6 +2159,10 @@ gradzen-las:
     year: 1940
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: messtischblatt1940-013
@@ -1669,6 +2173,10 @@ gradzen-las:
     year: 1957
     in_project: true
     form: Grądzeń-Las
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-067
@@ -1679,6 +2187,10 @@ gradzen-las:
     year: 1962
     in_project: true
     form: Grądzeń-Las
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-021
@@ -1701,6 +2213,10 @@ gradzyn:
     year: 1766
     in_project: true
     form: Grązien
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-004
@@ -1711,6 +2227,10 @@ gradzyn:
     year: 1798
     in_project: true
     form: Pustkowie Grądzin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-004
@@ -1721,6 +2241,10 @@ gradzyn:
     year: 1802
     in_project: true
     form: Grondzyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-020
@@ -1731,6 +2255,10 @@ gradzyn:
     year: 1805
     in_project: true
     form: Haulanderei Grądzyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: as part of the Kopojno estate
     note_de: null
     label: hollring1804-004
@@ -1741,6 +2269,10 @@ gradzyn:
     year: 1834
     in_project: true
     form: Gradzin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-055
@@ -1751,6 +2283,10 @@ gradzyn:
     year: 1843
     in_project: true
     form: Grazin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a customs office as
     note_de: null
     label: richter1843-016
@@ -1761,6 +2297,10 @@ gradzyn:
     year: 1858
     in_project: false
     form: Hol. [Holendry] Grądzeń
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -1771,6 +2311,10 @@ gradzyn:
     year: 1940
     in_project: true
     form: Grądzeń
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-055
@@ -1781,6 +2325,10 @@ gradzyn:
     year: 1957
     in_project: true
     form: Grądzeń
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-061
@@ -1791,6 +2339,10 @@ gradzyn:
     year: 1962
     in_project: true
     form: Grądzeń
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-023
@@ -1831,6 +2383,10 @@ huta-lukomska:
     year: null
     in_project: false
     form: Huta Łukomska
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-052
@@ -1841,6 +2397,10 @@ huta-lukomska:
     year: 1766
     in_project: true
     form: Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-006
@@ -1851,6 +2411,10 @@ huta-lukomska:
     year: 1770
     in_project: true
     form: Kuzoi
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: 'uncertain: "Kuzoi" could be derived from Kuźnia, an ironworks, which would likely have existed
       at Huta Łukomska'
     note_de: 'unsicher: „Kuzoi“ könnte von Kuźnia, Eisenhütte, abgeleitet sein; eine solche gab es in
@@ -1863,6 +2427,10 @@ huta-lukomska:
     year: 1802
     in_project: true
     form: Stara Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-023
@@ -1873,6 +2441,10 @@ huta-lukomska:
     year: 1843
     in_project: true
     form: Huta Lakomska
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-018
@@ -1883,6 +2455,10 @@ huta-lukomska:
     year: 1858
     in_project: false
     form: Stara Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -1893,6 +2469,10 @@ huta-lukomska:
     year: 1880
     in_project: true
     form: Guta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-070
@@ -1903,6 +2483,10 @@ huta-lukomska:
     year: 1940
     in_project: true
     form: Lukomska Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-053
@@ -1913,6 +2497,10 @@ huta-lukomska:
     year: 1957
     in_project: true
     form: Łukomska Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-064
@@ -1923,6 +2511,10 @@ huta-lukomska:
     year: 1962
     in_project: true
     form: Łukomska Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-025
@@ -1960,6 +2552,10 @@ huta-trabczynska:
     year: null
     in_project: false
     form: Huta Trąbczyńska
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-078
@@ -1970,6 +2566,10 @@ huta-trabczynska:
     year: 1834
     in_project: true
     form: Stara Huta Olędry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-075
@@ -1980,6 +2580,10 @@ huta-trabczynska:
     year: 1843
     in_project: true
     form: H.[olendry] Stara Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-020
@@ -1990,6 +2594,10 @@ huta-trabczynska:
     year: 1858
     in_project: false
     form: Stara Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -2000,6 +2608,10 @@ huta-trabczynska:
     year: 1861
     in_project: true
     form: Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-053
@@ -2010,6 +2622,10 @@ huta-trabczynska:
     year: 1880
     in_project: true
     form: Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-046
@@ -2020,6 +2636,10 @@ huta-trabczynska:
     year: 1890
     in_project: true
     form: Стара Гута
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-036
@@ -2030,6 +2650,10 @@ huta-trabczynska:
     year: 1940
     in_project: true
     form: Trąbczynska-Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-015
@@ -2040,6 +2664,10 @@ huta-trabczynska:
     year: 1957
     in_project: true
     form: Trąbczyńska-Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-097
@@ -2050,6 +2678,10 @@ huta-trabczynska:
     year: 1962
     in_project: true
     form: Trąbczyńska Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-067
@@ -2087,6 +2719,10 @@ imielanka:
     year: null
     in_project: false
     form: Imielanka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-042
@@ -2097,6 +2733,10 @@ imielanka:
     year: 1834
     in_project: true
     form: Jemielanka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-035
@@ -2107,6 +2747,10 @@ imielanka:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: richter1843-022
@@ -2117,6 +2761,10 @@ imielanka:
     year: 1880
     in_project: true
     form: G. [Gehöft] Jmelno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-132
@@ -2127,6 +2775,10 @@ imielanka:
     year: 1940
     in_project: true
     form: Kol. [Kolonia] Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Possibly
     note_de: null
     label: messtischblatt1940-017
@@ -2137,6 +2789,10 @@ imielanka:
     year: 1957
     in_project: true
     form: Imielano
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-035
@@ -2147,6 +2803,10 @@ imielanka:
     year: 1962
     in_project: true
     form: Kolonja Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-043
@@ -2178,6 +2838,10 @@ imielno:
     year: null
     in_project: false
     form: Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-040
@@ -2188,6 +2852,10 @@ imielno:
     year: 1766
     in_project: true
     form: Dezerta Jemielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: 'shown as deserted (the entry: "dezerta is Polish for an abandoned place")'
     note_de: null
     label: lukom1766-009
@@ -2198,6 +2866,10 @@ imielno:
     year: 1834
     in_project: true
     form: Jemielna
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-037
@@ -2208,6 +2880,10 @@ imielno:
     year: 1841
     in_project: true
     form: Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: zagorow1841-006
@@ -2218,6 +2894,10 @@ imielno:
     year: 1843
     in_project: true
     form: Iemielna
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-024
@@ -2228,6 +2908,10 @@ imielno:
     year: 1880
     in_project: true
     form: Jmelno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-080
@@ -2238,6 +2922,10 @@ imielno:
     year: 1940
     in_project: true
     form: Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-125
@@ -2248,6 +2936,10 @@ imielno:
     year: 1957
     in_project: true
     form: Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-032
@@ -2258,6 +2950,10 @@ imielno:
     year: 1962
     in_project: true
     form: Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-041
@@ -2295,6 +2991,10 @@ jasniczy:
     year: 1843
     in_project: true
     form: Jasniczy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-161
@@ -2311,6 +3011,10 @@ jeziorko:
     year: null
     in_project: false
     form: Jeziorko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-020
@@ -2321,6 +3025,10 @@ jeziorko:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: richter1843-026
@@ -2331,6 +3039,10 @@ jeziorko:
     year: 1880
     in_project: true
     form: Jeziorko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-090
@@ -2341,6 +3053,10 @@ jeziorko:
     year: 1957
     in_project: true
     form: Jeziorko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-027
@@ -2351,6 +3067,10 @@ jeziorko:
     year: 1962
     in_project: true
     form: Jeziorko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-097
@@ -2376,6 +3096,10 @@ kirchol:
     year: 1940
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: messtischblatt1940-019
@@ -2386,6 +3110,10 @@ kirchol:
     year: 1957
     in_project: true
     form: Kirhol
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-038
@@ -2396,6 +3124,10 @@ kirchol:
     year: 1962
     in_project: true
     form: Kirhol
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-045
@@ -2418,6 +3150,10 @@ kolonia-wrabczyn:
     year: null
     in_project: false
     form: Kolonia Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-030
@@ -2428,6 +3164,10 @@ kolonia-wrabczyn:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-090
@@ -2438,6 +3178,10 @@ kolonia-wrabczyn:
     year: 1880
     in_project: true
     form: Chol. [Cholendry] Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-102
@@ -2448,6 +3192,10 @@ kolonia-wrabczyn:
     year: 1890
     in_project: true
     form: Колонія Вромбчинъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-008
@@ -2470,6 +3218,10 @@ kopczyk:
     year: null
     in_project: false
     form: Kopczyk
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-082
@@ -2480,6 +3232,10 @@ kopczyk:
     year: 1834
     in_project: true
     form: Kopczyk
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-077
@@ -2490,6 +3246,10 @@ kopczyk:
     year: 1843
     in_project: true
     form: Kar. [Karczma] Kopczyk
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-109
@@ -2500,6 +3260,10 @@ kopczyk:
     year: 1880
     in_project: true
     form: Bn H. [Bienenhaus] Kapczik
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-055
@@ -2522,6 +3286,10 @@ kopojno:
     year: null
     in_project: false
     form: Kopojno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-004
@@ -2532,6 +3300,10 @@ kopojno:
     year: 1770
     in_project: true
     form: Kopaino
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-007
@@ -2542,6 +3314,10 @@ kopojno:
     year: 1798
     in_project: true
     form: Kopanie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-006
@@ -2552,6 +3328,10 @@ kopojno:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a windmill
     note_de: null
     label: gilly1802-027
@@ -2562,6 +3342,10 @@ kopojno:
     year: 1834
     in_project: true
     form: Kopoino
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-087
@@ -2572,6 +3356,10 @@ kopojno:
     year: 1843
     in_project: true
     form: Kopojno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-069
@@ -2582,6 +3370,10 @@ kopojno:
     year: 1858
     in_project: false
     form: Kopiec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -2592,6 +3384,10 @@ kopojno:
     year: 1880
     in_project: true
     form: Kopojno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-118
@@ -2602,6 +3398,10 @@ kopojno:
     year: 1890
     in_project: true
     form: Копойно
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-062
@@ -2612,6 +3412,10 @@ kopojno:
     year: 1901
     in_project: false
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a manor house
     note_de: null
     label: null
@@ -2622,6 +3426,10 @@ kopojno:
     year: 1940
     in_project: true
     form: Kopojno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-109
@@ -2632,6 +3440,10 @@ kopojno:
     year: 1957
     in_project: true
     form: Kopojno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-160
@@ -2642,6 +3454,10 @@ kopojno:
     year: 1962
     in_project: true
     form: Kopojno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-125
@@ -2685,6 +3501,10 @@ kopojno-parcele:
     year: 1957
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Likely appeared in the later half of the 20th century (not present on
     note_de: null
     label: null
@@ -2701,6 +3521,10 @@ kosciolkow:
     year: null
     in_project: false
     form: Kościołków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-022
@@ -2711,6 +3535,10 @@ kosciolkow:
     year: 1802
     in_project: true
     form: Koscialkowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-029
@@ -2721,6 +3549,10 @@ kosciolkow:
     year: 1834
     in_project: true
     form: Kosciółki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-007
@@ -2731,6 +3563,10 @@ kosciolkow:
     year: 1841
     in_project: true
     form: Kościołków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: zagorow1841-002
@@ -2741,6 +3577,10 @@ kosciolkow:
     year: 1843
     in_project: true
     form: Kosciolkow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-092
@@ -2751,6 +3591,10 @@ kosciolkow:
     year: 1880
     in_project: true
     form: Kosciolkow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-088
@@ -2761,6 +3605,10 @@ kosciolkow:
     year: 1890
     in_project: true
     form: Косьцёлковъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-012
@@ -2771,6 +3619,10 @@ kosciolkow:
     year: 1940
     in_project: true
     form: Kościołków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-081
@@ -2781,6 +3633,10 @@ kosciolkow:
     year: 1957
     in_project: true
     form: Kościołków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-029
@@ -2791,6 +3647,10 @@ kosciolkow:
     year: 1962
     in_project: true
     form: Kościołków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-099
@@ -2831,6 +3691,10 @@ koszelewska-laka:
     year: 1802
     in_project: true
     form: Kozialewskalonka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-032
@@ -2841,6 +3705,10 @@ koszelewska-laka:
     year: 1843
     in_project: true
     form: Hol. [Holendry] Koszelewska Ląka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-028
@@ -2851,6 +3719,10 @@ koszelewska-laka:
     year: 1858
     in_project: false
     form: Kozialąka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -2861,6 +3733,10 @@ koszelewska-laka:
     year: 1940
     in_project: true
     form: Koszelewska Łąka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-057
@@ -2871,6 +3747,10 @@ koszelewska-laka:
     year: 1957
     in_project: true
     form: Koszelewska Łąka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-055
@@ -2881,6 +3761,10 @@ koszelewska-laka:
     year: 1962
     in_project: true
     form: Koszelewska Łąka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-029
@@ -2909,6 +3793,10 @@ krolestwo:
     year: 1957
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Likely appeared in the later half of the 20th century (not present on
     note_de: null
     label: null
@@ -2925,6 +3813,10 @@ laski:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: kozlowski1861-009
@@ -2941,6 +3833,10 @@ lazinskie-oledry:
     year: null
     in_project: false
     form: Łazińskie Olędry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-062
@@ -2951,6 +3847,10 @@ lazinskie-oledry:
     year: 1834
     in_project: true
     form: Lazinskie Hol.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-009
@@ -2961,6 +3861,10 @@ lazinskie-oledry:
     year: 1843
     in_project: true
     form: Hol. [Holendry] Lazinskie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: location erroneously switched with )
     note_de: null
     label: richter1843-030
@@ -2971,6 +3875,10 @@ lazinskie-oledry:
     year: 1861
     in_project: true
     form: Łazinskie [Kolonie]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-011
@@ -2981,6 +3889,10 @@ lazinskie-oledry:
     year: 1880
     in_project: true
     form: Hol. [Holendry] Łazinske
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-040
@@ -2991,6 +3903,10 @@ lazinskie-oledry:
     year: 1890
     in_project: true
     form: Лазинскіе Олендры
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-038
@@ -3001,6 +3917,10 @@ lazinskie-oledry:
     year: 1940
     in_project: true
     form: Łazińska Kolonja
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-021
@@ -3011,6 +3931,10 @@ lazinskie-oledry:
     year: 1957
     in_project: true
     form: Łazińska Kolonia
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-088
@@ -3021,6 +3945,10 @@ lazinskie-oledry:
     year: 1962
     in_project: true
     form: Kolonja Łazińska
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-065
@@ -3058,6 +3986,10 @@ lazy-trabczyn:
     year: null
     in_project: false
     form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-086
@@ -3068,6 +4000,10 @@ lazy-trabczyn:
     year: 1770
     in_project: true
     form: Lase
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-011
@@ -3078,6 +4014,10 @@ lazy-trabczyn:
     year: 1790
     in_project: true
     form: Lasy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-002
@@ -3088,6 +4028,10 @@ lazy-trabczyn:
     year: 1798
     in_project: true
     form: Lazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-050
@@ -3098,6 +4042,10 @@ lazy-trabczyn:
     year: 1802
     in_project: true
     form: Lazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-091
@@ -3108,6 +4056,10 @@ lazy-trabczyn:
     year: 1843
     in_project: true
     form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-139
@@ -3118,6 +4070,10 @@ lazy-trabczyn:
     year: 1861
     in_project: true
     form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-043
@@ -3128,6 +4084,10 @@ lazy-trabczyn:
     year: 1880
     in_project: true
     form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-126
@@ -3138,6 +4098,10 @@ lazy-trabczyn:
     year: 1890
     in_project: true
     form: Лазы
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-040
@@ -3148,6 +4112,10 @@ lazy-trabczyn:
     year: 1940
     in_project: true
     form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-011
@@ -3158,6 +4126,10 @@ lazy-trabczyn:
     year: 1957
     in_project: true
     form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-109
@@ -3168,6 +4140,10 @@ lazy-trabczyn:
     year: 1962
     in_project: true
     form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-061
@@ -3214,6 +4190,10 @@ lipowa-gorka:
     year: 1841
     in_project: true
     form: Lipowa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: zagorow1841-010
@@ -3224,6 +4204,10 @@ lipowa-gorka:
     year: 1957
     in_project: true
     form: Lipowa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-178
@@ -3234,6 +4218,10 @@ lipowa-gorka:
     year: 1962
     in_project: true
     form: Lipowa Górka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-115
@@ -3256,6 +4244,10 @@ lomow:
     year: null
     in_project: false
     form: Łomów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-050
@@ -3266,6 +4258,10 @@ lomow:
     year: 1766
     in_project: true
     form: Lomaw
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-012
@@ -3276,6 +4272,10 @@ lomow:
     year: 1770
     in_project: true
     form: Lumowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-013
@@ -3286,6 +4286,10 @@ lomow:
     year: 1798
     in_project: true
     form: Lumow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-008
@@ -3296,6 +4300,10 @@ lomow:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a windmill
     note_de: null
     label: gilly1802-037
@@ -3306,6 +4314,10 @@ lomow:
     year: 1834
     in_project: true
     form: Łamowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-011
@@ -3316,6 +4328,10 @@ lomow:
     year: 1843
     in_project: true
     form: Łomow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-136
@@ -3326,6 +4342,10 @@ lomow:
     year: 1880
     in_project: true
     form: Łomów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-066
@@ -3336,6 +4356,10 @@ lomow:
     year: 1890
     in_project: true
     form: Ломувъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-026
@@ -3346,6 +4370,10 @@ lomow:
     year: 1940
     in_project: true
     form: Łomowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-049
@@ -3356,6 +4384,10 @@ lomow:
     year: 1957
     in_project: true
     form: Łomów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-070
@@ -3366,6 +4398,10 @@ lomow:
     year: 1962
     in_project: true
     form: Łomowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-019
@@ -3412,6 +4448,10 @@ ludwigslust:
     year: null
     in_project: false
     form: Kolonia Ludwigslust
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-012
@@ -3422,6 +4462,10 @@ ludwigslust:
     year: 1834
     in_project: true
     form: Kolonia Ludwigslust
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-085
@@ -3432,6 +4476,10 @@ ludwigslust:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Ludwigslust
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-072
@@ -3442,6 +4490,10 @@ ludwigslust:
     year: 1880
     in_project: true
     form: Kol. [Kolonia] Ludwigslust
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-110
@@ -3452,6 +4504,10 @@ ludwigslust:
     year: 1890
     in_project: true
     form: Колонія Людвигслюстъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-068
@@ -3462,6 +4518,10 @@ ludwigslust:
     year: 1940
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: messtischblatt1940-023
@@ -3472,6 +4532,10 @@ ludwigslust:
     year: 1957
     in_project: true
     form: Mł. Las
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-181
@@ -3503,6 +4567,10 @@ lukom:
     year: null
     in_project: false
     form: Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-046
@@ -3513,6 +4581,10 @@ lukom:
     year: 1766
     in_project: true
     form: Lukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-014
@@ -3523,6 +4595,10 @@ lukom:
     year: 1770
     in_project: true
     form: Koczogowa
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: 'uncertain: "Koczogowa" could be the name of the mill at Łukom'
     note_de: 'unsicher: „Koczogowa“ könnte der Name der Mühle von Łukom sein'
     label: vonpfau1770-005
@@ -3533,6 +4609,10 @@ lukom:
     year: 1798
     in_project: true
     form: Lukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-030
@@ -3543,6 +4623,10 @@ lukom:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a chapel and water mill
     note_de: null
     label: gilly1802-040
@@ -3553,6 +4637,10 @@ lukom:
     year: 1834
     in_project: true
     form: Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a tavern
     note_de: null
     label: reymann1834-013
@@ -3563,6 +4651,10 @@ lukom:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a manor house
     note_de: null
     label: richter1843-032
@@ -3573,6 +4665,10 @@ lukom:
     year: 1880
     in_project: true
     form: Lukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-068
@@ -3583,6 +4679,10 @@ lukom:
     year: 1890
     in_project: true
     form: Лукомъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-020
@@ -3593,6 +4693,10 @@ lukom:
     year: 1940
     in_project: true
     form: D. Lukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-121
@@ -3603,6 +4707,10 @@ lukom:
     year: 1957
     in_project: true
     form: Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-079
@@ -3613,6 +4721,10 @@ lukom:
     year: 1962
     in_project: true
     form: Dwór Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-035
@@ -3659,6 +4771,10 @@ lukomskie-oledry:
     year: 1798
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: perthees1798-010
@@ -3669,6 +4785,10 @@ lukomskie-oledry:
     year: 1802
     in_project: true
     form: Lukomer Holendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-042
@@ -3688,6 +4808,10 @@ lusnie-oledry:
     year: 1770
     in_project: true
     form: Hollendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: uncertain
     note_de: unsicher
     label: vonpfau1770-027
@@ -3704,6 +4828,10 @@ lutow:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: richter1843-034
@@ -3720,6 +4848,10 @@ malgorzatow:
     year: null
     in_project: false
     form: Małgorzatów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-044
@@ -3730,6 +4862,10 @@ malgorzatow:
     year: 1834
     in_project: true
     form: Małgorsatów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-039
@@ -3740,6 +4876,10 @@ malgorzatow:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: richter1843-036
@@ -3750,6 +4890,10 @@ malgorzatow:
     year: 1880
     in_project: true
     form: Malgożata
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-082
@@ -3760,6 +4904,10 @@ malgorzatow:
     year: 1890
     in_project: true
     form: Малгожатовъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-024
@@ -3770,6 +4918,10 @@ malgorzatow:
     year: 1957
     in_project: true
     form: Małgorzatów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-041
@@ -3780,6 +4932,10 @@ malgorzatow:
     year: 1962
     in_project: true
     form: Folwark Małgorzatów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-033
@@ -3811,6 +4967,10 @@ maly:
     year: 1834
     in_project: true
     form: Maly
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: reymann1834-015
@@ -3827,6 +4987,10 @@ maradz:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared as a forest
     note_de: null
     label: kozlowski1861-013
@@ -3837,6 +5001,10 @@ maradz:
     year: 1940
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared as a forest (Kozłowski 1861) and as a settlement
     note_de: null
     label: messtischblatt1940-025
@@ -3847,6 +5015,10 @@ maradz:
     year: 1957
     in_project: true
     form: Maradz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-094
@@ -3869,6 +5041,10 @@ mariantow:
     year: null
     in_project: false
     form: Mariantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-094
@@ -3879,6 +5055,10 @@ mariantow:
     year: 1802
     in_project: true
     form: Eisenhammer
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A wrought iron workshop (Ger. ) and a watermill were located in the same vicinity on
     note_de: null
     label: gilly1802-044
@@ -3889,6 +5069,10 @@ mariantow:
     year: 1834
     in_project: true
     form: Maryantow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-067
@@ -3899,6 +5083,10 @@ mariantow:
     year: 1843
     in_project: true
     form: Maryantow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-145
@@ -3909,6 +5097,10 @@ mariantow:
     year: 1861
     in_project: true
     form: Maryantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-065
@@ -3919,6 +5111,10 @@ mariantow:
     year: 1880
     in_project: true
     form: Mariantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-028
@@ -3929,6 +5125,10 @@ mariantow:
     year: 1890
     in_project: true
     form: Марьяновъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-054
@@ -3939,6 +5139,10 @@ mariantow:
     year: 1940
     in_project: true
     form: Mariantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-041
@@ -3949,6 +5153,10 @@ mariantow:
     year: 1957
     in_project: true
     form: Mariantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-127
@@ -3959,6 +5167,10 @@ mariantow:
     year: 1962
     in_project: true
     form: Marjantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-077
@@ -3999,6 +5211,10 @@ michalinow-oledry:
     year: null
     in_project: false
     form: Michalinów Trąbczyński
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-076
@@ -4009,6 +5225,10 @@ michalinow-oledry:
     year: 1800
     in_project: false
     form: Hol. [Holendry] Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with its location erroneously switched with Łazińskie Olędry on Richter 1843 and
     note_de: null
     label: null
@@ -4019,6 +5239,10 @@ michalinow-oledry:
     year: 1827
     in_project: false
     form: Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -4029,6 +5253,10 @@ michalinow-oledry:
     year: 1834
     in_project: true
     form: Holendry Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-073
@@ -4039,6 +5267,10 @@ michalinow-oledry:
     year: 1843
     in_project: true
     form: Hol. [Holendry] Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with its location erroneously switched with Łazińskie Olędry on
     note_de: null
     label: richter1843-038
@@ -4049,6 +5281,10 @@ michalinow-oledry:
     year: 1843
     in_project: true
     form: Hol. [Holendry] Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-112
@@ -4059,6 +5295,10 @@ michalinow-oledry:
     year: 1861
     in_project: true
     form: '[Kolonia]'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-015
@@ -4069,6 +5309,10 @@ michalinow-oledry:
     year: 1880
     in_project: true
     form: Michalinowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-043
@@ -4079,6 +5323,10 @@ michalinow-oledry:
     year: 1890
     in_project: true
     form: Олендры Михалиново
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-034
@@ -4089,6 +5337,10 @@ michalinow-oledry:
     year: 1940
     in_project: true
     form: Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-027
@@ -4099,6 +5351,10 @@ michalinow-oledry:
     year: 1957
     in_project: true
     form: Kol. [Kolonia]-Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-100
@@ -4109,6 +5365,10 @@ michalinow-oledry:
     year: 1962
     in_project: true
     form: Kolonja Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-063
@@ -4146,6 +5406,10 @@ michalinow-olesnicki:
     year: null
     in_project: false
     form: Kolonia Emilienheim
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-070
@@ -4156,6 +5420,10 @@ michalinow-olesnicki:
     year: 1834
     in_project: true
     form: Hol. [Holendry] Emilienhain
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-017
@@ -4166,6 +5434,10 @@ michalinow-olesnicki:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Emilienhain
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-118
@@ -4176,6 +5448,10 @@ michalinow-olesnicki:
     year: 1880
     in_project: true
     form: Emilienheim
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-009
@@ -4186,6 +5462,10 @@ michalinow-olesnicki:
     year: 1890
     in_project: true
     form: Эмилиенгейм
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-044
@@ -4196,6 +5476,10 @@ michalinow-olesnicki:
     year: 1940
     in_project: true
     form: Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-091
@@ -4206,6 +5490,10 @@ michalinow-olesnicki:
     year: 1957
     in_project: true
     form: Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-139
@@ -4216,6 +5504,10 @@ michalinow-olesnicki:
     year: 1962
     in_project: true
     form: Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-049
@@ -4250,6 +5542,10 @@ myszakow:
     year: null
     in_project: false
     form: Myszaków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-038
@@ -4260,6 +5556,10 @@ myszakow:
     year: 1766
     in_project: true
     form: Myszaków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-016
@@ -4270,6 +5570,10 @@ myszakow:
     year: 1770
     in_project: true
     form: Miszokowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-015
@@ -4280,6 +5584,10 @@ myszakow:
     year: 1798
     in_project: true
     form: Myszakow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-028
@@ -4290,6 +5598,10 @@ myszakow:
     year: 1802
     in_project: true
     form: Myszakow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-106
@@ -4300,6 +5612,10 @@ myszakow:
     year: 1834
     in_project: true
     form: Myszakow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-043
@@ -4310,6 +5626,10 @@ myszakow:
     year: 1843
     in_project: true
     form: Myszaków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-098
@@ -4320,6 +5640,10 @@ myszakow:
     year: 1880
     in_project: true
     form: Myszakow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-076
@@ -4330,6 +5654,10 @@ myszakow:
     year: 1890
     in_project: true
     form: Мышаковъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-022
@@ -4340,6 +5668,10 @@ myszakow:
     year: 1901
     in_project: false
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a windmill
     note_de: null
     label: null
@@ -4350,6 +5682,10 @@ myszakow:
     year: 1940
     in_project: true
     form: Myszaków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-063
@@ -4360,6 +5696,10 @@ myszakow:
     year: 1957
     in_project: true
     form: Myszaków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-047
@@ -4370,6 +5710,10 @@ myszakow:
     year: 1962
     in_project: true
     form: Myszaków
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-009
@@ -4416,6 +5760,10 @@ myszakowek:
     year: 1798
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: perthees1798-012
@@ -4426,6 +5774,10 @@ myszakowek:
     year: 1802
     in_project: true
     form: Myszakowko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: as
     note_de: null
     label: gilly1802-047
@@ -4436,6 +5788,10 @@ myszakowek:
     year: 1940
     in_project: true
     form: Myszakówek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-061
@@ -4446,6 +5802,10 @@ myszakowek:
     year: 1957
     in_project: true
     form: Myszakówek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-044
@@ -4456,6 +5816,10 @@ myszakowek:
     year: 1962
     in_project: true
     form: Myszakówek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-003
@@ -4484,6 +5848,10 @@ noga:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: kozlowski1861-017
@@ -4494,6 +5862,10 @@ noga:
     year: 1896
     in_project: true
     form: Noga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pelzucki1896-012
@@ -4513,6 +5885,10 @@ nowawies-trabczyn:
     year: null
     in_project: false
     form: Nowa Wieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-092
@@ -4523,6 +5899,10 @@ nowawies-trabczyn:
     year: 1770
     in_project: true
     form: Nowawies
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-047
@@ -4533,6 +5913,10 @@ nowawies-trabczyn:
     year: 1790
     in_project: true
     form: Nowawies
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-020
@@ -4543,6 +5927,10 @@ nowawies-trabczyn:
     year: 1798
     in_project: true
     form: Nowawies
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-034
@@ -4553,6 +5941,10 @@ nowawies-trabczyn:
     year: 1802
     in_project: true
     form: Nowawies
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-094
@@ -4563,6 +5955,10 @@ nowawies-trabczyn:
     year: 1834
     in_project: true
     form: Nowawies
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-063
@@ -4573,6 +5969,10 @@ nowawies-trabczyn:
     year: 1843
     in_project: true
     form: Nowawies
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-127
@@ -4583,6 +5983,10 @@ nowawies-trabczyn:
     year: 1861
     in_project: true
     form: Nowa Wieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-037
@@ -4593,6 +5997,10 @@ nowawies-trabczyn:
     year: 1880
     in_project: true
     form: Nowawieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-031
@@ -4603,6 +6011,10 @@ nowawies-trabczyn:
     year: 1890
     in_project: true
     form: Нова Весь
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-046
@@ -4613,6 +6025,10 @@ nowawies-trabczyn:
     year: 1940
     in_project: true
     form: Nw. Wieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-095
@@ -4623,6 +6039,10 @@ nowawies-trabczyn:
     year: 1957
     in_project: true
     form: Nowa Wieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-136
@@ -4633,6 +6053,10 @@ nowawies-trabczyn:
     year: 1962
     in_project: true
     form: Nowa Wieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-089
@@ -4682,6 +6106,10 @@ olchowo:
     year: null
     in_project: false
     form: Kolonia Sophienthal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-014
@@ -4692,6 +6120,10 @@ olchowo:
     year: 1834
     in_project: true
     form: Hol. [Holendry] Sophienthal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-019
@@ -4702,6 +6134,10 @@ olchowo:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Sofiethal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-075
@@ -4712,6 +6148,10 @@ olchowo:
     year: 1880
     in_project: true
     form: Kol. [Kolonia] Sofienthal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-108
@@ -4722,6 +6162,10 @@ olchowo:
     year: 1890
     in_project: true
     form: Колонія Софиенталь
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-070
@@ -4732,6 +6176,10 @@ olchowo:
     year: 1940
     in_project: true
     form: Olchowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-103
@@ -4742,6 +6190,10 @@ olchowo:
     year: 1957
     in_project: true
     form: Olchowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-184
@@ -4752,6 +6204,10 @@ olchowo:
     year: 1962
     in_project: true
     form: Olchowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-119
@@ -4786,6 +6242,10 @@ olesnica:
     year: null
     in_project: false
     form: Oleśnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-010
@@ -4796,6 +6256,10 @@ olesnica:
     year: 1770
     in_project: true
     form: Olisniza
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-045
@@ -4806,6 +6270,10 @@ olesnica:
     year: 1790
     in_project: true
     form: Olesnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-018
@@ -4816,6 +6284,10 @@ olesnica:
     year: 1798
     in_project: true
     form: Olesnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-036
@@ -4826,6 +6298,10 @@ olesnica:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared with a windmill
     note_de: null
     label: gilly1802-050
@@ -4836,6 +6312,10 @@ olesnica:
     year: 1834
     in_project: true
     form: Olesnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-081
@@ -4846,6 +6326,10 @@ olesnica:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a manor house
     note_de: null
     label: richter1843-040
@@ -4856,6 +6340,10 @@ olesnica:
     year: 1880
     in_project: true
     form: Olesnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-112
@@ -4866,6 +6354,10 @@ olesnica:
     year: 1890
     in_project: true
     form: Олесьница
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-066
@@ -4876,6 +6368,10 @@ olesnica:
     year: 1940
     in_project: true
     form: Oleśnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-099
@@ -4886,6 +6382,10 @@ olesnica:
     year: 1942
     in_project: false
     form: Erlenbruch
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: renamed to during Nazi Germany occupation
     note_de: null
     label: null
@@ -4896,6 +6396,10 @@ olesnica:
     year: 1957
     in_project: true
     form: Oleśnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-169
@@ -4906,6 +6410,10 @@ olesnica:
     year: 1962
     in_project: true
     form: Oleśnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-095
@@ -4952,6 +6460,10 @@ olesnica-folwark:
     year: 1957
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Likely appeared in the later half of the 20th century (not present on
     note_de: null
     label: null
@@ -4968,6 +6480,10 @@ osiny:
     year: null
     in_project: false
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-068
@@ -4978,6 +6494,10 @@ osiny:
     year: 1770
     in_project: true
     form: Oszin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-017
@@ -4988,6 +6508,10 @@ osiny:
     year: 1790
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-014
@@ -4998,6 +6522,10 @@ osiny:
     year: 1798
     in_project: true
     form: Oszin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: von Pfau 1770)
     note_de: null
     label: perthees1798-014
@@ -5008,6 +6536,10 @@ osiny:
     year: 1802
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-088
@@ -5018,6 +6550,10 @@ osiny:
     year: 1834
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-071
@@ -5028,6 +6564,10 @@ osiny:
     year: 1843
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-115
@@ -5038,6 +6578,10 @@ osiny:
     year: 1861
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-039
@@ -5048,6 +6592,10 @@ osiny:
     year: 1880
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-006
@@ -5058,6 +6606,10 @@ osiny:
     year: 1890
     in_project: true
     form: Осины
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-042
@@ -5068,6 +6620,10 @@ osiny:
     year: 1940
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-005
@@ -5078,6 +6634,10 @@ osiny:
     year: 1957
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-115
@@ -5088,6 +6648,10 @@ osiny:
     year: 1962
     in_project: true
     form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-055
@@ -5137,6 +6701,10 @@ podbiel:
     year: null
     in_project: false
     form: Podbiel
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-106
@@ -5147,6 +6715,10 @@ podbiel:
     year: 1770
     in_project: true
     form: Podbialla
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-037
@@ -5157,6 +6729,10 @@ podbiel:
     year: 1790
     in_project: true
     form: Podbiele
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-028
@@ -5167,6 +6743,10 @@ podbiel:
     year: 1798
     in_project: true
     form: Podbiele
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-046
@@ -5177,6 +6757,10 @@ podbiel:
     year: 1802
     in_project: true
     form: Podbiele
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-097
@@ -5187,6 +6771,10 @@ podbiel:
     year: 1834
     in_project: true
     form: Podbiel
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-095
@@ -5197,6 +6785,10 @@ podbiel:
     year: 1843
     in_project: true
     form: Podbiel
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-148
@@ -5207,6 +6799,10 @@ podbiel:
     year: 1880
     in_project: true
     form: Podbele
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-016
@@ -5217,6 +6813,10 @@ podbiel:
     year: 1890
     in_project: true
     form: Подбель
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-052
@@ -5227,6 +6827,10 @@ podbiel:
     year: 1901
     in_project: false
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Depicted as a folwark on
     note_de: null
     label: null
@@ -5237,6 +6841,10 @@ podbiel:
     year: 1940
     in_project: true
     form: Podbiel
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-039
@@ -5247,6 +6855,10 @@ podbiel:
     year: 1957
     in_project: true
     form: Podbiel
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-154
@@ -5257,6 +6869,10 @@ podbiel:
     year: 1962
     in_project: true
     form: Podbiel
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-085
@@ -5303,6 +6919,10 @@ porabki:
     year: 1790
     in_project: true
     form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-010
@@ -5313,6 +6933,10 @@ porabki:
     year: 1798
     in_project: true
     form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-048
@@ -5323,6 +6947,10 @@ porabki:
     year: 1834
     in_project: true
     form: Porabki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-069
@@ -5333,6 +6961,10 @@ porabki:
     year: 1843
     in_project: true
     form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-142
@@ -5343,6 +6975,10 @@ porabki:
     year: 1861
     in_project: true
     form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-034
@@ -5353,6 +6989,10 @@ porabki:
     year: 1940
     in_project: true
     form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-043
@@ -5363,6 +7003,10 @@ porabki:
     year: 1957
     in_project: true
     form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-124
@@ -5373,6 +7017,10 @@ porabki:
     year: 1962
     in_project: true
     form: Porąbki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-075
@@ -5410,6 +7058,10 @@ przybyslaw:
     year: null
     in_project: false
     form: Przybysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-088
@@ -5420,6 +7072,10 @@ przybyslaw:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared as a folwark on
     note_de: null
     label: richter1843-042
@@ -5430,6 +7086,10 @@ przybyslaw:
     year: 1861
     in_project: true
     form: Przybysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-041
@@ -5440,6 +7100,10 @@ przybyslaw:
     year: 1880
     in_project: true
     form: M.H. [Meierhof] Pribysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-124
@@ -5450,6 +7114,10 @@ przybyslaw:
     year: 1890
     in_project: true
     form: Пржибыславъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-056
@@ -5460,6 +7128,10 @@ przybyslaw:
     year: 1901
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: similarly on
     note_de: null
     label: null
@@ -5470,6 +7142,10 @@ przybyslaw:
     year: 1940
     in_project: true
     form: Przybysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-008
@@ -5480,6 +7156,10 @@ przybyslaw:
     year: 1957
     in_project: true
     form: Przybysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-133
@@ -5490,6 +7170,10 @@ przybyslaw:
     year: 1962
     in_project: true
     form: Przybysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-059
@@ -5527,6 +7211,10 @@ przycierz:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: kozlowski1861-019
@@ -5543,6 +7231,10 @@ pyzdry:
     year: 1664
     in_project: true
     form: P. Pisdri/G. Peisern
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: blaeu1665-006
@@ -5553,6 +7245,10 @@ pyzdry:
     year: 1790
     in_project: true
     form: Pyzdry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-030
@@ -5563,6 +7259,10 @@ pyzdry:
     year: 1798
     in_project: true
     form: Pyzdry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-062
@@ -5573,6 +7273,10 @@ pyzdry:
     year: 1802
     in_project: true
     form: Peisern
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-124
@@ -5583,6 +7287,10 @@ pyzdry:
     year: 1834
     in_project: true
     form: Peisern
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-114
@@ -5593,6 +7301,10 @@ pyzdry:
     year: 1843
     in_project: true
     form: Pyzdry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-167
@@ -5603,6 +7315,10 @@ pyzdry:
     year: 1880
     in_project: true
     form: Pyzdry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-130
@@ -5613,6 +7329,10 @@ pyzdry:
     year: 1890
     in_project: true
     form: Пиздры
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-076
@@ -5623,6 +7343,10 @@ pyzdry:
     year: 1957
     in_project: true
     form: Pyzdry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-193
@@ -5663,6 +7387,10 @@ rogal:
     year: 1957
     in_project: true
     form: Rogal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-024
@@ -5673,6 +7401,10 @@ rogal:
     year: 1962
     in_project: true
     form: Gajówka Rogal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-107
@@ -5692,6 +7424,10 @@ rosciszewo:
     year: 1766
     in_project: true
     form: Rosciszew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-018
@@ -5702,6 +7438,10 @@ rosciszewo:
     year: 1770
     in_project: true
     form: Rostrziczewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-019
@@ -5712,6 +7452,10 @@ rosciszewo:
     year: 1798
     in_project: true
     form: Pustkowie Rosciszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-056
@@ -5722,6 +7466,10 @@ rosciszewo:
     year: 1800
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: as part of the Łukom estate
     note_de: null
     label: krolikow1800-005
@@ -5732,6 +7480,10 @@ rosciszewo:
     year: 1801
     in_project: true
     form: Vorwerk Rosciszew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pambo1803-004
@@ -5742,6 +7494,10 @@ rosciszewo:
     year: 1802
     in_project: true
     form: Rosciszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-085
@@ -5752,6 +7508,10 @@ rosciszewo:
     year: 1834
     in_project: true
     form: Rosciszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-051
@@ -5762,6 +7522,10 @@ rosciszewo:
     year: 1843
     in_project: true
     form: Roscisewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-044
@@ -5799,6 +7563,10 @@ rydlowa-gora:
     year: 1940
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared on
     note_de: null
     label: messtischblatt1940-029
@@ -5809,6 +7577,10 @@ rydlowa-gora:
     year: 1957
     in_project: true
     form: Rydlowa Góra
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-175
@@ -5819,6 +7591,10 @@ rydlowa-gora:
     year: 1962
     in_project: true
     form: Rydlowa Góra
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-117
@@ -5841,6 +7617,10 @@ ryjew:
     year: 1834
     in_project: true
     form: Ryiewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-021
@@ -5857,6 +7637,10 @@ sadornicz:
     year: 1770
     in_project: true
     form: Sadornicz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: vonpfau1770-021
@@ -5873,6 +7657,10 @@ sklanna-huta:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: gilly1802-053
@@ -5889,6 +7677,10 @@ skokamskie-oledry:
     year: 1834
     in_project: true
     form: Skokamskie Olędry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: reymann1834-023
@@ -5899,6 +7691,10 @@ skokamskie-oledry:
     year: 1843
     in_project: true
     form: Skokamskie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: did not appear on
     note_de: null
     label: null
@@ -5918,6 +7714,10 @@ skokum:
     year: null
     in_project: false
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-008
@@ -5928,6 +7728,10 @@ skokum:
     year: 1770
     in_project: true
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-041
@@ -5938,6 +7742,10 @@ skokum:
     year: 1798
     in_project: true
     form: Skokom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-040
@@ -5948,6 +7756,10 @@ skokum:
     year: 1802
     in_project: true
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-103
@@ -5958,6 +7770,10 @@ skokum:
     year: 1834
     in_project: true
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-083
@@ -5968,6 +7784,10 @@ skokum:
     year: 1843
     in_project: true
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-066
@@ -5978,6 +7798,10 @@ skokum:
     year: 1880
     in_project: true
     form: Skokom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-114
@@ -5988,6 +7812,10 @@ skokum:
     year: 1890
     in_project: true
     form: Скокумъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-064
@@ -5998,6 +7826,10 @@ skokum:
     year: 1940
     in_project: true
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-101
@@ -6008,6 +7840,10 @@ skokum:
     year: 1957
     in_project: true
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-163
@@ -6018,6 +7854,10 @@ skokum:
     year: 1962
     in_project: true
     form: Skokum
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-123
@@ -6061,6 +7901,10 @@ smoleniec:
     year: null
     in_project: false
     form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-058
@@ -6071,6 +7915,10 @@ smoleniec:
     year: 1770
     in_project: true
     form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-033
@@ -6081,6 +7929,10 @@ smoleniec:
     year: 1798
     in_project: true
     form: Smoliniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-016
@@ -6091,6 +7943,10 @@ smoleniec:
     year: 1834
     in_project: true
     form: Jmoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-045
@@ -6101,6 +7957,10 @@ smoleniec:
     year: 1843
     in_project: true
     form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-101
@@ -6111,6 +7971,10 @@ smoleniec:
     year: 1880
     in_project: true
     form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-074
@@ -6121,6 +7985,10 @@ smoleniec:
     year: 1940
     in_project: true
     form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-059
@@ -6131,6 +7999,10 @@ smoleniec:
     year: 1957
     in_project: true
     form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-053
@@ -6141,6 +8013,10 @@ smoleniec:
     year: 1962
     in_project: true
     form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-031
@@ -6178,6 +8054,10 @@ stanislawow:
     year: null
     in_project: false
     form: Stanisławów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-098
@@ -6188,6 +8068,10 @@ stanislawow:
     year: 1861
     in_project: true
     form: Stanisławów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-032
@@ -6198,6 +8082,10 @@ stanislawow:
     year: 1880
     in_project: true
     form: Stanisławow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-022
@@ -6208,6 +8096,10 @@ stanislawow:
     year: 1901
     in_project: false
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared as a folwark
     note_de: null
     label: null
@@ -6218,6 +8110,10 @@ stanislawow:
     year: 1940
     in_project: true
     form: Stanisławów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-031
@@ -6228,6 +8124,10 @@ stanislawow:
     year: 1957
     in_project: true
     form: Stanisławów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-103
@@ -6238,6 +8138,10 @@ stanislawow:
     year: 1962
     in_project: true
     form: Stanisławów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-073
@@ -6266,6 +8170,10 @@ stanislawow-foresters-house:
     year: null
     in_project: false
     form: Гаіовы
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-100
@@ -6276,6 +8184,10 @@ stanislawow-foresters-house:
     year: 1880
     in_project: true
     form: J.H. [Jägerhaus]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-134
@@ -6292,6 +8204,10 @@ stawisko:
     year: null
     in_project: false
     form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-054
@@ -6302,6 +8218,10 @@ stawisko:
     year: 1766
     in_project: true
     form: Brod Kaliski
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: the swamp crossing west of Stawisko, not Stawisko itself
     note_de: null
     label: lukom1766-020
@@ -6312,6 +8232,10 @@ stawisko:
     year: 1834
     in_project: true
     form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-053
@@ -6322,6 +8246,10 @@ stawisko:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared as a folwark
     note_de: null
     label: richter1843-047
@@ -6332,6 +8260,10 @@ stawisko:
     year: 1880
     in_project: true
     form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-061
@@ -6342,6 +8274,10 @@ stawisko:
     year: 1940
     in_project: true
     form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-047
@@ -6352,6 +8288,10 @@ stawisko:
     year: 1957
     in_project: true
     form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-073
@@ -6362,6 +8302,10 @@ stawisko:
     year: 1962
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: The low-lying, marshy area north of Stawisko was being used for peat cuttings as late as the
       1960s
     note_de: null
@@ -6397,6 +8341,10 @@ studzianka:
     year: 1766
     in_project: true
     form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: lukom1766-022
@@ -6407,6 +8355,10 @@ studzianka:
     year: 1801
     in_project: true
     form: Olędry Studzinska
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pambo1803-006
@@ -6417,6 +8369,10 @@ studzianka:
     year: 1834
     in_project: true
     form: Holendry Studzianka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-101
@@ -6427,6 +8383,10 @@ studzianka:
     year: 1843
     in_project: true
     form: Hol. [Holendry] Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-106
@@ -6437,6 +8397,10 @@ studzianka:
     year: 1880
     in_project: true
     form: Studenka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-058
@@ -6447,6 +8411,10 @@ studzianka:
     year: 1896
     in_project: true
     form: Studzianka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pelzucki1896-006
@@ -6457,6 +8425,10 @@ studzianka:
     year: 1940
     in_project: true
     form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-119
@@ -6467,6 +8439,10 @@ studzianka:
     year: 1944
     in_project: true
     form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: bildplan1944-004
@@ -6477,6 +8453,10 @@ studzianka:
     year: 1957
     in_project: true
     form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-198
@@ -6487,6 +8467,10 @@ studzianka:
     year: 1962
     in_project: true
     form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-069
@@ -6530,6 +8514,10 @@ swiatniki:
     year: null
     in_project: false
     form: Świątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-108
@@ -6540,6 +8528,10 @@ swiatniki:
     year: 1770
     in_project: true
     form: Swontniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-039
@@ -6550,6 +8542,10 @@ swiatniki:
     year: 1790
     in_project: true
     form: Swiątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-026
@@ -6560,6 +8556,10 @@ swiatniki:
     year: 1798
     in_project: true
     form: Swiętniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-044
@@ -6570,6 +8570,10 @@ swiatniki:
     year: 1802
     in_project: true
     form: Swiontniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-118
@@ -6580,6 +8584,10 @@ swiatniki:
     year: 1834
     in_project: true
     form: Swiatniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-093
@@ -6590,6 +8598,10 @@ swiatniki:
     year: 1843
     in_project: true
     form: Swiątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-084
@@ -6600,6 +8612,10 @@ swiatniki:
     year: 1880
     in_project: true
     form: Swątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-122
@@ -6610,6 +8626,10 @@ swiatniki:
     year: 1890
     in_project: true
     form: Свентники
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-060
@@ -6620,6 +8640,10 @@ swiatniki:
     year: 1940
     in_project: true
     form: Świątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-113
@@ -6630,6 +8654,10 @@ swiatniki:
     year: 1957
     in_project: true
     form: Świątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-157
@@ -6673,6 +8701,10 @@ szetlew:
     year: null
     in_project: false
     form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-104
@@ -6683,6 +8715,10 @@ szetlew:
     year: 1770
     in_project: true
     form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-035
@@ -6693,6 +8729,10 @@ szetlew:
     year: 1790
     in_project: true
     form: Szelkow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-024
@@ -6703,6 +8743,10 @@ szetlew:
     year: 1798
     in_project: true
     form: Szetlewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-018
@@ -6713,6 +8757,10 @@ szetlew:
     year: 1802
     in_project: true
     form: Szedlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-100
@@ -6723,6 +8771,10 @@ szetlew:
     year: 1834
     in_project: true
     form: Szetlewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-097
@@ -6733,6 +8785,10 @@ szetlew:
     year: 1843
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-150
@@ -6743,6 +8799,10 @@ szetlew:
     year: 1880
     in_project: true
     form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-019
@@ -6753,6 +8813,10 @@ szetlew:
     year: 1940
     in_project: true
     form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-037
@@ -6763,6 +8827,10 @@ szetlew:
     year: 1957
     in_project: true
     form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-118
@@ -6773,6 +8841,10 @@ szetlew:
     year: 1962
     in_project: true
     form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-083
@@ -6816,6 +8888,10 @@ szetlewek:
     year: null
     in_project: false
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-096
@@ -6826,6 +8902,10 @@ szetlewek:
     year: 1770
     in_project: true
     form: Szetlewka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-023
@@ -6836,6 +8916,10 @@ szetlewek:
     year: 1790
     in_project: true
     form: Szelkowek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-004
@@ -6846,6 +8930,10 @@ szetlewek:
     year: 1798
     in_project: true
     form: Szetlewko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-054
@@ -6856,6 +8944,10 @@ szetlewek:
     year: 1802
     in_project: true
     form: Szedlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-056
@@ -6866,6 +8958,10 @@ szetlewek:
     year: 1834
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-099
@@ -6876,6 +8972,10 @@ szetlewek:
     year: 1843
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-152
@@ -6886,6 +8986,10 @@ szetlewek:
     year: 1861
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-030
@@ -6896,6 +9000,10 @@ szetlewek:
     year: 1880
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-025
@@ -6906,6 +9014,10 @@ szetlewek:
     year: 1890
     in_project: true
     form: Шетлевекъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-058
@@ -6916,6 +9028,10 @@ szetlewek:
     year: 1940
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-033
@@ -6926,6 +9042,10 @@ szetlewek:
     year: 1957
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-200
@@ -6936,6 +9056,10 @@ szetlewek:
     year: 1962
     in_project: true
     form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-081
@@ -6985,6 +9109,10 @@ tarczewo:
     year: 1834
     in_project: true
     form: Tarczewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: reymann1834-025
@@ -7001,6 +9129,10 @@ tarszew-mlyn:
     year: 1790
     in_project: true
     form: Mł. Tarszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: trabczyn1790-006
@@ -7011,6 +9143,10 @@ tarszew-mlyn:
     year: 1798
     in_project: true
     form: Mlyn Tarszew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-042
@@ -7021,6 +9157,10 @@ tarszew-mlyn:
     year: 1802
     in_project: true
     form: Tarszew M.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-059
@@ -7031,6 +9171,10 @@ tarszew-mlyn:
     year: 1834
     in_project: true
     form: Tarszewo Młyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-089
@@ -7041,6 +9185,10 @@ tarszew-mlyn:
     year: 1843
     in_project: true
     form: Osada Tarszew Ml. [Młyn]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-050
@@ -7069,6 +9217,10 @@ tarszewo:
     year: null
     in_project: false
     form: Kolonia Friedrichsfeld
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-002
@@ -7079,6 +9231,10 @@ tarszewo:
     year: 1834
     in_project: true
     form: Friedrichsfeld
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-108
@@ -7089,6 +9245,10 @@ tarszewo:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Frydrychsfeld
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-081
@@ -7099,6 +9259,10 @@ tarszewo:
     year: 1880
     in_project: true
     form: Kol. [Kolonia] Fridrichsfeld
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-116
@@ -7109,6 +9273,10 @@ tarszewo:
     year: 1890
     in_project: true
     form: Колонія Фридрихсфельдъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-072
@@ -7119,6 +9287,10 @@ tarszewo:
     year: 1940
     in_project: true
     form: Tarszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-107
@@ -7129,6 +9301,10 @@ tarszewo:
     year: 1957
     in_project: true
     form: Tarszewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-190
@@ -7160,6 +9336,10 @@ trabczyn:
     year: null
     in_project: false
     form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-090
@@ -7170,6 +9350,10 @@ trabczyn:
     year: 1664
     in_project: true
     form: Trąmbczino
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: blaeu1665-002
@@ -7180,6 +9364,10 @@ trabczyn:
     year: 1770
     in_project: true
     form: Trompzin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-025
@@ -7190,6 +9378,10 @@ trabczyn:
     year: 1790
     in_project: true
     form: Trąpczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-022
@@ -7200,6 +9392,10 @@ trabczyn:
     year: 1798
     in_project: true
     form: Trąpczin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-020
@@ -7210,6 +9406,10 @@ trabczyn:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a windmill and chapel/church
     note_de: null
     label: gilly1802-062
@@ -7220,6 +9420,10 @@ trabczyn:
     year: 1834
     in_project: true
     form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-065
@@ -7230,6 +9434,10 @@ trabczyn:
     year: 1861
     in_project: true
     form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-045
@@ -7240,6 +9448,10 @@ trabczyn:
     year: 1880
     in_project: true
     form: Trąbczin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-003
@@ -7250,6 +9462,10 @@ trabczyn:
     year: 1890
     in_project: true
     form: Тромбчинъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-050
@@ -7260,6 +9476,10 @@ trabczyn:
     year: 1901
     in_project: true
     form: Тромбчинъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: In the early 20th century, Trąbczyn was surrounded by a folwark with the same name as the town
     note_de: null
     label: pelzucki1901-003
@@ -7270,6 +9490,10 @@ trabczyn:
     year: 1940
     in_project: true
     form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-097
@@ -7280,6 +9504,10 @@ trabczyn:
     year: 1942
     in_project: false
     form: Drommin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Renamed to during Nazi Germany occupation
     note_de: null
     label: null
@@ -7290,6 +9518,10 @@ trabczyn:
     year: 1957
     in_project: true
     form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-151
@@ -7300,6 +9532,10 @@ trabczyn:
     year: 1962
     in_project: true
     form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-087
@@ -7352,6 +9588,10 @@ trabczyn-b:
     year: 1957
     in_project: true
     form: Trąbczyn B
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-082
@@ -7368,6 +9608,10 @@ trabczyn-d:
     year: 1957
     in_project: true
     form: Trąbczyn D
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-142
@@ -7384,6 +9628,10 @@ trabczyn-dworski:
     year: 1843
     in_project: true
     form: '[Trąbczyn] Dw. [Dwór]'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-052
@@ -7400,6 +9648,10 @@ trabczyn-f:
     year: 1901
     in_project: true
     form: Тромбчинъ Ф
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: pelzucki1901-008
@@ -7416,6 +9668,10 @@ trabczyn-g:
     year: 1901
     in_project: true
     form: Тромбчинъ Г
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: pelzucki1901-006
@@ -7432,6 +9688,10 @@ trabczynskie-nowe-oledry:
     year: 1802
     in_project: true
     form: Neue [Trombczyner Holendry]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-065
@@ -7442,6 +9702,10 @@ trabczynskie-nowe-oledry:
     year: 1896
     in_project: true
     form: Новые Голендры
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pelzucki1896-010
@@ -7461,6 +9725,10 @@ trabczynskie-stare-oledry:
     year: 1770
     in_project: true
     form: Hollendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: uncertain
     note_de: unsicher
     label: vonpfau1770-049
@@ -7471,6 +9739,10 @@ trabczynskie-stare-oledry:
     year: 1790
     in_project: true
     form: Holendry Lusnia Stara z Hutą
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-008
@@ -7481,6 +9753,10 @@ trabczynskie-stare-oledry:
     year: 1798
     in_project: true
     form: Holendry Stare Trąbczynskie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-022
@@ -7491,6 +9767,10 @@ trabczynskie-stare-oledry:
     year: 1802
     in_project: true
     form: Alte Trombczyner Hol[endry]
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-068
@@ -7516,6 +9796,10 @@ trzcianne:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: kozlowski1861-021
@@ -7532,6 +9816,10 @@ wielki-bor-obreb:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: kozlowski1861-023
@@ -7542,6 +9830,10 @@ wielki-bor-obreb:
     year: 1861
     in_project: true
     form: Studzienka Okręg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A district (okręg) of the precinct
     note_de: null
     label: kozlowski1861-055
@@ -7552,6 +9844,10 @@ wielki-bor-obreb:
     year: 1861
     in_project: true
     form: Wypalanki Okręg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A district (okręg) of the precinct
     note_de: null
     label: kozlowski1861-057
@@ -7562,6 +9858,10 @@ wielki-bor-obreb:
     year: 1861
     in_project: true
     form: Noga Okręg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A district (okręg) of the precinct
     note_de: null
     label: kozlowski1861-061
@@ -7572,6 +9872,10 @@ wielki-bor-obreb:
     year: 1896
     in_project: true
     form: Выпалѣнки
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: pelzucki1896-008
@@ -7582,6 +9886,10 @@ wielki-bor-obreb:
     year: 1940
     in_project: true
     form: Wlk. Bor
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-117
@@ -7604,6 +9912,10 @@ wincentowo:
     year: 1933
     in_project: false
     form: Siergiejewo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature as
     note_de: null
     label: null
@@ -7614,6 +9926,10 @@ wincentowo:
     year: 1940
     in_project: true
     form: Wincentowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared as on
     note_de: null
     label: messtischblatt1940-002
@@ -7624,6 +9940,10 @@ wincentowo:
     year: 1957
     in_project: true
     form: Wincentowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-130
@@ -7634,6 +9954,10 @@ wincentowo:
     year: 1962
     in_project: true
     form: Wincentowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-053
@@ -7656,6 +9980,10 @@ wlodzimirow:
     year: null
     in_project: false
     form: Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-066
@@ -7666,6 +9994,10 @@ wlodzimirow:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared as a folwark
     note_de: null
     label: richter1843-054
@@ -7676,6 +10008,10 @@ wlodzimirow:
     year: 1861
     in_project: true
     form: Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: kozlowski1861-059
@@ -7686,6 +10022,10 @@ wlodzimirow:
     year: 1880
     in_project: true
     form: MH. Władimirowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-037
@@ -7696,6 +10036,10 @@ wlodzimirow:
     year: 1901
     in_project: true
     form: Kolonia Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: null
@@ -7706,6 +10050,10 @@ wlodzimirow:
     year: 1940
     in_project: true
     form: Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-045
@@ -7716,6 +10064,10 @@ wlodzimirow:
     year: 1957
     in_project: true
     form: Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-121
@@ -7726,6 +10078,10 @@ wlodzimirow:
     year: 1962
     in_project: true
     form: Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-051
@@ -7760,6 +10116,10 @@ wlodzimirow-obreb:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: kozlowski1861-025
@@ -7770,6 +10130,10 @@ wlodzimirow-obreb:
     year: 1861
     in_project: true
     form: Osiny Okręg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A district (okręg) of the precinct
     note_de: null
     label: kozlowski1861-049
@@ -7780,6 +10144,10 @@ wlodzimirow-obreb:
     year: 1861
     in_project: true
     form: Grabina Okręg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A district (okręg) of the precinct
     note_de: null
     label: kozlowski1861-051
@@ -7790,6 +10158,10 @@ wlodzimirow-obreb:
     year: 1861
     in_project: true
     form: Garbinck Okręg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: A district (okręg) of the precinct
     note_de: null
     label: kozlowski1861-063
@@ -7806,6 +10178,10 @@ wrabczyn:
     year: null
     in_project: false
     form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-018
@@ -7816,6 +10192,10 @@ wrabczyn:
     year: 1770
     in_project: true
     form: Wromszin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-029
@@ -7826,6 +10206,10 @@ wrabczyn:
     year: 1798
     in_project: true
     form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-060
@@ -7836,6 +10220,10 @@ wrabczyn:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a windmill
     note_de: null
     label: gilly1802-070
@@ -7846,6 +10234,10 @@ wrabczyn:
     year: 1834
     in_project: true
     form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-029
@@ -7856,6 +10248,10 @@ wrabczyn:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a manor house
     note_de: null
     label: richter1843-057
@@ -7866,6 +10262,10 @@ wrabczyn:
     year: 1880
     in_project: true
     form: Wrabczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-094
@@ -7876,6 +10276,10 @@ wrabczyn:
     year: 1890
     in_project: true
     form: Вромбчинъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-004
@@ -7886,6 +10290,10 @@ wrabczyn:
     year: 1940
     in_project: true
     form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-077
@@ -7896,6 +10304,10 @@ wrabczyn:
     year: 1957
     in_project: true
     form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-006
@@ -7906,6 +10318,10 @@ wrabczyn:
     year: 1962
     in_project: true
     form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-103
@@ -7949,6 +10365,10 @@ wrabczyn-gorski:
     year: 1957
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: First appeared on
     note_de: null
     label: slupca1957-018
@@ -7965,6 +10385,10 @@ wrabczynek:
     year: null
     in_project: false
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-028
@@ -7975,6 +10399,10 @@ wrabczynek:
     year: 1770
     in_project: true
     form: Wromsziniek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-031
@@ -7985,6 +10413,10 @@ wrabczynek:
     year: 1798
     in_project: true
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-058
@@ -7995,6 +10427,10 @@ wrabczynek:
     year: 1802
     in_project: true
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-109
@@ -8005,6 +10441,10 @@ wrabczynek:
     year: 1834
     in_project: true
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-033
@@ -8015,6 +10455,10 @@ wrabczynek:
     year: 1843
     in_project: true
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-158
@@ -8025,6 +10469,10 @@ wrabczynek:
     year: 1880
     in_project: true
     form: Wrąbczynske
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-100
@@ -8035,6 +10483,10 @@ wrabczynek:
     year: 1890
     in_project: true
     form: Вромбчинекъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-010
@@ -8045,6 +10497,10 @@ wrabczynek:
     year: 1901
     in_project: false
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a windmill
     note_de: null
     label: null
@@ -8055,6 +10511,10 @@ wrabczynek:
     year: 1940
     in_project: true
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-073
@@ -8065,6 +10525,10 @@ wrabczynek:
     year: 1957
     in_project: true
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-009
@@ -8075,6 +10539,10 @@ wrabczynek:
     year: 1962
     in_project: true
     form: Wrąbczynek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-109
@@ -8118,6 +10586,10 @@ wrabczynek-dwor:
     year: 1940
     in_project: true
     form: Wrąbczynek-Dwór
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-071
@@ -8128,6 +10600,10 @@ wrabczynek-dwor:
     year: 1957
     in_project: true
     form: Wrąbczynek-Dwór
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-012
@@ -8138,6 +10614,10 @@ wrabczynek-dwor:
     year: 1962
     in_project: true
     form: Wrąbczynek Dwór
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-105
@@ -8160,6 +10640,10 @@ wrabczynkowskie-holendry:
     year: null
     in_project: false
     form: Wrąbczynkowskie Holendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-026
@@ -8170,6 +10654,10 @@ wrabczynkowskie-holendry:
     year: 1770
     in_project: true
     form: Holl.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: uncertain
     note_de: unsicher
     label: vonpfau1770-051
@@ -8180,6 +10668,10 @@ wrabczynkowskie-holendry:
     year: 1798
     in_project: true
     form: Holendry Wrąbczyneckie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-024
@@ -8190,6 +10682,10 @@ wrabczynkowskie-holendry:
     year: 1802
     in_project: true
     form: Wrąbczynkowskie Holendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: gilly1802-112
@@ -8200,6 +10696,10 @@ wrabczynkowskie-holendry:
     year: 1834
     in_project: true
     form: Holendry Wrąbczynkowskie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-103
@@ -8210,6 +10710,10 @@ wrabczynkowskie-holendry:
     year: 1843
     in_project: true
     form: Hol. [Holendry] Wrąbczynskie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-155
@@ -8220,6 +10724,10 @@ wrabczynkowskie-holendry:
     year: 1880
     in_project: true
     form: Hol. [Holendry] Wrąbczynske
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-098
@@ -8230,6 +10738,10 @@ wrabczynkowskie-holendry:
     year: 1890
     in_project: true
     form: Вромбчинковские Голендры
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-074
@@ -8240,6 +10752,10 @@ wrabczynkowskie-holendry:
     year: 1940
     in_project: true
     form: Wrąbczynkowskie Holendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-069
@@ -8250,6 +10766,10 @@ wrabczynkowskie-holendry:
     year: 1957
     in_project: true
     form: Wrąbczynkowskie Holendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-021
@@ -8260,6 +10780,10 @@ wrabczynkowskie-holendry:
     year: 1962
     in_project: true
     form: Wrąbczynkowskie Holendry
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-015
@@ -8303,6 +10827,10 @@ wygoda:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: richter1843-060
@@ -8319,6 +10847,10 @@ wymyslow:
     year: null
     in_project: false
     form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-110
@@ -8329,6 +10861,10 @@ wymyslow:
     year: 1798
     in_project: true
     form: Stary Przewoz Wymysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-026
@@ -8339,6 +10875,10 @@ wymyslow:
     year: 1799
     in_project: true
     form: Wimislaw
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: as a tavern
     note_de: null
     label: zagorowo1799-002
@@ -8349,6 +10889,10 @@ wymyslow:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a tavern and folwark
     note_de: null
     label: gilly1802-073
@@ -8359,6 +10903,10 @@ wymyslow:
     year: 1841
     in_project: true
     form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: zagorow1841-008
@@ -8369,6 +10917,10 @@ wymyslow:
     year: 1843
     in_project: true
     form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-078
@@ -8379,6 +10931,10 @@ wymyslow:
     year: 1880
     in_project: true
     form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-106
@@ -8389,6 +10945,10 @@ wymyslow:
     year: 1940
     in_project: true
     form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-105
@@ -8399,6 +10959,10 @@ wymyslow:
     year: 1957
     in_project: true
     form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-172
@@ -8409,6 +10973,10 @@ wymyslow:
     year: 1962
     in_project: true
     form: Wymysłów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-113
@@ -8449,6 +11017,10 @@ zagorowo:
     year: null
     in_project: false
     form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowkiloc-016
@@ -8459,6 +11031,10 @@ zagorowo:
     year: 1664
     in_project: true
     form: Zagorowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: blaeu1665-004
@@ -8469,6 +11045,10 @@ zagorowo:
     year: 1770
     in_project: true
     form: Zagorowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: vonpfau1770-043
@@ -8479,6 +11059,10 @@ zagorowo:
     year: 1790
     in_project: true
     form: Zagorowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trabczyn1790-016
@@ -8489,6 +11073,10 @@ zagorowo:
     year: 1798
     in_project: true
     form: Zagorowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: perthees1798-038
@@ -8499,6 +11087,10 @@ zagorowo:
     year: 1799
     in_project: true
     form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: zagorowo1799-004
@@ -8509,6 +11101,10 @@ zagorowo:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Appeared with two windmills on
     note_de: null
     label: gilly1802-076
@@ -8519,6 +11115,10 @@ zagorowo:
     year: 1834
     in_project: true
     form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with four windmills
     note_de: null
     label: reymann1834-027
@@ -8529,6 +11129,10 @@ zagorowo:
     year: 1841
     in_project: true
     form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: zagorow1841-012
@@ -8539,6 +11143,10 @@ zagorowo:
     year: 1843
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: with a customs office
     note_de: null
     label: richter1843-063
@@ -8549,6 +11157,10 @@ zagorowo:
     year: 1880
     in_project: true
     form: Zagorow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: trojwiorstowki1880-092
@@ -8559,6 +11171,10 @@ zagorowo:
     year: 1890
     in_project: true
     form: Загорувъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-002
@@ -8569,6 +11185,10 @@ zagorowo:
     year: 1940
     in_project: true
     form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-085
@@ -8579,6 +11199,10 @@ zagorowo:
     year: 1942
     in_project: false
     form: Hinterberg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: renamed to during Nazi Germany occupation
     note_de: null
     label: null
@@ -8589,6 +11213,10 @@ zagorowo:
     year: 1957
     in_project: true
     form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: slupca1957-003
@@ -8599,6 +11227,10 @@ zagorowo:
     year: 1962
     in_project: true
     form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-093
@@ -8654,6 +11286,10 @@ zagorowskie-oledry:
     year: 1802
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: gilly1802-079
@@ -8670,6 +11306,10 @@ zalesie:
     year: 1834
     in_project: true
     form: Adolpsberg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: reymann1834-061
@@ -8680,6 +11320,10 @@ zalesie:
     year: 1843
     in_project: true
     form: Kol. [Kolonia] Adolfsberg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: richter1843-130
@@ -8690,6 +11334,10 @@ zalesie:
     year: 1890
     in_project: true
     form: Колонія Адольфсбергъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: mapadrogi1890-048
@@ -8700,6 +11348,10 @@ zalesie:
     year: 1940
     in_project: true
     form: Zalesie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: messtischblatt1940-093
@@ -8710,6 +11362,10 @@ zalesie:
     year: 1962
     in_project: true
     form: Zalesie
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: null
     note_de: null
     label: ams1962-091
@@ -8738,6 +11394,10 @@ zwierzyniec:
     year: 1861
     in_project: true
     form: null
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
     note: Only one map noted this feature
     note_de: null
     label: kozlowski1861-027

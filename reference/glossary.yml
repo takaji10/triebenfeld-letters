@@ -2575,6 +2575,45 @@ entries:
   check_against: Grimm, Deutsches Wörterbuch (Gehöft)
   checked: false
 
+- id: ziegelei
+  kind: land
+  lang: de
+  head_en: brickworks (Ziegelei)
+  head_de: Ziegelei
+  orig: Ziegelei, Ziegelofen, Z.O., cegielnia, Кирп.
+  short_en: >-
+    A works that made bricks, with its kiln, in the country often on an estate's
+    own clay ground. Polish cegielnia, German Ziegelei or Ziegelofen, Russian
+    kirpichny zavod. The German print of the three-verst sheet letters one Z.O.
+    (Ziegelofen); the Russian sheet has Кирп., short for кирпичный (brick), as the
+    key's list of the adjectives of works and factories gives it.
+  short_de: >-
+    Ein Betrieb, der Backsteine herstellte, mit seinem Brennofen, auf dem Land
+    oft auf dem eigenen Lehmboden eines Gutes. Polnisch cegielnia, deutsch
+    Ziegelei oder Ziegelofen, russisch kirpitschny sawod. Der deutsche Druck der
+    Dreiwerstkarte schreibt Z.O. (Ziegelofen); das russische Blatt hat Кирп.,
+    kurz für кирпичный (aus Backstein), wie es die Liste der Eigenschaftswörter
+    der Werke und Fabriken im Schlüssel angibt.
+  check_against: Słownik języka polskiego; Grimm, Deutsches Wörterbuch (Ziegelofen)
+  checked: false
+
+- id: kirkut
+  kind: land
+  lang: pl
+  head_en: Jewish cemetery (kirkut)
+  head_de: jüdischer Friedhof (kirkut)
+  orig: kirkut, Jsr. Fr., Евр. кл.
+  short_en: >-
+    The Polish word for a Jewish cemetery; it comes from the German Kirchhof,
+    churchyard. The German print of the three-verst sheet letters one Jsr. Fr.
+    (Israelitischer Friedhof), the Russian sheet Евр. кл. (еврейское кладбище).
+  short_de: >-
+    Das polnische Wort für einen jüdischen Friedhof; es kommt vom deutschen
+    Kirchhof. Der deutsche Druck der Dreiwerstkarte schreibt Jsr. Fr.
+    (Israelitischer Friedhof), das russische Blatt Евр. кл. (еврейское кладбище).
+  check_against: Słownik języka polskiego
+  checked: false
+
 excluded:
   - {word: "Dec", reason: "December after the day in a docket (pr. 15. Dec. 99, I. HA GR, Rep. 7 C, Nr. 421), plain in English as Dec.; a month"}
   - {word: "Oct.", reason: "October after the day in an official's note (d. 18 Oct., Massow, I. HA GR, Rep. 7 C, Nr. 421); a month, plain"}

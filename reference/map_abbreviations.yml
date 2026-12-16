@@ -16,6 +16,12 @@ rules:
 - {pattern: 'J\.H\.', expand: Jägerhaus, gloss: jagerhaus}
 - {pattern: 'M\.H\.', expand: Meierhof, gloss: vorwerk}
 - {pattern: 'H\.H\.', expand: Herrenhaus, gloss: dwor}
+- {pattern: 'Jsr\. Fr\.', expand: Israelitischer Friedhof, gloss: kirkut}
+- {pattern: 'Fr\.', expand: Friedhof, gloss: null}
+- {pattern: 'Z\.O\.', expand: Ziegelofen, gloss: ziegelei}
+- {pattern: 'Евр\. ?кл\.', expand: Еврейское кладбище, gloss: kirkut}
+- {pattern: 'Кл\.', expand: Кладбище, gloss: null}
+- {pattern: 'Кирп\.', expand: Кирпичный, gloss: ziegelei}
 - {pattern: 'П\.', expand: Пасѣка, gloss: pasieka}
 - {pattern: 'Ус\.(?=\s)', expand: усадьба, gloss: osada}
 - {pattern: 'Хол\.(?=\s)', expand: Холендры, gloss: haulaender}

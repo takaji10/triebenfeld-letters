@@ -1004,6 +1004,15 @@ items:
   links: []
   nc: ''
   audit_note: ''
+- id: t993-mark-unnamed-features
+  group: Maps (2026-12-15)
+  title: Mark the unnamed features on the two 1:126 000 sheets and the 1944 map
+  kind: task
+  text: 'The marking tool now has "A feature of this place, not the place itself": a label that keeps the place it stands beside and its own type (Manor house, Folwark, Cemetery, Brickworks, Tavern...). Tick it, choose the place and then the type; the form is what the map prints (H.H., M.H., Госп. д., Ф., Fr., Кл., Jsr. Fr., Евр. кл., Z.O., Кирп.). The place page then lists it under "Features marked on the maps" with the lettering and a link to the glossary. The forester''s house and hunter''s lodge southwest of Stanisławów are not features: they have their own page. Reload the labelling pages (Ctrl+F5) and press "Start from saved file" first.'
+  options: []
+  links: []
+  nc: ''
+  audit_note: ''
 done:
 - id: t968-lusnie-text-and-von-pfau
   title: Change the Lusnie Olędry sentence about maps

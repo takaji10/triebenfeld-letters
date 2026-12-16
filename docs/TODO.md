@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-53 open: 24 decision, 7 task, 14 claude, 8 waiting.
+54 open: 24 decision, 8 task, 14 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -540,3 +540,12 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       the file names. Still to settle afterwards: the Russian sheet's printed date
       (lower margin), the slugs and short forms (proposals), the 1944 sheet's current
       signature (M.top.100-1093 is outdated).
+
+- [ ] **Mark the unnamed features on the two 1:126 000 sheets and the 1944 map** (`t993-mark-unnamed-features`, task). The marking tool now has "A feature of this place, not the place itself": a label that
+      keeps the place it stands beside and its own type (Manor house, Folwark, Cemetery,
+      Brickworks, Tavern...). Tick it, choose the place and then the type; the form is
+      what the map prints (H.H., M.H., Госп. д., Ф., Fr., Кл., Jsr. Fr., Евр. кл., Z.O.,
+      Кирп.). The place page then lists it under "Features marked on the maps" with the
+      lettering and a link to the glossary. The forester's house and hunter's lodge
+      southwest of Stanisławów are not features: they have their own page. Reload the
+      labelling pages (Ctrl+F5) and press "Start from saved file" first.

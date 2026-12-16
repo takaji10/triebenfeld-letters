@@ -49,7 +49,7 @@ MAPS_DIR = os.path.join(ROOT, 'maps')
 # The label's `shows` values (docs/MAPS_PLAN.md, section 4), for the page in
 # both languages. The editor's list, with the simple kinds the marking uses.
 SHOWS_EN = {
-    'village': 'Village', 'colony': 'Colony', 'apiary': 'Apiary', 'foresters-house': "Forester's house", 'hunters-lodge': "Hunter's lodge", 'settlement': 'Settlement (osada)', 'town': 'Town', 'hamlet': 'Hamlet', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
+    'village': 'Village', 'colony': 'Colony', 'apiary': 'Apiary', 'brickworks': 'Brickworks', 'foresters-house': "Forester's house", 'hunters-lodge': "Hunter's lodge", 'settlement': 'Settlement (osada)', 'town': 'Town', 'hamlet': 'Hamlet', 'city': 'City', 'oleder-settlement': 'Olęder settlement',
     'folwark': 'Folwark', 'folwark-or-manor': 'Folwark or manor', 'manor': 'Manor house',
     'tavern': 'Tavern', 'water-mill': 'Water mill', 'windmill': 'Windmill',
     'mill': 'Mill', 'forest': 'Forest', 'hill': 'Hill or mound', 'field': 'Field or hill',
@@ -58,7 +58,7 @@ SHOWS_EN = {
     'church': 'Church', 'cemetery': 'Cemetery', 'other': 'Other', 'unknown': 'Unknown',
 }
 SHOWS_DE = {
-    'village': 'Dorf', 'colony': 'Kolonie', 'apiary': 'Bienenstand', 'foresters-house': 'Försterhaus', 'hunters-lodge': 'Jägerhaus', 'settlement': 'Siedlung (Osada)', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
+    'village': 'Dorf', 'colony': 'Kolonie', 'apiary': 'Bienenstand', 'brickworks': 'Ziegelei', 'foresters-house': 'Försterhaus', 'hunters-lodge': 'Jägerhaus', 'settlement': 'Siedlung (Osada)', 'town': 'Stadt', 'hamlet': 'Weiler', 'city': 'Großstadt', 'oleder-settlement': 'Haulandsiedlung',
     'folwark': 'Vorwerk', 'folwark-or-manor': 'Vorwerk oder Herrenhaus',
     'manor': 'Herrenhaus', 'tavern': 'Kretscham', 'water-mill': 'Wassermühle',
     'windmill': 'Windmühle', 'mill': 'Mühle', 'forest': 'Wald', 'hill': 'Hügel', 'field': 'Flur oder Hügel',
@@ -70,7 +70,7 @@ SHOWS_DE = {
 # The glossary entry that explains a kind of feature (the place page links the kind to it).
 FEATURE_GLOSS = {
     'manor': 'dwor', 'folwark': 'vorwerk', 'tavern': 'karczma', 'apiary': 'pasieka', 'settlement': 'osada',
-    'colony': 'kolonia', 'oleder-settlement': 'haulaender', 'foresters-house': 'gajowka', 'hunters-lodge': 'jagerhaus',
+    'colony': 'kolonia', 'brickworks': 'ziegelei', 'oleder-settlement': 'haulaender', 'foresters-house': 'gajowka', 'hunters-lodge': 'jagerhaus',
 }
 
 # Labels saved under the older, finer types show under the short fixed list

@@ -270,6 +270,28 @@ session (WORKING_NOTES, "Working with the editor").
   a village). Add a type in `label_page.py` (SHOWS, KIND2SHOWS),
   `import_labels.py` (SHOWS) and `map_pages.py` (SHOWS_EN, SHOWS_DE) together.
 
+## Features of a place (the editor, 2026-12-16)
+
+A map marks things beside a place that have no name of their own: a manor house (H.H., Госп. д., Dwór),
+a folwark (M.H., Ф., Fol.), a cemetery (Fr., Кл.), a Jewish cemetery (Jsr. Fr., Евр. кл.), a brickworks (Z.O.,
+Кирп.), a tavern (Kar.). They are marked as **features of the place they stand beside**, not as places:
+
+- **In the tool**: after the place is chosen, tick "A feature of this place, not the place itself", then
+  choose the type (the gazetteer's type is not filled in). The label stores `feature: true` beside its own
+  `place` and `shows`; it does not find the place on the "To find" list.
+- **Import** (`import_labels.py`): a feature label gets its own item in the place's `maps:` with
+  `feature: <type>` (never the place's unlabelled item); the item goes when the label goes.
+- **Fit** (`georef.py`): a feature is no mark of its place's centre and does not align the map; it keeps its
+  own position in positions.yml (`feature: true`).
+- **The place page**: `map_pages.py` puts the place's own appearances and its features in separate lists;
+  the features sit under "Features marked on the maps", the kind linked to its glossary entry
+  (`FEATURE_GLOSS` in map_pages.py), the form written out in brackets (reference/map_abbreviations.yml), with
+  the crop of the lettering. `place-map-item.html` is the one list item.
+- **Not a feature**: a place with no place to stand beside (the forester's house southwest of Stanisławów)
+  has its own gazetteer entry and page. A feature with a place name of its own is a place.
+- A label saved by hand into labels.yml needs its crop cut (`import_labels.crop_trace`) and its gazetteer
+  item added; better to let the importer do both from a saved file.
+
 ## Which points align a map (the editor, 2026-12-13)
 
 **MapWarper points come first**: they tie the map to matched geographical

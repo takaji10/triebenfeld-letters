@@ -116,3 +116,7 @@ not used.
 - **Ус. is усадьба** (the editor): glossary and the bracket say so.
 - **The German print's M.H., H.H., Fr. are the Russian Ф., Госп. д., Кл.** (the same places on both sheets: Przybysław, Kopojno): M.H. = Meierhof (folwark), H.H. = Herrenhaus (manor house; Господскій домъ), Fr. = Friedhof (cemetery; Кладбище); no longer "probable" in the sheet's table. H.H. at Trąbczyn, Kopojno and elsewhere, and the Russian Госп. д., are unlabelled.
 - The labelling panel of a saved place label has only Delete label, Cancel and Save changes (Go to, Redo point and Redo trace removed at the editor's word).
+
+## Features (2026-12-16)
+
+The two 1:126 000 sheets carry many unnamed features (Госп. д., Ф., Кл., Евр. кл., Кирп.; on the German print H.H., M.H., Fr., Jsr. Fr., Z.O.); mark them as features of the place they stand by (to-do t993). Beside Jeziorko: Евр. кл. / Jsr. Fr. is a Jewish cemetery, Кирп. / Z.O. a brickworks.

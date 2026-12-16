@@ -3,7 +3,7 @@
 # Claude can read). The sheet's printed key has not been found: the readings
 # come from the sheet's German lettering and from where each stands (a
 # cemetery beside Zagórów and Kopojno, manor houses at Ratyń and Kopojno).
-# Not included, meaning unknown: G. (G. Imielno, G. Dziadolina), Z.O., Tr. P., F.W.
+# Not included, meaning unknown: Tr. P., F.W.
 # 2026-12-16 (the editor): Bn. H. is the Russian П. (Пасѣка, apiary) of the Library of
 # Congress copy of this sheet (maps/trojwiorstowkiloc); Chol. is Cholendry, an Olęder
 # settlement, the Russian Хол.
@@ -17,6 +17,9 @@ rows:
 - abbr: H.H.
   en: Herrenhaus (a manor house; the Russian Госп. д., Господскій домъ, as at Kopojno)
   de: Herrenhaus (das russische Госп. д., Господскій домъ)
+- abbr: Z.O.
+  en: Ziegelofen (a brickworks; the Russian Кирп., кирпичный, as east of Jeziorko)
+  de: Ziegelofen (eine Ziegelei; das russische Кирп., кирпичный)
 - abbr: Fr.
   en: Friedhof (a cemetery; the Russian Кл., Кладбище, as at Kopojno)
   de: Friedhof (das russische Кл., Кладбище)
