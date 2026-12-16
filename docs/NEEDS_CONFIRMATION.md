@@ -2649,3 +2649,7 @@ Thirteen saved files, imported 2026-12-13. Open:
   she signs Prusimska in March 1798 (Nr. 1413, 14) and January 1802 (Nr. 3709, 10).
 
 - **The place-name terms (2026-12-16)**: osada, kolonia, dwór, gajówka, Jägerhaus, pasieka, karczma, Gehöft added to the glossary as unchecked drafts (no reference work consulted: Gloger, the Słownik geograficzny, Grimm are the named checks), and Hol./Chol./Хол., Fol./Ф. added to the Olęder and folwark entries. The Russian Ус. is read as osada on the editor's word; G. on the German print as Gehöft (the editor's assumption).
+
+## Chrzanowski 1858 (2026-12-16)
+
+- **The year**: the gazetteer cites "Chrzanowski 1858"; the folder of the scan says 1859; no year is read on sheet XVIII Poznan itself. The register keeps 1858 until the editor says otherwise. Holder and signature of the scan are unknown (the Mapster record could not be read).

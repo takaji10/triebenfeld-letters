@@ -390,6 +390,25 @@ maps:
   chrzanowski1858:
     cited_as: "Chrzanowski 1858"
     year: 1858
+    kind: regional
+    # Brought in 2026-12-16 at the editor's word. The sheet prints "XVIII. Poznań" and its Paris printer
+    # (Louis Antoine); no year is read on it. The key and the short form (1858) are the gazetteer's citation;
+    # the editor's folder says 1859 (NEEDS_CONFIRMATION). The series name is the folder's, the scale the
+    # file name's (300K). No MapWarper georeference yet: placed from the editor's marks until a .kml comes.
+    title: "Karta dawnej Polski, XVIII. Poznań"
+    title_en: "Map of the former Poland, sheet XVIII, Poznań"
+    maker: "Wojciech Chrzanowski"
+    url: "https://igrek.amzp.pl/details.php?id=11766975"
+    scale: "1:300 000"
+    orientation: north-up
+    view_rotation: 0
+    original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Karta dawnej Polski (1859, Chrzanowski)/Chrzanowski300K_18_Poznań_amwig.jpg'
+    width: 17436
+    height: 13816
+    tile_quality: 78
+    crop: null          # the sheet whole
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/chrzanowski1858/info.json"
     in_project: false
   kozlowski1861:
     cited_as: "Kozłowski 1861"
