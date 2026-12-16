@@ -55,7 +55,7 @@ def main():
         d = load(p) or {}
         labels = d.get('labels', d) if isinstance(d, dict) else d
         for lb in labels or []:
-            if (lb.get('role') or 'place') != 'place' or not lb.get('place'):
+            if (lb.get('role') or 'place') != 'place' or not lb.get('place') or lb.get('feature'):
                 continue
             slug = lb['place'] if lb['place'] in gaz else by_register.get(lb['place'], lb['place'])
             g = gaz.get(slug)

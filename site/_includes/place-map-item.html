@@ -1,0 +1,35 @@
+{%- comment -%}
+  One appearance of a place on a map, for the place page's list (place-maps.html). A feature
+  (a manor house, folwark, cemetery... that the map marks beside the place) names its kind
+  first, linked to the glossary where the kind has an entry. Parameter: a.
+{%- endcomment -%}
+{%- assign a = include.a -%}
+    <li class="map-appearance">
+      {%- if a.feature %}
+      <span class="map-feature">
+        {%- capture f_name -%}{% if page.lang == 'de' %}{{ a.feature_de }}{% else %}{{ a.feature_en }}{% endif %}{%- endcapture -%}
+        {%- if a.feature_gloss -%}
+          {%- capture f_href -%}{% if page.lang == 'de' %}/de/glossar/#{{ a.feature_gloss }}{% else %}/glossary/#{{ a.feature_gloss }}{% endif %}{%- endcapture -%}
+          <a href="{{ f_href | relative_url }}">{{ f_name }}</a>
+        {%- else -%}{{ f_name }}{%- endif -%}
+      </span>:
+      {%- endif %}
+      {%- if a.in_project -%}
+        {%- capture m_href -%}{{ u_maps | append: a.map | append: '/' }}{%- endcapture -%}
+        {%- if a.label %}{% assign m_href = m_href | append: '#' | append: a.label %}{% endif -%}
+        {%- if a.crop %}
+        <a class="map-crop-link" href="{{ m_href | relative_url }}">
+          <img class="map-crop" src="{{ a.crop | relative_url }}" loading="lazy"
+               alt="{{ a.form | default: a.cited_as }} ({{ a.cited_as }})"></a>
+        {%- endif %}
+        <i>{% if a.form %}{{ a.form }}{% else %}&mdash;{% endif %}</i>
+        &mdash; <a href="{{ m_href | relative_url }}">{{ a.cited_as }}</a>
+      {%- else -%}
+        <i>{% if a.form %}{{ a.form }}{% else %}&mdash;{% endif %}</i>
+        &mdash; {{ a.cited_as }}
+      {%- endif -%}
+      {%- if a.note %} <span class="map-appearance-note">({% if page.lang == 'de' and a.note_de %}{{ a.note_de }}{% else %}{{ a.note }}{% endif %})</span>{% endif -%}
+      {%- for r in a.refs %}
+      <a class="map-ref" href="{{ r.link | relative_url }}">{{ r.quote }}</a>
+      {%- endfor %}
+    </li>

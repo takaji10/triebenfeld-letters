@@ -238,6 +238,7 @@ en:
   map_farms_layer: Farmsteads
   map_reds_layer: Field numbers
   place_maps_h2: References on maps
+  place_features_h3: Features marked on the maps
   places_historical_note: Places in italics no longer exist.
   place_on_maps: on
   nav_archival: Archival Order
@@ -797,6 +798,7 @@ de:
   map_farms_layer: Gehöfte
   map_reds_layer: Flurnummern
   place_maps_h2: Verweise auf Karten
+  place_features_h3: Auf den Karten eingetragene Einzelobjekte
   places_historical_note: Kursiv gesetzte Orte bestehen heute nicht mehr.
   place_on_maps: auf
   nav_archival: Archivalische Ordnung

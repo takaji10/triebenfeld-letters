@@ -38,7 +38,7 @@ LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "hill": "field", "city
 # place rules off; a boundary stretch gets no crop (a line is not lettering)
 # and no gazetteer item.
 FIELDS = ["id", "role", "place", "cemetery", "new_place", "form", "point", "trace", "height",
-          "shows", "note", "refs", "letter", "from", "to", "n", "skipped"]
+          "shows", "note", "refs", "letter", "from", "to", "n", "skipped", "feature"]
 MAX_W, MAX_H = 600, 200
 WHITE = [255, 255, 255]
 
@@ -84,6 +84,8 @@ def validate(m, data, gaz, cems=frozenset()):
                     errs.append(f"{where}: cemetery {lb['cemetery']!r} is not one of the survey's cemeteries")
             elif not lb.get("new_place"):
                 errs.append(f"{where}: neither a place, a cemetery nor a new_place")
+            if lb.get("feature") and not lb.get("place"):
+                errs.append(f"{where}: a feature needs the gazetteer place it stands by")
             if lb.get("shows") in LEGACY_SHOWS:
                 lb["shows"] = LEGACY_SHOWS[lb["shows"]]
             if lb.get("cemetery") and lb.get("shows") == "other":
@@ -270,6 +272,8 @@ def main():
     labels = []
     for src in data["labels"]:
         lb = {f: src.get(f) for f in FIELDS}
+        if not lb.get("feature"):
+            del lb["feature"]    # only a feature of a place (a manor house, folwark...) carries the key
         if lb["cemetery"] is None:
             del lb["cemetery"]    # only a label that marks a cemetery of the survey carries the key
         if src.get("breaks"):
@@ -353,6 +357,8 @@ def main():
             for i in stale:
                 diffs.append(f"{i['label']}: no longer marked; unlinked from {g.get('slug')}")
                 del i["label"]
+            # an item of a feature has no meaning without its label: it goes with it
+            g["maps"] = [i for i in g["maps"] if not (i.get("feature") and not i.get("label") and i.get("map") == key)]
             dump_yaml(path, g, header_of(path))
     for lb in labels:
         if lb.get("role") in ("letter", "boundary"):
@@ -367,8 +373,8 @@ def main():
         g = read_yaml(path)
         items = g.setdefault("maps", [])
         item = next((i for i in items if i.get("map") == key and i.get("label") == lb["id"]), None)
-        if item is None:
-            item = next((i for i in items if i.get("map") == key and not i.get("label") and not i.get("absent")), None)
+        if item is None and not lb.get("feature"):
+            item = next((i for i in items if i.get("map") == key and not i.get("label") and not i.get("absent") and not i.get("feature")), None)
         if item is None:
             item = {"map": key, "form": lb["form"], "note": None}
             items.append(item)
@@ -376,6 +382,10 @@ def main():
         elif item.get("form") != lb["form"]:
             diffs.append(f"{lb['id']}: {lb['place']}: gazetteer form {item.get('form')!r}, typed {lb['form']!r}")
         item["label"] = lb["id"]
+        if lb.get("feature"):
+            item["feature"] = lb["shows"]    # what the map shows beside the place (the place page's "Features")
+        else:
+            item.pop("feature", None)
         dump_yaml(path, g, header_of(path))
     print(f"gazetteer updated for {sum(1 for l in labels if l['place'])} labels")
     for line in diffs + news:

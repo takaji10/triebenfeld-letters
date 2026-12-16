@@ -67,6 +67,12 @@ SHOWS_DE = {
     'church': 'Kirche', 'cemetery': 'Friedhof', 'other': 'Sonstiges', 'unknown': 'Unbekannt',
 }
 
+# The glossary entry that explains a kind of feature (the place page links the kind to it).
+FEATURE_GLOSS = {
+    'manor': 'dwor', 'folwark': 'vorwerk', 'tavern': 'karczma', 'apiary': 'pasieka', 'settlement': 'osada',
+    'colony': 'kolonia', 'oleder-settlement': 'haulaender', 'foresters-house': 'gajowka', 'hunters-lodge': 'jagerhaus',
+}
+
 # Labels saved under the older, finer types show under the short fixed list
 # (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; as in import_labels.py).
 LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'hill': 'field', 'city': 'town',
@@ -190,6 +196,7 @@ def main():
                 'shows': LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')),
                 'shows_en': SHOWS_EN.get(LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')), LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows'))) if role == 'place' else None,
                 'shows_de': SHOWS_DE.get(LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows')), LEGACY_SHOWS.get(lb.get('shows'), lb.get('shows'))) if role == 'place' else None,
+                'feature': bool(lb.get('feature')),
                 'note': lb.get('note'),
                 'doubt_en': doubt_of.get(lid, (None, None))[0],
                 'doubt_de': doubt_of.get(lid, (None, None))[1],
@@ -392,6 +399,10 @@ def main():
                 'year': mk.get('year'),
                 'in_project': inproj,
                 'form': expand_abbr(item.get('form')),
+                'feature': item.get('feature'),
+                'feature_en': SHOWS_EN.get(LEGACY_SHOWS.get(item.get('feature'), item.get('feature'))) if item.get('feature') else None,
+                'feature_de': SHOWS_DE.get(LEGACY_SHOWS.get(item.get('feature'), item.get('feature'))) if item.get('feature') else None,
+                'feature_gloss': FEATURE_GLOSS.get(item.get('feature')) if item.get('feature') else None,
                 'note': item.get('note'),
                 'note_de': item.get('note_de') or ('unsicher' if item.get('note') == 'uncertain' else None),
                 'label': lid,
@@ -402,10 +413,11 @@ def main():
             apps.append(app)
         if not apps:
             continue
-        apps.sort(key=lambda a: (a['year'] or 0, a['map']))
+        # the place's own appearances first, then what the maps mark beside it, by kind of feature
+        apps.sort(key=lambda a: (1 if a.get('feature') else 0, a.get('feature') or '', a['year'] or 0, a['map']))
         on_site, seen = [], set()
         for a in apps:
-            if a['in_project'] and a['map'] not in seen:
+            if a['in_project'] and a['map'] not in seen and not a.get('feature'):
                 seen.add(a['map'])
                 on_site.append({'map': a['map'], 'cited_as': a['cited_as'],
                                 'label': a['label']})

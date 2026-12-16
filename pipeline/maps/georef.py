@@ -77,8 +77,8 @@ def main():
         if unknown:
             die(f"exclude_marks names labels not in labels.yml: {', '.join(sorted(unknown))}")
         for lb in labels:
-            if not lb.get("point") or not lb.get("place"):
-                continue
+            if not lb.get("point") or not lb.get("place") or lb.get("feature"):
+                continue    # a feature (manor house, folwark...) stands beside its place, not on its centre
             if lb["id"] in excluded:
                 continue
             loc = (gaz.get(lb["place"]) or {}).get("location") or {}
@@ -139,6 +139,7 @@ def main():
             ll = apply(coef, np.array(lb["point"], float), order)[0]
             positions.append({"label": lb["id"], "place": lb.get("place"),
                               **({"cemetery": lb["cemetery"]} if lb.get("cemetery") else {}),
+                              **({"feature": True} if lb.get("feature") else {}),
                               "lon": round(float(lon0 + ll[0] / kx), 6), "lat": round(float(lat0 + ll[1] / ky), 6)})
         dump_yaml(map_dir(key) / "positions.yml", {"rms_m": round(rms, 2), "positions": positions},
                   POSITIONS_HEADER.format(key=key))
