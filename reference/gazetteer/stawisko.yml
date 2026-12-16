@@ -54,6 +54,10 @@ maps:
   form: Stawisko
   note: null
   label: trojwiorstowki1880-061
+- map: trojwiorstowkiloc
+  form: Stawisko
+  note: null
+  label: trojwiorstowkiloc-054
 footnotes:
 - n: 68
   text: Arct, “Stawisko,” 774

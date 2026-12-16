@@ -324,7 +324,7 @@ labels:
   - [5013, 6063]
   - [5266, 6074]
   height: 40
-  shows: other
+  shows: apiary
   note: Forester's house
   refs: null
   letter: null
@@ -759,7 +759,7 @@ labels:
   - [5390, 4727]
   - [5610, 4738]
   height: 40
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -777,7 +777,7 @@ labels:
   - [5247, 4872]
   - [5599, 4884]
   height: 40
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -831,7 +831,7 @@ labels:
   - [5723, 4877]
   - [6149, 4878]
   height: 40
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null

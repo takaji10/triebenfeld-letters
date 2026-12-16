@@ -74,6 +74,10 @@ maps:
   form: Michalinowo
   note: null
   label: trojwiorstowki1880-043
+- map: trojwiorstowkiloc
+  form: Michalinów Trąbczyński
+  note: null
+  label: trojwiorstowkiloc-076
 footnotes:
 - n: 48
   text: '*Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, Page 45/Image 264'

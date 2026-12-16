@@ -65,6 +65,10 @@ maps:
   form: Hol. Łazinske
   note: null
   label: trojwiorstowki1880-040
+- map: trojwiorstowkiloc
+  form: Łazińskie Olędry
+  note: null
+  label: trojwiorstowkiloc-062
 footnotes: []
 review:
 - 'maps: more than one italic form in the clause of Richter 1843 (Hol. Lazinskie; Michalinów Olędry)'

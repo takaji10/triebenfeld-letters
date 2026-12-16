@@ -3,8 +3,10 @@
 # Claude can read). The sheet's printed key has not been found: the readings
 # come from the sheet's German lettering and from where each stands (a
 # cemetery beside Zagórów and Kopojno, manor houses at Ratyń and Kopojno).
-# Not included, meaning unknown: G. (G. Imielno, G. Dziadolina), Bn. H.
-# (Bn. H. Kapczyk), Z.O., Tr. P., F.W., Chol.
+# Not included, meaning unknown: G. (G. Imielno, G. Dziadolina), Z.O., Tr. P., F.W.
+# 2026-12-16 (the editor): Bn. H. is the Russian П. (Пасѣка, apiary) of the Library of
+# Congress copy of this sheet (maps/trojwiorstowkiloc); Chol. is Cholendry, an Olęder
+# settlement, the Russian Хол.
 # Rendered under the map by pipeline/maps/map_pages.py and layout map.
 note_en: The meanings of M.H. and H.H. are probable.
 note_de: Die Bedeutungen von M.H. und H.H. sind wahrscheinlich.
@@ -27,6 +29,12 @@ rows:
 - abbr: Hol.
   en: Holendry (a Hauland or Olęder settlement)
   de: Holendry (eine Haulandsiedlung)
+- abbr: Bn. H.
+  en: Bienenhaus (an apiary; the German print's rendering of the Russian П., Пасѣка, read by the editor, 2026-12-16)
+  de: Bienenhaus (ein Bienenstand; im deutschen Druck die Wiedergabe des russischen П., Пасѣка, nach dem Herausgeber, 2026-12-16)
+- abbr: Chol.
+  en: Cholendry (an Olęder settlement; the German print's rendering of the Russian Хол.; the editor, 2026-12-16)
+  de: Cholendry (eine Haulandsiedlung; im deutschen Druck die Wiedergabe des russischen Хол.)
 - abbr: Fähre
   en: ferry
   de: Fähre

@@ -68,6 +68,10 @@ maps:
   form: Jmelno
   note: null
   label: trojwiorstowki1880-080
+- map: trojwiorstowkiloc
+  form: Imielno
+  note: null
+  label: trojwiorstowkiloc-040
 footnotes:
 - n: 27
   text: Zakrzewski, vol. 1, No. 238

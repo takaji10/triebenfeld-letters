@@ -84,6 +84,10 @@ maps:
   form: Olesnica
   note: null
   label: trojwiorstowki1880-112
+- map: trojwiorstowkiloc
+  form: Oleśnica
+  note: null
+  label: trojwiorstowkiloc-010
 footnotes:
 - n: 55
   text: Zakrzewski, vol. 1, No. 393

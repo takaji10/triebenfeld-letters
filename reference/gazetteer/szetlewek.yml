@@ -73,6 +73,10 @@ maps:
   form: Szetlewek
   note: null
   label: trojwiorstowki1880-025
+- map: trojwiorstowkiloc
+  form: Szetlewek
+  note: null
+  label: trojwiorstowkiloc-096
 footnotes:
 - n: 76
   text: “Relationes [protocollon],” 1786, 163v

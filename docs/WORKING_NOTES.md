@@ -6701,3 +6701,19 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   `verify_site.py`, and give an item `links: []` until its pages are published.
 - **The to-do page shows the short id** (`t996:`, `c.id | split: '-' | first`) before each heading
   (the editor, 2026-12-15); docs/TODO.md already lists the full id after the title.
+
+- **The German 1:126 000 print (`trojwiorstowki1880`) is a copy of the Russian sheet, made by someone who
+  read Cyrillic by its shapes** (the editor's suspicion, 2026-12-16; "Ф. Куровъ" is "Kuros" there). A German
+  abbreviation or form on it that matches nothing (Bn. H., G., J.H.) is to be looked for in the Russian
+  sheet (`trojwiorstowkiloc`) at the same place before it is interpreted as German: Bn. H. is П. (Пасѣка,
+  apiary). Map a pixel from one sheet to the other through their MapWarper points (affine fits).
+- **Label types** now include `colony` and `apiary` (2026-12-16). A label whose form begins Kol./Kolonia/
+  Kolonja/Kolonie shows `colony` (never Hol./Chol./Хол., which are Olęder settlements); a type is added in
+  `label_page.py` (SHOWS, KIND2SHOWS), `import_labels.py` (SHOWS) and `map_pages.py` (SHOWS_EN, SHOWS_DE)
+  together. After a change to `labels.yml` or the tool, remake the sheets (`label_index.py`) and tell the
+  editor to press "Start from saved file", or their browser's older copy comes back.
+- **Read the key before a prefix**: a Russian sheet's key (here cs000007) lists its abbreviations and is the
+  first place to look; a prefix the key lacks (Хол., Ус.) stays open.
+- **A first reading of Claude's from a crop is not offered as a fact**: "Лаговъ" (label 100) and "П."
+  (apiary, Kopczyk) were both offered too firmly; the editor's eye and the other sheets corrected one and
+  supported the other.

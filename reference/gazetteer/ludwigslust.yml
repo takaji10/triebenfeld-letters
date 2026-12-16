@@ -53,6 +53,10 @@ maps:
   form: Kol. Ludwigslust
   note: null
   label: trojwiorstowki1880-110
+- map: trojwiorstowkiloc
+  form: Kolonia Ludwigslust
+  note: null
+  label: trojwiorstowkiloc-012
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 298

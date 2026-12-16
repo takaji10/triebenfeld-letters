@@ -74,6 +74,10 @@ maps:
   form: Adelhof
   note: null
   label: trojwiorstowki1880-120
+- map: trojwiorstowkiloc
+  form: Kolonia Adelhof
+  note: null
+  label: trojwiorstowkiloc-006
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XV, p. 328

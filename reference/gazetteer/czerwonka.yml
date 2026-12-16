@@ -28,6 +28,10 @@ maps:
   form: Czerwaka
   note: null
   label: trojwiorstowki1880-128
+- map: trojwiorstowkiloc
+  form: Czerwonka
+  note: null
+  label: trojwiorstowkiloc-084
 footnotes:
 - n: 11
   text: “Trąbczyn” 448-449

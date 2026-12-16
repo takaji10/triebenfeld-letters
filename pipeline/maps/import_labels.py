@@ -27,7 +27,7 @@ from common import (GAZETTEER_DIR, maps_repo, ROOT, Flow, die, dump_yaml, header
 # The short fixed list (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; the
 # editor's yes, 2026-12-05); a file saved under the older, finer types is read
 # under the new ones (LEGACY_SHOWS).
-SHOWS = {"village", "town", "hamlet", "oleder-settlement", "folwark", "tavern", "mill", "forest", "water", "field",
+SHOWS = {"village", "colony", "apiary", "town", "hamlet", "oleder-settlement", "folwark", "tavern", "mill", "forest", "water", "field",
          "cemetery", "other", "unknown"}
 LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "hill": "field", "city": "town",
                 "road": "other", "church": "other", "unsure": "unknown"}

@@ -72,6 +72,10 @@ maps:
   note: 'uncertain: "Koczogowa" could be the name of the mill at Łukom'
   label: vonpfau1770-005
   note_de: 'unsicher: „Koczogowa“ könnte der Name der Mühle von Łukom sein'
+- map: trojwiorstowkiloc
+  form: Łukom
+  note: null
+  label: trojwiorstowkiloc-046
 footnotes:
 - n: 42
   text: Zakrzewski, vol. 1, No. 222

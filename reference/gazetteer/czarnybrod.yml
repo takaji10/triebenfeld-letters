@@ -70,6 +70,10 @@ maps:
   form: Czarny Brod
   note: null
   label: trojwiorstowki1880-052
+- map: trojwiorstowkiloc
+  form: Czarnybród
+  note: null
+  label: trojwiorstowkiloc-080
 footnotes:
 - n: 10
   text: '*Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796,"* 127 (Image 255)'

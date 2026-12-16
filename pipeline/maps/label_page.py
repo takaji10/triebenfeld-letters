@@ -265,8 +265,8 @@ var M = DATA.map, KEY = M.key;
 // A cropped map: the tiles show the crop, the labels are stored in the
 // original's pixels. CX, CY convert between the two at the page's edges.
 var CROP = M.crop || null, CX = CROP ? CROP[0] : 0, CY = CROP ? CROP[1] : 0;
-var SHOWS = [["1","village","Village"],["t","town","Town"],["k","hamlet","Hamlet"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark or manor"],
-  ["4","tavern","Tavern"],["5","mill","Mill"],["7","forest","Forest"],["9","water","Water"],["8","field","Field or hill"],
+var SHOWS = [["1","village","Village"],["c","colony","Colony"],["t","town","Town"],["k","hamlet","Hamlet"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark or manor"],
+  ["4","tavern","Tavern"],["5","mill","Mill"],["a","apiary","Apiary"],["7","forest","Forest"],["9","water","Water"],["8","field","Field or hill"],
   ["6","cemetery","Cemetery"],["=","other","Other"],["u","unknown","Unknown"]];
 // The short fixed list of what a label shows (docs/EDITOR_NOTES_2026-12-05_PLAN.md,
 // section 6; the editor's yes, 2026-12-05). Labels saved under the older,
@@ -276,7 +276,7 @@ var LEGACY_SHOWS = {"water-mill":"mill", "windmill":"mill", "hill":"field", "cit
 // The gazetteer's kind of a place, filled in as the label's type when the
 // place is known (the editor's word, 2026-10-31: choosing the name fills in
 // the type). Kinds the gazetteer holds that no button covers stay "unknown".
-var KIND2SHOWS = {village:"village", town:"town", city:"town",
+var KIND2SHOWS = {village:"village", colony:"colony", apiary:"apiary", town:"town", city:"town",
   hamlet:"hamlet", settlement:"hamlet", "isolated-dwellings":"hamlet", "oleder-settlement":"oleder-settlement",
   folwark:"folwark", tavern:"tavern", "water-mill":"mill", windmill:"mill", windmills:"mill",
   forest:"forest", "forest-precinct":"forest", river:"water", stream:"water",

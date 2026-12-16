@@ -732,9 +732,9 @@ ams1962:
     place_name: Michalinów Trąbczyński
     name: null
     form: Kolonja Michalinów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -757,9 +757,9 @@ ams1962:
     place_name: Łazińskie Olędry
     name: null
     form: Kolonja Łazińska
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -4276,9 +4276,9 @@ mapadrogi1890:
     place_name: Kolonia Wrąbczyn
     name: null
     form: Колонія Вромбчинъ
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -14064,9 +14064,9 @@ richter1843:
     place_name: Czarnybród
     name: null
     form: Kol. Czarnybrod
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -14714,9 +14714,9 @@ richter1843:
     place_name: Kolonia Ludwigslust (Mały Las)
     name: null
     form: Kol. Ludwigslust
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -14739,9 +14739,9 @@ richter1843:
     place_name: Kolonia Sophienthal (Olchowo)
     name: null
     form: Kol. Sofiethal
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -14789,9 +14789,9 @@ richter1843:
     place_name: Kolonia Friedrichsfeld (Tarszewo)
     name: null
     form: Kol. Frydrychsfeld
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -14839,9 +14839,9 @@ richter1843:
     place_name: Kolonia Adelhof (Chruściki)
     name: null
     form: Kol. Adelów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -14864,9 +14864,9 @@ richter1843:
     place_name: Kolonia Wrąbczyn
     name: null
     form: Kol. Wrąbczyn
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -14989,9 +14989,9 @@ richter1843:
     place_name: Kolonia Ingelfingen (Anielewo)
     name: null
     form: Kol. Jngelfingen
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -15039,9 +15039,9 @@ richter1843:
     place_name: Kopczyk
     name: null
     form: Kar. Kopczyk
-    shows: other
-    shows_en: Other
-    shows_de: Sonstiges
+    shows: tavern
+    shows_en: Tavern
+    shows_de: Kretscham
     note: Forester's hut
     doubt_en: null
     doubt_de: null
@@ -15114,9 +15114,9 @@ richter1843:
     place_name: Emilienheim (Michalinów Oleśnicki)
     name: null
     form: Kol. Emilienhain
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -15139,9 +15139,9 @@ richter1843:
     place_name: Kolonia Augustinhof (Augustynów)
     name: null
     form: Kol. Augustinow
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -15214,9 +15214,9 @@ richter1843:
     place_name: Kolonia Adolfsberg (Zalesie)
     name: null
     form: Kol. Adolfsberg
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -16415,9 +16415,9 @@ slupca1957:
     place_name: Michalinów Trąbczyński
     name: null
     form: Kol.-Michalinów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -18122,9 +18122,9 @@ trojwiorstowki1880:
     place_name: Kopczyk
     name: null
     form: Bn H. Kapczik
-    shows: other
-    shows_en: Other
-    shows_de: Sonstiges
+    shows: apiary
+    shows_en: Apiary
+    shows_de: Bienenstand
     note: Forester's house
     doubt_en: null
     doubt_de: null
@@ -18722,9 +18722,9 @@ trojwiorstowki1880:
     place_name: Kolonia Sophienthal (Olchowo)
     name: null
     form: Kol. Sofienthal
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -18747,9 +18747,9 @@ trojwiorstowki1880:
     place_name: Kolonia Ludwigslust (Mały Las)
     name: null
     form: Kol. Ludwigslust
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -18822,9 +18822,9 @@ trojwiorstowki1880:
     place_name: Kolonia Friedrichsfeld (Tarszewo)
     name: null
     form: Kol. Fridrichsfeld
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     note: null
     doubt_en: null
     doubt_de: null
@@ -19064,6 +19064,15 @@ trojwiorstowki1880:
     - abbr: Hol.
       en: Holendry (a Hauland or Olęder settlement)
       de: Holendry (eine Haulandsiedlung)
+    - abbr: Bn. H.
+      en: Bienenhaus (an apiary; the German print's rendering of the Russian П., Пасѣка, read by the editor,
+        2026-12-16)
+      de: Bienenhaus (ein Bienenstand; im deutschen Druck die Wiedergabe des russischen П., Пасѣка, nach
+        dem Herausgeber, 2026-12-16)
+    - abbr: Chol.
+      en: Cholendry (an Olęder settlement; the German print's rendering of the Russian Хол.; the editor,
+        2026-12-16)
+      de: Cholendry (eine Haulandsiedlung; im deutschen Druck die Wiedergabe des russischen Хол.)
     - abbr: Fähre
       en: ferry
       de: Fähre

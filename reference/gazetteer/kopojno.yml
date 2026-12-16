@@ -83,6 +83,10 @@ maps:
   form: Kopojno
   note: null
   label: trojwiorstowki1880-118
+- map: trojwiorstowkiloc
+  form: Kopojno
+  note: null
+  label: trojwiorstowkiloc-004
 footnotes:
 - n: 32
   text: Zakrzewski, vol. 1, No. 222

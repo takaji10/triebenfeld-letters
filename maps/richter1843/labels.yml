@@ -91,7 +91,7 @@ labels:
   - [7096, 10573]
   - [7533, 10576]
   height: 60
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -568,7 +568,7 @@ labels:
   - [7105, 9037]
   - [7570, 9038]
   height: 80
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -590,7 +590,7 @@ labels:
   - [7229, 8808]
   - [7292, 8822]
   height: 80
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -632,7 +632,7 @@ labels:
   - [8059, 9035]
   - [8110, 9007]
   height: 80
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -668,7 +668,7 @@ labels:
   - [7800, 9285]
   - [8104, 9281]
   height: 60
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -690,7 +690,7 @@ labels:
   - [6006, 8833]
   - [6068, 8832]
   height: 80
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -780,7 +780,7 @@ labels:
   - [5238, 10278]
   - [5675, 10279]
   height: 80
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -816,7 +816,7 @@ labels:
   - [6755, 10705]
   - [7031, 10706]
   height: 60
-  shows: other
+  shows: tavern
   note: Forester's hut
   refs: null
   letter: null
@@ -871,7 +871,7 @@ labels:
   - [6490, 9851]
   - [6964, 9853]
   height: 80
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -889,7 +889,7 @@ labels:
   - [6197, 9730]
   - [6659, 9730]
   height: 60
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -944,7 +944,7 @@ labels:
   - [6827, 9549]
   - [7144, 9550]
   height: 80
-  shows: village
+  shows: colony
   note: null
   refs: null
   letter: null

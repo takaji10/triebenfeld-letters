@@ -39,9 +39,15 @@ probable; Fr. (Friedhof), Jsr. Fr. (Israelitischer Friedhof), Kol., Hol., Fähre
 Read from the sheet's lettering and where each stands; the printed key (Sławków
 sheet) has not been read yet. **Unknown**: G. (G. Imielno, G. Dziadolina, both
 beside parcelled fields and places the gazetteer calls abandoned or forest land),
-Bn. H. (Bn. H. Kapczyk, in forest by Czarny Bród: the editor, 2026-11-14, would
-label it a forester's house), Z.O. (inland, near Imielno and Bystrzyca; "Zoll" is
-doubtful), Tr. P., F.W., Chol. (probably the Cyrillic Хол., Holendry).
+Z.O. (inland, near Imielno and Bystrzyca; "Zoll" is doubtful), Tr. P., F.W.
+**Settled 2026-12-16 (the editor, from the Library of Congress copy, `trojwiorstowkiloc`):**
+Bn. H. (Bn. H. Kapczyk) is the Russian П. (Пасѣка, apiary: the key's own list), so Kopczyk
+is an apiary, not the forester's house of 2026-11-14; Chol. is the Russian Хол., Cholendry,
+an Olęder settlement (not a colony). **This German print copies the Russian sheet and
+copies it badly in places**: the Russian "Ф. Куровъ" stands here as "Kuros" (the final в
+read as s, the Ф. dropped). Where the Russian copy labels Imielanka (Ус. Имельно) and
+Dziadolina (Ус. Дядолина), this print has "G."; the forester's house "Гаіовы" (the editor's
+reading) is "J.H." here, which may be a misreading of F.H. (Forsthaus) or J.H. (Jägerhaus).
 
 ## State
 

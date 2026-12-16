@@ -33,3 +33,31 @@ not used.
   editor's word, 2026-12-15) and an abbreviations table from it; what the heading and the
   footer settle for `trojwiorstowki1880`'s open question (which Russian series, its date).
 - Not used: the other LoC files in Downloads (`cs001339`-`cs001341`), not asked for.
+
+## The editor's marks and rulings of 2026-12-16
+
+- **Imported** from `labels_trojwiorstowkiloc_20261216-1022.json`: 55 labels (54 gazetteer places and one
+  new place), the fit again (the 5 MapWarper points alone, RMS 117.5 m; the 30 marks of places with
+  coordinates measured against it, RMS 266 m, none flagged). The forms are the editor's Polish standard
+  forms; the Russian as written is still to be read by Claude (the `mapadrogi1890` arrangement).
+- **Label 100, "Gaiowy[?]"**: the editor reads Г-а-і-о-в-ы and takes it for a forester's house (no manor
+  house there). Claude's first reading "Лаговъ" was withdrawn. No place of that name is in the
+  gazetteer, the register or the texts; *gajowy* is the Polish word for a forester (the summons of 1860:
+  "dni gajowe", "gajowych"), so the label may be the common noun and not a name. On the German print
+  (`trojwiorstowki1880`) the spot reads "J.H." (the editor; Claude saw it as J too), perhaps a misreading of
+  F.H. (Forsthaus), or J.H. = Jägerhaus. Not yet made a place.
+- **The German print copies the Russian sheet** (the editor's suspicion, shown by Claude): the Russian
+  "Ф. Куровъ" is "Kuros" there, the final в read as s and the Ф. dropped.
+- **Prefixes** (the sheet's key, read at full resolution: Ф. = Фольварокъ, Колон. = Колонія, Госп. д. =
+  Господскій домъ, П. = Пасѣка, Кл. = Кладбище, Р. = рѣка): **Кол. = colony; Хол. = Cholendry = an
+  Olęder settlement, not a colony** (the editor); **П. Копчикъ = an apiary** and so "Bn. H." of the German
+  print (the editor: Bn. H. is the German rendering of П.); Richter's "Kar." = karczma, a tavern (the editor;
+  the map's other Kar. label, Beźsług, is a tavern). **Ус.** (Imielanka, Dziadolina, Białobrzeg Młyn) is
+  unread as to meaning: *osada* or *усадьба* fit all three; where the Russian has Ус. the German print has
+  "G." (Imielno, Dziadolina). Open.
+- **New label types** `colony` and `apiary` (marking tool, import, map pages: Colony / Kolonie, Apiary /
+  Bienenstand). **Every label whose form begins Kol./Kolonia/Kolonja/Kolonie/Колон and that showed
+  "village" now shows "colony"** (25 labels in six maps: ams1962, mapadrogi1890, richter1843, slupca1957,
+  trojwiorstowki1880, trojwiorstowkiloc); Хол./Hol./Chol. labels are untouched. Kopczyk shows "apiary" on this
+  map and the 1880 print, "tavern" on Richter 1843 (was "other" with the note "Forester's hut", which stays).
+  The gazetteer's entry Kopczyk now reads "Apiary".

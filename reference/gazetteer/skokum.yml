@@ -73,6 +73,10 @@ maps:
   form: Skokom
   note: null
   label: trojwiorstowki1880-114
+- map: trojwiorstowkiloc
+  form: Skokum
+  note: null
+  label: trojwiorstowkiloc-008
 footnotes:
 - n: 65
   text: Zakrzewski, vol. 1, No. 222

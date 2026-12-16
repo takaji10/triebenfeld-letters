@@ -75,6 +75,10 @@ maps:
   form: Wrąbczynske
   note: null
   label: trojwiorstowki1880-100
+- map: trojwiorstowkiloc
+  form: Wrąbczynek
+  note: null
+  label: trojwiorstowkiloc-028
 footnotes:
 - n: 109
   text: Zakrzewski, vol. 1, No. 20
