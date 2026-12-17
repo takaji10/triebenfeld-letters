@@ -843,7 +843,7 @@ function renderWork(){
 
 // ---------- the work ----------
 function newDraft(base){
-  if(millMode){ millMode=false; var mb=$("b-mill"); if(mb){ mb.className=""; mb.textContent="+ Windmill"; } }
+  if(millMode){ millMode=false; var mb=$("b-mill"); if(mb){ mb.className=""; } }
   cur=Object.assign({id:nextFree(),place:null,new_place:null,form:"",point:null,trace:null,height:80,shows:"unknown",note:null},base||{});
   isDraft=true;
   step=(cur.role==="boundary")?"trace":"point";
@@ -918,7 +918,7 @@ var millMode=false;
 function setMill(on){
   if(on&&!millMode){ if(!guardDraft()) return; leaveEdit(); cur=null; isDraft=false; step=null; resetTmp(); }
   millMode=on;
-  var b=$("b-mill"); if(b){ b.className=on?"on":""; b.textContent=on?"Windmill mode: on (press to stop)":"+ Windmill"; }
+  var b=$("b-mill"); if(b){ b.className=on?"on":""; }
   render();
 }
 function startWindmill(){ setMill(!millMode); }
