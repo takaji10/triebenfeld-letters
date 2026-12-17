@@ -47,7 +47,7 @@
   // ---- the model: a flat list of paragraphs per page ---------------------------
   // {r: [[text, ''|'i'], ...], i: 0-3, a: 'l'|'c'|'r', box: null|kind, nb: starts a new box}
   var KIND_OF = { '[Written by the receiving office:]': 'office', '[Written in the margin:]': 'margin',
-                  '[Written in another hand:]': 'hand', '[Written by the issuing office:]': 'issuing' };
+                  '[Written in another hand:]': 'hand', '[Issuing office:]': 'issuing' };
   function fromEn(en) {
     var out = [], box = null, nb = false;
     en.split(/\n\s*\n/).forEach(function (para) {

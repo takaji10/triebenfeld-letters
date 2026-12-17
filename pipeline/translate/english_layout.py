@@ -32,7 +32,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 DIR = os.path.join(ROOT, 'reference', 'english_layout')
 
 LABELS = {'[Written by the receiving office:]': 'office', '[Written in the margin:]': 'margin',
-          '[Written in another hand:]': 'hand', '[Written by the issuing office:]': 'issuing'}
+          '[Written in another hand:]': 'hand', '[Issuing office:]': 'issuing'}
 CONTINUES = '[The document continues:]'
 KINDS = ('office', 'margin', 'hand', 'issuing')
 

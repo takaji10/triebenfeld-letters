@@ -25,15 +25,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       documents 179a and 285); the office's marks completed in Nr. 3570 and 3709. The
       court books were gone through on the text (their earlier readers had already set
       the marginal notes aside), and the audit now raises no row. A new set-apart kind,
-      "Written by the issuing office", holds the fee accounts and registry numbers of
-      the Prussian documents (t999, done). What remains is what the audit cannot find, a
-      note with no tell-tale words: the Kalisz books and the older holdings have no
-      readers' note files, so their marginalia are found only if a pattern hits, and a
-      page-image pass would be needed. Open items by page are in docs/WORKING_NOTES.md,
-      "The sweep of the other holdings for hands and catchwords". Readings Claude made
-      from images in this sweep are single-reader (the number "416." of Nr. 3132, the
-      second stamp note of Nr. 1413); they stand as read until a second reader or you
-      confirm them. No answer is needed from you.
+      "Issuing office", holds the fee accounts and registry numbers of the Prussian
+      documents (t999, done). What remains is what the audit cannot find, a note with no
+      tell-tale words: the Kalisz books and the older holdings have no readers' note
+      files, so their marginalia are found only if a pattern hits, and a page-image pass
+      would be needed. Open items by page are in docs/WORKING_NOTES.md, "The sweep of
+      the other holdings for hands and catchwords". Readings Claude made from images in
+      this sweep are single-reader (the number "416." of Nr. 3132, the second stamp note
+      of Nr. 1413); they stand as read until a second reader or you confirm them. No
+      answer is needed from you.
       Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
 
 - [ ] **Rule on how a second writer's text looks and what it is called** (`t998-other-hands-look-and-names`, decision). A mock-up (shown to you 2026-12-17, page 0006_a2 of Nr. 1413) sets the main text plain

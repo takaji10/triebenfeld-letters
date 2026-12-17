@@ -14,7 +14,7 @@ Nothing published.
 
 ## 2026-12-17: the last audit rows, and a fifth set-apart kind
 
-The audit now raises no row. A new kind, `issuing_notes.yml` ("Written by the issuing office", the editor's word), in the
+The audit now raises no row. A new kind, `issuing_notes.yml` ("Issuing office", the editor's word), in the
 build, the translator's marks, the layout editor and the site; used for the fee accounts and registry numbers of
 Oe 1 Bü 14525 (8 blocks) and 14526 (4). Nr. 3132 0014_a2: the dispatch note and the number "416." set apart as the office's
 marks. Nr. 1413 0002_a2: the stamp-duty note read twice. APP 53/1455/0/2/21: the broken name "Joan-/nes" dropped from the

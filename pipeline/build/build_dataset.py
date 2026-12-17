@@ -242,7 +242,7 @@ def main():
                 issuing.append(f'page {p["page"]}, lines {p["doc_line_start"] + ks[0]}'
                                f'-{p["doc_line_start"] + ks[-1]}')
         if issuing:
-            body.append('\n--- WRITTEN BY THE ISSUING OFFICE ---\n' + '\n'.join(issuing))
+            body.append('\n--- ISSUING OFFICE ---\n' + '\n'.join(issuing))
         if sum_de:
             body.append('\n--- SUMMARY (German) ---\n' + sum_de)
         if sum_en:

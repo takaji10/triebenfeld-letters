@@ -18,7 +18,7 @@ items:
     3570, 3705, 3709 and APP 53/71/0/-/57; margin notes set apart in the Prince's file (Oe 1 Bü 9454,
     documents 179a and 285); the office's marks completed in Nr. 3570 and 3709. The court books were
     gone through on the text (their earlier readers had already set the marginal notes aside), and
-    the audit now raises no row. A new set-apart kind, "Written by the issuing office", holds the fee
+    the audit now raises no row. A new set-apart kind, "Issuing office", holds the fee
     accounts and registry numbers of the Prussian documents (t999, done). What remains is what the
     audit cannot find, a note with no tell-tale words: the Kalisz books and the older holdings have no
     readers' note files, so their marginalia are found only if a pattern hits, and a page-image pass
@@ -1085,8 +1085,8 @@ done:
 - id: t999-fee-and-registry-notes-label
   title: How should the fee notes and registry numbers on the address panels of the Prussian documents be labelled?
   date: '2026-12-17'
-  answer: Set them apart under a new label "Written by the issuing office"
-  note: 'The editor: "You can use issuing office." A new kind of set-apart block (issuing_notes.yml, label "Written by the issuing office", German "Vermerk der ausstellenden Behörde") in the build, the translator''s marks, the layout editor and the site; applied to 12 pages of Oe 1 Bü 14525 and 14526 (images seen on all of them). Where the fee lines or the number are not in the transcription (the numbers 2680, 5573 and 5889, some fee lines of 0034_a2 and 0129_b) they are left for a reader pass.'
+  answer: Set them apart under a new label "Issuing office"
+  note: 'The editor: "You can use issuing office." A new kind of set-apart block (issuing_notes.yml, label "Issuing office", German "Ausstellende Behörde") in the build, the translator''s marks, the layout editor and the site; applied to 12 pages of Oe 1 Bü 14525 and 14526 (images seen on all of them). Where the fee lines or the number are not in the transcription (the numbers 2680, 5573 and 5889, some fee lines of 0034_a2 and 0129_b) they are left for a reader pass.'
 - id: t995-places-page-type-rule
   title: Which type does the Places page show for a place that the maps call by different types?
   date: '2026-12-17'

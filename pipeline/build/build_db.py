@@ -507,7 +507,7 @@ with open(os.path.join(UNIT_OUT, 'reading.txt'),'w',
                                      '[written by the receiving office]\n' if k in office else
                                      '[written in the margin]\n' if k in margin else
                                      '[written in another hand]\n' if k in hand else
-                                     '[written by the issuing office]\n' if k in issuing else '') + x
+                                     '[issuing office]\n' if k in issuing else '') + x
                                     for k, x in enumerate(p['paragraphs'])) + "\n")
             else:
                 f.write(p['reading'] + "\n")

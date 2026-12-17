@@ -387,7 +387,7 @@ def already(letter_id, tag=None):
 OFFICE_MARK = '[Vermerk der empfangenden Behörde:]'
 MARGIN_MARK = '[Am Rand geschrieben:]'   # margin_notes.yml (2026-10-21)
 HAND_MARK = '[Von anderer Hand geschrieben:]'   # hand_notes.yml (2026-11-22)
-ISSUING_MARK = '[Vermerk der ausstellenden Behörde:]'   # issuing_notes.yml (2026-12-17)
+ISSUING_MARK = '[Ausstellende Behörde:]'   # issuing_notes.yml (2026-12-17)
 # Closes a set-apart block that the document's own text follows on the same page
 # (2026-11-22); the English renders it `[The document continues:]`, which the
 # site does not show (site/assets/letter.js).
@@ -550,7 +550,7 @@ def user_block(rec, corr, g=None):
                     "manuscript text. What follows it on that page was written by the "
                     "office that issued the document: the fee account, the registry "
                     "number. Render the label as a paragraph of its own, exactly "
-                    "`[Written by the issuing office:]`, and translate what follows. "
+                    "`[Issuing office:]`, and translate what follows. "
                     "Do not count the label among your markers.")
     if any(p.get('office_paragraphs') or p.get('margin_paragraphs') or p.get('hand_paragraphs')
            or p.get('issuing_paragraphs') for p in rec['pages']):

@@ -17,14 +17,14 @@ groups:
       APP 53/71/0/-/57; margin notes set apart in the Prince''s file (Oe 1 Bü 9454, documents 179a and
       285); the office''s marks completed in Nr. 3570 and 3709. The court books were gone through on the
       text (their earlier readers had already set the marginal notes aside), and the audit now raises
-      no row. A new set-apart kind, "Written by the issuing office", holds the fee accounts and registry
-      numbers of the Prussian documents (t999, done). What remains is what the audit cannot find, a note
-      with no tell-tale words: the Kalisz books and the older holdings have no readers'' note files, so
-      their marginalia are found only if a pattern hits, and a page-image pass would be needed. Open items
-      by page are in docs/WORKING_NOTES.md, "The sweep of the other holdings for hands and catchwords".
-      Readings Claude made from images in this sweep are single-reader (the number "416." of Nr. 3132,
-      the second stamp note of Nr. 1413); they stand as read until a second reader or you confirm them.
-      No answer is needed from you.'
+      no row. A new set-apart kind, "Issuing office", holds the fee accounts and registry numbers of the
+      Prussian documents (t999, done). What remains is what the audit cannot find, a note with no tell-tale
+      words: the Kalisz books and the older holdings have no readers'' note files, so their marginalia
+      are found only if a pattern hits, and a page-image pass would be needed. Open items by page are
+      in docs/WORKING_NOTES.md, "The sweep of the other holdings for hands and catchwords". Readings Claude
+      made from images in this sweep are single-reader (the number "416." of Nr. 3132, the second stamp
+      note of Nr. 1413); they stand as read until a second reader or you confirm them. No answer is needed
+      from you.'
     points: []
     options: []
     links:
@@ -33,7 +33,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 728d7fd2
+    h: 07850ccd
   - id: t998-other-hands-look-and-names
     title: Rule on how a second writer's text looks and what it is called
     kind: decision

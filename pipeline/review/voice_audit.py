@@ -56,7 +56,7 @@ LABELS = {
     'office': 'Written by the receiving office',
     'hand': 'Written in another hand',
     'margin': 'Written in the margin',
-    'issuing': 'Written by the issuing office',
+    'issuing': 'Issuing office',
 }
 # Sideways text has no English label line (translate.py gives the translator
 # marks for office, margin and other-hand blocks only), so it is not checked.

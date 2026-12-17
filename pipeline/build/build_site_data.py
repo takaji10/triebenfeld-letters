@@ -382,7 +382,7 @@ SET_APART_OPEN = {
             'data-i18n="hand_note">Written in another hand</div>',
     # notes of the office that issued the document (issuing_notes.yml, 2026-12-17)
     'issuing': '<div class="sideways issuing-note"><div class="sideways-note" '
-               'data-i18n="issuing_note">Written by the issuing office</div>',
+               'data-i18n="issuing_note">Issuing office</div>',
 }
 
 
