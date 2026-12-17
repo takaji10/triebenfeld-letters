@@ -321,6 +321,10 @@ def main():
     dump_yaml(lpath,
               {"map": key, "width": m["width"], "height": m["height"],
                "saved": data.get("saved"), "labels": labels}, header)
+    # a plain label typed village follows its place's kind (align_types.py, the editor, 2026-12-17)
+    from align_types import align
+    for lid, place, was, now in align(key, write=True):
+        print(f"  TYPE {lid}: {place} {was} -> {now} (the place's kind)")
 
     im = TileImage(m) if from_tiles else load_image(m["original"])
     if from_tiles:

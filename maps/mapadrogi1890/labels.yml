@@ -32,7 +32,7 @@ labels:
   - [3759, 9245]
   - [4205, 9245]
   height: 120
-  shows: village
+  shows: town
   note: null
   refs: null
   letter: null
@@ -235,7 +235,7 @@ labels:
   - [3262, 9995]
   - [3371, 9994]
   height: 80
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -275,7 +275,7 @@ labels:
   - [2907, 10510]
   - [3441, 10501]
   height: 80
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -317,7 +317,7 @@ labels:
   - [3946, 10351]
   - [4283, 10348]
   height: 80
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -559,7 +559,7 @@ labels:
   - [4755, 9989]
   - [4891, 9986]
   height: 80
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -772,7 +772,7 @@ labels:
   - [915, 9655]
   - [1375, 9637]
   height: 80
-  shows: village
+  shows: town
   note: null
   refs: null
   letter: null
