@@ -100,7 +100,11 @@ then Claude, who opened every strip and the doubtful ones at 4 times. What the m
 - **No designation**: Адолфсбергъ (the type goes back to Olęder settlement, as before the Kolonia retype),
   Емиліенхаинъ, Стара Хут[?]на and the rest.
 - **Spellings that differ from the first forms**: Загуровъ, Августиновъ, Ломовъ, Емиліенхаинъ, Поддіелъ, Нова вѣсь.
-- **Unsure** (low, with [?]): Косцюлковъ, Дрэжевиц[?], Лукомскіе будыъ, Ко. Ингельсфель[?]ъ, Стара Хут[?]на,
-  Осины[?], Мар[?]янтовъ, Пржсьбы[?]-славъ, Свіонтнилій, Скот[?]мъ, Олѣ[?]ина. Both readers differed on these too.
+- **Unsure** (low, with [?]): eleven forms the readers could not settle. **The editor read them on a spot sheet
+  (2026-12-17, now high confidence)**, typing Latin stand-in letters that Claude turned into Cyrillic: Косцюлковъ and
+  Лукомскіе будыъ confirmed as they stood; Дрэжевице, Ко. Ингелфингенъ, Стара Хута., Осины., Марянтовъ,
+  Пржыбы-славъ., Свіонтникй., Скокумъ, Олесница. In the editor's typing, *e* and *y* may stand for *ѣ* or *ы*: they
+  were taken as *е* and *у*, to be asked if it matters. Свіонтникй. is the editor's letters as typed (the final *й*
+  after *к* looks odd; to be checked).
 - The first mark of the Wrąbczyn colony is *Ко.*, not *Кр.* as both readers had it: at 4 times it is the same
   small *Ко.* as before Людвигслустъ.

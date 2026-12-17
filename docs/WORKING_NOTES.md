@@ -6790,3 +6790,5 @@ other folder of theirs.
 
 - The Places map shows existing places only; places the gazetteer marks historical (status: historical, 49 now) stay off the map until the box "Show places that no longer exist" is ticked (the editor, 2026-12-17). The list is unchanged: former places stay in it, in italics.
 - The star of David is a balanced hexagram (two equal triangles about one centre); the first drawing was lopsided.
+
+- The editor cannot type Russian: where they correct a Cyrillic form on a spot sheet they use Latin stand-ins (e, y, k, s, ts...). Turn each into the Cyrillic letter it stands for, say which stand-ins were ambiguous (e may be е or ѣ, y may be у or ы), and check that no Latin letter is left in the form (2026-12-17, ru90-unsure).
