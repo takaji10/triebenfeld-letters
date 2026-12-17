@@ -160,6 +160,26 @@ def abbreviation_rules():
     return _ABBR
 
 
+_PRINTED_WORD = re.compile(
+    r"(?:^|\s)(?:Hol|Chol|Kol|Fol|Vw|Kar|Hut)\.?(?=\s|$)|(?:^|\s)(?:Gut|Osada|Folwark|Holendry|Cholendry|Olędry|"
+    r"Haulanderei|Hauländerei|Kolonia|Kolonja|Kolonie|Gajówka|Господскій)(?=\s|$)|(?:^|\s)(?:Ф|Хол|Кол|Колон)\.|"
+    r"Колонія|Олендры|Голендры|Хутор")
+
+
+def printed_designation(form, heading=None):
+    """True if the form carries a designation the map prints with the name (Kol., Hol., Osada, Folwark,
+    Kolonia, Колонія...): the map's own word for the kind of place, as against a plain name
+    (the editor, 2026-12-17). An approximation of the editor's eye: they can set it on the label."""
+    if not form:
+        return False
+    if heading:      # a word that is part of the place's own name (Wrąbczynkowskie Holendry) is no designation
+        own = {w.lower() for w in re.findall(r"\w+", heading)}
+        form = " ".join(w for w in form.split() if re.sub(r"\W", "", w).lower() not in own)
+        if not form:
+            return False
+    return expand_abbr(form) != form or bool(_PRINTED_WORD.search(form))
+
+
 def expand_abbr(form):
     """A form as a place page shows it: the abbreviation at its start written out in square
     brackets right after it ("Kol. [Kolonia] Adelów"), as the gazetteer does for "Ml. [Młyn]"

@@ -91,6 +91,7 @@ labels:
   - [9292, 5742]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -204,6 +205,7 @@ labels:
   - [9882, 6265]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -222,6 +224,7 @@ labels:
   - [9231, 5538]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -479,6 +482,7 @@ labels:
   - [10092, 6180]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null

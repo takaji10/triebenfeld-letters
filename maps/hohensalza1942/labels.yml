@@ -110,6 +110,7 @@ labels:
   - [1884, 5327]
   height: 40
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -368,6 +369,7 @@ labels:
   - [3187, 6339]
   height: 40
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -444,6 +446,7 @@ labels:
   - [3183, 6078]
   height: 40
   shows: village
+  printed: true
   note: null
   refs: null
   letter: null
@@ -610,6 +613,7 @@ labels:
   - [2285, 5798]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null

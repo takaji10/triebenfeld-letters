@@ -39,6 +39,7 @@ labels:
   - [6967, 4726]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -77,6 +78,7 @@ labels:
   - [7285, 5331]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -278,6 +280,7 @@ labels:
   - [6571, 4587]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -444,6 +447,7 @@ labels:
   - [7023, 5074]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -519,6 +523,7 @@ labels:
   - [6747, 4540]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -720,6 +725,7 @@ labels:
   - [6471, 4301]
   height: 60
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -740,6 +746,7 @@ labels:
   - [6419, 4412]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null

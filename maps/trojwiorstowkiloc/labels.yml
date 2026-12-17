@@ -20,6 +20,7 @@ labels:
   - [4844, 3970]
   height: 20
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -120,6 +121,7 @@ labels:
   - [4411, 3965]
   height: 20
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -140,6 +142,7 @@ labels:
   - [4477, 3881]
   height: 20
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -201,6 +204,7 @@ labels:
   - [3799, 4059]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -261,6 +265,7 @@ labels:
   - [3563, 3914]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -301,6 +306,7 @@ labels:
   - [3768, 3753]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -341,6 +347,7 @@ labels:
   - [3245, 3763]
   height: 40
   shows: settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -361,6 +368,7 @@ labels:
   - [3462, 4051]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -421,6 +429,7 @@ labels:
   - [3633, 4124]
   height: 20
   shows: settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -441,6 +450,7 @@ labels:
   - [3658, 4227]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -522,6 +532,7 @@ labels:
   - [3445, 4431]
   height: 40
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -602,6 +613,7 @@ labels:
   - [3629, 4537]
   height: 20
   shows: settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -622,6 +634,7 @@ labels:
   - [3977, 4630]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -662,6 +675,7 @@ labels:
   - [4067, 4489]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -822,6 +836,7 @@ labels:
   - [4119, 4884]
   height: 20
   shows: apiary
+  printed: true
   note: null
   refs: null
   letter: null
@@ -882,6 +897,7 @@ labels:
   - [4354, 4406]
   height: 40
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -922,6 +938,7 @@ labels:
   - [4294, 4269]
   height: 20
   shows: village
+  printed: true
   note: null
   refs: null
   letter: null
@@ -982,6 +999,7 @@ labels:
   - [4617, 4623]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -1069,6 +1087,7 @@ labels:
   - [4639, 4412]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -1276,6 +1295,7 @@ labels:
   - [4157, 4057]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -1422,6 +1442,7 @@ labels:
   - [4560, 4560]
   height: 20
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null

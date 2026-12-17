@@ -1,5 +1,5 @@
 # The editor's marks on the map chrzanowski1858, from the labelling page, imported from
-# chrz_fixed.json on 2026-12-16 by pipeline/maps/import_labels.py.
+# chrz_fixed.json on 2026-12-17 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: chrzanowski1858
@@ -196,6 +196,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: chrzanowski1858-025
   role: place
   place: lazy-trabczyn
@@ -450,6 +451,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: chrzanowski1858-053
   role: place
   place: lukom
@@ -976,6 +978,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: chrzanowski1858-111
   role: place
   place: wymyslow

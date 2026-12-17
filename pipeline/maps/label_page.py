@@ -364,6 +364,7 @@ function normLabel(l){
   }
   o.note=l.note||null;
   if(l.feature && role==="place") o.feature=true;   // a feature of the place, not the place (2026-12-16)
+  if(l.printed && role==="place") o.printed=true;   // the map prints the kind of place (2026-12-17)
   return o;
 }
 function payload(){
@@ -381,13 +382,13 @@ function persist(){
 // the label with changes not saved asks. Before, every keystroke was saved
 // silently and the list kept the old form until something else redrew it.
 function editFields(l){
-  return {form:l.form||"", note:l.note||null, shows:l.shows||null, height:l.height||null, feature:!!l.feature,
+  return {form:l.form||"", note:l.note||null, shows:l.shows||null, height:l.height||null, feature:!!l.feature, printed:!!l.printed,
           showsTouched:!!l.showsTouched, autoShows:!!l.autoShows};
 }
 function isDirty(){
   if(!cur || isDraft || !editOrig) return false;
   var n=editFields(cur), o=editOrig;
-  return n.form!==o.form || n.note!==o.note || n.shows!==o.shows || n.height!==o.height || n.feature!==o.feature;
+  return n.form!==o.form || n.note!==o.note || n.shows!==o.shows || n.height!==o.height || n.feature!==o.feature || n.printed!==o.printed;
 }
 function refreshShowsDisplay(){
   // the Place field can still be filled in at step 3 (a place picked after the
@@ -404,6 +405,7 @@ function revertEdit(){
   var o=editOrig;
   cur.form=o.form; cur.note=o.note; cur.shows=o.shows; cur.height=o.height;
   if(o.feature) cur.feature=true; else delete cur.feature;
+  if(o.printed) cur.printed=true; else delete cur.printed;
   if(o.showsTouched) cur.showsTouched=true; else delete cur.showsTouched;
   if(o.autoShows) cur.autoShows=true; else delete cur.autoShows;
 }
@@ -588,6 +590,12 @@ function traceInfo(){
 function featureBox(){
   return '<label class="f featrow" id="f-feat-row"><input type="checkbox" id="f-feature"'+(cur.feature?' checked':'')+'> A feature of this place, not the place itself (choose its type below)</label>';
 }
+// The map prints the kind of place beside the name (Kol., Hol., Osada, Folwark, Колонія ...): then the type below is
+// the map's own; a plain name takes the place's modern kind (the editor, 2026-12-17).
+var PRINTED_RX=/(^|\s)(Hol|Chol|Kol|Fol|Vw|Kar|Hut)\.?(?=\s|$)|(^|\s)(Gut|Osada|Folwark|Holendry|Cholendry|Olędry|Haulanderei|Hauländerei|Kolonia|Kolonja|Kolonie|Gajówka)(?=\s|$)|(^|\s)(Ф|Хол|Кол|Колон)\.|Колонія|Олендры|Голендры/;
+function printedBox(){
+  return '<label class="f featrow" id="f-printed-row"><input type="checkbox" id="f-printed"'+(cur.printed?' checked':'')+'> The map prints the kind of place (Kol., Hol., Osada, Folwark, Колонія ...)</label>';
+}
 function curHeading(){ return cur&&cur.place?headingOf[cur.place]:(cur&&cur.cemetery?cemTitle[cur.cemetery]:null); }
 function autoShowsFor(slug){
   // The type of place from the gazetteer's kind (the editor's word, 2026-10-31).
@@ -665,11 +673,11 @@ function renderWork(){
   } else if(isDraft && !cur.fromItem && cur.fromItem!==0){
     h+='<label class="f">Place (type to search the gazetteer)</label><input id="f-place" list="placelist" value="'+esc(cur._placeText||"")+'" autocomplete="off">';
     h+='<div class="small" id="f-placeinfo">'+(cur.place?"Place chosen: <b>"+esc(headingOf[cur.place])+"</b>":(cur.cemetery?"Cemetery chosen: <b>"+esc(cemTitle[cur.cemetery])+"</b>":"No gazetteer place chosen."))+'</div>';
-    h+=featureBox();
+    h+=featureBox(); h+=printedBox();
     h+='<label class="f">New place (only if no place above fits)</label><input id="f-newplace" value="'+esc(cur.new_place||"")+'">';
   } else {
     h+='<div class="small">Place: <b>'+esc(cur.place?headingOf[cur.place]:(cur.cemetery?cemTitle[cur.cemetery]:(cur.new_place||"none")))+'</b></div>';
-    if(role==="place") h+=featureBox();
+    if(role==="place"){ h+=featureBox(); h+=printedBox(); }
   }
   if(role==="place"){
     h+='<label class="f">Form as written on the map</label><input id="f-form" value="'+esc(cur.form)+'">';
@@ -756,7 +764,11 @@ function renderWork(){
     else { delete cur.feature; if(cur.place) autoShowsFor(cur.place); }
     if(isDraft) refreshShowsDisplay(); else { updateDirty(); render(); }
   };
-  var fm=$("f-form"); if(fm) fm.oninput=function(){cur.form=fm.value;fm.dataset.auto="";if(!isDraft)updateDirty();};
+  var pb=$("f-printed");
+  if(pb) pb.onchange=function(){ if(pb.checked) cur.printed=true; else delete cur.printed; if(!isDraft) updateDirty(); };
+  var fm=$("f-form"); if(fm) fm.oninput=function(){cur.form=fm.value;fm.dataset.auto="";
+    if(role==="place" && !cur.feature && PRINTED_RX.test(fm.value) && !cur.printed){ cur.printed=true; if(pb) pb.checked=true; }
+    if(!isDraft)updateDirty();};
   var nt=$("f-note"); if(nt) nt.oninput=function(){cur.note=nt.value||null;if(!isDraft)updateDirty();};
   Array.prototype.forEach.call(w.querySelectorAll("button"),function(b){
     b.onclick=function(){

@@ -18,6 +18,7 @@ labels:
   - [6202, 4262]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -74,6 +75,7 @@ labels:
   - [6086, 4756]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -148,6 +150,7 @@ labels:
   - [6181, 4355]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -168,6 +171,7 @@ labels:
   - [6629, 3602]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -204,6 +208,7 @@ labels:
   - [6680, 3677]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -657,6 +662,7 @@ labels:
   - [6385, 4482]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -675,6 +681,7 @@ labels:
   - [6605, 4602]
   height: 40
   shows: village
+  printed: true
   note: null
   refs: null
   letter: null
@@ -765,6 +772,7 @@ labels:
   - [6391, 3825]
   height: 40
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -914,6 +922,7 @@ labels:
   - [5951, 5091]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -932,6 +941,7 @@ labels:
   - [5397, 3958]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null

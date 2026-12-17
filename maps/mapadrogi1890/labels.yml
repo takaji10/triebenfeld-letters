@@ -74,6 +74,7 @@ labels:
   - [3479, 9135]
   height: 80
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -298,6 +299,7 @@ labels:
   - [3478, 10656]
   height: 80
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -338,6 +340,7 @@ labels:
   - [4526, 10886]
   height: 80
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -378,6 +381,7 @@ labels:
   - [4990, 10319]
   height: 80
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -478,6 +482,7 @@ labels:
   - [4802, 9685]
   height: 80
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -680,6 +685,7 @@ labels:
   - [4945, 9185]
   height: 80
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -700,6 +706,7 @@ labels:
   - [4815, 8901]
   height: 80
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -726,6 +733,7 @@ labels:
   - [5833, 9058]
   height: 80
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -753,6 +761,7 @@ labels:
   - [3047, 9603]
   height: 100
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null

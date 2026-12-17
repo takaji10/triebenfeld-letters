@@ -528,6 +528,7 @@ labels:
   - [3084, 6041]
   height: 40
   shows: village
+  printed: true
   note: null
   refs: null
   letter: null
@@ -606,6 +607,7 @@ labels:
   - [3124, 5789]
   height: 40
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null

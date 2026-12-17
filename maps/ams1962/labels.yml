@@ -252,6 +252,7 @@ labels:
   - [6909, 6770]
   height: 60
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -342,6 +343,7 @@ labels:
   - [7892, 6183]
   height: 60
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -522,6 +524,7 @@ labels:
   - [10755, 8053]
   height: 60
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -540,6 +543,7 @@ labels:
   - [9521, 9063]
   height: 60
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -900,6 +904,7 @@ labels:
   - [6945, 5078]
   height: 60
   shows: hamlet
+  printed: true
   note: null
   refs: null
   letter: null

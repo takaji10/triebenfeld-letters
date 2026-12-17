@@ -235,6 +235,7 @@ labels:
   - [4945, 5742]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -325,6 +326,7 @@ labels:
   - [5266, 6074]
   height: 40
   shows: apiary
+  printed: true
   note: Forester's house
   refs: null
   letter: null
@@ -379,6 +381,7 @@ labels:
   - [4557, 5615]
   height: 40
   shows: unknown
+  printed: true
   note: null
   refs: null
   letter: null
@@ -669,6 +672,7 @@ labels:
   - [4432, 4808]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -705,6 +709,7 @@ labels:
   - [4766, 4568]
   height: 40
   shows: oleder-settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -760,6 +765,7 @@ labels:
   - [5610, 4738]
   height: 40
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -778,6 +784,7 @@ labels:
   - [5599, 4884]
   height: 40
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -832,6 +839,7 @@ labels:
   - [6149, 4878]
   height: 40
   shows: colony
+  printed: true
   note: null
   refs: null
   letter: null
@@ -908,6 +916,7 @@ labels:
   - [5496, 5456]
   height: 40
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null
@@ -980,6 +989,7 @@ labels:
   - [4518, 5086]
   height: 40
   shows: hamlet
+  printed: true
   note: null
   refs: null
   letter: null
@@ -998,6 +1008,7 @@ labels:
   - [5494, 5772]
   height: 40
   shows: hunters-lodge
+  printed: true
   note: null
   refs: null
   letter: null
@@ -1302,6 +1313,7 @@ labels:
   - [4095, 4575]
   height: 40
   shows: settlement
+  printed: true
   note: null
   refs: null
   letter: null
@@ -1339,6 +1351,7 @@ labels:
   - [5241, 4984]
   height: 40
   shows: folwark
+  printed: true
   note: null
   refs: null
   letter: null

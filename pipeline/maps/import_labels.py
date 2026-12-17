@@ -21,7 +21,7 @@ import numpy as np
 import pyvips
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import (GAZETTEER_DIR, maps_repo, ROOT, Flow, die, dump_yaml, header_of,
+from common import (printed_designation, GAZETTEER_DIR, maps_repo, ROOT, Flow, die, dump_yaml, header_of,
                     load_gazetteer, load_map, map_dir, read_yaml, utf8_stdout)
 
 # The short fixed list (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; the
@@ -38,7 +38,7 @@ LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "hill": "field", "city
 # place rules off; a boundary stretch gets no crop (a line is not lettering)
 # and no gazetteer item.
 FIELDS = ["id", "role", "place", "cemetery", "new_place", "form", "point", "trace", "height",
-          "shows", "note", "refs", "letter", "from", "to", "n", "skipped", "feature"]
+          "shows", "note", "refs", "letter", "from", "to", "n", "skipped", "feature", "printed"]
 MAX_W, MAX_H = 600, 200
 WHITE = [255, 255, 255]
 
@@ -269,11 +269,23 @@ def main():
     errs = validate(m, data, gaz, cems)
     if errs:
         die("the saved file has problems:\n  - " + "\n  - ".join(errs))
+    old_path = map_dir(key) / "labels.yml"
+    old_printed = {l["id"]: l.get("printed") for l in ((read_yaml(old_path) or {}).get("labels") or [])} \
+        if old_path.is_file() else {}
     labels = []
     for src in data["labels"]:
         lb = {f: src.get(f) for f in FIELDS}
         if not lb.get("feature"):
             del lb["feature"]    # only a feature of a place (a manor house, folwark...) carries the key
+        if "printed" in src:
+            printed = bool(src["printed"])
+        else:                                   # a page older than the field: the file's own value, else the form's words
+            printed = bool(old_printed.get(src.get("id"))) or (
+                bool(src.get("place")) and not src.get("feature") and printed_designation(src.get("form"), (gaz.get(src.get("place")) or {}).get("heading")))
+        if printed:
+            lb["printed"] = True
+        else:
+            del lb["printed"]    # only a label whose map prints the kind of place carries the key
         if lb["cemetery"] is None:
             del lb["cemetery"]    # only a label that marks a cemetery of the survey carries the key
         if src.get("breaks"):
