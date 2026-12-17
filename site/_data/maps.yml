@@ -1410,9 +1410,9 @@ ams1962:
     place_name: Lipowa Górka
     name: null
     form: Lipowa Górka
-    shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows: hill
+    shows_en: Hill or mound
+    shows_de: Hügel
     feature: false
     note: null
     doubt_en: null
@@ -1436,9 +1436,9 @@ ams1962:
     place_name: Rydlowa Góra
     name: null
     form: Rydlowa Góra
-    shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows: hill
+    shows_en: Hill or mound
+    shows_de: Hügel
     feature: false
     note: null
     doubt_en: null
@@ -6043,8 +6043,8 @@ kozlowski1861:
     name: null
     form: Garbin
     shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows_en: Field
+    shows_de: Flur
     feature: false
     note: null
     doubt_en: null
@@ -6225,8 +6225,8 @@ kozlowski1861:
     name: null
     form: Trzcianne
     shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows_en: Field
+    shows_de: Flur
     feature: false
     note: null
     doubt_en: null
@@ -6971,9 +6971,9 @@ krolikow1800:
     place_name: Cygany
     name: null
     form: Kopce czyli pagorki zwane Cygany na boru Trąbczynskim no. 9
-    shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows: hill
+    shows_en: Hill or mound
+    shows_de: Hügel
     feature: false
     note: null
     doubt_en: null
@@ -7310,8 +7310,8 @@ lukom1766:
     name: Tres mansi Conventûs Landensis
     form: Tres Mansi Conventûs Landensis
     shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows_en: Field
+    shows_de: Flur
     feature: false
     note: Three mansi held by the abbey of Ląd
     doubt_en: null
@@ -8697,9 +8697,9 @@ messtischblatt1940:
     place_name: Rydlowa Góra
     name: null
     form: Rydlowa Góra
-    shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows: hill
+    shows_en: Hill or mound
+    shows_de: Hügel
     feature: false
     note: null
     doubt_en: null
@@ -20478,9 +20478,9 @@ slupca1957:
     place_name: Rydlowa Góra
     name: null
     form: Rydlowa Góra
-    shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows: hill
+    shows_en: Hill or mound
+    shows_de: Hügel
     feature: false
     note: null
     doubt_en: null
@@ -20504,9 +20504,9 @@ slupca1957:
     place_name: Lipowa Górka
     name: null
     form: Lipowa Górka
-    shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows: hill
+    shows_en: Hill or mound
+    shows_de: Hügel
     feature: false
     note: null
     doubt_en: null
@@ -26104,9 +26104,9 @@ zagorow1841:
     place_name: Lipowa Górka
     name: null
     form: Lipowa Górka
-    shows: field
-    shows_en: Field or hill
-    shows_de: Flur oder Hügel
+    shows: hill
+    shows_en: Hill or mound
+    shows_de: Hügel
     feature: false
     note: null
     doubt_en: null

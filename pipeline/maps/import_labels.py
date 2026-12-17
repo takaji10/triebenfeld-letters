@@ -27,9 +27,9 @@ from common import (printed_designation, GAZETTEER_DIR, maps_repo, ROOT, Flow, d
 # The short fixed list (docs/EDITOR_NOTES_2026-12-05_PLAN.md, section 6; the
 # editor's yes, 2026-12-05); a file saved under the older, finer types is read
 # under the new ones (LEGACY_SHOWS).
-SHOWS = {"village", "colony", "apiary", "brickworks", "school", "distillery", "manor", "foresters-house", "hunters-lodge", "settlement", "town", "hamlet", "oleder-settlement", "folwark", "tavern", "mill", "forest", "water", "field",
+SHOWS = {"village", "colony", "apiary", "brickworks", "school", "distillery", "manor", "foresters-house", "hunters-lodge", "settlement", "town", "hamlet", "oleder-settlement", "folwark", "tavern", "mill", "forest", "water", "field", "hill",
          "cemetery", "other", "unknown"}
-LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "hill": "field", "city": "town",
+LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "city": "town",
                 "road": "other", "church": "other", "unsure": "unknown"}
 # `role` is absent (a place label, the original kind) or "letter" / "boundary":
 # the stamped letter of the adjoining-lands list (a point at the stamp) and a

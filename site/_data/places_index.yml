@@ -167,8 +167,8 @@ tier1:
 - slug: czarna-gora
   name: Czarna Góra
   name_de: Czarna Góra
-  kind_en: Field or hill
-  kind_de: Flur oder Hügel
+  kind_en: Hill
+  kind_de: Hügel
   german: ''
   historical: true
 - slug: czarna-struga
@@ -485,8 +485,8 @@ tier1:
 - slug: lipowa-gorka
   name: Lipowa Górka
   name_de: Lipowa Górka
-  kind_en: Field or hill
-  kind_de: Flur oder Hügel
+  kind_en: Hill
+  kind_de: Hügel
   german: ''
   historical: true
 - slug: lisewska-kolonia
@@ -1070,8 +1070,8 @@ tier1:
 - slug: trzcianne
   name: Trzcianne
   name_de: Trzcianne
-  kind_en: Field or hill
-  kind_de: Flur oder Hügel
+  kind_en: Field
+  kind_de: Flur
   german: ''
   historical: true
 - slug: tumidaj

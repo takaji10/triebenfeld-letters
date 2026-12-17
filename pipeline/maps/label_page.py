@@ -274,13 +274,13 @@ var M = DATA.map, KEY = M.key;
 // original's pixels. CX, CY convert between the two at the page's edges.
 var CROP = M.crop || null, CX = CROP ? CROP[0] : 0, CY = CROP ? CROP[1] : 0;
 var SHOWS = [["1","village","Village"],["c","colony","Colony"],["t","town","Town"],["k","hamlet","Hamlet"],["2","oleder-settlement","Olęder settlement"],["3","folwark","Folwark"],["m","manor","Manor house"],["j","foresters-house","Forester's house"],["h","hunters-lodge","Hunter's lodge"],["s","settlement","Settlement (osada)"],
-  ["4","tavern","Tavern"],["5","mill","Mill"],["a","apiary","Apiary"],["z","brickworks","Brickworks"],["l","school","School"],["d","distillery","Distillery"],["7","forest","Forest"],["9","water","Water"],["8","field","Field or hill"],
+  ["4","tavern","Tavern"],["5","mill","Mill"],["a","apiary","Apiary"],["z","brickworks","Brickworks"],["l","school","School"],["d","distillery","Distillery"],["7","forest","Forest"],["9","water","Water"],["8","field","Field"],["o","hill","Hill or mound"],
   ["6","cemetery","Cemetery"],["=","other","Other"],["u","unknown","Unknown"]];
 SHOWS.sort(function(a,b){ return a[2].localeCompare(b[2],"en"); });   // the buttons run A to Z (the editor, 2026-12-16)
 // The short fixed list of what a label shows (docs/EDITOR_NOTES_2026-12-05_PLAN.md,
 // section 6; the editor's yes, 2026-12-05). Labels saved under the older,
 // finer types are read under the new ones.
-var LEGACY_SHOWS = {"water-mill":"mill", "windmill":"mill", "hill":"field", "city":"town",
+var LEGACY_SHOWS = {"water-mill":"mill", "windmill":"mill", "city":"town",
   "road":"other", "church":"other", "unsure":"unknown"};
 // The gazetteer's kind of a place, filled in as the label's type when the
 // place is known (the editor's word, 2026-10-31: choosing the name fills in
@@ -289,7 +289,7 @@ var KIND2SHOWS = {village:"village", colony:"colony", apiary:"apiary", manor:"ma
   hamlet:"hamlet", settlement:"settlement", "isolated-dwellings":"hamlet", "oleder-settlement":"oleder-settlement",
   folwark:"folwark", tavern:"tavern", "water-mill":"mill", windmill:"mill", windmills:"mill",
   forest:"forest", "forest-precinct":"forest", river:"water", stream:"water",
-  mill:"mill", field:"field", hill:"field", mound:"field", mounds:"field", cemetery:"cemetery", unknown:"unknown"};
+  mill:"mill", field:"field", hill:"hill", mound:"hill", mounds:"hill", cemetery:"cemetery", unknown:"unknown"};
 var PLKEYS = null; // retired 2026-11-06 (the editor's clarification: the want was accent-insensitive matching, not letter insertion)
 var LSKEY = "maplabels:" + KEY;
 

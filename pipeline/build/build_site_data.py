@@ -1296,7 +1296,7 @@ def main():
                 'tavern': 'Tavern', 'water-mill': 'Water mill',
                 'mill': 'Mill', 'locale': 'Locale', 'river': 'River',
                 'stream': 'Stream', 'mound': 'Mound', 'mounds': 'Mounds',
-                'field': 'Field or hill', 'windmills': 'Windmills',
+                'field': 'Field', 'hill': 'Hill', 'windmills': 'Windmills',
                 'cemetery': 'Cemetery', 'unknown': 'Place'}
     _KIND_DE = {'village': 'Dorf', 'estate': 'Gut', 'town': 'Stadt',
                 'city': 'Stadt', 'country': 'Land', 'region': 'Region',
@@ -1308,7 +1308,7 @@ def main():
                 'tavern': 'Kretscham', 'water-mill': 'Wassermühle',
                 'mill': 'Mühle', 'locale': 'Örtlichkeit', 'river': 'Fluss',
                 'stream': 'Bach', 'mound': 'Hügel', 'mounds': 'Hügel',
-                'field': 'Flur oder Hügel', 'windmills': 'Windmühlen',
+                'field': 'Flur', 'hill': 'Hügel', 'windmills': 'Windmühlen',
                 'cemetery': 'Friedhof', 'unknown': 'Ort'}
 
     def _kind_pair(_slug):

@@ -23,9 +23,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 KIND2SHOWS = {'cemetery': 'cemetery', 'mill': 'mill', 'village': 'village', 'town': 'town', 'city': 'town', 'hamlet': 'hamlet', 'settlement': 'hamlet',
               'isolated-dwellings': 'hamlet', 'oleder-settlement': 'oleder-settlement', 'folwark': 'folwark',
               'tavern': 'tavern', 'water-mill': 'mill', 'windmill': 'mill', 'windmills': 'mill', 'forest': 'forest',
-              'forest-precinct': 'forest', 'river': 'water', 'stream': 'water', 'field': 'field', 'hill': 'field',
-              'mound': 'field', 'mounds': 'field', 'unknown': 'unknown'}
-LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'hill': 'field', 'city': 'town',
+              'forest-precinct': 'forest', 'river': 'water', 'stream': 'water', 'field': 'field', 'hill': 'hill',
+              'mound': 'hill', 'mounds': 'hill', 'unknown': 'unknown'}
+LEGACY_SHOWS = {'water-mill': 'mill', 'windmill': 'mill', 'city': 'town',
                 'road': 'other', 'church': 'other', 'unsure': 'unknown'}
 
 
@@ -118,7 +118,7 @@ def main():
     # Part 2: the gazetteer kinds to look at.
     kind_opts = [('village', 'Village'), ('hamlet', 'Hamlet'), ('oleder-settlement', 'Olęder settlement'),
                  ('folwark', 'Folwark'), ('mill', 'Mill'), ('forest', 'Forest'), ('water', 'Water'),
-                 ('field', 'Field or hill'), ('other', 'Other')]
+                 ('field', 'Field'), ('hill', 'Hill or mound'), ('other', 'Other')]
     odd_html = []
     for slug, head, kind, why in sorted(odd, key=lambda r: r[1]):
         g = gaz[slug]
@@ -127,8 +127,8 @@ def main():
             opts = [('oleder-settlement', 'Olęder settlement'), ('village', 'Village (as now)'),
                     ('several', 'Olęder settlement, later a village (a list of kinds)')] + kind_opts[1:2] + kind_opts[3:]
         if why == 'plural beside the singular kind':
-            opts = [('field' if kind == 'mounds' else 'mill',
-                     'Mound (one kind, “field or hill” on the map)' if kind == 'mounds' else 'Windmill (one kind, “mill” on the map)'),
+            opts = [('hill' if kind == 'mounds' else 'mill',
+                     'Mound (one kind, “hill or mound” on the map)' if kind == 'mounds' else 'Windmill (one kind, “mill” on the map)'),
                     ('leave', 'Leave the plural as it is')]
         odd_html.append(row_html(
             f'kind:{slug}', f'<a href="https://takaji10.github.io/triebenfeld-letters/places/{e(slug)}/" target="_blank">'

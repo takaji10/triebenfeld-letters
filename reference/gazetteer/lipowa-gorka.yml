@@ -9,8 +9,8 @@ slug: lipowa-gorka
 heading: Lipowa Górka
 register: null
 status: historical
-kind: field
-kind_text: Field or hill
+kind: hill
+kind_text: Hill
 location:
   text: northwest of Wymysłów
   relation: northwest-of
