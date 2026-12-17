@@ -6785,3 +6785,5 @@ other folder of theirs.
 ## The Places page shows a place as it is today (the editor, 2026-12-17)
 
 - The list and the map pins show the type the gazetteer gives (the editor's OpenStreetMap check); the earlier designations (colony, Olęder settlement, folwark and so on) go into the description on the place's own page, not into the list. Closes t995. The 40 places with differing map types stay on the spot sheet (to-do t996). Feature icons are shown to the editor on a sheet before they are kept (t994).
+
+- The Places page's feature icons (site/_includes/feature-icon.html, data `features` per place in place_maps.yml from map_pages.py): the editor's notes on the first designs (2026-12-17): manor house with columns, folwark as barn and field, beer stein for the tavern, bricks all one width, bottle and shot glass for the distillery, star of David for a Jewish cemetery (told by the lettering Jsr./Евр.). A feature kind with no icon shows nothing: add its design in that include.

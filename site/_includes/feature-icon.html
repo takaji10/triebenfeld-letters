@@ -1,0 +1,15 @@
+{%- comment -%}
+  A small line icon for a kind of feature that the maps mark beside a place (the Places page).
+  Parameters: kind. The editor's designs of 2026-12-17 (review sheet icons-1): manor house with
+  columns, folwark as barn and furrows, cross for the cemetery, star of David for the Jewish
+  cemetery, beer stein, stacked bricks, bottle and shot glass. A kind without a design shows nothing.
+{%- endcomment -%}
+{%- case include.kind -%}
+{%- when 'manor' -%}M12 3L3 8h18zM4 8h16M6 11v6M10 11v6M14 11v6M18 11v6M4 17h16M3 20h18
+{%- when 'folwark' -%}M4 12V8l4-3 4 3v4M4 12h8M6.5 12V9.5h3V12M3 16c4-1.5 14-1.5 18 0M3 20c4-1.5 14-1.5 18 0M16 12V7M19 12V8
+{%- when 'cemetery' -%}M12 4v16M7 9h10
+{%- when 'jewish-cemetery' -%}M12 3l7 12H5zM12 21L5 9h14z
+{%- when 'tavern' -%}M5 8h10v11a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1zM15 10h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2M5 8a2 2 0 0 1 2-2 2.2 2.2 0 0 1 3-1 2.2 2.2 0 0 1 3 1 2 2 0 0 1 2 2M8.5 11v6M11.5 11v6
+{%- when 'brickworks' -%}M3 15h18v5H3zM9 15v5M15 15v5M6 10h12v5H6zM12 10v5M9 5h6v5H9z
+{%- when 'distillery' -%}M5 3h3v4l2 3v10H3V10l2-3zM3 15h7M14 11h7l-1 9h-5zM14.5 14h6
+{%- endcase -%}

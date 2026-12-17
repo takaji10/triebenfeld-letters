@@ -175,6 +175,7 @@ adamierz:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-012
+  features: []
 anielewo:
   appearances:
   - map: reymann1834
@@ -331,6 +332,7 @@ anielewo:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-027
+  features: []
 augustinow:
   appearances:
   - map: reymann1834
@@ -504,6 +506,7 @@ augustinow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-039
+  features: []
 bezslug:
   appearances:
   - map: gilly1802
@@ -541,6 +544,7 @@ bezslug:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-003
+  features: []
 bialobrzeg:
   appearances:
   - map: reymann1834
@@ -714,6 +718,7 @@ bialobrzeg:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-111
+  features: []
 bialobrzeg-mlyn:
   appearances:
   - map: vonpfau1770
@@ -853,6 +858,7 @@ bialobrzeg-mlyn:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-018
+  features: []
 bieganszczyzna:
   appearances:
   - map: richter1843
@@ -873,6 +879,7 @@ bieganszczyzna:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-005
+  features: []
 biskupice-karczma:
   appearances:
   - map: perthees1798
@@ -944,6 +951,7 @@ biskupice-karczma:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     label: chrzanowski1858-005
+  features: []
 buda-wrabczynek:
   appearances:
   - map: reymann1834
@@ -964,6 +972,7 @@ buda-wrabczynek:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-106
+  features: []
 budy:
   appearances:
   - map: lukom1766
@@ -1086,6 +1095,7 @@ budy:
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
+  features: []
 bukowe:
   appearances:
   - map: gilly1802
@@ -1304,6 +1314,10 @@ bukowe:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-037
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 chrusciki:
   appearances:
   - map: reymann1834
@@ -1443,6 +1457,7 @@ chrusciki:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-187
+  features: []
 cygany:
   appearances:
   - map: krolikow1800
@@ -1463,6 +1478,7 @@ cygany:
   - map: krolikow1800
     cited_as: Królików 1800
     label: krolikow1800-003
+  features: []
 czarna-struga:
   appearances:
   - map: gilly1802
@@ -1586,6 +1602,7 @@ czarna-struga:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-121
+  features: []
 czarnybrod:
   appearances:
   - map: perthees1798
@@ -1776,6 +1793,7 @@ czarnybrod:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-071
+  features: []
 czerwonka:
   appearances:
   - map: kozlowski1861
@@ -1830,6 +1848,7 @@ czerwonka:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-128
+  features: []
 dluga-gorka:
   appearances:
   - map: gilly1802
@@ -1969,6 +1988,7 @@ dluga-gorka:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-101
+  features: []
 drzewce:
   appearances:
   - map: vonpfau1770
@@ -2207,6 +2227,10 @@ drzewce:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-047
+  features:
+  - kind: manor
+    en: Manor house
+    de: Herrenhaus
 drzezgi:
   appearances:
   - map: trabczyn1790
@@ -2244,6 +2268,7 @@ drzezgi:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-005
+  features: []
 dziadolina:
   appearances:
   - map: gilly1802
@@ -2332,6 +2357,7 @@ dziadolina:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-004
+  features: []
 garbin:
   appearances:
   - map: kozlowski1861
@@ -2352,6 +2378,7 @@ garbin:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-007
+  features: []
 glinianki:
   appearances:
   - map: pelzucki1896
@@ -2440,6 +2467,7 @@ glinianki:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-006
+  features: []
 grabina:
   appearances:
   - map: richter1843
@@ -2610,6 +2638,10 @@ grabina:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-057
+  features:
+  - kind: tavern
+    en: Tavern
+    de: Kretscham
 gradzen-las:
   appearances:
   - map: messtischblatt1940
@@ -2664,6 +2696,7 @@ gradzen-las:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-021
+  features: []
 gradzyn:
   appearances:
   - map: lukom1766
@@ -2854,6 +2887,7 @@ gradzyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-023
+  features: []
 huta-lukomska:
   appearances:
   - map: lukom1766
@@ -3046,6 +3080,7 @@ huta-lukomska:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-025
+  features: []
 huta-trabczynska:
   appearances:
   - map: reymann1834
@@ -3236,6 +3271,7 @@ huta-trabczynska:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-067
+  features: []
 imielanka:
   appearances:
   - map: reymann1834
@@ -3375,6 +3411,7 @@ imielanka:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-043
+  features: []
 imielno:
   appearances:
   - map: lukom1766
@@ -3593,6 +3630,10 @@ imielno:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-041
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 jasniczy:
   appearances:
   - map: richter1843
@@ -3613,6 +3654,7 @@ jasniczy:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-161
+  features: []
 jeziorko:
   appearances:
   - map: richter1843
@@ -3701,6 +3743,7 @@ jeziorko:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-097
+  features: []
 kirchol:
   appearances:
   - map: messtischblatt1940
@@ -3755,6 +3798,7 @@ kirchol:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-045
+  features: []
 kolonia-wrabczyn:
   appearances:
   - map: richter1843
@@ -3857,6 +3901,7 @@ kolonia-wrabczyn:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-008
+  features: []
 kopczyk:
   appearances:
   - map: reymann1834
@@ -3945,6 +3990,7 @@ kopczyk:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-055
+  features: []
 kopojno:
   appearances:
   - map: vonpfau1770
@@ -4211,6 +4257,10 @@ kopojno:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-125
+  features:
+  - kind: manor
+    en: Manor house
+    de: Herrenhaus
 kopojno-parcele:
   appearances:
   - map: slupca1957
@@ -4231,6 +4281,7 @@ kopojno-parcele:
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
+  features: []
 kosciolkow:
   appearances:
   - map: gilly1802
@@ -4438,6 +4489,7 @@ kosciolkow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-099
+  features: []
 koszelewska-laka:
   appearances:
   - map: gilly1802
@@ -4560,6 +4612,7 @@ koszelewska-laka:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-029
+  features: []
 krolestwo:
   appearances:
   - map: slupca1957
@@ -4580,6 +4633,7 @@ krolestwo:
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
+  features: []
 laski:
   appearances:
   - map: kozlowski1861
@@ -4600,6 +4654,7 @@ laski:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-009
+  features: []
 lazinskie-oledry:
   appearances:
   - map: reymann1834
@@ -4818,6 +4873,10 @@ lazinskie-oledry:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-065
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 lazy-trabczyn:
   appearances:
   - map: vonpfau1770
@@ -5059,6 +5118,7 @@ lazy-trabczyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-061
+  features: []
 lipowa-gorka:
   appearances:
   - map: zagorow1841
@@ -5113,6 +5173,7 @@ lipowa-gorka:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-115
+  features: []
 lomow:
   appearances:
   - map: lukom1766
@@ -5354,6 +5415,7 @@ lomow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-019
+  features: []
 ludwigslust:
   appearances:
   - map: reymann1834
@@ -5510,6 +5572,7 @@ ludwigslust:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-181
+  features: []
 lukom:
   appearances:
   - map: lukom1766
@@ -5779,6 +5842,10 @@ lukom:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-035
+  features:
+  - kind: manor
+    en: Manor house
+    de: Herrenhaus
 lukomskie-oledry:
   appearances:
   - map: perthees1798
@@ -5833,6 +5900,7 @@ lukomskie-oledry:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     label: chrzanowski1858-051
+  features: []
 lusnie-oledry:
   appearances:
   - map: vonpfau1770
@@ -5853,6 +5921,7 @@ lusnie-oledry:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-027
+  features: []
 lutow:
   appearances:
   - map: richter1843
@@ -5873,6 +5942,7 @@ lutow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-034
+  features: []
 malgorzatow:
   appearances:
   - map: reymann1834
@@ -6029,6 +6099,7 @@ malgorzatow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-033
+  features: []
 maly:
   appearances:
   - map: reymann1834
@@ -6049,6 +6120,7 @@ maly:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-015
+  features: []
 maradz:
   appearances:
   - map: kozlowski1861
@@ -6120,6 +6192,7 @@ maradz:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-094
+  features: []
 mariantow:
   appearances:
   - map: gilly1802
@@ -6327,6 +6400,7 @@ mariantow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-077
+  features: []
 michalinow-oledry:
   appearances:
   - map: colberg1827
@@ -6559,6 +6633,10 @@ michalinow-oledry:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-063
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 michalinow-olesnicki:
   appearances:
   - map: reymann1834
@@ -6760,6 +6838,10 @@ michalinow-olesnicki:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-049
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 myszakow:
   appearances:
   - map: lukom1766
@@ -7029,6 +7111,10 @@ myszakow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-009
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 myszakowek:
   appearances:
   - map: perthees1798
@@ -7151,6 +7237,7 @@ myszakowek:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-003
+  features: []
 noga:
   appearances:
   - map: kozlowski1861
@@ -7188,6 +7275,7 @@ noga:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-012
+  features: []
 nowawies-trabczyn:
   appearances:
   - map: vonpfau1770
@@ -7446,6 +7534,7 @@ nowawies-trabczyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-089
+  features: []
 olchowo:
   appearances:
   - map: reymann1834
@@ -7602,6 +7691,7 @@ olchowo:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-119
+  features: []
 olesnica:
   appearances:
   - map: vonpfau1770
@@ -7826,6 +7916,7 @@ olesnica:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-095
+  features: []
 olesnica-folwark:
   appearances:
   - map: trojwiorstowkiloc
@@ -7880,6 +7971,7 @@ olesnica-folwark:
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
+  features: []
 orlina-duza:
   appearances:
   - map: trojwiorstowkiloc
@@ -7962,6 +8054,10 @@ orlina-duza:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-110
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 osiny:
   appearances:
   - map: vonpfau1770
@@ -8220,6 +8316,7 @@ osiny:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-055
+  features: []
 podbiel:
   appearances:
   - map: vonpfau1770
@@ -8475,6 +8572,7 @@ podbiel:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-085
+  features: []
 porabki:
   appearances:
   - map: trabczyn1790
@@ -8631,6 +8729,7 @@ porabki:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-075
+  features: []
 przybyslaw:
   appearances:
   - map: richter1843
@@ -8804,6 +8903,7 @@ przybyslaw:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-059
+  features: []
 przycierz:
   appearances:
   - map: kozlowski1861
@@ -8824,6 +8924,7 @@ przycierz:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-019
+  features: []
 pyzdry:
   appearances:
   - map: blaeu1665
@@ -8980,6 +9081,7 @@ pyzdry:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-193
+  features: []
 rogal:
   appearances:
   - map: slupca1957
@@ -9017,6 +9119,7 @@ rogal:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-107
+  features: []
 rosciszewo:
   appearances:
   - map: lukom1766
@@ -9173,6 +9276,7 @@ rosciszewo:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     label: chrzanowski1858-017
+  features: []
 rydlowa-gora:
   appearances:
   - map: messtischblatt1940
@@ -9227,6 +9331,7 @@ rydlowa-gora:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-117
+  features: []
 ryjew:
   appearances:
   - map: reymann1834
@@ -9264,6 +9369,7 @@ ryjew:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     label: chrzanowski1858-019
+  features: []
 sadornicz:
   appearances:
   - map: vonpfau1770
@@ -9284,6 +9390,7 @@ sadornicz:
   - map: vonpfau1770
     cited_as: von Pfau 1770
     label: vonpfau1770-021
+  features: []
 sklanna-huta:
   appearances:
   - map: gilly1802
@@ -9304,6 +9411,7 @@ sklanna-huta:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-053
+  features: []
 skokamskie-oledry:
   appearances:
   - map: reymann1834
@@ -9341,6 +9449,7 @@ skokamskie-oledry:
   - map: richter1843
     cited_as: Richter 1843
     label: null
+  features: []
 skokum:
   appearances:
   - map: vonpfau1770
@@ -9565,6 +9674,7 @@ skokum:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-123
+  features: []
 smoleniec:
   appearances:
   - map: vonpfau1770
@@ -9755,6 +9865,7 @@ smoleniec:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-031
+  features: []
 stanislawow:
   appearances:
   - map: kozlowski1861
@@ -9891,6 +10002,7 @@ stanislawow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-073
+  features: []
 stanislawow-foresters-house:
   appearances:
   - map: trojwiorstowkiloc
@@ -9928,6 +10040,7 @@ stanislawow-foresters-house:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-134
+  features: []
 stawisko:
   appearances:
   - map: lukom1766
@@ -10102,6 +10215,7 @@ stawisko:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-017
+  features: []
 studzianka:
   appearances:
   - map: lukom1766
@@ -10340,6 +10454,10 @@ studzianka:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-069
+  features:
+  - kind: tavern
+    en: Tavern
+    de: Kretscham
 swiatniki:
   appearances:
   - map: vonpfau1770
@@ -10564,6 +10682,7 @@ swiatniki:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-157
+  features: []
 szetlew:
   appearances:
   - map: vonpfau1770
@@ -10788,6 +10907,7 @@ szetlew:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-083
+  features: []
 szetlewek:
   appearances:
   - map: vonpfau1770
@@ -11074,6 +11194,10 @@ szetlewek:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-081
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 tarczewo:
   appearances:
   - map: reymann1834
@@ -11094,6 +11218,7 @@ tarczewo:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-025
+  features: []
 tarszew-mlyn:
   appearances:
   - map: trabczyn1790
@@ -11182,6 +11307,7 @@ tarszew-mlyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-050
+  features: []
 tarszewo:
   appearances:
   - map: reymann1834
@@ -11380,6 +11506,10 @@ tarszewo:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-190
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 tarszewo-mlyn:
   appearances:
   - map: chrzanowski1858
@@ -11400,6 +11530,7 @@ tarszewo-mlyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     label: chrzanowski1858-079
+  features: []
 trabczyn:
   appearances:
   - map: blaeu1665
@@ -11745,6 +11876,16 @@ trabczyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-087
+  features:
+  - kind: manor
+    en: Manor house
+    de: Herrenhaus
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
+  - kind: brickworks
+    en: Brickworks
+    de: Ziegelei
 trabczyn-b:
   appearances:
   - map: slupca1957
@@ -11765,6 +11906,7 @@ trabczyn-b:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-082
+  features: []
 trabczyn-d:
   appearances:
   - map: slupca1957
@@ -11785,6 +11927,7 @@ trabczyn-d:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-142
+  features: []
 trabczyn-dworski:
   appearances:
   - map: richter1843
@@ -11805,6 +11948,7 @@ trabczyn-dworski:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-052
+  features: []
 trabczyn-f:
   appearances:
   - map: pelzucki1901
@@ -11825,6 +11969,7 @@ trabczyn-f:
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     label: pelzucki1901-008
+  features: []
 trabczyn-g:
   appearances:
   - map: pelzucki1901
@@ -11845,6 +11990,7 @@ trabczyn-g:
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     label: pelzucki1901-006
+  features: []
 trabczynskie-nowe-oledry:
   appearances:
   - map: gilly1802
@@ -11882,6 +12028,7 @@ trabczynskie-nowe-oledry:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-010
+  features: []
 trabczynskie-stare-oledry:
   appearances:
   - map: vonpfau1770
@@ -11953,6 +12100,7 @@ trabczynskie-stare-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-068
+  features: []
 trzcianne:
   appearances:
   - map: kozlowski1861
@@ -11973,6 +12121,7 @@ trzcianne:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-021
+  features: []
 wielki-bor-obreb:
   appearances:
   - map: kozlowski1861
@@ -12069,6 +12218,7 @@ wielki-bor-obreb:
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-117
+  features: []
 wincentowo:
   appearances:
   - map: wig1933
@@ -12154,6 +12304,7 @@ wincentowo:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-053
+  features: []
 wlodzimirow:
   appearances:
   - map: richter1843
@@ -12310,6 +12461,7 @@ wlodzimirow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-051
+  features: []
 wlodzimirow-obreb:
   appearances:
   - map: kozlowski1861
@@ -12372,6 +12524,7 @@ wlodzimirow-obreb:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-025
+  features: []
 wrabczyn:
   appearances:
   - map: vonpfau1770
@@ -12624,6 +12777,10 @@ wrabczyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-103
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 wrabczyn-gorski:
   appearances:
   - map: slupca1957
@@ -12644,6 +12801,7 @@ wrabczyn-gorski:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-018
+  features: []
 wrabczynek:
   appearances:
   - map: vonpfau1770
@@ -12921,6 +13079,13 @@ wrabczynek:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-109
+  features:
+  - kind: manor
+    en: Manor house
+    de: Herrenhaus
+  - kind: distillery
+    en: Distillery
+    de: Brennerei
 wrabczynek-dwor:
   appearances:
   - map: messtischblatt1940
@@ -12992,6 +13157,7 @@ wrabczynek-dwor:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-105
+  features: []
 wrabczynkowskie-holendry:
   appearances:
   - map: vonpfau1770
@@ -13199,6 +13365,7 @@ wrabczynkowskie-holendry:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-015
+  features: []
 wygoda:
   appearances:
   - map: richter1843
@@ -13219,6 +13386,7 @@ wygoda:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-060
+  features: []
 wymyslow:
   appearances:
   - map: perthees1798
@@ -13426,6 +13594,7 @@ wymyslow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-113
+  features: []
 zagorowo:
   appearances:
   - map: blaeu1665
@@ -13802,6 +13971,16 @@ zagorowo:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-093
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
+  - kind: jewish-cemetery
+    en: Jewish cemetery
+    de: Jüdischer Friedhof
+  - kind: brickworks
+    en: Brickworks
+    de: Ziegelei
 zagorowskie-oledry:
   appearances:
   - map: gilly1802
@@ -13822,6 +14001,7 @@ zagorowskie-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-079
+  features: []
 zalesie:
   appearances:
   - map: reymann1834
@@ -13944,6 +14124,7 @@ zalesie:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-091
+  features: []
 zdzary:
   appearances:
   - map: hohensalza1942
@@ -13964,6 +14145,7 @@ zdzary:
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-122
+  features: []
 zwierzyniec:
   appearances:
   - map: kozlowski1861
@@ -13984,3 +14166,4 @@ zwierzyniec:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-027
+  features: []

@@ -1149,14 +1149,15 @@ groups:
       name for each kind of feature the place has (so as not to make the list harder to read, each icon
       with a short text on hover), and map pins whose symbol follows the type shown in the list. The icons
       are Claude''s to design and show you before they are kept. This changes only the Places page, in
-      both languages.'
+      both languages. Built 2026-12-17 on your notes: the icons are on the page (kept unpublished); the
+      redesigned set is on the sheet at http://localhost:8780/icons-1/ for your last look.'
     points: []
     options: []
     links: []
     nc: ''
     note: ''
     editor_note: ''
-    h: 6d27f27d
+    h: ec7b5874
 - name: Maps (2026-12-17)
   items:
   - id: t996-settle-main-type-of-40-places

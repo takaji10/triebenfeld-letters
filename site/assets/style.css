@@ -1453,3 +1453,6 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 .editable-text { outline: 1px dashed #d9c27a; outline-offset: 3px; }
 .editable-text:focus { outline: 2px solid #c79a1e; }
 .text-changed { background: #fff3c4; }
+/* the small feature icons after a place name (the editor, 2026-12-17) */
+.place-index .feat { color: var(--ink-faint); margin-left: .15rem; cursor: default; }
+.place-index .feat svg { vertical-align: -2px; }
