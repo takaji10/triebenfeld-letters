@@ -1,0 +1,43 @@
+# Notes of the office that issued the document, at the foot of the page: the fee account and
+# the registry number (and the clerk's name under them), in a smaller hand than the address or
+# docket above. Set apart under "Written by the issuing office" (the editor, 2026-12-17: "You can
+# use issuing office"). The address and the docket stay in the text. Found on the images
+# (2026-12-17). Format: units/app5314550221/margin_notes.yml.
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+# Not in the transcription, seen on the images and left for a reader pass: the number "2680" at the
+# foot of 0007_a2, "5573" on 0110_a1, "5889" on 0141_b, and the fee lines above "No 1757." on
+# 0034_a2 and above "Schleyer" on 0129_b.
+blocks:
+  - letter: '2'
+    page: '0007_a2'
+    first: 'H. Schein 2 rt. 2 gg.'
+    lines: 5
+  - letter: '12'
+    page: '0034_a2'
+    first: 'No 1757.'
+    lines: 1
+  - letter: '15'
+    page: '0062_a2'
+    first: 'No. 4409.'
+    lines: 1
+  - letter: '23'
+    page: '0110_a1'
+    first: 'Tets. 2 rtlr 2 gg'
+    lines: 4
+  - letter: '26'
+    page: '0117_b'
+    first: 'Taxe und Siegel 1. rth: 2. gg'
+    lines: 5
+  - letter: '30'
+    page: '0127_b'
+    first: 'Tax 1. Rthl 2. gg'
+    lines: 6
+  - letter: '31'
+    page: '0129_b'
+    first: 'Schleyer'
+    lines: 2
+  - letter: '37'
+    page: '0141_b'
+    first: 'Taxa u S. 1 rt 2 gg.'
+    lines: 4

@@ -170,8 +170,13 @@ def load_sideways(path, lines, bounds):
 #             King's own-hand refusal under Goldbeck's promemoria (Nr. 3067); the
 #             editor, 2026-11-22: "In documents where there's more than one
 #             voice ... we need a way to make this clear"
+#   issuing   notes written by the office that issued the document, on the
+#             address panel or beside the text: the fee account, the registry
+#             number (Oe 1 Bu 14525 and 14526; the editor, 2026-12-17: "You can
+#             use issuing office")
 SET_APART = (('sideways', 'sideways.yml'), ('office', 'office_notes.yml'),
-             ('margin', 'margin_notes.yml'), ('hand', 'hand_notes.yml'))
+             ('margin', 'margin_notes.yml'), ('hand', 'hand_notes.yml'),
+             ('issuing', 'issuing_notes.yml'))
 
 
 def load_set_apart(unit_dir, lines, bounds):
@@ -462,6 +467,11 @@ def build_pages(body, letter_id, decisions, is_register=False, paras=None,
             out[-1]['hand_lines'] = [k for k, (ln, _) in enumerate(page)
                                      if sideways.get(ln) == 'hand']
             out[-1]['hand_paragraphs'] = [k for k, f in enumerate(flags) if f == 'hand']
+        # Notes of the office that issued the document (issuing_notes.yml), the same way.
+        if any(sideways.get(ln) == 'issuing' for ln, _ in page):
+            out[-1]['issuing_lines'] = [k for k, (ln, _) in enumerate(page)
+                                        if sideways.get(ln) == 'issuing']
+            out[-1]['issuing_paragraphs'] = [k for k, f in enumerate(flags) if f == 'issuing']
     # A second, reader-facing line number that restarts at 1 in every document.
     #
     # `line_start` and `line_end` count from the top of the unit's corpus.txt,

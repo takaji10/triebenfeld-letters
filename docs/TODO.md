@@ -6,24 +6,9 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-58 open: 26 decision, 8 task, 16 claude, 8 waiting.
+57 open: 25 decision, 8 task, 16 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
-
-- [ ] **Rule how to label the fee notes and registry numbers on the address panels of the Prussian documents** (`t999-fee-and-registry-notes-label`, decision). Sixteen pages of two volumes of Prince Hohenlohe's papers (the grants of 1796 and 1797,
-      and the contracts by which he sold or let the estates) end with an address panel:
-      the address ("An den Herrn Fürsten zu Hohenlohe-Ingelfingen"), a short fee account
-      in a smaller hand than the address ("Taxe und Siegel 1 Rthl 2 Groschen, Stempel 6,
-      Mund 2, Insin 3"), a registry number ("No. 6219.") and sometimes the clerk's name
-      ("Schleyer"). They are now ordinary lines at the end of the document's text. They
-      are not the receiving office's marks, so the label "Written by the receiving
-      office:" that Nr. 3570 and others carry would be wrong for them; they are the
-      issuing office's, as far as the five pages looked at show. The pages are 0007_a2,
-      0022_a2, 0034_a2, 0062_a2, 0110_a1, 0117_b, 0127_b, 0129_b and 0141_b of Oe 1 Bü
-      14525 and 0064_a2, 0101_a1, 0109_b, 0123_b, 0138_b, 0153_a1 and 0159_a2 of Oe 1 Bü
-      14526 (checked on five of them, 2026-12-17). Claude has not changed them.
-      Options: Set them apart under a new label "Written by the issuing office:" (the address stays in the text) / Set them apart under the existing label "Written by the receiving office:" / Leave them in the text as they are / Something else
-      Concerns: [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
 
 - [ ] **Mark the other hands and the catchwords in the remaining manuscript holdings** (`t997-mark-other-hands-and-catchwords`, claude). Many manuscript pages carry writing in more than one hand (a decree or reply beside the
       letter, a note in the margin, the receiving office's marks), and some English
@@ -37,15 +22,18 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       holdings: catchwords dropped in Nr. 4680, 3067, 3132 and the French letters of
       III. HA MdA Nr. 12765; English voice labels added to 4680, 3132, 3570, 3705, 3709
       and APP 53/71/0/-/57; margin notes set apart in the Prince's file (Oe 1 Bü 9454,
-      documents 179a and 285); the office's marks completed in Nr. 3570 and 3709. Three
-      audit rows are still open, and the lines the audit cannot find (a note with no
-      tell-tale words) need a look at the pages themselves: the Konin court books, the
-      Kalisz books and the older holdings have no readers' note files, so their
-      marginalia are found only if a pattern hits. Open items by page are in
-      docs/WORKING_NOTES.md, "The sweep of the other holdings for hands and catchwords".
-      Claude continues with the page images, two independent readers for anything read
-      from an image. No answer is needed from you; what cannot be settled from the image
-      comes back as a spot sheet.
+      documents 179a and 285); the office's marks completed in Nr. 3570 and 3709. The
+      court books were gone through on the text (their earlier readers had already set
+      the marginal notes aside), and the audit now raises no row. A new set-apart kind,
+      "Written by the issuing office", holds the fee accounts and registry numbers of
+      the Prussian documents (t999, done). What remains is what the audit cannot find, a
+      note with no tell-tale words: the Kalisz books and the older holdings have no
+      readers' note files, so their marginalia are found only if a pattern hits, and a
+      page-image pass would be needed. Open items by page are in docs/WORKING_NOTES.md,
+      "The sweep of the other holdings for hands and catchwords". Readings Claude made
+      from images in this sweep are single-reader (the number "416." of Nr. 3132, the
+      second stamp note of Nr. 1413); they stand as read until a second reader or you
+      confirm them. No answer is needed from you.
       Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
 
 - [ ] **Rule on how a second writer's text looks and what it is called** (`t998-other-hands-look-and-names`, decision). A mock-up (shown to you 2026-12-17, page 0006_a2 of Nr. 1413) sets the main text plain

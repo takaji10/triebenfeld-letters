@@ -1,193 +1,194 @@
 ﻿letter,line,decision,confidence,cue,ratio,prev_len,page_measure,prev_line,context
-1,13,break,high,short_line,0.47,26,56,Berlin d. 10t Novbr. 1796.,An
-1,14,break,high,short_line+column,0.04,2,56,An,die Regierungs Deputation zu Thorn
-1,15,break,high,short_line+column,0.61,34,56,die Regierungs Deputation zu Thorn,Von G. G. Fridrich Wilhelm p
-1,16,run,review,short_line,0.5,28,56,Von G. G. Fridrich Wilhelm p,"Unsern p. Aus der Original Anlage ./. ersehet Ihr des mehrern, was"
-1,22,break,high,short_line,0.52,29,56,und zu verfügen gebethen hat.,"Da die Mutter der Curandin der Anzeige nach verstorben, ihr Vater"
-1,41,break,high,short_line,0.18,10,56,Ad mandat.,An
-1,42,break,high,short_line+column,0.04,2,56,An,den Caspar Gr. v Skarbeck auf
-1,43,break,high,short_line+column,0.52,29,56,den Caspar Gr. v Skarbeck auf,Jsbice
-1,44,break,high,short_line+column,0.11,6,56,Jsbice,in Cujavien
-1,45,run,review,short_line,0.2,11,56,in Cujavien,Daß[?] auf die Anzeige des wg. des mütterlich Vermögens der
-1,53,break,high,short_line,0.54,30,56,sonst etwas verfügt werd kann.,Ad mandat.
-1,54,break,high,short_line,0.18,10,56,Ad mandat.,An
-1,55,break,high,short_line+column,0.04,2,56,An,des p. Herrn Grafen v Hoym Excellenz
-1,56,run,review,short_line,0.65,36,56,des p. Herrn Grafen v Hoym Excellenz,Ew. Excellenz geruhen aus der Ihnen abschriftlichen Anlage die
-1,64,break,high,short_line,0.29,16,56,rerm zu ersehen.,Es wird nun abzuwarten seyn: in wie fern der Gr. v Skarbeck die
-1,73,break,high,short_line,0.43,24,56,angebracht werden müßte.,"Die eigene Anzeige des Grafen Skarbeck, daß seine Frau schon"
-1,77,break,high,short_line,0.11,6,56,steht.,Goldbeck
-1,78,break,high,short_line+column,0.14,8,56,Goldbeck,6 gl. Stpl.[?]
-1,79,break,high,rubric+short_line,0.25,14,56,6 gl. Stpl.[?],d. 15t. sämtl. cum alleg. zur Post
-2,100,break,high,short_line+column,0.13,7,52,Hoym[?],An
-2,101,break,high,short_line+column,0.04,2,52,An,des Königlichen Etats und Justiz
-2,102,break,high,short_line+column,0.62,32,52,des Königlichen Etats und Justiz,Ministres auch Groß-Canzlers
-2,103,break,high,short_line+column,0.54,28,52,Ministres auch Groß-Canzlers,Herrn von Goldbeck
-2,104,break,high,short_line+column,0.35,18,52,Herrn von Goldbeck,Excellenz.
-2,105,break,high,short_line,0.19,10,52,Excellenz.,d 29. Nov 96[?]
-2,106,break,high,short_line+column,0.29,15,52,d 29. Nov 96[?],Antenoia[?]
-2,107,break,high,short_line+column,0.21,11,52,Antenoia[?],S. 2812.
-3,111,break,high,short_line,0.68,28,41,Berlin den 2ten Decbr: 1796.,An
-3,112,run,review,short_line,0.05,2,41,An,dHn EtMl[?] Grafen von Hoym Excell.
-3,125,break,high,short_line,0.17,7,41,sollen.,Auf solche Güter würde das von Pruszynski
-3,146,break,high,short_line,0.46,19,41,einziehen zu laßen.,Goldbeck
-3,147,break,high,short_line+column,0.2,8,41,Goldbeck,Mund. u z. P. den 3. ejd
-3,148,break,high,short_line+column,0.59,24,41,Mund. u z. P. den 3. ejd,Pr.
-3,149,break,high,short_line,0.07,3,41,Pr.,Vol. XII. Ins Acten
-4,159,break,high,rubric,0.81,41,50,ten von Pruszinskischen Güter. Diese sind,"A., die Königlichen Güter Smilowice und Zubehör, welche des"
-4,162,break,high,rubric+short_line,0.3,15,50,erhalten haben.,"B., die Stadt Kamion oder Kemen, der Marcktflecken Kulm,"
-4,166,run,review,short_line,0.69,35,50,"wie das Dorf Brzyce im Cujavischen,","welche der Fürst von Hohenlohe bekommen,"
-4,167,break,high,rubric,0.79,40,50,"welche der Fürst von Hohenlohe bekommen,","C., die Dörfer Bawlowe, Dzworow und Beerenbusch"
-4,176,break,high,short_line+column,0.14,7,50,Hoym[?],An
-4,177,run,review,short_line,0.04,2,50,An,des Königlichen Würcklichen Geheimen Etats¬
-4,180,break,high,short_line+column,0.67,34,50,"lers, Herrn von Goldbeck Exzellenz",zu Berlin.
-4,181,break,high,short_line,0.2,10,50,zu Berlin.,d 20. Dec 96[?]
-4,182,run,review,short_line,0.3,15,50,d 20. Dec 96[?],"Ad Acta, biß die versprochene weitere[?] Nachricht"
-4,184,break,high,short_line,0.55,28,50,eingeht. d. 24t Decbr. 1796.,S. 2971.
-5,188,break,high,short_line+column,0.61,22,36,Hochwohlgebohrner Herr,Gnädiger Herr!
-5,189,break,high,short_line,0.39,14,36,Gnädiger Herr!,Der hohe Ruf Ew: Excellz: men¬
-5,198,break,held,short_line,0.14,5,36,[...],"Comm: der Reg: Deputation zu Thorn, mit Bezug auf die wegen"
-5,208,break,high,short_line,0.47,17,36,documentirt habe.,"Detur der Suppl. zur Resolution: Es sey schon vor einiger Zeit, der"
-5,216,break,high,short_line+column,0.22,8,36,Goldbeck,[...] 17[?]. De[?] 96[?]
-5,217,break,high,short_line+column,0.67,24,36,[...] 17[?]. De[?] 96[?],3 gl. porto bezahlt.
-5,218,break,high,short_line,0.56,20,36,3 gl. porto bezahlt.,Sind auf die Verfügung nach Thorn wieder
-5,220,break,high,short_line,0.33,12,36,einzuziehen.,S. 3029.
-5,263,break,high,short_line,0.6,9,15,hen darf.,Ich bitte Gott um die Er¬
-5,270,run,review,short_line,0.47,7,15,Dreßden,am 19ten Decbr:
-5,272,break,high,short_line,0.33,5,15,1796.,Unterthänige
-6,277,break,high,short_line,0.7,26,37,"Berlin, d. 5. Januar 1797.",An die Regierungs-Deputation zu
-6,279,break,high,short_line,0.16,6,37,Thorn.,(wegen Bevormundung der Michalina
-6,281,break,high,short_line+column,0.41,15,37,von Prusinska.),Süd-Prß.
-6,282,break,high,short_line,0.22,8,37,Süd-Prß.,Friedrich Wilhelm König p
-6,283,run,review,short_line,0.68,25,37,Friedrich Wilhelm König p,Unsern p Mit Bezugnehmung auf die
-6,306,break,high,short_line,0.38,14,37,cumentirt hat.,"Sind p Berlin, d. 5ten Januar 1797."
-6,308,break,high,short_line,0.32,12,37,Ad Mandatum.,#        #        #
-6,309,break,high,short_line+column,0.51,19,37,#        #        #,Resolution
-6,310,run,review,short_line,0.27,10,37,Resolution,für die Michalina von Prusinska
-6,312,break,high,short_line,0.3,11,37,zu Dresden.,Der Michalina von Prusinska wird hier¬
-6,326,break,high,rubric+short_line,0.32,12,37,einzuziehen.,d. 12n beydes zur Post.
-6,335,break,high,short_line,0.38,12,32,Ad Mandatum.,Goldbeck
-6,336,break,high,short_line+column,0.25,8,32,Goldbeck,acc. d. 6.
-6,337,break,high,short_line,0.32,10,32,acc. d. 6.,ad rev. eodem.
-7,341,break,high,short_line,0.64,28,44,Berlin den 13. Februar 1797.,Hochwohlgeborner Herr
-7,342,run,review,short_line,0.48,21,44,Hochwohlgeborner Herr,Insonders hochzuehrender Herr Großcanzler!
-7,349,break,high,short_line+column,0.07,3,44,die,p[?]. 16. febr 97[?]
-7,350,break,high,short_line+column,0.45,20,44,p[?]. 16. febr 97[?],S. 399.
-7,356,break,high,rubric,1.03,48,46,folgende Punkte Aufklärung mittheilen zu lassen.,"1., Sind die Güter, welche, nachdem Prusiemsky"
-7,370,break,high,rubric+short_line,0.39,17,44,solche bestanden.,"2., Sind schon wegen der Verwaltung"
-7,375,break,high,rubric+short_line,0.32,14,44,gesezt worden?,"3., Hat die an den Vergehungen des Vaters"
-7,383,break,high,short_line,0.67,33,50,"Die herablassende Güte, womit Ew:",Exzellenz mir versprochen die gewünschte Auskunft
-7,393,break,high,salutation+short_line,0.51,25,50,sehr lebhaft interessirt.,Ich habe die Ehre mit tiefster Hochachtung zu verharren
-7,395,break,high,short_line+column,0.26,13,50,Ew: Exzellenz,ganz gehorsamster Diener
-7,396,break,high,short_line+column,0.48,24,50,ganz gehorsamster Diener,von Brinckman.
-8,400,break,high,short_line,0.46,28,62,Berlin d. 18t[?] Febr. 1797.,An
-8,401,run,review,short_line,0.03,2,62,An,den Königlich Schwedischen Geheimen Legations Secre¬
-8,403,run,review,short_line,0.6,37,62,tair Herrn v Brinckmann[?] Hochwohlgb,Die Existenz der jungen Gräfin v Prudzinska ist allhier erst vor
-8,408,break,high,short_line,0.55,34,62,in Cujavien zum Vormunde bestellt.,"Man macht für sie Anspruch,"
-8,409,break,high,rubric+short_line,0.44,27,62,"Man macht für sie Anspruch,","1. auf die Güter Brzezie und Dubrelewo[?] in Cujavien, die das Ei¬"
-8,413,break,high,rubric+short_line,0.08,5,62,sind;,"2) auf einen Brautschatz von 100/m Gulden, welchen die Mutter"
-8,415,break,high,rubric+short_line,0.52,32,62,ihrem Vater inferirt haben soll.,"Ad 1. sind die Güter eben diejenigen, welche Sr. Kghn.[?] May: als ein"
-8,427,break,high,rubric+short_line,0.7,43,62,Annahme der Curandin nicht unzuräthl. seyn.,Ad 2. werd[?] erst nähere Erkundigung eingezog: was es mit
-8,436,break,high,short_line,0.65,40,62,der Mutter durch deren Tod erlosch sind.,"Ich wünsche, daß diese Nachricht Eur. und dem Herrn Hof[?] Küchler[?]"
-8,438,break,high,short_line,0.62,38,62,vEngestrom Satisfaction leisten mögen.,Goldbeck
-8,439,break,high,short_line+column,0.13,8,62,Goldbeck,Mund. und befördl.[?] eodem
-8,440,break,high,short_line+column,0.44,27,62,Mund. und befördl.[?] eodem,K.
-8,441,break,high,short_line,0.03,2,62,K.,Act Spec.
-9,445,break,high,short_line,0.57,29,51,Thorn den 10ten Februar 1797.,"Allerdurchlauchtigster Großmächtigster König,"
-9,447,break,high,short_line,0.61,31,51,Allergnädigster König und Herr!,Die zur Einleitung der Curatel über die Michalina
-9,461,break,high,rubric,1.02,52,51,"aufgegeben, die nächsten Verwandten der Curandin an¬",g. 16. febr 97
-9,463,break,high,short_line,0.14,7,51,S. 400.,Ad Spec:
-9,469,break,high,short_line,0.32,15,47,fordert worden.,"Er hat hierauf erst vor kurzem angezeiget, daß er"
-9,497,break,high,short_line,0.12,6,51,fügen.,Vorläufig zeigen wir in Gemäsheit des Rescripts vom
-9,548,break,high,short_line,0.46,22,48,oder producirt worden.,"Endlich bemerken wir noch allergehorsamst, daß"
-9,554,break,high,rubric+short_line,0.67,32,48,"Schulden angemeldet worden sind,","1., von dem Collegiat-Stifte zu Kruszwic .. 1000 fl. pohl."
-9,555,break,high,rubric,1.21,58,48,"1., von dem Collegiat-Stifte zu Kruszwic .. 1000 fl. pohl.","2.,"
-9,558,break,high,rubric,1.3,56,43,"2., von dem Dominicaner Closter zu Brzesc 2000. fl. pohl","3., von dem Dohm Capitul zu Wloclawek 10000. „ „"
-9,559,break,high,rubric,1.12,48,43,"3., von dem Dohm Capitul zu Wloclawek 10000. „ „","4., von der Pfarr Kirche zu Brzesc 500. „ „"
-9,560,break,high,rubric,1.0,43,43,"4., von der Pfarr Kirche zu Brzesc 500. „ „","5., von dem Caspar Grafen von Skarbek"
-9,567,break,high,short_line,0.58,25,43,fallenen Güter übergeben.,Wir ersterben in unverbrüchlichster Treue
-9,569,break,high,short_line+column,0.07,3,43,als,Ewr Königlichen Majestaet
-9,570,run,review,short_line,0.58,25,43,Ewr Königlichen Majestaet,allerunterthänigst treugehorsamste
-10,578,break,high,short_line,0.41,24,59,Berlin d 22t Febr. 1797.,An
-10,579,break,high,short_line+column,0.03,2,59,An,die Regierungs Deputation zu Thorn.
-10,580,break,high,short_line,0.59,35,59,die Regierungs Deputation zu Thorn.,"Von G. G. Friedrich Wilhelm,"
-10,581,run,review,short_line,0.47,28,59,"Von G. G. Friedrich Wilhelm,",Unsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusins¬
-10,598,break,high,short_line,0.17,10,59,Ad Mandat.,Goldbeck
-10,599,break,high,short_line+column,0.14,8,59,Goldbeck,+ Gütern
-10,600,break,high,short_line+column,0.14,8,59,+ Gütern,Mund. u z[?]. P. d 28 ej.
-10,601,break,high,short_line,0.42,25,59,Mund. u z[?]. P. d 28 ej.,Not Spei[?]
-11,605,break,high,short_line,0.39,24,62,"Berlin, d. 1. März 1798.",Süd Prßen[?]
-11,606,break,high,short_line+column,0.19,12,62,Süd Prßen[?],Friedrich Wilhelm König p
-11,607,run,review,short_line,0.4,25,62,Friedrich Wilhelm König p,Comm[?]: in orig. sub lege rem. dem Posensch. Pupillen Collegio
-11,623,break,high,rubric+short_line,0.42,26,62,der Suppl. zu erleichtern.,d. 1t Mart. 1798.
-11,625,break,high,short_line+column,0.13,8,62,Goldbeck,P. 615[?].
-11,628,break,high,short_line,0.6,24,40,"Berlin, d. 1. März 1798.",Süd Prßen[?]
-11,629,run,review,short_line,0.3,12,40,Süd Prßen[?],An das Pupillen Collegium zu Posen.
-11,632,run,review,short_line,0.62,25,40,Friedrich Wilhelm König p,Unsern p Vermittelst der sub lege remis¬
-11,664,break,high,short_line,0.3,12,40,Ad Mandatum.,Goldbeck
-11,665,break,high,short_line+column,0.2,8,40,Goldbeck,gratis
-11,666,break,high,short_line+column,0.15,6,40,gratis,att. d. 2.
-11,667,break,high,short_line,0.25,10,40,att. d. 2.,ad no. eodem.
-11,668,break,high,short_line,0.33,13,40,ad no. eodem.,Aa liegen bey.
-11,669,break,high,rubric+short_line,0.35,14,40,Aa liegen bey.,d. 7te[?] c. all: z Post.
-12,682,break,high,short_line,0.38,12,32,et anni cur:,Wir sind in Vormundschafts-Sachen der Michaelina von
-12,686,run,review,short_line,0.25,8,32,zuzeigen,was in Gefolge des von der ehemaligen Deputation
-12,692,break,high,short_line,0.48,15,32,zu erleichtern.,In Gemäßheit deßen verfehlen wir nicht unter
-12,694,break,high,rubric+short_line,0.35,11,32,Remittirung,d. 8. Apr[?] 798[?]
-12,698,run,review,short_line,0.16,5,32,Gu[?],S. Fe[?]. U. Cop[?]. Schmettau[?].
-12,722,break,high,short_line+column,0.26,11,43,erstattetes,Origl.[?]
-12,754,break,high,short_line,0.67,24,36,auszuführen uns bemühen.,Wir ersterben in tiefster Ehrfurcht.
-12,756,run,review,short_line,0.67,24,36,Ew. Königlichen Majestät,allerunterthänigst treu gehorsamste
-12,761,break,high,short_line+column,0.64,23,36,Gruno. Schroener vGötze,3970.
-12,764,break,high,short_line+column,0.09,5,54,Copia,Fridrich Wilhelm p.
-12,765,break,high,short_line,0.35,19,54,Fridrich Wilhelm p.,Unsern pp Wir laßen Euch auf Eure in der v Prusims¬
-12,767,break,high,rubric,0.97,53,54,kischen Vormundschafts Sache mittelst Vorstellung vom,27. Sept: a. c. gemachten Anträge dahin bescheiden: daß
-12,787,break,high,rubric+short_line,0.24,13,54,einzureichen.,"ad 3. Um die Klage wegen des Brautschatzes der 100,000 fl."
-12,797,break,high,rubric+short_line,0.49,26,53,sehen. Bis dahin kann auch,ad 4. Die Klage wegen der von dem Anton v Prusimski
-12,813,break,high,rubric+short_line,0.66,35,53,sen näher unterrichtet haben werdet,ad 5. laßen Wir Euch die gebetenen vidimirten Abschrifte
-12,814,break,high,rubric,1.06,56,53,ad 5. laßen Wir Euch die gebetenen vidimirten Abschrifte,"a., des Taufscheins der Curandin"
-12,815,break,high,rubric,0.6,32,53,"a., des Taufscheins der Curandin","b., der Intercise"
-12,816,break,high,rubric,0.32,17,53,"b., der Intercise","c, der inscription über 50,000 fl. von 1773."
-12,817,break,high,rubric,0.83,44,53,"c, der inscription über 50,000 fl. von 1773.","d., desgleichen über 53,000 fl. von 1774."
-12,818,break,high,rubric,0.77,41,53,"d., desgleichen über 53,000 fl. von 1774.","e, des Extracts aus der Constitution von 1775."
-12,819,break,high,rubric,0.87,46,53,"e, des Extracts aus der Constitution von 1775.","f, des Todtenscheins der Barbara v Dąbska"
-12,820,break,high,rubric,0.77,41,53,"f, des Todtenscheins der Barbara v Dąbska","g., des Compromissorial Decrets von 1775."
-12,822,break,high,rubric+short_line,0.21,11,53,zufertigen.,ad 6. habt Ihr allerdings so fort den Titulum
-12,830,break,high,rubric,1.12,56,50,"suchen, und von dem Erfolg binnen 6 Wochen zu berichten.","ad 7, muß vor der hand diese Vormundschafts Sache als ganz"
-12,834,break,high,rubric+short_line,0.44,22,50,der Kosten anzutragen.,ad 8. ist dato das gebetene Mandat an den Grafen
-12,837,break,high,short_line,0.46,23,50,Posen d 25. Octbr 1797.,An
-12,838,break,high,short_line+column,0.04,2,50,An,den Criminal Rath Küntzel
-12,839,break,high,short_line+column,0.5,25,50,den Criminal Rath Küntzel,hieselbst
-12,840,run,review,short_line,0.18,9,50,hieselbst,Unsern pp da Unser hiesiges Pupillen Collegium gegen¬
-12,853,break,high,short_line,0.5,25,50,Posen d 25ten Octbr 1797.,An
-12,854,break,high,short_line+column,0.04,2,50,An,den Grafen Casper v Skarbek
-13,858,break,high,short_line,0.09,5,58,Sire!,"C'est avec la confiance qu'inspirent Votre bonté et Votre justice, que"
-13,864,break,high,short_line+column,0.19,11,58,Antenoia[?],An den Groskantzler v Goldbeck
-13,865,break,high,short_line+column,0.52,30,58,An den Groskantzler v Goldbeck,Berlin d 24t Febr 98
-13,866,break,high,short_line+column,0.34,20,58,Berlin d 24t Febr 98,S: 615.
-13,873,break,high,short_line,0.18,12,66,à mon égard.,"A l'áge de dix ans, Sire, et deux années avant les évenemens de la"
-13,890,break,high,short_line,0.44,29,66,trouver grace au prés d'Elle.,Mon pere craignant la rigueur du gouvernement se retira dans le
-13,907,break,high,short_line,0.67,34,51,Majesté ne cesse de faire briller.,Je suis avec le plus profond respect.
-13,909,break,high,short_line+column,0.08,4,51,Sire,de Votre Majesté
-13,910,break,high,short_line+column,0.31,16,51,de Votre Majesté,Dresde ce 17 fevrier
-13,911,break,high,short_line+column,0.39,20,51,Dresde ce 17 fevrier,1798
-13,912,run,review,short_line,0.08,4,51,1798,La trés humble et trés obeissante ser¬
-13,914,break,high,short_line,0.45,23,51,vante et fidele sujete.,Michalina Prusimska
-14,918,run,review,short_line,0.53,19,36,"Hochgebohrner Herr,",Gnädigster Herr Großkanzler!
-14,929,break,high,short_line+column,0.42,15,36,d 20. Apr 98[?],an[...]
-14,930,break,high,short_line+column,0.19,7,36,an[...],S. 1082.
-14,949,break,high,short_line+column,0.33,13,40,Ew. Exzellenz,Dresden
-14,950,break,high,short_line+column,0.17,7,40,Dresden,am 22sten März
-14,951,break,high,short_line+column,0.35,14,40,am 22sten März,1798.
-14,952,break,high,short_line,0.12,5,40,1798.,unterthänigste Dienerin
-14,953,break,high,short_line+column,0.57,23,40,unterthänigste Dienerin,Michalina Prusimska
-15,957,break,high,short_line,0.59,26,44,Berlin den 24t April 1798.,An
-15,958,break,high,short_line+column,0.05,2,44,An,die Michalina von Prusimska[?]
-15,959,break,high,short_line+column,0.68,30,44,die Michalina von Prusimska[?],zu
-15,960,break,high,short_line+column,0.05,2,44,zu,Dresden.
-15,961,break,high,short_line,0.18,8,44,Dresden.,Süd Preußen.
-15,962,break,high,short_line,0.27,12,44,Süd Preußen.,Der Michalina v Prusimska[?] wird auf die am 17t Febr
-15,967,run,review,short_line,0.25,11,44,"betreffend,","hiermit zur Resolution ertheilt, daß nach einem"
-15,984,break,high,short_line+column,0.52,23,44,Berlin d 24t April 1798,ad mandat.
-15,985,break,high,short_line,0.23,10,44,ad mandat.,Goldbeck
-15,986,break,high,short_line+column,0.18,8,44,Goldbeck,Mund. u. z. P. d. 27ten ej:
-15,987,break,high,short_line,0.61,27,44,Mund. u. z. P. d. 27ten ej:,Vil[?].
+1,13,break,high,short_line,0.47,26,55,Berlin d. 10t Novbr. 1796.,An
+1,14,break,high,short_line+column,0.04,2,55,An,die Regierungs Deputation zu Thorn
+1,15,break,high,short_line+column,0.62,34,55,die Regierungs Deputation zu Thorn,Von G. G. Fridrich Wilhelm p
+1,16,run,review,short_line,0.51,28,55,Von G. G. Fridrich Wilhelm p,"Unsern p. Aus der Original Anlage ./. ersehet Ihr des mehrern, was"
+1,22,break,high,short_line,0.53,29,55,und zu verfügen gebethen hat.,"Da die Mutter der Curandin der Anzeige nach verstorben, ihr Vater"
+1,41,break,high,short_line,0.18,10,55,Ad mandat.,An
+1,42,break,high,short_line+column,0.04,2,55,An,den Caspar Gr. v Skarbeck auf
+1,43,break,high,short_line+column,0.53,29,55,den Caspar Gr. v Skarbeck auf,Jsbice
+1,44,break,high,short_line+column,0.11,6,55,Jsbice,in Cujavien
+1,45,run,review,short_line,0.2,11,55,in Cujavien,Daß[?] auf die Anzeige des wg. des mütterlich Vermögens der
+1,53,break,high,short_line,0.55,30,55,sonst etwas verfügt werd kann.,Ad mandat.
+1,54,break,high,short_line,0.18,10,55,Ad mandat.,An
+1,55,break,high,short_line+column,0.04,2,55,An,des p. Herrn Grafen v Hoym Excellenz
+1,56,run,review,short_line,0.65,36,55,des p. Herrn Grafen v Hoym Excellenz,Ew. Excellenz geruhen aus der Ihnen abschriftlichen Anlage die
+1,64,break,high,short_line,0.29,16,55,rerm zu ersehen.,Es wird nun abzuwarten seyn: in wie fern der Gr. v Skarbeck die
+1,73,break,high,short_line,0.44,24,55,angebracht werden müßte.,"Die eigene Anzeige des Grafen Skarbeck, daß seine Frau schon"
+1,77,break,high,short_line,0.11,6,55,steht.,Goldbeck
+1,78,break,high,rubric+short_line,0.15,8,55,Goldbeck,d. 15t. sämtl. cum alleg. zur Post
+1,80,break,high,short_line,0.15,8,55,S. 2663.,6 gl. Stpl.[?]
+1,81,break,high,short_line+column,0.25,14,55,6 gl. Stpl.[?],6 gl. Stpl.[?]
+2,101,break,high,short_line+column,0.13,7,52,Hoym[?],An
+2,102,break,high,short_line+column,0.04,2,52,An,des Königlichen Etats und Justiz
+2,103,break,high,short_line+column,0.62,32,52,des Königlichen Etats und Justiz,Ministres auch Groß-Canzlers
+2,104,break,high,short_line+column,0.54,28,52,Ministres auch Groß-Canzlers,Herrn von Goldbeck
+2,105,break,high,short_line+column,0.35,18,52,Herrn von Goldbeck,Excellenz.
+2,106,break,high,short_line,0.19,10,52,Excellenz.,d 29. Nov 96[?]
+2,107,break,high,short_line+column,0.29,15,52,d 29. Nov 96[?],Antenoia[?]
+2,108,break,high,short_line+column,0.21,11,52,Antenoia[?],S. 2812.
+3,112,break,high,short_line,0.68,28,41,Berlin den 2ten Decbr: 1796.,An
+3,113,run,review,short_line,0.05,2,41,An,dHn EtMl[?] Grafen von Hoym Excell.
+3,126,break,high,short_line,0.17,7,41,sollen.,Auf solche Güter würde das von Pruszynski
+3,147,break,high,short_line,0.46,19,41,einziehen zu laßen.,Goldbeck
+3,148,break,high,short_line+column,0.2,8,41,Goldbeck,Mund. u z. P. den 3. ejd
+3,149,break,high,short_line+column,0.59,24,41,Mund. u z. P. den 3. ejd,Pr.
+3,150,break,high,short_line,0.07,3,41,Pr.,Vol. XII. Ins Acten
+4,160,break,high,rubric,0.81,41,50,ten von Pruszinskischen Güter. Diese sind,"A., die Königlichen Güter Smilowice und Zubehör, welche des"
+4,163,break,high,rubric+short_line,0.3,15,50,erhalten haben.,"B., die Stadt Kamion oder Kemen, der Marcktflecken Kulm,"
+4,167,run,review,short_line,0.69,35,50,"wie das Dorf Brzyce im Cujavischen,","welche der Fürst von Hohenlohe bekommen,"
+4,168,break,high,rubric,0.79,40,50,"welche der Fürst von Hohenlohe bekommen,","C., die Dörfer Bawlowe, Dzworow und Beerenbusch"
+4,177,break,high,short_line+column,0.14,7,50,Hoym[?],An
+4,178,run,review,short_line,0.04,2,50,An,des Königlichen Würcklichen Geheimen Etats¬
+4,181,break,high,short_line+column,0.67,34,50,"lers, Herrn von Goldbeck Exzellenz",zu Berlin.
+4,182,break,high,short_line,0.2,10,50,zu Berlin.,d 20. Dec 96[?]
+4,183,run,review,short_line,0.3,15,50,d 20. Dec 96[?],"Ad Acta, biß die versprochene weitere[?] Nachricht"
+4,185,break,high,short_line,0.55,28,50,eingeht. d. 24t Decbr. 1796.,S. 2971.
+5,189,break,high,short_line+column,0.61,22,36,Hochwohlgebohrner Herr,Gnädiger Herr!
+5,190,break,high,short_line,0.39,14,36,Gnädiger Herr!,Der hohe Ruf Ew: Excellz: men¬
+5,199,break,held,short_line,0.14,5,36,[...],"Comm: der Reg: Deputation zu Thorn, mit Bezug auf die wegen"
+5,209,break,high,short_line,0.47,17,36,documentirt habe.,"Detur der Suppl. zur Resolution: Es sey schon vor einiger Zeit, der"
+5,217,break,high,short_line+column,0.22,8,36,Goldbeck,[...] 17[?]. De[?] 96[?]
+5,218,break,high,short_line+column,0.67,24,36,[...] 17[?]. De[?] 96[?],3 gl. porto bezahlt.
+5,219,break,high,short_line,0.56,20,36,3 gl. porto bezahlt.,Sind auf die Verfügung nach Thorn wieder
+5,221,break,high,short_line,0.33,12,36,einzuziehen.,S. 3029.
+5,264,break,high,short_line,0.6,9,15,hen darf.,Ich bitte Gott um die Er¬
+5,271,run,review,short_line,0.47,7,15,Dreßden,am 19ten Decbr:
+5,273,break,high,short_line,0.33,5,15,1796.,Unterthänige
+6,278,break,high,short_line,0.7,26,37,"Berlin, d. 5. Januar 1797.",An die Regierungs-Deputation zu
+6,280,break,high,short_line,0.16,6,37,Thorn.,(wegen Bevormundung der Michalina
+6,282,break,high,short_line+column,0.41,15,37,von Prusinska.),Süd-Prß.
+6,283,break,high,short_line,0.22,8,37,Süd-Prß.,Friedrich Wilhelm König p
+6,284,run,review,short_line,0.68,25,37,Friedrich Wilhelm König p,Unsern p Mit Bezugnehmung auf die
+6,307,break,high,short_line,0.38,14,37,cumentirt hat.,"Sind p Berlin, d. 5ten Januar 1797."
+6,309,break,high,short_line,0.32,12,37,Ad Mandatum.,#        #        #
+6,310,break,high,short_line+column,0.51,19,37,#        #        #,Resolution
+6,311,run,review,short_line,0.27,10,37,Resolution,für die Michalina von Prusinska
+6,313,break,high,short_line,0.3,11,37,zu Dresden.,Der Michalina von Prusinska wird hier¬
+6,327,break,high,rubric+short_line,0.32,12,37,einzuziehen.,d. 12n beydes zur Post.
+6,336,break,high,short_line,0.38,12,32,Ad Mandatum.,Goldbeck
+6,337,break,high,short_line+column,0.25,8,32,Goldbeck,acc. d. 6.
+6,338,break,high,short_line,0.32,10,32,acc. d. 6.,ad rev. eodem.
+7,342,break,high,short_line,0.64,28,44,Berlin den 13. Februar 1797.,Hochwohlgeborner Herr
+7,343,run,review,short_line,0.48,21,44,Hochwohlgeborner Herr,Insonders hochzuehrender Herr Großcanzler!
+7,350,break,high,short_line+column,0.07,3,44,die,p[?]. 16. febr 97[?]
+7,351,break,high,short_line+column,0.45,20,44,p[?]. 16. febr 97[?],S. 399.
+7,357,break,high,rubric,1.03,48,46,folgende Punkte Aufklärung mittheilen zu lassen.,"1., Sind die Güter, welche, nachdem Prusiemsky"
+7,371,break,high,rubric+short_line,0.39,17,44,solche bestanden.,"2., Sind schon wegen der Verwaltung"
+7,376,break,high,rubric+short_line,0.32,14,44,gesezt worden?,"3., Hat die an den Vergehungen des Vaters"
+7,384,break,high,short_line,0.67,33,50,"Die herablassende Güte, womit Ew:",Exzellenz mir versprochen die gewünschte Auskunft
+7,394,break,high,salutation+short_line,0.51,25,50,sehr lebhaft interessirt.,Ich habe die Ehre mit tiefster Hochachtung zu verharren
+7,396,break,high,short_line+column,0.26,13,50,Ew: Exzellenz,ganz gehorsamster Diener
+7,397,break,high,short_line+column,0.48,24,50,ganz gehorsamster Diener,von Brinckman.
+8,401,break,high,short_line,0.46,28,62,Berlin d. 18t[?] Febr. 1797.,An
+8,402,run,review,short_line,0.03,2,62,An,den Königlich Schwedischen Geheimen Legations Secre¬
+8,404,run,review,short_line,0.6,37,62,tair Herrn v Brinckmann[?] Hochwohlgb,Die Existenz der jungen Gräfin v Prudzinska ist allhier erst vor
+8,409,break,high,short_line,0.55,34,62,in Cujavien zum Vormunde bestellt.,"Man macht für sie Anspruch,"
+8,410,break,high,rubric+short_line,0.44,27,62,"Man macht für sie Anspruch,","1. auf die Güter Brzezie und Dubrelewo[?] in Cujavien, die das Ei¬"
+8,414,break,high,rubric+short_line,0.08,5,62,sind;,"2) auf einen Brautschatz von 100/m Gulden, welchen die Mutter"
+8,416,break,high,rubric+short_line,0.52,32,62,ihrem Vater inferirt haben soll.,"Ad 1. sind die Güter eben diejenigen, welche Sr. Kghn.[?] May: als ein"
+8,428,break,high,rubric+short_line,0.7,43,62,Annahme der Curandin nicht unzuräthl. seyn.,Ad 2. werd[?] erst nähere Erkundigung eingezog: was es mit
+8,437,break,high,short_line,0.65,40,62,der Mutter durch deren Tod erlosch sind.,"Ich wünsche, daß diese Nachricht Eur. und dem Herrn Hof[?] Küchler[?]"
+8,439,break,high,short_line,0.62,38,62,vEngestrom Satisfaction leisten mögen.,Goldbeck
+8,440,break,high,short_line+column,0.13,8,62,Goldbeck,Mund. und befördl.[?] eodem
+8,441,break,high,short_line+column,0.44,27,62,Mund. und befördl.[?] eodem,K.
+8,442,break,high,short_line,0.03,2,62,K.,Act Spec.
+9,446,break,high,short_line,0.57,29,51,Thorn den 10ten Februar 1797.,"Allerdurchlauchtigster Großmächtigster König,"
+9,448,break,high,short_line,0.61,31,51,Allergnädigster König und Herr!,Die zur Einleitung der Curatel über die Michalina
+9,462,break,high,rubric,1.02,52,51,"aufgegeben, die nächsten Verwandten der Curandin an¬",g. 16. febr 97
+9,464,break,high,short_line,0.14,7,51,S. 400.,Ad Spec:
+9,470,break,high,short_line,0.32,15,47,fordert worden.,"Er hat hierauf erst vor kurzem angezeiget, daß er"
+9,498,break,high,short_line,0.12,6,51,fügen.,Vorläufig zeigen wir in Gemäsheit des Rescripts vom
+9,549,break,high,short_line,0.46,22,48,oder producirt worden.,"Endlich bemerken wir noch allergehorsamst, daß"
+9,555,break,high,rubric+short_line,0.67,32,48,"Schulden angemeldet worden sind,","1., von dem Collegiat-Stifte zu Kruszwic .. 1000 fl. pohl."
+9,556,break,high,rubric,1.21,58,48,"1., von dem Collegiat-Stifte zu Kruszwic .. 1000 fl. pohl.","2.,"
+9,559,break,high,rubric,1.3,56,43,"2., von dem Dominicaner Closter zu Brzesc 2000. fl. pohl","3., von dem Dohm Capitul zu Wloclawek 10000. „ „"
+9,560,break,high,rubric,1.12,48,43,"3., von dem Dohm Capitul zu Wloclawek 10000. „ „","4., von der Pfarr Kirche zu Brzesc 500. „ „"
+9,561,break,high,rubric,1.0,43,43,"4., von der Pfarr Kirche zu Brzesc 500. „ „","5., von dem Caspar Grafen von Skarbek"
+9,568,break,high,short_line,0.58,25,43,fallenen Güter übergeben.,Wir ersterben in unverbrüchlichster Treue
+9,570,break,high,short_line+column,0.07,3,43,als,Ewr Königlichen Majestaet
+9,571,run,review,short_line,0.58,25,43,Ewr Königlichen Majestaet,allerunterthänigst treugehorsamste
+10,579,break,high,short_line,0.41,24,59,Berlin d 22t Febr. 1797.,An
+10,580,break,high,short_line+column,0.03,2,59,An,die Regierungs Deputation zu Thorn.
+10,581,break,high,short_line,0.59,35,59,die Regierungs Deputation zu Thorn.,"Von G. G. Friedrich Wilhelm,"
+10,582,run,review,short_line,0.47,28,59,"Von G. G. Friedrich Wilhelm,",Unsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusins¬
+10,599,break,high,short_line,0.17,10,59,Ad Mandat.,Goldbeck
+10,600,break,high,short_line+column,0.14,8,59,Goldbeck,+ Gütern
+10,601,break,high,short_line+column,0.14,8,59,+ Gütern,Mund. u z[?]. P. d 28 ej.
+10,602,break,high,short_line,0.42,25,59,Mund. u z[?]. P. d 28 ej.,Not Spei[?]
+11,606,break,high,short_line,0.39,24,62,"Berlin, d. 1. März 1798.",Süd Prßen[?]
+11,607,break,high,short_line+column,0.19,12,62,Süd Prßen[?],Friedrich Wilhelm König p
+11,608,run,review,short_line,0.4,25,62,Friedrich Wilhelm König p,Comm[?]: in orig. sub lege rem. dem Posensch. Pupillen Collegio
+11,624,break,high,rubric+short_line,0.42,26,62,der Suppl. zu erleichtern.,d. 1t Mart. 1798.
+11,626,break,high,short_line+column,0.13,8,62,Goldbeck,P. 615[?].
+11,629,break,high,short_line,0.6,24,40,"Berlin, d. 1. März 1798.",Süd Prßen[?]
+11,630,run,review,short_line,0.3,12,40,Süd Prßen[?],An das Pupillen Collegium zu Posen.
+11,633,run,review,short_line,0.62,25,40,Friedrich Wilhelm König p,Unsern p Vermittelst der sub lege remis¬
+11,665,break,high,short_line,0.3,12,40,Ad Mandatum.,Goldbeck
+11,666,break,high,short_line+column,0.2,8,40,Goldbeck,gratis
+11,667,break,high,short_line+column,0.15,6,40,gratis,att. d. 2.
+11,668,break,high,short_line,0.25,10,40,att. d. 2.,ad no. eodem.
+11,669,break,high,short_line,0.33,13,40,ad no. eodem.,Aa liegen bey.
+11,670,break,high,rubric+short_line,0.35,14,40,Aa liegen bey.,d. 7te[?] c. all: z Post.
+12,683,break,high,short_line,0.38,12,32,et anni cur:,Wir sind in Vormundschafts-Sachen der Michaelina von
+12,687,run,review,short_line,0.25,8,32,zuzeigen,was in Gefolge des von der ehemaligen Deputation
+12,693,break,high,short_line,0.48,15,32,zu erleichtern.,In Gemäßheit deßen verfehlen wir nicht unter
+12,695,break,high,rubric+short_line,0.35,11,32,Remittirung,d. 8. Apr[?] 798[?]
+12,699,run,review,short_line,0.16,5,32,Gu[?],S. Fe[?]. U. Cop[?]. Schmettau[?].
+12,723,break,high,short_line+column,0.26,11,43,erstattetes,Origl.[?]
+12,755,break,high,short_line,0.67,24,36,auszuführen uns bemühen.,Wir ersterben in tiefster Ehrfurcht.
+12,757,run,review,short_line,0.67,24,36,Ew. Königlichen Majestät,allerunterthänigst treu gehorsamste
+12,762,break,high,short_line+column,0.64,23,36,Gruno. Schroener vGötze,3970.
+12,765,break,high,short_line+column,0.09,5,54,Copia,Fridrich Wilhelm p.
+12,766,break,high,short_line,0.35,19,54,Fridrich Wilhelm p.,Unsern pp Wir laßen Euch auf Eure in der v Prusims¬
+12,768,break,high,rubric,0.97,53,54,kischen Vormundschafts Sache mittelst Vorstellung vom,27. Sept: a. c. gemachten Anträge dahin bescheiden: daß
+12,788,break,high,rubric+short_line,0.24,13,54,einzureichen.,"ad 3. Um die Klage wegen des Brautschatzes der 100,000 fl."
+12,798,break,high,rubric+short_line,0.49,26,53,sehen. Bis dahin kann auch,ad 4. Die Klage wegen der von dem Anton v Prusimski
+12,814,break,high,rubric+short_line,0.66,35,53,sen näher unterrichtet haben werdet,ad 5. laßen Wir Euch die gebetenen vidimirten Abschrifte
+12,815,break,high,rubric,1.06,56,53,ad 5. laßen Wir Euch die gebetenen vidimirten Abschrifte,"a., des Taufscheins der Curandin"
+12,816,break,high,rubric,0.6,32,53,"a., des Taufscheins der Curandin","b., der Intercise"
+12,817,break,high,rubric,0.32,17,53,"b., der Intercise","c, der inscription über 50,000 fl. von 1773."
+12,818,break,high,rubric,0.83,44,53,"c, der inscription über 50,000 fl. von 1773.","d., desgleichen über 53,000 fl. von 1774."
+12,819,break,high,rubric,0.77,41,53,"d., desgleichen über 53,000 fl. von 1774.","e, des Extracts aus der Constitution von 1775."
+12,820,break,high,rubric,0.87,46,53,"e, des Extracts aus der Constitution von 1775.","f, des Todtenscheins der Barbara v Dąbska"
+12,821,break,high,rubric,0.77,41,53,"f, des Todtenscheins der Barbara v Dąbska","g., des Compromissorial Decrets von 1775."
+12,823,break,high,rubric+short_line,0.21,11,53,zufertigen.,ad 6. habt Ihr allerdings so fort den Titulum
+12,831,break,high,rubric,1.12,56,50,"suchen, und von dem Erfolg binnen 6 Wochen zu berichten.","ad 7, muß vor der hand diese Vormundschafts Sache als ganz"
+12,835,break,high,rubric+short_line,0.44,22,50,der Kosten anzutragen.,ad 8. ist dato das gebetene Mandat an den Grafen
+12,838,break,high,short_line,0.46,23,50,Posen d 25. Octbr 1797.,An
+12,839,break,high,short_line+column,0.04,2,50,An,den Criminal Rath Küntzel
+12,840,break,high,short_line+column,0.5,25,50,den Criminal Rath Küntzel,hieselbst
+12,841,run,review,short_line,0.18,9,50,hieselbst,Unsern pp da Unser hiesiges Pupillen Collegium gegen¬
+12,854,break,high,short_line,0.5,25,50,Posen d 25ten Octbr 1797.,An
+12,855,break,high,short_line+column,0.04,2,50,An,den Grafen Casper v Skarbek
+13,859,break,high,short_line,0.09,5,58,Sire!,"C'est avec la confiance qu'inspirent Votre bonté et Votre justice, que"
+13,865,break,high,short_line+column,0.19,11,58,Antenoia[?],An den Groskantzler v Goldbeck
+13,866,break,high,short_line+column,0.52,30,58,An den Groskantzler v Goldbeck,Berlin d 24t Febr 98
+13,867,break,high,short_line+column,0.34,20,58,Berlin d 24t Febr 98,S: 615.
+13,874,break,high,short_line,0.18,12,66,à mon égard.,"A l'áge de dix ans, Sire, et deux années avant les évenemens de la"
+13,891,break,high,short_line,0.44,29,66,trouver grace au prés d'Elle.,Mon pere craignant la rigueur du gouvernement se retira dans le
+13,908,break,high,short_line,0.67,34,51,Majesté ne cesse de faire briller.,Je suis avec le plus profond respect.
+13,910,break,high,short_line+column,0.08,4,51,Sire,de Votre Majesté
+13,911,break,high,short_line+column,0.31,16,51,de Votre Majesté,Dresde ce 17 fevrier
+13,912,break,high,short_line+column,0.39,20,51,Dresde ce 17 fevrier,1798
+13,913,run,review,short_line,0.08,4,51,1798,La trés humble et trés obeissante ser¬
+13,915,break,high,short_line,0.45,23,51,vante et fidele sujete.,Michalina Prusimska
+14,919,run,review,short_line,0.53,19,36,"Hochgebohrner Herr,",Gnädigster Herr Großkanzler!
+14,930,break,high,short_line+column,0.42,15,36,d 20. Apr 98[?],an[...]
+14,931,break,high,short_line+column,0.19,7,36,an[...],S. 1082.
+14,950,break,high,short_line+column,0.33,13,40,Ew. Exzellenz,Dresden
+14,951,break,high,short_line+column,0.17,7,40,Dresden,am 22sten März
+14,952,break,high,short_line+column,0.35,14,40,am 22sten März,1798.
+14,953,break,high,short_line,0.12,5,40,1798.,unterthänigste Dienerin
+14,954,break,high,short_line+column,0.57,23,40,unterthänigste Dienerin,Michalina Prusimska
+15,958,break,high,short_line,0.59,26,44,Berlin den 24t April 1798.,An
+15,959,break,high,short_line+column,0.05,2,44,An,die Michalina von Prusimska[?]
+15,960,break,high,short_line+column,0.68,30,44,die Michalina von Prusimska[?],zu
+15,961,break,high,short_line+column,0.05,2,44,zu,Dresden.
+15,962,break,high,short_line,0.18,8,44,Dresden.,Süd Preußen.
+15,963,break,high,short_line,0.27,12,44,Süd Preußen.,Der Michalina v Prusimska[?] wird auf die am 17t Febr
+15,968,run,review,short_line,0.25,11,44,"betreffend,","hiermit zur Resolution ertheilt, daß nach einem"
+15,985,break,high,short_line+column,0.52,23,44,Berlin d 24t April 1798,ad mandat.
+15,986,break,high,short_line,0.23,10,44,ad mandat.,Goldbeck
+15,987,break,high,short_line+column,0.18,8,44,Goldbeck,Mund. u. z. P. d. 27ten ej:
+15,988,break,high,short_line,0.61,27,44,Mund. u. z. P. d. 27ten ej:,Vil[?].

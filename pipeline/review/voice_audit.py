@@ -50,11 +50,13 @@ VOICE_FILES = {
     'hand_notes.yml': 'hand',
     'margin_notes.yml': 'margin',
     'sideways.yml': 'sideways',
+    'issuing_notes.yml': 'issuing',
 }
 LABELS = {
     'office': 'Written by the receiving office',
     'hand': 'Written in another hand',
     'margin': 'Written in the margin',
+    'issuing': 'Written by the issuing office',
 }
 # Sideways text has no English label line (translate.py gives the translator
 # marks for office, margin and other-hand blocks only), so it is not checked.

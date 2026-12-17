@@ -49,7 +49,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 import unitlib  # noqa: E402
 
 NL = chr(10)
-SET_APART = ('office_notes.yml', 'margin_notes.yml', 'hand_notes.yml', 'sideways.yml')
+SET_APART = ('office_notes.yml', 'margin_notes.yml', 'hand_notes.yml', 'issuing_notes.yml', 'sideways.yml')
 LABEL_HAND = '[Written in another hand:]'
 LABEL_SKIP = set()   # (part, page) whose voice joins the block before it on the same page
 

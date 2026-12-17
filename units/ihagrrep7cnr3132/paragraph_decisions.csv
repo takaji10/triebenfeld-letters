@@ -65,20 +65,21 @@
 7,314,run,review,short_line,0.07,2,27,An,den ehemaligen Starosten Anton
 7,315,run,held,rubric,1.11,30,27,den ehemaligen Starosten Anton,v. Prusiemski und den Xaver
 8,321,run,review,short_line,0.08,2,26,An,des König. Et. Min. p von
-8,323,break,high,short_line,0.58,15,26,Voss Excellenz.,[H?]
-8,324,break,held,short_line,0.15,4,26,[H?],Da Sr. Königl. Majestät ver¬
-8,345,break,high,short_line,0.42,11,26,ben werden.,Berlin den 30. May 1803
+8,323,break,high,short_line,0.59,15,26,Voss Excellenz.,[H?]
+8,324,break,held,short_line,0.16,4,26,[H?],Da Sr. Königl. Majestät ver¬
+8,345,break,high,short_line,0.43,11,26,ben werden.,Berlin den 30. May 1803
 8,347,run,review,short_line,0.08,2,26,An,des Königl. Großkanzlers Et.
-8,350,break,high,rubric+short_line,0.54,14,26,[Signature M?],d. 6. ten Juny beides c. alltis ins.
-8,359,run,review,short_line,0.69,18,26,test communicirten,original Cabinets Ordre remittire ich De¬
-8,374,break,high,short_line,0.39,9,23,zu laßen.,Berlin den 30. May 1803
-9,380,run,held,short_line+column,0.08,2,24,An,die Kammer
-9,381,run,held,short_line+column,0.41,10,24,die Kammer,zu Posen.
-9,382,break,high,short_line,0.37,9,24,zu Posen.,[H.?]
-9,383,break,held,short_line,0.2,5,24,[H.?],zur gefälligen Mitzeichnung
-9,388,break,held,short_line,0.69,17,24,Friedrich Wilhelm,In der abschriftlichen Anlage
-9,403,break,held,short_line,0.24,6,24,Sind p,Berlin den 30. May 1803.
-9,405,break,high,short_line,0.33,8,24,Ad mand:,[M?]
-9,406,run,held,short_line+column,0.16,4,24,[M?],Haugwitz
+8,350,break,held,short_line,0.55,14,26,[Signature M?],Ewr Excellenz danke ich ver¬
+8,358,run,review,short_line,0.71,18,26,test communicirten,original Cabinets Ordre remittire ich De¬
+8,360,break,high,rubric+short_line,0.12,3,26,nen,d. 6. ten Juny beides c. alltis ins.
+8,361,break,high,rubric,1.41,36,26,d. 6. ten Juny beides c. alltis ins.,416.
+8,375,break,high,short_line,0.39,9,23,zu laßen.,Berlin den 30. May 1803
+9,381,run,held,short_line+column,0.08,2,24,An,die Kammer
+9,382,run,held,short_line+column,0.41,10,24,die Kammer,zu Posen.
+9,383,break,high,short_line,0.37,9,24,zu Posen.,[H.?]
+9,384,break,held,short_line,0.2,5,24,[H.?],zur gefälligen Mitzeichnung
+9,389,break,held,short_line,0.69,17,24,Friedrich Wilhelm,In der abschriftlichen Anlage
+9,404,break,held,short_line,0.24,6,24,Sind p,Berlin den 30. May 1803.
+9,406,break,high,short_line,0.33,8,24,Ad mand:,[M?]
+9,407,run,held,short_line+column,0.16,4,24,[M?],Haugwitz
 8,346,break,held,hand,0,0,0,Berlin den 30. May 1803,An
-8,351,break,held,hand,0,0,0,d. 6. ten Juny beides c. alltis ins.,Ewr Excellenz danke ich ver¬

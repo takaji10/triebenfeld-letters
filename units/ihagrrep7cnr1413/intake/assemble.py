@@ -64,7 +64,10 @@ def page(pid):
         s3 = t.index(next(x for x in t if x.startswith('Ew. Excellenz geruhen')))
         t = t[:s2] + b + t[s2:s3] + c + t[s3:]
         head = a
-        office = ['6 gl. Stpl.[?]', 'd. 15t. sämtl. cum alleg. zur Post', 'S. 2663.']
+        # The stamp-duty note stands twice in the left margin, beside the first two drafts' addresses
+        # (image, 2026-12-17); both read alike. A block is found by its first line, which must be
+        # unique on the page, so the two identical marks follow the dispatch note and the number.
+        office = ['d. 15t. sämtl. cum alleg. zur Post', 'S. 2663.', '6 gl. Stpl.[?]', '6 gl. Stpl.[?]']
     elif pid == '0004_a2':
         head = pick(n, 'Berlin den 2ten Decbr: 1796.', 'dHn EtMl[?] Grafen von Hoym Excell.')
         office = pick(n, 'Mund. u z. P. den 3. ejd', 'Vol. XII. Ins Acten')

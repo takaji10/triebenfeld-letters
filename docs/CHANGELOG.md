@@ -12,6 +12,15 @@ number S. 3029 of 0006_a2 moved to the office's marks, and the English given its
 second-hand block). To-do items t997 (the sweep of the other holdings) and t998 (how a second writer looks and is named).
 Nothing published.
 
+## 2026-12-17: the last audit rows, and a fifth set-apart kind
+
+The audit now raises no row. A new kind, `issuing_notes.yml` ("Written by the issuing office", the editor's word), in the
+build, the translator's marks, the layout editor and the site; used for the fee accounts and registry numbers of
+Oe 1 Bü 14525 (8 blocks) and 14526 (4). Nr. 3132 0014_a2: the dispatch note and the number "416." set apart as the office's
+marks. Nr. 1413 0002_a2: the stamp-duty note read twice. APP 53/1455/0/2/21: the broken name "Joan-/nes" dropped from the
+reading text and the English. Konin Gr.117: the "Ma" catchword; Konin Gr.145: "Legit Ubysz" as another hand. t999 closed.
+Nothing published.
+
 ## 2026-12-17: the sweep of the other holdings for hands and catchwords
 
 All 62 holdings run through `pipeline/review/voice_audit.py` (82 candidates, 3 left open). Catchwords dropped in

@@ -73,7 +73,8 @@
   var KINDS = {
     '[Written by the receiving office:]': ['office_note', 'office-note', 'Written by the receiving office'],
     '[Written in the margin:]': ['margin_note', 'margin-note', 'Written in the margin'],
-    '[Written in another hand:]': ['hand_note', 'hand-note', 'Written in another hand']
+    '[Written in another hand:]': ['hand_note', 'hand-note', 'Written in another hand'],
+    '[Written by the issuing office:]': ['issuing_note', 'issuing-note', 'Written by the issuing office']
   };
   var CONTINUES = '[The document continues:]';
   function fillTranslation(el, en) {

@@ -37,7 +37,8 @@ sys.path.insert(0, HERE)
 import english_layout  # noqa: E402
 import english_forms   # noqa: E402
 
-FILES = {'office': 'office_notes.yml', 'margin': 'margin_notes.yml', 'hand': 'hand_notes.yml'}
+FILES = {'office': 'office_notes.yml', 'margin': 'margin_notes.yml', 'hand': 'hand_notes.yml',
+         'issuing': 'issuing_notes.yml'}
 COLS = ['letter', 'line', 'decision', 'confidence', 'cue', 'ratio', 'prev_len', 'page_measure',
         'prev_line', 'context']
 

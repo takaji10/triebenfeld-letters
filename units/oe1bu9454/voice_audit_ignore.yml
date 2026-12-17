@@ -1,5 +1,8 @@
 # Looked at and settled (2026-12-17). `text` matches the start of a line.
-# The "NB" lines below were judged on contact sheets of the pages (2026-12-17): each stands in the text or at its foot, in the writer's own hand. The two notes in the margin of 0342_a2 and the block in the margin of 0515_b are in margin_notes.yml. 0022_a ("NB Ich halte dies fuer einen Schreckschuss", under the signature and date) is left flagged: its hand may be a second one.
+# The "NB" lines below were judged on contact sheets of the pages (2026-12-17): each stands in the text or at its foot, in the writer's own hand. The two notes in the margin of 0342_a2 and the block in the margin of 0515_b are in margin_notes.yml. 0022_a (the postscript under the signature) was compared with the body at the same scale.
+- page: "0022_a"
+  text: "NB Ich halte dies"
+  why: "The postscript under the signature and date: compared at the same scale with the body of the letter (2026-12-17), same slant, letter forms and ink, so the same writer. Not proved: it names \"Eberhard\", the signer, in the third person."
 - page: "0214_a2"
   text: "NB zu die 8640"
   why: "The writer's own note at the foot of the sums, in the letter's hand (contact sheet)."

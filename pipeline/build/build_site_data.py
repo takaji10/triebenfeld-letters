@@ -380,6 +380,9 @@ SET_APART_OPEN = {
     # a second voice in another hand (hand_notes.yml, 2026-11-22)
     'hand': '<div class="sideways hand-note"><div class="sideways-note" '
             'data-i18n="hand_note">Written in another hand</div>',
+    # notes of the office that issued the document (issuing_notes.yml, 2026-12-17)
+    'issuing': '<div class="sideways issuing-note"><div class="sideways-note" '
+               'data-i18n="issuing_note">Written by the issuing office</div>',
 }
 
 
@@ -801,6 +804,7 @@ def main():
                 office = set(p.get('office_lines') or [])
                 margin = set(p.get('margin_lines') or [])
                 hand = set(p.get('hand_lines') or [])
+                issuing = set(p.get('issuing_lines') or [])
                 # the lines that begin a paragraph of the reading text, marked for
                 # the layout editor's German side (2026-11-22)
                 pstart = set(p.get('para_lines') or [])
@@ -811,7 +815,8 @@ def main():
                 _run = None
                 for k, ln in enumerate(_lines):
                     _kind = ('sideways' if k in side else 'office' if k in office
-                             else 'margin' if k in margin else 'hand' if k in hand else False)
+                             else 'margin' if k in margin else 'hand' if k in hand
+                             else 'issuing' if k in issuing else False)
                     if _kind != _run:
                         if _run is not None:
                             body.append('</ol>' + ('</div>' if _run else ''))
@@ -840,15 +845,17 @@ def main():
                 office = set(p.get('office_paragraphs') or [])
                 margin = set(p.get('margin_paragraphs') or [])
                 hand = set(p.get('hand_paragraphs') or [])
+                issuing = set(p.get('issuing_paragraphs') or [])
                 for _i, _para in enumerate(paras):
                     if not _para.strip():
                         continue
                     _cls = ' class="runs-on"' if (_i == 0
                                                   and p.get('continues_previous')) else ''
-                    if _i in side or _i in office or _i in margin or _i in hand:
+                    if _i in side or _i in office or _i in margin or _i in hand or _i in issuing:
                         body.append(SET_APART_OPEN['sideways' if _i in side else
                                                    'office' if _i in office else
-                                                   'margin' if _i in margin else 'hand']
+                                                   'margin' if _i in margin else
+                                                   'hand' if _i in hand else 'issuing']
                                     + '<p>' + html.escape(_para) + '</p></div>')
                     else:
                         body.append(f'<p{_cls}>' + footnote_html(r['unit'], lid, _para) + '</p>')

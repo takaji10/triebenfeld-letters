@@ -214,7 +214,7 @@ def context(lines, a, z):
 
 NL = chr(10)
 HYPHEN = ('¬', '-', '=', '⸗')
-SET_APART = ('sideways.yml', 'office_notes.yml', 'margin_notes.yml', 'hand_notes.yml')
+SET_APART = ('sideways.yml', 'office_notes.yml', 'margin_notes.yml', 'hand_notes.yml', 'issuing_notes.yml')
 PCOLS = ['letter', 'line', 'decision', 'confidence', 'cue', 'ratio', 'prev_len', 'page_measure',
          'prev_line', 'context']
 
