@@ -13,7 +13,7 @@
 # labels before the current one, and the `map:` key lost inside the comment
 # line above); the current copy kept alone. Label mapadrogi1890-060 linked
 # to the new gazetteer entry swiatniki (the editor's word). Label
-# mapadrogi1890-008 (Колонія Вромбчинъ) moved from wrabczynkowskie-holendry
+# mapadrogi1890-008 (Ко. Вромбчинъ.) moved from wrabczynkowskie-holendry
 # Kolonia Wrąbczyn, a distinct place (it is NOT Wrąbczyn Górski: the editor,
 # 2026-11-14, from Trójwiorstówki 1880); its type changed from unsure to village at the
 # editor's word (both 2026-11-14).
@@ -26,7 +26,7 @@ labels:
   role: place
   place: zagorowo
   new_place: null
-  form: Загорувъ
+  form: Загуровъ.
   point: [4042, 9323]
   trace:
   - [3759, 9245]
@@ -60,13 +60,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: medium
+  form_map_conf: high
   form_standard: Wrąbczyn
 - id: mapadrogi1890-008
   role: place
   place: kolonia-wrabczyn
   new_place: null
-  form: Колонія Вромбчинъ
+  form: Ко. Вромбчинъ.
   point: [3201, 9154]
   trace:
   - [3044, 9127]
@@ -88,7 +88,7 @@ labels:
   role: place
   place: wrabczynek
   new_place: null
-  form: Вромбчинекъ
+  form: Вромбчинекъ.
   point: [3077, 9251]
   trace:
   - [3137, 9232]
@@ -102,13 +102,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: medium
+  form_map_conf: high
   form_standard: Wrąbczynek
 - id: mapadrogi1890-012
   role: place
   place: kosciolkow
   new_place: null
-  form: Косьцёлковъ
+  form: Косцюлковъ
   point: [3585, 9578]
   trace:
   - [3244, 9587]
@@ -122,13 +122,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: medium
+  form_map_conf: low
   form_standard: Kościołków
 - id: mapadrogi1890-014
   role: place
   place: drzewce
   new_place: null
-  form: Джевце
+  form: 'Дрэжевиц[?]'
   point: [4053, 9862]
   trace:
   - [3739, 9866]
@@ -142,13 +142,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: low
   form_standard: Drzewce
 - id: mapadrogi1890-016
   role: place
   place: augustinow
   new_place: null
-  form: Августинувъ
+  form: Августиновъ.
   point: [3868, 9981]
   trace:
   - [3490, 9955]
@@ -168,7 +168,7 @@ labels:
   role: place
   place: bukowe
   new_place: null
-  form: Букове
+  form: Букове.
   point: [3725, 10117]
   trace:
   - [3763, 10100]
@@ -202,13 +202,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Łukom
 - id: mapadrogi1890-022
   role: place
   place: myszakow
   new_place: null
-  form: Мышаковъ
+  form: Мышаковъ.
   point: [2924, 9987]
   trace:
   - [2717, 10053]
@@ -228,7 +228,7 @@ labels:
   role: place
   place: malgorzatow
   new_place: null
-  form: Малгожатовъ
+  form: Малгожа-товъ.
   point: [3192, 9961]
   trace:
   - [3214, 9968]
@@ -244,13 +244,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Małgorzatów
 - id: mapadrogi1890-026
   role: place
   place: lomow
   new_place: null
-  form: Ломувъ
+  form: Ломовъ
   point: [3574, 10347]
   trace:
   - [3287, 10377]
@@ -270,7 +270,7 @@ labels:
   role: place
   place: budy
   new_place: null
-  form: Лукомские Буды
+  form: Лукомскіе будыъ
   point: [3299, 10522]
   trace:
   - [2907, 10510]
@@ -284,13 +284,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: low
   form_standard: Łukomskie Budy
 - id: mapadrogi1890-030
   role: place
   place: anielewo
   new_place: null
-  form: Колонія Ингельфингенъ
+  form: 'Ко. Ингельсфель[?]ъ'
   point: [3196, 10597]
   trace:
   - [2878, 10666]
@@ -307,13 +307,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: medium
+  form_map_conf: low
   form_standard: Kolonia Ingelfingen
 - id: mapadrogi1890-032
   role: place
   place: grabina
   new_place: null
-  form: Грабина
+  form: Грабина.
   point: [4333, 10351]
   trace:
   - [3946, 10351]
@@ -333,7 +333,7 @@ labels:
   role: place
   place: michalinow-oledry
   new_place: null
-  form: Олендры Михалиново
+  form: Хол. Михалиново
   point: [4178, 10638]
   trace:
   - [3840, 10705]
@@ -354,7 +354,7 @@ labels:
   role: place
   place: huta-trabczynska
   new_place: null
-  form: Стара Гута
+  form: 'Стара Хут[?]на.'
   point: [4651, 10478]
   trace:
   - [4420, 10417]
@@ -368,13 +368,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: low
   form_standard: Stara Huta
 - id: mapadrogi1890-038
   role: place
   place: lazinskie-oledry
   new_place: null
-  form: Лазинскіе Олендры
+  form: Х. Лазинскіе
   point: [4637, 10359]
   trace:
   - [4501, 10335]
@@ -389,7 +389,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Łazińskie Olędry
 - id: mapadrogi1890-040
   role: place
@@ -415,7 +415,7 @@ labels:
   role: place
   place: osiny
   new_place: null
-  form: Осины
+  form: 'Осины[?].'
   point: [4593, 10083]
   trace:
   - [4352, 10103]
@@ -429,13 +429,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: low
   form_standard: Osiny
 - id: mapadrogi1890-044
   role: place
   place: michalinow-olesnicki
   new_place: null
-  form: Эмилиенгейм
+  form: Емиліенхаинъ.
   point: [4162, 9982]
   trace:
   - [4168, 10013]
@@ -455,7 +455,7 @@ labels:
   role: place
   place: nowawies-trabczyn
   new_place: null
-  form: Нова Весь
+  form: Нова вѣсь.
   point: [4565, 9763]
   trace:
   - [4417, 9819]
@@ -469,20 +469,19 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Nowa Wieś
 - id: mapadrogi1890-048
   role: place
   place: zalesie
   new_place: null
-  form: Колонія Адольфсбергъ
+  form: Адолфсбергъ.
   point: [4427, 9703]
   trace:
   - [4440, 9690]
   - [4802, 9685]
   height: 80
-  shows: colony
-  printed: true
+  shows: oleder-settlement
   note: null
   refs: null
   letter: null
@@ -490,13 +489,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Kolonia Adolfsberg
 - id: mapadrogi1890-050
   role: place
   place: trabczyn
   new_place: null
-  form: Тромбчинъ
+  form: Тромбчинъ.
   point: [4825, 9739]
   trace:
   - [4911, 9729]
@@ -510,13 +509,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Trąbczyn
 - id: mapadrogi1890-052
   role: place
   place: podbiel
   new_place: null
-  form: Подбель
+  form: Поддіелъ.
   point: [5130, 9813]
   trace:
   - [5177, 9813]
@@ -536,7 +535,7 @@ labels:
   role: place
   place: mariantow
   new_place: null
-  form: Марьяновъ
+  form: 'Мар[?]янтовъ'
   point: [4981, 9978]
   trace:
   - [5022, 9987]
@@ -550,13 +549,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: medium
+  form_map_conf: low
   form_standard: Mariantów
 - id: mapadrogi1890-056
   role: place
   place: przybyslaw
   new_place: null
-  form: Пржибыславъ
+  form: 'Пржсьбы[?]-славъ.'
   point: [4710, 9937]
   trace:
   - [4732, 9941]
@@ -572,13 +571,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: medium
+  form_map_conf: low
   form_standard: Przybysław
 - id: mapadrogi1890-058
   role: place
   place: szetlewek
   new_place: null
-  form: Шетлевекъ
+  form: Шетлевекъ.
   point: [5283, 10112]
   trace:
   - [5432, 10157]
@@ -592,13 +591,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Szetlewek
 - id: mapadrogi1890-060
   role: place
   place: swiatniki
   new_place: null
-  form: Свентники
+  form: Свіонтнилій.
   point: [5595, 9432]
   trace:
   - [5653, 9415]
@@ -612,13 +611,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: medium
+  form_map_conf: low
   form_standard: Świątniki
 - id: mapadrogi1890-062
   role: place
   place: kopojno
   new_place: null
-  form: Копойно
+  form: Копойно.
   point: [5166, 9224]
   trace:
   - [5229, 9210]
@@ -632,13 +631,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Kopojno
 - id: mapadrogi1890-064
   role: place
   place: skokum
   new_place: null
-  form: Скокумъ
+  form: 'Скот[?]мъ'
   point: [4768, 9259]
   trace:
   - [4642, 9309]
@@ -652,13 +651,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: low
   form_standard: Skokum
 - id: mapadrogi1890-066
   role: place
   place: olesnica
   new_place: null
-  form: Олесьница
+  form: 'Олѣ[?]ина.'
   point: [4363, 9353]
   trace:
   - [4419, 9363]
@@ -672,13 +671,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: low
   form_standard: Oleśnica
 - id: mapadrogi1890-068
   role: place
   place: ludwigslust
   new_place: null
-  form: Колонія Людвигслюстъ
+  form: Ко. Людвигслустъ.
   point: [4608, 9142]
   trace:
   - [4424, 9255]
@@ -693,13 +692,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Kolonia Ludwigslust
 - id: mapadrogi1890-070
   role: place
   place: olchowo
   new_place: null
-  form: Колонія Софиенталь
+  form: К. Софіенталь.
   point: [4612, 9011]
   trace:
   - [4339, 9045]
@@ -720,7 +719,7 @@ labels:
   role: place
   place: tarszewo
   new_place: null
-  form: Колонія Фридрихсфельдъ
+  form: Кол. Фридрихсфельдъ.
   point: [5413, 8957]
   trace:
   - [5132, 8972]
@@ -741,13 +740,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Kolonia Friedrichsfeld
 - id: mapadrogi1890-074
   role: place
   place: wrabczynkowskie-holendry
   new_place: null
-  form: Вромбчинковские Голендры
+  form: Хол. Вромбчинскіе
   point: [2749, 9558]
   trace:
   - [2408, 9482]
@@ -775,7 +774,7 @@ labels:
   role: place
   place: pyzdry
   new_place: null
-  form: Пиздры
+  form: Пыздрыгъ
   point: [1447, 9610]
   trace:
   - [915, 9655]
@@ -789,13 +788,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: high
+  form_map_conf: medium
   form_standard: Pyzdry
 - id: mapadrogi1890-078
   role: place
   place: bialobrzeg
   new_place: null
-  form: Бялобржегъ
+  form: Бялобржегъ.
   point: [2698, 9289]
   trace:
   - [2549, 9258]

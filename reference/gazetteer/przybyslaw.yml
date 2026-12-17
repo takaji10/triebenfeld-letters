@@ -12,8 +12,10 @@ location:
   precision: surveyed
   lat: 52.131944
   lon: 17.9425
-  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Przybysław, Łazy, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Hamlet south of and belonging to Nowa Wieś. First mentioned in an 1813 birth record from Trąbczyn Catholic parish metrical records.[^63] Appeared as a folwark on Richter 1843; similarly on Pełzucki 1901.
+  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Przybysław, Łazy, gmina Zagórów, powiat słupecki,
+    województwo wielkopolskie, 62-410, Polska'
+text_en: Hamlet south of and belonging to Nowa Wieś. First mentioned in an 1813 birth record from Trąbczyn Catholic
+  parish metrical records.[^63] Appeared as a folwark on Richter 1843; similarly on Pełzucki 1901.
 names:
 - form: Przybysław
   year: null
@@ -33,7 +35,7 @@ maps:
   note: null
   label: kozlowski1861-041
 - map: mapadrogi1890
-  form: Пржибыславъ
+  form: Пржсьбы[?]-славъ.
   note: null
   label: mapadrogi1890-056
 - map: ams1962

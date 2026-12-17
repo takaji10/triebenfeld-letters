@@ -28,6 +28,9 @@ rules:
 - {pattern: 'Ус\.(?=\s)', expand: усадьба, gloss: osada}
 - {pattern: 'Хол\.(?=\s)', expand: Холендры, gloss: haulaender}
 - {pattern: 'Кол\.(?=\s)', expand: Колонія, gloss: kolonia}
+- {pattern: 'Ко\.(?=\s)', expand: Колонія, gloss: kolonia}
+- {pattern: 'К\.(?=\s)', expand: Колонія, gloss: kolonia}
+- {pattern: 'Х\.(?=\s)', expand: Холендры, gloss: haulaender}
 - {pattern: 'Колон\.(?=\s)', expand: Колонія, gloss: kolonia}
 - {pattern: 'Ф\.(?=\s)', expand: Фольварокъ, gloss: vorwerk}
 - {pattern: 'Госп\. ?д\.', expand: Господскій домъ, gloss: dwor}

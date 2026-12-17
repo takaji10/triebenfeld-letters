@@ -7368,7 +7368,7 @@ mapadrogi1890:
     place: zagorowo
     place_name: Zagórów
     name: null
-    form: Загорувъ
+    form: Загуровъ.
     shows: town
     shows_en: Town
     shows_de: Stadt
@@ -7420,7 +7420,7 @@ mapadrogi1890:
     place: kolonia-wrabczyn
     place_name: Kolonia Wrąbczyn
     name: null
-    form: Колонія Вромбчинъ
+    form: Ко. Вромбчинъ.
     shows: colony
     shows_en: Colony
     shows_de: Kolonie
@@ -7446,7 +7446,7 @@ mapadrogi1890:
     place: wrabczynek
     place_name: Wrąbczynek
     name: null
-    form: Вромбчинекъ
+    form: Вромбчинекъ.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7472,7 +7472,7 @@ mapadrogi1890:
     place: kosciolkow
     place_name: Kościołków
     name: null
-    form: Косьцёлковъ
+    form: Косцюлковъ
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7498,7 +7498,7 @@ mapadrogi1890:
     place: drzewce
     place_name: Drzewce
     name: null
-    form: Джевце
+    form: Дрэжевиц[?]
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7524,7 +7524,7 @@ mapadrogi1890:
     place: augustinow
     place_name: Kolonia Augustinhof (Augustynów)
     name: null
-    form: Августинувъ
+    form: Августиновъ.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7550,7 +7550,7 @@ mapadrogi1890:
     place: bukowe
     place_name: Bukowe
     name: null
-    form: Букове
+    form: Букове.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7602,7 +7602,7 @@ mapadrogi1890:
     place: myszakow
     place_name: Myszaków
     name: null
-    form: Мышаковъ
+    form: Мышаковъ.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7628,7 +7628,7 @@ mapadrogi1890:
     place: malgorzatow
     place_name: Małgorzatów
     name: null
-    form: Малгожатовъ
+    form: Малгожа-товъ.
     shows: hamlet
     shows_en: Hamlet
     shows_de: Weiler
@@ -7654,7 +7654,7 @@ mapadrogi1890:
     place: lomow
     place_name: Łomów
     name: null
-    form: Ломувъ
+    form: Ломовъ
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7680,7 +7680,7 @@ mapadrogi1890:
     place: budy
     place_name: Budy
     name: null
-    form: Лукомские Буды
+    form: Лукомскіе будыъ
     shows: hamlet
     shows_en: Hamlet
     shows_de: Weiler
@@ -7706,7 +7706,7 @@ mapadrogi1890:
     place: anielewo
     place_name: Kolonia Ingelfingen (Anielewo)
     name: null
-    form: Колонія Ингельфингенъ
+    form: Ко. Ингельсфель[?]ъ
     shows: colony
     shows_en: Colony
     shows_de: Kolonie
@@ -7732,7 +7732,7 @@ mapadrogi1890:
     place: grabina
     place_name: Grabina
     name: null
-    form: Грабина
+    form: Грабина.
     shows: hamlet
     shows_en: Hamlet
     shows_de: Weiler
@@ -7758,7 +7758,7 @@ mapadrogi1890:
     place: michalinow-oledry
     place_name: Michalinów Trąbczyński
     name: null
-    form: Олендры Михалиново
+    form: Хол. Михалиново
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -7784,7 +7784,7 @@ mapadrogi1890:
     place: huta-trabczynska
     place_name: Huta Trąbczyńska
     name: null
-    form: Стара Гута
+    form: Стара Хут[?]на.
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -7810,7 +7810,7 @@ mapadrogi1890:
     place: lazinskie-oledry
     place_name: Łazińskie Olędry
     name: null
-    form: Лазинскіе Олендры
+    form: Х. Лазинскіе
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -7862,7 +7862,7 @@ mapadrogi1890:
     place: osiny
     place_name: Osiny
     name: null
-    form: Осины
+    form: Осины[?].
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7888,7 +7888,7 @@ mapadrogi1890:
     place: michalinow-olesnicki
     place_name: Emilienheim (Michalinów Oleśnicki)
     name: null
-    form: Эмилиенгейм
+    form: Емиліенхаинъ.
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -7914,7 +7914,7 @@ mapadrogi1890:
     place: nowawies-trabczyn
     place_name: Nowa Wieś
     name: null
-    form: Нова Весь
+    form: Нова вѣсь.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7940,10 +7940,10 @@ mapadrogi1890:
     place: zalesie
     place_name: Kolonia Adolfsberg (Zalesie)
     name: null
-    form: Колонія Адольфсбергъ
-    shows: colony
-    shows_en: Colony
-    shows_de: Kolonie
+    form: Адолфсбергъ.
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     feature: false
     note: null
     doubt_en: null
@@ -7966,7 +7966,7 @@ mapadrogi1890:
     place: trabczyn
     place_name: Trąbczyn
     name: null
-    form: Тромбчинъ
+    form: Тромбчинъ.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7992,7 +7992,7 @@ mapadrogi1890:
     place: podbiel
     place_name: Podbiel
     name: null
-    form: Подбель
+    form: Поддіелъ.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8018,7 +8018,7 @@ mapadrogi1890:
     place: mariantow
     place_name: Mariantów
     name: null
-    form: Марьяновъ
+    form: Мар[?]янтовъ
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8044,7 +8044,7 @@ mapadrogi1890:
     place: przybyslaw
     place_name: Przybysław
     name: null
-    form: Пржибыславъ
+    form: Пржсьбы[?]-славъ.
     shows: hamlet
     shows_en: Hamlet
     shows_de: Weiler
@@ -8070,7 +8070,7 @@ mapadrogi1890:
     place: szetlewek
     place_name: Szetlewek
     name: null
-    form: Шетлевекъ
+    form: Шетлевекъ.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8096,7 +8096,7 @@ mapadrogi1890:
     place: swiatniki
     place_name: Świątniki
     name: null
-    form: Свентники
+    form: Свіонтнилій.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8122,7 +8122,7 @@ mapadrogi1890:
     place: kopojno
     place_name: Kopojno
     name: null
-    form: Копойно
+    form: Копойно.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8148,7 +8148,7 @@ mapadrogi1890:
     place: skokum
     place_name: Skokum
     name: null
-    form: Скокумъ
+    form: Скот[?]мъ
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8174,7 +8174,7 @@ mapadrogi1890:
     place: olesnica
     place_name: Oleśnica
     name: null
-    form: Олесьница
+    form: Олѣ[?]ина.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8200,7 +8200,7 @@ mapadrogi1890:
     place: ludwigslust
     place_name: Kolonia Ludwigslust (Mały Las)
     name: null
-    form: Колонія Людвигслюстъ
+    form: Ко. Людвигслустъ.
     shows: colony
     shows_en: Colony
     shows_de: Kolonie
@@ -8226,7 +8226,7 @@ mapadrogi1890:
     place: olchowo
     place_name: Kolonia Sophienthal (Olchowo)
     name: null
-    form: Колонія Софиенталь
+    form: К. Софіенталь.
     shows: colony
     shows_en: Colony
     shows_de: Kolonie
@@ -8252,7 +8252,7 @@ mapadrogi1890:
     place: tarszewo
     place_name: Kolonia Friedrichsfeld (Tarszewo)
     name: null
-    form: Колонія Фридрихсфельдъ
+    form: Кол. Фридрихсфельдъ.
     shows: colony
     shows_en: Colony
     shows_de: Kolonie
@@ -8278,7 +8278,7 @@ mapadrogi1890:
     place: wrabczynkowskie-holendry
     place_name: Wrąbczynkowskie Holendry
     name: null
-    form: Вромбчинковские Голендры
+    form: Хол. Вромбчинскіе
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -8304,7 +8304,7 @@ mapadrogi1890:
     place: pyzdry
     place_name: Pyzdry
     name: null
-    form: Пиздры
+    form: Пыздрыгъ
     shows: town
     shows_en: Town
     shows_de: Stadt
@@ -8330,7 +8330,7 @@ mapadrogi1890:
     place: bialobrzeg
     place_name: Białobrzeg
     name: null
-    form: Бялобржегъ
+    form: Бялобржегъ.
     shows: village
     shows_en: Village
     shows_de: Dorf

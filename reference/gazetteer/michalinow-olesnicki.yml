@@ -13,8 +13,13 @@ location:
   precision: surveyed
   lat: 52.13334
   lon: 17.906508
-  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Michalinów Oleśnicki, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Michalinów Oleśnicki (as it was part of Oleśnica Gmina) in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. *Hol. [Holendry] Emilienhain* (Reymann 1834). The Słownik geograficzny records it as a village, powiat słupecki.[^1]
+  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Michalinów Oleśnicki, gmina Zagórów, powiat słupecki,
+    województwo wielkopolskie, 62-410, Polska'
+text_en: Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a German Olęder colony by
+  Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children.
+  Renamed to Michalinów Oleśnicki (as it was part of Oleśnica Gmina) in 1891 as part of efforts by the Polish authorities
+  to remove traces of previous Prussian occupation. *Hol. [Holendry] Emilienhain* (Reymann 1834). The Słownik geograficzny
+  records it as a village, powiat słupecki.[^1]
 names:
 - form: Michalinów Oleśnicki
   year: null
@@ -44,7 +49,7 @@ maps:
   note: null
   label: reymann1834-017
 - map: mapadrogi1890
-  form: Эмилиенгейм
+  form: Емиліенхаинъ.
   note: null
   label: mapadrogi1890-044
 - map: richter1843

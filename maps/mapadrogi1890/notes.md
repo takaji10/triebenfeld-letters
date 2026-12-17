@@ -86,3 +86,21 @@ MapWarper 75560, made by the editor on 2026-12-13/14 on the map of record (11,00
 control points, `maps/mapadrogi1890/georef.yml`. Fit RMS 435 m (twelve points, one 968 m off); the 30 marks measured against it, RMS 478 m, against 463 m for a fit from the marks alone: the two methods tie, so the editor's points are used. Under the rule of 2026-12-13 the points make the fit and the
 marks are measured against it; `positions.yml` and `triebenfeld-maps/mapadrogi1890/georef.json` are made from it
 (docs/MAPS_UPDATE_PLAN.md).
+
+## The Russian forms read again (2026-12-17, the editor's request)
+
+The editor found that forms made by the first OCR did not match the lettering: *Колонія* was written before
+Адольфсбергъ and *Олендры* after Лазинскіе, though the map has neither word. All 38 labels were read again from
+enlarged strips of the original: two independent readers (Sonnet, blind to the old forms and to the Polish ones),
+then Claude, who opened every strip and the doubtful ones at 4 times. What the map really prints:
+
+- **Printed designations** (the map's own word, label `printed: true`): *Ко.* and *К.* (Колонія) before Вромбчинъ,
+  Ингельсфельд, Людвигслустъ and Софіенталь, *Кол.* before Фридрихсфельдъ; *Хол.* before Михалиново and
+  Вромбчинскіе and *Х.* before Лазинскіе (Холендры).
+- **No designation**: Адолфсбергъ (the type goes back to Olęder settlement, as before the Kolonia retype),
+  Емиліенхаинъ, Стара Хут[?]на and the rest.
+- **Spellings that differ from the first forms**: Загуровъ, Августиновъ, Ломовъ, Емиліенхаинъ, Поддіелъ, Нова вѣсь.
+- **Unsure** (low, with [?]): Косцюлковъ, Дрэжевиц[?], Лукомскіе будыъ, Ко. Ингельсфель[?]ъ, Стара Хут[?]на,
+  Осины[?], Мар[?]янтовъ, Пржсьбы[?]-славъ, Свіонтнилій, Скот[?]мъ, Олѣ[?]ина. Both readers differed on these too.
+- The first mark of the Wrąbczyn colony is *Ко.*, not *Кр.* as both readers had it: at 4 times it is the same
+  small *Ко.* as before Людвигслустъ.
