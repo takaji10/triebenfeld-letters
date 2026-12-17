@@ -18,12 +18,19 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       English, its office marks and the second hand's decree carry labels in the
       English, and the file number S. 3029 of page 0006_a2 moved from the petition into
       the office's marks. The audit script pipeline/review/voice_audit.py lists the
-      candidates in the other holdings (77 rows in 17 other holdings on 2026-12-17, most
-      in iharep74nr4680, oe1bu9454 and ihagrrep7cnr3709). Claude works through them one
-      holding at a time, opening each page image, with two independent readers for
-      anything read from an image, and puts each finding into the holding's voice files,
-      catchwords.yml and the English. No answer is needed from you; the pages that
-      cannot be settled from the image come back as a spot sheet.
+      candidates in the other holdings. The first sweep (2026-12-17) went through all 62
+      holdings: catchwords dropped in Nr. 4680, 3067, 3132 and the French letters of
+      III. HA MdA Nr. 12765; English voice labels added to 4680, 3132, 3570, 3705, 3709
+      and APP 53/71/0/-/57; margin notes set apart in the Prince's file (Oe 1 Bü 9454,
+      documents 179a and 285); the office's marks completed in Nr. 3570 and 3709. Three
+      audit rows are still open, and the lines the audit cannot find (a note with no
+      tell-tale words) need a look at the pages themselves: the Konin court books, the
+      Kalisz books and the older holdings have no readers' note files, so their
+      marginalia are found only if a pattern hits. Open items by page are in
+      docs/WORKING_NOTES.md, "The sweep of the other holdings for hands and catchwords".
+      Claude continues with the page images, two independent readers for anything read
+      from an image. No answer is needed from you; what cannot be settled from the image
+      comes back as a spot sheet.
       Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
 
 - [ ] **Rule on how a second writer's text looks and what it is called** (`t998-other-hands-look-and-names`, decision). A mock-up (shown to you 2026-12-17, page 0006_a2 of Nr. 1413) sets the main text plain

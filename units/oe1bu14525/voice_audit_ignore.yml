@@ -1,0 +1,10 @@
+# Looked at and settled (2026-12-17). `text` matches the start of a line.
+# The repeat "Kolno" across the page break is the sentence's own (EDITORIAL_RULES, "Catchwords": "mit Kolno. || Kolno grentzet" is not a catchword and stays).
+- page: "0145_b"
+  text: "selben die Donations Urkunde bald expedirt"
+  why: "In the middle of a sentence of the text; not a note (read from the transcription; the page not looked at for this line)."
+- check: "catchword"
+  page: "0037_a2"
+  why: "A word repeated across the page break that the sentence needs (\"mit Kolno. || Kolno grentzet\"): not a catchword (EDITORIAL_RULES)."
+- check: "english-join"
+  why: "The same repeat in the English (\"north upon Kolno || Kolno borders to\"): the sentence needs it."

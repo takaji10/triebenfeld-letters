@@ -1,0 +1,24 @@
+# Notes written in the margin of a letter, in the writer's own hand beside the text
+# (format: units/app5314550221/margin_notes.yml). Set apart so they do not run on
+# with the text they were written beside. The lines are ordinary text in corpus.txt,
+# where the transcription put them; each block is found by its first line.
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+# Found on the images, 2026-12-17 (voice audit): the two notes in the left margin of
+# 0342_a2 (document 179a) and the block of fourteen lines in the left margin of
+# 0515_b (document 285), which the transcription had written into the middle of
+# the main text. Other "NB" lines of the file stand in the text or at its foot, in
+# the writer's own hand; they are not margin notes.
+blocks:
+  - letter: '179a'
+    page: '0342_a2'
+    first: 'NB a 4 pct. 27920 rt.'
+    lines: 2
+  - letter: '179a'
+    page: '0342_a2'
+    first: 'NB kommt darauf an was rt'
+    lines: 2
+  - letter: '285'
+    page: '0515_b'
+    first: 'NB Leixner mit M. Bernhard habnen, genau'
+    lines: 14

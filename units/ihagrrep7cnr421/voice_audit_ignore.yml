@@ -1,0 +1,9 @@
+# Looked at and settled (2026-12-17). `text` matches the start of a line.
+# "Ad mandatum" is the chancery's "by order" formula (as in Nr. 1413, checked on the
+# image of 0002_a2 there); here not looked at on the images.
+- page: '0007_a2'
+  text: 'Ad mandatum.'
+  why: The "by order" formula, not looked at on the image.
+- page: '0017_a2'
+  text: 'ad mandatum.'
+  why: The "by order" formula, not looked at on the image.

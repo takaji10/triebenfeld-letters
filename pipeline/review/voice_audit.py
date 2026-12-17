@@ -176,6 +176,18 @@ def catchword_handled(unit_dir, text_tail):
     return False
 
 
+def ignored(unit_dir, check, page=None):
+    """True if units/<slug>/voice_audit_ignore.yml settles this kind of row (an entry with `check:`, and
+    `page:` for a catchword)."""
+    ig = os.path.join(unit_dir, 'voice_audit_ignore.yml')
+    if not os.path.isfile(ig):
+        return False
+    for e in yaml.safe_load(open(ig, encoding='utf-8')) or []:
+        if e.get('check') == check and (page is None or 'page' not in e or str(e['page']) == str(page)):
+            return True
+    return False
+
+
 def unit_findings(slug):
     unit_dir = os.path.join(UNITS, slug)
     pages = read_corpus(unit_dir)
@@ -196,10 +208,11 @@ def unit_findings(slug):
     ig = os.path.join(unit_dir, 'voice_audit_ignore.yml')
     if os.path.isfile(ig):
         for e in yaml.safe_load(open(ig, encoding='utf-8')) or []:
-            ignore.add((str(e['page']), str(e['text']).strip()))
+            if 'page' in e and 'text' in e:
+                ignore.add((str(e['page']), str(e['text']).strip()))
     for p in pages:
         for i, t in enumerate(p['lines']):
-            if not t.strip() or (p['page'], i) in cov or (p['page'], t.strip()) in ignore:
+            if not t.strip() or (p['page'], i) in cov or any(p['page'] == ip and t.strip().startswith(it) for ip, it in ignore):
                 continue
             for name, rx, maxw in PATTERNS:
                 if rx.search(t) and (maxw is None or len(t.split()) <= maxw):
@@ -224,7 +237,7 @@ def unit_findings(slug):
                     tags += 1
         if tags and pid not in voice_pages:
             rows.append(dict(check='reading-tag', doc=p['doc'] or '', page=pid, detail='%d tag line(s), no voice block' % tags))
-        if has_note and pid not in voice_pages:
+        if has_note and pid not in voice_pages and not ignored(unit_dir, 'note-file'):
             rows.append(dict(check='note-file', doc=p['doc'] or '', page=pid, detail='readers set marks apart, no voice block'))
 
     # catchwords: page to page within one document
@@ -244,6 +257,8 @@ def unit_findings(slug):
         if len(w) >= 2 and w2.startswith(w) and not text.strip().startswith('['):
             if catchword_handled(unit_dir, text):
                 continue
+            if ignored(unit_dir, 'catchword', a['page']):
+                continue
             rows.append(dict(check='catchword', doc=a['doc'] or '', page=a['page'],
                              detail='"%s" ends, "%s" begins the next page' % (text.strip()[-40:], lb[0][1].strip()[:40])))
 
@@ -254,7 +269,8 @@ def unit_findings(slug):
             docs.append(p['doc'])
     labels_found = {k: 0 for k in LABELS}
     for n, doc in enumerate(docs, 1):
-        tf = os.path.join(TRANS, '%s-%03d.yml' % (slug, n))
+        m_ = re.match(r'(\d+)([a-z]*)$', str(doc))
+        tf = os.path.join(TRANS, '%s-%03d%s.yml' % (slug, int(m_.group(1)), m_.group(2)) if m_ else '%s-%03d.yml' % (slug, n))
         if not os.path.isfile(tf):
             continue
         data = yaml.safe_load(open(tf, encoding='utf-8')) or {}
@@ -266,9 +282,17 @@ def unit_findings(slug):
             wx = re.findall(r"[A-Za-z\u00c0-\u017f']+", x)
             wy = re.findall(r"[A-Za-z\u00c0-\u017f']+", y)
             if wx and wy and wx[-1].lower() == wy[0].lower() and len(wx[-1]) >= 3 and wx[-1].lower() not in STOP_EN:
+                if ignored(unit_dir, 'english-join'):
+                    continue
                 rows.append(dict(check='english-join', doc=doc, page='doc page %d|%d' % (k + 1, k + 2),
                                  detail='"...%s" || "%s..."' % (' '.join(wx[-3:]), ' '.join(wy[:3]))))
+    skip_labels = False
+    ig = os.path.join(unit_dir, 'voice_audit_ignore.yml')
+    if os.path.isfile(ig):
+        skip_labels = any(e.get('check') == 'label-missing' for e in (yaml.safe_load(open(ig, encoding='utf-8')) or []))
     for kind, nb in n_blocks.items():
+        if skip_labels:
+            break
         if nb and kind in labels_found and labels_found[kind] < nb:
             rows.append(dict(check='label-missing', doc='', page='',
                              detail='%d %s block(s) in the voice file, %d English label(s)' % (nb, kind, labels_found[kind])))

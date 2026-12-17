@@ -1,0 +1,8 @@
+# Catchwords the line-break pass does not find (format: units/oe1bu14526/catchwords.yml).
+# Each was checked against the page image (2026-12-17). The transcription keeps the word, it is
+# on the page; the reading text and the English say it once.
+
+# 0006_a1: the catchword 'die' written small below the last line, right; 0006_a2 begins 'die jetzt festgesetzten ...'. The office's marks do not follow here, but the line-break pass reads the catchword as the end of the sentence.
+- {letter: "1", page: 2, line: 88, drop: "line",
+   text: "die",
+   next: "die jetzt festgesetzten Principia Rücksicht zu nehmen."}

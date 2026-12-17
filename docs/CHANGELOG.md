@@ -12,6 +12,14 @@ number S. 3029 of 0006_a2 moved to the office's marks, and the English given its
 second-hand block). To-do items t997 (the sweep of the other holdings) and t998 (how a second writer looks and is named).
 Nothing published.
 
+## 2026-12-17: the sweep of the other holdings for hands and catchwords
+
+All 62 holdings run through `pipeline/review/voice_audit.py` (82 candidates, 3 left open). Catchwords dropped in
+Nr. 4680, 3067, 3132 and III. HA MdA Nr. 12765 (`catchwords.yml`); English voice labels in 4680 (15), 3132, 3570, 3705,
+3709 and APP 53/71/0/-/57 (edited English or `english_corrections.yml`); the office's marks completed in Nr. 3570 and 3709
+(`office_notes.yml`); margin notes set apart in Oe 1 Bü 9454, documents 179a and 285 (`margin_notes.yml`, German and
+English). `voice_audit_ignore.yml` records the lines looked at and found to be the document's own. Nothing published.
+
 ## 2026-12-13: a search for disagreements between sources
 
 The pilot on the Prusimski and confiscation files (docs/DISCREPANCY_PLAN.md, reference/discrepancies.yml). The

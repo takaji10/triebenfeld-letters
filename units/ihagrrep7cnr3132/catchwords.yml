@@ -1,0 +1,9 @@
+# Catchwords the line-break pass does not find (format: units/oe1bu14526/catchwords.yml).
+#
+# 0014_a2 (document 8) ends "remittire ich De-" with "nen" written alone below
+# as the catchword; 0015_a1 begins "nenselben". The pass joined "De-" and "nen"
+# and the reading text said "nen" twice (checked against the image, 2026-12-17).
+# The transcription keeps the word, it is on the page.
+- {letter: "8", page: 1, line: 360, drop: "line",
+   text: "nen",
+   next: "nenselben hierbei die"}
