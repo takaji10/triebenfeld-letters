@@ -7498,7 +7498,7 @@ mapadrogi1890:
     place: drzewce
     place_name: Drzewce
     name: null
-    form: Дрэжевиц[?]
+    form: Дрэжевице
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -7706,7 +7706,7 @@ mapadrogi1890:
     place: anielewo
     place_name: Kolonia Ingelfingen (Anielewo)
     name: null
-    form: Ко. Ингельсфель[?]ъ
+    form: Ко. Ингелфингенъ
     shows: colony
     shows_en: Colony
     shows_de: Kolonie
@@ -7784,7 +7784,7 @@ mapadrogi1890:
     place: huta-trabczynska
     place_name: Huta Trąbczyńska
     name: null
-    form: Стара Хут[?]на.
+    form: Стара Хута.
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -7862,7 +7862,7 @@ mapadrogi1890:
     place: osiny
     place_name: Osiny
     name: null
-    form: Осины[?].
+    form: Осины.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8018,7 +8018,7 @@ mapadrogi1890:
     place: mariantow
     place_name: Mariantów
     name: null
-    form: Мар[?]янтовъ
+    form: Марянтовъ
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8044,7 +8044,7 @@ mapadrogi1890:
     place: przybyslaw
     place_name: Przybysław
     name: null
-    form: Пржсьбы[?]-славъ.
+    form: Пржыбы-славъ.
     shows: hamlet
     shows_en: Hamlet
     shows_de: Weiler
@@ -8096,7 +8096,7 @@ mapadrogi1890:
     place: swiatniki
     place_name: Świątniki
     name: null
-    form: Свіонтнилій.
+    form: Свіонтники.
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8148,7 +8148,7 @@ mapadrogi1890:
     place: skokum
     place_name: Skokum
     name: null
-    form: Скот[?]мъ
+    form: Скокумъ
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -8174,7 +8174,7 @@ mapadrogi1890:
     place: olesnica
     place_name: Oleśnica
     name: null
-    form: Олѣ[?]ина.
+    form: Олесница.
     shows: village
     shows_en: Village
     shows_de: Dorf

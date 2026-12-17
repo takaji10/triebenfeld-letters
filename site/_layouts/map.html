@@ -85,6 +85,30 @@ layout: default
     </section>
 
     {%- comment -%}
+      The windmills (the editor, 2026-12-17): marks on their own, belonging to no place, kept to follow the
+      windmills of the landscape from map to map.
+    {%- endcomment -%}
+    {%- assign n_mills = m.labels | where: "role", "windmill" | size %}
+    {%- if n_mills > 0 %}
+    <section class="map-marks map-windmills">
+      <h2>{{ t.map_windmills_h2 }}</h2>
+      <ol class="map-mark-list">
+      {%- for l in m.labels %}{% if l.role == 'windmill' %}
+        <li id="mark-{{ l.id }}" data-label="{{ l.id }}">
+          <span class="map-text">{{ t.map_windmill }}{% if l.form %} <em class="map-form" lang="{{ orig_lang }}">{{ l.form }}</em>{% endif %}{% if l.note %} <span class="map-note">&mdash; {{ l.note }}</span>{% endif %}</span>
+          <span class="map-chips">
+            <a class="map-chip" href="#{{ l.id }}" data-label="{{ l.id }}">{{ t.map_locate }}</a>
+            {%- if l.lat and l.lon %}
+            <a class="map-chip" href="https://www.openstreetmap.org/?mlat={{ l.lat }}&amp;mlon={{ l.lon }}#map=17/{{ l.lat }}/{{ l.lon }}" rel="noopener" title="OpenStreetMap">{{ t.map_today }}</a>
+            {%- endif %}
+          </span>
+        </li>
+      {%- endif %}{% endfor %}
+      </ol>
+    </section>
+    {%- endif %}
+
+    {%- comment -%}
       The boundary walk (where the map has one): the stamped letters of the
       adjoining-lands list marked on the sheet, and the stretches of the
       boundary, drawn (the polyline is on the map) or skipped (a stretch that
@@ -405,6 +429,10 @@ layout: default
 .map-mark-letter { border-radius: 0; border-color: #33628f; background: rgba(255, 255, 255, .75); }
 .map-mark-letter.is-on, .map-mark-letter:hover { background: #33628f; }
 .map-mark-letter:focus-visible { outline-color: #33628f; }
+/* a windmill: a diamond, in a third colour (the editor, 2026-12-17) */
+.map-mark-windmill { border-radius: 2px; transform: rotate(45deg); border-color: #1f6feb; background: rgba(255, 255, 255, .75); }
+.map-mark-windmill.is-on, .map-mark-windmill:hover { background: #1f6feb; }
+.map-mark-windmill:focus-visible { outline-color: #1f6feb; }
 /* the boundary walk's polylines over the map */
 .map-viewer { position: relative; }
 .map-boundary-canvas { position: absolute; inset: 0; pointer-events: none; z-index: 5; }

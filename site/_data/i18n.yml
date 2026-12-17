@@ -223,6 +223,8 @@ en:
   map_text_margin: On the sheet
   map_text_note: Note
   map_boundary_h2: The boundary walk
+  map_windmills_h2: Windmills
+  map_windmill: Windmill
   map_boundary_skipped: skipped (drawn in the sub-map)
   map_langs: Language
   map_lang_en: English
@@ -785,6 +787,8 @@ de:
   map_text_margin: Auf dem Blatt
   map_text_note: Anmerkung
   map_boundary_h2: Der Grenzverlauf
+  map_windmills_h2: Windmühlen
+  map_windmill: Windmühle
   map_boundary_skipped: übersprungen (in der Nebenkarte gezeichnet)
   map_langs: Sprache
   map_lang_en: Englisch

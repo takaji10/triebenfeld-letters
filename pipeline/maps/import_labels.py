@@ -31,7 +31,8 @@ SHOWS = {"village", "colony", "apiary", "brickworks", "school", "distillery", "m
          "cemetery", "other", "unknown"}
 LEGACY_SHOWS = {"water-mill": "mill", "windmill": "mill", "city": "town",
                 "road": "other", "church": "other", "unsure": "unknown"}
-# `role` is absent (a place label, the original kind) or "letter" / "boundary":
+# `role` is absent (a place label, the original kind) or "letter" / "boundary" / "windmill"
+# (a windmill: a point on its own, no place, the editor 2026-12-17):
 # the stamped letter of the adjoining-lands list (a point at the stamp) and a
 # stretch of the boundary walk (a trace from one letter to the next, or
 # skipped: true where the stretch is drawn in the sub-map). A letter keeps its
@@ -61,8 +62,13 @@ def validate(m, data, gaz, cems=frozenset()):
             errs.append(f"{where}: duplicate id")
         seen.add(lid)
         role = lb.get("role") or "place"
-        if role not in ("place", "letter", "boundary"):
-            errs.append(f"{where}: role {role!r} is not place, letter or boundary")
+        if role not in ("place", "letter", "boundary", "windmill"):
+            errs.append(f"{where}: role {role!r} is not place, letter, boundary or windmill")
+        elif role == "windmill":
+            if not lb.get("point"):
+                errs.append(f"{where}: a windmill needs its point")
+            if lb.get("trace") or lb.get("place") or lb.get("new_place") or lb.get("cemetery"):
+                errs.append(f"{where}: a windmill is a point on its own: no trace, place or cemetery")
         elif role == "letter":
             if not lb.get("letter"):
                 errs.append(f"{where}: a letter label needs its letter")
@@ -377,8 +383,8 @@ def main():
             g["maps"] = [i for i in g["maps"] if not (i.get("feature") and not i.get("label") and i.get("map") == key)]
             dump_yaml(path, g, header_of(path))
     for lb in labels:
-        if lb.get("role") in ("letter", "boundary"):
-            continue    # letters and stretches belong to the boundary walk, not to places
+        if lb.get("role") in ("letter", "boundary", "windmill"):
+            continue    # letters and stretches belong to the boundary walk, windmills to no place
         if lb["new_place"] and not lb["place"] and not lb.get("cemetery"):
             news.append(f"{lb['id']}: new place {lb['new_place']!r} (form {lb['form']!r})")
         if not lb["place"]:

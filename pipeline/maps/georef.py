@@ -140,6 +140,7 @@ def main():
             positions.append({"label": lb["id"], "place": lb.get("place"),
                               **({"cemetery": lb["cemetery"]} if lb.get("cemetery") else {}),
                               **({"feature": True} if lb.get("feature") else {}),
+                              **({"windmill": True} if lb.get("role") == "windmill" else {}),
                               "lon": round(float(lon0 + ll[0] / kx), 6), "lat": round(float(lat0 + ll[1] / ky), 6)})
         dump_yaml(map_dir(key) / "positions.yml", {"rms_m": round(rms, 2), "positions": positions},
                   POSITIONS_HEADER.format(key=key))

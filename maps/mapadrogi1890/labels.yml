@@ -122,13 +122,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Kościołków
 - id: mapadrogi1890-014
   role: place
   place: drzewce
   new_place: null
-  form: 'Дрэжевиц[?]'
+  form: Дрэжевице
   point: [4053, 9862]
   trace:
   - [3739, 9866]
@@ -142,7 +142,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Drzewce
 - id: mapadrogi1890-016
   role: place
@@ -284,13 +284,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Łukomskie Budy
 - id: mapadrogi1890-030
   role: place
   place: anielewo
   new_place: null
-  form: 'Ко. Ингельсфель[?]ъ'
+  form: Ко. Ингелфингенъ
   point: [3196, 10597]
   trace:
   - [2878, 10666]
@@ -307,7 +307,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Kolonia Ingelfingen
 - id: mapadrogi1890-032
   role: place
@@ -354,7 +354,7 @@ labels:
   role: place
   place: huta-trabczynska
   new_place: null
-  form: 'Стара Хут[?]на.'
+  form: Стара Хута.
   point: [4651, 10478]
   trace:
   - [4420, 10417]
@@ -368,7 +368,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Stara Huta
 - id: mapadrogi1890-038
   role: place
@@ -415,7 +415,7 @@ labels:
   role: place
   place: osiny
   new_place: null
-  form: 'Осины[?].'
+  form: Осины.
   point: [4593, 10083]
   trace:
   - [4352, 10103]
@@ -429,7 +429,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Osiny
 - id: mapadrogi1890-044
   role: place
@@ -535,7 +535,7 @@ labels:
   role: place
   place: mariantow
   new_place: null
-  form: 'Мар[?]янтовъ'
+  form: Марянтовъ
   point: [4981, 9978]
   trace:
   - [5022, 9987]
@@ -549,13 +549,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Mariantów
 - id: mapadrogi1890-056
   role: place
   place: przybyslaw
   new_place: null
-  form: 'Пржсьбы[?]-славъ.'
+  form: Пржыбы-славъ.
   point: [4710, 9937]
   trace:
   - [4732, 9941]
@@ -571,7 +571,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Przybysław
 - id: mapadrogi1890-058
   role: place
@@ -597,7 +597,7 @@ labels:
   role: place
   place: swiatniki
   new_place: null
-  form: Свіонтнилій.
+  form: Свіонтники.
   point: [5595, 9432]
   trace:
   - [5653, 9415]
@@ -611,7 +611,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Świątniki
 - id: mapadrogi1890-062
   role: place
@@ -637,7 +637,7 @@ labels:
   role: place
   place: skokum
   new_place: null
-  form: 'Скот[?]мъ'
+  form: Скокумъ
   point: [4768, 9259]
   trace:
   - [4642, 9309]
@@ -651,13 +651,13 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Skokum
 - id: mapadrogi1890-066
   role: place
   place: olesnica
   new_place: null
-  form: 'Олѣ[?]ина.'
+  form: Олесница.
   point: [4363, 9353]
   trace:
   - [4419, 9363]
@@ -671,7 +671,7 @@ labels:
   to: null
   n: null
   skipped: null
-  form_map_conf: low
+  form_map_conf: high
   form_standard: Oleśnica
 - id: mapadrogi1890-068
   role: place

@@ -6791,6 +6791,17 @@ other folder of theirs.
 - The Places map shows existing places only; places the gazetteer marks historical (status: historical, 49 now) stay off the map until the box "Show places that no longer exist" is ticked (the editor, 2026-12-17). The list is unchanged: former places stay in it, in italics.
 - The star of David is a balanced hexagram (two equal triangles about one centre); the first drawing was lopsided.
 
+- The editor cannot type Russian: where they correct a Cyrillic form on a spot sheet they use Latin stand-ins (e, y, k, s, ts...). Turn each into the Cyrillic letter it stands for, say which stand-ins were ambiguous (e may be е or ѣ, y may be у or ы), and check that no Latin letter is left in the form (2026-12-17, ru90-unsure).
+
+- Do not turn a doubtful Latin stand-in into an odd Cyrillic ending without asking: the editor's "Свіонтниkй" was meant as Свіонтники (the stray й was a typing slip). Where a conversion gives an unlikely word, offer the likelier reading in the report, never settle it silently (2026-12-17).
+
+## Windmill marks, and the labelling tool's auto-fill (the editor, 2026-12-17)
+
+- **A windmill is a label with `role: windmill`**: a point on its own, no place, no trace, no type; optional `form` (lettering printed beside the symbol) and `note`. The labelling page has "+ Windmill" (click the symbol; it is saved at the click and stays selected for lettering and note), a "Windmills" list, and a blue four-blade mark. `import_labels.py` validates it (point required; no place/trace/cemetery), cuts a crop around the symbol and keeps it out of the gazetteer; `georef.py` leaves it out of the fit and writes its lat/lon in `positions.yml` with `windmill: true`; the map page lists it under "Windmills" (Windmühlen) and shows a blue diamond on the sheet. Not yet built (offer): one page or layer that gathers every map's windmills by year, so that a windmill can be followed over time.
+- **Auto-fill of the type**: the printed designation in the form comes before the gazetteer's kind (Kol./Ко./К./Колонія → colony; Hol./Хол./Х./Holendry/Olędry → Olęder settlement; Fol./Ф./Folwark → folwark; Osada/Ус./G. → settlement; Gajówka → forester's house), shown as "from the printed designation". Ludwigslust's gazetteer kind was Olęder settlement; the editor says colony, so the entry is now colony (German colony), which supersedes the 2026-11 ruling that the German-named colonies are all Olędry for this entry.
+
+- Windmill mode (the editor, 2026-12-17): the "+ Windmill" button is a toggle; while on, every click on empty map marks a windmill and a click on a marked windmill selects it for lettering and note; pressing the button again or Esc turns it off. Starting any other label turns it off.
+
 ## Other hands and catchwords: the audit and the Nr. 1413 pilot (2026-12-17)
 
 - **`pipeline/review/voice_audit.py`** (free, reads files only) lists candidates for unmarked second voices, missing English labels and unhandled catchwords across every holding; output in `review/voice_audit/` (findings.csv, summary.md). It finds only what its patterns and the existing voice files show: a note with no tell-tale words, or a main text resuming after a note, is invisible to it, so a page-image pass still follows. Lines checked and found to be the document's own text are listed in `units/<slug>/voice_audit_ignore.yml` so they are not raised again.
