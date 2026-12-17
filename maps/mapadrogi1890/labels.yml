@@ -297,7 +297,7 @@ labels:
   - [3478, 10657]
   - [3478, 10656]
   height: 80
-  shows: oleder-settlement
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -477,7 +477,7 @@ labels:
   - [4440, 9690]
   - [4802, 9685]
   height: 80
-  shows: oleder-settlement
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -679,7 +679,7 @@ labels:
   - [4424, 9255]
   - [4945, 9185]
   height: 80
-  shows: oleder-settlement
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -699,7 +699,7 @@ labels:
   - [4339, 9045]
   - [4815, 8901]
   height: 80
-  shows: oleder-settlement
+  shows: colony
   note: null
   refs: null
   letter: null
@@ -725,7 +725,7 @@ labels:
   - [5726, 9064]
   - [5833, 9058]
   height: 80
-  shows: oleder-settlement
+  shows: colony
   note: null
   refs: null
   letter: null

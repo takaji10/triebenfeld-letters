@@ -500,9 +500,9 @@ ams1962:
     place_name: Imielanka
     name: null
     form: Kolonja Imielno
-    shows: hamlet
-    shows_en: Hamlet
-    shows_de: Weiler
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -7707,9 +7707,9 @@ mapadrogi1890:
     place_name: Kolonia Ingelfingen (Anielewo)
     name: null
     form: Колонія Ингельфингенъ
-    shows: oleder-settlement
-    shows_en: Olęder settlement
-    shows_de: Haulandsiedlung
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -7941,9 +7941,9 @@ mapadrogi1890:
     place_name: Kolonia Adolfsberg (Zalesie)
     name: null
     form: Колонія Адольфсбергъ
-    shows: oleder-settlement
-    shows_en: Olęder settlement
-    shows_de: Haulandsiedlung
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -8201,9 +8201,9 @@ mapadrogi1890:
     place_name: Kolonia Ludwigslust (Mały Las)
     name: null
     form: Колонія Людвигслюстъ
-    shows: oleder-settlement
-    shows_en: Olęder settlement
-    shows_de: Haulandsiedlung
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -8227,9 +8227,9 @@ mapadrogi1890:
     place_name: Kolonia Sophienthal (Olchowo)
     name: null
     form: Колонія Софиенталь
-    shows: oleder-settlement
-    shows_en: Olęder settlement
-    shows_de: Haulandsiedlung
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -8253,9 +8253,9 @@ mapadrogi1890:
     place_name: Kolonia Friedrichsfeld (Tarszewo)
     name: null
     form: Колонія Фридрихсфельдъ
-    shows: oleder-settlement
-    shows_en: Olęder settlement
-    shows_de: Haulandsiedlung
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -8541,9 +8541,9 @@ messtischblatt1940:
     place_name: Imielanka
     name: null
     form: Kol. Imielno
-    shows: hamlet
-    shows_en: Hamlet
-    shows_de: Weiler
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -16890,9 +16890,9 @@ reymann1834:
     place_name: Kolonia Ludwigslust (Mały Las)
     name: null
     form: Kolonia Ludwigslust
-    shows: oleder-settlement
-    shows_en: Olęder settlement
-    shows_de: Haulandsiedlung
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
