@@ -6,9 +6,24 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-57 open: 25 decision, 8 task, 16 claude, 8 waiting.
+58 open: 26 decision, 8 task, 16 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
+
+- [ ] **Rule how to label the fee notes and registry numbers on the address panels of the Prussian documents** (`t999-fee-and-registry-notes-label`, decision). Sixteen pages of two volumes of Prince Hohenlohe's papers (the grants of 1796 and 1797,
+      and the contracts by which he sold or let the estates) end with an address panel:
+      the address ("An den Herrn Fürsten zu Hohenlohe-Ingelfingen"), a short fee account
+      in a smaller hand than the address ("Taxe und Siegel 1 Rthl 2 Groschen, Stempel 6,
+      Mund 2, Insin 3"), a registry number ("No. 6219.") and sometimes the clerk's name
+      ("Schleyer"). They are now ordinary lines at the end of the document's text. They
+      are not the receiving office's marks, so the label "Written by the receiving
+      office:" that Nr. 3570 and others carry would be wrong for them; they are the
+      issuing office's, as far as the five pages looked at show. The pages are 0007_a2,
+      0022_a2, 0034_a2, 0062_a2, 0110_a1, 0117_b, 0127_b, 0129_b and 0141_b of Oe 1 Bü
+      14525 and 0064_a2, 0101_a1, 0109_b, 0123_b, 0138_b, 0153_a1 and 0159_a2 of Oe 1 Bü
+      14526 (checked on five of them, 2026-12-17). Claude has not changed them.
+      Options: Set them apart under a new label "Written by the issuing office:" (the address stays in the text) / Set them apart under the existing label "Written by the receiving office:" / Leave them in the text as they are / Something else
+      Concerns: [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
 
 - [ ] **Mark the other hands and the catchwords in the remaining manuscript holdings** (`t997-mark-other-hands-and-catchwords`, claude). Many manuscript pages carry writing in more than one hand (a decree or reply beside the
       letter, a note in the margin, the receiving office's marks), and some English

@@ -1007,3 +1007,6 @@ corrections:
 
 # Voice label, Nr. 3709 doc. 1 page 2 (2026-12-17)
 - {pad: ihagrrep7cnr3709-001, page: 2, find: "Copy. Received 16 June 1800. His Royal", replace: "Copy.\n\n[Written by the receiving office:]\n\nReceived 16 June 1800.\n\n[The document continues:]\n\nHis Royal", why: "the clerk's note of receipt, in a smaller hand than the copyist's (image checked 2026-12-17); set apart as office_notes.yml now does in the German"}
+
+# Voice label, Konin Gr.145 last page (2026-12-17)
+- {pad: app53170koningr145-001, page: 122, find: "[Seal of the court]\n\nRead (aloud) by Ubysz", replace: "[Seal of the court]\n\n[Written in another hand:]\n\nRead (aloud) by Ubysz", why: "\"Legit Ubysz\" stands apart at the lower left, below the strokes that cancel the blank space, in a lighter hand than the copyist's (image seen 2026-12-17); set apart as hand_notes.yml now does in the German"}
