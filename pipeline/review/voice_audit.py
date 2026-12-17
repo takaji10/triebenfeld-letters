@@ -55,8 +55,9 @@ LABELS = {
     'office': 'Written by the receiving office',
     'hand': 'Written in another hand',
     'margin': 'Written in the margin',
-    'sideways': 'Written sideways',
 }
+# Sideways text has no English label line (translate.py gives the translator
+# marks for office, margin and other-hand blocks only), so it is not checked.
 
 # Lines that usually belong to an office, a filing clerk or a decree.
 # (name, pattern, longest line in words that still counts; None = any length).
@@ -268,7 +269,7 @@ def unit_findings(slug):
                 rows.append(dict(check='english-join', doc=doc, page='doc page %d|%d' % (k + 1, k + 2),
                                  detail='"...%s" || "%s..."' % (' '.join(wx[-3:]), ' '.join(wy[:3]))))
     for kind, nb in n_blocks.items():
-        if nb and labels_found[kind] < nb:
+        if nb and kind in labels_found and labels_found[kind] < nb:
             rows.append(dict(check='label-missing', doc='', page='',
                              detail='%d %s block(s) in the voice file, %d English label(s)' % (nb, kind, labels_found[kind])))
     return rows, n_blocks, len(pages)
