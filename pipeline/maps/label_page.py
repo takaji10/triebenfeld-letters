@@ -39,6 +39,7 @@ on several lines starts; without it the lines are found by the rule in
 import_labels.split_lines (which the page's splitLines mirrors).
 """
 import json
+from datetime import datetime
 import shutil
 import sys
 from pathlib import Path
@@ -171,7 +172,7 @@ def main():
 def write_page(key):
     data = build_data(key)
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    html = TEMPLATE.replace("/*DATA*/null", blob).replace("%%TITLE%%", data["map"]["cited_as"])
+    html = TEMPLATE.replace("/*DATA*/null", blob).replace("%%TITLE%%", data["map"]["cited_as"]).replace("%%BUILT%%", datetime.now().strftime("%Y-%m-%d %H:%M"))
     out = ROOT / "review" / "maps" / key
     out.mkdir(parents=True, exist_ok=True)
     with open(out / "index.html", "w", encoding="utf-8", newline="\n") as f:
@@ -199,6 +200,7 @@ h2{font-size:13px;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.04e
 button{font:inherit;padding:3px 8px;margin:2px 2px 2px 0;border:1px solid #999;background:#fff;border-radius:3px;cursor:pointer}
 button:hover{background:#eee}
 button.on{background:#c0392b;color:#fff;border-color:#c0392b}
+#b-mill.on,#b-mill.on:hover{background:#0a3d91;color:#fff;border-color:#0a3d91;font-weight:600}
 button.danger{color:#a00}
 button.create{background:#c0392b;color:#fff;border-color:#c0392b;font-weight:600}
 button.create:disabled{opacity:.4;cursor:default}
@@ -234,6 +236,7 @@ kbd{background:#fff;border:1px solid #bbb;border-radius:3px;padding:0 4px;font-s
 <div id="panel">
   <h1>Label the map: <span id="mtitle"></span></h1>
   <div class="sub" id="msub"></div>
+  <div class="sub">Page built %%BUILT%% (if this is not the latest time, reload with Ctrl+F5)</div>
   <div><button id="b-turn">Turn 180&deg;</button><button id="b-save">Save</button><button id="b-load">Load</button><button id="b-reset" class="danger">Start from the saved file</button></div>
   <input type="file" id="fileinput" accept=".json,application/json" style="display:none">
   <details id="help"><summary>How to use this page</summary>
