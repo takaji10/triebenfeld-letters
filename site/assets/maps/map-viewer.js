@@ -95,11 +95,12 @@ better scan does not move them.
       if (!l.point) return;
       var lid = l.id;
       var d = document.createElement('div');
-      d.className = 'map-mark' + (l.role === 'letter' ? ' map-mark-letter' : '');
+      d.className = 'map-mark' + (l.role === 'letter' ? ' map-mark-letter' : '') + (l.role === 'windmill' ? ' map-mark-windmill' : '');
       d.setAttribute('role', 'button');
       d.setAttribute('tabindex', '0');
       var tip = l.name || l.form || '';
       if (l.role === 'letter' && l.letter && l.letter !== l.form) tip = l.letter;
+      if (l.role === 'windmill') tip = (document.documentElement.lang === 'de' ? 'Windmühle' : 'Windmill') + (l.form ? ' — ' + l.form : '');
       if (l.place_name && l.place_name !== l.form) tip += ' — ' + l.place_name;
       else if (l.name && l.form && l.name !== l.form) tip += ' — ' + l.form;
       d.setAttribute('data-tip', tip);

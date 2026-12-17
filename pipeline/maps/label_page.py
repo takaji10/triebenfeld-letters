@@ -246,14 +246,16 @@ kbd{background:#fff;border:1px solid #bbb;border-radius:3px;padding:0 4px;font-s
     <p><kbd>Esc</kbd> cancels the step in progress. <kbd>,</kbd> and <kbd>.</kbd> turn the map by 90&deg;. Click a ticked item, or a mark on the map, to look at a label again.</p>
     <p><b>The Place field matches without the Polish marks</b> (the editor's word, 2026-11-06): type <i>Trabczyn</i> and the page chooses <i>Trąbczyn</i> — the de-accented spellings are in the suggestions as you type, and a form written with its diacritics (<i>Wrąbczyn</i>) is filled in for you once the place is chosen. The form field takes whatever the map's lettering shows, diacritics included when the map has them.</p>
     <p><b>Changing a label already made:</b> click it in the list or on the map; change the <b>form</b>, the note, the type of place (its buttons) or the band (<kbd>[</kbd> <kbd>]</kbd>); then press the red <b>Save changes</b> (or <kbd>Enter</kbd> in the form or note field). Nothing is kept until then: the list and the map show the change once it is saved. <b>Cancel</b> (or <kbd>Esc</kbd>) puts the label back as it was. If you click elsewhere with changes not saved, the page asks whether to keep them. To put a wrong point or trace right, delete the label and mark it again.</p>
+    <p><b>Windmills</b> (the editor, 2026-12-17): press <b>+ Windmill</b>, then click the windmill's symbol on the map. A windmill belongs to no place: it is a mark on its own, kept so that windmills on the landscape can be followed from map to map. It is saved at the click and stays selected, so its lettering (if the map prints any beside it, for example Wiatrak or Wm.) and a note can be typed at once; <b>Save changes</b> keeps them. Press <b>+ Windmill</b> again for the next. A windmill's picture is cut around its symbol.</p>
     <p><b>The boundary walk</b> (where the map's texts carry the adjoining-lands list): <b>Mark the letters</b> — the letter to mark is shown in the box; click its stamp on the map, repeat (edit the letter in the box for a stamp the sequence doesn't name, <kbd>S</kbd> to leave one unmarked). <b>Walk the boundary</b> — each stretch of the list in order: trace the line from its first letter to its last (click the start, each bend, double-click the end), or <kbd>S</kbd> skips the stretch (a stretch drawn in the sub-map: skip it). Click a stretch in the list to draw it again.</p>
     <p>Your work is kept in this browser as you go. Press <b>Save</b> to download a file to bring into the edition.</p>
   </details>
   <div id="status"></div>
   <div id="counter"></div>
-  <div id="add"><button id="b-new">+ New label</button><div id="work" style="display:none"></div></div>
+  <div id="add"><button id="b-new">+ New label</button><button id="b-mill">+ Windmill</button><div id="work" style="display:none"></div></div>
   <h2>To find</h2><ul class="items" id="find"></ul>
   <h2>Other labels</h2><ul class="items" id="other"></ul>
+  <h2>Windmills</h2><ul class="items" id="mills"></ul>
   <div id="bwrap" style="display:none">
     <h2>Boundary walk</h2>
     <div><button id="b-letters">Mark the letters</button><button id="b-walk">Walk the boundary</button></div>
@@ -353,6 +355,7 @@ function normLabel(l){
     trace:(l.trace&&l.trace.length)?l.trace.map(function(p){return [rnd(p[0]),rnd(p[1])];}):null};
   if(o.trace&&l.breaks&&l.breaks.length) o.breaks=l.breaks.map(rnd);
   if(role==="letter"){ o.letter=l.letter||null; o.shows=null; o.height=null; }
+  else if(role==="windmill"){ o.shows=null; o.height=null; }   // a mark on its own, no place (the editor, 2026-12-17)
   else if(role==="boundary"){
     o.from=l.from||null; o.to=l.to||null; o.n=(l.n!=null)?String(l.n):null;
     if(l.skipped) o.skipped=true;
@@ -395,7 +398,7 @@ function refreshShowsDisplay(){
   // trace): the type the gazetteer fills in must show at once, not only in the
   // label (the editor's report, 2026-11-14: Trąbczyn and Nowa Wieś "unsure", now "unknown")
   var n=$("shows-now"); if(!n||!cur) return;
-  n.innerHTML='What the map shows here: <b>'+esc(cur.shows)+'</b>'+(cur.autoShows?' <span class="small">(from the gazetteer)</span>':'');
+  n.innerHTML='What the map shows here: <b>'+esc(cur.shows)+'</b>'+(cur.autoShows?' <span class="small">(from '+(cur.autoWhy||'the gazetteer')+')</span>':'');
   var b=$("shows-btns"); if(b) Array.prototype.forEach.call(b.querySelectorAll("button"),function(x){ x.className=(x.dataset.code===cur.shows?"on":""); });
   setStatus(stepText());
 }
@@ -504,6 +507,17 @@ function upOf(ln){
 function traceOf(l){ return (l===cur && step==="trace") ? tmp : l.trace; }
 function linesOf(l){ return (l===cur && step==="trace") ? splitLines(tmp,tmpBreaks) : splitLines(l.trace,l.breaks); }
 
+// a windmill: four blades round a hub, blue so that it is told from a place's red mark
+function drawMill(s,sel){
+  ctx.save(); ctx.translate(s[0],s[1]);
+  ctx.lineCap="round";
+  ctx.strokeStyle="#fff"; ctx.lineWidth=sel?6:5; ctx.beginPath();
+  [[-9,-9,9,9],[-9,9,9,-9]].forEach(function(b){ctx.moveTo(b[0],b[1]);ctx.lineTo(b[2],b[3]);}); ctx.stroke();
+  ctx.strokeStyle=sel?"#0a58ff":"#1f6feb"; ctx.lineWidth=sel?3:2.5; ctx.beginPath();
+  [[-9,-9,9,9],[-9,9,9,-9]].forEach(function(b){ctx.moveTo(b[0],b[1]);ctx.lineTo(b[2],b[3]);}); ctx.stroke();
+  ctx.beginPath(); ctx.arc(0,0,3,0,7); ctx.fillStyle="#fff"; ctx.fill(); ctx.stroke();
+  ctx.restore();
+}
 function drawLabel(l,selected){
   var tr=traceOf(l);
   var isB=roleOf(l)==="boundary";
@@ -541,9 +555,12 @@ function drawLabel(l,selected){
   var anchor=null;
   if(l.point){
     var s=i2s(l.point); anchor=s;
+    if(roleOf(l)==="windmill"){ drawMill(s,selected); }
+    else {
     ctx.beginPath(); ctx.arc(s[0],s[1],6,0,7);
     ctx.fillStyle=selected?"#ff2a14":"#d63b2f"; ctx.fill();
     ctx.strokeStyle="#fff"; ctx.lineWidth=selected?2:1; ctx.stroke();
+    }
   } else if(tr&&tr.length){ anchor=i2s(tr[0]); }
   if(!selected && l.form && anchor){
     ctx.font="12px system-ui,Arial"; ctx.lineWidth=3; ctx.strokeStyle="rgba(255,255,255,.9)";
@@ -567,6 +584,11 @@ function stepText(){
   if(cur.role==="letter"){
     if(step==="point") return who+"Click the stamp <b>"+esc(cur.letter)+"</b> on the map (<kbd>S</kbd> leaves it unmarked).";
     return who+"Saved. Use the buttons below to change it.";
+  }
+  if(cur.role==="windmill"){
+    if(step==="point") return "Click the windmill's symbol on the map.";
+    if(isDirty()) return who+"Changed, <b>not saved yet</b>: press <b>Save changes</b>, or <b>Cancel</b> to put it back.";
+    return "Windmill marked. Type the lettering beside it (if any) and a note, then <b>Save changes</b>; or press <b>+ Windmill</b> for the next.";
   }
   if(cur.role==="boundary"){
     if(step==="trace") return who+"Trace the boundary line from <b>"+esc(cur.from)+"</b> to <b>"+esc(cur.to)+"</b>: click its start, each bend, double-click its end (or Enter). <kbd>S</kbd> skips this stretch (it stays on the record as skipped)."+traceInfo();
@@ -597,12 +619,25 @@ function printedBox(){
   return '<label class="f featrow" id="f-printed-row"><input type="checkbox" id="f-printed"'+(cur.printed?' checked':'')+'> The map prints the kind of place (Kol., Hol., Osada, Folwark, Колонія ...)</label>';
 }
 function curHeading(){ return cur&&cur.place?headingOf[cur.place]:(cur&&cur.cemetery?cemTitle[cur.cemetery]:null); }
+// What a printed designation says the place is (the editor, 2026-12-17): where the map prints the kind with the name
+// the label keeps that kind, so the type is filled in from the designation before the gazetteer's kind.
+function designationShows(form){
+  var f=" "+form+" ";
+  if(/(^|\s)(Kol|Kolonia|Kolonja|Kolonie|Кол|Колон|Ко|К)\.?(?=\s)|Колонія/.test(f)) return "colony";
+  if(/(^|\s)(Hol|Chol|Хол|Х)\.(?=\s)|(^|\s)(Holendry|Cholendry|Olędry|Haulanderei|Hauländerei)(?=\s)|Олендры|Голендры/.test(f)) return "oleder-settlement";
+  if(/(^|\s)(Fol|Vw|Ф)\.(?=\s)|(^|\s)Folwark(?=\s)/.test(f)) return "folwark";
+  if(/(^|\s)Osada(?=\s)|(^|\s)(Ус)\.(?=\s)|(^|\s)G\.(?=\s)/.test(f)) return "settlement";
+  if(/(^|\s)Gajówka(?=\s)/.test(f)) return "foresters-house";
+  return null;
+}
 function autoShowsFor(slug){
   // The type of place from the gazetteer's kind (the editor's word, 2026-10-31).
   // A type the editor chose by hand is never overwritten.
   if(!cur||!slug||cur.showsTouched||cur.feature) return;
+  var ds=designationShows(cur.form||"");   // the map's own printed word comes before the gazetteer's kind
+  if(ds){ cur.shows=ds; cur.autoShows=true; cur.autoWhy="the printed designation"; return; }
   var s=KIND2SHOWS[kindOf[slug]];
-  if(s){ cur.shows=s; cur.autoShows=true; }
+  if(s){ cur.shows=s; cur.autoShows=true; cur.autoWhy=null; }
 }
 
 // ---------- panel ----------
@@ -629,6 +664,15 @@ function render(){
     li.innerHTML='<div class="t">'+esc(l.form||"(no form)")+'</div><div class="h">'+esc(l.place?headingOf[l.place]:(l.cemetery?cemTitle[l.cemetery]+" (cemetery)":l.new_place?"new place: "+l.new_place:"no place"))+(l.shows?" · "+esc(l.shows):"")+(l.feature?" · feature":"")+'</div>';
     li.onclick=function(){selectLabel(l);};
     o.appendChild(li);
+  });
+  var ml=$("mills"); ml.innerHTML="";
+  var mills=labels.filter(function(l){return roleOf(l)==="windmill";});
+  if(!mills.length) ml.innerHTML='<li class="h" style="cursor:default">none marked yet</li>';
+  mills.forEach(function(l,i){
+    var li=document.createElement("li"); li.className="done"+(cur===l?" sel":"");
+    li.innerHTML='<div class="t">Windmill '+(i+1)+(l.form?" · "+esc(l.form):"")+'</div><div class="h">'+esc(l.note||"")+'</div>';
+    li.onclick=function(){selectLabel(l); goTo(l);};
+    ml.appendChild(li);
   });
   renderBoundary();
   setStatus(stepText());
@@ -667,6 +711,8 @@ function renderWork(){
   if(role==="letter"){
     h+='<label class="f">The stamp being marked (edit if need be)</label><input id="f-letter" list="letterlist" value="'+esc(cur.letter||"")+'" autocomplete="off">';
     h+='<div class="small">Click the stamp on the map. <kbd>S</kbd> leaves it unmarked.</div>';
+  } else if(role==="windmill"){
+    h+='<div class="step"><b>Windmill</b> (a mark on its own, no place)</div>';
   } else if(role==="boundary"){
     h+='<div class="step">Stretch <b>'+esc(cur.from)+' → '+esc(cur.to)+'</b>'+(cur.n?' (row '+esc(cur.n)+')':'')+'</div>';
     h+='<div class="small">'+esc(pairDesc(cur.n))+'</div>';
@@ -688,7 +734,7 @@ function renderWork(){
       // choosing another type than the gazetteer's swapped in a second row
       // of buttons that saved the label at the next click and moved on to
       // the next place, so the label seemed to vanish.
-      h+='<div class="step" id="shows-now">What the map shows here: <b>'+esc(cur.shows)+'</b>'+(cur.autoShows?' <span class="small">(from the gazetteer)</span>':'')+'</div>';
+      h+='<div class="step" id="shows-now">What the map shows here: <b>'+esc(cur.shows)+'</b>'+(cur.autoShows?' <span class="small">(from '+(cur.autoWhy||'the gazetteer')+')</span>':'')+'</div>';
       h+='<div class="shows" id="shows-btns">';
       SHOWS.forEach(function(s){ h+='<button data-act="setshows" data-code="'+s[1]+'" class="'+(cur.shows===s[1]?"on":"")+'">'+esc(s[2])+'</button>'; });
       h+='</div>';
@@ -699,10 +745,14 @@ function renderWork(){
       h+='</div>';
     }
   }
+  if(role==="windmill") h+='<label class="f">Lettering beside the symbol, as printed (optional, e.g. Wiatrak, Wm.)</label><input id="f-form" value="'+esc(cur.form)+'">';
   h+='<label class="f">Note (optional)</label><input id="f-note" value="'+esc(cur.note||"")+'">';
   if(!isDraft && step===null){
     if(role==="letter"){
       h+='<div><button data-act="goto">Go to</button><button data-act="redopoint">Redo point</button><button data-act="delete" class="danger">Delete label</button></div>';
+    } else if(role==="windmill"){
+      h+='<div><button data-act="goto">Go to</button><button data-act="redopoint">Redo point</button><button data-act="delete" class="danger">Delete windmill</button></div>';
+      h+='<div><button data-act="canceledit">Cancel</button><button id="b-savechg" data-act="savechg" class="create"'+(isDirty()?'':' disabled')+'>Save changes</button></div>';
     } else if(role==="boundary"){
       h+='<div class="small">'+(cur.skipped?'<b>Skipped</b>'+(cur.trace?'':' — no line drawn'):'Line drawn'+(cur.trace?' ('+cur.trace.length+' points)':''))+'</div>';
       h+='<div><button data-act="goto">Go to</button><button data-act="redotrace">'+(cur.skipped?'Draw the line':'Redo the line')+'</button><button data-act="delete" class="danger">Delete label</button></div>';
@@ -768,6 +818,10 @@ function renderWork(){
   if(pb) pb.onchange=function(){ if(pb.checked) cur.printed=true; else delete cur.printed; if(!isDraft) updateDirty(); };
   var fm=$("f-form"); if(fm) fm.oninput=function(){cur.form=fm.value;fm.dataset.auto="";
     if(role==="place" && !cur.feature && PRINTED_RX.test(fm.value) && !cur.printed){ cur.printed=true; if(pb) pb.checked=true; }
+    if(role==="place" && isDraft && !cur.feature && !cur.showsTouched){
+      var ds=designationShows(fm.value);
+      if(ds){ cur.shows=ds; cur.autoShows=true; cur.autoWhy="the printed designation"; refreshShowsDisplay(); }
+    }
     if(!isDraft)updateDirty();};
   var nt=$("f-note"); if(nt) nt.oninput=function(){cur.note=nt.value||null;if(!isDraft)updateDirty();};
   Array.prototype.forEach.call(w.querySelectorAll("button"),function(b){
@@ -813,6 +867,7 @@ function nextUndone(){
 function finishDraft(){
   cur.id=nextFree();
   if(cur.role==="letter"){ cur.form=cur.letter||""; }
+  else if(cur.role==="windmill"){ cur.form=cur.form||""; }
   else if(cur.role==="boundary"){ cur.form=cur.form||(cur.from&&cur.to?cur.from+"–"+cur.to:""); }
   else if(!cur.form){ cur.form=cur.place?headingOf[cur.place]:(cur.new_place||""); }
   delete cur.fromItem; delete cur._placeText;
@@ -820,6 +875,7 @@ function finishDraft(){
   var wasWalk=walkIndex;
   var l=normLabel(cur); labels.push(l); persist();
   cur=null; isDraft=false; step=null; walkIndex=-1;
+  if(wasRole==="windmill"){ selectLabel(l); setStatus(stepText()); return; }   // stays selected: lettering and note can be typed at once
   if(wasRole==="boundary"){
     if(wasWalk>=0) advanceWalk();
     else render();
@@ -850,6 +906,12 @@ function firstUndonePair(){
 function guardDraft(){
   if(!(cur&&isDraft)) return true;
   return confirm("Discard the label being made?");
+}
+function startWindmill(){
+  if(!guardDraft()) return;
+  leaveEdit();
+  newDraft({role:"windmill",form:""});
+  render();
 }
 function startLetters(){
   if(!BOUNDARY||!guardDraft()) return;
@@ -920,7 +982,7 @@ function isTypeKey(k){
 function setPoint(p){
   cur.point=p;
   if(isDraft){
-    if(cur.role==="letter"){ finishDraft(); return; }
+    if(cur.role==="letter"||cur.role==="windmill"){ if(!p){ return; } finishDraft(); return; }
     step="trace"; resetTmp();
   } else { step=null; persist(); }
   render();
@@ -1071,7 +1133,7 @@ document.addEventListener("keydown",function(e){
     if(!isDraft){ render(); return; }   // the panel's height and the Save changes button follow
     setStatus(stepText()); draw(); return;
   }
-  if(step==="point"&&lk==="n"&&cur.role!=="letter"){setPoint(null);return;}
+  if(step==="point"&&lk==="n"&&cur.role!=="letter"&&cur.role!=="windmill"){setPoint(null);return;}
   if(step==="point"&&cur.role==="letter"&&lk==="s"){cancelStep();return;}
   if(step==="trace"){
     if(k==="Enter"){e.preventDefault();endTrace();return;}
@@ -1098,6 +1160,7 @@ function rotateBy(d){ viewer.viewport.setRotation(viewer.viewport.getRotation()+
 document.addEventListener("click",function(e){ if(e.target.tagName==="BUTTON") e.target.blur(); });
 $("b-turn").onclick=function(){rotateBy(180);};
 $("b-new").onclick=startNew;
+$("b-mill").onclick=startWindmill;
 $("b-letters").onclick=startLetters;
 $("b-walk").onclick=startWalk;
 function stamp(){

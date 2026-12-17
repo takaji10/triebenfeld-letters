@@ -313,3 +313,7 @@ begins "uncertain" (`note_de` for the German).
 
 - The editor: "Please use the MapWarper files for fitting all maps, because with those I have used very precise coordinates for matching - the labeling I've been doing is just to show the general location of a place." So a map's fit takes its MapWarper points; label marks never move a fit, they are only measured against it. Marks fit a map only while it has no MapWarper georeference (today: none with marks that the editor has georeferenced).
 - When a map comes in, and when a `.kml` appears beside an original on J: (check the folder), set `mapwarper:` in reference/maps.yml and run mapwarper.py and georef.py. If the upload is another copy of the image (crop, scale, rotation), name it `mapwarper_image` with a `mapwarper_fit` (Łukom 1766 is the rotated case) instead of leaving the points out.
+
+### Windmills
+
+A windmill is marked with "+ Windmill" on the labelling page (a point, no place). See WORKING_NOTES, "Windmill marks". Windmills are kept in the map's labels.yml like any mark (role: windmill) and their ground positions come out in positions.yml.
