@@ -246,7 +246,7 @@ kbd{background:#fff;border:1px solid #bbb;border-radius:3px;padding:0 4px;font-s
     <p><kbd>Esc</kbd> cancels the step in progress. <kbd>,</kbd> and <kbd>.</kbd> turn the map by 90&deg;. Click a ticked item, or a mark on the map, to look at a label again.</p>
     <p><b>The Place field matches without the Polish marks</b> (the editor's word, 2026-11-06): type <i>Trabczyn</i> and the page chooses <i>Trąbczyn</i> — the de-accented spellings are in the suggestions as you type, and a form written with its diacritics (<i>Wrąbczyn</i>) is filled in for you once the place is chosen. The form field takes whatever the map's lettering shows, diacritics included when the map has them.</p>
     <p><b>Changing a label already made:</b> click it in the list or on the map; change the <b>form</b>, the note, the type of place (its buttons) or the band (<kbd>[</kbd> <kbd>]</kbd>); then press the red <b>Save changes</b> (or <kbd>Enter</kbd> in the form or note field). Nothing is kept until then: the list and the map show the change once it is saved. <b>Cancel</b> (or <kbd>Esc</kbd>) puts the label back as it was. If you click elsewhere with changes not saved, the page asks whether to keep them. To put a wrong point or trace right, delete the label and mark it again.</p>
-    <p><b>Windmills</b> (the editor, 2026-12-17): press <b>+ Windmill</b>, then click the windmill's symbol on the map. A windmill belongs to no place: it is a mark on its own, kept so that windmills on the landscape can be followed from map to map. It is saved at the click and stays selected, so its lettering (if the map prints any beside it, for example Wiatrak or Wm.) and a note can be typed at once; <b>Save changes</b> keeps them. Press <b>+ Windmill</b> again for the next. A windmill's picture is cut around its symbol.</p>
+    <p><b>Windmills</b> (the editor, 2026-12-17): press <b>+ Windmill</b> (the button stays on: every click on empty map marks one more windmill, until you press it again or Esc), then click each windmill's symbol on the map. A windmill belongs to no place: it is a mark on its own, kept so that windmills on the landscape can be followed from map to map. It is saved at the click. To give one lettering (if the map prints any beside it, for example Wiatrak or Wm.) or a note, click it (it is selected) and type, then <b>Save changes</b>. A windmill's picture is cut around its symbol.</p>
     <p><b>The boundary walk</b> (where the map's texts carry the adjoining-lands list): <b>Mark the letters</b> — the letter to mark is shown in the box; click its stamp on the map, repeat (edit the letter in the box for a stamp the sequence doesn't name, <kbd>S</kbd> to leave one unmarked). <b>Walk the boundary</b> — each stretch of the list in order: trace the line from its first letter to its last (click the start, each bend, double-click the end), or <kbd>S</kbd> skips the stretch (a stretch drawn in the sub-map: skip it). Click a stretch in the list to draw it again.</p>
     <p>Your work is kept in this browser as you go. Press <b>Save</b> to download a file to bring into the edition.</p>
   </details>
@@ -580,6 +580,7 @@ function draw(){
 function setStatus(t,bad){ var s=$("status"); s.innerHTML=t; s.style.background=bad?"#fde0dc":"#fff8d8"; }
 function stepText(){
   var who=cur?("<b>"+esc(cur.form||curHeading()||"new label")+"</b>: "):"";
+  if(!cur&&millMode) return "Windmill mode: click each windmill's symbol on the map. Press <b>Windmill mode</b> again (or Esc) to stop.";
   if(!cur) return "Choose a place from the list, or press + New label.";
   if(cur.role==="letter"){
     if(step==="point") return who+"Click the stamp <b>"+esc(cur.letter)+"</b> on the map (<kbd>S</kbd> leaves it unmarked).";
@@ -839,6 +840,7 @@ function renderWork(){
 
 // ---------- the work ----------
 function newDraft(base){
+  if(millMode){ millMode=false; var mb=$("b-mill"); if(mb){ mb.className=""; mb.textContent="+ Windmill"; } }
   cur=Object.assign({id:nextFree(),place:null,new_place:null,form:"",point:null,trace:null,height:80,shows:"unknown",note:null},base||{});
   isDraft=true;
   step=(cur.role==="boundary")?"trace":"point";
@@ -907,11 +909,23 @@ function guardDraft(){
   if(!(cur&&isDraft)) return true;
   return confirm("Discard the label being made?");
 }
-function startWindmill(){
-  if(!guardDraft()) return;
-  leaveEdit();
-  newDraft({role:"windmill",form:""});
+// Windmill mode (the editor, 2026-12-17): the button stays on, and every click on empty map marks a windmill,
+// until the button is pressed again (or Esc). A click on a windmill already marked selects it, for its lettering and note.
+var millMode=false;
+function setMill(on){
+  if(on&&!millMode){ if(!guardDraft()) return; leaveEdit(); cur=null; isDraft=false; step=null; resetTmp(); }
+  millMode=on;
+  var b=$("b-mill"); if(b){ b.className=on?"on":""; b.textContent=on?"Windmill mode: on (press to stop)":"+ Windmill"; }
   render();
+}
+function startWindmill(){ setMill(!millMode); }
+function addMill(p){
+  if(cur&&!isDraft) leaveEdit();
+  cur=null; step=null; editOrig=null;
+  labels.push(normLabel({id:nextFree(),role:"windmill",point:p,form:""})); persist();
+  render();
+  var n=labels.filter(function(l){return roleOf(l)==="windmill";}).length;
+  setStatus("Windmill "+n+" marked. Click the next one, or press <b>Windmill mode</b> again to stop. Click a marked windmill to give it lettering or a note.");
 }
 function startLetters(){
   if(!BOUNDARY||!guardDraft()) return;
@@ -1074,6 +1088,11 @@ function segDist(p,a,b){
 viewer.addHandler("canvas-click",function(e){
   if(!e.quick) return;
   e.preventDefaultAction=true;
+  if(millMode && (!cur||(step===null&&!isDraft))){
+    var hm=hit(e.position);
+    if(hm&&roleOf(hm)==="windmill") selectLabel(hm); else addMill(s2i(e.position));
+    return;
+  }
   if(cur&&step==="point"){ setPoint(s2i(e.position)); }
   else if(cur&&step==="trace"){
     if(pendingBreak){ if(tmp.length) tmpBreaks.push(tmp.length); pendingBreak=false; }
@@ -1123,6 +1142,7 @@ document.addEventListener("keydown",function(e){
   if(k===","){rotateBy(-90);return;}
   if(k==="."){rotateBy(90);return;}
   if(k==="Escape"){
+    if(millMode && (!cur||(!isDraft&&step===null&&!isDirty()))){ cur=null; step=null; editOrig=null; setMill(false); return; }
     if(cur && !isDraft && step===null){ act("canceledit"); }   // nothing in progress: the label put back as it was and released
     else cancelStep();
     return;
