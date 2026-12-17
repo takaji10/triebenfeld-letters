@@ -146,7 +146,7 @@
 
   /* ---------------- the map ---------------- */
   var map = null, markers = {}, layer = null;
-  var tierOn = { tier1: true, tier2: true }, groupOn = {};
+  var tierOn = { tier1: true, tier2: true }, groupOn = {}, histOn = false;
   var ICONS = {
     town: 'M4 20V9l5-3v14M9 20V4l6 3v13M15 20v-8l5 2v6M3 20h18',
     village: 'M4 11l8-6 8 6M6 10v9h12v-9M10 19v-5h4v5',
@@ -195,6 +195,7 @@
     var t = e.target;
     if (t.dataset.tier) tierOn[t.dataset.tier] = t.checked;
     if (t.dataset.group) groupOn[t.dataset.group] = t.checked;
+    if (t.dataset.hist) histOn = t.checked;
     if (t.dataset.cem) setCems(t.checked);
     updateMap();
   });
@@ -212,7 +213,7 @@
     if (!map) return;
     Object.keys(markers).forEach(function (slug) {
       var m = markers[slug], p = bySlug[slug];
-      var on = visible[slug] && tierOn[p.tier] && groupOn[p.group];
+      var on = visible[slug] && tierOn[p.tier] && groupOn[p.group] && (histOn || !p.historical);
       if (on && !layer.hasLayer(m)) layer.addLayer(m);
       if (!on && layer.hasLayer(m)) layer.removeLayer(m);
     });
