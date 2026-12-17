@@ -6764,3 +6764,9 @@ other folder of theirs.
 - **A cemetery is never a gazetteer place** (2026-12-16; `zagorow-cemetery` was missed when the survey's ten became sections). Outside the survey, give the place's entry `cemetery_en`/`cemetery_de`; mark it on maps as a feature of the place.
 
 - **Putting a labelled map on the site** (2026-12-16): set `in_project: true`; the map needs a `year` (map_pages.py and search_indexes.py read it). Before a place's type on the Places page is changed, the editor settles the places with differing map types on a sheet (review/maps/types-1/).
+
+## Place types: the editor's rules (2026-12-17)
+
+- A village that Hohenlohe established is a **colony**. The gazetteer's village/hamlet/isolated dwellings come from the editor's check of each place against OpenStreetMap and may stand as it is.
+- Wrąbczynkowskie Holendry and Huta Trąbczyńska were Olęder colonies (Olęder settlement), Michalinów Trąbczyński appears to have been one; Adamierz, Bukowe, Czarnybród, Grądzeń, Koszelewska Łąka and Studzianka may have been at some point, which is not their main designation.
+- The editor believes all Olęder settlements and folwarks were done away with at one point, perhaps with the peasant emancipation of the 1860s/70s, and became ordinary hamlets or villages. Not verified; do not write it into an entry as fact.
