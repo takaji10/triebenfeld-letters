@@ -1306,9 +1306,9 @@ ams1962:
     place_name: Rogal
     name: null
     form: Gajówka Rogal
-    shows: hamlet
-    shows_en: Hamlet
-    shows_de: Weiler
+    shows: foresters-house
+    shows_en: Forester's house
+    shows_de: Försterhaus
     feature: false
     note: null
     doubt_en: null
@@ -4974,9 +4974,9 @@ hohensalza1942:
     place_name: Michalinów Trąbczyński
     name: null
     form: Hol. Michalinów
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     feature: false
     note: null
     doubt_en: null
@@ -8593,9 +8593,9 @@ messtischblatt1940:
     place_name: Łazińskie Olędry
     name: null
     form: Łazińska Kolonja
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -16760,9 +16760,9 @@ reymann1834:
     place_name: Huta Trąbczyńska
     name: null
     form: Stara Huta Olędry
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: oleder-settlement
+    shows_en: Olęder settlement
+    shows_de: Haulandsiedlung
     feature: false
     note: null
     doubt_en: null
@@ -19750,9 +19750,9 @@ slupca1957:
     place_name: Łazińskie Olędry
     name: null
     form: Łazińska Kolonia
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
     feature: false
     note: null
     doubt_en: null
@@ -21705,9 +21705,9 @@ trojwiorstowki1880:
     place_name: Dziadolina
     name: null
     form: G. Diadolina
-    shows: unknown
-    shows_en: Unknown
-    shows_de: Unbekannt
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
     feature: false
     note: null
     doubt_en: null
@@ -22563,9 +22563,9 @@ trojwiorstowki1880:
     place_name: Imielanka
     name: null
     form: G. Jmelno
-    shows: hamlet
-    shows_en: Hamlet
-    shows_de: Weiler
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
     feature: false
     note: null
     doubt_en: null
@@ -24436,9 +24436,9 @@ trojwiorstowkiloc:
     place_name: Nowa Wieś
     name: null
     form: Ф. Нова Вѣсь
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
     feature: false
     note: null
     doubt_en: null

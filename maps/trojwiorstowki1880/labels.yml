@@ -380,7 +380,7 @@ labels:
   - [4321, 5612]
   - [4557, 5615]
   height: 40
-  shows: unknown
+  shows: settlement
   printed: true
   note: null
   refs: null
@@ -988,7 +988,7 @@ labels:
   - [4332, 5075]
   - [4518, 5086]
   height: 40
-  shows: hamlet
+  shows: settlement
   printed: true
   note: null
   refs: null
