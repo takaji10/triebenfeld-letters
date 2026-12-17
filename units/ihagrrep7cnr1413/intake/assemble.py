@@ -69,7 +69,11 @@ def page(pid):
         head = pick(n, 'Berlin den 2ten Decbr: 1796.', 'dHn EtMl[?] Grafen von Hoym Excell.')
         office = pick(n, 'Mund. u z. P. den 3. ejd', 'Vol. XII. Ins Acten')
     elif pid == '0006_a2':
-        office = ['[...] 17[?]. De[?] 96[?]'] + n[n.index('[left margin]') + 1:]
+        # The file number "S. 3029." stands at the foot of the page, at the left
+        # (checked against the image, 2026-12-17): the office's, with the date
+        # at the top right and the note in the left margin, not the petition's.
+        t = [x for x in t if x != 'S. 3029.']
+        office = ['[...] 17[?]. De[?] 96[?]'] + n[n.index('[left margin]') + 1:] + ['S. 3029.']
         hand = n[n.index('[decree beside the petition]') + 1:n.index('[left margin]')]
     elif pid == '0010_a2':
         head = pick(n, 'Berlin, d. 5. Januar 1797.', 'von Prusinska.)')

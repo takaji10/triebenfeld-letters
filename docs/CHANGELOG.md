@@ -4,6 +4,14 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-17: other hands and catchwords, Nr. 1413 first
+
+The audit `pipeline/review/voice_audit.py` over all 62 holdings (82 candidates), and the pilot on I. HA GR, Rep. 7 C,
+Nr. 1413: five catchwords dropped (`catchwords.yml`; the English pages now break where the German pages do), the file
+number S. 3029 of 0006_a2 moved to the office's marks, and the English given its voice labels (20 office blocks, one
+second-hand block). To-do items t997 (the sweep of the other holdings) and t998 (how a second writer looks and is named).
+Nothing published.
+
 ## 2026-12-13: a search for disagreements between sources
 
 The pilot on the Prusimski and confiscation files (docs/DISCREPANCY_PLAN.md, reference/discrepancies.yml). The

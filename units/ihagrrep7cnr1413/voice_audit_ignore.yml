@@ -1,0 +1,12 @@
+# Lines pipeline/review/voice_audit.py raises that were looked at and are the
+# document's own text, not a second voice (2026-12-17).
+
+- page: '0002_a2'
+  text: 'Ad mandat.'
+  why: >-
+    The chancery's "by order" formula, written by the draftsman at the right of
+    each of the three drafts' ends, before the next draft's address (checked on
+    the image). Part of the drafts, not a note.
+- page: '0010_a2'
+  text: 'Zeit-Punkte desselben ad Acta constiret;'
+  why: A line in the middle of a sentence of the draft ("ad Acta constiret").

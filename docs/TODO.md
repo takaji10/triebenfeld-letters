@@ -6,7 +6,42 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-55 open: 24 decision, 8 task, 15 claude, 8 waiting.
+57 open: 25 decision, 8 task, 16 claude, 8 waiting.
+
+## Manuscripts - other hands and catchwords (2026-12-17)
+
+- [ ] **Mark the other hands and the catchwords in the remaining manuscript holdings** (`t997-mark-other-hands-and-catchwords`, claude). Many manuscript pages carry writing in more than one hand (a decree or reply beside the
+      letter, a note in the margin, the receiving office's marks), and some English
+      translations ran these on with the main text or printed a catchword (the word a
+      scribe writes at the foot of a page to announce the next) as if it were text. Nr.
+      1413 is done (2026-12-17): its catchwords are dropped in the German and the
+      English, its office marks and the second hand's decree carry labels in the
+      English, and the file number S. 3029 of page 0006_a2 moved from the petition into
+      the office's marks. The audit script pipeline/review/voice_audit.py lists the
+      candidates in the other holdings (77 rows in 17 other holdings on 2026-12-17, most
+      in iharep74nr4680, oe1bu9454 and ihagrrep7cnr3709). Claude works through them one
+      holding at a time, opening each page image, with two independent readers for
+      anything read from an image, and puts each finding into the holding's voice files,
+      catchwords.yml and the English. No answer is needed from you; the pages that
+      cannot be settled from the image come back as a spot sheet.
+      Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
+
+- [ ] **Rule on how a second writer's text looks and what it is called** (`t998-other-hands-look-and-names`, decision). A mock-up (shown to you 2026-12-17, page 0006_a2 of Nr. 1413) sets the main text plain
+      and full size. A real second voice, such as Goldbeck's decree written beside
+      Michalina's petition, gets an indented block with a thin coloured rule, no shaded
+      background, and a title ending in a colon: the writer's name where the page shows
+      it ("Goldbeck's reply:"), otherwise "Writer 2:". A margin note is titled "Margin
+      note:". The receiving office's routine marks (file numbers, received dates,
+      postage) are plain grey lines with no label. The rule's style differs per kind
+      (solid, dashed, double) so the kinds stay apart without colour. Two things are
+      open: whether "Writer 2" keeps one number for the same hand across a whole
+      document (better for readers, but it needs the hands told apart across pages), and
+      whether a substantive decision by the office (not a stamp) gets the title
+      "Receiving office:" or is greyed like the routine marks. Nothing is built on the
+      site yet; the English labels already in place are "[Written in another hand:]" and
+      "[Written by the receiving office:]".
+      Options: Build it as in the mock-up; Writer 2 keeps its number across a document / Build it as in the mock-up; Writer 2 counts only within a page / Something else
+      Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
 
 ## The maps (planned 2026-10-23)
 

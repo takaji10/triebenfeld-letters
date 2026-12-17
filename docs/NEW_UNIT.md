@@ -113,6 +113,12 @@ If the transcriptions arrive already matched to their scans — one file per pag
 a great deal**: 14526 paired 287 of 288 pages with no review at all, against 865
 done by hand for the holding that had to be reconstructed.
 
+**Other hands and catchwords** (2026-12-17): before a manuscript holding is translated, run
+`python3 pipeline/review/voice_audit.py --unit <slug>` and settle every candidate on the page images: whose each
+short line is (the office's, a margin note, a second writer, or the document's own), and each catchword
+(`catchwords.yml`). The English then carries a label line for every voice block and none of the catchwords'
+renderings (WORKING_NOTES, "Other hands and catchwords").
+
 **One page, one document** (the editor, 2026-11-23; docs/DOCUMENT_MERGE_PLAN.md).
 When dividing a holding into documents: a reply or a draft written on a
 letter's sheet belongs to the letter's document, set apart as a second voice
