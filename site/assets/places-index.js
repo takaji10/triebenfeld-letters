@@ -21,7 +21,7 @@
     'Olęder settlement': 'colony',
     'Estate': 'manor', 'Folwark': 'manor',
     'Water mill': 'craft', 'Windmills': 'craft', 'Tavern': 'craft',
-    'Forest': 'land', 'Forest precinct': 'land', 'Field': 'land', 'Mound': 'land', 'Mounds': 'land', 'hill': 'land'
+    'Forest': 'land', 'Forest precinct': 'land', 'Field or hill': 'land', 'Mound': 'land', 'Mounds': 'land'
   };
   function groupOf(p) {
     var k = p.kind_en || '';

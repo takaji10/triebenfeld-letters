@@ -2,8 +2,8 @@ slug: czarna-gora
 heading: Czarna Góra
 register: null
 status: historical
-kind: hill
-kind_text: Hill
+kind: field
+kind_text: Field or hill
 location:
   text: by Wrąbczynek
   relation: near
