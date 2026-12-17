@@ -6781,3 +6781,7 @@ other folder of theirs.
 - **Two types, Field and Hill or mound** (the editor, 2026-12-17, after a brief merge into one that they reversed): `field` is a field, `hill` a hill or mound; gazetteer kinds hill, mound and mounds read as `hill` in the tool. The labels of Lipowa Górka, Rydłowa Góra and the Cygany mounds are `hill`; Garbin, Trzcianne and the Ląd hides are `field`. The older rule that `hill` reads as `field` is gone.
 
 - **Russian forms are read from the image, not completed (2026-12-17, the editor)**: the first OCR of Mapa dróg 1890 had added words the map does not print (Колонія, Олендры). A Russian form is what is written, nothing more; a designation is in the form only if it is on the map. Two blind readers, then Claude on the enlarged strip, [?] for a stroke that cannot be read. Check the same on the other Russian forms (the Russian sheet of the Library of Congress was read twice and settled by Claude on 2026-12-16).
+
+## The Places page shows a place as it is today (the editor, 2026-12-17)
+
+- The list and the map pins show the type the gazetteer gives (the editor's OpenStreetMap check); the earlier designations (colony, Olęder settlement, folwark and so on) go into the description on the place's own page, not into the list. Closes t995. The 40 places with differing map types stay on the spot sheet (to-do t996). Feature icons are shown to the editor on a sheet before they are kept (t994).

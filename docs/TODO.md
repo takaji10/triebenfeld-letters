@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-55 open: 25 decision, 7 task, 15 claude, 8 waiting.
+55 open: 24 decision, 8 task, 15 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -545,16 +545,26 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       folwark, manor house, mill, tavern, school and so on), the same place can have
       different types on different maps, and the features of a place (manor house,
       folwark, cemetery, Jewish cemetery, brickworks, distillery, tavern...) are marked
-      separately. Claude is to bring the list in line: the correct type beside each
-      place name, a small and simple icon after the name for each kind of feature the
-      place has (so as not to make the list harder to read, each icon with a short text
-      on hover), and map pins whose symbol follows the type shown in the list. The icons
+      separately. The editor has ruled (2026-12-17) that the list and the pins show each
+      place as it is today, and that earlier designations belong in the description on
+      the place's page. Claude is to bring the list in line: the type beside each place
+      name, a small and simple icon after the name for each kind of feature the place
+      has (so as not to make the list harder to read, each icon with a short text on
+      hover), and map pins whose symbol follows the type shown in the list. The icons
       are Claude's to design and show you before they are kept. This changes only the
       Places page, in both languages.
 
-- [ ] **Which type does the Places page show for a place that the maps call by different types?** (`t995-places-page-type-rule`, decision). Some places are a village on one map, a colony on another and an Olęder settlement on a
-      third (Kolonia Wrąbczyn, Imielanka, Dziadolina, Kopczyk, which is a tavern, an
-      apiary and so on). The Places page can show only a short word beside each name and
-      one symbol on the map pin. The rule decides what it shows; the place's own page
-      keeps the whole map-by-map story whichever you choose.
-      Options: The latest map that shows the place decides, with the other types on hover / The gazetteer's own kind decides (your ruling per place), with the maps' types on hover / Show every type that a map gives, in a short row, with the latest first / Something else
+## Maps (2026-12-17)
+
+- [ ] **Settle the main type of the 40 places whose maps give two or more different types** (`t996-settle-main-type-of-40-places`, task). The Places page shows one type beside each place: how the place is today, which is the
+      gazetteer's own kind (your OpenStreetMap check). For 40 places the maps give two
+      or more types (a colony on one map, a village on another, a folwark, an Olęder
+      settlement, a tavern and an apiary and so on). The spot sheet at
+      http://localhost:8780/types-1/ lists them with the lettering from each map and
+      Claude's proposed main type already filled in, and keeps your answers in your
+      browser; press "Save answers" and hand over the file it downloads. Until then the
+      gazetteer's kind stays as it is and the earlier designations are not yet written
+      into the places' descriptions. Where a place really was another type at an earlier
+      date, tick "also true" so that the place page can say so in its text. The sheet is
+      served by Claude from the review folder: if the address does not open, ask for it
+      to be started again.
