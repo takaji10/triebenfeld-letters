@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Forest southwest of Stanisławów. Appeared as a forest (Kozłowski 1861) and as a settlement (Messtischblatt 1940).
+Forest southwest of Stanisławów, later a settlement of dispersed dwellings. Appeared as a forest (Kozłowski 1861), as a settlement (Messtischblatt 1940) and as *Maradz* (Hohensalza 1942; Słupca 1957).
 
 </div>
 {% endraw %}

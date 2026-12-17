@@ -610,8 +610,8 @@ tier1:
 - slug: maradz
   name: Maradz
   name_de: Maradz
-  kind_en: Forest
-  kind_de: Wald
+  kind_en: Isolated dwellings
+  kind_de: Einzelsiedlung
   german: ''
   historical: true
 - slug: maradz-oledry

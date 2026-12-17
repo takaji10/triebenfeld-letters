@@ -2,8 +2,8 @@ slug: maradz
 heading: Maradz
 register: null
 status: historical
-kind: forest
-kind_text: Forest
+kind: isolated-dwellings
+kind_text: Isolated dwellings
 location:
   text: southwest of Stanisławów
   relation: southwest-of
@@ -12,7 +12,11 @@ location:
   precision: described
   lat: null
   lon: null
-text_en: Forest southwest of Stanisławów. Appeared as a forest (Kozłowski 1861) and as a settlement (Messtischblatt 1940).
+  dispersed: true
+  dispersed_note: 'The editor, 2026-12-17: dispersed dwellings with no centre, so its point is not used to align
+    maps (pipeline/maps/georef.py skips it).'
+text_en: Forest southwest of Stanisławów, later a settlement of dispersed dwellings. Appeared as a forest (Kozłowski
+  1861), as a settlement (Messtischblatt 1940) and as *Maradz* (Hohensalza 1942; Słupca 1957).
 names:
 - form: Maradz
   year: null
@@ -38,3 +42,8 @@ maps:
   label: hohensalza1942-114
 footnotes: []
 review: []
+kinds:
+- kind: forest
+  from: null
+  until: null
+  note: A forest on Kozłowski 1861
