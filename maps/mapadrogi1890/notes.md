@@ -103,8 +103,8 @@ then Claude, who opened every strip and the doubtful ones at 4 times. What the m
 - **Unsure** (low, with [?]): eleven forms the readers could not settle. **The editor read them on a spot sheet
   (2026-12-17, now high confidence)**, typing Latin stand-in letters that Claude turned into Cyrillic: Косцюлковъ and
   Лукомскіе будыъ confirmed as they stood; Дрэжевице, Ко. Ингелфингенъ, Стара Хута., Осины., Марянтовъ,
-  Пржыбы-славъ., Свіонтникй., Скокумъ, Олесница. In the editor's typing, *e* and *y* may stand for *ѣ* or *ы*: they
-  were taken as *е* and *у*, to be asked if it matters. Свіонтникй. is the editor's letters as typed (the final *й*
-  after *к* looks odd; to be checked).
+  Пржыбы-славъ., Свіонтники., Скокумъ, Олесница. In the editor's typing, *e* and *y* may stand for *ѣ* or *ы*: they
+  were taken as *е* and *у*, to be asked if it matters. Свіонтники. is the editor's reading: the
+  sheet's first conversion gave *Свіонтникй* from their typing, and they corrected it to *Свіонтники* (2026-12-17).
 - The first mark of the Wrąbczyn colony is *Ко.*, not *Кр.* as both readers had it: at 4 times it is the same
   small *Ко.* as before Людвигслустъ.

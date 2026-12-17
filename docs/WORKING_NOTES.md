@@ -6792,3 +6792,5 @@ other folder of theirs.
 - The star of David is a balanced hexagram (two equal triangles about one centre); the first drawing was lopsided.
 
 - The editor cannot type Russian: where they correct a Cyrillic form on a spot sheet they use Latin stand-ins (e, y, k, s, ts...). Turn each into the Cyrillic letter it stands for, say which stand-ins were ambiguous (e may be е or ѣ, y may be у or ы), and check that no Latin letter is left in the form (2026-12-17, ru90-unsure).
+
+- Do not turn a doubtful Latin stand-in into an odd Cyrillic ending without asking: the editor's "Свіонтниkй" was meant as Свіонтники (the stray й was a typing slip). Where a conversion gives an unlikely word, offer the likelier reading in the report, never settle it silently (2026-12-17).
