@@ -19308,9 +19308,9 @@ slupca1957:
     place_name: Imielanka
     name: null
     form: Imielano
-    shows: hamlet
-    shows_en: Hamlet
-    shows_de: Weiler
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
     feature: false
     note: null
     doubt_en: null
