@@ -281,6 +281,9 @@ def main():
     labels = []
     for src in data["labels"]:
         lb = {f: src.get(f) for f in FIELDS}
+        if lb.get("form") == "-" and (lb.get("role") or "place") == "place":
+            # a symbol with no lettering beside it (the editor, 2026-12-18): a point only, no baseline, no band
+            lb["trace"], lb["height"] = None, None
         if not lb.get("feature"):
             del lb["feature"]    # only a feature of a place (a manor house, folwark...) carries the key
         if "printed" in src:

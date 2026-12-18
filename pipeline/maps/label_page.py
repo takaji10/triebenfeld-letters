@@ -255,7 +255,7 @@ kbd{background:#fff;border:1px solid #bbb;border-radius:3px;padding:0 4px;font-s
   </details>
   <div id="status"></div>
   <div id="counter"></div>
-  <div id="add"><button id="b-new">+ New label</button><button id="b-mill">+ Windmill</button><div id="work" style="display:none"></div></div>
+  <div id="add"><button id="b-new">+ New label</button><button id="b-mill">+ Windmill</button><button id="b-sym" title="A symbol with no lettering beside it (a cemetery, a tavern, a brickworks...): click the symbol, no baseline is drawn">+ Symbol only</button><div id="work" style="display:none"></div></div>
   <h2>To find</h2><ul class="items" id="find"></ul>
   <h2>Other labels</h2><ul class="items" id="other"></ul>
   <h2>Windmills</h2><ul class="items" id="mills"></ul>
@@ -365,6 +365,8 @@ function normLabel(l){
     o.shows=null; o.height=null;
   } else {
     o.height=rnd(l.height||80); o.shows=LEGACY_SHOWS[l.shows]||l.shows||"unknown";
+    // a symbol with no lettering beside it (the editor, 2026-12-18): form "-", a point only, no baseline and no band
+    if(o.form==="-"){ o.trace=null; delete o.breaks; o.height=null; }
     // a cemetery of the survey saved while the list had no Cemetery type
     if(o.cemetery && o.shows==="other") o.shows="cemetery";
   }
@@ -599,6 +601,8 @@ function stepText(){
     if(step==="point") return who+"Click where the stretch begins (<kbd>S</kbd> skips).";
     return who+"Saved. Use the buttons below to change it.";
   }
+  if(cur.symbolOnly && step==="point") return "Symbol only. Click the symbol on the map: no lettering, so no baseline is drawn.";
+  if(cur.symbolOnly && step==="shows" && isDraft) return "Symbol marked. Choose the place ('A feature of this place' is ticked; untick it if the symbol is the place itself) and the type ("+(cur.autoShows?"filled in from the gazetteer: ":"now: ")+"<b>"+esc(cur.shows)+"</b>), then press <b>Create</b>.";
   if(step==="point") return who+"Step 1 of 3. Click the place's symbol (<kbd>N</kbd> if there is none).";
   if(step==="trace") return who+"Step 2 of 3. Trace along the baseline of the letters (the line they stand on), in reading order: click its start, each bend, double-click its end (or Enter). The band covers the letters above it and a little below for descenders; <kbd>[</kbd> <kbd>]</kbd> make it taller or shorter ("+(cur.height||80)+"). <kbd>L</kbd> starts the next line of a two-line name; <kbd>S</kbd> skips the trace. A place with a symbol but no lettering: press <b>Submit</b>."+(cur.autoShows?" The type of place is filled in from the gazetteer (<b>"+esc(cur.shows)+"</b>).":"");
   if(step==="shows" && isDraft) return who+"Step 3 of 3. <kbd>[</kbd> <kbd>]</kbd> change the band's height ("+(cur.height||80)+"). Correct the form as written on the map if need be, choose the type of place ("+(cur.autoShows?"filled in from the gazetteer: ":"now: ")+"<b>"+esc(cur.shows)+"</b>), then press <b>Create</b>.";
@@ -856,6 +860,10 @@ function startItem(i){
   autoShowsFor(it.place);
   render();
 }
+function startSymbol(){
+  leaveEdit();
+  newDraft({form:"-",symbolOnly:true,feature:true}); cur.fromItem=null; render();
+}
 function startNew(){
   leaveEdit();
   newDraft({}); cur.fromItem=null; render();
@@ -875,7 +883,7 @@ function finishDraft(){
   else if(cur.role==="windmill"){ cur.form=cur.form||""; }
   else if(cur.role==="boundary"){ cur.form=cur.form||(cur.from&&cur.to?cur.from+"–"+cur.to:""); }
   else if(!cur.form){ cur.form=cur.place?headingOf[cur.place]:(cur.new_place||""); }
-  delete cur.fromItem; delete cur._placeText;
+  delete cur.fromItem; delete cur._placeText; delete cur.symbolOnly;
   var wasRole=cur.role||"place";
   var wasWalk=walkIndex;
   var l=normLabel(cur); labels.push(l); persist();
@@ -1000,7 +1008,8 @@ function setPoint(p){
   cur.point=p;
   if(isDraft){
     if(cur.role==="letter"||cur.role==="windmill"){ if(!p){ return; } finishDraft(); return; }
-    step="trace"; resetTmp();
+    if(cur.symbolOnly && roleOf(cur)==="place" && p){ cur.trace=null; delete cur.breaks; step="shows"; resetTmp(); }
+    else { step="trace"; resetTmp(); }
   } else { step=null; persist(); }
   render();
   // a new label's point is marked: the cursor goes to the Place field, so
@@ -1183,6 +1192,7 @@ function rotateBy(d){ viewer.viewport.setRotation(viewer.viewport.getRotation()+
 document.addEventListener("click",function(e){ if(e.target.tagName==="BUTTON") e.target.blur(); });
 $("b-turn").onclick=function(){rotateBy(180);};
 $("b-new").onclick=startNew;
+$("b-sym").onclick=startSymbol;
 $("b-mill").onclick=startWindmill;
 $("b-letters").onclick=startLetters;
 $("b-walk").onclick=startWalk;

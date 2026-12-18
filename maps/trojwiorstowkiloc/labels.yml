@@ -1580,10 +1580,8 @@ labels:
   new_place: null
   form: '-'
   point: [3935, 4669]
-  trace:
-  - [3928, 4675]
-  - [3944, 4674]
-  height: 20
+  trace: null
+  height: null
   shows: cemetery
   note: null
   refs: null

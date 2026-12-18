@@ -854,10 +854,8 @@ labels:
   new_place: null
   form: '-'
   point: [5271, 4984]
-  trace:
-  - [5261, 4991]
-  - [5284, 4991]
-  height: 20
+  trace: null
+  height: null
   shows: brickworks
   note: null
   refs: null
@@ -964,10 +962,8 @@ labels:
   new_place: null
   form: '-'
   point: [5378, 5384]
-  trace:
-  - [5369, 5390]
-  - [5390, 5389]
-  height: 40
+  trace: null
+  height: null
   shows: foresters-house
   note: null
   refs: null
@@ -1264,10 +1260,8 @@ labels:
   new_place: null
   form: '-'
   point: [4829, 4531]
-  trace:
-  - [4819, 4550]
-  - [4850, 4549]
-  height: 40
+  trace: null
+  height: null
   shows: hamlet
   note: null
   refs: null
