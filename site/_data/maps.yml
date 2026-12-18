@@ -10589,7 +10589,7 @@ pelzucki1896:
   width: 21715
   height: 14206
   rms_m: 2.71
-  n_labels: 7
+  n_labels: 23
   n_places: 7
   labels:
   - id: pelzucki1896-002
@@ -10773,6 +10773,422 @@ pelzucki1896:
     from: null
     to: null
     n: null
+    skipped: false
+  - id: pelzucki1896-019
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: А–Б
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4140
+    - 5463
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: А–Б
+    letter: null
+    from: А
+    to: Б
+    n: '1'
+    skipped: false
+  - id: pelzucki1896-022
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: Б–В
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6002
+    - 5060
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: Б–В
+    letter: null
+    from: Б
+    to: В
+    n: '2'
+    skipped: false
+  - id: pelzucki1896-025
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: В–Г
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6330
+    - 5057
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: В–Г
+    letter: null
+    from: В
+    to: Г
+    n: '3'
+    skipped: false
+  - id: pelzucki1896-027
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: Г–Д
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9720
+    - 4605
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: Г–Д
+    letter: null
+    from: Г
+    to: Д
+    n: '4'
+    skipped: false
+  - id: pelzucki1896-029
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: Д–Е
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10365
+    - 6395
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: Д–Е
+    letter: null
+    from: Д
+    to: Е
+    n: '5'
+    skipped: false
+  - id: pelzucki1896-031
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: Е–Ж
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10611
+    - 6320
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: Е–Ж
+    letter: null
+    from: Е
+    to: Ж
+    n: '6'
+    skipped: false
+  - id: pelzucki1896-033
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: Ж–З
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 11202
+    - 6044
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: Ж–З
+    letter: null
+    from: Ж
+    to: З
+    n: '7'
+    skipped: false
+  - id: pelzucki1896-035
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: З–И
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15207
+    - 7866
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: З–И
+    letter: null
+    from: З
+    to: И
+    n: '8'
+    skipped: false
+  - id: pelzucki1896-037
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: И–І
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16711
+    - 9104
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: И–І
+    letter: null
+    from: И
+    to: І
+    n: '9'
+    skipped: false
+  - id: pelzucki1896-039
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: І–К
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 18573
+    - 9270
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: І–К
+    letter: null
+    from: І
+    to: К
+    n: '10'
+    skipped: false
+  - id: pelzucki1896-041
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: К–Л
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 21185
+    - 10553
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: К–Л
+    letter: null
+    from: К
+    to: Л
+    n: '11'
+    skipped: false
+  - id: pelzucki1896-043
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: Л–М
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 20762
+    - 12328
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: Л–М
+    letter: null
+    from: Л
+    to: М
+    n: '12'
+    skipped: false
+  - id: pelzucki1896-045
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: М–Н
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 13770
+    - 13391
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: М–Н
+    letter: null
+    from: М
+    to: Н
+    n: '13'
+    skipped: false
+  - id: pelzucki1896-047
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: Н–О
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9116
+    - 14111
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: Н–О
+    letter: null
+    from: Н
+    to: О
+    n: '14'
+    skipped: false
+  - id: pelzucki1896-049
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: О–П
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2711
+    - 9191
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: О–П
+    letter: null
+    from: О
+    to: П
+    n: '15'
+    skipped: false
+  - id: pelzucki1896-051
+    role: boundary
+    place: null
+    place_name: null
+    name: null
+    form: П–А
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3029
+    - 8343
+    crop: null
+    lat: null
+    lon: null
+    refs: []
+    sort_name: П–А
+    letter: null
+    from: П
+    to: А
+    n: '16'
     skipped: false
   legend:
     lang: ru

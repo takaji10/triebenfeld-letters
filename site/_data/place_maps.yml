@@ -6692,6 +6692,20 @@ maradz:
     label: kozlowski1861-013
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-013.jpg
     refs: []
+  - map: pelzucki1896
+    cited_as: Pełzucki 1896
+    year: 1896
+    in_project: true
+    form: Марадзъ
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: Felled forest (Вырубленный лѣсъ), stretch I–K of the boundary
+    note_de: null
+    label: pelzucki1896-039
+    crop: null
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -6738,6 +6752,9 @@ maradz:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-013
+  - map: pelzucki1896
+    cited_as: Pełzucki 1896
+    label: pelzucki1896-039
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-025

@@ -16,7 +16,10 @@ location:
   dispersed_note: 'The editor, 2026-12-17: dispersed dwellings with no centre, so its point is not used to align
     maps (pipeline/maps/georef.py skips it).'
 text_en: Forest southwest of Stanisławów, later a settlement of dispersed dwellings. Appeared as a forest (Kozłowski
-  1861), as a settlement (Messtischblatt 1940) and as *Maradz* (Hohensalza 1942; Słupca 1957).
+  1861), as a settlement (Messtischblatt 1940) and as *Maradz* (Hohensalza 1942; Słupca 1957). Pełzucki 1896 lists
+  stretch I–K of its boundary walk as "the felled forest Maradz of the private estate of Trąbczyn", so the forest lay
+  on that boundary, between the peasant lands of Michalinów (stretch 9) and the lands of the Biskupice estate in the
+  Konin uezd (stretch 11), and by 1896 it had been felled.
 names:
 - form: Maradz
   year: null
@@ -40,6 +43,10 @@ maps:
   form: Maradz
   note: null
   label: hohensalza1942-114
+- map: pelzucki1896
+  form: Марадзъ
+  note: Felled forest (Вырубленный лѣсъ), stretch I–K of the boundary
+  label: pelzucki1896-039
 footnotes: []
 review: []
 kinds:

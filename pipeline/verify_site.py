@@ -649,8 +649,10 @@ def main():
                         fail(f"map page: {base}/{slug}/ does not carry the "
                              f"mark {l['id']}")
             for l in m.get('labels') or []:
+                if l.get('role') == 'boundary':
+                    continue   # a stretch of the boundary walk is a line, it has no crop
                 crop = l.get('crop') or ''
-                fp = os.path.join(ROOT, 'site', *crop.strip('/').split('/'))
+                fp =os.path.join(ROOT, 'site', *crop.strip('/').split('/'))
                 if not os.path.isfile(fp):
                     fail(f"map {slug}: the crop of {l['id']} is not there: "
                          f'{crop}')

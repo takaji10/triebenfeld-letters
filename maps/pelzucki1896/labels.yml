@@ -1,13 +1,14 @@
 # The editor's marks on the map pelzucki1896, from the labelling page, imported from
-# labels_pelzucki1896_20261031-2053.json on 2026-10-31 by pipeline/maps/import_labels.py.
+# labels_pelzucki1896_20261218-1929.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: pelzucki1896
 width: 21715
 height: 14206
-saved: '2026-10-31T19:53:27.838Z'
+saved: '2026-12-18T18:29:37.645Z'
 labels:
 - id: pelzucki1896-002
+  role: place
   place: glinianki
   new_place: null
   form: Glinianki
@@ -19,7 +20,13 @@ labels:
   shows: hamlet
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: pelzucki1896-004
+  role: place
   place: dziadolina
   new_place: null
   form: Dziadolina
@@ -31,7 +38,13 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: pelzucki1896-006
+  role: place
   place: studzianka
   new_place: null
   form: Studzianka
@@ -43,7 +56,13 @@ labels:
   shows: village
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: pelzucki1896-008
+  role: place
   place: wielki-bor-obreb
   new_place: null
   form: Выпаліонки
@@ -55,7 +74,13 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: pelzucki1896-010
+  role: place
   place: trabczynskie-nowe-oledry
   new_place: null
   form: Новые Голендры
@@ -65,10 +90,16 @@ labels:
   - [18087, 11116]
   height: 140
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
 - id: pelzucki1896-012
+  role: place
   place: noga
   new_place: null
   form: Noga
@@ -80,7 +111,13 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: pelzucki1896-014
+  role: place
   place: grabina
   new_place: null
   form: Grabina
@@ -92,3 +129,440 @@ labels:
   shows: hamlet
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: pelzucki1896-019
+  role: boundary
+  place: null
+  new_place: null
+  form: А–Б
+  point: null
+  trace:
+  - [4140, 5463]
+  - [4231, 5525]
+  - [4891, 5225]
+  - [4831, 5182]
+  - [4869, 5126]
+  - [5294, 5109]
+  - [5882, 5158]
+  - [6006, 5128]
+  - [6003, 5063]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: А
+  to: Б
+  n: '1'
+  skipped: null
+- id: pelzucki1896-022
+  role: boundary
+  place: null
+  new_place: null
+  form: Б–В
+  point: null
+  trace:
+  - [6002, 5060]
+  - [6307, 4993]
+  - [6331, 5058]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: Б
+  to: В
+  n: '2'
+  skipped: null
+- id: pelzucki1896-025
+  role: boundary
+  place: null
+  new_place: null
+  form: В–Г
+  point: null
+  trace:
+  - [6330, 5057]
+  - [6674, 4972]
+  - [6686, 4958]
+  - [7022, 4877]
+  - [7605, 4739]
+  - [8377, 4010]
+  - [8572, 3905]
+  - [8616, 3890]
+  - [8743, 3855]
+  - [8792, 3834]
+  - [8835, 3808]
+  - [8882, 3771]
+  - [9160, 3996]
+  - [9589, 4336]
+  - [9629, 4373]
+  - [9642, 4485]
+  - [9685, 4529]
+  - [9666, 4588]
+  - [9721, 4606]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: В
+  to: Г
+  n: '3'
+  skipped: null
+- id: pelzucki1896-027
+  role: boundary
+  place: null
+  new_place: null
+  form: Г–Д
+  point: null
+  trace:
+  - [9720, 4605]
+  - [9703, 4627]
+  - [9606, 4756]
+  - [9645, 5175]
+  - [10219, 5530]
+  - [10205, 6416]
+  - [10365, 6395]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: Г
+  to: Д
+  n: '4'
+  skipped: null
+- id: pelzucki1896-029
+  role: boundary
+  place: null
+  new_place: null
+  form: Д–Е
+  point: null
+  trace:
+  - [10365, 6395]
+  - [10612, 6319]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: Д
+  to: Е
+  n: '5'
+  skipped: null
+- id: pelzucki1896-031
+  role: boundary
+  place: null
+  new_place: null
+  form: Е–Ж
+  point: null
+  trace:
+  - [10611, 6320]
+  - [11202, 6045]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: Е
+  to: Ж
+  n: '6'
+  skipped: null
+- id: pelzucki1896-033
+  role: boundary
+  place: null
+  new_place: null
+  form: Ж–З
+  point: null
+  trace:
+  - [11202, 6044]
+  - [11554, 6923]
+  - [12267, 6590]
+  - [12246, 7097]
+  - [12576, 7100]
+  - [12645, 7100]
+  - [12679, 6442]
+  - [13002, 6454]
+  - [12958, 7108]
+  - [14075, 7156]
+  - [14523, 7164]
+  - [15084, 7744]
+  - [15207, 7866]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: Ж
+  to: З
+  n: '7'
+  skipped: null
+- id: pelzucki1896-035
+  role: boundary
+  place: null
+  new_place: null
+  form: З–И
+  point: null
+  trace:
+  - [15207, 7866]
+  - [13224, 8587]
+  - [13179, 8730]
+  - [12992, 9285]
+  - [12789, 9858]
+  - [12663, 10199]
+  - [13106, 10563]
+  - [13599, 10941]
+  - [13805, 11098]
+  - [13950, 11084]
+  - [14073, 11051]
+  - [14583, 10737]
+  - [15069, 10380]
+  - [15136, 10349]
+  - [15171, 10345]
+  - [15210, 10353]
+  - [15241, 10371]
+  - [15709, 10805]
+  - [16022, 10894]
+  - [16356, 10921]
+  - [16288, 10358]
+  - [16471, 10236]
+  - [16475, 9750]
+  - [16480, 9095]
+  - [16690, 9294]
+  - [16711, 9105]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: З
+  to: И
+  n: '8'
+  skipped: null
+- id: pelzucki1896-037
+  role: boundary
+  place: null
+  new_place: null
+  form: И–І
+  point: null
+  trace:
+  - [16711, 9104]
+  - [17852, 9203]
+  - [18573, 9270]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: И
+  to: І
+  n: '9'
+  skipped: null
+- id: pelzucki1896-039
+  role: boundary
+  place: null
+  new_place: null
+  form: І–К
+  point: null
+  trace:
+  - [18573, 9270]
+  - [18549, 9471]
+  - [18544, 9630]
+  - [18540, 9832]
+  - [18896, 10490]
+  - [19257, 10294]
+  - [19723, 10078]
+  - [20053, 10746]
+  - [20587, 10653]
+  - [21185, 10553]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: І
+  to: К
+  n: '10'
+  skipped: null
+- id: pelzucki1896-041
+  role: boundary
+  place: null
+  new_place: null
+  form: К–Л
+  point: null
+  trace:
+  - [21185, 10553]
+  - [21070, 11071]
+  - [20954, 11540]
+  - [20857, 11952]
+  - [20764, 12329]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: К
+  to: Л
+  n: '11'
+  skipped: null
+- id: pelzucki1896-043
+  role: boundary
+  place: null
+  new_place: null
+  form: Л–М
+  point: null
+  trace:
+  - [20762, 12328]
+  - [20485, 12295]
+  - [20262, 12312]
+  - [19991, 12395]
+  - [19669, 12764]
+  - [19501, 13014]
+  - [19249, 13172]
+  - [18949, 13456]
+  - [18831, 13497]
+  - [18528, 13906]
+  - [18346, 14002]
+  - [18145, 14075]
+  - [17418, 14044]
+  - [17344, 14077]
+  - [17211, 14125]
+  - [16833, 13955]
+  - [16760, 13937]
+  - [16315, 13908]
+  - [15899, 13970]
+  - [15458, 13905]
+  - [15029, 13752]
+  - [14587, 13738]
+  - [14125, 13484]
+  - [13769, 13391]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: Л
+  to: М
+  n: '12'
+  skipped: null
+- id: pelzucki1896-045
+  role: boundary
+  place: null
+  new_place: null
+  form: М–Н
+  point: null
+  trace:
+  - [13770, 13391]
+  - [13722, 13377]
+  - [13317, 13294]
+  - [12902, 13282]
+  - [12499, 13454]
+  - [12074, 13484]
+  - [11687, 13380]
+  - [10853, 13654]
+  - [10370, 13749]
+  - [9954, 13885]
+  - [9559, 14000]
+  - [9116, 14113]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: М
+  to: Н
+  n: '13'
+  skipped: null
+- id: pelzucki1896-047
+  role: boundary
+  place: null
+  new_place: null
+  form: Н–О
+  point: null
+  trace:
+  - [9116, 14111]
+  - [8971, 12390]
+  - [9169, 12481]
+  - [9384, 11813]
+  - [9223, 11800]
+  - [9221, 11518]
+  - [8801, 11478]
+  - [8691, 11022]
+  - [8422, 11022]
+  - [8165, 10914]
+  - [8107, 11017]
+  - [8067, 11001]
+  - [7620, 11794]
+  - [7437, 11711]
+  - [6921, 11458]
+  - [6373, 11218]
+  - [5932, 11026]
+  - [5556, 10857]
+  - [5069, 10646]
+  - [4719, 10491]
+  - [4163, 10251]
+  - [4303, 9917]
+  - [3825, 9703]
+  - [3279, 9450]
+  - [2732, 9202]
+  - [2711, 9192]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: Н
+  to: О
+  n: '14'
+  skipped: null
+- id: pelzucki1896-049
+  role: boundary
+  place: null
+  new_place: null
+  form: О–П
+  point: null
+  trace:
+  - [2711, 9191]
+  - [2808, 8937]
+  - [2891, 8706]
+  - [2974, 8487]
+  - [3029, 8343]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: О
+  to: П
+  n: '15'
+  skipped: null
+- id: pelzucki1896-051
+  role: boundary
+  place: null
+  new_place: null
+  form: П–А
+  point: null
+  trace:
+  - [3029, 8343]
+  - [3060, 8262]
+  - [3166, 7978]
+  - [3314, 7591]
+  - [3399, 7371]
+  - [3485, 7153]
+  - [3571, 6932]
+  - [3863, 6215]
+  - [4022, 5745]
+  - [4141, 5465]
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: П
+  to: А
+  n: '16'
+  skipped: null

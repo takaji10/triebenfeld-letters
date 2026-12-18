@@ -408,7 +408,9 @@ def main():
                 'note_de': item.get('note_de') or ('unsicher' if item.get('note') == 'uncertain' else None),
                 'label': lid,
                 'crop': (f'/assets/maps/crops/{item["map"]}/{lid}.jpg'
-                         if inproj and lid else None),
+                         if inproj and lid and not any(
+                             l['id'] == lid and l.get('role') == 'boundary'
+                             for l in ((out_maps.get(item['map']) or {}).get('labels') or [])) else None),
                 'refs': item.get('refs') or [],
             }
             apps.append(app)
