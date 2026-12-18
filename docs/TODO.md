@@ -573,12 +573,11 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## Maps (2026-12-18)
 
-- [ ] **Read the Russian forms of four labels that were typed in Latin letters** (`t997-read-four-new-russian-forms`, task). Four labels on the two Russian maps were typed in Latin letters and stand as typed,
-      because no Russian reading of them has been made from the images: on the Mapa dróg
-      1890 the one the editor typed "Zdżary" and the one typed "Kar. Białobr." (Karczma
-      Białobrzeg); on the Trójwiorstówki (LoC) the feature of Świątniki typed "K[c/l?].
-      Sviontn." and the folwark of Myszaków typed "F." (very probably Ф.). The spot
-      sheet at http://localhost:8780/ru-forms-1/ shows each label enlarged with a box
-      for what the map prints (Latin letters are fine); press "Save answers" and hand
-      over the file it downloads. The sheet is served by Claude from the review folder:
-      if the address does not open, ask for it to be started again.
+- [ ] **Check Claude's Russian readings of two labels on Mapa dróg 1890** (`t997-read-four-new-russian-forms`, task). The editor typed two labels on Mapa dróg 1890 in Latin letters (Zdżary and Kar.
+      Białobr., the tavern of Białobrzeg). Claude put them into Russian and held them
+      against the sheet: Жджары (medium confidence) and Кар. Бѣлобр. (low). The spot
+      sheet at http://localhost:8780/ru-forms-1/ shows each label enlarged with the
+      reading in a box and names the letters that could be read two ways; correct the
+      boxes, press "Save answers" and hand over the file it downloads. The sheet is
+      served by Claude from the review folder: if the address does not open, ask for it
+      to be started again.

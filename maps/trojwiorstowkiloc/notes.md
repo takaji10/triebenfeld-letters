@@ -143,3 +143,5 @@ The two 1:126 000 sheets carry many unnamed features (Госп. д., Ф., Кл.,
 - **The spot sheet answered (ru_spot_1_20261216-1534.json)**: Białobrzeg Młyn Ус. Бялобржег (typed without a final ъ: kept as typed), Adamierz Ф. Адаміържсъ, Smoleniec Смоленецъ, Dziadolina Ус. Дядолина, Przybysław Ф. Прибыславъ; the editor types a Cyrillic letter they cannot reach in Latin (b, e, g, i, zh, ts), read as the Cyrillic letter. No reading of this sheet is now `low`; every Russian form has a confidence and a `form_standard`.
 
 - **The date (2026-12-16)**: the foot of the sheet reads "Вырѣз. слова Некл. Художс. Лауцары. / Исправлено по рекогносц. 1870-72 г.": corrected by reconnaissance in 1870-72. The register's year is 1872; no printing year is read on the sheet. Published the same day.
+
+- **2026-12-18: two labels from the editor's new file.** The folwark label at Myszaków, typed *F.*, is **Ф.** (clear at x10; high). The label typed *K[c/l?]. Sviontn.* is the road-direction label "Къ Свіонтн." the editor had removed on 2026-12-16: their labelling page was older than that ruling and brought it back, so it was removed again (label, gazetteer item, crop).

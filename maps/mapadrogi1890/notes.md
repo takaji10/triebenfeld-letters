@@ -108,3 +108,5 @@ then Claude, who opened every strip and the doubtful ones at 4 times. What the m
   sheet's first conversion gave *Свіонтникй* from their typing, and they corrected it to *Свіонтники* (2026-12-17).
 - The first mark of the Wrąbczyn colony is *Ко.*, not *Кр.* as both readers had it: at 4 times it is the same
   small *Ко.* as before Людвигслустъ.
+
+- **2026-12-18, two labels the editor typed in Latin letters, put into Russian by Claude** and held against the sheet at x4 (one reader, not two: the editor's Latin letters were the guide): *Zdżary* = **Жджары** (medium: a c-like stroke between the second ж and the а, and a hook after the ы, are not written); *Kar. Białobr.* = **Кар. Бѣлобр.** (low: the second letter of the first word could be и, the first vowel of the second word could be е, the end of the word is a hook). The sheet review/maps/ru-forms-1/ asks the editor.

@@ -1018,24 +1018,6 @@ labels:
   to: null
   n: null
   skipped: null
-- id: messtischblatt1940-117
-  role: place
-  place: wielki-bor-obreb
-  new_place: null
-  form: Wlk. Bor
-  point: [17735, 12881]
-  trace:
-  - [17259, 13007]
-  - [18214, 13014]
-  height: 80
-  shows: forest
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
 - id: messtischblatt1940-119
   role: place
   place: studzianka

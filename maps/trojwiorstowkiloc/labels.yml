@@ -1591,25 +1591,6 @@ labels:
   n: null
   skipped: null
   feature: true
-- id: trojwiorstowkiloc-133
-  role: place
-  place: swiatniki
-  new_place: null
-  form: K[c/l?]. Sviontn.
-  point: [4792, 4164]
-  trace:
-  - [4773, 4189]
-  - [4928, 4190]
-  height: 20
-  shows: unknown
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
-  feature: true
 - id: trojwiorstowkiloc-158
   role: windmill
   place: null
@@ -1790,7 +1771,7 @@ labels:
   role: place
   place: myszakow
   new_place: null
-  form: F.
+  form: Ф.
   point: [3337, 4165]
   trace:
   - [3353, 4158]
@@ -1806,3 +1787,5 @@ labels:
   skipped: null
   feature: true
   printed: true
+  form_standard: F.
+  form_map_conf: high

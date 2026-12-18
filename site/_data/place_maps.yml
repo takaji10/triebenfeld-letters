@@ -855,7 +855,7 @@ bialobrzeg-karczma:
     cited_as: Mapa dróg 1890
     year: 1890
     in_project: true
-    form: Kar. [Karczma] Białobr.
+    form: Кар. Бѣлобр.
     feature: null
     feature_en: null
     feature_de: null
@@ -8425,7 +8425,7 @@ myszakow:
     cited_as: Trójwiorstówki (LoC)
     year: 1872
     in_project: true
-    form: F.
+    form: Ф.
     feature: folwark
     feature_en: Folwark
     feature_de: Vorwerk
@@ -12562,20 +12562,6 @@ swiatniki:
     label: slupca1957-157
     crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
     refs: []
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: 1872
-    in_project: true
-    form: K[c/l?]. Sviontn.
-    feature: unknown
-    feature_en: Unknown
-    feature_de: Unbekannt
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-133
-    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-133.jpg
-    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -12622,10 +12608,7 @@ swiatniki:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-157
-  features:
-  - kind: unknown
-    en: Unknown
-    de: Unbekannt
+  features: []
 szetlew:
   appearances:
   - map: vonpfau1770
@@ -14465,20 +14448,6 @@ wielki-bor-obreb:
     label: pelzucki1896-008
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-008.jpg
     refs: []
-  - map: messtischblatt1940
-    cited_as: Messtischblatt 1940
-    year: 1940
-    in_project: true
-    form: Wlk. Bor
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: messtischblatt1940-117
-    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-117.jpg
-    refs: []
   maps_on_site:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -14486,9 +14455,6 @@ wielki-bor-obreb:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-008
-  - map: messtischblatt1940
-    cited_as: Messtischblatt 1940
-    label: messtischblatt1940-117
   features: []
 wincentowo:
   appearances:
@@ -16694,7 +16660,7 @@ zdzary:
     cited_as: Mapa dróg 1890
     year: 1890
     in_project: true
-    form: Zdżary
+    form: Жджары
     feature: null
     feature_en: null
     feature_de: null

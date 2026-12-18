@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "krzyzowe-jeziorko"
-title: "Krzyżowe Jeziorko"
+title: "Krzyzowe Jeziorko"
 lang: en
 permalink: "/places/krzyzowe-jeziorko/"
 alt_url: "/de/orte/krzyzowe-jeziorko/"
@@ -17,14 +17,14 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.179562" data-lon="17.914314" data-zoom="13" data-title="Krzyżowe Jeziorko" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.179562" data-lon="17.914314" data-zoom="13" data-title="Krzyzowe Jeziorko" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.179562&amp;mlon=17.914314#map=15/52.179562/17.914314" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Field. The Messtischblatt 1940 sheet prints the name as *Krzyzowe Jeziorko*.
+Field named *Krzyzowe Jeziorko* on the Messtischblatt 1940 sheet.
 
 </div>
 {% endraw %}

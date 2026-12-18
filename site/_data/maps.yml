@@ -10514,7 +10514,7 @@ mapadrogi1890:
     place: zdzary
     place_name: Zdżary
     name: null
-    form: Zdżary
+    form: Жджары
     shows: hamlet
     shows_en: Hamlet
     shows_de: Weiler
@@ -10540,7 +10540,7 @@ mapadrogi1890:
     place: bialobrzeg-karczma
     place_name: Karczma Białobrzeg
     name: null
-    form: Kar. Białobr.
+    form: Кар. Бѣлобр.
     shows: tavern
     shows_en: Tavern
     shows_de: Kretscham
@@ -10586,8 +10586,8 @@ messtischblatt1940:
   width: 33288
   height: 22044
   rms_m: 32.66
-  n_labels: 122
-  n_places: 76
+  n_labels: 121
+  n_places: 75
   labels:
   - id: messtischblatt1940-002
     role: place
@@ -12019,32 +12019,6 @@ messtischblatt1940:
     to: null
     n: null
     skipped: false
-  - id: messtischblatt1940-117
-    role: place
-    place: wielki-bor-obreb
-    place_name: Wielki-Bór Obręb
-    name: null
-    form: Wlk. Bor
-    shows: forest
-    shows_en: Forest
-    shows_de: Wald
-    feature: false
-    note: null
-    doubt_en: null
-    doubt_de: null
-    point:
-    - 17735
-    - 12881
-    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-117.jpg
-    lat: 52.081094
-    lon: 17.930869
-    refs: []
-    sort_name: Wielki-Bór Obręb
-    letter: null
-    from: null
-    to: null
-    n: null
-    skipped: false
   - id: messtischblatt1940-119
     role: place
     place: studzianka
@@ -13010,7 +12984,7 @@ messtischblatt1940:
   - id: messtischblatt1940-172
     role: place
     place: krzyzowe-jeziorko
-    place_name: Krzyżowe Jeziorko
+    place_name: Krzyzowe Jeziorko
     name: null
     form: Krzyzowe Jeziorko
     shows: field
@@ -13027,7 +13001,7 @@ messtischblatt1940:
     lat: 52.179562
     lon: 17.914314
     refs: []
-    sort_name: Krzyżowe Jeziorko
+    sort_name: Krzyzowe Jeziorko
     letter: null
     from: null
     to: null
@@ -28119,7 +28093,7 @@ trojwiorstowkiloc:
   width: 7844
   height: 6045
   rms_m: 117.52
-  n_labels: 90
+  n_labels: 89
   n_places: 58
   labels:
   - id: trojwiorstowkiloc-002
@@ -30124,32 +30098,6 @@ trojwiorstowkiloc:
     to: null
     n: null
     skipped: false
-  - id: trojwiorstowkiloc-133
-    role: place
-    place: swiatniki
-    place_name: Świątniki
-    name: null
-    form: K[c/l?]. Sviontn.
-    shows: unknown
-    shows_en: Unknown
-    shows_de: Unbekannt
-    feature: true
-    note: null
-    doubt_en: null
-    doubt_de: null
-    point:
-    - 4792
-    - 4164
-    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-133.jpg
-    lat: 52.16302
-    lon: 18.027475
-    refs: []
-    sort_name: Świątniki
-    letter: null
-    from: null
-    to: null
-    n: null
-    skipped: false
   - id: trojwiorstowkiloc-158
     role: windmill
     place: null
@@ -30441,7 +30389,7 @@ trojwiorstowkiloc:
     place: myszakow
     place_name: Myszaków
     name: null
-    form: F.
+    form: Ф.
     shows: folwark
     shows_en: Folwark
     shows_de: Vorwerk

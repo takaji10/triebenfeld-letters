@@ -329,11 +329,6 @@ positions:
   feature: true
   lon: 17.910872
   lat: 52.101952
-- label: trojwiorstowkiloc-133
-  place: swiatniki
-  feature: true
-  lon: 18.027475
-  lat: 52.16302
 - label: trojwiorstowkiloc-158
   place: null
   windmill: true
