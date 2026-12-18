@@ -12,20 +12,9 @@ location:
   precision: surveyed
   lat: 52.16899
   lon: 17.90016
-  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Zagórów, gmina Zagórów, powiat słupecki, województwo
-    wielkopolskie, Polska'
-text_en: Town east of Pyzdry. First mentioned as *Zagorovo* in a 1240 document where Archbishop Fulco of Gniezno
-  conferred the tithes from seven villages to Ląd Abbey.[^115] Mentioned in a 1261 document where Prince Bolesław
-  the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated
-  additional villages including Zagórów.[^116] In 1407, Władysław II Jagiełło gave permission to Ląd Abbey to establish
-  a city in the town of Zagórów and transfer it from Polish law to Magdeburg/Teutonic law. The city was made exempt
-  from any jurisdiction of existing castellans, judges, and other authorities, which was taken over by city authorities.
-  The right to hold a weekly open market was also granted.[^117] The parochial church in Zagórów was absorbed by
-  Ląd Abbey in 1414 in agreement with Paul, the rector of the church. In return the rector was invited to join the
-  monastery and was provided with clothing and a salary.[^118] Appeared with two windmills on Gilly 1802; with a
-  customs office (Richter 1843); with four windmills (Reymann 1834); renamed to *Hinterberg* during Nazi Germany
-  occupation (Hohensalza 1942). The Słownik geograficzny records it as a settlement (formerly a town), parish of
-  Zagórów, powiat słupecki.[^119]
+  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Zagórów, gmina Zagórów, powiat słupecki, województwo wielkopolskie, Polska'
+text_en: Town east of Pyzdry. First mentioned as *Zagorovo* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^115] Mentioned in a 1261 document where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages including Zagórów.[^116] In 1407, Władysław II Jagiełło gave permission to Ląd Abbey to establish a city in the town of Zagórów and transfer it from Polish law to Magdeburg/Teutonic law. The city was made exempt from any jurisdiction of existing castellans, judges, and other authorities, which was taken over by city authorities. The right to hold a weekly open market was also granted.[^117] The parochial church in Zagórów was absorbed by Ląd Abbey in 1414 in agreement with Paul, the rector of the church. In return the rector was invited to join the monastery and was provided with clothing and a salary.[^118] Appeared with two windmills on
+  Gilly 1802; with a customs office (Richter 1843); with four windmills (Reymann 1834); renamed to *Hinterberg* during Nazi Germany occupation (Hohensalza 1942). The Słownik geograficzny records it as a settlement (formerly a town), parish of Zagórów, powiat słupecki.[^119]
 names:
 - form: Zagórów
   year: null
@@ -144,6 +133,10 @@ maps:
   form: Zagurow
   note: null
   label: chrzanowski1858-002
+- map: wreschen1901
+  form: Zagórów
+  note: null
+  label: wreschen1901-012
 footnotes:
 - n: 115
   text: Zakrzewski, vol. 1, No. 222
@@ -186,5 +179,4 @@ footnotes:
   note: null
 review: []
 cemetery_en: Lutheran (Evangelical) cemetery about 1 km southwest of the centre of Zagórów, at 52°09'40.3"N 17°53'11.0"E.
-cemetery_de: Lutherischer (evangelischer) Friedhof etwa 1 km südwestlich des Zentrums von Zagórów, bei 52°09'40,3"N
-  17°53'11,0"O.
+cemetery_de: Lutherischer (evangelischer) Friedhof etwa 1 km südwestlich des Zentrums von Zagórów, bei 52°09'40,3"N 17°53'11,0"O.

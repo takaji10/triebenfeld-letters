@@ -94,6 +94,15 @@ maps:
   form: Łukom
   note: null
   label: chrzanowski1858-053
+- map: wreschen1901
+  form: Łukom
+  note: null
+  label: wreschen1901-052
+- map: wreschen1901
+  form: Łukom
+  note: null
+  label: wreschen1901-054
+  feature: manor
 footnotes:
 - n: 42
   text: Zakrzewski, vol. 1, No. 222

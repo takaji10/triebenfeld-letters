@@ -6801,3 +6801,5 @@ other folder of theirs.
 - **Auto-fill of the type**: the printed designation in the form comes before the gazetteer's kind (Kol./Ко./К./Колонія → colony; Hol./Хол./Х./Holendry/Olędry → Olęder settlement; Fol./Ф./Folwark → folwark; Osada/Ус./G. → settlement; Gajówka → forester's house), shown as "from the printed designation". Ludwigslust's gazetteer kind was Olęder settlement; the editor says colony, so the entry is now colony (German colony), which supersedes the 2026-11 ruling that the German-named colonies are all Olędry for this entry.
 
 - Windmill mode (the editor, 2026-12-17): the "+ Windmill" button is a toggle; while on, every click on empty map marks a windmill and a click on a marked windmill selects it for lettering and note; pressing the button again or Esc turns it off. Starting any other label turns it off.
+
+- Wreschen 1901 labelled by the editor 2026-12-18 (70 marks, 11 of them windmills) and put on the site; its fit comes from the marks alone (RMS 312 m on a 1:200 000 sheet) until a MapWarper .kml exists. Colberg 1827 has view_rotation 90 (turned clockwise to read upright, the editor, 2026-12-18); it is not yet labelled.

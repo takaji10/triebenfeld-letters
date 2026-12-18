@@ -279,6 +279,19 @@
   reference: 39/98/0/-/10091
   n_places: 3
   thumb: /assets/thumbs/map-pelzucki1901.jpg
+- slug: wreschen1901
+  cited_as: Wreschen 1901
+  year: 1901
+  kind_en: Topographic map
+  kind_de: Topographische Karte
+  title: Topographische Übersichtskarte des Deutschen Reiches 1:200 000, 94 Wreschen
+  title_en: Topographic general map of the German Empire 1:200,000, sheet 94 Wreschen
+  title_de: null
+  maker: Königlich-Preussische Landesaufnahme
+  holder: Archiwum Państwowe w Poznaniu
+  reference: M.top.200-11
+  n_places: 48
+  thumb: null
 - slug: messtischblatt1940
   cited_as: Messtischblatt 1940
   year: 1940

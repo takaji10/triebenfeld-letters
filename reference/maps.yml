@@ -309,7 +309,7 @@ maps:
     url: "https://polona.pl/item-view/328c103c-95e6-4d38-896e-733f1db7ea02?page=13"
     scale: "about 1:500 000"
     orientation: north-up
-    view_rotation: 0
+    view_rotation: 90   # the editor, 2026-12-18: turned 90 degrees clockwise to read upright
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Congress Poland 1816-1844 (1827, Colberg)/Kalisz Voivodeship.jpg'
     width: 16171
     height: 11749
@@ -529,7 +529,7 @@ maps:
     crop: null          # the sheet whole
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/wreschen1901/info.json"
-    in_project: false
+    in_project: true
   mapadrogi1890:
     cited_as: "Mapa dróg 1890"
     year: 1890

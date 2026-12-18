@@ -88,6 +88,20 @@ adamierz:
     label: trojwiorstowki1880-078
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-078.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Adamierz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-126
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-126.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -163,6 +177,9 @@ adamierz:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-078
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-126
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-067
@@ -248,6 +265,20 @@ anielewo:
     label: mapadrogi1890-030
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-030.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Ingelfingen
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-060
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-060.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -320,6 +351,9 @@ anielewo:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-030
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-060
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-051
@@ -419,6 +453,20 @@ augustinow:
     label: mapadrogi1890-016
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-016.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Augustynów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-084
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-084.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -494,6 +542,9 @@ augustinow:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-016
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-084
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-089
@@ -631,6 +682,20 @@ bialobrzeg:
     label: mapadrogi1890-078
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-078.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-002
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-002.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -706,6 +771,9 @@ bialobrzeg:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-078
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-002
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-075
@@ -1196,6 +1264,20 @@ bukowe:
     label: mapadrogi1890-018
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-018.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Bukowe
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-070
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-070.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -1280,6 +1362,20 @@ bukowe:
     label: trojwiorstowki1880-146
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-146.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: wreschen1901-072
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-072.jpg
+    refs: []
   maps_on_site:
   - map: gilly1802
     cited_as: Gilly 1802
@@ -1302,6 +1398,9 @@ bukowe:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-018
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-070
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-123
@@ -1390,6 +1489,20 @@ chrusciki:
     label: trojwiorstowki1880-120
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-120.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Adelhof
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-132
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-132.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -1448,6 +1561,9 @@ chrusciki:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-120
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-132
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-111
@@ -1538,6 +1654,20 @@ czarna-struga:
     label: trojwiorstowki1880-049
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-049.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Czarna Struga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-130
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-130.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -1593,6 +1723,9 @@ czarna-struga:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-049
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-130
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-035
@@ -1689,6 +1822,20 @@ czarnybrod:
     label: trojwiorstowki1880-052
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-052.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Czarny Bród
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-116
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-116.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -1778,6 +1925,9 @@ czarnybrod:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-052
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-116
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-115
@@ -2117,6 +2267,20 @@ drzewce:
     label: mapadrogi1890-014
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-014.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-046
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-046.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -2215,6 +2379,9 @@ drzewce:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-014
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-046
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-087
@@ -2554,6 +2721,20 @@ grabina:
     label: pelzucki1896-014
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-014.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-108
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-108.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -2629,6 +2810,9 @@ grabina:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-014
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-108
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-050
@@ -2990,6 +3174,20 @@ huta-lukomska:
     label: trojwiorstowki1880-070
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-070.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Huta Łukomska
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-056
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-056.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -3068,6 +3266,9 @@ huta-lukomska:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-070
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-056
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-053
@@ -3181,6 +3382,20 @@ huta-trabczynska:
     label: mapadrogi1890-036
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-036.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Huta Trąbczyńska
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-112
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-112.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -3259,6 +3474,9 @@ huta-trabczynska:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-036
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-112
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-015
@@ -3512,6 +3730,20 @@ imielno:
     label: trojwiorstowki1880-080
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-080.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Imielno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-048
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-048.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -3618,6 +3850,9 @@ imielno:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-080
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-048
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-125
@@ -3699,6 +3934,20 @@ jeziorko:
     label: trojwiorstowki1880-090
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-090.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Jeziorko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-044
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-044.jpg
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -3737,6 +3986,9 @@ jeziorko:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-090
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-044
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-027
@@ -4122,7 +4374,7 @@ kopojno:
   - map: wreschen1901
     cited_as: Wreschen 1901
     year: 1901
-    in_project: false
+    in_project: true
     form: null
     feature: null
     feature_en: null
@@ -4130,8 +4382,8 @@ kopojno:
     feature_gloss: null
     note: with a manor house
     note_de: null
-    label: null
-    crop: null
+    label: wreschen1901-024
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-024.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -4217,6 +4469,20 @@ kopojno:
     label: trojwiorstowki1880-172
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-172.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Kopojno
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: wreschen1901-026
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-026.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -4245,6 +4511,9 @@ kopojno:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-062
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-024
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-109
@@ -4755,6 +5024,20 @@ lazinskie-oledry:
     label: mapadrogi1890-038
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-038.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Kol. [Kolonia] Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-114
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-114.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -4861,6 +5144,9 @@ lazinskie-oledry:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-038
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-114
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-021
@@ -5019,6 +5305,20 @@ lazy-trabczyn:
     label: mapadrogi1890-040
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-040.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-076
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-076.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -5075,6 +5375,20 @@ lazy-trabczyn:
     label: ams1962-061
     crop: /assets/maps/crops/ams1962/ams1962-061.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: wreschen1901-078
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-078.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -5106,6 +5420,9 @@ lazy-trabczyn:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-040
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-076
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-011
@@ -5118,7 +5435,10 @@ lazy-trabczyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-061
-  features: []
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 lipowa-gorka:
   appearances:
   - map: zagorow1841
@@ -5316,6 +5636,20 @@ lomow:
     label: mapadrogi1890-026
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-026.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Łomów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-086
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-086.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -5403,6 +5737,9 @@ lomow:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-026
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-086
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-049
@@ -5502,6 +5839,20 @@ ludwigslust:
     label: mapadrogi1890-068
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-068.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Kol. [Kolonia] Ludwigslust
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-020
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-020.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -5563,6 +5914,9 @@ ludwigslust:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-068
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-020
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-023
@@ -5715,6 +6069,20 @@ lukom:
     label: mapadrogi1890-020
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-020.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-052
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-052.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -5799,6 +6167,20 @@ lukom:
     label: trojwiorstowki1880-162
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-162.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Łukom
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: wreschen1901-054
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-054.jpg
+    refs: []
   maps_on_site:
   - map: lukom1766
     cited_as: Łukom 1766
@@ -5830,6 +6212,9 @@ lukom:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-020
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-052
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-121
@@ -6029,6 +6414,20 @@ malgorzatow:
     label: mapadrogi1890-024
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-024.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Małgorzatów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-050
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-050.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -6090,6 +6489,9 @@ malgorzatow:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-024
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-050
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-074
@@ -6529,6 +6931,20 @@ michalinow-oledry:
     label: mapadrogi1890-034
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-034.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Michalinów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-110
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-110.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -6621,6 +7037,9 @@ michalinow-oledry:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-034
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-110
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-027
@@ -6722,6 +7141,20 @@ michalinow-olesnicki:
     note_de: null
     label: mapadrogi1890-044
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-044.jpg
+    refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Emilienheim
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-066
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-066.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -6826,6 +7259,9 @@ michalinow-olesnicki:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-044
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-066
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-091
@@ -6987,7 +7423,7 @@ myszakow:
   - map: wreschen1901
     cited_as: Wreschen 1901
     year: 1901
-    in_project: false
+    in_project: true
     form: null
     feature: null
     feature_en: null
@@ -6995,8 +7431,8 @@ myszakow:
     feature_gloss: null
     note: with a windmill
     note_de: null
-    label: null
-    crop: null
+    label: wreschen1901-124
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-124.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -7099,6 +7535,9 @@ myszakow:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-022
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-124
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-063
@@ -7432,6 +7871,20 @@ nowawies-trabczyn:
     label: mapadrogi1890-046
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-046.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Nowawieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-080
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-080.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -7488,6 +7941,20 @@ nowawies-trabczyn:
     label: ams1962-089
     crop: /assets/maps/crops/ams1962/ams1962-089.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: wreschen1901-082
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-082.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -7522,6 +7989,9 @@ nowawies-trabczyn:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-046
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-080
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-095
@@ -7534,7 +8004,10 @@ nowawies-trabczyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-089
-  features: []
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 olchowo:
   appearances:
   - map: reymann1834
@@ -7606,6 +8079,20 @@ olchowo:
     note_de: null
     label: mapadrogi1890-070
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-070.jpg
+    refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Kol. [Kolonia] Sophienthal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-022
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-022.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -7679,6 +8166,9 @@ olchowo:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-070
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-022
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-103
@@ -7820,6 +8310,20 @@ olesnica:
     label: mapadrogi1890-066
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-066.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Oleśnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-014
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-014.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -7904,6 +8408,9 @@ olesnica:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-066
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-014
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-099
@@ -7947,6 +8454,20 @@ olesnica-folwark:
     label: trojwiorstowki1880-170
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-170.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-016
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-016.jpg
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -7968,6 +8489,9 @@ olesnica-folwark:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-170
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-016
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
@@ -8001,6 +8525,20 @@ orlina-duza:
     note_de: null
     label: trojwiorstowki1880-176
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-176.jpg
+    refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Orliny Duże
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-120
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-120.jpg
     refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
@@ -8051,6 +8589,9 @@ orlina-duza:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-176
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-120
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-110
@@ -8214,6 +8755,20 @@ osiny:
     label: mapadrogi1890-042
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-042.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-074
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-074.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -8304,6 +8859,9 @@ osiny:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-042
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-074
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-005
@@ -8462,7 +9020,7 @@ podbiel:
   - map: wreschen1901
     cited_as: Wreschen 1901
     year: 1901
-    in_project: false
+    in_project: true
     form: null
     feature: null
     feature_en: null
@@ -8470,8 +9028,8 @@ podbiel:
     feature_gloss: null
     note: Depicted as a folwark on
     note_de: null
-    label: null
-    crop: null
+    label: wreschen1901-094
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-094.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -8529,6 +9087,20 @@ podbiel:
     label: ams1962-085
     crop: /assets/maps/crops/ams1962/ams1962-085.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: wreschen1901-096
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-096.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -8560,6 +9132,9 @@ podbiel:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-052
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-094
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-039
@@ -8572,7 +9147,10 @@ podbiel:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-085
-  features: []
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
 porabki:
   appearances:
   - map: trabczyn1790
@@ -9578,6 +10156,20 @@ skokum:
     label: mapadrogi1890-064
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-064.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Skokom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-018
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-018.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -9662,6 +10254,9 @@ skokum:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-064
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-018
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-101
@@ -9775,6 +10370,20 @@ smoleniec:
     label: trojwiorstowki1880-074
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-074.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Smoleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-058
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-058.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -9853,6 +10462,9 @@ smoleniec:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-074
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-058
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-059
@@ -9913,7 +10525,7 @@ stanislawow:
   - map: wreschen1901
     cited_as: Wreschen 1901
     year: 1901
-    in_project: false
+    in_project: true
     form: null
     feature: null
     feature_en: null
@@ -9921,8 +10533,8 @@ stanislawow:
     feature_gloss: null
     note: Appeared as a folwark
     note_de: null
-    label: null
-    crop: null
+    label: wreschen1901-106
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-106.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -9990,6 +10602,9 @@ stanislawow:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-022
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-106
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-031
@@ -10033,6 +10648,20 @@ stanislawow-foresters-house:
     label: trojwiorstowki1880-134
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-134.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-104
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-104.jpg
+    refs: []
   maps_on_site:
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -10040,6 +10669,9 @@ stanislawow-foresters-house:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-134
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-104
   features: []
 stawisko:
   appearances:
@@ -10127,6 +10759,20 @@ stawisko:
     label: trojwiorstowki1880-061
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-061.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Stawisko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-122
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-122.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -10203,6 +10849,9 @@ stawisko:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-061
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-122
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-047
@@ -10330,6 +10979,20 @@ studzianka:
     label: pelzucki1896-006
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-006.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Studzienka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-118
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-118.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -10439,6 +11102,9 @@ studzianka:
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-006
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-118
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-119
@@ -10600,6 +11266,20 @@ swiatniki:
     label: mapadrogi1890-060
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-060.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Swiontniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-134
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-134.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -10673,6 +11353,9 @@ swiatniki:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-060
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-134
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-113
@@ -10811,6 +11494,20 @@ szetlew:
     label: trojwiorstowki1880-019
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-019.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Szetlew
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-102
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-102.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -10895,6 +11592,9 @@ szetlew:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-019
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-102
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-037
@@ -11078,6 +11778,20 @@ szetlewek:
     label: mapadrogi1890-058
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-058.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Szetlewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-098
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-098.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -11148,6 +11862,20 @@ szetlewek:
     label: trojwiorstowki1880-140
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-140.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: wreschen1901-100
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-100.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -11182,6 +11910,9 @@ szetlewek:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-058
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-098
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-033
@@ -11394,6 +12125,20 @@ tarszewo:
     label: mapadrogi1890-072
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-072.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Kol. [Kolonia] Friedrichsfeld
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-028
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-028.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -11497,6 +12242,9 @@ tarszewo:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-072
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-028
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-107
@@ -11701,6 +12449,34 @@ trabczyn:
     label: pelzucki1901-003
     crop: /assets/maps/crops/pelzucki1901/pelzucki1901-003.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Trombczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-088
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-088.jpg
+    refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-092
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-092.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -11827,6 +12603,20 @@ trabczyn:
     label: trojwiorstowki1880-136
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-136.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Gt.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: wreschen1901-090
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-090.jpg
+    refs: []
   maps_on_site:
   - map: blaeu1665
     cited_as: Blaeu 1665
@@ -11864,6 +12654,9 @@ trabczyn:
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     label: pelzucki1901-003
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-088
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-097
@@ -12377,6 +13170,20 @@ wlodzimirow:
     label: null
     crop: null
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw. Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-068
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-068.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -12449,6 +13256,9 @@ wlodzimirow:
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     label: null
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-068
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-045
@@ -12653,6 +13463,34 @@ wrabczyn:
     label: mapadrogi1890-004
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-004.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Wrombczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-008
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-008.jpg
+    refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Vw.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-010
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-010.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -12765,6 +13603,9 @@ wrabczyn:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-004
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-008
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-077
@@ -12919,7 +13760,7 @@ wrabczynek:
   - map: wreschen1901
     cited_as: Wreschen 1901
     year: 1901
-    in_project: false
+    in_project: true
     form: null
     feature: null
     feature_en: null
@@ -12927,8 +13768,8 @@ wrabczynek:
     feature_gloss: null
     note: with a windmill
     note_de: null
-    label: null
-    crop: null
+    label: wreschen1901-004
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-004.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -13042,6 +13883,20 @@ wrabczynek:
     label: trojwiorstowki1880-158
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-158.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Gt.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: wreschen1901-006
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-006.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -13067,6 +13922,9 @@ wrabczynek:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-010
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-004
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-073
@@ -13272,6 +14130,20 @@ wrabczynkowskie-holendry:
     label: mapadrogi1890-074
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-074.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Kol. [Kolonia] Wrombczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-128
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-128.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -13353,6 +14225,9 @@ wrabczynkowskie-holendry:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-074
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-128
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-069
@@ -13501,6 +14376,20 @@ wymyslow:
     label: trojwiorstowki1880-106
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-106.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-136
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-136.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -13582,6 +14471,9 @@ wymyslow:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-106
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-136
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-105
@@ -13779,6 +14671,20 @@ zagorowo:
     label: mapadrogi1890-002
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-002.jpg
     refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: Zagórów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: wreschen1901-012
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-012.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -13959,6 +14865,9 @@ zagorowo:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-002
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    label: wreschen1901-012
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-085

@@ -1,0 +1,1278 @@
+# The editor's marks on the map wreschen1901, from the labelling page, imported from
+# labels_wreschen1901_20261218-0909.json on 2026-12-18 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: wreschen1901
+width: 8496
+height: 7766
+saved: '2026-12-18T08:09:48.757Z'
+labels:
+- id: wreschen1901-002
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Białobrzeg
+  point: [3910, 4536]
+  trace:
+  - [3807, 4519]
+  - [4043, 4519]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-004
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Wrombczynek
+  point: [4177, 4563]
+  trace:
+  - [4056, 4630]
+  - [4347, 4629]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-006
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: Gt.
+  point: [4156, 4570]
+  trace:
+  - [4105, 4589]
+  - [4145, 4587]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-008
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrombczyn
+  point: [4479, 4664]
+  trace:
+  - [4379, 4729]
+  - [4606, 4732]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-010
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Vw.
+  point: [4501, 4664]
+  trace:
+  - [4512, 4670]
+  - [4555, 4672]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-012
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagórów
+  point: [4787, 4664]
+  trace:
+  - [4839, 4658]
+  - [5119, 4662]
+  height: 80
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-014
+  role: place
+  place: olesnica
+  new_place: null
+  form: Oleśnica
+  point: [5024, 4725]
+  trace:
+  - [4919, 4792]
+  - [5100, 4792]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-016
+  role: place
+  place: olesnica-folwark
+  new_place: null
+  form: Vw.
+  point: [5065, 4736]
+  trace:
+  - [5075, 4741]
+  - [5118, 4743]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-018
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokom
+  point: [5268, 4724]
+  trace:
+  - [5188, 4712]
+  - [5362, 4709]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-020
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Kol. Ludwigslust
+  point: [5238, 4613]
+  trace:
+  - [5106, 4590]
+  - [5425, 4591]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-022
+  role: place
+  place: olchowo
+  new_place: null
+  form: Kol. Sophienthal
+  point: [5226, 4508]
+  trace:
+  - [5041, 4471]
+  - [5373, 4471]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-024
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [5515, 4696]
+  trace:
+  - [5368, 4776]
+  - [5544, 4778]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-026
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopojno
+  point: [5479, 4700]
+  trace:
+  - [5544, 4698]
+  - [5590, 4692]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-028
+  role: place
+  place: tarszewo
+  new_place: null
+  form: Kol. Friedrichsfeld
+  point: [5672, 4561]
+  trace:
+  - [5542, 4542]
+  - [5965, 4549]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-030
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4753, 4630]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-032
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4742, 4661]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-034
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4865, 4699]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-036
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4743, 5163]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-038
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3938, 5029]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-040
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5308, 4795]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-042
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5333, 4892]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-044
+  role: place
+  place: jeziorko
+  new_place: null
+  form: Jeziorko
+  point: [4626, 4838]
+  trace:
+  - [4645, 4858]
+  - [4784, 4858]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-046
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [4723, 5021]
+  trace:
+  - [4614, 5005]
+  - [4787, 5005]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-048
+  role: place
+  place: imielno
+  new_place: null
+  form: Imielno
+  point: [4419, 5002]
+  trace:
+  - [4345, 4990]
+  - [4467, 4990]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-050
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Małgorzatów
+  point: [4224, 5081]
+  trace:
+  - [4166, 5060]
+  - [4388, 5064]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-052
+  role: place
+  place: lukom
+  new_place: null
+  form: Łukom
+  point: [4346, 5175]
+  trace:
+  - [4165, 5197]
+  - [4316, 5197]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-054
+  role: place
+  place: lukom
+  new_place: null
+  form: Łukom
+  point: [4324, 5175]
+  trace:
+  - [4321, 5145]
+  - [4368, 5144]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-056
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: Huta Łukomska
+  point: [4255, 5372]
+  trace:
+  - [4175, 5359]
+  - [4274, 5359]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-058
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoleniec
+  point: [3868, 5356]
+  trace:
+  - [3786, 5415]
+  - [4010, 5415]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-060
+  role: place
+  place: anielewo
+  new_place: null
+  form: Ingelfingen
+  point: [3979, 5531]
+  trace:
+  - [3819, 5591]
+  - [4083, 5593]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-061
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4859, 5547]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-062
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5000, 5406]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-063
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5534, 4748]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-064
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5781, 4886]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-066
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Emilienheim
+  point: [4821, 5126]
+  trace:
+  - [4744, 5182]
+  - [4996, 5183]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-068
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: Vw. Włodzimirów
+  point: [4816, 5290]
+  trace:
+  - [4677, 5270]
+  - [4848, 5273]
+  - [4692, 5323]
+  - [4828, 5324]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-070
+  role: place
+  place: bukowe
+  new_place: null
+  form: Bukowe
+  point: [4526, 5179]
+  trace:
+  - [4532, 5183]
+  - [4678, 5183]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-072
+  role: place
+  place: bukowe
+  new_place: null
+  form: Vw.
+  point: [4541, 5208]
+  trace:
+  - [4528, 5248]
+  - [4572, 5252]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-074
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [5035, 5257]
+  trace:
+  - [4982, 5296]
+  - [5065, 5298]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-076
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [5202, 5236]
+  trace:
+  - [5116, 5216]
+  - [5213, 5218]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-078
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Vw.
+  point: [5121, 5168]
+  trace:
+  - [5104, 5154]
+  - [5151, 5152]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-080
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowawieś
+  point: [5032, 4986]
+  trace:
+  - [5054, 4975]
+  - [5228, 4977]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-082
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Vw.
+  point: [5064, 5005]
+  trace:
+  - [5075, 5004]
+  - [5120, 5005]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-084
+  role: place
+  place: augustinow
+  new_place: null
+  form: Augustynów
+  point: [4609, 5077]
+  trace:
+  - [4458, 5083]
+  - [4591, 5081]
+  - [4461, 5136]
+  - [4608, 5137]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-086
+  role: place
+  place: lomow
+  new_place: null
+  form: Łomów
+  point: [4412, 5336]
+  trace:
+  - [4441, 5334]
+  - [4574, 5336]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-088
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trombczyn
+  point: [5308, 5021]
+  trace:
+  - [5186, 5079]
+  - [5419, 5079]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-090
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Gt.
+  point: [5327, 5025]
+  trace:
+  - [5342, 5034]
+  - [5387, 5034]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-092
+  role: place
+  place: trabczyn
+  new_place: null
+  form: '-'
+  point: [5271, 4984]
+  trace:
+  - [5261, 4991]
+  - [5284, 4991]
+  height: 20
+  shows: brickworks
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-094
+  role: place
+  place: podbiel
+  new_place: null
+  form: Podbiel
+  point: [5535, 5103]
+  trace:
+  - [5469, 5082]
+  - [5604, 5083]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-096
+  role: place
+  place: podbiel
+  new_place: null
+  form: Vw.
+  point: [5508, 5102]
+  trace:
+  - [5447, 5114]
+  - [5490, 5115]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-098
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetlewek
+  point: [5578, 5281]
+  trace:
+  - [5476, 5244]
+  - [5676, 5244]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-100
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Vw.
+  point: [5603, 5268]
+  trace:
+  - [5595, 5312]
+  - [5634, 5314]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: wreschen1901-102
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetlew
+  point: [5601, 5144]
+  trace:
+  - [5619, 5145]
+  - [5791, 5147]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-104
+  role: place
+  place: stanislawow-foresters-house
+  new_place: null
+  form: '-'
+  point: [5378, 5384]
+  trace:
+  - [5369, 5390]
+  - [5390, 5389]
+  height: 40
+  shows: foresters-house
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-106
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Vw.
+  point: [5455, 5350]
+  trace:
+  - [5450, 5389]
+  - [5498, 5391]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-108
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [4905, 5416]
+  trace:
+  - [4776, 5406]
+  - [4903, 5406]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-110
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Michalinów
+  point: [5071, 5466]
+  trace:
+  - [4989, 5449]
+  - [5225, 5451]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-112
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: Huta Trąbczyńska
+  point: [5104, 5529]
+  trace:
+  - [5017, 5561]
+  - [5106, 5561]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-114
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: Kol. Łazy
+  point: [4831, 5543]
+  trace:
+  - [4785, 5512]
+  - [4876, 5514]
+  - [4764, 5621]
+  - [4876, 5623]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-116
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarny Bród
+  point: [5281, 5752]
+  trace:
+  - [5124, 5794]
+  - [5417, 5793]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-118
+  role: place
+  place: studzianka
+  new_place: null
+  form: Studzienka
+  point: [4557, 5817]
+  trace:
+  - [4558, 5869]
+  - [4789, 5871]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-120
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: Orliny Duże
+  point: [4988, 5945]
+  trace:
+  - [4884, 6008]
+  - [5202, 6016]
+  - [4901, 5898]
+  - [5023, 5897]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-122
+  role: place
+  place: stawisko
+  new_place: null
+  form: Stawisko
+  point: [4559, 5481]
+  trace:
+  - [4412, 5474]
+  - [4574, 5473]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-124
+  role: place
+  place: myszakow
+  new_place: null
+  form: Myszaków
+  point: [3976, 5069]
+  trace:
+  - [3823, 5121]
+  - [4051, 5126]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-126
+  role: place
+  place: adamierz
+  new_place: null
+  form: Adamierz
+  point: [4013, 4917]
+  trace:
+  - [3956, 4902]
+  - [4129, 4904]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-128
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: Kol. Wrombczyn
+  point: [3961, 4762]
+  trace:
+  - [3744, 4744]
+  - [4077, 4745]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: wreschen1901-130
+  role: place
+  place: czarna-struga
+  new_place: null
+  form: Czarna Struga
+  point: [5588, 5513]
+  trace:
+  - [5574, 5421]
+  - [5580, 5467]
+  - [5590, 5512]
+  - [5602, 5529]
+  - [5629, 5556]
+  - [5639, 5578]
+  - [5648, 5629]
+  height: 40
+  shows: water
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-132
+  role: place
+  place: chrusciki
+  new_place: null
+  form: Adelhof
+  point: [5660, 4750]
+  trace:
+  - [5715, 4769]
+  - [5889, 4770]
+  height: 40
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-134
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swiontniki
+  point: [5877, 4886]
+  trace:
+  - [5756, 4847]
+  - [5986, 4848]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: wreschen1901-136
+  role: place
+  place: wymyslow
+  new_place: null
+  form: '-'
+  point: [4829, 4531]
+  trace:
+  - [4819, 4550]
+  - [4850, 4549]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
