@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-56 open: 24 decision, 9 task, 15 claude, 8 waiting.
+55 open: 24 decision, 8 task, 15 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -568,16 +568,5 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       gazetteer's kind stays as it is and the earlier designations are not yet written
       into the places' descriptions. Where a place really was another type at an earlier
       date, tick "also true" so that the place page can say so in its text. The sheet is
-      served by Claude from the review folder: if the address does not open, ask for it
-      to be started again.
-
-## Maps (2026-12-18)
-
-- [ ] **Check Claude's Russian readings of two labels on Mapa dróg 1890** (`t997-read-four-new-russian-forms`, task). The editor typed two labels on Mapa dróg 1890 in Latin letters (Zdżary and Kar.
-      Białobr., the tavern of Białobrzeg). Claude put them into Russian and held them
-      against the sheet: Жджары (medium confidence) and Кар. Бѣлобр. (low). The spot
-      sheet at http://localhost:8780/ru-forms-1/ shows each label enlarged with the
-      reading in a box and names the letters that could be read two ways; correct the
-      boxes, press "Save answers" and hand over the file it downloads. The sheet is
       served by Claude from the review folder: if the address does not open, ask for it
       to be started again.

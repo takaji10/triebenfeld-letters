@@ -814,7 +814,7 @@ labels:
   role: place
   place: zdzary
   new_place: null
-  form: Жджары
+  form: Жджарыъ
   point: [2713, 9883]
   trace:
   - [2402, 9918]
@@ -829,12 +829,12 @@ labels:
   n: null
   skipped: null
   form_standard: Zdżary
-  form_map_conf: medium
+  form_map_conf: high
 - id: mapadrogi1890-082
   role: place
   place: bialobrzeg-karczma
   new_place: null
-  form: Кар. Бѣлобр.
+  form: Кар. Бялобр.
   point: [2204, 9523]
   trace:
   - [1923, 9519]
@@ -850,4 +850,4 @@ labels:
   skipped: null
   printed: true
   form_standard: Kar. Białobr.
-  form_map_conf: low
+  form_map_conf: high

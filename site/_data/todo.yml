@@ -1180,28 +1180,10 @@ groups:
     note: ''
     editor_note: ''
     h: f5e18897
-- name: Maps (2026-12-18)
-  items:
-  - id: t997-read-four-new-russian-forms
-    title: Check Claude's Russian readings of two labels on Mapa dróg 1890
-    kind: task
-    text: 'The editor typed two labels on Mapa dróg 1890 in Latin letters (Zdżary and Kar. Białobr., the
-      tavern of Białobrzeg). Claude put them into Russian and held them against the sheet: Жджары (medium
-      confidence) and Кар. Бѣлобр. (low). The spot sheet at http://localhost:8780/ru-forms-1/ shows each
-      label enlarged with the reading in a box and names the letters that could be read two ways; correct
-      the boxes, press "Save answers" and hand over the file it downloads. The sheet is served by Claude
-      from the review folder: if the address does not open, ask for it to be started again.'
-    points: []
-    options: []
-    links: []
-    nc: ''
-    note: ''
-    editor_note: ''
-    h: ed8389c4
 counts:
   question: 0
   decision: 24
-  task: 9
+  task: 8
   claude: 15
   waiting: 8
-total: 56
+total: 55
