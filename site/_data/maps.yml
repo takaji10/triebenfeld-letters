@@ -23,8 +23,8 @@ ams1962:
   width: 13528
   height: 17841
   rms_m: 37.99
-  n_labels: 105
-  n_places: 66
+  n_labels: 104
+  n_places: 65
   labels:
   - id: ams1962-003
     role: place
@@ -266,9 +266,9 @@ ams1962:
     place_name: Huta Łukomska
     name: null
     form: Łukomska Huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -1399,32 +1399,6 @@ ams1962:
     lon: 17.903534
     refs: []
     sort_name: Wymysłów
-    letter: null
-    from: null
-    to: null
-    n: null
-    skipped: false
-  - id: ams1962-115
-    role: place
-    place: lipowa-gorka
-    place_name: Lipowa Górka
-    name: null
-    form: Lipowa Górka
-    shows: hill
-    shows_en: Hill or mound
-    shows_de: Hügel
-    feature: false
-    note: null
-    doubt_en: null
-    doubt_de: null
-    point:
-    - 8608
-    - 4173
-    crop: /assets/maps/crops/ams1962/ams1962-115.jpg
-    lat: 52.188603
-    lon: 17.888173
-    refs: []
-    sort_name: Lipowa Górka
     letter: null
     from: null
     to: null
@@ -3648,9 +3622,9 @@ chrzanowski1858:
     place_name: Huta Łukomska
     name: null
     form: Stara huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -5130,9 +5104,9 @@ gilly1802:
     place_name: Huta Łukomska
     name: null
     form: Stara Huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -6716,9 +6690,9 @@ hohensalza1942:
     place_name: Huta Łukomska
     name: null
     form: Łukomska Huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -9285,9 +9259,9 @@ lukom1766:
     place_name: Huta Łukomska
     name: null
     form: Huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -11245,9 +11219,9 @@ messtischblatt1940:
     place_name: Huta Łukomska
     name: null
     form: Lukomska Huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -13036,7 +13010,7 @@ messtischblatt1940:
   - id: messtischblatt1940-172
     role: place
     place: krzyzowe-jeziorko
-    place_name: Krzyzowe Jeziorko
+    place_name: Krzyżowe Jeziorko
     name: null
     form: Krzyzowe Jeziorko
     shows: field
@@ -13053,7 +13027,7 @@ messtischblatt1940:
     lat: 52.179562
     lon: 17.914314
     refs: []
-    sort_name: Krzyzowe Jeziorko
+    sort_name: Krzyżowe Jeziorko
     letter: null
     from: null
     to: null
@@ -21778,9 +21752,9 @@ richter1843:
     place_name: Huta Łukomska
     name: null
     form: Huta Lakomska
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -23797,8 +23771,8 @@ slupca1957:
   width: 6132
   height: 8286
   rms_m: 37.61
-  n_labels: 71
-  n_places: 71
+  n_labels: 70
+  n_places: 70
   labels:
   - id: slupca1957-003
     role: place
@@ -24352,9 +24326,9 @@ slupca1957:
     place_name: Huta Łukomska
     name: null
     form: Łukomska Huta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -25277,32 +25251,6 @@ slupca1957:
     lon: 17.908496
     refs: []
     sort_name: Rydlowa Góra
-    letter: null
-    from: null
-    to: null
-    n: null
-    skipped: false
-  - id: slupca1957-178
-    role: place
-    place: lipowa-gorka
-    place_name: Lipowa Górka
-    name: null
-    form: Lipowa Górka
-    shows: hill
-    shows_en: Hill or mound
-    shows_de: Hügel
-    feature: false
-    note: null
-    doubt_en: null
-    doubt_de: null
-    point:
-    - 2579
-    - 4819
-    crop: /assets/maps/crops/slupca1957/slupca1957-178.jpg
-    lat: 52.188552
-    lon: 17.884431
-    refs: []
-    sort_name: Lipowa Górka
     letter: null
     from: null
     to: null
@@ -26697,9 +26645,9 @@ trojwiorstowki1880:
     place_name: Huta Łukomska
     name: null
     form: Guta
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -27915,8 +27863,8 @@ trojwiorstowki1880:
     skipped: false
   - id: trojwiorstowki1880-166
     role: place
-    place: bialobrzeg-mlyn
-    place_name: Białobrzeg Młyn
+    place: kolonia-bialobrzeg
+    place_name: Kolonia Białobrzeg
     name: null
     form: G. Białobrzski
     shows: settlement
@@ -27933,7 +27881,7 @@ trojwiorstowki1880:
     lat: 52.175912
     lon: 17.75218
     refs: []
-    sort_name: Białobrzeg Młyn
+    sort_name: Kolonia Białobrzeg
     letter: null
     from: null
     to: null
@@ -28592,8 +28540,8 @@ trojwiorstowkiloc:
     skipped: false
   - id: trojwiorstowkiloc-034
     role: place
-    place: bialobrzeg-mlyn
-    place_name: Białobrzeg Młyn
+    place: kolonia-bialobrzeg
+    place_name: Kolonia Białobrzeg
     name: null
     form: Ус. Бялобржег
     shows: settlement
@@ -28610,7 +28558,7 @@ trojwiorstowkiloc:
     lat: 52.175356
     lon: 17.755011
     refs: []
-    sort_name: Białobrzeg Młyn
+    sort_name: Kolonia Białobrzeg
     letter: null
     from: null
     to: null
@@ -33141,8 +33089,8 @@ zagorow1841:
   width: 8916
   height: 5470
   rms_m: 11.4
-  n_labels: 6
-  n_places: 6
+  n_labels: 5
+  n_places: 5
   labels:
   - id: zagorow1841-002
     role: place
@@ -33243,32 +33191,6 @@ zagorow1841:
     lon: 17.895521
     refs: []
     sort_name: Wymysłów
-    letter: null
-    from: null
-    to: null
-    n: null
-    skipped: false
-  - id: zagorow1841-010
-    role: place
-    place: lipowa-gorka
-    place_name: Lipowa Górka
-    name: null
-    form: Lipowa Górka
-    shows: hill
-    shows_en: Hill or mound
-    shows_de: Hügel
-    feature: false
-    note: null
-    doubt_en: null
-    doubt_de: null
-    point:
-    - 4183
-    - 679
-    crop: /assets/maps/crops/zagorow1841/zagorow1841-010.jpg
-    lat: 52.198541
-    lon: 17.880788
-    refs: []
-    sort_name: Lipowa Górka
     letter: null
     from: null
     to: null

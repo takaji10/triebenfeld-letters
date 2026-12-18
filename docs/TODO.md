@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-57 open: 24 decision, 10 task, 15 claude, 8 waiting.
+56 open: 24 decision, 9 task, 15 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -577,19 +577,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       because no Russian reading of them has been made from the images: on the Mapa dróg
       1890 the one the editor typed "Zdżary" and the one typed "Kar. Białobr." (Karczma
       Białobrzeg); on the Trójwiorstówki (LoC) the feature of Świątniki typed "K[c/l?].
-      Sviontn." and the folwark of Myszaków typed "F." (very probably Ф.). Each needs
-      two independent readings from the enlarged sheet, then the Russian form entered in
-      maps/<map>/labels.yml and the place's gazetteer item.
-
-- [ ] **Decide the open points left by the label import of 18 December 2026** (`t998-label-import-open-points-2026-12-18`, task). Left open when the new label files were taken in: (1) Białobrzeg Młyn now holds only the
-      mill labels, but two older labels typed settlement still stand on it (the
-      Trójwiorstówki 1880 "G. Białobrzski" and the Russian sheet's "Ус. Бялобржег"): do
-      they belong to Kolonia Białobrzeg? (2) The three Lipowa Górka labels (Army Map
-      Service 1962, Słupca 1957, Zagórów 1841) and the Messtischblatt 1940 label "Wlk.
-      Bor" were missing from your new files; they were left in place, not deleted. (3)
-      You typed Huta Łukomska as a hamlet on Wreschen 1901; the gazetteer calls it a
-      village and the next import of that map would turn the label back, so either the
-      place becomes a hamlet or the label stays a village. (4) The forest the Army Map
-      Service 1962 calls "Zagórów Forest" and Słupca 1957 "Zagórowa" is one entry, as is
-      Iamnica / Jamnica. (5) "Krzyzowe Jeziorko" is written as typed, without the
-      diacritic.
+      Sviontn." and the folwark of Myszaków typed "F." (very probably Ф.). The spot
+      sheet at http://localhost:8780/ru-forms-1/ shows each label enlarged with a box
+      for what the map prints (Latin letters are fine); press "Save answers" and hand
+      over the file it downloads. The sheet is served by Claude from the review folder:
+      if the address does not open, ask for it to be started again.

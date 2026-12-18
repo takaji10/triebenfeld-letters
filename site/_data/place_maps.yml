@@ -945,34 +945,6 @@ bialobrzeg-mlyn:
     label: chrzanowski1858-107
     crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-107.jpg
     refs: []
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    year: 1872
-    in_project: true
-    form: Ус. [усадьба] Бялобржег
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowkiloc-034
-    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-034.jpg
-    refs: []
-  - map: trojwiorstowki1880
-    cited_as: Trójwiorstówki 1880
-    year: 1880
-    in_project: true
-    form: G. [Gehöft] Białobrzski
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trojwiorstowki1880-166
-    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-166.jpg
-    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -989,12 +961,6 @@ bialobrzeg-mlyn:
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     label: chrzanowski1858-107
-  - map: trojwiorstowkiloc
-    cited_as: Trójwiorstówki (LoC)
-    label: trojwiorstowkiloc-034
-  - map: trojwiorstowki1880
-    cited_as: Trójwiorstówki 1880
-    label: trojwiorstowki1880-166
   features: []
 bieganszczyzna:
   appearances:
@@ -4420,6 +4386,34 @@ kirchol:
   features: []
 kolonia-bialobrzeg:
   appearances:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: Ус. [усадьба] Бялобржег
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-034
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-034.jpg
+    refs: []
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    year: 1880
+    in_project: true
+    form: G. [Gehöft] Białobrzski
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowki1880-166
+    crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-166.jpg
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -4463,6 +4457,12 @@ kolonia-bialobrzeg:
     crop: /assets/maps/crops/ams1962/ams1962-186.jpg
     refs: []
   maps_on_site:
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    label: trojwiorstowkiloc-034
+  - map: trojwiorstowki1880
+    cited_as: Trójwiorstówki 1880
+    label: trojwiorstowki1880-166
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-199
@@ -6129,61 +6129,6 @@ lazy-trabczyn:
   - kind: mill
     en: Mill
     de: Mühle
-lipowa-gorka:
-  appearances:
-  - map: zagorow1841
-    cited_as: Zagórów 1841
-    year: 1841
-    in_project: true
-    form: Lipowa Górka
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: zagorow1841-010
-    crop: /assets/maps/crops/zagorow1841/zagorow1841-010.jpg
-    refs: []
-  - map: slupca1957
-    cited_as: Słupca 1957
-    year: 1957
-    in_project: true
-    form: Lipowa Górka
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: slupca1957-178
-    crop: /assets/maps/crops/slupca1957/slupca1957-178.jpg
-    refs: []
-  - map: ams1962
-    cited_as: Army Map Service 1962
-    year: 1962
-    in_project: true
-    form: Lipowa Górka
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: ams1962-115
-    crop: /assets/maps/crops/ams1962/ams1962-115.jpg
-    refs: []
-  maps_on_site:
-  - map: zagorow1841
-    cited_as: Zagórów 1841
-    label: zagorow1841-010
-  - map: slupca1957
-    cited_as: Słupca 1957
-    label: slupca1957-178
-  - map: ams1962
-    cited_as: Army Map Service 1962
-    label: ams1962-115
-  features: []
 lomow:
   appearances:
   - map: lukom1766

@@ -401,7 +401,7 @@ labels:
   - [1941, 5723]
   - [2130, 5723]
   height: 40
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -1044,24 +1044,6 @@ labels:
   - [2815, 4805]
   - [2780, 4825]
   - [2822, 4825]
-  height: 20
-  shows: hill
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
-- id: slupca1957-178
-  role: place
-  place: lipowa-gorka
-  new_place: null
-  form: Lipowa Górka
-  point: [2579, 4819]
-  trace:
-  - [2515, 4812]
-  - [2632, 4812]
   height: 20
   shows: hill
   note: null

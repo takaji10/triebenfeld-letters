@@ -319,8 +319,8 @@ tier1:
 - slug: huta-lukomska
   name: Huta Łukomska
   name_de: Huta Łukomska
-  kind_en: Village
-  kind_de: Dorf
+  kind_en: Hamlet
+  kind_de: Weiler
   german: ''
   historical: false
 - slug: huta-trabczynska
@@ -501,8 +501,8 @@ tier1:
   german: ''
   historical: false
 - slug: krzyzowe-jeziorko
-  name: Krzyzowe Jeziorko
-  name_de: Krzyzowe Jeziorko
+  name: Krzyżowe Jeziorko
+  name_de: Krzyżowe Jeziorko
   kind_en: Field
   kind_de: Flur
   german: ''
@@ -531,13 +531,6 @@ tier1:
   kind_de: Dorf
   german: ''
   historical: false
-- slug: lipowa-gorka
-  name: Lipowa Górka
-  name_de: Lipowa Górka
-  kind_en: Hill
-  kind_de: Hügel
-  german: ''
-  historical: true
 - slug: lisewska-kolonia
   name: Lisewska Kolonia
   name_de: Lisewska Kolonia

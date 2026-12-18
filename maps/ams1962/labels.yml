@@ -179,7 +179,7 @@ labels:
   - [6195, 7730]
   - [6581, 7726]
   height: 60
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -959,24 +959,6 @@ labels:
   - [9439, 4685]
   height: 60
   shows: hamlet
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
-- id: ams1962-115
-  role: place
-  place: lipowa-gorka
-  new_place: null
-  form: Lipowa Górka
-  point: [8608, 4173]
-  trace:
-  - [8382, 4215]
-  - [8833, 4220]
-  height: 60
-  shows: hill
   note: null
   refs: null
   letter: null

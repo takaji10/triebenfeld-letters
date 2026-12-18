@@ -1026,21 +1026,17 @@ items:
   group: Maps (2026-12-18)
   title: Read the Russian forms of four labels that were typed in Latin letters
   kind: task
-  text: 'Four labels on the two Russian maps were typed in Latin letters and stand as typed, because no Russian reading of them has been made from the images: on the Mapa dróg 1890 the one the editor typed "Zdżary" and the one typed "Kar. Białobr." (Karczma Białobrzeg); on the Trójwiorstówki (LoC) the feature of Świątniki typed "K[c/l?]. Sviontn." and the folwark of Myszaków typed "F." (very probably Ф.). Each needs two independent readings from the enlarged sheet, then the Russian form entered in maps/<map>/labels.yml and the place''s gazetteer item.'
-  options: []
-  links: []
-  nc: ''
-  audit_note: ''
-- id: t998-label-import-open-points-2026-12-18
-  group: Maps (2026-12-18)
-  title: Decide the open points left by the label import of 18 December 2026
-  kind: task
-  text: 'Left open when the new label files were taken in: (1) Białobrzeg Młyn now holds only the mill labels, but two older labels typed settlement still stand on it (the Trójwiorstówki 1880 "G. Białobrzski" and the Russian sheet''s "Ус. Бялобржег"): do they belong to Kolonia Białobrzeg? (2) The three Lipowa Górka labels (Army Map Service 1962, Słupca 1957, Zagórów 1841) and the Messtischblatt 1940 label "Wlk. Bor" were missing from your new files; they were left in place, not deleted. (3) You typed Huta Łukomska as a hamlet on Wreschen 1901; the gazetteer calls it a village and the next import of that map would turn the label back, so either the place becomes a hamlet or the label stays a village. (4) The forest the Army Map Service 1962 calls "Zagórów Forest" and Słupca 1957 "Zagórowa" is one entry, as is Iamnica / Jamnica. (5) "Krzyzowe Jeziorko" is written as typed, without the diacritic.'
+  text: 'Four labels on the two Russian maps were typed in Latin letters and stand as typed, because no Russian reading of them has been made from the images: on the Mapa dróg 1890 the one the editor typed "Zdżary" and the one typed "Kar. Białobr." (Karczma Białobrzeg); on the Trójwiorstówki (LoC) the feature of Świątniki typed "K[c/l?]. Sviontn." and the folwark of Myszaków typed "F." (very probably Ф.). The spot sheet at http://localhost:8780/ru-forms-1/ shows each label enlarged with a box for what the map prints (Latin letters are fine); press "Save answers" and hand over the file it downloads. The sheet is served by Claude from the review folder: if the address does not open, ask for it to be started again.'
   options: []
   links: []
   nc: ''
   audit_note: ''
 done:
+- id: t998-label-import-open-points-2026-12-18
+  title: Decide the open points left by the label import of 18 December 2026
+  date: '2026-12-18'
+  answer: Settled
+  note: 'The editor: the two older settlement labels (Trójwiorstówki 1880 and the Russian sheet) belong to Kolonia Białobrzeg; Huta Łukomska becomes a hamlet; the Lipowa Górka labels were removed on purpose and the place is outside the area of interest (removed); the Wlk. Bor removal was an error (the label stays); the diacritic is added to Krzyżowe Jeziorko.'
 - id: t995-places-page-type-rule
   title: Which type does the Places page show for a place that the maps call by different types?
   date: '2026-12-17'

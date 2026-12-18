@@ -175,7 +175,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi (APŁ)
   reference: 39/98/0/-/9856
-  n_places: 6
+  n_places: 5
   thumb: /assets/thumbs/map-zagorow1841.jpg
 - slug: richter1843
   cited_as: Richter 1843
@@ -357,7 +357,7 @@
   maker: Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: 53/992/0/2/M.p.502_1_4
-  n_places: 71
+  n_places: 70
   thumb: /assets/thumbs/map-slupca1957.jpg
 - slug: ams1962
   cited_as: Army Map Service 1962
@@ -370,5 +370,5 @@
   maker: Army Map Service, US Army
   holder: null
   reference: Series M751, Sheet 2722 II
-  n_places: 66
+  n_places: 65
   thumb: /assets/thumbs/map-ams1962.jpg
