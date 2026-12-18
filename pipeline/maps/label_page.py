@@ -292,7 +292,7 @@ var LEGACY_SHOWS = {"water-mill":"mill", "windmill":"mill", "city":"town",
 // the type). Kinds the gazetteer holds that no button covers stay "unknown".
 var KIND2SHOWS = {village:"village", colony:"colony", apiary:"apiary", manor:"manor", "foresters-house":"foresters-house", "hunters-lodge":"hunters-lodge", town:"town", city:"town",
   hamlet:"hamlet", settlement:"settlement", "isolated-dwellings":"hamlet", "oleder-settlement":"oleder-settlement",
-  folwark:"folwark", tavern:"tavern", "water-mill":"mill", windmill:"mill", windmills:"mill",
+  folwark:"folwark", tavern:"tavern", school:"school", "water-mill":"mill", windmill:"mill", windmills:"mill",
   forest:"forest", "forest-precinct":"forest", river:"water", stream:"water",
   mill:"mill", field:"field", hill:"hill", mound:"hill", mounds:"hill", cemetery:"cemetery", unknown:"unknown"};
 var PLKEYS = null; // retired 2026-11-06 (the editor's clarification: the want was accent-insensitive matching, not letter insertion)
