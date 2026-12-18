@@ -1,5 +1,5 @@
 # The editor's marks on the map perthees1798, from the labelling page, imported from
-# labels_perthees1798_20261212-1644.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_perthees1798.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: perthees1798
@@ -91,7 +91,6 @@ labels:
   - [9292, 5742]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -99,11 +98,12 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: perthees1798-012
   role: place
   place: myszakowek
   new_place: null
-  form: Myszakówek
+  form: Myszakowek
   point: [8804, 5861]
   trace:
   - [8669, 5887]
@@ -205,7 +205,6 @@ labels:
   - [9882, 6265]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -213,6 +212,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: perthees1798-024
   role: place
   place: wrabczynkowskie-holendry
@@ -224,7 +224,6 @@ labels:
   - [9231, 5538]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -232,6 +231,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: perthees1798-026
   role: place
   place: wymyslow
@@ -482,7 +482,6 @@ labels:
   - [10092, 6180]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -490,6 +489,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: perthees1798-054
   role: place
   place: szetlewek
@@ -594,6 +594,24 @@ labels:
   - [8872, 5426]
   height: 40
   shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: perthees1798-067
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [9674, 5970]
+  trace:
+  - [9659, 5979]
+  - [9690, 5975]
+  height: 40
+  shows: tavern
   note: null
   refs: null
   letter: null

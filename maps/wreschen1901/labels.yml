@@ -1,5 +1,5 @@
 # The editor's marks on the map wreschen1901, from the labelling page, imported from
-# labels_wreschen1901_20261218-0909.json on 2026-12-18 by pipeline/maps/import_labels.py.
+# merged_wreschen1901.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: wreschen1901
@@ -497,7 +497,7 @@ labels:
   - [4175, 5359]
   - [4274, 5359]
   height: 40
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -1270,3 +1270,20 @@ labels:
   to: null
   n: null
   skipped: null
+- id: wreschen1901-139
+  role: place
+  place: zdzary
+  new_place: null
+  form: '-'
+  point: [3626, 5187]
+  trace: null
+  height: null
+  shows: foresters-house
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

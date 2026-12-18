@@ -78,6 +78,20 @@ maps:
   form: Kol. Wrombczyn
   note: null
   label: wreschen1901-128
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-162
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-195
+  feature: cemetery
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-197
+  feature: school
 footnotes:
 - n: 113
   text: Ibid

@@ -92,6 +92,11 @@ maps:
   form: Kol. Friedrichsfeld
   note: null
   label: wreschen1901-028
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-162
+  feature: cemetery
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 653

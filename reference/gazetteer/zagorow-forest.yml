@@ -1,0 +1,32 @@
+slug: zagorow-forest
+heading: Zagórów Forest
+register: null
+status: unknown
+kind: forest
+kind_text: Forest
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.161788
+  lon: 17.838946
+text_en: Forest named on the Army Map Service 1962 (*Las Zagórowa*) and Słupca 1957 (*Zagórowa*) sheets.
+names:
+- form: Zagórów Forest
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: ams1962
+  form: Las Zagórowa
+  note: null
+  label: ams1962-160
+- map: slupca1957
+  form: Zagórowa
+  note: null
+  label: slupca1957-208
+footnotes: []
+review: []

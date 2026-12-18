@@ -309,6 +309,13 @@ tier1:
   sees:
   - slug: zagorowo
     name: Zagórów
+- slug: bukowe-hunters-lodge
+  name: Hunter's lodge south of Bukowe
+  name_de: Hunter's lodge south of Bukowe
+  kind_en: Locale
+  kind_de: Örtlichkeit
+  german: ''
+  historical: false
 - slug: huta-lukomska
   name: Huta Łukomska
   name_de: Huta Łukomska
@@ -357,6 +364,13 @@ tier1:
   sees:
   - slug: anielewo
     name: Anielewo
+- slug: jamnica
+  name: Jamnica
+  name_de: Jamnica
+  kind_en: Field
+  kind_de: Flur
+  german: ''
+  historical: false
 - slug: jasniczy
   name: Jasniczy
   name_de: Jasniczy
@@ -378,11 +392,32 @@ tier1:
   kind_de: Stadt
   german: ''
   historical: false
+- slug: kapelusz
+  name: Kapelusz
+  name_de: Kapelusz
+  kind_en: Field
+  kind_de: Flur
+  german: ''
+  historical: false
+- slug: bialobrzeg-karczma
+  name: Karczma Białobrzeg
+  name_de: Karczma Białobrzeg
+  kind_en: Tavern
+  kind_de: Kretscham
+  german: ''
+  historical: false
 - slug: kirchol
   name: Kirchol
   name_de: Kirchol
   kind_en: Isolated dwellings
   kind_de: Einzelsiedlung
+  german: ''
+  historical: false
+- slug: kolonia-bialobrzeg
+  name: Kolonia Białobrzeg
+  name_de: Kolonia Białobrzeg
+  kind_en: Colony
+  kind_de: Kolonie
   german: ''
   historical: false
 - slug: kolonia-wrabczyn
@@ -456,6 +491,20 @@ tier1:
   name_de: Królestwo
   kind_en: Hamlet
   kind_de: Weiler
+  german: ''
+  historical: false
+- slug: kruszyniak
+  name: Kruszyniak
+  name_de: Kruszyniak
+  kind_en: Field
+  kind_de: Flur
+  german: ''
+  historical: false
+- slug: krzyzowe-jeziorko
+  name: Krzyzowe Jeziorko
+  name_de: Krzyzowe Jeziorko
+  kind_en: Field
+  kind_de: Flur
   german: ''
   historical: false
 - slug: laski
@@ -586,6 +635,13 @@ tier1:
   kind_de: Windmühlen
   german: ''
   historical: true
+- slug: maleniec
+  name: Maleniec
+  name_de: Maleniec
+  kind_en: Field
+  kind_de: Flur
+  german: ''
+  historical: false
 - slug: maly
   name: Maly
   name_de: Maly
@@ -657,6 +713,13 @@ tier1:
   name_de: Michalinów Trąbczyński
   kind_en: Village
   kind_de: Dorf
+  german: ''
+  historical: false
+- slug: mlocin
+  name: Młocin
+  name_de: Młocin
+  kind_en: Field
+  kind_de: Flur
   german: ''
   historical: false
 - slug: myszakow
@@ -746,6 +809,13 @@ tier1:
   kind_de: Wald
   german: ''
   historical: true
+- slug: plociczne-moczydla
+  name: Płociczne Moczydła
+  name_de: Płociczne Moczydła
+  kind_en: Field
+  kind_de: Flur
+  german: ''
+  historical: false
 - slug: podbiel
   name: Podbiel
   name_de: Podbiel
@@ -957,6 +1027,13 @@ tier1:
   name_de: Szetlewek
   kind_en: Village
   kind_de: Dorf
+  german: ''
+  historical: false
+- slug: szubianka
+  name: Szubianka
+  name_de: Szubianka
+  kind_en: Forest
+  kind_de: Wald
   german: ''
   historical: false
 - slug: swiatniki
@@ -1184,6 +1261,13 @@ tier1:
   name_de: Zagorowo
   kind_en: Town
   kind_de: Stadt
+  german: ''
+  historical: false
+- slug: zagorow-forest
+  name: Zagórów Forest
+  name_de: Zagórów Forest
+  kind_en: Forest
+  kind_de: Wald
   german: ''
   historical: false
 - slug: zalesie

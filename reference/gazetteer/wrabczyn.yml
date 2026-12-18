@@ -113,6 +113,11 @@ maps:
   form: Wrąbczyn
   note: null
   label: colberg1827-004
+- map: messtischblatt1940
+  form: Fw.
+  note: null
+  label: messtischblatt1940-213
+  feature: folwark
 footnotes:
 - n: 98
   text: Zakrzewski, vol. 1, No. 222

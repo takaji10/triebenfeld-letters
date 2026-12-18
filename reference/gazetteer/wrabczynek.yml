@@ -109,6 +109,11 @@ maps:
   note: null
   label: wreschen1901-006
   feature: manor
+- map: richter1843
+  form: D.
+  note: null
+  label: richter1843-200
+  feature: manor
 footnotes:
 - n: 109
   text: Zakrzewski, vol. 1, No. 20

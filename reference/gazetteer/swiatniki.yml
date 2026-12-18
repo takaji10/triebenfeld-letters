@@ -100,6 +100,11 @@ maps:
   form: Swiątniki
   note: null
   label: colberg1827-040
+- map: trojwiorstowkiloc
+  form: K[c/l?]. Sviontn.
+  note: null
+  label: trojwiorstowkiloc-133
+  feature: unknown
 footnotes:
 - n: 1
   text: Zakrzewski, vol. 1, No. 393

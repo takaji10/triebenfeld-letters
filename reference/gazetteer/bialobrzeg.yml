@@ -78,6 +78,11 @@ maps:
   form: Białobrzeg
   note: null
   label: wreschen1901-002
+- map: richter1843
+  form: Fol.
+  note: null
+  label: richter1843-202
+  feature: folwark
 footnotes:
 - n: 1
   text: Nazwy miejscowe Polski, t. 1, p. 192

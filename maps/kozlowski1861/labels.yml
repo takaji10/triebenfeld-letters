@@ -1,5 +1,5 @@
 # The editor's marks on the map kozlowski1861, from the labelling page, imported from
-# labels_kozlowski1861_20261030-1620-okreg.json on 2026-10-30 by pipeline/maps/import_labels.py.
+# merged_kozlowski1861.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: kozlowski1861
@@ -8,6 +8,7 @@ height: 12140
 saved: '2026-10-30T15:20:09.106Z'
 labels:
 - id: kozlowski1861-003
+  role: null
   place: czerwonka
   new_place: null
   form: Czerwonka
@@ -20,10 +21,16 @@ labels:
   shows: folwark
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-005
+  role: null
   place: dziadolina
   new_place: null
-  form: Dziadulina
+  form: Dziadolina
   point: [1993, 7747]
   trace:
   - [1827, 7761]
@@ -32,7 +39,13 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-007
+  role: null
   place: garbin
   new_place: null
   form: Garbin
@@ -44,7 +57,13 @@ labels:
   shows: field
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-009
+  role: null
   place: laski
   new_place: null
   form: Laski
@@ -56,10 +75,16 @@ labels:
   shows: folwark
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-011
+  role: null
   place: lazinskie-oledry
   new_place: null
-  form: Łazinskie [Kolonie]
+  form: Łazinskie
   point: [3879, 7848]
   trace:
   - [3598, 7450]
@@ -68,7 +93,13 @@ labels:
   shows: oleder-settlement
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-013
+  role: null
   place: maradz
   new_place: null
   form: Maradz
@@ -80,10 +111,16 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-015
+  role: null
   place: michalinow-oledry
   new_place: null
-  form: '[Kolonia]'
+  form: Michalinow
   point: [6908, 6809]
   trace:
   - [6624, 6249]
@@ -92,7 +129,13 @@ labels:
   shows: oleder-settlement
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-017
+  role: null
   place: noga
   new_place: null
   form: Noga
@@ -104,7 +147,13 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-019
+  role: null
   place: przycierz
   new_place: null
   form: Przycierz
@@ -116,7 +165,13 @@ labels:
   shows: folwark
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-021
+  role: null
   place: trzcianne
   new_place: null
   form: Trzcianne
@@ -128,7 +183,13 @@ labels:
   shows: field
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-023
+  role: null
   place: wielki-bor-obreb
   new_place: null
   form: Wielki-Bór Obręb
@@ -140,7 +201,13 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-025
+  role: null
   place: wlodzimirow-obreb
   new_place: null
   form: Włodzimirow Obręb
@@ -152,7 +219,13 @@ labels:
   shows: forest
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-027
+  role: null
   place: zwierzyniec
   new_place: null
   form: Zwierzyniec
@@ -164,7 +237,13 @@ labels:
   shows: folwark
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-030
+  role: null
   place: szetlewek
   new_place: null
   form: Szetlewek
@@ -176,7 +255,13 @@ labels:
   shows: village
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-032
+  role: null
   place: stanislawow
   new_place: null
   form: Stanisławów
@@ -188,7 +273,13 @@ labels:
   shows: folwark
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-034
+  role: null
   place: porabki
   new_place: null
   form: Porąbki
@@ -200,7 +291,13 @@ labels:
   shows: hamlet
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-037
+  role: null
   place: nowawies-trabczyn
   new_place: null
   form: Nowa Wieś
@@ -212,7 +309,13 @@ labels:
   shows: village
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-039
+  role: null
   place: osiny
   new_place: null
   form: Osiny
@@ -224,7 +327,13 @@ labels:
   shows: village
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-041
+  role: null
   place: przybyslaw
   new_place: null
   form: Przybysław
@@ -236,7 +345,13 @@ labels:
   shows: folwark
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-043
+  role: null
   place: lazy-trabczyn
   new_place: null
   form: Łazy
@@ -248,7 +363,13 @@ labels:
   shows: village
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-045
+  role: null
   place: trabczyn
   new_place: null
   form: Trąbczyn
@@ -260,7 +381,13 @@ labels:
   shows: village
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-049
+  role: null
   place: wlodzimirow-obreb
   new_place: null
   form: Osiny Okręg
@@ -272,7 +399,13 @@ labels:
   shows: forest
   note: Part of Włodzimirów Obręb.
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-051
+  role: null
   place: wlodzimirow-obreb
   new_place: null
   form: Grabina Okręg
@@ -284,7 +417,13 @@ labels:
   shows: forest
   note: Part of Włodzimirów Obręb.
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-053
+  role: null
   place: huta-trabczynska
   new_place: null
   form: Huta
@@ -296,7 +435,13 @@ labels:
   shows: oleder-settlement
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-055
+  role: null
   place: wielki-bor-obreb
   new_place: null
   form: Studzienka Okręg
@@ -308,7 +453,13 @@ labels:
   shows: forest
   note: Part of Wielki-Bór Obręb.
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-057
+  role: null
   place: wielki-bor-obreb
   new_place: null
   form: Wypalanki Okręg
@@ -320,7 +471,13 @@ labels:
   shows: forest
   note: Part of Wielki-Bór Obręb.
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-059
+  role: null
   place: wlodzimirow
   new_place: null
   form: Włodzimirów
@@ -332,7 +489,13 @@ labels:
   shows: folwark
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-061
+  role: null
   place: wielki-bor-obreb
   new_place: null
   form: Noga Okręg
@@ -344,7 +507,13 @@ labels:
   shows: forest
   note: Part of Wielki-Bór Obręb.
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-063
+  role: null
   place: wlodzimirow-obreb
   new_place: null
   form: Garbinck Okręg
@@ -356,7 +525,13 @@ labels:
   shows: forest
   note: Part of Włodzimirów Obręb.
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-065
+  role: null
   place: mariantow
   new_place: null
   form: Maryantów
@@ -368,7 +543,13 @@ labels:
   shows: village
   note: null
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
 - id: kozlowski1861-067
+  role: null
   place: grabina
   new_place: null
   form: Grabina
@@ -380,3 +561,93 @@ labels:
   shows: unknown
   note: Erroneously placed southwest of the actual location.
   refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: kozlowski1861-069
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Cegielnia
+  point: [8672, 2607]
+  trace:
+  - [8586, 2539]
+  - [8779, 2536]
+  height: 40
+  shows: brickworks
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: kozlowski1861-071
+  role: place
+  place: trabczyn
+  new_place: null
+  form: '-'
+  point: [8999, 2913]
+  trace: null
+  height: null
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: kozlowski1861-073
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: '-'
+  point: [6281, 2673]
+  trace: null
+  height: null
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: kozlowski1861-074
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4218, 8560]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: kozlowski1861-076
+  role: place
+  place: szetlewek
+  new_place: null
+  form: '-'
+  point: [11757, 5605]
+  trace: null
+  height: null
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

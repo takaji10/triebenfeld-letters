@@ -97,6 +97,11 @@ maps:
   form: Olesnica
   note: null
   label: colberg1827-008
+- map: richter1843
+  form: '-'
+  note: null
+  label: richter1843-189
+  feature: manor
 footnotes:
 - n: 55
   text: Zakrzewski, vol. 1, No. 393

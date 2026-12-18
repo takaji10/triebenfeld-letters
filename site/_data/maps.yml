@@ -23,8 +23,8 @@ ams1962:
   width: 13528
   height: 17841
   rms_m: 37.99
-  n_labels: 59
-  n_places: 59
+  n_labels: 105
+  n_places: 66
   labels:
   - id: ams1962-003
     role: place
@@ -1555,6 +1555,1202 @@ ams1962:
     lon: 17.987771
     refs: []
     sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-126
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7847
+    - 5277
+    crop: /assets/maps/crops/ams1962/ams1962-126.jpg
+    lat: 52.167482
+    lon: 17.864607
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-127
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8522
+    - 5234
+    crop: /assets/maps/crops/ams1962/ams1962-127.jpg
+    lat: 52.168309
+    lon: 17.885486
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-128
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8631
+    - 5228
+    crop: /assets/maps/crops/ams1962/ams1962-128.jpg
+    lat: 52.168424
+    lon: 17.888858
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-129
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8629
+    - 5301
+    crop: /assets/maps/crops/ams1962/ams1962-129.jpg
+    lat: 52.167028
+    lon: 17.888794
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-130
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8762
+    - 5196
+    crop: /assets/maps/crops/ams1962/ams1962-130.jpg
+    lat: 52.169037
+    lon: 17.89291
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-131
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8905
+    - 5498
+    crop: /assets/maps/crops/ams1962/ams1962-131.jpg
+    lat: 52.163261
+    lon: 17.897326
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-132
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9336
+    - 5271
+    crop: /assets/maps/crops/ams1962/ams1962-132.jpg
+    lat: 52.167605
+    lon: 17.910663
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-133
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9248
+    - 5363
+    crop: /assets/maps/crops/ams1962/ams1962-133.jpg
+    lat: 52.165845
+    lon: 17.907938
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-134
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9355
+    - 5166
+    crop: /assets/maps/crops/ams1962/ams1962-134.jpg
+    lat: 52.169614
+    lon: 17.911253
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-135
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9389
+    - 5170
+    crop: /assets/maps/crops/ams1962/ams1962-135.jpg
+    lat: 52.169538
+    lon: 17.912304
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-136
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9419
+    - 5262
+    crop: /assets/maps/crops/ams1962/ams1962-136.jpg
+    lat: 52.167778
+    lon: 17.91323
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-137
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10644
+    - 5461
+    crop: /assets/maps/crops/ams1962/ams1962-137.jpg
+    lat: 52.163979
+    lon: 17.951115
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-138
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10987
+    - 5628
+    crop: /assets/maps/crops/ams1962/ams1962-138.jpg
+    lat: 52.160786
+    lon: 17.96172
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-139
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 11736
+    - 5620
+    crop: /assets/maps/crops/ams1962/ams1962-139.jpg
+    lat: 52.160943
+    lon: 17.984887
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-140
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10346
+    - 6436
+    crop: /assets/maps/crops/ams1962/ams1962-140.jpg
+    lat: 52.145328
+    lon: 17.941873
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-141
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7661
+    - 6693
+    crop: /assets/maps/crops/ams1962/ams1962-141.jpg
+    lat: 52.140398
+    lon: 17.858818
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-142
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7853
+    - 6678
+    crop: /assets/maps/crops/ams1962/ams1962-142.jpg
+    lat: 52.140685
+    lon: 17.864757
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-143
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7489
+    - 6918
+    crop: /assets/maps/crops/ams1962/ams1962-143.jpg
+    lat: 52.136093
+    lon: 17.853492
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-144
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5705
+    - 6185
+    crop: /assets/maps/crops/ams1962/ams1962-144.jpg
+    lat: 52.150103
+    lon: 17.798331
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-145
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5288
+    - 7849
+    crop: /assets/maps/crops/ams1962/ams1962-145.jpg
+    lat: 52.118273
+    lon: 17.78539
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-146
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6918
+    - 8226
+    crop: /assets/maps/crops/ams1962/ams1962-146.jpg
+    lat: 52.111072
+    lon: 17.835798
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-147
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7597
+    - 7797
+    crop: /assets/maps/crops/ams1962/ams1962-147.jpg
+    lat: 52.119281
+    lon: 17.85681
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-148
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8513
+    - 8912
+    crop: /assets/maps/crops/ams1962/ams1962-148.jpg
+    lat: 52.097959
+    lon: 17.885114
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-149
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9184
+    - 8852
+    crop: /assets/maps/crops/ams1962/ams1962-149.jpg
+    lat: 52.099111
+    lon: 17.90587
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-150
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9393
+    - 8535
+    crop: /assets/maps/crops/ams1962/ams1962-150.jpg
+    lat: 52.105175
+    lon: 17.912343
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-151
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9685
+    - 8473
+    crop: /assets/maps/crops/ams1962/ams1962-151.jpg
+    lat: 52.106363
+    lon: 17.921376
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-152
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10777
+    - 8153
+    crop: /assets/maps/crops/ams1962/ams1962-152.jpg
+    lat: 52.112489
+    lon: 17.95516
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-153
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9074
+    - 7590
+    crop: /assets/maps/crops/ams1962/ams1962-153.jpg
+    lat: 52.123248
+    lon: 17.9025
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-154
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8359
+    - 6826
+    crop: /assets/maps/crops/ams1962/ams1962-154.jpg
+    lat: 52.137857
+    lon: 17.880404
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-156
+    role: place
+    place: ludwigslust
+    place_name: Kolonia Ludwigslust (Mały Las)
+    name: null
+    form: Mały Las
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10337
+    - 5039
+    crop: /assets/maps/crops/ams1962/ams1962-156.jpg
+    lat: 52.172048
+    lon: 17.94163
+    refs: []
+    sort_name: Kolonia Ludwigslust (Mały Las)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-158
+    role: place
+    place: olchowo
+    place_name: Kolonia Sophienthal (Olchowo)
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 11028
+    - 4776
+    crop: /assets/maps/crops/ams1962/ams1962-158.jpg
+    lat: 52.177083
+    lon: 17.96301
+    refs: []
+    sort_name: Kolonia Sophienthal (Olchowo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-160
+    role: place
+    place: zagorow-forest
+    place_name: Zagórów Forest
+    name: null
+    form: Las Zagórowa
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6940
+    - 5623
+    crop: /assets/maps/crops/ams1962/ams1962-160.jpg
+    lat: 52.160859
+    lon: 17.836544
+    refs: []
+    sort_name: Zagórów Forest
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-162
+    role: place
+    place: wrabczynkowskie-holendry
+    place_name: Wrąbczynkowskie Holendry
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5969
+    - 5596
+    crop: /assets/maps/crops/ams1962/ams1962-162.jpg
+    lat: 52.161371
+    lon: 17.806511
+    refs: []
+    sort_name: Wrąbczynkowskie Holendry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-164
+    role: place
+    place: zagorowo
+    place_name: Zagórów
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: false
+    note: Jewish cemetery.
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8043
+    - 6021
+    crop: /assets/maps/crops/ams1962/ams1962-164.jpg
+    lat: 52.153253
+    lon: 17.87065
+    refs: []
+    sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-172
+    role: place
+    place: mlocin
+    place_name: Młocin
+    name: null
+    form: Młocin
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7652
+    - 4463
+    crop: /assets/maps/crops/ams1962/ams1962-172.jpg
+    lat: 52.183051
+    lon: 17.858596
+    refs: []
+    sort_name: Młocin
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-174
+    role: place
+    place: jamnica
+    place_name: Jamnica
+    name: null
+    form: Iamnica
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8645
+    - 4592
+    crop: /assets/maps/crops/ams1962/ams1962-174.jpg
+    lat: 52.180589
+    lon: 17.889307
+    refs: []
+    sort_name: Jamnica
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-176
+    role: place
+    place: kruszyniak
+    place_name: Kruszyniak
+    name: null
+    form: Kruszyniak
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9229
+    - 4921
+    crop: /assets/maps/crops/ams1962/ams1962-176.jpg
+    lat: 52.174299
+    lon: 17.907362
+    refs: []
+    sort_name: Kruszyniak
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-178
+    role: place
+    place: koszelewska-laka
+    place_name: Koszelewska Łąka
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5241
+    - 7875
+    crop: /assets/maps/crops/ams1962/ams1962-178.jpg
+    lat: 52.117776
+    lon: 17.783936
+    refs: []
+    sort_name: Koszelewska Łąka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-180
+    role: place
+    place: anielewo
+    place_name: Kolonia Ingelfingen (Anielewo)
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6263
+    - 8687
+    crop: /assets/maps/crops/ams1962/ams1962-180.jpg
+    lat: 52.10225
+    lon: 17.815526
+    refs: []
+    sort_name: Kolonia Ingelfingen (Anielewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-182
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9399
+    - 8689
+    crop: /assets/maps/crops/ams1962/ams1962-182.jpg
+    lat: 52.10223
+    lon: 17.912524
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-184
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8716
+    - 7087
+    crop: /assets/maps/crops/ams1962/ams1962-184.jpg
+    lat: 52.132867
+    lon: 17.89144
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-186
+    role: place
+    place: kolonia-bialobrzeg
+    place_name: Kolonia Białobrzeg
+    name: null
+    form: Kolonja Białobrzeg
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4878
+    - 4895
+    crop: /assets/maps/crops/ams1962/ams1962-186.jpg
+    lat: 52.174773
+    lon: 17.772784
+    refs: []
+    sort_name: Kolonia Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-188
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Orlina Duża
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10014
+    - 10301
+    crop: /assets/maps/crops/ams1962/ams1962-188.jpg
+    lat: 52.0714
+    lon: 17.931506
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-190
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9670
+    - 10239
+    crop: /assets/maps/crops/ams1962/ams1962-190.jpg
+    lat: 52.072584
+    lon: 17.920867
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-192
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10355
+    - 7754
+    crop: /assets/maps/crops/ams1962/ams1962-192.jpg
+    lat: 52.120119
+    lon: 17.942118
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: ams1962-194
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10873
+    - 6868
+    crop: /assets/maps/crops/ams1962/ams1962-194.jpg
+    lat: 52.137068
+    lon: 17.958162
+    refs: []
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -3743,8 +4939,8 @@ gilly1802:
   width: 10807
   height: 8112
   rms_m: 164.11
-  n_labels: 43
-  n_places: 43
+  n_labels: 55
+  n_places: 46
   labels:
   - id: gilly1802-003
     role: place
@@ -4864,6 +6060,318 @@ gilly1802:
     to: null
     n: null
     skipped: false
+  - id: gilly1802-125
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6569
+    - 4760
+    crop: /assets/maps/crops/gilly1802/gilly1802-125.jpg
+    lat: 52.126036
+    lon: 17.848182
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-126
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7287
+    - 4726
+    crop: /assets/maps/crops/gilly1802/gilly1802-126.jpg
+    lat: 52.147981
+    lon: 17.951358
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-127
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7133
+    - 4431
+    crop: /assets/maps/crops/gilly1802/gilly1802-127.jpg
+    lat: 52.170588
+    lon: 17.916173
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-128
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6962
+    - 4398
+    crop: /assets/maps/crops/gilly1802/gilly1802-128.jpg
+    lat: 52.169075
+    lon: 17.889826
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-129
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6961
+    - 4379
+    crop: /assets/maps/crops/gilly1802/gilly1802-129.jpg
+    lat: 52.170766
+    lon: 17.888859
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-130
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7599
+    - 4591
+    crop: /assets/maps/crops/gilly1802/gilly1802-130.jpg
+    lat: 52.168381
+    lon: 17.991
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-131
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6804
+    - 4323
+    crop: /assets/maps/crops/gilly1802/gilly1802-131.jpg
+    lat: 52.171699
+    lon: 17.863559
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-133
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: '-'
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6543
+    - 4705
+    crop: /assets/maps/crops/gilly1802/gilly1802-133.jpg
+    lat: 52.130322
+    lon: 17.842017
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-135
+    role: place
+    place: mariantow
+    place_name: Mariantów
+    name: null
+    form: Mariantow
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7352
+    - 4869
+    crop: /assets/maps/crops/gilly1802/gilly1802-135.jpg
+    lat: 52.136769
+    lon: 17.967008
+    refs: []
+    sort_name: Mariantów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-137
+    role: place
+    place: porabki
+    place_name: Porąbki
+    name: null
+    form: Porabki
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7287
+    - 4931
+    crop: /assets/maps/crops/gilly1802/gilly1802-137.jpg
+    lat: 52.129458
+    lon: 17.960212
+    refs: []
+    sort_name: Porąbki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-139
+    role: place
+    place: smoleniec
+    place_name: Smoleniec
+    name: null
+    form: Smoliniec
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6201
+    - 4639
+    crop: /assets/maps/crops/gilly1802/gilly1802-139.jpg
+    lat: 52.127295
+    lon: 17.789322
+    refs: []
+    sort_name: Smoleniec
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: gilly1802-141
+    role: place
+    place: bukowe-hunters-lodge
+    place_name: Hunter's lodge south of Bukowe
+    name: null
+    form: Hunter's lodge
+    shows: hunters-lodge
+    shows_en: Hunter's lodge
+    shows_de: Jägerhaus
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6684
+    - 4838
+    crop: /assets/maps/crops/gilly1802/gilly1802-141.jpg
+    lat: 52.122011
+    lon: 17.868311
+    refs: []
+    sort_name: Hunter's lodge south of Bukowe
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
 hohensalza1942:
   slug: hohensalza1942
@@ -5022,8 +6530,8 @@ hohensalza1942:
     skipped: false
   - id: hohensalza1942-018
     role: place
-    place: bialobrzeg-mlyn
-    place_name: Białobrzeg Młyn
+    place: kolonia-bialobrzeg
+    place_name: Kolonia Białobrzeg
     name: null
     form: Kol. Białobrzeg
     shows: colony
@@ -5040,7 +6548,7 @@ hohensalza1942:
     lat: 52.174557
     lon: 17.758775
     refs: []
-    sort_name: Białobrzeg Młyn
+    sort_name: Kolonia Białobrzeg
     letter: null
     from: null
     to: null
@@ -6421,7 +7929,7 @@ hollring1804:
   width: 18001
   height: 13822
   rms_m: 0.0
-  n_labels: 2
+  n_labels: 3
   n_places: 2
   labels:
   - id: hollring1804-002
@@ -6476,6 +7984,32 @@ hollring1804:
     to: null
     n: null
     skipped: false
+  - id: hollring1804-006
+    role: place
+    place: gradzyn
+    place_name: Grądzeń
+    name: null
+    form: Förster Haus
+    shows: foresters-house
+    shows_en: Forester's house
+    shows_de: Försterhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7869
+    - 2613
+    crop: /assets/maps/crops/hollring1804/hollring1804-006.jpg
+    lat: 52.112539
+    lon: 17.805209
+    refs: []
+    sort_name: Grądzeń
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
 kozlowski1861:
   slug: kozlowski1861
@@ -6501,7 +8035,7 @@ kozlowski1861:
   width: 15757
   height: 12140
   rms_m: 5.77
-  n_labels: 31
+  n_labels: 36
   n_places: 25
   labels:
   - id: kozlowski1861-003
@@ -6535,7 +8069,7 @@ kozlowski1861:
     place: dziadolina
     place_name: Dziadolina
     name: null
-    form: Dziadulina
+    form: Dziadolina
     shows: forest
     shows_en: Forest
     shows_de: Wald
@@ -6613,7 +8147,7 @@ kozlowski1861:
     place: lazinskie-oledry
     place_name: Łazińskie Olędry
     name: null
-    form: Łazinskie [Kolonie]
+    form: Łazinskie
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -6665,7 +8199,7 @@ kozlowski1861:
     place: michalinow-oledry
     place_name: Michalinów Trąbczyński
     name: null
-    form: '[Kolonia]'
+    form: Michalinow
     shows: oleder-settlement
     shows_en: Olęder settlement
     shows_de: Haulandsiedlung
@@ -7310,6 +8844,136 @@ kozlowski1861:
     to: null
     n: null
     skipped: false
+  - id: kozlowski1861-069
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Cegielnia
+    shows: brickworks
+    shows_en: Brickworks
+    shows_de: Ziegelei
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8672
+    - 2607
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-069.jpg
+    lat: 52.144336
+    lon: 17.960293
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: kozlowski1861-071
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: '-'
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8999
+    - 2913
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-071.jpg
+    lat: 52.142029
+    lon: 17.964326
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: kozlowski1861-073
+    role: place
+    place: nowawies-trabczyn
+    place_name: Nowa Wieś
+    name: null
+    form: '-'
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6281
+    - 2673
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-073.jpg
+    lat: 52.143739
+    lon: 17.93095
+    refs: []
+    sort_name: Nowa Wieś
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: kozlowski1861-074
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4218
+    - 8560
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-074.jpg
+    lat: 52.099012
+    lon: 17.906005
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: kozlowski1861-076
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: '-'
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 11757
+    - 5605
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-076.jpg
+    lat: 52.121727
+    lon: 17.99835
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   legend:
     title:
       pl: Wyjaśnienie Kolorów
@@ -7880,8 +9544,8 @@ mapadrogi1890:
   width: 11009
   height: 14250
   rms_m: 435.34
-  n_labels: 38
-  n_places: 38
+  n_labels: 40
+  n_places: 40
   labels:
   - id: mapadrogi1890-002
     role: place
@@ -8871,6 +10535,58 @@ mapadrogi1890:
     to: null
     n: null
     skipped: false
+  - id: mapadrogi1890-083
+    role: place
+    place: zdzary
+    place_name: Zdżary
+    name: null
+    form: Zdżary
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2713
+    - 9883
+    crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-083.jpg
+    lat: 52.146365
+    lon: 17.784917
+    refs: []
+    sort_name: Zdżary
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: mapadrogi1890-082
+    role: place
+    place: bialobrzeg-karczma
+    place_name: Karczma Białobrzeg
+    name: null
+    form: Kar. Białobr.
+    shows: tavern
+    shows_en: Tavern
+    shows_de: Kretscham
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2204
+    - 9523
+    crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-082.jpg
+    lat: 52.166688
+    lon: 17.746132
+    refs: []
+    sort_name: Karczma Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
 messtischblatt1940:
   slug: messtischblatt1940
@@ -8896,8 +10612,8 @@ messtischblatt1940:
   width: 33288
   height: 22044
   rms_m: 32.66
-  n_labels: 60
-  n_places: 60
+  n_labels: 122
+  n_places: 76
   labels:
   - id: messtischblatt1940-002
     role: place
@@ -10454,6 +12170,1618 @@ messtischblatt1940:
     lon: 17.855329
     refs: []
     sort_name: Imielno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-126
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16130
+    - 11002
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-126.jpg
+    lat: 52.09897
+    lon: 17.906088
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-127
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 22297
+    - 9138
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-127.jpg
+    lat: 52.116604
+    lon: 18.001209
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-128
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 17068
+    - 10208
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-128.jpg
+    lat: 52.106503
+    lon: 17.920551
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-129
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8274
+    - 8942
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-129.jpg
+    lat: 52.118644
+    lon: 17.784868
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-130
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15834
+    - 8438
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-130.jpg
+    lat: 52.123337
+    lon: 17.901494
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-131
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 12879
+    - 8858
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-131.jpg
+    lat: 52.119384
+    lon: 17.855911
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-132
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 18423
+    - 6155
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-132.jpg
+    lat: 52.144999
+    lon: 17.941412
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-133
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14404
+    - 6928
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-133.jpg
+    lat: 52.137704
+    lon: 17.879417
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-134
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 13030
+    - 6656
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-134.jpg
+    lat: 52.140306
+    lon: 17.858217
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-135
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9139
+    - 5585
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-135.jpg
+    lat: 52.150532
+    lon: 17.798178
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-137
+    role: place
+    place: rogal
+    place_name: Rogal
+    name: null
+    form: G. Rogal
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 11901
+    - 3596
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-137.jpg
+    lat: 52.169398
+    lon: 17.840767
+    refs: []
+    sort_name: Rogal
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-138
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15536
+    - 4297
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-138.jpg
+    lat: 52.162691
+    lon: 17.896854
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-139
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14971
+    - 3838
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-139.jpg
+    lat: 52.167059
+    lon: 17.888132
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-140
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14949
+    - 3730
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-140.jpg
+    lat: 52.168086
+    lon: 17.887792
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-141
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14760
+    - 3724
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-141.jpg
+    lat: 52.168145
+    lon: 17.884876
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-142
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16231
+    - 3941
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-142.jpg
+    lat: 52.166065
+    lon: 17.907572
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-143
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16426
+    - 3624
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-143.jpg
+    lat: 52.169074
+    lon: 17.910577
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-144
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16501
+    - 3619
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-144.jpg
+    lat: 52.169121
+    lon: 17.911734
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-145
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16390
+    - 3785
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-145.jpg
+    lat: 52.167545
+    lon: 17.910023
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-146
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 19024
+    - 4194
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-146.jpg
+    lat: 52.163625
+    lon: 17.950663
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-147
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 19730
+    - 4517
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-147.jpg
+    lat: 52.160547
+    lon: 17.961559
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-149
+    role: place
+    place: anielewo
+    place_name: Kolonia Ingelfingen (Anielewo)
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10254
+    - 10610
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-149.jpg
+    lat: 52.102769
+    lon: 17.815432
+    refs: []
+    sort_name: Kolonia Ingelfingen (Anielewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-151
+    role: place
+    place: grabina
+    place_name: Grabina
+    name: null
+    form: Grabina
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16547
+    - 9664
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-151.jpg
+    lat: 52.111678
+    lon: 17.912507
+    refs: []
+    sort_name: Grabina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-153
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16532
+    - 10642
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-153.jpg
+    lat: 52.102385
+    lon: 17.912286
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-155
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 18455
+    - 8766
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-155.jpg
+    lat: 52.120188
+    lon: 17.941933
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-157
+    role: place
+    place: michalinow-olesnicki
+    place_name: Emilienheim (Michalinów Oleśnicki)
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15160
+    - 7459
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-157.jpg
+    lat: 52.132649
+    lon: 17.891086
+    refs: []
+    sort_name: Emilienheim (Michalinów Oleśnicki)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-158
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15164
+    - 7506
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-158.jpg
+    lat: 52.132202
+    lon: 17.891148
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-160
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 19483
+    - 7024
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-160.jpg
+    lat: 52.136728
+    lon: 17.957774
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-162
+    role: place
+    place: tarszewo
+    place_name: Kolonia Friedrichsfeld (Tarszewo)
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 22261
+    - 3450
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-162.jpg
+    lat: 52.170654
+    lon: 18.000594
+    refs: []
+    sort_name: Kolonia Friedrichsfeld (Tarszewo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-164
+    role: place
+    place: olchowo
+    place_name: Kolonia Sophienthal (Olchowo)
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 19824
+    - 2802
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-164.jpg
+    lat: 52.176843
+    lon: 17.962991
+    refs: []
+    sort_name: Kolonia Sophienthal (Olchowo)
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-166
+    role: place
+    place: jamnica
+    place_name: Jamnica
+    name: null
+    form: Iamnica
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14533
+    - 2406
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-166.jpg
+    lat: 52.180672
+    lon: 17.88136
+    refs: []
+    sort_name: Jamnica
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-168
+    role: place
+    place: mlocin
+    place_name: Młocin
+    name: null
+    form: Młocin
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 12936
+    - 2107
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-168.jpg
+    lat: 52.183534
+    lon: 17.856719
+    refs: []
+    sort_name: Młocin
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-170
+    role: place
+    place: plociczne-moczydla
+    place_name: Płociczne Moczydła
+    name: null
+    form: Płociczne Moczydła
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15307
+    - 1790
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-170.jpg
+    lat: 52.186516
+    lon: 17.893294
+    refs: []
+    sort_name: Płociczne Moczydła
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-172
+    role: place
+    place: krzyzowe-jeziorko
+    place_name: Krzyzowe Jeziorko
+    name: null
+    form: Krzyzowe Jeziorko
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16669
+    - 2520
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-172.jpg
+    lat: 52.179562
+    lon: 17.914314
+    refs: []
+    sort_name: Krzyzowe Jeziorko
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-174
+    role: place
+    place: kruszyniak
+    place_name: Kruszyniak
+    name: null
+    form: Kruszyniak
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16016
+    - 3014
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-174.jpg
+    lat: 52.174876
+    lon: 17.904245
+    refs: []
+    sort_name: Kruszyniak
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-176
+    role: place
+    place: maleniec
+    place_name: Maleniec
+    name: null
+    form: Maleniec
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14415
+    - 3129
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-176.jpg
+    lat: 52.173804
+    lon: 17.879547
+    refs: []
+    sort_name: Maleniec
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-177
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16566
+    - 3762
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-177.jpg
+    lat: 52.167761
+    lon: 17.912738
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-178
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15241
+    - 3667
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-178.jpg
+    lat: 52.168681
+    lon: 17.892296
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-180
+    role: place
+    place: szubianka
+    place_name: Szubianka
+    name: null
+    form: Szubianka
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: false
+    note: Possibly Zagórów Forest?
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14198
+    - 4146
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-180.jpg
+    lat: 52.164142
+    lon: 17.87621
+    refs: []
+    sort_name: Szubianka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-182
+    role: place
+    place: huta-trabczynska
+    place_name: Huta Trąbczyńska
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 17943
+    - 10507
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-182.jpg
+    lat: 52.10365
+    lon: 17.934053
+    refs: []
+    sort_name: Huta Trąbczyńska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-184
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: '-'
+    shows: school
+    shows_en: School
+    shows_de: Schule
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16470
+    - 10568
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-184.jpg
+    lat: 52.103089
+    lon: 17.911329
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-186
+    role: place
+    place: grabina
+    place_name: Grabina
+    name: null
+    form: '-'
+    shows: school
+    shows_en: School
+    shows_de: Schule
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16510
+    - 9710
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-186.jpg
+    lat: 52.111242
+    lon: 17.911937
+    refs: []
+    sort_name: Grabina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-188
+    role: place
+    place: malgorzatow
+    place_name: Małgorzatów
+    name: null
+    form: Fw. Małgorzatów
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 10979
+    - 6902
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-188.jpg
+    lat: 52.137994
+    lon: 17.826578
+    refs: []
+    sort_name: Małgorzatów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-190
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: '-'
+    shows: distillery
+    shows_en: Distillery
+    shows_de: Brennerei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 11773
+    - 7646
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-190.jpg
+    lat: 52.130915
+    lon: 17.838835
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-192
+    role: place
+    place: zdzary
+    place_name: Zdżary
+    name: null
+    form: Nadl. Zdżary
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7916
+    - 6126
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-192.jpg
+    lat: 52.145407
+    lon: 17.779316
+    refs: []
+    sort_name: Zdżary
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-193
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8577
+    - 6377
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-193.jpg
+    lat: 52.143013
+    lon: 17.789516
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-195
+    role: place
+    place: wrabczynkowskie-holendry
+    place_name: Wrąbczynkowskie Holendry
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 9665
+    - 4475
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-195.jpg
+    lat: 52.161073
+    lon: 17.806281
+    refs: []
+    sort_name: Wrąbczynkowskie Holendry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-197
+    role: place
+    place: wrabczynkowskie-holendry
+    place_name: Wrąbczynkowskie Holendry
+    name: null
+    form: '-'
+    shows: school
+    shows_en: School
+    shows_de: Schule
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 8837
+    - 3742
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-197.jpg
+    lat: 52.168049
+    lon: 17.793499
+    refs: []
+    sort_name: Wrąbczynkowskie Holendry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-199
+    role: place
+    place: kolonia-bialobrzeg
+    place_name: Kolonia Białobrzeg
+    name: null
+    form: Kol. Białobrzeg
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6990
+    - 2980
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-199.jpg
+    lat: 52.175313
+    lon: 17.764997
+    refs: []
+    sort_name: Kolonia Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-201
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Orlin Duża
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 16450
+    - 14080
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-201.jpg
+    lat: 52.069717
+    lon: 17.911057
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-203
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 17057
+    - 13774
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-203.jpg
+    lat: 52.072617
+    lon: 17.920418
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-205
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: '-'
+    shows: school
+    shows_en: School
+    shows_de: Schule
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 21691
+    - 8918
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-205.jpg
+    lat: 52.118702
+    lon: 17.991858
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-209
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: M.m.
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 20981
+    - 8493
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-209.jpg
+    lat: 52.12275
+    lon: 17.9809
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-211
+    role: place
+    place: jeziorko
+    place_name: Jeziorko
+    name: null
+    form: Jeziorko
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 14181
+    - 4845
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-211.jpg
+    lat: 52.1575
+    lon: 17.875955
+    refs: []
+    sort_name: Jeziorko
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-213
+    role: place
+    place: wrabczyn
+    place_name: Wrąbczyn
+    name: null
+    form: Fw.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 13240
+    - 3591
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-213.jpg
+    lat: 52.169428
+    lon: 17.861425
+    refs: []
+    sort_name: Wrąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-215
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: '-'
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 21232
+    - 3915
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-215.jpg
+    lat: 52.166249
+    lon: 17.984724
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-217
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: Fw.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 20938
+    - 3933
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-217.jpg
+    lat: 52.166081
+    lon: 17.980189
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-219
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: '-'
+    shows: distillery
+    shows_en: Distillery
+    shows_de: Brennerei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 21355
+    - 3817
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-219.jpg
+    lat: 52.167178
+    lon: 17.986621
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-220
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 21199
+    - 4498
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-220.jpg
+    lat: 52.160709
+    lon: 17.984221
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-222
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Cg.
+    shows: brickworks
+    shows_en: Brickworks
+    shows_de: Ziegelei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 20147
+    - 6553
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-222.jpg
+    lat: 52.141195
+    lon: 17.968013
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-224
+    role: place
+    place: kapelusz
+    place_name: Kapelusz
+    name: null
+    form: Kapelusz
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 15351
+    - 2981
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-224.jpg
+    lat: 52.175198
+    lon: 17.893986
+    refs: []
+    sort_name: Kapelusz
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: messtischblatt1940-226
+    role: place
+    place: pyzdry
+    place_name: Pyzdry
+    name: null
+    form: Peisern (Pyzdry)
+    shows: town
+    shows_en: Town
+    shows_de: Stadt
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1985
+    - 3775
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-226.jpg
+    lat: 52.167822
+    lon: 17.687791
+    refs: []
+    sort_name: Pyzdry
     letter: null
     from: null
     to: null
@@ -15893,8 +19221,8 @@ perthees1798:
   width: 6848
   height: 7536
   rms_m: 314.15
-  n_labels: 32
-  n_places: 32
+  n_labels: 33
+  n_places: 33
   labels:
   - id: perthees1798-002
     role: place
@@ -16031,7 +19359,7 @@ perthees1798:
     place: myszakowek
     place_name: Myszakówek
     name: null
-    form: Myszakówek
+    form: Myszakowek
     shows: village
     shows_en: Village
     shows_de: Dorf
@@ -16723,6 +20051,32 @@ perthees1798:
     lon: 17.75716
     refs: []
     sort_name: Białobrzeg Młyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: perthees1798-067
+    role: place
+    place: grabina
+    place_name: Grabina
+    name: null
+    form: Grabina
+    shows: tavern
+    shows_en: Tavern
+    shows_de: Kretscham
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3372
+    - 3121
+    crop: /assets/maps/crops/perthees1798/perthees1798-067.jpg
+    lat: 52.112328
+    lon: 17.918415
+    refs: []
+    sort_name: Grabina
     letter: null
     from: null
     to: null
@@ -18233,8 +21587,8 @@ richter1843:
   width: 13894
   height: 19915
   rms_m: 423.58
-  n_labels: 65
-  n_places: 64
+  n_labels: 84
+  n_places: 70
   labels:
   - id: richter1843-003
     role: place
@@ -19926,6 +23280,500 @@ richter1843:
     to: null
     n: null
     skipped: false
+  - id: richter1843-171
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6331
+    - 9126
+    crop: /assets/maps/crops/richter1843/richter1843-171.jpg
+    lat: 52.165707
+    lon: 17.884526
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-172
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6347
+    - 9116
+    crop: /assets/maps/crops/richter1843/richter1843-172.jpg
+    lat: 52.166235
+    lon: 17.885774
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-173
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5756
+    - 9919
+    crop: /assets/maps/crops/richter1843/richter1843-173.jpg
+    lat: 52.126058
+    lon: 17.841655
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-174
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7863
+    - 9403
+    crop: /assets/maps/crops/richter1843/richter1843-174.jpg
+    lat: 52.15745
+    lon: 18.009801
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-175
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7617
+    - 9259
+    crop: /assets/maps/crops/richter1843/richter1843-175.jpg
+    lat: 52.163519
+    lon: 17.989224
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-176
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7372
+    - 9172
+    crop: /assets/maps/crops/richter1843/richter1843-176.jpg
+    lat: 52.166874
+    lon: 17.968993
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-177
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6349
+    - 9084
+    crop: /assets/maps/crops/richter1843/richter1843-177.jpg
+    lat: 52.167767
+    lon: 17.885788
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-179
+    role: place
+    place: orlina-duza
+    place_name: Orlina Duża
+    name: null
+    form: Kol. Orliny
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6712
+    - 10981
+    crop: /assets/maps/crops/richter1843/richter1843-179.jpg
+    lat: 52.078529
+    lon: 17.923942
+    refs: []
+    sort_name: Orlina Duża
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-181
+    role: place
+    place: zdzary
+    place_name: Zdżary
+    name: null
+    form: Zdzary
+    shows: foresters-house
+    shows_en: Forester's house
+    shows_de: Försterhaus
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5062
+    - 9474
+    crop: /assets/maps/crops/richter1843/richter1843-181.jpg
+    lat: 52.145026
+    lon: 17.783428
+    refs: []
+    sort_name: Zdżary
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-189
+    role: place
+    place: olesnica
+    place_name: Oleśnica
+    name: null
+    form: '-'
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6797
+    - 9171
+    crop: /assets/maps/crops/richter1843/richter1843-189.jpg
+    lat: 52.165066
+    lon: 17.92245
+    refs: []
+    sort_name: Oleśnica
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-192
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Dw.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7195
+    - 9611
+    crop: /assets/maps/crops/richter1843/richter1843-192.jpg
+    lat: 52.145381
+    lon: 17.956698
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-194
+    role: place
+    place: stanislawow
+    place_name: Stanisławów
+    name: null
+    form: Fol.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7003
+    - 10651
+    crop: /assets/maps/crops/richter1843/richter1843-194.jpg
+    lat: 52.095196
+    lon: 17.945968
+    refs: []
+    sort_name: Stanisławów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-196
+    role: place
+    place: glinianki
+    place_name: Glinianki
+    name: null
+    form: Hlinenki
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5011
+    - 9553
+    crop: /assets/maps/crops/richter1843/richter1843-196.jpg
+    lat: 52.141096
+    lon: 17.779665
+    refs: []
+    sort_name: Glinianki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-198
+    role: place
+    place: bialobrzeg-karczma
+    place_name: Karczma Białobrzeg
+    name: null
+    form: Kar. Białobrzeg
+    shows: tavern
+    shows_en: Tavern
+    shows_de: Kretscham
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4582
+    - 9028
+    crop: /assets/maps/crops/richter1843/richter1843-198.jpg
+    lat: 52.164732
+    lon: 17.742515
+    refs: []
+    sort_name: Karczma Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-200
+    role: place
+    place: wrabczynek
+    place_name: Wrąbczynek
+    name: null
+    form: D.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5481
+    - 8892
+    crop: /assets/maps/crops/richter1843/richter1843-200.jpg
+    lat: 52.174116
+    lon: 17.814648
+    refs: []
+    sort_name: Wrąbczynek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-202
+    role: place
+    place: bialobrzeg
+    place_name: Białobrzeg
+    name: null
+    form: Fol.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5136
+    - 8860
+    crop: /assets/maps/crops/richter1843/richter1843-202.jpg
+    lat: 52.174527
+    lon: 17.786577
+    refs: []
+    sort_name: Białobrzeg
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-204
+    role: place
+    place: lukom
+    place_name: Łukom
+    name: null
+    form: Dw.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5737
+    - 9828
+    crop: /assets/maps/crops/richter1843/richter1843-204.jpg
+    lat: 52.130333
+    lon: 17.839697
+    refs: []
+    sort_name: Łukom
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-206
+    role: place
+    place: drzewce
+    place_name: Drzewce
+    name: null
+    form: D.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6345
+    - 9650
+    crop: /assets/maps/crops/richter1843/richter1843-206.jpg
+    lat: 52.140779
+    lon: 17.888082
+    refs: []
+    sort_name: Drzewce
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: richter1843-208
+    role: place
+    place: kopojno
+    place_name: Kopojno
+    name: null
+    form: D.
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7462
+    - 9186
+    crop: /assets/maps/crops/richter1843/richter1843-208.jpg
+    lat: 52.166498
+    lon: 17.976342
+    refs: []
+    sort_name: Kopojno
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
 slupca1957:
   slug: slupca1957
@@ -19949,8 +23797,8 @@ slupca1957:
   width: 6132
   height: 8286
   rms_m: 37.61
-  n_labels: 66
-  n_places: 66
+  n_labels: 71
+  n_places: 71
   labels:
   - id: slupca1957-003
     role: place
@@ -21663,6 +25511,136 @@ slupca1957:
     lon: 17.997326
     refs: []
     sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: slupca1957-202
+    role: place
+    place: kruszyniak
+    place_name: Kruszyniak
+    name: null
+    form: Kruszyniak
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2761
+    - 5008
+    crop: /assets/maps/crops/slupca1957/slupca1957-202.jpg
+    lat: 52.17412
+    lon: 17.906984
+    refs: []
+    sort_name: Kruszyniak
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: slupca1957-204
+    role: place
+    place: jamnica
+    place_name: Jamnica
+    name: null
+    form: Jamnica
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2613
+    - 4920
+    crop: /assets/maps/crops/slupca1957/slupca1957-204.jpg
+    lat: 52.180851
+    lon: 17.888636
+    refs: []
+    sort_name: Jamnica
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: slupca1957-206
+    role: place
+    place: mlocin
+    place_name: Młocin
+    name: null
+    form: Młocin
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2358
+    - 4892
+    crop: /assets/maps/crops/slupca1957/slupca1957-206.jpg
+    lat: 52.183032
+    lon: 17.857009
+    refs: []
+    sort_name: Młocin
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: slupca1957-208
+    role: place
+    place: zagorow-forest
+    place_name: Zagórów Forest
+    name: null
+    form: Zagórowa
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2232
+    - 5159
+    crop: /assets/maps/crops/slupca1957/slupca1957-208.jpg
+    lat: 52.162716
+    lon: 17.841348
+    refs: []
+    sort_name: Zagórów Forest
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: slupca1957-210
+    role: place
+    place: zdzary
+    place_name: Zdżary
+    name: null
+    form: Zdżary
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1736
+    - 5383
+    crop: /assets/maps/crops/slupca1957/slupca1957-210.jpg
+    lat: 52.145745
+    lon: 17.779796
+    refs: []
+    sort_name: Zdżary
     letter: null
     from: null
     to: null
@@ -24193,7 +28171,7 @@ trojwiorstowkiloc:
   width: 7844
   height: 6045
   rms_m: 117.52
-  n_labels: 77
+  n_labels: 90
   n_places: 58
   labels:
   - id: trojwiorstowkiloc-002
@@ -26198,6 +30176,344 @@ trojwiorstowkiloc:
     to: null
     n: null
     skipped: false
+  - id: trojwiorstowkiloc-133
+    role: place
+    place: swiatniki
+    place_name: Świątniki
+    name: null
+    form: K[c/l?]. Sviontn.
+    shows: unknown
+    shows_en: Unknown
+    shows_de: Unbekannt
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4792
+    - 4164
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-133.jpg
+    lat: 52.16302
+    lon: 18.027475
+    refs: []
+    sort_name: Świątniki
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-158
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3917
+    - 3964
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-158.jpg
+    lat: 52.168198
+    lon: 17.889648
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-159
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3935
+    - 3962
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-159.jpg
+    lat: 52.168669
+    lon: 17.892323
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-160
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3925
+    - 3977
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-160.jpg
+    lat: 52.167097
+    lon: 17.891201
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-161
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3938
+    - 3974
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-161.jpg
+    lat: 52.167583
+    lon: 17.893092
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-162
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4363
+    - 4129
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-162.jpg
+    lat: 52.159609
+    lon: 17.961555
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-163
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4370
+    - 4212
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-163.jpg
+    lat: 52.151886
+    lon: 17.964793
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-164
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4561
+    - 4134
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-164.jpg
+    lat: 52.162236
+    lon: 17.991687
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-165
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4716
+    - 4266
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-165.jpg
+    lat: 52.152206
+    lon: 18.018636
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-166
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3895
+    - 4673
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-166.jpg
+    lat: 52.100949
+    lon: 17.904917
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-167
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3865
+    - 4355
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-167.jpg
+    lat: 52.130488
+    lon: 17.892028
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-168
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3232
+    - 4125
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-168.jpg
+    lat: 52.142284
+    lon: 17.790081
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trojwiorstowkiloc-170
+    role: place
+    place: myszakow
+    place_name: Myszaków
+    name: null
+    form: F.
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3337
+    - 4165
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-170.jpg
+    lat: 52.140153
+    lon: 17.80704
+    refs: []
+    sort_name: Myszaków
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
 vonpfau1770:
   slug: vonpfau1770
@@ -26221,7 +30537,7 @@ vonpfau1770:
   width: 12556
   height: 8304
   rms_m: 1070.57
-  n_labels: 26
+  n_labels: 27
   n_places: 26
   labels:
   - id: vonpfau1770-003
@@ -26902,6 +31218,32 @@ vonpfau1770:
     to: null
     n: null
     skipped: false
+  - id: vonpfau1770-056
+    role: place
+    place: lazy-trabczyn
+    place_name: Łazy
+    name: null
+    form: '-'
+    shows: mill
+    shows_en: Mill
+    shows_de: Mühle
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2834
+    - 5775
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-056.jpg
+    lat: 52.128206
+    lon: 18.010255
+    refs: []
+    sort_name: Łazy
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
 wreschen1901:
   slug: wreschen1901
@@ -26925,8 +31267,8 @@ wreschen1901:
   width: 8496
   height: 7766
   rms_m: 312.13
-  n_labels: 70
-  n_places: 48
+  n_labels: 71
+  n_places: 49
   labels:
   - id: wreschen1901-002
     role: place
@@ -27636,9 +31978,9 @@ wreschen1901:
     place_name: Huta Łukomska
     name: null
     form: Huta Łukomska
-    shows: village
-    shows_en: Village
-    shows_de: Dorf
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
     feature: false
     note: null
     doubt_en: null
@@ -28748,6 +33090,32 @@ wreschen1901:
     to: null
     n: null
     skipped: false
+  - id: wreschen1901-139
+    role: place
+    place: zdzary
+    place_name: Zdżary
+    name: null
+    form: '-'
+    shows: foresters-house
+    shows_en: Forester's house
+    shows_de: Försterhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3626
+    - 5187
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-139.jpg
+    lat: 52.131183
+    lon: 17.75619
+    refs: []
+    sort_name: Zdżary
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
   orig_lang: pl
 zagorow1841:
   slug: zagorow1841
@@ -28955,7 +33323,7 @@ zagorowo1799:
   width: 9729
   height: 10850
   rms_m: 102.94
-  n_labels: 2
+  n_labels: 6
   n_places: 2
   labels:
   - id: zagorowo1799-002
@@ -29005,6 +33373,110 @@ zagorowo1799:
     lon: 17.897638
     refs: []
     sort_name: Zagórów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: zagorowo1799-005
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4179
+    - 8685
+    crop: /assets/maps/crops/zagorowo1799/zagorowo1799-005.jpg
+    lat: 52.169895
+    lon: 17.893783
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: zagorowo1799-006
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4153
+    - 8820
+    crop: /assets/maps/crops/zagorowo1799/zagorowo1799-006.jpg
+    lat: 52.169523
+    lon: 17.893473
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: zagorowo1799-007
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4093
+    - 8926
+    crop: /assets/maps/crops/zagorowo1799/zagorowo1799-007.jpg
+    lat: 52.169338
+    lon: 17.893064
+    refs: []
+    sort_name: ''
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: zagorowo1799-008
+    role: windmill
+    place: null
+    place_name: null
+    name: null
+    form: ''
+    shows: null
+    shows_en: null
+    shows_de: null
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4186
+    - 8926
+    crop: /assets/maps/crops/zagorowo1799/zagorowo1799-008.jpg
+    lat: 52.169084
+    lon: 17.893452
+    refs: []
+    sort_name: ''
     letter: null
     from: null
     to: null

@@ -91,6 +91,21 @@ maps:
   form: Kol. Łazy
   note: null
   label: wreschen1901-114
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-182
+  feature: cemetery
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-153
+  feature: cemetery
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-184
+  feature: school
 footnotes: []
 review:
 - 'maps: more than one italic form in the clause of Richter 1843 (Hol. Lazinskie; Michalinów Olędry)'

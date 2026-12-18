@@ -53,6 +53,28 @@ maps:
   form: Orliny Duże
   note: null
   label: wreschen1901-120
+- map: ams1962
+  form: Orlina Duża
+  note: null
+  label: ams1962-188
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-190
+  feature: cemetery
+- map: messtischblatt1940
+  form: Orlin Duża
+  note: null
+  label: messtischblatt1940-201
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-203
+  feature: cemetery
+- map: richter1843
+  form: Kol. Orliny
+  note: null
+  label: richter1843-179
 footnotes:
 - n: 1
   text: Chodyła 65, 84; APP, SAB 732

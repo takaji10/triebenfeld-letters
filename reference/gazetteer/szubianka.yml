@@ -1,0 +1,28 @@
+slug: szubianka
+heading: Szubianka
+register: null
+status: unknown
+kind: forest
+kind_text: Forest
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.164142
+  lon: 17.87621
+text_en: Forest named on the Messtischblatt 1940 sheet.
+names:
+- form: Szubianka
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: messtischblatt1940
+  form: Szubianka
+  note: null
+  label: messtischblatt1940-180
+footnotes: []
+review: []

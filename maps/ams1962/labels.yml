@@ -1,5 +1,5 @@
 # The editor's marks on the map ams1962, from the labelling page, imported from
-# labels_ams1962_20261212-1833.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_ams1962.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: ams1962
@@ -252,7 +252,6 @@ labels:
   - [6909, 6770]
   height: 60
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -260,6 +259,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: ams1962-035
   role: place
   place: lukom
@@ -343,7 +343,6 @@ labels:
   - [7892, 6183]
   height: 60
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -351,6 +350,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: ams1962-045
   role: place
   place: kirchol
@@ -524,7 +524,6 @@ labels:
   - [10755, 8053]
   height: 60
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -532,6 +531,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: ams1962-065
   role: place
   place: lazinskie-oledry
@@ -543,7 +543,6 @@ labels:
   - [9521, 9063]
   height: 60
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -551,6 +550,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: ams1962-067
   role: place
   place: huta-trabczynska
@@ -904,7 +904,6 @@ labels:
   - [6945, 5078]
   height: 60
   shows: foresters-house
-  printed: true
   note: null
   refs: null
   letter: null
@@ -912,6 +911,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: ams1962-109
   role: place
   place: wrabczynek
@@ -1075,3 +1075,764 @@ labels:
   to: null
   n: null
   skipped: null
+- id: ams1962-126
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7847, 5277]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-127
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8522, 5234]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-128
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8631, 5228]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-129
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8629, 5301]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-130
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8762, 5196]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-131
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8905, 5498]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-132
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9336, 5271]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-133
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9248, 5363]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-134
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9355, 5166]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-135
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9389, 5170]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-136
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9419, 5262]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-137
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [10644, 5461]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-138
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [10987, 5628]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-139
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [11736, 5620]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-140
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [10346, 6436]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-141
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7661, 6693]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-142
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7853, 6678]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-143
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7489, 6918]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-144
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5705, 6185]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-145
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5288, 7849]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-146
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6918, 8226]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-147
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7597, 7797]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-148
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8513, 8912]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-149
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9184, 8852]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-150
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9393, 8535]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-151
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9685, 8473]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-152
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [10777, 8153]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-153
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9074, 7590]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-154
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8359, 6826]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-156
+  role: place
+  place: ludwigslust
+  new_place: null
+  form: Mały Las
+  point: [10337, 5039]
+  trace:
+  - [10101, 5124]
+  - [10349, 5118]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-158
+  role: place
+  place: olchowo
+  new_place: null
+  form: '-'
+  point: [11028, 4776]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: ams1962-160
+  role: place
+  place: zagorow-forest
+  new_place: null
+  form: Las Zagórowa
+  point: [6940, 5623]
+  trace:
+  - [6938, 5347]
+  - [7046, 5347]
+  - [6777, 5830]
+  - [7093, 5829]
+  - [7091, 5829]
+  height: 60
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-162
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: '-'
+  point: [5969, 5596]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-164
+  role: place
+  place: zagorowo
+  new_place: null
+  form: '-'
+  point: [8043, 6021]
+  trace: null
+  height: null
+  shows: cemetery
+  note: Jewish cemetery.
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-172
+  role: place
+  place: mlocin
+  new_place: null
+  form: Młocin
+  point: [7652, 4463]
+  trace:
+  - [7535, 4455]
+  - [7757, 4455]
+  height: 40
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-174
+  role: place
+  place: jamnica
+  new_place: null
+  form: Iamnica
+  point: [8645, 4592]
+  trace:
+  - [8528, 4578]
+  - [8779, 4577]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-176
+  role: place
+  place: kruszyniak
+  new_place: null
+  form: Kruszyniak
+  point: [9229, 4921]
+  trace:
+  - [9065, 4911]
+  - [9415, 4908]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-178
+  role: place
+  place: koszelewska-laka
+  new_place: null
+  form: '-'
+  point: [5241, 7875]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: ams1962-180
+  role: place
+  place: anielewo
+  new_place: null
+  form: '-'
+  point: [6263, 8687]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-182
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: '-'
+  point: [9399, 8689]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: ams1962-184
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: '-'
+  point: [8716, 7087]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: ams1962-186
+  role: place
+  place: kolonia-bialobrzeg
+  new_place: null
+  form: Kolonja Białobrzeg
+  point: [4878, 4895]
+  trace:
+  - [4642, 4873]
+  - [5151, 4875]
+  height: 60
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: ams1962-188
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: Orlina Duża
+  point: [10014, 10301]
+  trace:
+  - [9824, 10339]
+  - [10218, 10337]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: ams1962-190
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: '-'
+  point: [9670, 10239]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: ams1962-192
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: '-'
+  point: [10355, 7754]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: ams1962-194
+  role: place
+  place: trabczyn
+  new_place: null
+  form: '-'
+  point: [10873, 6868]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

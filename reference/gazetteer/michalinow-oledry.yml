@@ -93,6 +93,21 @@ maps:
   form: Michalinów
   note: null
   label: wreschen1901-110
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-184
+  feature: cemetery
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-192
+  feature: cemetery
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-155
+  feature: cemetery
 footnotes:
 - n: 48
   text: '*Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, Page 45/Image 264'

@@ -1,5 +1,5 @@
 # The editor's marks on the map vonpfau1770, from the labelling page, imported from
-# labels_vonpfau1770_20261213-1201.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_vonpfau1770.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: vonpfau1770
@@ -475,3 +475,20 @@ labels:
   to: null
   n: null
   skipped: null
+- id: vonpfau1770-056
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: '-'
+  point: [2834, 5775]
+  trace: null
+  height: null
+  shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

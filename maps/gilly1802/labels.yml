@@ -1,5 +1,5 @@
 # The editor's marks on the map gilly1802, from the labelling page, imported from
-# labels_gilly1802_20261212-1721.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_gilly1802.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: gilly1802
@@ -39,7 +39,6 @@ labels:
   - [6967, 4726]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -47,6 +46,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: gilly1802-009
   role: place
   place: czarna-struga
@@ -78,7 +78,6 @@ labels:
   - [7285, 5331]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -86,6 +85,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: gilly1802-014
   role: place
   place: dluga-gorka
@@ -280,7 +280,6 @@ labels:
   - [6571, 4587]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -288,6 +287,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: gilly1802-044
   role: place
   place: mariantow
@@ -447,7 +447,6 @@ labels:
   - [7023, 5074]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -455,6 +454,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: gilly1802-070
   role: place
   place: wrabczyn
@@ -523,7 +523,6 @@ labels:
   - [6747, 4540]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -531,6 +530,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: gilly1802-082
   role: place
   place: drzewce
@@ -725,7 +725,6 @@ labels:
   - [6471, 4301]
   height: 60
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -733,6 +732,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: gilly1802-115
   role: place
   place: adamierz
@@ -746,7 +746,6 @@ labels:
   - [6419, 4412]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -754,6 +753,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: gilly1802-118
   role: place
   place: swiatniki
@@ -803,6 +803,206 @@ labels:
   - [5654, 4041]
   height: 40
   shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-125
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6569, 4760]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-126
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7287, 4726]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-127
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7133, 4431]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-128
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6962, 4398]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-129
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6961, 4379]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-130
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7599, 4591]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-131
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6804, 4323]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-133
+  role: place
+  place: lukom
+  new_place: null
+  form: '-'
+  point: [6543, 4705]
+  trace: null
+  height: null
+  shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-135
+  role: place
+  place: mariantow
+  new_place: null
+  form: Mariantow
+  point: [7352, 4869]
+  trace:
+  - [7166, 4878]
+  - [7343, 4871]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-137
+  role: place
+  place: porabki
+  new_place: null
+  form: Porabki
+  point: [7287, 4931]
+  trace:
+  - [7279, 4915]
+  - [7411, 4915]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-139
+  role: place
+  place: smoleniec
+  new_place: null
+  form: Smoliniec
+  point: [6201, 4639]
+  trace:
+  - [6222, 4652]
+  - [6371, 4648]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: gilly1802-141
+  role: place
+  place: bukowe-hunters-lodge
+  new_place: null
+  form: Hunter's lodge
+  point: [6684, 4838]
+  trace:
+  - [6669, 4845]
+  - [6701, 4844]
+  height: 40
+  shows: hunters-lodge
   note: null
   refs: null
   letter: null

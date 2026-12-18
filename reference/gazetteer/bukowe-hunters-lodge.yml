@@ -1,0 +1,28 @@
+slug: bukowe-hunters-lodge
+heading: Hunter's lodge south of Bukowe
+register: null
+status: unknown
+kind: locale
+kind_text: Hunter's lodge
+location:
+  text: south of Bukowe
+  relation: south-of
+  relative_to: bukowe
+  belongs_to: null
+  precision: from_map
+  lat: 52.122011
+  lon: 17.868311
+text_en: Hunter's lodge about 1 km south of Bukowe, as Gilly 1802 places it. It has no name on the map, which names it by what it is.
+names:
+- form: Hunter's lodge south of Bukowe
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: gilly1802
+  form: Hunter's lodge
+  note: null
+  label: gilly1802-141
+footnotes: []
+review: []

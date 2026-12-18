@@ -1826,6 +1826,10 @@ hagrowo:
   docs: 0
   span: ''
   letters: []
+bukowe-hunters-lodge:
+  docs: 0
+  span: ''
+  letters: []
 huta-lukomska:
   docs: 0
   span: ''
@@ -1867,6 +1871,10 @@ imielno:
     url: /documents/adwl85/2/
     unit_label: ADWł 85
     n: 1
+jamnica:
+  docs: 0
+  span: ''
+  letters: []
 jasniczy:
   docs: 0
   span: ''
@@ -2674,7 +2682,19 @@ kalisz:
     url: /documents/app5314550221/5/
     unit_label: APP 53/1455/0/2/21
     n: 1
+kapelusz:
+  docs: 0
+  span: ''
+  letters: []
+bialobrzeg-karczma:
+  docs: 0
+  span: ''
+  letters: []
 kirchol:
+  docs: 0
+  span: ''
+  letters: []
+kolonia-bialobrzeg:
   docs: 0
   span: ''
   letters: []
@@ -3449,6 +3469,14 @@ krolestwo:
   docs: 0
   span: ''
   letters: []
+kruszyniak:
+  docs: 0
+  span: ''
+  letters: []
+krzyzowe-jeziorko:
+  docs: 0
+  span: ''
+  letters: []
 laski:
   docs: 0
   span: ''
@@ -4080,6 +4108,10 @@ lutow:
   docs: 0
   span: ''
   letters: []
+maleniec:
+  docs: 0
+  span: ''
+  letters: []
 maly:
   docs: 0
   span: ''
@@ -4185,6 +4217,10 @@ miasykat:
   span: ''
   letters: []
 michalinow-oledry:
+  docs: 0
+  span: ''
+  letters: []
+mlocin:
   docs: 0
   span: ''
   letters: []
@@ -4754,6 +4790,10 @@ osiny:
     unit_label: 53/21/0/-/Pyzdry Gr.115
     n: 1
 ostrowiec:
+  docs: 0
+  span: ''
+  letters: []
+plociczne-moczydla:
   docs: 0
   span: ''
   letters: []
@@ -5453,6 +5493,10 @@ szetlewek:
     url: /documents/iiihamdaiiinr12366/5/
     unit_label: III. HA MdA, III. Nr. 12366
     n: 2
+szubianka:
+  docs: 0
+  span: ''
+  letters: []
 swiatniki:
   docs: 23
   span: 1261–1812
@@ -6048,6 +6092,10 @@ wymyslow:
   span: ''
   letters: []
 zagorowskie-oledry:
+  docs: 0
+  span: ''
+  letters: []
+zagorow-forest:
   docs: 0
   span: ''
   letters: []

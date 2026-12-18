@@ -107,6 +107,21 @@ maps:
   form: Szetliwek
   note: null
   label: colberg1827-032
+- map: kozlowski1861
+  form: '-'
+  note: null
+  label: kozlowski1861-076
+  feature: folwark
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-205
+  feature: school
+- map: messtischblatt1940
+  form: M.m.
+  note: null
+  label: messtischblatt1940-209
+  feature: mill
 footnotes:
 - n: 76
   text: “Relationes [protocollon],” 1786, 163v

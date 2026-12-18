@@ -66,6 +66,19 @@ maps:
   form: Grabina
   note: null
   label: wreschen1901-108
+- map: messtischblatt1940
+  form: Grabina
+  note: null
+  label: messtischblatt1940-151
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-186
+  feature: school
+- map: perthees1798
+  form: Grabina
+  note: null
+  label: perthees1798-067
 footnotes:
 - n: 20
   text: “Trąbczyn” 448-449

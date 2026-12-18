@@ -112,6 +112,26 @@ maps:
   form: Kopoyno
   note: null
   label: colberg1827-038
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-215
+  feature: manor
+- map: messtischblatt1940
+  form: Fw.
+  note: null
+  label: messtischblatt1940-217
+  feature: folwark
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-219
+  feature: distillery
+- map: richter1843
+  form: D.
+  note: null
+  label: richter1843-208
+  feature: manor
 footnotes:
 - n: 32
   text: Zakrzewski, vol. 1, No. 222

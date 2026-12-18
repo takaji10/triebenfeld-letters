@@ -1,0 +1,28 @@
+slug: plociczne-moczydla
+heading: Płociczne Moczydła
+register: null
+status: unknown
+kind: field
+kind_text: Field
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.186516
+  lon: 17.893294
+text_en: Field named on the Messtischblatt 1940 sheet.
+names:
+- form: Płociczne Moczydła
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: messtischblatt1940
+  form: Płociczne Moczydła
+  note: null
+  label: messtischblatt1940-170
+footnotes: []
+review: []

@@ -335,6 +335,34 @@ anielewo:
     label: ams1962-027
     crop: /assets/maps/crops/ams1962/ams1962-027.jpg
     refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-180
+    crop: /assets/maps/crops/ams1962/ams1962-180.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-149
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-149.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -366,7 +394,10 @@ anielewo:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-027
-  features: []
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 augustinow:
   appearances:
   - map: reymann1834
@@ -752,6 +783,20 @@ bialobrzeg:
     label: ams1962-111
     crop: /assets/maps/crops/ams1962/ams1962-111.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Fol.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: richter1843-202
+    crop: /assets/maps/crops/richter1843/richter1843-202.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -786,6 +831,47 @@ bialobrzeg:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-111
+  features:
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
+bialobrzeg-karczma:
+  appearances:
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kar. [Karczma] Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: richter1843-198
+    crop: /assets/maps/crops/richter1843/richter1843-198.jpg
+    refs: []
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    year: 1890
+    in_project: true
+    form: Kar. [Karczma] Białobr.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: mapadrogi1890-082
+    crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-082.jpg
+    refs: []
+  maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-198
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    label: mapadrogi1890-082
   features: []
 bialobrzeg-mlyn:
   appearances:
@@ -887,20 +973,6 @@ bialobrzeg-mlyn:
     label: trojwiorstowki1880-166
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-166.jpg
     refs: []
-  - map: hohensalza1942
-    cited_as: Hohensalza 1942
-    year: 1942
-    in_project: true
-    form: Kol. [Kolonia] Białobrzeg
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: hohensalza1942-018
-    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-018.jpg
-    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -923,9 +995,6 @@ bialobrzeg-mlyn:
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     label: trojwiorstowki1880-166
-  - map: hohensalza1942
-    cited_as: Hohensalza 1942
-    label: hohensalza1942-018
   features: []
 bieganszczyzna:
   appearances:
@@ -1417,6 +1486,27 @@ bukowe:
   - kind: folwark
     en: Folwark
     de: Vorwerk
+bukowe-hunters-lodge:
+  appearances:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Hunter's lodge
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: gilly1802-141
+    crop: /assets/maps/crops/gilly1802/gilly1802-141.jpg
+    refs: []
+  maps_on_site:
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-141
+  features: []
 chrusciki:
   appearances:
   - map: reymann1834
@@ -2368,6 +2458,20 @@ drzewce:
     label: ams1962-047
     crop: /assets/maps/crops/ams1962/ams1962-047.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: D.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: richter1843-206
+    crop: /assets/maps/crops/richter1843/richter1843-206.jpg
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -2582,6 +2686,20 @@ garbin:
   features: []
 glinianki:
   appearances:
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Hlinenki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: richter1843-196
+    crop: /assets/maps/crops/richter1843/richter1843-196.jpg
+    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -2653,6 +2771,9 @@ glinianki:
     crop: /assets/maps/crops/ams1962/ams1962-006.jpg
     refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-196
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     label: pelzucki1896-002
@@ -2671,6 +2792,20 @@ glinianki:
   features: []
 grabina:
   appearances:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    year: 1798
+    in_project: true
+    form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: perthees1798-067
+    crop: /assets/maps/crops/perthees1798/perthees1798-067.jpg
+    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -2769,6 +2904,20 @@ grabina:
     label: wreschen1901-108
     crop: /assets/maps/crops/wreschen1901/wreschen1901-108.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-151
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-151.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -2811,6 +2960,20 @@ grabina:
     label: ams1962-057
     crop: /assets/maps/crops/ams1962/ams1962-057.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: school
+    feature_en: School
+    feature_de: Schule
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-186
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-186.jpg
+    refs: []
   - map: chrzanowski1858
     cited_as: Chrzanowski 1858
     year: 1858
@@ -2826,6 +2989,9 @@ grabina:
     crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-027.jpg
     refs: []
   maps_on_site:
+  - map: perthees1798
+    cited_as: Perthées 1798
+    label: perthees1798-067
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-014
@@ -2847,6 +3013,9 @@ grabina:
   - map: wreschen1901
     cited_as: Wreschen 1901
     label: wreschen1901-108
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-151
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-050
@@ -2860,6 +3029,9 @@ grabina:
   - kind: tavern
     en: Tavern
     de: Kretscham
+  - kind: school
+    en: School
+    de: Schule
 gradzen-las:
   appearances:
   - map: messtischblatt1940
@@ -3085,6 +3257,20 @@ gradzyn:
     label: ams1962-023
     crop: /assets/maps/crops/ams1962/ams1962-023.jpg
     refs: []
+  - map: hollring1804
+    cited_as: Hollring 1804
+    year: 1805
+    in_project: true
+    form: Förster Haus
+    feature: foresters-house
+    feature_en: Forester's house
+    feature_de: Försterhaus
+    feature_gloss: gajowka
+    note: null
+    note_de: null
+    label: hollring1804-006
+    crop: /assets/maps/crops/hollring1804/hollring1804-006.jpg
+    refs: []
   maps_on_site:
   - map: lukom1766
     cited_as: Łukom 1766
@@ -3122,7 +3308,10 @@ gradzyn:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-023
-  features: []
+  features:
+  - kind: foresters-house
+    en: Forester's house
+    de: Försterhaus
 huta-lukomska:
   appearances:
   - map: lukom1766
@@ -3520,6 +3709,20 @@ huta-trabczynska:
     label: ams1962-067
     crop: /assets/maps/crops/ams1962/ams1962-067.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-182
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-182.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -3557,7 +3760,10 @@ huta-trabczynska:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-067
-  features: []
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 imielanka:
   appearances:
   - map: reymann1834
@@ -3937,6 +4143,61 @@ imielno:
   - kind: folwark
     en: Folwark
     de: Vorwerk
+jamnica:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Iamnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-166
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-166.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Jamnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: slupca1957-204
+    crop: /assets/maps/crops/slupca1957/slupca1957-204.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Iamnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-174
+    crop: /assets/maps/crops/ams1962/ams1962-174.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-166
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-204
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-174
+  features: []
 jasniczy:
   appearances:
   - map: richter1843
@@ -4016,6 +4277,20 @@ jeziorko:
     label: wreschen1901-044
     crop: /assets/maps/crops/wreschen1901/wreschen1901-044.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Jeziorko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-211
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-211.jpg
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -4057,12 +4332,36 @@ jeziorko:
   - map: wreschen1901
     cited_as: Wreschen 1901
     label: wreschen1901-044
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-211
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-027
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-097
+  features: []
+kapelusz:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Kapelusz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-224
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-224.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-224
   features: []
 kirchol:
   appearances:
@@ -4118,6 +4417,61 @@ kirchol:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-045
+  features: []
+kolonia-bialobrzeg:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Kol. [Kolonia] Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-199
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-199.jpg
+    refs: []
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    year: 1942
+    in_project: true
+    form: Kol. [Kolonia] Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: hohensalza1942-018
+    crop: /assets/maps/crops/hohensalza1942/hohensalza1942-018.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kolonja Białobrzeg
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-186
+    crop: /assets/maps/crops/ams1962/ams1962-186.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-199
+  - map: hohensalza1942
+    cited_as: Hohensalza 1942
+    label: hohensalza1942-018
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-186
   features: []
 kolonia-wrabczyn:
   appearances:
@@ -4540,6 +4894,48 @@ kopojno:
     label: ams1962-125
     crop: /assets/maps/crops/ams1962/ams1962-125.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: distillery
+    feature_en: Distillery
+    feature_de: Brennerei
+    feature_gloss: gorzelnia
+    note: null
+    note_de: null
+    label: messtischblatt1940-219
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-219.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Fw.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: messtischblatt1940-217
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-217.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: D.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: richter1843-208
+    crop: /assets/maps/crops/richter1843/richter1843-208.jpg
+    refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     year: 1872
@@ -4581,6 +4977,20 @@ kopojno:
     note_de: null
     label: wreschen1901-026
     crop: /assets/maps/crops/wreschen1901/wreschen1901-026.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: messtischblatt1940-215
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-215.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -4632,6 +5042,12 @@ kopojno:
   - kind: manor
     en: Manor house
     de: Herrenhaus
+  - kind: folwark
+    en: Folwark
+    de: Vorwerk
+  - kind: distillery
+    en: Distillery
+    de: Brennerei
 kopojno-parcele:
   appearances:
   - map: slupca1957
@@ -4961,6 +5377,20 @@ koszelewska-laka:
     label: ams1962-029
     crop: /assets/maps/crops/ams1962/ams1962-029.jpg
     refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-178
+    crop: /assets/maps/crops/ams1962/ams1962-178.jpg
+    refs: []
   maps_on_site:
   - map: gilly1802
     cited_as: Gilly 1802
@@ -4983,7 +5413,10 @@ koszelewska-laka:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-029
-  features: []
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 krolestwo:
   appearances:
   - map: slupca1957
@@ -5004,6 +5437,82 @@ krolestwo:
   - map: slupca1957
     cited_as: Słupca 1957
     label: null
+  features: []
+kruszyniak:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Kruszyniak
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-174
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-174.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Kruszyniak
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: slupca1957-202
+    crop: /assets/maps/crops/slupca1957/slupca1957-202.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Kruszyniak
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-176
+    crop: /assets/maps/crops/ams1962/ams1962-176.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-174
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-202
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-176
+  features: []
+krzyzowe-jeziorko:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Krzyzowe Jeziorko
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-172
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-172.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-172
   features: []
 laski:
   appearances:
@@ -5224,6 +5733,48 @@ lazinskie-oledry:
     label: trojwiorstowki1880-144
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-144.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-153
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-153.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-182
+    crop: /assets/maps/crops/ams1962/ams1962-182.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: school
+    feature_en: School
+    feature_de: Schule
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-184
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-184.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -5265,6 +5816,9 @@ lazinskie-oledry:
   - kind: cemetery
     en: Cemetery
     de: Friedhof
+  - kind: school
+    en: School
+    de: Schule
 lazy-trabczyn:
   appearances:
   - map: vonpfau1770
@@ -5505,6 +6059,20 @@ lazy-trabczyn:
     label: wreschen1901-078
     crop: /assets/maps/crops/wreschen1901/wreschen1901-078.jpg
     refs: []
+  - map: vonpfau1770
+    cited_as: von Pfau 1770
+    year: 1770
+    in_project: true
+    form: '-'
+    feature: mill
+    feature_en: Mill
+    feature_de: Mühle
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: vonpfau1770-056
+    crop: /assets/maps/crops/vonpfau1770/vonpfau1770-056.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -5558,6 +6126,9 @@ lazy-trabczyn:
   - kind: folwark
     en: Folwark
     de: Vorwerk
+  - kind: mill
+    en: Mill
+    de: Mühle
 lipowa-gorka:
   appearances:
   - map: zagorow1841
@@ -6031,6 +6602,20 @@ ludwigslust:
     label: slupca1957-181
     crop: /assets/maps/crops/slupca1957/slupca1957-181.jpg
     refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Mały Las
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-156
+    crop: /assets/maps/crops/ams1962/ams1962-156.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -6062,6 +6647,9 @@ ludwigslust:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-181
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-156
   features: []
 lukom:
   appearances:
@@ -6120,6 +6708,20 @@ lukom:
     note_de: null
     label: gilly1802-040
     crop: /assets/maps/crops/gilly1802/gilly1802-040.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: gilly1802-133
+    crop: /assets/maps/crops/gilly1802/gilly1802-133.jpg
     refs: []
   - map: colberg1827
     cited_as: Colberg 1827
@@ -6289,6 +6891,34 @@ lukom:
     label: ams1962-035
     crop: /assets/maps/crops/ams1962/ams1962-035.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: distillery
+    feature_en: Distillery
+    feature_de: Brennerei
+    feature_gloss: gorzelnia
+    note: null
+    note_de: null
+    label: messtischblatt1940-190
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-190.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Dw.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: richter1843-204
+    crop: /assets/maps/crops/richter1843/richter1843-204.jpg
+    refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     year: 1872
@@ -6384,6 +7014,9 @@ lukom:
   - kind: manor
     en: Manor house
     de: Herrenhaus
+  - kind: distillery
+    en: Distillery
+    de: Brennerei
 lukomskie-oledry:
   appearances:
   - map: perthees1798
@@ -6480,6 +7113,27 @@ lutow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-034
+  features: []
+maleniec:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Maleniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-176
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-176.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-176
   features: []
 malgorzatow:
   appearances:
@@ -6581,6 +7235,20 @@ malgorzatow:
     label: wreschen1901-050
     crop: /assets/maps/crops/wreschen1901/wreschen1901-050.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Fw. Małgorzatów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-188
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-188.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -6645,6 +7313,9 @@ malgorzatow:
   - map: wreschen1901
     cited_as: Wreschen 1901
     label: wreschen1901-050
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-188
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-074
@@ -6780,6 +7451,20 @@ mariantow:
     note_de: null
     label: gilly1802-044
     crop: /assets/maps/crops/gilly1802/gilly1802-044.jpg
+    refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Mariantow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: gilly1802-135
+    crop: /assets/maps/crops/gilly1802/gilly1802-135.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -7185,6 +7870,48 @@ michalinow-oledry:
     label: trojwiorstowkiloc-141
     crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-141.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-155
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-155.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-184
+    crop: /assets/maps/crops/ams1962/ams1962-184.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-192
+    crop: /assets/maps/crops/ams1962/ams1962-192.jpg
+    refs: []
   maps_on_site:
   - map: colberg1827
     cited_as: Colberg 1827
@@ -7427,6 +8154,20 @@ michalinow-olesnicki:
     label: trojwiorstowki1880-148
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-148.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-157
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-157.jpg
+    refs: []
   maps_on_site:
   - map: colberg1827
     cited_as: Colberg 1827
@@ -7468,6 +8209,61 @@ michalinow-olesnicki:
   - kind: cemetery
     en: Cemetery
     de: Friedhof
+mlocin:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Młocin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-168
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-168.jpg
+    refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Młocin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: slupca1957-206
+    crop: /assets/maps/crops/slupca1957/slupca1957-206.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Młocin
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-172
+    crop: /assets/maps/crops/ams1962/ams1962-172.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-168
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-206
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-172
+  features: []
 myszakow:
   appearances:
   - map: lukom1766
@@ -7679,6 +8475,20 @@ myszakow:
     note_de: null
     label: ams1962-009
     crop: /assets/maps/crops/ams1962/ams1962-009.jpg
+    refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: F.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-170
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-170.jpg
     refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
@@ -8131,6 +8941,20 @@ nowawies-trabczyn:
     label: ams1962-089
     crop: /assets/maps/crops/ams1962/ams1962-089.jpg
     refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: '-'
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: kozlowski1861-073
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-073.jpg
+    refs: []
   - map: wreschen1901
     cited_as: Wreschen 1901
     year: 1901
@@ -8340,6 +9164,34 @@ olchowo:
     label: ams1962-119
     crop: /assets/maps/crops/ams1962/ams1962-119.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-164
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-164.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-158
+    crop: /assets/maps/crops/ams1962/ams1962-158.jpg
+    refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
@@ -8371,7 +9223,10 @@ olchowo:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-119
-  features: []
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
 olesnica:
   appearances:
   - map: vonpfau1770
@@ -8584,6 +9439,20 @@ olesnica:
     label: ams1962-095
     crop: /assets/maps/crops/ams1962/ams1962-095.jpg
     refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: '-'
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: richter1843-189
+    crop: /assets/maps/crops/richter1843/richter1843-189.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -8630,7 +9499,10 @@ olesnica:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-095
-  features: []
+  features:
+  - kind: manor
+    en: Manor house
+    de: Herrenhaus
 olesnica-folwark:
   appearances:
   - map: trojwiorstowkiloc
@@ -8705,6 +9577,20 @@ olesnica-folwark:
   features: []
 orlina-duza:
   appearances:
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Kol. [Kolonia] Orliny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: richter1843-179
+    crop: /assets/maps/crops/richter1843/richter1843-179.jpg
+    refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     year: 1872
@@ -8747,6 +9633,20 @@ orlina-duza:
     label: wreschen1901-120
     crop: /assets/maps/crops/wreschen1901/wreschen1901-120.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Orlin Duża
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-201
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-201.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -8760,6 +9660,20 @@ orlina-duza:
     note_de: null
     label: hohensalza1942-110
     crop: /assets/maps/crops/hohensalza1942/hohensalza1942-110.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Orlina Duża
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-188
+    crop: /assets/maps/crops/ams1962/ams1962-188.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -8789,7 +9703,38 @@ orlina-duza:
     label: trojwiorstowki1880-142
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-142.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-203
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-203.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-190
+    crop: /assets/maps/crops/ams1962/ams1962-190.jpg
+    refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-179
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-145
@@ -8799,9 +9744,15 @@ orlina-duza:
   - map: wreschen1901
     cited_as: Wreschen 1901
     label: wreschen1901-120
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-201
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-110
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-188
   features:
   - kind: cemetery
     en: Cemetery
@@ -9081,6 +10032,27 @@ osiny:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-055
+  features: []
+plociczne-moczydla:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Płociczne Moczydła
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-170
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-170.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-170
   features: []
 podbiel:
   appearances:
@@ -9388,6 +10360,20 @@ porabki:
     label: perthees1798-048
     crop: /assets/maps/crops/perthees1798/perthees1798-048.jpg
     refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Porabki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: gilly1802-137
+    crop: /assets/maps/crops/gilly1802/gilly1802-137.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -9493,6 +10479,9 @@ porabki:
   - map: perthees1798
     cited_as: Perthées 1798
     label: perthees1798-048
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-137
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-069
@@ -9824,6 +10813,20 @@ pyzdry:
     label: mapadrogi1890-076
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-076.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Peisern (Pyzdry)
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-226
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-226.jpg
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -9863,12 +10866,29 @@ pyzdry:
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-076
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-226
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-193
   features: []
 rogal:
   appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: G. [Gehöft] Rogal
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-137
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-137.jpg
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -9898,6 +10918,9 @@ rogal:
     crop: /assets/maps/crops/ams1962/ams1962-107.jpg
     refs: []
   maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-137
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-024
@@ -10524,6 +11547,20 @@ smoleniec:
     label: perthees1798-016
     crop: /assets/maps/crops/perthees1798/perthees1798-016.jpg
     refs: []
+  - map: gilly1802
+    cited_as: Gilly 1802
+    year: 1802
+    in_project: true
+    form: Smoliniec
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: gilly1802-139
+    crop: /assets/maps/crops/gilly1802/gilly1802-139.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -10671,6 +11708,9 @@ smoleniec:
   - map: perthees1798
     cited_as: Perthées 1798
     label: perthees1798-016
+  - map: gilly1802
+    cited_as: Gilly 1802
+    label: gilly1802-139
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-045
@@ -10704,6 +11744,20 @@ smoleniec:
   features: []
 stanislawow:
   appearances:
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Fol.
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: richter1843-194
+    crop: /assets/maps/crops/richter1843/richter1843-194.jpg
+    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -10817,6 +11871,9 @@ stanislawow:
     crop: /assets/maps/crops/ams1962/ams1962-073.jpg
     refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-194
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-032
@@ -11560,6 +12617,20 @@ swiatniki:
     label: slupca1957-157
     crop: /assets/maps/crops/slupca1957/slupca1957-157.jpg
     refs: []
+  - map: trojwiorstowkiloc
+    cited_as: Trójwiorstówki (LoC)
+    year: 1872
+    in_project: true
+    form: K[c/l?]. Sviontn.
+    feature: unknown
+    feature_en: Unknown
+    feature_de: Unbekannt
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trojwiorstowkiloc-133
+    crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-133.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -11606,7 +12677,10 @@ swiatniki:
   - map: slupca1957
     cited_as: Słupca 1957
     label: slupca1957-157
-  features: []
+  features:
+  - kind: unknown
+    en: Unknown
+    de: Unbekannt
 szetlew:
   appearances:
   - map: vonpfau1770
@@ -12120,6 +13194,20 @@ szetlewek:
     label: ams1962-081
     crop: /assets/maps/crops/ams1962/ams1962-081.jpg
     refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: '-'
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: kozlowski1861-076
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-076.jpg
+    refs: []
   - map: trojwiorstowki1880
     cited_as: Trójwiorstówki 1880
     year: 1880
@@ -12147,6 +13235,34 @@ szetlewek:
     note_de: null
     label: wreschen1901-100
     crop: /assets/maps/crops/wreschen1901/wreschen1901-100.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: M.m.
+    feature: mill
+    feature_en: Mill
+    feature_de: Mühle
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-209
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-209.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: school
+    feature_en: School
+    feature_de: Schule
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-205
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-205.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -12204,6 +13320,33 @@ szetlewek:
   - kind: folwark
     en: Folwark
     de: Vorwerk
+  - kind: mill
+    en: Mill
+    de: Mühle
+  - kind: school
+    en: School
+    de: Schule
+szubianka:
+  appearances:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Szubianka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-180
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-180.jpg
+    refs: []
+  maps_on_site:
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-180
+  features: []
 tarczewo:
   appearances:
   - map: reymann1834
@@ -12484,6 +13627,20 @@ tarszewo:
     label: trojwiorstowki1880-168
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-168.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-162
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-162.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -12682,6 +13839,20 @@ trabczyn:
     label: kozlowski1861-045
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-045.jpg
     refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Cegielnia
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-069
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-069.jpg
+    refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     year: 1872
@@ -12850,6 +14021,20 @@ trabczyn:
     label: trojwiorstowki1880-138
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-138.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Cg.
+    feature: brickworks
+    feature_en: Brickworks
+    feature_de: Ziegelei
+    feature_gloss: ziegelei
+    note: null
+    note_de: null
+    label: messtischblatt1940-222
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-222.jpg
+    refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     year: 1872
@@ -12863,6 +14048,62 @@ trabczyn:
     note_de: null
     label: trojwiorstowkiloc-139
     crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-139.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-160
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-160.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-194
+    crop: /assets/maps/crops/ams1962/ams1962-194.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Dw.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: richter1843-192
+    crop: /assets/maps/crops/richter1843/richter1843-192.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: '-'
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: kozlowski1861-071
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-071.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -13881,6 +15122,20 @@ wrabczyn:
     label: trojwiorstowki1880-156
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-156.jpg
     refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Fw.
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: messtischblatt1940-213
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-213.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -14163,6 +15418,20 @@ wrabczynek:
     note_de: null
     label: trojwiorstowki1880-164
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-164.jpg
+    refs: []
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: D.
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: richter1843-200
+    crop: /assets/maps/crops/richter1843/richter1843-200.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -14509,6 +15778,48 @@ wrabczynkowskie-holendry:
     label: ams1962-015
     crop: /assets/maps/crops/ams1962/ams1962-015.jpg
     refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-162
+    crop: /assets/maps/crops/ams1962/ams1962-162.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-195
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-195.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: '-'
+    feature: school
+    feature_en: School
+    feature_de: Schule
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-197
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-197.jpg
+    refs: []
   maps_on_site:
   - map: vonpfau1770
     cited_as: von Pfau 1770
@@ -14549,7 +15860,13 @@ wrabczynkowskie-holendry:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-015
-  features: []
+  features:
+  - kind: cemetery
+    en: Cemetery
+    de: Friedhof
+  - kind: school
+    en: School
+    de: Schule
 wygoda:
   appearances:
   - map: richter1843
@@ -14795,6 +16112,44 @@ wymyslow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-113
+  features: []
+zagorow-forest:
+  appearances:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Zagórowa
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: slupca1957-208
+    crop: /assets/maps/crops/slupca1957/slupca1957-208.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: Las Zagórowa
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-160
+    crop: /assets/maps/crops/ams1962/ams1962-160.jpg
+    refs: []
+  maps_on_site:
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-208
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    label: ams1962-160
   features: []
 zagorowo:
   appearances:
@@ -15063,6 +16418,20 @@ zagorowo:
     note_de: null
     label: ams1962-093
     crop: /assets/maps/crops/ams1962/ams1962-093.jpg
+    refs: []
+  - map: ams1962
+    cited_as: Army Map Service 1962
+    year: 1962
+    in_project: true
+    form: '-'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: ams1962-164
+    crop: /assets/maps/crops/ams1962/ams1962-164.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -15362,6 +16731,48 @@ zalesie:
   features: []
 zdzary:
   appearances:
+  - map: richter1843
+    cited_as: Richter 1843
+    year: 1843
+    in_project: true
+    form: Zdzary
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: richter1843-181
+    crop: /assets/maps/crops/richter1843/richter1843-181.jpg
+    refs: []
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    year: 1890
+    in_project: true
+    form: Zdżary
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: mapadrogi1890-083
+    crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-083.jpg
+    refs: []
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    year: 1940
+    in_project: true
+    form: Nadl. Zdżary
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: messtischblatt1940-192
+    crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-192.jpg
+    refs: []
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     year: 1942
@@ -15376,11 +16787,54 @@ zdzary:
     label: hohensalza1942-122
     crop: /assets/maps/crops/hohensalza1942/hohensalza1942-122.jpg
     refs: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    year: 1957
+    in_project: true
+    form: Zdżary
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: slupca1957-210
+    crop: /assets/maps/crops/slupca1957/slupca1957-210.jpg
+    refs: []
+  - map: wreschen1901
+    cited_as: Wreschen 1901
+    year: 1901
+    in_project: true
+    form: '-'
+    feature: foresters-house
+    feature_en: Forester's house
+    feature_de: Försterhaus
+    feature_gloss: gajowka
+    note: null
+    note_de: null
+    label: wreschen1901-139
+    crop: /assets/maps/crops/wreschen1901/wreschen1901-139.jpg
+    refs: []
   maps_on_site:
+  - map: richter1843
+    cited_as: Richter 1843
+    label: richter1843-181
+  - map: mapadrogi1890
+    cited_as: Mapa dróg 1890
+    label: mapadrogi1890-083
+  - map: messtischblatt1940
+    cited_as: Messtischblatt 1940
+    label: messtischblatt1940-192
   - map: hohensalza1942
     cited_as: Hohensalza 1942
     label: hohensalza1942-122
-  features: []
+  - map: slupca1957
+    cited_as: Słupca 1957
+    label: slupca1957-210
+  features:
+  - kind: foresters-house
+    en: Forester's house
+    de: Försterhaus
 zwierzyniec:
   appearances:
   - map: kozlowski1861

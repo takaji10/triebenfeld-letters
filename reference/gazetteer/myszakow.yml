@@ -103,6 +103,11 @@ maps:
   form: Myszakow
   note: null
   label: chrzanowski1858-039
+- map: trojwiorstowkiloc
+  form: F.
+  note: null
+  label: trojwiorstowkiloc-170
+  feature: folwark
 footnotes:
 - n: 49
   text: Chodyła 70

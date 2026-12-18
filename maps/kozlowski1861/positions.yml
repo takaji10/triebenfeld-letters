@@ -127,3 +127,27 @@ positions:
   place: grabina
   lon: 17.912327
   lat: 52.112031
+- label: kozlowski1861-069
+  place: trabczyn
+  lon: 17.960293
+  lat: 52.144336
+- label: kozlowski1861-071
+  place: trabczyn
+  feature: true
+  lon: 17.964326
+  lat: 52.142029
+- label: kozlowski1861-073
+  place: nowawies-trabczyn
+  feature: true
+  lon: 17.93095
+  lat: 52.143739
+- label: kozlowski1861-074
+  place: null
+  windmill: true
+  lon: 17.906005
+  lat: 52.099012
+- label: kozlowski1861-076
+  place: szetlewek
+  feature: true
+  lon: 17.99835
+  lat: 52.121727

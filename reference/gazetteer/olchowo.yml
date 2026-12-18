@@ -77,6 +77,16 @@ maps:
   form: Kol. Sophienthal
   note: null
   label: wreschen1901-022
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-158
+  feature: cemetery
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-164
+  feature: cemetery
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XVI, p. 405

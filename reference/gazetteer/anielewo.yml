@@ -79,6 +79,15 @@ maps:
   form: Ingelfingen
   note: null
   label: wreschen1901-060
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-180
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-149
+  feature: cemetery
 footnotes:
 - n: 1
   text: Nazwy miejscowe Polski, t. 1, p. 66

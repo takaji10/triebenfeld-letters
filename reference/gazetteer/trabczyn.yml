@@ -141,6 +141,35 @@ maps:
   form: Trąbczyn
   note: null
   label: colberg1827-016
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-194
+  feature: cemetery
+- map: kozlowski1861
+  form: Cegielnia
+  note: null
+  label: kozlowski1861-069
+- map: kozlowski1861
+  form: '-'
+  note: null
+  label: kozlowski1861-071
+  feature: manor
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-160
+  feature: cemetery
+- map: messtischblatt1940
+  form: Cg.
+  note: null
+  label: messtischblatt1940-222
+  feature: brickworks
+- map: richter1843
+  form: Dw.
+  note: null
+  label: richter1843-192
+  feature: manor
 footnotes:
 - n: 81
   text: Zakrzewski, vol. 1, No. 222

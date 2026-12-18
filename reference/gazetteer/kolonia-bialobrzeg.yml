@@ -1,0 +1,36 @@
+slug: kolonia-bialobrzeg
+heading: Kolonia Białobrzeg
+register: null
+status: unknown
+kind: colony
+kind_text: Colony
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.174881
+  lon: 17.765519
+text_en: Colony of Białobrzeg. Labelled *Kol. Białobrzeg* (Hohensalza 1942; Messtischblatt 1940) and *Kolonja Białobrzeg* (Army Map Service 1962).
+names:
+- form: Kolonia Białobrzeg
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: ams1962
+  form: Kolonja Białobrzeg
+  note: null
+  label: ams1962-186
+- map: messtischblatt1940
+  form: Kol. Białobrzeg
+  note: null
+  label: messtischblatt1940-199
+- map: hohensalza1942
+  form: Kol. Białobrzeg
+  note: null
+  label: hohensalza1942-018
+footnotes: []
+review: []

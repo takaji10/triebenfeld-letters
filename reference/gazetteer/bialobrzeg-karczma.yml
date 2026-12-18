@@ -1,0 +1,32 @@
+slug: bialobrzeg-karczma
+heading: Karczma Białobrzeg
+register: null
+status: unknown
+kind: tavern
+kind_text: Tavern
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.16571
+  lon: 17.744324
+text_en: '[Tavern](/glossary/#karczma) of Białobrzeg. Labelled *Kar. Białobrzeg* (Richter 1843) and *Kar. Białobr.* (Mapa dróg 1890, as the editor typed it).'
+names:
+- form: Karczma Białobrzeg
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: mapadrogi1890
+  form: Kar. Białobr.
+  note: null
+  label: mapadrogi1890-082
+- map: richter1843
+  form: Kar. Białobrzeg
+  note: null
+  label: richter1843-198
+footnotes: []
+review: []

@@ -97,6 +97,11 @@ maps:
   form: Emilienheim
   note: null
   label: colberg1827-014
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-157
+  feature: cemetery
 footnotes:
 - n: 1
   text: Słownik geograficzny, t. XV, p. 471
