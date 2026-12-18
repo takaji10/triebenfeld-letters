@@ -317,7 +317,7 @@ maps:
     crop: null          # the sheet whole
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/colberg1827/info.json"
-    in_project: false
+    in_project: true
   reymann1834:
     cited_as: "Reymann 1834"
     year: 1834

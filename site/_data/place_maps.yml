@@ -1766,6 +1766,20 @@ czarnybrod:
     label: gilly1802-011
     crop: /assets/maps/crops/gilly1802/gilly1802-011.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Czarnybrod
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-030
+    crop: /assets/maps/crops/colberg1827/colberg1827-030.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -1913,6 +1927,9 @@ czarnybrod:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-011
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-030
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-079
@@ -2183,6 +2200,20 @@ drzewce:
     label: gilly1802-082
     crop: /assets/maps/crops/gilly1802/gilly1802-082.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Drzewce
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-012
+    crop: /assets/maps/crops/colberg1827/colberg1827-012.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -2361,6 +2392,9 @@ drzewce:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-082
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-012
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-059
@@ -2939,6 +2973,20 @@ gradzyn:
     label: hollring1804-004
     crop: /assets/maps/crops/hollring1804/hollring1804-004.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Grądzen
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-028
+    crop: /assets/maps/crops/colberg1827/colberg1827-028.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -3050,6 +3098,9 @@ gradzyn:
   - map: hollring1804
     cited_as: Hollring 1804
     label: hollring1804-004
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-028
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-055
@@ -3117,6 +3168,20 @@ huta-lukomska:
     note_de: null
     label: gilly1802-023
     crop: /assets/maps/crops/gilly1802/gilly1802-023.jpg
+    refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: St. Huta
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-018
+    crop: /assets/maps/crops/colberg1827/colberg1827-018.jpg
     refs: []
   - map: richter1843
     cited_as: Richter 1843
@@ -3254,6 +3319,9 @@ huta-lukomska:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-023
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-018
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-018
@@ -4053,6 +4121,20 @@ kirchol:
   features: []
 kolonia-wrabczyn:
   appearances:
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: 'Wrąbczyek Hol:'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-006
+    crop: /assets/maps/crops/colberg1827/colberg1827-006.jpg
+    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -4138,6 +4220,9 @@ kolonia-wrabczyn:
     crop: /assets/maps/crops/mapadrogi1890/mapadrogi1890-008.jpg
     refs: []
   maps_on_site:
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-006
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-090
@@ -4286,6 +4371,20 @@ kopojno:
     note_de: null
     label: gilly1802-027
     crop: /assets/maps/crops/gilly1802/gilly1802-027.jpg
+    refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Kopoyno
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-038
+    crop: /assets/maps/crops/colberg1827/colberg1827-038.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -4493,6 +4592,9 @@ kopojno:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-027
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-038
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-087
@@ -5221,6 +5323,20 @@ lazy-trabczyn:
     label: gilly1802-091
     crop: /assets/maps/crops/gilly1802/gilly1802-091.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-022
+    crop: /assets/maps/crops/colberg1827/colberg1827-022.jpg
+    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -5402,6 +5518,9 @@ lazy-trabczyn:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-091
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-022
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-139
@@ -5551,6 +5670,20 @@ lomow:
     note_de: null
     label: gilly1802-037
     crop: /assets/maps/crops/gilly1802/gilly1802-037.jpg
+    refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Łumowo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-024
+    crop: /assets/maps/crops/colberg1827/colberg1827-024.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -5719,6 +5852,9 @@ lomow:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-037
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-024
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-011
@@ -5985,6 +6121,20 @@ lukom:
     label: gilly1802-040
     crop: /assets/maps/crops/gilly1802/gilly1802-040.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Łukom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-026
+    crop: /assets/maps/crops/colberg1827/colberg1827-026.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -6194,6 +6344,9 @@ lukom:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-040
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-026
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-013
@@ -6808,7 +6961,7 @@ michalinow-oledry:
   - map: colberg1827
     cited_as: Colberg 1827
     year: 1827
-    in_project: false
+    in_project: true
     form: Michalinowo
     feature: null
     feature_en: null
@@ -6816,8 +6969,8 @@ michalinow-oledry:
     feature_gloss: null
     note: null
     note_de: null
-    label: null
-    crop: null
+    label: colberg1827-020
+    crop: /assets/maps/crops/colberg1827/colberg1827-020.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -7016,6 +7169,9 @@ michalinow-oledry:
     crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-141.jpg
     refs: []
   maps_on_site:
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-020
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-073
@@ -7058,6 +7214,20 @@ michalinow-oledry:
     de: Friedhof
 michalinow-olesnicki:
   appearances:
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Emilienheim
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-014
+    crop: /assets/maps/crops/colberg1827/colberg1827-014.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -7241,6 +7411,9 @@ michalinow-olesnicki:
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-148.jpg
     refs: []
   maps_on_site:
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-014
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-017
@@ -8240,6 +8413,20 @@ olesnica:
     label: gilly1802-050
     crop: /assets/maps/crops/gilly1802/gilly1802-050.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Olesnica
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-008
+    crop: /assets/maps/crops/colberg1827/colberg1827-008.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -8393,6 +8580,9 @@ olesnica:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-050
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-008
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-081
@@ -10072,6 +10262,20 @@ skokum:
     label: gilly1802-103
     crop: /assets/maps/crops/gilly1802/gilly1802-103.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Skokom
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-036
+    crop: /assets/maps/crops/colberg1827/colberg1827-036.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -10236,6 +10440,9 @@ skokum:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-103
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-036
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-083
@@ -11182,6 +11389,20 @@ swiatniki:
     label: gilly1802-118
     crop: /assets/maps/crops/gilly1802/gilly1802-118.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Swiątniki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-040
+    crop: /assets/maps/crops/colberg1827/colberg1827-040.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -11335,6 +11556,9 @@ swiatniki:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-118
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-040
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-093
@@ -11423,6 +11647,20 @@ szetlew:
     note_de: null
     label: gilly1802-100
     crop: /assets/maps/crops/gilly1802/gilly1802-100.jpg
+    refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Szetliwo
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-034
+    crop: /assets/maps/crops/colberg1827/colberg1827-034.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -11577,6 +11815,9 @@ szetlew:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-100
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-034
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-097
@@ -11665,6 +11906,20 @@ szetlewek:
     note_de: null
     label: gilly1802-056
     crop: /assets/maps/crops/gilly1802/gilly1802-056.jpg
+    refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Szetliwek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-032
+    crop: /assets/maps/crops/colberg1827/colberg1827-032.jpg
     refs: []
   - map: reymann1834
     cited_as: Reymann 1834
@@ -11889,6 +12144,9 @@ szetlewek:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-056
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-032
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-099
@@ -12351,6 +12609,20 @@ trabczyn:
     label: gilly1802-062
     crop: /assets/maps/crops/gilly1802/gilly1802-062.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-016
+    crop: /assets/maps/crops/colberg1827/colberg1827-016.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -12633,6 +12905,9 @@ trabczyn:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-062
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-016
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-065
@@ -12977,7 +13252,7 @@ wielki-bor-obreb:
     cited_as: Pełzucki 1896
     year: 1896
     in_project: true
-    form: Выпалѣнки
+    form: Выпаліонки
     feature: null
     feature_en: null
     feature_de: null
@@ -13379,6 +13654,20 @@ wrabczyn:
     label: gilly1802-070
     crop: /assets/maps/crops/gilly1802/gilly1802-070.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Wrąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-004
+    crop: /assets/maps/crops/colberg1827/colberg1827-004.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -13585,6 +13874,9 @@ wrabczyn:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-070
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-004
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-029
@@ -14573,6 +14865,20 @@ zagorowo:
     label: gilly1802-076
     crop: /assets/maps/crops/gilly1802/gilly1802-076.jpg
     refs: []
+  - map: colberg1827
+    cited_as: Colberg 1827
+    year: 1827
+    in_project: true
+    form: Zagurow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: colberg1827-010
+    crop: /assets/maps/crops/colberg1827/colberg1827-010.jpg
+    refs: []
   - map: reymann1834
     cited_as: Reymann 1834
     year: 1834
@@ -14844,6 +15150,9 @@ zagorowo:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-076
+  - map: colberg1827
+    cited_as: Colberg 1827
+    label: colberg1827-010
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-027

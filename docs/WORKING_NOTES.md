@@ -6803,3 +6803,5 @@ other folder of theirs.
 - Windmill mode (the editor, 2026-12-17): the "+ Windmill" button is a toggle; while on, every click on empty map marks a windmill and a click on a marked windmill selects it for lettering and note; pressing the button again or Esc turns it off. Starting any other label turns it off.
 
 - Wreschen 1901 labelled by the editor 2026-12-18 (70 marks, 11 of them windmills) and put on the site; its fit comes from the marks alone (RMS 312 m on a 1:200 000 sheet) until a MapWarper .kml exists. Colberg 1827 has view_rotation 90 (turned clockwise to read upright, the editor, 2026-12-18); it is not yet labelled.
+
+- Colberg 1827 labelled by the editor 2026-12-18 (19 marks) and put on the site; its fit comes from the marks alone (RMS 729 m on a sheet of about 1:500 000). Pełzucki 1896: the label Выпаліонки (the editor's reading, their Latin i and o turned into Cyrillic, і as in the other old-orthography forms); the sheet's key text in texts.yml still reads Выпалѣнки and was not changed (to ask).

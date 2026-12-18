@@ -12,17 +12,9 @@ location:
   precision: from_map
   lat: 52.179928
   lon: 17.827287
-  check: Placed by its label on Mapa dróg 1890 (mapadrogi1890-008), whose fit has an RMS error of about 830 m; the
-    editor places the colony northwest of Wrąbczynek on Trójwiorstówki 1880 (2026-11-14), which is the better map
-text_en: '[German colony](/glossary/#kolonia) northwest of Wrąbczynek, not to be confused with Wrąbczynkowskie Holendry,
-  the older Olęder settlement west of Wrąbczyn, or with Wrąbczyn Górski on the road from Wrąbczyn to Wrąbczynek.
-  It was one of the colonies founded on the estates of Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen, after
-  his general agent Triebenfeld let 100 Hufen of forest to eighteen German settlers in hereditary lease.[^1] Breyer
-  and Wąsicki name *Kolonie Wrombczyn* (*kolonia Wrąbczyn*) among the German villages that came about in this way,
-  with Ingelfingen, Emilienheim, Augustinhof and Schwentz on the upland beside the Warta valley.[^2][^3] Chodyła
-  counts Wrąbczyn among the colonies whose settlers came chiefly from Silesia and in smaller part from the Neumark.[^4]
-  *Ко. [Колонія] Вромбчинъ.* (Mapa dróg 1890). The Słownik geograficzny records it as *Wrąbczyńskie Holendry*, a colony,
-  gmina Emilienheim, parish of Zagórów, powiat słupecki, 17 versts from Słupca, with 8 houses and 61 inhabitants.[^5]'
+  check: Placed by its label on Mapa dróg 1890 (mapadrogi1890-008), whose fit has an RMS error of about 830 m; the editor places the colony northwest of Wrąbczynek on Trójwiorstówki 1880 (2026-11-14), which is the better map
+text_en: '[German colony](/glossary/#kolonia) northwest of Wrąbczynek, not to be confused with Wrąbczynkowskie Holendry, the older Olęder settlement west of Wrąbczyn, or with Wrąbczyn Górski on the road from Wrąbczyn to Wrąbczynek. It was one of the colonies founded on the estates of Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen, after his general agent Triebenfeld let 100 Hufen of forest to eighteen German settlers in hereditary lease.[^1] Breyer and Wąsicki name *Kolonie Wrombczyn* (*kolonia Wrąbczyn*) among the German villages that came about in this way, with Ingelfingen, Emilienheim, Augustinhof and Schwentz on the upland beside the Warta valley.[^2][^3] Chodyła counts Wrąbczyn among the colonies whose settlers came chiefly from Silesia and in smaller part from the Neumark.[^4] *Ко. [Колонія] Вромбчинъ.* (Mapa dróg 1890). The Słownik geograficzny records it as *Wrąbczyńskie Holendry*, a colony, gmina Emilienheim, parish of Zagórów, powiat słupecki, 17 versts from Słupca, with 8
+  houses and 61 inhabitants.[^5]'
 names:
 - form: Kolonia Wrąbczyn
   year: null
@@ -63,6 +55,10 @@ maps:
   form: Wrąbczyńskie Hol.
   note: null
   label: chrzanowski1858-109
+- map: colberg1827
+  form: 'Wrąbczyek Hol:'
+  note: null
+  label: colberg1827-006
 footnotes:
 - n: 1
   text: APP 53/968/0/-/801, document 3 (the hereditary lease of 21 March 1806)
@@ -95,8 +91,7 @@ footnotes:
     locator: p. 147
     link: /literature/chodyla2015/#p-147
     status: linked
-  note: that Chodyła's "Wrąbczyn" in this list is the colony and not the village is Claude's reading (the list is
-    of colonies)
+  note: that Chodyła's "Wrąbczyn" in this list is the colony and not the village is Claude's reading (the list is of colonies)
 - n: 5
   text: Słownik geograficzny, t. XIV, p. 16
   refs:

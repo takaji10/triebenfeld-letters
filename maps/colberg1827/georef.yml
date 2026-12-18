@@ -5,3 +5,24 @@ mapwarper: null
 width: 16171
 height: 11749
 gcps: []
+fit:
+  transformation: polynomial
+  order: 1
+  n: 13
+  rms_m: 728.89
+  from: marks
+  inverse_rms_px: 34.0
+  residuals_m:
+    mk-colberg1827-004: 981.27
+    mk-colberg1827-008: 782.85
+    mk-colberg1827-010: 214.08
+    mk-colberg1827-012: 1837.47
+    mk-colberg1827-014: 1016.07
+    mk-colberg1827-016: 385.18
+    mk-colberg1827-022: 466.67
+    mk-colberg1827-024: 371.28
+    mk-colberg1827-026: 305.66
+    mk-colberg1827-032: 451.21
+    mk-colberg1827-036: 83.6
+    mk-colberg1827-038: 69.89
+    mk-colberg1827-040: 251.85
