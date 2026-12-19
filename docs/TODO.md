@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-55 open: 24 decision, 8 task, 15 claude, 8 waiting.
+56 open: 24 decision, 9 task, 15 claude, 8 waiting.
 
 ## The maps (planned 2026-10-23)
 
@@ -570,3 +570,18 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       date, tick "also true" so that the place page can say so in its text. The sheet is
       served by Claude from the review folder: if the address does not open, ask for it
       to be started again.
+
+## Maps (2026-12-19)
+
+- [ ] **Option for later - transcribe the tables of peasants and holdings on the Łódź plans** (`t999-transcribe-plan-tables`, task). Many of the plans of the Archiwum Państwowe w Łodzi (fond 39/98) carry a table beside
+      the drawing, apparently the list of the peasants who received the land with the
+      size of each holding; such a list would give the names of the settlers of each
+      place (for the Olęders of the Łazińsk area above all) and could be transcribed as
+      a table on the plan's page, like the tables of the holdings. Seen at thumbnail
+      size and not read, so to be confirmed when each sheet is opened: the colony
+      Adelhof 1869 (chrusciki1869), Drzewce 1900 (drzewce1900a and drzewce1900b),
+      Drzewce 1890 (drzewce1890b), Drzewce 1868 (drzewce1868), Grądzeń 1872
+      (gradzyn1872a and gradzyn1872b), Kopojno 1910 (kopojno1910c), Koszelewska Łąka
+      1876 (koszelewskalaka1876) and Łazińsk 1876 (lazinsk1876, the one the editor wants
+      on the main Maps page, so the first to do). Nothing is to be done now: it waits
+      for the editor's word.
