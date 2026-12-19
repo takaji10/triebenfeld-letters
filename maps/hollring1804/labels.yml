@@ -1,5 +1,5 @@
 # The editor's marks on the map hollring1804, from the labelling page, imported from
-# labels_hollring1804_20261127-2134.json on 2026-11-28 by pipeline/maps/import_labels.py.
+# merged_hollring1804.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: hollring1804
@@ -38,7 +38,6 @@ labels:
   - [11966, 4150]
   height: 520
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -46,3 +45,25 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+- id: hollring1804-006
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Förster Haus
+  point: [7869, 2613]
+  trace:
+  - [7739, 2742]
+  - [8107, 2716]
+  - [7713, 2872]
+  - [8034, 2856]
+  height: 80
+  shows: foresters-house
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

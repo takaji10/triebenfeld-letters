@@ -11,3 +11,8 @@ positions:
   place: gradzyn
   lon: 17.808964
   lat: 52.105602
+- label: hollring1804-006
+  place: gradzyn
+  feature: true
+  lon: 17.805209
+  lat: 52.112539

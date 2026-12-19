@@ -1,0 +1,36 @@
+slug: kruszyniak
+heading: Kruszyniak
+register: null
+status: unknown
+kind: field
+kind_text: Field
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.174432
+  lon: 17.906197
+text_en: Field named on the Army Map Service 1962, Messtischblatt 1940 and Słupca 1957 sheets.
+names:
+- form: Kruszyniak
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: ams1962
+  form: Kruszyniak
+  note: null
+  label: ams1962-176
+- map: messtischblatt1940
+  form: Kruszyniak
+  note: null
+  label: messtischblatt1940-174
+- map: slupca1957
+  form: Kruszyniak
+  note: null
+  label: slupca1957-202
+footnotes: []
+review: []

@@ -1,0 +1,36 @@
+slug: jamnica
+heading: Jamnica
+register: null
+status: unknown
+kind: field
+kind_text: Field
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.180704
+  lon: 17.886434
+text_en: Field named *Iamnica* on the Army Map Service 1962 and Messtischblatt 1940 sheets and *Jamnica* on Słupca 1957.
+names:
+- form: Jamnica
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: ams1962
+  form: Iamnica
+  note: null
+  label: ams1962-174
+- map: messtischblatt1940
+  form: Iamnica
+  note: null
+  label: messtischblatt1940-166
+- map: slupca1957
+  form: Jamnica
+  note: null
+  label: slupca1957-204
+footnotes: []
+review: []

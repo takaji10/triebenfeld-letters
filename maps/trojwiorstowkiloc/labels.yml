@@ -1,5 +1,5 @@
 # The editor's marks on the map trojwiorstowkiloc, from the labelling page, imported from
-# labels_trojwiorstowkiloc_20261216-1511_rulings.json on 2026-12-16 by pipeline/maps/import_labels.py.
+# merged_trojwiorstowkiloc.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: trojwiorstowkiloc
@@ -12,15 +12,12 @@ labels:
   place: tarszewo
   new_place: null
   form: Кол. Фридрихсфельдъ
-  form_standard: Kolonia Friedrichsfeld
-  form_map_conf: high
   point: [4681, 3989]
   trace:
   - [4541, 3969]
   - [4844, 3970]
   height: 20
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -28,13 +25,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Kolonia Friedrichsfeld
+  form_map_conf: high
 - id: trojwiorstowkiloc-004
   role: place
   place: kopojno
   new_place: null
   form: Копойно
-  form_standard: Kopojno
-  form_map_conf: high
   point: [4537, 4091]
   trace:
   - [4552, 4108]
@@ -48,13 +46,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Kopojno
+  form_map_conf: high
 - id: trojwiorstowkiloc-006
   role: place
   place: chrusciki
   new_place: null
   form: Адельховъ
-  form_standard: Kolonia Adelhof
-  form_map_conf: medium
   point: [4643, 4147]
   trace:
   - [4647, 4141]
@@ -68,13 +66,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Kolonia Adelhof
+  form_map_conf: medium
 - id: trojwiorstowkiloc-008
   role: place
   place: skokum
   new_place: null
   form: Скокомъ
-  form_standard: Skokum
-  form_map_conf: medium
   point: [4334, 4078]
   trace:
   - [4283, 4065]
@@ -88,13 +86,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Skokum
+  form_map_conf: medium
 - id: trojwiorstowkiloc-010
   role: place
   place: olesnica
   new_place: null
   form: Олесница
-  form_standard: Oleśnica
-  form_map_conf: high
   point: [4138, 4019]
   trace:
   - [4166, 4028]
@@ -108,20 +106,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Oleśnica
+  form_map_conf: high
 - id: trojwiorstowkiloc-012
   role: place
   place: ludwigslust
   new_place: null
   form: Кол. Людвигслюстъ
-  form_standard: Kolonia Ludwigslust
-  form_map_conf: medium
   point: [4291, 3972]
   trace:
   - [4172, 3965]
   - [4411, 3965]
   height: 20
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -129,20 +126,20 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Kolonia Ludwigslust
+  form_map_conf: medium
 - id: trojwiorstowkiloc-014
   role: place
   place: olchowo
   new_place: null
   form: Кол. Софіенталь
-  form_standard: Kolonia Sophienthal
-  form_map_conf: medium
   point: [4319, 3892]
   trace:
   - [4191, 3878]
   - [4477, 3881]
   height: 20
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -150,13 +147,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Kolonia Sophienthal
+  form_map_conf: medium
 - id: trojwiorstowkiloc-016
   role: place
   place: zagorowo
   new_place: null
   form: ЗАГОРОВЪ
-  form_standard: Zagórów
-  form_map_conf: high
   point: [3976, 3975]
   trace:
   - [3900, 4020]
@@ -171,13 +169,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Zagórów
+  form_map_conf: high
 - id: trojwiorstowkiloc-018
   role: place
   place: wrabczyn
   new_place: null
   form: Вромочинъ
-  form_standard: Wrąbczyn
-  form_map_conf: medium
   point: [3714, 3918]
   trace:
   - [3733, 3918]
@@ -191,20 +189,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Wrąbczyn
+  form_map_conf: medium
 - id: trojwiorstowkiloc-020
   role: place
   place: jeziorko
   new_place: null
   form: Ф. Езіорко
-  form_standard: F. Jeziorko
-  form_map_conf: medium
   point: [3807, 4062]
   trace:
   - [3680, 4059]
   - [3799, 4059]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -212,13 +209,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: F. Jeziorko
+  form_map_conf: medium
 - id: trojwiorstowkiloc-022
   role: place
   place: kosciolkow
   new_place: null
   form: Косціолковъ
-  form_standard: Kościołków
-  form_map_conf: medium
   point: [3706, 4029]
   trace:
   - [3505, 4025]
@@ -232,13 +230,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Kościołków
+  form_map_conf: medium
 - id: trojwiorstowkiloc-024
   role: place
   place: dluga-gorka
   new_place: null
   form: Длугогорка
-  form_standard: Długa Górka
-  form_map_conf: medium
   point: [3668, 3981]
   trace:
   - [3481, 3982]
@@ -252,20 +250,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Długa Górka
+  form_map_conf: medium
 - id: trojwiorstowkiloc-026
   role: place
   place: wrabczynkowskie-holendry
   new_place: null
   form: Хол. Вромбчинске
-  form_standard: Wrąbczynkowskie Holendry
-  form_map_conf: medium
   point: [3328, 3928]
   trace:
   - [3251, 3912]
   - [3563, 3914]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -273,13 +270,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Wrąbczynkowskie Holendry
+  form_map_conf: medium
 - id: trojwiorstowkiloc-028
   role: place
   place: wrabczynek
   new_place: null
   form: Вромочинекъ
-  form_standard: Wrąbczynek
-  form_map_conf: medium
   point: [3509, 3796]
   trace:
   - [3425, 3819]
@@ -293,20 +291,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Wrąbczynek
+  form_map_conf: medium
 - id: trojwiorstowkiloc-030
   role: place
   place: kolonia-wrabczyn
   new_place: null
   form: Хол. Вромочинъ
-  form_standard: Kolonia Wrąbczyn
-  form_map_conf: medium
   point: [3638, 3762]
   trace:
   - [3558, 3753]
   - [3768, 3753]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -314,13 +311,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Kolonia Wrąbczyn
+  form_map_conf: medium
 - id: trojwiorstowkiloc-032
   role: place
   place: bialobrzeg
   new_place: null
   form: Бялобржегъ
-  form_standard: Białobrzeg
-  form_map_conf: high
   point: [3318, 3742]
   trace:
   - [3265, 3721]
@@ -334,20 +332,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Białobrzeg
+  form_map_conf: high
 - id: trojwiorstowkiloc-034
   role: place
-  place: bialobrzeg-mlyn
+  place: kolonia-bialobrzeg
   new_place: null
   form: Ус. Бялобржег
-  form_standard: Białobrzeg Młyn
-  form_map_conf: high
   point: [3066, 3747]
   trace:
   - [3066, 3764]
   - [3245, 3763]
   height: 40
   shows: settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -355,20 +352,20 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Białobrzeg Młyn
+  form_map_conf: high
 - id: trojwiorstowkiloc-036
   role: place
   place: adamierz
   new_place: null
   form: Ф. Адаміържсъ
-  form_standard: Adamierz
-  form_map_conf: high
   point: [3306, 4059]
   trace:
   - [3277, 4050]
   - [3462, 4051]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -376,13 +373,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Adamierz
+  form_map_conf: high
 - id: trojwiorstowkiloc-038
   role: place
   place: myszakow
   new_place: null
   form: Мышаковъ
-  form_standard: Myszaków
-  form_map_conf: medium
   point: [3260, 4167]
   trace:
   - [3187, 4200]
@@ -396,13 +394,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Myszaków
+  form_map_conf: medium
 - id: trojwiorstowkiloc-040
   role: place
   place: imielno
   new_place: null
   form: Имельно
-  form_standard: Imielno
-  form_map_conf: high
   point: [3663, 4186]
   trace:
   - [3657, 4165]
@@ -416,20 +414,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Imielno
+  form_map_conf: high
 - id: trojwiorstowkiloc-042
   role: place
   place: imielanka
   new_place: null
   form: Ус. Имельно
-  form_standard: Imielanka
-  form_map_conf: medium
   point: [3643, 4111]
   trace:
   - [3459, 4125]
   - [3633, 4124]
   height: 20
   shows: settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -437,20 +434,20 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Imielanka
+  form_map_conf: medium
 - id: trojwiorstowkiloc-044
   role: place
   place: malgorzatow
   new_place: null
   form: Ф. Малгожата
-  form_standard: Małgorzatów
-  form_map_conf: medium
   point: [3462, 4209]
   trace:
   - [3467, 4224]
   - [3658, 4227]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -458,13 +455,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Małgorzatów
+  form_map_conf: medium
 - id: trojwiorstowkiloc-046
   role: place
   place: lukom
   new_place: null
   form: Люкомъ
-  form_standard: Łukom
-  form_map_conf: medium
   point: [3547, 4307]
   trace:
   - [3465, 4342]
@@ -478,13 +476,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Łukom
+  form_map_conf: medium
 - id: trojwiorstowkiloc-048
   role: place
   place: bukowe
   new_place: null
   form: Буковъ
-  form_standard: Bukowe
-  form_map_conf: high
   point: [3681, 4331]
   trace:
   - [3636, 4314]
@@ -499,13 +497,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Bukowe
+  form_map_conf: high
 - id: trojwiorstowkiloc-050
   role: place
   place: lomow
   new_place: null
   form: Ломовъ
-  form_standard: Łomów
-  form_map_conf: medium
   point: [3584, 4442]
   trace:
   - [3563, 4430]
@@ -519,20 +517,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Łomów
+  form_map_conf: medium
 - id: trojwiorstowkiloc-052
   role: place
   place: huta-lukomska
   new_place: null
   form: Ф. Гута
-  form_standard: Huta Łukomska
-  form_map_conf: medium
   point: [3438, 4446]
   trace:
   - [3348, 4431]
   - [3445, 4431]
   height: 40
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -540,13 +537,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Huta Łukomska
+  form_map_conf: medium
 - id: trojwiorstowkiloc-054
   role: place
   place: stawisko
   new_place: null
   form: Стависко
-  form_standard: Stawisko
-  form_map_conf: high
   point: [3676, 4560]
   trace:
   - [3560, 4580]
@@ -560,13 +558,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Stawisko
+  form_map_conf: high
 - id: trojwiorstowkiloc-056
   role: place
   place: anielewo
   new_place: null
   form: Ингельфенгенъ
-  form_standard: Kolonia Ingelfingen
-  form_map_conf: medium
   point: [3274, 4534]
   trace:
   - [3124, 4569]
@@ -580,13 +578,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Kolonia Ingelfingen
+  form_map_conf: medium
 - id: trojwiorstowkiloc-058
   role: place
   place: smoleniec
   new_place: null
   form: Смоленецъ
-  form_standard: Smoleniec
-  form_map_conf: high
   point: [3148, 4373]
   trace:
   - [3056, 4403]
@@ -600,20 +598,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Smoleniec
+  form_map_conf: high
 - id: trojwiorstowkiloc-060
   role: place
   place: dziadolina
   new_place: null
   form: Ус. Дядолина
-  form_standard: Dziadolina
-  form_map_conf: high
   point: [3438, 4525]
   trace:
   - [3448, 4537]
   - [3629, 4537]
   height: 20
   shows: settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -621,20 +618,20 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Dziadolina
+  form_map_conf: high
 - id: trojwiorstowkiloc-062
   role: place
   place: lazinskie-oledry
   new_place: null
   form: Хол. Лазинске
-  form_standard: Łazińskie Olędry
-  form_map_conf: high
   point: [3840, 4645]
   trace:
   - [3693, 4630]
   - [3977, 4630]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -642,13 +639,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Łazińskie Olędry
+  form_map_conf: high
 - id: trojwiorstowkiloc-064
   role: place
   place: grabina
   new_place: null
   form: Трабина
-  form_standard: Grabina
-  form_map_conf: high
   point: [3970, 4562]
   trace:
   - [3913, 4544]
@@ -662,20 +660,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Grabina
+  form_map_conf: high
 - id: trojwiorstowkiloc-066
   role: place
   place: wlodzimirow
   new_place: null
   form: Ф. Владимірово
-  form_standard: Włodzimirów
-  form_map_conf: medium
   point: [3903, 4456]
   trace:
   - [3854, 4488]
   - [4067, 4489]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -683,13 +680,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Włodzimirów
+  form_map_conf: medium
 - id: trojwiorstowkiloc-068
   role: place
   place: osiny
   new_place: null
   form: Осины
-  form_standard: Osiny
-  form_map_conf: high
   point: [4106, 4436]
   trace:
   - [4026, 4427]
@@ -703,13 +701,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Osiny
+  form_map_conf: high
 - id: trojwiorstowkiloc-070
   role: place
   place: michalinow-olesnicki
   new_place: null
   form: Эмильенгеимъ
-  form_standard: Kolonia Emilienheim
-  form_map_conf: medium
   point: [3919, 4334]
   trace:
   - [3869, 4371]
@@ -723,13 +721,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Kolonia Emilienheim
+  form_map_conf: medium
 - id: trojwiorstowkiloc-072
   role: place
   place: augustinow
   new_place: null
   form: Августыновъ
-  form_standard: Augustynów
-  form_map_conf: medium
   point: [3774, 4279]
   trace:
   - [3788, 4290]
@@ -743,13 +741,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Augustynów
+  form_map_conf: medium
 - id: trojwiorstowkiloc-074
   role: place
   place: drzewce
   new_place: null
   form: Држевце
-  form_standard: Drzewce
-  form_map_conf: medium
   point: [3875, 4239]
   trace:
   - [3782, 4232]
@@ -763,13 +761,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Drzewce
+  form_map_conf: medium
 - id: trojwiorstowkiloc-076
   role: place
   place: michalinow-oledry
   new_place: null
   form: Михалиново
-  form_standard: Michalinów Trąbczyński
-  form_map_conf: high
   point: [4142, 4608]
   trace:
   - [4039, 4605]
@@ -783,13 +781,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Michalinów Trąbczyński
+  form_map_conf: high
 - id: trojwiorstowkiloc-078
   role: place
   place: huta-trabczynska
   new_place: null
   form: Хута
-  form_standard: Huta Trąbczyńska
-  form_map_conf: medium
   point: [4107, 4682]
   trace:
   - [4108, 4670]
@@ -803,13 +801,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Huta Trąbczyńska
+  form_map_conf: medium
 - id: trojwiorstowkiloc-080
   role: place
   place: czarnybrod
   new_place: null
   form: Чарны Бродъ
-  form_standard: Czarnybród
-  form_map_conf: high
   point: [4251, 4857]
   trace:
   - [4044, 4832]
@@ -823,20 +821,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Czarnybród
+  form_map_conf: high
 - id: trojwiorstowkiloc-082
   role: place
   place: kopczyk
   new_place: null
   form: П. Копчикъ
-  form_standard: Kopczyk
-  form_map_conf: medium
   point: [4007, 4862]
   trace:
   - [3993, 4882]
   - [4119, 4884]
   height: 20
   shows: apiary
-  printed: true
   note: null
   refs: null
   letter: null
@@ -844,13 +841,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Kopczyk
+  form_map_conf: medium
 - id: trojwiorstowkiloc-084
   role: place
   place: czerwonka
   new_place: null
   form: Червонка
-  form_standard: Czerwonka
-  form_map_conf: medium
   point: [4236, 4541]
   trace:
   - [4202, 4566]
@@ -864,13 +862,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Czerwonka
+  form_map_conf: medium
 - id: trojwiorstowkiloc-086
   role: place
   place: lazy-trabczyn
   new_place: null
   form: Лазы
-  form_standard: Łazy
-  form_map_conf: high
   point: [4218, 4469]
   trace:
   - [4144, 4457]
@@ -884,20 +882,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Łazy
+  form_map_conf: high
 - id: trojwiorstowkiloc-088
   role: place
   place: przybyslaw
   new_place: null
   form: Ф. Прибыславъ
-  form_standard: Przybysław
-  form_map_conf: high
   point: [4173, 4401]
   trace:
   - [4171, 4407]
   - [4354, 4406]
   height: 40
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -905,13 +902,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Przybysław
+  form_map_conf: high
 - id: trojwiorstowkiloc-090
   role: place
   place: trabczyn
   new_place: null
   form: Тромбчинъ
-  form_standard: Trąbczyn
-  form_map_conf: high
   point: [4306, 4310]
   trace:
   - [4137, 4340]
@@ -925,20 +923,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Trąbczyn
+  form_map_conf: high
 - id: trojwiorstowkiloc-092
   role: place
   place: nowawies-trabczyn
   new_place: null
   form: Ф. Нова Вѣсь
-  form_standard: Nowa Wieś
-  form_map_conf: medium
   point: [4148, 4277]
   trace:
   - [4144, 4269]
   - [4294, 4269]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -946,13 +943,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Nowa Wieś
+  form_map_conf: medium
 - id: trojwiorstowkiloc-094
   role: place
   place: mariantow
   new_place: null
   form: Маріантовъ
-  form_standard: Mariantów
-  form_map_conf: high
   point: [4361, 4435]
   trace:
   - [4318, 4466]
@@ -966,13 +964,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Mariantów
+  form_map_conf: high
 - id: trojwiorstowkiloc-096
   role: place
   place: szetlewek
   new_place: null
   form: Шетлевекъ
-  form_standard: Szetlewek
-  form_map_conf: medium
   point: [4513, 4577]
   trace:
   - [4353, 4581]
@@ -986,20 +984,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Szetlewek
+  form_map_conf: medium
 - id: trojwiorstowkiloc-098
   role: place
   place: stanislawow
   new_place: null
   form: Ф. Станиславовъ
-  form_standard: Stanisławów
-  form_map_conf: medium
   point: [4402, 4609]
   trace:
   - [4414, 4620]
   - [4617, 4623]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -1007,13 +1004,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Stanisławów
+  form_map_conf: medium
 - id: trojwiorstowkiloc-100
   role: place
   place: stanislawow-foresters-house
   new_place: null
   form: Гаіовы
-  form_standard: Gajowy
-  form_map_conf: high
   point: [4335, 4639]
   trace:
   - [4295, 4654]
@@ -1027,13 +1025,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Gajowy
+  form_map_conf: high
 - id: trojwiorstowkiloc-102
   role: place
   place: czarna-struga
   new_place: null
   form: Р. Чарна Струга
-  form_standard: Czarna Struga
-  form_map_conf: high
   point: [4510, 4795]
   trace:
   - [4531, 4873]
@@ -1054,13 +1052,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Czarna Struga
+  form_map_conf: high
 - id: trojwiorstowkiloc-104
   role: place
   place: szetlew
   new_place: null
   form: Шетлевъ
-  form_standard: Szetlew
-  form_map_conf: medium
   point: [4549, 4456]
   trace:
   - [4557, 4465]
@@ -1074,20 +1072,19 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Szetlew
+  form_map_conf: medium
 - id: trojwiorstowkiloc-106
   role: place
   place: podbiel
   new_place: null
   form: Ф. Подбеле
-  form_standard: Podbiel
-  form_map_conf: medium
   point: [4519, 4420]
   trace:
   - [4519, 4412]
   - [4639, 4412]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -1095,13 +1092,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: Podbiel
+  form_map_conf: medium
 - id: trojwiorstowkiloc-108
   role: place
   place: swiatniki
   new_place: null
   form: Свіонтники
-  form_standard: Świątniki
-  form_map_conf: medium
   point: [4784, 4271]
   trace:
   - [4602, 4255]
@@ -1115,13 +1113,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Świątniki
+  form_map_conf: medium
 - id: trojwiorstowkiloc-110
   role: place
   place: wymyslow
   new_place: null
   form: Вымысловъ
-  form_standard: Wymysłów
-  form_map_conf: high
   point: [4032, 3874]
   trace:
   - [4052, 3900]
@@ -1135,13 +1133,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Wymysłów
+  form_map_conf: high
 - id: trojwiorstowkiloc-113
   role: place
   place: bukowe
   new_place: null
   form: Ф.
-  form_standard: F.
-  form_map_conf: high
   point: [3691, 4352]
   trace:
   - [3697, 4363]
@@ -1156,13 +1154,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: F.
+  form_map_conf: high
 - id: trojwiorstowkiloc-115
   role: place
   place: zagorowo
   new_place: null
   form: Евр. кл.
-  form_standard: Zagórów
-  form_map_conf: medium
   point: [3747, 4082]
   trace:
   - [3665, 4089]
@@ -1177,13 +1175,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Zagórów
+  form_map_conf: medium
 - id: trojwiorstowkiloc-117
   role: place
   place: zagorowo
   new_place: null
   form: Кирп.
-  form_standard: Kirp.
-  form_map_conf: medium
   point: [3773, 4105]
   trace:
   - [3773, 4116]
@@ -1198,13 +1196,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kirp.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-119
   role: place
   place: imielno
   new_place: null
   form: Ф.
-  form_standard: F.
-  form_map_conf: high
   point: [3629, 4168]
   trace:
   - [3606, 4162]
@@ -1219,13 +1217,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: F.
+  form_map_conf: high
 - id: trojwiorstowkiloc-121
   role: place
   place: wrabczynek
   new_place: null
   form: Спир.
-  form_standard: Wrąbczynek
-  form_map_conf: medium
   point: [3455, 3778]
   trace:
   - [3429, 3773]
@@ -1240,13 +1238,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Wrąbczynek
+  form_map_conf: medium
 - id: trojwiorstowkiloc-123
   role: place
   place: wrabczynek
   new_place: null
   form: Госп.
-  form_standard: Gosp.
-  form_map_conf: medium
   point: [3420, 3777]
   trace:
   - [3369, 3775]
@@ -1261,13 +1259,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Gosp.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-125
   role: place
   place: wrabczyn
   new_place: null
   form: Ф.
-  form_standard: Wrąbczyn
-  form_map_conf: high
   point: [3715, 3940]
   trace:
   - [3690, 3963]
@@ -1282,20 +1280,19 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Wrąbczyn
+  form_map_conf: high
 - id: trojwiorstowkiloc-127
   role: place
   place: olesnica-folwark
   new_place: null
   form: Ф.
-  form_standard: F.
-  form_map_conf: high
   point: [4132, 4064]
   trace:
   - [4135, 4057]
   - [4157, 4057]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -1303,13 +1300,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: F.
+  form_map_conf: high
 - id: trojwiorstowkiloc-129
   role: place
   place: kopojno
   new_place: null
   form: Госп. д.
-  form_standard: Gosp. D.
-  form_map_conf: medium
   point: [4462, 4086]
   trace:
   - [4472, 4083]
@@ -1324,13 +1322,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Gosp. D.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-131
   role: place
   place: tarszewo
   new_place: null
   form: Кл.
-  form_standard: Kl.
-  form_map_conf: medium
   point: [4645, 4069]
   trace:
   - [4602, 4070]
@@ -1345,13 +1343,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kl.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-135
   role: place
   place: trabczyn
   new_place: null
   form: Госп. д.
-  form_standard: Gosp. D.
-  form_map_conf: medium
   point: [4360, 4315]
   trace:
   - [4362, 4331]
@@ -1366,13 +1364,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Gosp. D.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-137
   role: place
   place: trabczyn
   new_place: null
   form: Кирп.
-  form_standard: Kirp.
-  form_map_conf: medium
   point: [4307, 4277]
   trace:
   - [4307, 4290]
@@ -1387,13 +1385,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kirp.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-139
   role: place
   place: trabczyn
   new_place: null
   form: Кл.
-  form_standard: Kl.
-  form_map_conf: medium
   point: [4326, 4347]
   trace:
   - [4303, 4367]
@@ -1408,13 +1406,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kl.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-141
   role: place
   place: michalinow-oledry
   new_place: null
   form: Кл.
-  form_standard: Kl.
-  form_map_conf: medium
   point: [4171, 4513]
   trace:
   - [4173, 4518]
@@ -1429,20 +1427,19 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kl.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-143
   role: place
   place: szetlewek
   new_place: null
   form: Ф.
-  form_standard: F.
-  form_map_conf: high
   point: [4536, 4567]
   trace:
   - [4531, 4561]
   - [4560, 4560]
   height: 20
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -1450,13 +1447,14 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
+  form_standard: F.
+  form_map_conf: high
 - id: trojwiorstowkiloc-145
   role: place
   place: orlina-duza
   new_place: null
   form: Орлины Дуже
-  form_standard: Orlina Duża
-  form_map_conf: high
   point: [3951, 5035]
   trace:
   - [3761, 5032]
@@ -1470,13 +1468,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Orlina Duża
+  form_map_conf: high
 - id: trojwiorstowkiloc-147
   role: place
   place: orlina-duza
   new_place: null
   form: Кл.
-  form_standard: Kl.
-  form_map_conf: medium
   point: [3942, 4982]
   trace:
   - [3899, 4985]
@@ -1491,13 +1489,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kl.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-149
   role: place
   place: studzianka
   new_place: null
   form: Студенка
-  form_standard: Studzianka
-  form_map_conf: medium
   point: [3618, 4875]
   trace:
   - [3582, 4927]
@@ -1511,13 +1509,13 @@ labels:
   to: null
   n: null
   skipped: null
+  form_standard: Studzianka
+  form_map_conf: medium
 - id: trojwiorstowkiloc-151
   role: place
   place: lukom
   new_place: null
   form: Госп. д.
-  form_standard: Gosp. D.
-  form_map_conf: medium
   point: [3541, 4315]
   trace:
   - [3433, 4307]
@@ -1532,13 +1530,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Gosp. D.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-153
   role: place
   place: michalinow-olesnicki
   new_place: null
   form: Кл.
-  form_standard: Kl.
-  form_map_conf: medium
   point: [3862, 4331]
   trace:
   - [3821, 4327]
@@ -1553,13 +1551,13 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kl.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-155
   role: place
   place: zagorowo
   new_place: null
   form: Кл.
-  form_standard: Kl.
-  form_map_conf: medium
   point: [3890, 4034]
   trace:
   - [3887, 4046]
@@ -1574,16 +1572,16 @@ labels:
   n: null
   skipped: null
   feature: true
+  form_standard: Kl.
+  form_map_conf: medium
 - id: trojwiorstowkiloc-157
   role: place
   place: lazinskie-oledry
   new_place: null
   form: '-'
   point: [3935, 4669]
-  trace:
-  - [3928, 4675]
-  - [3944, 4674]
-  height: 20
+  trace: null
+  height: null
   shows: cemetery
   note: null
   refs: null
@@ -1593,3 +1591,201 @@ labels:
   n: null
   skipped: null
   feature: true
+- id: trojwiorstowkiloc-158
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3917, 3964]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-159
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3935, 3962]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-160
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3925, 3977]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-161
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3938, 3974]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-162
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4363, 4129]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-163
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4370, 4212]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-164
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4561, 4134]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-165
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4716, 4266]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-166
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3895, 4673]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-167
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3865, 4355]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-168
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [3232, 4125]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trojwiorstowkiloc-170
+  role: place
+  place: myszakow
+  new_place: null
+  form: Ф.
+  point: [3337, 4165]
+  trace:
+  - [3353, 4158]
+  - [3379, 4160]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+  printed: true
+  form_standard: F.
+  form_map_conf: high

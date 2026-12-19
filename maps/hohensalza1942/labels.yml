@@ -101,7 +101,7 @@ labels:
   skipped: null
 - id: hohensalza1942-018
   role: place
-  place: bialobrzeg-mlyn
+  place: kolonia-bialobrzeg
   new_place: null
   form: Kol. Białobrzeg
   point: [1611, 5337]
@@ -242,7 +242,7 @@ labels:
   - [2097, 6078]
   - [2187, 6084]
   height: 40
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -923,10 +923,8 @@ labels:
   new_place: null
   form: '-'
   point: [3567, 5367]
-  trace:
-  - [3555, 5377]
-  - [3579, 5379]
-  height: 20
+  trace: null
+  height: null
   shows: cemetery
   note: null
   refs: null

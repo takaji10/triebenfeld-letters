@@ -27,6 +27,7 @@ maps:
 - map: wreschen1901
   form: null
   note: Appeared as a folwark
+  label: wreschen1901-106
 - map: messtischblatt1940
   form: Stanisławów
   note: null
@@ -55,6 +56,10 @@ maps:
   form: Stanisławów
   note: null
   label: hohensalza1942-066
+- map: richter1843
+  form: Fol.
+  note: null
+  label: richter1843-194
 footnotes:
 - n: 1
   text: Nazwy miejscowe Polski, t. 15, p. 139

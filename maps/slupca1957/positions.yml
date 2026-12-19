@@ -231,10 +231,6 @@ positions:
   place: rydlowa-gora
   lon: 17.908496
   lat: 52.189353
-- label: slupca1957-178
-  place: lipowa-gorka
-  lon: 17.884431
-  lat: 52.188552
 - label: slupca1957-181
   place: ludwigslust
   lon: 17.956848
@@ -267,3 +263,23 @@ positions:
   place: szetlewek
   lon: 17.997326
   lat: 52.119595
+- label: slupca1957-202
+  place: kruszyniak
+  lon: 17.906984
+  lat: 52.17412
+- label: slupca1957-204
+  place: jamnica
+  lon: 17.888636
+  lat: 52.180851
+- label: slupca1957-206
+  place: mlocin
+  lon: 17.857009
+  lat: 52.183032
+- label: slupca1957-208
+  place: zagorow-forest
+  lon: 17.841348
+  lat: 52.162716
+- label: slupca1957-210
+  place: zdzary
+  lon: 17.779796
+  lat: 52.145745

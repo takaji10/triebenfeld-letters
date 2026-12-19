@@ -317,3 +317,7 @@ begins "uncertain" (`note_de` for the German).
 ### Windmills
 
 A windmill is marked with "+ Windmill" on the labelling page (a point, no place). See WORKING_NOTES, "Windmill marks". Windmills are kept in the map's labels.yml like any mark (role: windmill) and their ground positions come out in positions.yml.
+
+### Symbols with no lettering
+
+A symbol that stands alone on the map (a cemetery, a tavern, a brickworks, a forester's house) is marked with **+ Symbol only** on the labelling page: click the symbol, then choose the place ("A feature of this place" is ticked for you; untick it if the symbol is the place itself) and the type. No baseline is drawn. It is kept as a place label whose form is "-", with a point and no trace and no band height; its crop is cut around the point. Any label with the form "-" is read this way (importer, 2026-12-18).

@@ -1,0 +1,28 @@
+slug: maleniec
+heading: Maleniec
+register: null
+status: unknown
+kind: field
+kind_text: Field
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.173804
+  lon: 17.879547
+text_en: Field named on the Messtischblatt 1940 sheet.
+names:
+- form: Maleniec
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: messtischblatt1940
+  form: Maleniec
+  note: null
+  label: messtischblatt1940-176
+footnotes: []
+review: []

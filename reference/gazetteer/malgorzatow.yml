@@ -12,8 +12,7 @@ location:
   precision: surveyed
   lat: 52.139167
   lon: 17.8175
-  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Małgorzatów, Myszaków, gmina Zagórów, powiat słupecki,
-    województwo wielkopolskie, 62-410, Polska'
+  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Małgorzatów, Myszaków, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
 text_en: Hamlet east of and belonging to Myszaków. First appeared on Richter 1843.
 names:
 - form: Małgorzatów
@@ -58,5 +57,13 @@ maps:
   form: Małgorzatow
   note: null
   label: chrzanowski1858-047
+- map: wreschen1901
+  form: Małgorzatów
+  note: null
+  label: wreschen1901-050
+- map: messtischblatt1940
+  form: Fw. Małgorzatów
+  note: null
+  label: messtischblatt1940-188
 footnotes: []
 review: []

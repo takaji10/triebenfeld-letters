@@ -1,0 +1,36 @@
+slug: mlocin
+heading: Młocin
+register: null
+status: unknown
+kind: field
+kind_text: Field
+location:
+  text: null
+  relation: null
+  relative_to: null
+  belongs_to: null
+  precision: from_map
+  lat: 52.183206
+  lon: 17.857441
+text_en: Field named on the Army Map Service 1962, Messtischblatt 1940 and Słupca 1957 sheets.
+names:
+- form: Młocin
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: ams1962
+  form: Młocin
+  note: null
+  label: ams1962-172
+- map: messtischblatt1940
+  form: Młocin
+  note: null
+  label: messtischblatt1940-168
+- map: slupca1957
+  form: Młocin
+  note: null
+  label: slupca1957-206
+footnotes: []
+review: []

@@ -1,5 +1,5 @@
 # The editor's marks on the map richter1843, from the labelling page, imported from
-# labels_richter1843_20261212-1637.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_richter1843.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: richter1843
@@ -18,7 +18,6 @@ labels:
   - [6920, 10183]
   height: 60
   shows: tavern
-  printed: true
   note: null
   refs: null
   letter: null
@@ -26,6 +25,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-005
   role: place
   place: bieganszczyzna
@@ -37,7 +37,6 @@ labels:
   - [5820, 9191]
   height: 40
   shows: settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -45,6 +44,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-008
   role: place
   place: dluga-gorka
@@ -56,7 +56,6 @@ labels:
   - [6266, 9211]
   height: 60
   shows: settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -64,6 +63,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-010
   role: place
   place: budy
@@ -95,7 +95,6 @@ labels:
   - [7533, 10576]
   height: 60
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -103,6 +102,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-014
   role: place
   place: grabina
@@ -114,7 +114,6 @@ labels:
   - [6592, 10127]
   height: 40
   shows: settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -122,6 +121,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-016
   role: place
   place: gradzyn
@@ -150,7 +150,7 @@ labels:
   - [5770, 10333]
   - [6145, 10337]
   height: 40
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -223,7 +223,6 @@ labels:
   - [6416, 9273]
   height: 40
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -231,6 +230,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-028
   role: place
   place: koszelewska-laka
@@ -244,7 +244,6 @@ labels:
   - [4950, 10122]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -252,6 +251,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-030
   role: place
   place: lazinskie-oledry
@@ -263,7 +263,6 @@ labels:
   - [7300, 10275]
   height: 60
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -271,6 +270,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-032
   role: place
   place: lukom
@@ -341,7 +341,6 @@ labels:
   - [6725, 10598]
   height: 60
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -349,6 +348,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-040
   role: place
   place: olesnica
@@ -398,7 +398,6 @@ labels:
   - [6274, 10650]
   height: 40
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -406,6 +405,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-047
   role: place
   place: stawisko
@@ -417,7 +417,6 @@ labels:
   - [6116, 10247]
   height: 40
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -425,6 +424,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-050
   role: place
   place: tarszew-mlyn
@@ -436,7 +436,6 @@ labels:
   - [7661, 9340]
   height: 40
   shows: settlement
-  printed: true
   note: Shown with a water mill.
   refs: null
   letter: null
@@ -444,6 +443,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-052
   role: place
   place: trabczyn-dworski
@@ -473,7 +473,6 @@ labels:
   - [6948, 10050]
   height: 40
   shows: folwark
-  printed: true
   note: null
   refs: null
   letter: null
@@ -481,6 +480,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-057
   role: place
   place: wrabczyn
@@ -582,7 +582,6 @@ labels:
   - [7570, 9038]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -590,6 +589,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-075
   role: place
   place: olchowo
@@ -605,7 +605,6 @@ labels:
   - [7292, 8822]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -613,6 +612,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-078
   role: place
   place: wymyslow
@@ -648,7 +648,6 @@ labels:
   - [8110, 9007]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -656,6 +655,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-084
   role: place
   place: swiatniki
@@ -685,7 +685,6 @@ labels:
   - [8104, 9281]
   height: 60
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -693,6 +692,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-090
   role: place
   place: kolonia-wrabczyn
@@ -708,7 +708,6 @@ labels:
   - [6068, 8832]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -716,6 +715,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-092
   role: place
   place: kosciolkow
@@ -799,7 +799,6 @@ labels:
   - [5675, 10279]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -807,6 +806,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-106
   role: place
   place: studzianka
@@ -818,7 +818,6 @@ labels:
   - [6483, 10996]
   height: 60
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -826,6 +825,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-109
   role: place
   place: kopczyk
@@ -837,7 +837,6 @@ labels:
   - [7031, 10706]
   height: 60
   shows: tavern
-  printed: true
   note: null
   refs: null
   letter: null
@@ -845,6 +844,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-112
   role: place
   place: michalinow-oledry
@@ -856,7 +856,6 @@ labels:
   - [7435, 10104]
   height: 40
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -864,6 +863,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-115
   role: place
   place: osiny
@@ -894,7 +894,6 @@ labels:
   - [6964, 9853]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -902,6 +901,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-121
   role: place
   place: augustinow
@@ -913,7 +913,6 @@ labels:
   - [6659, 9730]
   height: 60
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -921,6 +920,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-124
   role: place
   place: drzewce
@@ -969,7 +969,6 @@ labels:
   - [7144, 9550]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -977,6 +976,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-133
   role: place
   place: bukowe
@@ -1138,7 +1138,6 @@ labels:
   - [5272, 9190]
   height: 80
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -1146,6 +1145,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: richter1843-158
   role: place
   place: wrabczynek
@@ -1238,3 +1238,341 @@ labels:
   to: null
   n: null
   skipped: null
+- id: richter1843-171
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6331, 9126]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-172
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6347, 9116]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-173
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [5756, 9919]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-174
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7863, 9403]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-175
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7617, 9259]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-176
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [7372, 9172]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-177
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [6349, 9084]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-179
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: Kol. Orliny
+  point: [6712, 10981]
+  trace:
+  - [6517, 11038]
+  - [6912, 11038]
+  - [6911, 11038]
+  height: 60
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: richter1843-181
+  role: place
+  place: zdzary
+  new_place: null
+  form: Zdzary
+  point: [5062, 9474]
+  trace:
+  - [5078, 9484]
+  - [5241, 9478]
+  height: 60
+  shows: foresters-house
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-189
+  role: place
+  place: olesnica
+  new_place: null
+  form: '-'
+  point: [6797, 9171]
+  trace: null
+  height: null
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: richter1843-192
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Dw.
+  point: [7195, 9611]
+  trace:
+  - [7141, 9597]
+  - [7222, 9599]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: richter1843-194
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Fol.
+  point: [7003, 10651]
+  trace:
+  - [6922, 10663]
+  - [6996, 10662]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: richter1843-196
+  role: place
+  place: glinianki
+  new_place: null
+  form: Hlinenki
+  point: [5011, 9553]
+  trace:
+  - [5020, 9544]
+  - [5192, 9546]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: richter1843-198
+  role: place
+  place: bialobrzeg-karczma
+  new_place: null
+  form: Kar. Białobrzeg
+  point: [4582, 9028]
+  trace:
+  - [4589, 9017]
+  - [4903, 9026]
+  height: 40
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: richter1843-200
+  role: place
+  place: wrabczynek
+  new_place: null
+  form: D.
+  point: [5481, 8892]
+  trace:
+  - [5424, 8914]
+  - [5472, 8914]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: richter1843-202
+  role: place
+  place: bialobrzeg
+  new_place: null
+  form: Fol.
+  point: [5136, 8860]
+  trace:
+  - [5093, 8910]
+  - [5183, 8908]
+  height: 40
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+  printed: true
+- id: richter1843-204
+  role: place
+  place: lukom
+  new_place: null
+  form: Dw.
+  point: [5737, 9828]
+  trace:
+  - [5646, 9808]
+  - [5720, 9808]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: richter1843-206
+  role: place
+  place: drzewce
+  new_place: null
+  form: D.
+  point: [6345, 9650]
+  trace:
+  - [6289, 9657]
+  - [6340, 9658]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: richter1843-208
+  role: place
+  place: kopojno
+  new_place: null
+  form: D.
+  point: [7462, 9186]
+  trace:
+  - [7453, 9162]
+  - [7500, 9161]
+  height: 40
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

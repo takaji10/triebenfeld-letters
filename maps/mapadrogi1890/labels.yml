@@ -1,5 +1,5 @@
 # The editor's marks on the map mapadrogi1890, from the labelling page, imported from
-# labels_mapadrogi1890_20261212-1550.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_mapadrogi1890.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 # The form_map readings added 2026-11-06: `form:` is the Russian as
@@ -74,7 +74,6 @@ labels:
   - [3479, 9135]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -82,6 +81,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: medium
   form_standard: Kolonia Wrąbczyn
 - id: mapadrogi1890-010
@@ -299,7 +299,6 @@ labels:
   - [3478, 10656]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -307,6 +306,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: high
   form_standard: Kolonia Ingelfingen
 - id: mapadrogi1890-032
@@ -340,7 +340,6 @@ labels:
   - [4526, 10886]
   height: 80
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -348,6 +347,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: medium
   form_standard: Olędry Michalinówo
 - id: mapadrogi1890-036
@@ -381,7 +381,6 @@ labels:
   - [4990, 10319]
   height: 80
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -389,6 +388,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: medium
   form_standard: Łazińskie Olędry
 - id: mapadrogi1890-040
@@ -684,7 +684,6 @@ labels:
   - [4945, 9185]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -692,6 +691,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: medium
   form_standard: Kolonia Ludwigslust
 - id: mapadrogi1890-070
@@ -705,7 +705,6 @@ labels:
   - [4815, 8901]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -713,6 +712,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: medium
   form_standard: Kolonia Sophienthal
 - id: mapadrogi1890-072
@@ -732,7 +732,6 @@ labels:
   - [5833, 9058]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -740,6 +739,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: medium
   form_standard: Kolonia Friedrichsfeld
 - id: mapadrogi1890-074
@@ -760,7 +760,6 @@ labels:
   - [3047, 9603]
   height: 100
   shows: oleder-settlement
-  printed: true
   note: null
   refs: null
   letter: null
@@ -768,6 +767,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
   form_map_conf: medium
   form_standard: Wrąbczynkowskie Holendry
 - id: mapadrogi1890-076
@@ -809,4 +809,45 @@ labels:
   n: null
   skipped: null
   form_standard: Białobrzeg
+  form_map_conf: high
+- id: mapadrogi1890-083
+  role: place
+  place: zdzary
+  new_place: null
+  form: Жджарыъ
+  point: [2713, 9883]
+  trace:
+  - [2402, 9918]
+  - [2713, 9910]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  form_standard: Zdżary
+  form_map_conf: high
+- id: mapadrogi1890-082
+  role: place
+  place: bialobrzeg-karczma
+  new_place: null
+  form: Кар. Бялобр.
+  point: [2204, 9523]
+  trace:
+  - [1923, 9519]
+  - [2379, 9506]
+  height: 80
+  shows: tavern
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+  form_standard: Kar. Białobr.
   form_map_conf: high

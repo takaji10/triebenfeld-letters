@@ -49,10 +49,8 @@ labels:
   new_place: null
   form: '-'
   point: [7078, 12103]
-  trace:
-  - [7068, 12111]
-  - [7087, 12112]
-  height: 60
+  trace: null
+  height: null
   shows: tavern
   note: null
   refs: null
@@ -221,10 +219,8 @@ labels:
   new_place: null
   form: '-'
   point: [7313, 11804]
-  trace:
-  - [7299, 11811]
-  - [7321, 11811]
-  height: 40
+  trace: null
+  height: null
   shows: tavern
   note: null
   refs: null
@@ -498,7 +494,7 @@ labels:
   - [6965, 11737]
   - [7204, 11736]
   height: 40
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -692,10 +688,8 @@ labels:
   new_place: null
   form: '-'
   point: [7743, 11507]
-  trace:
-  - [7726, 11520]
-  - [7759, 11519]
-  height: 40
+  trace: null
+  height: null
   shows: mill
   note: null
   refs: null

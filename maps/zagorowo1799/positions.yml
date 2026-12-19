@@ -11,3 +11,23 @@ positions:
   place: zagorowo
   lon: 17.897638
   lat: 52.168463
+- label: zagorowo1799-005
+  place: null
+  windmill: true
+  lon: 17.893783
+  lat: 52.169895
+- label: zagorowo1799-006
+  place: null
+  windmill: true
+  lon: 17.893473
+  lat: 52.169523
+- label: zagorowo1799-007
+  place: null
+  windmill: true
+  lon: 17.893064
+  lat: 52.169338
+- label: zagorowo1799-008
+  place: null
+  windmill: true
+  lon: 17.893452
+  lat: 52.169084

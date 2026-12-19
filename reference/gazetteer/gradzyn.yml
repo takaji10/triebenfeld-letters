@@ -89,6 +89,15 @@ maps:
   form: Grądzeń
   note: null
   label: hohensalza1942-036
+- map: colberg1827
+  form: Grądzen
+  note: null
+  label: colberg1827-028
+- map: hollring1804
+  form: Förster Haus
+  note: null
+  label: hollring1804-006
+  feature: foresters-house
 footnotes:
 - n: 21
   text: Klasztor cystersów w Lądzie 13-14

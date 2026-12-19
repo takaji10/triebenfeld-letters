@@ -12,10 +12,8 @@ location:
   precision: surveyed
   lat: 52.14177
   lon: 17.93662
-  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Nowa Wieś, gmina Zagórów, powiat słupecki, województwo
-    wielkopolskie, 62-410, Polska'
-text_en: Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^53]
-  According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^54]
+  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Nowa Wieś, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
+text_en: Village west of Trąbczyn. Mentioned as early as 1597 in Catholic metrical records from Trąbczyn parish.[^53] According to a court document from 1775, Nowa Wieś was also known as *Trąbczyn Mały*.[^54]
 names:
 - form: Nowa Wieś
   year: null
@@ -92,6 +90,20 @@ maps:
   form: Nowawieś
   note: null
   label: chrzanowski1858-069
+- map: wreschen1901
+  form: Nowawieś
+  note: null
+  label: wreschen1901-080
+- map: wreschen1901
+  form: Vw.
+  note: null
+  label: wreschen1901-082
+  feature: folwark
+- map: kozlowski1861
+  form: '-'
+  note: null
+  label: kozlowski1861-073
+  feature: folwark
 footnotes:
 - n: 53
   text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 1/Image 334'

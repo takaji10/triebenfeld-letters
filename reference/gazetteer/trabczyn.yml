@@ -12,20 +12,9 @@ location:
   precision: surveyed
   lat: 52.14318
   lon: 17.95845
-  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Trąbczyn, gmina Zagórów, powiat słupecki, województwo
-    wielkopolskie, 62-410, Polska'
-text_en: Village southeast of Zagórów. First mentioned as *Trampczino* in a 1240 document where Archbishop Fulco
-  of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^81] Trąbczyn (*Trupcino*) was given to Count
-  Nicholas, treasurer of Ląd in 1276 by Duke Bolesław V the Chaste after the former owner Count Ianchoni, son of
-  Simon, died without an heir.[^82] Nicholas was granted permission to lease Trąbczyn (*Tropcssino*) by Przemysł
-  II in 1284.[^83] Trąbczyn was owned by the brothers Johannis and Przedpełk, and Andreas in 1346.[^84] The village
-  was also mentioned in 1399 (as *Trambczyno*) when the Archbishop of Gniezno ruled that the tithing of a portion
-  of crops from Trąbczyn were to be given to Ląd Abbey, instead of to the village’s rector Johannes.[^85] The Geographical
-  Dictionary of the Kingdom of Poland in 1892 stated that Trąbczyn had a wooden parish church, an elementary school,
-  a post office, distilleries, an oil mill, a brickyard, and a windmill.[^86] In the early 20th century, Trąbczyn
-  was surrounded by a folwark with the same name as the town (Pełzucki 1901). Renamed to *Drommin* during Nazi Germany
-  occupation (Hohensalza 1942) and was part of *Amtsbezirk (District) Drommin*.[^87] *Trąmbczino* (Blaeu 1665);
-  *Trompzin* (von Pfau 1770); *Trąpczin* (Perthées 1798); with a windmill and chapel/church (Gilly 1802).
+  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Trąbczyn, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
+text_en: Village southeast of Zagórów. First mentioned as *Trampczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^81] Trąbczyn (*Trupcino*) was given to Count Nicholas, treasurer of Ląd in 1276 by Duke Bolesław V the Chaste after the former owner Count Ianchoni, son of Simon, died without an heir.[^82] Nicholas was granted permission to lease Trąbczyn (*Tropcssino*) by Przemysł II in 1284.[^83] Trąbczyn was owned by the brothers Johannis and Przedpełk, and Andreas in 1346.[^84] The village was also mentioned in 1399 (as *Trambczyno*) when the Archbishop of Gniezno ruled that the tithing of a portion of crops from Trąbczyn were to be given to Ląd Abbey, instead of to the village’s rector Johannes.[^85] The Geographical Dictionary of the Kingdom of Poland in 1892 stated that Trąbczyn had a wooden parish church, an elementary school, a post office, distilleries, an oil mill, a brickyard, and a windmill.[^86] In the early 20th
+  century, Trąbczyn was surrounded by a folwark with the same name as the town (Pełzucki 1901). Renamed to *Drommin* during Nazi Germany occupation (Hohensalza 1942) and was part of *Amtsbezirk (District) Drommin*.[^87] *Trąmbczino* (Blaeu 1665); *Trompzin* (von Pfau 1770); *Trąpczin* (Perthées 1798); with a windmill and chapel/church (Gilly 1802).
 names:
 - form: Trąbczyn
   year: null
@@ -135,6 +124,52 @@ maps:
   form: Trąbczyn
   note: null
   label: chrzanowski1858-077
+- map: wreschen1901
+  form: Trombczyn
+  note: null
+  label: wreschen1901-088
+- map: wreschen1901
+  form: Gt.
+  note: null
+  label: wreschen1901-090
+  feature: manor
+- map: wreschen1901
+  form: '-'
+  note: null
+  label: wreschen1901-092
+- map: colberg1827
+  form: Trąbczyn
+  note: null
+  label: colberg1827-016
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-194
+  feature: cemetery
+- map: kozlowski1861
+  form: Cegielnia
+  note: null
+  label: kozlowski1861-069
+- map: kozlowski1861
+  form: '-'
+  note: null
+  label: kozlowski1861-071
+  feature: manor
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-160
+  feature: cemetery
+- map: messtischblatt1940
+  form: Cg.
+  note: null
+  label: messtischblatt1940-222
+  feature: brickworks
+- map: richter1843
+  form: Dw.
+  note: null
+  label: richter1843-192
+  feature: manor
 footnotes:
 - n: 81
   text: Zakrzewski, vol. 1, No. 222

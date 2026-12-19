@@ -1,5 +1,5 @@
 # The editor's marks on the map slupca1957, from the labelling page, imported from
-# labels_slupca1957_20261213-1117.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_slupca1957.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: slupca1957
@@ -401,7 +401,7 @@ labels:
   - [1941, 5723]
   - [2130, 5723]
   height: 40
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -528,7 +528,6 @@ labels:
   - [3084, 6041]
   height: 40
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -536,6 +535,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: slupca1957-091
   role: place
   place: czarnybrod
@@ -607,7 +607,6 @@ labels:
   - [3124, 5789]
   height: 40
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -615,6 +614,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: slupca1957-103
   role: place
   place: stanislawow
@@ -1053,24 +1053,6 @@ labels:
   to: null
   n: null
   skipped: null
-- id: slupca1957-178
-  role: place
-  place: lipowa-gorka
-  new_place: null
-  form: Lipowa Górka
-  point: [2579, 4819]
-  trace:
-  - [2515, 4812]
-  - [2632, 4812]
-  height: 20
-  shows: hill
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
 - id: slupca1957-181
   role: place
   place: ludwigslust
@@ -1208,6 +1190,96 @@ labels:
   - [3490, 5811]
   height: 40
   shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-202
+  role: place
+  place: kruszyniak
+  new_place: null
+  form: Kruszyniak
+  point: [2761, 5008]
+  trace:
+  - [2715, 5005]
+  - [2819, 5005]
+  height: 20
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-204
+  role: place
+  place: jamnica
+  new_place: null
+  form: Jamnica
+  point: [2613, 4920]
+  trace:
+  - [2577, 4939]
+  - [2651, 4939]
+  height: 20
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-206
+  role: place
+  place: mlocin
+  new_place: null
+  form: Młocin
+  point: [2358, 4892]
+  trace:
+  - [2324, 4912]
+  - [2385, 4912]
+  height: 20
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-208
+  role: place
+  place: zagorow-forest
+  new_place: null
+  form: Zagórowa
+  point: [2232, 5159]
+  trace:
+  - [2192, 5151]
+  - [2281, 5151]
+  height: 20
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: slupca1957-210
+  role: place
+  place: zdzary
+  new_place: null
+  form: Zdżary
+  point: [1736, 5383]
+  trace:
+  - [1712, 5363]
+  - [1785, 5363]
+  height: 40
+  shows: hamlet
   note: null
   refs: null
   letter: null

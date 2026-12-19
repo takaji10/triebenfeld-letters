@@ -435,7 +435,7 @@ labels:
   - [4207, 5473]
   - [4311, 5473]
   height: 40
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -1098,10 +1098,8 @@ labels:
   new_place: null
   form: '-'
   point: [4953, 5787]
-  trace:
-  - [4941, 5794]
-  - [4960, 5795]
-  height: 20
+  trace: null
+  height: null
   shows: cemetery
   note: null
   refs: null
@@ -1304,7 +1302,7 @@ labels:
   feature: true
 - id: trojwiorstowki1880-166
   role: place
-  place: bialobrzeg-mlyn
+  place: kolonia-bialobrzeg
   new_place: null
   form: G. Białobrzski
   point: [3799, 4539]

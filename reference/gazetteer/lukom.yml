@@ -94,6 +94,33 @@ maps:
   form: Łukom
   note: null
   label: chrzanowski1858-053
+- map: wreschen1901
+  form: Łukom
+  note: null
+  label: wreschen1901-052
+- map: wreschen1901
+  form: Łukom
+  note: null
+  label: wreschen1901-054
+  feature: manor
+- map: colberg1827
+  form: Łukom
+  note: null
+  label: colberg1827-026
+- map: gilly1802
+  form: '-'
+  note: null
+  label: gilly1802-133
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-190
+  feature: distillery
+- map: richter1843
+  form: Dw.
+  note: null
+  label: richter1843-204
+  feature: manor
 footnotes:
 - n: 42
   text: Zakrzewski, vol. 1, No. 222

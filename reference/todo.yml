@@ -1087,6 +1087,16 @@ done:
   date: '2026-12-17'
   answer: Set them apart under a new label "Issuing office"
   note: 'The editor: "You can use issuing office." A new kind of set-apart block (issuing_notes.yml, label "Issuing office", German "Ausstellende Behörde") in the build, the translator''s marks, the layout editor and the site; applied to 12 pages of Oe 1 Bü 14525 and 14526 (images seen on all of them). Where the fee lines or the number are not in the transcription (the numbers 2680, 5573 and 5889, some fee lines of 0034_a2 and 0129_b) they are left for a reader pass.'
+- id: t997-read-four-new-russian-forms
+  title: Check Claude's Russian readings of two labels on Mapa dróg 1890
+  date: '2026-12-18'
+  answer: Corrected by the editor
+  note: 'Zdżary is Жджарыъ (the editor: the hook is a ъ); the tavern of Białobrzeg is Кар. Бялобр.'
+- id: t998-label-import-open-points-2026-12-18
+  title: Decide the open points left by the label import of 18 December 2026
+  date: '2026-12-18'
+  answer: Settled
+  note: 'The editor: the two older settlement labels (Trójwiorstówki 1880 and the Russian sheet) belong to Kolonia Białobrzeg; Huta Łukomska becomes a hamlet; the Lipowa Górka labels were removed on purpose and the place is outside the area of interest (removed); the Wlk. Bor removal was an error (the label stays); the diacritic is added to Krzyżowe Jeziorko.'
 - id: t995-places-page-type-rule
   title: Which type does the Places page show for a place that the maps call by different types?
   date: '2026-12-17'

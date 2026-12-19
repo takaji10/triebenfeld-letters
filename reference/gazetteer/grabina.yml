@@ -12,11 +12,8 @@ location:
   precision: surveyed
   lat: 52.111944
   lon: 17.913056
-  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Grabina, Trąbczyn B, Łazińsk Pierwszy, gmina Zagórów,
-    powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Isolated dwellings north of and belonging to Łazińsk Pierwszy. The Geographical Dictionary of the Kingdom
-  of Poland in 1892 listed Grabina and Czerwonka as the same place (pl. “*Grabina al[bo] Czerwonka*”),[^20] though
-  the two places are in separate locations on modern-day maps. *Osada Grabina* (Richter 1843).
+  check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Grabina, Trąbczyn B, Łazińsk Pierwszy, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
+text_en: Isolated dwellings north of and belonging to Łazińsk Pierwszy. The Geographical Dictionary of the Kingdom of Poland in 1892 listed Grabina and Czerwonka as the same place (pl. “*Grabina al[bo] Czerwonka*”),[^20] though the two places are in separate locations on modern-day maps. *Osada Grabina* (Richter 1843).
 names:
 - form: Grabina
   year: null
@@ -65,6 +62,23 @@ maps:
   note: null
   label: chrzanowski1858-027
   feature: tavern
+- map: wreschen1901
+  form: Grabina
+  note: null
+  label: wreschen1901-108
+- map: messtischblatt1940
+  form: Grabina
+  note: null
+  label: messtischblatt1940-151
+- map: messtischblatt1940
+  form: '-'
+  note: null
+  label: messtischblatt1940-186
+  feature: school
+- map: perthees1798
+  form: Grabina
+  note: null
+  label: perthees1798-067
 footnotes:
 - n: 20
   text: “Trąbczyn” 448-449

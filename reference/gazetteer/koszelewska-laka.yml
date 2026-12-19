@@ -48,6 +48,11 @@ maps:
   form: Koszelewska Łąka
   note: null
   label: hohensalza1942-032
+- map: ams1962
+  form: '-'
+  note: null
+  label: ams1962-178
+  feature: cemetery
 footnotes:
 - n: 34
   text: Słowiński and Połom 62

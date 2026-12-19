@@ -5,3 +5,38 @@ mapwarper: null
 width: 8496
 height: 7766
 gcps: []
+fit:
+  transformation: polynomial
+  order: 1
+  n: 27
+  rms_m: 312.13
+  from: marks
+  inverse_rms_px: 36.2
+  residuals_m:
+    mk-wreschen1901-004: 147.25
+    mk-wreschen1901-008: 47.79
+    mk-wreschen1901-010: 173.48
+    mk-wreschen1901-012: 303.29
+    mk-wreschen1901-014: 342.48
+    mk-wreschen1901-018: 326.05
+    mk-wreschen1901-024: 174.17
+    mk-wreschen1901-046: 163.54
+    mk-wreschen1901-048: 274.36
+    mk-wreschen1901-050: 798.32
+    mk-wreschen1901-052: 238.7
+    mk-wreschen1901-060: 361.75
+    mk-wreschen1901-066: 258.32
+    mk-wreschen1901-070: 321.8
+    mk-wreschen1901-074: 290.77
+    mk-wreschen1901-076: 223.48
+    mk-wreschen1901-080: 657.04
+    mk-wreschen1901-084: 115.17
+    mk-wreschen1901-086: 192.99
+    mk-wreschen1901-088: 337.06
+    mk-wreschen1901-092: 123.89
+    mk-wreschen1901-094: 162.29
+    mk-wreschen1901-098: 472.5
+    mk-wreschen1901-108: 149.8
+    mk-wreschen1901-124: 160.15
+    mk-wreschen1901-134: 281.7
+    mk-wreschen1901-136: 101.51

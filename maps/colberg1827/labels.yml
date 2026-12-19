@@ -1,0 +1,365 @@
+# The editor's marks on the map colberg1827, from the labelling page, imported from
+# labels_colberg1827_20261218-0937.json on 2026-12-18 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: colberg1827
+width: 16171
+height: 11749
+saved: '2026-12-18T08:37:56.560Z'
+labels:
+- id: colberg1827-004
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Wrąbczyn
+  point: [5276, 9073]
+  trace:
+  - [5258, 9074]
+  - [5270, 8940]
+  - [5305, 9091]
+  - [5311, 8953]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-006
+  role: place
+  place: kolonia-wrabczyn
+  new_place: null
+  form: 'Wrąbczyek Hol:'
+  point: [5352, 9189]
+  trace:
+  - [5332, 9266]
+  - [5334, 9031]
+  - [5381, 9183]
+  - [5379, 9009]
+  height: 60
+  shows: oleder-settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: colberg1827-008
+  role: place
+  place: olesnica
+  new_place: null
+  form: Olesnica
+  point: [5299, 8825]
+  trace:
+  - [5276, 8892]
+  - [5274, 8672]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-010
+  role: place
+  place: zagorowo
+  new_place: null
+  form: Zagurow
+  point: [5263, 8913]
+  trace:
+  - [5227, 9218]
+  - [5224, 8889]
+  height: 100
+  shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-012
+  role: place
+  place: drzewce
+  new_place: null
+  form: Drzewce
+  point: [5319, 8918]
+  trace:
+  - [5379, 9009]
+  - [5383, 8791]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-014
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: Emilienheim
+  point: [5403, 8916]
+  trace:
+  - [5424, 9180]
+  - [5430, 9026]
+  - [5440, 8935]
+  - [5449, 8877]
+  height: 60
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-016
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczyn
+  point: [5407, 8714]
+  trace:
+  - [5446, 8853]
+  - [5448, 8629]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-018
+  role: place
+  place: huta-lukomska
+  new_place: null
+  form: St. Huta
+  point: [5488, 9016]
+  trace:
+  - [5488, 8999]
+  - [5489, 8807]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: colberg1827-020
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: Michalinowo
+  point: [5467, 8725]
+  trace:
+  - [5523, 8985]
+  - [5528, 8930]
+  - [5528, 8867]
+  - [5518, 8805]
+  - [5499, 8768]
+  - [5492, 8748]
+  - [5498, 8728]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-022
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [5518, 8758]
+  trace:
+  - [5624, 8863]
+  - [5584, 8788]
+  - [5551, 8746]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-024
+  role: place
+  place: lomow
+  new_place: null
+  form: Łumowo
+  point: [5532, 9052]
+  trace:
+  - [5562, 9058]
+  - [5561, 8834]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-026
+  role: place
+  place: lukom
+  new_place: null
+  form: Łukom
+  point: [5456, 9093]
+  trace:
+  - [5490, 9298]
+  - [5488, 9080]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-028
+  role: place
+  place: gradzyn
+  new_place: null
+  form: Grądzen
+  point: [5572, 9164]
+  trace:
+  - [5613, 9250]
+  - [5615, 9033]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-030
+  role: place
+  place: czarnybrod
+  new_place: null
+  form: Czarnybrod
+  point: [5618, 8746]
+  trace:
+  - [5677, 8911]
+  - [5678, 8646]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-032
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szetliwek
+  point: [5542, 8619]
+  trace:
+  - [5587, 8758]
+  - [5591, 8506]
+  height: 40
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-034
+  role: place
+  place: szetlew
+  new_place: null
+  form: Szetliwo
+  point: [5471, 8624]
+  trace:
+  - [5518, 8741]
+  - [5523, 8524]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-036
+  role: place
+  place: skokum
+  new_place: null
+  form: Skokom
+  point: [5296, 8735]
+  trace:
+  - [5332, 8747]
+  - [5333, 8513]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-038
+  role: place
+  place: kopojno
+  new_place: null
+  form: Kopoyno
+  point: [5278, 8656]
+  trace:
+  - [5272, 8645]
+  - [5276, 8427]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: colberg1827-040
+  role: place
+  place: swiatniki
+  new_place: null
+  form: Swiątniki
+  point: [5377, 8521]
+  trace:
+  - [5354, 8603]
+  - [5557, 8446]
+  height: 60
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null

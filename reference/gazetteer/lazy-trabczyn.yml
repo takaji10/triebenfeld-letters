@@ -78,6 +78,24 @@ maps:
   form: Łazy
   note: null
   label: chrzanowski1858-025
+- map: wreschen1901
+  form: Łazy
+  note: null
+  label: wreschen1901-076
+- map: wreschen1901
+  form: Vw.
+  note: null
+  label: wreschen1901-078
+  feature: folwark
+- map: colberg1827
+  form: Łazy
+  note: null
+  label: colberg1827-022
+- map: vonpfau1770
+  form: '-'
+  note: null
+  label: vonpfau1770-056
+  feature: mill
 footnotes:
 - n: 36
   text: Breyer, "Deutsche Gaue in Mittelpolen," 39

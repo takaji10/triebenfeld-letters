@@ -1,5 +1,5 @@
 # The editor's marks on the map zagorowo1799, from the labelling page, imported from
-# labels_zagorowo1799_20261127-2133.json on 2026-11-28 by pipeline/maps/import_labels.py.
+# merged_zagorowo1799.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: zagorowo1799
@@ -40,6 +40,70 @@ labels:
   - [7402, 8486]
   height: 360
   shows: town
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: zagorowo1799-005
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4179, 8685]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: zagorowo1799-006
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4153, 8820]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: zagorowo1799-007
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4093, 8926]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: zagorowo1799-008
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [4186, 8926]
+  trace: null
+  height: null
+  shows: null
   note: null
   refs: null
   letter: null

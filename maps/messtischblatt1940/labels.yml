@@ -1,5 +1,5 @@
 # The editor's marks on the map messtischblatt1940, from the labelling page, imported from
-# labels_messtischblatt1940_20261212-1720.json on 2026-12-13 by pipeline/maps/import_labels.py.
+# merged_messtischblatt1940.json on 2026-12-18 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
 map: messtischblatt1940
@@ -128,7 +128,6 @@ labels:
   - [12440, 5528]
   height: 60
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -136,6 +135,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: messtischblatt1940-019
   role: place
   place: kirchol
@@ -165,7 +165,6 @@ labels:
   - [16250, 10887]
   height: 80
   shows: colony
-  printed: true
   note: null
   refs: null
   letter: null
@@ -173,6 +172,7 @@ labels:
   to: null
   n: null
   skipped: null
+  printed: true
 - id: messtischblatt1940-023
   role: place
   place: ludwigslust
@@ -466,7 +466,7 @@ labels:
   - [10485, 8981]
   - [11000, 8984]
   height: 60
-  shows: village
+  shows: hamlet
   note: null
   refs: null
   letter: null
@@ -1018,24 +1018,6 @@ labels:
   to: null
   n: null
   skipped: null
-- id: messtischblatt1940-117
-  role: place
-  place: wielki-bor-obreb
-  new_place: null
-  form: Wlk. Bor
-  point: [17735, 12881]
-  trace:
-  - [17259, 13007]
-  - [18214, 13014]
-  height: 80
-  shows: forest
-  note: null
-  refs: null
-  letter: null
-  from: null
-  to: null
-  n: null
-  skipped: null
 - id: messtischblatt1940-119
   role: place
   place: studzianka
@@ -1101,6 +1083,1064 @@ labels:
   - [12748, 6403]
   height: 80
   shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-126
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [16130, 11002]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-127
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [22297, 9138]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-128
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [17068, 10208]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-129
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8274, 8942]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-130
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [15834, 8438]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-131
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [12879, 8858]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-132
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [18423, 6155]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-133
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [14404, 6928]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-134
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [13030, 6656]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-135
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [9139, 5585]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-137
+  role: place
+  place: rogal
+  new_place: null
+  form: G. Rogal
+  point: [11901, 3596]
+  trace:
+  - [11945, 3638]
+  - [12154, 3635]
+  height: 60
+  shows: settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: messtischblatt1940-138
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [15536, 4297]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-139
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [14971, 3838]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-140
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [14949, 3730]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-141
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [14760, 3724]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-142
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [16231, 3941]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-143
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [16426, 3624]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-144
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [16501, 3619]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-145
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [16390, 3785]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-146
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [19024, 4194]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-147
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [19730, 4517]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-149
+  role: place
+  place: anielewo
+  new_place: null
+  form: '-'
+  point: [10254, 10610]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-151
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [16547, 9664]
+  trace:
+  - [16343, 9481]
+  - [16540, 9473]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-153
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: '-'
+  point: [16532, 10642]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-155
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: '-'
+  point: [18455, 8766]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-157
+  role: place
+  place: michalinow-olesnicki
+  new_place: null
+  form: '-'
+  point: [15160, 7459]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-158
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [15164, 7506]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-160
+  role: place
+  place: trabczyn
+  new_place: null
+  form: '-'
+  point: [19483, 7024]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-162
+  role: place
+  place: tarszewo
+  new_place: null
+  form: '-'
+  point: [22261, 3450]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-164
+  role: place
+  place: olchowo
+  new_place: null
+  form: '-'
+  point: [19824, 2802]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-166
+  role: place
+  place: jamnica
+  new_place: null
+  form: Iamnica
+  point: [14533, 2406]
+  trace:
+  - [14297, 2390]
+  - [14846, 2392]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-168
+  role: place
+  place: mlocin
+  new_place: null
+  form: Młocin
+  point: [12936, 2107]
+  trace:
+  - [12647, 2075]
+  - [13187, 2074]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-170
+  role: place
+  place: plociczne-moczydla
+  new_place: null
+  form: Płociczne Moczydła
+  point: [15307, 1790]
+  trace:
+  - [15050, 1763]
+  - [15608, 1759]
+  - [15048, 1863]
+  - [15552, 1861]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-172
+  role: place
+  place: krzyzowe-jeziorko
+  new_place: null
+  form: Krzyzowe Jeziorko
+  point: [16669, 2520]
+  trace:
+  - [16424, 2462]
+  - [16910, 2456]
+  - [16420, 2630]
+  - [16870, 2620]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-174
+  role: place
+  place: kruszyniak
+  new_place: null
+  form: Kruszyniak
+  point: [16016, 3014]
+  trace:
+  - [15765, 2993]
+  - [16313, 2993]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-176
+  role: place
+  place: maleniec
+  new_place: null
+  form: Maleniec
+  point: [14415, 3129]
+  trace:
+  - [14260, 3208]
+  - [14550, 3210]
+  - [14550, 3211]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-177
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [16566, 3762]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-178
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [15241, 3667]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-180
+  role: place
+  place: szubianka
+  new_place: null
+  form: Szubianka
+  point: [14198, 4146]
+  trace:
+  - [13808, 4212]
+  - [14562, 4210]
+  height: 60
+  shows: forest
+  note: Possibly Zagórów Forest?
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-182
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: '-'
+  point: [17943, 10507]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-184
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: '-'
+  point: [16470, 10568]
+  trace: null
+  height: null
+  shows: school
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-186
+  role: place
+  place: grabina
+  new_place: null
+  form: '-'
+  point: [16510, 9710]
+  trace: null
+  height: null
+  shows: school
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-188
+  role: place
+  place: malgorzatow
+  new_place: null
+  form: Fw. Małgorzatów
+  point: [10979, 6902]
+  trace:
+  - [10799, 6814]
+  - [11210, 6814]
+  height: 60
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: messtischblatt1940-190
+  role: place
+  place: lukom
+  new_place: null
+  form: '-'
+  point: [11773, 7646]
+  trace: null
+  height: null
+  shows: distillery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-192
+  role: place
+  place: zdzary
+  new_place: null
+  form: Nadl. Zdżary
+  point: [7916, 6126]
+  trace:
+  - [7754, 6055]
+  - [8115, 6059]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-193
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [8577, 6377]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-195
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: '-'
+  point: [9665, 4475]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-197
+  role: place
+  place: wrabczynkowskie-holendry
+  new_place: null
+  form: '-'
+  point: [8837, 3742]
+  trace: null
+  height: null
+  shows: school
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-199
+  role: place
+  place: kolonia-bialobrzeg
+  new_place: null
+  form: Kol. Białobrzeg
+  point: [6990, 2980]
+  trace:
+  - [6675, 2957]
+  - [7256, 2952]
+  height: 80
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: messtischblatt1940-201
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: Orlin Duża
+  point: [16450, 14080]
+  trace:
+  - [16180, 14027]
+  - [16717, 14027]
+  height: 100
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-203
+  role: place
+  place: orlina-duza
+  new_place: null
+  form: '-'
+  point: [17057, 13774]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-205
+  role: place
+  place: szetlewek
+  new_place: null
+  form: '-'
+  point: [21691, 8918]
+  trace: null
+  height: null
+  shows: school
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-209
+  role: place
+  place: szetlewek
+  new_place: null
+  form: M.m.
+  point: [20981, 8493]
+  trace:
+  - [20842, 8567]
+  - [20975, 8565]
+  - [20975, 8564]
+  height: 80
+  shows: mill
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-211
+  role: place
+  place: jeziorko
+  new_place: null
+  form: Jeziorko
+  point: [14181, 4845]
+  trace:
+  - [14165, 4797]
+  - [14392, 4787]
+  height: 60
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-213
+  role: place
+  place: wrabczyn
+  new_place: null
+  form: Fw.
+  point: [13240, 3591]
+  trace:
+  - [13256, 3626]
+  - [13377, 3619]
+  height: 60
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-215
+  role: place
+  place: kopojno
+  new_place: null
+  form: '-'
+  point: [21232, 3915]
+  trace: null
+  height: null
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-217
+  role: place
+  place: kopojno
+  new_place: null
+  form: Fw.
+  point: [20938, 3933]
+  trace:
+  - [20999, 3961]
+  - [21105, 3956]
+  height: 60
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-219
+  role: place
+  place: kopojno
+  new_place: null
+  form: '-'
+  point: [21355, 3817]
+  trace: null
+  height: null
+  shows: distillery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-220
+  role: windmill
+  place: null
+  new_place: null
+  form: ''
+  point: [21199, 4498]
+  trace: null
+  height: null
+  shows: null
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-222
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Cg.
+  point: [20147, 6553]
+  trace: null
+  height: 80
+  shows: brickworks
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: messtischblatt1940-224
+  role: place
+  place: kapelusz
+  new_place: null
+  form: Kapelusz
+  point: [15351, 2981]
+  trace:
+  - [15175, 2963]
+  - [15480, 2960]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: messtischblatt1940-226
+  role: place
+  place: pyzdry
+  new_place: null
+  form: Peisern (Pyzdry)
+  point: [1985, 3775]
+  trace: null
+  height: 140
+  shows: town
   note: null
   refs: null
   letter: null
