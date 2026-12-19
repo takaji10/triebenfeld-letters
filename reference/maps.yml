@@ -748,3 +748,561 @@ maps:
     tiles_repo: triebenfeld-maps-2    # the second tile repository (the first is near 1 GB); pipeline/maps/common.py
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/trojwiorstowkiloc/info.json"
     in_project: true
+  chrusciki1873:
+    cited_as: "Chruściki 1873"
+    year: 1873
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9940). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Kopija. Plan zemel postupivsich v sobstvennost krestjan selenija Adelchov, Kalisskoj gubernii, Slupeckago uezda, gminy Emiliengajm"
+    title_en: "Copy. Plan of the lands that passed into the ownership of the peasants of the village of Adelchov [Adelhof, now Chruściki], Kalisz governorate, Słupca uezd, gmina Emilienheim"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9940"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29705896"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9940.jpg'
+    width: 3500
+    height: 3226
+    crop: [28, 20, 3260, 3006]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/chrusciki1873/info.json"
+    in_project: false
+  chrusciki1869:
+    cited_as: "Chruściki 1869"
+    year: 1869
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9941). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan kolonii Adelchov, sostajscej v Kalisskoj gubernii, Slupeckago uezda, gminy Emiliengajm"
+    title_en: "Plan of the colony Adelchov [Adelhof, now Chruściki], Kalisz governorate, Słupca uezd, gmina Emilienheim"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9941"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29705913"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9941.jpg'
+    width: 3500
+    height: 2609
+    crop: [52, 32, 3396, 2129]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/chrusciki1869/info.json"
+    in_project: false
+  drzewce1900a:
+    cited_as: "Drzewce 1900a"
+    year: 1900
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9982). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan zemel priobretaemych tovariscestvom krestjan selenija Drzevce, Kalisskoj gubernii, Slupeckago uezda"
+    title_en: "Plan of the lands acquired by the partnership of peasants of the village of Drzewce, Kalisz governorate, Słupca uezd"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9982"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29715692"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9982.jpg'
+    width: 4308
+    height: 2656
+    crop: [24, 0, 4248, 2560]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1900a/info.json"
+    in_project: false
+  drzewce1900b:
+    cited_as: "Drzewce 1900b"
+    year: 1900
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9983). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan zemel postupivsich v sobstvennost krestjan selenija Drzevce, Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica"
+    title_en: "Plan of the lands that passed into the ownership of the peasants of the village of Drzewce, Kalisz governorate, Słupca uezd, gmina Oleśnica"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9983"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29715735"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9983.jpg'
+    width: 3505
+    height: 3262
+    crop: [0, 24, 3325, 3238]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1900b/info.json"
+    in_project: false
+  drzewce1890a:
+    cited_as: "Drzewce 1890a"
+    year: 1890
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9984). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan łąki zwanej ”Malinice” należącej do dóbr Drzewce, w gubernii Kaliskiej, powiecie Słupeckim położonych"
+    title_en: "Plan of the meadow called \"Malinice\", belonging to the estate of Drzewce, Kalisz governorate, Słupca uezd"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9984"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29715786"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9984.jpg'
+    width: 3500
+    height: 3098
+    crop: [36, 44, 3424, 2590]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1890a/info.json"
+    in_project: false
+  drzewce1890b:
+    cited_as: "Drzewce 1890b"
+    year: 1890
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9985). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan selenija Drzevce, Kalisskoj gubernii, Slupeckago uezda, gminy Emiliengajm"
+    title_en: "Plan of the village of Drzewce, Kalisz governorate, Słupca uezd, gmina Emilienheim"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9985"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29716241"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9985.jpg'
+    width: 3500
+    height: 2493
+    crop: [40, 24, 3428, 2149]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1890b/info.json"
+    in_project: false
+  drzewce1868:
+    cited_as: "Drzewce 1868"
+    year: 1868
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9986). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Kopija plana krestijanskich pastbisc selenija Drzevce, Kalisskoj gubernii, Slupeckago uezda, gminy Emiliengejm"
+    title_en: "Copy of the plan of the peasant pastures of the village of Drzewce, Kalisz governorate, Słupca uezd, gmina Emilienheim"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9986"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/30152115"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9986.jpg'
+    width: 3500
+    height: 2900
+    crop: [44, 44, 3408, 2632]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1868/info.json"
+    in_project: false
+  gradzyn1872a:
+    cited_as: "Grądzeń 1872a"
+    year: 1872
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9995). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is the first of two scans of the unit.
+    title: "Plan zemel postupivsich v sobstvennost krestjan selenija Grondzeń, v Kalisskoj gubernii, Slupeckom uezde, gminie Emiliengajm, po dobrovolnoj sdelke ot 7 nojabrja 1872 goda"
+    title_en: "Plan of the lands that passed into the ownership of the peasants of the village of Grądzeń, by voluntary deal of 7 November 1872, Kalisz governorate, Słupca uezd, gmina Emilienheim"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9995"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29717764"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9995(1).jpg'
+    width: 3500
+    height: 3004
+    crop: [28, 28, 3436, 2564]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/gradzyn1872a/info.json"
+    in_project: false
+  gradzyn1872b:
+    cited_as: "Grądzeń 1872b"
+    year: 1872
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_9995). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is the second of two scans of the unit.
+    title: "Plan zemel postupivsich v sobstvennost krestjan selenija Grondzeń, v Kalisskoj gubernii, Slupeckom uezde, gminie Emiliengajm, po dobrovolnoj sdelke ot 7 nojabrja 1872 goda"
+    title_en: "Plan of the lands that passed into the ownership of the peasants of the village of Grądzeń, by voluntary deal of 7 November 1872, Kalisz governorate, Słupca uezd, gmina Emilienheim"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/9995"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29717764"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_9995(2).jpg'
+    width: 3500
+    height: 3334
+    crop: [32, 32, 3432, 3098]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/gradzyn1872b/info.json"
+    in_project: false
+  kopojno1910a:
+    cited_as: "Kopojno 1910a"
+    year: 1910
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10030). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is the first of two scans of the unit.
+    title: "Plan pastbisca postupivsago po objazatelnomu razdelu v sobstvennost krestjan selenija Kopojno, Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica"
+    title_en: "Plan of a pasture that passed into the ownership of the peasants of the village of Kopojno by compulsory division, Kalisz governorate, Słupca uezd, gmina Oleśnica"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10030"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727942"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10030(1).jpg'
+    width: 3500
+    height: 3036
+    crop: [36, 32, 3424, 2636]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1910a/info.json"
+    in_project: false
+  kopojno1910b:
+    cited_as: "Kopojno 1910b"
+    year: 1910
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10030). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is the second of two scans of the unit (a sheet of notes).
+    title: "Plan pastbisca postupivsago po objazatelnomu razdelu v sobstvennost krestjan selenija Kopojno, Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica"
+    title_en: "Plan of a pasture that passed into the ownership of the peasants of the village of Kopojno by compulsory division, Kalisz governorate, Słupca uezd, gmina Oleśnica"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10030"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727942"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10030(2).jpg'
+    width: 2709
+    height: 3635
+    crop: [44, 44, 2633, 3419]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1910b/info.json"
+    in_project: false
+  kopojno1910c:
+    cited_as: "Kopojno 1910c"
+    year: 1910
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10031). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Kopija. Plan zemel postupivsich v sobstvennost krestjan selenija Kopojno, Kalisskoj gubernii, Slupeckago uezda gminy Olesnica, po dobrovolnoj sdelke zakljucennoj 22 I 1910 goda za obmen casti osnovnago nadela"
+    title_en: "Copy. Plan of the lands that passed into the ownership of the peasants of the village of Kopojno, gmina Oleśnica, by the voluntary deal concluded on 22 January 1910 in exchange for part of the basic allotment"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10031"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727956"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10031.jpg'
+    width: 3500
+    height: 2941
+    crop: [32, 28, 3436, 2525]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1910c/info.json"
+    in_project: false
+  kopojno1869:
+    cited_as: "Kopojno 1869"
+    year: 1869
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10032). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is the only scan of the unit so far: marked (1), a second may exist.
+    title: "Kopija. Plan krestjanskich nadelov selenija Kopojno, Kalisskoj gubernii, Slupeckago uezda, gminy Emiliengajm"
+    title_en: "Copy. Plan of the peasant allotments of the village of Kopojno, Kalisz governorate, Słupca uezd, gmina Emilienheim"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10032"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727977"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10032(1).jpg'
+    width: 3701
+    height: 5497
+    crop: [0, 0, 3501, 5293]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1869/info.json"
+    in_project: false
+  koszelewskalaka1876:
+    cited_as: "Koszelewska Łąka 1876"
+    year: 1876
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10036). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan zemel postupivsich v sobstvennost krestjan selenija Koselevskaja Lonka, Kalisskoj gubernii, Slupeckago uezda, gminy Trombcinskoj"
+    title_en: "Plan of the lands that passed into the ownership of the peasants of the village of Koszelewska Łąka, Kalisz governorate, Słupca uezd, gmina Trąbczyn"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10036"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29728503"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10036.jpg'
+    width: 3694
+    height: 3602
+    crop: [0, 0, 3464, 3402]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/koszelewskalaka1876/info.json"
+    in_project: false
+  lazinsk1876:
+    cited_as: "Łazińsk 1876"
+    year: 1876
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10063). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan zemel postupivsich v sobstvennost krestjan kolonii Laziniskoj, Trombcinskoj gminy, Slupeckago uezda, Kalisskoj gubernii"
+    title_en: "Plan of the lands that passed into the ownership of the peasants of the colony Łazińsk, gmina Trąbczyn, Słupca uezd, Kalisz governorate"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10063"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29733594"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10063.jpg'
+    width: 3057
+    height: 3652
+    crop: [20, 24, 3033, 3236]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/lazinsk1876/info.json"
+    in_project: false
+  swiatniki1900a:
+    cited_as: "Świątniki 1900a"
+    year: 1900
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10168). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Kopija. Plan zemel postupivsich v sobstvennost krestjan po dobrovolnoj sdelke selenija Sviontniki, gminy Olesnica, Slupeckago uezda, Kalisskoj gubernii"
+    title_en: "Copy. Plan of the lands that passed into the ownership of the peasants of the village of Świątniki by voluntary deal, gmina Oleśnica, Słupca uezd, Kalisz governorate"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10168"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770372"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10168.jpg'
+    width: 3500
+    height: 3281
+    crop: [28, 28, 3436, 2881]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1900a/info.json"
+    in_project: false
+  swiatniki1900b:
+    cited_as: "Świątniki 1900b"
+    year: 1900
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10169). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan granic zemel postupivsich v sobstvennost krestjan po dobrovolnoj sdelke selenija Sviontniki, gminy Olesnica, Slupeckago uezda, Kalisskoj gubernii"
+    title_en: "Plan of the boundaries of the lands that passed into the ownership of the peasants of the village of Świątniki by voluntary deal, gmina Oleśnica, Słupca uezd, Kalisz governorate"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10169"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770379"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10169.jpg'
+    width: 3500
+    height: 2827
+    crop: [36, 40, 3432, 2375]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1900b/info.json"
+    in_project: false
+  swiatniki1893a:
+    cited_as: "Świątniki 1893a"
+    year: 1893
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10170). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is sheet I of the unit (three scans).
+    title: "List I. Kopija okrużnoj meżi plana zemel postupivsich v sobstvennost krestjan selenija Sviontniki, Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica"
+    title_en: "Sheet I. Copy of the circuit boundary of the plan of the lands that passed into the ownership of the peasants of the village of Świątniki, Kalisz governorate, Słupca uezd, gmina Oleśnica"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10170"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770430"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10170(1).jpg'
+    width: 3500
+    height: 2964
+    crop: [72, 76, 3256, 2672]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893a/info.json"
+    in_project: false
+  swiatniki1893b:
+    cited_as: "Świątniki 1893b"
+    year: 1893
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10170). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is sheet II of the unit (three scans).
+    title: "List I. Kopija okrużnoj meżi plana zemel postupivsich v sobstvennost krestjan selenija Sviontniki, Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica"
+    title_en: "Sheet II. Copy of the circuit boundary of the plan of the lands that passed into the ownership of the peasants of the village of Świątniki, Kalisz governorate, Słupca uezd, gmina Oleśnica"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10170"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770430"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10170(2).jpg'
+    width: 3500
+    height: 3031
+    crop: [28, 32, 3424, 2791]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893b/info.json"
+    in_project: false
+  swiatniki1893c:
+    cited_as: "Świątniki 1893c"
+    year: 1893
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10170). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    # This file is sheet III of the unit (three scans).
+    title: "List I. Kopija okrużnoj meżi plana zemel postupivsich v sobstvennost krestjan selenija Sviontniki, Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica"
+    title_en: "Sheet III. Copy of the circuit boundary of the plan of the lands that passed into the ownership of the peasants of the village of Świątniki, Kalisz governorate, Słupca uezd, gmina Oleśnica"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10170"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770430"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10170(3).jpg'
+    width: 3500
+    height: 3087
+    crop: [32, 28, 3436, 2855]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893c/info.json"
+    in_project: false
+  garbin1896:
+    cited_as: "Garbin 1896"
+    year: 1896
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10176). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan prodannago lesa Garbin v imenii Trombcin, Slupeckago uezda, Kalisskoj gubernii"
+    title_en: "Plan of the sold forest Garbin in the estate of Trąbczyn, Słupca uezd, Kalisz governorate"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10176"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29773766"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10176.jpg'
+    width: 4903
+    height: 3463
+    crop: [16, 12, 4863, 3275]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/garbin1896/info.json"
+    in_project: false
+  wypalanki1896:
+    cited_as: "Wypalanki 1896"
+    year: 1896
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10177). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan zemli s lesom Vypaljunki imenija Trombcin D, Slupeckago uezda, Kalisskoj gubernii"
+    title_en: "Plan of the land with the forest Wypalanki [\"Vypaljunki\"] of the estate of Trąbczyn D[óbr], Słupca uezd, Kalisz governorate"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10177"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29773780"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10177.jpg'
+    width: 3837
+    height: 3472
+    crop: [32, 12, 3793, 3280]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/wypalanki1896/info.json"
+    in_project: false
+  wlodzimirow1896:
+    cited_as: "Włodzimirów 1896"
+    year: 1896
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10196). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Plan zemel folwarka Vlodzimirov, gminy Trombcin, Slupeckago uezda, Kalisskoj gubernii"
+    title_en: "Plan of the lands of the folwark Włodzimirów, gmina Trąbczyn, Słupca uezd, Kalisz governorate"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10196"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29785846"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10196.jpg'
+    width: 3500
+    height: 2884
+    crop: [24, 28, 3452, 2504]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/wlodzimirow1896/info.json"
+    in_project: false
+  zagorow1871:
+    cited_as: "Zagórów 1871"
+    year: 1871
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10199). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Mappa granicy odnowionej podług mapp z roku 1824 przez Wrąbczynek, a z roku 1830 przez Zagórów okazanych pomiędzy osadą Zagórów a wsią Wrąbczynek, powiat Słupecki, gubernia Warszawska"
+    title_en: "Map of the boundary renewed from the maps of 1824 (shown through Wrąbczynek) and of 1830 (shown through Zagórów) between the osada Zagórów and the village Wrąbczynek, Słupca powiat, Warsaw governorate"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10199"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29785990"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10199.jpg'
+    width: 3500
+    height: 1751
+    crop: [44, 28, 3416, 1339]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/zagorow1871/info.json"
+    in_project: false
+  zagorow1875:
+    cited_as: "Zagórów 1875"
+    year: 1875
+    kind: estate
+    # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
+    # 39_98_0_-_10205). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
+    # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
+    title: "Pierworys pomiaru osady Zagurowa położonej w guberni Kaliskiej, powiecie Słupeckim"
+    title_en: "First survey (\"Pierworys pomiaru\") of the osada Zagórów, in the Kalisz governorate, Słupca powiat"
+    holder: "Archiwum Państwowe w Łodzi"
+    fond: "Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)"
+    reference: "39/98/0/-/10205"
+    url: "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29786319"
+    orientation: north-up    # not checked
+    view_rotation: 0
+    original: 'C:/Users/Tersnaus/Downloads/Maps to add/39_98_0_-_10205.jpg'
+    width: 3500
+    height: 3455
+    crop: [36, 20, 3268, 3247]    # the digitiser's black footer, colour bar and edges left out
+    tiles_repo: triebenfeld-maps-2
+    tiles: "https://takaji10.github.io/triebenfeld-maps-2/zagorow1875/info.json"
+    in_project: false
