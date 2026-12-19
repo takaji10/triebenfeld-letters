@@ -1,5 +1,5 @@
 # The headstones of the cemetery at Orlina Duża, as the survey reads them -
-# nothing tidied (docs/CEMETERIES_PLAN.md, section 2). A `gid:` is the
+# nothing tidied (docs/CEMETERIES_PLAN.md, section 2). A `gid:` (the Gramps ID of the person in the Zelmer tree, corrected 2026-12-19 from the survey's own numbers) is the
 # survey's genealogical identifier (the editor: kept); the survey's figure
 # references are left out.
 - name: "?"
@@ -165,19 +165,16 @@
   born: "[01?].12.1891"
   died: "[?]"
 - name: "Zellmer, August"
-  gid: "166"
-  person: "I2955"
+  gid: "I2955"
   born: "05.06.1851"
   died: "13.05.1923"
   note: '"Unser lieber Vater"'
 - name: "Zellmer, Bertha"
-  gid: "326"
-  person: "I3614"
+  gid: "I3614"
   born: "18.01.1882"
   died: "26.11.1927"
 - name: "Zellmer, Christine"
-  gid: "167"
-  person: "I3543"
+  gid: "I3543"
   born: "21.03.1856"
   died: "20.03.1925"
   note: '"Unsere liebe Mutter"'

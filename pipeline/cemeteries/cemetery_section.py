@@ -16,6 +16,7 @@ the same table on both language pages, the asterisked numbers kept as genealogic
 """
 import html
 import os
+import re
 
 import yaml
 
@@ -90,9 +91,9 @@ def section_lines(c, lang):
             name = h['name']
             if h.get('gid'):
                 gid = html.escape(str(h['gid']), quote=False)
-                if h.get('person'):
-                    # the survey's identifier, linked to that person in the Zelmer tree (`person:` is the tree's id)
-                    href = "{{ '/genealogy/zelmer/#/person/" + h['person'] + "' | relative_url }}"
+                if re.fullmatch(r'I\d+', str(h['gid'])):
+                    # the Gramps ID of the person, linked to their page in the Zelmer tree
+                    href = "{{ '/genealogy/zelmer/#/person/" + h['gid'] + "' | relative_url }}"
                     gid = f'<a href="{href}" title="{{{{ t.cem_gid_link }}}}">{gid}</a>'
                 name += f'<sup class="cem-gid">{gid}</sup>'
             cells = [name, h.get('born', ''), h.get('died', ''), h.get('note', '')]

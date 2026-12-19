@@ -63,7 +63,7 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 <tr><td>?</td><td></td><td></td><td>Unreadable</td></tr>
 <tr><td>?, Sch[?]</td><td></td><td></td><td>metal nameplate that has severely rusted</td></tr>
 <tr><td>[Schmie?], [?]a</td><td>06.04.188[2?]</td><td>14.11.19[??]</td><td></td></tr>
-<tr><td>Celmer, Rudolf<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3246' | relative_url }}" title="{{ t.cem_gid_link }}">313</a></sup></td><td>12.10.1870</td><td>22.02.1927</td><td></td></tr>
+<tr><td>Celmer, Rudolf<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3246' | relative_url }}" title="{{ t.cem_gid_link }}">I3246</a></sup></td><td>12.10.1870</td><td>22.02.1927</td><td></td></tr>
 <tr><td>Hefke, Irene</td><td>27.07.1934</td><td>15.[?].193[6?]</td><td></td></tr>
 <tr><td>Hefke, Robert</td><td>01.08.1866</td><td>23[?].04.1939</td><td></td></tr>
 <tr><td>Heider, Wilhelmine geb. Minch</td><td>27.05.1872</td><td>18.02.1929</td><td></td></tr>
