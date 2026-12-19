@@ -120,8 +120,6 @@ The original cantor's house still stands and is located across the road from the
 </table>
 </div>
 
-<p class="lit-caveat">{{ t.cem_gid_note }}</p>
-
 </section>
 
 {% include place-maps.html %}

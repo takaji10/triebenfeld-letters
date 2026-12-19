@@ -101,8 +101,6 @@ def section_lines(c, lang):
                 cells[-1] += ' — <a class="cem-fn" href="#cem-sources">{{ t.cem_sources_h2 }}</a>'
             L.append('<tr>' + ''.join(f'<td>{v}</td>' for v in cells) + '</tr>')
         L += ['</tbody>', '</table>', '</div>', '']
-    if c['has_gid']:
-        L += ['<p class="lit-caveat">{{ t.cem_gid_note }}</p>', '']
     if c.get('sources'):
         L += ['<div class="cem-sources" id="cem-sources">', '<h3>{{ t.cem_sources_h2 }}</h3>', '<ul>']
         for s in c['sources']:

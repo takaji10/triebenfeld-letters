@@ -134,8 +134,6 @@ Village southwest of Łazy. Michalinów Trąbczyński was first mentioned as *Ch
 </table>
 </div>
 
-<p class="lit-caveat">{{ t.cem_gid_note }}</p>
-
 </section>
 
 {% include place-maps.html %}

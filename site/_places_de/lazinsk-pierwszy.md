@@ -56,8 +56,6 @@ Village south of Łazy, the area of the former Trąbczyńskie Stare Olędry. One
 </table>
 </div>
 
-<p class="lit-caveat">{{ t.cem_gid_note }}</p>
-
 <div class="cem-sources" id="cem-sources">
 <h3>{{ t.cem_sources_h2 }}</h3>
 <ul>

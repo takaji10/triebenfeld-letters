@@ -120,8 +120,6 @@ Das ursprüngliche Kantorenhaus steht noch und liegt gegenüber dem Friedhof, se
 </table>
 </div>
 
-<p class="lit-caveat">{{ t.cem_gid_note }}</p>
-
 </section>
 
 {% include place-maps.html %}

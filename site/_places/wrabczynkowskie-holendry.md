@@ -83,8 +83,6 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 </table>
 </div>
 
-<p class="lit-caveat">{{ t.cem_gid_note }}</p>
-
 </section>
 
 {% include place-maps.html %}
