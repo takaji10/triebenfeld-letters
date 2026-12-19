@@ -62,7 +62,7 @@ Village southwest of Łazy. Michalinów Trąbczyński was first mentioned as *Ch
 <tr><td>Bu*, ?</td><td></td><td></td><td></td></tr>
 <tr><td>Bürger, Alma geb. Schwarz</td><td>1911</td><td>1933</td><td></td></tr>
 <tr><td>Bürger, Heinrich</td><td>1906</td><td>1936</td><td></td></tr>
-<tr><td>Celmer, Amandus (604)</td><td>[1?].04.1924</td><td>[14?].12.1925</td><td></td></tr>
+<tr><td>Celmer, Amandus<sup class="cem-gid">604</sup></td><td>[1?].04.1924</td><td>[14?].12.1925</td><td></td></tr>
 <tr><td>Diesterhöft, [?]nja geb. Bürger</td><td>190[?]</td><td>1933</td><td></td></tr>
 <tr><td>Frommel, Juliana</td><td>24.07.1842</td><td>10.08.1929</td><td>"Mutter grosz und Schwiger"</td></tr>
 <tr><td>Giebel, *hart</td><td>26.12.1921</td><td>28.12.1921</td><td></td></tr>
@@ -129,7 +129,7 @@ Village southwest of Łazy. Michalinów Trąbczyński was first mentioned as *Ch
 <tr><td>Winterfeld, Johan</td><td></td><td>10.08.1922</td><td>"gest. … im alter von 74 Jahre."</td></tr>
 <tr><td>Winterfelt, Daniel</td><td></td><td>15.07.1914</td><td>"gest. ... im alter von 37 Jahren und verlebt emit der Ehe 7 Jahre"</td></tr>
 <tr><td>Zache, Julius & Zache, Hermann</td><td>08.26.1885 / 30.12.1921</td><td>01.06.1941 / 2.02.1940</td><td>"mein lieber Mann unser Guter Vater" / "Sohn und Bruder"</td></tr>
-<tr><td>Zelmer, Natalie geb. Glüg (316)</td><td>07.06.1879</td><td>17.10.1921</td><td>"Sie hat hinter lasse ihr ehe Mann A Zelmer (315) m 10 Kr. 5 Sn. 5 Tr."</td></tr>
+<tr><td>Zelmer, Natalie geb. Glüg<sup class="cem-gid">316</sup></td><td>07.06.1879</td><td>17.10.1921</td><td>"Sie hat hinter lasse ihr ehe Mann A Zelmer (315) m 10 Kr. 5 Sn. 5 Tr."</td></tr>
 </tbody>
 </table>
 </div>

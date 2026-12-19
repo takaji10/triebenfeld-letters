@@ -51,7 +51,7 @@ Village south of Łazy, the area of the former Trąbczyńskie Stare Olędry. One
 <tr><td>Hohm, Christine</td><td>1846</td><td>04.05.1921</td><td></td></tr>
 <tr><td>Haupt, August</td><td>26.11.1853</td><td>05.03.1931</td><td></td></tr>
 <tr><td>Rosentreter, Gerhart</td><td>10.10.1940</td><td>05.11.1940</td><td></td></tr>
-<tr><td>Zellmer, Eduard (267)</td><td>27.01.1855</td><td>17.06.1915</td><td>"Er war Kantor 34 Jahre in Lazinsk"</td></tr>
+<tr><td>Zellmer, Eduard<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3041' | relative_url }}" title="{{ t.cem_gid_link }}">267</a></sup></td><td>27.01.1855</td><td>17.06.1915</td><td>"Er war Kantor 34 Jahre in Lazinsk"</td></tr>
 </tbody>
 </table>
 </div>

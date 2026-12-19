@@ -110,9 +110,9 @@ The original cantor's house still stands and is located across the road from the
 <tr><td>Stebner, Johann</td><td>18.06.1866</td><td>11.04.1934</td><td>"Mein treuer Gatte"</td></tr>
 <tr><td>Vogel, Julijanna</td><td>01.03.1859</td><td>22.04.1921</td><td></td></tr>
 <tr><td>Wilhelm</td><td>[01?].12.1891</td><td>[?]</td><td></td></tr>
-<tr><td>Zellmer, August (166)</td><td>05.06.1851</td><td>13.05.1923</td><td>"Unser lieber Vater"</td></tr>
-<tr><td>Zellmer, Bertha (326)</td><td>18.01.1882</td><td>26.11.1927</td><td></td></tr>
-<tr><td>Zellmer, Christine (167)</td><td>21.03.1856</td><td>20.03.1925</td><td>"Unsere liebe Mutter"</td></tr>
+<tr><td>Zellmer, August<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I2955' | relative_url }}" title="{{ t.cem_gid_link }}">166</a></sup></td><td>05.06.1851</td><td>13.05.1923</td><td>"Unser lieber Vater"</td></tr>
+<tr><td>Zellmer, Bertha<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3614' | relative_url }}" title="{{ t.cem_gid_link }}">326</a></sup></td><td>18.01.1882</td><td>26.11.1927</td><td></td></tr>
+<tr><td>Zellmer, Christine<sup class="cem-gid"><a href="{{ '/genealogy/zelmer/#/person/I3543' | relative_url }}" title="{{ t.cem_gid_link }}">167</a></sup></td><td>21.03.1856</td><td>20.03.1925</td><td>"Unsere liebe Mutter"</td></tr>
 <tr><td>Zerbe, Johann</td><td>16.05.1842</td><td>20.08.1907</td><td></td></tr>
 <tr><td>Zimmer, [?]</td><td>[?]</td><td>27.01.[?]</td><td></td></tr>
 <tr><td>Zobel, Henrijete</td><td></td><td>2[?].02.192[4?]</td><td></td></tr>

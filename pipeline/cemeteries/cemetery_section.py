@@ -89,7 +89,12 @@ def section_lines(c, lang):
         for h in c['headstones']:
             name = h['name']
             if h.get('gid'):
-                name += f' ({h["gid"]})'
+                gid = html.escape(str(h['gid']), quote=False)
+                if h.get('person'):
+                    # the survey's identifier, linked to that person in the Zelmer tree (`person:` is the tree's id)
+                    href = "{{ '/genealogy/zelmer/#/person/" + h['person'] + "' | relative_url }}"
+                    gid = f'<a href="{href}" title="{{{{ t.cem_gid_link }}}}">{gid}</a>'
+                name += f'<sup class="cem-gid">{gid}</sup>'
             cells = [name, h.get('born', ''), h.get('died', ''), h.get('note', '')]
             if h.get('source'):
                 cells[-1] += ' — <a class="cem-fn" href="#cem-sources">{{ t.cem_sources_h2 }}</a>'

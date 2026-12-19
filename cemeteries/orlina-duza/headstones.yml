@@ -166,15 +166,18 @@
   died: "[?]"
 - name: "Zellmer, August"
   gid: "166"
+  person: "I2955"
   born: "05.06.1851"
   died: "13.05.1923"
   note: '"Unser lieber Vater"'
 - name: "Zellmer, Bertha"
   gid: "326"
+  person: "I3614"
   born: "18.01.1882"
   died: "26.11.1927"
 - name: "Zellmer, Christine"
   gid: "167"
+  person: "I3543"
   born: "21.03.1856"
   died: "20.03.1925"
   note: '"Unsere liebe Mutter"'

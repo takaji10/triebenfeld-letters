@@ -1267,6 +1267,8 @@ body[data-related="off"] .lit-related { display: none; }
 /* ---------------------------------------------------------- cemeteries */
 /* The headstones table (docs/CEMETERIES_PLAN.md): one row per headstone,
    the reading kept as the survey has it. */
+.cem-gid { font-size: .75em; margin-left: .15em; }
+.cem-gid a { text-decoration: none; }
 .cem-table-wrap { max-width: 62rem; margin: 1.6rem 0 0; overflow-x: auto; }
 .cem-table { border-collapse: collapse; font-size: .95rem; width: 100%; }
 .cem-table th, .cem-table td { text-align: left; vertical-align: top;
