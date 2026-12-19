@@ -53,6 +53,7 @@ def fmt(text):
 
 
 GAPS = {}
+PRINTED = {}   # unit slug -> printed-edition entries that stand in place of the holding in the archival list
 UNIT_OVR = {}   # unit slug -> fonds / date_span the unit.yml does not carry (reference/bibliography.yml)
 MAP_OVR = {}    # map slug -> holder / reference / url / maker / year the register does not carry
 
@@ -74,6 +75,10 @@ def sortkey(s):
     return s
 
 
+def sortkey_html(h):
+    return sortkey(re.sub(r'<[^>]+>', '', html.unescape(h)))
+
+
 def end(s):
     s = s.strip()
     return s if s[-1:] in '.?!' else s + '.'
@@ -93,6 +98,8 @@ def archival():
             u = yaml.safe_load(f)
         r = repos[u['repository']]
         key = (r['name_en'], r.get('city', ''))
+        if u['slug'] in PRINTED:
+            continue
         u = {**u, **UNIT_OVR.get(u['slug'], {})}
         fonds = ' '.join(str(u.get('fonds') or '').split())
         title = ' '.join(str(u.get('archive_title') or u.get('original_title') or '').split())
@@ -185,6 +192,8 @@ def build():
             problems.append(f'{kind}: the entry {s} in reference/bibliography.yml has no record any more')
     GAPS.clear()
     GAPS.update(b.get('gaps') or {})
+    PRINTED.clear()
+    PRINTED.update(b.get('printed_units') or {})
     UNIT_OVR.clear()
     UNIT_OVR.update(b.get('unit_details') or {})
     MAP_OVR.clear()
@@ -194,12 +203,13 @@ def build():
     known |= set(load('reference/maps.yml')['maps'])
     for s in sorted(set(UNIT_OVR) | set(MAP_OVR) - known):
         pass
-    for s in sorted((set(UNIT_OVR) | set(MAP_OVR)) - known):
+    for s in sorted((set(UNIT_OVR) | set(MAP_OVR) | set(PRINTED)) - known):
         problems.append(f'details: {s} in reference/bibliography.yml names no unit or map')
     for s in sorted(set(GAPS) - known):
         problems.append(f'gaps: {s} in reference/bibliography.yml names no source')
     author = b.get('own_author', '')
     lit_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('literature') or {}).items() if s in lit)]
+    lit_entries = sorted(lit_entries + [fmt(e) for es in PRINTED.values() for e in es], key=sortkey_html)
     press_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('press') or {}).items() if s in press)]
     own = [fmt(o['text'].replace('{author}', author)) + mark(o['id']) for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
     sections = [
