@@ -53,6 +53,8 @@ def fmt(text):
 
 
 GAPS = {}
+UNIT_OVR = {}   # unit slug -> fonds / date_span the unit.yml does not carry (reference/bibliography.yml)
+MAP_OVR = {}    # map slug -> holder / reference / url / maker / year the register does not carry
 
 
 def mark(*slugs):
@@ -91,6 +93,7 @@ def archival():
             u = yaml.safe_load(f)
         r = repos[u['repository']]
         key = (r['name_en'], r.get('city', ''))
+        u = {**u, **UNIT_OVR.get(u['slug'], {})}
         fonds = ' '.join(str(u.get('fonds') or '').split())
         title = ' '.join(str(u.get('archive_title') or u.get('original_title') or '').split())
         # Chicago, an archival item: title, date. Signature.
@@ -132,6 +135,7 @@ def maps():
     for slug, v in m.items():
         if not v.get('in_project'):
             continue
+        v = {**v, **MAP_OVR.get(slug, {})}
         maker = clean(v.get('maker'))
         title = ' '.join(str(v.get('title') or '').split())
         bits = []
@@ -181,9 +185,17 @@ def build():
             problems.append(f'{kind}: the entry {s} in reference/bibliography.yml has no record any more')
     GAPS.clear()
     GAPS.update(b.get('gaps') or {})
+    UNIT_OVR.clear()
+    UNIT_OVR.update(b.get('unit_details') or {})
+    MAP_OVR.clear()
+    MAP_OVR.update(b.get('map_details') or {})
     known = set(lit) | set(press) | {o['id'] for o in b.get('own') or []}
     known |= {yaml.safe_load(io.open(p, encoding='utf-8'))['slug'] for p in glob.glob(os.path.join(ROOT, 'units', '*', 'unit.yml'))}
     known |= set(load('reference/maps.yml')['maps'])
+    for s in sorted(set(UNIT_OVR) | set(MAP_OVR) - known):
+        pass
+    for s in sorted((set(UNIT_OVR) | set(MAP_OVR)) - known):
+        problems.append(f'details: {s} in reference/bibliography.yml names no unit or map')
     for s in sorted(set(GAPS) - known):
         problems.append(f'gaps: {s} in reference/bibliography.yml names no source')
     author = b.get('own_author', '')

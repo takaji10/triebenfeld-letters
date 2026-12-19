@@ -6,38 +6,56 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-59 open: 24 decision, 10 task, 16 claude, 9 waiting.
+60 open: 1 question, 24 decision, 10 task, 16 claude, 9 waiting.
 
 ## The bibliography (2026-12-19)
 
-- [ ] **Hand over your earlier bibliography to fill the gaps in the printed works and press** (`t1001-bibliography-gaps-works`, waiting). The new bibliography page (Sources menu, /sources/bibliography/) marks as "Incomplete"
+- [ ] **Hand over the rest of your bibliography to fill the gaps in the printed works and press** (`t1001-bibliography-gaps-works`, waiting). The new bibliography page (Sources menu, /sources/bibliography/) marks as "Incomplete"
       every entry whose citation lacks a detail the edition's records do not give. For
       the printed works these are the publisher of Dorow (1843), Pachoński (1982),
       Szwiec (2009), Żychliński (1885, 1891) and Boniecki (1900), the printed years of
       the last three, the full title and volumes of the Słownik geograficzny and of
       Nazwy miejscowe Polski, and the web address and date consulted for the four
-      Minakowska person pages and the Teki Dworzaczka. For the press they are the page
-      numbers of the 1754, 1933, 1931, 1937 and 1942 items, and the date the undated
-      parish page of Luteranie Konin was consulted. Claude will fill these from the
-      bibliography you wrote earlier, once you hand it over, and only from what it
-      states; whatever it does not cover stays marked until you or a source supplies it.
-      Each closed gap is removed from `gaps:` in reference/bibliography.yml and the page
-      rebuilt.
+      Minakowska person pages. For the press they are the page numbers of the 1754,
+      1933, 1931, 1937 and 1942 items, and the date the undated parish page of Luteranie
+      Konin was consulted. The bibliography you handed over on 2026-12-19 covered only
+      the maps and the manuscripts (and its text broke off in the middle of the Konin
+      entry for 1776), so it closed the Teki Dworzaczka entry and no printed work or
+      press item. If you have the part for the printed works and the press, hand it
+      over; Claude fills from it only what it states, and whatever it does not cover
+      stays marked until you or a source supplies it. Each closed gap is removed from
+      `gaps:` in reference/bibliography.yml and the page rebuilt.
       Concerns: [Dorow (1843)](/literature/dorow1843/), [Słownik geograficzny Królestwa Polskiego](/literature/slownik/), [Luteranie Konin, Zagórów](/newspapers/luteraniezagorow/)
 
-- [ ] **Name the fonds of six holdings, the date of one, and the holders of four maps** (`t1002-bibliography-gaps-archives-maps`, task). Six archival holdings are listed in the bibliography with no fonds, because their
-      records name none: the Włocławek visitation (ADWł 85), the two AGAD files of the
-      Governing Commission (1/174/0/1/6 and 1/174/0/2/73), Poznań Gr.1181, 53/71/0/-/57
-      (the Erbpacht contracts of Hohenlohe-Ingelfingen) and 53/968/0/-/801 (the copies
-      about the parcelling of 1805-1806). Breyer's sheets 53/968/0/-/545 have no date.
-      Four maps lack the library or archive that holds them or its reference:
-      Chrzanowski (1859), the Russian three-verst sheet (1880), the German aerial
-      photomap Bildplan 3973 (1944) and the US Army Map Service sheet (1962). Each is
-      found in the archive's own online inventory (Szukaj w Archiwach for the Polish
-      archives) or by you, and written into the unit's or the map's record; the entry
-      then loses its "Incomplete" mark. Also the exact date of your 2023 field visit to
-      the cemeteries, which the survey entry needs.
+- [ ] **Name the fonds of five holdings and the date of your cemetery visit** (`t1002-bibliography-gaps-archives-maps`, task). Five archival holdings are listed in the bibliography with no fonds, because their
+      records and your bibliography name none: the two AGAD files of the Governing
+      Commission (1/174/0/1/6 and 1/174/0/2/73), Poznań Gr.1181, 53/71/0/-/57 (the
+      Erbpacht contracts of Hohenlohe-Ingelfingen) and 53/968/0/-/801 (the copies about
+      the parcelling of 1805-1806). Each is found in the archive's own online inventory
+      (Szukaj w Archiwach for the Polish archives) or by you, and written into
+      `unit_details:` in reference/bibliography.yml; the entry then loses its
+      "Incomplete" mark. Also the exact date of your 2023 field visit to the cemeteries,
+      which the survey entry needs. (Closed from your bibliography: the fonds of ADWł
+      85, the date of 53/968/0/-/545, and the holder of the Chrzanowski, Russian three-
+      verst, Bildplan and US Army Map Service maps.)
       Concerns: [ADWł 85](/sources/adwl85/), [APP 53/968/0/-/545](/sources/app539680545/)
+
+- [ ] **Rule the differences between your bibliography and the records of the edition** (`t1003-bibliography-differences`, question). Setting your bibliography of maps and manuscripts against the entries the site generated
+      from its own records, the two disagree on the points below. The records were not
+      changed, and nothing on the site follows your bibliography on these points yet;
+      the bibliography page shows the records' version until you rule. For each, say
+      which is right (the original or the archive's own catalogue decides where you have
+      it).
+      - Dates of maps: Gilly's Special Karte von Südpreussen is 1803 in yours, 1802 in the records; Perthées's Mappa szczególna of the Kalisz voivodeship 1793 in yours, 1798 in the records; the Trąbczyn parish sketch of Perthées (the volume of 1796) 1796 in yours, 1790 in the records; the German aerial photomap of Białobłoty 1942 in yours, 1944 in the records; the road map of Słupca county 1800-1900 in yours, 1890 in the records.
+      - Kozłowski's plan of Trąbczyn of 1861: yours puts it in the Central Archives of Historical Records (AGAD), 1/402/0/-/536-23; the register's signature is the same but names the State Archive in Poznań as the holder, although signatures beginning 1/402 are AGAD's. Most likely the register's holder is the slip.
+      - Colberg's map of 1827 (BN, ZZK 0.253): yours calls it "Atlas Królestwa Polskiego = Atlas du Royaume de Pologne" and the maker Julius Colberg; the register calls it "Mappa jeneralna woiewództwa kaliskiego" and the maker Juliusz Kolberg (Colberg). The signature and the Polona link are the same.
+      - The Russian sheet of Pyzdry and Konin: your Schubert, "Pyzdry-Konin", 1914, and the register's Russian General Staff three-verst sheet Ряд XVII Лист D, about 1880, are the same Mapster item (number 1761425) but dated 34 years apart.
+      - Pełzucki's plan of 1896: yours gives his initials as "I A" and the signature "AN-4456/1-5 & AN-489/5"; the register gives "G. A." (Г. А., from the Cyrillic of the sheet) and "AN-4456". The 1901 plan of Nowy Trąbczyn is credited to him in yours and to nobody in the register.
+      - Pfau's Supplement of 1770: your translation of "paru en 25 l'Anne 1770 a Berlin" reads "on 25 June 1770". Claude cannot settle it, but the French reads more naturally as "in 25 [sheets] in the year 1770" (the large map of Poland was in 25 sheets).
+      - Dates of manuscripts: Nr. 1333 of the State Archive in Łódź 1865-1902 in yours, 1864-1870 in the unit; Nr. 1414 (Prusimski in Venice) 1797 in yours, 1796-1797 in the unit; Breyer's 53/968/0/-/669 1936-1938 in yours, 1936 in the unit. A third kind: for 53/968/0/-/716 (1937), 53/968/0/-/801 (1930, the date of the copies) and the Ląd copy-book (1795) yours gives the date of the volume or the copy and the unit the dates of the contents (1858-1936, 1805-1806, 1362-1761). Which does the bibliography state?
+      - Small slips in yours, for correction when you next edit it: "Emalienheim" for Emilienheim in the title of 53/968/0/-/716, and "privilegiorium" for privilegiorum in the Ląd copy-book.
+      Options: Your bibliography is right on the points where you have the original; correct the records / The records are right; leave them / I will rule point by point
+      Concerns: [APŁ 39/98/0/-/1333](/sources/apl399801333/), [I. HA GR, Rep. 7 C, Nr. 1414](/sources/ihagrrep7cnr1414/)
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

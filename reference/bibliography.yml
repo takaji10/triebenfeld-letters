@@ -175,8 +175,8 @@ literature:
   tekidworzaczka: >-
     Dworzaczek, Włodzimierz. *Teki Dworzaczka: Materiały historyczno-genealogiczne do dziejów szlachty wielkopolskiej
     XV–XX wieku* [The Dworzaczek files: historical and genealogical materials for the history of the nobility of
-    Greater Poland, fifteenth to twentieth centuries]. Online edition, Biblioteka Kórnicka PAN. The regests named
-    on the site, consulted in 2026.
+    Greater Poland, fifteenth to twentieth centuries]. Online edition, Biblioteka Kórnicka PAN.
+    http://teki.bkpan.poznan.pl/index_regesty.html. The regests named on the site; accessed August 4, 2024.
   wasicki1953: >-
     Wąsicki, Jan. “Kolonizacja niemiecka w okresie Prus Południowych 1793–1806” [German colonisation in the period of
     South Prussia, 1793–1806]. *Przegląd Zachodni*, no. 9–10 (1953): 137–79.
@@ -259,6 +259,28 @@ own:
       {author}. *Owners of Trąbczyn*. Family tree of the owners of the Trąbczyn estate, drawn from the documents of
       this edition and published on this site.
 
+# Details of archival holdings that unit.yml does not carry, from the editor's own bibliography (2026-12-19);
+# they stand in the bibliography only.
+unit_details:
+  adwl85:
+    fonds: Archiwum Arcybiskupów Gnieźnieńskich
+  app539680545:
+    date_span: "1930-1939"
+
+# The same for maps and plans (reference/maps.yml does not carry them).
+map_details:
+  chrzanowski1859:
+    holder: Archiwum Map Wojskowego Instytutu Geograficznego 1919-1939, via Mapster
+  trojwiorstowki1880:
+    holder: Archiwum Map Wojskowego Instytutu Geograficznego, via Mapster
+  bildplan1944:
+    maker: Sonderluftbildabteilung des Oberkommando der Luftwaffe (SOBIA)
+    holder: Wydziałowe Archiwum Kartograficzne / Biblioteka Collegium Geographicum, Wydział Nauk Geograficznych, Uniwersytet im. Adama Mickiewicza w Poznaniu, via Mapster
+    reference: D 3973 Bialobloty
+    url: http://igrek.amzp.pl/details.php?id=1760073
+  ams1962:
+    holder: Mapster
+
 # The entries that are not yet complete (the editor, 2026-12-19: highlight what cannot be filled and put it on
 # the to-do list). Key = the slug of the record (a unit, work, item, map) or the `id` of an own work; the text
 # says what the records do not give. The page marks the entry "Incomplete" with this text; delete the line when
@@ -274,7 +296,6 @@ gaps:
   slownik: The title in full (the series also covers "other Slavic countries"), the volumes the cited entries stand in, and the publisher.
   pachonski1982: The publisher.
   szwiec2009: The publisher, if the report was printed.
-  tekidworzaczka: The web address and the date it was consulted.
   zychlinski1885: The year as printed (reckoned from the series, not read off a title page), the publisher and the page of the cited entry's volume.
   zychlinski1891: The year as printed (reckoned from the series, not read off a title page), the publisher and the page of the cited entry's volume.
   luteraniezagorow: The date the page was consulted (the page itself is undated).
@@ -284,14 +305,8 @@ gaps:
   kuryerpolski1754075: The page number.
   ostdeutscherbeobachter19420197: The page number.
   cemetery-survey: The exact date of the field visit (only the year, 2023, is recorded) and where the survey is kept.
-  adwl85: The fonds, and the name of the volume as the archive gives it.
   agad1174016: The fonds (the record names none).
   agad11740273: The fonds (the record names none).
   app5320pozgr1181: The fonds (the record names none).
   app5371057: The fonds (the record names none).
   app539680801: The fonds (the record names none).
-  app539680545: The date of the papers.
-  chrzanowski1859: The holder and the reference.
-  trojwiorstowki1880: The holder.
-  bildplan1944: The holder and the reference.
-  ams1962: The holder.
