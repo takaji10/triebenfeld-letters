@@ -81,6 +81,70 @@
     38
    ],
    "scan": "I_HA_Rep_74_Nr_4680_0006_a2-L4_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": false
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
    "office_lines": [
     32,
     33,
@@ -187,14 +251,14 @@
  "translation": [
   {
    "page": 1,
-   "en": "Nuremberg, 28 August 1817.\nTo\nCountess von Miączyńska, born von Prusimska, Right Honourable,\nat Berlin,\nat the inn \"Zur Stadt Rom\".\nI should not have failed to give you, before my departure from Berlin, the answer you wished concerning the compensation claimed for the loss suffered at the return of your paternal possessions, had it been possible to bring the matter to a decision by then. The legal considerations that arise in it have, however, made it necessary, after obtaining the report of the Privy Councillor and Senior President von Zerboni di Sposetti, to require also the opinion of the Minister of Justice, who in turn found himself obliged, in order to deliver it, to call for the relevant files from President von Schönermarck in Poznań.\nWhile I have the honour to inform you of this most respectfully for the present, on your obliging letter of the 5th of this [uncertain: month], I ask you to accept the assurance that it will be my earnest business, as soon as the opinion of the Minister of Justice, expected shortly, has come in, to arrange what is further to be done in this matter according to the circumstances\n8052.\nDispatched 1/9.\nTo be laid before me again after four weeks, if in the meantime the answer of the Minister of Justice should not have come in."
+   "en": "Nuremberg, 28 August 1817.\nTo\nCountess von Miączyńska, born von Prusimska, Right Honourable,\nat Berlin,\nat the inn \"Zur Stadt Rom\".\nI should not have failed to give you, before my departure from Berlin, the answer you wished concerning the compensation claimed for the loss suffered at the return of your paternal possessions, had it been possible to bring the matter to a decision by then. The legal considerations that arise in it have, however, made it necessary, after obtaining the report of the Privy Councillor and Senior President von Zerboni di Sposetti, to require also the opinion of the Minister of Justice, who in turn found himself obliged, in order to deliver it, to call for the relevant files from President von Schönermarck in Poznań.\nWhile I have the honour to inform you of this most respectfully for the present, on your obliging letter of the 5th of this [uncertain: month], I ask you to accept the assurance that it will be my earnest business, as soon as the opinion of the Minister of Justice, expected shortly, has come in, to arrange what is further to be done in this matter according to the circumstances\n\n[Written by the receiving office:]\n\n8052.\nDispatched 1/9.\nTo be laid before me again after four weeks, if in the meantime the answer of the Minister of Justice should not have come in."
   },
   {
    "page": 2,
    "en": "and to inform you of it most respectfully.\nN. Pr. D. [uncertain: ?]"
   }
  ],
- "text_english": "Nuremberg, 28 August 1817.\nTo\nCountess von Miączyńska, born von Prusimska, Right Honourable,\nat Berlin,\nat the inn \"Zur Stadt Rom\".\nI should not have failed to give you, before my departure from Berlin, the answer you wished concerning the compensation claimed for the loss suffered at the return of your paternal possessions, had it been possible to bring the matter to a decision by then. The legal considerations that arise in it have, however, made it necessary, after obtaining the report of the Privy Councillor and Senior President von Zerboni di Sposetti, to require also the opinion of the Minister of Justice, who in turn found himself obliged, in order to deliver it, to call for the relevant files from President von Schönermarck in Poznań.\nWhile I have the honour to inform you of this most respectfully for the present, on your obliging letter of the 5th of this [uncertain: month], I ask you to accept the assurance that it will be my earnest business, as soon as the opinion of the Minister of Justice, expected shortly, has come in, to arrange what is further to be done in this matter according to the circumstances\n8052.\nDispatched 1/9.\nTo be laid before me again after four weeks, if in the meantime the answer of the Minister of Justice should not have come in.\n\nand to inform you of it most respectfully.\nN. Pr. D. [uncertain: ?]",
+ "text_english": "Nuremberg, 28 August 1817.\nTo\nCountess von Miączyńska, born von Prusimska, Right Honourable,\nat Berlin,\nat the inn \"Zur Stadt Rom\".\nI should not have failed to give you, before my departure from Berlin, the answer you wished concerning the compensation claimed for the loss suffered at the return of your paternal possessions, had it been possible to bring the matter to a decision by then. The legal considerations that arise in it have, however, made it necessary, after obtaining the report of the Privy Councillor and Senior President von Zerboni di Sposetti, to require also the opinion of the Minister of Justice, who in turn found himself obliged, in order to deliver it, to call for the relevant files from President von Schönermarck in Poznań.\nWhile I have the honour to inform you of this most respectfully for the present, on your obliging letter of the 5th of this [uncertain: month], I ask you to accept the assurance that it will be my earnest business, as soon as the opinion of the Minister of Justice, expected shortly, has come in, to arrange what is further to be done in this matter according to the circumstances\n\n[Written by the receiving office:]\n\n8052.\nDispatched 1/9.\nTo be laid before me again after four weeks, if in the meantime the answer of the Minister of Justice should not have come in.\n\nand to inform you of it most respectfully.\nN. Pr. D. [uncertain: ?]",
  "summary_en": "Hardenberg to Michalina, Nuremberg, 28 August 1817. He could not decide before leaving Berlin: after the report of President Zerboni di Sposetti he has had to ask for the Justice Minister's opinion, who has had to call for the files; he will act as soon as it arrives.",
  "summary_de": "Hardenberg an Michalina, Nürnberg, 28. August 1817. Er konnte vor der Abreise von Berlin nicht entscheiden: Nach dem Bericht Zerbonis musste er das Gutachten des Justizministers verlangen, der die Akten einfordern musste; sobald es eingeht, wird er das Weitere veranlassen.",
  "reading": {}

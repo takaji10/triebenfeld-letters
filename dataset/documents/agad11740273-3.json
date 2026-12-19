@@ -75,6 +75,39 @@
     9
    ],
    "scan": "AGAD_1_174_0_2_73_0007_a2-L3_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
    "office_lines": [
     8,
     9

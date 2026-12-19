@@ -40,6 +40,7 @@ import unitlib  # noqa: E402
 import date_order  # noqa: E402
 
 LABELS = {'[Written by the receiving office:]', '[Written in the margin:]', '[Written in another hand:]',
+          '[Issuing office:]',
           '[The document continues:]'}
 
 

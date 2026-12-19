@@ -49,7 +49,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 import unitlib  # noqa: E402
 
 NL = chr(10)
-SET_APART = ('office_notes.yml', 'margin_notes.yml', 'hand_notes.yml', 'sideways.yml')
+SET_APART = ('office_notes.yml', 'margin_notes.yml', 'hand_notes.yml', 'issuing_notes.yml', 'sideways.yml')
 LABEL_HAND = '[Written in another hand:]'
 LABEL_SKIP = set()   # (part, page) whose voice joins the block before it on the same page
 
@@ -400,7 +400,10 @@ def main():
             '#   first: the block\'s first line exactly as it stands in corpus.txt\n'
             '#   lines: how many lines the block has\n')
         body = yaml.safe_dump({'blocks': [{'letter': str(b['letter']), 'page': str(b['page']), 'first': b['first'],
-                                           'lines': int(b['lines'])} for b in blocks]},
+                                           'lines': int(b['lines']),
+                                           # writer, title, title_de and routine stay with the block
+                                           **{k: v for k, v in b.items()
+                                              if k not in ('letter', 'page', 'first', 'lines')}} for b in blocks]},
                               allow_unicode=True, sort_keys=False, width=1000)
         writes[p] = head_c + body
 

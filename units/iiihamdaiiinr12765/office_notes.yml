@@ -12,7 +12,8 @@ blocks:
 - letter: '1'
   page: 0003_a2
   first: An des Gen. Geh. St. R. Stägemann hochw.
-  lines: 5
+  lines: 9
+  routine: true
 - letter: '2'
   page: 0005_a2
   first: Herrn Geh. StaatsRath

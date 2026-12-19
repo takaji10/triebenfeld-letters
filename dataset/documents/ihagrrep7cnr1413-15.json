@@ -20,8 +20,8 @@
  "place": "Berlin",
  "sender": "Goldbeck",
  "recipient": "Michalina Prusimska",
- "line_start": 954,
- "line_end": 988,
+ "line_start": 955,
+ "line_end": 989,
  "uncertainty_count": 3,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -49,8 +49,8 @@
   {
    "page": 1,
    "page_id": "0030_a2",
-   "line_start": 956,
-   "line_end": 987,
+   "line_start": 957,
+   "line_end": 988,
    "n_lines": 32,
    "diplomatic": "Berlin den 24t April 1798.\nAn\ndie Michalina von Prusimska[?]\nzu\nDresden.\nSüd Preußen.\nDer Michalina v Prusimska[?] wird auf die am 17t Febr\nbei des Koenigs Majestaet unmittelbar, ingleichen auf\ndie am 22t Maerz c. alhier eingereichte Vorstellung\ndie Sicherstellung ihres aelterlichen Vermoegens\nbetreffend,\nhiermit zur Resolution ertheilt, daß nach einem\ndieserhalb auf Erfordern erstatteten Bericht des\nPupillen Collegii zu Posen zum Besten der Sup¬\nplicantin die nöthigen Verfügungen bereits\nerlaßen worden, deren Erfolg sie daher abzu¬\nwarten und darüber künftig von dem derselben\nzu Posen bestellten Curator, den Criminal Rath\nKünzel sich Nachricht zu erbitten hat.\nWas dagegen die von der Supplicantin zugleich\ngewünschte Begnadigung ihres Vaters betrifft,\nso befindet sich nach den Acten, und den strafbaren\nHandlungen, so derselbe sich bei der Insurrection\nin Südpreußen zu Schulden komen laßen, die Sache\nnicht in der Lage, daß deshalb Sr Koeniglichen Ma¬\njestaet ein den Wünschen der Supplicantin ge¬\nmäßer Antrag gemacht werden könnte.\nBerlin d 24t April 1798\nad mandat.\nGoldbeck\nMund. u. z. P. d. 27ten ej:\nVil[?].",
    "transcription": "Berlin den 24t April 1798.\nAn\ndie Michalina von Prusimska[?]\nzu\nDresden.\nSüd Preußen.\nDer Michalina v Prusimska[?] wird auf die am 17t Febr\nbei des Koenigs Majestaet unmittelbar, ingleichen auf\ndie am 22t Maerz c. alhier eingereichte Vorstellung\ndie Sicherstellung ihres aelterlichen Vermoegens\nbetreffend,\nhiermit zur Resolution ertheilt, daß nach einem\ndieserhalb auf Erfordern erstatteten Bericht des\nPupillen Collegii zu Posen zum Besten der Sup-\nplicantin die nöthigen Verfügungen bereits\nerlaßen worden, deren Erfolg sie daher abzu-\nwarten und darüber künftig von dem derselben\nzu Posen bestellten Curator, den Criminal Rath\nKünzel sich Nachricht zu erbitten hat.\nWas dagegen die von der Supplicantin zugleich\ngewünschte Begnadigung ihres Vaters betrifft,\nso befindet sich nach den Acten, und den strafbaren\nHandlungen, so derselbe sich bei der Insurrection\nin Südpreußen zu Schulden komen laßen, die Sache\nnicht in der Lage, daß deshalb Sr Koeniglichen Ma-\njestaet ein den Wünschen der Supplicantin ge-\nmäßer Antrag gemacht werden könnte.\nBerlin d 24t April 1798\nad mandat.\nGoldbeck\nMund. u. z. P. d. 27ten ej:\nVil[?].",
@@ -85,6 +85,62 @@
     31
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
    "office_lines": [
     30,
     31
@@ -106,7 +162,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 958,
+   "line": 959,
    "doc_line": 3
   },
   {
@@ -117,7 +173,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 962,
+   "line": 963,
    "doc_line": 7
   }
  ],
@@ -132,7 +188,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 956,
+   "line": 957,
    "doc_line": 1
   },
   {
@@ -143,7 +199,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 960,
+   "line": 961,
    "doc_line": 5
   },
   {
@@ -154,7 +210,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 961,
+   "line": 962,
    "doc_line": 6
   },
   {
@@ -165,7 +221,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 969,
+   "line": 970,
    "doc_line": 14
   },
   {
@@ -176,7 +232,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 973,
+   "line": 974,
    "doc_line": 18
   },
   {
@@ -187,7 +243,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 979,
+   "line": 980,
    "doc_line": 24
   },
   {
@@ -198,7 +254,7 @@
    "page": 1,
    "page_id": "0030_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
-   "line": 983,
+   "line": 984,
    "doc_line": 28
   }
  ],
@@ -206,10 +262,10 @@
  "translation": [
   {
    "page": 1,
-   "en": "Berlin, 24 April 1798.\nTo\nMichalina von [uncertain: Prusimska]\nat\nDresden.\nSouth Prussia.\nMichalina von [uncertain: Prusimska] is hereby given as a resolution, on the representation concerning the securing of her parental property which she submitted on the 17th of February immediately to His Majesty the King, and likewise on that submitted here on the 22nd of March of this year, that, following a report made on this by the Court of Wards at Poznań at its request, the necessary orders for the petitioner's good have already been issued, the result of which she is therefore to await, and about which she is in future to seek information from the curator appointed for her at Poznań, criminal-court councillor Künzel.\nAs for the pardon of her father which the petitioner at the same time desires, the matter, according to the files and the punishable acts of which he made himself guilty in the insurrection in South Prussia, does not stand in such a way that a proposal in accordance with the petitioner's wishes could be made on it to His Royal Majesty.\nBerlin, 24 April 1798.\nBy order.\nGoldbeck\nFair copy and to the post on the 27th of the same:\n[uncertain: Vil]."
+   "en": "Berlin, 24 April 1798.\nTo\nMichalina von [uncertain: Prusimska]\nat\nDresden.\nSouth Prussia.\nMichalina von [uncertain: Prusimska] is hereby given as a resolution, on the representation concerning the securing of her parental property which she submitted on the 17th of February immediately to His Majesty the King, and likewise on that submitted here on the 22nd of March of this year, that, following a report made on this by the Court of Wards at Poznań at its request, the necessary orders for the petitioner's good have already been issued, the result of which she is therefore to await, and about which she is in future to seek information from the curator appointed for her at Poznań, criminal-court councillor Künzel.\nAs for the pardon of her father which the petitioner at the same time desires, the matter, according to the files and the punishable acts of which he made himself guilty in the insurrection in South Prussia, does not stand in such a way that a proposal in accordance with the petitioner's wishes could be made on it to His Royal Majesty.\nBerlin, 24 April 1798.\nBy order.\nGoldbeck\n\n[Written by the receiving office:]\n\nFair copy and to the post on the 27th of the same:\n[uncertain: Vil]."
   }
  ],
- "text_english": "Berlin, 24 April 1798.\nTo\nMichalina von [uncertain: Prusimska]\nat\nDresden.\nSouth Prussia.\nMichalina von [uncertain: Prusimska] is hereby given as a resolution, on the representation concerning the securing of her parental property which she submitted on the 17th of February immediately to His Majesty the King, and likewise on that submitted here on the 22nd of March of this year, that, following a report made on this by the Court of Wards at Poznań at its request, the necessary orders for the petitioner's good have already been issued, the result of which she is therefore to await, and about which she is in future to seek information from the curator appointed for her at Poznań, criminal-court councillor Künzel.\nAs for the pardon of her father which the petitioner at the same time desires, the matter, according to the files and the punishable acts of which he made himself guilty in the insurrection in South Prussia, does not stand in such a way that a proposal in accordance with the petitioner's wishes could be made on it to His Royal Majesty.\nBerlin, 24 April 1798.\nBy order.\nGoldbeck\nFair copy and to the post on the 27th of the same:\n[uncertain: Vil].",
+ "text_english": "Berlin, 24 April 1798.\nTo\nMichalina von [uncertain: Prusimska]\nat\nDresden.\nSouth Prussia.\nMichalina von [uncertain: Prusimska] is hereby given as a resolution, on the representation concerning the securing of her parental property which she submitted on the 17th of February immediately to His Majesty the King, and likewise on that submitted here on the 22nd of March of this year, that, following a report made on this by the Court of Wards at Poznań at its request, the necessary orders for the petitioner's good have already been issued, the result of which she is therefore to await, and about which she is in future to seek information from the curator appointed for her at Poznań, criminal-court councillor Künzel.\nAs for the pardon of her father which the petitioner at the same time desires, the matter, according to the files and the punishable acts of which he made himself guilty in the insurrection in South Prussia, does not stand in such a way that a proposal in accordance with the petitioner's wishes could be made on it to His Royal Majesty.\nBerlin, 24 April 1798.\nBy order.\nGoldbeck\n\n[Written by the receiving office:]\n\nFair copy and to the post on the 27th of the same:\n[uncertain: Vil].",
  "summary_en": "Goldbeck's draft answer to Michalina, Berlin, 24 April 1798. The necessary orders for her good have been issued on the report of the Court of Wards at Posen; she is to await the result and ask her curator there, Künzel. Her father cannot be recommended to the King for pardon, on account of his punishable acts in the rising.",
  "summary_de": "Goldbecks Konzept der Antwort an Michalina, Berlin, 24. April 1798. Auf den Bericht des Pupillenkollegiums zu Posen sind die nötigen Verfügungen zu ihrem Besten ergangen; sie soll den Erfolg abwarten und sich bei ihrem dortigen Kurator Künzel erkundigen. Für eine Begnadigung ihres Vaters kann dem König wegen dessen strafbarer Handlungen im Aufstand kein Antrag gemacht werden.",
  "reading": {}

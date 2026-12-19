@@ -60,6 +60,37 @@
     13
    ],
    "scan": "I_HA_Rep_74_Nr_4680_0005_a2-L3_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    0,
+    0
+   ],
    "office_lines": [
     12,
     13
@@ -132,14 +163,14 @@
  "translation": [
   {
    "page": 1,
-   "en": "Monseigneur!\nThe kindness with which You were good enough to allow us to present our affair to You, together with the flattering assurance with which Your Highness deigned to revive our hopes, moves me to recall myself with confidence to Your memory. Pressing business calls us back to our country; we dare not leave, Your Highness having done us the favour of letting us hope for an answer before Your departure.\nKnowing, Monseigneur, how You are weighed down with important occupations, my husband does not dare to trouble You with his presence; it is therefore I who appeal to Your indulgent kindness and who beg Your Highness to be so good as to honour us with a word.\nReceived 20 August 1817.\n8052."
+   "en": "Monseigneur!\nThe kindness with which You were good enough to allow us to present our affair to You, together with the flattering assurance with which Your Highness deigned to revive our hopes, moves me to recall myself with confidence to Your memory. Pressing business calls us back to our country; we dare not leave, Your Highness having done us the favour of letting us hope for an answer before Your departure.\nKnowing, Monseigneur, how You are weighed down with important occupations, my husband does not dare to trouble You with his presence; it is therefore I who appeal to Your indulgent kindness and who beg Your Highness to be so good as to honour us with a word.\n\n[Written by the receiving office:]\n\nReceived 20 August 1817.\n8052."
   },
   {
    "page": 2,
    "en": "This word is to decide the peace and well-being of our family! Forgive me this reflection, Monseigneur: it is the high opinion I have of Your character that gives me the courage to express myself so frankly. It is with these sentiments and the most distinguished consideration that I have the honour to be,\nMonseigneur,\nYour Highness's:\nBerlin, 5 July 1817.\nthe most humble servant\nHôtel de Rome.\nMicheline, Countess de Miączyńska."
   }
  ],
- "text_english": "Monseigneur!\nThe kindness with which You were good enough to allow us to present our affair to You, together with the flattering assurance with which Your Highness deigned to revive our hopes, moves me to recall myself with confidence to Your memory. Pressing business calls us back to our country; we dare not leave, Your Highness having done us the favour of letting us hope for an answer before Your departure.\nKnowing, Monseigneur, how You are weighed down with important occupations, my husband does not dare to trouble You with his presence; it is therefore I who appeal to Your indulgent kindness and who beg Your Highness to be so good as to honour us with a word.\nReceived 20 August 1817.\n8052.\n\nThis word is to decide the peace and well-being of our family! Forgive me this reflection, Monseigneur: it is the high opinion I have of Your character that gives me the courage to express myself so frankly. It is with these sentiments and the most distinguished consideration that I have the honour to be,\nMonseigneur,\nYour Highness's:\nBerlin, 5 July 1817.\nthe most humble servant\nHôtel de Rome.\nMicheline, Countess de Miączyńska.",
+ "text_english": "Monseigneur!\nThe kindness with which You were good enough to allow us to present our affair to You, together with the flattering assurance with which Your Highness deigned to revive our hopes, moves me to recall myself with confidence to Your memory. Pressing business calls us back to our country; we dare not leave, Your Highness having done us the favour of letting us hope for an answer before Your departure.\nKnowing, Monseigneur, how You are weighed down with important occupations, my husband does not dare to trouble You with his presence; it is therefore I who appeal to Your indulgent kindness and who beg Your Highness to be so good as to honour us with a word.\n\n[Written by the receiving office:]\n\nReceived 20 August 1817.\n8052.\n\nThis word is to decide the peace and well-being of our family! Forgive me this reflection, Monseigneur: it is the high opinion I have of Your character that gives me the courage to express myself so frankly. It is with these sentiments and the most distinguished consideration that I have the honour to be,\nMonseigneur,\nYour Highness's:\nBerlin, 5 July 1817.\nthe most humble servant\nHôtel de Rome.\nMicheline, Countess de Miączyńska.",
  "summary_en": "Michalina Miączyńska to Hardenberg, Berlin, 5 July 1817, in French. She reminds him of their affair; urgent business calls her and her husband home, and she asks for a word from him before he leaves, on which the well-being of her family depends.",
  "summary_de": "Michalina Miączyńska an Hardenberg, Berlin, 5. Juli 1817, auf Französisch. Sie bringt ihre Angelegenheit in Erinnerung; dringende Geschäfte rufen sie und ihren Mann nach Hause, und sie bittet vor seiner Abreise um ein Wort, von dem das Wohl ihrer Familie abhänge.",
  "reading": {}

@@ -1,0 +1,20 @@
+# Looked at and settled (2026-12-17). `text` matches the start of a line.
+#
+# "Ad mandatum" is the chancery's "by order" formula, as in Nr. 1413 (checked on the
+# image of 0002_a2 there); here not looked at on the images, and the English reads it
+# as the document's own. The two "presentation" lines stand in the middle of a sentence.
+- page: '0004_a2'
+  text: 'Ordre vom 1ten & praes. den 7ten hujus,'
+  why: 'In the middle of a sentence: the text''s own words.'
+- page: '0012_a2'
+  text: 'Ad mandatum.'
+  why: 'The "by order" formula, not looked at on the image.'
+- page: '0013_a'
+  text: 'Ad mandatum'
+  why: 'The "by order" formula, not looked at on the image.'
+- page: '0016_a2'
+  text: 'Ad Rescriptum clementissimum vom 7ten et praes:'
+  why: 'In the middle of a sentence; not looked at on the image.'
+- page: '0017_a2'
+  text: 'Ad mandatum'
+  why: 'The "by order" formula, not looked at on the image.'

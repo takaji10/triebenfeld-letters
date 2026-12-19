@@ -26,6 +26,7 @@ import unitlib  # noqa: E402
 
 FIELDS = ('date_iso', 'date_precision', 'place', 'sender', 'recipient', 'doc_type', 'language', 'estates')
 LABELS = {'[Written by the receiving office:]', '[Written in the margin:]', '[Written in another hand:]',
+          '[Issuing office:]',
           '[The document continues:]'}
 
 

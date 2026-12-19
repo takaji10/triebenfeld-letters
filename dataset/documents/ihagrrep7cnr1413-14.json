@@ -20,8 +20,8 @@
  "place": "Dresden",
  "sender": "Michalina Prusimska",
  "recipient": "Goldbeck",
- "line_start": 915,
- "line_end": 953,
+ "line_start": 916,
+ "line_end": 954,
  "uncertainty_count": 2,
  "has_damage": 1,
  "rough_transcription": 0,
@@ -44,8 +44,8 @@
   {
    "page": 1,
    "page_id": "0029_a2",
-   "line_start": 917,
-   "line_end": 930,
+   "line_start": 918,
+   "line_end": 931,
    "n_lines": 14,
    "diplomatic": "Hochgebohrner Herr,\nGnädigster Herr Großkanzler!\nVoll Vertrauen auf Ew. Exzellenz allge¬\nmein anerkante Gnade und Huld wage\nich es, Denenselben diese Zeilen unter¬\nthänigst vorzulegen. Ich habe Ihro Königl.\nMajestät unter dem 17ten des vorigen\nMonats ein unterthänigstes Memorial\nzu übergeben mich unterstanden, worinnen\nich, gestützt auf die huldreichen Gesinnungen\ndieses allgemein verehrten Monarchen\nd 20. Apr 98[?]\nan[...]\nS. 1082.",
    "transcription": "Hochgebohrner Herr,\nGnädigster Herr Großkanzler!\nVoll Vertrauen auf Ew. Exzellenz allge-\nmein anerkante Gnade und Huld wage\nich es, Denenselben diese Zeilen unter-\nthänigst vorzulegen. Ich habe Ihro Königl.\nMajestät unter dem 17ten des vorigen\nMonats ein unterthänigstes Memorial\nzu übergeben mich unterstanden, worinnen\nich, gestützt auf die huldreichen Gesinnungen\ndieses allgemein verehrten Monarchen\nd 20. Apr 98[?]\nan[...]\nS. 1082.",
@@ -65,6 +65,37 @@
     13
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0029_a2-L14_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    0,
+    0,
+    0
+   ],
    "office_lines": [
     11,
     12,
@@ -81,8 +112,8 @@
   {
    "page": 2,
    "page_id": "0030_a1",
-   "line_start": 932,
-   "line_end": 953,
+   "line_start": 933,
+   "line_end": 954,
    "n_lines": 22,
    "diplomatic": "als eine verlaßne Waise, um Gnade und\nSchutz in Betref meiner Güter flehe, und\nda ich weiß, daß der gnädigste Monarch\ndiese Sache in Ew. Exzellenz Hände nieder¬\ngelegt und die Entscheidung derselben Ew.\nHochgeb. gnädigst übertragen hat, so wende\nich mich, voll des gerechtesten Vertrauens\nan Ew. Exzellenz und empfehle mich und mei¬\nne Angelegenheiten Denenselben zu gnä¬\ndiger Entscheidung. Ich befürchte nicht, eine\nFehlbitte zu thun, da mir bekant ist, daß Ew.\nExzellenz sich ein Vergnügen daraus machen,\nder Unschuld zu helfen und der verlaßnen\nWaisen Sich gnädigst anzunehmen. In\ndieser Hofnung habe ich die Ehre, mit unbe¬\ngränzter Hochachtung zu beharren,\nEw. Exzellenz\nDresden\nam 22sten März\n1798.\nunterthänigste Dienerin\nMichalina Prusimska",
    "transcription": "als eine verlaßne Waise, um Gnade und\nSchutz in Betref meiner Güter flehe, und\nda ich weiß, daß der gnädigste Monarch\ndiese Sache in Ew. Exzellenz Hände nieder-\ngelegt und die Entscheidung derselben Ew.\nHochgeb. gnädigst übertragen hat, so wende\nich mich, voll des gerechtesten Vertrauens\nan Ew. Exzellenz und empfehle mich und mei\nne Angelegenheiten Denenselben zu gnä-\ndiger Entscheidung. Ich befürchte nicht, eine\nFehlbitte zu thun, da mir bekant ist, daß Ew.\nExzellenz sich ein Vergnügen daraus machen,\nder Unschuld zu helfen und der verlaßnen\nWaisen Sich gnädigst anzunehmen. In\ndieser Hofnung habe ich die Ehre, mit unbe\ngränzter Hochachtung zu beharren,\nEw. Exzellenz\nDresden\nam 22sten März\n1798.\nunterthänigste Dienerin\nMichalina Prusimska",
@@ -120,7 +151,7 @@
    "page": 2,
    "page_id": "0030_a1",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a1-L14_02.jpg",
-   "line": 953,
+   "line": 954,
    "doc_line": 36
   }
  ],
@@ -135,7 +166,7 @@
    "page": 2,
    "page_id": "0030_a1",
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a1-L14_02.jpg",
-   "line": 949,
+   "line": 950,
    "doc_line": 32
   }
  ],
@@ -143,14 +174,14 @@
  "translation": [
   {
    "page": 1,
-   "en": "Right Honourable Sir,\nMost gracious Lord Grand Chancellor!\nFull of confidence in Your Excellency's generally acknowledged grace and favour, I venture most humbly to lay these lines before you. On the 17th of last month I took the liberty of handing His Royal Majesty a most humble memorial, in which, relying on the gracious sentiments of this universally revered monarch,\n20 [uncertain: April 98]\n[uncertain: an]\nS. 1082."
+   "en": "Right Honourable Sir,\nMost gracious Lord Grand Chancellor!\nFull of confidence in Your Excellency's generally acknowledged grace and favour, I venture most humbly to lay these lines before you. On the 17th of last month I took the liberty of handing His Royal Majesty a most humble memorial, in which, relying on the gracious sentiments of this universally revered monarch,\n\n[Written by the receiving office:]\n\n20 [uncertain: April 98]\n[uncertain: an]\nS. 1082."
   },
   {
    "page": 2,
    "en": "as a forsaken orphan I implore grace and protection with regard to my estates; and as I know that the most gracious monarch has laid this matter in Your Excellency's hands and most graciously entrusted the decision of it to you, I turn, full of the justest confidence, to Your Excellency and commend myself and my affairs to you for a gracious decision. I do not fear to make a request in vain, since it is known to me that Your Excellency takes pleasure in helping innocence and in graciously taking up the cause of forsaken orphans. In this hope I have the honour to remain with unbounded respect\nYour Excellency's\nDresden,\n22 March\n1798,\nmost humble servant\nMichalina Prusimska"
   }
  ],
- "text_english": "Right Honourable Sir,\nMost gracious Lord Grand Chancellor!\nFull of confidence in Your Excellency's generally acknowledged grace and favour, I venture most humbly to lay these lines before you. On the 17th of last month I took the liberty of handing His Royal Majesty a most humble memorial, in which, relying on the gracious sentiments of this universally revered monarch,\n20 [uncertain: April 98]\n[uncertain: an]\nS. 1082.\n\nas a forsaken orphan I implore grace and protection with regard to my estates; and as I know that the most gracious monarch has laid this matter in Your Excellency's hands and most graciously entrusted the decision of it to you, I turn, full of the justest confidence, to Your Excellency and commend myself and my affairs to you for a gracious decision. I do not fear to make a request in vain, since it is known to me that Your Excellency takes pleasure in helping innocence and in graciously taking up the cause of forsaken orphans. In this hope I have the honour to remain with unbounded respect\nYour Excellency's\nDresden,\n22 March\n1798,\nmost humble servant\nMichalina Prusimska",
+ "text_english": "Right Honourable Sir,\nMost gracious Lord Grand Chancellor!\nFull of confidence in Your Excellency's generally acknowledged grace and favour, I venture most humbly to lay these lines before you. On the 17th of last month I took the liberty of handing His Royal Majesty a most humble memorial, in which, relying on the gracious sentiments of this universally revered monarch,\n\n[Written by the receiving office:]\n\n20 [uncertain: April 98]\n[uncertain: an]\nS. 1082.\n\nas a forsaken orphan I implore grace and protection with regard to my estates; and as I know that the most gracious monarch has laid this matter in Your Excellency's hands and most graciously entrusted the decision of it to you, I turn, full of the justest confidence, to Your Excellency and commend myself and my affairs to you for a gracious decision. I do not fear to make a request in vain, since it is known to me that Your Excellency takes pleasure in helping innocence and in graciously taking up the cause of forsaken orphans. In this hope I have the honour to remain with unbounded respect\nYour Excellency's\nDresden,\n22 March\n1798,\nmost humble servant\nMichalina Prusimska",
  "summary_en": "Michalina Prusimska to the Grand Chancellor, Dresden, 22 March 1798. She tells him of the memorial she sent the King on 17 February and, knowing that the King has put the matter in his hands, commends herself and her affairs to him for a gracious decision.",
  "summary_de": "Michalina Prusimska an den Großkanzler, Dresden, 22. März 1798. Sie berichtet von der Eingabe, die sie dem König am 17. Februar geschickt hat, und empfiehlt, da der König ihm die Sache übertragen habe, sich und ihre Angelegenheiten seiner gnädigen Entscheidung.",
  "reading": {}

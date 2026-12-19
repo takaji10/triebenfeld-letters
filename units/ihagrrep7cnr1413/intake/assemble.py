@@ -64,12 +64,19 @@ def page(pid):
         s3 = t.index(next(x for x in t if x.startswith('Ew. Excellenz geruhen')))
         t = t[:s2] + b + t[s2:s3] + c + t[s3:]
         head = a
-        office = ['6 gl. Stpl.[?]', 'd. 15t. sämtl. cum alleg. zur Post', 'S. 2663.']
+        # The stamp-duty note stands twice in the left margin, beside the first two drafts' addresses
+        # (image, 2026-12-17); both read alike. A block is found by its first line, which must be
+        # unique on the page, so the two identical marks follow the dispatch note and the number.
+        office = ['d. 15t. sämtl. cum alleg. zur Post', 'S. 2663.', '6 gl. Stpl.[?]', '6 gl. Stpl.[?]']
     elif pid == '0004_a2':
         head = pick(n, 'Berlin den 2ten Decbr: 1796.', 'dHn EtMl[?] Grafen von Hoym Excell.')
         office = pick(n, 'Mund. u z. P. den 3. ejd', 'Vol. XII. Ins Acten')
     elif pid == '0006_a2':
-        office = ['[...] 17[?]. De[?] 96[?]'] + n[n.index('[left margin]') + 1:]
+        # The file number "S. 3029." stands at the foot of the page, at the left
+        # (checked against the image, 2026-12-17): the office's, with the date
+        # at the top right and the note in the left margin, not the petition's.
+        t = [x for x in t if x != 'S. 3029.']
+        office = ['[...] 17[?]. De[?] 96[?]'] + n[n.index('[left margin]') + 1:] + ['S. 3029.']
         hand = n[n.index('[decree beside the petition]') + 1:n.index('[left margin]')]
     elif pid == '0010_a2':
         head = pick(n, 'Berlin, d. 5. Januar 1797.', 'von Prusinska.)')
@@ -120,16 +127,20 @@ def main():
         with io.open(os.path.join(UNIT, name), 'w', encoding='utf-8', newline='\n') as f:
             f.write('\n'.join(lines) + '\n')
 
-    def blocks(comment, items):
+    ROUTINE = {(6, '0010_a2')}     # postage notes: a routine mark whatever its length
+
+    def blocks(comment, items, extra=()):
         y = ['# ' + comment, 'blocks:']
         for doc, pid, first, n in items:
             y += ["  - letter: '%d'" % doc, "    page: '%s'" % pid,
-                  "    first: '%s'" % first.replace("'", "''"), '    lines: %d' % n]
+                  "    first: '%s'" % first.replace("'", "''"), '    lines: %d' % n] + (['    routine: true'] if (doc, pid) in ROUTINE else []) + list(extra)
         return y
 
     write('corpus.txt', out)
     write('office_notes.yml', blocks("The receiving office's marks, at the end of their page (intake/assemble.py).", offices))
-    write('hand_notes.yml', blocks("A second voice on the same sheet: the draft decree beside Michalina's petition.", hands))
+    write('hand_notes.yml', blocks("A second voice on the same sheet: the draft decree beside Michalina's petition.", hands,
+                                        ['    writer: 2', '    title: "Goldbeck\'s reply"',
+                                         '    title_de: "Goldbecks Antwort"']))
     print(len(DOCS), 'documents,', len(seen), 'pages,', len(out), 'lines;', len(offices), 'office blocks')
 
 

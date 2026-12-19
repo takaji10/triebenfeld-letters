@@ -6,7 +6,38 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-56 open: 24 decision, 9 task, 15 claude, 8 waiting.
+57 open: 24 decision, 9 task, 16 claude, 8 waiting.
+
+## Manuscripts - other hands and catchwords (2026-12-17)
+
+- [ ] **Mark the other hands and the catchwords in the remaining manuscript holdings** (`t997-mark-other-hands-and-catchwords`, claude). Many manuscript pages carry writing in more than one hand (a decree or reply beside the
+      letter, a note in the margin, the receiving office's marks), and some English
+      translations ran these on with the main text or printed a catchword (the word a
+      scribe writes at the foot of a page to announce the next) as if it were text. Nr.
+      1413 is done (2026-12-17): its catchwords are dropped in the German and the
+      English, its office marks and the second hand's decree carry labels in the
+      English, and the file number S. 3029 of page 0006_a2 moved from the petition into
+      the office's marks. The audit script pipeline/review/voice_audit.py lists the
+      candidates in the other holdings. The first sweep (2026-12-17) went through all 62
+      holdings: catchwords dropped in Nr. 4680, 3067, 3132 and the French letters of
+      III. HA MdA Nr. 12765; English voice labels added to 4680, 3132, 3570, 3705, 3709
+      and APP 53/71/0/-/57; margin notes set apart in the Prince's file (Oe 1 Bü 9454,
+      documents 179a and 285); the office's marks completed in Nr. 3570 and 3709. The
+      court books were gone through on the text (their earlier readers had already set
+      the marginal notes aside), and the audit now raises no row. A new set-apart kind,
+      "Issuing office", holds the fee accounts and registry numbers of the Prussian
+      documents (t999, done). What remains is what the audit cannot find, a note with no
+      tell-tale words: the Kalisz books and the older holdings have no readers' note
+      files, so their marginalia are found only if a pattern hits, and a page-image pass
+      would be needed. Open items by page are in docs/WORKING_NOTES.md, "The sweep of
+      the other holdings for hands and catchwords". Readings Claude made from images in
+      this sweep are single-reader (the number "416." of Nr. 3132, the second stamp note
+      of Nr. 1413); they stand as read until a second reader or you confirm them. The
+      display of second writers is built (t998, done: each writer is numbered through a
+      document, named where the page gives the name), and verify_site.py now fails the
+      build if a voice block is not labelled in the English. No answer is needed from
+      you.
+      Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
 
 ## The maps (planned 2026-10-23)
 

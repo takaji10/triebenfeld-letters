@@ -78,6 +78,65 @@
     35
    ],
    "scan": "I_HA_Rep_74_Nr_4680_0039_a2-L14_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
    "office_lines": [
     33,
     34,
@@ -168,10 +227,10 @@
  "translation": [
   {
    "page": 1,
-   "en": "Schloss Engers, 28 February 1818.\nTo\nthe Princess von Radziwill,\nRoyal Highness,\nat Poznań.\n[Titles.]\nThe answer to the gracious letter with which Your Royal Highness honoured me under 2 November of last year I believed I must postpone until His Majesty the King had himself decided on the request of Countess Michalina Miączyńska for compensation for the loss which she suffered on the estates of Kolno and Kamionna that have fallen again to her family.\nThis decision has now been taken, and His Majesty has found himself unable, on the grounds stated in the cabinet order of the 31st of last month enclosed in copy, to grant this request. I must very much regret that in these circumstances I can do nothing, on the [uncertain: intercession] of Your Royal Highness, in this matter [text lost]; you will, however, certainly not fail to recognise the weight of the grounds which have prevented His Majesty from granting the compensation sought by Countess Miączyńska.\netc.\nIn the name of His [Serene Highness].\nR. J. No. 1745.\nNo. 10463 and 10,164.\nDispatched 3/3."
+   "en": "Schloss Engers, 28 February 1818.\nTo\nthe Princess von Radziwill,\nRoyal Highness,\nat Poznań.\n[Titles.]\nThe answer to the gracious letter with which Your Royal Highness honoured me under 2 November of last year I believed I must postpone until His Majesty the King had himself decided on the request of Countess Michalina Miączyńska for compensation for the loss which she suffered on the estates of Kolno and Kamionna that have fallen again to her family.\nThis decision has now been taken, and His Majesty has found himself unable, on the grounds stated in the cabinet order of the 31st of last month enclosed in copy, to grant this request. I must very much regret that in these circumstances I can do nothing, on the [uncertain: intercession] of Your Royal Highness, in this matter [text lost]; you will, however, certainly not fail to recognise the weight of the grounds which have prevented His Majesty from granting the compensation sought by Countess Miączyńska.\netc.\nIn the name of His [Serene Highness].\n\n[Written by the receiving office:]\n\nR. J. No. 1745.\nNo. 10463 and 10,164.\nDispatched 3/3."
   }
  ],
- "text_english": "Schloss Engers, 28 February 1818.\nTo\nthe Princess von Radziwill,\nRoyal Highness,\nat Poznań.\n[Titles.]\nThe answer to the gracious letter with which Your Royal Highness honoured me under 2 November of last year I believed I must postpone until His Majesty the King had himself decided on the request of Countess Michalina Miączyńska for compensation for the loss which she suffered on the estates of Kolno and Kamionna that have fallen again to her family.\nThis decision has now been taken, and His Majesty has found himself unable, on the grounds stated in the cabinet order of the 31st of last month enclosed in copy, to grant this request. I must very much regret that in these circumstances I can do nothing, on the [uncertain: intercession] of Your Royal Highness, in this matter [text lost]; you will, however, certainly not fail to recognise the weight of the grounds which have prevented His Majesty from granting the compensation sought by Countess Miączyńska.\netc.\nIn the name of His [Serene Highness].\nR. J. No. 1745.\nNo. 10463 and 10,164.\nDispatched 3/3.",
+ "text_english": "Schloss Engers, 28 February 1818.\nTo\nthe Princess von Radziwill,\nRoyal Highness,\nat Poznań.\n[Titles.]\nThe answer to the gracious letter with which Your Royal Highness honoured me under 2 November of last year I believed I must postpone until His Majesty the King had himself decided on the request of Countess Michalina Miączyńska for compensation for the loss which she suffered on the estates of Kolno and Kamionna that have fallen again to her family.\nThis decision has now been taken, and His Majesty has found himself unable, on the grounds stated in the cabinet order of the 31st of last month enclosed in copy, to grant this request. I must very much regret that in these circumstances I can do nothing, on the [uncertain: intercession] of Your Royal Highness, in this matter [text lost]; you will, however, certainly not fail to recognise the weight of the grounds which have prevented His Majesty from granting the compensation sought by Countess Miączyńska.\netc.\nIn the name of His [Serene Highness].\n\n[Written by the receiving office:]\n\nR. J. No. 1745.\nNo. 10463 and 10,164.\nDispatched 3/3.",
  "summary_en": "Hardenberg to Princess Radziwill, Engers, 28 February 1818. The King has refused Michalina's request, on the grounds in his order of 31 January, which is enclosed.",
  "summary_de": "Hardenberg an die Fürstin Radziwill, Engers, 28. Februar 1818. Der König hat Michalinas Gesuch abgelehnt, aus den Gründen seiner beigefügten Order vom 31. Januar.",
  "reading": {}

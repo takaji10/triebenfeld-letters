@@ -435,3 +435,8 @@ Vergnügen gereichen noch fernerhin Gelegenheit zu finden, der Erfüllung von Ew
 förderlich werden zu können." It is struck through; the margin supplies the wish for success, and, after
 "zu bringen", the promise "und Ihre desfallsigen Anträge bestens zu unterstützen". The draft and the
 instruction to the envoy (document 13) both carry the signing note "28/4".
+
+## The writers of documents 1 and 6 (2026-12-19)
+
+- **Document 1** (the letter of 25 October 1814, 0003_a2): the main text is Triebenfeld's (writer 1). The registry marks at the foot ("C. 558. pr: 31. Dec. 1814", "Warschau", "No. 569", "J 23/11", "Z. 23/11", "abgez 25/11", with the delivery note "abgegeben ... Küster") are the receiving office's: one routine block (`office_notes.yml`, 9 lines). Stägemann's reply, "Wien d. 25 Nov [18]14" to the initials "St[ä]g[emann]" and "H[arden]b[er]g" (12 lines, `hand_notes.yml`), is writer 2 ("Stägemann's reply"); before this the first four marks had been lumped into the reply and its last three lines had stayed in the main text. The two initials under it are signatures, not a third writer.
+- **Document 6** (the letter of 1815 with the chancery's drafts): the two draft replies on 0012_a2 and its continuation on 0013_a1 are one hand (same slant, letter forms and ink at the same scale), a draftsman who signs nothing: writer 2 in both blocks, untitled ("Writer 2:").

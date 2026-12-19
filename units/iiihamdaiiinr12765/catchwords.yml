@@ -1,0 +1,8 @@
+# Catchwords the line-break pass does not find (format: units/oe1bu14526/catchwords.yml).
+# Each was checked against the page image (2026-12-17). The transcription keeps the word, it is
+# on the page; the reading text and the English say it once.
+
+# 0007_a2: the catchword 'par' written small below 'réclamer', right; 0008_a1 begins 'par sa puissante intervention ...'. It stands at the end of the line in the transcription.
+- {letter: "4", page: 1, line: 158, drop: "par",
+   text: "Je me vois donc dans la nécessité de recourir aux bons offices de Votre Excellence, pour réclamer par",
+   next: "Repondre qu’il faudra attendre le règlement définitif des affaires de Pologne que ce moment ne parait pas eloigné, que le Prince fera alors tout ce qui dependra de lui pour appuyer les réclamations de S. A."}

@@ -147,3 +147,13 @@ the claim check in intake/claim_check.yml (Sonnet: 78 statements; 10 overstated,
 places: "nicht anzurathen" on 0014 and 0019 is "nicht unzurathen" on the page
 ("u" read as "a"); corrected.
 
+
+## Other hands and catchwords (2026-12-17)
+
+Checked against the page images with `pipeline/review/voice_audit.py`.
+
+- Five catchwords listed in `catchwords.yml` (doc 5 p.1 "[...]", doc 7 "die", doc 12 "Remittirung", "erstattetes", "In"); the English pages break where the German pages do.
+- 0006_a2: `S. 3029.` is at the foot of the page, at the left, and belongs to the office's marks, not the petition (`intake/assemble.py`). The decree beside the petition is signed Goldbeck; the note in the left margin and the date at the top right are the office's.
+- The English now carries `[Written by the receiving office:]` and `[Written in another hand:]` lines (20 office blocks, 1 hand block).
+- "Ad mandat." lines in the drafts are the drafts' own formula, not a second voice (`voice_audit_ignore.yml`); five further "Ad Mandatum." lines in documents 6, 10, 11 and 15 were not looked at on the images.
+- Open: on 0002_a2 the stamp-duty note "6 gl. Stpl." stands in the left margin twice; the reading has it once.

@@ -20,8 +20,8 @@
  "place": "Dresden",
  "sender": "Michalina Prusimska",
  "recipient": "König Friedrich Wilhelm III",
- "line_start": 855,
- "line_end": 914,
+ "line_start": 856,
+ "line_end": 915,
  "uncertainty_count": 2,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -38,8 +38,8 @@
   {
    "page": 1,
    "page_id": "0027_a2",
-   "line_start": 857,
-   "line_end": 866,
+   "line_start": 858,
+   "line_end": 867,
    "n_lines": 10,
    "diplomatic": "Sire!\nC'est avec la confiance qu'inspirent Votre bonté et Votre justice, que\nje viens déposer aux pieds de Votre Majesté ma trés humble\nrequête; elle est, j'ose Vous l'assurer Sire, l'expression simple et\nvrai d'une jeune personne de quinze ans, qui n'est parvenue à cet âge\noù l'on commence à refléchir sur sa situation, que pour connaitre toute\nAntenoia[?]\nAn den Groskantzler v Goldbeck\nBerlin d 24t Febr 98\nS: 615.",
    "transcription": "Sire!\nC'est avec la confiance qu'inspirent Votre bonté et Votre justice, que\nje viens déposer aux pieds de Votre Majesté ma trés humble\nrequête; elle est, j'ose Vous l'assurer Sire, l'expression simple et\nvrai d'une jeune personne de quinze ans, qui n'est parvenue à cet âge\noù l'on commence à refléchir sur sa situation, que pour connaitre toute\nAntenoia[?]\nAn den Groskantzler v Goldbeck\nBerlin d 24t Febr 98\nS: 615.",
@@ -63,6 +63,35 @@
     9
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0027_a2-L13_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
    "office_lines": [
     6,
     7,
@@ -81,8 +110,8 @@
   {
    "page": 2,
    "page_id": "0028_a1",
-   "line_start": 868,
-   "line_end": 894,
+   "line_start": 869,
+   "line_end": 895,
    "n_lines": 27,
    "diplomatic": "la rigueur de la sienne. Je me bornerai à faire connaitre à Votre Ma¬\njesté ce que je suppose y avoir donné lieu, laissant à Son cœur pater¬\nnel à plaider lui même, ma cause contre tout ce qui lui paraitra dans\nles Loix ou plutot de la part des interprêtes des Loix de trop rigoureux\nà mon égard.\nA l'áge de dix ans, Sire, et deux années avant les évenemens de la\nPologne je fus conffiée par mes parens à une dame de Dresde qui\nse chargea de mon education. Je suis restée chez elle jusqu'a l'année\npassée, et ce n'a été qu'à cette epoque que j'ai appris que j'etais\ntotalement privée des biens de mon pere et de ma mere, et que n'étant\nplus en état de payer ma pension et de fournir aux frais de mon\neducation, il ne me restait d'autre risource que celle de reclamer l'ho¬\nspitalité chez un de mes parens dont l'amitié et les bontés font\ndans ce moment mon unique soutient. Voulant connaitre, Sire,\nla cause d'une situation si contraire à celle que me promettait la\nfortune de mon pere et de ma mere, j'ai appris que tous leurs biens\nont été confisqués. Quelque soit mon respect et ma soumission pour\nles Loix du gouvernement au quel la providence m'a attachée, Votre\nMajesté n'attend pas que je vienne ici censurer leur conduite Elle\npermettra plutot à un enfant de faire valoir auprés d'Elle tout\nce que peut contribuer à la justification de son pere et lui faire\ntrouver grace au prés d'Elle.\nMon pere craignant la rigueur du gouvernement se retira dans le\npays étranger. Il se disposa Sire à obeir aux edits qui ordonnaient son\nretour, lorsqu'une longue maladie de la quelle ma mere est morte\nl'empecha de se rendre dans le delai prescrit. Ce fait est constaté par\ndes certificats signés des Medecins, visés par le gouvernement de Venise",
    "transcription": "la rigueur de la sienne. Je me bornerai à faire connaitre à Votre Ma-\njesté ce que je suppose y avoir donné lieu, laissant à Son cœur pater-\nnel à plaider lui même, ma cause contre tout ce qui lui paraitra dans\nles Loix ou plutot de la part des interprêtes des Loix de trop rigoureux\nà mon égard.\nA l'áge de dix ans, Sire, et deux années avant les évenemens de la\nPologne je fus conffiée par mes parens à une dame de Dresde qui\nse chargea de mon education. Je suis restée chez elle jusqu'a l'année\npassée, et ce n'a été qu'à cette epoque que j'ai appris que j'etais\ntotalement privée des biens de mon pere et de ma mere, et que n'étant\nplus en état de payer ma pension et de fournir aux frais de mon\neducation, il ne me restait d'autre risource que celle de reclamer l'ho\nspitalité chez un de mes parens dont l'amitié et les bontés font\ndans ce moment mon unique soutient. Voulant connaitre, Sire,\nla cause d'une situation si contraire à celle que me promettait la\nfortune de mon pere et de ma mere, j'ai appris que tous leurs biens\nont été confisqués. Quelque soit mon respect et ma soumission pour\nles Loix du gouvernement au quel la providence m'a attachée, Votre\nMajesté n'attend pas que je vienne ici censurer leur conduite Elle\npermettra plutot à un enfant de faire valoir auprés d'Elle tout\nce que peut contribuer à la justification de son pere et lui faire\ntrouver grace au prés d'Elle.\nMon pere craignant la rigueur du gouvernement se retira dans le\npays étranger. Il se disposa Sire à obeir aux edits qui ordonnaient son\nretour, lorsqu'une longue maladie de la quelle ma mere est morte\nl'empecha de se rendre dans le delai prescrit. Ce fait est constaté par\ndes certificats signés des Medecins, visés par le gouvernement de Venise",
@@ -107,8 +136,8 @@
   {
    "page": 3,
    "page_id": "0028_a2",
-   "line_start": 896,
-   "line_end": 914,
+   "line_start": 897,
+   "line_end": 915,
    "n_lines": 19,
    "diplomatic": "et par l'ambassadeur de Sa Majesté dans cette ville. Ces Certificats arrivés trop\ntard par la négligeance de postes pour avoir produit un effet favorable sont[?]\nencore déposés dans la regence de Posen.\nVoila en peu de mots, Sire tout ce que ma tendresse et la verité m'ont auto¬\nrisé à dire de mes parens. Quant a moi, je ne puis entrer dans aucunes\njustification ne connaissant pas meme en quoi j'ai pu meriter la rigueur\nde mon sort. Le cœur paternel et juste de Votre Majesté saura ce qu'il\ndoit y porter d'adoucissement. Son jugement quelqu'il soit sera\nreçu avec le respect que tout fidele sujet doit a son souverain, surtout\nquand ce sentiment est encore comandé par les vertus que Votre\nMajesté ne cesse de faire briller.\nJe suis avec le plus profond respect.\nSire\nde Votre Majesté\nDresde ce 17 fevrier\n1798\nLa trés humble et trés obeissante ser¬\nvante et fidele sujete.\nMichalina Prusimska",
    "transcription": "et par l'ambassadeur de Sa Majesté dans cette ville. Ces Certificats arrivés trop\ntard par la négligeance de postes pour avoir produit un effet favorable sont[?]\nencore déposés dans la regence de Posen.\nVoila en peu de mots, Sire tout ce que ma tendresse et la verité m'ont auto\nrisé à dire de mes parens. Quant a moi, je ne puis entrer dans aucunes\njustification ne connaissant pas meme en quoi j'ai pu meriter la rigueur\nde mon sort. Le cœur paternel et juste de Votre Majesté saura ce qu'il\ndoit y porter d'adoucissement. Son jugement quelqu'il soit sera\nreçu avec le respect que tout fidele sujet doit a son souverain, surtout\nquand ce sentiment est encore comandé par les vertus que Votre\nMajesté ne cesse de faire briller.\nJe suis avec le plus profond respect.\nSire\nde Votre Majesté\nDresde ce 17 fevrier\n1798\nLa trés humble et trés obeissante ser\nvante et fidele sujete.\nMichalina Prusimska",
@@ -146,7 +175,7 @@
    "page": 3,
    "page_id": "0028_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0028_a2-L13_03.jpg",
-   "line": 914,
+   "line": 915,
    "doc_line": 56
   }
  ],
@@ -161,7 +190,7 @@
    "page": 1,
    "page_id": "0027_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0027_a2-L13_01.jpg",
-   "line": 865,
+   "line": 866,
    "doc_line": 9
   },
   {
@@ -172,7 +201,7 @@
    "page": 2,
    "page_id": "0028_a1",
    "scan": "I_HA_Rep_7_C_Nr_1413_0028_a1-L13_02.jpg",
-   "line": 874,
+   "line": 875,
    "doc_line": 17
   },
   {
@@ -183,7 +212,7 @@
    "page": 2,
    "page_id": "0028_a1",
    "scan": "I_HA_Rep_7_C_Nr_1413_0028_a1-L13_02.jpg",
-   "line": 894,
+   "line": 895,
    "doc_line": 37
   },
   {
@@ -194,7 +223,7 @@
    "page": 3,
    "page_id": "0028_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0028_a2-L13_03.jpg",
-   "line": 898,
+   "line": 899,
    "doc_line": 40
   },
   {
@@ -205,7 +234,7 @@
    "page": 3,
    "page_id": "0028_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0028_a2-L13_03.jpg",
-   "line": 910,
+   "line": 911,
    "doc_line": 52
   }
  ],
@@ -213,7 +242,7 @@
  "translation": [
   {
    "page": 1,
-   "en": "Sire!\nIt is with the confidence inspired by your goodness and your justice that I come to lay at Your Majesty's feet my most humble petition; it is, I dare assure you, Sire, the simple and true expression of a young person of fifteen, who has reached the age at which one begins to reflect on one's situation only to know all\n[uncertain: Antenoia]\nTo the Grand Chancellor von Goldbeck,\nBerlin, 24 February 98.\nS: 615."
+   "en": "Sire!\nIt is with the confidence inspired by your goodness and your justice that I come to lay at Your Majesty's feet my most humble petition; it is, I dare assure you, Sire, the simple and true expression of a young person of fifteen, who has reached the age at which one begins to reflect on one's situation only to know all\n\n[Written by the receiving office:]\n\n[uncertain: Antenoia]\nTo the Grand Chancellor von Goldbeck,\nBerlin, 24 February 98.\nS: 615."
   },
   {
    "page": 2,
@@ -224,7 +253,7 @@
    "en": "and by the ambassador of Your Majesty in that city. These certificates, having arrived too late through the negligence of the post to have produced a favourable effect, [uncertain: are] still deposited with the Regency of Poznań.\nThat in few words, Sire, is all that my affection and the truth have authorised me to say of my parents. As for myself, I can enter upon no justification, not even knowing in what I can have deserved the rigour of my fate. The fatherly and just heart of Your Majesty will know what relief it should bring to it. Your judgment, whatever it may be, will be received with the respect that every faithful subject owes his sovereign, above all when that sentiment is further commanded by the virtues which Your Majesty does not cease to make shine.\nI am with the most profound respect,\nSire,\nYour Majesty's\nDresden, 17 February\n1798\nthe most humble and most obedient servant and faithful subject,\nMichalina Prusimska"
   }
  ],
- "text_english": "Sire!\nIt is with the confidence inspired by your goodness and your justice that I come to lay at Your Majesty's feet my most humble petition; it is, I dare assure you, Sire, the simple and true expression of a young person of fifteen, who has reached the age at which one begins to reflect on one's situation only to know all\n[uncertain: Antenoia]\nTo the Grand Chancellor von Goldbeck,\nBerlin, 24 February 98.\nS: 615.\n\nthe rigour of hers. I shall confine myself to making known to Your Majesty what I suppose to have given rise to it, leaving it to your fatherly heart to plead my cause itself against all that may seem to it, in the laws, or rather on the part of the interpreters of the laws, too rigorous towards me.\nAt the age of ten, Sire, and two years before the events in Poland, I was entrusted by my parents to a lady of Dresden who took charge of my education. I stayed with her until last year, and it was only at that time that I learned that I was wholly deprived of the property of my father and of my mother, and that, being no longer able to pay my board and to meet the expenses of my education, no other resource was left to me than to claim the hospitality of one of my relations, whose friendship and goodness are at this moment my only support. Wishing to know, Sire, the cause of a situation so contrary to that which the fortune of my father and mother promised me, I learned that all their property had been confiscated. Whatever my respect and submission to the laws of the government to which Providence has attached me, Your Majesty does not expect that I should come here to censure their conduct. You will rather permit a child to set before you all that may contribute to the justification of her father and to find him grace with you.\nMy father, fearing the rigour of the government, withdrew to a foreign country. He was preparing, Sire, to obey the edicts which ordered his return, when a long illness, of which my mother died, prevented him from presenting himself within the time prescribed. This fact is established by certificates signed by physicians, countersigned by the government of Venice\n\nand by the ambassador of Your Majesty in that city. These certificates, having arrived too late through the negligence of the post to have produced a favourable effect, [uncertain: are] still deposited with the Regency of Poznań.\nThat in few words, Sire, is all that my affection and the truth have authorised me to say of my parents. As for myself, I can enter upon no justification, not even knowing in what I can have deserved the rigour of my fate. The fatherly and just heart of Your Majesty will know what relief it should bring to it. Your judgment, whatever it may be, will be received with the respect that every faithful subject owes his sovereign, above all when that sentiment is further commanded by the virtues which Your Majesty does not cease to make shine.\nI am with the most profound respect,\nSire,\nYour Majesty's\nDresden, 17 February\n1798\nthe most humble and most obedient servant and faithful subject,\nMichalina Prusimska",
+ "text_english": "Sire!\nIt is with the confidence inspired by your goodness and your justice that I come to lay at Your Majesty's feet my most humble petition; it is, I dare assure you, Sire, the simple and true expression of a young person of fifteen, who has reached the age at which one begins to reflect on one's situation only to know all\n\n[Written by the receiving office:]\n\n[uncertain: Antenoia]\nTo the Grand Chancellor von Goldbeck,\nBerlin, 24 February 98.\nS: 615.\n\nthe rigour of hers. I shall confine myself to making known to Your Majesty what I suppose to have given rise to it, leaving it to your fatherly heart to plead my cause itself against all that may seem to it, in the laws, or rather on the part of the interpreters of the laws, too rigorous towards me.\nAt the age of ten, Sire, and two years before the events in Poland, I was entrusted by my parents to a lady of Dresden who took charge of my education. I stayed with her until last year, and it was only at that time that I learned that I was wholly deprived of the property of my father and of my mother, and that, being no longer able to pay my board and to meet the expenses of my education, no other resource was left to me than to claim the hospitality of one of my relations, whose friendship and goodness are at this moment my only support. Wishing to know, Sire, the cause of a situation so contrary to that which the fortune of my father and mother promised me, I learned that all their property had been confiscated. Whatever my respect and submission to the laws of the government to which Providence has attached me, Your Majesty does not expect that I should come here to censure their conduct. You will rather permit a child to set before you all that may contribute to the justification of her father and to find him grace with you.\nMy father, fearing the rigour of the government, withdrew to a foreign country. He was preparing, Sire, to obey the edicts which ordered his return, when a long illness, of which my mother died, prevented him from presenting himself within the time prescribed. This fact is established by certificates signed by physicians, countersigned by the government of Venice\n\nand by the ambassador of Your Majesty in that city. These certificates, having arrived too late through the negligence of the post to have produced a favourable effect, [uncertain: are] still deposited with the Regency of Poznań.\nThat in few words, Sire, is all that my affection and the truth have authorised me to say of my parents. As for myself, I can enter upon no justification, not even knowing in what I can have deserved the rigour of my fate. The fatherly and just heart of Your Majesty will know what relief it should bring to it. Your judgment, whatever it may be, will be received with the respect that every faithful subject owes his sovereign, above all when that sentiment is further commanded by the virtues which Your Majesty does not cease to make shine.\nI am with the most profound respect,\nSire,\nYour Majesty's\nDresden, 17 February\n1798\nthe most humble and most obedient servant and faithful subject,\nMichalina Prusimska",
  "summary_en": "Michalina Prusimska, aged fifteen, to the King, Dresden, 17 February 1798, in French. Placed at ten with a lady at Dresden, she learned only last year that all her parents' property had been confiscated; she can no longer pay for her keep and lives with a relation. Her father, she writes, left the country for fear of the government's severity and was preparing to return as the edicts required when her mother's long illness and death prevented him; doctors' certificates, endorsed by the government of Venice and the Prussian ambassador, arrived too late and lie at Posen. She asks the King to soften her lot.",
  "summary_de": "Michalina Prusimska, fünfzehn Jahre alt, an den König, Dresden, 17. Februar 1798, auf Französisch. Mit zehn Jahren einer Dame in Dresden anvertraut, erfuhr sie erst im vergangenen Jahr, dass das gesamte Vermögen ihrer Eltern eingezogen ist; sie kann ihren Unterhalt nicht mehr bezahlen und lebt bei einem Verwandten. Ihr Vater, schreibt sie, sei aus Furcht vor der Strenge der Regierung ins Ausland gegangen und habe den Edikten gemäß zurückkehren wollen, als die lange Krankheit und der Tod der Mutter ihn hinderten; ärztliche Zeugnisse, von der Regierung in Venedig und dem preußischen Gesandten beglaubigt, seien zu spät angekommen und lägen in Posen. Sie bittet den König, ihr Los zu mildern.",
  "reading": {}

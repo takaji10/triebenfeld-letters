@@ -1,7 +1,7 @@
 pages:
 - page: 1
   confidence: high
-  marker_count: 6
+  marker_count: 7
   en: 'Berlin, 10 November 1796.
 
 
@@ -78,9 +78,14 @@ pages:
     Goldbeck
 
 
-    6 gr. stamp [uncertain: duty]
+    [Written by the receiving office:]
+
 
     On the 15th all to the post with enclosures
 
-    S. 2663.'
+    S. 2663.
+
+    6 gr. stamp [uncertain: duty]
+
+    6 gr. stamp [uncertain: duty]'
 names: []

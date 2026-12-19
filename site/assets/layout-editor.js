@@ -47,7 +47,7 @@
   // ---- the model: a flat list of paragraphs per page ---------------------------
   // {r: [[text, ''|'i'], ...], i: 0-3, a: 'l'|'c'|'r', box: null|kind, nb: starts a new box}
   var KIND_OF = { '[Written by the receiving office:]': 'office', '[Written in the margin:]': 'margin',
-                  '[Written in another hand:]': 'hand' };
+                  '[Written in another hand:]': 'hand', '[Issuing office:]': 'issuing' };
   function fromEn(en) {
     var out = [], box = null, nb = false;
     en.split(/\n\s*\n/).forEach(function (para) {
@@ -444,7 +444,7 @@
       li.classList.toggle('tf-changed', !!german.breaks[li.getAttribute('data-ln')]);
       var n = +li.getAttribute('data-ln'), v = null;
       german.voices.forEach(function (x) { if (n >= x.from && n <= x.to) v = x.kind; });
-      ['office', 'margin', 'hand', 'none'].forEach(function (k) { li.classList.toggle('tf-v-' + k, v === k); });
+      ['office', 'margin', 'hand', 'issuing', 'none'].forEach(function (k) { li.classList.toggle('tf-v-' + k, v === k); });
     });
   }
   function saveGerman() {

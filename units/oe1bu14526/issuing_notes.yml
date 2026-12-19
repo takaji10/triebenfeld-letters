@@ -1,0 +1,23 @@
+# Notes of the office that issued the document: the fee account and the registry number at the
+# foot of a page or beside the docket, in a smaller hand than the text. Set apart under "Issuing
+# office" (the editor, 2026-12-17: "You can use issuing office"). Found on the
+# images (2026-12-17). Format: units/app5314550221/margin_notes.yml.
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+blocks:
+  - letter: '10'
+    page: '0064_a2'
+    first: 'Nro 286'
+    lines: 1
+  - letter: '16'
+    page: '0101_a1'
+    first: 'No 1308'
+    lines: 4
+  - letter: '22'
+    page: '0138_b'
+    first: 'Taxe 1 rt 2 g'
+    lines: 4
+  - letter: '22'
+    page: '0153_a1'
+    first: 'Taxe: 2 rt. 2 gg.'
+    lines: 5

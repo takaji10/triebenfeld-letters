@@ -387,6 +387,7 @@ def already(letter_id, tag=None):
 OFFICE_MARK = '[Vermerk der empfangenden Behörde:]'
 MARGIN_MARK = '[Am Rand geschrieben:]'   # margin_notes.yml (2026-10-21)
 HAND_MARK = '[Von anderer Hand geschrieben:]'   # hand_notes.yml (2026-11-22)
+ISSUING_MARK = '[Ausstellende Behörde:]'   # issuing_notes.yml (2026-12-17)
 # Closes a set-apart block that the document's own text follows on the same page
 # (2026-11-22); the English renders it `[The document continues:]`, which the
 # site does not show (site/assets/letter.js).
@@ -417,13 +418,15 @@ def german_for(rec):
         office = set(p.get('office_paragraphs') or [])
         margin = set(p.get('margin_paragraphs') or [])
         hand = set(p.get('hand_paragraphs') or [])
-        marks = {'office': OFFICE_MARK, 'margin': MARGIN_MARK, 'hand': HAND_MARK}
+        issuing = set(p.get('issuing_paragraphs') or [])
+        marks = {'office': OFFICE_MARK, 'margin': MARGIN_MARK, 'hand': HAND_MARK,
+                 'issuing': ISSUING_MARK}
         paras, cur = [], None
         for k, x in enumerate(p.get('paragraphs') or []):
             if not x.strip():
                 continue
             kind = ('office' if k in office else 'margin' if k in margin
-                    else 'hand' if k in hand else None)
+                    else 'hand' if k in hand else 'issuing' if k in issuing else None)
             if kind != cur:
                 if kind:
                     paras.append(marks[kind])
@@ -542,8 +545,15 @@ def user_block(rec, corr, g=None):
                     "decision beneath the text. Render the label as a paragraph of its "
                     "own, exactly `[Written in another hand:]`, and translate what "
                     "follows. Do not count the label among your markers.")
+    if any(p.get('issuing_paragraphs') for p in rec['pages']):
+        meta.append(f"NOTE: the line `{ISSUING_MARK}` is the edition's own label, not "
+                    "manuscript text. What follows it on that page was written by the "
+                    "office that issued the document: the fee account, the registry "
+                    "number. Render the label as a paragraph of its own, exactly "
+                    "`[Issuing office:]`, and translate what follows. "
+                    "Do not count the label among your markers.")
     if any(p.get('office_paragraphs') or p.get('margin_paragraphs') or p.get('hand_paragraphs')
-           for p in rec['pages']):
+           or p.get('issuing_paragraphs') for p in rec['pages']):
         meta.append(f"NOTE: the line `{END_MARK}` is the edition's own marker: the "
                     "set-apart block above it has ended and the document's own text "
                     "resumes. Render it as a paragraph of its own, exactly `[The "

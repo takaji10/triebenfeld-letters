@@ -734,6 +734,54 @@ sup.fn { font-size: .7em; line-height: 0; vertical-align: super; color: var(--in
 .text-view[data-view="reading"] .sideways p,
 .text-view[data-view="translation"] .sideways p { text-indent: 0; margin-top: .2em; }
 
+/* Voices (the editor, 2026-12-17): the main text stays plain and full size. Another voice - a second
+   writer, a margin note, the receiving or the issuing office's note - is indented under a thin rule in
+   a muted colour, with no shading, and a title in small sans type ending in a colon: the writer's name
+   where it is known ("Goldbeck's reply:"), otherwise "Writer 2:", "Margin note:", "Receiving office:".
+   A routine mark (a file number, a date, a postage or fee note) is one quiet grey line with no title.
+   The kinds differ in the rule's style (solid, dashed, double, dotted) as well as its colour, so they
+   stay apart without colour. */
+:root {
+  --v-hand:    #2f5d8a;
+  --v-margin:  #3f6b4a;
+  --v-office:  #7a3b2e;
+  --v-issuing: #7b6a45;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --v-hand:    #7fb0e0;
+    --v-margin:  #8fc79b;
+    --v-office:  #d49a8c;
+    --v-issuing: #cdb98a;
+  }
+}
+.sideways.voice {
+  --vc: var(--ink-soft);
+  margin: .9em 0 .9em 1.2em;
+  padding: .1em 0 .2em .9em;
+  border-left: 2px solid color-mix(in srgb, var(--vc) 55%, transparent);
+  font-size: .95em;
+}
+.voice-hand { --vc: var(--v-hand); }
+.voice-margin { --vc: var(--v-margin); }
+.voice-office { --vc: var(--v-office); }
+.voice-issuing { --vc: var(--v-issuing); }
+.sideways.voice-margin { border-left-style: dashed; }
+.sideways.voice-office { border-left-style: double; border-left-width: 4px; }
+.sideways.voice-issuing { border-left-style: dotted; border-left-width: 3px; }
+.voice-title { font-family: var(--sans); font-size: .82rem; font-weight: 600; font-style: normal;
+               color: var(--vc); margin-bottom: .1em; }
+.sideways.voice-routine {
+  margin: .5em 0 .5em 1.2em;
+  padding: 0;
+  border: 0;
+  font-family: var(--sans);
+  font-size: .78rem;
+  line-height: 1.4;
+  color: var(--ink-faint);
+}
+.sideways.voice-routine p, .sideways.voice-routine ol.dip { margin: .1em 0; }
+
 /* A document laid out as a table (a register of creditors): entry number,
    name, then amounts grouped by currency. Scrolls sideways on its own rather
    than widening the page. */

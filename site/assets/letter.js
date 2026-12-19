@@ -73,27 +73,66 @@
   var KINDS = {
     '[Written by the receiving office:]': ['office_note', 'office-note', 'Written by the receiving office'],
     '[Written in the margin:]': ['margin_note', 'margin-note', 'Written in the margin'],
-    '[Written in another hand:]': ['hand_note', 'hand-note', 'Written in another hand']
+    '[Written in another hand:]': ['hand_note', 'hand-note', 'Written in another hand'],
+    '[Issuing office:]': ['issuing_note', 'issuing-note', 'Issuing office']
   };
   var CONTINUES = '[The document continues:]';
+  // The voices of a page, as the build lists them in data-voices (kind, title, German title,
+  // routine mark or not), in the order they stand on the page. The nth label of a kind in the
+  // English takes the nth voice of that kind: so a second writer shows as "Writer 2:" or by name
+  // ("Goldbeck's reply:"), and a routine mark (a file number, a date) as a quiet grey line without a
+  // title (the editor, 2026-12-17).
+  var KIND_OF = {
+    '[Written by the receiving office:]': 'office',
+    '[Written in the margin:]': 'margin',
+    '[Written in another hand:]': 'hand',
+    '[Issuing office:]': 'issuing'
+  };
+  var DEFAULT_TITLE = {
+    office: ['Receiving office', 'Empfangende Behörde'], margin: ['Margin note', 'Randnotiz'],
+    hand: ['Writer 2', 'Schreiber 2'], issuing: ['Issuing office', 'Ausstellende Behörde']
+  };
+  function currentLang() {
+    try { return localStorage.getItem('tf-lang') === 'de' ? 'de' : 'en'; } catch (e) { return 'en'; }
+  }
+  function voiceQueue(el) {
+    var q = {}, raw = el && el.getAttribute && el.getAttribute('data-voices');
+    if (!raw) return q;
+    try { JSON.parse(raw).forEach(function (v) { (q[v.k] = q[v.k] || []).push(v); }); } catch (e) { /* none */ }
+    return q;
+  }
+  function takeVoice(q, kind) {
+    var l = q[kind];
+    if (l && l.length) return l.shift();
+    var d = DEFAULT_TITLE[kind];
+    return { k: kind, t: d[0], td: d[1], r: false };
+  }
+  function voiceBox(kind, v) {
+    var box = document.createElement('div');
+    if (v.r) { box.className = 'sideways voice-routine voice-' + kind; return box; }
+    box.className = 'sideways voice voice-' + kind;
+    var note = document.createElement('div');
+    note.className = 'voice-title';
+    var en = v.t + ':', de = (v.td || v.t) + ':';
+    note.setAttribute('data-en', en);
+    note.setAttribute('data-de', de);
+    note.textContent = currentLang() === 'de' ? de : en;
+    box.appendChild(note);
+    return box;
+  }
   function fillTranslation(el, en) {
     var box = el;
+    var queue = voiceQueue(el);
     en.split(/\n\s*\n/).forEach(function (para) {
       para = para.replace(/^\s+|\s+$/g, '');
       if (!para) return;
       if (para === CONTINUES) { box = el; return; }
-      var kind = KINDS[para];
+      var kind = KIND_OF[para];
       if (kind) {
-        // What the receiving office wrote on the letter, a note in the margin,
-        // or a second voice in another hand, set apart under the same label as
-        // in the other views.
-        box = document.createElement('div');
-        box.className = 'sideways ' + kind[1];
-        var note = document.createElement('div');
-        note.className = 'sideways-note';
-        note.setAttribute('data-i18n', kind[0]);
-        note.textContent = label(kind[0], kind[2]);
-        box.appendChild(note);
+        // What the receiving or the issuing office wrote on the letter, a note in the margin,
+        // or a second voice in another hand, set apart under the same title as in the other
+        // views.
+        box = voiceBox(kind, takeVoice(queue, kind));
         el.appendChild(box);
         return;
       }
@@ -143,23 +182,15 @@
     });
     return el;
   }
-  function boxFor(kind) {
-    var k = { office: KINDS['[Written by the receiving office:]'],
-              margin: KINDS['[Written in the margin:]'],
-              hand: KINDS['[Written in another hand:]'] }[kind];
-    var box = document.createElement('div');
-    box.className = 'sideways ' + k[1];
-    var note = document.createElement('div');
-    note.className = 'sideways-note';
-    note.setAttribute('data-i18n', k[0]);
-    note.textContent = label(k[0], k[2]);
-    box.appendChild(note);
-    return box;
+  function boxFor(kind, el) {
+    var q = el ? (el._voiceQ = el._voiceQ || voiceQueue(el)) : {};
+    return voiceBox(kind, takeVoice(q, kind));
   }
   function fillLayout(el, layout) {
+    el._voiceQ = voiceQueue(el);
     (layout || []).forEach(function (item) {
       if (item.p) { el.appendChild(layoutPara(item.p)); return; }
-      var box = boxFor(item.box);
+      var box = boxFor(item.box, el);
       (item.ps || []).forEach(function (p) { box.appendChild(layoutPara(p)); });
       el.appendChild(box);
     });

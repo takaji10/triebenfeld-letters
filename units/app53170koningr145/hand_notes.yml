@@ -1,0 +1,17 @@
+# A second voice on the same sheet, in another hand (pipeline/build/corpus_pages.py,
+# SET_APART; the shape of office_notes.yml).
+#   first: the block's first line exactly as it stands in corpus.txt
+#   lines: how many lines the block has
+# 0715_a2 (the last page): "Legit Ubysz" stands at the lower left, apart from the
+# attestation and below the strokes that cancel the blank space, in a lighter, more
+# flowing hand than the copyist's: a collator's note, not part of the extract's text
+# (seen on the image, 2026-12-17; the hand is judged by the letter forms and the ink,
+# not proved).
+blocks:
+  - letter: '1'
+    page: '0715_a2'
+    first: 'Legit Ubysz'
+    lines: 1
+    writer: 2
+    title: 'Ubysz'
+    title_de: 'Ubysz'

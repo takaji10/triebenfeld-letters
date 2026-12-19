@@ -1,0 +1,21 @@
+# Catchwords the line-break pass does not find (format: units/oe1bu14526/catchwords.yml).
+#
+# Each is the word written alone at the right of a page's foot, announcing the
+# next page's first word (checked against the images, 2026-12-17). The pass
+# finds neither: the receiving office's marks follow the catchword on the page
+# (WORKING_NOTES: "A catchword above an office note is not found"). The
+# transcription keeps them, they are on the page; the reading text and the
+# English say each word once.
+
+# 0007_a2: the line ends "durch Über-", the catchword "nahme" (underlined)
+# stands below at the right, and 0008_a1 begins "nahme der Stelle".
+- {letter: "5", page: 1, line: 165, drop: "line",
+   text: "nahme",
+   next: "Pr: d. 11. Septbr 1817."}
+
+# 0031_a2: the catchword "übergeben" at the foot, right; 0032_a1 begins
+# "übergeben; und Allerhöchst Dero ..." (the office's notes in the left margin
+# follow it in the transcription).
+- {letter: "10", page: 1, line: 1025, drop: "line",
+   text: "übergeben",
+   next: "Num 10463."}

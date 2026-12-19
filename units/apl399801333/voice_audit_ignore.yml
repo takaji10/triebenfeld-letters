@@ -1,0 +1,7 @@
+# Looked at and settled (2026-12-17).
+
+- check: label-missing
+  why: >-
+    The English of document 3 labels the office's notes in its own words, which
+    also say the language: "[Note of the office, in Russian:]" and "[Note in
+    Polish:]". The standard "[Written by the receiving office:]" would say less.

@@ -1,0 +1,6 @@
+# Looked at and settled (2026-12-17). `text` matches the start of a line.
+- page: "0026_a2"
+  text: "behalten werden müssen, nunmehr eingegangen"
+  why: "In the middle of a sentence of the text; not a note (read from the transcription; the page not looked at for this line)."
+- check: "note-file"
+  why: "The readers' note files on the pages without a voice block hold foliation numbers, pencil strokes, underlinings and marginal letters (A/, B/, C/, D/), not text of another writer (read from the note files, 2026-12-17; not every page looked at on the image). The note files with text (dates, numbers, the office remarks) are in office_notes.yml, except 0007_a1 (\"N. Pr. D. [?]\", \"Rother 28/8\"), which is left to a reader pass."

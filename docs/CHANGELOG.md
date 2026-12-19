@@ -4,6 +4,41 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-17: other hands and catchwords, Nr. 1413 first
+
+The audit `pipeline/review/voice_audit.py` over all 62 holdings (82 candidates), and the pilot on I. HA GR, Rep. 7 C,
+Nr. 1413: five catchwords dropped (`catchwords.yml`; the English pages now break where the German pages do), the file
+number S. 3029 of 0006_a2 moved to the office's marks, and the English given its voice labels (20 office blocks, one
+second-hand block). To-do items t997 (the sweep of the other holdings) and t998 (how a second writer looks and is named).
+Nothing published.
+
+## 2026-12-19: the writers and the voice display (t998)
+
+How a second writer is shown, as the editor approved it: the main text plain; another voice an indented block under a thin
+coloured rule with a title ending in a colon, "Writer 2:" or the writer's name ("Goldbeck's reply:", "Stägemann's reply:",
+"The King's decision:", "Ubysz:"); routine marks one grey line; "Margin note:", "Receiving office:", "Issuing office:" for the
+other kinds. A writer keeps one number through a document. Built in the German views and the English view, in light and dark;
+the voice files carry `writer`, `title`, `title_de`, `routine`. Nr. 12765 documents 1 and 6 restructured (the office's marks
+separated from Stägemann's reply, whose last three lines were in the main text; one draftsman in document 6). `verify_site.py`
+fails on a voice block the English does not label. Nothing published.
+
+## 2026-12-17: the last audit rows, and a fifth set-apart kind
+
+The audit now raises no row. A new kind, `issuing_notes.yml` ("Issuing office", the editor's word), in the
+build, the translator's marks, the layout editor and the site; used for the fee accounts and registry numbers of
+Oe 1 Bü 14525 (8 blocks) and 14526 (4). Nr. 3132 0014_a2: the dispatch note and the number "416." set apart as the office's
+marks. Nr. 1413 0002_a2: the stamp-duty note read twice. APP 53/1455/0/2/21: the broken name "Joan-/nes" dropped from the
+reading text and the English. Konin Gr.117: the "Ma" catchword; Konin Gr.145: "Legit Ubysz" as another hand. t999 closed.
+Nothing published.
+
+## 2026-12-17: the sweep of the other holdings for hands and catchwords
+
+All 62 holdings run through `pipeline/review/voice_audit.py` (82 candidates, 3 left open). Catchwords dropped in
+Nr. 4680, 3067, 3132 and III. HA MdA Nr. 12765 (`catchwords.yml`); English voice labels in 4680 (15), 3132, 3570, 3705,
+3709 and APP 53/71/0/-/57 (edited English or `english_corrections.yml`); the office's marks completed in Nr. 3570 and 3709
+(`office_notes.yml`); margin notes set apart in Oe 1 Bü 9454, documents 179a and 285 (`margin_notes.yml`, German and
+English). `voice_audit_ignore.yml` records the lines looked at and found to be the document's own. Nothing published.
+
 ## 2026-12-13: a search for disagreements between sources
 
 The pilot on the Prusimski and confiscation files (docs/DISCREPANCY_PLAN.md, reference/discrepancies.yml). The

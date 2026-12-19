@@ -66,6 +66,53 @@
     26
    ],
    "scan": "I_HA_Rep_74_Nr_4680_0003_a2-L1_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
    "office_lines": [
     24,
     25,
@@ -134,10 +181,10 @@
  "translation": [
   {
    "page": 1,
-   "en": "Berlin, 10 July 1817.\nTo\nthe Royal Minister of State and Justice\nHerr von Kircheisen,\nExcellency.\nIn sending Your Excellency herewith, in the original, the request of Frau von Miączyńska, born von Prusimska, for compensation for the loss she suffered on her paternal estates in the Grand Duchy of Poznań, which had been confiscated and have returned to her possession, confirmed by the Convention of Vienna of 3 May 1815, and in enclosing also the report on it made at my instance by the Privy Councillor and Senior President von Zerboni di Sposetti, I ask you most respectfully to be good enough to examine the petitioner's claims more closely in their legal aspect, and then to let me know the result and your enlightened opinion on it.\nN. Pr. D. [uncertain: ?]\n6640.\nNo. 3516.\nF. 9/7."
+   "en": "Berlin, 10 July 1817.\nTo\nthe Royal Minister of State and Justice\nHerr von Kircheisen,\nExcellency.\nIn sending Your Excellency herewith, in the original, the request of Frau von Miączyńska, born von Prusimska, for compensation for the loss she suffered on her paternal estates in the Grand Duchy of Poznań, which had been confiscated and have returned to her possession, confirmed by the Convention of Vienna of 3 May 1815, and in enclosing also the report on it made at my instance by the Privy Councillor and Senior President von Zerboni di Sposetti, I ask you most respectfully to be good enough to examine the petitioner's claims more closely in their legal aspect, and then to let me know the result and your enlightened opinion on it.\nN. Pr. D. [uncertain: ?]\n\n[Written by the receiving office:]\n\n6640.\nNo. 3516.\nF. 9/7."
   }
  ],
- "text_english": "Berlin, 10 July 1817.\nTo\nthe Royal Minister of State and Justice\nHerr von Kircheisen,\nExcellency.\nIn sending Your Excellency herewith, in the original, the request of Frau von Miączyńska, born von Prusimska, for compensation for the loss she suffered on her paternal estates in the Grand Duchy of Poznań, which had been confiscated and have returned to her possession, confirmed by the Convention of Vienna of 3 May 1815, and in enclosing also the report on it made at my instance by the Privy Councillor and Senior President von Zerboni di Sposetti, I ask you most respectfully to be good enough to examine the petitioner's claims more closely in their legal aspect, and then to let me know the result and your enlightened opinion on it.\nN. Pr. D. [uncertain: ?]\n6640.\nNo. 3516.\nF. 9/7.",
+ "text_english": "Berlin, 10 July 1817.\nTo\nthe Royal Minister of State and Justice\nHerr von Kircheisen,\nExcellency.\nIn sending Your Excellency herewith, in the original, the request of Frau von Miączyńska, born von Prusimska, for compensation for the loss she suffered on her paternal estates in the Grand Duchy of Poznań, which had been confiscated and have returned to her possession, confirmed by the Convention of Vienna of 3 May 1815, and in enclosing also the report on it made at my instance by the Privy Councillor and Senior President von Zerboni di Sposetti, I ask you most respectfully to be good enough to examine the petitioner's claims more closely in their legal aspect, and then to let me know the result and your enlightened opinion on it.\nN. Pr. D. [uncertain: ?]\n\n[Written by the receiving office:]\n\n6640.\nNo. 3516.\nF. 9/7.",
  "summary_en": "Hardenberg to the Justice Minister Kircheisen, Berlin, 10 July 1817. He sends him Michalina Miączyńska's request for compensation for the loss on her father's estates in the Grand Duchy of Poznań, confiscated and since returned to her, with the report of the president Zerboni di Sposetti, and asks him to examine her claims in law and give his opinion.",
  "summary_de": "Hardenberg an den Justizminister Kircheisen, Berlin, 10. Juli 1817. Er übersendet Michalina Miączyńskas Gesuch um Entschädigung für den Verlust an den eingezogenen und inzwischen an sie zurückgelangten väterlichen Gütern im Großherzogtum Posen mit dem Bericht des Präsidenten Zerboni di Sposetti und bittet um rechtliche Prüfung und Gutachten.",
  "reading": {}

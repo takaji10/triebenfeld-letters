@@ -20,8 +20,8 @@
  "place": "Berlin",
  "sender": "Goldbeck",
  "recipient": "Regierungs-Deputation Thorn",
- "line_start": 575,
- "line_end": 601,
+ "line_start": 576,
+ "line_end": 602,
  "uncertainty_count": 4,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -44,8 +44,8 @@
   {
    "page": 1,
    "page_id": "0019_a2",
-   "line_start": 577,
-   "line_end": 601,
+   "line_start": 578,
+   "line_end": 602,
    "n_lines": 25,
    "diplomatic": "Berlin d 22t Febr. 1797.\nAn\ndie Regierungs Deputation zu Thorn.\nVon G. G. Friedrich Wilhelm,\nUnsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusins¬\nkischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen\nersehen, und finden dabey im Wesentlichen nichts zu erinnern.\nWir bemerken jedoch, daß, da der Vater der Curandin ohne Zwei¬\nfel den Usumfructum an dem + seiner Frau gehabt, und dieser\nUsusfructus zu dem confiscirten Complexu seines Vermögens gehört\nhat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch\nnur bis zum Todestage der Mutter, sich nicht recht gedenken\nlaße; und daß andern theils, da die Prusinska beschuldigt wird,\nauch für ihre Person an der Cujavisch Insurrection Theil genommen,\nund dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß\nerwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco\nipso iure verfallen seyn würden, der Vormundschaft nicht\nunzurathen stehen müße, einem gütlichen Accommodement über\ndiese Güter mit dem Donatarius derselben, wenn dazu billige\nVorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p\nAd Mandat.\nGoldbeck\n+ Gütern\nMund. u z[?]. P. d 28 ej.\nNot Spei[?]",
    "transcription": "Berlin d 22t Febr. 1797.\nAn\ndie Regierungs Deputation zu Thorn.\nVon G. G. Friedrich Wilhelm,\nUnsern p Aus Eurem Berichte vom 10t huj. haben wir die in der Prusins-\nkischen Vormundschafts Sache von Euch bisher geleisteten Verfügungen\nersehen, und finden dabey im Wesentlichen nichts zu erinnern.\nWir bemerken jedoch, daß, da der Vater der Curandin ohne Zwei-\nfel den Usumfructum an dem + seiner Frau gehabt, und dieser\nUsusfructus zu dem confiscirten Complexu seines Vermögens gehört\nhat, ein Anspruch der Curandin an die Smilowicer[?] Güter, auch\nnur bis zum Todestage der Mutter, sich nicht recht gedenken\nlaße; und daß andern theils, da die Prusinska beschuldigt wird,\nauch für ihre Person an der Cujavisch Insurrection Theil genommen,\nund dabey eine Haupt Rolle gespielt zu haben; wenn aber dieß\nerwiesen werd[?] könnte, auch ihr eigenthümliche Güter dem Fisco\nipso iure verfallen seyn würden, der Vormundschaft nicht\nunzurathen stehen müße, einem gütlichen Accommodement über\ndiese Güter mit dem Donatarius derselben, wenn dazu billige\nVorschläge geschehen sollten, die Hände zu bieten. Sind p Ggb p\nAd Mandat.\nGoldbeck\n+ Gütern\nMund. u z[?]. P. d 28 ej.\nNot Spei[?]",
@@ -74,6 +74,52 @@
     24
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0019_a2-L10_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
    "office_lines": [
     22,
     23,
@@ -100,7 +146,7 @@
    "page": 1,
    "page_id": "0019_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0019_a2-L10_01.jpg",
-   "line": 577,
+   "line": 578,
    "doc_line": 1
   },
   {
@@ -111,7 +157,7 @@
    "page": 1,
    "page_id": "0019_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0019_a2-L10_01.jpg",
-   "line": 579,
+   "line": 580,
    "doc_line": 3
   },
   {
@@ -122,7 +168,7 @@
    "page": 1,
    "page_id": "0019_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0019_a2-L10_01.jpg",
-   "line": 587,
+   "line": 588,
    "doc_line": 11
   }
  ],
@@ -130,10 +176,10 @@
  "translation": [
   {
    "page": 1,
-   "en": "Berlin, 22 February 1797.\nTo\nthe Government Deputation at Toruń.\nBy the grace of God, Friedrich Wilhelm,\nOur etc. From your report of the 10th of this month we have seen the orders you have so far made in the Prusimski guardianship case, and find in essentials nothing to object to in them.\nWe remark, however, that since the ward's father no doubt had the usufruct of the + of his wife, and this usufruct belonged to the confiscated whole of his property, a claim of the ward to the [uncertain: Smiłowice] estates, even if only up to the day of her mother's death, can hardly be conceived; and that on the other hand, since Prusimska is accused of having also taken part in person in the Kuyavian insurrection and of having played a principal role in it; if, however, this [uncertain: could] be proved, and her own estates too would be forfeit to the Treasury by the law itself, the guardians need not be advised against lending a hand to an amicable settlement concerning these estates with the donee of them, should fair proposals be made. We are etc.\nBy order.\nGoldbeck\n+ estates\nFair copy [uncertain: and] to the post on the 28th of the same.\n[uncertain: Not Spei]"
+   "en": "Berlin, 22 February 1797.\nTo\nthe Government Deputation at Toruń.\nBy the grace of God, Friedrich Wilhelm,\nOur etc. From your report of the 10th of this month we have seen the orders you have so far made in the Prusimski guardianship case, and find in essentials nothing to object to in them.\nWe remark, however, that since the ward's father no doubt had the usufruct of the + of his wife, and this usufruct belonged to the confiscated whole of his property, a claim of the ward to the [uncertain: Smiłowice] estates, even if only up to the day of her mother's death, can hardly be conceived; and that on the other hand, since Prusimska is accused of having also taken part in person in the Kuyavian insurrection and of having played a principal role in it; if, however, this [uncertain: could] be proved, and her own estates too would be forfeit to the Treasury by the law itself, the guardians need not be advised against lending a hand to an amicable settlement concerning these estates with the donee of them, should fair proposals be made. We are etc.\nBy order.\nGoldbeck\n\n[Written by the receiving office:]\n\n+ estates\nFair copy [uncertain: and] to the post on the 28th of the same.\n[uncertain: Not Spei]"
   }
  ],
- "text_english": "Berlin, 22 February 1797.\nTo\nthe Government Deputation at Toruń.\nBy the grace of God, Friedrich Wilhelm,\nOur etc. From your report of the 10th of this month we have seen the orders you have so far made in the Prusimski guardianship case, and find in essentials nothing to object to in them.\nWe remark, however, that since the ward's father no doubt had the usufruct of the + of his wife, and this usufruct belonged to the confiscated whole of his property, a claim of the ward to the [uncertain: Smiłowice] estates, even if only up to the day of her mother's death, can hardly be conceived; and that on the other hand, since Prusimska is accused of having also taken part in person in the Kuyavian insurrection and of having played a principal role in it; if, however, this [uncertain: could] be proved, and her own estates too would be forfeit to the Treasury by the law itself, the guardians need not be advised against lending a hand to an amicable settlement concerning these estates with the donee of them, should fair proposals be made. We are etc.\nBy order.\nGoldbeck\n+ estates\nFair copy [uncertain: and] to the post on the 28th of the same.\n[uncertain: Not Spei]",
+ "text_english": "Berlin, 22 February 1797.\nTo\nthe Government Deputation at Toruń.\nBy the grace of God, Friedrich Wilhelm,\nOur etc. From your report of the 10th of this month we have seen the orders you have so far made in the Prusimski guardianship case, and find in essentials nothing to object to in them.\nWe remark, however, that since the ward's father no doubt had the usufruct of the + of his wife, and this usufruct belonged to the confiscated whole of his property, a claim of the ward to the [uncertain: Smiłowice] estates, even if only up to the day of her mother's death, can hardly be conceived; and that on the other hand, since Prusimska is accused of having also taken part in person in the Kuyavian insurrection and of having played a principal role in it; if, however, this [uncertain: could] be proved, and her own estates too would be forfeit to the Treasury by the law itself, the guardians need not be advised against lending a hand to an amicable settlement concerning these estates with the donee of them, should fair proposals be made. We are etc.\nBy order.\nGoldbeck\n\n[Written by the receiving office:]\n\n+ estates\nFair copy [uncertain: and] to the post on the 28th of the same.\n[uncertain: Not Spei]",
  "summary_en": "Goldbeck's draft order to the Deputation at Toruń, Berlin, 22 February 1797. He approves its steps. A claim by the girl to Smiłowice, even up to her mother's death, can hardly be conceived, since her father had the use of his wife's property and that was confiscated with his own. Her mother is moreover accused of having played a leading part in the Kuyavian rising; if that could be proved, her estates too would belong to the Treasury, so the guardians need not be advised against a fair settlement with the person who was given them.",
  "summary_de": "Goldbecks Konzept einer Verfügung an die Deputation zu Thorn, Berlin, 22. Februar 1797. Er billigt ihre Schritte. Ein Anspruch des Mädchens auf Smiłowice, auch nur bis zum Tod der Mutter, lässt sich kaum denken, weil der Vater den Nießbrauch am Vermögen seiner Frau hatte und dieser mit seinem Vermögen eingezogen ist. Zudem wird die Mutter beschuldigt, in der kujawischen Insurrektion eine Hauptrolle gespielt zu haben; wäre das bewiesen, verfielen auch ihre Güter dem Fiskus, weshalb den Vormündern ein billiger Vergleich mit dem Beschenkten nicht zu widerraten sei.",
  "reading": {}

@@ -20,8 +20,8 @@
  "place": "Breslau",
  "sender": "Hoym",
  "recipient": "Goldbeck",
- "line_start": 81,
- "line_end": 107,
+ "line_start": 82,
+ "line_end": 108,
  "uncertainty_count": 3,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -44,8 +44,8 @@
   {
    "page": 1,
    "page_id": "0003_a2",
-   "line_start": 83,
-   "line_end": 107,
+   "line_start": 84,
+   "line_end": 108,
    "n_lines": 25,
    "diplomatic": "Indem Ewr Excellenz ich für die mir mittelst Ge¬\nehrtestem vom 10ten huj: gefälligst gemachte Communi¬\ncation von der Vorstellung des Grafen v. Skarbek we¬\ngen des angeblichen Eigenthums-Anspruchs der minorennen\nTochter des ausgetretenen Insurgenten, Starost v. Pru¬\nszinski, an dessen confiscirte Güther, so wie von der\nDeroseits deshalb an die Thornsche Regierungs-Deputation\nerlassenen Verfügung, hiermit den verbindlichsten Dank\nabstatte; so bemerke ich zugleich ganz ergebenst, daß Sr Königliche\nMajestät über sämtliche v. Pruszinskische Güter bereits\nzum Vorteil verschiedener Donatarien, z. B. des Herrn\nGeneral Lieutenants v. Bischofswerder Excellenz, des\nHerrn Fürsten zu Hohenlohe Durchlaucht, und des Herrn\nObrist v. Sanitz disponirt haben, wie Ewr Excellenz\nSich aus den nähern diesfälligen Schreiben beliebigst er¬\ninnern werden. Breslau den 19ten Novbr: 1796.\nHoym[?]\nAn\ndes Königlichen Etats und Justiz\nMinistres auch Groß-Canzlers\nHerrn von Goldbeck\nExcellenz.\nd 29. Nov 96[?]\nAntenoia[?]\nS. 2812.",
    "transcription": "Indem Ewr Excellenz ich für die mir mittelst Ge-\nehrtestem vom 10ten huj: gefälligst gemachte Communi-\ncation von der Vorstellung des Grafen v. Skarbek we-\ngen des angeblichen Eigenthums-Anspruchs der minorennen\nTochter des ausgetretenen Insurgenten, Starost v. Pru-\nszinski, an dessen confiscirte Güther, so wie von der\nDeroseits deshalb an die Thornsche Regierungs-Deputation\nerlassenen Verfügung, hiermit den verbindlichsten Dank\nabstatte; so bemerke ich zugleich ganz ergebenst, daß Sr Königliche\nMajestät über sämtliche v. Pruszinskische Güter bereits\nzum Vorteil verschiedener Donatarien, z. B. des Herrn\nGeneral Lieutenants v. Bischofswerder Excellenz, des\nHerrn Fürsten zu Hohenlohe Durchlaucht, und des Herrn\nObrist v. Sanitz disponirt haben, wie Ewr Excellenz\nSich aus den nähern diesfälligen Schreiben beliebigst er-\ninnern werden. Breslau den 19ten Novbr: 1796.\nHoym[?]\nAn\ndes Königlichen Etats und Justiz\nMinistres auch Groß-Canzlers\nHerrn von Goldbeck\nExcellenz.\nd 29. Nov 96[?]\nAntenoia[?]\nS. 2812.",
@@ -76,6 +76,53 @@
     24
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0003_a2-L2_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0
+   ],
    "office_lines": [
     22,
     23,
@@ -99,7 +146,7 @@
    "page": 1,
    "page_id": "0003_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0003_a2-L2_01.jpg",
-   "line": 95,
+   "line": 96,
    "doc_line": 13
   },
   {
@@ -110,7 +157,7 @@
    "page": 1,
    "page_id": "0003_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0003_a2-L2_01.jpg",
-   "line": 96,
+   "line": 97,
    "doc_line": 14
   },
   {
@@ -121,7 +168,7 @@
    "page": 1,
    "page_id": "0003_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0003_a2-L2_01.jpg",
-   "line": 99,
+   "line": 100,
    "doc_line": 17
   }
  ],
@@ -136,7 +183,7 @@
    "page": 1,
    "page_id": "0003_a2",
    "scan": "I_HA_Rep_7_C_Nr_1413_0003_a2-L2_01.jpg",
-   "line": 98,
+   "line": 99,
    "doc_line": 16
   }
  ],
@@ -144,10 +191,10 @@
  "translation": [
   {
    "page": 1,
-   "en": "While I hereby express to Your Excellency my most obliged thanks for the communication, kindly made to me in your most esteemed letter of the 10th of this month, of Count von Skarbek's representation concerning the alleged claim of ownership of the minor daughter of the absconded insurgent, Starost von Prusimski, to his confiscated estates, and of the order Your Excellency has issued on that account to the Government Deputation at Toruń, I at the same time remark most respectfully that His Royal Majesty has already disposed of all the von Prusimski estates in favour of various donees, for instance His Excellency Lieutenant General von Bischofswerder, His Serene Highness the Prince of Hohenlohe, and Colonel von Sanitz, as Your Excellency will be pleased to recall from the letters on the matter. Wrocław, 19 November 1796.\n[uncertain: Hoym]\n\nTo\nthe Royal Minister of State and Justice and Grand Chancellor,\nHerr von Goldbeck,\nExcellency.\n\n29 November [uncertain: 96]\n[uncertain: Antenoia]\nS. 2812."
+   "en": "While I hereby express to Your Excellency my most obliged thanks for the communication, kindly made to me in your most esteemed letter of the 10th of this month, of Count von Skarbek's representation concerning the alleged claim of ownership of the minor daughter of the absconded insurgent, Starost von Prusimski, to his confiscated estates, and of the order Your Excellency has issued on that account to the Government Deputation at Toruń, I at the same time remark most respectfully that His Royal Majesty has already disposed of all the von Prusimski estates in favour of various donees, for instance His Excellency Lieutenant General von Bischofswerder, His Serene Highness the Prince of Hohenlohe, and Colonel von Sanitz, as Your Excellency will be pleased to recall from the letters on the matter. Wrocław, 19 November 1796.\n[uncertain: Hoym]\n\nTo\nthe Royal Minister of State and Justice and Grand Chancellor,\nHerr von Goldbeck,\nExcellency.\n\n[Written by the receiving office:]\n\n29 November [uncertain: 96]\n[uncertain: Antenoia]\nS. 2812."
   }
  ],
- "text_english": "While I hereby express to Your Excellency my most obliged thanks for the communication, kindly made to me in your most esteemed letter of the 10th of this month, of Count von Skarbek's representation concerning the alleged claim of ownership of the minor daughter of the absconded insurgent, Starost von Prusimski, to his confiscated estates, and of the order Your Excellency has issued on that account to the Government Deputation at Toruń, I at the same time remark most respectfully that His Royal Majesty has already disposed of all the von Prusimski estates in favour of various donees, for instance His Excellency Lieutenant General von Bischofswerder, His Serene Highness the Prince of Hohenlohe, and Colonel von Sanitz, as Your Excellency will be pleased to recall from the letters on the matter. Wrocław, 19 November 1796.\n[uncertain: Hoym]\n\nTo\nthe Royal Minister of State and Justice and Grand Chancellor,\nHerr von Goldbeck,\nExcellency.\n\n29 November [uncertain: 96]\n[uncertain: Antenoia]\nS. 2812.",
+ "text_english": "While I hereby express to Your Excellency my most obliged thanks for the communication, kindly made to me in your most esteemed letter of the 10th of this month, of Count von Skarbek's representation concerning the alleged claim of ownership of the minor daughter of the absconded insurgent, Starost von Prusimski, to his confiscated estates, and of the order Your Excellency has issued on that account to the Government Deputation at Toruń, I at the same time remark most respectfully that His Royal Majesty has already disposed of all the von Prusimski estates in favour of various donees, for instance His Excellency Lieutenant General von Bischofswerder, His Serene Highness the Prince of Hohenlohe, and Colonel von Sanitz, as Your Excellency will be pleased to recall from the letters on the matter. Wrocław, 19 November 1796.\n[uncertain: Hoym]\n\nTo\nthe Royal Minister of State and Justice and Grand Chancellor,\nHerr von Goldbeck,\nExcellency.\n\n[Written by the receiving office:]\n\n29 November [uncertain: 96]\n[uncertain: Antenoia]\nS. 2812.",
  "summary_en": "Hoym to Goldbeck, Wrocław, 19 November 1796. He thanks Goldbeck for the news of Count Skarbek's claim for the daughter of the insurgent Prusimski and remarks that the King has already given away all the Prusimski estates, among others to Lieutenant General von Bischofswerder, to the Prince of Hohenlohe and to Colonel von Sanitz.",
  "summary_de": "Hoym an Goldbeck, Breslau, 19. November 1796. Er dankt für die Mitteilung des Anspruchs, den Graf Skarbek für die Tochter des Insurgenten Prusimski erhebt, und bemerkt, dass der König bereits über sämtliche Prusimskischen Güter verfügt hat, unter anderem zugunsten des Generalleutnants von Bischofswerder, des Fürsten zu Hohenlohe und des Obristen von Sanitz.",
  "reading": {}

@@ -234,6 +234,15 @@ def main():
                             f'-{p["doc_line_start"] + ks[-1]}')
         if hand:
             body.append('\n--- WRITTEN IN ANOTHER HAND ---\n' + '\n'.join(hand))
+        # And for the notes of the issuing office (issuing_notes.yml).
+        issuing = []
+        for p in (r.get('pages') or []):
+            ks = p.get('issuing_lines') or []
+            if ks:
+                issuing.append(f'page {p["page"]}, lines {p["doc_line_start"] + ks[0]}'
+                               f'-{p["doc_line_start"] + ks[-1]}')
+        if issuing:
+            body.append('\n--- ISSUING OFFICE ---\n' + '\n'.join(issuing))
         if sum_de:
             body.append('\n--- SUMMARY (German) ---\n' + sum_de)
         if sum_en:
