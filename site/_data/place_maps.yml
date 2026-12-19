@@ -46,9 +46,9 @@ adamierz:
     label: richter1843-095
     crop: /assets/maps/crops/richter1843/richter1843-095.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Adamierz
     feature: null
@@ -57,8 +57,8 @@ adamierz:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-041
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-041.jpg
+    label: chrzanowski1859-041
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-041.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -168,9 +168,9 @@ adamierz:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-095
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-041
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-041
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-036
@@ -428,9 +428,9 @@ augustinow:
     label: richter1843-121
     crop: /assets/maps/crops/richter1843/richter1843-121.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Augustynow
     feature: null
@@ -439,8 +439,8 @@ augustinow:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-061
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-061.jpg
+    label: chrzanowski1859-061
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-061.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -561,9 +561,9 @@ augustinow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-121
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-061
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-061
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-072
@@ -657,9 +657,9 @@ bialobrzeg:
     label: richter1843-164
     crop: /assets/maps/crops/richter1843/richter1843-164.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Białobrzeg
     feature: null
@@ -668,8 +668,8 @@ bialobrzeg:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-105
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-105.jpg
+    label: chrzanowski1859-105
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-105.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -804,9 +804,9 @@ bialobrzeg:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-164
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-105
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-105
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-032
@@ -931,9 +931,9 @@ bialobrzeg-mlyn:
     label: reymann1834-112
     crop: /assets/maps/crops/reymann1834/reymann1834-112.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Białobrzeg
     feature: null
@@ -942,8 +942,8 @@ bialobrzeg-mlyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-107
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-107.jpg
+    label: chrzanowski1859-107
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-107.jpg
     refs: []
   maps_on_site:
   - map: vonpfau1770
@@ -958,9 +958,9 @@ bialobrzeg-mlyn:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-112
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-107
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-107
   features: []
 bieganszczyzna:
   appearances:
@@ -1027,9 +1027,9 @@ biskupice-karczma:
     label: gilly1802-003
     crop: /assets/maps/crops/gilly1802/gilly1802-003.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Biskupie
     feature: null
@@ -1038,8 +1038,8 @@ biskupice-karczma:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-005
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-005.jpg
+    label: chrzanowski1859-005
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-005.jpg
     refs: []
   maps_on_site:
   - map: perthees1798
@@ -1051,9 +1051,9 @@ biskupice-karczma:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-003
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-005
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-005
   features: []
 buda-wrabczynek:
   appearances:
@@ -1134,9 +1134,9 @@ budy:
     label: richter1843-010
     crop: /assets/maps/crops/richter1843/richter1843-010.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Budy
     feature: null
@@ -1145,8 +1145,8 @@ budy:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-049
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-049.jpg
+    label: chrzanowski1859-049
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-049.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -1189,9 +1189,9 @@ budy:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-010
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-049
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-049
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-028
@@ -1243,9 +1243,9 @@ bukowe:
     label: richter1843-133
     crop: /assets/maps/crops/richter1843/richter1843-133.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Bukowo
     feature: null
@@ -1254,8 +1254,8 @@ bukowe:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-059
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-059.jpg
+    label: chrzanowski1859-059
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-059.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -1421,9 +1421,9 @@ bukowe:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-133
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-059
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-059
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-048
@@ -1503,9 +1503,9 @@ chrusciki:
     label: richter1843-087
     crop: /assets/maps/crops/richter1843/richter1843-087.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Adelow
     feature: null
@@ -1514,8 +1514,8 @@ chrusciki:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-085
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-085.jpg
+    label: chrzanowski1859-085
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-085.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -1608,9 +1608,9 @@ chrusciki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-087
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-085
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-085
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-006
@@ -2130,9 +2130,9 @@ dluga-gorka:
     label: richter1843-008
     crop: /assets/maps/crops/richter1843/richter1843-008.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Dluga góra
     feature: null
@@ -2141,8 +2141,8 @@ dluga-gorka:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-101
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-101.jpg
+    label: chrzanowski1859-101
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-101.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -2199,9 +2199,9 @@ dluga-gorka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-008
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-101
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-101
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-024
@@ -2298,9 +2298,9 @@ drzewce:
     label: richter1843-124
     crop: /assets/maps/crops/richter1843/richter1843-124.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Drzewce
     feature: null
@@ -2309,8 +2309,8 @@ drzewce:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-063
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-063.jpg
+    label: chrzanowski1859-063
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-063.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -2471,9 +2471,9 @@ drzewce:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-124
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-063
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-063
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-074
@@ -2940,9 +2940,9 @@ grabina:
     label: messtischblatt1940-186
     crop: /assets/maps/crops/messtischblatt1940/messtischblatt1940-186.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: '-'
     feature: tavern
@@ -2951,8 +2951,8 @@ grabina:
     feature_gloss: karczma
     note: null
     note_de: null
-    label: chrzanowski1858-027
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-027.jpg
+    label: chrzanowski1859-027
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-027.jpg
     refs: []
   maps_on_site:
   - map: perthees1798
@@ -3153,9 +3153,9 @@ gradzyn:
     label: richter1843-016
     crop: /assets/maps/crops/richter1843/richter1843-016.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Hol. [Holendry] Grądzeń
     feature: null
@@ -3164,8 +3164,8 @@ gradzyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-031
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-031.jpg
+    label: chrzanowski1859-031
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-031.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -3259,9 +3259,9 @@ gradzyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-016
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-031
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-031
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-055
@@ -3352,9 +3352,9 @@ huta-lukomska:
     label: richter1843-018
     crop: /assets/maps/crops/richter1843/richter1843-018.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Stara Huta
     feature: null
@@ -3363,8 +3363,8 @@ huta-lukomska:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-057
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-057.jpg
+    label: chrzanowski1859-057
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-057.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -3480,9 +3480,9 @@ huta-lukomska:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-018
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-057
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-057
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-052
@@ -3535,9 +3535,9 @@ huta-trabczynska:
     label: richter1843-020
     crop: /assets/maps/crops/richter1843/richter1843-020.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Stara Huta
     feature: null
@@ -3546,8 +3546,8 @@ huta-trabczynska:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-021
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-021.jpg
+    label: chrzanowski1859-021
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-021.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -3696,9 +3696,9 @@ huta-trabczynska:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-020
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-021
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-021
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-053
@@ -3760,9 +3760,9 @@ imielanka:
     label: richter1843-022
     crop: /assets/maps/crops/richter1843/richter1843-022.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Jmielanka
     feature: null
@@ -3771,8 +3771,8 @@ imielanka:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-043
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-043.jpg
+    label: chrzanowski1859-043
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-043.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -3851,9 +3851,9 @@ imielanka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-022
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-043
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-043
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-042
@@ -3928,9 +3928,9 @@ imielno:
     label: richter1843-024
     crop: /assets/maps/crops/richter1843/richter1843-024.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Jmielna
     feature: null
@@ -3939,8 +3939,8 @@ imielno:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-045
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-045.jpg
+    label: chrzanowski1859-045
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-045.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -4081,9 +4081,9 @@ imielno:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-024
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-045
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-045
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-040
@@ -4503,9 +4503,9 @@ kolonia-wrabczyn:
     label: richter1843-090
     crop: /assets/maps/crops/richter1843/richter1843-090.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Wrąbczynek
     feature: null
@@ -4514,12 +4514,12 @@ kolonia-wrabczyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-103
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-103.jpg
+    label: chrzanowski1859-103
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-103.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Wrąbczyńskie Hol.
     feature: null
@@ -4528,8 +4528,8 @@ kolonia-wrabczyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-109
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-109.jpg
+    label: chrzanowski1859-109
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-109.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -4580,9 +4580,9 @@ kolonia-wrabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-090
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-103
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-103
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-030
@@ -4623,9 +4623,9 @@ kopczyk:
     label: richter1843-109
     crop: /assets/maps/crops/richter1843/richter1843-109.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Kopczyk
     feature: null
@@ -4634,8 +4634,8 @@ kopczyk:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-011
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-011.jpg
+    label: chrzanowski1859-011
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-011.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -4672,9 +4672,9 @@ kopczyk:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-109
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-011
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-011
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-082
@@ -4768,9 +4768,9 @@ kopojno:
     label: richter1843-069
     crop: /assets/maps/crops/richter1843/richter1843-069.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Kopiec
     feature: null
@@ -4779,8 +4779,8 @@ kopojno:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-087
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-087.jpg
+    label: chrzanowski1859-087
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-087.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -5011,9 +5011,9 @@ kopojno:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-069
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-087
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-087
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-004
@@ -5127,9 +5127,9 @@ kosciolkow:
     label: richter1843-092
     crop: /assets/maps/crops/richter1843/richter1843-092.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Kociołki
     feature: null
@@ -5138,8 +5138,8 @@ kosciolkow:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-099
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-099.jpg
+    label: chrzanowski1859-099
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-099.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -5252,9 +5252,9 @@ kosciolkow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-092
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-099
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-099
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-022
@@ -5307,9 +5307,9 @@ koszelewska-laka:
     label: richter1843-028
     crop: /assets/maps/crops/richter1843/richter1843-028.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Kozialąka
     feature: null
@@ -5318,8 +5318,8 @@ koszelewska-laka:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-033
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-033.jpg
+    label: chrzanowski1859-033
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-033.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -5398,9 +5398,9 @@ koszelewska-laka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-028
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-033
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-033
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-057
@@ -5565,9 +5565,9 @@ lazinskie-oledry:
     label: richter1843-030
     crop: /assets/maps/crops/richter1843/richter1843-030.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Hol. [Holendry] Michalinowo
     feature: null
@@ -5576,8 +5576,8 @@ lazinskie-oledry:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-023
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-023.jpg
+    label: chrzanowski1859-023
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-023.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -5782,9 +5782,9 @@ lazinskie-oledry:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-030
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-023
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-023
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-011
@@ -5905,9 +5905,9 @@ lazy-trabczyn:
     label: richter1843-139
     crop: /assets/maps/crops/richter1843/richter1843-139.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Łazy
     feature: null
@@ -5916,8 +5916,8 @@ lazy-trabczyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-025
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-025.jpg
+    label: chrzanowski1859-025
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-025.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -6092,9 +6092,9 @@ lazy-trabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-139
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-025
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-025
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-043
@@ -6229,9 +6229,9 @@ lomow:
     label: richter1843-136
     crop: /assets/maps/crops/richter1843/richter1843-136.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Łomow
     feature: null
@@ -6240,8 +6240,8 @@ lomow:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-055
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-055.jpg
+    label: chrzanowski1859-055
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-055.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -6377,9 +6377,9 @@ lomow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-136
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-055
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-055
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-050
@@ -6435,9 +6435,9 @@ ludwigslust:
     label: richter1843-072
     crop: /assets/maps/crops/richter1843/richter1843-072.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Ludwigslust
     feature: null
@@ -6446,8 +6446,8 @@ ludwigslust:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-091
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-091.jpg
+    label: chrzanowski1859-091
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-091.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -6568,9 +6568,9 @@ ludwigslust:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-072
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-091
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-091
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-012
@@ -6710,9 +6710,9 @@ lukom:
     label: richter1843-032
     crop: /assets/maps/crops/richter1843/richter1843-032.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Łukom
     feature: null
@@ -6721,8 +6721,8 @@ lukom:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-053
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-053.jpg
+    label: chrzanowski1859-053
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-053.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -6928,9 +6928,9 @@ lukom:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-032
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-053
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-053
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-046
@@ -6992,9 +6992,9 @@ lukomskie-oledry:
     label: gilly1802-042
     crop: /assets/maps/crops/gilly1802/gilly1802-042.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Hol.
     feature: null
@@ -7003,8 +7003,8 @@ lukomskie-oledry:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-051
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-051.jpg
+    label: chrzanowski1859-051
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-051.jpg
     refs: []
   maps_on_site:
   - map: perthees1798
@@ -7013,9 +7013,9 @@ lukomskie-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-042
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-051
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-051
   features: []
 lusnie-oledry:
   appearances:
@@ -7110,9 +7110,9 @@ malgorzatow:
     label: richter1843-036
     crop: /assets/maps/crops/richter1843/richter1843-036.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Małgorzatow
     feature: null
@@ -7121,8 +7121,8 @@ malgorzatow:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-047
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-047.jpg
+    label: chrzanowski1859-047
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-047.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -7243,9 +7243,9 @@ malgorzatow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-036
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-047
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-047
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-044
@@ -7439,9 +7439,9 @@ mariantow:
     label: richter1843-145
     crop: /assets/maps/crops/richter1843/richter1843-145.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Maryantow
     feature: null
@@ -7450,8 +7450,8 @@ mariantow:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-071
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-071.jpg
+    label: chrzanowski1859-071
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-071.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -7575,9 +7575,9 @@ mariantow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-145
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-071
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-071
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-065
@@ -7661,9 +7661,9 @@ michalinow-oledry:
     label: richter1843-112
     crop: /assets/maps/crops/richter1843/richter1843-112.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Michalinowo
     feature: null
@@ -7672,8 +7672,8 @@ michalinow-oledry:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-075
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-075.jpg
+    label: chrzanowski1859-075
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-075.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -7867,9 +7867,9 @@ michalinow-oledry:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-038
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-075
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-075
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-015
@@ -7945,9 +7945,9 @@ michalinow-olesnicki:
     label: richter1843-118
     crop: /assets/maps/crops/richter1843/richter1843-118.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Emilienheim
     feature: null
@@ -7956,8 +7956,8 @@ michalinow-olesnicki:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-067
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-067.jpg
+    label: chrzanowski1859-067
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-067.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -8123,9 +8123,9 @@ michalinow-olesnicki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-118
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-067
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-067
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-070
@@ -8295,9 +8295,9 @@ myszakow:
     label: richter1843-098
     crop: /assets/maps/crops/richter1843/richter1843-098.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Myszakow
     feature: null
@@ -8306,8 +8306,8 @@ myszakow:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-039
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-039.jpg
+    label: chrzanowski1859-039
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-039.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -8468,9 +8468,9 @@ myszakow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-098
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-039
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-039
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-038
@@ -8529,9 +8529,9 @@ myszakowek:
     label: gilly1802-047
     crop: /assets/maps/crops/gilly1802/gilly1802-047.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Myszakówek
     feature: null
@@ -8540,8 +8540,8 @@ myszakowek:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-037
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-037.jpg
+    label: chrzanowski1859-037
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-037.jpg
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -8606,9 +8606,9 @@ myszakowek:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-047
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-037
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-037
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     label: messtischblatt1940-061
@@ -8746,9 +8746,9 @@ nowawies-trabczyn:
     label: richter1843-127
     crop: /assets/maps/crops/richter1843/richter1843-127.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Nowawieś
     feature: null
@@ -8757,8 +8757,8 @@ nowawies-trabczyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-069
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-069.jpg
+    label: chrzanowski1859-069
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-069.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -8933,9 +8933,9 @@ nowawies-trabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-127
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-069
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-069
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-037
@@ -9788,9 +9788,9 @@ osiny:
     label: richter1843-115
     crop: /assets/maps/crops/richter1843/richter1843-115.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Osiny
     feature: null
@@ -9799,8 +9799,8 @@ osiny:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-029
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-029.jpg
+    label: chrzanowski1859-029
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-029.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -9947,9 +9947,9 @@ osiny:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-115
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-029
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-029
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-039
@@ -10085,9 +10085,9 @@ podbiel:
     label: richter1843-148
     crop: /assets/maps/crops/richter1843/richter1843-148.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Podbiele
     feature: null
@@ -10096,8 +10096,8 @@ podbiel:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-093
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-093.jpg
+    label: chrzanowski1859-093
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-093.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -10244,9 +10244,9 @@ podbiel:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-148
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-093
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-093
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-106
@@ -10347,9 +10347,9 @@ porabki:
     label: richter1843-142
     crop: /assets/maps/crops/richter1843/richter1843-142.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Porąbki
     feature: null
@@ -10358,8 +10358,8 @@ porabki:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-073
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-073.jpg
+    label: chrzanowski1859-073
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-073.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -10433,9 +10433,9 @@ porabki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-142
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-073
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-073
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-034
@@ -10987,9 +10987,9 @@ rosciszewo:
     label: richter1843-044
     crop: /assets/maps/crops/richter1843/richter1843-044.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Rościszewo
     feature: null
@@ -10998,8 +10998,8 @@ rosciszewo:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-017
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-017.jpg
+    label: chrzanowski1859-017
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-017.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -11026,9 +11026,9 @@ rosciszewo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-044
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-017
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-017
   features: []
 rydlowa-gora:
   appearances:
@@ -11101,9 +11101,9 @@ ryjew:
     label: reymann1834-021
     crop: /assets/maps/crops/reymann1834/reymann1834-021.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Ryjewo
     feature: null
@@ -11112,16 +11112,16 @@ ryjew:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-019
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-019.jpg
+    label: chrzanowski1859-019
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-019.jpg
     refs: []
   maps_on_site:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-021
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-019
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-019
   features: []
 sadornicz:
   appearances:
@@ -11289,9 +11289,9 @@ skokum:
     label: richter1843-066
     crop: /assets/maps/crops/richter1843/richter1843-066.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Skokum
     feature: null
@@ -11300,8 +11300,8 @@ skokum:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-089
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-089.jpg
+    label: chrzanowski1859-089
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-089.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -11434,9 +11434,9 @@ skokum:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-066
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-089
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-089
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-008
@@ -11534,9 +11534,9 @@ smoleniec:
     label: richter1843-101
     crop: /assets/maps/crops/richter1843/richter1843-101.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Smoliniec
     feature: null
@@ -11545,8 +11545,8 @@ smoleniec:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-035
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-035.jpg
+    label: chrzanowski1859-035
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-035.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -11662,9 +11662,9 @@ smoleniec:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-101
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-035
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-035
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-058
@@ -11943,9 +11943,9 @@ stawisko:
     label: richter1843-047
     crop: /assets/maps/crops/richter1843/richter1843-047.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Stawisko
     feature: null
@@ -11954,8 +11954,8 @@ stawisko:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-015
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-015.jpg
+    label: chrzanowski1859-015
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-015.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -12066,9 +12066,9 @@ stawisko:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-047
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-015
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-015
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-054
@@ -12149,9 +12149,9 @@ studzianka:
     label: richter1843-106
     crop: /assets/maps/crops/richter1843/richter1843-106.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Studzienka
     feature: null
@@ -12160,8 +12160,8 @@ studzianka:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-009
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-009.jpg
+    label: chrzanowski1859-009
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-009.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -12289,9 +12289,9 @@ studzianka:
     label: ams1962-069
     crop: /assets/maps/crops/ams1962/ams1962-069.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: '-'
     feature: tavern
@@ -12300,8 +12300,8 @@ studzianka:
     feature_gloss: karczma
     note: null
     note_de: null
-    label: chrzanowski1858-007
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-007.jpg
+    label: chrzanowski1859-007
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-007.jpg
     refs: []
   maps_on_site:
   - map: lukom1766
@@ -12316,9 +12316,9 @@ studzianka:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-106
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-009
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-009
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-149
@@ -12450,9 +12450,9 @@ swiatniki:
     label: richter1843-084
     crop: /assets/maps/crops/richter1843/richter1843-084.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Swiątniki
     feature: null
@@ -12461,8 +12461,8 @@ swiatniki:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-083
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-083.jpg
+    label: chrzanowski1859-083
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-083.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -12584,9 +12584,9 @@ swiatniki:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-084
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-083
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-083
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-108
@@ -12709,9 +12709,9 @@ szetlew:
     label: richter1843-150
     crop: /assets/maps/crops/richter1843/richter1843-150.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Szetlewo
     feature: null
@@ -12720,8 +12720,8 @@ szetlew:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-095
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-095.jpg
+    label: chrzanowski1859-095
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-095.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -12843,9 +12843,9 @@ szetlew:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-150
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-095
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-095
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-104
@@ -12968,9 +12968,9 @@ szetlewek:
     label: richter1843-152
     crop: /assets/maps/crops/richter1843/richter1843-152.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Szetlewek
     feature: null
@@ -12979,8 +12979,8 @@ szetlewek:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-097
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-097.jpg
+    label: chrzanowski1859-097
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-097.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -13214,9 +13214,9 @@ szetlewek:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-152
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-097
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-097
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-030
@@ -13415,9 +13415,9 @@ tarszewo:
     label: richter1843-081
     crop: /assets/maps/crops/richter1843/richter1843-081.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Tarszew
     feature: null
@@ -13426,8 +13426,8 @@ tarszewo:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-081
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-081.jpg
+    label: chrzanowski1859-081
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-081.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -13590,9 +13590,9 @@ tarszewo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-081
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-081
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-081
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-002
@@ -13620,9 +13620,9 @@ tarszewo:
     de: Friedhof
 tarszewo-mlyn:
   appearances:
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: '-'
     feature: null
@@ -13631,13 +13631,13 @@ tarszewo-mlyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-079
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-079.jpg
+    label: chrzanowski1859-079
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-079.jpg
     refs: []
   maps_on_site:
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-079
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-079
   features: []
 trabczyn:
   appearances:
@@ -13739,9 +13739,9 @@ trabczyn:
     label: reymann1834-065
     crop: /assets/maps/crops/reymann1834/reymann1834-065.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Trąbczyn
     feature: null
@@ -13750,8 +13750,8 @@ trabczyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-077
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-077.jpg
+    label: chrzanowski1859-077
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-077.jpg
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -14097,9 +14097,9 @@ trabczyn:
   - map: reymann1834
     cited_as: Reymann 1834
     label: reymann1834-065
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-077
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-077
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     label: kozlowski1861-045
@@ -14865,9 +14865,9 @@ wrabczyn:
     label: richter1843-057
     crop: /assets/maps/crops/richter1843/richter1843-057.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Wrąbczyn
     feature: null
@@ -14876,8 +14876,8 @@ wrabczyn:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-113
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-113.jpg
+    label: chrzanowski1859-113
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-113.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -15066,9 +15066,9 @@ wrabczyn:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-057
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-113
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-113
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-018
@@ -15871,9 +15871,9 @@ wymyslow:
     label: richter1843-078
     crop: /assets/maps/crops/richter1843/richter1843-078.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Wymysłow
     feature: null
@@ -15882,8 +15882,8 @@ wymyslow:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-111
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-111.jpg
+    label: chrzanowski1859-111
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-111.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -15999,9 +15999,9 @@ wymyslow:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-078
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-111
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-111
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-110
@@ -16204,9 +16204,9 @@ zagorowo:
     label: richter1843-063
     crop: /assets/maps/crops/richter1843/richter1843-063.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Zagurow
     feature: null
@@ -16215,8 +16215,8 @@ zagorowo:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-002
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-002.jpg
+    label: chrzanowski1859-002
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-002.jpg
     refs: []
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
@@ -16459,9 +16459,9 @@ zagorowo:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-063
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-002
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-002
   - map: trojwiorstowkiloc
     cited_as: Trójwiorstówki (LoC)
     label: trojwiorstowkiloc-016
@@ -16547,9 +16547,9 @@ zalesie:
     label: richter1843-130
     crop: /assets/maps/crops/richter1843/richter1843-130.jpg
     refs: []
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    year: 1858
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    year: 1859
     in_project: true
     form: Adolfberg
     feature: null
@@ -16558,8 +16558,8 @@ zalesie:
     feature_gloss: null
     note: null
     note_de: null
-    label: chrzanowski1858-065
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-065.jpg
+    label: chrzanowski1859-065
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-065.jpg
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -16624,9 +16624,9 @@ zalesie:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-130
-  - map: chrzanowski1858
-    cited_as: Chrzanowski 1858
-    label: chrzanowski1858-065
+  - map: chrzanowski1859
+    cited_as: Chrzanowski 1859
+    label: chrzanowski1859-065
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     label: mapadrogi1890-048

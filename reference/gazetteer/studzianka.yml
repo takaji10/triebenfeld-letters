@@ -68,15 +68,15 @@ maps:
   form: Studzienka
   note: null
   label: hohensalza1942-120
-- map: chrzanowski1858
+- map: chrzanowski1859
   form: '-'
   note: null
-  label: chrzanowski1858-007
+  label: chrzanowski1859-007
   feature: tavern
-- map: chrzanowski1858
+- map: chrzanowski1859
   form: Studzienka
   note: null
-  label: chrzanowski1858-009
+  label: chrzanowski1859-009
 - map: wreschen1901
   form: Studzienka
   note: null

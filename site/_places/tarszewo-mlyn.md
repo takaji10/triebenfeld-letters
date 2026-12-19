@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-A mill older than the colony of Tarszewo, which was first called Friedrichsfeld. Chrzanowski 1858 draws it without a name.
+A mill older than the colony of Tarszewo, which was first called Friedrichsfeld. Chrzanowski 1859 draws it without a name.
 
 </div>
 {% endraw %}
