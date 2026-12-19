@@ -135,8 +135,8 @@ footnotes:
   refs:
   - source: slownik
     locator: '"Łukom", p. 818'
-    link: null
-    status: missing
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_V/818
+    status: linked
   note: null
 - n: 44
   text: APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767

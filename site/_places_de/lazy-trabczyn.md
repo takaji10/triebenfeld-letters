@@ -28,7 +28,7 @@ Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared m
 
 [^36]: [Breyer, "Deutsche Gaue in Mittelpolen," 39.]({% endraw %}{{ '/literature/breyer1935gaue/#p-39' | relative_url }}{% raw %})
 
-[^37]: *Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 1/Image 334.
+[^37]: [*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 1/Image 334.](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^38]: [Archiwum Arcybiskupów Gnieźnieńskich 24v.]({% endraw %}{{ '/documents/adwl85/1/#p3' | relative_url }}{% raw %})
 

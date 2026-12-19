@@ -67,7 +67,8 @@ footnotes:
   refs:
   - source: kdw
     locator: vol. 2, no. 1204
-    status: missing
+    link: https://www.wbc.poznan.pl/dlibra/doccontent?id=20067
+    status: linked
   note: null
 - n: 2
   text: Słownik geograficzny, t. IX, p. 332

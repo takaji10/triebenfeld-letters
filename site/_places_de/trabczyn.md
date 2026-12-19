@@ -36,9 +36,9 @@ Village southeast of Zagórów. First mentioned as *Trampczino* in a 1240 docume
 
 [^85]: [Zakrzewski, vol. 3, No. 2014.]({% endraw %}{{ '/documents/kdw/13/' | relative_url }}{% raw %})
 
-[^86]: “Trąbczyn” 448-449.
+[^86]: [“Trąbczyn” 448-449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
 
-[^87]: [Jehke.]({% endraw %}{{ 'https://www.territorial.de/wart//konin/drommin.htm' | relative_url }}{% raw %})
+[^87]: [Jehke.](https://www.territorial.de/wart//konin/drommin.htm)
 
 </div>
 {% endraw %}

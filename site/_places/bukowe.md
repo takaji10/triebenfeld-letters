@@ -30,7 +30,7 @@ Village east of Łukom. The name is an adjective for beech trees (*Buk*). Accord
 
 [^7]: [Ibid 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
 
-[^8]: Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796," 125 (Image 251).
+[^8]: [Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796," 125 (Image 251).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
 
 [^9]: [Nazwy miejscowe Polski, t. 1, p. 491.]({% endraw %}{{ '/literature/nmpol/#p-c03' | relative_url }}{% raw %})
 

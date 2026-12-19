@@ -54,7 +54,7 @@ footnotes:
   refs:
   - source: slownik
     locator: '"Dziadolina", p. 260'
-    link: null
-    status: missing
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260
+    status: linked
   note: null
 review: []

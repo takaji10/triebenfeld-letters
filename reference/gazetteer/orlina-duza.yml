@@ -108,6 +108,7 @@ footnotes:
   refs:
   - source: slownik
     locator: t. VII, p. 587
-    status: missing
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/587
+    status: linked
   note: Claude's addition
 review: []

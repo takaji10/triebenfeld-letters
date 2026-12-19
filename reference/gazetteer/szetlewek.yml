@@ -144,16 +144,16 @@ footnotes:
   refs:
   - source: trabczyn-marriages-1597-1775
     locator: Page 52/Image 378
-    link: null
-    status: missing
+    link: https://www.familysearch.org/search/film/008019975?cat=1051867
+    status: linked
   note: null
 - n: 79
   text: “Relationes, citationes [protocollon] 1726-1727,” 1727, 222
   refs:
   - source: kalisz-1727
     locator: p. 222
-    link: null
-    status: missing
+    link: /documents/app534062/1/
+    status: linked
   note: null
 - n: 80
   text: Słownik geograficzny, t. XI, p. 911

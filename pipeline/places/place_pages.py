@@ -108,6 +108,8 @@ def lit_entry_link(source, locator, name=''):
 
 
 def _liquid_url(link):
+    if link.startswith(('http://', 'https://')):
+        return link     # an address elsewhere needs no prefix (relative_url is for this site's own pages)
     return "{% endraw %}{{ '" + link + "' | relative_url }}{% raw %}"
 
 

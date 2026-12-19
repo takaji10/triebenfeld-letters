@@ -26,7 +26,7 @@ hits_docs_count: 19
 
 Village west of Łazy. First mentioned in a 1606 marriage record from Trąbczyn Catholic parish metrical records as *Osynÿ*.[^56] Mentioned as a mill in a 1784 court document which challenged the inheritance of the Trąbczyn estate and other assets by Antoni Prusimski (1744-1806).[^57] *Oszin* (von Pfau 1770), *Ossiny* (Perthées 1798). Nazwy miejscowe Polski records the name as *Ossyny* by 1475.[^58] A judicial inspection of the Trąbczyn forests on 9 July 1754 found that past Łazy and Osiny, by Huta, where the finest timber had stood, it had been cut and only the poor trees were left; of the oaks, too, only the poor ones stood, the Olęders having taken the finer wood in the holdings (*huby*) allotted to them long before.[^59]
 
-[^56]: *Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 8/Image 342.
+[^56]: [*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 8/Image 342.](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^57]: “Relationes [protocollon],” 1786, 164.
 

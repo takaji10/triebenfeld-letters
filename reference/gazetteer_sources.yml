@@ -19,6 +19,8 @@
 #                 work        always the work's page (a work shown by summary)
 #                 glossary    always the glossary entry named in `glossary`
 #                 url         always the address in `url`
+#                 dir         an entry of the Słownik geograficzny: the page of its volume on DIR (dir.icm.edu.pl),
+#                             set by pipeline/gazetteer/link_refs.py from the locator (volume XVI is not on DIR)
 #                 none        not included: the footnote stays a citation
 #   in_project  what of it the edition holds, in a few words
 #   wanted      for a work not (or not wholly) in the edition: what the
@@ -339,8 +341,9 @@ sources:
   kalisz-1727:
     cite: "Relationes, citationes [protocollon] 1726-1727 (Kalisz municipal court)"
     kind: archive
-    resolve: none
-    wanted: "1727, p. 222: Sebastjan Szetlewicz of Szetlewko"
+    resolve: document
+    document: app534062-1   # the holding of 53/4/0/-/62 (added 2026-10-26), whose one document is this entry
+    in_project: "p. 222 (app534062)"
 
   app536701:
     cite: "APP 53/67/0/-/1, mortgage documents relating to Imielno Olędry"
@@ -353,7 +356,8 @@ sources:
       Karol Perthées, "Geograficzno statystyczne opisanie parafiów Królestwa
       Polskiego w roku 1796"
     kind: archive
-    resolve: none
+    resolve: url
+    url: "https://irbis-nbuv.gov.ua/dlib/item/0003565"   # volume 5 in the Vernadsky Library's digital library
     wanted: "the parishes of Zagórów (p. 125, image 251) and Grodziec (p. 127, image 255), with Perthées' sketch of Zagórów parish"
 
   slownik:
@@ -361,43 +365,49 @@ sources:
       Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich
       (Warsaw 1880-1902)
     kind: dictionary
-    resolve: none
-    wanted: "the entries cited (the editor's drive has Trąbczyn and Łukom as text)"
+    resolve: dir
+    wanted: "the entries cited (the editor's drive has Trąbczyn and Łukom as text); volume XVI (the supplement) is not on DIR"
 
   trabczyn-marriages-1597-1775:
     cite: "Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775"
     kind: register
-    resolve: none
+    resolve: url
+    url: "https://www.familysearch.org/search/film/008019975?cat=1051867"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the pages cited"
 
   trabczyn-births-1691-1784:
     cite: "Parafja Trąbczyn (Słupca): Akta Urodzeń 1691-1762; 1764-1784; 1762-1764"
     kind: register
-    resolve: none
+    resolve: url
+    url: "https://www.familysearch.org/search/film/008019975?cat=1051867"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the pages cited"
 
   trabczyn-marriages-births-1776-1797:
     cite: "Parafja Trąbczyn (Słupca): Akta Małżeństw 1776-1793 -- Akta Urodzeń 1784-1797"
     kind: register
-    resolve: none
+    resolve: url
+    url: "https://www.familysearch.org/search/film/008019975?cat=1051867"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the pages cited"
 
   trabczyn-births-1808-1825:
     cite: "Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825 (2005)"
     kind: register
-    resolve: none
+    resolve: url
+    url: "https://www.familysearch.org/search/film/008022890?cat=186250"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the entries cited"
 
   trabczyn-1826:
     cite: "Parafja Trąbczyn (Słupca): Akta Urodzeń, Małżeństw, Zgonów 1826 (2005)"
     kind: register
-    resolve: none
+    resolve: url
+    url: "https://www.familysearch.org/search/film/008022890?cat=186250"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the entry cited"
 
   zagorow-lutheran-births-1915-1921:
     cite: "Parafja Zagórów (Słupca): Akta Urodzeń 1915-1921 (1982)"
     kind: register
-    resolve: none
+    resolve: url
+    url: "https://www.familysearch.org/search/film/007949313?cat=190607"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the entries cited (1920 nos. 12-13, 1921 no. 25)"
 
   nmpol:

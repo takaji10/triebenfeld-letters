@@ -23,7 +23,7 @@ hits_docs_count: 0
 
 [^17]: [“Relationes-oblatae [protocollon],” 1776, 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
-[^18]: “Dziadolina” 260.
+[^18]: [“Dziadolina” 260.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260)
 
 </div>
 {% endraw %}

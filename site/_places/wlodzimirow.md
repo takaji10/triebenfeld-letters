@@ -28,7 +28,7 @@ Village south of Michalinów Oleśnicki. Named after Count Włodzimierz Miączy�
 
 [^96]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
 
-[^97]: *Parafja Trąbczyn (Słupca): Akta Urodzeń, Małżeństw, Zgonów 1826*, 2005, #49 Page 23/Image 872.
+[^97]: [*Parafja Trąbczyn (Słupca): Akta Urodzeń, Małżeństw, Zgonów 1826*, 2005, #49 Page 23/Image 872.](https://www.familysearch.org/search/film/008022890?cat=186250)
 
 [^98]: [Słownik geograficzny, t. XIII, p. 718, sub 1.]({% endraw %}{{ '/literature/slownik/#p-c24' | relative_url }}{% raw %})
 

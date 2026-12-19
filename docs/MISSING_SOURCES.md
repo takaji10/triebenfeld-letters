@@ -125,73 +125,6 @@ Wanted: charter of Zbierskie Olędry, 16 December 1761 (cited in Chodyła 2015, 
 
 - charter of 16 December 1761 - Zbiersk Kolonia
 
-### Karol Perthées, "Geograficzno statystyczne opisanie parafiów Królestwa Polskiego w roku 1796"
-
-Wanted: the parishes of Zagórów (p. 125, image 251) and Grodziec (p. 127, image 255), with Perthées' sketch of Zagórów parish
-
-- p. 125 (image 251) - Bukowe
-- p. 127 (image 255) - Czarnybród
-
-### Relationes, citationes [protocollon] 1726-1727 (Kalisz municipal court)
-
-Wanted: 1727, p. 222: Sebastjan Szetlewicz of Szetlewko
-
-- p. 222 - Szetlewek
-
-### Kodeks Dyplomatyczny Wielkopolski, vols. 1-3 ed. Ignacy Zakrzewski (1877-1879), vol. 5 ed. Franciszek Piekosiński (1908), vols. 6, 7, 10 ed. Antoni Gąsiorowski with Tomasz Jasiński, Ryszard Walczak and Wojciech Kowalewicz (1982-1993)
-
-In the edition: 31 entries, the holding kdw; the volumes as HTML on the editor's J: drive
-
-Wanted: the entries cited and not yet in the holding (the volumes are on the editor's drive: kdw_source.py reads them)
-
-- vol. 2, no. 1204 - Pyzdry
-
-### Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775
-
-Wanted: the pages cited
-
-- Page 1/Image 334 - Łazy, Nowa Wieś
-- Page 8/Image 342 - Osiny
-- Page 25/Image 357 - Drzęzgi
-- Page 52/Image 378 - Szetlewek
-- Page 101/Image 422 - Huta Trąbczyńska
-
-### Parafja Trąbczyn (Słupca): Akta Małżeństw 1776-1793 -- Akta Urodzeń 1784-1797
-
-Wanted: the pages cited
-
-- Page 97/Image 549 - Trąbczyn Dworski
-
-### Parafja Trąbczyn (Słupca): Akta Urodzeń 1691-1762; 1764-1784; 1762-1764
-
-Wanted: the pages cited
-
-- Page 134/Image 199 - Tarszew
-- Page 214/Image 255 - Potaszniki
-- Page 241/Image 273 - Porąbki, Trąbczyńskie Nowe Olędry
-
-### Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825 (2005)
-
-Wanted: the entries cited
-
-- Page 45/Image 264 - Michalinów Trąbczyński
-- 1808/#44 Page 16/Image 249 - Maradz Olędry
-- 1813/#39 Page 142/Image 324 - Przybysław
-
-### Parafja Trąbczyn (Słupca): Akta Urodzeń, Małżeństw, Zgonów 1826 (2005)
-
-Wanted: the entry cited
-
-- #49 Page 23/Image 872 - Włodzimirów
-
-### Parafja Zagórów (Słupca): Akta Urodzeń 1915-1921 (1982)
-
-Wanted: the entries cited (1920 nos. 12-13, 1921 no. 25)
-
-- 1920/#12 Page 134/Image 311 - Trąbczyn B
-- 1920/#13 Page 135/Image 311 - Trąbczyn D
-- 1921/#25 Page 220/Image 354 - Trąbczyn C
-
 ### Nazwy miejscowe Polski. Historia. Pochodzenie. Zmiany, ed. Kazimierz Rymut et al. (Kraków 1996-2021)
 
 Wanted: the entries cited (vols 1-6 from the clean transcription; 7-18 from RCIN)
@@ -222,19 +155,16 @@ Wanted: the entries cited (vols 1-6 from the clean transcription; 7-18 from RCIN
 
 ### Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich (Warsaw 1880-1902)
 
-Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text)
+Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text); volume XVI (the supplement) is not on DIR
 
 - t. XI, p. 8 - Olchowo
 - t. XV, p. 8 - Adamierz
 - t. XIV, p. 16 - Czarna Góra, Kolonia Wrąbczyn, Wrąbczyn
 - t. XV, p. 51, sub 2 - Augustynów
 - t. XIV, p. 98 - Wymysłów
-- "Pietrzyków", p. 119 - Wrąbczynkowskie Holendry
 - t. XVI, p. 120 - Kopojno
 - t. XV, p. 125 - Białobrzeg
 - t. VI, p. 153 - Czarna Struga
-- "Noga", p. 172 - Noga
-- "Dziadolina", p. 260 - Dziadolina
 - t. XIV, p. 261 - Zagórów
 - t. III, p. 276, sub 3 - Imielno
 - t. XI, p. 295, sub 2 - Stawisko
@@ -246,17 +176,13 @@ Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text)
 - t. IV, p. 382 - Kopojno
 - t. VII, p. 386 - Odpadki
 - t. XVI, p. 405 - Olchowo
-- "Trąbczyn", pp. 448-449 - Czerwonka, Grabina, Kowaliska, Posada, Trąbczyn
 - t. XII, p. 448 - Czarna Struga
 - t. XII, p. 449 - Huta Trąbczyńska
 - t. III, p. 451 - Wrąbczyn
 - t. XV, p. 471 - Michalinów Oleśnicki
-- "Garbin", p. 484 - Garbin
 - t. IV, p. 484 - Koszelewska Łąka
 - t. XIV, p. 516 - Zbiersk Kolonia
 - t. XVI, p. 530 - Pyzdry
-- t. VII, p. 587 - Orlina Duża
-- "Siergiejewo", p. 588 - Wincentowo
 - t. XII, p. 623 - Tumidaj
 - t. XVI, p. 653 - Tarszewo
 - t. IX, p. 658 - Rogal
@@ -267,7 +193,6 @@ Wanted: the entries cited (the editor's drive has Trąbczyn and Łukom as text)
 - t. XIII, p. 773 - Wrąbczyn
 - t. II, p. 807 - Grądzeń
 - t. VIII, p. 815, sub 1 - Porąbki
-- "Łukom", p. 818 - Łukom
 - t. V, p. 818 - Łukomin
 - t. VI, p. 838 - Myszaków
 - t. XI, p. 911 - Czarna Struga, Szetlewek
@@ -283,8 +208,6 @@ The maps the gazetteer cites and the edition does not hold. They are not all wan
 | Map | Places citing it | Headings |
 |---|---|---|
 | Weydner 1804 | 0 |  |
-| Colberg 1827 | 1 | Michalinów Trąbczyński |
-| Wreschen 1901 | 5 | Kopojno, Myszaków, Podbiel, Stanisławów, Wrąbczynek |
 | Wojskowy Instytut Geograficzny 1933 | 1 | Wincentowo |
 
 <!-- END generated -->

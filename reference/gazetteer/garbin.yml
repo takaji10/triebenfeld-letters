@@ -30,8 +30,8 @@ footnotes:
   refs:
   - source: slownik
     locator: '"Garbin", p. 484'
-    link: null
-    status: missing
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/484
+    status: linked
   note: null
 review:
 - 'kind: no kind word in the entry (it begins "West of Stanisławów.")'

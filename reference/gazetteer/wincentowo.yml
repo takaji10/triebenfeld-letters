@@ -54,7 +54,7 @@ footnotes:
   refs:
   - source: slownik
     locator: '"Siergiejewo", p. 588'
-    link: null
-    status: missing
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_X/588
+    status: linked
   note: null
 review: []

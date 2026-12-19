@@ -28,7 +28,7 @@ Village west of Wrąbczyn. Established by Szczepan Turno, starost of Pietrzyków
 
 [^113]: [Ibid.]({% endraw %}{{ '/literature/chodyla2015/#p-49' | relative_url }}{% raw %})
 
-[^114]: “Pietrzyków” 119.
+[^114]: [“Pietrzyków” 119.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VIII/119)
 
 [^115]: [ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
 

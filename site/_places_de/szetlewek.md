@@ -30,9 +30,9 @@ Village east of Stanisławów. Szetlewek, or *Szetlewo Kątne*[^76] was first pa
 
 [^77]: Ibid 161-167v.
 
-[^78]: *Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 52/Image 378.
+[^78]: [*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 52/Image 378.](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
-[^79]: “Relationes, citationes [protocollon] 1726-1727,” 1727, 222.
+[^79]: [“Relationes, citationes [protocollon] 1726-1727,” 1727, 222.]({% endraw %}{{ '/documents/app534062/1/' | relative_url }}{% raw %})
 
 [^80]: [Słownik geograficzny, t. XI, p. 911.]({% endraw %}{{ '/literature/slownik/#p-c21' | relative_url }}{% raw %})
 

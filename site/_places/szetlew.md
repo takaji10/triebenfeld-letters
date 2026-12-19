@@ -34,7 +34,7 @@ Village southeast of Łazy. First mentioned as *Szetlevo* in a 1240 document whe
 
 [^73]: Inscriptiones, relationes, decreta [inducta] 1589 (53/6/0/-/17), 22-23v, 28-29, 32v-35v.
 
-[^74]: [Wikimapia, "Młyn w Szetlewku," https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku, accessed 6 June 2026.]({% endraw %}{{ 'https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku' | relative_url }}{% raw %})
+[^74]: [Wikimapia, "Młyn w Szetlewku," https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku, accessed 6 June 2026.](https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku)
 
 [^75]: [“Relationes-oblatae [protocollon],” 1776, 659.]({% endraw %}{{ '/documents/app53170koningr145/1/#p10' | relative_url }}{% raw %})
 

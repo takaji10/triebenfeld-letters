@@ -32,8 +32,8 @@ footnotes:
   refs:
   - source: slownik
     locator: '"Noga", p. 172'
-    link: null
-    status: missing
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/172
+    status: linked
   note: null
 review:
 - 'location: two directions ("northwest and southeast of Huta"), relation left null'

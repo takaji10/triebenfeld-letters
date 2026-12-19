@@ -106,8 +106,8 @@ footnotes:
   refs:
   - source: slownik
     locator: '"Pietrzyków", p. 119'
-    link: null
-    status: missing
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VIII/119
+    status: linked
   note: null
 - n: 115
   text: ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791)

@@ -28,7 +28,7 @@ Village southwest of Zagórów. First mentioned as *Lukome* in a 1240 document w
 
 [^42]: [Zakrzewski, vol. 1, No. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^43]: “Łukom” 818.
+[^43]: [“Łukom” 818.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_V/818)
 
 [^44]: [APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767.]({% endraw %}{{ '/documents/app53170koningr114/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr114/2/' | relative_url }}{% raw %}))
 
