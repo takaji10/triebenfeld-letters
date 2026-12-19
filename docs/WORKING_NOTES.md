@@ -6819,3 +6819,5 @@ other folder of theirs.
 - The editor withdrew the diacritic on Krzyzowe Jeziorko (2026-12-18, "my mistake"): the heading stands as the map prints it. Wlk. Bor on Messtischblatt 1940 was added in error and is removed.
 
 - Latin stand-ins on a Russian map are to be put into Russian at once and held against the sheet, with the ambiguous letters named and a confidence given; a spot sheet is for checking that reading, never a way to avoid making one (the editor, 2026-12-18: "I even wrote them out in Latin characters to help you"). Before importing a new label on a map whose earlier file was settled, check notes.md for a ruling on it: the editor's stale labelling page brought back the road-direction label "Къ Свіонтн." that they had removed on 2026-12-16.
+
+- Small labels over the filter fields and the Places map legend are in sentence case, not capitals (the editor, 2026-12-19): the search and filter labels (Search places, Near, Distance, Search the text, Type, Person...), the sort bar, the literature page jump and the legend headings of the Places map. Capitals remain on table headings, eyebrows and the like.
