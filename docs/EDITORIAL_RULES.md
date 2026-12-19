@@ -175,7 +175,8 @@ than where it sits.
   number, a date, a postage or fee note) is one quiet grey line with no title. The kinds differ in
   the rule's style as well as its colour (solid, dashed, double, dotted). Titles: "Margin note:",
   "Receiving office:", "Issuing office:"; for a second hand, **the writer's name where the page gives
-  it** ("Goldbeck's reply:", "Stägemann's reply:") **otherwise "Writer 2:"**, and the same writer
+  it** ("Goldbeck's reply:", "Stägemann's reply:", "Friedrich Wilhelm II:"; a title never begins with "the": a ruler is
+  given by name, not as "the King") **otherwise "Writer 2:"**, and the same writer
   keeps the same number throughout a document: whoever writes the main text is writer 1 (never
   shown), the next hand met is 2, a third is 3, and a hand that returns on a later page has its
   number again. Each block in a voice file says which: `writer: N`, optionally `title:` and
