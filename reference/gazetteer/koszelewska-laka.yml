@@ -12,7 +12,7 @@ location:
   precision: identified
   lat: 52.117335
   lon: 17.77766
-text_en: Village southwest of Łukom. Founded between 1794 and 1800 as the last village established in the Zagórów Evangelical-Augsburg parish under Olęder law.[^34] Remains of a Lutheran cemetery still exist but are poorly preserved. *Kozialewskalonka* (Gilly 1802); *Hol. [Holendry] Koszelewska Ląka* (Richter 1843); *Kozialąka* (Chrzanowski 1858). The Słownik geograficzny records it as a colony, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^35]
+text_en: Village southwest of Łukom. Founded between 1794 and 1800 as the last village established in the Zagórów Evangelical-Augsburg parish under Olęder law.[^34] Remains of a Lutheran cemetery still exist but are poorly preserved. *Kozialewskalonka* (Gilly 1802); *Hol. [Holendry] Koszelewska Ląka* (Richter 1843); *Kozialąka* (Chrzanowski 1859). The Słownik geograficzny records it as a colony, in gmina Trąbczyn, parish of Zagórów, powiat słupecki.[^35]
 names:
 - form: Koszelewska Łąka
   year: null
@@ -28,10 +28,10 @@ maps:
   form: Hol. Koszelewska Ląka
   note: null
   label: richter1843-028
-- map: chrzanowski1858
+- map: chrzanowski1859
   form: Kozialąka
   note: null
-  label: chrzanowski1858-033
+  label: chrzanowski1859-033
 - map: ams1962
   form: Koszelewska Łąka
   note: null

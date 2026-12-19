@@ -1,28 +1,129 @@
-# Control points of one map (docs/MAPS_PLAN.md, section 5). Not on MapWarper yet: the editor's marks of
-# places with coordinates are its only control points until a .kml comes (docs/ADDING_A_MAP.md).
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: colberg1827
-mapwarper: null
+mapwarper: 115941
+fetched: '2026-12-19'
+mapwarper_title: 'Atlas Królestwa Polskiego = Atlas du Royaume de Pologne: Kalisz'
+source_uri: https://polona.pl/item-view/328c103c-95e6-4d38-896e-733f1db7ea02
+bbox: 16.926082,50.0087466,20.6079142,53.0806693
+mapwarper_image: J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Congress Poland 1816-1844 (1827, Colberg)/Kalisz Voivodeship_crop.jpg
+mapwarper_fit:
+- -0.004731
+- 0.999987
+- 1113.48
+- -0.999886
+- -0.004791
+- 11269.19
 width: 16171
 height: 11749
-gcps: []
+gcps:
+- id: mw1013622
+  x: 3957.47
+  y: 7737.65
+  lon: 18.3315896981
+  lat: 52.4815518379
+  error_mapwarper: 161.9
+  from: mapwarper
+- id: mw1013623
+  x: 5245.56
+  y: 7672.4
+  lon: 18.304960727
+  lat: 52.1945146074
+  error_mapwarper: 3.7
+  from: mapwarper
+- id: mw1013624
+  x: 5268.87
+  y: 9552.81
+  lon: 17.687237262
+  lat: 52.1692796454
+  error_mapwarper: 17.8
+  from: mapwarper
+- id: mw1013625
+  x: 6563.86
+  y: 8205.02
+  lon: 18.1116592877
+  lat: 51.9182197652
+  error_mapwarper: 43.5
+  from: mapwarper
+- id: mw1013626
+  x: 8213.6
+  y: 6296.42
+  lon: 18.7380731099
+  lat: 51.5941286121
+  error_mapwarper: 11.9
+  from: mapwarper
+- id: mw1013628
+  x: 9969.78
+  y: 6854.68
+  lon: 18.5701668255
+  lat: 51.2204928752
+  error_mapwarper: 64.8
+  from: mapwarper
+- id: mw1013631
+  x: 11243.22
+  y: 6282.62
+  lon: 18.7259924405
+  lat: 50.9706231726
+  error_mapwarper: 23.8
+  from: mapwarper
+- id: mw1013632
+  x: 12769.29
+  y: 5192.03
+  lon: 19.0846788876
+  lat: 50.6694087409
+  error_mapwarper: 32.2
+  from: mapwarper
+- id: mw1013633
+  x: 10845.72
+  y: 2836.54
+  lon: 19.8745787136
+  lat: 51.0867375273
+  error_mapwarper: 49.7
+  from: mapwarper
+- id: mw1013636
+  x: 7935.67
+  y: 3980.24
+  lon: 19.4910871975
+  lat: 51.6626336324
+  error_mapwarper: 50.5
+  from: mapwarper
+- id: mw1013640
+  x: 6344.25
+  y: 5423.11
+  lon: 19.0025389187
+  lat: 51.9754237193
+  error_mapwarper: 113.8
+  from: mapwarper
+- id: mw1013642
+  x: 5407.2
+  y: 8710.23
+  lon: 17.9591381543
+  lat: 52.1413176485
+  error_mapwarper: 51.0
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 13
-  rms_m: 728.89
-  from: marks
-  inverse_rms_px: 34.0
+  n: 12
+  rms_m: 1563.19
+  from: mapwarper
+  inverse_rms_px: 67.7
   residuals_m:
-    mk-colberg1827-004: 981.27
-    mk-colberg1827-008: 782.85
-    mk-colberg1827-010: 214.08
-    mk-colberg1827-012: 1837.47
-    mk-colberg1827-014: 1016.07
-    mk-colberg1827-016: 385.18
-    mk-colberg1827-022: 466.67
-    mk-colberg1827-024: 371.28
-    mk-colberg1827-026: 305.66
-    mk-colberg1827-032: 451.21
-    mk-colberg1827-036: 83.6
-    mk-colberg1827-038: 69.89
-    mk-colberg1827-040: 251.85
+    mw1013622: 3828.45
+    mw1013623: 87.78
+    mw1013624: 482.44
+    mw1013625: 1005.05
+    mw1013626: 262.28
+    mw1013628: 1397.69
+    mw1013631: 559.25
+    mw1013632: 681.35
+    mw1013633: 1244.44
+    mw1013636: 1068.37
+    mw1013640: 2541.32
+    mw1013642: 1211.4

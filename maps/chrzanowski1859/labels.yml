@@ -1,13 +1,13 @@
-# The editor's marks on the map chrzanowski1858, from the labelling page, imported from
+# The editor's marks on the map chrzanowski1859, from the labelling page, imported from
 # chrz_fixed.json on 2026-12-17 by pipeline/maps/import_labels.py.
 # The saved file is the editor's and wins; marks are in the pixels of the
 # original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
-map: chrzanowski1858
+map: chrzanowski1859
 width: 17436
 height: 13816
 saved: '2026-12-16T19:05:21.591Z'
 labels:
-- id: chrzanowski1858-002
+- id: chrzanowski1859-002
   role: place
   place: zagorowo
   new_place: null
@@ -25,7 +25,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-005
+- id: chrzanowski1859-005
   role: place
   place: biskupice-karczma
   new_place: null
@@ -43,7 +43,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-007
+- id: chrzanowski1859-007
   role: place
   place: studzianka
   new_place: null
@@ -60,7 +60,7 @@ labels:
   n: null
   skipped: null
   feature: true
-- id: chrzanowski1858-009
+- id: chrzanowski1859-009
   role: place
   place: studzianka
   new_place: null
@@ -81,7 +81,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-011
+- id: chrzanowski1859-011
   role: place
   place: kopczyk
   new_place: null
@@ -102,7 +102,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-015
+- id: chrzanowski1859-015
   role: place
   place: stawisko
   new_place: null
@@ -120,7 +120,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-017
+- id: chrzanowski1859-017
   role: place
   place: rosciszewo
   new_place: null
@@ -138,7 +138,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-019
+- id: chrzanowski1859-019
   role: place
   place: ryjew
   new_place: null
@@ -156,7 +156,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-021
+- id: chrzanowski1859-021
   role: place
   place: huta-trabczynska
   new_place: null
@@ -174,7 +174,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-023
+- id: chrzanowski1859-023
   role: place
   place: lazinskie-oledry
   new_place: null
@@ -195,7 +195,7 @@ labels:
   n: null
   skipped: null
   printed: true
-- id: chrzanowski1858-025
+- id: chrzanowski1859-025
   role: place
   place: lazy-trabczyn
   new_place: null
@@ -213,7 +213,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-027
+- id: chrzanowski1859-027
   role: place
   place: grabina
   new_place: null
@@ -230,7 +230,7 @@ labels:
   n: null
   skipped: null
   feature: true
-- id: chrzanowski1858-029
+- id: chrzanowski1859-029
   role: place
   place: osiny
   new_place: null
@@ -248,7 +248,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-031
+- id: chrzanowski1859-031
   role: place
   place: gradzyn
   new_place: null
@@ -267,7 +267,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-033
+- id: chrzanowski1859-033
   role: place
   place: koszelewska-laka
   new_place: null
@@ -285,7 +285,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-035
+- id: chrzanowski1859-035
   role: place
   place: smoleniec
   new_place: null
@@ -303,7 +303,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-037
+- id: chrzanowski1859-037
   role: place
   place: myszakowek
   new_place: null
@@ -321,7 +321,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-039
+- id: chrzanowski1859-039
   role: place
   place: myszakow
   new_place: null
@@ -339,7 +339,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-041
+- id: chrzanowski1859-041
   role: place
   place: adamierz
   new_place: null
@@ -357,7 +357,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-043
+- id: chrzanowski1859-043
   role: place
   place: imielanka
   new_place: null
@@ -375,7 +375,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-045
+- id: chrzanowski1859-045
   role: place
   place: imielno
   new_place: null
@@ -393,7 +393,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-047
+- id: chrzanowski1859-047
   role: place
   place: malgorzatow
   new_place: null
@@ -411,7 +411,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-049
+- id: chrzanowski1859-049
   role: place
   place: budy
   new_place: null
@@ -429,7 +429,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-051
+- id: chrzanowski1859-051
   role: place
   place: lukomskie-oledry
   new_place: null
@@ -448,7 +448,7 @@ labels:
   n: null
   skipped: null
   printed: true
-- id: chrzanowski1858-053
+- id: chrzanowski1859-053
   role: place
   place: lukom
   new_place: null
@@ -466,7 +466,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-055
+- id: chrzanowski1859-055
   role: place
   place: lomow
   new_place: null
@@ -484,7 +484,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-057
+- id: chrzanowski1859-057
   role: place
   place: huta-lukomska
   new_place: null
@@ -502,7 +502,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-059
+- id: chrzanowski1859-059
   role: place
   place: bukowe
   new_place: null
@@ -520,7 +520,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-061
+- id: chrzanowski1859-061
   role: place
   place: augustinow
   new_place: null
@@ -538,7 +538,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-063
+- id: chrzanowski1859-063
   role: place
   place: drzewce
   new_place: null
@@ -556,7 +556,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-065
+- id: chrzanowski1859-065
   role: place
   place: zalesie
   new_place: null
@@ -574,7 +574,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-067
+- id: chrzanowski1859-067
   role: place
   place: michalinow-olesnicki
   new_place: null
@@ -592,7 +592,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-069
+- id: chrzanowski1859-069
   role: place
   place: nowawies-trabczyn
   new_place: null
@@ -610,7 +610,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-071
+- id: chrzanowski1859-071
   role: place
   place: mariantow
   new_place: null
@@ -628,7 +628,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-073
+- id: chrzanowski1859-073
   role: place
   place: porabki
   new_place: null
@@ -646,7 +646,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-075
+- id: chrzanowski1859-075
   role: place
   place: michalinow-oledry
   new_place: null
@@ -664,7 +664,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-077
+- id: chrzanowski1859-077
   role: place
   place: trabczyn
   new_place: null
@@ -682,7 +682,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-079
+- id: chrzanowski1859-079
   role: place
   place: tarszewo-mlyn
   new_place: null
@@ -698,7 +698,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-081
+- id: chrzanowski1859-081
   role: place
   place: tarszewo
   new_place: null
@@ -716,7 +716,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-083
+- id: chrzanowski1859-083
   role: place
   place: swiatniki
   new_place: null
@@ -734,7 +734,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-085
+- id: chrzanowski1859-085
   role: place
   place: chrusciki
   new_place: null
@@ -752,7 +752,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-087
+- id: chrzanowski1859-087
   role: place
   place: kopojno
   new_place: null
@@ -770,7 +770,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-089
+- id: chrzanowski1859-089
   role: place
   place: skokum
   new_place: null
@@ -788,7 +788,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-091
+- id: chrzanowski1859-091
   role: place
   place: ludwigslust
   new_place: null
@@ -806,7 +806,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-093
+- id: chrzanowski1859-093
   role: place
   place: podbiel
   new_place: null
@@ -824,7 +824,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-095
+- id: chrzanowski1859-095
   role: place
   place: szetlew
   new_place: null
@@ -842,7 +842,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-097
+- id: chrzanowski1859-097
   role: place
   place: szetlewek
   new_place: null
@@ -860,7 +860,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-099
+- id: chrzanowski1859-099
   role: place
   place: kosciolkow
   new_place: null
@@ -878,7 +878,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-101
+- id: chrzanowski1859-101
   role: place
   place: dluga-gorka
   new_place: null
@@ -896,7 +896,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-103
+- id: chrzanowski1859-103
   role: place
   place: kolonia-wrabczyn
   new_place: null
@@ -914,7 +914,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-105
+- id: chrzanowski1859-105
   role: place
   place: bialobrzeg
   new_place: null
@@ -932,7 +932,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-107
+- id: chrzanowski1859-107
   role: place
   place: bialobrzeg-mlyn
   new_place: null
@@ -950,7 +950,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-109
+- id: chrzanowski1859-109
   role: place
   place: kolonia-wrabczyn
   new_place: null
@@ -973,7 +973,7 @@ labels:
   n: null
   skipped: null
   printed: true
-- id: chrzanowski1858-111
+- id: chrzanowski1859-111
   role: place
   place: wymyslow
   new_place: null
@@ -991,7 +991,7 @@ labels:
   to: null
   n: null
   skipped: null
-- id: chrzanowski1858-113
+- id: chrzanowski1859-113
   role: place
   place: wrabczyn
   new_place: null

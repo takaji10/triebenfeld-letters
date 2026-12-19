@@ -2915,32 +2915,32 @@ blaeu1665:
     n: null
     skipped: false
   orig_lang: pl
-chrzanowski1858:
-  slug: chrzanowski1858
-  cited_as: Chrzanowski 1858
+chrzanowski1859:
+  slug: chrzanowski1859
+  cited_as: Chrzanowski 1859
   title: Karta dawnej Polski, XVIII. Poznań
   title_en: Map of the former Poland, sheet XVIII, Poznań
   title_de: null
   maker: Wojciech Chrzanowski
   scale: 1:300 000
-  year: 1858
+  year: 1859
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
   holder: null
   reference: null
   url: https://igrek.amzp.pl/details.php?id=11766975
-  tiles: https://takaji10.github.io/triebenfeld-maps-2/chrzanowski1858/info.json
-  warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=chrzanowski1858
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/chrzanowski1859/info.json
+  warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=chrzanowski1859
   sat_warp: null
   view_rotation: 0
   width: 17436
   height: 13816
-  rms_m: 474.53
+  rms_m: 2317.48
   n_labels: 55
   n_places: 53
   labels:
-  - id: chrzanowski1858-002
+  - id: chrzanowski1859-002
     role: place
     place: zagorowo
     place_name: Zagórów
@@ -2956,9 +2956,9 @@ chrzanowski1858:
     point:
     - 7247
     - 11361
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-002.jpg
-    lat: 52.166804
-    lon: 17.899963
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-002.jpg
+    lat: 52.149969
+    lon: 17.877782
     refs: []
     sort_name: Zagórów
     letter: null
@@ -2966,7 +2966,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-005
+  - id: chrzanowski1859-005
     role: place
     place: biskupice-karczma
     place_name: Biskupice
@@ -2982,9 +2982,9 @@ chrzanowski1858:
     point:
     - 7312
     - 12023
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-005.jpg
-    lat: 52.088411
-    lon: 17.92316
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-005.jpg
+    lat: 52.074379
+    lon: 17.905801
     refs: []
     sort_name: Biskupice
     letter: null
@@ -2992,7 +2992,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-007
+  - id: chrzanowski1859-007
     role: place
     place: studzianka
     place_name: Studzianka
@@ -3008,9 +3008,9 @@ chrzanowski1858:
     point:
     - 7078
     - 12103
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-007.jpg
-    lat: 52.075792
-    lon: 17.881952
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-007.jpg
+    lat: 52.06304
+    lon: 17.863741
     refs: []
     sort_name: Studzianka
     letter: null
@@ -3018,7 +3018,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-009
+  - id: chrzanowski1859-009
     role: place
     place: studzianka
     place_name: Studzianka
@@ -3034,9 +3034,9 @@ chrzanowski1858:
     point:
     - 7057
     - 12165
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-009.jpg
-    lat: 52.068098
-    lon: 17.879195
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-009.jpg
+    lat: 52.055714
+    lon: 17.861276
     refs: []
     sort_name: Studzianka
     letter: null
@@ -3044,7 +3044,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-011
+  - id: chrzanowski1859-011
     role: place
     place: kopczyk
     place_name: Kopczyk
@@ -3060,9 +3060,9 @@ chrzanowski1858:
     point:
     - 7473
     - 11985
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-011.jpg
-    lat: 52.095053
-    lon: 17.951805
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-011.jpg
+    lat: 52.080219
+    lon: 17.935146
     refs: []
     sort_name: Kopczyk
     letter: null
@@ -3070,7 +3070,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-015
+  - id: chrzanowski1859-015
     role: place
     place: stawisko
     place_name: Stawisko
@@ -3086,9 +3086,9 @@ chrzanowski1858:
     point:
     - 7107
     - 11811
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-015.jpg
-    lat: 52.111121
-    lon: 17.882215
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-015.jpg
+    lat: 52.096908
+    lon: 17.862219
     refs: []
     sort_name: Stawisko
     letter: null
@@ -3096,7 +3096,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-017
+  - id: chrzanowski1859-017
     role: place
     place: rosciszewo
     place_name: Rosciszewo
@@ -3112,9 +3112,9 @@ chrzanowski1858:
     point:
     - 6920
     - 11874
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-017.jpg
-    lat: 52.101148
-    lon: 17.849267
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-017.jpg
+    lat: 52.087954
+    lon: 17.828585
     refs: []
     sort_name: Rosciszewo
     letter: null
@@ -3122,7 +3122,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-019
+  - id: chrzanowski1859-019
     role: place
     place: ryjew
     place_name: Ryjew
@@ -3138,9 +3138,9 @@ chrzanowski1858:
     point:
     - 6900
     - 11820
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-019.jpg
-    lat: 52.107351
-    lon: 17.8447
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-019.jpg
+    lat: 52.093986
+    lon: 17.823538
     refs: []
     sort_name: Ryjew
     letter: null
@@ -3148,7 +3148,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-021
+  - id: chrzanowski1859-021
     role: place
     place: huta-trabczynska
     place_name: Huta Trąbczyńska
@@ -3164,9 +3164,9 @@ chrzanowski1858:
     point:
     - 7219
     - 11945
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-021.jpg
-    lat: 52.096538
-    lon: 17.904897
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-021.jpg
+    lat: 52.082508
+    lon: 17.886463
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -3174,7 +3174,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-023
+  - id: chrzanowski1859-023
     role: place
     place: lazinskie-oledry
     place_name: Łazińskie Olędry
@@ -3190,9 +3190,9 @@ chrzanowski1858:
     point:
     - 7305
     - 11838
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-023.jpg
-    lat: 52.110464
-    lon: 17.918709
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-023.jpg
+    lat: 52.095605
+    lon: 17.900069
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -3200,7 +3200,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-025
+  - id: chrzanowski1859-025
     role: place
     place: lazy-trabczyn
     place_name: Łazy
@@ -3216,9 +3216,9 @@ chrzanowski1858:
     point:
     - 7490
     - 11766
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-025.jpg
-    lat: 52.121488
-    lon: 17.951138
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-025.jpg
+    lat: 52.105576
+    lon: 17.933112
     refs: []
     sort_name: Łazy
     letter: null
@@ -3226,7 +3226,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-027
+  - id: chrzanowski1859-027
     role: place
     place: grabina
     place_name: Grabina
@@ -3242,9 +3242,9 @@ chrzanowski1858:
     point:
     - 7313
     - 11804
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-027.jpg
-    lat: 52.114637
-    lon: 17.919581
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-027.jpg
+    lat: 52.09959
+    lon: 17.90076
     refs: []
     sort_name: Grabina
     letter: null
@@ -3252,7 +3252,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-029
+  - id: chrzanowski1859-029
     role: place
     place: osiny
     place_name: Osiny
@@ -3268,9 +3268,9 @@ chrzanowski1858:
     point:
     - 7401
     - 11745
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-029.jpg
-    lat: 52.122844
-    lon: 17.934582
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-029.jpg
+    lat: 52.107182
+    lon: 17.915887
     refs: []
     sort_name: Osiny
     letter: null
@@ -3278,7 +3278,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-031
+  - id: chrzanowski1859-031
     role: place
     place: gradzyn
     place_name: Grądzeń
@@ -3294,9 +3294,9 @@ chrzanowski1858:
     point:
     - 6844
     - 11761
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-031.jpg
-    lat: 52.113685
-    lon: 17.833496
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-031.jpg
+    lat: 52.100265
+    lon: 17.811607
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -3304,7 +3304,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-033
+  - id: chrzanowski1859-033
     role: place
     place: koszelewska-laka
     place_name: Koszelewska Łąka
@@ -3320,9 +3320,9 @@ chrzanowski1858:
     point:
     - 6464
     - 11680
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-033.jpg
-    lat: 52.118439
-    lon: 17.762955
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-033.jpg
+    lat: 52.106124
+    lon: 17.73827
     refs: []
     sort_name: Koszelewska Łąka
     letter: null
@@ -3330,7 +3330,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-035
+  - id: chrzanowski1859-035
     role: place
     place: smoleniec
     place_name: Smoleniec
@@ -3346,9 +3346,9 @@ chrzanowski1858:
     point:
     - 6535
     - 11654
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-035.jpg
-    lat: 52.122474
-    lon: 17.775429
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-035.jpg
+    lat: 52.109763
+    lon: 17.75099
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -3356,7 +3356,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-037
+  - id: chrzanowski1859-037
     role: place
     place: myszakowek
     place_name: Myszakówek
@@ -3372,9 +3372,9 @@ chrzanowski1858:
     point:
     - 6645
     - 11566
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-037.jpg
-    lat: 52.134438
-    lon: 17.793935
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-037.jpg
+    lat: 52.120892
+    lon: 17.769559
     refs: []
     sort_name: Myszakówek
     letter: null
@@ -3382,7 +3382,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-039
+  - id: chrzanowski1859-039
     role: place
     place: myszakow
     place_name: Myszaków
@@ -3398,9 +3398,9 @@ chrzanowski1858:
     point:
     - 6699
     - 11529
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-039.jpg
-    lat: 52.139569
-    lon: 17.803126
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-039.jpg
+    lat: 52.125642
+    lon: 17.778822
     refs: []
     sort_name: Myszaków
     letter: null
@@ -3408,7 +3408,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-041
+  - id: chrzanowski1859-041
     role: place
     place: adamierz
     place_name: Adamierz
@@ -3424,9 +3424,9 @@ chrzanowski1858:
     point:
     - 6691
     - 11469
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-041.jpg
-    lat: 52.146647
-    lon: 17.80064
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-041.jpg
+    lat: 52.132474
+    lon: 17.775887
     refs: []
     sort_name: Adamierz
     letter: null
@@ -3434,7 +3434,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-043
+  - id: chrzanowski1859-043
     role: place
     place: imielanka
     place_name: Imielanka
@@ -3450,9 +3450,9 @@ chrzanowski1858:
     point:
     - 6913
     - 11458
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-043.jpg
-    lat: 52.15085
-    lon: 17.840849
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-043.jpg
+    lat: 52.135763
+    lon: 17.817338
     refs: []
     sort_name: Imielanka
     letter: null
@@ -3460,7 +3460,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-045
+  - id: chrzanowski1859-045
     role: place
     place: imielno
     place_name: Imielno
@@ -3476,9 +3476,9 @@ chrzanowski1858:
     point:
     - 6904
     - 11531
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-045.jpg
-    lat: 52.141996
-    lon: 17.840465
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-045.jpg
+    lat: 52.12728
+    lon: 17.81739
     refs: []
     sort_name: Imielno
     letter: null
@@ -3486,7 +3486,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-047
+  - id: chrzanowski1859-047
     role: place
     place: malgorzatow
     place_name: Małgorzatów
@@ -3502,9 +3502,9 @@ chrzanowski1858:
     point:
     - 6795
     - 11544
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-047.jpg
-    lat: 52.139022
-    lon: 17.820853
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-047.jpg
+    lat: 52.124791
+    lon: 17.797219
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -3512,7 +3512,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-049
+  - id: chrzanowski1859-049
     role: place
     place: budy
     place_name: Budy
@@ -3528,9 +3528,9 @@ chrzanowski1858:
     point:
     - 6747
     - 11628
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-049.jpg
-    lat: 52.128343
-    lon: 17.813561
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-049.jpg
+    lat: 52.114687
+    lon: 17.790205
     refs: []
     sort_name: Budy
     letter: null
@@ -3538,7 +3538,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-051
+  - id: chrzanowski1859-051
     role: place
     place: lukomskie-oledry
     place_name: Łukomskie Olędry
@@ -3554,9 +3554,9 @@ chrzanowski1858:
     point:
     - 6708
     - 11729
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-051.jpg
-    lat: 52.115747
-    lon: 17.808198
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-051.jpg
+    lat: 52.102708
+    lon: 17.785288
     refs: []
     sort_name: Łukomskie Olędry
     letter: null
@@ -3564,7 +3564,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-053
+  - id: chrzanowski1859-053
     role: place
     place: lukom
     place_name: Łukom
@@ -3580,9 +3580,9 @@ chrzanowski1858:
     point:
     - 6914
     - 11647
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-053.jpg
-    lat: 52.128241
-    lon: 17.844277
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-053.jpg
+    lat: 52.114022
+    lon: 17.822038
     refs: []
     sort_name: Łukom
     letter: null
@@ -3590,7 +3590,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-055
+  - id: chrzanowski1859-055
     role: place
     place: lomow
     place_name: Łomów
@@ -3606,9 +3606,9 @@ chrzanowski1858:
     point:
     - 6928
     - 11728
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-055.jpg
-    lat: 52.118728
-    lon: 17.848216
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-055.jpg
+    lat: 52.104828
+    lon: 17.826603
     refs: []
     sort_name: Łomów
     letter: null
@@ -3616,7 +3616,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-057
+  - id: chrzanowski1859-057
     role: place
     place: huta-lukomska
     place_name: Huta Łukomska
@@ -3632,9 +3632,9 @@ chrzanowski1858:
     point:
     - 7008
     - 11692
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-057.jpg
-    lat: 52.124077
-    lon: 17.862155
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-057.jpg
+    lat: 52.1097
+    lon: 17.840776
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -3642,7 +3642,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-059
+  - id: chrzanowski1859-059
     role: place
     place: bukowe
     place_name: Bukowe
@@ -3658,9 +3658,9 @@ chrzanowski1858:
     point:
     - 7061
     - 11645
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-059.jpg
-    lat: 52.130392
-    lon: 17.870993
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-059.jpg
+    lat: 52.115592
+    lon: 17.849612
     refs: []
     sort_name: Bukowe
     letter: null
@@ -3668,7 +3668,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-061
+  - id: chrzanowski1859-061
     role: place
     place: augustinow
     place_name: Kolonia Augustinhof (Augustynów)
@@ -3684,9 +3684,9 @@ chrzanowski1858:
     point:
     - 7142
     - 11585
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-061.jpg
-    lat: 52.138627
-    lon: 17.884702
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-061.jpg
+    lat: 52.123235
+    lon: 17.8634
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -3694,7 +3694,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-063
+  - id: chrzanowski1859-063
     role: place
     place: drzewce
     place_name: Drzewce
@@ -3710,9 +3710,9 @@ chrzanowski1858:
     point:
     - 7189
     - 11580
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-063.jpg
-    lat: 52.139837
-    lon: 17.893169
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-063.jpg
+    lat: 52.124238
+    lon: 17.872112
     refs: []
     sort_name: Drzewce
     letter: null
@@ -3720,7 +3720,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-065
+  - id: chrzanowski1859-065
     role: place
     place: zalesie
     place_name: Kolonia Adolfsberg (Zalesie)
@@ -3736,9 +3736,9 @@ chrzanowski1858:
     point:
     - 7401
     - 11560
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-065.jpg
-    lat: 52.144987
-    lon: 17.931405
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-065.jpg
+    lat: 52.128472
+    lon: 17.91147
     refs: []
     sort_name: Kolonia Adolfsberg (Zalesie)
     letter: null
@@ -3746,7 +3746,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-067
+  - id: chrzanowski1859-067
     role: place
     place: michalinow-olesnicki
     place_name: Emilienheim (Michalinów Oleśnicki)
@@ -3762,9 +3762,9 @@ chrzanowski1858:
     point:
     - 7250
     - 11662
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-067.jpg
-    lat: 52.130815
-    lon: 17.905678
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-067.jpg
+    lat: 52.115358
+    lon: 17.885532
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -3772,7 +3772,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-069
+  - id: chrzanowski1859-069
     role: place
     place: nowawies-trabczyn
     place_name: Nowa Wieś
@@ -3788,9 +3788,9 @@ chrzanowski1858:
     point:
     - 7432
     - 11590
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-069.jpg
-    lat: 52.1418
-    lon: 17.937561
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-069.jpg
+    lat: 52.125302
+    lon: 17.918011
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -3798,7 +3798,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-071
+  - id: chrzanowski1859-071
     role: place
     place: mariantow
     place_name: Mariantów
@@ -3814,9 +3814,9 @@ chrzanowski1858:
     point:
     - 7581
     - 11662
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-071.jpg
-    lat: 52.135119
-    lon: 17.965912
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-071.jpg
+    lat: 52.118374
+    lon: 17.947728
     refs: []
     sort_name: Mariantów
     letter: null
@@ -3824,7 +3824,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-073
+  - id: chrzanowski1859-073
     role: place
     place: porabki
     place_name: Porąbki
@@ -3840,9 +3840,9 @@ chrzanowski1858:
     point:
     - 7537
     - 11706
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-073.jpg
-    lat: 52.129281
-    lon: 17.95866
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-073.jpg
+    lat: 52.112909
+    lon: 17.940511
     refs: []
     sort_name: Porąbki
     letter: null
@@ -3850,7 +3850,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-075
+  - id: chrzanowski1859-075
     role: place
     place: michalinow-oledry
     place_name: Michalinów Trąbczyński
@@ -3866,9 +3866,9 @@ chrzanowski1858:
     point:
     - 7539
     - 11747
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-075.jpg
-    lat: 52.124399
-    lon: 17.959729
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-075.jpg
+    lat: 52.108209
+    lon: 17.941865
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -3876,7 +3876,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-077
+  - id: chrzanowski1859-077
     role: place
     place: trabczyn
     place_name: Trąbczyn
@@ -3892,9 +3892,9 @@ chrzanowski1858:
     point:
     - 7545
     - 11604
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-077.jpg
-    lat: 52.141594
-    lon: 17.958365
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-077.jpg
+    lat: 52.12472
+    lon: 17.939579
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -3902,7 +3902,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-079
+  - id: chrzanowski1859-079
     role: place
     place: tarszewo-mlyn
     place_name: Tarszewo Młyn
@@ -3918,9 +3918,9 @@ chrzanowski1858:
     point:
     - 7743
     - 11507
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-079.jpg
-    lat: 52.155779
-    lon: 17.99273
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-079.jpg
+    lat: 52.137687
+    lon: 17.974467
     refs: []
     sort_name: Tarszewo Młyn
     letter: null
@@ -3928,7 +3928,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-081
+  - id: chrzanowski1859-081
     role: place
     place: tarszewo
     place_name: Kolonia Friedrichsfeld (Tarszewo)
@@ -3944,9 +3944,9 @@ chrzanowski1858:
     point:
     - 7760
     - 11467
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-081.jpg
-    lat: 52.160788
-    lon: 17.995136
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-081.jpg
+    lat: 52.142446
+    lon: 17.976707
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -3954,7 +3954,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-083
+  - id: chrzanowski1859-083
     role: place
     place: swiatniki
     place_name: Świątniki
@@ -3970,9 +3970,9 @@ chrzanowski1858:
     point:
     - 7897
     - 11551
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-083.jpg
-    lat: 52.152515
-    lon: 18.02151
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-083.jpg
+    lat: 52.134027
+    lon: 18.004455
     refs: []
     sort_name: Świątniki
     letter: null
@@ -3980,7 +3980,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-085
+  - id: chrzanowski1859-085
     role: place
     place: chrusciki
     place_name: Kolonia Adelhof (Chruściki)
@@ -3996,9 +3996,9 @@ chrzanowski1858:
     point:
     - 7809
     - 11445
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-085.jpg
-    lat: 52.164058
-    lon: 18.003675
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-085.jpg
+    lat: 52.145424
+    lon: 17.985389
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -4006,7 +4006,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-087
+  - id: chrzanowski1859-087
     role: place
     place: kopojno
     place_name: Kopojno
@@ -4022,9 +4022,9 @@ chrzanowski1858:
     point:
     - 7737
     - 11399
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-087.jpg
-    lat: 52.168628
-    lon: 17.989783
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-087.jpg
+    lat: 52.150061
+    lon: 17.970762
     refs: []
     sort_name: Kopojno
     letter: null
@@ -4032,7 +4032,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-089
+  - id: chrzanowski1859-089
     role: place
     place: skokum
     place_name: Skokum
@@ -4048,9 +4048,9 @@ chrzanowski1858:
     point:
     - 7566
     - 11399
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-089.jpg
-    lat: 52.166404
-    lon: 17.958665
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-089.jpg
+    lat: 52.148503
+    lon: 17.93863
     refs: []
     sort_name: Skokum
     letter: null
@@ -4058,7 +4058,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-091
+  - id: chrzanowski1859-091
     role: place
     place: ludwigslust
     place_name: Kolonia Ludwigslust (Mały Las)
@@ -4074,9 +4074,9 @@ chrzanowski1858:
     point:
     - 7542
     - 11290
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-091.jpg
-    lat: 52.179139
-    lon: 17.952426
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-091.jpg
+    lat: 52.160828
+    lon: 17.931518
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -4084,7 +4084,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-093
+  - id: chrzanowski1859-093
     role: place
     place: podbiel
     place_name: Podbiel
@@ -4100,9 +4100,9 @@ chrzanowski1858:
     point:
     - 7691
     - 11667
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-093.jpg
-    lat: 52.135951
-    lon: 17.986015
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-093.jpg
+    lat: 52.118801
+    lon: 17.968516
     refs: []
     sort_name: Podbiel
     letter: null
@@ -4110,7 +4110,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-095
+  - id: chrzanowski1859-095
     role: place
     place: szetlew
     place_name: Szetlew
@@ -4126,9 +4126,9 @@ chrzanowski1858:
     point:
     - 7745
     - 11718
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-095.jpg
-    lat: 52.130549
-    lon: 17.996717
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-095.jpg
+    lat: 52.113424
+    lon: 17.979881
     refs: []
     sort_name: Szetlew
     letter: null
@@ -4136,7 +4136,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-097
+  - id: chrzanowski1859-097
     role: place
     place: szetlewek
     place_name: Szetlewek
@@ -4152,9 +4152,9 @@ chrzanowski1858:
     point:
     - 7729
     - 11831
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-097.jpg
-    lat: 52.116815
-    lon: 17.995746
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-097.jpg
+    lat: 52.100274
+    lon: 17.979572
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -4162,7 +4162,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-099
+  - id: chrzanowski1859-099
     role: place
     place: kosciolkow
     place_name: Kościołków
@@ -4178,9 +4178,9 @@ chrzanowski1858:
     point:
     - 7001
     - 11412
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-099.jpg
-    lat: 52.157501
-    lon: 17.856073
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-099.jpg
+    lat: 52.141859
+    lon: 17.832775
     refs: []
     sort_name: Kościołków
     letter: null
@@ -4188,7 +4188,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-101
+  - id: chrzanowski1859-101
     role: place
     place: dluga-gorka
     place_name: Długa Górka
@@ -4204,9 +4204,9 @@ chrzanowski1858:
     point:
     - 6961
     - 11357
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-101.jpg
-    lat: 52.163564
-    lon: 17.847849
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-101.jpg
+    lat: 52.147823
+    lon: 17.823946
     refs: []
     sort_name: Długa Górka
     letter: null
@@ -4214,7 +4214,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-103
+  - id: chrzanowski1859-103
     role: place
     place: kolonia-wrabczyn
     place_name: Kolonia Wrąbczyn
@@ -4230,9 +4230,9 @@ chrzanowski1858:
     point:
     - 6727
     - 11366
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-103.jpg
-    lat: 52.159444
-    lon: 17.805422
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-103.jpg
+    lat: 52.144655
+    lon: 17.780192
     refs: []
     sort_name: Kolonia Wrąbczyn
     letter: null
@@ -4240,7 +4240,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-105
+  - id: chrzanowski1859-105
     role: place
     place: bialobrzeg
     place_name: Białobrzeg
@@ -4256,9 +4256,9 @@ chrzanowski1858:
     point:
     - 6739
     - 11196
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-105.jpg
-    lat: 52.179948
-    lon: 17.804686
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-105.jpg
+    lat: 52.164328
+    lon: 17.778388
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -4266,7 +4266,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-107
+  - id: chrzanowski1859-107
     role: place
     place: bialobrzeg-mlyn
     place_name: Białobrzeg Młyn
@@ -4282,9 +4282,9 @@ chrzanowski1858:
     point:
     - 6653
     - 11132
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-107.jpg
-    lat: 52.18649
-    lon: 17.787937
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-107.jpg
+    lat: 52.17091
+    lon: 17.7607
     refs: []
     sort_name: Białobrzeg Młyn
     letter: null
@@ -4292,7 +4292,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-109
+  - id: chrzanowski1859-109
     role: place
     place: kolonia-wrabczyn
     place_name: Kolonia Wrąbczyn
@@ -4308,9 +4308,9 @@ chrzanowski1858:
     point:
     - 6921
     - 11227
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-109.jpg
-    lat: 52.178604
-    lon: 17.838338
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-109.jpg
+    lat: 52.162419
+    lon: 17.813326
     refs: []
     sort_name: Kolonia Wrąbczyn
     letter: null
@@ -4318,7 +4318,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-111
+  - id: chrzanowski1859-111
     role: place
     place: wymyslow
     place_name: Wymysłów
@@ -4334,9 +4334,9 @@ chrzanowski1858:
     point:
     - 7263
     - 11270
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-111.jpg
-    lat: 52.177905
-    lon: 17.901312
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-111.jpg
+    lat: 52.160587
+    lon: 17.878616
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -4344,7 +4344,7 @@ chrzanowski1858:
     to: null
     n: null
     skipped: false
-  - id: chrzanowski1858-113
+  - id: chrzanowski1859-113
     role: place
     place: wrabczyn
     place_name: Wrąbczyn
@@ -4360,9 +4360,9 @@ chrzanowski1858:
     point:
     - 7040
     - 11319
-    crop: /assets/maps/crops/chrzanowski1858/chrzanowski1858-113.jpg
-    lat: 52.16914
-    lon: 17.861573
+    crop: /assets/maps/crops/chrzanowski1859/chrzanowski1859-113.jpg
+    lat: 52.152916
+    lon: 17.837883
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -4392,7 +4392,7 @@ colberg1827:
   view_rotation: 90
   width: 16171
   height: 11749
-  rms_m: 728.89
+  rms_m: 1563.19
   n_labels: 19
   n_places: 19
   labels:
@@ -4413,8 +4413,8 @@ colberg1827:
     - 5276
     - 9073
     crop: /assets/maps/crops/colberg1827/colberg1827-004.jpg
-    lat: 52.163515
-    lon: 17.849767
+    lat: 52.175241
+    lon: 17.848418
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -4439,8 +4439,8 @@ colberg1827:
     - 5352
     - 9189
     crop: /assets/maps/crops/colberg1827/colberg1827-006.jpg
-    lat: 52.148755
-    lon: 17.812714
+    lat: 52.158547
+    lon: 17.810257
     refs: []
     sort_name: Kolonia Wrąbczyn
     letter: null
@@ -4465,8 +4465,8 @@ colberg1827:
     - 5299
     - 8825
     crop: /assets/maps/crops/colberg1827/colberg1827-008.jpg
-    lat: 52.161162
-    lon: 17.928702
+    lat: 52.172666
+    lon: 17.92922
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -4491,8 +4491,8 @@ colberg1827:
     - 5263
     - 8913
     crop: /assets/maps/crops/colberg1827/colberg1827-010.jpg
-    lat: 52.167086
-    lon: 17.900735
+    lat: 52.179323
+    lon: 17.900666
     refs: []
     sort_name: Zagórów
     letter: null
@@ -4517,8 +4517,8 @@ colberg1827:
     - 5319
     - 8918
     crop: /assets/maps/crops/colberg1827/colberg1827-012.jpg
-    lat: 52.156811
-    lon: 17.899058
+    lat: 52.167727
+    lon: 17.898799
     refs: []
     sort_name: Drzewce
     letter: null
@@ -4543,8 +4543,8 @@ colberg1827:
     - 5403
     - 8916
     crop: /assets/maps/crops/colberg1827/colberg1827-014.jpg
-    lat: 52.141469
-    lon: 17.899566
+    lat: 52.150415
+    lon: 17.899096
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -4569,8 +4569,8 @@ colberg1827:
     - 5407
     - 8714
     crop: /assets/maps/crops/colberg1827/colberg1827-016.jpg
-    lat: 52.142246
-    lon: 17.963882
+    lat: 52.151358
+    lon: 17.964973
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -4595,8 +4595,8 @@ colberg1827:
     - 5488
     - 9016
     crop: /assets/maps/crops/colberg1827/colberg1827-018.jpg
-    lat: 52.125183
-    lon: 17.867594
+    lat: 52.132005
+    lon: 17.866116
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -4621,8 +4621,8 @@ colberg1827:
     - 5467
     - 8725
     crop: /assets/maps/crops/colberg1827/colberg1827-020.jpg
-    lat: 52.131195
-    lon: 17.960288
+    lat: 52.138884
+    lon: 17.961131
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -4647,8 +4647,8 @@ colberg1827:
     - 5518
     - 8758
     crop: /assets/maps/crops/colberg1827/colberg1827-022.jpg
-    lat: 52.121625
-    lon: 17.949702
+    lat: 52.128074
+    lon: 17.950151
     refs: []
     sort_name: Łazy
     letter: null
@@ -4673,8 +4673,8 @@ colberg1827:
     - 5532
     - 9052
     crop: /assets/maps/crops/colberg1827/colberg1827-024.jpg
-    lat: 52.116871
-    lon: 17.856064
+    lat: 52.122613
+    lon: 17.854187
     refs: []
     sort_name: Łomów
     letter: null
@@ -4699,8 +4699,8 @@ colberg1827:
     - 5456
     - 9093
     crop: /assets/maps/crops/colberg1827/colberg1827-026.jpg
-    lat: 52.130459
-    lon: 17.843124
+    lat: 52.137933
+    lon: 17.841134
     refs: []
     sort_name: Łukom
     letter: null
@@ -4725,8 +4725,8 @@ colberg1827:
     - 5572
     - 9164
     crop: /assets/maps/crops/colberg1827/colberg1827-028.jpg
-    lat: 52.108722
-    lon: 17.820339
+    lat: 52.113381
+    lon: 17.817483
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -4751,8 +4751,8 @@ colberg1827:
     - 5618
     - 8746
     crop: /assets/maps/crops/colberg1827/colberg1827-030.jpg
-    lat: 52.103433
-    lon: 17.953371
+    lat: 52.107549
+    lon: 17.953643
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -4777,8 +4777,8 @@ colberg1827:
     - 5542
     - 8619
     crop: /assets/maps/crops/colberg1827/colberg1827-032.jpg
-    lat: 52.118275
-    lon: 17.993927
+    lat: 52.124339
+    lon: 17.995392
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -4803,8 +4803,8 @@ colberg1827:
     - 5471
     - 8624
     crop: /assets/maps/crops/colberg1827/colberg1827-034.jpg
-    lat: 52.131218
-    lon: 17.992443
+    lat: 52.138942
+    lon: 17.994061
     refs: []
     sort_name: Szetlew
     letter: null
@@ -4829,8 +4829,8 @@ colberg1827:
     - 5296
     - 8735
     crop: /assets/maps/crops/colberg1827/colberg1827-036.jpg
-    lat: 52.162382
-    lon: 17.957365
+    lat: 52.174073
+    lon: 17.958592
     refs: []
     sort_name: Skokum
     letter: null
@@ -4855,8 +4855,8 @@ colberg1827:
     - 5278
     - 8656
     crop: /assets/maps/crops/colberg1827/colberg1827-038.jpg
-    lat: 52.166262
-    lon: 17.982548
+    lat: 52.178478
+    lon: 17.984438
     refs: []
     sort_name: Kopojno
     letter: null
@@ -4881,8 +4881,8 @@ colberg1827:
     - 5377
     - 8521
     crop: /assets/maps/crops/colberg1827/colberg1827-040.jpg
-    lat: 52.149171
-    lon: 18.025384
+    lat: 52.159236
+    lon: 18.028058
     refs: []
     sort_name: Świątniki
     letter: null
@@ -31162,7 +31162,7 @@ wreschen1901:
   view_rotation: 0
   width: 8496
   height: 7766
-  rms_m: 312.13
+  rms_m: 244.27
   n_labels: 71
   n_places: 49
   labels:
@@ -31183,8 +31183,8 @@ wreschen1901:
     - 3910
     - 4536
     crop: /assets/maps/crops/wreschen1901/wreschen1901-002.jpg
-    lat: 52.181199
-    lon: 17.787258
+    lat: 52.176117
+    lon: 17.787071
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -31209,8 +31209,8 @@ wreschen1901:
     - 4177
     - 4563
     crop: /assets/maps/crops/wreschen1901/wreschen1901-004.jpg
-    lat: 52.178636
-    lon: 17.820258
+    lat: 52.174068
+    lon: 17.820514
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -31235,8 +31235,8 @@ wreschen1901:
     - 4156
     - 4570
     crop: /assets/maps/crops/wreschen1901/wreschen1901-006.jpg
-    lat: 52.17813
-    lon: 17.817717
+    lat: 52.173536
+    lon: 17.817886
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -31261,8 +31261,8 @@ wreschen1901:
     - 4479
     - 4664
     crop: /assets/maps/crops/wreschen1901/wreschen1901-008.jpg
-    lat: 52.170271
-    lon: 17.858003
+    lat: 52.166396
+    lon: 17.858357
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -31287,8 +31287,8 @@ wreschen1901:
     - 4501
     - 4664
     crop: /assets/maps/crops/wreschen1901/wreschen1901-010.jpg
-    lat: 52.170232
-    lon: 17.860709
+    lat: 52.166397
+    lon: 17.861112
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -31313,8 +31313,8 @@ wreschen1901:
     - 4787
     - 4664
     crop: /assets/maps/crops/wreschen1901/wreschen1901-012.jpg
-    lat: 52.169731
-    lon: 17.895886
+    lat: 52.166401
+    lon: 17.896929
     refs: []
     sort_name: Zagórów
     letter: null
@@ -31339,8 +31339,8 @@ wreschen1901:
     - 5024
     - 4725
     crop: /assets/maps/crops/wreschen1901/wreschen1901-014.jpg
-    lat: 52.164583
-    lon: 17.925398
+    lat: 52.161768
+    lon: 17.926623
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -31365,8 +31365,8 @@ wreschen1901:
     - 5065
     - 4736
     crop: /assets/maps/crops/wreschen1901/wreschen1901-016.jpg
-    lat: 52.163658
-    lon: 17.930506
+    lat: 52.160933
+    lon: 17.93176
     refs: []
     sort_name: Oleśnica-Folwark
     letter: null
@@ -31391,8 +31391,8 @@ wreschen1901:
     - 5268
     - 4724
     crop: /assets/maps/crops/wreschen1901/wreschen1901-018.jpg
-    lat: 52.164233
-    lon: 17.955403
+    lat: 52.161848
+    lon: 17.95718
     refs: []
     sort_name: Skokum
     letter: null
@@ -31417,8 +31417,8 @@ wreschen1901:
     - 5238
     - 4613
     crop: /assets/maps/crops/wreschen1901/wreschen1901-020.jpg
-    lat: 52.172899
-    lon: 17.951054
+    lat: 52.170284
+    lon: 17.953398
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -31443,8 +31443,8 @@ wreschen1901:
     - 5226
     - 4508
     crop: /assets/maps/crops/wreschen1901/wreschen1901-022.jpg
-    lat: 52.181067
-    lon: 17.948955
+    lat: 52.178265
+    lon: 17.951873
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -31469,8 +31469,8 @@ wreschen1901:
     - 5515
     - 4696
     crop: /assets/maps/crops/wreschen1901/wreschen1901-024.jpg
-    lat: 52.165973
-    lon: 17.985617
+    lat: 52.16398
+    lon: 17.988106
     refs: []
     sort_name: Kopojno
     letter: null
@@ -31495,8 +31495,8 @@ wreschen1901:
     - 5479
     - 4700
     crop: /assets/maps/crops/wreschen1901/wreschen1901-026.jpg
-    lat: 52.165726
-    lon: 17.981213
+    lat: 52.163675
+    lon: 17.983599
     refs: []
     sort_name: Kopojno
     letter: null
@@ -31521,8 +31521,8 @@ wreschen1901:
     - 5672
     - 4561
     crop: /assets/maps/crops/wreschen1901/wreschen1901-028.jpg
-    lat: 52.176174
-    lon: 18.004126
+    lat: 52.174243
+    lon: 18.007738
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -31547,8 +31547,8 @@ wreschen1901:
     - 4753
     - 4630
     crop: /assets/maps/crops/wreschen1901/wreschen1901-030.jpg
-    lat: 52.172429
-    lon: 17.891502
+    lat: 52.168985
+    lon: 17.892664
     refs: []
     sort_name: ''
     letter: null
@@ -31573,8 +31573,8 @@ wreschen1901:
     - 4742
     - 4661
     crop: /assets/maps/crops/wreschen1901/wreschen1901-032.jpg
-    lat: 52.170043
-    lon: 17.890333
+    lat: 52.166628
+    lon: 17.891293
     refs: []
     sort_name: ''
     letter: null
@@ -31599,8 +31599,8 @@ wreschen1901:
     - 4865
     - 4699
     crop: /assets/maps/crops/wreschen1901/wreschen1901-034.jpg
-    lat: 52.166879
-    lon: 17.905687
+    lat: 52.163742
+    lon: 17.906705
     refs: []
     sort_name: ''
     letter: null
@@ -31625,8 +31625,8 @@ wreschen1901:
     - 4743
     - 5163
     crop: /assets/maps/crops/wreschen1901/wreschen1901-036.jpg
-    lat: 52.131089
-    lon: 17.893434
+    lat: 52.128473
+    lon: 17.891528
     refs: []
     sort_name: ''
     letter: null
@@ -31651,8 +31651,8 @@ wreschen1901:
     - 3938
     - 5029
     crop: /assets/maps/crops/wreschen1901/wreschen1901-038.jpg
-    lat: 52.142896
-    lon: 17.793627
+    lat: 52.138645
+    lon: 17.790686
     refs: []
     sort_name: ''
     letter: null
@@ -31677,8 +31677,8 @@ wreschen1901:
     - 5308
     - 4795
     crop: /assets/maps/crops/wreschen1901/wreschen1901-040.jpg
-    lat: 52.158654
-    lon: 17.960744
+    lat: 52.156452
+    lon: 17.962205
     refs: []
     sort_name: ''
     letter: null
@@ -31703,8 +31703,8 @@ wreschen1901:
     - 5333
     - 4892
     crop: /assets/maps/crops/wreschen1901/wreschen1901-042.jpg
-    lat: 52.151084
-    lon: 17.964394
+    lat: 52.14908
+    lon: 17.965357
     refs: []
     sort_name: ''
     letter: null
@@ -31729,8 +31729,8 @@ wreschen1901:
     - 4626
     - 4838
     crop: /assets/maps/crops/wreschen1901/wreschen1901-044.jpg
-    lat: 52.156512
-    lon: 17.877116
+    lat: 52.153173
+    lon: 17.876805
     refs: []
     sort_name: Jeziorko
     letter: null
@@ -31755,8 +31755,8 @@ wreschen1901:
     - 4723
     - 5021
     crop: /assets/maps/crops/wreschen1901/wreschen1901-046.jpg
-    lat: 52.142142
-    lon: 17.890132
+    lat: 52.139265
+    lon: 17.888992
     refs: []
     sort_name: Drzewce
     letter: null
@@ -31781,8 +31781,8 @@ wreschen1901:
     - 4419
     - 5002
     crop: /assets/maps/crops/wreschen1901/wreschen1901-048.jpg
-    lat: 52.144149
-    lon: 17.852628
+    lat: 52.140705
+    lon: 17.850917
     refs: []
     sort_name: Imielno
     letter: null
@@ -31807,8 +31807,8 @@ wreschen1901:
     - 4224
     - 5081
     crop: /assets/maps/crops/wreschen1901/wreschen1901-050.jpg
-    lat: 52.138361
-    lon: 17.829113
+    lat: 52.134697
+    lon: 17.826514
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -31833,8 +31833,8 @@ wreschen1901:
     - 4346
     - 5175
     crop: /assets/maps/crops/wreschen1901/wreschen1901-052.jpg
-    lat: 52.130853
-    lon: 17.844676
+    lat: 52.127555
+    lon: 17.841813
     refs: []
     sort_name: Łukom
     letter: null
@@ -31859,8 +31859,8 @@ wreschen1901:
     - 4324
     - 5175
     crop: /assets/maps/crops/wreschen1901/wreschen1901-054.jpg
-    lat: 52.130892
-    lon: 17.84197
+    lat: 52.127554
+    lon: 17.839058
     refs: []
     sort_name: Łukom
     letter: null
@@ -31885,8 +31885,8 @@ wreschen1901:
     - 4255
     - 5372
     crop: /assets/maps/crops/wreschen1901/wreschen1901-056.jpg
-    lat: 52.115727
-    lon: 17.834652
+    lat: 52.11258
+    lon: 17.83046
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -31911,8 +31911,8 @@ wreschen1901:
     - 3868
     - 5356
     crop: /assets/maps/crops/wreschen1901/wreschen1901-058.jpg
-    lat: 52.117646
-    lon: 17.786958
+    lat: 52.11379
+    lon: 17.781991
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -31937,8 +31937,8 @@ wreschen1901:
     - 3979
     - 5531
     crop: /assets/maps/crops/wreschen1901/wreschen1901-060.jpg
-    lat: 52.103873
-    lon: 17.801649
+    lat: 52.10049
+    lon: 17.79593
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -31963,8 +31963,8 @@ wreschen1901:
     - 4859
     - 5547
     crop: /assets/maps/crops/wreschen1901/wreschen1901-061.jpg
-    lat: 52.10109
-    lon: 17.90998
+    lat: 52.099288
+    lon: 17.906139
     refs: []
     sort_name: ''
     letter: null
@@ -31989,8 +31989,8 @@ wreschen1901:
     - 5000
     - 5406
     crop: /assets/maps/crops/wreschen1901/wreschen1901-062.jpg
-    lat: 52.111784
-    lon: 17.926486
+    lat: 52.110007
+    lon: 17.923766
     refs: []
     sort_name: ''
     letter: null
@@ -32015,8 +32015,8 @@ wreschen1901:
     - 5534
     - 4748
     crop: /assets/maps/crops/wreschen1901/wreschen1901-063.jpg
-    lat: 52.161905
-    lon: 17.988262
+    lat: 52.160028
+    lon: 17.990497
     refs: []
     sort_name: ''
     letter: null
@@ -32041,8 +32041,8 @@ wreschen1901:
     - 5781
     - 4886
     crop: /assets/maps/crops/wreschen1901/wreschen1901-064.jpg
-    lat: 52.150765
-    lon: 18.019461
+    lat: 52.149542
+    lon: 18.02146
     refs: []
     sort_name: ''
     letter: null
@@ -32067,8 +32067,8 @@ wreschen1901:
     - 4821
     - 5126
     crop: /assets/maps/crops/wreschen1901/wreschen1901-066.jpg
-    lat: 52.133824
-    lon: 17.902809
+    lat: 52.131286
+    lon: 17.901288
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -32093,8 +32093,8 @@ wreschen1901:
     - 4816
     - 5290
     crop: /assets/maps/crops/wreschen1901/wreschen1901-068.jpg
-    lat: 52.121107
-    lon: 17.903167
+    lat: 52.118821
+    lon: 17.900698
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -32119,8 +32119,8 @@ wreschen1901:
     - 4526
     - 5179
     crop: /assets/maps/crops/wreschen1901/wreschen1901-070.jpg
-    lat: 52.130228
-    lon: 17.866839
+    lat: 52.127253
+    lon: 17.864356
     refs: []
     sort_name: Bukowe
     letter: null
@@ -32145,8 +32145,8 @@ wreschen1901:
     - 4541
     - 5208
     crop: /assets/maps/crops/wreschen1901/wreschen1901-072.jpg
-    lat: 52.127951
-    lon: 17.868856
+    lat: 52.125049
+    lon: 17.866241
     refs: []
     sort_name: Bukowe
     letter: null
@@ -32171,8 +32171,8 @@ wreschen1901:
     - 5035
     - 5257
     crop: /assets/maps/crops/wreschen1901/wreschen1901-074.jpg
-    lat: 52.123284
-    lon: 17.929907
+    lat: 52.121332
+    lon: 17.928117
     refs: []
     sort_name: Osiny
     letter: null
@@ -32197,8 +32197,8 @@ wreschen1901:
     - 5202
     - 5236
     crop: /assets/maps/crops/wreschen1901/wreschen1901-076.jpg
-    lat: 52.124621
-    lon: 17.950323
+    lat: 52.122931
+    lon: 17.949026
     refs: []
     sort_name: Łazy
     letter: null
@@ -32223,8 +32223,8 @@ wreschen1901:
     - 5121
     - 5168
     crop: /assets/maps/crops/wreschen1901/wreschen1901-078.jpg
-    lat: 52.130039
-    lon: 17.939957
+    lat: 52.128098
+    lon: 17.938867
     refs: []
     sort_name: Łazy
     letter: null
@@ -32249,8 +32249,8 @@ wreschen1901:
     - 5032
     - 4986
     crop: /assets/maps/crops/wreschen1901/wreschen1901-080.jpg
-    lat: 52.144317
-    lon: 17.92793
+    lat: 52.14193
+    lon: 17.927682
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -32275,8 +32275,8 @@ wreschen1901:
     - 5064
     - 5005
     crop: /assets/maps/crops/wreschen1901/wreschen1901-082.jpg
-    lat: 52.142787
-    lon: 17.931979
+    lat: 52.140487
+    lon: 17.931693
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -32301,8 +32301,8 @@ wreschen1901:
     - 4609
     - 5077
     crop: /assets/maps/crops/wreschen1901/wreschen1901-084.jpg
-    lat: 52.137997
-    lon: 17.876443
+    lat: 52.135007
+    lon: 17.874728
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -32327,8 +32327,8 @@ wreschen1901:
     - 4412
     - 5336
     crop: /assets/maps/crops/wreschen1901/wreschen1901-086.jpg
-    lat: 52.118245
-    lon: 17.853749
+    lat: 52.115318
+    lon: 17.850114
     refs: []
     sort_name: Łomów
     letter: null
@@ -32353,8 +32353,8 @@ wreschen1901:
     - 5308
     - 5021
     crop: /assets/maps/crops/wreschen1901/wreschen1901-088.jpg
-    lat: 52.141118
-    lon: 17.962085
+    lat: 52.139274
+    lon: 17.962254
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -32379,8 +32379,8 @@ wreschen1901:
     - 5327
     - 5025
     crop: /assets/maps/crops/wreschen1901/wreschen1901-090.jpg
-    lat: 52.140774
-    lon: 17.964446
+    lat: 52.138971
+    lon: 17.964634
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -32405,8 +32405,8 @@ wreschen1901:
     - 5271
     - 4984
     crop: /assets/maps/crops/wreschen1901/wreschen1901-092.jpg
-    lat: 52.144054
-    lon: 17.957314
+    lat: 52.142086
+    lon: 17.957612
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -32431,8 +32431,8 @@ wreschen1901:
     - 5535
     - 5103
     crop: /assets/maps/crops/wreschen1901/wreschen1901-094.jpg
-    lat: 52.134358
-    lon: 17.990492
+    lat: 52.133045
+    lon: 17.9907
     refs: []
     sort_name: Podbiel
     letter: null
@@ -32457,8 +32457,8 @@ wreschen1901:
     - 5508
     - 5102
     crop: /assets/maps/crops/wreschen1901/wreschen1901-096.jpg
-    lat: 52.134483
-    lon: 17.987165
+    lat: 52.133121
+    lon: 17.987318
     refs: []
     sort_name: Podbiel
     letter: null
@@ -32483,8 +32483,8 @@ wreschen1901:
     - 5578
     - 5281
     crop: /assets/maps/crops/wreschen1901/wreschen1901-098.jpg
-    lat: 52.120471
-    lon: 17.996837
+    lat: 52.119516
+    lon: 17.996124
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -32509,8 +32509,8 @@ wreschen1901:
     - 5603
     - 5268
     crop: /assets/maps/crops/wreschen1901/wreschen1901-100.jpg
-    lat: 52.121436
-    lon: 17.999834
+    lat: 52.120505
+    lon: 17.999252
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -32535,8 +32535,8 @@ wreschen1901:
     - 5601
     - 5144
     crop: /assets/maps/crops/wreschen1901/wreschen1901-102.jpg
-    lat: 52.131061
-    lon: 17.998853
+    lat: 52.12993
+    lon: 17.998974
     refs: []
     sort_name: Szetlew
     letter: null
@@ -32561,8 +32561,8 @@ wreschen1901:
     - 5378
     - 5384
     crop: /assets/maps/crops/wreschen1901/wreschen1901-104.jpg
-    lat: 52.112829
-    lon: 17.972848
+    lat: 52.111685
+    lon: 17.9711
     refs: []
     sort_name: Forester's house southwest of Stanisławów
     letter: null
@@ -32587,8 +32587,8 @@ wreschen1901:
     - 5455
     - 5350
     crop: /assets/maps/crops/wreschen1901/wreschen1901-106.jpg
-    lat: 52.115333
-    lon: 17.982117
+    lat: 52.11427
+    lon: 17.980735
     refs: []
     sort_name: Stanisławów
     letter: null
@@ -32613,8 +32613,8 @@ wreschen1901:
     - 4905
     - 5416
     crop: /assets/maps/crops/wreschen1901/wreschen1901-108.jpg
-    lat: 52.111174
-    lon: 17.914861
+    lat: 52.109245
+    lon: 17.911871
     refs: []
     sort_name: Grabina
     letter: null
@@ -32639,8 +32639,8 @@ wreschen1901:
     - 5071
     - 5466
     crop: /assets/maps/crops/wreschen1901/wreschen1901-110.jpg
-    lat: 52.107004
-    lon: 17.935575
+    lat: 52.105447
+    lon: 17.932671
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -32665,8 +32665,8 @@ wreschen1901:
     - 5104
     - 5529
     crop: /assets/maps/crops/wreschen1901/wreschen1901-112.jpg
-    lat: 52.102058
-    lon: 17.940008
+    lat: 52.100659
+    lon: 17.936818
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -32691,8 +32691,8 @@ wreschen1901:
     - 4831
     - 5543
     crop: /assets/maps/crops/wreschen1901/wreschen1901-114.jpg
-    lat: 52.10145
-    lon: 17.906513
+    lat: 52.099591
+    lon: 17.902632
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -32717,8 +32717,8 @@ wreschen1901:
     - 5281
     - 5752
     crop: /assets/maps/crops/wreschen1901/wreschen1901-116.jpg
-    lat: 52.084445
-    lon: 17.963101
+    lat: 52.083713
+    lon: 17.959033
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -32743,8 +32743,8 @@ wreschen1901:
     - 4557
     - 5817
     crop: /assets/maps/crops/wreschen1901/wreschen1901-118.jpg
-    lat: 52.080669
-    lon: 17.874437
+    lat: 52.078761
+    lon: 17.868378
     refs: []
     sort_name: Studzianka
     letter: null
@@ -32769,8 +32769,8 @@ wreschen1901:
     - 4988
     - 5945
     crop: /assets/maps/crops/wreschen1901/wreschen1901-120.jpg
-    lat: 52.069982
-    lon: 17.928208
+    lat: 52.069039
+    lon: 17.922381
     refs: []
     sort_name: Orlina Duża
     letter: null
@@ -32795,8 +32795,8 @@ wreschen1901:
     - 4559
     - 5481
     crop: /assets/maps/crops/wreschen1901/wreschen1901-122.jpg
-    lat: 52.106737
-    lon: 17.87269
+    lat: 52.1043
+    lon: 17.868555
     refs: []
     sort_name: Stawisko
     letter: null
@@ -32821,8 +32821,8 @@ wreschen1901:
     - 3976
     - 5069
     crop: /assets/maps/crops/wreschen1901/wreschen1901-124.jpg
-    lat: 52.139726
-    lon: 17.798538
+    lat: 52.135606
+    lon: 17.795453
     refs: []
     sort_name: Myszaków
     letter: null
@@ -32847,8 +32847,8 @@ wreschen1901:
     - 4013
     - 4917
     crop: /assets/maps/crops/wreschen1901/wreschen1901-126.jpg
-    lat: 52.151455
-    lon: 17.802187
+    lat: 52.147159
+    lon: 17.800054
     refs: []
     sort_name: Adamierz
     letter: null
@@ -32873,8 +32873,8 @@ wreschen1901:
     - 3961
     - 4762
     crop: /assets/maps/crops/wreschen1901/wreschen1901-128.jpg
-    lat: 52.163573
-    lon: 17.794872
+    lat: 52.15894
+    lon: 17.793507
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -32899,8 +32899,8 @@ wreschen1901:
     - 5588
     - 5513
     crop: /assets/maps/crops/wreschen1901/wreschen1901-130.jpg
-    lat: 52.102452
-    lon: 17.999443
+    lat: 52.101883
+    lon: 17.997427
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -32925,8 +32925,8 @@ wreschen1901:
     - 5660
     - 4750
     crop: /assets/maps/crops/wreschen1901/wreschen1901-132.jpg
-    lat: 52.16153
-    lon: 18.003772
+    lat: 52.159878
+    lon: 18.006277
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -32951,8 +32951,8 @@ wreschen1901:
     - 5877
     - 4886
     crop: /assets/maps/crops/wreschen1901/wreschen1901-134.jpg
-    lat: 52.150597
-    lon: 18.031269
+    lat: 52.149544
+    lon: 18.033482
     refs: []
     sort_name: Świątniki
     letter: null
@@ -32977,8 +32977,8 @@ wreschen1901:
     - 4829
     - 4531
     crop: /assets/maps/crops/wreschen1901/wreschen1901-136.jpg
-    lat: 52.179978
-    lon: 17.900262
+    lat: 52.176511
+    lon: 17.90216
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -33003,8 +33003,8 @@ wreschen1901:
     - 3626
     - 5187
     crop: /assets/maps/crops/wreschen1901/wreschen1901-139.jpg
-    lat: 52.131183
-    lon: 17.75619
+    lat: 52.126632
+    lon: 17.751647
     refs: []
     sort_name: Zdżary
     letter: null

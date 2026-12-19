@@ -1,0 +1,75 @@
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
+map: chrzanowski1859
+mapwarper: 115936
+fetched: '2026-12-19'
+mapwarper_title: 'Karta dawnej Polski: Poznań'
+source_uri: https://igrek.amzp.pl/details.php?id=11766975
+bbox: 16.1966566,51.7891361,19.7876184,53.5489475
+mapwarper_image: null
+mapwarper_fit: null
+width: 17436
+height: 13816
+gcps:
+- id: mw1013601
+  x: 1160.94
+  y: 12464.62
+  lon: 16.7840784782
+  lat: 51.9587230782
+  error_mapwarper: 145.8
+  from: mapwarper
+- id: mw1013602
+  x: 15834.68
+  y: 12640.2
+  lon: 19.4802349798
+  lat: 52.0673358678
+  error_mapwarper: 258.3
+  from: mapwarper
+- id: mw1013603
+  x: 1140.07
+  y: 1435.57
+  lon: 16.4574176067
+  lat: 53.2285719653
+  error_mapwarper: 202.1
+  from: mapwarper
+- id: mw1013604
+  x: 16328.31
+  y: 1170.04
+  lon: 19.3714338534
+  lat: 53.4055825298
+  error_mapwarper: 154.8
+  from: mapwarper
+- id: mw1013605
+  x: 8394.91
+  y: 7345.51
+  lon: 18.0019408458
+  lat: 52.6352148923
+  error_mapwarper: 113.2
+  from: mapwarper
+- id: mw1013606
+  x: 7248.61
+  y: 11359.34
+  lon: 17.8972488635
+  lat: 52.1678286604
+  error_mapwarper: 189.8
+  from: mapwarper
+fit:
+  transformation: polynomial
+  order: 1
+  n: 6
+  rms_m: 2317.48
+  from: mapwarper
+  inverse_rms_px: 183.3
+  residuals_m:
+    mw1013601: 1864.78
+    mw1013602: 3202.75
+    mw1013603: 2582.53
+    mw1013604: 2066.97
+    mw1013605: 1432.38
+    mw1013606: 2344.32

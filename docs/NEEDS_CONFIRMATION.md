@@ -2650,6 +2650,6 @@ Thirteen saved files, imported 2026-12-13. Open:
 
 - **The place-name terms (2026-12-16)**: osada, kolonia, dwór, gajówka, Jägerhaus, pasieka, karczma, Gehöft added to the glossary as unchecked drafts (no reference work consulted: Gloger, the Słownik geograficzny, Grimm are the named checks), and Hol./Chol./Хол., Fol./Ф. added to the Olęder and folwark entries. The Russian Ус. is read as osada on the editor's word; G. on the German print as Gehöft (the editor's assumption).
 
-## Chrzanowski 1858 (2026-12-16)
+## Chrzanowski 1859 (2026-12-16; renamed 2026-12-19)
 
-- **The year**: the gazetteer cites "Chrzanowski 1858"; the folder of the scan says 1859; no year is read on sheet XVIII Poznan itself. The register keeps 1858 until the editor says otherwise. Holder and signature of the scan are unknown (the Mapster record could not be read).
+- **The year (settled 2026-12-19, the editor)**: 1859. The key, the short form and the labels were renamed from chrzanowski1858 / Chrzanowski 1858; the folder of the scan already said 1859. Holder and signature of the scan are unknown (the Mapster record could not be read).

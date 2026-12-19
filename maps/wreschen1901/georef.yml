@@ -1,42 +1,75 @@
-# Control points of one map (docs/MAPS_PLAN.md, section 5). Not on MapWarper yet: the editor's marks of
-# places with coordinates are its only control points until a .kml comes (docs/ADDING_A_MAP.md).
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: wreschen1901
-mapwarper: null
+mapwarper: 115943
+fetched: '2026-12-19'
+mapwarper_title: 'Topographische Übersichtskarte des Deutschen Reiches: Wreschen'
+source_uri: https://igrek.amzp.pl/details.php?id=11810822
+bbox: 17.2931492,51.9207992,18.3640718,52.5220784
+mapwarper_image: null
+mapwarper_fit: null
 width: 8496
 height: 7766
-gcps: []
+gcps:
+- id: mw1013664
+  x: 7521.85
+  y: 6062.33
+  lon: 18.2375192636
+  lat: 52.0575307435
+  error_mapwarper: 38.7
+  from: mapwarper
+- id: mw1013665
+  x: 503.33
+  y: 6650.45
+  lon: 17.3634195321
+  lat: 52.0141552796
+  error_mapwarper: 25.4
+  from: mapwarper
+- id: mw1013666
+  x: 599.6
+  y: 531.89
+  lon: 17.3695564264
+  lat: 52.4798006798
+  error_mapwarper: 18.4
+  from: mapwarper
+- id: mw1013667
+  x: 8179.54
+  y: 514.9
+  lon: 18.323349952
+  lat: 52.481342748
+  error_mapwarper: 20.7
+  from: mapwarper
+- id: mw1013668
+  x: 5139.47
+  y: 4861.44
+  lon: 17.9406148189
+  lat: 52.1539662427
+  error_mapwarper: 34.1
+  from: mapwarper
+- id: mw1013669
+  x: 4880.2
+  y: 5126.37
+  lon: 17.9084926837
+  lat: 52.1335950554
+  error_mapwarper: 30.9
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 27
-  rms_m: 312.13
-  from: marks
-  inverse_rms_px: 36.2
+  n: 6
+  rms_m: 244.27
+  from: mapwarper
+  inverse_rms_px: 28.9
   residuals_m:
-    mk-wreschen1901-004: 147.25
-    mk-wreschen1901-008: 47.79
-    mk-wreschen1901-010: 173.48
-    mk-wreschen1901-012: 303.29
-    mk-wreschen1901-014: 342.48
-    mk-wreschen1901-018: 326.05
-    mk-wreschen1901-024: 174.17
-    mk-wreschen1901-046: 163.54
-    mk-wreschen1901-048: 274.36
-    mk-wreschen1901-050: 798.32
-    mk-wreschen1901-052: 238.7
-    mk-wreschen1901-060: 361.75
-    mk-wreschen1901-066: 258.32
-    mk-wreschen1901-070: 321.8
-    mk-wreschen1901-074: 290.77
-    mk-wreschen1901-076: 223.48
-    mk-wreschen1901-080: 657.04
-    mk-wreschen1901-084: 115.17
-    mk-wreschen1901-086: 192.99
-    mk-wreschen1901-088: 337.06
-    mk-wreschen1901-092: 123.89
-    mk-wreschen1901-094: 162.29
-    mk-wreschen1901-098: 472.5
-    mk-wreschen1901-108: 149.8
-    mk-wreschen1901-124: 160.15
-    mk-wreschen1901-134: 281.7
-    mk-wreschen1901-136: 101.51
+    mw1013664: 327.36
+    mw1013665: 216.6
+    mw1013666: 155.98
+    mw1013667: 176.22
+    mw1013668: 285.77
+    mw1013669: 258.63

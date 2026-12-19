@@ -40,7 +40,7 @@ ORDER = [
      "form field; Claude reads the Russian afterwards (as mapadrogi1890)."),
     ("wreschen1901", "NEW 2026-12-16. Topographische Übersichtskarte 1:200 000, sheet 94 Wreschen (1901); the whole sheet. Not georeferenced yet: your marks place it. German lettering: type the form as printed."),
     ("colberg1827", "NEW 2026-12-16. Kolberg's atlas of 1827, the Kalisz Voivodeship sheet, about 1:500 000. Not georeferenced yet: your marks place it. Type the form as printed."),
-    ("chrzanowski1858", "NEW 2026-12-16. Chrzanowski, Karta dawnej Polski, sheet XVIII Poznań, 1:300 000; the whole sheet (our area is along the bottom edge, Pyzdry to Konin). Not georeferenced yet: your marks place it. Type the form as printed."),
+    ("chrzanowski1859", "NEW 2026-12-16. Chrzanowski, Karta dawnej Polski, sheet XVIII Poznań, 1:300 000; the whole sheet (our area is along the bottom edge, Pyzdry to Konin). Not georeferenced yet: your marks place it. Type the form as printed."),
     ("hohensalza1942", "NEW 2026-12-16. The district map of Konin of 1942 (Katasteramt Konin, GStA PK, XI. HA, AKS, E, Nr. 51545), 1:100 000; the whole sheet. Not georeferenced: your marks place it. German names with the Polish in brackets: type the form as printed."),
     ("lukom1766", "To mark again on the archive's JPG as drawn (your word, "
      "2026-11-06): the north-up PNG you georeferenced proved a different "
