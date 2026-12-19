@@ -31162,7 +31162,7 @@ wreschen1901:
   view_rotation: 0
   width: 8496
   height: 7766
-  rms_m: 312.13
+  rms_m: 244.27
   n_labels: 71
   n_places: 49
   labels:
@@ -31183,8 +31183,8 @@ wreschen1901:
     - 3910
     - 4536
     crop: /assets/maps/crops/wreschen1901/wreschen1901-002.jpg
-    lat: 52.181199
-    lon: 17.787258
+    lat: 52.176117
+    lon: 17.787071
     refs: []
     sort_name: Białobrzeg
     letter: null
@@ -31209,8 +31209,8 @@ wreschen1901:
     - 4177
     - 4563
     crop: /assets/maps/crops/wreschen1901/wreschen1901-004.jpg
-    lat: 52.178636
-    lon: 17.820258
+    lat: 52.174068
+    lon: 17.820514
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -31235,8 +31235,8 @@ wreschen1901:
     - 4156
     - 4570
     crop: /assets/maps/crops/wreschen1901/wreschen1901-006.jpg
-    lat: 52.17813
-    lon: 17.817717
+    lat: 52.173536
+    lon: 17.817886
     refs: []
     sort_name: Wrąbczynek
     letter: null
@@ -31261,8 +31261,8 @@ wreschen1901:
     - 4479
     - 4664
     crop: /assets/maps/crops/wreschen1901/wreschen1901-008.jpg
-    lat: 52.170271
-    lon: 17.858003
+    lat: 52.166396
+    lon: 17.858357
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -31287,8 +31287,8 @@ wreschen1901:
     - 4501
     - 4664
     crop: /assets/maps/crops/wreschen1901/wreschen1901-010.jpg
-    lat: 52.170232
-    lon: 17.860709
+    lat: 52.166397
+    lon: 17.861112
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -31313,8 +31313,8 @@ wreschen1901:
     - 4787
     - 4664
     crop: /assets/maps/crops/wreschen1901/wreschen1901-012.jpg
-    lat: 52.169731
-    lon: 17.895886
+    lat: 52.166401
+    lon: 17.896929
     refs: []
     sort_name: Zagórów
     letter: null
@@ -31339,8 +31339,8 @@ wreschen1901:
     - 5024
     - 4725
     crop: /assets/maps/crops/wreschen1901/wreschen1901-014.jpg
-    lat: 52.164583
-    lon: 17.925398
+    lat: 52.161768
+    lon: 17.926623
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -31365,8 +31365,8 @@ wreschen1901:
     - 5065
     - 4736
     crop: /assets/maps/crops/wreschen1901/wreschen1901-016.jpg
-    lat: 52.163658
-    lon: 17.930506
+    lat: 52.160933
+    lon: 17.93176
     refs: []
     sort_name: Oleśnica-Folwark
     letter: null
@@ -31391,8 +31391,8 @@ wreschen1901:
     - 5268
     - 4724
     crop: /assets/maps/crops/wreschen1901/wreschen1901-018.jpg
-    lat: 52.164233
-    lon: 17.955403
+    lat: 52.161848
+    lon: 17.95718
     refs: []
     sort_name: Skokum
     letter: null
@@ -31417,8 +31417,8 @@ wreschen1901:
     - 5238
     - 4613
     crop: /assets/maps/crops/wreschen1901/wreschen1901-020.jpg
-    lat: 52.172899
-    lon: 17.951054
+    lat: 52.170284
+    lon: 17.953398
     refs: []
     sort_name: Kolonia Ludwigslust (Mały Las)
     letter: null
@@ -31443,8 +31443,8 @@ wreschen1901:
     - 5226
     - 4508
     crop: /assets/maps/crops/wreschen1901/wreschen1901-022.jpg
-    lat: 52.181067
-    lon: 17.948955
+    lat: 52.178265
+    lon: 17.951873
     refs: []
     sort_name: Kolonia Sophienthal (Olchowo)
     letter: null
@@ -31469,8 +31469,8 @@ wreschen1901:
     - 5515
     - 4696
     crop: /assets/maps/crops/wreschen1901/wreschen1901-024.jpg
-    lat: 52.165973
-    lon: 17.985617
+    lat: 52.16398
+    lon: 17.988106
     refs: []
     sort_name: Kopojno
     letter: null
@@ -31495,8 +31495,8 @@ wreschen1901:
     - 5479
     - 4700
     crop: /assets/maps/crops/wreschen1901/wreschen1901-026.jpg
-    lat: 52.165726
-    lon: 17.981213
+    lat: 52.163675
+    lon: 17.983599
     refs: []
     sort_name: Kopojno
     letter: null
@@ -31521,8 +31521,8 @@ wreschen1901:
     - 5672
     - 4561
     crop: /assets/maps/crops/wreschen1901/wreschen1901-028.jpg
-    lat: 52.176174
-    lon: 18.004126
+    lat: 52.174243
+    lon: 18.007738
     refs: []
     sort_name: Kolonia Friedrichsfeld (Tarszewo)
     letter: null
@@ -31547,8 +31547,8 @@ wreschen1901:
     - 4753
     - 4630
     crop: /assets/maps/crops/wreschen1901/wreschen1901-030.jpg
-    lat: 52.172429
-    lon: 17.891502
+    lat: 52.168985
+    lon: 17.892664
     refs: []
     sort_name: ''
     letter: null
@@ -31573,8 +31573,8 @@ wreschen1901:
     - 4742
     - 4661
     crop: /assets/maps/crops/wreschen1901/wreschen1901-032.jpg
-    lat: 52.170043
-    lon: 17.890333
+    lat: 52.166628
+    lon: 17.891293
     refs: []
     sort_name: ''
     letter: null
@@ -31599,8 +31599,8 @@ wreschen1901:
     - 4865
     - 4699
     crop: /assets/maps/crops/wreschen1901/wreschen1901-034.jpg
-    lat: 52.166879
-    lon: 17.905687
+    lat: 52.163742
+    lon: 17.906705
     refs: []
     sort_name: ''
     letter: null
@@ -31625,8 +31625,8 @@ wreschen1901:
     - 4743
     - 5163
     crop: /assets/maps/crops/wreschen1901/wreschen1901-036.jpg
-    lat: 52.131089
-    lon: 17.893434
+    lat: 52.128473
+    lon: 17.891528
     refs: []
     sort_name: ''
     letter: null
@@ -31651,8 +31651,8 @@ wreschen1901:
     - 3938
     - 5029
     crop: /assets/maps/crops/wreschen1901/wreschen1901-038.jpg
-    lat: 52.142896
-    lon: 17.793627
+    lat: 52.138645
+    lon: 17.790686
     refs: []
     sort_name: ''
     letter: null
@@ -31677,8 +31677,8 @@ wreschen1901:
     - 5308
     - 4795
     crop: /assets/maps/crops/wreschen1901/wreschen1901-040.jpg
-    lat: 52.158654
-    lon: 17.960744
+    lat: 52.156452
+    lon: 17.962205
     refs: []
     sort_name: ''
     letter: null
@@ -31703,8 +31703,8 @@ wreschen1901:
     - 5333
     - 4892
     crop: /assets/maps/crops/wreschen1901/wreschen1901-042.jpg
-    lat: 52.151084
-    lon: 17.964394
+    lat: 52.14908
+    lon: 17.965357
     refs: []
     sort_name: ''
     letter: null
@@ -31729,8 +31729,8 @@ wreschen1901:
     - 4626
     - 4838
     crop: /assets/maps/crops/wreschen1901/wreschen1901-044.jpg
-    lat: 52.156512
-    lon: 17.877116
+    lat: 52.153173
+    lon: 17.876805
     refs: []
     sort_name: Jeziorko
     letter: null
@@ -31755,8 +31755,8 @@ wreschen1901:
     - 4723
     - 5021
     crop: /assets/maps/crops/wreschen1901/wreschen1901-046.jpg
-    lat: 52.142142
-    lon: 17.890132
+    lat: 52.139265
+    lon: 17.888992
     refs: []
     sort_name: Drzewce
     letter: null
@@ -31781,8 +31781,8 @@ wreschen1901:
     - 4419
     - 5002
     crop: /assets/maps/crops/wreschen1901/wreschen1901-048.jpg
-    lat: 52.144149
-    lon: 17.852628
+    lat: 52.140705
+    lon: 17.850917
     refs: []
     sort_name: Imielno
     letter: null
@@ -31807,8 +31807,8 @@ wreschen1901:
     - 4224
     - 5081
     crop: /assets/maps/crops/wreschen1901/wreschen1901-050.jpg
-    lat: 52.138361
-    lon: 17.829113
+    lat: 52.134697
+    lon: 17.826514
     refs: []
     sort_name: Małgorzatów
     letter: null
@@ -31833,8 +31833,8 @@ wreschen1901:
     - 4346
     - 5175
     crop: /assets/maps/crops/wreschen1901/wreschen1901-052.jpg
-    lat: 52.130853
-    lon: 17.844676
+    lat: 52.127555
+    lon: 17.841813
     refs: []
     sort_name: Łukom
     letter: null
@@ -31859,8 +31859,8 @@ wreschen1901:
     - 4324
     - 5175
     crop: /assets/maps/crops/wreschen1901/wreschen1901-054.jpg
-    lat: 52.130892
-    lon: 17.84197
+    lat: 52.127554
+    lon: 17.839058
     refs: []
     sort_name: Łukom
     letter: null
@@ -31885,8 +31885,8 @@ wreschen1901:
     - 4255
     - 5372
     crop: /assets/maps/crops/wreschen1901/wreschen1901-056.jpg
-    lat: 52.115727
-    lon: 17.834652
+    lat: 52.11258
+    lon: 17.83046
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -31911,8 +31911,8 @@ wreschen1901:
     - 3868
     - 5356
     crop: /assets/maps/crops/wreschen1901/wreschen1901-058.jpg
-    lat: 52.117646
-    lon: 17.786958
+    lat: 52.11379
+    lon: 17.781991
     refs: []
     sort_name: Smoleniec
     letter: null
@@ -31937,8 +31937,8 @@ wreschen1901:
     - 3979
     - 5531
     crop: /assets/maps/crops/wreschen1901/wreschen1901-060.jpg
-    lat: 52.103873
-    lon: 17.801649
+    lat: 52.10049
+    lon: 17.79593
     refs: []
     sort_name: Kolonia Ingelfingen (Anielewo)
     letter: null
@@ -31963,8 +31963,8 @@ wreschen1901:
     - 4859
     - 5547
     crop: /assets/maps/crops/wreschen1901/wreschen1901-061.jpg
-    lat: 52.10109
-    lon: 17.90998
+    lat: 52.099288
+    lon: 17.906139
     refs: []
     sort_name: ''
     letter: null
@@ -31989,8 +31989,8 @@ wreschen1901:
     - 5000
     - 5406
     crop: /assets/maps/crops/wreschen1901/wreschen1901-062.jpg
-    lat: 52.111784
-    lon: 17.926486
+    lat: 52.110007
+    lon: 17.923766
     refs: []
     sort_name: ''
     letter: null
@@ -32015,8 +32015,8 @@ wreschen1901:
     - 5534
     - 4748
     crop: /assets/maps/crops/wreschen1901/wreschen1901-063.jpg
-    lat: 52.161905
-    lon: 17.988262
+    lat: 52.160028
+    lon: 17.990497
     refs: []
     sort_name: ''
     letter: null
@@ -32041,8 +32041,8 @@ wreschen1901:
     - 5781
     - 4886
     crop: /assets/maps/crops/wreschen1901/wreschen1901-064.jpg
-    lat: 52.150765
-    lon: 18.019461
+    lat: 52.149542
+    lon: 18.02146
     refs: []
     sort_name: ''
     letter: null
@@ -32067,8 +32067,8 @@ wreschen1901:
     - 4821
     - 5126
     crop: /assets/maps/crops/wreschen1901/wreschen1901-066.jpg
-    lat: 52.133824
-    lon: 17.902809
+    lat: 52.131286
+    lon: 17.901288
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -32093,8 +32093,8 @@ wreschen1901:
     - 4816
     - 5290
     crop: /assets/maps/crops/wreschen1901/wreschen1901-068.jpg
-    lat: 52.121107
-    lon: 17.903167
+    lat: 52.118821
+    lon: 17.900698
     refs: []
     sort_name: Włodzimirów
     letter: null
@@ -32119,8 +32119,8 @@ wreschen1901:
     - 4526
     - 5179
     crop: /assets/maps/crops/wreschen1901/wreschen1901-070.jpg
-    lat: 52.130228
-    lon: 17.866839
+    lat: 52.127253
+    lon: 17.864356
     refs: []
     sort_name: Bukowe
     letter: null
@@ -32145,8 +32145,8 @@ wreschen1901:
     - 4541
     - 5208
     crop: /assets/maps/crops/wreschen1901/wreschen1901-072.jpg
-    lat: 52.127951
-    lon: 17.868856
+    lat: 52.125049
+    lon: 17.866241
     refs: []
     sort_name: Bukowe
     letter: null
@@ -32171,8 +32171,8 @@ wreschen1901:
     - 5035
     - 5257
     crop: /assets/maps/crops/wreschen1901/wreschen1901-074.jpg
-    lat: 52.123284
-    lon: 17.929907
+    lat: 52.121332
+    lon: 17.928117
     refs: []
     sort_name: Osiny
     letter: null
@@ -32197,8 +32197,8 @@ wreschen1901:
     - 5202
     - 5236
     crop: /assets/maps/crops/wreschen1901/wreschen1901-076.jpg
-    lat: 52.124621
-    lon: 17.950323
+    lat: 52.122931
+    lon: 17.949026
     refs: []
     sort_name: Łazy
     letter: null
@@ -32223,8 +32223,8 @@ wreschen1901:
     - 5121
     - 5168
     crop: /assets/maps/crops/wreschen1901/wreschen1901-078.jpg
-    lat: 52.130039
-    lon: 17.939957
+    lat: 52.128098
+    lon: 17.938867
     refs: []
     sort_name: Łazy
     letter: null
@@ -32249,8 +32249,8 @@ wreschen1901:
     - 5032
     - 4986
     crop: /assets/maps/crops/wreschen1901/wreschen1901-080.jpg
-    lat: 52.144317
-    lon: 17.92793
+    lat: 52.14193
+    lon: 17.927682
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -32275,8 +32275,8 @@ wreschen1901:
     - 5064
     - 5005
     crop: /assets/maps/crops/wreschen1901/wreschen1901-082.jpg
-    lat: 52.142787
-    lon: 17.931979
+    lat: 52.140487
+    lon: 17.931693
     refs: []
     sort_name: Nowa Wieś
     letter: null
@@ -32301,8 +32301,8 @@ wreschen1901:
     - 4609
     - 5077
     crop: /assets/maps/crops/wreschen1901/wreschen1901-084.jpg
-    lat: 52.137997
-    lon: 17.876443
+    lat: 52.135007
+    lon: 17.874728
     refs: []
     sort_name: Kolonia Augustinhof (Augustynów)
     letter: null
@@ -32327,8 +32327,8 @@ wreschen1901:
     - 4412
     - 5336
     crop: /assets/maps/crops/wreschen1901/wreschen1901-086.jpg
-    lat: 52.118245
-    lon: 17.853749
+    lat: 52.115318
+    lon: 17.850114
     refs: []
     sort_name: Łomów
     letter: null
@@ -32353,8 +32353,8 @@ wreschen1901:
     - 5308
     - 5021
     crop: /assets/maps/crops/wreschen1901/wreschen1901-088.jpg
-    lat: 52.141118
-    lon: 17.962085
+    lat: 52.139274
+    lon: 17.962254
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -32379,8 +32379,8 @@ wreschen1901:
     - 5327
     - 5025
     crop: /assets/maps/crops/wreschen1901/wreschen1901-090.jpg
-    lat: 52.140774
-    lon: 17.964446
+    lat: 52.138971
+    lon: 17.964634
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -32405,8 +32405,8 @@ wreschen1901:
     - 5271
     - 4984
     crop: /assets/maps/crops/wreschen1901/wreschen1901-092.jpg
-    lat: 52.144054
-    lon: 17.957314
+    lat: 52.142086
+    lon: 17.957612
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -32431,8 +32431,8 @@ wreschen1901:
     - 5535
     - 5103
     crop: /assets/maps/crops/wreschen1901/wreschen1901-094.jpg
-    lat: 52.134358
-    lon: 17.990492
+    lat: 52.133045
+    lon: 17.9907
     refs: []
     sort_name: Podbiel
     letter: null
@@ -32457,8 +32457,8 @@ wreschen1901:
     - 5508
     - 5102
     crop: /assets/maps/crops/wreschen1901/wreschen1901-096.jpg
-    lat: 52.134483
-    lon: 17.987165
+    lat: 52.133121
+    lon: 17.987318
     refs: []
     sort_name: Podbiel
     letter: null
@@ -32483,8 +32483,8 @@ wreschen1901:
     - 5578
     - 5281
     crop: /assets/maps/crops/wreschen1901/wreschen1901-098.jpg
-    lat: 52.120471
-    lon: 17.996837
+    lat: 52.119516
+    lon: 17.996124
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -32509,8 +32509,8 @@ wreschen1901:
     - 5603
     - 5268
     crop: /assets/maps/crops/wreschen1901/wreschen1901-100.jpg
-    lat: 52.121436
-    lon: 17.999834
+    lat: 52.120505
+    lon: 17.999252
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -32535,8 +32535,8 @@ wreschen1901:
     - 5601
     - 5144
     crop: /assets/maps/crops/wreschen1901/wreschen1901-102.jpg
-    lat: 52.131061
-    lon: 17.998853
+    lat: 52.12993
+    lon: 17.998974
     refs: []
     sort_name: Szetlew
     letter: null
@@ -32561,8 +32561,8 @@ wreschen1901:
     - 5378
     - 5384
     crop: /assets/maps/crops/wreschen1901/wreschen1901-104.jpg
-    lat: 52.112829
-    lon: 17.972848
+    lat: 52.111685
+    lon: 17.9711
     refs: []
     sort_name: Forester's house southwest of Stanisławów
     letter: null
@@ -32587,8 +32587,8 @@ wreschen1901:
     - 5455
     - 5350
     crop: /assets/maps/crops/wreschen1901/wreschen1901-106.jpg
-    lat: 52.115333
-    lon: 17.982117
+    lat: 52.11427
+    lon: 17.980735
     refs: []
     sort_name: Stanisławów
     letter: null
@@ -32613,8 +32613,8 @@ wreschen1901:
     - 4905
     - 5416
     crop: /assets/maps/crops/wreschen1901/wreschen1901-108.jpg
-    lat: 52.111174
-    lon: 17.914861
+    lat: 52.109245
+    lon: 17.911871
     refs: []
     sort_name: Grabina
     letter: null
@@ -32639,8 +32639,8 @@ wreschen1901:
     - 5071
     - 5466
     crop: /assets/maps/crops/wreschen1901/wreschen1901-110.jpg
-    lat: 52.107004
-    lon: 17.935575
+    lat: 52.105447
+    lon: 17.932671
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -32665,8 +32665,8 @@ wreschen1901:
     - 5104
     - 5529
     crop: /assets/maps/crops/wreschen1901/wreschen1901-112.jpg
-    lat: 52.102058
-    lon: 17.940008
+    lat: 52.100659
+    lon: 17.936818
     refs: []
     sort_name: Huta Trąbczyńska
     letter: null
@@ -32691,8 +32691,8 @@ wreschen1901:
     - 4831
     - 5543
     crop: /assets/maps/crops/wreschen1901/wreschen1901-114.jpg
-    lat: 52.10145
-    lon: 17.906513
+    lat: 52.099591
+    lon: 17.902632
     refs: []
     sort_name: Łazińskie Olędry
     letter: null
@@ -32717,8 +32717,8 @@ wreschen1901:
     - 5281
     - 5752
     crop: /assets/maps/crops/wreschen1901/wreschen1901-116.jpg
-    lat: 52.084445
-    lon: 17.963101
+    lat: 52.083713
+    lon: 17.959033
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -32743,8 +32743,8 @@ wreschen1901:
     - 4557
     - 5817
     crop: /assets/maps/crops/wreschen1901/wreschen1901-118.jpg
-    lat: 52.080669
-    lon: 17.874437
+    lat: 52.078761
+    lon: 17.868378
     refs: []
     sort_name: Studzianka
     letter: null
@@ -32769,8 +32769,8 @@ wreschen1901:
     - 4988
     - 5945
     crop: /assets/maps/crops/wreschen1901/wreschen1901-120.jpg
-    lat: 52.069982
-    lon: 17.928208
+    lat: 52.069039
+    lon: 17.922381
     refs: []
     sort_name: Orlina Duża
     letter: null
@@ -32795,8 +32795,8 @@ wreschen1901:
     - 4559
     - 5481
     crop: /assets/maps/crops/wreschen1901/wreschen1901-122.jpg
-    lat: 52.106737
-    lon: 17.87269
+    lat: 52.1043
+    lon: 17.868555
     refs: []
     sort_name: Stawisko
     letter: null
@@ -32821,8 +32821,8 @@ wreschen1901:
     - 3976
     - 5069
     crop: /assets/maps/crops/wreschen1901/wreschen1901-124.jpg
-    lat: 52.139726
-    lon: 17.798538
+    lat: 52.135606
+    lon: 17.795453
     refs: []
     sort_name: Myszaków
     letter: null
@@ -32847,8 +32847,8 @@ wreschen1901:
     - 4013
     - 4917
     crop: /assets/maps/crops/wreschen1901/wreschen1901-126.jpg
-    lat: 52.151455
-    lon: 17.802187
+    lat: 52.147159
+    lon: 17.800054
     refs: []
     sort_name: Adamierz
     letter: null
@@ -32873,8 +32873,8 @@ wreschen1901:
     - 3961
     - 4762
     crop: /assets/maps/crops/wreschen1901/wreschen1901-128.jpg
-    lat: 52.163573
-    lon: 17.794872
+    lat: 52.15894
+    lon: 17.793507
     refs: []
     sort_name: Wrąbczynkowskie Holendry
     letter: null
@@ -32899,8 +32899,8 @@ wreschen1901:
     - 5588
     - 5513
     crop: /assets/maps/crops/wreschen1901/wreschen1901-130.jpg
-    lat: 52.102452
-    lon: 17.999443
+    lat: 52.101883
+    lon: 17.997427
     refs: []
     sort_name: Czarna Struga
     letter: null
@@ -32925,8 +32925,8 @@ wreschen1901:
     - 5660
     - 4750
     crop: /assets/maps/crops/wreschen1901/wreschen1901-132.jpg
-    lat: 52.16153
-    lon: 18.003772
+    lat: 52.159878
+    lon: 18.006277
     refs: []
     sort_name: Kolonia Adelhof (Chruściki)
     letter: null
@@ -32951,8 +32951,8 @@ wreschen1901:
     - 5877
     - 4886
     crop: /assets/maps/crops/wreschen1901/wreschen1901-134.jpg
-    lat: 52.150597
-    lon: 18.031269
+    lat: 52.149544
+    lon: 18.033482
     refs: []
     sort_name: Świątniki
     letter: null
@@ -32977,8 +32977,8 @@ wreschen1901:
     - 4829
     - 4531
     crop: /assets/maps/crops/wreschen1901/wreschen1901-136.jpg
-    lat: 52.179978
-    lon: 17.900262
+    lat: 52.176511
+    lon: 17.90216
     refs: []
     sort_name: Wymysłów
     letter: null
@@ -33003,8 +33003,8 @@ wreschen1901:
     - 3626
     - 5187
     crop: /assets/maps/crops/wreschen1901/wreschen1901-139.jpg
-    lat: 52.131183
-    lon: 17.75619
+    lat: 52.126632
+    lon: 17.751647
     refs: []
     sort_name: Zdżary
     letter: null

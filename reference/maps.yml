@@ -521,7 +521,7 @@ maps:
     year: 1901
     kind: topographic
     # Brought in 2026-12-16 at the editor's word, with the Mapster record (id 11810822) they pasted.
-    # No MapWarper georeference yet.
+    # Georeferenced on MapWarper by the editor (115943), 2026-12-19; the .kml beside the image names it.
     title: "Topographische Übersichtskarte des Deutschen Reiches 1:200 000, 94 Wreschen"
     title_en: "Topographic general map of the German Empire 1:200,000, sheet 94 Wreschen"
     maker: "Königlich-Preussische Landesaufnahme"
@@ -534,6 +534,7 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Topographische Übersichtskarte des Deutschen Reiches (1901)/TUDR_94_Wreschen_1901_APP_Sygn._M.top.200-11.jpg'
     width: 8496
     height: 7766
+    mapwarper: 115943
     tile_quality: 78
     crop: null          # the sheet whole
     tiles_repo: triebenfeld-maps-2
