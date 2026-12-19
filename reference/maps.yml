@@ -300,7 +300,10 @@ maps:
     year: 1827
     kind: regional
     # Brought in 2026-12-16 at the editor's word: the Kalisz sheet of the atlas of the Kingdom of Poland
-    # (catalogue record: Biblioteka Narodowa, public domain). No MapWarper georeference yet.
+    # (catalogue record: Biblioteka Narodowa, public domain). Georeferenced on MapWarper by the editor (115941) on a
+    # copy of the sheet turned 90 degrees clockwise and trimmed; the fit below matches that image to the original
+    # (25 patches by normalised cross-correlation, residual 0.8 px mean, 1.6 max; the trimmed copy is also turned
+    # 0.27 degrees, scale 1.000), scratch 2026-12-19.
     title: "Mappa jeneralna woiewództwa kaliskiego"
     title_en: "General map of the Kalisz Voivodeship (Atlas of the Kingdom of Poland)"
     maker: "Juliusz Kolberg (Colberg)"
@@ -313,6 +316,11 @@ maps:
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Congress Poland 1816-1844 (1827, Colberg)/Kalisz Voivodeship.jpg'
     width: 16171
     height: 11749
+    mapwarper: 115941
+    mapwarper_width: 10470
+    mapwarper_height: 13835
+    mapwarper_image: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Congress Poland 1816-1844 (1827, Colberg)/Kalisz Voivodeship_crop.jpg'
+    mapwarper_fit: [-0.004731, 0.999987, 1113.48, -0.999886, -0.004791, 11269.19]
     tile_quality: 78
     crop: null          # the sheet whole
     tiles_repo: triebenfeld-maps-2

@@ -4392,7 +4392,7 @@ colberg1827:
   view_rotation: 90
   width: 16171
   height: 11749
-  rms_m: 728.89
+  rms_m: 1563.19
   n_labels: 19
   n_places: 19
   labels:
@@ -4413,8 +4413,8 @@ colberg1827:
     - 5276
     - 9073
     crop: /assets/maps/crops/colberg1827/colberg1827-004.jpg
-    lat: 52.163515
-    lon: 17.849767
+    lat: 52.175241
+    lon: 17.848418
     refs: []
     sort_name: Wrąbczyn
     letter: null
@@ -4439,8 +4439,8 @@ colberg1827:
     - 5352
     - 9189
     crop: /assets/maps/crops/colberg1827/colberg1827-006.jpg
-    lat: 52.148755
-    lon: 17.812714
+    lat: 52.158547
+    lon: 17.810257
     refs: []
     sort_name: Kolonia Wrąbczyn
     letter: null
@@ -4465,8 +4465,8 @@ colberg1827:
     - 5299
     - 8825
     crop: /assets/maps/crops/colberg1827/colberg1827-008.jpg
-    lat: 52.161162
-    lon: 17.928702
+    lat: 52.172666
+    lon: 17.92922
     refs: []
     sort_name: Oleśnica
     letter: null
@@ -4491,8 +4491,8 @@ colberg1827:
     - 5263
     - 8913
     crop: /assets/maps/crops/colberg1827/colberg1827-010.jpg
-    lat: 52.167086
-    lon: 17.900735
+    lat: 52.179323
+    lon: 17.900666
     refs: []
     sort_name: Zagórów
     letter: null
@@ -4517,8 +4517,8 @@ colberg1827:
     - 5319
     - 8918
     crop: /assets/maps/crops/colberg1827/colberg1827-012.jpg
-    lat: 52.156811
-    lon: 17.899058
+    lat: 52.167727
+    lon: 17.898799
     refs: []
     sort_name: Drzewce
     letter: null
@@ -4543,8 +4543,8 @@ colberg1827:
     - 5403
     - 8916
     crop: /assets/maps/crops/colberg1827/colberg1827-014.jpg
-    lat: 52.141469
-    lon: 17.899566
+    lat: 52.150415
+    lon: 17.899096
     refs: []
     sort_name: Emilienheim (Michalinów Oleśnicki)
     letter: null
@@ -4569,8 +4569,8 @@ colberg1827:
     - 5407
     - 8714
     crop: /assets/maps/crops/colberg1827/colberg1827-016.jpg
-    lat: 52.142246
-    lon: 17.963882
+    lat: 52.151358
+    lon: 17.964973
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -4595,8 +4595,8 @@ colberg1827:
     - 5488
     - 9016
     crop: /assets/maps/crops/colberg1827/colberg1827-018.jpg
-    lat: 52.125183
-    lon: 17.867594
+    lat: 52.132005
+    lon: 17.866116
     refs: []
     sort_name: Huta Łukomska
     letter: null
@@ -4621,8 +4621,8 @@ colberg1827:
     - 5467
     - 8725
     crop: /assets/maps/crops/colberg1827/colberg1827-020.jpg
-    lat: 52.131195
-    lon: 17.960288
+    lat: 52.138884
+    lon: 17.961131
     refs: []
     sort_name: Michalinów Trąbczyński
     letter: null
@@ -4647,8 +4647,8 @@ colberg1827:
     - 5518
     - 8758
     crop: /assets/maps/crops/colberg1827/colberg1827-022.jpg
-    lat: 52.121625
-    lon: 17.949702
+    lat: 52.128074
+    lon: 17.950151
     refs: []
     sort_name: Łazy
     letter: null
@@ -4673,8 +4673,8 @@ colberg1827:
     - 5532
     - 9052
     crop: /assets/maps/crops/colberg1827/colberg1827-024.jpg
-    lat: 52.116871
-    lon: 17.856064
+    lat: 52.122613
+    lon: 17.854187
     refs: []
     sort_name: Łomów
     letter: null
@@ -4699,8 +4699,8 @@ colberg1827:
     - 5456
     - 9093
     crop: /assets/maps/crops/colberg1827/colberg1827-026.jpg
-    lat: 52.130459
-    lon: 17.843124
+    lat: 52.137933
+    lon: 17.841134
     refs: []
     sort_name: Łukom
     letter: null
@@ -4725,8 +4725,8 @@ colberg1827:
     - 5572
     - 9164
     crop: /assets/maps/crops/colberg1827/colberg1827-028.jpg
-    lat: 52.108722
-    lon: 17.820339
+    lat: 52.113381
+    lon: 17.817483
     refs: []
     sort_name: Grądzeń
     letter: null
@@ -4751,8 +4751,8 @@ colberg1827:
     - 5618
     - 8746
     crop: /assets/maps/crops/colberg1827/colberg1827-030.jpg
-    lat: 52.103433
-    lon: 17.953371
+    lat: 52.107549
+    lon: 17.953643
     refs: []
     sort_name: Czarnybród
     letter: null
@@ -4777,8 +4777,8 @@ colberg1827:
     - 5542
     - 8619
     crop: /assets/maps/crops/colberg1827/colberg1827-032.jpg
-    lat: 52.118275
-    lon: 17.993927
+    lat: 52.124339
+    lon: 17.995392
     refs: []
     sort_name: Szetlewek
     letter: null
@@ -4803,8 +4803,8 @@ colberg1827:
     - 5471
     - 8624
     crop: /assets/maps/crops/colberg1827/colberg1827-034.jpg
-    lat: 52.131218
-    lon: 17.992443
+    lat: 52.138942
+    lon: 17.994061
     refs: []
     sort_name: Szetlew
     letter: null
@@ -4829,8 +4829,8 @@ colberg1827:
     - 5296
     - 8735
     crop: /assets/maps/crops/colberg1827/colberg1827-036.jpg
-    lat: 52.162382
-    lon: 17.957365
+    lat: 52.174073
+    lon: 17.958592
     refs: []
     sort_name: Skokum
     letter: null
@@ -4855,8 +4855,8 @@ colberg1827:
     - 5278
     - 8656
     crop: /assets/maps/crops/colberg1827/colberg1827-038.jpg
-    lat: 52.166262
-    lon: 17.982548
+    lat: 52.178478
+    lon: 17.984438
     refs: []
     sort_name: Kopojno
     letter: null
@@ -4881,8 +4881,8 @@ colberg1827:
     - 5377
     - 8521
     crop: /assets/maps/crops/colberg1827/colberg1827-040.jpg
-    lat: 52.149171
-    lon: 18.025384
+    lat: 52.159236
+    lon: 18.028058
     refs: []
     sort_name: Świątniki
     letter: null
