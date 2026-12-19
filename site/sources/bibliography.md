@@ -7,7 +7,7 @@ lang: en
 
 <h1>Bibliography</h1>
 
-<p class="bib-intro">Every source the edition draws on, in the form of the <em>Chicago Manual of Style</em> (bibliography), grouped by kind. The archival holdings are listed by archive and fonds, with the archive’s own signature; the maps and plans by date; the other sources alphabetically. Works in other languages keep their titles, with a translation in square brackets. The list includes the works that the site keeps out of sight and shows only as a summary. It is built from the records of the site, and a source added to or removed from the edition appears here or leaves it at the next build. Entries marked <mark class="bib-gap">Incomplete</mark> lack a detail that the edition’s records do not yet give.</p>
+<p class="bib-intro">Every source this site draws on, in the form of the <em>Chicago Manual of Style</em> (bibliography), grouped by kind. The archival holdings are listed by archive and fonds, with the archive’s own signature; the maps and plans by date; the other sources alphabetically. Works in other languages keep their titles, with a translation in square brackets. The list includes the works that the site keeps out of sight and shows only as a summary. It is built from the records of the site, and a source added to or removed from the site appears here or leaves it at the next build. Entries marked <mark class="bib-gap">Incomplete</mark> lack a detail that the site’s records do not yet give.</p>
 
 <section class="bib-section" id="archival">
 <h2>Archival sources</h2>
