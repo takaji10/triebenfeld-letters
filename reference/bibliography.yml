@@ -1,0 +1,257 @@
+# The bibliography page (/sources/bibliography/): the authored half.
+#
+# What the site holds is of two kinds. The archival holdings (units/*/unit.yml)
+# and the maps and plans (reference/maps.yml) carry their citation in
+# structured fields, and pipeline/build/bibliography.py writes their entries
+# from those. The printed works, the press and web items and the editor's own
+# surveys have only free text in their records ("published:"), which a script
+# cannot turn into a correct citation; their entries are written here, in
+# Chicago bibliography form (The Chicago Manual of Style), one per work, keyed
+# by the slug of the record they stand for (literature/<slug>/work.yml,
+# newspapers/<slug>/item.yml, places/<place>/<slug>/source.yml).
+#
+# *Words in asterisks* are set in italics. An address written whole
+# (https://...) becomes a link. Titles of works in other languages stand in
+# the original with the English in square brackets after them (Chicago 14.107).
+# A name in square brackets is an author the work does not print.
+#
+# THE RULE (the editor, 2026-12-19): the page is kept up to date by the build.
+# pipeline/build/bibliography.py --check, which pipeline/verify_site.py runs,
+# stops the build when a work, item or web source has no entry here, or an
+# entry here belongs to no record any more. So: add a source -> add its entry
+# here (and run the script); remove a source -> remove its entry.
+# Works kept off the site (visible: false) are cited like the others, at the
+# editor's word.
+
+literature:
+  boniecki1900: >-
+    Boniecki, Adam. “Chełmscy h. Ostoja: Gałąź na Łukomi.” In *Herbarz polski*, part 1, vol. 2, 364 ff.
+    Warsaw, [1900]. Consulted in M. J. Minakowski’s online edition, article 2.976.
+  breyer1935gaue: >-
+    Breyer, Albert. “Deutsche Gaue in Mittelpolen” [German districts in Central Poland]. Chapters V and VI only.
+    *Ostdeutsche Heimathefte*, no. 4 (1935), edited by Viktor Kauder; also *Deutsche Monatshefte in Polen* 1 (11),
+    no. 10 (April 1935). Cited by the pages of the digital reissue by Jutta Dennerlein, UpstreamVistula.org,
+    version 1.0, October 2006.
+  breyer1935mutterland: >-
+    Breyer, Albert. “Ostdeutschland als Mutterland der deutschen Siedlungen in Mittelpolen” [Eastern Germany as the
+    motherland of the German settlements in Central Poland]. *Deutsche Monatshefte in Polen* 2 (12), no. 1/2
+    (July/August 1935). Cited by the pages of the digital reissue by Jutta Dennerlein, UpstreamVistula.org,
+    version 1.0, October 2006.
+  breyer1938: >-
+    Breyer, Albert. “Die deutschen ländlichen Siedlungen des mittelpolnischen Warthebruchs” [The German rural
+    settlements of the Warthe Marshes in Central Poland]. *Deutsche Wissenschaftliche Zeitschrift für Polen*, no. 34
+    (1938). Cited by the pages of the digital reissue by Jutta Dennerlein, UpstreamVistula.org, version 1.0,
+    November 2010.
+  chodyla2015: >-
+    Chodyła, Zbigniew. *Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746–1793* [Outline of the
+    earliest history of the Olęder settlements in the Pyzdry Forest, 1746–1793]. Pyzdry: Lokalna Organizacja
+    Turystyczna „Puszcza Pyzdrska,” 2015.
+  dabrowska1976: >-
+    Dąbrowska, Danuta, and Abraham Wein, eds. *Pinkas Hakehillot Polin: Encyclopedia of Jewish Communities, Poland*.
+    Vol. 1, *Łódź and Its Region*. Jerusalem: Yad Vashem, 1976. The entries “Zagórów” (p. 103), “Pyzdry”
+    (pp. 202–3) and “Konin” (pp. 235–38), in the English translation by Morris Gradel, JewishGen Yizkor Book Project
+    (pages updated 2005).
+  dean2012warthegau: >-
+    White, Joseph Robert, Martin Dean, Jolanta Kraemer, and Evelyn Zegenhagen. “Warthegau Region (Reichsgau
+    Wartheland).” In *The United States Holocaust Memorial Museum Encyclopedia of Camps and Ghettos, 1933–1945*,
+    vol. 2, *Ghettos in German-Occupied Eastern Europe*, part A, edited by Martin Dean and Mel Hecker, 34–39, 48,
+    57–61, 63–64, 99–100, 120–21. Bloomington: Indiana University Press, 2012.
+  dorow1843: >-
+    Dorow, Wilhelm. *Erlebtes aus den Jahren 1813–1820* [Experiences of the years 1813–1820]. Part 2. Leipzig, 1843.
+    Pp. 13–24: the memoir of the war councillor Peter August von Triebenfeld, “Pohlen unter Friedrich II. und
+    Friedrich Wilhelm II.”
+  feuerbraende1807: >-
+    [Cölln, Friedrich von]. *Neue Feuerbrände: Marginalien zu der Schrift: Vertraute Briefe über die innern
+    Verhältnisse am Preußischen Hofe seit dem Tode Friedrichs II*. Vol. 1, parts 1–3 [New firebrands: marginalia on
+    the tract “Confidential letters on the internal affairs at the Prussian court since the death of Frederick II”].
+    Amsterdam and Cölln: Peter Hammer, 1807.
+  frost2007: >-
+    Frost, Robert I. “The Nobility of Poland–Lithuania, 1569–1795.” In *The European Nobilities in the Seventeenth and
+    Eighteenth Centuries*, vol. 2, *Northern, Central and Eastern Europe*, edited by H. M. Scott, 266–310. 2nd ed.
+    London: Palgrave Macmillan, 2007.
+  guradze1898: >-
+    Guradze, Franz. “Der Bauer in Posen: Beiträge zur Geschichte der rechtlichen und wirthschaftlichen Hebung des
+    Bauernstandes der jetzigen Provinz Posen durch den preußischen Staat von 1772–1805” [The peasant in Posen:
+    contributions to the history of the legal and economic advancement of the peasant class in the present province
+    of Posen by the Prussian state, 1772–1805]. *Zeitschrift der Historischen Gesellschaft für die Provinz Posen* 13
+    (1898): 243–339. Also a Halle dissertation, 1898.
+  held1801: >-
+    [Held, Hans von]. *Die wahren Jacobiner im preussischen Staate, oder actenmässige Darstellung der bösen Ränke und
+    betrügerischen Dienstführung zweyer preussischer Staatsminister* [The true Jacobins in the Prussian state, or a
+    documentary account of the wicked intrigues and fraudulent conduct in office of two Prussian ministers of
+    state]. [No place]: “Überall und nirgends,” 1801.
+  janocki1779: >-
+    Janocki, Jan Daniel. *Ianociana, sive clarorum atque illustrium Poloniae auctorum Maecenatumque memoriae
+    miscellae*. Vol. 2. Warsaw and Leipzig: Michael Groell, 1779. Pp. 159–60: the entry LXXVII, “Stanislaus
+    Lochowski.”
+  karwowski1900: >-
+    Karwowski, Stanisław. “Klasztor pp. cystersek w Ołoboku” [The convent of the Cistercian nuns at Ołobok].
+    *Roczniki Towarzystwa Przyjaciół Nauk Poznańskiego* 26 (1900): 1–114.
+  kneifel1937: >-
+    Kneifel, Eduard. *Die evangelisch-augsburgischen Gemeinden der Kalischer Diözese* [The Evangelical-Augsburg
+    congregations of the Kalisch diocese]. Plauen im Vogtland: Günther Wolff, 1937.
+  kneifel1964: >-
+    Kneifel, Eduard. *Geschichte der Evangelisch-Augsburgischen Kirche in Polen* [History of the Evangelical-Augsburg
+    Church in Poland]. Niedermarschacht über Winsen/Luhe: Selbstverlag des Verfassers, 1964.
+  kucharski2023: >-
+    Kucharski, Robert. “Sądownictwo szlacheckie od XV do XVIII wieku” [The judiciary of the nobility from the
+    fifteenth to the eighteenth century]. *Consilium Iuridicum* 1, no. 3–4 (2022): 226–53. Published
+    October 10, 2023. https://doi.org/10.52097/ci.5671.
+  lukasiewicz1997: >-
+    Łukasiewicz, Dariusz. “Nowa analiza ‘Czarnego Rejestru’: Studium źródłoznawcze” [A new analysis of the “Black
+    Register”: a source study]. *Kwartalnik Historyczny* 104, no. 2 (1997): 31–62.
+  maczak1968: >-
+    Mączak, Antoni. “Export of Grain and the Problem of Distribution of National Income in the Years 1550–1650.”
+    Translated by Ewa Tymowska. *Acta Poloniae Historica* 18 (1968): 75–98.
+  materialien1861: >-
+    *Materialien zur Geschichte polnischer Landestheile unter preussischer Verwaltung*. Heft 1, *Aeltere Zeit bis zum
+    Frieden von Tilsit 1807* [Materials for the history of Polish territories under Prussian administration, part 1:
+    the earlier period down to the Peace of Tilsit, 1807]. Leipzig: Librairie étrangère, 1861.
+  mielewczyk2017: >-
+    Mielewczyk, Wojciech. “Zmiany przestrzeni wsi w drugiej połowie XIX i na początku XX wieku na przykładzie
+    wybranych map ze zbiorów Muzeum Narodowego Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie” [Changes in
+    rural space in the second half of the nineteenth and early twentieth centuries as exemplified by selected maps
+    from the collections of the National Museum of Agriculture and Agro-Food Industry in Szreniawa]. *Z Dziejów
+    Kartografii* 21 (2017): 41–57.
+  minakowska2026miaczynski: >-
+    Minakowska, Maria Jadwiga. “Stanisław Adam Miączyński z Miączyna h. Suchekomnaty (ID: 4.285.278).” In *Wielka
+    genealogia Minakowskiej*. Wielcy.pl. Person page 4.285.278, edition of October 22, 2026.
+  minakowska2026ottotrampczynski: >-
+    Minakowska, Maria Jadwiga. “Wojciech Otto-Trąmpczyński (ID: sw.35437).” In *Wielka genealogia Minakowskiej*.
+    Wielcy.pl. Person page sw.35437, edition of October 22, 2026.
+  minakowska2026prusimski: >-
+    Minakowska, Maria Jadwiga. “Antoni Michał Kazimierz Ostroróg-Prusimski z Kolna h. Nałęcz (ID: 4.285.619).” In
+    *Wielka genealogia Minakowskiej*. Wielcy.pl. Person page 4.285.619, edition of October 22, 2026.
+  minakowska2026zielonacka: >-
+    Minakowska, Maria Jadwiga. “Helena Zielonacka (ID: 2.976.216).” In *Wielka genealogia Minakowskiej*. Wielcy.pl.
+    Person page 2.976.216, edition of October 22, 2026, as saved in the site’s English user interface.
+  muszynska1947: >-
+    Muszyńska-Zygmańska, Janina. *Wielkopolska w powstaniu kościuszkowskim* [Greater Poland in the Kościuszko
+    Insurrection]. Poznań: Główny Komitet Kościuszkowski w Krakowie, 1947.
+  nmpol: >-
+    Rymut, Kazimierz, ed., et al. *Nazwy miejscowe Polski*. Kraków, 1996–2021. The entries cited in the gazetteer.
+  ostensacken2001: >-
+    Kraus, Gerlinde. *Christiane Fürstin von der Osten-Sacken: Eine frühkapitalistische Unternehmerin und ihre Erben
+    während der Frühindustrialisierung im 18./19. Jahrhundert* [Christiane, Princess of Osten-Sacken: an
+    early-capitalist businesswoman and her heirs during the early industrialisation of the eighteenth and nineteenth
+    centuries]. Beiträge zur Unternehmensgeschichte 10. Stuttgart: Franz Steiner Verlag, 2001.
+  pachonski1973: >-
+    Pachoński, Jan. “Les Polonais dans la République de Venise (1794–1797).” In *Italia, Venezia e Polonia tra
+    illuminismo e romanticismo*, edited by Vittore Branca, 237–56. Florence: Leo S. Olschki, 1973.
+  pachonski1982: >-
+    Pachoński, Jan. “Prusimski (Ostroróg-Prusimski) Kazimierz Józef Antoni.” In *Polski Słownik Biograficzny*, vol. 27,
+    582–84. Wrocław, 1982–83.
+  paciorkowski1776: >-
+    Paciorkowski, Marcin. *Regula processus granicialis campestris Regni Poloniae, secundum praxim moderni saeculi ad
+    dislimitanda bona regalia, spiritualia et terrestria*. 2nd ed. Częstochowa: Jasna Góra Press, 1776.
+  rostworowski1918: >-
+    Rostworowski, Michał, ed. *Materyały do dziejów Komisyi Rządzącej z r. 1807*. Vol. 1, *Dziennik czynności Komisyi
+    Rządzącej* [Materials for the history of the Governing Commission of 1807, vol. 1: Journal of the proceedings of
+    the Governing Commission]. Kraków: Akademia Umiejętności and Towarzystwo Popierania Wydawnictw Akademii
+    Umiejętności, 1918.
+  rusinski1947: >-
+    Rusiński, Władysław. *Osady tzw. „olędrów” w dawnym województwie poznańskim* [The settlements of the so-called
+    Olęders in the former voivodeship of Poznań]. Prace Komisji Atlasu Historycznego Polski 5. Kraków: Polska
+    Akademia Umiejętności, 1947.
+  seidel2018: >-
+    Seidel, Hans-Joachim. *Friedrich Ludwig Fürst zu Hohenlohe-Ingelfingen: Stadterneuerer, dynamischer preußischer
+    General, verlassener Ehemann, Schuldenmacher* [Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen: urban renewer,
+    dynamic Prussian general, deserted husband, debtor]. Ulm: Klemm+Oelschläger, 2018.
+  slowinski2023: >-
+    Słowiński, Mirosław. *Przeżyć tę jedną zimę: Listy żołnierza Wehrmachtu odkryte w ścianie domu kantora* [To survive
+    this one winter: the Wehrmacht soldier’s letters discovered in the wall of the cantor’s house]. Konin:
+    Wydawnictwo Setidava; Miejska Biblioteka Publiczna im. Zofii Urbanowskiej w Koninie, 2023.
+  slowinskipolom2024: >-
+    Słowiński, Mirosław, and Katarzyna Połom, eds. *Zerwane ogniwo: Ewangelicy na ziemi zagórowskiej* [A broken link:
+    Evangelicals in the Zagórów land]. Zagórów: Urząd Miejski w Zagórowie, 2024.
+  slownik: >-
+    Sulimierski, Filip, Bronisław Chlebowski, and Władysław Walewski, eds. *Słownik geograficzny Królestwa Polskiego*.
+    Warsaw, 1880–1902. The entries cited in the gazetteer.
+  szwiec2009: >-
+    Szwiec, Piotr. *Katalog architektury regionalnej dla obszaru „Puszczy Pyzdrskiej”: Opracowanie badań naukowych
+    przeprowadzonych jesienią 2009 roku* [Catalogue of regional architecture for the area of the “Pyzdry Forest”: a
+    report on the research carried out in the autumn of 2009]. Pyzdry and Poznań, 2009. Report for the research
+    programme of the Stowarzyszenie MECENAT.
+  tekidworzaczka: >-
+    Dworzaczek, Włodzimierz. *Teki Dworzaczka: Materiały historyczno-genealogiczne do dziejów szlachty wielkopolskiej
+    XV–XX wieku* [The Dworzaczek files: historical and genealogical materials for the history of the nobility of
+    Greater Poland, fifteenth to twentieth centuries]. Online edition, Biblioteka Kórnicka PAN. The regests named
+    on the site, consulted in 2026.
+  wasicki1953: >-
+    Wąsicki, Jan. “Kolonizacja niemiecka w okresie Prus Południowych 1793–1806” [German colonisation in the period of
+    South Prussia, 1793–1806]. *Przegląd Zachodni*, no. 9–10 (1953): 137–79.
+  werner1904: >-
+    Werner, Albert. *Geschichte der evangelischen Parochien in der Provinz Posen* [History of the evangelical parishes
+    in the province of Posen]. Revised by Johannes Steffani. Edited by the Königliches Consistorium der Provinz Posen.
+    Lissa: Friedrich Ebbecke, 1904.
+  zychlinski1885: >-
+    Żychliński, Teodor. *Złota księga szlachty polskiéj* [The golden book of the Polish nobility]. Year 7. Poznań,
+    [1885]. Pp. 187–88: “Prusimski Ostrorog; 1. Odnoga na Trąmbczynie.”
+  zychlinski1891: >-
+    Żychliński, Teodor. *Złota księga szlachty polskiéj* [The golden book of the Polish nobility]. Year 13. Poznań,
+    [1891]. Pp. 219–25: “Miączyńscy: hr. Stanisław Adam i jego potomstwo.”
+
+# Newspapers, periodicals and web pages: newspapers/<slug>/item.yml and
+# places/<place>/<slug>/source.yml.
+press:
+  dziennikpoznanski18791220: >-
+    [Death notice of Count Włodzimierz Miączyński]. *Dziennik Poznański* (Poznań), year 21, no. 292, December 20, 1879,
+    4. https://wbc.poznan.pl/dlibra/publication/69094/edition/84585/content.
+  dziennikpoznanski19370807: >-
+    “Z Zagórowa” [From Zagórów]. *Dziennik Poznański* (Poznań), year 79, no. 180, August 7, 1937. Clipping as
+    reproduced at https://zagorowzhistoria.com/2024/10/02/kolejne-wycinki-z-prasy-sprzed-lat-cz-3/.
+  echotureckie1931018: >-
+    “Zajście w Zagórowie” [An incident in Zagórów]. *Echo Tureckie* (Turek), Zagórów edition, year 8, no. 18 (no. 379),
+    May 6, 1931. Clipping as reproduced at
+    https://zagorowzhistoria.com/2024/10/02/kolejne-wycinki-z-prasy-sprzed-lat-cz-3/.
+  jutrzenka1913z8: >-
+    Lidmanowski, Konstanty. “Jak się ubiera nasz lud” [How our people dress]. *Jutrzenka* (Łódź), year 3, no. 8,
+    April 24, 1913, 7–10. https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458/content?format_id=2.
+  kurjerpoznanski19330712: >-
+    “(Zhitleryzowani koloniści)” [(The Hitlerised colonists)]. *Kurjer Poznański* (Poznań), July 12, 1933. Clipping as
+    reproduced at https://zagorowzhistoria.com/2024/05/24/to-i-owo-cz-2/.
+  kuryerpolski1754075: >-
+    [Report on the funeral of Paweł Prusimski at Trąbczyn, dated Kalisz, December 5, 1754]. *Kuryer Polski* (Warsaw),
+    no. 75, December 25, 1754.
+    https://www.wbc.poznan.pl/dlibra/publication/85857/edition/99614/content.
+  luteraniezagorow: >-
+    “Zagórów filiał Parafii Ewangelicko - Augsburskiej w Koninie” [Zagórów, branch of the Evangelical-Augsburg parish
+    in Konin]. Luteranie Konin, website of the Parafia Ewangelicko-Augsburska w Koninie. Undated page.
+    https://luteranie.konin.pl/zagorow.html.
+  ostdeutscherbeobachter19420197: >-
+    Spatz, Willi. “225 Jahre alte deutsche Siedlung im Wartheland” [A 225-year-old German settlement in the
+    Wartheland]. *Ostdeutscher Beobachter* (Posen: NS-Gauverlag), year 4, no. 197, July 19, 1942.
+    https://www.wbc.poznan.pl/dlibra/publication/121214/edition/131605/content.
+  slowo18920104: >-
+    “Sprzedaże dóbr” [Sales of estates]. In “Kronika ekonomiczna.” *Słowo* (Warsaw), year 11, no. 2, January 4, 1892, 3.
+    https://crispa.uw.edu.pl/object/files/30152/display/PDF.
+  twojaslupca20150706: >-
+    “Trąbczyn świętował 775 lat” [Trąbczyn celebrated 775 years]. *TwojaSłupca* (Słupca), July 6, 2015.
+    https://twojaslupca.pl/trabczyn-swietowal-775-lat/.
+  zdrowie1912z10: >-
+    Lidmanowski, Konstanty. “W sprawie odżywiania się ludu” [On the nutrition of the people]. *Zdrowie* 28, no. 10
+    (1912): 720–25. https://crispa.uw.edu.pl/object/files/701189/display/PDF.
+  zdrowie1914z6: >-
+    Lidmanowski, Konstanty. “Jak mieszka lud nasz?” [How do our people live?]. *Zdrowie* 30, no. 6 (1914): 432–40.
+    https://polona.pl/item-view/93a25386-9781-4518-835b-e222ca5678c3?page=0.
+  zagorowpl20220614: >-
+    “Miasto i gmina Zagórów” [The town and commune of Zagórów]. zagorow.pl, site of the town and commune of Zagórów.
+    Undated page; Wayback Machine capture of June 14, 2022.
+    https://web.archive.org/web/20220614193516/http://www.zagorow.pl/z/index.html?page=2.
+
+# The editor's own surveys and databases. `author` is read from
+# site/_data/rights.yml (`holder`) until the editor's full name is given there;
+# `sort` places the entry among the others by title.
+own:
+  - sort: Evangelical cemeteries
+    text: >-
+      {author}. “Survey of the Evangelical Cemeteries of the Trąbczyn/Zagórów Area.” Unpublished survey, field visit
+      of 2023. Quoted on the place pages of Łazińsk Pierwszy, Orlina Duża, Michalinów and Wrąbczynkowskie Holendry.
+  - sort: Zelmer family
+    text: >-
+      {author}. *Zelmer Family Explorer*. Genealogical database kept in Gramps, published as a family tree on this site
+      (built November 5, 2026).
+  - sort: Owners of Trąbczyn
+    text: >-
+      {author}. *Owners of Trąbczyn*. Family tree of the owners of the Trąbczyn estate, drawn from the documents of
+      this edition and published on this site.

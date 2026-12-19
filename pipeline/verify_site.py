@@ -1082,6 +1082,17 @@ def main():
             if 'name="robots" content="noindex"' not in f.read():
                 fail('to-do list: the page /todo/ must carry noindex')
 
+    # ---- the bibliography ----------------------------------------------------
+    # /sources/bibliography/ is built from the records (pipeline/build/bibliography.py); a work, item or web
+    # source with no entry in reference/bibliography.yml, an entry whose record is gone, or a page that is not
+    # what the records give fails the build (the editor, 2026-12-19).
+    _r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                         'build', 'bibliography.py'), '--check'], capture_output=True, text=True)
+    if _r.returncode != 0:
+        fail('bibliography: ' + ' | '.join(l.strip() for l in (_r.stdout + _r.stderr).splitlines() if l.strip()))
+    else:
+        print('  bibliography: the page agrees with the records')
+
     # ---- the reading guide's quotations ------------------------------------
     # Every Latin quotation of the court-books guide must stand in a transcription
     # (docs/COURT_RECORDS_GUIDE_PLAN.md, section 4, step 5): a correction of the text that the

@@ -58,6 +58,8 @@
         <a data-i18n="sources_maps_h2" data-href-en="{{ '/maps/' | relative_url }}"
            data-href-de="{{ '/de/karten/' | relative_url }}"
            href="{% if lang == 'de' %}{{ '/de/karten/' | relative_url }}{% else %}{{ '/maps/' | relative_url }}{% endif %}">{{ t.sources_maps_h2 }}</a>
+        {%- comment -%}The bibliography (the editor, 2026-12-19): English only for now, so both languages link to the one page.{%- endcomment %}
+        <a data-i18n="sources_bib_h2" href="{{ '/sources/bibliography/' | relative_url }}">{{ t.sources_bib_h2 }}</a>
       </div>
     </details>
     <a data-i18n="nav_people" data-href-en="{{ '/people/' | relative_url }}"

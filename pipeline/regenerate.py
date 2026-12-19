@@ -138,6 +138,10 @@ MERGED = [
     # reason in reference/place_coords_unplaced.yml.
     ('pipeline/places/coords.py', 'place coordinates',
      'site/_data/place_coords.yml'),
+    # The bibliography page (the editor, 2026-12-19): every source the Sources pages hold, in Chicago form,
+    # from the records and reference/bibliography.yml. Stops on a source with no entry.
+    ('pipeline/build/bibliography.py --quiet', 'bibliography',
+     'site/sources/bibliography.md'),
     ('pipeline/build/search_indexes.py', 'search indexes',
      'site/assets/search-*.json and year_min / year_max in site/_data/stats.yml'),
     # The cemeteries (docs/CEMETERIES_PLAN.md): the editor's survey of the
