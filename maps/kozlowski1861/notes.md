@@ -1,7 +1,7 @@
 # Kozłowski 1861 (`kozlowski1861`)
 
-The collective plan of the Trąbczyn estate of 1861, APP 1/402/0/-/536-23
-(Archiwum Państwowe w Poznaniu), drawn by the sworn surveyor Seweryn
+The collective plan of the Trąbczyn estate of 1861, AGAD 1/402/0/-/536-23
+(Archiwum Główne Akt Dawnych; corrected 2026-12-19 from "Archiwum Państwowe w Poznaniu": the signature 1/402 is AGAD's, as for the register's other maps, and the editor's own bibliography says AGAD), drawn by the sworn surveyor Seweryn
 Kozłowski, first class, for Count Włodzimierz Miączyński. The second map
 brought into the edition, at the editor's word (2026-10-30), by
 `docs/ADDING_A_MAP.md`.

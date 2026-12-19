@@ -210,11 +210,13 @@ def build():
     author = b.get('own_author', '')
     lit_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('literature') or {}).items() if s in lit)]
     lit_entries = sorted(lit_entries + [fmt(e) for es in PRINTED.values() for e in es], key=sortkey_html)
+    ref_entries = [fmt(e) for e in sorted(b.get('reference') or [], key=sortkey)]
     press_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('press') or {}).items() if s in press)]
     own = [fmt(o['text'].replace('{author}', author)) + mark(o['id']) for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
     sections = [
         ('archival', 'Archival sources', archival(), None),
         ('literature', 'Printed and published works', None, lit_entries),
+        ('reference', 'Dictionary and encyclopedia entries', None, ref_entries),
         ('press', 'Newspapers, periodicals and web pages', None, press_entries),
         ('maps', 'Maps and plans', None, maps()),
         ('own', 'Own surveys and databases', None, own),

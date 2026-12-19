@@ -178,10 +178,9 @@ literature:
     Evangelicals in the Zagórów land]. Zagórów: Urząd Miejski w Zagórowie, 2024.
   slownik: >-
     Sulimierski, Filip, Bronisław Chlebowski, and Władysław Walewski, eds. *Słownik geograficzny Królestwa
-    Polskiego*. Warsaw: Kasa im. Józefa Mianowskiego, 1880–1902. Entries consulted include “Dziadolina” (vol. 2,
-    1881, 260), “Garbin” (vol. 2, 484), “Łukom” (vol. 5, 1884, 818), “Noga” (vol. 7, 1886, 172), “Pietrzyków” (vol.
-    8, 1887, 119), “Siergiejewo” (vol. 10, 1889, 588), “Trąbczyn” (vol. 12, 1892, 448–49) and “Emilienheim” (vol.
-    15, pt. 1, 1900, 471); digitised at http://dir.icm.edu.pl/Slownik_geograficzny/.
+    Polskiego*. Warsaw: Kasa im. Józefa Mianowskiego, 1880–1902. Digitised at
+    http://dir.icm.edu.pl/Slownik_geograficzny/. The entries consulted are listed under “Dictionary and encyclopedia
+    entries.”
   szwiec2009: >-
     Szwiec, Piotr. *Katalog architektury regionalnej dla obszaru „Puszczy Pyzdrskiej”: Opracowanie badań naukowych
     przeprowadzonych jesienią 2009 roku* [Catalogue of regional architecture for the area of the “Pyzdry Forest”: a
@@ -217,8 +216,9 @@ press:
     1879, 4. Wielkopolska Biblioteka Cyfrowa, call no. Cz4293.
     https://wbc.poznan.pl/dlibra/publication/69094/edition/84585/content.
   dziennikpoznanski19370807: >-
-    “Z Zagórowa” [From Zagórów]. *Dziennik Poznański* (Poznań), year 79, no. 180, August 7, 1937. Clipping as
-    reproduced at https://zagorowzhistoria.com/2024/10/02/kolejne-wycinki-z-prasy-sprzed-lat-cz-3/.
+    “Rekrutacja bezrobotnych do Niemiec” [Recruitment of unemployed people to Germany]. In “Z Zagórowa” [From
+    Zagórów]. *Dziennik Poznański* (Poznań), year 79, no. 180, August 7, 1937. Clipping as reproduced at
+    https://zagorowzhistoria.com/2024/10/02/kolejne-wycinki-z-prasy-sprzed-lat-cz-3/.
   echotureckie1931018: >-
     “Zajście w Zagórowie” [An incident in Zagórów]. *Echo Tureckie* (Turek), Zagórów edition, year 8, no. 18 (no. 379),
     May 6, 1931. Clipping as reproduced at
@@ -290,6 +290,8 @@ unit_details:
 
 # The same for maps and plans (reference/maps.yml does not carry them).
 map_details:
+  colberg1827:
+    title: Mappa jeneralna woiewództwa kaliskiego. In Atlas Królestwa Polskiego = Atlas du Royaume de Pologne
   chrzanowski1859:
     holder: Archiwum Map Wojskowego Instytutu Geograficznego 1919-1939, via Mapster
   trojwiorstowki1880:
@@ -301,6 +303,56 @@ map_details:
     url: http://igrek.amzp.pl/details.php?id=1760073
   ams1962:
     holder: Mapster
+
+# Dictionary and encyclopedia entries (the editor, 2026-12-19: the specialised dictionaries' entries go in,
+# since the book needs them). Written from the editor's bibliography; a new entry the glossary or the
+# gazetteer cites is added here.
+reference:
+  - >-
+    Arct, Michał. “Gród.” In *Słownik ilustrowany języka polskiego* [Illustrated dictionary of the Polish language],
+    391. Wydawnictwo M. Arcta, 1916.
+    https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Gr%C3%B3d.
+  - >-
+    Arct, Michał. “Stawisko.” In *Słownik ilustrowany języka polskiego* [Illustrated dictionary of the Polish
+    language], vol. 2, 774. Wydawnictwo M. Arcta, 1916.
+    https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Stawisko.
+  - >-
+    Gloger, Zygmunt. “Komornik.” In *Encyklopedia staropolska* [Old Polish encyclopedia], vol. 3, 72–73. P. Laskauer
+    & W. Babicki, 1902. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik.
+  - >-
+    Gloger, Zygmunt. “Kopce graniczne.” In *Encyklopedia staropolska* [Old Polish encyclopedia], vol. 3, 81. P.
+    Laskauer & W. Babicki, 1902. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Kopce_graniczne.
+  - >-
+    Gloger, Zygmunt. “Pisarze.” In *Encyklopedia staropolska* [Old Polish encyclopedia], vol. 4, 27–28. P. Laskauer
+    & W. Babicki, 1903. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Pisarze.
+  - >-
+    Gloger, Zygmunt. “Rejent.” In *Encyklopedia staropolska* [Old Polish encyclopedia], vol. 4, 154. P. Laskauer &
+    W. Babicki, 1903. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Rejent.
+  - >-
+    “Dziadolina.” In *Słownik geograficzny Królestwa Polskiego*, edited by Filip Sulimierski et al., vol. 2, 260.
+    Warsaw: Kasa im. Józefa Mianowskiego, 1881. http://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260.
+  - >-
+    “Emilienheim.” In *Słownik geograficzny Królestwa Polskiego*, edited by Bronisław Chlebowski, vol. 15, part 1,
+    471. Warsaw: Kasa im. Józefa Mianowskiego, 1900. http://dir.icm.edu.pl/Slownik_geograficzny/Tom_XV_cz.1/471.
+  - >-
+    “Garbin.” In *Słownik geograficzny Królestwa Polskiego*, edited by Filip Sulimierski et al., vol. 2, 484.
+    Warsaw: Kasa im. Józefa Mianowskiego, 1881. http://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/484.
+  - >-
+    “Łukom.” In *Słownik geograficzny Królestwa Polskiego*, edited by Filip Sulimierski et al., vol. 5, 818. Warsaw:
+    Kasa im. Józefa Mianowskiego, 1884. http://dir.icm.edu.pl/Slownik_geograficzny/Tom_V/818.
+  - >-
+    “Noga.” In *Słownik geograficzny Królestwa Polskiego*, edited by Bronisław Chlebowski and Władysław Walewski,
+    vol. 7, 172. Warsaw: Kasa im. Józefa Mianowskiego, 1886. http://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/172.
+  - >-
+    “Pietrzyków.” In *Słownik geograficzny Królestwa Polskiego*, vol. 8, 119. Warsaw: Kasa im. Józefa Mianowskiego,
+    1887. http://dir.icm.edu.pl/Slownik_geograficzny/Tom_VIII/119.
+  - >-
+    Walewski, Władysław. “Siergiejewo.” In *Słownik geograficzny Królestwa Polskiego*, edited by Bronisław
+    Chlebowski, vol. 10, 588. Warsaw: Kasa im. Józefa Mianowskiego, 1889.
+    http://dir.icm.edu.pl/Slownik_geograficzny/Tom_X/588.
+  - >-
+    “Trąbczyn.” In *Słownik geograficzny Królestwa Polskiego*, edited by Bronisław Chlebowski, vol. 12, 448–49.
+    Warsaw: Kasa im. Józefa Mianowskiego, 1892. http://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448.
 
 # Holdings that are printed editions (the editor's bibliography, 2026-12-19): the holding is left out of the
 # archival list and these entries stand among the printed works. The volumes are those of the holding's
@@ -347,7 +399,7 @@ gaps:
   nmpol: The title of the series in full, the editors and publisher, and the volumes the cited entries stand in.
   pachonski1982: The volume and year (the editor’s bibliography gives vol. 28, 1984-85, the record vol. 27, 1982-83; to-do t1003).
   zychlinski1885: The year as printed (reckoned from the series, not read off a title page) and the publisher.
-  dziennikpoznanski19370807: The page number (the editor’s bibliography cites the item under the title “Rekrutacja bezrobotnych do Niemiec”, to-do t1003).
+  dziennikpoznanski19370807: The page number.
   echotureckie1931018: The page number.
   kurjerpoznanski19330712: The issue number and the page number.
   kuryerpolski1754075: The page number.
