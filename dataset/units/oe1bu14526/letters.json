@@ -3623,6 +3623,50 @@
      17
     ],
     "scan": "Oe_1_Bu_14526_0064_a2-L10_15.jpg",
+    "voices": [
+     {
+      "kind": "issuing",
+      "title": "Issuing office",
+      "title_de": "Ausstellende Behörde",
+      "writer": null,
+      "routine": true
+     }
+    ],
+    "voice_lines": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ],
+    "voice_paras": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0
+    ],
     "issuing_lines": [
      23
     ],
@@ -5633,6 +5677,58 @@
      30
     ],
     "scan": "Oe_1_Bu_14526_0101_a1-L16_18.jpg",
+    "voices": [
+     {
+      "kind": "issuing",
+      "title": "Issuing office",
+      "title_de": "Ausstellende Behörde",
+      "writer": null,
+      "routine": true
+     }
+    ],
+    "voice_lines": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     0,
+     0
+    ],
+    "voice_paras": [
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     0,
+     0
+    ],
     "issuing_lines": [
      27,
      28,
@@ -7645,6 +7741,49 @@
      20
     ],
     "scan": "Oe_1_Bu_14526_0138_b-L22_01.jpg",
+    "voices": [
+     {
+      "kind": "issuing",
+      "title": "Issuing office",
+      "title_de": "Ausstellende Behörde",
+      "writer": null,
+      "routine": true
+     }
+    ],
+    "voice_lines": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     0,
+     0
+    ],
+    "voice_paras": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     0,
+     0
+    ],
     "issuing_lines": [
      17,
      18,
@@ -8342,6 +8481,44 @@
      18
     ],
     "scan": "Oe_1_Bu_14526_0153_a1-L22_27.jpg",
+    "voices": [
+     {
+      "kind": "issuing",
+      "title": "Issuing office",
+      "title_de": "Ausstellende Behörde",
+      "writer": null,
+      "routine": true
+     }
+    ],
+    "voice_lines": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "voice_paras": [
+     null,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
     "issuing_lines": [
      14,
      15,

@@ -147,6 +147,60 @@
     31
    ],
    "scan": "Oe_1_Bu_9454_0168_a-L79_04.jpg",
+   "voices": [
+    {
+     "kind": "sideways",
+     "title": "Written sideways",
+     "title_de": "Quer auf die Seite geschrieben",
+     "writer": null,
+     "routine": false
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
    "doc_line_start": 71,
    "doc_line_end": 106
   }

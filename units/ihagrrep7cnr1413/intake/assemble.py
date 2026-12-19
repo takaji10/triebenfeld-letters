@@ -127,16 +127,20 @@ def main():
         with io.open(os.path.join(UNIT, name), 'w', encoding='utf-8', newline='\n') as f:
             f.write('\n'.join(lines) + '\n')
 
-    def blocks(comment, items):
+    ROUTINE = {(6, '0010_a2')}     # postage notes: a routine mark whatever its length
+
+    def blocks(comment, items, extra=()):
         y = ['# ' + comment, 'blocks:']
         for doc, pid, first, n in items:
             y += ["  - letter: '%d'" % doc, "    page: '%s'" % pid,
-                  "    first: '%s'" % first.replace("'", "''"), '    lines: %d' % n]
+                  "    first: '%s'" % first.replace("'", "''"), '    lines: %d' % n] + (['    routine: true'] if (doc, pid) in ROUTINE else []) + list(extra)
         return y
 
     write('corpus.txt', out)
     write('office_notes.yml', blocks("The receiving office's marks, at the end of their page (intake/assemble.py).", offices))
-    write('hand_notes.yml', blocks("A second voice on the same sheet: the draft decree beside Michalina's petition.", hands))
+    write('hand_notes.yml', blocks("A second voice on the same sheet: the draft decree beside Michalina's petition.", hands,
+                                        ['    writer: 2', '    title: "Goldbeck\'s reply"',
+                                         '    title_de: "Goldbecks Antwort"']))
     print(len(DOCS), 'documents,', len(seen), 'pages,', len(out), 'lines;', len(offices), 'office blocks')
 
 

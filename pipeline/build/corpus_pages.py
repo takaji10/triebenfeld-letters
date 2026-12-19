@@ -128,7 +128,7 @@ def drop_catchword_words(s, decision):
 PAGE_TAG = re.compile(r'^\[PAGE ([^\]\s][^\]]*)\]$')
 
 
-def load_sideways(path, lines, bounds):
+def load_sideways(path, lines, bounds, blocks_out=None):
     """Absolute line numbers of text written sideways on the page.
 
     units/<slug>/sideways.yml names each block by its letter, its first line
@@ -155,6 +155,8 @@ def load_sideways(path, lines, bounds):
             sys.exit(f'{os.path.basename(path)}: letter {b["letter"]}: block of {b["lines"]} lines '
                      f'runs past a page or document end: {b["first"]!r}')
         out.update(block)
+        if blocks_out is not None:
+            blocks_out.append((list(block), b))
     return out
 
 
@@ -179,14 +181,61 @@ SET_APART = (('sideways', 'sideways.yml'), ('office', 'office_notes.yml'),
              ('issuing', 'issuing_notes.yml'))
 
 
+class SetApart(dict):
+    """{absolute line number: kind}, with `meta` {absolute line number: attributes of its block}.
+
+    Everything that only wants the kind reads it as the plain dict it always was;
+    build_pages reads `meta` for the block a line belongs to (its writer number,
+    its title, whether it is a routine mark)."""
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        self.meta = {}
+
+
+# Titles by kind, English and German (the editor, 2026-12-17: "Writer 2:" or the person's name
+# for another hand, "Margin note", "Receiving office"; the issuing office's kind is "Issuing office").
+TITLES = {
+    'sideways': ('Written sideways', 'Quer auf die Seite geschrieben'),
+    'office': ('Receiving office', 'Empfangende Beh\u00f6rde'),
+    'margin': ('Margin note', 'Randnotiz'),
+    'hand': ('Writer', 'Schreiber'),
+    'issuing': ('Issuing office', 'Ausstellende Beh\u00f6rde'),
+}
+ROUTINE_WORDS = 24          # an office block of at most this many words is a routine mark; an issuing
+                            # office's block (fee account, registry number) always is; `routine:` in the yml overrides
+
+
+def voice_attrs(kind, b, lines):
+    """The attributes of one block of a voice file: title (en, de), writer number, routine."""
+    en, de = TITLES[kind]
+    writer = b.get('writer')
+    if kind == 'hand':
+        n = int(writer) if writer else 2
+        en, de = f'{en} {n}', f'{de} {n}'
+    title = b.get('title') or en
+    title_de = b.get('title_de') or (de if not b.get('title') else title)
+    routine = b.get('routine')
+    if routine is None:
+        words = sum(len(x.split()) for x in lines)
+        routine = kind == 'issuing' or (kind == 'office' and words <= ROUTINE_WORDS)
+    return {'kind': kind, 'title': title, 'title_de': title_de,
+            'writer': int(writer) if writer else None, 'routine': bool(routine)}
+
+
 def load_set_apart(unit_dir, lines, bounds):
-    """{absolute line number: kind} for every line a page sets apart."""
-    out = {}
+    """{absolute line number: kind} for every line a page sets apart (a SetApart)."""
+    out = SetApart()
     for kind, fn in SET_APART:
-        for j in load_sideways(os.path.join(unit_dir, fn), lines, bounds):
+        blocks = []
+        for j in load_sideways(os.path.join(unit_dir, fn), lines, bounds, blocks):
             if j in out:
                 sys.exit(f'{fn}: line {j} is already listed as {out[j]} text')
             out[j] = kind
+        for n, (rng, b) in enumerate(blocks):
+            attrs = voice_attrs(kind, b, [lines[j - 1] for j in rng])
+            attrs['block'] = f'{kind}:{n}'
+            for j in rng:
+                out.meta[j] = attrs
     return out
 
 
@@ -275,7 +324,7 @@ def page_transcription(page, letter_id, decisions):
 
 
 def page_reading(page, letter_id, decisions, is_register=False, paras=None,
-                 sideways=None, flags=None):
+                 sideways=None, flags=None, blocks=None):
     """
     Flow one page's lines into readable text, applying the wrap decisions.
 
@@ -294,11 +343,14 @@ def page_reading(page, letter_id, decisions, is_register=False, paras=None,
     means sideways text. `flags`, where given, receives one entry per returned
     paragraph: the kind, or False.
     """
+    meta = getattr(sideways, 'meta', None) or {}
     sideways = sideways or {}
     if not isinstance(sideways, dict):
         sideways = dict.fromkeys(sideways, 'sideways')
     if flags is None:
         flags = []
+    if blocks is None:
+        blocks = []
     if is_register:
         # Tabular: one entry per line. Flowing it would destroy the table. A
         # catchword is still the scribe's note of the page overleaf rather than
@@ -319,12 +371,14 @@ def page_reading(page, letter_id, decisions, is_register=False, paras=None,
                     s = s[:hits[-1].start()].rstrip()
             rows.append(s)
         flags.append(False)
+        blocks.append(None)
         return ['\n'.join(rows)]
 
     paras = paras or set()
     out = []
     buf = ''
     buf_side = False           # the paragraph in `buf` is sideways text
+    buf_block = None           # the block of voice it belongs to
     join_next = False          # this line ended mid-word: append with no space
 
     for lineno, text in page:
@@ -368,14 +422,17 @@ def page_reading(page, letter_id, decisions, is_register=False, paras=None,
         # of a word carried over the line end, which would put half a word in
         # one paragraph and half in the next.
         side = sideways.get(lineno, False)
-        if buf and not join_next and (lineno in paras or side != buf_side):
+        block = meta.get(lineno, {}).get('block') if side else None
+        if buf and not join_next and (lineno in paras or side != buf_side or block != buf_block):
             out.append(re.sub(r'[ \t]+', ' ', buf).strip())
             flags.append(buf_side)
+            blocks.append(buf_block)
             buf = ''
 
         if not buf:
             buf = s
             buf_side = side
+            buf_block = block
         elif join_next:
             buf += s
         elif s:
@@ -386,6 +443,7 @@ def page_reading(page, letter_id, decisions, is_register=False, paras=None,
     if buf.strip():
         out.append(re.sub(r'[ \t]+', ' ', buf).strip())
         flags.append(buf_side)
+        blocks.append(buf_block)
     return out
 
 
@@ -404,13 +462,14 @@ def build_pages(body, letter_id, decisions, is_register=False, paras=None,
     """
     out = []
     pages = split_pages(body)
+    meta = getattr(sideways, 'meta', None) or {}
     sideways = sideways or {}
     if not isinstance(sideways, dict):
         sideways = dict.fromkeys(sideways, 'sideways')
     for i, (page_id, page) in enumerate(pages, 1):
-        flags = []
+        flags, pblocks = [], []
         paragraphs = page_reading(page, letter_id, decisions, is_register, paras,
-                                  sideways, flags)
+                                  sideways, flags, pblocks)
         # Sums grouped by thousands in the reading text only (pipeline/numerals.py); the
         # diplomatic text and the transcription keep the page's figures.
         paragraphs = [group_digits(p, slug) for p in paragraphs]
@@ -450,6 +509,27 @@ def build_pages(body, letter_id, decisions, is_register=False, paras=None,
             'para_lines': [k for k, (ln, _) in enumerate(page) if ln in (paras or set())],
             'scan': '',
         })
+        # The page's voices, in order: one entry per block of set-apart text, with its title,
+        # its writer number and whether it is a routine mark; `voice_lines` and `voice_paras`
+        # give each line and paragraph (0-based) its voice's index, or null.
+        voices, vindex = [], {}
+        vline = []
+        for k, (ln, _) in enumerate(page):
+            a = meta.get(ln) if sideways.get(ln) else None
+            if a is None and sideways.get(ln):
+                a = {'kind': sideways[ln], 'title': TITLES[sideways[ln]][0], 'title_de': TITLES[sideways[ln]][1],
+                     'writer': None, 'routine': False, 'block': f'{sideways[ln]}:?'}
+            if a is None:
+                vline.append(None)
+                continue
+            if a['block'] not in vindex:
+                vindex[a['block']] = len(voices)
+                voices.append({kk: a[kk] for kk in ('kind', 'title', 'title_de', 'writer', 'routine')})
+            vline.append(vindex[a['block']])
+        if voices:
+            out[-1]['voices'] = voices
+            out[-1]['voice_lines'] = vline
+            out[-1]['voice_paras'] = [vindex.get(b) if b else None for b in pblocks]
         # Text the receiving office wrote on the letter (office_notes.yml), in
         # the same two forms. Present only on a page that has some, so a unit
         # without any builds exactly as it did.

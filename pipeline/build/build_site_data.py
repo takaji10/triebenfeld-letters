@@ -386,6 +386,32 @@ SET_APART_OPEN = {
 }
 
 
+def voice_open(v):
+    """The opening of a box for one block of set-apart text (a voice of the page).
+
+    A routine mark (a file number, a date, a postage note) is a quiet grey line with no title. Any
+    other voice has an indented block with a thin rule and its title, ending in a colon: the
+    writer's name where it is known ("Goldbeck's reply:"), otherwise "Writer 2:", "Margin note:",
+    "Receiving office:". The title carries both languages (data-en / data-de) for the language
+    switch (the editor, 2026-12-17)."""
+    kind = v['kind']
+    if v.get('routine'):
+        return f'<div class="sideways voice-routine voice-{kind}">'
+    en = html.escape(v['title'] + ':', quote=True)
+    de = html.escape((v.get('title_de') or v['title']) + ':', quote=True)
+    return (f'<div class="sideways voice voice-{kind}"><div class="voice-title" '
+            f'data-en="{en}" data-de="{de}">{en}</div>')
+
+
+def voices_attr(voices):
+    """The page's voices as the attribute the English view reads (kind, title, German title, routine)."""
+    if not voices:
+        return ''
+    data = [{'k': v['kind'], 't': v['title'], 'td': v.get('title_de') or v['title'],
+             'r': bool(v.get('routine'))} for v in voices]
+    return " data-voices='" + html.escape(json.dumps(data, ensure_ascii=False), quote=True).replace("'", '&#39;') + "'"
+
+
 def yaml_str(s):
     """Quote a scalar safely for YAML."""
     return '"' + str(s).replace('\\', '\\\\').replace('"', '\\"') + '"'
@@ -812,21 +838,21 @@ def main():
                 # its list is set without numbers (editor, 2026-10-29).
                 _para = ' data-para="1"' if p.get('by_paragraph') else ''
                 _lines = p.get('transcription', p['diplomatic']).split('\n')
-                _run = None
+                _run = 'start'
+                _voices = p.get('voices') or []
+                _vl = p.get('voice_lines') or []
                 for k, ln in enumerate(_lines):
-                    _kind = ('sideways' if k in side else 'office' if k in office
-                             else 'margin' if k in margin else 'hand' if k in hand
-                             else 'issuing' if k in issuing else False)
+                    _kind = _vl[k] if k < len(_vl) else None
                     if _kind != _run:
-                        if _run is not None:
-                            body.append('</ol>' + ('</div>' if _run else ''))
+                        if _run != 'start':
+                            body.append('</ol>' + ('</div>' if _run is not None else ''))
                         _run = _kind
-                        if _run:
-                            body.append(SET_APART_OPEN[_run])
+                        if _run is not None:
+                            body.append(voice_open(_voices[_run]))
                         body.append('<ol class="dip"' + _para + ' start="' + str(p['doc_line_start'] + k) + '">')
                     body.append(('<li class="pstart">' if k in pstart else '<li>')
                                 + footnote_html(r['unit'], lid, ln) + '</li>')
-                body.append('</ol>' + ('</div>' if _run else ''))
+                body.append('</ol>' + ('</div>' if _run is not None and _run != 'start' else ''))
             body.append('</div>')
             # view 2 - reading
             body.append('<div class="text-view" data-view="reading" hidden>')
@@ -846,23 +872,31 @@ def main():
                 margin = set(p.get('margin_paragraphs') or [])
                 hand = set(p.get('hand_paragraphs') or [])
                 issuing = set(p.get('issuing_paragraphs') or [])
+                _voices = p.get('voices') or []
+                _vp = p.get('voice_paras') or []
+                _open = None
                 for _i, _para in enumerate(paras):
                     if not _para.strip():
                         continue
                     _cls = ' class="runs-on"' if (_i == 0
                                                   and p.get('continues_previous')) else ''
-                    if _i in side or _i in office or _i in margin or _i in hand or _i in issuing:
-                        body.append(SET_APART_OPEN['sideways' if _i in side else
-                                                   'office' if _i in office else
-                                                   'margin' if _i in margin else
-                                                   'hand' if _i in hand else 'issuing']
-                                    + '<p>' + html.escape(_para) + '</p></div>')
+                    _v = _vp[_i] if _i < len(_vp) else None
+                    if _v != _open:
+                        if _open is not None:
+                            body.append('</div>')
+                        _open = _v
+                        if _v is not None:
+                            body.append(voice_open(_voices[_v]))
+                    if _v is not None:
+                        body.append('<p>' + html.escape(_para) + '</p>')
                     else:
                         body.append(f'<p{_cls}>' + footnote_html(r['unit'], lid, _para) + '</p>')
+                if _open is not None:
+                    body.append('</div>')
             body.append('</div>')
             # view 3 - translation, filled in from _data/translations later
             body.append(f'<div class="text-view" data-view="translation" hidden '
-                        f'data-seg="{p["page"]}"></div>')
+                        f'data-seg="{p["page"]}"{voices_attr(p.get("voices"))}></div>')
             # The reconstruction of the lost edges (units/<slug>/supplied.yml,
             # docs/CONSISTORY_1882_PLAN.md): a collapsed panel under the text,
             # present only on a page that has proposals. Never part of the

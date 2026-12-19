@@ -159,8 +159,11 @@ def german(entries, write, report):
                             parts = [(s, a[0] - 1), (z[0] + 1, end)]
                             for p0, p1 in parts:
                                 if p1 >= p0:
+                                    # the writer, title and routine keys of the old block stay with its parts
+                                    extra = {k: v for k, v in blk.items()
+                                             if k not in ('letter', 'page', 'first', 'lines')}
                                     keep.append({'letter': letter, 'page': page_id,
-                                                 'first': lines[p0 - 1].strip(), 'lines': p1 - p0 + 1})
+                                                 'first': lines[p0 - 1].strip(), 'lines': p1 - p0 + 1, **extra})
                             report.append(f'  {unit} {letter}: block "{str(blk["first"])[:30]}" in {fn} cut to '
                                           f'what lies outside lines {v["from"]}-{v["to"]}')
                             touched = True
@@ -187,7 +190,9 @@ def write_blocks(path, raw, blocks, kind=None):
         f'#   first: the block\'s first line exactly as it stands in corpus.txt\n'
         f'#   lines: how many lines the block has\n')
     body = yaml.safe_dump({'blocks': [{'letter': str(b['letter']), 'page': b['page'], 'first': b['first'],
-                                       'lines': int(b['lines'])} for b in blocks]},
+                                       'lines': int(b['lines']),
+                                       **{k: v for k, v in b.items()
+                                          if k not in ('letter', 'page', 'first', 'lines')}} for b in blocks]},
                           allow_unicode=True, sort_keys=False, width=1000)
     with io.open(path, 'w', encoding='utf-8', newline='\n') as f:
         f.write(head + body)

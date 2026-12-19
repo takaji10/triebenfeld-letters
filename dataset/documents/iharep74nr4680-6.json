@@ -67,6 +67,54 @@
     29
    ],
    "scan": "I_HA_Rep_74_Nr_4680_0016_a2-L6_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
    "office_lines": [
     28,
     29

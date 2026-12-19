@@ -211,6 +211,27 @@
      3
     ],
     "scan": "III_HA_MdA_III_Nr_12367_0004_a-L3_01.jpg",
+    "voices": [
+     {
+      "kind": "sideways",
+      "title": "Written sideways",
+      "title_de": "Quer auf die Seite geschrieben",
+      "writer": null,
+      "routine": false
+     }
+    ],
+    "voice_lines": [
+     null,
+     null,
+     null,
+     0
+    ],
+    "voice_paras": [
+     null,
+     null,
+     null,
+     0
+    ],
     "doc_line_start": 1,
     "doc_line_end": 4,
     "by_paragraph": true

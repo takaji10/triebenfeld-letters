@@ -24,6 +24,7 @@ blocks:
     page: '0010_a2'
     first: 'NB. Drey ggl.[?] ausgelegtes Porto für die'
     lines: 6
+    routine: true
   - letter: '6'
     page: '0011_a1'
     first: 'acc. d. 6.'

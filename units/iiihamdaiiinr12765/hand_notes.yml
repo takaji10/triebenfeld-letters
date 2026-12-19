@@ -4,13 +4,18 @@
 blocks:
 - letter: '1'
   page: 0003_a2
-  first: No. 569
-  lines: 13
+  first: Wien d. 25 Nov [18]14
+  lines: 12
+  writer: 2
+  title: "Stägemann's reply"
+  title_de: "Stägemanns Antwort"
 - letter: '6'
   page: 0012_a2
   first: W[ien]. d. 6 Juni 15
   lines: 42
+  writer: 2
 - letter: '6'
   page: 0013_a1
   first: Was Kähmen betrift, so sind dieses unstreitig dieselben
   lines: 10
+  writer: 2

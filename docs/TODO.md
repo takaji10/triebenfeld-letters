@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-57 open: 25 decision, 8 task, 16 claude, 8 waiting.
+56 open: 24 decision, 8 task, 16 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
@@ -32,25 +32,11 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       would be needed. Open items by page are in docs/WORKING_NOTES.md, "The sweep of
       the other holdings for hands and catchwords". Readings Claude made from images in
       this sweep are single-reader (the number "416." of Nr. 3132, the second stamp note
-      of Nr. 1413); they stand as read until a second reader or you confirm them. No
-      answer is needed from you.
-      Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
-
-- [ ] **Rule on how a second writer's text looks and what it is called** (`t998-other-hands-look-and-names`, decision). A mock-up (shown to you 2026-12-17, page 0006_a2 of Nr. 1413) sets the main text plain
-      and full size. A real second voice, such as Goldbeck's decree written beside
-      Michalina's petition, gets an indented block with a thin coloured rule, no shaded
-      background, and a title ending in a colon: the writer's name where the page shows
-      it ("Goldbeck's reply:"), otherwise "Writer 2:". A margin note is titled "Margin
-      note:". The receiving office's routine marks (file numbers, received dates,
-      postage) are plain grey lines with no label. The rule's style differs per kind
-      (solid, dashed, double) so the kinds stay apart without colour. Two things are
-      open: whether "Writer 2" keeps one number for the same hand across a whole
-      document (better for readers, but it needs the hands told apart across pages), and
-      whether a substantive decision by the office (not a stamp) gets the title
-      "Receiving office:" or is greyed like the routine marks. Nothing is built on the
-      site yet; the English labels already in place are "[Written in another hand:]" and
-      "[Written by the receiving office:]".
-      Options: Build it as in the mock-up; Writer 2 keeps its number across a document / Build it as in the mock-up; Writer 2 counts only within a page / Something else
+      of Nr. 1413); they stand as read until a second reader or you confirm them. The
+      display of second writers is built (t998, done: each writer is numbered through a
+      document, named where the page gives the name), and verify_site.py now fails the
+      build if a voice block is not labelled in the English. No answer is needed from
+      you.
       Concerns: [I. HA GR, Rep. 7 C, Nr. 1413](/sources/ihagrrep7cnr1413/)
 
 ## The maps (planned 2026-10-23)

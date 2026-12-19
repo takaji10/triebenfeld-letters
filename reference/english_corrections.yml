@@ -652,16 +652,7 @@ corrections:
 
 
     Warsaw.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
-- {pad: iiihamdaiiinr12765-001, page: 1, find: 'No. 569
-
-
-    Vienna, 25 Nov.', replace: 'No. 569
-
-
-    J 23/11. Z. 23/11. abgez. 25/11.
-
-
-    Vienna, 25 Nov.', why: 'the registry marks added at the editor''s word (spot sheet, 2026-12-02)'}
+- {pad: iiihamdaiiinr12765-001, page: 1, find: "[Written in another hand:]\n\nNo. 569\n\nVienna, 25 Nov.", replace: "No. 569\n\nJ 23/11. Z. 23/11. abgez. 25/11.\n\n[Written in another hand:]\n\nVienna, 25 Nov.", why: "the registry marks added at the editor's word (spot sheet, 2026-12-02); they are the office's, and Stägemann's reply begins at \"Vienna, 25 Nov.\" (voice files, 2026-12-17)"}
 - {pad: iiihamdaiiinr12765-002, page: 1, find: 'Stägemann
 
 
@@ -947,7 +938,7 @@ corrections:
 - {pad: oe1u199-001, page: 10, find: "the 200,000 fr [illegible] has", replace: "the 200,000 florins has", why: "der 200,000 fl: the florins abbreviation (scan check, 2026-12-03)"}
 
 # I. HA GR, Rep. 7 C, Nr. 3705, the scan check of 2026-12-03 (Claude and two readers): the English follows the German.
-- {pad: ihagrrep7cnr3705-001, page: 1, find: "to lay a petition before Your Most High Self, of", replace: "to lay a petition before Your Most High Self, of\n\n26 Sept[?] 1805. antenen[?]\n\n10\n\n[...]geschrieben[?] [...] submitted on the 28th[?] [...] 3719. Encl. A to H. II 708.", why: "the receiving office's marks added at the editor's ruling of 2026-12-02 (scan check, 2026-12-03); Anl: = Anlagen, enclosures"}
+- {pad: ihagrrep7cnr3705-001, page: 1, find: "to lay a petition before Your Most High Self, of", replace: "to lay a petition before Your Most High Self, of\n\n[Written by the receiving office:]\n\n26 Sept[?] 1805. antenen[?]\n\n10\n\n[...]geschrieben[?] [...] submitted on the 28th[?] [...] 3719. Encl. A to H. II 708.", why: "the receiving office's marks added at the editor's ruling of 2026-12-02 (scan check, 2026-12-03); Anl: = Anlagen, enclosures"}
 - {pad: ihagrrep7cnr3705-001, page: 2, find: "which is being inflicted merely by the hitherto refusal", replace: "which is being inflicted on me by the hitherto refusal", why: "welcher mir durch die bisherige Weigerung ... zugefügt wird: mir, not nur (scan check, 2026-12-03)"}
 - {pad: ihagrrep7cnr3705-001, page: 2, find: "2,000. rthtr;", replace: "2,000. Rthl.;", why: "rthlr: (scan check, 2026-12-03)"}
 - {pad: ihagrrep7cnr3705-001, page: 3, find: "with 10,000 rthll:,", replace: "with 10,000 Rthl.,", why: "rthlr: (scan check, 2026-12-03)"}
@@ -963,8 +954,8 @@ corrections:
 - {pad: app5371057-001, page: 11, find: "a. u. [uncertain: d]. Schenck", replace: "a. u. s. [done as above] Schenck", why: "a. u. s., actum ut supra (scan check, 2026-12-03)"}
 - {pad: app5371057-001, page: 12, find: "sought from the [uncertain: Most Praiseworthy Royal] Government at Kalisz. Mariantów, the 23rd of May 1806. Schenck", replace: "sought from a Most Praiseworthy Government at Kalisz. Mariantów, the 23rd of May 1806. Schenck\n\nDispatched.", why: "bey E. Hochlöbl. Reg.; exped under the signature (scan check, 2026-12-03)"}
 - {pad: app5371057-001, page: 14, find: "7. for the liquidation\n\n12. = 5 Tal. 6 dgl.", replace: "7. for the liquidation\n\n2. = 5 Tal. 16 dgl.", why: "row 7's expenses 2. and the fee column 5 Tal. 16, as the page's totals require (scan check, 2026-12-03)"}
-- {pad: app5371057-001, page: 20, find: "the confirmation of this contract must be sought from", replace: "the confirmation of this contract must be sought from\n\nFees: 1 Rthl[?] 8 Groschen, stamp 1 — 10 Groschen, fair copy — 6. | 1 Rthl[?] 8 Groschen, stamp — 6., fair copy — 6. | 8 Groschen, stamp 6., fair copy 2., service 2.", why: "the court's fee notes for Nro 1730-1732, in the margin (scan check, 2026-12-03)"}
-- {pad: app5371057-001, page: 21, find: "Princely Hohenlohe Patrimonial Court. Liquidation of costs", replace: "Princely Hohenlohe Patrimonial Court. Liquidation of costs\n\nFees: 8 Groschen, stamp 6., fair copy 2.", why: "the court's fee note for Nro 1733, in the margin (scan check, 2026-12-03)"}
+- {pad: app5371057-001, page: 20, find: "the confirmation of this contract must be sought from", replace: "the confirmation of this contract must be sought from\n\n[Written by the receiving office:]\n\nFees: 1 Rthl[?] 8 Groschen, stamp 1 — 10 Groschen, fair copy — 6. | 1 Rthl[?] 8 Groschen, stamp — 6., fair copy — 6. | 8 Groschen, stamp 6., fair copy 2., service 2.", why: "the court's fee notes for Nro 1730-1732, in the margin (scan check, 2026-12-03)"}
+- {pad: app5371057-001, page: 21, find: "Princely Hohenlohe Patrimonial Court. Liquidation of costs", replace: "Princely Hohenlohe Patrimonial Court. Liquidation of costs\n\n[Written by the receiving office:]\n\nFees: 8 Groschen, stamp 6., fair copy 2.", why: "the court's fee note for Nro 1733, in the margin (scan check, 2026-12-03)"}
 
 # I. HA GR, Rep. 7 C, Nr. 3570, the scan check of 2026-12-04 (Claude and two readers): the English follows the German.
 - {pad: ihagrrep7cnr3570-001, page: 1, find: "for the benefit of sold-off full officers", replace: "for the benefit of deserving officers", why: "zum Besten verdienst- / voller Officiers (scan check, 2026-12-04)"}
@@ -995,9 +986,6 @@ corrections:
 - {pad: ihagrrep7cnr3570-001, page: 21, find: "State and Justice and also Grand Chancellor, Mr von Goldbeck", replace: "State and Justice and also Grand Chancellor, Mr von Goldbeck\n\n[Written by the receiving office:]\n\n8. Munda\n8 drafts", why: "the receiving office's marks at the foot of the page, which the English had left out or run on (images checked 2026-12-17)"}
 
 # Voice labels, app5371057 and Nr. 3705 (2026-12-17; the fee notes and the office's marks set apart in the German by office_notes.yml)
-- {pad: app5371057-001, page: 20, find: "ued, the confirmation of this contract must be sought from\n\nFees: 1 Rthl[?] 8 Groschen, stamp 1 — 10 Groschen, fair copy", replace: "ued, the confirmation of this contract must be sought from\n\n[Written by the receiving office:]\n\nFees: 1 Rthl[?] 8 Groschen, stamp 1 — 10 Groschen, fair copy", why: "voice label: the block that follows is not the writer's own text (audit 2026-12-17)"}
-- {pad: app5371057-001, page: 21, find: "Princely Hohenlohe Patrimonial Court. Liquidation of costs\n\nFees: 8 Groschen, stamp 6., fair copy 2.", replace: "Princely Hohenlohe Patrimonial Court. Liquidation of costs\n\n[Written by the receiving office:]\n\nFees: 8 Groschen, stamp 6., fair copy 2.", why: "voice label: the block that follows is not the writer's own text (audit 2026-12-17)"}
-- {pad: ihagrrep7cnr3705-001, page: 1, find: "ompels me to lay a petition before Your Most High Self, of\n\n26 Sept[?] 1805. antenen[?]\n\n10\n\n[...]geschrieben[?] [...] s", replace: "ompels me to lay a petition before Your Most High Self, of\n\n[Written by the receiving office:]\n\n26 Sept[?] 1805. antenen[?]\n\n10\n\n[...]geschrieben[?] [...] s", why: "voice label: the block that follows is not the writer's own text (audit 2026-12-17)"}
 
 # Margin notes, oe1bu9454 documents 179a and 285 (2026-12-17)
 - {pad: oe1bu9454-179a, page: 3, find: "amounts to ......... NB at 4 per cent 27,920 Rthl.\n\nad, at 3 per cent 20,940 Rthl. annually.\n\nOn the presupposition", replace: "amounts to .........\n\n[Written in the margin:]\n\nNB at 4 per cent 27,920 Rthl.\n\nad, at 3 per cent 20,940 Rthl. annually.\n\n[The document continues:]\n\nOn the presupposition", why: "a note in the left margin, written into the text by the transcription; set apart as margin_notes.yml now does in the German (images checked 2026-12-17)"}
@@ -1031,3 +1019,5 @@ corrections:
 
 # APP 53/1455/0/2/21, document 2: a name broken at the page foot (2026-12-17)
 - {pad: app5314550221-002, page: 1, find: "the honourable and noble lords Jan", replace: "the honourable and noble lords", why: "the copyist wrote \"Joan-\" at the foot with the catchword \"nes\" below it, and the next page begins with the whole name \"Joannes\"; the English said it twice (image, 2026-12-17)"}
+
+# Nr. 12765 document 1: the office's marks and Stägemann's reply (2026-12-17)

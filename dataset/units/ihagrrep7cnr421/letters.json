@@ -69,6 +69,78 @@
      41
     ],
     "scan": "I_HA_Rep_7_C_Nr_421_0002_a2-L1_01.jpg",
+    "voices": [
+     {
+      "kind": "office",
+      "title": "Receiving office",
+      "title_de": "Empfangende Behörde",
+      "writer": null,
+      "routine": false
+     }
+    ],
+    "voice_lines": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "voice_paras": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
     "office_lines": [
      0,
      1,
@@ -503,6 +575,61 @@
      18
     ],
     "scan": "I_HA_Rep_7_C_Nr_421_0008_a2-L4_01.jpg",
+    "voices": [
+     {
+      "kind": "office",
+      "title": "Receiving office",
+      "title_de": "Empfangende Behörde",
+      "writer": null,
+      "routine": true
+     }
+    ],
+    "voice_lines": [
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     0,
+     0,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "voice_paras": [
+     null,
+     null,
+     0,
+     null
+    ],
     "office_lines": [
      18,
      19
@@ -614,6 +741,28 @@
      1
     ],
     "scan": "I_HA_Rep_7_C_Nr_421_0016_a2-L4_05.jpg",
+    "voices": [
+     {
+      "kind": "office",
+      "title": "Receiving office",
+      "title_de": "Empfangende Behörde",
+      "writer": null,
+      "routine": false
+     }
+    ],
+    "voice_lines": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "voice_paras": [
+     0,
+     0
+    ],
     "office_lines": [
      0,
      1,

@@ -514,6 +514,58 @@
     30
    ],
    "scan": "Oe_1_Bu_14526_0101_a1-L16_18.jpg",
+   "voices": [
+    {
+     "kind": "issuing",
+     "title": "Issuing office",
+     "title_de": "Ausstellende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
    "issuing_lines": [
     27,
     28,

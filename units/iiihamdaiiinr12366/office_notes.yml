@@ -14,6 +14,7 @@ blocks:
   page: 0003_a
   first: '[à la charge du Gouvernement Prussien:] als ob Preußen für Regierungs Acte im ehem. Südpreußen irgend jemand verantwortlich wäre!'
   lines: 1
+  routine: false
 - letter: '1'
   page: 0004_a1
   first: '[de la santé du dit Staroste et de celle de son épouse:] nun ist er auch krank gewesen! sie ist erst in Venedig krank geworden'
@@ -30,6 +31,7 @@ blocks:
   page: 0006_a2
   first: '[replacés dans le même état:] wo steht das geschrieben? Nicht einmal im Napoleon. Decrete.'
   lines: 2
+  routine: false
 - letter: '1'
   page: 0007_a1
   first: '[le prouvèrent les événemens politiques:] aber so lang er es besessen, besaß er es rechtmäßig u. mit vollem Eigenthumsrecht'

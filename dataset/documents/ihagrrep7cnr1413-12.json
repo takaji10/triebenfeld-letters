@@ -66,6 +66,50 @@
     21
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0022_a2-L12_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    0
+   ],
    "office_lines": [
     21,
     22,
@@ -101,6 +145,43 @@
     21
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0023_a1-L12_02.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
+   "voice_paras": [
+    null,
+    0
+   ],
    "office_lines": [
     21
    ],
@@ -154,6 +235,38 @@
     15
    ],
    "scan": "I_HA_Rep_7_C_Nr_1413_0024_a1-L12_04.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    0
+   ],
    "office_lines": [
     15
    ],

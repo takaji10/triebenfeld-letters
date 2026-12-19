@@ -169,6 +169,19 @@ than where it sits.
   site). A voice that is merely a signature or a date under the writer's own
   text is not a second voice. Italic is not used for voices: it is free for
   what the documents underline.
+  **How a voice is shown, and the writers** (the editor, 2026-12-19, on the mock-up of 2026-12-17):
+  the main text stays plain. Another voice is an indented block under a thin rule in a muted
+  colour (no shading), with a title in small type ending in a colon; a routine mark (a file
+  number, a date, a postage or fee note) is one quiet grey line with no title. The kinds differ in
+  the rule's style as well as its colour (solid, dashed, double, dotted). Titles: "Margin note:",
+  "Receiving office:", "Issuing office:"; for a second hand, **the writer's name where the page gives
+  it** ("Goldbeck's reply:", "Stägemann's reply:") **otherwise "Writer 2:"**, and the same writer
+  keeps the same number throughout a document: whoever writes the main text is writer 1 (never
+  shown), the next hand met is 2, a third is 3, and a hand that returns on a later page has its
+  number again. Each block in a voice file says which: `writer: N`, optionally `title:` and
+  `title_de:`; `routine: true|false` overrides the default (an office block of 24 words or fewer is
+  routine, an issuing office's block always is). Judging that two blocks are one writer is done on
+  the images (same slant, letter forms and ink at the same scale); say so in the unit's notes.
 - **Abbreviations are expanded in square brackets** (the editor, 2026-11-22:
   "Expand S.W. and S.N. in the transcription as well, using square
   brackets. In general, when finding abbreviations, they should be expanded

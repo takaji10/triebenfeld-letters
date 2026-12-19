@@ -400,7 +400,10 @@ def main():
             '#   first: the block\'s first line exactly as it stands in corpus.txt\n'
             '#   lines: how many lines the block has\n')
         body = yaml.safe_dump({'blocks': [{'letter': str(b['letter']), 'page': str(b['page']), 'first': b['first'],
-                                           'lines': int(b['lines'])} for b in blocks]},
+                                           'lines': int(b['lines']),
+                                           # writer, title, title_de and routine stay with the block
+                                           **{k: v for k, v in b.items()
+                                              if k not in ('letter', 'page', 'first', 'lines')}} for b in blocks]},
                               allow_unicode=True, sort_keys=False, width=1000)
         writes[p] = head_c + body
 

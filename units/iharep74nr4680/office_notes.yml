@@ -16,6 +16,7 @@ blocks:
     page: '0006_a2'
     first: '8052.'
     lines: 7
+    routine: false
   - letter: '5'
     page: '0007_a2'
     first: 'Pr: d. 11. Septbr 1817.'

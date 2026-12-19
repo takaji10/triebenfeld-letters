@@ -1072,6 +1072,47 @@ def main():
     else:
         print('  reading guide: every Latin quotation stands in its transcription')
 
+    # ---- set-apart voices (the editor, 2026-12-17) ---------------------------
+    # A voice file (office_notes, margin_notes, hand_notes, issuing_notes) that lists a block the
+    # text no longer has, or more blocks than the English labels, means a second writer or an
+    # office's note running on with the main text. pipeline/review/voice_audit.py has the other,
+    # heuristic checks (marks the files do not list, catchwords); only these two are exact.
+    print('checking the set-apart voices...')
+    sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'review'))
+    import voice_audit as _va
+    _bad = 0
+    for _u in sorted(os.listdir(os.path.join(ROOT, 'units'))):
+        _res = _va.unit_findings(_u)
+        if _res is None:
+            continue
+        for _row in _res[0]:
+            if _row['check'] in ('stale-block', 'label-missing'):
+                fail(f"voices {_u}: {_row['check']}: {_row['detail']}")
+                _bad += 1
+    # A correction of the English that inserts text can apply again at every run of english_forms.py
+    # when a later correction changes what it checks against (Nr. 3705, APP 53/71/0/-/57, 2026-12-19):
+    # the same label and paragraph then stand several times on one page.
+    import re as _re, yaml as _yy
+    _lab = _re.compile(r'^\[(Written by the receiving office|Written in the margin|Written in another hand'
+                       r'|Issuing office|The document continues):\]$')
+    for _f in sorted(os.listdir(os.path.join(ROOT, 'site', '_data', 'translations'))):
+        if not _f.endswith('.yml'):
+            continue
+        _d = _yy.safe_load(open(os.path.join(ROOT, "site", "_data", "translations", _f), encoding="utf-8")) or {}
+        for _s in _d.get('segments') or []:
+            _ps = [x.strip() for x in _re.split(r'\n\s*\n', _s.get('en') or '') if x.strip()]
+            _seen = set()
+            for _i, _p in enumerate(_ps[:-1]):
+                if _lab.match(_p):
+                    if (_p, _ps[_i + 1]) in _seen:
+                        fail(f"voices {_f[:-4]} page {_s.get('page')}: the label {_p} and the paragraph after it "
+                             f"stand twice (a correction of the English applied again?)")
+                        _bad += 1
+                        break
+                    _seen.add((_p, _ps[_i + 1]))
+    if not _bad:
+        print('  every voice block is in the text and labelled in the English, none twice')
+
     # ---- summary ----------------------------------------------------------
     print()
     if failures:

@@ -64,6 +64,29 @@
     4
    ],
    "scan": "III_HA_MdA_III_Nr_12765_0039_a2-L22_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    0,
+    0
+   ],
    "office_lines": [
     3,
     4

@@ -8,6 +8,7 @@ blocks:
   page: 0022_a
   first: 'Taxe 1 rt[?] 8 gg Stempel 1 — 10 gg Mund. — 6.'
   lines: 3
+  routine: true
 - letter: '1'
   page: 0023_a
   first: 'Taxe 8 gg Stempel 6. Mund. 2.'

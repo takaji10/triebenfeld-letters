@@ -68,6 +68,54 @@
     28
    ],
    "scan": "I_HA_Rep_7_C_Nr_3132_0005_a2-L3_01.jpg",
+   "voices": [
+    {
+     "kind": "office",
+     "title": "Receiving office",
+     "title_de": "Empfangende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    null
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
    "office_lines": [
     28
    ],

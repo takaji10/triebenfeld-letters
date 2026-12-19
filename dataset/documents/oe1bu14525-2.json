@@ -128,6 +128,58 @@
     28
    ],
    "scan": "Oe_1_Bu_14525_0007_a2-L2_03.jpg",
+   "voices": [
+    {
+     "kind": "issuing",
+     "title": "Issuing office",
+     "title_de": "Ausstellende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0,
+    0,
+    0,
+    0
+   ],
    "issuing_lines": [
     24,
     25,

@@ -3261,6 +3261,47 @@
     13
    ],
    "scan": "APP_53_17_0_Konin_Gr_145_0715_a2-L1_122.jpg",
+   "voices": [
+    {
+     "kind": "hand",
+     "title": "Ubysz",
+     "title_de": "Ubysz",
+     "writer": 2,
+     "routine": false
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
    "hand_lines": [
     13
    ],

@@ -12,6 +12,16 @@ number S. 3029 of 0006_a2 moved to the office's marks, and the English given its
 second-hand block). To-do items t997 (the sweep of the other holdings) and t998 (how a second writer looks and is named).
 Nothing published.
 
+## 2026-12-19: the writers and the voice display (t998)
+
+How a second writer is shown, as the editor approved it: the main text plain; another voice an indented block under a thin
+coloured rule with a title ending in a colon, "Writer 2:" or the writer's name ("Goldbeck's reply:", "Stägemann's reply:",
+"The King's decision:", "Ubysz:"); routine marks one grey line; "Margin note:", "Receiving office:", "Issuing office:" for the
+other kinds. A writer keeps one number through a document. Built in the German views and the English view, in light and dark;
+the voice files carry `writer`, `title`, `title_de`, `routine`. Nr. 12765 documents 1 and 6 restructured (the office's marks
+separated from Stägemann's reply, whose last three lines were in the main text; one draftsman in document 6). `verify_site.py`
+fails on a voice block the English does not label. Nothing published.
+
 ## 2026-12-17: the last audit rows, and a fifth set-apart kind
 
 The audit now raises no row. A new kind, `issuing_notes.yml` ("Issuing office", the editor's word), in the

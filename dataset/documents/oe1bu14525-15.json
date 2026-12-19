@@ -149,6 +149,46 @@
     20
    ],
    "scan": "Oe_1_Bu_14525_0062_a2-L15_03.jpg",
+   "voices": [
+    {
+     "kind": "issuing",
+     "title": "Issuing office",
+     "title_de": "Ausstellende Behörde",
+     "writer": null,
+     "routine": true
+    }
+   ],
+   "voice_lines": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
+   "voice_paras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    0
+   ],
    "issuing_lines": [
     20
    ],
