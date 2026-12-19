@@ -659,12 +659,33 @@ def main():
                 if l.get('place') and l['place'] not in gaz_slugs:
                     fail(f"map {slug}: label {l['id']} names {l['place']}, "
                          'which the gazetteer does not carry')
-            list_page = os.path.join(SITE, 'maps', 'index.html')
-            if os.path.isfile(list_page):
-                with io.open(list_page, encoding='utf-8') as f:
-                    lp = html.unescape(f.read())
-                if (m.get('cited_as') or '') not in lp:
-                    fail(f'maps: /maps/ does not carry {slug}')
+            # a map stands on the Maps page; a plan stands in the plans index and on the page of every place it
+            # shows (the editor, 2026-12-19); a plan with on_maps_page: true stands on the Maps page too
+            if m.get('on_maps_page'):
+                list_page = os.path.join(SITE, 'maps', 'index.html')
+                if os.path.isfile(list_page):
+                    with io.open(list_page, encoding='utf-8') as f:
+                        lp = html.unescape(f.read())
+                    if (m.get('cited_as') or '') not in lp:
+                        fail(f'maps: /maps/ does not carry {slug}')
+            if m.get('collection') == 'plan':
+                for base_dir, idx in (('maps', 'plans'), (os.path.join('de', 'karten'), 'plaene')):
+                    pp = os.path.join(SITE, base_dir, idx, 'index.html')
+                    if not os.path.isfile(pp):
+                        fail(f'plans: no plans index at {base_dir}/{idx}/')
+                        continue
+                    with io.open(pp, encoding='utf-8') as f:
+                        if (m.get('cited_as') or '') not in html.unescape(f.read()):
+                            fail(f'plans: the plans index {base_dir}/{idx}/ does not carry {slug}')
+                for ps in (m.get('subject') or []):
+                    for place_base in ('places', os.path.join('de', 'orte')):
+                        pp = os.path.join(SITE, place_base, ps, 'index.html')
+                        if not os.path.isfile(pp):
+                            fail(f'plans: {slug} shows {ps}, which has no page {place_base}/{ps}/')
+                            continue
+                        with io.open(pp, encoding='utf-8') as f:
+                            if (m.get('cited_as') or '') not in html.unescape(f.read()):
+                                fail(f'plans: the page {place_base}/{ps}/ does not carry the plan {slug}')
         # the gazetteer's side: every map an entry names is in the register,
         # and every label it names is on that map
         gz_dir = os.path.join(ROOT, 'reference', 'gazetteer')

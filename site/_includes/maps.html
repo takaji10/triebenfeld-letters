@@ -13,9 +13,12 @@
   <h1>{{ t.maps_h1 }}</h1>
 </div>
 
+<p class="plans-pointer">{{ t.maps_plans_link_pre }} <a href="{{ u_maps | append: t.plans_path | relative_url }}">{{ t.maps_plans_link }}</a>.</p>
+
 {% include browse.html kind="maps" list=true %}
 <div class="sources">
-  {% for m in site.data.maps_list %}
+  {% assign maps_on_page = site.data.maps_list | where: "on_maps_page", true %}
+  {% for m in maps_on_page %}
     {%- capture m_page -%}{{ u_maps }}{{ m.slug }}/{%- endcapture -%}
     {%- capture m_alt -%}{{ t.alt_map | replace: '%s', m.cited_as }}{%- endcapture -%}
     {%- if lang == 'de' -%}

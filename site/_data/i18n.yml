@@ -190,6 +190,15 @@ en:
   map_street: Map
   maps_eyebrow: Maps
   maps_h1: Maps
+  maps_plans_link_pre: Plans of single villages, estates, fields and boundaries are on the pages of the places they show, and all together in the
+  maps_plans_link: plans index
+  plans_path: plans/
+  plans_eyebrow: Plans
+  plans_h1: Plans
+  plans_intro: "A map shows a district with many place names; a plan shows one village, estate, field or boundary, usually drawn when land was surveyed, divided or given to peasants. Each plan stands on the page of the place it shows; here they are together, by place. A plan that shows two places stands under both."
+  plans_back: The Maps page
+  plans_shows: Shows
+  place_plans_h2: Plans of this place
   maps_places_marked: places marked
   alt_map: Map %s
   map_citation_h2: The map
@@ -754,6 +763,15 @@ de:
   map_street: Karte
   maps_eyebrow: Karten
   maps_h1: Karten
+  maps_plans_link_pre: Pläne einzelner Dörfer, Güter, Felder und Grenzen stehen auf den Seiten der Orte, die sie zeigen, und gesammelt im
+  maps_plans_link: Planverzeichnis
+  plans_path: plaene/
+  plans_eyebrow: Pläne
+  plans_h1: Pläne
+  plans_intro: "Eine Karte zeigt einen Landstrich mit vielen Ortsnamen; ein Plan zeigt ein einzelnes Dorf, Gut, Feld oder eine Grenze, meist gezeichnet, wenn Land vermessen, geteilt oder an Bauern übergeben wurde. Jeder Plan steht auf der Seite des Ortes, den er zeigt; hier sind sie nach Orten geordnet beisammen. Ein Plan, der zwei Orte zeigt, steht unter beiden."
+  plans_back: Zur Kartenseite
+  plans_shows: Zeigt
+  place_plans_h2: Pläne dieses Ortes
   maps_places_marked: bezeichnete Orte
   alt_map: Karte %s
   map_citation_h2: Die Karte

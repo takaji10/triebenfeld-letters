@@ -84,11 +84,17 @@ KIND_EN = {
     'estate': 'Estate plan', 'parish': 'Parish map', 'regional': 'Regional map',
     'topographic': 'Topographic map', 'military': 'Military map',
     'town': 'Town plan', 'sketch': 'Sketch map', 'atlas': 'Atlas',
+    'allotment': 'Allotment plan', 'colony-plan': 'Colony plan', 'village-plan': 'Village plan',
+    'pasture': 'Pasture plan', 'meadow': 'Meadow plan', 'forest-plan': 'Forest plan',
+    'boundary': 'Boundary map', 'survey': 'Survey plan',
 }
 KIND_DE = {
     'estate': 'Gutsplan', 'parish': 'Pfarrkarte', 'regional': 'Regionalkarte',
     'topographic': 'Topographische Karte', 'military': 'Militärkarte',
     'town': 'Stadtplan', 'sketch': 'Skizze', 'atlas': 'Atlas',
+    'allotment': 'Zuteilungsplan', 'colony-plan': 'Kolonieplan', 'village-plan': 'Dorfplan',
+    'pasture': 'Weideplan', 'meadow': 'Wiesenplan', 'forest-plan': 'Waldplan',
+    'boundary': 'Grenzkarte', 'survey': 'Vermessungsplan',
 }
 
 
@@ -164,7 +170,8 @@ def main():
     out_maps = {}
     for key, m in sorted(in_project.items()):
         where = f'map {key}'
-        labels_y = read_yaml(os.path.join(MAPS_DIR, key, 'labels.yml'))
+        _lp = os.path.join(MAPS_DIR, key, 'labels.yml')
+        labels_y = read_yaml(_lp) if os.path.isfile(_lp) else {'labels': []}    # a plan need not be marked (the editor, 2026-12-19)
         positions_p = os.path.join(MAPS_DIR, key, 'positions.yml')
         pos, rms = {}, None
         if os.path.isfile(positions_p):
@@ -231,6 +238,13 @@ def main():
             'kind': kind,
             'kind_en': KIND_EN.get(kind, kind),
             'kind_de': KIND_DE.get(kind, kind),
+            # a map shows an area with many place names and stands on the Maps page; a plan shows one
+            # village, estate, field or boundary and stands on the page of the place it shows and in the
+            # plans index; a plan with on_maps_page: true stands on the Maps page too (the editor, 2026-12-19)
+            'collection': m.get('collection') or 'map',
+            'on_maps_page': (m.get('collection') or 'map') == 'map' or bool(m.get('on_maps_page')),
+            'subject': list(m.get('subject') or []),
+            'subject_places': [{'slug': s, 'name': headings.get(s) or s} for s in (m.get('subject') or [])],
             'holder': m.get('holder'),
             'reference': m.get('reference'),
             'url': m.get('url'),
@@ -377,7 +391,25 @@ def main():
             'maker': m['maker'], 'holder': m['holder'],
             'reference': m['reference'], 'n_places': m['n_places'],
             'thumb': thumb,
+            'collection': m['collection'], 'on_maps_page': m['on_maps_page'],
+            'subject': m['subject'],
         })
+
+    # The plans (collection: plan): on the page of every place they show (the same cards as the Maps page),
+    # and in the plans index, grouped by place.
+    place_plans, by_place = {}, {}
+    for card in out_list:
+        if card['collection'] != 'plan':
+            continue
+        if not card['subject']:
+            die(f'plan {card["slug"]}: no `subject` (the gazetteer place it shows) in reference/maps.yml')
+        for ps in card['subject']:
+            if ps not in gaz:
+                die(f'plan {card["slug"]}: the subject {ps!r} is not in the gazetteer')
+            place_plans.setdefault(ps, []).append(card)
+    for ps, cards in place_plans.items():
+        by_place[ps] = {'place': ps, 'name': headings.get(ps) or ps, 'plans': cards}
+    plans_by_place = sorted(by_place.values(), key=lambda e: ' '.join((e['name'] or '').lower().split()))
 
     # The place side (docs/MAPS_SITE_PLAN.md, section 4): per place, the
     # maps that show it, the appearances in date order, absent items
@@ -447,6 +479,14 @@ def main():
     write_data(os.path.join(SITE, '_data', 'maps_list.yml'),
                gen + '# The Maps page\'s cards, by date '
                      '(docs/MAPS_SITE_PLAN.md, section 2).\n', out_list)
+    write_data(os.path.join(SITE, '_data', 'place_plans.yml'),
+               gen + '# Per place of the gazetteer: the plans that show it (collection: plan; their `subject` in\n'
+                     '# reference/maps.yml), the cards of the place page\'s "Plans of this place".\n',
+               {ps: cards for ps, cards in sorted(place_plans.items())})
+    write_data(os.path.join(SITE, '_data', 'plans_by_place.yml'),
+               gen + '# The plans index (/maps/plans/): the places that have plans, each with its plans by date;\n'
+                     '# a plan that shows two places stands under both.\n',
+               plans_by_place)
     write_data(os.path.join(SITE, '_data', 'place_maps.yml'),
                gen + '# Per place of the gazetteer: the maps that show it, '
                      'the appearances in date\n# order; absent items are not '

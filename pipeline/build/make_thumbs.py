@@ -180,16 +180,31 @@ def maps(expected):
             continue
         base = m['tiles'].rsplit('/info.json', 1)[0]
         # the scale factors and the tile size, from the service itself
+        # A map whose tiles are cut but not yet published (the plans of 2026-12-19) is read from the local tile
+        # repository, which is what will be published.
+        local = None
         try:
-            with urllib.request.urlopen(m['tiles'], timeout=60) as r:
-                info = json.load(r)
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'maps'))
+            from common import maps_repo
+            local = os.path.join(str(maps_repo(key)), key)
+        except Exception:
+            local = None
+        try:
+            try:
+                with urllib.request.urlopen(m['tiles'], timeout=60) as r:
+                    info = json.load(r)
+            except Exception:
+                if not (local and os.path.isfile(os.path.join(local, 'info.json'))):
+                    raise
+                with open(os.path.join(local, 'info.json'), encoding='utf-8') as lf:
+                    info = json.load(lf)
             tile_w = (info.get('tiles') or [{}])[0].get('width') or 512
             sfs = sorted((info.get('tiles') or [{}])[0].get('scaleFactors')
                          or [1, 2, 4, 8, 16, 32])
         except Exception as e:
             print(f'map {key}: the tiles\' info.json did not load ({e}), no thumb')
             continue
-        w, h = m['width'], m['height']
+        w, h = info.get("width") or m["width"], info.get("height") or m["height"]
         fit = [sf for sf in sfs
                if -(-w // sf) <= tile_w and -(-h // sf) <= tile_w]
         if not fit:
@@ -198,13 +213,20 @@ def maps(expected):
         sf = fit[0]
         cw, ch = -(-w // sf), -(-h // sf)
         url = f'{base}/full/{cw},{ch}/0/default.jpg'
+        content = None
         try:
             r = requests.get(url, timeout=60)
+            if r.status_code == 200 and 'jpeg' in r.headers.get('content-type', ''):
+                content = r.content
         except Exception as e:
-            print(f'map {key}: the tiles did not answer ({e}), no thumb')
-            continue
-        if r.status_code != 200 or 'jpeg' not in r.headers.get('content-type', ''):
-            print(f'map {key}: the tiles served no whole map ({r.status_code}), no thumb')
+            print(f'map {key}: the tiles did not answer ({e})')
+        if content is None and local:
+            lp = os.path.join(local, 'full', f'{cw},{ch}', '0', 'default.jpg')
+            if os.path.isfile(lp):
+                with open(lp, 'rb') as lf:
+                    content = lf.read()
+        if content is None:
+            print(f'map {key}: the tiles served no whole map, no thumb')
             continue
         count += 1
         dst = os.path.join(THUMBS, f'map-{key}.jpg')
@@ -217,10 +239,10 @@ def maps(expected):
         same = False
         if os.path.isfile(dst):
             with open(dst, 'rb') as fb:
-                same = fb.read() == r.content
+                same = fb.read() == content
         if FORCE or not same:
             with open(dst, 'wb') as fb:
-                fb.write(r.content)
+                fb.write(content)
             made += 1
     return made, count
 

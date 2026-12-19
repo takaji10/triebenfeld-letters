@@ -1,0 +1,11 @@
+{%- comment -%}
+  The plans of the place (the editor, 2026-12-19): the plans whose `subject` names the place, as the same cards
+  as the Maps page. Data: site/_data/place_plans.yml (pipeline/maps/map_pages.py).
+{%- endcomment -%}
+{%- assign pp = site.data.place_plans[page.place] -%}
+{%- if pp and pp.size > 0 %}
+<section class="place-plans" id="place-plans">
+  <h2>{{ t.place_plans_h2 }} ({{ pp.size }})</h2>
+  {% include plan-cards.html plans=pp prefix="plan-" %}
+</section>
+{%- endif %}

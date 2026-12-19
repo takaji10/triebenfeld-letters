@@ -13,6 +13,10 @@ ams1962:
   kind: military
   kind_en: Military map
   kind_de: Militärkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: null
   reference: Series M751, Sheet 2722 II
   url: http://igrek.amzp.pl/11764582
@@ -2743,6 +2747,10 @@ bildplan1944:
   kind: topographic
   kind_en: Topographic map
   kind_de: Topographische Karte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: null
   reference: null
   url: null
@@ -2821,6 +2829,10 @@ blaeu1665:
   kind: atlas
   kind_en: Atlas
   kind_de: Atlas
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Universiteitsbibliotheek Utrecht
   reference: 'Blaeus grooten atlas, oft werelt-beschryving, in welcke ''t aerdryck, de zee, en hemel,
     wort vertoont en beschreven: eerste deel des aerdkloots-beschryving, inhoudende de afbeeldingen en
@@ -2915,6 +2927,75 @@ blaeu1665:
     n: null
     skipped: false
   orig_lang: pl
+chrusciki1869:
+  slug: chrusciki1869
+  cited_as: Chruściki 1869
+  title: Plan kolonii Adelchov, sostajscej v Kalisskoj gubernii, Slupeckago uezda, gminy Emiliengajm
+  title_en: Plan of the colony Adelchov [Adelhof, now Chruściki], Kalisz governorate, Słupca uezd, gmina
+    Emilienheim
+  title_de: null
+  maker: null
+  scale: null
+  year: 1869
+  kind: colony-plan
+  kind_en: Colony plan
+  kind_de: Kolonieplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - chrusciki
+  subject_places:
+  - slug: chrusciki
+    name: Kolonia Adelhof (Chruściki)
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9941
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29705913
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/chrusciki1869/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3396
+  height: 2129
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+chrusciki1873:
+  slug: chrusciki1873
+  cited_as: Chruściki 1873
+  title: Kopija. Plan zemel postupivsich v sobstvennost krestjan selenija Adelchov, Kalisskoj gubernii,
+    Slupeckago uezda, gminy Emiliengajm
+  title_en: Copy. Plan of the lands that passed into the ownership of the peasants of the village of Adelchov
+    [Adelhof, now Chruściki], Kalisz governorate, Słupca uezd, gmina Emilienheim
+  title_de: null
+  maker: null
+  scale: null
+  year: 1873
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - chrusciki
+  subject_places:
+  - slug: chrusciki
+    name: Kolonia Adelhof (Chruściki)
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9940
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29705896
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/chrusciki1873/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3260
+  height: 3006
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 chrzanowski1859:
   slug: chrzanowski1859
   cited_as: Chrzanowski 1859
@@ -2927,6 +3008,10 @@ chrzanowski1859:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: null
   reference: null
   url: https://igrek.amzp.pl/details.php?id=11766975
@@ -4383,6 +4468,10 @@ colberg1827:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Biblioteka Narodowa, Warsaw
   reference: ZZK 0.253
   url: https://polona.pl/item-view/328c103c-95e6-4d38-896e-733f1db7ea02?page=13
@@ -4891,6 +4980,212 @@ colberg1827:
     n: null
     skipped: false
   orig_lang: pl
+drzewce1868:
+  slug: drzewce1868
+  cited_as: Drzewce 1868
+  title: Kopija plana krestijanskich pastbisc selenija Drzevce, Kalisskoj gubernii, Slupeckago uezda,
+    gminy Emiliengejm
+  title_en: Copy of the plan of the peasant pastures of the village of Drzewce, Kalisz governorate, Słupca
+    uezd, gmina Emilienheim
+  title_de: null
+  maker: null
+  scale: null
+  year: 1868
+  kind: pasture
+  kind_en: Pasture plan
+  kind_de: Weideplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - drzewce
+  subject_places:
+  - slug: drzewce
+    name: Drzewce
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9986
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/30152115
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/drzewce1868/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3408
+  height: 2632
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+drzewce1890a:
+  slug: drzewce1890a
+  cited_as: Drzewce 1890a
+  title: Plan łąki zwanej ”Malinice” należącej do dóbr Drzewce, w gubernii Kaliskiej, powiecie Słupeckim
+    położonych
+  title_en: Plan of the meadow called "Malinice", belonging to the estate of Drzewce, Kalisz governorate,
+    Słupca uezd
+  title_de: null
+  maker: null
+  scale: null
+  year: 1890
+  kind: meadow
+  kind_en: Meadow plan
+  kind_de: Wiesenplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - drzewce
+  subject_places:
+  - slug: drzewce
+    name: Drzewce
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9984
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29715786
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/drzewce1890a/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3424
+  height: 2590
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+drzewce1890b:
+  slug: drzewce1890b
+  cited_as: Drzewce 1890b
+  title: Plan selenija Drzevce, Kalisskoj gubernii, Slupeckago uezda, gminy Emiliengajm
+  title_en: Plan of the village of Drzewce, Kalisz governorate, Słupca uezd, gmina Emilienheim
+  title_de: null
+  maker: null
+  scale: null
+  year: 1890
+  kind: village-plan
+  kind_en: Village plan
+  kind_de: Dorfplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - drzewce
+  subject_places:
+  - slug: drzewce
+    name: Drzewce
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9985
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29716241
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/drzewce1890b/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3428
+  height: 2149
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+drzewce1900a:
+  slug: drzewce1900a
+  cited_as: Drzewce 1900a
+  title: Plan zemel priobretaemych tovariscestvom krestjan selenija Drzevce, Kalisskoj gubernii, Slupeckago
+    uezda
+  title_en: Plan of the lands acquired by the partnership of peasants of the village of Drzewce, Kalisz
+    governorate, Słupca uezd
+  title_de: null
+  maker: null
+  scale: null
+  year: 1900
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - drzewce
+  subject_places:
+  - slug: drzewce
+    name: Drzewce
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9982
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29715692
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/drzewce1900a/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 4248
+  height: 2560
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+drzewce1900b:
+  slug: drzewce1900b
+  cited_as: Drzewce 1900b
+  title: Plan zemel postupivsich v sobstvennost krestjan selenija Drzevce, Kalisskoj gubernii, Slupeckago
+    uezda, gminy Olesnica
+  title_en: Plan of the lands that passed into the ownership of the peasants of the village of Drzewce,
+    Kalisz governorate, Słupca uezd, gmina Oleśnica
+  title_de: null
+  maker: null
+  scale: null
+  year: 1900
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - drzewce
+  subject_places:
+  - slug: drzewce
+    name: Drzewce
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9983
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29715735
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/drzewce1900b/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3325
+  height: 3238
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+garbin1896:
+  slug: garbin1896
+  cited_as: Garbin 1896
+  title: Plan prodannago lesa Garbin v imenii Trombcin, Slupeckago uezda, Kalisskoj gubernii
+  title_en: Plan of the sold forest Garbin in the estate of Trąbczyn, Słupca uezd, Kalisz governorate
+  title_de: null
+  maker: null
+  scale: null
+  year: 1896
+  kind: forest-plan
+  kind_en: Forest plan
+  kind_de: Waldplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - garbin
+  subject_places:
+  - slug: garbin
+    name: Garbin
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10176
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29773766
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/garbin1896/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 4863
+  height: 3275
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 gilly1802:
   slug: gilly1802
   cited_as: Gilly 1802
@@ -4903,6 +5198,10 @@ gilly1802:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/6-1
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17930457
@@ -6347,6 +6646,76 @@ gilly1802:
     n: null
     skipped: false
   orig_lang: pl
+gradzyn1872a:
+  slug: gradzyn1872a
+  cited_as: Grądzeń 1872a
+  title: Plan zemel postupivsich v sobstvennost krestjan selenija Grondzeń, v Kalisskoj gubernii, Slupeckom
+    uezde, gminie Emiliengajm, po dobrovolnoj sdelke ot 7 nojabrja 1872 goda
+  title_en: Plan of the lands that passed into the ownership of the peasants of the village of Grądzeń,
+    by voluntary deal of 7 November 1872, Kalisz governorate, Słupca uezd, gmina Emilienheim
+  title_de: null
+  maker: null
+  scale: null
+  year: 1872
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - gradzyn
+  subject_places:
+  - slug: gradzyn
+    name: Grądzeń
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9995
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29717764
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/gradzyn1872a/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3436
+  height: 2564
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+gradzyn1872b:
+  slug: gradzyn1872b
+  cited_as: Grądzeń 1872b
+  title: Plan zemel postupivsich v sobstvennost krestjan selenija Grondzeń, v Kalisskoj gubernii, Slupeckom
+    uezde, gminie Emiliengajm, po dobrovolnoj sdelke ot 7 nojabrja 1872 goda
+  title_en: Plan of the lands that passed into the ownership of the peasants of the village of Grądzeń,
+    by voluntary deal of 7 November 1872, Kalisz governorate, Słupca uezd, gmina Emilienheim
+  title_de: null
+  maker: null
+  scale: null
+  year: 1872
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - gradzyn
+  subject_places:
+  - slug: gradzyn
+    name: Grądzeń
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/9995
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29717764
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/gradzyn1872b/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3432
+  height: 3098
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 hohensalza1942:
   slug: hohensalza1942
   cited_as: Hohensalza 1942
@@ -6359,6 +6728,10 @@ hohensalza1942:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Geheimes Staatsarchiv Preußischer Kulturbesitz, Berlin (GStA PK)
   reference: 'XI. HA, AKS, E, Nr. 51545 (Konin: Landkreis, Katasteramt, 1942)'
   url: https://archive.spk-berlin.de/actaproweb/document/Vz_2e2f7c32-1ea6-4d2f-8fd1-a36c3a72af7e
@@ -7893,6 +8266,16 @@ hollring1804:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - pyzdry
+  - gradzyn
+  subject_places:
+  - slug: pyzdry
+    name: Pyzdry
+  - slug: gradzyn
+    name: Grądzeń
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: '1/402/0/-/122-27 (the editor''s unit; the scan file on J: is 1_402_0_0_388-14_0001.jpg)'
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17927583
@@ -7985,6 +8368,183 @@ hollring1804:
     n: null
     skipped: false
   orig_lang: pl
+kopojno1869:
+  slug: kopojno1869
+  cited_as: Kopojno 1869
+  title: Kopija. Plan krestjanskich nadelov selenija Kopojno, Kalisskoj gubernii, Slupeckago uezda, gminy
+    Emiliengajm
+  title_en: Copy. Plan of the peasant allotments of the village of Kopojno, Kalisz governorate, Słupca
+    uezd, gmina Emilienheim
+  title_de: null
+  maker: null
+  scale: null
+  year: 1869
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - kopojno
+  subject_places:
+  - slug: kopojno
+    name: Kopojno
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10032
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727977
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/kopojno1869/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3501
+  height: 5293
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+kopojno1910a:
+  slug: kopojno1910a
+  cited_as: Kopojno 1910a
+  title: Plan pastbisca postupivsago po objazatelnomu razdelu v sobstvennost krestjan selenija Kopojno,
+    Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica
+  title_en: Plan of a pasture that passed into the ownership of the peasants of the village of Kopojno
+    by compulsory division, Kalisz governorate, Słupca uezd, gmina Oleśnica
+  title_de: null
+  maker: null
+  scale: null
+  year: 1910
+  kind: pasture
+  kind_en: Pasture plan
+  kind_de: Weideplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - kopojno
+  subject_places:
+  - slug: kopojno
+    name: Kopojno
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10030
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727942
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/kopojno1910a/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3424
+  height: 2636
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+kopojno1910b:
+  slug: kopojno1910b
+  cited_as: Kopojno 1910b
+  title: Plan pastbisca postupivsago po objazatelnomu razdelu v sobstvennost krestjan selenija Kopojno,
+    Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica
+  title_en: Plan of a pasture that passed into the ownership of the peasants of the village of Kopojno
+    by compulsory division, Kalisz governorate, Słupca uezd, gmina Oleśnica
+  title_de: null
+  maker: null
+  scale: null
+  year: 1910
+  kind: pasture
+  kind_en: Pasture plan
+  kind_de: Weideplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - kopojno
+  subject_places:
+  - slug: kopojno
+    name: Kopojno
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10030
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727942
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/kopojno1910b/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 2633
+  height: 3419
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+kopojno1910c:
+  slug: kopojno1910c
+  cited_as: Kopojno 1910c
+  title: Kopija. Plan zemel postupivsich v sobstvennost krestjan selenija Kopojno, Kalisskoj gubernii,
+    Slupeckago uezda gminy Olesnica, po dobrovolnoj sdelke zakljucennoj 22 I 1910 goda za obmen casti
+    osnovnago nadela
+  title_en: Copy. Plan of the lands that passed into the ownership of the peasants of the village of Kopojno,
+    gmina Oleśnica, by the voluntary deal concluded on 22 January 1910 in exchange for part of the basic
+    allotment
+  title_de: null
+  maker: null
+  scale: null
+  year: 1910
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - kopojno
+  subject_places:
+  - slug: kopojno
+    name: Kopojno
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10031
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29727956
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/kopojno1910c/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3436
+  height: 2525
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+koszelewskalaka1876:
+  slug: koszelewskalaka1876
+  cited_as: Koszelewska Łąka 1876
+  title: Plan zemel postupivsich v sobstvennost krestjan selenija Koselevskaja Lonka, Kalisskoj gubernii,
+    Slupeckago uezda, gminy Trombcinskoj
+  title_en: Plan of the lands that passed into the ownership of the peasants of the village of Koszelewska
+    Łąka, Kalisz governorate, Słupca uezd, gmina Trąbczyn
+  title_de: null
+  maker: null
+  scale: null
+  year: 1876
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - koszelewska-laka
+  subject_places:
+  - slug: koszelewska-laka
+    name: Koszelewska Łąka
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10036
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29728503
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/koszelewskalaka1876/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3464
+  height: 3402
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 kozlowski1861:
   slug: kozlowski1861
   cited_as: Kozłowski 1861
@@ -7999,6 +8559,13 @@ kozlowski1861:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: true
+  subject:
+  - trabczyn
+  subject_places:
+  - slug: trabczyn
+    name: Trąbczyn
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: 1/402/0/-/536-23
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/24675961
@@ -9110,6 +9677,13 @@ krolikow1800:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - lukom
+  subject_places:
+  - slug: lukom
+    name: Łukom
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/127-12
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17927680
@@ -9176,6 +9750,41 @@ krolikow1800:
     n: null
     skipped: false
   orig_lang: pl
+lazinsk1876:
+  slug: lazinsk1876
+  cited_as: Łazińsk 1876
+  title: Plan zemel postupivsich v sobstvennost krestjan kolonii Laziniskoj, Trombcinskoj gminy, Slupeckago
+    uezda, Kalisskoj gubernii
+  title_en: Plan of the lands that passed into the ownership of the peasants of the colony Łazińsk, gmina
+    Trąbczyn, Słupca uezd, Kalisz governorate
+  title_de: null
+  maker: null
+  scale: null
+  year: 1876
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: true
+  subject:
+  - lazinskie-oledry
+  subject_places:
+  - slug: lazinskie-oledry
+    name: Łazińskie Olędry
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10063
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29733594
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/lazinsk1876/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3033
+  height: 3236
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 lukom1766:
   slug: lukom1766
   cited_as: Łukom 1766
@@ -9188,6 +9797,13 @@ lukom1766:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - lukom
+  subject_places:
+  - slug: lukom
+    name: Łukom
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/407/0/-/283, sheet 29
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17930967
@@ -9508,6 +10124,10 @@ mapadrogi1890:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/491-93
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/24675160
@@ -10576,6 +11196,10 @@ messtischblatt1940:
   kind: topographic
   kind_en: Topographic map
   kind_de: Topographische Karte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: M.top.25-1578 (Zagorow) and the sheets' own signatures
   url: http://igrek.amzp.pl/details.php?id=11812119
@@ -13748,6 +14372,13 @@ pambo1803:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - lukom
+  subject_places:
+  - slug: lukom
+    name: Łukom
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/306-30, Warsaw, Poland. Map
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/24666683
@@ -13855,6 +14486,13 @@ pelzucki1896:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: true
+  subject:
+  - lazinskie-oledry
+  subject_places:
+  - slug: lazinskie-oledry
+    name: Łazińskie Olędry
   holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
   reference: AN-4456
   url: null
@@ -19053,6 +19691,13 @@ pelzucki1901:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: true
+  subject:
+  - trabczyn
+  subject_places:
+  - slug: trabczyn
+    name: Trąbczyn
   holder: Archiwum Państwowe w Łodzi (APŁ)
   reference: 39/98/0/-/10091
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29753971
@@ -19159,6 +19804,10 @@ perthees1798:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/403/0/-/AK 102
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17930928
@@ -20043,6 +20692,10 @@ reymann1834:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Biblioteka Narodowa, Warsaw
   reference: Sygn. ZZK S-5 070 A, sheet 283 (96) Peisern (the file's own name; ca. 1850)
   url: https://polona.pl/item-view/52ab5bbc-6137-4c2d-9e24-b429885ecd37?page=0
@@ -21525,6 +22178,10 @@ richter1843:
   kind: topographic
   kind_en: Topographic map
   kind_de: Topographische Karte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: Sygn. M.Pol. 47, Kol. I, Sek. II-III
   url: null
@@ -23735,6 +24392,10 @@ slupca1957:
   kind: topographic
   kind_en: Topographic map
   kind_de: Topographische Karte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: 53/992/0/2/M.p.502_1_4
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1253257
@@ -25569,6 +26230,181 @@ slupca1957:
     n: null
     skipped: false
   orig_lang: pl
+swiatniki1893a:
+  slug: swiatniki1893a
+  cited_as: Świątniki 1893a
+  title: List I. Kopija okrużnoj meżi plana zemel postupivsich v sobstvennost krestjan selenija Sviontniki,
+    Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica
+  title_en: Sheet I. Copy of the circuit boundary of the plan of the lands that passed into the ownership
+    of the peasants of the village of Świątniki, Kalisz governorate, Słupca uezd, gmina Oleśnica
+  title_de: null
+  maker: null
+  scale: null
+  year: 1893
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - swiatniki
+  subject_places:
+  - slug: swiatniki
+    name: Świątniki
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10170
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770430
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893a/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3256
+  height: 2672
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+swiatniki1893b:
+  slug: swiatniki1893b
+  cited_as: Świątniki 1893b
+  title: List I. Kopija okrużnoj meżi plana zemel postupivsich v sobstvennost krestjan selenija Sviontniki,
+    Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica
+  title_en: Sheet II. Copy of the circuit boundary of the plan of the lands that passed into the ownership
+    of the peasants of the village of Świątniki, Kalisz governorate, Słupca uezd, gmina Oleśnica
+  title_de: null
+  maker: null
+  scale: null
+  year: 1893
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - swiatniki
+  subject_places:
+  - slug: swiatniki
+    name: Świątniki
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10170
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770430
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893b/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3424
+  height: 2791
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+swiatniki1893c:
+  slug: swiatniki1893c
+  cited_as: Świątniki 1893c
+  title: List I. Kopija okrużnoj meżi plana zemel postupivsich v sobstvennost krestjan selenija Sviontniki,
+    Kalisskoj gubernii, Slupeckago uezda, gminy Olesnica
+  title_en: Sheet III. Copy of the circuit boundary of the plan of the lands that passed into the ownership
+    of the peasants of the village of Świątniki, Kalisz governorate, Słupca uezd, gmina Oleśnica
+  title_de: null
+  maker: null
+  scale: null
+  year: 1893
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - swiatniki
+  subject_places:
+  - slug: swiatniki
+    name: Świątniki
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10170
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770430
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893c/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3436
+  height: 2855
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+swiatniki1900a:
+  slug: swiatniki1900a
+  cited_as: Świątniki 1900a
+  title: Kopija. Plan zemel postupivsich v sobstvennost krestjan po dobrovolnoj sdelke selenija Sviontniki,
+    gminy Olesnica, Slupeckago uezda, Kalisskoj gubernii
+  title_en: Copy. Plan of the lands that passed into the ownership of the peasants of the village of Świątniki
+    by voluntary deal, gmina Oleśnica, Słupca uezd, Kalisz governorate
+  title_de: null
+  maker: null
+  scale: null
+  year: 1900
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - swiatniki
+  subject_places:
+  - slug: swiatniki
+    name: Świątniki
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10168
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770372
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/swiatniki1900a/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3436
+  height: 2881
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+swiatniki1900b:
+  slug: swiatniki1900b
+  cited_as: Świątniki 1900b
+  title: Plan granic zemel postupivsich v sobstvennost krestjan po dobrovolnoj sdelke selenija Sviontniki,
+    gminy Olesnica, Slupeckago uezda, Kalisskoj gubernii
+  title_en: Plan of the boundaries of the lands that passed into the ownership of the peasants of the
+    village of Świątniki by voluntary deal, gmina Oleśnica, Słupca uezd, Kalisz governorate
+  title_de: null
+  maker: null
+  scale: null
+  year: 1900
+  kind: allotment
+  kind_en: Allotment plan
+  kind_de: Zuteilungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - swiatniki
+  subject_places:
+  - slug: swiatniki
+    name: Świątniki
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10169
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29770379
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/swiatniki1900b/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3432
+  height: 2375
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 trabczyn1790:
   slug: trabczyn1790
   cited_as: Trąbczyn 1790
@@ -25583,6 +26419,10 @@ trabczyn1790:
   kind: sketch
   kind_en: Sketch map
   kind_de: Skizze
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: V. I. Vernadsky National Library of Ukraine, Kyiv
   reference: Sygn. 5975 (V), vol. 5, p. 131 (image 263)
   url: https://irbis-nbuv.gov.ua/dlib/item/0003565
@@ -26001,6 +26841,10 @@ trojwiorstowki1880:
   kind: military
   kind_en: Military map
   kind_de: Militärkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: null
   reference: 'Râd XVII List D (Mapster 1761425, Archiwum Map WIG); the series: Library of Congress, LCCN
     2017588176, G7010 s126 .R8'
@@ -28082,6 +28926,10 @@ trojwiorstowkiloc:
   kind: military
   kind_en: Military map
   kind_de: Militärkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Library of Congress, Geography and Map Division, Washington, D.C.
   reference: G7010 s126 .R8; LCCN 2017588176; set 'Russia 1:126 000; Sheets 1001-1500', image 406 (file
     cs001342)
@@ -30423,6 +31271,10 @@ vonpfau1770:
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/447/0/-/658
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17946716
@@ -31141,6 +31993,39 @@ vonpfau1770:
     n: null
     skipped: false
   orig_lang: pl
+wlodzimirow1896:
+  slug: wlodzimirow1896
+  cited_as: Włodzimirów 1896
+  title: Plan zemel folwarka Vlodzimirov, gminy Trombcin, Slupeckago uezda, Kalisskoj gubernii
+  title_en: Plan of the lands of the folwark Włodzimirów, gmina Trąbczyn, Słupca uezd, Kalisz governorate
+  title_de: null
+  maker: null
+  scale: null
+  year: 1896
+  kind: estate
+  kind_en: Estate plan
+  kind_de: Gutsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - wlodzimirow
+  subject_places:
+  - slug: wlodzimirow
+    name: Włodzimirów
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10196
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29785846
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/wlodzimirow1896/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3452
+  height: 2504
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 wreschen1901:
   slug: wreschen1901
   cited_as: Wreschen 1901
@@ -31153,6 +32038,10 @@ wreschen1901:
   kind: topographic
   kind_en: Topographic map
   kind_de: Topographische Karte
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Państwowe w Poznaniu
   reference: M.top.200-11
   url: https://igrek.amzp.pl/details.php?id=11810822
@@ -33013,6 +33902,40 @@ wreschen1901:
     n: null
     skipped: false
   orig_lang: pl
+wypalanki1896:
+  slug: wypalanki1896
+  cited_as: Wypalanki 1896
+  title: Plan zemli s lesom Vypaljunki imenija Trombcin D, Slupeckago uezda, Kalisskoj gubernii
+  title_en: Plan of the land with the forest Wypalanki ["Vypaljunki"] of the estate of Trąbczyn D[óbr],
+    Słupca uezd, Kalisz governorate
+  title_de: null
+  maker: null
+  scale: null
+  year: 1896
+  kind: forest-plan
+  kind_en: Forest plan
+  kind_de: Waldplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - wypalanki
+  subject_places:
+  - slug: wypalanki
+    name: Wypalanki
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10177
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29773780
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/wypalanki1896/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3793
+  height: 3280
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 zagorow1841:
   slug: zagorow1841
   cited_as: Zagórów 1841
@@ -33027,6 +33950,10 @@ zagorow1841:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: map
+  on_maps_page: true
+  subject: []
+  subject_places: []
   holder: Archiwum Państwowe w Łodzi (APŁ)
   reference: 39/98/0/-/9856
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29628413
@@ -33171,6 +34098,78 @@ zagorow1841:
     n: null
     skipped: false
   orig_lang: pl
+zagorow1871:
+  slug: zagorow1871
+  cited_as: Zagórów 1871
+  title: Mappa granicy odnowionej podług mapp z roku 1824 przez Wrąbczynek, a z roku 1830 przez Zagórów
+    okazanych pomiędzy osadą Zagórów a wsią Wrąbczynek, powiat Słupecki, gubernia Warszawska
+  title_en: Map of the boundary renewed from the maps of 1824 (shown through Wrąbczynek) and of 1830 (shown
+    through Zagórów) between the osada Zagórów and the village Wrąbczynek, Słupca powiat, Warsaw governorate
+  title_de: null
+  maker: null
+  scale: null
+  year: 1871
+  kind: boundary
+  kind_en: Boundary map
+  kind_de: Grenzkarte
+  collection: plan
+  on_maps_page: false
+  subject:
+  - zagorowo
+  - wrabczynek
+  subject_places:
+  - slug: zagorowo
+    name: Zagórów
+  - slug: wrabczynek
+    name: Wrąbczynek
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10199
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29785990
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/zagorow1871/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3416
+  height: 1339
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
+zagorow1875:
+  slug: zagorow1875
+  cited_as: Zagórów 1875
+  title: Pierworys pomiaru osady Zagurowa położonej w guberni Kaliskiej, powiecie Słupeckim
+  title_en: First survey ("Pierworys pomiaru") of the osada Zagórów, in the Kalisz governorate, Słupca
+    powiat
+  title_de: null
+  maker: null
+  scale: null
+  year: 1875
+  kind: survey
+  kind_en: Survey plan
+  kind_de: Vermessungsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - zagorowo
+  subject_places:
+  - slug: zagorowo
+    name: Zagórów
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10205
+  url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29786319
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/zagorow1875/info.json
+  warp: null
+  sat_warp: null
+  view_rotation: 0
+  width: 3268
+  height: 3247
+  rms_m: null
+  n_labels: 0
+  n_places: 0
+  labels: []
+  orig_lang: pl
 zagorowo1799:
   slug: zagorowo1799
   cited_as: Zagorowo 1799
@@ -33183,6 +34182,13 @@ zagorowo1799:
   kind: estate
   kind_en: Estate plan
   kind_de: Gutsplan
+  collection: plan
+  on_maps_page: false
+  subject:
+  - zagorowo
+  subject_places:
+  - slug: zagorowo
+    name: Zagórów
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/412-100
   url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/24672150

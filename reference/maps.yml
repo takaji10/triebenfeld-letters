@@ -26,6 +26,7 @@ maps:
     cited_as: "Blaeu 1665"
     year: 1664
     kind: atlas
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; docs/ADDING_A_MAP.md.
     # Dated ca. 1664 per the editor's bibliographic reference (2026-11-06);
     # the slug and the short form keep the register's 1665 (the atlas
@@ -48,6 +49,8 @@ maps:
     cited_as: "Łukom 1766"
     year: 1766
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [lukom]    # the gazetteer places the plan shows: it stands on their pages
     # The pilot map (the editor, 2026-10-23: "go ahead with the Łukom map ...
     # Let's only do this one map for now"); docs/ADDING_A_MAP.md.
     title: "Plan dóbr Łukom"
@@ -88,6 +91,7 @@ maps:
     cited_as: "von Pfau 1770"
     year: 1770
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06. The map of record is the
     # full sheet (the editor's word: "Full sheet, ignore my crop" - their own
     # _crop.jpg in the folder is not used).
@@ -110,6 +114,7 @@ maps:
     cited_as: "Trąbczyn 1790"
     year: 1790
     kind: sketch
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06: the parish sketch in
     # Perthées' Geograficzno statystyczne opisanie parafów, vol. 5, p. 131
     # (image 263 of the digitisation).
@@ -131,6 +136,7 @@ maps:
     cited_as: "Perthées 1798"
     year: 1798
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; docs/ADDING_A_MAP.md.
     # The editor's list dates the map 1798 (the folder's name); the sheet's
     # own date line is the editor's to confirm.
@@ -156,6 +162,8 @@ maps:
     cited_as: "Zagorowo 1799"
     year: 1799
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [zagorowo]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in with the bulk batch of 2026-11-06.
     title: "Plan posiadłości Zagorowo"
     title_en: "Plan of the Zagorowo estate"
@@ -175,6 +183,8 @@ maps:
     cited_as: "Królików 1800"
     year: 1800
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [lukom]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in with the bulk batch of 2026-11-06. Dated 1800-1815 per the
     # editor's bibliographic reference (2026-11-06); the slug and the short
     # form keep the register's 1800 (the gazetteer's citation stands), the
@@ -201,6 +211,7 @@ maps:
     cited_as: "Gilly 1802"
     year: 1802
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; the map of record is
     # BII.jpg (the editor's word). The editor's own MapWarper georeference
     # BII.jpg (the editor's word). 83446 was made on a different version of the map and is not used; the
@@ -227,6 +238,8 @@ maps:
     cited_as: "Pambo 1803"
     year: 1801
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [lukom]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in with the bulk batch of 2026-11-06. Dated 1801 per the
     # editor's bibliographic reference (2026-11-06); the slug and the short
     # form keep the register's 1803 (the gazetteer's citation stands), the
@@ -252,6 +265,8 @@ maps:
     cited_as: "Hollring 1804"
     year: 1805
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [pyzdry, gradzyn]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in with the bulk batch of 2026-11-06. Dated 1805 per the
     # editor's bibliographic reference (2026-11-06); the slug and the short
     # form keep the register's 1804 (the gazetteer's citation stands), the
@@ -278,6 +293,8 @@ maps:
     cited_as: "Weydner 1804"
     year: 1804
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [gradzyn]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in with the bulk batch of 2026-11-06; the map's own "durch
     # Weydner" names its maker.
     title: "Mapa sporu granicznego między wsiami Grądzeń i Myszaków"
@@ -299,6 +316,7 @@ maps:
     cited_as: "Colberg 1827"
     year: 1827
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in 2026-12-16 at the editor's word: the Kalisz sheet of the atlas of the Kingdom of Poland
     # (catalogue record: Biblioteka Narodowa, public domain). Georeferenced on MapWarper by the editor (115941) on a
     # copy of the sheet turned 90 degrees clockwise and trimmed; the fit below matches that image to the original
@@ -330,6 +348,7 @@ maps:
     cited_as: "Reymann 1834"
     year: 1834
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; the map of record is the
     # Peisern sheet (the editor's word, 2026-11-06), whose file's own name
     # says ca. 1850 (a later state of the sheet?) - NEEDS_CONFIRMATION
@@ -354,6 +373,7 @@ maps:
     cited_as: "Zagórów 1841"
     year: 1841
     kind: estate
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; docs/ADDING_A_MAP.md.
     # The map of record is 39_98_0_0_9856_001.jpg, the map AS DRAWN (the
     # editor's word, 2026-11-06: "001.jpg is the correct map to use, not
@@ -382,6 +402,7 @@ maps:
     cited_as: "Richter 1843"
     year: 1843
     kind: topographic
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; docs/ADDING_A_MAP.md. The
     # map of record is the editor's composite of the two sheets (Kol. I,
     # Sek. II and III, stacked; the editor's word: "Use composite ... and
@@ -414,6 +435,7 @@ maps:
     cited_as: "Chrzanowski 1859"
     year: 1859
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in 2026-12-16 at the editor's word. The sheet prints "XVIII. Poznań" and its Paris printer
     # (Louis Antoine); no year is read on it. The editor, 2026-12-19: the year is 1859 (the key was chrzanowski1858
     # until then). The series name is the folder's, the scale the file name's (300K). Georeferenced on MapWarper
@@ -438,6 +460,9 @@ maps:
     cited_as: "Kozłowski 1861"
     year: 1861
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    on_maps_page: true    # a plan that also stands on the Maps page (the Łazińsk area is the project's focus); internal, the reader never sees it
+    subject: [trabczyn]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in at the editor's word (2026-10-30); docs/ADDING_A_MAP.md.
     title: "Plan zbiorowy dóbr Trąbczyna z przyległosciami dziedzicznych Jaśnie Wielmożnego Włodzimierza Hrabi Miączyńskiego w Gubernii Warszawskiej Powiecie Konińskim położonych Powierzył r 1861 i zrysował Seweryn Kozłowski Geometra Klassy I"
     title_en: "Collective plan of the Trąbczyn estate in the Konin poviat (1861)"
@@ -461,6 +486,9 @@ maps:
     cited_as: "Pełzucki 1896"
     year: 1896
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    on_maps_page: true    # a plan that also stands on the Maps page (the Łazińsk area is the project's focus); internal, the reader never sees it
+    subject: [lazinskie-oledry]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in at the editor's word (2026-10-31); docs/ADDING_A_MAP.md. The
     # plan of the peasant lands of Łazińskie Holendry, drawn in 1896 by the
     # staff land surveyor G. A. Pełzucki (Пелзуцкій; the surname's reading
@@ -499,6 +527,9 @@ maps:
     cited_as: "Pełzucki 1901"
     year: 1901
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    on_maps_page: true    # a plan that also stands on the Maps page (the Łazińsk area is the project's focus); internal, the reader never sees it
+    subject: [trabczyn]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in with the bulk batch of 2026-11-06. The map of record is the
     # first image of the unit (the editor's word: "001 only"); the folder's
     # 39_98_0_0_10091_002.jpg is left out.
@@ -520,6 +551,7 @@ maps:
     cited_as: "Wreschen 1901"
     year: 1901
     kind: topographic
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in 2026-12-16 at the editor's word, with the Mapster record (id 11810822) they pasted.
     # Georeferenced on MapWarper by the editor (115943), 2026-12-19; the .kml beside the image names it.
     title: "Topographische Übersichtskarte des Deutschen Reiches 1:200 000, 94 Wreschen"
@@ -544,6 +576,7 @@ maps:
     cited_as: "Mapa dróg 1890"
     year: 1890
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # NEW (the bulk batch of 2026-11-06): the roads map of the Słupca poviat,
     # ca. 1890 (the editor's date), in Russian. The whole map is in (the
     # editor's word). The EXCEPTION of the batch: the editor marks the labels
@@ -572,6 +605,7 @@ maps:
     # old address /maps/trojwiorstowki1914/ redirects.
     year: 1880
     kind: military
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # The series, as the library catalogues give it (maps/trojwiorstowki1880/
     # notes.md): the Russian General Staff's *Военно-топографическая карта
     # Европейской России* 1:126 000, the "three-verst map" (trójwiorstówka).
@@ -598,11 +632,13 @@ maps:
     cited_as: "Wojskowy Instytut Geograficzny 1933"
     year: 1933
     kind: military
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     in_project: false
   messtischblatt1940:
     cited_as: "Messtischblatt 1940"
     year: 1940
     kind: topographic
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06. The map of record is the
     # editor's mosaic of the sheets (six since 2026-12-03; their word: "Use Mosaic.jpg"); the
     # sheets' years differ (Zagorow 1940, Slawsk and Bialobloty X.1944) - the
@@ -633,6 +669,7 @@ maps:
     cited_as: "Bildplan 1944"
     year: 1944
     kind: topographic
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # NEW (the bulk batch of 2026-11-06): the German photomap on the TK25
     # cut, sheet 3973 Białobłoty (the folder "Niemieckie fotomapy w cięciu
     # TK25 1939-1944"). Brought in with its source left open (the editor's
@@ -654,6 +691,7 @@ maps:
     cited_as: "Hohensalza 1942"
     year: 1942
     kind: regional
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # The district map of Konin of 1942 (the editor, 2026-12-16: "the Hohensalza map", a better source than the 1944
     # sheet Karte 1:100 000, which was removed): German names with the Polish ones in brackets, the Gemeinde
     # boundaries coloured. The gazetteer already cites it for the wartime names (Drommin, Hinterberg, Erlenbruch).
@@ -681,6 +719,7 @@ maps:
     cited_as: "Słupca 1957"
     year: 1957
     kind: topographic
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; docs/ADDING_A_MAP.md.
     title: "Mapa powiatu Słupca"
     title_en: "Map of the Słupca poviat"
@@ -701,6 +740,7 @@ maps:
     cited_as: "Army Map Service 1962"
     year: 1962
     kind: military
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06. No MapWarper points: the
     # georeference comes from the editor's marks (MAPS_PLAN, section 5).
     title: "Pyzdry, Poland, Series M751, Sheet 2722 II"
@@ -731,6 +771,7 @@ maps:
     # (cs000007) goes on the map's page as "Texts on the sheet"; the Russian
     # forms are filled by Claude after the editor's marking, as mapadrogi1890.
     kind: military
+    collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     title: "Военно-топографическая карта Европейской России, Рядъ XVII Листъ D (г. Калишской и Варшавской)"
     title_en: "Military topographic map of European Russia, 1:126 000, Row XVII, Sheet D (Kalisz and Warsaw governorates), the Library of Congress copy"
     maker: "Kartograficheskoe zavedenie of the General Staff of the Russian Army (Картографическое заведение Главного штаба)"
@@ -751,7 +792,9 @@ maps:
   chrusciki1873:
     cited_as: "Chruściki 1873"
     year: 1873
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [chrusciki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9940). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -769,11 +812,13 @@ maps:
     crop: [28, 20, 3260, 3006]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/chrusciki1873/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   chrusciki1869:
     cited_as: "Chruściki 1869"
     year: 1869
-    kind: estate
+    kind: colony-plan
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [chrusciki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9941). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -791,11 +836,13 @@ maps:
     crop: [52, 32, 3396, 2129]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/chrusciki1869/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1900a:
     cited_as: "Drzewce 1900a"
     year: 1900
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [drzewce]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9982). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -813,11 +860,13 @@ maps:
     crop: [24, 0, 4248, 2560]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1900a/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1900b:
     cited_as: "Drzewce 1900b"
     year: 1900
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [drzewce]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9983). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -835,11 +884,13 @@ maps:
     crop: [0, 24, 3325, 3238]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1900b/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1890a:
     cited_as: "Drzewce 1890a"
     year: 1890
-    kind: estate
+    kind: meadow
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [drzewce]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9984). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -857,11 +908,13 @@ maps:
     crop: [36, 44, 3424, 2590]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1890a/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1890b:
     cited_as: "Drzewce 1890b"
     year: 1890
-    kind: estate
+    kind: village-plan
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [drzewce]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9985). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -879,11 +932,13 @@ maps:
     crop: [40, 24, 3428, 2149]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1890b/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1868:
     cited_as: "Drzewce 1868"
     year: 1868
-    kind: estate
+    kind: pasture
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [drzewce]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9986). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -901,11 +956,13 @@ maps:
     crop: [44, 44, 3408, 2632]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/drzewce1868/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   gradzyn1872a:
     cited_as: "Grądzeń 1872a"
     year: 1872
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [gradzyn]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9995). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -924,11 +981,13 @@ maps:
     crop: [28, 28, 3436, 2564]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/gradzyn1872a/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   gradzyn1872b:
     cited_as: "Grądzeń 1872b"
     year: 1872
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [gradzyn]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_9995). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -947,11 +1006,13 @@ maps:
     crop: [32, 32, 3432, 3098]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/gradzyn1872b/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   kopojno1910a:
     cited_as: "Kopojno 1910a"
     year: 1910
-    kind: estate
+    kind: pasture
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [kopojno]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10030). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -970,11 +1031,13 @@ maps:
     crop: [36, 32, 3424, 2636]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1910a/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   kopojno1910b:
     cited_as: "Kopojno 1910b"
     year: 1910
-    kind: estate
+    kind: pasture
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [kopojno]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10030). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -993,11 +1056,13 @@ maps:
     crop: [44, 44, 2633, 3419]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1910b/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   kopojno1910c:
     cited_as: "Kopojno 1910c"
     year: 1910
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [kopojno]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10031). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1015,11 +1080,13 @@ maps:
     crop: [32, 28, 3436, 2525]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1910c/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   kopojno1869:
     cited_as: "Kopojno 1869"
     year: 1869
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [kopojno]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10032). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1038,11 +1105,13 @@ maps:
     crop: [0, 0, 3501, 5293]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/kopojno1869/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   koszelewskalaka1876:
     cited_as: "Koszelewska Łąka 1876"
     year: 1876
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [koszelewska-laka]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10036). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1060,11 +1129,14 @@ maps:
     crop: [0, 0, 3464, 3402]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/koszelewskalaka1876/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   lazinsk1876:
     cited_as: "Łazińsk 1876"
     year: 1876
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    on_maps_page: true    # a plan that also stands on the Maps page (the Łazińsk area is the project's focus); internal, the reader never sees it
+    subject: [lazinskie-oledry]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10063). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1082,11 +1154,13 @@ maps:
     crop: [20, 24, 3033, 3236]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/lazinsk1876/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   swiatniki1900a:
     cited_as: "Świątniki 1900a"
     year: 1900
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [swiatniki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10168). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1104,11 +1178,13 @@ maps:
     crop: [28, 28, 3436, 2881]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1900a/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   swiatniki1900b:
     cited_as: "Świątniki 1900b"
     year: 1900
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [swiatniki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10169). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1126,11 +1202,13 @@ maps:
     crop: [36, 40, 3432, 2375]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1900b/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   swiatniki1893a:
     cited_as: "Świątniki 1893a"
     year: 1893
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [swiatniki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10170). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1149,11 +1227,13 @@ maps:
     crop: [72, 76, 3256, 2672]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893a/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   swiatniki1893b:
     cited_as: "Świątniki 1893b"
     year: 1893
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [swiatniki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10170). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1172,11 +1252,13 @@ maps:
     crop: [28, 32, 3424, 2791]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893b/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   swiatniki1893c:
     cited_as: "Świątniki 1893c"
     year: 1893
-    kind: estate
+    kind: allotment
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [swiatniki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10170). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1195,11 +1277,13 @@ maps:
     crop: [32, 28, 3436, 2855]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/swiatniki1893c/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   garbin1896:
     cited_as: "Garbin 1896"
     year: 1896
-    kind: estate
+    kind: forest-plan
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [garbin]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10176). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1217,11 +1301,13 @@ maps:
     crop: [16, 12, 4863, 3275]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/garbin1896/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   wypalanki1896:
     cited_as: "Wypalanki 1896"
     year: 1896
-    kind: estate
+    kind: forest-plan
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [wypalanki]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10177). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1239,11 +1325,13 @@ maps:
     crop: [32, 12, 3793, 3280]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/wypalanki1896/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   wlodzimirow1896:
     cited_as: "Włodzimirów 1896"
     year: 1896
     kind: estate
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [wlodzimirow]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10196). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1261,11 +1349,13 @@ maps:
     crop: [24, 28, 3452, 2504]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/wlodzimirow1896/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   zagorow1871:
     cited_as: "Zagórów 1871"
     year: 1871
-    kind: estate
+    kind: boundary
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [zagorowo, wrabczynek]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10199). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1283,11 +1373,13 @@ maps:
     crop: [44, 28, 3416, 1339]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/zagorow1871/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   zagorow1875:
     cited_as: "Zagórów 1875"
     year: 1875
-    kind: estate
+    kind: survey
+    collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
+    subject: [zagorowo]    # the gazetteer places the plan shows: it stands on their pages
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10205). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.
@@ -1305,4 +1397,4 @@ maps:
     crop: [36, 20, 3268, 3247]    # the digitiser's black footer, colour bar and edges left out
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/zagorow1875/info.json"
-    in_project: false
+    in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)

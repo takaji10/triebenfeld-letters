@@ -1242,6 +1242,13 @@ tier1:
   kind_de: Einzelsiedlung
   german: ''
   historical: false
+- slug: wypalanki
+  name: Wypalanki
+  name_de: Wypalanki
+  kind_en: Forest
+  kind_de: Wald
+  german: ''
+  historical: false
 - slug: zagorowskie-oledry
   name: Zagórowskie Olędry
   name_de: Zagórowskie Olędry

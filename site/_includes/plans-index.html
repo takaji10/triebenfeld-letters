@@ -1,0 +1,17 @@
+{% include urls.html %}
+{%- comment -%}
+  The plans index (the editor, 2026-12-19): every plan (collection: plan in reference/maps.yml), grouped by the
+  place it shows; a plan that shows two places stands under both. Data: site/_data/plans_by_place.yml, written
+  by pipeline/maps/map_pages.py.
+{%- endcomment -%}
+<div class="prose">
+  <p class="eyebrow"><a href="{{ u_maps | relative_url }}">{{ t.plans_back }}</a></p>
+  <h1>{{ t.plans_h1 }}</h1>
+  <p class="standfirst">{{ t.plans_intro }}</p>
+</div>
+{% for e in site.data.plans_by_place %}
+<section class="plans-place" id="{{ e.place }}">
+  <h2><a href="{{ u_places | append: e.place | append: '/' | relative_url }}">{{ e.name }}</a></h2>
+  {% include plan-cards.html plans=e.plans prefix=e.place %}
+</section>
+{% endfor %}

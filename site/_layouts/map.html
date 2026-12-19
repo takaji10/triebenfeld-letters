@@ -45,7 +45,11 @@ layout: default
 <script>document.documentElement.setAttribute('data-ml', '{{ ml_default }}');{%- if map_default_tab != '' %}document.documentElement.setAttribute('data-maptab', '{{ map_default_tab }}');{% endif %}</script>
 
 <div class="prose person-page place-page">
-  <p class="eyebrow"><a href="{{ u_maps | relative_url }}">{{ t.maps_eyebrow }}</a></p>
+  {%- if m.collection == 'plan' and m.on_maps_page != true %}
+  <p class="eyebrow"><a href="{{ u_maps | append: t.plans_path | relative_url }}">{{ t.plans_eyebrow }}</a></p>
+  {%- else %}
+  <p class="eyebrow"><a href="{{ u_maps | relative_url }}">{{ t.maps_eyebrow }}</a>{% if m.collection == 'plan' %} &middot; <a href="{{ u_maps | append: t.plans_path | relative_url }}">{{ t.plans_eyebrow }}</a>{% endif %}</p>
+  {%- endif %}
   <h1>{{ m.cited_as }}</h1>
   <p class="standfirst">{% if lang == 'de' %}{{ m.title_de | default: m.title }} — {{ m.title }}{% else %}{{ m.title_en | default: m.title_de | default: m.title }} — {{ m.title }}{% endif %}</p>
 </div>
@@ -53,12 +57,14 @@ layout: default
 <div class="map-columns">
   <div class="map-side">
     <dl class="source-facts map-facts">
+      {%- if m.subject_places.size > 0 %}<div><dt>{{ t.plans_shows }}</dt><dd>{% for sp in m.subject_places %}<a href="{{ u_places | append: sp.slug | append: '/' | relative_url }}">{{ sp.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd></div>{% endif -%}
       <div><dt>{{ t.map_kind }}</dt><dd>{% if lang == 'de' %}{{ m.kind_de }}{% else %}{{ m.kind_en }}{% endif %}{% if m.year %}, {{ m.year }}{% endif %}</dd></div>
       {%- if m.maker %}<div><dt>{{ t.map_maker }}</dt><dd>{{ m.maker }}</dd></div>{% endif -%}
       {%- if m.scale %}<div><dt>{{ t.map_scale }}</dt><dd>{{ m.scale }}</dd></div>{% endif -%}
       {%- if m.holder %}<div><dt>{{ t.map_holder }}</dt><dd>{{ m.holder }}{% if m.reference %}, {% if m.url %}<a href="{{ m.url }}" rel="noopener">{{ m.reference }}</a>{% else %}{{ m.reference }}{% endif %}{% endif %}</dd></div>{% endif -%}
     </dl>
 
+    {%- if m.labels.size > 0 %}
     <section class="map-marks">
       <h2>{{ t.map_marks_h2 }}</h2>
       {%- assign m_labels = m.labels | where: "role", "place" | sort_natural: "sort_name" %}
@@ -83,6 +89,7 @@ layout: default
       {%- endfor %}
       </ol>
     </section>
+    {%- endif %}
 
     {%- comment -%}
       The windmills (the editor, 2026-12-17): marks on their own, belonging to no place, kept to follow the

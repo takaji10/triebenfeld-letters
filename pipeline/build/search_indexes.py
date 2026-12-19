@@ -247,6 +247,8 @@ def main():
                 strings(x, keys, out)
 
     for m in yload('maps_list.yml'):
+        if not m.get('on_maps_page', True):
+            continue    # a plan stands on its place's page and in the plans index, not in the Maps page's search
         slug = m['slug']
         full = maps_full.get(slug) or {}
         legend = full.get('legend') or {}
