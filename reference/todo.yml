@@ -1,6 +1,59 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1001-bibliography-gaps-works
+  group: The bibliography (2026-12-19)
+  title: Hand over your earlier bibliography to fill the gaps in the printed works and press
+  kind: waiting
+  text: >-
+    The new bibliography page (Sources menu, /sources/bibliography/) marks as "Incomplete" every
+    entry whose citation lacks a detail the edition's records do not give. For the printed works these
+    are the publisher of Dorow (1843), Pachoński (1982), Szwiec (2009), Żychliński (1885, 1891) and
+    Boniecki (1900), the printed years of the last three, the full title and volumes of the Słownik
+    geograficzny and of Nazwy miejscowe Polski, and the web address and date consulted for the four
+    Minakowska person pages and the Teki Dworzaczka. For the press they are the page numbers of the
+    1754, 1933, 1931, 1937 and 1942 items, and the date the undated parish page of Luteranie Konin was
+    consulted. Claude will fill these from the bibliography you wrote earlier, once you hand it over, and
+    only from what it states; whatever it does not cover stays marked until you or a source supplies it.
+    Each closed gap is removed from `gaps:` in reference/bibliography.yml and the page rebuilt.
+  options: []
+  links:
+  - type: lit
+    slug: dorow1843
+    label: Dorow (1843)
+  - type: lit
+    slug: slownik
+    label: Słownik geograficzny Królestwa Polskiego
+  - type: np
+    slug: luteraniezagorow
+    label: Luteranie Konin, Zagórów
+  nc: ''
+  audit_note: ''
+- id: t1002-bibliography-gaps-archives-maps
+  group: The bibliography (2026-12-19)
+  title: Name the fonds of six holdings, the date of one, and the holders of four maps
+  kind: task
+  text: >-
+    Six archival holdings are listed in the bibliography with no fonds, because their records name
+    none: the Włocławek visitation (ADWł 85), the two AGAD files of the Governing Commission (1/174/0/1/6
+    and 1/174/0/2/73), Poznań Gr.1181, 53/71/0/-/57 (the Erbpacht contracts of Hohenlohe-Ingelfingen) and
+    53/968/0/-/801 (the copies about the parcelling of 1805-1806). Breyer's sheets 53/968/0/-/545 have no
+    date. Four maps lack the library or archive that holds them or its reference: Chrzanowski (1859),
+    the Russian three-verst sheet (1880), the German aerial photomap Bildplan 3973 (1944) and the US Army
+    Map Service sheet (1962). Each is found in the archive's own online inventory (Szukaj w Archiwach for
+    the Polish archives) or by you, and written into the unit's or the map's record; the entry then loses
+    its "Incomplete" mark. Also the exact date of your 2023 field visit to the cemeteries, which the
+    survey entry needs.
+  options: []
+  links:
+  - type: unit
+    slug: adwl85
+    label: ADWł 85
+  - type: unit
+    slug: app539680545
+    label: APP 53/968/0/-/545
+  nc: ''
+  audit_note: ''
 - id: t997-mark-other-hands-and-catchwords
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings

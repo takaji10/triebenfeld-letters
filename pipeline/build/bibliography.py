@@ -52,6 +52,18 @@ def fmt(text):
     return re.sub(r'(https?://[^\s<]+)', link, out)
 
 
+GAPS = {}
+
+
+def mark(*slugs):
+    """The highlight of an entry whose citation is not complete: what is missing (`gaps:` in
+    reference/bibliography.yml; the editor, 2026-12-19). It goes when the gap is closed."""
+    notes = [GAPS[s] for s in slugs if s in GAPS]
+    if not notes:
+        return ''
+    return ' <mark class="bib-gap">[Incomplete: ' + html.escape(' '.join(notes[0].split()), quote=False) + ']</mark>'
+
+
 def sortkey(s):
     s = re.sub(r'^[\[\]“”"*\s]+', '', s).lower()
     for a, b in (('ą', 'a'), ('ć', 'c'), ('ę', 'e'), ('ł', 'l'), ('ń', 'n'), ('ó', 'o'), ('ś', 's'),
@@ -80,7 +92,7 @@ def archival():
         r = repos[u['repository']]
         key = (r['name_en'], r.get('city', ''))
         fonds = ' '.join(str(u.get('fonds') or '').split())
-        title = ' '.join(str(u.get('original_title') or u.get('archive_title') or '').split())
+        title = ' '.join(str(u.get('archive_title') or u.get('original_title') or '').split())
         # Chicago, an archival item: title, date. Signature.
         date = str(u.get('date_span') or '').strip()
         head = title.rstrip('.')
@@ -89,12 +101,12 @@ def archival():
         line = end(head) + ' ' + end(str(u['ref']).strip())
         url = first_url(u.get('online'))
         line = line + (' ' + url if url else '')
-        groups.setdefault(key, {}).setdefault(fonds, []).append((sortkey(str(u['ref'])), line))
+        groups.setdefault(key, {}).setdefault(fonds, []).append((sortkey(str(u['ref'])), line, u['slug']))
     out = []
     for key in sorted(groups, key=lambda k: sortkey(k[0])):
         subs = []
         for fonds in sorted(groups[key], key=lambda f: (f != '', sortkey(f))):
-            es = [fmt(t) for _, t in sorted(groups[key][fonds], key=lambda e: natural(e[0]))]
+            es = [fmt(t) + mark(s) for _, t, s in sorted(groups[key][fonds], key=lambda e: natural(e[0]))]
             subs.append((fonds, es))
         name = key[0] if (not key[1] or key[1] in key[0]) else f'{key[0]}, {key[1]}'
         out.append((name, subs))
@@ -138,10 +150,10 @@ def maps():
         if v.get('url'):
             bits.append(str(v['url']))
         text = ' '.join(bits)
-        entries[text] = (year, sortkey(maker or title))
+        entries.setdefault(text, (year, sortkey(maker or title), []))[2].append(slug)
     # chronologically: the makers are given in several forms (a person, an office, a copyist), which no
     # alphabetical order would serve
-    return [fmt(t) for t, _ in sorted(entries.items(), key=lambda e: (e[1][0], e[1][1], e[0]))]
+    return [fmt(t) + mark(*v[2]) for t, v in sorted(entries.items(), key=lambda e: (e[1][0], e[1][1], e[0]))]
 
 
 def records():
@@ -167,10 +179,17 @@ def build():
             problems.append(f'{kind}: no entry in reference/bibliography.yml for {s}')
         for s in sorted(set(have) - set(recs)):
             problems.append(f'{kind}: the entry {s} in reference/bibliography.yml has no record any more')
-    holder = (load('site/_data/rights.yml') or {}).get('holder', '')
-    lit_entries = [fmt(t) for _, t in sorted(((sortkey(t), t) for s, t in (b.get('literature') or {}).items() if s in lit))]
-    press_entries = [fmt(t) for _, t in sorted(((sortkey(t), t) for s, t in (b.get('press') or {}).items() if s in press))]
-    own = [fmt(o['text'].replace('{author}', holder)) for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
+    GAPS.clear()
+    GAPS.update(b.get('gaps') or {})
+    known = set(lit) | set(press) | {o['id'] for o in b.get('own') or []}
+    known |= {yaml.safe_load(io.open(p, encoding='utf-8'))['slug'] for p in glob.glob(os.path.join(ROOT, 'units', '*', 'unit.yml'))}
+    known |= set(load('reference/maps.yml')['maps'])
+    for s in sorted(set(GAPS) - known):
+        problems.append(f'gaps: {s} in reference/bibliography.yml names no source')
+    author = b.get('own_author', '')
+    lit_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('literature') or {}).items() if s in lit)]
+    press_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('press') or {}).items() if s in press)]
+    own = [fmt(o['text'].replace('{author}', author)) + mark(o['id']) for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
     sections = [
         ('archival', 'Archival sources', archival(), None),
         ('literature', 'Printed and published works', None, lit_entries),
@@ -185,7 +204,8 @@ def build():
          'archive’s own signature; the maps and plans by date; the other sources alphabetically. Works in other languages keep their '
          'titles, with a translation in square brackets. The list includes the works that the site keeps '
          'out of sight and shows only as a summary. It is built from the records of the site, and a source '
-         'added to or removed from the edition appears here or leaves it at the next build.</p>', '']
+         'added to or removed from the edition appears here or leaves it at the next build. Entries marked '
+         '<mark class="bib-gap">Incomplete</mark> lack a detail that the edition’s records do not yet give.</p>', '']
     for sid, title, groups, entries in sections:
         L += [f'<section class="bib-section" id="{sid}">', f'<h2>{html.escape(title)}</h2>']
         if groups is not None:

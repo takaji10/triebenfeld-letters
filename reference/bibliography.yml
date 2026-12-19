@@ -239,19 +239,59 @@ press:
     Undated page; Wayback Machine capture of June 14, 2022.
     https://web.archive.org/web/20220614193516/http://www.zagorow.pl/z/index.html?page=2.
 
-# The editor's own surveys and databases. `author` is read from
-# site/_data/rights.yml (`holder`) until the editor's full name is given there;
-# `sort` places the entry among the others by title.
+# The editor's own surveys and databases. `own_author` is the editor's name in bibliography form;
+# `sort` places the entry among the others by title, `id` is the key for `gaps:`.
+own_author: "Lacko, Justin"
 own:
-  - sort: Evangelical cemeteries
+  - id: cemetery-survey
+    sort: Evangelical cemeteries
     text: >-
       {author}. “Survey of the Evangelical Cemeteries of the Trąbczyn/Zagórów Area.” Unpublished survey, field visit
       of 2023. Quoted on the place pages of Łazińsk Pierwszy, Orlina Duża, Michalinów and Wrąbczynkowskie Holendry.
-  - sort: Zelmer family
+  - id: zelmer-database
+    sort: Zelmer family
     text: >-
       {author}. *Zelmer Family Explorer*. Genealogical database kept in Gramps, published as a family tree on this site
       (built November 5, 2026).
-  - sort: Owners of Trąbczyn
+  - id: estate-tree
+    sort: Owners of Trąbczyn
     text: >-
       {author}. *Owners of Trąbczyn*. Family tree of the owners of the Trąbczyn estate, drawn from the documents of
       this edition and published on this site.
+
+# The entries that are not yet complete (the editor, 2026-12-19: highlight what cannot be filled and put it on
+# the to-do list). Key = the slug of the record (a unit, work, item, map) or the `id` of an own work; the text
+# says what the records do not give. The page marks the entry "Incomplete" with this text; delete the line when
+# the gap is closed. The to-do items t1001 and t1002 list them for the editor.
+gaps:
+  boniecki1900: The publisher, and the year as printed on the title page (the record gives 1900 as the year volume 2 is usually dated, not read off a title page).
+  dorow1843: The publisher (the record gives only "Leipzig, 1843").
+  minakowska2026miaczynski: The web address of the person page and the date it was consulted.
+  minakowska2026ottotrampczynski: The web address of the person page and the date it was consulted.
+  minakowska2026prusimski: The web address of the person page and the date it was consulted.
+  minakowska2026zielonacka: The web address of the person page and the date it was consulted.
+  nmpol: The title of the series in full, the editors and publisher, and the volumes the cited entries stand in.
+  slownik: The title in full (the series also covers "other Slavic countries"), the volumes the cited entries stand in, and the publisher.
+  pachonski1982: The publisher.
+  szwiec2009: The publisher, if the report was printed.
+  tekidworzaczka: The web address and the date it was consulted.
+  zychlinski1885: The year as printed (reckoned from the series, not read off a title page), the publisher and the page of the cited entry's volume.
+  zychlinski1891: The year as printed (reckoned from the series, not read off a title page), the publisher and the page of the cited entry's volume.
+  luteraniezagorow: The date the page was consulted (the page itself is undated).
+  dziennikpoznanski19370807: The page number.
+  echotureckie1931018: The page number.
+  kurjerpoznanski19330712: The issue number and the page number.
+  kuryerpolski1754075: The page number.
+  ostdeutscherbeobachter19420197: The page number.
+  cemetery-survey: The exact date of the field visit (only the year, 2023, is recorded) and where the survey is kept.
+  adwl85: The fonds, and the name of the volume as the archive gives it.
+  agad1174016: The fonds (the record names none).
+  agad11740273: The fonds (the record names none).
+  app5320pozgr1181: The fonds (the record names none).
+  app5371057: The fonds (the record names none).
+  app539680801: The fonds (the record names none).
+  app539680545: The date of the papers.
+  chrzanowski1859: The holder and the reference.
+  trojwiorstowki1880: The holder.
+  bildplan1944: The holder and the reference.
+  ams1962: The holder.

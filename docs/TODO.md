@@ -6,7 +6,38 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-57 open: 24 decision, 9 task, 16 claude, 8 waiting.
+59 open: 24 decision, 10 task, 16 claude, 9 waiting.
+
+## The bibliography (2026-12-19)
+
+- [ ] **Hand over your earlier bibliography to fill the gaps in the printed works and press** (`t1001-bibliography-gaps-works`, waiting). The new bibliography page (Sources menu, /sources/bibliography/) marks as "Incomplete"
+      every entry whose citation lacks a detail the edition's records do not give. For
+      the printed works these are the publisher of Dorow (1843), Pachoński (1982),
+      Szwiec (2009), Żychliński (1885, 1891) and Boniecki (1900), the printed years of
+      the last three, the full title and volumes of the Słownik geograficzny and of
+      Nazwy miejscowe Polski, and the web address and date consulted for the four
+      Minakowska person pages and the Teki Dworzaczka. For the press they are the page
+      numbers of the 1754, 1933, 1931, 1937 and 1942 items, and the date the undated
+      parish page of Luteranie Konin was consulted. Claude will fill these from the
+      bibliography you wrote earlier, once you hand it over, and only from what it
+      states; whatever it does not cover stays marked until you or a source supplies it.
+      Each closed gap is removed from `gaps:` in reference/bibliography.yml and the page
+      rebuilt.
+      Concerns: [Dorow (1843)](/literature/dorow1843/), [Słownik geograficzny Królestwa Polskiego](/literature/slownik/), [Luteranie Konin, Zagórów](/newspapers/luteraniezagorow/)
+
+- [ ] **Name the fonds of six holdings, the date of one, and the holders of four maps** (`t1002-bibliography-gaps-archives-maps`, task). Six archival holdings are listed in the bibliography with no fonds, because their
+      records name none: the Włocławek visitation (ADWł 85), the two AGAD files of the
+      Governing Commission (1/174/0/1/6 and 1/174/0/2/73), Poznań Gr.1181, 53/71/0/-/57
+      (the Erbpacht contracts of Hohenlohe-Ingelfingen) and 53/968/0/-/801 (the copies
+      about the parcelling of 1805-1806). Breyer's sheets 53/968/0/-/545 have no date.
+      Four maps lack the library or archive that holds them or its reference:
+      Chrzanowski (1859), the Russian three-verst sheet (1880), the German aerial
+      photomap Bildplan 3973 (1944) and the US Army Map Service sheet (1962). Each is
+      found in the archive's own online inventory (Szukaj w Archiwach for the Polish
+      archives) or by you, and written into the unit's or the map's record; the entry
+      then loses its "Incomplete" mark. Also the exact date of your 2023 field visit to
+      the cemeteries, which the survey entry needs.
+      Concerns: [ADWł 85](/sources/adwl85/), [APP 53/968/0/-/545](/sources/app539680545/)
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

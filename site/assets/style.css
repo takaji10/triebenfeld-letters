@@ -1267,6 +1267,7 @@ body[data-related="off"] .lit-related { display: none; }
 /* ---------------------------------------------------------- cemeteries */
 /* The headstones table (docs/CEMETERIES_PLAN.md): one row per headstone,
    the reading kept as the survey has it. */
+.bib-gap { background: #fff0b3; color: inherit; padding: 0 .25em; border-radius: 2px; }
 .bib-intro { max-width: 46rem; }
 .bib-section h3 { margin-top: 1.8rem; }
 .bib-section h4 { margin: 1.2rem 0 .3rem; font-weight: 600; color: var(--ink-faint); }
