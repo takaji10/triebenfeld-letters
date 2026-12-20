@@ -1,0 +1,147 @@
+# The volume and pages of the Krünitz entries the glossary cites, read from the Trier edition by
+# pipeline/build/kruenitz_pages.py (do not edit by hand). Key: the entry's address in the glossary's source line.
+entries:
+  KB00487:
+    head: Bau=Conducteur
+    vol: 3
+    pages: 657–659
+  KC00325:
+    head: Canon
+    vol: 7
+    pages: '626'
+  KC00787:
+    head: Centner
+    vol: 7
+    pages: 771–772
+  KC01197:
+    head: Chirographarius
+    vol: 8
+    pages: '71'
+  KC01726:
+    head: Conducteur
+    vol: 8
+    pages: '314'
+  KC02210:
+    head: Credit=System
+    vol: 8
+    pages: 439–455
+  KC02385:
+    head: Current=Geld
+    vol: 8
+    pages: 473–474
+  KD01432:
+    head: Ducaten
+    vol: 9
+    pages: 666–674
+  KE01206:
+    head: Erb=Zins
+    vol: 11
+    pages: '171'
+  KE01712:
+    head: Execution
+    vol: 11
+    pages: 725–730
+  KG03849:
+    head: Groschen
+    vol: 20
+    pages: 116–126
+  KG04337:
+    head: Gulden
+    vol: 20
+    pages: 333–336
+  KH02611:
+    head: Herrschaft
+    vol: 23
+    pages: 91–94
+  KH03543:
+    head: Hof=Rath
+    vol: 24
+    pages: 210–211
+  KH04717:
+    head: Hufe
+    vol: 25
+    pages: 602–609
+  KJ01092:
+    head: Inventarium
+    vol: 30
+    pages: 505–539
+  KJ01182:
+    head: Johannis=Tag
+    vol: 30
+    pages: '637'
+  KK02966:
+    head: Klafter
+    vol: 39
+    pages: 305–309
+  KL02991:
+    head: Lehen=Ware
+    vol: 69
+    pages: 743–799
+  KL07144:
+    head: Locus
+    vol: 80
+    pages: '118'
+  KM02524:
+    head: Martins=Tag
+    vol: 85
+    pages: '78'
+  KM08444:
+    head: Morgen
+    vol: 94
+    pages: 16–23
+  KN02782:
+    head: Notar
+    vol: 102
+    pages: '682'
+  KP03129:
+    head: Pfandbrief
+    vol: 109
+    pages: 384–443
+  KP03444:
+    head: Pfennig
+    vol: 109
+    pages: 640–648
+  KP05380:
+    head: Pistole
+    vol: 113
+    pages: 134–135
+  KP07809:
+    head: Promemoria
+    vol: 117
+    pages: '724'
+  KR01984:
+    head: Regimentsauditeur
+    vol: 121
+    pages: '645'
+  KR02212:
+    head: Reichsthaler
+    vol: 121
+    pages: 769–772
+  KR07670:
+    head: Ruthe
+    vol: 129
+    pages: 115–156
+  KS09047:
+    head: Scheffel
+    vol: 141
+    pages: 497–504
+  KS20190:
+    head: Sequestration
+    vol: 153
+    pages: 323–332
+  KS29522:
+    head: Staffette
+    vol: 168
+    pages: 458–459
+  KT02298:
+    head: Taxation
+    vol: 181
+    pages: 314–356
+  KV07838:
+    head: Vidimiren
+    vol: 220
+    pages: 265–266
+  KV13544:
+    head: Vorwerk
+    vol: 231
+    pages: 496–501

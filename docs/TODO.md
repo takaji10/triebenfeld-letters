@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-59 open: 1 question, 24 decision, 10 task, 16 claude, 8 waiting.
+58 open: 1 question, 24 decision, 9 task, 16 claude, 8 waiting.
 
 ## The bibliography (2026-12-19)
 
@@ -35,18 +35,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Held (1801): yours names the author without brackets, the record brackets him as not printed on the title page. Keep the brackets (the Chicago way to mark an attributed author) or drop them?
       Options: Your bibliography is right on the points where you have the original; correct the records / The records are right; leave them / I will rule point by point
       Concerns: [APŁ 39/98/0/-/1333](/sources/apl399801333/), [APP 53/968/0/-/669](/sources/app539680669/)
-
-- [ ] **Complete the entries of the dictionaries and encyclopedias the glossary cites** (`t1004-bibliography-reference-works`, task). The bibliography now lists every dictionary entry the glossary cites (about 60 entries
-      of Krünitz, Adelung, Grimm, Gloger and the archival description by Mencel), made
-      from the glossary's own source lines, and each glossary entry links to its entry
-      there. The works' own details were read from their digital editions on 2026-12-20
-      (Adelung and Grimm with the volume and column of each entry from the
-      Wörterbuchnetz; Krünitz from the Trier project; four Gloger entries with their
-      printed pages from the Wikisource index; Arct's pages as the editor gave them).
-      What is still missing is marked "Incomplete": the volume and page of each Krünitz
-      entry, and the last year of Grimm's volumes. (Gloger's "Folwark", vol. 2, 161, and
-      the Mencel description's fonds and address were supplied by you on 2026-12-20.)
-      The glossary's source lines are corrected with them where they differ.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

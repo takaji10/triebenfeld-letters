@@ -38,23 +38,6 @@ items:
     label: APP 53/968/0/-/669
   nc: ''
   audit_note: ''
-- id: t1004-bibliography-reference-works
-  group: The bibliography (2026-12-19)
-  title: Complete the entries of the dictionaries and encyclopedias the glossary cites
-  kind: task
-  text: >-
-    The bibliography now lists every dictionary entry the glossary cites (about 60 entries of Krünitz, Adelung, Grimm,
-    Gloger and the archival description by Mencel), made from the glossary's own source lines, and each glossary entry
-    links to its entry there. The works' own details were read from their digital editions on 2026-12-20 (Adelung and
-    Grimm with the volume and column of each entry from the Wörterbuchnetz; Krünitz from the Trier project; four
-    Gloger entries with their printed pages from the Wikisource index; Arct's pages as the editor gave them). What is
-    still missing is marked "Incomplete": the volume and page of each Krünitz entry, and the last year of Grimm's volumes. (Gloger's "Folwark", vol. 2, 161, and the Mencel
-    description's fonds and address were supplied by you on 2026-12-20.) The glossary's source lines are corrected
-    with them where they differ.
-  options: []
-  links: []
-  nc: ''
-  audit_note: ''
 - id: t997-mark-other-hands-and-catchwords
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings
@@ -1120,6 +1103,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1004-bibliography-reference-works
+  title: Complete the entries of the dictionaries and encyclopedias the glossary cites
+  date: '2026-12-20'
+  answer: Completed from the digital editions and your answers
+  note: 'Adelung and Grimm with volume and column from the Woerterbuchnetz; Krünitz with volume and pages of all 36 entries read from the Trier edition by pipeline/build/kruenitz_pages.py (reference/kruenitz_pages.yml); four Gloger entries from the Wikisource index and Folwark (vol. 2, 161) from the editor; Arct pages 391 and 774 and the Mencel fonds from the editor. Grimm is cited 1854-1961 (the last fascicle appeared in January 1961; the Göttingen Academy dates the completion of the first edition to 1960): the volumes'' title page is not read.'
 - id: t1001-bibliography-gaps-works
   title: Fill the remaining gaps in the printed works and the press of the bibliography
   date: '2026-12-20'

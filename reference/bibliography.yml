@@ -227,11 +227,11 @@ reference_works:
     heading: "Gloger, *Encyklopedia staropolska*"
     template: "“{head}.” In *Encyklopedia staropolska*{vol}{pages}. {url}"
   grimm:
-    heading: "Grimm, Jacob, and Wilhelm Grimm. *Deutsches Wörterbuch*. Leipzig: S. Hirzel, 1854–1960. Digital edition: Trierer Wörterbuchnetz"
+    heading: "Grimm, Jacob, and Wilhelm Grimm. *Deutsches Wörterbuch*. Leipzig: S. Hirzel, 1854–1961. Digital edition: Trierer Wörterbuchnetz"
     template: "“{head}.” In *Deutsches Wörterbuch*. {url}"
   kruenitz:
     heading: "Krünitz, Johann Georg, et al. *Oeconomische Encyclopädie, oder allgemeines System der Staats-, Stadt-, Haus- und Landwirthschaft*. 242 vols. Berlin: Joachim Pauli and successors, 1773–1858. Digital edition: Universitätsbibliothek Trier, https://kruenitz.uni-trier.de/"
-    template: "“{head}.” In *Oeconomische Encyclopädie*. {url}"
+    template: "“{head}.” In *Oeconomische Encyclopädie*{vol}{pages}. {url}"
   mencel:
     heading: "Archival descriptions"
     template: "{head}"
@@ -279,5 +279,3 @@ printed_units:
 # says what the records do not give. The page marks the entry "Incomplete" with this text; delete the line when
 # the gap is closed. The to-do items t1001 and t1002 list them for the editor.
 gaps:
-  ref-grimm: The last year of the volumes (the Göttingen Academy of Sciences dates the completion of the first edition to 1960; the title page of the last volume is not read).
-  ref-kruenitz: The volume and page of each entry (the Trier edition opens an article only in its own viewer, and the volume is not given on the entry pages the glossary links to).

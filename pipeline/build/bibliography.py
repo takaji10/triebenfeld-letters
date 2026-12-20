@@ -205,6 +205,19 @@ def records():
 
 
 # ---- the dictionary and encyclopedia entries
+def abbreviate_pages(p):
+    """Chicago's shortened page range: 769-772 -> 769–72, 602-609 -> 602–9, 98-104 stays."""
+    m = re.match(r'^(\d+)[–-](\d+)$', p)
+    if not m:
+        return p
+    a, b = m.group(1), m.group(2)
+    if int(a) < 100 or int(a) % 100 == 0 or len(a) != len(b):
+        return f'{a}–{b}'
+    if 1 <= int(a) % 100 <= 9:
+        return f'{a}–{b[-1]}' if b[:-1] == a[:-1] else f'{a}–{b[-2:]}'
+    return f'{a}–{b[-2:]}' if b[:-2] == a[:-2] else f'{a}–{b}'
+
+
 def reference_groups(b, problems):
     """[(group heading html, group gap mark, [li, ...])]: the entries the editor wrote out (`reference:`) and those
     the glossary's `source:` lines cite (a template per work in `reference_works:`)."""
@@ -215,11 +228,20 @@ def reference_groups(b, problems):
         entries[(e['work'], sortkey(e['head']))] = (eid, e['text'], GAPS.get(eid))
     g = load('reference/glossary.yml')
     ents = g['entries'] if isinstance(g, dict) and 'entries' in g else g
+    kr = (load('reference/kruenitz_pages.yml') or {}).get('entries') or {}     # pipeline/build/kruenitz_pages.py
     for ent in ents:
         for work, head, url, vol, pages in bibrender.glossary_refs(ent.get('source') or ''):
             key = (work, sortkey(head))
             if key in entries:
                 continue
+            if work == 'kruenitz':
+                km = re.search(r'/(k[a-z]\d+)\.htm', url)
+                row = kr.get(km.group(1).upper()) if km else None
+                if row:
+                    vol, pages = str(row['vol']), abbreviate_pages(str(row['pages']))
+                else:
+                    problems.append(f'reference: the Krünitz entry {head} has no volume and pages in '
+                                    'reference/kruenitz_pages.yml (run pipeline/build/kruenitz_pages.py --write)')
             w = works.get(work)
             if not w or not w.get('template'):
                 problems.append(f'reference: the glossary entry {ent["id"]} cites {head} ({work}), which has no template in '
