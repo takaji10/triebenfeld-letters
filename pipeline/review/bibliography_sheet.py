@@ -27,9 +27,6 @@ F = lambda key, label, hint='', prefill='': dict(key=key, label=label, hint=hint
 
 ROWS = [
     ('Printed works', [
-        dict(id='dorow1843', entry='dorow1843', title='Dorow (1843): the publisher',
-             ask='Who published part 2 of *Erlebtes aus den Jahren 1813–1820* at Leipzig in 1843? The records give only "Leipzig, 1843".',
-             fields=[F('publisher', 'Publisher', 'as the title page prints it')]),
         dict(id='nmpol', entry='nmpol', title='Nazwy miejscowe Polski: the publisher',
              ask='Which publisher and place stand on the title pages of the volumes you cite? The series title and the editor are from your own source line.',
              fields=[F('publisher', 'Publisher', ''), F('place', 'Place', 'if not Kraków')]),
