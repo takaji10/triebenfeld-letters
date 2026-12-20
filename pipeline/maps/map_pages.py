@@ -264,7 +264,7 @@ def main():
                                                         'sat_overlay.html'))
                          else None),
             'view_rotation': m.get('view_rotation') or 0,
-            'open_turned': bool(m.get('open_turned') and m.get('view_rotation')),
+            'open_rotation': m.get('open_rotation') or 0,
             'width': disp_w,
             'height': disp_h,
             'rms_m': rms,

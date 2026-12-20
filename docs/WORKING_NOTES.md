@@ -6948,7 +6948,7 @@ Drzewce 1868 (the ruler there is the scanner's colour chart), Gradzeń 1872b, Ko
 (the scale may be at the top or in the margin: not looked for). **Not yet looked at:** the plans of the first tile
 repository (Łukom 1766, Zagorowo 1799, Królików 1800, Pambo 1803, Hollring 1804, Pełzucki 1901) and the maps.
 A scale bar often stands above the bottom fifth: crop higher when only the bar shows.
-Colberg 1827 opens turned (`open_turned: true` with `view_rotation: 90`; `make_thumbs.py` turns its thumbnail).
+Colberg 1827 opens turned (`open_rotation: 90`, see the 2026-12-20 note below).
 Restoring after a local `map_pages.py` run: the `warp:` and `sat_warp:` lines of `site/_data/maps.yml` go back to the
 committed ones (the generator nulls them where the tile repositories are absent).
 
@@ -6960,3 +6960,19 @@ block): nothing entered, since a ratio would have to be worked out from a unit a
 **Nothing seen:** Królików 1800 (photographed at a slant; the whole sheet looked at once, small print could hide) and
 Hollring 1804. The register's `scale:` stays a printed ratio; a bar-only plan could get a separate field if the
 editor wants the rods shown.
+
+**Opening turned: `open_rotation` (the editor, 2026-12-20).** A map whose north-up image shows the paper slanted or on its side
+carries `open_rotation:` in `reference/maps.yml`, degrees clockwise. The viewer opens turned by it (the sheet upright), the
+button then offers "North up" (the stored image) and "As drawn"; `view_rotation` is untouched and still the lettering's
+turn for the marking and the crops (it must stay a multiple of 90). `make_thumbs.py` turns the thumbnail by the same angle
+(`turned_face`) and, for an angle that is not a multiple of 90, crops it to the paper. Colberg 1827: 90. Królików 1800: 39.8
+(the editor: the slant is only the north-up orientation; measured by Claude as the turn at which the box round the paper is
+smallest, 50.2 degrees, the lettering running along the long edge). `open_rotation` replaces the `open_turned` flag of the
+same day. A thumbnail already in the folder is not re-cut unless the served face differs: run `make_thumbs.py` (with `--force`
+if it offers it) where the tiles are reachable.
+
+**The regional maps' scales (2026-12-20).** Entered: Słupca 1957, "Skala 1:100 000" (a bar to 10 km). **A bar, no ratio:**
+Blaeu 1665 (the cartouche's "Milliaria parva"), Gilly 1802 ("1 Meile od. 2000 R.R."), Reymann 1834 ("1 geogr. Meile, zu
+1969,05 Preuss. oder Rheinl. Ruthen"), Zagórów 1841 ("Warsz. 150 Pręt: na 1 ...", the last word unread), Mapa dróg 1890 (a
+bar of 10 versts, "Масштабъ"). **None seen:** von Pfau 1770 (only the title at the foot; the sheet may carry it elsewhere),
+Trąbczyn 1790 (a sketch on a book page), Perthées 1798 (a mosaic of sheets; the cartouche is on another one).

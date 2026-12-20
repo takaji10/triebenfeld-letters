@@ -199,6 +199,7 @@ maps:
     url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17927680"
     orientation: north-up
     view_rotation: 0
+    open_rotation: 39.8   # degrees clockwise (the editor, 2026-12-20): the north-up image shows the paper slanted; turned 39.8 the sheet stands upright (the smallest box round the paper is at 50.2 degrees; measured by Claude on the whole-sheet face)
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Prussia/Mapa terenów obejmująca wsie Królików, Rzegocin, Grab i Łukom (1800-1815) (1.402.0.-.127 - 12)/1_402_0_0_127-12_0001_rotated.jpg'
     width: 18824
     height: 15343
@@ -331,7 +332,7 @@ maps:
     scale: "about 1:500 000"
     orientation: north-up
     view_rotation: 90   # the editor, 2026-12-18: turned 90 degrees clockwise to read upright
-    open_turned: true   # the editor, 2026-12-20: the map view opens turned (button: "As drawn") and the thumbnail is turned the same way
+    open_rotation: 90   # degrees clockwise (the editor, 2026-12-20): the map view and the thumbnail open turned, the sheet upright; the button gives the north-up image
     original: 'J:/Documents/Archive/Genealogy/References/Maps/Congress Poland (1815-1915)/Congress Poland 1816-1844 (1827, Colberg)/Kalisz Voivodeship.jpg'
     width: 16171
     height: 11749
@@ -719,6 +720,7 @@ maps:
     in_project: true
   slupca1957:
     cited_as: "Słupca 1957"
+    scale: "1:100 000"   # printed under the map as Skala 1:100 000 with a bar to 10 km, read by Claude from the image 2026-12-20 (the editor to confirm)
     year: 1957
     kind: topographic
     collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19

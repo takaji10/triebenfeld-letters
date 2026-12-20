@@ -24,7 +24,7 @@ ams1962:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=ams1962
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 13528
   height: 17841
   rms_m: 37.99
@@ -2759,7 +2759,7 @@ bildplan1944:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=bildplan1944
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 14405
   height: 14425
   rms_m: 8.53
@@ -2844,7 +2844,7 @@ blaeu1665:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 7588
   height: 6573
   rms_m: null
@@ -2957,7 +2957,7 @@ chrusciki1869:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3396
   height: 2129
   rms_m: null
@@ -2993,7 +2993,7 @@ chrusciki1873:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3260
   height: 3006
   rms_m: null
@@ -3024,7 +3024,7 @@ chrzanowski1859:
   warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=chrzanowski1859
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 17436
   height: 13816
   rms_m: 2317.48
@@ -4485,7 +4485,7 @@ colberg1827:
   warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=colberg1827
   sat_warp: null
   view_rotation: 90
-  open_turned: true
+  open_rotation: 90
   width: 16171
   height: 11749
   rms_m: 1563.19
@@ -5015,7 +5015,7 @@ drzewce1868:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3408
   height: 2632
   rms_m: null
@@ -5051,7 +5051,7 @@ drzewce1890a:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3424
   height: 2590
   rms_m: null
@@ -5085,7 +5085,7 @@ drzewce1890b:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3428
   height: 2149
   rms_m: null
@@ -5121,7 +5121,7 @@ drzewce1900a:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 4248
   height: 2560
   rms_m: null
@@ -5157,7 +5157,7 @@ drzewce1900b:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3325
   height: 3238
   rms_m: null
@@ -5191,7 +5191,7 @@ garbin1896:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 4863
   height: 3275
   rms_m: null
@@ -5222,7 +5222,7 @@ gilly1802:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=gilly1802
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 10807
   height: 8112
   rms_m: 164.11
@@ -6688,7 +6688,7 @@ gradzyn1872a:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3436
   height: 2564
   rms_m: null
@@ -6724,7 +6724,7 @@ gradzyn1872b:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3432
   height: 3098
   rms_m: null
@@ -6755,7 +6755,7 @@ hohensalza1942:
   warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=hohensalza1942
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 8973
   height: 8377
   rms_m: 91.15
@@ -8300,7 +8300,7 @@ hollring1804:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=hollring1804
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 18001
   height: 13822
   rms_m: 0.0
@@ -8414,7 +8414,7 @@ kopojno1869:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3501
   height: 5293
   rms_m: null
@@ -8450,7 +8450,7 @@ kopojno1910a:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3424
   height: 2636
   rms_m: null
@@ -8486,7 +8486,7 @@ kopojno1910b:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 2633
   height: 3419
   rms_m: null
@@ -8524,7 +8524,7 @@ kopojno1910c:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3436
   height: 2525
   rms_m: null
@@ -8560,7 +8560,7 @@ koszelewskalaka1876:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3464
   height: 3402
   rms_m: null
@@ -8596,7 +8596,7 @@ kozlowski1861:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=kozlowski1861
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 15757
   height: 12140
   rms_m: 5.77
@@ -9715,7 +9715,7 @@ krolikow1800:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=krolikow1800
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 39.8
   width: 18824
   height: 15343
   rms_m: 41.19
@@ -9803,7 +9803,7 @@ lazinsk1876:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3033
   height: 3236
   rms_m: null
@@ -9837,7 +9837,7 @@ lukom1766:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=lukom1766
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 8808
   height: 7052
   rms_m: 335.74
@@ -10162,7 +10162,7 @@ mapadrogi1890:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=mapadrogi1890
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 11009
   height: 14250
   rms_m: 435.34
@@ -11235,7 +11235,7 @@ messtischblatt1940:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=messtischblatt1940
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 33288
   height: 22044
   rms_m: 32.66
@@ -14415,7 +14415,7 @@ pambo1803:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=pambo1803
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 24801
   height: 19218
   rms_m: 1.42
@@ -14530,7 +14530,7 @@ pelzucki1896:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=pelzucki1896
   sat_warp: https://takaji10.github.io/triebenfeld-maps/pelzucki1896/sat_overlay.html
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 21715
   height: 14206
   rms_m: 2.71
@@ -19736,7 +19736,7 @@ pelzucki1901:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=pelzucki1901
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 9442
   height: 6629
   rms_m: 6.25
@@ -19847,7 +19847,7 @@ perthees1798:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=perthees1798
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 6848
   height: 7536
   rms_m: 314.15
@@ -20736,7 +20736,7 @@ reymann1834:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=reymann1834
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 9722
   height: 7260
   rms_m: 511.75
@@ -22223,7 +22223,7 @@ richter1843:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=richter1843
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 13894
   height: 19915
   rms_m: 423.58
@@ -24422,7 +24422,7 @@ slupca1957:
   title_en: Map of the Słupca poviat
   title_de: null
   maker: Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych
-  scale: null
+  scale: 1:100 000
   year: 1957
   kind: topographic
   kind_en: Topographic map
@@ -24438,7 +24438,7 @@ slupca1957:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=slupca1957
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 6132
   height: 8286
   rms_m: 37.61
@@ -26294,7 +26294,7 @@ swiatniki1893a:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3256
   height: 2672
   rms_m: null
@@ -26330,7 +26330,7 @@ swiatniki1893b:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3424
   height: 2791
   rms_m: null
@@ -26366,7 +26366,7 @@ swiatniki1893c:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3436
   height: 2855
   rms_m: null
@@ -26402,7 +26402,7 @@ swiatniki1900a:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3436
   height: 2881
   rms_m: null
@@ -26438,7 +26438,7 @@ swiatniki1900b:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3432
   height: 2375
   rms_m: null
@@ -26471,7 +26471,7 @@ trabczyn1790:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=trabczyn1790
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 4590
   height: 5319
   rms_m: 1091.07
@@ -26895,7 +26895,7 @@ trojwiorstowki1880:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=trojwiorstowki1880
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 9763
   height: 7173
   rms_m: 187.92
@@ -28981,7 +28981,7 @@ trojwiorstowkiloc:
   warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=trojwiorstowkiloc
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 7844
   height: 6045
   rms_m: 117.52
@@ -31326,7 +31326,7 @@ vonpfau1770:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=vonpfau1770
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 12556
   height: 8304
   rms_m: 1070.57
@@ -32064,7 +32064,7 @@ wlodzimirow1896:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3452
   height: 2504
   rms_m: null
@@ -32095,7 +32095,7 @@ wreschen1901:
   warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=wreschen1901
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 8496
   height: 7766
   rms_m: 244.27
@@ -33976,7 +33976,7 @@ wypalanki1896:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3793
   height: 3280
   rms_m: null
@@ -34009,7 +34009,7 @@ zagorow1841:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=zagorow1841
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 8916
   height: 5470
   rms_m: 11.4
@@ -34178,7 +34178,7 @@ zagorow1871:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3416
   height: 1339
   rms_m: null
@@ -34213,7 +34213,7 @@ zagorow1875:
   warp: null
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 3268
   height: 3247
   rms_m: null
@@ -34247,7 +34247,7 @@ zagorowo1799:
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=zagorowo1799
   sat_warp: null
   view_rotation: 0
-  open_turned: false
+  open_rotation: 0
   width: 9729
   height: 10850
   rms_m: 102.94

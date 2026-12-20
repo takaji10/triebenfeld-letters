@@ -160,6 +160,27 @@ def literature(expected):
     return made, count
 
 
+def turned_face(content, degrees):
+    """A map that opens turned in the viewer (open_rotation, degrees clockwise) shows its card the same way
+    (the editor, 2026-12-20). A turn that is not a multiple of 90 leaves white corners: the face is cropped to
+    the paper (cream pixels), which is also what leaves out the photograph's black surround."""
+    import io
+    from PIL import Image
+    im = Image.open(io.BytesIO(content)).convert('RGB')
+    im = im.rotate(-degrees, expand=True, resample=Image.BICUBIC, fillcolor=(255, 255, 255))
+    if degrees % 90:
+        import numpy as np
+        a = np.asarray(im).astype(int)
+        paper = (a[..., 0] > 90) & ((a[..., 0] - a[..., 2]) > 25)
+        ys, xs = np.nonzero(paper)
+        x0, x1 = np.percentile(xs, [0.05, 99.95])
+        y0, y1 = np.percentile(ys, [0.05, 99.95])
+        im = im.crop((int(x0), int(y0), int(x1) + 1, int(y1) + 1))
+    buf = io.BytesIO()
+    im.save(buf, 'JPEG', quality=85)
+    return buf.getvalue()
+
+
 def maps(expected):
     """The maps' whole faces, fetched from the tiles' lowest whole-map level.
 
@@ -229,14 +250,8 @@ def maps(expected):
             print(f'map {key}: the tiles served no whole map, no thumb')
             continue
         count += 1
-        if m.get('open_turned') and m.get('view_rotation'):
-            # opens turned in the viewer, so the card shows it turned the same way (clockwise)
-            from PIL import Image
-            import io
-            im = Image.open(io.BytesIO(content)).convert('RGB')
-            buf = io.BytesIO()
-            im.rotate(-m['view_rotation'], expand=True, resample=Image.BICUBIC).save(buf, 'JPEG', quality=85)
-            content = buf.getvalue()
+        if m.get('open_rotation'):
+            content = turned_face(content, float(m['open_rotation']))
         dst = os.path.join(THUMBS, f'map-{key}.jpg')
         expected.add(os.path.basename(dst))
         # The tiles are the source and can be cut again (a map re-backed onto

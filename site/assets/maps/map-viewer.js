@@ -461,17 +461,19 @@ better scan does not move them.
   // "As drawn" once turned. A map with no view_rotation needs no button.
   var rotbtn = document.getElementById('map-rot');
   if (rotbtn) {
-    if (!ROT) rotbtn.hidden = true;
-    // open_turned: the map opens turned (the editor, 2026-12-20), the button offers the sheet as drawn.
-    if (ROT && M.open_turned) {
-      viewer.viewport.setRotation(ROT, true);
-      rotbtn.textContent = rotbtn.getAttribute('data-drawn');
-    }
+    // open_rotation (degrees clockwise; the editor, 2026-12-20): the map opens turned, the sheet upright, and
+    // the button gives the north-up image ("North up"), then back ("As drawn"). Without it the map opens
+    // as stored and the button turns it by view_rotation.
+    var OPEN = M.open_rotation || 0;
+    var TARGET = OPEN || ROT;
+    if (!TARGET) rotbtn.hidden = true;
+    if (OPEN) viewer.viewport.setRotation(OPEN, true);
     rotbtn.addEventListener('click', function () {
       var turned = viewer.viewport.getRotation() !== 0;
-      viewer.viewport.setRotation(turned ? 0 : ROT, true);
-      rotbtn.textContent = turned ? rotbtn.getAttribute('data-north')
-                                  : rotbtn.getAttribute('data-drawn');
+      viewer.viewport.setRotation(turned ? 0 : TARGET, true);
+      var drawnLabel = OPEN ? turned : !turned;   // true: the button now offers "As drawn"
+      rotbtn.textContent = drawnLabel ? rotbtn.getAttribute('data-drawn')
+                                      : rotbtn.getAttribute('data-north');
     });
   }
 })();
