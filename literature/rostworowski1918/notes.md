@@ -167,7 +167,7 @@ are in the transcript:
   **Michalina z Prusimskich Dąbska, later Miączyńska** (people.yml
   `prusimska-michalina`): the February memorial and the July decree match
   the petitions the edition holds (AGAD 1/174/0/1/6 and 1/174/0/2/73, the
-  restitution papers of 1807), and Pachoński (1982) tells the same story.
+  restitution papers of 1807), and Pachoński (1984) tells the same story.
 - **Wybicki** is Józef Wybicki, already in the edition's people (the
   Emperor's decree of 5 June 1807 at Finckenstein restoring his estates —
   also named in Łukasiewicz (1997) and ruled there); **Niemojewski** is

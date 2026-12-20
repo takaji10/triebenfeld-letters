@@ -363,7 +363,7 @@ second set"):
 - Żychliński (1891) on Michalina's marriage (five letters of Oe 1 Bü 9454),
   her mother's death (Nr. 1414, document 2) and Włodzimierz (the summons of
   1860, APP 53/968/0/-/783);
-- Pachoński (1982) on the boundary commission (Konin Gr.145), the
+- Pachoński (1984) on the boundary commission (Konin Gr.145), the
   confiscation (Nr. 3570), Venice (Nr. 1414) and the restitution of 1807
   (the two AGAD holdings).
 

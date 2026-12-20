@@ -1,6 +1,6 @@
 ---
 work: "pachonski1982"
-title: "Pachoński (1982)"
+title: "Pachoński (1984)"
 lang: de
 permalink: "/de/literatur/pachonski1982/"
 alt_url: "/literature/pachonski1982/"

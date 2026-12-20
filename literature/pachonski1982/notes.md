@@ -1,4 +1,4 @@
-# Pachoński (1982): notes
+# Pachoński (1984): notes
 
 ## How it came in (2026-10-19)
 
@@ -126,7 +126,7 @@ PSB is alphabetical, and the RCIN catalogue titles vol. 28
 "Potocki Ignacy Roman - Przerębski Mikołaj" (1984-1985) and vol. 26 ends at
 "Piotrowski Mieczysław Tadeusz", so a "Prusimski" entry cannot be in vol. 27.
 Pages 582-584 stand as the file's own page marks give them. The work's label
-"Pachoński (1982)" and its `year: 1982` were left as they were (the label is
+"Pachoński (1984)" and its `year: 1982` were left as they were (the label is
 used across the site); the bibliography entry prints 1984-85. The title page
 of the volume has not been read.
 

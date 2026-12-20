@@ -6,24 +6,9 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-60 open: 1 question, 24 decision, 11 task, 16 claude, 8 waiting.
+59 open: 1 question, 24 decision, 10 task, 16 claude, 8 waiting.
 
 ## The bibliography (2026-12-19)
-
-- [ ] **Fill the remaining gaps in the printed works and the press of the bibliography** (`t1001-bibliography-gaps-works`, task). The bibliography page (Sources menu, /sources/bibliography/) marks as "Incomplete" every
-      entry whose citation lacks a detail that neither the edition's records, your
-      bibliography nor the sources' own web pages give. Closed from the web pages on
-      2026-12-20: the title page of Boniecki's volume 2 (1900, Gebethner i Wolff), the
-      imprint of Dorow and the volumes of Nazwy miejscowe Polski, the printed pages of
-      four Gloger entries, and the page numbers of the newspapers (Chicago does not
-      require them). What is left among the printed works: the printed page of Gloger's
-      "Folwark" (vol. 2). It stands on scan page 169 of the Wikisource copy, whose scan
-      pages carry no printed numbers; the address you gave is already in the entry, so
-      only the printed page of that entry in the book is missing. Answered by you on
-      2026-12-20: the year and publisher of Żychliński (1885, Leitgeber). Pachoński's
-      entry is vol. 28, 1984-85, settled from the alphabetical order of the volumes.
-      Each answer closes a gap in `gaps:` of reference/bibliography.yml.
-      Concerns: [Dorow (1843)](/literature/dorow1843/), [Nazwy miejscowe Polski](/literature/nmpol/), [Echo Tureckie, 1931](/newspapers/echotureckie1931018/)
 
 - [ ] **Rule the differences between your bibliography and the records that Claude could not settle** (`t1003-bibliography-differences`, question). Setting your bibliography (the maps, the manuscripts and the printed works) against the
       entries the site generated from its own records, the two disagreed in about thirty
@@ -59,9 +44,9 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Wörterbuchnetz; Krünitz from the Trier project; four Gloger entries with their
       printed pages from the Wikisource index; Arct's pages as the editor gave them).
       What is still missing is marked "Incomplete": the volume and page of each Krünitz
-      entry, the printed page of Gloger's Folwark (vol. 2), the last year of Grimm's
-      volumes, and the fonds and address of the Mencel description on Szukaj w
-      Archiwach. The glossary's source lines are corrected with them where they differ.
+      entry, and the last year of Grimm's volumes. (Gloger's "Folwark", vol. 2, 161, and
+      the Mencel description's fonds and address were supplied by you on 2026-12-20.)
+      The glossary's source lines are corrected with them where they differ.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

@@ -1,34 +1,6 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
-- id: t1001-bibliography-gaps-works
-  group: The bibliography (2026-12-19)
-  title: Fill the remaining gaps in the printed works and the press of the bibliography
-  kind: task
-  text: >-
-    The bibliography page (Sources menu, /sources/bibliography/) marks as "Incomplete" every entry whose
-    citation lacks a detail that neither the edition's records, your bibliography nor the sources' own web
-    pages give. Closed from the web pages on 2026-12-20: the title page of Boniecki's volume 2 (1900, Gebethner i
-    Wolff), the imprint of Dorow and the volumes of Nazwy miejscowe Polski, the printed pages of four Gloger
-    entries, and the page numbers of the newspapers (Chicago does not require them). What is left among the
-    printed works: the printed page of Gloger's "Folwark" (vol. 2). It stands on scan page 169 of the Wikisource copy,
-    whose scan pages carry no printed numbers; the address you gave is already in the entry, so only the printed
-    page of that entry in the book is missing. Answered by you on 2026-12-20: the year and publisher of Żychliński
-    (1885, Leitgeber). Pachoński's entry is vol. 28, 1984-85, settled from the alphabetical order of the volumes.
-    Each answer closes a gap in `gaps:` of reference/bibliography.yml.
-  options: []
-  links:
-  - type: lit
-    slug: dorow1843
-    label: Dorow (1843)
-  - type: lit
-    slug: nmpol
-    label: Nazwy miejscowe Polski
-  - type: np
-    slug: echotureckie1931018
-    label: Echo Tureckie, 1931
-  nc: ''
-  audit_note: ''
 - id: t1003-bibliography-differences
   group: The bibliography (2026-12-19)
   title: Rule the differences between your bibliography and the records that Claude could not settle
@@ -76,9 +48,9 @@ items:
     links to its entry there. The works' own details were read from their digital editions on 2026-12-20 (Adelung and
     Grimm with the volume and column of each entry from the Wörterbuchnetz; Krünitz from the Trier project; four
     Gloger entries with their printed pages from the Wikisource index; Arct's pages as the editor gave them). What is
-    still missing is marked "Incomplete": the volume and page of each Krünitz entry, the printed page of Gloger's
-    Folwark (vol. 2), the last year of Grimm's volumes, and the fonds and address of the Mencel description on Szukaj w
-    Archiwach. The glossary's source lines are corrected with them where they differ.
+    still missing is marked "Incomplete": the volume and page of each Krünitz entry, and the last year of Grimm's volumes. (Gloger's "Folwark", vol. 2, 161, and the Mencel
+    description's fonds and address were supplied by you on 2026-12-20.) The glossary's source lines are corrected
+    with them where they differ.
   options: []
   links: []
   nc: ''
@@ -1148,6 +1120,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1001-bibliography-gaps-works
+  title: Fill the remaining gaps in the printed works and the press of the bibliography
+  date: '2026-12-20'
+  answer: Closed from the works' web pages and your answers
+  note: 'Boniecki vol. 2 (1900, Gebethner i Wolff, from the title page), Dorow, Nazwy miejscowe Polski, four Gloger pages and the newspapers (Chicago needs no page) from the web pages; Żychliński 1885 (Leitgeber), the fonds, the survey date, Mencel and Gloger Folwark (vol. 2, 161) from the editor; Pachoński is vol. 28, 1984-85, settled from the alphabetical order of the PSB, and the work is now cited Pachoński (1984).'
 - id: t1002-bibliography-gaps-archives-maps
   title: Name the fonds of three holdings and the date of your cemetery visit
   date: '2026-12-20'

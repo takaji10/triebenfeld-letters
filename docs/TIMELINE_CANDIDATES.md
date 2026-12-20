@@ -56,7 +56,7 @@ Era names are those of reference/eras.yml: medieval, prusimski-boundary, insurge
 - Era: insurgency
 - Title: Antoni Prusimski escapes abroad with his wife
 - Note: After the rising of 1794 collapses, Prusimski is declared a rebel and his estates (Trąbczyn among them) confiscated; at the end of the year he gets away to Venice with his wife Marianna Dąmbska and considerable means, and joins the emigrants there.
-- Source: Pachoński (1982), p. 583 (`pachonski1982`)
+- Source: Pachoński (1984), p. 583 (`pachonski1982`)
 - Quotation: "At the end of 1794 he managed to escape to Venice with his wife Marianna Dąmbska, and with considerable means."
 - Documents: no (I. HA GR Rep. 7 C Nr. 1414 begins in December 1796; the timeline's 1794 event covers the confiscation, and 1796-12-14 the Venice dispatch). This fills the gap between them.
 
@@ -83,7 +83,7 @@ Era names are those of reference/eras.yml: medieval, prusimski-boundary, insurge
 - Era: restitution
 - Title: Michalina Prusimska, widow Dąmbska, marries Count Stanisław Miączyński
 - Note: Michalina, who holds the restored Trąbczyn estates, marries the Napoleonic officer Stanisław Miączyński, whose family keeps Trąbczyn until 1892; the couple live at Trąbczyn and Pawłowo.
-- Sources: Żychliński (1891), p. 221 (`zychlinski1891`); Pachoński (1982), p. 583 (`pachonski1982`); Minakowska (2026, Miączyński), passage c03 (`minakowska2026miaczynski`)
+- Sources: Żychliński (1891), p. 221 (`zychlinski1891`); Pachoński (1984), p. 583 (`pachonski1982`); Minakowska (2026, Miączyński), passage c03 (`minakowska2026miaczynski`)
 - Quotation: "having won her heart, he married her in August 1809" (Żychliński)
 - Documents: differ/open. The edition's own entries say about 1814 (inferred from the letters of 1815); the marriage act of 17 August 1810 is already an open question in NEEDS_CONFIRMATION. Not for the timeline until the editor rules.
 
@@ -243,7 +243,7 @@ The strongest, with a firm date and a sure link to Trąbczyn: 1, 2, 4, 5, 6, 13.
 - Kneifel (1937), p. 248 and Breyer (1938), p. 11: the founding of the town of Zagórów in 1445 (or 1307 per the mayor's report of 1820); the timeline has 1407. A difference of dating, not a new event.
 - Ostensacken / Kraus (2001), p. 42: the Prince sold "Betsche, Zogorowo, Trobczyn, Botkowo und Winiec weit unter Wert"; undated in the passage.
 - Materialien (1861), p. 159: the Prince's grant, valued at 12,000 Thaler, lists Trombczyn, Nowa Wieś, Łazy, Szetlewek; already on the timeline as 1796-08-09. Wąsicki (1953), p. 174 and Breyer (1938), p. 21 repeat the 1796 grant.
-- Pachoński (1982), p. 583: Sejm commissions of 1773-75 to settle disputes over Trąbczyn; no date finer than the Sejm of 1773-1775, and the timeline has the commission of 1775-09-13.
+- Pachoński (1984), p. 583: Sejm commissions of 1773-75 to settle disputes over Trąbczyn; no date finer than the Sejm of 1773-1775, and the timeline has the commission of 1775-09-13.
 - Chodyła (2015), pp. 31-32: Trąbczyńskie Nowe Olędry "after 1754 and before 1767" and Łazy "after 1754 ... before 1789": ranges, not events.
 - Chodyła (2015), p. 49: the Wrąbczynek konotacje of 23 July 1776 and 30 September 1777 (Zagórów parish, starosty of Pietrzyków): a neighbouring place, only loosely about Zagórów.
 - Chodyła (2015), p. 146: rent settlements founded 1794-1863 (Olchowo, Emilienheim, Tarszewo, Mały Las, Chruściki): a range with no single date each; Breyer's account of their founding is no. 5.
