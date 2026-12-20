@@ -119,6 +119,13 @@ ORDER = [
 # sheets looked at and left out: listed so that they are not marked again
 NOT_USED = {"weydner1804"}
 
+# What the editor's own papers say about a sheet that the place pages cite but the edition does not hold yet
+# (the editor, 2026-12-19/20): kept here so that the row says where to look for it.
+WANTED_NOTES = {
+    "wig1933": "The editor's bibliography has a sheet of the Wojskowy Instytut Geograficzny, 1933, \"(B33 Konin), "
+               "Lane 40 Pole 26 (A40 B26)\", on Mapster (id 11800321): probably this one, not confirmed.",
+}
+
 
 def published_maps(ref):
     """The maps with in_project: true in the register on origin/main."""
@@ -200,6 +207,36 @@ def main():
             f"<td class='n'>{n}</td>"
             f"<td class='g'>{gstat}</td>"
             f"<td class='x'>{note_html}</td></tr>")
+    # Maps the place pages cite that the edition does not hold yet (the editor, 2026-12-20: "if there's a map missing
+    # that's referenced, note it on the list of maps to label"): in the register with in_project false, left out of ORDER,
+    # not set aside (NOT_USED), and named in a place's description or among its map appearances. They have no sheet to
+    # label, so the row has no link; once the image is brought in (docs/ADDING_A_MAP.md) the map goes into ORDER.
+    listed = {k for k, _ in ORDER}
+    texts = {}
+    for p in (ROOT / "reference" / "gazetteer").glob("*.yml"):
+        g = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+        texts[g.get("heading") or p.stem] = g.get("text_en") or ""
+    for key, m in maps.items():
+        m = m or {}
+        if key in listed or key in NOT_USED or m.get("in_project") or not m.get("cited_as"):
+            continue
+        places = sorted(h for h, t in texts.items() if m["cited_as"] in t)
+        n = find.get(key, 0)
+        if not places and not n:
+            continue
+        where = ("cited in the descriptions of " + ", ".join(places) if places else "named among the maps of a place")
+        extra = WANTED_NOTES.get(key, "")
+        rows.append(
+            f"<tr><td class='m'><b>{m['cited_as']}</b>"
+            f"<div class='y'>{m.get('year')} · {m.get('kind', '—')}</div></td>"
+            f"<td class='s'><span class='todo'>not in the edition yet</span></td>"
+            f"<td class='w'><span class='dim'>—</span></td>"
+            f"<td><span class='dim'>needs the sheet</span></td>"
+            f"<td class='o'><span class='dim'>—</span></td>"
+            f"<td class='n'>{n}</td>"
+            f"<td class='g'><span class='dim'>—</span></td>"
+            f"<td class='x'><div class='note'>Referenced but missing: {where}. The map's image has not been brought in "
+            f"(docs/ADDING_A_MAP.md). {extra}</div></td></tr>")
     html = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Label the maps</title>
