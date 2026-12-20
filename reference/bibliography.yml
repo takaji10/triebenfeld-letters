@@ -152,6 +152,26 @@ reference:
       “Trąbczyn.” In *Słownik geograficzny Królestwa Polskiego*, edited by Bronisław Chlebowski, vol. 12,
       448–49. Warsaw: Kasa im. Józefa Mianowskiego, 1892.
       http://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448.
+  - work: gloger
+    head: "Folwark"
+    text: >-
+      “Folwark.” In *Encyklopedia staropolska*, vol. 2. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Folwark
+  - work: gloger
+    head: "Propinacja"
+    text: >-
+      “Propinacja.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Propinacja
+  - work: gloger
+    head: "Sołtys, sołtystwo"
+    text: >-
+      “Sołtys, sołtystwo.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Sołtys,_sołtystwo
+  - work: gloger
+    head: "Starosta"
+    text: >-
+      “Starosta.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta
+  - work: gloger
+    head: "Włóka"
+    text: >-
+      “Włóka.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka
   - work: mencel
     head: "Patrimonial courts in South Prussia"
     text: >-
@@ -225,7 +245,7 @@ printed_units:
 gaps:
   boniecki1900: The year as printed on the title page (the record reckons 1900 from the usual date of volume 2; the editor’s bibliography gives the whole series, 1899-1913).
   dorow1843: The publisher (the record gives only "Leipzig, 1843").
-  nmpol: The title of the series in full, the editors and publisher, and the volumes the cited entries stand in.
+  nmpol: The publisher and place of the volumes.
   pachonski1982: The volume and year (the editor’s bibliography gives vol. 28, 1984-85, the record vol. 27, 1982-83; to-do t1003).
   zychlinski1885: The year as printed (reckoned from the series, not read off a title page) and the publisher.
   dziennikpoznanski19370807: The page number.
@@ -241,3 +261,8 @@ gaps:
   ref-grimm: The authors' names, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition by address).
   ref-kruenitz: The author's full name, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition of the University of Trier by address).
   ref-mencel: The fonds the description belongs to and its address on Szukaj w Archiwach.
+  ref-gloger-folwark: The pages of the entry (the volume, 2, is the one Wikisource gives for it).
+  ref-gloger-propinacja: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
+  ref-gloger-soltys-soltystwo: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
+  ref-gloger-starosta: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
+  ref-gloger-wloka: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
