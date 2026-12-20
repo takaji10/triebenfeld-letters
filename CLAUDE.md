@@ -24,6 +24,10 @@ files it points to.
   known.
 - The editor is `takaji10`. They do not read German: German text is written
   here, and checked by the claim check or by Claude, not by them.
+- `docs/CITATION_STYLE.md`: the one citation style for the site and the book (the editor,
+  2026-12-20; draft): Chicago notes-and-bibliography, with the German and Polish terms and
+  the archival form. `/sources/bibliography/` is built from the records and
+  `reference/bibliography.yml` (WORKING_NOTES, "The bibliography page").
 - `docs/WORKING_NOTES.md`: how the editor works, the mistakes already made
   once, and the traps in the tools. **Read it.**
 - No paid model run without the editor's agreement to that run; free checks
