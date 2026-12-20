@@ -221,7 +221,7 @@ layout: default
     <div id="map-viewer" class="map-viewer" style="aspect-ratio: {{ m.width }} / {{ m.height }};"></div>
     <div class="map-tools">
       <button type="button" class="vbtn map-rotbtn" id="map-rot"
-              data-north="{{ t.map_north }}" data-drawn="{{ t.map_asdrawn }}">{{ t.map_north }}</button>
+              data-north="{{ t.map_north }}" data-drawn="{{ t.map_asdrawn }}">{% if m.open_turned %}{{ t.map_asdrawn }}{% else %}{{ t.map_north }}{% endif %}</button>
       {%- if m.farms and m.farms.marks.size > 0 %}
       <button type="button" class="vbtn" id="farm-layer" aria-pressed="true">{{ t.map_farms_layer }}</button>
       {%- endif %}

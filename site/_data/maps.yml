@@ -4479,6 +4479,7 @@ colberg1827:
   warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=colberg1827
   sat_warp: null
   view_rotation: 90
+  open_turned: true
   width: 16171
   height: 11749
   rms_m: 1563.19

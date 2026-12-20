@@ -229,6 +229,14 @@ def maps(expected):
             print(f'map {key}: the tiles served no whole map, no thumb')
             continue
         count += 1
+        if m.get('open_turned') and m.get('view_rotation'):
+            # opens turned in the viewer, so the card shows it turned the same way (clockwise)
+            from PIL import Image
+            import io
+            im = Image.open(io.BytesIO(content)).convert('RGB')
+            buf = io.BytesIO()
+            im.rotate(-m['view_rotation'], expand=True, resample=Image.BICUBIC).save(buf, 'JPEG', quality=85)
+            content = buf.getvalue()
         dst = os.path.join(THUMBS, f'map-{key}.jpg')
         expected.add(os.path.basename(dst))
         # The tiles are the source and can be cut again (a map re-backed onto

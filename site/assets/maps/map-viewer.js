@@ -462,6 +462,11 @@ better scan does not move them.
   var rotbtn = document.getElementById('map-rot');
   if (rotbtn) {
     if (!ROT) rotbtn.hidden = true;
+    // open_turned: the map opens turned (the editor, 2026-12-20), the button offers the sheet as drawn.
+    if (ROT && M.open_turned) {
+      viewer.viewport.setRotation(ROT, true);
+      rotbtn.textContent = rotbtn.getAttribute('data-drawn');
+    }
     rotbtn.addEventListener('click', function () {
       var turned = viewer.viewport.getRotation() !== 0;
       viewer.viewport.setRotation(turned ? 0 : ROT, true);
