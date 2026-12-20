@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet east of and belonging to Myszaków. First appeared on Richter 1843.
+Hamlet east of and belonging to Myszaków. First appeared on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}).
 
 </div>
 {% endraw %}

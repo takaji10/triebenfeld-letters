@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet south of and belonging to Grądzeń. *Las* is “forest” in Polish and likely refers to the name of the forest outside Grądzeń. First appeared on Messtischblatt 1940.
+Hamlet south of and belonging to Grądzeń. *Las* is “forest” in Polish and likely refers to the name of the forest outside Grądzeń. First appeared on [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}).
 
 </div>
 {% endraw %}

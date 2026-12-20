@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) which existed south of Kopojno. Only one map noted this feature (Reymann 1834).
+[Folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) which existed south of Kopojno. Only one map noted this feature ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

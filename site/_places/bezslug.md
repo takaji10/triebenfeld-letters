@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) which existed north of Łazińsk Pierwszy. Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry (Gilly 1802); *Beźsług* (Richter 1843).
+[Tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) which existed north of Łazińsk Pierwszy. Possibly depicted as an unlabeled tavern east of Trąbczyńskie Stare Olędry ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Beźsług* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

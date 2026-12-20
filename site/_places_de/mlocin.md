@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Field named on the Army Map Service 1962, Messtischblatt 1940 and Słupca 1957 sheets.
+Field named on the [Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %}), [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}) and [Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %}) sheets.
 
 </div>
 {% endraw %}

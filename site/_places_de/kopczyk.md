@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Apiary]({% endraw %}{{ '/glossary/#pasieka' | relative_url }}{% raw %}) in the forest about 2 km southwest of Łazińsk Drugi. *Kopczyk* (Reymann 1834); *Kar. [Karczma] Kopczyk* (Richter 1843, which makes it a tavern); *Bn H. [Bienenhaus] Kapczik* (Trójwiorstówki 1880, the German print's rendering of the Russian *П.*); *П. [Пасѣка] Копчикъ* (Trójwiorstówki, Library of Congress copy, the key of whose sheet gives *П.* as Пасѣка, an apiary).
+[Apiary]({% endraw %}{{ '/glossary/#pasieka' | relative_url }}{% raw %}) in the forest about 2 km southwest of Łazińsk Drugi. *Kopczyk* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})); *Kar. [Karczma] Kopczyk* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}), which makes it a tavern); *Bn H. [Bienenhaus] Kapczik* ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %}), the German print's rendering of the Russian *П.*); *П. [Пасѣка] Копчикъ* (Trójwiorstówki, Library of Congress copy, the key of whose sheet gives *П.* as Пасѣка, an apiary).
 
 </div>
 {% endraw %}

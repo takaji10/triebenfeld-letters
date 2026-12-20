@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Possibly a site of windmills which existed south of Łukom. Only one map noted this feature (Richter 1843, Fig. 76).
+Possibly a site of windmills which existed south of Łukom. Only one map noted this feature ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %}), Fig. 76).
 
 </div>
 {% endraw %}

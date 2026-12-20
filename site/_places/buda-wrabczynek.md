@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village about 1 km southeast of Wrąbczynkowskie Holendry. Only one map noted this feature (Reymann 1834).
+Village about 1 km southeast of Wrąbczynkowskie Holendry. Only one map noted this feature ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

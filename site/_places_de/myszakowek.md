@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Łukom. According to Chodyła, Myszakówek was established as an Olędry[^50] before 1789 (however, it does not appear on Łukom 1766) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and *Zagórowskie Olędry*.[^51] First appeared on Perthées 1798; as *Myszakowko* (Gilly 1802). Nazwy miejscowe Polski records *Myszakówek* (1859).[^52] In 1791 its 16 inhabitants were all dissenters.[^53]
+Village east of Łukom. According to Chodyła, Myszakówek was established as an Olędry[^50] before 1789 (however, it does not appear on [Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and *Zagórowskie Olędry*.[^51] First appeared on [Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %}); as *Myszakowko* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records *Myszakówek* (1859).[^52] In 1791 its 16 inhabitants were all dissenters.[^53]
 
 [^50]: [Ibid 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
 

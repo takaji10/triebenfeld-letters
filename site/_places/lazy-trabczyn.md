@@ -24,7 +24,7 @@ hits_docs_count: 6
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^36] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^37] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^38] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^39] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^40] *Lase* (von Pfau 1770); *Lasy* (Trąbczyn 1790). In 1791 the table of the grain levy entered Łazy with 5 farming hearths; the Prussian register of about 1797 gives it 5 houses.[^41]
+Village south of Trąbczyn. According to Breyer, *Łazy* referred to a cleared marshy area (Ger. *Brücher*).[^36] Mentioned at least as early as 1597 in metrical records from Trąbczyn Catholic parish.[^37] In 1791, Łazy was inhabited by 48 people of Catholic faith.[^38] Chodyła claimed that the village of Łazy changed its legal status at some point to an Olędry[^39] on account of a Prussian register of houses and population from 1797 which listed the settlement as “*Łazy Haul[endry]*” with 42 inhabitants.[^40] *Lase* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); *Lasy* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})). In 1791 the table of the grain levy entered Łazy with 5 farming hearths; the Prussian register of about 1797 gives it 5 houses.[^41]
 
 [^36]: [Breyer, "Deutsche Gaue in Mittelpolen," 39.]({% endraw %}{{ '/literature/breyer1935gaue/#p-39' | relative_url }}{% raw %})
 

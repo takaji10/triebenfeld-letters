@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Isolated dwellings northwest of Grabina. Only one map noted this feature (Pełzucki 1896).
+Isolated dwellings northwest of Grabina. Only one map noted this feature ([Pełzucki 1896]({% endraw %}{{ '/de/karten/pelzucki1896/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

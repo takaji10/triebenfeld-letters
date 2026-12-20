@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed north of Imielno. According to Chodyła, Zagórowskie Olędry was established before 1789 on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and Myszakówek.[^119] Only one map noted this feature (Gilly 1802).
+[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed north of Imielno. According to Chodyła, Zagórowskie Olędry was established before 1789 on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included *Stara Huta* and Myszakówek.[^119] Only one map noted this feature ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})).
 
 [^119]: [Chodyła 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 

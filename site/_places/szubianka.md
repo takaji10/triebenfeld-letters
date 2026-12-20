@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Forest named on the Messtischblatt 1940 sheet.
+Forest named on the [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}) sheet.
 
 </div>
 {% endraw %}

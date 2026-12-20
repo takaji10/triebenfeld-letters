@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Place about 1.5 km west of Długa Górka. Only one map noted this feature (*Jasniczy*, Richter 1843), and a printing error leaves the name uncertain.
+Place about 1.5 km west of Długa Górka. Only one map noted this feature (*Jasniczy*, [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})), and a printing error leaves the name uncertain.
 
 </div>
 {% endraw %}

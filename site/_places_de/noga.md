@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Forest northwest and southeast of Huta. Listed as a forest settlement (Pl. *osada leśna*) with one house and five inhabitants in the Geographical Dictionary of the Kingdom of Poland in 1881.[^52] Only one map noted this feature (Kozłowski 1861).
+Forest northwest and southeast of Huta. Listed as a forest settlement (Pl. *osada leśna*) with one house and five inhabitants in the Geographical Dictionary of the Kingdom of Poland in 1881.[^52] Only one map noted this feature ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})).
 
 [^52]: [“Noga” 172.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/172)
 

@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) which existed north of Łukom. Only one map noted this feature (Richter 1843). Possibly *Kol. [Kolonia] Imielno* (Messtischblatt 1940).
+[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) which existed north of Łukom. Only one map noted this feature ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})). Possibly *Kol. [Kolonia] Imielno* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

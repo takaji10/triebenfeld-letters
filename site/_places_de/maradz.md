@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Forest southwest of Stanisławów, later a settlement of dispersed dwellings. Appeared as a forest (Kozłowski 1861), as a settlement (Messtischblatt 1940) and as *Maradz* (Hohensalza 1942; Słupca 1957). Pełzucki 1896 lists stretch I–K of its boundary walk as "the felled forest Maradz of the private estate of Trąbczyn", so the forest lay on that boundary, between the peasant lands of Michalinów (stretch 9) and the lands of the Biskupice estate in the Konin uezd (stretch 11), and by 1896 it had been felled.
+Forest southwest of Stanisławów, later a settlement of dispersed dwellings. Appeared as a forest ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})), as a settlement ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})) and as *Maradz* ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %}); [Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %})). [Pełzucki 1896]({% endraw %}{{ '/de/karten/pelzucki1896/' | relative_url }}{% raw %}) lists stretch I–K of its boundary walk as "the felled forest Maradz of the private estate of Trąbczyn", so the forest lay on that boundary, between the peasant lands of Michalinów (stretch 9) and the lands of the Biskupice estate in the Konin uezd (stretch 11), and by 1896 it had been felled.
 
 </div>
 {% endraw %}

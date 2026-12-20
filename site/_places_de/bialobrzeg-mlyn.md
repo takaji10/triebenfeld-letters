@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Mill about 5 km east of Pyzdry. *Bialabruk* (von Pfau 1770); *Młyn Białobrzeg* (Perthées 1798); *Biallobrzeg M.* (Gilly 1802); *Białobrzeg M.* (Reymann 1834).
+Mill about 5 km east of Pyzdry. *Bialabruk* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Młyn Białobrzeg* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); *Biallobrzeg M.* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Białobrzeg M.* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

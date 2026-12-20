@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Field named *Iamnica* on the Army Map Service 1962 and Messtischblatt 1940 sheets and *Jamnica* on Słupca 1957.
+Field named *Iamnica* on the [Army Map Service 1962]({% endraw %}{{ '/maps/ams1962/' | relative_url }}{% raw %}) and [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}) sheets and *Jamnica* on [Słupca 1957]({% endraw %}{{ '/maps/slupca1957/' | relative_url }}{% raw %}).
 
 </div>
 {% endraw %}

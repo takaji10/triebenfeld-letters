@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet north of and belonging to Grądzeń. *Budy do Huty* (Łukom 1766); *Budy Łukomskie* (Hollring 1804); *Lukamske Budy* (Richter 1843); as part of Huta Łukomska (Słupca 1957).
+Hamlet north of and belonging to Grądzeń. *Budy do Huty* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Budy Łukomskie* ([Hollring 1804]({% endraw %}{{ '/de/karten/hollring1804/' | relative_url }}{% raw %})); *Lukamske Budy* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); as part of Huta Łukomska ([Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

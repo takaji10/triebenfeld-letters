@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) of Białobrzeg. Labelled *Kar. Białobrzeg* (Richter 1843) and *Kar. Białobr.* (Mapa dróg 1890, as the editor typed it).
+[Tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) of Białobrzeg. Labelled *Kar. Białobrzeg* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})) and *Kar. Białobr.* ([Mapa dróg 1890]({% endraw %}{{ '/maps/mapadrogi1890/' | relative_url }}{% raw %}), as the editor typed it).
 
 </div>
 {% endraw %}

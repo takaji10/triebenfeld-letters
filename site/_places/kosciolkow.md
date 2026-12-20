@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village south of Wrąbczyn. *Koscialkowo* (Gilly 1802); *Kosciółki* (Reymann 1834); *Kościołków* (Zagórów 1841).
+Village south of Wrąbczyn. *Koscialkowo* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Kosciółki* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})); *Kościołków* ([Zagórów 1841]({% endraw %}{{ '/maps/zagorow1841/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

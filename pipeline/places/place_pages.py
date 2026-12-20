@@ -184,6 +184,25 @@ def render(t):
     return '\n'.join(lines)
 
 
+# The short forms of the maps in a place's description ("Only one map noted this feature, as a field (Kozłowski 1861)")
+# are links to the map's page (the editor, 2026-12-20): the exact form the register keeps as `cited_as`, for every
+# map that has a page of its own (`in_project`).
+_MAP_FORMS = None
+
+
+def link_maps(text, lang):
+    global _MAP_FORMS
+    if _MAP_FORMS is None:
+        reg = yaml.safe_load(io.open(os.path.join(ROOT, 'reference', 'maps.yml'), encoding='utf-8'))['maps']
+        _MAP_FORMS = sorted(((v['cited_as'], k) for k, v in reg.items()
+                             if v.get('in_project') and v.get('cited_as')), key=lambda x: -len(x[0]))
+    base = '/de/karten/' if lang == 'de' else '/maps/'
+    for form, slug in _MAP_FORMS:
+        text = re.sub(r'(?<![\w\[])' + re.escape(form) + r'(?![\w\]])',
+                      lambda m, slug=slug: f'[{m.group(0)}](' + _liquid_url(base + slug + '/') + ')', text)
+    return text
+
+
 def yaml_str(v):
     return json.dumps(v, ensure_ascii=False)
 
@@ -529,7 +548,7 @@ def main():
                     _form_only = {str(n['footnote']) for n in names if n.get('footnote')} - _cited
                     fns = [f_ for f_ in fns if str(f_['n']) not in _form_only]
                 if text_en:
-                    body += [re.sub(r'\]\((/glossary/#[\w-]+)\)', lambda m: '](' + _liquid_url(m.group(1)) + ')', text_en), '']
+                    body += [link_maps(re.sub(r'\]\((/glossary/#[\w-]+)\)', lambda m: '](' + _liquid_url(m.group(1)) + ')', text_en), lang), '']
                 for f_ in fns:
                     body.append(f'[^{f_["n"]}]: ' + footnote_md(f_, g.get('heading') or ''))
                     body.append('')

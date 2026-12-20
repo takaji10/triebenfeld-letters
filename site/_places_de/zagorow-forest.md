@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Forest named on the Army Map Service 1962 (*Las Zagórowa*) and Słupca 1957 (*Zagórowa*) sheets.
+Forest named on the [Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %}) (*Las Zagórowa*) and [Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %}) (*Zagórowa*) sheets.
 
 </div>
 {% endraw %}

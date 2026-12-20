@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet southeast of and belonging to Grądzeń. *Ryiewo* (Reymann 1834).
+Hamlet southeast of and belonging to Grądzeń. *Ryiewo* ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

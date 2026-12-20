@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) which existed north of Łukom. Only one map noted this feature (Richter 1843).
+[Tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) which existed north of Łukom. Only one map noted this feature ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

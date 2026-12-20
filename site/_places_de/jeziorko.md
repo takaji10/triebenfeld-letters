@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) which existed southwest of Zagórów. Today part of the southwest outskirts of Zagórów. Only one map noted this feature (Richter 1843).
+[Folwark]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) which existed southwest of Zagórów. Today part of the southwest outskirts of Zagórów. Only one map noted this feature ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

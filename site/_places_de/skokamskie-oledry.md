@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed north of Skokum. First appeared on Reymann 1834. *Skokamskie* *Olędry* did not appear on Richter 1843 and may have been amalgamated into Kolonia Sophienthal or Kolonia Ludwigslust.
+[Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed north of Skokum. First appeared on [Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %}). *Skokamskie* *Olędry* did not appear on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}) and may have been amalgamated into Kolonia Sophienthal or Kolonia Ludwigslust.
 
 </div>
 {% endraw %}

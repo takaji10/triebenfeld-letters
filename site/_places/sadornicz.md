@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Unknown place which existed between Wrąbczynek and Myszaków. Only one map noted this feature (von Pfau 1770).
+Unknown place which existed between Wrąbczynek and Myszaków. Only one map noted this feature ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Colony of Białobrzeg. Labelled *Kol. Białobrzeg* (Hohensalza 1942; Messtischblatt 1940) and *Kolonja Białobrzeg* (Army Map Service 1962).
+Colony of Białobrzeg. Labelled *Kol. Białobrzeg* ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %}); [Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})) and *Kolonja Białobrzeg* ([Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

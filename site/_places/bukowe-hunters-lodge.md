@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hunter's lodge about 1 km south of Bukowe, as Gilly 1802 places it. It has no name on the map, which names it by what it is.
+Hunter's lodge about 1 km south of Bukowe, as [Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %}) places it. It has no name on the map, which names it by what it is.
 
 </div>
 {% endraw %}

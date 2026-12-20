@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Locale which bordered the southern part of Trąbczyn. Likely created after the parcelling of Trąbczyn estate property in the late 19th century. Only one map noted this feature (Pełzucki 1901).
+Locale which bordered the southern part of Trąbczyn. Likely created after the parcelling of Trąbczyn estate property in the late 19th century. Only one map noted this feature ([Pełzucki 1901]({% endraw %}{{ '/maps/pelzucki1901/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

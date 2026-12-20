@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet south of and belonging to Łomów. Likely appeared in the later half of the 20th century (not present on Słupca 1957).
+Hamlet south of and belonging to Łomów. Likely appeared in the later half of the 20th century (not present on [Słupca 1957]({% endraw %}{{ '/maps/slupca1957/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Forest of the estate of Trąbczyn. A plan of 1896 shows a plot of land with this forest (Archiwum Państwowe w Łodzi, 39/98/0/-/10177). Pełzucki 1896 letters a felled forest of the name, which the editor's labelling files under the Wielki-Bór Obręb entry; whether the two are the same wood is not settled.
+Forest of the estate of Trąbczyn. A plan of 1896 shows a plot of land with this forest (Archiwum Państwowe w Łodzi, 39/98/0/-/10177). [Pełzucki 1896]({% endraw %}{{ '/maps/pelzucki1896/' | relative_url }}{% raw %}) letters a felled forest of the name, which the editor's labelling files under the Wielki-Bór Obręb entry; whether the two are the same wood is not settled.
 
 </div>
 {% endraw %}

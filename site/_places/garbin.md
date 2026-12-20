@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-West of Stanisławów. Listed as a village in the Geographical Dictionary of the Kingdom of Poland in 1881.[^19] Only one map noted this feature, as a field (Kozłowski 1861).
+West of Stanisławów. Listed as a village in the Geographical Dictionary of the Kingdom of Poland in 1881.[^19] Only one map noted this feature, as a field ([Kozłowski 1861]({% endraw %}{{ '/maps/kozlowski1861/' | relative_url }}{% raw %})).
 
 [^19]: [“Garbin” 484.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/484)
 

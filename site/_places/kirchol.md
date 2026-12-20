@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Isolated dwellings south of and belonging to Kościołków. First appeared on Messtischblatt 1940.
+Isolated dwellings south of and belonging to Kościołków. First appeared on [Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %}).
 
 </div>
 {% endraw %}

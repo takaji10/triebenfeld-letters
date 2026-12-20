@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Small [settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) just southwest of Wrąbczynek. *Wrąbczynek-Dwór* (Messtischblatt 1940, Słupca 1957); *Wrąbczynek Dwór* (Army Map Service 1962).
+Small [settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) just southwest of Wrąbczynek. *Wrąbczynek-Dwór* ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %}), [Słupca 1957]({% endraw %}{{ '/de/karten/slupca1957/' | relative_url }}{% raw %})); *Wrąbczynek Dwór* ([Army Map Service 1962]({% endraw %}{{ '/de/karten/ams1962/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

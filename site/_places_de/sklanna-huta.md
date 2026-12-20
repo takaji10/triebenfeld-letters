@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) which existed west of Łomów, possibly in the same location as Budy. *Huta* was a common Polish name for a place where iron ore was found. Only one map noted this feature (Gilly 1802).
+[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) which existed west of Łomów, possibly in the same location as Budy. *Huta* was a common Polish name for a place where iron ore was found. Only one map noted this feature ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}
