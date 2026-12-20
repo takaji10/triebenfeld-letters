@@ -101,11 +101,6 @@ groups:
       if yours is right.'
     - 'Held (1801): yours names the author without brackets, the record brackets him as not printed on
       the title page. Keep the brackets (the Chicago way to mark an attributed author) or drop them?'
-    - 'Arct''s dictionary (1916): the pages differ, but they may be one page in two numberings. The glossary''s
-      lines (vol. 1, p. 405; vol. 2, p. 784) are the numbers of the Wikisource scan, where those pages
-      do carry "Gród" and "Stawisko"; yours (391; 774) fall on pages of "Gorzałka" and "Stadjon" there.
-      If yours are the printed numbers (the scan opens with front matter), both are right and the bibliography
-      keeps yours. Gród is now cited in vol. 1.'
     options:
     - Your bibliography is right on the points where you have the original; correct the records
     - The records are right; leave them
@@ -124,21 +119,20 @@ groups:
     kind: task
     text: 'The bibliography now lists every dictionary entry the glossary cites (about 60 entries of Krünitz,
       Adelung, Grimm, Gloger and the archival description by Mencel), made from the glossary''s own source
-      lines, and each glossary entry links to its entry there. These entries carry only what the glossary
-      records: the headword and the address. The printed works'' details are missing and are marked "Incomplete"
-      once per work: Krünitz, Adelung and Grimm (the author''s full name, the places and years of the
-      printed volumes, the volume and page of each entry), and the Gloger entries that give no volume
-      or page (Folwark, Propinacja, Sołtys, Starosta, Włóka), as well as the fonds and address of the
-      Mencel description on Szukaj w Archiwach. They are found in the digital editions (each entry''s
-      own page names its volume and page) or supplied by you; the glossary''s source lines are corrected
-      with them where they differ.'
+      lines, and each glossary entry links to its entry there. The works'' own details were read from
+      their digital editions on 2026-12-20 (Adelung and Grimm with the volume and column of each entry
+      from the Wörterbuchnetz; Krünitz from the Trier project; four Gloger entries with their printed
+      pages from the Wikisource index; Arct''s pages as the editor gave them). What is still missing is
+      marked "Incomplete": the volume and page of each Krünitz entry, the printed page of Gloger''s Folwark
+      (vol. 2), the last year of Grimm''s volumes, and the fonds and address of the Mencel description
+      on Szukaj w Archiwach. The glossary''s source lines are corrected with them where they differ.'
     points: []
     options: []
     links: []
     nc: ''
     note: ''
     editor_note: ''
-    h: 79bd4e2f
+    h: a29a8bea
 - name: Manuscripts - other hands and catchwords (2026-12-17)
   items:
   - id: t997-mark-other-hands-and-catchwords

@@ -153,6 +153,34 @@ reference:
       “Trąbczyn.” In *Słownik geograficzny Królestwa Polskiego*, edited by Bronisław Chlebowski, vol. 12,
       448–49. Warsaw: Kasa im. Józefa Mianowskiego, 1892.
       http://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448.
+  - work: adelung
+    head: "Decret"
+    text: >-
+      “Decret.” In *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*, vol. 1, col. 1432. https://woerterbuchnetz.de/?sigle=Adelung&lemid=D00316.
+  - work: adelung
+    head: "Indult"
+    text: >-
+      “Indult.” In *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*, vol. 2, col. 1376. https://woerterbuchnetz.de/?sigle=Adelung&lemid=I00098.
+  - work: adelung
+    head: "Pertinenzien"
+    text: >-
+      “Pertinenzien.” In *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*, vol. 3, col. 694. https://woerterbuchnetz.de/?sigle=Adelung&lemid=P00512.
+  - work: adelung
+    head: "Revers"
+    text: >-
+      “Revers.” In *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*, vol. 3, col. 1095. https://woerterbuchnetz.de/?sigle=Adelung&lemid=R01275.
+  - work: adelung
+    head: "Zins"
+    text: >-
+      “Zins.” In *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*, vol. 4, col. 1722. https://woerterbuchnetz.de/?sigle=Adelung&lemid=Z00845.
+  - work: adelung
+    head: "ausfertigen"
+    text: >-
+      “ausfertigen.” In *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*, vol. 1, col. 589. https://woerterbuchnetz.de/?sigle=Adelung&lemid=A04077.
+  - work: grimm
+    head: "vidimieren"
+    text: >-
+      “vidimieren.” In *Deutsches Wörterbuch*, vol. 26 (Bd. 12, pt. 2), col. 48. https://woerterbuchnetz.de/?sigle=DWB&lemid=V07186.
   - work: gloger
     head: "Folwark"
     text: >-
@@ -183,7 +211,7 @@ reference:
 # source ({head}, {url}, {vol}, {pages}). A `gaps:` key `ref-<work>` marks the whole group.
 reference_works:
   adelung:
-    heading: "Adelung, *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart* (1793–1801)"
+    heading: "Adelung, Johann Christoph. *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*. 2nd ed., 4 vols. Leipzig: Breitkopf, 1793–1801. Digital edition: Trierer Wörterbuchnetz"
     template: "“{head}.” In *Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart*. {url}"
   arct:
     heading: "Arct, *Słownik ilustrowany języka polskiego*"
@@ -192,11 +220,11 @@ reference_works:
     heading: "Gloger, *Encyklopedia staropolska*"
     template: "“{head}.” In *Encyklopedia staropolska*{vol}{pages}. {url}"
   grimm:
-    heading: "Grimm, *Deutsches Wörterbuch*"
+    heading: "Grimm, Jacob, and Wilhelm Grimm. *Deutsches Wörterbuch*. Leipzig: S. Hirzel, 1854–1960. Digital edition: Trierer Wörterbuchnetz"
     template: "“{head}.” In *Deutsches Wörterbuch*. {url}"
   kruenitz:
-    heading: "Krünitz, *Oekonomische Encyklopädie*"
-    template: "“{head}.” In *Oekonomische Encyklopädie*. {url}"
+    heading: "Krünitz, Johann Georg, et al. *Oeconomische Encyclopädie, oder allgemeines System der Staats-, Stadt-, Haus- und Landwirthschaft*. 242 vols. Berlin: Joachim Pauli and successors, 1773–1858. Digital edition: Universitätsbibliothek Trier, https://kruenitz.uni-trier.de/"
+    template: "“{head}.” In *Oeconomische Encyclopädie*. {url}"
   mencel:
     heading: "Archival descriptions"
     template: "{head}"
@@ -250,8 +278,7 @@ gaps:
   agad1174016: The fonds (the record names none).
   agad11740273: The fonds (the record names none).
   app5371057: The fonds (the record names none).
-  ref-adelung: The author's full name, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition by address).
-  ref-grimm: The authors' names, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition by address).
-  ref-kruenitz: The author's full name, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition of the University of Trier by address).
+  ref-grimm: The last year of the volumes (the Göttingen Academy of Sciences dates the completion of the first edition to 1960; the title page of the last volume is not read).
+  ref-kruenitz: The volume and page of each entry (the Trier edition opens an article only in its own viewer, and the volume is not given on the entry pages the glossary links to).
   ref-mencel: The fonds the description belongs to and its address on Szukaj w Archiwach.
   ref-gloger-folwark: The printed page of the entry (the Wikisource scan of vol. 2 shows it on scan page 169, and the index of that volume carries no printed page numbers).
