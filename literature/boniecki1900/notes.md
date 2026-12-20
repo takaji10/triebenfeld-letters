@@ -1,6 +1,6 @@
 # Boniecki (1900): the Chełmski family, the branch that held Łukomia
 
-Adam Boniecki, *Herbarz polski*, part I, vol. 2, Warsaw [1900], the article
+Adam Boniecki, *Herbarz polski*, part I, vol. 2, Warsaw 1900, the article
 "Chełmscy h. Ostoja" from p. 364. Added 2026-10-21 at the editor's word, as
 "a source for the family tree of the Chełmski family".
 
@@ -20,7 +20,8 @@ work is cut at headings, one passage per part, and each heading is the
 online edition's item numbers (c01 = 2.976.162-176, and so on). The
 headings are the edition's; the text under them is Boniecki's as the online
 edition gives it, its paragraph mark ¶ kept, nothing corrected. The year of
-vol. 2 is the one usually given; it was not read off a title page.
+vol. 2, 1900, was read off the volume's title page in the Radom Digital Library's copy (2026-12-20): "Tom II. Warszawa. Skład główny
+Gebethner i Wolff w Warszawie. O. Gebethner i Sp. w Krakowie. 1900"; vol. 1 is 1899.
 
 ## What is brought in (the editor, 2026-10-21)
 

@@ -99,8 +99,10 @@ information in note order, with the page cited.
 - **A dictionary or encyclopedia entry.** "Garbin," in *Słownik geograficzny Królestwa
   Polskiego*, vol. 2 (Warsaw, 1881), 484. Entries are listed in the bibliography
   under "Dictionary and encyclopedia entries".
-- **Newspaper.** "Title" [translation], *Paper* (Place), date, page. No page is
-  given where the record has none.
+- **Newspaper.** "Title" [translation], *Paper* (Place), date. The page is given where the record has it and
+  left out where it has not: Chicago does not require the page of a newspaper article, which varies from
+  edition to edition, and a clipping that carries no page number (the Kurjer Poznański of 1933) is cited by its
+  date alone (the editor, 2026-10-22).
 - **Web page, database.** Author, "title," site, date, address; accessed on a date
   where the page is undated. A page the site keeps as a copy is cited as the page
   with its capture date.

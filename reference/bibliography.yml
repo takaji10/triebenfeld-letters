@@ -44,6 +44,7 @@ own:
 # they stand in the bibliography only.
 unit_details:
   app539680801:
+    fonds: Albert Breyer - spuścizna (1889-1939; nauczyciel szkoły niemieckiej w Sompolnie pow. kolski, badacz - regionalista)   # by the fonds number 968 of its signature, as 545, 669, 782 and 783
     note: Copies made about 1930
   app5314550221:
     note: Eighteenth-century copy-book
@@ -80,7 +81,7 @@ reference:
     head: "Gród"
     text: >-
       Arct, Michał. “Gród.” In *Słownik ilustrowany języka polskiego* [Illustrated dictionary of the Polish
-      language], 391. Wydawnictwo M. Arcta, 1916.
+      language], vol. 1, 391. Wydawnictwo M. Arcta, 1916.
       https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Gr%C3%B3d.
   - work: arct
     head: "Stawisko"
@@ -159,19 +160,19 @@ reference:
   - work: gloger
     head: "Propinacja"
     text: >-
-      “Propinacja.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Propinacja
+      “Propinacja.” In *Encyklopedia staropolska*, vol. 4, 120. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Propinacja
   - work: gloger
     head: "Sołtys, sołtystwo"
     text: >-
-      “Sołtys, sołtystwo.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Sołtys,_sołtystwo
+      “Sołtys, sołtystwo.” In *Encyklopedia staropolska*, vol. 4, 264–65. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Sołtys,_sołtystwo
   - work: gloger
     head: "Starosta"
     text: >-
-      “Starosta.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta
+      “Starosta.” In *Encyklopedia staropolska*, vol. 4, 271–73. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta
   - work: gloger
     head: "Włóka"
     text: >-
-      “Włóka.” In *Encyklopedia staropolska*, vol. 4. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka
+      “Włóka.” In *Encyklopedia staropolska*, vol. 4, 456. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka
   - work: mencel
     head: "Patrimonial courts in South Prussia"
     text: >-
@@ -243,24 +244,14 @@ printed_units:
 # says what the records do not give. The page marks the entry "Incomplete" with this text; delete the line when
 # the gap is closed. The to-do items t1001 and t1002 list them for the editor.
 gaps:
-  boniecki1900: The year as printed on the title page (the record reckons 1900 from the usual date of volume 2; the editor’s bibliography gives the whole series, 1899-1913).
   pachonski1982: The volume and year (the editor’s bibliography gives vol. 28, 1984-85, the record vol. 27, 1982-83; to-do t1003).
   zychlinski1885: The year as printed (reckoned from the series, not read off a title page) and the publisher.
-  dziennikpoznanski19370807: The page number.
-  echotureckie1931018: The page number.
-  kurjerpoznanski19330712: The issue number and the page number.
-  kuryerpolski1754075: The page number.
   cemetery-survey: The exact date of the field visit (only the year, 2023, is recorded) and where the survey is kept.
   agad1174016: The fonds (the record names none).
   agad11740273: The fonds (the record names none).
   app5371057: The fonds (the record names none).
-  app539680801: The fonds (the record names none).
   ref-adelung: The author's full name, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition by address).
   ref-grimm: The authors' names, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition by address).
   ref-kruenitz: The author's full name, the places and years of the printed volumes and the volume and page of each entry (the site cites the digital edition of the University of Trier by address).
   ref-mencel: The fonds the description belongs to and its address on Szukaj w Archiwach.
-  ref-gloger-folwark: The pages of the entry (the volume, 2, is the one Wikisource gives for it).
-  ref-gloger-propinacja: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
-  ref-gloger-soltys-soltystwo: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
-  ref-gloger-starosta: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
-  ref-gloger-wloka: The pages of the entry (the volume, 4, is the one Wikisource gives for it).
+  ref-gloger-folwark: The printed page of the entry (the Wikisource scan of vol. 2 shows it on scan page 169, and the index of that volume carries no printed page numbers).

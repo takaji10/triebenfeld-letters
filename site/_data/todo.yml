@@ -6,15 +6,15 @@ groups:
     title: Fill the remaining gaps in the printed works and the press of the bibliography
     kind: task
     text: 'The bibliography page (Sources menu, /sources/bibliography/) marks as "Incomplete" every entry
-      whose citation lacks a detail that neither the edition''s records nor your bibliography give. Your
-      bibliography closed the gaps of the Teki Dworzaczka, the four Minakowska pages, the Słownik geograficzny,
-      Szwiec, Żychliński (1891), the Luteranie Konin page and the Ostdeutscher Beobachter. What is left
-      among the printed works: the year and publisher of Żychliński (1885), the printed year of Boniecki
-      (1900), and the volume and year of Pachoński''s entry (t1003). Among the press: the page numbers
-      of the Dziennik Poznański of 1937, the Echo Tureckie of 1931, the Kurjer Poznański of 1933 (also
-      its issue number) and the Kuryer Polski of 1754. Your bibliography does not have these, so they
-      come from the sources themselves or from you. Each closed gap is removed from `gaps:` in reference/bibliography.yml
-      and the page rebuilt.'
+      whose citation lacks a detail that neither the edition''s records, your bibliography nor the sources''
+      own web pages give. Closed from the web pages on 2026-12-20: the title page of Boniecki''s volume
+      2 (1900, Gebethner i Wolff), the imprint of Dorow and the volumes of Nazwy miejscowe Polski, the
+      printed pages of four Gloger entries, and the page numbers of the newspapers (Chicago does not require
+      them). What is left among the printed works: the year and publisher of Żychliński (1885), whose
+      digitised copy cannot be read from here, the printed page of Gloger''s "Folwark", and the volume
+      and year of Pachoński''s entry (t1003). The Poznań library site and the Polish biographical dictionary''s
+      pages could not be searched from here. The rest is in the spot sheet you were sent; each answer
+      closes a gap in `gaps:` of reference/bibliography.yml.'
     points: []
     options: []
     links:
@@ -27,20 +27,20 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 73c7f725
+    h: a3080de8
   - id: t1002-bibliography-gaps-archives-maps
-    title: Name the fonds of four holdings and the date of your cemetery visit
+    title: Name the fonds of three holdings and the date of your cemetery visit
     kind: task
-    text: 'Four archival holdings are listed in the bibliography with no fonds, because neither their
+    text: 'Three archival holdings are listed in the bibliography with no fonds, because neither their
       records nor your bibliography name one: the two AGAD files of the Governing Commission (1/174/0/1/6
-      and 1/174/0/2/73), 53/71/0/-/57 (the Erbpacht contracts of Hohenlohe-Ingelfingen) and 53/968/0/-/801
-      (the copies about the parcelling of 1805-1806; your bibliography gives no fonds for it either).
-      Each is found in the archive''s own online inventory (Szukaj w Archiwach for the Polish archives)
-      or by you, and written into `unit_details:` in reference/bibliography.yml; the entry then loses
-      its "Incomplete" mark. Also the exact date of your 2023 field visit to the cemeteries, which the
-      survey entry needs. (Closed from your bibliography: the fonds of ADWł 85 and of Poznań Gr.1181,
-      the date of 53/968/0/-/545, and the holder of the Chrzanowski, Russian three-verst, Bildplan and
-      US Army Map Service maps.)'
+      and 1/174/0/2/73) and 53/71/0/-/57 (the Erbpacht contracts of Hohenlohe-Ingelfingen). The archive''s
+      online inventory (Szukaj w Archiwach) cannot be read by a script (it is protected against them),
+      and a web search did not name the fonds, so each is found there by you, and written into `unit_details:`
+      in reference/bibliography.yml; the entry then loses its "Incomplete" mark. Also the exact date of
+      your 2023 field visit to the cemeteries, which the survey entry needs. (Closed: the fonds of 53/968/0/-/801,
+      which belongs to Breyer''s papers by the fonds number 968 of its signature; from your bibliography:
+      the fonds of ADWł 85 and of Poznań Gr.1181, the date of 53/968/0/-/545, and the holder of the Chrzanowski,
+      Russian three-verst, Bildplan and US Army Map Service maps.)'
     points: []
     options: []
     links:
@@ -51,7 +51,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 59719a7e
+    h: bcc457f8
   - id: t1003-bibliography-differences
     title: Rule the differences between your bibliography and the records that Claude could not settle
     kind: question
@@ -101,9 +101,11 @@ groups:
       if yours is right.'
     - 'Held (1801): yours names the author without brackets, the record brackets him as not printed on
       the title page. Keep the brackets (the Chicago way to mark an attributed author) or drop them?'
-    - 'Arct''s dictionary (1916): your bibliography puts "Gród" on p. 391 (no volume) and "Stawisko" in
-      vol. 2, p. 774; the glossary''s source lines say vol. 1, p. 405 and vol. 2, p. 784. The bibliography
-      follows yours; the glossary''s lines are not changed.'
+    - 'Arct''s dictionary (1916): the pages differ, but they may be one page in two numberings. The glossary''s
+      lines (vol. 1, p. 405; vol. 2, p. 784) are the numbers of the Wikisource scan, where those pages
+      do carry "Gród" and "Stawisko"; yours (391; 774) fall on pages of "Gorzałka" and "Stadjon" there.
+      If yours are the printed numbers (the scan opens with front matter), both are right and the bibliography
+      keeps yours. Gród is now cited in vol. 1.'
     options:
     - Your bibliography is right on the points where you have the original; correct the records
     - The records are right; leave them
