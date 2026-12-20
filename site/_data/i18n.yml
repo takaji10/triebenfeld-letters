@@ -471,6 +471,7 @@ en:
   sources_documents: Documents
   sources_pages: Pages
   sources_span: Date
+  sources_scale: Scale
   sources_languages: Languages
   alt_holding: First page of the holding %s
   tools_sort: Sort
@@ -1048,6 +1049,7 @@ de:
   sources_documents: Dokumente
   sources_pages: Seiten
   sources_span: Datum
+  sources_scale: Maßstab
   sources_languages: Sprachen
   alt_holding: Erste Seite des Bestands %s
   tools_sort: Sortieren

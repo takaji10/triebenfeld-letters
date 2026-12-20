@@ -389,7 +389,7 @@ def main():
             'kind_en': m['kind_en'], 'kind_de': m['kind_de'],
             'title': m['title'], 'title_en': m['title_en'], 'title_de': m['title_de'],
             'maker': m['maker'], 'holder': m['holder'],
-            'reference': m['reference'], 'n_places': m['n_places'],
+            'reference': m['reference'], 'scale': m.get('scale'), 'n_places': m['n_places'],
             'thumb': thumb,
             'collection': m['collection'], 'on_maps_page': m['on_maps_page'],
             'subject': m['subject'],

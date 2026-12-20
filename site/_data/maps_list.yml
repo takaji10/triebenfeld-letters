@@ -13,6 +13,7 @@
   reference: 'Blaeus grooten atlas, oft werelt-beschryving, in welcke ''t aerdryck, de zee, en hemel,
     wort vertoont en beschreven: eerste deel des aerdkloots-beschryving, inhoudende de afbeeldingen en
     beschryvingen der landen op het aerdryck. 1648-1665'
+  scale: null
   n_places: 3
   thumb: /assets/thumbs/map-blaeu1665.jpg
   collection: map
@@ -29,6 +30,7 @@
   maker: null
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/407/0/-/283, sheet 29
+  scale: null
   n_places: 10
   thumb: /assets/thumbs/map-lukom1766.jpg
   collection: plan
@@ -46,6 +48,7 @@
   maker: Theodor Philip von Pfau
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/447/0/-/658
+  scale: null
   n_places: 26
   thumb: /assets/thumbs/map-vonpfau1770.jpg
   collection: map
@@ -64,6 +67,7 @@
   maker: Karol de Perthées
   holder: V. I. Vernadsky National Library of Ukraine, Kyiv
   reference: Sygn. 5975 (V), vol. 5, p. 131 (image 263)
+  scale: null
   n_places: 15
   thumb: /assets/thumbs/map-trabczyn1790.jpg
   collection: map
@@ -82,6 +86,7 @@
   maker: Karol de Perthées
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/403/0/-/AK 102
+  scale: null
   n_places: 33
   thumb: /assets/thumbs/map-perthees1798.jpg
   collection: map
@@ -98,6 +103,7 @@
   maker: null
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/412-100
+  scale: null
   n_places: 2
   thumb: /assets/thumbs/map-zagorowo1799.jpg
   collection: plan
@@ -115,6 +121,7 @@
   maker: null
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/127-12
+  scale: null
   n_places: 2
   thumb: /assets/thumbs/map-krolikow1800.jpg
   collection: plan
@@ -132,6 +139,7 @@
   maker: after Pambo (the map's own note)
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/306-30, Warsaw, Poland. Map
+  scale: null
   n_places: 3
   thumb: /assets/thumbs/map-pambo1803.jpg
   collection: plan
@@ -149,6 +157,7 @@
   maker: David Gilly
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/6-1
+  scale: null
   n_places: 46
   thumb: /assets/thumbs/map-gilly1802.jpg
   collection: map
@@ -165,6 +174,7 @@
   maker: C. Hollring
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: '1/402/0/-/122-27 (the editor''s unit; the scan file on J: is 1_402_0_0_388-14_0001.jpg)'
+  scale: null
   n_places: 2
   thumb: /assets/thumbs/map-hollring1804.jpg
   collection: plan
@@ -183,6 +193,7 @@
   maker: Juliusz Kolberg (Colberg)
   holder: Biblioteka Narodowa, Warsaw
   reference: ZZK 0.253
+  scale: about 1:500 000
   n_places: 19
   thumb: /assets/thumbs/map-colberg1827.jpg
   collection: map
@@ -199,6 +210,7 @@
   maker: Daniel Gottlob Reymann
   holder: Biblioteka Narodowa, Warsaw
   reference: Sygn. ZZK S-5 070 A, sheet 283 (96) Peisern (the file's own name; ca. 1850)
+  scale: null
   n_places: 56
   thumb: /assets/thumbs/map-reymann1834.jpg
   collection: map
@@ -217,6 +229,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi (APŁ)
   reference: 39/98/0/-/9856
+  scale: null
   n_places: 5
   thumb: /assets/thumbs/map-zagorow1841.jpg
   collection: map
@@ -233,6 +246,7 @@
   maker: Karol Richter (the Russian General Staff)
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: Sygn. M.Pol. 47, Kol. I, Sek. II-III
+  scale: 1:126 000
   n_places: 70
   thumb: /assets/thumbs/map-richter1843.jpg
   collection: map
@@ -249,6 +263,7 @@
   maker: Wojciech Chrzanowski
   holder: null
   reference: null
+  scale: 1:300 000
   n_places: 53
   thumb: /assets/thumbs/map-chrzanowski1859.jpg
   collection: map
@@ -267,6 +282,7 @@
   maker: Seweryn Kozłowski
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/536-23
+  scale: 1:20 000
   n_places: 25
   thumb: /assets/thumbs/map-kozlowski1861.jpg
   collection: plan
@@ -286,6 +302,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9986
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1868.jpg
   collection: plan
@@ -304,6 +321,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9941
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-chrusciki1869.jpg
   collection: plan
@@ -323,6 +341,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10032
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-kopojno1869.jpg
   collection: plan
@@ -342,6 +361,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10199
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-zagorow1871.jpg
   collection: plan
@@ -362,6 +382,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9995
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-gradzyn1872a.jpg
   collection: plan
@@ -381,6 +402,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9995
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-gradzyn1872b.jpg
   collection: plan
@@ -401,6 +423,7 @@
   holder: Library of Congress, Geography and Map Division, Washington, D.C.
   reference: G7010 s126 .R8; LCCN 2017588176; set 'Russia 1:126 000; Sheets 1001-1500', image 406 (file
     cs001342)
+  scale: 1:126 000
   n_places: 58
   thumb: /assets/thumbs/map-trojwiorstowkiloc.jpg
   collection: map
@@ -419,6 +442,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9940
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-chrusciki1873.jpg
   collection: plan
@@ -437,6 +461,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10205
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-zagorow1875.jpg
   collection: plan
@@ -456,6 +481,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10036
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-koszelewskalaka1876.jpg
   collection: plan
@@ -475,6 +501,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10063
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-lazinsk1876.jpg
   collection: plan
@@ -495,6 +522,7 @@
   holder: null
   reference: 'Râd XVII List D (Mapster 1761425, Archiwum Map WIG); the series: Library of Congress, LCCN
     2017588176, G7010 s126 .R8'
+  scale: 1:126 000
   n_places: 58
   thumb: /assets/thumbs/map-trojwiorstowki1880.jpg
   collection: map
@@ -513,6 +541,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9984
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1890a.jpg
   collection: plan
@@ -530,6 +559,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9985
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1890b.jpg
   collection: plan
@@ -547,6 +577,7 @@
   maker: null
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/491-93
+  scale: null
   n_places: 40
   thumb: /assets/thumbs/map-mapadrogi1890.jpg
   collection: map
@@ -565,6 +596,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10170
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-swiatniki1893a.jpg
   collection: plan
@@ -584,6 +616,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10170
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-swiatniki1893b.jpg
   collection: plan
@@ -603,6 +636,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10170
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-swiatniki1893c.jpg
   collection: plan
@@ -620,6 +654,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10176
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-garbin1896.jpg
   collection: plan
@@ -640,6 +675,7 @@
   maker: Г. А. Пелзуцкій (G. A. Pełzucki)
   holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
   reference: AN-4456
+  scale: 1:4200
   n_places: 7
   thumb: /assets/thumbs/map-pelzucki1896.jpg
   collection: plan
@@ -657,6 +693,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10196
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-wlodzimirow1896.jpg
   collection: plan
@@ -675,6 +712,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10177
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-wypalanki1896.jpg
   collection: plan
@@ -694,6 +732,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9982
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1900a.jpg
   collection: plan
@@ -713,6 +752,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9983
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1900b.jpg
   collection: plan
@@ -732,6 +772,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10168
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-swiatniki1900a.jpg
   collection: plan
@@ -751,6 +792,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10169
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-swiatniki1900b.jpg
   collection: plan
@@ -768,6 +810,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi (APŁ)
   reference: 39/98/0/-/10091
+  scale: null
   n_places: 3
   thumb: /assets/thumbs/map-pelzucki1901.jpg
   collection: plan
@@ -785,6 +828,7 @@
   maker: Königlich-Preussische Landesaufnahme
   holder: Archiwum Państwowe w Poznaniu
   reference: M.top.200-11
+  scale: 1:200 000
   n_places: 49
   thumb: /assets/thumbs/map-wreschen1901.jpg
   collection: map
@@ -803,6 +847,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10030
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-kopojno1910a.jpg
   collection: plan
@@ -822,6 +867,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10030
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-kopojno1910b.jpg
   collection: plan
@@ -843,6 +889,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10031
+  scale: null
   n_places: 0
   thumb: /assets/thumbs/map-kopojno1910c.jpg
   collection: plan
@@ -862,6 +909,7 @@
   maker: Reichsamt für Landesaufnahme
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: M.top.25-1578 (Zagorow) and the sheets' own signatures
+  scale: 1:25 000
   n_places: 75
   thumb: /assets/thumbs/map-messtischblatt1940.jpg
   collection: map
@@ -878,6 +926,7 @@
   maker: Katasteramt Konin
   holder: Geheimes Staatsarchiv Preußischer Kulturbesitz, Berlin (GStA PK)
   reference: 'XI. HA, AKS, E, Nr. 51545 (Konin: Landkreis, Katasteramt, 1942)'
+  scale: 1:100 000
   n_places: 57
   thumb: /assets/thumbs/map-hohensalza1942.jpg
   collection: map
@@ -894,6 +943,7 @@
   maker: null
   holder: null
   reference: null
+  scale: 1:25 000
   n_places: 2
   thumb: /assets/thumbs/map-bildplan1944.jpg
   collection: map
@@ -910,6 +960,7 @@
   maker: Państwowe Przedsiębiorstwo Wydawnictw Kartograficznych
   holder: Archiwum Państwowe w Poznaniu (APP)
   reference: 53/992/0/2/M.p.502_1_4
+  scale: null
   n_places: 70
   thumb: /assets/thumbs/map-slupca1957.jpg
   collection: map
@@ -926,6 +977,7 @@
   maker: Army Map Service, US Army
   holder: null
   reference: Series M751, Sheet 2722 II
+  scale: 1:50 000
   n_places: 65
   thumb: /assets/thumbs/map-ams1962.jpg
   collection: map

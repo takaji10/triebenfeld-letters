@@ -12,6 +12,7 @@
     ph_author, ph_title, ph_year the typographic placeholder (literature, no thumb)
     title, original, source, desc  the lines
     docs, pages, date            the facts (a count of 0 or none is not shown)
+    scale                        a map's scale as printed (maps only; left out where not known)
     types                        the document-type slugs (manuscripts)
     caveat                       true: the summary-only line
     extra                        more markup at the card's end (a literature sub-item)
@@ -38,6 +39,9 @@
       {%- endif %}
       {%- if include.pages > 0 %}
       <div><dt>{{ t.sources_pages }}</dt><dd>{{ include.pages }}</dd></div>
+      {%- endif %}
+      {%- if include.scale and include.scale != "" %}
+      <div><dt>{{ t.sources_scale }}</dt><dd>{{ include.scale }}</dd></div>
       {%- endif %}
       {%- if include.date and include.date != "" %}
       <div><dt>{{ t.sources_span }}</dt><dd>{{ include.date }}</dd></div>
