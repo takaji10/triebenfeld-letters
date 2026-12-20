@@ -95,6 +95,7 @@ information in note order, with the page cited.
 - **A source edition.** The volume and the number of the document, as the edition does:
   *KDW*, vol. 2, no. 1204 (full reference to the volume in the bibliography, the
   editor of the volume named there).
+- **A dictionary whose entries are signed** (*Nazwy miejscowe Polski* gives the initials of each entry's author at its end): cited by the work, the volume and the page, as the place pages' notes do (*Nazwy miejscowe Polski*, 1:44); the entry's author is named only where the book quotes or discusses that author's reading. The volumes cited are listed in the bibliography with each volume's own imprint (`volumes:` in the record's `bib:` block; the title page's copyright holder stands as publisher where none other is named).
 - **A dictionary or encyclopedia entry.** "Garbin," in *Słownik geograficzny Królestwa
   Polskiego*, vol. 2 (Warsaw, 1881), 484. Entries are listed in the bibliography
   under "Dictionary and encyclopedia entries".

@@ -27,9 +27,6 @@ F = lambda key, label, hint='', prefill='': dict(key=key, label=label, hint=hint
 
 ROWS = [
     ('Printed works', [
-        dict(id='nmpol', entry='nmpol', title='Nazwy miejscowe Polski: the publisher',
-             ask='Which publisher and place stand on the title pages of the volumes you cite? The series title and the editor are from your own source line.',
-             fields=[F('publisher', 'Publisher', ''), F('place', 'Place', 'if not Kraków')]),
         dict(id='zychlinski1885', entry='zychlinski1885', title='Żychliński, Złota księga, year 7: year and publisher',
              ask='The year is reckoned from the series (one volume a year from 1879), not read off a title page, and no publisher is recorded. Year 13 (1891) has Jarosław Leitgeber, Poznań.',
              fields=[F('year', 'Year on the title page', ''), F('publisher', 'Publisher', 'Leitgeber again?')]),

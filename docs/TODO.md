@@ -15,13 +15,13 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       bibliography give. Your bibliography closed the gaps of the Teki Dworzaczka, the
       four Minakowska pages, the Słownik geograficzny, Szwiec, Żychliński (1891), the
       Luteranie Konin page and the Ostdeutscher Beobachter. What is left among the
-      printed works: the publisher of Nazwy miejscowe Polski, the year and publisher of
-      Żychliński (1885), the printed year of Boniecki (1900), and the volume and year of
-      Pachoński's entry (t1003). Among the press: the page numbers of the Dziennik
-      Poznański of 1937, the Echo Tureckie of 1931, the Kurjer Poznański of 1933 (also
-      its issue number) and the Kuryer Polski of 1754. Your bibliography does not have
-      these, so they come from the sources themselves or from you. Each closed gap is
-      removed from `gaps:` in reference/bibliography.yml and the page rebuilt.
+      printed works: the year and publisher of Żychliński (1885), the printed year of
+      Boniecki (1900), and the volume and year of Pachoński's entry (t1003). Among the
+      press: the page numbers of the Dziennik Poznański of 1937, the Echo Tureckie of
+      1931, the Kurjer Poznański of 1933 (also its issue number) and the Kuryer Polski
+      of 1754. Your bibliography does not have these, so they come from the sources
+      themselves or from you. Each closed gap is removed from `gaps:` in
+      reference/bibliography.yml and the page rebuilt.
       Concerns: [Dorow (1843)](/literature/dorow1843/), [Nazwy miejscowe Polski](/literature/nmpol/), [Echo Tureckie, 1931](/newspapers/echotureckie1931018/)
 
 - [ ] **Name the fonds of four holdings and the date of your cemetery visit** (`t1002-bibliography-gaps-archives-maps`, task). Four archival holdings are listed in the bibliography with no fonds, because neither

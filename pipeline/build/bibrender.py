@@ -21,6 +21,8 @@ Fields of a `bib:` block (all optional but `title` or `in_text`):
                 for an article the volume number
   edition       "2nd ed."
   series        "Beiträge zur Unternehmensgeschichte 10"
+  volumes       {n: {place, publisher, year, note}}: a work whose volumes have each their own imprint; only the volumes
+                the site cites are printed (`_cited`, set by bibliography.py from the gazetteer's references)
   place, publisher, year            the imprint ("Leipzig: Librairie étrangère, 1861"; no publisher: "Leipzig, 1843")
   journal, issue, pages             an article: *Journal* volume, no. issue (year): pages
   container, container_detail, editors   a chapter: In *Container*, detail, edited by Editors, pages
@@ -142,7 +144,18 @@ def render(b, lang='en'):
             parts.append(_end(b['edition']))
         if b.get('series'):
             parts.append(_end(b['series']))
-        parts.append(imprint(b))
+        if b.get('volumes'):
+            # a work whose volumes each have their own imprint: the volumes the site cites, in order
+            vols = []
+            for n in (b.get('_cited') or sorted(b['volumes'])):
+                v = b['volumes'][n]
+                imp = imprint(v)
+                if v.get('note'):
+                    imp = imp[:-1] + f' ({v["note"]}).'
+                vols.append(f'Vol. {n}. {imp}')
+            parts.append(' '.join(vols))
+        else:
+            parts.append(imprint(b))
     elif kind == 'article':
         if b.get('in_text'):
             parts.append(_end(b['in_text']))

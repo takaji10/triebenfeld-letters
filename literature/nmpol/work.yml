@@ -54,8 +54,80 @@ bib:
   - - Rymut
     - Kazimierz
   role: ed
-  et_al: true
   title: 'Nazwy miejscowe Polski: Historia, pochodzenie, zmiany'
-  place: Kraków
-  year: 1996–2021
-  note: The entries cited in the gazetteer.
+  after_title: Under the direction of Kazimierz Rymut (vols. 1–7) and Barbara Czopek-Kopciuch (vols. 8–13).
+  note: The volumes cited in the gazetteer.
+  volumes:
+    1:
+      place: Kraków
+      publisher: Wydawnictwo Instytutu Języka Polskiego PAN
+      year: 1996
+      note: reprint 2004
+    2:
+      place: Kraków
+      publisher: Wydawnictwo Instytutu Języka Polskiego PAN
+      year: 1997
+    3:
+      place: Kraków
+      publisher: Wydawnictwo Instytutu Języka Polskiego PAN
+      year: 1999
+    4:
+      place: Kraków
+      publisher: Wydawnictwo Naukowe DWN
+      year: 2001
+    5:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2003
+    6:
+      place: Kraków
+      publisher: Wydawnictwo Instytutu Języka Polskiego PAN
+      year: 2005
+    7:
+      place: Kraków
+      publisher: Wydawnictwo Pandit
+      year: 2007
+    8:
+      place: Kraków
+      publisher: Wydawnictwo Pandit
+      year: 2009
+    9:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2013
+    10:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2015
+    11:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2015
+    12:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2015
+    13:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2016
+    14:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2017
+    15:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2018
+    16:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2021
+    17:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2024
+    18:
+      place: Kraków
+      publisher: Instytut Języka Polskiego PAN
+      year: 2025

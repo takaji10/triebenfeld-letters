@@ -275,8 +275,27 @@ def build():
         problems.append(f'gaps: {s} in reference/bibliography.yml names no source')
     author = b.get('own_author', '')
 
+    def cited_volumes(slug):
+        """The volumes of a multi-volume work the gazetteer's footnotes cite ("t. 14, p. 176"), in order."""
+        vols = set()
+        for p in glob.glob(os.path.join(ROOT, 'reference', 'gazetteer', '*.yml')):
+            d = yaml.safe_load(io.open(p, encoding='utf-8')) or {}
+            for f in d.get('footnotes') or []:
+                for r in f.get('refs') or []:
+                    m = re.match(r't\. (\d+)', r.get('locator') or '') if r.get('source') == slug else None
+                    if m:
+                        vols.add(int(m.group(1)))
+        return sorted(vols)
+
     def rec_entries(recs):
-        return [(bibrender.render(r['bib']), s) for s, r in recs.items() if r.get('bib')]
+        out = []
+        for s, r in recs.items():
+            if r.get('bib'):
+                bb = dict(r['bib'])
+                if bb.get('volumes'):
+                    bb['_cited'] = [n for n in cited_volumes(s) if n in bb['volumes']]
+                out.append((bibrender.render(bb), s))
+        return out
 
     lit_rows = [(t, s) for t, s in rec_entries(lit)]
     lit_entries = [li([s], fmt(t) + mark(s)) for t, s in lit_rows]
