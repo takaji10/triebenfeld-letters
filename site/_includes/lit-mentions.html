@@ -21,7 +21,7 @@
   <summary>{% if include.heading %}{{ t.doclist_show_short }}{% elsif lit_n == 1 %}{{ t.lit_mentions_one }}{% else %}{{ t.lit_mentions | replace: '%d', lit_n }}{% endif %}</summary>
   <div class="litlist-body">
   {%- for w in include.works %}
-  <p class="litlist-work"><a href="{{ u_lit | append: w.work | append: '/' | relative_url }}">{{ w.cite }}</a></p>
+  <p class="litlist-work"><a href="{{ u_lit | append: w.work | append: '/' | relative_url }}">{{ w.cite }}</a> {% include bib-link.html slug=w.work %}</p>
   <p class="refs reflist">
     {% for pg in w.pages %}<a href="{{ u_lit | append: w.work | append: '/' | relative_url }}#p-{{ pg.key }}">{% if lang == 'de' %}{{ pg.de }}{% else %}{{ pg.en }}{% endif %}</a>{% endfor %}
   </p>

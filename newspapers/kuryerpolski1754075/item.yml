@@ -122,3 +122,15 @@ summary_de: >-
   Klöstern von Pyzdry, Konin und Kaźmierz Exequien mit Vigilien und vielen
   Messen gehalten, weil in der Pfarrkirche von Trąbczyn nicht genug Platz
   war.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  title: Report on the funeral of Paweł Prusimski at Trąbczyn, dated Kalisz, December 5, 1754
+  title_bracket: true
+  paper: Kuryer Polski
+  place: Warsaw
+  issue: '75'
+  date: December 25, 1754
+  url: https://www.wbc.poznan.pl/dlibra/publication/85857/edition/99614/content

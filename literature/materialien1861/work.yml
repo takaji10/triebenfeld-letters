@@ -48,3 +48,16 @@ brief_de: >-
   Eine anonyme Leipziger Sammlung von 1861 über die polnischen Lande unter
   Preußen, die das „schwarze Register“ der 1794-1798 verschenkten Güter
   druckt, mit Triebenfelds Eintrag.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  title: 'Materialien zur Geschichte polnischer Landestheile unter preussischer Verwaltung: Nach authentischen Quellen und Darstellungen preussischer Beamten und deutscher Geschichtsforscher'
+  volume: Heft 1
+  volume_title: Aeltere Zeit bis zum Frieden von Tilsit 1807
+  tr_volume: 'Materials for the history of Polish territories under Prussian administration, part 1: the earlier period down to the Peace of Tilsit, 1807'
+  place: Leipzig
+  publisher: Librairie étrangère
+  year: 1861
+  url: https://kpbc.umk.pl/dlibra/publication/214745/edition/230596

@@ -43,3 +43,18 @@ brief_en: >-
 brief_de: >-
   Pachońskis Studie über die polnischen Emigranten in Venedig, 1794 bis 1797,
   die den Starosten Antoni Prusimski Ende 1794 unter ihnen zählt.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: chapter
+  authors:
+  - - Pachoński
+    - Jan
+  title: Les Polonais dans la République de Venise (1794–1797)
+  container: Italia, Venezia e Polonia tra illuminismo e romanticismo
+  editors: Vittore Branca
+  pages: 237–56
+  place: Florence
+  publisher: Leo S. Olschki
+  year: 1973

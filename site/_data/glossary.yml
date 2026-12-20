@@ -12,7 +12,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Reichsthaler (https://www.kruenitz1.uni-trier.de/xxx/r/kr02212.htm); s.v. Groschen (https://www.kruenitz1.uni-trier.de/xxx/g/kg03849.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/r/kr02212.htm\">Reichsthaler</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/g/kg03849.htm\">Groschen</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/r/kr02212.htm\">Reichsthaler</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-reichsthaler\">(@@BIBL@@)</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/g/kg03849.htm\">Groschen</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-groschen\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "reichsthaler"
   initial_en: "R"
@@ -33,7 +33,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Current=Geld (https://www.kruenitz1.uni-trier.de/xxx/c/kc02385.htm); s.v. Pistole (https://www.kruenitz1.uni-trier.de/xxx/p/kp05380.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc02385.htm\">Current=Geld</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp05380.htm\">Pistole</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc02385.htm\">Current=Geld</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-current-geld\">(@@BIBL@@)</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp05380.htm\">Pistole</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-pistole\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "courant"
   initial_en: "C"
@@ -54,7 +54,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Groschen (https://www.kruenitz1.uni-trier.de/xxx/g/kg03849.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/g/kg03849.htm\">Groschen</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/g/kg03849.htm\">Groschen</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-groschen\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "groschen"
   initial_en: "G"
@@ -75,7 +75,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Pistole (https://www.kruenitz1.uni-trier.de/xxx/p/kp05380.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: "German <i>Friedrich d'or</i>, after the French <i>louis d'or</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp05380.htm\">Pistole</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp05380.htm\">Pistole</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-pistole\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "friedrich d'or"
   initial_en: "F"
@@ -96,7 +96,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Pfennig (https://www.kruenitz1.uni-trier.de/xxx/p/kp03444.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp03444.htm\">Pfennig</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp03444.htm\">Pfennig</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-pfennig\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "pfennig"
   initial_en: "P"
@@ -117,7 +117,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Ducaten (https://www.kruenitz1.uni-trier.de/xxx/d/kd01432.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/d/kd01432.htm\">Ducaten</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/d/kd01432.htm\">Ducaten</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-ducaten\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "ducat"
   initial_en: "D"
@@ -138,7 +138,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Gulden (https://www.kruenitz1.uni-trier.de/xxx/g/kg04337.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/g/kg04337.htm\">Gulden</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/g/kg04337.htm\">Gulden</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-gulden\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "gulden"
   initial_en: "G"
@@ -180,7 +180,7 @@
   source: "Gloger, Encyklopedia staropolska, II, s.v. Grzywna (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Grzywna)"
   check_against: "Gloger"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, II, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Grzywna\">Grzywna</a>"
+  source_html: "Gloger, Encyklopedia staropolska, II, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Grzywna\">Grzywna</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-grzywna\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "grzywna (plural grzywny)"
   initial_en: "G"
@@ -201,7 +201,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Morgen (https://www.kruenitz1.uni-trier.de/xxx/m/km08444.htm); s.v. Hufe (https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/m/km08444.htm\">Morgen</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm\">Hufe</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/m/km08444.htm\">Morgen</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-morgen\">(@@BIBL@@)</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm\">Hufe</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-hufe\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "morgen"
   initial_en: "M"
@@ -222,7 +222,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Hufe (https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm); Gloger, Encyklopedia staropolska, s.v. Włóka (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka)"
   check_against: "Krünitz, Oekonomische Encyklopädie; Gloger, Encyklopedia staropolska (włóka)"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm\">Hufe</a>; Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka\">Włóka</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm\">Hufe</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-hufe\">(@@BIBL@@)</a>; Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka\">Włóka</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-wloka\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "hufe"
   initial_en: "H"
@@ -243,7 +243,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Ruthe (https://www.kruenitz1.uni-trier.de/xxx/r/kr07670.htm); s.v. Hufe (https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/r/kr07670.htm\">Ruthe</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm\">Hufe</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/r/kr07670.htm\">Ruthe</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-ruthe\">(@@BIBL@@)</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh04717.htm\">Hufe</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-hufe\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "rod"
   initial_en: "R"
@@ -264,7 +264,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Centner (https://www.kruenitz1.uni-trier.de/xxx/c/kc00787.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc00787.htm\">Centner</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc00787.htm\">Centner</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-centner\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "centner"
   initial_en: "C"
@@ -285,7 +285,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Klafter (https://www.kruenitz1.uni-trier.de/xxx/k/kk02966.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/k/kk02966.htm\">Klafter</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/k/kk02966.htm\">Klafter</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-klafter\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "cord (klafter)"
   initial_en: "C"
@@ -306,7 +306,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Scheffel (https://www.kruenitz1.uni-trier.de/xxx/s/ks09047.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/s/ks09047.htm\">Scheffel</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/s/ks09047.htm\">Scheffel</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-scheffel\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "bushel (scheffel)"
   initial_en: "B"
@@ -327,7 +327,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Vorwerk (https://www.kruenitz1.uni-trier.de/xxx/v/kv13544.htm); Gloger, Encyklopedia staropolska, s.v. Folwark (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Folwark)"
   check_against: "Krünitz, Oekonomische Encyklopädie; Gloger, Encyklopedia staropolska (folwark)"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/v/kv13544.htm\">Vorwerk</a>; Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Folwark\">Folwark</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/v/kv13544.htm\">Vorwerk</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-vorwerk\">(@@BIBL@@)</a>; Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Folwark\">Folwark</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-folwark\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "demesne farm"
   initial_en: "D"
@@ -369,7 +369,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Canon (https://www.kruenitz1.uni-trier.de/xxx/c/kc00325.htm)"
   check_against: "Allgemeines Landrecht 1794; Krünitz"
   lang_note_en: "German <i>Canon</i>, from Latin <i>canonicus</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc00325.htm\">Canon</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc00325.htm\">Canon</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-canon\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "canon"
   initial_en: "C"
@@ -390,7 +390,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Erb=Zins (https://www.kruenitz1.uni-trier.de/xxx/e/ke01206.htm)"
   check_against: "Allgemeines Landrecht 1794; Krünitz"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/e/ke01206.htm\">Erb=Zins</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/e/ke01206.htm\">Erb=Zins</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-erb-zins\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "quit-rent"
   initial_en: "Q"
@@ -411,7 +411,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Lehen=Ware (https://www.kruenitz1.uni-trier.de/xxx/l/kl02991.htm)"
   check_against: "Allgemeines Landrecht 1794; Krünitz"
   lang_note_en: "Latin: <i>laudemium</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/l/kl02991.htm\">Lehen=Ware</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/l/kl02991.htm\">Lehen=Ware</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-lehen-ware\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "laudemium"
   initial_en: "L"
@@ -432,7 +432,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Propinacja (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Propinacja)"
   check_against: "Gloger, Encyklopedia staropolska (propinacja)"
   lang_note_en: "German <i>Propination</i>, from Latin <i>propinatio</i>"
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Propinacja\">Propinacja</a>"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Propinacja\">Propinacja</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-propinacja\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "propination"
   initial_en: "P"
@@ -495,7 +495,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Herrschaft (https://www.kruenitz1.uni-trier.de/xxx/h/kh02611.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh02611.htm\">Herrschaft</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh02611.htm\">Herrschaft</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-herrschaft\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "lordship"
   initial_en: "L"
@@ -579,7 +579,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Sołtys, sołtystwo (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Sołtys,_sołtystwo)"
   check_against: "Gloger, Encyklopedia staropolska (sołtys); Krünitz"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Sołtys,_sołtystwo\">Sołtys, sołtystwo</a>"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Sołtys,_sołtystwo\">Sołtys, sołtystwo</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-soltys-soltystwo\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "village mayor (schulze)"
   initial_en: "V"
@@ -621,7 +621,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Taxation (https://www.kruenitz1.uni-trier.de/xxx/t/kt02298.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: "German <i>Taxe</i>, from Latin <i>taxa</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/t/kt02298.htm\">Taxation</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/t/kt02298.htm\">Taxation</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-taxation\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "valuation (taxe)"
   initial_en: "V"
@@ -663,7 +663,7 @@
   source: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. Pertinenzien (https://woerterbuchnetz.de/?sigle=Adelung&lemid=P00512)"
   check_against: "Adelung"
   lang_note_en: "German <i>Pertinenz</i>, from Latin <i>pertinentia</i>"
-  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=P00512\">Pertinenzien</a>"
+  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=P00512\">Pertinenzien</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-adelung-pertinenzien\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "appurtenances"
   initial_en: "A"
@@ -747,7 +747,7 @@
   source: "Szukaj w Archiwach, after T. Mencel's introduction to the inventory (reference/sources/patrimonial_courts_mencel.md), for the rule of 1795"
   check_against: "Allgemeine Hypothekenordnung 1783"
   lang_note_en: ""
-  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory, for the rule of 1795"
+  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory, for the rule of 1795 <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-mencel-patrimonial-courts-in-south-prussia\">(@@BIBL@@)</a>"
   checked: false
   sort_en: "title of possession (titulus possessionis)"
   initial_en: "T"
@@ -768,7 +768,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Inventarium (https://www.kruenitz1.uni-trier.de/xxx/j/kj01092.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/j/kj01092.htm\">Inventarium</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/j/kj01092.htm\">Inventarium</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-inventarium\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "inventory (inventarium)"
   initial_en: "I"
@@ -789,7 +789,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Sequestration (https://www.kruenitz1.uni-trier.de/xxx/s/ks20190.htm)"
   check_against: "Allgemeines Landrecht 1794; Krünitz"
   lang_note_en: "German <i>Sequestration</i>, from Latin <i>sequestratio</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/s/ks20190.htm\">Sequestration</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/s/ks20190.htm\">Sequestration</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-sequestration\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "sequestration"
   initial_en: "S"
@@ -810,7 +810,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Execution (https://www.kruenitz1.uni-trier.de/xxx/e/ke01712.htm)"
   check_against: "Allgemeines Landrecht 1794; Adelung"
   lang_note_en: "German <i>Execution</i>, from Latin <i>executio</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/e/ke01712.htm\">Execution</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/e/ke01712.htm\">Execution</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-execution\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "execution"
   initial_en: "E"
@@ -831,7 +831,7 @@
   source: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. Zins (https://woerterbuchnetz.de/?sigle=Adelung&lemid=Z00845)"
   check_against: "Adelung"
   lang_note_en: ""
-  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=Z00845\">Zins</a>"
+  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=Z00845\">Zins</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-adelung-zins\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "interest (intressen)"
   initial_en: "I"
@@ -999,7 +999,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Hof=Rath (https://www.kruenitz1.uni-trier.de/xxx/h/kh03543.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh03543.htm\">Hof=Rath</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/h/kh03543.htm\">Hof=Rath</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-hof-rath\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "court councillor"
   initial_en: "C"
@@ -1020,7 +1020,7 @@
   source: "Szukaj w Archiwach, after T. Mencel's introduction to the inventory (reference/sources/patrimonial_courts_mencel.md)"
   check_against: "Allgemeines Landrecht 1794, Teil II Titel 17"
   lang_note_en: ""
-  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory"
+  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-mencel-patrimonial-courts-in-south-prussia\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "patrimonial court"
   initial_en: "P"
@@ -1041,7 +1041,7 @@
   source: "Szukaj w Archiwach, after T. Mencel's introduction to the inventory (reference/sources/patrimonial_courts_mencel.md)"
   check_against: "Allgemeines Landrecht 1794, Teil II Titel 17"
   lang_note_en: "Latin: <i>justitiarius</i>"
-  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory"
+  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-mencel-patrimonial-courts-in-south-prussia\">(@@BIBL@@)</a>"
   checked: false
   sort_en: "justiciary"
   initial_en: "J"
@@ -1083,7 +1083,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Komornik (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik)"
   check_against: "Gloger, Encyklopedia staropolska (komornik)"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik\">Komornik</a>"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik\">Komornik</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-komornik\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "komornik (court officer)"
   initial_en: "K"
@@ -1104,7 +1104,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Komornik (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik)"
   check_against: "Gloger, Encyklopedia staropolska (komornik)"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik\">Komornik</a>"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik\">Komornik</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-komornik\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "komornik (lodger)"
   initial_en: "K"
@@ -1167,7 +1167,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Starosta (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta)"
   check_against: "Gloger, Encyklopedia staropolska (starosta)"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta\">Starosta</a>"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta\">Starosta</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-starosta\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "starost"
   initial_en: "S"
@@ -1188,7 +1188,7 @@
   source: "Arct, Słownik ilustrowany języka polskiego (1916), vol. 1, p. 405, s.v. Gród (https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Gr%C3%B3d); the State Archive in Poznań's description of the fonds Księgi sądu i urzędu grodzkiego w Koninie (docs/PRUSIMSKI_ERA_PLAN.md)"
   check_against: "Arct, Słownik ilustrowany języka polskiego"
   lang_note_en: ""
-  source_html: "Arct, Słownik ilustrowany języka polskiego (1916), vol. 1, p. 405, s.v. <a href=\"https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Gr%C3%B3d\">Gród</a>; the State Archive in Poznań&#x27;s description of the fonds Księgi sądu i urzędu grodzkiego w Koninie (docs/PRUSIMSKI_ERA_PLAN.md)"
+  source_html: "Arct, Słownik ilustrowany języka polskiego (1916), vol. 1, p. 405, s.v. <a href=\"https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Gr%C3%B3d\">Gród</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-arct-grod\">(@@BIBL@@)</a>; the State Archive in Poznań&#x27;s description of the fonds Księgi sądu i urzędu grodzkiego w Koninie (docs/PRUSIMSKI_ERA_PLAN.md)"
   checked: true
   sort_en: "grod (municipal court)"
   initial_en: "G"
@@ -1209,7 +1209,7 @@
   source: "Arct, Słownik ilustrowany języka polskiego (1916), vol. 2, p. 784, s.v. Stawisko (https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Stawisko); for the ground, the documents: Konin Gr.145, Gr.114 and Gr.153"
   check_against: "Arct, Słownik ilustrowany języka polskiego"
   lang_note_en: ""
-  source_html: "Arct, Słownik ilustrowany języka polskiego (1916), vol. 2, p. 784, s.v. <a href=\"https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Stawisko\">Stawisko</a>; for the ground, the documents: Konin Gr.145, Gr.114 and Gr.153"
+  source_html: "Arct, Słownik ilustrowany języka polskiego (1916), vol. 2, p. 784, s.v. <a href=\"https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Stawisko\">Stawisko</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-arct-stawisko\">(@@BIBL@@)</a>; for the ground, the documents: Konin Gr.145, Gr.114 and Gr.153"
   checked: true
   sort_en: "stawisko"
   initial_en: "S"
@@ -1230,7 +1230,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Kopce graniczne (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Kopce_graniczne); for the mounds of Trąbczyn, the documents: Konin Gr.145 and Gr.153"
   check_against: "Gloger, Encyklopedia staropolska (kopce graniczne)"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Kopce_graniczne\">Kopce graniczne</a>; for the mounds of Trąbczyn, the documents: Konin Gr.145 and Gr.153"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Kopce_graniczne\">Kopce graniczne</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-kopce-graniczne\">(@@BIBL@@)</a>; for the mounds of Trąbczyn, the documents: Konin Gr.145 and Gr.153"
   checked: true
   sort_en: "boundary mound (kopiec)"
   initial_en: "B"
@@ -1251,7 +1251,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Pisarze (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Pisarze)"
   check_against: "Gloger, Encyklopedia staropolska (pisarze)"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Pisarze\">Pisarze</a>"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Pisarze\">Pisarze</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-pisarze\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "pisarz (court clerk)"
   initial_en: "P"
@@ -1272,7 +1272,7 @@
   source: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. ausfertigen (https://woerterbuchnetz.de/?sigle=Adelung&lemid=A04077)"
   check_against: "Adelung"
   lang_note_en: ""
-  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=A04077\">ausfertigen</a>"
+  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=A04077\">ausfertigen</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-adelung-ausfertigen\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "official copy"
   initial_en: "O"
@@ -1293,7 +1293,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Vidimiren (https://www.kruenitz1.uni-trier.de/xxx/v/kv07838.htm); Grimm, Deutsches Wörterbuch, s.v. vidimieren (https://woerterbuchnetz.de/?sigle=DWB&lemid=V07186)"
   check_against: "Adelung"
   lang_note_en: "German <i>vidimirt</i>, from Latin <i>vidimus</i>, <i>vidimata</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/v/kv07838.htm\">Vidimiren</a>; Grimm, Deutsches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=DWB&amp;lemid=V07186\">vidimieren</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/v/kv07838.htm\">Vidimiren</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-vidimiren\">(@@BIBL@@)</a>; Grimm, Deutsches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=DWB&amp;lemid=V07186\">vidimieren</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-grimm-vidimieren\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "certified copy (vidimus)"
   initial_en: "C"
@@ -1314,7 +1314,7 @@
   source: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. Revers (https://woerterbuchnetz.de/?sigle=Adelung&lemid=R01275)"
   check_against: "Adelung"
   lang_note_en: "German <i>Revers</i>, from French <i>revers</i>"
-  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=R01275\">Revers</a>"
+  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=R01275\">Revers</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-adelung-revers\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "written undertaking (revers)"
   initial_en: "W"
@@ -1356,7 +1356,7 @@
   source: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. Indult (https://woerterbuchnetz.de/?sigle=Adelung&lemid=I00098); the letters (Oe 1 Bü 9454, 48)"
   check_against: "Adelung; the letters (Oe 1 Bü 9454, 48)"
   lang_note_en: "German <i>Indult</i>, from Latin <i>indultum</i>"
-  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=I00098\">Indult</a>; the letters (Oe 1 Bü 9454, 48)"
+  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=I00098\">Indult</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-adelung-indult\">(@@BIBL@@)</a>; the letters (Oe 1 Bü 9454, 48)"
   checked: true
   sort_en: "indult"
   initial_en: "I"
@@ -1398,7 +1398,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Credit=System (https://www.kruenitz1.uni-trier.de/xxx/c/kc02210.htm); s.v. Pfandbrief (https://www.kruenitz1.uni-trier.de/xxx/p/kp03129.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc02210.htm\">Credit=System</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp03129.htm\">Pfandbrief</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc02210.htm\">Credit=System</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-credit-system\">(@@BIBL@@)</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp03129.htm\">Pfandbrief</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-pfandbrief\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "landschaft"
   initial_en: "L"
@@ -1461,7 +1461,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Conducteur (https://www.kruenitz1.uni-trier.de/xxx/c/kc01726.htm); s.v. Bau=Conducteur (https://www.kruenitz1.uni-trier.de/xxx/b/kb00487.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: "French: <i>conducteur</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc01726.htm\">Conducteur</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/b/kb00487.htm\">Bau=Conducteur</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc01726.htm\">Conducteur</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-conducteur\">(@@BIBL@@)</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/b/kb00487.htm\">Bau=Conducteur</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-bau-conducteur\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "surveyor (conducteur)"
   initial_en: "S"
@@ -1482,7 +1482,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Staffette (https://www.kruenitz1.uni-trier.de/xxx/s/ks29522.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: "German <i>Estaffette</i>, from French <i>estafette</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/s/ks29522.htm\">Staffette</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/s/ks29522.htm\">Staffette</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-staffette\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "express courier (estaffette)"
   initial_en: "E"
@@ -1503,7 +1503,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Promemoria (https://www.kruenitz1.uni-trier.de/xxx/p/kp07809.htm)"
   check_against: "Adelung"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp07809.htm\">Promemoria</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/p/kp07809.htm\">Promemoria</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-promemoria\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "pro memoria"
   initial_en: "P"
@@ -1524,7 +1524,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Notar (https://www.kruenitz1.uni-trier.de/xxx/n/kn02782.htm)"
   check_against: "Adelung"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/n/kn02782.htm\">Notar</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/n/kn02782.htm\">Notar</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-notar\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "notary public"
   initial_en: "N"
@@ -1545,7 +1545,7 @@
   source: "Szukaj w Archiwach, after T. Mencel's introduction to the inventory (reference/sources/patrimonial_courts_mencel.md)"
   check_against: "the Allgemeines Landrecht 1794 itself"
   lang_note_en: ""
-  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory"
+  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-mencel-patrimonial-courts-in-south-prussia\">(@@BIBL@@)</a>"
   checked: false
   sort_en: "general law code (landrecht)"
   initial_en: "G"
@@ -1608,7 +1608,7 @@
   source: "Gloger, Encyklopedia staropolska, s.v. Skarbnik, vol. IV, pp. 242-243 (https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Skarbnik)"
   check_against: "Gloger, Encyklopedia staropolska"
   lang_note_en: ""
-  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Skarbnik\">Skarbnik, vol. IV, pp. 242-243</a>"
+  source_html: "Gloger, Encyklopedia staropolska, s.v. <a href=\"https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Skarbnik\">Skarbnik, vol. IV, pp. 242-243</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-gloger-skarbnik\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "treasurer (skarbnik)"
   initial_en: "T"
@@ -1629,7 +1629,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Chirographarius (https://www.kruenitz1.uni-trier.de/xxx/c/kc01197.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc01197.htm\">Chirographarius</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/c/kc01197.htm\">Chirographarius</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-chirographarius\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "handwritten bond (chirographum)"
   initial_en: "H"
@@ -1671,7 +1671,7 @@
   source: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. Decret (https://woerterbuchnetz.de/?sigle=Adelung&lemid=D00316)"
   check_against: "Adelung; Allgemeine Gerichtsordnung 1793"
   lang_note_en: "German <i>Decret</i>, from Latin <i>decretum</i>"
-  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=D00316\">Decret</a>"
+  source_html: "Adelung, Grammatisch-kritisches Wörterbuch, s.v. <a href=\"https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=D00316\">Decret</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-adelung-decret\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "decree (decret)"
   initial_en: "D"
@@ -1860,7 +1860,7 @@
   source: "Szukaj w Archiwach, after T. Mencel's introduction to the inventory (reference/sources/patrimonial_courts_mencel.md)"
   check_against: "Gloger, Encyklopedia staropolska (sąd pokoju)"
   lang_note_en: ""
-  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory"
+  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-mencel-patrimonial-courts-in-south-prussia\">(@@BIBL@@)</a>"
   checked: false
   sort_en: "peace court"
   initial_en: "P"
@@ -1881,7 +1881,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Regimentsauditeur (https://www.kruenitz1.uni-trier.de/xxx/r/kr01984.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: "French: <i>auditeur</i>"
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/r/kr01984.htm\">Regimentsauditeur</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/r/kr01984.htm\">Regimentsauditeur</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-regimentsauditeur\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "auditeur"
   initial_en: "A"
@@ -1965,7 +1965,7 @@
   source: "Szukaj w Archiwach, after T. Mencel's introduction to the inventory (reference/sources/patrimonial_courts_mencel.md)"
   check_against: "Acta Borussica"
   lang_note_en: ""
-  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory"
+  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-mencel-patrimonial-courts-in-south-prussia\">(@@BIBL@@)</a>"
   checked: false
   sort_en: "district judicial commission"
   initial_en: "D"
@@ -2007,7 +2007,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Johannis=Tag (https://www.kruenitz1.uni-trier.de/xxx/j/kj01182.htm); s.v. Martins=Tag (https://www.kruenitz1.uni-trier.de/xxx/m/km02524.htm)"
   check_against: "Krünitz, Oekonomische Encyklopädie"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/j/kj01182.htm\">Johannis=Tag</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/m/km02524.htm\">Martins=Tag</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/j/kj01182.htm\">Johannis=Tag</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-johannis-tag\">(@@BIBL@@)</a>; s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/m/km02524.htm\">Martins=Tag</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-martins-tag\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "midsummer, michaelmas, martinmas"
   initial_en: "M"
@@ -2028,7 +2028,7 @@
   source: "Krünitz, Oekonomische Encyklopädie, s.v. Locus (https://www.kruenitz1.uni-trier.de/xxx/l/kl07144.htm)"
   check_against: "Adelung"
   lang_note_en: ""
-  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/l/kl07144.htm\">Locus</a>"
+  source_html: "Krünitz, Oekonomische Encyklopädie, s.v. <a href=\"https://www.kruenitz1.uni-trier.de/xxx/l/kl07144.htm\">Locus</a> <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-kruenitz-locus\">(@@BIBL@@)</a>"
   checked: true
   sort_en: "l. s. (locus sigilli)"
   initial_en: "L"
@@ -2049,7 +2049,7 @@
   source: "Szukaj w Archiwach, after T. Mencel's introduction to the inventory (reference/sources/patrimonial_courts_mencel.md) (the courts and the law)"
   check_against: "a standard history of the Partitions"
   lang_note_en: ""
-  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory (the courts and the law)"
+  source_html: "Szukaj w Archiwach, after T. Mencel&#x27;s introduction to the inventory (the courts and the law) <a class=\"gl-bib\" href=\"@@BIB@@#bib-ref-mencel-patrimonial-courts-in-south-prussia\">(@@BIBL@@)</a>"
   checked: false
   sort_en: "south prussia"
   initial_en: "S"

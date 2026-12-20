@@ -26,9 +26,9 @@ hits_docs_count: 0
 
 Hamlet south of Łukom. Mentioned as *Huta* in a 1761 compromise decree from Ląd Abbey concerning the borders between the estates of Łukom and Drzewce.[^25] According to Chodyła, Huta Łukomska (then known as *Stara Huta*) was established as a settlement before 1789 (likely before 1766, as it was included on [Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})) on the initiative of the owner of the Łukom/Łomów estates as part of a village of mixed legal and organisational status that included Myszakówek and *Zagórowskie Olędry*.[^26] Occasionally referenced without the *Łukomska* name, making it difficult to distinguish in metrical records between Huta Trąbczyńska. *Huta* ([Łukom 1766]({% endraw %}{{ '/maps/lukom1766/' | relative_url }}{% raw %})); *Stara Huta* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Huta Lakomska* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})); *Stara Huta* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})). In 1791 Stara Huta had 37 inhabitants, all Catholics; the Prussian register of about 1797 lists *Stara Huta Lukom.* with 9 houses and 45 inhabitants.[^27]
 
-[^25]: [Klasztor cystersów w Lądzie 66.]({% endraw %}{{ '/documents/app5314550221/6/#p1' | relative_url }}{% raw %})
+[^25]: [APP, 53/1455/0/2/21, p. 66.]({% endraw %}{{ '/documents/app5314550221/6/#p1' | relative_url }}{% raw %})
 
-[^26]: [Chodyła 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
+[^26]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
 [^27]: [ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791); AGAD 1/169/0/1/1745, entry 281.]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/agad1169011745/1/#p6' | relative_url }}{% raw %}))
 

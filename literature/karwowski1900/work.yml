@@ -50,3 +50,20 @@ brief_en: >-
 brief_de: >-
   Karwowskis Geschichte der Zisterzienserinnen von Ołobok: das Darlehen der Nonnen, verloren, als die Güter von Zagórów 1827
   versteigert wurden.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Karwowski
+    - Stanisław
+  title: Klasztor pp. cystersek w Ołoboku
+  tr: The convent of the Cistercian nuns at Ołobok
+  journal: Roczniki Towarzystwa Przyjaciół Nauk Poznańskiego
+  volume: 26
+  year: 1900
+  pages: 1–114
+  place: Poznań
+  publisher: Towarzystwo Przyjaciół Nauk Poznańskiego
+  url: https://www.wbc.poznan.pl/dlibra/plain-content?id=118639

@@ -56,3 +56,17 @@ brief_de: >-
   Die Grundlagenstudie zu den Olęder-Siedlungen der ehemaligen Woiwodschaft
   Posen, mit Anhangstabellen zu Łazińsk und den Kolonien um Zagórów und
   Trąbczyn.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Rusiński
+    - Władysław
+  title: Osady tzw. „olędrów” w dawnym województwie poznańskim
+  tr: The settlements of the so-called Olęders in the former voivodeship of Poznań
+  series: Prace Komisji Atlasu Historycznego Polski 5
+  place: Kraków
+  publisher: Polska Akademia Umiejętności
+  year: 1947

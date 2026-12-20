@@ -20,7 +20,7 @@ layout: default
     {%- if lang == 'en' and w.title_en != "" and w.title_en -%}{%- assign w_head = w.title_en -%}{%- endif -%}
     <h1>{{ w_head }}</h1>
     {% if w_head != w.title %}<p class="lit-title-orig"><em>{{ w.title }}</em></p>{% endif %}
-    <p class="standfirst">{{ w.cite }}</p>
+    <p class="standfirst">{{ w.cite }} {% include bib-link.html slug=w.slug %}</p>
     <dl class="source-facts">
       {% if w.author != "" %}<div><dt>{{ t.lit_author }}</dt><dd>{{ w.author }}</dd></div>{% endif %}
       <div><dt>{{ t.lit_published }}</dt><dd>{{ w.published }}</dd></div>

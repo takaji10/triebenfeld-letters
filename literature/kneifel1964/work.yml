@@ -47,3 +47,16 @@ brief_en: >-
 brief_de: >-
   Kneifels Geschichte der lutherischen Kirche in Polen, erschienen 1964, mit
   der Gründung der Kolonie Łazińsk 1746 und den Gemeinden um Zagórów.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Kneifel
+    - Eduard
+  title: Geschichte der Evangelisch-Augsburgischen Kirche in Polen
+  tr: History of the Evangelical-Augsburg Church in Poland
+  place: Niedermarschacht über Winsen/Luhe
+  publisher: Selbstverlag des Verfassers
+  year: 1964

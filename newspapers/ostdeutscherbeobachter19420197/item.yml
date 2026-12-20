@@ -185,3 +185,20 @@ summary_de: >-
   Vaterland. Das Datum des Blattes, 1718, steht gegen die Aufzeichnungen, die die Kolonie von der Gründung von 1746 führen (das
   Register; Chodyła 2015) und die Nowe Olędry erstmals 1776 bezeugen:
   die Jahreszahl 1718 ist die des Aufsatzes.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  authors:
+  - - Spatz
+    - Willi
+  title: 225 Jahre alte deutsche Siedlung im Wartheland
+  tr: A 225-year-old German settlement in the Wartheland
+  paper: Ostdeutscher Beobachter
+  place: 'Posen: NS-Gauverlag'
+  volume: '4'
+  issue: '197'
+  date: July 19, 1942
+  pages: '6'
+  url: https://www.wbc.poznan.pl/dlibra/publication/121214/edition/131605/content

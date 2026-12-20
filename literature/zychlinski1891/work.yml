@@ -57,3 +57,19 @@ brief_en: >-
 brief_de: >-
   Żychlińskis Genealogie der Grafen Miączyński, von
   Stanisławs Ehe mit der Erbin von Trąbczyn 1809 bis zum Erben Władysław.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Żychliński
+    - Teodor
+  title: Złota księga szlachty polskiéj
+  tr: The golden book of the Polish nobility
+  volume: Year 13
+  place: Poznań
+  publisher: Jarosław Leitgeber
+  year: 1891
+  note: 'Pp. 219–25: “Miączyńscy: hr. Stanisław Adam i jego potomstwo.”'
+  url: https://crispa.uw.edu.pl/object/files/416266

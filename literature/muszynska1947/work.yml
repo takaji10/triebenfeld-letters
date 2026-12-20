@@ -270,3 +270,16 @@ summary_de: |
   Steuern, Domänenverwaltung, Kolonisation und Landschenkungen an Deutsche und
   Schulen beschrieben. Das Buch endet mit einer patriotischen Coda über das
   Fortleben des polnischen Geistes, 1848 und die Nazi-Besatzung.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Muszyńska-Zygmańska
+    - Janina
+  title: Wielkopolska w powstaniu kościuszkowskim
+  tr: Greater Poland in the Kościuszko Insurrection
+  place: Poznań
+  publisher: Główny Komitet Kościuszkowski w Krakowie
+  year: 1947

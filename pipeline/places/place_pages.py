@@ -113,6 +113,32 @@ def _liquid_url(link):
     return "{% endraw %}{{ '" + link + "' | relative_url }}{% raw %}"
 
 
+_SOURCES = None
+
+
+def generated_cite(f_, cite, name=''):
+    """The citation of a footnote written out as a short note from its references (pipeline/gazetteer/short_note.py),
+    or None where the editor's own words stay: a quotation in the citation, a description in the middle of it, or a
+    reference whose source has no short form."""
+    global _SOURCES
+    if _SOURCES is None:
+        sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'gazetteer'))
+        _SOURCES = yaml.safe_load(io.open(os.path.join(ROOT, 'reference', 'gazetteer_sources.yml'), encoding='utf-8'))['sources']
+    import short_note
+    if re.search(r'”\s*\(“', cite):          # a quoted phrase and then its citation
+        return None
+    new = short_note.short_cite(f_.get('refs') or [], _SOURCES, name)
+    if not new:
+        return None
+    paren = re.findall(r'\(([^()]*)\)', re.sub(r'\*[^*]*\*', '', cite))     # a bracket inside an italic title is the title's own
+    trailing = re.search(r'\(([^()]{12,})\)\.?$', cite)
+    if paren and not trailing:
+        return None
+    if trailing:
+        new += f' ({trailing.group(1)})'
+    return new
+
+
 def footnote_md(f_, name=''):
     text = (f_.get('text') or '').strip()
     links = []
@@ -127,6 +153,9 @@ def footnote_md(f_, name=''):
     # 672."); what follows is commentary and stays outside the link
     m = re.match(r'^(.*?\d[^.]*?\.)(\s+[A-ZŁŚŻŹ(].*)?$', text, re.S)
     cite, rest = (m.group(1), m.group(2) or '') if m else (text, '')
+    gen = generated_cite(f_, cite.rstrip('.'), name)
+    if gen:
+        cite = gen
     if not cite.endswith('.'):
         cite += '.'
     if not links:
@@ -134,7 +163,7 @@ def footnote_md(f_, name=''):
     # several documents: each number its own link, when the numbers of the
     # citation ("Nos. 1478, 1490, 1491 & 1519") match the links one for one
     if len(links) > 1:
-        tail = re.search(r'Nos?\.\s*(.*)$', cite)
+        tail = re.search(r'[Nn]os?\.\s*(.*)$', cite)
         nums = list(re.finditer(r'\d+', tail.group(1))) if tail else []
         if len(nums) == len(links):
             base = tail.start(1)

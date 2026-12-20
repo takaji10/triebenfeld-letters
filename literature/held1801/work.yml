@@ -43,3 +43,19 @@ brief_de: >-
   Hans von Helds Flugschrift von 1801 gegen die Minister Hoym und Goldbeck,
   über die verlorene Pacht des Amtmanns Früson in Krotoszyn, in der
   Triebenfeld auf etwa fünfzig Seiten genannt wird.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Held
+    - Hans von
+  attributed: true
+  title: Die wahren Jacobiner im preussischen Staate, oder actenmässige Darstellung der bösen Ränke und betrügerischen Dienstführung zweyer preussischer Staatsminister
+  tr: The true Jacobins in the Prussian state, or a documentary account of the wicked intrigues and fraudulent conduct in office of two Prussian ministers of state
+  place: '[No place]'
+  publisher: “Überall und nirgends”
+  year: 1801
+  note: Bayerische Staatsbibliothek, Munich, Bor. 82 s;
+  url: https://www.deutsche-digitale-bibliothek.de/item/T4EIVYNXK7RDTMA75PVJN6MHWY767CPE

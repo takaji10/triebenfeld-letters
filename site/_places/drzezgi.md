@@ -21,7 +21,7 @@ hits_docs_count: 0
 
 Water mill which existed south of Maryantów. First mentioned in a 1630 marriage record from Trąbczyn Catholic parish metrical records.[^16] Only one map noted this feature ([Reymann 1834]({% endraw %}{{ '/maps/reymann1834/' | relative_url }}{% raw %})).
 
-[^16]: [*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 25/Image 357.](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^16]: [Parish of Trąbczyn, marriages 1597–1775, p. 25 (image 357).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>
 {% endraw %}

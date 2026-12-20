@@ -21,9 +21,9 @@ hits_docs_count: 0
 
 [Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) (Pl. *osada*) which existed south of Łomów. First mentioned as a forest in a 1775 border commission report which stated that *Trąbczyńskie Stare Olędry* was established on part of the Dziadulina forest on the Trąbczyn estate.[^17] Listed as a settlement (Pl. *osada*) in the Geographical Dictionary of the Kingdom of Poland in 1881[^18]. Shown as *G. [Gehöft] Diadolina* on the German print of the three-verst sheet ([Trójwiorstówki 1880]({% endraw %}{{ '/de/karten/trojwiorstowki1880/' | relative_url }}{% raw %})) and as *Ус. [усадьба] Дядолина* on the Russian one (Trójwiorstówki, Library of Congress copy). *Dziadowy* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); as a forest called *Dziadulina* ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})).
 
-[^17]: [“Relationes-oblatae [protocollon],” 1776, 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
+[^17]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
-[^18]: [“Dziadolina” 260.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260)
+[^18]: [“Dziadolina,” *Słownik geograficzny*, 2:260.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260)
 
 </div>
 {% endraw %}

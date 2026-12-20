@@ -60,3 +60,16 @@ brief_en: >-
 brief_de: >-
   Zehn Regesten der großpolnischen Gerichtsbücher zu den Familien
   Trąmpczyński und Prusimski auf Trąbczyn, 1614–1720.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Dworzaczek
+    - Włodzimierz
+  title: 'Teki Dworzaczka: Materiały historyczno-genealogiczne do dziejów szlachty wielkopolskiej XV–XX wieku'
+  tr: 'The Dworzaczek files: historical and genealogical materials for the history of the nobility of Greater Poland, fifteenth to twentieth centuries'
+  note: Online edition, Biblioteka Kórnicka PAN.
+  url: http://teki.bkpan.poznan.pl/index_regesty.html
+  note_after: The regests named on the site; accessed August 4, 2024.

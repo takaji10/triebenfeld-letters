@@ -26,13 +26,13 @@ hits_docs_count: 20
 
 Village south of Łukom. Mentioned as *Pustkowie Grądziem* in a 1461 privilege document from Ląd Abbey, which was sold by the German Bochneth family to the monastery for the sum of 400 Cologne marks.[^21] *Pustkowie Grądziem* included three farms in Łukom, the forests of *Grądziem*, *Chmielniki*, and *Łome* (the latter forest which extended up to the road known as *Rosaszewska* that ran from Łukom and Łomow to the inns known as *Karczemne Gory* and *Karczemne Ługi*), the Pyzdry crag/cliff, and the meadow above Imielno.[^22] *Grązien* ([Łukom 1766]({% endraw %}{{ '/de/karten/lukom1766/' | relative_url }}{% raw %})); *Pustkowie Grądzin* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); *Grondzyn* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Haulanderei Grądzyn* as part of the Kopojno estate ([Hollring 1804]({% endraw %}{{ '/de/karten/hollring1804/' | relative_url }}{% raw %})); with a customs office as *Grazin* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})); *Hol. [Holendry] Grądzeń* ([Chrzanowski 1859]({% endraw %}{{ '/de/karten/chrzanowski1859/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, in gmina Emilienheim, parish of Zagórów, powiat słupecki, with 10 houses and 80 inhabitants in 1827.[^23] Nazwy miejscowe Polski records the name as *Grzandzen* by 1365, later as *Grądzeń* (1827).[^24]
 
-[^21]: [Klasztor cystersów w Lądzie 13-14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
+[^21]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
 
-[^22]: [Ibid.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
+[^22]: [APP, 53/1455/0/2/21, pp. 13–14.]({% endraw %}{{ '/documents/app5314550221/2/#p1' | relative_url }}{% raw %})
 
-[^23]: [Słownik geograficzny, t. II, p. 807.]({% endraw %}{{ '/literature/slownik/#p-c05' | relative_url }}{% raw %})
+[^23]: [*Słownik geograficzny*, 2:807.]({% endraw %}{{ '/literature/slownik/#p-c05' | relative_url }}{% raw %})
 
-[^24]: [Nazwy miejscowe Polski, t. 3, p. 362.]({% endraw %}{{ '/literature/nmpol/#p-c13' | relative_url }}{% raw %})
+[^24]: [*Nazwy miejscowe Polski*, 3:362.]({% endraw %}{{ '/literature/nmpol/#p-c13' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

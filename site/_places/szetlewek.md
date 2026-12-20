@@ -26,15 +26,15 @@ hits_docs_count: 47
 
 Village east of Stanisławów. Szetlewek, or *Szetlewo Kątne*[^76] was first pawned (used as a collateral for a loan) to Jan Goliński. Later in 1671, the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It eventually descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska’s mother Konstancja Krusińska and her husband Marcin Katowski.[^77] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records.[^78] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^79] *Szetlewka* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); *Szelkowek* ([Trąbczyn 1790]({% endraw %}{{ '/maps/trabczyn1790/' | relative_url }}{% raw %})); *Szedlewek* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})). The Słownik geograficzny records the settlement.[^80]
 
-[^76]: “Relationes [protocollon],” 1786, 163v.
+[^76]: APP, Konin Gr.120, fol. 163v.
 
-[^77]: Ibid 161-167v.
+[^77]: APP, Konin Gr.120, fols. 161–167v.
 
-[^78]: [*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 52/Image 378.](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^78]: [Parish of Trąbczyn, marriages 1597–1775, p. 52 (image 378).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 [^79]: [“Relationes, citationes [protocollon] 1726-1727,” 1727, 222.]({% endraw %}{{ '/documents/app534062/1/' | relative_url }}{% raw %})
 
-[^80]: [Słownik geograficzny, t. XI, p. 911.]({% endraw %}{{ '/literature/slownik/#p-c21' | relative_url }}{% raw %})
+[^80]: [*Słownik geograficzny*, 11:911.]({% endraw %}{{ '/literature/slownik/#p-c21' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

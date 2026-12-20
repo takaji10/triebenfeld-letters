@@ -26,17 +26,17 @@ hits_docs_count: 261
 
 Village southeast of Zagórów. First mentioned as *Trampczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^81] Trąbczyn (*Trupcino*) was given to Count Nicholas, treasurer of Ląd in 1276 by Duke Bolesław V the Chaste after the former owner Count Ianchoni, son of Simon, died without an heir.[^82] Nicholas was granted permission to lease Trąbczyn (*Tropcssino*) by Przemysł II in 1284.[^83] Trąbczyn was owned by the brothers Johannis and Przedpełk, and Andreas in 1346.[^84] The village was also mentioned in 1399 (as *Trambczyno*) when the Archbishop of Gniezno ruled that the tithing of a portion of crops from Trąbczyn were to be given to Ląd Abbey, instead of to the village’s rector Johannes.[^85] The Geographical Dictionary of the Kingdom of Poland in 1892 stated that Trąbczyn had a wooden parish church, an elementary school, a post office, distilleries, an oil mill, a brickyard, and a windmill.[^86] In the early 20th century, Trąbczyn was surrounded by a folwark with the same name as the town ([Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %})). Renamed to *Drommin* during Nazi Germany occupation ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %})) and was part of *Amtsbezirk (District) Drommin*.[^87] *Trąmbczino* ([Blaeu 1665]({% endraw %}{{ '/de/karten/blaeu1665/' | relative_url }}{% raw %})); *Trompzin* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Trąpczin* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); with a windmill and chapel/church ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})).
 
-[^81]: [Zakrzewski, vol. 1, No. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
+[^81]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^82]: [Ibid No. 460.]({% endraw %}{{ '/documents/kdw/5/' | relative_url }}{% raw %})
+[^82]: [*KDW*, vol. 1, no. 460.]({% endraw %}{{ '/documents/kdw/5/' | relative_url }}{% raw %})
 
-[^83]: [Ibid No. 535.]({% endraw %}{{ '/documents/kdw/23/' | relative_url }}{% raw %})
+[^83]: [*KDW*, vol. 1, no. 535.]({% endraw %}{{ '/documents/kdw/23/' | relative_url }}{% raw %})
 
-[^84]: Zakrzewski, vol. 2, Nos. [1252]({% endraw %}{{ '/documents/kdw/9/' | relative_url }}{% raw %}) & [1253]({% endraw %}{{ '/documents/kdw/10/' | relative_url }}{% raw %}).
+[^84]: *KDW*, vol. 2, nos. [1252]({% endraw %}{{ '/documents/kdw/9/' | relative_url }}{% raw %}) and [1253]({% endraw %}{{ '/documents/kdw/10/' | relative_url }}{% raw %}).
 
-[^85]: [Zakrzewski, vol. 3, No. 2014.]({% endraw %}{{ '/documents/kdw/13/' | relative_url }}{% raw %})
+[^85]: [*KDW*, vol. 3, no. 2014.]({% endraw %}{{ '/documents/kdw/13/' | relative_url }}{% raw %})
 
-[^86]: [“Trąbczyn” 448-449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
+[^86]: [“Trąbczyn,” *Słownik geograficzny*, 12:448–449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
 
 [^87]: [Jehke.](https://www.territorial.de/wart//konin/drommin.htm)
 

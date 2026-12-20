@@ -193,3 +193,19 @@ summary_de: >-
   billigem und langem Kredit; ein Lichtstrahl unter das Stroh wird es
   ändern, und Aufklärung und der Ausbau tüchtiger Genossenschaften werden
   viel tun.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Lidmanowski
+    - Konstanty
+  title: Jak mieszka lud nasz?
+  tr: How do our people live?
+  journal: Zdrowie
+  volume: 30
+  issue: '6'
+  year: 1914
+  pages: 432–40
+  url: https://polona.pl/item-view/93a25386-9781-4518-835b-e222ca5678c3?page=0

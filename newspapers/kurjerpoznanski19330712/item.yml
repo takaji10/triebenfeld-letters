@@ -129,3 +129,15 @@ summary_de: >-
   einer der Schulen, in denen ein Evangelischer unterrichtete, kam keins
   der Kinder der deutschen Kolonisten zur Schule; der Lehrer dieser Schule
   wurde nach dem Vorfall von seiner Stelle entlassen.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  title: (Zhitleryzowani koloniści)
+  tr: (The Hitlerised colonists)
+  paper: Kurjer Poznański
+  place: Poznań
+  date: July 12, 1933
+  url_lead: Clipping as reproduced at
+  url: https://zagorowzhistoria.com/2024/05/24/to-i-owo-cz-2/

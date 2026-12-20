@@ -276,6 +276,9 @@ en:
   gl_unchecked: to be checked against
   gl_source: "source:"
   gl_reference: "Reference:"
+  gl_bibliography: "bibliography"
+  bib_ref: "bibliography"
+  bib_ref_title: "The full reference, in the bibliography"
   gl_refs_docs: "References in documents (%d)"
   person_life_h2: "Life"
   f_term: Containing the glossary term
@@ -851,6 +854,9 @@ de:
   gl_unchecked: zu prüfen anhand von
   gl_source: "Quelle:"
   gl_reference: "Beleg:"
+  gl_bibliography: "Bibliography (English)"
+  bib_ref: "Bibliography (English)"
+  bib_ref_title: "Der vollständige Nachweis in der Bibliographie (englisch)"
   gl_refs_docs: "Verweise in Dokumenten (%d)"
   person_life_h2: "Leben"
   f_term: Mit dem Glossarbegriff

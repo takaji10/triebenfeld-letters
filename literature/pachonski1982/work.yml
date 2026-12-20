@@ -49,3 +49,18 @@ brief_de: >-
   Der Eintrag des Polski Słownik Biograficzny über Antoni Prusimski (1744 bis
   um 1806), Besitzer von Trąbczyn, vom Sejm und dem Aufstand von 1794 bis zu
   seinem Exil und seiner Rückkehr 1803.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: chapter
+  authors:
+  - - Pachoński
+    - Jan
+  title: Prusimski (Ostroróg-Prusimski) Kazimierz Józef Antoni
+  container: Polski Słownik Biograficzny
+  container_detail: vol. 27
+  pages: 582–84
+  place: Wrocław
+  publisher: Zakład Narodowy im. Ossolińskich–Wydawnictwo Polskiej Akademii Nauk
+  year: 1982–83

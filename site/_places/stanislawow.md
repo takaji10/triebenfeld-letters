@@ -26,7 +26,7 @@ hits_docs_count: 0
 
 Village west of Szetlewek. Named after Stanisław Miączyński (1780-1845), whose wife Michalina Prusimska (1778-1851) was owner of the Trąbczyn estate. Appeared as a folwark ([Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %})); *Stanisławów* ([Messtischblatt 1940]({% endraw %}{{ '/maps/messtischblatt1940/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records *Stanisławowo* (1847).[^1]
 
-[^1]: [Nazwy miejscowe Polski, t. 15, p. 139.]({% endraw %}{{ '/literature/nmpol/#p-c07' | relative_url }}{% raw %})
+[^1]: [*Nazwy miejscowe Polski*, 15:139.]({% endraw %}{{ '/literature/nmpol/#p-c07' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

@@ -49,3 +49,17 @@ brief_en: >-
 brief_de: >-
   Mączaks Aufsatz über die Getreideausfuhr auf der Weichsel nach Danzig, 1550
   bis 1650, und darüber, wer daran gewann.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Mączak
+    - Antoni
+  title: Export of Grain and the Problem of Distribution of National Income in the Years 1550–1650
+  translator: Ewa Tymowska
+  journal: Acta Poloniae Historica
+  volume: 18
+  year: 1968
+  pages: 75–98

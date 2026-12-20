@@ -112,3 +112,18 @@ summary_de: >-
   Włókas, gekauft von Herrn Repphan durch Herrn Lutostański für 31.000 Rs.;
   und das Gut Trąbczyn im Powiat Słupca, 150 Włókas, gekauft von Graf
   Miączyński durch Gräfin Władysławowa Wielopolska für 225.000 Rs.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  title: Sprzedaże dóbr
+  tr: Sales of estates
+  after_title: In “Kronika ekonomiczna.”
+  paper: Słowo
+  place: Warsaw
+  volume: '11'
+  issue: '2'
+  date: January 4, 1892
+  pages: '3'
+  url: https://crispa.uw.edu.pl/object/files/30152/display/PDF

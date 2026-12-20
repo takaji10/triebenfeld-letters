@@ -46,3 +46,18 @@ brief_de: >-
   Friedrich von Cöllns Zeitschrift von 1807, die das „schwarze Register“ der
   in Südpreußen verschenkten Güter druckte und dann verleugnete, mit der
   Berichtigung von sechs Einträgen, darunter dem Triebenfelds.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Cölln
+    - Friedrich von
+  attributed: true
+  title: 'Neue Feuerbrände: Marginalien zu der Schrift: Vertraute Briefe über die innern Verhältnisse am Preußischen Hofe seit dem Tode Friedrichs II'
+  volume: Vol. 1, parts 1–3
+  tr_volume: 'New firebrands: marginalia on the tract “Confidential letters on the internal affairs at the Prussian court since the death of Frederick II”'
+  place: Amsterdam and Cölln
+  publisher: Peter Hammer
+  year: 1807

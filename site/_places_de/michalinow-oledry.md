@@ -26,7 +26,7 @@ hits_docs_count: 0
 
 Village southwest of Łazy. Michalinów Trąbczyński was first mentioned as *Cholędry Michalinowo* in a 1809 birth record from Trąbczyn Catholic parish metrical records.[^48] Possibly named after Michalina Prusimska (1778-1851), who was owner of the Trąbczyn estate in the first half of the 19th century. In the 20th century, Michalinów Olędry became known as Michalinów Trąbczyński. *Michalinowo* ([Colberg 1827]({% endraw %}{{ '/de/karten/colberg1827/' | relative_url }}{% raw %})); *Hol. [Holendry] Michalinowo* (with its location erroneously switched with Łazińskie Olędry on [Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %}) and [Mapa dróg 1890]({% endraw %}{{ '/de/karten/mapadrogi1890/' | relative_url }}{% raw %})); *[Kolonia]* *Michalinow* ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})); *Michalinów* ([Messtischblatt 1940]({% endraw %}{{ '/de/karten/messtischblatt1940/' | relative_url }}{% raw %})).
 
-[^48]: [*Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825*, 2005, Page 45/Image 264.](https://www.familysearch.org/search/film/008022890?cat=186250)
+[^48]: [Parish of Trąbczyn, births 1808–1825, p. 45 (image 264).](https://www.familysearch.org/search/film/008022890?cat=186250)
 
 </div>
 {% endraw %}

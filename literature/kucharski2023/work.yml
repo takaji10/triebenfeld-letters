@@ -45,3 +45,20 @@ brief_en: >-
 brief_de: >-
   Kucharskis Überblick über die adligen Gerichte der Adelsrepublik vom 15.
   Jahrhundert bis zu ihrer Abschaffung durch den Vierjährigen Sejm.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Kucharski
+    - Robert
+  title: Sądownictwo szlacheckie od XV do XVIII wieku
+  tr: The judiciary of the nobility from the fifteenth to the eighteenth century
+  journal: Consilium Iuridicum
+  volume: 1
+  issue: 3–4
+  year: 2022
+  pages: 226–53
+  note: Published October 10, 2023.
+  doi: 10.52097/ci.5671

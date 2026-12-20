@@ -55,3 +55,26 @@ brief_de: >-
   Das Warthegau-Kapitel der Ghetto-Enzyklopädie des United States Holocaust
   Memorial Museum, mit den Dorfghettos des Kreises Konin, darunter Zagórów,
   vom Juli 1940 bis zu den Morden von 1941.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: chapter
+  authors:
+  - - White
+    - Joseph Robert
+  - - Dean
+    - Martin
+  - - Kraemer
+    - Jolanta
+  - - Zegenhagen
+    - Evelyn
+  title: Warthegau Region (Reichsgau Wartheland)
+  container: The United States Holocaust Memorial Museum Encyclopedia of Camps and Ghettos, 1933–1945
+  container_detail: vol. 2, *Ghettos in German-Occupied Eastern Europe*, part A
+  editors: Martin Dean and Mel Hecker
+  pages: 34–39, 48, 57–61, 63–64, 99–100, 120–21
+  place: Bloomington
+  publisher: Indiana University Press
+  year: 2012
+  doi: 10.2307/j.ctt2050wk1.11

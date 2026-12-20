@@ -55,3 +55,20 @@ brief_en: >-
 brief_de: >-
   Bonieckis heraldischer Artikel über den Zweig der Chełmski, der Łukomia
   neben Trąbczyn besaß, von der Teilung um 1700 bis zum Besitzer von 1860.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: chapter
+  authors:
+  - - Boniecki
+    - Adam
+  title: 'Chełmscy h. Ostoja: Gałąź na Łukomi'
+  container: Herbarz polski
+  container_detail: part 1, vol. 2
+  pages: 364–68
+  place: Warsaw
+  publisher: Gebethner & Wolff
+  year: '[1900]'
+  note: Consulted in Maria Jadwiga Minakowska, *Wielka genealogia Minakowskiej*,
+  url: https://wielcy.pl/wgm/boniecki/en/art/2/976.xml

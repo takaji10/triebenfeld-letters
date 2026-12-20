@@ -137,3 +137,16 @@ summary_de: |
   Eine Tafel von FLs militärischer Laufbahn; eine Karte Oberschlesiens und Polens nach der dritten Teilung; ein Verzeichnis seiner Güter mit ihren deutschen Namen; Triebenfelds Aufstellung der Schulden (366.000) und eine Liste von 1817 (unter den Gläubigern Oppenheimer und Glenck); eine Übertragung von Triebenfelds Brief vom 7. März 1809 aus Kontopp, dreizehn Vollmachten für die südpreußischen Güter über den Justizbürgermeister von Zagórów (bei Seidel „Habich“, Hawich), gegen den Sequester, den Bankier Oppenheimer, einen Pächter und die Kolonisten, der als Briefe 48 und 302 von Oe 1 Bü 9454 steht. Auszüge aus dem Verfahren von 1811, in dem die Invalidenkasse, die Triebenfeld 1805 50.000 Taler auf FLs Schuldschein vom 1. Juni 1804 über 250.000 auf die Güter von Zagórów geliehen hatte, ein Vermächtnis von 80.000 mit Arrest belegen will, das FL angeblich von Fürstin Sacken zugefallen war; und eine Liste der 1817 geschuldeten Löhne von FLs Dienerschaft.
 
   ### Wo die Dokumente anderes sagen Trąbczyn kam mit Szetlewek, Nowa Wieś, Łazy und Osiny durch die königliche Schenkungsurkunde vom 9. August 1796 an FL, als der Krone heimgefallene, also Prusimskis eingezogene Güter (Oe 1 Bü 14525, Dok. 1), nicht als Kron- oder Starosteigut; Zagórów kam durch eine Verleihungsurkunde vom 19. Juni 1797 (I. HA Rep. 162 Nr. 295, Dok. 3), nicht 1796. Der Abschrift des Kolonistenvertrags fehlt der Anfang; sie ist nach ihrer Ausfertigung datiert, 21. März 1806 (APP 53/968/0/-/801, Dok. 3), sodass der 18. Mai 1805 weder bestätigt noch ausgeschlossen werden kann; die Zustimmung der Kammer vom 28. Januar 1806 (Dok. 2) und Triebenfelds Schuldschein vom 28. Januar 1805 über die 50.000 Taler (Rep. 162 Nr. 295, Dok. 1) stimmen überein.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Seidel
+    - Hans-Joachim
+  title: 'Friedrich Ludwig Fürst zu Hohenlohe-Ingelfingen: Stadterneuerer, dynamischer preußischer General, verlassener Ehemann, Schuldenmacher'
+  tr: 'Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen: urban renewer, dynamic Prussian general, deserted husband, debtor'
+  place: Ulm
+  publisher: Klemm+Oelschläger
+  year: 2018

@@ -215,3 +215,16 @@ summary_de: |
   ### Wo die Dokumente anderes sagen
 
   Das Buch ist ein Zeuge des zwanzigsten Jahrhunderts, kein Dokument der Geschichte der Güter. Seine Einleitung und sein Anhang wiederholen die Gründung Łazińsk 1718 durch vierzehn Familien aus Schlesien - die Zahl des Ostdeutschen Beobachters von 1942, die gegen die Aufzeichnungen steht; das Buch ist ein zweiter Zeuge des Datums, nicht dessen Beilegung. Sein „Prusińscy" von 1746 steht gegen Chodyłas Prusimscy, und das „Andrzej i Paweł Prusińscy" seiner heutigen Notiz gegen das eigene „Katarzyna i Paweł" der Einleitung. Sein Bericht über den Kantor Gustav Adolf Mielke: Kantor und Schulleiter von Łazińsk seit 1925, der Neubau von 1933 aus seinen Mitteln nach der Notiz der deutschen Zeit im Anhang (das „hundert Jahre später" der Einleitung dagegen). Im Jahr 1936 gezwungen, Łazińsk zu verlassen (der Artikel von 1942 sagt, die Polen ließen ihn vier Jahre ab 1933 wirken), wieder lehrend ab 1940, später zur Marine berufen, der Artillerist der Marineinfanterie in Hamburg im Dezember 1944. Er ist der ausführlichste Bericht über den Mann, den das Feature von 1942 und Breyers Notizbuch von 1936 (APP 53/968/0/-/669, „Mielke seit 1925") nennen. Diese Mielkes sind ein Mann.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Słowiński
+    - Mirosław
+  title: 'Przeżyć tę jedną zimę: Listy żołnierza Wehrmachtu odkryte w ścianie domu kantora'
+  tr: 'To survive this one winter: the Wehrmacht soldier’s letters discovered in the wall of the cantor’s house'
+  place: Konin
+  publisher: Wydawnictwo Setidava; Miejska Biblioteka Publiczna im. Zofii Urbanowskiej w Koninie
+  year: 2023

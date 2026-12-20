@@ -26,7 +26,7 @@ hits_docs_count: 0
 
 Hamlet southwest of Łazińsk Pierwszy. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^90] Likely created after the parcelling of Trąbczyn estate property in the late 19th century. Breyer noted that Trąbczyn D was forest land that was initially part of the Trąbczyn estate, which was bought by a Jewish person and then sold to Germans 5-6 years before World War I. Breyer cited the *Bocheński, Kinast, Winterfeld, Retzlaff, Schwarz, Lipelt*, and *Schmechel* families living here around 1936.[^91]
 
-[^90]: [Ibid 1920/#13 Page 135/Image 311.](https://www.familysearch.org/search/film/007949313?cat=190607)
+[^90]: [Evangelical parish of Zagórów, births 1915–1921, 1920, no. 13, p. 135 (image 311).](https://www.familysearch.org/search/film/007949313?cat=190607)
 
 [^91]: [Breyer, "Grodziec [Notatki dotyczące Grodźca, Józefowa, Zamentu, Łazińska]".]({% endraw %}{{ '/documents/app539680669/2/' | relative_url }}{% raw %})
 

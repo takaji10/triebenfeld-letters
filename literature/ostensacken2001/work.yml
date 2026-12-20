@@ -57,3 +57,17 @@ brief_de: >-
   Kraus' Studie über Christiane von der Osten-Sacken und ihre Erben, mit dem
   Kapitel über die Ehe ihrer Tochter mit Fürst Hohenlohe-Ingelfingen und
   seinen Verkauf von Zagórów und Trąbczyn weit unter Wert.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Kraus
+    - Gerlinde
+  title: 'Christiane Fürstin von der Osten-Sacken: Eine frühkapitalistische Unternehmerin und ihre Erben während der Frühindustrialisierung im 18./19. Jahrhundert'
+  tr: 'Christiane, Princess of Osten-Sacken: an early-capitalist businesswoman and her heirs during the early industrialisation of the eighteenth and nineteenth centuries'
+  series: Beiträge zur Unternehmensgeschichte 10
+  place: Stuttgart
+  publisher: Franz Steiner Verlag
+  year: 2001

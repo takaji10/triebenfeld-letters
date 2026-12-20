@@ -28,9 +28,9 @@ Village in the Trąbczyn and Zagórów area. Its Evangelical cemetery is the lar
 
 [^1]: [Chodyła 65, 84; APP, SAB 732.]({% endraw %}{{ '/literature/chodyla2015/#p-65' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-84' | relative_url }}{% raw %}))
 
-[^2]: [Chodyła 137-138.]({% endraw %}{{ '/literature/chodyla2015/#p-137' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-138' | relative_url }}{% raw %}))
+[^2]: [Chodyła, *Zarys*, 137–138.]({% endraw %}{{ '/literature/chodyla2015/#p-137' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/literature/chodyla2015/#p-138' | relative_url }}{% raw %}))
 
-[^3]: [Słownik geograficzny, t. VII, p. 587.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/587)
+[^3]: [*Słownik geograficzny*, 7:587.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/587)
 
 </div>
 {% endraw %}

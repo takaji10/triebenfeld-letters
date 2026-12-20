@@ -70,3 +70,17 @@ brief_de: >-
   Janockis Eintrag von 1779 über Stanisław Lochowski, dessen Handbuch des
   Grenzverfahrens von 1641 Paciorkowski, so Janocki, zweimal als sein eigenes
   nachdruckte.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Janocki
+    - Jan Daniel
+  title: Ianociana, sive clarorum atque illustrium Poloniae auctorum Maecenatumque memoriae miscellae
+  volume: Vol. 2
+  place: Warsaw and Leipzig
+  publisher: Michael Groell
+  year: 1779
+  note: 'Pp. 159–60: the entry LXXVII, “Stanislaus Lochowski.”'

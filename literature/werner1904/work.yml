@@ -46,3 +46,18 @@ brief_en: >-
 brief_de: >-
   Werners Geschichte der evangelischen Parochien Posens: die Parochie des Hauländerlandes um Pyzdry und
   Zagórów bis 1817.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Werner
+    - Albert
+  title: Geschichte der evangelischen Parochien in der Provinz Posen
+  tr: History of the evangelical parishes in the province of Posen
+  after_title: Revised by Johannes Steffani. Edited by the Königliches Consistorium der Provinz Posen.
+  place: Lissa
+  publisher: Friedrich Ebbecke
+  year: 1904
+  url: https://www.wbc.poznan.pl/dlibra/publication/34695/edition/51858

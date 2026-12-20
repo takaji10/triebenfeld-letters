@@ -92,3 +92,22 @@ summary_de: |
   ### Wo die Dokumente anderes sagen
 
   Der Artikel über Zagórów datiert das Stadtrecht auf 1368. Das Dokument ist das Privileg König Władysławs II. vom 19. November 1407, das der Abtei Ląd erlaubt, bei ihrem Dorf Zagórów eine Stadt nach Magdeburger Recht anzulegen (Kodeks Dyplomatyczny Wielkopolski; KDW, Dok. 14). Die Ansiedlung der Juden um 1800 stimmt zur Seelenzählung der Pfarrei von 1791 (ADWł 85, Dok. 2), die in der Stadt keine verzeichnet. Gegenüber der Enzyklopädie der Lager und Ghettos (2012) weichen die Artikel in Einzelheiten von 1940-1941 ab (wohin die Juden aus Słupca kamen, die Zahlen im Ghetto Zagórów, der Monat des Mordes); keines von beiden ist ein Dokument.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Dąbrowska
+    - Danuta
+  - - Wein
+    - Abraham
+  role: eds
+  title: 'Pinkas Hakehillot Polin: Encyclopedia of Jewish Communities, Poland'
+  volume: Vol. 1
+  volume_title: Łódź and Its Region
+  place: Jerusalem
+  publisher: Yad Vashem
+  year: 1976
+  note: 'The entries “Zagórów” (p. 103), “Pyzdry” (pp. 202–3) and “Konin” (pp. 235–38), in the English translation by Morris Gradel, JewishGen Yizkor Book Project (pages updated 2005). The Zagórów entry:'
+  url: https://www.jewishgen.org/Yizkor/pinkas_poland/pol1_00103a.html

@@ -1092,6 +1092,21 @@ def main():
         fail('bibliography: ' + ' | '.join(l.strip() for l in (_r.stdout + _r.stderr).splitlines() if l.strip()))
     else:
         print('  bibliography: the page agrees with the records')
+    # every link on the site to an entry of the bibliography (a work's page, the glossary, the lists of works) has its anchor
+    _bp = os.path.join(SITE, 'sources', 'bibliography', 'index.html')
+    if os.path.isfile(_bp):
+        with io.open(_bp, encoding='utf-8') as f:
+            _ids = set(re.findall(r'id="(bib-[^"]+)"', f.read()))
+        _missing = set()
+        for _dp, _dn, _fn in os.walk(SITE):
+            for _f in _fn:
+                if _f.endswith('.html'):
+                    with io.open(os.path.join(_dp, _f), encoding='utf-8') as f:
+                        _missing |= {a for a in re.findall(r'/sources/bibliography/#(bib-[^"\s]+)"', f.read()) if a not in _ids}
+        if _missing:
+            fail('bibliography: links to entries that are not on the page: ' + ', '.join(sorted(_missing)[:10]))
+        else:
+            print('  bibliography: every link to an entry has its anchor')
 
     # ---- the reading guide's quotations ------------------------------------
     # Every Latin quotation of the court-books guide must stand in a transcription

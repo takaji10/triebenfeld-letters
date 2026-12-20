@@ -115,14 +115,21 @@ brackets follows the first mention in a language and is not repeated in short no
 | Part of a reference | Where it is kept |
 |---|---|
 | archive, fonds, signature, inventory title, date | `units/<slug>/unit.yml` (`repository`, `fonds`, `ref`, `archive_title`, `date_span`) and `reference/repositories.yml` |
-| a printed work's author, title, imprint | `literature/<slug>/work.yml`, and the authored entry in `reference/bibliography.yml` |
+| a printed work's, a press item's or a web page's author, title, imprint, address | the `bib:` block of its record (`literature/<slug>/work.yml`, `newspapers/<slug>/item.yml`, `places/<place>/<slug>/source.yml`), written out by `pipeline/build/bibrender.py`; the fields are explained there |
+| a dictionary or encyclopedia entry | the glossary entry's `source:` line, and `reference:` and `reference_works:` in `reference/bibliography.yml` |
 | a map's maker, title, holder, signature | `reference/maps.yml` |
 | the leaf, page or number cited | the footnote's `locator` (`reference/gazetteer/<slug>.yml`), the link to the page or document |
 
-A source added to the site gets its record and its entry in the bibliography (NEW_UNIT.md);
-`pipeline/build/bibliography.py --check` stops the build when an entry is missing. The
+A source added to the site gets its record, and the record a `bib:` block (NEW_UNIT.md);
+`pipeline/build/bibliography.py --check` stops the build when the block is missing. The
 Polish and German forms of a note are made from the same record, with the terms of
-section 2.
+section 2 (`bibrender.TERMS` holds them).
+
+The notes of the place pages are made from the same data: the footnote's references (source
+and locator) and the source's `short:` and `loc:` in `reference/gazetteer_sources.yml` give the short
+note (`pipeline/gazetteer/short_note.py`), and the editor's own words stay where a footnote is
+more than a citation. Every entry of the bibliography has the anchor `bib-<slug>`; a work's
+page, the lists of works and the glossary lead to it.
 
 ## 6. Settled with the editor (2026-12-20)
 

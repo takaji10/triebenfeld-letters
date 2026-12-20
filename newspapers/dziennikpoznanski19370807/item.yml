@@ -137,3 +137,18 @@ summary_de: >-
   der Stadt Zagórów hat, weil die Stadt ein ansehnliches Aussehen haben soll,
   den Bau von Bürgersteigen begonnen; die Arbeit ist angefangen, und entlang
   der Bürgersteige sollen Bäume gepflanzt werden, die die Stadt schmücken.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  title: Rekrutacja bezrobotnych do Niemiec
+  tr: Recruitment of unemployed people to Germany
+  after_title: In “Z Zagórowa” [From Zagórów].
+  paper: Dziennik Poznański
+  place: Poznań
+  volume: '79'
+  issue: '180'
+  date: August 7, 1937
+  url_lead: Clipping as reproduced at
+  url: https://zagorowzhistoria.com/2024/10/02/kolejne-wycinki-z-prasy-sprzed-lat-cz-3/

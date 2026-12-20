@@ -28,9 +28,9 @@ Isolated dwellings southeast of and belonging to Łomów. A significant swamp cr
 
 [^68]: [Arct, “Stawisko,” 774.]({% endraw %}{{ '/glossary/#stawisko' | relative_url }}{% raw %})
 
-[^69]: [Słownik geograficzny, t. XI, p. 295, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c19' | relative_url }}{% raw %})
+[^69]: [*Słownik geograficzny*, 11:295, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c19' | relative_url }}{% raw %})
 
-[^70]: [Nazwy miejscowe Polski, t. 15, p. 223.]({% endraw %}{{ '/literature/nmpol/#p-c08' | relative_url }}{% raw %})
+[^70]: [*Nazwy miejscowe Polski*, 15:223.]({% endraw %}{{ '/literature/nmpol/#p-c08' | relative_url }}{% raw %})
 
 [^71]: [APP 53/17/0/-/Konin Gr.114, inspections entered 22 April and 6 August 1767.]({% endraw %}{{ '/documents/app53170koningr114/1/' | relative_url }}{% raw %}) ([also]({% endraw %}{{ '/documents/app53170koningr114/2/' | relative_url }}{% raw %}))
 

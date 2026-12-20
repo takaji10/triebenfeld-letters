@@ -26,7 +26,7 @@ hits_docs_count: 15
 
 [Olęder settlement]({% endraw %}{{ '/glossary/#haulaender' | relative_url }}{% raw %}) which existed southwest of Trąbczyn, located at Łazińsk Pierwszy. Established as the first Olęder settlement on the Trąbczyn estate in 1746 by Paweł Prusimski and his wife Katarzyna Rozdrażewska on the forests of Miąsykąt, Dziadulina, and Lusnie in the southwest part of the Trąbczyn estate.[^94] Trąbczyńskie Stare Olędry was merged with Trąbczyńskie Nowe Olędry to create Łazińskie Olędry, which first appeared in Trąbczyn Catholic parish metrical records in 1822. First appeared as an unlabeled *Hollendry* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Holendry Lusnia Stara* ([Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %})); *Holendry Stare Trąbczynskie* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); *Alte Trombczyner Hol[endry]* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})).
 
-[^94]: [“Relationes-oblatae [protocollon],” 1776, 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
+[^94]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

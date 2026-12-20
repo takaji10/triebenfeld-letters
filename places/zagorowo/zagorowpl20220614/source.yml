@@ -219,3 +219,13 @@ summary_de: >-
   die Bibliothek, die „Orlik“-Plätze, die Sporthalle), der Männerchor
   „Quarta“ und sein „Zagórowskie tango“, und die Statistik der Firmen und
   Altersgruppen der Gemeinde.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: web
+  title: Miasto i gmina Zagórów
+  tr: The town and commune of Zagórów
+  site: zagorow.pl, site of the town and commune of Zagórów
+  note: Undated page; Wayback Machine capture of June 14, 2022.
+  url: https://web.archive.org/web/20220614193516/http://www.zagorow.pl/z/index.html?page=2

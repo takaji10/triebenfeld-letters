@@ -28,7 +28,7 @@ Village south of Łazińsk Drugi in Grodziec Gmina. Czarnybród was once an Olę
 
 [^10]: [*Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796,"* 127 (Image 255).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
 
-[^11]: [Nazwy miejscowe Polski, t. 2, p. 196.]({% endraw %}{{ '/literature/nmpol/#p-c09' | relative_url }}{% raw %})
+[^11]: [*Nazwy miejscowe Polski*, 2:196.]({% endraw %}{{ '/literature/nmpol/#p-c09' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

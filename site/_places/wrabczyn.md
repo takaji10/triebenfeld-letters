@@ -26,33 +26,33 @@ hits_docs_count: 48
 
 Village west of Zagórów. First mentioned as *Wronczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^98] Wrąbczyn came under possession of the abbey in 1241, when Prince Casimir I of Kuyavia traded the village (“which once belonged to the huntsmen”) to Ląd Abbey in exchange for Koszanów (Fig. 78).[^99] In 1287, Wrąbczyn (*Wroncino*) and Bieganin were traded by Wislai, son of Gerlacho, to Woislai, son of Goslai in exchange for the village of Niałek.[^100] It was later leased to Henry of Pyzdry by Przemysł II in 1291 and amalgamated with the village of Sal.[^101] Wrąbczyn was also leased to Count Wojsław in 1298.[^102] Władysław I Łokietek, noting “the excessive devastation and destruction we brought upon the house of Lendz of the Cistercian Order when we were with our army in Poland,” granted Ląd Abbey a water mill near Pyzdry on the Warta River in 1324 and also confirmed the abbey’s hereditary rights to Wrąbczyn (*Wronchyno*) “with the lake called *Seborowo*” (today a swamp north of Wrąbczyn) and other villages.[^103] The lake Seborowo was also mentioned as *Prziborowo* in a 1377 document, where it was stated as belonging to Wrąbczynek.[^104] In 1357, Ląd Abbey traded the village of Szczonowo to Zemka, spouse of Albert in exchange for one third of Wrąbczyn (*Magnum Wroenschino*).[^105] Parts of the village were also sold on two other occasions to Ląd Abbey, and various heirs recognised the monastery as the rightful owner between 1362-1364.[^106] The ownership of Wrąbczyn was disputed in 1384; despite Petrko of Lang’s claim, judge Nicolaus of Kalisz confirmed Ląd Abbey as the rightful owner.[^107] Wrąbczyn and its meadows called Obroczna and Dokolowka were again traded by Ląd Abbey in 1418 to Laurencius Yelonouicz in exchange for Drzewce (*Drzewcza*), although the source expressed uncertainty as to which Drzewce was being referenced.[^108] *Wromszin* ([von Pfau 1770]({% endraw %}{{ '/maps/vonpfau1770/' | relative_url }}{% raw %})); with a windmill ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); with a manor house ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village and folwark in gmina Emilienheim, parish of Zagórów, with the 16th-century forms *Wronczyno major* and *Wronczyno minor*.[^109] One of its farms was also called *Jarmuszewek* or *Wójtowstwo Jarmużówka*: the Słownik geograficzny records "Jarmuszewek or Wrąbczyn" as a folwark, gmina Emilienheim, parish of Zagórów, powiat słupecki, 15½ versts from Słupca, with 3 houses and 46 inhabitants,[^110] and in 1886 the farm Wójtowstwo Jarmużówka had 171 Morgen, with 7 brick and 3 wooden buildings.[^111]
 
-[^98]: [Zakrzewski, vol. 1, No. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
+[^98]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
-[^99]: [Ibid No. 228.]({% endraw %}{{ '/documents/kdw/22/' | relative_url }}{% raw %})
+[^99]: [*KDW*, vol. 1, no. 228.]({% endraw %}{{ '/documents/kdw/22/' | relative_url }}{% raw %})
 
-[^100]: [Zakrzewski, vol. 2, No, 685.]({% endraw %}{{ '/documents/kdw/8/' | relative_url }}{% raw %})
+[^100]: [*KDW*, vol. 2, no. 685.]({% endraw %}{{ '/documents/kdw/8/' | relative_url }}{% raw %})
 
-[^101]: [Ibid No. 672.]({% endraw %}{{ '/documents/kdw/24/' | relative_url }}{% raw %}) The village of *Sal* is unknown, but the Diplomatic Code of Greater Poland notes that in the area around Zagórów, salt production was common in ancient times.
+[^101]: [*KDW*, vol. 2, no. 672.]({% endraw %}{{ '/documents/kdw/24/' | relative_url }}{% raw %}) The village of *Sal* is unknown, but the Diplomatic Code of Greater Poland notes that in the area around Zagórów, salt production was common in ancient times.
 
-[^102]: [Ibid No. 795.]({% endraw %}{{ '/documents/kdw/25/' | relative_url }}{% raw %})
+[^102]: [*KDW*, vol. 2, no. 795.]({% endraw %}{{ '/documents/kdw/25/' | relative_url }}{% raw %})
 
-[^103]: [Ibid No. 1044.]({% endraw %}{{ '/documents/kdw/26/' | relative_url }}{% raw %})
+[^103]: [*KDW*, vol. 2, no. 1044.]({% endraw %}{{ '/documents/kdw/26/' | relative_url }}{% raw %})
 
-[^104]: [Zakrzewski, vol. 3, No. 1739.]({% endraw %}{{ '/documents/kdw/11/' | relative_url }}{% raw %})
+[^104]: [*KDW*, vol. 3, no. 1739.]({% endraw %}{{ '/documents/kdw/11/' | relative_url }}{% raw %})
 
-[^105]: [Ibid No. 1363.]({% endraw %}{{ '/documents/kdw/27/' | relative_url }}{% raw %})
+[^105]: [*KDW*, vol. 3, no. 1363.]({% endraw %}{{ '/documents/kdw/27/' | relative_url }}{% raw %})
 
-[^106]: Ibid Nos. [1478]({% endraw %}{{ '/documents/kdw/28/' | relative_url }}{% raw %}), [1490]({% endraw %}{{ '/documents/kdw/29/' | relative_url }}{% raw %}), [1491]({% endraw %}{{ '/documents/kdw/30/' | relative_url }}{% raw %}) & [1519]({% endraw %}{{ '/documents/kdw/31/' | relative_url }}{% raw %}).
+[^106]: *KDW*, vol. 3, nos. [1478]({% endraw %}{{ '/documents/kdw/28/' | relative_url }}{% raw %}), [1490]({% endraw %}{{ '/documents/kdw/29/' | relative_url }}{% raw %}), [1491]({% endraw %}{{ '/documents/kdw/30/' | relative_url }}{% raw %}), and [1519]({% endraw %}{{ '/documents/kdw/31/' | relative_url }}{% raw %}).
 
-[^107]: [Gąsiorowski and Kowalewicz, vol. 6, No. 283.]({% endraw %}{{ '/documents/kdw/12/' | relative_url }}{% raw %}) This source states that the place in question may also have been Wrąbczynek.
+[^107]: [*KDW*, vol. 6, no. 283.]({% endraw %}{{ '/documents/kdw/12/' | relative_url }}{% raw %}) This source states that the place in question may also have been Wrąbczynek.
 
-[^108]: [Piekosiński No. 280.]({% endraw %}{{ '/documents/kdw/18/' | relative_url }}{% raw %})
+[^108]: [*KDW*, vol. 5, no. 280.]({% endraw %}{{ '/documents/kdw/18/' | relative_url }}{% raw %})
 
-[^109]: [Słownik geograficzny, t. XIV, p. 16.]({% endraw %}{{ '/literature/slownik/#p-c25' | relative_url }}{% raw %})
+[^109]: [*Słownik geograficzny*, 14:16.]({% endraw %}{{ '/literature/slownik/#p-c25' | relative_url }}{% raw %})
 
-[^110]: [Słownik geograficzny, t. III, p. 451.]({% endraw %}{{ '/literature/slownik/#p-c43' | relative_url }}{% raw %})
+[^110]: [*Słownik geograficzny*, 3:451.]({% endraw %}{{ '/literature/slownik/#p-c43' | relative_url }}{% raw %})
 
-[^111]: [Słownik geograficzny, t. XIII, p. 773.]({% endraw %}{{ '/literature/slownik/#p-c44' | relative_url }}{% raw %})
+[^111]: [*Słownik geograficzny*, 13:773.]({% endraw %}{{ '/literature/slownik/#p-c44' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

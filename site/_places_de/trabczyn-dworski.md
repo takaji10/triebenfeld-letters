@@ -26,7 +26,7 @@ hits_docs_count: 0
 
 Village northwest of Trąbczyn. Originally the location of a manor house. First mentioned in a 1795 birth record from Trąbczyn Catholic parish metrical records as *Trąmbczyn Dwor*.[^92] *[Trąbczyn] Dw. [Dwór]* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
-[^92]: [*Parafja Trąbczyn (Słupca): Akta Małżeństw 1776-1793 -- Akta Urodzeń 1784-1797* Page 97/Image 549.](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^92]: [Parish of Trąbczyn, marriages 1776–1793 and births 1784–1797, p. 97 (image 549).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>
 {% endraw %}

@@ -21,7 +21,7 @@ hits_docs_count: 0
 
 Unknown place. Mentioned in a population table of Zagórów Catholic parish from 1790-91.[^23]
 
-[^23]: [Archiwum Arcybiskupów Gnieźnieńskich 34a.]({% endraw %}{{ '/documents/adwl85/2/#p1' | relative_url }}{% raw %})
+[^23]: [ADWł 85, fol. 34a.]({% endraw %}{{ '/documents/adwl85/2/#p1' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

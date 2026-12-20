@@ -151,3 +151,18 @@ summary_de: >-
   Polizei verhaftete ein Dutzend und mehr Personen, die die Menge
   aufgewiegelt hatten — die Schlußzeile des Berichts, abgesetzt vom
   Übrigen, ihr Komma in der Druckerei verloren.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  title: Zajście w Zagórowie
+  tr: An incident in Zagórów
+  paper: Echo Tureckie
+  place: Turek
+  paper_note: Zagórów edition
+  volume: '8'
+  issue: 18 (no. 379)
+  date: May 6, 1931
+  url_lead: Clipping as reproduced at
+  url: https://zagorowzhistoria.com/2024/10/02/kolejne-wycinki-z-prasy-sprzed-lat-cz-3/

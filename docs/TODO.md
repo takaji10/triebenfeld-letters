@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-60 open: 1 question, 24 decision, 11 task, 16 claude, 8 waiting.
+61 open: 1 question, 24 decision, 12 task, 16 claude, 8 waiting.
 
 ## The bibliography (2026-12-19)
 
@@ -62,8 +62,22 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Pachoński in the Polish Biographical Dictionary: yours says vol. 28, 1984-85; the record says vol. 27, 1982-83 (the file's own name says T.27; your note says "1982 is fine to use"). Only the title page of the volume decides. Boniecki's Herbarz polski, vol. 2: yours gives 1899-1913 (the whole series), the record [1900] (the usual date of volume 2, not read off a title page).
       - The Kodeks Dyplomatyczny Wielkopolski: the holding's description says volumes 6 to 11 were published by the Poznań Society of Friends of Learning; yours gives the State Scientific Publishers (PWN) for 6 and 7 (and 8). The bibliography already follows yours; the description should be corrected if yours is right.
       - Held (1801): yours names the author without brackets, the record brackets him as not printed on the title page. Keep the brackets (the Chicago way to mark an attributed author) or drop them?
+      - Arct's dictionary (1916): your bibliography puts "Gród" on p. 391 (no volume) and "Stawisko" in vol. 2, p. 774; the glossary's source lines say vol. 1, p. 405 and vol. 2, p. 784. The bibliography follows yours; the glossary's lines are not changed.
       Options: Your bibliography is right on the points where you have the original; correct the records / The records are right; leave them / I will rule point by point
       Concerns: [APŁ 39/98/0/-/1333](/sources/apl399801333/), [APP 53/968/0/-/669](/sources/app539680669/)
+
+- [ ] **Complete the entries of the dictionaries and encyclopedias the glossary cites** (`t1004-bibliography-reference-works`, task). The bibliography now lists every dictionary entry the glossary cites (about 60 entries
+      of Krünitz, Adelung, Grimm, Gloger and the archival description by Mencel), made
+      from the glossary's own source lines, and each glossary entry links to its entry
+      there. These entries carry only what the glossary records: the headword and the
+      address. The printed works' details are missing and are marked "Incomplete" once
+      per work: Krünitz, Adelung and Grimm (the author's full name, the places and years
+      of the printed volumes, the volume and page of each entry), and the Gloger entries
+      that give no volume or page (Folwark, Propinacja, Sołtys, Starosta, Włóka), as
+      well as the fonds and address of the Mencel description on Szukaj w Archiwach.
+      They are found in the digital editions (each entry's own page names its volume and
+      page) or supplied by you; the glossary's source lines are corrected with them
+      where they differ.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

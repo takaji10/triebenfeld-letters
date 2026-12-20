@@ -206,3 +206,20 @@ summary_de: >-
   Bauernhütte bringen; aber die schöne, bunte Tracht des polnischen
   Bauern, wie die des alten Edelmanns, wird nur noch eine Erinnerung
   bleiben, eine kostbare Ausschmückung nationaler Feiern.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  authors:
+  - - Lidmanowski
+    - Konstanty
+  title: Jak się ubiera nasz lud
+  tr: How our people dress
+  paper: Jutrzenka
+  place: Łódź
+  volume: '3'
+  issue: '8'
+  date: April 24, 1913
+  pages: 7–10
+  url: https://mbc.cyfrowemazowsze.pl/dlibra/publication/16784/edition/14458/content?format_id=2

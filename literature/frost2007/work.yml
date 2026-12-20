@@ -63,3 +63,20 @@ brief_de: >-
   Frosts Überblick über den Adel der Adelsrepublik Polen-Litauen, 1569 bis
   1795: seine Privilegien, seine Magnaten und seine Neubestimmung durch
   Eigentum unter Stanisław August.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: chapter
+  authors:
+  - - Frost
+    - Robert I.
+  title: The Nobility of Poland–Lithuania, 1569–1795
+  container: The European Nobilities in the Seventeenth and Eighteenth Centuries
+  container_detail: vol. 2, *Northern, Central and Eastern Europe*
+  editors: H. M. Scott
+  pages: 266–310
+  edition: 2nd ed.
+  place: London
+  publisher: Palgrave Macmillan
+  year: 2007

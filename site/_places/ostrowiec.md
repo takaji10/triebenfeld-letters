@@ -21,7 +21,7 @@ hits_docs_count: 0
 
 Forest near Włodzimirów. Mentioned in a 1775 border commission report which detailed a boundary dispute between the estates of Trąbczyn and Łukom.[^58]
 
-[^58]: [“Relationes-oblatae [protocollon],” 1776, 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
+[^58]: [APP, Konin Gr.145, fol. 692.]({% endraw %}{{ '/documents/app53170koningr145/1/#p76' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

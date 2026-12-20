@@ -59,3 +59,19 @@ brief_de: >-
   Łukasiewiczs quellenkritische Studie über das „schwarze Register“ der von
   Preußen 1796-1797 verschenkten Güter: 48 Donatare, falsche Werte und der
   Weiterverkauf der Schenkungen.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Łukasiewicz
+    - Dariusz
+  title: 'Nowa analiza ‘Czarnego Rejestru’: Studium źródłoznawcze'
+  tr: 'A new analysis of the “Black Register”: a source study'
+  journal: Kwartalnik Historyczny
+  volume: 104
+  issue: '2'
+  year: 1997
+  pages: 31–62
+  url: http://rcin.org.pl/Content/2507/PDF/WA303_4071_KH104-r1997-R104-nr2_Kwartalnik-Historyczny_03_Lukasiewicz.pdf

@@ -21,7 +21,7 @@ hits_docs_count: 0
 
 [Tavern]({% endraw %}{{ '/glossary/#karczma' | relative_url }}{% raw %}) which existed south of Trąbczyńskie Stare Olędry, at the meeting point of the Trąbczyn, Biskupice, and Łukom estates. Appeared (erroneously?) north of the southern part of Trąbczyńskie Stare Olędry (*Biskupski*, [Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})); *Biskupicer Kr[ug]* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); labelled as a tavern and field belonging to Biskupice [estate] ([Pambo 1803]({% endraw %}{{ '/maps/pambo1803/' | relative_url }}{% raw %})); *Biskupie* ([Chrzanowski 1859]({% endraw %}{{ '/maps/chrzanowski1859/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records the name as *Byschoffdorf* by 1310, later as *Biskupice* (1880).[^1]
 
-[^1]: [Nazwy miejscowe Polski, t. 1, p. 247.]({% endraw %}{{ '/literature/nmpol/#p-c01' | relative_url }}{% raw %})
+[^1]: [*Nazwy miejscowe Polski*, 1:247.]({% endraw %}{{ '/literature/nmpol/#p-c01' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

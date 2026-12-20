@@ -20,7 +20,7 @@
   <summary>{% if include.heading %}{{ t.doclist_show_short }}{% elsif pl_n == 1 %}{{ t.pl_mentions_one }}{% else %}{{ t.pl_mentions | replace: '%d', pl_n }}{% endif %}</summary>
   <div class="litlist-body">
   <p class="refs reflist">
-    {% for m in include.works %}<a href="{{ u_places | append: m.place | append: '/' | relative_url }}#s-{{ m.source }}">{{ m.cite }}</a>{% endfor %}
+    {% for m in include.works %}<a href="{{ u_places | append: m.place | append: '/' | relative_url }}#s-{{ m.source }}">{{ m.cite }}</a> {% include bib-link.html slug=m.source %}{% endfor %}
   </p>
   </div>
 </details>

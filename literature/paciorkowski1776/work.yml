@@ -41,3 +41,17 @@ brief_en: >-
 brief_de: >-
   Paciorkowskis Handbuch des polnischen Grenzverfahrens in der zweiten Ausgabe
   von 1776, nach Janocki das Lochowskis von 1641.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Paciorkowski
+    - Marcin
+  title: Regula processus granicialis campestris Regni Poloniae, secundum praxim moderni saeculi ad dislimitanda bona regalia, spiritualia et terrestria
+  edition: 2nd ed.
+  place: Częstochowa
+  publisher: Jasna Góra Press
+  year: 1776
+  note: 'A reissue under Paciorkowski’s name of Stanisław Łochowski, *Processus iuris limitanei Regni Poloniae* (Kraków: Franciszek Cezary, 1641), as Janocki (1779) says.'

@@ -47,3 +47,16 @@ brief_en: >-
 brief_de: >-
   Kneifels Pfarrmonographien von 1937 der lutherischen Diözese Kalisch, mit
   den Gemeinden Kalisch, Grodziec, Konin und Zagórów.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Kneifel
+    - Eduard
+  title: Die evangelisch-augsburgischen Gemeinden der Kalischer Diözese
+  tr: The Evangelical-Augsburg congregations of the Kalisch diocese
+  place: Plauen im Vogtland
+  publisher: Günther Wolff
+  year: 1937

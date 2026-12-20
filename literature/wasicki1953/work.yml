@@ -67,3 +67,18 @@ brief_de: >-
   Wąsicki über die Kolonisation Südpreußens durch den preußischen Staat, 1793
   bis 1806, mit den achtzehn 1805 nach Zagórów und Trąbczyn gebrachten
   Familien.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Wąsicki
+    - Jan
+  title: Kolonizacja niemiecka w okresie Prus Południowych 1793–1806
+  tr: German colonisation in the period of South Prussia, 1793–1806
+  journal: Przegląd Zachodni
+  issue: 9–10
+  year: 1953
+  pages: 137–79
+  url: http://archiwumpz.iz.poznan.pl/dlibra/publication?id=110&tab=3

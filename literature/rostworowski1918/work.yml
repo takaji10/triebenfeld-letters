@@ -57,3 +57,19 @@ brief_de: >-
   Das Tagebuch der Regierungskommission des Herzogtums Warschau von 1807, mit
   den vier Sitzungen über Michalina Dąbskas Bittschriften um die Güter ihres
   Vaters.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Rostworowski
+    - Michał
+  role: ed
+  title: Materyały do dziejów Komisyi Rządzącej z r. 1807
+  volume: Vol. 1
+  volume_title: Dziennik czynności Komisyi Rządzącej
+  tr_volume: 'Materials for the history of the Governing Commission of 1807, vol. 1: Journal of the proceedings of the Governing Commission'
+  place: Kraków
+  publisher: Akademia Umiejętności and Towarzystwo Popierania Wydawnictw Akademii Umiejętności
+  year: 1918

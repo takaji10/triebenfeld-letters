@@ -61,3 +61,17 @@ brief_de: >-
   Dorow druckt nach einer Handschrift, die Triebenfeld ihm 1813 einreichte,
   die eigene Denkschrift des Kriegsrats über Klassifikation und
   Güterverschenkung Südpreußens - das Längste, was von ihm bekannt ist.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Dorow
+    - Wilhelm
+  title: Erlebtes aus den Jahren 1813–1820
+  tr: Experiences of the years 1813–1820
+  volume: Part 2
+  place: Leipzig
+  year: 1843
+  note: 'Pp. 13–24: the memoir of the war councillor Peter August von Triebenfeld, “Pohlen unter Friedrich II. und Friedrich Wilhelm II.”'

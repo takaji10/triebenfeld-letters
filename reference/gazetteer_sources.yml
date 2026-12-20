@@ -49,6 +49,8 @@ sources:
     other_witnesses:
       "3/1464": {document: app5314550221-4, page: 1}
     wanted: "the entries cited and not yet in the holding (the volumes are on the editor's drive: kdw_source.py reads them)"
+    short: "*KDW*"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: kdw
 
   lad-copybook:
     cite: >-
@@ -63,6 +65,8 @@ sources:
       "25-26": {document: app5314550221-4, page: 1}
       "66": {document: app5314550221-6, page: 1}
     in_project: "pp. 13-15, 25-26, 66 (app5314550221)"
+    short: "APP, 53/1455/0/2/21"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: pages
 
   konin-gr136:
     cite: >-
@@ -97,6 +101,8 @@ sources:
     # leaf 656 "Trąbczynkiem", 692 "Dziadulina", 693 "Cygany", 679v
     # "Woronowski", 659 "Podbiel").
     in_project: "leaves 654v-715, whole (app53170koningr145)"
+    short: "APP, Konin Gr.145"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: leaf
 
   app539680801:
     cite: >-
@@ -106,6 +112,8 @@ sources:
     resolve: document
     document: app539680801-3
     in_project: "whole (app539680801); pp. 7-16 are document 3, the lease of 21 March 1806"
+    short: "APP, 53/968/0/-/801"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: doc
 
   breyer-grodziec:
     cite: >-
@@ -131,6 +139,8 @@ sources:
       # Świątniki, p. 405 (the gazetteer's swiatniki, 2026-11-14).
       "entry 274": {document: agad1169011745-1, page: 5}
     in_project: "pp. 401-406 (agad1169011745)"
+    short: "AGAD 1/169/0/1/1745"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: entry
 
   kalisz-tab21:
     cite: "APP 53/64/0/-/Kalisz Tab.21, the hearth-tax register of 1789"
@@ -147,6 +157,8 @@ sources:
     resolve: document
     document: adwl85-2
     in_project: "leaves 23v-25v, 28v-29v, 34a (adwl85)"
+    short: "ADWł 85"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: leaf
 
   visitation-1791:
     cite: >-
@@ -162,12 +174,16 @@ sources:
       the edition has these leaves (24v, 34a) as ADWł 85, the Diocesan
       Archive in Włocławek.
     in_project: "leaves 23v-25v, 28v-29v, 34a (adwl85)"
+    short: "ADWł 85"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: leaf
 
   breyer1935gaue:
     cite: 'Albert Breyer, "Deutsche Gaue in Mittelpolen" (1935)'
     kind: book
     resolve: literature
     work: breyer1935gaue
+    short: "Breyer, “Deutsche Gaue”"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: lit
 
   breyer1938:
     cite: >-
@@ -176,6 +192,8 @@ sources:
     kind: article
     resolve: literature
     work: breyer1938
+    short: "Breyer, “Die deutschen ländlichen Siedlungen”"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: lit
 
   wasicki1953:
     cite: >-
@@ -184,6 +202,8 @@ sources:
     kind: article
     resolve: literature
     work: wasicki1953
+    short: "Wąsicki, “Kolonizacja niemiecka”"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: lit
 
   chodyla2015:
     cite: >-
@@ -192,6 +212,8 @@ sources:
     kind: book
     resolve: literature
     work: chodyla2015
+    short: "Chodyła, *Zarys*"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: lit
 
   szwiec2009:
     cite: >-
@@ -200,6 +222,8 @@ sources:
     kind: book
     resolve: literature
     work: szwiec2009
+    short: "Szwiec, *Katalog*"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: lit
 
   slowinskipolom2024:
     cite: 'Mirosław Słowiński and Katarzyna Połom (eds.), Zerwane ogniwo. Ewangelicy na ziemi zagórowskiej (2024)'
@@ -208,6 +232,8 @@ sources:
     # link goes to the work's page, not to a page of it.
     resolve: work
     work: slowinskipolom2024
+    short: "Słowiński and Połom, *Zerwane ogniwo*"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: lit
 
   slowinski2023:
     cite: >-
@@ -225,6 +251,8 @@ sources:
     table:
       "document 8": {document: oe1bu14526-8}
       "document 25": {document: oe1bu14526-24}
+    short: "HZAN, Oe 1 Bü 14526"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: doc
 
   oe1bu14525:
     cite: "HZAN Oe 1 Bü 14525, papers on the King's grant of South Prussian estates to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen: the charter and its certified copies, the entries of his title, a valuation, and the official correspondence"
@@ -287,6 +315,8 @@ sources:
       "p. 543": {document: app5321pyzdrygr115-1, page: 1}
     in_project: "p. 543, parish of Trąbczyn (app5321pyzdrygr115); not leaf 543v"
     wanted: "leaf 543v (Łukom, Łomów, Imielno, Myszaków in the 1791 grain-levy table)"
+    short: "APP, Pyzdry Gr.115"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: pages
 
   konin-gr120:
     cite: "APP 53/17/0/-/Konin Gr.120, Relationes [protocollon] 1785-1786"
@@ -294,6 +324,8 @@ sources:
     resolve: none
     in_project: "two entries (app53170koningr120); not leaves 161-167v"
     wanted: "leaves 161-167v: the challenge to the inheritance of Trąbczyn (1784), with Szetlewek's history from 1671"
+    short: "APP, Konin Gr.120"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: leaf
 
   courtbook-1589:
     cite: "APP 53/6/0/-/17, Inscriptiones, relationes, decreta [inducta] 1589"
@@ -367,6 +399,8 @@ sources:
     kind: dictionary
     resolve: dir
     wanted: "the entries cited (the editor's drive has Trąbczyn and Łukom as text); volume XVI (the supplement) is not on DIR"
+    short: "*Słownik geograficzny*"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: dict
 
   trabczyn-marriages-1597-1775:
     cite: "Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775"
@@ -374,6 +408,8 @@ sources:
     resolve: url
     url: "https://www.familysearch.org/search/film/008019975?cat=1051867"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the pages cited"
+    short: "Parish of Trąbczyn, marriages 1597–1775"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: register
 
   trabczyn-births-1691-1784:
     cite: "Parafja Trąbczyn (Słupca): Akta Urodzeń 1691-1762; 1764-1784; 1762-1764"
@@ -381,6 +417,8 @@ sources:
     resolve: url
     url: "https://www.familysearch.org/search/film/008019975?cat=1051867"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the pages cited"
+    short: "Parish of Trąbczyn, births 1691–1784"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: register
 
   trabczyn-marriages-births-1776-1797:
     cite: "Parafja Trąbczyn (Słupca): Akta Małżeństw 1776-1793 -- Akta Urodzeń 1784-1797"
@@ -388,6 +426,8 @@ sources:
     resolve: url
     url: "https://www.familysearch.org/search/film/008019975?cat=1051867"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the pages cited"
+    short: "Parish of Trąbczyn, marriages 1776–1793 and births 1784–1797"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: register
 
   trabczyn-births-1808-1825:
     cite: "Parafja Trąbczyn (Słupca): Akta Urodzeń 1808-1825 (2005)"
@@ -395,6 +435,8 @@ sources:
     resolve: url
     url: "https://www.familysearch.org/search/film/008022890?cat=186250"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the entries cited"
+    short: "Parish of Trąbczyn, births 1808–1825"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: register
 
   trabczyn-1826:
     cite: "Parafja Trąbczyn (Słupca): Akta Urodzeń, Małżeństw, Zgonów 1826 (2005)"
@@ -402,6 +444,8 @@ sources:
     resolve: url
     url: "https://www.familysearch.org/search/film/008022890?cat=186250"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the entry cited"
+    short: "Parish of Trąbczyn, births, marriages and deaths 1826"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: register
 
   zagorow-lutheran-births-1915-1921:
     cite: "Parafja Zagórów (Słupca): Akta Urodzeń 1915-1921 (1982)"
@@ -409,6 +453,8 @@ sources:
     resolve: url
     url: "https://www.familysearch.org/search/film/007949313?cat=190607"   # the film on FamilySearch, from the editor's bibliography (2026-12-19)
     wanted: "the entries cited (1920 nos. 12-13, 1921 no. 25)"
+    short: "Evangelical parish of Zagórów, births 1915–1921"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: register
 
   nmpol:
     cite: >-
@@ -417,3 +463,5 @@ sources:
     kind: dictionary
     resolve: none
     wanted: the entries cited (vols 1-6 from the clean transcription; 7-18 from RCIN)
+    short: "*Nazwy miejscowe Polski*"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
+    loc: dict

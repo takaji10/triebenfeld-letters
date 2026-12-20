@@ -26,7 +26,7 @@ hits_docs_count: 0
 
 Isolated dwellings south of and belonging to Wrąbczyn. Possibly appeared as *Siodmagorka* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})); *Osada Dlugagórka* ([Richter 1843]({% endraw %}{{ '/maps/richter1843/' | relative_url }}{% raw %})). Nazwy miejscowe Polski derives the name from the descriptive phrase *długa górka* 'long hill'.[^1]
 
-[^1]: [Nazwy miejscowe Polski, t. 2, p. 347.]({% endraw %}{{ '/literature/nmpol/#p-c10' | relative_url }}{% raw %})
+[^1]: [*Nazwy miejscowe Polski*, 2:347.]({% endraw %}{{ '/literature/nmpol/#p-c10' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

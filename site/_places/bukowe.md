@@ -26,15 +26,15 @@ hits_docs_count: 0
 
 Village east of Łukom. The name is an adjective for beech trees (*Buk*). According to Chodyła, *Bukowo*/*Bukowe* (which may have existed previously as a medieval-era village) or *Olędry Łomowskie* was established on the initiative of the owner of the Łukom/Łomów estates before 1789,[^6] either through a change in its legal status or by clearing land which had been long-since abandoned.[^7] It is illustrated as an Olęder settlement on a sketch of Zagórów parish from circa 1790 by Karól Perthées (Fig. 74).[^8] *Bukower Hol.* ([Gilly 1802]({% endraw %}{{ '/maps/gilly1802/' | relative_url }}{% raw %})). Nazwy miejscowe Polski records it as *Bukowe* in 1802, with the form *Bukowo* alongside it (1827, 1880, 1921); the name is from *buk*, beech.[^9] In 1791 Bukowe, entered with Budy, had 74 inhabitants, all Catholics.[^10]
 
-[^6]: [Chodyła 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
+[^6]: [Chodyła, *Zarys*, 70.]({% endraw %}{{ '/literature/chodyla2015/#p-70' | relative_url }}{% raw %})
 
-[^7]: [Ibid 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
+[^7]: [Chodyła, *Zarys*, 78.]({% endraw %}{{ '/literature/chodyla2015/#p-78' | relative_url }}{% raw %})
 
 [^8]: [Perthées, "Geograﬁczno statystyczne opisanie paraﬁów Królestwa Polskiego w roku 1796," 125 (Image 251).](https://irbis-nbuv.gov.ua/dlib/item/0003565)
 
-[^9]: [Nazwy miejscowe Polski, t. 1, p. 491.]({% endraw %}{{ '/literature/nmpol/#p-c03' | relative_url }}{% raw %})
+[^9]: [*Nazwy miejscowe Polski*, 1:491.]({% endraw %}{{ '/literature/nmpol/#p-c03' | relative_url }}{% raw %})
 
-[^10]: [ADWł 85, leaf 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
+[^10]: [ADWł 85, fol. 34a (table of the souls of the parish of Zagórów, 1791).]({% endraw %}{{ '/documents/adwl85/2/' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

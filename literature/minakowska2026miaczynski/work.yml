@@ -57,3 +57,15 @@ brief_de: >-
   Minakowskas Genealogieseite des Stanisław Adam Miączyński (1780-1845),
   Offizier des Herzogtums Warschau, in Trąbczyn begraben, Gatte der Michalina
   Prusimska.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: chapter
+  authors:
+  - - Minakowska
+    - Maria Jadwiga
+  title: 'Stanisław Adam Miączyński z Miączyna h. Suchekomnaty (ID: 4.285.278)'
+  container: Wielka genealogia Minakowskiej
+  note: Wielcy.pl. Person page 4.285.278, edition of October 22, 2026.
+  url: https://www.sejm-wielki.pl/b/4.285.278

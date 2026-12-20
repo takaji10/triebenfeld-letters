@@ -160,3 +160,15 @@ summary_de: >-
   zwei Photographien der Kirche, beide in ihrem Alt-Text „Kościół
   Ewangelicko-Augsburski w Zagórowie" betitelt; die Kleinschrift der Seite
   schreibt die Photographien dem Atelier Foto Sypniewski zu.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: web
+  title: Zagórów filiał Parafii Ewangelicko - Augsburskiej w Koninie
+  tr: Zagórów, branch of the Evangelical-Augsburg parish in Konin
+  site: Luteranie Konin, website of the Parafia Ewangelicko-Augsburska w Koninie
+  date: '[2011]'
+  note: Undated page; the year is the site’s footer.
+  url: https://luteranie.konin.pl/zagorow.html
+  accessed: April 17, 2023

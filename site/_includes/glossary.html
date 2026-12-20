@@ -8,6 +8,7 @@
   (#id), which is where the boxes on the document pages lead.
 {%- endcomment -%}
 {%- include urls.html -%}
+{%- assign bib_page = '/sources/bibliography/' | relative_url -%}
 {%- if lang == "de" -%}
   {%- assign entries = site.data.glossary | sort: "sort_de" -%}
   {%- assign ikey = "initial_de" -%}
@@ -67,7 +68,7 @@
     {%- comment -%} 2026-11-24 (the editor): no category label, no "to be checked
       against"; one "Reference:" line where the definition has a source; the
       documents as "References in documents (n)" with a "Show". {%- endcomment -%}
-    {% if e.source != "" %}<p class="gl-ref">{{ t.gl_reference }} {{ e.source_html }}</p>{% endif %}
+    {% if e.source != "" %}<p class="gl-ref">{{ t.gl_reference }} {{ e.source_html | replace: '@@BIB@@', bib_page | replace: '@@BIBL@@', t.gl_bibliography }}</p>{% endif %}
     {% if e.docs > 0 %}
     <h4 class="gl-refs-h">{{ t.gl_refs_docs | replace: '%d', e.docs }}</h4>
     <details class="gl-refs"><summary>{{ t.doclist_show_short | default: t.gl_show }}</summary>

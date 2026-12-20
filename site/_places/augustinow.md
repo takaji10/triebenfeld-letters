@@ -28,9 +28,9 @@ Village south of Zagórów. Originally named *Kolonia Augustinhof* and founded a
 
 [^3]: [“[Odpis dokumentów w sprawie parcelacji majątków Zagórowo, Witów i Trąbczyn z lat 1805-1806] - woj. poznańskie,” 7-16.]({% endraw %}{{ '/documents/app539680801/3/' | relative_url }}{% raw %})
 
-[^4]: [Słownik geograficzny, t. XV, p. 51, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c30' | relative_url }}{% raw %})
+[^4]: [*Słownik geograficzny*, 15:51, sub 2.]({% endraw %}{{ '/literature/slownik/#p-c30' | relative_url }}{% raw %})
 
-[^5]: [Nazwy miejscowe Polski, t. 1, p. 84.]({% endraw %}{{ '/literature/nmpol/#p-c05' | relative_url }}{% raw %})
+[^5]: [*Nazwy miejscowe Polski*, 1:84.]({% endraw %}{{ '/literature/nmpol/#p-c05' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

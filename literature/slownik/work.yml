@@ -46,3 +46,23 @@ brief_en: >-
 brief_de: >-
   Einträge des geographischen Wörterbuchs aus dem 19. Jahrhundert zu Orten um
   Trąbczyn und Zagórów, zitiert im Gazetteer.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Sulimierski
+    - Filip
+  - - Chlebowski
+    - Bronisław
+  - - Walewski
+    - Władysław
+  role: eds
+  title: Słownik geograficzny Królestwa Polskiego
+  place: Warsaw
+  publisher: Kasa im. Józefa Mianowskiego
+  year: 1880–1902
+  url_lead: Digitised at
+  url: http://dir.icm.edu.pl/Slownik_geograficzny/
+  note_after: The entries consulted are listed under “Dictionary and encyclopedia entries.”

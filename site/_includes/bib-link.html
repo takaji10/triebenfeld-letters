@@ -1,0 +1,3 @@
+{%- comment -%}A small link from a short label to the work's full reference in the bibliography (the editor,
+  2026-12-20). include.slug is the record's slug: every entry of the bibliography page has the anchor bib-<slug>.{%- endcomment -%}
+<a class="bib-ref" href="{{ '/sources/bibliography/#bib-' | append: include.slug | relative_url }}" title="{{ t.bib_ref_title }}">{{ t.bib_ref }}</a>

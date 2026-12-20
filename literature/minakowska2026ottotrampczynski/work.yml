@@ -53,3 +53,15 @@ brief_en: >-
 brief_de: >-
   Minakowskas kurze Genealogieseite des Wojciech Otto-Trąmpczyński aus dem 16.
   Jahrhundert und seiner Nachkommen.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: chapter
+  authors:
+  - - Minakowska
+    - Maria Jadwiga
+  title: 'Wojciech Otto-Trąmpczyński (ID: sw.35437)'
+  container: Wielka genealogia Minakowskiej
+  note: Wielcy.pl. Person page sw.35437, edition of October 22, 2026.
+  url: https://www.sejm-wielki.pl/b/sw.35437

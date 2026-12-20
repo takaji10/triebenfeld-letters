@@ -117,3 +117,18 @@ summary_de: >-
   Die Versendung des Leichnams findet am Montag, den 22. des laufenden
   Monats statt, das Begräbnis am Tag darauf; dessen wird vom trauernden
   Neffen, Władysław hr. Miączyński von Pawłowa, Kund gegeben."
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  title: Death notice of Count Włodzimierz Miączyński
+  title_bracket: true
+  paper: Dziennik Poznański
+  place: Poznań
+  volume: '21'
+  issue: '292'
+  date: December 20, 1879
+  pages: '4'
+  note: Wielkopolska Biblioteka Cyfrowa, call no. Cz4293.
+  url: https://wbc.poznan.pl/dlibra/publication/69094/edition/84585/content

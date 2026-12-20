@@ -21,7 +21,7 @@ hits_docs_count: 0
 
 Location unknown. Listed as an area or subdivision of the Trąbczyn estate by The Geographical Dictionary of the Kingdom of Poland in 1892.[^61]
 
-[^61]: [“Trąbczyn” 448-449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
+[^61]: [“Trąbczyn,” *Słownik geograficzny*, 12:448–449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
 
 </div>
 {% endraw %}

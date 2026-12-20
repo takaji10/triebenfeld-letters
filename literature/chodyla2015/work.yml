@@ -97,3 +97,16 @@ brief_en: >-
 brief_de: >-
   Chodyłas Studie über die 58 Olęder-Siedlungen der Pyzdrer Heide, 1746 bis
   1793, darunter die ältesten Kolonien des Gutes Trąbczyn.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Chodyła
+    - Zbigniew
+  title: Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746–1793
+  tr: Outline of the earliest history of the Olęder settlements in the Pyzdry Forest, 1746–1793
+  place: Pyzdry
+  publisher: Lokalna Organizacja Turystyczna „Puszcza Pyzdrska”
+  year: 2015

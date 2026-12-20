@@ -21,7 +21,7 @@ hits_docs_count: 0
 
 Hill by Wrąbczynek. The Słownik geograficzny mentions it in its entry for Wrąbczynek, noting a folwark below Czarna Góra (*folw. pod Czarną górą*).[^1]
 
-[^1]: [Słownik geograficzny, t. XIV, p. 16.]({% endraw %}{{ '/literature/slownik/#p-c25' | relative_url }}{% raw %})
+[^1]: [*Słownik geograficzny*, 14:16.]({% endraw %}{{ '/literature/slownik/#p-c25' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

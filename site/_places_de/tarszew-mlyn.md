@@ -21,7 +21,7 @@ hits_docs_count: 0
 
 Water mill which existed south of Kopojno. First mentioned in a 1742 birth record from Trąbczyn Catholic parish metrical records.[^80] *Kolonia Friedrichsfeld* took the name Tarszewo in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. First appeared on [Trąbczyn 1790]({% endraw %}{{ '/de/karten/trabczyn1790/' | relative_url }}{% raw %}); *Tarszew M.* ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})); *Osada Tarszew Ml. [Młyn]* ([Richter 1843]({% endraw %}{{ '/de/karten/richter1843/' | relative_url }}{% raw %})).
 
-[^80]: [*Parafja Trąbczyn (Słupca): Akta Urodzeń 1691-1762; 1764-1784; 1762-1764* Page 134/Image 199.](https://www.familysearch.org/search/film/008019975?cat=1051867)
+[^80]: [Parish of Trąbczyn, births 1691–1784, p. 134 (image 199).](https://www.familysearch.org/search/film/008019975?cat=1051867)
 
 </div>
 {% endraw %}

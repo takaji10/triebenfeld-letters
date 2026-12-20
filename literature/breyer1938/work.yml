@@ -56,3 +56,18 @@ brief_de: >-
   Breyers Studie von 1938 über die deutschen Dörfer des Warthetals zwischen
   Pyzdry und Uniejów, mit dem Vertrag von 1805, durch den Triebenfeld achtzehn
   Siedlern 100 Hufen Wald verpachtete.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Breyer
+    - Albert
+  title: Die deutschen ländlichen Siedlungen des mittelpolnischen Warthebruchs
+  tr: The German rural settlements of the Warthe Marshes in Central Poland
+  journal: Deutsche Wissenschaftliche Zeitschrift für Polen
+  issue: '34'
+  year: 1938
+  note: Cited by the pages of the digital reissue by Jutta Dennerlein, UpstreamVistula.org, version 1.0, November 2010.
+  url: http://www.upstreamvistula.org/Documents/ABreyer_WebEd_Warthebruch.htm

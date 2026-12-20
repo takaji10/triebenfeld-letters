@@ -21,8 +21,11 @@ is marked, once per view; not a word split across lines, nor one under a [?]
 doubt mark. Views: `dip` (transcription, line by line), `rd` (reading text),
 `en` (the English, per page), and the summaries `sen` and `sde`.
 """
-import os, re, csv, json, html
+import os, re, csv, json, html, sys
 import yaml
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bibrender  # noqa: E402  (the anchors of the bibliography page)
 
 FIELDS = ('kind', 'lang', 'head_en', 'head_de', 'orig', 'short_en', 'short_de')
 
@@ -159,12 +162,21 @@ def source_html(source):
     """The `source:` line for the glossary page. A path into reference/ is
     dropped; "s.v. Entry (https://...)" becomes a link on the entry name."""
     s = re.sub(r' \(reference/[^)]*\)', '', (source or '').strip())
+    # each cited entry also leads to its full reference in the bibliography (the editor, 2026-12-20); the glossary
+    # include puts the page's address and label in place of the two markers
+    refs = [r for r in bibrender.glossary_refs(source or '') if r[0] != 'mencel']
+    mencel = [r for r in bibrender.glossary_refs(source or '') if r[0] == 'mencel']
     out, last = [], 0
-    for m in re.finditer(r'(s\.v\. )([^();]+?) \((https?://[^)\s]+)\)', s):
+    for i, m in enumerate(re.finditer(r'(s\.v\. )([^();]+?) \((https?://[^)\s]+)\)', s)):
         out.append(html.escape(s[last:m.start()]) + html.escape(m.group(1))
                    + f'<a href="{html.escape(m.group(3))}">{html.escape(m.group(2))}</a>')
+        if i < len(refs):
+            out.append(f' <a class="gl-bib" href="@@BIB@@#{bibrender.ref_id(refs[i][0], refs[i][1])}">(@@BIBL@@)</a>')
         last = m.end()
-    return ''.join(out) + html.escape(s[last:])
+    tail = html.escape(s[last:])
+    if mencel:
+        tail += f' <a class="gl-bib" href="@@BIB@@#{bibrender.ref_id(mencel[0][0], mencel[0][1])}">(@@BIBL@@)</a>'
+    return ''.join(out) + tail
 
 
 def write(entries, recs, root, site_dir, assets_dir, yaml_str):

@@ -164,3 +164,14 @@ summary_de: >-
   Bühne auf; für die Kinder waren Spiele und Wettbewerbe bereitet; die
   Kapelle Skaner war der Star des Abends; und der Tag schloß mit einem
   Tanz.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: newspaper
+  title: Trąbczyn świętował 775 lat
+  tr: Trąbczyn celebrated 775 years
+  paper: TwojaSłupca
+  place: Słupca
+  date: July 6, 2015
+  url: https://twojaslupca.pl/trabczyn-swietowal-775-lat/

@@ -2,20 +2,27 @@
 """
 The bibliography page, /sources/bibliography/ (the editor, 2026-12-19: "a bibliography that captures
 everything that I have used in the Sources pages ... comprehensive and in an established style ... continuously
-updated whenever a source is added or removed"). English only for now (the editor); Chicago bibliography form.
+updated whenever a source is added or removed"). English only for now (the editor); Chicago bibliography form
+(docs/CITATION_STYLE.md).
 
 Reads  : units/*/unit.yml, reference/repositories.yml          the archival holdings, written from their fields
          reference/maps.yml (in_project: true)                 the maps and plans, written from their fields
          literature/*/work.yml, newspapers/*/item.yml,
-         places/*/*/source.yml                                  the works, the press and web items, which are
-                                                                cited by the entries of reference/bibliography.yml
-         reference/bibliography.yml                            those entries, authored (Chicago form)
-         site/_data/rights.yml                                 `holder`: the name for the editor's own works
+         places/*/*/source.yml                                  the works, the press and web items: the `bib:` block
+                                                                of each record, written out by bibrender.py
+         reference/glossary.yml                                the dictionary entries the glossary cites
+         reference/bibliography.yml                            what the records do not hold: the dictionary entries
+                                                                with their own data, the printed editions of a holding,
+                                                                the editor's own works, the details of units and maps,
+                                                                and the gaps
+         site/_data/rights.yml                                 (not used: the editor's name is `own_author` of the file)
 Writes : site/sources/bibliography.md                          the page (layout default, no German version yet)
+Every entry has an anchor, `bib-<slug>` (a dictionary entry `bib-ref-<work>-<headword>`), so that a label elsewhere
+on the site can lead to its full reference.
 
 Usage  : python3 pipeline/build/bibliography.py            write the page
          python3 pipeline/build/bibliography.py --check    stop (exit 1) when the page is not what the records give,
-                                                           a record has no entry, or an entry has no record
+                                                           a record has no `bib:` block, or a detail names nothing
                                                            (pipeline/verify_site.py runs this)
 """
 import glob
@@ -26,6 +33,9 @@ import re
 import sys
 
 import yaml
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bibrender  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'site', 'sources', 'bibliography.md')
@@ -54,7 +64,7 @@ def fmt(text):
 
 GAPS = {}
 PRINTED = {}   # unit slug -> printed-edition entries that stand in place of the holding in the archival list
-UNIT_OVR = {}   # unit slug -> fonds / date_span the unit.yml does not carry (reference/bibliography.yml)
+UNIT_OVR = {}   # unit slug -> fonds / date_span / note the unit.yml does not carry (reference/bibliography.yml)
 MAP_OVR = {}    # map slug -> holder / reference / url / maker / year the register does not carry
 
 
@@ -65,6 +75,14 @@ def mark(*slugs):
     if not notes:
         return ''
     return ' <mark class="bib-gap">[Incomplete: ' + html.escape(' '.join(notes[0].split()), quote=False) + ']</mark>'
+
+
+def li(ids, body):
+    """A list item with its anchor(s): the first id on the item, the others on empty spans."""
+    ids = [i for i in ids if i]
+    first = f' id="bib-{ids[0]}"' if ids else ''
+    extra = ''.join(f'<span id="bib-{i}"></span>' for i in ids[1:])
+    return f'<li{first}>{extra}{body}</li>'
 
 
 def sortkey(s):
@@ -90,6 +108,11 @@ def first_url(online):
     return (online or {}).get('url') or ''
 
 
+def natural(s):
+    return [int(t) if t.isdigit() else t for t in re.split(r'(\d+)', s)]
+
+
+# ---- the archival holdings
 def archival():
     repos = load('reference/repositories.yml')['repositories']
     groups = {}
@@ -118,17 +141,14 @@ def archival():
     for key in sorted(groups, key=lambda k: sortkey(k[0])):
         subs = []
         for fonds in sorted(groups[key], key=lambda f: (f != '', sortkey(f))):
-            es = [fmt(t) + mark(s) for _, t, s in sorted(groups[key][fonds], key=lambda e: natural(e[0]))]
+            es = [li([s], fmt(t) + mark(s)) for _, t, s in sorted(groups[key][fonds], key=lambda e: natural(e[0]))]
             subs.append((fonds, es))
         name = key[0] if (not key[1] or key[1] in key[0]) else f'{key[0]}, {key[1]}'
         out.append((name, subs))
     return out
 
 
-def natural(s):
-    return [int(t) if t.isdigit() else t for t in re.split(r'(\d+)', s)]
-
-
+# ---- the maps and plans
 NOTE = re.compile(r"\s*\([^()]*(?:editor|scan file|file's own|map's own note)[^()]*\)")
 
 
@@ -166,32 +186,76 @@ def maps():
         entries.setdefault(text, (year, sortkey(maker or title), []))[2].append(slug)
     # chronologically: the makers are given in several forms (a person, an office, a copyist), which no
     # alphabetical order would serve
-    return [fmt(t) + mark(*v[2]) for t, v in sorted(entries.items(), key=lambda e: (e[1][0], e[1][1], e[0]))]
+    return [li(v[2], fmt(t) + mark(*v[2])) for t, v in sorted(entries.items(), key=lambda e: (e[1][0], e[1][1], e[0]))]
 
 
+# ---- the works and the press: the `bib:` block of the record
 def records():
-    """slug -> sort key, for the three kinds of record that need an authored entry."""
     lit, press = {}, {}
     for p in glob.glob(os.path.join(ROOT, 'literature', '*', 'work.yml')):
         d = yaml.safe_load(io.open(p, encoding='utf-8'))
+        d['_path'] = os.path.relpath(p, ROOT)
         lit[d['slug']] = d
     for p in glob.glob(os.path.join(ROOT, 'newspapers', '*', 'item.yml')) + \
             glob.glob(os.path.join(ROOT, 'places', '*', '*', 'source.yml')):
         d = yaml.safe_load(io.open(p, encoding='utf-8'))
+        d['_path'] = os.path.relpath(p, ROOT)
         press[d['slug']] = d
     return lit, press
+
+
+# ---- the dictionary and encyclopedia entries
+def reference_groups(b, problems):
+    """[(group heading html, group gap mark, [li, ...])]: the entries the editor wrote out (`reference:`) and those
+    the glossary's `source:` lines cite (a template per work in `reference_works:`)."""
+    works = b.get('reference_works') or {}
+    entries = {}     # (work, normalised headword) -> (id, text, gap)
+    for e in b.get('reference') or []:
+        eid = bibrender.ref_id(e['work'], e['head'])
+        entries[(e['work'], sortkey(e['head']))] = (eid, e['text'], GAPS.get(eid))
+    g = load('reference/glossary.yml')
+    ents = g['entries'] if isinstance(g, dict) and 'entries' in g else g
+    for ent in ents:
+        for work, head, url, vol, pages in bibrender.glossary_refs(ent.get('source') or ''):
+            key = (work, sortkey(head))
+            if key in entries:
+                continue
+            w = works.get(work)
+            if not w or not w.get('template'):
+                problems.append(f'reference: the glossary entry {ent["id"]} cites {head} ({work}), which has no template in '
+                                'reference_works of reference/bibliography.yml')
+                continue
+            v = f', vol. {vol}' if vol else ''
+            pg = f', {pages}' if pages else ''
+            text = w['template'].format(head=head, url=url, vol=v, pages=pg)
+            gap = None
+            if work == 'gloger' and not vol:
+                gap = 'The volume and the pages of the entry.'
+            entries[key] = (bibrender.ref_id(work, head), text, gap)
+    by_work = {}
+    for (work, _), (eid, text, gap) in entries.items():
+        by_work.setdefault(work, []).append((sortkey(text), eid, text, gap))
+    out = []
+    for work, rows in by_work.items():
+        w = works.get(work) or {}
+        heading = fmt(w.get('heading') or work)
+        gmark = mark('ref-' + work)
+        items = [li([eid[4:]], fmt(text) + (mark(eid[4:]) or (
+            ' <mark class="bib-gap">[Incomplete: ' + html.escape(gap, quote=False) + ']</mark>' if gap else '')))
+                 for _, eid, text, gap in sorted(rows)]
+        out.append((sortkey(w.get('heading') or work), heading, gmark, items))
+    return [(h, gm, it) for _, h, gm, it in sorted(out)], {eid[4:] for (eid, _, _) in entries.values()}
 
 
 def build():
     problems = []
     b = load('reference/bibliography.yml')
     lit, press = records()
-    for kind, recs in (('literature', lit), ('press', press)):
-        have = b.get(kind) or {}
-        for s in sorted(set(recs) - set(have)):
-            problems.append(f'{kind}: no entry in reference/bibliography.yml for {s}')
-        for s in sorted(set(have) - set(recs)):
-            problems.append(f'{kind}: the entry {s} in reference/bibliography.yml has no record any more')
+    for recs in (lit, press):
+        for s, r in sorted(recs.items()):
+            if not r.get('bib'):
+                problems.append(f'{r["_path"]}: no `bib:` block (the reference as the bibliography prints it; '
+                                'docs/CITATION_STYLE.md, pipeline/build/bibrender.py)')
     GAPS.clear()
     GAPS.update(b.get('gaps') or {})
     PRINTED.clear()
@@ -200,43 +264,56 @@ def build():
     UNIT_OVR.update(b.get('unit_details') or {})
     MAP_OVR.clear()
     MAP_OVR.update(b.get('map_details') or {})
-    known = set(lit) | set(press) | {o['id'] for o in b.get('own') or []}
+    ref_groups, ref_ids = reference_groups(b, problems)
+    known = set(lit) | set(press) | {o['id'] for o in b.get('own') or []} | ref_ids
+    known |= {'ref-' + w for w in (b.get('reference_works') or {})}
     known |= {yaml.safe_load(io.open(p, encoding='utf-8'))['slug'] for p in glob.glob(os.path.join(ROOT, 'units', '*', 'unit.yml'))}
     known |= set(load('reference/maps.yml')['maps'])
-    for s in sorted(set(UNIT_OVR) | set(MAP_OVR) - known):
-        pass
     for s in sorted((set(UNIT_OVR) | set(MAP_OVR) | set(PRINTED)) - known):
         problems.append(f'details: {s} in reference/bibliography.yml names no unit or map')
     for s in sorted(set(GAPS) - known):
         problems.append(f'gaps: {s} in reference/bibliography.yml names no source')
     author = b.get('own_author', '')
-    lit_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('literature') or {}).items() if s in lit)]
-    lit_entries = sorted(lit_entries + [fmt(e) for es in PRINTED.values() for e in es], key=sortkey_html)
-    ref_entries = [fmt(e) for e in sorted(b.get('reference') or [], key=sortkey)]
-    press_entries = [fmt(t) + mark(s) for _, t, s in sorted((sortkey(t), t, s) for s, t in (b.get('press') or {}).items() if s in press)]
-    own = [fmt(o['text'].replace('{author}', author)) + mark(o['id']) for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
-    sections = [
-        ('archival', 'Archival sources', archival(), None),
-        ('literature', 'Printed and published works', None, lit_entries),
-        ('reference', 'Dictionary and encyclopedia entries', None, ref_entries),
-        ('press', 'Newspapers, periodicals and web pages', None, press_entries),
-        ('maps', 'Maps and plans', None, maps()),
-        ('own', 'Own surveys and databases', None, own),
-    ]
+
+    def rec_entries(recs):
+        return [(bibrender.render(r['bib']), s) for s, r in recs.items() if r.get('bib')]
+
+    lit_rows = [(t, s) for t, s in rec_entries(lit)]
+    lit_entries = [li([s], fmt(t) + mark(s)) for t, s in lit_rows]
+    for slug, es in PRINTED.items():
+        for e in es:
+            vm = re.search(r'Vol\. (\d+)', e)
+            lit_entries.append(li([f'{slug}-{vm.group(1)}' if vm else slug], fmt(e)))
+    lit_entries = sorted(lit_entries, key=sortkey_html)
+    press_entries = sorted((li([s], fmt(t) + mark(s)) for t, s in rec_entries(press)), key=sortkey_html)
+    own = [li([o['id']], fmt(o['text'].replace('{author}', author)) + mark(o['id']))
+           for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
     L = ['---', 'layout: default', 'permalink: /sources/bibliography/', 'title: Bibliography', 'lang: en', '---', '',
          '<h1>Bibliography</h1>', '']
-    for sid, title, groups, entries in sections:
-        L += [f'<section class="bib-section" id="{sid}">', f'<h2>{html.escape(title)}</h2>']
-        if groups is not None:
-            for repo, subs in groups:
-                L.append(f'<h3>{html.escape(repo, quote=False)}</h3>')
-                for fonds, es in subs:
-                    if fonds:
-                        L.append(f'<h4>{html.escape(fonds, quote=False)}</h4>')
-                    L += ['<ul class="bib-list">'] + [f'<li>{e}</li>' for e in es] + ['</ul>']
-        else:
-            L += ['<ul class="bib-list">'] + [f'<li>{e}</li>' for e in entries] + ['</ul>']
-        L += ['</section>', '']
+
+    def section(sid, title, body):
+        return [f'<section class="bib-section" id="{sid}">', f'<h2>{html.escape(title)}</h2>'] + body + ['</section>', '']
+
+    def ul(items):
+        return ['<ul class="bib-list">'] + items + ['</ul>']
+
+    body = []
+    for repo, subs in archival():
+        body.append(f'<h3>{html.escape(repo, quote=False)}</h3>')
+        for fonds, es in subs:
+            if fonds:
+                body.append(f'<h4>{html.escape(fonds, quote=False)}</h4>')
+            body += ul(es)
+    L += section('archival', 'Archival sources', body)
+    L += section('literature', 'Printed and published works', ul(lit_entries))
+    body = []
+    for heading, gm, items in ref_groups:
+        body.append(f'<h3>{heading}{gm}</h3>')
+        body += ul(items)
+    L += section('reference', 'Dictionary and encyclopedia entries', body)
+    L += section('press', 'Newspapers, periodicals and web pages', ul(press_entries))
+    L += section('maps', 'Maps and plans', ul(maps()))
+    L += section('own', 'Own surveys and databases', ul(own))
     return '\n'.join(L), problems
 
 

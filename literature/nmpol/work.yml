@@ -45,3 +45,17 @@ brief_en: >-
 brief_de: >-
   Historisch-etymologische Ortsnameneinträge zur Umgebung von Trąbczyn und
   Zagórów, zitiert im Gazetteer.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Rymut
+    - Kazimierz
+  role: ed
+  et_al: true
+  title: Nazwy miejscowe Polski
+  place: Kraków
+  year: 1996–2021
+  note: The entries cited in the gazetteer.

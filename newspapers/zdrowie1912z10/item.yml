@@ -203,3 +203,19 @@ summary_de: >-
   Metzgerstände der Kleinstädte, mit ihren Würsten und Blutwürsten, auf die der
   Anblick wahrhaft Ekel erregt, und den gedankenlosen Wodka, den man dazu
   trinkt.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Lidmanowski
+    - Konstanty
+  title: W sprawie odżywiania się ludu
+  tr: On the nutrition of the people
+  journal: Zdrowie
+  volume: 28
+  issue: '10'
+  year: 1912
+  pages: 720–25
+  url: https://crispa.uw.edu.pl/object/files/701189/display/PDF

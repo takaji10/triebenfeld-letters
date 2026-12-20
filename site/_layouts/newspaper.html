@@ -34,7 +34,7 @@ layout: default
     <p class="eyebrow">{{ w.newspaper }}</p>
     <h1>{{ np_title }}</h1>
     {% if w.title != '' and w.title != np_title %}<p class="np-printed"><em>{{ w.title }}</em></p>{% endif %}
-    <p class="letter-facts"><span>{{ np_issue }}</span><span>{{ t[lang_key] }}</span>{% if w.source != "" %}<span><a href="{{ w.source }}" rel="noopener">{{ w.source | remove: 'https://' | remove: 'http://' | split: '/' | first }}</a></span>{% endif %}</p>
+    <p class="letter-facts"><span>{{ np_issue }}</span><span>{{ t[lang_key] }}</span>{% if w.source != "" %}<span><a href="{{ w.source }}" rel="noopener">{{ w.source | remove: 'https://' | remove: 'http://' | split: '/' | first }}</a></span>{% endif %}<span>{% include bib-link.html slug=w.slug %}</span></p>
 
     <div class="summary-block">
       <p class="letter-summary">{{ np_brief }}</p>

@@ -1268,7 +1268,6 @@ body[data-related="off"] .lit-related { display: none; }
 /* The headstones table (docs/CEMETERIES_PLAN.md): one row per headstone,
    the reading kept as the survey has it. */
 .bib-gap { background: #fff0b3; color: inherit; padding: 0 .25em; border-radius: 2px; }
-.bib-intro { max-width: 46rem; }
 .bib-section h3 { margin-top: 1.8rem; }
 .bib-section h4 { margin: 1.2rem 0 .3rem; font-weight: 600; color: var(--ink-faint); }
 .bib-list { list-style: none; padding: 0; margin: .4rem 0 0; max-width: 54rem; }
@@ -1512,3 +1511,9 @@ h1 .ipa { font-family: var(--sans, system-ui, sans-serif); font-size: .45em; fon
 /* the small feature icons after a place name (the editor, 2026-12-17) */
 .place-index .feat { color: var(--ink-faint); margin-left: .15rem; cursor: default; }
 .place-index .feat svg { vertical-align: -2px; }
+
+/* the small link from a short label to its full reference in the bibliography (2026-12-20) */
+.bib-ref, .gl-bib { font-size: .8em; color: var(--ink-faint); white-space: nowrap; }
+.bib-ref::before { content: "("; }
+.bib-ref::after { content: ")"; }
+.bib-list li:target { background: #fff6d6; }

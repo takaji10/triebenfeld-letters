@@ -53,3 +53,18 @@ brief_en: >-
 brief_de: >-
   Mielewczyk über den Wandel des polnischen Dorfes von 1850 bis 1950, gezeigt
   an Dorfkarten, darunter die der Güter von Trąbczyn von 1861.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Mielewczyk
+    - Wojciech
+  title: Zmiany przestrzeni wsi w drugiej połowie XIX i na początku XX wieku na przykładzie wybranych map ze zbiorów Muzeum Narodowego Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
+  tr: Changes in rural space in the second half of the nineteenth and early twentieth centuries as exemplified by selected maps from the collections of the National Museum of Agriculture and Agro-Food Industry in Szreniawa
+  journal: Z Dziejów Kartografii
+  volume: 21
+  year: 2017
+  pages: 41–57
+  url: http://www.maphist.waw.pl/wp-content/uploads/2020/05/ZDK_21_041-057.pdf

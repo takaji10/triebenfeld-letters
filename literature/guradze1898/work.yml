@@ -45,3 +45,19 @@ brief_en: >-
 brief_de: >-
   Guradzes Studie über die preußischen Gesetze für die Bauern der Provinz
   Posen, von 1772 bis 1815.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Guradze
+    - Franz
+  title: 'Der Bauer in Posen: Beiträge zur Geschichte der rechtlichen und wirthschaftlichen Hebung des Bauernstandes der jetzigen Provinz Posen durch den preußischen Staat von 1772–1805'
+  tr: 'The peasant in Posen: contributions to the history of the legal and economic advancement of the peasant class in the present province of Posen by the Prussian state, 1772–1805'
+  journal: Zeitschrift der Historischen Gesellschaft für die Provinz Posen
+  volume: 13
+  year: 1898
+  pages: 243–339
+  note: Also a Halle dissertation, 1898.
+  url: https://archive.org/details/zeitschrift1314histuoft

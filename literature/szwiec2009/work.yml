@@ -126,3 +126,18 @@ brief_en: >-
 brief_de: >-
   Szwiecs Katalog der alten Dorfbauten der Pyzdrer Heide nach Feldforschungen
   von 2009, Trąbczyn unter den zweiundzwanzig Dörfern.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: book
+  authors:
+  - - Szwiec
+    - Piotr
+  title: 'Katalog architektury regionalnej dla obszaru „Puszczy Pyzdrskiej”: Opracowanie badań naukowych przeprowadzonych jesienią 2009 roku'
+  tr: 'Catalogue of regional architecture for the area of the “Pyzdry Forest”: a report on the research carried out in the autumn of 2009'
+  place: Pyzdry and Poznań
+  publisher: Towarzystwo Kulturalne „Echo Pyzdr”
+  year: 2009
+  note: Report for the research programme of the Stowarzyszenie MECENAT.
+  url: https://puszczapyzdrska.com/images/stories/PDF/katalog_cech_architektury.pdf

@@ -52,3 +52,15 @@ brief_de: >-
   Breyers Vortrag von 1935 über die Herkunft der Deutschen Mittelpolens,
   gelesen aus den lutherischen Kirchenbüchern von Zagórów, Grodziec und
   anderen Gemeinden.
+
+# The reference as the bibliography prints it (docs/CITATION_STYLE.md; the fields are explained in
+# pipeline/build/bibrender.py). pipeline/build/bibliography.py makes the entry of /sources/bibliography/ from it.
+bib:
+  kind: article
+  authors:
+  - - Breyer
+    - Albert
+  title: Ostdeutschland als Mutterland der deutschen Siedlungen in Mittelpolen
+  tr: Eastern Germany as the motherland of the German settlements in Central Poland
+  in_text: '*Deutsche Monatshefte in Polen* 2 (12), no. 1/2 (July/August 1935)'
+  note: Cited by the pages of the digital reissue by Jutta Dennerlein, UpstreamVistula.org, version 1.0, October 2006.
