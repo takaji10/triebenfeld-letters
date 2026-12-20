@@ -28,7 +28,7 @@ own:
     sort: Evangelical cemeteries
     text: >-
       {author}. “Survey of the Evangelical Cemeteries of the Trąbczyn/Zagórów Area.” Unpublished survey, field visit
-      of 2023. Quoted on the place pages of Łazińsk Pierwszy, Orlina Duża, Michalinów and Wrąbczynkowskie Holendry.
+      of April 8, 2023; in the author's papers. Quoted on the place pages of Łazińsk Pierwszy, Orlina Duża, Michalinów and Wrąbczynkowskie Holendry.
   - id: zelmer-database
     sort: Zelmer family
     text: >-
@@ -43,6 +43,12 @@ own:
 # Details of archival holdings that unit.yml does not carry, from the editor's own bibliography (2026-12-19);
 # they stand in the bibliography only.
 unit_details:
+  agad1174016:
+    fonds: Komisja Rządząca
+  agad11740273:
+    fonds: Komisja Rządząca
+  app5371057:
+    fonds: Sąd Patrymonialny - Trąbczyn
   app539680801:
     fonds: Albert Breyer - spuścizna (1889-1939; nauczyciel szkoły niemieckiej w Sompolnie pow. kolski, badacz - regionalista)   # by the fonds number 968 of its signature, as 545, 669, 782 and 783
     note: Copies made about 1930
@@ -181,6 +187,12 @@ reference:
     head: "vidimieren"
     text: >-
       “vidimieren.” In *Deutsches Wörterbuch*, vol. 26 (Bd. 12, pt. 2), col. 48. https://woerterbuchnetz.de/?sigle=DWB&lemid=V07186.
+  - work: mencel
+    head: "Patrimonial courts in South Prussia"
+    text: >-
+      “Patrimonial Courts in South Prussia, 1793–1808.” Description of the fonds Sąd Patrymonialny - Trąbczyn
+      [Patrimonial Court - Trąbczyn], based on the introduction to the inventory by T. Mencel. Szukaj w Archiwach.
+      https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/13147.
   - work: gloger
     head: "Folwark"
     text: >-
@@ -201,11 +213,6 @@ reference:
     head: "Włóka"
     text: >-
       “Włóka.” In *Encyklopedia staropolska*, vol. 4, 456. https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka
-  - work: mencel
-    head: "Patrimonial courts in South Prussia"
-    text: >-
-      “Patrimonial Courts in South Prussia, 1793–1808.” Archival description on Szukaj w Archiwach (szukajwarchiwach.gov.pl),
-      based on the introduction to the inventory by T. Mencel. Text supplied by the editor, October 2, 2026.
 
 # The works the glossary cites: the heading of each group on the page and the template of an entry made from a glossary
 # source ({head}, {url}, {vol}, {pages}). A `gaps:` key `ref-<work>` marks the whole group.
@@ -272,13 +279,6 @@ printed_units:
 # says what the records do not give. The page marks the entry "Incomplete" with this text; delete the line when
 # the gap is closed. The to-do items t1001 and t1002 list them for the editor.
 gaps:
-  pachonski1982: The volume and year (the editor’s bibliography gives vol. 28, 1984-85, the record vol. 27, 1982-83; to-do t1003).
-  zychlinski1885: The year as printed (reckoned from the series, not read off a title page) and the publisher.
-  cemetery-survey: The exact date of the field visit (only the year, 2023, is recorded) and where the survey is kept.
-  agad1174016: The fonds (the record names none).
-  agad11740273: The fonds (the record names none).
-  app5371057: The fonds (the record names none).
   ref-grimm: The last year of the volumes (the Göttingen Academy of Sciences dates the completion of the first edition to 1960; the title page of the last volume is not read).
   ref-kruenitz: The volume and page of each entry (the Trier edition opens an article only in its own viewer, and the volume is not given on the entry pages the glossary links to).
-  ref-mencel: The fonds the description belongs to and its address on Szukaj w Archiwach.
   ref-gloger-folwark: The printed page of the entry (the Wikisource scan of vol. 2 shows it on scan page 169, and the index of that volume carries no printed page numbers).

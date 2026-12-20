@@ -117,3 +117,16 @@ Point 1 above checked only who Antoni's father and grandfather were. On the prop
 decree of 1784 (Poznań Gr.1181) disagree: the entry has Stefan own Trąbczyn and Antoni inherit Kolno
 from Paweł, but in the division of 1740 Stefan took Kolno and Kamionna and Paweł took Trąbczyn and
 Prusinowo. The document stands.
+
+## The volume and year corrected (2026-12-20)
+
+The editor's file is named "T.27" and the work's record said vol. 27, 1982-1983;
+the editor's own bibliography says vol. 28, 1984-85. The volume is **28**: the
+PSB is alphabetical, and the RCIN catalogue titles vol. 28
+"Potocki Ignacy Roman - Przerębski Mikołaj" (1984-1985) and vol. 26 ends at
+"Piotrowski Mieczysław Tadeusz", so a "Prusimski" entry cannot be in vol. 27.
+Pages 582-584 stand as the file's own page marks give them. The work's label
+"Pachoński (1982)" and its `year: 1982` were left as they were (the label is
+used across the site); the bibliography entry prints 1984-85. The title page
+of the volume has not been read.
+

@@ -10,10 +10,6 @@ lang: en
 <section class="bib-section" id="archival">
 <h2>Archival sources</h2>
 <h3>Central Archives of Historical Records, Warsaw</h3>
-<ul class="bib-list">
-<li id="bib-agad1174016">Zbiór wyroków, uchwał, zaleceń i wszelkich rezolucji Komisji Rządzącej, 1807. 1/174/0/1/6. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734843" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734843</a> <mark class="bib-gap">[Incomplete: The fonds (the record names none).]</mark></li>
-<li id="bib-agad11740273">Akta Komisji Rządzącej pod bytność jej w Dreźnie, 1807. 1/174/0/2/73. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916</a> <mark class="bib-gap">[Incomplete: The fonds (the record names none).]</mark></li>
-</ul>
 <h4>Generalne Dyrektorium. Departament Prus Południowych</h4>
 <ul class="bib-list">
 <li id="bib-agad1169011745">Die neuesten topografischen Nachrichten von Südpreussen, 1797. 1/169/0/1/1745. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438</a></li>
@@ -21,6 +17,11 @@ lang: en
 <h4>II Rada Stanu Królestwa Polskiego</h4>
 <ul class="bib-list">
 <li id="bib-agad118501169">Jurisdictional dispute in the case of Michalina Miączyńska against Karol Weigel (1830-1834). 1/185/0/1/169. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17736538" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17736538</a></li>
+</ul>
+<h4>Komisja Rządząca</h4>
+<ul class="bib-list">
+<li id="bib-agad1174016">Zbiór wyroków, uchwał, zaleceń i wszelkich rezolucji Komisji Rządzącej, 1807. 1/174/0/1/6. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734843" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734843</a></li>
+<li id="bib-agad11740273">Akta Komisji Rządzącej pod bytność jej w Dreźnie, 1807. 1/174/0/2/73. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17734916</a></li>
 </ul>
 <h4>Konsystorz Kościoła Ewangelicko-Augsburskiego w Warszawie (about 30 % of the consistory's archive survives)</h4>
 <ul class="bib-list">
@@ -61,9 +62,6 @@ lang: en
 <li id="bib-apl399806603">Ликвидационная табель селения Лазинская Слупецкий уездъ гмина Тромбчинъ, 1868-1901. 39/98/0/-/6603. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729</a></li>
 </ul>
 <h3>State Archive in Poznań</h3>
-<ul class="bib-list">
-<li id="bib-app5371057">Erbpachts-Contracts zwischen dem Fürsten zu Hohenlohe-Ingelfingen: the court file of the hereditary-lease contract between the Prince and Christoph Erbet over one Hufe of the Trąbczyn forest, 1806-1811. 53/71/0/-/57. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590</a> <mark class="bib-gap">[Incomplete: The fonds (the record names none).]</mark></li>
-</ul>
 <h4>Albert Breyer - spuścizna (1889-1939; nauczyciel szkoły niemieckiej w Sompolnie pow. kolski, badacz - regionalista)</h4>
 <ul class="bib-list">
 <li id="bib-app539680545">Polonisierta Namen [gmina Zagórów - nazwiska mieszkańców], 1930-1939. 53/968/0/-/545. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370</a></li>
@@ -124,6 +122,10 @@ lang: en
 <li id="bib-app536046">Decreta [protocollon] 1773-1777. 53/6/0/-/46. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980182" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980182</a></li>
 <li id="bib-app536047">Decreta [protocollon] 1781-1791, 1783. 53/6/0/-/47. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980183" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/980183</a></li>
 </ul>
+<h4>Sąd Patrymonialny - Trąbczyn</h4>
+<ul class="bib-list">
+<li id="bib-app5371057">Erbpachts-Contracts zwischen dem Fürsten zu Hohenlohe-Ingelfingen: the court file of the hereditary-lease contract between the Prince and Christoph Erbet over one Hufe of the Trąbczyn forest, 1806-1811. 53/71/0/-/57. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590</a></li>
+</ul>
 <h4>Zbiór tabel podatkowych i lustracji</h4>
 <ul class="bib-list">
 <li id="bib-app53640kalisztab21">Podymne z woj. kaliskiego [protocollon], 1789. 53/64/0/-/Kalisz Tab.21. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985285" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985285</a></li>
@@ -169,7 +171,7 @@ lang: en
 <li id="bib-minakowska2026ottotrampczynski">Minakowska, Maria Jadwiga. “Wojciech Otto-Trąmpczyński (ID: sw.35437).” In <em>Wielka genealogia Minakowskiej</em>. Wielcy.pl. Person page sw.35437, edition of October 22, 2026. <a href="https://www.sejm-wielki.pl/b/sw.35437" rel="noopener">https://www.sejm-wielki.pl/b/sw.35437</a>.</li>
 <li id="bib-muszynska1947">Muszyńska-Zygmańska, Janina. <em>Wielkopolska w powstaniu kościuszkowskim</em> [Greater Poland in the Kościuszko Insurrection]. Poznań: Główny Komitet Kościuszkowski w Krakowie, 1947.</li>
 <li id="bib-pachonski1973">Pachoński, Jan. “Les Polonais dans la République de Venise (1794–1797).” In <em>Italia, Venezia e Polonia tra illuminismo e romanticismo</em>, edited by Vittore Branca, 237–56. Florence: Leo S. Olschki, 1973.</li>
-<li id="bib-pachonski1982">Pachoński, Jan. “Prusimski (Ostroróg-Prusimski) Kazimierz Józef Antoni.” In <em>Polski Słownik Biograficzny</em>, vol. 27, 582–84. Wrocław: Zakład Narodowy im. Ossolińskich–Wydawnictwo Polskiej Akademii Nauk, 1982–83. <mark class="bib-gap">[Incomplete: The volume and year (the editor’s bibliography gives vol. 28, 1984-85, the record vol. 27, 1982-83; to-do t1003).]</mark></li>
+<li id="bib-pachonski1982">Pachoński, Jan. “Prusimski (Ostroróg-Prusimski) Kazimierz Józef Antoni.” In <em>Polski Słownik Biograficzny</em>, vol. 28, 582–84. Wrocław: Zakład Narodowy im. Ossolińskich–Wydawnictwo Polskiej Akademii Nauk, 1984–85.</li>
 <li id="bib-paciorkowski1776">Paciorkowski, Marcin. <em>Regula processus granicialis campestris Regni Poloniae, secundum praxim moderni saeculi ad dislimitanda bona regalia, spiritualia et terrestria</em>. 2nd ed. Częstochowa: Jasna Góra Press, 1776. A reissue under Paciorkowski’s name of Stanisław Łochowski, <em>Processus iuris limitanei Regni Poloniae</em> (Kraków: Franciszek Cezary, 1641), as Janocki (1779) says.</li>
 <li id="bib-kdw-5">Piekosiński, Franciszek, ed. <em>Kodeks Dyplomatyczny Wielkopolski</em> [The diplomatic code of Greater Poland]. Vol. 5. Poznań: Nakładem Fundacyi Norberta Bredkrajcza, 1908. <a href="https://www.wbc.poznan.pl/dlibra/doccontent?id=20103" rel="noopener">https://www.wbc.poznan.pl/dlibra/doccontent?id=20103</a>.</li>
 <li id="bib-rostworowski1918">Rostworowski, Michał, ed. <em>Materyały do dziejów Komisyi Rządzącej z r. 1807</em>. Vol. 1, <em>Dziennik czynności Komisyi Rządzącej</em> [Materials for the history of the Governing Commission of 1807, vol. 1: Journal of the proceedings of the Governing Commission]. Kraków: Akademia Umiejętności and Towarzystwo Popierania Wydawnictw Akademii Umiejętności, 1918.</li>
@@ -187,7 +189,7 @@ lang: en
 <li id="bib-kdw-2">Zakrzewski, Ignacy, ed. <em>Kodeks Dyplomatyczny Wielkopolski</em> [The diplomatic code of Greater Poland]. Vol. 2. Poznań: Nakładem Biblioteki Kórnickiej, 1878. <a href="https://www.wbc.poznan.pl/dlibra/doccontent?id=20067" rel="noopener">https://www.wbc.poznan.pl/dlibra/doccontent?id=20067</a>.</li>
 <li id="bib-kdw-3">Zakrzewski, Ignacy, ed. <em>Kodeks Dyplomatyczny Wielkopolski</em> [The diplomatic code of Greater Poland]. Vol. 3. Poznań: Nakładem Biblioteki Kórnickiej, 1879. <a href="https://www.wbc.poznan.pl/dlibra/doccontent?id=20085" rel="noopener">https://www.wbc.poznan.pl/dlibra/doccontent?id=20085</a>.</li>
 <li id="bib-zychlinski1891">Żychliński, Teodor. <em>Złota księga szlachty polskiéj</em> [The golden book of the Polish nobility]. Year 13. Poznań: Jarosław Leitgeber, 1891. Pp. 219–25: “Miączyńscy: hr. Stanisław Adam i jego potomstwo.” <a href="https://crispa.uw.edu.pl/object/files/416266" rel="noopener">https://crispa.uw.edu.pl/object/files/416266</a>.</li>
-<li id="bib-zychlinski1885">Żychliński, Teodor. <em>Złota księga szlachty polskiéj</em> [The golden book of the Polish nobility]. Year 7. Poznań, [1885]. Pp. 187–88: “Prusimski Ostrorog; 1. Odnoga na Trąmbczynie.” <mark class="bib-gap">[Incomplete: The year as printed (reckoned from the series, not read off a title page) and the publisher.]</mark></li>
+<li id="bib-zychlinski1885">Żychliński, Teodor. <em>Złota księga szlachty polskiéj</em> [The golden book of the Polish nobility]. Year 7. Poznań: Jarosław Leitgeber, 1885. Pp. 187–88: “Prusimski Ostrorog; 1. Odnoga na Trąmbczynie.”</li>
 </ul>
 </section>
 
@@ -202,9 +204,9 @@ lang: en
 <li id="bib-ref-adelung-revers">“Revers.” In <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>, vol. 3, col. 1095. <a href="https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=R01275" rel="noopener">https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=R01275</a>.</li>
 <li id="bib-ref-adelung-zins">“Zins.” In <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>, vol. 4, col. 1722. <a href="https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=Z00845" rel="noopener">https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=Z00845</a>.</li>
 </ul>
-<h3>Archival descriptions <mark class="bib-gap">[Incomplete: The fonds the description belongs to and its address on Szukaj w Archiwach.]</mark></h3>
+<h3>Archival descriptions</h3>
 <ul class="bib-list">
-<li id="bib-ref-mencel-patrimonial-courts-in-south-prussia">“Patrimonial Courts in South Prussia, 1793–1808.” Archival description on Szukaj w Archiwach (szukajwarchiwach.gov.pl), based on the introduction to the inventory by T. Mencel. Text supplied by the editor, October 2, 2026.</li>
+<li id="bib-ref-mencel-patrimonial-courts-in-south-prussia">“Patrimonial Courts in South Prussia, 1793–1808.” Description of the fonds Sąd Patrymonialny - Trąbczyn [Patrimonial Court - Trąbczyn], based on the introduction to the inventory by T. Mencel. Szukaj w Archiwach. <a href="https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/13147" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/13147</a>.</li>
 </ul>
 <h3>Arct, <em>Słownik ilustrowany języka polskiego</em></h3>
 <ul class="bib-list">
@@ -357,7 +359,7 @@ lang: en
 <section class="bib-section" id="own">
 <h2>Own surveys and databases</h2>
 <ul class="bib-list">
-<li id="bib-cemetery-survey">Lacko, Justin. “Survey of the Evangelical Cemeteries of the Trąbczyn/Zagórów Area.” Unpublished survey, field visit of 2023. Quoted on the place pages of Łazińsk Pierwszy, Orlina Duża, Michalinów and Wrąbczynkowskie Holendry. <mark class="bib-gap">[Incomplete: The exact date of the field visit (only the year, 2023, is recorded) and where the survey is kept.]</mark></li>
+<li id="bib-cemetery-survey">Lacko, Justin. “Survey of the Evangelical Cemeteries of the Trąbczyn/Zagórów Area.” Unpublished survey, field visit of April 8, 2023; in the author's papers. Quoted on the place pages of Łazińsk Pierwszy, Orlina Duża, Michalinów and Wrąbczynkowskie Holendry.</li>
 <li id="bib-estate-tree">Lacko, Justin. <em>Owners of Trąbczyn</em>. Family tree of the owners of the Trąbczyn estate, drawn from the documents of this edition and published on this site.</li>
 <li id="bib-zelmer-database">Lacko, Justin. <em>Zelmer Family Explorer</em>. Genealogical database kept in Gramps, published as a family tree on this site (built November 5, 2026).</li>
 </ul>

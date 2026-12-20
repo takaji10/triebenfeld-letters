@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-61 open: 1 question, 24 decision, 12 task, 16 claude, 8 waiting.
+60 open: 1 question, 24 decision, 11 task, 16 claude, 8 waiting.
 
 ## The bibliography (2026-12-19)
 
@@ -16,28 +16,14 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       2026-12-20: the title page of Boniecki's volume 2 (1900, Gebethner i Wolff), the
       imprint of Dorow and the volumes of Nazwy miejscowe Polski, the printed pages of
       four Gloger entries, and the page numbers of the newspapers (Chicago does not
-      require them). What is left among the printed works: the year and publisher of
-      Żychliński (1885), whose digitised copy cannot be read from here, the printed page
-      of Gloger's "Folwark", and the volume and year of Pachoński's entry (t1003). The
-      Poznań library site and the Polish biographical dictionary's pages could not be
-      searched from here. The rest is in the spot sheet you were sent; each answer
-      closes a gap in `gaps:` of reference/bibliography.yml.
+      require them). What is left among the printed works: the printed page of Gloger's
+      "Folwark" (vol. 2). It stands on scan page 169 of the Wikisource copy, whose scan
+      pages carry no printed numbers; the address you gave is already in the entry, so
+      only the printed page of that entry in the book is missing. Answered by you on
+      2026-12-20: the year and publisher of Żychliński (1885, Leitgeber). Pachoński's
+      entry is vol. 28, 1984-85, settled from the alphabetical order of the volumes.
+      Each answer closes a gap in `gaps:` of reference/bibliography.yml.
       Concerns: [Dorow (1843)](/literature/dorow1843/), [Nazwy miejscowe Polski](/literature/nmpol/), [Echo Tureckie, 1931](/newspapers/echotureckie1931018/)
-
-- [ ] **Name the fonds of three holdings and the date of your cemetery visit** (`t1002-bibliography-gaps-archives-maps`, task). Three archival holdings are listed in the bibliography with no fonds, because neither
-      their records nor your bibliography name one: the two AGAD files of the Governing
-      Commission (1/174/0/1/6 and 1/174/0/2/73) and 53/71/0/-/57 (the Erbpacht contracts
-      of Hohenlohe-Ingelfingen). The archive's online inventory (Szukaj w Archiwach)
-      cannot be read by a script (it is protected against them), and a web search did
-      not name the fonds, so each is found there by you, and written into
-      `unit_details:` in reference/bibliography.yml; the entry then loses its
-      "Incomplete" mark. Also the exact date of your 2023 field visit to the cemeteries,
-      which the survey entry needs. (Closed: the fonds of 53/968/0/-/801, which belongs
-      to Breyer's papers by the fonds number 968 of its signature; from your
-      bibliography: the fonds of ADWł 85 and of Poznań Gr.1181, the date of
-      53/968/0/-/545, and the holder of the Chrzanowski, Russian three-verst, Bildplan
-      and US Army Map Service maps.)
-      Concerns: [APP 53/968/0/-/801](/sources/app539680801/), [APP 53/71/0/-/57](/sources/app5371057/)
 
 - [ ] **Rule the differences between your bibliography and the records that Claude could not settle** (`t1003-bibliography-differences`, question). Setting your bibliography (the maps, the manuscripts and the printed works) against the
       entries the site generated from its own records, the two disagreed in about thirty
@@ -60,7 +46,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Pełzucki: yours gives the signature of the 1896 plan as "AN-4456/1-5 & AN-489/5", the records "AN-4456" only; and yours credits him with the 1901 plan of Nowy Trąbczyn, the register names nobody. (The initials are settled: the sheet reads Г. А., so "G. A.".)
       - Pfau's Supplement of 1770: your translation of "paru en 25 l'Anne 1770 a Berlin" reads "on 25 June 1770". Claude cannot settle it, but the French reads more naturally as "in 25 [sheets] in the year 1770" (the large map of Poland was in 25 sheets).
       - Dates of manuscripts: Nr. 1333 of the State Archive in Łódź 1865-1902 in yours, 1864-1870 in the unit (the papers read are of 1865 to 1868); Breyer's 53/968/0/-/669 1936-1938 in yours, 1936 in the unit. The archive's own catalogue entry would settle both. Also the titles of 53/968/0/-/801 ("Witów i Trąbczyn" in yours, "Wittow i Trąpczyn" in the unit) and 53/968/0/-/782 (much longer in yours).
-      - Pachoński in the Polish Biographical Dictionary: yours says vol. 28, 1984-85; the record says vol. 27, 1982-83 (the file's own name says T.27; your note says "1982 is fine to use"). Only the title page of the volume decides. Boniecki's Herbarz polski, vol. 2: yours gives 1899-1913 (the whole series), the record [1900] (the usual date of volume 2, not read off a title page).
       - The Kodeks Dyplomatyczny Wielkopolski: the holding's description says volumes 6 to 11 were published by the Poznań Society of Friends of Learning; yours gives the State Scientific Publishers (PWN) for 6 and 7 (and 8). The bibliography already follows yours; the description should be corrected if yours is right.
       - Held (1801): yours names the author without brackets, the record brackets him as not printed on the title page. Keep the brackets (the Chicago way to mark an attributed author) or drop them?
       Options: Your bibliography is right on the points where you have the original; correct the records / The records are right; leave them / I will rule point by point

@@ -26,33 +26,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 F = lambda key, label, hint='', prefill='': dict(key=key, label=label, hint=hint, prefill=prefill)
 
 ROWS = [
-    ('Printed works', [
-        dict(id='zychlinski1885', entry='zychlinski1885', title='Żychliński, Złota księga, year 7: year and publisher',
-             ask='The year is reckoned from the series (one volume a year from 1879), not read off a title page, and no publisher is recorded. Year 13 (1891) has Jarosław Leitgeber, Poznań.',
-             fields=[F('year', 'Year on the title page', ''), F('publisher', 'Publisher', 'Leitgeber again?')]),
-        dict(id='pachonski1982', entry='pachonski1982', title='Pachoński in the Polski Słownik Biograficzny: volume and year',
-             ask='Your bibliography says vol. 28, 1984–85; the record says vol. 27, 1982–83 (the file is named T.27). The pages, 582–84, agree. Which volume and years does the title page of the volume carry?',
-             fields=[F('volume', 'Volume', ''), F('years', 'Years', '')]),
-    ]),
-    ('Your own survey', [
-        dict(id='cemetery-survey', entry='cemetery-survey', title='The cemetery survey: date and place kept',
-             ask='The records give only the year of the visit, 2023. The entry needs the exact date or dates of the visit, and where the survey is kept (a file or a report), if it is to be cited as unpublished.',
-             fields=[F('date', 'Date(s) of the visit', ''), F('kept', 'Where the survey is kept', 'e.g. the file name or "in the author\'s papers"')]),
-    ]),
-    ('Archival holdings without a fonds', [
-        dict(id='agad1174016', entry='agad1174016', title='AGAD 1/174/0/1/6: the fonds',
-             ask='In which fonds of AGAD is this unit (the Governing Commission\'s collection of judgments and resolutions, 1807)? The signature starts 1/174.',
-             fields=[F('fonds', 'Fonds', '')]),
-        dict(id='agad11740273', entry='agad11740273', title='AGAD 1/174/0/2/73: the fonds',
-             ask='The same question for the Governing Commission\'s papers kept at Dresden (1807).', fields=[F('fonds', 'Fonds', '')]),
-        dict(id='app5371057', entry='app5371057', title='APP 53/71/0/-/57: the fonds',
-             ask='In which fonds of the State Archive in Poznań is this court file of the Prince\'s hereditary-lease contract? The signature starts 53/71.',
-             fields=[F('fonds', 'Fonds', '')]),
-    ]),
     ('The dictionaries the glossary cites', [
-        dict(id='ref-mencel', entry='ref-mencel-patrimonial-courts-in-south-prussia', title='Mencel: the archival description',
-             ask='The description on Szukaj w Archiwach that quotes T. Mencel\'s introduction: which fonds is it of, and what is its address?',
-             fields=[F('fonds', 'Fonds', ''), F('url', 'Address (URL)', '')]),
         dict(id='gloger-pages', entry='ref-gloger-folwark', title='Gloger, "Folwark": the printed page',
              ask='Wikisource shows the entry in vol. 2 on scan page 169, but its index of vol. 2 carries no printed page numbers (vols. 3 and 4 do, or differ by a fixed number of pages). On which printed page does "Folwark" stand?',
              fields=[F('folwark', 'Folwark (vol. 2)', 'printed page')]),
