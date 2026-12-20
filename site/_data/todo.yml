@@ -64,8 +64,11 @@ groups:
       says so; the register and the map''s page said Poznań); the 1937 note is cited within its column
       "Z Zagórowa"; the Minakowska pages keep the database''s own citation line (Wielka genealogia Minakowskiej,
       edition of 22.10.2026); Kodeks volume 8 stays out (no entry of the holding falls in it); Nr. 1414
-      keeps the dates of its contents (December 1796 to 1797). What is left below needs the original,
-      the catalogue or your decision. The bibliography page shows the records'' version until you rule.'
+      keeps the dates of its contents (December 1796 to 1797). The rule for copies is settled (2026-12-20):
+      the date of the contents, and the copy''s date in the same note; the entries of 53/968/0/-/801 and
+      the Ląd copy-book say so, those of 716 and 782 wait for their copy dates below. What is left below
+      needs the original, the catalogue or your decision. The bibliography page shows the records'' version
+      until you rule.'
     points:
     - 'Claude leans to yours, but the original would settle it: Perthées''s Mappa szczególna of the Kalisz
       voivodeship is 1793 in yours and 1798 in the records (the register says 1798 comes from the folder''s
@@ -89,10 +92,6 @@ groups:
       the unit. The archive''s own catalogue entry would settle both. Also the titles of 53/968/0/-/801
       ("Witów i Trąbczyn" in yours, "Wittow i Trąpczyn" in the unit) and 53/968/0/-/782 (much longer in
       yours).'
-    - 'A decision, not a fact: for copies (53/968/0/-/716 "1937", 782 and 801 "1930", the Ląd copy-book
-      "1795") yours gives the date of the volume or the copy, the unit the dates of the contents (1858-1936,
-      1820, 1805-1806, 1362-1761). Claude proposes to give the contents'' dates and add "copy made about
-      1930" where the unit says so. Which does the bibliography state?'
     - 'Pachoński in the Polish Biographical Dictionary: yours says vol. 28, 1984-85; the record says vol.
       27, 1982-83 (the file''s own name says T.27; your note says "1982 is fine to use"). Only the title
       page of the volume decides. Boniecki''s Herbarz polski, vol. 2: yours gives 1899-1913 (the whole
@@ -115,7 +114,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 7abfdb06
+    h: bb37dcee
 - name: Manuscripts - other hands and catchwords (2026-12-17)
   items:
   - id: t997-mark-other-hands-and-catchwords

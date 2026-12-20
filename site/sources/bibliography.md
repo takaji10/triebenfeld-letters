@@ -63,7 +63,7 @@ lang: en
 <h3>State Archive in Poznań</h3>
 <ul class="bib-list">
 <li>Erbpachts-Contracts zwischen dem Fürsten zu Hohenlohe-Ingelfingen: the court file of the hereditary-lease contract between the Prince and Christoph Erbet over one Hufe of the Trąbczyn forest, 1806-1811. 53/71/0/-/57. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985590</a> <mark class="bib-gap">[Incomplete: The fonds (the record names none).]</mark></li>
-<li>Odpisy dokumentów w sprawie parcelacji majątków Zagórowo, Wittow i Trąpczyn z lat 1805-1806. 53/968/0/-/801. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242655" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242655</a> <mark class="bib-gap">[Incomplete: The fonds (the record names none).]</mark></li>
+<li>Odpisy dokumentów w sprawie parcelacji majątków Zagórowo, Wittow i Trąpczyn z lat 1805-1806. 53/968/0/-/801. Copies made about 1930. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242655" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242655</a> <mark class="bib-gap">[Incomplete: The fonds (the record names none).]</mark></li>
 </ul>
 <h4>Albert Breyer - spuścizna (1889-1939; nauczyciel szkoły niemieckiej w Sompolnie pow. kolski, badacz - regionalista)</h4>
 <ul class="bib-list">
@@ -78,7 +78,7 @@ lang: en
 </ul>
 <h4>Klasztor cystersów w Lądzie</h4>
 <ul class="bib-list">
-<li>Series privilegiorum monasterii Landensis transcripta ex libro privilegiorum, 1362-1761. 53/1455/0/2/21. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306</a></li>
+<li>Series privilegiorum monasterii Landensis transcripta ex libro privilegiorum, 1362-1761. 53/1455/0/2/21. Eighteenth-century copy-book. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1338306</a></li>
 </ul>
 <h4>Księgi sądu i urzędu grodzkiego w Kaliszu</h4>
 <ul class="bib-list">

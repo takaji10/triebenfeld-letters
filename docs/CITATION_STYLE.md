@@ -1,6 +1,7 @@
 # Citation style: one style for the site and the book
 
-**Status: draft for the editor's check (2026-12-20).** The editor's decision: one citation
+**Status: the points of section 6 settled with the editor on 2026-12-20; one check against
+a printed edition of the Manual still open.** The editor's decision: one citation
 style across the site and the book (to be published in German and Polish, possibly in
 English), and **the publisher has no guidelines of its own**, so this sheet is the
 guideline. The style is **The Chicago Manual of Style, notes-and-bibliography form**: the
@@ -35,7 +36,6 @@ language of the text it stands in.
 | number | no. | Nr. | nr |
 | edited by | ed., eds. | hg. von, Hg. | red. |
 | translated by | trans. | übers. von | przeł. |
-| in the same place, the same work | ibid. | ebd. | tamże |
 | no place, no date | n.p., n.d. | o. O., o. J. | b.m., b.r. |
 | fonds, signature | fonds, signature | Bestand, Signatur | zespół (zesp.), sygnatura (sygn.) |
 | accessed | accessed | abgerufen am | dostęp |
@@ -53,13 +53,16 @@ cited, and, in the first note, the title of the unit as the archive's inventory 
 appears in a language other than the text's).
 
 The short forms are those of `reference/repositories.yml` (APP, AGAD, APŁ, GStA PK, HZAN,
-ADWł, BK PAN, B. Ossol.). The archive's own name is given in the language of the text
-where the record has one (`name_en`, `name_de`) and in Polish form for the Polish
-archives.
+ADWł, BK PAN, B. Ossol.). **The archive's name is given in its own language, with a
+translation in square brackets at the first mention** (the editor, 2026-12-20): *Archiwum
+Państwowe w Poznaniu [State Archive in Poznań] (APP)*; *Geheimes Staatsarchiv Preußischer
+Kulturbesitz [Secret State Archives, Prussian Cultural Heritage Foundation] (GStA PK)*. The
+translations are the `name_en` and `name_de` of the repository record. After the first
+mention the short form alone.
 
 | | First note | Short note |
 |---|---|---|
-| English | Archiwum Państwowe w Poznaniu (APP), Księgi sądu i urzędu grodzkiego w Koninie, 53/17/0/-/Konin Gr.145, *Relationes-oblatae [protocollon]* 1776, fol. 692. | APP, Konin Gr.145, fol. 692. |
+| English | Archiwum Państwowe w Poznaniu [State Archive in Poznań] (APP), Księgi sądu i urzędu grodzkiego w Koninie, 53/17/0/-/Konin Gr.145, *Relationes-oblatae [protocollon]* 1776, fol. 692. | APP, Konin Gr.145, fol. 692. |
 | German | Archiwum Państwowe w Poznaniu (APP) [Staatsarchiv Posen], Księgi sądu i urzędu grodzkiego w Koninie, 53/17/0/-/Konin Gr.145, Bl. 692. | APP, Konin Gr.145, Bl. 692. |
 | Polish | Archiwum Państwowe w Poznaniu (APP), zesp. Księgi sądu i urzędu grodzkiego w Koninie, sygn. 53/17/0/-/Konin Gr.145, k. 692. | APP, Konin Gr.145, k. 692. |
 
@@ -69,9 +72,11 @@ and fonds in its signature (*I. HA GR, Rep. 7 C, Nr. 421*, GStA PK) needs no sep
 fonds. The date of the document cited goes after the locator when the reader needs it:
 *… fol. 692 (April 9, 1781).*
 
-A copy is cited as the copy, with the date of its contents: *APP, 53/968/0/-/801 (copies
-made about 1930 of documents of 1805-1806)* (an open question for the editor, to-do
-t1003).
+**A copy** is cited with the date of its contents, which is what places the document
+historically, and the copy's date in the same note (the editor, 2026-12-20, on Claude's
+advice): *APP, 53/968/0/-/801, documents of 1805-1806, copies made about 1930.* The
+bibliography entry says the same: the title, the date of the contents, then "Copies made
+about 1930."
 
 ## 4. Printed and published works
 
@@ -119,18 +124,20 @@ A source added to the site gets its record and its entry in the bibliography (NE
 Polish and German forms of a note are made from the same record, with the terms of
 section 2.
 
-## 6. Open points for the editor
+## 6. Settled with the editor (2026-12-20)
 
-1. **"Ibid." or the short form again.** The Manual now prefers the short form to "ibid.";
-   the place pages use "Ibid" for the immediately preceding note. Keep "ibid." (ebd.,
-   tamże) for the immediately preceding note only, or repeat the short form?
-2. **The archive's name in a German or English text.** Give it in the original Polish
-   (as in the table above, with the translation in square brackets the first time) or
-   in the language of the text (State Archive in Poznań, Staatsarchiv Posen)?
-3. **Recto and verso.** Write "fol. 12v" (as the site's locators do) or "fol. 12 verso"
-   in full?
-4. **Copies.** The date of the contents, with the copy's date in a note (proposed) or
-   the copy's date alone (to-do t1003).
-5. **A check with a printed edition of the Manual** of the points above and of the
-   Polish and German abbreviations, which this sheet gives from the usual practice of
-   historical writing in those languages, not from a manual.
+1. **No "ibid." in the book.** A later note repeats the short form (author, short title,
+   locator); this is what the current Manual prefers and it avoids the difference between
+   *ibid.*, *ebd.* and *tamże*. The place pages' notes, which are the editor's gazetteer
+   text kept as written, still say "Ibid"; they are not rewritten.
+2. **The archive's name** in its own language, the translation in square brackets at the
+   first mention (section 3).
+3. **Recto and verso** as "fol. 12v", "Bl. 12v", "k. 12v".
+4. **Copies:** the date of the contents, the copy's date in the same note (section 3).
+
+## 7. Still open
+
+The Polish and German abbreviations in section 2 are from the usual practice of
+historical writing in those languages, not from a manual: check them against a printed
+edition of the Manual, and against a Polish and a German historical journal's style
+sheet, before the book relies on them.

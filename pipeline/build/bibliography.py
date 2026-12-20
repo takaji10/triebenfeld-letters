@@ -109,6 +109,8 @@ def archival():
         if date and date not in title:
             head += ', ' + date
         line = end(head) + ' ' + end(str(u['ref']).strip())
+        if u.get('note'):
+            line += ' ' + end(str(u['note']).strip())     # e.g. "Copies made about 1930" (CITATION_STYLE.md, section 3)
         url = first_url(u.get('online'))
         line = line + (' ' + url if url else '')
         groups.setdefault(key, {}).setdefault(fonds, []).append((sortkey(str(u['ref'])), line, u['slug']))
