@@ -321,7 +321,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9941
-  scale: null
+  scale: 1:5000
   n_places: 0
   thumb: /assets/thumbs/map-chrusciki1869.jpg
   collection: plan
@@ -361,7 +361,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10199
-  scale: null
+  scale: 1:5000
   n_places: 0
   thumb: /assets/thumbs/map-zagorow1871.jpg
   collection: plan
@@ -481,7 +481,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10036
-  scale: null
+  scale: 1:5000
   n_places: 0
   thumb: /assets/thumbs/map-koszelewskalaka1876.jpg
   collection: plan
@@ -501,7 +501,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10063
-  scale: null
+  scale: 1:5000
   n_places: 0
   thumb: /assets/thumbs/map-lazinsk1876.jpg
   collection: plan
@@ -541,7 +541,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9984
-  scale: null
+  scale: 1:5000
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1890a.jpg
   collection: plan
@@ -559,7 +559,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9985
-  scale: null
+  scale: 1:5000
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1890b.jpg
   collection: plan
@@ -654,7 +654,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10176
-  scale: null
+  scale: 1:4200
   n_places: 0
   thumb: /assets/thumbs/map-garbin1896.jpg
   collection: plan
@@ -693,7 +693,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10196
-  scale: null
+  scale: 1:4200
   n_places: 0
   thumb: /assets/thumbs/map-wlodzimirow1896.jpg
   collection: plan
@@ -712,7 +712,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10177
-  scale: null
+  scale: 1:4200
   n_places: 0
   thumb: /assets/thumbs/map-wypalanki1896.jpg
   collection: plan
@@ -752,7 +752,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/9983
-  scale: null
+  scale: 1:4200
   n_places: 0
   thumb: /assets/thumbs/map-drzewce1900b.jpg
   collection: plan
@@ -772,7 +772,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10168
-  scale: null
+  scale: 1:4200
   n_places: 0
   thumb: /assets/thumbs/map-swiatniki1900a.jpg
   collection: plan
@@ -847,7 +847,7 @@
   maker: null
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10030
-  scale: null
+  scale: 1:4200
   n_places: 0
   thumb: /assets/thumbs/map-kopojno1910a.jpg
   collection: plan

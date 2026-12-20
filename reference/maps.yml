@@ -816,6 +816,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   chrusciki1869:
     cited_as: "Chruściki 1869"
+    scale: "1:5000"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1869
     kind: colony-plan
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -864,6 +865,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1900b:
     cited_as: "Drzewce 1900b"
+    scale: "1:4200"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1900
     kind: allotment
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -888,6 +890,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1890a:
     cited_as: "Drzewce 1890a"
+    scale: "1:5000"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1890
     kind: meadow
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -912,6 +915,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   drzewce1890b:
     cited_as: "Drzewce 1890b"
+    scale: "1:5000"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1890
     kind: village-plan
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1010,6 +1014,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   kopojno1910a:
     cited_as: "Kopojno 1910a"
+    scale: "1:4200"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1910
     kind: pasture
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1109,6 +1114,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   koszelewskalaka1876:
     cited_as: "Koszelewska Łąka 1876"
+    scale: "1:5000"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1876
     kind: allotment
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1133,6 +1139,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   lazinsk1876:
     cited_as: "Łazińsk 1876"
+    scale: "1:5000"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1876
     kind: allotment
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1158,6 +1165,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   swiatniki1900a:
     cited_as: "Świątniki 1900a"
+    scale: "1:4200"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1900
     kind: allotment
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1281,6 +1289,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   garbin1896:
     cited_as: "Garbin 1896"
+    scale: "1:4200"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1896
     kind: forest-plan
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1305,6 +1314,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   wypalanki1896:
     cited_as: "Wypalanki 1896"
+    scale: "1:4200"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1896
     kind: forest-plan
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1329,6 +1339,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   wlodzimirow1896:
     cited_as: "Włodzimirów 1896"
+    scale: "1:4200"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1896
     kind: estate
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
@@ -1353,6 +1364,7 @@ maps:
     in_project: true    # a plan: marks are optional; the page is made from the register (the editor, 2026-12-19)
   zagorow1871:
     cited_as: "Zagórów 1871"
+    scale: "1:5000"   # printed on the sheet's scale bar, read by Claude from the images 2026-12-20 (the editor to confirm)
     year: 1871
     kind: boundary
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19

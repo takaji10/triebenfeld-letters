@@ -6935,3 +6935,19 @@ title, which read like a slug. They now follow HOUSE_STYLE "The tiles' standard 
 12 of 52 maps do, and a scale is never guessed) and the date. `scale` is carried into `maps_list.yml` by
 `pipeline/maps/map_pages.py`. Trap: running `map_pages.py` where the tile repositories are absent turns every
 `warp:` in `site/_data/maps.yml` to `null`; `git checkout` that file before committing.
+
+**Scales read off the plans (the editor's hint, 2026-12-20: "many of the plans have their scales printed at the bottom").**
+Claude cut the bottom fifth of each plan from its published tiles (a IIIF level-0 tile set: the tile URL is
+`<base>/x,y,w,h/W,H/0/default.jpg`, size as "w,h", not "w,") and read it. Printed and entered in `reference/maps.yml`
+(12, marked "read by Claude, the editor to confirm"): 1:5000 for Chruściki 1869, Drzewce 1890a and 1890b,
+Koszelewska Łąka 1876, Łazińsk 1876, Zagórów 1871; 1:4200 for Drzewce 1900b, Kopojno 1910a (printed "1:4.200", the
+stop taken as a thousands mark), Świątniki 1900a, Garbin 1896, Wypalanki 1896, Włodzimirów 1896. **Not entered:**
+pencilled by hand, not printed (1:5000 Drzewce 1900a and Kopojno 1869; 1:4200 Świątniki 1900b and 1893a-c);
+Gradzeń 1872a ("въ 1/500" and a word, purple ink over the last digit: unread); nothing at the foot of Chruściki 1873,
+Drzewce 1868 (the ruler there is the scanner's colour chart), Gradzeń 1872b, Kopojno 1910b and 1910c, Zagórów 1875
+(the scale may be at the top or in the margin: not looked for). **Not yet looked at:** the plans of the first tile
+repository (Łukom 1766, Zagorowo 1799, Królików 1800, Pambo 1803, Hollring 1804, Pełzucki 1901) and the maps.
+A scale bar often stands above the bottom fifth: crop higher when only the bar shows.
+Colberg 1827 opens turned (`open_turned: true` with `view_rotation: 90`; `make_thumbs.py` turns its thumbnail).
+Restoring after a local `map_pages.py` run: the `warp:` and `sat_warp:` lines of `site/_data/maps.yml` go back to the
+committed ones (the generator nulls them where the tile repositories are absent).
