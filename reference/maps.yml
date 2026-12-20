@@ -526,6 +526,7 @@ maps:
     in_project: true    # tiles published, the editor's marks imported (2026-10-31)
   pelzucki1901:
     cited_as: "Pełzucki 1901"
+    scale: "1:4200"   # printed on both scale bars at the foot (Russian and New Polish measure), read by Claude from the image 2026-12-20 (the editor to confirm)
     year: 1901
     kind: estate
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19

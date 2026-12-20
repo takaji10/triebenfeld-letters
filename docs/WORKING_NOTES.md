@@ -6951,3 +6951,12 @@ A scale bar often stands above the bottom fifth: crop higher when only the bar s
 Colberg 1827 opens turned (`open_turned: true` with `view_rotation: 90`; `make_thumbs.py` turns its thumbnail).
 Restoring after a local `map_pages.py` run: the `warp:` and `sat_warp:` lines of `site/_data/maps.yml` go back to the
 committed ones (the generator nulls them where the tile repositories are absent).
+
+**The first repository's plans (2026-12-20, same method).** Pełzucki 1901 prints two bars at the foot, "Podziałka miary
+rossyjskiej w stosunku jak 1:4200" (in sążnie) and "Podziałka miary nowopolskiej w stosunku jak 1:4200" (in pręty):
+entered as 1:4200. **No ratio, only a bar:** Łukom 1766 (a bar at the top right, 100 to about 4000, no unit written),
+Zagorowo 1799 (a bar of 300 "Rheinl. Ruthen" at the foot), Pambo 1803 (a bar of 200 "Rheinl. Ruthen" under the title
+block): nothing entered, since a ratio would have to be worked out from a unit and the sheet does not state it.
+**Nothing seen:** Królików 1800 (photographed at a slant; the whole sheet looked at once, small print could hide) and
+Hollring 1804. The register's `scale:` stays a printed ratio; a bar-only plan could get a separate field if the
+editor wants the rods shown.
