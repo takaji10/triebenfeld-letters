@@ -6,30 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-56 open: 1 question, 23 decision, 10 task, 14 claude, 8 waiting.
-
-## The bibliography (2026-12-19)
-
-- [ ] **Rule the differences between your bibliography and the records that Claude could not settle** (`t1003-bibliography-differences`, question). Setting your bibliography (the maps, the manuscripts and the printed works) against the
-      entries the site generated from its own records, the two disagreed in about thirty
-      places. Claude settled the ones the repository's own documents decide and applied
-      them on 2026-12-19: the Russian three-verst sheet and the Słupca road map keep
-      your later rulings (1880, "ca. 1890"); Colberg's sheet is now cited in its atlas;
-      Kozłowski's plan of 1861 is AGAD's (its signature 1/402 is AGAD's, and yours says
-      so; the register and the map's page said Poznań); the 1937 note is cited within
-      its column "Z Zagórowa"; the Minakowska pages keep the database's own citation
-      line (Wielka genealogia Minakowskiej, edition of 22.10.2026); Kodeks volume 8
-      stays out (no entry of the holding falls in it); Nr. 1414 keeps the dates of its
-      contents (December 1796 to 1797). The rule for copies is settled (2026-12-20): the
-      date of the contents, and the copy's date in the same note; the entries of
-      53/968/0/-/801 and the Ląd copy-book say so, those of 716 and 782 wait for their
-      copy dates below. What is left below needs the original, the catalogue or your
-      decision. The bibliography page shows the records' version until you rule.
-      - Settled 2026-12-21 on your answers and the catalogue entries (read in the browser): the Białobłoty photomap is 1942; Perthées's Mappa szczególna 1793 (AGAD AK 102); Gilly's atlas 1803 (AGAD 1/402/0/-/6-1, the link you corrected; the Toruń atlas is a different copy and is not cited); Perthées's Trąbczyn sketch "probably October 1791" (Arkadiusz Borek, as you gave it; the work itself is not in the repository); Pfau's title reads "l'Annee 1770"; Pełzucki's 1896 plan is AN-4456/1-5; 53/968/0/-/669 is 1936-1938 and 39/98/0/-/1333 1865-1902; the titles of 801 and 782 are the catalogue's, both copies dated 1930; the Warthegau chapter keeps the four names from your PDF (JSTOR credits no author); the Kodeks volumes 6 to 9 are Państwowe Wydawnictwo Naukowe and 10 and 11 the Poznań Society's press (the holding's description is corrected). Held keeps his brackets: the record already brackets "[Hans von Held]", the Chicago form for an author the title page does not print.
-      - Still open, the short labels: the maps carry the folder's year in their short label and slug ("Perthées 1798", "Gilly 1802", "Bildplan 1944", "Trąbczyn 1790"), though the sheets are dated 1793, 1803, 1942 and 1791. Claude has not changed them: they stand in the gazetteer's map appearances (about 20 files), the maps' notes and the place pages. Rename the short labels (the tile addresses and slugs would stay), or keep them as the folders' names?
-      - Still open, the 1901 plan of Nowy Trąbczyn: your bibliography names Pełzucki as its maker, but no document the site holds names a maker for it. Is it his, and on what ground?
-      Options: Your bibliography is right on the points where you have the original; correct the records / The records are right; leave them / I will rule point by point
-      Concerns: [APŁ 39/98/0/-/1333](/sources/apl399801333/), [APP 53/968/0/-/669](/sources/app539680669/)
+55 open: 23 decision, 10 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
