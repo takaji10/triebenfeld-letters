@@ -257,13 +257,6 @@ tier1:
   sees:
   - slug: tarszewo
     name: Tarszewo
-- slug: garbin
-  name: Garbin
-  name_de: Garbin
-  kind_en: Place
-  kind_de: Ort
-  german: ''
-  historical: true
 - slug: glinianki
   name: Glinianki
   name_de: Glinianki
@@ -844,13 +837,6 @@ tier1:
   kind_de: Weiler
   german: ''
   historical: false
-- slug: przycierz
-  name: Przycierz
-  name_de: Przycierz
-  kind_en: Folwark
-  kind_de: Vorwerk
-  german: ''
-  historical: true
 - slug: pyzdry
   name: Pyzdry
   name_de: Peisern
@@ -1137,13 +1123,6 @@ tier1:
   kind_de: Haulandsiedlung
   german: ''
   historical: true
-- slug: trzcianne
-  name: Trzcianne
-  name_de: Trzcianne
-  kind_en: Field
-  kind_de: Flur
-  german: ''
-  historical: true
 - slug: tumidaj
   name: Tumidaj
   name_de: Tumidaj
@@ -1298,13 +1277,6 @@ tier1:
   kind_de: Örtlichkeit
   german: ''
   historical: false
-- slug: zwierzyniec
-  name: Zwierzyniec
-  name_de: Zwierzyniec
-  kind_en: Folwark
-  kind_de: Vorwerk
-  german: ''
-  historical: true
 tier2:
 - slug: alexandrien
   name: Alexandrien

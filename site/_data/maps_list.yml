@@ -42,7 +42,7 @@
   year: 1770
   kind_en: Regional map
   kind_de: Regionalkarte
-  title: Supplement a la grande Carte de la Pologne qui a paru en 25 l'Anne 1770 a Berlin
+  title: Supplement a la grande Carte de la Pologne qui a paru en 25 l'Annee 1770 a Berlin
   title_en: Supplement to the great Map of Poland that appeared in the year 1770 at Berlin
   title_de: null
   maker: Theodor Philip von Pfau
@@ -56,7 +56,7 @@
   subject: []
 - slug: trabczyn1790
   cited_as: Trąbczyn 1790
-  year: 1790
+  year: 1791
   kind_en: Sketch map
   kind_de: Skizze
   title: Trąbczyn parish sketch (the Geograficzno statystyczne opisanie parafów Królestwa Polskiego w
@@ -75,7 +75,7 @@
   subject: []
 - slug: perthees1798
   cited_as: Perthées 1798
-  year: 1798
+  year: 1793
   kind_en: Regional map
   kind_de: Regionalkarte
   title: Mappa szczególna województwa Kaliskiego zrządzona z innych wielu mapp mieyscowych tak dawniey
@@ -148,7 +148,7 @@
   - lukom
 - slug: gilly1802
   cited_as: Gilly 1802
-  year: 1802
+  year: 1803
   kind_en: Regional map
   kind_de: Regionalkarte
   title: Special Karte von Südpreussen
@@ -283,7 +283,7 @@
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/536-23
   scale: 1:20 000
-  n_places: 25
+  n_places: 21
   thumb: /assets/thumbs/map-kozlowski1861.jpg
   collection: plan
   on_maps_page: true
@@ -660,7 +660,7 @@
   collection: plan
   on_maps_page: false
   subject:
-  - garbin
+  - trabczyn
 - slug: pelzucki1896
   cited_as: Pełzucki 1896
   year: 1896
@@ -674,7 +674,7 @@
     sind, Gouvernement Kalisch, Ujezd Słupca, Gemeinde Tromczyn
   maker: Г. А. Пелзуцкій (G. A. Pełzucki)
   holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
-  reference: AN-4456
+  reference: AN-4456/1-5
   scale: 1:4200
   n_places: 7
   thumb: /assets/thumbs/map-pelzucki1896.jpg
@@ -807,7 +807,7 @@
   title: Odrys pomiaru gruntów kolonii Nowy Trąbczyn w powiecie Słupeckim, guberni Kaliskiej położonych
   title_en: Copy of the survey of the lands of the colony Nowy Trąbczyn in the Słupca poviat, Kalisz Governorate
   title_de: null
-  maker: null
+  maker: Г. А. Пелзуцкій (G. A. Pełzucki)
   holder: Archiwum Państwowe w Łodzi (APŁ)
   reference: 39/98/0/-/10091
   scale: 1:4200
@@ -915,6 +915,23 @@
   collection: map
   on_maps_page: true
   subject: []
+- slug: bildplan1944
+  cited_as: Bildplan 1944
+  year: 1942
+  kind_en: Topographic map
+  kind_de: Topographische Karte
+  title: Bildplan 3973 Białobłoty (Niemieckie fotomapy w cięciu TK25, 1939-1944)
+  title_en: German photomap on the TK25 cut, sheet 3973 Białobłoty
+  title_de: null
+  maker: null
+  holder: null
+  reference: null
+  scale: 1:25 000
+  n_places: 2
+  thumb: /assets/thumbs/map-bildplan1944.jpg
+  collection: map
+  on_maps_page: true
+  subject: []
 - slug: hohensalza1942
   cited_as: Hohensalza 1942
   year: 1942
@@ -929,23 +946,6 @@
   scale: 1:100 000
   n_places: 57
   thumb: /assets/thumbs/map-hohensalza1942.jpg
-  collection: map
-  on_maps_page: true
-  subject: []
-- slug: bildplan1944
-  cited_as: Bildplan 1944
-  year: 1944
-  kind_en: Topographic map
-  kind_de: Topographische Karte
-  title: Bildplan 3973 Białobłoty (Niemieckie fotomapy w cięciu TK25, 1939-1944)
-  title_en: German photomap on the TK25 cut, sheet 3973 Białobłoty
-  title_de: null
-  maker: null
-  holder: null
-  reference: null
-  scale: 1:25 000
-  n_places: 2
-  thumb: /assets/thumbs/map-bildplan1944.jpg
   collection: map
   on_maps_page: true
   subject: []

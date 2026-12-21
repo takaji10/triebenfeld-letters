@@ -1323,7 +1323,7 @@ maps:
     year: 1896
     kind: forest-plan
     collection: plan    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
-    subject: [garbin]    # the gazetteer places the plan shows: it stands on their pages
+    subject: [trabczyn]    # the gazetteer places the plan shows: it stands on their pages (Garbin has no page of its own since 2026-12-21: a pasture of the Trąbczyn estate)
     # Brought in 2026-12-19 at the editor's word, from their folder "Maps to add" (the file is named for the signature,
     # 39_98_0_-_10176). Title, year and unit link are the catalogue's (Szukaj w Archiwach, read 2026-12-19; the unit page itself
     # would not load). The scale, the maker and the orientation are not read yet: the sheet has to be opened for them.

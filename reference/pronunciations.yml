@@ -79,10 +79,6 @@ dziadolina:
   name: Dziadolina
   ipa: dʑadɔˈlina
   checked: true
-garbin:
-  name: Garbin
-  ipa: ˈɡarbin
-  checked: true
 glinianki:
   name: Glinianki
   ipa: ɡliˈɲanki
@@ -307,10 +303,6 @@ przybyslaw:
   name: Przybysław
   ipa: pʂɨˈbɨswaf
   checked: true
-przycierz:
-  name: Przycierz
-  ipa: ˈpʂɨtɕɛʂ
-  checked: true
 pyzdry:
   name: Pyzdry
   ipa: ˈpɨzdrɨ
@@ -431,10 +423,6 @@ trabczynskie-stare-oledry:
   name: Trąbczyńskie Stare Olędry
   ipa: trɔmpˈtʂɨɲskjɛ ˈstarɛ ɔˈlɛndrɨ
   checked: true
-trzcianne:
-  name: Trzcianne
-  ipa: ˈtʂtɕannɛ
-  checked: true
 tumidaj:
   name: Tumidaj
   ipa: tuˈmidaj
@@ -506,8 +494,4 @@ zarobna:
 zbiersk-kolonia:
   name: Zbiersk Kolonia
   ipa: zbjɛrsk kɔˈlɔɲa
-  checked: true
-zwierzyniec:
-  name: Zwierzyniec
-  ipa: zvjɛˈʐɨɲɛts
   checked: true

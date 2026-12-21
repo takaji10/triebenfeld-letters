@@ -12,7 +12,8 @@ positions:
   lon: 17.878643
   lat: 52.105087
 - label: kozlowski1861-007
-  place: garbin
+  place: trabczyn
+  feature: true
   lon: 17.961667
   lat: 52.115342
 - label: kozlowski1861-009
@@ -36,11 +37,13 @@ positions:
   lon: 17.921877
   lat: 52.107611
 - label: kozlowski1861-019
-  place: przycierz
+  place: trabczyn
+  feature: true
   lon: 17.975622
   lat: 52.144524
 - label: kozlowski1861-021
-  place: trzcianne
+  place: trabczyn
+  feature: true
   lon: 17.921336
   lat: 52.130967
 - label: kozlowski1861-023
@@ -52,7 +55,8 @@ positions:
   lon: 17.912215
   lat: 52.123838
 - label: kozlowski1861-027
-  place: zwierzyniec
+  place: trabczyn
+  feature: true
   lon: 17.994063
   lat: 52.122153
 - label: kozlowski1861-030

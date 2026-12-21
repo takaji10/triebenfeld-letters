@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village east of Trąbczyn. In 1775, Podbiel and the nearby village of Szetlew were mentioned as being owned by Jan Nepomucen Zakrzewski, the son of Marianna Prusimska who was sister to Paweł and Antoni Prusimski, owners of the Trąbczyn estate in the 18th century.[^59] Depicted as a folwark on [Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %}). Nazwy miejscowe Polski traces the name through medieval forms *Polyebyele* (1445), *Podbiele* (1579) and *Podbyelye* (1511-23), from the prepositional phrase *podle bieli* 'by the wet marsh'.[^60]
+Village east of Trąbczyn. In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother as holding Podbiel and part of the nearby village of Szetlew; he was the son of Marianna Prusimska who was sister to Paweł and Antoni Prusimski, owners of the Trąbczyn estate in the 18th century.[^59] Depicted as a folwark on [Wreschen 1901]({% endraw %}{{ '/maps/wreschen1901/' | relative_url }}{% raw %}). Nazwy miejscowe Polski traces the name through medieval forms *Polyebyele* (1445), *Podbiele* (1579) and *Podbyelye* (1511-23), from the prepositional phrase *podle bieli* 'by the wet marsh'.[^60]
 
 [^59]: [APP, Konin Gr.145, fol. 659.]({% endraw %}{{ '/documents/app53170koningr145/1/#p10' | relative_url }}{% raw %})
 

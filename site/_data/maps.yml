@@ -2744,7 +2744,7 @@ bildplan1944:
   title_de: null
   maker: null
   scale: 1:25 000
-  year: 1944
+  year: 1942
   kind: topographic
   kind_en: Topographic map
   kind_de: Topographische Karte
@@ -5180,10 +5180,10 @@ garbin1896:
   collection: plan
   on_maps_page: false
   subject:
-  - garbin
+  - trabczyn
   subject_places:
-  - slug: garbin
-    name: Garbin
+  - slug: trabczyn
+    name: Trąbczyn
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10176
   url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29773766
@@ -5207,7 +5207,7 @@ gilly1802:
   title_de: null
   maker: David Gilly
   scale: null
-  year: 1802
+  year: 1803
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
@@ -8601,7 +8601,7 @@ kozlowski1861:
   height: 12140
   rms_m: 5.77
   n_labels: 36
-  n_places: 25
+  n_places: 21
   labels:
   - id: kozlowski1861-003
     role: place
@@ -8657,14 +8657,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-007
     role: place
-    place: garbin
-    place_name: Garbin
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Garbin
     shows: field
     shows_en: Field
     shows_de: Flur
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -8675,7 +8675,7 @@ kozlowski1861:
     lat: 52.115342
     lon: 17.961667
     refs: []
-    sort_name: Garbin
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -8813,14 +8813,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-019
     role: place
-    place: przycierz
-    place_name: Przycierz
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Przycierz
     shows: folwark
     shows_en: Folwark
     shows_de: Vorwerk
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -8831,7 +8831,7 @@ kozlowski1861:
     lat: 52.144524
     lon: 17.975622
     refs: []
-    sort_name: Przycierz
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -8839,14 +8839,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-021
     role: place
-    place: trzcianne
-    place_name: Trzcianne
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Trzcianne
     shows: field
     shows_en: Field
     shows_de: Flur
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -8857,7 +8857,7 @@ kozlowski1861:
     lat: 52.130967
     lon: 17.921336
     refs: []
-    sort_name: Trzcianne
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -8917,14 +8917,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-027
     role: place
-    place: zwierzyniec
-    place_name: Zwierzyniec
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Zwierzyniec
     shows: folwark
     shows_en: Folwark
     shows_de: Vorwerk
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -8935,7 +8935,7 @@ kozlowski1861:
     lat: 52.122153
     lon: 17.994063
     refs: []
-    sort_name: Zwierzyniec
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -14524,7 +14524,7 @@ pelzucki1896:
   - slug: lazinskie-oledry
     name: Łazińskie Olędry
   holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
-  reference: AN-4456
+  reference: AN-4456/1-5
   url: null
   tiles: https://takaji10.github.io/triebenfeld-maps/pelzucki1896/info.json
   warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=pelzucki1896
@@ -19716,7 +19716,7 @@ pelzucki1901:
   title: Odrys pomiaru gruntów kolonii Nowy Trąbczyn w powiecie Słupeckim, guberni Kaliskiej położonych
   title_en: Copy of the survey of the lands of the colony Nowy Trąbczyn in the Słupca poviat, Kalisz Governorate
   title_de: null
-  maker: null
+  maker: Г. А. Пелзуцкій (G. A. Pełzucki)
   scale: 1:4200
   year: 1901
   kind: estate
@@ -19832,7 +19832,7 @@ perthees1798:
   title_de: null
   maker: Karol de Perthées
   scale: null
-  year: 1798
+  year: 1793
   kind: regional
   kind_en: Regional map
   kind_de: Regionalkarte
@@ -26456,7 +26456,7 @@ trabczyn1790:
   title_de: null
   maker: Karol de Perthées
   scale: null
-  year: 1790
+  year: 1791
   kind: sketch
   kind_en: Sketch map
   kind_de: Skizze
@@ -31306,7 +31306,7 @@ trojwiorstowkiloc:
 vonpfau1770:
   slug: vonpfau1770
   cited_as: von Pfau 1770
-  title: Supplement a la grande Carte de la Pologne qui a paru en 25 l'Anne 1770 a Berlin
+  title: Supplement a la grande Carte de la Pologne qui a paru en 25 l'Annee 1770 a Berlin
   title_en: Supplement to the great Map of Poland that appeared in the year 1770 at Berlin
   title_de: null
   maker: Theodor Philip von Pfau

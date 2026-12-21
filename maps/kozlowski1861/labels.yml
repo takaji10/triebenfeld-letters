@@ -46,7 +46,7 @@ labels:
   skipped: null
 - id: kozlowski1861-007
   role: null
-  place: garbin
+  place: trabczyn
   new_place: null
   form: Garbin
   point: [8764, 6431]
@@ -62,6 +62,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-009
   role: null
   place: laski
@@ -154,7 +155,7 @@ labels:
   skipped: null
 - id: kozlowski1861-019
   role: null
-  place: przycierz
+  place: trabczyn
   new_place: null
   form: Przycierz
   point: [9921, 2589]
@@ -170,9 +171,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-021
   role: null
-  place: trzcianne
+  place: trabczyn
   new_place: null
   form: Trzcianne
   point: [5489, 4353]
@@ -188,6 +190,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-023
   role: null
   place: wielki-bor-obreb
@@ -226,7 +229,7 @@ labels:
   skipped: null
 - id: kozlowski1861-027
   role: null
-  place: zwierzyniec
+  place: trabczyn
   new_place: null
   form: Zwierzyniec
   point: [11408, 5547]
@@ -242,6 +245,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-030
   role: null
   place: szetlewek

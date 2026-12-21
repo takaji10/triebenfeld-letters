@@ -25,6 +25,9 @@ hits_docs_count: 261
 <div class="place-desc" lang="en" markdown="1">
 
 Village southeast of Zagórów. First mentioned as *Trampczino* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^81] Trąbczyn (*Trupcino*) was given to Count Nicholas, treasurer of Ląd in 1276 by Duke Bolesław V the Chaste after the former owner Count Ianchoni, son of Simon, died without an heir.[^82] Nicholas was granted permission to lease Trąbczyn (*Tropcssino*) by Przemysł II in 1284.[^83] Trąbczyn was owned by the brothers Johannis and Przedpełk, and Andreas in 1346.[^84] The village was also mentioned in 1399 (as *Trambczyno*) when the Archbishop of Gniezno ruled that the tithing of a portion of crops from Trąbczyn were to be given to Ląd Abbey, instead of to the village’s rector Johannes.[^85] The Geographical Dictionary of the Kingdom of Poland in 1892 stated that Trąbczyn had a wooden parish church, an elementary school, a post office, distilleries, an oil mill, a brickyard, and a windmill.[^86] In the early 20th century, Trąbczyn was surrounded by a folwark with the same name as the town ([Pełzucki 1901]({% endraw %}{{ '/de/karten/pelzucki1901/' | relative_url }}{% raw %})). Renamed to *Drommin* during Nazi Germany occupation ([Hohensalza 1942]({% endraw %}{{ '/de/karten/hohensalza1942/' | relative_url }}{% raw %})) and was part of *Amtsbezirk (District) Drommin*.[^87] *Trąmbczino* ([Blaeu 1665]({% endraw %}{{ '/de/karten/blaeu1665/' | relative_url }}{% raw %})); *Trompzin* ([von Pfau 1770]({% endraw %}{{ '/de/karten/vonpfau1770/' | relative_url }}{% raw %})); *Trąpczin* ([Perthées 1798]({% endraw %}{{ '/de/karten/perthees1798/' | relative_url }}{% raw %})); with a windmill and chapel/church ([Gilly 1802]({% endraw %}{{ '/de/karten/gilly1802/' | relative_url }}{% raw %})).
+The maps of the estate label several of its pastures only by a description of the land, and none has an entry of its own: *Trzcianne* (reed-grown ground), north of Osiny on Kozłowski's plan of 1861; *Błota* (marshes); *Błonie* (a level common meadow used for grazing); *Moczydło* or *Moczyła* (wet ground); *Stawki* (small ponds); *Garbin* (below); and a place called *Zimne błotko* ("the cold little marsh").[^89]
+*Garbin* is west of Stanisławów. Listed as a village in the Geographical Dictionary of the Kingdom of Poland in 1881.[^88] Only one map noted this feature, as a field ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})).
+Two [folwarks]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) of the estate stand on Kozłowski's plan of 1861 as features of Trąbczyn: *Przycierz*, east of Trąbczyn, and *Zwierzyniec*, east of Szetlewek. A *zwierzyniec* is a large park, or part of a forest, fenced for keeping game such as deer, roe and elk.[^89] The meaning of *Przycierz* is not known.
 
 [^81]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
@@ -39,6 +42,10 @@ Village southeast of Zagórów. First mentioned as *Trampczino* in a 1240 docume
 [^86]: [“Trąbczyn,” *Słownik geograficzny*, 12:448–449.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_XII/448)
 
 [^87]: [Jehke.](https://www.territorial.de/wart//konin/drommin.htm)
+
+[^88]: [“Garbin,” *Słownik geograficzny*, 2:484.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/484)
+
+[^89]: Arct, “Błonie,” “Błoto,” “Stawek,” “Zwierzyniec”.
 
 </div>
 {% endraw %}
