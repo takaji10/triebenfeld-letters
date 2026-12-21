@@ -24,15 +24,13 @@ hits_docs_count: 7
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southeast of Łazy. First mentioned as *Szetlevo* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^70] Mentioned in a 1261 document as “*Szethowo cum cocis”* (Latin for “Szetlewo with cooks,” also mentioned as such in 1280[^71]) where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages.[^72] The most recent version of the mill was built circa 1910-1912 by W. Hauke and ceased operations in 1979.[^74] In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding part of Szetlew and the nearby village of Podbiel.[^75] *Szetlewo* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})).
+Village southeast of Łazy. First mentioned as *Szetlevo* in a 1240 document where Archbishop Fulco of Gniezno conferred the tithes from seven villages to Ląd Abbey.[^70] Mentioned in a 1261 document as “*Szethowo cum cocis”* (Latin for “Szetlewo with cooks,” also mentioned as such in 1280[^71]) where Prince Bolesław the Pious confirmed the earlier 1145 founding privilege for a monastery at Ląd made by Mieszko III and donated additional villages.[^72] In 1775, the boundary decree mentioned Jan Nepomucen Zakrzewski and his mother Franciszka, wife of the land judge of Kalisz, as holding part of Szetlew and the nearby village of Podbiel.[^75] *Szetlewo* ([Perthées 1798]({% endraw %}{{ '/maps/perthees1798/' | relative_url }}{% raw %})).
 
 [^70]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
 [^71]: [*KDW*, vol. 6, no. 27.]({% endraw %}{{ '/documents/kdw/6/' | relative_url }}{% raw %})
 
 [^72]: [*KDW*, vol. 1, no. 393.]({% endraw %}{{ '/documents/kdw/4/' | relative_url }}{% raw %})
-
-[^74]: [Wikimapia, "Młyn w Szetlewku," https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku, accessed 6 June 2026.](https://wikimapia.org/22360753/pl/M%C5%82yn-w-Szetlewku)
 
 [^75]: [APP, Konin Gr.145, fol. 659.]({% endraw %}{{ '/documents/app53170koningr145/1/#p10' | relative_url }}{% raw %})
 

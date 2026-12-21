@@ -10,7 +10,9 @@ The closing check of `docs/DISCREPANCY_PLAN.md`: the Miączyński page read for 
 against the documents. English corrected in the descriptions of Nr. 12366, Nr. 4680, Nr. 12765, Nr. 1413 and Nr. 3705, the
 Prusimski era page, Michalina's biography and tree entry, and three gazetteer entries (Martin Hunt's return on 28 November
 1782; Emilienheim renamed 1892 in the name list). The register's published findings are marked so. Five statements of the gazetteer were
-corrected at the editor's word the same day (t1009): `podbiel`, `szetlew`, `szetlewek`, `lusnie-oledry`, `wrabczyn`, `adamierz`. The German pages are not changed (t987).
+corrected at the editor's word the same day (t1009): `podbiel`, `szetlew`, `szetlewek`, `lusnie-oledry`, `wrabczyn`, `adamierz`. The mill of W. Hauke moved from `szetlew` to `szetlewek`,
+whose mill its source describes. Poznań Gr.1181, leaf 161: "Joanna Nepomucen" is "Joanne Nepomuceno" on the scan, Kazimierz
+Zakrzewski's son Jan Nepomucen and not a daughter; text, English, person entry and biography corrected. The German pages are not changed (t987).
 
 ## 2026-12-21: the hygiene gate, nine gazetteer entries, three glossary entries
 

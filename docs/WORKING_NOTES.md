@@ -6681,6 +6681,9 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   repositories are not beside this one there, so it writes `null` for every `warp.html` address in
   `site/_data/maps.yml`, and `verify_site.py` still passes. After running it in the cloud, look at the diff and
   put the file back (`git checkout -- site/_data/maps.yml`) unless a map was changed.
+- **An unlikely person in the English is a reason to open the scan** (2026-12-21): Poznań Gr.1181 had a woman judge,
+  "Joanna Nepomucena", among a list of sons. The scan reads "Joanne Nepomuceno", an ablative: in a list of parties
+  every name stands in one case, so a name that breaks the case of its neighbours is probably misread.
 - **Before running "the next stage" of a plan, check that there is one** (2026-12-21): t970 still said the rest
   waited when stages 2 to 6 were done. A stage that finishes a to-do's work updates or closes the item, the
   plan's opening lines and the register's `status:` in the same sitting.

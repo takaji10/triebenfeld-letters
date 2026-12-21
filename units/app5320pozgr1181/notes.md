@@ -335,3 +335,10 @@ All sixteen rows answered; applied by `intake/scan_check_g3_sheet.json`. Taken: 
 readings: "ad prostandum", "prostita[?] Judiciorum", "consuite~[?]", "eisdem[?]" (for "eunden"), "cuique[?]"
 (for "auque"); the [?] stands where they were not sure. Left as transcribed: "simil~r[que?]",
 "provenient[?]" (the editor cannot tell) and "in uni originali" (as it looks). The English follows (six places).
+
+## Jan Nepomucen Zakrzewski (2026-12-21)
+
+Leaf 161 reads "Joanne Nepomuceno", not "Joanna Nepomucen": the first of the three sons of Kazimierz Zakrzewski
+(Jan Nepomucen, judge of the castle court of Radziejów; Ignacy; Ludwik), all in the ablative. Corrected in the
+text, the English and the Zakrzewski entry at the editor's word. He is not the Jan Nepomucen Zakrzewski who held
+Podbiel in 1775: that man's mother was Franciszka, wife of the land judge of Kalisz (Konin Gr.145).

@@ -1021,3 +1021,21 @@ corrections:
 - {pad: app5314550221-002, page: 1, find: "the honourable and noble lords Jan", replace: "the honourable and noble lords", why: "the copyist wrote \"Joan-\" at the foot with the catchword \"nes\" below it, and the next page begins with the whole name \"Joannes\"; the English said it twice (image, 2026-12-17)"}
 
 # Nr. 12765 document 1: the office's marks and Stägemann's reply (2026-12-17)
+- pad: app5320pozgr1181-001
+  page: 1
+  find: 'parent of Joanna
+
+    Nepomucena, judge castellany'
+  replace: 'the
+
+    father, to Jan Nepomucen, judge castellany'
+  why: 'Parenti Joanne Nepomuceno ... Filiis: a son, not a daughter (read on the scan, 2026-12-21)'
+- pad: app5320pozgr1181-001
+  page: 1
+  find: 'of Brześć in Kujawy, sons of
+
+    Zakrzewski, the actors'
+  replace: 'of Brześć in Kujawy, his sons, the
+
+    Zakrzewskis, the actors'
+  why: 'Filiis Zakrzewskie actoribus: the three are the sons of Kazimierz (2026-12-21)'
