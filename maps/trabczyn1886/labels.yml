@@ -266,7 +266,7 @@ labels:
   printed: true
 - id: trabczyn1886-030
   role: place
-  place: noga
+  place: trabczyn
   new_place: null
   form: Okręg III Noga
   point: [3126, 4462]
@@ -282,10 +282,11 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-032
   role: place
-  place: null
-  new_place: Osiny Okręg
+  place: trabczyn
+  new_place: null
   form: 1 Okręg Osiny
   point: [2907, 3440]
   trace:
@@ -300,9 +301,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-034
   role: place
-  place: wlodzimirow-obreb
+  place: trabczyn
   new_place: null
   form: Obręb Włodzimirow
   point: [2882, 3182]
@@ -318,10 +320,11 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-036
   role: place
-  place: null
-  new_place: Grabina Okręg
+  place: trabczyn
+  new_place: null
   form: Okręg II Grabina
   point: [2768, 2461]
   trace:
@@ -336,9 +339,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-038
   role: place
-  place: wielki-bor-obreb
+  place: trabczyn
   new_place: null
   form: Obręb Wielki bór
   point: [1373, 5924]
@@ -354,10 +358,11 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-040
   role: place
-  place: null
-  new_place: Studzienka Okręg
+  place: trabczyn
+  new_place: null
   form: Okręg II Studzienka
   point: [1020, 6116]
   trace:
@@ -372,9 +377,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-042
   role: place
-  place: wypalanki
+  place: trabczyn
   new_place: null
   form: Okreg I Wypalonki
   point: [1895, 6094]
@@ -390,6 +396,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-044
   role: place
   place: dziadolina
@@ -428,7 +435,7 @@ labels:
   skipped: null
 - id: trabczyn1886-048
   role: place
-  place: wlodzimirow-obreb
+  place: trabczyn
   new_place: null
   form: Obręb Włodzimirow
   point: [5710, 3485]
@@ -444,10 +451,11 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-050
   role: place
-  place: null
-  new_place: Garbinek Okręg
+  place: trabczyn
+  new_place: null
   form: Okręg III Garbinek
   point: [5735, 3590]
   trace:
@@ -462,6 +470,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: trabczyn1886-054
   role: place
   place: trabczyn
@@ -501,8 +510,8 @@ labels:
   skipped: null
 - id: trabczyn1886-060
   role: place
-  place: null
-  new_place: Trąbczyn F
+  place: trabczyn-f
+  new_place: null
   form: F
   point: [7899, 3459]
   trace: null

@@ -16,7 +16,8 @@ positions:
   lon: 17.879664
   lat: 52.097018
 - label: pelzucki1896-008
-  place: wielki-bor-obreb
+  place: trabczyn
+  feature: true
   lon: 17.914753
   lat: 52.088393
 - label: pelzucki1896-010

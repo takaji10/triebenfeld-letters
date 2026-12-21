@@ -20,7 +20,9 @@ text_en: 'Village southeast of Zagórów. First mentioned as *Trampczino* in a 1
 
   *Garbin* is west of Stanisławów. Listed as a village in the Geographical Dictionary of the Kingdom of Poland in 1881.[^88] Only one map noted this feature, as a field (Kozłowski 1861).
 
-  Two [folwarks](/glossary/#vorwerk) of the estate stand on Kozłowski''s plan of 1861 as features of Trąbczyn: *Przycierz*, east of Trąbczyn, and *Zwierzyniec*, east of Szetlewek. A *zwierzyniec* is a large park, or part of a forest, fenced for keeping game such as deer, roe and elk.[^89] The meaning of *Przycierz* is not known.'
+  Two [folwarks](/glossary/#vorwerk) of the estate stand on Kozłowski''s plan of 1861 as features of Trąbczyn: *Przycierz*, east of Trąbczyn, and *Zwierzyniec*, east of Szetlewek. A *zwierzyniec* is a large park, or part of a forest, fenced for keeping game such as deer, roe and elk.[^89] The meaning of *Przycierz* is not known.
+
+  The estate''s forests were divided into precincts (*obręb*), each of three numbered districts (*okręg*), and the maps label them as features of Trąbczyn. East of Włodzimirów lies the Włodzimirów precinct, with the districts of Osiny (I), Grabina (II) and Garbinek, spelled *Garbinck* on Kozłowski''s plan of 1861 (III); southwest of Łazińsk Pierwszy lies the Wielki-Bór precinct, with Wypalanki (I), Studzienka (II) and Noga (III). The numbers are those of the plan of 1886 (Trąbczyn 1886).'
 names:
 - form: Trąbczyn
   year: null
@@ -260,6 +262,96 @@ maps:
   note: null
   label: trabczyn1886-101
   feature: cemetery
+- map: kozlowski1861
+  form: Wielki-Bór Obręb
+  note: null
+  label: kozlowski1861-023
+  feature: forest
+- map: kozlowski1861
+  form: Włodzimirow Obręb
+  note: null
+  label: kozlowski1861-025
+  feature: forest
+- map: kozlowski1861
+  form: Osiny Okręg
+  note: null
+  label: kozlowski1861-049
+  feature: forest
+- map: kozlowski1861
+  form: Grabina Okręg
+  note: null
+  label: kozlowski1861-051
+  feature: forest
+- map: kozlowski1861
+  form: Studzienka Okręg
+  note: null
+  label: kozlowski1861-055
+  feature: forest
+- map: kozlowski1861
+  form: Wypalanki Okręg
+  note: null
+  label: kozlowski1861-057
+  feature: forest
+- map: kozlowski1861
+  form: Noga Okręg
+  note: null
+  label: kozlowski1861-061
+  feature: forest
+- map: kozlowski1861
+  form: Garbinck Okręg
+  note: null
+  label: kozlowski1861-063
+  feature: forest
+- map: pelzucki1896
+  form: Выпаліонки
+  note: null
+  label: pelzucki1896-008
+  feature: forest
+- map: trabczyn1886
+  form: Okręg III Noga
+  note: null
+  label: trabczyn1886-030
+  feature: forest
+- map: trabczyn1886
+  form: 1 Okręg Osiny
+  note: null
+  label: trabczyn1886-032
+  feature: forest
+- map: trabczyn1886
+  form: Obręb Włodzimirow
+  note: null
+  label: trabczyn1886-034
+  feature: forest
+- map: trabczyn1886
+  form: Okręg II Grabina
+  note: null
+  label: trabczyn1886-036
+  feature: forest
+- map: trabczyn1886
+  form: Obręb Wielki bór
+  note: null
+  label: trabczyn1886-038
+  feature: forest
+- map: trabczyn1886
+  form: Okręg II Studzienka
+  note: null
+  label: trabczyn1886-040
+  feature: forest
+- map: trabczyn1886
+  form: Okreg I Wypalonki
+  note: null
+  label: trabczyn1886-042
+  feature: forest
+- map: trabczyn1886
+  form: Obręb Włodzimirow
+  note: null
+  label: trabczyn1886-048
+  feature: forest
+- map: trabczyn1886
+  form: Okręg III Garbinek
+  note: null
+  label: trabczyn1886-050
+  feature: unknown
 footnotes:
 - n: 81
   text: Zakrzewski, vol. 1, No. 222

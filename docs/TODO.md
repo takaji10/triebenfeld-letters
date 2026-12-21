@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-55 open: 1 question, 23 decision, 9 task, 14 claude, 8 waiting.
+54 open: 23 decision, 9 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
@@ -580,15 +580,3 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       1876 (koszelewskalaka1876) and Łazińsk 1876 (lazinsk1876, the one the editor wants
       on the main Maps page, so the first to do). Nothing is to be done now: it waits
       for the editor's word.
-
-## Maps (2026-12-21)
-
-- [ ] **Is the Trąbczyn F of the 1886 plan the Trąbczyn F the gazetteer already has?** (`t1006-trabczyn-f-same-as-1901`, question). The 1886 plan letters six areas of the estate A to F, and its table assigns F to the
-      folwark of Szetlewek. On that sheet you marked the F as a new place. The gazetteer
-      already has a Trąbczyn F, taken from the 1901 plan (Pełzucki 1901, the Cyrillic
-      Ф), described as a locale bordering the southern part of Trąbczyn, with its text
-      still saying "likely created after the parcelling in the late 19th century".
-      Claude has not touched either: A and E are new entries and B, C and D now say they
-      were created from their folwarks' land before the peasant reform, but F waits on
-      your answer, because the two descriptions do not agree on where F lies.
-      Options: The same area; link the 1886 label to the existing Trąbczyn F and rewrite its text / A different area; keep two entries / I will rule it myself

@@ -193,7 +193,7 @@ labels:
   feature: true
 - id: kozlowski1861-023
   role: null
-  place: wielki-bor-obreb
+  place: trabczyn
   new_place: null
   form: Wielki-Bór Obręb
   point: [2774, 9833]
@@ -209,9 +209,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-025
   role: null
-  place: wlodzimirow-obreb
+  place: trabczyn
   new_place: null
   form: Włodzimirow Obręb
   point: [4741, 5289]
@@ -227,6 +228,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-027
   role: null
   place: trabczyn
@@ -392,7 +394,7 @@ labels:
   skipped: null
 - id: kozlowski1861-049
   role: null
-  place: wlodzimirow-obreb
+  place: trabczyn
   new_place: null
   form: Osiny Okręg
   point: [5076, 6029]
@@ -408,9 +410,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-051
   role: null
-  place: wlodzimirow-obreb
+  place: trabczyn
   new_place: null
   form: Grabina Okręg
   point: [4232, 5354]
@@ -426,6 +429,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-053
   role: null
   place: huta-trabczynska
@@ -446,7 +450,7 @@ labels:
   skipped: null
 - id: kozlowski1861-055
   role: null
-  place: wielki-bor-obreb
+  place: trabczyn
   new_place: null
   form: Studzienka Okręg
   point: [1930, 9881]
@@ -462,9 +466,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-057
   role: null
-  place: wielki-bor-obreb
+  place: trabczyn
   new_place: null
   form: Wypalanki Okręg
   point: [3566, 10046]
@@ -480,6 +485,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-059
   role: null
   place: wlodzimirow
@@ -500,7 +506,7 @@ labels:
   skipped: null
 - id: kozlowski1861-061
   role: null
-  place: wielki-bor-obreb
+  place: trabczyn
   new_place: null
   form: Noga Okręg
   point: [7133, 9445]
@@ -516,9 +522,10 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-063
   role: null
-  place: wlodzimirow-obreb
+  place: trabczyn
   new_place: null
   form: Garbinck Okręg
   point: [9441, 5926]
@@ -534,6 +541,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-065
   role: null
   place: mariantow

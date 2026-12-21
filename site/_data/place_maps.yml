@@ -8743,20 +8743,6 @@ noga:
     label: kozlowski1861-017
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-017.jpg
     refs: []
-  - map: trabczyn1886
-    cited_as: Trąbczyn 1886
-    year: 1886
-    in_project: false
-    form: Okręg III Noga
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trabczyn1886-030
-    crop: null
-    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -14415,6 +14401,244 @@ trabczyn:
     label: trabczyn1886-088
     crop: null
     refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Wielki-Bór Obręb
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-023
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-023.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Włodzimirow Obręb
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-025
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-025.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Osiny Okręg
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-049
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-049.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Grabina Okręg
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-051
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-051.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Studzienka Okręg
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-055
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-055.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Wypalanki Okręg
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-057
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-057.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Noga Okręg
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-061
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-061.jpg
+    refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Garbinck Okręg
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-063
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-063.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Okręg III Noga
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-030
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: 1 Okręg Osiny
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-032
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Obręb Włodzimirow
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-034
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Okręg II Grabina
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-036
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Obręb Wielki bór
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-038
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Okręg II Studzienka
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-040
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Okreg I Wypalonki
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-042
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Obręb Włodzimirow
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-048
+    crop: null
+    refs: []
+  - map: pelzucki1896
+    cited_as: Pełzucki 1896
+    year: 1896
+    in_project: true
+    form: Выпаліонки
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: pelzucki1896-008
+    crop: /assets/maps/crops/pelzucki1896/pelzucki1896-008.jpg
+    refs: []
   - map: richter1843
     cited_as: Richter 1843
     year: 1843
@@ -14503,6 +14727,20 @@ trabczyn:
     cited_as: Trąbczyn 1886
     year: 1886
     in_project: false
+    form: Okręg III Garbinek
+    feature: unknown
+    feature_en: Unknown
+    feature_de: Unbekannt
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-050
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
     form: Zimne błotko
     feature: water
     feature_en: Water
@@ -14584,6 +14822,9 @@ trabczyn:
   - kind: field
     en: Field
     de: Flur
+  - kind: forest
+    en: Forest
+    de: Wald
 trabczyn-a:
   appearances:
   - map: trabczyn1886
@@ -14745,6 +14986,20 @@ trabczyn-e:
   features: []
 trabczyn-f:
   appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: F
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-060
+    crop: null
+    refs: []
   - map: pelzucki1901
     cited_as: Pełzucki 1901
     year: 1901
@@ -14894,100 +15149,6 @@ trabczynskie-stare-oledry:
   - map: gilly1802
     cited_as: Gilly 1802
     label: gilly1802-068
-  features: []
-wielki-bor-obreb:
-  appearances:
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: null
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: Only one map noted this feature
-    note_de: null
-    label: kozlowski1861-023
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-023.jpg
-    refs: []
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: Studzienka Okręg
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: A district (okręg) of the precinct
-    note_de: null
-    label: kozlowski1861-055
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-055.jpg
-    refs: []
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: Wypalanki Okręg
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: A district (okręg) of the precinct
-    note_de: null
-    label: kozlowski1861-057
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-057.jpg
-    refs: []
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: Noga Okręg
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: A district (okręg) of the precinct
-    note_de: null
-    label: kozlowski1861-061
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-061.jpg
-    refs: []
-  - map: trabczyn1886
-    cited_as: Trąbczyn 1886
-    year: 1886
-    in_project: false
-    form: Obręb Wielki bór
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trabczyn1886-038
-    crop: null
-    refs: []
-  - map: pelzucki1896
-    cited_as: Pełzucki 1896
-    year: 1896
-    in_project: true
-    form: Выпаліонки
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: pelzucki1896-008
-    crop: /assets/maps/crops/pelzucki1896/pelzucki1896-008.jpg
-    refs: []
-  maps_on_site:
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    label: kozlowski1861-023
-  - map: pelzucki1896
-    cited_as: Pełzucki 1896
-    label: pelzucki1896-008
   features: []
 wincentowo:
   appearances:
@@ -15262,97 +15423,6 @@ wlodzimirow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-051
-  features: []
-wlodzimirow-obreb:
-  appearances:
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: null
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: Only one map noted this feature
-    note_de: null
-    label: kozlowski1861-025
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-025.jpg
-    refs: []
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: Osiny Okręg
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: A district (okręg) of the precinct
-    note_de: null
-    label: kozlowski1861-049
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-049.jpg
-    refs: []
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: Grabina Okręg
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: A district (okręg) of the precinct
-    note_de: null
-    label: kozlowski1861-051
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-051.jpg
-    refs: []
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: Garbinck Okręg
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: A district (okręg) of the precinct
-    note_de: null
-    label: kozlowski1861-063
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-063.jpg
-    refs: []
-  - map: trabczyn1886
-    cited_as: Trąbczyn 1886
-    year: 1886
-    in_project: false
-    form: Obręb Włodzimirow
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trabczyn1886-034
-    crop: null
-    refs: []
-  - map: trabczyn1886
-    cited_as: Trąbczyn 1886
-    year: 1886
-    in_project: false
-    form: Obręb Włodzimirow
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trabczyn1886-048
-    crop: null
-    refs: []
-  maps_on_site:
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    label: kozlowski1861-025
   features: []
 wrabczyn:
   appearances:
@@ -16598,24 +16668,6 @@ wymyslow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-113
-  features: []
-wypalanki:
-  appearances:
-  - map: trabczyn1886
-    cited_as: Trąbczyn 1886
-    year: 1886
-    in_project: false
-    form: Okreg I Wypalonki
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: trabczyn1886-042
-    crop: null
-    refs: []
-  maps_on_site: []
   features: []
 zagorow-forest:
   appearances:

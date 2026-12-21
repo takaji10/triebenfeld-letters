@@ -63,7 +63,7 @@ labels:
   skipped: null
 - id: pelzucki1896-008
   role: place
-  place: wielki-bor-obreb
+  place: trabczyn
   new_place: null
   form: Выпаліонки
   point: [9934, 13576]
@@ -79,6 +79,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: pelzucki1896-010
   role: place
   place: trabczynskie-nowe-oledry

@@ -1158,13 +1158,6 @@ tier1:
   kind_de: Siedlung
   german: ''
   historical: true
-- slug: wielki-bor-obreb
-  name: Wielki-Bór Obręb
-  name_de: Wielki-Bór Obręb
-  kind_en: Forest precinct
-  kind_de: Forstrevier
-  german: ''
-  historical: true
 - slug: wincentowo
   name: Wincentowo
   name_de: Wincentowo
@@ -1172,13 +1165,6 @@ tier1:
   kind_de: Dorf
   german: ''
   historical: false
-- slug: wlodzimirow-obreb
-  name: Włodzimirow Obręb
-  name_de: Włodzimirow Obręb
-  kind_en: Forest precinct
-  kind_de: Forstrevier
-  german: ''
-  historical: true
 - slug: wlodzimirow
   name: Włodzimirów
   name_de: Włodzimirów

@@ -7017,3 +7017,9 @@ it belongs to. When an entry is removed, check `subject:` in reference/maps.yml,
 the labels that point at it (the importer treats the saved file as final, so patch a copy). `pipeline/verify_site.py` also reads the built site:
 run Jekyll before it. A new map stays `in_project: false` until `main` is pushed.
 
+
+Forest precincts and districts (obręb, okręg) are features of the estate's place too (the editor, 2026-12-21): the entries for the two precincts were removed,
+the Trąbczyn page tells them in a paragraph, and every label that stood under them (1861, 1886, Pełzucki 1896) is a forest feature of Trąbczyn. The
+importer does not remove a label's old map item from a gazetteer entry when the label is re-pointed; drop it by hand. A georeference from the editor's
+.kml (a MapWarper number) replaces the fit from their marks: set `mapwarper:`, run mapwarper.py, and list the place marks in georef.yml's `exclude_marks`.
+Płociczne Moczydła is not Trąbczyn's and is left alone.

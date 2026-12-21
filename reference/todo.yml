@@ -1021,24 +1021,12 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t1006-trabczyn-f-same-as-1901
-  group: Maps (2026-12-21)
-  title: Is the Trąbczyn F of the 1886 plan the Trąbczyn F the gazetteer already has?
-  kind: question
-  text: >-
-    The 1886 plan letters six areas of the estate A to F, and its table assigns F to the folwark of Szetlewek. On that sheet you marked
-    the F as a new place. The gazetteer already has a Trąbczyn F, taken from the 1901 plan (Pełzucki 1901, the Cyrillic Ф), described as a
-    locale bordering the southern part of Trąbczyn, with its text still saying "likely created after the parcelling in the late 19th
-    century". Claude has not touched either: A and E are new entries and B, C and D now say they were created from their folwarks' land
-    before the peasant reform, but F waits on your answer, because the two descriptions do not agree on where F lies.
-  options:
-  - The same area; link the 1886 label to the existing Trąbczyn F and rewrite its text
-  - A different area; keep two entries
-  - I will rule it myself
-  links: []
-  nc: ''
-  audit_note: ''
 done:
+- id: t1006-trabczyn-f-same-as-1901
+  title: Is the Trąbczyn F of the 1886 plan the Trąbczyn F the gazetteer already has?
+  date: '2026-12-21'
+  answer: The same area
+  note: 'The 1886 label is linked to the existing Trąbczyn F, whose text and place now say it was created from land of the folwark of Szetlewek before the peasant reform (like A to E).'
 - id: t1005-label-trabczyn-1886
   title: Label the Trąbczyn plan of 1886 (AN-489/5)
   date: '2026-12-21'

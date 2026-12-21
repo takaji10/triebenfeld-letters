@@ -547,6 +547,7 @@ maps:
     width: 9444
     height: 6984
     crop: null
+    mapwarper: 116062    # the editor's georeference of 2026-12-21 (the .kml in the sheet's folder); their marks are not used for the fit
     tile_quality: 78
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/trabczyn1886/info.json"

@@ -1,21 +1,92 @@
-# Control points of one map: a pixel of the original image tied to a point on the ground (docs/MAPS_PLAN.md, section 5).
-# This sheet is not on MapWarper: the editor's marks of places that have coordinates are the only control points
-# (docs/ADDING_A_MAP.md, step 7). `fit:` is written by pipeline/maps/georef.py.
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
 map: trabczyn1886
-gcps: []
+mapwarper: 116062
+fetched: '2026-12-21'
+mapwarper_title: Plan zbiorowy dóbr Trąbczyn
+source_uri: ''
+bbox: 17.8628801,52.077816,18.041631,52.1598677
+mapwarper_image: null
+mapwarper_fit: null
+width: 9444
+height: 6984
+exclude_marks:
+- trabczyn1886-002
+- trabczyn1886-004
+- trabczyn1886-006
+- trabczyn1886-008
+- trabczyn1886-010
+- trabczyn1886-012
+- trabczyn1886-014
+- trabczyn1886-016
+- trabczyn1886-018
+- trabczyn1886-020
+- trabczyn1886-022
+- trabczyn1886-024
+- trabczyn1886-026
+- trabczyn1886-028
+- trabczyn1886-044
+- trabczyn1886-046
+- trabczyn1886-056
+- trabczyn1886-060
+- trabczyn1886-064
+- trabczyn1886-066
+- trabczyn1886-068
+- trabczyn1886-070
+- trabczyn1886-072
+- trabczyn1886-074
+gcps:
+- id: mw1014965
+  x: 1089.59
+  y: 2918.73
+  lon: 17.8836500638
+  lat: 52.1252124443
+  error_mapwarper: 3.7
+  from: mapwarper
+- id: mw1014966
+  x: 269.7
+  y: 6538.04
+  lon: 17.8680235141
+  lat: 52.0830433247
+  error_mapwarper: 2.3
+  from: mapwarper
+- id: mw1014967
+  x: 4896.6
+  y: 1484.83
+  lon: 17.9555118077
+  lat: 52.1422065415
+  error_mapwarper: 4.8
+  from: mapwarper
+- id: mw1014968
+  x: 7123.48
+  y: 3188.63
+  lon: 17.997772693
+  lat: 52.1225875116
+  error_mapwarper: 5.6
+  from: mapwarper
+- id: mw1014969
+  x: 3239.17
+  y: 5304.93
+  lon: 17.9240548604
+  lat: 52.0975885638
+  error_mapwarper: 6.7
+  from: mapwarper
 fit:
   transformation: polynomial
   order: 1
-  n: 8
-  rms_m: 283.56
-  from: marks
-  inverse_rms_px: 213.1
+  n: 5
+  rms_m: 6.3
+  from: mapwarper
+  inverse_rms_px: 4.9
   residuals_m:
-    mk-trabczyn1886-002: 207.45
-    mk-trabczyn1886-004: 186.29
-    mk-trabczyn1886-006: 227.89
-    mk-trabczyn1886-014: 374.86
-    mk-trabczyn1886-016: 332.31
-    mk-trabczyn1886-018: 312.96
-    mk-trabczyn1886-020: 376.64
-    mk-trabczyn1886-024: 151.13
+    mw1014965: 4.81
+    mw1014966: 3.01
+    mw1014967: 6.18
+    mw1014968: 7.26
+    mw1014969: 8.68

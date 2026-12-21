@@ -8601,7 +8601,7 @@ kozlowski1861:
   height: 12140
   rms_m: 5.77
   n_labels: 36
-  n_places: 21
+  n_places: 19
   labels:
   - id: kozlowski1861-003
     role: place
@@ -8865,14 +8865,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-023
     role: place
-    place: wielki-bor-obreb
-    place_name: Wielki-Bór Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Wielki-Bór Obręb
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -8883,7 +8883,7 @@ kozlowski1861:
     lat: 52.0893
     lon: 17.888362
     refs: []
-    sort_name: Wielki-Bór Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -8891,14 +8891,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-025
     role: place
-    place: wlodzimirow-obreb
-    place_name: Włodzimirow Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Włodzimirow Obręb
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -8909,7 +8909,7 @@ kozlowski1861:
     lat: 52.123838
     lon: 17.912215
     refs: []
-    sort_name: Włodzimirow Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -9151,14 +9151,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-049
     role: place
-    place: wlodzimirow-obreb
-    place_name: Włodzimirow Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Osiny Okręg
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: Part of Włodzimirów Obręb.
     doubt_en: null
     doubt_de: null
@@ -9169,7 +9169,7 @@ kozlowski1861:
     lat: 52.11824
     lon: 17.916374
     refs: []
-    sort_name: Włodzimirow Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -9177,14 +9177,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-051
     role: place
-    place: wlodzimirow-obreb
-    place_name: Włodzimirow Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Grabina Okręg
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: Part of Włodzimirów Obręb.
     doubt_en: null
     doubt_de: null
@@ -9195,7 +9195,7 @@ kozlowski1861:
     lat: 52.123325
     lon: 17.905971
     refs: []
-    sort_name: Włodzimirow Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -9229,14 +9229,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-055
     role: place
-    place: wielki-bor-obreb
-    place_name: Wielki-Bór Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Studzienka Okręg
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: Part of Wielki-Bór Obręb.
     doubt_en: null
     doubt_de: null
@@ -9247,7 +9247,7 @@ kozlowski1861:
     lat: 52.088902
     lon: 17.878006
     refs: []
-    sort_name: Wielki-Bór Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -9255,14 +9255,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-057
     role: place
-    place: wielki-bor-obreb
-    place_name: Wielki-Bór Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Wypalanki Okręg
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: Part of Wielki-Bór Obręb.
     doubt_en: null
     doubt_de: null
@@ -9273,7 +9273,7 @@ kozlowski1861:
     lat: 52.087717
     lon: 17.898097
     refs: []
-    sort_name: Wielki-Bór Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -9307,14 +9307,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-061
     role: place
-    place: wielki-bor-obreb
-    place_name: Wielki-Bór Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Noga Okręg
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: Part of Wielki-Bór Obręb.
     doubt_en: null
     doubt_de: null
@@ -9325,7 +9325,7 @@ kozlowski1861:
     lat: 52.09242
     lon: 17.94184
     refs: []
-    sort_name: Wielki-Bór Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -9333,14 +9333,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-063
     role: place
-    place: wlodzimirow-obreb
-    place_name: Włodzimirow Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Garbinck Okręg
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: Part of Włodzimirów Obręb.
     doubt_en: null
     doubt_de: null
@@ -9351,7 +9351,7 @@ kozlowski1861:
     lat: 52.119199
     lon: 17.969944
     refs: []
-    sort_name: Włodzimirow Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -14617,14 +14617,14 @@ pelzucki1896:
     skipped: false
   - id: pelzucki1896-008
     role: place
-    place: wielki-bor-obreb
-    place_name: Wielki-Bór Obręb
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Выпаліонки
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -14635,7 +14635,7 @@ pelzucki1896:
     lat: 52.088393
     lon: 17.914753
     refs: []
-    sort_name: Wielki-Bór Obręb
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null

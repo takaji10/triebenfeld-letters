@@ -47,11 +47,13 @@ positions:
   lon: 17.921336
   lat: 52.130967
 - label: kozlowski1861-023
-  place: wielki-bor-obreb
+  place: trabczyn
+  feature: true
   lon: 17.888362
   lat: 52.0893
 - label: kozlowski1861-025
-  place: wlodzimirow-obreb
+  place: trabczyn
+  feature: true
   lon: 17.912215
   lat: 52.123838
 - label: kozlowski1861-027
@@ -92,11 +94,13 @@ positions:
   lon: 17.959287
   lat: 52.141368
 - label: kozlowski1861-049
-  place: wlodzimirow-obreb
+  place: trabczyn
+  feature: true
   lon: 17.916374
   lat: 52.11824
 - label: kozlowski1861-051
-  place: wlodzimirow-obreb
+  place: trabczyn
+  feature: true
   lon: 17.905971
   lat: 52.123325
 - label: kozlowski1861-053
@@ -104,11 +108,13 @@ positions:
   lon: 17.934413
   lat: 52.104202
 - label: kozlowski1861-055
-  place: wielki-bor-obreb
+  place: trabczyn
+  feature: true
   lon: 17.878006
   lat: 52.088902
 - label: kozlowski1861-057
-  place: wielki-bor-obreb
+  place: trabczyn
+  feature: true
   lon: 17.898097
   lat: 52.087717
 - label: kozlowski1861-059
@@ -116,11 +122,13 @@ positions:
   lon: 17.900934
   lat: 52.120988
 - label: kozlowski1861-061
-  place: wielki-bor-obreb
+  place: trabczyn
+  feature: true
   lon: 17.94184
   lat: 52.09242
 - label: kozlowski1861-063
-  place: wlodzimirow-obreb
+  place: trabczyn
+  feature: true
   lon: 17.969944
   lat: 52.119199
 - label: kozlowski1861-065
