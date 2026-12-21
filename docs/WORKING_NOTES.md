@@ -7023,3 +7023,10 @@ the Trąbczyn page tells them in a paragraph, and every label that stood under t
 importer does not remove a label's old map item from a gazetteer entry when the label is re-pointed; drop it by hand. A georeference from the editor's
 .kml (a MapWarper number) replaces the fit from their marks: set `mapwarper:`, run mapwarper.py, and list the place marks in georef.yml's `exclude_marks`.
 Płociczne Moczydła is not Trąbczyn's and is left alone.
+
+## The to-do page's answers live in one browser (2026-12-21)
+
+The answers on `/todo/` are kept in the editor's browser (localStorage, key `todo.answers.v1`, per site address), here Firefox; a Claude session
+cannot see them and drives Chrome, where the key is empty. The only way to them is the export (`todo_answers_<date>.json`) or, since 2026-12-21,
+"Copy answers as text" (pasted into the chat). The Export control had been a small underlined link and the editor did not find it: it is a button
+with the answer count and a confirmation now. Do not read the editor's browser profile to get the answers unless they ask.
