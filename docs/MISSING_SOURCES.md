@@ -105,7 +105,7 @@ In the edition: four entries, leaves 27-29 (app536017)
 
 Wanted: leaves 22-23v and 32v-35v: the Trąmpczyński suit over the mill between Trąbczyn and Szetlewo (leaves 28-29 are in, 2026-12-01)
 
-- 22-23v, 28-29, 32v-35v - Szetlew
+- 22-23v, 32v-35v - Szetlewek
 
 ### APP 53/67/0/-/1, mortgage documents relating to Imielno Olędry
 

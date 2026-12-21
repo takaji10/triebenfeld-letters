@@ -9,8 +9,8 @@ Full history of decisions and corrections applied to the corpus, database, and r
 The closing check of `docs/DISCREPANCY_PLAN.md`: the Miączyński page read for its claims, the prose of 21 December checked
 against the documents. English corrected in the descriptions of Nr. 12366, Nr. 4680, Nr. 12765, Nr. 1413 and Nr. 3705, the
 Prusimski era page, Michalina's biography and tree entry, and three gazetteer entries (Martin Hunt's return on 28 November
-1782; Emilienheim renamed 1892 in the name list). The register's published findings are marked so. Five statements of the
-gazetteer wait on the editor (t1009). The German pages are not changed (t987).
+1782; Emilienheim renamed 1892 in the name list). The register's published findings are marked so. Five statements of the gazetteer were
+corrected at the editor's word the same day (t1009): `podbiel`, `szetlew`, `szetlewek`, `lusnie-oledry`, `wrabczyn`, `adamierz`. The German pages are not changed (t987).
 
 ## 2026-12-21: the hygiene gate, nine gazetteer entries, three glossary entries
 

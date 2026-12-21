@@ -165,7 +165,8 @@ in two holdings; Trąbczyn left out of the Prince's claim (Nr. 12765); three sta
 confiscation decree was aimed at, the claim called her only one, the dictionary's 1798); 1778 credited to a
 necrology the edition has not seen; whose edict it was (Nr. 3705); a link on the era page; Martin Hunt, who
 was handed back in November 1782 and not in March; the year of Emilienheim's renaming in the name list. Five
-in the editor's own gazetteer text are put to them (t1009).
+in the editor's own
+gazetteer text were put to them and corrected at their word the same day (t1009).
 
 Not read, as before: the medieval documents (the editor's word) and the general works (Frost, Mączak,
-Paciorkowski, Janocki). Waiting on the editor: t971, t972, t1009.
+Paciorkowski, Janocki). Waiting on the editor: t971, t972.

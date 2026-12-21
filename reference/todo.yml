@@ -537,51 +537,6 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t1009-gazetteer-closing-check
-  group: Where the sources disagree (planned 2026-12-13)
-  title: Correct five more statements in the place entries that disagree with the documents?
-  kind: decision
-  text: 'The last check of the search for disagreements read the place entries again against the documents.
-    Five statements in your text do not agree with them. (1) Podbiel and Szetlew: Jan Nepomucen Zakrzewski
-    is called the son of Marianna Prusimska; the boundary decree of 1775 names his mother as Franciszka,
-    the wife of the land judge of Kalisz, and Marianna''s husband was another Zakrzewski, a judge in Kuyavia
-    (decree of 1784). (2) Lusnie Olędry: the entry says the settlement existed from 1771; the decree of
-    1775 says the Olęders were settled under rights of 1746, so 1771 is only when Chełmski took them, and
-    the map of 1770 is not too early to show them. The farms are also called illegally taken; Chełmski
-    was given them by a court office acting on earlier decrees, and it was the commission of 1775 that found
-    this unlawful. (3) Wrąbczyn: the grants of 1291 and 1298 are called leases; in 1291 Przemysł II gave
-    the village to Henryk of Pyzdry to settle under German law, and in 1298 Count Wojsław was allowed to settle
-    his own village under German law. (4) Szetlew: the brothers who sued in 1589 were of Lesser Szetlewo,
-    which is Szetlewek, so the sentence may belong there. (5) Adamierz: in 1377 the Palatine and the others
-    declared before the King that the village was the abbey''s; they did not protest to him.'
-  options:
-  - Correct all five as described
-  - Correct them, but leave the suit of 1589 under Szetlew
-  - Leave them as they are
-  - Something else
-  links:
-  - type: doc
-    slug: app53170koningr145
-    n: 1
-    label: The boundary decree, 1775
-  - type: doc
-    slug: app536017
-    n: 4
-    label: The suit of 1589
-  - type: doc
-    slug: kdw
-    n: 24
-    label: The grant of 1291
-  - type: doc
-    slug: kdw
-    n: 25
-    label: The grant of 1298
-  - type: doc
-    slug: kdw
-    n: 11
-    label: The declaration of 1377
-  nc: ''
-  audit_note: ''
 - id: t971-flight-and-summons
   group: Where the sources disagree (pilot, 2026-12-13)
   title: Note that Prusimskis going abroad and his knowledge of the case are told differently?
@@ -663,11 +618,16 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1009-gazetteer-closing-check
+  title: Correct five more statements in the place entries that disagree with the documents?
+  date: '2026-12-21'
+  answer: Correct all five as described
+  note: 'Podbiel and Szetlew name Franciszka Zakrzewska as the mother; Lusnie Olędry says the settlers held rights of 1746 and how Chełmski was given them in 1771; Wrąbczyn has the grants of 1291 and 1298 as settlements under German law; the suit of 1589 stands under Szetlewek; Adamierz says declared, not protested.'
 - id: t970-discrepancies-rest
   title: Run the rest of the search for places where the sources disagree, after the pilot
   date: '2026-12-21'
   answer: Run at your word
-  note: 'Stages 2 to 6 were run on 14 and 15 December 2026 and a closing check on 21 December; the medieval documents were left out at your word. The findings are in reference/discrepancies.yml; t971, t972 and t1009 wait for your answers.'
+  note: 'Stages 2 to 6 were run on 14 and 15 December 2026 and a closing check on 21 December; the medieval documents were left out at your word. The findings are in reference/discrepancies.yml; t971 and t972 wait for your answers.'
 - id: t1008-description-check-669
   title: Fix the failing description check of Breyer's notebook of 1936 (53/968/0/-/669)
   date: '2026-12-21'

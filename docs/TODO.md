@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-32 open: 5 decision, 5 task, 14 claude, 8 waiting.
+31 open: 4 decision, 5 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
@@ -284,28 +284,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       English become square rods; a true length stays rods. Each change is logged and
       reported to you by document.
       Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
-
-## Where the sources disagree (planned 2026-12-13)
-
-- [ ] **Correct five more statements in the place entries that disagree with the documents?** (`t1009-gazetteer-closing-check`, decision). The last check of the search for disagreements read the place entries again against the
-      documents. Five statements in your text do not agree with them. (1) Podbiel and
-      Szetlew: Jan Nepomucen Zakrzewski is called the son of Marianna Prusimska; the
-      boundary decree of 1775 names his mother as Franciszka, the wife of the land judge
-      of Kalisz, and Marianna's husband was another Zakrzewski, a judge in Kuyavia
-      (decree of 1784). (2) Lusnie Olędry: the entry says the settlement existed from
-      1771; the decree of 1775 says the Olęders were settled under rights of 1746, so
-      1771 is only when Chełmski took them, and the map of 1770 is not too early to show
-      them. The farms are also called illegally taken; Chełmski was given them by a
-      court office acting on earlier decrees, and it was the commission of 1775 that
-      found this unlawful. (3) Wrąbczyn: the grants of 1291 and 1298 are called leases;
-      in 1291 Przemysł II gave the village to Henryk of Pyzdry to settle under German
-      law, and in 1298 Count Wojsław was allowed to settle his own village under German
-      law. (4) Szetlew: the brothers who sued in 1589 were of Lesser Szetlewo, which is
-      Szetlewek, so the sentence may belong there. (5) Adamierz: in 1377 the Palatine
-      and the others declared before the King that the village was the abbey's; they did
-      not protest to him.
-      Options: Correct all five as described / Correct them, but leave the suit of 1589 under Szetlew / Leave them as they are / Something else
-      Concerns: [The boundary decree, 1775](/documents/app53170koningr145/1/), [The suit of 1589](/documents/app536017/4/), [The grant of 1291](/documents/kdw/24/), [The grant of 1298](/documents/kdw/25/), [The declaration of 1377](/documents/kdw/11/)
 
 ## Where the sources disagree (pilot, 2026-12-13)
 

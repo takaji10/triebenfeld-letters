@@ -15,6 +15,13 @@ Six findings wait in the to-do list (t976 to t981), the corrected t974, and thre
 Oe 1 Bü 9454 (t982). Flagged under "the documents first": Łukasiewicz has Triebenfeld sell his estates for
 450,000 talers, his own letter 108 says 280,000; the document stands.
 
+## "Joanna Nepomucena" Zakrzewska in the decree of 1784 (2026-12-21)
+
+The English of Poznań Gr.1181 and the Zakrzewski entry of `people.yml` have Kazimierz Zakrzewski as father of
+"Joanna Nepomucena, judge castellany of Radziejów". The Latin, "Joanna Nepomucen Judica Castrensen
+Radziejoviensem ... Filiis", lists sons, and a judge: probably Jan Nepomucen (Joanne Nepomuceno). Not changed;
+he is not the Jan Nepomucen of Podbiel, whose mother was Franciszka (Konin Gr.145).
+
 ## Where the sources disagree, stage 3 (2026-12-14)
 
 The Polish Biographical Dictionary (`pachonski1982`) makes Stefan Prusimski owner of Trąbczyn and has

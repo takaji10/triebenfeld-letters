@@ -13,7 +13,7 @@ location:
   lat: 52.11667
   lon: 18.0
   check: 'OSM (Nominatim) 2026-11-06 confirms the entry''s point: Szetlewek, gmina Zagórów, powiat słupecki, województwo wielkopolskie, 62-410, Polska'
-text_en: Village east of Stanisławów. Szetlewek, or *Szetlewo Kątne*[^76] was first pawned (used as a collateral for a loan) to Jan Goliński. Later in 1671, the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It eventually descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska’s mother Konstancja Krusińska and her husband Marcin Katowski.[^77] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records.[^78] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^79] *Szetlewka* (von Pfau 1770); *Szelkowek* (Trąbczyn 1790); *Szedlewek* (Gilly 1802). The Słownik geograficzny records the settlement.[^80]
+text_en: Village east of Stanisławów. In 1589, Nicolaus Otto-Trąmpczyński and his brother Joannes, of Lesser Szetlewo (Szetlewek), were the plaintiffs in a suit against Albertus of Trąbczyn over a shared pond and a farm.[^73] Szetlewek, or *Szetlewo Kątne*[^76] was first pawned (used as a collateral for a loan) to Jan Goliński. Later in 1671, the property was fully sold to Goliński by the heirs of former owner Martin Strzałkowski. It eventually descended by hereditary succession to Krzysztof Prusimski and his wife Teresa Łoś-Golińska, as well as Łoś-Golińska’s mother Konstancja Krusińska and her husband Marcin Katowski.[^77] Mentioned as *Szetlewko* in a 1685 marriage record from Trąbczyn Catholic parish metrical records.[^78] Sebastjan Szetlewicz from Szetlewko was mentioned in Kalisz municipal court records from 1727.[^79] *Szetlewka* (von Pfau 1770); *Szelkowek* (Trąbczyn 1790); *Szedlewek* (Gilly 1802). The Słownik geograficzny records the settlement.[^80]
 names:
 - form: Szetlewek
   year: null
@@ -132,6 +132,18 @@ maps:
   label: trabczyn1886-094
   feature: cemetery
 footnotes:
+- n: 73
+  text: Inscriptiones, relationes, decreta [inducta] 1589 (53/6/0/-/17), 22-23v, 28-29, 32v-35v
+  refs:
+  - source: courtbook-1589
+    locator: 28-29
+    link: /documents/app536017/4/
+    status: linked
+  - source: courtbook-1589
+    locator: 22-23v, 32v-35v
+    link: null
+    status: missing
+  note: null
 - n: 76
   text: “Relationes [protocollon],” 1786, 163v
   refs:
