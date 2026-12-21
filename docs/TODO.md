@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-55 open: 1 question, 23 decision, 9 task, 14 claude, 8 waiting.
+56 open: 1 question, 23 decision, 10 task, 14 claude, 8 waiting.
 
 ## The bibliography (2026-12-19)
 
@@ -25,13 +25,9 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       53/968/0/-/801 and the Ląd copy-book say so, those of 716 and 782 wait for their
       copy dates below. What is left below needs the original, the catalogue or your
       decision. The bibliography page shows the records' version until you rule.
-      - Settled 2026-12-21 on your answers and the catalogue entries (read in the browser): the Białobłoty photomap is 1942 and Perthées's Mappa szczególna 1793 (AGAD AK 102 dates it 1793 - 1793); Gilly's atlas is 1802-1803 (the Toruń catalogue entry 69/2/0/1.1/5); Pfau's title reads "l'Annee 1770"; 53/968/0/-/669 is 1936-1938 and 39/98/0/-/1333 1865-1902 (your dates, as the catalogue gives them); the titles of 801 and 782 are the catalogue's, and both copies are dated 1930. Held keeps his brackets: the record already brackets "[Hans von Held]", the Chicago form for an author the title page does not print, and you left it to the rules.
-      - Still open, Gilly: the catalogue entry you gave is the Toruń State Archive's atlas (69/2/0/1.1/5), but the site's map is the sheet in AGAD (1/402/0/-/6-1). Both are the same Gilly atlas of 1802-1803, yet they are two different copies. Should the bibliography cite the AGAD sheet (as now) or the Toruń atlas?
-      - Still open, the short labels: the maps are still labelled "Perthées 1798" and "Bildplan 1944" in the gazetteer and on the place pages (the folders' years), though their dates are now 1793 and 1942. Rename the labels (about 20 files; the tile addresses stay), or keep the labels as folder names?
-      - Still open, the Warthegau chapter: the JSTOR record (read 2026-12-21) credits no author at all - only the chapter "Warthegau Region (Reichsgau Wartheland)", pp. 33-130, in the USHMM Encyclopedia of Camps and Ghettos, vol. 2 (Indiana University Press, 2012). Your bibliography has Browning, the records White, Dean, Kraemer and Zegenhagen (from the PDF). Cite the chapter without an author under the book's editors (Dean and Hecker), keep the four names from the PDF, or keep Browning?
-      - Still open, Perthées's Trąbczyn parish sketch (the volume of 1796): 1796 in your bibliography, 1790 in the records (the folder's name). Which year should the entry carry?
-      - Still open, Pełzucki, two separate points. (1) The signature of the 1896 plan: your bibliography has "AN-4456/1-5 & AN-489/5", the records only "AN-4456" - which is right? (2) Your bibliography names Pełzucki as the maker of the 1901 plan of Nowy Trąbczyn, but no document the site holds names a maker for it - do you know it is his?
-      - Still open, Kodeks Dyplomatyczny Wielkopolski, volumes 8 and 9 only: checked 2026-12-21 on the Wielkopolska Digital Library's records, your bibliography is right - volumes 6 and 7 are Państwowe Wydawnictwo Naukowe (Poznań and Warsaw), volumes 10 and 11 the Poznań Society's press; the holding's description is corrected. The library's pages for volumes 8 and 9 were refusing automated requests, so their publisher (yours says PWN for 8) is not read; the bibliography keeps yours.
+      - Settled 2026-12-21 on your answers and the catalogue entries (read in the browser): the Białobłoty photomap is 1942; Perthées's Mappa szczególna 1793 (AGAD AK 102); Gilly's atlas 1803 (AGAD 1/402/0/-/6-1, the link you corrected; the Toruń atlas is a different copy and is not cited); Perthées's Trąbczyn sketch "probably October 1791" (Arkadiusz Borek, as you gave it; the work itself is not in the repository); Pfau's title reads "l'Annee 1770"; Pełzucki's 1896 plan is AN-4456/1-5; 53/968/0/-/669 is 1936-1938 and 39/98/0/-/1333 1865-1902; the titles of 801 and 782 are the catalogue's, both copies dated 1930; the Warthegau chapter keeps the four names from your PDF (JSTOR credits no author); the Kodeks volumes 6 to 9 are Państwowe Wydawnictwo Naukowe and 10 and 11 the Poznań Society's press (the holding's description is corrected). Held keeps his brackets: the record already brackets "[Hans von Held]", the Chicago form for an author the title page does not print.
+      - Still open, the short labels: the maps carry the folder's year in their short label and slug ("Perthées 1798", "Gilly 1802", "Bildplan 1944", "Trąbczyn 1790"), though the sheets are dated 1793, 1803, 1942 and 1791. Claude has not changed them: they stand in the gazetteer's map appearances (about 20 files), the maps' notes and the place pages. Rename the short labels (the tile addresses and slugs would stay), or keep them as the folders' names?
+      - Still open, the 1901 plan of Nowy Trąbczyn: your bibliography names Pełzucki as its maker, but no document the site holds names a maker for it. Is it his, and on what ground?
       Options: Your bibliography is right on the points where you have the original; correct the records / The records are right; leave them / I will rule point by point
       Concerns: [APŁ 39/98/0/-/1333](/sources/apl399801333/), [APP 53/968/0/-/669](/sources/app539680669/)
 
@@ -607,3 +603,15 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       1876 (koszelewskalaka1876) and Łazińsk 1876 (lazinsk1876, the one the editor wants
       on the main Maps page, so the first to do). Nothing is to be done now: it waits
       for the editor's word.
+
+## Maps (2026-12-21)
+
+- [ ] **Label the Trąbczyn plan of 1886 (AN-489/5) and check Claude's readings of its title block** (`t1005-label-trabczyn-1886`, task). AN-489/5 of the Szreniawa museum is a different map from Pełzucki's plan of 1896
+      (AN-4456/1-5): the collective plan of the whole Trąbczyn estate on a single sheet.
+      Claude registered it as "Trąbczyn 1886" and cut its tiles on this machine, and it
+      is on the list of maps to label. Claude read from the sheet "Plan zbiorowy dóbr
+      Trąbczyn", the scale "Podziałka miary Nowopolskiej 1:15,000", and "from the plans
+      of 1861 by the sworn surveyor Józef Kozłowski, executed in 1886 by a sworn
+      surveyor of the second class"; the 1886 surveyor's signature is not read. The
+      tiles are not yet pushed, so the sheet is not on the site; it goes up when you
+      have marked it, or on your word.

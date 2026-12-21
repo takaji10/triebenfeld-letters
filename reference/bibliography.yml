@@ -73,8 +73,8 @@ unit_details:
 
 # The same for maps and plans (reference/maps.yml does not carry them).
 map_details:
-  gilly1802:
-    year: "1802–1803"    # the editor, 2026-12-21: the Toruń catalogue entry (69/2/0/1.1/5) dates the atlas 1802-1803; `year` in maps.yml stays 1802
+  trabczyn1790:
+    year: "probably October 1791"    # Arkadiusz Borek, as the editor gave it, 2026-12-21
   colberg1827:
     title: Mappa jeneralna woiewództwa kaliskiego. In Atlas Królestwa Polskiego = Atlas du Royaume de Pologne
   chrzanowski1859:
