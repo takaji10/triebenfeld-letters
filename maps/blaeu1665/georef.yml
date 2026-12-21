@@ -1,0 +1,59 @@
+# Control points of one map: a pixel of the original image tied to a point on
+# the ground (docs/MAPS_PLAN.md, section 5). Made by pipeline/maps/mapwarper.py
+# from the editor's georeferencing on MapWarper (mapwarper.net); the pixels are
+# those of the file uploaded there, which is the map's `original` in
+# reference/maps.yml (for pelzucki1896 the sheet named by `mapwarper_image`,
+# moved into the mosaic by its `mapwarper_fit`). Rows with `from: mapwarper`
+# are replaced on every fetch; any other rows are kept. `fit:` is written by
+# pipeline/maps/georef.py.
+map: blaeu1665
+mapwarper: 115631
+fetched: '2026-12-21'
+mapwarper_title: Palatinatus Posnaniensis
+source_uri: ''
+bbox: 13.3552168,50.9468488,19.1778622,53.5878366
+mapwarper_image: null
+mapwarper_fit: null
+width: 7588
+height: 6573
+gcps:
+- id: mw1010438
+  x: 3318.83
+  y: 4757.21
+  lon: 16.0863447184
+  lat: 51.6622276758
+  error_mapwarper: 213.9
+  from: mapwarper
+- id: mw1010439
+  x: 1642.71
+  y: 3024.26
+  lon: 14.5398473734
+  lat: 52.3459318715
+  error_mapwarper: 119.0
+  from: mapwarper
+- id: mw1010443
+  x: 5904.21
+  y: 1522.06
+  lon: 17.9194736474
+  lat: 52.9520251242
+  error_mapwarper: 156.3
+  from: mapwarper
+- id: mw1010444
+  x: 6221.22
+  y: 3873.41
+  lon: 17.9597282403
+  lat: 52.1409475991
+  error_mapwarper: 251.2
+  from: mapwarper
+fit:
+  transformation: polynomial
+  order: 1
+  n: 4
+  rms_m: 9392.26
+  from: mapwarper
+  inverse_rms_px: 192.0
+  residuals_m:
+    mw1010438: 11362.65
+    mw1010439: 7690.98
+    mw1010443: 7048.34
+    mw1010444: 10720.0

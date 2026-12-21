@@ -43,6 +43,7 @@ maps:
     width: 7588
     height: 6573
     crop: null          # the atlas plate whole
+    mapwarper: 115631    # the editor's ruling of 2026-12-21 (t991): always the MapWarper georeference over the marks; its four points disagree with each other by about 9 km
     tiles: "https://takaji10.github.io/triebenfeld-maps/blaeu1665/info.json"
     in_project: true
   lukom1766:

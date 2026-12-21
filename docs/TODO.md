@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-54 open: 23 decision, 9 task, 14 claude, 8 waiting.
+43 open: 15 decision, 6 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
@@ -448,91 +448,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Options: Check them against the scans / Leave them / Something else
       Concerns: [Letter 147](/documents/oe1bu9454/147/), [Letter 202](/documents/oe1bu9454/202/), [Letter 258](/documents/oe1bu9454/258/)
 
-## Where the sources disagree (stage 3, 2026-12-14)
-
-- [ ] **Note that the biographical dictionary gives Trąbczyn to the wrong Prusimski brother?** (`t983-psb-trabczyn`, decision). The Polish Biographical Dictionary (1982) says Antoni Prusimski's father Stefan owned
-      Trąbczyn, and that Antoni got Kolno from his uncle Paweł. The court decree of 1784
-      has it the other way round: when the three brothers divided the property in 1740,
-      Trąbczyn went to Paweł and Kolno to Stefan. The edition keeps to the decree. It
-      matters because it is how Antoni came to hold Trąbczyn: from his uncle, not his
-      father.
-      Options: Add a note to the dictionary entry's page and the decree's description / Not worth noting / Something else
-      Concerns: [The decree of 1784](/documents/app5320pozgr1181/1/)
-
-- [ ] **Marianna Prusimska's second husband: is the name Zakrzewski rather than Zabricki?** (`t984-zabricki`, decision). The 1784 decree is transcribed as marrying Marianna Prusimska to Casimir Zabricki, a
-      reading you ruled on when you answered that holding's spot sheet. The rest of the
-      decree, and another summons of 1782, give her husband as Kazimierz Zakrzewski, and
-      the word on the page can be read as a shortened Zakrzewski. That it is the same
-      man is my inference. Shall I correct it?
-      Options: Correct it to Zakrzewski / Keep Zabricki / Something else
-      Concerns: [The decree of 1784](/documents/app5320pozgr1181/1/)
-
-## Where the sources disagree (stage 4, 2026-12-14)
-
-- [ ] **Emilienheim's new name: 1891 on the site, 1892 in Breyer's copy of the order** (`t985-emilienheim-date`, decision). Seven of the place entries say the German colony names were replaced in 1891, as the old
-      geographical dictionary does. Albert Breyer copied the order renaming Emilienheim
-      to Michalinów, by the provincial office at Kalisz, and dated it 29 September 1892.
-      His line beneath it says it was written in during April of a year that can be read
-      1892 or 1897. The copy covers Emilienheim only, not the other colonies.
-      Options: Add the 1892 order to the Emilienheim (Michalinów) entry / Leave the entries as they are / Something else
-      Concerns: [Breyer's copy](/documents/app539680716/3/)
-
-- [ ] **Note that Weigel's capital is given as 200,000 złoty in one paper and 180,000 in the others?** (`t986-weigel-capital`, decision). The banker Weigel sued Michalina for interest on a mortgage the Prince had put on
-      Trąbczyn. The government report of 1834 and the ministry files give the capital as
-      30,000 thalers, which is 180,000 złoty. The printed summons that her son issued in
-      1860 gives it as 200,000 złoty. Which is right is not settled by anything I have
-      read.
-      Options: Add a note to the summons' description / Not worth noting / Something else
-      Concerns: [The summons of 1860](/documents/app539680783/1/), [The report of 1834](/documents/agad118501169/1/)
-
-## Where the sources disagree (stage 6, 2026-12-15)
-
-- [ ] **Bring the German pages in line with the corrections made to the English?** (`t987-german-pages-after-stage-6`, decision). Stage 6 corrected about 70 statements on the English pages: the era essays for the
-      Hohenlohe, restitution, Prusimski-boundary, Wlodzimierz and twentieth-century eras
-      (and the insurgency essay), 40 holding descriptions, the person pages, the
-      timeline and one summary. You said not to touch the German for now, so the German
-      pages still say what the English said before. The list is in
-      docs/DISCREPANCY_PLAN.md, stage 6.
-      Options: Update the German pages now / Wait until the German is next reviewed / Something else
-      Concerns: [A holding whose description was corrected](/sources/oe1bu9454/)
-
-- [ ] **Call the Kalisz and Inowrocław komornik a boundary surveyor everywhere, not a boundary chamberlain?** (`t989-boundary-surveyor`, decision). The descriptions of Konin Gr.117, 118 and 153 call Czarnecki of Kalisz and Górski of
-      Inowrocław boundary chamberlains. The translation of the documents and the
-      glossary entry for komornik call the same officer a surveyor, and a chamberlain
-      reads as a higher office (the podkomorzy). The era essay uses chamberlain too.
-      Changing it means editing every page that names these officers.
-      Options: Say boundary surveyor everywhere / Keep boundary chamberlain / Something else
-
-- [ ] **Date letter 101 of Oe 1 Bü 9454 to December 1798 instead of May 1800?** (`t990-letter-101-date`, decision). The record dates the Prince's further petition about the Krotoszyn exchange, letter 101,
-      to May 1800, from the words "at the end of the lease in 1800" in its text. The
-      petition answers a letter of Voss of 1 December, which refused the exchange, and
-      speaks of 1800 as still to come, so it was probably written soon after 4 December
-      1798. That is my inference; the letter itself has no date. The holding description
-      no longer says 1800.
-      Options: Date it December 1798 / Leave the date / Something else
-      Concerns: [Letter 101](/documents/oe1bu9454/101/)
-
 ## Maps (2026-12-15)
-
-- [ ] **Use your ten new MapWarper georeferences as the maps' fit, on the rule of 13 December?** (`t991-maps-new-georeferences`, decision). You made ten new georeferences (Blaeu 1665, von Pfau 1770, Zagórów 1799, Gilly 1802,
-      Reymann 1834, Zagórów 1841, the 1890 road map, Messtischblatt 1940, Bildplan 1944,
-      AMS 1962). Your rule of 13 December is that your points make the fit and the marks
-      are only measured against it. On five maps (von Pfau, Gilly, Reymann, Zagórów
-      1841, the road map) the marks sit further from your points' fit than from the fit
-      the marks make alone, by 75 m to 1.5 km. On Blaeu 1665 your four points disagree
-      with each other by about 9 km and the three marks lie 11 km from their places.
-      docs/MAPS_UPDATE_PLAN.md has the table and the steps. Nothing has been changed
-      yet.
-      Options: Apply your rule to all ten (recommended) / Keep the marks in the fit on the five maps where they disagree / Decide map by map after I show the reports / Something else
-
-- [ ] **Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942** (`t993-mark-unnamed-features`, task). The marking tool now has "A feature of this place, not the place itself": a label that
-      keeps the place it stands beside and its own type (Manor house, Folwark, Cemetery,
-      Brickworks, Tavern...). Tick it, choose the place and then the type; the form is
-      what the map prints (H.H., M.H., Госп. д., Ф., Fr., Кл., Jsr. Fr., Евр. кл., Z.O.,
-      Кирп.). The place page then lists it under "Features marked on the maps" with the
-      lettering and a link to the glossary. The forester's house and hunter's lodge
-      southwest of Stanisławów are not features: they have their own page. Reload the
-      labelling pages (Ctrl+F5) and press "Start from saved file" first.
 
 - [ ] **Show each place's type, small feature icons and type-based map pins on the Places page** (`t994-places-page-types-and-feature-icons`, claude). The main Places page (/places/) lists each place with the one kind the gazetteer gives
       it, and its map pins are grouped by that kind alone. The maps now record more:
@@ -550,33 +466,3 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       Places page, in both languages. Built 2026-12-17 on your notes: the icons are on
       the page (kept unpublished); the redesigned set is on the sheet at
       http://localhost:8780/icons-1/ for your last look.
-
-## Maps (2026-12-17)
-
-- [ ] **Settle the main type of the 40 places whose maps give two or more different types** (`t996-settle-main-type-of-40-places`, task). The Places page shows one type beside each place: how the place is today, which is the
-      gazetteer's own kind (your OpenStreetMap check). For 40 places the maps give two
-      or more types (a colony on one map, a village on another, a folwark, an Olęder
-      settlement, a tavern and an apiary and so on). The spot sheet at
-      http://localhost:8780/types-1/ lists them with the lettering from each map and
-      Claude's proposed main type already filled in, and keeps your answers in your
-      browser; press "Save answers" and hand over the file it downloads. Until then the
-      gazetteer's kind stays as it is and the earlier designations are not yet written
-      into the places' descriptions. Where a place really was another type at an earlier
-      date, tick "also true" so that the place page can say so in its text. The sheet is
-      served by Claude from the review folder: if the address does not open, ask for it
-      to be started again.
-
-## Maps (2026-12-19)
-
-- [ ] **Option for later - transcribe the tables of peasants and holdings on the Łódź plans** (`t999-transcribe-plan-tables`, task). Many of the plans of the Archiwum Państwowe w Łodzi (fond 39/98) carry a table beside
-      the drawing, apparently the list of the peasants who received the land with the
-      size of each holding; such a list would give the names of the settlers of each
-      place (for the Olęders of the Łazińsk area above all) and could be transcribed as
-      a table on the plan's page, like the tables of the holdings. Seen at thumbnail
-      size and not read, so to be confirmed when each sheet is opened: the colony
-      Adelhof 1869 (chrusciki1869), Drzewce 1900 (drzewce1900a and drzewce1900b),
-      Drzewce 1890 (drzewce1890b), Drzewce 1868 (drzewce1868), Grądzeń 1872
-      (gradzyn1872a and gradzyn1872b), Kopojno 1910 (kopojno1910c), Koszelewska Łąka
-      1876 (koszelewskalaka1876) and Łazińsk 1876 (lazinsk1876, the one the editor wants
-      on the main Maps page, so the first to do). Nothing is to be done now: it waits
-      for the editor's word.

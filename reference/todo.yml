@@ -5,29 +5,27 @@ items:
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings
   kind: claude
-  text: >-
-    Many manuscript pages carry writing in more than one hand (a decree or reply beside the letter,
-    a note in the margin, the receiving office's marks), and some English translations ran these on
-    with the main text or printed a catchword (the word a scribe writes at the foot of a page to
-    announce the next) as if it were text. Nr. 1413 is done (2026-12-17): its catchwords are dropped
-    in the German and the English, its office marks and the second hand's decree carry labels in the
-    English, and the file number S. 3029 of page 0006_a2 moved from the petition into the office's
-    marks. The audit script pipeline/review/voice_audit.py lists the candidates in the other holdings.
-    The first sweep (2026-12-17) went through all 62 holdings: catchwords dropped in Nr. 4680, 3067,
-    3132 and the French letters of III. HA MdA Nr. 12765; English voice labels added to 4680, 3132,
-    3570, 3705, 3709 and APP 53/71/0/-/57; margin notes set apart in the Prince's file (Oe 1 Bü 9454,
-    documents 179a and 285); the office's marks completed in Nr. 3570 and 3709. The court books were
-    gone through on the text (their earlier readers had already set the marginal notes aside), and
-    the audit now raises no row. A new set-apart kind, "Issuing office", holds the fee
-    accounts and registry numbers of the Prussian documents (t999, done). What remains is what the
-    audit cannot find, a note with no tell-tale words: the Kalisz books and the older holdings have no
-    readers' note files, so their marginalia are found only if a pattern hits, and a page-image pass
-    would be needed. Open items by page are in docs/WORKING_NOTES.md, "The sweep of the other holdings
-    for hands and catchwords". Readings Claude made from images in this sweep are single-reader (the
-    number "416." of Nr. 3132, the second stamp note of Nr. 1413); they stand as read until a second
-    reader or you confirm them. The display of second writers is built (t998, done: each writer is
-    numbered through a document, named where the page gives the name), and verify_site.py now fails
-    the build if a voice block is not labelled in the English. No answer is needed from you.
+  text: 'Many manuscript pages carry writing in more than one hand (a decree or reply beside the letter,
+    a note in the margin, the receiving office''s marks), and some English translations ran these on with
+    the main text or printed a catchword (the word a scribe writes at the foot of a page to announce the
+    next) as if it were text. Nr. 1413 is done (2026-12-17): its catchwords are dropped in the German
+    and the English, its office marks and the second hand''s decree carry labels in the English, and the
+    file number S. 3029 of page 0006_a2 moved from the petition into the office''s marks. The audit script
+    pipeline/review/voice_audit.py lists the candidates in the other holdings. The first sweep (2026-12-17)
+    went through all 62 holdings: catchwords dropped in Nr. 4680, 3067, 3132 and the French letters of
+    III. HA MdA Nr. 12765; English voice labels added to 4680, 3132, 3570, 3705, 3709 and APP 53/71/0/-/57;
+    margin notes set apart in the Prince''s file (Oe 1 Bü 9454, documents 179a and 285); the office''s
+    marks completed in Nr. 3570 and 3709. The court books were gone through on the text (their earlier
+    readers had already set the marginal notes aside), and the audit now raises no row. A new set-apart
+    kind, "Issuing office", holds the fee accounts and registry numbers of the Prussian documents (t999,
+    done). What remains is what the audit cannot find, a note with no tell-tale words: the Kalisz books
+    and the older holdings have no readers'' note files, so their marginalia are found only if a pattern
+    hits, and a page-image pass would be needed. Open items by page are in docs/WORKING_NOTES.md, "The
+    sweep of the other holdings for hands and catchwords". Readings Claude made from images in this sweep
+    are single-reader (the number "416." of Nr. 3132, the second stamp note of Nr. 1413); they stand as
+    read until a second reader or you confirm them. The display of second writers is built (t998, done:
+    each writer is numbered through a document, named where the page gives the name), and verify_site.py
+    now fails the build if a voice block is not labelled in the English. No answer is needed from you.'
   options: []
   links:
   - type: unit
@@ -40,18 +38,17 @@ items:
   title: Rule on the 103 map labels whose type differs from the gazetteer
   kind: decision
   text: 'The labelling page now offers the short list of label types you agreed on 2026-12-05 (town, village,
-    hamlet, Olęder settlement, folwark, mill, tavern, forest, water, field or hill, other). Labels saved under
-    the old types are read under the new ones (water mill and windmill as mill, hill as field or hill), so
-    nothing you saved has changed. Of the labels that name a place, 88 have a type that differs from the
-    place''s kind in the gazetteer. Most of them are Olęder colonies the gazetteer calls villages, and
-    hamlets, settlements and isolated dwellings you labelled as villages; the short list has no separate
-    type for settlements or isolated dwellings, so whether to add them is part of the question. The report also lists eleven
-    gazetteer entries whose kind is missing or looks wrong, among them Michalinów Trąbczyński and
-    Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing is changed in your gazetteer or
-    your labels without your word. A place can now have more than one kind (an Olęder settlement that
-    became a village): say which places do, and Claude adds them to the gazetteer as a list of kinds. The
-    report is the page "Label types against the gazetteer", which Claude
-    serves.'
+    hamlet, Olęder settlement, folwark, mill, tavern, forest, water, field or hill, other). Labels saved
+    under the old types are read under the new ones (water mill and windmill as mill, hill as field or
+    hill), so nothing you saved has changed. Of the labels that name a place, 88 have a type that differs
+    from the place''s kind in the gazetteer. Most of them are Olęder colonies the gazetteer calls villages,
+    and hamlets, settlements and isolated dwellings you labelled as villages; the short list has no separate
+    type for settlements or isolated dwellings, so whether to add them is part of the question. The report
+    also lists eleven gazetteer entries whose kind is missing or looks wrong, among them Michalinów Trąbczyński
+    and Wrąbczynkowskie Holendry, which the gazetteer calls villages. Nothing is changed in your gazetteer
+    or your labels without your word. A place can now have more than one kind (an Olęder settlement that
+    became a village): say which places do, and Claude adds them to the gazetteer as a list of kinds.
+    The report is the page "Label types against the gazetteer", which Claude serves.'
   options:
   - The gazetteer's kinds are right; change the labels to match
   - The labels are right; change the gazetteer's kinds to match
@@ -120,11 +117,10 @@ items:
   group: 'The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv'
   title: Supply the remaining Geheimes Staatsarchiv files
   kind: task
-  text: 'Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13; no file of this
-    list remains. The last of them was I. HA Rep. 74,
-    Nr. 4680 (Michalina Miączyńska''s compensation for the confiscation, which you will supply later;
-    its era is to be confirmed when it comes). Your scans of both are in your folders, with no transcription.
-    The table is in docs/HOHENLOHE_ERA_PLAN.md.'
+  text: Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13; no file of this list remains. The
+    last of them was I. HA Rep. 74, Nr. 4680 (Michalina Miączyńska's compensation for the confiscation,
+    which you will supply later; its era is to be confirmed when it comes). Your scans of both are in
+    your folders, with no transcription. The table is in docs/HOHENLOHE_ERA_PLAN.md.
   options: []
   links:
   - type: unit
@@ -378,13 +374,15 @@ items:
   audit_note: ''
 - id: t964-bruntsch-list-on-hold
   group: APP 53/968/0/-/669 - Breyer's notebooks
-  title: 'IMG_5189, the Bruntsch list of 1838 in another of Breyer''s notebooks: on hold until you look at it again'
+  title: 'IMG_5189, the Bruntsch list of 1838 in another of Breyer''s notebooks: on hold until you look
+    at it again'
   kind: task
-  text: 'In another of Albert Breyer''s notebooks, IMG_5189 (right page, under the line) holds a list of 1838 that
-    names a Bruntsch, "okup. Tromp. Hol." (your expansion: okup[nik] Tromp[czyner] Hol[endry]). Claude and two readers read it
-    on 2026-11-28 (units/app539680669/intake/other_notebooks_2026-11-28.md); you put it on hold until you look
-    at it again, and nothing of it is in the edition. Say whether to add it once you have looked. (Split
-    from t925 on 2026-12-04, when you ruled the Honrichs entry of 1808 out.)'
+  text: 'In another of Albert Breyer''s notebooks, IMG_5189 (right page, under the line) holds a list
+    of 1838 that names a Bruntsch, "okup. Tromp. Hol." (your expansion: okup[nik] Tromp[czyner] Hol[endry]).
+    Claude and two readers read it on 2026-11-28 (units/app539680669/intake/other_notebooks_2026-11-28.md);
+    you put it on hold until you look at it again, and nothing of it is in the edition. Say whether to
+    add it once you have looked. (Split from t925 on 2026-12-04, when you ruled the Honrichs entry of
+    1808 out.)'
   options: []
   links:
   - type: unit
@@ -541,24 +539,31 @@ items:
   audit_note: ''
 - id: t969-prusimski-death
   group: People (found 2026-12-13)
-  title: 'When and where did Antoni Prusimski die?'
+  title: When and where did Antoni Prusimski die?
   kind: decision
-  text: 'Antoni Prusimski, the former owner of Trąbczyn, has a person page that gives "1803, abroad", on the Prussian
-    foreign ministry''s reply of 1819. The sources do not agree. For 1803: he petitioned from Dresden in January
-    1803 and was allowed home that May (I. HA GR, Rep. 7 C, Nr. 3132); and the Justice Minister Kircheisen wrote
-    in September 1817 that he died at Dresden in October 1803 (I. HA Rep. 74, Nr. 4680, document 5), which adds a
-    month and a town. For an earlier death: his daughter Michalina''s petition of 1817 (document 7 of the same
-    file) says he died hurrying home from Italy after her mother''s death of September 1796, without learning
-    that his property was confiscated; the president at Poznań repeats this as her account (document 6); her
-    claim of 1818 says he survived her mother only a short time (III. HA MdA, III. Nr. 12366). Jan Pachoński''s
-    life of him in the Polish Biographical Dictionary (1982) shows him active for years after Venice: Mantua and
-    Milan in March 1797, then Paris; seven months in England in 1797 on a mission to Kościuszko; Dresden from the
-    beginning of 1798; a letter to Kościuszko in August 1798; news sent to the republicans in Warsaw, still in
-    July 1800; leave to return in 1803. This and the 1803 file show that her account of an early death is wrong.
-    Pachoński dates the death "about 1806" and says that he did not live to see the French arrive, which 1803
-    also fits; the entry names no source for the year. Kircheisens report also quotes Prusimskis own petition of 1803, that he had gone abroad for fear of the penalties, and answers her account with the 1803 date. The description of Nr. 4680 now sets all this out and says she may have changed the facts to strengthen her case. Her own earlier petitions also speak against her account: in December 1796 she had no news whether he lived, and in February 1798 she asked the King''s grace for him, writing that he had gone abroad for fear of the government''s severity (I. HA GR, Rep. 7 C, Nr. 1413, documents 5 and 13). The decision is what the person page states.'
+  text: 'Antoni Prusimski, the former owner of Trąbczyn, has a person page that gives "1803, abroad",
+    on the Prussian foreign ministry''s reply of 1819. The sources do not agree. For 1803: he petitioned
+    from Dresden in January 1803 and was allowed home that May (I. HA GR, Rep. 7 C, Nr. 3132); and the
+    Justice Minister Kircheisen wrote in September 1817 that he died at Dresden in October 1803 (I. HA
+    Rep. 74, Nr. 4680, document 5), which adds a month and a town. For an earlier death: his daughter
+    Michalina''s petition of 1817 (document 7 of the same file) says he died hurrying home from Italy
+    after her mother''s death of September 1796, without learning that his property was confiscated; the
+    president at Poznań repeats this as her account (document 6); her claim of 1818 says he survived her
+    mother only a short time (III. HA MdA, III. Nr. 12366). Jan Pachoński''s life of him in the Polish
+    Biographical Dictionary (1982) shows him active for years after Venice: Mantua and Milan in March
+    1797, then Paris; seven months in England in 1797 on a mission to Kościuszko; Dresden from the beginning
+    of 1798; a letter to Kościuszko in August 1798; news sent to the republicans in Warsaw, still in July
+    1800; leave to return in 1803. This and the 1803 file show that her account of an early death is wrong.
+    Pachoński dates the death "about 1806" and says that he did not live to see the French arrive, which
+    1803 also fits; the entry names no source for the year. Kircheisens report also quotes Prusimskis
+    own petition of 1803, that he had gone abroad for fear of the penalties, and answers her account with
+    the 1803 date. The description of Nr. 4680 now sets all this out and says she may have changed the
+    facts to strengthen her case. Her own earlier petitions also speak against her account: in December
+    1796 she had no news whether he lived, and in February 1798 she asked the King''s grace for him, writing
+    that he had gone abroad for fear of the government''s severity (I. HA GR, Rep. 7 C, Nr. 1413, documents
+    5 and 13). The decision is what the person page states.'
   options:
-  - 'State "October 1803, Dresden", on Kircheisen, and note his daughter''s different account'
+  - State "October 1803, Dresden", on Kircheisen, and note his daughter's different account
   - Keep "1803, abroad" and note the different accounts
   - Something else
   links:
@@ -588,14 +593,14 @@ items:
   audit_note: ''
 - id: t970-discrepancies-rest
   group: Where the sources disagree (planned 2026-12-13)
-  title: 'Run the rest of the search for places where the sources disagree, after the pilot'
+  title: Run the rest of the search for places where the sources disagree, after the pilot
   kind: task
   text: 'You asked for a search of the whole site for facts that are told differently in two places, like
-    Michalina''s account of her father''s death against the Justice Minister''s. The pilot on the Prusimski and
-    confiscation files is run first; the rest waits until you ask for it: the Hohenlohe and Triebenfeld letters
-    against the ministry files, the Prusimski court books, the Olęder colonies and the nineteenth century, the
-    medieval documents, and the site''s own pages. The plan, with what the pilot cost, is docs/DISCREPANCY_PLAN.md.
-    To start it, say "run the next stage of the discrepancy plan".'
+    Michalina''s account of her father''s death against the Justice Minister''s. The pilot on the Prusimski
+    and confiscation files is run first; the rest waits until you ask for it: the Hohenlohe and Triebenfeld
+    letters against the ministry files, the Prusimski court books, the Olęder colonies and the nineteenth
+    century, the medieval documents, and the site''s own pages. The plan, with what the pilot cost, is
+    docs/DISCREPANCY_PLAN.md. To start it, say "run the next stage of the discrepancy plan".'
   options: []
   links:
   - type: doc
@@ -606,9 +611,15 @@ items:
   audit_note: ''
 - id: t971-flight-and-summons
   group: Where the sources disagree (pilot, 2026-12-13)
-  title: 'Note that Prusimskis going abroad and his knowledge of the case are told differently?'
+  title: Note that Prusimskis going abroad and his knowledge of the case are told differently?
   kind: decision
-  text: 'Antoni Prusimskis going abroad is told four ways. In 1798 his daughter Michalina wrote that he left for fear of the governments severity, and his own petition of 1803 says much the same. In 1817 she wrote that he went in early 1795 only for his wifes cure and first heard of the case in November 1796; a Warsaw report of 1818 or 1819 giving her account says 1794, for the health of both. The Justice Minister answered that summonses were served from June 1795 and that an agent wrote for him that August. It matters because the confiscation turned on whether he stayed away knowingly. The description of Nr. 4680 gives the first part; the question of when he learned is not stated.'
+  text: Antoni Prusimskis going abroad is told four ways. In 1798 his daughter Michalina wrote that he
+    left for fear of the governments severity, and his own petition of 1803 says much the same. In 1817
+    she wrote that he went in early 1795 only for his wifes cure and first heard of the case in November
+    1796; a Warsaw report of 1818 or 1819 giving her account says 1794, for the health of both. The Justice
+    Minister answered that summonses were served from June 1795 and that an agent wrote for him that August.
+    It matters because the confiscation turned on whether he stayed away knowingly. The description of
+    Nr. 4680 gives the first part; the question of when he learned is not stated.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -617,22 +628,27 @@ items:
   - type: doc
     slug: iharep74nr4680
     n: 7
-    label: 'Her petition, 1817'
+    label: Her petition, 1817
   - type: doc
     slug: iharep74nr4680
     n: 5
-    label: 'The Ministers answer'
+    label: The Ministers answer
   - type: doc
     slug: iiihamdaiiinr12366
     n: 1
-    label: 'The Warsaw report'
+    label: The Warsaw report
   nc: ''
   audit_note: ''
 - id: t972-part-in-the-rising
   group: Where the sources disagree (pilot, 2026-12-13)
-  title: 'Note how differently Prusimskis and his wifes part in the rising of 1794 is told?'
+  title: Note how differently Prusimskis and his wifes part in the rising of 1794 is told?
   kind: decision
-  text: 'Michalina wrote that her father never bore arms. The Justice Minister and the Polish Biographical Dictionary make him an organiser of the rising in Kuyavia, and the Grand Chancellor Goldbeck called him one of its chief authors in 1798; in 1803 Goldbeck and Haugwitz wrote that the accusations rested mostly on an anonymous memoir not closely examined. Goldbeck also wrote in 1797 that her mother was a mainspring of the rising, more guilty than her husband, which her daughters account of an invalid does not mention. It matters because it is the ground of the confiscation.'
+  text: Michalina wrote that her father never bore arms. The Justice Minister and the Polish Biographical
+    Dictionary make him an organiser of the rising in Kuyavia, and the Grand Chancellor Goldbeck called
+    him one of its chief authors in 1798; in 1803 Goldbeck and Haugwitz wrote that the accusations rested
+    mostly on an anonymous memoir not closely examined. Goldbeck also wrote in 1797 that her mother was
+    a mainspring of the rising, more guilty than her husband, which her daughters account of an invalid
+    does not mention. It matters because it is the ground of the confiscation.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -641,22 +657,26 @@ items:
   - type: doc
     slug: ihagrrep7cnr3132
     n: 5
-    label: 'The ministers, 1803'
+    label: The ministers, 1803
   - type: doc
     slug: ihagrrep7cnr1413
     n: 8
-    label: 'Goldbeck on the mother'
+    label: Goldbeck on the mother
   - type: doc
     slug: iharep74nr4680
     n: 5
-    label: 'The Minister, 1817'
+    label: The Minister, 1817
   nc: ''
   audit_note: ''
 - id: t973-michalina-guardian
   group: Where the sources disagree (pilot, 2026-12-13)
-  title: 'Note that Michalina had guardians, against the account that she had none?'
+  title: Note that Michalina had guardians, against the account that she had none?
   kind: decision
-  text: 'A Warsaw report of 1818 or 1819 on Michalinas claim says she was left an orphan without any legal guardianship and so could not defend her rights. The guardianship file of 1796 to 1798 shows a guardian appointed and sworn in who sued the Prince of Hohenlohe for her, and in 1817 she herself wrote that she was placed under guardianship. The description of III. HA MdA, III. Nr. 12366 says a Prussian official denied it but not that the file bears him out.'
+  text: A Warsaw report of 1818 or 1819 on Michalinas claim says she was left an orphan without any legal
+    guardianship and so could not defend her rights. The guardianship file of 1796 to 1798 shows a guardian
+    appointed and sworn in who sued the Prince of Hohenlohe for her, and in 1817 she herself wrote that
+    she was placed under guardianship. The description of III. HA MdA, III. Nr. 12366 says a Prussian
+    official denied it but not that the file bears him out.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -665,25 +685,24 @@ items:
   - type: doc
     slug: iiihamdaiiinr12366
     n: 1
-    label: 'The Warsaw report'
+    label: The Warsaw report
   - type: doc
     slug: ihagrrep7cnr1413
     n: 12
-    label: 'The guardians suit'
+    label: The guardians suit
   nc: ''
   audit_note: ''
 - id: t974-mothers-estates
   group: Where the sources disagree (pilot, 2026-12-13)
   title: 'Her mothers estates: I overstated a disagreement. Note anything?'
   kind: decision
-  text: 'Correction of 2026-12-14: I told you Hoym and the Grand Chancellor Goldbeck disagreed
-    whether Michalinas mothers estates had been given away. Hoym did write that Brzezie and Dubielewo
-    were not on the list, but he went on to say that the village of Brzyce on that list was probably
-    one of those claimed, so the two hardly disagree; I have corrected the description of Nr. 1413,
-    which had the same gap. What is left: the court of wards at Posen held the estates could not be
-    confiscated, and Triebenfeld wrote in 1799 that Hoym had the file on the daughter put away so that
-    something could be turned to her. It matters because this was her one claim that did not depend on
-    her father.'
+  text: 'Correction of 2026-12-14: I told you Hoym and the Grand Chancellor Goldbeck disagreed whether
+    Michalinas mothers estates had been given away. Hoym did write that Brzezie and Dubielewo were not
+    on the list, but he went on to say that the village of Brzyce on that list was probably one of those
+    claimed, so the two hardly disagree; I have corrected the description of Nr. 1413, which had the same
+    gap. What is left: the court of wards at Posen held the estates could not be confiscated, and Triebenfeld
+    wrote in 1799 that Hoym had the file on the daughter put away so that something could be turned to
+    her. It matters because this was her one claim that did not depend on her father.'
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -692,22 +711,26 @@ items:
   - type: doc
     slug: ihagrrep7cnr1413
     n: 4
-    label: 'Hoym'
+    label: Hoym
   - type: doc
     slug: ihagrrep7cnr1413
     n: 8
-    label: 'Goldbeck'
+    label: Goldbeck
   - type: doc
     slug: ihagrrep7cnr1413
     n: 12
-    label: 'The court'
+    label: The court
   nc: ''
   audit_note: ''
 - id: t975-michalina-age-marriage
   group: Where the sources disagree (pilot, 2026-12-13)
   title: 'Michalinas birth year and first marriage: the documents do not fit what the site says'
   kind: decision
-  text: 'Michalinas person page gives her birth as 1778, but in February 1798 she wrote that she was fifteen, which puts it about 1782. The Polish Biographical Dictionary says she married Józef Dąmbski, who died in 1798, but she still signs herself Prusimska in March 1798 and in January 1802. Either the marriage or his year of death is wrong. It matters for her age when the estates were taken and for the sites family pages.'
+  text: Michalinas person page gives her birth as 1778, but in February 1798 she wrote that she was fifteen,
+    which puts it about 1782. The Polish Biographical Dictionary says she married Józef Dąmbski, who died
+    in 1798, but she still signs herself Prusimska in March 1798 and in January 1802. Either the marriage
+    or his year of death is wrong. It matters for her age when the estates were taken and for the sites
+    family pages.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -716,18 +739,24 @@ items:
   - type: doc
     slug: ihagrrep7cnr1413
     n: 13
-    label: 'Her petition, 1798'
+    label: Her petition, 1798
   - type: doc
     slug: ihagrrep7cnr3709
     n: 10
-    label: 'Her petition, 1802'
+    label: Her petition, 1802
   nc: ''
   audit_note: ''
 - id: t976-support-at-petersburg
   group: Where the sources disagree (stage 2, 2026-12-14)
-  title: 'Note that the government told the Prince one thing and its envoy another?'
+  title: Note that the government told the Prince one thing and its envoy another?
   kind: decision
-  text: 'In April 1816 Hardenberg told the Prince of Hohenlohe that the Prussian envoy in St Petersburg had been told to support his request for compensation as well as he could. The instruction to the envoy, signed with the same note of 28 April, said to mention it only in general terms and not to press it. The page of the draft to the Prince shows that it first said the request could for now only be announced in general terms; that was struck out and the promise of support written into the margin. It matters because it is why the Prince got nothing, and the description of III. HA MdA, III. Nr. 12765 does not say it.'
+  text: In April 1816 Hardenberg told the Prince of Hohenlohe that the Prussian envoy in St Petersburg
+    had been told to support his request for compensation as well as he could. The instruction to the
+    envoy, signed with the same note of 28 April, said to mention it only in general terms and not to
+    press it. The page of the draft to the Prince shows that it first said the request could for now only
+    be announced in general terms; that was struck out and the promise of support written into the margin.
+    It matters because it is why the Prince got nothing, and the description of III. HA MdA, III. Nr.
+    12765 does not say it.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -736,18 +765,23 @@ items:
   - type: doc
     slug: iiihamdaiiinr12765
     n: 12
-    label: 'To the Prince'
+    label: To the Prince
   - type: doc
     slug: iiihamdaiiinr12765
     n: 13
-    label: 'To the envoy'
+    label: To the envoy
   nc: ''
   audit_note: ''
 - id: t977-kamien-claimed-after-sale
   group: Where the sources disagree (stage 2, 2026-12-14)
-  title: 'Note that the Prince claimed for estates he had sold?'
+  title: Note that the Prince claimed for estates he had sold?
   kind: decision
-  text: 'In April 1815 the Prince asked Baron vom Stein to have the Tsar compensate him for the Kamień and Trąbczyn estates, and for 55,000 he had paid to free them. He did not say that he had sold Kamień to Leixner in 1804 and 1805 for 142,000, or that the 55,000 (a debt to Broniewski, I take it) was paid out of that price. Triebenfelds memorandum of the month before, with the same sums, says he sold them; Hardenberg wrote that the Prince had long been paid. It matters because it was the larger part of his case.'
+  text: In April 1815 the Prince asked Baron vom Stein to have the Tsar compensate him for the Kamień
+    and Trąbczyn estates, and for 55,000 he had paid to free them. He did not say that he had sold Kamień
+    to Leixner in 1804 and 1805 for 142,000, or that the 55,000 (a debt to Broniewski, I take it) was
+    paid out of that price. Triebenfelds memorandum of the month before, with the same sums, says he sold
+    them; Hardenberg wrote that the Prince had long been paid. It matters because it was the larger part
+    of his case.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -756,22 +790,27 @@ items:
   - type: doc
     slug: iiihamdaiiinr12765
     n: 4
-    label: 'The Prince to Stein'
+    label: The Prince to Stein
   - type: doc
     slug: oe1bu9454
     n: 286
-    label: 'Triebenfelds memorandum'
+    label: Triebenfelds memorandum
   - type: doc
     slug: oe1bu14526
     n: 5
-    label: 'The sale of 1804'
+    label: The sale of 1804
   nc: ''
   audit_note: ''
 - id: t978-olesnica-lease
   group: Where the sources disagree (stage 2, 2026-12-14)
-  title: 'Note that Triebenfeld blamed Glenck for a lease he later called his own?'
+  title: Note that Triebenfeld blamed Glenck for a lease he later called his own?
   kind: decision
-  text: 'In March 1805 Triebenfeld told the Prince that it was devilish of Glenck to keep quiet about two orders of the Kalisz chamber and to let the Oleśnica lease of 22 February 1804 be concluded against them. In September 1805 he wrote to the King that he himself had concluded that lease, and that consent was refused under a cabinet order issued after it. He may mean that it was made in his name as the Princes agent; that is my inference. It matters because it bears on how far his accusations against Glenck can be believed.'
+  text: In March 1805 Triebenfeld told the Prince that it was devilish of Glenck to keep quiet about two
+    orders of the Kalisz chamber and to let the Oleśnica lease of 22 February 1804 be concluded against
+    them. In September 1805 he wrote to the King that he himself had concluded that lease, and that consent
+    was refused under a cabinet order issued after it. He may mean that it was made in his name as the
+    Princes agent; that is my inference. It matters because it bears on how far his accusations against
+    Glenck can be believed.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -780,18 +819,22 @@ items:
   - type: doc
     slug: oe1bu9454
     n: 164
-    label: 'To the Prince'
+    label: To the Prince
   - type: doc
     slug: ihagrrep7cnr3705
     n: 1
-    label: 'To the King'
+    label: To the King
   nc: ''
   audit_note: ''
 - id: t979-triebenfeld-price
   group: Where the sources disagree (stage 2, 2026-12-14)
-  title: 'Flag the price Triebenfeld got for his estates?'
+  title: Flag the price Triebenfeld got for his estates?
   kind: decision
-  text: 'Four figures: his letter of July 1800 says he sold his estates to Prince George of Hessen for 280,000; his memoir says the Prince paid about 230,000, without saying that the writer was the seller; Łukasiewiczs study says 450,000; a pamphlet of 1807, repeated in a collection of 1861, says 400,000. The site already compares the letters with the memoir but not the price the memoir or Łukasiewicz gives. By your rule the letter stands; the question is whether readers are told of the other three.'
+  text: 'Four figures: his letter of July 1800 says he sold his estates to Prince George of Hessen for
+    280,000; his memoir says the Prince paid about 230,000, without saying that the writer was the seller;
+    Łukasiewiczs study says 450,000; a pamphlet of 1807, repeated in a collection of 1861, says 400,000.
+    The site already compares the letters with the memoir but not the price the memoir or Łukasiewicz
+    gives. By your rule the letter stands; the question is whether readers are told of the other three.'
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -800,14 +843,17 @@ items:
   - type: doc
     slug: oe1bu9454
     n: 108
-    label: 'His letter, 1800'
+    label: His letter, 1800
   nc: ''
   audit_note: ''
 - id: t980-debts-1806
   group: Where the sources disagree (stage 2, 2026-12-14)
-  title: 'Note the two statements of the Princes debts in 1806?'
+  title: Note the two statements of the Princes debts in 1806?
   kind: decision
-  text: 'In April 1806 a draft to the King put all the Princes debts without exception at 698,000, with a debt of 300,000 to the Courland heirs among them. In September 1806 a letter in the Princes name asking for a loan put all his debts without exception at 400,000, and its list leaves the Courland debt out. It matters because the lender was being asked to lend on that figure.'
+  text: In April 1806 a draft to the King put all the Princes debts without exception at 698,000, with
+    a debt of 300,000 to the Courland heirs among them. In September 1806 a letter in the Princes name
+    asking for a loan put all his debts without exception at 400,000, and its list leaves the Courland
+    debt out. It matters because the lender was being asked to lend on that figure.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -816,14 +862,17 @@ items:
   - type: doc
     slug: oe1bu9454
     n: 24
-    label: 'September 1806'
+    label: September 1806
   nc: ''
   audit_note: ''
 - id: t981-triebenfeld-bond
   group: Where the sources disagree (stage 2, 2026-12-14)
-  title: 'Note that the 250,000 registered as a loan from Triebenfeld may not have been one?'
+  title: Note that the 250,000 registered as a loan from Triebenfeld may not have been one?
   kind: decision
-  text: 'The mortgage register records that Triebenfeld had lent the Prince 250,000 on a bond of 1 June 1804. His letters show the mortgage being pledged to raise money and speak of it as the Princes, to be got back; in 1809 he used it to claim a say before all other creditors. That it was never money lent is my inference; no document says so. It matters because he was forever short of money himself.'
+  text: The mortgage register records that Triebenfeld had lent the Prince 250,000 on a bond of 1 June
+    1804. His letters show the mortgage being pledged to raise money and speak of it as the Princes, to
+    be got back; in 1809 he used it to claim a say before all other creditors. That it was never money
+    lent is my inference; no document says so. It matters because he was forever short of money himself.
   options:
   - Add it to the holding''s description
   - Not worth noting
@@ -832,18 +881,21 @@ items:
   - type: doc
     slug: iharep162nr295
     n: 3
-    label: 'The certificate'
+    label: The certificate
   - type: doc
     slug: oe1bu9454
     n: 187
-    label: 'His letter, 1806'
+    label: His letter, 1806
   nc: ''
   audit_note: ''
 - id: t982-discrepancy-reading-flags
   group: Where the sources disagree (stage 2, 2026-12-14)
-  title: 'Headings the discrepancy readers doubted'
+  title: Headings the discrepancy readers doubted
   kind: decision
-  text: 'The readers of stage 2 noticed headings that may be wrong in Oe 1 Bü 9454: letter 147 is filed as from Glenck but signed by Triebenfeld; letter 202 is dated 30 August 1810 where its text reads 20 August; letter 258 is filed as to Hohenlohe but reads as addressed to Hardenberg. I have not checked them against the scans. Shall I?'
+  text: 'The readers of stage 2 noticed headings that may be wrong in Oe 1 Bü 9454: letter 147 is filed
+    as from Glenck but signed by Triebenfeld; letter 202 is dated 30 August 1810 where its text reads
+    20 August; letter 258 is filed as to Hohenlohe but reads as addressed to Hardenberg. I have not checked
+    them against the scans. Shall I?'
   options:
   - Check them against the scans
   - Leave them
@@ -852,171 +904,34 @@ items:
   - type: doc
     slug: oe1bu9454
     n: 147
-    label: 'Letter 147'
+    label: Letter 147
   - type: doc
     slug: oe1bu9454
     n: 202
-    label: 'Letter 202'
+    label: Letter 202
   - type: doc
     slug: oe1bu9454
     n: 258
-    label: 'Letter 258'
-  nc: ''
-  audit_note: ''
-- id: t983-psb-trabczyn
-  group: Where the sources disagree (stage 3, 2026-12-14)
-  title: 'Note that the biographical dictionary gives Trąbczyn to the wrong Prusimski brother?'
-  kind: decision
-  text: 'The Polish Biographical Dictionary (1982) says Antoni Prusimski''s father Stefan owned Trąbczyn, and that Antoni got Kolno from his uncle Paweł. The court decree of 1784 has it the other way round: when the three brothers divided the property in 1740, Trąbczyn went to Paweł and Kolno to Stefan. The edition keeps to the decree. It matters because it is how Antoni came to hold Trąbczyn: from his uncle, not his father.'
-  options:
-  - Add a note to the dictionary entry's page and the decree's description
-  - Not worth noting
-  - Something else
-  links:
-  - type: doc
-    slug: app5320pozgr1181
-    n: 1
-    label: 'The decree of 1784'
-  nc: ''
-  audit_note: ''
-- id: t984-zabricki
-  group: Where the sources disagree (stage 3, 2026-12-14)
-  title: 'Marianna Prusimska''s second husband: is the name Zakrzewski rather than Zabricki?'
-  kind: decision
-  text: 'The 1784 decree is transcribed as marrying Marianna Prusimska to Casimir Zabricki, a reading you ruled on when you answered that holding''s spot sheet. The rest of the decree, and another summons of 1782, give her husband as Kazimierz Zakrzewski, and the word on the page can be read as a shortened Zakrzewski. That it is the same man is my inference. Shall I correct it?'
-  options:
-  - Correct it to Zakrzewski
-  - Keep Zabricki
-  - Something else
-  links:
-  - type: doc
-    slug: app5320pozgr1181
-    n: 1
-    label: 'The decree of 1784'
-  nc: ''
-  audit_note: ''
-- id: t985-emilienheim-date
-  group: Where the sources disagree (stage 4, 2026-12-14)
-  title: 'Emilienheim''s new name: 1891 on the site, 1892 in Breyer''s copy of the order'
-  kind: decision
-  text: 'Seven of the place entries say the German colony names were replaced in 1891, as the old geographical dictionary does. Albert Breyer copied the order renaming Emilienheim to Michalinów, by the provincial office at Kalisz, and dated it 29 September 1892. His line beneath it says it was written in during April of a year that can be read 1892 or 1897. The copy covers Emilienheim only, not the other colonies.'
-  options:
-  - Add the 1892 order to the Emilienheim (Michalinów) entry
-  - Leave the entries as they are
-  - Something else
-  links:
-  - type: doc
-    slug: app539680716
-    n: 3
-    label: 'Breyer''s copy'
-  nc: ''
-  audit_note: ''
-- id: t986-weigel-capital
-  group: Where the sources disagree (stage 4, 2026-12-14)
-  title: 'Note that Weigel''s capital is given as 200,000 złoty in one paper and 180,000 in the others?'
-  kind: decision
-  text: 'The banker Weigel sued Michalina for interest on a mortgage the Prince had put on Trąbczyn. The government report of 1834 and the ministry files give the capital as 30,000 thalers, which is 180,000 złoty. The printed summons that her son issued in 1860 gives it as 200,000 złoty. Which is right is not settled by anything I have read.'
-  options:
-  - Add a note to the summons' description
-  - Not worth noting
-  - Something else
-  links:
-  - type: doc
-    slug: app539680783
-    n: 1
-    label: 'The summons of 1860'
-  - type: doc
-    slug: agad118501169
-    n: 1
-    label: 'The report of 1834'
-  nc: ''
-  audit_note: ''
-- id: t987-german-pages-after-stage-6
-  group: Where the sources disagree (stage 6, 2026-12-15)
-  title: 'Bring the German pages in line with the corrections made to the English?'
-  kind: decision
-  text: 'Stage 6 corrected about 70 statements on the English pages: the era essays for the Hohenlohe, restitution, Prusimski-boundary, Wlodzimierz and twentieth-century eras (and the insurgency essay), 40 holding descriptions, the person pages, the timeline and one summary. You said not to touch the German for now, so the German pages still say what the English said before. The list is in docs/DISCREPANCY_PLAN.md, stage 6.'
-  options:
-  - Update the German pages now
-  - Wait until the German is next reviewed
-  - Something else
-  links:
-  - type: unit
-    slug: oe1bu9454
-    label: 'A holding whose description was corrected'
-  nc: ''
-  audit_note: ''
-- id: t989-boundary-surveyor
-  group: Where the sources disagree (stage 6, 2026-12-15)
-  title: 'Call the Kalisz and Inowrocław komornik a boundary surveyor everywhere, not a boundary chamberlain?'
-  kind: decision
-  text: 'The descriptions of Konin Gr.117, 118 and 153 call Czarnecki of Kalisz and Górski of Inowrocław boundary chamberlains. The translation of the documents and the glossary entry for komornik call the same officer a surveyor, and a chamberlain reads as a higher office (the podkomorzy). The era essay uses chamberlain too. Changing it means editing every page that names these officers.'
-  options:
-  - Say boundary surveyor everywhere
-  - Keep boundary chamberlain
-  - Something else
-  nc: ''
-  audit_note: ''
-- id: t990-letter-101-date
-  group: Where the sources disagree (stage 6, 2026-12-15)
-  title: 'Date letter 101 of Oe 1 Bü 9454 to December 1798 instead of May 1800?'
-  kind: decision
-  text: 'The record dates the Prince''s further petition about the Krotoszyn exchange, letter 101, to May 1800, from the words "at the end of the lease in 1800" in its text. The petition answers a letter of Voss of 1 December, which refused the exchange, and speaks of 1800 as still to come, so it was probably written soon after 4 December 1798. That is my inference; the letter itself has no date. The holding description no longer says 1800.'
-  options:
-  - Date it December 1798
-  - Leave the date
-  - Something else
-  links:
-  - type: doc
-    slug: oe1bu9454
-    n: 101
-    label: 'Letter 101'
-  nc: ''
-  audit_note: ''
-- id: t991-maps-new-georeferences
-  group: Maps (2026-12-15)
-  title: 'Use your ten new MapWarper georeferences as the maps'' fit, on the rule of 13 December?'
-  kind: decision
-  text: 'You made ten new georeferences (Blaeu 1665, von Pfau 1770, Zagórów 1799, Gilly 1802, Reymann 1834, Zagórów 1841, the 1890 road map, Messtischblatt 1940, Bildplan 1944, AMS 1962). Your rule of 13 December is that your points make the fit and the marks are only measured against it. On five maps (von Pfau, Gilly, Reymann, Zagórów 1841, the road map) the marks sit further from your points'' fit than from the fit the marks make alone, by 75 m to 1.5 km. On Blaeu 1665 your four points disagree with each other by about 9 km and the three marks lie 11 km from their places. docs/MAPS_UPDATE_PLAN.md has the table and the steps. Nothing has been changed yet.'
-  options:
-  - Apply your rule to all ten (recommended)
-  - Keep the marks in the fit on the five maps where they disagree
-  - Decide map by map after I show the reports
-  - Something else
-  nc: ''
-  audit_note: ''
-- id: t993-mark-unnamed-features
-  group: Maps (2026-12-15)
-  title: Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942
-  kind: task
-  text: 'The marking tool now has "A feature of this place, not the place itself": a label that keeps the place it stands beside and its own type (Manor house, Folwark, Cemetery, Brickworks, Tavern...). Tick it, choose the place and then the type; the form is what the map prints (H.H., M.H., Госп. д., Ф., Fr., Кл., Jsr. Fr., Евр. кл., Z.O., Кирп.). The place page then lists it under "Features marked on the maps" with the lettering and a link to the glossary. The forester''s house and hunter''s lodge southwest of Stanisławów are not features: they have their own page. Reload the labelling pages (Ctrl+F5) and press "Start from saved file" first.'
-  options: []
-  links: []
+    label: Letter 258
   nc: ''
   audit_note: ''
 - id: t994-places-page-types-and-feature-icons
   group: Maps (2026-12-15)
   title: Show each place's type, small feature icons and type-based map pins on the Places page
   kind: claude
-  text: 'The main Places page (/places/) lists each place with the one kind the gazetteer gives it, and its map pins are grouped by that kind alone. The maps now record more: every label has a type of its own (village, colony, Olęder settlement, settlement, folwark, manor house, mill, tavern, school and so on), the same place can have different types on different maps, and the features of a place (manor house, folwark, cemetery, Jewish cemetery, brickworks, distillery, tavern...) are marked separately. The editor has ruled (2026-12-17) that the list and the pins show each place as it is today, and that earlier designations belong in the description on the place''s page. Claude is to bring the list in line: the type beside each place name, a small and simple icon after the name for each kind of feature the place has (so as not to make the list harder to read, each icon with a short text on hover), and map pins whose symbol follows the type shown in the list. The icons are Claude''s to design and show you before they are kept. This changes only the Places page, in both languages. Built 2026-12-17 on your notes: the icons are on the page (kept unpublished); the redesigned set is on the sheet at http://localhost:8780/icons-1/ for your last look.'
-  options: []
-  links: []
-  nc: ''
-  audit_note: ''
-- id: t996-settle-main-type-of-40-places
-  group: Maps (2026-12-17)
-  title: Settle the main type of the 40 places whose maps give two or more different types
-  kind: task
-  text: 'The Places page shows one type beside each place: how the place is today, which is the gazetteer''s own kind (your OpenStreetMap check). For 40 places the maps give two or more types (a colony on one map, a village on another, a folwark, an Olęder settlement, a tavern and an apiary and so on). The spot sheet at http://localhost:8780/types-1/ lists them with the lettering from each map and Claude''s proposed main type already filled in, and keeps your answers in your browser; press "Save answers" and hand over the file it downloads. Until then the gazetteer''s kind stays as it is and the earlier designations are not yet written into the places'' descriptions. Where a place really was another type at an earlier date, tick "also true" so that the place page can say so in its text. The sheet is served by Claude from the review folder: if the address does not open, ask for it to be started again.'
-  options: []
-  links: []
-  nc: ''
-  audit_note: ''
-- id: t999-transcribe-plan-tables
-  group: Maps (2026-12-19)
-  title: Option for later - transcribe the tables of peasants and holdings on the Łódź plans
-  kind: task
-  text: 'Many of the plans of the Archiwum Państwowe w Łodzi (fond 39/98) carry a table beside the drawing, apparently the list of the peasants who received the land with the size of each holding; such a list would give the names of the settlers of each place (for the Olęders of the Łazińsk area above all) and could be transcribed as a table on the plan''s page, like the tables of the holdings. Seen at thumbnail size and not read, so to be confirmed when each sheet is opened: the colony Adelhof 1869 (chrusciki1869), Drzewce 1900 (drzewce1900a and drzewce1900b), Drzewce 1890 (drzewce1890b), Drzewce 1868 (drzewce1868), Grądzeń 1872 (gradzyn1872a and gradzyn1872b), Kopojno 1910 (kopojno1910c), Koszelewska Łąka 1876 (koszelewskalaka1876) and Łazińsk 1876 (lazinsk1876, the one the editor wants on the main Maps page, so the first to do). Nothing is to be done now: it waits for the editor''s word.'
+  text: 'The main Places page (/places/) lists each place with the one kind the gazetteer gives it, and
+    its map pins are grouped by that kind alone. The maps now record more: every label has a type of its
+    own (village, colony, Olęder settlement, settlement, folwark, manor house, mill, tavern, school and
+    so on), the same place can have different types on different maps, and the features of a place (manor
+    house, folwark, cemetery, Jewish cemetery, brickworks, distillery, tavern...) are marked separately.
+    The editor has ruled (2026-12-17) that the list and the pins show each place as it is today, and that
+    earlier designations belong in the description on the place''s page. Claude is to bring the list in
+    line: the type beside each place name, a small and simple icon after the name for each kind of feature
+    the place has (so as not to make the list harder to read, each icon with a short text on hover), and
+    map pins whose symbol follows the type shown in the list. The icons are Claude''s to design and show
+    you before they are kept. This changes only the Places page, in both languages. Built 2026-12-17 on
+    your notes: the icons are on the page (kept unpublished); the redesigned set is on the sheet at http://localhost:8780/icons-1/
+    for your last look.'
   options: []
   links: []
   nc: ''
@@ -1026,57 +941,96 @@ done:
   title: Is the Trąbczyn F of the 1886 plan the Trąbczyn F the gazetteer already has?
   date: '2026-12-21'
   answer: The same area
-  note: 'The 1886 label is linked to the existing Trąbczyn F, whose text and place now say it was created from land of the folwark of Szetlewek before the peasant reform (like A to E).'
+  note: The 1886 label is linked to the existing Trąbczyn F, whose text and place now say it was created
+    from land of the folwark of Szetlewek before the peasant reform (like A to E).
 - id: t1005-label-trabczyn-1886
   title: Label the Trąbczyn plan of 1886 (AN-489/5)
   date: '2026-12-21'
   answer: Labelled by you and imported
-  note: '46 labels imported, the map georeferenced from the marks (8 points, RMS about 284 m); readings of the title block, scale and year are Claude''s, for you to confirm. Zwierzyniec and Garbinek were adjusted on import (maps/trabczyn1886/notes.md).'
+  note: 46 labels imported, the map georeferenced from the marks (8 points, RMS about 284 m); readings
+    of the title block, scale and year are Claude's, for you to confirm. Zwierzyniec and Garbinek were
+    adjusted on import (maps/trabczyn1886/notes.md).
 - id: t1003-bibliography-differences
   title: Rule the differences between your bibliography and the records that Claude could not settle
   date: '2026-12-21'
   answer: Ruled point by point
-  note: 'Settled from your answers and the catalogue entries read in the browser: Białobłoty 1942, Perthées 1793, Gilly 1803 (AGAD 1/402/0/-/6-1), the Trąbczyn sketch "probably October 1791" (Borek), Pfau "l''Annee 1770", Pełzucki 1896 AN-4456/1-5 and Pełzucki as maker of the 1901 plan, 669 (1936-1938), 1333 (1865-1902), the titles of 801 and 782, the Warthegau chapter with the four names, Kodeks volumes 6 to 9 PWN and 10 and 11 the Society, Held with brackets. The short labels (Perthées 1798, Gilly 1802, Bildplan 1944, Trąbczyn 1790) stay as the folders'' names. AN-489/5 turned out to be a different map and became t1005.'
+  note: 'Settled from your answers and the catalogue entries read in the browser: Białobłoty 1942, Perthées
+    1793, Gilly 1803 (AGAD 1/402/0/-/6-1), the Trąbczyn sketch "probably October 1791" (Borek), Pfau "l''Annee
+    1770", Pełzucki 1896 AN-4456/1-5 and Pełzucki as maker of the 1901 plan, 669 (1936-1938), 1333 (1865-1902),
+    the titles of 801 and 782, the Warthegau chapter with the four names, Kodeks volumes 6 to 9 PWN and
+    10 and 11 the Society, Held with brackets. The short labels (Perthées 1798, Gilly 1802, Bildplan 1944,
+    Trąbczyn 1790) stay as the folders'' names. AN-489/5 turned out to be a different map and became t1005.'
 - id: t099-fix-the-code-hygiene
   title: Fix the code-hygiene gate that blocks regenerate.py
   date: '2026-12-21'
   answer: Waived with reasons (you said fix it; Claude chose the remedy)
-  note: 'check_pipeline.py now exits 0 (37 problems in 15 files, not the 23 first counted): four one-off scripts of 2026-10-30 carry a file waiver, the eleven others an inline waiver with the reason (ruling data, or one unit at a time). No literal was moved; none of the scripts is run again.'
+  note: 'check_pipeline.py now exits 0 (37 problems in 15 files, not the 23 first counted): four one-off
+    scripts of 2026-10-30 carry a file waiver, the eleven others an inline waiver with the reason (ruling
+    data, or one unit at a time). No literal was moved; none of the scripts is run again.'
 - id: t988-gazetteer-disagreements
-  title: 'Correct seven gazetteer entries that disagree with the documents?'
+  title: Correct seven gazetteer entries that disagree with the documents?
   date: '2026-12-21'
   answer: Correct them as described
-  note: 'Nine gazetteer entries edited at your word: Lusnie and Trąbczyńskie Nowe Olędry (Tribunal confirmed January 1782, Olęders handed back March 1782), Szetlew (the 1589 suit; Zakrzewski and his mother hold part), Podbiel, Łomów (the 1461 resignation, not a grant), Wrąbczyn (1384 investiture, the other claimant free to sue), Adamierz (300 and 200 marks charged, not 500 bequeathed), Augustinów and Kolonia Wrąbczyn (the lease of 1806 names no colony).'
+  note: 'Nine gazetteer entries edited at your word: Lusnie and Trąbczyńskie Nowe Olędry (Tribunal confirmed
+    January 1782, Olęders handed back March 1782), Szetlew (the 1589 suit; Zakrzewski and his mother hold
+    part), Podbiel, Łomów (the 1461 resignation, not a grant), Wrąbczyn (1384 investiture, the other claimant
+    free to sue), Adamierz (300 and 200 marks charged, not 500 bequeathed), Augustinów and Kolonia Wrąbczyn
+    (the lease of 1806 names no colony).'
 - id: t123-write-glossary-entries-for
   title: Write glossary entries for desiatin, sazhen and mansi
   date: '2026-12-21'
   answer: Written
-  note: 'Entries desiatin, sazhen (checked against Gloger) and mansus added to reference/glossary.yml in English and German; desiatin and mansus stay checked: false, since no reference work online here names them, and each entry''s source says what it rests on.'
+  note: 'Entries desiatin, sazhen (checked against Gloger) and mansus added to reference/glossary.yml
+    in English and German; desiatin and mansus stay checked: false, since no reference work online here
+    names them, and each entry''s source says what it rests on.'
 - id: t1004-bibliography-reference-works
   title: Complete the entries of the dictionaries and encyclopedias the glossary cites
   date: '2026-12-20'
   answer: Completed from the digital editions and your answers
-  note: 'Adelung and Grimm with volume and column from the Woerterbuchnetz; Krünitz with volume and pages of all 36 entries read from the Trier edition by pipeline/build/kruenitz_pages.py (reference/kruenitz_pages.yml); four Gloger entries from the Wikisource index and Folwark (vol. 2, 161) from the editor; Arct pages 391 and 774 and the Mencel fonds from the editor. Grimm is cited 1854-1961 (the last fascicle appeared in January 1961; the Göttingen Academy dates the completion of the first edition to 1960): the volumes'' title page is not read.'
+  note: 'Adelung and Grimm with volume and column from the Woerterbuchnetz; Krünitz with volume and pages
+    of all 36 entries read from the Trier edition by pipeline/build/kruenitz_pages.py (reference/kruenitz_pages.yml);
+    four Gloger entries from the Wikisource index and Folwark (vol. 2, 161) from the editor; Arct pages
+    391 and 774 and the Mencel fonds from the editor. Grimm is cited 1854-1961 (the last fascicle appeared
+    in January 1961; the Göttingen Academy dates the completion of the first edition to 1960): the volumes''
+    title page is not read.'
 - id: t1001-bibliography-gaps-works
   title: Fill the remaining gaps in the printed works and the press of the bibliography
   date: '2026-12-20'
   answer: Closed from the works' web pages and your answers
-  note: 'Boniecki vol. 2 (1900, Gebethner i Wolff, from the title page), Dorow, Nazwy miejscowe Polski, four Gloger pages and the newspapers (Chicago needs no page) from the web pages; Żychliński 1885 (Leitgeber), the fonds, the survey date, Mencel and Gloger Folwark (vol. 2, 161) from the editor; Pachoński is vol. 28, 1984-85, settled from the alphabetical order of the PSB, and the work is now cited Pachoński (1984).'
+  note: Boniecki vol. 2 (1900, Gebethner i Wolff, from the title page), Dorow, Nazwy miejscowe Polski,
+    four Gloger pages and the newspapers (Chicago needs no page) from the web pages; Żychliński 1885 (Leitgeber),
+    the fonds, the survey date, Mencel and Gloger Folwark (vol. 2, 161) from the editor; Pachoński is
+    vol. 28, 1984-85, settled from the alphabetical order of the PSB, and the work is now cited Pachoński
+    (1984).
 - id: t1002-bibliography-gaps-archives-maps
   title: Name the fonds of three holdings and the date of your cemetery visit
   date: '2026-12-20'
   answer: Supplied by the editor
-  note: 'The editor: AGAD 1/174/0/1/6 and 1/174/0/2/73 are of the fonds Komisja Rządząca; APP 53/71/0/-/57 of Sąd Patrymonialny - Trąbczyn (which is also the fonds of the Mencel description, address szukajwarchiwach.gov.pl zespol 13147); the cemetery visit was on April 8, 2023, and the survey is kept in the author''s papers. Written into reference/bibliography.yml.'
+  note: 'The editor: AGAD 1/174/0/1/6 and 1/174/0/2/73 are of the fonds Komisja Rządząca; APP 53/71/0/-/57
+    of Sąd Patrymonialny - Trąbczyn (which is also the fonds of the Mencel description, address szukajwarchiwach.gov.pl
+    zespol 13147); the cemetery visit was on April 8, 2023, and the survey is kept in the author''s papers.
+    Written into reference/bibliography.yml.'
 - id: t998-other-hands-look-and-names
   title: Rule how a second writer's text looks and what it is called
   date: '2026-12-19'
   answer: Build it as in the mock-up; a writer keeps one number throughout a document
-  note: 'The editor: Claude identifies how many writers a text has and follows each through it, so it can be more than two; the display style as proposed; the receiving office label stays. Built: the main text plain, another voice an indented block under a thin coloured rule with a title ending in a colon (the writer''s name where the page gives it, otherwise "Writer 2:", "Writer 3:"), routine marks as one grey line, in the German views and the English view. Writers named so far: Goldbeck (Nr. 1413 doc. 5), the King (Nr. 3067), Stägemann (Nr. 12765 doc. 1), Ubysz (Konin Gr.145); Nr. 12765 doc. 6 has one draftsman, Writer 2, in both blocks. EDITORIAL_RULES, "How a voice is shown".'
+  note: 'The editor: Claude identifies how many writers a text has and follows each through it, so it
+    can be more than two; the display style as proposed; the receiving office label stays. Built: the
+    main text plain, another voice an indented block under a thin coloured rule with a title ending in
+    a colon (the writer''s name where the page gives it, otherwise "Writer 2:", "Writer 3:"), routine
+    marks as one grey line, in the German views and the English view. Writers named so far: Goldbeck (Nr.
+    1413 doc. 5), the King (Nr. 3067), Stägemann (Nr. 12765 doc. 1), Ubysz (Konin Gr.145); Nr. 12765 doc.
+    6 has one draftsman, Writer 2, in both blocks. EDITORIAL_RULES, "How a voice is shown".'
 - id: t999-fee-and-registry-notes-label
-  title: How should the fee notes and registry numbers on the address panels of the Prussian documents be labelled?
+  title: How should the fee notes and registry numbers on the address panels of the Prussian documents
+    be labelled?
   date: '2026-12-17'
   answer: Set them apart under a new label "Issuing office"
-  note: 'The editor: "You can use issuing office." A new kind of set-apart block (issuing_notes.yml, label "Issuing office", German "Ausstellende Behörde") in the build, the translator''s marks, the layout editor and the site; applied to 12 pages of Oe 1 Bü 14525 and 14526 (images seen on all of them). Where the fee lines or the number are not in the transcription (the numbers 2680, 5573 and 5889, some fee lines of 0034_a2 and 0129_b) they are left for a reader pass.'
+  note: 'The editor: "You can use issuing office." A new kind of set-apart block (issuing_notes.yml, label
+    "Issuing office", German "Ausstellende Behörde") in the build, the translator''s marks, the layout
+    editor and the site; applied to 12 pages of Oe 1 Bü 14525 and 14526 (images seen on all of them).
+    Where the fee lines or the number are not in the transcription (the numbers 2680, 5573 and 5889, some
+    fee lines of 0034_a2 and 0129_b) they are left for a reader pass.'
 - id: t997-read-four-new-russian-forms
   title: Check Claude's Russian readings of two labels on Mapa dróg 1890
   date: '2026-12-18'
@@ -1086,35 +1040,39 @@ done:
   title: Decide the open points left by the label import of 18 December 2026
   date: '2026-12-18'
   answer: Settled
-  note: 'The editor: the two older settlement labels (Trójwiorstówki 1880 and the Russian sheet) belong to Kolonia Białobrzeg; Huta Łukomska becomes a hamlet; the Lipowa Górka labels were removed on purpose and the place is outside the area of interest (removed); the Wlk. Bor removal was an error (the label stays); the diacritic is added to Krzyżowe Jeziorko.'
+  note: 'The editor: the two older settlement labels (Trójwiorstówki 1880 and the Russian sheet) belong
+    to Kolonia Białobrzeg; Huta Łukomska becomes a hamlet; the Lipowa Górka labels were removed on purpose
+    and the place is outside the area of interest (removed); the Wlk. Bor removal was an error (the label
+    stays); the diacritic is added to Krzyżowe Jeziorko.'
 - id: t995-places-page-type-rule
   title: Which type does the Places page show for a place that the maps call by different types?
   date: '2026-12-17'
   answer: The place as it is today (the gazetteer's own kind)
-  note: 'The editor: keep it simple. The list and the map pin show the type as it is today; the past designations are left to the description on each place''s page.'
+  note: 'The editor: keep it simple. The list and the map pin show the type as it is today; the past designations
+    are left to the description on each place''s page.'
 - id: t992-label-two-new-sheets
   title: Label the two new map sheets (Trójwiorstówki LoC and the Konin district map of 1942)
   date: '2026-12-16'
   answer: Labelled
-  note: 'Both labelled and put on the site; the Russian sheet is dated 1872 from the note at its foot.'
+  note: Both labelled and put on the site; the Russian sheet is dated 1872 from the note at its foot.
 - id: t968-lusnie-text-and-von-pfau
   title: Change the Lusnie Olędry sentence about maps
   date: '2026-12-13'
   answer: Say that von Pfau is older, and that the link is an assumption
-  note: 'The editor: the page notes that the map is older than the settlement, that the mark could be part
-    of Trąbczyńskie Stare Olędry, and that the map is not precise enough to settle it.'
+  note: 'The editor: the page notes that the map is older than the settlement, that the mark could be
+    part of Trąbczyńskie Stare Olędry, and that the map is not precise enough to settle it.'
 - id: t967-labels-2026-12-12-open-points
   title: Rule on the new places and doubtful points from the map labels of 12 December
   date: '2026-12-13'
   answer: Places added; MapWarper points first
-  note: 'The editor: entries for the new places, Szetlewek marked again, the scattered colonies kept out of
-    the alignment, and MapWarper points to be used before marks.'
+  note: 'The editor: entries for the new places, Szetlewek marked again, the scattered colonies kept out
+    of the alignment, and MapWarper points to be used before marks.'
 - id: t965-mark-bialobrzeg-on-maps
   title: Mark Białobrzeg on every map where it appears
   date: '2026-12-13'
   answer: Marked and handed over on 2026-12-12
-  note: 'The village is labelled on the Army map of 1962, the roads map, the Messtischblatt, Reymann, Richter,
-    the Słupca map and Trójwiorstówki; the mill of the name on Gilly, Perthées and Reymann.'
+  note: The village is labelled on the Army map of 1962, the roads map, the Messtischblatt, Reymann, Richter,
+    the Słupca map and Trójwiorstówki; the mill of the name on Gilly, Perthées and Reymann.
 - id: t963-scan-check-3570-questions
   title: 'The scan check, Nr. 3570: the readings in the file on the King''s gifts of 1796 that the scans
     do not settle'
@@ -1985,4 +1943,64 @@ done:
   title: Add Honrichs's 1808 permission at Sophiental? (IMG_5189 on hold)
   date: '2026-12-04'
   answer: Leave the Honrichs 1808 entry out
-  note: 'Not added to the edition. The reading stays in units/app539680669/intake/other_notebooks_2026-11-28.md. The hold on IMG_5189 (the 1838 Bruntsch list) continues as t964-bruntsch-list-on-hold.'
+  note: Not added to the edition. The reading stays in units/app539680669/intake/other_notebooks_2026-11-28.md.
+    The hold on IMG_5189 (the 1838 Bruntsch list) continues as t964-bruntsch-list-on-hold.
+- id: t999-transcribe-plan-tables
+  title: Option for later - transcribe the tables of peasants and holdings on the Łódź plans
+  date: '2026-12-21'
+  answer: Not needed
+  note: ''
+- id: t996-settle-main-type-of-40-places
+  title: Settle the main type of the 40 places whose maps give two or more different types
+  date: '2026-12-21'
+  answer: Done
+  note: ''
+- id: t993-mark-unnamed-features
+  title: Mark the unnamed features on the two 1:126 000 sheets and the Konin district map of 1942
+  date: '2026-12-21'
+  answer: Done
+  note: ''
+- id: t991-maps-new-georeferences
+  title: Use your ten new MapWarper georeferences as the maps' fit, on the rule of 13 December?
+  date: '2026-12-21'
+  answer: Something else
+  note: Always use the MapWarper georeferences over the labels I've made on the maps.
+- id: t990-letter-101-date
+  title: Date letter 101 of Oe 1 Bü 9454 to December 1798 instead of May 1800?
+  date: '2026-12-21'
+  answer: Date it December 1798
+  note: Specify that the date is inferred
+- id: t989-boundary-surveyor
+  title: Call the Kalisz and Inowrocław komornik a boundary surveyor everywhere, not a boundary chamberlain?
+  date: '2026-12-21'
+  answer: Say boundary surveyor everywhere
+  note: ''
+- id: t987-german-pages-after-stage-6
+  title: Bring the German pages in line with the corrections made to the English?
+  date: '2026-12-21'
+  answer: Something else
+  note: All German versions of pages should be put on hold until the English version of the site is completed.
+- id: t985-emilienheim-date
+  title: 'Emilienheim''s new name: 1891 on the site, 1892 in Breyer''s copy of the order'
+  date: '2026-12-21'
+  answer: This source is superior to the others because it adds detailed evidence with dates. What makes
+    more sense with the dates? 1892 is the first one, the second one could be 92 or 97 - but would it
+    make sense for something to be entered before it's renamed? Or perhaps it was renamed and not changed
+    until 5 years later in 1897? Can you help me out with this?
+  note: ''
+- id: t986-weigel-capital
+  title: Note that Weigel's capital is given as 200,000 złoty in one paper and 180,000 in the others?
+  date: '2026-12-21'
+  answer: Add a note to the summons' description
+  note: ''
+- id: t983-psb-trabczyn
+  title: Note that the biographical dictionary gives Trąbczyn to the wrong Prusimski brother?
+  date: '2026-12-21'
+  answer: Sounds like the Polish Biographical Dictionary is wrong, and that the claim of Stefan owning
+    Trąbczyn should be disregarded.
+  note: ''
+- id: t984-zabricki
+  title: 'Marianna Prusimska''s second husband: is the name Zakrzewski rather than Zabricki?'
+  date: '2026-12-21'
+  answer: Correct it to Zakrzewski
+  note: ''
