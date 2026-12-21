@@ -6990,3 +6990,12 @@ Trąbczyn 1790 (a sketch on a book page), Perthées 1798 (a mosaic of sheets; th
 - A heredoc holding a backslash (a regex, a newline escape) is refused by the hook; write the script with the Write tool. Closing a
   to-do item: do not round-trip `todo.yml` through `yaml.safe_dump` (it rewrites all 3,000 lines); cut the item's block and add the
   `done:` entry as text.
+
+## Catalogue pages need the browser (2026-12-21)
+
+szukajwarchiwach.gov.pl unit pages return an empty body to WebFetch; the Claude in Chrome extension (Chromium open,
+signed in, extension connected) reads them with `get_page_text` and the JSTOR chapter pages after their passive
+check. The Wielkopolska Digital Library throttles after a few requests ("Site is under high load"): stop, do not
+loop. The archive's dates and titles are the bibliography's (`unit_details` / `map_details` in
+`reference/bibliography.yml`); a map's short label and slug keep the folder's year when the sheet's date is
+corrected (the year field and the bibliography follow the catalogue).

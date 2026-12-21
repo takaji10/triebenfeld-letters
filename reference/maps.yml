@@ -95,7 +95,7 @@ maps:
     # Brought in with the bulk batch of 2026-11-06. The map of record is the
     # full sheet (the editor's word: "Full sheet, ignore my crop" - their own
     # _crop.jpg in the folder is not used).
-    title: "Supplement a la grande Carte de la Pologne qui a paru en 25 l'Anne 1770 a Berlin"
+    title: "Supplement a la grande Carte de la Pologne qui a paru en 25 l'Annee 1770 a Berlin"
     title_en: "Supplement to the great Map of Poland that appeared in the year 1770 at Berlin"
     maker: "Theodor Philip von Pfau"
     holder: "Archiwum Główne Akt Dawnych, Warsaw (AGAD)"
@@ -133,8 +133,8 @@ maps:
     tiles: "https://takaji10.github.io/triebenfeld-maps/trabczyn1790/info.json"
     in_project: true
   perthees1798:
-    cited_as: "Perthées 1798"
-    year: 1798
+    cited_as: "Perthées 1798"    # the short form and the slug keep the folder's 1798; the sheet is 1793 (below)
+    year: 1793    # the editor, 2026-12-21: AGAD's catalogue entry (AK 102) dates the sheet 1793
     kind: regional
     collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # Brought in with the bulk batch of 2026-11-06; docs/ADDING_A_MAP.md.
@@ -669,8 +669,8 @@ maps:
     tiles: "https://takaji10.github.io/triebenfeld-maps/messtischblatt1940/info.json"
     in_project: true    # the editor's marks of 2026-12-12 imported
   bildplan1944:
-    cited_as: "Bildplan 1944"
-    year: 1944
+    cited_as: "Bildplan 1944"    # the short form and the slug keep the folder's 1944; the sheet is 1942 (below)
+    year: 1942    # the editor, 2026-12-21: the sheet is of 1942 (the record's 1944 was the end of the folder's range)
     kind: topographic
     collection: map    # a map shows an area with many place names (the Maps page); a plan one village, estate, field or boundary (the place pages and the plans index); the editor, 2026-12-19
     # NEW (the bulk batch of 2026-11-06): the German photomap on the TK25

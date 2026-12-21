@@ -51,7 +51,8 @@ unit_details:
     fonds: Sąd Patrymonialny - Trąbczyn
   app539680801:
     fonds: Albert Breyer - spuścizna (1889-1939; nauczyciel szkoły niemieckiej w Sompolnie pow. kolski, badacz - regionalista)   # by the fonds number 968 of its signature, as 545, 669, 782 and 783
-    note: Copies made about 1930
+    note: Copies dated 1930
+    archive_title: "[Odpis dokumentów w sprawie parcelacji majątków Zagórowo, Witów i Trąbczyn z lat 1805-1806] - woj. poznańskie"
   app5314550221:
     note: Eighteenth-century copy-book
   app5320pozgr1181:
@@ -60,9 +61,20 @@ unit_details:
     fonds: Archiwum Arcybiskupów Gnieźnieńskich
   app539680545:
     date_span: "1930-1939"
+  # The archive's own entries (szukajwarchiwach.gov.pl, read 2026-12-21 at the editor's word): titles and dates as catalogued.
+  apl399801333:
+    date_span: "1865-1902"
+  app539680669:
+    date_span: "1936-1938"
+    archive_title: "Grodziec [Notatki dotyczące Grodźca, Józefowa Zamentu, Łazińska i innych okolicznych miejscowości [pow toruńskiego] wykonane na podstawie ksiąg kościołów ewangelickich z XIX w kronik i tradycji ustnej ludności niemieckiej]"
+  app539680782:
+    archive_title: "[Umowa zawarta między nauczycielem Samuelem Adolphem i reprezentacją Holędrów trąpczyńskich, pow słupski, o nauczanie dzieci - 14 III 1820] Odpis"
+    note: Copy dated 1930
 
 # The same for maps and plans (reference/maps.yml does not carry them).
 map_details:
+  gilly1802:
+    year: "1802–1803"    # the editor, 2026-12-21: the Toruń catalogue entry (69/2/0/1.1/5) dates the atlas 1802-1803; `year` in maps.yml stays 1802
   colberg1827:
     title: Mappa jeneralna woiewództwa kaliskiego. In Atlas Królestwa Polskiego = Atlas du Royaume de Pologne
   chrzanowski1859:
