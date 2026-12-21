@@ -81,6 +81,10 @@ sources:
     title: 'III. HA MdA III Nr. 12366, doc. 6: judgments of 1826-1828'
     kind: document
     url: /documents/iiihamdaiiinr12366/5/
+  ihagrrep7cnr1413:
+    title: 'I. HA GR, Rep. 7 C, Nr. 1413, doc. 13: Michalina''s petition to the King, 17 February 1798'
+    kind: document
+    url: /documents/ihagrrep7cnr1413/13/
   agad1807:
     title: 'AGAD 1/174/0/1/6, doc. 2: resolution of the Governing Commission, 21 July 1807'
     kind: document
@@ -1163,10 +1167,17 @@ people:
     - type: BIRT
       date: '1778'
       place: trabczyn
+      note: The necrology of 1851 as the database gives it; one of two possible births (the editor, 2026-12-21).
       cite:
       - source: mdb
         page: 4.285.273 ("Urodzona w roku 1778 - Trąbczyn")
         exact: true
+    - type: BIRT
+      date: ABT 1782
+      note: From her own statement in February 1798 that she was fifteen, made in a petition to the King; suspect, as her accounts to the Prussian government are (the editor, 2026-12-21).
+      cite:
+      - source: ihagrrep7cnr1413
+        page: doc 13
     - type: EVEN
       label: Restored to Trąbczyn
       date: 21 JUL 1807

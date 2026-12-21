@@ -17566,6 +17566,24 @@
     "doc_line": 30
    },
    {
+    "uid": "oe1bu9454-202",
+    "surface": "T[riebenfeld]",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14482,
+    "doc_line": 11
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Triebenfeld",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14504,
+    "doc_line": 33
+   },
+   {
     "uid": "oe1bu9454-200",
     "surface": "Triebenfeld",
     "page": 2,
@@ -17591,24 +17609,6 @@
     "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
     "line": 14467,
     "doc_line": 29
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "T[riebenfeld]",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14482,
-    "doc_line": 11
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Triebenfeld",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14504,
-    "doc_line": 33
    },
    {
     "uid": "oe1bu9454-204",
@@ -27644,6 +27644,24 @@
     "doc_line": 44
    },
    {
+    "uid": "oe1bu9454-202",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Weigel",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14474,
+    "doc_line": 3
+   },
+   {
     "uid": "oe1bu9454-200",
     "surface": "Weigel",
     "page": 1,
@@ -27723,24 +27741,6 @@
     "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
     "line": 14453,
     "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Weigel",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14474,
-    "doc_line": 3
    },
    {
     "uid": "oe1bu9454-204",

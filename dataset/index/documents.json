@@ -16849,7 +16849,7 @@
   "date_precision": "day",
   "date_source": "signature",
   "place": "Trąbczyn",
-  "sender": "Glenck",
+  "sender": "von Triebenfeld",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 3,
   "n_lines": 63,
@@ -24831,6 +24831,47 @@
   "permalink": "/documents/oe1bu9454/199/"
  },
  {
+  "uid": "oe1bu9454-202",
+  "unit": "oe1bu9454",
+  "letter_id": "202",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1810-08-20",
+  "date_precision": "day",
+  "date_source": "supplied",
+  "place": "Schweinern",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 1,
+  "n_lines": 36,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0381_a",
+    "image": "Oe_1_Bu_9454_0381_a-L202_01.jpg"
+   }
+  ],
+  "uncertainty_count": 1,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 2,
+  "estates": [
+   "zagorowo"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "partly garbled",
+  "title": "letter 202",
+  "path": "documents/oe1bu9454-202.json",
+  "text_path": "text/oe1bu9454-202.txt",
+  "permalink": "/documents/oe1bu9454/202/"
+ },
+ {
   "uid": "oe1bu9454-200",
   "unit": "oe1bu9454",
   "letter_id": "200",
@@ -24957,47 +24998,6 @@
   "path": "documents/oe1bu9454-201.json",
   "text_path": "text/oe1bu9454-201.txt",
   "permalink": "/documents/oe1bu9454/201/"
- },
- {
-  "uid": "oe1bu9454-202",
-  "unit": "oe1bu9454",
-  "letter_id": "202",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1810-08-30",
-  "date_precision": "day",
-  "date_source": "supplied",
-  "place": "Schweinern",
-  "sender": "",
-  "recipient": "",
-  "n_pages": 1,
-  "n_lines": 36,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0381_a",
-    "image": "Oe_1_Bu_9454_0381_a-L202_01.jpg"
-   }
-  ],
-  "uncertainty_count": 1,
-  "has_damage": false,
-  "rough_transcription": false,
-  "mentions": 4,
-  "places_named": 2,
-  "estates": [
-   "zagorowo"
-  ],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "partly garbled",
-  "title": "letter 202",
-  "path": "documents/oe1bu9454-202.json",
-  "text_path": "text/oe1bu9454-202.txt",
-  "permalink": "/documents/oe1bu9454/202/"
  },
  {
   "uid": "oe1bu9454-204",
@@ -28619,7 +28619,7 @@
   "date_source": "signature",
   "place": "Wien",
   "sender": "von Triebenfeld",
-  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "Hardenberg",
   "n_pages": 1,
   "n_lines": 36,
   "scans": [
