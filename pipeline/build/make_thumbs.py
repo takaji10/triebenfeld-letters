@@ -13,8 +13,9 @@ cannot collide:
                        (the same first page the holding's own list shows)
   np-<slug>.jpg        a press item's first clipping page, from the item's
                        picture in site/assets/newspapers/<slug>/
-  lit-<slug>.jpg       a work's first imaged page, from its figures
-                       (dataset/literature/index.json)
+  lit-<slug>.jpg       a work's cover where literature/<slug>/cover.jpg
+                       exists (the editor's), else its first imaged page,
+                       from its figures (dataset/literature/index.json)
   map-<key>.jpg        a map's whole face, fetched from its published
                        tiles' lowest whole-map level (scale 1/32; the tile
                        service has no other whole-map level)
@@ -140,13 +141,17 @@ def literature(expected):
         works = json.load(f)
     for w in works:
         figs = w.get('figures') or {}
-        if not figs:
+        # A cover the editor supplied (literature/<slug>/cover.jpg, 2026-12-21)
+        # is the work's thumb; only where there is none, its first imaged page.
+        cover = os.path.join(ROOT, 'literature', w['slug'], 'cover.jpg')
+        src = cover if os.path.isfile(cover) else None
+        if src is None and not figs:
             continue
         # the work's first numbered page of those that have a picture,
         # imaged or not
-        src = None
-        for key in sorted(figs, key=lambda k: int(re.match(r'\d+', k).group())
-                          if re.match(r'\d+', k) else 10 ** 9):
+        for key in ([] if src else sorted(
+                figs, key=lambda k: int(re.match(r'\d+', k).group())
+                if re.match(r'\d+', k) else 10 ** 9)):
             candidate = os.path.join(LIT_ASSETS, w['slug'], figs[key])
             if os.path.isfile(candidate):
                 src = candidate

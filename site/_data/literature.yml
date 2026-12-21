@@ -23,7 +23,7 @@
   published_card: Herbarz polski, part I, vol. 2, Warsaw 1900
   title_card: Herbarz polski, cz. I, t. 2
   title_en_card: Polish Armorial, part I, vol. 2
-  thumb: null
+  thumb: /assets/thumbs/lit-boniecki1900.jpg
   pages: 0
 - slug: breyer1935gaue
   kind: study
@@ -142,7 +142,7 @@
   published_card: null
   title_card: null
   title_en_card: null
-  thumb: null
+  thumb: /assets/thumbs/lit-feuerbraende1807.jpg
   pages: 403
 - slug: dabrowska1976
   kind: reference
@@ -213,7 +213,7 @@
   published_card: null
   title_card: null
   title_en_card: null
-  thumb: null
+  thumb: /assets/thumbs/lit-dorow1843.jpg
   pages: 12
 - slug: tekidworzaczka
   kind: reference
@@ -307,7 +307,7 @@
   published_card: null
   title_card: null
   title_en_card: null
-  thumb: null
+  thumb: /assets/thumbs/lit-held1801.jpg
   pages: 255
 - slug: janocki1779
   kind: reference
@@ -402,7 +402,7 @@
   published_card: null
   title_card: null
   title_en_card: null
-  thumb: null
+  thumb: /assets/thumbs/lit-kneifel1964.jpg
   pages: 23
 - slug: ostensacken2001
   kind: history
@@ -426,7 +426,7 @@
   published_card: null
   title_card: null
   title_en_card: null
-  thumb: null
+  thumb: /assets/thumbs/lit-ostensacken2001.jpg
   pages: 14
 - slug: kucharski2023
   kind: article
@@ -520,7 +520,7 @@
   published_card: null
   title_card: null
   title_en_card: null
-  thumb: null
+  thumb: /assets/thumbs/lit-materialien1861.jpg
   pages: 236
 - slug: mielewczyk2017
   kind: article

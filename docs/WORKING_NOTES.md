@@ -7083,3 +7083,7 @@ links only where the page exists (`has_page`); dictionary entries and the editor
   the arguments for her rested on facts she had presented "with more art than truth" (III. HA MdA, III. Nr. 12366, doc. 3). Her birth stands as two entries
   (1778 from the necrology of 1851 via the genealogical database; about 1782 from her own age of fifteen in 1798, suspect), on her page and in the owners' tree.
 
+
+## Book covers on the literature cards (2026-12-21)
+
+The editor supplies covers; a reduced copy (max 1000 x 1600, JPEG) goes in `literature/<slug>/cover.jpg`. `pipeline/build/make_thumbs.py` prefers it to the first imaged page for `site/assets/thumbs/lit-<slug>.jpg`, so a cover replaces the page thumb (Chodyla) and a work with no figures gets one too. Not in the repository: the full-size originals (one was 10 MB). Eight so far: ostensacken2001, held1801, dorow1843, kneifel1964, materialien1861, feuerbraende1807, chodyla2015, boniecki1900 (the editor's "herbarzpolski" file, Adam Boniecki). Source filenames hold non-ASCII letters: `python -I` with a plain print of them fails under cp1252, print ASCII only.
