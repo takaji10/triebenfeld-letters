@@ -7077,3 +7077,9 @@ links only where the page exists (`has_page`); dictionary entries and the editor
   cites other holdings), stating the documents' words and dates and what is Claude's reading, never a verdict the documents do not give.
 - Prusimski's death (t969) is shown as uncertain on his page, from the three accounts; the editor leans to 1803 (Kircheisen) over Michalina's early death
   and Pachoński's "about 1806".
+
+- Letter 202 of Oe 1 Bü 9454 is dated **20 August 1810** (the editor read the scan, 2026-12-21). Michalina Prusimska's accounts to the Prussian government
+  (the petitions of 1817 and 1818, and probably her statements of age in 1798) are not to be taken at their word: the foreign ministry said in 1819 that
+  the arguments for her rested on facts she had presented "with more art than truth" (III. HA MdA, III. Nr. 12366, doc. 3). Her birth stands as two entries
+  (1778 from the necrology of 1851 via the genealogical database; about 1782 from her own age of fifteen in 1798, suspect), on her page and in the owners' tree.
+

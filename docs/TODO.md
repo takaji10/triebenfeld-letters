@@ -6,15 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 4 decision, 6 task, 15 claude, 8 waiting.
-
-## The pipeline (2026-12-21)
-
-- [ ] **Fix the failing description check of Breyer's notebook of 1936 (53/968/0/-/669)** (`t1008-description-check-669`, claude). pipeline/review/check_unit_text.py stops the full rebuild (regenerate.py) because the
-      page of 53/968/0/-/669 says "the liquidation table gives 14 June 1892" after a
-      citation of document 1, and 1892 is not in that document. The sentence was written
-      in stage 6 (2026-12-14). It needs its figure moved to a context paragraph or cited
-      to the table's own document.
+32 open: 4 decision, 6 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

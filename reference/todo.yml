@@ -1,17 +1,6 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
-- id: t1008-description-check-669
-  group: The pipeline (2026-12-21)
-  title: Fix the failing description check of Breyer's notebook of 1936 (53/968/0/-/669)
-  kind: claude
-  text: pipeline/review/check_unit_text.py stops the full rebuild (regenerate.py) because the page of
-    53/968/0/-/669 says "the liquidation table gives 14 June 1892" after a citation of document 1, and
-    1892 is not in that document. The sentence was written in stage 6 (2026-12-14). It needs its figure
-    moved to a context paragraph or cited to the table's own document.
-  links: []
-  nc: ''
-  audit_note: ''
 - id: t997-mark-other-hands-and-catchwords
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings
@@ -647,6 +636,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1008-description-check-669
+  title: Fix the failing description check of Breyer's notebook of 1936 (53/968/0/-/669)
+  date: '2026-12-21'
+  answer: Fixed by Claude
+  note: 'The figure of 14 June 1892 stands in a context paragraph citing the liquidation table; the check passes and regenerate.py runs to its end.'
 - id: t969-prusimski-death
   title: 'Antoni Prusimski''s death: the person page gives 1803, abroad'
   date: '2026-12-21'
@@ -1738,7 +1732,7 @@ done:
   title: 'Michalinas birth year and first marriage: the documents do not fit what the site says'
   date: '2026-12-21'
   answer: Add it to the holding''s description
-  note: 'Added to the description of Nr. 1413: she called herself fifteen in February 1798 (born about 1782), and signs Prusimska in March 1798 and January 1802; the person page still gives her birth as 1778 and is for you to decide.'
+  note: 'Added to the description of Nr. 1413: she called herself fifteen in February 1798 (born about 1782), and signs Prusimska in March 1798 and January 1802; her person page and the owners'' tree now give two possible births, 1778 (the necrology) and about 1782 (her own statement, suspect, as her accounts to the Prussian government are).'
 - id: t976-support-at-petersburg
   title: Note that the government told the Prince one thing and its envoy another?
   date: '2026-12-21'
@@ -1773,4 +1767,4 @@ done:
   title: Headings the discrepancy readers doubted
   date: '2026-12-21'
   answer: Check them against the scans
-  note: 'Checked on the scans, 2026-12-21: letter 147 is signed ''v Triebenfeld'' (the sender ''Glenck'' came from a postscript) and is corrected; letter 258 has no addressee line and is addressed to Hardenberg, not the Prince, and is corrected; letter 202''s dateline reads ''...ten Aug. 10 in Schweinern'' with a first digit of the day (2 or 3) that cannot be settled at this resolution, so 30 August stands.'
+  note: 'Checked on the scans, 2026-12-21: letter 147 is signed ''v Triebenfeld'' (the sender ''Glenck'' came from a postscript) and is corrected; letter 258 has no addressee line and is addressed to Hardenberg, not the Prince, and is corrected; letter 202''s dateline was read by the editor as 20 August 1810 and the date is corrected.'
