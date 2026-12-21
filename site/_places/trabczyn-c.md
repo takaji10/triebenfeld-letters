@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) with an unknown location. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records from 1919.[^89] Created from land that belonged to the folwark of Włodzimirów before the peasant reform; the collective plan of 1886 letters the folwarks' lands A to F, and its table assigns C to this folwark (Trąbczyn 1886).
+[Settlement]({% endraw %}{{ '/glossary/#osada' | relative_url }}{% raw %}) with an unknown location. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records from 1919.[^89] Created from land that belonged to the folwark of Włodzimirów before the peasant reform; the collective plan of 1886 letters the folwarks' lands A to F, and its table assigns C to this folwark ([Trąbczyn 1886]({% endraw %}{{ '/maps/trabczyn1886/' | relative_url }}{% raw %})).
 
 [^89]: [Evangelical parish of Zagórów, births 1915–1921, 1921, no. 25, p. 220 (image 354).](https://www.familysearch.org/search/film/007949313?cat=190607)
 

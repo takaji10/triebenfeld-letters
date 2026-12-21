@@ -19,7 +19,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Area of the Trąbczyn estate lettered E on the collective plan of 1886, where a table of the estate's surface assigns it to the folwark of Stanisławów. It was created from land that belonged to the folwark of Stanisławów before the peasant reform. Only one map noted this feature (Trąbczyn 1886).
+Area of the Trąbczyn estate lettered E on the collective plan of 1886, where a table of the estate's surface assigns it to the folwark of Stanisławów. It was created from land that belonged to the folwark of Stanisławów before the peasant reform. Only one map noted this feature ([Trąbczyn 1886]({% endraw %}{{ '/maps/trabczyn1886/' | relative_url }}{% raw %})).
 
 </div>
 {% endraw %}

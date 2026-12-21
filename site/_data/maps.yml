@@ -26869,6 +26869,1239 @@ trabczyn1790:
     n: null
     skipped: false
   orig_lang: pl
+trabczyn1886:
+  slug: trabczyn1886
+  cited_as: Trąbczyn 1886
+  title: Plan zbiorowy dóbr Trąbczyn w Gubernii Kaliskiej Powiecie Słupeckim położonych. Z planów z roku
+    1861 Jeometry Przysięgłego Józefa Kozłowskiego wykonał w roku 1886 Jeometra Przysięgły Klassy IIej
+  title_en: Collective plan of the estate of Trąbczyn, situated in the Kalisz Governorate, Słupca poviat.
+    From the plans of 1861 by the sworn surveyor Józef Kozłowski, executed in 1886 by a sworn surveyor
+    of the second class
+  title_de: null
+  maker: Sworn surveyor of the second class (signature not read), after Józef Kozłowski's plans of 1861
+  scale: 1:15 000
+  year: 1886
+  kind: estate
+  kind_en: Estate plan
+  kind_de: Gutsplan
+  collection: plan
+  on_maps_page: true
+  subject:
+  - trabczyn
+  subject_places:
+  - slug: trabczyn
+    name: Trąbczyn
+  holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
+  reference: AN-489/5
+  url: null
+  tiles: https://takaji10.github.io/triebenfeld-maps-2/trabczyn1886/info.json
+  warp: https://takaji10.github.io/triebenfeld-maps-2/warp.html?map=trabczyn1886
+  sat_warp: null
+  view_rotation: 0
+  open_rotation: 0
+  width: 9444
+  height: 6984
+  rms_m: 6.3
+  n_labels: 46
+  n_places: 23
+  labels:
+  - id: trabczyn1886-002
+    role: place
+    place: osiny
+    place_name: Osiny
+    name: null
+    form: Osiny
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3345
+    - 2901
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-002.jpg
+    lat: 52.125604
+    lon: 17.926229
+    refs: []
+    sort_name: Osiny
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-004
+    role: place
+    place: przybyslaw
+    place_name: Przybysław
+    name: null
+    form: Przybysław
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4062
+    - 2507
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-004.jpg
+    lat: 52.130248
+    lon: 17.939796
+    refs: []
+    sort_name: Przybysław
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-006
+    role: place
+    place: lazy-trabczyn
+    place_name: Łazy
+    name: null
+    form: Łazy
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4588
+    - 2944
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-006.jpg
+    lat: 52.125206
+    lon: 17.949732
+    refs: []
+    sort_name: Łazy
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-008
+    role: place
+    place: michalinow-oledry
+    place_name: Michalinów Trąbczyński
+    name: null
+    form: 'Kol: Michalinów'
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4211
+    - 3469
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-008.jpg
+    lat: 52.119066
+    lon: 17.942591
+    refs: []
+    sort_name: Michalinów Trąbczyński
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-010
+    role: place
+    place: czerwonka
+    place_name: Czerwonka
+    name: null
+    form: Czerwonka
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5039
+    - 3689
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-010.jpg
+    lat: 52.116574
+    lon: 17.958242
+    refs: []
+    sort_name: Czerwonka
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-012
+    role: place
+    place: stanislawow
+    place_name: Stanisławów
+    name: null
+    form: Stanisławów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6219
+    - 3825
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-012.jpg
+    lat: 52.11509
+    lon: 17.980552
+    refs: []
+    sort_name: Stanisławów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-014
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: Szeltewek
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7006
+    - 3351
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-014.jpg
+    lat: 52.120671
+    lon: 17.995445
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-016
+    role: place
+    place: mariantow
+    place_name: Mariantów
+    name: null
+    form: Maryantów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5764
+    - 2478
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-016.jpg
+    lat: 52.130727
+    lon: 17.97198
+    refs: []
+    sort_name: Mariantów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-018
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Trąbczyn
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5259
+    - 1607
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-018.jpg
+    lat: 52.14082
+    lon: 17.962452
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-020
+    role: place
+    place: nowawies-trabczyn
+    place_name: Nowa Wieś
+    name: null
+    form: Nowa wieś
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3662
+    - 1469
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-020.jpg
+    lat: 52.142294
+    lon: 17.932257
+    refs: []
+    sort_name: Nowa Wieś
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-022
+    role: place
+    place: wlodzimirow
+    place_name: Włodzimirów
+    name: null
+    form: Włodzimirów
+    shows: village
+    shows_en: Village
+    shows_de: Dorf
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2014
+    - 3288
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-022.jpg
+    lat: 52.12099
+    lon: 17.901051
+    refs: []
+    sort_name: Włodzimirów
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-024
+    role: place
+    place: grabina
+    place_name: Grabina
+    name: null
+    form: Grabina
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2626
+    - 4049
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-024.jpg
+    lat: 52.112185
+    lon: 17.912606
+    refs: []
+    sort_name: Grabina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-026
+    role: place
+    place: lazinskie-oledry
+    place_name: Łazińskie Olędry
+    name: null
+    form: 'Kol: Łazińskie'
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1714
+    - 4749
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-026.jpg
+    lat: 52.103964
+    lon: 17.895344
+    refs: []
+    sort_name: Łazińskie Olędry
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-028
+    role: place
+    place: huta-trabczynska
+    place_name: Huta Trąbczyńska
+    name: null
+    form: 'Kol: Huta'
+    shows: colony
+    shows_en: Colony
+    shows_de: Kolonie
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3688
+    - 4698
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-028.jpg
+    lat: 52.104721
+    lon: 17.932672
+    refs: []
+    sort_name: Huta Trąbczyńska
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-030
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Okręg III Noga
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3126
+    - 4462
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-030.jpg
+    lat: 52.107421
+    lon: 17.92205
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-032
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: 1 Okręg Osiny
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2907
+    - 3440
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-032.jpg
+    lat: 52.119295
+    lon: 17.917934
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-034
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Obręb Włodzimirow
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2882
+    - 3182
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-034.jpg
+    lat: 52.122295
+    lon: 17.917467
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-036
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Okręg II Grabina
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2768
+    - 2461
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-036.jpg
+    lat: 52.130676
+    lon: 17.915328
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-038
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Obręb Wielki bór
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1373
+    - 5924
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-038.jpg
+    lat: 52.090262
+    lon: 17.888868
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-040
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Okręg II Studzienka
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1020
+    - 6116
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-040.jpg
+    lat: 52.087999
+    lon: 17.882188
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-042
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Okreg I Wypalonki
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1895
+    - 6094
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-042.jpg
+    lat: 52.088327
+    lon: 17.898734
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-044
+    role: place
+    place: dziadolina
+    place_name: Dziadolina
+    name: null
+    form: Dziadolina
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 845
+    - 4713
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-044.jpg
+    lat: 52.10431
+    lon: 17.878912
+    refs: []
+    sort_name: Dziadolina
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-046
+    role: place
+    place: maradz
+    place_name: Maradz
+    name: null
+    form: Maradz
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5725
+    - 4425
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-046.jpg
+    lat: 52.108067
+    lon: 17.971197
+    refs: []
+    sort_name: Maradz
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-048
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Obręb Włodzimirow
+    shows: forest
+    shows_en: Forest
+    shows_de: Wald
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5710
+    - 3485
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-048.jpg
+    lat: 52.119004
+    lon: 17.970935
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-050
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Okręg III Garbinek
+    shows: unknown
+    shows_en: Unknown
+    shows_de: Unbekannt
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5735
+    - 3590
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-050.jpg
+    lat: 52.117784
+    lon: 17.971406
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-054
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Zwierzyniec
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6950
+    - 3199
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-054.jpg
+    lat: 52.122435
+    lon: 17.99439
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-056
+    role: place
+    place: posada
+    place_name: Posada
+    name: null
+    form: Posada borowego
+    shows: foresters-house
+    shows_en: Forester's house
+    shows_de: Försterhaus
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3269
+    - 5266
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-056.jpg
+    lat: 52.098077
+    lon: 17.924735
+    refs: []
+    sort_name: Posada
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-060
+    role: place
+    place: trabczyn-f
+    place_name: Trąbczyn F
+    name: null
+    form: F
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7899
+    - 3459
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-060.jpg
+    lat: 52.119488
+    lon: 18.012328
+    refs: []
+    sort_name: Trąbczyn F
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-064
+    role: place
+    place: trabczyn-e
+    place_name: Trąbczyn E
+    name: null
+    form: E
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6440
+    - 4025
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-064.jpg
+    lat: 52.112781
+    lon: 17.984726
+    refs: []
+    sort_name: Trąbczyn E
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-066
+    role: place
+    place: trabczyn-a
+    place_name: Trąbczyn A
+    name: null
+    form: A
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4894
+    - 1085
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-066.jpg
+    lat: 52.146864
+    lon: 17.955562
+    refs: []
+    sort_name: Trąbczyn A
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-068
+    role: place
+    place: trabczyn-b
+    place_name: Trąbczyn B
+    name: null
+    form: B
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2630
+    - 2945
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-068.jpg
+    lat: 52.125032
+    lon: 17.912707
+    refs: []
+    sort_name: Trąbczyn B
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-070
+    role: place
+    place: trabczyn-c
+    place_name: Trąbczyn C
+    name: null
+    form: C
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1408
+    - 3416
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-070.jpg
+    lat: 52.11945
+    lon: 17.889589
+    refs: []
+    sort_name: Trąbczyn C
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-072
+    role: place
+    place: trabczyn-d
+    place_name: Trąbczyn D
+    name: null
+    form: D
+    shows: hamlet
+    shows_en: Hamlet
+    shows_de: Weiler
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 4120
+    - 2660
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-072.jpg
+    lat: 52.128472
+    lon: 17.940889
+    refs: []
+    sort_name: Trąbczyn D
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-074
+    role: place
+    place: trabczyn-c
+    place_name: Trąbczyn C
+    name: null
+    form: C
+    shows: settlement
+    shows_en: Settlement (osada)
+    shows_de: Siedlung (Osada)
+    feature: false
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 1446
+    - 5989
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-074.jpg
+    lat: 52.089512
+    lon: 17.890247
+    refs: []
+    sort_name: Trąbczyn C
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-078
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Cegielnia
+    shows: brickworks
+    shows_en: Brickworks
+    shows_de: Ziegelei
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5142
+    - 1332
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-078.jpg
+    lat: 52.144011
+    lon: 17.960246
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-080
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Moczydło
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2865
+    - 3110
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-080.jpg
+    lat: 52.123132
+    lon: 17.917147
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-082
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Zimne błotko
+    shows: water
+    shows_en: Water
+    shows_de: Gewässer
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2981
+    - 3389
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-082.jpg
+    lat: 52.119895
+    lon: 17.919334
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-084
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Trzcianne
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 3081
+    - 2443
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-084.jpg
+    lat: 52.130911
+    lon: 17.921247
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-086
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Błota
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 2866
+    - 1983
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-086.jpg
+    lat: 52.136246
+    lon: 17.917193
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-088
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Przycierz
+    shows: folwark
+    shows_en: Folwark
+    shows_de: Vorwerk
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5983
+    - 1353
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-088.jpg
+    lat: 52.143836
+    lon: 17.976148
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-090
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Stawki
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6613
+    - 3366
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-090.jpg
+    lat: 52.120464
+    lon: 17.988013
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-092
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Garbin
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5203
+    - 3786
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-092.jpg
+    lat: 52.115459
+    lon: 17.961341
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-094
+    role: place
+    place: szetlewek
+    place_name: Szetlewek
+    name: null
+    form: Cmentarz chole[r?]
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: Cholera cemetery.
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 7140
+    - 3129
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-094.jpg
+    lat: 52.123265
+    lon: 17.997984
+    refs: []
+    sort_name: Szetlewek
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-096
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: Błonie
+    shows: field
+    shows_en: Field
+    shows_de: Flur
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 6045
+    - 2047
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-096.jpg
+    lat: 52.135765
+    lon: 17.977304
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-099
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: '-'
+    shows: manor
+    shows_en: Manor house
+    shows_de: Herrenhaus
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5318
+    - 1527
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-099.jpg
+    lat: 52.141756
+    lon: 17.963569
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  - id: trabczyn1886-101
+    role: place
+    place: trabczyn
+    place_name: Trąbczyn
+    name: null
+    form: '-'
+    shows: cemetery
+    shows_en: Cemetery
+    shows_de: Friedhof
+    feature: true
+    note: null
+    doubt_en: null
+    doubt_de: null
+    point:
+    - 5021
+    - 1967
+    crop: /assets/maps/crops/trabczyn1886/trabczyn1886-101.jpg
+    lat: 52.136611
+    lon: 17.957943
+    refs: []
+    sort_name: Trąbczyn
+    letter: null
+    from: null
+    to: null
+    n: null
+    skipped: false
+  orig_lang: pl
 trojwiorstowki1880:
   slug: trojwiorstowki1880
   cited_as: Trójwiorstówki 1880

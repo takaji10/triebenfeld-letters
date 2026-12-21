@@ -551,7 +551,7 @@ maps:
     tile_quality: 78
     tiles_repo: triebenfeld-maps-2
     tiles: "https://takaji10.github.io/triebenfeld-maps-2/trabczyn1886/info.json"
-    in_project: false    # tiles pushed 2026-12-21 and the editor's marks imported the same day; true when main is pushed (the Maps page lists only maps already on origin/main)
+    in_project: true    # tiles pushed 2026-12-21, the editor's marks imported the same day, published 2026-12-21
   pelzucki1901:
     cited_as: "Pełzucki 1901"
     scale: "1:4200"   # printed on both scale bars at the foot (Russian and New Polish measure), read by Claude from the image 2026-12-20 (the editor to confirm)

@@ -42,7 +42,7 @@ Gazetteer entries that exist and need rewriting after the editor's marks are in:
 46 labels (the file `labels_trabczyn1886_20261221-1145.json`). Two were changed on import because their targets had been removed that day:
 `-054` Zwierzyniec is a feature (folwark) of Trąbczyn, like the 1861 label, and `-050` "Okręg III Garbinek" is a new place `Garbinek Okręg`
 (it had been linked to the removed Garbin entry). Left as the editor's new places for now: Osiny Okręg, Grabina Okręg, Studzienka Okręg,
-Garbinek Okręg, and `Trąbczyn F` (see t1006). `in_project` stays false until `main` is pushed: the Maps page lists only maps already on origin/main.
+Garbinek Okręg, and `Trąbczyn F` (see t1006). `in_project` is true since 2026-12-21 (published); the card needs its thumbnail (pipeline/build/make_thumbs.py) or the Maps page does not carry it.
 
 **Later the same day (the editor):** the six Obręb and Okręg labels (and the four that were new places) are **features of Trąbczyn** (forest), the entries
 `wlodzimirow-obreb` and `wielki-bor-obreb` are removed and the Trąbczyn page tells the precincts and districts in a paragraph; the 1861 and 1896 labels

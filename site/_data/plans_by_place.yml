@@ -342,6 +342,28 @@
     on_maps_page: true
     subject:
     - trabczyn
+  - slug: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    kind_en: Estate plan
+    kind_de: Gutsplan
+    title: Plan zbiorowy dóbr Trąbczyn w Gubernii Kaliskiej Powiecie Słupeckim położonych. Z planów z
+      roku 1861 Jeometry Przysięgłego Józefa Kozłowskiego wykonał w roku 1886 Jeometra Przysięgły Klassy
+      IIej
+    title_en: Collective plan of the estate of Trąbczyn, situated in the Kalisz Governorate, Słupca poviat.
+      From the plans of 1861 by the sworn surveyor Józef Kozłowski, executed in 1886 by a sworn surveyor
+      of the second class
+    title_de: null
+    maker: Sworn surveyor of the second class (signature not read), after Józef Kozłowski's plans of 1861
+    holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
+    reference: AN-489/5
+    scale: 1:15 000
+    n_places: 23
+    thumb: /assets/thumbs/map-trabczyn1886.jpg
+    collection: plan
+    on_maps_page: true
+    subject:
+    - trabczyn
   - slug: garbin1896
     cited_as: Garbin 1896
     year: 1896

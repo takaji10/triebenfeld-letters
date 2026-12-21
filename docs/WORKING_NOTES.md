@@ -7015,7 +7015,7 @@ label stays on its map as a feature of the estate's place (type field, or water)
 pastures were named descriptively and lists them. A folwark that has its own name (Przycierz, Zwierzyniec) is a folwark feature of the place
 it belongs to. When an entry is removed, check `subject:` in reference/maps.yml, reference/place_tiers.yml, reference/pronunciations.yml and
 the labels that point at it (the importer treats the saved file as final, so patch a copy). `pipeline/verify_site.py` also reads the built site:
-run Jekyll before it. A new map stays `in_project: false` until `main` is pushed.
+run Jekyll before it. A new map needs its card thumbnail (`pipeline/build/make_thumbs.py`) before the Maps page carries it (verify_site.py fails without it).
 
 
 Forest precincts and districts (obręb, okręg) are features of the estate's place too (the editor, 2026-12-21): the entries for the two precincts were removed,

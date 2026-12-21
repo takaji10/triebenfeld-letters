@@ -24,7 +24,7 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Hamlet west of and belonging to Michalinów Trąbczyński. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^88] Created from land that belonged to the folwark of Nowa wieś before the peasant reform; the collective plan of 1886 letters the folwarks' lands A to F, and its table assigns B to this folwark (Trąbczyn 1886).
+Hamlet west of and belonging to Michalinów Trąbczyński. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^88] Created from land that belonged to the folwark of Nowa wieś before the peasant reform; the collective plan of 1886 letters the folwarks' lands A to F, and its table assigns B to this folwark ([Trąbczyn 1886]({% endraw %}{{ '/de/karten/trabczyn1886/' | relative_url }}{% raw %})).
 
 [^88]: [Evangelical parish of Zagórów, births 1915–1921, 1920, no. 12, p. 134 (image 311).](https://www.familysearch.org/search/film/007949313?cat=190607)
 
