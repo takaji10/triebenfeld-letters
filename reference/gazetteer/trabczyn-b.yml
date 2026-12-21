@@ -12,7 +12,7 @@ location:
   precision: identified
   lat: 52.116846
   lon: 17.915557
-text_en: Hamlet west of and belonging to Michalinów Trąbczyński. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^88] Likely created after the parcelling of Trąbczyn estate property in the late 19th century.
+text_en: Hamlet west of and belonging to Michalinów Trąbczyński. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records around 1920.[^88] Created from land that belonged to the folwark of Nowa wieś before the peasant reform; the collective plan of 1886 letters the folwarks' lands A to F, and its table assigns B to this folwark (Trąbczyn 1886).
 names:
 - form: Trąbczyn B
   year: null
@@ -24,6 +24,10 @@ maps:
   form: Trąbczyn B
   note: null
   label: slupca1957-082
+- map: trabczyn1886
+  form: B
+  note: null
+  label: trabczyn1886-068
 footnotes:
 - n: 88
   text: '*Parafja Zagórów (Słupca): Akta Urodzeń 1915-1921*, 1982, 1920/#12 Page 134/Image 311'

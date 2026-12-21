@@ -12,14 +12,22 @@ location:
   precision: identified
   lat: 52.14195
   lon: 17.953307
-text_en: '[Settlement](/glossary/#osada) with an unknown location. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records from 1919.[^89] Likely created after the parcelling of Trąbczyn estate property in the late 19th century.'
+text_en: '[Settlement](/glossary/#osada) with an unknown location. Appeared in Zagórów Evangelical-Augsburg Lutheran parish metrical records from 1919.[^89] Created from land that belonged to the folwark of Włodzimirów before the peasant reform; the collective plan of 1886 letters the folwarks'' lands A to F, and its table assigns C to this folwark (Trąbczyn 1886).'
 names:
 - form: Trąbczyn C
   year: null
   note: heading
   footnote: null
 aliases: []
-maps: []
+maps:
+- map: trabczyn1886
+  form: C
+  note: null
+  label: trabczyn1886-070
+- map: trabczyn1886
+  form: C
+  note: null
+  label: trabczyn1886-074
 footnotes:
 - n: 89
   text: Ibid 1921/#25 Page 220/Image 354

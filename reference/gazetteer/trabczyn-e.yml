@@ -1,0 +1,26 @@
+slug: trabczyn-e
+heading: Trąbczyn E
+register: null
+status: historical
+kind: locale
+kind_text: Locale
+location:
+  text: around Stanisławów
+  relation: near
+  relative_to: stanislawow
+  belongs_to: null
+  precision: described
+text_en: Area of the Trąbczyn estate lettered E on the collective plan of 1886, where a table of the estate's surface assigns it to the folwark of Stanisławów. It was created from land that belonged to the folwark of Stanisławów before the peasant reform. Only one map noted this feature (Trąbczyn 1886).
+names:
+- form: Trąbczyn E
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: trabczyn1886
+  form: E
+  note: null
+  label: trabczyn1886-064
+footnotes: []
+review: []

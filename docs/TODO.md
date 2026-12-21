@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-55 open: 23 decision, 10 task, 14 claude, 8 waiting.
+55 open: 1 question, 23 decision, 9 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
@@ -583,12 +583,12 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## Maps (2026-12-21)
 
-- [ ] **Label the Trąbczyn plan of 1886 (AN-489/5) and check Claude's readings of its title block** (`t1005-label-trabczyn-1886`, task). AN-489/5 of the Szreniawa museum is a different map from Pełzucki's plan of 1896
-      (AN-4456/1-5): the collective plan of the whole Trąbczyn estate on a single sheet.
-      Claude registered it as "Trąbczyn 1886" and cut its tiles on this machine, and it
-      is on the list of maps to label. Claude read from the sheet "Plan zbiorowy dóbr
-      Trąbczyn", the scale "Podziałka miary Nowopolskiej 1:15,000", and "from the plans
-      of 1861 by the sworn surveyor Józef Kozłowski, executed in 1886 by a sworn
-      surveyor of the second class"; the 1886 surveyor's signature is not read. The
-      tiles are not yet pushed, so the sheet is not on the site; it goes up when you
-      have marked it, or on your word.
+- [ ] **Is the Trąbczyn F of the 1886 plan the Trąbczyn F the gazetteer already has?** (`t1006-trabczyn-f-same-as-1901`, question). The 1886 plan letters six areas of the estate A to F, and its table assigns F to the
+      folwark of Szetlewek. On that sheet you marked the F as a new place. The gazetteer
+      already has a Trąbczyn F, taken from the 1901 plan (Pełzucki 1901, the Cyrillic
+      Ф), described as a locale bordering the southern part of Trąbczyn, with its text
+      still saying "likely created after the parcelling in the late 19th century".
+      Claude has not touched either: A and E are new entries and B, C and D now say they
+      were created from their folwarks' land before the peasant reform, but F waits on
+      your answer, because the two descriptions do not agree on where F lies.
+      Options: The same area; link the 1886 label to the existing Trąbczyn F and rewrite its text / A different area; keep two entries / I will rule it myself

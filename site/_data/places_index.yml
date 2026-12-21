@@ -1057,6 +1057,13 @@ tier1:
   kind_de: Dorf
   german: ''
   historical: false
+- slug: trabczyn-a
+  name: Trąbczyn A
+  name_de: Trąbczyn A
+  kind_en: Locale
+  kind_de: Örtlichkeit
+  german: ''
+  historical: true
 - slug: trabczyn-b
   name: Trąbczyn B
   name_de: Trąbczyn B
@@ -1085,6 +1092,13 @@ tier1:
   kind_de: Dorf
   german: ''
   historical: false
+- slug: trabczyn-e
+  name: Trąbczyn E
+  name_de: Trąbczyn E
+  kind_en: Locale
+  kind_de: Örtlichkeit
+  german: ''
+  historical: true
 - slug: trabczyn-f
   name: Trąbczyn F
   name_de: Trąbczyn F

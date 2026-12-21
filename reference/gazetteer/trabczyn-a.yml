@@ -1,0 +1,26 @@
+slug: trabczyn-a
+heading: Trąbczyn A
+register: null
+status: historical
+kind: locale
+kind_text: Locale
+location:
+  text: around the village of Trąbczyn
+  relation: near
+  relative_to: trabczyn
+  belongs_to: null
+  precision: described
+text_en: Area of the Trąbczyn estate lettered A on the collective plan of 1886, where a table of the estate's surface assigns it to the folwark of Trąbczyn. It was created from land that belonged to the folwark of Trąbczyn before the peasant reform. Only one map noted this feature (Trąbczyn 1886).
+names:
+- form: Trąbczyn A
+  year: null
+  note: heading
+  footnote: null
+aliases: []
+maps:
+- map: trabczyn1886
+  form: A
+  note: null
+  label: trabczyn1886-066
+footnotes: []
+review: []

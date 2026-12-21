@@ -122,6 +122,15 @@ maps:
   note: null
   label: messtischblatt1940-209
   feature: mill
+- map: trabczyn1886
+  form: Szeltewek
+  note: null
+  label: trabczyn1886-014
+- map: trabczyn1886
+  form: Cmentarz chole[r?]
+  note: null
+  label: trabczyn1886-094
+  feature: cemetery
 footnotes:
 - n: 76
   text: “Relationes [protocollon],” 1786, 163v

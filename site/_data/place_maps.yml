@@ -2061,6 +2061,20 @@ czerwonka:
     label: trojwiorstowki1880-128
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-128.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Czerwonka
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-010
+    crop: null
+    refs: []
   maps_on_site:
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -2598,6 +2612,20 @@ dziadolina:
     label: trojwiorstowki1880-064
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-064.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Dziadolina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-044
+    crop: null
+    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -2806,6 +2834,20 @@ grabina:
     note_de: null
     label: trojwiorstowki1880-034
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-034.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Grabina
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-024
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -3569,6 +3611,20 @@ huta-trabczynska:
     note_de: null
     label: trojwiorstowki1880-046
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-046.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: 'Kol: Huta'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-028
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -5600,6 +5656,20 @@ lazinskie-oledry:
     label: trojwiorstowki1880-040
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-040.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: 'Kol: Łazińskie'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-026
+    crop: null
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -5939,6 +6009,20 @@ lazy-trabczyn:
     note_de: null
     label: trojwiorstowki1880-126
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-126.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Łazy
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-006
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -7287,6 +7371,20 @@ maradz:
     label: kozlowski1861-013
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-013.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Maradz
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-046
+    crop: null
+    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -7473,6 +7571,20 @@ mariantow:
     note_de: null
     label: trojwiorstowki1880-028
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-028.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Maryantów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-016
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -7695,6 +7807,20 @@ michalinow-oledry:
     note_de: null
     label: trojwiorstowki1880-043
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-043.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: 'Kol: Michalinów'
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-008
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -8617,6 +8743,20 @@ noga:
     label: kozlowski1861-017
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-017.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Okręg III Noga
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-030
+    crop: null
+    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -8780,6 +8920,20 @@ nowawies-trabczyn:
     note_de: null
     label: trojwiorstowki1880-031
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-031.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Nowa wieś
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-020
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -9823,6 +9977,20 @@ osiny:
     label: trojwiorstowki1880-006
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-006.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Osiny
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-002
+    crop: null
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -10428,6 +10596,24 @@ porabki:
     cited_as: Army Map Service 1962
     label: ams1962-075
   features: []
+posada:
+  appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Posada borowego
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-056
+    crop: null
+    refs: []
+  maps_on_site: []
+  features: []
 przybyslaw:
   appearances:
   - map: richter1843
@@ -10485,6 +10671,20 @@ przybyslaw:
     note_de: null
     label: trojwiorstowki1880-124
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-124.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Przybysław
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-004
+    crop: null
     refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
@@ -11702,6 +11902,20 @@ stanislawow:
     note_de: null
     label: trojwiorstowki1880-022
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-022.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Stanisławów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-012
+    crop: null
     refs: []
   - map: wreschen1901
     cited_as: Wreschen 1901
@@ -12996,6 +13210,20 @@ szetlewek:
     label: trojwiorstowki1880-025
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-025.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Szeltewek
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-014
+    crop: null
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -13079,6 +13307,20 @@ szetlewek:
     note_de: null
     label: ams1962-081
     crop: /assets/maps/crops/ams1962/ams1962-081.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Cmentarz chole[r?]
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-094
+    crop: null
     refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
@@ -13767,6 +14009,20 @@ trabczyn:
     label: trojwiorstowki1880-003
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-003.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Trąbczyn
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-018
+    crop: null
+    refs: []
   - map: mapadrogi1890
     cited_as: Mapa dróg 1890
     year: 1890
@@ -13907,6 +14163,20 @@ trabczyn:
     label: trojwiorstowki1880-138
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-138.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Cegielnia
+    feature: brickworks
+    feature_en: Brickworks
+    feature_de: Ziegelei
+    feature_gloss: ziegelei
+    note: null
+    note_de: null
+    label: trabczyn1886-078
+    crop: null
+    refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
     year: 1940
@@ -13934,6 +14204,20 @@ trabczyn:
     note_de: null
     label: trojwiorstowkiloc-139
     crop: /assets/maps/crops/trojwiorstowkiloc/trojwiorstowkiloc-139.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: '-'
+    feature: cemetery
+    feature_en: Cemetery
+    feature_de: Friedhof
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-101
+    crop: null
     refs: []
   - map: messtischblatt1940
     cited_as: Messtischblatt 1940
@@ -13991,6 +14275,90 @@ trabczyn:
     label: kozlowski1861-021
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-021.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Moczydło
+    feature: field
+    feature_en: Field
+    feature_de: Flur
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-080
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Trzcianne
+    feature: field
+    feature_en: Field
+    feature_de: Flur
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-084
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Błota
+    feature: field
+    feature_en: Field
+    feature_de: Flur
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-086
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Stawki
+    feature: field
+    feature_en: Field
+    feature_de: Flur
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-090
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Garbin
+    feature: field
+    feature_en: Field
+    feature_de: Flur
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-092
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Błonie
+    feature: field
+    feature_en: Field
+    feature_de: Flur
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-096
+    crop: null
+    refs: []
   - map: kozlowski1861
     cited_as: Kozłowski 1861
     year: 1861
@@ -14018,6 +14386,34 @@ trabczyn:
     note_de: null
     label: kozlowski1861-027
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-027.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Zwierzyniec
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trabczyn1886-054
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Przycierz
+    feature: folwark
+    feature_en: Folwark
+    feature_de: Vorwerk
+    feature_gloss: vorwerk
+    note: null
+    note_de: null
+    label: trabczyn1886-088
+    crop: null
     refs: []
   - map: richter1843
     cited_as: Richter 1843
@@ -14075,6 +14471,20 @@ trabczyn:
     label: trojwiorstowki1880-136
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-136.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: '-'
+    feature: manor
+    feature_en: Manor house
+    feature_de: Herrenhaus
+    feature_gloss: dwor
+    note: null
+    note_de: null
+    label: trabczyn1886-099
+    crop: null
+    refs: []
   - map: wreschen1901
     cited_as: Wreschen 1901
     year: 1901
@@ -14088,6 +14498,20 @@ trabczyn:
     note_de: null
     label: wreschen1901-090
     crop: /assets/maps/crops/wreschen1901/wreschen1901-090.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Zimne błotko
+    feature: water
+    feature_en: Water
+    feature_de: Gewässer
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-082
+    crop: null
     refs: []
   maps_on_site:
   - map: blaeu1665
@@ -14160,8 +14584,40 @@ trabczyn:
   - kind: field
     en: Field
     de: Flur
+trabczyn-a:
+  appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: A
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-066
+    crop: null
+    refs: []
+  maps_on_site: []
+  features: []
 trabczyn-b:
   appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: B
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-068
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -14181,8 +14637,54 @@ trabczyn-b:
     cited_as: Słupca 1957
     label: slupca1957-082
   features: []
+trabczyn-c:
+  appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: C
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-070
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: C
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-074
+    crop: null
+    refs: []
+  maps_on_site: []
+  features: []
 trabczyn-d:
   appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: D
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-072
+    crop: null
+    refs: []
   - map: slupca1957
     cited_as: Słupca 1957
     year: 1957
@@ -14222,6 +14724,24 @@ trabczyn-dworski:
   - map: richter1843
     cited_as: Richter 1843
     label: richter1843-052
+  features: []
+trabczyn-e:
+  appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: E
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-064
+    crop: null
+    refs: []
+  maps_on_site: []
   features: []
 trabczyn-f:
   appearances:
@@ -14433,6 +14953,20 @@ wielki-bor-obreb:
     label: kozlowski1861-061
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-061.jpg
     refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Obręb Wielki bór
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-038
+    crop: null
+    refs: []
   - map: pelzucki1896
     cited_as: Pełzucki 1896
     year: 1896
@@ -14598,6 +15132,20 @@ wlodzimirow:
     note_de: null
     label: trojwiorstowki1880-037
     crop: /assets/maps/crops/trojwiorstowki1880/trojwiorstowki1880-037.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Włodzimirów
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-022
+    crop: null
     refs: []
   - map: pelzucki1901
     cited_as: Pełzucki 1901
@@ -14772,6 +15320,34 @@ wlodzimirow-obreb:
     note_de: null
     label: kozlowski1861-063
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-063.jpg
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Obręb Włodzimirow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-034
+    crop: null
+    refs: []
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Obręb Włodzimirow
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-048
+    crop: null
     refs: []
   maps_on_site:
   - map: kozlowski1861
@@ -16022,6 +16598,24 @@ wymyslow:
   - map: ams1962
     cited_as: Army Map Service 1962
     label: ams1962-113
+  features: []
+wypalanki:
+  appearances:
+  - map: trabczyn1886
+    cited_as: Trąbczyn 1886
+    year: 1886
+    in_project: false
+    form: Okreg I Wypalonki
+    feature: null
+    feature_en: null
+    feature_de: null
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: trabczyn1886-042
+    crop: null
+    refs: []
+  maps_on_site: []
   features: []
 zagorow-forest:
   appearances:

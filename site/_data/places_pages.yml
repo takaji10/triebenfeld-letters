@@ -2210,6 +2210,14 @@ trabczyn:
   intro_en: ''
   intro_de: ''
   sources: []
+trabczyn-a:
+  heading: Trąbczyn A
+  heading_de: Trąbczyn A
+  standfirst_en: Locale.
+  standfirst_de: Örtlichkeit.
+  intro_en: ''
+  intro_de: ''
+  sources: []
 trabczyn-b:
   heading: Trąbczyn B
   heading_de: Trąbczyn B
@@ -2239,6 +2247,14 @@ trabczyn-dworski:
   heading_de: Trąbczyn Dworski
   standfirst_en: Village northwest of Trąbczyn.
   standfirst_de: Dorf.
+  intro_en: ''
+  intro_de: ''
+  sources: []
+trabczyn-e:
+  heading: Trąbczyn E
+  heading_de: Trąbczyn E
+  standfirst_en: Locale.
+  standfirst_de: Örtlichkeit.
   intro_en: ''
   intro_de: ''
   sources: []

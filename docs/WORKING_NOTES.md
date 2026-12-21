@@ -7007,3 +7007,13 @@ C Włodzimirów, D Przybysław, E Stanisławów, F Szetlewek). The editor's ruli
 dissolution after the peasant reform. Every gazetteer entry made for one of them says so and names the folwark. Entries written earlier ("likely
 created after the parcelling in the late 19th century": trabczyn-b, -c, -d, -f, -g) are rewritten once the editor has marked the sheet.
 Details: maps/trabczyn1886/notes.md.
+
+## Pastures are features, not places (the editor, 2026-12-21)
+
+A name that only describes the land of an estate (a marsh, a common meadow, a reedy or wet pasture, ponds) gets no gazetteer entry. The
+label stays on its map as a feature of the estate's place (type field, or water), and the estate's page says in a sentence that the
+pastures were named descriptively and lists them. A folwark that has its own name (Przycierz, Zwierzyniec) is a folwark feature of the place
+it belongs to. When an entry is removed, check `subject:` in reference/maps.yml, reference/place_tiers.yml, reference/pronunciations.yml and
+the labels that point at it (the importer treats the saved file as final, so patch a copy). `pipeline/verify_site.py` also reads the built site:
+run Jekyll before it. A new map stays `in_project: false` until `main` is pushed.
+

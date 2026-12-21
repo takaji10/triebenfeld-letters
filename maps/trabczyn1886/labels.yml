@@ -1,0 +1,846 @@
+# The editor's marks on the map trabczyn1886, from the labelling page, imported from
+# labels_trabczyn1886_patched.json on 2026-12-21 by pipeline/maps/import_labels.py.
+# The saved file is the editor's and wins; marks are in the pixels of the
+# original image (reference/maps.yml). Docs: docs/MAPS_PLAN.md, sections 3-4.
+map: trabczyn1886
+width: 9444
+height: 6984
+saved: '2026-12-21T10:45:20.278Z'
+labels:
+- id: trabczyn1886-002
+  role: place
+  place: osiny
+  new_place: null
+  form: Osiny
+  point: [3345, 2901]
+  trace:
+  - [3238, 2884]
+  - [3462, 2882]
+  height: 100
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-004
+  role: place
+  place: przybyslaw
+  new_place: null
+  form: Przybysław
+  point: [4062, 2507]
+  trace:
+  - [3668, 2526]
+  - [4020, 2520]
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-006
+  role: place
+  place: lazy-trabczyn
+  new_place: null
+  form: Łazy
+  point: [4588, 2944]
+  trace:
+  - [4468, 2929]
+  - [4707, 2927]
+  height: 120
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-008
+  role: place
+  place: michalinow-oledry
+  new_place: null
+  form: 'Kol: Michalinów'
+  point: [4211, 3469]
+  trace:
+  - [3896, 3435]
+  - [4555, 3436]
+  height: 100
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: trabczyn1886-010
+  role: place
+  place: czerwonka
+  new_place: null
+  form: Czerwonka
+  point: [5039, 3689]
+  trace:
+  - [4603, 3689]
+  - [4772, 3673]
+  - [4910, 3677]
+  - [4955, 3677]
+  height: 100
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-012
+  role: place
+  place: stanislawow
+  new_place: null
+  form: Stanisławów
+  point: [6219, 3825]
+  trace:
+  - [5708, 3861]
+  - [6150, 3857]
+  height: 120
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-014
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Szeltewek
+  point: [7006, 3351]
+  trace:
+  - [7232, 3313]
+  - [7662, 3309]
+  height: 140
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-016
+  role: place
+  place: mariantow
+  new_place: null
+  form: Maryantów
+  point: [5764, 2478]
+  trace:
+  - [5559, 2473]
+  - [5955, 2467]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-018
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trąbczyn
+  point: [5259, 1607]
+  trace:
+  - [5398, 1767]
+  - [5927, 1758]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-020
+  role: place
+  place: nowawies-trabczyn
+  new_place: null
+  form: Nowa wieś
+  point: [3662, 1469]
+  trace:
+  - [3694, 1437]
+  - [4173, 1432]
+  height: 120
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-022
+  role: place
+  place: wlodzimirow
+  new_place: null
+  form: Włodzimirów
+  point: [2014, 3288]
+  trace:
+  - [1571, 3300]
+  - [1951, 3300]
+  height: 80
+  shows: village
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-024
+  role: place
+  place: grabina
+  new_place: null
+  form: Grabina
+  point: [2626, 4049]
+  trace:
+  - [2681, 4106]
+  - [2982, 4106]
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-026
+  role: place
+  place: lazinskie-oledry
+  new_place: null
+  form: 'Kol: Łazińskie'
+  point: [1714, 4749]
+  trace:
+  - [1375, 4988]
+  - [1964, 4991]
+  height: 100
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: trabczyn1886-028
+  role: place
+  place: huta-trabczynska
+  new_place: null
+  form: 'Kol: Huta'
+  point: [3688, 4698]
+  trace:
+  - [3465, 4798]
+  - [3845, 4790]
+  height: 80
+  shows: colony
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  printed: true
+- id: trabczyn1886-030
+  role: place
+  place: noga
+  new_place: null
+  form: Okręg III Noga
+  point: [3126, 4462]
+  trace:
+  - [2920, 4445]
+  - [3319, 4440]
+  height: 120
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-032
+  role: place
+  place: null
+  new_place: Osiny Okręg
+  form: 1 Okręg Osiny
+  point: [2907, 3440]
+  trace:
+  - [2653, 3553]
+  - [3209, 3548]
+  height: 120
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-034
+  role: place
+  place: wlodzimirow-obreb
+  new_place: null
+  form: Obręb Włodzimirow
+  point: [2882, 3182]
+  trace:
+  - [2585, 3289]
+  - [3148, 3309]
+  height: 100
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-036
+  role: place
+  place: null
+  new_place: Grabina Okręg
+  form: Okręg II Grabina
+  point: [2768, 2461]
+  trace:
+  - [2508, 2549]
+  - [3024, 2554]
+  height: 120
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-038
+  role: place
+  place: wielki-bor-obreb
+  new_place: null
+  form: Obręb Wielki bór
+  point: [1373, 5924]
+  trace:
+  - [974, 5913]
+  - [1755, 5917]
+  height: 140
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-040
+  role: place
+  place: null
+  new_place: Studzienka Okręg
+  form: Okręg II Studzienka
+  point: [1020, 6116]
+  trace:
+  - [542, 6068]
+  - [1413, 6051]
+  height: 140
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-042
+  role: place
+  place: wypalanki
+  new_place: null
+  form: Okreg I Wypalonki
+  point: [1895, 6094]
+  trace:
+  - [1572, 6041]
+  - [2250, 6041]
+  height: 100
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-044
+  role: place
+  place: dziadolina
+  new_place: null
+  form: Dziadolina
+  point: [845, 4713]
+  trace:
+  - [732, 4669]
+  - [1048, 4663]
+  height: 80
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-046
+  role: place
+  place: maradz
+  new_place: null
+  form: Maradz
+  point: [5725, 4425]
+  trace:
+  - [5507, 4410]
+  - [5942, 4410]
+  height: 120
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-048
+  role: place
+  place: wlodzimirow-obreb
+  new_place: null
+  form: Obręb Włodzimirow
+  point: [5710, 3485]
+  trace:
+  - [5324, 3469]
+  - [6091, 3464]
+  height: 160
+  shows: forest
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-050
+  role: place
+  place: null
+  new_place: Garbinek Okręg
+  form: Okręg III Garbinek
+  point: [5735, 3590]
+  trace:
+  - [5412, 3564]
+  - [6044, 3558]
+  height: 100
+  shows: unknown
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-054
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Zwierzyniec
+  point: [6950, 3199]
+  trace:
+  - [6825, 3190]
+  - [7088, 3186]
+  height: 60
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-056
+  role: place
+  place: posada
+  new_place: null
+  form: Posada borowego
+  point: [3269, 5266]
+  trace:
+  - [3244, 5299]
+  - [3522, 5299]
+  height: 60
+  shows: foresters-house
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-060
+  role: place
+  place: null
+  new_place: Trąbczyn F
+  form: F
+  point: [7899, 3459]
+  trace: null
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-064
+  role: place
+  place: trabczyn-e
+  new_place: null
+  form: E
+  point: [6440, 4025]
+  trace: null
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-066
+  role: place
+  place: trabczyn-a
+  new_place: null
+  form: A
+  point: [4894, 1085]
+  trace: null
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-068
+  role: place
+  place: trabczyn-b
+  new_place: null
+  form: B
+  point: [2630, 2945]
+  trace: null
+  height: 80
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-070
+  role: place
+  place: trabczyn-c
+  new_place: null
+  form: C
+  point: [1408, 3416]
+  trace: null
+  height: 80
+  shows: settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-072
+  role: place
+  place: trabczyn-d
+  new_place: null
+  form: D
+  point: [4120, 2660]
+  trace:
+  - [4229, 2624]
+  - [4265, 2624]
+  height: 40
+  shows: hamlet
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-074
+  role: place
+  place: trabczyn-c
+  new_place: null
+  form: C
+  point: [1446, 5989]
+  trace:
+  - [1612, 5751]
+  - [1669, 5751]
+  height: 60
+  shows: settlement
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+- id: trabczyn1886-078
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Cegielnia
+  point: [5142, 1332]
+  trace:
+  - [5157, 1393]
+  - [5312, 1397]
+  height: 60
+  shows: brickworks
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-080
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Moczydło
+  point: [2865, 3110]
+  trace:
+  - [2751, 3098]
+  - [2981, 3098]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-082
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Zimne błotko
+  point: [2981, 3389]
+  trace:
+  - [2943, 3386]
+  - [3038, 3383]
+  - [2946, 3406]
+  - [3019, 3404]
+  height: 40
+  shows: water
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-084
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Trzcianne
+  point: [3081, 2443]
+  trace:
+  - [2982, 2486]
+  - [3170, 2483]
+  height: 40
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-086
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Błota
+  point: [2866, 1983]
+  trace:
+  - [2810, 1966]
+  - [2917, 1960]
+  height: 40
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-088
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Przycierz
+  point: [5983, 1353]
+  trace:
+  - [5850, 1335]
+  - [6105, 1334]
+  height: 60
+  shows: folwark
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-090
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Stawki
+  point: [6613, 3366]
+  trace:
+  - [6522, 3351]
+  - [6694, 3343]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-092
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Garbin
+  point: [5203, 3786]
+  trace:
+  - [5118, 3771]
+  - [5293, 3768]
+  - [5293, 3769]
+  height: 80
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-094
+  role: place
+  place: szetlewek
+  new_place: null
+  form: Cmentarz chole[r?]
+  point: [7140, 3129]
+  trace:
+  - [7155, 3132]
+  - [7250, 3130]
+  - [7155, 3153]
+  - [7227, 3151]
+  height: 20
+  shows: cemetery
+  note: Cholera cemetery.
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-096
+  role: place
+  place: trabczyn
+  new_place: null
+  form: Błonie
+  point: [6045, 2047]
+  trace:
+  - [5969, 2034]
+  - [6146, 2022]
+  height: 60
+  shows: field
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-099
+  role: place
+  place: trabczyn
+  new_place: null
+  form: '-'
+  point: [5318, 1527]
+  trace: null
+  height: null
+  shows: manor
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true
+- id: trabczyn1886-101
+  role: place
+  place: trabczyn
+  new_place: null
+  form: '-'
+  point: [5021, 1967]
+  trace: null
+  height: null
+  shows: cemetery
+  note: null
+  refs: null
+  letter: null
+  from: null
+  to: null
+  n: null
+  skipped: null
+  feature: true

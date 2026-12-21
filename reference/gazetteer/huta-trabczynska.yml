@@ -110,6 +110,10 @@ maps:
   note: null
   label: messtischblatt1940-182
   feature: cemetery
+- map: trabczyn1886
+  form: 'Kol: Huta'
+  note: null
+  label: trabczyn1886-028
 footnotes:
 - n: 24
   text: '*Parafja Trąbczyn (Słupca): Akta Małżeństw 1597-1775* Page 101/Image 422'

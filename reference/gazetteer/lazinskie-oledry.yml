@@ -106,6 +106,10 @@ maps:
   note: null
   label: messtischblatt1940-184
   feature: school
+- map: trabczyn1886
+  form: 'Kol: Łazińskie'
+  note: null
+  label: trabczyn1886-026
 footnotes: []
 review:
 - 'maps: more than one italic form in the clause of Richter 1843 (Hol. Lazinskie; Michalinów Olędry)'

@@ -1,0 +1,21 @@
+# Control points of one map: a pixel of the original image tied to a point on the ground (docs/MAPS_PLAN.md, section 5).
+# This sheet is not on MapWarper: the editor's marks of places that have coordinates are the only control points
+# (docs/ADDING_A_MAP.md, step 7). `fit:` is written by pipeline/maps/georef.py.
+map: trabczyn1886
+gcps: []
+fit:
+  transformation: polynomial
+  order: 1
+  n: 8
+  rms_m: 283.56
+  from: marks
+  inverse_rms_px: 213.1
+  residuals_m:
+    mk-trabczyn1886-002: 207.45
+    mk-trabczyn1886-004: 186.29
+    mk-trabczyn1886-006: 227.89
+    mk-trabczyn1886-014: 374.86
+    mk-trabczyn1886-016: 332.31
+    mk-trabczyn1886-018: 312.96
+    mk-trabczyn1886-020: 376.64
+    mk-trabczyn1886-024: 151.13

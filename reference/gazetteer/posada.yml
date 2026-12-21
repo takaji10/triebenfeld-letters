@@ -10,15 +10,18 @@ location:
   relative_to: null
   belongs_to: null
   precision: unknown
-text_en: Location unknown. Listed as an area or subdivision of the Trąbczyn estate
-  by The Geographical Dictionary of the Kingdom of Poland in 1892.[^61]
+text_en: Location unknown. Listed as an area or subdivision of the Trąbczyn estate by The Geographical Dictionary of the Kingdom of Poland in 1892.[^61]
 names:
 - form: Posada
   year: null
   note: heading
   footnote: null
 aliases: []
-maps: []
+maps:
+- map: trabczyn1886
+  form: Posada borowego
+  note: null
+  label: trabczyn1886-056
 footnotes:
 - n: 61
   text: “Trąbczyn” 448-449
