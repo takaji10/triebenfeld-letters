@@ -32,11 +32,14 @@ noindex: true
   <div class="f-bar">
     <p class="f-status"><span id="td-count" aria-live="polite">…</span></p>
     <p class="f-status todo-actions">
-      <button type="button" class="linkish" id="td-export">Export answers</button>
+      <button type="button" class="todo-export" id="td-export">Export answers</button>
+      <button type="button" class="linkish" id="td-copy">Copy answers as text</button>
       <label class="linkish todo-import">Import answers<input type="file" id="td-import" accept="application/json,.json" hidden></label>
       <button type="button" class="linkish" id="td-clear">Clear all answers</button>
     </p>
   </div>
+  <p class="todo-export-msg" id="td-msg" aria-live="polite" hidden></p>
+  <textarea class="todo-text" id="td-text" rows="8" readonly hidden aria-label="Your answers as text"></textarea>
 </form>
 
 <div class="todo" id="todo">

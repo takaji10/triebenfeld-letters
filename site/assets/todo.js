@@ -70,18 +70,40 @@
     $('td-count').textContent = shown + ' shown, ' + done + ' answered' +
       (open ? ' (' + open + ' in all, not yet handed in)' : '');
     $('td-empty').hidden = shown > 0;
+    $('td-export').textContent = 'Export answers (' + Object.keys(ans).length + ')';
   }
 
   ['td-q', 'td-kind', 'td-group'].forEach(function (id) { $(id).addEventListener('input', function () { filter(); }); });
 
-  $('td-export').addEventListener('click', function () {
+  function payload() {
     var out = {exported: new Date().toISOString(), answers: {}, closed_answers: {}};
     Object.keys(ans).forEach(function (id) { out[onPage[id] ? 'answers' : 'closed_answers'][id] = ans[id]; });
-    var blob = new Blob([JSON.stringify(out, null, 1)], {type: 'application/json'});
-    var a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'todo_answers_' + new Date().toISOString().slice(0, 10) + '.json';
-    document.body.appendChild(a); a.click(); a.remove();
+    return out;
+  }
+  function say(text) { var m = $('td-msg'); m.textContent = text; m.hidden = false; }
+  $('td-export').addEventListener('click', function () {
+    var n = Object.keys(ans).length;
+    if (!n) { say('Nothing to export yet: no answer is kept in this browser. Answers are kept per browser, so use the browser you answered in.'); return; }
+    var name = 'todo_answers_' + new Date().toISOString().slice(0, 10) + '.json';
+    try {
+      var blob = new Blob([JSON.stringify(payload(), null, 1)], {type: 'application/json'});
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      say(n + (n === 1 ? ' answer' : ' answers') + ' exported as ' + name + ' (look in your Downloads folder). If nothing arrived, use "Copy answers as text" and paste it into the chat.');
+    } catch (x) {
+      say('The download did not start. Use "Copy answers as text" and paste it into the chat.');
+    }
+  });
+  $('td-copy').addEventListener('click', function () {
+    var n = Object.keys(ans).length;
+    if (!n) { say('Nothing to copy yet: no answer is kept in this browser.'); return; }
+    var text = JSON.stringify(payload(), null, 1), t = $('td-text');
+    t.value = text; t.hidden = false; t.focus(); t.select();
+    var done = function () { say(n + (n === 1 ? ' answer' : ' answers') + ' copied; paste them into the chat. (They are also shown below, selected, if the copy was blocked.)'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, function () { say('The copy was blocked: the text below is selected, press Ctrl+C.'); }); }
+    else { try { document.execCommand('copy'); done(); } catch (x) { say('The text below is selected: press Ctrl+C.'); } }
   });
   $('td-import').addEventListener('change', function (e) {
     var f = e.target.files[0]; if (!f) return;
