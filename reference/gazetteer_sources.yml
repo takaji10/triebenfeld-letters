@@ -115,6 +115,15 @@ sources:
     short: "APP, 53/968/0/-/801"   # the short form of a place page's note (pipeline/gazetteer/short_note.py)
     loc: doc
 
+  breyer-emilienheim:
+    cite: >-
+      APP 53/968/0/-/716, Albert Breyer's notebook on Łazińsk, Emilienheim and Orliny, his extract on
+      Emilienheim: the Kalisz Governorate Board's renaming of 29 September 1892
+    kind: archive
+    resolve: document
+    document: app539680716-3
+    in_project: "the extract (app539680716, document 3)"
+
   breyer-grodziec:
     cite: >-
       APP 53/968/0/-/669, Albert Breyer, "Grodziec [Notatki dotyczące Grodźca,

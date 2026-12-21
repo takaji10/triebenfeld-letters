@@ -284,7 +284,7 @@ transcription_decisions.csv; the English follows (doc1.yml, republished).
   line on band s05 opens "-draginta", so Quadraginta). On 167 verso Claude's line stands as read, with its two
   doubtful words ("Heren~[?]", "Ppali[?] Bru~"); and "Mca" at the foot of 163.
 - **Names**: Zerniki (163, and 163 verso, where Claude read the same letters on band s01, the final -ki as in
-  Jaryszki beside it), Zabricki, Strzałkowianis, Rzechcicka / Rzechcicki, Obiesierski (the family on 166 twice,
+  Jaryszki beside it), Zabricki (**ruled Zakrzewski by the editor on 2026-12-21, to-do t984**: the same Kazimierz Zakrzewski, judge of Brześć Kujawski, whom the decree names on 164 verso and Konin Gr.118 names as her second husband), Strzałkowianis, Rzechcicka / Rzechcicki, Obiesierski (the family on 166 twice,
   "Obiesierskie", the ending as transcribed), Kęszyccianis[?], Skoki, Mokronos, Ludovico Bogdanski,
   Marszłynówna, Zboinski Subdapiferida, Dziembowski (162, Claude on band s05: Dziem-/bowski), Radolinscianorum.
   **Victoria's third husband is "Micaeli" Odechowski on 163 verso and "Caroli" on 164 verso**: both stand as

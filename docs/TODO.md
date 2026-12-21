@@ -6,7 +6,32 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-43 open: 15 decision, 6 task, 14 claude, 8 waiting.
+45 open: 1 question, 15 decision, 6 task, 15 claude, 8 waiting.
+
+## Where the sources disagree (2026-12-21)
+
+- [ ] **Breyer's line says Emilienheim's new name was entered in April 1892, before the order of 29 September 1892** (`t1007-emilienheim-april-1892`, question). You asked whether it makes sense that something is entered before it is renamed. On the
+      page (APP 53/968/0/-/716, document 3) the last digit of the year in
+      "Eingeschrieben jedoch i. April 1892" is written like the 2 of the "1892" two
+      lines above, and unlike Breyer's 7, so Claude reads 1892, not 1897. Read that way,
+      the line says that the name Michalinów was entered in April 1892, five months
+      before the Kalisz Governorate Board's order of 29 September 1892; "jedoch"
+      (however) marks the contrast. That agrees with the Słownik geograficzny dating the
+      new names to 1891: the name could have been in use and entered in a register
+      before the board confirmed it. Claude does not know what Breyer meant by "entered"
+      (a land or mortgage register, the parish book, the liquidation table). The entry
+      for Michalinów Oleśnicki now gives the order of 29 September 1892 and quotes
+      Breyer's line without explaining it.
+      Options: Leave the line quoted as it is / Say the name was already in use before the order (Claude's reading) / I will rule it myself
+      Concerns: [Breyer's extract](/documents/app539680716/3/)
+
+## The pipeline (2026-12-21)
+
+- [ ] **Fix the failing description check of Breyer's notebook of 1936 (53/968/0/-/669)** (`t1008-description-check-669`, claude). pipeline/review/check_unit_text.py stops the full rebuild (regenerate.py) because the
+      page of 53/968/0/-/669 says "the liquidation table gives 14 June 1892" after a
+      citation of document 1, and 1892 is not in that document. The sentence was written
+      in stage 6 (2026-12-14). It needs its figure moved to a context paragraph or cited
+      to the table's own document.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

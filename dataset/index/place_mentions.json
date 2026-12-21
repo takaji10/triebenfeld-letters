@@ -19046,6 +19046,15 @@
     "doc_line": 22
    },
    {
+    "uid": "oe1bu9454-101",
+    "surface": "Breslau",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7984,
+    "doc_line": 159
+   },
+   {
     "uid": "oe1bu9454-85",
     "surface": "Breslau",
     "page": 2,
@@ -19188,15 +19197,6 @@
     "scan": "Oe_1_Bu_14525_0131_b-L32_01.jpg",
     "line": 3642,
     "doc_line": 14
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Breslau",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7984,
-    "doc_line": 159
    },
    {
     "uid": "oe1bu14525-1",
@@ -27820,6 +27820,15 @@
     "doc_line": 11
    },
    {
+    "uid": "oe1bu9454-101",
+    "surface": "Betsche",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7989,
+    "doc_line": 164
+   },
+   {
     "uid": "oe1bu14526-29",
     "surface": "Betscher",
     "page": 1,
@@ -27926,15 +27935,6 @@
     "scan": "Oe_1_Bu_14526_0014_a1-L3_10.jpg",
     "line": 587,
     "doc_line": 235
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Betsche",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7989,
-    "doc_line": 164
    },
    {
     "uid": "oe1bu9454-109",
@@ -43618,33 +43618,6 @@
     "doc_line": 24
    },
    {
-    "uid": "oe1bu9454-102",
-    "surface": "Südpreußen",
-    "page": 4,
-    "page_id": "0213_a",
-    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
-    "line": 8076,
-    "doc_line": 64
-   },
-   {
-    "uid": "oe1bu9454-102",
-    "surface": "Südpreußen",
-    "page": 4,
-    "page_id": "0213_a",
-    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
-    "line": 8077,
-    "doc_line": 65
-   },
-   {
-    "uid": "oe1bu14525-2",
-    "surface": "Sued Preußen",
-    "page": 1,
-    "page_id": "0006_a2",
-    "scan": "Oe_1_Bu_14525_0006_a2-L2_01.jpg",
-    "line": 188,
-    "doc_line": 1
-   },
-   {
     "uid": "oe1bu9454-101",
     "surface": "SüdPreußen",
     "page": 1,
@@ -43679,6 +43652,33 @@
     "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
     "line": 7983,
     "doc_line": 158
+   },
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Südpreußen",
+    "page": 4,
+    "page_id": "0213_a",
+    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
+    "line": 8076,
+    "doc_line": 64
+   },
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Südpreußen",
+    "page": 4,
+    "page_id": "0213_a",
+    "scan": "Oe_1_Bu_9454_0213_a-L102_04.jpg",
+    "line": 8077,
+    "doc_line": 65
+   },
+   {
+    "uid": "oe1bu14525-2",
+    "surface": "Sued Preußen",
+    "page": 1,
+    "page_id": "0006_a2",
+    "scan": "Oe_1_Bu_14525_0006_a2-L2_01.jpg",
+    "line": 188,
+    "doc_line": 1
    },
    {
     "uid": "oe1bu14525-41",
@@ -46227,6 +46227,132 @@
     "doc_line": 16
    },
    {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 1,
+    "page_id": "0207_a",
+    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
+    "line": 7826,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 1,
+    "page_id": "0207_a",
+    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
+    "line": 7830,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyner",
+    "page": 2,
+    "page_id": "0208_a1",
+    "scan": "Oe_1_Bu_9454_0208_a1-L101_02.jpg",
+    "line": 7857,
+    "doc_line": 36
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyner",
+    "page": 3,
+    "page_id": "0208_a2",
+    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
+    "line": 7892,
+    "doc_line": 70
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 3,
+    "page_id": "0208_a2",
+    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
+    "line": 7901,
+    "doc_line": 79
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 3,
+    "page_id": "0208_a2",
+    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
+    "line": 7909,
+    "doc_line": 87
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 4,
+    "page_id": "0209_a1",
+    "scan": "Oe_1_Bu_9454_0209_a1-L101_04.jpg",
+    "line": 7936,
+    "doc_line": 113
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 4,
+    "page_id": "0209_a1",
+    "scan": "Oe_1_Bu_9454_0209_a1-L101_04.jpg",
+    "line": 7936,
+    "doc_line": 113
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 5,
+    "page_id": "0209_a2",
+    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
+    "line": 7962,
+    "doc_line": 138
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 5,
+    "page_id": "0209_a2",
+    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
+    "line": 7966,
+    "doc_line": 142
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7972,
+    "doc_line": 147
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7974,
+    "doc_line": 149
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7977,
+    "doc_line": 152
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Krotoszyn",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7984,
+    "doc_line": 159
+   },
+   {
     "uid": "oe1bu9454-85",
     "surface": "Krotoszyn",
     "page": 1,
@@ -46585,132 +46711,6 @@
     "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
     "line": 8099,
     "doc_line": 12
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 1,
-    "page_id": "0207_a",
-    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
-    "line": 7826,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 1,
-    "page_id": "0207_a",
-    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
-    "line": 7830,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyner",
-    "page": 2,
-    "page_id": "0208_a1",
-    "scan": "Oe_1_Bu_9454_0208_a1-L101_02.jpg",
-    "line": 7857,
-    "doc_line": 36
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyner",
-    "page": 3,
-    "page_id": "0208_a2",
-    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
-    "line": 7892,
-    "doc_line": 70
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 3,
-    "page_id": "0208_a2",
-    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
-    "line": 7901,
-    "doc_line": 79
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 3,
-    "page_id": "0208_a2",
-    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
-    "line": 7909,
-    "doc_line": 87
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 4,
-    "page_id": "0209_a1",
-    "scan": "Oe_1_Bu_9454_0209_a1-L101_04.jpg",
-    "line": 7936,
-    "doc_line": 113
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 4,
-    "page_id": "0209_a1",
-    "scan": "Oe_1_Bu_9454_0209_a1-L101_04.jpg",
-    "line": 7936,
-    "doc_line": 113
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 5,
-    "page_id": "0209_a2",
-    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
-    "line": 7962,
-    "doc_line": 138
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 5,
-    "page_id": "0209_a2",
-    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
-    "line": 7966,
-    "doc_line": 142
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7972,
-    "doc_line": 147
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7974,
-    "doc_line": 149
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7977,
-    "doc_line": 152
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Krotoszyn",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7984,
-    "doc_line": 159
    }
   ]
  },
@@ -54971,6 +54971,105 @@
     "doc_line": 25
    },
    {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 1,
+    "page_id": "0207_a",
+    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
+    "line": 7826,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 1,
+    "page_id": "0207_a",
+    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
+    "line": 7830,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 3,
+    "page_id": "0208_a2",
+    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
+    "line": 7909,
+    "doc_line": 87
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 5,
+    "page_id": "0209_a2",
+    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
+    "line": 7944,
+    "doc_line": 120
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 5,
+    "page_id": "0209_a2",
+    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
+    "line": 7948,
+    "doc_line": 124
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 5,
+    "page_id": "0209_a2",
+    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
+    "line": 7952,
+    "doc_line": 128
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 5,
+    "page_id": "0209_a2",
+    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
+    "line": 7959,
+    "doc_line": 135
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 5,
+    "page_id": "0209_a2",
+    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
+    "line": 7965,
+    "doc_line": 141
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7977,
+    "doc_line": 152
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7978,
+    "doc_line": 153
+   },
+   {
+    "uid": "oe1bu9454-101",
+    "surface": "Polajewo",
+    "page": 6,
+    "page_id": "0210_a1",
+    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
+    "line": 7991,
+    "doc_line": 166
+   },
+   {
     "uid": "oe1bu9454-85",
     "surface": "Polajewo",
     "page": 1,
@@ -55077,105 +55176,6 @@
     "scan": "Oe_1_Bu_9454_0195_a-L94_01.jpg",
     "line": 7449,
     "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 1,
-    "page_id": "0207_a",
-    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
-    "line": 7826,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 1,
-    "page_id": "0207_a",
-    "scan": "Oe_1_Bu_9454_0207_a-L101_01.jpg",
-    "line": 7830,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 3,
-    "page_id": "0208_a2",
-    "scan": "Oe_1_Bu_9454_0208_a2-L101_03.jpg",
-    "line": 7909,
-    "doc_line": 87
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 5,
-    "page_id": "0209_a2",
-    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
-    "line": 7944,
-    "doc_line": 120
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 5,
-    "page_id": "0209_a2",
-    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
-    "line": 7948,
-    "doc_line": 124
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 5,
-    "page_id": "0209_a2",
-    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
-    "line": 7952,
-    "doc_line": 128
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 5,
-    "page_id": "0209_a2",
-    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
-    "line": 7959,
-    "doc_line": 135
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 5,
-    "page_id": "0209_a2",
-    "scan": "Oe_1_Bu_9454_0209_a2-L101_05.jpg",
-    "line": 7965,
-    "doc_line": 141
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7977,
-    "doc_line": 152
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7978,
-    "doc_line": 153
-   },
-   {
-    "uid": "oe1bu9454-101",
-    "surface": "Polajewo",
-    "page": 6,
-    "page_id": "0210_a1",
-    "scan": "Oe_1_Bu_9454_0210_a1-L101_06.jpg",
-    "line": 7991,
-    "doc_line": 166
    }
   ]
  },

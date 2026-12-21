@@ -10417,7 +10417,7 @@ crossen:
     n: 1
 krotoszyn:
   docs: 15
-  span: 1798–1800
+  span: 1798–1799
   letters:
   - id: '79'
     uid: oe1bu9454-79
@@ -10434,6 +10434,11 @@ krotoszyn:
     url: /documents/oe1bu9454/84/
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
+  - id: '101'
+    uid: oe1bu9454-101
+    url: /documents/oe1bu9454/101/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 12
   - id: '85'
     uid: oe1bu9454-85
     url: /documents/oe1bu9454/85/
@@ -10489,11 +10494,6 @@ krotoszyn:
     url: /documents/oe1bu9454/103/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
-  - id: '101'
-    uid: oe1bu9454-101
-    url: /documents/oe1bu9454/101/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 12
 kuligowo:
   docs: 9
   span: 1797–1804
@@ -11706,7 +11706,7 @@ peyserschen-hauland:
   letters: []
 polajewo:
   docs: 10
-  span: 1798–1800
+  span: '1798'
   letters:
   - id: '83'
     uid: oe1bu9454-83
@@ -11723,6 +11723,11 @@ polajewo:
     url: /documents/oe1bu9454/93/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '101'
+    uid: oe1bu9454-101
+    url: /documents/oe1bu9454/101/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 11
   - id: '85'
     uid: oe1bu9454-85
     url: /documents/oe1bu9454/85/
@@ -11753,11 +11758,6 @@ polajewo:
     url: /documents/oe1bu9454/94/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
-  - id: '101'
-    uid: oe1bu9454-101
-    url: /documents/oe1bu9454/101/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 11
 pommern:
   docs: 8
   span: 1798–1815
@@ -12450,6 +12450,11 @@ betsche:
     url: /documents/oe1bu9454/84/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '101'
+    uid: oe1bu9454-101
+    url: /documents/oe1bu9454/101/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '29'
     uid: oe1bu14526-29
     url: /documents/oe1bu14526/29/
@@ -12465,11 +12470,6 @@ betsche:
     url: /documents/oe1bu14526/3/
     unit_label: Oe 1 Bü 14526
     n: 8
-  - id: '101'
-    uid: oe1bu9454-101
-    url: /documents/oe1bu9454/101/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
   - id: '109'
     uid: oe1bu9454-109
     url: /documents/oe1bu9454/109/
@@ -13982,6 +13982,11 @@ suedpreussen:
     url: /documents/ihagrrep7cnr1413/15/
     unit_label: I. HA GR, Rep. 7 C, Nr. 1413
     n: 2
+  - id: '101'
+    uid: oe1bu9454-101
+    url: /documents/oe1bu9454/101/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 4
   - id: '102'
     uid: oe1bu9454-102
     url: /documents/oe1bu9454/102/
@@ -13992,11 +13997,6 @@ suedpreussen:
     url: /documents/oe1bu14525/2/
     unit_label: Oe 1 Bü 14525
     n: 1
-  - id: '101'
-    uid: oe1bu9454-101
-    url: /documents/oe1bu9454/101/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 4
   - id: '41'
     uid: oe1bu14525-41
     url: /documents/oe1bu14525/41/
@@ -16116,6 +16116,11 @@ breslau:
     url: /documents/oe1bu9454/84/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '101'
+    uid: oe1bu9454-101
+    url: /documents/oe1bu9454/101/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '85'
     uid: oe1bu9454-85
     url: /documents/oe1bu9454/85/
@@ -16180,11 +16185,6 @@ breslau:
     uid: oe1bu14525-32
     url: /documents/oe1bu14525/32/
     unit_label: Oe 1 Bü 14525
-    n: 1
-  - id: '101'
-    uid: oe1bu9454-101
-    url: /documents/oe1bu9454/101/
-    unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '1'
     uid: oe1bu14525-1

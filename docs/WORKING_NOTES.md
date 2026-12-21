@@ -7030,3 +7030,23 @@ The answers on `/todo/` are kept in the editor's browser (localStorage, key `tod
 cannot see them and drives Chrome, where the key is empty. The only way to them is the export (`todo_answers_<date>.json`) or, since 2026-12-21,
 "Copy answers as text" (pasted into the chat). The Export control had been a small underlined link and the editor did not find it: it is a button
 with the answer count and a confirmation now. Do not read the editor's browser profile to get the answers unless they ask.
+
+## Applying the to-do answers of 2026-12-21: what to remember
+
+- **A browser test must never click Export or Import** on the real or a local copy of /todo/: it downloads a real `todo_answers_<date>.json` into the
+  editor's Downloads folder, and that file was taken for the editor's own export (it held one answer, the first option of the first card). Check
+  the file's `exported` time and its `t` stamps against the session's own clicks before importing anything.
+- `import_answers.py --write` moves each answered item out of `items:` into `done:`; the item's full text is then in `git show HEAD:reference/todo.yml`.
+- **A figure from another document does not belong in a description paragraph that cites one document** (`check_unit_text.py` holds every number
+  to the document cited): put it in the paragraph tagged `<!-- context -->`. The house style also bans "the edition" on a reader's page
+  (`verify_site.py` fails it).
+- A new entry in `label_index.py`'s ORDER goes after the `# pipeline-check:` comment, or `check_pipeline.py` fails on the holding's name.
+- The editor's rule for georeferences (t991, 2026-12-21): **always the MapWarper georeference over the marks**; a mark may be measured against it but never
+  fits the map. For Blaeu 1665 this gives a fit with residuals of 7 to 11 km (the four points disagree); `georef.json` of it is committed, not pushed.
+- t984: Poznań Gr.1181's "Zabricki" became **Zakrzewski** (the same Kazimierz, judge of Brześć Kujawski; the editor's ruling after the scan was shown beside
+  the 1760 "Zakrzewski" of the same page's hand). t989: **boundary surveyor** everywhere for Czarnecki, Górski and Jasiński (the officers' pages, the era
+  essay and the timeline; the German pages wait, t987: *all German pages are on hold until the English site is complete*). t990: letter 101 of
+  Oe 1 Bü 9454 is dated December 1798, inferred (`rulings.yml`, `dates: inferred`). t983: the Polish Biographical Dictionary's claim that Stefan owned
+  Trąbczyn is disregarded (a note on its page and in the decree's description). t986: the two figures for Weigel's capital are stated in the summons'
+  description. t985: Breyer's order of 29 September 1892 is the better source for Emilienheim's renaming.
+

@@ -2841,13 +2841,13 @@ blaeu1665:
     beschryvingen der landen op het aerdryck. 1648-1665'
   url: https://objects.library.uu.nl/reader/index.php?obj=1874-403118&lan=en#page//16/79/40/167940078752847382845049341037022921803.jpg/mode/1up
   tiles: https://takaji10.github.io/triebenfeld-maps/blaeu1665/info.json
-  warp: null
+  warp: https://takaji10.github.io/triebenfeld-maps/warp.html?map=blaeu1665
   sat_warp: null
   view_rotation: 0
   open_rotation: 0
   width: 7588
   height: 6573
-  rms_m: null
+  rms_m: 9392.26
   n_labels: 3
   n_places: 3
   labels:
@@ -2868,8 +2868,8 @@ blaeu1665:
     - 6221
     - 3871
     crop: /assets/maps/crops/blaeu1665/blaeu1665-002.jpg
-    lat: null
-    lon: null
+    lat: 52.102375
+    lon: 18.103279
     refs: []
     sort_name: Trąbczyn
     letter: null
@@ -2894,8 +2894,8 @@ blaeu1665:
     - 6114
     - 3849
     crop: /assets/maps/crops/blaeu1665/blaeu1665-004.jpg
-    lat: null
-    lon: null
+    lat: 52.108236
+    lon: 18.022371
     refs: []
     sort_name: Zagórów
     letter: null
@@ -2920,8 +2920,8 @@ blaeu1665:
     - 5782
     - 3936
     crop: /assets/maps/crops/blaeu1665/blaeu1665-006.jpg
-    lat: null
-    lon: null
+    lat: 52.068075
+    lon: 17.773964
     refs: []
     sort_name: Pyzdry
     letter: null

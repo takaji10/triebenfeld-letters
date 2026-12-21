@@ -118,6 +118,8 @@ decree of 1784 (Poznań Gr.1181) disagree: the entry has Stefan own Trąbczyn an
 from Paweł, but in the division of 1740 Stefan took Kolno and Kamionna and Paweł took Trąbczyn and
 Prusinowo. The document stands.
 
+**Ruled by the editor, 2026-12-21 (to-do t983):** the entry's claim that Stefan owned Trąbczyn is to be disregarded; a note says so on the entry's page (`note_en` in work.yml) and in the decree's description (units/app5320pozgr1181/about.md).
+
 ## The volume and year corrected (2026-12-20)
 
 The editor's file is named "T.27" and the work's record said vol. 27, 1982-1983;

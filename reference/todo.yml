@@ -1,6 +1,39 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1007-emilienheim-april-1892
+  group: Where the sources disagree (2026-12-21)
+  title: Breyer's line says Emilienheim's new name was entered in April 1892, before the order of 29 September 1892
+  kind: question
+  text: >-
+    You asked whether it makes sense that something is entered before it is renamed. On the page (APP 53/968/0/-/716, document 3) the last digit of the year
+    in "Eingeschrieben jedoch i. April 1892" is written like the 2 of the "1892" two lines above, and unlike Breyer's 7, so Claude reads 1892, not 1897. Read
+    that way, the line says that the name Michalinów was entered in April 1892, five months before the Kalisz Governorate Board's order of 29 September 1892;
+    "jedoch" (however) marks the contrast. That agrees with the Słownik geograficzny dating the new names to 1891: the name could have been in use and entered
+    in a register before the board confirmed it. Claude does not know what Breyer meant by "entered" (a land or mortgage register, the parish book, the
+    liquidation table). The entry for Michalinów Oleśnicki now gives the order of 29 September 1892 and quotes Breyer's line without explaining it.
+  options:
+  - Leave the line quoted as it is
+  - Say the name was already in use before the order (Claude's reading)
+  - I will rule it myself
+  links:
+  - type: doc
+    slug: app539680716
+    n: 3
+    label: Breyer's extract
+  nc: ''
+  audit_note: ''
+- id: t1008-description-check-669
+  group: The pipeline (2026-12-21)
+  title: Fix the failing description check of Breyer's notebook of 1936 (53/968/0/-/669)
+  kind: claude
+  text: >-
+    pipeline/review/check_unit_text.py stops the full rebuild (regenerate.py) because the page of 53/968/0/-/669 says "the liquidation table gives 14 June 1892"
+    after a citation of document 1, and 1892 is not in that document. The sentence was written in stage 6 (2026-12-14). It needs its figure moved to a
+    context paragraph or cited to the table's own document.
+  links: []
+  nc: ''
+  audit_note: ''
 - id: t997-mark-other-hands-and-catchwords
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings

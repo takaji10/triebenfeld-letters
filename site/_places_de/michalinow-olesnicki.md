@@ -24,9 +24,11 @@ hits_docs_count: 0
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 
-Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Michalinów Oleśnicki (as it was part of Oleśnica Gmina) in 1891 as part of efforts by the Polish authorities to remove traces of previous Prussian occupation. *Hol. [Holendry] Emilienhain* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, powiat słupecki.[^1]
+Village southwest of Trąbczyn. Originally named *Emilienheim* and founded as a German Olęder colony by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen and Öhringen (1746-1818) who named it after one of his children. Renamed to Michalinów Oleśnicki (as it was part of Oleśnica Gmina) by an order of the Kalisz Governorate Board of 29 September 1892, as part of efforts by the Polish authorities to remove traces of previous Prussian occupation.[^2] Breyer's next line reads "Eingeschrieben jedoch i. April 1892" (entered, however, in April 1892). *Hol. [Holendry] Emilienhain* ([Reymann 1834]({% endraw %}{{ '/de/karten/reymann1834/' | relative_url }}{% raw %})). The Słownik geograficzny records it as a village, powiat słupecki.[^1]
 
 [^1]: [*Słownik geograficzny*, 15:471.]({% endraw %}{{ '/literature/slownik/#p-c29' | relative_url }}{% raw %})
+
+[^2]: [Breyer, extract on Emilienheim.]({% endraw %}{{ '/documents/app539680716/3/' | relative_url }}{% raw %})
 
 </div>
 {% endraw %}

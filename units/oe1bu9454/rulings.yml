@@ -142,6 +142,7 @@ dates:
     "215": [1811, 7, null, "inferred", "between L214 (21 Jul 1811) and L216 (29 Jul 1811)"]
     "224": [1811, 12, null, "inferred", "between L223 (4 Dec 1811) and L226 (20 Dec 1811)"]
     "230": [1812, 1, null, "inferred", "between L229 (27 Jan 1812) and L233 (26 Jun 1812)"]
+    "101": [1798, 12, null, "inferred", "December 1798, soon after 4 December: the petition answers Minister Voss's letter of 1 December, which refused the exchange (the King's own refusal is of 4 December 1798, letter 85), and speaks of 1800 as still to come ('beym Ende der Pacht 1800'); the letter itself has no date (the editor ruled this inference on 2026-12-21, to-do t990)"]
     "74b": [1811, 7, null, "inferred", "undated P.M. note bundled between 74a (30 Jul 1811) and 74c (1 Aug 1811)"]
 
   # Read off the dateline, where the parser cannot: letter 13 ends

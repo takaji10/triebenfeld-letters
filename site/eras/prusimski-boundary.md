@@ -68,18 +68,18 @@ its decision of 23 January 1782 is the dispute's turning point. The corner where
 between the two points on the map, and the Olęder settlers Chełmski had taken are ordered
 back to Prusimski, all but one, Martin Hunt
 ([the Tribunal's decree]({{ '/documents/app53170koningr153/1/' | relative_url }})).
-Carrying the line out took the rest of the year. Two boundary chamberlains, the officers who marked boundaries on the ground, one engaged
+Carrying the line out took the rest of the year. Two boundary surveyors, the officers who marked boundaries on the ground, one engaged
 by each side, disagreed; Chełmski in person pushed away a man holding the surveyor's chain
-and kicked it off the line, and the chamberlain on Prusimski's side stopped and asked the
+and kicked it off the line, and the boundary surveyor on Prusimski's side stopped and asked the
 Polish army's War Department for soldiers to protect the work
 ([the protests]({{ '/documents/app53170koningr118/17/' | relative_url }})). The Tribunal
-quashed both chamberlains' acts, and the boundary chamberlain of Gniezno then did the
+quashed both surveyors' acts, and the boundary surveyor of Gniezno then did the
 work, with forty-one mounds thrown up along the line, thirty-one stakes driven into the marsh,
 Chełmski's older mounds and the wall mounds Prusimski's commissioners had raised levelled, and Martin Hunt delivered
 ([the decree]({{ '/documents/app53170koningr153/2/' | relative_url }})). Two centuries of
 dispute were decided.
 
-The decree of 1782 settled the boundary in law, but the quarrels between the two estates did not end with it. On 28 November, two days before the boundary chamberlain of Gniezno began raising the mounds, Chełmski's people felled 221 pines on Trąbczyn's side of the new line, as a court messenger counted ([the inspection]({{ '/documents/app53170koningr118/27/' | relative_url }})); suits and
+The decree of 1782 settled the boundary in law, but the quarrels between the two estates did not end with it. On 28 November, two days before the boundary surveyor of Gniezno began raising the mounds, Chełmski's people felled 221 pines on Trąbczyn's side of the new line, as a court messenger counted ([the inspection]({{ '/documents/app53170koningr118/27/' | relative_url }})); suits and
 counter-suits followed through 1783. In June 1788 Prusimski's forest keeper stops a peasant of Łomowo, one of
 Chełmski's villages, carting a felled building tree out of the pine wood, and cart, oxen,
 cow and mare are shown at the court office at Konin as proof of the theft and given back

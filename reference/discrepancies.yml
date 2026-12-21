@@ -182,14 +182,14 @@ findings:
   - {says: 'A year''s rent of 670 złoty 26 groszy; four years written as 2,688 złoty 14, the 88 added at the foot of the page. The sum is 2,683 złoty 14, which the total awarded (6,169 złoty 14) agrees with: a clerk''s slip.', by: [app53170koningr145-1]}
 - id: emilienheim-renamed
   question: When was Emilienheim renamed Michalinów?
-  status: to_review
+  status: corrected
   todo: t985
   versions:
   - {says: 'By order of the provincial office at Kalisz of 29 September 1892 (Breyer''s copy; his next line, that it was entered in April, may read 1892 or 1897)', by: [app539680716-3]}
   - {says: 'In 1891 (the geographical dictionary; seven of the site''s place entries)', by: ['lit:slownik']}
 - id: weigel-capital
   question: How large was the capital Weigel claimed on Trąbczyn?
-  status: to_review
+  status: noted
   todo: t986
   versions:
   - {says: '200,000 złoty (the printed summons of 1860)', by: [app539680783-1]}
