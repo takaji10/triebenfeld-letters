@@ -75,8 +75,10 @@ Polish army's War Department for soldiers to protect the work
 ([the protests]({{ '/documents/app53170koningr118/17/' | relative_url }})). The Tribunal
 quashed both surveyors' acts, and the boundary surveyor of Gniezno then did the
 work, with forty-one mounds thrown up along the line, thirty-one stakes driven into the marsh,
-Chełmski's older mounds and the wall mounds Prusimski's commissioners had raised levelled, and Martin Hunt delivered
-([the decree]({{ '/documents/app53170koningr153/2/' | relative_url }})). Two centuries of
+Chełmski's older mounds and the wall mounds Prusimski's commissioners had raised levelled
+([the decree and its execution]({{ '/documents/app53170koningr153/1/' | relative_url }})),
+and Martin Hunt delivered to Prusimski
+([the delivery]({{ '/documents/app53170koningr153/2/' | relative_url }})). Two centuries of
 dispute were decided.
 
 The decree of 1782 settled the boundary in law, but the quarrels between the two estates did not end with it. On 28 November, two days before the boundary surveyor of Gniezno began raising the mounds, Chełmski's people felled 221 pines on Trąbczyn's side of the new line, as a court messenger counted ([the inspection]({{ '/documents/app53170koningr118/27/' | relative_url }})); suits and

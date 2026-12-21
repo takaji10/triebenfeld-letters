@@ -6672,6 +6672,18 @@ ames: from units/<slug>/intake/translation/doc<N>.yml.
   named in code in a dozen older one-off scripts, so a rebuild of one holding does not start. Until that
   is cleared, run the steps from `regenerate`'s own lists (`PER_UNIT`, `MERGED`, `POST_UNIT`) with `R.run`.
   New scripts keep holding names in a data file.
+- **Prose written from the to-do answers needs the same check as any other** (closing check, 2026-12-21): about
+  5,000 words added in one day to carry out the editor's answers held nine errors, most of them a document
+  number, a paraphrase or a whose-was-it taken from the to-do item instead of the document. After a batch of
+  answers is written in, give the added lines (`git diff -U0`) to one Sonnet reader with
+  `reference/discrepancies/BRIEF_s6.md` before publishing (about 130,000 tokens).
+- **`pipeline/maps/map_pages.py` blanks the maps' warp links in a cloud session** (2026-12-21): the two tile
+  repositories are not beside this one there, so it writes `null` for every `warp.html` address in
+  `site/_data/maps.yml`, and `verify_site.py` still passes. After running it in the cloud, look at the diff and
+  put the file back (`git checkout -- site/_data/maps.yml`) unless a map was changed.
+- **Before running "the next stage" of a plan, check that there is one** (2026-12-21): t970 still said the rest
+  waited when stages 2 to 6 were done. A stage that finishes a to-do's work updates or closes the item, the
+  plan's opening lines and the register's `status:` in the same sitting.
 - **Read the whole document before reporting a disagreement** (stage 2, 2026-12-14): the pilot set Hoym
   against Goldbeck on the first sentence of Hoym's letter; the next sentence took most of it back, and the
   holding's description had the same gap. The claim list is for finding places, not for proving them.
@@ -7080,8 +7092,8 @@ links only where the page exists (`has_page`); dictionary entries and the editor
 
 - Letter 202 of Oe 1 Bü 9454 is dated **20 August 1810** (the editor read the scan, 2026-12-21). Michalina Prusimska's accounts to the Prussian government
   (the petitions of 1817 and 1818, and probably her statements of age in 1798) are not to be taken at their word: the foreign ministry said in 1819 that
-  the arguments for her rested on facts she had presented "with more art than truth" (III. HA MdA, III. Nr. 12366, doc. 3). Her birth stands as two entries
-  (1778 from the necrology of 1851 via the genealogical database; about 1782 from her own age of fifteen in 1798, suspect), on her page and in the owners' tree.
+  the arguments for her rested on facts she had presented "with more art than truth" (III. HA MdA, III. Nr. 12366, doc. 2). Her birth stands as two entries
+  (1778 from Minakowska's genealogical database; about 1782 from her own age of fifteen in 1798, suspect), on her page and in the owners' tree.
 
 
 ## Book covers on the literature cards (2026-12-21)

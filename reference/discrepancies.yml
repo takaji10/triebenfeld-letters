@@ -5,7 +5,7 @@ findings:
 - id: prusimski-death
   question: When and where did Antoni Prusimski die?
   status: published
-  where: units/iharep74nr4680/about.md; to-do t969 for the person page
+  where: units/iharep74nr4680/about.md; the person page (t969, 2026-12-21)
   versions:
   - {says: October 1803 at Dresden, by: [iharep74nr4680-5, iiihamdaiiinr12366-1]}
   - {says: 1803 abroad, by: [iiihamdaiiinr12366-2]}
@@ -33,15 +33,17 @@ findings:
   - {says: 'His wife was a mainspring of the rising, more guilty than he', by: [ihagrrep7cnr1413-8, ihagrrep7cnr1413-10]}
 - id: michalina-guardian
   question: Was Michalina left without a legal guardian?
-  status: to_review
+  status: published
   todo: t973
+  where: "units/iiihamdaiiinr12366/about.md"
   versions:
   - {says: 'An orphan without any legal guardianship, so unable to pursue her rights (the Warsaw report giving her account)', by: [iiihamdaiiinr12366-1]}
   - {says: 'A guardian was appointed, sworn in and sued the Prince for her; she herself wrote in 1817 that she was placed under guardianship', by: [ihagrrep7cnr1413-12, iharep74nr4680-7]}
 - id: brzezie-given-away
   question: Were her mother's estates Brzezie and Dubielewo given away with her father's?
-  status: to_review
+  status: published
   todo: t974
+  where: "units/ihagrrep7cnr1413/about.md"
   # Corrected 2026-12-14: the pilot reported Hoym's first sentence without his second.
   versions:
   - {says: 'None of the three names is on the list of estates given away, but Brzyce, which the Prince of Hohenlohe has, is probably one of those claimed', by: [ihagrrep7cnr1413-4]}
@@ -50,8 +52,9 @@ findings:
   - {says: 'They were not and could not be subject to confiscation; the guardians sued', by: [ihagrrep7cnr1413-12]}
 - id: michalina-age-and-first-marriage
   question: When was Michalina born, and when did she marry Józef Dąmbski?
-  status: to_review
+  status: published
   todo: t975
+  where: "units/ihagrrep7cnr1413/about.md; the person page and the owners' tree"
   versions:
   - {says: Born 1778, by: ['prose:genealogy']}
   - {says: 'Fifteen in February 1798, so born about 1782', by: [ihagrrep7cnr1413-13]}
@@ -83,16 +86,18 @@ findings:
 # stage 2 (2026-12-14): Hohenlohe and Triebenfeld
 - id: hohenlohe-support-at-petersburg
   question: Did the government back the Prince's compensation request in Russia as it told him it would?
-  status: to_review
+  status: published
   todo: t976
+  where: "units/iiihamdaiiinr12765/about.md"
   versions:
   - {says: 'The envoy has been told to bring the request to the Emperor and to support it as well as he can (Hardenberg to the Prince; the promise of support written into the margin of the draft)', by: [iiihamdaiiinr12765-12]}
   - {says: 'Struck out of the same draft: the request could for now only be announced to the envoy in general terms', by: [iiihamdaiiinr12765-12]}
   - {says: 'Bring it to the Emperor only quite generally and without pressing it (the instruction to the envoy, signed 28 April like the letter to the Prince)', by: [iiihamdaiiinr12765-13, iiihamdaiiinr12765-11]}
 - id: kamien-claimed-after-sale
   question: Did the Prince claim compensation for the Kamień estates after selling them?
-  status: to_review
+  status: published
   todo: t977
+  where: "units/iiihamdaiiinr12765/about.md"
   versions:
   - {says: 'The Prince to Stein, April 1815: the Poles seized Kaemen and Trąbczyn; he had paid 55,000 to free them; no sale mentioned', by: [iiihamdaiiinr12765-4]}
   - {says: 'Triebenfeld''s memorandum of March 1815, with the same sums: the Prince held them only 1805 to 1807 and sold them to Leixner', by: [oe1bu9454-286]}
@@ -101,15 +106,17 @@ findings:
   - {says: He held the estates undisturbed for over 12 years (the Prince to Triebenfeld), by: [oe1bu9454-1]}
 - id: olesnica-lease-who-made-it
   question: Who concluded the Oleśnica lease of 22 February 1804, and why was it refused?
-  status: to_review
+  status: published
   todo: t978
+  where: "units/ihagrrep7cnr3705/about.md"
   versions:
   - {says: 'Glenck let it be concluded, against two orders of the Kalisz chamber of December 1803 and January 1804 that he had kept quiet (Triebenfeld to the Prince, March 1805)', by: [oe1bu9454-164]}
   - {says: '"I concluded" it; consent was refused under a cabinet order issued after the contract (Triebenfeld to the King, September 1805)', by: [ihagrrep7cnr3705-1]}
 - id: triebenfeld-estate-price
   question: For how much did Triebenfeld sell his estates to Prince George of Hessen?
-  status: to_review
+  status: published
   todo: t979
+  where: "units/oe1bu9454/about.md"
   versions:
   - {says: 280,000 (Triebenfeld, July 1800), by: [oe1bu9454-108]}
   - {says: 'The Prince bought for about 230,000 (his memoir, which does not say from whom)', by: ['lit:dorow1843']}
@@ -117,15 +124,17 @@ findings:
   - {says: '400,000 for all of them to Prince George, who sold them on on 9 March 1801 for 750,000 (New Firebrands, 1807; repeated in the Materials, 1861)', by: ['lit:feuerbraende1807', 'lit:materialien1861']}
 - id: hohenlohe-debts-1806
   question: What did the Prince's debts come to in 1806?
-  status: to_review
+  status: published
   todo: t980
+  where: "units/oe1bu9454/about.md"
   versions:
   - {says: 'All debts without exception 698,000, the Courland 300,000 among them (draft to the King, April)', by: [oe1bu9454-179a]}
   - {says: 'All debts without exception 400,000; the list adds up to 366,000 and leaves out the Courland debt (to a would-be lender, September)', by: [oe1bu9454-24]}
 - id: triebenfeld-250000-bond
   question: Was the 250,000 registered for Triebenfeld in 1804 money he had lent?
-  status: to_review
+  status: published
   todo: t981
+  where: "units/iharep162nr295/about.md"
   versions:
   - {says: A loan under the Prince's bond of 1 June 1804 (mortgage register), by: [iharep162nr295-3, oe1bu14525-21]}
   - {says: 'The Prince''s mortgage, pledged to Oppenheimer for 98,000, which Triebenfeld wants back', by: [oe1bu9454-25, oe1bu9454-187]}
@@ -158,8 +167,9 @@ findings:
   - {says: Corrected on 2026-12-14, by: [ihagrrep7cnr1413-4]}
 - id: psb-stefan-trabczyn
   question: Did Antoni Prusimski's father Stefan own Trąbczyn?
-  status: to_review
+  status: published
   todo: t983
+  where: "units/app5320pozgr1181/about.md"
   versions:
   - {says: 'Stefan owned Kamionna, Kolno and Trąbczyn; Antoni inherited from his uncle Paweł a fortune with Kolno and Prusinów (Polish Biographical Dictionary, 1982)', by: ['lit:pachonski1982']}
   - {says: 'In the division of 1740 Trąbczyn and Prusinowo went to Paweł, Kolno and Kamionna to Stefan (decree of 1784)', by: [app5320pozgr1181-1]}
@@ -220,3 +230,12 @@ findings:
   - {says: 'Breyer (1935) dates the Zagórów filial to 1833 against 1840-1843 in Kneifel', by: ['lit:breyer1935gaue', 'lit:kneifel1937']}
   - {says: 'The 2024 book has Pastor Erdmann serve from 1887 against 1878 in Kneifel, and gives two years for the opening of the senior home', by: ['lit:slowinskipolom2024', 'lit:kneifel1937']}
   - {says: 'The town website dates the Zagórów church to 1884 against 1882 in the church histories', by: ['place:zagorowo/zagorowpl20220614', 'lit:kneifel1964']}
+# closing stage (2026-12-21): the Miączyński page of Minakowska's database
+- id: miaczynski-family-dates
+  question: Four dates of the Miączyński family on which two books differ
+  status: noted
+  versions:
+  - {says: 'Stanisław died at Berlin on 12 April 1845 (Minakowska); on 22 April (Żychliński, p. 219). The site gives the 12th and the owners'' tree notes the other.', by: ['lit:minakowska2026miaczynski', 'lit:zychlinski1891']}
+  - {says: 'Mieczysław''s daughter Zdzisława born 1845 (Minakowska); 10 June 1851 (Żychliński, p. 222)', by: ['lit:minakowska2026miaczynski', 'lit:zychlinski1891']}
+  - {says: 'Witold''s wife Klementyna Glińska born 1826 (Minakowska); 6 October 1830 (Żychliński, pp. 224-225)', by: ['lit:minakowska2026miaczynski', 'lit:zychlinski1891']}
+  - {says: 'Józef''s wife Maria Kołupajło born 1857 (Minakowska); 18 September 1858 (Żychliński, p. 225)', by: ['lit:minakowska2026miaczynski', 'lit:zychlinski1891']}

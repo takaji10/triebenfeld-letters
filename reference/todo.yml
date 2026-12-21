@@ -537,22 +537,49 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t970-discrepancies-rest
+- id: t1009-gazetteer-closing-check
   group: Where the sources disagree (planned 2026-12-13)
-  title: Run the rest of the search for places where the sources disagree, after the pilot
-  kind: task
-  text: 'You asked for a search of the whole site for facts that are told differently in two places, like
-    Michalina''s account of her father''s death against the Justice Minister''s. The pilot on the Prusimski
-    and confiscation files is run first; the rest waits until you ask for it: the Hohenlohe and Triebenfeld
-    letters against the ministry files, the Prusimski court books, the Olęder colonies and the nineteenth
-    century, the medieval documents, and the site''s own pages. The plan, with what the pilot cost, is
-    docs/DISCREPANCY_PLAN.md. To start it, say "run the next stage of the discrepancy plan".'
-  options: []
+  title: Correct five more statements in the place entries that disagree with the documents?
+  kind: decision
+  text: 'The last check of the search for disagreements read the place entries again against the documents.
+    Five statements in your text do not agree with them. (1) Podbiel and Szetlew: Jan Nepomucen Zakrzewski
+    is called the son of Marianna Prusimska; the boundary decree of 1775 names his mother as Franciszka,
+    the wife of the land judge of Kalisz, and Marianna''s husband was another Zakrzewski, a judge in Kuyavia
+    (decree of 1784). (2) Lusnie Olędry: the entry says the settlement existed from 1771; the decree of
+    1775 says the Olęders were settled under rights of 1746, so 1771 is only when Chełmski took them, and
+    the map of 1770 is not too early to show them. The farms are also called illegally taken; Chełmski
+    was given them by a court office acting on earlier decrees, and it was the commission of 1775 that found
+    this unlawful. (3) Wrąbczyn: the grants of 1291 and 1298 are called leases; in 1291 Przemysł II gave
+    the village to Henryk of Pyzdry to settle under German law, and in 1298 Count Wojsław was allowed to settle
+    his own village under German law. (4) Szetlew: the brothers who sued in 1589 were of Lesser Szetlewo,
+    which is Szetlewek, so the sentence may belong there. (5) Adamierz: in 1377 the Palatine and the others
+    declared before the King that the village was the abbey''s; they did not protest to him.'
+  options:
+  - Correct all five as described
+  - Correct them, but leave the suit of 1589 under Szetlew
+  - Leave them as they are
+  - Something else
   links:
   - type: doc
-    slug: iharep74nr4680
-    n: 5
-    label: The kind of finding it looks for
+    slug: app53170koningr145
+    n: 1
+    label: The boundary decree, 1775
+  - type: doc
+    slug: app536017
+    n: 4
+    label: The suit of 1589
+  - type: doc
+    slug: kdw
+    n: 24
+    label: The grant of 1291
+  - type: doc
+    slug: kdw
+    n: 25
+    label: The grant of 1298
+  - type: doc
+    slug: kdw
+    n: 11
+    label: The declaration of 1377
   nc: ''
   audit_note: ''
 - id: t971-flight-and-summons
@@ -636,6 +663,11 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t970-discrepancies-rest
+  title: Run the rest of the search for places where the sources disagree, after the pilot
+  date: '2026-12-21'
+  answer: Run at your word
+  note: 'Stages 2 to 6 were run on 14 and 15 December 2026 and a closing check on 21 December; the medieval documents were left out at your word. The findings are in reference/discrepancies.yml; t971, t972 and t1009 wait for your answers.'
 - id: t1008-description-check-669
   title: Fix the failing description check of Breyer's notebook of 1936 (53/968/0/-/669)
   date: '2026-12-21'
@@ -1732,7 +1764,7 @@ done:
   title: 'Michalinas birth year and first marriage: the documents do not fit what the site says'
   date: '2026-12-21'
   answer: Add it to the holding''s description
-  note: 'Added to the description of Nr. 1413: she called herself fifteen in February 1798 (born about 1782), and signs Prusimska in March 1798 and January 1802; her person page and the owners'' tree now give two possible births, 1778 (the necrology) and about 1782 (her own statement, suspect, as her accounts to the Prussian government are).'
+  note: 'Added to the description of Nr. 1413: she called herself fifteen in February 1798 (born about 1782), and signs Prusimska in March 1798 and January 1802; her person page and the owners'' tree now give two possible births, 1778 (Minakowska''s database) and about 1782 (her own statement, suspect, as her accounts to the Prussian government are).'
 - id: t976-support-at-petersburg
   title: Note that the government told the Prince one thing and its envoy another?
   date: '2026-12-21'

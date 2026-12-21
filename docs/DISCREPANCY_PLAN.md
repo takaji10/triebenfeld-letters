@@ -2,8 +2,8 @@
 
 Asked for by the editor on 2026-12-13, after Michalina's account of her father's death (I. HA Rep. 74,
 Nr. 4680) was set against the other documents: "find more discrepancies like this and note them ... important
-observations that helps set the story straight." **The pilot is done (2026-12-13); the rest waits for the
-editor's word (to-do t970).**
+observations that helps set the story straight." **Finished 2026-12-21: the pilot, stages 2 to 6 and
+a closing check are done (to-do t970 closed). A new holding gets its own stage in `stages.yml`.**
 
 ## What is in scope
 
@@ -152,3 +152,20 @@ editor's own text, t988), the rendering of komornik (t989), the date of letter 1
 low-confidence points. Among the errors: the Radolinski claim told the wrong way round, a court
 placed at Poznan, four wrong links, Szetlewek told as sold when the sale fell through, the exchange
 told out of order, the commission of 1775 said to have ended the dispute (the Tribunal did, in 1782).
+
+## Closing check (2026-12-21)
+
+A comparison of `stages.yml` and the claim lists with the holdings, books, press items and places found one
+source of the main story that no stage had read, the Miączyński page of Minakowska's database, and the prose
+written on 21 December (the answers to t973 to t990), which came after stage 6. Two Sonnet readers, about
+330,000 sub-agent tokens. The page gave 25 claims (`claims/s7-01.jsonl`) and four small differences of date
+from Żychliński, noted in the register. The prose, about 5,000 words, gave 14 findings; Claude opened the
+documents behind them. Nine were corrected: the "more art than truth" quotation cited to the wrong document
+in two holdings; Trąbczyn left out of the Prince's claim (Nr. 12765); three statements in Nr. 1413 (whom the
+confiscation decree was aimed at, the claim called her only one, the dictionary's 1798); 1778 credited to a
+necrology the edition has not seen; whose edict it was (Nr. 3705); a link on the era page; Martin Hunt, who
+was handed back in November 1782 and not in March; the year of Emilienheim's renaming in the name list. Five
+in the editor's own gazetteer text are put to them (t1009).
+
+Not read, as before: the medieval documents (the editor's word) and the general works (Frost, Mączak,
+Paciorkowski, Janocki). Waiting on the editor: t971, t972, t1009.
