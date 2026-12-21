@@ -6999,3 +6999,11 @@ check. The Wielkopolska Digital Library throttles after a few requests ("Site is
 loop. The archive's dates and titles are the bibliography's (`unit_details` / `map_details` in
 `reference/bibliography.yml`); a map's short label and slug keep the folder's year when the sheet's date is
 corrected (the year field and the bibliography follow the catalogue).
+
+## The lettered areas Trąbczyn A to F (the editor, 2026-12-21)
+
+The Trąbczyn plan of 1886 (`trabczyn1886`, AN-489/5) has a table assigning the letters A to F to the estate's folwarks (A Trąbczyn, B Nowa wieś,
+C Włodzimirów, D Przybysław, E Stanisławów, F Szetlewek). The editor's ruling: those areas were created from the folwarks' land at the
+dissolution after the peasant reform. Every gazetteer entry made for one of them says so and names the folwark. Entries written earlier ("likely
+created after the parcelling in the late 19th century": trabczyn-b, -c, -d, -f, -g) are rewritten once the editor has marked the sheet.
+Details: maps/trabczyn1886/notes.md.
