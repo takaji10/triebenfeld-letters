@@ -25,7 +25,8 @@ positions:
   lon: 17.952906
   lat: 52.099349
 - label: pelzucki1896-012
-  place: noga
+  place: trabczyn
+  feature: true
   lon: 17.92544
   lat: 52.101541
 - label: pelzucki1896-014

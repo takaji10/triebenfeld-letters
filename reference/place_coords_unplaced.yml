@@ -20,7 +20,6 @@ ungarn: "a country or region, not a point"
 wuerttemberg: "a country or region, not a point"
 bartosz: "a river, stream or forest, not a point"
 czarna-struga: "a river, stream or forest, not a point"
-noga: "a river, stream or forest, not a point"
 warta: "a river, stream or forest, not a point"
 welna: "a river, stream or forest, not a point"
 lisewska-kolonia: "the gazetteer gives only its gmina and parish (Słownik geograficzny), no position"
@@ -59,4 +58,3 @@ tarmowo: 'identification open: several places bear the name and the documents do
 wieniec: 'identification open: several places bear the name and the documents do not settle which (NEEDS_CONFIRMATION, "Place coordinates")'
 wolica: 'identification open: several places bear the name and the documents do not settle which (NEEDS_CONFIRMATION, "Place coordinates")'
 zarobna: 'identification open: several places bear the name and the documents do not settle which (NEEDS_CONFIRMATION, "Place coordinates")'
-wypalanki: "a forest known from a plan not yet georeferenced and from a felled forest on Pełzucki 1896 filed elsewhere; no position of its own yet"

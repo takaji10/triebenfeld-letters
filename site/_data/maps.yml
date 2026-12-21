@@ -8601,7 +8601,7 @@ kozlowski1861:
   height: 12140
   rms_m: 5.77
   n_labels: 36
-  n_places: 19
+  n_places: 18
   labels:
   - id: kozlowski1861-003
     role: place
@@ -8787,14 +8787,14 @@ kozlowski1861:
     skipped: false
   - id: kozlowski1861-017
     role: place
-    place: noga
-    place_name: Noga
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Noga
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -8805,7 +8805,7 @@ kozlowski1861:
     lat: 52.107611
     lon: 17.921877
     refs: []
-    sort_name: Noga
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -14535,7 +14535,7 @@ pelzucki1896:
   height: 14206
   rms_m: 2.71
   n_labels: 23
-  n_places: 7
+  n_places: 6
   labels:
   - id: pelzucki1896-002
     role: place
@@ -14669,14 +14669,14 @@ pelzucki1896:
     skipped: false
   - id: pelzucki1896-012
     role: place
-    place: noga
-    place_name: Noga
+    place: trabczyn
+    place_name: Trąbczyn
     name: null
     form: Noga
     shows: forest
     shows_en: Forest
     shows_de: Wald
-    feature: false
+    feature: true
     note: null
     doubt_en: null
     doubt_de: null
@@ -14687,7 +14687,7 @@ pelzucki1896:
     lat: 52.101541
     lon: 17.92544
     refs: []
-    sort_name: Noga
+    sort_name: Trąbczyn
     letter: null
     from: null
     to: null
@@ -33965,10 +33965,10 @@ wypalanki1896:
   collection: plan
   on_maps_page: false
   subject:
-  - wypalanki
+  - trabczyn
   subject_places:
-  - slug: wypalanki
-    name: Wypalanki
+  - slug: trabczyn
+    name: Trąbczyn
   holder: Archiwum Państwowe w Łodzi
   reference: 39/98/0/-/10177
   url: https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29773780

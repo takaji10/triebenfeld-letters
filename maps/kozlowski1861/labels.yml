@@ -137,7 +137,7 @@ labels:
   skipped: null
 - id: kozlowski1861-017
   role: null
-  place: noga
+  place: trabczyn
   new_place: null
   form: Noga
   point: [5517, 7433]
@@ -153,6 +153,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: kozlowski1861-019
   role: null
   place: trabczyn

@@ -22,7 +22,9 @@ text_en: 'Village southeast of Zagórów. First mentioned as *Trampczino* in a 1
 
   Two [folwarks](/glossary/#vorwerk) of the estate stand on Kozłowski''s plan of 1861 as features of Trąbczyn: *Przycierz*, east of Trąbczyn, and *Zwierzyniec*, east of Szetlewek. A *zwierzyniec* is a large park, or part of a forest, fenced for keeping game such as deer, roe and elk.[^89] The meaning of *Przycierz* is not known.
 
-  The estate''s forests were divided into precincts (*obręb*), each of three numbered districts (*okręg*), and the maps label them as features of Trąbczyn. East of Włodzimirów lies the Włodzimirów precinct, with the districts of Osiny (I), Grabina (II) and Garbinek, spelled *Garbinck* on Kozłowski''s plan of 1861 (III); southwest of Łazińsk Pierwszy lies the Wielki-Bór precinct, with Wypalanki (I), Studzienka (II) and Noga (III). The numbers are those of the plan of 1886 (Trąbczyn 1886).'
+  The estate''s forests were divided into precincts (*obręb*), each of three numbered districts (*okręg*), and the maps label them as features of Trąbczyn. East of Włodzimirów lies the Włodzimirów precinct, with the districts of Osiny (I), Grabina (II) and Garbinek, spelled *Garbinck* on Kozłowski''s plan of 1861 (III); southwest of Łazińsk Pierwszy lies the Wielki-Bór precinct, with Wypalanki (I), Studzienka (II) and Noga (III). The numbers are those of the plan of 1886 (Trąbczyn 1886).
+
+  *Noga*, northwest and southeast of Huta, is listed in the Geographical Dictionary of the Kingdom of Poland in 1881 as a forest settlement (*osada leśna*) with one house and five inhabitants.[^90] A plan of 1896 (Wypalanki 1896) shows a plot of land with the forest *Wypalanki*, a forest of the estate.'
 names:
 - form: Trąbczyn
   year: null
@@ -42,6 +44,8 @@ names:
   footnote: 87
 aliases:
 - Drommin
+- Noga
+- Wypalanki
 maps:
 - map: pelzucki1901
   form: Тромбчинъ
@@ -352,6 +356,16 @@ maps:
   note: null
   label: trabczyn1886-050
   feature: unknown
+- map: kozlowski1861
+  form: Noga
+  note: null
+  label: kozlowski1861-017
+  feature: forest
+- map: pelzucki1896
+  form: Noga
+  note: null
+  label: pelzucki1896-012
+  feature: forest
 footnotes:
 - n: 81
   text: Zakrzewski, vol. 1, No. 222
@@ -425,4 +439,12 @@ footnotes:
   text: Arct, “Błonie,” “Błoto,” “Stawek,” “Zwierzyniec”
   refs: []
   note: Michał Arct, Słownik ilustrowany języka polskiego (Warsaw, 1916), https://pl.wikisource.org/wiki/M._Arcta_Słownik_ilustrowany_języka_polskiego.
+- n: 90
+  text: “Noga” 172
+  refs:
+  - source: slownik
+    locator: '"Noga", p. 172'
+    link: https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/172
+    status: linked
+  note: null
 review: []

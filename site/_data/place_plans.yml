@@ -341,7 +341,7 @@ lazinskie-oledry:
   holder: Muzeum Narodowe Rolnictwa i Przemysłu Rolno-Spożywczego w Szreniawie
   reference: AN-4456/1-5
   scale: 1:4200
-  n_places: 7
+  n_places: 6
   thumb: /assets/thumbs/map-pelzucki1896.jpg
   collection: plan
   on_maps_page: true
@@ -520,7 +520,7 @@ trabczyn:
   holder: Archiwum Główne Akt Dawnych, Warsaw (AGAD)
   reference: 1/402/0/-/536-23
   scale: 1:20 000
-  n_places: 19
+  n_places: 18
   thumb: /assets/thumbs/map-kozlowski1861.jpg
   collection: plan
   on_maps_page: true
@@ -540,6 +540,25 @@ trabczyn:
   scale: 1:4200
   n_places: 0
   thumb: /assets/thumbs/map-garbin1896.jpg
+  collection: plan
+  on_maps_page: false
+  subject:
+  - trabczyn
+- slug: wypalanki1896
+  cited_as: Wypalanki 1896
+  year: 1896
+  kind_en: Forest plan
+  kind_de: Waldplan
+  title: Plan zemli s lesom Vypaljunki imenija Trombcin D, Slupeckago uezda, Kalisskoj gubernii
+  title_en: Plan of the land with the forest Wypalanki ["Vypaljunki"] of the estate of Trąbczyn D[óbr],
+    Słupca uezd, Kalisz governorate
+  title_de: null
+  maker: null
+  holder: Archiwum Państwowe w Łodzi
+  reference: 39/98/0/-/10177
+  scale: 1:4200
+  n_places: 0
+  thumb: /assets/thumbs/map-wypalanki1896.jpg
   collection: plan
   on_maps_page: false
   subject:
@@ -604,26 +623,6 @@ wrabczynek:
   subject:
   - zagorowo
   - wrabczynek
-wypalanki:
-- slug: wypalanki1896
-  cited_as: Wypalanki 1896
-  year: 1896
-  kind_en: Forest plan
-  kind_de: Waldplan
-  title: Plan zemli s lesom Vypaljunki imenija Trombcin D, Slupeckago uezda, Kalisskoj gubernii
-  title_en: Plan of the land with the forest Wypalanki ["Vypaljunki"] of the estate of Trąbczyn D[óbr],
-    Słupca uezd, Kalisz governorate
-  title_de: null
-  maker: null
-  holder: Archiwum Państwowe w Łodzi
-  reference: 39/98/0/-/10177
-  scale: 1:4200
-  n_places: 0
-  thumb: /assets/thumbs/map-wypalanki1896.jpg
-  collection: plan
-  on_maps_page: false
-  subject:
-  - wypalanki
 zagorowo:
 - slug: zagorowo1799
   cited_as: Zagorowo 1799

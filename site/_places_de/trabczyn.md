@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "trabczyn"
-title: "Trąbczyn"
+title: "Wypalanki"
 lang: de
 permalink: "/de/orte/trabczyn/"
 alt_url: "/places/trabczyn/"
@@ -17,7 +17,7 @@ hits_docs_count: 261
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.14318" data-lon="17.95845" data-zoom="13" data-title="Trąbczyn" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.14318" data-lon="17.95845" data-zoom="13" data-title="Wypalanki" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.14318&amp;mlon=17.95845#map=15/52.14318/17.95845" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
@@ -29,6 +29,7 @@ The maps of the estate label several of its pastures only by a description of th
 *Garbin* is west of Stanisławów. Listed as a village in the Geographical Dictionary of the Kingdom of Poland in 1881.[^88] Only one map noted this feature, as a field ([Kozłowski 1861]({% endraw %}{{ '/de/karten/kozlowski1861/' | relative_url }}{% raw %})).
 Two [folwarks]({% endraw %}{{ '/glossary/#vorwerk' | relative_url }}{% raw %}) of the estate stand on Kozłowski's plan of 1861 as features of Trąbczyn: *Przycierz*, east of Trąbczyn, and *Zwierzyniec*, east of Szetlewek. A *zwierzyniec* is a large park, or part of a forest, fenced for keeping game such as deer, roe and elk.[^89] The meaning of *Przycierz* is not known.
 The estate's forests were divided into precincts (*obręb*), each of three numbered districts (*okręg*), and the maps label them as features of Trąbczyn. East of Włodzimirów lies the Włodzimirów precinct, with the districts of Osiny (I), Grabina (II) and Garbinek, spelled *Garbinck* on Kozłowski's plan of 1861 (III); southwest of Łazińsk Pierwszy lies the Wielki-Bór precinct, with Wypalanki (I), Studzienka (II) and Noga (III). The numbers are those of the plan of 1886 (Trąbczyn 1886).
+*Noga*, northwest and southeast of Huta, is listed in the Geographical Dictionary of the Kingdom of Poland in 1881 as a forest settlement (*osada leśna*) with one house and five inhabitants.[^90] A plan of 1896 ([Wypalanki 1896]({% endraw %}{{ '/de/karten/wypalanki1896/' | relative_url }}{% raw %})) shows a plot of land with the forest *Wypalanki*, a forest of the estate.
 
 [^81]: [*KDW*, vol. 1, no. 222.]({% endraw %}{{ '/documents/kdw/2/' | relative_url }}{% raw %})
 
@@ -47,6 +48,8 @@ The estate's forests were divided into precincts (*obręb*), each of three numbe
 [^88]: [“Garbin,” *Słownik geograficzny*, 2:484.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/484)
 
 [^89]: Arct, “Błonie,” “Błoto,” “Stawek,” “Zwierzyniec”.
+
+[^90]: [“Noga,” *Słownik geograficzny*, 7:172.](https://dir.icm.edu.pl/Slownik_geograficzny/Tom_VII/172)
 
 </div>
 {% endraw %}

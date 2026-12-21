@@ -1474,14 +1474,6 @@ neustadt:
   intro_en: ''
   intro_de: ''
   sources: []
-noga:
-  heading: Noga
-  heading_de: Noga
-  standfirst_en: Forest northwest and southeast of Huta.
-  standfirst_de: Wald.
-  intro_en: ''
-  intro_de: ''
-  sources: []
 nowawies-trabczyn:
   heading: Trąbczyn Mały
   heading_de: Trąbczyn Mały
@@ -2203,10 +2195,10 @@ toulon:
   intro_de: ''
   sources: []
 trabczyn:
-  heading: Trąbczyn
-  heading_de: Trąbczyn
-  standfirst_en: Village southeast of Zagórów.
-  standfirst_de: Dorf.
+  heading: Wypalanki
+  heading_de: Wypalanki
+  standfirst_en: Place southeast of Zagórów.
+  standfirst_de: Ort.
   intro_en: ''
   intro_de: ''
   sources: []
@@ -2543,14 +2535,6 @@ wymyslow:
   heading_de: Wymysłów
   standfirst_en: Isolated dwellings north of Zagórów.
   standfirst_de: Einzelsiedlung.
-  intro_en: ''
-  intro_de: ''
-  sources: []
-wypalanki:
-  heading: Wypalanki
-  heading_de: Wypalanki
-  standfirst_en: Forest.
-  standfirst_de: Wald.
   intro_en: ''
   intro_de: ''
   sources: []

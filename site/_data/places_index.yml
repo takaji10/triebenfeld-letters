@@ -722,13 +722,16 @@ tier1:
   kind_de: Dorf
   german: ''
   historical: false
-- slug: noga
+- slug: trabczyn
   name: Noga
   name_de: Noga
-  kind_en: Forest
-  kind_de: Wald
+  see: Trąbczyn
+  kind_en: ''
+  kind_de: ''
   german: ''
-  historical: true
+  sees:
+  - slug: trabczyn
+    name: Trąbczyn
 - slug: nowawies-trabczyn
   name: Nowa Wieś
   name_de: Nowa Wieś
@@ -1221,13 +1224,16 @@ tier1:
   kind_de: Einzelsiedlung
   german: ''
   historical: false
-- slug: wypalanki
+- slug: trabczyn
   name: Wypalanki
   name_de: Wypalanki
-  kind_en: Forest
-  kind_de: Wald
+  see: Trąbczyn
+  kind_en: ''
+  kind_de: ''
   german: ''
-  historical: false
+  sees:
+  - slug: trabczyn
+    name: Trąbczyn
 - slug: zagorowskie-oledry
   name: Zagórowskie Olędry
   name_de: Zagórowskie Olędry

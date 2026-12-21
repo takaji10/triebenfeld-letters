@@ -16,11 +16,6 @@ hits_docs_count: 0
 
 <section class="place-gaz">
 
-<div class="place-map">
-<div class="place-leaflet" data-lat="52.14318" data-lon="17.95845" data-zoom="13" data-title="Trąbczyn F" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
-<p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.14318&amp;mlon=17.95845#map=15/52.14318/17.95845" rel="noopener">{{ t.map_link }}</a></p>
-</div>
-
 {% raw %}
 <div class="place-desc" lang="en" markdown="1">
 

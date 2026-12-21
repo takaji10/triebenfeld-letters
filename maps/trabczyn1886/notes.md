@@ -46,7 +46,9 @@ Garbinek Okręg, and `Trąbczyn F` (see t1006). `in_project` stays false until `
 
 **Later the same day (the editor):** the six Obręb and Okręg labels (and the four that were new places) are **features of Trąbczyn** (forest), the entries
 `wlodzimirow-obreb` and `wielki-bor-obreb` are removed and the Trąbczyn page tells the precincts and districts in a paragraph; the 1861 and 1896 labels
-that stood under those entries moved with them. `Okręg III Noga` and `Okreg I Wypalonki` are features too (Noga and Wypalanki keep their entries). The 1886
+that stood under those entries moved with them. `Okręg III Noga` and `Okreg I Wypalonki` are features too, and (the editor, same day) the entries `noga` and
+`wypalanki` are removed as well: both names stay in the list of places as aliases of Trąbczyn ("Noga - see Trąbczyn"), the Noga labels of 1861 and 1896 are
+forest features of Trąbczyn, and the Trąbczyn page carries the Słownik's Noga (1881) and the plan of 1896 for Wypalanki. The 1886
 F is the existing `trabczyn-f` (the same area), now rewritten like B, C, D. **Georeference:** the editor's MapWarper map 116062 (their .kml in the
 sheet's folder, 5 points, RMS 6.3 m) replaces the fit from the marks (about 284 m); all place marks are in georef.yml's `exclude_marks`.
 Płociczne Moczydła (a field of the Messtischblatt 1940) has nothing to do with Trąbczyn and is not to be touched (the editor).

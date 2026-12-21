@@ -101,7 +101,7 @@ labels:
   printed: true
 - id: pelzucki1896-012
   role: place
-  place: noga
+  place: trabczyn
   new_place: null
   form: Noga
   point: [12508, 9820]
@@ -117,6 +117,7 @@ labels:
   to: null
   n: null
   skipped: null
+  feature: true
 - id: pelzucki1896-014
   role: place
   place: grabina

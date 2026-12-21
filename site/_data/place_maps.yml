@@ -8727,44 +8727,6 @@ myszakowek:
     cited_as: Army Map Service 1962
     label: ams1962-003
   features: []
-noga:
-  appearances:
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    year: 1861
-    in_project: true
-    form: null
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: Only one map noted this feature
-    note_de: null
-    label: kozlowski1861-017
-    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-017.jpg
-    refs: []
-  - map: pelzucki1896
-    cited_as: Pełzucki 1896
-    year: 1896
-    in_project: true
-    form: Noga
-    feature: null
-    feature_en: null
-    feature_de: null
-    feature_gloss: null
-    note: null
-    note_de: null
-    label: pelzucki1896-012
-    crop: /assets/maps/crops/pelzucki1896/pelzucki1896-012.jpg
-    refs: []
-  maps_on_site:
-  - map: kozlowski1861
-    cited_as: Kozłowski 1861
-    label: kozlowski1861-017
-  - map: pelzucki1896
-    cited_as: Pełzucki 1896
-    label: pelzucki1896-012
-  features: []
 nowawies-trabczyn:
   appearances:
   - map: vonpfau1770
@@ -14513,6 +14475,20 @@ trabczyn:
     label: kozlowski1861-063
     crop: /assets/maps/crops/kozlowski1861/kozlowski1861-063.jpg
     refs: []
+  - map: kozlowski1861
+    cited_as: Kozłowski 1861
+    year: 1861
+    in_project: true
+    form: Noga
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: kozlowski1861-017
+    crop: /assets/maps/crops/kozlowski1861/kozlowski1861-017.jpg
+    refs: []
   - map: trabczyn1886
     cited_as: Trąbczyn 1886
     year: 1886
@@ -14638,6 +14614,20 @@ trabczyn:
     note_de: null
     label: pelzucki1896-008
     crop: /assets/maps/crops/pelzucki1896/pelzucki1896-008.jpg
+    refs: []
+  - map: pelzucki1896
+    cited_as: Pełzucki 1896
+    year: 1896
+    in_project: true
+    form: Noga
+    feature: forest
+    feature_en: Forest
+    feature_de: Wald
+    feature_gloss: null
+    note: null
+    note_de: null
+    label: pelzucki1896-012
+    crop: /assets/maps/crops/pelzucki1896/pelzucki1896-012.jpg
     refs: []
   - map: richter1843
     cited_as: Richter 1843

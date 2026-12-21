@@ -33,7 +33,8 @@ positions:
   lon: 17.93891
   lat: 52.1124
 - label: kozlowski1861-017
-  place: noga
+  place: trabczyn
+  feature: true
   lon: 17.921877
   lat: 52.107611
 - label: kozlowski1861-019
