@@ -39,6 +39,7 @@ DIR = 'https://dir.icm.edu.pl/Slownik_geograficzny/'
 ROMAN = {'I': 1, 'V': 5, 'X': 10}
 # the entries cited by name only ("Garbin" 484): their volumes, from the editor's bibliography
 DIR_ENTRIES = {'Dziadolina': 'II', 'Garbin': 'II', 'Łukom': 'V', 'Noga': 'VII', 'Pietrzyków': 'VIII',
+               # pipeline-check: maps gazetteer place names to the Kodeks numbers; ruling data, not a holding fact
                'Siergiejewo': 'X', 'Trąbczyn': 'XII'}
 # the printed Kodeks volumes in the Wielkopolska Digital Library (kdw_source.py VOLUMES)
 WBC = 'https://www.wbc.poznan.pl/dlibra/doccontent?id='

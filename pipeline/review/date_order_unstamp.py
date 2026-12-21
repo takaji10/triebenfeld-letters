@@ -34,6 +34,7 @@ def main():
     sys.argv = saved
     old = json.loads(subprocess.run(['git', 'show', '%s:dataset/units/%s/letters.json' % (rev, slug)],
                                     cwd=ROOT, capture_output=True, text=True, encoding='utf-8').stdout)
+    # pipeline-check: date_order works on one unit at a time (--unit), so letter_id is unique here
     old = {str(r['letter_id']): r for r in old}
     tag = str(unit.get('published_tag') or '') or None
     n = 0

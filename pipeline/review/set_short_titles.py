@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# pipeline-check-file: a one-off of 2026-10-30, already run; its literals are the per-holding short titles the editor ruled, and the commit is the record.
 """One-off (2026-10-30): a short title for each holding whose translated name
 is long, for the browser tab and the search results (the editor: the page
 titles of the archival units should be shortened versions of the unit's name).

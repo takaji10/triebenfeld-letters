@@ -4,6 +4,22 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-21: the hygiene gate, nine gazetteer entries, three glossary entries
+
+- **t099.** `pipeline/check_pipeline.py` exits 0 again (it had 37 problems in 15 files, not the 23 first counted). Remedy: waive
+  with a reason, move nothing. The four one-off scripts of 2026-10-30 (`drop_form_and_language`, `set_np_titles`,
+  `set_short_titles`, `write_prepared`) carry a `pipeline-check-file:` waiver; eleven other files an inline `pipeline-check:`
+  waiver (ruling data, or a script that runs on one unit at a time). `regenerate.py` can start its first step again.
+- **t988.** Nine gazetteer entries corrected to the documents (the editor, 2026-12-21: "Fix t988"): `lusnie-oledry`,
+  `trabczynskie-nowe-oledry` (the Tribunal confirmed the decree in January 1782, the Olęders were handed back in March 1782; the
+  "resolved in 1776" and the 1776 argument dropped), `szetlew` (1589: Nicolaus and Joannes Otto-Trąmpczyński are the plaintiffs
+  against Albertus of Trąbczyn over a pond and a farm; Zakrzewski and his mother hold part of Szetlew), `podbiel`, `lomow` (1461 is
+  the brothers' resignation of the three mansi at Łukom, not a grant of Łomów), `wrabczyn` (1384: investiture, the other claimant left
+  free to sue), `adamierz` (300 and 200 marks charged in two documents of 1440, not 500 bequeathed), `augustinow` and
+  `kolonia-wrabczyn` (the lease of 21 March 1806 names no colony).
+- **t123.** Glossary entries `desiatin`, `sazhen` (checked, Gloger "Sążeń") and `mansus`; `desiatin` and `mansus` stay `checked: false`
+  and say so in their source. The to-do items are closed and the page rebuilt.
+
 ## 2026-12-17: other hands and catchwords, Nr. 1413 first
 
 The audit `pipeline/review/voice_audit.py` over all 62 holdings (82 candidates), and the pilot on I. HA GR, Rep. 7 C,

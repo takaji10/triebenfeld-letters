@@ -22,6 +22,7 @@ import re
 
 ROMAN = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11,
          'XII': 12, 'XIII': 13, 'XIV': 14, 'XV': 15, 'XVI': 16}
+# pipeline-check: dictionary entry counts of the gazetteer places; ruling data, not a holding fact
 DICT_ENTRIES = {'Dziadolina': 2, 'Garbin': 2, 'Łukom': 5, 'Noga': 7, 'Pietrzyków': 8, 'Siergiejewo': 10, 'Trąbczyn': 12}
 EN = '–'
 

@@ -333,23 +333,6 @@ items:
     label: Chodyła (2015)
   nc: ''
   audit_note: ''
-- id: t099-fix-the-code-hygiene
-  group: The mentions' robustness work (2026-10-31)
-  title: Fix the code-hygiene gate that blocks regenerate.py
-  kind: claude
-  text: 'pipeline/regenerate.py cannot run because its first step, the code-hygiene gate pipeline/check_pipeline.py,
-    exits 1 on five files that hold a holding''s facts in code (23 problems: new_unit.py, review/drop_form_and_language.py,
-    review/set_np_titles.py, review/set_short_titles.py, review/write_prepared.py). Two remedies: waive
-    each file where its literals are legitimate per-unit ruling data, or move them into units/<slug>/
-    as the rule intends (a refactor that rewrites site texts and needs care). Rebuilds have meanwhile
-    gone through the merged steps directly. Claude can do this at your word; tell Claude which remedy
-    you prefer.'
-  options:
-  - Waive the files with a reason
-  - Move the literals into the units
-  links: []
-  nc: ''
-  audit_note: ''
 - id: t101-continue-the-related-links
   group: 'The literature''s call-outs: "Related", per passage (2026-11-01)'
   title: Continue the Related-links sweep over the literature
@@ -418,17 +401,6 @@ items:
   options: []
   links: []
   nc: ''
-  audit_note: ''
-- id: t123-write-glossary-entries-for
-  group: Places, people and the glossary (site overhaul, planned 2026-11-24)
-  title: Write glossary entries for desiatin, sazhen and mansi
-  kind: claude
-  text: The Russian land measures desiatin and sazhen, and the Latin land measure mansus (plural mansi),
-    appear in documents and summaries but have no glossary entry yet. Claude will write them, checked
-    against a reference work, with no answer needed from you.
-  options: []
-  links: []
-  nc: The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)
   audit_note: ''
 - id: t124-german-summaries-to-be
   group: Places, people and the glossary (site overhaul, planned 2026-11-24)
@@ -1011,22 +983,6 @@ items:
     label: 'A holding whose description was corrected'
   nc: ''
   audit_note: ''
-- id: t988-gazetteer-disagreements
-  group: Where the sources disagree (stage 6, 2026-12-15)
-  title: 'Correct seven gazetteer entries that disagree with the documents?'
-  kind: decision
-  text: 'The gazetteer entries are your own text, so I have not changed them. The Lusnie and Trąbczyńskie Nowe Olędry entries say Chełmski was forced to return the Olęders in 1775 and the dispute was resolved in 1776; the documents show the Crown Tribunal confirmed the decree in January 1782 and the Olęders were handed back in March 1782. The Szetlew entry says Nicolaus Otto-Trąmpczyński was sued in 1589 over a mill; in the documents he and his brother Joannes are the plaintiffs, against Albertus of Trąbczyn, over a shared pond and a farm. The Szetlew and Podbiel entries say Zakrzewski owned Szetlew; the 1775 decree says he and his mother held Podbiel and only part of Szetlew. The Łomów entry says the abbey received Łomów in 1461; the deed has the abbey buying three mansi at Łukom and some forests. The Wrąbczyn entry says a judge confirmed the abbey as owner in 1384; he gave it possession while leaving the other claimant free to sue. The Adamierz entry says the king bequeathed 500 marks in 1440; two documents charge 300 and 200 marks on it. The Augustinów and Kolonia Wrąbczyn entries tie the same lease of 21 March 1806 to different colonies; the lease names neither.'
-  options:
-  - Correct them as described
-  - Leave them
-  - Something else
-  links:
-  - type: doc
-    slug: app53170koningr153
-    n: 1
-    label: 'The Tribunal decree of 1782'
-  nc: ''
-  audit_note: ''
 - id: t989-boundary-surveyor
   group: Where the sources disagree (stage 6, 2026-12-15)
   title: 'Call the Kalisz and Inowrocław komornik a boundary surveyor everywhere, not a boundary chamberlain?'
@@ -1103,6 +1059,21 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t099-fix-the-code-hygiene
+  title: Fix the code-hygiene gate that blocks regenerate.py
+  date: '2026-12-21'
+  answer: Waived with reasons (you said fix it; Claude chose the remedy)
+  note: 'check_pipeline.py now exits 0 (37 problems in 15 files, not the 23 first counted): four one-off scripts of 2026-10-30 carry a file waiver, the eleven others an inline waiver with the reason (ruling data, or one unit at a time). No literal was moved; none of the scripts is run again.'
+- id: t988-gazetteer-disagreements
+  title: 'Correct seven gazetteer entries that disagree with the documents?'
+  date: '2026-12-21'
+  answer: Correct them as described
+  note: 'Nine gazetteer entries edited at your word: Lusnie and Trąbczyńskie Nowe Olędry (Tribunal confirmed January 1782, Olęders handed back March 1782), Szetlew (the 1589 suit; Zakrzewski and his mother hold part), Podbiel, Łomów (the 1461 resignation, not a grant), Wrąbczyn (1384 investiture, the other claimant free to sue), Adamierz (300 and 200 marks charged, not 500 bequeathed), Augustinów and Kolonia Wrąbczyn (the lease of 1806 names no colony).'
+- id: t123-write-glossary-entries-for
+  title: Write glossary entries for desiatin, sazhen and mansi
+  date: '2026-12-21'
+  answer: Written
+  note: 'Entries desiatin, sazhen (checked against Gloger) and mansus added to reference/glossary.yml in English and German; desiatin and mansus stay checked: false, since no reference work online here names them, and each entry''s source says what it rests on.'
 - id: t1004-bibliography-reference-works
   title: Complete the entries of the dictionaries and encyclopedias the glossary cites
   date: '2026-12-20'

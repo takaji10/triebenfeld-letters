@@ -76,6 +76,7 @@ def main():
         argv, sys.argv = sys.argv, ['translate.py', '--unit', slug]
         import translate as T
         sys.argv = argv
+        # pipeline-check: scoped to one unit by its uid prefix; letter_id is unique inside it
         recs = {str(r['letter_id']): r for r in T.load_letters()}
         for uid, texts in plan.items():
             if uid.rsplit('-', 1)[0] != slug:

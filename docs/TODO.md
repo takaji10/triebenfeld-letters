@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-58 open: 1 question, 24 decision, 9 task, 16 claude, 8 waiting.
+55 open: 1 question, 23 decision, 9 task, 14 claude, 8 waiting.
 
 ## The bibliography (2026-12-19)
 
@@ -217,19 +217,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       place page. No answer from you is needed.
       Concerns: [Wąsicki (1953)](/literature/wasicki1953/), [Chodyła (2015)](/literature/chodyla2015/)
 
-## The mentions' robustness work (2026-10-31)
-
-- [ ] **Fix the code-hygiene gate that blocks regenerate.py** (`t099-fix-the-code-hygiene`, claude). pipeline/regenerate.py cannot run because its first step, the code-hygiene gate
-      pipeline/check_pipeline.py, exits 1 on five files that hold a holding's facts in
-      code (23 problems: new_unit.py, review/drop_form_and_language.py,
-      review/set_np_titles.py, review/set_short_titles.py, review/write_prepared.py).
-      Two remedies: waive each file where its literals are legitimate per-unit ruling
-      data, or move them into units/<slug>/ as the rule intends (a refactor that
-      rewrites site texts and needs care). Rebuilds have meanwhile gone through the
-      merged steps directly. Claude can do this at your word; tell Claude which remedy
-      you prefer.
-      Options: Waive the files with a reason / Move the literals into the units
-
 ## The literature's call-outs: "Related", per passage (2026-11-01)
 
 - [ ] **Continue the Related-links sweep over the literature** (`t101-continue-the-related-links`, claude). Once you say go, Claude continues the sweep that links literature passages to the
@@ -263,11 +250,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 - [ ] **Supply the literature's title pages for thumbnails** (`t119-supply-the-literature-s`, waiting). On the redesigned Literature page each work is meant to show a thumbnail of its title
       page. You said you would supply the title pages that exist; until then no typeset
       tiles are shown instead. Nothing to do until you send them.
-
-- [ ] **Write glossary entries for desiatin, sazhen and mansi** (`t123-write-glossary-entries-for`, claude). The Russian land measures desiatin and sazhen, and the Latin land measure mansus (plural
-      mansi), appear in documents and summaries but have no glossary entry yet. Claude
-      will write them, checked against a reference work, with no answer needed from you.
-      Full discussion: NEEDS_CONFIRMATION, "The summaries rewritten (2026-11-25, docs/PLACES_PEOPLE_GLOSSARY_PLAN.md, E2)".
 
 - [ ] **German summaries to be written all at once, later** (`t124-german-summaries-to-be`, waiting). The English summaries were rewritten to the new house style on 2026-11-25, but the
       German ones were not. At your word they will be redone together in one German
@@ -541,24 +523,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       docs/DISCREPANCY_PLAN.md, stage 6.
       Options: Update the German pages now / Wait until the German is next reviewed / Something else
       Concerns: [A holding whose description was corrected](/sources/oe1bu9454/)
-
-- [ ] **Correct seven gazetteer entries that disagree with the documents?** (`t988-gazetteer-disagreements`, decision). The gazetteer entries are your own text, so I have not changed them. The Lusnie and
-      Trąbczyńskie Nowe Olędry entries say Chełmski was forced to return the Olęders in
-      1775 and the dispute was resolved in 1776; the documents show the Crown Tribunal
-      confirmed the decree in January 1782 and the Olęders were handed back in March
-      1782. The Szetlew entry says Nicolaus Otto-Trąmpczyński was sued in 1589 over a
-      mill; in the documents he and his brother Joannes are the plaintiffs, against
-      Albertus of Trąbczyn, over a shared pond and a farm. The Szetlew and Podbiel
-      entries say Zakrzewski owned Szetlew; the 1775 decree says he and his mother held
-      Podbiel and only part of Szetlew. The Łomów entry says the abbey received Łomów in
-      1461; the deed has the abbey buying three mansi at Łukom and some forests. The
-      Wrąbczyn entry says a judge confirmed the abbey as owner in 1384; he gave it
-      possession while leaving the other claimant free to sue. The Adamierz entry says
-      the king bequeathed 500 marks in 1440; two documents charge 300 and 200 marks on
-      it. The Augustinów and Kolonia Wrąbczyn entries tie the same lease of 21 March
-      1806 to different colonies; the lease names neither.
-      Options: Correct them as described / Leave them / Something else
-      Concerns: [The Tribunal decree of 1782](/documents/app53170koningr153/1/)
 
 - [ ] **Call the Kalisz and Inowrocław komornik a boundary surveyor everywhere, not a boundary chamberlain?** (`t989-boundary-surveyor`, decision). The descriptions of Konin Gr.117, 118 and 153 call Czarnecki of Kalisz and Górski of
       Inowrocław boundary chamberlains. The translation of the documents and the

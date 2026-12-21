@@ -183,6 +183,7 @@ def main():
     ap.add_argument('slug', nargs='?', help='short id, e.g. oe1bu14525; derived from --ref if omitted')
     ap.add_argument('--ref', required=True, help='archival reference, e.g. "Oe 1 Bü 14525"')
     ap.add_argument('--scans', default='', help='directory holding the raw scans')
+    # pipeline-check: the default archive of the scaffold is a convenience for the Hohenlohe files; --archive overrides it
     ap.add_argument('--archive', default='Hohenlohe-Zentralarchiv Neuenstein (HZAN)')
     a = ap.parse_args()
 

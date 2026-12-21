@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# pipeline-check-file: a one-off of 2026-10-30, already run; its literals record per-holding rulings and the commit is the record.
 """One-off (2026-10-30): remove "Form and language" from the holdings' about
 texts, keep the sentences that change how a document is read, and save the
 whole old section in the holding's notes.md. Run once; the record is the

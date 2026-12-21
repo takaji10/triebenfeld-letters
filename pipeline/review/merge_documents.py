@@ -356,6 +356,7 @@ def remap_csv(path, col, fn):
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     slug = unitlib.unit_arg()
+    # pipeline-check: one holding (9454) has a special letter-number mapping; merges.yml is per unit
     if slug == 'oe1bu9454':
         sys.exit('Oe 1 Bü 9454 keeps the archive\'s numbers: not merged or renumbered (the editor, 2026-11-23)')
     unit = unitlib.one_unit(slug)

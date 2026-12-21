@@ -733,6 +733,7 @@ def restamp(unit, letters):
     sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'translate'))
     import translate
     sys.argv = saved
+    # pipeline-check: date_order works on one unit at a time (--unit), so letter_id is unique here
     recs = {str(r['letter_id']): r for r in
             json.load(io.open(os.path.join(ROOT, 'dataset', 'units', unit.slug, 'letters.json'), encoding='utf-8'))}
     for lid in letters:

@@ -6976,3 +6976,17 @@ Blaeu 1665 (the cartouche's "Milliaria parva"), Gilly 1802 ("1 Meile od. 2000 R.
 1969,05 Preuss. oder Rheinl. Ruthen"), Zagórów 1841 ("Warsz. 150 Pręt: na 1 ...", the last word unread), Mapa dróg 1890 (a
 bar of 10 versts, "Масштабъ"). **None seen:** von Pfau 1770 (only the title at the foot; the sheet may carry it elsewhere),
 Trąbczyn 1790 (a sketch on a book page), Perthées 1798 (a mosaic of sheets; the cartouche is on another one).
+
+## Waiving the hygiene gate; the glossary's reader-facing fields (2026-12-21)
+
+- `pipeline/check_pipeline.py` accepts `# pipeline-check-file: <reason>` in a file's first 40 lines and `# pipeline-check: <reason>`
+  within six lines above a flagged statement. It had drifted to 37 problems in 15 files, so a count in a to-do item goes stale: run
+  the check before fixing. A one-off script that has been run is waived whole, with that said.
+- A glossary entry's `source:` is shown to readers on /glossary/. The verify_site check refuses "the edition" there, and a file path
+  or "no reference work on the hosts of the check" is method talk (HOUSE_STYLE): say what the figure rests on and that it is not yet
+  checked, nothing more. A new `source:` that names a Gloger entry adds a bibliography entry: run `pipeline/build/bibliography.py`,
+  then `build_site_data.py`, `search_indexes.py`, `jekyll build` before `verify_site.py`, or it fails on a stale bibliography and
+  year range.
+- A heredoc holding a backslash (a regex, a newline escape) is refused by the hook; write the script with the Write tool. Closing a
+  to-do item: do not round-trip `todo.yml` through `yaml.safe_dump` (it rewrites all 3,000 lines); cut the item's block and add the
+  `done:` entry as text.

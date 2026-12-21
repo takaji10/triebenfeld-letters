@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# pipeline-check-file: a one-off of 2026-10-30, already run; its literals are per-holding prepared: data, and the commit is the record.
 """One-off (2026-10-30): give each holding a `prepared:` block (reference/
 prepared.yml says what it may hold), save its old "How it was prepared" text
 in notes.md, and remove process.md / process_de.md. Run once; the record is

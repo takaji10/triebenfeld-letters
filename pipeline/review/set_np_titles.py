@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# pipeline-check-file: a one-off of 2026-10-30, already run; its literals are the per-item titles the editor ruled, and the commit is the record.
 """One-off (2026-10-30): give each newspaper item a real title. The editor:
 some of the titles were far longer than the newspaper's own title. `title` is
 now the headline as printed (empty where the item has none), `title_en` and

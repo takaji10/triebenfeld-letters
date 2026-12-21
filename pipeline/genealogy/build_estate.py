@@ -419,6 +419,7 @@ def build(y: dict, ged: Path, out: Path) -> dict:
     meta = rd("meta.json")
     meta.update({
         "tree": "trabczyn",
+        # pipeline-check: this builder is about the Trabczyn owners tree by design (reference/estate_tree.yml)
         "title": {"en": "Owners of Trąbczyn", "de": "Die Besitzer von Trąbczyn"},
         "start": y["tree"]["start"],
         "media": False,

@@ -150,6 +150,7 @@ def main():
     slug = unitlib.unit_arg()
     unit = unitlib.one_unit(slug)
     spec = date_order._yaml(os.path.join(unit.dir, 'intake', 'date_order.yml'))
+    # pipeline-check: date_order works on one unit at a time (--unit), so letter_id is unique here
     recs = {str(r['letter_id']): r for r in
             json.load(io.open(os.path.join(ROOT, 'dataset', 'units', slug, 'letters.json'), encoding='utf-8'))}
     corpus = io.open(unit.corpus_path, encoding='utf-8', newline='').read().split('\n')

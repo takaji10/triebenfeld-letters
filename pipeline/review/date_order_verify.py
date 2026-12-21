@@ -32,6 +32,7 @@ def main():
     slug = unitlib.unit_arg()
     unit = unitlib.one_unit(slug)
     spec = D._yaml(os.path.join(unit.dir, 'intake', 'date_order.yml')).get('moves') or []
+    # pipeline-check: date_order works on one unit at a time (--unit), so letter_id is unique here
     recs = {str(r['letter_id']): r for r in
             json.load(io.open(os.path.join(ROOT, 'dataset', 'units', slug, 'letters.json'), encoding='utf-8'))}
     docs = dict(D.documents(unit))
