@@ -329,32 +329,68 @@ def build():
     press_entries = sorted((li([s], fmt(t) + mark(s)) for t, s in rec_entries(press)), key=sortkey_html)
     own = [li([o['id']], fmt(o['text'].replace('{author}', author)) + mark(o['id']))
            for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
-    L = ['---', 'layout: default', 'permalink: /sources/bibliography/', 'title: Bibliography', 'lang: en', '---', '',
-         '<h1>Bibliography</h1>', '']
+    # The page (the editor, 2026-12-21): a sticky contents column beside the entries, the five sections
+    # and the archives / dictionaries under them as its two levels; a heading for each level, the entries
+    # indented under their heading. The script (assets/bibnav.js) marks where the reader is.
+    head = ['---', 'layout: default', 'permalink: /sources/bibliography/', 'title: Bibliography', 'lang: en', '---', '',
+            '<h1>Bibliography</h1>', '']
+    sections = []   # (id, title, count, [(h3 id, nav label)], lines)
 
-    def section(sid, title, body):
-        return [f'<section class="bib-section" id="{sid}">', f'<h2>{html.escape(title)}</h2>'] + body + ['</section>', '']
+    def nav_label(text, archive=False):
+        t = re.sub(r'<[^>]+>', '', html.unescape(text)).strip()
+        if archive:    # "State Archive in Poznań", "Zakład Narodowy im. Ossolińskich (Ossolineum), Wrocław"
+            t = t.split(' (')[0]
+            if len(t) > 40:
+                t = t.split(',')[0]
+        else:          # the dictionary's author or title: up to the first full stop
+            t = re.split(r'\. ', t, maxsplit=1)[0]
+        return t if len(t) <= 54 else t[:51].rstrip() + '...'
 
     def ul(items):
         return ['<ul class="bib-list">'] + items + ['</ul>']
 
-    body = []
-    for repo, subs in archival():
-        body.append(f'<h3>{html.escape(repo, quote=False)}</h3>')
-        for fonds, es in subs:
+    def add_section(sid, title, body, subs=()):
+        n = sum(1 for x in body if x.startswith('<li '))
+        sections.append((sid, title, n, list(subs), body))
+
+    body, subs = [], []
+    for k, (repo, fonds_list) in enumerate(archival(), 1):
+        hid = f'archival-{k}'
+        subs.append((hid, nav_label(repo, archive=True)))
+        body.append(f'<h3 id="{hid}">{html.escape(repo, quote=False)}</h3>')
+        for fonds, es in fonds_list:
             if fonds:
                 body.append(f'<h4>{html.escape(fonds, quote=False)}</h4>')
             body += ul(es)
-    L += section('archival', 'Archival sources', body)
-    L += section('literature', 'Printed and published works', ul(lit_entries))
-    body = []
-    for heading, gm, items in ref_groups:
-        body.append(f'<h3>{heading}{gm}</h3>')
+    add_section('archival', 'Archival sources', body, subs)
+    add_section('literature', 'Printed and published works', ul(lit_entries))
+    body, subs = [], []
+    for k, (heading, gm, items) in enumerate(ref_groups, 1):
+        hid = f'reference-{k}'
+        subs.append((hid, nav_label(heading)))
+        body.append(f'<h3 id="{hid}">{heading}{gm}</h3>')
         body += ul(items)
-    L += section('reference', 'Dictionary and encyclopedia entries', body)
-    L += section('press', 'Newspapers, periodicals and web pages', ul(press_entries))
-    L += section('maps', 'Maps and plans', ul(maps()))
-    L += section('own', 'Own surveys and databases', ul(own))
+    add_section('reference', 'Dictionary and encyclopedia entries', body, subs)
+    add_section('press', 'Newspapers, periodicals and web pages', ul(press_entries))
+    add_section('maps', 'Maps and plans', ul(maps()))
+    add_section('own', 'Own surveys and databases', ul(own))
+
+    nav = ['<nav class="bib-nav" aria-label="Contents of the bibliography">',
+           '<details class="bib-nav-d" open><summary>Contents</summary>', '<ol class="bib-nav-list">']
+    for sid, title, n, subs_, _body in sections:
+        nav.append(f'<li><a href="#{sid}" data-spy="{sid}">{html.escape(title)} <span class="bib-count">{n}</span></a>')
+        if subs_:
+            nav.append('<ol>')
+            nav += [f'<li><a href="#{h}" data-spy="{h}">{html.escape(lbl, quote=False)}</a></li>' for h, lbl in subs_]
+            nav.append('</ol>')
+        nav.append('</li>')
+    nav += ['</ol>', '</details>', '</nav>']
+
+    L = head + ['<div class="bib-layout">'] + nav + ['<div class="bib-main">']
+    for sid, title, n, _subs, body in sections:
+        L += [f'<section class="bib-section" id="{sid}">',
+              f'<h2>{html.escape(title)} <span class="bib-count">{n} entries</span></h2>'] + body + ['</section>', '']
+    L += ['</div>', '</div>', '', '<script src="{{ \'/assets/bibnav.js\' | relative_url }}" defer></script>', '']
     return '\n'.join(L), problems
 
 

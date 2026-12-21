@@ -7050,3 +7050,12 @@ with the answer count and a confirmation now. Do not read the editor's browser p
   Trąbczyn is disregarded (a note on its page and in the decree's description). t986: the two figures for Weigel's capital are stated in the summons'
   description. t985: Breyer's order of 29 September 1892 is the better source for Emilienheim's renaming.
 
+
+## The Bibliography page's layout (the editor, 2026-12-21)
+
+`pipeline/build/bibliography.py` writes the page with a contents column (`.bib-nav`: the five sections, and the archives or dictionaries under the
+section the reader is in; `assets/bibnav.js` keeps the place and opens only that section's sub-list), a heading size for each level (h2 large with a
+rule and the entry count, h3 with an underline, h4 in the sans face) and every entry list indented under a thin rule. On a phone the column is a bar
+that opens and closes. To look at it: serve `site/_site`, then use puppeteer (`node` with the `puppeteer-core` the phone check installs under the system
+temp, `opencode/mobilecheck`) and scroll for real; headless Edge's `--screenshot` of a page with a `#fragment` comes out blank, and Git Bash rewrites
+`/sources/...` arguments (`MSYS_NO_PATHCONV=1` for `mobile_check.py --pages`).

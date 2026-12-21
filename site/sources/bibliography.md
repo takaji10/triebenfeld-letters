@@ -7,9 +7,47 @@ lang: en
 
 <h1>Bibliography</h1>
 
+<div class="bib-layout">
+<nav class="bib-nav" aria-label="Contents of the bibliography">
+<details class="bib-nav-d" open><summary>Contents</summary>
+<ol class="bib-nav-list">
+<li><a href="#archival" data-spy="archival">Archival sources <span class="bib-count">61</span></a>
+<ol>
+<li><a href="#archival-1" data-spy="archival-1">Central Archives of Historical Records</a></li>
+<li><a href="#archival-2" data-spy="archival-2">Diocesan Archive in Włocławek</a></li>
+<li><a href="#archival-3" data-spy="archival-3">Hohenlohe-Zentralarchiv Neuenstein</a></li>
+<li><a href="#archival-4" data-spy="archival-4">Secret State Archives</a></li>
+<li><a href="#archival-5" data-spy="archival-5">State Archive in Łódź</a></li>
+<li><a href="#archival-6" data-spy="archival-6">State Archive in Poznań</a></li>
+<li><a href="#archival-7" data-spy="archival-7">Zakład Narodowy im. Ossolińskich</a></li>
+</ol>
+</li>
+<li><a href="#literature" data-spy="literature">Printed and published works <span class="bib-count">51</span></a>
+</li>
+<li><a href="#reference" data-spy="reference">Dictionary and encyclopedia entries <span class="bib-count">66</span></a>
+<ol>
+<li><a href="#reference-1" data-spy="reference-1">Adelung, Johann Christoph</a></li>
+<li><a href="#reference-2" data-spy="reference-2">Archival descriptions</a></li>
+<li><a href="#reference-3" data-spy="reference-3">Arct, Słownik ilustrowany języka polskiego</a></li>
+<li><a href="#reference-4" data-spy="reference-4">Gloger, Encyklopedia staropolska</a></li>
+<li><a href="#reference-5" data-spy="reference-5">Grimm, Jacob, and Wilhelm Grimm</a></li>
+<li><a href="#reference-6" data-spy="reference-6">Krünitz, Johann Georg, et al</a></li>
+<li><a href="#reference-7" data-spy="reference-7">Słownik geograficzny Królestwa Polskiego</a></li>
+</ol>
+</li>
+<li><a href="#press" data-spy="press">Newspapers, periodicals and web pages <span class="bib-count">13</span></a>
+</li>
+<li><a href="#maps" data-spy="maps">Maps and plans <span class="bib-count">49</span></a>
+</li>
+<li><a href="#own" data-spy="own">Own surveys and databases <span class="bib-count">3</span></a>
+</li>
+</ol>
+</details>
+</nav>
+<div class="bib-main">
 <section class="bib-section" id="archival">
-<h2>Archival sources</h2>
-<h3>Central Archives of Historical Records, Warsaw</h3>
+<h2>Archival sources <span class="bib-count">61 entries</span></h2>
+<h3 id="archival-1">Central Archives of Historical Records, Warsaw</h3>
 <h4>Generalne Dyrektorium. Departament Prus Południowych</h4>
 <ul class="bib-list">
 <li id="bib-agad1169011745">Die neuesten topografischen Nachrichten von Südpreussen, 1797. 1/169/0/1/1745. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17728438</a></li>
@@ -27,19 +65,19 @@ lang: en
 <ul class="bib-list">
 <li id="bib-agad14320139">Opis sytuacji w gminach ewangelicko-augsburskich w 1882 roku - parafoe Chodecz, Sierpc, Zagórów, Prażuchy, Grodziec, Sejny, Duża Paproć, Mariampol, Łomża, Godlewo, Lipno, Przasnysz, Lipiny, Mława, Pułtusk, Sompolno, Aleksandrów, Sobiesęki]. 1/432/0/1/139, scans 128-130. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880</a></li>
 </ul>
-<h3>Diocesan Archive in Włocławek</h3>
+<h3 id="archival-2">Diocesan Archive in Włocławek</h3>
 <h4>Archiwum Arcybiskupów Gnieźnieńskich</h4>
 <ul class="bib-list">
 <li id="bib-adwl85">Akta wizytacji dekanatu konińskiego 1790-1791. 85.</li>
 </ul>
-<h3>Hohenlohe-Zentralarchiv Neuenstein</h3>
+<h3 id="archival-3">Hohenlohe-Zentralarchiv Neuenstein</h3>
 <ul class="bib-list">
 <li id="bib-oe1bu9454">Correspondence of Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen with the Councillor of War and Forests von Triebenfeld, 1798-1816. Oe 1 Bü 9454. <a href="http://www.landesarchiv-bw.de/plink/?f=3-291580" rel="noopener">http://www.landesarchiv-bw.de/plink/?f=3-291580</a></li>
 <li id="bib-oe1bu14525">The royal grants of the South Prussian estates to Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen, with the certified copies, mortgage certificates, valuations and official correspondence that carry them into effect, 1794-1804. Oe 1 Bü 14525. <a href="http://www.landesarchiv-bw.de/plink/?f=3-567105" rel="noopener">http://www.landesarchiv-bw.de/plink/?f=3-567105</a></li>
 <li id="bib-oe1bu14526">Originals and certified copies of the deeds of sale and hereditary lease over the South Prussian estates donated to Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen, 1798-1806. Oe 1 Bü 14526. <a href="http://www.landesarchiv-bw.de/plink/?f=3-567106" rel="noopener">http://www.landesarchiv-bw.de/plink/?f=3-567106</a></li>
 <li id="bib-oe1u199">Landesherrliche Confirmation: Friedrich Wilhelm III confirms the family majorat and fideicommiss founded by Friedrich Ludwig, Prince of Hohenlohe-Ingelfingen, over his Silesian and South Prussian estates, 1805. Oe 1 U 199. <a href="http://www.landesarchiv-bw.de/plink/?f=3-165181" rel="noopener">http://www.landesarchiv-bw.de/plink/?f=3-165181</a></li>
 </ul>
-<h3>Secret State Archives, Prussian Cultural Heritage Foundation, Berlin</h3>
+<h3 id="archival-4">Secret State Archives, Prussian Cultural Heritage Foundation, Berlin</h3>
 <ul class="bib-list">
 <li id="bib-ihagrrep7cnr421">Beschwerden des v. Chelmski wegen seiner Forderung an den ehemaligen Starosten v. Prusinski, 1799. I. HA GR, Rep. 7 C, Nr. 421. <a href="https://archive.spk-berlin.de/actaproweb/document/Vz_a513f8da-104e-48a0-9755-fb253e039118" rel="noopener">https://archive.spk-berlin.de/actaproweb/document/Vz_a513f8da-104e-48a0-9755-fb253e039118</a></li>
 <li id="bib-ihagrrep7cnr1413">Die Vormundschaft der minorennen Michaline v. Prusimska und deren Ansprüche an die konfiszierten Güter ihres Vaters, 1796-1798. I. HA GR, Rep. 7 C, Nr. 1413. <a href="https://archive.spk-berlin.de/actaproweb/document/Vz_7323fc88-0080-430a-968a-37070f38fe53" rel="noopener">https://archive.spk-berlin.de/actaproweb/document/Vz_7323fc88-0080-430a-968a-37070f38fe53</a></li>
@@ -55,13 +93,13 @@ lang: en
 <li id="bib-iiihamdaiiinr12366">Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs der Frau v. Miączyńska geb. v. Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen: der Gebrüder von Lichnowski, 1818-1827. III. HA MdA, III. Nr. 12366. <a href="https://archive.spk-berlin.de/actaproweb/document/Vz_1d1a3601-1edc-403e-8cfe-575d94d6f4b7" rel="noopener">https://archive.spk-berlin.de/actaproweb/document/Vz_1d1a3601-1edc-403e-8cfe-575d94d6f4b7</a></li>
 <li id="bib-iiihamdaiiinr12367">Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen: der Gebrüder von Lichnowski. Vol. II, 1828-1832. III. HA MdA, III. Nr. 12367. <a href="https://archive.spk-berlin.de/actaproweb/document/Vz_c3f1f88b-f8fe-40ba-b645-710d00ddf5a0" rel="noopener">https://archive.spk-berlin.de/actaproweb/document/Vz_c3f1f88b-f8fe-40ba-b645-710d00ddf5a0</a></li>
 </ul>
-<h3>State Archive in Łódź</h3>
+<h3 id="archival-5">State Archive in Łódź</h3>
 <h4>Urząd Gubernialny Kaliski do Spraw Włościańskich (39/98)</h4>
 <ul class="bib-list">
 <li id="bib-apl399801333">О составлении ликвидационных табелей по имению Тромбчин владельца Миончинскаго, Слупецкаго уезда ч. I, 1865-1902. 39/98/0/-/1333. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29823613" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/29823613</a></li>
 <li id="bib-apl399806603">Ликвидационная табель селения Лазинская Слупецкий уездъ гмина Тромбчинъ, 1868-1901. 39/98/0/-/6603. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/26880729</a></li>
 </ul>
-<h3>State Archive in Poznań</h3>
+<h3 id="archival-6">State Archive in Poznań</h3>
 <h4>Albert Breyer - spuścizna (1889-1939; nauczyciel szkoły niemieckiej w Sompolnie pow. kolski, badacz - regionalista)</h4>
 <ul class="bib-list">
 <li id="bib-app539680545">Polonisierta Namen [gmina Zagórów - nazwiska mieszkańców], 1930-1939. 53/968/0/-/545. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1242370</a></li>
@@ -130,14 +168,14 @@ lang: en
 <ul class="bib-list">
 <li id="bib-app53640kalisztab21">Podymne z woj. kaliskiego [protocollon], 1789. 53/64/0/-/Kalisz Tab.21. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985285" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/985285</a></li>
 </ul>
-<h3>Zakład Narodowy im. Ossolińskich (Ossolineum), Wrocław</h3>
+<h3 id="archival-7">Zakład Narodowy im. Ossolińskich (Ossolineum), Wrocław</h3>
 <ul class="bib-list">
 <li id="bib-ossol2289">Listy, dokumenty i wiersze z lat 1697-1798 : odpisy sporządzone przeważnie przez Stanisława Przyłęckiego. B. Ossol. rkp. 2289 II. <a href="https://omnis-zno.primo.exlibrisgroup.com/permalink/48OMNIS_ZNO/2tq6d6/alma991003814907207663" rel="noopener">https://omnis-zno.primo.exlibrisgroup.com/permalink/48OMNIS_ZNO/2tq6d6/alma991003814907207663</a></li>
 </ul>
 </section>
 
 <section class="bib-section" id="literature">
-<h2>Printed and published works</h2>
+<h2>Printed and published works <span class="bib-count">51 entries</span></h2>
 <ul class="bib-list">
 <li id="bib-boniecki1900">Boniecki, Adam. “Chełmscy h. Ostoja: Gałąź na Łukomi.” In <em>Herbarz polski</em>, part 1, vol. 2, 364–68. Warsaw: Gebethner i Wolff, 1900. Consulted in Maria Jadwiga Minakowska, <em>Wielka genealogia Minakowskiej</em>, <a href="https://wielcy.pl/wgm/boniecki/en/art/2/976.xml" rel="noopener">https://wielcy.pl/wgm/boniecki/en/art/2/976.xml</a>. Digitised volume (title page: Warszawa, skład główny Gebethner i Wolff; O. Gebethner i Sp., Kraków, 1900): <a href="https://www.bc.radom.pl/Content/44444/download" rel="noopener">https://www.bc.radom.pl/Content/44444/download</a>.</li>
 <li id="bib-breyer1935gaue">Breyer, Albert. “Deutsche Gaue in Mittelpolen” [German districts in Central Poland]. Chapters V and VI only. <em>Ostdeutsche Heimathefte</em>, no. 4 (1935), edited by Viktor Kauder; also <em>Deutsche Monatshefte in Polen</em> 1 (11), no. 10 (April 1935). Cited by the pages of the digital reissue by Jutta Dennerlein, UpstreamVistula.org, version 1.0, October 2006. <a href="http://www.upstreamvistula.org/Documents/ABreyer_WebEd_DtGaue.htm" rel="noopener">http://www.upstreamvistula.org/Documents/ABreyer_WebEd_DtGaue.htm</a>.</li>
@@ -194,8 +232,8 @@ lang: en
 </section>
 
 <section class="bib-section" id="reference">
-<h2>Dictionary and encyclopedia entries</h2>
-<h3>Adelung, Johann Christoph. <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>. 2nd ed., 4 vols. Leipzig: Breitkopf, 1793–1801. Digital edition: Trierer Wörterbuchnetz</h3>
+<h2>Dictionary and encyclopedia entries <span class="bib-count">66 entries</span></h2>
+<h3 id="reference-1">Adelung, Johann Christoph. <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>. 2nd ed., 4 vols. Leipzig: Breitkopf, 1793–1801. Digital edition: Trierer Wörterbuchnetz</h3>
 <ul class="bib-list">
 <li id="bib-ref-adelung-ausfertigen">“ausfertigen.” In <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>, vol. 1, col. 589. <a href="https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=A04077" rel="noopener">https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=A04077</a>.</li>
 <li id="bib-ref-adelung-decret">“Decret.” In <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>, vol. 1, col. 1432. <a href="https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=D00316" rel="noopener">https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=D00316</a>.</li>
@@ -204,16 +242,16 @@ lang: en
 <li id="bib-ref-adelung-revers">“Revers.” In <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>, vol. 3, col. 1095. <a href="https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=R01275" rel="noopener">https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=R01275</a>.</li>
 <li id="bib-ref-adelung-zins">“Zins.” In <em>Grammatisch-kritisches Wörterbuch der Hochdeutschen Mundart</em>, vol. 4, col. 1722. <a href="https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=Z00845" rel="noopener">https://woerterbuchnetz.de/?sigle=Adelung&amp;lemid=Z00845</a>.</li>
 </ul>
-<h3>Archival descriptions</h3>
+<h3 id="reference-2">Archival descriptions</h3>
 <ul class="bib-list">
 <li id="bib-ref-mencel-patrimonial-courts-in-south-prussia">“Patrimonial Courts in South Prussia, 1793–1808.” Description of the fonds Sąd Patrymonialny - Trąbczyn [Patrimonial Court - Trąbczyn], based on the introduction to the inventory by T. Mencel. Szukaj w Archiwach. <a href="https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/13147" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/13147</a>.</li>
 </ul>
-<h3>Arct, <em>Słownik ilustrowany języka polskiego</em></h3>
+<h3 id="reference-3">Arct, <em>Słownik ilustrowany języka polskiego</em></h3>
 <ul class="bib-list">
 <li id="bib-ref-arct-grod">Arct, Michał. “Gród.” In <em>Słownik ilustrowany języka polskiego</em> [Illustrated dictionary of the Polish language], vol. 1, 391. Wydawnictwo M. Arcta, 1916. <a href="https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Gr%C3%B3d" rel="noopener">https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Gr%C3%B3d</a>.</li>
 <li id="bib-ref-arct-stawisko">Arct, Michał. “Stawisko.” In <em>Słownik ilustrowany języka polskiego</em> [Illustrated dictionary of the Polish language], vol. 2, 774. Wydawnictwo M. Arcta, 1916. <a href="https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Stawisko" rel="noopener">https://pl.wikisource.org/wiki/M._Arcta_S%C5%82ownik_ilustrowany_j%C4%99zyka_polskiego/Stawisko</a>.</li>
 </ul>
-<h3>Gloger, <em>Encyklopedia staropolska</em></h3>
+<h3 id="reference-4">Gloger, <em>Encyklopedia staropolska</em></h3>
 <ul class="bib-list">
 <li id="bib-ref-gloger-folwark">“Folwark.” In <em>Encyklopedia staropolska</em>, vol. 2, 161. <a href="https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Folwark" rel="noopener">https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Folwark</a></li>
 <li id="bib-ref-gloger-komornik">Gloger, Zygmunt. “Komornik.” In <em>Encyklopedia staropolska</em> [Old Polish encyclopedia], vol. 3, 72–73. P. Laskauer &amp; W. Babicki, 1902. <a href="https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik" rel="noopener">https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Komornik</a>.</li>
@@ -228,11 +266,11 @@ lang: en
 <li id="bib-ref-gloger-starosta">“Starosta.” In <em>Encyklopedia staropolska</em>, vol. 4, 271–73. <a href="https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta" rel="noopener">https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Starosta</a></li>
 <li id="bib-ref-gloger-wloka">“Włóka.” In <em>Encyklopedia staropolska</em>, vol. 4, 456. <a href="https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka" rel="noopener">https://pl.wikisource.org/wiki/Encyklopedia_staropolska/Włóka</a></li>
 </ul>
-<h3>Grimm, Jacob, and Wilhelm Grimm. <em>Deutsches Wörterbuch</em>. Leipzig: S. Hirzel, 1854–1961. Digital edition: Trierer Wörterbuchnetz</h3>
+<h3 id="reference-5">Grimm, Jacob, and Wilhelm Grimm. <em>Deutsches Wörterbuch</em>. Leipzig: S. Hirzel, 1854–1961. Digital edition: Trierer Wörterbuchnetz</h3>
 <ul class="bib-list">
 <li id="bib-ref-grimm-vidimieren">“vidimieren.” In <em>Deutsches Wörterbuch</em>, vol. 26 (Bd. 12, pt. 2), col. 48. <a href="https://woerterbuchnetz.de/?sigle=DWB&amp;lemid=V07186" rel="noopener">https://woerterbuchnetz.de/?sigle=DWB&amp;lemid=V07186</a>.</li>
 </ul>
-<h3>Krünitz, Johann Georg, et al. <em>Oeconomische Encyclopädie, oder allgemeines System der Staats-, Stadt-, Haus- und Landwirthschaft</em>. 242 vols. Berlin: Joachim Pauli and successors, 1773–1858. Digital edition: Universitätsbibliothek Trier, <a href="https://kruenitz.uni-trier.de/" rel="noopener">https://kruenitz.uni-trier.de/</a></h3>
+<h3 id="reference-6">Krünitz, Johann Georg, et al. <em>Oeconomische Encyclopädie, oder allgemeines System der Staats-, Stadt-, Haus- und Landwirthschaft</em>. 242 vols. Berlin: Joachim Pauli and successors, 1773–1858. Digital edition: Universitätsbibliothek Trier, <a href="https://kruenitz.uni-trier.de/" rel="noopener">https://kruenitz.uni-trier.de/</a></h3>
 <ul class="bib-list">
 <li id="bib-ref-kruenitz-bau-conducteur">“Bau=Conducteur.” In <em>Oeconomische Encyclopädie</em>, vol. 3, 657–59. <a href="https://www.kruenitz1.uni-trier.de/xxx/b/kb00487.htm" rel="noopener">https://www.kruenitz1.uni-trier.de/xxx/b/kb00487.htm</a></li>
 <li id="bib-ref-kruenitz-canon">“Canon.” In <em>Oeconomische Encyclopädie</em>, vol. 7, 626. <a href="https://www.kruenitz1.uni-trier.de/xxx/c/kc00325.htm" rel="noopener">https://www.kruenitz1.uni-trier.de/xxx/c/kc00325.htm</a></li>
@@ -271,7 +309,7 @@ lang: en
 <li id="bib-ref-kruenitz-vidimiren">“Vidimiren.” In <em>Oeconomische Encyclopädie</em>, vol. 220, 265–66. <a href="https://www.kruenitz1.uni-trier.de/xxx/v/kv07838.htm" rel="noopener">https://www.kruenitz1.uni-trier.de/xxx/v/kv07838.htm</a></li>
 <li id="bib-ref-kruenitz-vorwerk">“Vorwerk.” In <em>Oeconomische Encyclopädie</em>, vol. 231, 496–501. <a href="https://www.kruenitz1.uni-trier.de/xxx/v/kv13544.htm" rel="noopener">https://www.kruenitz1.uni-trier.de/xxx/v/kv13544.htm</a></li>
 </ul>
-<h3><em>Słownik geograficzny Królestwa Polskiego</em></h3>
+<h3 id="reference-7"><em>Słownik geograficzny Królestwa Polskiego</em></h3>
 <ul class="bib-list">
 <li id="bib-ref-slownik-dziadolina">“Dziadolina.” In <em>Słownik geograficzny Królestwa Polskiego</em>, edited by Filip Sulimierski et al., vol. 2, 260. Warsaw: Kasa im. Józefa Mianowskiego, 1881. <a href="http://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260" rel="noopener">http://dir.icm.edu.pl/Slownik_geograficzny/Tom_II/260</a>.</li>
 <li id="bib-ref-slownik-emilienheim">“Emilienheim.” In <em>Słownik geograficzny Królestwa Polskiego</em>, edited by Bronisław Chlebowski, vol. 15, part 1, 471. Warsaw: Kasa im. Józefa Mianowskiego, 1900. <a href="http://dir.icm.edu.pl/Slownik_geograficzny/Tom_XV_cz.1/471" rel="noopener">http://dir.icm.edu.pl/Slownik_geograficzny/Tom_XV_cz.1/471</a>.</li>
@@ -285,7 +323,7 @@ lang: en
 </section>
 
 <section class="bib-section" id="press">
-<h2>Newspapers, periodicals and web pages</h2>
+<h2>Newspapers, periodicals and web pages <span class="bib-count">13 entries</span></h2>
 <ul class="bib-list">
 <li id="bib-kurjerpoznanski19330712">“(Zhitleryzowani koloniści)” [(The Hitlerised colonists)]. <em>Kurjer Poznański</em> (Poznań), July 12, 1933. Clipping as reproduced at <a href="https://zagorowzhistoria.com/2024/05/24/to-i-owo-cz-2/" rel="noopener">https://zagorowzhistoria.com/2024/05/24/to-i-owo-cz-2/</a>.</li>
 <li id="bib-dziennikpoznanski18791220">[Death notice of Count Włodzimierz Miączyński]. <em>Dziennik Poznański</em> (Poznań), year 21, no. 292, December 20, 1879, 4. Wielkopolska Biblioteka Cyfrowa, call no. Cz4293. <a href="https://wbc.poznan.pl/dlibra/publication/69094/edition/84585/content" rel="noopener">https://wbc.poznan.pl/dlibra/publication/69094/edition/84585/content</a>.</li>
@@ -304,7 +342,7 @@ lang: en
 </section>
 
 <section class="bib-section" id="maps">
-<h2>Maps and plans</h2>
+<h2>Maps and plans <span class="bib-count">49 entries</span></h2>
 <ul class="bib-list">
 <li id="bib-blaeu1665">Joan Blaeu. Palatinatus Posnaniensis, in maiori Polonia primarii nova delineatio. 1664. Universiteitsbibliotheek Utrecht, Blaeus grooten atlas, oft werelt-beschryving, in welcke 't aerdryck, de zee, en hemel, wort vertoont en beschreven: eerste deel des aerdkloots-beschryving, inhoudende de afbeeldingen en beschryvingen der landen op het aerdryck. 1648-1665. <a href="https://objects.library.uu.nl/reader/index.php?obj=1874-403118&amp;lan=en#page//16/79/40/167940078752847382845049341037022921803.jpg/mode/1up" rel="noopener">https://objects.library.uu.nl/reader/index.php?obj=1874-403118&amp;lan=en#page//16/79/40/167940078752847382845049341037022921803.jpg/mode/1up</a></li>
 <li id="bib-lukom1766">Plan dóbr Łukom. 1766. Archiwum Główne Akt Dawnych, Warsaw (AGAD), 1/407/0/-/283, sheet 29. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17930967" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17930967</a></li>
@@ -359,10 +397,15 @@ lang: en
 </section>
 
 <section class="bib-section" id="own">
-<h2>Own surveys and databases</h2>
+<h2>Own surveys and databases <span class="bib-count">3 entries</span></h2>
 <ul class="bib-list">
 <li id="bib-cemetery-survey">Lacko, Justin. “Survey of the Evangelical Cemeteries of the Trąbczyn/Zagórów Area.” Unpublished survey, field visit of April 8, 2023; in the author's papers. Quoted on the place pages of Łazińsk Pierwszy, Orlina Duża, Michalinów and Wrąbczynkowskie Holendry.</li>
 <li id="bib-estate-tree">Lacko, Justin. <em>Owners of Trąbczyn</em>. Family tree of the owners of the Trąbczyn estate, drawn from the documents of this edition and published on this site.</li>
 <li id="bib-zelmer-database">Lacko, Justin. <em>Zelmer Family Explorer</em>. Genealogical database kept in Gramps, published as a family tree on this site (built November 5, 2026).</li>
 </ul>
 </section>
+
+</div>
+</div>
+
+<script src="{{ '/assets/bibnav.js' | relative_url }}" defer></script>
