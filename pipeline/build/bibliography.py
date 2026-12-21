@@ -85,6 +85,23 @@ def li(ids, body):
     return f'<li{first}>{extra}{body}</li>'
 
 
+def href(path):
+    return "{{ '" + path + "' | relative_url }}"
+
+
+def has_page(folder, slug):
+    return os.path.isfile(os.path.join(ROOT, 'site', folder, slug + '.md'))
+
+
+def link_title(h, title, path):
+    """The entry's title as a link to the source's own page on the site (the editor, 2026-12-21): the first
+    occurrence of the title in the entry's HTML is wrapped; an entry whose title is not found stays as it is."""
+    t = html.escape(' '.join(str(title or '').replace('*', '').split()).rstrip('.'), quote=False)
+    if not t or t not in h or not path:
+        return h
+    return h.replace(t, f'<a class="bib-title" href="{href(path)}">{t}</a>', 1)
+
+
 def sortkey(s):
     s = re.sub(r'^[\[\]“”"*\s]+', '', s).lower()
     for a, b in (('ą', 'a'), ('ć', 'c'), ('ę', 'e'), ('ł', 'l'), ('ń', 'n'), ('ó', 'o'), ('ś', 's'),
@@ -136,12 +153,13 @@ def archival():
             line += ' ' + end(str(u['note']).strip())     # e.g. "Copies made about 1930" (CITATION_STYLE.md, section 3)
         url = first_url(u.get('online'))
         line = line + (' ' + url if url else '')
-        groups.setdefault(key, {}).setdefault(fonds, []).append((sortkey(str(u['ref'])), line, u['slug']))
+        groups.setdefault(key, {}).setdefault(fonds, []).append((sortkey(str(u['ref'])), line, u['slug'], title))
     out = []
     for key in sorted(groups, key=lambda k: sortkey(k[0])):
         subs = []
         for fonds in sorted(groups[key], key=lambda f: (f != '', sortkey(f))):
-            es = [li([s], fmt(t) + mark(s)) for _, t, s in sorted(groups[key][fonds], key=lambda e: natural(e[0]))]
+            es = [li([s], link_title(fmt(t), ttl, f'/sources/{s}/' if has_page('_holdings', s) else '') + mark(s))
+                  for _, t, s, ttl in sorted(groups[key][fonds], key=lambda e: natural(e[0]))]
             subs.append((fonds, es))
         name = key[0] if (not key[1] or key[1] in key[0]) else f'{key[0]}, {key[1]}'
         out.append((name, subs))
@@ -183,10 +201,11 @@ def maps():
         if v.get('url'):
             bits.append(str(v['url']))
         text = ' '.join(bits)
-        entries.setdefault(text, (year, sortkey(maker or title), []))[2].append(slug)
+        entries.setdefault(text, (year, sortkey(maker or title), [], title))[2].append(slug)
     # chronologically: the makers are given in several forms (a person, an office, a copyist), which no
     # alphabetical order would serve
-    return [li(v[2], fmt(t) + mark(*v[2])) for t, v in sorted(entries.items(), key=lambda e: (e[1][0], e[1][1], e[0]))]
+    return [li(v[2], link_title(fmt(t), v[3], next((f'/maps/{x}/' for x in v[2] if has_page('_maps', x)), '')) + mark(*v[2]))
+            for t, v in sorted(entries.items(), key=lambda e: (e[1][0], e[1][1], e[0]))]
 
 
 # ---- the works and the press: the `bib:` block of the record
@@ -309,6 +328,15 @@ def build():
                         vols.add(int(m.group(1)))
         return sorted(vols)
 
+    def press_path(slug, r):
+        """A newspaper item has its own page; a web source of a place stands on that place's page."""
+        parts = r['_path'].replace(os.sep, '/').split('/')
+        if parts[0] == 'newspapers':
+            return f'/newspapers/{slug}/' if has_page('_newspapers', slug) else ''
+        if parts[0] == 'places':
+            return f'/places/{parts[1]}/' if has_page('_places', parts[1]) else ''
+        return ''
+
     def rec_entries(recs):
         out = []
         for s, r in recs.items():
@@ -316,24 +344,29 @@ def build():
                 bb = dict(r['bib'])
                 if bb.get('volumes'):
                     bb['_cited'] = [n for n in cited_volumes(s) if n in bb['volumes']]
-                out.append((bibrender.render(bb), s))
+                out.append((bibrender.render(bb), s, r))
         return out
 
-    lit_rows = [(t, s) for t, s in rec_entries(lit)]
-    lit_entries = [li([s], fmt(t) + mark(s)) for t, s in lit_rows]
+    lit_rows = [(t, s, r) for t, s, r in rec_entries(lit)]
+    lit_entries = [li([s], link_title(fmt(t), (r.get('bib') or {}).get('title'), f'/literature/{s}/' if has_page('_literature', s) else '') + mark(s))
+                   for t, s, r in lit_rows]
     for slug, es in PRINTED.items():
         for e in es:
             vm = re.search(r'Vol\. (\d+)', e)
-            lit_entries.append(li([f'{slug}-{vm.group(1)}' if vm else slug], fmt(e)))
+            tm = re.search(r'\*([^*]+)\*', e)
+            lit_entries.append(li([f'{slug}-{vm.group(1)}' if vm else slug],
+                                  link_title(fmt(e), tm.group(1) if tm else '', f'/sources/{slug}/' if has_page('_holdings', slug) else '')))
     lit_entries = sorted(lit_entries, key=sortkey_html)
-    press_entries = sorted((li([s], fmt(t) + mark(s)) for t, s in rec_entries(press)), key=sortkey_html)
+    press_entries = sorted((li([s], link_title(fmt(t), (r.get('bib') or {}).get('title'), press_path(s, r)) + mark(s))
+                           for t, s, r in rec_entries(press)), key=sortkey_html)
     own = [li([o['id']], fmt(o['text'].replace('{author}', author)) + mark(o['id']))
            for o in sorted(b.get('own') or [], key=lambda o: sortkey(o['sort']))]
     # The page (the editor, 2026-12-21): a sticky contents column beside the entries, the five sections
     # and the archives / dictionaries under them as its two levels; a heading for each level, the entries
     # indented under their heading. The script (assets/bibnav.js) marks where the reader is.
     head = ['---', 'layout: default', 'permalink: /sources/bibliography/', 'title: Bibliography', 'lang: en', '---', '',
-            '<h1>Bibliography</h1>', '']
+            '<h1>Bibliography</h1>', '',
+            '<p class="bib-note">A title in a link opens the source\'s page on this site.</p>', '']
     sections = []   # (id, title, count, [(h3 id, nav label)], lines)
 
     def nav_label(text, archive=False):

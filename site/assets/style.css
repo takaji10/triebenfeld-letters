@@ -1287,6 +1287,9 @@ body[data-related="off"] .lit-related { display: none; }
 .bib-nav-list ol a { padding-left: 1.5rem; font-size: .8rem; }
 .bib-nav.bib-js .bib-nav-list > li:not(.cur) > ol { display: none; }
 .bib-main { max-width: 56rem; min-width: 0; }
+.bib-note { font-family: var(--sans); font-size: .84rem; color: var(--ink-faint); margin: 0 0 1.4rem; }
+.bib-title { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: .18em; }
+.bib-title:hover { color: var(--accent); }
 .bib-section { margin: 0 0 5rem; }
 .bib-section > h2 { font-size: 1.95rem; line-height: 1.2; margin: 0 0 1.4rem; padding-top: 1rem; border-top: 3px solid var(--accent);
                     display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; scroll-margin-top: 1.2rem; }

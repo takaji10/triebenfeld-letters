@@ -7059,3 +7059,8 @@ rule and the entry count, h3 with an underline, h4 in the sans face) and every e
 that opens and closes. To look at it: serve `site/_site`, then use puppeteer (`node` with the `puppeteer-core` the phone check installs under the system
 temp, `opencode/mobilecheck`) and scroll for real; headless Edge's `--screenshot` of a page with a `#fragment` comes out blank, and Git Bash rewrites
 `/sources/...` arguments (`MSYS_NO_PATHCONV=1` for `mobile_check.py --pages`).
+
+The bibliography's titles link to the source's own page on the site (the editor, 2026-12-21): a holding to /sources/<slug>/, a work to /literature/<slug>/,
+a newspaper item to /newspapers/<slug>/, a place's web source to that place's page, a map or plan to /maps/<slug>/, and a printed edition standing for a
+holding (the Kodeks) to the holding's page. `link_title()` in `pipeline/build/bibliography.py` wraps the first occurrence of the record's own title and
+links only where the page exists (`has_page`); dictionary entries and the editor's own surveys have no page of their own and stay as they are.
