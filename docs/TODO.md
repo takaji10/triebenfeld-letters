@@ -6,24 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-45 open: 1 question, 15 decision, 6 task, 15 claude, 8 waiting.
-
-## Where the sources disagree (2026-12-21)
-
-- [ ] **Breyer's line says Emilienheim's new name was entered in April 1892, before the order of 29 September 1892** (`t1007-emilienheim-april-1892`, question). You asked whether it makes sense that something is entered before it is renamed. On the
-      page (APP 53/968/0/-/716, document 3) the last digit of the year in
-      "Eingeschrieben jedoch i. April 1892" is written like the 2 of the "1892" two
-      lines above, and unlike Breyer's 7, so Claude reads 1892, not 1897. Read that way,
-      the line says that the name Michalinów was entered in April 1892, five months
-      before the Kalisz Governorate Board's order of 29 September 1892; "jedoch"
-      (however) marks the contrast. That agrees with the Słownik geograficzny dating the
-      new names to 1891: the name could have been in use and entered in a register
-      before the board confirmed it. Claude does not know what Breyer meant by "entered"
-      (a land or mortgage register, the parish book, the liquidation table). The entry
-      for Michalinów Oleśnicki now gives the order of 29 September 1892 and quotes
-      Breyer's line without explaining it.
-      Options: Leave the line quoted as it is / Say the name was already in use before the order (Claude's reading) / I will rule it myself
-      Concerns: [Breyer's extract](/documents/app539680716/3/)
+33 open: 4 decision, 6 task, 15 claude, 8 waiting.
 
 ## The pipeline (2026-12-21)
 
@@ -310,37 +293,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       reported to you by document.
       Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
 
-## People (found 2026-12-13)
-
-- [ ] **When and where did Antoni Prusimski die?** (`t969-prusimski-death`, decision). Antoni Prusimski, the former owner of Trąbczyn, has a person page that gives "1803,
-      abroad", on the Prussian foreign ministry's reply of 1819. The sources do not
-      agree. For 1803: he petitioned from Dresden in January 1803 and was allowed home
-      that May (I. HA GR, Rep. 7 C, Nr. 3132); and the Justice Minister Kircheisen wrote
-      in September 1817 that he died at Dresden in October 1803 (I. HA Rep. 74, Nr.
-      4680, document 5), which adds a month and a town. For an earlier death: his
-      daughter Michalina's petition of 1817 (document 7 of the same file) says he died
-      hurrying home from Italy after her mother's death of September 1796, without
-      learning that his property was confiscated; the president at Poznań repeats this
-      as her account (document 6); her claim of 1818 says he survived her mother only a
-      short time (III. HA MdA, III. Nr. 12366). Jan Pachoński's life of him in the
-      Polish Biographical Dictionary (1982) shows him active for years after Venice:
-      Mantua and Milan in March 1797, then Paris; seven months in England in 1797 on a
-      mission to Kościuszko; Dresden from the beginning of 1798; a letter to Kościuszko
-      in August 1798; news sent to the republicans in Warsaw, still in July 1800; leave
-      to return in 1803. This and the 1803 file show that her account of an early death
-      is wrong. Pachoński dates the death "about 1806" and says that he did not live to
-      see the French arrive, which 1803 also fits; the entry names no source for the
-      year. Kircheisens report also quotes Prusimskis own petition of 1803, that he had
-      gone abroad for fear of the penalties, and answers her account with the 1803 date.
-      The description of Nr. 4680 now sets all this out and says she may have changed
-      the facts to strengthen her case. Her own earlier petitions also speak against her
-      account: in December 1796 she had no news whether he lived, and in February 1798
-      she asked the King's grace for him, writing that he had gone abroad for fear of
-      the government's severity (I. HA GR, Rep. 7 C, Nr. 1413, documents 5 and 13). The
-      decision is what the person page states.
-      Options: State "October 1803, Dresden", on Kircheisen, and note his daughter's different account / Keep "1803, abroad" and note the different accounts / Something else
-      Concerns: [Michalina's petition, 1798](/documents/ihagrrep7cnr1413/13/), [Pachoński's life of Prusimski](/literature/pachonski1982/), [Antoni Prusimski](/people/prusimski/), [Kircheisen's report, 1817](/documents/iharep74nr4680/5/), [Michalina's petition, 1817](/documents/iharep74nr4680/7/), [the ministers' report, 1803](/documents/ihagrrep7cnr3132/5/)
-
 ## Where the sources disagree (planned 2026-12-13)
 
 - [ ] **Run the rest of the search for places where the sources disagree, after the pilot** (`t970-discrepancies-rest`, task). You asked for a search of the whole site for facts that are told differently in two
@@ -377,101 +329,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       confiscation.
       Options: Add it to the holding''s description / Not worth noting / Something else
       Concerns: [The ministers, 1803](/documents/ihagrrep7cnr3132/5/), [Goldbeck on the mother](/documents/ihagrrep7cnr1413/8/), [The Minister, 1817](/documents/iharep74nr4680/5/)
-
-- [ ] **Note that Michalina had guardians, against the account that she had none?** (`t973-michalina-guardian`, decision). A Warsaw report of 1818 or 1819 on Michalinas claim says she was left an orphan without
-      any legal guardianship and so could not defend her rights. The guardianship file
-      of 1796 to 1798 shows a guardian appointed and sworn in who sued the Prince of
-      Hohenlohe for her, and in 1817 she herself wrote that she was placed under
-      guardianship. The description of III. HA MdA, III. Nr. 12366 says a Prussian
-      official denied it but not that the file bears him out.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [The Warsaw report](/documents/iiihamdaiiinr12366/1/), [The guardians suit](/documents/ihagrrep7cnr1413/12/)
-
-- [ ] **Her mothers estates: I overstated a disagreement. Note anything?** (`t974-mothers-estates`, decision). Correction of 2026-12-14: I told you Hoym and the Grand Chancellor Goldbeck disagreed
-      whether Michalinas mothers estates had been given away. Hoym did write that
-      Brzezie and Dubielewo were not on the list, but he went on to say that the village
-      of Brzyce on that list was probably one of those claimed, so the two hardly
-      disagree; I have corrected the description of Nr. 1413, which had the same gap.
-      What is left: the court of wards at Posen held the estates could not be
-      confiscated, and Triebenfeld wrote in 1799 that Hoym had the file on the daughter
-      put away so that something could be turned to her. It matters because this was her
-      one claim that did not depend on her father.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [Hoym](/documents/ihagrrep7cnr1413/4/), [Goldbeck](/documents/ihagrrep7cnr1413/8/), [The court](/documents/ihagrrep7cnr1413/12/)
-
-- [ ] **Michalinas birth year and first marriage: the documents do not fit what the site says** (`t975-michalina-age-marriage`, decision). Michalinas person page gives her birth as 1778, but in February 1798 she wrote that she
-      was fifteen, which puts it about 1782. The Polish Biographical Dictionary says she
-      married Józef Dąmbski, who died in 1798, but she still signs herself Prusimska in
-      March 1798 and in January 1802. Either the marriage or his year of death is wrong.
-      It matters for her age when the estates were taken and for the sites family pages.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [Her petition, 1798](/documents/ihagrrep7cnr1413/13/), [Her petition, 1802](/documents/ihagrrep7cnr3709/10/)
-
-## Where the sources disagree (stage 2, 2026-12-14)
-
-- [ ] **Note that the government told the Prince one thing and its envoy another?** (`t976-support-at-petersburg`, decision). In April 1816 Hardenberg told the Prince of Hohenlohe that the Prussian envoy in St
-      Petersburg had been told to support his request for compensation as well as he
-      could. The instruction to the envoy, signed with the same note of 28 April, said
-      to mention it only in general terms and not to press it. The page of the draft to
-      the Prince shows that it first said the request could for now only be announced in
-      general terms; that was struck out and the promise of support written into the
-      margin. It matters because it is why the Prince got nothing, and the description
-      of III. HA MdA, III. Nr. 12765 does not say it.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [To the Prince](/documents/iiihamdaiiinr12765/12/), [To the envoy](/documents/iiihamdaiiinr12765/13/)
-
-- [ ] **Note that the Prince claimed for estates he had sold?** (`t977-kamien-claimed-after-sale`, decision). In April 1815 the Prince asked Baron vom Stein to have the Tsar compensate him for the
-      Kamień and Trąbczyn estates, and for 55,000 he had paid to free them. He did not
-      say that he had sold Kamień to Leixner in 1804 and 1805 for 142,000, or that the
-      55,000 (a debt to Broniewski, I take it) was paid out of that price. Triebenfelds
-      memorandum of the month before, with the same sums, says he sold them; Hardenberg
-      wrote that the Prince had long been paid. It matters because it was the larger
-      part of his case.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [The Prince to Stein](/documents/iiihamdaiiinr12765/4/), [Triebenfelds memorandum](/documents/oe1bu9454/286/), [The sale of 1804](/documents/oe1bu14526/5/)
-
-- [ ] **Note that Triebenfeld blamed Glenck for a lease he later called his own?** (`t978-olesnica-lease`, decision). In March 1805 Triebenfeld told the Prince that it was devilish of Glenck to keep quiet
-      about two orders of the Kalisz chamber and to let the Oleśnica lease of 22
-      February 1804 be concluded against them. In September 1805 he wrote to the King
-      that he himself had concluded that lease, and that consent was refused under a
-      cabinet order issued after it. He may mean that it was made in his name as the
-      Princes agent; that is my inference. It matters because it bears on how far his
-      accusations against Glenck can be believed.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [To the Prince](/documents/oe1bu9454/164/), [To the King](/documents/ihagrrep7cnr3705/1/)
-
-- [ ] **Flag the price Triebenfeld got for his estates?** (`t979-triebenfeld-price`, decision). Four figures: his letter of July 1800 says he sold his estates to Prince George of
-      Hessen for 280,000; his memoir says the Prince paid about 230,000, without saying
-      that the writer was the seller; Łukasiewiczs study says 450,000; a pamphlet of
-      1807, repeated in a collection of 1861, says 400,000. The site already compares
-      the letters with the memoir but not the price the memoir or Łukasiewicz gives. By
-      your rule the letter stands; the question is whether readers are told of the other
-      three.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [His letter, 1800](/documents/oe1bu9454/108/)
-
-- [ ] **Note the two statements of the Princes debts in 1806?** (`t980-debts-1806`, decision). In April 1806 a draft to the King put all the Princes debts without exception at
-      698,000, with a debt of 300,000 to the Courland heirs among them. In September
-      1806 a letter in the Princes name asking for a loan put all his debts without
-      exception at 400,000, and its list leaves the Courland debt out. It matters
-      because the lender was being asked to lend on that figure.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [September 1806](/documents/oe1bu9454/24/)
-
-- [ ] **Note that the 250,000 registered as a loan from Triebenfeld may not have been one?** (`t981-triebenfeld-bond`, decision). The mortgage register records that Triebenfeld had lent the Prince 250,000 on a bond of
-      1 June 1804. His letters show the mortgage being pledged to raise money and speak
-      of it as the Princes, to be got back; in 1809 he used it to claim a say before all
-      other creditors. That it was never money lent is my inference; no document says
-      so. It matters because he was forever short of money himself.
-      Options: Add it to the holding''s description / Not worth noting / Something else
-      Concerns: [The certificate](/documents/iharep162nr295/3/), [His letter, 1806](/documents/oe1bu9454/187/)
-
-- [ ] **Headings the discrepancy readers doubted** (`t982-discrepancy-reading-flags`, decision). The readers of stage 2 noticed headings that may be wrong in Oe 1 Bü 9454: letter 147 is
-      filed as from Glenck but signed by Triebenfeld; letter 202 is dated 30 August 1810
-      where its text reads 20 August; letter 258 is filed as to Hohenlohe but reads as
-      addressed to Hardenberg. I have not checked them against the scans. Shall I?
-      Options: Check them against the scans / Leave them / Something else
-      Concerns: [Letter 147](/documents/oe1bu9454/147/), [Letter 202](/documents/oe1bu9454/202/), [Letter 258](/documents/oe1bu9454/258/)
 
 ## Maps (2026-12-15)
 

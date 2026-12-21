@@ -61,19 +61,35 @@ people:
       - text: >-
           On 27 January 1803 he and the canon Xaver Jezierski petitioned the King
           from Dresden for leave to return, and on 10 May 1803 the King granted it,
-          the confiscation standing. He died abroad later that year. In 1807 the
+          the confiscation standing. In 1807 the
           Duchy of Warsaw returned his estates to his daughter Michalina.
         source: "ihagrrep7cnr3132-7; ihagrrep7cnr3132-6; iiihamdaiiinr12366-2; agad1174016-2"
+      - text: >-
+          The date of his death is uncertain. The Prussian Justice Minister Kircheisen
+          wrote in September 1817 that he died at Dresden in October 1803, and the Prussian
+          foreign ministry's reply of 1819 also has him dying abroad in 1803. His daughter
+          Michalina wrote in 1817 that he died hurrying home from Italy after her mother's
+          death in September 1796, without learning that his property had been confiscated,
+          and in 1818 that he survived her mother only a short time; but he petitioned from
+          Dresden in January 1803 and was given leave to return in May 1803, and she herself
+          had asked the King's grace for him in February 1798. The Polish Biographical
+          Dictionary follows him through Italy, Paris, England and Dresden to 1800, records
+          nothing of him after 1803, and says he died "about 1806" and did not live to see the
+          French arrive, without naming a source for the year. The Prussian reports make 1803
+          the likeliest year; none of the sources is a record of the death itself.
+        source: "iharep74nr4680-5; iharep74nr4680-7; iiihamdaiiinr12366-2; ihagrrep7cnr3132-7; ihagrrep7cnr1413-13; pachonski1982/583"
     # Antoni Prusimski, Starost of Niszczewice. His dates are the PSB
     # entry's (the copy, p. 582), which the database's page follows. The
     # death (2026-11-24, the documents first): 1803, abroad, by the Prussian
     # foreign ministry's reply of May 1819; he was alive at Dresden in April
     # and May 1803. The PSB's "about 1806" is flagged in NEEDS_CONFIRMATION.
-    life: "1744–1803"
+    # 2026-12-21 (the editor, t969): the death is presented as uncertain, from the three accounts (Michalina's,
+    # the Prussian government's, Pachoński's); the editor suspects 1803 on the Prussian report.
+    life: "1744–1803?"
     born: "4 March 1744, at Bieganowo"
     born_source: "pachonski1982/582; minakowska2026prusimski/front"
-    died: "1803, abroad"
-    died_source: "doc:iiihamdaiiinr12366-2; doc:ihagrrep7cnr3132-6"
+    died: "probably October 1803, at Dresden (uncertain)"
+    died_source: "doc:iharep74nr4680-5; doc:iiihamdaiiinr12366-2; doc:ihagrrep7cnr3132-6; pachonski1982/583"
     parents:
       # Stefan's dates on the database's page are its estimate
       # ("prawdopodobnie w roku 1710") and are not shown.

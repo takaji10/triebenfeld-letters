@@ -49,8 +49,8 @@ people:
       - text: I. HA GR, Rep. 7 C, Nr. 1414, document 2
         url: /documents/ihagrrep7cnr1414/2/
     - text: On 27 January 1803 he and the canon Xaver Jezierski petitioned the King from Dresden for leave
-        to return, and on 10 May 1803 the King granted it, the confiscation standing. He died abroad later
-        that year. In 1807 the Duchy of Warsaw returned his estates to his daughter Michalina.
+        to return, and on 10 May 1803 the King granted it, the confiscation standing. In 1807 the Duchy
+        of Warsaw returned his estates to his daughter Michalina.
       source: ihagrrep7cnr3132-7; ihagrrep7cnr3132-6; iiihamdaiiinr12366-2; agad1174016-2
       sources_en:
       - text: I. HA GR, Rep. 7 C, Nr. 3132, document 7
@@ -61,11 +61,37 @@ people:
         url: /documents/iiihamdaiiinr12366/2/
       - text: 1/174/0/1/6, document 2
         url: /documents/agad1174016/2/
-    life: 1744–1803
+    - text: The date of his death is uncertain. The Prussian Justice Minister Kircheisen wrote in September
+        1817 that he died at Dresden in October 1803, and the Prussian foreign ministry's reply of 1819
+        also has him dying abroad in 1803. His daughter Michalina wrote in 1817 that he died hurrying
+        home from Italy after her mother's death in September 1796, without learning that his property
+        had been confiscated, and in 1818 that he survived her mother only a short time; but he petitioned
+        from Dresden in January 1803 and was given leave to return in May 1803, and she herself had asked
+        the King's grace for him in February 1798. The Polish Biographical Dictionary follows him through
+        Italy, Paris, England and Dresden to 1800, records nothing of him after 1803, and says he died
+        "about 1806" and did not live to see the French arrive, without naming a source for the year.
+        The Prussian reports make 1803 the likeliest year; none of the sources is a record of the death
+        itself.
+      source: iharep74nr4680-5; iharep74nr4680-7; iiihamdaiiinr12366-2; ihagrrep7cnr3132-7; ihagrrep7cnr1413-13;
+        pachonski1982/583
+      sources_en:
+      - text: I. HA Rep. 74, Nr. 4680, document 5
+        url: /documents/iharep74nr4680/5/
+      - text: I. HA Rep. 74, Nr. 4680, document 7
+        url: /documents/iharep74nr4680/7/
+      - text: III. HA MdA, III. Nr. 12366, document 2
+        url: /documents/iiihamdaiiinr12366/2/
+      - text: I. HA GR, Rep. 7 C, Nr. 3132, document 7
+        url: /documents/ihagrrep7cnr3132/7/
+      - text: I. HA GR, Rep. 7 C, Nr. 1413, document 13
+        url: /documents/ihagrrep7cnr1413/13/
+      - text: Pachoński (1984), p. 583
+        url: /literature/pachonski1982/#p-583
+    life: 1744–1803?
     born: 4 March 1744, at Bieganowo
     born_source: pachonski1982/582; minakowska2026prusimski/front
-    died: 1803, abroad
-    died_source: doc:iiihamdaiiinr12366-2; doc:ihagrrep7cnr3132-6
+    died: probably October 1803, at Dresden (uncertain)
+    died_source: doc:iharep74nr4680-5; doc:iiihamdaiiinr12366-2; doc:ihagrrep7cnr3132-6; pachonski1982/583
     parents:
     - name: Stefan Prusimski
       source: minakowska2026prusimski/c01
@@ -212,15 +238,23 @@ people:
     - text: Minakowska (2026, Antoni Prusimski), Titelseite
       url: /de/literatur/minakowska2026prusimski/#p-front
     died_sources_en:
+    - text: I. HA Rep. 74, Nr. 4680, document 5
+      url: /documents/iharep74nr4680/5/
     - text: III. HA MdA, III. Nr. 12366, document 2
       url: /documents/iiihamdaiiinr12366/2/
     - text: I. HA GR, Rep. 7 C, Nr. 3132, document 6
       url: /documents/ihagrrep7cnr3132/6/
+    - text: Pachoński (1984), p. 583
+      url: /literature/pachonski1982/#p-583
     died_sources_de:
+    - text: I. HA Rep. 74, Nr. 4680, Dokument 5
+      url: /documents/iharep74nr4680/5/
     - text: III. HA MdA, III. Nr. 12366, Dokument 2
       url: /documents/iiihamdaiiinr12366/2/
     - text: I. HA GR, Rep. 7 C, Nr. 3132, Dokument 6
       url: /documents/ihagrrep7cnr3132/6/
+    - text: Pachoński (1984), S. 583
+      url: /de/literatur/pachonski1982/#p-583
   helena-zielonacka:
     standalone: true
     heading: Helena Zielonacka

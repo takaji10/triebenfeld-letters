@@ -7064,3 +7064,16 @@ The bibliography's titles link to the source's own page on the site (the editor,
 a newspaper item to /newspapers/<slug>/, a place's web source to that place's page, a map or plan to /maps/<slug>/, and a printed edition standing for a
 holding (the Kodeks) to the holding's page. `link_title()` in `pipeline/build/bibliography.py` wraps the first occurrence of the record's own title and
 links only where the page exists (`has_page`); dictionary entries and the editor's own surveys have no page of their own and stay as they are.
+
+## The second set of to-do answers of 2026-12-21: what to remember
+
+- **`units/oe1bu9454/correspondents.json` holds hand rulings** (their `basis` begins "ruling DATE"): never re-run `derive_correspondents.py` on that unit,
+  it overwrites them from the signature and salutation rules alone (a re-run lost about 150 of them and was undone). Correct a letter by editing the JSON,
+  as on 2026-12-21 for letter 147 (sender Triebenfeld, not Glenck: the rule read a postscript) and letter 258 (to Hardenberg, not the Prince).
+- A date digit that the scan does not settle stays as it is (letter 202, "20" or "30" August 1810) and is reported, not guessed.
+- When a script adds an item to the `done:` list of `reference/todo.yml`, match "done:" with its newline at the start of a line: the word also
+  stands inside an item's text, and an insertion there breaks the file.
+- The editor's rule for a disagreement between sources (t973 to t981): a paragraph in the holding's description (tagged `<!-- context -->` where it
+  cites other holdings), stating the documents' words and dates and what is Claude's reading, never a verdict the documents do not give.
+- Prusimski's death (t969) is shown as uncertain on his page, from the three accounts; the editor leans to 1803 (Kircheisen) over Michalina's early death
+  and Pachoński's "about 1806".

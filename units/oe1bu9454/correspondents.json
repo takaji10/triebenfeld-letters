@@ -324,10 +324,10 @@
     "sender": "von Triebenfeld"
   },
   "147": {
-    "basis": "sig:\\bGlenck\\b|sal:Durchlauchtigster?\\s+F(ü",
+    "basis": "ruling 2026-12-21: the scan (0286_a1) is signed 'v Triebenfeld'; the rule read 'Glenck' from a postscript",
     "confidence": "high",
     "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
-    "sender": "Glenck"
+    "sender": "von Triebenfeld"
   },
   "148": {
     "basis": "sig:(Kriegs\\s*Rath\\s+)?v\\.?\\|sal:Hochf(ü|ue)rstliche\\s+Du",
@@ -1062,9 +1062,9 @@
     "sender": "[?]aumann[?]"
   },
   "258": {
-    "basis": "sig:(Kriegs\\s*Rath\\s+)?v\\.?\\|sal:Hochf(ü|ue)rstliche\\s+Du",
+    "basis": "ruling 2026-12-21: no addressee line; speaks of the Prince of Hohenlohe in the third person and of what 'Ewr Durchlaucht' had Stägemann tell the writer",
     "confidence": "high",
-    "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+    "recipient": "Hardenberg",
     "sender": "von Triebenfeld"
   },
   "259": {
