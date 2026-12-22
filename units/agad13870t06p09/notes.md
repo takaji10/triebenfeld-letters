@@ -41,3 +41,19 @@ struck out before "Coquin" (apparently "Citoyen") is not transcribed.
 
 Nothing is published. The other scans of part 9 (downloaded to
 scratch/agad13870t06p09/raw, not committed) are unread.
+
+## The rest of part 9 checked for Dresden (2026-12-22)
+
+Every other page was looked at, on reduced views, for its place of writing:
+no other letter of part 9 is headed or signed from Dresden.
+
+**Scans 63-64** (read at full size where quoted): General Kniaziewicz to
+General Dąbrowski, Strasbourg, 28 Prairial an 8 (17 June 1800). Scan 64
+opens: "Posyłam Ci Obyw: Generale, w Oryginale list Nowakowskiego z Drezna,
+doczytasz się w nim zdania Cesarza o Sobie." So Kniaziewicz sent Dąbrowski
+Nowakowski's letter itself. This is very probably the letter of scans 5-6
+(it is from Dresden, nine days earlier, and reports the Emperor's words on
+Dąbrowski), and its recipient was then very probably Kniaziewicz. Not yet
+carried into the holding's recipient field or the reader's pages: the
+editor has not been asked. The rest of Kniaziewicz's letter, and a German
+note under the signature on scan 64, are not read.
