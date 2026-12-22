@@ -10372,47 +10372,6 @@
   "permalink": "/documents/oe1bu9454/100/"
  },
  {
-  "uid": "oe1bu14525-44",
-  "unit": "oe1bu14525",
-  "letter_id": "44",
-  "doc_type": "royal_rescript",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1799-02",
-  "date_precision": "month",
-  "date_source": "signature",
-  "place": "Posen",
-  "sender": "",
-  "recipient": "",
-  "n_pages": 1,
-  "n_lines": 29,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0155_b",
-    "image": "Oe_1_Bu_14525_0155_b-L44_01.jpg"
-   }
-  ],
-  "uncertainty_count": 2,
-  "has_damage": false,
-  "rough_transcription": false,
-  "mentions": 4,
-  "places_named": 4,
-  "estates": [
-   "trabczyn"
-  ],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "",
-  "title": "royal rescript 44",
-  "path": "documents/oe1bu14525-44.json",
-  "text_path": "text/oe1bu14525-44.txt",
-  "permalink": "/documents/oe1bu14525/44/"
- },
- {
   "uid": "oe1bu9454-99",
   "unit": "oe1bu9454",
   "letter_id": "99",
@@ -10503,6 +10462,47 @@
   "path": "documents/oe1bu14525-43.json",
   "text_path": "text/oe1bu14525-43.txt",
   "permalink": "/documents/oe1bu14525/43/"
+ },
+ {
+  "uid": "oe1bu14525-44",
+  "unit": "oe1bu14525",
+  "letter_id": "44",
+  "doc_type": "royal_rescript",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1799-02-04",
+  "date_precision": "day",
+  "date_source": "signature",
+  "place": "Posen",
+  "sender": "",
+  "recipient": "",
+  "n_pages": 1,
+  "n_lines": 29,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0155_b",
+    "image": "Oe_1_Bu_14525_0155_b-L44_01.jpg"
+   }
+  ],
+  "uncertainty_count": 2,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 4,
+  "estates": [
+   "trabczyn"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "royal rescript 44",
+  "path": "documents/oe1bu14525-44.json",
+  "text_path": "text/oe1bu14525-44.txt",
+  "permalink": "/documents/oe1bu14525/44/"
  },
  {
   "uid": "oe1bu9454-102",

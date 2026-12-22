@@ -613,14 +613,14 @@ trabczyn:
     url: /documents/oe1bu14525/31/
     unit_label: Oe 1 Bü 14525
     n: 1
-  - id: '44'
-    uid: oe1bu14525-44
-    url: /documents/oe1bu14525/44/
-    unit_label: Oe 1 Bü 14525
-    n: 1
   - id: '43'
     uid: oe1bu14525-43
     url: /documents/oe1bu14525/43/
+    unit_label: Oe 1 Bü 14525
+    n: 1
+  - id: '44'
+    uid: oe1bu14525-44
+    url: /documents/oe1bu14525/44/
     unit_label: Oe 1 Bü 14525
     n: 1
   - id: '103'
@@ -11969,14 +11969,14 @@ posen:
     url: /documents/oe1bu14526/29/
     unit_label: Oe 1 Bü 14526
     n: 7
-  - id: '44'
-    uid: oe1bu14525-44
-    url: /documents/oe1bu14525/44/
-    unit_label: Oe 1 Bü 14525
-    n: 1
   - id: '43'
     uid: oe1bu14525-43
     url: /documents/oe1bu14525/43/
+    unit_label: Oe 1 Bü 14525
+    n: 1
+  - id: '44'
+    uid: oe1bu14525-44
+    url: /documents/oe1bu14525/44/
     unit_label: Oe 1 Bü 14525
     n: 1
   - id: '102'
@@ -14786,14 +14786,14 @@ torun:
     url: /documents/ihagrrep7cnr1413/12/
     unit_label: I. HA GR, Rep. 7 C, Nr. 1413
     n: 2
-  - id: '44'
-    uid: oe1bu14525-44
-    url: /documents/oe1bu14525/44/
-    unit_label: Oe 1 Bü 14525
-    n: 1
   - id: '43'
     uid: oe1bu14525-43
     url: /documents/oe1bu14525/43/
+    unit_label: Oe 1 Bü 14525
+    n: 1
+  - id: '44'
+    uid: oe1bu14525-44
+    url: /documents/oe1bu14525/44/
     unit_label: Oe 1 Bü 14525
     n: 1
   - id: '246'

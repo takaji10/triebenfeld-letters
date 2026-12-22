@@ -7159,3 +7159,9 @@ still running (it stops on a locked file).
   (`<slug>-001`). With `<slug>-1` the build passes and shows no summary.
 - A surname shared by two people needs two curated entries with `only_in`;
   one curated pattern for the second man hides the first everywhere.
+- `build_db.day_near` did not read a day written "26.ten" or "4. ten" (superscript ending after a point), so a
+  correction to that form dropped the day from the date. Fixed 2026-12-22. After a correction near a dateline,
+  compare `dataset/letters.csv` before and after.
+- A heredoc is refused if it holds a backslash, and Python printing Polish letters to the console needs
+  `PYTHONIOENCODING=utf-8`. The scan check's edits go in `edits<doc>.py`, and `make_apply.py <doc>` writes the
+  apply script.

@@ -5285,15 +5285,6 @@
     "doc_line": 6
    },
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Trąbczyner",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4122,
-    "doc_line": 13
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Trąbczyner",
     "page": 1,
@@ -5301,6 +5292,15 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4094,
     "doc_line": 12
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Trąbczyner",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4122,
+    "doc_line": 13
    },
    {
     "uid": "oe1bu9454-103",
@@ -26351,15 +26351,6 @@
     "doc_line": 131
    },
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Posen",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4131,
-    "doc_line": 22
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Posen",
     "page": 1,
@@ -26367,6 +26358,15 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4102,
     "doc_line": 20
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Posen",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4131,
+    "doc_line": 22
    },
    {
     "uid": "oe1bu9454-102",
@@ -28442,7 +28442,7 @@
    },
    {
     "uid": "oe1bu14525-5",
-    "surface": "Betsche",
+    "surface": "Betschen",
     "page": 3,
     "page_id": "0015_a2",
     "scan": "Oe_1_Bu_14525_0015_a2-L5_03.jpg",
@@ -45726,15 +45726,6 @@
     "doc_line": 24
    },
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Ingelfingen",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4136,
-    "doc_line": 27
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Ingelfingen",
     "page": 1,
@@ -45742,6 +45733,15 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4107,
     "doc_line": 25
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Ingelfingen",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4136,
+    "doc_line": 27
    },
    {
     "uid": "oe1bu14526-3",
@@ -58038,15 +58038,6 @@
     "doc_line": 32
    },
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Thorn",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4128,
-    "doc_line": 19
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Thorn",
     "page": 1,
@@ -58054,6 +58045,15 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4099,
     "doc_line": 17
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Thorn",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4128,
+    "doc_line": 19
    },
    {
     "uid": "oe1bu9454-246",
@@ -60746,7 +60746,7 @@
    },
    {
     "uid": "oe1bu14525-5",
-    "surface": "Tarnowo",
+    "surface": "Tarmowo",
     "page": 1,
     "page_id": "0014_a2",
     "scan": "Oe_1_Bu_14525_0014_a2-L5_01.jpg",
@@ -60755,7 +60755,7 @@
    },
    {
     "uid": "oe1bu14525-5",
-    "surface": "Tarnowo",
+    "surface": "Tarmowo",
     "page": 3,
     "page_id": "0015_a2",
     "scan": "Oe_1_Bu_14525_0015_a2-L5_03.jpg",

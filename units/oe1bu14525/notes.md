@@ -253,3 +253,10 @@ the foot of the first page is torn.
 **Document 4** (the same day): 10 lines corrected, one word of the English. Left in the edition's spelling:
 Trąbczyn and Trąbczyński (the page of the title, 0014_a1's copy, seems to begin with W; not settled),
 Szetlewek, Brzyce, Osiny. "Allerhöchstvollzogen" is cut off at the edge.
+
+**Document 5** (the same day): 8 lines corrected, no change to the English. The page's village names are the
+clerk's own, often far from the edition's forms, and differ between the two lists on the leaves: "Zagorow",
+"Skukum"/"Skakum", "Suretnik"/"Swietnik", "Kupaina", "Drzewsie", "Graniszin"/"Grenizien", "Wroczin". They are
+left in the edition's spelling, as in documents 1 to 4; "Tarmowo" and "Betschen" were corrected, being the page's
+reading and the form of the other copies. "Prusimski" (page "Pruszinski") and "Sonnabend" (page perhaps
+"Sonnabentz") stand as the editor standardised them.

@@ -3856,33 +3856,6 @@
     "doc_line": 7
    },
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Prusimski",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4116,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu14525-44",
-    "surface": "Prusimski",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4118,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu14525-44",
-    "surface": "Prusimski",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4126,
-    "doc_line": 17
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Prusimski",
     "page": 1,
@@ -3908,6 +3881,33 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4098,
     "doc_line": 16
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Prusimski",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4116,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Prusimski",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4118,
+    "doc_line": 9
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Prusimski",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4126,
+    "doc_line": 17
    },
    {
     "uid": "oe1bu9454-102",
@@ -10421,15 +10421,6 @@
     "doc_line": 16
    },
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Hohenlohe",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4135,
-    "doc_line": 26
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Hohenlohe",
     "page": 1,
@@ -10437,6 +10428,15 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4106,
     "doc_line": 24
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Hohenlohe",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4135,
+    "doc_line": 26
    },
    {
     "uid": "oe1bu14526-3",
@@ -41441,24 +41441,6 @@
     "doc_line": 1
    },
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Friedrich Wilhelm",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu14525-44",
-    "surface": "Friedrich Wilhelm",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4111,
-    "doc_line": 2
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Friedrich Wilhelm",
     "page": 1,
@@ -41475,6 +41457,24 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4085,
     "doc_line": 3
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Friedrich Wilhelm",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Friedrich Wilhelm",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4111,
+    "doc_line": 2
    },
    {
     "uid": "oe1bu14525-19",
@@ -63550,24 +63550,6 @@
   ],
   "mentions": [
    {
-    "uid": "oe1bu14525-44",
-    "surface": "Danckelmann",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu14525-44",
-    "surface": "Danckelmann",
-    "page": 1,
-    "page_id": "0155_b",
-    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4133,
-    "doc_line": 24
-   },
-   {
     "uid": "oe1bu14525-43",
     "surface": "Danckelmann",
     "page": 1,
@@ -63584,6 +63566,24 @@
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
     "line": 4103,
     "doc_line": 21
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Danckelmann",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu14525-44",
+    "surface": "Danckelmann",
+    "page": 1,
+    "page_id": "0155_b",
+    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+    "line": 4133,
+    "doc_line": 24
    },
    {
     "uid": "ihagrrep7cnr3709-1",

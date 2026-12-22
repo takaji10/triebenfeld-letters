@@ -264,7 +264,7 @@ def month_in(s):
 
 def day_near(s, mpos):
     pre = s[:mpos].rstrip()
-    for pat in (r'(?<!\d)(\d{1,2})\s*(?:t[ei]?[nm]|te|\.)?\s*$',
+    for pat in (r'(?<!\d)(\d{1,2})\s*\.?\s*(?:t[ei]?[nm]|te)?\s*\.?\s*$',
                 r'den\s+(\d{1,2})\s*(?:t[ei]?[nm]|te)?\s*\.?\s*$',
                 r'd\.?\s*(\d{1,2})\s*(?:t[ei]?[nm]|te)?\s*\.?\s*$'):
         m = re.search(pat, pre, re.I)

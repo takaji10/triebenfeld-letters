@@ -60,10 +60,10 @@
 5,538,break,high,short_line,0.39,20,51,Verleihungs-Urkunde.,Friedrich Wilhelm
 5,539,break,held,short_line,0.33,17,51,Friedrich Wilhelm,für den regierenden Fürsten von Hohenlohe
 5,546,break,high,short_line,0.22,11,51,Hoym. Reck.,Daß vorstehende Abschrift mit der gouvern¬
-5,549,run,held,page_end,0.1,5,51,ments,gerichtlichen Copia vidimata vom 24. rt. febr. 1798
-5,554,break,high,salutation+short_line,0.15,6,41,tiret.,"So geschehen, Breslau am 26. Febr. 1803."
-5,556,run,held,short_line+column,0.22,9,41,Sonnabend,Auditeur des Hochfürstl.
-5,557,run,held,short_line,0.59,24,41,Auditeur des Hochfürstl.,v Hohenlohische Inf. Regts
+5,549,run,review,page_end,0.1,5,51,ments,gerichtlichen Copia vidimata vom 24.ten febr. 1798
+5,554,break,high,salutation+short_line,0.14,6,42,tiret.,"So geschehen, Breslau am 26.ten Febr. 1803."
+5,556,run,held,short_line+column,0.21,9,42,Sonnabend,Auditeur des Hochfürstl.
+5,557,run,held,short_line,0.56,24,42,Auditeur des Hochfürstl.,v Hohenlohische Inf. Regts
 6,561,run,held,short_line,0.48,22,46,Wir Friedrich Willhelm,von Gottes Gnaden König von Preussen pp.
 6,578,break,high,rubric+short_line,0.2,9,46,nehmlich.,"1.) zu Betsche, die Ortschaften Stalien(7), Kalligo(8)"
 6,582,break,high,rubric+short_line,0.33,15,46,und Heydemühle.,"2.) zu Zagorowo, des Dörfchen Swięcin und endlich"
