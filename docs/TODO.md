@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-30 open: 4 decision, 3 task, 15 claude, 8 waiting.
+29 open: 4 decision, 3 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
@@ -219,15 +219,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       (Zbąszyń). Next: bring in your early death records of the Trąbczyn Olędry and
       compare birthplaces and surnames. The clues collect in docs/OLEDER_ORIGINS.md.
       Concerns: [Breyer's notebooks, July 1936](/sources/app539680669/)
-
-## The scan check
-
-- [ ] **Go on with the scan check of Oe 1 Bü 14525 (documents 29 to 44)** (`t1011-scan-check-oe1bu14525`, claude). The transcription of Oe 1 Bü 14525, the royal grants of estates to the Prince of
-      Hohenlohe-Ingelfingen, had never been compared word by word with the pages.
-      Documents 1 to 28 are done (343 lines corrected, not published). Claude is to read
-      documents 29 to 44 the same way when you say so. Also open in documents 1 and 2:
-      the numbers 2398 and 2680 and a fee note at the foot of two pages, and the
-      catchwords, are not yet in the transcription.
 
 ## Cross-project synthesis and era essays
 

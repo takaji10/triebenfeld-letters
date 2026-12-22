@@ -341,3 +341,19 @@ Left as before: the names ("Szettlewek"; "Grabiniec"/"Hrabiniec" and "Swiniki" w
 transcribed: catchwords, stamps, the fee list and the number 5833 on the margin of document 25's last
 page, the fee note "Tx 18 ggl." and the number 3985 in document 27, the number 5573 and a signature
 beside the seal at the end of document 23 (not read with confidence).
+
+**Documents 29 to 44** (2026-12-23): 94 lines corrected, one stray line ("B", document 41) removed.
+Document 41, Hoym's letter of 3 October 1797, had been transcribed badly, and whole clauses are read
+now: "als alleiniger Herr, und Eigenthümer sämmtlicher Denenselben von Sr Majestaet verliehenen
+geistlichen Güter", the monks "und Nonnen", the "pohlnischen Lustrationen", "50 pro Cent. Steuern".
+In the draft of document 33 the words struck out are no longer transcribed, and the day on which the
+deeds were sent is a blank followed by "May" (it had been read as "6 März" and "6 Mai"). The
+postscript of Melzer's letter (38) is read to its end. Unsure: "strum[?]" (38), "alterirt[?]" and
+"ereignen[?]", "an[?]" (41). The signature of the Kalisz government in documents 20, 30, 31 and 42
+stays "Meuser[?]": one reader reads "Raumer", and the images do not decide it. Left as written
+although odd: the petition of document 29 is dated 3 November 1800 and answers an order of 18
+November; "Unterschrift" where "Unterschied" is meant (41). Names kept in the edition's spelling where
+the page differs ("Prosimsky", "Prasinski", "Pruscinski", "Tromboziner", "Trapiczyner",
+"Kopoyno", "Kamion", "Trombczyn", "Szettlewek"). Not transcribed: struck-out words, catchwords,
+stamps, the recipient's receipt notes on originals, the fee lists and journal numbers of documents 31,
+32 to 37, 42, 43 and 44.

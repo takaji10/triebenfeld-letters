@@ -7172,3 +7172,14 @@ still running (it stops on a locked file).
 - `regenerate.py` does not apply the English corrections or rebuild the search files: run
   `english_forms.py --apply`, `build_site_data.py` and `search_indexes.py` after it (`finish.sh` does all
   of it, verifies and commits).
+
+## Scan check of Oe 1 Bü 14525, lessons (2026-12-23)
+
+- After a correction run over a holding with hand line-break and paragraph decisions, read the "lost" list
+  of the comparison with the last commit: a decision is keyed to the words, so changed words drop it
+  silently. Set the row's confidence back to `held`.
+- A transcription made quickly of a long clerk's letter can be wrong in whole clauses (document 41, Hoym,
+  3 October 1797) while still reading as German. Two readers per page found it; a sample would not have.
+- In a draft, struck-out words are easy to transcribe as text (document 33); ask the readers to say what
+  is struck through.
+

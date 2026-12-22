@@ -22,7 +22,7 @@
  "recipient": "",
  "line_start": 3623,
  "line_end": 3638,
- "uncertainty_count": 1,
+ "uncertainty_count": 0,
  "has_damage": 0,
  "rough_transcription": 0,
  "language": "de",
@@ -32,8 +32,8 @@
  "is_missing": 0,
  "n_lines": 14,
  "n_pages": 1,
- "text": "Eine Königliche Hochlöbl. Ober Amts Regierung\ner[?]suchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In¬\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu¬\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand¬\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
- "text_reading": "Eine Königliche Hochlöbl. Ober Amts Regierung er[?]suchen wir hierdurch ganz ergebenst, den regierenden Fürsten von Hohenlohe Ingelfingen, Friedrich Ludwig ad requisitionem vom 24ten Septbr. a. pr. das Homagium enumehro des baldigsten beliebigst ableisten und uns die darüber aufgenommene Verhandlung gefälligst zukommen zu laßen. Kalisch den 18ten Martz 1800.\n\nSchultz\n\nAn Eine Königl. Hochlöbl. Ober Amts Regierung zu Breslau.",
+ "text": "Eine Königliche Hochlöbl. Ober Amts Regierung\nersuchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In¬\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu¬\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand¬\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
+ "text_reading": "Eine Königliche Hochlöbl. Ober Amts Regierung ersuchen wir hierdurch ganz ergebenst, den regierenden Fürsten von Hohenlohe Ingelfingen, Friedrich Ludwig ad requisitionem vom 24ten Septbr. a. pr. das Homagium enumehro des baldigsten beliebigst ableisten und uns die darüber aufgenommene Verhandlung gefälligst zukommen zu laßen. Kalisch den 18ten Martz 1800. Schultz\n\nAn Eine Königl. Hochlöbl. Ober Amts Regierung zu Breslau.",
  "pages": [
   {
    "page": 1,
@@ -41,12 +41,11 @@
    "line_start": 3625,
    "line_end": 3638,
    "n_lines": 14,
-   "diplomatic": "Eine Königliche Hochlöbl. Ober Amts Regierung\ner[?]suchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In¬\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu¬\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand¬\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
-   "transcription": "Eine Königliche Hochlöbl. Ober Amts Regierung\ner[?]suchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In-\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu-\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand-\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
-   "reading": "Eine Königliche Hochlöbl. Ober Amts Regierung er[?]suchen wir hierdurch ganz ergebenst, den regierenden Fürsten von Hohenlohe Ingelfingen, Friedrich Ludwig ad requisitionem vom 24ten Septbr. a. pr. das Homagium enumehro des baldigsten beliebigst ableisten und uns die darüber aufgenommene Verhandlung gefälligst zukommen zu laßen. Kalisch den 18ten Martz 1800.\n\nSchultz\n\nAn Eine Königl. Hochlöbl. Ober Amts Regierung zu Breslau.",
+   "diplomatic": "Eine Königliche Hochlöbl. Ober Amts Regierung\nersuchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In¬\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu¬\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand¬\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
+   "transcription": "Eine Königliche Hochlöbl. Ober Amts Regierung\nersuchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In-\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu-\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand-\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
+   "reading": "Eine Königliche Hochlöbl. Ober Amts Regierung ersuchen wir hierdurch ganz ergebenst, den regierenden Fürsten von Hohenlohe Ingelfingen, Friedrich Ludwig ad requisitionem vom 24ten Septbr. a. pr. das Homagium enumehro des baldigsten beliebigst ableisten und uns die darüber aufgenommene Verhandlung gefälligst zukommen zu laßen. Kalisch den 18ten Martz 1800. Schultz\n\nAn Eine Königl. Hochlöbl. Ober Amts Regierung zu Breslau.",
    "paragraphs": [
-    "Eine Königliche Hochlöbl. Ober Amts Regierung er[?]suchen wir hierdurch ganz ergebenst, den regierenden Fürsten von Hohenlohe Ingelfingen, Friedrich Ludwig ad requisitionem vom 24ten Septbr. a. pr. das Homagium enumehro des baldigsten beliebigst ableisten und uns die darüber aufgenommene Verhandlung gefälligst zukommen zu laßen. Kalisch den 18ten Martz 1800.",
-    "Schultz",
+    "Eine Königliche Hochlöbl. Ober Amts Regierung ersuchen wir hierdurch ganz ergebenst, den regierenden Fürsten von Hohenlohe Ingelfingen, Friedrich Ludwig ad requisitionem vom 24ten Septbr. a. pr. das Homagium enumehro des baldigsten beliebigst ableisten und uns die darüber aufgenommene Verhandlung gefälligst zukommen zu laßen. Kalisch den 18ten Martz 1800. Schultz",
     "An Eine Königl. Hochlöbl. Ober Amts Regierung zu Breslau."
    ],
    "sideways_lines": [],
@@ -54,7 +53,6 @@
    "continues_previous": false,
    "continues_next": false,
    "para_lines": [
-    9,
     10
    ],
    "scan": "Oe_1_Bu_14525_0131_b-L32_01.jpg",

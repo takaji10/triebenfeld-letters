@@ -1128,3 +1128,40 @@ corrections:
 - {pad: oe1bu14525-025, page: 5, find: "of the [uncertain: Boes] Obligations Department", replace: "of the department of the Wrocław Higher Court Government", why: "the page has \"des Bresl: OAReg: Departements\""}
 - {pad: oe1bu14525-026, page: 1, find: "Poznań[uncertain] the 4th of August 1803.", replace: "Presented the 4th of August 1803.", why: "the note is \"praes.\""}
 - {pad: oe1bu14525-026, page: 1, find: "Braudhan[uncertain]", replace: "v Braunschweig [uncertain]", why: "read on the page"}
+# Oe 1 Bü 14525, the scan check of 2026-12-23, documents 29 to 44.
+- {pad: oe1bu14525-030, page: 1, find: "are not [uncertain: unv] put in order", replace: "are not put in order", why: "the page has \"nicht\""}
+- {pad: oe1bu14525-030, page: 1, find: "Copy 8 Groschen", replace: "Copy 2 Groschen", why: "the page has 2"}
+- {pad: oe1bu14525-030, page: 1, find: "[uncertain: Bol] 3 Groschen", replace: "Messenger 3 Groschen", why: "the page has \"Bote\""}
+- {pad: oe1bu14525-031, page: 1, find: "H. A. R. Lucas", replace: "p. A. R. Lucas", why: "the first letter is p (per)"}
+- {pad: oe1bu14525-033, page: 1, find: "Already under the xxx th of xxx of last year", replace: "Under the xxx th of xxx of last year", why: "\"Es sind schon\" is struck out"}
+- {pad: oe1bu14525-033, page: 1, find: "any longer delay [uncertain: renn] should", replace: "any longer delay should", why: "the page has \"wenn\""}
+- {pad: oe1bu14525-033, page: 1, find: "sent in on the 6[uncertain: 6] of March", replace: "sent in on the xxx of May", why: "the page has \"an (blank) May\""}
+- {pad: oe1bu14525-033, page: 1, find: "to the [uncertain: zug.] [uncertain: tilige] correction", replace: "to the speedy correction", why: "\"zur eiligen\""}
+- {pad: oe1bu14525-033, page: 1, find: "so much has [he] since [seen? been] most concerned [uncertain reading] towards the conclusion of this matter", replace: "so much has His Highness since looked forward to the conclusion of this matter", why: "\"so angelegen sehen seitdem Höchst solche der Beendigung entgegen\", \"sehr\" struck out"}
+- {pad: oe1bu14525-033, page: 1, find: "[uncertain: G]estates", replace: "estates", why: "the word is certain"}
+- {pad: oe1bu14525-033, page: 1, find: "of the E. H. B. of His Serene Highness", replace: "of the F. H. B. of His Serene Highness", why: "the page has \"F. H. B.\""}
+- {pad: oe1bu14525-033, page: 1, find: "sent in on the 6[uncertain: 6] of May", replace: "sent in on the xxx of May", why: "the day is left blank"}
+- {pad: oe1bu14525-034, page: 1, find: "without [uncertain: Remonern] delay", replace: "without further delay", why: "the page has \"fernern\""}
+- {pad: oe1bu14525-037, page: 1, find: "Fredrich Wilhelm", replace: "Friedrich Wilhelm", why: "the page has Friedrich"}
+- {pad: oe1bu14525-037, page: 1, find: "Mandate 2 Groschen", replace: "Fair copy 2 Groschen", why: "the page has \"Mund.\" (mundum)"}
+- {pad: oe1bu14525-038, page: 2, find: "At this very moment", replace: "P.S. At this very moment", why: "\"N. S.\" stands in the margin"}
+- {pad: oe1bu14525-038, page: 2, find: "with the Cathedral Chapter and Kruhtswitz", replace: "with the Cathedral Chapter at Kruschwitz", why: "the page has \"zu Kruschwitz\""}
+- {pad: oe1bu14525-038, page: 2, find: "dismissed with its [uncertain: Ferdicus]", replace: "dismissed with its claim", why: "the page has \"Forderung\""}
+- {pad: oe1bu14525-038, page: 2, find: "On our si [text lost] therefore be very well satisfied with the judgment. I have[?], the enclosed [illegible] judgment thus to for ward M[?]", replace: "On our side we can [uncertain reading] therefore be very well satisfied with the judgment. I have the honour to send the judgment herewith. Mlzr.", why: "\"Ich habe die Ehre anbey das Erkentniß zu überschicken\""}
+- {pad: oe1bu14525-039, page: 1, find: "to be able to [uncertain: convey]", replace: "to be able to convey", why: "the page has \"eröfnen\""}
+- {pad: oe1bu14525-039, page: 1, find: "and since it is necessary to know the debts", replace: "and since it is necessary to know exactly the debts", why: "the page has \"genau zu wissen\""}
+- {pad: oe1bu14525-039, page: 2, find: "who, should the occasion arise, would with his acquaintance", replace: "who would likewise, with his acquaintance", why: "\"der auch ebenfalls\""}
+- {pad: oe1bu14525-039, page: 2, find: "in case [uncertain: Your] Serene Highness", replace: "in case Your Serene Highness", why: "the page has \"Eur\""}
+- {pad: oe1bu14525-039, page: 2, find: "[illegible] agrees with the original", replace: "Collated, it agrees with the original", why: "the page has \"Collatum\""}
+- {pad: oe1bu14525-040, page: 3, find: "[uncertain: Sinde G.]", replace: "We are etc. gracious.", why: "the page has \"Sind p G.\""}
+- {pad: oe1bu14525-041, page: 1, find: "during the time of [the] presence in the province", replace: "during Your presence in the province", why: "\"während Dero Anwesenheit\""}
+- {pad: oe1bu14525-041, page: 1, find: "sole lord and proprietor [uncertain: his own] of the same, of the [uncertain: ecclesiastical] estates reserved to Yourself by His Majesty", replace: "sole lord and proprietor of all the ecclesiastical estates granted to You by His Majesty", why: "\"sämmtlicher Denenselben von Sr Majestaet verliehenen geistlichen Güter\""}
+- {pad: oe1bu14525-041, page: 1, find: "upon competence moneys and [illegible] them", replace: "upon competence moneys in thalers", why: "\"Competenz Gelder in Thlrn\""}
+- {pad: oe1bu14525-041, page: 2, find: "how they are to receive their competence", replace: "how much competence they are to receive", why: "\"wie viel ... Competentz\""}
+- {pad: oe1bu14525-041, page: 2, find: "[uncertain: delayed]", replace: "[uncertain: disturbed]", why: "the word is \"alterirt\", written over"}
+- {pad: oe1bu14525-041, page: 2, find: "Now the clergy may indeed be [in the case] of long-term lease contracts", replace: "Now the clergy may indeed often have long-term lease contracts", why: "\"oft mit langjährigen Pacht Contracten\""}
+- {pad: oe1bu14525-041, page: 3, find: "according to the [uncertain: Hohlinschen] surveys", replace: "according to the Polish surveys", why: "\"nach den pohlnischen Lustrationen\""}
+- {pad: oe1bu14525-041, page: 3, find: "the monks [illegible] could not subsist at all", replace: "the monks and nuns could not subsist at all", why: "\"die Mönche und Nonnen\""}
+- {pad: oe1bu14525-041, page: 3, find: "50 per cent [uncertain: dues]", replace: "50 per cent taxes", why: "the page has \"Steuern\""}
+- {pad: oe1bu14525-042, page: 1, find: "etc. etc. Lucas", replace: "etc. etc., care of C. Lucas, here", why: "\"p: C. Lucas alhier\""}
+- {pad: oe1bu14525-044, page: 1, find: "Fol. of 20 February 1799.", replace: "Presented the 20th of February 1799.", why: "the receipt note is \"pr.\""}

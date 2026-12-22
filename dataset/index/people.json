@@ -3852,7 +3852,7 @@
     "page": 1,
     "page_id": "0151_b",
     "scan": "Oe_1_Bu_14525_0151_b-L42_01.jpg",
-    "line": 4065,
+    "line": 4064,
     "doc_line": 7
    },
    {
@@ -3861,7 +3861,7 @@
     "page": 1,
     "page_id": "0152_a2",
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
-    "line": 4085,
+    "line": 4084,
     "doc_line": 7
    },
    {
@@ -3870,7 +3870,7 @@
     "page": 1,
     "page_id": "0152_a2",
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
-    "line": 4087,
+    "line": 4086,
     "doc_line": 9
    },
    {
@@ -3879,7 +3879,7 @@
     "page": 1,
     "page_id": "0152_a2",
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
-    "line": 4094,
+    "line": 4093,
     "doc_line": 16
    },
    {
@@ -3888,7 +3888,7 @@
     "page": 1,
     "page_id": "0155_b",
     "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4112,
+    "line": 4111,
     "doc_line": 7
    },
    {
@@ -3897,7 +3897,7 @@
     "page": 1,
     "page_id": "0155_b",
     "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4114,
+    "line": 4113,
     "doc_line": 9
    },
    {
@@ -3906,7 +3906,7 @@
     "page": 1,
     "page_id": "0155_b",
     "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4122,
+    "line": 4121,
     "doc_line": 17
    },
    {
@@ -10417,7 +10417,7 @@
     "page": 1,
     "page_id": "0151_b",
     "scan": "Oe_1_Bu_14525_0151_b-L42_01.jpg",
-    "line": 4074,
+    "line": 4073,
     "doc_line": 16
    },
    {
@@ -10426,7 +10426,7 @@
     "page": 1,
     "page_id": "0152_a2",
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
-    "line": 4102,
+    "line": 4101,
     "doc_line": 24
    },
    {
@@ -10435,7 +10435,7 @@
     "page": 1,
     "page_id": "0155_b",
     "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4131,
+    "line": 4130,
     "doc_line": 26
    },
    {
@@ -40463,8 +40463,8 @@
     "page": 3,
     "page_id": "0150_a2",
     "scan": "Oe_1_Bu_14525_0150_a2-L41_03.jpg",
-    "line": 4045,
-    "doc_line": 97
+    "line": 4044,
+    "doc_line": 96
    },
    {
     "uid": "oe1bu14525-9",
@@ -41437,7 +41437,7 @@
     "page": 1,
     "page_id": "0151_b",
     "scan": "Oe_1_Bu_14525_0151_b-L42_01.jpg",
-    "line": 4059,
+    "line": 4058,
     "doc_line": 1
    },
    {
@@ -41455,7 +41455,7 @@
     "page": 1,
     "page_id": "0152_a2",
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
-    "line": 4081,
+    "line": 4080,
     "doc_line": 3
    },
    {
@@ -41473,7 +41473,7 @@
     "page": 1,
     "page_id": "0155_b",
     "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4107,
+    "line": 4106,
     "doc_line": 2
    },
    {
@@ -41514,7 +41514,7 @@
    },
    {
     "uid": "oe1bu14525-30",
-    "surface": "Friedrich Wilhelm",
+    "surface": "Friederich Wilhelm",
     "page": 1,
     "page_id": "0127_b",
     "scan": "Oe_1_Bu_14525_0127_b-L30_01.jpg",
@@ -45640,7 +45640,7 @@
  {
   "entity": "friedrich-wilhelm-ii",
   "display": "Friedrich Wilhelm II, King of Prussia",
-  "count": 58,
+  "count": 57,
   "documents": [
    "ihagrrep7cnr3067-1",
    "ihagrrep7cnr3570-1",
@@ -45656,7 +45656,6 @@
    "oe1bu14525-25",
    "oe1bu14525-3",
    "oe1bu14525-4",
-   "oe1bu14525-40",
    "oe1bu14525-5",
    "oe1bu14525-8",
    "oe1bu14525-9",
@@ -45753,15 +45752,6 @@
     "scan": "Oe_1_Bu_14525_0029_a2-L10_03.jpg",
     "line": 1147,
     "doc_line": 63
-   },
-   {
-    "uid": "oe1bu14525-40",
-    "surface": "Friedrich Wilhelm",
-    "page": 1,
-    "page_id": "0147_b",
-    "scan": "Oe_1_Bu_14525_0147_b-L40_01.jpg",
-    "line": 3852,
-    "doc_line": 2
    },
    {
     "uid": "oe1bu14525-3",
@@ -63564,7 +63554,7 @@
     "page": 1,
     "page_id": "0152_a2",
     "scan": "Oe_1_Bu_14525_0152_a2-L43_01.jpg",
-    "line": 4099,
+    "line": 4098,
     "doc_line": 21
    },
    {
@@ -63582,7 +63572,7 @@
     "page": 1,
     "page_id": "0155_b",
     "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
-    "line": 4129,
+    "line": 4128,
     "doc_line": 24
    },
    {

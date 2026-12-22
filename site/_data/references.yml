@@ -5834,7 +5834,7 @@ person:
         why_de: Ein Executions Decret aus Posen verlangte für die Prusimska an 22000 Rthl; in Kalisz gewann
           er mit Dokumenten von Rapacki Zeit.
   friedrich-wilhelm-ii:
-    total: 46
+    total: 45
     groups:
     - key: donation
       en: Donations
@@ -5995,30 +5995,6 @@ person:
         why_de: Der Fürst zu Hohenlohe-Ingelfingen besitzt das Gut durch die Verleihungsurkunde König
           Friedrich Wilhelms II. vom 19. Juni 1797; sein Besitztitel ist durch Dekret vom 31. Juli 1801
           eingetragen.
-    - key: royal_rescript
-      en: Royal Rescripts
-      de: Königliche Reskripte
-      n: 2
-      items:
-      - links:
-        - url: /documents/oe1bu14525/40/
-          en: 20 October 1797 · Oe 1 Bü 14525, document 40
-          de: 20. Oktober 1797 · Oe 1 Bü 14525, Dokument 40
-        why_en: On 20 October 1797 King Friedrich Wilhelm of Prussia, by a rescript signed by Count Hoym,
-          orders the Chambers at Poznań and Petrikau to hasten the handing over of the confiscated and
-          church estates granted to Prince Friedrich Ludwig of …
-        why_de: Abschrift eines königlichen Reskripts, unterzeichnet von Hoym, an die Kammern zu Poznań
-          und Petrikau.
-      - links:
-        - url: /documents/oe1bu14526/22/
-          en: 18 March 1805 · Oe 1 Bü 14526, document 22
-          de: 18. März 1805 · Oe 1 Bü 14526, Dokument 22
-        why_en: The Government at Poznań confirms the contract of January 1805 by which Prince Friedrich
-          Ludwig of Hohenlohe-Ingelfingen sells the estates of Kolno and Kamionna for 142,000 Reichsthaler
-          to the bank cashier George Conrad Leixner of Frankfurt an der Oder, and …
-        why_de: Sie bestätigt den Kaufvertrag vom Januar 1805, mit dem Friedrich Ludwig, regierender Fürst
-          zu Hohenlohe-Ingelfingen, die Güter Kolno und Kamionna für 142000 Rthl an den Bankrendanten
-          George Conrad Leixner in Frankfurt an der Oder verkauft, und ist unter dem Siegel …
     - key: confirmation
       en: Confirmations
       de: Bestätigungen
@@ -6050,6 +6026,21 @@ person:
         why_de: Friedrich Ludwig, regierender Fürst zu Hohenlohe-Ingelfingen, verkauft die Güter Kolno
           und Kamionna im Kreis Międzyrzecz, die ihm die Schenkungsurkunde vom 9. August 1796 verlieh,
           für 142000 Rthl an den Bankdirektor George Conrad Leixner in Frankfurt an der Oder.
+    - key: royal_rescript
+      en: Royal Rescripts
+      de: Königliche Reskripte
+      n: 1
+      items:
+      - links:
+        - url: /documents/oe1bu14526/22/
+          en: 18 March 1805 · Oe 1 Bü 14526, document 22
+          de: 18. März 1805 · Oe 1 Bü 14526, Dokument 22
+        why_en: The Government at Poznań confirms the contract of January 1805 by which Prince Friedrich
+          Ludwig of Hohenlohe-Ingelfingen sells the estates of Kolno and Kamionna for 142,000 Reichsthaler
+          to the bank cashier George Conrad Leixner of Frankfurt an der Oder, and …
+        why_de: Sie bestätigt den Kaufvertrag vom Januar 1805, mit dem Friedrich Ludwig, regierender Fürst
+          zu Hohenlohe-Ingelfingen, die Güter Kolno und Kamionna für 142000 Rthl an den Bankrendanten
+          George Conrad Leixner in Frankfurt an der Oder verkauft, und ist unter dem Siegel …
     - key: literature
       en: Literature
       de: Literatur

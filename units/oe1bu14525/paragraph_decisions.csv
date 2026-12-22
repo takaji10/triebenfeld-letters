@@ -400,8 +400,8 @@
 23,3200,break,held,short_line,0.37,10,27,May 180[?],Gerichtliche Ausfer[...]
 23,3205,break,held,short_line+column,0.44,12,27,Stempel 6 gg,Cop. 2 rtlr
 23,3206,break,held,short_line+column,0.41,11,27,Cop. 2 rtlr,Schlegel
-24,3214,run,review,short_line,0.41,9,22,in Sub[?],wegen Verlautbarung des Erbpacht Contracts
-24,3216,run,review,short_line,0.18,4,22,über,Batkowo u. Slupi
+24,3214,run,held,short_line,0.41,9,22,in Sub[?],wegen Verlautbarung des Erbpacht Contracts
+24,3216,run,held,short_line,0.18,4,22,über,Batkowo u. Slupi
 25,3225,run,review,short_line+column,0.62,15,24,Dem Dorfe Stoki,Dem Dorfe Lowin
 25,3226,run,held,short_line+column,0.62,15,24,Dem Dorfe Lowin,Dem Dorfe Głażewo
 25,3227,run,held,short_line+column,0.71,17,24,Dem Dorfe Głażewo,Dem Dorfe Dormowo
@@ -429,7 +429,7 @@
 25,3347,break,held,short_line,0.49,20,41,Pszczew oder Betsche,daß vorstehende Abschrift mit dem mir
 25,3352,break,high,salutation,1.12,46,41,habe ich hierdurch in fidem attestiren sollen.,So geschehen Breslau d. 8. Decembr. 1803
 25,3354,run,held,short_line+column,0.49,20,41,Johann Jacob Wünster,Königl. Hof und Criminal
-25,3356,run,review,short_line+column,0.68,28,41,auch Justiz Commissions-Rath,und Notarius publ. des Bresl:
+25,3356,run,held,short_line+column,0.68,28,41,auch Justiz Commissions-Rath,und Notarius publ. des Bresl:
 25,3357,break,high,short_line,0.71,29,41,und Notarius publ. des Bresl:,OAReg: Departements
 26,3361,break,high,short_line,0.64,27,42,praes. d. 4ten August 1803.,"von Gottes Gnaden Friedrich Wilhelm, König"
 26,3363,break,high,short_line,0.43,18,42,von Preussen p. p.,Unsere Königliche Gnade und Freundschaft zuvor
@@ -457,37 +457,36 @@
 28,3536,break,high,short_line,0.42,11,26,Dieterichs.,Fest. John.
 28,3537,break,high,short_line,0.42,11,26,Fest. John.,(L. S.)
 28,3538,break,high,short_line+column,0.26,7,26,(L. S.),Hypotheken schein
-28,3539,run,review,short_line,0.64,17,26,Hypotheken schein,für den regierenden Herrn Fürsten
+28,3539,run,held,short_line,0.64,17,26,Hypotheken schein,für den regierenden Herrn Fürsten
 29,3546,break,held,short_line,0.1,5,48,Copia,Allerdurchlauchtigster Großmächtigster König!
 29,3548,break,high,short_line,0.65,31,48,allergnädigster König und Herr!,Euer Königlichen Majestät allerhöchstem Befehl vom 18
 29,3560,run,held,short_line+column,0.52,25,48,Euer Königlichen Majestät,allerunterthänigster
 29,3561,run,review,short_line+column,0.42,20,48,allerunterthänigster,Johann Wilhelm Glenck
-29,3562,run,held,short_line,0.44,21,48,Johann Wilhelm Glenck,fürstl. Hohenlohischen Bau u Oeconomi
+29,3562,run,review,short_line,0.44,21,48,Johann Wilhelm Glenck,fürstl. Hohenlohischer Bau u Oeconomi
 29,3564,break,high,short_line,0.1,5,48,Rath.,Breslau den 3ten Novbr
 30,3583,break,high,short_line+column,0.3,9,30,Meuser[?],An
 30,3584,run,held,short_line,0.07,2,30,An,den Fürstlich Hohenlohschen
 30,3587,run,held,short_line+column,0.3,9,30,Glenck zu,Breslau
 30,3588,break,held,short_line+column,0.23,7,30,Breslau,Tax 1. Rthl 2. gg
-30,3590,break,held,short_line+column,0.4,12,30,Stempel 6 gg,Cop. 8 gg
-30,3591,break,held,short_line+column,0.3,9,30,Cop. 8 gg,Bol[?] 3 gg
-30,3592,break,held,short_line+column,0.37,11,30,Bol[?] 3 gg,Schleyer
+30,3590,run,review,short_line+column,0.4,12,30,Stempel 6 gg,Cop. 2 gg
+30,3591,run,review,short_line+column,0.3,9,30,Cop. 2 gg,Bote 3 gg
+30,3592,break,held,short_line+column,0.3,9,30,Bote 3 gg,Schleyer
 30,3593,break,high,short_line+column,0.27,8,30,Schleyer,Nro 2092
 31,3598,break,high,short_line,0.34,14,42,Preussen p. p.,"Unsern gnädigen Gruß, Königl. Gnade und alles"
 31,3600,break,high,salutation,1.13,47,42,"was Wir sonst Liebes und Gutes vermögen, zuvor!","Hochgebohrner Fürst, freundlich geliebter Vetter"
 31,3615,break,high,short_line,0.12,5,42,1798.,Königl. Süd. Preussische Regierung
 31,3617,break,high,short_line+column,0.22,9,42,Meuser[?],An
 31,3618,run,held,short_line+column,0.05,2,42,An,des Fürsten v. Hohenlohe
-31,3620,break,high,rubric+short_line,0.27,11,42,Ingelfingen,H. A. R. Lucas
+31,3620,run,review,short_line+column,0.27,11,42,Ingelfingen,p. A. R. Lucas
 31,3622,break,high,short_line+column,0.19,8,42,Schleyer,No. 3459
-32,3634,break,high,short_line,0.71,29,41,Kalisch den 18ten Martz 1800.,Schultz
-32,3635,break,high,short_line+column,0.17,7,41,Schultz,An
-32,3636,run,review,short_line+column,0.05,2,41,An,Eine Königl. Hochlöbl. Ober
-32,3638,run,held,short_line+column,0.34,14,41,Amts Regierung,zu Breslau.
-33,3642,break,high,short_line,0.53,31,58,An die Königl. Kammer zu Posen.,Allerdurchl.
-33,3643,break,high,short_line,0.21,12,58,Allerdurchl.,Es sind schon Unterm xxx ten xxx vorigen Jahres hat schon eine
-33,3660,break,high,short_line,0.55,32,58,E[wr]. K[önigliche]. M[ajestät].,Glenck
-33,3661,break,held,short_line+column,0.1,6,58,Glenck,An die Regierung.
-33,3662,break,high,short_line,0.29,17,58,An die Regierung.,Unterm xxx te xxx v. J. haben E[wr]. M[ajestät]. laut der anbeyfolgend
+32,3635,break,high,short_line+column,0.18,7,38,Schultz,An
+32,3636,run,review,short_line+column,0.05,2,38,An,Eine Königl. Hochlöbl. Ober
+32,3638,run,held,short_line+column,0.37,14,38,Amts Regierung,zu Breslau.
+33,3642,break,high,short_line,0.55,31,56,An die Königl. Kammer zu Posen.,Allerdurchl.
+33,3643,break,high,short_line,0.21,12,56,Allerdurchl.,Unterm xxx ten xxx vorigen Jahres hat schon eine
+33,3660,break,high,short_line,0.57,32,56,E[wr]. K[önigliche]. M[ajestät].,Glenck
+33,3661,break,held,short_line+column,0.11,6,56,Glenck,An die Regierung.
+33,3662,break,high,short_line,0.3,17,56,An die Regierung.,Unterm xxx te xxx v. J. haben E[wr]. M[ajestät]. laut der anbeyfolgend
 34,3689,break,high,short_line,0.54,28,52,Königl. Südpreuß. Regierung.,Götz.
 34,3690,break,high,short_line,0.1,5,52,Götz.,An
 34,3691,run,held,short_line+column,0.04,2,52,An,den Fürstl. Hohenlohschen Bau und
@@ -506,56 +505,57 @@
 37,3753,run,held,short_line,0.05,2,40,An,den Fürstlich Hohenlohe Ingelfingenschen
 37,3756,break,high,short_line,0.12,5,40,John.,Taxa u S. 1 rt 2 gg.
 37,3757,break,high,short_line,0.5,20,40,Taxa u S. 1 rt 2 gg.,Stempel 6 gg
-37,3758,break,held,short_line+column,0.3,12,40,Stempel 6 gg,Mand. 2 gg
-37,3759,break,held,short_line+column,0.25,10,40,Mand. 2 gg,Ins. 3 gg
+37,3758,run,review,short_line+column,0.3,12,40,Stempel 6 gg,Mund. 2 gg
+37,3759,break,held,short_line+column,0.25,10,40,Mund. 2 gg,Ins. 3 gg
 38,3763,break,high,short_line,0.46,19,41,Wohlgebohrner Herr!,besonders hochzuehrender Herr Bau und Oeco¬
 38,3765,break,high,short_line,0.27,11,41,nomie-Rath!,Zur Resignation der Betscher Güter ist in dem
 38,3778,break,high,salutation,0.83,34,41,wir wohl einmahl zum Zweck kommen.,Ich habe die Ehre mit der vollkommensten
-38,3780,break,high,short_line,0.56,23,41,[H?]achachtung zu seyn.,Ew. Wohlgebohrnen
+38,3780,break,high,short_line,0.49,20,41,Hochachtung zu seyn.,Ew. Wohlgebohrnen
 38,3781,run,held,short_line+column,0.41,17,41,Ew. Wohlgebohrnen,ganz ergebenster Diener
 38,3782,break,held,short_line+column,0.56,23,41,ganz ergebenster Diener,Melzer.
 38,3783,break,held,short_line,0.17,7,41,Melzer.,Posen den 25. Januar
 38,3785,break,held,short_line+column,0.1,4,41,1802,Verte
-38,3787,break,held,page_end,0.12,5,41,Verte,In diesem Augenblick erhalte ich das Appellat
+38,3787,run,review,page_end,0.12,5,41,Verte,N. S. In diesem Augenblick erhalte ich das Appellat
+38,3796,run,review,short_line+column,0.58,25,43,Erkentniß zu überschicken,Mlzr.
 39,3800,run,held,short_line+column,0.45,24,53,"Durchlauchtigster Fürst,",Gnädiger Herr!
 39,3801,break,high,short_line,0.26,14,53,Gnädiger Herr!,Eur Durchlaucht haben mittelst Cabinets Ordre vom 23ten dieses
-39,3811,break,high,short_line,0.47,25,53,Notificationen zu machen.,Ich freue mich ungemein dieser Beweis der Königlichen
-39,3821,break,high,short_line,0.17,9,53,zu Posen.,Nach den vorläufigen Nachrichten gewähren die so Güther
-39,3840,run,held,short_line+column,0.37,16,43,Euer Durchlaucht,gantz gehorsamster Diener
-39,3841,run,held,short_line+column,0.58,25,43,gantz gehorsamster Diener,Hoym
-39,3842,break,held,short_line+column,0.09,4,43,Hoym,Breslau den 30ten Julÿ
-39,3844,break,high,short_line,0.12,5,43,1796.,"[P?]ohatum concordat Originali, hoc attestor"
-39,3846,break,high,short_line+column,0.19,8,43,in fidem,Sonnabend Auditeur
-39,3847,run,held,short_line+column,0.42,18,43,Sonnabend Auditeur,des Fürst zu Hohenlohsches
-40,3852,break,high,short_line,0.1,6,60,Copia.,Friedrich Wilhelm etc. Unser
-40,3940,break,high,rubric,0.85,42,50,det. Sinde G. Breslau den 20. Octbr. 1797.,A. S. B.
+39,3811,break,high,short_line,0.47,25,53,Notificationen zu machen.,Ich freue mich ungemein diesen Beweis der Königlichen
+39,3821,break,high,short_line,0.17,9,53,zu Posen.,Nach den vorläufigen Nachrichten gewähren diese Güther
+39,3840,run,held,short_line+column,0.38,16,42,Euer Durchlaucht,gantz gehorsamster Diener
+39,3841,run,held,short_line+column,0.6,25,42,gantz gehorsamster Diener,Hoym
+39,3842,break,held,short_line+column,0.1,4,42,Hoym,Breslau den 30ten Julÿ
+39,3844,break,high,short_line,0.12,5,42,1796.,"Collatum concordat Originali, hoc attestor"
+39,3846,break,high,short_line+column,0.19,8,42,in fidem,Sonnabend Auditeur
+39,3847,run,held,short_line+column,0.43,18,42,Sonnabend Auditeur,des Fürst zu Hohenlohsches
+40,3852,break,high,short_line,0.1,6,60,Copia.,Friedrich Wilhelm p Unsern p
+40,3940,break,high,rubric,0.87,43,50,det. Sind p G. Breslau den 20. Octbr. 1797.,A. S. B.
 40,3943,run,held,short_line+column,0.04,2,50,An,die p Kammer zu Posen
 41,3948,run,held,short_line+column,0.34,21,61,Durchlauchtiger Fürst,Gnädiger Herr!
 41,3949,break,high,short_line,0.23,14,61,Gnädiger Herr!,"Es ist mir außerordentlich lieb, daß Eure Durchlaucht mich durch"
-41,3953,break,held,short_line,0.21,13,61,geruhet haben,"Blosse Mißverstand liegt zum Grunde, wenn dieselben"
-41,3967,run,held,rubric,1.0,61,61,Euer Durchlaucht können Sich daher auch und zwar von Johanni,"d. J. an, lediglich, alles alleiniger Herr, und Eigenthümer seine"
-41,3998,run,held,short_line,0.02,1,61,B,nung des Fisci bewirthschaften könnten. Verschiedene dieser
-41,4043,break,high,short_line,0.57,34,60,"zu legen, in welcher ich ersterbe.",Euer Durchlaucht
-41,4044,break,held,short_line+column,0.27,16,60,Euer Durchlaucht,gantz gehorsamster Diener
-41,4045,run,held,short_line+column,0.42,25,60,gantz gehorsamster Diener,Hoym
-41,4046,break,held,short_line+column,0.07,4,60,Hoym,Breslau den 3ten Octobr.
-41,4047,run,held,short_line,0.4,24,60,Breslau den 3ten Octobr.,1797.
-41,4049,break,held,page_end,0.08,5,60,1797.,Daß vorausstehende Abschrift mit dem Original durchge¬
-41,4053,break,high,short_line,0.37,11,30,attestiret.,Breslau den 12ten Januar 1801.
-42,4061,break,high,short_line,0.28,13,46,Preußen p. p.,"Unsere gnädigen Gruß und geneigten Willen zuvor, Hoch¬"
-42,4071,break,high,short_line,0.43,20,46,den 28. Decbr: 1798.,Königl. Süd preußl. Regierung.
-42,4072,break,high,short_line,0.65,30,46,Königl. Süd preußl. Regierung.,Meuser[?]
-42,4073,break,high,short_line+column,0.2,9,46,Meuser[?],An
-42,4074,run,held,short_line+column,0.04,2,46,An,des Fürsten von Hohen¬
-42,4076,run,held,short_line+column,0.35,16,46,lohe Ingelfingen,p. p. Lucas
-43,4080,break,held,short_line+column,0.11,5,47,Copia,pr. d. 9ten Januar 1799
-43,4100,break,high,short_line+column,0.23,11,47,Danckelmann,Enge[r?]
-43,4101,break,high,short_line+column,0.17,8,47,Enge[r?],An
-43,4102,run,held,short_line+column,0.04,2,47,An,des Fürsten von Hohenlohe
-44,4109,break,high,short_line,0.4,17,42,von Preußen p. p.,Unsere Königliche Gnade und geneigten Willen
-44,4113,run,held,rubric,1.05,44,42,Fisci contra von Prusimski unterm 31. Januar,c. eingereichtes Gesuch wegen eine beglaubten
-44,4129,break,high,short_line,0.12,5,42,1799.,Danckelmann[?]
-44,4130,break,high,short_line+column,0.33,14,42,Danckelmann[?],An
-44,4131,run,held,short_line+column,0.05,2,42,An,des Fürsten von Hohenlohe
-44,4133,break,high,short_line+column,0.45,19,42,Ingelfingen Liebden,Enge[r?]
+41,3953,run,review,short_line,0.21,13,61,geruhet haben,"Bloßer Mißverstand liegt zum Grunde, wenn dieselben"
+41,3967,break,high,rubric,1.0,61,61,Euer Durchlaucht können Sich daher auch und zwar von Johanni,"d. J. an, lediglich, als alleiniger Herr, und Eigenthümer sämmt¬"
+41,4042,break,high,short_line,0.57,34,60,"zu legen, in welcher ich ersterbe.",Euer Durchlaucht
+41,4043,break,held,short_line+column,0.27,16,60,Euer Durchlaucht,gantz gehorsamster Diener
+41,4044,run,held,short_line+column,0.42,25,60,gantz gehorsamster Diener,Hoym
+41,4045,break,held,short_line+column,0.07,4,60,Hoym,Breslau den 3ten Octobr.
+41,4046,run,held,short_line,0.4,24,60,Breslau den 3ten Octobr.,1797.
+41,4048,break,held,page_end,0.08,5,60,1797.,Daß vorausstehende Abschrift mit dem Original durchge¬
+41,4052,break,high,short_line,0.37,11,30,attestiret.,Breslau den 12ten Januar 1801.
+42,4060,break,high,short_line,0.28,13,46,Preußen p. p.,"Unsern gnädigen Gruß und geneigten Willen zuvor, Hoch¬"
+42,4070,break,high,short_line,0.43,20,46,den 28. Decbr: 1798.,Königl. Süd preußl. Regierung.
+42,4071,break,high,short_line,0.65,30,46,Königl. Süd preußl. Regierung.,Meuser[?]
+42,4072,break,high,short_line+column,0.2,9,46,Meuser[?],An
+42,4073,run,held,short_line+column,0.04,2,46,An,des Fürsten von Hohen¬
+42,4075,run,review,short_line+column,0.35,16,46,lohe Ingelfingen,p: C. Lucas alhier.
+43,4079,break,held,short_line+column,0.11,5,47,Copia,pr. d. 9ten Januar 1799
+43,4099,break,high,short_line+column,0.23,11,47,Danckelmann,Enge[r?]
+43,4100,break,high,short_line+column,0.17,8,47,Enge[r?],An
+43,4101,run,held,short_line+column,0.04,2,47,An,des Fürsten von Hohenlohe
+44,4106,break,high,short_line,0.48,20,42,pr. d. 20t Febr. 99.,von Gottes Gnaden Friedrich Wilhelm Koenig
+44,4108,break,high,short_line,0.4,17,42,von Preußen p. p.,Unsere Königliche Gnade und geneigten Willen
+44,4112,break,high,rubric,1.05,44,42,Fisci contra von Prusimski unterm 31. Januar,c. eingereichte Gesuch wegen eine beglaubten
+44,4128,break,high,short_line,0.12,5,42,1799.,Danckelmann[?]
+44,4129,break,high,short_line+column,0.33,14,42,Danckelmann[?],An
+44,4130,run,held,short_line+column,0.05,2,42,An,des Fürsten von Hohenlohe
+44,4132,break,high,short_line+column,0.45,19,42,Ingelfingen Liebden,Enge[r?]
 38,3784,run,held,hand,0,0,0,Posen den 25. Januar,1802
