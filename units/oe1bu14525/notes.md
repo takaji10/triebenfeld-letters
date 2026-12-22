@@ -260,3 +260,7 @@ clerk's own, often far from the edition's forms, and differ between the two list
 left in the edition's spelling, as in documents 1 to 4; "Tarmowo" and "Betschen" were corrected, being the page's
 reading and the form of the other copies. "Prusimski" (page "Pruszinski") and "Sonnabend" (page perhaps
 "Sonnabentz") stand as the editor standardised them.
+
+**Document 6** (the same day): 16 lines corrected, two places of the English. Left in the edition's spelling:
+the village names of the list (page "Stalun", "Siwiecin" perhaps). "und Unserm" (perhaps "Unsern"),
+"hochgebohren" and "daß sie weder" (very faint) stand.

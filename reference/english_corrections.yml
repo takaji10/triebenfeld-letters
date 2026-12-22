@@ -1047,3 +1047,6 @@ corrections:
 - {pad: oe1bu14525-002, page: 2, find: "Judicially secured debts and other real obligations.", replace: "II. Judicially secured debts and other real obligations.", why: "the heading is numbered II on the page"}
 - {pad: oe1bu14525-002, page: 2, find: "A protestation pro salvando", replace: "2. A protestation pro salvando", why: "the entry is numbered 2 in the margin"}
 - {pad: oe1bu14525-004, page: 2, find: "been exercised or may lawfully", replace: "been exercised and may lawfully", why: "ausgeübet worden, und recht mäßig: the scan has und"}
+# Oe 1 Bü 14525, the scan check of 2026-12-22, document 6.
+- {pad: oe1bu14525-006, page: 1, find: "by the instrument of the 19th of June,", replace: "by the instrument of the 19th of June of this year,", why: "vom 19ten Juny d. J.: the scan has d. J."}
+- {pad: oe1bu14525-006, page: 1, find: "Karezin[uncertain: Karezin]", replace: "Karezin", why: "the scan reads Karezin plainly"}
