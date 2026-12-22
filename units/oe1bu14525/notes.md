@@ -245,3 +245,7 @@ line numbers of the line-break and paragraph records stay.
 Seen on the pages and not yet in the transcription: "2398." and a three-line fee note at the foot of
 0006_a1 (abbreviations not settled), "2680." at the foot of 0007_a2, and the catchwords of documents
 1 and 2 (removed in September; the later rule keeps catchwords). "Schleyer[?]" keeps its mark.
+
+**Document 3** (the same day): 9 lines corrected; no change to the English. Names and places left in the
+edition's spelling as above (also "Friederich" for Friedrich, "Sied-" for "Süd-", unsure). The catchword at
+the foot of the first page is torn.

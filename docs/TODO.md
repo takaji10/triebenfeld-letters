@@ -222,10 +222,10 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The scan check
 
-- [ ] **Go on with the scan check of Oe 1 Bü 14525 (documents 3 to 44)** (`t1011-scan-check-oe1bu14525`, claude). The transcription of Oe 1 Bü 14525, the royal grants of estates to the Prince of
+- [ ] **Go on with the scan check of Oe 1 Bü 14525 (documents 4 to 44)** (`t1011-scan-check-oe1bu14525`, claude). The transcription of Oe 1 Bü 14525, the royal grants of estates to the Prince of
       Hohenlohe-Ingelfingen, had never been compared word by word with the pages.
-      Documents 1 and 2 are done (18 lines corrected, not published). Claude is to read
-      documents 3 to 44 the same way when you say so. Also open in documents 1 and 2:
+      Documents 1 to 3 are done (27 lines corrected, not published). Claude is to read
+      documents 4 to 44 the same way when you say so. Also open in documents 1 and 2:
       the numbers 2398 and 2680 and a fee note at the foot of two pages, and the
       catchwords, are not yet in the transcription.
 
