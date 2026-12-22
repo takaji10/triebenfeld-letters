@@ -25760,7 +25760,7 @@
  {
   "entity": "posen",
   "display": "Poznań (Posen)",
-  "count": 202,
+  "count": 201,
   "documents": [
    "agad118501169-1",
    "app5314550221-2",
@@ -26916,15 +26916,6 @@
     "scan": "I_HA_Rep_7_C_Nr_3132_0016_a2-L9_01.jpg",
     "line": 382,
     "doc_line": 4
-   },
-   {
-    "uid": "oe1bu14525-26",
-    "surface": "Posen",
-    "page": 1,
-    "page_id": "0117_b",
-    "scan": "Oe_1_Bu_14525_0117_b-L26_01.jpg",
-    "line": 3360,
-    "doc_line": 1
    },
    {
     "uid": "oe1bu14525-26",
@@ -38095,7 +38086,7 @@
  {
   "entity": "szetlewek",
   "display": "Szetlewek",
-  "count": 108,
+  "count": 109,
   "documents": [
    "adwl85-2",
    "agad1169011745-1",
@@ -38759,6 +38750,15 @@
     "scan": "Oe_1_Bu_14525_0092_a2-L23_02.jpg",
     "line": 2966,
     "doc_line": 27
+   },
+   {
+    "uid": "oe1bu14525-23",
+    "surface": "Szetlewek",
+    "page": 5,
+    "page_id": "0094_a1",
+    "scan": "Oe_1_Bu_14525_0094_a1-L23_05.jpg",
+    "line": 3069,
+    "doc_line": 127
    },
    {
     "uid": "oe1bu14525-23",

@@ -22,7 +22,7 @@
  "recipient": "",
  "line_start": 3207,
  "line_end": 3216,
- "uncertainty_count": 6,
+ "uncertainty_count": 3,
  "has_damage": 0,
  "rough_transcription": 0,
  "language": "de",
@@ -34,8 +34,8 @@
  "is_missing": 0,
  "n_lines": 8,
  "n_pages": 1,
- "text": "Supplet zu inliegender\nVormahl des v. Laski[?]\np. s ir[?] [?]itsats Melzer\nvom 18ten April 1803\nin Sel[?]\noder\nweg Vater bleib des Erbpacht Contracts\nBatkowo w[?] Suipi[?]",
- "text_reading": "Supplet zu inliegender Vormahl des v. Laski[?] p. s ir[?] [?]itsats Melzer vom 18ten April 1803 in Sel[?] oder weg Vater bleib des Erbpacht Contracts Batkowo w[?] Suipi[?]",
+ "text": "Supplet zu inliegender\nVollmacht des v. Zurski[?]\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub[?]\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
+ "text_reading": "Supplet zu inliegender Vollmacht des v. Zurski[?] [?] Justitzraths Melzer vom 18ten April 1803 in Sub[?] wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi",
  "pages": [
   {
    "page": 1,
@@ -43,11 +43,11 @@
    "line_start": 3209,
    "line_end": 3216,
    "n_lines": 8,
-   "diplomatic": "Supplet zu inliegender\nVormahl des v. Laski[?]\np. s ir[?] [?]itsats Melzer\nvom 18ten April 1803\nin Sel[?]\noder\nweg Vater bleib des Erbpacht Contracts\nBatkowo w[?] Suipi[?]",
-   "transcription": "Supplet zu inliegender\nVormahl des v. Laski[?]\np. s ir[?] [?]itsats Melzer\nvom 18ten April 1803\nin Sel[?]\noder\nweg Vater bleib des Erbpacht Contracts\nBatkowo w[?] Suipi[?]",
-   "reading": "Supplet zu inliegender Vormahl des v. Laski[?] p. s ir[?] [?]itsats Melzer vom 18ten April 1803 in Sel[?] oder weg Vater bleib des Erbpacht Contracts Batkowo w[?] Suipi[?]",
+   "diplomatic": "Supplet zu inliegender\nVollmacht des v. Zurski[?]\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub[?]\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
+   "transcription": "Supplet zu inliegender\nVollmacht des v. Zurski[?]\n[?] Justitzraths Melzer\nvom 18ten April 1803\nin Sub[?]\nwegen Verlautbarung des Erbpacht Contracts\nüber\nBatkowo u. Slupi",
+   "reading": "Supplet zu inliegender Vollmacht des v. Zurski[?] [?] Justitzraths Melzer vom 18ten April 1803 in Sub[?] wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi",
    "paragraphs": [
-    "Supplet zu inliegender Vormahl des v. Laski[?] p. s ir[?] [?]itsats Melzer vom 18ten April 1803 in Sel[?] oder weg Vater bleib des Erbpacht Contracts Batkowo w[?] Suipi[?]"
+    "Supplet zu inliegender Vollmacht des v. Zurski[?] [?] Justitzraths Melzer vom 18ten April 1803 in Sub[?] wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi"
    ],
    "sideways_lines": [],
    "sideways_paragraphs": [],
@@ -154,7 +154,7 @@
   }
  ],
  "text_english": "Supplement to the enclosed [uncertain: Vormahl] of von Laski [uncertain: Laski] p. s [uncertain: ir] [illegible]itsats Melzer of the 18th April 1803 in Sel[illegible] or on account of the father remains of the hereditary lease contract Bątkowo w[illegible] Suipi[illegible]",
- "summary_en": "A short supplement, for the most part not read. What can be made out is the name Melzer, the date 18 April 1803 and a hereditary-lease contract for Bątkowo.",
- "summary_de": "Ein kurzer Vermerk, großenteils nicht gelesen. Erkennbar sind der Name Melzer, das Datum 18. April 1803 und ein Erbpachtkontrakt über Bątkowo.",
+ "summary_en": "A supplement to an enclosed power of attorney. It names a von Zurski (the reading of the name is uncertain) and Justice Councillor Melzer, is dated 18 April 1803, and concerns the formal registration of the hereditary-lease contract over Bątkowo and Slupi.",
+ "summary_de": "Ein Nachtrag zu einer beiliegenden Vollmacht. Er nennt einen v. Zurski (der Name ist unsicher gelesen) und den Justizrat Melzer, trägt das Datum 18. April 1803 und betrifft die Verlautbarung des Erbpachtkontrakts über Bątkowo und Slupi.",
  "reading": {}
 }

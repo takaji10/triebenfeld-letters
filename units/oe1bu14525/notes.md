@@ -327,3 +327,17 @@ Brandenburg", "für Uns und Unserer Nachkommen" and "höchst eigenhändig". Left
 of document 21 (the page has "Die" in the parallel certificate), "diesem Anlehe", "prae residuo" where
 the page may have "pro", "Koniner District" (perhaps "Kammer District"), "Schenck", "Tituli" (perhaps
 "Titulis"). Not transcribed: catchwords, stamps and the fee notes.
+
+**Documents 23 to 28** (2026-12-23, 28 pages): 74 lines corrected. In the Szetlewek valuation (23) the
+total area is 1724 Morgen **2** Ruten (not 22), the land was graded by two sworn "Boniteurs" (not
+"Bautners"), and "nun" was missing before "auf die vorbeschriebene Fläche". The note of document 24
+was largely misread: it is a "Supplet zu inliegender Vollmacht" naming v. Zurski (uncertain) and
+Justizrath Melzer, "wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi"; its summary
+is written again. In the mortgage certificate of Pszczew (25) the Chamber's attestation is of **14**
+(not 4) January 1803, a "4" (groschen) was missing from the sum of 100 Rthl, and the certificate is
+dated **9** (not 29) August 1803. In 26 "praes. d. 4ten August 1803" had been read as "Posen".
+Left as before: the names ("Szettlewek"; "Grabiniec"/"Hrabiniec" and "Swiniki" where the text has
+"Grabienice" and "Świątniki"; "Glenk"; "Durmowo"; "Pomcher", which may be "Pomicker"). Not
+transcribed: catchwords, stamps, the fee list and the number 5833 on the margin of document 25's last
+page, the fee note "Tx 18 ggl." and the number 3985 in document 27, the number 5573 and a signature
+beside the seal at the end of document 23 (not read with confidence).

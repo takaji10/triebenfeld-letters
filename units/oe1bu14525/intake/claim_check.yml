@@ -218,8 +218,9 @@ oe1bu14525-023:
 - {claim: "nach Abzug des Inventars, das dem Pächter gehört, wird der Wert auf 31171 Rthl 23 gg 4 d festgesetzt", verdict: supported, where: "davon müßen jedoch dermalen wegen des fehlenden Inventarii welches dem Pächter gehört decourtirt werden ... der jetzige Werth des Guts Szetlewek ist also 31171 rt 23 gg 4 d"}
 
 oe1bu14525-024:
-- {claim: "ein kurzer Vermerk, großenteils nicht gelesen", verdict: supported, where: "28 words, most of them marked [?]"}
-- {claim: "erkennbar sind der Name Melzer, das Datum 18. April 1803 und ein Erbpachtkontrakt über Bątkowo", verdict: supported, where: "Melzer vom 18ten April 1803 ... des Erbpacht Contracts Batkowo"}
+- {claim: "ein Nachtrag zu einer beiliegenden Vollmacht", verdict: supported, where: "Supplet zu inliegender Vollmacht"}
+- {claim: "genannt sind v. Zurski (unsicher) und der Justizrat Melzer, Datum 18. April 1803", verdict: supported, where: "Vollmacht des v. Zurski[?] ... Justitzraths Melzer vom 18ten April 1803"}
+- {claim: "betrifft die Verlautbarung des Erbpachtkontrakts über Bątkowo und Slupi", verdict: supported, where: "wegen Verlautbarung des Erbpacht Contracts über Batkowo u. Slupi"}
 
 oe1bu14525-025:
 - {claim: "notariell beglaubigte Abschrift eines Hypothekenscheins der Regierung zu Poznań über die Herrschaft Pszczew", verdict: supported, where: "Hypotheken Schein ... über die im Posenschen Districte gelegene Herrschaft Pszczew oder Betsche; Gegeben Posen d 29ten August 1803; daß vorstehende Abschrift mit dem ... Original Hypothequen Scheine völlig gleichlautende befunden ... Johann Jacob Wünster ... Notarius publ."}

@@ -1108,3 +1108,23 @@ corrections:
 - {pad: oe1bu14525-021, page: 8, find: "22 Feb. [uncertain: gr.]", replace: "22 good groschen", why: "a Polish fee note, \"22. dobr. gr.\""}
 - {pad: oe1bu14525-021, page: 8, find: "[uncertain: Oberhof mundschmuck (possibly Oberhofmundschenk, Chief Cupbearer of the Court)]", replace: "the Chief Court Cupbearer (Oberhofmundschenk)", why: "the page has \"mundschenk\""}
 - {pad: oe1bu14525-022, page: 10, find: "Husarzewech[uncertain: Husarzewech]", replace: "Huzarzewski", why: "read on the page"}
+# Oe 1 Bü 14525, the scan check of 2026-12-23, documents 23 to 28.
+- {pad: oe1bu14525-023, page: 3, find: "two sworn [uncertain: Bautners]", replace: "two sworn land appraisers", why: "the page has \"Boniteurs\""}
+- {pad: oe1bu14525-023, page: 3, find: "1st [uncertain: Ex.] soil", replace: "1st class soil", why: "the page has \"1te Cl.\""}
+- {pad: oe1bu14525-023, page: 4, find: "in sum 1,724 M 22 R", replace: "in sum 1,724 M 2 R", why: "the page has 2 R"}
+- {pad: oe1bu14525-023, page: 4, find: "the [uncertain: Ruß] originally belongs", replace: "the remainder originally belongs", why: "the page has \"der Rest\""}
+- {pad: oe1bu14525-023, page: 4, find: "above described there are founded", replace: "above described there are now founded", why: "\"Es sind nun\""}
+- {pad: oe1bu14525-023, page: 11, find: "valuation prescribed above", replace: "valuation described above", why: "the page has \"vorbeschriebene\""}
+- {pad: oe1bu14525-023, page: 11, find: "of the [text lost] estate of", replace: "of the noble estate of", why: "the page has \"von dem ad¬lichen\""}
+- {pad: oe1bu14525-024, page: 1, find: "of von Laski [uncertain: Laski] p. s [uncertain: ir] [illegible]itsats Melzer", replace: "of von Zurski [uncertain: Zurski] [illegible] Justice Councillor Melzer", why: "read on the page"}
+- {pad: oe1bu14525-024, page: 1, find: "enclosed [uncertain: Vormahl]", replace: "enclosed power of attorney", why: "the page has \"Vollmacht\""}
+- {pad: oe1bu14525-024, page: 1, find: "in Sel[illegible] or on account of the father remains of the hereditary lease contract Bątkowo w[illegible] Suipi[illegible]", replace: "in Sub [uncertain: Sub] on account of the registration of the hereditary lease contract over Bątkowo and Slupi", why: "the page has \"wegen Verlautbarung ... über ... u. Slupi\""}
+- {pad: oe1bu14525-025, page: 2, find: "of the 4th of January 1803", replace: "of the 14th of January 1803", why: "the page has 14ten"}
+- {pad: oe1bu14525-025, page: 2, find: "together with those 100 Rthl, 11 1/10 d", replace: "together with those 100 Rthl 4 Groschen 11 1/10 d", why: "the figure 4 was missing"}
+- {pad: oe1bu14525-025, page: 4, find: "of the same month and [illegible]", replace: "of the same month and year", why: "the page has \"m. et. a.\""}
+- {pad: oe1bu14525-025, page: 4, find: "the interest, damages and [uncertain: otherwise]", replace: "the interest, damages and costs", why: "the page has \"Kosten\""}
+- {pad: oe1bu14525-025, page: 4, find: "only [uncertain: if] either", replace: "only if either", why: "the word is certain"}
+- {pad: oe1bu14525-025, page: 5, find: "Given at Poznań the 29th of August 1803", replace: "Given at Poznań the 9th of August 1803", why: "the page has \"d 9ten\""}
+- {pad: oe1bu14525-025, page: 5, find: "of the [uncertain: Boes] Obligations Department", replace: "of the department of the Wrocław Higher Court Government", why: "the page has \"des Bresl: OAReg: Departements\""}
+- {pad: oe1bu14525-026, page: 1, find: "Poznań[uncertain] the 4th of August 1803.", replace: "Presented the 4th of August 1803.", why: "the note is \"praes.\""}
+- {pad: oe1bu14525-026, page: 1, find: "Braudhan[uncertain]", replace: "v Braunschweig [uncertain]", why: "read on the page"}

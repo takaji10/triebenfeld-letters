@@ -288,7 +288,6 @@
 21,2595,run,held,rubric,1.06,35,33,Vorstehend sub intabulirten dreimal,"30,000 Rthl beisammen 90,000 Rth. ist"
 21,2608,run,held,rubric,0.94,31,33,cum prioritate prae residuo den,"25,600 Rthl mit voller Würkung"
 21,2610,run,held,rubric,0.85,28,33,"abgetreten, durch die unterm",8. September 1805 vor einem Nota¬
-21,2615,break,high,rubric,0.85,28,33,decreti d 10ten ejusdem ein¬,22. dobr. gr.
 21,2617,break,high,rubric+short_line,0.45,18,40,eingetragen worden,"3., Eine protestation wegen eines Capitals"
 21,2641,break,high,short_line+column,0.25,10,40,Kaliskiego,Dierschlag
 22,2645,break,held,short_line,0.17,5,29,Copia,Wir Friedrich Wilhelm von Gottes Gnaden
@@ -320,24 +319,24 @@
 22,2933,break,held,short_line,0.32,8,25,in fidem,Trąbczyn den 4. Octobr
 22,2935,break,high,short_line+column,0.16,4,25,1804,Schenck
 22,2936,run,held,short_line+column,0.28,7,25,Schenck,Justiz BgMgstr
-23,2946,break,high,short_line,0.41,14,34,folget lautet:,Instrumentum taxationis
-23,2947,run,held,short_line+column,0.67,23,34,Instrumentum taxationis,von
-23,2948,run,held,short_line,0.09,3,34,von,"dem, dem regierenden Herrn Fürsten zu"
-23,2955,run,held,short_line+column,0.14,5,34,Güthe,Szetlewek.
-23,2956,break,high,short_line,0.29,10,34,Szetlewek.,Ist im rectificirten Capitals werth
-23,2960,break,high,short_line,0.38,13,34,culo richtig.,Cretius
-23,2961,run,held,short_line+column,0.2,7,34,Cretius,Regierungs Calculator.
-23,2963,break,high,page_end,0.64,22,34,Regierungs Calculator.,Das in der Provinz Südpreußen im Depar¬
+23,2946,break,high,short_line,0.4,14,35,folget lautet:,Instrumentum taxationis
+23,2947,run,held,short_line+column,0.66,23,35,Instrumentum taxationis,von
+23,2948,run,held,short_line,0.09,3,35,von,"dem, dem regierenden Herrn Fürsten zu"
+23,2955,run,held,short_line+column,0.14,5,35,Guthe,Szetlewek.
+23,2956,break,high,short_line,0.29,10,35,Szetlewek.,Ist im rectificirten Capitals werth
+23,2960,break,high,short_line,0.37,13,35,culo richtig.,Cretius
+23,2961,run,held,short_line+column,0.2,7,35,Cretius,Regierungs Calculator.
+23,2963,break,high,page_end,0.63,22,35,Regierungs Calculator.,Das in der Provinz Südpreußen im Depar¬
 23,2995,break,high,rubric,1.13,34,30,dem Bonitirungs Register enthalten,I. die herrschftl. Grundstücke
-23,2996,break,high,rubric,1.0,30,30,I. die herrschftl. Grundstücke,"1., An Acker, a zur 1ten Ex. Boden dessen Bestand"
+23,2996,break,high,rubric,1.0,30,30,I. die herrschftl. Grundstücke,"1., An Acker, a zur 1te Cl. Boden dessen Bestand"
 23,3002,break,high,rubric,0.87,26,30,Hafer säen kann 239 M 39 R,"b., zur 2te Classe. Boden der"
-23,3009,break,high,rubric,0.7,21,30,saen kann 277 M 140 R,"c., zur 3te Classe Boden der in"
-23,3014,run,held,short_line+column,0.67,20,30,Haafer gesant werden,kann 40 M 78 R
-23,3018,break,high,rubric,0.75,18,24,Transp. 557 M 77 R,"2., an zweischürigen am Flusse lie¬"
+23,3009,break,high,rubric,0.7,21,30,säen kann 277 M 140 R,"c., zur 3te Classe Boden der in"
+23,3014,run,held,short_line+column,0.67,20,30,Haafer gesäet werden,kann 40 M 78 R
+23,3018,break,high,rubric,0.75,18,24,Transp. 557 M 77 R,"2., an 2schnittigen am Flusse lie¬"
 23,3020,break,high,rubric,1.04,25,24,genden Wiesen 109 M 117 R,"3., an hoher Hüthung 76 M 50 R"
-23,3021,break,high,rubric,1.25,30,24,"3., an hoher Hüthung 76 M 50 R","4., an Garthen"
-23,3022,break,high,rubric,0.58,14,24,"4., an Garthen","a., Obstgarthe 6 M 56 R."
-23,3023,break,high,rubric,1.0,24,24,"a., Obstgarthe 6 M 56 R.","b., Hopfen 5 M 29 R"
+23,3021,break,high,rubric,1.25,30,24,"3., an hoher Hüthung 76 M 50 R","4., an Gärthen"
+23,3022,break,high,rubric,0.58,14,24,"4., an Gärthen","a., Obstgärthe 6 M 56 R."
+23,3023,break,high,rubric,1.0,24,24,"a., Obstgärthe 6 M 56 R.","b., Hopfen 5 M 29 R"
 23,3024,break,high,rubric,0.79,19,24,"b., Hopfen 5 M 29 R","c., Küchen 8 M 14 R"
 23,3026,break,high,rubric,0.46,11,24,= 19 M 99 R,"5., an Kiehnenwälder 300 M 167 R"
 23,3027,break,high,rubric,1.33,32,24,"5., an Kiehnenwälder 300 M 167 R","6., an Teichen 50 M 168 R"
@@ -345,18 +344,18 @@
 23,3030,break,high,rubric,0.58,14,24,= 1204 M 142 R,II. die bäuerlichen Grundstücke
 23,3031,break,high,rubric,1.29,31,24,II. die bäuerlichen Grundstücke,"1., an Acker 393 M 167 R"
 23,3032,break,high,rubric,1.0,24,24,"1., an Acker 393 M 167 R","2., an wiesen 97 M 63 R"
-23,3033,break,high,rubric,0.96,23,24,"2., an wiesen 97 M 63 R","3., an Garthen 27 M 170 R"
-23,3041,break,high,short_line,0.29,7,24,werden.,Es sind auf die vorbeschrie¬
-23,3044,break,high,rubric,0.83,20,24,bene Flache fundirt.,"1., das herrschaftl. Vorwerk"
-23,3045,break,high,rubric,0.77,28,36,"1., das herrschaftl. Vorwerk","2., 3 Kmieci (Ganz Hüfner)"
-23,3046,break,high,rubric,0.71,26,36,"2., 3 Kmieci (Ganz Hüfner)","3., 5 Chalupnici Halbhüfner"
-23,3047,break,high,rubric,0.74,27,36,"3., 5 Chalupnici Halbhüfner","4., 9 Komornice (Einlieger)"
-23,3048,break,high,rubric,0.74,27,36,"4., 9 Komornice (Einlieger)","5., 1 Krug"
-23,3049,break,high,rubric,0.27,10,36,"5., 1 Krug","6., 1 Schmiede"
-23,3050,break,high,rubric,0.38,14,36,"6., 1 Schmiede","7., 1 Schäfer"
+23,3033,break,high,rubric,0.96,23,24,"2., an wiesen 97 M 63 R","3., an Gärthen 27 M 170 R"
+23,3041,break,high,short_line,0.29,7,24,werden.,Es sind nun auf die vorbeschrie¬
+23,3044,break,high,rubric,0.83,20,24,bene Fläche fundirt.,"1., das herrschaftl. Vorwerk"
+23,3045,break,high,rubric,0.78,28,36,"1., das herrschaftl. Vorwerk","2., 3 Kmieci (Ganz Hüfner)"
+23,3046,break,high,rubric,0.72,26,36,"2., 3 Kmieci (Ganz Hüfner)","3., 5 Chalupnici Halbhüfner"
+23,3047,break,high,rubric,0.75,27,36,"3., 5 Chalupnici Halbhüfner","4., 9 Komornice (Einlieger)"
+23,3048,break,high,rubric,0.75,27,36,"4., 9 Komornice (Einlieger)","5., 1 Krug"
+23,3049,break,high,rubric,0.28,10,36,"5., 1 Krug","6., 1 Schmiede"
+23,3050,break,high,rubric,0.39,14,36,"6., 1 Schmiede","7., 1 Schäfer"
 23,3051,break,high,rubric,0.36,13,36,"7., 1 Schäfer","8., 1 Hirthe"
 23,3052,break,high,rubric,0.33,12,36,"8., 1 Hirthe","9., 1 Ansiedler"
-23,3053,break,high,rubric,0.41,15,36,"9., 1 Ansiedler","10., 1 waßermahlmühlen"
+23,3053,break,high,rubric,0.42,15,36,"9., 1 Ansiedler","10., 1 waßermahlmühle"
 23,3082,break,high,short_line,0.32,11,34,verpachtet.,diese Pacht wird bezalt
 23,3083,break,high,rubric,0.68,23,34,diese Pacht wird bezalt,"a, mit 2/3 zu Joh: praenumerando f"
 23,3085,break,high,rubric,0.74,25,34,5200 fl a 5 pc. = 260 fl.,"b, mit 1/3 zu weynachten prae¬"
@@ -378,12 +377,12 @@
 23,3122,run,held,short_line+column,0.28,5,18,34803,15
 23,3123,break,high,rubric+short_line,0.11,2,18,15,4.
 23,3127,break,high,rubric,1.83,33,18,Pächter gehört decourtirt werden.,1.
-23,3129,break,high,rubric,1.06,19,18,An Vieh Inventarium,a. 30 Kuhe a 10 rtr. = 300 rt
-23,3130,break,high,rubric,1.61,29,18,a. 30 Kuhe a 10 rtr. = 300 rt,b. 30 Stk. Jungvieh a 6 rtt. = 180 rt
+23,3129,break,high,rubric,1.06,19,18,An Vieh Inventarium,a. 30 Kühe a 10 rtr. = 300 rt
+23,3130,break,high,rubric,1.61,29,18,a. 30 Kühe a 10 rtr. = 300 rt,b. 30 Stk. Jungvieh a 6 rtt. = 180 rt
 23,3131,break,high,rubric,2.06,37,18,b. 30 Stk. Jungvieh a 6 rtt. = 180 rt,c. 500 Stk. Schaafe a 1 1/3 rc. = 666 rt 16 gg
 23,3132,break,high,rubric,2.56,46,18,c. 500 Stk. Schaafe a 1 1/3 rc. = 666 rt 16 gg,d. zu Schweinen und Feder Vieh 25 rt
 23,3134,break,high,rubric,0.83,15,18,= 1171 rt 16 gg,2.
-23,3136,break,high,rubric,1.89,34,18,zu Propinations Gerathen = 1500 rt,3.
+23,3136,break,high,rubric,1.89,34,18,zu Propinations Geräthen = 1500 rt,3.
 23,3138,break,high,rubric,1.83,33,18,40 Stöcke Bienen a 4 rc. = 160 rt,4.
 23,3141,break,high,short_line,0.28,5,18,3631.,16
 23,3142,break,held,short_line,0.11,2,18,16,der jetzige Werth des Guts Szetlewek
@@ -397,12 +396,12 @@
 23,3178,run,held,short_line,0.05,1,22,D,Ziegeley Anschlag
 23,3180,run,held,short_line,0.14,3,22,von,dem im Koniner Kreise und im Kirch¬
 23,3186,break,high,short_line,0.45,10,22,Szetlewek.,Ist im rectificirten
-23,3191,break,high,page_end,0.36,8,22,Cretius.,und haben wir vorzuschriebene Taxe
+23,3191,break,high,page_end,0.36,8,22,Cretius.,und haben wir vorbeschriebene Taxe
 23,3200,break,held,short_line,0.37,10,27,May 180[?],Gerichtliche Ausfer[...]
 23,3205,break,held,short_line+column,0.44,12,27,Stempel 6 gg,Cop. 2 rtlr
 23,3206,break,held,short_line+column,0.41,11,27,Cop. 2 rtlr,Schlegel
-24,3214,run,held,short_line+column,0.41,9,22,in Sel[?],oder
-24,3215,run,held,short_line,0.18,4,22,oder,weg Vater bleib des Erbpacht Contracts
+24,3214,run,review,short_line,0.41,9,22,in Sub[?],wegen Verlautbarung des Erbpacht Contracts
+24,3216,run,review,short_line,0.18,4,22,über,Batkowo u. Slupi
 25,3225,run,review,short_line+column,0.62,15,24,Dem Dorfe Stoki,Dem Dorfe Lowin
 25,3226,run,held,short_line+column,0.62,15,24,Dem Dorfe Lowin,Dem Dorfe Głażewo
 25,3227,run,held,short_line+column,0.71,17,24,Dem Dorfe Głażewo,Dem Dorfe Dormowo
@@ -420,7 +419,7 @@
 25,3266,break,high,rubric,0.95,61,64,vigore Decreti vom 17ten Januar 1803. eingetragen worden sin,"II. Gerichtlich versicherte Schulden, und andere Real Verbind¬"
 25,3268,break,high,rubric+short_line,0.17,11,64,lichkeiten.,"1., ist gelöscht"
 25,3269,break,high,rubric,0.25,16,64,"1., ist gelöscht","2. 48000 rtl. geschrieben Acht und Vierzig Tausend Thaler Courant, wel"
-25,3279,break,high,rubric+short_line,0.68,47,70,von 17ten Januar 1803. eingetragen worden sind.,"3., 2000 rtl. i. e. Zwey tausend Thaler in Courant, nach dem Münzfuße "
+25,3279,break,high,rubric+short_line,0.68,47,70,vom 17ten Januar 1803. eingetragen worden sind.,"3., 2000 rtl. i. e. Zwey tausend Thaler in Courant, nach dem Münzfuße "
 25,3288,break,high,rubric+short_line,0.17,12,70,worden sind.,"4., 5000 rtl geschrieben Fünftausend Thaler preußisch Courant nach dem"
 25,3303,break,high,rubric,1.04,74,71,de praesentato d 2ten July 1803. vigore Decreti vom 11ten ej,"5., 5000 rth. geschrieben Fünftausend Reichsthaler Courant, nach den M"
 25,3317,break,high,rubric,0.86,61,71,tato d 2ten July 1803. vigore Decreti vom 11ten ej. m. et. a,"6., 5000 rtl. geschrieben Fünftausend Reichsthaler Courant nach dem Mü"
@@ -430,11 +429,12 @@
 25,3347,break,held,short_line,0.49,20,41,Pszczew oder Betsche,daß vorstehende Abschrift mit dem mir
 25,3352,break,high,salutation,1.12,46,41,habe ich hierdurch in fidem attestiren sollen.,So geschehen Breslau d. 8. Decembr. 1803
 25,3354,run,held,short_line+column,0.49,20,41,Johann Jacob Wünster,Königl. Hof und Criminal
-25,3356,run,held,short_line,0.68,28,41,auch Justiz Commissions-Rath,und Notarius publ. des Boes[?]
-26,3361,break,high,short_line,0.71,30,42,Posen[?] den 4ten August 1803.,"von Gottes Gnaden Friedrich Wilhelm, König"
+25,3356,run,review,short_line+column,0.68,28,41,auch Justiz Commissions-Rath,und Notarius publ. des Bresl:
+25,3357,break,high,short_line,0.71,29,41,und Notarius publ. des Bresl:,OAReg: Departements
+26,3361,break,high,short_line,0.64,27,42,praes. d. 4ten August 1803.,"von Gottes Gnaden Friedrich Wilhelm, König"
 26,3363,break,high,short_line,0.43,18,42,von Preussen p. p.,Unsere Königliche Gnade und Freundschaft zuvor
 26,3382,break,high,short_line,0.38,16,42,11ten July 1803.,Königliche Südpreußl. Regierung.
-26,3384,break,high,short_line+column,0.26,11,42,Braudhan[?],An
+26,3384,break,high,short_line+column,0.4,17,42,v Braunschweig[?],An
 26,3385,run,held,short_line+column,0.05,2,42,An,den Herrn Fürsten zu Hohen¬
 26,3387,break,high,short_line,0.4,17,42,lohe-Ingelfingen.,Taxe und Siegel 1. rth: 2. gg
 26,3390,break,held,short_line+column,0.26,11,42,Mund: 2. gg,Insin 3 gg
@@ -448,16 +448,16 @@
 27,3429,run,held,short_line+column,0.46,16,35,Herrn Fürsten zu,Hohenlohe Ingelfingen
 27,3430,run,held,short_line+column,0.6,21,35,Hohenlohe Ingelfingen,aus den Betscher Grü[?]
 28,3439,break,high,short_line,0.32,8,25,Batkowo.,nebst dem im Brześćschen
-28,3465,break,high,short_line,0.28,7,25,worden.,darauf sind eingetragen
-28,3466,break,high,rubric,0.92,23,25,darauf sind eingetragen,I. Onera perpetua und Ein
-28,3469,break,high,rubric,1.04,26,25,thums oder der Disposition,"1., die dem Domkapitel zu Wracla¬"
+28,3465,break,high,short_line,0.27,7,26,worden.,darauf sind eingetragen
+28,3466,break,high,rubric,0.88,23,26,darauf sind eingetragen,I. Onera perpetua und Ein
+28,3469,break,high,rubric,1.0,26,26,thums oder der Disposition,"1., die dem Domkapitel zu Wracla¬"
 28,3490,break,high,rubric+short_line,0.17,4,24,ist.,"2.) Das Landesherrliche Verbot, daß"
 28,3512,break,high,rubric+short_line,0.46,11,24,worden ist.,II. Gerichtlich versicherte Schul¬
 28,3535,break,high,short_line+column,0.19,5,26,Götze,Dieterichs.
 28,3536,break,high,short_line,0.42,11,26,Dieterichs.,Fest. John.
 28,3537,break,high,short_line,0.42,11,26,Fest. John.,(L. S.)
 28,3538,break,high,short_line+column,0.26,7,26,(L. S.),Hypotheken schein
-28,3539,run,held,short_line,0.64,17,26,Hypotheken schein,für den regierenden Herrn Fursten
+28,3539,run,review,short_line,0.64,17,26,Hypotheken schein,für den regierenden Herrn Fürsten
 29,3546,break,held,short_line,0.1,5,48,Copia,Allerdurchlauchtigster Großmächtigster König!
 29,3548,break,high,short_line,0.65,31,48,allergnädigster König und Herr!,Euer Königlichen Majestät allerhöchstem Befehl vom 18
 29,3560,run,held,short_line+column,0.52,25,48,Euer Königlichen Majestät,allerunterthänigster
