@@ -462,14 +462,14 @@
 29,3548,break,high,short_line,0.65,31,48,allergnädigster König und Herr!,Euer Königlichen Majestät allerhöchstem Befehl vom 18
 29,3560,run,held,short_line+column,0.52,25,48,Euer Königlichen Majestät,allerunterthänigster
 29,3561,run,review,short_line+column,0.42,20,48,allerunterthänigster,Johann Wilhelm Glenck
-29,3562,run,review,short_line,0.44,21,48,Johann Wilhelm Glenck,fürstl. Hohenlohischer Bau u Oeconomi
+29,3562,run,held,short_line,0.44,21,48,Johann Wilhelm Glenck,fürstl. Hohenlohischer Bau u Oeconomi
 29,3564,break,high,short_line,0.1,5,48,Rath.,Breslau den 3ten Novbr
 30,3583,break,high,short_line+column,0.3,9,30,Meuser[?],An
 30,3584,run,held,short_line,0.07,2,30,An,den Fürstlich Hohenlohschen
 30,3587,run,held,short_line+column,0.3,9,30,Glenck zu,Breslau
 30,3588,break,held,short_line+column,0.23,7,30,Breslau,Tax 1. Rthl 2. gg
-30,3590,run,review,short_line+column,0.4,12,30,Stempel 6 gg,Cop. 2 gg
-30,3591,run,review,short_line+column,0.3,9,30,Cop. 2 gg,Bote 3 gg
+30,3590,break,held,short_line+column,0.4,12,30,Stempel 6 gg,Cop. 2 gg
+30,3591,break,held,short_line+column,0.3,9,30,Cop. 2 gg,Bote 3 gg
 30,3592,break,held,short_line+column,0.3,9,30,Bote 3 gg,Schleyer
 30,3593,break,high,short_line+column,0.27,8,30,Schleyer,Nro 2092
 31,3598,break,high,short_line,0.34,14,42,Preussen p. p.,"Unsern gnädigen Gruß, Königl. Gnade und alles"
@@ -505,7 +505,7 @@
 37,3753,run,held,short_line,0.05,2,40,An,den Fürstlich Hohenlohe Ingelfingenschen
 37,3756,break,high,short_line,0.12,5,40,John.,Taxa u S. 1 rt 2 gg.
 37,3757,break,high,short_line,0.5,20,40,Taxa u S. 1 rt 2 gg.,Stempel 6 gg
-37,3758,run,review,short_line+column,0.3,12,40,Stempel 6 gg,Mund. 2 gg
+37,3758,break,held,short_line+column,0.3,12,40,Stempel 6 gg,Mund. 2 gg
 37,3759,break,held,short_line+column,0.25,10,40,Mund. 2 gg,Ins. 3 gg
 38,3763,break,high,short_line,0.46,19,41,Wohlgebohrner Herr!,besonders hochzuehrender Herr Bau und Oeco¬
 38,3765,break,high,short_line,0.27,11,41,nomie-Rath!,Zur Resignation der Betscher Güter ist in dem
@@ -515,7 +515,7 @@
 38,3782,break,held,short_line+column,0.56,23,41,ganz ergebenster Diener,Melzer.
 38,3783,break,held,short_line,0.17,7,41,Melzer.,Posen den 25. Januar
 38,3785,break,held,short_line+column,0.1,4,41,1802,Verte
-38,3787,run,review,page_end,0.12,5,41,Verte,N. S. In diesem Augenblick erhalte ich das Appellat
+38,3787,break,held,page_end,0.12,5,41,Verte,N. S. In diesem Augenblick erhalte ich das Appellat
 38,3796,run,review,short_line+column,0.58,25,43,Erkentniß zu überschicken,Mlzr.
 39,3800,run,held,short_line+column,0.45,24,53,"Durchlauchtigster Fürst,",Gnädiger Herr!
 39,3801,break,high,short_line,0.26,14,53,Gnädiger Herr!,Eur Durchlaucht haben mittelst Cabinets Ordre vom 23ten dieses
@@ -532,7 +532,7 @@
 40,3943,run,held,short_line+column,0.04,2,50,An,die p Kammer zu Posen
 41,3948,run,held,short_line+column,0.34,21,61,Durchlauchtiger Fürst,Gnädiger Herr!
 41,3949,break,high,short_line,0.23,14,61,Gnädiger Herr!,"Es ist mir außerordentlich lieb, daß Eure Durchlaucht mich durch"
-41,3953,run,review,short_line,0.21,13,61,geruhet haben,"Bloßer Mißverstand liegt zum Grunde, wenn dieselben"
+41,3953,break,held,short_line,0.21,13,61,geruhet haben,"Bloßer Mißverstand liegt zum Grunde, wenn dieselben"
 41,3967,break,high,rubric,1.0,61,61,Euer Durchlaucht können Sich daher auch und zwar von Johanni,"d. J. an, lediglich, als alleiniger Herr, und Eigenthümer sämmt¬"
 41,4042,break,high,short_line,0.57,34,60,"zu legen, in welcher ich ersterbe.",Euer Durchlaucht
 41,4043,break,held,short_line+column,0.27,16,60,Euer Durchlaucht,gantz gehorsamster Diener
