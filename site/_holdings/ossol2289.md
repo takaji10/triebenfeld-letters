@@ -23,7 +23,7 @@ The letter is addressed only "Obywatelu!" – Citizen! <span class="cite">[<a hr
 
 ### Related holdings
 
-For the years around the letter, the Prussian side of the estate's story is in the era of the Prussian ownership, in the resident's dispatches from Venice on the insurgent Starost Antoni Prusimski (<a href="{{ '/sources/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>), and in the confiscation's paper trail in the Hohenlohe grants (<a href="{{ '/sources/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a> and <a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>). They are neighbours in time, not evidence for the addressee. <!-- context -->
+For the years around the letter, the Prussian side of the estate's story is in the era of the Prussian ownership, in the resident's dispatches from Venice on the insurgent Starost Antoni Prusimski (<a href="{{ '/sources/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>), and in the confiscation's paper trail in the Hohenlohe grants (<a href="{{ '/sources/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a> and <a href="{{ '/sources/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>). In June 1800 Prusimski was in Dresden, passing on the exiles' letters (<a href="{{ '/sources/agad13870t06p09/' | relative_url }}">1/387/0/-/t.06 p.09</a>). They are neighbours in time and place, not evidence for the addressee. <!-- context -->
 
 <!--prepared-->
 

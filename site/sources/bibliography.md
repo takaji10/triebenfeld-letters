@@ -13,7 +13,7 @@ lang: en
 <nav class="bib-nav" aria-label="Contents of the bibliography">
 <details class="bib-nav-d" open><summary>Contents</summary>
 <ol class="bib-nav-list">
-<li><a href="#archival" data-spy="archival">Archival sources <span class="bib-count">61</span></a>
+<li><a href="#archival" data-spy="archival">Archival sources <span class="bib-count">62</span></a>
 <ol>
 <li><a href="#archival-1" data-spy="archival-1">Central Archives of Historical Records</a></li>
 <li><a href="#archival-2" data-spy="archival-2">Diocesan Archive in Włocławek</a></li>
@@ -48,7 +48,7 @@ lang: en
 </nav>
 <div class="bib-main">
 <section class="bib-section" id="archival">
-<h2>Archival sources <span class="bib-count">61 entries</span></h2>
+<h2>Archival sources <span class="bib-count">62 entries</span></h2>
 <h3 id="archival-1">Central Archives of Historical Records, Warsaw</h3>
 <h4>Generalne Dyrektorium. Departament Prus Południowych</h4>
 <ul class="bib-list">
@@ -66,6 +66,10 @@ lang: en
 <h4>Konsystorz Kościoła Ewangelicko-Augsburskiego w Warszawie (about 30 % of the consistory's archive survives)</h4>
 <ul class="bib-list">
 <li id="bib-agad14320139"><a class="bib-title" href="{{ '/sources/agad14320139/' | relative_url }}">Opis sytuacji w gminach ewangelicko-augsburskich w 1882 roku - parafoe Chodecz, Sierpc, Zagórów, Prażuchy, Grodziec, Sejny, Duża Paproć, Mariampol, Łomża, Godlewo, Lipno, Przasnysz, Lipiny, Mława, Pułtusk, Sompolno, Aleksandrów, Sobiesęki]</a>. 1/432/0/1/139, scans 128-130. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17943880</a></li>
+</ul>
+<h4>Teki generała Jana Henryka Dąbrowskiego</h4>
+<ul class="bib-list">
+<li id="bib-agad13870t06p09"><a class="bib-title" href="{{ '/sources/agad13870t06p09/' | relative_url }}">Korespondencja polska z roku 8-go Rzeczypospolitej Francuskiej</a>, 1800. 1/387/0/-/t.06 p.09. <a href="https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17924067" rel="noopener">https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17924067</a></li>
 </ul>
 <h3 id="archival-2">Diocesan Archive in Włocławek</h3>
 <h4>Archiwum Arcybiskupów Gnieźnieńskich</h4>

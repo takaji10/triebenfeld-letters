@@ -7146,3 +7146,16 @@ still running (it stops on a locked file).
 - The originals are on J: (`.../Oe 1_Bue 14525/processed/`), not at the `raw_dir` of unit.yml.
 - A Sonnet reader takes one to two and a half minutes and 110-150k tokens for four pages.
 - In `english_corrections.yml` an empty `replace` is silently skipped, and `page` is the segment's page.
+
+## Szukaj w Archiwach: finding a name and fetching scans (2026-12-22)
+
+- A unit's "Tags and indexes" tab lists the people named in it. For a
+  multi-part file, open each part's tab first: of the thirteen parts of AGAD
+  1/387 t.06, one listed Prusimski.
+- The full-size scan is the image address with `_max` (about 2 MB; `_big`
+  and `_full` are small). Python's request of the unit page gets a stub, so
+  take the image list from the browser, then fetch with a plain script.
+- A summary's key in `site/_data/summaries.yml` is the padded one
+  (`<slug>-001`). With `<slug>-1` the build passes and shows no summary.
+- A surname shared by two people needs two curated entries with `only_in`;
+  one curated pattern for the second man hides the first everywhere.

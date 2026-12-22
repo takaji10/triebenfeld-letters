@@ -98,6 +98,31 @@ people:
     match: "Chmara"
     tier: ""
     variants: []
+  # Two men of the name, told apart by document (2026-12-22).
+  dabrowski:
+    display: "Dąbrowski"
+    match: 'Dąbrowski(?![a-zà-ÿ])'
+    only_in: [iharep74nr4680-11, oe1bu9454-136]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "A Dąbrowski to whom an estate was to be handed over in June 1804, and who is named again in 1817. Nothing shows that he was General Jan Henryk Dąbrowski."
+  dabrowski-jan-henryk:
+    display: "General Jan Henryk Dąbrowski"
+    render: "Dąbrowski"
+    match: 'Dąbrowski(?![a-zà-ÿ])'
+    only_in: [agad13870t06p09-1]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Jan Henryk Dąbrowski (1755-1818), general, founder of the Polish Legions in Italy in 1797. In the letter of 8 June 1800 the Austrian Emperor is quoted calling him a rascal who was giving him a terrible diversion."
+  nowakowski:
+    display: "Stanisław Nowakowski"
+    render: "Nowakowski"
+    match: 'Nowakowski(?![a-zà-ÿ])'
+    only_in: [agad13870t06p09-1]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "The writer of the letter from Dresden of 8 June 1800. The name index of the Central Archives of Historical Records gives him as Stanisław Nowakowski, member of the Lwów Centralisation and its delegate to Berlin and Dresden."
+
   chomanowski:
     display: "Chomanowski"
     match: "Chomanowski"
@@ -201,6 +226,7 @@ people:
     identity: "A Sieur Godłewski whose boundary dispute with a domain of the State gave rise to a conflict of jurisdiction, cited by the Commission of Finances as a precedent for its own and distinguished from it by the Instruction Commission: there the conflict preceded the judgment (1/185/0/1/169). The archive transcript writes the name Godtewski, which is not a Polish surname; the manuscript's letter is the Polish crossed l, and the editor rules the name Godłewski (2026-10-21), so the transcription and the English carry Godłewski and the transcript's form is matched as a spelling of the same man. Added 2026-10-21."
     display: "Godlewski"
     match: 'God[tl]ewski(?![a-zà-ÿ])'
+    not_in: [agad13870t06p09-1]
     tier: "Context-inferred"
     variants: []
     identity: "A Sieur Godlewski whose boundary dispute with a domain of the State gave rise to a conflict of jurisdiction, cited by the Commission of Finances as a precedent for its own and distinguished from it by the Instruction Commission: there the conflict preceded the judgment (1/185/0/1/169). The archive transcript writes the name Godtewski, which is not a Polish surname; the manuscript's letter is the Polish crossed l, and the editor rules the name Godlewski (2026-10-21), so the transcription and the English carry Godlewski and the transcript's form is matched as a spelling of the same man. Added 2026-10-21."

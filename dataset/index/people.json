@@ -2,10 +2,11 @@
  {
   "entity": "prusimski",
   "display": "Antoni Prusimski, Starost of Niszczewice",
-  "count": 550,
+  "count": 551,
   "documents": [
    "adwl85-1",
    "agad118501169-1",
+   "agad13870t06p09-1",
    "app53150kaliszgr414-1",
    "app53150kaliszgr424-1",
    "app53150kaliszgr425-1",
@@ -4150,6 +4151,15 @@
     "scan": "I_HA_Rep_7_C_Nr_421_0009_a2-L4_03.jpg",
     "line": 451,
     "doc_line": 119
+   },
+   {
+    "uid": "agad13870t06p09-1",
+    "surface": "Prusimski",
+    "page": 1,
+    "page_id": "0005_a1",
+    "scan": "AGAD_1_387_0_t06_09_0005_a1-L1_01.jpg",
+    "line": 19,
+    "doc_line": 17
    },
    {
     "uid": "ihagrrep7cnr3709-3",
@@ -78731,6 +78741,44 @@
     "scan": "Oe_1_Bu_9454_0204_b-L99_01.jpg",
     "line": 7751,
     "doc_line": 16
+   }
+  ]
+ },
+ {
+  "entity": "dabrowski-jan-henryk",
+  "display": "General Jan Henryk Dąbrowski",
+  "count": 1,
+  "documents": [
+   "agad13870t06p09-1"
+  ],
+  "mentions": [
+   {
+    "uid": "agad13870t06p09-1",
+    "surface": "Dąbrowski",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "AGAD_1_387_0_t06_09_0006_a1-L1_02.jpg",
+    "line": 54,
+    "doc_line": 51
+   }
+  ]
+ },
+ {
+  "entity": "nowakowski",
+  "display": "Stanisław Nowakowski",
+  "count": 1,
+  "documents": [
+   "agad13870t06p09-1"
+  ],
+  "mentions": [
+   {
+    "uid": "agad13870t06p09-1",
+    "surface": "Nowakowski",
+    "page": 2,
+    "page_id": "0006_a1",
+    "scan": "AGAD_1_387_0_t06_09_0006_a1-L1_02.jpg",
+    "line": 65,
+    "doc_line": 62
    }
   ]
  },

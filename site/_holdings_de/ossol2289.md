@@ -35,7 +35,7 @@ Die Blätter 0033-0062 des Sammelbands zeigen, was Przyłęcki um den Brief vers
 
 ### Verwandte Bestände
 
-Für die Jahre um den Brief steht die preußische Seite der Geschichte des Guts in der Epoche des preußischen Besitzes, nämlich in den Depeschen des Residenten aus Venedig über den insurgenten Starosten Antoni Prusimski (<a href="{{ '/de/quellen/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>) und in den Akten der Konfiskation in den Schenkungen Hohenlohe-Ingelfingens (<a href="{{ '/de/quellen/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a> und <a href="{{ '/de/quellen/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>). Sie sind Nachbarn in der Zeit, keine Zeugen für den Adressaten. <!-- context -->
+Für die Jahre um den Brief steht die preußische Seite der Geschichte des Guts in der Epoche des preußischen Besitzes, nämlich in den Depeschen des Residenten aus Venedig über den insurgenten Starosten Antoni Prusimski (<a href="{{ '/de/quellen/ihagrrep7cnr1414/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 1414</a>) und in den Akten der Konfiskation in den Schenkungen Hohenlohe-Ingelfingens (<a href="{{ '/de/quellen/ihagrrep7cnr3570/' | relative_url }}">I. HA GR, Rep. 7 C, Nr. 3570</a> und <a href="{{ '/de/quellen/oe1bu14525/' | relative_url }}">Oe 1 Bü 14525</a>). Sie sind Nachbarn in der Zeit, keine Zeugen für den Adressaten. Im Juni 1800 war Prusimski in Dresden und leitete die Briefe der Emigranten weiter (<a href="{{ '/de/quellen/agad13870t06p09/' | relative_url }}">1/387/0/-/t.06 p.09</a>); auch das sagt nichts über den Empfänger. <!-- context -->
 
 <!--prepared-->
 

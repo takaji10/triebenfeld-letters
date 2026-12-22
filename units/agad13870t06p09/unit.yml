@@ -1,0 +1,80 @@
+# One archival unit. Everything the pipeline needs to know about where this
+# material came from and how its files are named.
+
+slug: agad13870t06p09
+ref: 1/387/0/-/t.06 p.09
+archive: Archiwum Główne Akt Dawnych, Warszawa (AGAD)
+title: >-
+  Nowakowski's letter of 8 June 1800 from Dresden to a friend with the Polish
+  forces serving France, kept among General Dąbrowski's papers: it names Antoni
+  Prusimski, the dispossessed owner of Trąbczyn, as the man in Dresden who will
+  keep up the correspondence while the writer is away.
+title_de: >-
+  Nowakowskis Brief aus Dresden vom 8. Juni 1800 an einen Freund bei den
+  polnischen Truppen im Dienst Frankreichs, unter den Papieren General
+  Dąbrowskis: Er nennt Antoni Prusimski, den enteigneten Besitzer von Trąbczyn,
+  als den Mann in Dresden, der während der Abwesenheit des Schreibers die
+  Korrespondenz weiterführen wird.
+archive_title: >-
+  Korespondencja polska z roku 8-go Rzeczypospolitej Francuskiej
+original_title: "Korespondencja polska z roku 8-go Rzeczypospolitej Francuskiej"
+fonds: "Teki generała Jana Henryka Dąbrowskiego"
+card_title: "Nowakowski's letter from Dresden, 1800 (Dąbrowski papers)"
+card_title_de: "Nowakowskis Brief aus Dresden, 1800 (Papiere Dąbrowskis)"
+short_title: "A letter from Dresden, 1800"
+short_title_de: "Ein Brief aus Dresden, 1800"
+types: [correspondence]
+languages: [pl]
+date_span: "1800"
+status: translated     # draft | transcribed | translated | published
+published_tag: ""
+era: insurgency
+repository: agad-warszawa
+
+# Scans 5 and 6 of the 75 of part 9 of volume 6 (downloaded 2026-12-22 at the
+# editor's word). Scan 1 is the archive's own card, scan 2 the cover.
+scans:
+  raw_dir: D:/Projects/vonTriebenfeld/scratch/agad13870t06p09/raw
+  raw_glob: "*.jpg"
+  ascii_prefix: AGAD_1_387_0_t06_09
+
+transcriptions:
+  dir: transcriptions
+  glob: "*.txt"
+  page_id_strip: ""
+
+corpus: corpus.txt
+
+description: >-
+  A letter of 8 June 1800 in Polish from Dresden, signed Nowakowski, to an
+  unnamed close friend, evidently serving with the French forces on the Rhine
+  or in southern Germany. It answers two letters from Strasbourg and the Fort
+  d'Étoile, gives the address arrangements for further letters, says that
+  Prusimski, who is in Dresden, will keep up the communication while the writer
+  travels towards the Prussian border, and reports on Polish exiles passing
+  through Dresden and Leipzig, Austrian money and recruiting, a remark of the
+  Emperor about General Dąbrowski, and the "king at Mitau". It is one piece of
+  the part "Prairial" of the Polish correspondence of the year 8 among General
+  Jan Henryk Dąbrowski's papers.
+
+translation_note: >-
+  A private letter in the Polish of 1800 with French phrases ("Mon très cher
+  Ami", the Emperor's remark, "sur le Continent"). "O." before a name is
+  Obywatel, Citizen. "Bankocetle" are the Austrian paper notes, "Ryńskie" the
+  Rhenish gulden. "Cesarz" is the Emperor Francis II. The writer's spelling
+  stands; dots and accents are often missing or faint. A word followed by [?]
+  is one the reading is unsure of.
+
+prepared:
+  transcription:
+  - t-claude-scans
+  - en: Claude and a second AI reader transcribed the two pages from the archive's scans independently, and Claude settled the differences on the images. The editor has not checked the reading.
+    de: Claude und ein zweiter KI-Leser haben die beiden Seiten unabhängig voneinander nach den Scans des Archivs transkribiert, und Claude hat die Abweichungen am Bild entschieden. Der Herausgeber hat die Lesung nicht geprüft.
+  translation:
+  - l-claude
+  - s-claude
+
+online:
+- url: https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17924067
+  label: Szukaj w Archiwach
+  scans: true

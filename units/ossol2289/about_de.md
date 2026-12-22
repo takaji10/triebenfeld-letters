@@ -24,4 +24,4 @@ Die Blätter 0033-0062 des Sammelbands zeigen, was Przyłęcki um den Brief vers
 
 ### Verwandte Bestände
 
-Für die Jahre um den Brief steht die preußische Seite der Geschichte des Guts in der Epoche des preußischen Besitzes, nämlich in den Depeschen des Residenten aus Venedig über den insurgenten Starosten Antoni Prusimski ([[unit:ihagrrep7cnr1414]]) und in den Akten der Konfiskation in den Schenkungen Hohenlohe-Ingelfingens ([[unit:ihagrrep7cnr3570]] und [[unit:oe1bu14525]]). Sie sind Nachbarn in der Zeit, keine Zeugen für den Adressaten. <!-- context -->
+Für die Jahre um den Brief steht die preußische Seite der Geschichte des Guts in der Epoche des preußischen Besitzes, nämlich in den Depeschen des Residenten aus Venedig über den insurgenten Starosten Antoni Prusimski ([[unit:ihagrrep7cnr1414]]) und in den Akten der Konfiskation in den Schenkungen Hohenlohe-Ingelfingens ([[unit:ihagrrep7cnr3570]] und [[unit:oe1bu14525]]). Sie sind Nachbarn in der Zeit, keine Zeugen für den Adressaten. Im Juni 1800 war Prusimski in Dresden und leitete die Briefe der Emigranten weiter ([[unit:agad13870t06p09]]); auch das sagt nichts über den Empfänger. <!-- context -->

@@ -1,0 +1,80 @@
+pages:
+- page: 1
+  confidence: high
+  marker_count: 2
+  en: |
+    8 June 1800, Dresden
+    Prairial 8.
+
+    My very[?] dear Friend!
+
+    I have received your two letters, one dated from Strasbourg and the other at
+    the Fort d'Étoile. Since you will now always be on the move, I take it that
+    it will not be possible to keep up a steady correspondence; all the same I
+    shall write to you at Strasbourg, at the address you sent, until you name me
+    another place. Besides this, be so good as to write to me where your depot
+    will be permanently. Of the advance of the French troops, and of their good
+    fortune up to the time of their entry into Augsburg, news is fairly quick to
+    reach us here — the Austrian party is exceedingly distressed, and in Italy we
+    look only for favourable and decisive results, which seem to be certain,
+    given strength and energy. If you push further into Germany, one can write
+    straight by the German posts, at the same address as before, for although I
+    shall be leaving here for the Prussian border on business of my own,
+    Prusimski, who is here, will take care of all requests and keep up continuous
+    communication — the need of funds forces me to go away for some time, for we
+    have had no news at all from home for about a year; the unheard-of tyranny in
+    the Austrian country is the chief cause, but one must not bend even under the
+    greatest — I bear your affair very much in mind here, but believe me, very
+    little can be built on it — he himself lives on the charity of his brother,
+    who has paid many debts for him — your pistols, which someone passing through
+    here will collect, are here, pawned to Roztocki for something under 40 Polish
+    zlotys. Unfortunately there is such great want at home that whoever only
+    travels here, or passes through, has such means that he can barely get there,
+    and for many of them we have to make a collection here, not a large one, but
+    very hard on us — while I was in Leipzig, Citizen Zachard[?] Kobrzynski
+    passed through there; after I had left, there passed that way, brought
+    straight from Poznań by a
+- page: 2
+  confidence: high
+  marker_count: 1
+  en: |
+    carter, 4 persons, among whom Estko from Lithuania is said to be; and at the
+    end of last month Citizens Kastunecki[?], Pretwicz and Godlewski passed this
+    way — there are still three of our people here, who are waiting only for
+    money for the road that is to reach them in these days; by them I am sending
+    the regulation you wrote to me about, which I was lucky enough to get here
+    from one of the long-settled Poles. Citizen Cedrowski did not come here from
+    Leipzig after the fair, and I do not know where he turned from there —
+    Strowski is here, but up to his ears in debt; I advised him long ago not to
+    wait for a sad end for himself — as to news, I report to you that Austria is
+    in great difficulties — a heavy levy of recruits has been ordered from our
+    lands; it seems they want to drive all the people out there to you. There is
+    no money; the bank notes were losing 23 in the hundred in these days — at
+    the end of last month another patent came out, by which new bank notes of 1
+    and 2 gulden are ordered to be struck, to serve for necessary circulation;
+    such a step will surely be the ruin of all credit — I can write to you for
+    certain that last year the Emperor said to two very eminent Poles, who have
+    easy access to him, among other things this — "Ah, that rascal Dąbrowski, he
+    is giving me a terrible diversion" — believe me, it gives satisfaction that
+    at least they feel vengeance, they who committed so many tyrannies against
+    our fellow countrymen, and who tormented so many soldiers, forcing them into
+    their service with sticks — Austria is in complete commotion with Muscovy,
+    and they will surely not come to an understanding with each other now; the
+    King at Mitau has received orders to leave the Russian lands with all his
+    suite — a great change may come about, if only the French, being fortunate in
+    the war, do not wish to hurry to make peace with Austria; on the heavy
+    cutting down of that power peace on the Continent depends.
+
+    Nowakowski
+numbers: ["8", "1800", "40", "4", "23", "1", "2"]
+names:
+  - {de: "Prusimski", en: "Prusimski"}
+  - {de: "Dąbrowski", en: "Dąbrowski"}
+  - {de: "Nowakowski", en: "Nowakowski"}
+  - {de: "Drezno", en: "Dresden"}
+  - {de: "Straszburga", en: "Strasbourg"}
+  - {de: "Lipsku", en: "Leipzig"}
+  - {de: "Auszburga", en: "Augsburg"}
+  - {de: "Poznania", en: "Poznań"}
+  - {de: "Roztockiego", en: "Roztocki"}
+  - {de: "Godlewski", en: "Godlewski"}

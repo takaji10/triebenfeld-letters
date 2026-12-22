@@ -49252,13 +49252,14 @@
  {
   "entity": "dresden",
   "display": "Dresden",
-  "count": 47,
+  "count": 48,
   "documents": [
    "agad1174016-2",
    "agad11740273-1",
    "agad11740273-2",
    "agad11740273-3",
    "agad11740273-4",
+   "agad13870t06p09-1",
    "ihagrrep7cnr1413-12",
    "ihagrrep7cnr1413-13",
    "ihagrrep7cnr1413-14",
@@ -49378,6 +49379,15 @@
     "scan": "Oe_1_Bu_9454_0201_a-L97_01.jpg",
     "line": 7615,
     "doc_line": 8
+   },
+   {
+    "uid": "agad13870t06p09-1",
+    "surface": "Drezno",
+    "page": 1,
+    "page_id": "0005_a1",
+    "scan": "AGAD_1_387_0_t06_09_0005_a1-L1_01.jpg",
+    "line": 3,
+    "doc_line": 1
    },
    {
     "uid": "ihagrrep7cnr3709-10",

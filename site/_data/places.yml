@@ -51,12 +51,12 @@
   letters: [{id: "29", uid: "oe1bu14526-29", url: "/documents/oe1bu14526/29/", unit_label: "Oe 1 Bü 14526"}]
 - name: "Dresden"
   slug: "dresden"
-  count: 10
+  count: 11
   lat: 51.04933
   lon: 13.73814
-  docs: 10
+  docs: 11
   span: "1796–1807"
-  letters: [{id: "5", uid: "ihagrrep7cnr1413-5", url: "/documents/ihagrrep7cnr1413/5/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413"}, {id: "13", uid: "ihagrrep7cnr1413-13", url: "/documents/ihagrrep7cnr1413/13/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413"}, {id: "14", uid: "ihagrrep7cnr1413-14", url: "/documents/ihagrrep7cnr1413/14/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413"}, {id: "10", uid: "ihagrrep7cnr3709-10", url: "/documents/ihagrrep7cnr3709/10/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3709"}, {id: "178", uid: "oe1bu9454-178", url: "/documents/oe1bu9454/178/", unit_label: "HZAN Oe 1 Bü 9454"}, {id: "2", uid: "agad11740273-2", url: "/documents/agad11740273/2/", unit_label: "AGAD 1/174/0/2/73"}, {id: "2", uid: "agad1174016-2", url: "/documents/agad1174016/2/", unit_label: "AGAD 1/174/0/1/6"}, {id: "1", uid: "agad11740273-1", url: "/documents/agad11740273/1/", unit_label: "AGAD 1/174/0/2/73"}, {id: "3", uid: "agad11740273-3", url: "/documents/agad11740273/3/", unit_label: "AGAD 1/174/0/2/73"}, {id: "4", uid: "agad11740273-4", url: "/documents/agad11740273/4/", unit_label: "AGAD 1/174/0/2/73"}]
+  letters: [{id: "5", uid: "ihagrrep7cnr1413-5", url: "/documents/ihagrrep7cnr1413/5/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413"}, {id: "13", uid: "ihagrrep7cnr1413-13", url: "/documents/ihagrrep7cnr1413/13/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413"}, {id: "14", uid: "ihagrrep7cnr1413-14", url: "/documents/ihagrrep7cnr1413/14/", unit_label: "I. HA GR, Rep. 7 C, Nr. 1413"}, {id: "1", uid: "agad13870t06p09-1", url: "/documents/agad13870t06p09/1/", unit_label: "1/387/0/-/t.06 p.09"}, {id: "10", uid: "ihagrrep7cnr3709-10", url: "/documents/ihagrrep7cnr3709/10/", unit_label: "I. HA GR, Rep. 7 C, Nr. 3709"}, {id: "178", uid: "oe1bu9454-178", url: "/documents/oe1bu9454/178/", unit_label: "HZAN Oe 1 Bü 9454"}, {id: "2", uid: "agad11740273-2", url: "/documents/agad11740273/2/", unit_label: "AGAD 1/174/0/2/73"}, {id: "2", uid: "agad1174016-2", url: "/documents/agad1174016/2/", unit_label: "AGAD 1/174/0/1/6"}, {id: "1", uid: "agad11740273-1", url: "/documents/agad11740273/1/", unit_label: "AGAD 1/174/0/2/73"}, {id: "3", uid: "agad11740273-3", url: "/documents/agad11740273/3/", unit_label: "AGAD 1/174/0/2/73"}, {id: "4", uid: "agad11740273-4", url: "/documents/agad11740273/4/", unit_label: "AGAD 1/174/0/2/73"}]
 - name: "Dłusk"
   slug: "dlusk"
   count: 1

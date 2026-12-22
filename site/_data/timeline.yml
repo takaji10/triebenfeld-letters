@@ -463,6 +463,20 @@
   when_de: 3. September 1798
   title_de: Kościuszko schreibt aus Paris
   note_de: Im Exil nach der Niederlage des Aufstands schreibt sein Oberbefehlshaber an einen emigrierten Korrespondenten, der ihm im August aus Dresden geschrieben hatte. Der Brief ist in der Abschriftensammlung des Lemberger Bibliografen Przyłęcki erhalten — das erste Dokument dieser Epoche.
+- date: '1800-06-08'
+  id: 1800-prusimski-keeps-the-exiles-letters
+  when: 8 June 1800
+  era: insurgency
+  title: Prusimski passes on the exiles' letters
+  note: From Dresden, Stanisław Nowakowski writes to a friend with the Polish forces serving France that, while he is away, Prusimski, who is there, will take care of requests and keep up the communication.
+  sources:
+  - text: Nowakowski's letter
+    url: /documents/agad13870t06p09/1/
+    text_de: Nowakowskis Brief
+  kind: personal
+  when_de: 8. Juni 1800
+  title_de: Prusimski leitet die Briefe der Emigranten weiter
+  note_de: Stanisław Nowakowski schreibt aus Dresden an einen Freund bei den polnischen Truppen im Dienst Frankreichs, während seiner Abwesenheit werde Prusimski, der dort sei, alle Wünsche besorgen und die Verbindung aufrechterhalten.
 - date: '1803-05-10'
   id: 1803-prusimski-allowed-home
   when: 10 May 1803

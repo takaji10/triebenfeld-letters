@@ -39,6 +39,13 @@ agad11740273-2:
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
     permalink: /documents/ihagrrep7cnr3132/5/
     uid: ihagrrep7cnr3132-5
+agad13870t06p09-1:
+- id: prusimski-dresden
+  others:
+  - label_de: I. HA GR, Rep. 7 C, Nr. 3132, Dokument 7 (11. Mai 1803)
+    label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 7 (11 May 1803)
+    permalink: /documents/ihagrrep7cnr3132/7/
+    uid: ihagrrep7cnr3132-7
 app53150kaliszgr414-1:
 - id: lusnia-delivery-1771
   others:
@@ -520,6 +527,13 @@ ihagrrep7cnr3132-5:
     label_en: I. HA GR, Rep. 7 C, Nr. 3067, document 1 (16 February 1797)
     permalink: /documents/ihagrrep7cnr3067/1/
     uid: ihagrrep7cnr3067-1
+ihagrrep7cnr3132-7:
+- id: prusimski-dresden
+  others:
+  - label_de: 1/387/0/-/t.06 p.09, Dokument 1 (8. Juni 1800)
+    label_en: 1/387/0/-/t.06 p.09, document 1 (8 June 1800)
+    permalink: /documents/agad13870t06p09/1/
+    uid: agad13870t06p09-1
 ihagrrep7cnr3570-1:
 - id: donation-dossier-yields
   others:

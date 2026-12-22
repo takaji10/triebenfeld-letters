@@ -434,6 +434,31 @@
 # I. HA GR, Rep. 7 C, Nr. 3132 (2026-11-20): three connections proposed by
 # Claude in the Connections step, put to the editor on the spot sheet; the
 # quotes read in both documents.
+- id: prusimski-dresden
+  documents:
+    - uid: agad13870t06p09-1
+      link:
+        en: >-
+          In June 1800 a letter from Dresden names Prusimski as living there and
+          keeping up the exiles' correspondence. In January 1803 he petitioned
+          from Dresden for leave to return.
+        de: >-
+          Im Juni 1800 nennt ein Brief aus Dresden Prusimski als dort lebend und
+          als denjenigen, der die Korrespondenz der Emigranten weiterführt. Im
+          Januar 1803 bat er von Dresden aus um die Rückkehr.
+    - uid: ihagrrep7cnr3132-7
+      link:
+        en: >-
+          In January 1803 Prusimski petitioned the King from Dresden for leave to
+          return. A letter of June 1800 already shows him in that city.
+        de: >-
+          Im Januar 1803 bat Prusimski den König von Dresden aus um die Rückkehr.
+          Ein Brief vom Juni 1800 zeigt ihn bereits in dieser Stadt.
+  en: >-
+    Prusimski at Dresden, 1800 and 1803.
+  de: >-
+    Prusimski in Dresden, 1800 und 1803.
+
 - id: prusimski-wife-italy
   documents:
     - uid: ihagrrep7cnr3132-5

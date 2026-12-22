@@ -11518,6 +11518,50 @@
   "permalink": "/documents/oe1bu14525/32/"
  },
  {
+  "uid": "agad13870t06p09-1",
+  "unit": "agad13870t06p09",
+  "letter_id": "1",
+  "doc_type": "letter",
+  "language": "pl",
+  "era": "insurgency",
+  "themes": [],
+  "repository": "agad-warszawa",
+  "date_iso": "1800-06-08",
+  "date_precision": "day",
+  "date_source": "dateline",
+  "place": "Dresden",
+  "sender": "Nowakowski",
+  "recipient": "",
+  "n_pages": 2,
+  "n_lines": 63,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0005_a1",
+    "image": "AGAD_1_387_0_t06_09_0005_a1-L1_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0006_a1",
+    "image": "AGAD_1_387_0_t06_09_0006_a1-L1_02.jpg"
+   }
+  ],
+  "uncertainty_count": 3,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 3,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "",
+  "title": "letter 1",
+  "path": "documents/agad13870t06p09-1.json",
+  "text_path": "text/agad13870t06p09-1.txt",
+  "permalink": "/documents/agad13870t06p09/1/"
+ },
+ {
   "uid": "ihagrrep7cnr3709-1",
   "unit": "ihagrrep7cnr3709",
   "letter_id": "1",

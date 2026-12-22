@@ -1,0 +1,14 @@
+# Claim check of the summary (2026-12-22), each statement against the lines.
+claims:
+- {claim: "8 June 1800, Dresden; signed Nowakowski", where: "head and signature", verdict: supported}
+- {claim: "two letters, from Strasbourg and the Fort d'Étoile", where: "Dwa Twe Listy ...", verdict: supported}
+- {claim: "recipient a close friend with the Polish forces serving France", where: "Mon très cher Ami; depot; 'do Was'", verdict: "inference, stated as such on the holding page"}
+- {claim: "Prusimski in Dresden will keep up communication while the writer is away", where: "to Prusimski tu będący ... utrzyma", verdict: supported}
+- {claim: "French advance to Augsburg; results looked for in Italy", where: "aż do Czasu wniścia do Auszburga; we Włoszech", verdict: supported}
+- {claim: "a collection for Poles passing through", where: "robić trzeba składkę", verdict: supported}
+- {claim: "pistols pawned in Dresden", where: "są tu one ... zastawione", verdict: supported}
+- {claim: "levy of recruits; bank notes losing 23 in the hundred", where: "Rekrut mocny; Bankocetle 23 od sta", verdict: supported}
+- {claim: "news 'from home' of the levy", where: "z naszych krajów", verdict: supported}
+- {claim: "the Emperor's remark, the year before, to two Poles", where: "Roku przeszłego Cesarz dwom Polakom", verdict: supported}
+- {claim: "king at Mitau ordered to leave Russia", where: "Król Mitawski odebrał rozkaz", verdict: supported}
+- {claim: "peace on the Continent depends on cutting Austria down", where: "od tey mocnego podcięcia Spokoyność sur le Continent zależy", verdict: supported}

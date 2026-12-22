@@ -4,6 +4,14 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-22 - A letter from Dresden, 1800, naming Prusimski
+
+- New holding `agad13870t06p09` (AGAD 1/387/0/-/t.06 p.09, scans 5 and 6):
+  Nowakowski's letter of 8 June 1800, with English, German summary, holding
+  page, a timeline entry, two register entries (Nowakowski, General
+  Dąbrowski), a connection to Prusimski's petition of 1803 and a link from
+  Pachoński's dictionary entry. Not published.
+
 ## 2026-12-22: the scan check of Oe 1 Bü 14525, documents 1 and 2
 
 Eighteen lines of the transcription corrected from the originals (among them "vergelten" for "verhalten", "Klemen"

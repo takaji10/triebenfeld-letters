@@ -1,0 +1,5 @@
+﻿letter,line,decision,confidence,cue,ratio,prev_len,page_measure,prev_line,context
+1,4,break,high,short_line+column,0.4,25,63,Dnia 8. Junij 1800 Drezno,Prair: 8.
+1,5,break,high,short_line,0.14,9,63,Prair: 8.,Mon très[?] cher Ami!
+1,6,break,high,short_line,0.33,21,63,Mon très[?] cher Ami!,"Dwa Twe Listy, ieden z Straszburga, a drugi w Fort d'Etoilé da¬"
+1,65,break,high,short_line,0.11,7,64,zależy.,Nowakowski

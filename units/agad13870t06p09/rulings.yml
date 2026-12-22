@@ -1,0 +1,27 @@
+# Editorial rulings for AGAD 1/387/0/-/t.06 p.09, the letter on scans 5 and 6.
+
+places:
+  overrides:
+    "1": Dresden
+
+dates:
+  # "Dnia 8. Junij 1800 Drezno" at the head; "Prair: 8." beneath it is the
+  # month Prairial of the year 8.
+  read:
+    "1": [1800, 6, 8, "day"]
+  supplied: {}
+  twin: {}
+  inferred: {}
+  no_date: []
+
+documents:
+  doc_type: {}
+  language:
+    "1": pl
+  duplicate_of: {}
+  split_note: {}
+  relations: {}
+  estates: {}
+
+damage:
+  letters: []

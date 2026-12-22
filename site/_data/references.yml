@@ -4762,6 +4762,24 @@ person:
           de: 1. Oktober 1817 · I. HA Rep. 74, Nr. 4680, Dokument 11
         why_en: Michalina's petition to Hardenberg, Poznań, 1 October 1817.
         why_de: Michalinas Eingabe an Hardenberg, Posen, 1. Oktober 1817.
+  dabrowski-jan-henryk:
+    total: 1
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 1
+      items:
+      - links:
+        - url: /documents/agad13870t06p09/1/
+          en: 8 June 1800 · 1/387/0/-/t.06 p.09, document 1
+          de: 8. Juni 1800 · 1/387/0/-/t.06 p.09, Dokument 1
+        why_en: He reports that the Emperor said of General Dąbrowski the year before, "that rascal ...
+          is giving me a terrible diversion", that the king at Mitau has been ordered to leave Russia,
+          and that peace on the Continent depends on …
+        why_de: Er berichtet, der Kaiser habe im Jahr zuvor über General Dąbrowski gesagt, „dieser Schurke
+          ... bereitet mir eine schreckliche Diversion“, der König in Mitau habe den Befehl erhalten,
+          Russland zu verlassen, und der Friede auf dem Festland hänge davon ab …
   dambski-ludwik:
     total: 2
     groups:
@@ -21267,7 +21285,7 @@ person:
         why_en: ''
         why_de: ''
   prusimski:
-    total: 151
+    total: 152
     groups:
     - key: report
       en: Reports
@@ -21550,7 +21568,7 @@ person:
     - key: letter
       en: Letters
       de: Briefe
-      n: 24
+      n: 25
       items:
       - links:
         - url: /documents/oe1bu14525/39/
@@ -21615,6 +21633,16 @@ person:
         why_de: Im Vertrag der Trąbczyner Hauländer stehe nach Versicherung von Kramplitz, des Kommissars
           von Prusimskis, der Vorbehalt, dass ihr Privileg nur für die ersten Besitzer, ihre Söhne und
           Enkel gelte und sie schon jetzt ein neues nachsuchen müssten.
+      - links:
+        - url: /documents/agad13870t06p09/1/
+          en: 8 June 1800 · 1/387/0/-/t.06 p.09, document 1
+          de: 8. Juni 1800 · 1/387/0/-/t.06 p.09, Dokument 1
+        why_en: 'Letters can go on at the old address: although Nowakowski means to leave towards the
+          Prussian border on business of his own, Prusimski, who is in Dresden, will take care of requests
+          and keep up the communication.'
+        why_de: 'Man könne weiter an die alte Adresse schreiben: Nowakowski wolle zwar in eigenen Angelegenheiten
+          zur preußischen Grenze abreisen, doch Prusimski, der in Dresden sei, werde die Wünsche besorgen
+          und die Verbindung aufrechterhalten.'
       - links:
         - url: /documents/ihagrrep7cnr3709/3/
           en: 30 November 1800 · I. HA GR, Rep. 7 C, Nr. 3709, document 3
@@ -26367,6 +26395,24 @@ person:
           compensating the grantees of South Prussian estates who have been deprived of their possession
           since the Peace of Tilsit, and that its outcome will be communicated …
         why_de: Entwurf einer Antwort an Triebenfeld.
+  nowakowski:
+    total: 1
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 1
+      items:
+      - links:
+        - url: /documents/agad13870t06p09/1/
+          en: 8 June 1800 · 1/387/0/-/t.06 p.09, document 1
+          de: 8. Juni 1800 · 1/387/0/-/t.06 p.09, Dokument 1
+        why_en: Stanisław Nowakowski writes from Dresden on 8 June 1800 to a close friend with the Polish
+          forces serving France, whom he does not name, answering two letters from Strasbourg and the
+          Fort d'Étoile.
+        why_de: Stanisław Nowakowski schreibt am 8. Juni 1800 aus Dresden an einen nahen Freund bei den
+          polnischen Truppen im Dienst Frankreichs, den er nicht nennt, und beantwortet zwei Briefe aus
+          Straßburg und dem Fort d'Étoile.
   stein:
     total: 12
     groups:
@@ -55579,12 +55625,12 @@ place:
         why_en: ''
         why_de: ''
   dresden:
-    total: 33
+    total: 34
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 20
+      n: 21
       items:
       - links:
         - url: /documents/ihagrrep7cnr1413/14/
@@ -55599,6 +55645,16 @@ place:
         why_en: The King wishes Prince Hohenlohe-Ingelfingen to travel by way of Berlin and to stay a
           few days, the Prince's agent, Triebenfeld, reports.
         why_de: Der König wünscht, dass der Fürst über Berlin reist und einige Tage bleibt.
+      - links:
+        - url: /documents/agad13870t06p09/1/
+          en: 8 June 1800 · 1/387/0/-/t.06 p.09, document 1
+          de: 8. Juni 1800 · 1/387/0/-/t.06 p.09, Dokument 1
+        why_en: Stanisław Nowakowski writes from Dresden on 8 June 1800 to a close friend with the Polish
+          forces serving France, whom he does not name, answering two letters from Strasbourg and the
+          Fort d'Étoile.
+        why_de: Stanisław Nowakowski schreibt am 8. Juni 1800 aus Dresden an einen nahen Freund bei den
+          polnischen Truppen im Dienst Frankreichs, den er nicht nennt, und beantwortet zwei Briefe aus
+          Straßburg und dem Fort d'Étoile.
       - links:
         - url: /documents/ihagrrep7cnr3709/10/
           en: 22 January 1802 · I. HA GR, Rep. 7 C, Nr. 3709, document 10

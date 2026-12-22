@@ -12,4 +12,4 @@ The letter is addressed only "Obywatelu!" – Citizen! [[1]]. Pachoński's entry
 
 ### Related holdings
 
-For the years around the letter, the Prussian side of the estate's story is in the era of the Prussian ownership, in the resident's dispatches from Venice on the insurgent Starost Antoni Prusimski ([[unit:ihagrrep7cnr1414]]), and in the confiscation's paper trail in the Hohenlohe grants ([[unit:ihagrrep7cnr3570]] and [[unit:oe1bu14525]]). They are neighbours in time, not evidence for the addressee. <!-- context -->
+For the years around the letter, the Prussian side of the estate's story is in the era of the Prussian ownership, in the resident's dispatches from Venice on the insurgent Starost Antoni Prusimski ([[unit:ihagrrep7cnr1414]]), and in the confiscation's paper trail in the Hohenlohe grants ([[unit:ihagrrep7cnr3570]] and [[unit:oe1bu14525]]). In June 1800 Prusimski was in Dresden, passing on the exiles' letters ([[unit:agad13870t06p09]]). They are neighbours in time and place, not evidence for the addressee. <!-- context -->

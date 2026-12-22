@@ -124,6 +124,31 @@
   last: "1834-10-28"
   span: "1834"
   thumb: "/assets/thumbs/holding-agad118501169.jpg"
+- slug: "agad13870t06p09"
+  ref: "1/387/0/-/t.06 p.09"
+  archive: "Archiwum Główne Akt Dawnych, Warszawa (AGAD)"
+  title: "Nowakowski's letter of 8 June 1800 from Dresden to a friend with the Polish forces serving France, kept among General Dąbrowski's papers: it names Antoni Prusimski, the dispossessed owner of Trąbczyn, as the man in Dresden who will keep up the correspondence while the writer is away."
+  description: "A letter of 8 June 1800 in Polish from Dresden, signed Nowakowski, to an unnamed close friend, evidently serving with the French forces on the Rhine or in southern Germany. It answers two letters from Strasbourg and the Fort d'Étoile, gives the address arrangements for further letters, says that Prusimski, who is in Dresden, will keep up the communication while the writer travels towards the Prussian border, and reports on Polish exiles passing through Dresden and Leipzig, Austrian money and recruiting, a remark of the Emperor about General Dąbrowski, and the \"king at Mitau\". It is one piece of the part \"Prairial\" of the Polish correspondence of the year 8 among General Jan Henryk Dąbrowski's papers."
+  title_de: "Nowakowskis Brief aus Dresden vom 8. Juni 1800 an einen Freund bei den polnischen Truppen im Dienst Frankreichs, unter den Papieren General Dąbrowskis: Er nennt Antoni Prusimski, den enteigneten Besitzer von Trąbczyn, als den Mann in Dresden, der während der Abwesenheit des Schreibers die Korrespondenz weiterführen wird."
+  card_title: "Nowakowski's letter from Dresden, 1800 (Dąbrowski papers)"
+  card_title_de: "Nowakowskis Brief aus Dresden, 1800 (Papiere Dąbrowskis)"
+  full_title: null
+  full_title_de: null
+  original_title: "Korespondencja polska z roku 8-go Rzeczypospolitej Francuskiej"
+  original_title_card: null
+  listed_in: null
+  types: [correspondence]
+  languages: [pl]
+  online_links: [{url: "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/17924067", label: "Szukaj w Archiwach", scans: true}]
+  description_de: ""
+  repository: "agad-warszawa"
+  era: "insurgency"
+  count: 1
+  pages: 2
+  first: "1800-06-08"
+  last: "1800-06-08"
+  span: "1800"
+  thumb: "/assets/thumbs/holding-agad13870t06p09.jpg"
 - slug: "agad14320139"
   ref: "1/432/0/1/139, scans 128-130"
   archive: "Archiwum Główne Akt Dawnych, Warszawa (AGAD)"

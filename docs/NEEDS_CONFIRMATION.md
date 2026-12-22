@@ -2653,3 +2653,21 @@ Thirteen saved files, imported 2026-12-13. Open:
 ## Chrzanowski 1859 (2026-12-16; renamed 2026-12-19)
 
 - **The year (settled 2026-12-19, the editor)**: 1859. The key, the short form and the labels were renamed from chrzanowski1858 / Chrzanowski 1858; the folder of the scan already said 1859. Holder and signature of the scan are unknown (the Mapster record could not be read).
+
+## AGAD 1/387/0/-/t.06 p.09, Nowakowski's letter from Dresden (added 2026-12-22)
+
+- **Who received it.** The letter says only "Mon très cher Ami". It is kept
+  among Dąbrowski's papers, but Claude thinks it was not written to him (the
+  writer says "ty", mentions the friend's pawned pistols and reports the
+  Emperor's words about Dąbrowski as news). The recipient field is empty.
+- **The reading** is Claude's, checked against a second AI reader, not by the
+  editor. Doubtful: the accent of "très", "Zachard", "Kastunecki".
+- **"On sam na łasce Brata siedzi"** (he himself lives on his brother's
+  charity): the letter does not say who "he" is. It is not taken to be
+  Prusimski.
+- **"Król Mitawski"** is taken to be Louis XVIII (Claude).
+- **The archive's card** on scan 1 names another fond (Archiwum Kameralne,
+  74 scans) than the online catalogue (Dąbrowski's files, 75 scans); the
+  edition follows the catalogue.
+- **The rest of part 9** is unread. The archive's name index lists Prusimski
+  for this part; this letter is the one place found so far.
