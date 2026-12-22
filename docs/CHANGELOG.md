@@ -11,6 +11,8 @@ Full history of decisions and corrections applied to the corpus, database, and r
   page, a timeline entry, two register entries (Nowakowski, General
   Dąbrowski), a connection to Prusimski's petition of 1803 and a link from
   Pachoński's dictionary entry. Not published.
+- Its recipient named as General Kniaziewicz (editor), from Kniaziewicz's
+  letter to Dąbrowski of 17 June 1800, scans 63-64.
 
 ## 2026-12-22: the scan check of Oe 1 Bü 14525, documents 1 and 2
 

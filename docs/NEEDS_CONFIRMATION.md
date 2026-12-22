@@ -2656,10 +2656,9 @@ Thirteen saved files, imported 2026-12-13. Open:
 
 ## AGAD 1/387/0/-/t.06 p.09, Nowakowski's letter from Dresden (added 2026-12-22)
 
-- **Who received it.** The letter says only "Mon très cher Ami". It is kept
-  among Dąbrowski's papers, but Claude thinks it was not written to him (the
-  writer says "ty", mentions the friend's pawned pistols and reports the
-  Emperor's words about Dąbrowski as news). The recipient field is empty.
+- **Who received it.** Settled 2026-12-22: General Kniaziewicz, who sent the
+  original on to Dąbrowski on 17 June 1800 (scans 63-64); the editor: "name
+  Kniaziewicz as the recipient". Still an inference: the letter names nobody.
 - **The reading** is Claude's, checked against a second AI reader, not by the
   editor. Doubtful: the accent of "très", "Zachard", "Kastunecki".
 - **"On sam na łasce Brata siedzi"** (he himself lives on his brother's

@@ -2,7 +2,7 @@
 claims:
 - {claim: "8 June 1800, Dresden; signed Nowakowski", where: "head and signature", verdict: supported}
 - {claim: "two letters, from Strasbourg and the Fort d'Étoile", where: "Dwa Twe Listy ...", verdict: supported}
-- {claim: "recipient a close friend with the Polish forces serving France", where: "Mon très cher Ami; depot; 'do Was'", verdict: "inference, stated as such on the holding page"}
+- {claim: "recipient very probably Kniaziewicz, who sent it on to Dąbrowski", where: "Kniaziewicz to Dąbrowski, 17 June 1800, scan 64", verdict: "the forwarding stated in scan 64; the recipient inferred from it"}
 - {claim: "Prusimski in Dresden will keep up communication while the writer is away", where: "to Prusimski tu będący ... utrzyma", verdict: supported}
 - {claim: "French advance to Augsburg; results looked for in Italy", where: "aż do Czasu wniścia do Auszburga; we Włoszech", verdict: supported}
 - {claim: "a collection for Poles passing through", where: "robić trzeba składkę", verdict: supported}

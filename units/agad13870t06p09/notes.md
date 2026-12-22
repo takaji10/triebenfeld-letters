@@ -29,7 +29,7 @@ struck out before "Coquin" (apparently "Citoyen") is not transcribed.
 
 ## Open
 
-- The recipient (unnamed; probably not Dąbrowski).
+- The recipient is an inference (very probably Kniaziewicz; see below).
 - "Zachard", "Kastunecki", and the accent of "très".
 - "On sam na łasce Brata siedzi" (he himself lives on his brother's charity):
   who "he" is does not follow from the letter; it is not taken to be Prusimski,
@@ -53,7 +53,6 @@ opens: "Posyłam Ci Obyw: Generale, w Oryginale list Nowakowskiego z Drezna,
 doczytasz się w nim zdania Cesarza o Sobie." So Kniaziewicz sent Dąbrowski
 Nowakowski's letter itself. This is very probably the letter of scans 5-6
 (it is from Dresden, nine days earlier, and reports the Emperor's words on
-Dąbrowski), and its recipient was then very probably Kniaziewicz. Not yet
-carried into the holding's recipient field or the reader's pages: the
-editor has not been asked. The rest of Kniaziewicz's letter, and a German
+Dąbrowski), and its recipient was then very probably Kniaziewicz. The editor ruled
+Kniaziewicz the recipient the same day; carried into the reader's pages. The rest of Kniaziewicz's letter, and a German
 note under the signature on scan 64, are not read.

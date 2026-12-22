@@ -114,6 +114,14 @@ people:
     tier: "Externally confirmed"
     variants: []
     identity: "Jan Henryk Dąbrowski (1755-1818), general, founder of the Polish Legions in Italy in 1797. In the letter of 8 June 1800 the Austrian Emperor is quoted calling him a rascal who was giving him a terrible diversion."
+  kniaziewicz:
+    display: "General Kniaziewicz"
+    render: "Kniaziewicz"
+    match: 'Kniaziewicz(?![a-zà-ÿ])'
+    only_in: [agad13870t06p09-1]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "General of brigade and chief of the Polish Legion of the Danube, as his letterhead in the same part of Dąbrowski's papers gives him. On 17 June 1800 he sent Nowakowski's letter from Dresden on to General Dąbrowski."
   nowakowski:
     display: "Stanisław Nowakowski"
     render: "Nowakowski"

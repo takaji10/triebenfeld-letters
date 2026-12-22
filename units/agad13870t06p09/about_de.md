@@ -10,4 +10,4 @@ Der Schreiber beantwortet zwei Briefe eines nahen Freundes, einen aus Straßburg
 
 ### Der Empfänger
 
-Der Brief nennt keinen Empfänger. Er liegt unter Dąbrowskis Papieren, ist aber wohl nicht an ihn gerichtet: Der Schreiber duzt seinen Freund, erwähnt dessen verpfändete Pistolen und gibt die Bemerkung über Dąbrowski als Neuigkeit weiter. Der Freund stand offenbar bei den polnischen Truppen im Dienst Frankreichs. <!-- context -->
+Der Brief nennt keinen Empfänger, war aber sehr wahrscheinlich an General Kniaziewicz gerichtet, den Befehlshaber der polnischen Donaulegion. Am 17. Juni 1800 schrieb Kniaziewicz aus Straßburg an General Dąbrowski: „Ich schicke Ihnen, Bürger General, Nowakowskis Brief aus Dresden im Original; Sie werden darin die Meinung des Kaisers über Sie lesen.“ Kniaziewiczs Schreiben liegt im selben Teil des Bandes (Scans 63 und 64) und ist hier nicht wiedergegeben. So erklärt sich, warum ein Brief an einen anderen Mann unter Dąbrowskis Papieren liegt. <!-- context -->
