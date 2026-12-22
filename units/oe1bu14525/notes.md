@@ -296,3 +296,12 @@ Unsure and unchanged: the day in document 12's closing date (29, one reader saw 
 (perhaps "Schmekel"); "Beugnitz" in document 13 (as in document 11); "Keemen" at 0053_a1 (looks like
 "Kema"). Not transcribed: the fee account above "No 1757." (document 12), small later sums on 0040_a2, a
 paraph at the foot of 0053_a1, and the catchwords.
+
+**Documents 15 to 17** (the same day, 17 pages): 16 lines corrected. In document 15 the decree of
+entry is of the 29th, not the 20th, of March 1802. In document 16 the former owners "inne gehabt" (not
+"nur gehabt") the lordship, and the Prince has "guten Fug" (not "Zug"). Left as before: the village
+names (the pages have "Diermowo", "Zogorow", "Skukum", "Switnik", "Kupaina", "Drzuwsie", "Gronizÿm",
+"Wroczÿn" and the like, and on page 1 of the second list "Swietnik", "Kupanica" and "Wolwa"),
+"Pszczew" (also written "Pszeczew" and "Psczew") and "Prusimski" (page "Pruszimski"). Unsure and
+unchanged: "Unsere" before "Kreis Justiz Rath" (perhaps "Unsern"). Not transcribed: a catchword "d.d" on
+0069_a2.
