@@ -437,11 +437,11 @@ groups:
 - name: The scan check
   items:
   - id: t1011-scan-check-oe1bu14525
-    title: Go on with the scan check of Oe 1 Bü 14525 (documents 4 to 44)
+    title: Go on with the scan check of Oe 1 Bü 14525 (documents 5 to 44)
     kind: claude
     text: 'The transcription of Oe 1 Bü 14525, the royal grants of estates to the Prince of Hohenlohe-Ingelfingen,
-      had never been compared word by word with the pages. Documents 1 to 3 are done (27 lines corrected,
-      not published). Claude is to read documents 4 to 44 the same way when you say so. Also open in documents
+      had never been compared word by word with the pages. Documents 1 to 4 are done (37 lines corrected,
+      not published). Claude is to read documents 5 to 44 the same way when you say so. Also open in documents
       1 and 2: the numbers 2398 and 2680 and a fee note at the foot of two pages, and the catchwords,
       are not yet in the transcription.'
     points: []
@@ -450,7 +450,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 018e9ccf
+    h: 30e984c2
 - name: Cross-project synthesis and era essays
   items:
   - id: t948-cross-corpus-findings-sweep

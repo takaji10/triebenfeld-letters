@@ -30,7 +30,7 @@
 2,2,237,238,¬,Trąb,czyn,Trąbczyn,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,4,,en April 1800. hier und zugleich auf Trąb¬ || czyn eingetragen worden ist.
 2,3,244,245,¬,Ingel,fingen,Ingelfingen,join,high,joined form occurs elsewhere in this corpus,False,92,,1,,11,,dem regierenden Fürst von Hohenlohe Ingel¬ || fingen Friedrich Ludwig wegen des für den¬
 2,3,245,246,¬,den,selben,denselben,join,high,joined form occurs elsewhere in this corpus,False,18,,299,,8,,fingen Friedrich Ludwig wegen des für den¬ || selben auf den Grund der Donations-Urkunde
-3,1,281,282,¬,Un,serm,Unserm,join,high,joined form occurs elsewhere in this corpus,False,30,,0,,2,," Milde, sehr geneigt sind, die Uns und Un¬ || serm Königlichen Hause geleisteten guten u"
+3,1,281,282,¬,Un,serm,Unserm,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,2,," Milde, sehr geneigt sind, die Uns und Un¬ || serm Königlichen Hause geleisteten guten u"
 3,1,282,283,¬,er,sprießlichen,ersprießlichen,join,high,joined form occurs elsewhere in this corpus,False,8,,6,,2,,öniglichen Hause geleisteten guten und er¬ || sprießlichen Dienste durch besondere Merkm
 3,1,283,284,¬,Un,sers,Unsers,join,high,joined form occurs elsewhere in this corpus,False,19,,0,,2,,ichen Dienste durch besondere Merkmale Un¬ || sers Königlichen Wohlwollens zu erkennen u
 3,1,284,285,¬,ver,gelten,vergelten,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,"lichen Wohlwollens zu erkennen und zu ver¬ || gelten, Wir die von dem Hochgebohrnen Fürs"
@@ -51,10 +51,10 @@
 3,3,348,349,¬,Ingel,fingen,Ingelfingen,join,high,joined form occurs elsewhere in this corpus,False,92,,1,,11,,"Regierenden Fürsten Hohenlohe, Ingel¬ || fingen zum erb und eigenthümlichen"
 3,3,353,354,¬,Osi,ny,Osiny,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"Nowa wies, Łazy, Alt und Neu-Laske, Osi¬ || ny, Hauland Trąbczyński Koninschen"
 4,1,376,377,¬,Wohlwol,lens,Wohlwollens,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,1,,"ondere Merckmahle Unseres Königl. Wohlwol¬ || lens zu erkennen, und zu vergelten, Wir"
-4,1,385,386,¬,aus,gezeichneten,ausgezeichneten,join,high,joined form occurs elsewhere in this corpus,False,10,,37,,2,,"hen Hause, geleisteten wichtigen, und aus¬ || gezeichneten, und nützlichen Diensten, in "
+4,1,385,386,¬,ausge,zeichneten,ausgezeichneten,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,1,,"ichen Hause, geleisteten wichtigen, ausge¬ || zeichneten, und nützlichen Diensten, in Un"
 4,1,394,395,¬,Zu,behörungen,Zubehörungen,join,high,joined form occurs elsewhere in this corpus,False,17,,358,,2,,"tinenzien in Cujavien, mit allen ihren Zu¬ || behörungen, sie mögen Nahmen haben, wie si"
 4,2,402,403,¬,derge,stalt,dergestalt,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,3,,"e der Kur und Unsere übrigen Landen derge¬ || stalt, und also, daß obgedachter Unsern fr"
-4,2,406,407,¬,her,ausgeübet,herausgeübet,join,held,"held: a real word broken at the line end; the joined form is a period, Latin, Polish or name spelling (checked 2026-09-28)",False,0,0,2,4610077,4,13," und Gerechtigkeiten, wie solche Zeit her¬ || ausgeübet worden, oder recht mäßig ausgeüb"
+4,2,406,407,¬,her,ausgeübet,herausgeübet,join,held,"held: a real word broken at the line end; the joined form is a period, Latin, Polish or name spelling (checked 2026-09-28)",False,0,0,2,4610077,4,13," und Gerechtigkeiten, wie solche Zeit her¬ || ausgeübet worden, und recht mäßig ausgeübe"
 4,2,412,413,¬,einwohl,erworbenes,einwohlerworbenes,join,high,head is not a word on its own,False,0,0,0,0,5,,"n nach benutzt werden können, als einwohl¬ || erworbenes, und unverschränktes Eigenthum,"
 4,2,413,414,¬,je,doch,jedoch,join,high,joined form occurs elsewhere in this corpus,False,15,,2,,1,,"rbenes, und unverschränktes Eigenthum, je¬ || doch unter dem Vorbehalt, der gleich ander"
 4,2,415,416,¬,zule,genden,zulegenden,join,high,head is not a word on its own,False,0,951,0,89,3,,"re Süd-Preussischen Vasallen, darauf zule¬ || genden Landesherrlichen Steuern und andern"
@@ -154,7 +154,7 @@
 10,1,1099,1100,¬,nachbe,nannten,nachbenannten,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,3,,"resolvirt haben Seiner Liebden die nachbe¬ || nannten ehemals geistlichen Güter, nähmlic"
 10,2,1117,1118,¬,ge,rechtigkeiten,gerechtigkeiten,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,1,,"mit allen darauf haftenden Rechten und ge¬ || rechtigkeiten, wie solche zeithero ausgeüb"
 10,2,1122,1123,¬,an,gehörigen,angehörigen,join,high,"joined form attested in DWDS (15,688 hits)",False,0,15688,133,,22,,"h benutzt werden können, und mit allen an¬ || gehörigen Ländereyen an Äckern, Waldungen "
-10,2,1133,1134,¬,wer,des,werdes,join,high,"joined form attested in DWDS (165,034 hits)",False,0,165034,1,,193,,"rmit so gnädig als ernstlich, daß Sie wer¬ || des mehrgedachten Herrn Fürsten pp in dem "
+10,2,1133,1134,¬,wer,des,werdes,join,high,"joined form attested in DWDS (165,034 hits)",False,0,165034,1,,194,,"rmit so gnädig als ernstlich, daß Sie wer¬ || des mehrgedachten Herrn Fürsten pp in dem "
 10,2,1137,1138,¬,ver,erben,vererben,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,18,, auf welche Dieselben solche dereinst ver¬ || erben oder sonst durch andere actus inter 
 10,2,1143,1144,¬,ver,statten,verstatten,join,high,head is not a word on its own,False,0,531,0,0,3,," von andern geschehe, veranlaßen oder ver¬ || statten, bey Vermeidung Unserer Allerhöchs"
 10,2,1144,1145,¬,Un,gnade,Ungnade,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,12,,", bey Vermeidung Unserer Allerhöchsten Un¬ || gnade, und unausbleiblichen strengen Ahndu"
@@ -162,7 +162,7 @@
 11,1,1171,1172,¬,Un,sers,Unsers,join,high,joined form occurs elsewhere in this corpus,False,19,,0,,2,,"d erklären hiemit, und in Kraft dieses Un¬ || sers offenen Briefes, für Uns und Unsere N"
 11,1,1174,1175,¬,Hochge,bohrnen,Hochgebohrnen,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,1,,"nden, daß Wir, aus besonderer, dem Hochge¬ || bohrnen Fürsten, Unserm freundlich lieben "
 11,1,1177,1178,¬,Zunei,gung,Zuneigung,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,3,,"ingen, zutragenden Freundschaft und Zunei¬ || gung, wie auch um demselben für die Uns un"
-11,1,1178,1179,¬,Un,serm,Unserm,join,high,joined form occurs elsewhere in this corpus,False,30,,0,,2,, wie auch um demselben für die Uns und Un¬ || serm Königlichem Hause geleisteten ausgeze
+11,1,1178,1179,¬,Un,serm,Unserm,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,2,, wie auch um demselben für die Uns und Un¬ || serm Königlichem Hause geleisteten ausgeze
 11,1,1180,1181,¬,Un,serer,Unserer,join,high,joined form occurs elsewhere in this corpus,False,51,,0,,3,,"rieslichen Dienste, einen neuen Beweis Un¬ || serer Königlichen Erkenntlichkeit zu geben"
 11,1,1181,1182,¬,be,wogen,bewogen,join,high,joined form occurs elsewhere in this corpus,False,1,,1,,1,,"iglichen Erkenntlichkeit zu geben, Uns be¬ || wogen gefunden. Seiner Liebden annoch die,"
 11,1,1182,1183,¬,de,nen,denen,join,high,joined form occurs elsewhere in this corpus,False,6,,22,,11,,"efunden. Seiner Liebden annoch die, zu de¬ || nen, denenselben durch die Urkunde vom 19."
@@ -275,12 +275,12 @@
 17,1,1974,1975,¬,die,sem,diesem,join,high,joined form occurs elsewhere in this corpus,False,14,,273,,2,,Urkunden und erklären mit die¬ || sem Unserm offenen Briefe für
 17,1,1978,1979,¬,Lan,den,Landen,join,high,joined form occurs elsewhere in this corpus,False,25,,0,,299,,"Chur und Unsern übrigen Lan¬ || den, daß nachdem Uns aller¬"
 17,1,1979,1980,¬,aller,unterthänigst,allerunterthänigst,join,high,joined form occurs elsewhere in this corpus,False,6,,5,,3,,"den, daß nachdem Uns aller¬ || unterthänigst vorgetragen"
-17,1,1981,1982,¬,Un,sere,Unsere,join,high,joined form occurs elsewhere in this corpus,False,45,,0,,1,,"worden, welchergestalt Un¬ || sere Absicht, dem Hochgebohrnen"
+17,1,1981,1982,¬,Un,sere,Unsere,join,high,joined form occurs elsewhere in this corpus,False,44,,0,,1,,"worden, welchergestalt Un¬ || sere Absicht, dem Hochgebohrnen"
 17,1,1985,1986,¬,Ho,henlohe,Hohenlohe,join,high,joined form occurs elsewhere in this corpus,False,107,,0,,3,,regierenden Fürsten von Ho¬ || henlohe Ingelfingen durch die
 17,1,1987,1988,¬,entwiche,nen,entwichenen,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,11,,Verleihung der dem entwiche¬ || nen ehemaligen Starosten
 17,1,1989,1990,¬,ge,wesenen,gewesenen,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,1,,v. Prusimski zugehörig ge¬ || wesenen Güther ein Merkmal
 17,2,1994,1995,¬,Erkennt,lichkeit,Erkenntlichkeit,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,2,,wie auch Unserer Königl. Erkennt¬ || lichkeit für die Uns und Unserm
-17,2,1996,1997,¬,aus,gezeichneten,ausgezeichneten,join,high,joined form occurs elsewhere in this corpus,False,10,,37,,2,,Königl. Hause geleisteten aus¬ || gezeichneten und ersprießlichen
+17,2,1996,1997,¬,aus,gezeichneten,ausgezeichneten,join,high,joined form occurs elsewhere in this corpus,False,10,,37,,1,,Königl. Hause geleisteten aus¬ || gezeichneten und ersprießlichen
 17,2,1999,2000,¬,bela,stet,belastet,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,1,,"Güther mit vielen Schulden bela¬ || stet gewesen, nicht ganz, wie Wir"
 17,2,2003,2004,¬,ehe,mals,ehemals,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,2,,"Liebden die nachbenannten ehe¬ || mals Geistlichen Güther, nehm¬"
 17,2,2004,2005,¬,nehm,lich,nehmlich,join,high,joined form occurs elsewhere in this corpus,False,12,,0,,9,,"mals Geistlichen Güther, nehm¬ || lich die Dörffer Betsche, Swi¬"
@@ -341,7 +341,7 @@
 18,4,2235,2236,¬,hier,mit,hiermit,join,high,joined form occurs elsewhere in this corpus,False,32,,5,,136,,Wir thun auch solches hier¬ || mit und in Kraft dieses aus
 18,4,2237,2238,¬,Voll,kommenheiten,Vollkommenheiten,join,high,"joined form attested in DWDS (35,120 hits)",False,0,35120,0,,1,,"Königlicher Macht und Voll¬ || kommenheiten, für Uns und"
 18,4,2242,2243,¬,derge,stalt,dergestalt,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,3,,"übrigen Landen, derge¬ || stalt und also, daß ob¬"
-18,4,2243,2244,¬,ob,gedachter,obgedachter,join,high,joined form occurs elsewhere in this corpus,False,11,,4,,2,,"stalt und also, daß ob¬ || gedachter Unser freundlich"
+18,4,2243,2244,¬,ob,gedachter,obgedachter,join,high,joined form occurs elsewhere in this corpus,False,11,,4,,1,,"stalt und also, daß ob¬ || gedachter Unser freundlich"
 18,4,2245,2246,¬,regie,rende,regierende,join,high,joined form occurs elsewhere in this corpus,False,17,,0,,1,,"lieber Oheim, der regie¬ || rende Fürst von Hohen¬"
 18,4,2246,2247,¬,Hohen,lohe,Hohenlohe,join,high,joined form occurs elsewhere in this corpus,False,107,,2,,6,,rende Fürst von Hohen¬ || lohe Ingelfingen obbe¬
 18,4,2247,2248,¬,obbe,nannte,obbenannte,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,2,,lohe Ingelfingen obbe¬ || nannte zu den Gütern
@@ -471,7 +471,7 @@
 23,2,2975,2976,¬,Grabi,enice,Grabienice,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,"gegen Morgen mit Podbiele und Grabi¬ || enice hat eine Ek[?]grenze mit Grabienice,"
 23,2,2982,2983,¬,Retra,dition,Retradition,join,high,head is not a word on its own,False,0,0,0,118,1,,im Jahr 1799. eine gerichtliche Retra¬ || dition vorgenommen würde zeigten
 23,2,2986,2987,¬,Domi,nium,Dominium,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,2,,"abgerissen worden, die das Domi¬ || nium vindiciren will hier jedoch"
-23,3,2992,2993,¬,des,selben,desselben,join,high,joined form occurs elsewhere in this corpus,False,8,,193,,8,,vermeßen und der Flächen Innhalt des¬ || selben auf 1724 M. 2. R. ausgemit¬
+23,3,2992,2993,¬,des,selben,desselben,join,high,joined form occurs elsewhere in this corpus,False,8,,194,,8,,vermeßen und der Flächen Innhalt des¬ || selben auf 1724 M. 2. R. ausgemit¬
 23,3,2993,2994,¬,ausgemit,telt,ausgemittelt,join,high,head is not a word on its own,False,0,580,0,0,1,,"selben auf 1724 M. 2. R. ausgemit¬ || telt worden, behufs dieser Taxe"
 23,3,2996,2997,¬,ver,eideter,vereideter,join,high,head is not a word on its own,False,0,60,0,0,1,,des Conducteurs Chwalowski und 2er ver¬ || eideter Bautners bonitiret und nach
 23,3,3002,3003,¬,Wei,tzen,Weitzen,join,held,"held: a real word broken at the line end; the joined form is a period, Latin, Polish or name spelling (checked 2026-09-28)",False,0,137,0,109764,2,4960,stehen wo man in 1ten Tracht Wei¬ || tzen in 2te Tracht gerste in 3t.

@@ -249,3 +249,7 @@ Seen on the pages and not yet in the transcription: "2398." and a three-line fee
 **Document 3** (the same day): 9 lines corrected; no change to the English. Names and places left in the
 edition's spelling as above (also "Friederich" for Friedrich, "Sied-" for "Süd-", unsure). The catchword at
 the foot of the first page is torn.
+
+**Document 4** (the same day): 10 lines corrected, one word of the English. Left in the edition's spelling:
+Trąbczyn and Trąbczyński (the page of the title, 0014_a1's copy, seems to begin with W; not settled),
+Szetlewek, Brzyce, Osiny. "Allerhöchstvollzogen" is cut off at the edge.

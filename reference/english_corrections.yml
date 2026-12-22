@@ -1046,3 +1046,4 @@ corrections:
 - {pad: oe1bu14525-001, page: 7, find: "of Prijce together", replace: "of Brzyce together", why: "dorfs Brzyce: the transcription had Prijce"}
 - {pad: oe1bu14525-002, page: 2, find: "Judicially secured debts and other real obligations.", replace: "II. Judicially secured debts and other real obligations.", why: "the heading is numbered II on the page"}
 - {pad: oe1bu14525-002, page: 2, find: "A protestation pro salvando", replace: "2. A protestation pro salvando", why: "the entry is numbered 2 in the margin"}
+- {pad: oe1bu14525-004, page: 2, find: "been exercised or may lawfully", replace: "been exercised and may lawfully", why: "ausgeübet worden, und recht mäßig: the scan has und"}
