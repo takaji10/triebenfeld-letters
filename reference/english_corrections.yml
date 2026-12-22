@@ -1050,3 +1050,5 @@ corrections:
 # Oe 1 Bü 14525, the scan check of 2026-12-22, document 6.
 - {pad: oe1bu14525-006, page: 1, find: "by the instrument of the 19th of June,", replace: "by the instrument of the 19th of June of this year,", why: "vom 19ten Juny d. J.: the scan has d. J."}
 - {pad: oe1bu14525-006, page: 1, find: "Karezin[uncertain: Karezin]", replace: "Karezin", why: "the scan reads Karezin plainly"}
+# Oe 1 Bü 14525, the scan check of 2026-12-22, document 7.
+- {pad: oe1bu14525-007, page: 9, find: "Husarrenth", replace: "Husarreuth", why: "the signature reads Husarreuth on the scan"}

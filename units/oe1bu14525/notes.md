@@ -264,3 +264,8 @@ reading and the form of the other copies. "Prusimski" (page "Pruszinski") and "S
 **Document 6** (the same day): 16 lines corrected, two places of the English. Left in the edition's spelling:
 the village names of the list (page "Stalun", "Siwiecin" perhaps). "und Unserm" (perhaps "Unsern"),
 "hochgebohren" and "daß sie weder" (very faint) stand.
+
+**Document 7** (the same day): 19 lines corrected, one name of the English (Husarreuth). Left as the editor
+approved on 2026-09-15: "Broniki" (the page of the certificate writes "Moniki" at one place, "Broniki" at the
+next), the Ingrossator "Beda" (page "Meda" on one signature) and "Schleyer" (page "Schayer"). Not in the
+transcription: the fee note "Copia vidim: ... cop: 8" and "z. A. 5222" in the left margin of 0021_a2.
