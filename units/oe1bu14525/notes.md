@@ -305,3 +305,13 @@ names (the pages have "Diermowo", "Zogorow", "Skukum", "Switnik", "Kupaina", "Dr
 "Pszczew" (also written "Pszeczew" and "Psczew") and "Prusimski" (page "Pruszimski"). Unsure and
 unchanged: "Unsere" before "Kreis Justiz Rath" (perhaps "Unsern"). Not transcribed: a catchword "d.d" on
 0069_a2.
+
+**Documents 18 to 20** (the same day, 13 pages): 21 lines corrected. The royal letter of document 19
+closes "Sind Euch" (not "und Euch") and writes "ehemals geistlichen"; the attestation of document 18
+has "Berlin d: 19t. Juny" (not "Berliner 19. Juny") and "der übrigen abschriftlich beygefügter
+Documente"; "Betschen" for "Betsche" three times. Left as before: the names ("Zagorow" on the pages
+where the text has "Zagorowo", "Kopoyno" for "Kopojno", "Poncher" or "Pomher", "Glenz" for Glenck,
+"Psczew", "Schleyer[?]"). "Meuser[?]" in document 20 looks like "Meeser" on the page: left until the
+same signature has been read in documents 30, 31 and 42. Unsure and unchanged: "underklären"
+(document 18), "noch den" or "nach den". Not transcribed: the fee notes, the numbers "2460." and
+"2403." and the "Cito" below the addresses, and the stamps.
