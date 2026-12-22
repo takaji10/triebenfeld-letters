@@ -17,6 +17,8 @@ Albert Breyer (1889-1939), a teacher at the German school in Sompolno and a hist
 
 Breyer's date for the grant of land to the Łazińsk colonists, about 1880 with a question mark, can be set against the colony's liquidation table, which gives 14 June 1892 ([[unit:apl399806603]]). <!-- context -->
 
+**A settler's origin.** Another of Breyer's notebooks, which is not part of the text given here, copies a list that appears to date from 1838. One of its lines names Bruntsch, a holder (okupnik) in the Trąbczyn Olędry, from "Benszen" in Prussia, very probably Bentschen (Zbąszyń), with the number 58, probably an age. <!-- context -->
+
 ### Related holdings
 
 The summons of 1860 against the colonists of the two Łazińska colonies, from the same papers of Albert Breyer ([[unit:app539680783]]). Breyer's copies on the parcelling of Zagórów and Trąbczyn in 1806 ([[unit:app539680801]]). <!-- context -->

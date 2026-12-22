@@ -40,6 +40,7 @@ _KEEP = []
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import translate as T                      # client, prices, pad, glossary loading
+import claude_api
 import sys
 _KEEP.append(sys.stdout)
 sys.stdout = _STDOUT
@@ -47,44 +48,43 @@ sys.stdout = _STDOUT
 SHEET = os.path.join(ROOT, 'review', 'translation_review.csv')
 RAW = os.path.join(ROOT, 'cache', 'translation-raw')
 STATE = os.path.join(RAW, '_repair_batches.json')
-MAX_TOKENS = 4000                          # one page of English, not a whole letter
+MAX_TOKENS = 16000                         # one page of English, and the thinking
 ABBREV_RUN = [False]       # set by main() so apply_repair can record the reason
 
 
-TOOL = {
-    'name': 'submit_repair',
-    'description': 'Return the corrected English for this one manuscript page.',
-    'input_schema': {
-        'type': 'object',
-        'properties': {
-            'en': {'type': 'string',
-                   'description': 'The corrected English for this page.'},
-            'marker_count': {'type': 'integer',
-                             'description': 'How many [illegible]/[uncertain: ]/'
-                                            '[text lost] markers the English now carries.'},
-            'applied': {
-                'type': 'array',
-                'description': 'Corrections you folded in silently.',
-                'items': {'type': 'object', 'properties': {
-                    'de': {'type': 'string'}, 'as': {'type': 'string'}},
-                    'required': ['de', 'as']}},
-            'still_uncertain': {
-                'type': 'array',
-                'description': 'Emendations you did NOT apply, left visibly marked '
-                               'because the intended word is genuinely in doubt.',
-                'items': {'type': 'object', 'properties': {
-                    'de': {'type': 'string'}, 'why': {'type': 'string'}},
-                    'required': ['de', 'why']}},
-        },
-        'required': ['en', 'marker_count'],
+SCHEMA = {
+    'type': 'object',
+    'properties': {
+        'en': {'type': 'string',
+               'description': 'The corrected English for this page.'},
+        'marker_count': {'type': 'integer',
+                         'description': 'How many [illegible]/[uncertain: ]/'
+                                        '[text lost] markers the English now carries.'},
+        'applied': {
+            'type': 'array',
+            'description': 'Corrections you folded in silently.',
+            'items': {'type': 'object', 'properties': {
+                'de': {'type': 'string'}, 'as': {'type': 'string'}},
+                'required': ['de', 'as']}},
+        'still_uncertain': {
+            'type': 'array',
+            'description': 'Emendations you did NOT apply, left visibly marked '
+                           'because the intended word is genuinely in doubt.',
+            'items': {'type': 'object', 'properties': {
+                'de': {'type': 'string'}, 'why': {'type': 'string'}},
+                'required': ['de', 'why']}},
     },
+    'required': ['en', 'marker_count'],
 }
 
 
 def build_system(g):
     return f"""\
-You are correcting one page of an English translation of an early-19th-century \
-German letter, transcribed from Kurrent handwriting by machine.
+{T.unit_preamble(T.UNIT).replace('You are translating', 'You are correcting the English translation of one page from')}
+
+The original was transcribed from a handwritten or printed document. Most \
+documents are German; where a page is in another language the request says so, \
+and what is said here about the German applies to that language.
 
 EDITORIAL POLICY
 {g['editorial_policy']}
@@ -162,13 +162,15 @@ def user_block(rec, page_no, en, emends):
     for p in rec['pages']:
         if p['page'] == page_no:
             de = p.get('reading') or p.get('diplomatic') or ''
-    lines = [f"Letter {rec['letter_id']}, manuscript page {page_no}.", '',
-             'GERMAN AS TRANSCRIBED:', de, '', 'ENGLISH AS PUBLISHED:', en, '',
+    lang = T.LANG.get(str(rec['letter_id']))
+    lines = [f"Document {rec['letter_id']}, manuscript page {page_no}."
+             + (f' This document is in {lang}, not German.' if lang else ''), '',
+             'ORIGINAL AS TRANSCRIBED:', de, '', 'ENGLISH AS PUBLISHED:', en, '',
              'EMENDATIONS RECORDED BUT NOT APPLIED:']
     for e in emends:
         lines.append(f"  - {e['de']!r} probably reads {e['proposed']!r}"
                      + (f"   ({e['why']})" if e.get('why') else ''))
-    lines += ['', 'Return the corrected English for this page via submit_repair.']
+    lines += ['', 'Return the corrected English for this page.']
     return '\n'.join(lines)
 
 
@@ -176,7 +178,7 @@ def params(rec, page_no, en, emends, system, model=None):
     return dict(model=model or T.MODEL, max_tokens=MAX_TOKENS,
                 system=[{'type': 'text', 'text': system,
                          'cache_control': {'type': 'ephemeral'}}],
-                tools=[TOOL], tool_choice={'type': 'tool', 'name': 'submit_repair'},
+                output_config=claude_api.output_config(SCHEMA),
                 messages=[{'role': 'user',
                            'content': user_block(rec, page_no, en, emends)}])
 
@@ -239,10 +241,9 @@ def main():
                     print(f'  {res.custom_id}: {res.result.type}')
                     continue
                 lid, pg = res.custom_id[1:].split('_p')
-                payload = None
-                for blk in res.result.message.content:
-                    if blk.type == 'tool_use':
-                        payload = blk.input
+                payload, why = claude_api.answer(res.result.message)
+                if payload is None:
+                    print(f'  {res.custom_id}: {why} - not applied')
                 if payload and apply_repair(lid, int(pg), payload):
                     got += 1
                 u = res.result.message.usage
@@ -306,13 +307,13 @@ def main():
     t0 = time.time()
     for i, (lid, pg, en, em, rec) in enumerate(todo, 1):
         try:
-            with client.messages.stream(**params(rec, pg, en, em, system, a.model)) as s:
-                msg = s.get_final_message()
+            msg = claude_api.stream(client, params(rec, pg, en, em, system, a.model))
         except anthropic.APIStatusError as e:
             print(f'  [{i}/{len(todo)}] L{lid} p{pg} - API error {e.status_code}')
             continue
-        payload = next((b.input for b in msg.content if b.type == 'tool_use'), None)
+        payload, why = claude_api.answer(msg)
         if not payload:
+            print(f'  [{i}/{len(todo)}] L{lid} p{pg} - {why}, not applied')
             continue
         apply_repair(lid, pg, payload)
         u = msg.usage

@@ -4,6 +4,21 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-22: the Bruntsch line of 1838 (t964)
+
+The page of Breyer's notebooks (APP 53/968/0/-/669) names Bruntsch of the Trąbczyn Olędry, from Bentzen. The settlers' origin is a research note and to-do t1010.
+
+## 2026-12-22: Wąsicki's Poznań table (t930)
+
+The table of pp. 162-167, as the editor reviewed it, is on the work's page in place of the pictures.
+
+## 2026-12-22: the middle of Konin Gr.136 (t012)
+
+The house-by-house description of Trąbczyn, Osiny, Łazy and Nowa Wieś (leaves 121 verso to 122 verso) transcribed from the
+scans, with J. Deresiewicz's print of the entry as the second reading, and translated; leaf 122 is a fifth page of the
+holding. Four readings of the first page corrected: "Idąc", "takaż y tyla", "wrotami", "Garce 2". The paid scripts also
+moved to Claude Opus 5.6 the same day (`pipeline/claude_api.py`).
+
 ## 2026-12-21: the search for disagreements closed (t970)
 
 The closing check of `docs/DISCREPANCY_PLAN.md`: the Miączyński page read for its claims, the prose of 21 December checked

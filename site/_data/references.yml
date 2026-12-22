@@ -12821,7 +12821,7 @@ person:
           Generalbevollmächtigter des Fürsten zu Hohenlohe, das Gut Witów im Kreis Warta an Franz Meierowitz
           zu verkaufen, sobald der Verkauf an Honrichs aufgehoben ist, der weder zum Besitz fähig …
   hoym:
-    total: 236
+    total: 237
     groups:
     - key: letter
       en: Letters
@@ -13134,7 +13134,7 @@ person:
     - key: literature
       en: Literature
       de: Literatur
-      n: 204
+      n: 205
       items:
       - links:
         - url: /literature/held1801/#p-4
@@ -13865,6 +13865,10 @@ person:
           url_de: /de/literatur/wasicki1953/#p-144
           en: p. 144
           de: S. 144
+        - url: /literature/wasicki1953/#p-164
+          url_de: /de/literatur/wasicki1953/#p-164
+          en: p. 164
+          de: S. 164
         why_en: ''
         why_de: ''
       - links:
@@ -20384,9 +20388,9 @@ person:
         - url: /documents/app53170koningr136/1/
           en: 12 July 1754 · 53/17/0/-/Konin Gr.136, document 1
           de: 12. Juli 1754 · 53/17/0/-/Konin Gr.136, Dokument 1
-        why_en: In July 1754 the Trąbczyn estate was inspected at the request of Katarzyna Prusimska,
-          born Rozdrażewska, the widow of Paweł Prusimski, the King's chamberlain and owner of Trąbczyn,
-          who had died shortly before, and who held her dower and a …
+        why_en: The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records
+          of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at
+          the request of Katarzyna Prusimska, born …
         why_de: Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten
           des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der
           Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte.
@@ -22855,9 +22859,9 @@ person:
         - url: /documents/app53170koningr136/1/
           en: 12 July 1754 · 53/17/0/-/Konin Gr.136, document 1
           de: 12. Juli 1754 · 53/17/0/-/Konin Gr.136, Dokument 1
-        why_en: In July 1754 the Trąbczyn estate was inspected at the request of Katarzyna Prusimska,
-          born Rozdrażewska, the widow of Paweł Prusimski, the King's chamberlain and owner of Trąbczyn,
-          who had died shortly before, and who held her dower and a …
+        why_en: The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records
+          of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at
+          the request of Katarzyna Prusimska, born …
         why_de: Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten
           des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der
           Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte.
@@ -27144,8 +27148,9 @@ person:
         - url: /documents/app53170koningr136/1/
           en: 12 July 1754 · 53/17/0/-/Konin Gr.136, document 1
           de: 12. Juli 1754 · 53/17/0/-/Konin Gr.136, Dokument 1
-        why_en: The court messenger Bartłomiej Szeptycki of Trąbczyn made the inspection on 9 July and
-          reported it at the municipal court at Konin on 12 July 1754.
+        why_en: The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records
+          of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at
+          the request of Katarzyna Prusimska, born …
         why_de: Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten
           des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der
           Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte.
@@ -34902,9 +34907,9 @@ place:
         - url: /documents/app53170koningr136/1/
           en: 12 July 1754 · 53/17/0/-/Konin Gr.136, document 1
           de: 12. Juli 1754 · 53/17/0/-/Konin Gr.136, Dokument 1
-        why_en: In July 1754 the Trąbczyn estate was inspected at the request of Katarzyna Prusimska,
-          born Rozdrażewska, the widow of Paweł Prusimski, the King's chamberlain and owner of Trąbczyn,
-          who had died shortly before, and who held her dower and a …
+        why_en: The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records
+          of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at
+          the request of Katarzyna Prusimska, born …
         why_de: Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten
           des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der
           Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte.
@@ -43734,8 +43739,9 @@ place:
         - url: /documents/app53170koningr136/1/
           en: 12 July 1754 · 53/17/0/-/Konin Gr.136, document 1
           de: 12. Juli 1754 · 53/17/0/-/Konin Gr.136, Dokument 1
-        why_en: The court messenger Bartłomiej Szeptycki of Trąbczyn made the inspection on 9 July and
-          reported it at the municipal court at Konin on 12 July 1754.
+        why_en: The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records
+          of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at
+          the request of Katarzyna Prusimska, born …
         why_de: Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten
           des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der
           Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte.
@@ -53591,9 +53597,9 @@ place:
         - url: /documents/app53170koningr136/1/
           en: 12 July 1754 · 53/17/0/-/Konin Gr.136, document 1
           de: 12. Juli 1754 · 53/17/0/-/Konin Gr.136, Dokument 1
-        why_en: In July 1754 the Trąbczyn estate was inspected at the request of Katarzyna Prusimska,
-          born Rozdrażewska, the widow of Paweł Prusimski, the King's chamberlain and owner of Trąbczyn,
-          who had died shortly before, and who held her dower and a …
+        why_en: The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records
+          of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at
+          the request of Katarzyna Prusimska, born …
         why_de: Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten
           des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der
           Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte.
@@ -56542,7 +56548,7 @@ place:
           says, was almost entirely spoiled.
         why_de: Triebenfeld bestätigt das durch Lombardini überbrachte Schreiben vom 26..
   pyzdry:
-    total: 129
+    total: 130
     groups:
     - key: decree
       en: Decrees
@@ -56896,7 +56902,7 @@ place:
     - key: literature
       en: Literature
       de: Literatur
-      n: 98
+      n: 99
       items:
       - links:
         - url: /literature/feuerbraende1807/#p-2-67
@@ -57086,6 +57092,13 @@ place:
           en: Rusiński (1947), The settlements of the so-called Olęders in the former voivodeship of Poznań,
             p. 13
           de: Rusiński (1947), Osady tzw. „olędrów” w dawnym województwie poznańskim, S. 13
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/wasicki1953/#p-165
+          url_de: /de/literatur/wasicki1953/#p-165
+          en: Wąsicki (1953), German Colonisation in the Period of South Prussia, 1793–1806, p. 165
+          de: Wąsicki (1953), Kolonizacja niemiecka w okresie Prus Południowych 1793 – 1806, S. 165
         why_en: ''
         why_de: ''
       - links:
@@ -60463,8 +60476,8 @@ place:
         - url: /documents/app53170koningr136/1/
           en: 12 July 1754 · 53/17/0/-/Konin Gr.136, document 1
           de: 12. Juli 1754 · 53/17/0/-/Konin Gr.136, Dokument 1
-        why_en: The people who owe labour in Trąbczyn, Osiny, Łazy and Nowa Wieś are counted as full farmers,
-          half-farmers, cottagers and lodgers.
+        why_en: A list counts the people who owe labour in Trąbczyn, Osiny, Łazy and Nowa Wieś as full
+          farmers, half-farmers, cottagers and lodgers.
         why_de: Eine Aufstellung zählt die dienstpflichtigen Leute in Trąbczyn, Osiny, Łazy und Nowa Wieś
           nach Vollbauern, Halbbauern, Häuslern und Einliegern.
     - key: visitation
@@ -61909,7 +61922,7 @@ place:
           Vater habe an den Unruhen keinen Anteil gehabt, sei in Abwesenheit verurteilt worden und gestorben,
           ehe er von der Konfiskation erfahren habe.
   krotoszyn:
-    total: 117
+    total: 118
     groups:
     - key: letter
       en: Letters
@@ -62043,7 +62056,7 @@ place:
     - key: literature
       en: Literature
       de: Literatur
-      n: 102
+      n: 103
       items:
       - links:
         - url: /literature/held1801/#p-front
@@ -62482,10 +62495,14 @@ place:
         why_en: ''
         why_de: ''
       - links:
+        - url: /literature/wasicki1953/#p-163
+          url_de: /de/literatur/wasicki1953/#p-163
+          en: Wąsicki (1953), German Colonisation in the Period of South Prussia, 1793–1806, p. 163
+          de: Wąsicki (1953), Kolonizacja niemiecka w okresie Prus Południowych 1793 – 1806, S. 163
         - url: /literature/wasicki1953/#p-179
           url_de: /de/literatur/wasicki1953/#p-179
-          en: Wąsicki (1953), German Colonisation in the Period of South Prussia, 1793–1806, p. 179
-          de: Wąsicki (1953), Kolonizacja niemiecka w okresie Prus Południowych 1793 – 1806, S. 179
+          en: p. 179
+          de: S. 179
         why_en: ''
         why_de: ''
       - links:

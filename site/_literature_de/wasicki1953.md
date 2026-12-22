@@ -1179,90 +1179,292 @@ In the department of the Warsaw chamber there were founded:
 
 <section class="lit-passage" id="p-162" data-page="162">
 <div class="pg" id="p162"><a href="#p162">S. 162</a></div>
-{% endraw %}<figure class="lit-figure"><a href="{{ '/assets/literature/wasicki1953/162.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/literature/wasicki1953/162.jpg' | relative_url }}" alt="Wąsicki (1953), S. 162" loading="lazy"></a></figure>{% raw %}
 <div class="lit-orig" lang="pl" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">L. p.</th><th rowspan="3">Urząd domen (Domänenamt)</th><th rowspan="3">Nazwa i rodzaj osiedla</th><th colspan="2" rowspan="2">Liczba osiedl. kolonist.</th><th colspan="3" rowspan="2">Obszar osiedla ogółem</th><th colspan="9">Obszar ziemi przydzielanej poszczególnym rodzinom kolonistów</th></tr><tr><th colspan="5">morgi</th><th colspan="4">łany (Hufe)</th></tr><tr><th>rodzin</th><th>osób</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>ponad 3</th></tr></thead><tbody>  
+<tr><td>1.</td><td>Brześć</td><td>Kolonia obok wsi Modzerowa</td><td>31</td><td>164</td><td>39</td><td>20</td><td>—</td><td></td><td>5</td><td></td><td>12</td><td></td><td></td><td></td><td>14</td><td></td></tr>  
+<tr><td></td><td></td><td>na folwarku Miechowice</td><td>2</td><td rowspan="2">10</td><td></td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folwarku Rzadka Wola</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>2.</td><td>Buk</td><td>na folwarkach Wielka Wieś (Grossdorf)</td><td>1</td><td rowspan="4">24</td><td></td><td rowspan="4">24</td><td rowspan="4">—</td><td></td><td rowspan="4">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Młynkowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Lisówko</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Sękowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>3.</td><td>Ciążyń</td><td>przy wsi Młynkowo</td><td>2</td><td>11</td><td>3</td><td>3</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>koło wsi Duszniki</td><td>3</td><td>13</td><td>5</td><td>8</td><td>107</td><td></td><td></td><td></td><td></td><td></td><td>3</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia Nowe Gałęzewo koło wsi Gałęzewo</td><td>25</td><td>103</td><td>18</td><td>25</td><td>—</td><td></td><td>11</td><td></td><td></td><td></td><td>11</td><td></td><td>35</td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia Górka (Neuberg) koło wsi Dziedzice</td><td>3</td><td>14</td><td>6</td><td>12</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2 (1 vacat)</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>52</td><td></td></tr>  
+<tr><td>4.</td><td>Giecz</td><td rowspan="2">kol. Kleszczewo (Wilhelmshorst)</td><td>5</td><td>32</td><td>11</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>5</td><td>28</td><td>21</td><td>3</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 <div class="lit-en" lang="en" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">No.</th><th rowspan="3">Domain office (Domänenamt)</th><th rowspan="3">Name and kind of settlement</th><th colspan="2" rowspan="2">Colonists settled</th><th colspan="3" rowspan="2">Area of the settlements in all</th><th colspan="9">Area of land allotted to the individual colonist families</th></tr><tr><th colspan="5">morgen</th><th colspan="4">hides (Hufe)</th></tr><tr><th>families</th><th>persons</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>over 3</th></tr></thead><tbody>  
+<tr><td>1.</td><td>Brześć</td><td>Colony beside the village Modzerowa</td><td>31</td><td>164</td><td>39</td><td>20</td><td>—</td><td></td><td>5</td><td></td><td>12</td><td></td><td></td><td></td><td>14</td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Miechowice</td><td>2</td><td rowspan="2">10</td><td></td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Rzadka Wola</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>2.</td><td>Buk</td><td>on the manor farms Wielka Wieś (Grossdorf)</td><td>1</td><td rowspan="4">24</td><td></td><td rowspan="4">24</td><td rowspan="4">—</td><td></td><td rowspan="4">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Młynkowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Lisówko</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Sękowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>3.</td><td>Ciążyń</td><td>by the village Młynkowo</td><td>2</td><td>11</td><td>3</td><td>3</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>near the village Duszniki</td><td>3</td><td>13</td><td>5</td><td>8</td><td>107</td><td></td><td></td><td></td><td></td><td></td><td>3</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony Nowe Gałęzewo near the village Gałęzewo</td><td>25</td><td>103</td><td>18</td><td>25</td><td>—</td><td></td><td>11</td><td></td><td></td><td></td><td>11</td><td></td><td>35</td><td></td></tr>  
+<tr><td></td><td></td><td>colony Górka (Neuberg) near the village Dziedzice</td><td>3</td><td>14</td><td>6</td><td>12</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2 (1 vacat)</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>52</td><td></td></tr>  
+<tr><td>4.</td><td>Giecz</td><td rowspan="2">col. Kleszczewo (Wilhelmshorst)</td><td>5</td><td>32</td><td>11</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>5</td><td>28</td><td>21</td><td>3</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 </section>
 
 <section class="lit-passage" id="p-163" data-page="163">
 <div class="pg" id="p163"><a href="#p163">S. 163</a></div>
-{% endraw %}<figure class="lit-figure"><a href="{{ '/assets/literature/wasicki1953/163.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/literature/wasicki1953/163.jpg' | relative_url }}" alt="Wąsicki (1953), S. 163" loading="lazy"></a></figure>{% raw %}
 <div class="lit-orig" lang="pl" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">L. p.</th><th rowspan="3">Urząd domen (Domänenamt)</th><th rowspan="3">Nazwa i rodzaj osiedla</th><th colspan="2" rowspan="2">Liczba osiedl. kolonist.</th><th colspan="3" rowspan="2">Obszar osiedla ogółem</th><th colspan="9">Obszar ziemi przydzielanej poszczególnym rodzinom kolonistów</th></tr><tr><th colspan="5">morgi</th><th colspan="4">łany (Hufe)</th></tr><tr><th>rodzin</th><th>osób</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>ponad 3</th></tr></thead><tbody>  
+<tr><td>5.</td><td>Gniezno</td><td>kol. koło wsi Oborka</td><td>17</td><td>85</td><td>20</td><td>1</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td>13</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>w gnieźnieńskim urzędzie domen</td><td>5 (1 vacat)</td><td>16</td><td>—</td><td>20</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>6.</td><td>Kłecko</td><td>kolonia Piastowice (Springberg)</td><td>9</td><td>45</td><td>17</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>w kłeckim urzędzie domen</td><td>4</td><td>19</td><td>—</td><td>16</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td>1</td><td></td><td>8</td><td></td></tr>  
+<tr><td>7.</td><td>Komorniki</td><td>na folw. Komorniki</td><td>4</td><td>18</td><td>—</td><td>16</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>8.</td><td>Kościan</td><td>na folw: Jerka</td><td>1</td><td rowspan="4">21</td><td rowspan="4">—</td><td rowspan="4">16</td><td rowspan="4">—</td><td></td><td rowspan="4">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Donatowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Dalewo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Mościszki</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>9.</td><td>Krotoszyn</td><td>przy wsi Brzoza</td><td>7</td><td>20</td><td>—</td><td>20</td><td>—</td><td></td><td>7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>10.</td><td>Kowal</td><td>Grodztwo Kowal</td><td>3</td><td>14</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>11.</td><td>Łaziska</td><td>w urzędzie domen Łaziska</td><td>5</td><td>17</td><td>—</td><td>20</td><td>—</td><td></td><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>12.</td><td>Mosina</td><td>kolonia Ludwikowo (Ludwigsberg)</td><td>16</td><td>105</td><td>15</td><td>12</td><td>114</td><td></td><td></td><td>1</td><td></td><td>8</td><td></td><td>7</td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia Sasinowo (Sachsenfeld)</td><td>7</td><td>30</td><td>—</td><td>28</td><td>—</td><td></td><td>7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>dodatkowo osiedlono w Sasinowie</td><td>2</td><td>7</td><td>—</td><td>8</td><td>—</td><td></td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>13.</td><td>Mrowino</td><td>w urzędzie domen Mrowino</td><td>4</td><td>15</td><td>—</td><td>8</td><td>—</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>14.</td><td>Nowa wieś</td><td>Przygotowano do osiedlenia</td><td>—</td><td>—</td><td>—</td><td>8</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>15.</td><td>Orpiszewo</td><td>kolonia Jasne Pole (Hellefeld)</td><td>35</td><td>161</td><td>53</td><td>19</td><td>—</td><td></td><td>5</td><td></td><td></td><td></td><td>14</td><td></td><td>16</td><td></td></tr>  
+</tbody></table>
 
 </div>
 <div class="lit-en" lang="en" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">No.</th><th rowspan="3">Domain office (Domänenamt)</th><th rowspan="3">Name and kind of settlement</th><th colspan="2" rowspan="2">Colonists settled</th><th colspan="3" rowspan="2">Area of the settlements in all</th><th colspan="9">Area of land allotted to the individual colonist families</th></tr><tr><th colspan="5">morgen</th><th colspan="4">hides (Hufe)</th></tr><tr><th>families</th><th>persons</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>over 3</th></tr></thead><tbody>  
+<tr><td>5.</td><td>Gniezno</td><td>col. near the village Oborka</td><td>17</td><td>85</td><td>20</td><td>1</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td>13</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>in the Gniezno domain office</td><td>5 (1 vacat)</td><td>16</td><td>—</td><td>20</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>6.</td><td>Kłecko</td><td>colony Piastowice (Springberg)</td><td>9</td><td>45</td><td>17</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>in the Kłecko domain office</td><td>4</td><td>19</td><td>—</td><td>16</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td>1</td><td></td><td>8</td><td></td></tr>  
+<tr><td>7.</td><td>Komorniki</td><td>on the manor farm Komorniki</td><td>4</td><td>18</td><td>—</td><td>16</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>8.</td><td>Kościan</td><td>on the manor farm: Jerka</td><td>1</td><td rowspan="4">21</td><td rowspan="4">—</td><td rowspan="4">16</td><td rowspan="4">—</td><td></td><td rowspan="4">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Donatowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Dalewo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Mościszki</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>9.</td><td>Krotoszyn</td><td>by the village Brzoza</td><td>7</td><td>20</td><td>—</td><td>20</td><td>—</td><td></td><td>7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>10.</td><td>Kowal</td><td>Grodztwo Kowal</td><td>3</td><td>14</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>11.</td><td>Łaziska</td><td>in the domain office Łaziska</td><td>5</td><td>17</td><td>—</td><td>20</td><td>—</td><td></td><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>12.</td><td>Mosina</td><td>colony Ludwikowo (Ludwigsberg)</td><td>16</td><td>105</td><td>15</td><td>12</td><td>114</td><td></td><td></td><td>1</td><td></td><td>8</td><td></td><td>7</td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony Sasinowo (Sachsenfeld)</td><td>7</td><td>30</td><td>—</td><td>28</td><td>—</td><td></td><td>7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>settled in addition at Sasinowo</td><td>2</td><td>7</td><td>—</td><td>8</td><td>—</td><td></td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>13.</td><td>Mrowino</td><td>in the domain office Mrowino</td><td>4</td><td>15</td><td>—</td><td>8</td><td>—</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>14.</td><td>Nowa wieś</td><td>Made ready for settlement</td><td>—</td><td>—</td><td>—</td><td>8</td><td>—</td><td></td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>15.</td><td>Orpiszewo</td><td>colony Jasne Pole (Hellefeld)</td><td>35</td><td>161</td><td>53</td><td>19</td><td>—</td><td></td><td>5</td><td></td><td></td><td></td><td>14</td><td></td><td>16</td><td></td></tr>  
+</tbody></table>
 
 </div>
 </section>
 
 <section class="lit-passage" id="p-164" data-page="164">
 <div class="pg" id="p164"><a href="#p164">S. 164</a></div>
-{% endraw %}<figure class="lit-figure"><a href="{{ '/assets/literature/wasicki1953/164.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/literature/wasicki1953/164.jpg' | relative_url }}" alt="Wąsicki (1953), S. 164" loading="lazy"></a></figure>{% raw %}
 <div class="lit-orig" lang="pl" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">L. p.</th><th rowspan="3">Urząd domen (Domänenamt)</th><th rowspan="3">Nazwa i rodzaj osiedla</th><th colspan="2" rowspan="2">Liczba osiedl. kolonist.</th><th colspan="3" rowspan="2">Obszar osiedla ogółem</th><th colspan="9">Obszar ziemi przydzielanej poszczególnym rodzinom kolonistów</th></tr><tr><th colspan="5">morgi</th><th colspan="4">łany (Hufe)</th></tr><tr><th>rodzin</th><th>osób</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>ponad 3</th></tr></thead><tbody>  
+<tr><td></td><td></td><td>kolonia Różopole (Rosenfelde)</td><td>16</td><td>79</td><td>20</td><td>4</td><td>—</td><td></td><td>6</td><td></td><td></td><td></td><td>2</td><td></td><td></td><td>8</td></tr>  
+<tr><td></td><td></td><td>Osadzono następnie na tej kolonii</td><td>23</td><td>83</td><td>1</td><td>16</td><td>—</td><td>23</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy Orpiszewie</td><td>6</td><td>19</td><td>—</td><td>18</td><td>—</td><td>6</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia Baszyny (Hoymsthal)</td><td>4</td><td>13</td><td>—</td><td>16</td><td>—</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>16.</td><td>Pobiedziska</td><td>na folw. Polska Wieś</td><td>3</td><td>11</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>koło wsi Prądno</td><td>1</td><td>5</td><td>1</td><td>21</td><td>22</td><td></td><td></td><td></td><td></td><td></td><td>1</td><td></td><td></td><td></td></tr>  
+<tr><td>17.</td><td>Połajewo</td><td>na folw. Połajewo</td><td>4</td><td rowspan="2">36</td><td rowspan="2">1</td><td rowspan="2">18</td><td rowspan="2">—</td><td></td><td rowspan="2">12 (5 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Młynkowo</td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Skrzetusz (Schothaus)</td><td>(5 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>18.</td><td>Powidz</td><td>kolonia (Blinsfeld) przy wsi Ostrowie</td><td>7</td><td>20</td><td>6</td><td>4</td><td>—</td><td></td><td>1</td><td></td><td></td><td></td><td>6</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia Dolina (Sautersbrunn)</td><td>2</td><td>10</td><td>2</td><td>20</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Powidz</td><td>1</td><td rowspan="2">8</td><td rowspan="2">—</td><td rowspan="2">12</td><td rowspan="2">—</td><td></td><td rowspan="2">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Charbin</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 <div class="lit-en" lang="en" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">No.</th><th rowspan="3">Domain office (Domänenamt)</th><th rowspan="3">Name and kind of settlement</th><th colspan="2" rowspan="2">Colonists settled</th><th colspan="3" rowspan="2">Area of the settlements in all</th><th colspan="9">Area of land allotted to the individual colonist families</th></tr><tr><th colspan="5">morgen</th><th colspan="4">hides (Hufe)</th></tr><tr><th>families</th><th>persons</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>over 3</th></tr></thead><tbody>  
+<tr><td></td><td></td><td>colony Różopole (Rosenfelde)</td><td>16</td><td>79</td><td>20</td><td>4</td><td>—</td><td></td><td>6</td><td></td><td></td><td></td><td>2</td><td></td><td></td><td>8</td></tr>  
+<tr><td></td><td></td><td>Settled later on this colony</td><td>23</td><td>83</td><td>1</td><td>16</td><td>—</td><td>23</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>at Orpiszew</td><td>6</td><td>19</td><td>—</td><td>18</td><td>—</td><td>6</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony Baszyny (Hoymsthal)</td><td>4</td><td>13</td><td>—</td><td>16</td><td>—</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>16.</td><td>Pobiedziska</td><td>on the manor farm Polska Wieś</td><td>3</td><td>11</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>near the village Prądno</td><td>1</td><td>5</td><td>1</td><td>21</td><td>22</td><td></td><td></td><td></td><td></td><td></td><td>1</td><td></td><td></td><td></td></tr>  
+<tr><td>17.</td><td>Połajewo</td><td>on the manor farm Połajewo</td><td>4</td><td rowspan="2">36</td><td rowspan="2">1</td><td rowspan="2">18</td><td rowspan="2">—</td><td></td><td rowspan="2">12 (5 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Młynkowo</td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Skrzetusz (Schothaus)</td><td>(5 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>18.</td><td>Powidz</td><td>colony (Blinsfeld) by the village Ostrowie</td><td>7</td><td>20</td><td>6</td><td>4</td><td>—</td><td></td><td>1</td><td></td><td></td><td></td><td>6</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony Dolina (Sautersbrunn)</td><td>2</td><td>10</td><td>2</td><td>20</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Powidz</td><td>1</td><td rowspan="2">8</td><td rowspan="2">—</td><td rowspan="2">12</td><td rowspan="2">—</td><td></td><td rowspan="2">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Charbin</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 </section>
 
 <section class="lit-passage" id="p-165" data-page="165">
 <div class="pg" id="p165"><a href="#p165">S. 165</a></div>
-{% endraw %}<figure class="lit-figure"><a href="{{ '/assets/literature/wasicki1953/165.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/literature/wasicki1953/165.jpg' | relative_url }}" alt="Wąsicki (1953), S. 165" loading="lazy"></a></figure>{% raw %}
 <div class="lit-orig" lang="pl" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">L. p.</th><th rowspan="3">Urząd domen (Domänenamt)</th><th rowspan="3">Nazwa i rodzaj osiedla</th><th colspan="2" rowspan="2">Liczba osiedl. kolonist.</th><th colspan="3" rowspan="2">Obszar osiedla ogółem</th><th colspan="9">Obszar ziemi przydzielanej poszczególnym rodzinom kolonistów</th></tr><tr><th colspan="5">morgi</th><th colspan="4">łany (Hufe)</th></tr><tr><th>rodzin</th><th>osób</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>ponad 3</th></tr></thead><tbody>  
+<tr><td>19.</td><td>Poznań</td><td>we wsiach: Kiczyn</td><td>3</td><td rowspan="3">36</td><td rowspan="3">2</td><td rowspan="3">13</td><td rowspan="3">—</td><td></td><td rowspan="3">7</td><td></td><td></td><td></td><td rowspan="3">1</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>we wsiach: Główna</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>we wsiach: Gotartowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>20.</td><td>Przedecz</td><td>na folwarkach Dziwie</td><td>1</td><td rowspan="2">18</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Połonice</td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy mieście</td><td>19</td><td>77</td><td>16</td><td>14</td><td>—</td><td></td><td>6</td><td></td><td rowspan="2">10 (3 v.)</td><td></td><td></td><td></td><td rowspan="2">3 (3 v.)</td><td></td></tr>  
+<tr><td></td><td></td><td>Sompolno</td><td>21</td><td>88</td><td>1</td><td>1</td><td>90</td><td>21</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia przy wsi Jasiniec</td><td>12</td><td>80</td><td>18</td><td>12</td><td>—</td><td></td><td>2</td><td></td><td></td><td></td><td>2</td><td></td><td>8</td><td></td></tr>  
+<tr><td>21.</td><td>Pyzdry</td><td>na folwarku Rataje</td><td>3</td><td rowspan="2">14</td><td rowspan="2">—</td><td rowspan="2">28</td><td rowspan="2">—</td><td></td><td rowspan="2">5 (3 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Nowa wieś (Neudorf)</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na wsi Bielawy</td><td>2</td><td>10</td><td>—</td><td>4</td><td>—</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia przy folw. Lisowo</td><td>20</td><td>99</td><td>23</td><td>13</td><td>—</td><td></td><td>2</td><td></td><td>1</td><td></td><td>12</td><td></td><td>5</td><td></td></tr>  
+<tr><td>22.</td><td>Raciążek</td><td>we wsi Gęsinie do obsadzenia</td><td>—</td><td>—</td><td>2</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>w urzędzie domen Raciążek</td><td>6 (3 v.)</td><td>12</td><td>—</td><td>24</td><td>—</td><td></td><td>6 (3 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>23.</td><td>Radziejów</td><td>wójtostwo Radziejów</td><td>9 (3 v.)</td><td>29</td><td>3</td><td>26</td><td>—</td><td></td><td>4 (1 v.)</td><td></td><td></td><td>5 (2 v.)</td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Sądziska</td><td>1</td><td>6</td><td>—</td><td>3</td><td>—</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Orle</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Bogusice</td><td>1</td><td rowspan="2">13</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Bronisław</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 <div class="lit-en" lang="en" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">No.</th><th rowspan="3">Domain office (Domänenamt)</th><th rowspan="3">Name and kind of settlement</th><th colspan="2" rowspan="2">Colonists settled</th><th colspan="3" rowspan="2">Area of the settlements in all</th><th colspan="9">Area of land allotted to the individual colonist families</th></tr><tr><th colspan="5">morgen</th><th colspan="4">hides (Hufe)</th></tr><tr><th>families</th><th>persons</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>over 3</th></tr></thead><tbody>  
+<tr><td>19.</td><td>Poznań</td><td>in the villages: Kiczyn</td><td>3</td><td rowspan="3">36</td><td rowspan="3">2</td><td rowspan="3">13</td><td rowspan="3">—</td><td></td><td rowspan="3">7</td><td></td><td></td><td></td><td rowspan="3">1</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>in the villages: Główna</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>in the villages: Gotartowo</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>20.</td><td>Przedecz</td><td>on the manor farms Dziwie</td><td>1</td><td rowspan="2">18</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Połonice</td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the town</td><td>19</td><td>77</td><td>16</td><td>14</td><td>—</td><td></td><td>6</td><td></td><td rowspan="2">10 (3 v.)</td><td></td><td></td><td></td><td rowspan="2">3 (3 v.)</td><td></td></tr>  
+<tr><td></td><td></td><td>Sompolno</td><td>21</td><td>88</td><td>1</td><td>1</td><td>90</td><td>21</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony by the village Jasiniec</td><td>12</td><td>80</td><td>18</td><td>12</td><td>—</td><td></td><td>2</td><td></td><td></td><td></td><td>2</td><td></td><td>8</td><td></td></tr>  
+<tr><td>21.</td><td>Pyzdry</td><td>on the manor farm Rataje</td><td>3</td><td rowspan="2">14</td><td rowspan="2">—</td><td rowspan="2">28</td><td rowspan="2">—</td><td></td><td rowspan="2">5 (3 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Nowa wieś (Neudorf)</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>in the village Bielawy</td><td>2</td><td>10</td><td>—</td><td>4</td><td>—</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony by the manor farm Lisowo</td><td>20</td><td>99</td><td>23</td><td>13</td><td>—</td><td></td><td>2</td><td></td><td>1</td><td></td><td>12</td><td></td><td>5</td><td></td></tr>  
+<tr><td>22.</td><td>Raciążek</td><td>in the village Gęsin, to be settled</td><td>—</td><td>—</td><td>2</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>in the domain office Raciążek</td><td>6 (3 v.)</td><td>12</td><td>—</td><td>24</td><td>—</td><td></td><td>6 (3 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>23.</td><td>Radziejów</td><td>the wójt's holding Radziejów</td><td>9 (3 v.)</td><td>29</td><td>3</td><td>26</td><td>—</td><td></td><td>4 (1 v.)</td><td></td><td></td><td>5 (2 v.)</td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Sądziska</td><td>1</td><td>6</td><td>—</td><td>3</td><td>—</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Orle</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Bogusice</td><td>1</td><td rowspan="2">13</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Bronisław</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 </section>
 
 <section class="lit-passage" id="p-166" data-page="166">
 <div class="pg" id="p166"><a href="#p166">S. 166</a></div>
-{% endraw %}<figure class="lit-figure"><a href="{{ '/assets/literature/wasicki1953/166.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/literature/wasicki1953/166.jpg' | relative_url }}" alt="Wąsicki (1953), S. 166" loading="lazy"></a></figure>{% raw %}
 <div class="lit-orig" lang="pl" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">L. p.</th><th rowspan="3">Urząd domen (Domänenamt)</th><th rowspan="3">Nazwa i rodzaj osiedla</th><th colspan="2" rowspan="2">Liczba osiedl. kolonist.</th><th colspan="3" rowspan="2">Obszar osiedla ogółem</th><th colspan="9">Obszar ziemi przydzielanej poszczególnym rodzinom kolonistów</th></tr><tr><th colspan="5">morgi</th><th colspan="4">łany (Hufe)</th></tr><tr><th>rodzin</th><th>osób</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>ponad 3</th></tr></thead><tbody>  
+<tr><td>23.</td><td>Radziejów</td><td>kolonia przy wsi Czarnocice</td><td>19</td><td>107</td><td>26</td><td>4</td><td>133</td><td>6</td><td></td><td></td><td></td><td></td><td>1</td><td></td><td>12</td><td></td></tr>  
+<tr><td>24.</td><td>Rogoźno</td><td>przy wsi Laskowo</td><td>2</td><td rowspan="2">14</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Owieczki</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>25.</td><td>Rokitno</td><td>przy wsi Rokitno</td><td>4</td><td>19</td><td>—</td><td>16</td><td>—</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>26.</td><td>Rozdrażewo</td><td>kol. Chwałki (Hangfeld)</td><td>7</td><td>32</td><td>6</td><td>20</td><td>45</td><td>(1 v.)</td><td>2</td><td>1</td><td></td><td></td><td>4</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kol. Henryków (Heinrichsfeld)</td><td>9</td><td>48</td><td>12</td><td>13</td><td>—</td><td>1</td><td></td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>osadzono następnie na tej kolonii</td><td>5</td><td>18</td><td>—</td><td>20</td><td>—</td><td></td><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>27.</td><td>Ryszewo</td><td>w urzędzie domen Ryszewo</td><td>1 (3 v.)</td><td>3</td><td>—</td><td>16</td><td>—</td><td></td><td>1 (3 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kol. Gołąbki (Golumbki)</td><td>6</td><td>40</td><td>6</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>6</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia Urlikowo (Ulrichsthal)</td><td>2</td><td>9</td><td>2</td><td>20</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kolonia Morasy (Morhardsberg)</td><td>2</td><td>6</td><td>3</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>kol. przy wsi Cotoń (Sturmhof)</td><td>3</td><td>18</td><td>4</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>3</td><td></td><td></td><td></td></tr>  
+<tr><td>28.</td><td>Skorzenczyn</td><td>kol. Kalina (Braunsfeld)</td><td>9</td><td>41</td><td>15</td><td>10</td><td>—</td><td></td><td>1</td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 <div class="lit-en" lang="en" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">No.</th><th rowspan="3">Domain office (Domänenamt)</th><th rowspan="3">Name and kind of settlement</th><th colspan="2" rowspan="2">Colonists settled</th><th colspan="3" rowspan="2">Area of the settlements in all</th><th colspan="9">Area of land allotted to the individual colonist families</th></tr><tr><th colspan="5">morgen</th><th colspan="4">hides (Hufe)</th></tr><tr><th>families</th><th>persons</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>over 3</th></tr></thead><tbody>  
+<tr><td>23.</td><td>Radziejów</td><td>colony by the village Czarnocice</td><td>19</td><td>107</td><td>26</td><td>4</td><td>133</td><td>6</td><td></td><td></td><td></td><td></td><td>1</td><td></td><td>12</td><td></td></tr>  
+<tr><td>24.</td><td>Rogoźno</td><td>by the village Laskowo</td><td>2</td><td rowspan="2">14</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Owieczki</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>25.</td><td>Rokitno</td><td>by the village Rokitno</td><td>4</td><td>19</td><td>—</td><td>16</td><td>—</td><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>26.</td><td>Rozdrażewo</td><td>col. Chwałki (Hangfeld)</td><td>7</td><td>32</td><td>6</td><td>20</td><td>45</td><td>(1 v.)</td><td>2</td><td>1</td><td></td><td></td><td>4</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>col. Henryków (Heinrichsfeld)</td><td>9</td><td>48</td><td>12</td><td>13</td><td>—</td><td>1</td><td></td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>settled later on this colony</td><td>5</td><td>18</td><td>—</td><td>20</td><td>—</td><td></td><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>27.</td><td>Ryszewo</td><td>in the domain office Ryszewo</td><td>1 (3 v.)</td><td>3</td><td>—</td><td>16</td><td>—</td><td></td><td>1 (3 v.)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>col. Gołąbki (Golumbki)</td><td>6</td><td>40</td><td>6</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>6</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony Urlikowo (Ulrichsthal)</td><td>2</td><td>9</td><td>2</td><td>20</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>colony Morasy (Morhardsberg)</td><td>2</td><td>6</td><td>3</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>col. by the village Cotoń (Sturmhof)</td><td>3</td><td>18</td><td>4</td><td>—</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>3</td><td></td><td></td><td></td></tr>  
+<tr><td>28.</td><td>Skorzenczyn</td><td>col. Kalina (Braunsfeld)</td><td>9</td><td>41</td><td>15</td><td>10</td><td>—</td><td></td><td>1</td><td></td><td></td><td></td><td>8</td><td></td><td></td><td></td></tr>  
+</tbody></table>
 
 </div>
 </section>
 
 <section class="lit-passage" id="p-167" data-page="167">
 <div class="pg" id="p167"><a href="#p167">S. 167</a></div>
-{% endraw %}<figure class="lit-figure"><a href="{{ '/assets/literature/wasicki1953/167.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/literature/wasicki1953/167.jpg' | relative_url }}" alt="Wąsicki (1953), S. 167" loading="lazy"></a></figure>{% raw %}
 <div class="lit-orig" lang="pl" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">L. p.</th><th rowspan="3">Urząd domen (Domänenamt)</th><th rowspan="3">Nazwa i rodzaj osiedla</th><th colspan="2" rowspan="2">Liczba osiedl. kolonist.</th><th colspan="3" rowspan="2">Obszar osiedla ogółem</th><th colspan="9">Obszar ziemi przydzielanej poszczególnym rodzinom kolonistów</th></tr><tr><th colspan="5">morgi</th><th colspan="4">łany (Hufe)</th></tr><tr><th>rodzin</th><th>osób</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>ponad 3</th></tr></thead><tbody>  
+<tr><td>29.</td><td>Słabomierz</td><td>w urzędzie domen</td><td>3</td><td>14</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>30.</td><td>Środa</td><td>kol. Bukowy Las (Buchwald)</td><td>17 (2 v.)</td><td>57</td><td>11</td><td>20</td><td>—</td><td></td><td>9 (2 v.)</td><td></td><td></td><td></td><td>7</td><td></td><td>1</td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Przykutki</td><td>1</td><td rowspan="2">20</td><td rowspan="2">1</td><td rowspan="2">2</td><td rowspan="2">—</td><td></td><td rowspan="2">8</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Uleine</td><td>7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>31.</td><td>Staręczyn</td><td>przy wsi (Schindelmühl)</td><td>2</td><td rowspan="2">17</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi (Wischen)</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Szczytniki</td><td>1</td><td rowspan="3">12</td><td rowspan="3">—</td><td rowspan="3">16</td><td rowspan="3">—</td><td></td><td rowspan="3">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Malenin</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>na folw. Kłysówki</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>32.</td><td>Szydłowo</td><td>przy wsi Zielin</td><td>1</td><td rowspan="2">11</td><td rowspan="2">—</td><td rowspan="2">14</td><td rowspan="2">—</td><td></td><td rowspan="2">2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Trzemzal</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>33.</td><td>Trzemeszno</td><td>przy wsi Chabsko</td><td>1</td><td rowspan="3">14</td><td rowspan="3">—</td><td rowspan="3">12</td><td rowspan="3">—</td><td></td><td rowspan="3">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Niewolno</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Pasieka</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>w leśnictwie Trzemeszno przygotowano do obsadzenia</td><td>2</td><td>—</td><td>2</td><td>30</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td>34.</td><td>Wągrowiec</td><td>w urzędzie domen</td><td>3</td><td>9</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>35.</td><td>Wschowa</td><td>kolonia Ratowice (Rattenfelde)</td><td>9</td><td>38</td><td>13</td><td>15</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>9</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>koło wsi Starkowo</td><td>4</td><td>15</td><td>—</td><td>23</td><td>—</td><td>1</td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Ciosaniec (Schusenze)</td><td>3</td><td rowspan="2">15</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>przy wsi Górka</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Razem</td><td>524</td><td>2305</td><td></td><td></td><td></td><td>77</td><td>189</td><td>2</td><td>23</td><td>13</td><td>123</td><td>7</td><td>77</td><td>13</td></tr>  
+</tbody></table>
 
 </div>
 <div class="lit-en" lang="en" markdown="1">
 
-
+<table><thead><tr><th rowspan="3">No.</th><th rowspan="3">Domain office (Domänenamt)</th><th rowspan="3">Name and kind of settlement</th><th colspan="2" rowspan="2">Colonists settled</th><th colspan="3" rowspan="2">Area of the settlements in all</th><th colspan="9">Area of land allotted to the individual colonist families</th></tr><tr><th colspan="5">morgen</th><th colspan="4">hides (Hufe)</th></tr><tr><th>families</th><th>persons</th><th>Ł.</th><th>M.</th><th>P.</th><th>1—3</th><th>3—6</th><th>6—10</th><th>15—20</th><th>20—30</th><th>1—1,5</th><th>1,5—2</th><th>2—3</th><th>over 3</th></tr></thead><tbody>  
+<tr><td>29.</td><td>Słabomierz</td><td>in the domain office</td><td>3</td><td>14</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>30.</td><td>Środa</td><td>col. Bukowy Las (Buchwald)</td><td>17 (2 v.)</td><td>57</td><td>11</td><td>20</td><td>—</td><td></td><td>9 (2 v.)</td><td></td><td></td><td></td><td>7</td><td></td><td>1</td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Przykutki</td><td>1</td><td rowspan="2">20</td><td rowspan="2">1</td><td rowspan="2">2</td><td rowspan="2">—</td><td></td><td rowspan="2">8</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Uleine</td><td>7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>31.</td><td>Staręczyn</td><td>by the village (Schindelmühl)</td><td>2</td><td rowspan="2">17</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village (Wischen)</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Szczytniki</td><td>1</td><td rowspan="3">12</td><td rowspan="3">—</td><td rowspan="3">16</td><td rowspan="3">—</td><td></td><td rowspan="3">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Malenin</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>on the manor farm Kłysówki</td><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>32.</td><td>Szydłowo</td><td>by the village Zielin</td><td>1</td><td rowspan="2">11</td><td rowspan="2">—</td><td rowspan="2">14</td><td rowspan="2">—</td><td></td><td rowspan="2">2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Trzemzal</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>33.</td><td>Trzemeszno</td><td>by the village Chabsko</td><td>1</td><td rowspan="3">14</td><td rowspan="3">—</td><td rowspan="3">12</td><td rowspan="3">—</td><td></td><td rowspan="3">3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Niewolno</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Pasieka</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>in the Trzemeszno forest district, made ready for settlement</td><td>2</td><td>—</td><td>2</td><td>30</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>2</td><td></td><td></td><td></td></tr>  
+<tr><td>34.</td><td>Wągrowiec</td><td>in the domain office</td><td>3</td><td>9</td><td>—</td><td>12</td><td>—</td><td></td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td>35.</td><td>Wschowa</td><td>colony Ratowice (Rattenfelde)</td><td>9</td><td>38</td><td>13</td><td>15</td><td>—</td><td></td><td></td><td></td><td></td><td></td><td>9</td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>near the village Starkowo</td><td>4</td><td>15</td><td>—</td><td>23</td><td>—</td><td>1</td><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Ciosaniec (Schusenze)</td><td>3</td><td rowspan="2">15</td><td rowspan="2">—</td><td rowspan="2">16</td><td rowspan="2">—</td><td></td><td rowspan="2">4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>by the village Górka</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>  
+<tr><td></td><td></td><td>Total</td><td>524</td><td>2305</td><td></td><td></td><td></td><td>77</td><td>189</td><td>2</td><td>23</td><td>13</td><td>123</td><td>7</td><td>77</td><td>13</td></tr>  
+</tbody></table>
 
 </div>
 </section>

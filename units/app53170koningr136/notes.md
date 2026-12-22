@@ -101,3 +101,20 @@ drybusek 1". The English and the summaries follow. Left with the editor (to-do t
 The editor read the crops: "Stodoły [?]oga od dworu" (the first letter a capital, perhaps P, unsure),
 "Kub dla tuczenia" (a sty for fattening). Confirmed: "posproszy", "pruską". Not settled: "Garce
 do[20.?]" (the editor cannot tell). The English follows.
+
+## The middle of the entry (2026-12-22, to-do t012)
+
+The house-by-house description (rest of leaf 121 verso, leaf 122, top of leaf 122 verso) is transcribed and translated; leaf 122 recto is now a page
+of the holding (five pages). The sections above that say it is missing describe the holding before that day. The whole entry is printed by
+J. Deresiewicz (ed.), *Materiały do dziejów chłopa wielkopolskiego w drugiej połowie XVIII wieku*, vol. III (Wrocław 1957), pp. 8-13 (the editor's photographs
+T01-T03 in their Books folder). The print modernises the spelling; the edition's wording was read from the scans, the print serving as the second
+reading. How it was made: the docstring of `intake/middle.py`.
+
+- The year of the print is 1957, as Chodyła (2015), note 21, gives it (the editor, 2026-12-22); the editor's folder says 1956.
+- "poszyty" for "posproszy" (the editor, 2026-12-22): the word stands above the line.
+- Four readings of the first page corrected from the scan, with the print: "Idąc" for "[?]oga", "takaż y tyla" for "tukasz i tyta", "wrotami" for
+  "w notami", "Garce 2" for "Garce do[20.?]" (the two the editor could not settle on 2026-12-02 are the first and the last).
+- Not changed, where the print reads otherwise: "Hatew" (print: "Huta"), "om~a", "nimo słupa i przychodu" (print: "mimo słupów i
+  przychodu"). "do [?][?]gru" stays: the print too cannot read the letters under the blot.
+- "Wizyia" is struck through in the headings of Osiny, Łazy and Nowa Wieś and is not transcribed.
+

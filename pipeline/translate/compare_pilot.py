@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Score the pilot: which model reads this hand better, Opus 5 or Sonnet 5.
+"""Score the pilot: which model reads this hand better, Opus or Sonnet.
 
 Agreement with the existing corpus is NOT the score. The corpus is the thing
 under suspicion -- a model that agrees with it perfectly has told us nothing.
@@ -33,7 +33,7 @@ import sys
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-PRICES = {'claude-opus-5': (5, 25), 'claude-sonnet-5': (2, 10),
+PRICES = {'claude-opus-5-6': (4, 20), 'claude-opus-5': (5, 25), 'claude-sonnet-5': (2, 10),
           'claude-fable-5-1': (10, 50), 'claude-haiku-4-5': (1, 5)}
 FULL_CORPUS_PAGES = 869
 

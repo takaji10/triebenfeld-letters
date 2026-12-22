@@ -36,6 +36,7 @@ _KEEP = []
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import translate as T
 import termbase
+import claude_api
 import sys
 _KEEP.append(sys.stdout)
 sys.stdout = _STDOUT
@@ -53,7 +54,7 @@ def set_translation_tag(tag):
     RAW = os.path.join(ROOT, 'cache', 'translation-raw' + (f'-{tag}' if tag else ''))
     if not os.path.isdir(RAW):
         raise SystemExit(f'no translations at {RAW}')
-MAX_TOKENS = 600
+MAX_TOKENS = 8000        # thinking counts toward it
 
 # --lang de writes a parallel set. The German summary is written from the same
 # English translation, not translated from the English summary: going through a
@@ -208,15 +209,11 @@ def rulings_for(de):
     return out
 
 
-TOOL = {
-    'name': 'submit_summary',
-    'description': 'Return the one-paragraph summary of this letter.',
-    'input_schema': {
-        'type': 'object',
-        'properties': {'summary': {'type': 'string',
-                                   'description': 'One paragraph, 40-80 words.'}},
-        'required': ['summary'],
-    },
+SCHEMA = {
+    'type': 'object',
+    'properties': {'summary': {'type': 'string',
+                               'description': 'One paragraph, 40-80 words.'}},
+    'required': ['summary'],
 }
 
 
@@ -306,7 +303,7 @@ def params(rec, en, model=None):
     return dict(model=model or T.MODEL, max_tokens=MAX_TOKENS,
                 system=[{'type': 'text', 'text': system_prompt(),
                          'cache_control': {'type': 'ephemeral'}}],
-                tools=[TOOL], tool_choice={'type': 'tool', 'name': 'submit_summary'},
+                output_config=claude_api.output_config(SCHEMA),
                 messages=[{'role': 'user', 'content': user_block(rec, en)}])
 
 
@@ -451,15 +448,15 @@ def main():
                     print(f'  {res.custom_id}: {res.result.type}')
                     continue
                 lid = res.custom_id[1:]
-                payload = next((bl.input for bl in res.result.message.content
-                                if bl.type == 'tool_use'), None)
+                payload, why = claude_api.answer(res.result.message)
                 if not payload or not payload.get('summary'):
+                    print(f"  {res.custom_id}: {why or 'empty summary'} - not saved")
                     continue
                 u = res.result.message.usage
                 save(lid, payload['summary'],
                      {'input': u.input_tokens, 'output': u.output_tokens,
                       'cache_read': getattr(u, 'cache_read_input_tokens', 0) or 0},
-                     st.get('model', T.MODEL))
+                     res.result.message.model)
                 cin += u.input_tokens + (getattr(u, 'cache_read_input_tokens', 0) or 0)
                 cout += u.output_tokens
                 got += 1
@@ -554,19 +551,19 @@ def main():
     t0 = time.time()
     for i, (lid, rec, en) in enumerate(todo, 1):
         try:
-            with client.messages.stream(**params(rec, en, a.model)) as s:
-                msg = s.get_final_message()
+            msg = claude_api.stream(client, params(rec, en, a.model))
         except anthropic.APIStatusError as e:
             print(f'  [{i}/{len(todo)}] L{lid} - API error {e.status_code}')
             continue
-        payload = next((b.input for b in msg.content if b.type == 'tool_use'), None)
+        payload, why = claude_api.answer(msg)
         if not payload or not payload.get('summary'):
+            print(f"  [{i}/{len(todo)}] L{lid} - {why or 'empty summary'}, not saved")
             continue
         u = msg.usage
         save(lid, payload['summary'],
              {'input': u.input_tokens, 'output': u.output_tokens,
               'cache_read': getattr(u, 'cache_read_input_tokens', 0) or 0},
-             a.model or T.MODEL)
+             msg.model)
         cin += u.input_tokens + (getattr(u, 'cache_read_input_tokens', 0) or 0)
         cout += u.output_tokens
         n += 1

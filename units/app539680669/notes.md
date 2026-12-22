@@ -246,3 +246,11 @@ The summaries were written in German from the reading and translated into Englis
   as "Fürstl. Hohenlohescher Comissarius Trompczin 1808" for the marriage banns at Sophiental (IMG_5190,
   IMG_5208, in another of Breyer's notebooks) is not added to the edition; the reading stays in
   `intake/other_notebooks_2026-11-28.md`. The Bruntsch list of 1838 (IMG_5189) stays on hold (t964).
+
+## The Bruntsch line added to the holding page (2026-12-22, to-do t964)
+
+The editor: the place reads Bentzen ("most likely"); the list may start earlier than the left page of IMG_5189; the marriage reading was an
+assumption and is dropped. Added to `about.md` and `about_de.md`: the Bruntsch line only (the Ramin line of Sofiental left out, the editor's
+word). Later the same day the editor read the word as "Benszen" and agreed it is very likely Zbąszyń; the holding page says so.
+The developing argument on where the Trąbczyn Olęders came from is `docs/OLEDER_ORIGINS.md` (to-do t1010).
+

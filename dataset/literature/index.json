@@ -38838,12 +38838,6 @@
   "language": "pl",
   "english_by": "Claude",
   "figures": {
-   "162": "162.jpg",
-   "163": "163.jpg",
-   "164": "164.jpg",
-   "165": "165.jpg",
-   "166": "166.jpg",
-   "167": "167.jpg",
    "168": "168.jpg",
    "169": "169.jpg",
    "173": "173.jpg",
@@ -39187,11 +39181,11 @@
     "page": "162",
     "pl": {
      "line": 501,
-     "chars": 0
+     "chars": 3258
     },
     "en": {
      "line": 501,
-     "chars": 0
+     "chars": 3322
     }
    },
    {
@@ -39199,12 +39193,12 @@
     "part": null,
     "page": "163",
     "pl": {
-     "line": 503,
-     "chars": 0
+     "line": 520,
+     "chars": 4118
     },
     "en": {
-     "line": 503,
-     "chars": 0
+     "line": 520,
+     "chars": 4165
     }
    },
    {
@@ -39212,12 +39206,12 @@
     "part": null,
     "page": "164",
     "pl": {
-     "line": 505,
-     "chars": 0
+     "line": 543,
+     "chars": 3184
     },
     "en": {
-     "line": 505,
-     "chars": 0
+     "line": 543,
+     "chars": 3231
     }
    },
    {
@@ -39225,12 +39219,12 @@
     "part": null,
     "page": "165",
     "pl": {
-     "line": 507,
-     "chars": 0
+     "line": 561,
+     "chars": 4306
     },
     "en": {
-     "line": 507,
-     "chars": 0
+     "line": 561,
+     "chars": 4413
     }
    },
    {
@@ -39238,12 +39232,12 @@
     "part": null,
     "page": "166",
     "pl": {
-     "line": 509,
-     "chars": 0
+     "line": 585,
+     "chars": 3268
     },
     "en": {
-     "line": 509,
-     "chars": 0
+     "line": 585,
+     "chars": 3304
     }
    },
    {
@@ -39251,12 +39245,12 @@
     "part": null,
     "page": "167",
     "pl": {
-     "line": 511,
-     "chars": 0
+     "line": 603,
+     "chars": 4678
     },
     "en": {
-     "line": 511,
-     "chars": 0
+     "line": 603,
+     "chars": 4812
     }
    },
    {
@@ -39264,11 +39258,11 @@
     "part": null,
     "page": "168",
     "pl": {
-     "line": 513,
+     "line": 629,
      "chars": 0
     },
     "en": {
-     "line": 513,
+     "line": 629,
      "chars": 0
     }
    },
@@ -39277,11 +39271,11 @@
     "part": null,
     "page": "169",
     "pl": {
-     "line": 515,
+     "line": 631,
      "chars": 262
     },
     "en": {
-     "line": 515,
+     "line": 631,
      "chars": 248
     }
    },
@@ -39290,11 +39284,11 @@
     "part": null,
     "page": "170",
     "pl": {
-     "line": 519,
+     "line": 635,
      "chars": 2994
     },
     "en": {
-     "line": 519,
+     "line": 635,
      "chars": 3184
     }
    },
@@ -39303,11 +39297,11 @@
     "part": null,
     "page": "171",
     "pl": {
-     "line": 554,
+     "line": 670,
      "chars": 2990
     },
     "en": {
-     "line": 554,
+     "line": 670,
      "chars": 3073
     }
    },
@@ -39316,11 +39310,11 @@
     "part": null,
     "page": "172",
     "pl": {
-     "line": 578,
+     "line": 694,
      "chars": 2773
     },
     "en": {
-     "line": 578,
+     "line": 694,
      "chars": 2980
     }
    },
@@ -39329,11 +39323,11 @@
     "part": null,
     "page": "173",
     "pl": {
-     "line": 600,
+     "line": 716,
      "chars": 1267
     },
     "en": {
-     "line": 600,
+     "line": 716,
      "chars": 1325
     }
    },
@@ -39342,11 +39336,11 @@
     "part": null,
     "page": "174",
     "pl": {
-     "line": 612,
+     "line": 728,
      "chars": 1389
     },
     "en": {
-     "line": 612,
+     "line": 728,
      "chars": 1442
     }
    },
@@ -39355,11 +39349,11 @@
     "part": null,
     "page": "175",
     "pl": {
-     "line": 626,
+     "line": 742,
      "chars": 788
     },
     "en": {
-     "line": 626,
+     "line": 742,
      "chars": 810
     }
    },
@@ -39368,11 +39362,11 @@
     "part": null,
     "page": "176",
     "pl": {
-     "line": 634,
+     "line": 750,
      "chars": 3114
     },
     "en": {
-     "line": 634,
+     "line": 750,
      "chars": 3236
     }
    },
@@ -39381,11 +39375,11 @@
     "part": null,
     "page": null,
     "pl": {
-     "line": 660,
+     "line": 776,
      "chars": 124
     },
     "en": {
-     "line": 660,
+     "line": 776,
      "chars": 141
     }
    },
@@ -39394,11 +39388,11 @@
     "part": null,
     "page": "177",
     "pl": {
-     "line": 664,
+     "line": 780,
      "chars": 3203
     },
     "en": {
-     "line": 664,
+     "line": 780,
      "chars": 3247
     }
    },
@@ -39407,11 +39401,11 @@
     "part": null,
     "page": "178",
     "pl": {
-     "line": 678,
+     "line": 794,
      "chars": 3030
     },
     "en": {
-     "line": 678,
+     "line": 794,
      "chars": 3191
     }
    },
@@ -39420,11 +39414,11 @@
     "part": null,
     "page": "179",
     "pl": {
-     "line": 700,
+     "line": 816,
      "chars": 3264
     },
     "en": {
-     "line": 700,
+     "line": 816,
      "chars": 3337
     }
    }

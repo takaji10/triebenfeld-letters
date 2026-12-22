@@ -10,15 +10,15 @@ archive: Archiwum Państwowe w Poznaniu (APP)
 title: >-
   An inspection of the Trąbczyn estate made on 9 July 1754 for the widow
   Katarzyna Prusimska, as the court messenger reported it to the municipal court
-  at Konin three days later: the buildings of the manor farm one by one, the
-  Olęder settlers of Nowa Wieś, a count of the peasants who owed labour in
+  at Konin three days later: the buildings of the manor farm and the houses of
+  four villages one by one, the Olęder settlers of Nowa Wieś, a count of the peasants who owed labour in
   four villages, and two noblemen's statement that the best timber of the
   estate's woods had been felled.
 title_de: >-
   Eine Besichtigung des Gutes Trąbczyn vom 9. Juli 1754 für die Witwe
   Katarzyna Prusimska, so wie der Gerichtsbote sie drei Tage später dem
-  Burggericht in Konin meldete: die Gebäude des Gutshofs eines nach dem
-  anderen, die Olęder-Siedler von Nowa Wieś, eine Zählung der
+  Burggericht in Konin meldete: die Gebäude des Gutshofs und die Häuser von
+  vier Dörfern eines nach dem anderen, die Olęder-Siedler von Nowa Wieś, eine Zählung der
   dienstpflichtigen Bauern in vier Dörfern und die Erklärung zweier Adliger,
   dass das beste Holz der Gutswälder gefällt sei.
 # The name of the volume in the archive's inventory, as the editor's folder
@@ -94,8 +94,8 @@ description: >-
   distillery and malthouse with their gear, the fifteen Olęder plots at Nowa
   Wieś, a count of the labour-owing people by village and class, and a
   statement signed by two noblemen on the felling of the best pine and oak.
-  The house-by-house description of the villages in the middle of the entry
-  is not transcribed.
+  Between the manor buildings and the count, the houses of Trąbczyn, Osiny,
+  Łazy and Nowa Wieś are described one by one.
 
 # Passed to the translator with every document of this holding. Facts about the
 # source that change how it should be read, not instructions about style.
@@ -114,8 +114,10 @@ translation_note: >-
 prepared:
   transcription:
   - t-editor
-  - en: Claude then compared the heading, the count of people and leaf 123 with the scans and corrected the transcription where the page is plain. The description of the manor buildings (about 540 words) was not compared.
-    de: Claude verglich anschließend die Überschrift, die Zählung der Personen und Blatt 123 mit den Scans und korrigierte die Transkription, wo die Seite eindeutig ist. Die Beschreibung der Herrenhausgebäude (etwa 540 Wörter) wurde nicht verglichen.
+  - en: Claude then compared the heading, the manor buildings, the count of people and leaf 123 with the scans and corrected the transcription where the page is plain.
+    de: Claude verglich anschließend die Überschrift, die Gebäude des Gutshofs, die Zählung der Personen und Blatt 123 mit den Scans und korrigierte die Transkription, wo die Seite eindeutig ist.
+  - en: The houses of the villages, on leaves 121 verso to 122 verso, were transcribed and translated by Claude; the wording is the manuscript's, read with the help of the print of the entry by J. Deresiewicz.
+    de: Die Häuser der Dörfer, auf den Blättern 121 verso bis 122 verso, hat Claude transkribiert und übersetzt; der Wortlaut ist der der Handschrift, gelesen mit Hilfe des Drucks des Eintrags von J. Deresiewicz.
   translation:
   - l-editor-revised
   - s-claude

@@ -42,6 +42,7 @@ import hashlib
 import anthropic
 import unitlib
 import termbase
+import claude_api
 import sys
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
@@ -56,13 +57,15 @@ CORRESPONDENTS = os.path.join(UNIT.dir, 'correspondents.json')
 # rather than smoothed into fluent English.
 READING = os.path.join(UNIT.dir, 'reading.json')
 
-MODEL = 'claude-opus-5'
-MAX_TOKENS = 16000       # floor: enough for any letter in the correspondence
-MAX_TOKENS_CEILING = 32000
+MODEL = claude_api.MODEL
+# Thinking counts toward the limit, so both leave room for it.
+MAX_TOKENS = 32000       # floor: enough for any letter in the correspondence
+MAX_TOKENS_CEILING = 64000
 ATTEMPTS = 3           # a refused result is retried; see run_live()
 
 # $ per million tokens (input, output), for the run's own cost readout.
-PRICES = {'claude-opus-5': (5, 25), 'claude-fable-5-1': (10, 50),
+PRICES = {'claude-opus-5-6': (4, 20), 'claude-opus-5-5': (4, 20),
+          'claude-opus-5': (5, 25), 'claude-fable-5-1': (10, 50),
           'claude-sonnet-5': (2, 10), 'claude-opus-4-8': (5, 25)}
 
 # Language and pilot sample are properties of the holding, not of the
@@ -171,8 +174,11 @@ def build_system(g, unit):
     return f"""\
 {unit_preamble(unit)}
 
-The German you are given was transcribed from Kurrent handwriting by machine and \
-then corrected by hand over many passes. It is largely sound but it is not \
+The text you are given is a transcription of a handwritten or printed original, \
+made by machine or by hand and then checked. Most documents are German; a \
+request says so when its document is in another language, and what is said here \
+about the German applies to that language too. The transcription is largely \
+sound but it is not \
 perfect, and the imperfections that remain are exactly the kind that survive \
 translation invisibly: corrupted proper nouns that look like ordinary names, \
 unreliable figures, and single-letter confusions that reverse a sentence's sense \
@@ -248,91 +254,88 @@ PARAGRAPHS - this English is read, not merely consulted:
     first published pass did exactly that and the result was unreadable.
   * Do not invent breaks the German does not have, and never break a sentence.
 
-Return one segment per manuscript page, in order, using the submit_translation \
-tool. The page count of your answer must equal the page count you were given."""
+Return one segment per manuscript page, in order. The page count of your answer \
+must equal the page count you were given."""
 
 
-TOOL = {
-    'name': 'submit_translation',
+SCHEMA = {
+    'type': 'object',
     'description': 'Return the English translation, one segment per manuscript '
                    'page, with everything unsettled recorded rather than smoothed.',
-    'input_schema': {
-        'type': 'object',
-        'properties': {
-            'pages': {
-                'type': 'array',
-                'description': 'One entry per manuscript page, in order.',
-                'items': {
-                    'type': 'object',
-                    'properties': {
-                        'page': {'type': 'integer',
-                                 'description': 'Manuscript page number as given.'},
-                        'en': {'type': 'string',
-                               'description': 'The English translation of this '
-                                              'page, broken into paragraphs with '
-                                              'a blank line between them, '
-                                              'following the paragraphing of the '
-                                              'German page you were given.'},
-                        'confidence': {'type': 'string',
-                                       'enum': ['high', 'medium', 'low'],
-                                       'description': 'How sound the German was here.'},
-                        'marker_count': {
-                            'type': 'integer',
-                            'description': 'How many [illegible]/[uncertain: ]/[text '
-                                           'lost] markers you emitted on this page.'},
-                        'unparseable': {
-                            'type': 'array',
-                            'description': 'Spans that do not parse. Do not repair them.',
-                            'items': {'type': 'object', 'properties': {
-                                'de': {'type': 'string'}, 'why': {'type': 'string'}},
-                                'required': ['de', 'why']}},
-                        'flagged': {
-                            'type': 'array',
-                            'description': 'Spans that parse two ways with different '
-                                           'meanings, including every rare-pair occurrence.',
-                            'items': {'type': 'object', 'properties': {
-                                'de': {'type': 'string'},
-                                'risk': {'type': 'string'},
-                                'rendered_as': {'type': 'string'},
-                                'alt': {'type': 'string'},
-                                'why': {'type': 'string'}},
-                                'required': ['de', 'rendered_as', 'alt']}},
-                        'emendation_suggestions': {
-                            'type': 'array',
-                            'description': 'Guesses at what the manuscript really said. '
-                                           'Never folded into the translation.',
-                            'items': {'type': 'object', 'properties': {
-                                'de': {'type': 'string'},
-                                'proposed': {'type': 'string'},
-                                'why': {'type': 'string'}},
-                                'required': ['de', 'proposed']}},
-                        'names': {
-                            'type': 'array',
-                            'description': 'Every proper noun on this page, as a '
-                                           'pair: what the German says and what '
-                                           'the English says. This is what lets a '
-                                           'reader of the translation be shown who '
-                                           'and where a passage is about, so give '
-                                           'the pair even when the two are '
-                                           'identical.',
-                            'items': {'type': 'object', 'properties': {
-                                'de': {'type': 'string',
-                                       'description': 'the form on the German page'},
-                                'en': {'type': 'string',
-                                       'description': 'the form you used in the '
-                                                      'English, e.g. Wien -> Vienna'},
-                                'kind': {'type': 'string',
-                                         'enum': ['person', 'place', 'other']}},
-                                'required': ['de', 'en']}},
-                        'numbers': {'type': 'array', 'items': {'type': 'string'},
-                                    'description': 'Numerals carried across.'},
-                    },
-                    'required': ['page', 'en', 'confidence', 'marker_count'],
+    'properties': {
+        'pages': {
+            'type': 'array',
+            'description': 'One entry per manuscript page, in order.',
+            'items': {
+                'type': 'object',
+                'properties': {
+                    'page': {'type': 'integer',
+                             'description': 'Manuscript page number as given.'},
+                    'en': {'type': 'string',
+                           'description': 'The English translation of this '
+                                          'page, broken into paragraphs with '
+                                          'a blank line between them, '
+                                          'following the paragraphing of the '
+                                          'German page you were given.'},
+                    'confidence': {'type': 'string',
+                                   'enum': ['high', 'medium', 'low'],
+                                   'description': 'How sound the German was here.'},
+                    'marker_count': {
+                        'type': 'integer',
+                        'description': 'How many [illegible]/[uncertain: ]/[text '
+                                       'lost] markers you emitted on this page.'},
+                    'unparseable': {
+                        'type': 'array',
+                        'description': 'Spans that do not parse. Do not repair them.',
+                        'items': {'type': 'object', 'properties': {
+                            'de': {'type': 'string'}, 'why': {'type': 'string'}},
+                            'required': ['de', 'why']}},
+                    'flagged': {
+                        'type': 'array',
+                        'description': 'Spans that parse two ways with different '
+                                       'meanings, including every rare-pair occurrence.',
+                        'items': {'type': 'object', 'properties': {
+                            'de': {'type': 'string'},
+                            'risk': {'type': 'string'},
+                            'rendered_as': {'type': 'string'},
+                            'alt': {'type': 'string'},
+                            'why': {'type': 'string'}},
+                            'required': ['de', 'rendered_as', 'alt']}},
+                    'emendation_suggestions': {
+                        'type': 'array',
+                        'description': 'Guesses at what the manuscript really said. '
+                                       'Never folded into the translation.',
+                        'items': {'type': 'object', 'properties': {
+                            'de': {'type': 'string'},
+                            'proposed': {'type': 'string'},
+                            'why': {'type': 'string'}},
+                            'required': ['de', 'proposed']}},
+                    'names': {
+                        'type': 'array',
+                        'description': 'Every proper noun on this page, as a '
+                                       'pair: what the German says and what '
+                                       'the English says. This is what lets a '
+                                       'reader of the translation be shown who '
+                                       'and where a passage is about, so give '
+                                       'the pair even when the two are '
+                                       'identical.',
+                        'items': {'type': 'object', 'properties': {
+                            'de': {'type': 'string',
+                                   'description': 'the form on the German page'},
+                            'en': {'type': 'string',
+                                   'description': 'the form you used in the '
+                                                  'English, e.g. Wien -> Vienna'},
+                            'kind': {'type': 'string',
+                                     'enum': ['person', 'place', 'other']}},
+                            'required': ['de', 'en']}},
+                    'numbers': {'type': 'array', 'items': {'type': 'string'},
+                                'description': 'Numerals carried across.'},
                 },
+                'required': ['page', 'en', 'confidence', 'marker_count'],
             },
         },
-        'required': ['pages'],
     },
+    'required': ['pages'],
 }
 
 
@@ -574,7 +577,7 @@ def user_block(rec, corr, g=None):
     extra += reading_block(rec)
     return (f"{chr(10).join(meta)}{extra}\n\n"
             f"Translate the following, returning exactly {len(rec['pages'])} page "
-            f"segment(s) via the submit_translation tool.\n\n{german_for(rec)}")
+            f"segment(s).\n\n{german_for(rec)}")
 
 
 def budget(rec):
@@ -590,7 +593,7 @@ def budget(rec):
     character; 1.4 leaves room for the model's own notes and the JSON around
     them.
     """
-    n = int(len(rec.get('text') or '') * 1.4) + 2000
+    n = int(len(rec.get('text') or '') * 1.4) + 16000
     return max(MAX_TOKENS, min(MAX_TOKENS_CEILING, n))
 
 
@@ -600,17 +603,15 @@ def request_params(rec, corr, system, model=None):
         max_tokens=budget(rec),
         system=[{'type': 'text', 'text': system,
                  'cache_control': {'type': 'ephemeral'}}],
-        tools=[TOOL],
-        tool_choice={'type': 'tool', 'name': 'submit_translation'},
+        output_config=claude_api.output_config(SCHEMA),
         messages=[{'role': 'user', 'content': user_block(rec, corr)}],
     )
 
 
 def extract(msg):
-    for b in msg.content:
-        if b.type == 'tool_use' and b.name == 'submit_translation':
-            return normalise(b.input)
-    return None
+    """(payload, '') or (None, why there is none)."""
+    got, why = claude_api.answer(msg)
+    return (normalise(got), '') if got is not None else (None, why)
 
 
 def normalise(payload):
@@ -780,15 +781,14 @@ def run_live(recs, client, system, corr, model=None, tag=None):
         payload = usage = None
         for attempt in range(1, ATTEMPTS + 1):
             try:
-                with client.messages.stream(**request_params(rec, corr, system, model)) as s:
-                    msg = s.get_final_message()
+                msg = claude_api.stream(client, request_params(rec, corr, system, model))
             except anthropic.APIStatusError as e:
                 print(f'  [{i}/{len(recs)}] L{lid} - API error {e.status_code}: {e.message}')
                 break
             except anthropic.APIConnectionError as e:
                 print(f'  [{i}/{len(recs)}] L{lid} - connection error: {e}')
                 break
-            cand = extract(msg)
+            cand, problem = extract(msg)
             u = usage_of(msg)
             cost_in += u['input'] + u['cache_read'] + u['cache_write']
             cost_out += u['output']
@@ -798,14 +798,17 @@ def run_live(recs, client, system, corr, model=None, tag=None):
             if ok:
                 payload, usage = cand, u
                 break
-            why = ('no tool call returned' if cand is None else
+            why = (problem if cand is None else
                    f'{len(pages) if pages is not None else 0} segment(s) for '
                    f'{len(rec["pages"])} manuscript page(s)')
             tail = ' - retrying' if attempt < ATTEMPTS else ' - GIVING UP, not saved'
+            if msg.stop_reason == 'refusal':
+                print(f'  [{i}/{len(recs)}] L{lid} - refused, not saved')
+                break
             print(f'  [{i}/{len(recs)}] L{lid} - {why}{tail}')
         if payload is None:
             continue
-        save(rec, payload, usage, tag, {'model': model or MODEL})
+        save(rec, payload, usage, tag, {'model': msg.model})
         done += 1
         print(f"  [{i}/{len(recs)}] L{lid} - {len(payload['pages'])} page(s), "
               f"{usage['output']} out tok")
@@ -886,15 +889,11 @@ def run_collect(client, recs_by_id, tag=None):
                 print(f'  {res.custom_id}: {res.result.type}')
                 continue
             msg = res.result.message
-            if getattr(msg, 'stop_reason', None) == 'max_tokens':
-                # the tool call is half-written and will not parse; saving it
-                # would put an empty record in the cache and call it collected
-                print(f'  !! {res.custom_id}: hit the output limit and was '
-                      f'truncated - re-run this one, it did not survive')
-                continue
-            payload = extract(msg)
+            # nothing is saved from a reply that was cut off or refused; saving
+            # it would put an empty record in the cache and call it collected
+            payload, problem = extract(msg)
             if payload is None:
-                print(f'  {res.custom_id}: no tool call returned')
+                print(f'  !! {res.custom_id}: {problem} - re-run this one')
                 continue
             got = len(payload.get('pages') or [])
             if got != len(rec['pages']):
@@ -910,7 +909,7 @@ def run_collect(client, recs_by_id, tag=None):
                 continue
             usage = usage_of(msg)
             save(rec, payload, usage, tag,
-                 {'model': st.get('model', MODEL), 'batch_id': bid})
+                 {'model': msg.model, 'batch_id': bid})
             cost_in += usage['input'] + usage['cache_read'] + usage['cache_write']
             cost_out += usage['output']
             got += 1
@@ -932,10 +931,11 @@ def run_collect(client, recs_by_id, tag=None):
 
 
 def run_check(client, model=None):
-    """Four tokens, to prove the key and model work before spending anything."""
+    """One tiny call, to prove the key and model work before spending anything."""
     try:
         msg = client.messages.create(
-            model=model or MODEL, max_tokens=4,
+            model=model or MODEL, max_tokens=1024,
+            output_config=claude_api.output_config(effort='low'),
             messages=[{'role': 'user', 'content': 'Reply with the single word: ready'}])
         print('key and model OK -',
               ''.join(b.text for b in msg.content if b.type == 'text').strip())

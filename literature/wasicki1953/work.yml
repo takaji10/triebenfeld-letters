@@ -1,9 +1,10 @@
 # One work of the literature (docs/LITERATURE_PLAN.md). original.md was read
 # in session from the editor's PDF (a scan of the printed journal, with an OCR
 # text layer that was not taken over), page by page from the images; english.md
-# is Claude's. The table of the Poznań department's colonies (pp. 162-167), the
-# plans (pp. 168-169, 173-175) and the fold-out table of costs for Nowe
-# Gałęzewo are shown as pictures (figures). See notes.md.
+# is Claude's. The table of the Poznań department's colonies (pp. 162-167) is a
+# table in the text, as the editor reviewed it (2026-12-22); the plans
+# (pp. 168-169, 173-175) and the fold-out table of costs for Nowe Gałęzewo are
+# shown as pictures (figures). See notes.md.
 slug: wasicki1953
 visible: true
 kind: article
@@ -19,12 +20,6 @@ english_by: Claude
 pages:
   mark: '^\[p\. (?P<page>[^\]]+)\]\s*$'
 figures:
-  "162": "162.jpg"
-  "163": "163.jpg"
-  "164": "164.jpg"
-  "165": "165.jpg"
-  "166": "166.jpg"
-  "167": "167.jpg"
   "168": "168.jpg"
   "169": "169.jpg"
   "173": "173.jpg"

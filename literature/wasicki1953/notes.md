@@ -130,3 +130,10 @@ mostly on p. 162 (Nowe Gałęzewo's 35 against its 25 families, a lone 52 in the
 łany column, Kleszczewo with no land figures). The figures are kept as printed; the
 check is the sheet's second tab (t930).
 
+## The table on the page (2026-12-22, to-do t930)
+
+The editor reviewed the main tab of the spreadsheet, columns A to Q, and handed it back; its columns S and its other two tabs were not reviewed.
+`intake/poznan_table_reviewed.csv` is that review, and `intake/table_html.py` writes it into `original.md` and `english.md` (pp. 162-167), in place
+of the pictures of those pages. The figures are those of the transcription; the editor changed how names are written (ditto marks filled out,
+"Sompolno" on its own line) and where braces run. The rows still do not add up to the printed totals. "Ciążyń" as the print has it, for the sheet's "Ciążyn" (the editor, 2026-12-22).
+

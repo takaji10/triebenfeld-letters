@@ -24,9 +24,9 @@ plots and the count of dependent people; and leaf 123, the witnesses'
 statement on the woods and the Latin record. Between those two parts the
 scans have a numbered description of the village houses, one by one: the
 rest of leaf 121 verso, all of leaf 122 and the top of leaf 122 verso. It is
-in neither the editor's transcription nor their English. The holding is built
-from what is transcribed; the question is held for the editor
-(docs/archive/PRUSIMSKI_QUESTIONS.md).
+in neither the editor's transcription nor their English. The holding was built
+from what was transcribed. THE MIDDLE WAS ADDED on 2026-12-22 by
+middle.py beside this file (to-do t012), with leaf 122 recto as a page.
 
 The check (2026-10-07). Read against the scans, enlarged: the heading on leaf
 121; the count of people on leaf 122 verso; all of leaf 123. Not compared:
@@ -59,13 +59,12 @@ SCANS = [
     ('122.jpg', 2390, '0122_a1', '0122_a2'),
     ('123.jpg', 2358, '0123_a1', '0123_a2'),
 ]
-SKIP = ('0122_a2',)
+SKIP = ()
 LEAF = {'0121_a2': '121 recto', '0122_a1': '121 verso', '0122_a2': '122 recto', '0123_a1': '122 verso',
         '0123_a2': '123 recto'}
 PAGE_OF = {'121': '0121_a2', '121v': '0122_a1', '122v': '0123_a1', '123': '0123_a2'}
-DOCS = [(1, ['0121_a2', '0122_a1', '0123_a1', '0123_a2'])]
-FOLD_NOTE = ('Leaf 122 recto is marked "left out" because none of it is transcribed: it is the middle of the list of '
-             'village houses.')
+DOCS = [(1, ['0121_a2', '0122_a1', '0122_a2', '0123_a1', '0123_a2'])]
+FOLD_NOTE = ''
 
 
 def read_source():
@@ -148,12 +147,13 @@ def english():
             pages[b].insert(0, pages[a].pop())
     pages['0122_a1'].append(GAP)
     pages = courtbook.fix_english(pages, FIXES)
-    return {1: ['\n\n'.join(pages[p]) for p in order]}
+    import middle                                   # the part the editor's English did not have
+    return {1: middle.english_pages(['\n\n'.join(pages[p]) for p in order])}
 
 
 S = {
- 1: ('Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte. Sie ist die Witwe des kurz zuvor verstorbenen Paweł Prusimski, königlichen Kämmerers und Erbherrn von Trąbczyn, und hat an allen seinen Gütern ihr Leibgedinge und ein lebenslanges Nutzungsrecht. Die Besichtigung beschreibt die Gebäude des Gutshofs in Trąbczyn eines nach dem anderen: Das alte Herrenhaus ist nicht mehr zu reparieren, ein neues ist im Rohbau fertig; es folgen Küche, vier Scheunen, Schafstall, Speicher, Ställe, Brennerei und Mälzerei mit ihrem Gerät. In Nowa Wieś sitzen fünfzehn Olęder, die sechzehnte Hufe ist leer. Eine Aufstellung zählt die dienstpflichtigen Leute in Trąbczyn, Osiny, Łazy und Nowa Wieś nach Vollbauern, Halbbauern, Häuslern und Einliegern. Zwei Adlige, Kazimierz Świerczewski und Józef Puchalski, bezeugen mit ihrer Unterschrift, dass in den Kiefernwäldern von Trąbczyn von Osiny bis zur Grenze von Biskupice und um Łazy die besseren Stämme gefällt oder herausgesucht sind und nur Ausschuss steht, ebenso bei den Eichen, außer wo die Olęder das Holz auf ihren Hufen genommen haben. Die Beschreibung der Dorfhäuser im mittleren Teil des Eintrags ist nicht transkribiert.',
-     'The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at the request of Katarzyna Prusimska, born Rozdrażewska. She is the widow of Paweł Prusimski, the King\'s chamberlain and heir of Trąbczyn, who had died shortly before, and holds her dower and a life interest in all his estates. The inspection describes the buildings of the manor farm at Trąbczyn one by one: the old manor house is past repair and a new one stands finished in the frame; then come the kitchen, four barns, the sheepfold, the granary, the stables and sties, the distillery and the malthouse with their gear. At Nowa Wieś there are fifteen Olęder settlers, and the sixteenth plot is empty. A list counts the people who owe labour in Trąbczyn, Osiny, Łazy and Nowa Wieś as full farmers, half-farmers, cottagers and lodgers. Two noblemen, Kazimierz Świerczewski and Józef Puchalski, state over their signatures that in the pine woods of Trąbczyn, from Osiny to the Biskupice boundary and round Łazy, the better trees have been felled or picked out and only the leavings stand, and the same of the oaks, except where the Olęder settlers have taken the timber on their plots. The description of the village houses in the middle of the entry is not transcribed.'),
+ 1: ('Bericht des Gerichtsboten Bartłomiej Szeptycki von Trąbczyn, am 12. Juli 1754 in die Akten des Burggerichts Konin eingetragen, mit der Besichtigung, die er am 9. Juli auf Verlangen der Katarzyna Prusimska, geborene Rozdrażewska, vorgenommen hatte. Sie ist die Witwe des kurz zuvor verstorbenen Paweł Prusimski, königlichen Kämmerers und Erbherrn von Trąbczyn, und hat an allen seinen Gütern ihr Leibgedinge und ein lebenslanges Nutzungsrecht. Die Besichtigung beschreibt die Gebäude des Gutshofs in Trąbczyn eines nach dem anderen: Das alte Herrenhaus ist nicht mehr zu reparieren, ein neues ist im Rohbau fertig; es folgen Küche, vier Scheunen, Schafstall, Speicher, Ställe, Brennerei und Mälzerei mit ihrem Gerät. In Nowa Wieś sitzen fünfzehn Olęder, die sechzehnte Hufe ist leer. Eine Aufstellung zählt die dienstpflichtigen Leute in Trąbczyn, Osiny, Łazy und Nowa Wieś nach Vollbauern, Halbbauern, Häuslern und Einliegern. Zwei Adlige, Kazimierz Świerczewski und Józef Puchalski, bezeugen mit ihrer Unterschrift, dass in den Kiefernwäldern von Trąbczyn von Osiny bis zur Grenze von Biskupice und um Łazy die besseren Stämme gefällt oder herausgesucht sind und nur Ausschuss steht, ebenso bei den Eichen, außer wo die Olęder das Holz auf ihren Hufen genommen haben. Dazwischen werden die Häuser von Trąbczyn, Osiny, Łazy und Nowa Wieś eines nach dem anderen beschrieben, mit den Namen ihrer Bewohner, dazu zwei Wirtshäuser, die Schmiede und ein kleines Vorwerk in Nowa Wieś; viele Häuser sind alt, und bei manchen sind die Schwellen verfault.',
+     'The report of the court messenger Bartłomiej Szeptycki of Trąbczyn, entered in the records of the municipal court at Konin on 12 July 1754, with the inspection he had made on 9 July at the request of Katarzyna Prusimska, born Rozdrażewska. She is the widow of Paweł Prusimski, the King\'s chamberlain and heir of Trąbczyn, who had died shortly before, and holds her dower and a life interest in all his estates. The inspection describes the buildings of the manor farm at Trąbczyn one by one: the old manor house is past repair and a new one stands finished in the frame; then come the kitchen, four barns, the sheepfold, the granary, the stables and sties, the distillery and the malthouse with their gear. At Nowa Wieś there are fifteen Olęder settlers, and the sixteenth plot is empty. A list counts the people who owe labour in Trąbczyn, Osiny, Łazy and Nowa Wieś as full farmers, half-farmers, cottagers and lodgers. Two noblemen, Kazimierz Świerczewski and Józef Puchalski, state over their signatures that in the pine woods of Trąbczyn, from Osiny to the Biskupice boundary and round Łazy, the better trees have been felled or picked out and only the leavings stand, and the same of the oaks, except where the Olęder settlers have taken the timber on their plots. Between these, the houses of Trąbczyn, Osiny, Łazy and Nowa Wieś are described one by one with the names of those living in them, together with two inns, the smithy and a small manor farm at Nowa Wieś; many houses are old, and in some the sill beams have rotted.'),
 }
 HOW = ('written in the working session from the Polish and Latin as checked\n# (intake/holding.py, 2026-10-07).')
 

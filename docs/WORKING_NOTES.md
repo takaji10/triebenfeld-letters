@@ -7102,3 +7102,37 @@ links only where the page exists (`has_page`); dictionary entries and the editor
 ## Book covers on the literature cards (2026-12-21)
 
 The editor supplies covers; a reduced copy (max 1000 x 1600, JPEG) goes in `literature/<slug>/cover.jpg`. `pipeline/build/make_thumbs.py` prefers it to the first imaged page for `site/assets/thumbs/lit-<slug>.jpg`, so a cover replaces the page thumb (Chodyla) and a work with no figures gets one too. Not in the repository: the full-size originals (one was 10 MB). Eight so far: ostensacken2001, held1801, dorow1843, kneifel1964, materialien1861, feuerbraende1807, chodyla2015, boniecki1900 (the editor's "herbarzpolski" file, Adam Boniecki). Source filenames hold non-ASCII letters: `python -I` with a plain print of them fails under cp1252, print ASCII only.
+
+
+## The paid scripts moved to Claude Opus 5.6 (2026-12-22)
+
+- `pipeline/claude_api.py` holds the model, the effort ('high', set explicitly: left out, Opus 5.6 works at 'medium'), the reply schema and the refusal
+  fallback for translate, summarise, repair_translations, retranscribe, read_letters and adjudicate_fixes. Change the model there.
+- Opus 5.6 refuses a forced `tool_choice` with a 400: a script that wants JSON back uses structured outputs (`claude_api.output_config(SCHEMA)`) and reads
+  it with `claude_api.answer()`, which takes nothing from a reply that was cut off or refused. Thinking is always on and counts toward `max_tokens`.
+- The migrated scripts have made **no real request yet**: the key in `.anthropic_key` answered 401 "invalid x-api-key" on 2026-12-22. The editor is not
+  using the API for this work (2026-12-22), so nothing needs doing; do not ask for a new key. If a paid run is ever wanted, it needs a working key and
+  one document tried first, with the editor's agreement.
+
+## Konin Gr.136, the middle of the entry (2026-12-22)
+
+- Before transcribing a court-book entry, look for it in print: J. Deresiewicz, *Materiały do dziejów chłopa wielkopolskiego*, vol. III, prints the
+  estate inspections of the municipal court books (the editor's Books folder has photographs of some). It modernises the spelling, so it is a second
+  reading, not the text; it also settled readings that had stayed open on the first page.
+- Adding a page that was set apart at first intake: copy it into `processed/`, `stage_pages.py --force` (without it the page is "left out"), then
+  `relabel_scans.py --apply`, `make_scan_derivatives.py`, and `regenerate.py` again so that `page_scan_map.csv` takes the new names, and only then
+  `holding.py --cache` (it compares the page count with the built dataset).
+
+## Prussian place names: Meyers Gazetteer (2026-12-22)
+
+The editor: https://www.meyersgaz.org/ is a good source for the place names of Prussia (it is the German Empire's gazetteer of about 1912, so
+a place may have been renamed or merged since 1800). Its search page shows no results to a plain page fetch (it needs JavaScript); a web
+search restricted to meyersgaz.org finds the place pages, and the Chrome extension reads the search when it is connected.
+
+
+## A full site rebuild touches other holdings' working files (2026-12-22)
+
+`python pipeline/regenerate.py --site` without `--unit` rewrote `page_scan_map.csv`, `linebreak_decisions.csv` and
+`paragraph_decisions.csv` in nine holdings nobody was working on, and turned some hand-set line-break decisions from "high" to "held". Look
+at `git status units/` before committing and put back the holdings the work did not touch. Also: never start a second rebuild while one is
+still running (it stops on a locked file).

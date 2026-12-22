@@ -2,7 +2,7 @@
  {
   "entity": "trabczyn",
   "display": "Trąbczyn",
-  "count": 936,
+  "count": 938,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -633,57 +633,75 @@
    },
    {
     "uid": "app53170koningr136-1",
+    "surface": "Trąbczyn",
+    "page": 2,
+    "page_id": "0122_a1",
+    "scan": "APP_53_17_0_Konin_Gr_136_0122_a1-L1_02.jpg",
+    "line": 25,
+    "doc_line": 22
+   },
+   {
+    "uid": "app53170koningr136-1",
+    "surface": "Trąbczyna",
+    "page": 2,
+    "page_id": "0122_a1",
+    "scan": "APP_53_17_0_Konin_Gr_136_0122_a1-L1_02.jpg",
+    "line": 38,
+    "doc_line": 35
+   },
+   {
+    "uid": "app53170koningr136-1",
     "surface": "Trąbczynie",
-    "page": 3,
+    "page": 4,
     "page_id": "0123_a1",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a1-L1_03.jpg",
-    "line": 28,
-    "doc_line": 24
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a1-L1_04.jpg",
+    "line": 76,
+    "doc_line": 71
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Trąbczynscy",
-    "page": 3,
+    "page": 4,
     "page_id": "0123_a1",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a1-L1_03.jpg",
-    "line": 35,
-    "doc_line": 31
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a1-L1_04.jpg",
+    "line": 83,
+    "doc_line": 78
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Trąbczynie",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 47,
-    "doc_line": 42
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 95,
+    "doc_line": 89
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Trąmpczyn",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 51,
-    "doc_line": 46
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 99,
+    "doc_line": 93
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Trąmpczyn",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 51,
-    "doc_line": 46
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 99,
+    "doc_line": 93
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Trąmpczyn",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 51,
-    "doc_line": 46
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 99,
+    "doc_line": 93
    },
    {
     "uid": "app536045-1",
@@ -21730,11 +21748,11 @@
    {
     "uid": "app53170koningr136-1",
     "surface": "Conin",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 50,
-    "doc_line": 45
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 98,
+    "doc_line": 92
    },
    {
     "uid": "app53170koningr114-1",
@@ -32717,11 +32735,11 @@
    {
     "uid": "app53170koningr136-1",
     "surface": "Drzewieckiemi",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 47,
-    "doc_line": 42
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 95,
+    "doc_line": 89
    },
    {
     "uid": "app5314550221-6",
@@ -42743,7 +42761,7 @@
  {
   "entity": "osiny",
   "display": "Osiny",
-  "count": 75,
+  "count": 76,
   "documents": [
    "adwl85-1",
    "agad1169011745-1",
@@ -42796,39 +42814,48 @@
    },
    {
     "uid": "app53170koningr136-1",
-    "surface": "Osinach",
+    "surface": "Osiny",
     "page": 3,
+    "page_id": "0122_a2",
+    "scan": "APP_53_17_0_Konin_Gr_136_0122_a2-L1_03.jpg",
+    "line": 53,
+    "doc_line": 49
+   },
+   {
+    "uid": "app53170koningr136-1",
+    "surface": "Osinach",
+    "page": 4,
     "page_id": "0123_a1",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a1-L1_03.jpg",
-    "line": 33,
-    "doc_line": 29
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a1-L1_04.jpg",
+    "line": 81,
+    "doc_line": 76
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Osin",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 47,
-    "doc_line": 42
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 95,
+    "doc_line": 89
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Osin",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 47,
-    "doc_line": 42
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 95,
+    "doc_line": 89
    },
    {
     "uid": "app53170koningr136-1",
     "surface": "Osiny",
-    "page": 4,
+    "page": 5,
     "page_id": "0123_a2",
-    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_04.jpg",
-    "line": 51,
-    "doc_line": 46
+    "scan": "APP_53_17_0_Konin_Gr_136_0123_a2-L1_05.jpg",
+    "line": 99,
+    "doc_line": 93
    },
    {
     "uid": "app53170koningr145-1",

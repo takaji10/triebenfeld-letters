@@ -1095,6 +1095,9 @@ places:
     # p. kon." - the Trąbczyn estate's Nowa Wieś, named among its villages
     # in the Konin district (a common place name: sure here by its company).
     Nowawieś: yes
+    # Wąsicki (1953), the table of the Poznań department, pp. 163 and 165: the
+    # domain office of Nowa wieś and a Nowa wieś (Neudorf) of the Pyzdry office.
+    "Nowa wieś": "no: the domain office and a colony of the Poznań department, not the Trąbczyn estate's village (Wąsicki 1953)"
   trabczynskie-stare-oledry:
     # The editor's ruling of 2026-10-22: Kolonia Łazińskie (Mielewczyk 2017,
     # p. 48, among the new villages founded on the parcelled lands of the

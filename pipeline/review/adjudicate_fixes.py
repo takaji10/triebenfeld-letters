@@ -42,45 +42,43 @@ from collections import defaultdict, Counter
 
 import anthropic
 import unitlib
+import claude_api
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-MODEL = 'claude-opus-5'
-MAX_TOKENS = 8000
+MODEL = claude_api.MODEL
+MAX_TOKENS = 32000       # thinking counts toward it
 CONTEXT = 2          # corpus lines either side of the anchor
-PRICES = {'claude-opus-5': (5, 25)}
+PRICES = {'claude-opus-5-6': (4, 20)}
 
-TOOL = {
-    'name': 'submit_rulings',
+SCHEMA = {
+    'type': 'object',
     'description': 'One ruling per proposal, in the order given.',
-    'input_schema': {
-        'type': 'object',
-        'properties': {
-            'rulings': {
-                'type': 'array',
-                'items': {
-                    'type': 'object',
-                    'properties': {
-                        'key': {'type': 'string',
-                                'description': 'The proposal\'s key, copied exactly.'},
-                        'decision': {
-                            'type': 'string',
-                            'description': "'y' to apply as proposed; 'n' to leave "
-                                           "the transcription alone; '?' if the "
-                                           "editor must decide; a reading to apply "
-                                           "instead of the proposal; or "
-                                           "'@<line> old -> new' to name the fix "
-                                           "exactly where the row is not anchored."},
-                        'why': {'type': 'string',
-                                'description': 'One clause. The evidence, not the '
-                                               'restatement.'},
-                    },
-                    'required': ['key', 'decision', 'why'],
+    'properties': {
+        'rulings': {
+            'type': 'array',
+            'items': {
+                'type': 'object',
+                'properties': {
+                    'key': {'type': 'string',
+                            'description': 'The proposal\'s key, copied exactly.'},
+                    'decision': {
+                        'type': 'string',
+                        'description': "'y' to apply as proposed; 'n' to leave "
+                                       "the transcription alone; '?' if the "
+                                       "editor must decide; a reading to apply "
+                                       "instead of the proposal; or "
+                                       "'@<line> old -> new' to name the fix "
+                                       "exactly where the row is not anchored."},
+                    'why': {'type': 'string',
+                            'description': 'One clause. The evidence, not the '
+                                           'restatement.'},
                 },
+                'required': ['key', 'decision', 'why'],
             },
         },
-        'required': ['rulings'],
     },
+    'required': ['rulings'],
 }
 
 
@@ -192,8 +190,7 @@ def requests_for(rows, lines, sys_prompt, model=None):
                 'max_tokens': MAX_TOKENS,
                 'system': [{'type': 'text', 'text': sys_prompt,
                             'cache_control': {'type': 'ephemeral'}}],
-                'tools': [TOOL],
-                'tool_choice': {'type': 'tool', 'name': 'submit_rulings'},
+                'output_config': claude_api.output_config(SCHEMA),
                 'messages': [{'role': 'user', 'content':
                               f'Document {pad}. Rule on each proposal.\n\n'
                               + block(chunk, lines)}],
@@ -222,41 +219,14 @@ def client():
 
 
 def harvest(msg):
-    """The rulings out of a tool call, however deeply the JSON was serialised.
-
-    Tool input occasionally arrives with the array as a *string* - the same quirk
-    translate.py has handled since the first batch, and it crashed this collector
-    on `'str' object has no attribute 'get'`. Recovered rather than discarded:
-    the results cost money and the batch is not re-runnable for free.
-    """
-    for b in msg.content:
-        if b.type != 'tool_use' or b.name != 'submit_rulings':
-            continue
-        got = (b.input or {}).get('rulings')
-        if isinstance(got, str):
-            for attempt in (got, got.replace('\\"', '"')):
-                try:
-                    parsed = json.loads(attempt)
-                except Exception:
-                    continue
-                if isinstance(parsed, list):
-                    got = parsed
-                    break
-        if not isinstance(got, list):
-            print(f'  !! rulings came back as {type(got).__name__} and will not '
-                  f'parse - skipped')
-            return []
-        out = []
-        for r in got:
-            if isinstance(r, str):
-                try:
-                    r = json.loads(r)
-                except Exception:
-                    continue
-            if isinstance(r, dict) and r.get('key'):
-                out.append(r)
-        return out
-    return []
+    """The rulings out of one reply; none, with the reason printed, if it was
+    cut off or refused."""
+    got, why = claude_api.answer(msg)
+    if got is None:
+        print(f'  !! {why} - no rulings taken from this request')
+        return []
+    return [r for r in got.get('rulings') or []
+            if isinstance(r, dict) and r.get('key')]
 
 
 def main():
@@ -369,13 +339,13 @@ def main():
     got, cin, cout = [], 0, 0
     t0 = time.time()
     for i, (cid, params) in enumerate(reqs, 1):
-        with cl.messages.stream(**params) as s:
-            m = s.get_final_message()
-        got.extend(harvest(m))
+        m = claude_api.stream(cl, params)
+        rulings = harvest(m)
+        got.extend(rulings)
         u = m.usage
         cin += u.input_tokens + (getattr(u, 'cache_read_input_tokens', 0) or 0)
         cout += u.output_tokens
-        print(f'  [{i}/{len(reqs)}] {cid}: {len(harvest(m))} ruling(s)')
+        print(f'  [{i}/{len(reqs)}] {cid}: {len(rulings)} ruling(s)')
     dest = os.path.join(out_dir(slug), 'rulings.json')
     json.dump(got, io.open(dest, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     cost = cin / 1e6 * PRICES[MODEL][0] + cout / 1e6 * PRICES[MODEL][1]

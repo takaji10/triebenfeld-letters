@@ -29,12 +29,15 @@ import io, os, re, sys, json, time, argparse, hashlib, collections
 import yaml
 import anthropic
 import unitlib
+import claude_api
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-MODEL = 'claude-opus-5-5'
-PRICES = {'claude-opus-5-5': (5, 25), 'claude-opus-5': (5, 25)}
-MAX_TOKENS = 16000
+MODEL = claude_api.MODEL
+PRICES = {'claude-opus-5-6': (4, 20), 'claude-opus-5-5': (4, 20),
+          'claude-opus-5': (5, 25)}
+CACHE_READ = 0.05           # of the input price
+MAX_TOKENS = 32000          # thinking counts toward it
 NEIGHBOUR_LINES = 80        # context letters are cut to this many lines each
 
 # Approved recurring patterns and settled title spellings (memory / notes.md).
@@ -158,8 +161,8 @@ People (edition display names):
 Places (Polish name (German name as the letters write it)):
 {', '.join(places)}
 
-Use the tool submit_reading. Fill reading_notes first (at most 120 words, for \
-your own orientation: who writes to whom about what), then the rest."""
+Use the tool submit_reading. In reading_notes say who writes to whom about what, \
+in at most 120 words."""
 
 
 TOOL = {
@@ -311,10 +314,13 @@ def params(system, user):
                 system=[{'type': 'text', 'text': system,
                          'cache_control': {'type': 'ephemeral'}}],
                 tools=[TOOL], tool_choice={'type': 'auto'},
+                output_config=claude_api.output_config(),
                 messages=[{'role': 'user', 'content': user}])
 
 
 def extract(msg):
+    if msg.stop_reason != 'tool_use':       # cut off or refused: not to be read
+        return None
     for b in msg.content:
         if b.type == 'tool_use' and b.name == 'submit_reading':
             p = b.input
@@ -337,14 +343,14 @@ def usage_of(msg):
 
 def cost(usages, batch=False):
     pi, po = PRICES[MODEL]
-    c = sum(u['input'] * pi + u['cache_write'] * pi * 1.25 + u['cache_read'] * pi * 0.1
+    c = sum(u['input'] * pi + u['cache_write'] * pi * 1.25 + u['cache_read'] * pi * CACHE_READ
             + u['output'] * po for u in usages) / 1e6
     return c / 2 if batch else c
 
 
 def save(unit, corpus, lid, reading, usage, extra=None):
     os.makedirs(out_dir(unit), exist_ok=True)
-    out = {'letter': lid, 'pad': unit.pad(lid), 'model': MODEL,
+    out = {'letter': lid, 'pad': unit.pad(lid), 'model': MODEL,   # `extra` names the one that answered
            'source_hash': source_hash(corpus, lid), 'reading': reading, 'usage': usage}
     out.update(extra or {})
     json.dump(out, open(out_path(unit, lid), 'w', encoding='utf-8', newline='\n'),
@@ -368,13 +374,12 @@ def run_live(unit, corpus, meta, order, rulings, lids):
         if done(unit, lid):
             print(f'  [{k}/{len(lids)}] L{lid} already read'); continue
         for attempt in range(3):
-            with client.messages.stream(**params(system, user_block(
-                    lid, corpus, meta, order, rulings))) as s:
-                msg = s.get_final_message()
+            msg = claude_api.stream(client, params(system, user_block(
+                lid, corpus, meta, order, rulings)))
             u = usage_of(msg); usages.append(u)
             rd = extract(msg)
-            if rd and rd.get('summary_de') and msg.stop_reason != 'max_tokens':
-                save(unit, corpus, lid, rd, u)
+            if rd and rd.get('summary_de'):
+                save(unit, corpus, lid, rd, u, {'model': msg.model})
                 print(f"  [{k}/{len(lids)}] L{lid} {rd.get('legibility')}, "
                       f"{len(rd.get('fixes') or [])} fix(es), {u['output']} out tok")
                 break
@@ -422,10 +427,10 @@ def run_collect(unit, corpus):
                 u = usage_of(msg); usages.append(u)
                 attach_verify(unit, lid, v, u, {'verify_batch_id': bid}); continue
             rd = extract(msg)
-            if not rd or not rd.get('summary_de') or msg.stop_reason == 'max_tokens':
+            if not rd or not rd.get('summary_de'):
                 bad.append(res.custom_id); continue
             u = usage_of(msg); usages.append(u)
-            save(unit, corpus, lid, rd, u, {'batch_id': bid})
+            save(unit, corpus, lid, rd, u, {'batch_id': bid, 'model': msg.model})
         print(f'  {bid}: collected')
     st['batches'] = pending
     json.dump(st, open(state, 'w', encoding='utf-8'), indent=1)
@@ -450,8 +455,8 @@ def run_dry(unit, corpus, meta, order, rulings, lids):
         print(f'letters: {len(lids)}, user blocks {tot:,} tokens, avg {tot // max(1, len(lids)):,}')
         est_out = 1500 * len(lids)
         pi, po = PRICES[MODEL]
-        c = (tot * pi + ns * pi * 0.1 * len(lids) + est_out * po) / 1e6
-        print(f'estimate: ~${c:.2f} live, ~${c / 2:.2f} batch (output assumed 1,500 tok/letter)')
+        c = (tot * pi + ns * pi * CACHE_READ * len(lids) + est_out * po) / 1e6
+        print(f'estimate: ~${c:.2f} live, ~${c / 2:.2f} batch (output assumed 1,500 tok/letter, thinking not counted)')
     except Exception as e:
         print('token count unavailable:', e)
 
@@ -512,14 +517,17 @@ def verify_user(lid, corpus, meta, rd):
 
 
 def vparams(user):
-    return dict(model=MODEL, max_tokens=4000,
+    return dict(model=MODEL, max_tokens=16000,
                 system=[{'type': 'text', 'text': VERIFY_SYSTEM.format(places=', '.join(authorities()[1])),
                          'cache_control': {'type': 'ephemeral'}}],
                 tools=[VERIFY_TOOL], tool_choice={'type': 'auto'},
+                output_config=claude_api.output_config(),
                 messages=[{'role': 'user', 'content': user}])
 
 
 def vextract(msg):
+    if msg.stop_reason != 'tool_use':
+        return None
     for b in msg.content:
         if b.type == 'tool_use' and b.name == 'submit_check':
             p = b.input
@@ -564,8 +572,7 @@ def run_verify(unit, corpus, meta, lids, batch=False):
         return print(f'{len(todo)} check(s) submitted; run --collect when they end')
     usages = []
     for k, l in enumerate(todo, 1):
-        with client.messages.stream(**vparams(verify_user(l, corpus, meta, reads[l]))) as s:
-            msg = s.get_final_message()
+        msg = claude_api.stream(client, vparams(verify_user(l, corpus, meta, reads[l])))
         u = usage_of(msg)
         usages.append(u)
         v = vextract(msg)

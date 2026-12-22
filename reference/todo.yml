@@ -99,20 +99,6 @@ items:
   links: []
   nc: The eras
   audit_note: ''
-- id: t012-transcribe-the-middle-of
-  group: Prusimski-era court books, 1589-1788
-  title: Transcribe the middle of Konin Gr.136 for completeness
-  kind: task
-  text: The middle of Konin Gr.136 (leaves 121 verso to 122 verso) is a house-by-house list that is not
-    relevant to the boundary dispute and has not been transcribed. It is to be transcribed only for completeness,
-    if you want the volume whole.
-  options: []
-  links:
-  - type: unit
-    slug: app53170koningr136
-    label: Konin Gr.136
-  nc: ''
-  audit_note: ''
 - id: t017-supply-the-remaining-geheimes
   group: 'The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv'
   title: Supply the remaining Geheimes Staatsarchiv files
@@ -372,38 +358,19 @@ items:
   links: []
   nc: ''
   audit_note: ''
-- id: t964-bruntsch-list-on-hold
+- id: t1010-oleder-origins
   group: APP 53/968/0/-/669 - Breyer's notebooks
-  title: 'IMG_5189, the Bruntsch list of 1838 in another of Breyer''s notebooks: on hold until you look
-    at it again'
+  title: 'Where did the Trąbczyn Olęders come from? Develop the theory'
   kind: task
-  text: 'In another of Albert Breyer''s notebooks, IMG_5189 (right page, under the line) holds a list
-    of 1838 that names a Bruntsch, "okup. Tromp. Hol." (your expansion: okup[nik] Tromp[czyner] Hol[endry]).
-    Claude and two readers read it on 2026-11-28 (units/app539680669/intake/other_notebooks_2026-11-28.md);
-    you put it on hold until you look at it again, and nothing of it is in the edition. Say whether to
-    add it once you have looked. (Split from t925 on 2026-12-04, when you ruled the Honrichs entry of
-    1808 out.)'
+  text: 'No document of the edition yet says where the settlers of the Trąbczyn Olędry came from. One clue: Bruntsch, a holder there in
+    1838, from "Benszen", very likely Bentschen (Zbąszyń).
+    Next: bring in
+    your early death records of the Trąbczyn Olędry and compare birthplaces and surnames. The clues collect in docs/OLEDER_ORIGINS.md.'
   options: []
   links:
   - type: unit
     slug: app539680669
-    label: Breyer's notebook, July 1936
-  nc: ''
-  audit_note: ''
-- id: t930-review-wasicki-table
-  group: The literature (begun 2026-10-19)
-  title: 'Wąsicki''s Poznań table: answer the spot sheet of eight points'
-  kind: task
-  text: 'The table (pp. 162-167) is transcribed in literature/wasicki1953/intake/poznan_table.xlsx. Eight
-    points need your eyes, each shown close up on a spot sheet: python literature/wasicki1953/intake/table_sheet.py,
-    then open http://127.0.0.1:4111/. They are where the print does not add up (Nowe Gałęzewo''s 35, the
-    lone 52, Kleszczewo, the 1 and 8 printed on the Kłecko line, the totals) or a figure reads two ways
-    (13 or 15). Once answered, the table goes on the work''s page in place of the pictures.'
-  options: []
-  links:
-  - type: lit
-    slug: wasicki1953
-    label: Wąsicki (1953)
+    label: Breyer's notebooks, July 1936
   nc: ''
   audit_note: ''
 - id: t948-cross-corpus-findings-sweep
@@ -618,6 +585,21 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t964-bruntsch-list-on-hold
+  title: 'IMG_5189, the Bruntsch list of 1838 in another of Breyer''s notebooks'
+  date: '2026-12-22'
+  answer: Add the Trąbczyn Olędry line, leave out the Sofiental line
+  note: 'The Bruntsch line is on the page of Breyer''s notebooks (APP 53/968/0/-/669); the question of the settlers'' origin continues as t1010.'
+- id: t930-review-wasicki-table
+  title: 'Wąsicki''s Poznań table: answer the spot sheet of eight points'
+  date: '2026-12-22'
+  answer: The editor reviewed the table in the spreadsheet (main tab, columns A to Q) and handed it back
+  note: 'The table stands on the work''s page in place of the pictures of pp. 162-167.'
+- id: t012-transcribe-the-middle-of
+  title: Transcribe the middle of Konin Gr.136 for completeness
+  date: '2026-12-22'
+  answer: Do it, with the printed transcription in Deresiewicz (1956) as a help
+  note: 'The houses of Trąbczyn, Osiny, Łazy and Nowa Wieś are transcribed from the scans and translated; leaf 122 is now a page of the holding. Four readings of the first page corrected with the print.'
 - id: t1009-gazetteer-closing-check
   title: Correct five more statements in the place entries that disagree with the documents?
   date: '2026-12-21'

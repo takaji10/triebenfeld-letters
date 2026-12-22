@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 4 decision, 5 task, 14 claude, 8 waiting.
+29 open: 4 decision, 3 task, 14 claude, 8 waiting.
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 
@@ -103,11 +103,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       until the transcriptions are in.
       Full discussion: NEEDS_CONFIRMATION, "The eras".
 
-- [ ] **Transcribe the middle of Konin Gr.136 for completeness** (`t012-transcribe-the-middle-of`, task). The middle of Konin Gr.136 (leaves 121 verso to 122 verso) is a house-by-house list that
-      is not relevant to the boundary dispute and has not been transcribed. It is to be
-      transcribed only for completeness, if you want the volume whole.
-      Concerns: [Konin Gr.136](/sources/app53170koningr136/)
-
 ## The Hohenlohe-Ingelfingen years: files from the Geheimes Staatsarchiv
 
 - [ ] **Supply the remaining Geheimes Staatsarchiv files** (`t017-supply-the-remaining-geheimes`, task). Nr. 1413 and I. HA Rep. 74, Nr. 4680 were added on 2026-12-13; no file of this list
@@ -136,16 +131,6 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       (the documents-first rule) and noting differences. No answer is needed from you.
       Concerns: [Breyer (1938)](/literature/breyer1938/), [APŁ 39/98/0/-/6603](/sources/apl399806603/)
       Full discussion: NEEDS_CONFIRMATION, "The literature".
-
-- [ ] **Wąsicki's Poznań table: answer the spot sheet of eight points** (`t930-review-wasicki-table`, task). The table (pp. 162-167) is transcribed in
-      literature/wasicki1953/intake/poznan_table.xlsx. Eight points need your eyes, each
-      shown close up on a spot sheet: python
-      literature/wasicki1953/intake/table_sheet.py, then open http://127.0.0.1:4111/.
-      They are where the print does not add up (Nowe Gałęzewo's 35, the lone 52,
-      Kleszczewo, the 1 and 8 printed on the Kłecko line, the totals) or a figure reads
-      two ways (13 or 15). Once answered, the table goes on the work's page in place of
-      the pictures.
-      Concerns: [Wąsicki (1953)](/literature/wasicki1953/)
 
 ## The gazetteer: the editor's index of places (2026-10-23)
 
@@ -229,14 +214,11 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## APP 53/968/0/-/669 - Breyer's notebooks
 
-- [ ] **IMG_5189, the Bruntsch list of 1838 in another of Breyer's notebooks: on hold until you look at it again** (`t964-bruntsch-list-on-hold`, task). In another of Albert Breyer's notebooks, IMG_5189 (right page, under the line) holds a
-      list of 1838 that names a Bruntsch, "okup. Tromp. Hol." (your expansion: okup[nik]
-      Tromp[czyner] Hol[endry]). Claude and two readers read it on 2026-11-28
-      (units/app539680669/intake/other_notebooks_2026-11-28.md); you put it on hold
-      until you look at it again, and nothing of it is in the edition. Say whether to
-      add it once you have looked. (Split from t925 on 2026-12-04, when you ruled the
-      Honrichs entry of 1808 out.)
-      Concerns: [Breyer's notebook, July 1936](/sources/app539680669/)
+- [ ] **Where did the Trąbczyn Olęders come from? Develop the theory** (`t1010-oleder-origins`, task). No document of the edition yet says where the settlers of the Trąbczyn Olędry came from.
+      One clue: Bruntsch, a holder there in 1838, from "Benszen", very likely Bentschen
+      (Zbąszyń). Next: bring in your early death records of the Trąbczyn Olędry and
+      compare birthplaces and surnames. The clues collect in docs/OLEDER_ORIGINS.md.
+      Concerns: [Breyer's notebooks, July 1936](/sources/app539680669/)
 
 ## Cross-project synthesis and era essays
 

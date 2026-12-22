@@ -36,6 +36,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 import anthropic
 import unitlib
+import claude_api
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -44,46 +45,57 @@ SCANS = os.path.join(ROOT, 'pages')
 OUT = os.path.join(ROOT, 'retranscription')
 MAP = os.path.join(UNIT.dir, 'page_scan_map.csv')
 
-MODEL = 'claude-opus-5'
-MAX_TOKENS = 8000
+MODEL = claude_api.MODEL
+MAX_TOKENS = 32000       # thinking counts toward it
 ORIGINALS = None   # --originals: read the uncompressed scans from this folder
 
 # $ per million tokens (input, output), for the run's own cost readout.
-PRICES = {'claude-opus-5-5': (5, 25), 'claude-opus-5': (5, 25), 'claude-fable-5-1': (10, 50),
+PRICES = {'claude-opus-5-6': (4, 20), 'claude-opus-5-5': (4, 20),
+          'claude-opus-5': (5, 25), 'claude-fable-5-1': (10, 50),
           'claude-sonnet-5': (2, 10), 'claude-opus-4-8': (5, 25)}
 
-SYSTEM = """\
-You are a paleographer transcribing manuscript letters written between 1798 and \
-1816 in Kurrentschrift (German cursive). The correspondence is private and \
-administrative: estate management, debts, lawsuits, court and ministry business \
-in Silesia, South Prussia and the Duchy of Warsaw, and the Congress of Vienna. \
-Hands vary; some pages are hasty, blotted, faded or water-damaged.
+LANG_NAME = {'de': 'German', 'pl': 'Polish', 'la': 'Latin', 'fr': 'French', 'ru': 'Russian'}
+
+
+def holding_line(unit):
+    """The date and languages of the holding being read, and nothing else: its
+    title and description name people and places, and the read is blind."""
+    span = unit.get('date_span')
+    langs = [LANG_NAME.get(c, c) for c in unit.get('languages') or []]
+    return ((f'This page comes from a file dated {span}. ' if span else '')
+            + (f"The languages found in the file: {', '.join(langs)}." if langs else ''))
+
+
+SYSTEM = f"""\
+You are a paleographer transcribing archival documents: letters, legal and \
+administrative papers, registers. {holding_line(UNIT)} Most pages are \
+handwritten, in German Kurrentschrift or in the hands used for Latin, Polish, \
+French or Russian; a few are printed. Hands vary; some pages are hasty, blotted, \
+faded or water-damaged.
 
 Transcribe DIPLOMATICALLY -- what is on the page, not what it ought to say.
 
 LANGUAGE
-Almost every page is German. A few are French or Polish, and chancery Latin is \
-scattered inline through the German. Begin your output with a single line \
-declaring the dominant language of the page:
+Begin your output with a single line declaring the dominant language of the page:
 
-    [lang: de]   (or fr, pl, la)
+    [lang: de]   (or pl, la, fr, ru)
 
-Then transcribe. Judge the language from the page itself. Beware that this \
-German uses heavy French and Latin administrative loan-vocabulary -- words for \
-revenue, currency, manufacture, prefecture, dispatches and legal process are \
-routinely French or Latin in form inside ordinary German sentences. Loan-words \
-do not make a page French: declare fr or pl only if the page is genuinely \
-written in that language throughout.
+Then transcribe. Judge the language from the page itself. German administrative \
+writing of this period uses many French and Latin loan-words -- for revenue, \
+currency, dispatches and legal process -- inside ordinary German sentences. \
+Loan-words do not change a page's language: declare the language the sentences \
+are written in.
 
 Rules:
 1. One manuscript line per output line. Preserve the original lineation exactly.
    Do not join lines, do not reflow, do not paragraph.
-2. Preserve the writer's orthography exactly. This is pre-standardised German:
-   expect and keep doubled consonants, excrescent -h- and -t-, -th- and -dt-
-   spellings, y where modern German has i, ß and ss as written, and abbreviated
-   or superscripted honorifics, currencies and measures. Never modernise
-   spelling, capitalisation or punctuation, and never regularise a word to match
-   another spelling of it elsewhere on the page.
+2. Preserve the writer's orthography exactly, in whatever language. Older
+   spelling is not standardised: in German, for example, expect and keep doubled
+   consonants, excrescent -h- and -t-, -th- and -dt- spellings, y where modern
+   German has i, and ß and ss as written. Keep abbreviated or superscripted
+   honorifics, currencies and measures. Never modernise spelling,
+   capitalisation or punctuation, and never regularise a word to match another
+   spelling of it elsewhere on the page.
 3. Where the hand distinguishes long s, write it as ſ. Where it does not, or
    you cannot tell, write s.
 4. A word broken across a line ends with ¬ on the first line.
@@ -93,9 +105,10 @@ Rules:
 7. Deletions that remain legible: [del: word]. Illegible deletions: [del: ?].
 8. Reproduce numerals, sums and dates exactly as written, including the form of
    abbreviation. Never normalise, expand or compute a figure.
-9. Latin legal and chancery formulae appear inline inside German sentences --
-   prepositional tags, case and document labels, procedural phrases. Transcribe
-   them as Latin, in the form written. Do not Germanise or translate them.
+9. Latin legal and chancery formulae appear inside sentences in other
+   languages -- prepositional tags, case and document labels, procedural
+   phrases. Transcribe them as Latin, in the form written. Do not adapt them to
+   the surrounding language or translate them.
 10. If a page carries a page number, dateline, docket or file annotation,
    transcribe it in place.
 
@@ -193,10 +206,9 @@ def request_params(row, model=None, effort=None):
                    'content': [image_block(row['image']),
                                {'type': 'text', 'text': user}]}],
     )
-    # Thinking is deliberately not set: Opus 5 and Fable 5.1 both run adaptive
-    # thinking by default, and Fable 5.1 rejects any explicit configuration.
-    if effort:
-        p['output_config'] = {'effort': effort}
+    # Thinking is deliberately not set: it is always on for the current Opus,
+    # and effort is what controls how much.
+    p['output_config'] = claude_api.output_config(effort=effort)
     return p
 
 
@@ -221,20 +233,23 @@ def run_live(rows, client, model=None, effort=None):
             print(f'  [{i}/{len(rows)}] {tag} - already done, skipping')
             continue
         try:
-            with client.messages.stream(**request_params(row, model, effort)) as s:
-                msg = s.get_final_message()
+            msg = claude_api.stream(client, request_params(row, model, effort))
         except anthropic.APIStatusError as e:
             print(f'  [{i}/{len(rows)}] {tag} - API error {e.status_code}: {e.message}')
             continue
         except anthropic.APIConnectionError as e:
             print(f'  [{i}/{len(rows)}] {tag} - connection error: {e}')
             continue
-        text = '\n'.join(b.text for b in msg.content if b.type == 'text').strip()
+        if msg.stop_reason != 'end_turn':
+            # a saved page is never read again, so half a page must not be saved
+            print(f'  [{i}/{len(rows)}] {tag} - stopped early ({msg.stop_reason}), not saved')
+            continue
+        text = claude_api.text_of(msg)
         u = msg.usage
         usage = {'input': u.input_tokens, 'output': u.output_tokens,
                  'cache_read': getattr(u, 'cache_read_input_tokens', 0) or 0,
                  'cache_write': getattr(u, 'cache_creation_input_tokens', 0) or 0}
-        save(row, text, usage, {'model': model or MODEL})
+        save(row, text, usage, {'model': msg.model})
         cost_in += usage['input'] + usage['cache_read'] + usage['cache_write']
         cost_out += usage['output']
         done += 1
@@ -296,12 +311,15 @@ def run_collect(client):
                 print(f'  {res.custom_id}: {res.result.type}')
                 continue
             msg = res.result.message
-            text = '\n'.join(bl.text for bl in msg.content if bl.type == 'text').strip()
+            if msg.stop_reason != 'end_turn':
+                print(f'  {res.custom_id}: stopped early ({msg.stop_reason}), not saved')
+                continue
+            text = claude_api.text_of(msg)
             u = msg.usage
             save(row, text, {'input': u.input_tokens, 'output': u.output_tokens,
                              'cache_read': getattr(u, 'cache_read_input_tokens', 0) or 0,
                              'cache_write': getattr(u, 'cache_creation_input_tokens', 0) or 0},
-                 {'model': st.get('model', MODEL), 'batch_id': bid})
+                 {'model': msg.model, 'batch_id': bid})
             got += 1
         print(f'  {bid}: collected')
     print(f'\ncollected {got} page(s)')
@@ -323,13 +341,14 @@ PILOT = [('1', '1'), ('48', '1'), ('302', '1'), ('31', '2'),
          ('63', '1'), ('87', '2'), ('136', '10'), ('291', '2')]
 
 # Models the sweep compares. Tag is the witness-directory suffix.
-SWEEP = [('claude-opus-5', 'opus'), ('claude-sonnet-5', 'sonnet')]
+SWEEP = [(MODEL, 'opus'), ('claude-sonnet-5', 'sonnet')]
 
 
 def run_check(client, model):
     """One minimal call, to prove the key works before spending anything."""
     try:
-        r = client.messages.create(model=model, max_tokens=4,
+        r = client.messages.create(model=model, max_tokens=1024,
+                                   output_config=claude_api.output_config(effort='low'),
                                    messages=[{'role': 'user', 'content': 'hi'}])
         print(f'OK - key works, {model} reachable '
               f'({r.usage.input_tokens} in / {r.usage.output_tokens} out tokens)')
@@ -358,7 +377,7 @@ def main():
     ap.add_argument('--limit', type=int)
     ap.add_argument('--model', default=MODEL, help=f'default {MODEL}')
     ap.add_argument('--effort', choices=['low', 'medium', 'high', 'xhigh', 'max'],
-                    help='output_config.effort; omit for the model default')
+                    help=f'output_config.effort; default {claude_api.EFFORT}')
     ap.add_argument('--tag', help='write to retranscription-<tag>/ instead, so a '
                                   'second model does not overwrite the first')
     ap.add_argument('--sweep', action='store_true',

@@ -41,7 +41,7 @@ documents:
 
 pages:
   # The editor's transcription is by paragraph, not by line.
-  by_paragraph: ["0121_a2", "0122_a1", "0123_a1", "0123_a2"]
+  by_paragraph: ["0121_a2", "0122_a1", "0122_a2", "0123_a1", "0123_a2"]
 
 damage:
   letters: []

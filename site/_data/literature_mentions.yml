@@ -1240,6 +1240,9 @@ person:
     - key: '144'
       en: p. 144
       de: S. 144
+    - key: '164'
+      en: p. 164
+      de: S. 164
   - work: pachonski1982
     cite: Pachoński (1984)
     pages:
@@ -4058,6 +4061,9 @@ place:
   - work: wasicki1953
     cite: Wąsicki (1953)
     pages:
+    - key: '163'
+      en: p. 163
+      de: S. 163
     - key: '179'
       en: p. 179
       de: S. 179
@@ -4442,6 +4448,12 @@ place:
     - key: '13'
       en: p. 13
       de: S. 13
+  - work: wasicki1953
+    cite: Wąsicki (1953)
+    pages:
+    - key: '165'
+      en: p. 165
+      de: S. 165
   - work: kneifel1964
     cite: Kneifel (1964)
     pages:
