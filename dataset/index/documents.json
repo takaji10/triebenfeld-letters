@@ -14671,7 +14671,7 @@
   "sender": "",
   "recipient": "",
   "n_pages": 8,
-  "n_lines": 204,
+  "n_lines": 203,
   "scans": [
    {
     "page": 1,
@@ -16664,11 +16664,11 @@
     "image": "Oe_1_Bu_14525_0090_a1-L22_10.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
-  "places_named": 27,
+  "places_named": 28,
   "estates": [
    "betsche",
    "swiechocin",

@@ -20,8 +20,8 @@
  "place": "Posen",
  "sender": "",
  "recipient": "",
- "line_start": 3695,
- "line_end": 3713,
+ "line_start": 3694,
+ "line_end": 3712,
  "uncertainty_count": 1,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -40,8 +40,8 @@
   {
    "page": 1,
    "page_id": "0137_b",
-   "line_start": 3697,
-   "line_end": 3713,
+   "line_start": 3696,
+   "line_end": 3712,
    "n_lines": 17,
    "diplomatic": "Von Gottes Gnaden Friedrich Wilhelm König von Preußen\nUnsern gnädigen Gruß zuvor, Ehrenvester Rath, Lieber, Getreuer\nWir eröffnen Euch hiermit auf Euren Antrag wegen\nResignationsleistung sämtlicher Betscher und in Cuja¬\nwien belegenen Güther des Fürsten von Hohen¬\nlohe Ingelfingen durchlaucht und Liebden\nvom 13 d. M. daß der Cammerfiskal Beyer\nbereits die erforderlichen Aufträge zu dieser Re¬\nsignationsleistung Fisci erhalten hat. Sind\nEuch mit Gnaden gewogen.\nPosen den 20 Februar 1802\nKönigl. SüdPreuß. Krieges- und Domanien Cammer\nMünling[?]\nAn\nden Fürstlich Hohenlohischen Bau\nund Oekonomie Rath Hr Wilh. Glenck\nzu Breslau",
    "transcription": "Von Gottes Gnaden Friedrich Wilhelm König von Preußen\nUnsern gnädigen Gruß zuvor, Ehrenvester Rath, Lieber, Getreuer\nWir eröffnen Euch hiermit auf Euren Antrag wegen\nResignationsleistung sämtlicher Betscher und in Cuja-\nwien belegenen Güther des Fürsten von Hohen-\nlohe Ingelfingen durchlaucht und Liebden\nvom 13 d. M. daß der Cammerfiskal Beyer\nbereits die erforderlichen Aufträge zu dieser Re\nsignationsleistung Fisci erhalten hat. Sind\nEuch mit Gnaden gewogen.\nPosen den 20 Februar 1802\nKönigl. SüdPreuß. Krieges- und Domanien Cammer\nMünling[?]\nAn\nden Fürstlich Hohenlohischen Bau\nund Oekonomie Rath Hr Wilh. Glenck\nzu Breslau",
@@ -73,7 +73,7 @@
    "page": 1,
    "page_id": "0137_b",
    "scan": "Oe_1_Bu_14525_0137_b-L35_01.jpg",
-   "line": 3697,
+   "line": 3696,
    "doc_line": 1
   },
   {
@@ -84,7 +84,7 @@
    "page": 1,
    "page_id": "0137_b",
    "scan": "Oe_1_Bu_14525_0137_b-L35_01.jpg",
-   "line": 3701,
+   "line": 3700,
    "doc_line": 5
   },
   {
@@ -95,7 +95,7 @@
    "page": 1,
    "page_id": "0137_b",
    "scan": "Oe_1_Bu_14525_0137_b-L35_01.jpg",
-   "line": 3712,
+   "line": 3711,
    "doc_line": 16
   }
  ],
@@ -207,7 +207,7 @@
    "page": 1,
    "page_id": "0137_b",
    "scan": "Oe_1_Bu_14525_0137_b-L35_01.jpg",
-   "line": 3700,
+   "line": 3699,
    "doc_line": 4
   },
   {
@@ -218,7 +218,7 @@
    "page": 1,
    "page_id": "0137_b",
    "scan": "Oe_1_Bu_14525_0137_b-L35_01.jpg",
-   "line": 3707,
+   "line": 3706,
    "doc_line": 11
   },
   {
@@ -229,7 +229,7 @@
    "page": 1,
    "page_id": "0137_b",
    "scan": "Oe_1_Bu_14525_0137_b-L35_01.jpg",
-   "line": 3713,
+   "line": 3712,
    "doc_line": 17
   }
  ],

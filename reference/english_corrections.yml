@@ -1099,3 +1099,12 @@ corrections:
 - {pad: oe1bu14525-015, page: 1, find: "the Decree of the 20th of March 1802", replace: "the Decree of the 29th of March 1802", why: "29ten März: the transcription had 20ten"}
 # Oe 1 Bü 14525, the scan check of 2026-12-22, documents 18 to 20.
 - {pad: oe1bu14525-020, page: 1, find: "King of Prussia. Our gracious greeting", replace: "King of Prussia etc. Our gracious greeting", why: "the page has the sign for etc. after Preussen"}
+# Oe 1 Bü 14525, the scan check of 2026-12-22, documents 21 and 22.
+- {pad: oe1bu14525-021, page: 3, find: "1., is cancelled. is", replace: "1., is cancelled.", why: "the word \"ist\" on its own line is not on the page"}
+- {pad: oe1bu14525-021, page: 3, find: "1 June 1814", replace: "1 June 1804", why: "the page has 1804"}
+- {pad: oe1bu14525-021, page: 5, find: "decree of 5 March 1803", replace: "decree of 5 March 1805", why: "the page has 1805"}
+- {pad: oe1bu14525-021, page: 2, find: "decree of 25 January 1803", replace: "decree of 26 January 1803", why: "the page has 26ten"}
+- {pad: oe1bu14525-021, page: 2, find: "the entitlement already vested in it", replace: "the entitlement vested in it", why: "\"ihm\", not \"schon\""}
+- {pad: oe1bu14525-021, page: 8, find: "22 Feb. [uncertain: gr.]", replace: "22 good groschen", why: "a Polish fee note, \"22. dobr. gr.\""}
+- {pad: oe1bu14525-021, page: 8, find: "[uncertain: Oberhof mundschmuck (possibly Oberhofmundschenk, Chief Cupbearer of the Court)]", replace: "the Chief Court Cupbearer (Oberhofmundschenk)", why: "the page has \"mundschenk\""}
+- {pad: oe1bu14525-022, page: 10, find: "Husarzewech[uncertain: Husarzewech]", replace: "Huzarzewski", why: "read on the page"}

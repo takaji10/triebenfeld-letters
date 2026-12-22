@@ -315,3 +315,15 @@ where the text has "Zagorowo", "Kopoyno" for "Kopojno", "Poncher" or "Pomher", "
 same signature has been read in documents 30, 31 and 42. Unsure and unchanged: "underklären"
 (document 18), "noch den" or "nach den". Not transcribed: the fee notes, the numbers "2460." and
 "2403." and the "Cito" below the addresses, and the stamps.
+
+**Documents 21 and 22** (the same day, 18 pages): 41 lines corrected and one stray line ("ist")
+removed. In the mortgage extract of document 21 the Prince's bond to Triebenfeld is of 1 June **1804**
+(not 1814), the pledge to the Invalids' Fund was entered on 5 March **1805** (not 1803) and the fisc's
+protestation on **26** (not 25) January 1803; "der ihm" (not "der schon") "zustehenden Befugniss",
+"des Mandatarii fisci", "freies Kiehn Graben", "Oberhof mundschenk". In document 22 "Markgraf zu
+Brandenburg", "für Uns und Unserer Nachkommen" and "höchst eigenhändig". Left as before: the names
+("Peese" or "Giese", "Pietzinger" or "Gietzinger", "Dankelmann", "Pierschlag" for "Dierschlag",
+"Zagurowo", "Kopoyno", the spellings of the village list). Unsure and unchanged: "[Das?]" at the head
+of document 21 (the page has "Die" in the parallel certificate), "diesem Anlehe", "prae residuo" where
+the page may have "pro", "Koniner District" (perhaps "Kammer District"), "Schenck", "Tituli" (perhaps
+"Titulis"). Not transcribed: catchwords, stamps and the fee notes.
