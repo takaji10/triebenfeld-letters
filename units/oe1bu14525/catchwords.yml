@@ -18,9 +18,9 @@
 # Applied by pipeline/build/corpus_pages.py (load_catchwords); the English is
 # kept in step by reference/english_corrections.yml.
 
-- {letter: "10", page: 2, line: 1145, drop: "Ahndung.",
+- {letter: "10", page: 2, line: 1143, drop: "Ahndung.",
    text: "gnade, und unausbleiblichen strengen Ahndung.",
    next: "Ahndung."}
-- {letter: "25", page: 4, line: 3329, drop: "Zinsen,",
+- {letter: "25", page: 4, line: 3327, drop: "Zinsen,",
    text: "änderung dieser Güter frey, und ist diese Herrschaft für Capital, Zinsen,",
    next: "Zinsen, Schäden und Kosten verpfändet. Eingetragen auf den Grund der"}

@@ -20,8 +20,8 @@
  "place": "",
  "sender": "",
  "recipient": "",
- "line_start": 3211,
- "line_end": 3220,
+ "line_start": 3209,
+ "line_end": 3218,
  "uncertainty_count": 6,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -40,8 +40,8 @@
   {
    "page": 1,
    "page_id": "0111_b",
-   "line_start": 3213,
-   "line_end": 3220,
+   "line_start": 3211,
+   "line_end": 3218,
    "n_lines": 8,
    "diplomatic": "Supplet zu inliegender\nVormahl des v. Laski[?]\np. s ir[?] [?]itsats Melzer\nvom 18ten April 1803\nin Sel[?]\noder\nweg Vater bleib des Erbpacht Contracts\nBatkowo w[?] Suipi[?]",
    "transcription": "Supplet zu inliegender\nVormahl des v. Laski[?]\np. s ir[?] [?]itsats Melzer\nvom 18ten April 1803\nin Sel[?]\noder\nweg Vater bleib des Erbpacht Contracts\nBatkowo w[?] Suipi[?]",
@@ -68,7 +68,7 @@
    "page": 1,
    "page_id": "0111_b",
    "scan": "Oe_1_Bu_14525_0111_b-L24_01.jpg",
-   "line": 3215,
+   "line": 3213,
    "doc_line": 3
   }
  ],
@@ -116,7 +116,7 @@
    "page": 1,
    "page_id": "0111_b",
    "scan": "Oe_1_Bu_14525_0111_b-L24_01.jpg",
-   "line": 3220,
+   "line": 3218,
    "doc_line": 8
   }
  ],

@@ -269,3 +269,11 @@ the village names of the list (page "Stalun", "Siwiecin" perhaps). "und Unserm" 
 approved on 2026-09-15: "Broniki" (the page of the certificate writes "Moniki" at one place, "Broniki" at the
 next), the Ingrossator "Beda" (page "Meda" on one signature) and "Schleyer" (page "Schayer"). Not in the
 transcription: the fee note "Copia vidim: ... cop: 8" and "z. A. 5222" in the left margin of 0021_a2.
+
+**Documents 8 and 9** (the same day): 13 lines corrected and two lines removed that are not on the pages
+("1", and "in Gestallt", which belongs to the line before). Document 9 reads "zu überweisen" where the other
+copies of the grant have "zu übereignen". Its date of the grant reads "19ten" or "10ten" (June 1797); it was
+taken as 19ten, the date of every other copy. The village names keep the edition's spelling (the pages have
+"Zagorow", "Skukum", "Swietnik", "Kupaina", "Drzewsie", "Gronizin" or "Greniszyn", "Wroczin"), as do
+"Prusimski" (page "Pruszinski") and "Reck" (page perhaps "Rek"). The catchwords "Unsre", "die" (document 8),
+"Wir" and "auf" (document 9) are not in the transcription.
