@@ -7165,3 +7165,10 @@ still running (it stops on a locked file).
 - A heredoc is refused if it holds a backslash, and Python printing Polish letters to the console needs
   `PYTHONIOENCODING=utf-8`. The scan check's edits go in `edits<doc>.py`, and `make_apply.py <doc>` writes the
   apply script.
+- Removing a corpus line: shift `page_scan_map.csv` and the line numbers in `catchwords.yml` and
+  `issuing_notes.yml` (`scratch/scan_check/large/u14525/remove89.py`). The line-break and paragraph
+  records find their rows again by context, except where a correction changed the words beside them:
+  compare the held rows before and after (`held.py`) and put a lost decision back.
+- `regenerate.py` does not apply the English corrections or rebuild the search files: run
+  `english_forms.py --apply`, `build_site_data.py` and `search_indexes.py` after it (`finish.sh` does all
+  of it, verifies and commits).
