@@ -277,3 +277,9 @@ taken as 19ten, the date of every other copy. The village names keep the edition
 "Zagorow", "Skukum", "Swietnik", "Kupaina", "Drzewsie", "Gronizin" or "Greniszyn", "Wroczin"), as do
 "Prusimski" (page "Pruszinski") and "Reck" (page perhaps "Rek"). The catchwords "Unsre", "die" (document 8),
 "Wir" and "auf" (document 9) are not in the transcription.
+
+**Documents 10 and 11** (the same day): 17 lines corrected, no change to the English. Left as before: the
+village names, "Zagorowo" (page "Zagorow"), "Prusimski" (document 10's page "Praszimsky"), and the signature
+"Beugnitz", which the editor approved on 2026-09-15 and which on 0031_a2 looks like "Cagnitz" (to look at
+again). Unsure and unchanged: "Friedrich Ludw.", "allen ihrem" (line of the village list), "möchten" (or
+"müssen"), and a "ꝛc." after "Preussen" that one reader saw.
