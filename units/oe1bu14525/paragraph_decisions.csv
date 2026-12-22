@@ -21,7 +21,7 @@
 1,183,break,high,short_line+column,0.27,9,33,July 1800,Beda
 1,184,run,held,short_line+column,0.12,4,33,Beda,Ingrossator
 1,185,break,high,short_line+column,0.33,11,33,Ingrossator,Schleyer[?]
-2,191,run,review,short_line,0.23,9,39,Szetlewek,hat der zeitige Besizzer der regierende Fürst
+2,191,run,held,short_line,0.23,9,39,Szetlewek,hat der zeitige Besizzer der regierende Fürst
 2,201,break,high,short_line,0.31,12,39,Julij. 1799.,Darauf sind eingetragen.
 2,202,break,high,short_line,0.62,24,39,Darauf sind eingetragen.,I Onera perpetua Einschränkungen des
 2,218,break,high,rubric+short_line,0.55,23,42,Real-Verbindlichkeiten.,"1., 8333 rtl. 8 gg. Acht Tausend drey Hundert Drey und"
@@ -60,7 +60,7 @@
 5,538,break,high,short_line,0.39,20,51,Verleihungs-Urkunde.,Friedrich Wilhelm
 5,539,break,held,short_line,0.33,17,51,Friedrich Wilhelm,für den regierenden Fürsten von Hohenlohe
 5,546,break,high,short_line,0.22,11,51,Hoym. Reck.,Daß vorstehende Abschrift mit der gouvern¬
-5,549,run,review,page_end,0.1,5,51,ments,gerichtlichen Copia vidimata vom 24.ten febr. 1798
+5,549,run,held,page_end,0.1,5,51,ments,gerichtlichen Copia vidimata vom 24.ten febr. 1798
 5,554,break,high,salutation+short_line,0.14,6,42,tiret.,"So geschehen, Breslau am 26.ten Febr. 1803."
 5,556,run,held,short_line+column,0.21,9,42,Sonnabend,Auditeur des Hochfürstl.
 5,557,run,held,short_line,0.56,24,42,Auditeur des Hochfürstl.,v Hohenlohische Inf. Regts
@@ -154,7 +154,7 @@
 10,1162,break,high,short_line,0.32,12,37,cember 1800.,Richter
 10,1163,run,held,short_line+column,0.19,7,37,Richter,Gouvernements und
 10,1164,run,held,short_line+column,0.46,17,37,Gouvernements und,Garnison Auditeur
-11,1168,run,review,short_line,0.47,22,47,Wir Friedrich Willhelm,von Gottes Gnaden König von Preußen pp
+11,1168,run,held,short_line,0.47,22,47,Wir Friedrich Willhelm,von Gottes Gnaden König von Preußen pp
 11,1182,run,held,rubric,1.0,47,47,"nen, denenselben durch die Urkunde vom 19. Juny","d. J. bereits verliehenen Gütern: Betschen,"
 11,1185,break,high,rubric+short_line,0.26,12,47,"ke, nehmlich","1. zu Betschen, die Ortschaften Stalun, Kulligowo,"
 11,1189,break,high,rubric+short_line,0.3,14,47,und Heidemühle,"2. zu Zagorowo, das Dörfchen Swięcin und endlich"
@@ -533,7 +533,7 @@
 41,3948,run,held,short_line+column,0.34,21,61,Durchlauchtiger Fürst,Gnädiger Herr!
 41,3949,break,high,short_line,0.23,14,61,Gnädiger Herr!,"Es ist mir außerordentlich lieb, daß Eure Durchlaucht mich durch"
 41,3953,break,held,short_line,0.21,13,61,geruhet haben,"Bloßer Mißverstand liegt zum Grunde, wenn dieselben"
-41,3967,break,high,rubric,1.0,61,61,Euer Durchlaucht können Sich daher auch und zwar von Johanni,"d. J. an, lediglich, als alleiniger Herr, und Eigenthümer sämmt¬"
+41,3967,run,held,rubric,1.0,61,61,Euer Durchlaucht können Sich daher auch und zwar von Johanni,"d. J. an, lediglich, als alleiniger Herr, und Eigenthümer sämmt¬"
 41,4042,break,high,short_line,0.57,34,60,"zu legen, in welcher ich ersterbe.",Euer Durchlaucht
 41,4043,break,held,short_line+column,0.27,16,60,Euer Durchlaucht,gantz gehorsamster Diener
 41,4044,run,held,short_line+column,0.42,25,60,gantz gehorsamster Diener,Hoym
@@ -546,14 +546,14 @@
 42,4071,break,high,short_line,0.65,30,46,Königl. Süd preußl. Regierung.,Meuser[?]
 42,4072,break,high,short_line+column,0.2,9,46,Meuser[?],An
 42,4073,run,held,short_line+column,0.04,2,46,An,des Fürsten von Hohen¬
-42,4075,run,review,short_line+column,0.35,16,46,lohe Ingelfingen,p: C. Lucas alhier.
+42,4075,run,held,short_line+column,0.35,16,46,lohe Ingelfingen,p: C. Lucas alhier.
 43,4079,break,held,short_line+column,0.11,5,47,Copia,pr. d. 9ten Januar 1799
 43,4099,break,high,short_line+column,0.23,11,47,Danckelmann,Enge[r?]
 43,4100,break,high,short_line+column,0.17,8,47,Enge[r?],An
 43,4101,run,held,short_line+column,0.04,2,47,An,des Fürsten von Hohenlohe
 44,4106,break,high,short_line,0.48,20,42,pr. d. 20t Febr. 99.,von Gottes Gnaden Friedrich Wilhelm Koenig
 44,4108,break,high,short_line,0.4,17,42,von Preußen p. p.,Unsere Königliche Gnade und geneigten Willen
-44,4112,break,high,rubric,1.05,44,42,Fisci contra von Prusimski unterm 31. Januar,c. eingereichte Gesuch wegen eine beglaubten
+44,4112,run,held,rubric,1.05,44,42,Fisci contra von Prusimski unterm 31. Januar,c. eingereichte Gesuch wegen eine beglaubten
 44,4128,break,high,short_line,0.12,5,42,1799.,Danckelmann[?]
 44,4129,break,high,short_line+column,0.33,14,42,Danckelmann[?],An
 44,4130,run,held,short_line+column,0.05,2,42,An,des Fürsten von Hohenlohe
