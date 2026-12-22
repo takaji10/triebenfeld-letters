@@ -139,6 +139,6 @@ sheets in `review/` that it was built from are superseded.
 signatures at the charter's foot, Hoym and Goldbeck. Two readings the editor could not settle stand as
 transcribed (NEEDS_CONFIRMATION). t959, t962 and t963 closed.
 
-**Oe 1 Bü 14525, begun 2026-12-22.** Documents 1 to 11 (47 pages) done: 110 lines corrected
-(`scratch/scan_check/large/u14525/`). Documents 12 to 44 are not read; the files of a first, stopped
+**Oe 1 Bü 14525, begun 2026-12-22.** Documents 1 to 14 (69 pages) done: 191 lines corrected
+(`scratch/scan_check/large/u14525/`). Documents 15 to 44 are not read; the files of a first, stopped
 reading of 3 and 4 are in `set_aside/` and are not to be used. Open points of 1 and 2: the unit's `notes.md`.

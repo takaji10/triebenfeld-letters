@@ -1054,3 +1054,43 @@ corrections:
 - {pad: oe1bu14525-007, page: 9, find: "Husarrenth", replace: "Husarreuth", why: "the signature reads Husarreuth on the scan"}
 # Oe 1 Bü 14525, the scan check of 2026-12-22, document 9.
 - {pad: oe1bu14525-009, page: 3, find: "10 [uncertain: f.] June 1797", replace: "19 June 1797", why: "19ten Juny 1797: the transcription had 10 f."}
+# Oe 1 Bü 14525, the scan check of 2026-12-22, documents 12 to 14.
+- {pad: oe1bu14525-012, page: 1, find: "Government at Poznań and in the Poznań district", replace: "Government at Poznań, in the Poznań district", why: "zu Posen, im Posenschen Districte: the transcription had und"}
+- {pad: oe1bu14525-013, page: 2, find: "1 1/2 miles from Zircna [uncertain: Zircna]", replace: "1 1/2 miles from Zircke", why: "Zircke"}
+- {pad: oe1bu14525-013, page: 2, find: "upon Mechnach", replace: "upon Mechnaitz", why: "Mechnaitz"}
+- {pad: oe1bu14525-013, page: 2, find: "Groß-Munche", replace: "Groß-Münche", why: "Groß-Münche"}
+- {pad: oe1bu14525-013, page: 3, find: "upon Prusim and", replace: "upon Prusiem and", why: "Prusiem"}
+- {pad: oe1bu14525-013, page: 3, find: "Groß-Munche", replace: "Groß-Münche", why: "Groß-Münche"}
+- {pad: oe1bu14525-013, page: 5, find: "1 [uncertain: Colle]", replace: "1 bull", why: "1 Bollen: the transcription had Colle"}
+- {pad: oe1bu14525-013, page: 6, find: "this, however, is not proved", replace: "this, however, is not yet proved", why: "dieß noch nicht erwiesen"}
+- {pad: oe1bu14525-013, page: 6, find: "Groß-München\nKlein-München", replace: "Groß-Münchel\nKlein-Münchel", why: "Münchel"}
+- {pad: oe1bu14525-013, page: 7, find: "Glogewo", replace: "Glozewo", why: "Glozewo"}
+- {pad: oe1bu14525-013, page: 7, find: "Gorczin", replace: "Goruzin", why: "Goruzin"}
+- {pad: oe1bu14525-013, page: 8, find: "a. pine 122", replace: "a. oak 122", why: "a. Eichen: the transcription had Fuhr"}
+- {pad: oe1bu14525-013, page: 8, find: "c. Bia[uncertain: Biale]", replace: "c. birch", why: "Birken"}
+- {pad: oe1bu14525-013, page: 9, find: "a. pine 99", replace: "a. oak 99", why: "a. Eichen: the transcription had Fuhr"}
+- {pad: oe1bu14525-013, page: 9, find: "c. oak and alder", replace: "c. oak and aspen", why: "Eichen und Espen"}
+- {pad: oe1bu14525-013, page: 9, find: "e. [uncertain: Büalen]", replace: "e. birch", why: "Bürken"}
+- {pad: oe1bu14525-013, page: 9, find: "in [uncertain: waste land]", replace: "in waste land", why: "Unland"}
+- {pad: oe1bu14525-013, page: 10, find: "labour-bound people", replace: "Lass-tenants (holding no ownership)", why: "Laßleute: the transcription had Lastleute"}
+- {pad: oe1bu14525-014, page: 1, find: "Carl Anton Diener", replace: "Carl Anton Diener [uncertain]", why: "the surname of the signature is doubtful"}
+- {pad: oe1bu14525-014, page: 1, find: "of the South [uncertain: Kast.] Kalisz [uncertain: Rog.] Department", replace: "of the South Prussian Kalisz Government Department", why: "Süd. Preuß. Kalisch Reg. Depart."}
+- {pad: oe1bu14525-014, page: 1, find: "of this Government Department", replace: "in this Government Department", why: "im hiesigen Reg. Departement"}
+- {pad: oe1bu14525-014, page: 2, find: "[uncertain: capital]", replace: "capital", why: "Capital"}
+- {pad: oe1bu14525-014, page: 2, find: "8 p. = 3. 16 Groschen.", replace: "8 Groschen = 3. 16 Groschen.", why: "a sum of groschen"}
+- {pad: oe1bu14525-014, page: 2, find: "days 8. and", replace: "days at 8 Groschen and", why: "Tage a 8 g und"}
+- {pad: oe1bu14525-014, page: 3, find: "thereof the 16 1/2th part 18 3/4 [uncertain: Rt]", replace: "thereof the 16th part, 68 3/4 bushels,", why: "16t Theil 68 3/4 Schfl"}
+- {pad: oe1bu14525-014, page: 3, find: "of 1/25 =", replace: "of this 1/25th =", why: "1/25tel"}
+- {pad: oe1bu14525-014, page: 3, find: "\n2\ndeducted", replace: "\ndeducted", why: "the line \"2\" is not on the page"}
+- {pad: oe1bu14525-014, page: 4, find: "Gorcey", replace: "Gorcy", why: "Gorcy"}
+- {pad: oe1bu14525-014, page: 4, find: "cannot be brought to the [uncertain: sow] wholly insignificant yield", replace: "cannot be brought in at the yield, wholly insignificant, stated in the valuation", why: "in der Taxe gantz unbedeutenden Ertrag"}
+- {pad: oe1bu14525-014, page: 4, find: "is beyond all doubt and [uncertain: acquired]", replace: "is subject to no doubt", why: "keinem Zweiffel unterworffen"}
+- {pad: oe1bu14525-014, page: 4, find: "2,216 2/3 cords at 1 1/2 Groschen ... 3,325 Groschen", replace: "2,216 2/3 cords at 1 1/2 Rthl ... 3,325 Rthl", why: "the Reichsthaler sign"}
+- {pad: oe1bu14525-014, page: 4, find: "729 cords at 1 1/2 Groschen", replace: "729 cords at 1 1/2 Rthl", why: "the Reichsthaler sign"}
+- {pad: oe1bu14525-014, page: 4, find: "3,360 [uncertain: Rthl] at 2 Groschen", replace: "3,360 cords at 2 Rthl", why: "Klafter; the Reichsthaler sign"}
+- {pad: oe1bu14525-014, page: 5, find: "at 15 Groschen = 10,500", replace: "at 15 Rthl = 10,500", why: "the Reichsthaler sign"}
+- {pad: oe1bu14525-014, page: 5, find: "Ground rents per Morgen 12, being", replace: "Ground rents per Morgen 12 Groschen, being", why: "12 g."}
+- {pad: oe1bu14525-014, page: 5, find: "Ground rent per Morgen 12., being", replace: "Ground rent per Morgen 12 Groschen, being", why: "12 g."}
+- {pad: oe1bu14525-014, page: 5, find: "the value lawfully shown by the valuation and the [uncertain: appraisal] of", replace: "the value of the remainder as shown by the valuation and its supplement, of", why: "deß Nachtrag restlich nachgewiesenen Werth"}
+- {pad: oe1bu14525-014, page: 5, find: "the whole value of the house", replace: "the whole purchase value", why: "der ganze Kaufswerth: the transcription had Hauß werth"}
+- {pad: oe1bu14525-014, page: 5, find: "10th of February 180", replace: "10th of February 1803", why: "1803"}

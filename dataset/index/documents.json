@@ -7364,11 +7364,11 @@
     "image": "Oe_1_Bu_14525_0042_a2-L13_12.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 1,
-  "places_named": 9,
+  "places_named": 10,
   "estates": [
    "kamionno",
    "kolno"
@@ -13748,14 +13748,14 @@
   "era": "hohenlohe",
   "themes": [],
   "repository": "hzan-neuenstein",
-  "date_iso": "1803-02-13",
+  "date_iso": "1803-02-10",
   "date_precision": "day",
   "date_source": "signature",
   "place": "Kalisch",
   "sender": "",
   "recipient": "",
   "n_pages": 5,
-  "n_lines": 130,
+  "n_lines": 129,
   "scans": [
    {
     "page": 1,
@@ -13783,7 +13783,7 @@
     "image": "Oe_1_Bu_14525_0054_a1-L14_05.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 1,

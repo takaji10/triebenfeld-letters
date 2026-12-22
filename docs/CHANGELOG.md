@@ -17,7 +17,7 @@ Full history of decisions and corrections applied to the corpus, database, and r
 ## 2026-12-22: the scan check of Oe 1 Bü 14525, documents 1 and 2
 
 Eighteen lines of the transcription corrected from the originals (among them "vergelten" for "verhalten", "Klemen"
-for "Keemen", "Brzyce" for "Prijce"), with five places of the English. Document 3 followed the same day (nine lines). Document 4 as well (ten lines). Document 5 as well (eight lines; the date reader now reads "26.ten", which also gives document 44 its day, 4 February 1799). Document 6 as well (sixteen lines). Document 7 as well (nineteen lines). Documents 8 and 9 as well (thirteen lines; two stray lines removed). Documents 10 and 11 as well (seventeen lines). Documents 12 to 44 remain (to-do t1011).
+for "Keemen", "Brzyce" for "Prijce"), with five places of the English. Document 3 followed the same day (nine lines). Document 4 as well (ten lines). Document 5 as well (eight lines; the date reader now reads "26.ten", which also gives document 44 its day, 4 February 1799). Document 6 as well (sixteen lines). Document 7 as well (nineteen lines). Documents 8 and 9 as well (thirteen lines; two stray lines removed). Documents 10 and 11 as well (seventeen lines). Documents 12 to 14 as well (81 lines, one line removed). Documents 15 to 44 remain (to-do t1011).
 
 ## 2026-12-22: the Bruntsch line of 1838 (t964)
 

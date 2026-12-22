@@ -2212,7 +2212,7 @@ kalisz:
     uid: oe1bu14525-14
     url: /documents/oe1bu14525/14/
     unit_label: Oe 1 Bü 14525
-    n: 2
+    n: 3
   - id: '2'
     uid: oe1bu14526-2
     url: /documents/oe1bu14526/2/
@@ -8578,9 +8578,14 @@ fuerth:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 glazewo:
-  docs: 13
-  span: 1797–1805
+  docs: 14
+  span: 1794–1805
   letters:
+  - id: '13'
+    uid: oe1bu14525-13
+    url: /documents/oe1bu14525/13/
+    unit_label: Oe 1 Bü 14525
+    n: 1
   - id: '10'
     uid: oe1bu14525-10
     url: /documents/oe1bu14525/10/

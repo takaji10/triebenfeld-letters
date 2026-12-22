@@ -283,3 +283,16 @@ village names, "Zagorowo" (page "Zagorow"), "Prusimski" (document 10's page "Pra
 "Beugnitz", which the editor approved on 2026-09-15 and which on 0031_a2 looks like "Cagnitz" (to look at
 again). Unsure and unchanged: "Friedrich Ludw.", "allen ihrem" (line of the village list), "möchten" (or
 "müssen"), and a "ꝛc." after "Preussen" that one reader saw.
+
+**Documents 12 to 14** (the same day, 22 pages): 81 lines corrected, and one line removed (a "2" that is not on
+0053_a1). The changes of substance are in the valuation (documents 13 and 14): the woods the transcription
+had as "Fuhr" are oaks, "Elsen" is "Espen", "Colle" is "Bollen", "Lastleute" is "Laßleute", the sum
+transcribed as "16 1/2 Theil 18 3/4" is "16t Theil 68 3/4 Schfl", several money signs read as groschen
+are reichsthalers (the products confirm it), and "Hauß werth" is "Kaufswerth". The place spellings follow
+the page ("Kahmen", "Kaehmen", "Kollno", "Mechnaitz", "Münchel", "Glozewo", "Goruzin").
+
+Unsure and unchanged: the day in document 12's closing date (29, one reader saw 24); "Kaemen" on 0032_a2
+(looks like "Kazmen"); the signature "Diener", now marked doubtful (perhaps "Quinny" or "Zimny"); "Schmerck"
+(perhaps "Schmekel"); "Beugnitz" in document 13 (as in document 11); "Keemen" at 0053_a1 (looks like
+"Kema"). Not transcribed: the fee account above "No 1757." (document 12), small later sums on 0040_a2, a
+paraph at the foot of 0053_a1, and the catchwords.

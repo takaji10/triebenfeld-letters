@@ -20,8 +20,8 @@
  "place": "Kalisch",
  "sender": "",
  "recipient": "",
- "line_start": 3625,
- "line_end": 3640,
+ "line_start": 3624,
+ "line_end": 3639,
  "uncertainty_count": 1,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -38,8 +38,8 @@
   {
    "page": 1,
    "page_id": "0131_b",
-   "line_start": 3627,
-   "line_end": 3640,
+   "line_start": 3626,
+   "line_end": 3639,
    "n_lines": 14,
    "diplomatic": "Eine Königliche Hochlöbl. Ober Amts Regierung\ner[?]suchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In¬\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu¬\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand¬\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
    "transcription": "Eine Königliche Hochlöbl. Ober Amts Regierung\ner[?]suchen wir hierdurch ganz ergebenst,\nden regierenden Fürsten von Hohenlohe In-\ngelfingen, Friedrich Ludwig ad requisitionem\nvom 24ten Septbr. a. pr. das Homagium enu-\nmehro des baldigsten beliebigst ableisten\nund uns die darüber aufgenommene Verhand-\nlung gefälligst zukommen zu laßen.\nKalisch den 18ten Martz 1800.\nSchultz\nAn\nEine Königl. Hochlöbl. Ober\nAmts Regierung\nzu Breslau.",
@@ -71,7 +71,7 @@
    "page": 1,
    "page_id": "0131_b",
    "scan": "Oe_1_Bu_14525_0131_b-L32_01.jpg",
-   "line": 3629,
+   "line": 3628,
    "doc_line": 3
   }
  ],
@@ -127,7 +127,7 @@
    "page": 1,
    "page_id": "0131_b",
    "scan": "Oe_1_Bu_14525_0131_b-L32_01.jpg",
-   "line": 3635,
+   "line": 3634,
    "doc_line": 9
   },
   {
@@ -138,7 +138,7 @@
    "page": 1,
    "page_id": "0131_b",
    "scan": "Oe_1_Bu_14525_0131_b-L32_01.jpg",
-   "line": 3640,
+   "line": 3639,
    "doc_line": 14
   }
  ],
