@@ -7136,3 +7136,13 @@ search restricted to meyersgaz.org finds the place pages, and the Chrome extensi
 `paragraph_decisions.csv` in nine holdings nobody was working on, and turned some hand-set line-break decisions from "high" to "held". Look
 at `git status units/` before committing and put back the holdings the work did not touch. Also: never start a second rebuild while one is
 still running (it stops on a locked file).
+
+## The scan check of Oe 1 Bü 14525 (2026-12-22)
+
+- Before correcting a name, read the holding's `transcription_decisions.csv`: the editor standardised
+  personal and place names here, and readers report every such place as a misreading.
+- `linebreak_decisions.csv` and `paragraph_decisions.csv` are keyed by line number: correct in place
+  and do not add or remove lines, or re-key both.
+- The originals are on J: (`.../Oe 1_Bue 14525/processed/`), not at the `raw_dir` of unit.yml.
+- A Sonnet reader takes one to two and a half minutes and 110-150k tokens for four pages.
+- In `english_corrections.yml` an empty `replace` is silently skipped, and `page` is the segment's page.

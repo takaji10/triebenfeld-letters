@@ -29805,17 +29805,17 @@
     "page": 2,
     "page_id": "0003_a1",
     "scan": "Oe_1_Bu_14525_0003_a1-L1_02.jpg",
-    "line": 58,
-    "doc_line": 38
+    "line": 59,
+    "doc_line": 39
    },
    {
     "uid": "oe1bu14525-1",
-    "surface": "Keemen",
+    "surface": "Klemen",
     "page": 2,
     "page_id": "0003_a1",
     "scan": "Oe_1_Bu_14525_0003_a1-L1_02.jpg",
-    "line": 58,
-    "doc_line": 38
+    "line": 59,
+    "doc_line": 39
    },
    {
     "uid": "oe1bu14525-1",
@@ -29828,7 +29828,7 @@
    },
    {
     "uid": "oe1bu14525-1",
-    "surface": "Keemen",
+    "surface": "Klemen",
     "page": 7,
     "page_id": "0005_a2",
     "scan": "Oe_1_Bu_14525_0005_a2-L1_07.jpg",
@@ -53457,6 +53457,312 @@
   ]
  },
  {
+  "entity": "brzyce",
+  "display": "Brzyce",
+  "count": 31,
+  "documents": [
+   "ihagrrep7cnr1413-4",
+   "ihagrrep7cnr3570-1",
+   "ihagrrep7cnr3709-3",
+   "ihagrrep7cnr3709-4",
+   "ihagrrep7cnr3709-5",
+   "ihagrrep7cnr3709-8",
+   "iiihamdaiiinr12765-2",
+   "oe1bu14525-1",
+   "oe1bu14525-3",
+   "oe1bu14525-39",
+   "oe1bu14525-4",
+   "oe1bu9454-102",
+   "oe1bu9454-103",
+   "oe1bu9454-106",
+   "oe1bu9454-134",
+   "oe1bu9454-164",
+   "oe1bu9454-21",
+   "oe1bu9454-215"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14525-39",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0145_b",
+    "scan": "Oe_1_Bu_14525_0145_b-L39_01.jpg",
+    "line": 3809,
+    "doc_line": 7
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 2,
+    "page_id": "0005_a",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
+    "line": 129,
+    "doc_line": 83
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 4,
+    "page_id": "0008_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
+    "line": 227,
+    "doc_line": 179
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 333,
+    "doc_line": 282
+   },
+   {
+    "uid": "ihagrrep7cnr3570-1",
+    "surface": "Brzyce",
+    "page": 7,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
+    "line": 372,
+    "doc_line": 321
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "I_HA_Rep_7_C_Nr_1413_0005_a2-L4_01.jpg",
+    "line": 166,
+    "doc_line": 14
+   },
+   {
+    "uid": "ihagrrep7cnr1413-4",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "I_HA_Rep_7_C_Nr_1413_0005_a2-L4_01.jpg",
+    "line": 170,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu14525-3",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0010_a2",
+    "scan": "Oe_1_Bu_14525_0010_a2-L3_01.jpg",
+    "line": 300,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu14525-3",
+    "surface": "Brzyce",
+    "page": 3,
+    "page_id": "0011_a2",
+    "scan": "Oe_1_Bu_14525_0011_a2-L3_03.jpg",
+    "line": 355,
+    "doc_line": 80
+   },
+   {
+    "uid": "oe1bu9454-102",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0212_a1",
+    "scan": "Oe_1_Bu_9454_0212_a1-L102_02.jpg",
+    "line": 8034,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0213_b",
+    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
+    "line": 8109,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0214_a1",
+    "scan": "Oe_1_Bu_9454_0214_a1-L103_02.jpg",
+    "line": 8115,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Brzyze",
+    "page": 3,
+    "page_id": "0214_a2",
+    "scan": "Oe_1_Bu_9454_0214_a2-L103_03.jpg",
+    "line": 8150,
+    "doc_line": 61
+   },
+   {
+    "uid": "oe1bu9454-106",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0220_a1",
+    "scan": "Oe_1_Bu_9454_0220_a1-L106_02.jpg",
+    "line": 8344,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu14525-1",
+    "surface": "Brzyce",
+    "page": 3,
+    "page_id": "0003_a2",
+    "scan": "Oe_1_Bu_14525_0003_a2-L1_03.jpg",
+    "line": 66,
+    "doc_line": 45
+   },
+   {
+    "uid": "oe1bu14525-1",
+    "surface": "Brzyce",
+    "page": 7,
+    "page_id": "0005_a2",
+    "scan": "Oe_1_Bu_14525_0005_a2-L1_07.jpg",
+    "line": 162,
+    "doc_line": 137
+   },
+   {
+    "uid": "ihagrrep7cnr3709-3",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0007_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
+    "line": 134,
+    "doc_line": 5
+   },
+   {
+    "uid": "ihagrrep7cnr3709-4",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0011_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
+    "line": 216,
+    "doc_line": 8
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+    "line": 248,
+    "doc_line": 13
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+    "line": 279,
+    "doc_line": 44
+   },
+   {
+    "uid": "ihagrrep7cnr3709-5",
+    "surface": "Brzezier",
+    "page": 2,
+    "page_id": "0013_a",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
+    "line": 306,
+    "doc_line": 70
+   },
+   {
+    "uid": "ihagrrep7cnr3709-8",
+    "surface": "Brzezier",
+    "page": 1,
+    "page_id": "0017_a2",
+    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
+    "line": 441,
+    "doc_line": 14
+   },
+   {
+    "uid": "oe1bu14525-4",
+    "surface": "Brzyce",
+    "page": 1,
+    "page_id": "0012_a2",
+    "scan": "Oe_1_Bu_14525_0012_a2-L4_01.jpg",
+    "line": 393,
+    "doc_line": 28
+   },
+   {
+    "uid": "oe1bu14525-4",
+    "surface": "Brzyce",
+    "page": 3,
+    "page_id": "0013_a2",
+    "scan": "Oe_1_Bu_14525_0013_a2-L4_03.jpg",
+    "line": 458,
+    "doc_line": 91
+   },
+   {
+    "uid": "oe1bu9454-134",
+    "surface": "Brzyze",
+    "page": 3,
+    "page_id": "0257_a2",
+    "scan": "Oe_1_Bu_9454_0257_a2-L134_03.jpg",
+    "line": 9651,
+    "doc_line": 52
+   },
+   {
+    "uid": "oe1bu9454-164",
+    "surface": "Brzyze",
+    "page": 4,
+    "page_id": "0311_a",
+    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
+    "line": 11703,
+    "doc_line": 91
+   },
+   {
+    "uid": "oe1bu9454-164",
+    "surface": "Brzyze",
+    "page": 4,
+    "page_id": "0311_a",
+    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
+    "line": 11705,
+    "doc_line": 93
+   },
+   {
+    "uid": "oe1bu9454-21",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0034_b",
+    "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
+    "line": 1303,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-215",
+    "surface": "Brzyze",
+    "page": 2,
+    "page_id": "0402_a1",
+    "scan": "Oe_1_Bu_9454_0402_a1-L215_02.jpg",
+    "line": 15388,
+    "doc_line": 74
+   },
+   {
+    "uid": "iiihamdaiiinr12765-2",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
+    "line": 70,
+    "doc_line": 6
+   },
+   {
+    "uid": "iiihamdaiiinr12765-2",
+    "surface": "Brzyze",
+    "page": 1,
+    "page_id": "0005_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
+    "line": 73,
+    "doc_line": 9
+   }
+  ]
+ },
+ {
   "entity": "schlesien",
   "display": "Schlesien",
   "count": 31,
@@ -54068,303 +54374,6 @@
     "scan": "Oe_1_Bu_9454_0029_a2-L18_03.jpg",
     "line": 1077,
     "doc_line": 55
-   }
-  ]
- },
- {
-  "entity": "brzyce",
-  "display": "Brzyce",
-  "count": 30,
-  "documents": [
-   "ihagrrep7cnr1413-4",
-   "ihagrrep7cnr3570-1",
-   "ihagrrep7cnr3709-3",
-   "ihagrrep7cnr3709-4",
-   "ihagrrep7cnr3709-5",
-   "ihagrrep7cnr3709-8",
-   "iiihamdaiiinr12765-2",
-   "oe1bu14525-1",
-   "oe1bu14525-3",
-   "oe1bu14525-39",
-   "oe1bu14525-4",
-   "oe1bu9454-102",
-   "oe1bu9454-103",
-   "oe1bu9454-106",
-   "oe1bu9454-134",
-   "oe1bu9454-164",
-   "oe1bu9454-21",
-   "oe1bu9454-215"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu14525-39",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0145_b",
-    "scan": "Oe_1_Bu_14525_0145_b-L39_01.jpg",
-    "line": 3809,
-    "doc_line": 7
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 2,
-    "page_id": "0005_a",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0005_a-L1_02.jpg",
-    "line": 129,
-    "doc_line": 83
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 4,
-    "page_id": "0008_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0008_a2-L1_04.jpg",
-    "line": 227,
-    "doc_line": 179
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 333,
-    "doc_line": 282
-   },
-   {
-    "uid": "ihagrrep7cnr3570-1",
-    "surface": "Brzyce",
-    "page": 7,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3570_0011_a2-L1_07.jpg",
-    "line": 372,
-    "doc_line": 321
-   },
-   {
-    "uid": "ihagrrep7cnr1413-4",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "I_HA_Rep_7_C_Nr_1413_0005_a2-L4_01.jpg",
-    "line": 166,
-    "doc_line": 14
-   },
-   {
-    "uid": "ihagrrep7cnr1413-4",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "I_HA_Rep_7_C_Nr_1413_0005_a2-L4_01.jpg",
-    "line": 170,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu14525-3",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0010_a2",
-    "scan": "Oe_1_Bu_14525_0010_a2-L3_01.jpg",
-    "line": 300,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu14525-3",
-    "surface": "Brzyce",
-    "page": 3,
-    "page_id": "0011_a2",
-    "scan": "Oe_1_Bu_14525_0011_a2-L3_03.jpg",
-    "line": 355,
-    "doc_line": 80
-   },
-   {
-    "uid": "oe1bu9454-102",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0212_a1",
-    "scan": "Oe_1_Bu_9454_0212_a1-L102_02.jpg",
-    "line": 8034,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0213_b",
-    "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
-    "line": 8109,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0214_a1",
-    "scan": "Oe_1_Bu_9454_0214_a1-L103_02.jpg",
-    "line": 8115,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Brzyze",
-    "page": 3,
-    "page_id": "0214_a2",
-    "scan": "Oe_1_Bu_9454_0214_a2-L103_03.jpg",
-    "line": 8150,
-    "doc_line": 61
-   },
-   {
-    "uid": "oe1bu9454-106",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0220_a1",
-    "scan": "Oe_1_Bu_9454_0220_a1-L106_02.jpg",
-    "line": 8344,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu14525-1",
-    "surface": "Brzyce",
-    "page": 3,
-    "page_id": "0003_a2",
-    "scan": "Oe_1_Bu_14525_0003_a2-L1_03.jpg",
-    "line": 66,
-    "doc_line": 45
-   },
-   {
-    "uid": "ihagrrep7cnr3709-3",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0007_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0007_a2-L3_01.jpg",
-    "line": 134,
-    "doc_line": 5
-   },
-   {
-    "uid": "ihagrrep7cnr3709-4",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0011_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0011_a2-L4_01.jpg",
-    "line": 216,
-    "doc_line": 8
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
-    "line": 248,
-    "doc_line": 13
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
-    "line": 279,
-    "doc_line": 44
-   },
-   {
-    "uid": "ihagrrep7cnr3709-5",
-    "surface": "Brzezier",
-    "page": 2,
-    "page_id": "0013_a",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0013_a-L5_02.jpg",
-    "line": 306,
-    "doc_line": 70
-   },
-   {
-    "uid": "ihagrrep7cnr3709-8",
-    "surface": "Brzezier",
-    "page": 1,
-    "page_id": "0017_a2",
-    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
-    "line": 441,
-    "doc_line": 14
-   },
-   {
-    "uid": "oe1bu14525-4",
-    "surface": "Brzyce",
-    "page": 1,
-    "page_id": "0012_a2",
-    "scan": "Oe_1_Bu_14525_0012_a2-L4_01.jpg",
-    "line": 393,
-    "doc_line": 28
-   },
-   {
-    "uid": "oe1bu14525-4",
-    "surface": "Brzyce",
-    "page": 3,
-    "page_id": "0013_a2",
-    "scan": "Oe_1_Bu_14525_0013_a2-L4_03.jpg",
-    "line": 458,
-    "doc_line": 91
-   },
-   {
-    "uid": "oe1bu9454-134",
-    "surface": "Brzyze",
-    "page": 3,
-    "page_id": "0257_a2",
-    "scan": "Oe_1_Bu_9454_0257_a2-L134_03.jpg",
-    "line": 9651,
-    "doc_line": 52
-   },
-   {
-    "uid": "oe1bu9454-164",
-    "surface": "Brzyze",
-    "page": 4,
-    "page_id": "0311_a",
-    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
-    "line": 11703,
-    "doc_line": 91
-   },
-   {
-    "uid": "oe1bu9454-164",
-    "surface": "Brzyze",
-    "page": 4,
-    "page_id": "0311_a",
-    "scan": "Oe_1_Bu_9454_0311_a-L164_04.jpg",
-    "line": 11705,
-    "doc_line": 93
-   },
-   {
-    "uid": "oe1bu9454-21",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0034_b",
-    "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
-    "line": 1303,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-215",
-    "surface": "Brzyze",
-    "page": 2,
-    "page_id": "0402_a1",
-    "scan": "Oe_1_Bu_9454_0402_a1-L215_02.jpg",
-    "line": 15388,
-    "doc_line": 74
-   },
-   {
-    "uid": "iiihamdaiiinr12765-2",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
-    "line": 70,
-    "doc_line": 6
-   },
-   {
-    "uid": "iiihamdaiiinr12765-2",
-    "surface": "Brzyze",
-    "page": 1,
-    "page_id": "0005_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
-    "line": 73,
-    "doc_line": 9
    }
   ]
  },

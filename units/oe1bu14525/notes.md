@@ -228,3 +228,20 @@ A scribe often wrote the first word of the next page at the foot of a page. Thes
 ### Summaries and translation
 
 The model translated each document into English. The summaries were first written from those translations. In October 2026 they were written again, in German, from a reading of each document in its German text, and each of their 212 statements was then checked against the document. All held as finally worded; where a statement rested on a word not read with certainty, it was cut or left general. The English summaries are translations of the German.
+
+## The scan check, documents 1 and 2 (2026-12-22)
+
+Two Sonnet readers per page on the cropped originals (`processed/` in the scan folder on J:), Claude
+settled on the strips. 18 lines corrected (transcription_decisions.csv). The English of five places
+follows (english_corrections.yml). The summaries were not reread.
+
+Left as transcribed although the page differs, because the editor standardised them: Prusimski (page
+"Pruszinski"), Radzinski ("Radzimski", "Radziemski"), Szetlewek ("Szettlewek"), Trąbczyn ("Trobczyn",
+"Trąpczin"), Trąbczyński ("Trobczynski"), Osiny ("Oszny").
+
+The page has "die Stadt Kamiono oder Klemen," on one line; lines 58 and 59 keep two lines so that the
+line numbers of the line-break and paragraph records stay.
+
+Seen on the pages and not yet in the transcription: "2398." and a three-line fee note at the foot of
+0006_a1 (abbreviations not settled), "2680." at the foot of 0007_a2, and the catchwords of documents
+1 and 2 (removed in September; the later rule keeps catchwords). "Schleyer[?]" keeps its mark.

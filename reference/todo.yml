@@ -373,6 +373,19 @@ items:
     label: Breyer's notebooks, July 1936
   nc: ''
   audit_note: ''
+- id: t1011-scan-check-oe1bu14525
+  group: The scan check
+  title: Go on with the scan check of Oe 1 Bü 14525 (documents 3 to 44)
+  kind: claude
+  text: 'The transcription of Oe 1 Bü 14525, the royal grants of estates to the Prince of Hohenlohe-Ingelfingen,
+    had never been compared word by word with the pages. Documents 1 and 2 are done (18 lines corrected,
+    not published). Claude is to read documents 3 to 44 the same way when you say so. Also open in documents
+    1 and 2: the numbers 2398 and 2680 and a fee note at the foot of two pages, and the catchwords, are
+    not yet in the transcription.'
+  options: []
+  links: []
+  nc: ''
+  audit_note: ''
 - id: t948-cross-corpus-findings-sweep
   group: Cross-project synthesis and era essays
   title: Run a cross-corpus findings sweep across all eras for the era essays

@@ -1,15 +1,14 @@
 ﻿letter,line,decision,confidence,cue,ratio,prev_len,page_measure,prev_line,context
 1,21,break,held,short_line,0.44,14,32,Copia vidimata,Wir Friedrich Wilhelm von Gottes
 1,57,run,held,short_line+column,0.45,15,33,heim gefallenen,"Güter, nemlich:"
-1,58,break,high,short_line,0.45,15,33,"Güter, nemlich:",Kamiono oder Keemen
-1,59,run,review,short_line+column,0.58,19,33,Kamiono oder Keemen,die Stadt
-1,60,run,held,short_line,0.27,9,33,die Stadt,mit den Marckt-Flecken Kulm
+1,58,run,held,short_line,0.45,15,33,"Güter, nemlich:",die Stadt
+1,59,run,review,short_line+column,0.27,9,33,die Stadt,"Kamiono oder Klemen,"
+1,60,run,review,short_line,0.61,20,33,"Kamiono oder Klemen,",und den Marckt-Flecken Kulm
 1,71,break,high,short_line,0.53,18,34,und zu übereignen.,"Wir thun auch solches hiermit, und"
-1,106,break,held,short_line,0.69,22,32,männiglich ungehindert,"Wir befehlen, und gebiethen dem¬"
+1,106,break,held,short_line,0.62,20,32,männlich ungehindert,"Wir befehlen, und gebiethen dem¬"
 1,120,run,held,short_line+column,0.31,10,32,diejenigen,auf welche derselbe
 1,121,run,held,short_line,0.59,19,32,auf welche derselbe,vermöge und in Kraft dieses
 1,138,break,high,short_line,0.16,5,32,dung.,des zu Urkund haben wir gegen¬
-1,141,break,high,rubric,1.16,37,32,"eigenhändig unterschrieben, und Unser",1.
 1,145,break,high,salutation+short_line,0.38,13,34,hängen laßen.,So geschehen und Gegeben in Unsrer
 1,152,break,high,short_line,0.41,14,34,zehnten Jahre.,Friedrich Wilhelm
 1,153,break,high,short_line+column,0.5,17,34,Friedrich Wilhelm,Hoym. Goldbeck.
@@ -22,12 +21,12 @@
 1,183,break,high,short_line+column,0.27,9,33,July 1800,Beda
 1,184,run,held,short_line+column,0.12,4,33,Beda,Ingrossator
 1,185,break,high,short_line+column,0.33,11,33,Ingrossator,Schleyer[?]
-2,191,run,held,short_line,0.23,9,39,Szetlewek,hat der zeitige Besitzer der regierende Fürst
+2,191,run,review,short_line,0.23,9,39,Szetlewek,hat der zeitige Besizzer der regierende Fürst
 2,201,break,high,short_line,0.31,12,39,Julij. 1799.,Darauf sind eingetragen.
 2,202,break,high,short_line,0.62,24,39,Darauf sind eingetragen.,I Onera perpetua Einschränkungen des
-2,218,break,high,rubric+short_line,0.56,23,41,Real-Verbindlichkeiten.,"1., 8333 rtl. 8 gg. Acht Tausend drey Hundert Drey und"
-2,230,break,high,short_line,0.46,19,41,eingetragen worden.,Eine Protestation pro salvando iure et
-2,239,break,high,short_line,0.68,28,41,czyn eingetragen worden ist.,Außer vorstehenden Posten ist auf dem
+2,218,break,high,rubric+short_line,0.55,23,42,Real-Verbindlichkeiten.,"1., 8333 rtl. 8 gg. Acht Tausend drey Hundert Drey und"
+2,230,break,high,rubric+short_line,0.46,19,42,eingetragen worden.,"2., Eine Protestation pro salvando iure et"
+2,239,break,high,short_line,0.67,28,42,czyn eingetragen worden ist.,Außer vorstehenden Posten ist auf dem
 2,250,break,high,short_line,0.46,9,20,ertheilt.,Urkundlich unter der Königlichen Südpreußischen
 2,254,break,high,short_line,0.51,10,20,July 1800.,Renk[?]
 2,255,break,held,short_line,0.36,7,20,Renk[?],Von Rangeler[?]

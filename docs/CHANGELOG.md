@@ -4,6 +4,11 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-22: the scan check of Oe 1 Bü 14525, documents 1 and 2
+
+Eighteen lines of the transcription corrected from the originals (among them "vergelten" for "verhalten", "Klemen"
+for "Keemen", "Brzyce" for "Prijce"), with five places of the English. Documents 3 to 44 remain (to-do t1011).
+
 ## 2026-12-22: the Bruntsch line of 1838 (t964)
 
 The page of Breyer's notebooks (APP 53/968/0/-/669) names Bruntsch of the Trąbczyn Olędry, from Bentzen. The settlers' origin is a research note and to-do t1010.

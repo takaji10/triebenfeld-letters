@@ -138,3 +138,7 @@ sheets in `review/` that it was built from are superseded.
 "dahin", "Unserer", "Reck"; 53/71/0/-/57: one Hufe throughout, the Protocollant Ogrodowicz; Nr. 3570: two
 signatures at the charter's foot, Hoym and Goldbeck. Two readings the editor could not settle stand as
 transcribed (NEEDS_CONFIRMATION). t959, t962 and t963 closed.
+
+**Oe 1 Bü 14525, begun 2026-12-22.** Documents 1 and 2 (11 pages) done: 18 lines corrected
+(`scratch/scan_check/large/u14525/`). Documents 3 to 44 are not read; the readers started on 3 and 4
+were stopped and their files are not to be used. Open points of 1 and 2: the unit's `notes.md`.
