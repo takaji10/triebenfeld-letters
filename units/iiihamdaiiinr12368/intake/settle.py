@@ -10,6 +10,7 @@ A change must be found exactly once on its line; the script stops otherwise.
 """
 import io
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -41,6 +42,33 @@ SETTLED = {
     '0073_a1': [],
     '0073_a2': [(10, '[Fürsten?]', 'Fürsten'), (16, 'Zinsen,', 'Zinsen;')],
     '0074_a1': [(21, '[G?]Dankelman', 'GDankelman')],        # G and D joined; "G[raf]" is likely but not written
+    '0054_a2': [(40, '24[?]3', '[?]'), (42, '[Intraß?]. [Kalin?]. [Li?]', '[?]')],
+    '0056_a2': [(15, 'Prozeß', 'Proceß'), (20, 'zurückgezogen', 'zurükgezogen'), (30, '[Letztere?]', 'Letztere'),
+                (34, '9543[Bde?]41', '9543 Bde 41')],
+    '0057_a1': [],
+    '0057_a2': [(6, '[nähern?]', 'nähern'), (8, '[+?]', '[?]'), (15, '2,541,813', '2,541,[873?]')],
+    '0058_a1': [],
+    '0058_a2': [],
+    '0059_a1': [],
+    '0059_a2': [(3, 'geschwebten', 'geschwebter')],
+    '0060_a1': [],
+    '0060_a2': [],
+    '0061_a1': [],
+    '0061_a2': [],
+    '0062_a1': [],
+    '0062_a2': [(7, '[Bauner?]', '[Brauner?]'), (8, '[Oltmeer?]', '[Oltm…?]')],
+    '0063_a1': [],
+    '0063_a2': [(10, '[Stoesselschen?]', 'Stoesselscher')],
+    '0064_a1': [(5, '[Schlijpaliussche?]', 'Schlipaliussche')],
+    '0064_a2': [(2, '[Ottenfusser?]', '[Ottenfohrer?]')],
+    '0065_a1': [],
+    '0065_a2': [],
+    '0066_a1': [(3, 'Scheffler¬', '[Scheffle…?]¬')],
+    '0066_a2': [],
+    '0067_a1': [(7, '[6310?]', '6370')],                     # 7990 less 1620; the items on the page add up to it
+    '0067_a2': [(6, '[Mussow?]', '[Mu…?]'), (14, '[Grottkger?]', 'Grottkyer'), (16, '[22506?]', '22506'),
+                (25, 'Roschdorff [M. G.?]', 'Raschdorff M. [9?]')],
+    '0068_a1': [(9, '[Mussow?]', '[Mu…?]')],
 }
 
 
@@ -51,8 +79,9 @@ def settled(page):
         hits = lines[n - 1].count(old)
         assert hits == 1, '%s line %d: %r found %d times in %r' % (page, n, old, hits, lines[n - 1])
         lines[n - 1] = lines[n - 1].replace(old, new)
-    # the dashes of the money columns and of punctuation are the edition's long dash
-    return [l.replace(' – ', ' — ') for l in lines]
+    # the dashes of the money columns and of punctuation are the edition's long dash,
+    # the taler sign is one form ("rt") and a ditto mark is „
+    return [re.sub(r'(?<=[\s|])"(?=[\s|]|$)', '„', re.sub(r'\brtl\b', 'rt', l.replace(' – ', ' — '))) for l in lines]
 
 
 if __name__ == '__main__':
