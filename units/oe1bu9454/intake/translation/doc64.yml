@@ -1,0 +1,278 @@
+# Oe 1 Bü 9454, letter 64: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    64 This very moment I receive from friend F. in Berlin the news that the Queen died at Strelitz on the 19th, early, at 9 o'clock; also that the King is very ill, and that the most grievous consequences are feared. Although I offered to send these matters by express and recommend all haste, Your Serene Highness will nevertheless probably have the news sooner. The Colonna matter is now a nullity; now, gracious Lord, you must only see to it that you obtain your 100,000 Rthl. Have you the papers back already through Köckritz? Write me of that with the utmost haste, for I am going to Berlin soon. I shall only try to raise the travelling money and then hasten thither. Friend F. suspects things of his own. The visit from Prince Wilhelm of Prussia you perhaps cannot rate high enough; it will probably bring you blessing, that is to say, the cases must occur in the order of their consequences; before, the opposite was the case. The certain answer, most gracious Lord, you will now receive on the other side; but God grant only some 35 years hence. I must, if only I can raise the travelling money, absolutely hasten to Berlin. I am being frightfully harried over the interest on account of the Invalids' capital. I could go mad; the clumsy oaf wants to have my estates sequestrated and put up for forced sale. See, I suffer all this for your sake. If only one of the [abbrev.] friends could help.
+
+    Had I money — had I at least horses — I should fly from one place to another, but the accursed post-money sweeps the purse too clean, and I am still too far behind. Yet ever
+
+    Your Serene Highness's
+
+    most faithful servant
+
+    von Triebenfeld
+  names:
+  - de: F
+    en: F.
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Strelitz
+    en: Strelitz
+    kind: place
+  - de: Collonnasche
+    en: Colonna
+    kind: person
+  - de: Köckritz
+    en: Köckritz
+    kind: person
+  - de: Pr Willhelm
+    en: Prinz Wilhelm von Preußen
+    kind: person
+  - de: v. Triebenfeld
+    en: v. Triebenfeld
+    kind: person
+  numbers:
+  - '64'
+  - '19'
+  - '9'
+  - '100000'
+  - '35'
+  - '6'
+  - '1809'
+- page: 2
+  confidence: medium
+  marker_count: 0
+  en: |-
+    Copy
+
+    Dear honest friend, herewith I convey to you the valuations, and a copy of the Landschaft assessment of the Biskupice and Molna estates. The latter are, as the figure shows, sound, so that anyone must find the demand of Mr von Knobelsdorff fair. The debts intabulated upon the estates consist of mortgage bonds and small mortgages. Together they amount to 330,000 Rthl, and since only 75,000 Rthl are callable after the expiry of the moratorium, they can, with your means, my upright friend, never become burdensome to you. Everything depends on how you are able to handle Mr von Stössel. He is hard pressed and, as I know, is offering his papers at 50 per cent; I believe you should buy the whole 180,000 Rthl from him for 90/m Rthl, whereby he must still concede sound terms of payment. To draw this gentleman in is no sin, for he treated the good, upright Prince abominably in the Koszęcin transaction. Meanwhile I leave that to your wisdom.
+
+    For the rest, the matter now stands thus: Biskupice yields, according to the Landschaft assessment, annually 20,462 Rthl 12 silver groschen; Molna 10,951 Rthl 18 silver groschen. The yield in grain and prices is slight; the sheep taken at only 12 silver groschen; hence the 60,000 Rthl can very properly be added, which makes a further 3,000 Rthl. Consequently annual revenue 34,414 Rthl.
+
+    The interest amounts, to the Landschaft, at 4 1/4 per cent = 10,264 Rthl; to the mortgage creditors = 3,750 Rthl; to Stössel, whose 100,000 capital I still assume after all = 5,000 Rthl; for Mr Weigelt's, Councillor [C. R. R. N.], capital of 190,000 Rthl = 9,500 Rthl; = 28,514 Rthl; and accordingly there already remains to you, dear friend, a surplus of 5,900 Rthl. With your interest, which after all derives from interest upon interest and God knows what, you have, dear old friend, when you are called hereditary lord and lord of the court of the above-named lordships, an annual clear revenue of 16,000 Rthl — and what will you, as a rich man, not further make of the ironworks?
+
+    I wish you all good fortune and success therein, and another twenty years of life besides, in which I shall often rejoice to have been the intermediary who served you and the good Prince in a sound manner. With particular respect, etc.
+
+    von Triebenfeld
+
+    overleaf, the remainder
+  names:
+  - de: Bischdorffer
+    en: Biskupice
+    kind: place
+  - de: Molnaer
+    en: Molna
+    kind: place
+  - de: v Knobelsdorff
+    en: von Knobelsdorff
+    kind: person
+  - de: v Stössel
+    en: von Stössel
+    kind: person
+  - de: Stössel
+    en: Stössel
+    kind: person
+  - de: Koschentiner
+    en: Koszęcin
+    kind: place
+  - de: Weigelts
+    en: Weigelt
+    kind: person
+  - de: v Triebenfeld
+    en: v. Triebenfeld
+    kind: person
+  numbers:
+  - '330000'
+  - '75000'
+  - '50'
+  - '180000'
+  - 90/m
+  - '20462'
+  - '12'
+  - '10951'
+  - '18'
+  - '12'
+  - '60000'
+  - '3000'
+  - '34414'
+  - 4 1/4
+  - '10264'
+  - '3750'
+  - '100000'
+  - '5000'
+  - '190000'
+  - '9500'
+  - '28514'
+  - '5900'
+  - '16000'
+  - '20'
+- page: 3
+  confidence: medium
+  marker_count: 1
+  en: |-
+    The estates of Mr von Knobelsdorff are, according to the valuations under letter A, assessed at 976,365 Rthl; but these assessments can never be taken as the norm, rather only the Landschaft's, under B, must hold. According to these the value is given as = 630,279 Rthl. Since, however, the valuation under A is far too high and the assessment under B likewise too low, Mr von Knobelsdorff demands = 700,000 Rthl; I believe this demand can be accepted without risk. If now the value for the Knobelsdorff estates is actually taken at 700,000 Rthl, and there still attach to the same the wife's fortune, 390,000 Rthl of debt, there remains clear capital = 310,000 t. Mr Weigelt's claim against His Serene Highness, however, amounts to 190,000 Rthl; the Stössel one = 180,000 Rthl
+
+    makes = 370,000 Rthl
+
+    Consequently more = 60,000 Rthl.
+
+    These 60,000 Rthl Mr von Knobelsdorff must still cancel out of his lady's fortune, so that both items of 370,000 Rthl may be wholly quitted to the Prince. His Serene Highness the Prince gives in return the Zagórów estates in Poland; these have a value of = 550,000 Rthl
+
+    Debts attach upon them in full = 200,000 Rthl
+
+    upon Swięcia for [uncertain: Haugt] = 18,000 Rthl
+
+    = 218,000 Rthl
+
+    there remains clear capital = 332,000 Rthl.
+
+    To this comes the canon of Witów with 500 Rthl a year, makes = 10,000 Rthl. Of arrears such as will be outstanding in the estates, assigned in cash = 28,000 Rthl. The aforesaid 370,000 Rthl are [such]; the old debts attaching to the estates are mortgage bonds = 255,000 Rthl; mortgage debts, such that after the 60,000 Rthl there remain = 75,000 Rthl. Against these estates worth 700,000 Rthl, Mr Weigelt would then have 190,000 Rthl; that amounts together, the purchase price of = 700,000 Rthl; and Mr von Stössel = 180,000 Rthl
+
+    which together amounts to = 370,000 Rthl, for which the Prince is to be given a receipt, and the debts on Koszęcin and wherever else they stand registered must be cancelled or ceded back to the Prince.
+
+    For the rest, it remains Mr Weigelt's business now to negotiate soon with Mr von Stössel and to buy the 180,000 Rthl off him before the purchase becomes public.
+
+    von Triebenfeld
+  names:
+  - de: v. Knobelsdorff
+    en: von Knobelsdorff
+    kind: person
+  - de: Knobelsdorffs
+    en: Knobelsdorff
+    kind: person
+  - de: Weigelt
+    en: Weigelt
+    kind: person
+  - de: Stösselsche
+    en: Stössel
+    kind: person
+  - de: v Stössel
+    en: von Stössel
+    kind: person
+  - de: Zagorower
+    en: Zagórów
+    kind: place
+  - de: Pohlen
+    en: Poland
+    kind: place
+  - de: Swięcia
+    en: Swięcia
+    kind: place
+  - de: Wittow
+    en: Witów
+    kind: place
+  - de: Koschentin
+    en: Koszęcin
+    kind: place
+  - de: v Triebenfeld
+    en: v. Triebenfeld
+    kind: person
+  numbers:
+  - '976365'
+  - '630279'
+  - '700000'
+  - '700000'
+  - '390000'
+  - '310000'
+  - '190000'
+  - '180000'
+  - '370000'
+  - '60000'
+  - '60000'
+  - '370000'
+  - '550000'
+  - '200000'
+  - '18000'
+  - '218000'
+  - '332000'
+  - '500'
+  - '10000'
+  - '28000'
+  - '370000'
+  - '255000'
+  - '60000'
+  - '75000'
+  - '700000'
+  - '190000'
+  - '700000'
+  - '180000'
+  - '370000'
+  - '180000'
+- page: 4
+  confidence: medium
+  marker_count: 7
+  en: |-
+    Postscript, the 30th of October.
+
+    Because Your Serene Highness's letter of the 9th had run 11 days before I received it, I [text lost] that the running of the post was at fault, that I received no answer from Your Serene Highness to [text lost] 5 letters. Now, however, I hear from His Serene Highness the Prince Chancellor that [text lost] Serene Highness has written to him; consequently I must believe that my [text lost] exertions here are not favourably received, and that Your Serene Highness will not [text lost] deem worth an answer. Were this really the case, then deign, most [text lost]est Prince, at least to let me know it. As for the rest, so far as Your Serene Highness's cause is concerned, the Prince Chancellor of State takes it up with true earnestness. His words today were: I will help the old man. I mean the King must pay the [uncertain: Lerische] debt. The King has guaranteed the debt and paid the interest up to 1806. Also the Prince has never been cashiered — his salary ought to be paid him. Question: how much did the Prince have a year? Answer: 14,000 Rthl, and that makes just 112,000 Rthl. Oh fine! he shall be helped.
+
+    The King comes out of the affair in the best manner, and on the debt item some 300,000 Rthl are gained. A pity that the Prince has let his military affairs lie so, and that he has not pressed for a judgment. The money, or the 112,000 Rthl, will most certainly be given, and the settlement of 1811 annulled. Perhaps something great besides will also be brought about touching Your Serene Highness's honour. Tomorrow, on All Saints' Day, the Prince Chancellor of State lays the matter before the King. Proud shall I be if my submission produces so many good effects. Here follows the latest Pro Memoria, which I have submitted. It is a fatality that I have no copy, for my hands are cramping from all the writing. I have resolved to avoid the antechambers and to treat everything in writing, and
+  names:
+  - de: Fürsten Kanzlers
+    en: Prince Chancellor
+    kind: other
+  - de: Fürst Staats Kanz.
+    en: Prince Chancellor of State
+    kind: other
+  - de: Lerische
+    en: Lerische
+    kind: other
+  numbers:
+  - '30'
+  - '9'
+  - '11'
+  - '5'
+  - '1806'
+  - '14000'
+  - '112000'
+  - '300000'
+  - '1811'
+  - '112000'
+- page: 5
+  confidence: medium
+  marker_count: 0
+  en: I see I get on better. Now, most gracious Lord, I beg you once more, send me 300 Rthl converted into gold,
+    so that I may be in a position here to go on negotiating. You may, most gracious Prince, now boldly rely upon
+    what I have said, for that honest great man Prince Hardenberg will not forsake you. Today the Chief Post Director
+    Mann sends these letters. May Your Serene Highness deign to address your letters to me, under cover, to the
+    Royal Prussian Chief Post Director Mr Mann, Your Honour, in Vienna; then I receive everything. Only, for God's
+    sake, money. A letter from the Princess of Hesse-Rotenburg follows herewith.
+  names:
+  - de: Fürst Hardenberg
+    en: Prince Hardenberg
+    kind: person
+  - de: Ober Post Director Mann
+    en: Chief Post Director Mann
+    kind: person
+  - de: OberPost Director Herrn Mann
+    en: Chief Post Director Mr Mann
+    kind: person
+  - de: Wien
+    en: Vienna
+    kind: place
+  - de: Prinzeßin am Heßen Rothenburg
+    en: Princess of Hesse-Rotenburg
+    kind: person
+  numbers:
+  - '300'
+  - '872'
+- page: 6
+  confidence: medium
+  marker_count: 0
+  en: |-
+    Have mercy, Your Serene Highness, and send me money. 300 Rthl in gold I must have when I can work on from here, and am not in the end to go under in shame and derision. It is already shabby when, among people whom I need daily, I must drive myself about like a beggar's cur. Today I have moved out and live at Große Schuller Straße 872, where I live on credit, for in the inns every foreigner here must pay everything at once — and my possessions are still 57 gulden. If Your Serene Highness does not send money speedily, then everything collapses; without money no servant here gladly opens the door. Everything is too dreadfully dear. For God's mercy's sake, Your Serene Highness, send me money; I have already yesterday endured the greatest humiliations. O would that I had not come here this time. Who will hear and look upon a beggar in this guise?
+
+    I sacrifice everything, throw down the glove to the greatest villain on Your Serene Highness's behalf, to save you at one stroke; but alone, and without the help of some friends, I make no progress — yet what is to be done with a scoundrel?
+  names:
+  - de: große Schuller Straße
+    en: Große Schuller Straße
+    kind: place
+  numbers:
+  - '300'
+  - '872'
+  - '57'

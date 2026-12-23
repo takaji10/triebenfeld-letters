@@ -577,3 +577,19 @@ Read by two Sonnet readers a page and settled against the pages. Letter 57 is da
 - 59: "noch wohl an 1[0?] Schock" (13 possible); a pencil note "11. Juli 1809" at the foot of page 1 is not
   transcribed, nor the margin note "vide ..." / "Quitt..." on page 4.
 - 60: "Diesen Schreiben"; a pencil note "4. Aug 1809" at the foot of page 1 is not transcribed.
+
+## Scan check, letters 61 to 70 (2026-12-23)
+
+Read by two Sonnet readers a page and settled against their two readings. Doubtful, to be put on the spot sheet:
+
+- 61: the inserted words "in Schweinern" / "nun geschwemmen" on page 2.
+- 62: "Curische" or "Lürsche Schuld"; "Massakroff 1156 rt".
+- 63: "B" or "ß" on page 2; "Woda" or "Wreda"; "Garczynski" or "Łuszczeski"; "pro Prussen" or "Preußke".
+- 64: "Freund F" or "T"; "Lerische" or "Kurische Schuld".
+- 65: "Koschäntiner"; "Margraff ... der Prinz Sacken".
+- 66: "Steiber" or "Hecker"; "sud Praefect"; "Cosel"; "Cürence"; "Maicholz" or "Macholy".
+- 67: "L:" or "K:" before "hier sein werden"; "Liep" or "Lecht Meyer Wolff"; "Gr. Götz" or "Gr Höhz".
+- 68: "die Kähmener ab".
+- 69: the signature "Bally", "Balle" or "Balke"; "rechtl. Arm" or "recht Arm".
+- 70: "Colloma"; "Rochad" or "Rochard" (perhaps Köckritz).
+- Pencil dates at the foot of several pages (66, 67, 68, 69, 70) are not transcribed.
