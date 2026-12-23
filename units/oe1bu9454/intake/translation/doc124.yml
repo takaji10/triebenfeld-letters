@@ -1,0 +1,40 @@
+# Oe 1 Bü 9454, letter 124: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    124
+
+    To Your Most Serene Highness I submit herewith the reply to Kunkel; may Your Highness deign to look it through, whether it accords with Your Highness's will and intention. At the same time I beg that someone be allowed to make fair copies of the two letters, for I am as though crushed, and, since my good wife is being laid to rest today, I have withdrawn with the children to my brother-in-law's.
+
+    In my letter, which I send along to Kunkel, I shall set everything out thoroughly — I must first seek to compose myself somewhat. A map of Kopojno, Skokum and Świątniki I have here von Triebenfeld
+
+    Wrocław, the 24th of April 1804
+  names:
+  - de: Kunckel
+    en: Kunckel
+    kind: person
+  - de: Kopojno
+    en: Kopojno
+    kind: place
+  - de: Skokum
+    en: Skokum
+    kind: place
+  - de: Swiątniki
+    en: Swiątniki
+    kind: place
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  - de: Ewr Hochfürstliche Durchlaucht
+    en: Your Most Serene Highness
+    kind: other
+  numbers:
+  - '124'
+  - '24'
+  - '1804'

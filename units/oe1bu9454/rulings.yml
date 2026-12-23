@@ -11,6 +11,9 @@ places:
   #   "12": Berlin
   # Restored 2026-09-28 from the rulings made on the earlier transcription.
   overrides:
+    "59": "Kontop"   # the page spells it Kontopp (scan check 2026-12-23)
+    "61": "Kontop"
+    "65": "Kontop"
     "290": "Wien"   # dateline split over two lines: Wien / d 20ten May 1815
     "237": "Kalisz"
     "282": "Wien"
@@ -100,6 +103,7 @@ dates:
   # Restored 2026-09-28; the researcher's dates stand where the new text
   # reads the dateline differently (72c, 74c, 74d, 109, 232, 254 - see notes.md).
   supplied:
+    "117": [1804, 2, 9, "day"]   # "d. 9t Febr. 1804.", read on the scan (scan check 2026-12-23)
     "47": [1809, 3, null, "month"]
     "63": [1809, 12, 16, "day"]
     "144": [1804, 11, 3, "day"]
@@ -133,6 +137,7 @@ dates:
 
   # [year, month, day, precision, basis]; the basis is shown to the reader.
   inferred:
+    "88": [1798, 12, 8, "inferred", "8 December 1798: the page reads 'Breslau den 8ten Dezbr.' with no year; the letter belongs with the petitions that follow the King's refusal of 4 December 1798 (scan check 2026-12-23)"]
     "3": [1815, 2, null, "inferred", "February 1815, written with or just after letter 2 (9 Feb 1815): he has just received the prince's letters of 19 and 28 January, has been in Vienna five months, and owes the Staatskanzler 100 and Barbe 70 ducats - the 170 of letter 2"]
     "8": [1814, 12, null, "inferred", "early December 1814: written on receiving three letters of 8, 25 and 27 November, from Vienna, where the Courland heirs' 112,000 rt and Kircheisen as guardian are the business of those weeks. The first page may be missing"]
     "9": [1815, 1, null, "inferred", "about January 1815, at Vienna: like letter 265a (8 Jan 1815) it waits only for the advance of 112/m Rthl to be granted, after the Transact of 1811; Beguelin, Barbe and the Koschentin business are those of the Vienna letters of that winter (8, 13). A single damaged leaf; its beginning, date and signature are lost"]

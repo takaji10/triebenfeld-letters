@@ -651,3 +651,11 @@ Transcription, English and summaries corrected. Readings still doubtful, for a s
 - 107 p. 1: the capital after "Fürstin" (line 8394); p. 2: "Cosmal", "Heyn".
 - 108: "Schuz" (line 8468).
 - 109: "Gad-Nahmens" (line 8538); "1801" or "1800" in the date (line 8529); the second date beside it.
+
+## Scan check, letters 112 to 131 (2026-12-23)
+
+Transcription, English and summaries corrected. The date of letter 117 is 9 February 1804, not the 29th as transcribed.
+Readings still doubtful, for a spot sheet: letter 112 "den Pölgen"; letter 113 "Gad" (who lays hold of the writer);
+letter 116 the name read "Dombrowska[Dąbska?]"; letter 119 "Betsche" (or "Petsche") near Strehlen; letter 131 "Mell[itz?]";
+letter 114 the place of writing above the date, which is faint and was earlier read "Berlin".
+Letter 88 has no year on the page: its date is now an inference (rulings.yml).
