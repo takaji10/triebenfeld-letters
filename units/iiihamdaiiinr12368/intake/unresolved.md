@@ -46,10 +46,11 @@ picture.** Every item was checked again the same day on images that showed
   "-enn"); the mortgage bond of Raudnitz and Raschdorff stays "M. [9?]".
 - "Panofnasche" stands as written (the Prince's list has "Panofskaschen").
 
-**Not rechecked:** Claude's own settlements of the earlier batches (before the
-spot sheet, apart from pages 0002 to 0011). The readers' files are sound, but
-some of Claude's choices between two readings may rest on views that showed
-nothing.
+**Not proved until the integrity check** (`intake/sealed.py`, begun 2026-12-23):
+the readers' files and Claude's choices between them in the earlier batches. The
+session log cannot show which views returned a picture, so neither can be
+certified from it. (This note first said that the readers' files were sound;
+that had not been shown.)
 
 ## Checked again, 2026-12-23
 
