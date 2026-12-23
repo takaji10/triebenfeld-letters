@@ -29441,7 +29441,7 @@
   "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "recipient": "von Triebenfeld",
   "n_pages": 1,
-  "n_lines": 47,
+  "n_lines": 50,
   "scans": [
    {
     "page": 1,
@@ -29453,7 +29453,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
-  "places_named": 4,
+  "places_named": 5,
   "estates": [
    "schlawenschitz",
    "lassowitz",
@@ -29664,7 +29664,7 @@
     "image": "Oe_1_Bu_9454_0004_a-L2_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 14,
@@ -30603,11 +30603,11 @@
     "image": "Oe_1_Bu_9454_0007_a2-L4_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 6,
-  "places_named": 7,
+  "mentions": 5,
+  "places_named": 9,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,

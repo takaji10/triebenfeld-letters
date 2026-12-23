@@ -1642,12 +1642,12 @@ person:
           Polen über eine Forderung, die Gräfin Michalina Miączyńska, geborene Prusimska, gegen die preußische
           Regierung erhebt, und unterstützt …
   bertrand:
-    total: 2
+    total: 1
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 2
+      n: 1
       items:
       - links:
         - url: /documents/oe1bu9454/277/
@@ -1658,13 +1658,6 @@ person:
           hopes that Eberhard and Hahn will come to Vienna.
         why_de: 'Triebenfeld bestätigt den Empfang des Schreibens vom 6ten mit der Anweisung auf 200 #
           und drei Blanquets und wünscht erneut, dass Eberhard und Hahn nach Wien kommen.'
-      - links:
-        - url: /documents/oe1bu9454/4/
-          en: 19 March 1815 · HZAN Oe 1 Bü 9454, document 4
-          de: 19. März 1815 · HZAN Oe 1 Bü 9454, Dokument 4
-        why_en: Triebenfeld, the agent of Prince Hohenlohe-Ingelfingen, reports from Vienna on Napoleon's
-          return.
-        why_de: Berichtet über Napoleons Rückkehr.
   bethusy:
     total: 5
     groups:
@@ -46520,12 +46513,12 @@ place:
           Komitee in Warschau, Kolonie Łazińsk, 10./22. August 1868 (Nr. 16658/2133), unterzeichnet von
           Ludwig Hintz und Krystyan Sehr im Namen aller.
   wien:
-    total: 76
+    total: 77
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 75
+      n: 76
       items:
       - links:
         - url: /documents/oe1bu9454/98/
@@ -47014,6 +47007,13 @@ place:
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, considers a genuine
           settlement with the Courland heiresses decisive.
         why_de: Triebenfeld hält einen echten Vergleich mit den Curischen Erbinnen für entscheidend.
+      - links:
+        - url: /documents/oe1bu9454/4/
+          en: 19 March 1815 · HZAN Oe 1 Bü 9454, document 4
+          de: 19. März 1815 · HZAN Oe 1 Bü 9454, Dokument 4
+        why_en: Triebenfeld, the agent of Prince Hohenlohe-Ingelfingen, reports from Vienna on Napoleon's
+          return.
+        why_de: Berichtet über Napoleons Rückkehr.
       - links:
         - url: /documents/oe1bu9454/280/
           en: 21 March 1815 · HZAN Oe 1 Bü 9454, document 280
@@ -54891,12 +54891,12 @@ place:
         why_en: ''
         why_de: ''
   russland:
-    total: 35
+    total: 36
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 27
+      n: 28
       items:
       - links:
         - url: /documents/oe1bu9454/84/
@@ -55053,6 +55053,15 @@ place:
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, confirms the receipt
           of 1,125 gulden in paper money.
         why_de: Die Trąbczyner Sache macht ihm Sorge, weil die Gegend wahrscheinlich an Russland fällt.
+      - links:
+        - url: /documents/oe1bu9454/1/
+          en: 29 January 1815 · HZAN Oe 1 Bü 9454, document 1
+          de: 29. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 1
+        why_en: Prince Hohenlohe-Ingelfingen presses his agent Triebenfeld, then at the Congress of Vienna,
+          to obtain from State Chancellor Prince Hardenberg the advance of 112,000 Reichsthaler and the
+          immediate administration of the entailed estates; with that, he says, the power of Cosmar …
+        why_de: Der Fürst drängt Triebenfeld, bei Fürst Hardenberg den Vorschuss von 112000 Rthl und die
+          sofortige Administration der Majoratsgüter zu erwirken; damit ende Cosmars Macht.
       - links:
         - url: /documents/oe1bu9454/269/
           en: 30 January 1815 · HZAN Oe 1 Bü 9454, document 269
@@ -68664,6 +68673,37 @@ place:
           de: 22. Dezember 1815 · HZAN Oe 1 Bü 9454, Dokument 298
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, is still ill.
         why_de: Triebenfeld ist weiter krank.
+  lyon:
+    total: 3
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 3
+      items:
+      - links:
+        - url: /documents/oe1bu9454/279/
+          en: 18 March 1815 · HZAN Oe 1 Bü 9454, document 279
+          de: 18. März 1815 · HZAN Oe 1 Bü 9454, Dokument 279
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, considers a genuine
+          settlement with the Courland heiresses decisive.
+        why_de: Triebenfeld hält einen echten Vergleich mit den Curischen Erbinnen für entscheidend.
+      - links:
+        - url: /documents/oe1bu9454/4/
+          en: 19 March 1815 · HZAN Oe 1 Bü 9454, document 4
+          de: 19. März 1815 · HZAN Oe 1 Bü 9454, Dokument 4
+        why_en: Triebenfeld, the agent of Prince Hohenlohe-Ingelfingen, reports from Vienna on Napoleon's
+          return.
+        why_de: Berichtet über Napoleons Rückkehr.
+      - links:
+        - url: /documents/oe1bu9454/282/
+          en: 26 March 1815 · HZAN Oe 1 Bü 9454, document 282
+          de: 26. März 1815 · HZAN Oe 1 Bü 9454, Dokument 282
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, states that without
+          a settlement with the Courland princesses nothing more can be achieved in Vienna, since State
+          Chancellor Hardenberg has been led to believe there was a settlement over 162,000 Reichsthaler.
+        why_de: v. Triebenfeld erklärt, ohne Vergleich mit den Prinzessinnen lasse sich in Wien nichts
+          mehr erreichen, da man dem Fürsten Kanzler einen Vergleich über 162/m Rthl vorgespiegelt habe.
   ladek:
     total: 3
     groups:
@@ -69551,30 +69591,6 @@ place:
           to pay off all his debts, secured by a first mortgage on his lordships of Zagórów and Trąbczyn.
         why_de: Der Schreiber bittet einen Geheimen Rath, ein Anlehn von 400000 Rthl zur Tilgung sämtlicher
           Schulden zu vermitteln, gesichert durch erste Hypotheque auf Zagórów und Trąbczyn.
-  lyon:
-    total: 2
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 2
-      items:
-      - links:
-        - url: /documents/oe1bu9454/279/
-          en: 18 March 1815 · HZAN Oe 1 Bü 9454, document 279
-          de: 18. März 1815 · HZAN Oe 1 Bü 9454, Dokument 279
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, considers a genuine
-          settlement with the Courland heiresses decisive.
-        why_de: Triebenfeld hält einen echten Vergleich mit den Curischen Erbinnen für entscheidend.
-      - links:
-        - url: /documents/oe1bu9454/282/
-          en: 26 March 1815 · HZAN Oe 1 Bü 9454, document 282
-          de: 26. März 1815 · HZAN Oe 1 Bü 9454, Dokument 282
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, states that without
-          a settlement with the Courland princesses nothing more can be achieved in Vienna, since State
-          Chancellor Hardenberg has been led to believe there was a settlement over 162,000 Reichsthaler.
-        why_de: v. Triebenfeld erklärt, ohne Vergleich mit den Prinzessinnen lasse sich in Wien nichts
-          mehr erreichen, da man dem Fürsten Kanzler einen Vergleich über 162/m Rthl vorgespiegelt habe.
   melun:
     total: 2
     groups:

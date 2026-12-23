@@ -2706,6 +2706,7 @@ entries:
 
 excluded:
   - {word: "Berl.", reason: "Berlin abbreviated (sich by Ew. p in Berl. zu melden, Oe 1 Bü 9454, 36); a place, plain"}
+  - {word: "geh.", reason: "geheim or gehend abbreviated (den geh. Staats rath, Oe 1 Bü 9454, 2; geh. a 4 1/4 pct, interest running at); plain in the English"}
   - {word: "Dec", reason: "December after the day in a docket (pr. 15. Dec. 99, I. HA GR, Rep. 7 C, Nr. 421), plain in English as Dec.; a month"}
   - {word: "Oct.", reason: "October after the day in an official's note (d. 18 Oct., Massow, I. HA GR, Rep. 7 C, Nr. 421); a month, plain"}
   - {word: "Octbr.", reason: "October in datelines (Kalisch den 8.ten Octobr, d. 9ten Octbr. d. J.); a month, plain"}

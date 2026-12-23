@@ -10677,12 +10677,17 @@ luebliniz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 lyon:
-  docs: 2
+  docs: 3
   span: '1815'
   letters:
   - id: '279'
     uid: oe1bu9454-279
     url: /documents/oe1bu9454/279/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '4'
+    uid: oe1bu9454-4
+    url: /documents/oe1bu9454/4/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '282'
@@ -12784,7 +12789,7 @@ ruschinowitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 russland:
-  docs: 35
+  docs: 36
   span: 1798–1936
   letters:
   - id: '84'
@@ -12880,6 +12885,11 @@ russland:
   - id: '268'
     uid: oe1bu9454-268
     url: /documents/oe1bu9454/268/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '1'
+    uid: oe1bu9454-1
+    url: /documents/oe1bu9454/1/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '269'
@@ -15387,7 +15397,7 @@ wielun:
     unit_label: APP 53/968/0/-/545
     n: 1
 wien:
-  docs: 76
+  docs: 77
   span: 1799–1815
   letters:
   - id: '98'
@@ -15683,6 +15693,11 @@ wien:
   - id: '279'
     uid: oe1bu9454-279
     url: /documents/oe1bu9454/279/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '4'
+    uid: oe1bu9454-4
+    url: /documents/oe1bu9454/4/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '280'

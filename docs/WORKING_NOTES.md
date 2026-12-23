@@ -7200,3 +7200,12 @@ correction unless asked (t987: all German pages wait until the English site is c
 usual answer export"): a page in `site/sheets/`, using the to-do page's script (`assets/todo.js` reads the key and
 the export's file name from the form's `data-key` and `data-file`), its data and crops built by the holding's
 `intake/spot_sheet.py`, and a to-do item with a link of type `sheet`.
+
+## The scan check: rebuild at intervals, not after every wave (the editor, 2026-12-23)
+
+The rebuild and verify of Oe 1 Bü 9454 takes a long time, and the editor asked whether it is needed between
+batches. It is not. Per wave: correct the text, write the English (intake/translation/doc<N>.yml) and the
+summaries, commit. Rebuild, publish the translations and verify about every 50 letters, and always before
+anything is published. Until then the dataset and site data lag behind corpus.txt. Errors the rebuild finds
+(a sideways.yml first line that changed, marker counts, a new abbreviation for the glossary gate, a held
+paragraph decision dropped: compare with held.py) then come several at a time.

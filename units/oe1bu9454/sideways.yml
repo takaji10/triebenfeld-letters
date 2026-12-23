@@ -8,6 +8,10 @@
 # A first line that is edited must be edited here too; build_db.py stops if a
 # block cannot be found.
 blocks:
+  - letter: '1'
+    page: '0001_b'
+    first: 'August hat die an'
+    lines: 3
   - letter: '3'
     page: '0004_b'
     first: 'von des Fürsten Staats Kanzlers Reise sagen Ewr'

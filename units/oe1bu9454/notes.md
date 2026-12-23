@@ -499,3 +499,7 @@ The letters marked rough go first.
   "fixed" figure and "angesetzten"; 161 "Ledigsche Comtoir", "öffentl." (or "östreich."), "kein besonderen
   Werth"; 176 "erheliche"; 217 "danckbahrlich", "Übersehen"; 296 "Tochter".
 
+**Letters 1 to 5** (2026-12-23): read against the scans and corrected; English and the summary of letter 1
+brought into line. Letter 1 had a margin note that had never been transcribed ("August hat die an Cosmar
+gegebene Vollmacht schon revocirt"), now added (sideways.yml). Still doubtful: letter 3 "alsiren", letter 4
+"Plaue". Letter 1a has not been read yet.

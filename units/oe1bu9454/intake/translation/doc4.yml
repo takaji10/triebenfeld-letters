@@ -1,0 +1,169 @@
+# Oe 1 Bü 9454, letter 4: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 1
+  en: |-
+    4
+
+    Most Serene Prince
+
+    Most gracious Lord. The Napoleon affair is causing a grievous sensation here, and the heavens threaten daily with clouds more heavy with storm — Meanwhile it is hoped that France alone will crush the head of this basilisk that has broken forth — Others again maintain that Bonap[arte] finds much of a following and daily advances further. Grenoble and Lyon are already in the power of the wicked disturber of the peace; by now he is said to be some 30/m men strong and to have taken to himself the whole of the artillery that stood at Grenoble. Soult, Lefebvre and Bertrand are his greatest adherents — Great sums have been set upon the heads of these rebels. Upon Napoleon's head 10 millions of francs have been set on the part of the government, and Massena has promised to pay 3 millions of francs out of his own fortune in addition — It is believed that this will bear the most fruit.
+
+    Court Councillor Barbe, who most respectfully commends himself to Your Serene Highness, will shortly send his servant thither to Sławięcice, who from there is to travel with my horses to Switzerland and fetch his sister, whose husband is being appointed in Berlin in the F. H. Bureau; He and I beg that Your Serene Highness might be pleased to have a really good basket-wagon given there, over which, however, a ticken [uncertain: awning] must be made, with which the servant may travel thither and fetch his sister. — Do let this be done — B[arbe] will assuredly make it good to you — also the 3 Court Councillors from the H. Bureau, Barbe, Heym and Philipsborn, have several little cases of glass lying at Prague, which is to be conveyed to Sławięc-
+  names:
+  - de: Napoleonſche
+    en: Napoleon
+    kind: person
+  - de: Frankreich
+    en: France
+    kind: place
+  - de: Bonap[arte]
+    en: Bonap[arte]
+    kind: person
+  - de: Grenoble
+    en: Grenoble
+    kind: place
+  - de: Lion
+    en: Lyon
+    kind: place
+  - de: Soult
+    en: Soult
+    kind: person
+  - de: le Fevre
+    en: Lefebvre
+    kind: person
+  - de: Bertherand
+    en: Bertrand
+    kind: person
+  - de: Napoleons
+    en: Napoleon
+    kind: person
+  - de: Massena
+    en: Massena
+    kind: person
+  - de: Barbe
+    en: Barbe
+    kind: person
+  - de: Ewr Durchlaucht
+    en: Your Serene Highness
+    kind: person
+  - de: Schlawenschitz
+    en: Sławięcice
+    kind: place
+  - de: Schweiz
+    en: Switzerland
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: B[arbe]
+    en: B[arbe]
+    kind: person
+  - de: Heym
+    en: Heym
+    kind: person
+  - de: Philipsborn
+    en: Philipsborn
+    kind: person
+  - de: Prag
+    en: Prague
+    kind: place
+  - de: Schlawen
+    en: Sławięc-
+    kind: place
+  numbers:
+  - '4'
+  - 30/m
+  - '10'
+  - '3'
+  - '3'
+  - '19'
+- page: 2
+  confidence: medium
+  marker_count: 1
+  en: |-
+    -ice. They have a free pass for it — so may Your Serene Highness be pleased to give a light cart with 2 horses to fetch the glass to Sławięcice. To my two fellows, the drummer and the coachman, give a pass that they may return to Blizanów — It might be that Your Serene Highness could make use of the coachman there.
+
+    That these men, and Barbe, Philipsborn and Heym, will again do some good turn, you may believe, most gracious Lord — for otherwise they would be ashamed to ask all this. Within a few days I am to learn something very good in a couple of matters — There will then be time 3) enough to tell it to Your Serene Highness.
+
+    If it were possible in the world, send Eberhard here — for it is possible that he may settle the matter as he says — the ladies need and seek money. Eberhard writes just now that I should procure that the Prince Chancellor should have him summoned, give him a relay pass and pay his travelling costs. — O heavens, what do people imagine — I have many a friend, but I could [illegible] and would still see no daily allowance or travelling costs — To give here means, be more blessed than to take. Full of longing I await the news whether Eberhard will come or not. Just so I heartily wish to learn what Prince August has done in respect of the power of attorney — for now the gauntlet is thrown down and the fight must be fought out honestly.
+
+    For the rest, Your Serene Highness has not answered me as to whom, should that case arise, you would wish there as administrator — Assuredly a man will be appointed who is to direct everything there. May Your Serene Highness still send me a few blank forms — they are all gone but the one at the Emperor's — and I could now use some to the highest advantage. But this would have to be done very quickly. I hope my thousandfold care and sorrow shall yet be rewarded. In deepest respect I remain, until death,
+
+    Your Serene Highness's
+
+    faithful and obedient servant
+
+    Vienna, the 19th March 1815
+
+    Now let Eberhard come as well
+
+    von Triebenfeld
+  names:
+  - de: Schlawenschl.
+    en: Sławięcice
+    kind: place
+  - de: Schlawenschitz
+    en: Sławięcice
+    kind: place
+  - de: Blizanow
+    en: Blizanow
+    kind: place
+  - de: Barbe
+    en: Barbe
+    kind: person
+  - de: Philipsborn
+    en: Philipsborn
+    kind: person
+  - de: Heym
+    en: Heym
+    kind: person
+  - de: Eberhard
+    en: Eberhard
+    kind: person
+  - de: F August
+    en: Prince August
+    kind: person
+  - de: Ewr Durchlaucht
+    en: Your Serene Highness
+    kind: person
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '2'
+  - 3)
+  - '19'
+  - '1815'
+- page: 3
+  confidence: medium
+  marker_count: 0
+  en: 'Here there is henceforth an ebb and flood of news: at one moment comes the report that Napoleon has been
+    taken — in the following hour he has already marched into Paris with 100,000 men, and so the reports cross one
+    another, according as the Jews and stock-jobbers find it agreeable to their convenience. What meanwhile excites
+    the apprehension of the Most High Lords here are the Bonapartist appeals to the commonest class of men — properly
+    speaking to the rabble; to these he makes great promises and pledges them all the riches and goods of the world
+    — It is feared indeed that this will win him some following, and one would gladly have very sure news out of
+    Poland, how this race thinks there. An innocent Pole said here yesterday, Ah, God be thanked, our redeemer draws
+    near. They are said to be quite mad for joy. What will the Grand Duke now do with his 40,000 men?'
+  names:
+  - de: Napoleon
+    en: Napoleon
+    kind: person
+  - de: Paris
+    en: Paris
+    kind: place
+  - de: Pohlen
+    en: Poland
+    kind: place
+  - de: Pohle
+    en: Pole
+    kind: person
+  - de: H. Groß Fürst
+    en: Grand Duke
+    kind: person
+  numbers:
+  - '100000'
+  - '40000'
