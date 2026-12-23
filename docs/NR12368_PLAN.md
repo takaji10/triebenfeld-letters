@@ -81,12 +81,36 @@ copies only.
 
 The editor, 2026-12-23: **drafts are shown as page images without text; in
 place of the text the page says that it is a draft and links to the clean copy
-that has been transcribed.** To do before the build: read each draft's heading
-(addressee, date, what it answers) and match it to a clean copy. Many drafts
-are the ministry's own letters, whose sent copies left the building and are
-not in this file (0006 right, the reply to the Lichnowskis of 14 January 1834,
-is one): those have no copy to link to, and the editor is to be shown which
-they are and asked what to link instead.
+that has been transcribed.**
+
+**Matched the same day** (two readers, `intake/drafts_r1.md` and
+`drafts_r2.md`; Claude checked every heading): the drafts are the ministry's
+own outgoing letters, so **none of them has a clean copy of itself in this
+file**. Each can link to the document it answers or passes on. The "zu Nro." /
+"ad Nr." at a draft's head is the receipt number stamped on that document.
+
+| Draft pages | What it is | Date | Document |
+|---|---|---|---|
+| 0006_a2 | to the Lichnowskis, sending the consul's report | 14 Jan 1834 | 1 |
+| 0016_a2-0017_a1 | to the consul Niederstetter (zu 6771) | 11 Sep 1834 | 4 |
+| 0017_a1-0017_a2 | to the Lichnowskis | 11 Sep 1834 | 4 |
+| 0021_a2-0022_a1 | to the Lichnowskis (zu 8453) | 29 Nov 1834 | 5 |
+| 0025_a2-0027_a2 | to Niederstetter (zu 8114) | 21 Oct 1835 | 6 |
+| 0033_a2-0035_a1 | to the Lichnowskis (zu 8957), on the Tsar's decree | 5 Dec 1835 | 7 |
+| 0035_a2-0038_a1 | to the minister Count Lottum, on the Eysenhardt heirs' claim | 5 Dec 1835 | 7 |
+| 0038_a1-0040_a2 | to the minister Altenstein, on the Grotowski foundation | 5 Dec 1835 | 7 |
+| 0043_a2-0044_a2 | to Niederstetter (ad 9932) | 23 Dec 1835 | 8 |
+| 0049_a2-0050_a1 | to the Justice Minister Mühler (ad 166); Mühler answers it in document 12 | 19 Jan 1836 | 10 |
+| 0080_a2-0084_a1 | to Niederstetter (ad 3374); copies out much of the court report of document 17 | 4 May 1836 | 12, 17 |
+| 0084_a1 | to Mühler, thanking him | 4 May 1836 | 12 |
+
+Registry notes (the office's own deadline notes, not letters): 0012_a2 (Aug
+1834), 0022_a2-0023_a1 (1835), 0050_a2 (Mar 1836). Pages 0017_a1, 0038_a1 and
+0084_a1 each hold the end of one draft and the start of the next.
+
+**Waiting on the editor:** what a draft's page links to (the document it
+answers or passes on, or nothing), or whether the drafts are to be transcribed
+after all.
 
 ## Picking this up elsewhere
 

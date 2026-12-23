@@ -7233,6 +7233,10 @@ the export's file name from the form's `data-key` and `data-file`), its data and
   note and read each one.
 - A creditor table can be checked against the debtor's own list elsewhere in the edition (Oe 1 Bü 9454 has the
   Prince's liquidation list): it helps choose between two readings, and never supplies one.
+- **A ministry file's drafts are its own outgoing letters** (Nr. 12368, 2026-12-23): their fair copies left the
+  building, so no clean copy of them is in the file. Say so before the editor plans around "the clean copy". The
+  "zu Nro." / "ad Nr." at a draft's head is the receipt number stamped on the paper it answers, which matches
+  drafts to documents without reading them through.
 - To re-check many settled places cheaply, write them as A/B questions to a file and give one fresh reader the half
   pages (`units/iiihamdaiiinr12368/intake/recheck_questions.txt`).
 - A long reading run goes in small batches (the editor, 2026-12-23): about six pages, commit the readers' files as
