@@ -626,3 +626,15 @@ Transcription, English and summaries 077 and 078 corrected. Readings still doubt
 - 82: "unter laßen".
 - 83 p. 1: "Südpreußisch[en]".
 - 84: "unumschränkt" (one reader "uneingeschränkt"); "Maj[estät] ... H. v. Voss" (line 6777 as it was).
+
+## Scan check, letters 88 to 99 (2026-12-23)
+
+Transcription, English and summaries 088 and 099 corrected. Readings still doubtful, for a spot sheet:
+
+- 89 p. 3: "Eichen" or "Püsche" in "meine Schwinersche Püsche" (p. 8).
+- 90: "Bösewichter" (one reader "Rösenkaster").
+- 93 p. 3: "den Biedern dH" (line 7427), "die Sachen ... andere".
+- 95 p. 1: "Quest" (or "Quit"); p. 2: "wan man" (line 7493), "indes mündlich"; p. 3: "verweiden".
+- 96 p. 1: "d Obrist", written over "Er" (line 7537).
+- 96 p. 3: the first letters of the note at the lower left run off the page image.
+- 99 p. 3: "allen" or "allein gegeben"; "um 13 für falsch" (perhaps "ein B").
