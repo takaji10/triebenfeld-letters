@@ -42,6 +42,30 @@ all 135 entries), each page by two readers, settled into `transcriptions/`
 them: the index, the line ends and catchwords check, the set-apart voices, the
 document boundaries. Next: the other fair pages of 0005-0052, then the drafts.
 
+## Picking this up elsewhere
+
+The editor (2026-12-23): work in **small batches, about six pages, and stop after
+each until they say to go on**, so that a token limit never strands work.
+
+- The work is on the branch `nr12368-wip` (a push of it does not publish; only
+  `main` does). Merge it into `main` to carry on there.
+- **The scans are not in the repository.** Copy the folder
+  `III_HA_MdA_III_Nr_12368` (86 images) to the other computer, set the
+  environment variable `NR12368_SCANS` to its path, and cut the pages with
+  `python units/iiihamdaiiinr12368/intake/holding.py --crop` (the folds are
+  saved in `intake/folds.json`).
+
+One batch:
+
+1. `python units/iiihamdaiiinr12368/intake/strips.py <pages>`
+2. Two Sonnet readers, each briefed with `intake/READER_BRIEF.md`, its name
+   (r1 or r2) and at most six pages. Commit their files as soon as they arrive.
+3. `python units/iiihamdaiiinr12368/intake/compare.py <pages>`
+4. Settle each difference on a crop (`zoom.py`, `lines.py`, `words.py`,
+   `rows.py`), enter it in `settle.py`, run `settle.py`.
+5. Put doubts in `intake/unresolved.md`, update Progress above, commit, push
+   (`git push origin main:nr12368-wip`).
+
 ## Reading order
 
 The editor: the cleanest pages towards the end first, working backwards, since
