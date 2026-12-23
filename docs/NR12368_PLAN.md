@@ -112,7 +112,8 @@ Registry notes (the office's own deadline notes, not letters): 0012_a2 (Aug
 (39 pages), in small batches, each on the editor's word to go on, last drafts
 first. The four registry notes stay images, labelled as office notes. This
 replaces "Scope" below. Draft images: `strips.py --draft`; readers follow
-`intake/DRAFT_BRIEF.md`.
+`intake/DRAFT_BRIEF.md`. **A draft page takes six images, so a reader gets at
+most three pages** (with six, both readers of D1 ran past their image budget).
 
 | Batch | Pages | State |
 |---|---|---|
