@@ -7231,6 +7231,10 @@ the export's file name from the form's `data-key` and `data-file`), its data and
   only with a sub-agent or after the budget is back.** A reader whose brief forbids drafting before the picture
   appears may still do it (both readers of draft batch 1 did and said so): their files are thrown away and read
   again.
+- **Proof of sight** (the same day, after the editor asked for a check): stamp a random code on every image and have
+  the reader copy it to the head of its file; a script rejects a page whose code is wrong
+  (`units/iiihamdaiiinr12368/intake/sealed.py`, which also compares the reading with the text and lists every file
+  the reader opened). Use it for every reading from images; a reader's or Claude's word is not evidence.
 - A run of views that fail looks from the tool log like a run that succeeded (the refusal is not in the event
   log), so it cannot be audited afterwards.
 - A file just written by a script may give "does not exist" to the first view; view it again.

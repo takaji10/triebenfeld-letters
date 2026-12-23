@@ -122,6 +122,19 @@ most three pages** (with six, both readers of D1 ran past their image budget).
 | D3 | 0035_a2-0040_a2 minus D4 | |
 | D4-D6 | the rest, to 0006_a2 | |
 
+## Integrity check (the editor, 2026-12-23: "we can't have fake readings")
+
+Every one of the 74 pages was read again blind from images carrying random
+codes (`intake/sealed.py`; readings in `intake/sealed/`, codes in
+`intake/sealed_codes.json`): 74 of 74 gave the right codes, and the session log
+shows no reader opened a transcription. Against our text: 204 places differ in
+12,799 words (case, points, accents, ss/ß and c/k are not counted).
+
+**Next, before any draft is read:** settle the 204 places of
+`intake/sealed_differences.txt` (ours | blind reading) on images that show,
+names, dates and sums first; then the spelling differences the comparison
+ignores. Drafts are then read with `sealed.py` too: coded images, two readers.
+
 ## Picking this up elsewhere
 
 The editor (2026-12-23): work in **small batches, about six pages, and stop after
