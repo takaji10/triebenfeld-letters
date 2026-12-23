@@ -614,3 +614,15 @@ The German summaries were left as they are (editor, 2026-12-22).
   74b "Rüster"; 74a p. 1 "Ansehen" (perhaps "Ansuchen"); 74a p. 1 "Schweinern";
   75 p. 3 "Gravenitz" and "um da wird".
 
+
+## Scan check, letters 76 to 87 (2026-12-23)
+
+Transcription, English and summaries 077 and 078 corrected. Readings still doubtful, for a spot sheet:
+
+- 77 p. 1: the form of "Glenck" and the inserted "Hr".
+- 78: "Grottkowskyschen"; "hochseel[igen] Kö. Majestät".
+- 79 p. 1: "dHn"; p. 4: "am Rücken[?]".
+- 81: the initial of "Eysenhardt".
+- 82: "unter laßen".
+- 83 p. 1: "Südpreußisch[en]".
+- 84: "unumschränkt" (one reader "uneingeschränkt"); "Maj[estät] ... H. v. Voss" (line 6777 as it was).
