@@ -17,22 +17,25 @@ OUT = os.path.join(holding.ROOT, 'review', holding.SLUG, 'strips')
 HIGH, OVERLAP, WIDE = 1000, 130, 1800
 
 
-def strips(page):
+def strips(page, high=HIGH, overlap=OVERLAP, wide=WIDE):
     src = os.path.join(holding.RAW, 'processed', holding.PREFIX + page + '.jpg')
     im = Image.open(src).convert('RGB')
     w, h = im.size
     top, n = 0, 0
-    while top < h - OVERLAP:
+    while top < h - overlap:
         n += 1
-        s = im.crop((0, top, w, min(h, top + HIGH)))
-        if w > WIDE:
-            s = s.resize((WIDE, round(s.height * WIDE / w)), Image.LANCZOS)
-        s.save(os.path.join(OUT, '%s_s%02d.jpg' % (page, n)), quality=90)
-        top += HIGH - OVERLAP
+        s = im.crop((0, top, w, min(h, top + high)))
+        if w > wide:
+            s = s.resize((wide, round(s.height * wide / w)), Image.LANCZOS)
+        s.save(os.path.join(OUT, '%s_%s%02d.jpg' % (page, 's' if high == HIGH else 'h', n)), quality=90)
+        top += high - overlap
     return n
 
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
-    for page in sys.argv[1:]:
-        print(page, strips(page))
+    # --halves: two large images a page (_h01, _h02), enough for the fair hands
+    args = [a for a in sys.argv[1:] if a != '--halves']
+    size = (2350, 200, 1500) if '--halves' in sys.argv else (HIGH, OVERLAP, WIDE)
+    for page in args:
+        print(page, strips(page, *size))

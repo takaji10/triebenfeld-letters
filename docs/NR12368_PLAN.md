@@ -68,6 +68,11 @@ One batch:
 5. Put doubts in `intake/unresolved.md`, update Progress above, commit, push
    (`git push origin main:nr12368-wip`).
 
+## Scope
+
+The editor, 2026-12-23: **only the clean copies are transcribed; the drafts are
+skipped.** This replaces pass 2 below. The page images of the drafts stay.
+
 ## Reading order
 
 The editor: the cleanest pages towards the end first, working backwards, since
