@@ -69,6 +69,26 @@ SETTLED = {
     '0067_a2': [(6, '[Mussow?]', '[Mu…?]'), (14, '[Grottkger?]', 'Grottkyer'), (16, '[22506?]', '22506'),
                 (25, 'Roschdorff [M. G.?]', 'Raschdorff M. [9?]')],
     '0068_a1': [(9, '[Mussow?]', '[Mu…?]')],
+    # batch 1; „Interceß“, the file's heading for diplomatic intervention, is written „Intercess.“ in pencil,
+    # and the estate's "ą" is made like a "z"
+    '0041_a2': [(3, 'Trzbczy¬', 'Trąbczy¬'), (4, '[Lichnow?]¬', 'Lichnow¬'),
+                (44, 'Interesse Polen', 'Intercess. Polen')],
+    '0042_a2': [(10, '[Lichnowski?]', 'Lichnowski'), (13, 'Trzbczyn', 'Trąbczyn'), (15, '52. Folus', '32. Folus'),
+                (17, '[5?]. May', '[?]. May'), (31, 'Trzbczyn', 'Trąbczyn'), (33, 'Trzbczyn', 'Trąbczyn'),
+                (36, '[1830?].', '1830.')],
+    '0043_a1': [(12, 'Trzbczyn', 'Trąbczyn')],
+    '0045_a2': [(25, 'Interesse Polen', 'Intercess. Polen')],
+    '0047_a2': [(2, 'hochgeneigt[?]', 'hochgeneigt[en?]'), (3, 'pol[n?]ische', 'polnische'),
+                (16, 'Hinsicht', 'Rücksicht'), (38, 'Interesse Polen', 'Intercess. Polen')],
+    '0052_a2': [(39, 'Interesse Polen', 'Intercess. Polen')],
+}
+# The signature stands under the date on the page; the reader put it after the address.
+# page: (line number of the signature, the line it follows)
+MOVE = {
+    '0041_a2': (36, 29),
+    '0045_a2': (18, 7),
+    '0047_a2': (28, 22),
+    '0052_a2': (24, 17),
 }
 
 
@@ -79,6 +99,9 @@ def settled(page):
         hits = lines[n - 1].count(old)
         assert hits == 1, '%s line %d: %r found %d times in %r' % (page, n, old, hits, lines[n - 1])
         lines[n - 1] = lines[n - 1].replace(old, new)
+    if page in MOVE:
+        n, after = MOVE[page]
+        lines.insert(after, lines.pop(n - 1))
     # the dashes of the money columns and of punctuation are the edition's long dash,
     # the taler sign is one form ("rt") and a ditto mark is „
     return [re.sub(r'(?<=[\s|])"(?=[\s|]|$)', '„', re.sub(r'\brtl\b', 'rt', l.replace(' – ', ' — '))) for l in lines]

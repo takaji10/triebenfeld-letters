@@ -40,7 +40,9 @@ letter, the two Ratibor reports with their enclosures, the creditor table with
 all 135 entries), each page by two readers, settled into `transcriptions/`
 (`intake/settle.py`). Doubtful readings: `intake/unresolved.md`. Not yet done for
 them: the index, the line ends and catchwords check, the set-apart voices, the
-document boundaries. Next: the other fair pages of 0005-0052, then the drafts.
+document boundaries. Batch 1 of the rest done the same day (0041, 0042, 0043
+left, 0045, 0047, 0052; 53 pages in all). Next: the other fair pages of
+0005-0033, then the drafts.
 
 ## Picking this up elsewhere
 

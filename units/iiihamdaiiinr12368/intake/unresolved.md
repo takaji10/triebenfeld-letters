@@ -18,3 +18,9 @@ For the spot sheet. The text stands as given until decided.
 | 0066_a1 | `[Scheffle…?]` | `Scheffler` | creditor 123 |
 | 0067_a2 | `22506` | | written so; 1560 and this should make the 24120 below, which needs 22560 |
 | 0067_a2, 0068_a1 | `(gez.) [Mu…?]` | `Müller`, `Mühler` | signature of the account of 18 February 1836 |
+| 0041_a2 to 0043_a1 | `Trąbczyn` | `Trzbczyn` | the "ą" is made like a "z" in this hand |
+| 0042_a2 | `[?]. May` | `5.`, `8.` | date of the consul's letter No. 980 |
+| 0045_a2 | `[Altmann?]` | | signature of the letter of 22 December 1835 |
+| 0045_a2, 0052_a2 | `[Eich…?]` | `Eichhorn` | signature under the Berlin note; a guess from the ministry, not from the letters seen |
+| 0047_a2 | `hochgeneigt[en?]`, `Mühl.` | | |
+| 0052_a2 | `e. a. Vol. II` | `III` | faint pencil; this is volume III |
