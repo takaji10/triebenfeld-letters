@@ -7200,3 +7200,16 @@ correction unless asked (t987: all German pages wait until the English site is c
 usual answer export"): a page in `site/sheets/`, using the to-do page's script (`assets/todo.js` reads the key and
 the export's file name from the form's `data-key` and `data-file`), its data and crops built by the holding's
 `intake/spot_sheet.py`, and a to-do item with a link of type `sheet`.
+
+## Surveying a new GStA order for page splits (III. HA MdA 12368, 2026-12-23)
+
+- Contact sheets of six scans each are enough to sort openings, single sheets and slips; then enlarge every faint
+  side with more contrast before calling it blank (most "writing" there is ink showing through).
+- These orders repeat a page: a side photographed again under a blank flap (0053, 0085), and archive slips "Es folgen
+  leere Seiten" in place of blank leaves. Leave both out.
+- `courtbook.find_fold` is wrong where a ruled table or a blank side draws it off (0050 gave 0.41, 0064 0.54): check
+  every proposal on a strip around the line.
+- An ink-density count per side is a cheap check of the keep/drop list: a dropped side with much ink or a kept side
+  with none is a mistake.
+- `courtbook.fold_sheet(..., why={scan file: reason})` shows the reason for a left-out side on the editor's fold page.
+- The archive drive J: was not connected on this PC; the scans stay in the editor's Downloads folder.

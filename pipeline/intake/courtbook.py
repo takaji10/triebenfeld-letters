@@ -267,7 +267,7 @@ def turned(im, angle):
 FOLD_PAGE_WIDTH = 2400      # the fold page shows each scan at this width at most
 
 
-def fold_sheet(root, slug, ref, raw, scans, skip=(), leaf_of=None, note=''):
+def fold_sheet(root, slug, ref, raw, scans, skip=(), leaf_of=None, note='', why=None):
     """Write review/<slug>/folds/index.html: the fold page, one opening at a time.
 
     The page is fold_page.py's, the one review_folds.py has always written:
@@ -313,6 +313,8 @@ def fold_sheet(root, slug, ref, raw, scans, skip=(), leaf_of=None, note=''):
             item['note'] = 'One page, not cut: %s.' % say(left)
         else:
             item['note'] = 'Left of the line: %s. Right of the line: %s.' % (say(left), say(right))
+        if why and name in why:                  # why this scan's sides are left out or in doubt
+            item['note'] += '  ' + why[name]
         if note:
             item['note'] += '  ' + note
         items.append(item)
