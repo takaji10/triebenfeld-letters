@@ -29,6 +29,10 @@ For the spot sheet. The text stands as given until decided.
 | 0024_a2 | `[Russ?]:` | | after the same pencil note |
 | 0067_a1 | `[Grottk?]` | `Grotta` | |
 | 0076_a2 | `[im?] Verfolge` | `in` | |
+| 0008_a2, 0010_a2 | `[Eich…?]` | `Eichhorn` | the same initials as on 0045 and 0052 |
+| 0008_a2 | `[?]` | | a large initial mark beside the stamped number 1335 |
+| 0009_a2 | `[Niderstetter?]` | `Niederstetter` | the consul's name in the Polish office's translated letter |
+| 0002_a | three dates left out | `14 Januar 1834`, `21 Octbr 1835`, `10 Januar 1836` | written at the top of the cover and struck through by one stroke, so left out as struck text; they may be dates for taking the file up again |
 
 ## Checked again, 2026-12-23
 

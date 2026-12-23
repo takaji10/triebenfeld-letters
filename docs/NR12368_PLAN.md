@@ -46,8 +46,10 @@ imperial decree of 3/15 June 1835 among them; 60 in all), read from two half-pag
 images a page (`strips.py --halves`), which is quicker and stays well under the
 readers' image limit. Batch 3: 0014, 0015 (two pages), 0019, 0020, 0024, 0025
 (seven pages; 67 in all), and the disputed places of 0057-0079 judged again on
-the images. Next: the last clean pages (0005, 0006 left, 0008-0011) and the
-cover.
+the images. Batch 4: 0005, 0006 left, 0008-0011 and the cover (74 pages in all:
+every clean copy). Four short office notes (0012 right, 0022 right, 0023 left,
+0050 right) are left out with the drafts. Next: the spot sheet of the doubtful
+readings, and the document divisions put to the editor.
 
 ## Picking this up elsewhere
 

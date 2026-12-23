@@ -102,6 +102,27 @@ SETTLED = {
                 (10, '2000', '20000'), (19, '[10?]', '10')],
     '0024_a2': [(18, 'c. a.', 'e. a.'), (26, 'Interess:', '[Interess:?]')],
     '0025_a1': [],
+    # batch 4. The consul's copyist writes K as in „Kammerherrn“ („Kommißion“, „Konsulat“); the clerk of 0008
+    # writes C („Capita¬lien“), unlike the K of „Königlich“
+    '0002_a': [(8, 'Prusimska und', 'Prusimska, und')],
+    '0005_a2': [(25, 'No 263.', 'e. a.\nNo 263.'),
+                (32, 'v. Miączinska — [Foder…?] S. [Rekm?]: Bevorwortung',
+                 'v. Miączinska — [Interess:?] Polen. 23.\n{catchword} Bevorwortung')],
+    '0006_a1': [(8, '[Lubowidzki?]', 'Lubowidzki'), (12, '[Niederstetter?]', 'Niederstetter')],
+    '0008_a2': [(6, '[Trąp?]¬', 'Trąp¬'), (15, 'Kapita¬', 'Capita¬'), (16, 'preussischer', 'preußischer'),
+                (25, '[Niederstetter?]', 'Niederstetter'), (27, '[e. a. M. II u III?]', 'e. a. Vol. II u III'),
+                (37, '[P?].', 'F.'), (42, '[Foder…?] S. [Rubm?]:', '[Interess:?] Polen: 23.')],
+    '0009_a2': [],
+    '0010_a2': [(29, '[Niederstetter?]', 'Niederstetter'), (31, '[e. a. Ab. II u III?]', 'e. a. Vol. II u III'),
+                (47, '[Vorgelegt?]', 'Vorgelegt'), (53, '[Foder…?] S. [Rubm?]: 23.', '[Interess:?] Polen. 23.')],
+    '0011_a2': [],
+}
+# Lines of r1 left out: the three dates struck through on the cover, the archive's modern label, and a
+# second line of a pencil note now written on one
+DROP = {
+    '0002_a': [1, 2, 3, 15, 16, 17, 18, 19, 20, 21],
+    '0005_a2': [33],
+    '0008_a2': [43],
 }
 # The signature stands under the date on the page; the reader put it after the address.
 # page: (line number of the signature, the line it follows)
@@ -121,6 +142,8 @@ def settled(page):
         hits = lines[n - 1].count(old)
         assert hits == 1, '%s line %d: %r found %d times in %r' % (page, n, old, hits, lines[n - 1])
         lines[n - 1] = lines[n - 1].replace(old, new)
+    for n in sorted(DROP.get(page, []), reverse=True):
+        del lines[n - 1]
     if page in MOVE:
         n, after = MOVE[page]
         lines.insert(after, lines.pop(n - 1))
