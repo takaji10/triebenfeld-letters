@@ -10,13 +10,10 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
 
-- [ ] **Nr. 12368: check the page splits, then send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
-      1834 to May 1836) is ready for your check of the page splits before any page is
-      read: 86 scans, 117 written pages kept, blank sides left out. Claude serves the
-      split page on your PC and gives you its address; press Save on it and hand over
-      the file. Scan 0010 has a question of yours: its left side carries one short
-      upside-down note, proposed for leaving out. Also send the unit's metadata (title,
-      link to the archive's catalogue, and any transcription you have). The plan is
+- [ ] **Nr. 12368: send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
+      1834 to May 1836) is being transcribed; your page splits are applied. Send the
+      unit's metadata (title, link to the archive's catalogue, and any transcription you
+      have), which the holding's page needs. The plan and the progress are in
       docs/NR12368_PLAN.md.
 
 ## Oe 1 Bü 14525 - doubtful readings (2026-12-23)

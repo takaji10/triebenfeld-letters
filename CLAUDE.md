@@ -225,9 +225,9 @@ German follows the editor's English layout").
 ## Where things stand (2026-11-01)
 
 - **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23):
-  the third volume of the Miączyńska claim file, 1834-1836. Surveyed, **not yet
-  read**: waiting on the editor's page splits and metadata. Plan:
-  `docs/NR12368_PLAN.md`.
+  the third volume of the Miączyńska claim file, 1834-1836. Page splits approved;
+  **scans 0054-0080 transcribed** (47 of 117 pages, 2026-12-23), the rest not
+  read; waiting on the editor's metadata. Plan: `docs/NR12368_PLAN.md`.
 
 - **APP 53/17/0/-/Konin Gr.150 - Zielonacki cites Prusimski, 1781** (slug
   `app53170koningr150`, added and translated 2026-11-29, **published 2026-12-01**): leaf 294, one

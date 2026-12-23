@@ -33,6 +33,15 @@ and its enclosures.
 Approved by the editor on 2026-12-23 (`intake/folds.json`); the 117 pages are cut
 into the scan folder's `processed\`.
 
+## Progress
+
+2026-12-23: scans 0054 to 0080 left are transcribed (47 pages: the covering
+letter, the two Ratibor reports with their enclosures, the creditor table with
+all 135 entries), each page by two readers, settled into `transcriptions/`
+(`intake/settle.py`). Doubtful readings: `intake/unresolved.md`. Not yet done for
+them: the index, the line ends and catchwords check, the set-apart voices, the
+document boundaries. Next: the other fair pages of 0005-0052, then the drafts.
+
 ## Reading order
 
 The editor: the cleanest pages towards the end first, working backwards, since
