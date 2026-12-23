@@ -41,8 +41,10 @@ all 135 entries), each page by two readers, settled into `transcriptions/`
 (`intake/settle.py`). Doubtful readings: `intake/unresolved.md`. Not yet done for
 them: the index, the line ends and catchwords check, the set-apart voices, the
 document boundaries. Batch 1 of the rest done the same day (0041, 0042, 0043
-left, 0045, 0047, 0052; 53 pages in all). Next: the other fair pages of
-0005-0033, then the drafts.
+left, 0045, 0047, 0052; 53 pages in all). Batch 2: 0029-0033 (seven pages, the
+imperial decree of 3/15 June 1835 among them; 60 in all), read from two half-page
+images a page (`strips.py --halves`), which is quicker and stays well under the
+readers' image limit. Next: the clean pages of 0005-0025, and the cover.
 
 ## Picking this up elsewhere
 

@@ -24,3 +24,12 @@ For the spot sheet. The text stands as given until decided.
 | 0045_a2, 0052_a2 | `[Eich…?]` | `Eichhorn` | signature under the Berlin note; a guess from the ministry, not from the letters seen |
 | 0047_a2 | `hochgeneigt[en?]`, `Mühl.` | | |
 | 0052_a2 | `e. a. Vol. II` | `III` | faint pencil; this is volume III |
+| 0029, 0041, 0045, 0047, 0052 | `[Interess:?]` | `Intercess:` | the middle word of the pencil note "v. Miączinska — … Polen. 23." |
+| 0029_a2 | `[3. g. R?]` | `z. g. R.` | pencil note in the margin |
+
+## Settlements to look at again
+
+For pages 0068 right to 0080 left (and the figure `2,541,[873?]` on 0057), the
+differences between the two readers were settled in a sitting where the image
+views may not have shown. Look at those places again on the image before the
+pages are built on. The list of places is in `settle.py`.

@@ -226,8 +226,8 @@ German follows the editor's English layout").
 
 - **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23):
   the third volume of the Miączyńska claim file, 1834-1836. Page splits approved;
-  **53 of 117 pages transcribed** (scans 0054-0080 and six pages of 0041-0052,
-  2026-12-23), the rest not read; small batches, each on the editor's word to
+  **60 pages transcribed** (scans 0054-0080 and thirteen pages of 0029-0052,
+  2026-12-23); the drafts are not to be transcribed (the editor); small batches, each on the editor's word to
   continue; waiting on the editor's metadata. Plan: `docs/NR12368_PLAN.md`.
 
 - **APP 53/17/0/-/Konin Gr.150 - Zielonacki cites Prusimski, 1781** (slug
