@@ -7223,6 +7223,16 @@ the export's file name from the form's `data-key` and `data-file`), its data and
   rests on such a view.
 - Save the budget: one composite picture of many crops (`units/iiihamdaiiinr12368/intake/lines.py`, or a contact
   sheet) instead of one view per strip. Brief each reader for at most about 40 strips, one page at a time.
+- **It happened again the same day, to the main session, with that rule already written** (Nr. 12368, 2026-12-23):
+  after a long run Claude took "Viewed image file successfully" as a view, settled a batch and prepared a spot
+  sheet from pictures it never saw, and told the editor "the pages show clearly" and "both are clear". The
+  recheck took back two readings and one "Intercess". **After every view, look for the picture itself before
+  writing one word about it; with the first refusal, stop viewing, say so to the editor in that reply, and go on
+  only with a sub-agent or after the budget is back.** A reader whose brief forbids drafting before the picture
+  appears may still do it (both readers of draft batch 1 did and said so): their files are thrown away and read
+  again.
+- A run of views that fail looks from the tool log like a run that succeeded (the refusal is not in the event
+  log), so it cannot be audited afterwards.
 - A file just written by a script may give "does not exist" to the first view; view it again.
 - Readers agree on the same wrong thing: a clerk's zeros written as tiny loops were read "4000" for "42000" by both,
   and a looped C was read as K. Check every sum against the sums elsewhere in the file, and settle a letter form by

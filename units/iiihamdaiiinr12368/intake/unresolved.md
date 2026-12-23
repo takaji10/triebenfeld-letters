@@ -29,19 +29,27 @@ the "Linne" of the Prince's list (Oe 1 Bü 9454) must be the same; so must
 
 ## Settled when the spot sheet was prepared, 2026-12-23
 
-Each seen on the image again (`settle.py`, `LATER`):
+**The first version of this list was written from views that had shown no
+picture.** Every item was checked again the same day on images that showed
+(`settle.py`, `LATER`):
 
-- The pencil note is the registry's filing mark, "Intercess: Polen. 23." as on
-  the cover. **On 0014 and 0024 both readers had given it in the order of the
-  other pages**; the pages read "Interc: v. Miączynska. Polen 23." and
-  "Int. v. Miączynska. Pol~ 23".
+- The pencil note's middle word cannot be told apart on the image: it stands
+  as "[Interess:?]" ("Intercess" is the file class on the cover).
+- On 0014 and 0024 the note is in another order than both readers gave:
+  "[Inter:?] v. Miączynska. Polen 23." and "Int. v. Miączynska Pol~ 23".
 - 0054: "B. pr:" (not "Ps."), "e. a. vol. III", and the pencil note.
 - 0057 "2,541,873"; 0059 "13t Maerz 1819"; 0009 "Niderstetter".
 - The table: "Slawentzitz", "Ruprechtischen", "Siebert", "Fürst", "Bruner",
-  "Oltmann", "Kaffetier", "5900", "Kuchsche", "Scheffler", "2 1/2", "Grotta",
-  "Kühschmalz", "M. G." (the G is made like a 9; the Silesian mortgage bonds'
-  district).
+  "Kaffetier", "5900", "Kuchsche", "Scheffler", "2 1/2", "Grotta",
+  "Kühschmalz".
+- **Taken back:** creditor 54 stays "[Oltm…?]" (the ending may be "-ann" or
+  "-enn"); the mortgage bond of Raudnitz and Raschdorff stays "M. [9?]".
 - "Panofnasche" stands as written (the Prince's list has "Panofskaschen").
+
+**Not rechecked:** Claude's own settlements of the earlier batches (before the
+spot sheet, apart from pages 0002 to 0011). The readers' files are sound, but
+some of Claude's choices between two readings may rest on views that showed
+nothing.
 
 ## Checked again, 2026-12-23
 

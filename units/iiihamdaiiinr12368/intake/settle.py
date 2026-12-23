@@ -124,33 +124,32 @@ DROP = {
     '0005_a2': [33],
     '0008_a2': [43],
 }
-# A second look, when the spot sheet was prepared (2026-12-23): each reading seen on the image again;
-# names also held against the Prince's creditor list in Oe 1 Bü 9454. The pencil note is the registry's
-# filing mark, „Intercess: Polen. 23.“ as on the cover; on 0014 and 0024 the readers had put it in the
-# order of the other pages. (old, new), each found exactly once in the page's settled text.
-NOTE = ('[Interess:?]', 'Intercess:')
+# A second look, when the spot sheet was prepared (2026-12-23). The first version of these changes was made
+# from views that had returned no picture; every one was checked again the same day on images that showed, and
+# those the page does not support were taken back (the pencil note's middle word, „Oltmann“, „M. G.“).
+# (old, new), each found exactly once in the page's settled text.
 LATER = {
-    '0005_a2': [NOTE, ('pr. 1e Januar', 'pr. 1[2?] Januar')], '0008_a2': [NOTE], '0010_a2': [NOTE], '0019_a2': [NOTE], '0029_a2': [NOTE],
-    '0041_a2': [NOTE], '0045_a2': [NOTE, ('[Altmann?]', 'Altmann')], '0047_a2': [NOTE], '0052_a2': [NOTE],
+    '0005_a2': [('pr. 1e Januar', 'pr. 1[2?] Januar')],
     '0009_a2': [('[Niderstetter?]', 'Niderstetter')],
-    '0014_a2': [('v. Miączinska. [Interess:?] Polen. 23.', 'Interc: v. Miączynska. Polen 23.')],
-    '0024_a2': [('v. Miączinska. - [Interess:?] [Russ?]: 23.', 'Int. v. Miączynska. Pol~ 23')],
+    '0014_a2': [('v. Miączinska. [Interess:?] Polen. 23.', '[Inter:?] v. Miączynska. Polen 23.')],
+    '0024_a2': [('v. Miączinska. - [Interess:?] [Russ?]: 23.', 'Int. v. Miączynska Pol~ 23')],
+    '0045_a2': [('[Altmann?]', 'Altmann')],
     '0054_a2': [('[Ps.?] pr:', 'B. pr:'), ('[e. a.?] vol. III', 'e. a. vol. III'),
-                ('[Miaczinska?] — [?]', 'Miączinska — Intercess: Polen: 23.')],
+                ('[Miaczinska?] — [?]', 'Miączinska — [Interess:?] Polen: 23.')],
     '0057_a2': [('[873?]', '873')],
     '0059_a1': [('[13?]t', '13t')],
     '0060_a2': [('[Slawentzitz?]', 'Slawentzitz'), ('[Ruprechtschen?]', 'Ruprechtischen')],
     # the readings answered on the spot sheet by the editor (2026-12-23) are applied here
     '0061_a1': [('[tawsky?]', 'tawsky')],
     '0062_a1': [('[Panofnasche?]', 'Panofnasche'), ('[Siebert?]', 'Siebert'), ('[Sinne?]', 'Sinne')],
-    '0062_a2': [('[Fürst?]', 'Fürst'), ('[Brauner?]', 'Bruner'), ('[Oltm…?]', 'Oltmann'), ('[2220?]', '2220')],
+    '0062_a2': [('[Fürst?]', 'Fürst'), ('[Brauner?]', 'Bruner'), ('[2220?]', '2220')],
     '0063_a2': [('[Kaffetier?]', 'Kaffetier')],
     '0064_a2': [('[5900?]', '5900'), ('[Ottenfohrer?]', 'Ottenfosser')],
     '0065_a1': [('[Wegl?]', 'Weyl')],
     '0065_a2': [('[Kuchsche?]', 'Kuchsche'), ('[26791?]', '76791')],
     '0066_a1': [('[Scheffle…?]', 'Scheffler')],
     '0067_a1': [('[2?] 1/2', '2 1/2'), ('[Grottk?]', 'Grotta')],
-    '0067_a2': [('[Kühschmalz?]', 'Kühschmalz'), ('M. [9?]', 'M. G.')],
+    '0067_a2': [('[Kühschmalz?]', 'Kühschmalz')],
 }
 # The signature stands under the date on the page; the reader put it after the address.
 # page: (line number of the signature, the line it follows)

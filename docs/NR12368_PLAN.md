@@ -116,7 +116,7 @@ replaces "Scope" below. Draft images: `strips.py --draft`; readers follow
 
 | Batch | Pages | State |
 |---|---|---|
-| D1 | 0080_a2-0083_a1 (May 1836 draft, 6 of its 8 pages) | reading |
+| D1 | 0080_a2-0083_a1 (May 1836 draft, 6 of its 8 pages) | to be read again: both first readers drafted before seeing |
 | D2 | 0083_a2, 0084_a1, 0049_a2, 0050_a1, 0043_a2-0044_a2 | |
 | D3 | 0035_a2-0040_a2 minus D4 | |
 | D4-D6 | the rest, to 0006_a2 | |
