@@ -541,3 +541,23 @@ Hawich, Glenck, Eysenhardt). Doubtful readings kept for the spot sheet:
 - 35: the date "25ten Aprill" (the pencil note reads 21 April, and "22 Tage" to
   14 May fits the 22nd better).
 
+## Scan check, letters 37 and 39 to 45, 47 to 50 (2026-12-23)
+
+Read against the pages by two readers and settled. The site is not rebuilt yet.
+The summaries of these letters need no change. Kept as before: Michaelis (the
+page often writes Michelis or Michalis), Dąbska, Hawich, Glenck. Doubtful
+readings kept for the spot sheet:
+
+- 40: the word before "müssen" in the margin note on paying again in six months.
+- 41: "des R Kaysers"; "H Stein"; "Graf Palzen" (perhaps "Lötzen"); the sum
+  "8 bis 9000 rt" owed by the burgesses (one reader has 900).
+- 42: "Broxention"; "der K" who will not let him travel; "der an der Ban[ck?]";
+  "General Dercke" (or "Berike").
+- 44: "rembourschen".
+- 47: "Giese" (or "Riese").
+- 48: a small insertion above "an Ewr Durchlaucht" (begins "laut"), not
+  transcribed; "Radzinskischen" (or "Radzimińskischen").
+- 49: "Ich sehne mich so herzlich sich"; "Berliner" (or "Stettiner") Kosten.
+- 50: "3000 rt" as the sum first sent to Triebenfeld: the figure does not fit
+  the remainder of 3,000 out of 5,140, and its first digit is unclear.
+

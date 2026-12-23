@@ -1,0 +1,70 @@
+# Oe 1 Bü 9454, letter 39: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    39
+
+    Most Serene Prince
+
+    Most gracious Prince and Lord!
+
+    This very moment I return from W:, where I have settled everything as desired. But hardly have I arrived when I am already welcomed once more with execution on account of the 3,000 Rthl that have fallen due. For when in February I saved myself from the arrest of the French by giving the same up for the payment of the Invalids' Fund, I was obliged to take up other moneys here in order to pay at the inn through the time, to settle the costs, and to have travelling money.
+
+    6,125 Rthl it was that had to be settled; 3,000 Rthl Your Serene Highness has ordered paid. There remains, then, a balance of 3,125 Rthl — Where am I to get this here? From Zagórów nothing yet comes in. More effectual means will doubtless have to be adopted, and the strictest execution sought from the French authority. Within the space of 7 days I shall receive the definite instruction as to where I am now to go; presumably I must first of all make a journey to B:, and when I return to Königs[berg], tomorrow I shall seek out here a couple of guarantors who will stand good for me for 14 days or 3 weeks, so that I may not be hindered in the commissions laid upon me. In the meantime may Your Serene Highness have mercy and find a remedy there, and send here another 3,000, at least 2,000 Rthl, so that I may travel freely and unhindered to Königs[berg]. To raise money here is a thing of impossibility, and a remedy must be found, for otherwise they will not let me depart. I beseech Your Serene Highness most imploringly, rescue me and send here an order to pay, if not for 3,125 Rthl, then at least for 2,000 Rthl. Since in the meanwhile I may in the course of that time be engaged upon the journey to — [the place is left out], be pleased to address your letters to the justice-commissioner here, Mr Empich.
+
+    The great loan Your Serene Highness will not forget. — I am providing from another quarter — More by the next post — In deepest reverence I remain, until death, Your Serene Highness's
+
+    most faithful and humble and obedient servant
+
+    von Triebenfeld
+
+    Berlin, the 2nd of July 1808
+  names:
+  - de: 'W:'
+    en: 'W:'
+    kind: place
+  - de: Zagorowo
+    en: Zagórów
+    kind: place
+  - de: 'Franz: Behörde'
+    en: French authority
+    kind: other
+  - de: '§:'
+    en: '§:'
+    kind: place
+  - de: 'König:'
+    en: 'König:'
+    kind: place
+  - de: Königl.
+    en: Königl.
+    kind: place
+  - de: P[?]
+    en: P[illegible]
+    kind: place
+  - de: Empich
+    en: Empich
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '39'
+  - '3000'
+  - '6125'
+  - '3000'
+  - '3125'
+  - '7'
+  - '14'
+  - '3'
+  - '3000'
+  - '2000'
+  - '3125'
+  - '2000'
+  - '2'
+  - '1808'
