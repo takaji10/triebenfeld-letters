@@ -4,6 +4,12 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-23 - Oe 1 Bü 14525: the doubtful readings on a sheet
+
+A spot sheet of 41 doubtful words at /sheets/oe1bu14525/, linked from the to-do list. The English summaries of
+documents 23, 24, 38 and 41, eleven places of the translation and several records brought into line with the
+corrected transcription.
+
 ## 2026-12-22 - A letter from Dresden, 1800, naming Prusimski
 
 - New holding `agad13870t06p09` (AGAD 1/387/0/-/t.06 p.09, scans 5 and 6):

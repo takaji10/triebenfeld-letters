@@ -1676,6 +1676,19 @@
   ]
  },
  {
+  "entity": "tarmowo",
+  "display": "Tarnowo",
+  "count": 6,
+  "documents": [
+   "oe1bu14525-10",
+   "oe1bu14525-17",
+   "oe1bu14525-22",
+   "oe1bu14525-5",
+   "oe1bu14525-8",
+   "oe1bu14525-9"
+  ]
+ },
+ {
   "entity": "batkowo",
   "display": "Bątkowo (Batkowo)",
   "count": 6,
@@ -1686,18 +1699,6 @@
    "oe1bu14525-28",
    "oe1bu14525-6",
    "oe1u199-1"
-  ]
- },
- {
-  "entity": "tarmowo",
-  "display": "Tarnowo",
-  "count": 5,
-  "documents": [
-   "oe1bu14525-10",
-   "oe1bu14525-17",
-   "oe1bu14525-22",
-   "oe1bu14525-8",
-   "oe1bu14525-9"
   ]
  },
  {
@@ -1745,6 +1746,17 @@
   ]
  },
  {
+  "entity": "szedlemin",
+  "display": "Szedlemin",
+  "count": 4,
+  "documents": [
+   "oe1bu14525-11",
+   "oe1bu14525-18",
+   "oe1bu14525-28",
+   "oe1bu14525-6"
+  ]
+ },
+ {
   "entity": "dormowo",
   "display": "Dormowo",
   "count": 4,
@@ -1763,16 +1775,6 @@
    "kdw-11",
    "kdw-20",
    "kdw-21"
-  ]
- },
- {
-  "entity": "szedlemin",
-  "display": "Szedlemin",
-  "count": 3,
-  "documents": [
-   "oe1bu14525-11",
-   "oe1bu14525-28",
-   "oe1bu14525-6"
   ]
  },
  {

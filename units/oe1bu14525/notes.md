@@ -357,3 +357,16 @@ the page differs ("Prosimsky", "Prasinski", "Pruscinski", "Tromboziner", "Trapic
 "Kopoyno", "Kamion", "Trombczyn", "Szettlewek"). Not transcribed: struck-out words, catchwords,
 stamps, the recipient's receipt notes on originals, the fee lists and journal numbers of documents 31,
 32 to 37, 42, 43 and 44.
+
+**The doubtful readings on a sheet, and the prose audit** (2026-12-23). 41 doubtful words are on the spot sheet
+/sheets/oe1bu14525/ (to-do t1012; `intake/spot_sheet.py`, rows and crop boxes in `intake/spot_sheet_rows.json`).
+When the editor hands over `sheet_oe1bu14525_answers_<date>.json`, its keys are the rows' `key`; apply each
+answer to the corpus line named there, then drop the answered rows and build the sheet again.
+
+The summaries, the English and the records that cite the documents were then read against the corrected German.
+Changed: eleven places of the English (english_corrections.yml; the one that altered the sense is Hoym's "most
+strictly ordered" in 41, was "most conscientiously"), the English summaries of 23, 24, 38 and 41, the documents
+cited for the three dates of the 1797 grant (discrepancies.yml), Kamionna's form "Klemen" also in document 1, the
+estates of documents 5 and 18 (rulings.yml), and the holding's description, which called a certified copy the
+original grant. The German summaries and pages were not changed (the editor, the same day: "skip the German"):
+those of 24, 38 and 41 and the German holding page still say what the English said before.

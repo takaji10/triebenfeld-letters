@@ -6,7 +6,16 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-29 open: 4 decision, 3 task, 14 claude, 8 waiting.
+30 open: 4 decision, 4 task, 14 claude, 8 waiting.
+
+## Oe 1 Bü 14525 - doubtful readings (2026-12-23)
+
+- [ ] **Oe 1 Bü 14525: answer the spot sheet of doubtful readings** (`t1012-oe1bu14525-doubtful-readings`, task). The check of the royal grants to Prince Hohenlohe-Ingelfingen against the scans left 41
+      words in doubt, most of them signatures and names. The spot sheet shows each word
+      on its page with the possible readings. Answer on the sheet, press Export answers
+      there, and hand over the file; then mark this item done. Until then the words
+      stand as transcribed.
+      Concerns: [The spot sheet](/sheets/oe1bu14525/)
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

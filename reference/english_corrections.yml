@@ -1165,3 +1165,16 @@ corrections:
 - {pad: oe1bu14525-041, page: 3, find: "50 per cent [uncertain: dues]", replace: "50 per cent taxes", why: "the page has \"Steuern\""}
 - {pad: oe1bu14525-042, page: 1, find: "etc. etc. Lucas", replace: "etc. etc., care of C. Lucas, here", why: "\"p: C. Lucas alhier\""}
 - {pad: oe1bu14525-044, page: 1, find: "Fol. of 20 February 1799.", replace: "Presented the 20th of February 1799.", why: "the receipt note is \"pr.\""}
+
+# Oe 1 Bü 14525: English still following an old reading (audit of 2026-12-23).
+- {pad: oe1bu14525-005, page: 4, find: "[uncertain: rt.] ", replace: "", why: "the page has \"24.ten febr. 1798\", no doubtful word"}
+- {pad: oe1bu14525-007, page: 8, find: "ex Decrete of", replace: "ex Decreto of", why: "ex Decreto"}
+- {pad: oe1bu14525-007, page: 9, find: "H. H. 2. F. 2 Groschen", replace: "H. Sch. 2. F. 2 Groschen", why: "H. Sch: 2. F. 2 gg.: the mortgage certificate fee"}
+- {pad: oe1bu14525-008, page: 3, find: "do nothing 1 against", replace: "do nothing against", why: "the figure was a stray line, not on the page"}
+- {pad: oe1bu14525-009, page: 2, find: " (Portinentzien)", replace: "", why: "the page has Pertinentzien"}
+- {pad: oe1bu14525-010, page: 2, find: "may in law still be exercised", replace: "may in law be exercised", why: "den Rechten nach ausgeübt werden können"}
+- {pad: oe1bu14525-010, page: 2, find: "with all appurtenances belonging to him and other accessories", replace: "with all their appurtenances and other accessories", why: "mit allen ihren Pertinenzien und andere Zubehörungen"}
+- {pad: oe1bu14525-012, page: 5, find: "and its seal", replace: "and its greater seal", why: "[g]rößerm Innsiegel"}
+- {pad: oe1bu14525-016, page: 2, find: "ever had, enjoyed", replace: "held, enjoyed", why: "inne gehabt"}
+- {pad: oe1bu14525-017, page: 7, find: "[uncertain: possession]", replace: "possession", why: "Besitz der Dörffer Betschen: read without doubt"}
+- {pad: oe1bu14525-041, page: 1, find: "most conscientiously ordered", replace: "most strictly ordered", why: "gemessenst verfügt (was read gewissenst)"}

@@ -7183,3 +7183,20 @@ still running (it stops on a locked file).
 - In a draft, struck-out words are easy to transcribe as text (document 33); ask the readers to say what
   is struck through.
 
+## After a correction run, read the prose against the new text (2026-12-23)
+
+The scan check of Oe 1 Bü 14525 was reported done with only one summary rewritten; the editor asked whether the
+summaries and the site had followed. They had not fully: the English still carried an old reading that changed the
+sense, a discrepancy record cited the wrong documents, and two estate lists had gaps. So a correction run over a
+holding ends with a read of every summary, the English of every changed line, and every record that cites the
+documents (timeline, genealogy, discrepancies, places, rulings), by a Sonnet sub-agent, each finding checked
+against the German before it is applied. Ask the sub-agent to say what it did not cover: its first pass had
+compared only 21 of the 44 translations.
+
+**German pages:** the editor, 2026-12-23: "skip the German". Do not update German summaries or pages for a
+correction unless asked (t987: all German pages wait until the English site is complete).
+
+**A spot sheet on the site** (the editor, 2026-12-23: "a spot sheet that I can access from the to-do page with the
+usual answer export"): a page in `site/sheets/`, using the to-do page's script (`assets/todo.js` reads the key and
+the export's file name from the form's `data-key` and `data-file`), its data and crops built by the holding's
+`intake/spot_sheet.py`, and a to-do item with a link of type `sheet`.

@@ -13,7 +13,7 @@ reference/todo.yml:  items:  a list; each item
     text      2-4 sentences that stand alone
     points    (optional) a list shown under the text, one line each
     options   candidate answers (question / decision), or []
-    links     [{type: unit|doc|person|place|lit|np|map, slug, n (doc), label}]
+    links     [{type: unit|doc|sheet|person|place|lit|np|map, slug, n (doc), label}]
     nc        the heading in docs/NEEDS_CONFIRMATION.md that holds the full discussion, or ''
     audit_note  what the audit of 2026-11-25 found settled, or ''
   done:  [{id, title, date, how}] the closed items, kept as a record (never shown on the page)
@@ -54,6 +54,8 @@ def resolve(link, slugs):
         if not _exists('units', slug):
             return None, f'no unit {slug}'
         return f'/documents/{slug}/{int(link["n"])}/', None
+    if t == 'sheet':
+        return (f'/sheets/{slug}/', None) if _exists('site', 'sheets', slug + '.md') else (None, f'no sheet {slug}')
     if t == 'person':
         return (f'/people/{slug}/', None) if slug in slugs['person'] else (None, f'no person page {slug}')
     if t == 'place':

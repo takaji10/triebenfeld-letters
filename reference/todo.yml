@@ -1,6 +1,21 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1012-oe1bu14525-doubtful-readings
+  group: Oe 1 Bü 14525 - doubtful readings (2026-12-23)
+  title: 'Oe 1 Bü 14525: answer the spot sheet of doubtful readings'
+  kind: task
+  text: 'The check of the royal grants to Prince Hohenlohe-Ingelfingen against the scans left 41 words in
+    doubt, most of them signatures and names. The spot sheet shows each word on its page with the possible
+    readings. Answer on the sheet, press Export answers there, and hand over the file; then mark this item
+    done. Until then the words stand as transcribed.'
+  options: []
+  links:
+  - type: sheet
+    slug: oe1bu14525
+    label: The spot sheet
+  nc: ''
+  audit_note: ''
 - id: t997-mark-other-hands-and-catchwords
   group: Manuscripts - other hands and catchwords (2026-12-17)
   title: Mark the other hands and the catchwords in the remaining manuscript holdings

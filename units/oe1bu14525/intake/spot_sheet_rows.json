@@ -1,0 +1,1000 @@
+[
+ {
+  "key": "d01-01",
+  "doc": 1,
+  "page": 8,
+  "line": 185,
+  "word": "Schleyer",
+  "alts": [
+   "Schayer"
+  ],
+  "note": "A signature.",
+  "context": "Schleyer[?]",
+  "scan": "Oe 1_Bü 14525_0006_a1.jpg",
+  "box": [
+   0.35,
+   0.8873,
+   1,
+   0.9996
+  ],
+  "word_box": [
+   0.8,
+   0.9276,
+   0.95,
+   0.9866
+  ]
+ },
+ {
+  "key": "d02-02",
+  "doc": 2,
+  "page": 3,
+  "line": 254,
+  "word": "Renk",
+  "alts": [],
+  "note": "A signature.",
+  "context": "Renk[?]",
+  "scan": "Oe 1_Bü 14525_0007_a2.jpg",
+  "box": [
+   0.06,
+   0.5363,
+   1,
+   0.6461
+  ],
+  "word_box": [
+   0.11,
+   0.552,
+   0.22,
+   0.6116
+  ]
+ },
+ {
+  "key": "d02-03",
+  "doc": 2,
+  "page": 3,
+  "line": 255,
+  "word": "Von Rangeler",
+  "alts": [],
+  "note": "A signature.",
+  "context": "Von Rangeler[?]",
+  "scan": "Oe 1_Bü 14525_0007_a2.jpg",
+  "box": [
+   0.06,
+   0.5488,
+   1,
+   0.6492
+  ],
+  "word_box": [
+   0.665,
+   0.5739,
+   0.895,
+   0.6116
+  ]
+ },
+ {
+  "key": "d03-04",
+  "doc": 3,
+  "page": 3,
+  "line": 363,
+  "word": "Audit[or]",
+  "alts": [],
+  "note": "The end of the word may be cut off.",
+  "context": "Gouvernements Audit[or?]",
+  "scan": "Oe 1_Bü 14525_0011_a2.jpg",
+  "box": [
+   0.1,
+   0.8495,
+   1,
+   0.9999
+  ],
+  "word_box": [
+   0.75,
+   0.9191,
+   1,
+   0.9644
+  ]
+ },
+ {
+  "key": "d05-05",
+  "doc": 5,
+  "page": 4,
+  "line": 555,
+  "word": "Sonnabend",
+  "alts": [
+   "Sonnabentz"
+  ],
+  "note": "The name of the judge advocate. The page may end it differently.",
+  "context": "Sonnabend",
+  "scan": "Oe 1_Bü 14525_0016_a1.jpg",
+  "box": [
+   0.22,
+   0.1709,
+   1,
+   0.2891
+  ],
+  "word_box": [
+   0.585,
+   0.2037,
+   0.84,
+   0.2563
+  ]
+ },
+ {
+  "key": "d06-06",
+  "doc": 6,
+  "page": 1,
+  "line": 579,
+  "word": "Santomysł",
+  "alts": [],
+  "note": "A place name in a list.",
+  "context": "Scarczig(9), Vogtig Santomysł[?](10), und Silna und",
+  "scan": "Oe 1_Bü 14525_0016_a2.jpg",
+  "box": [
+   0.03,
+   0.5802,
+   1,
+   0.6785
+  ],
+  "word_box": [
+   0.48,
+   0.6183,
+   0.69,
+   0.6532
+  ]
+ },
+ {
+  "key": "d07-07",
+  "doc": 7,
+  "page": 7,
+  "line": 824,
+  "word": "Beda",
+  "alts": [
+   "Meda"
+  ],
+  "note": "The registry clerk. One signature looks like Meda.",
+  "context": "Beda",
+  "scan": "Oe 1_Bü 14525_0021_a2.jpg",
+  "box": [
+   0.45,
+   0.7205,
+   1,
+   0.8134
+  ],
+  "word_box": [
+   0.71,
+   0.7437,
+   0.84,
+   0.7769
+  ]
+ },
+ {
+  "key": "d09-08",
+  "doc": 9,
+  "page": 3,
+  "line": 1061,
+  "word": "19ten",
+  "alts": [
+   "10ten"
+  ],
+  "note": "The day in June 1797 of the grant. The other copies have the 19th.",
+  "context": "Des zur Urkunde pp. Gegeben Berlin: 19ten",
+  "scan": "Oe 1_Bü 14525_0027_a2.jpg",
+  "box": [
+   0.23,
+   0.3535,
+   1,
+   0.4321
+  ],
+  "word_box": [
+   0.86,
+   0.3764,
+   1,
+   0.4092
+  ]
+ },
+ {
+  "key": "d11-09",
+  "doc": 11,
+  "page": 3,
+  "line": 1261,
+  "word": "Beugnitz",
+  "alts": [
+   "Cagnitz"
+  ],
+  "note": "A signature. You approved Beugnitz on 15 September; on the page it looks like Cagnitz.",
+  "context": "Beugnitz",
+  "scan": "Oe 1_Bü 14525_0031_a2.jpg",
+  "box": [
+   0.24,
+   0.9338,
+   0.96,
+   0.9996
+  ],
+  "word_box": [
+   0.59,
+   0.9589,
+   0.77,
+   0.9996
+  ]
+ },
+ {
+  "key": "d12-11",
+  "doc": 12,
+  "page": 1,
+  "line": 1269,
+  "word": "Kaemen",
+  "alts": [
+   "Kazmen"
+  ],
+  "note": "A place name.",
+  "context": "Kaemen und",
+  "scan": "Oe 1_Bü 14525_0032_a2.jpg",
+  "box": [
+   0.19,
+   0.2478,
+   0.85,
+   0.3363
+  ],
+  "word_box": [
+   0.44,
+   0.2773,
+   0.61,
+   0.3097
+  ]
+ },
+ {
+  "key": "d12-10",
+  "doc": 12,
+  "page": 5,
+  "line": 1382,
+  "word": "29ten",
+  "alts": [
+   "24ten"
+  ],
+  "note": "The closing date. One reader saw 24.",
+  "context": "Gegeben [...] den 29ten August 1803.",
+  "scan": "Oe 1_Bü 14525_0034_a2.jpg",
+  "box": [
+   0.21,
+   0.2113,
+   1,
+   0.2927
+  ],
+  "word_box": [
+   0.64,
+   0.2384,
+   0.775,
+   0.2686
+  ]
+ },
+ {
+  "key": "d13-12",
+  "doc": 13,
+  "page": 1,
+  "line": 1420,
+  "word": "Beugnitz",
+  "alts": [
+   "Cagnitz"
+  ],
+  "note": "The same signature as in document 11.",
+  "context": "Beugnitz",
+  "scan": "Oe 1_Bü 14525_0036_a2.jpg",
+  "box": [
+   0.13,
+   0.8723,
+   0.8,
+   0.989
+  ],
+  "word_box": [
+   0.49,
+   0.9214,
+   0.67,
+   0.9705
+  ]
+ },
+ {
+  "key": "d14-14",
+  "doc": 14,
+  "page": 1,
+  "line": 1664,
+  "word": "Diener",
+  "alts": [
+   "Quinny",
+   "Zimny"
+  ],
+  "note": "A signature.",
+  "context": "Carl Anton Diener[?]",
+  "scan": "Oe 1_Bü 14525_0052_a1.jpg",
+  "box": [
+   0.33,
+   0.3632,
+   1,
+   0.4461
+  ],
+  "word_box": [
+   0.67,
+   0.376,
+   0.85,
+   0.411
+  ]
+ },
+ {
+  "key": "d14-13",
+  "doc": 14,
+  "page": 1,
+  "line": 1667,
+  "word": "Schmerck",
+  "alts": [
+   "Schmekel"
+  ],
+  "note": "A name.",
+  "context": "Joh. Jacob Schmerck",
+  "scan": "Oe 1_Bü 14525_0052_a1.jpg",
+  "box": [
+   0.13,
+   0.4588,
+   1,
+   0.5608
+  ],
+  "word_box": [
+   0.64,
+   0.4747,
+   0.825,
+   0.5034
+  ]
+ },
+ {
+  "key": "d14-15",
+  "doc": 14,
+  "page": 3,
+  "line": 1730,
+  "word": "Keemen",
+  "alts": [
+   "Kema"
+  ],
+  "note": "A place name.",
+  "context": "werth von Keemen und Kollno",
+  "scan": "Oe 1_Bü 14525_0053_a1.jpg",
+  "box": [
+   0.1,
+   0.7652,
+   1,
+   0.8639
+  ],
+  "word_box": [
+   0.35,
+   0.7868,
+   0.525,
+   0.8269
+  ]
+ },
+ {
+  "key": "d16-16",
+  "doc": 16,
+  "page": 1,
+  "line": 1904,
+  "word": "Unsere",
+  "alts": [
+   "Unsern"
+  ],
+  "note": "The ending of the word before \"Kreis Justiz Rath\".",
+  "context": "Mandatarium Unsere Kreis Justiz Rath Melzer die vor¬",
+  "scan": "Oe 1_Bü 14525_0063_a2.jpg",
+  "box": [
+   0.18,
+   0.8344,
+   1,
+   0.9159
+  ],
+  "word_box": [
+   0.44,
+   0.8501,
+   0.55,
+   0.8783
+  ]
+ },
+ {
+  "key": "d18-17",
+  "doc": 18,
+  "page": 1,
+  "line": 2176,
+  "word": "underklären",
+  "alts": [
+   "und erklären"
+  ],
+  "note": "The word as written is not a usual one.",
+  "context": "Urkunden underklären hiermit und",
+  "scan": "Oe 1_Bü 14525_0071_a2.jpg",
+  "box": [
+   0.1,
+   0.2428,
+   1,
+   0.3316
+  ],
+  "word_box": [
+   0.365,
+   0.2635,
+   0.65,
+   0.302
+  ]
+ },
+ {
+  "key": "d19-18",
+  "doc": 19,
+  "page": 1,
+  "line": 2409,
+  "word": "Schleyer",
+  "alts": [
+   "Schayer"
+  ],
+  "note": "A signature.",
+  "context": "Schleyer[?]",
+  "scan": "Oe 1_Bü 14525_0077_b.jpg",
+  "box": [
+   0.35,
+   0.8911,
+   1,
+   0.9987
+  ],
+  "word_box": [
+   0.81,
+   0.9157,
+   0.98,
+   0.9679
+  ]
+ },
+ {
+  "key": "d20-19",
+  "doc": 20,
+  "page": 1,
+  "line": 2425,
+  "word": "Meuser",
+  "alts": [
+   "Raumer",
+   "Meeser"
+  ],
+  "note": "The signature of the Kalisz government. The same name stands in documents 30, 31 and 42.",
+  "context": "Meuser[?]",
+  "scan": "Oe 1_Bü 14525_0079_a2.jpg",
+  "box": [
+   0.18,
+   0.421,
+   0.95,
+   0.5376
+  ],
+  "word_box": [
+   0.505,
+   0.4793,
+   0.69,
+   0.5181
+  ]
+ },
+ {
+  "key": "d21-20",
+  "doc": 21,
+  "page": 1,
+  "line": 2433,
+  "word": "Das",
+  "alts": [
+   "Die"
+  ],
+  "note": "The first word of the document.",
+  "context": "[Das?] in der Provinz Süd Preußen (teraz zas",
+  "scan": "Oe 1_Bü 14525_0081_b.jpg",
+  "box": [
+   0.01,
+   0.1213,
+   1,
+   0.2669
+  ],
+  "word_box": [
+   0.025,
+   0.1941,
+   0.18,
+   0.2548
+  ]
+ },
+ {
+  "key": "d21-21",
+  "doc": 21,
+  "page": 5,
+  "line": 2541,
+  "word": "prae",
+  "alts": [
+   "pro"
+  ],
+  "note": "\"prae residuo\" or \"pro residuo\".",
+  "context": "die prioritaet prae residuo constituirt",
+  "scan": "Oe 1_Bü 14525_0083_a2.jpg",
+  "box": [
+   0.18,
+   0.1865,
+   1,
+   0.2707
+  ],
+  "word_box": [
+   0.46,
+   0.2226,
+   0.61,
+   0.2557
+  ]
+ },
+ {
+  "key": "d22-23",
+  "doc": 22,
+  "page": 10,
+  "line": 2911,
+  "word": "Tituli",
+  "alts": [
+   "Titulis"
+  ],
+  "note": "The ending of the word.",
+  "context": "1797. eingetragenen Tituli",
+  "scan": "Oe 1_Bü 14525_0090_a1.jpg",
+  "box": [
+   0.15,
+   0.3019,
+   1,
+   0.3854
+  ],
+  "word_box": [
+   0.77,
+   0.3244,
+   0.94,
+   0.3597
+  ]
+ },
+ {
+  "key": "d22-22",
+  "doc": 22,
+  "page": 10,
+  "line": 2926,
+  "word": "District",
+  "alts": [],
+  "note": "It may be \"Koniner Kammer District\".",
+  "context": "Koniner district belegen",
+  "scan": "Oe 1_Bü 14525_0090_a1.jpg",
+  "box": [
+   0,
+   0.7643,
+   0.65,
+   0.8671
+  ],
+  "word_box": [
+   0.21,
+   0.8061,
+   0.4,
+   0.835
+  ]
+ },
+ {
+  "key": "d23-24",
+  "doc": 23,
+  "page": 2,
+  "line": 2972,
+  "word": "Ek",
+  "alts": [
+   "Eck"
+  ],
+  "note": "\"Ekgrenze\": a boundary at a corner.",
+  "context": "enice hat eine Ek[?]grenze mit Grabienice,",
+  "scan": "Oe 1_Bü 14525_0092_a2.jpg",
+  "box": [
+   0.1,
+   0.3177,
+   1,
+   0.4093
+  ],
+  "word_box": [
+   0.43,
+   0.3513,
+   0.53,
+   0.388
+  ]
+ },
+ {
+  "key": "d23-25",
+  "doc": 23,
+  "page": 11,
+  "line": 3199,
+  "word": "180",
+  "alts": [
+   "1803",
+   "1804"
+  ],
+  "note": "The year of the closing date; the page is damaged.",
+  "context": "May 180[?]",
+  "scan": "Oe 1_Bü 14525_0110_a1.jpg",
+  "box": [
+   0.1,
+   0.3361,
+   1,
+   0.4201
+  ],
+  "word_box": [
+   0.31,
+   0.3751,
+   0.405,
+   0.4111
+  ]
+ },
+ {
+  "key": "d24-26",
+  "doc": 24,
+  "page": 1,
+  "line": 3210,
+  "word": "Zurski",
+  "alts": [],
+  "note": "A name in the office note.",
+  "context": "Vollmacht des v. Zurski[?]",
+  "scan": "Oe 1_Bü 14525_0111_b.jpg",
+  "box": [
+   0.3,
+   0.236,
+   0.75,
+   0.3253
+  ],
+  "word_box": [
+   0.575,
+   0.2742,
+   0.7,
+   0.3061
+  ]
+ },
+ {
+  "key": "d24-27",
+  "doc": 24,
+  "page": 1,
+  "line": 3211,
+  "word": "[?]",
+  "alts": [],
+  "note": "The word before \"Justitzraths Melzer\" could not be read.",
+  "context": "[?] Justitzraths Melzer",
+  "scan": "Oe 1_Bü 14525_0111_b.jpg",
+  "box": [
+   0.3,
+   0.2615,
+   0.75,
+   0.3444
+  ],
+  "word_box": [
+   0.345,
+   0.2966,
+   0.43,
+   0.3253
+  ]
+ },
+ {
+  "key": "d24-28",
+  "doc": 24,
+  "page": 1,
+  "line": 3213,
+  "word": "Sub",
+  "alts": [],
+  "note": "An abbreviation that is cut short.",
+  "context": "in Sub[?]",
+  "scan": "Oe 1_Bü 14525_0111_b.jpg",
+  "box": [
+   0.3,
+   0.3061,
+   0.75,
+   0.4018
+  ],
+  "word_box": [
+   0.47,
+   0.3316,
+   0.57,
+   0.3667
+  ]
+ },
+ {
+  "key": "d26-29",
+  "doc": 26,
+  "page": 1,
+  "line": 3383,
+  "word": "v Braunschweig",
+  "alts": [],
+  "note": "A signature.",
+  "context": "v Braunschweig[?]",
+  "scan": "Oe 1_Bü 14525_0117_b.jpg",
+  "box": [
+   0.1,
+   0.6674,
+   1,
+   0.7996
+  ],
+  "word_box": [
+   0.43,
+   0.7125,
+   0.65,
+   0.7876
+  ]
+ },
+ {
+  "key": "d27-30",
+  "doc": 27,
+  "page": 1,
+  "line": 3430,
+  "word": "Grü",
+  "alts": [
+   "Gründen",
+   "Gütern"
+  ],
+  "note": "The end of the word is lost at the edge.",
+  "context": "aus den Betscher Grü[?]",
+  "scan": "Oe 1_Bü 14525_0119_b.jpg",
+  "box": [
+   0,
+   0.9121,
+   0.6,
+   0.9997
+  ],
+  "word_box": [
+   0.23,
+   0.9451,
+   0.37,
+   0.9721
+  ]
+ },
+ {
+  "key": "d30-31",
+  "doc": 30,
+  "page": 1,
+  "line": 3582,
+  "word": "Meuser",
+  "alts": [
+   "Raumer",
+   "Meeser"
+  ],
+  "note": "The signature of the Kalisz government.",
+  "context": "Meuser[?]",
+  "scan": "Oe 1_Bü 14525_0127_b.jpg",
+  "box": [
+   0.1,
+   0.4932,
+   1,
+   0.607
+  ],
+  "word_box": [
+   0.52,
+   0.5343,
+   0.74,
+   0.5754
+  ]
+ },
+ {
+  "key": "d31-32",
+  "doc": 31,
+  "page": 1,
+  "line": 3616,
+  "word": "Meuser",
+  "alts": [
+   "Raumer",
+   "Meeser"
+  ],
+  "note": "The signature of the Kalisz government.",
+  "context": "Meuser[?]",
+  "scan": "Oe 1_Bü 14525_0129_b.jpg",
+  "box": [
+   0.1,
+   0.6036,
+   1,
+   0.7183
+  ],
+  "word_box": [
+   0.47,
+   0.6399,
+   0.67,
+   0.6821
+  ]
+ },
+ {
+  "key": "d35-33",
+  "doc": 35,
+  "page": 1,
+  "line": 3708,
+  "word": "Münling",
+  "alts": [],
+  "note": "A signature.",
+  "context": "Münling[?]",
+  "scan": "Oe 1_Bü 14525_0137_b.jpg",
+  "box": [
+   0.05,
+   0.463,
+   1,
+   0.5758
+  ],
+  "word_box": [
+   0.46,
+   0.5016,
+   0.66,
+   0.558
+  ]
+ },
+ {
+  "key": "d38-34",
+  "doc": 38,
+  "page": 2,
+  "line": 3793,
+  "word": "strum",
+  "alts": [],
+  "note": "In Melzer's postscript.",
+  "context": "strum[?] wir also mit dem Erkentniß sehr zu",
+  "scan": "Oe 1_Bü 14525_0144_a1.jpg",
+  "box": [
+   0.15,
+   0.1631,
+   1,
+   0.2658
+  ],
+  "word_box": [
+   0.22,
+   0.1933,
+   0.32,
+   0.2265
+  ]
+ },
+ {
+  "key": "d41-35",
+  "doc": 41,
+  "page": 2,
+  "line": 3979,
+  "word": "an",
+  "alts": [],
+  "note": "In Hoym's letter.",
+  "context": "Abnahme ihrer Güther noch nicht wissen, wie viel Sie an[?] Competentz",
+  "scan": "Oe 1_Bü 14525_0150_a1.jpg",
+  "box": [
+   0.05,
+   0.0853,
+   1,
+   0.1706
+  ],
+  "word_box": [
+   0.75,
+   0.1169,
+   0.82,
+   0.1453
+  ]
+ },
+ {
+  "key": "d41-36",
+  "doc": 41,
+  "page": 2,
+  "line": 3994,
+  "word": "alterirt",
+  "alts": [],
+  "note": "In Hoym's letter: \"altered\".",
+  "context": "immer alterirt[?] wurde, nicht möglich, und deßhalb geschah die ge¬",
+  "scan": "Oe 1_Bü 14525_0150_a1.jpg",
+  "box": [
+   0.05,
+   0.4549,
+   1,
+   0.5371
+  ],
+  "word_box": [
+   0.2,
+   0.4739,
+   0.37,
+   0.5086
+  ]
+ },
+ {
+  "key": "d41-37",
+  "doc": 41,
+  "page": 3,
+  "line": 4014,
+  "word": "ereignen",
+  "alts": [],
+  "note": "In Hoym's letter.",
+  "context": "aber dieser auch hie und da sich ereignen[?] so wird der Pächter",
+  "scan": "Oe 1_Bü 14525_0150_a2.jpg",
+  "box": [
+   0.05,
+   0.0847,
+   1,
+   0.1693
+  ],
+  "word_box": [
+   0.575,
+   0.1129,
+   0.68,
+   0.1474
+  ]
+ },
+ {
+  "key": "d42-38",
+  "doc": 42,
+  "page": 1,
+  "line": 4071,
+  "word": "Meuser",
+  "alts": [
+   "Raumer",
+   "Meeser"
+  ],
+  "note": "The signature of the Kalisz government.",
+  "context": "Meuser[?]",
+  "scan": "Oe 1_Bü 14525_0151_b.jpg",
+  "box": [
+   0.1,
+   0.5331,
+   0.95,
+   0.6571
+  ],
+  "word_box": [
+   0.45,
+   0.5951,
+   0.7,
+   0.6385
+  ]
+ },
+ {
+  "key": "d43-39",
+  "doc": 43,
+  "page": 1,
+  "line": 4099,
+  "word": "Enger",
+  "alts": [],
+  "note": "A signature.",
+  "context": "Enge[r?]",
+  "scan": "Oe 1_Bü 14525_0152_a2.jpg",
+  "box": [
+   0.05,
+   0.8182,
+   1,
+   0.9387
+  ],
+  "word_box": [
+   0.61,
+   0.8499,
+   0.75,
+   0.8943
+  ]
+ },
+ {
+  "key": "d44-40",
+  "doc": 44,
+  "page": 1,
+  "line": 4128,
+  "word": "Danckelmann",
+  "alts": [],
+  "note": "A signature.",
+  "context": "Danckelmann[?]",
+  "scan": "Oe 1_Bü 14525_0155_b.jpg",
+  "box": [
+   0,
+   0.81,
+   1,
+   0.8947
+  ],
+  "word_box": [
+   0.73,
+   0.8342,
+   0.98,
+   0.8705
+  ]
+ },
+ {
+  "key": "d44-41",
+  "doc": 44,
+  "page": 1,
+  "line": 4132,
+  "word": "Enger",
+  "alts": [],
+  "note": "The same signature as in document 43.",
+  "context": "Enge[r?]",
+  "scan": "Oe 1_Bü 14525_0155_b.jpg",
+  "box": [
+   0.25,
+   0.9007,
+   1,
+   0.9998
+  ],
+  "word_box": [
+   0.8,
+   0.9249,
+   0.97,
+   0.9672
+  ]
+ }
+]

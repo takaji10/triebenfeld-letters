@@ -311,6 +311,12 @@
   docs: 6
   span: "1797–1805"
   letters: [{id: "11", uid: "oe1bu14525-11", url: "/documents/oe1bu14525/11/", unit_label: "Oe 1 Bü 14525"}, {id: "6", uid: "oe1bu14525-6", url: "/documents/oe1bu14525/6/", unit_label: "Oe 1 Bü 14525"}, {id: "28", uid: "oe1bu14525-28", url: "/documents/oe1bu14525/28/", unit_label: "Oe 1 Bü 14525"}, {id: "18", uid: "oe1bu14525-18", url: "/documents/oe1bu14525/18/", unit_label: "Oe 1 Bü 14525"}, {id: "24", uid: "oe1bu14525-24", url: "/documents/oe1bu14525/24/", unit_label: "Oe 1 Bü 14525"}, {id: "1", uid: "oe1u199-1", url: "/documents/oe1u199/1/", unit_label: "HZAN Oe 1 U 199"}]
+- slug: "tarmowo"
+  name: "Tarnowo"
+  count: 6
+  docs: 6
+  span: "1797–1804"
+  letters: [{id: "10", uid: "oe1bu14525-10", url: "/documents/oe1bu14525/10/", unit_label: "Oe 1 Bü 14525"}, {id: "8", uid: "oe1bu14525-8", url: "/documents/oe1bu14525/8/", unit_label: "Oe 1 Bü 14525"}, {id: "9", uid: "oe1bu14525-9", url: "/documents/oe1bu14525/9/", unit_label: "Oe 1 Bü 14525"}, {id: "17", uid: "oe1bu14525-17", url: "/documents/oe1bu14525/17/", unit_label: "Oe 1 Bü 14525"}, {id: "5", uid: "oe1bu14525-5", url: "/documents/oe1bu14525/5/", unit_label: "Oe 1 Bü 14525"}, {id: "22", uid: "oe1bu14525-22", url: "/documents/oe1bu14525/22/", unit_label: "Oe 1 Bü 14525"}]
 - slug: "wrabczynek"
   name: "Wrąbczynek"
   medieval: ["1173: parvum Vronchin", "1377: Parvum Wronczino", "1384: Vronczino (Wrąbczyn or Wrąbczynek)", "1440: Wraczina, Wrączino"]
@@ -318,12 +324,6 @@
   docs: 6
   span: "1173–1440"
   letters: [{id: "1", uid: "kdw-1", url: "/documents/kdw/1/", unit_label: "Kodeks Dyplomatyczny Wielkopolski"}, {id: "4", uid: "app5314550221-4", url: "/documents/app5314550221/4/", unit_label: "APP 53/1455/0/2/21"}, {id: "11", uid: "kdw-11", url: "/documents/kdw/11/", unit_label: "Kodeks Dyplomatyczny Wielkopolski"}, {id: "12", uid: "kdw-12", url: "/documents/kdw/12/", unit_label: "Kodeks Dyplomatyczny Wielkopolski"}, {id: "20", uid: "kdw-20", url: "/documents/kdw/20/", unit_label: "Kodeks Dyplomatyczny Wielkopolski"}, {id: "21", uid: "kdw-21", url: "/documents/kdw/21/", unit_label: "Kodeks Dyplomatyczny Wielkopolski"}]
-- slug: "tarmowo"
-  name: "Tarnowo"
-  count: 5
-  docs: 5
-  span: "1797–1804"
-  letters: [{id: "10", uid: "oe1bu14525-10", url: "/documents/oe1bu14525/10/", unit_label: "Oe 1 Bü 14525"}, {id: "8", uid: "oe1bu14525-8", url: "/documents/oe1bu14525/8/", unit_label: "Oe 1 Bü 14525"}, {id: "9", uid: "oe1bu14525-9", url: "/documents/oe1bu14525/9/", unit_label: "Oe 1 Bü 14525"}, {id: "17", uid: "oe1bu14525-17", url: "/documents/oe1bu14525/17/", unit_label: "Oe 1 Bü 14525"}, {id: "22", uid: "oe1bu14525-22", url: "/documents/oe1bu14525/22/", unit_label: "Oe 1 Bü 14525"}]
 - slug: "dormowo"
   name: "Dormowo"
   count: 4
@@ -347,6 +347,12 @@
   docs: 4
   span: "1261–1779"
   letters: [{id: "4", uid: "kdw-4", url: "/documents/kdw/4/", unit_label: "Kodeks Dyplomatyczny Wielkopolski"}, {id: "6", uid: "kdw-6", url: "/documents/kdw/6/", unit_label: "Kodeks Dyplomatyczny Wielkopolski"}, {id: "11", uid: "app53170koningr117-11", url: "/documents/app53170koningr117/11/", unit_label: "53/17/0/-/Konin Gr.117"}, {id: "12", uid: "app53170koningr117-12", url: "/documents/app53170koningr117/12/", unit_label: "53/17/0/-/Konin Gr.117"}]
+- slug: "szedlemin"
+  name: "Szedlemin"
+  count: 4
+  docs: 4
+  span: "1797–1802"
+  letters: [{id: "11", uid: "oe1bu14525-11", url: "/documents/oe1bu14525/11/", unit_label: "Oe 1 Bü 14525"}, {id: "6", uid: "oe1bu14525-6", url: "/documents/oe1bu14525/6/", unit_label: "Oe 1 Bü 14525"}, {id: "28", uid: "oe1bu14525-28", url: "/documents/oe1bu14525/28/", unit_label: "Oe 1 Bü 14525"}, {id: "18", uid: "oe1bu14525-18", url: "/documents/oe1bu14525/18/", unit_label: "Oe 1 Bü 14525"}]
 - slug: "szetlew"
   name: "Szetlew"
   medieval: ["1240: Szetlevo", "1261: Szethowo", "1280: Szechouo"]
@@ -406,12 +412,6 @@
   docs: 3
   span: "1811"
   letters: [{id: "218", uid: "oe1bu9454-218", url: "/documents/oe1bu9454/218/", unit_label: "HZAN Oe 1 Bü 9454"}, {id: "220", uid: "oe1bu9454-220", url: "/documents/oe1bu9454/220/", unit_label: "HZAN Oe 1 Bü 9454"}, {id: "221", uid: "oe1bu9454-221", url: "/documents/oe1bu9454/221/", unit_label: "HZAN Oe 1 Bü 9454"}]
-- slug: "szedlemin"
-  name: "Szedlemin"
-  count: 3
-  docs: 3
-  span: "1797–1802"
-  letters: [{id: "11", uid: "oe1bu14525-11", url: "/documents/oe1bu14525/11/", unit_label: "Oe 1 Bü 14525"}, {id: "6", uid: "oe1bu14525-6", url: "/documents/oe1bu14525/6/", unit_label: "Oe 1 Bü 14525"}, {id: "28", uid: "oe1bu14525-28", url: "/documents/oe1bu14525/28/", unit_label: "Oe 1 Bü 14525"}]
 - slug: "boronow"
   name: "Boronów (Boronow)"
   count: 2

@@ -2,7 +2,10 @@
    export and import of the answers as a file the editor hands over. */
 (function () {
   'use strict';
-  var KEY = 'todo.answers.v1';
+  /* The to-do page, and the spot sheets under /sheets/, which name their own key and file. */
+  var bar = document.getElementById('todo-bar');
+  var KEY = bar.getAttribute('data-key') || 'todo.answers.v1';
+  var FILE = bar.getAttribute('data-file') || 'todo_answers';
   var cards = Array.prototype.slice.call(document.querySelectorAll('.todo-card'));
   var groups = Array.prototype.slice.call(document.querySelectorAll('.todo-group'));
   var $ = function (id) { return document.getElementById(id); };
@@ -84,7 +87,7 @@
   $('td-export').addEventListener('click', function () {
     var n = Object.keys(ans).length;
     if (!n) { say('Nothing to export yet: no answer is kept in this browser. Answers are kept per browser, so use the browser you answered in.'); return; }
-    var name = 'todo_answers_' + new Date().toISOString().slice(0, 10) + '.json';
+    var name = FILE + '_' + new Date().toISOString().slice(0, 10) + '.json';
     try {
       var blob = new Blob([JSON.stringify(payload(), null, 1)], {type: 'application/json'});
       var a = document.createElement('a');
