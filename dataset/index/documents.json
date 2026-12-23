@@ -22078,80 +22078,6 @@
   "permalink": "/documents/oe1bu9454/29/"
  },
  {
-  "uid": "oe1bu9454-36",
-  "unit": "oe1bu9454",
-  "letter_id": "36",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1808-03-13",
-  "date_precision": "day",
-  "date_source": "signature",
-  "place": "Öhringen[?]",
-  "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
-  "recipient": "von Triebenfeld",
-  "n_pages": 8,
-  "n_lines": 281,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0065_b",
-    "image": "Oe_1_Bu_9454_0065_b-L36_01.jpg"
-   },
-   {
-    "page": 2,
-    "page_id": "0066_a1",
-    "image": "Oe_1_Bu_9454_0066_a1-L36_02.jpg"
-   },
-   {
-    "page": 3,
-    "page_id": "0066_a2",
-    "image": "Oe_1_Bu_9454_0066_a2-L36_03.jpg"
-   },
-   {
-    "page": 4,
-    "page_id": "0067_a",
-    "image": "Oe_1_Bu_9454_0067_a-L36_04.jpg"
-   },
-   {
-    "page": 5,
-    "page_id": "0067_b",
-    "image": "Oe_1_Bu_9454_0067_b-L36_05.jpg"
-   },
-   {
-    "page": 6,
-    "page_id": "0068_a1",
-    "image": "Oe_1_Bu_9454_0068_a1-L36_06.jpg"
-   },
-   {
-    "page": 7,
-    "page_id": "0068_a2",
-    "image": "Oe_1_Bu_9454_0068_a2-L36_07.jpg"
-   },
-   {
-    "page": 8,
-    "page_id": "0069_a",
-    "image": "Oe_1_Bu_9454_0069_a-L36_08.jpg"
-   }
-  ],
-  "uncertainty_count": 11,
-  "has_damage": false,
-  "rough_transcription": true,
-  "mentions": 5,
-  "places_named": 7,
-  "estates": [],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "largely garbled",
-  "title": "letter 36",
-  "path": "documents/oe1bu9454-36.json",
-  "text_path": "text/oe1bu9454-36.txt",
-  "permalink": "/documents/oe1bu9454/36/"
- },
- {
   "uid": "oe1bu9454-30",
   "unit": "oe1bu9454",
   "letter_id": "30",
@@ -22354,7 +22280,7 @@
     "image": "Oe_1_Bu_9454_0060_a2-L33_03.jpg"
    }
   ],
-  "uncertainty_count": 5,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 9,
@@ -22463,6 +22389,80 @@
   "path": "documents/oe1bu9454-35.json",
   "text_path": "text/oe1bu9454-35.txt",
   "permalink": "/documents/oe1bu9454/35/"
+ },
+ {
+  "uid": "oe1bu9454-36",
+  "unit": "oe1bu9454",
+  "letter_id": "36",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1808-05-01",
+  "date_precision": "day",
+  "date_source": "supplied",
+  "place": "Öhringen[?]",
+  "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "von Triebenfeld",
+  "n_pages": 8,
+  "n_lines": 281,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0065_b",
+    "image": "Oe_1_Bu_9454_0065_b-L36_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0066_a1",
+    "image": "Oe_1_Bu_9454_0066_a1-L36_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0066_a2",
+    "image": "Oe_1_Bu_9454_0066_a2-L36_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0067_a",
+    "image": "Oe_1_Bu_9454_0067_a-L36_04.jpg"
+   },
+   {
+    "page": 5,
+    "page_id": "0067_b",
+    "image": "Oe_1_Bu_9454_0067_b-L36_05.jpg"
+   },
+   {
+    "page": 6,
+    "page_id": "0068_a1",
+    "image": "Oe_1_Bu_9454_0068_a1-L36_06.jpg"
+   },
+   {
+    "page": 7,
+    "page_id": "0068_a2",
+    "image": "Oe_1_Bu_9454_0068_a2-L36_07.jpg"
+   },
+   {
+    "page": 8,
+    "page_id": "0069_a",
+    "image": "Oe_1_Bu_9454_0069_a-L36_08.jpg"
+   }
+  ],
+  "uncertainty_count": 8,
+  "has_damage": false,
+  "rough_transcription": true,
+  "mentions": 5,
+  "places_named": 6,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "largely garbled",
+  "title": "letter 36",
+  "path": "documents/oe1bu9454-36.json",
+  "text_path": "text/oe1bu9454-36.txt",
+  "permalink": "/documents/oe1bu9454/36/"
  },
  {
   "uid": "oe1bu9454-37",
@@ -24209,7 +24209,7 @@
     "image": "Oe_1_Bu_9454_0034_b-L21_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": true,
   "mentions": 6,

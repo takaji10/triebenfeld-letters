@@ -182,10 +182,9 @@
 16,923,run,held,short_line+column,0.24,20,84,Wien den 15ten April,1815.
 17,927,break,high,short_line+column,0.04,2,49,17,P[ro]. M[emoria].
 17,928,break,high,short_line,0.35,17,49,P[ro]. M[emoria].,Der General Kleist hat bey seiner Anwesenheit in Kalisz
-17,950,break,high,rubric,0.76,37,49,dem Komornik v Chomanowski untersucht,26. Juni 1812
-17,979,run,review,short_line,0.71,35,49,das Geld ad Sakkam. Überhaupt müßen,den Schlawenschitz und aus der Quette ein gärstiges
-17,1001,break,high,short_line,0.5,26,52,viel endet sonst tragisch.,Jezt bitte ich mir um schnelle Antwort wegen Sobotten¬
-17,1008,break,high,short_line,0.33,17,52,verlohren gesagt.,"Mitt Weigel und Sobottendorff wird, wan Sie das wollen"
+17,950,break,high,rubric,0.78,38,49,dem Komornik v Chomanowski untersuchen,26. Juni 1812
+17,1001,break,high,short_line,0.51,27,53,Spiel endet sonst tragisch.,Jezt bitte ich mir um schnelle Antwort wegen Sobotten¬
+17,1008,break,held,short_line,0.32,17,53,verlohren gehen —,"Mitt Weigel und Sobottendorff wird, wan Sie das wollen"
 18,1022,break,high,short_line+column,0.04,2,45,18,Durchlauchtigster Fürst
 18,1023,break,high,short_line+column,0.51,23,45,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
 18,1024,break,high,short_line,0.58,26,45,Gnädigster Fürst und Herr!,Ich lag in heftigsten Fieber als Ewr Durchlaucht
@@ -231,20 +230,20 @@
 20,1290,break,high,short_line+column,0.34,28,83,Schlawenschitz den 7ten März,1809
 20,1291,break,high,short_line+column,0.05,4,83,1809,wie in Blanquet zu Ho.
 21,1295,break,high,short_line+column,0.03,2,72,21,Gnädigster Fürst und Herr
-21,1296,run,review,short_line,0.35,25,72,Gnädigster Fürst und Herr,Heute Mittag habe ich die Estaffette an die Geuerſter[?] Fürſt geſchic
-21,1299,break,high,short_line,0.25,18,72,es befordern ſoll.,"Eben war Dlugo Lędcki hier — Alles ist, Wenn dann dem es untern linke "
-21,1306,run,review,short_line,0.43,31,72,Aber ich habe noch einen Plan —,"Königl. Constantin den sollen Sie für Ihre mir gegebene Flinten, die C"
-21,1317,run,review,short_line,0.67,48,72,Wäldigewährten mit Jurid: Gefälle p p 6000 rt. —,Aber jezt hohlt noch alles der 7. für alte Reſte — von Johanni ab bin 
+21,1296,run,review,short_line,0.34,25,72,Gnädigster Fürst und Herr,Heute Mittag habe ich die Estaffette an Sie theuerster Fürſt geſchickt
+21,1299,break,high,short_line,0.25,18,72,es befordern ſoll.,"Eben war Dlugo Lędcki hier — Alles ist, Wenn dann dem es unterm linken"
+21,1306,run,review,short_line,0.43,31,72,Aber ich habe noch einen Plan —,"König Constantin den sollen Sie für Ihre mir gegebene Flinten, die Con"
+21,1317,run,review,short_line,0.66,48,72,Wäldigewährten mit Jurid: Gefälle p p 6000 rt. —,Aber jezt hohlt noch alles der T— für alte Reſte — von Johanni ab bin 
 21,1322,break,high,short_line,0.65,47,72,ichs aber mein Credit ist noch zu sehr gelähmt.,Die Urkunde und Geld sehe ich von nun an jeden Augenblick entgegen. — 
-21,1324,break,high,short_line,0.61,44,72,wardt hier darauf ein mit Stenger abzugehen.,Antworten Sie schnell Gnädigster Fürst Ihren Ihnen.
-21,1325,break,high,short_line,0.71,51,72,Antworten Sie schnell Gnädigster Fürst Ihren Ihnen.,laßen Sie doch Lombardini wenigstens
-21,1326,break,high,short_line+column,0.5,36,72,laßen Sie doch Lombardini wenigstens,200 rt. Münze an meine Töchter ein Breslau
-21,1327,break,high,short_line+column,0.58,42,72,200 rt. Münze an meine Töchter ein Breslau,Kontop
+21,1324,break,high,short_line,0.59,43,72,wardt hier darauf um mit Stenger abzugehen.,Antworten Sie schnell Gnädigster Fürst Ihren Ihnen.
+21,1325,break,high,short_line,0.7,51,72,Antworten Sie schnell Gnädigster Fürst Ihren Ihnen.,laßen Sie doch Lombardini wenigstens
+21,1326,break,high,short_line+column,0.5,36,72,laßen Sie doch Lombardini wenigstens,200 rt. Münze an meine Töchter in Breslau
+21,1327,break,high,short_line+column,0.57,41,72,200 rt. Münze an meine Töchter in Breslau,Kontop
 21,1328,break,high,short_line+column,0.08,6,72,Kontop,den 18ten Febr Abends um 11 Uhr geben.
-21,1329,break,high,short_line,0.53,38,72,den 18ten Febr Abends um 11 Uhr geben.,1810.
+21,1329,break,high,short_line,0.52,38,72,den 18ten Febr Abends um 11 Uhr geben.,1810.
 21,1330,break,high,short_line,0.07,5,72,1810.,Wahrhaft treu anhängenden Freund
-21,1331,break,high,short_line+column,0.44,32,72,Wahrhaft treu anhängenden Freund,und unterthänigen der
-21,1332,break,high,short_line+column,0.29,21,72,und unterthänigen der,v Triebenfeld
+21,1331,break,high,short_line+column,0.44,32,72,Wahrhaft treu anhängenden Freund,und unterthänigen Dnr
+21,1332,break,high,short_line+column,0.29,21,72,und unterthänigen Dnr,v Triebenfeld
 22,1336,break,high,short_line+column,0.03,2,61,22,Durchlauchtigſter Fürſt
 22,1337,break,high,short_line+column,0.38,23,61,Durchlauchtigſter Fürſt,Gnädigster Fürst und Herr!
 22,1338,break,high,short_line,0.43,26,61,Gnädigster Fürst und Herr!,Nachdem ich durch eine Mittelmäßige Verpachtung und durch reellen Beis
@@ -461,13 +460,14 @@
 33,2295,break,high,short_line+column,0.03,2,78,33,Durchlauchtigster Fürst
 33,2296,break,high,short_line+column,0.29,23,78,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
 33,2297,run,review,short_line,0.32,25,78,Gnädigster Fürst und Herr,Ewr durchlaucht verherrlichtes Schreiben vom 28ten v. M. erhalte ich s
-33,2299,break,high,short_line,0.68,53,78,"nicht, ob wohl sehr brauch und schwach) zu bewircken.","Der Achtschreiber Kopey ist noch nicht zurük, und aus diesem Grunde hä"
-33,2306,break,high,short_line,0.68,53,78,"in Anspruch genommen, und den wäre ich total ruinirt.",bar durchlaucht und mein brauchen muß jezt sein das Geld zusammen zu s
-33,2360,break,high,short_line,0.66,47,71,gleich darüber der Staat zu Grunde gehen solte.,Ewr Durchlaucht zu sprechen wünsche auch ich sehr sehnlich — Es solte 
-33,2377,run,held,short_line+column,0.21,15,71,Ewr Durchlaucht,treuster Nahrungen verafr[?]
-33,2378,break,high,short_line+column,0.39,28,71,treuster Nahrungen verafr[?],und unterthäniger knecht
+33,2299,break,high,short_line,0.71,55,78,"nicht, ob wohl sehr kranck und schwach) zu beantworten.","Der Assessor Koppy ist noch nicht zurük, und aus diesem Grunde halte i"
+33,2306,break,high,short_line,0.68,53,78,"in Anspruch genommen, und den wäre ich total ruinirt.",Ewr durchlaucht und mein Bemühen muß jezt sein das Geld zusammen zu sc
+33,2360,break,high,short_line,0.66,47,71,gleich darüber der Staat zu Grunde gehen solte.,Ewr Durchlaucht zu sprechen wünschte auch ich sehr sehnlich — Es solte
+33,2377,run,held,short_line+column,0.21,15,71,Ewr Durchlaucht,treuster Anhänger Verehrer
+33,2378,break,high,short_line+column,0.37,26,71,treuster Anhänger Verehrer,und unterthäniger knecht
 33,2379,break,high,rubric+short_line,0.34,24,71,und unterthäniger knecht,v. Triebenfeld
-33,2381,break,held,short_line,0.39,28,71,Berlin den 7ten Aprill 1808.,die alte Fürst S — soll so gesund sind als an[?] die
+33,2381,break,held,short_line,0.39,28,71,Berlin den 7ten Aprill 1808.,die alte Fürst S — soll so gesund sind als wen die
+33,2382,break,high,short_line+column,0.7,50,71,die alte Fürst S — soll so gesund sind als wen die,ewig leben wolte.
 34,2386,break,high,short_line+column,0.02,2,89,34,Durchlauchtigster Fürst
 34,2387,break,high,short_line+column,0.26,23,89,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
 34,2388,run,review,short_line,0.28,25,89,Gnädigster Fürst und Herr,Ew. hochfürstliche Durchlaucht höchstverehrtes Schreiben vom 7 ten der
@@ -493,35 +493,39 @@
 35,2531,run,review,short_line,0.68,51,75,Ich bemerke daß der Zahlungs Termin an von der Laar,"den 14ten May ansteht, und daß es nur noch netto 22 Tage"
 36,2536,run,review,short_line,0.07,2,27,36,Concept Schreibens an des Herrn
 36,2539,run,review,short_line,0.63,17,27,Hochwohlgebohrner,Nichts hat mir seit langer Zeit
+36,2546,run,review,short_line,0.67,18,27,"möglich war, einen",Argwohn auf meine gegen Sie
 36,2558,run,review,short_line,0.63,17,27,wie festgegründet,meine Hochachtung u. Freundsch
-36,2566,break,high,short_line,0.3,8,27,möchten.,Ich sehr erfach: aus
+36,2566,break,high,short_line,0.3,8,27,möchten.,sehe nehml: aus
+36,2567,run,review,short_line,0.56,15,27,sehe nehml: aus,"Ew. p. Zuschrift, daß dieselben"
 36,2578,break,high,short_line,0.52,13,25,anderzusezen.,Es war nehmlich im
 36,2580,run,review,short_line,0.24,6,25,Januar,"1807, daß der Justes Eysach"
-36,2599,break,high,short_line,0.28,7,25,thaten.,"Ausgeſchahe mehrere Wochen,"
+36,2599,break,high,short_line,0.28,7,25,thaten.,"Dies geschahe mehrere Wochen,"
 36,2614,run,review,short_line,0.48,11,23,ergriff ich,"das Hülfsmittel, demselben"
-36,2633,run,review,short_line,0.61,14,23,Ich daher ganz,ruhig mein Geld von den
 36,2641,break,high,short_line,0.59,16,27,Zahlung sistirt.,Meine Verlegenheit wurde
-36,2655,break,high,rubric,0.89,24,27,auch das die Auszahl der,"6,000 Rthl zu ſiſtiren."
-36,2665,break,high,short_line,0.19,5,27,habe.,Als ich nehmlich frey Zuſchft
-36,2677,run,review,short_line,0.68,19,28,seyn es auf mit der,größten Aufopferung alsbalden
-36,2686,run,review,short_line,0.64,18,28,in dem Empfang des,"Schreibens von fir, den Es"
-36,2688,run,review,short_line,0.39,11,28,Ulli. Koppe,nirgends nach be[?]ler a[?]e [?]rath
+36,2655,break,high,rubric,0.93,25,27,auch dort die Auszahl der,"6,000 Rthl zu ſiſtiren."
+36,2665,break,high,short_line,0.19,5,27,habe.,Als ich nehmlich Ew. p Zuschft
+36,2667,run,review,short_line,0.67,18,27,"vom erhielt, worin",dieselben die Zurück Gabe der
+36,2677,run,review,short_line,0.71,20,28,sage es auch mit der,größten Aufopferung alsbalden
+36,2686,run,review,short_line,0.54,15,28,dem Empfang des,Schreibens v. Ew. p den H.
+36,2688,break,high,short_line,0.14,4,28,Ass.,Koppe
+36,2689,break,high,short_line+column,0.18,5,28,Koppe,"schriftl. ersucht,"
 36,2690,run,review,short_line,0.64,18,28,"schriftl. ersucht,",dem J. Eys[enhardt]. ohne Verzug die
-36,2727,break,high,short_line,0.21,6,28,werde.,Dieser Versicherung nun werden Ein
-36,2732,break,high,short_line,0.21,6,28,Ihnen.,den in Dero lezterem Schreiben
-36,2755,break,high,short_line,0.21,6,28,haben.,Aus Ew. verehel. Schreiben
-36,2766,break,high,short_line,0.57,16,28,geschont werden.,"Sehr wünschte ich, daß Euch auf"
-36,2785,run,review,short_line,0.67,24,36,"wissensrath wäre, jemand",anders als mir selbst sage[n]
+36,2727,break,high,short_line,0.22,6,27,werde.,Dieser Versicherung nun werden Ew.
+36,2732,break,high,short_line,0.22,6,27,Ihnen.,den in Dero lezterem Schreiben
+36,2755,break,high,short_line,0.21,6,28,haben.,Aus Ew. p verehrl. Schreiben
+36,2766,break,high,short_line,0.57,16,28,geschont werden.,"Sehr wünschte ich, daß Ew. p auf"
+36,2785,run,review,short_line,0.69,25,36,"wissenswerth wäre, jemand",anders als mir selbst sage[n]
+36,2788,run,review,short_line,0.67,24,36,anderes Mittel als einen,"Besuch v. Ew p. hier bey mir,"
 36,2791,run,review,short_line,0.58,21,36,Umweg verursach würde,da Sie ohnehin über Dresden
-36,2793,run,review,short_line,0.56,20,36,"gerügen, und ersuche",Derselben daher dringendst
-36,2795,break,high,short_line,0.58,21,36,wo nur irgenden mögl.,mir dieses Vergnügen zu
+36,2793,run,review,short_line,0.5,18,36,"gingen[?], ersuche",Dieselben daher dringendst
+36,2795,break,high,short_line,0.53,19,36,wo nur irgend mögl.,mir dieses Vergnügen zu
 36,2796,break,high,short_line+column,0.64,23,36,mir dieses Vergnügen zu,machen. Finden Sie es
 36,2797,run,review,short_line,0.58,21,36,machen. Finden Sie es,"räthlich, dem Hl. Assessor Koppe davon"
-36,2811,break,high,short_line,0.69,25,36,viertl. zu Gebrauch seyn.,"Was ich gestern in Betr des Wildeganes erhielt, sende ich"
-36,2816,break,high,short_line,0.61,22,36,Schütt einleit möchte.,"Mit derselben Bitte erhalten Eine hier, welche Vorschlag waren"
+36,2811,break,high,short_line,0.67,24,36,viell. zu Gebrauch seyn.,"Was ich gestern in Betr des Wildeganes erhielt, sende ich"
+36,2816,break,high,short_line,0.69,25,36,Schritt einleiten möchte.,"Mit derselben Bitte erhalten Ew. p hier, welche Vorschläge mir in"
 36,2820,break,high,short_line,0.67,24,36,bädigſt zukom zu laſſen.,Ew. Hochw.
-36,2821,break,high,short_line,0.28,10,36,Ew. Hochw.,Öhringen 13 März 1808
-36,2822,run,review,short_line,0.58,21,36,Öhringen 13 März 1808,Ihr Hochw. d. H. K[rieges]. R[a]t[h]. v. Tr[iebenfeld].
+36,2821,break,high,short_line,0.28,10,36,Ew. Hochw.,Öhr. 1t May 1808
+36,2822,run,review,short_line,0.44,16,36,Öhr. 1t May 1808,Ihr Hochw. d. H. K[rieges]. R[a]t[h]. v. Tr[iebenfeld].
 37,2826,break,high,short_line+column,0.03,2,78,37,Durchlauchtigſter Fürſt
 37,2827,break,high,short_line+column,0.29,23,78,Durchlauchtigſter Fürſt,Gnädigster Fürst und Herr
 37,2828,run,review,short_line,0.32,25,78,Gnädigster Fürst und Herr,Ewr Durchlaucht gnädiges Schreiben von 23ten Aprill habe ich so eben e

@@ -1,0 +1,113 @@
+# Oe 1 Bü 9454, letter 36: the English, written again in the working session on 2026-12-23 from the text
+# corrected against the scans (the scan check).
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 2
+  en: |-
+    36
+    Draft of a letter to Mr Councillor of War von Triebenfeld.
+
+    Right Honourable Sir,
+
+    Nothing has pained me so much for a long time as your most esteemed letter of the 25th of last month, which I received yesterday, since I was obliged to gather from it that it was possible for you to cast a suspicion on the conduct I have observed towards you, which yet can never be other than good and suited to our friendly relations, and has never at any time been otherwise. May this sincere expression of my feeling serve you as a convincing [uncertain: proof], if any were still needed towards you, how firmly founded my high regard and friendship for you are, and how much I wish that you may view from the only right side what I shall now have the honour to say to you below.
+
+    I see, namely, from your letter that the measures I took concerning the assignment of [uncertain: ...] Rthlr are not at all
+  names:
+  - {de: v. Triebenfeld, en: von Triebenfeld, kind: person}
+  numbers: ['36', '25']
+- page: 2
+  confidence: medium
+  marker_count: 2
+  en: |-
+    regarded by you as I wished and desired this to be for your reassurance, for which reason I find it necessary to set out the particulars to you most clearly.
+
+    It was, namely, in January 1807 that [uncertain: Justes Eysach] arrived here from Berlin and wished to settle with me a debt dating from earlier times. Much as this inconvenienced me anew, I yet had reasons which determined me to do all that was possible to satisfy this man as to his claim. This was done through the mediation of Privy Councillor Mayer, whose old acquaintance Eysenhardt is, and with sacrifices on my part which pained me infinitely.
+
+    This happened several weeks later than the time when I had received from you the known assignment for 6,000 Rthl from [uncertain: Stettin], and since Eysenhardt would
+  names:
+  - {de: Justes Eysach, en: Justes Eysach, kind: person}
+  - {de: Berlin, en: Berlin, kind: place}
+  - {de: Mayer, en: Mayer, kind: person}
+  - {de: Eysenhardt, en: Eysenhardt, kind: person}
+  - {de: v. Stettin, en: Stettin, kind: place}
+  numbers: ['1807', '6000']
+- page: 3
+  confidence: medium
+  marker_count: 0
+  en: |-
+    accept the arrangement mentioned above on no other condition than that I should pay him, who urgently needed the money, the sum of 2,500 Rthl in cash on account of his claim, I took the expedient of making over to him, by cession from me and by endorsement from Privy Councillor Mayer, the assignment received from you, on condition that he should hand me the remaining 3,500 Rthl in cash as soon as the whole 6,000 Rthl had been collected. I did this with all the less hesitation since, as you can now easily convince yourself, I could at that time not yet know the least thing of the stop which you had put on the payment. I therefore supposed quite calmly that I should receive my money sent by J. Eysenhardt, when I received from him first the most
+  names:
+  - {de: Mayer, en: Mayer, kind: person}
+  - {de: J. Eys., en: J. Eysenhardt, kind: person}
+  numbers: ['2500', '3500', '6000']
+- page: 4
+  confidence: medium
+  marker_count: 0
+  en: |-
+    unexpected news that you had stopped the payment that was to be made.
+
+    My embarrassment at this was, I confess to you, great in more than one respect, since on the one hand I very urgently needed the 3,500 Rthl I expected, and on the other I had to foresee that sooner or later I should have to pay in another way the 2,500 Rthl assigned to Eysenhardt. Nevertheless I took the necessary steps in Wrocław too, in order, according to your will, to stop the payment of the 6,000 Rthl there also.
+
+    This is the true course of this affair up to that point, and in order to justify myself fully with you, I now have only to add what further I have done in this matter with regard to your wishes.
+
+    For when I received your letter of ... [the date left blank], in which you wished the often-mentioned assignment to be returned, I at once, having no more eager desire than to show you in everything how much I endeavour to meet your wish,
+  names:
+  - {de: Eys., en: Eysenhardt, kind: person}
+  - {de: Breslau, en: Wrocław, kind: place}
+  numbers: ['3500', '2500', '6000']
+- page: 5
+  confidence: medium
+  marker_count: 1
+  en: |-
+    resolved, I say it, even with the greatest sacrifice, to recover it for you forthwith. And since I still had to draw about as much as the sum assigned to J. Eysenhardt from the monies that had been deposited at the war treasury, I at once, on receiving your letter, requested assessor Koppe in writing to pay J. Eysenhardt without delay the sum of 2,500 Rthl due to him out of this money, to take back in exchange the assignment from you (which H. [uncertain: G. R.] Amelang had in his keeping), and it has been delivered to you.
+
+    Since assessor Koppe has now returned, as letters from Heidelberg, through which he passed, inform me, I may consider my commission to him as carried out and your wish in this as fulfilled. You will now be pleased to convince yourself from the exact account given above that I have done absolutely nothing in this affair that did not bear the stamp of the highest esteem and friendship for you,
+  names:
+  - {de: J. Eys., en: J. Eysenhardt, kind: person}
+  - {de: Koppe, en: Koppe, kind: person}
+  - {de: Amelang, en: Amelang, kind: person}
+  - {de: Heidelburg, en: Heidelberg, kind: place}
+  numbers: ['2500']
+- page: 6
+  confidence: medium
+  marker_count: 1
+  en: |-
+    and that therefore the expressions contained, as you say, in the [uncertain: Mayndl] letter do not come from me, nor was it in any way my intention to represent the matter from the side you have taken it, since I shall on the contrary always be most grateful to you for what you have done for me herein out of friendship.
+
+    You will not now be able to withhold the highest belief from this assurance when I have the honour to tell you here that I am sending you the sum of 3,000 Rthl Courant asked for in your last letter of the 25th of last month; you may believe that I hereby rob myself of almost my last money in order to meet your wishes, and truly it takes the strength of my attachment to you to resolve on this step. I now beg you to arrange the whole matter completely and to let me have news of it as soon as possible.
+  names: []
+  numbers: ['3000', '25']
+- page: 7
+  confidence: medium
+  marker_count: 0
+  en: |-
+    Please be so good as to have the enclosed letter to Amelang delivered to the authority, if I may expect at the same time that the return of the assignment will by now have taken place.
+
+    From your esteemed letter I should almost suppose that you are not on the best of terms with the Minister Freiherr von Stein; I must confess to you frankly that this would pain me very much, since I believe that this gentleman is one of those who ought in any case to be treated with consideration.
+
+    I should very much wish that on your journey to Vienna you might give me the pleasure of visiting me here yourself; it would be most extraordinarily welcome to me, since it is not possible to deal in writing with everything on which I should very much like to hear your advice and have information from you. I would gladly have resolved to send a person I trust to you for this purpose, but what holds me back is only
+  names:
+  - {de: Amelang, en: Amelang, kind: person}
+  - {de: v. Stein, en: von Stein, kind: person}
+  - {de: Wien, en: Vienna, kind: place}
+  numbers: []
+- page: 8
+  confidence: medium
+  marker_count: 4
+  en: |-
+    the thought that you perhaps would not care to tell to anyone but myself everything that would be worth my knowing. I therefore know no other means than a visit from you here with me, which would not cause too great a detour, since you [uncertain: are going] by way of Dresden in any case; I therefore beg you most urgently to give me this pleasure, if it is in any way possible. If you think it advisable to say something of it to assessor Koppe, I beg you to do so. As to the money business I am not idle here, only I can say nothing further about it before 8 to 14 days have passed, because I still lack the [uncertain: necessary] papers, which I expect daily. I beg you only to see to it that the cession of the mortgage can take place at once when this is required, so that the business meets with no hindrance. I have ordered my court factor Hirsch Lazarus to report to you in Berlin, for which reason I wished all the more that you would await his arrival in Berlin, since I believe he may perhaps be of use in my money business, which I very much desire. What I received yesterday concerning Wildegans I send you here in copy, with the request to inform me what is to be done about it, and also so that you may, on this occasion, take whatever step seems useful to you in it. With the same request you receive here the proposals that have been made to me concerning a [uncertain: purchase] from [uncertain: Jeg.], and I beg you very much to let me have your opinion and advice on them as soon as possible.
+
+    Your Honour's
+
+    Öhr. 1 May 1808
+    To Your Right Honourable Mr Councillor of War von Triebenfeld.
+  names:
+  - {de: Dresden, en: Dresden, kind: place}
+  - {de: Koppe, en: Koppe, kind: person}
+  - {de: Hirsch Lazarus, en: Hirsch Lazarus, kind: person}
+  - {de: Berl., en: Berlin, kind: place}
+  - {de: Wildeganes, en: Wildegans, kind: person}
+  - {de: Öhr., en: Öhr., kind: place}
+  - {de: v. Triebenfeld, en: von Triebenfeld, kind: person}
+  numbers: ['8', '14', '1', '1808']

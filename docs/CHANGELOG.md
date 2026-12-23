@@ -10,6 +10,13 @@ A spot sheet of 41 doubtful words at /sheets/oe1bu14525/, linked from the to-do 
 documents 23, 24, 38 and 41, eleven places of the translation and several records brought into line with the
 corrected transcription.
 
+## 2026-12-23: the scan check of Oe 1 Bü 9454 begun, letters 17, 21, 33 and 36
+
+- Four letters that were marked as rough are corrected against the scans and their English made again. The
+  German had lost the sense in many places; letter 17's last line was a complaint of illness that had been
+  read as nonsense, and letter 36, Prince Hohenlohe-Ingelfingen's draft to Triebenfeld, is of 1 May 1808,
+  not 13 March.
+
 ## 2026-12-22 - A letter from Dresden, 1800, naming Prusimski
 
 - New holding `agad13870t06p09` (AGAD 1/387/0/-/t.06 p.09, scans 5 and 6):

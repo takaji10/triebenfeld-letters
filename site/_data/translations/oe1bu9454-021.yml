@@ -4,63 +4,68 @@ segments:
   en: '21
 
 
-    Most gracious Prince and Lord, today at noon I despatched the express courier to the [...] Prince
-    — now I am sending yet another messenger to Lombardini with this letter, and with the request that
-    Lomb: should forward it.
+    Most gracious Prince and Lord
 
 
-    Dlugo Lędcki was just here — everything is, if then it is not right beneath the left little button,
-    in fear and terror — people dread the swiftest arrival of the Russians, and are already seeking Inatangialia
-    from me. How I come by that honour I do not yet. Each since, I brew that along with it for you, my
-    princely patron. In the judgment of every Pole you will recover the Trąbczyn, Kamionna and Brzyce
-    estates — on that, good Prince, I stake my life for you. But I have yet another plan — Royal Constantin,
-    him you shall have for the muskets you gave me; Constantin perhaps has the principality of Lowicz
-    — and Talleyrand is to be cultivated. Dorothechen would gladly be rid of it; what do you think — could
-    her August not still take her after all? Your estates, with which I border, are very considerable,
-    and in Poland we sought the chief compensation — the old goat is still whoring in Paris, but she will
-    come back — Much, much, very much must be done now. Write to me quickly, noble upright princely friend,
-    with your opinion. But send some money for a short while yet, so that I may bribe and work, for today
-    I am poor as a beggar-dog — Richter has just pawned his watch so that I may feed the people. Konotop
-    and Świniary I have leased out for 14,000 Rthl. a year, the Wäldigewährten with judicial dues etc.
-    6,000 Rthl. — But now the 7. carries off everything for old arrears — from Midsummer on I shall again
-    be a well-to-do man — In the meantime, however, unspeakably much more must nevertheless be done for
-    you, my Prince, than for myself, and for the meeting of the costs do you find the means, for otherwise,
-    God punish me, nothing will happen. Had I it, I would give it, but my credit is still too much crippled.
+    Today at noon I despatched the express courier to you, dearest Prince — now I am sending yet another
+    messenger to Lombardini with this letter, and with the request that Lomb: should forward it.
 
 
-    The document and money I look for from now on at every moment. — Honrichs is waiting here upon it
-    to depart with Stenger.
+    Dlugo Lędcki was just here — everyone for whom things are not right beneath the left buttonhole is
+    in fear and terror — people dread the swiftest arrival of the Russians, and are already presenting
+    petitions to me. How I come by that honour I do not yet know. Be that as it may, I shall use it for
+    you, my princely patron, too. In the judgment of every Pole you will recover the Trąbczyn, Kamionna
+    and Brzyce estates — on that, good Prince, I stake my life for you.
 
 
-    Answer quickly, most gracious Prince, your own.
+    But I have yet another plan —
+
+
+    King Constantine, him you shall have, for the muskets you gave me, which Constantine has; perhaps
+    have the principality of Łowicz — and Talleyrand is to be [uncertain: cultivated].
+
+
+    Dorothechen would gladly be free; what do you think — could Prince August not still take her? Your
+    estates, on which I border, are very considerable, and in Poland we should seek the chief compensation
+    — the old goat is still whoring in Paris, but she is coming back — Much, much, very much can be done
+    now. Write to me quickly, noble upright princely friend, with your opinion. But send some money again
+    for a short while, so that I may bribe and work, for today I am as poor as a beggar-dog — Richter
+    has just pawned his watch so that I may feed the people. Konotop and Świniary I have at last leased
+    out for 14,000 Rthl a year, the [uncertain: Wäldigewährten] with judicial dues etc. 6,000 Rthl —
+
+
+    But now the D— still takes it all for old arrears — from Midsummer on I shall again be a well-to-do
+    man — In the meantime, however, terribly much, and yet more, must be done for you, my Prince, than
+    for me, and for meeting the costs you must find a means, for otherwise, God punish me, nothing will
+    happen. Had I it, I would give it, but my credit is still too much crippled.
+
+
+    The document and the money I now look for at every moment. — Honrichs is waiting here for it to depart
+    with Stenger.
+
+
+    Answer quickly, most gracious Prince,
 
 
     Do let Lombardini give at least
 
 
-    200 Rthl. in coin to my daughters in Wrocław.
+    200 Rthl in coin to my daughters in Wrocław.
 
 
     Konotop,
 
-
     the 18th of February, in the evening at 11 o''clock.
-
 
     1810.
 
 
-    Truly and faithfully devoted friend
+    your truly and faithfully devoted friend
 
-
-    and humble and obedient servant
-
+    and humble servant
 
     von Triebenfeld'
   names:
-  - de: Genuenſter Fürſt
-    en: Genuenſter Fürſt
-    kind: other
   - de: Lombardini
     en: Lombardini
     kind: person
@@ -80,16 +85,16 @@ segments:
     en: Kamionna
     kind: place
   - de: Brzyzer
-    en: Brzyzer
+    en: Brzyce
     kind: place
-  - de: Königl. Constantin
-    en: Royal Constantin
+  - de: König Constantin
+    en: King Constantine
     kind: person
   - de: Constantin
-    en: Constantin
+    en: Constantine
     kind: person
   - de: Lowicz
-    en: Lowicz
+    en: Łowicz
     kind: place
   - de: Talleyrand
     en: Talleyrand
@@ -97,15 +102,12 @@ segments:
   - de: Dorothechen
     en: Dorothechen
     kind: person
-  - de: August
-    en: August
+  - de: Pr August
+    en: Prince August
     kind: person
   - de: Pohlen
     en: Poland
     kind: place
-  - de: Pohlen (jedes Pohlen)
-    en: Pole
-    kind: other
   - de: Paris
     en: Paris
     kind: place
@@ -118,12 +120,6 @@ segments:
   - de: Schweinern
     en: Świniary
     kind: place
-  - de: Wäldigewährten
-    en: Wäldigewährten
-    kind: other
-  - de: Johanni
-    en: Midsummer
-    kind: other
   - de: Honrichs
     en: Honrichs
     kind: person
@@ -134,14 +130,13 @@ segments:
     en: Wrocław
     kind: place
   - de: v Triebenfeld
-    en: v Triebenfeld
+    en: von Triebenfeld
     kind: person
   numbers:
   - '21'
   - '14000'
   - '6000'
-  - '7.'
   - '200'
-  - 18ten
+  - '18'
   - '11'
   - '1810'

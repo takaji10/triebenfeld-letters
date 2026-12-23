@@ -470,3 +470,20 @@ The editor read the four places on a spot sheet with crops from the archive's sc
 as the editor's transcription had them, against the two readers of 2026-11-22 ("Königs:", "Kisten"); letter
 303 "Dem p Über" is confirmed; letter 21 reads "an die Geuerſter[?] Fürſt", the editor unsure. The English
 follows: "Königl. [as written]", "the [...] go off". `intake/scripts/four_words_2026_12_02.py`.
+
+## The scan check (begun 2026-12-23)
+
+The method is in `docs/SCAN_CHECK_PLAN.md`: two Sonnet readers for every page (one with the transcription,
+one without), every difference settled by Claude on the image; the corrections are rows of
+`transcription_decisions.csv`. The German summaries are left as they are (the editor: "skip the German").
+The letters marked rough go first.
+
+- **Done:** letters 17, 21, 33 and 36, each corrected, its English made again
+  (`intake/translation/doc<N>.yml`) and its English summary checked.
+- **Letter 36** is dated 1 May 1808, not 13 March: the dateline reads "Öhr. 1t May 1808" and a later pencil
+  note on its first page "d. 1. Mai 1808" (`rulings.yml`).
+- **Letter 21:** "an Sie theuerster Fürst" replaces "an die Geuerſter[?] Fürſt", which the editor had let
+  stand unsure on 2026-12-02 (to-do t946).
+- **Doubtful, for the spot sheet:** 17 "lassen halten"; 21 "Kaemener und Brzyzer Güter", "Wäldigewährten";
+  33 the word written above "die Hypotheque"; 36 "Justes Eysach", "v. Stettin aus", "Mayndl. Schreiben",
+  "Kaufs v. Jeg.", the figure before "Rthlr" on page 1.
