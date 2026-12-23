@@ -1,7 +1,7 @@
 ﻿letter,page,line,next_line,mark,head,tail,joined,decision,confidence,reason,crosses_page,joined_corpus,joined_dwds,head_corpus,head_dwds,tail_corpus,tail_dwds,context
 1,1,64,65,¬,De,positum,Depositum,join,high,"joined form attested in DWDS (1,701 hits)",False,0,1701,22,,1,,"und alle hinter sich habende Summen ad De¬ || positum geben, dahin weiset der Bericht de"
 2,1,122,123,¬,Ver,ſtand,Verſtand,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,18,,alten wollen haben lähmt mir Sinn und Ver¬ || ſtand; ich habe ſeit der Zeit 7 Briefe von
-2,1,126,127,¬,Stäge,mann,Stägemann,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,271,,"gt, daß ich an den geh. Staats rath Stäge¬ || mann auf gleiche Weiſe ein dancksagungs Sc"
+2,1,126,127,¬,Stäge,mann,Stägemann,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,269,,"gt, daß ich an den geh. Staats rath Stäge¬ || mann auf gleiche Weiſe ein dancksagungs Sc"
 2,3,181,182,¬,ge,gebene,gegebene,join,high,joined form occurs elsewhere in this corpus,False,18,,13,,1,,hts zu höhren. Und die Ewr Durchlaucht ge¬ || gebene Nachrichten wegen Sachsen und Pohle
 4,1,308,309,¬,Ver,mögen,Vermögen,join,high,joined form occurs elsewhere in this corpus,False,29,,2,,14,,ena hat 3 Millionen Francken aus ſein Ver¬ || mögen dazu zu zahlen versprochen — Man gla
 4,1,319,320,¬,Phi,lipsborn,Philipsborn,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,1,,0,,1,,"aus dem Hschen Bureau Barbe, Heym und Phi¬ || lipsborn etliche Kistchen Glaß in Prag lie"
@@ -11,8 +11,8 @@
 6,2,438,439,¬,Gelegen,heit,Gelegenheit,join,high,joined form occurs elsewhere in this corpus,False,19,,11,,10,,"sen Tempel des Vergnügens bis sie Gelegen¬ || heit fanden, in Innern zu Blicken und das "
 6,2,441,442,¬,Denuntia,tion,Denuntiation,join,high,head is not a word on its own,False,0,104,0,0,6,,"r Curischen Erben, in Form einer Denuntia¬ || tion erfolgte, wo diese anzeigten, daß Cos"
 7,1,494,495,¬,ge,wiß,gewiß,join,high,joined form occurs elsewhere in this corpus,False,88,,13,,1,,"eits mein dritter Brief, und ich würde ge¬ || wiß meine Dreistigkeit nicht so weit treib"
-7,2,501,502,¬,wer,den,werden,join,high,joined form occurs elsewhere in this corpus,False,900,,33,,2784,,dliche Beschreibung meine Lage bekant wer¬ || den zu lassen. Ich wage es nicht mehr Eur 
-10,1,575,576,¬,Stäge,mann,Stägemann,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,271,,n nicht ohne Erfolg bleiben — H. p. Stäge¬ || mann hat zwar noch keinen Vortrag gemacht 
+7,2,501,502,¬,wer,den,werden,join,high,joined form occurs elsewhere in this corpus,False,902,,33,,2789,,dliche Beschreibung meine Lage bekant wer¬ || den zu lassen. Ich wage es nicht mehr Eur 
+10,1,575,576,¬,Stäge,mann,Stägemann,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,269,,n nicht ohne Erfolg bleiben — H. p. Stäge¬ || mann hat zwar noch keinen Vortrag gemacht 
 10,2,606,607,¬,sus,pendiren,suspendiren,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,oziren — ich muß darüber mein Urtheil sus¬ || pendiren. Beigehenden Brief geruhen Ewr Du
 11,2,676,677,¬,Tage,löhner,Tagelöhner,join,high,joined form occurs elsewhere in this corpus,False,1,,118,,1,," theuer, ich lebe schlechter als ein Tage¬ || löhner. Sie können doch unmöglich wollen, "
 12,1,702,703,¬,Schnur,bart,Schnurbart,split,high,joined form unattested; both halves are real words,False,0,723,1,194282,1,285955,en Herren — obgleich er jezt einen Schnur¬ || bart trägt — wegen den von ihm gegebenen R
@@ -30,11 +30,11 @@
 17,3,980,981,¬,herrlei,sagen,herrleisagen,join,high,head is not a word on its own,False,0,0,0,0,103,,"mer aufgerieben, und solche junge herrlei¬ || sagen in Berlin ich bereichere mich hier u"
 17,4,1005,1006,¬,Sobotten,dorff,Sobottendorff,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,3,,"ch mir um schnelle Antwort wegen Sobotten¬ || dorff, wegen Weigel und wegen die Invalide"
 18,2,1061,1062,¬,durch,laucht,durchlaucht,join,high,joined form occurs elsewhere in this corpus,False,1529,,519,,41,,"n nach dem Rathe des Comorniks, Ewr durch¬ || laucht erklären."
-19,1,1126,1127,¬,murr,Es,murrEs,split,high,joined form unattested; both halves are real words,False,0,0,0,34895,1327,0,ie frey und kein Creditor darf nicht murr¬ || Es ist ein großer Pacht aber woher soll de
+19,1,1126,1127,¬,murr,Es,murrEs,split,high,joined form unattested; both halves are real words,False,0,0,0,34895,1326,0,ie frey und kein Creditor darf nicht murr¬ || Es ist ein großer Pacht aber woher soll de
 19,3,1177,1178,¬,vorge,ſchrieben,vorgeſchrieben,join,high,joined form occurs elsewhere in this corpus,False,3,,1,,6,,ein anderes Instrument als ich vorge¬ || ſchrieben habe — den ſonſt fährt alles zum
 19,4,1188,1189,¬,verheu,rathet,verheurathet,join,high,head is not a word on its own,False,0,33,0,6,1,,verwebt und so zu sagen verheu¬ || rathet wir müßen absolut nun schon
 20,1,1234,1235,¬,bewerk,stelligen,bewerkstelligen,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,," aber muß ich, wan Ewer dies nicht bewerk¬ || stelligen, wie ein Vogel auf dem Dache leb"
-20,2,1241,1242,¬,Be,sizzungen,Besizzungen,join,high,joined form occurs elsewhere in this corpus,False,3,,1,,1,,"chlaucht in Ansehung Ihrer Pohlnischen Be¬ || sizzungen einige Ruhe gewähren wird, und z"
+20,2,1241,1242,¬,Be,sizzungen,Besizzungen,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,"chlaucht in Ansehung Ihrer Pohlnischen Be¬ || sizzungen einige Ruhe gewähren wird, und z"
 20,2,1249,1250,¬,Zago,rower,Zagorower,join,high,joined form occurs elsewhere in this corpus,False,50,,1,,2,,t für mich angewiesene Summa aus die Zago¬ || rower Güter zurück und den sind die 1000 C
 20,3,1277,1278,¬,Capi,tal,Capital,join,high,joined form occurs elsewhere in this corpus,False,70,,1,,5,,ebenfeld hat Ewr darauf 2260 rt. von Capi¬ || tal und 153 rt. Zinsen bereits zurück geza
 21,1,1313,1314,-,Haupt,Ersaz,HauptErsaz,split,high,joined form unattested; both halves are real words,False,0,0,33,311581,6,14,tlich und in Pohlen ſuchten wir den Haupt- || Ersaz — die alte Ziege hurt noch im Paris 
@@ -48,9 +48,9 @@
 24,1,1584,1585,¬,gänz,lich,gänzlich,join,high,joined form occurs elsewhere in this corpus,False,29,,0,,13,," zu bringen, und mein Schulden Wesen gänz¬ || lich zu arangiren. Es kommt indes darauf a"
 24,1,1585,1586,¬,mög,lich,möglich,join,high,joined form occurs elsewhere in this corpus,False,81,,1,,13,,"giren. Es kommt indes darauf an ob es mög¬ || lich ist, eine Summa von 400000 rt, nehmli"
 24,1,1594,1595,¬,Ge,schäft,Geschäft,join,high,joined form occurs elsewhere in this corpus,False,38,,13,,2,,oren ersuche ich ergebenst sich dieses Ge¬ || schäft zu unterziehen und bey Ihrer großen
-24,1,1601,1602,¬,An,stand,Anstand,join,high,joined form occurs elsewhere in this corpus,False,5,,1005,,18,, 5 pCt. sobald die Sache versteht ohne An¬ || stand auszuzahlen
+24,1,1601,1602,¬,An,stand,Anstand,join,high,joined form occurs elsewhere in this corpus,False,5,,1004,,18,, 5 pCt. sobald die Sache versteht ohne An¬ || stand auszuzahlen
 24,3,1648,1649,¬,ausge,mittelt,ausgemittelt,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,1,,ission geprüft und folgendergestalt ausge¬ || mittelt.
-25,1,1693,1694,¬,aran,girt,arangirt,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,1,,"he ist nun zwar abgemacht und völlig aran¬ || girt; Indes war der König, so sehr ich auc"
+25,1,1693,1694,¬,aran,girt,arangirt,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,1,,"he ist nun zwar abgemacht und völlig aran¬ || girt; Indes war der König, so sehr ich auc"
 25,2,1719,1720,¬,einge,löset,eingelöset,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,, Hypotheque von 250000 rt besonders einge¬ || löset und Cassirt werden
 25,2,1723,1724,¬,et,was,etwas,join,high,joined form occurs elsewhere in this corpus,False,97,,8,,612,,"ht es bey dem Kriegerischen Ereignißen et¬ || was Langsam, inzwischen schreibt mir geste"
 26,2,1774,1775,¬,Schweiner,sche,Schweinersche,join,high,joined form occurs elsewhere in this corpus,False,3,,2,,6,,"ehen müßen, daß er mir auf eine Schweiner¬ || sche Hypotheque von 20000 rt Geld giebt. G"
@@ -59,41 +59,41 @@
 28,1,1875,1876,¬,Appella,tions,Appellations,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,2,,"durch einen Commissarium des Appella¬ || tions Gerichts zu Kalisch, nehmlich den"
 28,1,1877,1878,¬,abge,nommen,abgenommen,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,4,,"Appellations Richter v Lipski abge¬ || nommen, und dem General Mandatario"
 28,1,1879,1880,¬,Pru,simska,Prusimska,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,1,,der Frau v Dąbska gebohrnen v Pru¬ || simska Canonico v Jezierski über¬
-28,1,1880,1881,¬,über,geben,übergeben,join,high,joined form occurs elsewhere in this corpus,False,22,,305,,198,,simska Canonico v Jezierski über¬ || geben sind.
+28,1,1880,1881,¬,über,geben,übergeben,join,high,joined form occurs elsewhere in this corpus,False,22,,305,,199,,simska Canonico v Jezierski über¬ || geben sind.
 28,1,1885,1886,¬,kön,nen,können,join,high,joined form occurs elsewhere in this corpus,False,321,,1,,6,,"ich habe dabey nichts weiter thun kön¬ || nen, als daß ich gegen die Abnahme"
 28,1,1887,1888,¬,pro,testirte,protestirte,join,held,joined form unattested; both halves are real words,False,0,11,42,11507756,1,0,"durch ein eingereichtes Vorstellen pro¬ || testirte und mich darauf berief, daß"
 28,1,1889,1890,¬,Jnn,halt,Jnnhalt,join,high,head is not a word on its own,False,0,0,0,94,6,,diese Handlung gegen den klaren Jnn¬ || halt des Tilsiter Friedens laufe
 28,2,1892,1893,¬,Ma,jestät,Majestät,join,high,joined form occurs elsewhere in this corpus,False,85,,1,,3,,nach welchem alle Verpflichtungen Sr Ma¬ || jestät des Königs von Preußen auf recht
 28,2,1900,1901,¬,Pro,testation,Protestation,join,high,joined form occurs elsewhere in this corpus,False,4,,42,,1,,zt habe ich Ew Durchlaucht durch eine Pro¬ || testation alle übrigen Rechte an diese
-28,2,1904,1905,¬,be,sten,besten,join,high,joined form occurs elsewhere in this corpus,False,36,,1,,10,,". Hochfürstliche Durchlaucht werden am be¬ || sten wißen was jezt zu thun ist, denn bey"
+28,2,1904,1905,¬,be,sten,besten,join,high,joined form occurs elsewhere in this corpus,False,36,,0,,10,,". Hochfürstliche Durchlaucht werden am be¬ || sten wißen was jezt zu thun ist, denn bey"
 28,2,1907,1908,¬,Mit,gliedern,Mitgliedern,join,high,"joined form attested in DWDS (12,034,956 hits)",False,0,12034956,1445,,2,," wohl nichts auszurichten, da einigen Mit¬ || gliedern Güther confiscirt sind, also"
 28,2,1910,1911,¬,Durch,laucht,Durchlaucht,join,high,joined form occurs elsewhere in this corpus,False,1529,,519,,41,,Demnächst sind Ew. Hochfürstliche Durch¬ || laucht wieder in 2. Prozeße verwickelt
 28,2,1913,1914,¬,Iwan,ski,Iwanski,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,In dem ersten fordert der Probst Iwan¬ || ski und Kuchary den Decem von Swię¬
 28,2,1914,1915,¬,Swię,cie,Swięcie,join,high,head is not a word on its own,False,0,0,0,0,2,,"ski und Kuchary den Decem von Swię¬ || cie, welchen Prozeß er zu Preußischer"
 28,3,1919,1920,¬,Mar,tin,Martin,join,high,joined form occurs elsewhere in this corpus,False,1,,4,,4,,m zweiten Prozeße fordert der Pächter Mar¬ || tin v. Otocki als Cessionarius des Constan
 28,3,1924,1925,¬,Entschädi,gung,Entschädigung,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,4,,"Pacht Contract, circa 7000 rtl. Entschädi¬ || gung, weil derselbe nicht erfüllt worden."
-28,3,1926,1927,¬,die,serhalb,dieserhalb,join,high,joined form occurs elsewhere in this corpus,False,1,,4570,,2,,l ich in Erfahrung bringen können ist die¬ || serhalb in Breslau ein gerichtlicher Vergl
-28,3,1937,1938,¬,Je,manden,Jemanden,join,high,joined form occurs elsewhere in this corpus,False,17,,28,,1,,"Durchlaucht in diesen Sachen Vollmacht Je¬ || manden zu ertheilen geruheten, ich wür¬"
-28,3,1938,1939,¬,wür,de,würde,join,high,joined form occurs elsewhere in this corpus,False,325,,1,,22,,"manden zu ertheilen geruheten, ich wür¬ || de allenfalls dem Mandatario assistiren"
+28,3,1926,1927,¬,die,serhalb,dieserhalb,join,high,joined form occurs elsewhere in this corpus,False,1,,4571,,2,,l ich in Erfahrung bringen können ist die¬ || serhalb in Breslau ein gerichtlicher Vergl
+28,3,1937,1938,¬,Je,manden,Jemanden,join,high,joined form occurs elsewhere in this corpus,False,17,,29,,1,,"Durchlaucht in diesen Sachen Vollmacht Je¬ || manden zu ertheilen geruheten, ich wür¬"
+28,3,1938,1939,¬,wür,de,würde,join,high,joined form occurs elsewhere in this corpus,False,324,,1,,22,,"manden zu ertheilen geruheten, ich wür¬ || de allenfalls dem Mandatario assistiren"
 29,1,1960,1961,¬,unter,stehe,unterstehe,join,high,"joined form attested in DWDS (125,623 hits)",False,0,125623,132,,17,,"n wieder in Breslau seyn werden, so unter¬ || stehe mich hiermit gehorsamst zu bitten, o"
 30,1,1986,1987,¬,Bewa,chung,Bewachung,join,high,"joined form attested in DWDS (38,642 hits)",False,0,38642,0,,2,," wenn ich nicht unter Franz-strenger Bewa¬ || chung arretirt gewesen wäre. Ein Schiksal,"
 30,1,1987,1988,¬,ver,dient,verdient,join,high,joined form occurs elsewhere in this corpus,False,8,,2,,5,,"wesen wäre. Ein Schiksal, was ich nie ver¬ || dient habe, und was meine bürgerliche Exis"
 30,1,1996,1997,¬,Bevollmäch,tigter,Bevollmächtigter,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,1,,"n sollten, bis ich als General Bevollmäch¬ || tigter des Herrn Fürsten zu Hohenlohe, säm"
-30,1,2000,2001,¬,bey,nahe,beynahe,join,high,joined form occurs elsewhere in this corpus,False,2,,449,,19,,hande über diesen Vorfall hätten mich bey¬ || nahe zu den verzweifelsten Entschluß gebra
+30,1,2000,2001,¬,bey,nahe,beynahe,join,high,joined form occurs elsewhere in this corpus,False,2,,448,,19,,hande über diesen Vorfall hätten mich bey¬ || nahe zu den verzweifelsten Entschluß gebra
 30,1,2001,2002,¬,rük,ständigen,rükständigen,join,high,joined form occurs elsewhere in this corpus,False,7,,3,,2,,"erzweifelsten Entschluß gebracht, die rük¬ || ständigen Zinsen betrugen von 2 Jahren 500"
 30,1,2006,2007,¬,Schuld,ner,Schuldner,join,high,joined form occurs elsewhere in this corpus,False,4,,69,,4,," allen Juristen, daß ich nicht der Schuld¬ || ner sey. Ich zeigte das gerichtliche Instr"
 30,3,2054,2055,¬,Ge,währung,Gewährung,join,high,"joined form attested in DWDS (198,692 hits)",False,0,198692,13,,1,,"zuverſichtlichen Hofnung ſehr baldiger Ge¬ || währung, meiner überaus dringenden Bitte"
 31,1,2080,2081,¬,ver,pfändete,verpfändete,join,high,joined form occurs elsewhere in this corpus,False,2,,2,,1,,"mir dadurch helfen kan, indem ich die ver¬ || pfändete Hypotheque von 10000 rt zurück er"
 31,2,2112,2113,¬,Ge,neral,General,join,high,joined form occurs elsewhere in this corpus,False,112,,13,,3,, den Honrichs und fordern lezteren die Ge¬ || neral Vollmacht sogleich mit dem Bemerken 
-31,3,2137,2138,¬,be,durf,bedurf,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,35,1,105863,1,177,daß es nur der Cedirung der Hypotheque be¬ || durf und daß es sehr leicht hierin zu hand
-31,3,2160,2161,¬,da,rauf,darauf,join,high,joined form occurs elsewhere in this corpus,False,126,,451,,5,,Schein — wie mir dünckt hat Glenck da¬ || rauf den Haucht und Consorten eintragen
+31,3,2137,2138,¬,be,durf,bedurf,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,35,0,105863,1,177,daß es nur der Cedirung der Hypotheque be¬ || durf und daß es sehr leicht hierin zu hand
+31,3,2160,2161,¬,da,rauf,darauf,join,high,joined form occurs elsewhere in this corpus,False,125,,450,,5,,Schein — wie mir dünckt hat Glenck da¬ || rauf den Haucht und Consorten eintragen
 31,4,2169,2170,¬,Gnä,digster,Gnädigster,join,high,joined form occurs elsewhere in this corpus,False,265,,0,,2,,"icht behinderlich sein, Genug wan Sie Gnä¬ || digster Fürst und Herr eilig 150000 rt in "
 31,4,2176,2177,¬,Nach,richt,Nachricht,join,high,joined form occurs elsewhere in this corpus,False,77,,868,,4,,"erzigen und mir so eilig als möglich Nach¬ || richt zu geben, auch nach Trąbczyn und Pei"
 32,1,2199,2200,¬,Schrei,ben,Schreiben,join,high,joined form occurs elsewhere in this corpus,False,330,,0,,9,,liche Durchlaucht höchst verehrtes Schrei¬ || ben vom 23. v. M. erwiedere ich ganz gehor
-32,1,2203,2204,¬,die,ser,dieser,join,high,joined form occurs elsewhere in this corpus,False,281,,4570,,2,,chon seit 2 Jahren erhalten haben. In die¬ || ser sind nur die Trąbcziner Revenuen in Ab
+32,1,2203,2204,¬,die,ser,dieser,join,high,joined form occurs elsewhere in this corpus,False,282,,4571,,2,,chon seit 2 Jahren erhalten haben. In die¬ || ser sind nur die Trąbcziner Revenuen in Ab
 32,1,2226,2227,¬,Hypo,thequen,Hypothequen,join,high,joined form occurs elsewhere in this corpus,False,15,,0,,1,,"en auf die beträchtliche Güther laut Hypo¬ || thequen Schein, und Gerichtliche Instrumen"
 32,1,2232,2233,¬,über,nommen,übernommen,join,high,joined form occurs elsewhere in this corpus,False,10,,305,,4,,aliden Casse so der Jude Oppenheimer über¬ || nommen und nicht bezalt hat. 50000 rt
-32,2,2246,2247,¬,Invali,den,Invaliden,join,high,joined form occurs elsewhere in this corpus,False,100,,0,,2784,,der Jude weder die 50000 rt an der Invali¬ || den Casse noch weniger die Zinsen bezalt h
+32,2,2246,2247,¬,Invali,den,Invaliden,join,high,joined form occurs elsewhere in this corpus,False,100,,0,,2789,,der Jude weder die 50000 rt an der Invali¬ || den Casse noch weniger die Zinsen bezalt h
 32,2,2248,2249,¬,Durch,laucht,Durchlaucht,join,high,joined form occurs elsewhere in this corpus,False,1529,,519,,41,,"es fallen die 11,200 rt weg und Ewr Durch¬ || laucht zu gute."
 32,2,2256,2257,-,Hypothequen,Scheine,HypothequenScheine,split,high,joined form unattested; both halves are real words,False,0,0,15,0,11,412364,bogenen Gerichtl: attestirten Hypothequen- || Scheine besagen zwar im Anfang noch die Ca
 32,2,2267,2268,¬,Durch,laucht,Durchlaucht,join,high,joined form occurs elsewhere in this corpus,False,1529,,519,,41,,lten können — weil sie jezt mit Ew. Durch¬ || laucht selbst sich in Correspondenz gesezt
@@ -102,8 +102,8 @@
 32,3,2283,2284,¬,Hy,potheque,Hypotheque,join,high,joined form occurs elsewhere in this corpus,False,56,,0,,2,,"nd ein Capital von 200000. rt. auf die Hy¬ || potheque aus Holland, durch ein paar sich "
 32,3,2287,2288,¬,allerbal,digste,allerbaldigste,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,"iehen so geruhen Sie mir auf das allerbal¬ || digste zu Schreiben, damit ich mich hier n"
 32,3,2289,2290,¬,Ver,ehrung,Verehrung,join,high,joined form occurs elsewhere in this corpus,False,31,,2,,3,,rdru's mache. Mit der unbegränzsteten Ver¬ || ehrung und der tiefsten Hochachtung verhar
-33,1,2306,2307,¬,gera,des,gerades,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,734,,rwundet. Ich hoffe das Geld auf mein gera¬ || des Angesicht zu erhalten. Nur bitte ich E
-33,1,2307,2308,¬,so,gleich,sogleich,join,high,joined form occurs elsewhere in this corpus,False,111,,1510,,133,,"ch Ewr Durchlaucht die Banko Anweisung so¬ || gleich von Eysenhardt zurük zu fordern, ic"
+33,1,2306,2307,¬,gera,des,gerades,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,735,,rwundet. Ich hoffe das Geld auf mein gera¬ || des Angesicht zu erhalten. Nur bitte ich E
+33,1,2307,2308,¬,so,gleich,sogleich,join,high,joined form occurs elsewhere in this corpus,False,111,,1511,,133,,"ch Ewr Durchlaucht die Banko Anweisung so¬ || gleich von Eysenhardt zurük zu fordern, ic"
 33,1,2319,2320,¬,ge,sezlich,gesezlich,join,high,joined form occurs elsewhere in this corpus,False,1,,13,,1,,"n darüber einen Vorwurf machen, es ist ge¬ || sezlich. Ich beziehe mich in allen auf mei"
 33,2,2324,2325,¬,ge,ändert,geändert,join,high,joined form occurs elsewhere in this corpus,False,3,,13,,3,,"ißen hat sich die Sache dort um nichts ge¬ || ändert, es sey den daß Ihre neu creirten u"
 33,2,2325,2326,¬,bevoll,mächtigten,bevollmächtigten,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,eu creirten und vielfachen General bevoll¬ || mächtigten Canaillerie gemacht — O Gott gn
@@ -117,15 +117,15 @@
 35,1,2448,2449,¬,ver,wehrt,verwehrt,join,high,"joined form attested in DWDS (324,313 hits)",False,0,324313,2,,5,,"d meine Cörperliche Leiden dergestalt ver¬ || wehrt, daß ich meine völlige Herstellung w"
 35,2,2471,2472,¬,Ame,lang,Amelang,join,high,joined form occurs elsewhere in this corpus,False,55,,0,,7,, Herr p Meyer an den Geh[eimen]. Rath Ame¬ || lang in einen drohenden Styl und weiset au
 35,2,2473,2474,¬,ver,pfändet,verpfändet,join,high,joined form occurs elsewhere in this corpus,False,5,,2,,1,," Bank an der ich dafür mein Eigenthum ver¬ || pfändet, und meinen Wechsel gegeben auszah"
-35,2,2475,2476,¬,An,Gelegenheiten,AnGelegenheiten,join,high,joined form occurs elsewhere in this corpus,False,55,,1005,,2,,Ich werde von Memel in den wichtigsten An¬ || Gelegenheiten hierher geschickt — ich soll
+35,2,2475,2476,¬,An,Gelegenheiten,AnGelegenheiten,join,high,joined form occurs elsewhere in this corpus,False,55,,1004,,2,,Ich werde von Memel in den wichtigsten An¬ || Gelegenheiten hierher geschickt — ich soll
 35,2,2484,2485,¬,aufzu,treiben,aufzutreiben,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,15,,edliche Minister v Zastrow das Geld aufzu¬ || treiben und zu bezahlen. Die Zinsen Betrug
 35,2,2491,2492,¬,aufzu,treiben,aufzutreiben,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,15,,l und hölle aufgeboten nun das Geld aufzu¬ || treiben. Es ist aber bey diesen schweren Z
 35,3,2514,2515,¬,ver,schaffen,verschaffen,join,high,joined form occurs elsewhere in this corpus,False,14,,2,,53,,"ten, und mir Geld zur Reise nach Wien ver¬ || schaffen. Sodann bitte ich eben so dringen"
 35,3,2519,2520,¬,aufge,tragene,aufgetragene,join,high,"joined form attested in DWDS (28,146 hits)",False,0,28146,2,,1,,"ieder frey werde, um die mir allgst aufge¬ || tragene Geschäfte, wan meine Gesundheit, d"
 36,1,2553,2554,¬,freund,schaftl,freundschaftl,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,86,90,8483973,1,334,als gut und unſern freund¬ || schaftl. Verhältnissen angemessen
-36,2,2587,2588,¬,her,rührende,herrührende,join,held,"held: a real break, confirmed by the editor on the scan (2026-09-28)",False,0,8346,65,,2,,eine von frühern Zeiten her¬ || rührende Schuld zu Arran¬
+36,2,2587,2588,¬,her,rührende,herrührende,join,held,"held: a real break, confirmed by the editor on the scan (2026-09-28)",False,0,8346,66,,2,,eine von frühern Zeiten her¬ || rührende Schuld zu Arran¬
 36,2,2588,2589,¬,Arran,giren,Arrangiren,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,rührende Schuld zu Arran¬ || giren. So ſehr mich dieſes
-36,3,2613,2614,¬,be,durfte,bedurfte,join,high,joined form occurs elsewhere in this corpus,False,1,,1,,5,,"der des Geldes dringend be¬ || durfte, die Summa von"
+36,3,2613,2614,¬,be,durfte,bedurfte,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,5,,"der des Geldes dringend be¬ || durfte, die Summa von"
 36,3,2628,2629,¬,unbedenk,licher,unbedenklicher,join,high,"joined form attested in DWDS (150,186 hits)",False,0,150186,0,,1,,"that ich um so unbedenk¬ || licher, als ich, wie Ew. p"
 36,6,2725,2726,¬,viel,mehr,vielmehr,join,high,joined form occurs elsewhere in this corpus,False,13,,301,,270,,"zu wollen, da ich Ihnen viel¬ || mehr für dasjenige, was"
 36,6,2744,2745,¬,Anhänglich,keit,Anhänglichkeit,join,high,joined form occurs elsewhere in this corpus,False,16,,0,,9,,"die Stärke meiner Anhänglich¬ || keit an Sie dazu, auch zu"
@@ -147,31 +147,31 @@
 44,1,3369,3370,¬,Gouver,nement,Gouvernement,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,3,,"dabey wenig, weil das Französische Gouver¬ || nement diese Gelder aus den Zagorower Güte"
 44,2,3388,3389,¬,Fran,zöſiſche,Franzöſiſche,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,1,,"utions und andern Kosten, welche die Fran¬ || zöſiſche Gens d’armerie die ich hier Fütte"
 45,2,3438,3439,¬,Hinter,wand,Hinterwand,join,high,"joined form attested in DWDS (1,641 hits)",False,0,1641,37,,1,,"eite und dicke sein muß daß es zum Hinter¬ || wand beschlagen, paßt / d 1ten May d Jahre"
-45,2,3447,3448,¬,abzu,schließen,abzuschließen,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,11,,"ft zu entgehen den Contract für 4 rt abzu¬ || schließen um Geld, das jezt über alle Maaß"
+45,2,3447,3448,¬,abzu,schließen,abzuschließen,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,10,,"ft zu entgehen den Contract für 4 rt abzu¬ || schließen um Geld, das jezt über alle Maaß"
 47,1,3530,3531,¬,dor,tigen,dortigen,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,5,,Und diese zu berichtigen habe ich die dor¬ || tigen Menschen auf der Seele gebunden. Ich
 47,1,3531,3532,¬,sel,bige,selbige,join,high,joined form occurs elsewhere in this corpus,False,49,,1,,1,,eele gebunden. Ich bin auch gewis daß sel¬ || bige bis zu dieser Zeit schon berichtiget 
 47,1,3541,3542,¬,vorgeschoß,Intressen,vorgeschoßIntressen,join,high,head is not a word on its own,False,0,0,0,0,41,,"al Gouvernement befahl mir die vorgeschoß¬ || Intressen, die man aus Irrthum durch Milit"
 47,5,3640,3641,¬,ohn,möglich,ohnmöglich,join,high,joined form occurs elsewhere in this corpus,False,4,,3,,81,,"en, Aber Hindernißen die ich sogleich ohn¬ || möglich beseitigen kan, verstatten es nich"
-48,1,3675,3676,¬,ver,klagen,verklagen,join,high,joined form occurs elsewhere in this corpus,False,6,,2,,17,,"den Oppenheimer et Wolff in Kalisz zu ver¬ || klagen, und sogleich auf die Löschung der "
+48,1,3675,3676,¬,ver,klagen,verklagen,join,high,joined form occurs elsewhere in this corpus,False,6,,2,,18,,"den Oppenheimer et Wolff in Kalisz zu ver¬ || klagen, und sogleich auf die Löschung der "
 48,2,3690,3691,¬,Herr,schaftlichen,Herrschaftlichen,split,high,joined form unattested; both halves are real words,False,0,231,444,9158607,1,8419,"Art zugeeigenet, und die Gebäude von Herr¬ || schaftlichen Holz und Ziegeln aufgeführt h"
 48,2,3711,3712,¬,Prae,tensionen,Praetensionen,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,orbenen ehedem formirten ungerechten Prae¬ || tensionen zu wiederlegen.
-48,2,3714,3715,¬,vor,allen,vorallen,join,high,"joined form attested in DWDS (1,659 hits)",False,0,1659,295,,149,, vermöge der Obligation von 250000 rt vor¬ || allen Gläubigern ein Recht habe ein Wort m
+48,2,3714,3715,¬,vor,allen,vorallen,join,high,"joined form attested in DWDS (1,659 hits)",False,0,1659,294,,149,, vermöge der Obligation von 250000 rt vor¬ || allen Gläubigern ein Recht habe ein Wort m
 50,1,3771,3772,¬,Zagoro,wer,Zagorower,join,high,joined form occurs elsewhere in this corpus,False,50,,0,,33,,Majestät aus selbiger auf meine Zagoro¬ || wer im Herzogthum Warschau belegen Güter g
 50,1,3777,3778,¬,Ver,waltung,Verwaltung,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,1,,ouvernement sich zu eben der Zeit die Ver¬ || waltung der Invaliden Casse angemaßt
 50,1,3779,3780,¬,Gouver,nement,Gouvernement,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,3,,"hatte, so erzwang gedachtes Gouver¬ || nement durch Arrest und Militairischen"
 50,1,3785,3786,¬,ausge,stellten,ausgestellten,join,high,"joined form attested in DWDS (184,034 hits)",False,0,184034,0,,1,,em General Lieut[enant]: v. Zastrow ausge¬ || stellten Solidarischen Wechsel von dem
 50,1,3800,3801,¬,Trieben,feld,Triebenfeld,join,high,joined form occurs elsewhere in this corpus,False,331,,2,,8,,"n hat, worauf er dermalen den von Trieben¬ || feld mit harter Execution bedroht."
 50,2,3803,3804,¬,Trieben,feld,Triebenfeld,join,high,joined form occurs elsewhere in this corpus,False,331,,2,,8,, nicht zugeben kan daß der p. von Trieben¬ || feld in dieser Sache die mir allein
-50,2,3813,3814,¬,an,genommen,angenommen,join,high,joined form occurs elsewhere in this corpus,False,36,,1005,,61,,"hier beigebogenes Original Schreiben an¬ || genommen, Nur obwaltet noch eine kleine"
+50,2,3813,3814,¬,an,genommen,angenommen,join,high,joined form occurs elsewhere in this corpus,False,36,,1004,,61,,"hier beigebogenes Original Schreiben an¬ || genommen, Nur obwaltet noch eine kleine"
 52,1,3898,3899,¬,Ma,Jestät,MaJestät,join,high,joined form occurs elsewhere in this corpus,False,85,,1,,3,,eiben habe ich nebst den Beilagen Ihro Ma¬ || Jestät der Königin überreicht was Allerhöc
 53,1,3933,3934,¬,Ange,legenheit,Angelegenheit,join,high,joined form occurs elsewhere in this corpus,False,24,,0,,4,,"erwiedere ich, daß in der Erbschafts Ange¬ || legenheit noch keine Resolution gegeben wo"
-53,1,3948,3949,¬,be,treibt,betreibt,join,high,joined form occurs elsewhere in this corpus,False,3,,1,,4,,"ache beßer, wie Ewr Durchlaucht selbst be¬ || treibt, mit Weißheit leitet und mit dem Sc"
+53,1,3948,3949,¬,be,treibt,betreibt,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,4,,"ache beßer, wie Ewr Durchlaucht selbst be¬ || treibt, mit Weißheit leitet und mit dem Sc"
 53,2,3973,3974,¬,Unter,handlungen,Unterhandlungen,join,high,joined form occurs elsewhere in this corpus,False,5,,132,,11,,s sich auf die proponirten Friedens Unter¬ || handlungen nicht einlaßen kan —
 53,2,3979,3980,¬,Hannö,verschen,Hannöverschen,split,high,joined form unattested; both halves are real words,False,0,245,0,94621,1,567, Major der ersten Braunschweigschen Hannö¬ || verschen Division /
 54,1,4003,4004,¬,abge,liefert,abgeliefert,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,2,,"ntner Eysen erst Ende May bis Oppeln abge¬ || liefert werden, sollen hat mich ganz niede"
 54,1,4004,4005,¬,ver,sprochen,versprochen,join,high,joined form occurs elsewhere in this corpus,False,29,,2,,3,,ich ganz niedergeschmettert. Ich habe ver¬ || sprochen das Eysen schon den 1ten May in B
 54,1,4014,4015,¬,zum,ten,zumten,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,199,128575178,484,295388,"n und 300 Cente Schien Eysen / bis zum 23¬ || ten Apprill in Boyadel habe, damit ich es "
-54,2,4024,4025,¬,abgeschlos,ich,abgeschlosich,join,high,head is not a word on its own,False,0,0,0,139,4519,, ist mit Michaelis gerichtlich abgeschlos¬ || ich wäre sehr elend und mehr als übel dran
+54,2,4024,4025,¬,abgeschlos,ich,abgeschlosich,join,high,head is not a word on its own,False,0,0,0,139,4520,, ist mit Michaelis gerichtlich abgeschlos¬ || ich wäre sehr elend und mehr als übel dran
 54,3,4048,4049,¬,Contra,hirte,Contrahirte,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,man nur die Zinsen berichtigen neu Contra¬ || hirte die nach ertheilung des Gen Morat. a
 54,3,4062,4063,¬,Gouver,nement,Gouvernement,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,3,," mir von dem Französischen General Gouver¬ || nement assignirte 4000 rt, den haben Sie d"
 55,1,4109,4110,¬,öf,fentlich,öffentlich,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"schreiber, hat vor etwan 3 Wochen hier öf¬ || fentlich erzählt —"
@@ -181,15 +181,15 @@
 56,1,4229,4230,¬,Kon,stantin,Konstantin,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,in Bewegung zu sezzen — der Grosfürst Kon¬ || stantin ist von Petersburg abgegangen um m
 56,1,4233,4234,¬,ab,stempelung,abstempelung,join,high,"joined form attested in DWDS (2,267 hits)",False,0,2267,107,,1,,"arkeres Personale anstellen müßen, die ab¬ || stempelung zu befördern weil die Leute aus"
 56,2,4242,4243,¬,Ge,duld,Geduld,join,high,joined form occurs elsewhere in this corpus,False,14,,13,,3,,en und ihm nur noch auf kurze Zeit zur Ge¬ || duld verwiesen.
-57,1,4291,4292,¬,be,zahlen,bezahlen,join,high,joined form occurs elsewhere in this corpus,False,150,,1,,92,,cht hin ihm die 2000 rt. und Kosten zu be¬ || zahlen umsomehr als kaum nach Abzug der Ko
+57,1,4291,4292,¬,be,zahlen,bezahlen,join,high,joined form occurs elsewhere in this corpus,False,150,,0,,92,,cht hin ihm die 2000 rt. und Kosten zu be¬ || zahlen umsomehr als kaum nach Abzug der Ko
 57,2,4310,4311,¬,Gene,ral,General,join,high,joined form occurs elsewhere in this corpus,False,112,,0,,1,, entschieden ist Ewr Durchlaucht als Gene¬ || ral Gouverneur von ganz Schlesien gleich a
 57,4,4361,4362,¬,verwi,kelt,verwikelt,join,high,head is not a word on its own,False,0,7,0,116,1,,", daß mehrere große in den Complots verwi¬ || kelt sind, weil C demnach, so geheim es au"
-57,4,4362,4363,¬,arre,tiren,arretiren,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,2,,"eheim es auch gehalten wurde, ihn zu arre¬ || tiren, benachrichtiget war, um das praeven"
-58,2,4431,4432,¬,Be,streich,Bestreich,split,high,joined form unattested; both halves are real words,False,0,18,1,105863,5,1432517,"her schlagen, und Rußland macht keinen Be¬ || streich so wird sich von selbst alles gebe"
-58,3,4449,4450,¬,her,gestellt,hergestellt,join,high,joined form occurs elsewhere in this corpus,False,9,,65,,14,,"tschluß steht vest — Pohlen soll ganz her¬ || gestellt, und Konstantin, den ein Heer von"
+57,4,4362,4363,¬,arre,tiren,arretiren,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,2,,"eheim es auch gehalten wurde, ihn zu arre¬ || tiren, benachrichtiget war, um das praeven"
+58,2,4431,4432,¬,Be,streich,Bestreich,split,high,joined form unattested; both halves are real words,False,0,18,0,105863,5,1432517,"her schlagen, und Rußland macht keinen Be¬ || streich so wird sich von selbst alles gebe"
+58,3,4449,4450,¬,her,gestellt,hergestellt,join,high,joined form occurs elsewhere in this corpus,False,9,,66,,14,,"tschluß steht vest — Pohlen soll ganz her¬ || gestellt, und Konstantin, den ein Heer von"
 59,1,4499,4500,¬,Seques,tration,Sequestration,join,high,joined form occurs elsewhere in this corpus,False,39,,0,,2,," Intressen bezahlen die verfluchte Seques¬ || tration hier gelösen, und wieder Herr mein"
 59,2,4519,4520,¬,ver,graben,vergraben,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,3,,nd sein Schicksahl im dumpfen Schmerz ver¬ || graben entgegen sehn.
-59,4,4589,4590,¬,angenom,dem,angenomdem,join,high,head is not a word on its own,False,0,0,0,177,1063,,rknirschten Herzen von Lombardini angenom¬ || dem ich soll dem Zoll für Eyßen und Brette
+59,4,4589,4590,¬,angenom,dem,angenomdem,join,high,head is not a word on its own,False,0,0,0,177,1057,,rknirschten Herzen von Lombardini angenom¬ || dem ich soll dem Zoll für Eyßen und Brette
 60,2,4629,4630,¬,ver,kaufen,verkaufen,join,high,joined form occurs elsewhere in this corpus,False,16,,2,,33,,eiten für Geld und laßen es im Geheim ver¬ || kaufen um mich nicht zu kränken. Dies alle
 60,3,4677,4678,¬,Seques,tration,Sequestration,join,high,joined form occurs elsewhere in this corpus,False,39,,0,,2,,sen bezahlte und auf Aufhebung der Seques¬ || tration dränge — Ewig würde ich Ewr Durchl
 61,2,4735,4736,¬,un,verschuldet,unverschuldet,join,high,"joined form attested in DWDS (59,881 hits)",False,0,59881,3,,6,,"sten, wenn ich mein Unglück was ich so un¬ || verschuldet leide überdenke."
@@ -199,17 +199,17 @@
 63,2,4808,4809,¬,ver,Geblich,verGeblich,join,high,joined form occurs elsewhere in this corpus,False,9,,2,,2,,"emühen Geld von daher zu schaffen war ver¬ || Geblich, das beweiset das Beigehende Decre"
 63,2,4809,4810,¬,Hon,richs,Honrichs,join,high,joined form occurs elsewhere in this corpus,False,118,,0,,2,,igehende Decret: Ich lies zu dem Ende Hon¬ || richs herkommen der eben heute hier einget
 63,2,4815,4816,¬,Er,langung,Erlangung,join,high,"joined form attested in DWDS (65,712 hits)",False,0,65712,1276,,1,,"elben einlaßen muß, weil er zur wieder Er¬ || langung der Trąbczyner Güter sehr behülfli"
-63,3,4842,4843,¬,getra,und,getraund,join,high,head is not a word on its own,False,0,0,0,156,5334,,ocession übern Hof ins s. v. Kloack getra¬ || und dorten verscharren laßen — Auch daß Ho
+63,3,4842,4843,¬,getra,und,getraund,join,high,head is not a word on its own,False,0,0,0,156,5346,,ocession übern Hof ins s. v. Kloack getra¬ || und dorten verscharren laßen — Auch daß Ho
 63,4,4866,4867,¬,weni,ger,weniger,join,high,joined form occurs elsewhere in this corpus,False,39,,0,,2,,gen den Honrichs weder beweisen noch weni¬ || ger beschwören könten.
 64,2,4910,4911,¬,Bisch,dorffer,Bischdorffer,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,Abschrift der Landsch. Taxe von den Bisch¬ || dorffer und Molnaer Güter. Leztere sind wi
 64,2,4911,4912,¬,for,derung,forderung,join,high,joined form occurs elsewhere in this corpus,False,29,,0,,4,,"figura zeigt Solide, so daß jeder die for¬ || derung des Herrn v Knobelsdorff billig fin"
 64,3,4976,4977,¬,Koschen,tin,Koschentin,join,high,joined form occurs elsewhere in this corpus,False,34,,0,,4,,ttirt werden und die Schulden auf Koschen¬ || tin und wo sie sonsten eingetragen stehen 
-65,1,5057,5058,¬,an,ders,anders,join,high,joined form occurs elsewhere in this corpus,False,24,,1005,,4,, mich aber so wahr Gott ist jezt nicht an¬ || ders helfen — Aufs Neu Jahr wenn mein Päch
-65,2,5072,5073,¬,her,gesandt,hergesandt,join,high,joined form occurs elsewhere in this corpus,False,2,,65,,32,,das allerbaldigste Franco bis Boyadel her¬ || gesandt werden. Ich zahle dann laut den be
+65,1,5057,5058,¬,an,ders,anders,join,high,joined form occurs elsewhere in this corpus,False,24,,1004,,4,, mich aber so wahr Gott ist jezt nicht an¬ || ders helfen — Aufs Neu Jahr wenn mein Päch
+65,2,5072,5073,¬,her,gesandt,hergesandt,join,high,joined form occurs elsewhere in this corpus,False,2,,66,,32,,das allerbaldigste Franco bis Boyadel her¬ || gesandt werden. Ich zahle dann laut den be
 65,3,5116,5117,¬,Arran,gemente,Arrangemente,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,16,0,3100,1,0,— hier noch abwarten um darnach die Arran¬ || gemente wegen den Umsaz gegen Spiritus zu 
 66,4,5213,5214,¬,ver,dungen,verdungen,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,1,," Centz ist bis Boyadel a 10 gg. münze ver¬ || dungen, thut für 1000 Centz 416 rt. 16 g. "
 67,2,5296,5297,¬,ge,ſichert,geſichert,join,high,joined form occurs elsewhere in this corpus,False,5,,13,,6,, als wodurch Ewer durchlaucht Anrechte ge¬ || ſichert worden. Wie ich glaube haben die H
-67,3,5304,5305,¬,An,gelegenheiten,Angelegenheiten,join,high,joined form occurs elsewhere in this corpus,False,55,,1005,,2,,"hier mit der Wittwen Casse wegen meine An¬ || gelegenheiten aufs Reine bin, den komme ic"
+67,3,5304,5305,¬,An,gelegenheiten,Angelegenheiten,join,high,joined form occurs elsewhere in this corpus,False,55,,1004,,2,,"hier mit der Wittwen Casse wegen meine An¬ || gelegenheiten aufs Reine bin, den komme ic"
 67,3,5319,5320,¬,ver,längert,verlängert,join,high,joined form occurs elsewhere in this corpus,False,2,,2,,1,,"eral Moratorium wäre bis Johanni 1810 ver¬ || längert, und man sage es solle nach einem "
 68,3,5429,5430,¬,Schlawen,schitz,Schlawenschitz,join,high,joined form occurs elsewhere in this corpus,False,64,,1,,5,,nden haben Sie die Estaffette in Schlawen¬ || schitz. Sie schicken gleich jemanden mit d
 70,3,5530,5531,¬,ge,schehen,geschehen,join,high,joined form occurs elsewhere in this corpus,False,95,,13,,3,,es mündlich noch mit mehrern Nachdruck ge¬ || schehen. — Rochad meint es mit Ewr Durchla
@@ -236,7 +236,7 @@
 72a,2,5715,5716,¬,Här,testen,Härtesten,join,high,"joined form attested in DWDS (4,474,644 hits)",False,0,4474644,0,,2,," des Urtels abwarten, um dann mit der Här¬ || testen Execution vorzuschreiten. Vielleich"
 72b,1,5770,5771,¬,ent,nehmen,entnehmen,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,129,,"len Ewr Hochfürstliche Durchlaucht zu ent¬ || nehmen geruhen, daß Herr v. Brzechffa erst"
 72b,2,5786,5787,¬,sau,berne,sauberne,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,43,0,27474,1,71549,"t, durch einen dritten wurden für die sau¬ || berne Geschäftsmänner 500 # gefordert, wo "
-72b,2,5787,5788,¬,her,nehmen,hernehmen,join,high,joined form occurs elsewhere in this corpus,False,13,,65,,129,,"ner 500 # gefordert, wo hätte ich die her¬ || nehmen sollen. Indes hoffe ich nun durch d"
+72b,2,5787,5788,¬,her,nehmen,hernehmen,join,high,joined form occurs elsewhere in this corpus,False,13,,66,,129,,"ner 500 # gefordert, wo hätte ich die her¬ || nehmen sollen. Indes hoffe ich nun durch d"
 72b,2,5791,5792,¬,ange,meldet,angemeldet,join,high,"joined form attested in DWDS (2,556,573 hits)",False,0,2556573,0,,3,, Bauern haben noch keine Appellation ange¬ || meldet — Sie drohen aber damit — Indes sch
 72b,3,5811,5812,¬,ver,lohren,verlohren,join,high,joined form occurs elsewhere in this corpus,False,50,,2,,1,,"von 8000 rt — den Prozeß hat der Bube ver¬ || lohren, er ist mit seiner Forderung jezt g"
 72b,3,5818,5819,¬,beizu,treiben,beizutreiben,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,15,,r vorzüglichstes Bemühen zins reste beizu¬ || treiben — der Herr v. Brzechffa wird dabey
@@ -244,15 +244,15 @@
 72d,1,5877,5878,¬,ab,geht,abgeht,join,high,joined form occurs elsewhere in this corpus,False,6,,107,,121,,"gen Kürze der Zeit, da die Gelegenheit ab¬ || geht, kann ich Dir nicht mehr schreiben"
 72f,1,5906,5907,¬,Zagoro,wer,Zagorower,join,high,joined form occurs elsewhere in this corpus,False,50,,0,,33,,ete mann mir nach Blizanow daß den Zagoro¬ || wer Gütern eine exorbitante Lieferung an G
 72f,2,5932,5933,¬,Vergehun,gen,Vergehungen,join,high,head is not a word on its own,False,0,410,0,0,67,,bgerufen und wegen verschiedenen Vergehun¬ || gen in Observation genommen. Ich aber hatt
-72f,2,5940,5941,¬,Mensch,zu,Menschzu,split,high,joined form unattested; both halves are real words,False,0,7,53,36870860,2943,403356332,"n zu ernähren, vorgestern waren 62 Mensch¬ || zu füttern. Die Menschen sind Grob wenn ma"
+72f,2,5940,5941,¬,Mensch,zu,Menschzu,split,high,joined form unattested; both halves are real words,False,0,7,53,36870860,2942,403356332,"n zu ernähren, vorgestern waren 62 Mensch¬ || zu füttern. Die Menschen sind Grob wenn ma"
 72f,2,5949,5951,¬,gestoch,Gott,gestochGott,split,review,crosses a page break - check by hand,True,0,0,0,62,220,4813459,en Podprefecten auf den Fleck tod gestoch¬ || Gott weis was daraus werden und wie lange 
 72f,3,5959,5960,¬,ver,kauft,verkauft,join,high,joined form occurs elsewhere in this corpus,False,27,,2,,8,,"nehmen, Bier und Brandwein wird nicht ver¬ || kauft, keiner hat mehr einen Groſchen zu v"
-72f,4,5975,5976,¬,erb,die,erbdie,split,high,joined form unattested; both halves are real words,False,0,0,4,217132,4570,0, Mehrere herinaden mag ich nicht sehr erb¬ || die Noth ist gränzenlos — Ich leide die gr
+72f,4,5975,5976,¬,erb,die,erbdie,split,high,joined form unattested; both halves are real words,False,0,0,4,217132,4571,0, Mehrere herinaden mag ich nicht sehr erb¬ || die Noth ist gränzenlos — Ich leide die gr
 72f,4,5979,5980,¬,Sequestra,tor,Sequestrator,join,high,head is not a word on its own,False,0,0,0,0,1,,r verlohren wenn sich der Lübl. Sequestra¬ || tor darin erhielt. Sobald diese Haupt Land
 73,1,6020,6021,¬,noth,wendig,nothwendig,join,high,joined form occurs elsewhere in this corpus,False,15,,67,,1,,"int mir zur gehörigen Sicherstellung noth¬ || wendig erfoderlich zu seyn, und bitte ich "
 73,2,6044,6045,¬,Ver,zögerung,Verzögerung,join,high,joined form occurs elsewhere in this corpus,False,5,,2,,6,,inen Schritt weiter vorgerückt welche Ver¬ || zögerung theils durch seine schwer erlitte
 73,3,6076,6077,¬,Aran,gement,Arangement,join,held,"held: a real break, checked against the original scan (2026-09-28)",False,0,175,0,6354,2,275,ülfe zu verschaffen und ein konettes Aran¬ || gement meiner Angelegenheiten zu erziehlen
-74a,1,6127,6128,¬,be,zahlt,bezahlt,join,high,joined form occurs elsewhere in this corpus,False,105,,1,,26,,"e Mittel von demselben diesen Zinsrest be¬ || zahlt zu erhalten sind fruchtlos gewesen, "
+74a,1,6127,6128,¬,be,zahlt,bezahlt,join,high,joined form occurs elsewhere in this corpus,False,104,,0,,26,,"e Mittel von demselben diesen Zinsrest be¬ || zahlt zu erhalten sind fruchtlos gewesen, "
 74a,1,6132,6133,¬,Compe,tenten,Competenten,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"llmächtiget, in ihrem Namen bey dem Compe¬ || tenten Herzog Warschauer Tribunal für jezt"
 74a,1,6135,6136,¬,Übel,stand,Übelstand,join,high,"joined form attested in DWDS (1,849 hits)",False,0,1849,12,,18,,"erschuldet sind, tritt hier auch der Übel¬ || stand ein, das, besage des unter Bitte der"
 74a,1,6141,6142,¬,er,giebt,ergiebt,join,high,joined form occurs elsewhere in this corpus,False,4,,1276,,63,,"tionis, anliegenden Hypothequen Schein er¬ || giebt, daß dem von Triebenfeld zugehörige "
@@ -261,19 +261,19 @@
 74a,2,6165,6166,¬,rück,ständigen,rückständigen,join,high,joined form occurs elsewhere in this corpus,False,18,,13,,2,,"feld von 50000 tl. Capital und davon rück¬ || ständigen Zinsen zu 5 pct. wird, wenn glei"
 74a,2,6169,6170,¬,De,cret,Decret,join,high,joined form occurs elsewhere in this corpus,False,21,,22,,1,,"chrift mit diesem Schreibn eingesandte De¬ || cret der Kalischen Prefectur dargethan, da"
 74a,2,6173,6174,¬,ge,bracht,gebracht,join,high,joined form occurs elsewhere in this corpus,False,52,,13,,4,,"m die ganze Sicherheit ihrer Forderung ge¬ || bracht, und da notorisch die Vermögens Ums"
-74a,2,6176,6177,¬,Solcher,gestalt,Solchergestalt,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,232,9,0,8,1009219,000 rt. mit Arrest belegt werden; Solcher¬ || gestalt tritt das 2te Erforderniß eines Ar
+74a,2,6176,6177,¬,Solcher,gestalt,Solchergestalt,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,232,10,0,8,1009219,000 rt. mit Arrest belegt werden; Solcher¬ || gestalt tritt das 2te Erforderniß eines Ar
 74a,2,6184,6185,¬,Befriedi,gung,Befriedigung,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,4,,"ts dem von Triebenfeld zu seiner Befriedi¬ || gung überlaßen haben, fundirt. Beide der F"
 74b,1,6203,6204,¬,Brant,wein,Brantwein,split,high,joined form unattested; both halves are real words,False,0,95,0,6243,9,540676," Rüster[?] seinen Sohn, und bey der Brant¬ || wein Brennerey der Nageln ihren Neveu als "
 74d,1,6248,6249,¬,vorge,stellt,vorgestellt,join,high,"joined form attested in DWDS (6,400,337 hits)",False,0,6400337,1,,1,,"acken vermachte Legat von 80000 rt. vorge¬ || stellt und zu verfügen gebeten hat, solche"
 74d,1,6249,6250,¬,anlie,genden,anliegenden,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,2,,wir demselben aus der Abschriftlich anlie¬ || genden Vorstellung vom 30ten V. M. zu erse
-74d,1,6252,6253,¬,In,struction,Instruction,join,high,joined form occurs elsewhere in this corpus,False,7,,1956,,1,,", und zu deßen Rechtfertigung auch zur In¬ || struction der Sache einen Termin auf den 2"
+74d,1,6252,6253,¬,In,struction,Instruction,join,high,joined form occurs elsewhere in this corpus,False,7,,1957,,1,,", und zu deßen Rechtfertigung auch zur In¬ || struction der Sache einen Termin auf den 2"
 74d,1,6255,6256,¬,Cammer,gericht,Cammergericht,join,high,joined form occurs elsewhere in this corpus,False,1,,29,,30,,"iermit sich zur bestimmten Zeit im Cammer¬ || gericht in Person, oder durch einen der be"
-74d,1,6262,6263,¬,be,sonders,besonders,join,high,joined form occurs elsewhere in this corpus,False,87,,1,,1,,"er Haupt — doch in der Arrest — Sache, be¬ || sonders wenn derselbe die Aufhebung des Ar"
+74d,1,6262,6263,¬,be,sonders,besonders,join,high,joined form occurs elsewhere in this corpus,False,87,,0,,1,,"er Haupt — doch in der Arrest — Sache, be¬ || sonders wenn derselbe die Aufhebung des Ar"
 74d,1,6263,6264,¬,ver,langen,verlangen,join,high,joined form occurs elsewhere in this corpus,False,13,,2,,11,,"ng des Arrestes etwa gegen Bürgschaft ver¬ || langen solte, gütliche Handlung zu pflegen"
 75,3,6323,6324,¬,Nach,richt,Nachricht,join,high,joined form occurs elsewhere in this corpus,False,77,,868,,4,,ist wie der retournirte Expresse die Nach¬ || richt von Gravenitz bringt nicht zu Hause 
 76,1,6343,6344,¬,Hoch,Fürstliche,HochFürstliche,join,high,joined form occurs elsewhere in this corpus,False,275,,22,,6,, theilhaftig zu werden hoffe ist Ewr Hoch¬ || Fürstliche Durchlaucht Gesund wiederzusehe
 76,1,6344,6345,¬,Höchst,denenselben,Höchstdenenselben,join,held,joined form occurs elsewhere in this corpus,False,4,,174,,30,,ucht Gesund wiederzusehen und mich Höchst¬ || denenselben Persöhnlich zu Füßen legen zu 
-76,1,6345,6346,¬,wo,bey,wobey,join,high,joined form occurs elsewhere in this corpus,False,13,,209,,449,," Persöhnlich zu Füßen legen zu können, wo¬ || bey ich den, den treueſten Bericht von meh"
+76,1,6345,6346,¬,wo,bey,wobey,join,high,joined form occurs elsewhere in this corpus,False,13,,208,,448,," Persöhnlich zu Füßen legen zu können, wo¬ || bey ich den, den treueſten Bericht von meh"
 77,2,6387,6388,¬,Ver,legenheit,Verlegenheit,join,high,joined form occurs elsewhere in this corpus,False,6,,2,,4,, ich zugleich auch damit man nicht in Ver¬ || legenheit komt und dem Guten König das Wor
 78,1,6439,6440,¬,all,gemeinen,allgemeinen,join,high,joined form occurs elsewhere in this corpus,False,8,,11,,3,,"arüber auszulaßen, als daß ich ihn im all¬ || gemeinen ersuchte, wenn er hinderniße fänd"
 78,2,6443,6444,¬,Aus,kunft,Auskunft,join,high,joined form occurs elsewhere in this corpus,False,12,,548,,1,," was ihm bedenken machen könnte, sich Aus¬ || kunft von mir ertheilen zu laßen. Auf mein"
@@ -287,7 +287,7 @@
 78,4,6487,6488,¬,gehor,samster,gehorsamster,join,high,joined form occurs elsewhere in this corpus,False,54,,1,,2,,unterthänigst treu gehor¬ || samster.
 79,1,6507,6508,¬,Wöl,ners,Wölners,join,high,head is not a word on its own,False,0,0,0,54,1,,"ach dem Hinscheide des Ex Min[ister]: Wöl¬ || ners, dem H. Gr v. Schulemburg übertragen "
 79,2,6527,6528,¬,aufrich,tig,aufrichtig,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,4,,me hatt es ihm selber erzählt und aufrich¬ || tig gesagt macht mich dies den meisten Mut
-79,2,6528,6529,¬,wan,Der,wanDer,join,high,"joined form attested in DWDS (17,525 hits)",False,0,17525,98,,3852,,acht mich dies den meisten Muth — den wan¬ || Der König es nicht recht ernstlich mit der
+79,2,6528,6529,¬,wan,Der,wanDer,join,high,"joined form attested in DWDS (17,525 hits)",False,0,17525,99,,3850,,acht mich dies den meisten Muth — den wan¬ || Der König es nicht recht ernstlich mit der
 79,3,6562,6563,¬,Stru,ensee,Struensee,join,high,joined form occurs elsewhere in this corpus,False,7,,1,,3,,"werden — dieser leztere ist sehr auf Stru¬ || ensee aufgebracht, da der den Krieg widera"
 79,3,6564,6565,¬,ge,sagt,gesagt,join,high,joined form occurs elsewhere in this corpus,False,91,,13,,100,,"ey kein Geld da — ja er soll gerade zu ge¬ || sagt haben, welches auch Goldbeck beypflic"
 79,4,6587,6588,¬,Gu,ter,Guter,join,high,joined form occurs elsewhere in this corpus,False,18,,0,,8,,"re ich aus der Wittwen Casse auf meine Gu¬ || ter 120/m Rthl, damit es, wann es erforder"
@@ -297,7 +297,7 @@
 80,1,6616,6617,¬,Mo,narch,Monarch,join,high,joined form occurs elsewhere in this corpus,False,21,,0,,1,,"t hierbey bestättiget daß Sie der gute Mo¬ || narch wahrhaftig schäzt, und in dieser Hin"
 81,1,6642,6643,¬,Registra,tur,Registratur,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"zu melden. In der Südpreußischen Registra¬ || tur und Expedition, wovon ich so eben zurü"
 81,1,6647,6648,¬,zweck,mäßig,zweckmäßig,join,high,"joined form attested in DWDS (106,339 hits)",False,0,106339,13,,5,,s decretirt ist. Ich halte es nicht zweck¬ || mäßig den p Schulze so oft mit meinen Visi
-81,1,6648,6649,¬,be,helligen,behelligen,join,high,joined form occurs elsewhere in this corpus,False,1,,1,,1,,"p Schulze so oft mit meinen Visiten zu be¬ || helligen, da ich was er vorläufig wißen mu"
+81,1,6648,6649,¬,be,helligen,behelligen,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"p Schulze so oft mit meinen Visiten zu be¬ || helligen, da ich was er vorläufig wißen mu"
 81,2,6659,6660,¬,gehor,samster,gehorsamster,join,high,joined form occurs elsewhere in this corpus,False,54,,1,,2,,unterthänigst treu gehor¬ || samster
 82,1,6671,6672,¬,zuge,fertigte,zugefertigte,join,held,"held: a real break, checked against the original scan (2026-09-28)",False,0,9,1,3709,1,1282203,m Könige ihm in Ew Durchlaucht Sache zuge¬ || fertigte Cabinets Schreiben dahin nachgesa
 82,1,6673,6674,¬,Departe,ment,Departement,join,high,joined form occurs elsewhere in this corpus,False,20,,0,,4,,chreiben bereit wohl schon an das Departe¬ || ment alhier von dem H. Minister können ein
@@ -308,28 +308,28 @@
 84,1,6782,6783,¬,ent,worfen,entworfen,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,1,,ch kommen. Meine Pläne sind nun schon ent¬ || worfen und in eben dieser Stunde gehe ich 
 84,1,6788,6789,¬,Adel,nau,Adelnau,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,109,0,154750,1,21233,"an Ewr Durchlaucht von die Starostey Adel¬ || nau welche hart mit Krotoszyn gränzt, so"
 84,2,6805,6806,¬,einge,gangen,eingegangen,join,high,joined form occurs elsewhere in this corpus,False,17,,0,,3,,nd sind hier sonderbare Nachrichten einge¬ || gangen. — Alles ist dorten in Verwirrung w
-84,2,6807,6808,¬,be,herrscht,beherrscht,join,high,"joined form attested in DWDS (1,040,958 hits)",False,0,1040958,1,,6,,Maitresse den Kayser ganz unumschränkt be¬ || herrscht — Fü[rst] Reppnin soll arretirt s
+84,2,6807,6808,¬,be,herrscht,beherrscht,join,high,"joined form attested in DWDS (1,040,958 hits)",False,0,1040958,0,,6,,Maitresse den Kayser ganz unumschränkt be¬ || herrscht — Fü[rst] Reppnin soll arretirt s
 84,2,6808,6809,¬,Kurra,kins,Kurrakins,join,high,head is not a word on its own,False,0,0,0,39,1,,rst] Reppnin soll arretirt sein die Kurra¬ || kins sind alle weg Zubow hatt eilig müßen 
 84,2,6810,6811,¬,Ab,schied,Abschied,join,high,joined form occurs elsewhere in this corpus,False,5,,107,,1,,"urg kommen, und Panin soll auch seinen Ab¬ || schied gefordert haben — die Kayserin ist "
 85,1,6834,6835,¬,Gü,ther,Güther,join,high,joined form occurs elsewhere in this corpus,False,11,,1,,2,,ie mir die Vertauschung Ihre Südpreuß: Gü¬ || ther gegen die Domainen Aemter Krotoszyn u
 85,1,6841,6842,¬,anſehn,lich,anſehnlich,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,13,,"euen richtigen Veranschlagung noch anſehn¬ || lich erhöhet werden kann, weil der Kr[iege"
-85,1,6844,6845,¬,wür,de,würde,join,high,joined form occurs elsewhere in this corpus,False,325,,1,,22,,"d von 26,000. Rthl. erhalten hat. Ich wür¬ || de also, ohne diesen Vortheil zu rechnen; "
-85,1,6845,6846,¬,da,rauf,darauf,join,high,joined form occurs elsewhere in this corpus,False,126,,451,,5,,"e diesen Vortheil zu rechnen; und ohne da¬ || rauf Rücksicht zu nehmen, daß die überflüß"
+85,1,6844,6845,¬,wür,de,würde,join,high,joined form occurs elsewhere in this corpus,False,324,,1,,22,,"d von 26,000. Rthl. erhalten hat. Ich wür¬ || de also, ohne diesen Vortheil zu rechnen; "
+85,1,6845,6846,¬,da,rauf,darauf,join,high,joined form occurs elsewhere in this corpus,False,125,,450,,5,,"e diesen Vortheil zu rechnen; und ohne da¬ || rauf Rücksicht zu nehmen, daß die überflüß"
 85,1,6846,6847,¬,Wal,dung,Waldung,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,3,,"ksicht zu nehmen, daß die überflüßige Wal¬ || dung ſehr bedeutende, und vortheilhafte Ro"
-85,1,6847,6848,¬,zu,lässt,zulässt,join,high,"joined form attested in DWDS (1,974,188 hits)",False,0,1974188,2943,,2,,"bedeutende, und vortheilhafte Rodungen zu¬ || lässt, ſchon nach dem gegenwärtigen Zustan"
+85,1,6847,6848,¬,zu,lässt,zulässt,join,high,"joined form attested in DWDS (1,974,188 hits)",False,0,1974188,2942,,2,,"bedeutende, und vortheilhafte Rodungen zu¬ || lässt, ſchon nach dem gegenwärtigen Zustan"
 85,1,6849,6850,¬,Gü,ther,Güther,join,high,joined form occurs elsewhere in this corpus,False,11,,1,,2,,ht. gegen den angegebenen Ertrag Ihrer Gü¬ || ther und der darauf zuzuschießenden Capita
 85,1,6850,6851,¬,ver,lieren,verlieren,join,high,joined form occurs elsewhere in this corpus,False,5,,2,,1,,"der darauf zuzuschießenden Capitalien ver¬ || lieren. Bey dieser Lage der Sache, die Ewr"
 85,1,6854,6855,¬,ver,anschlagte,veranschlagte,join,high,"joined form attested in DWDS (274,903 hits)",False,0,274903,2,,1,,em jährlichen Ertrage von 8650. Rthl. ver¬ || anschlagte
-85,2,6859,6860,¬,wer,den,werden,join,high,joined form occurs elsewhere in this corpus,False,900,,33,,2784,,",500. rt. jährlichen Ertrag gewähren, wer¬ || den Sie selbst einsehen, daß der Staat sic"
+85,2,6859,6860,¬,wer,den,werden,join,high,joined form occurs elsewhere in this corpus,False,902,,33,,2789,,",500. rt. jährlichen Ertrag gewähren, wer¬ || den Sie selbst einsehen, daß der Staat sic"
 85,2,6864,6865,¬,derglei,chen,dergleichen,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,4,,"in[ister]: v Voß aufgegeben, alle derglei¬ || chen Anträge von der Hand zu weisen. Dem"
-85,2,6873,6874,¬,wo,mit,womit,join,high,joined form occurs elsewhere in this corpus,False,9,,209,,1445,," Hochschätzung nicht verkennen werden, wo¬ || mit ich verbleibe"
+85,2,6873,6874,¬,wo,mit,womit,join,high,joined form occurs elsewhere in this corpus,False,9,,208,,1445,," Hochschätzung nicht verkennen werden, wo¬ || mit ich verbleibe"
 86,1,6900,6901,¬,Domai,nen,Domainen,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,6,,"ierigkeiten treffen würde, weil ein Domai¬ || nen Gut zwar vertauscht, aber nicht veräuß"
 86,1,6912,6913,¬,ge,halten,gehalten,join,high,joined form occurs elsewhere in this corpus,False,12,,13,,62,,an es auch nicht einmal der Mühe wehrt ge¬ || halten auch nur eine Feder deßhalb anzuset
 86,1,6914,6916,¬,Kro,toszyn,Krotoszyn,join,review,crosses a page break - check by hand,True,39,1110,0,17720,1,0,iegesrath Nöldichen erstattet und von Kro¬ || toszyn jener hohe Ertrag ohne Grund angeno
 86,2,6926,6927,¬,Praeroga,tiven,Praerogativen,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,," seyn, wenn bey der vorwaltenden Praeroga¬ || tiven der Stadt, welche den Dominio alle A"
 86,2,6929,6930,¬,abzufüh,renden,abzuführenden,join,high,"joined form attested in DWDS (4,305 hits)",False,0,4305,0,,1,,"von mir herein gezahlten und noch abzufüh¬ || renden alten Schulden, die ich garantiren "
 86,2,6937,6938,¬,Inn,halt,Innhalt,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,188,0,158281,6,2374214,Zahl der Ortschaften auch der Flächen Inn¬ || halt viel erheblicher als bey jenen sind.
-87,1,6984,6985,¬,her,vor,hervor,join,high,joined form occurs elsewhere in this corpus,False,9,,65,,295,,"it der Kammern unsägliche Hindernisse her¬ || vor gesucht wurden, so daß ich nie zum Zwe"
+87,1,6984,6985,¬,her,vor,hervor,join,high,joined form occurs elsewhere in this corpus,False,9,,66,,294,,"it der Kammern unsägliche Hindernisse her¬ || vor gesucht wurden, so daß ich nie zum Zwe"
 87,1,6997,6998,¬,gnä,dige,gnädige,join,high,joined form occurs elsewhere in this corpus,False,12,,0,,2,,chen wünschte. Der König gab mir eine gnä¬ || dige Antwort und alle andere Sachkundige M
 87,1,6998,6999,¬,ge,schehen,geschehen,join,high,joined form occurs elsewhere in this corpus,False,95,,13,,3,,"Sachkundige Männer sahen die Sache als ge¬ || schehen an, biß endlich erstlich der Minis"
 87,2,7015,7016,¬,abfüh,ren,abführen,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,6,, und von Polajewo 20/m rt: jährlich abfüh¬ || ren solle.
@@ -346,10 +346,10 @@
 88,1,7074,7075,¬,er,gebenen,ergebenen,join,high,"joined form attested in DWDS (4,875,601 hits)",False,0,4875601,1276,,2,,"Krotoszyn, worzu ich nach meiner schon er¬ || gebenen Erklärung Polajewo keinesweges mit"
 88,1,7077,7078,¬,Excel,lenz,Excellenz,join,high,joined form occurs elsewhere in this corpus,False,15,,1,,2,,"jene Gründe, lediglich auf die Euer Excel¬ || lenz in dieser Sache von den Commissarien "
 88,1,7078,7079,¬,Re,sultaten,Resultaten,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"Commissarien erstatteten Berichten und Re¬ || sultaten, nicht aber in der eignen Überzeu"
-88,1,7079,7080,¬,Be,schaffenheit,Beschaffenheit,join,high,"joined form attested in DWDS (208,917 hits)",False,0,208917,1,,1,, der eignen Überzeugung von der wahren Be¬ || schaffenheit des Amts Krotoszyn beruheten:
-88,1,7081,7082,¬,In,teresse,Interesse,join,high,joined form occurs elsewhere in this corpus,False,21,,1956,,1,," welchem Euer Excellenz das Königliche In¬ || teresse so gewissenhafft hierbey warteten,"
+88,1,7079,7080,¬,Be,schaffenheit,Beschaffenheit,join,high,"joined form attested in DWDS (208,917 hits)",False,0,208917,0,,1,, der eignen Überzeugung von der wahren Be¬ || schaffenheit des Amts Krotoszyn beruheten:
+88,1,7081,7082,¬,In,teresse,Interesse,join,high,joined form occurs elsewhere in this corpus,False,21,,1957,,1,," welchem Euer Excellenz das Königliche In¬ || teresse so gewissenhafft hierbey warteten,"
 88,1,7083,7084,¬,Renseigne,ments,Renseignements,join,high,head is not a word on its own,False,0,522,0,0,1,,ich nach den von mir genommenen Renseigne¬ || ments und nach Euer Excellenz in vorigen Z
-88,1,7092,7093,¬,mei,nem,meinem,join,high,joined form occurs elsewhere in this corpus,False,27,,1,,2,,"gemeßen halten, wenn ich mich bey dem mei¬ || nem Gesuch entgegen gestellten Gründen, be"
+88,1,7092,7093,¬,mei,nem,meinem,join,high,joined form occurs elsewhere in this corpus,False,28,,1,,2,,"gemeßen halten, wenn ich mich bey dem mei¬ || nem Gesuch entgegen gestellten Gründen, be"
 88,2,7098,7099,¬,Grun,de,Grunde,join,high,joined form occurs elsewhere in this corpus,False,46,,0,,22,,"ejenigen eigennützigen Absichten zum Grun¬ || de gelegen haben, wie solches in der That "
 88,2,7102,7103,¬,ver,sichert,versichert,join,high,joined form occurs elsewhere in this corpus,False,28,,2,,6,,"igen Gesinnungen halte ich mich daher ver¬ || sichert, daß dieselben diejenigen anderwei"
 89,1,7131,7133,,nicht,nicht,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,nicht || nicht schwer fallen das Resultat zu ziehen
@@ -357,12 +357,12 @@
 89,3,7158,7159,¬,ver,ursachen,verursachen,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,1,,nd Ewr Durchlaucht Kosten und Verdrus ver¬ || ursachen könten.
 89,3,7165,7166,¬,will,Er,willEr,join,high,"joined form attested in DWDS (10,331 hits)",False,0,10331,292,,1276,,was er will¬ || Er hatt zu diesem Ende mit seine Associes 
 89,3,7166,7167,¬,Cau,tion,Caution,join,high,joined form occurs elsewhere in this corpus,False,28,,0,,6,,u diesem Ende mit seine Associes eine Cau¬ || tion von 10/m rthl gemacht —
-89,4,7190,7191,¬,Rech,nungen,Rechnungen,join,high,joined form occurs elsewhere in this corpus,False,11,,1,,2,,rtet der Nöldiche. Hier habe ich die Rech¬ || nungen des Rentmeister Schmiedels der zur 
-89,4,7192,7193,¬,Be,sagen,Besagen,join,high,joined form occurs elsewhere in this corpus,False,2,,1,,103,,"n Administration selbige geführt diese Be¬ || sagen so viel oder weniger, das übrige ged"
+89,4,7190,7191,¬,Rech,nungen,Rechnungen,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,2,,rtet der Nöldiche. Hier habe ich die Rech¬ || nungen des Rentmeister Schmiedels der zur 
+89,4,7192,7193,¬,Be,sagen,Besagen,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,103,,"n Administration selbige geführt diese Be¬ || sagen so viel oder weniger, das übrige ged"
 89,6,7223,7224,¬,Ab,stands,Abstands,join,high,joined form occurs elsewhere in this corpus,False,5,,107,,1,,"on neuen Pächter angenommen, dem T das Ab¬ || stands quantum voraus bezahlen und es hern"
 89,7,7239,7240,¬,ge,standen,gestanden,join,high,joined form occurs elsewhere in this corpus,False,5,,13,,5,, so hohen Preisen als solche würcklich ge¬ || standen bezahlt ohne es laut werden zu laß
 89,8,7260,7261,¬,Kro,toszyner,Krotoszyner,join,high,joined form occurs elsewhere in this corpus,False,13,,0,,1,," zu zahlen, als bey der recherche der Kro¬ || toszyner, Polajewer und Ewr Durchlaucht Gü"
-89,8,7265,7266,¬,al,m,alm,join,high,"joined form attested in DWDS (3,483 hits)",False,0,3483,1,,299,,stin kan und will durch aus nicht mehr al¬ || 30/m rt. geben — Nising soll die Instrumen
+89,8,7265,7266,¬,al,m,alm,join,high,"joined form attested in DWDS (3,483 hits)",False,0,3483,1,,298,,stin kan und will durch aus nicht mehr al¬ || 30/m rt. geben — Nising soll die Instrumen
 89,8,7267,7268,¬,For,mular,Formular,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,"as weniges nach dem hier eingesandten For¬ || mular abändern, als dan soll das Geld hier"
 91,2,7336,7337,¬,unbegrenz,testen,unbegrenztesten,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,"ich die Betheuerung der unbegrenz¬ || testen Ehrerbietigkeit hinzu, womit"
 92,1,7355,7356,¬,Verfü,gungen,Verfügungen,join,high,joined form occurs elsewhere in this corpus,False,12,,0,,1,,ürſtlichen Durchlaucht mitgetheilte Verfü¬ || gungen antworten zu können.
@@ -370,16 +370,16 @@
 93,1,7376,7377,¬,Stru,ensee,Struensee,join,high,joined form occurs elsewhere in this corpus,False,7,,1,,3,,rd. Heute schon hatte der Minister v Stru¬ || ensee sämtliche Acten Sr Majestät vorlegen
 93,2,7392,7393,¬,Gefällig,keit,Gefälligkeit,join,high,joined form occurs elsewhere in this corpus,False,3,,3,,9,,"z]: gegeben, und dieser hatt die Gefällig¬ || keit gehabt, es heute Sr Majestät vorzuleg"
 93,2,7395,7396,¬,ent,gegen,entgegen,join,high,joined form occurs elsewhere in this corpus,False,59,,0,,171,," gemacht, daß wenn Polajewo der Sache ent¬ || gegen stünde, ich diese Güter auf 30 Jahre"
-93,2,7408,7409,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,1,,4,,it die Niedernhallsche Sache glücklich be¬ || endigt wird.
+93,2,7408,7409,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,4,,it die Niedernhallsche Sache glücklich be¬ || endigt wird.
 93,3,7416,7417,¬,Durch,laucht,Durchlaucht,join,high,joined form occurs elsewhere in this corpus,False,1529,,519,,41,,einen nichts gethan als — haben Ewr Durch¬ || laucht aber die Gnade ihm schön zu begegne
 94,1,7440,7441,¬,Ma,jestät,Majestät,join,high,joined form occurs elsewhere in this corpus,False,85,,1,,3,,"heutiger Post abgehenden Schreiben Sr. Ma¬ || jestät des Königs, werden Ew. hochfürstlic"
 94,1,7445,7446,¬,Ba,lanciren,Balanciren,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,5,0,36530,1,0,"zzungen sodann gehörig gegen ein ander Ba¬ || lanciren zu können, und kann höchst Denens"
 94,1,7456,7458,,einschlägt,einschlägt,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,"einschlägt || einschlägt, so werde ich mich doch nicht w"
-94,2,7459,7460,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,1,,4,,"che Durchlaucht völligen Zufriedenheit be¬ || endigt zu sehen, indem meine für höchstdie"
-94,2,7461,7462,¬,da,ran,daran,join,high,joined form occurs elsewhere in this corpus,False,20,,451,,1,,ehrung mich gewiß den wärmsten Antheil da¬ || ran nehmen läßt. Nichts in der Welt könnte
+94,2,7459,7460,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,4,,"che Durchlaucht völligen Zufriedenheit be¬ || endigt zu sehen, indem meine für höchstdie"
+94,2,7461,7462,¬,da,ran,daran,join,high,joined form occurs elsewhere in this corpus,False,20,,450,,1,,ehrung mich gewiß den wärmsten Antheil da¬ || ran nehmen läßt. Nichts in der Welt könnte
 95,2,7493,7494,¬,Depar,tements,Departements,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,1,, Ewr Durchlaucht von Einteilung des Depar¬ || tements und von sonstigen wißen von Ihrer 
 97,1,7610,7611,¬,ge,antwortet,geantwortet,join,high,joined form occurs elsewhere in this corpus,False,13,,13,,8,,"en nehmen könten, worauf ihm der König ge¬ || antwortet. Es würde Ihn freuen Ewr Durchla"
-97,2,7624,7625,¬,we,der,weder,join,high,joined form occurs elsewhere in this corpus,False,47,,1,,3852,,"t beider bey Güter alles prüfen, damit we¬ || der der Staat oder Ewr Durchlaucht verlohr"
+97,2,7624,7625,¬,we,der,weder,join,high,joined form occurs elsewhere in this corpus,False,47,,1,,3850,,"t beider bey Güter alles prüfen, damit we¬ || der der Staat oder Ewr Durchlaucht verlohr"
 97,2,7626,7627,¬,öffent,liche,öffentliche,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,4,," dies soll nun nur noch durch eine öffent¬ || liche Cabinets Ordre bestätigt werden, und"
 97,2,7635,7636,¬,Unter,thänige,Unterthänige,join,high,joined form occurs elsewhere in this corpus,False,2,,132,,1,,ten] Geschäfte mündlich meine treue Unter¬ || thänige Meinungen — jezt mein Wahrhaft red
 99,1,7737,7738,¬,been,digt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,1,,3,,m Herzen liegen werden gewiß bestens been¬ || digt und alles ann erwünschten Ziele gebra
@@ -394,11 +394,11 @@
 101,2,7850,7851,¬,berei,chern,bereichern,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"mich auf Kosten Euer Majestät Casse berei¬ || chern wollen, als um meines Vortheils will"
 101,2,7854,7855,¬,behaup,tet,behauptet,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,3,,"Amts, wenn derselbe ganz unrichtig behaup¬ || tet hat, daß der Fond von"
 101,2,7864,7865,¬,über,nommen,übernommen,join,high,joined form occurs elsewhere in this corpus,False,10,,305,,4,,"bst, daß ich jene Ausgaben zu tragen über¬ || nommen habe."
-101,2,7878,7880,¬,Vor,werk,Vorwerk,join,review,crosses a page break - check by hand,True,12,66377,295,105411485,11,899584," ganz andere Bewandniß. Dies ist kein Vor¬ || werk, sondern 1 Holländer Hufe, welche der"
+101,2,7878,7880,¬,Vor,werk,Vorwerk,join,review,crosses a page break - check by hand,True,12,66377,294,105411485,11,899584," ganz andere Bewandniß. Dies ist kein Vor¬ || werk, sondern 1 Holländer Hufe, welche der"
 101,3,7891,7892,¬,Sae,culum,Saeculum,join,high,"joined form attested in DWDS (1,377 hits)",False,0,1377,0,,1,," zwar gros genug ist; so muß erst ein Sae¬ || culum vergehen, ehe solches wieder nutzbar"
 101,3,7897,7898,¬,Maje,stät,Majestät,join,high,joined form occurs elsewhere in this corpus,False,85,,0,,1,,"hlr. rentiren; so bitte Euer Königl. Maje¬ || stät ich alleruntertänigst dringendst, bey"
 101,4,7918,7919,¬,ge,rede,gerede,join,high,"joined form attested in DWDS (342,694 hits)",False,0,342694,13,,15,,"pruch nicht erklären kan, da die Sache ge¬ || rede noch heute so ist, wie damals."
-101,4,7925,7926,¬,der,durch,derdurch,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,41,3852,0,519,77747868,"privat Güter anzusehen, welches schon der¬ || durch hinreichend bewiesen wird, daß solch"
+101,4,7925,7926,¬,der,durch,derdurch,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,41,3850,0,519,77747868,"privat Güter anzusehen, welches schon der¬ || durch hinreichend bewiesen wird, daß solch"
 101,4,7931,7932,¬,Krotos,zyn,Krotoszyn,join,high,joined form occurs elsewhere in this corpus,False,39,,0,,2,,"as Propinations Recht in der Stadt Krotos¬ || zyn verlohren, wordurch die Einnahme von 4"
 101,5,7948,7949,¬,Retablisse,ment,Retablissement,join,high,head is not a word on its own,False,0,43,0,0,4,," herunter kommen muß, wenn das Retablisse¬ || ment aus den Revenuen bewürkt werden soll."
 101,6,7967,7968,¬,Krotos,zyn,Krotoszyn,join,high,joined form occurs elsewhere in this corpus,False,39,,0,,2,,"eser wird mit dem Netto Ertrag von Krotos¬ || zyn balancirt, mit 5 pro Ct zu Capital ger"
@@ -411,19 +411,19 @@
 102,2,8038,8039,¬,Confis,cations,Confiscations,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,," den Minister Hoym angegangen, das Confis¬ || cations Decret auch gegen der Prusimski pu"
 102,3,8051,8052,¬,Spec,tacle,Spectacle,join,high,joined form occurs elsewhere in this corpus,False,1,,1,,1,,"Winiecer Forst macht die Cammer viel Spec¬ || tacle, ich werde indes in kurzen selbst do"
 103,1,8096,8097,¬,Obliga,tion,Obligation,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,6,,"oß, da er erbietet sich schon eine Obliga¬ || tion die ich von Minister auf Kempen habe "
-103,1,8104,8106,¬,an,ſtalt,anſtalt,join,review,crosses a page break - check by hand,True,1,0,1005,203629291,3,925,"er reelle Nachricht erhalten, auch ist an¬ || ſtalt getroffen, daß ich die Documente weg"
-103,2,8109,8110,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,1,,4,," und Broniewskischen Sachen werden gut be¬ || endigt werden, nur die Brzyzer und Winicer"
-103,2,8118,8119,¬,An,laß,Anlaß,join,high,joined form occurs elsewhere in this corpus,False,2,,1005,,4,,"eyzupflichten scheint, geben mich dazu An¬ || laß."
-103,4,8160,8161,¬,Hämi,ſcher,Hämiſcher,join,high,head is not a word on its own,False,0,0,0,144,2,," mindeste vergehen, sondern nur blos Hämi¬ || ſcher Neid bey den täglichen Geplerr der M"
+103,1,8104,8106,¬,an,ſtalt,anſtalt,join,review,crosses a page break - check by hand,True,1,0,1004,203629291,3,925,"er reelle Nachricht erhalten, auch ist an¬ || ſtalt getroffen, daß ich die Documente weg"
+103,2,8109,8110,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,4,," und Broniewskischen Sachen werden gut be¬ || endigt werden, nur die Brzyzer und Winicer"
+103,2,8118,8119,¬,An,laß,Anlaß,join,high,joined form occurs elsewhere in this corpus,False,2,,1004,,4,,"eyzupflichten scheint, geben mich dazu An¬ || laß."
+103,4,8160,8161,¬,Hämi,ſcher,Hämiſcher,join,high,head is not a word on its own,False,0,0,0,144,1,," mindeste vergehen, sondern nur blos Hämi¬ || ſcher Neid bey den täglichen Geplerr der M"
 103,4,8175,8176,¬,dar,stellung,darstellung,join,high,joined form occurs elsewhere in this corpus,False,1,,4,,2,,"Prittwitzen unter seinen Nahmen diese dar¬ || stellung der Sache vorlegen, und nach dies"
 104,2,8214,8215,¬,Wün,sche,Wünsche,join,high,joined form occurs elsewhere in this corpus,False,49,,0,,6,,h trotz allem Gewäsche am Ziel meiner Wün¬ || sche gelange —
 104,2,8217,8218,¬,Gleich,gewicht,Gleichgewicht,join,high,"joined form attested in DWDS (460,070 hits)",False,0,460070,133,,3,,"König, wann die Güter einander das Gleich¬ || gewicht halten, Aprobiret — das Gleich gew"
 104,2,8218,8219,¬,ent,scheidet,entscheidet,join,high,"joined form attested in DWDS (10,289,661 hits)",False,0,10289661,0,,2,,", Aprobiret — das Gleich gewicht also ent¬ || scheidet — und die Freundschaft des Könige"
 104,3,8235,8236,¬,ge,sagt,gesagt,join,high,joined form occurs elsewhere in this corpus,False,91,,13,,100,,"nehmen — ich habe es dem Herrn bereits ge¬ || sagt, daß ich dies nicht kan — und ich wer"
-105,3,8305,8306,¬,an,vertraute,anvertraute,join,high,joined form occurs elsewhere in this corpus,False,1,,1005,,2,,"ürde da ich noch alle die mir gnädigst an¬ || vertraute Blanquets in Händen habe, hier s"
+105,3,8305,8306,¬,an,vertraute,anvertraute,join,high,joined form occurs elsewhere in this corpus,False,1,,1004,,2,,"ürde da ich noch alle die mir gnädigst an¬ || vertraute Blanquets in Händen habe, hier s"
 106,2,8336,8337,¬,Posen,schen,Posenschen,join,high,joined form occurs elsewhere in this corpus,False,3,,35,,6,,eht es fatal aus Nach einen von der Posen¬ || schen Regierung erlaßenen Contumacial Decr
-106,2,8344,8345,¬,wer,den,werden,join,high,joined form occurs elsewhere in this corpus,False,900,,33,,2784,,seits sehe nicht ab was aus der Sache wer¬ || den soll — Alle wege Chicaniren die Cammer
-106,2,8345,8346,¬,über,dem,überdem,join,high,joined form occurs elsewhere in this corpus,False,13,,305,,1063,," — Alle wege Chicaniren die Cammern, über¬ || dem werden von mehreren Seiten proceße for"
+106,2,8344,8345,¬,wer,den,werden,join,high,joined form occurs elsewhere in this corpus,False,902,,33,,2789,,seits sehe nicht ab was aus der Sache wer¬ || den soll — Alle wege Chicaniren die Cammer
+106,2,8345,8346,¬,über,dem,überdem,join,high,joined form occurs elsewhere in this corpus,False,13,,305,,1057,," — Alle wege Chicaniren die Cammern, über¬ || dem werden von mehreren Seiten proceße for"
 107,2,8397,8398,¬,erhalte,nes,erhaltenes,join,high,joined form occurs elsewhere in this corpus,False,3,,79,,3,,"b. v. Zastrow und von K[öckritz]. erhalte¬ || nes Schreiben, aus welchen die Frau Fürsti"
 107,2,8405,8406,¬,derge,ſtalt,dergeſtalt,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,3,,"heinlich an einigen Orten der Sache derge¬ || ſtalt vortragen laßen, daß man ſie nur"
 107,3,8418,8419,¬,Ver,bindung,Verbindung,join,high,joined form occurs elsewhere in this corpus,False,2,,2,,1,," Fürstin wäre Engel reine hätte keine Ver¬ || bindung mit einem andern, und wäre nur weg"
@@ -433,41 +433,38 @@
 108,2,8485,8486,¬,ge,standen,gestanden,join,high,joined form occurs elsewhere in this corpus,False,5,,13,,5,,ein ganzer Credit ist hin — Aufrichtig ge¬ || standen ich kan die Schmach nicht abwarten
 109,2,8546,8547,¬,Abwe,senheit,Abwesenheit,join,high,"joined form attested in DWDS (343,834 hits)",False,0,343834,0,,2,,iner Frau den Amts Pfänder in meiner Abwe¬ || senheit ins Hauß schickte — O Gott was muß
 112,2,8631,8632,¬,abſo,lut,abſolut,join,high,joined form occurs elsewhere in this corpus,False,50,,0,,1,," mir dahin bringen will, daß ich ihm abſo¬ || lut wieder als Geschäftsmann annehmen soll"
-112,2,8636,8637,¬,Wilde,Ganst,WildeGanst,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,1,,lles verwickelt ist andrehen laßen. Wilde¬ || Ganst und der Jude ſizzen Tage um Nacht be
-112,2,8647,8648,¬,vermäht,daß,vermähtdaß,join,high,head is not a word on its own,False,0,0,0,111,1904,,t den Grafen Schlabrendorff dahin vermäht¬ || daß er den Wechßel aus den Händen der Jude
+112,2,8636,8637,¬,Wilde,Ganst,WildeGanst,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,1,,lles verwickelt ist andrehen laßen. Wilde¬ || Ganst und der Jude ſizzen Tage und Nacht b
 112,2,8650,8651,¬,figu,riren,figuriren,join,high,head is not a word on its own,False,0,7,0,230,1,,"ie Juden müßen nur in der Geschichte figu¬ || riren, und daher glaube ich daß Schlabrend"
 114,1,8706,8707,¬,ein,mahl,einmahl,join,high,joined form occurs elsewhere in this corpus,False,51,,798,,37,,"schließen. — Gäbe der Himmel nur ein¬ || mahl einen günstigeren Augenblik, als"
 114,1,8709,8710,¬,gnä,digsten,gnädigsten,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,1,,"ie Schwerenoth bekommen, die jezt den gnä¬ || digsten Fürsten so drücken"
-114,1,8711,8712,¬,da,mit,damit,join,high,joined form occurs elsewhere in this corpus,False,251,,451,,1445,,"Wär es aber nur bald abgemacht, da¬ || mit Ew. Hochwohlg. nicht länger gekränkt"
+114,1,8711,8712,¬,da,mit,damit,join,high,joined form occurs elsewhere in this corpus,False,251,,450,,1445,,"Wär es aber nur bald abgemacht, da¬ || mit Ew. Hochwohlg. nicht länger gekränkt"
 114,2,8726,8727,¬,ab,gemacht,abgemacht,join,high,joined form occurs elsewhere in this corpus,False,43,,107,,121,,"binnen einigen Tagen muß alles ab¬ || gemacht seyn, — darauf können Ewr"
-114,2,8728,8729,¬,dar,auf,darauf,join,high,joined form occurs elsewhere in this corpus,False,126,,4,,1035,,"hwohlg. bestimmt rechnen, und so auch dar¬ || auf, daß Sie die gewißen Wechsel,"
+114,2,8728,8729,¬,dar,auf,darauf,join,high,joined form occurs elsewhere in this corpus,False,125,,4,,1035,,"hwohlg. bestimmt rechnen, und so auch dar¬ || auf, daß Sie die gewißen Wechsel,"
 114,2,8734,8735,¬,stünd,lich,stündlich,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,13,,"Mit meiner Gesundheit wird's stünd¬ || lich besser, — Morgen gehe ich aus."
-114,2,8736,8737,¬,dan,ke,danke,join,high,joined form occurs elsewhere in this corpus,False,6,,74,,1,,"Für die gnädige Theilnahme, dan¬ || ke ich unterthänigst; empfehle mich zum"
+114,2,8736,8737,¬,dan,ke,danke,join,high,joined form occurs elsewhere in this corpus,False,6,,75,,1,,"Für die gnädige Theilnahme, dan¬ || ke ich unterthänigst; empfehle mich zum"
 115,2,8765,8766,¬,Angelegen,heit,Angelegenheit,join,high,joined form occurs elsewhere in this corpus,False,24,,2,,10,,l er habe mit ihm in der Quest. Angelegen¬ || heit zu sprechen — vorläufig lege er ihm a
 116,1,8799,8800,¬,vorge,tragen,vorgetragen,join,high,joined form occurs elsewhere in this corpus,False,2,,1,,34,,ndern die Sache bald so bald anders vorge¬ || tragen wird. So heiſt es zum Beispiel daß
-116,1,8806,8807,¬,Geschwäh,und,Geschwähund,join,high,head is not a word on its own,False,0,0,0,0,5334,,er vor eine Unrecht verstandenes Geschwäh¬ || und fürchte nur daß Ewer Durchlaucht Ehre 
 116,2,8815,8816,¬,Erb,Zins,ErbZins,join,high,joined form occurs elsewhere in this corpus,False,2,,4,,38,," zu ewigen Zeiten 4 bis 5000 rt jährl Erb¬ || Zins zahlen müße, und daß Ewr Durchl Befeh"
 116,2,8822,8823,¬,aner,bieten,anerbieten,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,10,,"n und Entschloßenheit, verachtet ihr aner¬ || bieten beſonders alle Beſtechungen, ſo iſt"
-116,2,8823,8824,-,an,Ziele,anZiele,split,high,joined form unattested; both halves are real words,False,0,0,1005,203629291,26,12352247,"s alle Beſtechungen, ſo iſt man gleich an- || Ziele mit diese Brut."
 117,1,8861,8862,¬,Instru,ment,Instrument,join,high,joined form occurs elsewhere in this corpus,False,20,,0,,4,,"bach gefahren, und habe diesen das Instru¬ || ment, wie es v. Grotowski ausstellen muß e"
 117,1,8867,8868,¬,Instru,ment,Instrument,join,high,joined form occurs elsewhere in this corpus,False,20,,0,,4,," zu schicken damit er das Cessions Instru¬ || ment vollzieht, wornach ich denn die Sache"
 117,2,8883,8884,¬,ge,macht,gemacht,join,high,joined form occurs elsewhere in this corpus,False,121,,13,,82,,"t eine ganz außerordentliche Sensation ge¬ || macht, das Volck hat laut gejubelt, und ma"
 117,2,8890,8891,¬,ge,schrieben,geschrieben,join,high,joined form occurs elsewhere in this corpus,False,61,,13,,6,,r hat mit gestriger Post an M Stösseln ge¬ || schrieben und ist redlich von nun an bemüh
-118a,1,8933,8934,-,tro,Dieſen,troDieſen,split,high,joined form unattested; both halves are real words,False,0,0,0,2735,226,15,"laucht indes daß doch mit den Leuten, tro- || Dieſen trüben Aussichten contrahirt werden"
 118a,2,8951,8952,¬,ge,wis,gewis,join,high,joined form occurs elsewhere in this corpus,False,73,,13,,1,,ner Anschlag geschickt. Der verspricht ge¬ || wis zu kommen und gleich viel Geld mitzubr
-120,1,9083,9084,¬,Instru,Quest,InstruQuest,join,high,head is not a word on its own,False,0,0,0,351,8,,"hend — Sie ſchlägt es vnnd ab, das Instru¬ || Quest: ehender heraus zu geben, bis ſie di"
+120,1,9083,9084,¬,Instru,Quest,InstruQuest,join,high,head is not a word on its own,False,0,0,0,351,8,,"hend — Sie ſchlägt es rund ab, das Instru¬ || Quest: ehender heraus zu geben, bis ſie di"
 120,2,9088,9089,¬,gebrau,chen,gebrauchen,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,4,,daß Ewr Durchlaucht solche apparte gebrau¬ || chen können — Auch der Accept wegen des 2t
-122,1,9114,9115,¬,Hus,sinitz,Hussinitz,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,anis reiſet ſo eben mit der Poſt nach Hus¬ || sinitz ab — ich verspreche mir von dieſer 
+122,1,9114,9115,¬,Hus,sinietz,Hussinietz,split,high,joined form unattested; both halves are real words,False,0,0,0,35166,1,0,anis reiſet ſo eben mit der Poſt nach Hus¬ || sinietz ab — ich verspreche mir von dieſer
 123,1,9125,9126,¬,Schrei,ben,Schreiben,join,high,joined form occurs elsewhere in this corpus,False,330,,0,,9,,"ielt ich per Estaffette beigehende Schrei¬ || ben des p Kunckel, welches ich Ewr Hochfür"
-125,1,9168,9169,¬,Hoch,fürstliche,Hochfürstliche,join,high,joined form occurs elsewhere in this corpus,False,275,,22,,6,,kommen — Sie wollen im 4 Uhr bey Ewr Hoch¬ || fürstliche Durchlaucht sein.
+123,1,9126,9127,¬,submis,sest,submissest,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"ich Ewr Hochfürstliche Durchlaucht submis¬ || sest einreiche, und um Hochdero Verhaltung"
+125,1,9168,9169,¬,Hoch,fürstliche,Hochfürstliche,join,high,joined form occurs elsewhere in this corpus,False,275,,22,,6,,kommen — Sie wollen um 4 Uhr bey Ewr Hoch¬ || fürstliche Durchlaucht sein.
 125,1,9170,9171,¬,darü,ber,darüber,join,high,joined form occurs elsewhere in this corpus,False,75,,0,,20,," habe hier etwas mit sie verhandelt, darü¬ || ber werde ich Euer Durchlaucht Nachmittag"
-126,1,9183,9184,¬,Glaubensbrü,der,Glaubensbrüder,join,high,"joined form attested in DWDS (17,090 hits)",False,0,17090,0,,3852,,wollen nun zurück eilen. Ihre Glaubensbrü¬ || der zusammen ziehen und in 14 Tage alles a
+126,1,9183,9184,¬,Glaubensbrü,der,Glaubensbrüder,join,high,"joined form attested in DWDS (17,090 hits)",False,0,17090,0,,3850,,wollen nun zurück eilen. Ihre Glaubensbrü¬ || der zusammen ziehen und in 14 Tage alles a
 128,2,9246,9247,¬,liqui,dirn,liquidirn,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,0,1455,1,1820,"2600 baar bezahlt haben, hiernächst liqui¬ || dirn sie für Bauten pp an 8000 rt. Wann nu"
 128,2,9254,9255,¬,ab,gefaßt,abgefaßt,join,high,joined form occurs elsewhere in this corpus,False,1,,107,,3,,"haben müßen. Der Contract ist schlecht ab¬ || gefaßt, dient nur für die Pächter und ist "
-128,3,9270,9271,¬,ge,wonnen,gewonnen,join,high,joined form occurs elsewhere in this corpus,False,44,,13,,4,,"men muß. Hierdurch ist erstaunend viel ge¬ || wonnen, und es macht die neuern Collonaten"
+128,3,9270,9271,¬,ge,wonnen,gewonnen,join,high,joined form occurs elsewhere in this corpus,False,44,,13,,4,,"men muß. Hierdurch ist erstaunend viel ge¬ || wonnen, und es macht die neuern Colloniste"
 128,3,9272,9273,¬,aufzuhe,ben,aufzuheben,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,9,,h die 3 B. den Olesnicer Contract aufzuhe¬ || ben und die generelle dismembration zu bes
 128,3,9274,9275,¬,proxe,neticum,proxeneticum,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,nschen. Sie verlangen pro Hube 3 rt proxe¬ || neticum und überhaupt 9 Hufen frey —
-128,3,9278,9279,¬,Be,lohnung,Belohnung,join,high,"joined form attested in DWDS (451,216 hits)",False,0,451216,1,,1,,hen überwinden. Er verdient eine große Be¬ || lohnung. Durch seine Hülfe werde ich mit d
+128,3,9278,9279,¬,Be,lohnung,Belohnung,join,high,"joined form attested in DWDS (451,216 hits)",False,0,451216,0,,1,,hen überwinden. Er verdient eine große Be¬ || lohnung. Durch seine Hülfe werde ich mit d
 129,1,9322,9323,¬,antwor,tet,antwortet,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,3,,lzig hofte ich sehr — Aber Amelang antwor¬ || tet nicht. Wäre da ein Strahl von Hoffnung
 129,1,9330,9331,¬,em,pfehlen,empfehlen,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,1,,r die Güter jedem Kauflustigen bestens em¬ || pfehlen und anzeigen solle — den auf diese
 131,1,9405,9406,¬,Kol,tzig,Koltzig,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,lles so einleiten daß Ewr Durchlaucht Kol¬ || tzig oder das Darlehn erhalten. Mann giebt
@@ -486,22 +483,22 @@
 134,6,9699,9700,¬,Inva,liden,Invaliden,join,high,joined form occurs elsewhere in this corpus,False,100,,0,,1,,t der Sach nichts zu thun haben. Die Inva¬ || liden Casse will kein Geld geben — eben so
 134,6,9709,9710,¬,Con,tracte,Contracte,join,high,joined form occurs elsewhere in this corpus,False,18,,1,,1,,egeben und sich mit sie in Societaets Con¬ || tracte eingelaßen hat. Es wird am Ende not
 134,7,9733,9734,¬,Hy,potheque,Hypotheque,join,high,joined form occurs elsewhere in this corpus,False,56,,0,,2,,auchs geben — Man fordert aber sichere Hy¬ || potheque. Wo soll ich diese aber hernehmen
-135,1,9771,9772,¬,angewie,seine,angewieseine,join,high,head is not a word on its own,False,0,0,0,31,193,,"ne, und auf die ersten Kaufgelder angewie¬ || seine Provision von 2 pc. von denen erster"
+135,1,9771,9772,¬,angewie,seine,angewieseine,join,high,head is not a word on its own,False,0,0,0,31,192,,"ne, und auf die ersten Kaufgelder angewie¬ || seine Provision von 2 pc. von denen erster"
 135,2,9795,9796,¬,bemü,hung,bemühung,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,," mögte, für diese seine Nachweisung, bemü¬ || hung und den mir dadurch geleisteten Diens"
-135,2,9809,9810,¬,erfau,den,erfauden,join,high,head is not a word on its own,False,0,0,0,0,2784,,"dem Herrn Ordens komm. Rath Ludolff erfau¬ || den werden solte, daß solche einen rechten"
+135,2,9809,9810,¬,erfau,den,erfauden,join,high,head is not a word on its own,False,0,0,0,0,2789,,"dem Herrn Ordens komm. Rath Ludolff erfau¬ || den werden solte, daß solche einen rechten"
 135,2,9814,9815,¬,ver,kaufen,verkaufen,join,high,joined form occurs elsewhere in this corpus,False,16,,2,,33,,arleiher dieser 60/m rt. fernerweitig ver¬ || kaufen können gefallen laßen müßen.
-136,1,9838,9839,¬,be,würkt,bewürkt,join,high,joined form occurs elsewhere in this corpus,False,16,,1,,3,,"elben Ewr Hochfürſtl. Durchlaucht Ruhe be¬ || würkt, und mein Dicker H Schwager auch zuf"
+136,1,9838,9839,¬,be,würkt,bewürkt,join,high,joined form occurs elsewhere in this corpus,False,16,,0,,3,,"elben Ewr Hochfürſtl. Durchlaucht Ruhe be¬ || würkt, und mein Dicker H Schwager auch zuf"
 136,3,9878,9879,¬,Lucke,dini,Luckedini,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,0,58279,2,14460,"n, nach welchem, was das Attest des Lucke¬ || dini[?] eingeht, die Güter sofort eingezog"
-136,3,9890,9891,¬,zu,rück,zurück,join,high,joined form occurs elsewhere in this corpus,False,199,,2943,,13,, die 27/m rt. hatt sofort auf Trąbczyn zu¬ || rück gehen und wird sich hernach beßer beh
+136,3,9890,9891,¬,zu,rück,zurück,join,high,joined form occurs elsewhere in this corpus,False,199,,2942,,13,, die 27/m rt. hatt sofort auf Trąbczyn zu¬ || rück gehen und wird sich hernach beßer beh
 136,5,9937,9938,¬,angrän,Zende,angränZende,join,high,head is not a word on its own,False,0,6,0,9,1,,hts geben. Indes hat sich der dort angrän¬ || Zende v Biskupski aus Kuchar bey mir gemel
-136,5,9940,9942,¬,Collo,nisten,Collonisten,join,review,crosses a page break - check by hand,True,23,0,0,779,2,49843,n weil er schon viel Händel mit die Collo¬ || nisten gehabt hatt. Den dieser Strich soll
+136,5,9940,9942,¬,Collo,nisten,Collonisten,join,review,crosses a page break - check by hand,True,24,0,0,779,2,49843,n weil er schon viel Händel mit die Collo¬ || nisten gehabt hatt. Den dieser Strich soll
 136,6,9947,9948,¬,la,virn,lavirn,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,4,1645093,1,16,Grądzyń muß ich der Pfaffen wegen noch la¬ || virn — den diese verlangen frei Bau und Br
 136,7,9968,9969,¬,Inzwi,schen,Inzwischen,join,high,joined form occurs elsewhere in this corpus,False,66,,0,,6,,"inkämt, wird in Tresor abgeliefert. Inzwi¬ || schen wird dies einer am Capital von etwan"
 136,8,9996,9997,¬,Bürger,meister,Bürgermeister,join,high,joined form occurs elsewhere in this corpus,False,13,,10,,4,,e von Posen über Peisern an Justiz Bürger¬ || meister Schenck mit alle an Glenck seit ei
 136,8,9999,10000,¬,herun,treibe,heruntreibe,join,high,head is not a word on its own,False,0,0,0,139,3,," und 3 kleinere — Wie kan aus solch herun¬ || treibe, was klugns werden, und was macht d"
-136,10,10036,10037,¬,ab,Ich,abIch,join,high,"joined form attested in DWDS (1,366 hits)",False,0,1366,107,,4519,,uhr unter Kummer und Sorge nach Kalisz ab¬ || Ich habe den saubern Herrn nun noch nicht 
+136,10,10036,10037,¬,ab,Ich,abIch,join,high,"joined form attested in DWDS (1,366 hits)",False,0,1366,107,,4520,,uhr unter Kummer und Sorge nach Kalisz ab¬ || Ich habe den saubern Herrn nun noch nicht 
 136,11,10043,10044,¬,irrepa,räblen,irreparäblen,join,high,head is not a word on its own,False,0,0,0,0,1,, rachsüchtigen Bösen und würcklich irrepa¬ || räblen neidischen Menschen halte.
-136,11,10055,10056,¬,Be,stimmten,Bestimmten,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,1,,"l die Uebergabe sein. Ist er nicht zur Be¬ || stimmten Zeit da, so hat Dąmbrowski eine A"
+136,11,10055,10056,¬,Be,stimmten,Bestimmten,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"l die Uebergabe sein. Ist er nicht zur Be¬ || stimmten Zeit da, so hat Dąmbrowski eine A"
 136,12,10065,10066,¬,Lombar,dini,Lombardini,join,high,joined form occurs elsewhere in this corpus,False,27,,0,,2,,"das Darlehn und bringe das Geld an Lombar¬ || dini, von da eile ich nach Trąbczyn und ha"
 137,1,10084,10085,¬,Franck,furth,Franckfurth,join,held,joined form occurs elsewhere in this corpus,False,0,46,0,149422,2,168578,dländer sey verreist. Sie würde in Franck¬ || furth alles berichtigen. Da ich heute hier
 137,2,10104,10105,¬,ge,wonnen,gewonnen,join,high,joined form occurs elsewhere in this corpus,False,44,,13,,4,, etliche Siebenzig tausend rt. dadurch ge¬ || wonnen. Hätte ich mir ehender alleine und 
@@ -512,21 +509,21 @@
 139,2,10188,10189,¬,ver,geblich,vergeblich,join,high,joined form occurs elsewhere in this corpus,False,9,,2,,2,,keine Sylbe. Hier nage ſizze ich hier ver¬ || geblich — Gott es ist schrecklich was sich
 139,3,10208,10209,¬,ver,ſäumen,verſäumen,join,high,joined form occurs elsewhere in this corpus,False,5,,2,,2,,d nach Betsche ab in dorten nichts zu ver¬ || ſäumen — den mit Bornsted wird es viel Lär
 139,4,10231,10232,¬,gestan,gestand,gestangestand,join,high,head is not a word on its own,False,0,0,0,177,2,,an über dies Gewäſche werden — den gestan¬ || gestand Meltzer doch ein hätte man auch nu
-140,1,10274,10276,¬,Vor,Vorwerk,VorVorwerk,catchword,high,fragment repeats the next page opening,True,0,,295,,12,, in Händen hätte nach welchen sie das Vor¬ || Vorwerk Abre und den grösten Theil der Wal
+140,1,10274,10276,¬,Vor,Vorwerk,VorVorwerk,catchword,high,fragment repeats the next page opening,True,0,,294,,12,, in Händen hätte nach welchen sie das Vor¬ || Vorwerk Abre und den grösten Theil der Wal
 140,3,10311,10312,¬,Con,tract,Contract,join,high,joined form occurs elsewhere in this corpus,False,93,,1,,1,, zwischen sie geschloßenen Societaets Con¬ || tract heraus giebt.
 140,4,10340,10341,¬,ge,haußet,gehaußet,join,held,"held: a real break, checked against the original scan (2026-09-28)",False,0,0,13,215421,1,0,"rt und was die Diebe noch ein Jahrhier ge¬ || haußet hätte, so waren die ſchönen Güter n"
 140,5,10354,10355,¬,Men,schen,Menschen,join,high,joined form occurs elsewhere in this corpus,False,159,,3,,6,,uf des erhabensten grösten Mannes und Men¬ || schen freundes —
 140,5,10368,10369,¬,ver,ſchneden,verſchneden,join,held,"held: a real break, confirmed by the editor on the scan (2026-09-28)",False,0,0,2,0,1,21,"echtens abmachen, und bey Gott nichts ver¬ || ſchneden, aber in der Geſchichte kan ich o"
-140,5,10370,10371,¬,in,tressiren,intressiren,join,high,joined form occurs elsewhere in this corpus,False,1,,1956,,1,,"als, um Gott weis welche Menschen alle in¬ || tressiren sich vor den Armen wicht und sei"
+140,5,10370,10371,¬,in,tressiren,intressiren,join,high,joined form occurs elsewhere in this corpus,False,1,,1957,,1,,"als, um Gott weis welche Menschen alle in¬ || tressiren sich vor den Armen wicht und sei"
 140,6,10377,10378,¬,Con,tracten,Contracten,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,1,,"n alle, daß sie kein Geld sondern die Con¬ || tracten beſtimmte Summen Holz haben wollen"
 140,6,10379,10380,¬,zer,nichten,zernichten,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,ie in den Kauf mit den Unterthanen zu zer¬ || nichten. Hier werde ich aber mit die Gaune
-140,6,10390,10391,-,ge,daß,gedaß,split,high,joined form unattested; both halves are real words,False,0,11,13,215421,1904,17145440,e nicht ehender als den 2ten Aug nötig ge- || daß das Geld an Broniewski erlegt würde.
+140,6,10390,10391,-,ge,daß,gedaß,split,high,joined form unattested; both halves are real words,False,0,11,13,215421,1903,17145440,e nicht ehender als den 2ten Aug nötig ge- || daß das Geld an Broniewski erlegt würde.
 141,1,10439,10440,¬,ge,zogen,gezogen,join,high,joined form occurs elsewhere in this corpus,False,27,,13,,6,," hat sich wohl weißlich aus dem Staube ge¬ || zogen, ein hernach alles auf den einfältig"
 141,2,10457,10458,¬,ange,bracht,angebracht,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,4,,ein Mensch hier hat sie beim Theater ange¬ || bracht und giebt Bälle für die ganze Bande
 142,1,10480,10481,¬,ver,muthlich,vermuthlich,join,high,joined form occurs elsewhere in this corpus,False,10,,2,,2,,"sagt Bornstädt, daß er abreisen will. ver¬ || muthlich ist sein Reise Geld all. Ich lies"
 142,1,10482,10483,¬,verschie,dene,verschiedene,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,1,,"die Papiere, oder eigentlich die verschie¬ || dene Pacht und Vergleichs Contracte welche"
 142,2,10496,10497,¬,Hono,rarium,Honorarium,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,"en muß er, ohne daß ihm versprochene Hono¬ || rarium in dem Betscher Kaufs Geschäft, 750"
-143,1,10514,10515,¬,An,gelegenheit,Angelegenheit,join,high,joined form occurs elsewhere in this corpus,False,24,,1005,,19,, dieſelben betreffenden Entſchädigungs An¬ || gelegenheit zu unterrichten.
+143,1,10514,10515,¬,An,gelegenheit,Angelegenheit,join,high,joined form occurs elsewhere in this corpus,False,24,,1004,,19,, dieſelben betreffenden Entſchädigungs An¬ || gelegenheit zu unterrichten.
 143,1,10517,10518,¬,Ge,schäft,Geschäft,join,high,joined form occurs elsewhere in this corpus,False,38,,13,,2,,allerhöchst mit der Art wie dieses Ge¬ || schäft beendet worden zufrieden erklären; 
 145,2,10572,10573,¬,er,teilen,erteilen,join,high,joined form occurs elsewhere in this corpus,False,4,,1276,,2,,"stliche Durchlaucht doch den Befehl zu er¬ || teilen, daß der Contract auf das eiligste "
 145,2,10573,10574,¬,ab,gefordert,abgefordert,join,high,joined form occurs elsewhere in this corpus,False,2,,107,,10,,Contract auf das eiligste von Rochlitz ab¬ || gefordert und mittelst Vollmacht an H. p G
@@ -538,9 +535,9 @@
 146,4,10676,10677,¬,ge,löscht,gelöscht,join,high,joined form occurs elsewhere in this corpus,False,3,,13,,1,,ument verlohren gegangen es kan nichts ge¬ || löscht und folglich auch nichts bezahlt we
 146,4,10687,10688,¬,Regis,tratur,Registratur,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"en Radzinski ist alles besorgt, die Regis¬ || tratur ist aber in einer teuflischen Unord"
 147,1,10714,10715,¬,ohn,möglich,ohnmöglich,join,high,joined form occurs elsewhere in this corpus,False,4,,3,,81,,"n hat es ohne Zahl, ich kan auch aber ohn¬ || möglich"
-147,3,10745,10746,¬,La,ich,Laich,join,high,"joined form attested in DWDS (13,464 hits)",False,0,13464,4,,4519,,urchlaucht hingeben — aber Brandmarken La¬ || ich mich von Glenck und Rochlitz nicht laß
+147,3,10745,10746,¬,La,ich,Laich,join,high,"joined form attested in DWDS (13,464 hits)",False,0,13464,4,,4520,,urchlaucht hingeben — aber Brandmarken La¬ || ich mich von Glenck und Rochlitz nicht laß
 147,3,10752,10753,¬,Verhaltungs,Befehle,VerhaltungsBefehle,join,high,joined form occurs elsewhere in this corpus,False,1,,1,,21,,"ter Schenck bittet um baldige Verhaltungs¬ || Befehle wegen den Wrąbczyner Gründen, weil"
-148,1,10766,10767,¬,künfig,und,künfigund,join,high,head is not a word on its own,False,0,0,0,775,5334,,nsen jährlich — der Verstoß ist zu künfig¬ || und das ſchöne Gut ist beym Himmel verſchl
+148,1,10766,10767,¬,künfig,und,künfigund,join,high,head is not a word on its own,False,0,0,0,775,5346,,nsen jährlich — der Verstoß ist zu künfig¬ || und das ſchöne Gut ist beym Himmel verſchl
 149,2,10802,10803,¬,Lich,nowski,Lichnowski,join,high,joined form occurs elsewhere in this corpus,False,24,,13,,2,,"zur Bezahlung der Ge Schlabrendorff, Lich¬ || nowski und anderer drückenden Gläubigern n"
 149,3,10834,10835,¬,La,mentos,Lamentos,join,high,"joined form attested in DWDS (17,703 hits)",False,0,17703,4,,1,,be die Menschen mit ihren Geſuchen und La¬ || mentos an dem Justiz Bürgermeister Schenck
 149,3,10837,10838,¬,er,worbenes,erworbenes,join,high,"joined form attested in DWDS (2,766,591 hits)",False,0,2766591,1276,,1,," wieder schreit, daß ich ihm sein wohl er¬ || worbenes Eigenthum entreißen wolle."
@@ -551,18 +548,18 @@
 151,1,10888,10890,,besonders,besonders,,catchword,high,unmarked catchword: the page ends with the word the next page begins,True,,,,,,,besonders || besonders da sich solche schreckliche Ausf
 152,1,10947,10948,¬,widerwar,tigkeiten,widerwartigkeiten,join,high,head is not a word on its own,False,0,0,0,0,1,,"ist, ist nicht gut — Solte indes widerwar¬ || tigkeiten eintreten, die die dismembration"
 154,2,11024,11025,¬,ge,folgt,gefolgt,join,high,joined form occurs elsewhere in this corpus,False,2,,13,,9,,"eben, der mir bis hierher auf der Post ge¬ || folgt ist, dies Schreiben ist von solchen "
-154,2,11035,11036,¬,über,dem,überdem,join,high,joined form occurs elsewhere in this corpus,False,13,,305,,1063,,hen — Mitt mir will er sich so lange über¬ || dem herum schießen bis einen der 7﻿-hohlt.
+154,2,11035,11036,¬,über,dem,überdem,join,high,joined form occurs elsewhere in this corpus,False,13,,305,,1057,,hen — Mitt mir will er sich so lange über¬ || dem herum schießen bis einen der 7﻿-hohlt.
 155,1,11057,11058,¬,Schla,brendorffischen,Schlabrendorffischen,join,high,head is not a word on its own,False,0,0,0,686,1,,befehl: daß ich heute in betref der Schla¬ || brendorffischen Zahlung bey dem Herrn Kanz
 155,1,11060,11061,¬,Un,terredung,Unterredung,join,high,joined form occurs elsewhere in this corpus,False,4,,3,,1,,en Frist besprach. Das Resultat dieser Un¬ || terredung war nicht sehr tröstlich. Er sag
 155,1,11063,11064,¬,Post,Tag,PostTag,join,high,joined form occurs elsewhere in this corpus,False,2,,105,,42,,n und noch vor dem nächsten Berliner Post¬ || Tag geleisteten Zahlung von der Widerannah
-155,2,11073,11074,¬,be,stimt,bestimt,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,1,,"icht Antrage dahin zu machen, indem Er be¬ || stimt, überzeugt seyn will, daß die Graefi"
+155,2,11073,11074,¬,be,stimt,bestimt,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"icht Antrage dahin zu machen, indem Er be¬ || stimt, überzeugt seyn will, daß die Graefi"
 155,2,11075,11076,¬,Hochwohlge,bohren,Hochwohlgebohren,join,high,joined form occurs elsewhere in this corpus,False,51,,0,,4,,"auf nie einlassen würden. Euer Hochwohlge¬ || bohren, sehen aus diesen Aeußerungen den d"
 155,2,11082,11083,¬,unterthä,nig,unterthänig,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,"hle mich zu fernerer Gewogenheit unterthä¬ || nig, und haben die Ehre mit vollkommenster"
 155,2,11083,11084,¬,Ver,ehrung,Verehrung,join,high,joined form occurs elsewhere in this corpus,False,31,,2,,3,,und haben die Ehre mit vollkommenster Ver¬ || ehrung zu seyn.
 156,3,11134,11135,¬,Ausdrü,ken,Ausdrüken,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,"m Kanzler Hemuth in den bündigsten Ausdrü¬ || ken versichere lassen, daß ich an verfloss"
 156,3,11145,11146,¬,verantwort,lich,verantwortlich,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,13,,"bey meinen eignen Kindern verantwort¬ || lich machen, und es bleibt mir dahero nich"
 157,1,11192,11193,¬,Schla,brendorff,Schlabrendorff,join,high,joined form occurs elsewhere in this corpus,False,31,,0,,1,, ist alles gemacht — der Thörichten Schla¬ || brendorff Ihre Drohungen verlachen Ewr Dur
-157,1,11198,11199,¬,ver,laßen,verlaßen,join,high,joined form occurs elsewhere in this corpus,False,9,,2,,330,,"in darauf könten sich Ewr Durchlaucht ver¬ || laßen. — Pochammer ist jezt sehr solide, d"
+157,1,11198,11199,¬,ver,laßen,verlaßen,join,high,joined form occurs elsewhere in this corpus,False,9,,2,,329,,"in darauf könten sich Ewr Durchlaucht ver¬ || laßen. — Pochammer ist jezt sehr solide, d"
 157,2,11220,11221,¬,beru,higen,beruhigen,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,2,,"y habe ich ihm gebeten die Gräfin zu beru¬ || higen, und ihr zu sagen, daß ich Ihr dafür"
 158,1,11247,11248,¬,Ge,neral,General,join,high,joined form occurs elsewhere in this corpus,False,112,,13,,3,, nichts erhalten hätten sich der Braun Ge¬ || neral meiner nicht auf das thätigste angen
 158,3,11277,11278,¬,er,theilen,ertheilen,join,high,joined form occurs elsewhere in this corpus,False,12,,1276,,7,,"rig, nach Ewr Durchlaucht Schreiben zu er¬ || theilen, ausgedruckt haben — Ehre bleibt i"
@@ -578,7 +575,7 @@
 163,1,11516,11517,¬,pro,testationen,protestationen,join,high,joined form occurs elsewhere in this corpus,False,3,,42,,1,,"dem Landrath, schon vor 9 Monate hier pro¬ || testationen eingelegt und die Sache so ein"
 163,2,11546,11547,¬,ge,wiesen,gewiesen,join,high,joined form occurs elsewhere in this corpus,False,11,,13,,8,,"e kaufen wolte, von Glenck aber zurück ge¬ || wiesen würde. Meierowitz giebt 13000 baar "
 163,2,11551,11552,¬,Schwie,gersohns,Schwiegersohns,join,high,"joined form attested in DWDS (104,870 hits)",False,0,104870,0,,1,,h Grimm will auf den Nahmen seines Schwie¬ || gersohns das Gut Wittow kaufen; Er bietet 
-163,4,11597,11598,¬,her,ziehen,herziehen,join,high,"joined form attested in DWDS (49,174 hits)",False,0,49174,65,,42,, ich kaum wieder die Beine hinter mir her¬ || ziehen — der Ärger ist zu mancherlei.
+163,4,11597,11598,¬,her,ziehen,herziehen,join,high,"joined form attested in DWDS (49,174 hits)",False,0,49174,66,,42,, ich kaum wieder die Beine hinter mir her¬ || ziehen — der Ärger ist zu mancherlei.
 164,3,11672,11673,¬,Niederträch,tig,Niederträchtig,join,high,"joined form attested in DWDS (19,996 hits)",False,0,19996,0,,4,,"nicer Kerln geschloßen worden Niederträch¬ || tig aber ist es von leztern, daß er dennoc"
 164,4,11690,11691,¬,ge,nommen,genommen,join,high,joined form occurs elsewhere in this corpus,False,61,,13,,4,,heit die ich vorhero schon in Anspruch ge¬ || nommen hatte.
 165,1,11724,11725,¬,Nach,trag,Nachtrag,join,high,joined form occurs elsewhere in this corpus,False,4,,868,,4,,"n Durchlaucht den Befehl erhielte im Nach¬ || trag das zu sagen, was ich hier im Auszug "
@@ -599,7 +596,7 @@
 166,4,11843,11844,¬,Con,fusion,Confusion,join,high,joined form occurs elsewhere in this corpus,False,3,,1,,1,,"urch ein ganzes Menschen Alter in der Con¬ || fusion fortdauerte, als es sonsten gescheh"
 167,1,11858,11859,¬,Hochwohl,gebohren,Hochwohlgebohren,join,high,joined form occurs elsewhere in this corpus,False,51,,3,,3,,"ahren befehlen Sie mir nach Euer Hochwohl¬ || gebohren, unter Höchst Ihrer Empfehlung"
 167,1,11860,11861,¬,Höchstdiesel,ben,Höchstdieselben,join,high,joined form occurs elsewhere in this corpus,False,19,,0,,9,,"anliegenden Brief zu senden. Höchstdiesel¬ || ben würden gerne selbst geschrieben, ha¬"
-167,1,11861,11862,¬,ha,ben,haben,join,high,joined form occurs elsewhere in this corpus,False,553,,2,,9,,"ben würden gerne selbst geschrieben, ha¬ || ben, wenn nicht schon in einer Stunde die"
+167,1,11861,11862,¬,ha,ben,haben,join,high,joined form occurs elsewhere in this corpus,False,554,,2,,9,,"ben würden gerne selbst geschrieben, ha¬ || ben, wenn nicht schon in einer Stunde die"
 167,2,11871,11872,¬,voll,kommenster,vollkommenster,join,high,joined form occurs elsewhere in this corpus,False,5,,28,,1,,Gewogenheit und habe die Ehre in voll¬ || kommenster Verehrung zu beharren:
 168,2,11906,11907,¬,ei,ligst,eiligst,join,high,joined form occurs elsewhere in this corpus,False,13,,0,,1,,"ang eine Beſchreibung der ganzen Sache ei¬ || ligst überschickt, damit er dem H v Klewit"
 168,2,11911,11912,¬,Ar,beiten,Arbeiten,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,1,, indes für mich daß ich bey den vielen Ar¬ || beiten noch gegen eine Rotte bösewichter K
@@ -610,9 +607,9 @@
 169,4,12066,12067,¬,prio,ritæt,prioritæt,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,0,5717,1,0,"lte der Inhaber jener Hypotheque die prio¬ || ritæt einräumen, nun hat der Patron erfahr"
 169,4,12076,12077,¬,ge,funden,gefunden,join,high,joined form occurs elsewhere in this corpus,False,12,,13,,3,,"avor daß Sprengel seine 18 Morgen will ge¬ || funden haben, sollen Sie den Kerl wieder b"
 170,1,12098,12099,¬,Auf,trag,Auftrag,join,high,joined form occurs elsewhere in this corpus,False,12,,1035,,4,, zurück. Lezteren erklärte ich meinen Auf¬ || trag den ich an ihm hätte ganz in der Art 
-170,1,12100,12101,¬,son,dern,sondern,join,high,joined form occurs elsewhere in this corpus,False,129,,0,,6,,"r, er schien darüber nicht betroffen, son¬ || dern forschte darnach, wer ihm bey Sr Durc"
+170,1,12100,12101,¬,son,dern,sondern,join,high,joined form occurs elsewhere in this corpus,False,129,,0,,5,,"r, er schien darüber nicht betroffen, son¬ || dern forschte darnach, wer ihm bey Sr Durc"
 170,1,12105,12106,¬,entge,gengesetzten,entgegengesetzten,join,high,"joined form attested in DWDS (97,942 hits)",False,0,97942,0,,1,,"hnen, da er sähe, daß man bey einer entge¬ || gengesetzten Handlungsweise, nie sicher wä"
-170,1,12106,12107,¬,die,sen,diesen,join,high,joined form occurs elsewhere in this corpus,False,226,,4570,,9,,"Handlungsweise, nie sicher wären, und die¬ || sen einmal streng geahndet würde. Er versi"
+170,1,12106,12107,¬,die,sen,diesen,join,high,joined form occurs elsewhere in this corpus,False,226,,4571,,8,,"Handlungsweise, nie sicher wären, und die¬ || sen einmal streng geahndet würde. Er versi"
 170,2,12112,12113,¬,ehegefahr,das,ehegefahrdas,join,high,head is not a word on its own,False,0,0,0,9,1276,,"auch wirklich traf, und der mir ehegefahr¬ || das nemlichen erwiederte, nur mit dem Zusa"
 170,2,12119,12120,¬,Hoch,wohlgebohren,Hochwohlgebohren,join,high,joined form occurs elsewhere in this corpus,False,51,,22,,3,,"iner Handlungen entgegen sehen. Euer Hoch¬ || wohlgebohren, berichte ich dieses alles eb"
 170,2,12123,12124,¬,Ver,ehrung,Verehrung,join,high,joined form occurs elsewhere in this corpus,False,31,,2,,3,,renden Poß abgehen. In vollkommenſter Ver¬ || ehrung:
@@ -635,13 +632,13 @@
 174,2,12348,12349,-,unge,schaut,ungeschaut,split,high,joined form unattested; both halves are real words,False,0,392,0,3502,1,6341501,"n und die Kerls wurden nicht so ganz unge- || ﻿schaut forthin betrügen, den einen Fürste"
 174,2,12361,12362,¬,Sicher,heit,Sicherheit,join,high,joined form occurs elsewhere in this corpus,False,20,,19,,10,," die 100/m ich bey so sufficienter Sicher¬ || heit rechneten, den die 50/m. rt so man ge"
 175,1,12403,12404,¬,anlie,genden,anliegenden,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,2,,"em Befehl Euer Hochwohlgebohren die anlie¬ || genden Piecen zu übersenden, wovon das ein"
-175,1,12407,12408,¬,die,sen,diesen,join,high,joined form occurs elsewhere in this corpus,False,226,,4570,,9,,"dern Meinung zuschreiben, und was in die¬ || sen Sachen zu thun ist, besonders draengen"
-175,1,12411,12412,¬,wür,den,würden,join,high,joined form occurs elsewhere in this corpus,False,110,,1,,2784,,"öpft wurde, nicht etwas im bloßen, so wür¬ || den Höchst Sie sogleich die erforderliche "
+175,1,12407,12408,¬,die,sen,diesen,join,high,joined form occurs elsewhere in this corpus,False,226,,4571,,8,,"dern Meinung zuschreiben, und was in die¬ || sen Sachen zu thun ist, besonders draengen"
+175,1,12411,12412,¬,wür,den,würden,join,high,joined form occurs elsewhere in this corpus,False,110,,1,,2789,,"öpft wurde, nicht etwas im bloßen, so wür¬ || den Höchst Sie sogleich die erforderliche "
 176,1,12427,12428,¬,ge,horsamst,gehorsamst,join,high,joined form occurs elsewhere in this corpus,False,36,,13,,1,,"wohlgebohren, melde ich hierdurch ganz ge¬ || horsamst, daß gestern Nachmittag um"
 176,1,12429,12430,¬,Able,ben,Ableben,join,high,"joined form attested in DWDS (79,478 hits)",False,0,79478,0,,9,,hr p Estafette die Nachricht von dem Able¬ || ben des regierenden Fürsten zu Hohenlohe
 176,1,12436,12437,¬,hinzugetra,tenen,hinzugetratenen,join,high,head is not a word on its own,False,0,0,0,0,1,,"fallen, und endete durch einen hinzugetra¬ || tenen Schlagfluß, den 27ten frühe nach 10 "
 176,2,12439,12440,¬,Oehrin,gen,Oehringen,join,high,head is not a word on its own,False,0,234,0,0,67,,"n Frommes und rühmliches Leben. In Oehrin¬ || gen, so wie in allen Hohenlohischen Orten "
-176,2,12440,12441,¬,die,ses,dieses,join,high,joined form occurs elsewhere in this corpus,False,118,,4570,,2,," so wie in allen Hohenlohischen Orten die¬ || ses Stammtheils, wurde sogleich, laut dem"
+176,2,12440,12441,¬,die,ses,dieses,join,high,joined form occurs elsewhere in this corpus,False,119,,4571,,2,," so wie in allen Hohenlohischen Orten die¬ || ses Stammtheils, wurde sogleich, laut dem"
 176,2,12449,12450,¬,Par,tage,Partage,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,287,7,77361,118,709139,"einen gewissen falsch verstandenen Par¬ || tage Traktat gründen, zu üben, allein"
 176,2,12451,12452,¬,Ingel,finger,Ingelfinger,join,held,head is not a word on its own,False,0,100,1,337,1,1394459,"es wurde von den Anhaenger der Ingel¬ || finger Seite maennlich widerstanden, die"
 176,2,12453,12454,¬,Ingel,fingischen,Ingelfingischen,join,held,head is not a word on its own,False,0,0,1,337,1,0,"Trouppen zurückgewiesen, und die Ingel¬ || fingischen Besitz-Ergreifungs Patente-"
@@ -651,7 +648,7 @@
 176,3,12462,12463,¬,Fran,kens,Frankens,join,high,"joined form attested in DWDS (3,012,789 hits)",False,0,3012789,0,,1,,"gen Herrn der blühendsten Fluren Fran¬ || kens Höchstdieselben werden, auch die Reiß"
 176,3,12468,12469,¬,Ein,sicht,Einsicht,join,high,joined form occurs elsewhere in this corpus,False,3,,798,,4,,um so mehr Hochwohlgebohren weisen Ein¬ || sicht alle südpreußischen Angelegenheiten
 176,4,12475,12476,¬,anzuhän,gen,anzuhängen,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,67,,"die Versicherung wahrer Verehrung anzuhän¬ || gen, in der ich stets zu seyn die Ehre hab"
-177,1,12488,12489,¬,dor,ten,dorten,join,high,joined form occurs elsewhere in this corpus,False,146,,0,,484,,"ste gestern nach Südpreußen eilen und dor¬ || ten Getreide zu sammen zu treiben, Miniſt."
+177,1,12488,12489,¬,dor,ten,dorten,join,high,joined form occurs elsewhere in this corpus,False,147,,0,,484,,"ste gestern nach Südpreußen eilen und dor¬ || ten Getreide zu sammen zu treiben, Miniſt."
 177,3,12533,12534,¬,Dis,membration,Dismembration,join,high,joined form occurs elsewhere in this corpus,False,24,,6,,1,,"ennung der neuen Dörfer die durch die Dis¬ || membration bey Zagorowo, und Trąbczyn ent¬"
 177,3,12534,12535,¬,ent,stehen,entstehen,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,93,,"membration bey Zagorowo, und Trąbczyn ent¬ || stehen."
 177,4,12585,12586,¬,Con,tractmäßig,Contractmäßig,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,1,96931,1,0,Ihre Weide und Holzklazze[?] Con¬ || tractmäßig bestimmt.
@@ -664,25 +661,25 @@
 179,1,12700,12701,¬,Authen,tisches,Authentisches,join,high,"joined form attested in DWDS (754,582 hits)",False,0,754582,0,,1,,ent vor von welchen ich Morgen ein Authen¬ || tisches Attest über die für immer festehen
 179,2,12709,12710,¬,ab,gezahlt,abgezahlt,join,high,joined form occurs elsewhere in this corpus,False,1,,107,,24,,ne Reihe von Jahre dazu bis alles rein ab¬ || gezahlt werden wird.
 179,5,12797,12798,¬,zuge,sagt,zugesagt,join,high,joined form occurs elsewhere in this corpus,False,16,,1,,100,,"er Voigtey, und den 300 Morgen Wald, zuge¬ || sagt hätten, geschenkt — dies sey den doch"
-179,6,12812,12813,¬,an,den,anden,join,high,"joined form attested in DWDS (60,650 hits)",False,0,60650,1005,,2784,,rtinenz von der Herrschaft Betsche die an¬ || den Unterthanen verkauft ist — es sey nun 
+179,6,12812,12813,¬,an,den,anden,join,high,"joined form attested in DWDS (60,650 hits)",False,0,60650,1004,,2789,,rtinenz von der Herrschaft Betsche die an¬ || den Unterthanen verkauft ist — es sey nun 
 179,8,12881,12882,¬,antwor,ten,antworten,join,high,joined form occurs elsewhere in this corpus,False,18,,0,,484,,te und allen fals zu Estaffette zu antwor¬ || ten sonsten muß ich hier zu lange vergebli
 179a,3,12962,12963,¬,gewür,diget,gewürdiget,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,2,,ortrag einer Allergnädigste Ansicht gewür¬ || diget wird.
 179a,4,13000,13001,¬,bestim,menden,bestimmenden,join,high,"joined form attested in DWDS (120,555 hits)",False,0,120555,1,,1,,"ne in Succession, höchsten Orts zu bestim¬ || menden Ratis geschehen laßen,"
 179a,4,13003,13004,¬,haf,tende,haftende,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,1,,"uf den Gütern für die Invaliden Casse haf¬ || tende Ingrossat von 50000 rth, ferner dara"
-179a,6,13034,13035,¬,befriedigen,den,befriedigenden,join,high,"joined form attested in DWDS (200,644 hits)",False,0,200644,21,,2784,,"isten zu laßen, mit meinen zu befriedigen¬ || den Gläubigern Alles Nöthige gerichtlich o"
+179a,6,13034,13035,¬,befriedigen,den,befriedigenden,join,high,"joined form attested in DWDS (200,644 hits)",False,0,200644,21,,2789,,"isten zu laßen, mit meinen zu befriedigen¬ || den Gläubigern Alles Nöthige gerichtlich o"
 179a,6,13041,13042,¬,depo,sito,deposito,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,160,0,2212,1,1189,"htlich deponirten Gelder wiederum ex depo¬ || sito zu erheben, überhaupt Alles zu thun, "
 180,2,13079,13080,-,diene,könte,dienekönte,split,high,joined form unattested; both halves are real words,False,0,0,0,5096363,98,910,"cht die Mandatarien Ewr Durchlaucht diene- || könte ich allgegenwärtig sein, so solten k"
 180,2,13084,13085,¬,Ge,meinden,Gemeinden,join,high,joined form occurs elsewhere in this corpus,False,9,,13,,1,,"n, und thut er daß nicht, so werde die Ge¬ || meinden, die jezt für alles responsable se"
 180,2,13089,13090,¬,Stege,litz,Stegelitz,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,832,0,227738,1,15115,ist den 11ten d. ist Pochammer nach Stege¬ || litz zu den H. Geh[eimen]. Cab[inets]: Rat
 180,2,13097,13098,-,sezge,alles,sezgealles,join,high,head is not a word on its own,False,0,0,0,0,736,,"nur einmahl beendigt würde, den ich sezge- || alles meine hintenz und erlebe noch das nu"
 182,1,13112,13113,¬,ver,ehrtes,verehrtes,join,high,joined form occurs elsewhere in this corpus,False,10,,2,,1,,Ewr Hochfürstliche Durchlaucht höchst ver¬ || ehrtes Schreiben von 11ten dieses. Es enth
-182,1,13129,13130,¬,be,vollmächtigten,bevollmächtigten,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,1,,"chrieben, den Hof Fiscal Pochammer als be¬ || vollmächtigten empfohlen, damit er nur ein"
+182,1,13129,13130,¬,be,vollmächtigten,bevollmächtigten,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"chrieben, den Hof Fiscal Pochammer als be¬ || vollmächtigten empfohlen, damit er nur ein"
 182,2,13133,13134,¬,ent,nehmen,entnehmen,join,high,joined form occurs elsewhere in this corpus,False,7,,0,,129,," Ewr Durchlaucht daraus die Demarcken ent¬ || nehmen können, welche ich allewege einschl"
 182,3,13172,13173,¬,Zeug,niße,Zeugniße,join,high,joined form occurs elsewhere in this corpus,False,1,,7,,1,,"Jahr voraus weg — Titel, und falsche Zeug¬ || niße aber werde ich ihm nie gewähren. Ich "
 182,4,13194,13195,¬,Un,terkommen,Unterkommen,join,high,"joined form attested in DWDS (3,181 hits)",False,0,3181,3,,1,,"en, sich in seinen wünsche angemeßenes Un¬ || terkommen zu suchen."
 183,1,13208,13209,¬,Wenig,keit,Wenigkeit,join,high,joined form occurs elsewhere in this corpus,False,1,,58,,9,," sehr angegriffen, und selbst meine Wenig¬ || keit komt in Ihrer Geschichte vor"
 184,1,13225,13226,¬,ver,gessen,vergessen,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,1,,"neulich bey Abgang der Estaffette ver¬ || gessen worden; Euer Hochwohlgebohren,"
-184,1,13228,13229,¬,Gna,den,Gnaden,join,high,joined form occurs elsewhere in this corpus,False,20,,0,,2784,,"Ich empfehle mich Denenselben zu Gna¬ || den, und wünsche, daß dieselben ver¬"
+184,1,13228,13229,¬,Gna,den,Gnaden,join,high,joined form occurs elsewhere in this corpus,False,20,,0,,2789,,"Ich empfehle mich Denenselben zu Gna¬ || den, und wünsche, daß dieselben ver¬"
 184,1,13229,13230,¬,ver,gnügter,vergnügter,join,high,"joined form attested in DWDS (33,627 hits)",False,0,33627,2,,1,,"den, und wünsche, daß dieselben ver¬ || gnügter als ich leben mögten; denn ich"
 184,1,13235,13236,¬,glük,lich,glüklich,join,high,joined form occurs elsewhere in this corpus,False,1,,3,,13,,seyen noch so verdienstlos — dennoch glük¬ || lich gemacht werden. Mich ehrlichen Teufel
 184,2,13241,13242,¬,un,hold,unhold,join,held,"held: un¬hold, editor 2026-09-28",False,0,518,3,594768,1,115435,"aber wenn das Glück mir nicht ganz un¬ || hold ist, werde ich mich aus eigener Kraff"
@@ -691,7 +688,7 @@
 184,2,13248,13249,¬,ma,chen,machen,join,high,joined form occurs elsewhere in this corpus,False,182,,1,,4,,dem Ausbruch meines Herzens Gebrauch ma¬ || chen; aber etwas mußte ich dieselben
 184,2,13250,13251,¬,ver,führt,verführt,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,10,,"doch fühlen lassen, wie man mit mir ver¬ || führt. Die treuſte Verehrung bleibt"
 185,1,13260,13261,¬,er,betene,erbetene,join,high,joined form occurs elsewhere in this corpus,False,1,,1276,,1,,"die von Ewr Hochfürstliche Durchlaucht er¬ || betene Vollmachten und Blanquets entgegen,"
-187,2,13332,13333,¬,zu,rük,zurük,join,high,joined form occurs elsewhere in this corpus,False,20,,2943,,3,,damit ich die Hypotheque von 250000 rt zu¬ || rük bekomme.
+187,2,13332,13333,¬,zu,rük,zurük,join,high,joined form occurs elsewhere in this corpus,False,20,,2942,,3,,damit ich die Hypotheque von 250000 rt zu¬ || rük bekomme.
 188,1,13389,13390,¬,ge,liegt,geliegt,join,held,"held: a real break, confirmed by the editor on the scan (2026-09-28)",False,0,38,13,215421,45,29311974,rs H. Weigel hier bezahlt — Vorzüglich ge¬ || liegt es mir die bey Oppenheimer versezte 
 188,2,13409,13410,¬,gericht,lich,gerichtlich,join,high,joined form occurs elsewhere in this corpus,False,25,,30,,13,,"chaust ist völlig befriediget hat gericht¬ || lich quittirt, und es bleibe für Ewr Durch"
 188,2,13419,13420,¬,flei,ßiger,fleißiger,join,high,"joined form attested in DWDS (908,791 hits)",False,0,908791,0,,1,,"n, ob Schenck eine Can: oder ehrlich flei¬ || ßiger Kerl gewesen ist. Den er hatt den Au"
@@ -700,66 +697,66 @@
 189,1,13449,13450,¬,Angelegenhei,ten,Angelegenheiten,join,high,joined form occurs elsewhere in this corpus,False,55,,0,,484,,"schlesien zuzog, und die Angelegenhei¬ || ten dieser Herrschafft in Gemein¬"
 189,1,13450,13451,¬,Gemein,schafft,Gemeinschafft,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,109,3,426150,2,13710425,ten dieser Herrschafft in Gemein¬ || schafft mit denen Herrn Inspector
 189,2,13457,13458,¬,Ge,schäffts,Geschäffts,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,6,13,215421,1,1190,"als rechtschaffene und einsichtsvolle Ge¬ || schäffts-Männer bekannt sind, bin"
-189,2,13460,13461,¬,zu,rück,zurück,join,high,joined form occurs elsewhere in this corpus,False,199,,2943,,13,,"nach Breslau und von da in das Reich zu¬ || rück. Schlesien zu verlassen, ohne"
+189,2,13460,13461,¬,zu,rück,zurück,join,high,joined form occurs elsewhere in this corpus,False,199,,2942,,13,,"nach Breslau und von da in das Reich zu¬ || rück. Schlesien zu verlassen, ohne"
 189,2,13465,13466,¬,Er,laubnis,Erlaubnis,join,high,joined form occurs elsewhere in this corpus,False,9,,1276,,2,,selben ganz gehorsamst und die Er¬ || laubnis — Sie in Trąbczyn besuchen
 190,1,13495,13496,¬,Gewogen,heit,Gewogenheit,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,10,,"zusenden; dieselben mögten die Gewogen¬ || heit haben, und sie nach dero Ansicht aus¬"
 190,1,13496,13497,¬,aus,fertigen,ausfertigen,join,high,joined form occurs elsewhere in this corpus,False,8,,548,,3,,"heit haben, und sie nach dero Ansicht aus¬ || fertigen laſsen. Auch den Auszug aus"
 190,1,13501,13502,¬,Specu,lations,Speculations,join,high,head is not a word on its own,False,0,37,0,0,1,,"immer reger aber um so unsinniger Specu¬ || lations — Geist, sein Leichtsinn und seine"
 190,2,13511,13512,¬,Handlungs,weise,Handlungsweise,join,high,joined form occurs elsewhere in this corpus,False,3,,1,,24,,"fordern dieselben, zu gleicher Handlungs¬ || weise hierdurch auf; und ich müßte dero"
-190,2,13514,13515,¬,für,sten,fürsten,join,high,joined form occurs elsewhere in this corpus,False,241,,611,,10,,"kennen, wenn Sie dem Wunsche des für¬ || sten in dieser Hinsicht nicht entsprochen"
+190,2,13514,13515,¬,für,sten,fürsten,join,high,joined form occurs elsewhere in this corpus,False,241,,608,,10,,"kennen, wenn Sie dem Wunsche des für¬ || sten in dieser Hinsicht nicht entsprochen"
 190,3,13531,13532,¬,Ver,setzen,Versetzen,join,high,"joined form attested in DWDS (13,570 hits)",False,0,13570,2,,3,,"Zahlungs-Ausflucht sezt, habe ich zum Ver¬ || setzen, von Habseeligkeiten und zum Kleide"
 190,3,13534,13535,¬,abgedank,tes,abgedanktes,join,high,"joined form attested in DWDS (2,694 hits)",False,0,2694,0,,3,,"eine Zuflucht nehmen müßen. Mein abgedank¬ || tes Gesinde, hat den Lärmen noch mehr vers"
 190,3,13536,13537,¬,ge,bracht,gebracht,join,high,joined form occurs elsewhere in this corpus,False,52,,13,,4,,"nd da auch das Publicum in die Meinung ge¬ || bracht wurde, daß ich außer Bedeutung bey"
 190,3,13539,13540,¬,Schuld,ner,Schuldner,join,high,joined form occurs elsewhere in this corpus,False,4,,69,,4,, Credit auf mich meine zahlreichen Schuld¬ || ner wurden laut und ich mußte tägtäglich
 190,3,13547,13548,¬,niedri,gen,niedrigen,join,high,"joined form attested in DWDS (3,296,640 hits)",False,0,3296640,0,,67,,"gegen die Subtestation und einen niedri¬ || gen Verkauf gerettet, das ich aus Pflicht "
-191,2,13632,13633,¬,Rech,nungen,Rechnungen,join,high,joined form occurs elsewhere in this corpus,False,11,,1,,2,,"le als incolvendo an — machten große Rech¬ || nungen wegen den Exorbitanten Lieferungen,"
+191,2,13632,13633,¬,Rech,nungen,Rechnungen,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,2,,"le als incolvendo an — machten große Rech¬ || nungen wegen den Exorbitanten Lieferungen,"
 191,3,13651,13652,¬,Pro,zeß,Prozeß,join,high,joined form occurs elsewhere in this corpus,False,74,,42,,1,,em Pächtern und die Unterthanen einen Pro¬ || zeß am Hals zu werfen.
 191,5,13703,13704,¬,ver,worren,verworren,join,high,joined form occurs elsewhere in this corpus,False,4,,2,,1,," und vereint mit dem Pächter alles so ver¬ || worren, daß mich selbst grauelte in dies L"
 191,5,13708,13709,¬,ver,bunden,verbunden,join,high,joined form occurs elsewhere in this corpus,False,10,,2,,1,,"ort null und nichtig auch der Pächter ver¬ || bunden sey sogleich zu räumen, seine etwan"
 191,5,13709,13710,¬,Praeten,siones,Praetensiones,join,high,head is not a word on its own,False,0,0,0,0,1,,"ogleich zu räumen, seine etwanige Praeten¬ || siones aber in wege Rechtens geltend zu ma"
-191,5,13714,13715,¬,da,rauf,darauf,join,high,joined form occurs elsewhere in this corpus,False,126,,451,,5,,"riediget weis, und überdem bestehe ich da¬ || rauf daß mir die Gründe, welche die Bauren"
+191,5,13714,13715,¬,da,rauf,darauf,join,high,joined form occurs elsewhere in this corpus,False,125,,450,,5,,"riediget weis, und überdem bestehe ich da¬ || rauf daß mir die Gründe, welche die Bauren"
 191,5,13720,13721,¬,ge,boren,geboren,join,high,joined form occurs elsewhere in this corpus,False,1,,13,,1,," selbst käme, sie wären auf die Gründe ge¬ || boren und gezogen und diese räumten sie ni"
 191,6,13735,13736,¬,ohn,mächtig,ohnmächtig,join,high,"joined form attested in DWDS (81,100 hits)",False,0,81100,3,,2,," beym 43 zigsten aber ward die Bestie ohn¬ || mächtig. Ich bist ihm mit Waßer begießen, "
-191,8,13791,13792,¬,be,müht,bemüht,join,high,joined form occurs elsewhere in this corpus,False,27,,1,,1,,"eit von 6 Tagen beendiget, und war ich be¬ || müht die Deutschen die an etliche 40000 rt"
-191,8,13811,13812,¬,ausge,kommen,ausgekommen,join,high,"joined form attested in DWDS (480,807 hits)",False,0,480807,0,,125,,"e, und was während meiner Krankheit ausge¬ || kommen mit seiner Banden alle Käufer ab —"
+191,8,13791,13792,¬,be,müht,bemüht,join,high,joined form occurs elsewhere in this corpus,False,27,,0,,1,,"eit von 6 Tagen beendiget, und war ich be¬ || müht die Deutschen die an etliche 40000 rt"
+191,8,13811,13812,¬,ausge,kommen,ausgekommen,join,high,"joined form attested in DWDS (480,807 hits)",False,0,480807,0,,124,,"e, und was während meiner Krankheit ausge¬ || kommen mit seiner Banden alle Käufer ab —"
 191,10,13867,13868,¬,Schwedenstrei,doch,Schwedenstreidoch,join,high,head is not a word on its own,False,0,0,0,0,215,,ß Ewr Durchlaucht um diesen Schwedenstrei¬ || doch noch einen Kostspieligen Prozeß bekom
 192,1,13920,13921,¬,geär,gert,geärgert,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,, ich habe mich hier ganz zu schanden geär¬ || gert. Indes habe ich nun hier alles in Ord
 192,2,13953,13954,¬,un,ausgesezt,unausgesezt,join,high,joined form occurs elsewhere in this corpus,False,1,,3,,7,,mir sehr sauer. Also noch dies daß ich un¬ || ausgesezt bin.
 194,1,14035,14036,¬,Schlawen,schitz,Schlawenschitz,join,high,joined form occurs elsewhere in this corpus,False,64,,1,,5,," bereits angezeigt, daß ich nach Schlawen¬ || schitz kommen werde. Ich würde schon jezt "
-194,2,14059,14060,¬,Bezah,bey,Bezahbey,join,high,head is not a word on its own,False,0,0,0,322,449,,"es Heckerts schuldig sein soll, zur Bezah¬ || bey der rückständigen Zinsen zuverwenden d"
+194,2,14059,14060,¬,Bezah,bey,Bezahbey,join,high,head is not a word on its own,False,0,0,0,322,448,,"es Heckerts schuldig sein soll, zur Bezah¬ || bey der rückständigen Zinsen zuverwenden d"
 194,2,14062,14063,¬,gege,ben,gegeben,join,high,joined form occurs elsewhere in this corpus,False,174,,0,,9,,"en, und am Ende den Honrichs atteste gege¬ || ben, daß alles mit ihm in Richtigkeit sey."
-195,1,14085,14086,¬,Vor,sicht,Vorsicht,join,high,joined form occurs elsewhere in this corpus,False,2,,295,,4,,r empfiehlt alle Verschwiegenheit und Vor¬ || sicht — Warum weiß ich nicht — Ein scheint
+195,1,14085,14086,¬,Vor,sicht,Vorsicht,join,high,joined form occurs elsewhere in this corpus,False,2,,294,,4,,r empfiehlt alle Verschwiegenheit und Vor¬ || sicht — Warum weiß ich nicht — Ein scheint
 196,2,14160,14161,¬,Pro,ponirten,Proponirten,join,high,joined form occurs elsewhere in this corpus,False,1,,42,,1,,"rstochen, und ich halte seinen ganzen Pro¬ || ponirten Tausch Handel für einen Judischen"
-196,3,14191,14192,¬,be,rufen,berufen,join,high,joined form occurs elsewhere in this corpus,False,5,,1,,7,, schreiben und sich auf Berger Zeugnis be¬ || rufen — Sobald ich mit Sicherheit zurück k
+196,3,14191,14192,¬,be,rufen,berufen,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,7,, schreiben und sich auf Berger Zeugnis be¬ || rufen — Sobald ich mit Sicherheit zurück k
 197,1,14208,14209,¬,ver,weisen,verweisen,join,high,joined form occurs elsewhere in this corpus,False,3,,2,,18,,"tz dem v[an] d[er] Lahr derb zur Ruhe ver¬ || weisen laßen und daß Lahr zu warten, ſich "
 197,1,14216,14217,¬,ver,sprechen,versprechen,join,high,joined form occurs elsewhere in this corpus,False,9,,2,,34,,größer als bei uns und ich kan nichts ver¬ || sprechen — Wolte nur Gott der Handel käme 
 197,1,14220,14221,¬,Olla,bock,Ollabock,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,, Es ist der Ober Amtmann Hegener aus Olla¬ || bock — Er soll auch alles in Zagorowo revi
 197,2,14227,14228,¬,Gold,stucker,Goldstucker,join,high,joined form occurs elsewhere in this corpus,False,1,,10,,1,," Dringen Ewr Durchlaucht nur auf den Gold¬ || stucker, daß er den Tausch Handel zu Stand"
 197,3,14247,14248,¬,wegzu,ſcheuchen,wegzuſcheuchen,join,high,head is not a word on its own,False,0,0,0,215,2,,"sorten gewesen, um auch von Breslau wegzu¬ || ſcheuchen. Ich erfahre es aber ſicher, und"
 198,1,14266,14267,¬,Ver,mögen,Vermögen,join,high,joined form occurs elsewhere in this corpus,False,29,,2,,14,,"den, so muß Brzechffa, wann jener ihr Ver¬ || mögen nicht hinreicht, bezahlen — Unterdes"
-198,1,14270,14271,¬,dem,ten,demten,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,1063,0,484,295388, die Untersuchungs Commission nimt dem 12¬ || ten d M ihren Anfang und wird wohl etliche
+198,1,14270,14271,¬,dem,ten,demten,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,1057,0,484,295388, die Untersuchungs Commission nimt dem 12¬ || ten d M ihren Anfang und wird wohl etliche
 198,1,14274,14275,¬,Smidkows,ki,Smidkowski,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,"e Aussichte dar, den der Pächter Smidkows¬ || ki zahlt gleich etliche Tausend der um nur"
 198,3,14326,14327,¬,ver,hindert,verhindert,join,high,joined form occurs elsewhere in this corpus,False,3,,2,,3,,nister heißen nur Dohna hat es bisher ver¬ || hindert —
 199,1,14366,14367,¬,Unter,thanen,Unterthanen,join,high,joined form occurs elsewhere in this corpus,False,36,,132,,2,,r tausend rt. Zeit Reste von meinen Unter¬ || thanen zu erhalten — den bey Gemeine Seele
 200,1,14385,14386,¬,ab,gereißet,abgereißet,join,held,"held: a word broken at the line end, marked - in the transcription and changed to ¬ (2026-09-28); the joined form is a period or garbled spelling",False,0,0,107,49097723,1,0,rſt den Sontag ein wo K[öckritz] ſchon ab¬ || gereißet sein wird. Ich werde ihm nun wohl
 202,1,14473,14474,¬,verstän,digen,verständigen,join,high,"joined form attested in DWDS (595,843 hits)",False,0,595843,0,,1,,"iten, um es seinem Sohne ebenfals verstän¬ || digen zu können. Ich denke Gott daß die Sa"
-203,1,14511,14512,¬,da,mit,damit,join,high,joined form occurs elsewhere in this corpus,False,251,,451,,1445,,"ch mit Hainen[?] das weitere einleiten da¬ || mit auch der gestimmt, sein fiat zu allen "
+203,1,14511,14512,¬,da,mit,damit,join,high,joined form occurs elsewhere in this corpus,False,251,,450,,1445,,"ch mit Hainen[?] das weitere einleiten da¬ || mit auch der gestimmt, sein fiat zu allen "
 203,3,14571,14572,¬,Schlawen,schitz,Schlawenschitz,join,high,joined form occurs elsewhere in this corpus,False,64,,1,,5,,"e Leute rüh beſcheiden, und nach Schlawen¬ || schitz Einweisen kan — Ich konte sonsten w"
 203,3,14572,14573,¬,Ver,trauten,Vertrauten,join,high,joined form occurs elsewhere in this corpus,False,2,,2,,1,,Ich konte sonsten wieder von dem höch Ver¬ || trauten mit neue ehem Tituls belegt werden
 205,1,14616,14617,¬,Zago,rowo,Zagorowo,join,held,joined form occurs elsewhere in this corpus,False,44,,1,,1,,"tünde er zu Befehl um jeden Tag nach Zago¬ || rowo abzugehen, ich habe indes gestern an "
 205,1,14621,14622,¬,ge,fallen,gefallen,join,high,joined form occurs elsewhere in this corpus,False,12,,13,,29,," Güter gerne haben, so laße ich mir es ge¬ || fallen, wann ich dorten eingetragen werde,"
 205,2,14641,14642,¬,ent,gegen,entgegen,join,high,joined form occurs elsewhere in this corpus,False,59,,0,,171,,"ut, die ich mit Hochklopfenden Herzen ent¬ || gegen sehe. Privat Briefe aus Wien versich"
 205,3,14667,14668,¬,glän,zendeste,glänzendeste,join,high,"joined form attested in DWDS (700,962 hits)",False,0,700962,0,,1,,"nements eintreten werden, wo Sie die glän¬ || zendeste Rollen spielen und Ihre Feinde ge"
-206,1,14684,14685,¬,An,Hänger,AnHänger,join,high,joined form occurs elsewhere in this corpus,False,7,,1005,,1,,"iche Durchlaucht einziger Verehrer und An¬ || Hänger nichts verheben zu dürfen, und dahe"
+206,1,14684,14685,¬,An,Hänger,AnHänger,join,high,joined form occurs elsewhere in this corpus,False,7,,1004,,1,,"iche Durchlaucht einziger Verehrer und An¬ || Hänger nichts verheben zu dürfen, und dahe"
 206,1,14696,14697,¬,Eber,hard,Eberhard,join,high,joined form occurs elsewhere in this corpus,False,40,,0,,17,," muß geschrieben werden, der windige Eber¬ || hard hat mir noch keine Sylbe geschickt — "
-206,2,14720,14721,¬,Unter,kommen,Unterkommen,join,high,"joined form attested in DWDS (3,181 hits)",False,0,3181,132,,125,,ander sezzen damit Knobelsdorff ein Unter¬ || kommen findet —
+206,2,14720,14721,¬,Unter,kommen,Unterkommen,join,high,"joined form attested in DWDS (3,181 hits)",False,0,3181,132,,124,,ander sezzen damit Knobelsdorff ein Unter¬ || kommen findet —
 207,1,14751,14752,¬,ge,macht,gemacht,join,high,joined form occurs elsewhere in this corpus,False,121,,13,,82,,"hat uns auch schon die sichere Haftung ge¬ || macht, daß der günstigte Ausgang dieses Pr"
 207,1,14763,14764,¬,La,mentiren,Lamentiren,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,7,4,1645093,1,0,gen Besiz von Olesnica. Das Klagen und La¬ || mentiren der Pol[nischen] Bauren und Hollä
-207,1,14770,14771,¬,er,laßen,erlaßen,join,high,joined form occurs elsewhere in this corpus,False,7,,1276,,330,, Hauländern könte von Rückstande etwas er¬ || laßen werden — für die Folge nichts — Mann
+207,1,14770,14771,¬,er,laßen,erlaßen,join,high,joined form occurs elsewhere in this corpus,False,7,,1276,,329,, Hauländern könte von Rückstande etwas er¬ || laßen werden — für die Folge nichts — Mann
 208,1,14798,14799,¬,besänf,tigen,besänftigen,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,5,,"ath, dem Schoch nur durch 3 rt. zu besänf¬ || tigen, die Thüre und an mich zurück."""
 210,1,14861,14862,¬,Pre,ſidenten,Preſidenten,join,high,joined form occurs elsewhere in this corpus,False,8,,1,,1,,"istirn gemacht werden. Wie es nun dem Pre¬ || ſidenten gefält, nimt er das Regiſter um d"
 210,1,14867,14868,¬,ge,beten,gebeten,join,high,joined form occurs elsewhere in this corpus,False,31,,13,,1,," dann muß wieder um einen neuen Termin ge¬ || beten und ein neuer Termin gemacht werden,"
-210,2,14876,14877,¬,Be,kannten,Bekannten,join,high,joined form occurs elsewhere in this corpus,False,2,,1,,1,,ein gewißer Smagorzewski ist ein alter Be¬ || kannten von mir — Er hat 100 # angenommen.
+210,2,14876,14877,¬,Be,kannten,Bekannten,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,ein gewißer Smagorzewski ist ein alter Be¬ || kannten von mir — Er hat 100 # angenommen.
 212,1,15003,15004,¬,l,dathen,ldathen,join,held,"held: a real break, confirmed by the editor on the scan (2026-09-28)",False,0,0,37,1600378,1,17,— Zu bezahlen sind noch an 8657 rt. So[l]¬ || dathen oder Steuern und Abgaben 7500 rt In
 212,2,15034,15035,¬,ge,than,gethan,join,high,joined form occurs elsewhere in this corpus,False,61,,13,,1,,der Tribunal nach den ärgsten Debatten ge¬ || than — die höhere Magistratur ist nun der 
 212,3,15048,15049,¬,Regie,rung,Regierung,join,high,joined form occurs elsewhere in this corpus,False,19,,0,,5,,"hlt sind, auch alle Einmischung der Regie¬ || rung aufgehoben ist."
@@ -768,39 +765,39 @@
 213,3,15151,15152,¬,zurückge,halten,zurückgehalten,join,high,"joined form attested in DWDS (242,644 hits)",False,0,242644,0,,62,, um Zinsen. Der Prozeß ist etwas zurückge¬ || halten weil der Mio[?] in 4 Wochen zu zahl
 213,3,15162,15163,¬,über,wurden,überwurden,join,held,"held: a word broken at the line end, marked - in the transcription and changed to ¬ (2026-09-28); the joined form is a period or garbled spelling",False,0,24,305,112520162,28,466722429,"ten, und bis ich erst die Bößen ganz über¬ || wurden haben bis Johanni muß indes alles i"
 213,4,15176,15177,¬,Exe,cution,Execution,join,high,joined form occurs elsewhere in this corpus,False,48,,1,,1,,", daß ich hier bin sind 2800 rt durch Exe¬ || cution beigetrieben — die Prozeße Kosten s"
-214,2,15239,15240,¬,Vor,werker,Vorwerker,join,high,joined form occurs elsewhere in this corpus,False,1,,295,,1,,gen man auf die gerodeten Länderinnen Vor¬ || werker anlegen muß.
+214,2,15239,15240,¬,Vor,werker,Vorwerker,join,high,joined form occurs elsewhere in this corpus,False,1,,294,,1,,gen man auf die gerodeten Länderinnen Vor¬ || werker anlegen muß.
 214,2,15241,15242,¬,admi,nistriret,administriret,join,high,head is not a word on its own,False,0,8,0,191,1,, schon für Ewr Durchl. vom 1ten July admi¬ || nistriret — diese branche wird höchst an 6
 214,3,15279,15280,¬,ge,rettet,gerettet,join,high,joined form occurs elsewhere in this corpus,False,29,,13,,3,,"n Tausch Handel eingehen damit ich mir ge¬ || rettet, und nicht abermahls wie in Berlin "
 214,3,15285,15286,¬,Propi,nation,Propination,join,high,joined form occurs elsewhere in this corpus,False,15,,0,,6,,"Unterförster , Ein Amtmann über der Propi¬ || nation, Kosten jährlich 1000 rt, ich denke"
 215,1,15321,15322,¬,Hon,richs,Honrichs,join,high,joined form occurs elsewhere in this corpus,False,118,,0,,2,, Hawich und Cabanis hier gewesen. des Hon¬ || richs Sache ist ausgewiesen und er nicht a
 215,1,15350,15351,¬,Admi,nistration,Administration,join,high,joined form occurs elsewhere in this corpus,False,16,,0,,1,," Sequestration oder jezt sogenannten Admi¬ || nistration um so mehr, als Neuerdings die "
 215,2,15359,15360,¬,Ge,sinnungen,Gesinnungen,join,high,joined form occurs elsewhere in this corpus,False,18,,13,,1,,"möglich zu casuliren und bey den guten Ge¬ || sinnungen zu erhalten, als desfals ich mei"
-215,2,15368,15369,¬,Vor,schuß,Vorschuß,join,high,joined form occurs elsewhere in this corpus,False,29,,295,,2,,et Kostbaren Advocatens der neben den Vor¬ || schuß von 2000 rt auch noch in Unger und C
+215,2,15368,15369,¬,Vor,schuß,Vorschuß,join,high,joined form occurs elsewhere in this corpus,False,29,,294,,2,,et Kostbaren Advocatens der neben den Vor¬ || schuß von 2000 rt auch noch in Unger und C
 215,2,15383,15384,¬,Equiva,lent,Equivalent,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"ung der Brzyzer Güter, die als ein Equiva¬ || lent des von der Dąbska dem Fürsten zugefü"
 215,4,15449,15450,¬,un,glücklichen,unglücklichen,join,high,joined form occurs elsewhere in this corpus,False,1,,3,,5,,"e Gründe welche die Leute im Laufe des un¬ || glücklichen Krieges verlaßen haben, leicht"
 215,4,15455,15456,¬,abge,funden,abgefunden,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,3,, Kaufs Praetiums wie ich gehört habe abge¬ || funden — ich habe daher keine Reelle Nachr
 215,6,15514,15515,¬,Un,möglichkeit,Unmöglichkeit,join,high,joined form occurs elsewhere in this corpus,False,4,,3,,11,,"e, erfolgen; bis jezt war es eine pure Un¬ || möglichkeit. Mangel an Gelde war es nicht "
-215,6,15523,15524,¬,be,seitiget,beseitiget,join,high,joined form occurs elsewhere in this corpus,False,10,,1,,1,,"t gleich übernehmen, ja ich habe alles be¬ || seitiget und Ruhe zu gewinnen einen sicher"
+215,6,15523,15524,¬,be,seitiget,beseitiget,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,1,,"t gleich übernehmen, ja ich habe alles be¬ || seitiget und Ruhe zu gewinnen einen sicher"
 215,6,15533,15534,¬,ent,decken,entdecken,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,5,,"nderen geflogen um das Golde klies zu ent¬ || decken, aber der Verlust meiner Güter, der"
 215,7,15558,15559,¬,Com,missarien,Commissarien,join,high,joined form occurs elsewhere in this corpus,False,3,,3,,1,,Er gäbe auch zu daß Reibniz und die Com¬ || missarien in der Sache etwas sehr rasch
-216,2,15633,15634,¬,Collo,nisten,Collonisten,join,high,joined form occurs elsewhere in this corpus,False,23,,0,,2,,uf die Cassirung der Hauländer oder Collo¬ || nisten. Dies kan höchstens 2 Monath dauern
+216,2,15633,15634,¬,Collo,nisten,Collonisten,join,high,joined form occurs elsewhere in this corpus,False,24,,0,,2,,uf die Cassirung der Hauländer oder Collo¬ || nisten. Dies kan höchstens 2 Monath dauern
 216,2,15638,15639,¬,insol,vendo,insolvendo,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,, fließen wird. Alles giebt sich für insol¬ || vendo an — Im Grunde ist die Noth sehr gro
 216,2,15639,15640,¬,allge,mein,allgemein,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,264,,"Noth sehr groß, und der Geld Mangel allge¬ || mein —"
 217,1,15671,15672,¬,unbeant,wortet,unbeantwortet,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,3,," Schreiben so lange danckbahrlich unbeant¬ || wortet gelaßen zu haben, rechnete ich nich"
-217,2,15702,15703,¬,an,nehmen,annehmen,join,high,joined form occurs elsewhere in this corpus,False,26,,1005,,129,,"iciel Ihm geben könnte, Er sich meiner an¬ || nehmen wolte. Endlich habe ich den selbst"
-218,2,15793,15794,¬,be,halten,behalten,join,high,joined form occurs elsewhere in this corpus,False,26,,1,,62,,"rangiren und nach Geld in der Witwecke be¬ || halten, mit allen Rechte aber auch als Maj"
-218,2,15797,15798,¬,Wartens,leben,Wartensleben,join,high,joined form occurs elsewhere in this corpus,False,18,,0,,60,,"hitz, und gehe sogleich zum alten Wartens¬ || leben um die Sache abzumachen. Nur dies be"
-218,2,15798,15799,¬,Nie,mand,Niemand,join,high,joined form occurs elsewhere in this corpus,False,24,,97,,2,,"achen. Nur dies bemerke ich, daß jezt Nie¬ || mand von diesen Plan ein Werk erfährt, auc"
-218,2,15799,15800,¬,be,trieben,betrieben,join,high,joined form occurs elsewhere in this corpus,False,6,,1,,2,,"k erfährt, auch die Sache sehr schnell be¬ || trieben werden muß, weil Wartensleben scho"
+217,2,15702,15703,¬,an,nehmen,annehmen,join,high,joined form occurs elsewhere in this corpus,False,26,,1004,,129,,"iciel Ihm geben könnte, Er sich meiner an¬ || nehmen wolte. Endlich habe ich den selbst"
+218,2,15793,15794,¬,be,halten,behalten,join,high,joined form occurs elsewhere in this corpus,False,26,,0,,62,,"rangiren und nach Geld in der Witwecke be¬ || halten, mit allen Rechte aber auch als Maj"
+218,2,15797,15798,¬,Wartens,leben,Wartensleben,join,high,joined form occurs elsewhere in this corpus,False,18,,0,,61,,"hitz, und gehe sogleich zum alten Wartens¬ || leben um die Sache abzumachen. Nur dies be"
+218,2,15798,15799,¬,Nie,mand,Niemand,join,high,joined form occurs elsewhere in this corpus,False,24,,98,,2,,"achen. Nur dies bemerke ich, daß jezt Nie¬ || mand von diesen Plan ein Werk erfährt, auc"
+218,2,15799,15800,¬,be,trieben,betrieben,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,2,,"k erfährt, auch die Sache sehr schnell be¬ || trieben werden muß, weil Wartensleben scho"
 219,1,15859,15860,¬,befrie,diget,befriediget,join,high,joined form occurs elsewhere in this corpus,False,22,,0,,2,,eigel und Stössel dadurch gänzlich befrie¬ || diget werden könten. Sobald ich Ewr Durchl
 219,1,15875,15876,¬,Gerech,tigkeit,Gerechtigkeit,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,3,,"so schiedig mann und ließ mich die Gerech¬ || tigkeit widerfahren, die mir gebührt —"
 220,1,15893,15894,¬,abge,schloßen,abgeschloßen,join,high,joined form occurs elsewhere in this corpus,False,15,,0,,2,,"nem Banquirotten Kaufmann aus Kalisz abge¬ || schloßen, wo er für Schurgast Güter für 13"
 222,3,16076,16077,¬,Trie,benfelden,Triebenfelden,join,held,"held: a real break, checked against the original scan (2026-09-28)",False,0,0,0,1104,1,6,"sellen wolle. Sie hätten zu dem Ende Trie¬ || benfelden alles abzumachen übertragen, und"
 223,1,16107,16108,¬,ent,schädigt,entschädigt,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"nd den ich auch für seinen Aufenthalt ent¬ || schädigt habe, anhalten, um Ew. Hochwohlge"
-223,1,16111,16112,¬,Vor,zug,Vorzug,join,high,joined form occurs elsewhere in this corpus,False,1,,295,,5,,heinlich auch nach ihrem Ermessen den Vor¬ || zug vor andern Planen verdienen. Ich werde
+223,1,16111,16112,¬,Vor,zug,Vorzug,join,high,joined form occurs elsewhere in this corpus,False,1,,294,,5,,heinlich auch nach ihrem Ermessen den Vor¬ || zug vor andern Planen verdienen. Ich werde
 223,1,16116,16117,¬,Nothwendig,keit,Nothwendigkeit,join,high,joined form occurs elsewhere in this corpus,False,1,,15,,9,," zu schildern, theils auch die Nothwendig¬ || keit darstellen, die nur es zum Gesetz mac"
-223,1,16123,16124,¬,Kin,dern,Kindern,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,6,,nach zunehmender Absprache mit meinen Kin¬ || dern durch einzuschlagende fernere vernünf
-223,1,16131,16133,¬,ange,so,angeso,split,review,crosses a page break - check by hand,True,0,0,0,12360,1510,141594268,"Güter ange¬ || so wäre Ihr Plan vortreflich; ich bitte, i"
+223,1,16123,16124,¬,Kin,dern,Kindern,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,5,,nach zunehmender Absprache mit meinen Kin¬ || dern durch einzuschlagende fernere vernünf
+223,1,16131,16133,¬,ange,so,angeso,split,review,crosses a page break - check by hand,True,0,0,0,12360,1511,141594268,"Güter ange¬ || so wäre Ihr Plan vortreflich; ich bitte, i"
 223,2,16136,16137,¬,ver,wenden,verwenden,join,high,joined form occurs elsewhere in this corpus,False,8,,2,,16,," um dieses zu befördern mich eifrigst ver¬ || wenden, und hoffe, mein ältester Sohn und "
 223,2,16137,16138,¬,Schwie,gersohn,Schwiegersohn,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"hoffe, mein ältester Sohn und mein Schwie¬ || gersohn werden mit Eifer zu Erreichung die"
 223,2,16138,16139,¬,beurück,ken,beurückken,join,high,head is not a word on its own,False,0,0,0,0,2,,ifer zu Erreichung dieser Absicht beurück¬ || ken. Da aber dieses Wunsch erreicht werden
@@ -809,11 +806,11 @@
 223,2,16149,16150,¬,freund,schaftlich,freundschaftlich,join,high,joined form occurs elsewhere in this corpus,False,1,,90,,1,,sicht darüber zu unterhandeln sich freund¬ || schaftlich angelegen seyn lassen wollen. I
 223,2,16156,16157,¬,Ruszyno,wig,Ruszynowig,join,high,head is not a word on its own,False,0,0,0,0,1,,eineswegs nützen. Die Annahme von Ruszyno¬ || wig nur noch mehr die schon zu großen
 223,3,16164,16165,¬,Hochwohlge,bohren,Hochwohlgebohren,join,high,joined form occurs elsewhere in this corpus,False,51,,0,,4,,"ll, so danke ich inzwischen Ew Hochwohlge¬ || bohren genereuse Absicht; ich werde gewiß "
-223,3,16180,16181,¬,in,dessen,indessen,join,high,joined form occurs elsewhere in this corpus,False,2,,1956,,6,,", bin ich von Ihnen dankbar überzeugt, in¬ || dessen ist des wir? Wann? Wo? — und besond"
-223,3,16182,16183,¬,Be,dürfniß,Bedürfniß,join,high,joined form occurs elsewhere in this corpus,False,3,,1,,1,," bald? — vor mich zu wissen das größte Be¬ || dürfniß und ich muß Ihnen sagen, daß mein "
+223,3,16180,16181,¬,in,dessen,indessen,join,high,joined form occurs elsewhere in this corpus,False,2,,1957,,6,,", bin ich von Ihnen dankbar überzeugt, in¬ || dessen ist des wir? Wann? Wo? — und besond"
+223,3,16182,16183,¬,Be,dürfniß,Bedürfniß,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,," bald? — vor mich zu wissen das größte Be¬ || dürfniß und ich muß Ihnen sagen, daß mein "
 223,3,16185,16186,¬,Nach,richten,Nachrichten,join,high,joined form occurs elsewhere in this corpus,False,45,,868,,5,,"seyn, wenn ich schleunig beruhigende Nach¬ || richten, auf die ich rechnen kann, durch d"
 223,3,16188,16189,¬,Er,haltung,Erhaltung,join,high,joined form occurs elsewhere in this corpus,False,7,,1276,,2,,"großes Bedürfniß, als es die Speise zu Er¬ || haltung des Lebens ist. Ew. Hochwohlgebohr"
-223,3,16191,16192,¬,dort,her,dorther,join,high,joined form occurs elsewhere in this corpus,False,4,,92,,65,,"s die Unmöglichkeit melden, auch von dort¬ || her mit Geldern bald zu unterstützen, und "
+223,3,16191,16192,¬,dort,her,dorther,join,high,joined form occurs elsewhere in this corpus,False,4,,91,,66,,"s die Unmöglichkeit melden, auch von dort¬ || her mit Geldern bald zu unterstützen, und "
 223,3,16192,16193,¬,Ver,weisen,Verweisen,join,high,joined form occurs elsewhere in this corpus,False,3,,2,,18,,"Geldern bald zu unterstützen, und das Ver¬ || weisen auf zu gewinnende Prozesse kann mic"
 223,3,16195,16197,¬,ver,oder,veroder,split,review,crosses a page break - check by hand,True,0,6,2,0,321,136175945,"len für mich geführt wurden, entweder ver¬ || oder aufgegeben gesehen habe; nach dem weg"
 223,4,16201,16202,¬,ge,macht,gemacht,join,high,joined form occurs elsewhere in this corpus,False,121,,13,,82,,"ch durch des Irreführen so unglücklich ge¬ || macht haben, wie Sie es sich nicht vorstel"
@@ -829,15 +826,15 @@
 223,5,16248,16249,¬,er,halten,erhalten,join,high,joined form occurs elsewhere in this corpus,False,300,,1276,,62,," MitArbeiter der dortigen Geschäfte zu er¬ || halten hoffte, war anwesend, und ich bedie"
 223,5,16255,16256,¬,Schim,melpfennigs,Schimmelpfennigs,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"Anschlag auf, den ich auch vertraut Schim¬ || melpfennigs mittheilte. Ich muß dem H. Lie"
 223,6,16262,16263,¬,Entfer,nung,Entfernung,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,"ehen freut. Er wird seine schnelle Entfer¬ || nung entschuldigen, wozu ihn der Drang der"
-223,6,16277,16278,¬,Vor,schlag,Vorschlag,join,high,joined form occurs elsewhere in this corpus,False,19,,295,,7,,is Ihnen wohl einen mir unschädlichen Vor¬ || schlag würde machen können. Ich wünsche es
+223,6,16277,16278,¬,Vor,schlag,Vorschlag,join,high,joined form occurs elsewhere in this corpus,False,19,,294,,7,,is Ihnen wohl einen mir unschädlichen Vor¬ || schlag würde machen können. Ich wünsche es
 223,6,16282,16283,¬,Hollma,chung,Hollmachung,join,high,head is not a word on its own,False,0,0,0,0,2,,ster dieser Tage nach Berlin wegen Hollma¬ || chung der dazu nöthig habenden Gelder absc
 223,7,16296,16297,¬,veran,lassen,veranlassen,join,high,"joined form attested in DWDS (649,531 hits)",False,0,649531,0,,38,,"rch seinen Rapport an Ew. Hochw. zu veran¬ || lassen, daß das Etwa noch Erforderliche zu"
 223,7,16309,16310,¬,Schwieger,sohn,Schwiegersohn,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,40,," den Lahrschen Erben vor seinen Schwieger¬ || sohn Johnston kürzlich erkauft hat, mit zu"
 223,7,16321,16322,¬,Schwie,gertochter,Schwiegertochter,join,high,"joined form attested in DWDS (64,350 hits)",False,0,64350,0,,1,,"lbst hat eine Krankheit, die meine Schwie¬ || gertochter"
-223,8,16342,16343,¬,vor,züglichsten,vorzüglichsten,join,high,joined form occurs elsewhere in this corpus,False,2,,295,,1,,kten Wunsche weiß erreicht; eines der vor¬ || züglichsten Mittel hiezu ist die Erreichun
+223,8,16342,16343,¬,vor,züglichsten,vorzüglichsten,join,high,joined form occurs elsewhere in this corpus,False,2,,294,,1,,kten Wunsche weiß erreicht; eines der vor¬ || züglichsten Mittel hiezu ist die Erreichun
 223,9,16355,16356,¬,Anwe,senheit,Anwesenheit,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,2,,"ichen Zwecken führen, so wie mich in Anwe¬ || senheit zu belassen eine Grausamkeit ist. "
 223,9,16364,16365,¬,ge,schätzter,geschätzter,join,high,joined form occurs elsewhere in this corpus,False,1,,13,,1,,"veranlaßt und ich bitte Sie daher mein ge¬ || schätzter Freund, die Länge dieser Epistel"
-223,9,16365,16366,¬,ver,geben,vergeben,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,198,,"r Freund, die Länge dieser Epistel zu ver¬ || geben. Es ist die vorzüglichste Hochachtun"
+223,9,16365,16366,¬,ver,geben,vergeben,join,high,joined form occurs elsewhere in this corpus,False,1,,2,,199,,"r Freund, die Länge dieser Epistel zu ver¬ || geben. Es ist die vorzüglichste Hochachtun"
 224,1,16373,16374,¬,erfor,derliche,erforderliche,join,high,joined form occurs elsewhere in this corpus,False,5,,0,,1,,"r. Toten warten lassen, dem ich das erfor¬ || derliche Tageld und seinen Lohn bezahlt ha"
 224,1,16383,16384,¬,nä,herer,näherer,join,high,"joined form attested in DWDS (5,159,031 hits)",False,0,5159031,0,,1,,se mit ihnen nach ihm vorher gegebener nä¬ || herer Auskunft über mehrere die Güter betr
 224,1,16385,16386,¬,Ver,laß,Verlaß,join,high,"joined form attested in DWDS (89,995 hits)",False,0,89995,2,,4,,te. Was ich nun vorläufig mit einigem Ver¬ || laß über des H. Generals Meinung heute ver
@@ -851,26 +848,26 @@
 224,2,16428,16429,¬,ver,traue,vertraue,join,high,"joined form attested in DWDS (914,167 hits)",False,0,914167,2,,9,," daß diese Aussicht benutzt werde, so ver¬ || traue ich zu Ew. Hochw. Klugheit, daß die "
 224,3,16442,16443,¬,ge,gen,gegen,join,high,joined form occurs elsewhere in this corpus,False,171,,13,,67,,wirklich mein Wohl und Wehe. Mein Dank ge¬ || gen die wird meinen freundschaftlichen Ges
 224,3,16457,16458,¬,wieder,hohlen,wiederhohlen,join,high,joined form occurs elsewhere in this corpus,False,1,,318,,15,,"e von seinem Vater, die dieser nur wieder¬ || hohlen will, wozu er mich um den 6ten Janu"
-224,3,16459,16460,¬,Be,ruhigung,Beruhigung,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,1,,ht läßt sich noch ein Ausweg zu seiner Be¬ || ruhigung finden. Es wäre unnütz über diese
+224,3,16459,16460,¬,Be,ruhigung,Beruhigung,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,ht läßt sich noch ein Ausweg zu seiner Be¬ || ruhigung finden. Es wäre unnütz über diese
 224,4,16479,16480,¬,beson,ders,besonders,join,high,joined form occurs elsewhere in this corpus,False,87,,0,,4,,en die mich ja nicht ohne Nachricht beson¬ || ders wenn Sie für was sachdienliches zu me
 224,4,16481,16482,¬,stattge,funden,stattgefunden,join,high,"joined form attested in DWDS (4,140,751 hits)",False,0,4140751,0,,3,," Neisse wird wahrscheinlich nicht stattge¬ || funden haben, da ich nichts darüber weiter"
-224,4,16484,16485,¬,vor,läufig,vorläufig,join,high,joined form occurs elsewhere in this corpus,False,7,,295,,1,,m Herzen und wünschte ich darüber nur vor¬ || läufig von denenselben einige Winke zu erh
+224,4,16484,16485,¬,vor,läufig,vorläufig,join,high,joined form occurs elsewhere in this corpus,False,7,,294,,1,,m Herzen und wünschte ich darüber nur vor¬ || läufig von denenselben einige Winke zu erh
 224,4,16487,16488,¬,nothwen,dig,nothwendig,join,high,joined form occurs elsewhere in this corpus,False,15,,0,,1,,"ans Herz zu legen, die vielleicht nothwen¬ || dig seyn dürften vor der Ankunft der Johns"
 224,4,16488,16489,¬,Schwie,gersöhne,Schwiegersöhne,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,, vor der Ankunft der Johnstonschen Schwie¬ || gersöhne noch in Richtigkeit zu bringen un
 224,4,16490,16491,¬,ge,wollen,gewollen,split,high,joined form unattested; both halves are real words,False,0,20,13,215421,194,62594139,t hierauf geneigte Rücksicht ge nehmen ge¬ || wollen.
 224,4,16493,16494,¬,ange,nehmen,angenehmen,join,high,"joined form attested in DWDS (2,280,615 hits)",False,0,2280615,0,,129,, Versicherung derjenigen Hochachtung ange¬ || nehmen
 226,1,16505,16506,¬,Schimmel,pfennig,Schimmelpfennig,join,high,joined form occurs elsewhere in this corpus,False,12,,0,,2,,"Sommer, noch weniger der General Schimmel¬ || pfennig sich hier eingefunden haben, so mu"
 226,1,16508,16509,¬,ge,räumt,geräumt,join,high,joined form occurs elsewhere in this corpus,False,1,,13,,1,,"etörten sind, die vorhero aus dem Wege ge¬ || räumt werden müßen. Inzwischen habe ich ge"
-227,3,16621,16622,¬,gewe,sen,gewesen,join,high,joined form occurs elsewhere in this corpus,False,66,,0,,9,,"sein Freund, uns aber stets entgegen gewe¬ || sen ist, die betreibung der Zinße und Rest"
+227,3,16621,16622,¬,gewe,sen,gewesen,join,high,joined form occurs elsewhere in this corpus,False,66,,0,,8,,"sein Freund, uns aber stets entgegen gewe¬ || sen ist, die betreibung der Zinße und Rest"
 227,3,16625,16626,¬,Verfügun,gen,Verfügungen,join,high,joined form occurs elsewhere in this corpus,False,12,,0,,67,,"d durch die seelen wiederwärtige Verfügun¬ || gen, verworren — Ein Mann wie den Podprefe"
 227,3,16627,16628,¬,gu,ten,guten,join,high,joined form occurs elsewhere in this corpus,False,69,,0,,484,,eywohnenden Gewalt nur alles wieder in gu¬ || ten Geleiß bringen. Geruhen Er. Durchlauch
 227,3,16632,16633,¬,Koschen,tin,Koschentin,join,high,joined form occurs elsewhere in this corpus,False,34,,0,,4,,nd Stössel der Verein bewürkt und Koschen¬ || tin frey gemacht werden soll?
 227,3,16638,16639,¬,Pappie,ren,Pappieren,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,6,,"ey inne[?] rt. in schlechtschenden Pappie¬ || ren erhielten, dagegen aber schrecklich ve"
 227,4,16644,16645,¬,einge,leitet,eingeleitet,join,high,joined form occurs elsewhere in this corpus,False,18,,0,,7,,"Negocationen mit Weigel und Stössel einge¬ || leitet und beynekt werden, wozu ich gerne "
-227,4,16647,16648,¬,vor,kommen,vorkommen,join,high,joined form occurs elsewhere in this corpus,False,7,,295,,125,,"ąbczyner, wird endlich künftige Woche vor¬ || kommen, ich hoffe fest, daß dieſe Geſchich"
-227,4,16651,16652,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,1,,4,,"r Reichstag in Warschau ſehr stürmisch be¬ || endigt, und grausam viele, drükende neue A"
-228,1,16668,16669,¬,Sen,dung,Sendung,join,high,joined form occurs elsewhere in this corpus,False,1,,9,,3,,"hle ich nicht, über den Erfolg meiner Sen¬ || dung zu dem Herrn General Schimmelpfennig "
-228,1,16675,16676,¬,Stäge,mann,Stägemann,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,271,,andlungen seines Sohnes mit dem H v Stäge¬ || mann in Berlin.
+227,4,16647,16648,¬,vor,kommen,vorkommen,join,high,joined form occurs elsewhere in this corpus,False,7,,294,,124,,"ąbczyner, wird endlich künftige Woche vor¬ || kommen, ich hoffe fest, daß dieſe Geſchich"
+227,4,16651,16652,¬,be,endigt,beendigt,join,high,joined form occurs elsewhere in this corpus,False,14,,0,,4,,"r Reichstag in Warschau ſehr stürmisch be¬ || endigt, und grausam viele, drükende neue A"
+228,1,16668,16669,¬,Sen,dung,Sendung,join,high,joined form occurs elsewhere in this corpus,False,1,,8,,3,,"hle ich nicht, über den Erfolg meiner Sen¬ || dung zu dem Herrn General Schimmelpfennig "
+228,1,16675,16676,¬,Stäge,mann,Stägemann,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,269,,andlungen seines Sohnes mit dem H v Stäge¬ || mann in Berlin.
 228,1,16677,16678,¬,Ge,neral,General,join,high,joined form occurs elsewhere in this corpus,False,112,,13,,3,,"n anbetrift, ſo befindet ſich der Herr Ge¬ || neral zwar in dem Zustande der Besserung, "
 228,1,16679,16680,¬,ge,wöhnlich,gewöhnlich,join,high,"joined form attested in DWDS (845,018 hits)",False,0,845018,13,,1,,"och nicht so weit gediehen, daß er wie ge¬ || wöhnlich das Zimmer verlassen und besonder"
 228,2,16687,16688,¬,Gesand,ten,Gesandten,join,high,joined form occurs elsewhere in this corpus,False,5,,2,,484,,"h die Vermittelung des Sächsischen Gesand¬ || ten, an welchen der Rittmeister v Schimmel"
@@ -880,42 +877,42 @@
 229,2,16740,16741,¬,Durch,laucht,Durchlaucht,join,high,joined form occurs elsewhere in this corpus,False,1529,,519,,41,," nur gehoben, sondern es dürfte Ewr Durch¬ || laucht vieleicht die Wohlthat erwachsen, d"
 229,2,16744,16745,¬,Origi,nal,Original,join,high,joined form occurs elsewhere in this corpus,False,27,,0,,1,,chlaucht nachgemachten Gebrauch die Origi¬ || nal Urkunden zurück.
 230,1,16776,16777,¬,Za,gorowo,Zagorowo,join,held,joined form occurs elsewhere in this corpus,False,44,,0,,1,,on Schimmelpfennig zur Acquisition von Za¬ || gorowo nicht erkalten lassen. Dieser Herr
-230,1,16778,16779,¬,Be,sichtigung,Besichtigung,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,1,,"will zu Anfang März sich dorthin zur Be¬ || sichtigung begeben, und dann bald wenn wir"
+230,1,16778,16779,¬,Be,sichtigung,Besichtigung,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"will zu Anfang März sich dorthin zur Be¬ || sichtigung begeben, und dann bald wenn wir"
 230,1,16780,16781,¬,requ,line,requline,join,high,head is not a word on its own,False,0,0,0,11,1,,"einigen können, das Geschäft mit mir requ¬ || line. Ich scheint ihm heute, daß ich Ew Ho"
 230,1,16781,16782,¬,Hochwohlge,bohren,Hochwohlgebohren,join,high,joined form occurs elsewhere in this corpus,False,51,,0,,4,," scheint ihm heute, daß ich Ew Hochwohlge¬ || bohren hievon praevenirte, Ihre Antwort an"
 230,1,16782,16783,¬,anbewer,ten,anbewerten,join,high,head is not a word on its own,False,0,0,0,0,484,," hievon praevenirte, Ihre Antwort anbewer¬ || ten, und ihm dann nähern Bescheid ertheile"
 230,2,16785,16786,¬,wahr,scheinlich,wahrscheinlich,join,high,joined form occurs elsewhere in this corpus,False,6,,36,,3,,cht der Ihnen dieses überbringt wird wahr¬ || scheinlich den 22ten des Abends bei Ew. Ho
-230,2,16787,16788,¬,zu,rück,zurück,join,high,joined form occurs elsewhere in this corpus,False,199,,2943,,13,," und ich erwarte ihn spätstens den 26t zu¬ || rück, durch leere Hoffnungen, und unbestim"
+230,2,16787,16788,¬,zu,rück,zurück,join,high,joined form occurs elsewhere in this corpus,False,199,,2942,,13,," und ich erwarte ihn spätstens den 26t zu¬ || rück, durch leere Hoffnungen, und unbestim"
 230,2,16790,16791,¬,freund,schaftliche,freundschaftliche,join,high,joined form occurs elsewhere in this corpus,False,1,,90,,2,,"wirken. Ich rechne hiebei auf Ihre freund¬ || schaftliche Mitwirkung, so daß wir dorten "
 230,2,16796,16797,¬,Nach,richt,Nachricht,join,high,joined form occurs elsewhere in this corpus,False,77,,868,,4,,"bitte ein ganz bestimmte Antwort und Nach¬ || richt über Ihre Aussichten und Absichten, "
 230,3,16822,16823,¬,durch,aus,durchaus,join,high,joined form occurs elsewhere in this corpus,False,40,,519,,548,," eines andern seyn möchte, indeß da durch¬ || aus zu diesem Auftrage, ein mit der Lage j"
 230,3,16827,16828,¬,Süh,theil,Sühtheil,join,high,head is not a word on its own,False,0,0,0,173,47,," unsrer Guten Sache irgend einigen Süh[?]¬ || theil bringen möchte, den ich von gedachte"
 230,3,16831,16832,¬,abzwe,ckenden,abzweckenden,join,high,head is not a word on its own,False,0,19,0,0,1,,"bloß der auf unser gemeinsames Wohl abzwe¬ || ckenden zu handeln. Ich ersuche daher Ew, "
 230,3,16837,16838,¬,Unge,duld,Ungeduld,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,3,,legung nehmen könnten. Indem ich mit Unge¬ || duld ein genügendes Resultat ihrer gegense
-230,3,16838,16839,¬,Be,rathschlagungen,Berathschlagungen,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,9,1,105863,1,0,"enügendes Resultat ihrer gegenseitigen Be¬ || rathschlagungen erwarte, habe ich die Ehre"
+230,3,16838,16839,¬,Be,rathschlagungen,Berathschlagungen,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,9,0,105863,1,0,"enügendes Resultat ihrer gegenseitigen Be¬ || rathschlagungen erwarte, habe ich die Ehre"
 230,4,16842,16843,¬,Haupt,gegenstände,Hauptgegenstände,join,high,"joined form attested in DWDS (3,839 hits)",False,0,3839,33,,5,," 19. pr so ganz oder wenigstens die Haupt¬ || gegenstände desselben unbeantwortet, und u"
 230,4,16843,16844,¬,ge,lassen,gelassen,join,high,"joined form attested in DWDS (47,390,276 hits)",False,0,47390276,13,,38,,"desselben unbeantwortet, und unerfüllt ge¬ || lassen, daß ich nicht umhin kann dasselbe "
 230,4,16847,16848,¬,Zagoro,wer,Zagorower,join,high,joined form occurs elsewhere in this corpus,False,50,,0,,33,,"ches soliden Project H. und meinen Zagoro¬ || wer Gütern intendiren, oder welchen Plan s"
 230,4,16863,16864,¬,Erwar,tungen,Erwartungen,join,high,"joined form attested in DWDS (1,848,861 hits)",False,0,1848861,0,,1,," ich, selbst in meinen gerechtesten Erwar¬ || tungen so oft und hast getäuscht nicht meh"
-231,1,16891,16892,¬,Be,weiß,Beweiß,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,62,," zu finden, ich werde dieses als einem Be¬ || weiß Ihrer gegen mich hegenden Freundschaf"
+231,1,16891,16892,¬,Be,weiß,Beweiß,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,62,," zu finden, ich werde dieses als einem Be¬ || weiß Ihrer gegen mich hegenden Freundschaf"
 232,1,16919,16920,¬,Pro,kurator,Prokurator,join,high,"joined form attested in DWDS (3,479 hits)",False,0,3479,42,,1,,"sen und bitte ihm, daß er dem General Pro¬ || kurator Lipski auf Kriege mögte sich hierh"
 232,2,16922,16923,¬,Unter,thanen,Unterthanen,join,high,joined form occurs elsewhere in this corpus,False,36,,132,,2,, Norm zwischen das Dominium und den Unter¬ || thanen festen u. sezzen und die Chicaneurs
 232,4,16970,16971,¬,Sophien,thal,Sophienthal,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"orf Alt Olesnica, Skokum, Colloni Sophien¬ || thal, Kopojno, und Kolonie Adelow zu erheb"
 233,1,17005,17006,¬,for,derung,forderung,join,high,joined form occurs elsewhere in this corpus,False,29,,0,,4,,"Mann gelaſen, und wegen ſeiner ganzen for¬ || derung sofort abfinden könne."
 233,1,17007,17008,¬,zuver,pachten,zuverpachten,join,high,head is not a word on its own,False,0,0,0,692,4,," Sobottendorff Drzewce auf 18 Jahre zuver¬ || pachten, der Pacht wird jahren mit 2000 rt"
-233,1,17008,17009,¬,be,trägt,beträgt,join,high,joined form occurs elsewhere in this corpus,False,30,,1,,8,,ird jahren mit 2000 rt angenommen dies be¬ || trägt auf 18 Jahr 36000 Rthl. In Swięcia s
+233,1,17008,17009,¬,be,trägt,beträgt,join,high,joined form occurs elsewhere in this corpus,False,30,,0,,8,,ird jahren mit 2000 rt angenommen dies be¬ || trägt auf 18 Jahr 36000 Rthl. In Swięcia s
 233,1,17016,17017,¬,Sobotten,dorff,Sobottendorff,join,high,joined form occurs elsewhere in this corpus,False,11,,0,,3,,0 rt um die Schuld wäre getilgt. Sobotten¬ || dorff giebt Herr Durchlaucht uns Schuld In
-233,4,17072,17073,¬,be,stimmen,bestimmen,join,high,joined form occurs elsewhere in this corpus,False,18,,1,,3,, kan ich bey diesen Zeiten nicht genau be¬ || stimmen — Indes zähle ich wenigstens auf 2
-233,4,17077,17078,¬,o,b,ob,join,high,joined form occurs elsewhere in this corpus,False,145,,78,,291,,"t die Meierowitzsche in die Vocande [K?]o¬ || [b?], das ist daß noch 5 Prozeße vor stehe"
+233,4,17072,17073,¬,be,stimmen,bestimmen,join,high,joined form occurs elsewhere in this corpus,False,18,,0,,3,, kan ich bey diesen Zeiten nicht genau be¬ || stimmen — Indes zähle ich wenigstens auf 2
+233,4,17077,17078,¬,o,b,ob,join,high,joined form occurs elsewhere in this corpus,False,145,,78,,290,,"t die Meierowitzsche in die Vocande [K?]o¬ || [b?], das ist daß noch 5 Prozeße vor stehe"
 235,1,17204,17206,¬,ver,verliehren,ververliehren,catchword,high,fragment repeats the next page opening,True,0,,2,,12,,was den verlohren geht unß Stoesel ver¬ || verliehren der Ewr Durchlaucht mehr alt zu
 238,1,17326,17327,¬,Bemüh,ungen,Bemühungen,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,," ich daraus schliese, daß alle Ihre Bemüh¬ || ungen vor mich fruchtlos waren, ich schick"
 238,1,17328,17329,¬,Bliz,anow,Blizanow,join,high,joined form occurs elsewhere in this corpus,False,38,,2,,1,,"er nur ein Recepisse vom Amtmann aus Bliz¬ || anow, was Herr Schenck nachdem dieser Expr"
 238,2,17339,17340,¬,anderun,vertilgt,anderunvertilgt,join,high,head is not a word on its own,False,0,0,0,10,1,,"ehen, daß ich nicht ganz aus Dero anderun¬ || vertilgt bin — ich will glauben daß das Sc"
 238,2,17350,17351,¬,Kay,sers,Kaysers,join,high,joined form occurs elsewhere in this corpus,False,9,,0,,2,," hier ein Schreiben an des Rusſischen Kay¬ || sers Majestaet unter offenem Siegel an, um"
 238,3,17371,17372,¬,fleh,ete,flehete,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,0,52008,1,4298,nterrichtet über das Resultat. — ich fleh¬ || ete den Schutz der beiden Monarchen erneue
-238,3,17377,17378,¬,Vor,ſichtigſten,Vorſichtigſten,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,295,105411485,1,0,itte aber nur von dieser Eröfnung den Vor¬ || ſichtigſten Gebrauch zu machen. Loſen mich
-238,4,17402,17403,¬,Vor,züglicher,Vorzüglicher,join,high,joined form occurs elsewhere in this corpus,False,1,,295,,1,,"d glücklicher Reiſe, Verbleibe ich in Vor¬ || züglicher Hochschätzung"
-239,2,17447,17448,¬,abge,geben,abgegeben,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,198,,"ereist war, an seinen bleßirten Sohn abge¬ || geben — Die tiefste Ehrfurcht ist es in de"
+238,3,17377,17378,¬,Vor,ſichtigſten,Vorſichtigſten,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,294,105411485,1,0,itte aber nur von dieser Eröfnung den Vor¬ || ſichtigſten Gebrauch zu machen. Loſen mich
+238,4,17402,17403,¬,Vor,züglicher,Vorzüglicher,join,high,joined form occurs elsewhere in this corpus,False,1,,294,,1,,"d glücklicher Reiſe, Verbleibe ich in Vor¬ || züglicher Hochschätzung"
+239,2,17447,17448,¬,abge,geben,abgegeben,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,199,,"ereist war, an seinen bleßirten Sohn abge¬ || geben — Die tiefste Ehrfurcht ist es in de"
 240,2,17495,17496,¬,Fran,ckenstein,Franckenstein,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,"her morgen von hier über Neisse nach Fran¬ || ckenstein, von da in die Haupt Quartiere, "
 242,1,17555,17556,¬,acqui,sition,acquisition,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,en unsere Sächßiſche und Pohlnische acqui¬ || sition sträube. Mein altes Patriotisches H
 242,2,17573,17574,¬,em,pfiehlt,empfiehlt,join,high,joined form occurs elsewhere in this corpus,False,12,,0,,1,,"d mit ihrem Gemal Ewr Durchl. herzlich em¬ || pfiehlt, würksamer, als der erstere ist — "
@@ -945,21 +942,21 @@
 251,1,18074,18075,¬,nach,träge,nachträge,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,513,868,156778084,1,137934,[ochfürstliche]. D[urchlaucht]. noch nach¬ || träge devotest zu Füßen zu legen. Seine ge
 254,3,18223,18224,¬,ver,sehen,versehen,join,high,joined form occurs elsewhere in this corpus,False,8,,2,,114,,"rd gehörig verſiegelt mit der Adresse ver¬ || sehen, und den ein Umschlag gemacht und di"
 254,3,18229,18230,¬,Gnä,digster,Gnädigster,join,high,joined form occurs elsewhere in this corpus,False,265,,0,,2,,gebrauchen laßen — jezt allein giltes Gnä¬ || digster Fürst nun muß man sich rühren und 
-254,6,18274,18275,¬,Kin,der,Kinder,join,high,joined form occurs elsewhere in this corpus,False,53,,0,,3852,," ich schon erborgt, dort darben meine Kin¬ || der — Wie soll das enden, und wie soch ich"
+254,6,18274,18275,¬,Kin,der,Kinder,join,high,joined form occurs elsewhere in this corpus,False,53,,0,,3850,," ich schon erborgt, dort darben meine Kin¬ || der — Wie soll das enden, und wie soch ich"
 255,1,18295,18296,¬,ge,holfen,geholfen,join,high,joined form occurs elsewhere in this corpus,False,7,,13,,1,,"gut — der Fürst H will Ewr Durchlaucht ge¬ || holfen wißen, da erhalte ihm ja Gott — die"
 255,1,18306,18307,¬,ge,legt,gelegt,join,high,joined form occurs elsewhere in this corpus,False,21,,13,,9,, sey bis Berlin auf bewahrt und zurück ge¬ || legt — Auch gut den dorten giebts der Helf
 257,1,18380,18381,¬,Trans,Act,TransAct,join,high,joined form occurs elsewhere in this corpus,False,17,,1,,5,,"aß der Herr Fürst z[u] Hohenlohe im Trans¬ || Act von 1811 sich anheiſchig gemacht habe,"
-257,1,18384,18385,¬,be,ste,beste,join,high,joined form occurs elsewhere in this corpus,False,25,,1,,4,,von der Mitverpflichtung zu be¬ || ste[?]
+257,1,18384,18385,¬,be,ste,beste,join,high,joined form occurs elsewhere in this corpus,False,25,,0,,4,,von der Mitverpflichtung zu be¬ || ste[?]
 259,1,18454,18455,¬,hin,gesandt,hingesandt,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,809,51,9658466,32,1853857,und daß man Ihnen alles nach Öhringen hin¬ || gesandt / wo Sie im Arrest gewesen / und d
-259,2,18459,18460,¬,vor,ziehen,vorziehen,join,high,joined form occurs elsewhere in this corpus,False,1,,295,,42,,"egen Sie ja reat und ohne alle Furcht vor¬ || ziehen Sie ja in allen Fällen, dem Hoffrat"
-259,2,18474,18475,¬,be,kommen,bekommen,join,high,joined form occurs elsewhere in this corpus,False,43,,1,,125,, um den Talismann schnell in Händen zu be¬ || kommen — Früchten dürfen Sie nun nichts me
+259,2,18459,18460,¬,vor,ziehen,vorziehen,join,high,joined form occurs elsewhere in this corpus,False,1,,294,,42,,"egen Sie ja reat und ohne alle Furcht vor¬ || ziehen Sie ja in allen Fällen, dem Hoffrat"
+259,2,18474,18475,¬,be,kommen,bekommen,join,high,joined form occurs elsewhere in this corpus,False,43,,0,,124,, um den Talismann schnell in Händen zu be¬ || kommen — Früchten dürfen Sie nun nichts me
 260,2,18526,18527,¬,Capi,tal,Capital,join,high,joined form occurs elsewhere in this corpus,False,70,,1,,5,,nen zur Tilgung der Haupt Schuld ein Capi¬ || tal vom 112/m rt vorgeschoßen werden mögte
-261,1,18576,18577,¬,Augen,blick,Augenblick,join,high,joined form occurs elsewhere in this corpus,False,55,,13,,2,,"alten, und mit dieser kan ich jeden Augen¬ || blick, wann es erfordert wird, vertreten. "
+261,1,18576,18577,¬,Augen,blick,Augenblick,join,high,joined form occurs elsewhere in this corpus,False,54,,13,,2,,"alten, und mit dieser kan ich jeden Augen¬ || blick, wann es erfordert wird, vertreten. "
 262,1,18646,18647,¬,ausge,stoßen,ausgestoßen,join,high,"joined form attested in DWDS (85,594 hits)",False,0,85594,0,,2,,"g die Transakte aufhebt, und Cosmar ausge¬ || stoßen und zur schwersten Verantwortung ge"
 262,2,18663,18664,¬,Proto,colle,Protocolle,join,high,joined form occurs elsewhere in this corpus,False,3,,0,,1,,"t Schreiben ließt — Ganze Acten und Proto¬ || colle aber nicht Zeit hat selbst zu lesen,"
 262,2,18666,18667,¬,ver,muthlich,vermuthlich,join,high,joined form occurs elsewhere in this corpus,False,10,,2,,2,,"isirten Fürsten wird sehr beschränkt, ver¬ || muthlich wird man Öls pp zur Norm nehmen —"
-262,3,18701,18702,¬,be,kommen,bekommen,join,high,joined form occurs elsewhere in this corpus,False,43,,1,,125,,Artois gebracht und hat dafür 1000 rt. be¬ || kommen — Meyers sein Revers von Pr. Artois
-264,1,18767,18768,¬,vor,geſchritten,vorgeſchritten,join,high,joined form occurs elsewhere in this corpus,False,2,,295,,1,,"die, wenn ich nach Ihren Willen damit vor¬ || geſchritten wäre, und ſo gerade herein gep"
+262,3,18701,18702,¬,be,kommen,bekommen,join,high,joined form occurs elsewhere in this corpus,False,43,,0,,124,,Artois gebracht und hat dafür 1000 rt. be¬ || kommen — Meyers sein Revers von Pr. Artois
+264,1,18767,18768,¬,vor,geſchritten,vorgeſchritten,join,high,joined form occurs elsewhere in this corpus,False,2,,294,,1,,"die, wenn ich nach Ihren Willen damit vor¬ || geſchritten wäre, und ſo gerade herein gep"
 264,1,18786,18787,¬,Koschen,tin,Koschentin,join,high,joined form occurs elsewhere in this corpus,False,34,,0,,4,,"chlaucht gegeben, den Verkauf der Koschen¬ || tin der vorgesagten Art zu besorgen."
 264,2,18796,18797,¬,Niederträch,tigkeit,Niederträchtigkeit,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,3,,"ichsten aller Menschen solche Niederträch¬ || tigkeit andichten, und auf sein Conto Mens"
 265a,1,18864,18865,¬,rem,bourssiren,rembourssiren,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,0,33107,1,0,"ig sein, wie die Causa das Capital zu rem¬ || bourssiren, den 1stens muß Cosmar an 60000"
@@ -978,15 +975,15 @@
 270,2,19223,19224,¬,Majo,rats,Majorats,join,high,joined form occurs elsewhere in this corpus,False,32,,0,,1,,"igefügte Revenuen Überschlag von den Majo¬ || rats Gütern, der weicht ja schrecklich von"
 270,2,19230,19231,¬,Ap,panage,Appanage,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,1,,Pr aber wolle man nichts führen — eine Ap¬ || panage von 1200000 rt habe er für den alte
 272,1,19313,19314,¬,Ver,handlen,Verhandlen,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,1,,2,,5,,wie wenig mit allem schrifftlichen Ver¬ || handlen bisher ausgerichtet worden ist.
-272,1,19316,19317,¬,be,wirken,bewirken,join,high,joined form occurs elsewhere in this corpus,False,4,,1,,5,,"für Höchst Ihre Ruhe nöthig ist zu be¬ || wirken, und im äußersten Falle"
-272,1,19318,19319,¬,selbstän,und,selbstänund,join,high,head is not a word on its own,False,0,0,0,116,5334,,sieht man sich dort die Sachen selbstän¬ || und benimmt sich nach den Umständen
+272,1,19316,19317,¬,be,wirken,bewirken,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,5,,"für Höchst Ihre Ruhe nöthig ist zu be¬ || wirken, und im äußersten Falle"
+272,1,19318,19319,¬,selbstän,und,selbstänund,join,high,head is not a word on its own,False,0,0,0,116,5346,,sieht man sich dort die Sachen selbstän¬ || und benimmt sich nach den Umständen
 272,2,19326,19327,¬,ma,chen,machen,join,high,joined form occurs elsewhere in this corpus,False,182,,1,,4,,diesem äußersten Fall Gebrauch ma¬ || chen müßte. Ich glaube aber es ist dieß
 272,2,19336,19337,¬,Ant,wort,Antwort,join,high,joined form occurs elsewhere in this corpus,False,87,,10,,54,,sehr in Zweiffel zieht. Wißeine Ant¬ || wort auf dieß Schreiben erfolgt muß
 272,3,19347,19348,¬,bißferi,gen,bißferigen,join,high,head is not a word on its own,False,0,0,0,0,67,," H: v. Braun ist die Wurzel alles bißferi¬ || gen Übels, weil er dem Cosmar in nichts ge"
 272,3,19348,19349,¬,ge,wachsen,gewachsen,join,high,"joined form attested in DWDS (4,854,247 hits)",False,0,4854247,13,,1,,"en Übels, weil er dem Cosmar in nichts ge¬ || wachsen war, und sich in den Wirkungskreiß"
-272,3,19357,19358,¬,hoffen,den,hoffenden,join,high,"joined form attested in DWDS (5,345 hits)",False,0,5345,23,,2784,,öchstdieselben von ihrem wahren zu hoffen¬ || den Ertrag für das nächste Etatsfähr
+272,3,19357,19358,¬,hoffen,den,hoffenden,join,high,"joined form attested in DWDS (5,345 hits)",False,0,5345,23,,2789,,öchstdieselben von ihrem wahren zu hoffen¬ || den Ertrag für das nächste Etatsfähr
 272,3,19364,19365,¬,kön,nen,können,join,high,joined form occurs elsewhere in this corpus,False,321,,1,,6,,"Verwendungen bestritten werden kön¬ || nen, ohne die wirklichen Revenuen zu"
-272,3,19367,19369,¬,be,obachtet,beobachtet,join,review,crosses a page break - check by hand,True,3,3114346,1,105863,1,87,"vieles von den Formen ab, die man be¬ || obachtet."
+272,3,19367,19369,¬,be,obachtet,beobachtet,join,review,crosses a page break - check by hand,True,3,3114346,0,105863,1,87,"vieles von den Formen ab, die man be¬ || obachtet."
 272,4,19373,19374,¬,zukom,men,zukommen,join,high,joined form occurs elsewhere in this corpus,False,5,,1,,3,,"werden, sondern denjenigen zukom¬ || men, welchen sie gehören. Ist alles"
 272,4,19376,19377,¬,eigent,lich,eigentlich,join,high,joined form occurs elsewhere in this corpus,False,18,,0,,13,,"bewiesen zu haben, wer es eigent¬ || lich redlich mit Höchst Ihnen und der"
 272,4,19379,19380,¬,wohlmei,nenden,wohlmeinenden,join,high,"joined form attested in DWDS (29,219 hits)",False,0,29219,0,,1,,ich gleich meine redlichen und wohlmei¬ || nenden Gesinnungen nicht offt wört.
@@ -997,8 +994,8 @@
 273,4,19495,19496,¬,ge,nannt,genannt,join,high,joined form occurs elsewhere in this corpus,False,4,,13,,1,,"or wünſchrei mögten, dem Hoffrath Hahn ge¬ || nannt habe — Ich solle auch deßfals Nachri"
 273,4,19496,19497,¬,ein,hohlen,einhohlen,join,high,joined form occurs elsewhere in this corpus,False,1,,798,,15,,deßfals Nachricht von Ewr Durchlaucht ein¬ || hohlen —
 274,1,19510,19511,¬,ausge,ſchrieben,ausgeſchrieben,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,0,3158,6,0," darauf hat er eine Art von Landtag ausge¬ || ſchrieben, wo er alle Stände, den 15 ten M"
-274,1,19524,19525,¬,verbin,den,verbinden,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,2784,,en. — Nur solle sich keiner zu uns verbin¬ || den und überlisten laßen — Es wird eine al
-276,2,19665,19666,¬,be,faßen,befaßen,join,high,joined form occurs elsewhere in this corpus,False,6,,1,,8,,"e, daß sich der König ge mit der Sache be¬ || faßen, sondern seinerst gegebene Erklärung"
+274,1,19524,19525,¬,verbin,den,verbinden,join,high,joined form occurs elsewhere in this corpus,False,2,,0,,2789,,en. — Nur solle sich keiner zu uns verbin¬ || den und überlisten laßen — Es wird eine al
+276,2,19665,19666,¬,be,faßen,befaßen,join,high,joined form occurs elsewhere in this corpus,False,6,,0,,8,,"e, daß sich der König ge mit der Sache be¬ || faßen, sondern seinerst gegebene Erklärung"
 277,1,19713,19714,¬,Voll,macht,Vollmacht,join,high,joined form occurs elsewhere in this corpus,False,92,,28,,82,,ie nur gerettet — August muß nur die Voll¬ || macht in der vorgeſchriebenen Art abforder
 278,1,19758,19759,¬,abschläg,lichen,abschläglichen,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,26,0,193007,2,15542,"Seiten des Ministerii ertheilten abschläg¬ || lichen Resolutionen gebaut ist, scheint es"
 278,1,19767,19768,¬,Veran,laßung,Veranlaßung,join,high,"joined form attested in DWDS (115,238 hits)",False,0,115238,0,,1,,"cht entgegen handlen, und ohne alle Veran¬ || laßung von Seiten der Erben nicht exabrupt"
@@ -1010,7 +1007,7 @@
 280,1,19888,19889,¬,Kriege,rischen,Kriegerischen,join,high,joined form occurs elsewhere in this corpus,False,3,,8,,3,,n würde inzwischen bey den jezigen Kriege¬ || rischen Aussichten ein leichts sein. Es wi
 281,2,19974,19975,¬,ge,gebenen,gegebenen,join,high,joined form occurs elsewhere in this corpus,False,10,,13,,2,,bschließen kan — ich habe nach den mir ge¬ || gebenen Verſicherungen darauf zu erst geba
 282,1,20014,20015,-,hiewie,alles,hiewiealles,join,high,head is not a word on its own,False,0,0,0,5,736,,betteln — Kömt er aber her ſo soll hiewie- || alles für ihm ausgemacht und er außer jede
-282,1,20031,20032,-,Brod,für,Brodfür,split,high,joined form unattested; both halves are real words,False,0,0,5,19166,611,378371132,ahl ehender die Sonne als das morgen Brod- || für sich und ihre Kinder im Hause gehabt h
+282,1,20031,20032,-,Brod,für,Brodfür,split,high,joined form unattested; both halves are real words,False,0,0,5,19166,608,378371132,ahl ehender die Sonne als das morgen Brod- || für sich und ihre Kinder im Hause gehabt h
 282,2,20059,20060,-,König,ſtalt,Königſtalt,split,high,joined form unattested; both halves are real words,False,0,0,307,2723496,3,925,"leon immer mehr nach Paris zu — der König- || ſtalt bey Melun eine Armee muß, die gescha"
 282,2,20060,20061,¬,Napo,leon,Napoleon,join,high,joined form occurs elsewhere in this corpus,False,28,,1,,2,,"geschah bey Grenoble und Lion auch — Napo¬ || leon ist aber ſo ſchlau, daß er wo ihm Gef"
 284,1,20116,20117,¬,unter,zeichnen,unterzeichnen,join,high,joined form occurs elsewhere in this corpus,False,2,,132,,1,,"ren dahin vermocht die Sache mit zu unter¬ || zeichnen, daß die Pohlen die Güter die ihn"
@@ -1020,7 +1017,7 @@
 287,3,20484,20485,¬,ver,schiedene,verschiedene,join,high,joined form occurs elsewhere in this corpus,False,5,,2,,1,,"acht hat ist noch nicht bekannt — Die ver¬ || schiedene Amusemente dauran fort, ohnerach"
 287,3,20490,20491,¬,Mi,litair,Militair,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,"it seine Umgebungen über alles was das Mi¬ || litair betrift ſind, wie es ſcheint ſo bre"
 287,3,20494,20495,¬,ge,wagt,gewagt,join,high,"joined form attested in DWDS (1,411,740 hits)",False,0,1411740,13,,1,,hren wird — das wäre doch wohl zu viel ge¬ || wagt. Es ist unglaublich was der Herr brav
-288,1,20551,20552,¬,be,stens,bestens,join,high,joined form occurs elsewhere in this corpus,False,17,,1,,7,,hat auch verſprochen dem Prinzen S. M. be¬ || stens zu empfehlen und für ihm väterlich z
+288,1,20551,20552,¬,be,stens,bestens,join,high,joined form occurs elsewhere in this corpus,False,17,,0,,7,,hat auch verſprochen dem Prinzen S. M. be¬ || stens zu empfehlen und für ihm väterlich z
 288,1,20554,20555,¬,Auf,nahme,Aufnahme,join,high,joined form occurs elsewhere in this corpus,False,1,,1035,,2,,"nd es entſteht die Frage, ob dann die Auf¬ || nahme sie gut sein dürfte — auch ginge die"
 289,1,20655,20656,¬,Umge,bungen,Umgebungen,join,high,joined form occurs elsewhere in this corpus,False,4,,0,,1,,hungert mit seinen Umge¬ || bungen
 289,2,20690,20691,¬,Cate,gorische,Categorische,join,high,joined form occurs elsewhere in this corpus,False,1,,0,,1,,"jestaet vor ud bewürken für mich die Cate¬ || gorische Erklärung des Monarchen, damit je"
@@ -1030,12 +1027,12 @@
 291,1,20765,20766,¬,ge,wonnen,gewonnen,join,high,joined form occurs elsewhere in this corpus,False,44,,13,,4,,"mehr entgegen, und hierdurch ist alles ge¬ || wonnen, es sey denn daß Gott dem guten Für"
 291,1,20769,20770,¬,Angelegen,heiten,Angelegenheiten,join,high,joined form occurs elsewhere in this corpus,False,55,,2,,2,,che wegen der Pohlnischen Güter Angelegen¬ || heiten ist nun durch Vermittlung des Minis
 291,1,20772,20773,¬,erdenk,liche,erdenkliche,join,high,"joined form attested in DWDS (134,169 hits)",False,0,134169,0,,4,,"Minister Stein hat sich schon alle erdenk¬ || liche Mühe gegeben, auch Worowzow u Nessel"
-291,1,20780,20781,¬,an,gestellt,angestellt,join,high,joined form occurs elsewhere in this corpus,False,16,,1005,,14,,"leich Arrest trohet u ein Oberaufseher an¬ || gestellt werden soll, die Sache liegt nur "
-292,2,20851,20852,¬,der,einst,dereinst,join,high,joined form occurs elsewhere in this corpus,False,4,,3852,,3,, entstünde die Frage war diese Summen der¬ || einst ersezen solle.
+291,1,20780,20781,¬,an,gestellt,angestellt,join,high,joined form occurs elsewhere in this corpus,False,16,,1004,,14,,"leich Arrest trohet u ein Oberaufseher an¬ || gestellt werden soll, die Sache liegt nur "
+292,2,20851,20852,¬,der,einst,dereinst,join,high,joined form occurs elsewhere in this corpus,False,4,,3850,,3,, entstünde die Frage war diese Summen der¬ || einst ersezen solle.
 292,3,20885,20886,¬,gemein,schaftliche,gemeinschaftliche,join,high,"joined form attested in DWDS (351,293 hits)",False,0,351293,3,,2,,ht zurück nehmen — mit Ewr durchl. gemein¬ || schaftliche Sache machen u mir dann erst i
-292,3,20886,20887,¬,be,reitet,bereitet,join,high,"joined form attested in DWDS (2,345,412 hits)",False,0,2345412,1,,1,,achen u mir dann erst ist Cosmars Grob be¬ || reitet.
+292,3,20886,20887,¬,be,reitet,bereitet,join,high,"joined form attested in DWDS (2,345,412 hits)",False,0,2345412,0,,1,,achen u mir dann erst ist Cosmars Grob be¬ || reitet.
 294,1,20921,20922,¬,Zuver,sicht,Zuversicht,join,high,joined form occurs elsewhere in this corpus,False,16,,0,,4,," Äußerungen Ew. Hochwohlgebohrn mit Zuver¬ || sicht versichern, daß sie gern und willig "
-294,1,20924,20925,¬,abzu,schließen,abzuschließen,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,11,,e Sache bis zur höheren ratification abzu¬ || schließen glaube.
+294,1,20924,20925,¬,abzu,schließen,abzuschließen,join,high,joined form occurs elsewhere in this corpus,False,8,,0,,10,,e Sache bis zur höheren ratification abzu¬ || schließen glaube.
 295,1,20965,20966,¬,Untertha,nen,Unterthanen,join,high,joined form occurs elsewhere in this corpus,False,36,,0,,6,,"gewinnen, ist — umsomehr als die Untertha¬ || nen bereits um Aufhebung des Contracts ang"
 295,2,20980,20981,¬,ori,ginal,original,join,high,joined form occurs elsewhere in this corpus,False,27,,0,,1,,"s weisen, und ihm zu diesen Behuf die ori¬ || ginal Acten hingeben —? Inzwischen hat Sch"
 296,1,21015,21016,¬,Bar,by,Barby,join,high,"joined form attested in DWDS (9,505 hits)",False,0,9505,3,,2,,"ge ich bei: der Hoffrath Bar¬ || by ist in Paris gestorben,"
@@ -1050,10 +1047,10 @@
 297,3,21138,21139,¬,sub,stituendi,substituendi,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,0,33,103540,1,0, eine General Vollmacht cum facultate sub¬ || stituendi die auf meine Angelegenheiten hi
 297,4,21151,21152,¬,Diploma,tischen,Diplomatischen,join,high,"joined form attested in DWDS (1,461 hits)",False,0,1461,0,,1,,"ch gerne zu daß sie die Sachen im Diploma¬ || tischen Wege betreiben p p. p."""
 298,1,21193,21194,¬,kranck,heit,kranckheit,join,held,"held: a real word broken at the line end; the joined form is a period, Latin or name spelling the evidence does not know (checked 2026-09-28)",False,0,128,12,72,10,21995,"kan ich bereits, und ich hoffe die kranck¬ || heit wird sich lindern — Mein zerrißenes h"
-299,1,21249,21250,¬,Bet,sche,Betsche,join,high,joined form occurs elsewhere in this corpus,False,46,,0,,6,,rden mir jezt und damit gehe ich nach Bet¬ || sche und von dort nach Berlin — der Kayser
+299,1,21249,21250,¬,Bet,sche,Betsche,join,high,joined form occurs elsewhere in this corpus,False,45,,0,,6,,rden mir jezt und damit gehe ich nach Bet¬ || sche und von dort nach Berlin — der Kayser
 299,1,21271,21272,¬,Bayon,ner,Bayonner,join,high,joined form occurs elsewhere in this corpus,False,10,,0,,4,,"on resp. 137000 rt zur Ungebühr als Bayon¬ || ner Summen gerechnet hat, sondern daß es r"
 299,1,21272,21273,¬,Eigen,thum,Eigenthum,join,high,joined form occurs elsewhere in this corpus,False,12,,5,,2,,"t hat, sondern daß es reines privat Eigen¬ || thum Ewr Durchlaucht ist."
-299,2,21307,21308,¬,be,arbeitet,bearbeitet,join,high,"joined form attested in DWDS (1,479,072 hits)",False,0,1479072,1,,7,,"ehr gut ausgehen. Es wird diplomatisch be¬ || arbeitet, und der H. Minister v Humboldt b"
+299,2,21307,21308,¬,be,arbeitet,bearbeitet,join,high,"joined form attested in DWDS (1,479,072 hits)",False,0,1479072,0,,7,,"ehr gut ausgehen. Es wird diplomatisch be¬ || arbeitet, und der H. Minister v Humboldt b"
 299,3,21321,21322,¬,Trieben,feld,Triebenfeld,join,high,joined form occurs elsewhere in this corpus,False,331,,2,,8,,ger und mit dem Geheimen Rath von Trieben¬ || feld vor der Hand die Forst Devastationen 
 299,3,21325,21326,¬,Voll,macht,Vollmacht,join,high,joined form occurs elsewhere in this corpus,False,92,,28,,82,,"könte — Er will wann er eine General Voll¬ || macht, und 500 rt nebst freier defraherung"
 300,1,21358,21359,¬,ge,rufen,gerufen,join,high,joined form occurs elsewhere in this corpus,False,3,,13,,7,,ach Posen zurück — Er ward nach Berlin ge¬ || rufen um verabschiedet oder wenigstens der
