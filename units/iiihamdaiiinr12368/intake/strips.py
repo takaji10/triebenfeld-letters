@@ -32,10 +32,27 @@ def strips(page, high=HIGH, overlap=OVERLAP, wide=WIDE):
     return n
 
 
+def draft(page):
+    im = Image.open(os.path.join(holding.RAW, 'processed', holding.PREFIX + page + '.jpg')).convert('RGB')
+    w, h = im.size
+    left = im.crop((0, 0, w // 2, h))
+    left.resize((round(left.width * 2000 / h), 2000), Image.LANCZOS).save(
+        os.path.join(OUT, page + '_dL.jpg'), quality=90)
+    column = im.crop((int(w * .36), 0, w, h))
+    top, n = 0, 0
+    while top < h - 130:
+        n += 1
+        column.crop((0, top, column.width, min(h, top + 1100))).save(
+            os.path.join(OUT, '%s_d%02d.jpg' % (page, n)), quality=90)
+        top += 1100 - 130
+    return n
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     # --halves: two large images a page (_h01, _h02), enough for the fair hands
-    args = [a for a in sys.argv[1:] if a != '--halves']
+    # --draft: the text column of a draft at full size (_d01 ...) and one image of the left margin (_dL)
+    args = [a for a in sys.argv[1:] if a not in ('--halves', '--draft')]
     size = (2350, 200, 1500) if '--halves' in sys.argv else (HIGH, OVERLAP, WIDE)
     for page in args:
-        print(page, strips(page, *size))
+        print(page, draft(page) if '--draft' in sys.argv else strips(page, *size))

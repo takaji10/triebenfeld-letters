@@ -108,9 +108,18 @@ Registry notes (the office's own deadline notes, not letters): 0012_a2 (Aug
 1834), 0022_a2-0023_a1 (1835), 0050_a2 (Mar 1836). Pages 0017_a1, 0038_a1 and
 0084_a1 each hold the end of one draft and the start of the next.
 
-**Waiting on the editor:** what a draft's page links to (the document it
-answers or passes on, or nothing), or whether the drafts are to be transcribed
-after all.
+**Decided by the editor, 2026-12-23: the drafts are transcribed after all**
+(39 pages), in small batches, each on the editor's word to go on, last drafts
+first. The four registry notes stay images, labelled as office notes. This
+replaces "Scope" below. Draft images: `strips.py --draft`; readers follow
+`intake/DRAFT_BRIEF.md`.
+
+| Batch | Pages | State |
+|---|---|---|
+| D1 | 0080_a2-0083_a1 (May 1836 draft, 6 of its 8 pages) | reading |
+| D2 | 0083_a2, 0084_a1, 0049_a2, 0050_a1, 0043_a2-0044_a2 | |
+| D3 | 0035_a2-0040_a2 minus D4 | |
+| D4-D6 | the rest, to 0006_a2 | |
 
 ## Picking this up elsewhere
 
