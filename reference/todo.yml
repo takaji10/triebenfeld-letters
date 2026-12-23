@@ -1,6 +1,18 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1014-nr12368-spot-sheet
+  group: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
+  title: 'Nr. 12368: answer the nine readings on the spot sheet'
+  kind: task
+  text: 'The transcription of the third volume of the Miączyńska claim file left nine readings that a name
+    or a figure depends on: creditors of the Prince in the court''s table, two signatures and one date.
+    Claude starts the spot sheet and gives you its address; answer with the buttons. Until then the words
+    stand as transcribed.'
+  options: []
+  links: []
+  nc: ''
+  audit_note: ''
 - id: t1013-nr12368-page-splits
   group: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
   title: 'Nr. 12368: send the unit''s metadata'

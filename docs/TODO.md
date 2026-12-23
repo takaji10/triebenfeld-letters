@@ -6,9 +6,14 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-31 open: 4 decision, 5 task, 14 claude, 8 waiting.
+32 open: 4 decision, 6 task, 14 claude, 8 waiting.
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
+
+- [ ] **Nr. 12368: answer the nine readings on the spot sheet** (`t1014-nr12368-spot-sheet`, task). The transcription of the third volume of the Miączyńska claim file left nine readings
+      that a name or a figure depends on: creditors of the Prince in the court's table,
+      two signatures and one date. Claude starts the spot sheet and gives you its
+      address; answer with the buttons. Until then the words stand as transcribed.
 
 - [ ] **Nr. 12368: send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
       1834 to May 1836) is being transcribed; your page splits are applied. Send the

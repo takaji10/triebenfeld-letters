@@ -124,6 +124,31 @@ DROP = {
     '0005_a2': [33],
     '0008_a2': [43],
 }
+# A second look, when the spot sheet was prepared (2026-12-23): each reading seen on the image again;
+# names also held against the Prince's creditor list in Oe 1 Bü 9454. The pencil note is the registry's
+# filing mark, „Intercess: Polen. 23.“ as on the cover; on 0014 and 0024 the readers had put it in the
+# order of the other pages. (old, new), each found exactly once in the page's settled text.
+NOTE = ('[Interess:?]', 'Intercess:')
+LATER = {
+    '0005_a2': [NOTE], '0008_a2': [NOTE], '0010_a2': [NOTE], '0019_a2': [NOTE], '0029_a2': [NOTE],
+    '0041_a2': [NOTE], '0045_a2': [NOTE], '0047_a2': [NOTE], '0052_a2': [NOTE],
+    '0009_a2': [('[Niderstetter?]', 'Niderstetter')],
+    '0014_a2': [('v. Miączinska. [Interess:?] Polen. 23.', 'Interc: v. Miączynska. Polen 23.')],
+    '0024_a2': [('v. Miączinska. - [Interess:?] [Russ?]: 23.', 'Int. v. Miączynska. Pol~ 23')],
+    '0054_a2': [('[Ps.?] pr:', 'B. pr:'), ('[e. a.?] vol. III', 'e. a. vol. III'),
+                ('[Miaczinska?] — [?]', 'Miączinska — Intercess: Polen: 23.')],
+    '0057_a2': [('[873?]', '873')],
+    '0059_a1': [('[13?]t', '13t')],
+    '0060_a2': [('[Slawentzitz?]', 'Slawentzitz'), ('[Ruprechtschen?]', 'Ruprechtischen')],
+    '0062_a1': [('[Panofnasche?]', 'Panofnasche'), ('[Siebert?]', 'Siebert')],
+    '0062_a2': [('[Fürst?]', 'Fürst'), ('[Brauner?]', 'Bruner'), ('[Oltm…?]', 'Oltmann')],
+    '0063_a2': [('[Kaffetier?]', 'Kaffetier')],
+    '0064_a2': [('[5900?]', '5900')],
+    '0065_a2': [('[Kuchsche?]', 'Kuchsche')],
+    '0066_a1': [('[Scheffle…?]', 'Scheffler')],
+    '0067_a1': [('[2?] 1/2', '2 1/2'), ('[Grottk?]', 'Grotta')],
+    '0067_a2': [('[Kühschmalz?]', 'Kühschmalz'), ('M. [9?]', 'M. G.')],
+}
 # The signature stands under the date on the page; the reader put it after the address.
 # page: (line number of the signature, the line it follows)
 MOVE = {
@@ -149,8 +174,13 @@ def settled(page):
         lines.insert(after, lines.pop(n - 1))
     # the dashes of the money columns and of punctuation are the edition's long dash, the taler sign is one
     # form ("rt"), a ditto mark is „ and y with two dots is written y, as elsewhere in the edition
-    return [re.sub(r'(?<=[\s|])"(?=[\s|]|$)', '„', re.sub(r'\brtl\b', 'rt', l.replace(' – ', ' — ').replace('ÿ', 'y')))
-            for l in lines]
+    lines = [re.sub(r'(?<=[\s|])"(?=[\s|]|$)', '„', re.sub(r'\brtl\b', 'rt', l.replace(' – ', ' — ').replace('ÿ', 'y')))
+             for l in lines]
+    text = '\n'.join(lines)
+    for old, new in LATER.get(page, []):
+        assert text.count(old) == 1, '%s: %r found %d times' % (page, old, text.count(old))
+        text = text.replace(old, new)
+    return text.split('\n')
 
 
 if __name__ == '__main__':
