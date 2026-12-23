@@ -519,3 +519,25 @@ site is not rebuilt yet. Doubtful readings kept for the spot sheet:
 - 22: "und bitte dabey viele" (or "litte"); "Badenski" (or "Dadenski",
   "Radenski"); "requirte" (or "risquirte").
 
+## Scan check, letters 23 to 32, 34 and 35 (2026-12-23)
+
+Read against the pages by two readers and settled. Letters 31, 32, 34 and 35
+had many wrong readings; their English pages were largely written again. The
+site is not rebuilt yet. Names already settled for the edition stay (Honrichs,
+Hawich, Glenck, Eysenhardt). Doubtful readings kept for the spot sheet:
+
+- 23: "das Eysen" (or "Ihrige") at circa 4000; "hinter mir her"; "mit der
+  etwas Casse" and "die Hagen dem Gratsnau".
+- 24: "Dongratuit"; "versteht"; "An Pacht Stücken" (or "Forst"); "An Girard u.
+  Haupt" (or "Erard", "Haugt").
+- 27: "Kemen", "Trzperin" for the two estates taken (kept as transcribed);
+  "Hoyt" (or "Höst", "Hof"); "Alantours".
+- 30: "nie sehr schiefe Richtung" (or "mir sehr").
+- 31: "Ewr Durchlaucht" with two small words above the line near "komme" on
+  page 3, not transcribed; "einige Huf Land Pferde Futter und 400 rt Betrug".
+- 32: "Es muß diesemnach"; "jez[...] ohnmöglich" (page edge).
+- 34: "Schanck" (twice; perhaps Schenck); "Es sey den jener Freund" and "für die
+  Gmacher was" (or "Gnochen").
+- 35: the date "25ten Aprill" (the pencil note reads 21 April, and "22 Tage" to
+  14 May fits the 22nd better).
+
