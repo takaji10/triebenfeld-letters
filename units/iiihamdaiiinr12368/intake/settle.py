@@ -24,7 +24,7 @@ SETTLED = {
     '0075_a1': [],
     '0075_a2': [],
     '0076_a1': [],
-    '0076_a2': [(14, 'sollen —:', 'sollen.:'), (26, 'haben sich', 'haben Sich')],
+    '0076_a2': [(14, 'sollen —:', 'sollen.:'), (23, 'im Verfolge', '[im?] Verfolge'), (26, 'haben sich', 'haben Sich')],
     '0077_a1': [(5, '[Fürsten?]', 'Fürsten'), (23, '[Fürsten?]', 'Fürsten')],   # so written; "Fürstin" is meant
     '0077_a2': [(12, '[Fürsten?]', 'Fürsten'), (30, 'Rücksichten', 'Rüksichten')],
     '0078_a1': [],
@@ -32,15 +32,16 @@ SETTLED = {
     '0069_a1': [],
     '0069_a2': [],
     '0070_a1': [(9, 'Prinzipien', 'Principien'), (19, 'Haupt-Locatoria', 'Haupt-Locatoria,')],
-    '0070_a2': [(7, '[Biehling?]', 'Biehling')],
+    '0070_a2': [(7, '[Biehling?]', 'Brehling')],
     '0071_a1': [],
     '0078_a2': [(28, 'Pariscenten', 'Paciscenten')],
     '0079_a1': [(31, 'Die', 'die')],
     '0079_a2': [],
     '0080_a1': [],
-    '0072_a2': [],
-    '0073_a1': [],
-    '0073_a2': [(10, '[Fürsten?]', 'Fürsten'), (16, 'Zinsen,', 'Zinsen;')],
+    '0072_a2': [(17, 'dazu', 'Dazu'), (26, 'publ:', 'publ.')],
+    '0073_a1': [(13, '[einmüthigen?]', 'einmüthigen')],
+    '0073_a2': [(3, 'Testaments¬', 'Testaments-'), (10, '[Fürsten?]', 'Fürsten'), (16, 'Zinsen,', 'Zinsen;'),
+                (25, '2, daß', '2) daß')],
     '0074_a1': [(21, '[G?]Dankelman', 'GDankelman')],        # G and D joined; "G[raf]" is likely but not written
     '0054_a2': [(40, '24[?]3', '[?]'), (42, '[Intraß?]. [Kalin?]. [Li?]', '[?]')],
     '0056_a2': [(15, 'Prozeß', 'Proceß'), (20, 'zurückgezogen', 'zurükgezogen'), (30, '[Letztere?]', 'Letztere'),
@@ -65,7 +66,7 @@ SETTLED = {
     '0065_a2': [],
     '0066_a1': [(3, 'Scheffler¬', '[Scheffle…?]¬')],
     '0066_a2': [],
-    '0067_a1': [(7, '[6310?]', '6370')],                     # 7990 less 1620; the items on the page add up to it
+    '0067_a1': [(7, '[6310?]', '6370'), (12, 'b. 590 rt', 'b. 590. rt')],   # 7990 less 1620
     '0067_a2': [(6, '[Mussow?]', '[Mu…?]'), (14, '[Grottkger?]', 'Grottkyer'), (16, '[22506?]', '22506'),
                 (25, 'Roschdorff [M. G.?]', 'Raschdorff M. [9?]')],
     '0068_a1': [(9, '[Mussow?]', '[Mu…?]')],
@@ -81,17 +82,26 @@ SETTLED = {
     '0047_a2': [(2, 'hochgeneigt[?]', 'hochgeneigt[en?]'), (3, 'pol[n?]ische', 'polnische'),
                 (16, 'Hinsicht', 'Rücksicht'), (38, 'Interesse Polen', '[Interess:?] Polen')],
     '0052_a2': [(39, 'Interesse Polen', '[Interess:?] Polen')],
-    # batch 2; the copyist of 0029-0033 writes "Kommission" with a K
+    # batch 2. The capital of „Commission“ on 0029-0033 is the copyist's C (as in „Curator“, unlike the
+    # K of „König“), so the word stands with a C
     '0029_a2': [(4, '[Lichnowsky?]', 'Lichnowsky'), (5, '[Grotowskische?]', 'Grotowskische'),
-                (24, '[c. a.?]', 'e. a.'), (25, 'B [p?]', 'B p[r?]'),
-                (32, '[De…?] Polen. 23.', '[Interess:?] Polen. 23.\nH')],
-    '0030_a1': [(7, 'Commission', 'Kommission'), (20, '[nowski?]', 'nowski')],
-    '0030_a2': [(2, 'Commission', 'Kommission'), (12, '[Niederst…?]', 'Niederstetter')],
-    '0031_a2': [(15, 'Commission', 'Kommission'), (29, 'Prozesse,', 'Prozeße,')],
-    '0032_a1': [(4, 'Commission', 'Kommission'), (32, 'Commission', 'Kommission')],
-    '0032_a2': [(10, 'Commission', 'Kommission'), (15, 'Prozesse', 'Prozeße'), (17, 'Commission', 'Kommission'),
-                (25, 'müsse,', 'müße,'), (29, 'Commission', 'Kommission')],
-    '0033_a1': [(13, 'Commission', 'Kommission'), (23, 'Commissionen', 'Kommissionen')],
+                (9, 'Kommission', 'Commission'), (24, '[c. a.?]', 'e. a.'), (25, 'B [p?]', 'B p[r?]'),
+                (28, '[3. g. R?]', 'z. g. R.'), (32, '[De…?] Polen. 23.', '[Interess:?] Polen. 23.\nH')],
+    '0030_a1': [(20, '[nowski?]', 'nowski')],
+    '0030_a2': [(12, '[Niederst…?]', 'Niederstetter')],
+    '0031_a2': [(29, 'Prozesse,', 'Prozeße,')],
+    '0032_a1': [],
+    '0032_a2': [(15, 'Prozesse', 'Prozeße'), (25, 'müsse,', 'müße,')],
+    '0033_a1': [],
+    # batch 3
+    '0014_a2': [(19, '[c?] a.', 'e. a.'), (22, '[vorgel?]', 'vorgel'), (27, 'Interess:', '[Interess:?]')],
+    '0015_a1': [],
+    '0015_a2': [],
+    '0019_a2': [(39, 'c. a.', 'e. a.'), (44, 'Interess:', '[Interess:?]')],
+    '0020_a2': [(2, '[81079?].', '81,079.'), (8, 'Miaczynska', 'Miączynska'), (9, '4000', '42000'),
+                (10, '2000', '20000'), (19, '[10?]', '10')],
+    '0024_a2': [(18, 'c. a.', 'e. a.'), (26, 'Interess:', '[Interess:?]')],
+    '0025_a1': [],
 }
 # The signature stands under the date on the page; the reader put it after the address.
 # page: (line number of the signature, the line it follows)
@@ -100,6 +110,7 @@ MOVE = {
     '0045_a2': (18, 7),
     '0047_a2': (28, 22),
     '0052_a2': (24, 17),
+    '0019_a2': (37, 30),
 }
 
 
@@ -113,9 +124,10 @@ def settled(page):
     if page in MOVE:
         n, after = MOVE[page]
         lines.insert(after, lines.pop(n - 1))
-    # the dashes of the money columns and of punctuation are the edition's long dash,
-    # the taler sign is one form ("rt") and a ditto mark is „
-    return [re.sub(r'(?<=[\s|])"(?=[\s|]|$)', '„', re.sub(r'\brtl\b', 'rt', l.replace(' – ', ' — '))) for l in lines]
+    # the dashes of the money columns and of punctuation are the edition's long dash, the taler sign is one
+    # form ("rt"), a ditto mark is „ and y with two dots is written y, as elsewhere in the edition
+    return [re.sub(r'(?<=[\s|])"(?=[\s|]|$)', '„', re.sub(r'\brtl\b', 'rt', l.replace(' – ', ' — ').replace('ÿ', 'y')))
+            for l in lines]
 
 
 if __name__ == '__main__':

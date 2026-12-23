@@ -44,7 +44,10 @@ document boundaries. Batch 1 of the rest done the same day (0041, 0042, 0043
 left, 0045, 0047, 0052; 53 pages in all). Batch 2: 0029-0033 (seven pages, the
 imperial decree of 3/15 June 1835 among them; 60 in all), read from two half-page
 images a page (`strips.py --halves`), which is quicker and stays well under the
-readers' image limit. Next: the clean pages of 0005-0025, and the cover.
+readers' image limit. Batch 3: 0014, 0015 (two pages), 0019, 0020, 0024, 0025
+(seven pages; 67 in all), and the disputed places of 0057-0079 judged again on
+the images. Next: the last clean pages (0005, 0006 left, 0008-0011) and the
+cover.
 
 ## Picking this up elsewhere
 

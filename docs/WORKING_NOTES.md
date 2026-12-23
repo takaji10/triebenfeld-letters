@@ -7224,7 +7224,12 @@ the export's file name from the form's `data-key` and `data-file`), its data and
 - Save the budget: one composite picture of many crops (`units/iiihamdaiiinr12368/intake/lines.py`, or a contact
   sheet) instead of one view per strip. Brief each reader for at most about 40 strips, one page at a time.
 - A file just written by a script may give "does not exist" to the first view; view it again.
-- **A long reading run goes in small batches** (the editor, 2026-12-23): about six pages, commit the readers' files as
+- Readers agree on the same wrong thing: a clerk's zeros written as tiny loops were read "4000" for "42000" by both,
+  and a looped C was read as K. Check every sum against the sums elsewhere in the file, and settle a letter form by
+  setting it beside a sure example from the same hand.
+- To re-check many settled places cheaply, write them as A/B questions to a file and give one fresh reader the half
+  pages (`units/iiihamdaiiinr12368/intake/recheck_questions.txt`).
+- A long reading run goes in small batches (the editor, 2026-12-23): about six pages, commit the readers' files as
   they arrive, push them to a side branch (`git push origin main:<holding>-wip`, which does not publish), report, and
   wait for the word to go on. For a new computer, say that the scans are not in the repository.
 - Readers told "write nothing until the pictures have appeared" still drafted first (all six of the later ones on this
