@@ -18,8 +18,8 @@ segments:
     much longer, and just as certainly I hope that my endeavours shall not remain without success — Mr
     Stägemann has indeed made no report as yet — but I believe I shall succeed without him. The Prince
     Chancellor gave the best assurances only yesterday, and spoke most favourably of Your Serene Highness''s
-    affairs — He means to [uncertain: abholet] settle Your Serene Highness''s affair in the best manner
-    even before he departs from here.
+    affairs — He absolutely means to settle Your Serene Highness''s affair in the best manner even before
+    he departs from here.
 
 
     The Polish matter I have now handed over to the Commission — the accompanying Pro Memoria demonstrates
@@ -29,14 +29,14 @@ segments:
     one must go hungry. The war, and indeed the greatest there has ever been, is near its outbreak; everything
     is hastening towards the frontiers of France — The Imperial headquarters will be at Ulm, over an army
     of 200,000 men. Our King''s at Frankfurt. Further along the Rhine the Hessians, Hanoverians and Dutch,
-    along with the smaller contingents; up by Switzerland 200,000 Russians, 30,000 Swiss, 40,000 peasants,
-    with 20,000 Württembergers and Badeners — To Italy go 120,000 Austrians.
+    along with the smaller contingents; up by Switzerland 200,000 Russians, 30,000 Swiss, 40,000 Bavarians,
+    and 20,000 Württembergers and Badeners — To Italy go 120,000 Austrians.
 
 
-    Mr Murat has already pressed far into Italy, and the Pope has fled to Bologna. Over the Pyrenees there
-    are by now already 100,000 Spaniards and Portuguese on the march, while against them Napoleon drags
-    together the whole rabble under a thousand false pretences. Certainly, if the great commander Hunger
-    permits it, there will this time be more'
+    Mr Murat has already forced his way into Italy, and the Pope has fled to Bologna. Over the Pyrenees
+    there are by now already 100,000 Spaniards and Portuguese on the march, while against them Napoleon
+    drags together the whole rabble under a thousand false pretences. Certainly, if the great commander
+    Hunger permits it, there will this time be more'
   names:
   - de: Mann
     en: Mann
@@ -68,14 +68,14 @@ segments:
   - de: Schweiz
     en: Switzerland
     kind: place
-  - de: Ruſten
+  - de: Rußen
     en: Russians
     kind: other
   - de: Schweizer
     en: Swiss
     kind: other
-  - de: Bauern
-    en: peasants
+  - de: Baiern
+    en: Bavarians
     kind: other
   - de: Würtemberger
     en: Württembergers
@@ -86,7 +86,7 @@ segments:
   - de: Italien
     en: Italy
     kind: place
-  - de: Osterreichen
+  - de: Österreicher
     en: Austrians
     kind: other
   - de: H. Marat
@@ -95,13 +95,13 @@ segments:
   - de: Boulonga
     en: Bologna
     kind: place
-  - de: Pirinaen
+  - de: Pirineen
     en: Pyrenees
     kind: place
   - de: Spanier
     en: Spaniards
     kind: other
-  - de: Parteigieſen
+  - de: Portugiesen
     en: Portuguese
     kind: other
   - de: Napoleon
@@ -132,15 +132,15 @@ segments:
     the crown of France and to be forming an army for the attainment of this end. Men therefore believe
     that the people, when they see such earnest, will soon weary of the Don Quixote and deliver him up
     themselves. These are today''s tidings — concerning the Württemberg affairs I have reported everything
-    in my previous letters. The matter will, at the Congress''s demand, turn out well. As to Prince August,
-    I wonder that he hesitates a moment longer to revoke the said power of attorney — I must [uncertain:
-    kendiren] my judgment upon that until then. The accompanying letter Your Serene Highness may graciously
-    have sent to [uncertain: dH. H. C.] Eberhard. His [uncertain: Anheimen] that the Prince Hard: should
-    invite him here, and should send him money and a pass for relay horses — can never take place — the
-    settlement will very likely come about without this, and in the end the King must pay. — Meanwhile
-    everything will let itself be arranged better than one believes — Only have patience a short while
-    longer — Everything is too confused, and they have too greatly [uncertain: unstribt] the gracious
-    Lord. May God only preserve Your Serene Highness in health — He will yet grant you joy as well —
+    in my previous letters. The matter will, at the Congress''s demand, turn out well. I wonder at August
+    that he hesitates a moment longer to revoke the said power of attorney — I must suspend my judgment
+    upon that. The accompanying letter Your Serene Highness may graciously have sent to Mr J. C. Eberhard.
+    His demand that the Prince Hard: should invite him here, and should send him money and a pass for
+    relay horses — can never take place — the settlement will very likely come about without this, and
+    in the end the King must pay. — Meanwhile everything will let itself be arranged better than one believes
+    — Only have patience a short while longer — Everything is too confused, and they have too closely
+    ensnared you, gracious Lord. May God only preserve Your Serene Highness in health — He will yet grant
+    you joy as well —
 
 
     In deepest reverence I remain, until death,
@@ -172,8 +172,8 @@ segments:
   - de: Würtemberger
     en: Württemberg
     kind: place
-  - de: Fürst August
-    en: Prince August
+  - de: August
+    en: August
     kind: person
   - de: Eberhard
     en: Eberhard

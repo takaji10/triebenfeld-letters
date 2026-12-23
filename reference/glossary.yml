@@ -2705,6 +2705,7 @@ entries:
     (the Ląd copy-book and the Kodeks Dyplomatyczny Wielkopolski, documents 15 and 24); not yet checked against a reference work'
 
 excluded:
+  - {word: "Ct.", reason: "Centner or centum abbreviated (300 Ct Staab Eysen, Oe 1 Bü 9454, 54; 600 Ct. Eysen, 56; zu 5. pr Ct. gerechnet, per cent); in full in the English"}
   - {word: "Berl.", reason: "Berlin abbreviated (sich by Ew. p in Berl. zu melden, Oe 1 Bü 9454, 36); a place, plain"}
   - {word: "geh.", reason: "geheim or gehend abbreviated (den geh. Staats rath, Oe 1 Bü 9454, 2; geh. a 4 1/4 pct, interest running at); plain in the English"}
   - {word: "Dec", reason: "December after the day in a docket (pr. 15. Dec. 99, I. HA GR, Rep. 7 C, Nr. 421), plain in English as Dec.; a month"}

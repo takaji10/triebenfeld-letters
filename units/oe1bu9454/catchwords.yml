@@ -18,15 +18,15 @@
 # Applied by pipeline/build/corpus_pages.py (load_catchwords); the English is
 # kept in step by reference/english_corrections.yml.
 
-- {letter: "22", page: 1, line: 1343, drop: "thut",
-   text: "und noch verlangt das Kammer Gericht 85 und 42 rt. für 127 thut",
+- {letter: "22", page: 1, line: 1360, drop: "thut",
+   text: "und noch verlangt das Kammer Gericht 85 und 42 rt. sum 127 thut",
    next: "thut zusammen 259 rt Courant. Empich führt den Oppenheimerschen Prozeß der"}
-- {letter: "58", page: 1, line: 4399, drop: "mich",
-   text: "zur Estaffette nach Königsberg sende. Ich weis und habe mich",
+- {letter: "58", page: 1, line: 4416, drop: "mich",
+   text: "per Estaffette nach Königsberg sende. Ich weis und habe mich",
    next: "mich überzeugt, daß daher jezt auch nichts zu habe, ist, weil die rebellische"}
-- {letter: "60", page: 2, line: 4635, drop: "Blut",
+- {letter: "60", page: 2, line: 4652, drop: "Blut",
    text: "nebst alle Produkte wieder frey geben. Von dem Blut",
-   next: "Blut-Igel van der Lahr schickt wir Graevenitz in diesem Augenblick eine Quittung"}
+   next: "Blut-Igel van der Lahr schickt mir Graevenitz in diesem Augenblick eine Quittung"}
 - {letter: "72a", page: 3, line: 5731, drop: "an",
    text: "die Güter wieder haben, 40000 rt für den Wald gebe und sich an",
    next: "anbauen wollen, und wann die Dąbska den Schaden ersezzen und"}

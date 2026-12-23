@@ -21543,11 +21543,11 @@
     "image": "Oe_1_Bu_9454_0042_a2-L24_04.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
-  "places_named": 22,
+  "places_named": 21,
   "estates": [
    "trabczyn",
    "zagorowo",
@@ -21969,7 +21969,7 @@
     "image": "Oe_1_Bu_9454_0051_a-L28_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -22167,8 +22167,8 @@
     "image": "Oe_1_Bu_9454_0057_a-L31_04.jpg"
    }
   ],
-  "uncertainty_count": 3,
-  "has_damage": true,
+  "uncertainty_count": 0,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 17,
   "places_named": 9,
@@ -22224,8 +22224,8 @@
   "uncertainty_count": 2,
   "has_damage": true,
   "rough_transcription": false,
-  "mentions": 7,
-  "places_named": 12,
+  "mentions": 8,
+  "places_named": 11,
   "estates": [
    "trabczyn",
    "zagorowo",
@@ -22324,11 +22324,11 @@
     "image": "Oe_1_Bu_9454_0062_a1-L34_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 6,
-  "places_named": 1,
+  "mentions": 7,
+  "places_named": 2,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -22373,11 +22373,11 @@
     "image": "Oe_1_Bu_9454_0064_a2-L35_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
-  "places_named": 4,
+  "places_named": 5,
   "estates": [
    "kontop"
   ],
@@ -22573,7 +22573,7 @@
     "image": "Oe_1_Bu_9454_0072_b-L39_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 1,
@@ -22675,10 +22675,10 @@
     "image": "Oe_1_Bu_9454_0077_a-L41_04.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 7,
+  "mentions": 6,
   "places_named": 8,
   "estates": [
    "trabczyn"
@@ -22746,7 +22746,7 @@
     "image": "Oe_1_Bu_9454_0080_a2-L42_07.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -22793,7 +22793,7 @@
     "image": "Oe_1_Bu_9454_0082_a1-L43_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -22837,7 +22837,7 @@
     "image": "Oe_1_Bu_9454_0084_a1-L44_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -22888,7 +22888,7 @@
     "image": "Oe_1_Bu_9454_0086_a2-L45_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
@@ -23049,11 +23049,11 @@
     "image": "Oe_1_Bu_9454_0033_a2-L20_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
-  "places_named": 6,
+  "places_named": 7,
   "estates": [
    "kontop",
    "zagorowo"
@@ -23187,7 +23187,7 @@
     "image": "Oe_1_Bu_9454_0092_a-L49_01.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -23337,7 +23337,7 @@
     "image": "Oe_1_Bu_9454_0106_a-L55_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -23388,11 +23388,11 @@
     "image": "Oe_1_Bu_9454_0107_a2-L56_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
-  "places_named": 7,
+  "places_named": 8,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -23432,7 +23432,7 @@
     "image": "Oe_1_Bu_9454_0098_a1-L51_02.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -23487,6 +23487,50 @@
   "permalink": "/documents/oe1bu9454/52/"
  },
  {
+  "uid": "oe1bu9454-53",
+  "unit": "oe1bu9454",
+  "letter_id": "53",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1809-05-13",
+  "date_precision": "day",
+  "date_source": "signature",
+  "place": "Königsberg",
+  "sender": "von Triebenfeld",
+  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "n_pages": 2,
+  "n_lines": 61,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0100_b",
+    "image": "Oe_1_Bu_9454_0100_b-L53_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0101_a1",
+    "image": "Oe_1_Bu_9454_0101_a1-L53_02.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 6,
+  "places_named": 4,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "partly garbled",
+  "title": "letter 53",
+  "path": "documents/oe1bu9454-53.json",
+  "text_path": "text/oe1bu9454-53.txt",
+  "permalink": "/documents/oe1bu9454/53/"
+ },
+ {
   "uid": "oe1bu9454-57",
   "unit": "oe1bu9454",
   "letter_id": "57",
@@ -23495,7 +23539,7 @@
   "era": "hohenlohe",
   "themes": [],
   "repository": "hzan-neuenstein",
-  "date_iso": "1809-05-07",
+  "date_iso": "1809-05-27",
   "date_precision": "day",
   "date_source": "signature",
   "place": "Schweinern",
@@ -23525,7 +23569,7 @@
     "image": "Oe_1_Bu_9454_0110_a-L57_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
@@ -23541,50 +23585,6 @@
   "path": "documents/oe1bu9454-57.json",
   "text_path": "text/oe1bu9454-57.txt",
   "permalink": "/documents/oe1bu9454/57/"
- },
- {
-  "uid": "oe1bu9454-53",
-  "unit": "oe1bu9454",
-  "letter_id": "53",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1809-05-13",
-  "date_precision": "day",
-  "date_source": "signature",
-  "place": "Königsberg",
-  "sender": "von Triebenfeld",
-  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
-  "n_pages": 2,
-  "n_lines": 61,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0100_b",
-    "image": "Oe_1_Bu_9454_0100_b-L53_01.jpg"
-   },
-   {
-    "page": 2,
-    "page_id": "0101_a1",
-    "image": "Oe_1_Bu_9454_0101_a1-L53_02.jpg"
-   }
-  ],
-  "uncertainty_count": 1,
-  "has_damage": false,
-  "rough_transcription": false,
-  "mentions": 6,
-  "places_named": 4,
-  "estates": [],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "partly garbled",
-  "title": "letter 53",
-  "path": "documents/oe1bu9454-53.json",
-  "text_path": "text/oe1bu9454-53.txt",
-  "permalink": "/documents/oe1bu9454/53/"
  },
  {
   "uid": "oe1bu9454-58",
@@ -23649,7 +23649,7 @@
   "date_iso": "1809-07-11",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Kontop",
+  "place": "Kontopp",
   "sender": "von Triebenfeld",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 4,
@@ -23680,7 +23680,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
-  "places_named": 8,
+  "places_named": 9,
   "estates": [
    "kontop"
   ],
@@ -23735,7 +23735,7 @@
   "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 4,
+  "mentions": 6,
   "places_named": 4,
   "estates": [
    "schweinern",
@@ -24164,11 +24164,11 @@
     "image": "Oe_1_Bu_9454_0040_a-L23_04.jpg"
    }
   ],
-  "uncertainty_count": 5,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
-  "places_named": 10,
+  "places_named": 11,
   "estates": [
    "zagorowo",
    "trabczyn",
@@ -28549,10 +28549,10 @@
     "image": "Oe_1_Bu_9454_0014_a-L8_01.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 0,
+  "mentions": 1,
   "places_named": 1,
   "estates": [
    "schlawenschitz",
@@ -29074,7 +29074,7 @@
     "image": "Oe_1_Bu_9454_0015_b-L9_01.jpg"
    }
   ],
-  "uncertainty_count": 21,
+  "uncertainty_count": 17,
   "has_damage": true,
   "rough_transcription": false,
   "mentions": 3,
@@ -29701,7 +29701,7 @@
   "sender": "von Triebenfeld",
   "recipient": "Hardenberg",
   "n_pages": 1,
-  "n_lines": 25,
+  "n_lines": 26,
   "scans": [
    {
     "page": 1,
@@ -29979,7 +29979,7 @@
     "image": "Oe_1_Bu_9454_0021_b2-L13_02.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
@@ -30023,7 +30023,7 @@
     "image": "Oe_1_Bu_9454_0022_a-L14_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 3,
@@ -30213,8 +30213,8 @@
   "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 6,
-  "places_named": 7,
+  "mentions": 5,
+  "places_named": 8,
   "estates": [
    "trabczyn",
    "kamionno"
@@ -30355,7 +30355,7 @@
     "image": "Oe_1_Bu_9454_0019_a2-L11_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
@@ -31364,7 +31364,7 @@
   "era": "hohenlohe",
   "themes": [],
   "repository": "hzan-neuenstein",
-  "date_iso": "1815-05-06",
+  "date_iso": "1815-05-08",
   "date_precision": "day",
   "date_source": "signature",
   "place": "Wien",
@@ -31389,10 +31389,10 @@
     "image": "Oe_1_Bu_9454_0011_a2-L6_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 14,
+  "mentions": 13,
   "places_named": 10,
   "estates": [
    "sokolnik",

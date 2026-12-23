@@ -46,6 +46,9 @@ pages:
   - '102000'
   - '300'
   - '1'
+  flagged:
+  - de: Anweisung
+    why: money order or plain sense, not a rebuke
 - page: 2
   confidence: medium
   marker_count: 0

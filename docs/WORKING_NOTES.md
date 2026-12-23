@@ -7209,3 +7209,12 @@ summaries, commit. Rebuild, publish the translations and verify about every 50 l
 anything is published. Until then the dataset and site data lag behind corpus.txt. Errors the rebuild finds
 (a sideways.yml first line that changed, marker counts, a new abbreviation for the glossary gate, a held
 paragraph decision dropped: compare with held.py) then come several at a time.
+
+## Scan check: what a rebuild after many corrections trips on (2026-12-23, Oe 1 Bü 9454)
+
+- `catchwords.yml` and `sideways.yml` quote whole lines. A correction on such a line stops build_db.py, one
+  entry at a time: after a correction run, check every quoted line against corpus.txt at once and update it.
+- A new abbreviation that the corrections bring in ("Ct.") stops the glossary gate: rule it under `excluded:`.
+- An in-session doc yml rewritten from the published English has lost its `flagged:` list, and
+  check_translations.py then blocks letters with Anweisung/Abweisung or committirt/exmittirt: flag them again.
+

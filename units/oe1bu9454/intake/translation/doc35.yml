@@ -49,6 +49,9 @@ pages:
   - '6000'
   - '000'
   - '3'
+  flagged:
+  - de: Anweisung
+    why: money order or plain sense, not a rebuke
 - page: 2
   confidence: medium
   marker_count: 0
@@ -110,6 +113,9 @@ pages:
   - '5000'
   - '6000'
   - '2'
+  flagged:
+  - de: Anweisung
+    why: money order or plain sense, not a rebuke
 - page: 3
   confidence: medium
   marker_count: 0
@@ -171,3 +177,6 @@ pages:
   - '22'
   - '25'
   - '1808'
+  flagged:
+  - de: Anweisung
+    why: money order or plain sense, not a rebuke

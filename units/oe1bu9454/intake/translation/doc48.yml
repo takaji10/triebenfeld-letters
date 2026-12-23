@@ -56,6 +56,9 @@ pages:
   - '3'
   - '72000'
   - '250000'
+  flagged:
+  - de: Abweisung
+    why: money order or plain sense, not a rebuke
 - page: 2
   confidence: medium
   marker_count: 0
@@ -120,3 +123,6 @@ pages:
   - '250000'
   - '7'
   - '1809'
+  flagged:
+  - de: exmittirt
+    why: money order or plain sense, not a rebuke

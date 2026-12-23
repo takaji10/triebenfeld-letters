@@ -460,7 +460,7 @@
  },
  {
   "place": "Kontop",
-  "count": 21,
+  "count": 20,
   "documents": [
    "oe1bu9454-43",
    "oe1bu9454-45",
@@ -469,7 +469,6 @@
    "oe1bu9454-49",
    "oe1bu9454-56",
    "oe1bu9454-51",
-   "oe1bu9454-59",
    "oe1bu9454-60",
    "oe1bu9454-61",
    "oe1bu9454-65",
@@ -966,6 +965,13 @@
   "count": 1,
   "documents": [
    "oe1bu9454-36"
+  ]
+ },
+ {
+  "place": "Kontopp",
+  "count": 1,
+  "documents": [
+   "oe1bu9454-59"
   ]
  },
  {
