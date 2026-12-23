@@ -561,3 +561,19 @@ readings kept for the spot sheet:
 - 50: "3000 rt" as the sum first sent to Triebenfeld: the figure does not fit
   the remainder of 3,000 out of 5,140, and its first digit is unclear.
 
+## Scan check, letters 51 to 60 (2026-12-23)
+
+Read by two Sonnet readers a page and settled against the pages. Letter 57 is dated 27 May 1809 (the page), not
+7 May. Doubtful, to be put on the spot sheet:
+
+- 51: "Bethney" or "Bethusy"; "Malz[?]dorff"; "brut"; "Geld" or "Gold".
+- 54: "geloose[?]" (the execution).
+- 53, page 2: the interlinear "Unschuld[igen]" is not transcribed.
+- 55: "Teichulman(n)"; "Gratschreiber" or "Grutschreiber"; "unrecht mäßigen Erben" or "unrechtmäßiger Weise";
+  "Harraszowski" or "Karraszowski".
+- 56: "Zastrow" or "Partrow".
+- 57: "Hoyok"; the struck words before "völlige democratie"; "Schweinern" at the foot.
+- 58: "Lissa Zduny[?]".
+- 59: "noch wohl an 1[0?] Schock" (13 possible); a pencil note "11. Juli 1809" at the foot of page 1 is not
+  transcribed, nor the margin note "vide ..." / "Quitt..." on page 4.
+- 60: "Diesen Schreiben"; a pencil note "4. Aug 1809" at the foot of page 1 is not transcribed.
