@@ -1,0 +1,30 @@
+# Oe 1 Bü 9454, letter 74b: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 2
+  en: |-
+    Pro Memoria.
+
+    It is necessary that a head forester be appointed at Zagórów — I had designated the son of old [uncertain: Rüster], and for the brandy distillery the Nagel woman's nephew as propination officer; but [uncertain: Rüster] must now administer the latter, because the Nagel woman has called her nephew away — So, as said above, a head forester is necessary — if Your Serene Highness wishes to help the poor Radszewski, be pleased to send him here quickly — With 300 Rthl a year he must be content until heaven helps further — If you approve this, most gracious Lord, then send Radszewski with all haste and send me at once your opinion concerning the exchange of the estates, along with
+
+    von Triebenfeld
+  names:
+  - de: Zagorowo
+    en: Zagórów
+    kind: place
+  - de: Richter
+    en: Richter
+    kind: person
+  - de: Nageln
+    en: Nagel
+    kind: person
+  - de: Radszewski
+    en: Radszewski
+    kind: person
+  - de: v Triebenfeld
+    en: von Triebenfeld
+    kind: person
+  numbers:
+  - '300'

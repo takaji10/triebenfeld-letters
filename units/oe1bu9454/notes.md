@@ -593,3 +593,24 @@ Read by two Sonnet readers a page and settled against their two readings. Doubtf
 - 69: the signature "Bally", "Balle" or "Balke"; "rechtl. Arm" or "recht Arm".
 - 70: "Colloma"; "Rochad" or "Rochard" (perhaps Köckritz).
 - Pencil dates at the foot of several pages (66, 67, 68, 69, 70) are not transcribed.
+
+## Scan check, letters 71 to 75 (2026-12-23)
+
+Read by two Sonnet readers a page and settled by Claude; the corrections are in
+`transcription_decisions.csv`. The English of letters 71 to 75 follows
+(`intake/translation/`); the English summaries of 72 (200, not 300, Reichsthaler
+for Lieutenant Sommer) and 74b (the man is a name, Rüster, not "the judge").
+The German summaries were left as they are (editor, 2026-12-22).
+
+- **Struck text removed from letter 72:** two cancelled passages (pages 2 and 3,
+  nine corpus lines). The line numbers in `page_scan_map.csv`,
+  `linebreak_decisions.csv` and `paragraph_decisions.csv` were shifted to match.
+- **Letter 74b:** the band images first cut for it came from the renamed files in
+  the archive's `processed/` folder and showed letter 74c. Cut again from
+  `pages/`, and the blind reading made again.
+- **Doubtful, for the spot sheet:** 72 p. 3 "Bailig" (the Master of the Horse);
+  72a p. 4 "Sondirung"; 72e the closing words "twoy Brat i"; 72f p. 3 "Olleinue"
+  and the peasants' village (read "Wrąbziner"); 72f p. 4 "c Sache", "herinaden";
+  74b "Rüster"; 74a p. 1 "Ansehen" (perhaps "Ansuchen"); 74a p. 1 "Schweinern";
+  75 p. 3 "Gravenitz" and "um da wird".
+
