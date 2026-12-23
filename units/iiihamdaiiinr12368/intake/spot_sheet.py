@@ -53,6 +53,9 @@ ROWS = [
     ('s9', '0045_a2', (.45, .48, .9, .57), 'Altmann', [],
      'The signature under a letter from Berlin of 22 December 1835 about the 20,000 thalers on '
      'Trąbczyn.'),
+    ('s10', '0005_a2', (.55, .11, .9, .155), '10', ['1'],
+     'The day in January 1834 on which the ministry received the report. The report is dated 3 January, '
+     'so it cannot have arrived on the 1st; the raised mark after the 1 seems to be a small zero.'),
 ]
 
 
@@ -91,7 +94,7 @@ def build(answers):
             % (key, html.escape(v), i, pid, pid, pid, key, html.escape(note), buttons,
                html.escape(a.get('other', '')), '' if v == '__other__' else ' hidden',
                html.escape(a.get('note', ''))))
-    intro = 'Nine readings in Nr. 12368 that a name or a figure depends on. Click a picture for the whole page.'
+    intro = 'Ten readings in Nr. 12368 that a name, a date or a figure depends on. Click a picture for the whole page.'
     page = PAGE.replace('__TITLE__', 'Nr. 12368: doubtful readings').replace('__N__', str(len(ROWS)))
     start, end = page.index('<p>__INTRO__'), page.index('<div id="status">')
     page = page[:start] + '<p>' + intro + ' Answers save as you go.</p>\n' + page[end:]

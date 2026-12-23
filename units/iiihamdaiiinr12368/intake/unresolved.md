@@ -1,10 +1,11 @@
 # III. HA MdA, III. Nr. 12368: doubtful readings
 
 The text stands as given until decided. **On the spot sheet** (`intake/spot_sheet.py`,
-served on port 4117): the first nine rows.
+served on port 4117): the first ten rows.
 
 | Page | Text stands as | The other possibility | Note |
 |---|---|---|---|
+| 0005_a2 | `pr. [10?] Januar 1834` | `1e` | receipt stamp; the report is dated 3 January, so not the 1st |
 | 0061_a1 | `v. Grot¬[tawsky?]` | `Grotkowsky`, `Grotowsky` | creditor 20 |
 | 0062_a1 | `[Sinne?]` | `Linne` | creditor 46; the Prince's list (Oe 1 Bü 9454) has the sum under "Linne" |
 | 0062_a2 | `[2220?] rt` | `2820`, `2320` | creditor 52, a figure written over |

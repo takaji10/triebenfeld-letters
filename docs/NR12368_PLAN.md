@@ -51,6 +51,32 @@ every clean copy). Four short office notes (0012 right, 0022 right, 0023 left,
 0050 right) are left out with the drafts. Next: the spot sheet of the doubtful
 readings, and the document divisions put to the editor.
 
+## Document divisions (proposed 2026-12-23, for the editor's approval)
+
+By piece; a report stays with the translation it sends. Pages are the clean
+copies only.
+
+| Doc | Pages | What it is | Date |
+|---|---|---|---|
+| 1 | 0005-0006 | Niederstetter's report | 3 Jan 1834 |
+| 2 | 0008-0009 | his report, with the translation of Lubowidzki's letter of 13 Feb | 21 Feb 1834 |
+| 3 | 0010-0011 | his report, with the translation of the Justice Commission's letter of 14 Apr | 19 Apr 1834 |
+| 4 | 0014-0015 | the Lichnowskis' petition, Brieg | 1 Sep 1834 |
+| 5 | 0019-0020 | report, with the translation of the Treasury's letter of 24 Oct | 6 Nov 1834 |
+| 6 | 0024-0025 | the Lichnowskis' petition | 5 Oct 1835 |
+| 7 | 0029-0033 | report, with the translated letter of 11/23 Oct and the imperial decree of 3/15 Jun 1835 (letter and decree share a page) | 3 Nov 1835 |
+| 8 | 0041-0043 | report, with the translated Commission letter of 4/16 Nov | 5 Dec 1835 |
+| 9 | 0045 | letter from Berlin about the Grotowski school foundation's 20,000 thalers | 22 Dec 1835 |
+| 10 | 0047 | report | 31 Dec 1835 |
+| 11 | 0052 | report | 30 Apr 1836 |
+| 12 | 0054 | Mühler to Ancillon | 14 Apr 1836 |
+| 13 | 0056-0058 | report of the Ratibor court on the Prince's estate | 15 Mar 1836 |
+| 14 | 0059 left | extract from the Prince's estate inventory | copy of 15 Mar 1836 |
+| 15 | 0059 right-0066 | the list of the creditors' 135 cases | |
+| 16 | 0067-0068 left | account of the liquidation estate | 18 Feb 1836 |
+| 17 | 0068 right-0071 | Ratibor court's report on the petition of Bauch & Focke | 15 Mar 1836 |
+| 18 | 0072-0080 | that report's five enclosures (account, court resolution of 1826, claim of 1825, minister's order of 1826, judgment); the first two share a page | 1825-1836 |
+
 ## Picking this up elsewhere
 
 The editor (2026-12-23): work in **small batches, about six pages, and stop after

@@ -3,12 +3,12 @@
 items:
 - id: t1014-nr12368-spot-sheet
   group: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
-  title: 'Nr. 12368: answer the nine readings on the spot sheet'
+  title: 'Nr. 12368: answer the ten readings on the spot sheet'
   kind: task
-  text: 'The transcription of the third volume of the Miączyńska claim file left nine readings that a name
-    or a figure depends on: creditors of the Prince in the court''s table, two signatures and one date.
-    Claude starts the spot sheet and gives you its address; answer with the buttons. Until then the words
-    stand as transcribed.'
+  text: 'The transcription of the third volume of the Miączyńska claim file left ten readings that a name,
+    a date or a figure depends on: creditors of the Prince in the court''s table, two signatures and two
+    dates. Claude starts the spot sheet and gives you its address; answer with the buttons. Until then the
+    words stand as transcribed.'
   options: []
   links: []
   nc: ''

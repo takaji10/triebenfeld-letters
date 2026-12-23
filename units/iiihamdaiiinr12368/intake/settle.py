@@ -130,7 +130,7 @@ DROP = {
 # order of the other pages. (old, new), each found exactly once in the page's settled text.
 NOTE = ('[Interess:?]', 'Intercess:')
 LATER = {
-    '0005_a2': [NOTE], '0008_a2': [NOTE], '0010_a2': [NOTE], '0019_a2': [NOTE], '0029_a2': [NOTE],
+    '0005_a2': [NOTE, ('pr. 1e Januar', 'pr. [10?] Januar')], '0008_a2': [NOTE], '0010_a2': [NOTE], '0019_a2': [NOTE], '0029_a2': [NOTE],
     '0041_a2': [NOTE], '0045_a2': [NOTE], '0047_a2': [NOTE], '0052_a2': [NOTE],
     '0009_a2': [('[Niderstetter?]', 'Niderstetter')],
     '0014_a2': [('v. Miączinska. [Interess:?] Polen. 23.', 'Interc: v. Miączynska. Polen 23.')],
