@@ -4275,22 +4275,13 @@ person:
         why_de: Gerichtlicher Wertanschlag des Guts Szetlewek im Koniner Kreis, den die Regierung zu Kalisz
           für Friedrich Ludwig, regierenden Fürsten zu Hohenlohe-Ingelfingen, ausfertigen ließ.
   cosmar:
-    total: 52
+    total: 51
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 48
+      n: 47
       items:
-      - links:
-        - url: /documents/oe1bu9454/107/
-          en: 21 October 1799 · HZAN Oe 1 Bü 9454, document 107
-          de: 21. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards a letter
-          from Colonel von Zastrow and intends to keep the royal cabinet letter until the Prince's expected
-          arrival.
-        why_de: Triebenfeld leitet ein Schreiben des Obristen von Zastrow weiter und will das königliche
-          Cabinets Schreiben bis zur baldigen Ankunft des Fürsten behalten.
       - links:
         - url: /documents/oe1bu9454/137/
           en: 21 June 1804 · HZAN Oe 1 Bü 9454, document 137
@@ -6834,13 +6825,14 @@ person:
         - url: /documents/oe1bu9454/104/
           en: 3 April 1799 · HZAN Oe 1 Bü 9454, document 104
           de: 3. April 1799 · HZAN Oe 1 Bü 9454, Dokument 104
-        why_en: The estates he sold to Prince George are now valued, he says, at over 700,000 Reichsthaler.
+        why_en: The estates he sold to Prince George are now valued, he says, at over 700,000 Reichsthaler,
+          so that the buyer gains 500,000 through him.
         why_de: Die an Prinz George verkauften Güter seien nun über 700/m Rthl taxiert.
       - links:
         - url: /documents/oe1bu9454/106/
           en: 25 May 1799 · HZAN Oe 1 Bü 9454, document 106
           de: 25. Mai 1799 · HZAN Oe 1 Bü 9454, Dokument 106
-        why_en: He says Dann wants to win over Mr von Echart, the buyer of the Lichtenau houses, for it,
+        why_en: He says Dann wants to win over Mr von Eckard, the buyer of the Lichtenau houses, for it,
           and that Dann has also put such plans to Prince George.
         why_de: Dann wolle H. v. Echart, den Käufer der Lichtenauschen Häuser, dafür gewinnen, und er
           habe auch Prinz George solche Pläne vorgetragen.
@@ -10268,7 +10260,7 @@ person:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -12634,7 +12626,7 @@ person:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Honrichs' Forderung an Hecker übersteigt dessen Caution dreifach.
       - links:
         - url: /documents/oe1bu9454/67/
@@ -12815,12 +12807,12 @@ person:
           Generalbevollmächtigter des Fürsten zu Hohenlohe, das Gut Witów im Kreis Warta an Franz Meierowitz
           zu verkaufen, sobald der Verkauf an Honrichs aufgehoben ist, der weder zum Besitz fähig …
   hoym:
-    total: 237
+    total: 236
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 16
+      n: 15
       items:
       - links:
         - url: /documents/oe1bu14525/39/
@@ -12929,15 +12921,6 @@ person:
           set aside so that the girl might receive something.
         why_de: Hoym ließ die Akten zum Konfiskationsdekret gegen die Prusimska heimlich zurücklegen,
           damit das Mädchen etwas bekomme.
-      - links:
-        - url: /documents/oe1bu9454/107/
-          en: 21 October 1799 · HZAN Oe 1 Bü 9454, document 107
-          de: 21. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards a letter
-          from Colonel von Zastrow and intends to keep the royal cabinet letter until the Prince's expected
-          arrival.
-        why_de: Triebenfeld leitet ein Schreiben des Obristen von Zastrow weiter und will das königliche
-          Cabinets Schreiben bis zur baldigen Ankunft des Fürsten behalten.
       - links:
         - url: /documents/oe1bu14525/41/
           en: 12 January 1801 · Oe 1 Bü 14525, document 41
@@ -14928,12 +14911,12 @@ person:
         why_de: Nach Köckritz sollen Knobloch und Prittwitz die Sache beenden, Wildeganst soll Prittwitz
           assistieren.
   koeckritz:
-    total: 49
+    total: 50
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 44
+      n: 45
       items:
       - links:
         - url: /documents/oe1bu9454/79/
@@ -14968,6 +14951,13 @@ person:
           the King after the failure of the exchange of his South Prussian estates for the Krotoszyn estates.
         why_de: Fürst Hohenlohe-Ingelfingen bittet Obrist von Köckritz, beim König seine Rechtfertigung
           im gescheiterten Tausch seiner verliehenen Güter gegen die Krotoszyner Güter zu unterstützen.
+      - links:
+        - url: /documents/oe1bu9454/89/
+          en: 12 December 1798 · HZAN Oe 1 Bü 9454, document 89
+          de: 12. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 89
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, is pursuing for
+          the Prince the exchange of the Prince's estates for Krotoszyn and Polajewo.
+        why_de: Triebenfeld betreibt den Tausch der Güter des Fürsten gegen Krotoszyn und Polajewo.
       - links:
         - url: /documents/oe1bu9454/95/
           en: 29 December 1798 · HZAN Oe 1 Bü 9454, document 95
@@ -15021,8 +15011,8 @@ person:
           lautet auf den Fürsten, eine Deckung für ihn selbst fehlt.
       - links:
         - url: /documents/oe1bu9454/107/
-          en: 21 October 1799 · HZAN Oe 1 Bü 9454, document 107
-          de: 21. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
+          en: 20 October 1799 · HZAN Oe 1 Bü 9454, document 107
+          de: 20. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards a letter
           from Colonel von Zastrow and intends to keep the royal cabinet letter until the Prince's expected
           arrival.
@@ -18637,7 +18627,7 @@ person:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -19350,7 +19340,7 @@ person:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -23953,8 +23943,8 @@ person:
           voraus.
       - links:
         - url: /documents/oe1bu9454/107/
-          en: 21 October 1799 · HZAN Oe 1 Bü 9454, document 107
-          de: 21. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
+          en: 20 October 1799 · HZAN Oe 1 Bü 9454, document 107
+          de: 20. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
         why_en: Princess Sacken did not receive him, but he had the Prince's letter delivered to her.
         why_de: Die Fürstin Sacken empfing ihn nicht.
       - links:
@@ -26072,7 +26062,7 @@ person:
           en: 23 February 1812 · HZAN Oe 1 Bü 9454, document 72
           de: 23. Februar 1812 · HZAN Oe 1 Bü 9454, Dokument 72
         why_en: He asks what came of Brzechffa's intercession in Warsaw in the Trąbczyn lawsuit, and requests
-          the 300 Reichsthaler for Lieutenant Sommer.
+          the 200 Reichsthaler for Lieutenant Sommer.
         why_de: Er fragt nach dem Erfolg von Brzechffas Fürsprache in Warschau im Trąbczyner Prozess und
           bittet um die 300 Rthl für Lieutenant Sommer.
       - links:
@@ -27950,7 +27940,7 @@ person:
         - url: /documents/oe1bu9454/78/
           en: 6 October 1798 · HZAN Oe 1 Bü 9454, document 78
           de: 6. Oktober 1798 · HZAN Oe 1 Bü 9454, Dokument 78
-        why_en: Triebenfeld says the cabinet's orders are only now going to Voss.
+        why_en: Triebenfeld says the cabinet's orders are going to Voss only the next day.
         why_de: Laut Triebenfeld gehen die Verfügungen des Kabinetts erst jetzt an Voss.
       - links:
         - url: /documents/oe1bu9454/79/
@@ -28131,8 +28121,8 @@ person:
         why_de: Triebenfeld hält den vom Juden Dann vorgeschlagenen Güterkauf für Schwindel.
       - links:
         - url: /documents/oe1bu9454/107/
-          en: 21 October 1799 · HZAN Oe 1 Bü 9454, document 107
-          de: 21. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
+          en: 20 October 1799 · HZAN Oe 1 Bü 9454, document 107
+          de: 20. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards a letter
           from Colonel von Zastrow and intends to keep the royal cabinet letter until the Prince's expected
           arrival.
@@ -28162,7 +28152,7 @@ person:
           en: February 1801 · HZAN Oe 1 Bü 9454, document 111
           de: Februar 1801 · HZAN Oe 1 Bü 9454, Dokument 111
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he cannot
-          raise the money to redeem the document, since Wildegansct is ruining all his credit in Berlin.
+          raise the money to redeem the document, since Wildegansch is ruining all his credit in Berlin.
         why_de: Triebenfeld kann das Geld zur Auslösung der Urkunde nicht aufbringen, da Wildegansct ihm
           in Berlin allen Kredit verderbe.
       - links:
@@ -29009,7 +28999,7 @@ person:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -30989,14 +30979,6 @@ person:
         why_de: Minister v. Voss und der König erklärten den Tausch für nachteilig, da Krotoszyn 17400
           rt mehr trage.
       - links:
-        - url: /documents/oe1bu9454/88/
-          en: 8 December 1798 · HZAN Oe 1 Bü 9454, document 88
-          de: 8. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 88
-        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
-          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
-          Prince's South Prussian estates for the district of …
-        why_de: Der Fürst antwortet auf das Schreiben von Voss vom 1ten dieses.
-      - links:
         - url: /documents/oe1bu9454/89/
           en: 12 December 1798 · HZAN Oe 1 Bü 9454, document 89
           de: 12. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 89
@@ -31163,6 +31145,14 @@ person:
           the King and that the yield of the estates has been fixed at 40,260 …
         why_de: Triebenfeld meldet, dass Dismembration und Pszczew-Sache vom König genehmigt sind und
           der Ertrag der Güter auf 40260 Rthl festgesetzt ist.
+      - links:
+        - url: /documents/oe1bu9454/88/
+          en: undated · HZAN Oe 1 Bü 9454, document 88
+          de: undatiert · HZAN Oe 1 Bü 9454, Dokument 88
+        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
+          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
+          Prince's South Prussian estates for the district of …
+        why_de: Der Fürst antwortet auf das Schreiben von Voss vom 1ten dieses.
     - key: draft
       en: Drafts
       de: Entwürfe
@@ -31584,8 +31574,8 @@ person:
         - url: /documents/oe1bu9454/77/
           en: 6 October 1798 · HZAN Oe 1 Bü 9454, document 77
           de: 6. Oktober 1798 · HZAN Oe 1 Bü 9454, Dokument 77
-        why_en: In a postscript, Buerensprung has become Land Forestmaster, Wedel stays in office, and
-          Lindenau has been given the title of Excellency.
+        why_en: In a postscript, Buerensprung has become Chief Master of Forests, Wedel stays in office,
+          and Lindenau has been given the title of Excellency.
         why_de: Laut Nachschrift wurde Buerensprung Land Forstmeister, Wedel bleibt im Amt, Lindenau erhielt
           den Titel Excellenz.
       - links:
@@ -33084,8 +33074,8 @@ person:
           lautet auf den Fürsten, eine Deckung für ihn selbst fehlt.
       - links:
         - url: /documents/oe1bu9454/107/
-          en: 21 October 1799 · HZAN Oe 1 Bü 9454, document 107
-          de: 21. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
+          en: 20 October 1799 · HZAN Oe 1 Bü 9454, document 107
+          de: 20. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards a letter
           from Colonel von Zastrow and intends to keep the royal cabinet letter until the Prince's expected
           arrival.
@@ -33096,7 +33086,7 @@ person:
           en: February 1801 · HZAN Oe 1 Bü 9454, document 111
           de: Februar 1801 · HZAN Oe 1 Bü 9454, Dokument 111
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he cannot
-          raise the money to redeem the document, since Wildegansct is ruining all his credit in Berlin.
+          raise the money to redeem the document, since Wildegansch is ruining all his credit in Berlin.
         why_de: Köckritz und Zastrow nennt er wahre Freunde des Fürsten.
       - links:
         - url: /documents/oe1bu9454/30/
@@ -33989,12 +33979,12 @@ person:
           33 bis 46 des Bandes; Blatt 36 recto ist nicht fotografiert).
 place:
   trabczyn:
-    total: 346
+    total: 345
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 116
+      n: 115
       items:
       - links:
         - url: /documents/oe1bu14525/39/
@@ -34569,14 +34559,6 @@ place:
           de: 20. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 226
         why_en: Triebenfeld asks whether the lawsuit over the Trąbczyn estates should be continued.
         why_de: Er fragt, ob der Prozess um die Trąbczyner Güter fortgesetzt werden soll.
-      - links:
-        - url: /documents/oe1bu9454/73/
-          en: 27 January 1812 · HZAN Oe 1 Bü 9454, document 73
-          de: 27. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 73
-        why_en: He wishes Triebenfeld success in the Oleśnica and Trąbczyn matter and hopes for a considerable
-          sum.
-        why_de: Er wünscht Erfolg in der Oleschnicer und Trąbczyner Sache und hofft auf eine bedeutende
-          Summe.
       - links:
         - url: /documents/oe1bu9454/72/
           en: 23 February 1812 · HZAN Oe 1 Bü 9454, document 72
@@ -37137,8 +37119,8 @@ place:
         why_de: Triebenfeld hält den vom Juden Dann vorgeschlagenen Güterkauf für Schwindel.
       - links:
         - url: /documents/oe1bu9454/107/
-          en: 21 October 1799 · HZAN Oe 1 Bü 9454, document 107
-          de: 21. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
+          en: 20 October 1799 · HZAN Oe 1 Bü 9454, document 107
+          de: 20. Oktober 1799 · HZAN Oe 1 Bü 9454, Dokument 107
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards a letter
           from Colonel von Zastrow and intends to keep the royal cabinet letter until the Prince's expected
           arrival.
@@ -37186,7 +37168,7 @@ place:
           en: February 1801 · HZAN Oe 1 Bü 9454, document 111
           de: Februar 1801 · HZAN Oe 1 Bü 9454, Dokument 111
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he cannot
-          raise the money to redeem the document, since Wildegansct is ruining all his credit in Berlin.
+          raise the money to redeem the document, since Wildegansch is ruining all his credit in Berlin.
         why_de: Triebenfeld kann das Geld zur Auslösung der Urkunde nicht aufbringen, da Wildegansct ihm
           in Berlin allen Kredit verderbe.
       - links:
@@ -37835,7 +37817,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -39345,7 +39327,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -40677,14 +40659,6 @@ place:
         why_de: Fürst Hohenlohe-Ingelfingen bittet Obrist von Köckritz, beim König seine Rechtfertigung
           im gescheiterten Tausch seiner verliehenen Güter gegen die Krotoszyner Güter zu unterstützen.
       - links:
-        - url: /documents/oe1bu9454/88/
-          en: 8 December 1798 · HZAN Oe 1 Bü 9454, document 88
-          de: 8. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 88
-        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
-          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
-          Prince's South Prussian estates for the district of …
-        why_de: Der Fürst antwortet auf das Schreiben von Voss vom 1ten dieses.
-      - links:
         - url: /documents/oe1bu9454/90/
           en: 14 December 1798 · HZAN Oe 1 Bü 9454, document 90
           de: 14. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 90
@@ -41209,7 +41183,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -41519,6 +41493,14 @@ place:
           measures the writer took and reported to …
         why_de: Ein zweites Schreiben derselben Hand wie Dokument 9 an den Generalkonsul Schmidt, in Antwort
           auf dessen Schreiben vom 1. März (Nr. 432) über die Erledigung der Sache des Weigel in Breslau.
+      - links:
+        - url: /documents/oe1bu9454/88/
+          en: undated · HZAN Oe 1 Bü 9454, document 88
+          de: undatiert · HZAN Oe 1 Bü 9454, Dokument 88
+        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
+          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
+          Prince's South Prussian estates for the district of …
+        why_de: Der Fürst antwortet auf das Schreiben von Voss vom 1ten dieses.
     - key: donation
       en: Donations
       de: Schenkungen
@@ -44015,7 +43997,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -45893,7 +45875,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -49337,6 +49319,702 @@ place:
             und ihre Erben während der Frühindustrialisierung im 18./19. Jahrhundert, S. 42'
         why_en: ''
         why_de: ''
+  olesnica:
+    total: 78
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 46
+      items:
+      - links:
+        - url: /documents/oe1bu14526/27/
+          en: 27 May 1799 · Oe 1 Bü 14526, document 27
+          de: 27. Mai 1799 · Oe 1 Bü 14526, Dokument 27
+        why_en: Glenck, councillor for building and estate management of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen,
+          writes to the criminal councillor Grimm at Kalisz that his contract with von Radzinski is cancelled,
+          as the enclosed letters show.
+        why_de: Glenck schreibt dem Kriminalrat Grimm in Kalisz, dass sein Vertrag mit von Radzinski nach
+          dem beigelegten Briefwechsel aufgehoben ist.
+      - links:
+        - url: /documents/oe1bu9454/118a/
+          en: 10 February 1804 · HZAN Oe 1 Bü 9454, document 118a
+          de: 10. Februar 1804 · HZAN Oe 1 Bü 9454, Dokument 118a
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Kunkel
+          and two colonists from Oleśnica offer 1,500 Reichsthaler and want a contract.
+        why_de: Kunkel und 2 Kolonisten aus Oleśnica bieten 1500 Rthl und wollen einen Vertrag.
+      - links:
+        - url: /documents/oe1bu9454/125/
+          en: 28 April 1804 · HZAN Oe 1 Bü 9454, document 125
+          de: 28. April 1804 · HZAN Oe 1 Bü 9454, Dokument 125
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
+          men from Oleśnica have arrived with the money and wish to appear before the Prince at 4 o'clock.
+        why_de: Meldet, dass die Leute aus Oleśnica mit den Geldern angekommen sind und um 4 Uhr beim
+          Fürsten erscheinen wollen. v. Triebenfeld hat bereits mit ihnen verhandelt.
+      - links:
+        - url: /documents/oe1bu9454/126/
+          en: 30 April 1804 · HZAN Oe 1 Bü 9454, document 126
+          de: 30. April 1804 · HZAN Oe 1 Bü 9454, Dokument 126
+        why_en: Triebenfeld is working with the people from Oleśnica and asks the Prince to come to him
+          for a quarter of an hour after the parade, to hear them himself and give orders.
+        why_de: Triebenfeld arbeitet mit den Leuten aus Oleśnica und bittet den Fürsten, nach der Parade
+          eine Viertelstunde zu ihm zu kommen, sie selbst anzuhören und Befehle zu erteilen.
+      - links:
+        - url: /documents/oe1bu9454/128/
+          en: 8 May 1804 · HZAN Oe 1 Bü 9454, document 128
+          de: 8. Mai 1804 · HZAN Oe 1 Bü 9454, Dokument 128
+        why_en: Glenck mocks the Oleśnica contract to the district administrator.
+        why_de: Glenck verspottet gegenüber dem Landrath den Olesnicer Contract.
+      - links:
+        - url: /documents/oe1bu9454/136/
+          en: June 1804 · HZAN Oe 1 Bü 9454, document 136
+          de: Juni 1804 · HZAN Oe 1 Bü 9454, Dokument 136
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, without a power
+          of attorney, waits in vain for Glenck; he says the buyers of Kolno and Kamionna are to pay 76,000
+          Reichsthaler.
+        why_de: Triebenfeld wartet ohne Vollmacht vergeblich auf Glenck; die Käufer von Kolno und Kamionna
+          sollen 76/m Rthl hier zahlen.
+      - links:
+        - url: /documents/oe1bu9454/147/
+          en: 25 November 1804 · HZAN Oe 1 Bü 9454, document 147
+          de: 25. November 1804 · HZAN Oe 1 Bü 9454, Dokument 147
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports, after
+          a journey through West and East Prussia, that the Mennonites want to conclude on 19 December
+          in Wrocław, but are demanding the propination rights.
+        why_de: Der Schreiber (unterzeichnet v. Triebenfeld) meldet nach einer Reise durch West- und Ostpreußen,
+          die Mennoniten wollten am 19. Dezember in Breslau abschließen, verlangten aber die Propination.
+      - links:
+        - url: /documents/oe1bu9454/148/
+          en: 2 December 1804 · HZAN Oe 1 Bü 9454, document 148
+          de: 2. Dezember 1804 · HZAN Oe 1 Bü 9454, Dokument 148
+        why_en: Together with the Oleśnica loss of 48,000 Reichsthaler, the Prince loses a net 95,340
+          Reichsthaler on both estates.
+        why_de: Zusammen mit dem Olesnicer Verlust von 48000 Rthl verliere der Fürst an beiden Gütern
+          netto 95340 Rthl.
+      - links:
+        - url: /documents/oe1bu9454/149/
+          en: 2 December 1804 · HZAN Oe 1 Bü 9454, document 149
+          de: 2. Dezember 1804 · HZAN Oe 1 Bü 9454, Dokument 149
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he is expecting
+          the people from the Oder and Netze marshes and has sold waste land on the border on favourable
+          terms; no Hufe, he says, is to be given up …
+        why_de: Triebenfeld erwartet die Leute aus dem Oder- und Netzebruch und hat wüste Gründe an der
+          Grenze vorteilhaft verkauft; keine Hufe soll unter 600 Rthl abgegeben werden.
+      - links:
+        - url: /documents/oe1bu9454/151/
+          en: 7 December 1804 · HZAN Oe 1 Bü 9454, document 151
+          de: 7. Dezember 1804 · HZAN Oe 1 Bü 9454, Dokument 151
+        why_en: Lichnowski has had part of the 10,000 Reichsthaler that the Oleśnica people are to pay
+          at Christmas seized.
+        why_de: Lichnowski hat einen Teil der 10000 Rthl der Oleśnicer mit Arrest belegt.
+      - links:
+        - url: /documents/oe1bu9454/169/
+          en: 1805 · HZAN Oe 1 Bü 9454, document 169
+          de: 1805 · HZAN Oe 1 Bü 9454, Dokument 169
+        why_en: Amelang is making a noise because Oppenheimer refuses priority for the Glenck mortgage
+          on Oleśnica that was assigned to him.
+        why_de: Amelang lärmt, weil Oppenheimer für die an ihn zedierte Glencksche Hypothek auf Oleśnica
+          die Priorität verweigert.
+      - links:
+        - url: /documents/oe1bu9454/152/
+          en: 7 January 1805 · HZAN Oe 1 Bü 9454, document 152
+          de: 7. Januar 1805 · HZAN Oe 1 Bü 9454, Dokument 152
+        why_en: He says the debts registered by Glenck burden not only Swięcia and Oleśnica but all the
+          villages of the Zagórów estates, which makes the matter more difficult.
+        why_de: Die von Glenck eingetragenen Schulden lasten nicht nur auf Swięcia und Oleśnica, sondern
+          auf allen Ortschaften der Zagórówer Güter, was die Sache erschwert.
+      - links:
+        - url: /documents/oe1bu9454/160/
+          en: February 1805 · HZAN Oe 1 Bü 9454, document 160
+          de: Februar 1805 · HZAN Oe 1 Bü 9454, Dokument 160
+        why_en: The people of Oleśnica, who are protesting against the division of the woods, he intends
+          to throw out.
+        why_de: Die Olesnicer Leute, die gegen die Dismembrierung der Wälder protestieren, will er hinauswerfen.
+      - links:
+        - url: /documents/oe1bu9454/162/
+          en: 24 February 1805 · HZAN Oe 1 Bü 9454, document 162
+          de: 24. Februar 1805 · HZAN Oe 1 Bü 9454, Dokument 162
+        why_en: The Oleśnica matter has gone back to the patrimonial court through Hussarzewski.
+        why_de: Die Olesnicer Sache ist durch Hussarzewski an das Patrimonialgericht zurückgegangen.
+      - links:
+        - url: /documents/oe1bu9454/163/
+          en: 1 March 1805 · HZAN Oe 1 Bü 9454, document 163
+          de: 1. März 1805 · HZAN Oe 1 Bü 9454, Dokument 163
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports on the
+          hearing at Trąbczyn against the people of Oleśnica, who, despite earlier protests against the
+          10,000 Reichsthaler, are now giving way.
+        why_de: Meldet einen Termin in Trąbczyn gegen die Olesnicer, die trotz früherer Protestationen
+          gegen die 10000 Rthl nun einlenken.
+      - links:
+        - url: /documents/oe1bu9454/164/
+          en: 4 March 1805 · HZAN Oe 1 Bü 9454, document 164
+          de: 4. März 1805 · HZAN Oe 1 Bü 9454, Dokument 164
+        why_en: A chamber edict forbade hereditary leases to non-nobles without royal consent; he says
+          Glenck kept this quiet and let the contract with the people of Oleśnica be concluded.
+        why_de: Ein Kammeredikt verbot die Erbpacht an Nichtadlige ohne königlichen Consens; Glenck habe
+          dies verschwiegen und den Contract mit den Olesnicern schließen lassen.
+      - links:
+        - url: /documents/oe1bu9454/172/
+          en: 28 March 1805 · HZAN Oe 1 Bü 9454, document 172
+          de: 28. März 1805 · HZAN Oe 1 Bü 9454, Dokument 172
+        why_en: Kunkel, one of the men from Oleśnica, has been taken into custody.
+        why_de: Kunkel von den Olesnicern ist in Verwahrung gebracht worden.
+      - links:
+        - url: /documents/oe1bu9454/168/
+          en: 31 March 1805 · HZAN Oe 1 Bü 9454, document 168
+          de: 31. März 1805 · HZAN Oe 1 Bü 9454, Dokument 168
+        why_en: Glenck, Wollenhaupt, the three men of Oleśnica and a Meyer are talking buyers out of purchasing.
+        why_de: Glenck, Wollenhaupt, die drei Oleśnicaer und ein Meyer reden Käufern ab.
+      - links:
+        - url: /documents/oe1bu9454/173/
+          en: 31 March 1805 · HZAN Oe 1 Bü 9454, document 173
+          de: 31. März 1805 · HZAN Oe 1 Bü 9454, Dokument 173
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, asks the Prince
+          to instruct Glenck to obtain the preliminary agreement between Rochlitz and Honrichs concerning
+          Witów, together with Rochlitz's power of attorney.
+        why_de: Triebenfeld bittet den Fürsten, Glenck zur Beschaffung der Punctation zwischen Rochlitz
+          und Honrichs über Witów samt Rochlitz' Vollmacht anzuweisen.
+      - links:
+        - url: /documents/ihagrrep7cnr3705/1/
+          en: 18 September 1805 · I. HA GR, Rep. 7 C, Nr. 3705, document 1
+          de: 18. September 1805 · I. HA GR, Rep. 7 C, Nr. 3705, Dokument 1
+        why_en: Peter Friedrich von Triebenfeld, the general agent of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen,
+          asks the King of Prussia to order the Government at Kalisz to place the Prince's estate of Oleśnica,
+          in his lordships of Trąbczyn and Zagórów, under court …
+        why_de: v. Triebenfeld bittet als General Bevollmächtigter des Fürsten den König, der Regierung
+          in Kalisz die Sequestration des Gutes Oleśnica (Herrschaft Trąbczyn und Zagórów) zu befehlen.
+      - links:
+        - url: /documents/oe1bu9454/179a/
+          en: 25 April 1806 · HZAN Oe 1 Bü 9454, document 179a
+          de: 25. April 1806 · HZAN Oe 1 Bü 9454, Dokument 179a
+        why_en: A plan to clear the debts on the Zagórów and Trąbczyn estates rests on a chamber survey
+          showing a net annual yield of 40,260 Reichsthaler, including 3,000 from Honrichs for the demesne
+          farm of Trąbczyn and 1,500 from Radzinski on …
+        why_de: Abschriften zu einem Entschuldungsplan für Zagórów und Trąbczyn, nämlich eine Kammerübersicht
+          mit reinem Jahresertrag von 40260 Rthl, darunter Honrichs für Vorwerk Trąbczyn 3000 Rthl und
+          Radzinski auf Szetlewek 1500 Rthl; die Passiva des Fürsten von 698784 Rthl, darunter Lichnowski
+          auf …
+      - links:
+        - url: /documents/oe1bu9454/179/
+          en: 1 May 1806 · HZAN Oe 1 Bü 9454, document 179
+          de: 1. Mai 1806 · HZAN Oe 1 Bü 9454, Dokument 179
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
+          division of the estates into settlers' holdings and the Pszczew affair have been approved by
+          the King and that the yield of the estates has been fixed at 40,260 …
+        why_de: Triebenfeld meldet, dass Dismembration und Pszczew-Sache vom König genehmigt sind und
+          der Ertrag der Güter auf 40260 Rthl festgesetzt ist.
+      - links:
+        - url: /documents/oe1bu9454/187/
+          en: 17 June 1806 · HZAN Oe 1 Bü 9454, document 187
+          de: 17. Juni 1806 · HZAN Oe 1 Bü 9454, Dokument 187
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
+          powers of attorney and blank forms have arrived.
+        why_de: Die Vollmachten und Blanquets sind eingegangen.
+      - links:
+        - url: /documents/oe1bu9454/188/
+          en: 25 June 1806 · HZAN Oe 1 Bü 9454, document 188
+          de: 25. Juni 1806 · HZAN Oe 1 Bü 9454, Dokument 188
+        why_en: He is travelling to Kalisz and Trąbczyn to collect money so as to pay the Prince a sum
+          at Fürth; some 102,000 Reichsthaler are outstanding there (tenants, entry monies, interest,
+          Wrąbczyn, Swięcia, Oleśnica).
+        why_de: Er reist nach Kalisz und Trąbczyn, um Geld für Fürth einzutreiben; dort stehen an 102000
+          Rthl aus (Pächter, Einstandsgelder, Zinsen, Wrąbczyn, Swięcia, Olesnica).
+      - links:
+        - url: /documents/oe1bu9454/191/
+          en: 6 August 1806 · HZAN Oe 1 Bü 9454, document 191
+          de: 6. August 1806 · HZAN Oe 1 Bü 9454, Dokument 191
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that an
+          execution decree from Poznań demanded some 22,000 Reichsthaler for Prusimska; at Kalisz he says
+          he gained time with documents from Rapacki.
+        why_de: Ein Executions Decret aus Posen verlangte für die Prusimska an 22000 Rthl; in Kalisz gewann
+          er mit Dokumenten von Rapacki Zeit.
+      - links:
+        - url: /documents/oe1bu9454/192/
+          en: 12 August 1806 · HZAN Oe 1 Bü 9454, document 192
+          de: 12. August 1806 · HZAN Oe 1 Bü 9454, Dokument 192
+        why_en: He says Glenck, together with the people of Oleśnica, is inciting the inhabitants, turning
+          buyers away and circulating a lampoon among colonists willing to buy.
+        why_de: Glenck wiegle mit den Olesnicaer Leuten die Menschen auf, weise Käufer ab und verbreite
+          ein Pasquill unter kaufwilligen Kolonisten.
+      - links:
+        - url: /documents/oe1bu9454/24/
+          en: 25 September 1806 · HZAN Oe 1 Bü 9454, document 24
+          de: 25. September 1806 · HZAN Oe 1 Bü 9454, Dokument 24
+        why_en: Prince Hohenlohe-Ingelfingen asks a privy councillor to arrange a loan of 400,000 Reichsthaler
+          to pay off all his debts, secured by a first mortgage on his lordships of Zagórów and Trąbczyn.
+        why_de: Der Schreiber bittet einen Geheimen Rath, ein Anlehn von 400000 Rthl zur Tilgung sämtlicher
+          Schulden zu vermitteln, gesichert durch erste Hypotheque auf Zagórów und Trąbczyn.
+      - links:
+        - url: /documents/oe1bu9454/32/
+          en: 3 April 1808 · HZAN Oe 1 Bü 9454, document 32
+          de: 3. April 1808 · HZAN Oe 1 Bü 9454, Dokument 32
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
+          he cannot send a new statement of the Zagórów estates; in the one sent two years ago only the
+          Trąbczyn revenues need to be deducted.
+        why_de: Triebenfeld kann keine neue Nachweisung schicken; in der vor 2 Jahren übersandten seien
+          nur die Trąbczyner Revenuen abzuziehen.
+      - links:
+        - url: /documents/oe1bu9454/47/
+          en: March 1809 · HZAN Oe 1 Bü 9454, document 47
+          de: März 1809 · HZAN Oe 1 Bü 9454, Dokument 47
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, replies to a court
+          councillor on four points.
+        why_de: Triebenfeld antwortet einem Hoffrath auf vier Punkte.
+      - links:
+        - url: /documents/oe1bu9454/48/
+          en: 7 March 1809 · HZAN Oe 1 Bü 9454, document 48
+          de: 7. März 1809 · HZAN Oe 1 Bü 9454, Dokument 48
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, has received Hawich
+          and Chief Inspector Hecker, who administer the Zagórów estates for the Prince, and has issued
+          thirteen court powers of attorney.
+        why_de: Triebenfeld hat Hawich und Oberinspektor Hecker empfangen und dreizehn gerichtliche Vollmachten
+          ausgestellt.
+      - links:
+        - url: /documents/oe1bu9454/302/
+          en: 7 March 1809 · HZAN Oe 1 Bü 9454, document 302
+          de: 7. März 1809 · HZAN Oe 1 Bü 9454, Dokument 302
+        why_en: There are also powers for a suit against Oppenheimer et Wolf in Kalisz for the cancellation
+          of over 72,000 Reichsthaler; for the removal of the sequestrator Honrichs and the annulment
+          of his unauthorised land sales; against Niedźwiecki over arrears of …
+        why_de: Es gibt auch Vollmachten zur Klage gegen Oppenheimer et Wolf in Kalisz auf Löschung von
+          über 72000 Rthl, zur Absetzung des Sequesters Honrichs und Annullierung seiner eigenmächtigen
+          Grundverkäufe, gegen Niedźwiecki wegen rückständiger Pacht, gegen die Olesnicer Erbpächter und
+          zur Vertretung …
+      - links:
+        - url: /documents/oe1bu9454/207/
+          en: 30 September 1810 · HZAN Oe 1 Bü 9454, document 207
+          de: 30. September 1810 · HZAN Oe 1 Bü 9454, Dokument 207
+        why_en: They recommend a settlement with the hereditary leaseholders of Oleśnica, who ask for
+          12 Hufen in hereditary lease.
+        why_de: Mit den Erbpächtern von Oleśnica wird ein Vergleich über 12 Hufen in Erbpacht empfohlen.
+      - links:
+        - url: /documents/oe1bu9454/210/
+          en: 13 November 1810 · HZAN Oe 1 Bü 9454, document 210
+          de: 13. November 1810 · HZAN Oe 1 Bü 9454, Dokument 210
+        why_en: He wants the people of Oleśnica, who owe 39,270 Reichsthaler, evicted, and Polish peasants
+          from Oleśnica are willing to take over their contract.
+        why_de: Die Oleśnicer schulden 39270 Rthl, polnische Bauern aus Oleśnica wollen in ihren Contract
+          treten.
+      - links:
+        - url: /documents/oe1bu9454/212/
+          en: 1 January 1811 · HZAN Oe 1 Bü 9454, document 212
+          de: 1. Januar 1811 · HZAN Oe 1 Bü 9454, Dokument 212
+        why_en: He says the people of Oleśnica, Niedźwiecki of Kopojno and Hawich of Drzewce should be
+          turned out and three demesne farms set up again.
+        why_de: Die Olesnicer, Niedźwiecki aus Kopojno und Hawich aus Drzewce sollen hinausgesetzt, 3
+          Vorwerke wieder eingerichtet werden.
+      - links:
+        - url: /documents/oe1bu9454/213/
+          en: 27 January 1811 · HZAN Oe 1 Bü 9454, document 213
+          de: 27. Januar 1811 · HZAN Oe 1 Bü 9454, Dokument 213
+        why_en: Because no one is paying, he is conducting 43 lawsuits, among them against Niedźwiecki
+          (6,000 Reichsthaler), Nossalski (3,000), the people of Oleśnica (about 33,000), the Wrąbczyn
+          peasants, and, in 29 cases, settlers who owe 39,000 Reichsthaler of unpaid interest.
+        why_de: Weil niemand zahlt, führt er 43 Prozesse, u. a. gegen Niedźwiecki (6000 Rthl), Nossalski
+          (3000 Rthl), die Olesnicer (circa 33000 Rthl), die Wrąbczyner Bauern und in 29 Fällen gegen
+          Colonisten mit 39000 Rthl Zinsrückständen.
+      - links:
+        - url: /documents/oe1bu9454/214/
+          en: 21 July 1811 · HZAN Oe 1 Bü 9454, document 214
+          de: 21. Juli 1811 · HZAN Oe 1 Bü 9454, Dokument 214
+        why_en: The lawsuits over Oleśnica and Wrąbczyn are pending, and matters stand the same with Swięcia.
+        why_de: Die Prozesse um Oleśnica und Wrąbczyn schweben, mit Swięcia steht es ebenso.
+      - links:
+        - url: /documents/oe1bu9454/216/
+          en: 29 July 1811 · HZAN Oe 1 Bü 9454, document 216
+          de: 29. Juli 1811 · HZAN Oe 1 Bü 9454, Dokument 216
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, expects that private
+          debts and the so-called Bayonne sums (bank, invalid-fund and wards' moneys) will be placed under
+          the same moratorium of 41 3/4 years, so that the 200,000 Reichsthaler charged on …
+        why_de: Triebenfeld erwartet, dass Privatschulden und Bayonner Summen (Bank-, Invaliden- und Pupillengelder)
+          einem Moratorium von 41 3/4 Jahren unterworfen werden; 200000 Rthl auf den Gütern würden so
+          mit 6 pCt. amortisiert.
+      - links:
+        - url: /documents/oe1bu9454/218/
+          en: 21 September 1811 · HZAN Oe 1 Bü 9454, document 218
+          de: 21. September 1811 · HZAN Oe 1 Bü 9454, Dokument 218
+        why_en: He means to win the lawsuits against the people of Oleśnica and Wrąbczyn, recommends that
+          Heuthausen collect the arrears at Pszczew (about 20,000 Reichsthaler), and reports seizures
+          on Świniary.
+        why_de: Er will die Prozesse mit Oleśnica und Wrąbczyn gewinnen, empfiehlt Heuthausen für die
+          Reste in Pszczew (an 20000 Rthl) und meldet Arreste auf Świniary.
+      - links:
+        - url: /documents/oe1bu9454/227/
+          en: 4 January 1812 · HZAN Oe 1 Bü 9454, document 227
+          de: 4. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 227
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards the offer
+          of the sub-prefect von Brzechffa to lease the lordship of Zagórów for 6 years at 20,000-25,000
+          Reichsthaler a year and to put its three demesne farms in order for …
+        why_de: Triebenfeld übersendet das Angebot des Unterpräfecten von Brzechffa, die Herrschaft Zagórów
+          6 Jahre für jährlich 20,000-25,000 Rthl zu pachten und die 3 Vorwerke für 3000 Rthl instand
+          zu setzen.
+      - links:
+        - url: /documents/oe1bu9454/73/
+          en: 27 January 1812 · HZAN Oe 1 Bü 9454, document 73
+          de: 27. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 73
+        why_en: He wishes Triebenfeld success in the Oleśnica and Trąbczyn matter and hopes for a considerable
+          sum.
+        why_de: Der Fürst stellt Bedingungen für Brzechffas Pachtangebot auf die Zagorower Güther, nämlich
+          halbjährige Pachtzahlung prenumerando, eine bare Caution, Schutz vor Remissionsklagen, alle
+          Lasten beim Pächter, ein Abstandsquantum bei Verkauf.
+      - links:
+        - url: /documents/oe1bu9454/229/
+          en: 27 January 1812 · HZAN Oe 1 Bü 9454, document 229
+          de: 27. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 229
+        why_en: He reports the thanks of the Attorney General Count Lipski, the President of the Tribunal
+          Smogorzewski and the councillors of the Tribunal for the game the Prince sent, and expects this
+          to have an effect when the Oleśnica and Wrąbczyn …
+        why_de: Er meldet den Dank des Generalprokurators Graf Lipski, des Tribunalspräsidenten Smogorzewski
+          und der Tribunalsräte für das Wildpret; die Wirkung erwartet er bei der Entscheidung der Olesnicer
+          und Wrąbczyner Sache.
+      - links:
+        - url: /documents/oe1bu9454/72a/
+          en: 23 February 1812 · HZAN Oe 1 Bü 9454, document 72a
+          de: 23. Februar 1812 · HZAN Oe 1 Bü 9454, Dokument 72a
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
+          Prince that the lawsuit against the peasants of Wrąbczyn has been won.
+        why_de: Meldet den gewonnenen Prozess gegen die Wrąbczyner Bauern, in dem der Kontrakt kassiert
+          wurde, Rückstände zu zahlen sind und Exmission möglich ist.
+      - links:
+        - url: /documents/oe1bu9454/72b/
+          en: 12 March 1812 · HZAN Oe 1 Bü 9454, document 72b
+          de: 12. März 1812 · HZAN Oe 1 Bü 9454, Dokument 72b
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
+          Prince, on the basis of the enclosed letters from Brzechffa and Thiele, that the sub-prefect
+          Brzechffa cannot leave Warsaw until the 15th and intends to bring money with him …
+        why_de: Triebenfeld berichtet nach beiliegenden Schreiben von Brzechffa und Thiele, dass Brzechffa
+          erst am 15. aus Warschau abreisen kann und Geld nach Sławięcice mitbringen will.
+      - links:
+        - url: /documents/oe1bu9454/232/
+          en: 16 June 1812 · HZAN Oe 1 Bü 9454, document 232
+          de: 16. Juni 1812 · HZAN Oe 1 Bü 9454, Dokument 232
+        why_en: He urgently asks for a declaration issued by the Prince's courts assigning him 3,125 Reichsthaler,
+          with interest and costs 4,219, out of the interest from Swięcia, Wrąbczyn, Alt Oleśnica, Skokum,
+          Sophienthal, Kopojno and Adelow.
+        why_de: Er bittet eilig um eine gerichtlich ausgestellte Erklärung, die ihm 3125 Rthl, mit Zinsen
+          und Kosten 4219 Rthl, aus den Zinsen von Swięcia, Wrąbczyn, Alt Olesnica, Skokum, Sophienthal,
+          Kopojno und Adelow anweist.
+      - links:
+        - url: /documents/oe1bu9454/233/
+          en: 26 June 1812 · HZAN Oe 1 Bü 9454, document 233
+          de: 26. Juni 1812 · HZAN Oe 1 Bü 9454, Dokument 233
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, proposes plans
+          for paying off the Prince's debts.
+        why_de: Schlägt Pläne zur Tilgung der Schulden vor.
+      - links:
+        - url: /documents/oe1bu9454/18/
+          en: 6 July 1812 · HZAN Oe 1 Bü 9454, document 18
+          de: 6. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 18
+        why_en: He asks for a declaration assigning him 4,219 Reichsthaler from the arrears of interest
+          owed by the inhabitants of Wrąbczyn, Alt Olesnica, Kopojno, Skokum, Świątniki and other places,
+          to be collected through a komornik (court officer).
+        why_de: Er verlangt eine Erklärung, die ihm 4219 Rthl aus den Zinsresten der Einwohner von Wrąbczyn,
+          Alt Olesnica, Kopojno, Skokum, Świątniki und anderen Orten anweist, beizutreiben durch einen
+          Komornik.
+    - key: donation
+      en: Donations
+      de: Schenkungen
+      n: 6
+      items:
+      - links:
+        - url: /documents/oe1bu14525/10/
+          en: 19 June 1797 · Oe 1 Bü 14525, document 10
+          de: 19. Juni 1797 · Oe 1 Bü 14525, Dokument 10
+        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
+          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
+          Zagórów, Drzewce and Wieniec.
+        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
+          Friedrich Ludwig, regierender Fürst zu Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
+          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
+          Abgaben als festen Kanon und die …
+      - links:
+        - url: /documents/oe1bu14525/8/
+          en: 24 February 1798 · Oe 1 Bü 14525, document 8
+          de: 24. Februar 1798 · Oe 1 Bü 14525, Dokument 8
+        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
+          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
+          Zagórów, Drzewce and Wieniec.
+        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
+          Friedrich Ludwig, regierender Fürst zu Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
+          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
+          Abgaben als festen Kanon und die …
+      - links:
+        - url: /documents/oe1bu14525/9/
+          en: 18 February 1802 · Oe 1 Bü 14525, document 9
+          de: 18. Februar 1802 · Oe 1 Bü 14525, Dokument 9
+        why_en: King Friedrich Wilhelm of Prussia, by a grant of June 1797, gives Prince Friedrich Ludwig
+          of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew, Zagórów,
+          Drzewce and Wieniec, in return for the sovereign's dues paid from them so far …
+        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom Juni 1797, mit der Friedrich
+          Ludwig, regierender Fürst zu Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer erblich
+          erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
+          Abgaben als festen Kanon und die den …
+      - links:
+        - url: /documents/oe1bu14525/17/
+          en: 1 May 1802 · Oe 1 Bü 14525, document 17
+          de: 1. Mai 1802 · Oe 1 Bü 14525, Dokument 17
+        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
+          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
+          Zagórów, Drzewce and Wieniec.
+        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
+          Friedrich Ludwig, regierender Fürst von Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
+          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
+          Abgaben als festen Kanon und die …
+      - links:
+        - url: /documents/oe1bu14525/5/
+          en: 26 February 1803 · Oe 1 Bü 14525, document 5
+          de: 26. Februar 1803 · Oe 1 Bü 14525, Dokument 5
+        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
+          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages, among them Pszczew, Zagórów,
+          Drzewce and Wieniec, heritably and to dispose of freely.
+        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797.
+      - links:
+        - url: /documents/oe1bu14525/22/
+          en: 4 October 1804 · Oe 1 Bü 14525, document 22
+          de: 4. Oktober 1804 · Oe 1 Bü 14525, Dokument 22
+        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
+          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
+          Zagórów, Drzewce and Wieniec.
+        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
+          Friedrich Ludwig, regierender Fürst von Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
+          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
+          Abgaben als festen Kanon und die …
+    - key: certified_copy
+      en: Certified Copies
+      de: Beglaubigte Abschriften
+      n: 2
+      items:
+      - links:
+        - url: /documents/oe1bu14525/21/
+          en: 25 January 1804 · Oe 1 Bü 14525, document 21
+          de: 25. Januar 1804 · Oe 1 Bü 14525, Dokument 21
+        why_en: Entered are a yearly church allowance of 88 Reichsthaler 5 Groschen 9 Pfennig, and protests
+          of the fisc and of the hereditary leaseholders of Oleśnica over rights to wood in the Zagórów
+          forests.
+        why_de: Eingetragen sind eine jährliche Kompetenz von 88 Rthl 5 g 9 d, Protestationen des Fiskus
+          und der Erbpächter von Oleśnica wegen Rechten am Holz der Zagórówer Forsten.
+      - links:
+        - url: /documents/iharep162nr295/3/
+          en: 13 March 1805 · I. HA Rep. 162, Nr. 295, document 3
+          de: 13. März 1805 · I. HA Rep. 162, Nr. 295, Dokument 3
+        why_en: There also stands a caveat for Johann Giese, Johann Bagans and Friedrich Gietzinger for
+          the rights of wood and pasture that their hereditary lease of Oleśnica of 22 February 1804 gives
+          them in the Zagórów forests.
+        why_de: Ferner steht darauf ein Vorbehalt für Johann Giese, Johann Bagans und Friedrich Gietzinger
+          wegen der Holz- und Weiderechte, die ihnen ihr Erbpachtvertrag über Oleśnica vom 22. Februar
+          1804 in den Zagórówer Forsten gibt.
+    - key: contract
+      en: Contracts
+      de: Verträge
+      n: 2
+      items:
+      - links:
+        - url: /documents/app539680801/3/
+          en: 21 March 1806 · APP 53/968/0/-/801, document 3
+          de: 21. März 1806 · APP 53/968/0/-/801, Dokument 3
+        why_en: By a hereditary-lease contract engrossed by the patrimonial court at Mariantów on 21 March
+          1806 (its beginning is lost), Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, through his
+          general attorney Peter Friedrich von Triebenfeld, lets 100 Magdeburg Hufen of forest of his
+          …
+        why_de: Abschrift eines Erbpachtvertrags, dessen Anfang fehlt.
+      - links:
+        - url: /documents/oe1bu14526/8/
+          en: 25 March 1806 · Oe 1 Bü 14526, document 8
+          de: 25. März 1806 · Oe 1 Bü 14526, Dokument 8
+        why_en: Triebenfeld acts under the Prince's general power of attorney, and the War and Domains
+          Chamber at Kalisz had consented on 28 January 1806 to divide the lordships of Zagórów and Trąbczyn
+          into holdings, to give Szetlewek and Oleśnica in hereditary …
+        why_de: Beigefügt sind die Generalvollmacht des Fürsten für Triebenfeld und die Erlaubnis der
+          Kriegs- und Domänenkammer zu Kalisz vom 28. Januar 1806, die Herrschaften Zagórów und Trąbczyn
+          zu parzellieren, Szetlewek und Oleśnica in Erbpacht zu geben und die Dienste der Untertanen
+          …
+    - key: register
+      en: Registers
+      de: Register
+      n: 2
+      items:
+      - links:
+        - url: /documents/adwl85/2/
+          en: 1791 · ADWł 85, document 2
+          de: 1791 · ADWł 85, Dokument 2
+        why_en: The parish took in the town of Zagórów and the abbey's villages, among them Oleśnica,
+          Skokum, Kopojno, Wrąbczyn and Drzewce; Stanisław Chełmski's estates around Łukom, Łomów and
+          Myszaków; and the crown villages of Little Wrąbczyn and Adamierz.
+        why_de: Zur Pfarrei gehören die Stadt Zagórów und die Dörfer der Abtei, darunter Oleśnica, Skokum,
+          Kopojno, Wrąbczyn und Drzewce, die Güter Stanisław Chełmskis, Schatzmeisters von Wschowa, um
+          Łukom, Łomów und Myszaków, und die königlichen Dörfer Klein Wrąbczyn und Adamierz.
+      - links:
+        - url: /documents/agad1169011745/1/
+          en: 1797 · AGAD 1/169/0/1/1745, document 1
+          de: 1797 · AGAD 1/169/0/1/1745, Dokument 1
+        why_en: In about 1797 the Prussian administration of South Prussia, the province Prussia formed
+          from its share of partitioned Poland, counted the houses, churches and Christian and Jewish
+          inhabitants, men and women, of the villages around Konin; the survey is undated.
+        why_de: Sechs Seiten einer Tabelle der Dörfer aus den Akten der preußischen Verwaltung Südpreußens.
+    - key: cession
+      en: Cessions
+      de: Zessionen
+      n: 1
+      items:
+      - links:
+        - url: /documents/iharep162nr295/1/
+          en: 28 January 1805 · I. HA Rep. 162, Nr. 295, document 1
+          de: 28. Januar 1805 · I. HA Rep. 162, Nr. 295, Dokument 1
+        why_en: As security he pledges his whole property and, specially, the Prince's bond to him of
+          1 June 1804 for 250,000 Thaler, registered on the Prince's South Prussian estates of Zagórów,
+          Drzewce, Kopojno, Świątniki, Skokum, Oleśnica, Wrąbczyn and Grądzyń.
+        why_de: Zur Sicherheit verpfändet er sein ganzes Vermögen und besonders die Obligation des Fürsten
+          zu Hohenlohe-Ingelfingen vom 1. Juni 1804 über 250.000 Taler, die auf dessen südpreußische Güter
+          Zagórów, Drzewce, Kopojno, Świątniki, Skokum, Oleśnica, Wrąbczyn und Grądzyń eingetragen ist.
+    - key: confirmation
+      en: Confirmations
+      de: Bestätigungen
+      n: 1
+      items:
+      - links:
+        - url: /documents/kdw/4/
+          en: 10 December 1261 · Kodeks Dyplomatyczny Wielkopolski, document 4
+          de: 10. Dezember 1261 · Kodeks Dyplomatyczny Wielkopolski, Dokument 4
+        why_en: Among them are Szetlew with the cooks, Rzgów with the sanctuary people (Świątniki, in
+          the editors' note), and Zagórów, Skokum and Oleśnica, given to the abbey by nobles of Poland;
+          Kopojno marks a boundary.
+        why_de: Darunter sind Szetlew mit den Köchen, Rzgów mit den Kirchendienern (nach den Herausgebern
+          Świątniki), und Zagórów, Skokum und Oleśnica, die polnische Adlige dem Kloster gegeben hatten;
+          Kopojno nennt eine Grenze.
+    - key: note
+      en: Notes
+      de: Notizen
+      n: 1
+      items:
+      - links:
+        - url: /documents/app539680669/1/
+          en: July 1936 · APP 53/968/0/-/669, document 1
+          de: Juli 1936 · APP 53/968/0/-/669, Dokument 1
+        why_en: In July 1936 the historian Albert Breyer wrote down what the people of the German settlements
+          of the commune of Trąbczyn told him.
+        why_de: Notizbuch Albert Breyers, mit Bleistift geschrieben, auf dem Umschlag „Juli 1936“, „Łazinsk“
+          und „Emilienheim“.
+    - key: royal_consent
+      en: Royal Consents
+      de: Königliche Konsense
+      n: 1
+      items:
+      - links:
+        - url: /documents/app539680801/2/
+          en: 28 January 1806 · APP 53/968/0/-/801, document 2
+          de: 28. Januar 1806 · APP 53/968/0/-/801, Dokument 2
+        why_en: He may let Oleśnica and Szetlewek in hereditary lease, and turn the services of all his
+          subjects into a fixed money rent.
+        why_de: Der Fürst zu Hohenlohe-Ingelfingen darf die Vorwerke Drzewce, Kopojno, Świątniki, Święcia
+          und Broniki der Herrschaft Zagórów sowie Nowa Wieś, Przybysław, Stara Huta und einen Teil von
+          Trąbczyn parzellieren, Oleśnica und Szetlewek vererbpachten und die Dienste aller Untertanen
+          in einen festen …
+    - key: literature
+      en: Literature
+      de: Literatur
+      n: 14
+      items:
+      - links:
+        - url: /literature/slownik/#p-c28
+          url_de: /de/literatur/slownik/#p-c28
+          en: Słownik geograficzny Królestwa Polskiego, Słownik geograficzny Królestwa Polskiego — the
+            entries the gazetteer cites, Chruściki [Słownik geograficzny, t. XV, p. 328]
+          de: Słownik geograficzny Królestwa Polskiego, Słownik geograficzny Królestwa Polskiego — cytowane
+            hasła, Chruściki [Słownik geograficzny, t. XV, p. 328]
+        - url: /literature/slownik/#p-c38
+          url_de: /de/literatur/slownik/#p-c38
+          en: Zalesie [Słownik geograficzny, t. XVI, p. 711, sub 1]
+          de: Zalesie [Słownik geograficzny, t. XVI, p. 711, sub 1]
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/kneifel1937/#p-249
+          url_de: /de/literatur/kneifel1937/#p-249
+          en: Kneifel (1937), The Evangelical-Augsburg Congregations of the Kalisch Diocese, p. 249
+          de: Kneifel (1937), Die evangelisch-augsburgischen Gemeinden der Kalischer Diözese, S. 249
+        - url: /literature/kneifel1937/#p-251
+          url_de: /de/literatur/kneifel1937/#p-251
+          en: p. 251
+          de: S. 251
+        - url: /literature/kneifel1937/#p-256
+          url_de: /de/literatur/kneifel1937/#p-256
+          en: p. 256
+          de: S. 256
+        - url: /literature/kneifel1937/#p-257
+          url_de: /de/literatur/kneifel1937/#p-257
+          en: p. 257
+          de: S. 257
+        - url: /literature/kneifel1937/#p-258
+          url_de: /de/literatur/kneifel1937/#p-258
+          en: p. 258
+          de: S. 258
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/breyer1938/#p-9
+          url_de: /de/literatur/breyer1938/#p-9
+          en: Breyer (1938), The German Rural Settlements of the Warthe Marshes in Central Poland, p.
+            9
+          de: Breyer (1938), Die deutschen ländlichen Siedlungen des mittelpolnischen Warthebruchs, S.
+            9
+        - url: /literature/breyer1938/#p-21
+          url_de: /de/literatur/breyer1938/#p-21
+          en: p. 21
+          de: S. 21
+        - url: /literature/breyer1938/#p-33
+          url_de: /de/literatur/breyer1938/#p-33
+          en: p. 33
+          de: S. 33
+        - url: /literature/breyer1938/#p-47
+          url_de: /de/literatur/breyer1938/#p-47
+          en: p. 47
+          de: S. 47
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/wasicki1953/#p-174
+          url_de: /de/literatur/wasicki1953/#p-174
+          en: Wąsicki (1953), German Colonisation in the Period of South Prussia, 1793–1806, p. 174
+          de: Wąsicki (1953), Kolonizacja niemiecka w okresie Prus Południowych 1793 – 1806, S. 174
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/nmpol/#p-c22
+          url_de: /de/literatur/nmpol/#p-c22
+          en: Nazwy miejscowe Polski, Nazwy miejscowe Polski — the entries the gazetteer cites, Oleśnica
+            [Nazwy miejscowe Polski, t. 8, p. 83]
+          de: Nazwy miejscowe Polski, Nazwy miejscowe Polski — cytowane hasła, Oleśnica [Nazwy miejscowe
+            Polski, t. 8, p. 83]
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /literature/chodyla2015/#p-146
+          url_de: /de/literatur/chodyla2015/#p-146
+          en: Chodyła (2015), Outline of the Earliest History of the Olęder Settlements in the Pyzdry
+            Forest, 1746 – 1793, p. 146
+          de: Chodyła (2015), Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746 –
+            1793, S. 146
+        why_en: ''
+        why_de: ''
+    - key: newspapers
+      en: Newspapers
+      de: Zeitungen
+      n: 2
+      items:
+      - links:
+        - url: /newspapers/dziennikpoznanski19370807/
+          url_de: /de/zeitungen/dziennikpoznanski19370807/
+          en: Dziennik Poznański (1937), From Zagórów
+          de: Dziennik Poznański (1937), Aus Zagórów
+        why_en: ''
+        why_de: ''
+      - links:
+        - url: /newspapers/kurjerpoznanski19330712/
+          url_de: /de/zeitungen/kurjerpoznanski19330712/
+          en: Kurjer Poznański (1933), Hitlerized colonists
+          de: Kurjer Poznański (1933), Hitlerisierte Kolonisten
+        why_en: ''
+        why_de: ''
   lukom:
     total: 72
     groups:
@@ -50038,693 +50716,6 @@ place:
           de: S. 83
         why_en: ''
         why_de: ''
-  olesnica:
-    total: 77
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 45
-      items:
-      - links:
-        - url: /documents/oe1bu14526/27/
-          en: 27 May 1799 · Oe 1 Bü 14526, document 27
-          de: 27. Mai 1799 · Oe 1 Bü 14526, Dokument 27
-        why_en: Glenck, councillor for building and estate management of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen,
-          writes to the criminal councillor Grimm at Kalisz that his contract with von Radzinski is cancelled,
-          as the enclosed letters show.
-        why_de: Glenck schreibt dem Kriminalrat Grimm in Kalisz, dass sein Vertrag mit von Radzinski nach
-          dem beigelegten Briefwechsel aufgehoben ist.
-      - links:
-        - url: /documents/oe1bu9454/118a/
-          en: 10 February 1804 · HZAN Oe 1 Bü 9454, document 118a
-          de: 10. Februar 1804 · HZAN Oe 1 Bü 9454, Dokument 118a
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Kunkel
-          and two colonists from Oleśnica offer 1,500 Reichsthaler and want a contract.
-        why_de: Kunkel und 2 Kolonisten aus Oleśnica bieten 1500 Rthl und wollen einen Vertrag.
-      - links:
-        - url: /documents/oe1bu9454/125/
-          en: 28 April 1804 · HZAN Oe 1 Bü 9454, document 125
-          de: 28. April 1804 · HZAN Oe 1 Bü 9454, Dokument 125
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
-          men from Oleśnica have arrived with the money and wish to appear before the Prince at 4 o'clock.
-        why_de: Meldet, dass die Leute aus Oleśnica mit den Geldern angekommen sind und um 4 Uhr beim
-          Fürsten erscheinen wollen. v. Triebenfeld hat bereits mit ihnen verhandelt.
-      - links:
-        - url: /documents/oe1bu9454/126/
-          en: 30 April 1804 · HZAN Oe 1 Bü 9454, document 126
-          de: 30. April 1804 · HZAN Oe 1 Bü 9454, Dokument 126
-        why_en: Triebenfeld is working with the people from Oleśnica and asks the Prince to come to him
-          for a quarter of an hour after the parade, to hear them himself and give orders.
-        why_de: Triebenfeld arbeitet mit den Leuten aus Oleśnica und bittet den Fürsten, nach der Parade
-          eine Viertelstunde zu ihm zu kommen, sie selbst anzuhören und Befehle zu erteilen.
-      - links:
-        - url: /documents/oe1bu9454/128/
-          en: 8 May 1804 · HZAN Oe 1 Bü 9454, document 128
-          de: 8. Mai 1804 · HZAN Oe 1 Bü 9454, Dokument 128
-        why_en: Glenck mocks the Oleśnica contract to the district administrator.
-        why_de: Glenck verspottet gegenüber dem Landrath den Olesnicer Contract.
-      - links:
-        - url: /documents/oe1bu9454/136/
-          en: June 1804 · HZAN Oe 1 Bü 9454, document 136
-          de: Juni 1804 · HZAN Oe 1 Bü 9454, Dokument 136
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, without a power
-          of attorney, waits in vain for Glenck; he says the buyers of Kolno and Kamionna are to pay 76,000
-          Reichsthaler.
-        why_de: Triebenfeld wartet ohne Vollmacht vergeblich auf Glenck; die Käufer von Kolno und Kamionna
-          sollen 76/m Rthl hier zahlen.
-      - links:
-        - url: /documents/oe1bu9454/147/
-          en: 25 November 1804 · HZAN Oe 1 Bü 9454, document 147
-          de: 25. November 1804 · HZAN Oe 1 Bü 9454, Dokument 147
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports, after
-          a journey through West and East Prussia, that the Mennonites want to conclude on 19 December
-          in Wrocław, but are demanding the propination rights.
-        why_de: Der Schreiber (unterzeichnet v. Triebenfeld) meldet nach einer Reise durch West- und Ostpreußen,
-          die Mennoniten wollten am 19. Dezember in Breslau abschließen, verlangten aber die Propination.
-      - links:
-        - url: /documents/oe1bu9454/148/
-          en: 2 December 1804 · HZAN Oe 1 Bü 9454, document 148
-          de: 2. Dezember 1804 · HZAN Oe 1 Bü 9454, Dokument 148
-        why_en: Together with the Oleśnica loss of 48,000 Reichsthaler, the Prince loses a net 95,340
-          Reichsthaler on both estates.
-        why_de: Zusammen mit dem Olesnicer Verlust von 48000 Rthl verliere der Fürst an beiden Gütern
-          netto 95340 Rthl.
-      - links:
-        - url: /documents/oe1bu9454/149/
-          en: 2 December 1804 · HZAN Oe 1 Bü 9454, document 149
-          de: 2. Dezember 1804 · HZAN Oe 1 Bü 9454, Dokument 149
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he is expecting
-          the people from the Oder and Netze marshes and has sold waste land on the border on favourable
-          terms; no Hufe, he says, is to be given up …
-        why_de: Triebenfeld erwartet die Leute aus dem Oder- und Netzebruch und hat wüste Gründe an der
-          Grenze vorteilhaft verkauft; keine Hufe soll unter 600 Rthl abgegeben werden.
-      - links:
-        - url: /documents/oe1bu9454/151/
-          en: 7 December 1804 · HZAN Oe 1 Bü 9454, document 151
-          de: 7. Dezember 1804 · HZAN Oe 1 Bü 9454, Dokument 151
-        why_en: Lichnowski has had part of the 10,000 Reichsthaler that the Oleśnica people are to pay
-          at Christmas seized.
-        why_de: Lichnowski hat einen Teil der 10000 Rthl der Oleśnicer mit Arrest belegt.
-      - links:
-        - url: /documents/oe1bu9454/169/
-          en: 1805 · HZAN Oe 1 Bü 9454, document 169
-          de: 1805 · HZAN Oe 1 Bü 9454, Dokument 169
-        why_en: Amelang is making a noise because Oppenheimer refuses priority for the Glenck mortgage
-          on Oleśnica that was assigned to him.
-        why_de: Amelang lärmt, weil Oppenheimer für die an ihn zedierte Glencksche Hypothek auf Oleśnica
-          die Priorität verweigert.
-      - links:
-        - url: /documents/oe1bu9454/152/
-          en: 7 January 1805 · HZAN Oe 1 Bü 9454, document 152
-          de: 7. Januar 1805 · HZAN Oe 1 Bü 9454, Dokument 152
-        why_en: He says the debts registered by Glenck burden not only Swięcia and Oleśnica but all the
-          villages of the Zagórów estates, which makes the matter more difficult.
-        why_de: Die von Glenck eingetragenen Schulden lasten nicht nur auf Swięcia und Oleśnica, sondern
-          auf allen Ortschaften der Zagórówer Güter, was die Sache erschwert.
-      - links:
-        - url: /documents/oe1bu9454/160/
-          en: February 1805 · HZAN Oe 1 Bü 9454, document 160
-          de: Februar 1805 · HZAN Oe 1 Bü 9454, Dokument 160
-        why_en: The people of Oleśnica, who are protesting against the division of the woods, he intends
-          to throw out.
-        why_de: Die Olesnicer Leute, die gegen die Dismembrierung der Wälder protestieren, will er hinauswerfen.
-      - links:
-        - url: /documents/oe1bu9454/162/
-          en: 24 February 1805 · HZAN Oe 1 Bü 9454, document 162
-          de: 24. Februar 1805 · HZAN Oe 1 Bü 9454, Dokument 162
-        why_en: The Oleśnica matter has gone back to the patrimonial court through Hussarzewski.
-        why_de: Die Olesnicer Sache ist durch Hussarzewski an das Patrimonialgericht zurückgegangen.
-      - links:
-        - url: /documents/oe1bu9454/163/
-          en: 1 March 1805 · HZAN Oe 1 Bü 9454, document 163
-          de: 1. März 1805 · HZAN Oe 1 Bü 9454, Dokument 163
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports on the
-          hearing at Trąbczyn against the people of Oleśnica, who, despite earlier protests against the
-          10,000 Reichsthaler, are now giving way.
-        why_de: Meldet einen Termin in Trąbczyn gegen die Olesnicer, die trotz früherer Protestationen
-          gegen die 10000 Rthl nun einlenken.
-      - links:
-        - url: /documents/oe1bu9454/164/
-          en: 4 March 1805 · HZAN Oe 1 Bü 9454, document 164
-          de: 4. März 1805 · HZAN Oe 1 Bü 9454, Dokument 164
-        why_en: A chamber edict forbade hereditary leases to non-nobles without royal consent; he says
-          Glenck kept this quiet and let the contract with the people of Oleśnica be concluded.
-        why_de: Ein Kammeredikt verbot die Erbpacht an Nichtadlige ohne königlichen Consens; Glenck habe
-          dies verschwiegen und den Contract mit den Olesnicern schließen lassen.
-      - links:
-        - url: /documents/oe1bu9454/172/
-          en: 28 March 1805 · HZAN Oe 1 Bü 9454, document 172
-          de: 28. März 1805 · HZAN Oe 1 Bü 9454, Dokument 172
-        why_en: Kunkel, one of the men from Oleśnica, has been taken into custody.
-        why_de: Kunkel von den Olesnicern ist in Verwahrung gebracht worden.
-      - links:
-        - url: /documents/oe1bu9454/168/
-          en: 31 March 1805 · HZAN Oe 1 Bü 9454, document 168
-          de: 31. März 1805 · HZAN Oe 1 Bü 9454, Dokument 168
-        why_en: Glenck, Wollenhaupt, the three men of Oleśnica and a Meyer are talking buyers out of purchasing.
-        why_de: Glenck, Wollenhaupt, die drei Oleśnicaer und ein Meyer reden Käufern ab.
-      - links:
-        - url: /documents/oe1bu9454/173/
-          en: 31 March 1805 · HZAN Oe 1 Bü 9454, document 173
-          de: 31. März 1805 · HZAN Oe 1 Bü 9454, Dokument 173
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, asks the Prince
-          to instruct Glenck to obtain the preliminary agreement between Rochlitz and Honrichs concerning
-          Witów, together with Rochlitz's power of attorney.
-        why_de: Triebenfeld bittet den Fürsten, Glenck zur Beschaffung der Punctation zwischen Rochlitz
-          und Honrichs über Witów samt Rochlitz' Vollmacht anzuweisen.
-      - links:
-        - url: /documents/ihagrrep7cnr3705/1/
-          en: 18 September 1805 · I. HA GR, Rep. 7 C, Nr. 3705, document 1
-          de: 18. September 1805 · I. HA GR, Rep. 7 C, Nr. 3705, Dokument 1
-        why_en: Peter Friedrich von Triebenfeld, the general agent of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen,
-          asks the King of Prussia to order the Government at Kalisz to place the Prince's estate of Oleśnica,
-          in his lordships of Trąbczyn and Zagórów, under court …
-        why_de: v. Triebenfeld bittet als General Bevollmächtigter des Fürsten den König, der Regierung
-          in Kalisz die Sequestration des Gutes Oleśnica (Herrschaft Trąbczyn und Zagórów) zu befehlen.
-      - links:
-        - url: /documents/oe1bu9454/179a/
-          en: 25 April 1806 · HZAN Oe 1 Bü 9454, document 179a
-          de: 25. April 1806 · HZAN Oe 1 Bü 9454, Dokument 179a
-        why_en: A plan to clear the debts on the Zagórów and Trąbczyn estates rests on a chamber survey
-          showing a net annual yield of 40,260 Reichsthaler, including 3,000 from Honrichs for the demesne
-          farm of Trąbczyn and 1,500 from Radzinski on …
-        why_de: Abschriften zu einem Entschuldungsplan für Zagórów und Trąbczyn, nämlich eine Kammerübersicht
-          mit reinem Jahresertrag von 40260 Rthl, darunter Honrichs für Vorwerk Trąbczyn 3000 Rthl und
-          Radzinski auf Szetlewek 1500 Rthl; die Passiva des Fürsten von 698784 Rthl, darunter Lichnowski
-          auf …
-      - links:
-        - url: /documents/oe1bu9454/179/
-          en: 1 May 1806 · HZAN Oe 1 Bü 9454, document 179
-          de: 1. Mai 1806 · HZAN Oe 1 Bü 9454, Dokument 179
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
-          division of the estates into settlers' holdings and the Pszczew affair have been approved by
-          the King and that the yield of the estates has been fixed at 40,260 …
-        why_de: Triebenfeld meldet, dass Dismembration und Pszczew-Sache vom König genehmigt sind und
-          der Ertrag der Güter auf 40260 Rthl festgesetzt ist.
-      - links:
-        - url: /documents/oe1bu9454/187/
-          en: 17 June 1806 · HZAN Oe 1 Bü 9454, document 187
-          de: 17. Juni 1806 · HZAN Oe 1 Bü 9454, Dokument 187
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
-          powers of attorney and blank forms have arrived.
-        why_de: Die Vollmachten und Blanquets sind eingegangen.
-      - links:
-        - url: /documents/oe1bu9454/188/
-          en: 25 June 1806 · HZAN Oe 1 Bü 9454, document 188
-          de: 25. Juni 1806 · HZAN Oe 1 Bü 9454, Dokument 188
-        why_en: He is travelling to Kalisz and Trąbczyn to collect money so as to pay the Prince a sum
-          at Fürth; some 102,000 Reichsthaler are outstanding there (tenants, entry monies, interest,
-          Wrąbczyn, Swięcia, Oleśnica).
-        why_de: Er reist nach Kalisz und Trąbczyn, um Geld für Fürth einzutreiben; dort stehen an 102000
-          Rthl aus (Pächter, Einstandsgelder, Zinsen, Wrąbczyn, Swięcia, Olesnica).
-      - links:
-        - url: /documents/oe1bu9454/191/
-          en: 6 August 1806 · HZAN Oe 1 Bü 9454, document 191
-          de: 6. August 1806 · HZAN Oe 1 Bü 9454, Dokument 191
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that an
-          execution decree from Poznań demanded some 22,000 Reichsthaler for Prusimska; at Kalisz he says
-          he gained time with documents from Rapacki.
-        why_de: Ein Executions Decret aus Posen verlangte für die Prusimska an 22000 Rthl; in Kalisz gewann
-          er mit Dokumenten von Rapacki Zeit.
-      - links:
-        - url: /documents/oe1bu9454/192/
-          en: 12 August 1806 · HZAN Oe 1 Bü 9454, document 192
-          de: 12. August 1806 · HZAN Oe 1 Bü 9454, Dokument 192
-        why_en: He says Glenck, together with the people of Oleśnica, is inciting the inhabitants, turning
-          buyers away and circulating a lampoon among colonists willing to buy.
-        why_de: Glenck wiegle mit den Olesnicaer Leuten die Menschen auf, weise Käufer ab und verbreite
-          ein Pasquill unter kaufwilligen Kolonisten.
-      - links:
-        - url: /documents/oe1bu9454/24/
-          en: 25 September 1806 · HZAN Oe 1 Bü 9454, document 24
-          de: 25. September 1806 · HZAN Oe 1 Bü 9454, Dokument 24
-        why_en: Prince Hohenlohe-Ingelfingen asks a privy councillor to arrange a loan of 400,000 Reichsthaler
-          to pay off all his debts, secured by a first mortgage on his lordships of Zagórów and Trąbczyn.
-        why_de: Der Schreiber bittet einen Geheimen Rath, ein Anlehn von 400000 Rthl zur Tilgung sämtlicher
-          Schulden zu vermitteln, gesichert durch erste Hypotheque auf Zagórów und Trąbczyn.
-      - links:
-        - url: /documents/oe1bu9454/32/
-          en: 3 April 1808 · HZAN Oe 1 Bü 9454, document 32
-          de: 3. April 1808 · HZAN Oe 1 Bü 9454, Dokument 32
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
-          he cannot send a new statement of the Zagórów estates; in the one sent two years ago only the
-          Trąbczyn revenues need to be deducted.
-        why_de: Triebenfeld kann keine neue Nachweisung schicken; in der vor 2 Jahren übersandten seien
-          nur die Trąbczyner Revenuen abzuziehen.
-      - links:
-        - url: /documents/oe1bu9454/47/
-          en: March 1809 · HZAN Oe 1 Bü 9454, document 47
-          de: März 1809 · HZAN Oe 1 Bü 9454, Dokument 47
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, replies to a court
-          councillor on four points.
-        why_de: Triebenfeld antwortet einem Hoffrath auf vier Punkte.
-      - links:
-        - url: /documents/oe1bu9454/48/
-          en: 7 March 1809 · HZAN Oe 1 Bü 9454, document 48
-          de: 7. März 1809 · HZAN Oe 1 Bü 9454, Dokument 48
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, has received Hawich
-          and Chief Inspector Hecker, who administer the Zagórów estates for the Prince, and has issued
-          thirteen court powers of attorney.
-        why_de: Triebenfeld hat Hawich und Oberinspektor Hecker empfangen und dreizehn gerichtliche Vollmachten
-          ausgestellt.
-      - links:
-        - url: /documents/oe1bu9454/302/
-          en: 7 March 1809 · HZAN Oe 1 Bü 9454, document 302
-          de: 7. März 1809 · HZAN Oe 1 Bü 9454, Dokument 302
-        why_en: There are also powers for a suit against Oppenheimer et Wolf in Kalisz for the cancellation
-          of over 72,000 Reichsthaler; for the removal of the sequestrator Honrichs and the annulment
-          of his unauthorised land sales; against Niedźwiecki over arrears of …
-        why_de: Es gibt auch Vollmachten zur Klage gegen Oppenheimer et Wolf in Kalisz auf Löschung von
-          über 72000 Rthl, zur Absetzung des Sequesters Honrichs und Annullierung seiner eigenmächtigen
-          Grundverkäufe, gegen Niedźwiecki wegen rückständiger Pacht, gegen die Olesnicer Erbpächter und
-          zur Vertretung …
-      - links:
-        - url: /documents/oe1bu9454/207/
-          en: 30 September 1810 · HZAN Oe 1 Bü 9454, document 207
-          de: 30. September 1810 · HZAN Oe 1 Bü 9454, Dokument 207
-        why_en: They recommend a settlement with the hereditary leaseholders of Oleśnica, who ask for
-          12 Hufen in hereditary lease.
-        why_de: Mit den Erbpächtern von Oleśnica wird ein Vergleich über 12 Hufen in Erbpacht empfohlen.
-      - links:
-        - url: /documents/oe1bu9454/210/
-          en: 13 November 1810 · HZAN Oe 1 Bü 9454, document 210
-          de: 13. November 1810 · HZAN Oe 1 Bü 9454, Dokument 210
-        why_en: He wants the people of Oleśnica, who owe 39,270 Reichsthaler, evicted, and Polish peasants
-          from Oleśnica are willing to take over their contract.
-        why_de: Die Oleśnicer schulden 39270 Rthl, polnische Bauern aus Oleśnica wollen in ihren Contract
-          treten.
-      - links:
-        - url: /documents/oe1bu9454/212/
-          en: 1 January 1811 · HZAN Oe 1 Bü 9454, document 212
-          de: 1. Januar 1811 · HZAN Oe 1 Bü 9454, Dokument 212
-        why_en: He says the people of Oleśnica, Niedźwiecki of Kopojno and Hawich of Drzewce should be
-          turned out and three demesne farms set up again.
-        why_de: Die Olesnicer, Niedźwiecki aus Kopojno und Hawich aus Drzewce sollen hinausgesetzt, 3
-          Vorwerke wieder eingerichtet werden.
-      - links:
-        - url: /documents/oe1bu9454/213/
-          en: 27 January 1811 · HZAN Oe 1 Bü 9454, document 213
-          de: 27. Januar 1811 · HZAN Oe 1 Bü 9454, Dokument 213
-        why_en: Because no one is paying, he is conducting 43 lawsuits, among them against Niedźwiecki
-          (6,000 Reichsthaler), Nossalski (3,000), the people of Oleśnica (about 33,000), the Wrąbczyn
-          peasants, and, in 29 cases, settlers who owe 39,000 Reichsthaler of unpaid interest.
-        why_de: Weil niemand zahlt, führt er 43 Prozesse, u. a. gegen Niedźwiecki (6000 Rthl), Nossalski
-          (3000 Rthl), die Olesnicer (circa 33000 Rthl), die Wrąbczyner Bauern und in 29 Fällen gegen
-          Colonisten mit 39000 Rthl Zinsrückständen.
-      - links:
-        - url: /documents/oe1bu9454/214/
-          en: 21 July 1811 · HZAN Oe 1 Bü 9454, document 214
-          de: 21. Juli 1811 · HZAN Oe 1 Bü 9454, Dokument 214
-        why_en: The lawsuits over Oleśnica and Wrąbczyn are pending, and matters stand the same with Swięcia.
-        why_de: Die Prozesse um Oleśnica und Wrąbczyn schweben, mit Swięcia steht es ebenso.
-      - links:
-        - url: /documents/oe1bu9454/216/
-          en: 29 July 1811 · HZAN Oe 1 Bü 9454, document 216
-          de: 29. Juli 1811 · HZAN Oe 1 Bü 9454, Dokument 216
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, expects that private
-          debts and the so-called Bayonne sums (bank, invalid-fund and wards' moneys) will be placed under
-          the same moratorium of 41 3/4 years, so that the 200,000 Reichsthaler charged on …
-        why_de: Triebenfeld erwartet, dass Privatschulden und Bayonner Summen (Bank-, Invaliden- und Pupillengelder)
-          einem Moratorium von 41 3/4 Jahren unterworfen werden; 200000 Rthl auf den Gütern würden so
-          mit 6 pCt. amortisiert.
-      - links:
-        - url: /documents/oe1bu9454/218/
-          en: 21 September 1811 · HZAN Oe 1 Bü 9454, document 218
-          de: 21. September 1811 · HZAN Oe 1 Bü 9454, Dokument 218
-        why_en: He means to win the lawsuits against the people of Oleśnica and Wrąbczyn, recommends that
-          Heuthausen collect the arrears at Pszczew (about 20,000 Reichsthaler), and reports seizures
-          on Świniary.
-        why_de: Er will die Prozesse mit Oleśnica und Wrąbczyn gewinnen, empfiehlt Heuthausen für die
-          Reste in Pszczew (an 20000 Rthl) und meldet Arreste auf Świniary.
-      - links:
-        - url: /documents/oe1bu9454/227/
-          en: 4 January 1812 · HZAN Oe 1 Bü 9454, document 227
-          de: 4. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 227
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, forwards the offer
-          of the sub-prefect von Brzechffa to lease the lordship of Zagórów for 6 years at 20,000-25,000
-          Reichsthaler a year and to put its three demesne farms in order for …
-        why_de: Triebenfeld übersendet das Angebot des Unterpräfecten von Brzechffa, die Herrschaft Zagórów
-          6 Jahre für jährlich 20,000-25,000 Rthl zu pachten und die 3 Vorwerke für 3000 Rthl instand
-          zu setzen.
-      - links:
-        - url: /documents/oe1bu9454/229/
-          en: 27 January 1812 · HZAN Oe 1 Bü 9454, document 229
-          de: 27. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 229
-        why_en: He reports the thanks of the Attorney General Count Lipski, the President of the Tribunal
-          Smogorzewski and the councillors of the Tribunal for the game the Prince sent, and expects this
-          to have an effect when the Oleśnica and Wrąbczyn …
-        why_de: Er meldet den Dank des Generalprokurators Graf Lipski, des Tribunalspräsidenten Smogorzewski
-          und der Tribunalsräte für das Wildpret; die Wirkung erwartet er bei der Entscheidung der Olesnicer
-          und Wrąbczyner Sache.
-      - links:
-        - url: /documents/oe1bu9454/72a/
-          en: 23 February 1812 · HZAN Oe 1 Bü 9454, document 72a
-          de: 23. Februar 1812 · HZAN Oe 1 Bü 9454, Dokument 72a
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
-          Prince that the lawsuit against the peasants of Wrąbczyn has been won.
-        why_de: Meldet den gewonnenen Prozess gegen die Wrąbczyner Bauern, in dem der Kontrakt kassiert
-          wurde, Rückstände zu zahlen sind und Exmission möglich ist.
-      - links:
-        - url: /documents/oe1bu9454/72b/
-          en: 12 March 1812 · HZAN Oe 1 Bü 9454, document 72b
-          de: 12. März 1812 · HZAN Oe 1 Bü 9454, Dokument 72b
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
-          Prince, on the basis of the enclosed letters from Brzechffa and Thiele, that the sub-prefect
-          Brzechffa cannot leave Warsaw until the 15th and intends to bring money with him …
-        why_de: Triebenfeld berichtet nach beiliegenden Schreiben von Brzechffa und Thiele, dass Brzechffa
-          erst am 15. aus Warschau abreisen kann und Geld nach Sławięcice mitbringen will.
-      - links:
-        - url: /documents/oe1bu9454/232/
-          en: 16 June 1812 · HZAN Oe 1 Bü 9454, document 232
-          de: 16. Juni 1812 · HZAN Oe 1 Bü 9454, Dokument 232
-        why_en: He urgently asks for a declaration issued by the Prince's courts assigning him 3,125 Reichsthaler,
-          with interest and costs 4,219, out of the interest from Swięcia, Wrąbczyn, Alt Oleśnica, Skokum,
-          Sophienthal, Kopojno and Adelow.
-        why_de: Er bittet eilig um eine gerichtlich ausgestellte Erklärung, die ihm 3125 Rthl, mit Zinsen
-          und Kosten 4219 Rthl, aus den Zinsen von Swięcia, Wrąbczyn, Alt Olesnica, Skokum, Sophienthal,
-          Kopojno und Adelow anweist.
-      - links:
-        - url: /documents/oe1bu9454/233/
-          en: 26 June 1812 · HZAN Oe 1 Bü 9454, document 233
-          de: 26. Juni 1812 · HZAN Oe 1 Bü 9454, Dokument 233
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, proposes plans
-          for paying off the Prince's debts.
-        why_de: Schlägt Pläne zur Tilgung der Schulden vor.
-      - links:
-        - url: /documents/oe1bu9454/18/
-          en: 6 July 1812 · HZAN Oe 1 Bü 9454, document 18
-          de: 6. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 18
-        why_en: He asks for a declaration assigning him 4,219 Reichsthaler from the arrears of interest
-          owed by the inhabitants of Wrąbczyn, Alt Olesnica, Kopojno, Skokum, Świątniki and other places,
-          to be collected through a komornik (court officer).
-        why_de: Er verlangt eine Erklärung, die ihm 4219 Rthl aus den Zinsresten der Einwohner von Wrąbczyn,
-          Alt Olesnica, Kopojno, Skokum, Świątniki und anderen Orten anweist, beizutreiben durch einen
-          Komornik.
-    - key: donation
-      en: Donations
-      de: Schenkungen
-      n: 6
-      items:
-      - links:
-        - url: /documents/oe1bu14525/10/
-          en: 19 June 1797 · Oe 1 Bü 14525, document 10
-          de: 19. Juni 1797 · Oe 1 Bü 14525, Dokument 10
-        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
-          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
-          Zagórów, Drzewce and Wieniec.
-        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
-          Friedrich Ludwig, regierender Fürst zu Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
-          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
-          Abgaben als festen Kanon und die …
-      - links:
-        - url: /documents/oe1bu14525/8/
-          en: 24 February 1798 · Oe 1 Bü 14525, document 8
-          de: 24. Februar 1798 · Oe 1 Bü 14525, Dokument 8
-        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
-          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
-          Zagórów, Drzewce and Wieniec.
-        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
-          Friedrich Ludwig, regierender Fürst zu Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
-          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
-          Abgaben als festen Kanon und die …
-      - links:
-        - url: /documents/oe1bu14525/9/
-          en: 18 February 1802 · Oe 1 Bü 14525, document 9
-          de: 18. Februar 1802 · Oe 1 Bü 14525, Dokument 9
-        why_en: King Friedrich Wilhelm of Prussia, by a grant of June 1797, gives Prince Friedrich Ludwig
-          of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew, Zagórów,
-          Drzewce and Wieniec, in return for the sovereign's dues paid from them so far …
-        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom Juni 1797, mit der Friedrich
-          Ludwig, regierender Fürst zu Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer erblich
-          erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
-          Abgaben als festen Kanon und die den …
-      - links:
-        - url: /documents/oe1bu14525/17/
-          en: 1 May 1802 · Oe 1 Bü 14525, document 17
-          de: 1. Mai 1802 · Oe 1 Bü 14525, Dokument 17
-        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
-          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
-          Zagórów, Drzewce and Wieniec.
-        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
-          Friedrich Ludwig, regierender Fürst von Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
-          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
-          Abgaben als festen Kanon und die …
-      - links:
-        - url: /documents/oe1bu14525/5/
-          en: 26 February 1803 · Oe 1 Bü 14525, document 5
-          de: 26. Februar 1803 · Oe 1 Bü 14525, Dokument 5
-        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
-          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages, among them Pszczew, Zagórów,
-          Drzewce and Wieniec, heritably and to dispose of freely.
-        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797.
-      - links:
-        - url: /documents/oe1bu14525/22/
-          en: 4 October 1804 · Oe 1 Bü 14525, document 22
-          de: 4. Oktober 1804 · Oe 1 Bü 14525, Dokument 22
-        why_en: King Friedrich Wilhelm of Prussia, by a grant of 19 June 1797, gives Prince Friedrich
-          Ludwig of Hohenlohe-Ingelfingen sixteen former church villages heritably, among them Pszczew,
-          Zagórów, Drzewce and Wieniec.
-        why_de: Abschrift einer Verleihungsurkunde König Friedrich Wilhelms vom 19. Juni 1797, mit der
-          Friedrich Ludwig, regierender Fürst von Hohenlohe-Ingelfingen, sechzehn ehemals geistliche Dörfer
-          erblich erhält, darunter Pszczew, Zagórów, Drzewce und Wieniec, gegen die bisherigen landesherrlichen
-          Abgaben als festen Kanon und die …
-    - key: certified_copy
-      en: Certified Copies
-      de: Beglaubigte Abschriften
-      n: 2
-      items:
-      - links:
-        - url: /documents/oe1bu14525/21/
-          en: 25 January 1804 · Oe 1 Bü 14525, document 21
-          de: 25. Januar 1804 · Oe 1 Bü 14525, Dokument 21
-        why_en: Entered are a yearly church allowance of 88 Reichsthaler 5 Groschen 9 Pfennig, and protests
-          of the fisc and of the hereditary leaseholders of Oleśnica over rights to wood in the Zagórów
-          forests.
-        why_de: Eingetragen sind eine jährliche Kompetenz von 88 Rthl 5 g 9 d, Protestationen des Fiskus
-          und der Erbpächter von Oleśnica wegen Rechten am Holz der Zagórówer Forsten.
-      - links:
-        - url: /documents/iharep162nr295/3/
-          en: 13 March 1805 · I. HA Rep. 162, Nr. 295, document 3
-          de: 13. März 1805 · I. HA Rep. 162, Nr. 295, Dokument 3
-        why_en: There also stands a caveat for Johann Giese, Johann Bagans and Friedrich Gietzinger for
-          the rights of wood and pasture that their hereditary lease of Oleśnica of 22 February 1804 gives
-          them in the Zagórów forests.
-        why_de: Ferner steht darauf ein Vorbehalt für Johann Giese, Johann Bagans und Friedrich Gietzinger
-          wegen der Holz- und Weiderechte, die ihnen ihr Erbpachtvertrag über Oleśnica vom 22. Februar
-          1804 in den Zagórówer Forsten gibt.
-    - key: contract
-      en: Contracts
-      de: Verträge
-      n: 2
-      items:
-      - links:
-        - url: /documents/app539680801/3/
-          en: 21 March 1806 · APP 53/968/0/-/801, document 3
-          de: 21. März 1806 · APP 53/968/0/-/801, Dokument 3
-        why_en: By a hereditary-lease contract engrossed by the patrimonial court at Mariantów on 21 March
-          1806 (its beginning is lost), Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, through his
-          general attorney Peter Friedrich von Triebenfeld, lets 100 Magdeburg Hufen of forest of his
-          …
-        why_de: Abschrift eines Erbpachtvertrags, dessen Anfang fehlt.
-      - links:
-        - url: /documents/oe1bu14526/8/
-          en: 25 March 1806 · Oe 1 Bü 14526, document 8
-          de: 25. März 1806 · Oe 1 Bü 14526, Dokument 8
-        why_en: Triebenfeld acts under the Prince's general power of attorney, and the War and Domains
-          Chamber at Kalisz had consented on 28 January 1806 to divide the lordships of Zagórów and Trąbczyn
-          into holdings, to give Szetlewek and Oleśnica in hereditary …
-        why_de: Beigefügt sind die Generalvollmacht des Fürsten für Triebenfeld und die Erlaubnis der
-          Kriegs- und Domänenkammer zu Kalisz vom 28. Januar 1806, die Herrschaften Zagórów und Trąbczyn
-          zu parzellieren, Szetlewek und Oleśnica in Erbpacht zu geben und die Dienste der Untertanen
-          …
-    - key: register
-      en: Registers
-      de: Register
-      n: 2
-      items:
-      - links:
-        - url: /documents/adwl85/2/
-          en: 1791 · ADWł 85, document 2
-          de: 1791 · ADWł 85, Dokument 2
-        why_en: The parish took in the town of Zagórów and the abbey's villages, among them Oleśnica,
-          Skokum, Kopojno, Wrąbczyn and Drzewce; Stanisław Chełmski's estates around Łukom, Łomów and
-          Myszaków; and the crown villages of Little Wrąbczyn and Adamierz.
-        why_de: Zur Pfarrei gehören die Stadt Zagórów und die Dörfer der Abtei, darunter Oleśnica, Skokum,
-          Kopojno, Wrąbczyn und Drzewce, die Güter Stanisław Chełmskis, Schatzmeisters von Wschowa, um
-          Łukom, Łomów und Myszaków, und die königlichen Dörfer Klein Wrąbczyn und Adamierz.
-      - links:
-        - url: /documents/agad1169011745/1/
-          en: 1797 · AGAD 1/169/0/1/1745, document 1
-          de: 1797 · AGAD 1/169/0/1/1745, Dokument 1
-        why_en: In about 1797 the Prussian administration of South Prussia, the province Prussia formed
-          from its share of partitioned Poland, counted the houses, churches and Christian and Jewish
-          inhabitants, men and women, of the villages around Konin; the survey is undated.
-        why_de: Sechs Seiten einer Tabelle der Dörfer aus den Akten der preußischen Verwaltung Südpreußens.
-    - key: cession
-      en: Cessions
-      de: Zessionen
-      n: 1
-      items:
-      - links:
-        - url: /documents/iharep162nr295/1/
-          en: 28 January 1805 · I. HA Rep. 162, Nr. 295, document 1
-          de: 28. Januar 1805 · I. HA Rep. 162, Nr. 295, Dokument 1
-        why_en: As security he pledges his whole property and, specially, the Prince's bond to him of
-          1 June 1804 for 250,000 Thaler, registered on the Prince's South Prussian estates of Zagórów,
-          Drzewce, Kopojno, Świątniki, Skokum, Oleśnica, Wrąbczyn and Grądzyń.
-        why_de: Zur Sicherheit verpfändet er sein ganzes Vermögen und besonders die Obligation des Fürsten
-          zu Hohenlohe-Ingelfingen vom 1. Juni 1804 über 250.000 Taler, die auf dessen südpreußische Güter
-          Zagórów, Drzewce, Kopojno, Świątniki, Skokum, Oleśnica, Wrąbczyn und Grądzyń eingetragen ist.
-    - key: confirmation
-      en: Confirmations
-      de: Bestätigungen
-      n: 1
-      items:
-      - links:
-        - url: /documents/kdw/4/
-          en: 10 December 1261 · Kodeks Dyplomatyczny Wielkopolski, document 4
-          de: 10. Dezember 1261 · Kodeks Dyplomatyczny Wielkopolski, Dokument 4
-        why_en: Among them are Szetlew with the cooks, Rzgów with the sanctuary people (Świątniki, in
-          the editors' note), and Zagórów, Skokum and Oleśnica, given to the abbey by nobles of Poland;
-          Kopojno marks a boundary.
-        why_de: Darunter sind Szetlew mit den Köchen, Rzgów mit den Kirchendienern (nach den Herausgebern
-          Świątniki), und Zagórów, Skokum und Oleśnica, die polnische Adlige dem Kloster gegeben hatten;
-          Kopojno nennt eine Grenze.
-    - key: note
-      en: Notes
-      de: Notizen
-      n: 1
-      items:
-      - links:
-        - url: /documents/app539680669/1/
-          en: July 1936 · APP 53/968/0/-/669, document 1
-          de: Juli 1936 · APP 53/968/0/-/669, Dokument 1
-        why_en: In July 1936 the historian Albert Breyer wrote down what the people of the German settlements
-          of the commune of Trąbczyn told him.
-        why_de: Notizbuch Albert Breyers, mit Bleistift geschrieben, auf dem Umschlag „Juli 1936“, „Łazinsk“
-          und „Emilienheim“.
-    - key: royal_consent
-      en: Royal Consents
-      de: Königliche Konsense
-      n: 1
-      items:
-      - links:
-        - url: /documents/app539680801/2/
-          en: 28 January 1806 · APP 53/968/0/-/801, document 2
-          de: 28. Januar 1806 · APP 53/968/0/-/801, Dokument 2
-        why_en: He may let Oleśnica and Szetlewek in hereditary lease, and turn the services of all his
-          subjects into a fixed money rent.
-        why_de: Der Fürst zu Hohenlohe-Ingelfingen darf die Vorwerke Drzewce, Kopojno, Świątniki, Święcia
-          und Broniki der Herrschaft Zagórów sowie Nowa Wieś, Przybysław, Stara Huta und einen Teil von
-          Trąbczyn parzellieren, Oleśnica und Szetlewek vererbpachten und die Dienste aller Untertanen
-          in einen festen …
-    - key: literature
-      en: Literature
-      de: Literatur
-      n: 14
-      items:
-      - links:
-        - url: /literature/slownik/#p-c28
-          url_de: /de/literatur/slownik/#p-c28
-          en: Słownik geograficzny Królestwa Polskiego, Słownik geograficzny Królestwa Polskiego — the
-            entries the gazetteer cites, Chruściki [Słownik geograficzny, t. XV, p. 328]
-          de: Słownik geograficzny Królestwa Polskiego, Słownik geograficzny Królestwa Polskiego — cytowane
-            hasła, Chruściki [Słownik geograficzny, t. XV, p. 328]
-        - url: /literature/slownik/#p-c38
-          url_de: /de/literatur/slownik/#p-c38
-          en: Zalesie [Słownik geograficzny, t. XVI, p. 711, sub 1]
-          de: Zalesie [Słownik geograficzny, t. XVI, p. 711, sub 1]
-        why_en: ''
-        why_de: ''
-      - links:
-        - url: /literature/kneifel1937/#p-249
-          url_de: /de/literatur/kneifel1937/#p-249
-          en: Kneifel (1937), The Evangelical-Augsburg Congregations of the Kalisch Diocese, p. 249
-          de: Kneifel (1937), Die evangelisch-augsburgischen Gemeinden der Kalischer Diözese, S. 249
-        - url: /literature/kneifel1937/#p-251
-          url_de: /de/literatur/kneifel1937/#p-251
-          en: p. 251
-          de: S. 251
-        - url: /literature/kneifel1937/#p-256
-          url_de: /de/literatur/kneifel1937/#p-256
-          en: p. 256
-          de: S. 256
-        - url: /literature/kneifel1937/#p-257
-          url_de: /de/literatur/kneifel1937/#p-257
-          en: p. 257
-          de: S. 257
-        - url: /literature/kneifel1937/#p-258
-          url_de: /de/literatur/kneifel1937/#p-258
-          en: p. 258
-          de: S. 258
-        why_en: ''
-        why_de: ''
-      - links:
-        - url: /literature/breyer1938/#p-9
-          url_de: /de/literatur/breyer1938/#p-9
-          en: Breyer (1938), The German Rural Settlements of the Warthe Marshes in Central Poland, p.
-            9
-          de: Breyer (1938), Die deutschen ländlichen Siedlungen des mittelpolnischen Warthebruchs, S.
-            9
-        - url: /literature/breyer1938/#p-21
-          url_de: /de/literatur/breyer1938/#p-21
-          en: p. 21
-          de: S. 21
-        - url: /literature/breyer1938/#p-33
-          url_de: /de/literatur/breyer1938/#p-33
-          en: p. 33
-          de: S. 33
-        - url: /literature/breyer1938/#p-47
-          url_de: /de/literatur/breyer1938/#p-47
-          en: p. 47
-          de: S. 47
-        why_en: ''
-        why_de: ''
-      - links:
-        - url: /literature/wasicki1953/#p-174
-          url_de: /de/literatur/wasicki1953/#p-174
-          en: Wąsicki (1953), German Colonisation in the Period of South Prussia, 1793–1806, p. 174
-          de: Wąsicki (1953), Kolonizacja niemiecka w okresie Prus Południowych 1793 – 1806, S. 174
-        why_en: ''
-        why_de: ''
-      - links:
-        - url: /literature/nmpol/#p-c22
-          url_de: /de/literatur/nmpol/#p-c22
-          en: Nazwy miejscowe Polski, Nazwy miejscowe Polski — the entries the gazetteer cites, Oleśnica
-            [Nazwy miejscowe Polski, t. 8, p. 83]
-          de: Nazwy miejscowe Polski, Nazwy miejscowe Polski — cytowane hasła, Oleśnica [Nazwy miejscowe
-            Polski, t. 8, p. 83]
-        why_en: ''
-        why_de: ''
-      - links:
-        - url: /literature/chodyla2015/#p-146
-          url_de: /de/literatur/chodyla2015/#p-146
-          en: Chodyła (2015), Outline of the Earliest History of the Olęder Settlements in the Pyzdry
-            Forest, 1746 – 1793, p. 146
-          de: Chodyła (2015), Zarys najstarszych dziejów osad olęderskich w Puszczy Pyzdrskiej 1746 –
-            1793, S. 146
-        why_en: ''
-        why_de: ''
-    - key: newspapers
-      en: Newspapers
-      de: Zeitungen
-      n: 2
-      items:
-      - links:
-        - url: /newspapers/dziennikpoznanski19370807/
-          url_de: /de/zeitungen/dziennikpoznanski19370807/
-          en: Dziennik Poznański (1937), From Zagórów
-          de: Dziennik Poznański (1937), Aus Zagórów
-        why_en: ''
-        why_de: ''
-      - links:
-        - url: /newspapers/kurjerpoznanski19330712/
-          url_de: /de/zeitungen/kurjerpoznanski19330712/
-          en: Kurjer Poznański (1933), Hitlerized colonists
-          de: Kurjer Poznański (1933), Hitlerisierte Kolonisten
-        why_en: ''
-        why_de: ''
   schlawenschitz:
     total: 63
     groups:
@@ -50829,7 +50820,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -51527,7 +51518,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -58225,227 +58216,6 @@ place:
         why_de: Die Erben des verstorbenen Fürsten von Hohenlohe-Ingelfingen und Graf Bethusy ließen sich
           bei der russischen Regierung durch Prinz Eugen von Württemberg vertreten; nach der Note des
           russischen Gesandten hat der Kaiser beide Gesuche abgelehnt.
-  koschentin:
-    total: 25
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 24
-      items:
-      - links:
-        - url: /documents/oe1bu9454/131/
-          en: 19 May 1804 · HZAN Oe 1 Bü 9454, document 131
-          de: 19. Mai 1804 · HZAN Oe 1 Bü 9454, Dokument 131
-        why_en: He means to return to Frankfurt an der Oder on the 20th, to conclude matters with Leixner
-          over Kamionna and to secure the funds needed for Koszęcin, the Prince's estate in Upper Silesia.
-        why_de: Er will am 20. nach Frankfurt zurück, mit Leixner wegen Kamionna abschließen und die für
-          Koszęcin nötigen Gelder sichern.
-      - links:
-        - url: /documents/oe1bu9454/136/
-          en: June 1804 · HZAN Oe 1 Bü 9454, document 136
-          de: Juni 1804 · HZAN Oe 1 Bü 9454, Dokument 136
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, without a power
-          of attorney, waits in vain for Glenck; he says the buyers of Kolno and Kamionna are to pay 76,000
-          Reichsthaler.
-        why_de: Triebenfeld wartet ohne Vollmacht vergeblich auf Glenck; die Käufer von Kolno und Kamionna
-          sollen 76/m Rthl hier zahlen.
-      - links:
-        - url: /documents/oe1bu9454/137/
-          en: 21 June 1804 · HZAN Oe 1 Bü 9454, document 137
-          de: 21. Juni 1804 · HZAN Oe 1 Bü 9454, Dokument 137
-        why_en: Princess Sacken, through Cosmar, has called in the capital of 30,000 Reichsthaler on Koszęcin.
-        why_de: Triebenfeld klagt über die hinhaltenden Leixner und Meyer Bernhard.
-      - links:
-        - url: /documents/oe1bu9454/189/
-          en: 19 July 1806 · HZAN Oe 1 Bü 9454, document 189
-          de: 19. Juli 1806 · HZAN Oe 1 Bü 9454, Dokument 189
-        why_en: Hahn reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
-          that after the death of the mining councillor Bernhardi he received orders to travel to Upper
-          Silesia and to settle the affairs of the lordship of Koszęcin with Inspector …
-        why_de: Hahn meldet, dass er nach dem Tod des Bergrath Bernhardi den Befehl erhielt, nach Oberschlesien
-          zu reisen und die Angelegenheiten der Herrschaft Koszęcin mit Inspector Krenig und Forstmeister
-          Reichmann zu regeln.
-      - links:
-        - url: /documents/oe1bu9454/192/
-          en: 12 August 1806 · HZAN Oe 1 Bü 9454, document 192
-          de: 12. August 1806 · HZAN Oe 1 Bü 9454, Dokument 192
-        why_en: Writing from his sickbed, Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
-          says 360,000 Reichsthaler have been promised in Berlin.
-        why_de: Der Schreiber berichtet krank aus dem Bett.
-      - links:
-        - url: /documents/oe1bu9454/25/
-          en: 28 September 1806 · HZAN Oe 1 Bü 9454, document 25
-          de: 28. September 1806 · HZAN Oe 1 Bü 9454, Dokument 25
-        why_en: To be paid out are 25,000 to Countess Schlabrendorff, 25,000 to Weigel, 5,000 to Hahn
-          for Koszęcin and 5,000 in cash to the Prince.
-        why_de: Auszuzahlen sind 25000 an Gräfin Schlabrendorff, 25000 an Weigel, 5000 an Hahn für Koszęcin
-          und 5000 bar an den Fürsten.
-      - links:
-        - url: /documents/oe1bu9454/65/
-          en: 9 October 1809 · HZAN Oe 1 Bü 9454, document 65
-          de: 9. Oktober 1809 · HZAN Oe 1 Bü 9454, Dokument 65
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, asks that the
-          Prince's Koszęcin ironworks lend him 300 Centner of bar and hoop iron against the enclosed bill
-          of exchange, at 4 Reichsthaler 12 Groschen per Centner delivered free to Bojadła.
-        why_de: Triebenfeld bittet, dass die Koszęciner Hütte ihm 300 Centner Schien- und Reifeneisen
-          gegen beiliegenden Wechsel borgt, zu 4 Rthl 12 g je Centner frei bis Bojadła.
-      - links:
-        - url: /documents/oe1bu9454/64/
-          en: July 1810 · HZAN Oe 1 Bü 9454, document 64
-          de: Juli 1810 · HZAN Oe 1 Bü 9454, Dokument 64
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
-          Prince the death of the Queen at Strelitz and the King's serious illness.
-        why_de: Triebenfeld meldet den Tod der Königin zu Strelitz und die schwere Krankheit des Königs.
-      - links:
-        - url: /documents/oe1bu9454/204/
-          en: 6 September 1810 · HZAN Oe 1 Bü 9454, document 204
-          de: 6. September 1810 · HZAN Oe 1 Bü 9454, Dokument 204
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, complains that
-          the Prince's letter to Heyne, saying he was willing to cede Koszęcin, the Prince's Silesian
-          estate, to Weigel or Stössel, has almost wrecked Triebenfeld's plan.
-        why_de: Triebenfeld klagt, das Schreiben des Fürsten an Heyne, er wolle Koszęcin an Weigel oder
-          Stössel abtreten, habe seinen Plan beinahe scheitern lassen.
-      - links:
-        - url: /documents/oe1bu9454/205/
-          en: 11 September 1810 · HZAN Oe 1 Bü 9454, document 205
-          de: 11. September 1810 · HZAN Oe 1 Bü 9454, Dokument 205
-        why_en: Weigel, one of the Prince's largest creditors, would be content if Stössel took the Biskupice
-          estates, provided Weigel is entered there; he would then give the Prince a receipt and have
-          everything cancelled on Koszęcin.
-        why_de: Weigel will, falls Stössel die Bischdorfer Güter nimmt, sich dort eintragen lassen, den
-          Fürsten quittieren und auf Koszęcin alles löschen lassen.
-      - links:
-        - url: /documents/oe1bu9454/218/
-          en: 21 September 1811 · HZAN Oe 1 Bü 9454, document 218
-          de: 21. September 1811 · HZAN Oe 1 Bü 9454, Dokument 218
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, proposes exchanging
-          the Zagórów estates for Count Wartensleben's Skorogoszcz; Stössel and Weigel, two of the Prince's
-          largest creditors, are to take over Skorogoszcz and a mortgage of 207,625 Reichsthaler on Zagórów.
-        why_de: Triebenfeld schlägt vor, die Güter von Zagórów gegen Skorogoszcz des Grafen Wartensleben
-          zu tauschen; Stössel und Weigel sollen Skorogoszcz und eine Hypothek von 207625 Rthl übernehmen.
-      - links:
-        - url: /documents/oe1bu9454/220/
-          en: 31 October 1811 · HZAN Oe 1 Bü 9454, document 220
-          de: 31. Oktober 1811 · HZAN Oe 1 Bü 9454, Dokument 220
-        why_en: Koszęcin, the Prince's Silesian estate, could then be taken as an entailed estate for
-          Prince Alexander.
-        why_de: Koszęcin könnte als Majorat für Prinz Alexander genommen werden.
-      - links:
-        - url: /documents/oe1bu9454/221/
-          en: 20 November 1811 · HZAN Oe 1 Bü 9454, document 221
-          de: 20. November 1811 · HZAN Oe 1 Bü 9454, Dokument 221
-        why_en: Triebenfeld may want to exchange his Blizanów for the Piła estates, settle with Weigel
-          and Stössel, two of the Prince's largest creditors (total account 470,000 Reichsthaler), and
-          so save Koszęcin.
-        why_de: Blizanów will Triebenfeld vielleicht gegen die Pilaer Güter tauschen, Weigel und Stössel
-          abfinden (Gesamtrechnung 470000 Rthl) und so Koszęcin retten.
-      - links:
-        - url: /documents/oe1bu9454/222/
-          en: 1 December 1811 · HZAN Oe 1 Bü 9454, document 222
-          de: 1. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 222
-        why_en: Stössel demands a letter from the Prince; Count Wartensleben advises that it state that,
-          because of the will of the Prince's mother-in-law, he cannot pay for Koszęcin and is therefore
-          giving Zagórów, to which Triebenfeld wishes to add the Blizanów …
-        why_de: Stössel verlangt ein Schreiben des Fürsten; Graf Wartensleben rät, darin zu erklären,
-          wegen des Testaments der Schwiegermutter könne Koszęcin nicht bezahlt werden, daher gebe er
-          Zagórów, dem Triebenfeld die Güter von Blizanów zufügen wolle.
-      - links:
-        - url: /documents/oe1bu9454/223/
-          en: 4 December 1811 · HZAN Oe 1 Bü 9454, document 223
-          de: 4. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 223
-        why_en: Prince Hohenlohe-Ingelfingen tells the Prince's agent, Triebenfeld, of an exchange offer
-          from General von Schimmelpfennig, who wants to trade the Zagórów estates for his own debt-free
-          estates Szelce and Maderzewo near Mysłowice (yield 8,000 Reichsthaler, according to others 6,000).
-        why_de: Der Fürst berichtet über ein Tauschangebot des Generals v Schimmelpfennig, der die Zagorower
-          Güter gegen seine Güter Szelce und Maderzewo bei Mysłowice eintauschen will (Ertrag 8000 Rthl,
-          nach anderen 6000 Rthl).
-      - links:
-        - url: /documents/oe1bu9454/235/
-          en: 18 July 1812 · HZAN Oe 1 Bü 9454, document 235
-          de: 18. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 235
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that old
-          Weigel is willing to conclude the lease contract and, on Triebenfeld's advice, is not averse
-          to buying the Zagórów estates; he would take over the debts and pay a …
-        why_de: Triebenfeld meldet, der alte Weigel wolle den Pachtvertrag schließen und sei auf seinen
-          Rat nicht abgeneigt, die Zagorower Güter zu kaufen; er übernehme die Schulden und zahle 200000
-          Rthl zu, die er auf Koszęcin anrechnen wolle.
-      - links:
-        - url: /documents/oe1bu9454/242/
-          en: 12 October 1814 · HZAN Oe 1 Bü 9454, document 242
-          de: 12. Oktober 1814 · HZAN Oe 1 Bü 9454, Dokument 242
-        why_en: Koszęcin, the Prince's Silesian estate, must wait until the Courland matter, the claim
-          of the Courland heirs against the Prince, has succeeded.
-        why_de: Koszęcin muss warten, bis die Curische Sache gelungen ist.
-      - links:
-        - url: /documents/oe1bu9454/246/
-          en: 25 October 1814 · HZAN Oe 1 Bü 9454, document 246
-          de: 25. Oktober 1814 · HZAN Oe 1 Bü 9454, Dokument 246
-        why_en: In the Koszęcin matter nothing of substance has yet happened.
-        why_de: In der Koszęciner Sache ist noch nichts Wesentliches geschehen.
-      - links:
-        - url: /documents/oe1bu9454/254/
-          en: November 1814 · HZAN Oe 1 Bü 9454, document 254
-          de: November 1814 · HZAN Oe 1 Bü 9454, Dokument 254
-        why_en: He promises the return of the Polish estates, the paying off of the Courland debt of 461,000
-          Reichsthaler, and release from the Koszęcin ties.
-        why_de: Er verspricht die Rückgabe der polnischen Güter, die Tilgung der Curischen Schuld von
-          461000 Rthl und die Befreiung aus den Koszęciner Banden.
-      - links:
-        - url: /documents/oe1bu9454/9/
-          en: January 1815 · HZAN Oe 1 Bü 9454, document 9
-          de: Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 9
-        why_en: Triebenfeld says the Privy Councillor of State Beguelin is working on the matter through
-          the mediation of Court Councillor Barbe, and that through Beguelin he is pursuing the Koszęcin
-          business.
-        why_de: Bruchstück eines Briefes Triebenfelds an den Fürsten, ein einzelnes beschädigtes Blatt
-          ohne Anfang.
-      - links:
-        - url: /documents/oe1bu9454/264/
-          en: January 1815 · HZAN Oe 1 Bü 9454, document 264
-          de: Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 264
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, asks for strict
-          secrecy about his plan for Koszęcin, the Prince's Silesian estate.
-        why_de: Triebenfeld bittet um strenge Geheimhaltung seines Plans für Koszęcin.
-      - links:
-        - url: /documents/oe1bu9454/267/
-          en: 13 January 1815 · HZAN Oe 1 Bü 9454, document 267
-          de: 13. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 267
-        why_en: He waits in vain for the letter to State Chancellor Hardenberg, the blank forms, the power
-          of attorney for Göschel, the written undertaking for Barbe concerning Koszęcin, and for money;
-          he says Barbe can give nothing more.
-        why_de: Vergeblich wartet er auf das Schreiben an den Fürsten Kanzler, die Blanquets, die Vollmacht
-          für Göschel, den Revers für Barbe wegen Koszęcin und auf Geld; Barbe könne nichts mehr geben.
-      - links:
-        - url: /documents/oe1bu9454/13/
-          en: 21 February 1815 · HZAN Oe 1 Bü 9454, document 13
-          de: 21. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 13
-        why_en: According to a report, Hahn wants Prince Adolph to buy Koszęcin, which is said to yield
-          55,000 Reichsthaler a year.
-        why_de: Laut Bericht will H., dass Adolph Koszęcin kauft, das 55/m Rthl jährlich trage.
-      - links:
-        - url: /documents/oe1bu9454/280/
-          en: 21 March 1815 · HZAN Oe 1 Bü 9454, document 280
-          de: 21. März 1815 · HZAN Oe 1 Bü 9454, Dokument 280
-        why_en: He says Prince August has not yet revoked the power of attorney, and that nothing can
-          be done with Prince Adolph regarding Koszęcin.
-        why_de: Fürst August hat die Vollmacht noch nicht aufgehoben; mit Prinz Adolph ist wegen Koszęcin
-          nichts zu machen.
-    - key: confirmation
-      en: Confirmations
-      de: Bestätigungen
-      n: 1
-      items:
-      - links:
-        - url: /documents/oe1u199/1/
-          en: 19 December 1805 · HZAN Oe 1 U 199, document 1
-          de: 19. Dezember 1805 · HZAN Oe 1 U 199, Dokument 1
-        why_en: The will makes majorat his houses in Wrocław, the park at Szczytniki, Bytków, Koszęcin
-          with Boronów, Olszyna, Harbultowitz and Cieszowa, and the South Prussian lordships of Zagórów,
-          Trąbczyn, Pszczew, Wieniec and Bątkowo.
-        why_de: Der eingerückte Testamentsauszug erklärt zu Majorat seine Häuser in Wrocław, den Park
-          in Szczytniki, Bytków, Koszęcin mit Boronów, Olszyna, Harbultowitz und Cieszowa sowie die südpreußischen
-          Herrschaften Zagórów, Trąbczyn, Pszczew, Wieniec und Batkowo.
   nowawies-trabczyn:
     total: 25
     groups:
@@ -58722,6 +58492,218 @@ place:
           inspected.
         why_de: Zur Pfarrei gehören Trąbczyn, Mariantów, Porąbki, ein Vorwerk, die neuen und alten Olędry,
           Łazy, Osiny und Nowawies, alle Erbgut des Starosten.
+  koschentin:
+    total: 24
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 23
+      items:
+      - links:
+        - url: /documents/oe1bu9454/131/
+          en: 19 May 1804 · HZAN Oe 1 Bü 9454, document 131
+          de: 19. Mai 1804 · HZAN Oe 1 Bü 9454, Dokument 131
+        why_en: He means to return to Frankfurt an der Oder on the 20th, to conclude matters with Leixner
+          over Kamionna and to secure the funds needed for Koszęcin, the Prince's estate in Upper Silesia.
+        why_de: Er will am 20. nach Frankfurt zurück, mit Leixner wegen Kamionna abschließen und die für
+          Koszęcin nötigen Gelder sichern.
+      - links:
+        - url: /documents/oe1bu9454/136/
+          en: June 1804 · HZAN Oe 1 Bü 9454, document 136
+          de: Juni 1804 · HZAN Oe 1 Bü 9454, Dokument 136
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, without a power
+          of attorney, waits in vain for Glenck; he says the buyers of Kolno and Kamionna are to pay 76,000
+          Reichsthaler.
+        why_de: Triebenfeld wartet ohne Vollmacht vergeblich auf Glenck; die Käufer von Kolno und Kamionna
+          sollen 76/m Rthl hier zahlen.
+      - links:
+        - url: /documents/oe1bu9454/137/
+          en: 21 June 1804 · HZAN Oe 1 Bü 9454, document 137
+          de: 21. Juni 1804 · HZAN Oe 1 Bü 9454, Dokument 137
+        why_en: Princess Sacken, through Cosmar, has called in the capital of 30,000 Reichsthaler on Koszęcin.
+        why_de: Triebenfeld klagt über die hinhaltenden Leixner und Meyer Bernhard.
+      - links:
+        - url: /documents/oe1bu9454/189/
+          en: 19 July 1806 · HZAN Oe 1 Bü 9454, document 189
+          de: 19. Juli 1806 · HZAN Oe 1 Bü 9454, Dokument 189
+        why_en: Hahn reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          that after the death of the mining councillor Bernhardi he received orders to travel to Upper
+          Silesia and to settle the affairs of the lordship of Koszęcin with Inspector …
+        why_de: Hahn meldet, dass er nach dem Tod des Bergrath Bernhardi den Befehl erhielt, nach Oberschlesien
+          zu reisen und die Angelegenheiten der Herrschaft Koszęcin mit Inspector Krenig und Forstmeister
+          Reichmann zu regeln.
+      - links:
+        - url: /documents/oe1bu9454/192/
+          en: 12 August 1806 · HZAN Oe 1 Bü 9454, document 192
+          de: 12. August 1806 · HZAN Oe 1 Bü 9454, Dokument 192
+        why_en: Writing from his sickbed, Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          says 360,000 Reichsthaler have been promised in Berlin.
+        why_de: Der Schreiber berichtet krank aus dem Bett.
+      - links:
+        - url: /documents/oe1bu9454/25/
+          en: 28 September 1806 · HZAN Oe 1 Bü 9454, document 25
+          de: 28. September 1806 · HZAN Oe 1 Bü 9454, Dokument 25
+        why_en: To be paid out are 25,000 to Countess Schlabrendorff, 25,000 to Weigel, 5,000 to Hahn
+          for Koszęcin and 5,000 in cash to the Prince.
+        why_de: Auszuzahlen sind 25000 an Gräfin Schlabrendorff, 25000 an Weigel, 5000 an Hahn für Koszęcin
+          und 5000 bar an den Fürsten.
+      - links:
+        - url: /documents/oe1bu9454/64/
+          en: July 1810 · HZAN Oe 1 Bü 9454, document 64
+          de: Juli 1810 · HZAN Oe 1 Bü 9454, Dokument 64
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
+          Prince the death of the Queen at Strelitz and the King's serious illness.
+        why_de: Triebenfeld meldet den Tod der Königin zu Strelitz und die schwere Krankheit des Königs.
+      - links:
+        - url: /documents/oe1bu9454/204/
+          en: 6 September 1810 · HZAN Oe 1 Bü 9454, document 204
+          de: 6. September 1810 · HZAN Oe 1 Bü 9454, Dokument 204
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, complains that
+          the Prince's letter to Heyne, saying he was willing to cede Koszęcin, the Prince's Silesian
+          estate, to Weigel or Stössel, has almost wrecked Triebenfeld's plan.
+        why_de: Triebenfeld klagt, das Schreiben des Fürsten an Heyne, er wolle Koszęcin an Weigel oder
+          Stössel abtreten, habe seinen Plan beinahe scheitern lassen.
+      - links:
+        - url: /documents/oe1bu9454/205/
+          en: 11 September 1810 · HZAN Oe 1 Bü 9454, document 205
+          de: 11. September 1810 · HZAN Oe 1 Bü 9454, Dokument 205
+        why_en: Weigel, one of the Prince's largest creditors, would be content if Stössel took the Biskupice
+          estates, provided Weigel is entered there; he would then give the Prince a receipt and have
+          everything cancelled on Koszęcin.
+        why_de: Weigel will, falls Stössel die Bischdorfer Güter nimmt, sich dort eintragen lassen, den
+          Fürsten quittieren und auf Koszęcin alles löschen lassen.
+      - links:
+        - url: /documents/oe1bu9454/218/
+          en: 21 September 1811 · HZAN Oe 1 Bü 9454, document 218
+          de: 21. September 1811 · HZAN Oe 1 Bü 9454, Dokument 218
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, proposes exchanging
+          the Zagórów estates for Count Wartensleben's Skorogoszcz; Stössel and Weigel, two of the Prince's
+          largest creditors, are to take over Skorogoszcz and a mortgage of 207,625 Reichsthaler on Zagórów.
+        why_de: Triebenfeld schlägt vor, die Güter von Zagórów gegen Skorogoszcz des Grafen Wartensleben
+          zu tauschen; Stössel und Weigel sollen Skorogoszcz und eine Hypothek von 207625 Rthl übernehmen.
+      - links:
+        - url: /documents/oe1bu9454/220/
+          en: 31 October 1811 · HZAN Oe 1 Bü 9454, document 220
+          de: 31. Oktober 1811 · HZAN Oe 1 Bü 9454, Dokument 220
+        why_en: Koszęcin, the Prince's Silesian estate, could then be taken as an entailed estate for
+          Prince Alexander.
+        why_de: Koszęcin könnte als Majorat für Prinz Alexander genommen werden.
+      - links:
+        - url: /documents/oe1bu9454/221/
+          en: 20 November 1811 · HZAN Oe 1 Bü 9454, document 221
+          de: 20. November 1811 · HZAN Oe 1 Bü 9454, Dokument 221
+        why_en: Triebenfeld may want to exchange his Blizanów for the Piła estates, settle with Weigel
+          and Stössel, two of the Prince's largest creditors (total account 470,000 Reichsthaler), and
+          so save Koszęcin.
+        why_de: Blizanów will Triebenfeld vielleicht gegen die Pilaer Güter tauschen, Weigel und Stössel
+          abfinden (Gesamtrechnung 470000 Rthl) und so Koszęcin retten.
+      - links:
+        - url: /documents/oe1bu9454/222/
+          en: 1 December 1811 · HZAN Oe 1 Bü 9454, document 222
+          de: 1. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 222
+        why_en: Stössel demands a letter from the Prince; Count Wartensleben advises that it state that,
+          because of the will of the Prince's mother-in-law, he cannot pay for Koszęcin and is therefore
+          giving Zagórów, to which Triebenfeld wishes to add the Blizanów …
+        why_de: Stössel verlangt ein Schreiben des Fürsten; Graf Wartensleben rät, darin zu erklären,
+          wegen des Testaments der Schwiegermutter könne Koszęcin nicht bezahlt werden, daher gebe er
+          Zagórów, dem Triebenfeld die Güter von Blizanów zufügen wolle.
+      - links:
+        - url: /documents/oe1bu9454/223/
+          en: 4 December 1811 · HZAN Oe 1 Bü 9454, document 223
+          de: 4. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 223
+        why_en: Prince Hohenlohe-Ingelfingen tells the Prince's agent, Triebenfeld, of an exchange offer
+          from General von Schimmelpfennig, who wants to trade the Zagórów estates for his own debt-free
+          estates Szelce and Maderzewo near Mysłowice (yield 8,000 Reichsthaler, according to others 6,000).
+        why_de: Der Fürst berichtet über ein Tauschangebot des Generals v Schimmelpfennig, der die Zagorower
+          Güter gegen seine Güter Szelce und Maderzewo bei Mysłowice eintauschen will (Ertrag 8000 Rthl,
+          nach anderen 6000 Rthl).
+      - links:
+        - url: /documents/oe1bu9454/235/
+          en: 18 July 1812 · HZAN Oe 1 Bü 9454, document 235
+          de: 18. Juli 1812 · HZAN Oe 1 Bü 9454, Dokument 235
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that old
+          Weigel is willing to conclude the lease contract and, on Triebenfeld's advice, is not averse
+          to buying the Zagórów estates; he would take over the debts and pay a …
+        why_de: Triebenfeld meldet, der alte Weigel wolle den Pachtvertrag schließen und sei auf seinen
+          Rat nicht abgeneigt, die Zagorower Güter zu kaufen; er übernehme die Schulden und zahle 200000
+          Rthl zu, die er auf Koszęcin anrechnen wolle.
+      - links:
+        - url: /documents/oe1bu9454/242/
+          en: 12 October 1814 · HZAN Oe 1 Bü 9454, document 242
+          de: 12. Oktober 1814 · HZAN Oe 1 Bü 9454, Dokument 242
+        why_en: Koszęcin, the Prince's Silesian estate, must wait until the Courland matter, the claim
+          of the Courland heirs against the Prince, has succeeded.
+        why_de: Koszęcin muss warten, bis die Curische Sache gelungen ist.
+      - links:
+        - url: /documents/oe1bu9454/246/
+          en: 25 October 1814 · HZAN Oe 1 Bü 9454, document 246
+          de: 25. Oktober 1814 · HZAN Oe 1 Bü 9454, Dokument 246
+        why_en: In the Koszęcin matter nothing of substance has yet happened.
+        why_de: In der Koszęciner Sache ist noch nichts Wesentliches geschehen.
+      - links:
+        - url: /documents/oe1bu9454/254/
+          en: November 1814 · HZAN Oe 1 Bü 9454, document 254
+          de: November 1814 · HZAN Oe 1 Bü 9454, Dokument 254
+        why_en: He promises the return of the Polish estates, the paying off of the Courland debt of 461,000
+          Reichsthaler, and release from the Koszęcin ties.
+        why_de: Er verspricht die Rückgabe der polnischen Güter, die Tilgung der Curischen Schuld von
+          461000 Rthl und die Befreiung aus den Koszęciner Banden.
+      - links:
+        - url: /documents/oe1bu9454/9/
+          en: January 1815 · HZAN Oe 1 Bü 9454, document 9
+          de: Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 9
+        why_en: Triebenfeld says the Privy Councillor of State Beguelin is working on the matter through
+          the mediation of Court Councillor Barbe, and that through Beguelin he is pursuing the Koszęcin
+          business.
+        why_de: Bruchstück eines Briefes Triebenfelds an den Fürsten, ein einzelnes beschädigtes Blatt
+          ohne Anfang.
+      - links:
+        - url: /documents/oe1bu9454/264/
+          en: January 1815 · HZAN Oe 1 Bü 9454, document 264
+          de: Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 264
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, asks for strict
+          secrecy about his plan for Koszęcin, the Prince's Silesian estate.
+        why_de: Triebenfeld bittet um strenge Geheimhaltung seines Plans für Koszęcin.
+      - links:
+        - url: /documents/oe1bu9454/267/
+          en: 13 January 1815 · HZAN Oe 1 Bü 9454, document 267
+          de: 13. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 267
+        why_en: He waits in vain for the letter to State Chancellor Hardenberg, the blank forms, the power
+          of attorney for Göschel, the written undertaking for Barbe concerning Koszęcin, and for money;
+          he says Barbe can give nothing more.
+        why_de: Vergeblich wartet er auf das Schreiben an den Fürsten Kanzler, die Blanquets, die Vollmacht
+          für Göschel, den Revers für Barbe wegen Koszęcin und auf Geld; Barbe könne nichts mehr geben.
+      - links:
+        - url: /documents/oe1bu9454/13/
+          en: 21 February 1815 · HZAN Oe 1 Bü 9454, document 13
+          de: 21. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 13
+        why_en: According to a report, Hahn wants Prince Adolph to buy Koszęcin, which is said to yield
+          55,000 Reichsthaler a year.
+        why_de: Laut Bericht will H., dass Adolph Koszęcin kauft, das 55/m Rthl jährlich trage.
+      - links:
+        - url: /documents/oe1bu9454/280/
+          en: 21 March 1815 · HZAN Oe 1 Bü 9454, document 280
+          de: 21. März 1815 · HZAN Oe 1 Bü 9454, Dokument 280
+        why_en: He says Prince August has not yet revoked the power of attorney, and that nothing can
+          be done with Prince Adolph regarding Koszęcin.
+        why_de: Fürst August hat die Vollmacht noch nicht aufgehoben; mit Prinz Adolph ist wegen Koszęcin
+          nichts zu machen.
+    - key: confirmation
+      en: Confirmations
+      de: Bestätigungen
+      n: 1
+      items:
+      - links:
+        - url: /documents/oe1u199/1/
+          en: 19 December 1805 · HZAN Oe 1 U 199, document 1
+          de: 19. Dezember 1805 · HZAN Oe 1 U 199, Dokument 1
+        why_en: The will makes majorat his houses in Wrocław, the park at Szczytniki, Bytków, Koszęcin
+          with Boronów, Olszyna, Harbultowitz and Cieszowa, and the South Prussian lordships of Zagórów,
+          Trąbczyn, Pszczew, Wieniec and Bątkowo.
+        why_de: Der eingerückte Testamentsauszug erklärt zu Majorat seine Häuser in Wrocław, den Park
+          in Szczytniki, Bytków, Koszęcin mit Boronów, Olszyna, Harbultowitz und Cieszowa sowie die südpreußischen
+          Herrschaften Zagórów, Trąbczyn, Pszczew, Wieniec und Batkowo.
   sachsen:
     total: 24
     groups:
@@ -58963,7 +58945,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
       - links:
@@ -62080,15 +62062,6 @@ place:
         why_de: Fürst Hohenlohe-Ingelfingen bittet Obrist von Köckritz, beim König seine Rechtfertigung
           im gescheiterten Tausch seiner verliehenen Güter gegen die Krotoszyner Güter zu unterstützen.
       - links:
-        - url: /documents/oe1bu9454/88/
-          en: 8 December 1798 · HZAN Oe 1 Bü 9454, document 88
-          de: 8. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 88
-        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
-          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
-          Prince's South Prussian estates for the district of …
-        why_de: Voss hat dem beim König beantragten Tausch der südpreußischen Güter des Fürsten gegen
-          das Amt Krotoszyn, ohne Polajewo, nicht in der gewünschten Art beigepflichtet.
-      - links:
         - url: /documents/oe1bu9454/89/
           en: 12 December 1798 · HZAN Oe 1 Bü 9454, document 89
           de: 12. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 89
@@ -62145,6 +62118,15 @@ place:
           Broniewski, unless the Krotoszyn exchange requires it.
         why_de: Triebenfeld verzögert einen Vergleich in der Broniewskischen Sache, weil Rapackis Beweise
           gegen den Patron sprechen, außer der Krotoszyner Tausch verlange ihn.
+      - links:
+        - url: /documents/oe1bu9454/88/
+          en: undated · HZAN Oe 1 Bü 9454, document 88
+          de: undatiert · HZAN Oe 1 Bü 9454, Dokument 88
+        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
+          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
+          Prince's South Prussian estates for the district of …
+        why_de: Voss hat dem beim König beantragten Tausch der südpreußischen Güter des Fürsten gegen
+          das Amt Krotoszyn, ohne Polajewo, nicht in der gewünschten Art beigepflichtet.
     - key: literature
       en: Literature
       de: Literatur
@@ -64482,15 +64464,6 @@ place:
         why_de: Fürst Hohenlohe-Ingelfingen bittet Obrist von Köckritz, beim König seine Rechtfertigung
           im gescheiterten Tausch seiner verliehenen Güter gegen die Krotoszyner Güter zu unterstützen.
       - links:
-        - url: /documents/oe1bu9454/88/
-          en: 8 December 1798 · HZAN Oe 1 Bü 9454, document 88
-          de: 8. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 88
-        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
-          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
-          Prince's South Prussian estates for the district of …
-        why_de: Voss hat dem beim König beantragten Tausch der südpreußischen Güter des Fürsten gegen
-          das Amt Krotoszyn, ohne Polajewo, nicht in der gewünschten Art beigepflichtet.
-      - links:
         - url: /documents/oe1bu9454/89/
           en: 12 December 1798 · HZAN Oe 1 Bü 9454, document 89
           de: 12. Dezember 1798 · HZAN Oe 1 Bü 9454, Dokument 89
@@ -64506,6 +64479,15 @@ place:
           estates and of Krotoszyn and Polajewo investigated, in order to …
         why_de: Der König will den wahren Wert der südpreußischen Güter des Fürsten sowie von Krotoszyn
           und Polajewo untersuchen lassen, um sie gegeneinander abzuwägen.
+      - links:
+        - url: /documents/oe1bu9454/88/
+          en: undated · HZAN Oe 1 Bü 9454, document 88
+          de: undatiert · HZAN Oe 1 Bü 9454, Dokument 88
+        why_en: Prince Hohenlohe-Ingelfingen replies to the letter of 1 December 1798 from Minister von
+          Voss, who has not agreed in the desired way to the exchange, applied for from the King, of the
+          Prince's South Prussian estates for the district of …
+        why_de: Voss hat dem beim König beantragten Tausch der südpreußischen Güter des Fürsten gegen
+          das Amt Krotoszyn, ohne Polajewo, nicht in der gewünschten Art beigepflichtet.
     - key: literature
       en: Literature
       de: Literatur
@@ -66623,6 +66605,65 @@ place:
           so that his estates pass undivided to one heir; the confirmation is …
         why_de: Landesherrliche Bestätigung des Königs von Preußen für das Familienmajorat und Fideicommiss,
           das Friedrich Ludwig zu Hohenlohe-Ingelfingen im Testament vom 7. October 1805 stiftete.
+  cosel:
+    total: 6
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 6
+      items:
+      - links:
+        - url: /documents/oe1bu9454/54/
+          en: 21 March 1809 · HZAN Oe 1 Bü 9454, document 54
+          de: 21. März 1809 · HZAN Oe 1 Bü 9454, Dokument 54
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, begs the Prince
+          to deliver the 600 Centner of iron (300 of bar and hoop iron, 300 of rail iron) to Bojadła by
+          23 April instead of to Opole at the end …
+        why_de: Triebenfeld fleht den Fürsten an, die 600 Centner Eisen (300 Stab- und Reifeneisen, 300
+          Schieneisen) bis zum 23. April nach Bojadła statt Ende Mai nach Opole zu liefern.
+      - links:
+        - url: /documents/oe1bu9454/57/
+          en: 27 May 1809 · HZAN Oe 1 Bü 9454, document 57
+          de: 27. Mai 1809 · HZAN Oe 1 Bü 9454, Dokument 57
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
+          he cannot come to report for lack of money, because a trunk worth more than 800 Reichsthaler
+          was stolen from him on the journey.
+        why_de: Triebenfeld kann aus Geldmangel nicht berichten kommen, denn unterwegs wurde ihm ein Koffer
+          im Wert von über 800 Rthl gestohlen.
+      - links:
+        - url: /documents/oe1bu9454/66/
+          en: 16 December 1809 · HZAN Oe 1 Bü 9454, document 66
+          de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
+          he expects the false informers who denounced Honrichs to be given six years' imprisonment in
+          a fortress and the agitators to be flogged and expelled.
+        why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
+          die Aufwiegler ausgewiesen werden.
+      - links:
+        - url: /documents/oe1bu9454/200/
+          en: 27 August 1810 · HZAN Oe 1 Bü 9454, document 200
+          de: 27. August 1810 · HZAN Oe 1 Bü 9454, Dokument 200
+        why_en: He has asked whether the Prince may show himself to the King at Koźle or elsewhere.
+        why_de: Er hat angefragt, ob der Fürst sich dem König in Koźle oder anderswo zeigen dürfe.
+      - links:
+        - url: /documents/oe1bu9454/206/
+          en: 16 September 1810 · HZAN Oe 1 Bü 9454, document 206
+          de: 16. September 1810 · HZAN Oe 1 Bü 9454, Dokument 206
+        why_en: Scharnhorst spoke at length at Koźle on the Prince's behalf; a sum of money said to be
+          offered to the Prince should be refused.
+        why_de: Triebenfeld warnt vor Gefahren, rät, von der Regierung nichts zu erwarten, und will notfalls
+          nach Petersburg reisen.
+      - links:
+        - url: /documents/oe1bu9454/73/
+          en: 27 January 1812 · HZAN Oe 1 Bü 9454, document 73
+          de: 27. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 73
+        why_en: Prince Hohenlohe-Ingelfingen sets conditions for the offer of Brzechffa, a sub-prefect,
+          to lease the Zagórów estates, namely lease payments every half year in advance, a cash security,
+          protection against claims for remission, all burdens to be borne by the tenant …
+        why_de: Der Fürst stellt Bedingungen für Brzechffas Pachtangebot auf die Zagorower Güther, nämlich
+          halbjährige Pachtzahlung prenumerando, eine bare Caution, Schutz vor Remissionsklagen, alle
+          Lasten beim Pächter, ein Abstandsquantum bei Verkauf.
   sommerfeld:
     total: 6
     groups:
@@ -67100,7 +67141,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
   boehmen:
@@ -67405,56 +67446,6 @@ place:
             culture: the English of the town''s own presentation'
         why_en: ''
         why_de: ''
-  cosel:
-    total: 5
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 5
-      items:
-      - links:
-        - url: /documents/oe1bu9454/54/
-          en: 21 March 1809 · HZAN Oe 1 Bü 9454, document 54
-          de: 21. März 1809 · HZAN Oe 1 Bü 9454, Dokument 54
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, begs the Prince
-          to deliver the 600 Centner of iron (300 of bar and hoop iron, 300 of rail iron) to Bojadła by
-          23 April instead of to Opole at the end …
-        why_de: Triebenfeld fleht den Fürsten an, die 600 Centner Eisen (300 Stab- und Reifeneisen, 300
-          Schieneisen) bis zum 23. April nach Bojadła statt Ende Mai nach Opole zu liefern.
-      - links:
-        - url: /documents/oe1bu9454/57/
-          en: 27 May 1809 · HZAN Oe 1 Bü 9454, document 57
-          de: 27. Mai 1809 · HZAN Oe 1 Bü 9454, Dokument 57
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
-          he cannot come to report for lack of money, because a trunk worth more than 800 Reichsthaler
-          was stolen from him on the journey.
-        why_de: Triebenfeld kann aus Geldmangel nicht berichten kommen, denn unterwegs wurde ihm ein Koffer
-          im Wert von über 800 Rthl gestohlen.
-      - links:
-        - url: /documents/oe1bu9454/200/
-          en: 27 August 1810 · HZAN Oe 1 Bü 9454, document 200
-          de: 27. August 1810 · HZAN Oe 1 Bü 9454, Dokument 200
-        why_en: He has asked whether the Prince may show himself to the King at Koźle or elsewhere.
-        why_de: Er hat angefragt, ob der Fürst sich dem König in Koźle oder anderswo zeigen dürfe.
-      - links:
-        - url: /documents/oe1bu9454/206/
-          en: 16 September 1810 · HZAN Oe 1 Bü 9454, document 206
-          de: 16. September 1810 · HZAN Oe 1 Bü 9454, Dokument 206
-        why_en: Scharnhorst spoke at length at Koźle on the Prince's behalf; a sum of money said to be
-          offered to the Prince should be refused.
-        why_de: Triebenfeld warnt vor Gefahren, rät, von der Regierung nichts zu erwarten, und will notfalls
-          nach Petersburg reisen.
-      - links:
-        - url: /documents/oe1bu9454/73/
-          en: 27 January 1812 · HZAN Oe 1 Bü 9454, document 73
-          de: 27. Januar 1812 · HZAN Oe 1 Bü 9454, Dokument 73
-        why_en: Prince Hohenlohe-Ingelfingen sets conditions for the offer of Brzechffa, a sub-prefect,
-          to lease the Zagórów estates, namely lease payments every half year in advance, a cash security,
-          protection against claims for remission, all burdens to be borne by the tenant …
-        why_de: Der Fürst stellt Bedingungen für Brzechffas Pachtangebot auf die Zagorower Güther, nämlich
-          halbjährige Pachtzahlung prenumerando, eine bare Caution, Schutz vor Remissionsklagen, alle
-          Lasten beim Pächter, ein Abstandsquantum bei Verkauf.
   langenburg:
     total: 5
     groups:
@@ -67667,7 +67658,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
     - key: draft
@@ -67808,6 +67799,53 @@ place:
           Summen; einen einfacheren Weg haben die Findigkeit mancher Gemeindevögte, ja evangelischer Pastoren
           gefunden – Pastor Winkler in Wieluń und Pastor v. Boerner in Zduńska-Wola –, nämlich die vollständige
           Übertragung …
+  ansbach:
+    total: 4
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 3
+      items:
+      - links:
+        - url: /documents/oe1bu9454/75/
+          en: 1 April 1798 · HZAN Oe 1 Bü 9454, document 75
+          de: 1. April 1798 · HZAN Oe 1 Bü 9454, Dokument 75
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, returns to the
+          Prince the letters of Count v. S. that the Prince sent him.
+        why_de: Triebenfeld schickt die ihm mitgeteilten Schreiben des Gr. v. S. zurück.
+      - links:
+        - url: /documents/oe1bu9454/98/
+          en: 9 January 1799 · HZAN Oe 1 Bü 9454, document 98
+          de: 9. Januar 1799 · HZAN Oe 1 Bü 9454, Dokument 98
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he will stay
+          in Berlin until the matter is settled, and is sending Glenck ahead so that the Prince has someone
+          there to take his commands.
+        why_de: Triebenfeld bleibt in Berlin, bis die Sache geklärt ist, und schickt Glenck zum Fürsten
+          voraus.
+      - links:
+        - url: /documents/oe1bu9454/103/
+          en: 13 March 1799 · HZAN Oe 1 Bü 9454, document 103
+          de: 13. März 1799 · HZAN Oe 1 Bü 9454, Dokument 103
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he is delaying
+          a settlement in the Broniewski matter, because the proofs Rapacki has newly furnished tell against
+          Broniewski, unless the Krotoszyn exchange requires it.
+        why_de: Triebenfeld verzögert einen Vergleich in der Broniewskischen Sache, weil Rapackis Beweise
+          gegen den Patron sprechen, außer der Krotoszyner Tausch verlange ihn.
+    - key: register
+      en: Registers
+      de: Register
+      n: 1
+      items:
+      - links:
+        - url: /documents/oe1bu9454/303/
+          en: undated · HZAN Oe 1 Bü 9454, document 303
+          de: undatiert · HZAN Oe 1 Bü 9454, Dokument 303
+        why_en: The liquidation records of Prince Hohenlohe-Ingelfingen's debts list 142 capital claims
+          against him, totalling 17,874 Reichsthaler in gold and 1,414,377 Reichsthaler 7 Groschen 11
+          Pfennig in Courant.
+        why_de: Auszug aus den Fürstlich Hohenloheschen Liquidationsprotokollen mit 142 Kapitalforderungen,
+          zusammen 17,874 Rthl Gold und 1,414,377 Rthl 7 g 11 d Courant.
   augustinow:
     total: 4
     groups:
@@ -68908,7 +68946,7 @@ place:
           de: 16. Dezember 1809 · HZAN Oe 1 Bü 9454, Dokument 66
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
           he expects the false informers who denounced Honrichs to be given six years' imprisonment in
-          a fortress and the agitators to be expelled.
+          a fortress and the agitators to be flogged and expelled.
         why_de: Triebenfeld erwartet, dass die falschen Denuncianten 6 Jahre Festungsstrafe erhalten und
           die Aufwiegler ausgewiesen werden.
   oppurg:
@@ -69301,37 +69339,6 @@ place:
         why_de: Das Dekret der Kondeszension, gehalten auf dem Grund von Trąbczyn, im dortigen Gutshaus,
           am Montag nach Judika, dem 29. März 1784, durch die Kastellaneiämter Großpolens über die ultimative
           Limitation der Erbschaft der kinderlos verstorbenen Brüder Antoni und Paweł Prusimski.
-  ansbach:
-    total: 2
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 1
-      items:
-      - links:
-        - url: /documents/oe1bu9454/103/
-          en: 13 March 1799 · HZAN Oe 1 Bü 9454, document 103
-          de: 13. März 1799 · HZAN Oe 1 Bü 9454, Dokument 103
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he is delaying
-          a settlement in the Broniewski matter, because the proofs Rapacki has newly furnished tell against
-          Broniewski, unless the Krotoszyn exchange requires it.
-        why_de: Triebenfeld verzögert einen Vergleich in der Broniewskischen Sache, weil Rapackis Beweise
-          gegen den Patron sprechen, außer der Krotoszyner Tausch verlange ihn.
-    - key: register
-      en: Registers
-      de: Register
-      n: 1
-      items:
-      - links:
-        - url: /documents/oe1bu9454/303/
-          en: undated · HZAN Oe 1 Bü 9454, document 303
-          de: undatiert · HZAN Oe 1 Bü 9454, Dokument 303
-        why_en: The liquidation records of Prince Hohenlohe-Ingelfingen's debts list 142 capital claims
-          against him, totalling 17,874 Reichsthaler in gold and 1,414,377 Reichsthaler 7 Groschen 11
-          Pfennig in Courant.
-        why_de: Auszug aus den Fürstlich Hohenloheschen Liquidationsprotokollen mit 142 Kapitalforderungen,
-          zusammen 17,874 Rthl Gold und 1,414,377 Rthl 7 g 11 d Courant.
   baden:
     total: 2
     groups:

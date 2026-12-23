@@ -63,6 +63,9 @@ pages:
     en: Code Napoléon
     kind: other
   numbers: []
+  flagged:
+  - de: exmittirt
+    why: money order or plain sense, not a rebuke
 - page: 3
   confidence: medium
   marker_count: 0

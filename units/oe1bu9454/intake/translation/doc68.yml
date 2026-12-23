@@ -84,6 +84,9 @@ pages:
   - '3'
   - '15000'
   - '1000'
+  flagged:
+  - de: Anweisung
+    why: money order or plain sense, not a rebuke
 - page: 3
   confidence: medium
   marker_count: 0
@@ -144,3 +147,6 @@ pages:
   - '3'
   - '18'
   - '1810'
+  flagged:
+  - de: Anweisung
+    why: money order or plain sense, not a rebuke

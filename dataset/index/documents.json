@@ -8828,7 +8828,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
-  "places_named": 2,
+  "places_named": 3,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -9071,7 +9071,7 @@
   "date_iso": "1798-10-06",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Berlin?",
+  "place": "Berlin",
   "sender": "Michaelis",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 4,
@@ -9098,7 +9098,7 @@
     "image": "Oe_1_Bu_9454_0166_a-L78_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -9336,7 +9336,7 @@
     "image": "Oe_1_Bu_9454_0174_a2-L83_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 10,
@@ -9388,7 +9388,7 @@
     "image": "Oe_1_Bu_9454_0176_a2-L84_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -9441,7 +9441,7 @@
     "image": "Oe_1_Bu_9454_0194_a2-L93_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -9612,7 +9612,7 @@
     "image": "Oe_1_Bu_9454_0180_a2-L86_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -9688,53 +9688,6 @@
   "permalink": "/documents/oe1bu9454/87/"
  },
  {
-  "uid": "oe1bu9454-88",
-  "unit": "oe1bu9454",
-  "letter_id": "88",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1798-12-08",
-  "date_precision": "day",
-  "date_source": "signature",
-  "place": "Breslau",
-  "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
-  "recipient": "Voss",
-  "n_pages": 2,
-  "n_lines": 43,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0183_b",
-    "image": "Oe_1_Bu_9454_0183_b-L88_01.jpg"
-   },
-   {
-    "page": 2,
-    "page_id": "0184_a1",
-    "image": "Oe_1_Bu_9454_0184_a1-L88_02.jpg"
-   }
-  ],
-  "uncertainty_count": 0,
-  "has_damage": false,
-  "rough_transcription": false,
-  "mentions": 1,
-  "places_named": 3,
-  "estates": [
-   "krotoszyn",
-   "polajewo"
-  ],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "sound",
-  "title": "letter 88",
-  "path": "documents/oe1bu9454-88.json",
-  "text_path": "text/oe1bu9454-88.txt",
-  "permalink": "/documents/oe1bu9454/88/"
- },
- {
   "uid": "oe1bu9454-89",
   "unit": "oe1bu9454",
   "letter_id": "89",
@@ -9793,10 +9746,10 @@
     "image": "Oe_1_Bu_9454_0189_a-L89_08.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 10,
+  "mentions": 11,
   "places_named": 4,
   "estates": [
    "krotoszyn",
@@ -10147,7 +10100,7 @@
     "image": "Oe_1_Bu_9454_0202_a1-L97_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
@@ -10255,11 +10208,11 @@
     "image": "Oe_1_Bu_9454_0204_a-L98_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
-  "places_named": 2,
+  "places_named": 3,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -10819,7 +10772,7 @@
     "image": "Oe_1_Bu_9454_0218_a2-L105_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -11193,6 +11146,60 @@
   "permalink": "/documents/ihagrrep7cnr421/1/"
  },
  {
+  "uid": "oe1bu9454-107",
+  "unit": "oe1bu9454",
+  "letter_id": "107",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1799-10-20",
+  "date_precision": "day",
+  "date_source": "signature",
+  "place": "Berlin",
+  "sender": "von Triebenfeld",
+  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "n_pages": 4,
+  "n_lines": 67,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0221_a",
+    "image": "Oe_1_Bu_9454_0221_a-L107_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0222_a1",
+    "image": "Oe_1_Bu_9454_0222_a1-L107_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0222_a2",
+    "image": "Oe_1_Bu_9454_0222_a2-L107_03.jpg"
+   },
+   {
+    "page": 4,
+    "page_id": "0223_a",
+    "image": "Oe_1_Bu_9454_0223_a-L107_04.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 4,
+  "places_named": 1,
+  "estates": [],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "partly garbled",
+  "title": "letter 107",
+  "path": "documents/oe1bu9454-107.json",
+  "text_path": "text/oe1bu9454-107.txt",
+  "permalink": "/documents/oe1bu9454/107/"
+ },
+ {
   "uid": "ihagrrep7cnr421-3",
   "unit": "ihagrrep7cnr421",
   "letter_id": "3",
@@ -11230,60 +11237,6 @@
   "path": "documents/ihagrrep7cnr421-3.json",
   "text_path": "text/ihagrrep7cnr421-3.txt",
   "permalink": "/documents/ihagrrep7cnr421/3/"
- },
- {
-  "uid": "oe1bu9454-107",
-  "unit": "oe1bu9454",
-  "letter_id": "107",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1799-10-21",
-  "date_precision": "day",
-  "date_source": "signature",
-  "place": "Berlin",
-  "sender": "von Triebenfeld",
-  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
-  "n_pages": 4,
-  "n_lines": 67,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0221_a",
-    "image": "Oe_1_Bu_9454_0221_a-L107_01.jpg"
-   },
-   {
-    "page": 2,
-    "page_id": "0222_a1",
-    "image": "Oe_1_Bu_9454_0222_a1-L107_02.jpg"
-   },
-   {
-    "page": 3,
-    "page_id": "0222_a2",
-    "image": "Oe_1_Bu_9454_0222_a2-L107_03.jpg"
-   },
-   {
-    "page": 4,
-    "page_id": "0223_a",
-    "image": "Oe_1_Bu_9454_0223_a-L107_04.jpg"
-   }
-  ],
-  "uncertainty_count": 1,
-  "has_damage": false,
-  "rough_transcription": false,
-  "mentions": 6,
-  "places_named": 1,
-  "estates": [],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "partly garbled",
-  "title": "letter 107",
-  "path": "documents/oe1bu9454-107.json",
-  "text_path": "text/oe1bu9454-107.txt",
-  "permalink": "/documents/oe1bu9454/107/"
  },
  {
   "uid": "oe1bu14525-2",
@@ -23762,7 +23715,7 @@
   "date_iso": "1809-08-31",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Kontop",
+  "place": "Kontopp",
   "sender": "",
   "recipient": "",
   "n_pages": 2,
@@ -23852,7 +23805,7 @@
   "date_iso": "1809-10-09",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Kontop",
+  "place": "Kontopp",
   "sender": "von Triebenfeld",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 3,
@@ -23874,11 +23827,11 @@
     "image": "Oe_1_Bu_9454_0126_a2-L65_03.jpg"
    }
   ],
-  "uncertainty_count": 6,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
-  "places_named": 9,
+  "places_named": 8,
   "estates": [
    "koschentin"
   ],
@@ -23930,7 +23883,7 @@
     "image": "Oe_1_Bu_9454_0120_a-L63_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 10,
@@ -23991,11 +23944,11 @@
     "image": "Oe_1_Bu_9454_0129_b-L66_05.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
-  "places_named": 12,
+  "places_named": 13,
   "estates": [
    "trabczyn",
    "kamionno"
@@ -24263,7 +24216,7 @@
     "image": "Oe_1_Bu_9454_0133_a2-L68_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 10,
@@ -24764,7 +24717,7 @@
     "image": "Oe_1_Bu_9454_0124_a2-L64_06.jpg"
    }
   ],
-  "uncertainty_count": 10,
+  "uncertainty_count": 6,
   "has_damage": true,
   "rough_transcription": false,
   "mentions": 9,
@@ -25574,8 +25527,8 @@
     "image": "Oe_1_Bu_9454_0156_a2-L74b_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
-  "has_damage": true,
+  "uncertainty_count": 2,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 1,
   "places_named": 1,
@@ -26689,7 +26642,7 @@
     "image": "Oe_1_Bu_9454_0154_a-L73_04.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -26771,7 +26724,7 @@
   "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "recipient": "von Triebenfeld",
   "n_pages": 4,
-  "n_lines": 102,
+  "n_lines": 93,
   "scans": [
    {
     "page": 1,
@@ -26794,7 +26747,7 @@
     "image": "Oe_1_Bu_9454_0142_a-L72_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -36960,6 +36913,53 @@
   "path": "documents/oe1bu14526-1.json",
   "text_path": "text/oe1bu14526-1.txt",
   "permalink": "/documents/oe1bu14526/1/"
+ },
+ {
+  "uid": "oe1bu9454-88",
+  "unit": "oe1bu9454",
+  "letter_id": "88",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "",
+  "date_precision": "unknown",
+  "date_source": "none",
+  "place": "Breslau",
+  "sender": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "recipient": "Voss",
+  "n_pages": 2,
+  "n_lines": 43,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0183_b",
+    "image": "Oe_1_Bu_9454_0183_b-L88_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0184_a1",
+    "image": "Oe_1_Bu_9454_0184_a1-L88_02.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 1,
+  "places_named": 3,
+  "estates": [
+   "krotoszyn",
+   "polajewo"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "sound",
+  "title": "letter 88",
+  "path": "documents/oe1bu9454-88.json",
+  "text_path": "text/oe1bu9454-88.txt",
+  "permalink": "/documents/oe1bu9454/88/"
  },
  {
   "uid": "oe1bu9454-121",

@@ -1,7 +1,7 @@
 [
  {
   "place": "Berlin",
-  "count": 112,
+  "count": 113,
   "documents": [
    "ihagrrep7cnr3570-1",
    "ihagrrep7cnr1413-1",
@@ -16,6 +16,7 @@
    "ihagrrep7cnr1413-11",
    "ihagrrep7cnr1413-15",
    "oe1bu9454-77",
+   "oe1bu9454-78",
    "oe1bu9454-79",
    "oe1bu9454-80",
    "oe1bu9454-81",
@@ -35,8 +36,8 @@
    "oe1bu9454-100",
    "oe1bu9454-105",
    "oe1bu9454-106",
-   "ihagrrep7cnr421-3",
    "oe1bu9454-107",
+   "ihagrrep7cnr421-3",
    "ihagrrep7cnr421-7",
    "ihagrrep7cnr3709-4",
    "ihagrrep7cnr3709-5",
@@ -233,7 +234,6 @@
    "oe1bu9454-76",
    "oe1bu9454-86",
    "oe1bu9454-87",
-   "oe1bu9454-88",
    "oe1bu9454-99",
    "oe1bu9454-102",
    "oe1bu9454-103",
@@ -291,7 +291,8 @@
    "oe1bu9454-209",
    "oe1bu9454-231",
    "oe1bu9454-7",
-   "iiihamdaiiinr12367-7"
+   "iiihamdaiiinr12367-7",
+   "oe1bu9454-88"
   ]
  },
  {
@@ -460,7 +461,7 @@
  },
  {
   "place": "Kontop",
-  "count": 20,
+  "count": 18,
   "documents": [
    "oe1bu9454-43",
    "oe1bu9454-45",
@@ -470,8 +471,6 @@
    "oe1bu9454-56",
    "oe1bu9454-51",
    "oe1bu9454-60",
-   "oe1bu9454-61",
-   "oe1bu9454-65",
    "oe1bu9454-66",
    "oe1bu9454-67",
    "oe1bu9454-23",
@@ -708,6 +707,15 @@
   ]
  },
  {
+  "place": "Kontopp",
+  "count": 3,
+  "documents": [
+   "oe1bu9454-59",
+   "oe1bu9454-61",
+   "oe1bu9454-65"
+  ]
+ },
+ {
   "place": "Brieg",
   "count": 3,
   "documents": [
@@ -730,14 +738,6 @@
   "documents": [
    "kdw-20",
    "kdw-21"
-  ]
- },
- {
-  "place": "Berlin?",
-  "count": 2,
-  "documents": [
-   "oe1bu9454-78",
-   "oe1bu9454-89"
   ]
  },
  {
@@ -877,6 +877,13 @@
   ]
  },
  {
+  "place": "Berlin?",
+  "count": 1,
+  "documents": [
+   "oe1bu9454-89"
+  ]
+ },
+ {
   "place": "Dolsk",
   "count": 1,
   "documents": [
@@ -965,13 +972,6 @@
   "count": 1,
   "documents": [
    "oe1bu9454-36"
-  ]
- },
- {
-  "place": "Kontopp",
-  "count": 1,
-  "documents": [
-   "oe1bu9454-59"
   ]
  },
  {

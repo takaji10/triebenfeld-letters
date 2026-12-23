@@ -7218,3 +7218,11 @@ paragraph decision dropped: compare with held.py) then come several at a time.
 - An in-session doc yml rewritten from the published English has lost its `flagged:` list, and
   check_translations.py then blocks letters with Anweisung/Abweisung or committirt/exmittirt: flag them again.
 
+
+## Scan check of Oe 1 Bü 9454: two traps in this session's tools (2026-12-23)
+
+- In Git Bash on the desktop, bare `python` can resolve to the Microsoft Store stub, which hangs without a
+  word. Start a command with `export PATH="/c/Users/Tersnaus/AppData/Local/Python/bin:$PATH"`, and say so in a
+  reader's brief that lets it run Python.
+- Cut reading bands from the edition's page images (`pages/`), not from `processed/` on J:, which showed a
+  wrong page for letter 74b.

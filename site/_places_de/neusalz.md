@@ -7,7 +7,7 @@ permalink: "/de/orte/neusalz/"
 alt_url: "/places/neusalz/"
 excerpt_separator: ""
 maps_in_body: true
-hits_docs: [{"id": "20", "uid": "oe1bu9454-20", "url": "/documents/oe1bu9454/20/", "unit_label": "HZAN Oe 1 Bü 9454", "n": 1}, {"id": "48", "uid": "oe1bu9454-48", "url": "/documents/oe1bu9454/48/", "unit_label": "HZAN Oe 1 Bü 9454", "n": 1}, {"id": "66", "uid": "oe1bu9454-66", "url": "/documents/oe1bu9454/66/", "unit_label": "HZAN Oe 1 Bü 9454", "n": 1}]
+hits_docs: [{"id": "20", "uid": "oe1bu9454-20", "url": "/documents/oe1bu9454/20/", "unit_label": "HZAN Oe 1 Bü 9454", "n": 1}, {"id": "48", "uid": "oe1bu9454-48", "url": "/documents/oe1bu9454/48/", "unit_label": "HZAN Oe 1 Bü 9454", "n": 1}, {"id": "66", "uid": "oe1bu9454-66", "url": "/documents/oe1bu9454/66/", "unit_label": "HZAN Oe 1 Bü 9454", "n": 3}]
 hits_docs_count: 3
 ---
 
