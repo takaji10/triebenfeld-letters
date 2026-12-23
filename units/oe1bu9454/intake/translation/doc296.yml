@@ -1,0 +1,68 @@
+# Oe 1 Bü 9454, letter 296: the English, written again in the working session on 2026-12-23 from the text
+# corrected against the scans (the scan check).
+pages:
+- page: 1
+  confidence: high
+  marker_count: 0
+  en: |-
+    296
+
+    Berlin, the 8th of December
+    1815
+
+    Most esteemed Friend,
+
+    What has come in here to me I enclose: the Court Councillor Barby has died in Paris; I mean to enquire further of the widow as well. The State Chancellor is expected this week. Philippinchen is said to have fallen very ill in Aachen, which grieves me most deeply. Be assured also of my sympathy on account of your illness. I expect you very soon.
+
+    Cosmar has at first instance been held convicted of a dishonest proceeding, but has appealed. If it stands so, he loses the guardianship.
+
+    Your faithful and obedient servant
+    Grevenitz
+  names:
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Barby
+    en: Barby
+    kind: person
+  - de: Paris
+    en: Paris
+    kind: place
+  - de: Philippinchen
+    en: Philippinchen
+    kind: person
+  - de: Aachen
+    en: Aachen
+    kind: place
+  - de: Cosmar
+    en: Cosmar
+    kind: person
+  - de: Grevenitz
+    en: Grevenitz
+    kind: person
+  numbers:
+  - '296'
+  - '8'
+  - '1815'
+- page: 2
+  confidence: high
+  marker_count: 1
+  en: |-
+    Yesterday the State Chancellor really arrived; this I report at once, appending the 2 original enclosures. Philippinchen is said to be very dangerously ill; my grief is as great as if it were my own [uncertain: daughter].
+
+    Your
+    faithful and obedient,
+    Grevenitz
+
+    8 December 1815.
+  names:
+  - de: Philippinchen
+    en: Philippinchen
+    kind: person
+  - de: Grevenitz
+    en: Grevenitz
+    kind: person
+  numbers:
+  - '2'
+  - '8'
+  - '1815'

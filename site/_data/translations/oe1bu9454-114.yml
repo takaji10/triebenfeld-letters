@@ -4,45 +4,50 @@ segments:
   en: '114
 
 
-    Right Honourable Sir, Most gracious Lord Councillor of War! is indeed a thoroughgoing scoundrel! —
-    He has made Serene Highness a great deal of difficulty in order now to reach the desired goal, and
-    now that he [uncertain: sees] that nothing more is to be squeezed out, now he wants to conclude the
-    whole business. — Would heaven but grant for once a favourable moment such as the present one is,
-    the fellows should get the [uncertain: snow distress], which would now be [illegible], so presses.
-    But were it now soon settled, so that Your Right Honourable should not be aggrieved any longer, and
-    then came into the [uncertain: Jusend], also on account of the [uncertain: greeting] of Schlabrendorff,
-    to tighten the strings in the manner which Your Right Honourable has often had the grace to express.
+    Right Honourable Sir,
+
+    Most gracious Lord Councillor of War!
 
 
-    With my affair, matters do not stand well, but neither do they stand badly. — The L. Asch, he, wants
-    to [uncertain: zullen],'
+    Asch is a thoroughgoing scoundrel! He has made His Serene Highness a great deal of difficulty in order
+    now to reach the desired goal, and now that he sees that nothing more is to be squeezed out, he wants
+    to conclude the whole business. Would heaven but grant for once a more favourable moment than the
+    present one, the fellows who now so press the most gracious Prince should catch the pox of it.
+
+
+    If only it were soon settled, so that Your Right Honourable should not be aggrieved any longer, and
+    then came into the position, also on account of Count von Schlabrendorff, to tighten the strings in
+    the manner which Your Right Honourable has often had the grace to express.
+
+
+    With my own affair things do not stand well, but neither do they stand badly. Mr Asch junior wants
+    to cheat,'
   names:
-  - de: Krieges Rath
-    en: Councillor of War
-    kind: other
-  - de: Sr. Durchlaucht
-    en: Serene Highness
-    kind: other
-  - de: v. Schlabrendorff
-    en: of Schlabrendorff
+  - de: Asch
+    en: Asch
     kind: person
-  - de: L. Asch
-    en: L. Asch
+  - de: v. Schlabrendorff
+    en: von Schlabrendorff
+    kind: person
+  - de: H. Asch jun.
+    en: Mr Asch junior
     kind: person
   numbers:
   - '114'
 - page: 2
-  en: 'but that shall not succeed for him, and therefore I have given notice [uncertain: in bring], where
-    I still today await the [uncertain: request] back, together with the declaration.
+  en: 'but that shall not succeed for him, and therefore I have [uncertain: enquired] in Brieg, whence
+    I still expect the messenger back today with the answer.
 
 
-    within a few days it must be [uncertain: alleinl.] done, — upon that Your Right Honourable may certainly
-    rely, and likewise the matter that you [are] in a great bill of exchange, and the [uncertain: Jaunke]
-    soon got back; the [uncertain: Schöpfe] fetched away again on Tuesday, at the latest Wednesday; —
-    until then I most humbly beg that they still be left [uncertain: stattend]. With my health it grows
-    better by the hour, — tomorrow I go [uncertain: uns]. For the gracious sympathy I give most humble
-    thanks; I commend myself to your continuing grace, and have the honour to subscribe myself, most respectfully,
-    as Your Right Honourable''s
+    Within a few days everything must be settled; upon that Your Right Honourable may certainly rely,
+    and also upon this, that you will soon get back the certain bills of exchange and the jewels. The
+    wethers will be fetched on Tuesday, at the latest Wednesday; until then I most humbly beg that they
+    still be fed. My health grows better by the hour; tomorrow I shall go out. For the gracious sympathy
+    I give most humble thanks; I commend myself to your continuing grace, and have the honour to subscribe
+    myself, most respectfully, as
+
+
+    Your Right Honourable''s
 
 
     humble and obedient servant
@@ -51,17 +56,14 @@ segments:
     Frig[?]
 
 
-    Berlin, the 2nd of May 1802.'
+    [illegible], the 2nd of May 1802.'
   names:
-  - de: Berlin
-    en: Berlin
+  - de: Brieg
+    en: Brieg
     kind: place
   - de: Frig[?]
     en: Frig[?]
     kind: person
-  - de: Jaunke[?]
-    en: Jaunke
-    kind: other
   numbers:
-  - 2ten
+  - '2'
   - '1802'

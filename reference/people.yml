@@ -1344,7 +1344,7 @@ people:
     not_in: [app539680669-2]
     tier: "Context-inferred"
     variants: ["Koppen"]
-    identity: "Secretary Koppe at Stettin (letter 26), later Assessor, back from abroad in March 1808 (letter 36) and written Koppen in May, 'just returned from Paris', in the same Eysenhardt business (letter 37); employed in Hanover by 1815 (letter 291). Koppen merged here 2026-10-04."
+    identity: "Secretary Koppe at Stettin (letter 26), later Assessor, back from abroad by 1 May 1808 (letter 36) and written Koppen in May, 'just returned from Paris', in the same Eysenhardt business (letter 37); employed in Hanover by 1815 (letter 291). Koppen merged here 2026-10-04."
   bally:
     display: "Bally"
     match: 'Bally(?![a-zà-ÿ])'

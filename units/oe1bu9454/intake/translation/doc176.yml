@@ -1,0 +1,69 @@
+# Oe 1 Bü 9454, letter 176: the English, written again in the working session on 2026-12-23 from the text
+# corrected against the scans (the scan check).
+pages:
+- page: 1
+  confidence: high
+  marker_count: 0
+  en: |-
+    176
+
+    Right Honourable Sir,
+    Most Honoured Sir Councillor of War and Forests!
+
+    I hereby most obediently report to Your Right Honourable that yesterday afternoon at 6 o'clock the news arrived by express courier of the decease of the reigning Prince of Hohenlohe-Neuenstein, Serene Highness. The aged lord still shot a head of fallow deer in the game park on the 20th of July; on the 24th of the same month he was seized with erysipelas, which was a customary illness with him, and ended, through an apoplectic stroke that supervened, on the 27th, early, after 10 o'clock
+  names:
+  - de: Hohenlohe Neuenstein
+    en: Hohenlohe-Neuenstein
+    kind: place
+  numbers:
+  - '176'
+  - '6'
+  - '20'
+  - '24'
+  - '27'
+  - '10'
+- page: 2
+  confidence: medium
+  marker_count: 1
+  en: |-
+    his pious and praiseworthy life. In Öhringen, as in all the Hohenlohe places of this branch of the line, possession was taken at once, pursuant to the testament which has named my most gracious Prince sole heir of these fine lands, and town and country joyfully swore fealty. Attempts were made on the part of the Princes of Langenburg and Kirchberg to take [uncertain: considerable] measures, which rest upon a certain misunderstood partition treaty, but manly resistance was offered by the adherents of the Ingelfingen side, the troops were turned back, and the Ingelfingen patents of the taking of possession
+  names:
+  - de: Oehringen
+    en: Öhringen
+    kind: place
+  - de: Langenburg
+    en: Langenburg
+    kind: place
+  - de: Kirchberg
+    en: Kirchberg
+    kind: place
+  numbers: []
+- page: 3
+  confidence: high
+  marker_count: 0
+  en: |-
+    were posted up; also, where the opposing side presumed to post up theirs, these were taken down again and Ingelfingen ones put up in their place. Thus stands the whole matter now, and there the arrival of His Serene Highness is most eagerly awaited, as now lord of the most flourishing fields of Franconia. His Highness will also set out on the journey thither in the month of September, once the Silesian reviews are ended; how long the stay will last is still undecided; only, His Serene Highness now believes he must all the more leave all the South Prussian affairs to your Right Honourable's wise discernment, since His Highness will once again be away for a considerable time.
+  names:
+  - de: Frankens
+    en: Franconia
+    kind: place
+  numbers: []
+- page: 4
+  confidence: high
+  marker_count: 0
+  en: |-
+    All this I have wished to report to you as in duty bound, and permit myself only to add the assurance of true veneration, in which I ever have the honour to be Your Right Honourable's
+    humble servant
+    A. Hahn
+
+    Wrocław, the 4th of August 1805
+  names:
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: A. Hahn
+    en: A. Hahn
+    kind: person
+  numbers:
+  - '4'
+  - '1805'

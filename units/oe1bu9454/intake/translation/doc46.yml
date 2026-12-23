@@ -1,0 +1,40 @@
+# Oe 1 Bü 9454, letter 46: the English, written again in the working session on 2026-12-23 from the text
+# corrected against the scans (the scan check).
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 1
+  en: |-
+    46
+
+    My dearest Friend!
+
+    The letter of His Serene Highness the Prince of Hohenlohe, which you wished so much to have together with the money enclosed with it, you will by now surely have received, for it has gone from here by way of Konotop to you.
+
+    So much the worse will it go for us with the [uncertain: adtatorten] matter; the files lie in the appeal court awaiting judgment, but no favourable decision can come, because today a declaration signed by the King himself stands in the Berlin newspapers, that all bonds are to be reckoned in cash, in sounding Courant, even when the value was paid in state papers, and that this is also to apply to old bonds back to 1806. So now it is all over, and you must make arrangements for cash payment.
+
+    Under this law, too, as much interest may be stipulated as one will, 10, 12, 16, 20, 50 per cent; once it has been stipulated it must be paid, without regard to whether the creditor is a Jew or a Christian. God now help everyone who needs money; for him it will doubtless
+  names:
+  - {de: Hohenlohe, en: Hohenlohe, kind: person}
+  - {de: Contopp, en: Konotop, kind: place}
+  - {de: Berlin, en: Berlin, kind: place}
+  numbers: ['46', '1806', '10', '12', '16', '20', '50']
+- page: 2
+  confidence: low
+  marker_count: 3
+  en: |-
+    cost a hundred per cent.
+
+    I pity you most sincerely and most heartily that your [uncertain: mediation]. How [he may manage] with the Watten [uncertain: sense unclear].
+
+    My venison for Willhelm, whether you [uncertain: at some time] forgot it? Farewell, and be assured of the constant esteem and devotion with which I am
+
+    your wholly devoted servant and friend
+    Amelang
+
+    Berlin, 2 March 1809
+  names:
+  - {de: Willhelm, en: Willhelm, kind: person}
+  - {de: Amelang, en: Amelang, kind: person}
+  - {de: Berlin, en: Berlin, kind: place}
+  numbers: ['2', '1809']

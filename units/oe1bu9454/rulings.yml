@@ -533,7 +533,8 @@ rough:
   # 2026-09-28 from the share of non-words left after every correction pass
   # and a reading of each; take a letter off when it has been re-read.
   # 245 came off on 2026-10-07: read again from the archive's new scans.
-  letters: ["17", "21", "33", "36", "38", "46", "114", "138", "161", "176", "217", "296"]
+  # The twelve still listed were read again against the scans and came off on 2026-12-23.
+  letters: []
 
 damage:
   # Damage is read from the text's own [...] markers. List document numbers

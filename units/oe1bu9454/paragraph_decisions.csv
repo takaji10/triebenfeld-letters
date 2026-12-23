@@ -538,18 +538,18 @@
 37,2861,break,held,short_line,0.12,4,32,1808,Mit meiner Genesung geht es sehr Schnekenartig
 38,2866,break,high,short_line+column,0.03,2,80,38,Gnädigster Fürst und Herr
 38,2867,run,review,short_line,0.31,25,80,Gnädigster Fürst und Herr,"Ich liege nach den vielen Ärger, der meine Gesundheit ganz unter grabe"
-38,2869,run,review,short_line,0.52,41,80,kunde nicht viel schreiben. Nur jezt dies,die 3000 rt habe ich von den Banquier Veit erhalten auch nur gestern A
+38,2869,run,review,short_line,0.52,41,80,heute nicht viel schreiben. Nur jezt dies,die 3000 rt habe ich von den Banquier Veit erhalten auch nur gestern A
 38,2871,break,high,short_line,0.25,20,80,Anweisung abgegeben.,Jezt muß ich noch 3000 rt zusammen bringen den 5125 rt bekam die Casse
-38,2877,break,high,short_line,0.7,56,80,Märck Landschafts Obligationen nicht 500 rt geben wolte.,der Wirthshaus wären wegen der Defrahirung der Militärischen Execution
-38,2885,run,review,short_line,0.45,36,80,Verlust ist gegen 25000 rt. gering —,Wegen das dahrliche sorgen Ewr Durchlaucht ja — den Sie bezahlen mit 2
+38,2877,break,high,short_line,0.7,56,80,Märck Landschafts Obligationen nicht 500 rt geben wolte.,Im Wirthshaus waren wegen der Defrahirung der Militärischen Execution 
+38,2885,run,review,short_line,0.45,36,80,Verlust ist gegen 21000 rt. gering —,Wegen das dahrlehn sorgen Ewr Durchlaucht ja — den Sie bezahlen mit 20
 38,2888,break,high,short_line,0.58,46,80,Papiere und bezahlen damit alle ihre Schulden.,"Ich kan, heut nicht mehr schreiben ich bin zu matt künftig ein mehrere"
-38,2890,break,high,short_line+column,0.19,15,80,Ewr Durchlaucht,Sobald ich gewesen und ich kan das Weise Geld schnell
-38,2891,run,held,short_line+column,0.67,53,80,Sobald ich gewesen und ich kan das Weise Geld schnell,"aufbringen, dan gehe ich nach Wien und läßt es sich thun"
-38,2892,run,review,short_line,0.7,56,80,"aufbringen, dan gehe ich nach Wien und läßt es sich thun",so komme ich nach Öhringen verwalten es aber den Geschäfte
+38,2890,break,high,short_line+column,0.19,15,80,Ewr Durchlaucht,Sobald ich genese und ich kan das Weise Geld schnell
+38,2891,run,held,short_line+column,0.65,52,80,Sobald ich genese und ich kan das Weise Geld schnell,"aufbringen, dan gehe ich nach Wien und läßt es sich thun"
+38,2892,run,review,short_line,0.7,56,80,"aufbringen, dan gehe ich nach Wien und läßt es sich thun",so komme ich nach Öhringen verwalten es aber die Geschäfte
 38,2897,break,high,short_line+column,0.16,13,80,treuer Knecht,v Triebenfeld
 38,2898,break,held,short_line+column,0.16,13,80,v Triebenfeld,Berlin den 14ten Juny
 38,2899,run,held,short_line+column,0.26,21,80,Berlin den 14ten Juny,1808.
-38,2900,break,held,short_line,0.06,5,80,1808.,In daß Land muß was großes los sein die Rußischen Papiere sind d. 8ten
+38,2900,break,held,short_line,0.06,5,80,1808.,In Rußland muß was großes los sein die Rußischen Papiere sind d. 8ten 
 39,2907,break,high,short_line+column,0.03,2,77,39,Durchlauchtigster Fürst
 39,2908,break,high,short_line+column,0.3,23,77,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
 39,2909,break,high,short_line,0.34,26,77,Gnädigster Fürst und Herr!,Diesen Augenblick retournire ich von W: wo ich alles nach Wunsch abgem
@@ -653,12 +653,12 @@
 45,3476,run,held,rubric+short_line,0.14,6,43,Kontop,d. 18ten Febr.
 46,3481,break,high,short_line+column,0.04,2,52,46,Mein Theuerste Freund!
 46,3482,break,high,short_line,0.42,22,52,Mein Theuerste Freund!,Das Schreiben des Fürsten von Hohenlohe durchlaucht welches Sie
-46,3486,break,high,short_line,0.42,22,52,Kontop in Sie gezogen.,desto schlimme wird es uns mit der adtatorten sehr geschehen
-46,3496,break,high,short_line,0.58,30,52,Anstalt zur lang Zahlung mehr.,Nach disen Gesetz bey auch so mit Zinsen erschwert
-46,3504,break,high,short_line,0.57,20,35,hundert pct. kosten.,Ich bedaure Sie recht sehr u. recht herzlich bey Ihnen
-46,3507,break,high,short_line,0.43,15,35,tricanten kann.,Meines Wildbach für Willhelm ich[?] es[?] [a?]
-46,3511,break,held,short_line,0.11,4,35,Ihre,Ganz ergebensten diener u Freund
-46,3513,break,held,short_line+column,0.2,7,35,Amelang,Berl[in]. d 2 Marz 1809
+46,3486,break,high,short_line,0.46,24,52,Contopp an Sie gegangen.,desto schlimmer wird es uns mit der adtatorten[?] Sache gehen
+46,3496,break,high,short_line,0.65,34,52,Anstalt zur baaren Zahlung machen.,Nach disen Gesetz können auch so viel Zinsen verschrieben
+46,3504,break,high,short_line,0.56,20,36,hundert pct. kosten.,Ich bedaure Sie recht sehr u. recht herzlich daß Ihre
+46,3507,break,high,short_line,0.42,15,36,tricanten kann.,Meines Wildbrets für Willhelm ob Sie mal[?]
+46,3511,break,held,short_line,0.08,3,36,Ihr,Ganz ergebensten diener u Freund
+46,3513,break,held,short_line+column,0.2,7,36,Amelang,Berl[in]. d 2 Marz 1809
 47,3517,break,high,short_line+column,0.03,2,63,47,Wohlgeborner Herr
 47,3518,break,high,short_line+column,0.27,17,63,Wohlgeborner Herr,Insonders hochgeehrter Herr Hoffrath!
 47,3519,break,high,short_line,0.59,37,63,Insonders hochgeehrter Herr Hoffrath!,Ich habe dieser Tage den Justiz Bürgermeister Hawich und dem Inspector
@@ -1595,13 +1595,13 @@
 113,8700,run,held,short_line+column,0.48,20,42,Berlin den 23ten May,1801
 114,8704,break,high,short_line+column,0.08,3,37,114,Hochwohlgebohrner Herr
 114,8705,run,review,short_line,0.59,22,37,Hochwohlgebohrner Herr,Gnädigster Herr Krieges Rath!
-114,8716,run,review,short_line,0.62,23,37,"digete würde, so drücke","Würd es aber nun bald abgemacht, da¬"
-114,8723,break,high,short_line,0.16,6,37,hätte.,"Mit meinem Sache, steht es nicht gut."
-114,8731,break,high,short_line,0.37,13,35,rück erwarte.,binnen einigen Tagen muß alleinl.
+114,8716,run,review,short_line,0.7,26,37,digsten Fürsten so drücken,"Wär es aber nur bald abgemacht, da¬"
+114,8723,break,high,short_line,0.19,7,37,hatten.,"Mit meiner Sache, steht es nicht gut."
+114,8731,break,high,short_line,0.37,13,35,rück erwarte.,binnen einigen Tagen muß alles ab¬
 114,8746,break,held,short_line+column,0.51,18,35,Ew Hochwohlgebohrn,unterthänigen Knecht
 114,8747,break,high,short_line+column,0.57,20,35,unterthänigen Knecht,Frig[?]
-114,8748,break,held,short_line+column,0.2,7,35,Frig[?],Berlin
-114,8749,run,held,rubric+short_line,0.17,6,35,Berlin,d. 2ten May
+114,8748,break,held,short_line+column,0.2,7,35,Frig[?],[illegible]
+114,8749,run,held,rubric+short_line,0.31,11,35,[illegible],d. 2ten May
 115,8754,break,high,short_line+column,0.05,3,61,115,Durchlauchtigster Fürst
 115,8755,break,high,short_line+column,0.38,23,61,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
 115,8756,run,review,short_line,0.41,25,61,Gnädigster Fürst und Herr,Se eben ſchickt mein Pächter aus Schweinern herein und bittet mich dri
@@ -1854,9 +1854,9 @@
 137,10135,break,held,short_line,0.27,13,48,v Triebenfeld,Frankfurth a.d. O[der] d 21ten Juny
 138,10140,break,high,short_line+column,0.07,3,42,138,Durchlauchtigſter Fürſt
 138,10141,break,high,short_line+column,0.54,23,42,Durchlauchtigſter Fürſt,Gnädigster Fürst u Herr!
-138,10142,break,high,short_line,0.56,24,42,Gnädigster Fürst u Herr!,In der v. Broniewskische taht ist der nochmahligen
-138,10147,break,high,short_line,0.54,23,42,ersehen geruhen werden.,Ich ſaunte nicht noch einmahl alles Angeschrey
-138,10162,break,high,rubric,0.89,24,27,Ehrpfängt u. Ergebenheit,E. Hochfürſtlichen Durchlaucht
+138,10142,break,high,short_line,0.56,24,42,Gnädigster Fürst u Herr!,In der v. Broniewskische Sach ist der nochmahlige
+138,10147,break,high,short_line,0.54,23,42,ersehen geruhen werden.,Ich säumte nicht noch einmahl alles anzuspann[en]
+138,10162,break,high,rubric,0.89,24,27,Ehrfurcht u. Ergebenheit,E. Hochfürſtlichen Durchlaucht
 138,10165,break,held,short_line,0.26,7,27,Amelang,Ber[lin] d. 3. July 1804
 139,10169,break,high,short_line+column,0.05,3,62,139,Durchlauchtigster Fürst
 139,10170,break,high,short_line+column,0.37,23,62,Durchlauchtigster Fürst,Gnädigster Herr!
@@ -2105,14 +2105,14 @@
 160,11399,break,high,short_line+column,0.38,22,58,treu gehorsamer Diener,v Triebenfeld
 160,11400,break,held,short_line+column,0.22,13,58,v Triebenfeld,Berlin d 2t Februar
 160,11401,run,held,short_line+column,0.33,19,58,Berlin d 2t Februar,1805
-161,11405,break,high,short_line+column,0.06,3,47,161,Durchlauchtigſter Fürſt!
-161,11406,break,high,salutation+short_line,0.51,24,47,Durchlauchtigſter Fürſt!,Gnädigster Fürst und Herr!
-161,11407,break,high,short_line,0.55,26,47,Gnädigster Fürst und Herr!,Ew. Hochfürstl. Durchlaucht gnädiges Schreiben von 3. fl.
-161,11411,break,high,rubric,0.91,43,47,"vorlegen können u er war sehr erfreuet, daß",E. Hochfürſtl. Durchlaucht mit ſeiner Bemühung
-161,11434,break,high,short_line,0.51,22,43,laucht erhalten mögen.,Ich erſterbe mit Ehrfurcht
-161,11435,break,high,rubric+short_line,0.6,26,43,Ich erſterbe mit Ehrfurcht,E. Hochfürstl. Durchlaucht
-161,11437,break,high,short_line+column,0.51,22,43,unterthänigſter diener,Amelang
-161,11438,break,held,short_line+column,0.16,7,43,Amelang,Berlin d. 9. Feb 1805
+161,11405,break,high,short_line+column,0.06,3,48,161,Durchlauchtigſter Fürſt!
+161,11406,break,high,salutation+short_line,0.5,24,48,Durchlauchtigſter Fürſt!,Gnädigster Fürst und Herr!
+161,11407,break,high,short_line,0.54,26,48,Gnädigster Fürst und Herr!,Ew. Hochfürstl. Durchlaucht gnädiges Schreiben vom 3. Fb.
+161,11411,break,high,rubric,0.9,43,48,"vorlegen können u er war sehr erfreuet, daß",E. Hochfürſtl. Durchlaucht mit ſeiner Bemühung
+161,11434,break,high,short_line,0.5,21,42,laucht erhalten möge.,Ich erſterbe mit Ehrfurcht
+161,11435,break,high,rubric+short_line,0.62,26,42,Ich erſterbe mit Ehrfurcht,E. Hochfürstl. Durchlaucht
+161,11437,break,high,short_line+column,0.52,22,42,unterthänigſter diener,Amelang
+161,11438,break,held,short_line+column,0.17,7,42,Amelang,Berlin d. 9. Feb 1805
 162,11442,break,high,short_line+column,0.05,3,57,162,Durchlauchtigster Fürst
 162,11443,break,high,short_line+column,0.4,23,57,Durchlauchtigster Fürst,Gnädigster Herr!
 162,11444,break,high,short_line,0.28,16,57,Gnädigster Herr!,Ein seit 14 Tagen an alle hiesige Kammern erlaßener Befehl des
@@ -2956,18 +2956,19 @@
 216,15664,break,held,short_line+column,0.43,13,30,v Triebenfeld,Blizanow
 216,15665,run,held,short_line+column,0.27,8,30,Blizanow,d 29ten July 1811.
 216,15666,break,held,short_line,0.6,18,30,d 29ten July 1811.,den Bothen laßen Euer Durchlaucht
-217,15673,break,high,short_line+column,0.07,3,44,217,Hochwohlgebohrner Herr
-217,15674,run,review,short_line,0.49,22,44,Hochwohlgebohrner Herr,Insonders Hochzuehrender Herr Lieutenant!
-217,15681,break,high,short_line,0.63,28,44,gegenwärtigen zu belästigen.,"daß ich Schleßen und Brau verlassen müßen,"
+217,15673,break,high,short_line+column,0.07,3,45,217,Hochwohlgebohrner Herr
+217,15674,run,review,short_line,0.49,22,45,Hochwohlgebohrner Herr,Insonders Hochzuehrender Herr Lieutenant!
+217,15681,break,high,short_line,0.62,28,45,gegenwärtigen zu belästigen.,"daß ich Schlesien und Breslau verlassen müßen,"
 217,15703,break,high,short_line,0.23,10,44,zu machen.,"Der hiesige Franzosische Gesante, bei dem voriges"
-217,15726,break,high,short_line,0.17,7,42,könten.,Wie werde die Wohltaten vergeßen so ich durch
+217,15726,break,high,short_line,0.17,7,42,könten.,Nie werde die Wohltaten vergeßen so ich durch
 217,15729,break,high,short_line,0.62,26,42,kann und wird nie sterben.,Ist denn noch keine Sententz aus den ersten
-217,15736,break,high,short_line,0.5,21,42,triebonal besagt hat?,Neues wolle Ihnen gerne mit fielen allein
-217,15752,break,held,short_line,0.63,19,30,Ew Hochwohlgebohren,gantz gehorsamtreuer Sud[?] a[?] dien
+217,15736,break,high,short_line,0.5,21,42,triebunal besagt hat?,Neues wolte Ihnen gerne mit teilen allein
+217,15752,break,held,short_line,0.63,19,30,Ew Hochwohlgebohren,gantz gehorsamtreuer Frd[?] u Dien[er]
 217,15754,break,held,short_line+column,0.27,8,30,v Sanitz,Berlin
-217,15755,run,held,rubric+short_line,0.2,6,30,Berlin,g. 15ten August
-217,15757,run,held,short_line+column,0.13,4,30,1811,Stalauer Str:
-217,15758,run,held,short_line,0.43,13,30,Stalauer Str:,Nr 13
+217,15755,run,held,short_line+column,0.2,6,30,Berlin,d: 15ten August
+217,15756,run,held,short_line+column,0.5,15,30,d: 15ten August,1811
+217,15757,run,held,short_line+column,0.13,4,30,1811,Stralauer Str:
+217,15758,run,held,short_line,0.47,14,30,Stralauer Str:,Nr 13
 218,15762,break,high,short_line+column,0.04,3,68,218,Durchlauchtigſter Fürſt
 218,15763,break,high,short_line+column,0.34,23,68,Durchlauchtigſter Fürſt,Gnädigſter Fürſt und Herr!
 218,15764,break,high,short_line,0.38,26,68,Gnädigſter Fürſt und Herr!,"Was hier in Ewr Durchlaucht Güter gethan, und in der Folge zu erwarten"
@@ -3906,14 +3907,14 @@
 295,21010,break,held,short_line+column,0.27,13,49,v Triebenfeld,Posen
 295,21011,run,held,short_line+column,0.1,5,49,Posen,den 17ten Novbr.
 295,21012,run,held,short_line,0.33,16,49,den 17ten Novbr.,1815
-296,21016,run,review,short_line,0.15,3,20,296,Berlin den 8. Xbr.
-296,21018,run,review,short_line,0.2,4,20,1815,verehrtesten Freund
-296,21033,break,high,short_line,0.24,5,20,bald.,Cosmar
-296,21034,break,high,short_line+column,0.29,6,20,Cosmar,ist in er¬
-296,21036,break,high,short_line+column,0.63,13,20,ei[?] Instanz,eines un¬
-296,21038,run,review,short_line,0.44,9,20,redlichen,verfahrens über¬
-296,21043,break,high,short_line,0.68,14,20,vormundschaft.,Dein
-296,21044,run,review,short_line,0.2,4,20,Dein,treu geh. diener
+296,21016,run,review,short_line,0.14,3,21,296,Berlin den 8. Xbr.
+296,21018,run,review,short_line,0.19,4,21,1815,verehrtester Freund
+296,21033,break,high,short_line,0.24,5,21,bald.,Cosmar
+296,21034,break,high,short_line+column,0.29,6,21,Cosmar,ist in er¬
+296,21036,break,high,short_line+column,0.57,12,21,ster Instanz,eines un¬
+296,21038,run,review,short_line,0.43,9,21,redlichen,verfahrens über¬
+296,21043,break,high,short_line,0.67,14,21,vormundschaft.,Dein
+296,21044,run,review,short_line,0.19,4,21,Dein,treu geh. diener
 296,21056,break,high,short_line+column,0.15,4,27,dein,tr[eu]. geh.
 296,21057,break,high,short_line,0.44,12,27,tr[eu]. geh.,Grevenitz
 296,21058,break,high,short_line+column,0.33,9,27,Grevenitz,8 Xbr. 1815.
@@ -4252,5 +4253,4 @@
 280,19943,break,held,hand,0,0,0,Diener v Triebenfeld,Wien den 21ten Merz
 280,19944,run,held,hand,0,0,0,Wien den 21ten Merz,1815
 299,21349,run,held,hand,0,0,0,d. 16ten Januar,1816.
-217,15756,run,held,hand,0,0,0,g. 15ten August,1811
 125,9179,run,held,hand,0,0,0,Durchlaucht nicht unlieb sein,v Triebenfeld

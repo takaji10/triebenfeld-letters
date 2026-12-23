@@ -5245,9 +5245,9 @@
   "page": 2,
   "page_id": "0231_a1",
   "scan": "Oe_1_Bu_9454_0231_a1-L114_02.jpg",
-  "line": 8735,
-  "doc_line": 32,
-  "context": "und die Jaunke[?] bald zurük bekommen"
+  "line": 8728,
+  "doc_line": 25,
+  "context": "habe ich in Brieg angefragt[?], wo ich noch"
  },
  {
   "uid": "oe1bu9454-114",
@@ -5717,7 +5717,7 @@
   "scan": "Oe_1_Bu_9454_0270_a-L138_01.jpg",
   "line": 10153,
   "doc_line": 15,
-  "context": "minirt[?], u darauf ist nach der angesetzten Ver¬"
+  "context": "minirt[?], u darnächst ist nach der angesetzten Ver¬"
  },
  {
   "uid": "oe1bu9454-140",
@@ -5897,7 +5897,7 @@
   "scan": "Oe_1_Bu_9454_0304_a2-L161_01.jpg",
   "line": 11414,
   "doc_line": 11,
-  "context": "Nachricht an der ledighe Courtoir[?] bereits erfolgt."
+  "context": "Nachricht an das Ledigsche[?] Comtoir bereits erfolgt."
  },
  {
   "uid": "oe1bu9454-162",
@@ -6178,6 +6178,16 @@
   "line": 12414,
   "doc_line": 10,
   "context": "die Girard und Haugk[?], und stünden Sr. durchlaucht"
+ },
+ {
+  "uid": "oe1bu9454-176",
+  "marker": "[?]",
+  "page": 2,
+  "page_id": "0329_a1",
+  "scan": "Oe_1_Bu_9454_0329_a1-L176_02.jpg",
+  "line": 12453,
+  "doc_line": 24,
+  "context": "Kirchberg erheliche[?] Masregeln, die ſich auf"
  },
  {
   "uid": "oe1bu14526-9",
@@ -6801,13 +6811,13 @@
  },
  {
   "uid": "oe1bu9454-38",
-  "marker": "[?]",
+  "marker": "[en?]",
   "page": 1,
   "page_id": "0071_b",
   "scan": "Oe_1_Bu_9454_0071_b-L38_01.jpg",
-  "line": 2877,
-  "doc_line": 13,
-  "context": "der Wirthshaus wären wegen der Defrahirung der Militärischen Execution auch an 2003[?] rt zu"
+  "line": 2872,
+  "doc_line": 8,
+  "context": "3000 rt. mußte ich durch Hülfe dH. M v Zastrow borgen, mann gab Papiere wir müsten Courant schreib[en?]"
  },
  {
   "uid": "oe1bu9454-39",
@@ -6935,9 +6945,19 @@
   "page": 1,
   "page_id": "0087_b",
   "scan": "Oe_1_Bu_9454_0087_b-L46_01.jpg",
-  "line": 3491,
-  "doc_line": 12,
-  "context": "Geldt wenn die Valuta auch in Staats Kagis[?] gezahlt ist"
+  "line": 3486,
+  "doc_line": 7,
+  "context": "desto schlimmer wird es uns mit der adtatorten[?] Sache gehen"
+ },
+ {
+  "uid": "oe1bu9454-46",
+  "marker": "[?]",
+  "page": 2,
+  "page_id": "0088_a1",
+  "scan": "Oe_1_Bu_9454_0088_a1-L46_02.jpg",
+  "line": 3505,
+  "doc_line": 25,
+  "context": "Vermittelung[?]. Wie das er mit der Watten lasse izt aus"
  },
  {
   "uid": "oe1bu9454-46",
@@ -6947,27 +6967,7 @@
   "scan": "Oe_1_Bu_9454_0088_a1-L46_02.jpg",
   "line": 3507,
   "doc_line": 27,
-  "context": "Meines Wildbach für Willhelm ich[?] es[?] [a?]"
- },
- {
-  "uid": "oe1bu9454-46",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0088_a1",
-  "scan": "Oe_1_Bu_9454_0088_a1-L46_02.jpg",
-  "line": 3507,
-  "doc_line": 27,
-  "context": "Meines Wildbach für Willhelm ich[?] es[?] [a?]"
- },
- {
-  "uid": "oe1bu9454-46",
-  "marker": "[a?]",
-  "page": 2,
-  "page_id": "0088_a1",
-  "scan": "Oe_1_Bu_9454_0088_a1-L46_02.jpg",
-  "line": 3507,
-  "doc_line": 27,
-  "context": "Meines Wildbach für Willhelm ich[?] es[?] [a?]"
+  "context": "Meines Wildbrets für Willhelm ob Sie mal[?]"
  },
  {
   "uid": "oe1bu9454-20",
@@ -7782,12 +7782,12 @@
  {
   "uid": "oe1bu9454-217",
   "marker": "[?]",
-  "page": 4,
-  "page_id": "0409_a",
-  "scan": "Oe_1_Bu_9454_0409_a-L217_04.jpg",
-  "line": 15752,
-  "doc_line": 78,
-  "context": "gantz gehorsamtreuer Sud[?] a[?] dien"
+  "page": 2,
+  "page_id": "0408_a1",
+  "scan": "Oe_1_Bu_9454_0408_a1-L217_02.jpg",
+  "line": 15716,
+  "doc_line": 44,
+  "context": "Gegenwärtig bin beschäftigt dieses Übersehen[?]"
  },
  {
   "uid": "oe1bu9454-217",
@@ -7797,7 +7797,7 @@
   "scan": "Oe_1_Bu_9454_0409_a-L217_04.jpg",
   "line": 15752,
   "doc_line": 78,
-  "context": "gantz gehorsamtreuer Sud[?] a[?] dien"
+  "context": "gantz gehorsamtreuer Frd[?] u Dien[er]"
  },
  {
   "uid": "oe1bu9454-218",
@@ -9642,32 +9642,12 @@
  {
   "uid": "oe1bu9454-296",
   "marker": "[?]",
-  "page": 1,
-  "page_id": "0530_b",
-  "scan": "Oe_1_Bu_9454_0530_b-L296_01.jpg",
-  "line": 21026,
-  "doc_line": 12,
-  "context": "soll in Stache[?] sehr krank"
- },
- {
-  "uid": "oe1bu9454-296",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0530_b",
-  "scan": "Oe_1_Bu_9454_0530_b-L296_01.jpg",
-  "line": 21035,
-  "doc_line": 21,
-  "context": "ei[?] Instanz"
- },
- {
-  "uid": "oe1bu9454-296",
-  "marker": "[?]",
   "page": 2,
   "page_id": "0531_b",
   "scan": "Oe_1_Bu_9454_0531_b-L296_02.jpg",
   "line": 21054,
   "doc_line": 39,
-  "context": "es meine eigne Kohler[?]"
+  "context": "es meine eigne Tochter[?]"
  },
  {
   "uid": "oe1bu9454-297",

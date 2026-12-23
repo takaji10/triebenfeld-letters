@@ -1,0 +1,54 @@
+# Oe 1 Bü 9454, letter 161: the English, written again in the working session on 2026-12-23 from the text
+# corrected against the scans (the scan check).
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 1
+  en: |-
+    161
+
+    Most Serene Prince!
+    Most gracious Prince and Lord!
+
+    Your Most Serene Highness's gracious letter of the 3rd of February arrived here at the very moment when Mr von Triebenfeld was about to depart. I was still able to lay it before him, and he was greatly delighted that
+
+    Your Most Serene Highness had deigned to express gracious satisfaction with his endeavours.
+
+    The payment of the assignation has, according to the report received, already been made to the [uncertain: Ledigsche] office.
+
+    Everything will henceforth depend upon the review of the valuation and upon its being expedited. The principles of the public authorities are moreover so changeable that one cannot count upon them for more than 4 weeks. Three to four months ago the whole business was settled more shortly and with fewer scruples. Now it is otherwise.
+  names:
+  - de: Triebenfeld
+    en: von Triebenfeld
+    kind: person
+  numbers:
+  - '161'
+  - '3'
+  - '4'
+  - '3'
+  - '4'
+- page: 2
+  confidence: high
+  marker_count: 0
+  en: |-
+    Whatever I can contribute toward fulfilling Your Most Serene Highness's wishes is my sacred duty, and I am most thankful to the same for any gracious commissions. Mr von Triebenfeld will, I hope, not refuse me the testimony that I have not been wanting in industry and diligence. Since, however, this is a duty for me, I set no particular value upon it, although I wish that the faithful fulfilment thereof may preserve for me the gracious sentiments of Your Most Serene Highness.
+
+    I remain, until death, with reverence
+    Your Most Serene Highness's
+    most humble servant
+    Amelang
+
+    Berlin, 9 February 1805
+  names:
+  - de: Triebenfeld
+    en: von Triebenfeld
+    kind: person
+  - de: Amelang
+    en: Amelang
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  numbers:
+  - '9'
+  - '1805'

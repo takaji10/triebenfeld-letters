@@ -1,0 +1,112 @@
+# Oe 1 Bü 9454, letter 217: the English, written again in the working session on 2026-12-23 from the text
+# corrected against the scans (the scan check).
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    217
+
+    Right Honourable Sir,
+    Most particularly Honoured Sir Lieutenant!
+
+    I must indeed be ashamed to have left Your Right Honourable's kind letter so long without an answer of thanks; did I not count upon your kind indulgence, I should not now venture anew to burden you with my present one.
+
+    That I have had to leave Silesia and Wrocław, where I lived nearly 49 years, mostly happy and glad, and have chosen Berlin for my residence, in order better to pursue here my most pressing affair, the loss of my fortune, and if possible still to save something, will perhaps not be unknown to you. But the prospects in this are as yet not very clear, and even my old former lawyer in Poznań, Mr Weltzer, who is now likewise staying here, and who believes he knows the Polish law, has little hope. The Foreign Department has applied on my behalf to the court of Dresden, but this court too, though it will indeed have it that the previously paid
+  names:
+  - de: Schlesien
+    en: Silesia
+    kind: place
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Posen
+    en: Poznań
+    kind: place
+  - de: Hl. Weltzer
+    en: Mr Weltzer
+    kind: person
+  - de: Dresdner
+    en: Dresden
+    kind: place
+  numbers:
+  - '217'
+  - '49'
+- page: 2
+  confidence: medium
+  marker_count: 1
+  en: |-
+    debts may be sought after, yet as concerns the estates themselves it seeks, although there is no official order of the Emperor for this, to excuse the Polish judges of that time, and to make the articles of the Peace of Tilsit, however much they be for me and in this, not applicable to it.
+
+    The French envoy here, whom I saw last year during my stay here, gives me hope in this manner: that if there is no express Imperial order for this, and if I could give him this officially, he would take my part. Finally I have it from the Saxon court itself, which says that Dąbska petitioned the Emperor in Dresden for the restitution of the estates; that His Imperial Majesty merely sent her petition to the Polish government of that time. Thereupon the Polish commissioners ordered that the estates be given back to Dąbska. At present I am busy having this [uncertain: looked over], and shall see how far
+  names:
+  - de: Franzosische Gesante
+    en: French envoy
+    kind: other
+  - de: Sächsischen Hofe
+    en: Saxon court
+    kind: other
+  - de: Dąbska
+    en: Dąbska
+    kind: person
+  - de: dresden
+    en: Dresden
+    kind: place
+  numbers: []
+- page: 3
+  confidence: high
+  marker_count: 0
+  en: |-
+    the French envoy here will take up these matters; nor shall I fail to give your Right Honourable notice of it at once, so that His Most Serene Highness, to whose grace I beg to be commended, might perhaps likewise make use of it.
+
+    I shall never forget the benefactions I received through this Prince; my attachment can and never will die!
+
+    Has then still no sentence come out from the first Tribunal concerning the Prince's Trąbczyn estates? Would your Right Honourable have the goodness to let me know, 1) if possible in copy, what the justice of the peace judged, and 2) what the sentence of the tribunal has stated?
+
+    I would gladly share news with you, only what is given out here for certain on one day is doubted the next, and on the third a second, often contradictory,
+  names:
+  - de: Französische hiesige Gesante
+    en: French envoy here
+    kind: other
+  - de: 'Se: Hochfürstlich Durchlaucht'
+    en: His Most Serene Highness
+    kind: person
+  - de: Trąbczyner
+    en: Trąbczyn
+    kind: place
+  numbers:
+  - '1'
+  - '2'
+- page: 4
+  confidence: medium
+  marker_count: 1
+  en: |-
+    displaces the first. So much, however, does seem to shine out of it all, that an early outbreak of war in the North is presumed. If things cleared up in the West, it would burn in the North; here, I believe, is the lightning conductor. In expectation of a kind reply, and begging pardon for my negligence, I remain in the most perfect esteem, lifelong, your Right Honourable's
+    wholly obedient and faithful [uncertain: friend] and servant
+    v Sanitz
+
+    Berlin,
+    the 15th of August
+    1811
+    Stralauer Str:
+    No. 13
+  names:
+  - de: Norden
+    en: the North
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: v Sanitz
+    en: v Sanitz
+    kind: person
+  - de: 'Stralauer Str:'
+    en: Stralauer Str.
+    kind: place
+  numbers:
+  - '15'
+  - '1811'
+  - '13'

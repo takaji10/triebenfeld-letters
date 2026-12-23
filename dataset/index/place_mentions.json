@@ -8815,7 +8815,6 @@
    "oe1bu9454-110",
    "oe1bu9454-111",
    "oe1bu9454-113",
-   "oe1bu9454-114",
    "oe1bu9454-122",
    "oe1bu9454-129",
    "oe1bu9454-130",
@@ -9902,15 +9901,6 @@
     "scan": "Oe_1_Bu_14525_0070_a1-L17_10.jpg",
     "line": 2158,
     "doc_line": 181
-   },
-   {
-    "uid": "oe1bu9454-114",
-    "surface": "Berlin",
-    "page": 2,
-    "page_id": "0231_a1",
-    "scan": "Oe_1_Bu_9454_0231_a1-L114_02.jpg",
-    "line": 8748,
-    "doc_line": 45
    },
    {
     "uid": "oe1bu14525-7",
@@ -11693,6 +11683,15 @@
     "scan": "Oe_1_Bu_9454_0158_a-L74d_01.jpg",
     "line": 6275,
     "doc_line": 25
+   },
+   {
+    "uid": "oe1bu9454-217",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0407_b",
+    "scan": "Oe_1_Bu_9454_0407_b-L217_01.jpg",
+    "line": 15683,
+    "doc_line": 12
    },
    {
     "uid": "oe1bu9454-217",
@@ -18740,7 +18739,7 @@
  {
   "entity": "breslau",
   "display": "Wrocław (Breslau)",
-  "count": 266,
+  "count": 267,
   "documents": [
    "app5371057-1",
    "app539680545-4",
@@ -18853,6 +18852,7 @@
    "oe1bu9454-21",
    "oe1bu9454-210",
    "oe1bu9454-213",
+   "oe1bu9454-217",
    "oe1bu9454-22",
    "oe1bu9454-221",
    "oe1bu9454-222",
@@ -20988,6 +20988,15 @@
     "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
     "line": 6149,
     "doc_line": 33
+   },
+   {
+    "uid": "oe1bu9454-217",
+    "surface": "Breslau",
+    "page": 1,
+    "page_id": "0407_b",
+    "scan": "Oe_1_Bu_9454_0407_b-L217_01.jpg",
+    "line": 15681,
+    "doc_line": 10
    },
    {
     "uid": "oe1bu9454-221",
@@ -44444,7 +44453,7 @@
    },
    {
     "uid": "oe1bu9454-38",
-    "surface": "Kontop",
+    "surface": "Contop",
     "page": 1,
     "page_id": "0071_b",
     "scan": "Oe_1_Bu_9454_0071_b-L38_01.jpg",
@@ -44525,7 +44534,7 @@
    },
    {
     "uid": "oe1bu9454-46",
-    "surface": "Kontop",
+    "surface": "Contopp",
     "page": 1,
     "page_id": "0087_b",
     "scan": "Oe_1_Bu_9454_0087_b-L46_01.jpg",
@@ -49280,7 +49289,7 @@
  {
   "entity": "dresden",
   "display": "Dresden",
-  "count": 48,
+  "count": 47,
   "documents": [
    "agad1174016-2",
    "agad11740273-1",
@@ -49303,7 +49312,6 @@
    "iiihamdaiiinr12765-15",
    "oe1bu9454-178",
    "oe1bu9454-2",
-   "oe1bu9454-217",
    "oe1bu9454-227",
    "oe1bu9454-237",
    "oe1bu9454-238",
@@ -49544,15 +49552,6 @@
     "doc_line": 250
    },
    {
-    "uid": "oe1bu9454-217",
-    "surface": "Dresden",
-    "page": 1,
-    "page_id": "0407_b",
-    "scan": "Oe_1_Bu_9454_0407_b-L217_01.jpg",
-    "line": 15693,
-    "doc_line": 22
-   },
-   {
     "uid": "oe1bu9454-227",
     "surface": "Dresden",
     "page": 4,
@@ -49755,7 +49754,7 @@
  {
   "entity": "russland",
   "display": "Russland",
-  "count": 46,
+  "count": 47,
   "documents": [
    "app539680669-1",
    "app539680669-2",
@@ -49838,6 +49837,15 @@
     "scan": "Oe_1_Bu_9454_0326_a2-L174_03.jpg",
     "line": 12382,
     "doc_line": 55
+   },
+   {
+    "uid": "oe1bu9454-38",
+    "surface": "Rußland",
+    "page": 1,
+    "page_id": "0071_b",
+    "scan": "Oe_1_Bu_9454_0071_b-L38_01.jpg",
+    "line": 2900,
+    "doc_line": 36
    },
    {
     "uid": "oe1bu9454-38",
@@ -53169,6 +53177,331 @@
   ]
  },
  {
+  "entity": "schlesien",
+  "display": "Schlesien",
+  "count": 32,
+  "documents": [
+   "app539680669-1",
+   "app539680801-2",
+   "iiihamdaiiinr12765-23",
+   "iiihamdaiiinr12765-24",
+   "oe1bu14525-22",
+   "oe1bu14525-7",
+   "oe1bu14526-8",
+   "oe1bu9454-188",
+   "oe1bu9454-189",
+   "oe1bu9454-200",
+   "oe1bu9454-212",
+   "oe1bu9454-213",
+   "oe1bu9454-217",
+   "oe1bu9454-246",
+   "oe1bu9454-26",
+   "oe1bu9454-274",
+   "oe1bu9454-281",
+   "oe1bu9454-41",
+   "oe1bu9454-55",
+   "oe1bu9454-57",
+   "oe1bu9454-58",
+   "oe1bu9454-59",
+   "oe1bu9454-65",
+   "oe1bu9454-74a",
+   "oe1bu9454-74c",
+   "oe1bu9454-74d",
+   "oe1bu9454-97",
+   "oe1u199-1"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-97",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0201_a",
+    "scan": "Oe_1_Bu_9454_0201_a-L97_01.jpg",
+    "line": 7622,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu14525-7",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0018_a2",
+    "scan": "Oe_1_Bu_14525_0018_a2-L7_01.jpg",
+    "line": 665,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu14525-22",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0085_a2",
+    "scan": "Oe_1_Bu_14525_0085_a2-L22_01.jpg",
+    "line": 2650,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1u199-1",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0003_b",
+    "scan": "Oe_1_U_199_0003_b-L1_01.jpg",
+    "line": 7,
+    "doc_line": 5
+   },
+   {
+    "uid": "app539680801-2",
+    "surface": "Schlesien",
+    "page": 2,
+    "page_id": "0040_a",
+    "scan": "APP_53_968_0_801_0040_a-L2_02.jpg",
+    "line": 39,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu14526-8",
+    "surface": "Schlesien",
+    "page": 19,
+    "page_id": "0046_a2",
+    "scan": "Oe_1_Bu_14526_0046_a2-L8_19.jpg",
+    "line": 2406,
+    "doc_line": 607
+   },
+   {
+    "uid": "oe1bu9454-188",
+    "surface": "Schlesien",
+    "page": 3,
+    "page_id": "0355_a2",
+    "scan": "Oe_1_Bu_9454_0355_a2-L188_03.jpg",
+    "line": 13432,
+    "doc_line": 43
+   },
+   {
+    "uid": "oe1bu9454-189",
+    "surface": "Schlesien",
+    "page": 2,
+    "page_id": "0357_a1",
+    "scan": "Oe_1_Bu_9454_0357_a1-L189_02.jpg",
+    "line": 13466,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu9454-26",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0045_a",
+    "scan": "Oe_1_Bu_9454_0045_a-L26_01.jpg",
+    "line": 1749,
+    "doc_line": 16
+   },
+   {
+    "uid": "oe1bu9454-41",
+    "surface": "Schlesien",
+    "page": 3,
+    "page_id": "0076_a2",
+    "scan": "Oe_1_Bu_9454_0076_a2-L41_03.jpg",
+    "line": 3069,
+    "doc_line": 56
+   },
+   {
+    "uid": "oe1bu9454-55",
+    "surface": "Schlesien",
+    "page": 3,
+    "page_id": "0105_a2",
+    "scan": "Oe_1_Bu_9454_0105_a2-L55_03.jpg",
+    "line": 4171,
+    "doc_line": 86
+   },
+   {
+    "uid": "oe1bu9454-55",
+    "surface": "Schlesien",
+    "page": 3,
+    "page_id": "0105_a2",
+    "scan": "Oe_1_Bu_9454_0105_a2-L55_03.jpg",
+    "line": 4174,
+    "doc_line": 89
+   },
+   {
+    "uid": "oe1bu9454-57",
+    "surface": "Schlesien",
+    "page": 2,
+    "page_id": "0109_a1",
+    "scan": "Oe_1_Bu_9454_0109_a1-L57_02.jpg",
+    "line": 4307,
+    "doc_line": 35
+   },
+   {
+    "uid": "oe1bu9454-58",
+    "surface": "Schlesien",
+    "page": 3,
+    "page_id": "0111_a2",
+    "scan": "Oe_1_Bu_9454_0111_a2-L58_03.jpg",
+    "line": 4461,
+    "doc_line": 72
+   },
+   {
+    "uid": "oe1bu9454-59",
+    "surface": "Schlesien",
+    "page": 4,
+    "page_id": "0114_a",
+    "scan": "Oe_1_Bu_9454_0114_a-L59_04.jpg",
+    "line": 4568,
+    "doc_line": 92
+   },
+   {
+    "uid": "oe1bu9454-65",
+    "surface": "Schlesien",
+    "page": 3,
+    "page_id": "0126_a2",
+    "scan": "Oe_1_Bu_9454_0126_a2-L65_03.jpg",
+    "line": 5107,
+    "doc_line": 67
+   },
+   {
+    "uid": "oe1bu9454-200",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0379_a",
+    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
+    "line": 14406,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-212",
+    "surface": "Schlesien",
+    "page": 4,
+    "page_id": "0397_a",
+    "scan": "Oe_1_Bu_9454_0397_a-L212_04.jpg",
+    "line": 15073,
+    "doc_line": 78
+   },
+   {
+    "uid": "oe1bu9454-213",
+    "surface": "Schlesien",
+    "page": 2,
+    "page_id": "0398_a1",
+    "scan": "Oe_1_Bu_9454_0398_a1-L213_02.jpg",
+    "line": 15111,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-74a",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0155_a",
+    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
+    "line": 6121,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-74a",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0155_a",
+    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
+    "line": 6147,
+    "doc_line": 31
+   },
+   {
+    "uid": "oe1bu9454-74c",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0157_a2",
+    "scan": "Oe_1_Bu_9454_0157_a2-L74c_01.jpg",
+    "line": 6247,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-74d",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0158_a",
+    "scan": "Oe_1_Bu_9454_0158_a-L74d_01.jpg",
+    "line": 6282,
+    "doc_line": 32
+   },
+   {
+    "uid": "oe1bu9454-217",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0407_b",
+    "scan": "Oe_1_Bu_9454_0407_b-L217_01.jpg",
+    "line": 15681,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-246",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0456_b",
+    "scan": "Oe_1_Bu_9454_0456_b-L246_01.jpg",
+    "line": 17823,
+    "doc_line": 17
+   },
+   {
+    "uid": "oe1bu9454-281",
+    "surface": "Schlesien",
+    "page": 2,
+    "page_id": "0510_a1",
+    "scan": "Oe_1_Bu_9454_0510_a1-L281_02.jpg",
+    "line": 19990,
+    "doc_line": 41
+   },
+   {
+    "uid": "oe1bu9454-274",
+    "surface": "Schleſien",
+    "page": 2,
+    "page_id": "0500_a1",
+    "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
+    "line": 19543,
+    "doc_line": 32
+   },
+   {
+    "uid": "iiihamdaiiinr12765-23",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0042_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0042_a2-L23_01.jpg",
+    "line": 995,
+    "doc_line": 5
+   },
+   {
+    "uid": "iiihamdaiiinr12765-23",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0042_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0042_a2-L23_01.jpg",
+    "line": 998,
+    "doc_line": 8
+   },
+   {
+    "uid": "iiihamdaiiinr12765-23",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0042_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0042_a2-L23_01.jpg",
+    "line": 1007,
+    "doc_line": 17
+   },
+   {
+    "uid": "iiihamdaiiinr12765-24",
+    "surface": "Schlesien",
+    "page": 1,
+    "page_id": "0044_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0044_a2-L24_01.jpg",
+    "line": 1070,
+    "doc_line": 9
+   },
+   {
+    "uid": "app539680669-1",
+    "surface": "Schlesien",
+    "page": 14,
+    "page_id": "0008_a1",
+    "scan": "APP_53_968_0_669_0008_a1-L1_14.jpg",
+    "line": 192,
+    "doc_line": 177
+   }
+  ]
+ },
+ {
   "entity": "schweinern",
   "display": "Świniary (Schweinern)",
   "count": 32,
@@ -53797,321 +54130,6 @@
     "scan": "III_HA_MdA_III_Nr_12765_0005_a2-L2_01.jpg",
     "line": 73,
     "doc_line": 9
-   }
-  ]
- },
- {
-  "entity": "schlesien",
-  "display": "Schlesien",
-  "count": 31,
-  "documents": [
-   "app539680669-1",
-   "app539680801-2",
-   "iiihamdaiiinr12765-23",
-   "iiihamdaiiinr12765-24",
-   "oe1bu14525-22",
-   "oe1bu14525-7",
-   "oe1bu14526-8",
-   "oe1bu9454-188",
-   "oe1bu9454-189",
-   "oe1bu9454-200",
-   "oe1bu9454-212",
-   "oe1bu9454-213",
-   "oe1bu9454-246",
-   "oe1bu9454-26",
-   "oe1bu9454-274",
-   "oe1bu9454-281",
-   "oe1bu9454-41",
-   "oe1bu9454-55",
-   "oe1bu9454-57",
-   "oe1bu9454-58",
-   "oe1bu9454-59",
-   "oe1bu9454-65",
-   "oe1bu9454-74a",
-   "oe1bu9454-74c",
-   "oe1bu9454-74d",
-   "oe1bu9454-97",
-   "oe1u199-1"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-97",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0201_a",
-    "scan": "Oe_1_Bu_9454_0201_a-L97_01.jpg",
-    "line": 7622,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu14525-7",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0018_a2",
-    "scan": "Oe_1_Bu_14525_0018_a2-L7_01.jpg",
-    "line": 665,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu14525-22",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0085_a2",
-    "scan": "Oe_1_Bu_14525_0085_a2-L22_01.jpg",
-    "line": 2650,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1u199-1",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0003_b",
-    "scan": "Oe_1_U_199_0003_b-L1_01.jpg",
-    "line": 7,
-    "doc_line": 5
-   },
-   {
-    "uid": "app539680801-2",
-    "surface": "Schlesien",
-    "page": 2,
-    "page_id": "0040_a",
-    "scan": "APP_53_968_0_801_0040_a-L2_02.jpg",
-    "line": 39,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu14526-8",
-    "surface": "Schlesien",
-    "page": 19,
-    "page_id": "0046_a2",
-    "scan": "Oe_1_Bu_14526_0046_a2-L8_19.jpg",
-    "line": 2406,
-    "doc_line": 607
-   },
-   {
-    "uid": "oe1bu9454-188",
-    "surface": "Schlesien",
-    "page": 3,
-    "page_id": "0355_a2",
-    "scan": "Oe_1_Bu_9454_0355_a2-L188_03.jpg",
-    "line": 13432,
-    "doc_line": 43
-   },
-   {
-    "uid": "oe1bu9454-189",
-    "surface": "Schlesien",
-    "page": 2,
-    "page_id": "0357_a1",
-    "scan": "Oe_1_Bu_9454_0357_a1-L189_02.jpg",
-    "line": 13466,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu9454-26",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0045_a",
-    "scan": "Oe_1_Bu_9454_0045_a-L26_01.jpg",
-    "line": 1749,
-    "doc_line": 16
-   },
-   {
-    "uid": "oe1bu9454-41",
-    "surface": "Schlesien",
-    "page": 3,
-    "page_id": "0076_a2",
-    "scan": "Oe_1_Bu_9454_0076_a2-L41_03.jpg",
-    "line": 3069,
-    "doc_line": 56
-   },
-   {
-    "uid": "oe1bu9454-55",
-    "surface": "Schlesien",
-    "page": 3,
-    "page_id": "0105_a2",
-    "scan": "Oe_1_Bu_9454_0105_a2-L55_03.jpg",
-    "line": 4171,
-    "doc_line": 86
-   },
-   {
-    "uid": "oe1bu9454-55",
-    "surface": "Schlesien",
-    "page": 3,
-    "page_id": "0105_a2",
-    "scan": "Oe_1_Bu_9454_0105_a2-L55_03.jpg",
-    "line": 4174,
-    "doc_line": 89
-   },
-   {
-    "uid": "oe1bu9454-57",
-    "surface": "Schlesien",
-    "page": 2,
-    "page_id": "0109_a1",
-    "scan": "Oe_1_Bu_9454_0109_a1-L57_02.jpg",
-    "line": 4307,
-    "doc_line": 35
-   },
-   {
-    "uid": "oe1bu9454-58",
-    "surface": "Schlesien",
-    "page": 3,
-    "page_id": "0111_a2",
-    "scan": "Oe_1_Bu_9454_0111_a2-L58_03.jpg",
-    "line": 4461,
-    "doc_line": 72
-   },
-   {
-    "uid": "oe1bu9454-59",
-    "surface": "Schlesien",
-    "page": 4,
-    "page_id": "0114_a",
-    "scan": "Oe_1_Bu_9454_0114_a-L59_04.jpg",
-    "line": 4568,
-    "doc_line": 92
-   },
-   {
-    "uid": "oe1bu9454-65",
-    "surface": "Schlesien",
-    "page": 3,
-    "page_id": "0126_a2",
-    "scan": "Oe_1_Bu_9454_0126_a2-L65_03.jpg",
-    "line": 5107,
-    "doc_line": 67
-   },
-   {
-    "uid": "oe1bu9454-200",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0379_a",
-    "scan": "Oe_1_Bu_9454_0379_a-L200_01.jpg",
-    "line": 14406,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-212",
-    "surface": "Schlesien",
-    "page": 4,
-    "page_id": "0397_a",
-    "scan": "Oe_1_Bu_9454_0397_a-L212_04.jpg",
-    "line": 15073,
-    "doc_line": 78
-   },
-   {
-    "uid": "oe1bu9454-213",
-    "surface": "Schlesien",
-    "page": 2,
-    "page_id": "0398_a1",
-    "scan": "Oe_1_Bu_9454_0398_a1-L213_02.jpg",
-    "line": 15111,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-74a",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0155_a",
-    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
-    "line": 6121,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-74a",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0155_a",
-    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
-    "line": 6147,
-    "doc_line": 31
-   },
-   {
-    "uid": "oe1bu9454-74c",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0157_a2",
-    "scan": "Oe_1_Bu_9454_0157_a2-L74c_01.jpg",
-    "line": 6247,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-74d",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0158_a",
-    "scan": "Oe_1_Bu_9454_0158_a-L74d_01.jpg",
-    "line": 6282,
-    "doc_line": 32
-   },
-   {
-    "uid": "oe1bu9454-246",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0456_b",
-    "scan": "Oe_1_Bu_9454_0456_b-L246_01.jpg",
-    "line": 17823,
-    "doc_line": 17
-   },
-   {
-    "uid": "oe1bu9454-281",
-    "surface": "Schlesien",
-    "page": 2,
-    "page_id": "0510_a1",
-    "scan": "Oe_1_Bu_9454_0510_a1-L281_02.jpg",
-    "line": 19990,
-    "doc_line": 41
-   },
-   {
-    "uid": "oe1bu9454-274",
-    "surface": "Schleſien",
-    "page": 2,
-    "page_id": "0500_a1",
-    "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
-    "line": 19543,
-    "doc_line": 32
-   },
-   {
-    "uid": "iiihamdaiiinr12765-23",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0042_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0042_a2-L23_01.jpg",
-    "line": 995,
-    "doc_line": 5
-   },
-   {
-    "uid": "iiihamdaiiinr12765-23",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0042_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0042_a2-L23_01.jpg",
-    "line": 998,
-    "doc_line": 8
-   },
-   {
-    "uid": "iiihamdaiiinr12765-23",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0042_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0042_a2-L23_01.jpg",
-    "line": 1007,
-    "doc_line": 17
-   },
-   {
-    "uid": "iiihamdaiiinr12765-24",
-    "surface": "Schlesien",
-    "page": 1,
-    "page_id": "0044_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0044_a2-L24_01.jpg",
-    "line": 1070,
-    "doc_line": 9
-   },
-   {
-    "uid": "app539680669-1",
-    "surface": "Schlesien",
-    "page": 14,
-    "page_id": "0008_a1",
-    "scan": "APP_53_968_0_669_0008_a1-L1_14.jpg",
-    "line": 192,
-    "doc_line": 177
    }
   ]
  },
@@ -56765,6 +56783,250 @@
   ]
  },
  {
+  "entity": "brieg",
+  "display": "Brzeg (Brieg)",
+  "count": 24,
+  "documents": [
+   "iharep162nr295-3",
+   "oe1bu9454-114",
+   "oe1bu9454-14",
+   "oe1bu9454-220",
+   "oe1bu9454-238",
+   "oe1bu9454-245",
+   "oe1bu9454-259",
+   "oe1bu9454-260",
+   "oe1bu9454-263",
+   "oe1bu9454-267",
+   "oe1bu9454-268",
+   "oe1bu9454-273",
+   "oe1bu9454-276",
+   "oe1bu9454-278",
+   "oe1bu9454-289",
+   "oe1bu9454-29",
+   "oe1bu9454-303",
+   "oe1bu9454-55",
+   "oe1bu9454-6"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-114",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0231_a1",
+    "scan": "Oe_1_Bu_9454_0231_a1-L114_02.jpg",
+    "line": 8728,
+    "doc_line": 25
+   },
+   {
+    "uid": "iharep162nr295-3",
+    "surface": "Brieg",
+    "page": 3,
+    "page_id": "0010_a",
+    "scan": "I_HA_Rep_162_Nr_295_0010_a-L3_03.jpg",
+    "line": 242,
+    "doc_line": 55
+   },
+   {
+    "uid": "oe1bu9454-29",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0051_b",
+    "scan": "Oe_1_Bu_9454_0051_b-L29_01.jpg",
+    "line": 1953,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-55",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0104_b",
+    "scan": "Oe_1_Bu_9454_0104_b-L55_01.jpg",
+    "line": 4107,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Brieg",
+    "page": 3,
+    "page_id": "0413_a2",
+    "scan": "Oe_1_Bu_9454_0413_a2-L220_03.jpg",
+    "line": 15946,
+    "doc_line": 55
+   },
+   {
+    "uid": "oe1bu9454-238",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0446_a1",
+    "scan": "Oe_1_Bu_9454_0446_a1-L238_02.jpg",
+    "line": 17365,
+    "doc_line": 47
+   },
+   {
+    "uid": "oe1bu9454-245",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0456_a",
+    "scan": "Oe_1_Bu_9454_0456_a-L245_02.jpg",
+    "line": 17796,
+    "doc_line": 91
+   },
+   {
+    "uid": "oe1bu9454-259",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0473_b",
+    "scan": "Oe_1_Bu_9454_0473_b-L259_01.jpg",
+    "line": 18453,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-260",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0474_b",
+    "scan": "Oe_1_Bu_9454_0474_b-L260_01.jpg",
+    "line": 18502,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-260",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0475_a1",
+    "scan": "Oe_1_Bu_9454_0475_a1-L260_02.jpg",
+    "line": 18547,
+    "doc_line": 52
+   },
+   {
+    "uid": "oe1bu9454-263",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0480_b",
+    "scan": "Oe_1_Bu_9454_0480_b-L263_01.jpg",
+    "line": 18733,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu9454-263",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0480_b",
+    "scan": "Oe_1_Bu_9454_0480_b-L263_01.jpg",
+    "line": 18739,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-267",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0486_a2",
+    "scan": "Oe_1_Bu_9454_0486_a2-L267_01.jpg",
+    "line": 18988,
+    "doc_line": 9
+   },
+   {
+    "uid": "oe1bu9454-267",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0487_a1",
+    "scan": "Oe_1_Bu_9454_0487_a1-L267_02.jpg",
+    "line": 19013,
+    "doc_line": 33
+   },
+   {
+    "uid": "oe1bu9454-268",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0487_a2",
+    "scan": "Oe_1_Bu_9454_0487_a2-L268_01.jpg",
+    "line": 19030,
+    "doc_line": 9
+   },
+   {
+    "uid": "oe1bu9454-268",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0488_a1",
+    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
+    "line": 19068,
+    "doc_line": 46
+   },
+   {
+    "uid": "oe1bu9454-273",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0498_a1",
+    "scan": "Oe_1_Bu_9454_0498_a1-L273_02.jpg",
+    "line": 19423,
+    "doc_line": 32
+   },
+   {
+    "uid": "oe1bu9454-14",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0022_a",
+    "scan": "Oe_1_Bu_9454_0022_a-L14_01.jpg",
+    "line": 791,
+    "doc_line": 29
+   },
+   {
+    "uid": "oe1bu9454-276",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0502_b",
+    "scan": "Oe_1_Bu_9454_0502_b-L276_01.jpg",
+    "line": 19632,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-276",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0502_b",
+    "scan": "Oe_1_Bu_9454_0502_b-L276_01.jpg",
+    "line": 19637,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-278",
+    "surface": "Brieg",
+    "page": 3,
+    "page_id": "0505_a2",
+    "scan": "Oe_1_Bu_9454_0505_a2-L278_03.jpg",
+    "line": 19816,
+    "doc_line": 60
+   },
+   {
+    "uid": "oe1bu9454-289",
+    "surface": "Brieg",
+    "page": 1,
+    "page_id": "0522_b",
+    "scan": "Oe_1_Bu_9454_0522_b-L289_01.jpg",
+    "line": 20639,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-6",
+    "surface": "Brieg",
+    "page": 2,
+    "page_id": "0011_a1",
+    "scan": "Oe_1_Bu_9454_0011_a1-L6_02.jpg",
+    "line": 423,
+    "doc_line": 25
+   },
+   {
+    "uid": "oe1bu9454-303",
+    "surface": "Brieg",
+    "page": 7,
+    "page_id": "0545_a2",
+    "scan": "Oe_1_Bu_9454_0545_a2-L303_07.jpg",
+    "line": 21634,
+    "doc_line": 110
+   }
+  ]
+ },
+ {
   "entity": "smilowice",
   "display": "Smiłowice",
   "count": 23,
@@ -57222,240 +57484,6 @@
     "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
     "line": 140,
     "doc_line": 31
-   }
-  ]
- },
- {
-  "entity": "brieg",
-  "display": "Brzeg (Brieg)",
-  "count": 23,
-  "documents": [
-   "iharep162nr295-3",
-   "oe1bu9454-14",
-   "oe1bu9454-220",
-   "oe1bu9454-238",
-   "oe1bu9454-245",
-   "oe1bu9454-259",
-   "oe1bu9454-260",
-   "oe1bu9454-263",
-   "oe1bu9454-267",
-   "oe1bu9454-268",
-   "oe1bu9454-273",
-   "oe1bu9454-276",
-   "oe1bu9454-278",
-   "oe1bu9454-289",
-   "oe1bu9454-29",
-   "oe1bu9454-303",
-   "oe1bu9454-55",
-   "oe1bu9454-6"
-  ],
-  "mentions": [
-   {
-    "uid": "iharep162nr295-3",
-    "surface": "Brieg",
-    "page": 3,
-    "page_id": "0010_a",
-    "scan": "I_HA_Rep_162_Nr_295_0010_a-L3_03.jpg",
-    "line": 242,
-    "doc_line": 55
-   },
-   {
-    "uid": "oe1bu9454-29",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0051_b",
-    "scan": "Oe_1_Bu_9454_0051_b-L29_01.jpg",
-    "line": 1953,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-55",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0104_b",
-    "scan": "Oe_1_Bu_9454_0104_b-L55_01.jpg",
-    "line": 4107,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Brieg",
-    "page": 3,
-    "page_id": "0413_a2",
-    "scan": "Oe_1_Bu_9454_0413_a2-L220_03.jpg",
-    "line": 15946,
-    "doc_line": 55
-   },
-   {
-    "uid": "oe1bu9454-238",
-    "surface": "Brieg",
-    "page": 2,
-    "page_id": "0446_a1",
-    "scan": "Oe_1_Bu_9454_0446_a1-L238_02.jpg",
-    "line": 17365,
-    "doc_line": 47
-   },
-   {
-    "uid": "oe1bu9454-245",
-    "surface": "Brieg",
-    "page": 2,
-    "page_id": "0456_a",
-    "scan": "Oe_1_Bu_9454_0456_a-L245_02.jpg",
-    "line": 17796,
-    "doc_line": 91
-   },
-   {
-    "uid": "oe1bu9454-259",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0473_b",
-    "scan": "Oe_1_Bu_9454_0473_b-L259_01.jpg",
-    "line": 18453,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-260",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0474_b",
-    "scan": "Oe_1_Bu_9454_0474_b-L260_01.jpg",
-    "line": 18502,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-260",
-    "surface": "Brieg",
-    "page": 2,
-    "page_id": "0475_a1",
-    "scan": "Oe_1_Bu_9454_0475_a1-L260_02.jpg",
-    "line": 18547,
-    "doc_line": 52
-   },
-   {
-    "uid": "oe1bu9454-263",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0480_b",
-    "scan": "Oe_1_Bu_9454_0480_b-L263_01.jpg",
-    "line": 18733,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu9454-263",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0480_b",
-    "scan": "Oe_1_Bu_9454_0480_b-L263_01.jpg",
-    "line": 18739,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-267",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0486_a2",
-    "scan": "Oe_1_Bu_9454_0486_a2-L267_01.jpg",
-    "line": 18988,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-267",
-    "surface": "Brieg",
-    "page": 2,
-    "page_id": "0487_a1",
-    "scan": "Oe_1_Bu_9454_0487_a1-L267_02.jpg",
-    "line": 19013,
-    "doc_line": 33
-   },
-   {
-    "uid": "oe1bu9454-268",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0487_a2",
-    "scan": "Oe_1_Bu_9454_0487_a2-L268_01.jpg",
-    "line": 19030,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-268",
-    "surface": "Brieg",
-    "page": 2,
-    "page_id": "0488_a1",
-    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
-    "line": 19068,
-    "doc_line": 46
-   },
-   {
-    "uid": "oe1bu9454-273",
-    "surface": "Brieg",
-    "page": 2,
-    "page_id": "0498_a1",
-    "scan": "Oe_1_Bu_9454_0498_a1-L273_02.jpg",
-    "line": 19423,
-    "doc_line": 32
-   },
-   {
-    "uid": "oe1bu9454-14",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0022_a",
-    "scan": "Oe_1_Bu_9454_0022_a-L14_01.jpg",
-    "line": 791,
-    "doc_line": 29
-   },
-   {
-    "uid": "oe1bu9454-276",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0502_b",
-    "scan": "Oe_1_Bu_9454_0502_b-L276_01.jpg",
-    "line": 19632,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-276",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0502_b",
-    "scan": "Oe_1_Bu_9454_0502_b-L276_01.jpg",
-    "line": 19637,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-278",
-    "surface": "Brieg",
-    "page": 3,
-    "page_id": "0505_a2",
-    "scan": "Oe_1_Bu_9454_0505_a2-L278_03.jpg",
-    "line": 19816,
-    "doc_line": 60
-   },
-   {
-    "uid": "oe1bu9454-289",
-    "surface": "Brieg",
-    "page": 1,
-    "page_id": "0522_b",
-    "scan": "Oe_1_Bu_9454_0522_b-L289_01.jpg",
-    "line": 20639,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-6",
-    "surface": "Brieg",
-    "page": 2,
-    "page_id": "0011_a1",
-    "scan": "Oe_1_Bu_9454_0011_a1-L6_02.jpg",
-    "line": 423,
-    "doc_line": 25
-   },
-   {
-    "uid": "oe1bu9454-303",
-    "surface": "Brieg",
-    "page": 7,
-    "page_id": "0545_a2",
-    "scan": "Oe_1_Bu_9454_0545_a2-L303_07.jpg",
-    "line": 21634,
-    "doc_line": 110
    }
   ]
  },

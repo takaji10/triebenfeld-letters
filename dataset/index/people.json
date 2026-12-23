@@ -9782,7 +9782,7 @@
  {
   "entity": "hohenlohe",
   "display": "Hohenlohe",
-  "count": 506,
+  "count": 507,
   "documents": [
    "agad11740273-2",
    "agad11740273-3",
@@ -13126,6 +13126,15 @@
     "page": 1,
     "page_id": "0087_b",
     "scan": "Oe_1_Bu_9454_0087_b-L46_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-46",
+    "surface": "Hohenlohe",
+    "page": 1,
+    "page_id": "0087_b",
+    "scan": "Oe_1_Bu_9454_0087_b-L46_01.jpg",
     "line": 3482,
     "doc_line": 3
    },
@@ -15858,7 +15867,7 @@
    },
    {
     "uid": "oe1bu9454-161",
-    "surface": "Triebenfeld",
+    "surface": "von Triebenfeld",
     "page": 1,
     "page_id": "0304_a2",
     "scan": "Oe_1_Bu_9454_0304_a2-L161_01.jpg",
@@ -15867,7 +15876,7 @@
    },
    {
     "uid": "oe1bu9454-161",
-    "surface": "Triebenfeld",
+    "surface": "von Triebenfeld",
     "page": 2,
     "page_id": "0305_a1",
     "scan": "Oe_1_Bu_9454_0305_a1-L161_02.jpg",
@@ -30908,7 +30917,7 @@
  {
   "entity": "amelang",
   "display": "Amelang",
-  "count": 115,
+  "count": 116,
   "documents": [
    "oe1bu9454-129",
    "oe1bu9454-133",
@@ -31864,6 +31873,15 @@
     "scan": "Oe_1_Bu_9454_0086_a2-L45_03.jpg",
     "line": 3457,
     "doc_line": 57
+   },
+   {
+    "uid": "oe1bu9454-46",
+    "surface": "Amelang",
+    "page": 2,
+    "page_id": "0088_a1",
+    "scan": "Oe_1_Bu_9454_0088_a1-L46_02.jpg",
+    "line": 0,
+    "language": "en"
    },
    {
     "uid": "oe1bu9454-46",
@@ -33022,7 +33040,7 @@
  {
   "entity": "lahr",
   "display": "van der Lahr",
-  "count": 107,
+  "count": 109,
   "documents": [
    "oe1bu9454-196",
    "oe1bu9454-197",
@@ -33030,6 +33048,7 @@
    "oe1bu9454-223",
    "oe1bu9454-23",
    "oe1bu9454-35",
+   "oe1bu9454-38",
    "oe1bu9454-40",
    "oe1bu9454-42",
    "oe1bu9454-43",
@@ -33101,6 +33120,24 @@
     "scan": "Oe_1_Bu_9454_0064_a2-L35_03.jpg",
     "line": 2530,
     "doc_line": 89
+   },
+   {
+    "uid": "oe1bu9454-38",
+    "surface": "Lahr",
+    "page": 1,
+    "page_id": "0071_b",
+    "scan": "Oe_1_Bu_9454_0071_b-L38_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-38",
+    "surface": "Lahr",
+    "page": 1,
+    "page_id": "0071_b",
+    "scan": "Oe_1_Bu_9454_0071_b-L38_01.jpg",
+    "line": 2880,
+    "doc_line": 16
    },
    {
     "uid": "oe1bu9454-40",
@@ -67100,6 +67137,145 @@
   ]
  },
  {
+  "entity": "asch",
+  "display": "Asch",
+  "count": 14,
+  "documents": [
+   "oe1bu9454-109",
+   "oe1bu9454-113",
+   "oe1bu9454-114",
+   "oe1bu9454-115"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-109",
+    "surface": "Asch",
+    "page": 1,
+    "page_id": "0225_a",
+    "scan": "Oe_1_Bu_9454_0225_a-L109_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-109",
+    "surface": "Asch",
+    "page": 2,
+    "page_id": "0226_a1",
+    "scan": "Oe_1_Bu_9454_0226_a1-L109_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-109",
+    "surface": "Asch",
+    "page": 1,
+    "page_id": "0225_a",
+    "scan": "Oe_1_Bu_9454_0225_a-L109_01.jpg",
+    "line": 8525,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-109",
+    "surface": "Asch",
+    "page": 2,
+    "page_id": "0226_a1",
+    "scan": "Oe_1_Bu_9454_0226_a1-L109_02.jpg",
+    "line": 8543,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu9454-113",
+    "surface": "Asch",
+    "page": 1,
+    "page_id": "0229_b",
+    "scan": "Oe_1_Bu_9454_0229_b-L113_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-113",
+    "surface": "Asch",
+    "page": 2,
+    "page_id": "0230_a1",
+    "scan": "Oe_1_Bu_9454_0230_a1-L113_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-113",
+    "surface": "Asch",
+    "page": 1,
+    "page_id": "0229_b",
+    "scan": "Oe_1_Bu_9454_0229_b-L113_01.jpg",
+    "line": 8668,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-113",
+    "surface": "Asch",
+    "page": 2,
+    "page_id": "0230_a1",
+    "scan": "Oe_1_Bu_9454_0230_a1-L113_02.jpg",
+    "line": 8688,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-114",
+    "surface": "Asch",
+    "page": 1,
+    "page_id": "0230_a2",
+    "scan": "Oe_1_Bu_9454_0230_a2-L114_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-114",
+    "surface": "Asch",
+    "page": 1,
+    "page_id": "0230_a2",
+    "scan": "Oe_1_Bu_9454_0230_a2-L114_01.jpg",
+    "line": 8706,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-114",
+    "surface": "Asch",
+    "page": 1,
+    "page_id": "0230_a2",
+    "scan": "Oe_1_Bu_9454_0230_a2-L114_01.jpg",
+    "line": 8724,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-115",
+    "surface": "Asch",
+    "page": 2,
+    "page_id": "0232_a1",
+    "scan": "Oe_1_Bu_9454_0232_a1-L115_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-115",
+    "surface": "Asch",
+    "page": 2,
+    "page_id": "0232_a1",
+    "scan": "Oe_1_Bu_9454_0232_a1-L115_02.jpg",
+    "line": 8781,
+    "doc_line": 28
+   },
+   {
+    "uid": "oe1bu9454-115",
+    "surface": "Asch",
+    "page": 2,
+    "page_id": "0232_a1",
+    "scan": "Oe_1_Bu_9454_0232_a1-L115_02.jpg",
+    "line": 8783,
+    "doc_line": 30
+   }
+  ]
+ },
+ {
   "entity": "giese",
   "display": "Johann Giese",
   "count": 14,
@@ -68035,127 +68211,6 @@
     "scan": "Oe_1_Bu_14526_0014_a1-L3_10.jpg",
     "line": 594,
     "doc_line": 242
-   }
-  ]
- },
- {
-  "entity": "asch",
-  "display": "Asch",
-  "count": 12,
-  "documents": [
-   "oe1bu9454-109",
-   "oe1bu9454-113",
-   "oe1bu9454-114",
-   "oe1bu9454-115"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-109",
-    "surface": "Asch",
-    "page": 1,
-    "page_id": "0225_a",
-    "scan": "Oe_1_Bu_9454_0225_a-L109_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-109",
-    "surface": "Asch",
-    "page": 2,
-    "page_id": "0226_a1",
-    "scan": "Oe_1_Bu_9454_0226_a1-L109_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-109",
-    "surface": "Asch",
-    "page": 1,
-    "page_id": "0225_a",
-    "scan": "Oe_1_Bu_9454_0225_a-L109_01.jpg",
-    "line": 8525,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-109",
-    "surface": "Asch",
-    "page": 2,
-    "page_id": "0226_a1",
-    "scan": "Oe_1_Bu_9454_0226_a1-L109_02.jpg",
-    "line": 8543,
-    "doc_line": 37
-   },
-   {
-    "uid": "oe1bu9454-113",
-    "surface": "Asch",
-    "page": 1,
-    "page_id": "0229_b",
-    "scan": "Oe_1_Bu_9454_0229_b-L113_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-113",
-    "surface": "Asch",
-    "page": 2,
-    "page_id": "0230_a1",
-    "scan": "Oe_1_Bu_9454_0230_a1-L113_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-113",
-    "surface": "Asch",
-    "page": 1,
-    "page_id": "0229_b",
-    "scan": "Oe_1_Bu_9454_0229_b-L113_01.jpg",
-    "line": 8668,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-113",
-    "surface": "Asch",
-    "page": 2,
-    "page_id": "0230_a1",
-    "scan": "Oe_1_Bu_9454_0230_a1-L113_02.jpg",
-    "line": 8688,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-114",
-    "surface": "Asch",
-    "page": 1,
-    "page_id": "0230_a2",
-    "scan": "Oe_1_Bu_9454_0230_a2-L114_01.jpg",
-    "line": 8724,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-115",
-    "surface": "Asch",
-    "page": 2,
-    "page_id": "0232_a1",
-    "scan": "Oe_1_Bu_9454_0232_a1-L115_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-115",
-    "surface": "Asch",
-    "page": 2,
-    "page_id": "0232_a1",
-    "scan": "Oe_1_Bu_9454_0232_a1-L115_02.jpg",
-    "line": 8781,
-    "doc_line": 28
-   },
-   {
-    "uid": "oe1bu9454-115",
-    "surface": "Asch",
-    "page": 2,
-    "page_id": "0232_a1",
-    "scan": "Oe_1_Bu_9454_0232_a1-L115_02.jpg",
-    "line": 8783,
-    "doc_line": 30
    }
   ]
  },

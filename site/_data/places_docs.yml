@@ -6263,7 +6263,7 @@ batkowo:
     unit_label: HZAN Oe 1 U 199
     n: 2
 berlin:
-  docs: 248
+  docs: 247
   span: 1794–1936
   letters:
   - id: '13'
@@ -6616,11 +6616,6 @@ berlin:
     url: /documents/oe1bu14525/17/
     unit_label: Oe 1 Bü 14525
     n: 2
-  - id: '114'
-    uid: oe1bu9454-114
-    url: /documents/oe1bu9454/114/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
   - id: '7'
     uid: oe1bu14525-7
     url: /documents/oe1bu14525/7/
@@ -7180,7 +7175,7 @@ berlin:
     uid: oe1bu9454-217
     url: /documents/oe1bu9454/217/
     unit_label: HZAN Oe 1 Bü 9454
-    n: 1
+    n: 2
   - id: '224'
     uid: oe1bu9454-224
     url: /documents/oe1bu9454/224/
@@ -7793,9 +7788,14 @@ bruenn:
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
 brieg:
-  docs: 18
-  span: 1805–1815
+  docs: 19
+  span: 1802–1815
   letters:
+  - id: '114'
+    uid: oe1bu9454-114
+    url: /documents/oe1bu9454/114/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '3'
     uid: iharep162nr295-3
     url: /documents/iharep162nr295/3/
@@ -8160,7 +8160,7 @@ dormowo:
     unit_label: Oe 1 Bü 14525
     n: 1
 dresden:
-  docs: 34
+  docs: 33
   span: 1796–1827
   letters:
   - id: '5'
@@ -8256,11 +8256,6 @@ dresden:
   - id: '36'
     uid: oe1bu9454-36
     url: /documents/oe1bu9454/36/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
-  - id: '217'
-    uid: oe1bu9454-217
-    url: /documents/oe1bu9454/217/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '227'
@@ -12821,7 +12816,7 @@ russland:
     uid: oe1bu9454-38
     url: /documents/oe1bu9454/38/
     unit_label: HZAN Oe 1 Bü 9454
-    n: 1
+    n: 2
   - id: '41'
     uid: oe1bu9454-41
     url: /documents/oe1bu9454/41/
@@ -13145,7 +13140,7 @@ sachsen:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 schlesien:
-  docs: 26
+  docs: 27
   span: 1799–1936
   letters:
   - id: '97'
@@ -13251,6 +13246,11 @@ schlesien:
   - id: 74d
     uid: oe1bu9454-74d
     url: /documents/oe1bu9454/74d/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '217'
+    uid: oe1bu9454-217
+    url: /documents/oe1bu9454/217/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '246'
@@ -16048,7 +16048,7 @@ konstadt:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 breslau:
-  docs: 156
+  docs: 157
   span: 1796–1936
   letters:
   - id: '39'
@@ -16724,6 +16724,11 @@ breslau:
   - id: 74a
     uid: oe1bu9454-74a
     url: /documents/oe1bu9454/74a/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '217'
+    uid: oe1bu9454-217
+    url: /documents/oe1bu9454/217/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '221'

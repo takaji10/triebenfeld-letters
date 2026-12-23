@@ -478,8 +478,9 @@ one without), every difference settled by Claude on the image; the corrections a
 `transcription_decisions.csv`. The German summaries are left as they are (the editor: "skip the German").
 The letters marked rough go first.
 
-- **Done:** letters 17, 21, 33 and 36, each corrected, its English made again
-  (`intake/translation/doc<N>.yml`) and its English summary checked.
+- **Done:** all twelve letters that were marked rough (17, 21, 33, 36, 38, 46, 114, 138, 161, 176, 217,
+  296), each corrected, its English made again (`intake/translation/doc<N>.yml`) and its English summary
+  checked or rewritten. The rough list in `rulings.yml` is now empty.
 - **Letter 36** is dated 1 May 1808, not 13 March: the dateline reads "Öhr. 1t May 1808" and a later pencil
   note on its first page "d. 1. Mai 1808" (`rulings.yml`).
 - **Letter 21:** "an Sie theuerster Fürst" replaces "an die Geuerſter[?] Fürſt", which the editor had let
@@ -487,3 +488,14 @@ The letters marked rough go first.
 - **Doubtful, for the spot sheet:** 17 "lassen halten"; 21 "Kaemener und Brzyzer Güter", "Wäldigewährten";
   33 the word written above "die Hypotheque"; 36 "Justes Eysach", "v. Stettin aus", "Mayndl. Schreiben",
   "Kaufs v. Jeg.", the figure before "Rthlr" on page 1.
+- **Changes of substance, second group:** 38: the loan "hundert tausend rth" had been read as "hindert
+  laufend", "In Rußland" as "In daß Land", 21,000 as 25,000 once. 46: the King's declaration applies whether
+  the creditor is a Jew or a Christian. 161: Amelang sets **no** particular value on his diligence. 176:
+  the affairs are to be **left to** Triebenfeld, not left undone. 217: Berlin, not "bei in"; Dąbska petitioned
+  the Emperor in Dresden. 296: Aachen, and Philippinchen.
+- **Doubtful, for the spot sheet (second group):** 38 "Courant schreiben", "der Banquier oder Lahr", "das
+  Weise Geld"; 46 "adtatorten", the last interest figure (50 or 30), "mit der Watten", "ob Sie mal";
+  114 "Brieg angefragt", "Schöpse", the place of writing on page 2 and the signature "Frig[?]"; 138
+  "fixed" figure and "angesetzten"; 161 "Ledigsche Comtoir", "öffentl." (or "östreich."), "kein besonderen
+  Werth"; 176 "erheliche"; 217 "danckbahrlich", "Übersehen"; 296 "Tochter".
+

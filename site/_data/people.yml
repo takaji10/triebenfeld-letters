@@ -114,7 +114,7 @@
   name: "Asch"
   heading: "Asch"
   heading_de: "Asch"
-  count: 7
+  count: 8
   docs: 4
   eras: ["hohenlohe"]
   life: "documented 1801-1802"
@@ -122,7 +122,7 @@
   bio: "Jewish creditor in Berlin who, with Gad, held a bill for 11,000 Reichsthaler that Peter Friedrich von Triebenfeld, the Prince's agent, had signed. In 1801 they pressed Triebenfeld for payment, and an arrest order was issued against him."
   bio_de: "Jüdischer Gläubiger in Berlin, der mit Gad einen Wechsel über 11.000 Rthl hielt, den Peter Friedrich von Triebenfeld, der Agent des Fürsten, unterschrieben hatte. 1801 drängten sie Triebenfeld zur Zahlung, und gegen ihn erging ein Haftbefehl."
   span: "1801–1802"
-  letters: [{id: "109", uid: "oe1bu9454-109", url: "/documents/oe1bu9454/109/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "113", uid: "oe1bu9454-113", url: "/documents/oe1bu9454/113/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "114", uid: "oe1bu9454-114", url: "/documents/oe1bu9454/114/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "115", uid: "oe1bu9454-115", url: "/documents/oe1bu9454/115/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}]
+  letters: [{id: "109", uid: "oe1bu9454-109", url: "/documents/oe1bu9454/109/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "113", uid: "oe1bu9454-113", url: "/documents/oe1bu9454/113/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "114", uid: "oe1bu9454-114", url: "/documents/oe1bu9454/114/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "115", uid: "oe1bu9454-115", url: "/documents/oe1bu9454/115/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}]
 - slug: "bagans"
   name: "Johann Bagans"
   heading: "Bagans, Johann"
@@ -600,7 +600,7 @@
   count: 3
   docs: 3
   eras: ["hohenlohe"]
-  bio: "Court officer (komornik) in the Duchy of Warsaw. In June 1812 Peter Friedrich von Triebenfeld, the Prince's agent, had the conduct of Cabanis, Hecker, Honrichs and the sequestrators at Zagórów investigated by him and ordered Cabanis to present his account before him."
+  bio: "Court officer (komornik) in the Duchy of Warsaw. In June 1812 Peter Friedrich von Triebenfeld, the Prince's agent, had the conduct of Cabanis, Hecker, Honrichs and the sequestrators at Zagórów investigated by him, while Cabanis drew up his account in his presence."
   bio_de: "Komornik (Gerichtsvollzieher) im Herzogtum Warschau. Im Juni 1812 ließ Peter Friedrich von Triebenfeld, der Agent des Fürsten, das Verhalten von Cabanis, Hecker, Honrichs und der Sequester in Zagórów durch ihn untersuchen und trug Cabanis auf, seine Rechnung vor ihm vorzulegen."
   span: "1812"
   letters: [{id: "232", uid: "oe1bu9454-232", url: "/documents/oe1bu9454/232/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "17", uid: "oe1bu9454-17", url: "/documents/oe1bu9454/17/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "233", uid: "oe1bu9454-233", url: "/documents/oe1bu9454/233/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
@@ -1873,15 +1873,15 @@
   name: "van der Lahr"
   heading: "Lahr, van der"
   heading_de: "Lahr, van der"
-  count: 74
-  docs: 22
+  count: 75
+  docs: 23
   eras: ["hohenlohe"]
   life: "documented 1808-1811"
   life_de: "belegt 1808-1811"
   bio: "Berlin creditor from whom Peter Friedrich von Triebenfeld borrowed in 1808 to pay interest owed to the Invalids' Fund. He sued for repayment in cash, which kept Triebenfeld from leaving Konotop, and was offered part payment in iron in a settlement proposed in 1809."
   bio_de: "Berliner Gläubiger, bei dem Peter Friedrich von Triebenfeld 1808 lieh, um Zinsen an die Invalidenkasse zu zahlen. Er klagte auf Rückzahlung in Kurant, was Triebenfeld an der Abreise aus Konotop hinderte, und ihm wurde 1809 in einem vorgeschlagenen Vergleich eine Teilzahlung in Eisen angeboten."
   span: "1808–1811"
-  letters: [{id: "35", uid: "oe1bu9454-35", url: "/documents/oe1bu9454/35/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "40", uid: "oe1bu9454-40", url: "/documents/oe1bu9454/40/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "42", uid: "oe1bu9454-42", url: "/documents/oe1bu9454/42/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "43", uid: "oe1bu9454-43", url: "/documents/oe1bu9454/43/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "44", uid: "oe1bu9454-44", url: "/documents/oe1bu9454/44/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "45", uid: "oe1bu9454-45", url: "/documents/oe1bu9454/45/", unit_label: "HZAN Oe 1 Bü 9454", n: 5}, {id: "20", uid: "oe1bu9454-20", url: "/documents/oe1bu9454/20/", unit_label: "HZAN Oe 1 Bü 9454", n: 9}, {id: "48", uid: "oe1bu9454-48", url: "/documents/oe1bu9454/48/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "49", uid: "oe1bu9454-49", url: "/documents/oe1bu9454/49/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "54", uid: "oe1bu9454-54", url: "/documents/oe1bu9454/54/", unit_label: "HZAN Oe 1 Bü 9454", n: 5}, {id: "50", uid: "oe1bu9454-50", url: "/documents/oe1bu9454/50/", unit_label: "HZAN Oe 1 Bü 9454", n: 7}, {id: "55", uid: "oe1bu9454-55", url: "/documents/oe1bu9454/55/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "56", uid: "oe1bu9454-56", url: "/documents/oe1bu9454/56/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "57", uid: "oe1bu9454-57", url: "/documents/oe1bu9454/57/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "59", uid: "oe1bu9454-59", url: "/documents/oe1bu9454/59/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "60", uid: "oe1bu9454-60", url: "/documents/oe1bu9454/60/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "61", uid: "oe1bu9454-61", url: "/documents/oe1bu9454/61/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "65", uid: "oe1bu9454-65", url: "/documents/oe1bu9454/65/", unit_label: "HZAN Oe 1 Bü 9454", n: 5}, {id: "23", uid: "oe1bu9454-23", url: "/documents/oe1bu9454/23/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "196", uid: "oe1bu9454-196", url: "/documents/oe1bu9454/196/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "197", uid: "oe1bu9454-197", url: "/documents/oe1bu9454/197/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "223", uid: "oe1bu9454-223", url: "/documents/oe1bu9454/223/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+  letters: [{id: "35", uid: "oe1bu9454-35", url: "/documents/oe1bu9454/35/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "38", uid: "oe1bu9454-38", url: "/documents/oe1bu9454/38/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "40", uid: "oe1bu9454-40", url: "/documents/oe1bu9454/40/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "42", uid: "oe1bu9454-42", url: "/documents/oe1bu9454/42/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "43", uid: "oe1bu9454-43", url: "/documents/oe1bu9454/43/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "44", uid: "oe1bu9454-44", url: "/documents/oe1bu9454/44/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "45", uid: "oe1bu9454-45", url: "/documents/oe1bu9454/45/", unit_label: "HZAN Oe 1 Bü 9454", n: 5}, {id: "20", uid: "oe1bu9454-20", url: "/documents/oe1bu9454/20/", unit_label: "HZAN Oe 1 Bü 9454", n: 9}, {id: "48", uid: "oe1bu9454-48", url: "/documents/oe1bu9454/48/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "49", uid: "oe1bu9454-49", url: "/documents/oe1bu9454/49/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "54", uid: "oe1bu9454-54", url: "/documents/oe1bu9454/54/", unit_label: "HZAN Oe 1 Bü 9454", n: 5}, {id: "50", uid: "oe1bu9454-50", url: "/documents/oe1bu9454/50/", unit_label: "HZAN Oe 1 Bü 9454", n: 7}, {id: "55", uid: "oe1bu9454-55", url: "/documents/oe1bu9454/55/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "56", uid: "oe1bu9454-56", url: "/documents/oe1bu9454/56/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "57", uid: "oe1bu9454-57", url: "/documents/oe1bu9454/57/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "59", uid: "oe1bu9454-59", url: "/documents/oe1bu9454/59/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "60", uid: "oe1bu9454-60", url: "/documents/oe1bu9454/60/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "61", uid: "oe1bu9454-61", url: "/documents/oe1bu9454/61/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "65", uid: "oe1bu9454-65", url: "/documents/oe1bu9454/65/", unit_label: "HZAN Oe 1 Bü 9454", n: 5}, {id: "23", uid: "oe1bu9454-23", url: "/documents/oe1bu9454/23/", unit_label: "HZAN Oe 1 Bü 9454", n: 4}, {id: "196", uid: "oe1bu9454-196", url: "/documents/oe1bu9454/196/", unit_label: "HZAN Oe 1 Bü 9454", n: 2}, {id: "197", uid: "oe1bu9454-197", url: "/documents/oe1bu9454/197/", unit_label: "HZAN Oe 1 Bü 9454", n: 3}, {id: "223", uid: "oe1bu9454-223", url: "/documents/oe1bu9454/223/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "landskoy"
   name: "Lanskoy"
   heading: "Lanskoy, Vasily Sergeyevich"

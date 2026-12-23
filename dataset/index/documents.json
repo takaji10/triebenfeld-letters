@@ -13310,7 +13310,7 @@
   "date_iso": "1802-05-02",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Berlin",
+  "place": "Unknown",
   "sender": "Frig[?]",
   "recipient": "von Triebenfeld",
   "n_pages": 2,
@@ -13329,7 +13329,7 @@
   ],
   "uncertainty_count": 2,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 2,
   "places_named": 1,
   "estates": [],
@@ -15963,7 +15963,7 @@
   ],
   "uncertainty_count": 1,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 3,
   "places_named": 4,
   "estates": [
@@ -17942,7 +17942,7 @@
   ],
   "uncertainty_count": 1,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 2,
   "places_named": 1,
   "estates": [],
@@ -19585,9 +19585,9 @@
     "image": "Oe_1_Bu_9454_0330_a-L176_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 1,
   "places_named": 6,
   "estates": [],
@@ -22282,7 +22282,7 @@
   ],
   "uncertainty_count": 2,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 9,
   "places_named": 2,
   "estates": [],
@@ -22451,7 +22451,7 @@
   ],
   "uncertainty_count": 8,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 5,
   "places_named": 6,
   "estates": [],
@@ -22534,8 +22534,8 @@
   ],
   "uncertainty_count": 1,
   "has_damage": false,
-  "rough_transcription": true,
-  "mentions": 5,
+  "rough_transcription": false,
+  "mentions": 6,
   "places_named": 6,
   "estates": [
    "kontop"
@@ -23000,9 +23000,9 @@
     "image": "Oe_1_Bu_9454_0088_a1-L46_02.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 3,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 2,
   "places_named": 2,
   "estates": [],
@@ -24211,7 +24211,7 @@
   ],
   "uncertainty_count": 0,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 6,
   "places_named": 7,
   "estates": [
@@ -25953,9 +25953,9 @@
   ],
   "uncertainty_count": 2,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 2,
-  "places_named": 4,
+  "places_named": 5,
   "estates": [
    "trabczyn"
   ],
@@ -27214,7 +27214,7 @@
   ],
   "uncertainty_count": 2,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 11,
   "places_named": 6,
   "estates": [
@@ -31804,9 +31804,9 @@
     "image": "Oe_1_Bu_9454_0531_b-L296_02.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 1,
   "has_damage": false,
-  "rough_transcription": true,
+  "rough_transcription": false,
   "mentions": 2,
   "places_named": 2,
   "estates": [

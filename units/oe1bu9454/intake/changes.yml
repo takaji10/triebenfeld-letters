@@ -3,6 +3,36 @@
 
 unit: "Letters written from 1798 to 1816 by Peter Friedrich von Triebenfeld, the agent who managed the estates of Prince Friedrich Ludwig of Hohenlohe-Ingelfingen in South Prussia, Prussia's share of partitioned Poland, to Hohenlohe-Ingelfingen: on the sales, loans and lawsuits of Trąbczyn, Zagórów and his other estates there."
 changes:
+- importance: fact
+  new: '2026-12-23'
+  what: 'Document 38: the sum is read as a hundred thousand Reichsthaler, and the postscript is about Russia.'
+  was: 'hindert laufend / In daß Land'
+  now: 'hundert tausend rth / In Rußland'
+- importance: fact
+  new: '2026-12-23'
+  what: 'Document 46: the declaration applies whether the creditor is a Jew or a Christian.'
+  was: 'ob er zu den Christ ist'
+  now: 'ob er Jude oder Christ ist'
+- importance: significant
+  new: '2026-12-23'
+  what: 'Document 161: Amelang sets no particular value on his diligence; the sentence had lost its negative.'
+  was: 'darauf ein beſonderen Werth'
+  now: 'darauf kein beſonderen Werth'
+- importance: significant
+  new: '2026-12-23'
+  what: 'Document 176: the South Prussian affairs are to be left to Triebenfeld.'
+  was: 'unterlassen zu müßen'
+  now: 'überlassen zu müßen'
+- importance: fact
+  new: '2026-12-23'
+  what: 'Document 217: the writer moved to Berlin.'
+  was: 'und bei in zu meinen Auffenthalt'
+  now: 'und Berlin zu meinen Auffenthalt'
+- importance: fact
+  new: '2026-12-23'
+  what: 'Document 296: Philippinchen fell ill in Aachen.'
+  was: 'Philippischen soll in Stache[?]'
+  now: 'Philippinchen soll in Aachen'
 - importance: wording
   new: '2026-11-23'
   what: 'Document 39, page 0072_b: the date moved from between the closing''s salutation and the rest of the closing to after the signature (the editor, 2026-11-23: the date goes after the signature). No word changed.'
