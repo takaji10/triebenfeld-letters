@@ -51,7 +51,7 @@ every clean copy). Four short office notes (0012 right, 0022 right, 0023 left,
 0050 right) are left out with the drafts. Next: the spot sheet of the doubtful
 readings, and the document divisions put to the editor.
 
-## Document divisions (proposed 2026-12-23, for the editor's approval)
+## Document divisions (approved by the editor, 2026-12-23)
 
 By piece; a report stays with the translation it sends. Pages are the clean
 copies only.
@@ -76,6 +76,17 @@ copies only.
 | 16 | 0067-0068 left | account of the liquidation estate | 18 Feb 1836 |
 | 17 | 0068 right-0071 | Ratibor court's report on the petition of Bauch & Focke | 15 Mar 1836 |
 | 18 | 0072-0080 | that report's five enclosures (account, court resolution of 1826, claim of 1825, minister's order of 1826, judgment); the first two share a page | 1825-1836 |
+
+## Drafts in the holding
+
+The editor, 2026-12-23: **drafts are shown as page images without text; in
+place of the text the page says that it is a draft and links to the clean copy
+that has been transcribed.** To do before the build: read each draft's heading
+(addressee, date, what it answers) and match it to a clean copy. Many drafts
+are the ministry's own letters, whose sent copies left the building and are
+not in this file (0006 right, the reply to the Lichnowskis of 14 January 1834,
+is one): those have no copy to link to, and the editor is to be shown which
+they are and asked what to link instead.
 
 ## Picking this up elsewhere
 

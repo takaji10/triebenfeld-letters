@@ -8,6 +8,9 @@ Only the readings a name or a figure rests on; the rest are in unresolved.md.
 The holding is not built yet, so each row links to its whole page from the
 scan folder instead of to the site. Answers are saved to
 review/iiihamdaiiinr12368/spot_answers.json.
+
+Answered by the editor on 2026-12-23; the answers are applied in settle.py
+(LATER). The ROWS below are the questions as asked.
 """
 import html
 import io

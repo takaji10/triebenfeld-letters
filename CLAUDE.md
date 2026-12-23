@@ -227,9 +227,10 @@ German follows the editor's English layout").
 - **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23):
   the third volume of the Miączyńska claim file, 1834-1836. Page splits approved;
   **74 pages transcribed: every clean copy and the cover** (2026-12-23); the drafts are not to be
-  transcribed (the editor). Next: a spot sheet of the doubtful readings and a proposal
-  for the document divisions; small batches, each on the editor's word to
-  continue; waiting on the editor's metadata. Plan: `docs/NR12368_PLAN.md`.
+  transcribed (the editor). The spot sheet is answered and applied, and the editor approved 18
+  documents (the plan). Drafts show as images with "draft" and a link to the clean copy (next:
+  match the drafts to clean copies, then ask about those with none). Small batches, each on the
+  editor's word to continue; waiting on the editor's metadata. Plan: `docs/NR12368_PLAN.md`.
 
 - **APP 53/17/0/-/Konin Gr.150 - Zielonacki cites Prusimski, 1781** (slug
   `app53170koningr150`, added and translated 2026-11-29, **published 2026-12-01**): leaf 294, one

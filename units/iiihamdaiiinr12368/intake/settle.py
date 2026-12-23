@@ -130,8 +130,8 @@ DROP = {
 # order of the other pages. (old, new), each found exactly once in the page's settled text.
 NOTE = ('[Interess:?]', 'Intercess:')
 LATER = {
-    '0005_a2': [NOTE, ('pr. 1e Januar', 'pr. [10?] Januar')], '0008_a2': [NOTE], '0010_a2': [NOTE], '0019_a2': [NOTE], '0029_a2': [NOTE],
-    '0041_a2': [NOTE], '0045_a2': [NOTE], '0047_a2': [NOTE], '0052_a2': [NOTE],
+    '0005_a2': [NOTE, ('pr. 1e Januar', 'pr. 1[2?] Januar')], '0008_a2': [NOTE], '0010_a2': [NOTE], '0019_a2': [NOTE], '0029_a2': [NOTE],
+    '0041_a2': [NOTE], '0045_a2': [NOTE, ('[Altmann?]', 'Altmann')], '0047_a2': [NOTE], '0052_a2': [NOTE],
     '0009_a2': [('[Niderstetter?]', 'Niderstetter')],
     '0014_a2': [('v. Miączinska. [Interess:?] Polen. 23.', 'Interc: v. Miączynska. Polen 23.')],
     '0024_a2': [('v. Miączinska. - [Interess:?] [Russ?]: 23.', 'Int. v. Miączynska. Pol~ 23')],
@@ -140,11 +140,14 @@ LATER = {
     '0057_a2': [('[873?]', '873')],
     '0059_a1': [('[13?]t', '13t')],
     '0060_a2': [('[Slawentzitz?]', 'Slawentzitz'), ('[Ruprechtschen?]', 'Ruprechtischen')],
-    '0062_a1': [('[Panofnasche?]', 'Panofnasche'), ('[Siebert?]', 'Siebert')],
-    '0062_a2': [('[Fürst?]', 'Fürst'), ('[Brauner?]', 'Bruner'), ('[Oltm…?]', 'Oltmann')],
+    # the readings answered on the spot sheet by the editor (2026-12-23) are applied here
+    '0061_a1': [('[tawsky?]', 'tawsky')],
+    '0062_a1': [('[Panofnasche?]', 'Panofnasche'), ('[Siebert?]', 'Siebert'), ('[Sinne?]', 'Sinne')],
+    '0062_a2': [('[Fürst?]', 'Fürst'), ('[Brauner?]', 'Bruner'), ('[Oltm…?]', 'Oltmann'), ('[2220?]', '2220')],
     '0063_a2': [('[Kaffetier?]', 'Kaffetier')],
-    '0064_a2': [('[5900?]', '5900')],
-    '0065_a2': [('[Kuchsche?]', 'Kuchsche')],
+    '0064_a2': [('[5900?]', '5900'), ('[Ottenfohrer?]', 'Ottenfosser')],
+    '0065_a1': [('[Wegl?]', 'Weyl')],
+    '0065_a2': [('[Kuchsche?]', 'Kuchsche'), ('[26791?]', '76791')],
     '0066_a1': [('[Scheffle…?]', 'Scheffler')],
     '0067_a1': [('[2?] 1/2', '2 1/2'), ('[Grottk?]', 'Grotta')],
     '0067_a2': [('[Kühschmalz?]', 'Kühschmalz'), ('M. [9?]', 'M. G.')],
