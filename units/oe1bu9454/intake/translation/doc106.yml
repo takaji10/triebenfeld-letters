@@ -1,0 +1,97 @@
+# Oe 1 Bü 9454, letter 106: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    106
+
+    Most Serene Prince,
+
+    Most gracious Lord!
+
+    The court fiscal Michaelis has communicated to me Your Most Serene Highness's letter concerning the purchase of estates proposed by the Jew Dann. Since, however, the Jew had already been with me before the arrival of this gracious letter, I am in a position to reply to Your Most Serene Highness upon it at once, in deepest obedience — "that Dann believes he can persuade Mr von Eckard, who has bought the Lichtenau houses here, to the point of entering into a purchase of this kind —" It is therefore an ordinary broker's plan, trimmed out with Jewish swindling — for the same Jew has laid this and other such plans before Prince George no less.
+  names:
+  - de: Michaelis
+    en: Michaelis
+    kind: person
+  - de: Ewr Hochfürstliche Durchlaucht
+    en: Your Most Serene Highness
+    kind: person
+  - de: Dann
+    en: Dann
+    kind: person
+  - de: H. v. Echart
+    en: Mr von Echart
+    kind: person
+  - de: Lichtenauschen
+    en: Lichtenau
+    kind: other
+  - de: Prinzen George
+    en: Prince George
+    kind: person
+  numbers:
+  - '106'
+- page: 2
+  confidence: medium
+  marker_count: 0
+  en: |-
+    For the rest, it looks bad. Pursuant to a contumacial decree issued by the Poznań Government, they absolutely mean to take the Brzyce estates back from Your Most Serene Highness — and when to this is added that the Chambers, together with the forest officials there, are doing nothing but intrigue over the forests and mean to wrest them from Your Serene Highness, then on that side all is lost.
+
+    For my own part I do not see what is to become of the matter — the Chambers chicane at every turn; moreover, lawsuits are being framed from several quarters, dreadful costs and fritterings-away of money are incurred, and for all that no end to them can be foreseen, and in this respect there is no thinking of any quiet possession of these estates. The exchange business also lies on an endless road, and no one thinks either of an inspection or of a valuation of the estates, and to speak without circumlocution
+  names:
+  - de: Posenschen
+    en: Poznań
+    kind: place
+  - de: Brzyzer Güter
+    en: Brzyzer estates
+    kind: place
+  - de: Ewr Hochfürstliche Durchlaucht
+    en: Your Most Serene Highness
+    kind: person
+  - de: Ewr Durchlaucht
+    en: Your Serene Highness
+    kind: person
+  numbers: []
+- page: 3
+  confidence: medium
+  marker_count: 1
+  en: |-
+    I believe that the ministers here act as sovereigns and would never let the exchange take place, unless it were that the monarch commands it — by a trustworthy man I shall report all further particulars to Your Serene Highness most humbly.
+
+    In deepest reverence I remain, until death,
+
+    Your Most Serene Highness's — This very moment I receive Your Most Serene Highness's two gracious letters with the enclosures — P's ill will, of which I shall inform Your Serene Highness by another and surer route, shows itself here only too plainly. This very day he receives an extremely civil letter which is said to have been enclosed to [uncertain: Wildeganchen] — meanwhile nothing is to be gained by this hero, unless it be that Your Most Serene Highness should now wholly win round the man there who recommended him to P — the times are strange now, and in this respect one may speak freely from the heart. Your Serene Highness has, as Eysenhardt tells me, had a fall with the horse — for God's sake I beg, most gracious Prince and Lord, do take some care of yourself — faithful, most humble and obedient servant
+
+    von Triebenfeld.
+
+    Berlin, the 25th of May 1799.
+  names:
+  - de: 'H. Min[ister]:'
+    en: the ministers
+    kind: other
+  - de: Ewr Durchlaucht
+    en: Your Serene Highness
+    kind: person
+  - de: Ewr Hochfürstliche Durchlaucht
+    en: Your Most Serene Highness
+    kind: person
+  - de: P
+    en: P
+    kind: person
+  - de: Wildeganchen
+    en: Wildeganchen
+    kind: other
+  - de: Eysenhardt
+    en: Eysenhardt
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: v. Triebenfeld
+    en: v. Triebenfeld
+    kind: person
+  numbers:
+  - '25'
+  - '1799'

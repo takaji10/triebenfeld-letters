@@ -638,3 +638,16 @@ Transcription, English and summaries 088 and 099 corrected. Readings still doubt
 - 96 p. 1: "d Obrist", written over "Er" (line 7537).
 - 96 p. 3: the first letters of the note at the lower left run off the page image.
 - 99 p. 3: "allen" or "allein gegeben"; "um 13 für falsch" (perhaps "ein B").
+
+## Scan check, letters 100 to 111 (2026-12-23)
+
+Transcription, English and summaries corrected. Readings still doubtful, for a spot sheet:
+
+- 101 p. 3: the abbreviation before "Voss" (line 7903).
+- 102 p. 1: "Patri" (line 8020); p. 2: "Glenck" (one reader "Plenik"); p. 3: "in 5 Wochen" (or 3); "Kur:".
+- 103: "Brzyzer" (one reader "Krzyzer", lines 8104 and 8110); "g[?]" after "solte" (line 8164).
+- 104 p. 2: "Bider" (perhaps "Bieder"); p. 3: "Räthl" (line 8257).
+- 106 p. 3: the "P" with a raised letter (lines 8363 and 8368).
+- 107 p. 1: the capital after "Fürstin" (line 8394); p. 2: "Cosmal", "Heyn".
+- 108: "Schuz" (line 8468).
+- 109: "Gad-Nahmens" (line 8538); "1801" or "1800" in the date (line 8529); the second date beside it.
