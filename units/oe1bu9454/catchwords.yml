@@ -18,36 +18,36 @@
 # Applied by pipeline/build/corpus_pages.py (load_catchwords); the English is
 # kept in step by reference/english_corrections.yml.
 
-- {letter: "22", page: 1, line: 1342, drop: "thut",
+- {letter: "22", page: 1, line: 1343, drop: "thut",
    text: "und noch verlangt das Kammer Gericht 85 und 42 rt. für 127 thut",
    next: "thut zusammen 259 rt Courant. Empich führt den Oppenheimerschen Prozeß der"}
-- {letter: "58", page: 1, line: 4398, drop: "mich",
+- {letter: "58", page: 1, line: 4399, drop: "mich",
    text: "zur Estaffette nach Königsberg sende. Ich weis und habe mich",
    next: "mich überzeugt, daß daher jezt auch nichts zu habe, ist, weil die rebellische"}
-- {letter: "60", page: 2, line: 4634, drop: "Blut",
+- {letter: "60", page: 2, line: 4635, drop: "Blut",
    text: "nebst alle Produkte wieder frey geben. Von dem Blut",
    next: "Blut-Igel van der Lahr schickt wir Graevenitz in diesem Augenblick eine Quittung"}
-- {letter: "72a", page: 3, line: 5730, drop: "an",
+- {letter: "72a", page: 3, line: 5731, drop: "an",
    text: "die Güter wieder haben, 40000 rt für den Wald gebe und sich an",
    next: "anbauen wollen, und wann die Dąbska den Schaden ersezzen und"}
-- {letter: "78", page: 1, line: 6433, drop: "und",
+- {letter: "78", page: 1, line: 6434, drop: "und",
    text: "gleich zu decidiren, sondern mich vorher zu hören, und",
    next: "und über alles, was ihm bedenken machen könnte, sich Aus¬"}
-- {letter: "81", page: 1, line: 6642, drop: "bis",
+- {letter: "81", page: 1, line: 6643, drop: "bis",
    text: "schon das vorgemahl gesagt habe, ich werde daher bis",
    next: "bis zum Eingang Euer durchl. Vollmacht weiter, und"}
-- {letter: "136", page: 11, line: 10050, drop: "zu",
+- {letter: "136", page: 11, line: 10051, drop: "zu",
    text: "weit verpacht, um dadurch die Summa zusammen zu",
    next: "zu bringen. Ich werde es ihn zwar ans Herz legen, umsomehr"}
-- {letter: "162", page: 1, line: 11447, drop: "daß",
+- {letter: "162", page: 1, line: 11448, drop: "daß",
    text: "machen solle, erlies der Minister den Befehl, daß",
    next: "daß keiner Kammer, ohne Vorwißen des Gen[eral]. Finanz De¬"}
-- {letter: "222", page: 1, line: 16038, drop: "die",
+- {letter: "222", page: 1, line: 16039, drop: "die",
    text: "Stössel und Weigel werden befriediget — Sie erhalten den von die",
    next: "die nachgelaßenen Gelder der verstorbenen Fürsten Sacken, welche"}
-- {letter: "238", page: 1, line: 17329, drop: "Ich",
+- {letter: "238", page: 1, line: 17330, drop: "Ich",
    text: "erhielte, Vergebens leider sehnte ich mich längst darnach. Ich",
    next: "Ich freue mich daraus zu sehen, daß ich nicht ganz aus Dero anderun¬"}
-- {letter: "238", page: 2, line: 17354, drop: "einer",
+- {letter: "238", page: 2, line: 17355, drop: "einer",
    text: "Creditoren kräftig beizurücken, und die Bestimmung einer",
    next: "einer billigen Competenz vor mich zu begünstigen, es"}
