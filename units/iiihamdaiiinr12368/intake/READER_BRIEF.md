@@ -47,6 +47,14 @@ to you.**
 - A table: one line per row, cells separated by ` | `, the column heads first.
   Every figure digit by digit; if a figure is doubtful write `[1200?]`.
 
+## A table
+
+Columns: number of the special file | name of the claimant | objectum litis (the
+sum) | state of the case. One row per numbered entry; a cell that runs over
+several lines stays one row, its line ends written as ` / ` and a word broken at
+a line end marked `¬` before the ` / `. Figures digit by digit; the taler sign is
+`rt`.
+
 ## Output
 
 One file per page, written **as soon as that page is read** (before the next):

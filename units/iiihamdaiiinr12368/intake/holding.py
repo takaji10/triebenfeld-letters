@@ -12,10 +12,12 @@ Page edges: the GStA scanner's ruler begins 133 px from the right edge on every
 scan, so 30 px are kept off the left and 150 px off the right.
 
 The scans. 86, from the editor's order 74416 (Downloads\\74416_Lacko,
-2026-12-23). Every side was looked at, and the faint ones again enlarged with
-more contrast, before being marked blank (bleed-through only). Sides left out
-are in SKIP, the reason for some scans in WHY; the fold page shows both so the
-editor can overrule.
+2026-12-23). Sides left out are in SKIP, the reason for some scans in WHY; the
+fold page shows both so the editor can overrule. All 50 dropped sides inside the
+file were checked on contrast-enhanced sheets the same day, after the editor had
+approved the folds: blank or ink showing through, apart from 0003 and 0010
+(approved by the editor) and the repeat photographs 0053 (= 0054) and 0085
+(= 0084). The editor's saved folds are in folds.json.
 """
 import os
 import sys

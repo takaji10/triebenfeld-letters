@@ -7213,3 +7213,14 @@ the export's file name from the form's `data-key` and `data-file`), its data and
   with none is a mistake.
 - `courtbook.fold_sheet(..., why={scan file: reason})` shows the reason for a left-out side on the editor's fold page.
 - The archive drive J: was not connected on this PC; the scans stay in the editor's Downloads folder.
+
+## A refused image view is not a view (III. HA MdA 12368, 2026-12-23)
+
+- The image tool can answer "Viewed image file successfully. You've reached the maximum number of images ..." and
+  show **no picture**. The main session and four sub-agents met it; readers drafted page texts without seeing the
+  page, and Claude settled readings and reported checks from views that show that message. **A result with no
+  picture block is "not seen"**: say so, and re-open or give it to a fresh sub-agent. Never report a check that
+  rests on such a view.
+- Save the budget: one composite picture of many crops (`units/iiihamdaiiinr12368/intake/lines.py`, or a contact
+  sheet) instead of one view per strip. Brief each reader for at most about 40 strips, one page at a time.
+- A file just written by a script may give "does not exist" to the first view; view it again.

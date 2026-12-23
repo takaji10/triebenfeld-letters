@@ -8,30 +8,30 @@ Weigel against her, and that of the Lichnowski brothers. The scans are in
 
 ## What is there
 
-From a survey of thumbnails, to find blank sides and the hand on each page.
-**Nothing has been read for content**, apart from the cover and a few headings
-and datelines; the descriptions below are provisional.
+The hand on each page is in `intake/pages.csv` (a Sonnet reader, from contact
+sheets of the cut pages, 2026-12-23; no page is clipped or blank). 117 pages: the
+cover, 55 fair, 39 drafts, 17 table pages, 5 short notes.
 
-117 written sides, one of them the cover. About 73 are fair hands (letters,
-clerk's copies, translations), about 39 are drafts with corrections, and 4 are
-short registry notes.
+| Pages | Hand |
+|---|---|
+| 0002 | cover |
+| 0005-0052 | mixed: fair pages, drafts and a few notes (the long draft is 0033 right to 0040) |
+| 0053-0059 | fair |
+| 0060 left to 0068 left | the table of creditors |
+| 0068 right to 0080 left | fair |
+| 0080 right to 0084 | drafts, the last in the volume |
 
-| Scans | What it looks like | Hand |
-|---|---|---|
-| 0002 | cover | |
-| 0005-0027 | 1834 to October 1835: reports from Warsaw, translations, letters signed Lichnowsky, ministry drafts | mixed |
-| 0029-0044 | November and December 1835: a report, translations (one appears to be an imperial decree), a long draft (0033-0040), drafts on blue paper | mixed |
-| 0045-0052 | December 1835 to May 1836: short letters and drafts | mixed |
-| 0054-0079, 0080 left | April 1836: a letter to the minister Ancillon with copies from the Oberlandesgericht at Ratibor on Prince Hohenlohe's estate, including a table of creditors (0060-0067) | fair, the cleanest in the volume |
-| 0080-0084 | drafts of 4 May 1836, the last in the volume | drafts |
+**Little has been read for content.** Seen so far: the cover; on 0054 a letter of
+19 April 1836 to the foreign minister Ancillon about the claims of the Polish
+Government Commission of Revenue and Treasury on the estate of the late Prince
+Friedrich Ludwig von Hohenlohe-Ingelfingen, sending reports of the
+Oberlandesgericht at Ratibor; after it the judgment of the Geheime Ober Tribunal
+and its enclosures.
 
-## Page splits (waiting on the editor)
+## Page splits
 
-`units/iiihamdaiiinr12368/intake/holding.py` holds the folds, the page edges
-(30 px off the left, 150 px off the right, clear of the ruler) and the sides left
-out, with the reason for each scan where it matters. Nothing is cut until the
-editor has checked the fold page (`holding.py --sheet`); their saved file goes to
-`intake/folds.json`, then `holding.py --crop`.
+Approved by the editor on 2026-12-23 (`intake/folds.json`); the 117 pages are cut
+into the scan folder's `processed\`.
 
 ## Reading order
 
@@ -39,18 +39,13 @@ The editor: the cleanest pages towards the end first, working backwards, since
 the file is mostly chronological and the late pages give context for the early
 ones.
 
-**Pass 1: the fair pages, last to first.**
+**Pass 1: the fair pages and the table, last to first.** 0080 left back to 0068
+right; the table (0068 left to 0060, read cell by cell and checked against its
+sums); 0059 to 0052; then the other fair pages of 0005-0047 as listed in
+`pages.csv`.
 
-1. The Ratibor enclosure and its covering letter (0080 left back to 0054). The
-   table of creditors (0060-0067) is read cell by cell and checked against its
-   sums.
-2. 0052, 0047, 0045, 0043 left, 0042, 0041, 0033 left to 0029, 0025 left, 0024,
-   0020, 0019, 0015, 0014, 0012 to 0008, 0006 left, 0005.
-
-**Pass 2: the drafts, last to first.** 0084-0080, 0050-0049, 0044-0043,
-0040-0033, 0027-0025, 0023-0021, 0017-0016, 0006 right. By now the report each
-draft answers has been read. The ministry's "zu No. ..." numbers on the drafts
-link them to the journal numbers ("No. ... B.") on the incoming papers.
+**Pass 2: the drafts and notes, last to first.** By then the report each draft
+answers has been read.
 
 ## The index
 
