@@ -503,3 +503,19 @@ The letters marked rough go first.
 brought into line. Letter 1 had a margin note that had never been transcribed ("August hat die an Cosmar
 gegebene Vollmacht schon revocirt"), now added (sideways.yml). Still doubtful: letter 3 "alsiren", letter 4
 "Plaue". Letter 1a has not been read yet.
+
+## Scan check, letters 14 to 16, 18 to 20 and 22 (2026-12-23)
+
+Read against the pages by two readers and settled. English corrected; the
+site is not rebuilt yet. Doubtful readings kept for the spot sheet:
+
+- 14: "die 3 Wesen" (in the note at the foot); "nur in Wien" (or "nun").
+- 15: "Nach B. v.," (page 1: the earlier "B[arbe]. u." is not on the page).
+- 16: "seine Krallen dann" (or "darin").
+- 18: the place names in the list (page 3: "Skokum", "Swiątniki", "Adelow";
+  one reader saw "Mokum", "Swiątnik", "Twelow Hauld"); "Collé" (page 1).
+- 19: "Anhang" at the head (or "Anfang"); "dem Hawich" (or "Stawick").
+- 20: "Gold" bey sich (or "Geld"); "Sommes" (or "Sommer").
+- 22: "und bitte dabey viele" (or "litte"); "Badenski" (or "Dadenski",
+  "Radenski"); "requirte" (or "risquirte").
+
