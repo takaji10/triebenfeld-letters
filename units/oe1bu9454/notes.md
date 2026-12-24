@@ -707,3 +707,14 @@ Ca[u?]sa" and whether the mortgages are on "Schweinersche" or "Schwerinersche"; 
 "A. Hahn" (one reader "Hofer"); 191 the sum "16000" or "18000" in the second page's tableau, "die
 Prusimska" 8,000 on page 1, "Melzer nichts gewahrlos[?] hat", the price per Hufe (600 or 800), and
 "Schenck" where the page looks like "Schand" / "Schmid" (three places).
+
+## Scan check, letters 192 to 202 (2026-12-24)
+
+Transcription and English corrected. For a spot sheet:
+
+- **202, the date.** The text reads "d 20ten Aug 10", the editor's reading of 2026-12-21. Both
+  readers of this check read 30, and letter 201 of 29 August says Weigel is to spend the 30th at
+  Schweinern, the visit this letter reports. The ruling stands until the editor answers.
+- Doubtful: 192 "Giese" or "Kiese"; 196 "verstochen"; 197 "[H?] Etats Sachen"; 198 p. 2 the name
+  "Geh. Rath Sa[?]" and the initial of "Nahmens R[?]", p. 3 "die B gegen sich gereizt",
+  "Hinterwärts", "Kontwicz[?]"; 200 "Brufurt"; 201 "Poninskischen", "Sequentz".
