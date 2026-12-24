@@ -699,3 +699,11 @@ Transcription and English corrected. Readings still doubtful, for a spot sheet: 
 new villages (the page has ditto dashes where the text writes the words out; "Stettensfeld",
 "Przybielaw"); 179 "Chaluppner", "Radki", "Echaust", the names before "und Kontop", and whether the
 margin letters A to E are to be transcribed; 185 "Haehneln"; 186 "Rhein" wine.
+
+## Scan check, letters 187 to 191 (2026-12-24)
+
+Transcription and English corrected. Readings still doubtful, for a spot sheet: letter 187 "Jura
+Ca[u?]sa" and whether the mortgages are on "Schweinersche" or "Schwerinersche"; 189 the signature
+"A. Hahn" (one reader "Hofer"); 191 the sum "16000" or "18000" in the second page's tableau, "die
+Prusimska" 8,000 on page 1, "Melzer nichts gewahrlos[?] hat", the price per Hufe (600 or 800), and
+"Schenck" where the page looks like "Schand" / "Schmid" (three places).
