@@ -692,3 +692,10 @@ Sümchen[?]" of 130,000; 170 the signature "A. Hahn"; 171 the letter's own date 
 a later pencil note reads 24 March; 172 "werden kan[?]", "gefahren"/"abfahren"; 173 "erhält in Schenck
 Gehalt" (perhaps "er Schenck"), "Ermeßen"; 175 "Haugk[?]". Letter 166's figure reads 31,000 (one
 reader 35,000).
+
+## Scan check, letters 177 to 186 (2026-12-24)
+
+Transcription and English corrected. Readings still doubtful, for a spot sheet: letter 177 the list of
+new villages (the page has ditto dashes where the text writes the words out; "Stettensfeld",
+"Przybielaw"); 179 "Chaluppner", "Radki", "Echaust", the names before "und Kontop", and whether the
+margin letters A to E are to be transcribed; 185 "Haehneln"; 186 "Rhein" wine.
