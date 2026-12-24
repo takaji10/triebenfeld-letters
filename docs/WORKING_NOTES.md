@@ -7235,3 +7235,14 @@ written '9t' is read only to the month. The fix is a ruling in rulings.yml: the 
 dates: supplied: (four values) or dates: inferred: (five, with the reason), not directly under dates:.
 catchwords.yml and sideways.yml quote whole corpus lines and must follow a corrected line.
 
+## The publisher holds pages back without failing (2026-12-24)
+
+`publish_translations.py` leaves out a page whose German has Anweisung/Abweisung or
+committirt/exmittirt unless the page's English entry flags the word (`flagged: [{de, why}]`). It only
+prints "held back"; the build and `verify_site.py` still pass, and the page is gone from the site.
+A scan-check script that rewrote `doc<N>.yml` without `flagged:` dropped six pages this way. After a
+publish, read `publish.log` for "held back", and keep the flags when rewriting a translation file.
+
+A scan check is not finished until the summaries, the quotations elsewhere (eras, `links.yml`,
+`reference/`, NEEDS_CONFIRMATION) and the page counts have been compared with the corrected English
+(the editor asked, 2026-12-24).
