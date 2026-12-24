@@ -7306,3 +7306,18 @@ corrected English (the editor asked, 2026-12-24).
 - Readers told "write nothing until the pictures have appeared" still drafted first (all six of the later ones on this
   file). Two drafts made up by two readers do not agree word for word, so compare them and then look at each whole
   page once: that caught "Intercess." read as "Interesse" by both.
+
+## The editor's photographs and the site's design (2026-12-24)
+
+Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
+
+- The photographs are in `J:\Documents\Archive\Genealogy\References\Photos`, a folder per place; read only. Its
+  subfolder `Photos` is a Lightroom catalogue, not pictures. "Fengler & Flatt" shows other regions.
+- **A Canon CR2 needs no RAW software**: it holds a full JPEG. Read the first TIFF directory; tags 0x111 and 0x117
+  give the JPEG's offset and length, 0x112 its rotation. Many CR2 files have a JPEG beside them: count each once.
+- The Canon files checked have no GPS; the phone pictures (`PXL_...`) do. Strip the metadata from every web copy.
+- The built site is about 890 MB against GitHub Pages' 1 GB: a large set of pictures goes into
+  `triebenfeld-maps-2`, not here.
+- Playwright from Python is installed on the desktop, but its browser is not; the editor's Chrome extension works
+  once Chrome is open. WebFetch gives a page's words only: to judge a design, look at it in the browser.
+- For design work, look at pictures as contact sheets first (thirty thumbnails to an image).

@@ -36,6 +36,7 @@ were true when they were written.
 | [EDITOR_NOTES_2026-12-05_PLAN.md](EDITOR_NOTES_2026-12-05_PLAN.md) | The editor's 48 notes of 2026-12-05 on the document view, the writing style, the People, person, Places and place pages: six phases, the standard way of showing references, and the questions waiting on the editor. |
 | [LATIN_AUDIT_PLAN.md](LATIN_AUDIT_PLAN.md) | The full audit of the Latin transcriptions (2026-11-27): scope, the standard, the tilde expansions, two readers per page, and the sweep of every summary, page, era essay and index a correction touches. Waiting on the editor's answers. |
 | [ADDING_A_MAP.md](ADDING_A_MAP.md) | The checklist for bringing one map in: what the editor does, what Claude runs, the traps found on the first map (Łukom 1766). |
+| [SITE_EXPERIENCE_PLAN.md](SITE_EXPERIENCE_PLAN.md) | How a newcomer meets the site (2026-12-24): the journey, the look, the editor's photographs, and a trial of three pages. Planned, not built. |
 | [MISSING_SOURCES.md](MISSING_SOURCES.md) | The running list of sources the edition cites and does not yet hold, for the editor to bring in; the gazetteer's part made by `pipeline/gazetteer/gazetteer.py --missing`. |
 | [CHANGELOG.md](CHANGELOG.md) | What changed and why, in order. |
 

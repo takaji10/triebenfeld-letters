@@ -6,7 +6,18 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-33 open: 4 decision, 6 task, 15 claude, 8 waiting.
+34 open: 5 decision, 6 task, 15 claude, 8 waiting.
+
+## The site as a visitor meets it (2026-12-24)
+
+- [ ] **Decide whether to build the trial of a new home page** (`t1017-site-experience-trial`, decision). Claude has written a plan for how a newcomer meets the site
+      (docs/SITE_EXPERIENCE_PLAN.md). It proposes a trial of three pages on a separate
+      branch: a home page that opens on your photographs, a guided walk through the
+      boundary dispute between Trąbczyn and Łukom that ends at the corner mounds near
+      Studzianka, and the page of Łazińsk Pierwszy with photographs. The live site does
+      not change during the trial.
+      Options: Build the trial as planned / Build it, but with the colonists of Łazińsk as the first story / Change the plan first
+      Concerns: [Łazińsk Pierwszy](/places/lazinsk-pierwszy/), [Studzianka](/places/studzianka/)
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
 

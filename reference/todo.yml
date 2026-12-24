@@ -1,6 +1,27 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1017-site-experience-trial
+  group: The site as a visitor meets it (2026-12-24)
+  title: 'Decide whether to build the trial of a new home page'
+  kind: decision
+  text: 'Claude has written a plan for how a newcomer meets the site (docs/SITE_EXPERIENCE_PLAN.md). It proposes
+    a trial of three pages on a separate branch: a home page that opens on your photographs, a guided walk through
+    the boundary dispute between Trąbczyn and Łukom that ends at the corner mounds near Studzianka, and the page of
+    Łazińsk Pierwszy with photographs. The live site does not change during the trial.'
+  options:
+  - Build the trial as planned
+  - Build it, but with the colonists of Łazińsk as the first story
+  - Change the plan first
+  links:
+  - type: place
+    slug: lazinsk-pierwszy
+    label: Łazińsk Pierwszy
+  - type: place
+    slug: studzianka
+    label: Studzianka
+  nc: ''
+  audit_note: ''
 - id: t1015-nr12368-integrity
   group: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
   title: 'Nr. 12368: settle the 204 differences, then read the drafts'

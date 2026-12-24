@@ -4,6 +4,10 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-24: a plan for how a newcomer meets the site
+
+`docs/SITE_EXPERIENCE_PLAN.md`: what a visitor meets today, four kinds of visitor, the look, the editor's photographs, and a trial of three pages. Nothing on the site changed.
+
 ## 2026-12-23: Oe 1 Bü 9454, the letters marked rough read again
 
 Letters 38, 46, 114, 138, 161, 176, 217 and 296 were read against the scans (two readers a page, every difference settled on the image), their English made again and their summaries rewritten. With letters 17, 21, 33 and 36 this finishes the twelve marked rough; the mark is removed.
