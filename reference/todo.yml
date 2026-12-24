@@ -1,6 +1,27 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
+- id: t1015-nr12368-integrity
+  group: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
+  title: 'Nr. 12368: settle the 204 differences, then read the drafts'
+  kind: task
+  text: 'A blind second reading of the 74 transcribed pages differs from our text in 204 places. Claude settles them on the scans, then transcribes the 39 draft pages. Say "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.'
+  options: []
+  links: []
+  nc: ''
+  audit_note: ''
+- id: t1013-nr12368-page-splits
+  group: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
+  title: 'Nr. 12368: send the unit''s metadata'
+  kind: task
+  text: 'The third volume of the Foreign Ministry''s file on Michalina Miączyńska''s claim (January 1834
+    to May 1836) is being transcribed; your page splits are applied. Send the unit''s metadata (title,
+    link to the archive''s catalogue, and any transcription you have), which the holding''s page needs.
+    The plan and the progress are in docs/NR12368_PLAN.md.'
+  options: []
+  links: []
+  nc: ''
+  audit_note: ''
 - id: t1012-oe1bu14525-doubtful-readings
   group: Oe 1 Bü 14525 - doubtful readings (2026-12-23)
   title: 'Oe 1 Bü 14525: answer the spot sheet of doubtful readings'
@@ -16,7 +37,7 @@ items:
     label: The spot sheet
   nc: ''
   audit_note: ''
-- id: t1013-oe1bu9454-scan-check-rest
+- id: t1016-oe1bu9454-scan-check-rest
   group: The holdings (found 2026-12-01)
   title: Finish the scan check of Oe 1 Bü 9454 (letters 213 to 303)
   kind: claude
@@ -453,7 +474,7 @@ items:
     4 done The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside
     unused'
   - 'Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not
-    begun) and Oe 1 Bü 9454 (870; checked to letter 212, the rest in t1013)'
+    begun) and Oe 1 Bü 9454 (870; checked to letter 212, the rest in t1016)'
   options: []
   links:
   - type: unit
@@ -620,6 +641,12 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1014-nr12368-spot-sheet
+  title: 'Nr. 12368: the ten readings on the spot sheet'
+  date: '2026-12-23'
+  answer: All ten answered
+  note: The answers are applied to the transcription. Two stay open, the signature of the account of 18
+    February 1836 and the day in May of the consul's letter.
 - id: t1011-scan-check-oe1bu14525
   title: The scan check of Oe 1 Bü 14525
   date: '2026-12-23'

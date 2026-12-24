@@ -66,7 +66,7 @@ Free: the readers are part of the session; no paid model run.
 | Kalisz Gr.425 | 2026-12-01 | 3 corrections; 1 question | 2026-12-02 |
 | Konin Gr.136 (leaves 121v, 122) | 2026-12-01 | a skipped line and word, 6 more; 5 questions | 2026-12-02 |
 | Nr. 12765 (all but doc. 10, done 2026-12-01) | 2026-12-02, Claude and two readers | 120 corrections; 6 questions (t956) | 2026-12-02 |
-| Oe 1 Bü 9454, letters 1 to 212 (and 217, 296) | 2026-12-23/24 | see the holding's notes.md; 213 to 303 open (to-do t1013) | 2026-12-24 |
+| Oe 1 Bü 9454, letters 1 to 212 (and 217, 296) | 2026-12-23/24 | see the holding's notes.md; 213 to 303 open (to-do t1016) | 2026-12-24 |
 | Nr. 3709 | 2026-12-02, Claude and two readers (docs 1-3 read again) | 30 corrections; 2 questions (t956) | 2026-12-02 |
 
 The spot sheet for groups 1 and 2 (t955, t956; 24 rows across six holdings, each with a crop): built

@@ -1636,7 +1636,7 @@ written until there is a witness or a better scan.
 - Places read tentatively, still marked: Sa[?]en.
 - **Scan check (2026-12-23/24).** Letters 1 to 212, 217 and 296 are read against the
   scans; the doubtful readings are listed in the holding's `notes.md` for a spot sheet
-  (to-do t1013). No letter is marked rough any more.
+  (to-do t1016). No letter is marked rough any more.
 - **Correspondents not known.** No signature or address to go on: 14, 20,
   72, 101, 109, 122, 132, 135, 150, 179a, 186, 202, 207, 224, 257, 285.
   Recorded in `correspondents.json`; do not rerun `derive_correspondents.py`.

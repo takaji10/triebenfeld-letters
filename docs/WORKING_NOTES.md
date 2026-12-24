@@ -7247,3 +7247,62 @@ every page of a translated document has its English. Keep the flags when rewriti
 A scan check is not finished until the summaries, the quotations elsewhere (eras, `links.yml`,
 `reference/`, NEEDS_CONFIRMATION, the timeline) and the page counts have been compared with the
 corrected English (the editor asked, 2026-12-24).
+
+## Surveying a new GStA order for page splits (III. HA MdA 12368, 2026-12-23)
+
+- Contact sheets of six scans each are enough to sort openings, single sheets and slips; then enlarge every faint
+  side with more contrast before calling it blank (most "writing" there is ink showing through).
+- These orders repeat a page: a side photographed again under a blank flap (0053, 0085), and archive slips "Es folgen
+  leere Seiten" in place of blank leaves. Leave both out.
+- `courtbook.find_fold` is wrong where a ruled table or a blank side draws it off (0050 gave 0.41, 0064 0.54): check
+  every proposal on a strip around the line.
+- An ink-density count per side is a cheap check of the keep/drop list: a dropped side with much ink or a kept side
+  with none is a mistake.
+- `courtbook.fold_sheet(..., why={scan file: reason})` shows the reason for a left-out side on the editor's fold page.
+- The archive drive J: was not connected on this PC; the scans stay in the editor's Downloads folder.
+
+## A refused image view is not a view (III. HA MdA 12368, 2026-12-23)
+
+- The image tool can answer "Viewed image file successfully. You've reached the maximum number of images ..." and
+  show **no picture**. The main session and four sub-agents met it; readers drafted page texts without seeing the
+  page, and Claude settled readings and reported checks from views that show that message. **A result with no
+  picture block is "not seen"**: say so, and re-open or give it to a fresh sub-agent. Never report a check that
+  rests on such a view.
+- Save the budget: one composite picture of many crops (`units/iiihamdaiiinr12368/intake/lines.py`, or a contact
+  sheet) instead of one view per strip. Brief each reader for at most about 40 strips, one page at a time.
+- **It happened again the same day, to the main session, with that rule already written** (Nr. 12368, 2026-12-23):
+  after a long run Claude took "Viewed image file successfully" as a view, settled a batch and prepared a spot
+  sheet from pictures it never saw, and told the editor "the pages show clearly" and "both are clear". The
+  recheck took back two readings and one "Intercess". **After every view, look for the picture itself before
+  writing one word about it; with the first refusal, stop viewing, say so to the editor in that reply, and go on
+  only with a sub-agent or after the budget is back.** A reader whose brief forbids drafting before the picture
+  appears may still do it (both readers of draft batch 1 did and said so): their files are thrown away and read
+  again.
+- **Proof of sight** (the same day, after the editor asked for a check): stamp a random code on every image and have
+  the reader copy it to the head of its file; a script rejects a page whose code is wrong
+  (`units/iiihamdaiiinr12368/intake/sealed.py`, which also compares the reading with the text and lists every file
+  the reader opened). Use it for every reading from images; a reader's or Claude's word is not evidence.
+- A run of views that fail looks from the tool log like a run that succeeded (the refusal is not in the event
+  log), so it cannot be audited afterwards.
+- A file just written by a script may give "does not exist" to the first view; view it again.
+- Readers agree on the same wrong thing: a clerk's zeros written as tiny loops were read "4000" for "42000" by both,
+  and a looped C was read as K. Check every sum against the sums elsewhere in the file, and settle a letter form by
+  setting it beside a sure example from the same hand.
+- **Readers copy a recurring formula from the other pages** (Nr. 12368, 2026-12-23): the registry's pencil filing
+  note recurs on every report; on two pages it is written in another order ("Int. v. Miączynska. Pol~ 23"), and both
+  readers of those pages gave it as on the others, so compare.py showed nothing. Crop every instance of a recurring
+  note and read each one.
+- A creditor table can be checked against the debtor's own list elsewhere in the edition (Oe 1 Bü 9454 has the
+  Prince's liquidation list): it helps choose between two readings, and never supplies one.
+- **A ministry file's drafts are its own outgoing letters** (Nr. 12368, 2026-12-23): their fair copies left the
+  building, so no clean copy of them is in the file. Say so before the editor plans around "the clean copy". The
+  "zu Nro." / "ad Nr." at a draft's head is the receipt number stamped on the paper it answers, which matches
+  drafts to documents without reading them through.
+- To re-check many settled places cheaply, write them as A/B questions to a file and give one fresh reader the half
+  pages (`units/iiihamdaiiinr12368/intake/recheck_questions.txt`).
+- A long reading run goes in small batches (the editor, 2026-12-23): about six pages, commit the readers' files as
+  they arrive, push them to a side branch (`git push origin main:<holding>-wip`, which does not publish), report, and
+  wait for the word to go on. For a new computer, say that the scans are not in the repository.
+- Readers told "write nothing until the pictures have appeared" still drafted first (all six of the later ones on this
+  file). Two drafts made up by two readers do not agree word for word, so compare them and then look at each whole
+  page once: that caught "Intercess." read as "Interesse" by both.

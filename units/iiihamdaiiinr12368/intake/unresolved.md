@@ -1,0 +1,61 @@
+# III. HA MdA, III. Nr. 12368: doubtful readings
+
+The text stands as given until decided.
+
+| Page | Text stands as | The other possibility | Note |
+|---|---|---|---|
+| 0005_a2 | `pr. 1[2?] Januar 1834` | | receipt stamp; the editor's reading (spot sheet) |
+| 0067_a2, 0068_a1 | `(gez.) [Mu…?]` | `Mussow`, `Müller`, `Mühler` | signature of the account of 18 February 1836; left so by the editor |
+| 0042_a2 | `[?]. May` | `1.`, `5.`, `8.` | date of the consul's letter No. 980; the editor cannot tell |
+| 0074_a2 | `ad gravamem revis:` (twice) | `gravamen` | the readers differ; the last letter has a stroke too many for n, too few to be sure |
+| 0074_a2 | `9543 B[dc?] 41` | | office mark at the foot |
+| 0061_a2 | `einstweilen` | `einstwieder` | creditor 30, state of the case |
+| 0067_a2 | `22506` | | written so (seen again); 1560 and this should make the 24120 below, which needs 22560 |
+| 0041_a2 to 0043_a1 | `Trąbczyn` | `Trzbczyn` | the "ą" is made like a "z" in this hand |
+| 0045_a2, 0052_a2, 0008_a2, 0010_a2 | `[Eich…?]` | `Eichhorn` | signature under the Berlin note; a guess from the ministry, not from the letters seen |
+| 0047_a2 | `hochgeneigt[en?]`, `Mühl.` | | |
+| 0052_a2 | `e. a. Vol. II` | `III` | faint pencil; this is volume III |
+| 0008_a2, 0014_a2 | `[?]`, `[Pf?]`, `[5853?]` | | paraphs and a number at the cut edge |
+| 0076_a2 | `[im?] Verfolge` | `in` | |
+| 0002_a | three dates left out | `14 Januar 1834`, `21 Octbr 1835`, `10 Januar 1836` | written at the top of the cover and struck through by one stroke, so left out as struck text; they may be dates for taking the file up again |
+
+## The spot sheet, answered 2026-12-23
+
+The editor's readings: "Grottawsky", "Sinne", 2220, "Ottenfosser", "Weyl",
+76,791, "Altmann", 12 January (with doubt); the signature "[Mu…?]" and the day
+in May stay. **For the index of people** (the editor): creditor 46 "Sinne" and
+the "Linne" of the Prince's list (Oe 1 Bü 9454) must be the same; so must
+"Ottenfosser" here and the list's "Ottensoser".
+
+## Settled when the spot sheet was prepared, 2026-12-23
+
+**The first version of this list was written from views that had shown no
+picture.** Every item was checked again the same day on images that showed
+(`settle.py`, `LATER`):
+
+- The pencil note's middle word cannot be told apart on the image: it stands
+  as "[Interess:?]" ("Intercess" is the file class on the cover).
+- On 0014 and 0024 the note is in another order than both readers gave:
+  "[Inter:?] v. Miączynska. Polen 23." and "Int. v. Miączynska Pol~ 23".
+- 0054: "B. pr:" (not "Ps."), "e. a. vol. III", and the pencil note.
+- 0057 "2,541,873"; 0059 "13t Maerz 1819"; 0009 "Niderstetter".
+- The table: "Slawentzitz", "Ruprechtischen", "Siebert", "Fürst", "Bruner",
+  "Kaffetier", "5900", "Kuchsche", "Scheffler", "2 1/2", "Grotta",
+  "Kühschmalz".
+- **Taken back:** creditor 54 stays "[Oltm…?]" (the ending may be "-ann" or
+  "-enn"); the mortgage bond of Raudnitz and Raschdorff stays "M. [9?]".
+- "Panofnasche" stands as written (the Prince's list has "Panofskaschen").
+
+**Not proved until the integrity check** (`intake/sealed.py`, begun 2026-12-23):
+the readers' files and Claude's choices between them in the earlier batches. The
+session log cannot show which views returned a picture, so neither can be
+certified from it. (This note first said that the readers' files were sound;
+that had not been shown.)
+
+## Checked again, 2026-12-23
+
+The disputed places of scans 0057 to 0079 were judged again on the images by a
+fresh reader (`intake/recheck_questions.txt`, `recheck_answers.txt`: 47 the
+first reading, 28 the second, 22 unsure), and the places that changed anything
+of substance were looked at once more ("Brehling" for "Biehling"; 6370; G
+Dankelman; Paciscenten).
