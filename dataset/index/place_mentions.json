@@ -19090,6 +19090,15 @@
     "doc_line": 90
    },
    {
+    "uid": "oe1bu9454-88",
+    "surface": "Breslau",
+    "page": 2,
+    "page_id": "0184_a1",
+    "scan": "Oe_1_Bu_9454_0184_a1-L88_02.jpg",
+    "line": 7110,
+    "doc_line": 43
+   },
+   {
     "uid": "oe1bu9454-90",
     "surface": "Breslau",
     "page": 1,
@@ -19567,15 +19576,6 @@
     "doc_line": 186
    },
    {
-    "uid": "oe1bu9454-118a",
-    "surface": "Breslau",
-    "page": 2,
-    "page_id": "0237_a1",
-    "scan": "Oe_1_Bu_9454_0237_a1-L118a_02.jpg",
-    "line": 8959,
-    "doc_line": 38
-   },
-   {
     "uid": "oe1bu9454-117",
     "surface": "Breslau",
     "page": 2,
@@ -19583,6 +19583,15 @@
     "scan": "Oe_1_Bu_9454_0235_a1-L117_02.jpg",
     "line": 8896,
     "doc_line": 47
+   },
+   {
+    "uid": "oe1bu9454-118a",
+    "surface": "Breslau",
+    "page": 2,
+    "page_id": "0237_a1",
+    "scan": "Oe_1_Bu_9454_0237_a1-L118a_02.jpg",
+    "line": 8959,
+    "doc_line": 38
    },
    {
     "uid": "oe1bu9454-118b",
@@ -21194,15 +21203,6 @@
     "scan": "Oe_1_Bu_14526_0002_b-L1_01.jpg",
     "line": 33,
     "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-88",
-    "surface": "Breslau",
-    "page": 2,
-    "page_id": "0184_a1",
-    "scan": "Oe_1_Bu_9454_0184_a1-L88_02.jpg",
-    "line": 7110,
-    "doc_line": 43
    },
    {
     "uid": "oe1bu9454-303",
@@ -28533,7 +28533,7 @@
    },
    {
     "uid": "oe1bu9454-130",
-    "surface": "Betscher",
+    "surface": "Betschner",
     "page": 1,
     "page_id": "0249_a2",
     "scan": "Oe_1_Bu_9454_0249_a2-L130_01.jpg",
@@ -28578,7 +28578,7 @@
    },
    {
     "uid": "oe1bu9454-136",
-    "surface": "Betsche",
+    "surface": "Betschen",
     "page": 12,
     "page_id": "0268_a",
     "scan": "Oe_1_Bu_9454_0268_a-L136_12.jpg",
@@ -28587,7 +28587,7 @@
    },
    {
     "uid": "oe1bu9454-137",
-    "surface": "Betsche",
+    "surface": "Betsch",
     "page": 1,
     "page_id": "0268_b",
     "scan": "Oe_1_Bu_9454_0268_b-L137_01.jpg",
@@ -28641,7 +28641,7 @@
    },
    {
     "uid": "oe1bu9454-140",
-    "surface": "Betsche",
+    "surface": "Betschen",
     "page": 5,
     "page_id": "0276_b",
     "scan": "Oe_1_Bu_9454_0276_b-L140_05.jpg",
@@ -29055,7 +29055,7 @@
    },
    {
     "uid": "oe1bu9454-158",
-    "surface": "Betscher",
+    "surface": "Betschener",
     "page": 4,
     "page_id": "0302_a1",
     "scan": "Oe_1_Bu_9454_0302_a1-L158_04.jpg",
@@ -34187,7 +34187,7 @@
  {
   "entity": "kolno",
   "display": "Kolno (Kulm)",
-  "count": 154,
+  "count": 155,
   "documents": [
    "agad11740273-2",
    "app53150kaliszgr414-1",
@@ -34253,6 +34253,7 @@
    "oe1bu14526-5",
    "oe1bu9454-102",
    "oe1bu9454-103",
+   "oe1bu9454-130",
    "oe1bu9454-134",
    "oe1bu9454-135",
    "oe1bu9454-136",
@@ -34949,6 +34950,15 @@
     "scan": "Oe_1_Bu_14525_0034_a2-L12_05.jpg",
     "line": 1390,
     "doc_line": 123
+   },
+   {
+    "uid": "oe1bu9454-130",
+    "surface": "Kulm",
+    "page": 1,
+    "page_id": "0249_a2",
+    "scan": "Oe_1_Bu_9454_0249_a2-L130_01.jpg",
+    "line": 9355,
+    "doc_line": 5
    },
    {
     "uid": "oe1bu9454-135",
@@ -46608,6 +46618,33 @@
     "doc_line": 82
    },
    {
+    "uid": "oe1bu9454-88",
+    "surface": "Krotoszyn",
+    "page": 1,
+    "page_id": "0183_b",
+    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
+    "line": 7074,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-88",
+    "surface": "Krotoszyn",
+    "page": 1,
+    "page_id": "0183_b",
+    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
+    "line": 7080,
+    "doc_line": 14
+   },
+   {
+    "uid": "oe1bu9454-88",
+    "surface": "Krotoszyn",
+    "page": 1,
+    "page_id": "0183_b",
+    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
+    "line": 7086,
+    "doc_line": 20
+   },
+   {
     "uid": "oe1bu9454-89",
     "surface": "Krotoszyn",
     "page": 1,
@@ -46750,40 +46787,13 @@
     "scan": "Oe_1_Bu_9454_0213_b-L103_01.jpg",
     "line": 8094,
     "doc_line": 12
-   },
-   {
-    "uid": "oe1bu9454-88",
-    "surface": "Krotoszyn",
-    "page": 1,
-    "page_id": "0183_b",
-    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
-    "line": 7074,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-88",
-    "surface": "Krotoszyn",
-    "page": 1,
-    "page_id": "0183_b",
-    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
-    "line": 7080,
-    "doc_line": 14
-   },
-   {
-    "uid": "oe1bu9454-88",
-    "surface": "Krotoszyn",
-    "page": 1,
-    "page_id": "0183_b",
-    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
-    "line": 7086,
-    "doc_line": 20
    }
   ]
  },
  {
   "entity": "frankfurt-an-der-oder",
   "display": "Frankfurt an der Oder",
-  "count": 55,
+  "count": 56,
   "documents": [
    "iiihamdaiiinr12765-2",
    "iiihamdaiiinr12765-3",
@@ -46860,6 +46870,15 @@
     "scan": "Oe_1_Bu_9454_0254_a1-L133_02.jpg",
     "line": 9527,
     "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-133",
+    "surface": "Franckfurth",
+    "page": 3,
+    "page_id": "0254_a2",
+    "scan": "Oe_1_Bu_9454_0254_a2-L133_03.jpg",
+    "line": 9536,
+    "doc_line": 42
    },
    {
     "uid": "oe1bu9454-133",
@@ -48018,7 +48037,7 @@
    },
    {
     "uid": "oe1bu9454-146",
-    "surface": "Swięcia",
+    "surface": "Swięcier",
     "page": 2,
     "page_id": "0284_a1",
     "scan": "Oe_1_Bu_9454_0284_a1-L146_02.jpg",
@@ -55244,6 +55263,15 @@
     "doc_line": 82
    },
    {
+    "uid": "oe1bu9454-88",
+    "surface": "Polajewo",
+    "page": 1,
+    "page_id": "0183_b",
+    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
+    "line": 7075,
+    "doc_line": 9
+   },
+   {
     "uid": "oe1bu9454-89",
     "surface": "Polajewo",
     "page": 1,
@@ -55269,15 +55297,6 @@
     "scan": "Oe_1_Bu_9454_0195_a-L94_01.jpg",
     "line": 7444,
     "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-88",
-    "surface": "Polajewo",
-    "page": 1,
-    "page_id": "0183_b",
-    "scan": "Oe_1_Bu_9454_0183_b-L88_01.jpg",
-    "line": 7075,
-    "doc_line": 9
    }
   ]
  },
@@ -65102,45 +65121,6 @@
   ]
  },
  {
-  "entity": "ladek",
-  "display": "Lądek",
-  "count": 3,
-  "documents": [
-   "agad1169011745-1",
-   "kdw-4",
-   "oe1bu9454-115"
-  ],
-  "mentions": [
-   {
-    "uid": "kdw-4",
-    "surface": "Lądek",
-    "page": 1,
-    "page_id": "0004_a",
-    "scan": "",
-    "line": 29,
-    "doc_line": 5
-   },
-   {
-    "uid": "agad1169011745-1",
-    "surface": "Lądek",
-    "page": 1,
-    "page_id": "0401_a1",
-    "scan": "AGAD_1_169_0_1_1745_0401_a1-L1_01.jpg",
-    "line": 18,
-    "doc_line": 16
-   },
-   {
-    "uid": "oe1bu9454-115",
-    "surface": "Lądek",
-    "page": 2,
-    "page_id": "0232_a1",
-    "scan": "Oe_1_Bu_9454_0232_a1-L115_02.jpg",
-    "line": 8781,
-    "doc_line": 33
-   }
-  ]
- },
- {
   "entity": "radolin",
   "display": "Radolin",
   "count": 3,
@@ -65870,6 +65850,35 @@
     "scan": "Oe_1_Bu_9454_0537_b-L300_01.jpg",
     "line": 21354,
     "doc_line": 4
+   }
+  ]
+ },
+ {
+  "entity": "ladek",
+  "display": "Lądek",
+  "count": 2,
+  "documents": [
+   "agad1169011745-1",
+   "kdw-4"
+  ],
+  "mentions": [
+   {
+    "uid": "kdw-4",
+    "surface": "Lądek",
+    "page": 1,
+    "page_id": "0004_a",
+    "scan": "",
+    "line": 29,
+    "doc_line": 5
+   },
+   {
+    "uid": "agad1169011745-1",
+    "surface": "Lądek",
+    "page": 1,
+    "page_id": "0401_a1",
+    "scan": "AGAD_1_169_0_1_1745_0401_a1-L1_01.jpg",
+    "line": 18,
+    "doc_line": 16
    }
   ]
  },

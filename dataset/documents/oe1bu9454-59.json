@@ -17,7 +17,7 @@
  "year": 1809,
  "month": 7,
  "day": 11,
- "place": "Kontopp",
+ "place": "Kontop",
  "sender": "von Triebenfeld",
  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
  "line_start": 4476,
@@ -662,7 +662,7 @@
    "page": 4
   }
  ],
- "place_canonical": "Kontopp",
+ "place_canonical": "Kontop",
  "place_mentions": [
   {
    "entity": "koenigsberg",

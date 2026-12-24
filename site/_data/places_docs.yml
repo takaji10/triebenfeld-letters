@@ -8423,7 +8423,7 @@ frankfurt-an-der-oder:
     uid: oe1bu9454-133
     url: /documents/oe1bu9454/133/
     unit_label: HZAN Oe 1 Bü 9454
-    n: 2
+    n: 3
   - id: '134'
     uid: oe1bu9454-134
     url: /documents/oe1bu9454/134/
@@ -9504,7 +9504,7 @@ coblenz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kolno:
-  docs: 75
+  docs: 76
   span: 1767–1819
   letters:
   - id: '1'
@@ -9752,6 +9752,11 @@ kolno:
     url: /documents/oe1bu14525/12/
     unit_label: Oe 1 Bü 14525
     n: 6
+  - id: '130'
+    uid: oe1bu9454-130
+    url: /documents/oe1bu9454/130/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '135'
     uid: oe1bu9454-135
     url: /documents/oe1bu9454/135/
@@ -10469,6 +10474,11 @@ krotoszyn:
     url: /documents/oe1bu9454/87/
     unit_label: HZAN Oe 1 Bü 9454
     n: 11
+  - id: '88'
+    uid: oe1bu9454-88
+    url: /documents/oe1bu9454/88/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 3
   - id: '89'
     uid: oe1bu9454-89
     url: /documents/oe1bu9454/89/
@@ -10504,11 +10514,6 @@ krotoszyn:
     url: /documents/oe1bu9454/103/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
-  - id: '88'
-    uid: oe1bu9454-88
-    url: /documents/oe1bu9454/88/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 3
 kuligowo:
   docs: 9
   span: 1797–1804
@@ -10641,8 +10646,8 @@ lassowitz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 ladek:
-  docs: 3
-  span: 1261–1802
+  docs: 2
+  span: 1261–1797
   letters:
   - id: '4'
     uid: kdw-4
@@ -10653,11 +10658,6 @@ ladek:
     uid: agad1169011745-1
     url: /documents/agad1169011745/1/
     unit_label: AGAD 1/169/0/1/1745
-    n: 1
-  - id: '115'
-    uid: oe1bu9454-115
-    url: /documents/oe1bu9454/115/
-    unit_label: HZAN Oe 1 Bü 9454
     n: 1
 liegnitz:
   docs: 1
@@ -11773,6 +11773,11 @@ polajewo:
     url: /documents/oe1bu9454/87/
     unit_label: HZAN Oe 1 Bü 9454
     n: 5
+  - id: '88'
+    uid: oe1bu9454-88
+    url: /documents/oe1bu9454/88/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '89'
     uid: oe1bu9454-89
     url: /documents/oe1bu9454/89/
@@ -11781,11 +11786,6 @@ polajewo:
   - id: '94'
     uid: oe1bu9454-94
     url: /documents/oe1bu9454/94/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
-  - id: '88'
-    uid: oe1bu9454-88
-    url: /documents/oe1bu9454/88/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 pommern:
@@ -16191,6 +16191,11 @@ breslau:
     url: /documents/oe1bu9454/87/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
+  - id: '88'
+    uid: oe1bu9454-88
+    url: /documents/oe1bu9454/88/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '90'
     uid: oe1bu9454-90
     url: /documents/oe1bu9454/90/
@@ -16366,14 +16371,14 @@ breslau:
     url: /documents/oe1bu14525/21/
     unit_label: Oe 1 Bü 14525
     n: 3
-  - id: 118a
-    uid: oe1bu9454-118a
-    url: /documents/oe1bu9454/118a/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
   - id: '117'
     uid: oe1bu9454-117
     url: /documents/oe1bu9454/117/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: 118a
+    uid: oe1bu9454-118a
+    url: /documents/oe1bu9454/118a/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: 118b
@@ -16875,11 +16880,6 @@ breslau:
     uid: oe1bu14526-1
     url: /documents/oe1bu14526/1/
     unit_label: Oe 1 Bü 14526
-    n: 1
-  - id: '88'
-    uid: oe1bu9454-88
-    url: /documents/oe1bu9454/88/
-    unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '303'
     uid: oe1bu9454-303

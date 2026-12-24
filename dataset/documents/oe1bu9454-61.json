@@ -17,7 +17,7 @@
  "year": 1809,
  "month": 8,
  "day": 31,
- "place": "Kontopp",
+ "place": "Kontop",
  "sender": "",
  "recipient": "",
  "line_start": 4700,
@@ -268,7 +268,7 @@
    "page": 2
   }
  ],
- "place_canonical": "Kontopp",
+ "place_canonical": "Kontop",
  "place_mentions": [
   {
    "entity": "breslau",
