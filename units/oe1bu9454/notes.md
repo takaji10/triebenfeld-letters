@@ -659,3 +659,10 @@ Readings still doubtful, for a spot sheet: letter 112 "den Pölgen"; letter 113 
 letter 116 the name read "Dombrowska[Dąbska?]"; letter 119 "Betsche" (or "Petsche") near Strehlen; letter 131 "Mell[itz?]";
 letter 114 the place of writing above the date, which is faint and was earlier read "Berlin".
 Letter 88 has no year on the page: its date is now an inference (rulings.yml).
+
+## Scan check, letters 132 to 137 (2026-12-23/24)
+
+Transcription and English corrected. Readings still doubtful, for a spot sheet: letter 133 "G." or "K" before
+"und die Franckfurther Societaets Verwandte", "versagte" (or "versezte") holländische Forderungen; letter 134
+"Charger Stempel", "Leugnich" (or "Lengnich"); letter 135 "mir zu bezahlen[?]" (or "zu behalt"); letter 136
+"Trzpczin" read as the writer's form of Trąbczyn; "Solutions Decret"; "Winnica[?]".
