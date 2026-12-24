@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "dluga-gorka"
-title: "Siodmagorka"
+title: "Długa Górka"
 lang: en
 permalink: "/places/dluga-gorka/"
 alt_url: "/de/orte/dluga-gorka/"
@@ -17,7 +17,7 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.163056" data-lon="17.8525" data-zoom="13" data-title="Siodmagorka" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.163056" data-lon="17.8525" data-zoom="13" data-title="Długa Górka" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.163056&amp;mlon=17.8525#map=15/52.163056/17.8525" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

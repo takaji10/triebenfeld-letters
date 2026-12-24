@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "bukowe"
-title: "Łomówskie Olędry"
+title: "Bukowe"
 lang: en
 permalink: "/places/bukowe/"
 alt_url: "/de/orte/bukowe/"
@@ -17,7 +17,7 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.130685" data-lon="17.862187" data-zoom="13" data-title="Łomówskie Olędry" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.130685" data-lon="17.862187" data-zoom="13" data-title="Bukowe" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.130685&amp;mlon=17.862187#map=15/52.130685/17.862187" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

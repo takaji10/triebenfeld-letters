@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "imielno"
-title: "Imielno Olędry"
+title: "Imielno"
 lang: en
 permalink: "/places/imielno/"
 alt_url: "/de/orte/imielno/"
@@ -17,7 +17,7 @@ hits_docs_count: 5
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.142252" data-lon="17.855218" data-zoom="13" data-title="Imielno Olędry" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.142252" data-lon="17.855218" data-zoom="13" data-title="Imielno" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.142252&amp;mlon=17.855218#map=15/52.142252/17.855218" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

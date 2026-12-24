@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "huta-lukomska"
-title: "Stara Huta Olędry"
+title: "Huta Łukomska"
 lang: de
 permalink: "/de/orte/huta-lukomska/"
 alt_url: "/places/huta-lukomska/"
@@ -17,7 +17,7 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.111638" data-lon="17.83022" data-zoom="13" data-title="Stara Huta Olędry" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.111638" data-lon="17.83022" data-zoom="13" data-title="Huta Łukomska" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.111638&amp;mlon=17.83022#map=15/52.111638/17.83022" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

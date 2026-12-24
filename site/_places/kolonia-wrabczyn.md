@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "kolonia-wrabczyn"
-title: "Kolonie Wrombczyn"
+title: "Kolonia Wrąbczyn"
 lang: en
 permalink: "/places/kolonia-wrabczyn/"
 alt_url: "/de/orte/kolonia-wrabczyn/"
@@ -17,7 +17,7 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.179928" data-lon="17.827287" data-zoom="13" data-title="Kolonie Wrombczyn" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.179928" data-lon="17.827287" data-zoom="13" data-title="Kolonia Wrąbczyn" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.179928&amp;mlon=17.827287#map=15/52.179928/17.827287" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

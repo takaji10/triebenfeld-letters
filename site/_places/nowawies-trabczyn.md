@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "nowawies-trabczyn"
-title: "Trąbczyn Mały"
+title: "Nowa Wieś"
 lang: en
 permalink: "/places/nowawies-trabczyn/"
 alt_url: "/de/orte/nowawies-trabczyn/"
@@ -17,7 +17,7 @@ hits_docs_count: 25
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.14177" data-lon="17.93662" data-zoom="13" data-title="Trąbczyn Mały" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.14177" data-lon="17.93662" data-zoom="13" data-title="Nowa Wieś" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.14177&amp;mlon=17.93662#map=15/52.14177/17.93662" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

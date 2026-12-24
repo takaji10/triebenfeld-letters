@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "olchowo"
-title: "Sophienthal, Kolonia (Sophienthal)"
+title: "Olchowo (Sophienthal)"
 lang: en
 permalink: "/places/olchowo/"
 alt_url: "/de/orte/olchowo/"
@@ -17,7 +17,7 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.183333" data-lon="17.95" data-zoom="13" data-title="Sophienthal, Kolonia (Sophienthal)" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.183333" data-lon="17.95" data-zoom="13" data-title="Olchowo (Sophienthal)" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.183333&amp;mlon=17.95#map=15/52.183333/17.95" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

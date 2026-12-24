@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "orlina-duza"
-title: "Orliny"
+title: "Orlina Duża"
 lang: de
 permalink: "/de/orte/orlina-duza/"
 alt_url: "/places/orlina-duza/"
@@ -17,7 +17,7 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.068855" data-lon="17.911626" data-zoom="13" data-title="Orliny" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.068855" data-lon="17.911626" data-zoom="13" data-title="Orlina Duża" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.068855&amp;mlon=17.911626#map=15/52.068855/17.911626" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

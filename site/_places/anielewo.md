@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "anielewo"
-title: "Ingelfingen, Kolonia (Ingelfingen)"
+title: "Anielewo (Ingelfingen)"
 lang: en
 permalink: "/places/anielewo/"
 alt_url: "/de/orte/anielewo/"
@@ -17,7 +17,7 @@ hits_docs_count: 0
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.104109" data-lon="17.80693" data-zoom="13" data-title="Ingelfingen, Kolonia (Ingelfingen)" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.104109" data-lon="17.80693" data-zoom="13" data-title="Anielewo (Ingelfingen)" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.104109&amp;mlon=17.80693#map=15/52.104109/17.80693" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 
