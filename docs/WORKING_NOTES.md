@@ -7226,3 +7226,12 @@ paragraph decision dropped: compare with held.py) then come several at a time.
   reader's brief that lets it run Python.
 - Cut reading bands from the edition's page images (`pages/`), not from `processed/` on J:, which showed a
   wrong page for letter 74b.
+
+## Scan check: a corrected line can change a letter's date or place (2026-12-24)
+
+After each wave of a scan check, compare date_iso and place in dataset/units/<slug>/letters.csv with the
+last commit. Removing a year that is not on the page left a letter of Oe 1 Bue 9454 undated, and a date
+written '9t' is read only to the month. The fix is a ruling in rulings.yml: the date rulings sit under
+dates: supplied: (four values) or dates: inferred: (five, with the reason), not directly under dates:.
+catchwords.yml and sideways.yml quote whole corpus lines and must follow a corrected line.
+
