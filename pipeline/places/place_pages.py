@@ -479,8 +479,8 @@ def main():
                         re.I)
     for row in index_rows:
         slug = row['slug']
-        if slug in authored:
-            continue
+        if slug in authored or row.get('see'):
+            continue    # a "see" row only points from an old name to its place
         g = gz_of(slug)
         head = row.get('name') or slug
         ger = g.get('german') or row.get('german') or ''

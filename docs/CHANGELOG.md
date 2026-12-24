@@ -4,6 +4,13 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-24: the page of Trąbczyn has its own name again
+
+The place page of Trąbczyn was headed "Wypalanki". The gazetteer's index holds entries that only point to
+another place ("Wypalanki, see Trąbczyn"), and `pipeline/places/place_pages.py` took the last of them for the
+place's own row. It now passes over a row with `see`. Nine other place pages had the same fault; their
+headings are corrected separately, for the editor to see first.
+
 ## 2026-12-23: Oe 1 Bü 9454, the letters marked rough read again
 
 Letters 38, 46, 114, 138, 161, 176, 217 and 296 were read against the scans (two readers a page, every difference settled on the image), their English made again and their summaries rewritten. With letters 17, 21, 33 and 36 this finishes the twelve marked rough; the mark is removed.
