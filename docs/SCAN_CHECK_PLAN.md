@@ -66,7 +66,7 @@ Free: the readers are part of the session; no paid model run.
 | Kalisz Gr.425 | 2026-12-01 | 3 corrections; 1 question | 2026-12-02 |
 | Konin Gr.136 (leaves 121v, 122) | 2026-12-01 | a skipped line and word, 6 more; 5 questions | 2026-12-02 |
 | Nr. 12765 (all but doc. 10, done 2026-12-01) | 2026-12-02, Claude and two readers | 120 corrections; 6 questions (t956) | 2026-12-02 |
-| Oe 1 Bü 9454, letters 1 to 212 (and 217, 296) | 2026-12-23/24 | see the holding's notes.md; 213 to 303 open (to-do t1016) | 2026-12-24 |
+| Oe 1 Bü 9454, letters 1 to 229 (and 296) | 2026-12-23/24 | see the holding's notes.md; 230 to 303 open (to-do t1016) | 2026-12-24 |
 | Nr. 3709 | 2026-12-02, Claude and two readers (docs 1-3 read again) | 30 corrections; 2 questions (t956) | 2026-12-02 |
 
 The spot sheet for groups 1 and 2 (t955, t956; 24 rows across six holdings, each with a crop): built
@@ -144,7 +144,7 @@ transcribed (NEEDS_CONFIRMATION). t959, t962 and t963 closed.
 (`scratch/scan_check/large/u14525/`), finished 2026-12-23; the files of a first, stopped
 reading of 3 and 4 are in `set_aside/` and are not to be used. Open points of 1 and 2: the unit's `notes.md`.
 
-**Resuming Oe 1 Bü 9454** (paused 2026-12-24 after letter 212). The helper scripts are in
+**Resuming Oe 1 Bü 9454** (paused 2026-12-24 after letter 229). The helper scripts are in
 `scratch/scan_check/large/u9454/` (not in the repository, on the editor's PC): `wave.py` cuts the bands
 for a batch, `brief_a.md` and `brief_b.md` are the readers' briefs, `apply.py` applies a list of line
 corrections (all or nothing), `show_en.py` and `en_common.py` do the English, `restore.py` restores held

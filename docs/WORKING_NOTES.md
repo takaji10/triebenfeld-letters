@@ -7321,3 +7321,15 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
 - Playwright from Python is installed on the desktop, but its browser is not; the editor's Chrome extension works
   once Chrome is open. WebFetch gives a page's words only: to judge a design, look at it in the browser.
 - For design work, look at pictures as contact sheets first (thirty thumbnails to an image).
+
+## The scan check in batches: keep the settled readings in a file (2026-12-24)
+
+- Write each batch's settled corrections to a file as they are settled, not only in the conversation: a
+  context summary came between the reading and the applying, and the lists had to be taken back out of the
+  session's log. Compare the applied text with the whole list afterwards; one line of 570 had been passed over
+  in silence (letter 215, "Menschen Schaaren").
+- `near.py` (in `scratch/scan_check/large/u9454/`) places a correction on the nearest line that holds the old
+  words, within three lines. A line number that is out by two is then harmless, but look at every row it moved:
+  a short word ("Weigel") can land on the neighbour.
+- Read the whole corrected German of a page before correcting its English. Many old English sentences were
+  built round a misread word and have to be made again, not patched.

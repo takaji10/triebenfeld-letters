@@ -25523,10 +25523,10 @@
     "image": "Oe_1_Bu_9454_0399_a-L213_04.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 11,
+  "mentions": 12,
   "places_named": 15,
   "estates": [
    "olesnica",
@@ -25650,8 +25650,8 @@
     "image": "Oe_1_Bu_9454_0405_a-L215_08.jpg"
    }
   ],
-  "uncertainty_count": 8,
-  "has_damage": true,
+  "uncertainty_count": 3,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 25,
   "places_named": 12,
@@ -25711,7 +25711,7 @@
     "image": "Oe_1_Bu_9454_0401_a-L214_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -26007,8 +26007,8 @@
     "image": "Oe_1_Bu_9454_0411_a-L218_04.jpg"
    }
   ],
-  "uncertainty_count": 3,
-  "has_damage": true,
+  "uncertainty_count": 0,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
   "places_named": 11,
@@ -26111,7 +26111,7 @@
     "image": "Oe_1_Bu_9454_0413_a2-L220_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -26163,11 +26163,11 @@
     "image": "Oe_1_Bu_9454_0415_a1-L221_02.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
-  "places_named": 8,
+  "places_named": 9,
   "estates": [
    "zagorowo",
    "blizanow",
@@ -26225,7 +26225,7 @@
     "image": "Oe_1_Bu_9454_0425_a-L224_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -26367,11 +26367,11 @@
     "image": "Oe_1_Bu_9454_0422_b-L223_09.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
-  "places_named": 11,
+  "places_named": 10,
   "estates": [
    "koschentin",
    "zagorowo",
@@ -26425,7 +26425,7 @@
     "image": "Oe_1_Bu_9454_0427_a-L226_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
@@ -26545,7 +26545,7 @@
     "image": "Oe_1_Bu_9454_0429_a-L227_04.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,

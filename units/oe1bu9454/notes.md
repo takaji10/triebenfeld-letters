@@ -742,3 +742,40 @@ repository for wording the check changed; Claude checked and applied the finding
 - **Left open:** the German summaries and German pages (the editor: "skip the German"); four
   timeline entries whose cited letters do not fit (1798-04-01, the Jena entry, 1808, 1811-01-01);
   letter 127, whether "The Prince" is Hohenlohe.
+
+## Scan check, letters 213 to 229 (2026-12-24)
+
+Two batches, 213 to 221 and 222 to 229 (217 was done before; 225 has no text). Two readers a page,
+Claude settled each difference on the image; 570 places of the transcription corrected, with the
+English, and the English summaries of 221 and 223. The German summaries and pages are not touched.
+
+What changed in substance: 214, Hecker gave notice on the 28th, not the 25th, of November; the beer
+and brandy rights bring some 6,000 Rthl a year, not "at most". 215, "nicht" restored in "zu
+beseitigen nicht vermogte"; the Oppenheimer sum is more than 20,000 Rthl less, not "again". 216, no
+warranty can ever be given ("nie Eviction"). 220, 350,000 Rthl, not 35,000. 221, 12,000 Rthl, not
+18,000; 600,000 on Koschentin, not 60,000; a line of the postscript that was missing. 223, the
+suitor is the Erbprinz of Hohenlohe-Kirchberg; the visitor to Bally is Lieutenant Sommer. 226, no
+lawsuit is concluded or won ("kein Prozeß").
+
+For a spot sheet:
+
+- 213: "gelösen"; p. 2 "Can:" and "Kühn"; p. 3 "Geist Privilegium" (perhaps "Geistl[iches]"),
+  "Berda" or "Berwa", "Nassalski" or "Nossalski" (the page looks like "Nachalski"); p. 4 "Amort:
+  Platz Beweise"; the column of figures in the margin of pp. 2 and 3 is not transcribed.
+- 214: "Lehr[?]" or "Behr"; "Blocksdorf"; "Garczynski" or "Tarczynski".
+- 215: "casuliren" (probably "cajoliren"); "Wittow" (the page looks like "Wyssdow"); "Hure"; the
+  insertion "Kwi[lecki] und Kieł[czewski]"; p. 5 "jahrl[?]" above the line; p. 8 the blotted "Sr[?]"
+  and "Gehe[?]".
+- 216: "Schmid" or "Schend".
+- 218: "Heuthausen"; "Gumperts" or "Kumperts"; "Künsel" or "Küchel"; 9700 or 9500 rt; "spenden".
+- 220: "Reichenbach[?]"; "hierin[?]".
+- 221: "Heyner" or "Steyner"; "Sandretzki"; "Pilaer" or "Bielauer", with "Bielau[?]" on p. 2 (the same
+  estates under both names?).
+- 222: "heer".
+- 223: "um damit mir"; "der nur[?] 1 Jahr"; "Gollawice" or "Gollawiec" (224 writes "Goła wies");
+  "Lahrschen"; "Selze" (Szelce in the English, as the General's estate; 224 also writes "Seliz").
+- 224: p. 3 the word after "Schimmelpfennig" ("Cathen[?]") and the one after "und d".
+- 226: "Prascher[?] Lincksum"; "zu rittern".
+- 227: "[P?]ukarsky"; "beste" above the line.
+- "Ribbeck" is written so in 213 now; other letters keep "Rybbeck" (corpus lines 5807, 9245, 13555,
+  13653, 13815, 13927, 17021), not compared for the name.

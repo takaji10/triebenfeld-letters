@@ -74,18 +74,17 @@ groups:
 - name: The holdings (found 2026-12-01)
   items:
   - id: t1016-oe1bu9454-scan-check-rest
-    title: Finish the scan check of Oe 1 Bü 9454 (letters 213 to 303)
+    title: Finish the scan check of Oe 1 Bü 9454 (letters 230 to 303)
     kind: claude
     text: Paused at your word on 2026-12-24. The transcription of Triebenfeld's letters to Prince Hohenlohe-Ingelfingen
-      has been compared with the scans up to letter 212, with the English corrected to match; the site
-      is rebuilt and checked through letter 212 but not published. Say "continue the scan check of 9454"
-      to resume.
+      has been compared with the scans up to letter 229, with the English corrected to match; letters
+      1 to 212 are published, 213 to 229 are not yet. Say "continue the scan check of 9454" to resume.
     points:
-    - Read letters 213 to 303 (about 244 pages) against the scans and correct the transcription, English
-      and summaries; letters 217 and 296 are already done
+    - Read letters 230 to 303 against the scans and correct the transcription, English and summaries;
+      letter 296 is already done
     - Build one spot sheet of the doubtful readings listed in the holding's notes.md, including the date
       of letter 202 (you read 20 August, two readers read 30)
-    - 'Publish, when you say so: the corrections so far are only on your computer'
+    - 'Publish letters 213 to 229, when you say so: their corrections are only on your computer'
     options: []
     links:
     - label: Oe 1 Bü 9454
@@ -93,7 +92,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: c74ca347
+    h: 06083478
   - id: t954-check-against-scans
     title: Check the transcriptions never compared with their scans, group by group
     kind: claude
@@ -118,7 +117,7 @@ groups:
       t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break,
       are set aside unused'
     - 'Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not
-      begun) and Oe 1 Bü 9454 (870; checked to letter 212, the rest in t1016)'
+      begun) and Oe 1 Bü 9454 (870; checked to letter 229, the rest in t1016)'
     options: []
     links:
     - label: 53/968/0/-/545

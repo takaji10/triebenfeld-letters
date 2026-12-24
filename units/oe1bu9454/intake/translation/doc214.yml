@@ -1,0 +1,177 @@
+# Oe 1 Bü 9454, letter 214: the English, corrected in the working session on 2026-12-24 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    214
+
+    Most Serene Prince
+
+    Most gracious Prince and Lord!
+
+    In the death of the Princess Sacken I take the liveliest part; my deepest regret I lay at Your Serene Highness's feet. May Heaven in return but preserve Your Serene Highness, let all sorrows become strangers to you, and grant you rest and the most lasting health, so that for a long series of years yet you may remain the support of your house and the benefactor of good men. The news of the death of the Princess, now most blessed, was already in my hands on the 11th. I would gladly have hastened to Your Serene Highness, had not just now 4 principal matters been due to be decided by the departmental minister, upon which the preservation of the Polish estates depended. Only yesterday did I receive the confirmation and the approved settlement, namely that the bank and invalid debts, together with the overdue interest, are to be paid off over 41 ¾ years at 6 per cent yearly. The copies follow herewith; according to these the estates are, in 41 3/4 years entirely clear. According to the hint given me in confidence by the minister, a moratorium of just the same kind will follow with respect to the private debts, whereupon Mr Weigel will be settled with in like manner.
+
+    I shall thank God in silence upon my knees when those usurers, who often did Your Serene Highness much hurt, must now be content with this wise general disposition.
+
+    What now remains is the matter of working out and fixing the revenues definitely,
+  names:
+  - de: Frau Fürstin Sacken
+    en: the Princess Sacken
+    kind: person
+  - de: Hern Weigel
+    en: Mr Weigel
+    kind: person
+  numbers:
+  - '214'
+  - '4'
+  - '11'
+  - 41 ¾
+  - '6'
+  - 41 3/4
+- page: 2
+  confidence: medium
+  marker_count: 0
+  en: |-
+    so that a thorough budget can be drawn up.
+
+    The hereditary lessees pay nothing whatever — the suits on that account are pending; the result will be that all the contracts must be cassated and the brutes thrown out, whereupon one must lay out demesne farms on the cleared lands.
+
+    The beer and brandy rights have already been administered for Your Serene Highness since the 1st of July — this branch will yield some 6,000 Rthl a year, whereas scarcely 1,500 Rthl was got out of the lessees by hard litigation. The Oleśnica and Wrąbczyn suit is pending; it may be another 6 weeks before the matters are decided at the Tribunal — so much, however, I know for certain, that the contracts will be cassated, and then Your Serene Highness will receive some 40,000 Rthl, [and] on each village the annual rent of 2,000 Rthl — with Swięcia it comes out exactly so, for the present possessors pay not a Groschen whatever; they must go, and none but Poles be settled there; these are now the only ones who pay; the Germans absolutely nothing. The revenues, once everything has been won by litigation, will come to stand at 22 to 24,000 Rthl. At present not a devil pays anything, and even all the executions bear no fruit. Hecker and Hawich set the people on to it, and this makes the beasts still more obstinate — Meanwhile Hecker was yesterday wholly defeated in the Tribunal; as soon as the prefect returns from the baths the rogue will be arrested. The thief demands wages, notwithstanding that, so far as I have uncovered the matters, he has already more than 5,000 Rthl behind him. He was taken on in February 1808, gave notice himself on the 28th of November of the same year, and he could demand only
+  names:
+  - de: Olesnicer
+    en: Oleśnica
+    kind: place
+  - de: Wrąbczyner
+    en: Wrąbczyn
+    kind: place
+  - de: Swięcia
+    en: Swięcia
+    kind: place
+  - de: Hecker
+    en: Hecker
+    kind: person
+  - de: Hawich
+    en: Hawich
+    kind: person
+  - de: Polacken
+    en: Poles
+    kind: other
+  - de: Teutschen
+    en: Germans
+    kind: other
+  numbers:
+  - '1'
+  - '6000'
+  - '1500'
+  - '6'
+  - '40000'
+  - '2000'
+  - '22'
+  - '24000'
+  - '5000'
+  - '1808'
+  - '25'
+- page: 3
+  confidence: medium
+  marker_count: 1
+  en: 'his salary for only 8 months — that amounted to 400 Rthl. — But by the audit he has some 5,000 Rthl gone
+    — his paper security amounts at most to 2,100 Rthl at the rate of exchange, so he must still pay out 2,500 Rthl;
+    his interference from 10 April 1810 to 8 January 1811 is invalid and is rejected — that I have, moreover, not
+    written to Your Serene Highness since the month of February, I dispute, and I shall prove the contrary — Only
+    now, since I have been a landowner here, do I know that Hecker, Hawich and these rogues gave me out for a dangerous
+    man who held with the enemies of Poland, on which account my letters have been intercepted — But as soon as
+    the General Fiscal returns, I shall bring a criminal suit against the scoundrels — For the rest I have charged
+    Cabanis / for whose honesty I stand surety at all times / to send in to Your Serene Highness the most punctual
+    accounts of every Groschen taken in and paid out. I have scraped through wretchedly, often gone hungry and lain
+    in a hole, in comparison with which Your Serene Highness''s dog kennel may be called a palace. My fine Konotop
+    estates the devil has carried off in the process; I was still owing some 6,500 Rthl to [uncertain: Lehr] from
+    that Berlin business, as also to Blocksdorf and Stolzapfel; over 2,000 Rthl I had drawn here and spent little
+    by little on travelling; the usurers pursued me as far as here in Poland, I was obliged, bon gré mal gré, to
+    enter into the exchange bargain, only so that I might be saved and not once again be arrested as in Berlin.
+    Meanwhile I have been received here with love and kindness; I believe I shall find here a quiet asylum — For
+    the rest I have reduced the establishment and engaged cheap men for Your Serene Highness — the farm commissary,
+    the Woit / which every hereditary lord ought to be himself / the rent-master, the head forester, 2 under-foresters,
+    one bailiff over the propination rights, cost 1,000 Rthl yearly; I think Your Serene Highness can be content
+    with that.'
+  names:
+  - de: Hecker
+    en: Hecker
+    kind: person
+  - de: Hawich
+    en: Hawich
+    kind: person
+  - de: Pohlen
+    en: Poland
+    kind: place
+  - de: Cabanis
+    en: Cabanis
+    kind: person
+  - de: Kontopper
+    en: Konotop
+    kind: place
+  - de: Berliner
+    en: Berlin
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Stolz apfel
+    en: Stolz apfel
+    kind: person
+  numbers:
+  - '8'
+  - '400'
+  - '5000'
+  - '2100'
+  - '2500'
+  - '10'
+  - '1810'
+  - '8'
+  - '1811'
+  - '6500'
+  - '2000'
+  - '2'
+  - '1000'
+- page: 4
+  confidence: medium
+  marker_count: 0
+  en: |-
+    The suits alone cost a furious deal of money, and before everything shall be set in order, Satan may yet carry off another couple of thousand Rthl — For this once, however, nothing shall be thrown away for nothing, for if I now lose a suit in Your Serene Highness's affairs, then I will suffer boxes on the ear from the provost.
+
+    On the 28th I go to Berlin and on the 12th of August I am here again; they wish to speak with me there — The minister General Prefect Count Garczynski also desires that I should attend to a matter for him. The times are pregnant with great things. Gladly would I speak with Your Serene Highness, even if only for a little hour — Mr Hard: is my patron and Konstan: means well — the vacation now comes on here, when the judges rest; if I knew where Your Serene Highness now is, I should surely lay myself personally at your feet.
+
+    In deepest respect I remain, until death,
+
+    Your Serene Highness's
+
+    humble and faithful servant
+
+    von Triebenfeld
+
+    Kalisz, the 21st of July 1811.
+  names:
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Graf Garczynski
+    en: Garczynski, Count
+    kind: person
+  - de: 'M Hard:'
+    en: 'Mr Hard:'
+    kind: person
+  - de: 'Konstan:'
+    en: 'Konstan:'
+    kind: person
+  - de: Kalisz
+    en: Kalisz
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '28'
+  - '12'
+  - '21'
+  - '1811'

@@ -16,14 +16,14 @@ segments:
     to Ostrów, sold my wool in order to have travelling money, and then hastened to Count Wartensleben
     at Nysa. Unhappily, however, I came too late, for Wartensleben had already concluded with a bankrupt
     merchant from Kalisz, in which he accepts for Skorogoszcz estates worth 135,000 Rthl, for which I
-    would not give 40,000 Rthl; only the matter is now past. — Meanwhile the young Wartensleben, who is
-    today in Austrian service, has the Wołczyn estates. — He gave about 150,000 Rthl for them. He has
-    put his wife''s fortune — she being a born Reuhonbasch[uncertain: ] — into them and has made very
+    would not give 40,000 Rthl; in short, the matter is past. — Meanwhile the young Wartensleben, who
+    is today in Austrian service, has the Wołczyn estates. — He gave about 150,000 Rthl for them. He has
+    put his wife''s fortune — she being by birth a [uncertain: Reichenbach] — into them and has made very
     many improvements. He now demands 200,000 Rthl for these estates. There stand upon the estates 120,000
     Rthl of debts. There would thus remain 80,000 Rthl. On this sum one is willing to bargain. Should
-    Your Serene Highness wish to pursue the matter here, then write to me by the most urgent means by
-    an express to Blizanów, and also come, then at once to Sławięcice to arrange everything, and thereafter
-    to Wartensleben at Nysa to conclude. Everything, however, depends upon Weigel and Stössel taking over
+    Your Serene Highness wish to pursue the matter here, then write to me with the utmost haste by an
+    express to Blizanów; I shall then come at once to Sławięcice to arrange everything, and then go to
+    Wartensleben at Nysa to conclude. Everything, however, depends upon Weigel and Stössel taking over
     the Wołczyn estates again, as also the mortgage upon the Zagórów estates, and giving Your Serene Highness
     a receipt in return. Am I to negotiate with Weigel to that end, or have Your Serene Highness someone
     for it who understands it better than I?'
@@ -49,8 +49,8 @@ segments:
   - de: Constadter
     en: Wołczyn
     kind: place
-  - de: Reuhonbasch[?]
-    en: 'Reuhonbasch[uncertain: ]'
+  - de: Reichenbach[?]
+    en: Reichenbach
     kind: person
   - de: Blizanow
     en: Blizanow
@@ -81,7 +81,7 @@ segments:
   - '80000'
 - page: 2
   en: 'The matter would then stand as follows. — With the Zagórów estates there would remain, according
-    to the valuation, apart from the arrears, some 35,000 Rthl; with Wołczyn there would remain 80,000
+    to the valuation, apart from the arrears, some 350,000 Rthl; with Wołczyn there would remain 80,000
     Rthl.
 
 
@@ -89,17 +89,16 @@ segments:
     Stössel would have to take over along with Wołczyn, and give Your Serene Highness a receipt for 350,000
     Rthl. If, however, Weigel and Stössel were willing, without Wołczyn, to take over the Zagórów estates
     at once for 350,000 Rthl and to give Your Serene Highness a receipt, so that you might obtain Koszęcin
-    [uncertain: free], then it would be according to the said statement. — Koszęcin could then be taken
-    as an entailed estate for Prinz Alexander. Prince August cannot go against his father and are [illegible:
-    ausbar]. — He would have to press for it that Your Serene Highness should be given out this sum together
-    with the 200,000 Rthl already paid upon Koszęcin, which amounts to some 550,000 Rthl without those
-    arrears, and thus Your Serene Highness could defy hell itself. — Let Your Serene Highness consider
-    this and write your opinion to Blizanów by a swift messenger only. — I should very gladly have come
-    to Sławięcice at once now, but I must absolutely go to Kalisz, for too much, and the most important
-    court dates too, are waiting. — The valuation together with the schedule of arrears I beg to have
-    returned in the original only; it will be required at Kalisz at the court date. Of the arrears I should
-    still gladly [uncertain: Baurrretten] somewhat — then [uncertain: beyte] [uncertain: Ret] gives, when
-    by way of encouragement in the exchange dealing, along with on the'
+    clear, then it would be better still. — Koszęcin could then be taken as an entailed estate for Prinz
+    Alexander. Prince August cannot be ungrateful towards his father. — He would have to join in pressing
+    for it that Your Serene Highness should be given out this sum together with the 200,000 Rthl already
+    paid upon Koszęcin, which would amount to some 550,000 Rthl without those arrears, and thus Your Serene
+    Highness could defy hell itself. — Let Your Serene Highness consider this and write me your opinion
+    to Blizanów by a swift messenger. — I should very gladly have come to Sławięcice at once now, but
+    I must absolutely go back to Kalisz, since the most important court dates await me. — The valuation
+    together with the schedule of arrears I beg to have returned to me in the original; it is required
+    at Kalisz at the court dates. Of the arrears I should still gladly save something in cash — the last
+    remainder one gives into the bargain, by way of encouragement in the exchange dealing'
   names:
   - de: Zagorower
     en: Zagórów
@@ -146,12 +145,11 @@ segments:
   - '200000'
   - '550000'
 - page: 3
-  en: 'For the rest, Wartensleben [uncertain: knows] not a word as yet of what sort of estates those are
-    which I offered him in the exchange dealing. — He guessed at the Bavarian ones after Prince George.
-    — I [uncertain: begged] him to leave off the game of questions, since he could learn nothing at present
-    until I myself were first informed. At bottom the old greybeard grieves me. His fate is a sad one.
-    In deepest reverence I remain, until death, Your Most Serene Highness''s faithful, humble and obedient
-    servant von Triebenfeld
+  en: 'For the rest, Wartensleben knows not a word as yet of what sort of estates those are which I offered
+    him in the exchange dealing. — He guessed at the Bavarian ones after Prince George. — I begged him
+    to leave off the game of questions, since he could learn nothing at present until I myself were first
+    informed. At bottom the old greybeard grieves me. His fate is a sad one. In deepest reverence I remain,
+    until death, Your Most Serene Highness''s faithful, humble and obedient servant von Triebenfeld
 
 
     Brzeg, the 31st of October 1811.'

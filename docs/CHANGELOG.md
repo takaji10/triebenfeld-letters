@@ -4,9 +4,17 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-24: Oe 1 Bü 9454, letters 213 to 229 checked against the scans
+
+Letters 213 to 229 of Triebenfeld and the Prince (1811 and January 1812) compared with the scans by two
+readers a page and corrected in 570 places, with the English and the summaries of 221 and 223. Among the sums:
+350,000 Reichsthaler for 35,000 in letter 220, 12,000 for 18,000 and 600,000 for 60,000 in letter 221. The
+holding's `notes.md` lists the readings still in doubt. Letters 230 to 303 remain (except 296, done).
+
 ## 2026-12-24: a plan for how a newcomer meets the site
 
 `docs/SITE_EXPERIENCE_PLAN.md`: what a visitor meets today, four kinds of visitor, the look, the editor's photographs, and a trial of three pages. Nothing on the site changed.
+
 ## 2026-12-24: the page of Trąbczyn has its own name again
 
 The place page of Trąbczyn was headed "Wypalanki". The gazetteer's index holds entries that only point to
