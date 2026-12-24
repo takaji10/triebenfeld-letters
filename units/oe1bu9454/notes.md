@@ -683,3 +683,12 @@ sheet: letter 152 "aus Woche" (perhaps "Wucher"), "B. R." before Bernhardi; lett
 letter 158 "Tausendtstäd", "Girard"; letter 160 "Ricard[?]" (transcribed Girard until now; the same
 man as letter 158's "Girard" is possible), "dann gewiß" (or "drum"); letter 162 "Lengner[?]",
 "Abord".
+
+## Scan check, letters 163 to 175 (2026-12-24)
+
+Transcription and English corrected. Readings still doubtful, for a spot sheet: letter 163 "Massette";
+164 "der Zand"; 168 "durch geeiset" (line "den nun habe ich mich ziemlich"); 169 "facienden", "ein
+Sümchen[?]" of 130,000; 170 the signature "A. Hahn"; 171 the letter's own date is 24 November 1805,
+a later pencil note reads 24 March; 172 "werden kan[?]", "gefahren"/"abfahren"; 173 "erhält in Schenck
+Gehalt" (perhaps "er Schenck"), "Ermeßen"; 175 "Haugk[?]". Letter 166's figure reads 31,000 (one
+reader 35,000).
