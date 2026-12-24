@@ -1,7 +1,7 @@
 ---
 layout: place
 place: "trabczyn"
-title: "Wypalanki"
+title: "Trąbczyn"
 lang: de
 permalink: "/de/orte/trabczyn/"
 alt_url: "/places/trabczyn/"
@@ -17,7 +17,7 @@ hits_docs_count: 260
 <section class="place-gaz">
 
 <div class="place-map">
-<div class="place-leaflet" data-lat="52.14318" data-lon="17.95845" data-zoom="13" data-title="Wypalanki" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
+<div class="place-leaflet" data-lat="52.14318" data-lon="17.95845" data-zoom="13" data-title="Trąbczyn" data-sat="{{ t.map_satellite }}" data-street="{{ t.map_street }}"></div>
 <p class="refs"><a href="https://www.openstreetmap.org/?mlat=52.14318&amp;mlon=17.95845#map=15/52.14318/17.95845" rel="noopener">{{ t.map_link }}</a></p>
 </div>
 

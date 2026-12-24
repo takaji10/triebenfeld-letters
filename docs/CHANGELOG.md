@@ -7,6 +7,12 @@ Full history of decisions and corrections applied to the corpus, database, and r
 ## 2026-12-24: a plan for how a newcomer meets the site
 
 `docs/SITE_EXPERIENCE_PLAN.md`: what a visitor meets today, four kinds of visitor, the look, the editor's photographs, and a trial of three pages. Nothing on the site changed.
+## 2026-12-24: the page of Trąbczyn has its own name again
+
+The place page of Trąbczyn was headed "Wypalanki". The gazetteer's index holds entries that only point to
+another place ("Wypalanki, see Trąbczyn"), and `pipeline/places/place_pages.py` took the last of them for the
+place's own row. It now passes over a row with `see`. Nine other place pages had the same fault; their
+headings are corrected separately, for the editor to see first.
 
 ## 2026-12-23: Oe 1 Bü 9454, the letters marked rough read again
 
