@@ -674,3 +674,12 @@ rulings.yml, the parser not reading "22t". Readings still doubtful, for a spot s
 "sub spec rati" (perhaps "spei"); letter 140 "Pacht Sache" (or "Post Sache"), "sub f", "Melzer"
 beside "Metzig"; letter 147 "die H. neue Würgebänder"; letter 148 "zu riesig" (or "kiesig");
 letter 150 "bräch[te]".
+
+## Scan check, letters 151 to 162 (2026-12-24)
+
+Transcription and English corrected (161 had been done before). Readings still doubtful, for a spot
+sheet: letter 152 "aus Woche" (perhaps "Wucher"), "B. R." before Bernhardi; letter 153 the figure
+25000 in the first line (second digit overwritten); letter 156 "Professor Rhode", "Liep Meyer";
+letter 158 "Tausendtstäd", "Girard"; letter 160 "Ricard[?]" (transcribed Girard until now; the same
+man as letter 158's "Girard" is possible), "dann gewiß" (or "drum"); letter 162 "Lengner[?]",
+"Abord".

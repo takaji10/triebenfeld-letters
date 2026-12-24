@@ -1,0 +1,83 @@
+# Oe 1 Bü 9454, letter 152: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 1
+  en: |-
+    152
+
+    Most Serene Prince
+
+    Most gracious Prince and Lord!
+
+    Your Most Serene Highness will receive the free pass for Hohenlohe wines at the earliest, and likewise I hope to be able to remit the 25,000 Rthl shortly. The debts which Mr Glenck has had registered against the Zagórów estates do not lie upon Swięcia and Oleśnica alone, but upon all the other villages as well. This once again makes the matter more difficult; in the meantime I shall be zealously at pains to remove this obstacle also. That Nothardt has died, and that Mr von Goldbeck has come to Kalisz as President, is not good — should, however, vexations arise which threaten to impede the dismemberment, I hope to overcome them quickly here — for I do indeed always fight at the side of the foremost commander, where honour is the sole aim of every action.
+
+    Mr Bernhardi, the B. R., has for the rest well and truly left me in the lurch as regards the money — the wretched Jew has presumably thwarted the business out of [uncertain: usury] — instead of money I received from Bernhardi an impertinent letter, which in the meanwhile, as a man of honour, I have
+  names:
+  - de: Hohenlohische
+    en: Hohenlohe
+    kind: other
+  - de: Glenck
+    en: Glenck
+    kind: person
+  - de: Zagorower
+    en: Zagórów
+    kind: place
+  - de: Swięcia
+    en: Swięcia
+    kind: place
+  - de: Olesnica
+    en: Oleśnica
+    kind: place
+  - de: Nothardt
+    en: Nothardt
+    kind: person
+  - de: v Goldbeck
+    en: von Goldbeck
+    kind: person
+  - de: Kalisz
+    en: Kalisz
+    kind: place
+  - de: Bernhardi
+    en: Bernhardi
+    kind: person
+  - de: Bern[hardi]
+    en: Bernhardi
+    kind: person
+  numbers:
+  - '152'
+  - '25000'
+- page: 2
+  confidence: medium
+  marker_count: 0
+  en: |-
+    answered quite straightforwardly and heartily. Meanwhile I have fortunately found counsel here, so that if the B. should even now send an instruction to pay, I shall send it back with such seasoning as is required for a filthy Jew. Of important news I still know little to write, for the day before yesterday Mr von Voss gave a fiercely great fête, and yesterday was the christening of the most recently born prince. It is, however, quite certain that Mr von Voss will shortly withdraw in good order.
+
+    Nothard leaves behind 28,000 Rthl of debts, of which his creditors will not receive so many Pfennig. In deepest reverence I remain, until death, Your Most Serene Highness's
+
+    faithful, humble and obedient servant
+
+    von Triebenfeld
+
+    Berlin, the 7th of January 1805.
+  names:
+  - de: B.
+    en: B.
+    kind: person
+  - de: v Voss
+    en: von Voss
+    kind: person
+  - de: Nothard
+    en: Nothard
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '28000'
+  - '7'
+  - '1805'
