@@ -718,3 +718,11 @@ Transcription and English corrected. For a spot sheet:
 - Doubtful: 192 "Giese" or "Kiese"; 196 "verstochen"; 197 "[H?] Etats Sachen"; 198 p. 2 the name
   "Geh. Rath Sa[?]" and the initial of "Nahmens R[?]", p. 3 "die B gegen sich gereizt",
   "Hinterwärts", "Kontwicz[?]"; 200 "Brufurt"; 201 "Poninskischen", "Sequentz".
+
+## Scan check, letters 203 to 212 (2026-12-24)
+
+Transcription and English corrected. For a spot sheet: 203 "Haien"; 206 p. 1 "Knobelsdorff
+tauscht" (one reader "lauscht"; "tauscht" kept), p. 2 "voreiten"; 208 p. 2 the margin note "von
+Berlin" (not transcribed); 210 p. 4 "schaffen[?]" (the margin: "schaffen" or "schicken"), p. 2 the
+word after "Zinsen mehr an die", p. 4 "Radzinski" (the page may read "Radzimirski"); 212 p. 1 "Po /
+datken" (read with the postscript's "Podatken").
