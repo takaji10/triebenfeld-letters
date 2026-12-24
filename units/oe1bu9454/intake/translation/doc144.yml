@@ -1,0 +1,31 @@
+# Oe 1 Bü 9454, letter 144: the English, corrected in the working session on 2026-12-23 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    144 Most Serene Prince!
+
+    Most gracious Prince and Lord! Your Most Serene Highness's command of the 31st of last month I received today. Tomorrow morning I shall go to the Count von Schulenburg, hand over to him the letter addressed to him, and await his further declaration. By the next post I shall not fail to report in most humbl[e] wise the result of my conference. I remain, until death,
+
+    Your Most Serene Highness's most humble and obedient servant
+
+    Amelang
+
+    Berlin, the 3rd of November 1804.
+  names:
+  - de: Graf von Schulenburg
+    en: Count von Schulenburg
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Amelang
+    en: Amelang
+    kind: person
+  numbers:
+  - '144'
+  - '31'
+  - '3'
+  - '1804'

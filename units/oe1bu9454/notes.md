@@ -666,3 +666,11 @@ Transcription and English corrected. Readings still doubtful, for a spot sheet: 
 "und die Franckfurther Societaets Verwandte", "versagte" (or "versezte") holländische Forderungen; letter 134
 "Charger Stempel", "Leugnich" (or "Lengnich"); letter 135 "mir zu bezahlen[?]" (or "zu behalt"); letter 136
 "Trzpczin" read as the writer's form of Trąbczyn; "Solutions Decret"; "Winnica[?]".
+
+## Scan check, letters 139 to 150 (2026-12-24)
+
+Transcription and English corrected. The date of letter 139 ("Posen d 22t July") is supplied in
+rulings.yml, the parser not reading "22t". Readings still doubtful, for a spot sheet: letter 139
+"sub spec rati" (perhaps "spei"); letter 140 "Pacht Sache" (or "Post Sache"), "sub f", "Melzer"
+beside "Metzig"; letter 147 "die H. neue Würgebänder"; letter 148 "zu riesig" (or "kiesig");
+letter 150 "bräch[te]".
