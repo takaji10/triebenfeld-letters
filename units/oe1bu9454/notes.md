@@ -726,3 +726,19 @@ tauscht" (one reader "lauscht"; "tauscht" kept), p. 2 "voreiten"; 208 p. 2 the m
 Berlin" (not transcribed); 210 p. 4 "schaffen[?]" (the margin: "schaffen" or "schicken"), p. 2 the
 word after "Zinsen mehr an die", p. 4 "Radzinski" (the page may read "Radzimirski"); 212 p. 1 "Po /
 datken" (read with the postscript's "Podatken").
+
+## Audit after the scan check of letters 1 to 212 (2026-12-24)
+
+Sonnet readers compared every summary with the corrected English, and searched the rest of the
+repository for wording the check changed; Claude checked and applied the findings.
+
+- **Six pages of English had dropped out** (136 pp. 1 and 4, 140 p. 1, 152 p. 2, 160 p. 1, 192
+  p. 3), and 159 had kept its old English. The pages were rewritten without their `flagged:` entries,
+  and `publish_translations.py` holds back a page on which Anweisung/Abweisung or
+  committirt/exmittirt is not flagged. Flags restored.
+- **Letter 160:** the check's "Ricard[?]" (for the editor's "Girard") was a doubtful reading, not a
+  proved one; put back to "Girard".
+- **159:** "die Haugsche Sache" was "the Hanus matter" in the English, now "the Haug matter".
+- **Left open:** the German summaries and German pages (the editor: "skip the German"); four
+  timeline entries whose cited letters do not fit (1798-04-01, the Jena entry, 1808, 1811-01-01);
+  letter 127, whether "The Prince" is Hohenlohe.

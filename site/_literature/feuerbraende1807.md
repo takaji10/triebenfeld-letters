@@ -6368,7 +6368,7 @@ Note. In the spring of 1797 these exceedingly excellent estates were assessed by
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The Triebenfeld entry opens here: the first four numbers assessed at 31,000 thalers at the donation, the lordship of Lasky taken for a hereditary-tenure sum of 20,000, and the Kalisch assessment of spring 1797 at over 700,000 thalers. Triebenfeld's letter of April 1799 gives the same tax from his own hand: the estates he sold to Prince George stand at over 700,000 rt, reckoned by himself at some 500,000.</p>
+<p>The Triebenfeld entry opens here: the first four numbers assessed at 31,000 thalers at the donation, the lordship of Lasky taken for a hereditary-tenure sum of 20,000, and the Kalisch assessment of spring 1797 at over 700,000 thalers. Triebenfeld's letter of April 1799 gives the same tax from his own hand: the estates he sold to Prince George stand at over 700,000 rt, and he reckons that the Prince gains 500,000 through him.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, document 104 (3 April 1799)</a></p>
 <p>The entry ends with the sale's reckoning: Reibnitz drawing 12,000 a year and still owing Rüchel 90,000 at 5 per cent, and the Euclid sarcasm on an assessment of 20,000 against forest damage of 40,000. The letter's comparison stands beside it: the Rüchel estates, meant to bear 940 rt a year, sold for 140,000.</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/103/' | relative_url }}">Oe 1 Bü 9454, document 103 (13 March 1799)</a></p>
@@ -6431,7 +6431,7 @@ Note. True value 50,000 thalers. Stromberg now sells alder-wood year in, year ou
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>The itemized assessment (684,496 Thlr. 17 Gr. 8 Pf. for the five named, Nowa Wies and Schmardke still lacking), the sale to Prince George for 400,000 and the resale by contract of 9 March 1801 for 750,000. The letters tell it as their writer counted: over 700,000 rt at the tax against his own basis of some 500,000 (April 1799); his price to Prince George 280,000, the estates encumbered with 270,000 of debt (July 1800); and Prince George selling them for 750,000 rt (February 1801).</p>
+<p>The itemized assessment (684,496 Thlr. 17 Gr. 8 Pf. for the five named, Nowa Wies and Schmardke still lacking), the sale to Prince George for 400,000 and the resale by contract of 9 March 1801 for 750,000. The letters tell it as their writer counted: over 700,000 rt at the tax, the buyer gaining 500,000 through him (April 1799); his price to Prince George 280,000, the estates encumbered with 270,000 of debt (July 1800); and Prince George selling them for 750,000 rt (February 1801).</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, document 104 (3 April 1799)</a><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, document 108 (22 July 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, document 112 (10 February 1801)</a></p>
 </aside>{% raw %}
 </section>

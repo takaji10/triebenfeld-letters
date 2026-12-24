@@ -15,7 +15,7 @@ pages:
 
     The men of business take 6 per cent. It is much, yet in these hard-pressed times very little, all the more as the capital can stand at 5 per cent for half an eternity.
 
-    With [uncertain: Ricard] I am agreed; to him I have paid 900 Rthl interest and given him a written undertaking that I stand surety to him for the due payment of the interest. In return he must give me back a written undertaking
+    With Girard I am agreed; to him I have paid 900 Rthl interest and given him a written undertaking that I stand surety to him for the due payment of the interest. In return he must give me back a written undertaking
   names:
   - de: Durchlauchtigſter Fürſt
     en: Most Serene Prince
@@ -40,6 +40,9 @@ pages:
   - '6'
   - '5'
   - '900'
+  flagged:
+  - de: Anweisung
+    why: an order to pay, not a rebuke
 - page: 2
   confidence: medium
   marker_count: 0

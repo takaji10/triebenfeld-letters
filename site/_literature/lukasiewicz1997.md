@@ -621,7 +621,7 @@ The technical side of the giveaway of estates was in the hands of councillor Pet
 </div>
 {% endraw %}<aside class="lit-related">
 <p class="lit-related-head">Related</p>
-<p>Łukasiewicz tells the sale chain: bought in 1797 for 50,000, sold in 1801 for 450,000 to the Prince of Hessen-Darmstadt, resold the same year for 750,000 to the Saxon master of the hunt Schürding. The letters give the chain as its maker counted it: over 700,000 rt at the judicial tax against his own basis of some 500,000 (April 1799); the price to Prince George 280,000 (July 1800); and Prince George selling for 750,000 (February 1801).</p>
+<p>Łukasiewicz tells the sale chain: bought in 1797 for 50,000, sold in 1801 for 450,000 to the Prince of Hessen-Darmstadt, resold the same year for 750,000 to the Saxon master of the hunt Schürding. The letters give the chain as its maker counted it: over 700,000 rt at the judicial tax, the buyer gaining 500,000 through him (April 1799); the price to Prince George 280,000 (July 1800); and Prince George selling for 750,000 (February 1801).</p>
 <p class="lit-related-docs"><a href="{{ '/documents/oe1bu9454/104/' | relative_url }}">Oe 1 Bü 9454, document 104 (3 April 1799)</a><a href="{{ '/documents/oe1bu9454/108/' | relative_url }}">Oe 1 Bü 9454, document 108 (22 July 1800)</a><a href="{{ '/documents/oe1bu9454/112/' | relative_url }}">Oe 1 Bü 9454, document 112 (10 February 1801)</a></p>
 </aside>{% raw %}
 </section>

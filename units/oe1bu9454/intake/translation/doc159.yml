@@ -27,8 +27,8 @@ pages:
   - de: Herren Kuh
     en: the Messrs Kuh
     kind: person
-  - de: Hanusche Sache
-    en: the Hanus matter
+  - de: Haugsche Sache
+    en: the Haug matter
     kind: person
   - de: Eysenhardtsche
     en: the Eysenhardt one
@@ -58,3 +58,6 @@ pages:
   - '100000'
   - '31'
   - '1805'
+  flagged:
+  - de: Anweisung
+    why: an order to pay, not a rebuke

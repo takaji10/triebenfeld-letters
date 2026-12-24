@@ -1,5 +1,55 @@
 status: draft
 segments:
+- page: 1
+  en: '136
+
+
+    Most Serene Prince
+
+
+    Most gracious Lord!
+
+
+    On the sale of Kolno and Kamionna I offer my most hearty congratulations, insofar as by it Your Most
+    Serene Highness''s peace of mind is secured, and my stout brother-in-law has likewise been satisfied.
+    For the rest, I have made every effort, in accordance with Your Serene Highness''s command, to be
+    here on the 12th and to finalise everything. Meanwhile neither Mr Glenck nor Mr Wunster is here, nor
+    does either let anything be heard from him, and I have neither papers nor power of attorney in hand
+    to be able to settle anything of substance. This much, however, I have brought about: that the 76/m
+    Rthl. shall be paid here by the prospective purchasers. So that in the first place no noise need be
+    made at Wrocław and no brokerage fees given, and also so that these monies may be paid at once in
+    Berlin to the Ironworks Department according to Bernhardi''s instruction. In this way everything concerning
+    Koszęcin is now disposed of, and it is only necessary that the people here be put at ease in their
+    minds'
+  names:
+  - de: Kolno
+    en: Kolno
+    kind: place
+  - de: Kaemen
+    en: Kamionna
+    kind: place
+  - de: Glenck
+    en: Glenck
+    kind: person
+  - de: Wunster
+    en: Wunster
+    kind: person
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Bernhardis
+    en: Bernhardi
+    kind: person
+  - de: Koschentin
+    en: Koszęcin
+    kind: place
+  numbers:
+  - '136'
+  - '12'
+  - 76/m
 - page: 2
   en: 'and that the Broniewski matter be pursued — in this last affair I shall seek to have effect in
     Berlin — for in Poznań it is said, as Bernhard tells me, to stand badly once again.
@@ -125,6 +175,87 @@ segments:
   - '2'
   - 130/m
   - 27/m
+- page: 4
+  en: 'Kalisz man conceded this to me already. With Radzinski in Szetlewek I have got so far that he is
+    to sit out his year, and in return has had to let all claims lapse. The reckoning with him is roughly
+    this:
+
+
+    He has to claim 1,500 Rthl
+
+
+    from 2 years'' interest 112. Rthl.
+
+
+    Outlays according to Glenck''s instructions for building costs 487 Rthl 4 Groschen  Sum: 2,099 Rthl.
+    4 Groschen.
+
+
+    He is to pay rent from Midsummer 1803/4 = 1,300 Rthl. likewise interest thereon 56 Rthl.
+
+
+    Rent from Midsummer 1804/5 = 1,300 Rthl.
+
+
+    Which is 2,656 Rthl.
+
+
+    Consequently Your Serene Highness would have to receive up to 1805 = 557 Rthl. Now he still wants
+    306 Rthl. of legal costs allowed him, which leaves only 251 Rthl. remaining. That then is the revenue
+    of a whole year — but it must be cleared up. For the rest there are 2 gentlemen here who wish to take
+    Szetlewek. They give 1 Rthl. ground rent per Morgen, which including the peasants'' arable and other
+    things will come to some 2,000 Rthl. yearly, and the propination rights and jurisdiction are besides
+    this also to be reckoned at several hundred more.
+
+
+    Against the tenant Floricke and the others I have at last obtained a decree of payment — but I have
+    applied at once for execution, and mean to wear them down. They are already very humble now — they
+    still demand 4 Hufen, made ready, and 8 Hufen of waste land, but they already offer 20 Rthl. ground
+    rent per Hufe — I shall not squeeze the beggarly lads — but there will certainly be nothing to be
+    got either.
+
+
+    NB the legal costs I think to tear from Radzinski''s soul at my next coming there.'
+  names:
+  - de: Kaliszer
+    en: Kalisz
+    kind: place
+  - de: Radzinski
+    en: Radzinski
+    kind: person
+  - de: Szetlewek
+    en: Szetlewek
+    kind: place
+  - de: Glenck
+    en: Glenck
+    kind: person
+  - de: Floricke
+    en: Floricke
+    kind: person
+  numbers:
+  - '1500'
+  - '2'
+  - '112'
+  - '487'
+  - '4'
+  - '2099'
+  - '4'
+  - 1803/4
+  - '1300'
+  - '56'
+  - 1804/5
+  - '1300'
+  - '2656'
+  - '1805'
+  - '557'
+  - '306'
+  - 25[5?]
+  - '2'
+  - '1'
+  - '2000'
+  - '4'
+  - '8'
+  - '20'
 - page: 5
   en: 'My plan with Trąbczyn, if Your Serene Highness approves the same, is now this: once I have the
     decree of execution in my hands I should throw the fellows about and make an honourable end with them

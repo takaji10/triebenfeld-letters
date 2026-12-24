@@ -112,7 +112,7 @@ Prussia, von Voss, and it was slow in coming.
 
 Voss reported that the state would lose 17,400 Reichsthaler a year, on a valuation by a war councillor named Nöldichen. On 4 December 1798 [the King refused]({{ '/documents/oe1bu9454/85/' | relative_url }}), and the Prince protested that Nöldichen had [never inspected the properties]({{ '/documents/oe1bu9454/87/' | relative_url }}). On 1 January 1799 Köckritz sent word that the business [could be counted as good as concluded]({{ '/documents/oe1bu9454/96/' | relative_url }}). It was not, and the Prince went on [petitioning against the refusal]({{ '/documents/oe1bu9454/101/' | relative_url }}).
 
-> The honest Cabinet Councillor Beyme let me read the papers in the Cabinet myself.
+> The honest Cabinet Councillor Beyme let me read the papers in the Cabinet itself.
 > <cite>[Letter 96]({{ '/documents/oe1bu9454/96/' | relative_url }})</cite>
 {: .pull}
 
@@ -236,7 +236,7 @@ on 28 January 1805 he pledged the first 50,000 of it to the Invalids' Fund
 registered on the town
 ([the mortgage certificate]({{ '/documents/iharep162nr295/3/' | relative_url }})).
 
-> Any breach of word is foreign to my heart, and shall remain so to my last breath.
+> Every breach of my word is foreign to my heart, and shall remain so to my last breath.
 > <cite>[Letter 158]({{ '/documents/oe1bu9454/158/' | relative_url }})</cite>
 {: .pull}
 
@@ -270,7 +270,7 @@ Triebenfeld never names the battle. At the end of October 1806 he wrote from Wro
 secretary that the Prince was alive, after rumours, presumably of Jena and Prenzlau, had made
 things sound worse.
 
-> My joy was now greater than my distress had been before, and I only thank God that you are alive.
+> My joy was now greater than my grief had been before, and I thank God only that you live.
 > <cite>[Letter 26]({{ '/documents/oe1bu9454/26/' | relative_url }})</cite>
 {: .pull}
 
@@ -431,7 +431,7 @@ In March 1815 Triebenfeld's daughter Charlotte wrote to the Prince from Wrocław
 third time, unanswered; she did not know where her father was and could reach him only
 through the Prince:
 
-> My misery has now overstepped all bounds, the more so since I must now also give up the
+> My misery has now passed all bounds, the more so since I must now also give up the
 > hope of making my situation known to my father by a spoken account of it.
 > ([Letter 7]({{ '/documents/oe1bu9454/7/' | relative_url }}))
 

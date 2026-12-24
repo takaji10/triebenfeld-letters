@@ -41,6 +41,9 @@ pages:
   - '136'
   - '12'
   - 76/m
+  flagged:
+  - de: Anweisung
+    why: an instruction (to pay), not a rebuke
 - page: 2
   confidence: medium
   marker_count: 0
@@ -210,6 +213,9 @@ pages:
   - '4'
   - '8'
   - '20'
+  flagged:
+  - de: Anweisungen
+    why: instructions for outlays, not a rebuke
 - page: 5
   confidence: medium
   marker_count: 0

@@ -60,6 +60,9 @@ pages:
     kind: person
   numbers:
   - '140'
+  flagged:
+  - de: exmittirt
+    why: evicted, not commissioned
 - page: 2
   confidence: medium
   marker_count: 0

@@ -57,3 +57,42 @@ segments:
   numbers:
   - '152'
   - '25000'
+- page: 2
+  en: 'answered quite straightforwardly and heartily. Meanwhile I have fortunately found counsel here,
+    so that if the B. should even now send an instruction to pay, I shall send it back with such seasoning
+    as is required for a filthy Jew. Of important news I still know little to write, for the day before
+    yesterday Mr von Voss gave a fiercely great fête, and yesterday was the christening of the most recently
+    born prince. It is, however, quite certain that Mr von Voss will shortly withdraw in good order.
+
+
+    Nothard leaves behind 28,000 Rthl of debts, of which his creditors will not receive so many Pfennig.
+    In deepest reverence I remain, until death, Your Most Serene Highness''s
+
+
+    faithful, humble and obedient servant
+
+
+    von Triebenfeld
+
+
+    Berlin, the 7th of January 1805.'
+  names:
+  - de: B.
+    en: B.
+    kind: person
+  - de: v Voss
+    en: von Voss
+    kind: person
+  - de: Nothard
+    en: Nothard
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '28000'
+  - '7'
+  - '1805'

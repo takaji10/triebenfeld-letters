@@ -1631,19 +1631,16 @@ written until there is a witness or a better scan.
 
 - Abbreviations and names: H. C. R. R. N Weigelts (64; the editor sees
   perhaps H. C. K. K. N.), H. R. R. Falz (207; Regierungs Rath not supported),
-  H. z. M. v. Kirche[?] (8; perhaps Kircheisen), Gl. Listog[?] (56; perhaps
-  L'Estocq), B. R. Glenck, Gen. B. at Jena (20), der bidere B (288).
-- Unread words: Lottom[?], Stache[?], Ternuis[?], Rewen[?]; thenigtes (144).
-- Places read tentatively, still marked: Neasal[?] (66; perhaps Neusalz,
-  named in the same letter), Neufallen[?], Sa[?]en.
-- **Rough transcriptions.** 13 letters are still largely an uncorrected
-  machine reading, and their pages say so: 17, 21, 33, 36, 38, 46, 114, 138,
-  161, 176, 217, 245, 296 (`rulings.yml`, `rough`). Take a letter off when it
-  has been re-read.
+  H. z. M. v. Kirche[?] (8; perhaps Kircheisen), B. R. Glenck, Gen. B. at Jena (20), der bidere B (288).
+- Unread words: Lottom[?], Rewen[?].
+- Places read tentatively, still marked: Sa[?]en.
+- **Scan check (2026-12-23/24).** Letters 1 to 212, 217 and 296 are read against the
+  scans; the doubtful readings are listed in the holding's `notes.md` for a spot sheet
+  (to-do t1013). No letter is marked rough any more.
 - **Correspondents not known.** No signature or address to go on: 14, 20,
   72, 101, 109, 122, 132, 135, 150, 179a, 186, 202, 207, 224, 257, 285.
   Recorded in `correspondents.json`; do not rerun `derive_correspondents.py`.
-- 269 `[?]` marks, on 251 lines, remain in the transcription: names, figures and garbled
+- `[?]` marks on 163 lines remain in the transcription: names, figures and garbled
   phrases that need the page.
 
 ## Readings, the other holdings
