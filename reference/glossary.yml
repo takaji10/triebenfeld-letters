@@ -2705,6 +2705,7 @@ entries:
     (the Ląd copy-book and the Kodeks Dyplomatyczny Wielkopolski, documents 15 and 24); not yet checked against a reference work'
 
 excluded:
+  - {word: "folgl.", reason: "folglich (consequently) abbreviated (folgl. gewönne das Cap., Oe 1 Bü 9454); an adverb, plain in the English"}
   - {word: "sg", reason: "Silbergroschen abbreviated after a figure (den Rth zu 45 sg., 173 rt 6 sg. Muenze, Oe 1 Bü 9454); a coin, plain in the English; an entry of its own is not yet written"}
   - {word: "Ct.", reason: "Centner or centum abbreviated (300 Ct Staab Eysen, Oe 1 Bü 9454, 54; 600 Ct. Eysen, 56; zu 5. pr Ct. gerechnet, per cent); in full in the English"}
   - {word: "Berl.", reason: "Berlin abbreviated (sich by Ew. p in Berl. zu melden, Oe 1 Bü 9454, 36); a place, plain"}

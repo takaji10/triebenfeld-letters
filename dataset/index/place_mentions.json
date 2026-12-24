@@ -6932,7 +6932,7 @@
    },
    {
     "uid": "oe1bu9454-194",
-    "surface": "Trąbczyner",
+    "surface": "Trąpcziner",
     "page": 1,
     "page_id": "0370_a2",
     "scan": "Oe_1_Bu_9454_0370_a2-L194_01.jpg",
@@ -6985,15 +6985,6 @@
     "doc_line": 25
    },
    {
-    "uid": "oe1bu9454-203",
-    "surface": "Trąbczyner",
-    "page": 3,
-    "page_id": "0383_a1",
-    "scan": "Oe_1_Bu_9454_0383_a1-L203_03.jpg",
-    "line": 14567,
-    "doc_line": 61
-   },
-   {
     "uid": "oe1bu9454-201",
     "surface": "Trąbczyn",
     "page": 1,
@@ -7001,6 +6992,15 @@
     "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
     "line": 14449,
     "doc_line": 16
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Trąbczyner",
+    "page": 3,
+    "page_id": "0383_a1",
+    "scan": "Oe_1_Bu_9454_0383_a1-L203_03.jpg",
+    "line": 14567,
+    "doc_line": 61
    },
    {
     "uid": "oe1bu9454-206",
@@ -11495,15 +11495,6 @@
     "doc_line": 21
    },
    {
-    "uid": "oe1bu9454-203",
-    "surface": "Berlin",
-    "page": 1,
-    "page_id": "0381_b",
-    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
-    "line": 14521,
-    "doc_line": 17
-   },
-   {
     "uid": "oe1bu9454-199",
     "surface": "Berlin",
     "page": 1,
@@ -11529,6 +11520,15 @@
     "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
     "line": 14482,
     "doc_line": 16
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Berlin",
+    "page": 1,
+    "page_id": "0381_b",
+    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
+    "line": 14521,
+    "doc_line": 17
    },
    {
     "uid": "oe1bu9454-208",
@@ -18104,24 +18104,6 @@
     "doc_line": 85
    },
    {
-    "uid": "oe1bu9454-203",
-    "surface": "Zagorowo",
-    "page": 1,
-    "page_id": "0381_b",
-    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
-    "line": 14516,
-    "doc_line": 12
-   },
-   {
-    "uid": "oe1bu9454-203",
-    "surface": "Zagorower",
-    "page": 2,
-    "page_id": "0382_a2",
-    "scan": "Oe_1_Bu_9454_0382_a2-L203_02.jpg",
-    "line": 14544,
-    "doc_line": 39
-   },
-   {
     "uid": "oe1bu9454-199",
     "surface": "Zagorowo",
     "page": 1,
@@ -18147,6 +18129,24 @@
     "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
     "line": 14437,
     "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Zagorowo",
+    "page": 1,
+    "page_id": "0381_b",
+    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
+    "line": 14516,
+    "doc_line": 12
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Zagorower",
+    "page": 2,
+    "page_id": "0382_a2",
+    "scan": "Oe_1_Bu_9454_0382_a2-L203_02.jpg",
+    "line": 14544,
+    "doc_line": 39
    },
    {
     "uid": "oe1bu9454-205",
@@ -18711,7 +18711,7 @@
  {
   "entity": "breslau",
   "display": "Wrocław (Breslau)",
-  "count": 267,
+  "count": 270,
   "documents": [
    "app5371057-1",
    "app539680545-4",
@@ -18803,6 +18803,7 @@
    "oe1bu9454-175",
    "oe1bu9454-176",
    "oe1bu9454-177",
+   "oe1bu9454-178",
    "oe1bu9454-179a",
    "oe1bu9454-182",
    "oe1bu9454-186",
@@ -18813,6 +18814,7 @@
    "oe1bu9454-195",
    "oe1bu9454-196",
    "oe1bu9454-197",
+   "oe1bu9454-198",
    "oe1bu9454-199",
    "oe1bu9454-200",
    "oe1bu9454-201",
@@ -20181,6 +20183,15 @@
    {
     "uid": "oe1bu9454-170",
     "surface": "Breslau",
+    "page": 1,
+    "page_id": "0319_b",
+    "scan": "Oe_1_Bu_9454_0319_b-L170_01.jpg",
+    "line": 12097,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-170",
+    "surface": "Breslau",
     "page": 2,
     "page_id": "0320_a1",
     "scan": "Oe_1_Bu_9454_0320_a1-L170_02.jpg",
@@ -20267,6 +20278,15 @@
     "scan": "Oe_1_Bu_9454_0333_a2-L177_06.jpg",
     "line": 12617,
     "doc_line": 129
+   },
+   {
+    "uid": "oe1bu9454-178",
+    "surface": "Breslau",
+    "page": 1,
+    "page_id": "0335_a",
+    "scan": "Oe_1_Bu_9454_0335_a-L178_01.jpg",
+    "line": 12655,
+    "doc_line": 6
    },
    {
     "uid": "oe1u199-1",
@@ -20825,6 +20845,15 @@
     "scan": "Oe_1_Bu_9454_0375_a2-L197_03.jpg",
     "line": 14247,
     "doc_line": 42
+   },
+   {
+    "uid": "oe1bu9454-198",
+    "surface": "Breslau",
+    "page": 3,
+    "page_id": "0377_a2",
+    "scan": "Oe_1_Bu_9454_0377_a2-L198_03.jpg",
+    "line": 14342,
+    "doc_line": 88
    },
    {
     "uid": "oe1bu9454-199",
@@ -29064,7 +29093,7 @@
    },
    {
     "uid": "oe1bu9454-168",
-    "surface": "Betsche",
+    "surface": "Betschen",
     "page": 1,
     "page_id": "0315_a2",
     "scan": "Oe_1_Bu_9454_0315_a2-L168_01.jpg",
@@ -29163,7 +29192,7 @@
    },
    {
     "uid": "oe1bu9454-179",
-    "surface": "Betsche",
+    "surface": "Betschen",
     "page": 6,
     "page_id": "0339_a1",
     "scan": "Oe_1_Bu_9454_0339_a1-L179_06.jpg",
@@ -29172,7 +29201,7 @@
    },
    {
     "uid": "oe1bu9454-180",
-    "surface": "Betſchen",
+    "surface": "Betſcher",
     "page": 1,
     "page_id": "0346_b",
     "scan": "Oe_1_Bu_9454_0346_b-L180_01.jpg",
@@ -39925,7 +39954,7 @@
    },
    {
     "uid": "oe1bu9454-210",
-    "surface": "Olesnica",
+    "surface": "Olesnice",
     "page": 3,
     "page_id": "0393_a2",
     "scan": "Oe_1_Bu_9454_0393_a2-L210_03.jpg",
@@ -44385,7 +44414,7 @@
    },
    {
     "uid": "oe1bu9454-166",
-    "surface": "Kontop",
+    "surface": "Kontopp",
     "page": 4,
     "page_id": "0314_a",
     "scan": "Oe_1_Bu_9454_0314_a-L166_04.jpg",
@@ -44394,7 +44423,7 @@
    },
    {
     "uid": "oe1bu9454-166",
-    "surface": "Kontop",
+    "surface": "Kontopp",
     "page": 4,
     "page_id": "0314_a",
     "scan": "Oe_1_Bu_9454_0314_a-L166_04.jpg",
@@ -52536,6 +52565,359 @@
   ]
  },
  {
+  "entity": "schweinern",
+  "display": "Świniary (Schweinern)",
+  "count": 35,
+  "documents": [
+   "app5371057-1",
+   "app539680801-1",
+   "oe1bu14526-18",
+   "oe1bu14526-19",
+   "oe1bu14526-6",
+   "oe1bu14526-8",
+   "oe1bu9454-115",
+   "oe1bu9454-166",
+   "oe1bu9454-170",
+   "oe1bu9454-174",
+   "oe1bu9454-179",
+   "oe1bu9454-186",
+   "oe1bu9454-199",
+   "oe1bu9454-201",
+   "oe1bu9454-202",
+   "oe1bu9454-203",
+   "oe1bu9454-205",
+   "oe1bu9454-208",
+   "oe1bu9454-21",
+   "oe1bu9454-212",
+   "oe1bu9454-218",
+   "oe1bu9454-220",
+   "oe1bu9454-240",
+   "oe1bu9454-25",
+   "oe1bu9454-301",
+   "oe1bu9454-57",
+   "oe1bu9454-60",
+   "oe1bu9454-61",
+   "oe1bu9454-74a"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-115",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0231_a2",
+    "scan": "Oe_1_Bu_9454_0231_a2-L115_01.jpg",
+    "line": 8751,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu14526-18",
+    "surface": "Schweinerne",
+    "page": 2,
+    "page_id": "0110_a1",
+    "scan": "Oe_1_Bu_14526_0110_a1-L18_02.jpg",
+    "line": 5770,
+    "doc_line": 30
+   },
+   {
+    "uid": "oe1bu14526-19",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0123_b",
+    "scan": "Oe_1_Bu_14526_0123_b-L19_01.jpg",
+    "line": 6333,
+    "doc_line": 28
+   },
+   {
+    "uid": "app539680801-1",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0036_a",
+    "scan": "APP_53_968_0_801_0036_a-L1_01.jpg",
+    "line": 12,
+    "doc_line": 3
+   },
+   {
+    "uid": "oe1bu9454-174",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0325_b",
+    "scan": "Oe_1_Bu_9454_0325_b-L174_01.jpg",
+    "line": 12340,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-174",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0325_b",
+    "scan": "Oe_1_Bu_9454_0325_b-L174_01.jpg",
+    "line": 12342,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-170",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0319_b",
+    "scan": "Oe_1_Bu_9454_0319_b-L170_01.jpg",
+    "line": 12095,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-166",
+    "surface": "Schweinern",
+    "page": 4,
+    "page_id": "0314_a",
+    "scan": "Oe_1_Bu_9454_0314_a-L166_04.jpg",
+    "line": 11836,
+    "doc_line": 81
+   },
+   {
+    "uid": "oe1bu14526-8",
+    "surface": "Schweinern",
+    "page": 12,
+    "page_id": "0043_a1",
+    "scan": "Oe_1_Bu_14526_0043_a1-L8_12.jpg",
+    "line": 2189,
+    "doc_line": 397
+   },
+   {
+    "uid": "app5371057-1",
+    "surface": "S[ch]weinern",
+    "page": 17,
+    "page_id": "0018_a",
+    "scan": "APP_53_71_0_57_0018_a-L1_17.jpg",
+    "line": 392,
+    "doc_line": 365
+   },
+   {
+    "uid": "oe1bu9454-179",
+    "surface": "Schweinern",
+    "page": 7,
+    "page_id": "0339_a2",
+    "scan": "Oe_1_Bu_9454_0339_a2-L179_07.jpg",
+    "line": 12850,
+    "doc_line": 166
+   },
+   {
+    "uid": "oe1bu14526-6",
+    "surface": "Schweinern",
+    "page": 11,
+    "page_id": "0028_a2",
+    "scan": "Oe_1_Bu_14526_0028_a2-L6_11.jpg",
+    "line": 1401,
+    "doc_line": 276
+   },
+   {
+    "uid": "oe1bu9454-25",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0043_b",
+    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
+    "line": 1705,
+    "doc_line": 19
+   },
+   {
+    "uid": "oe1bu9454-57",
+    "surface": "Schweinern",
+    "page": 4,
+    "page_id": "0110_a",
+    "scan": "Oe_1_Bu_9454_0110_a-L57_04.jpg",
+    "line": 4388,
+    "doc_line": 110
+   },
+   {
+    "uid": "oe1bu9454-60",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0114_b",
+    "scan": "Oe_1_Bu_9454_0114_b-L60_01.jpg",
+    "line": 4604,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-60",
+    "surface": "Schweinern",
+    "page": 2,
+    "page_id": "0115_a1",
+    "scan": "Oe_1_Bu_9454_0115_a1-L60_02.jpg",
+    "line": 4637,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu9454-61",
+    "surface": "Schweinern",
+    "page": 2,
+    "page_id": "0117_a",
+    "scan": "Oe_1_Bu_9454_0117_a-L61_02.jpg",
+    "line": 4739,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu9454-61",
+    "surface": "Schweinern",
+    "page": 2,
+    "page_id": "0117_a",
+    "scan": "Oe_1_Bu_9454_0117_a-L61_02.jpg",
+    "line": 4741,
+    "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-21",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0034_b",
+    "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
+    "line": 1319,
+    "doc_line": 22
+   },
+   {
+    "uid": "oe1bu9454-199",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0378_b",
+    "scan": "Oe_1_Bu_9454_0378_b-L199_01.jpg",
+    "line": 14365,
+    "doc_line": 21
+   },
+   {
+    "uid": "oe1bu9454-199",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0378_b",
+    "scan": "Oe_1_Bu_9454_0378_b-L199_01.jpg",
+    "line": 14368,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-202",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0381_a",
+    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
+    "line": 14500,
+    "doc_line": 34
+   },
+   {
+    "uid": "oe1bu9454-186",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0352_a1",
+    "scan": "Oe_1_Bu_9454_0352_a1-L186_01.jpg",
+    "line": 13297,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-201",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0380_a2",
+    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
+    "line": 14439,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-201",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0380_a2",
+    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
+    "line": 14446,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0381_b",
+    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
+    "line": 14519,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-203",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0381_b",
+    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
+    "line": 14527,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-205",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0385_a",
+    "scan": "Oe_1_Bu_9454_0385_a-L205_01.jpg",
+    "line": 14624,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu9454-208",
+    "surface": "Schweinernsche",
+    "page": 1,
+    "page_id": "0390_b",
+    "scan": "Oe_1_Bu_9454_0390_b-L208_01.jpg",
+    "line": 14789,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-212",
+    "surface": "Schweinern",
+    "page": 4,
+    "page_id": "0397_a",
+    "scan": "Oe_1_Bu_9454_0397_a-L212_04.jpg",
+    "line": 15069,
+    "doc_line": 79
+   },
+   {
+    "uid": "oe1bu9454-74a",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0155_a",
+    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
+    "line": 6144,
+    "doc_line": 33
+   },
+   {
+    "uid": "oe1bu9454-218",
+    "surface": "Schweinern",
+    "page": 4,
+    "page_id": "0411_a",
+    "scan": "Oe_1_Bu_9454_0411_a-L218_04.jpg",
+    "line": 15832,
+    "doc_line": 74
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0412_a",
+    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
+    "line": 15888,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-240",
+    "surface": "Schweinern",
+    "page": 2,
+    "page_id": "0449_a1",
+    "scan": "Oe_1_Bu_9454_0449_a1-L240_02.jpg",
+    "line": 17496,
+    "doc_line": 40
+   },
+   {
+    "uid": "oe1bu9454-301",
+    "surface": "Schweinern",
+    "page": 1,
+    "page_id": "0538_b",
+    "scan": "Oe_1_Bu_9454_0538_b-L301_01.jpg",
+    "line": 21426,
+    "doc_line": 24
+   }
+  ]
+ },
+ {
   "entity": "swiatniki",
   "display": "Świątniki",
   "count": 33,
@@ -53528,341 +53910,6 @@
     "scan": "APP_53_968_0_669_0008_a1-L1_14.jpg",
     "line": 192,
     "doc_line": 177
-   }
-  ]
- },
- {
-  "entity": "schweinern",
-  "display": "Świniary (Schweinern)",
-  "count": 33,
-  "documents": [
-   "app5371057-1",
-   "app539680801-1",
-   "oe1bu14526-18",
-   "oe1bu14526-19",
-   "oe1bu14526-6",
-   "oe1bu14526-8",
-   "oe1bu9454-115",
-   "oe1bu9454-166",
-   "oe1bu9454-170",
-   "oe1bu9454-174",
-   "oe1bu9454-179",
-   "oe1bu9454-186",
-   "oe1bu9454-199",
-   "oe1bu9454-201",
-   "oe1bu9454-202",
-   "oe1bu9454-203",
-   "oe1bu9454-205",
-   "oe1bu9454-208",
-   "oe1bu9454-21",
-   "oe1bu9454-212",
-   "oe1bu9454-218",
-   "oe1bu9454-220",
-   "oe1bu9454-240",
-   "oe1bu9454-25",
-   "oe1bu9454-301",
-   "oe1bu9454-57",
-   "oe1bu9454-60",
-   "oe1bu9454-61",
-   "oe1bu9454-74a"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-115",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0231_a2",
-    "scan": "Oe_1_Bu_9454_0231_a2-L115_01.jpg",
-    "line": 8751,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu14526-18",
-    "surface": "Schweinerne",
-    "page": 2,
-    "page_id": "0110_a1",
-    "scan": "Oe_1_Bu_14526_0110_a1-L18_02.jpg",
-    "line": 5770,
-    "doc_line": 30
-   },
-   {
-    "uid": "oe1bu14526-19",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0123_b",
-    "scan": "Oe_1_Bu_14526_0123_b-L19_01.jpg",
-    "line": 6333,
-    "doc_line": 28
-   },
-   {
-    "uid": "app539680801-1",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0036_a",
-    "scan": "APP_53_968_0_801_0036_a-L1_01.jpg",
-    "line": 12,
-    "doc_line": 3
-   },
-   {
-    "uid": "oe1bu9454-174",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0325_b",
-    "scan": "Oe_1_Bu_9454_0325_b-L174_01.jpg",
-    "line": 12342,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-170",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0319_b",
-    "scan": "Oe_1_Bu_9454_0319_b-L170_01.jpg",
-    "line": 12095,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-166",
-    "surface": "Schweinern",
-    "page": 4,
-    "page_id": "0314_a",
-    "scan": "Oe_1_Bu_9454_0314_a-L166_04.jpg",
-    "line": 11836,
-    "doc_line": 81
-   },
-   {
-    "uid": "oe1bu14526-8",
-    "surface": "Schweinern",
-    "page": 12,
-    "page_id": "0043_a1",
-    "scan": "Oe_1_Bu_14526_0043_a1-L8_12.jpg",
-    "line": 2189,
-    "doc_line": 397
-   },
-   {
-    "uid": "app5371057-1",
-    "surface": "S[ch]weinern",
-    "page": 17,
-    "page_id": "0018_a",
-    "scan": "APP_53_71_0_57_0018_a-L1_17.jpg",
-    "line": 392,
-    "doc_line": 365
-   },
-   {
-    "uid": "oe1bu9454-179",
-    "surface": "Schweinern",
-    "page": 7,
-    "page_id": "0339_a2",
-    "scan": "Oe_1_Bu_9454_0339_a2-L179_07.jpg",
-    "line": 12850,
-    "doc_line": 166
-   },
-   {
-    "uid": "oe1bu14526-6",
-    "surface": "Schweinern",
-    "page": 11,
-    "page_id": "0028_a2",
-    "scan": "Oe_1_Bu_14526_0028_a2-L6_11.jpg",
-    "line": 1401,
-    "doc_line": 276
-   },
-   {
-    "uid": "oe1bu9454-25",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0043_b",
-    "scan": "Oe_1_Bu_9454_0043_b-L25_01.jpg",
-    "line": 1705,
-    "doc_line": 19
-   },
-   {
-    "uid": "oe1bu9454-57",
-    "surface": "Schweinern",
-    "page": 4,
-    "page_id": "0110_a",
-    "scan": "Oe_1_Bu_9454_0110_a-L57_04.jpg",
-    "line": 4388,
-    "doc_line": 110
-   },
-   {
-    "uid": "oe1bu9454-60",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0114_b",
-    "scan": "Oe_1_Bu_9454_0114_b-L60_01.jpg",
-    "line": 4604,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-60",
-    "surface": "Schweinern",
-    "page": 2,
-    "page_id": "0115_a1",
-    "scan": "Oe_1_Bu_9454_0115_a1-L60_02.jpg",
-    "line": 4637,
-    "doc_line": 37
-   },
-   {
-    "uid": "oe1bu9454-61",
-    "surface": "Schweinern",
-    "page": 2,
-    "page_id": "0117_a",
-    "scan": "Oe_1_Bu_9454_0117_a-L61_02.jpg",
-    "line": 4739,
-    "doc_line": 37
-   },
-   {
-    "uid": "oe1bu9454-61",
-    "surface": "Schweinern",
-    "page": 2,
-    "page_id": "0117_a",
-    "scan": "Oe_1_Bu_9454_0117_a-L61_02.jpg",
-    "line": 4741,
-    "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-21",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0034_b",
-    "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
-    "line": 1319,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-203",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0381_b",
-    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
-    "line": 14519,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-203",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0381_b",
-    "scan": "Oe_1_Bu_9454_0381_b-L203_01.jpg",
-    "line": 14527,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-199",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0378_b",
-    "scan": "Oe_1_Bu_9454_0378_b-L199_01.jpg",
-    "line": 14365,
-    "doc_line": 21
-   },
-   {
-    "uid": "oe1bu9454-202",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0381_a",
-    "scan": "Oe_1_Bu_9454_0381_a-L202_01.jpg",
-    "line": 14500,
-    "doc_line": 34
-   },
-   {
-    "uid": "oe1bu9454-186",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0352_a1",
-    "scan": "Oe_1_Bu_9454_0352_a1-L186_01.jpg",
-    "line": 13297,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-201",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0380_a2",
-    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
-    "line": 14439,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-201",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0380_a2",
-    "scan": "Oe_1_Bu_9454_0380_a2-L201_01.jpg",
-    "line": 14446,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-205",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0385_a",
-    "scan": "Oe_1_Bu_9454_0385_a-L205_01.jpg",
-    "line": 14624,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu9454-208",
-    "surface": "Schweinernsche",
-    "page": 1,
-    "page_id": "0390_b",
-    "scan": "Oe_1_Bu_9454_0390_b-L208_01.jpg",
-    "line": 14789,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-212",
-    "surface": "Schweinern",
-    "page": 4,
-    "page_id": "0397_a",
-    "scan": "Oe_1_Bu_9454_0397_a-L212_04.jpg",
-    "line": 15069,
-    "doc_line": 79
-   },
-   {
-    "uid": "oe1bu9454-74a",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0155_a",
-    "scan": "Oe_1_Bu_9454_0155_a-L74a_01.jpg",
-    "line": 6144,
-    "doc_line": 33
-   },
-   {
-    "uid": "oe1bu9454-218",
-    "surface": "Schweinern",
-    "page": 4,
-    "page_id": "0411_a",
-    "scan": "Oe_1_Bu_9454_0411_a-L218_04.jpg",
-    "line": 15832,
-    "doc_line": 74
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0412_a",
-    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
-    "line": 15888,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-240",
-    "surface": "Schweinern",
-    "page": 2,
-    "page_id": "0449_a1",
-    "scan": "Oe_1_Bu_9454_0449_a1-L240_02.jpg",
-    "line": 17496,
-    "doc_line": 40
-   },
-   {
-    "uid": "oe1bu9454-301",
-    "surface": "Schweinern",
-    "page": 1,
-    "page_id": "0538_b",
-    "scan": "Oe_1_Bu_9454_0538_b-L301_01.jpg",
-    "line": 21426,
-    "doc_line": 24
    }
   ]
  },
@@ -55564,6 +55611,282 @@
   ]
  },
  {
+  "entity": "oehringen",
+  "display": "Öhringen",
+  "count": 27,
+  "documents": [
+   "ihagrrep7cnr3705-1",
+   "iiihamdaiiinr12765-22",
+   "oe1bu9454-103",
+   "oe1bu9454-12",
+   "oe1bu9454-15",
+   "oe1bu9454-167",
+   "oe1bu9454-176",
+   "oe1bu9454-178",
+   "oe1bu9454-185",
+   "oe1bu9454-187",
+   "oe1bu9454-190",
+   "oe1bu9454-211",
+   "oe1bu9454-224",
+   "oe1bu9454-24",
+   "oe1bu9454-245",
+   "oe1bu9454-259",
+   "oe1bu9454-272",
+   "oe1bu9454-292",
+   "oe1bu9454-34",
+   "oe1bu9454-38",
+   "oe1bu9454-40",
+   "oe1bu9454-6",
+   "oe1bu9454-96",
+   "oe1bu9454-99"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-96",
+    "surface": "Öhringen",
+    "page": 2,
+    "page_id": "0200_a1",
+    "scan": "Oe_1_Bu_9454_0200_a1-L96_02.jpg",
+    "line": 7555,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-99",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0204_b",
+    "scan": "Oe_1_Bu_9454_0204_b-L99_01.jpg",
+    "line": 7736,
+    "doc_line": 6
+   },
+   {
+    "uid": "oe1bu9454-103",
+    "surface": "Öhringen",
+    "page": 4,
+    "page_id": "0215_a",
+    "scan": "Oe_1_Bu_9454_0215_a-L103_04.jpg",
+    "line": 8180,
+    "doc_line": 95
+   },
+   {
+    "uid": "oe1bu9454-167",
+    "surface": "Öhringen",
+    "page": 2,
+    "page_id": "0315_a1",
+    "scan": "Oe_1_Bu_9454_0315_a1-L167_02.jpg",
+    "line": 11876,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-176",
+    "surface": "Oehringen",
+    "page": 2,
+    "page_id": "0329_a1",
+    "scan": "Oe_1_Bu_9454_0329_a1-L176_02.jpg",
+    "line": 12439,
+    "doc_line": 15
+   },
+   {
+    "uid": "ihagrrep7cnr3705-1",
+    "surface": "Oehringen",
+    "page": 1,
+    "page_id": "0002_a",
+    "scan": "I_HA_Rep_7_C_Nr_3705_0002_a-L1_01.jpg",
+    "line": 12,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-178",
+    "surface": "Oehringen",
+    "page": 1,
+    "page_id": "0335_a",
+    "scan": "Oe_1_Bu_9454_0335_a-L178_01.jpg",
+    "line": 12661,
+    "doc_line": 12
+   },
+   {
+    "uid": "oe1bu9454-190",
+    "surface": "Öhringen",
+    "page": 5,
+    "page_id": "0360_a2",
+    "scan": "Oe_1_Bu_9454_0360_a2-L190_05.jpg",
+    "line": 13574,
+    "doc_line": 80
+   },
+   {
+    "uid": "oe1bu9454-185",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0351_a2",
+    "scan": "Oe_1_Bu_9454_0351_a2-L185_01.jpg",
+    "line": 13283,
+    "doc_line": 27
+   },
+   {
+    "uid": "oe1bu9454-187",
+    "surface": "Öhringen",
+    "page": 3,
+    "page_id": "0353_a2",
+    "scan": "Oe_1_Bu_9454_0353_a2-L187_03.jpg",
+    "line": 13361,
+    "doc_line": 48
+   },
+   {
+    "uid": "oe1bu9454-24",
+    "surface": "Öhringen",
+    "page": 2,
+    "page_id": "0041_a2",
+    "scan": "Oe_1_Bu_9454_0041_a2-L24_02.jpg",
+    "line": 1630,
+    "doc_line": 55
+   },
+   {
+    "uid": "oe1bu9454-34",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0061_b",
+    "scan": "Oe_1_Bu_9454_0061_b-L34_01.jpg",
+    "line": 2414,
+    "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-38",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0071_b",
+    "scan": "Oe_1_Bu_9454_0071_b-L38_01.jpg",
+    "line": 2896,
+    "doc_line": 28
+   },
+   {
+    "uid": "oe1bu9454-40",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0073_b",
+    "scan": "Oe_1_Bu_9454_0073_b-L40_01.jpg",
+    "line": 2953,
+    "doc_line": 10
+   },
+   {
+    "uid": "oe1bu9454-40",
+    "surface": "Öhringen",
+    "page": 2,
+    "page_id": "0074_a1",
+    "scan": "Oe_1_Bu_9454_0074_a1-L40_02.jpg",
+    "line": 2988,
+    "doc_line": 44
+   },
+   {
+    "uid": "oe1bu9454-40",
+    "surface": "Öhringen",
+    "page": 2,
+    "page_id": "0074_a1",
+    "scan": "Oe_1_Bu_9454_0074_a1-L40_02.jpg",
+    "line": 2990,
+    "doc_line": 46
+   },
+   {
+    "uid": "oe1bu9454-211",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0394_b",
+    "scan": "Oe_1_Bu_9454_0394_b-L211_01.jpg",
+    "line": 14984,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-224",
+    "surface": "Öhringen",
+    "page": 4,
+    "page_id": "0425_a",
+    "scan": "Oe_1_Bu_9454_0425_a-L224_04.jpg",
+    "line": 16468,
+    "doc_line": 95
+   },
+   {
+    "uid": "oe1bu9454-245",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0455_a",
+    "scan": "Oe_1_Bu_9454_0455_a-L245_01.jpg",
+    "line": 17746,
+    "doc_line": 47
+   },
+   {
+    "uid": "oe1bu9454-259",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0473_b",
+    "scan": "Oe_1_Bu_9454_0473_b-L259_01.jpg",
+    "line": 18454,
+    "doc_line": 21
+   },
+   {
+    "uid": "oe1bu9454-272",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0495_b",
+    "scan": "Oe_1_Bu_9454_0495_b-L272_01.jpg",
+    "line": 19309,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu9454-272",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0495_b",
+    "scan": "Oe_1_Bu_9454_0495_b-L272_01.jpg",
+    "line": 19315,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-15",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0022_b",
+    "scan": "Oe_1_Bu_9454_0022_b-L15_01.jpg",
+    "line": 810,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-12",
+    "surface": "Öhringen",
+    "page": 1,
+    "page_id": "0020_b",
+    "scan": "Oe_1_Bu_9454_0020_b-L12_01.jpg",
+    "line": 704,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-6",
+    "surface": "Öhringen",
+    "page": 3,
+    "page_id": "0011_a2",
+    "scan": "Oe_1_Bu_9454_0011_a2-L6_03.jpg",
+    "line": 468,
+    "doc_line": 65
+   },
+   {
+    "uid": "oe1bu9454-292",
+    "surface": "Öhringen",
+    "page": 3,
+    "page_id": "0526_a2",
+    "scan": "Oe_1_Bu_9454_0526_a2-L292_03.jpg",
+    "line": 20875,
+    "doc_line": 63
+   },
+   {
+    "uid": "iiihamdaiiinr12765-22",
+    "surface": "Oehringen",
+    "page": 1,
+    "page_id": "0039_a2",
+    "scan": "III_HA_MdA_III_Nr_12765_0039_a2-L22_01.jpg",
+    "line": 958,
+    "doc_line": 2
+   }
+  ]
+ },
+ {
   "entity": "mariantow",
   "display": "Mariantów (Marianton)",
   "count": 26,
@@ -55819,272 +56142,6 @@
     "scan": "APP_53_21_0_Pyzdry_Gr_115_0543_a-L1_01.jpg",
     "line": 9,
     "doc_line": 7
-   }
-  ]
- },
- {
-  "entity": "oehringen",
-  "display": "Öhringen",
-  "count": 26,
-  "documents": [
-   "ihagrrep7cnr3705-1",
-   "iiihamdaiiinr12765-22",
-   "oe1bu9454-103",
-   "oe1bu9454-12",
-   "oe1bu9454-15",
-   "oe1bu9454-167",
-   "oe1bu9454-176",
-   "oe1bu9454-185",
-   "oe1bu9454-187",
-   "oe1bu9454-190",
-   "oe1bu9454-211",
-   "oe1bu9454-224",
-   "oe1bu9454-24",
-   "oe1bu9454-245",
-   "oe1bu9454-259",
-   "oe1bu9454-272",
-   "oe1bu9454-292",
-   "oe1bu9454-34",
-   "oe1bu9454-38",
-   "oe1bu9454-40",
-   "oe1bu9454-6",
-   "oe1bu9454-96",
-   "oe1bu9454-99"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-96",
-    "surface": "Öhringen",
-    "page": 2,
-    "page_id": "0200_a1",
-    "scan": "Oe_1_Bu_9454_0200_a1-L96_02.jpg",
-    "line": 7555,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-99",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0204_b",
-    "scan": "Oe_1_Bu_9454_0204_b-L99_01.jpg",
-    "line": 7736,
-    "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-103",
-    "surface": "Öhringen",
-    "page": 4,
-    "page_id": "0215_a",
-    "scan": "Oe_1_Bu_9454_0215_a-L103_04.jpg",
-    "line": 8180,
-    "doc_line": 95
-   },
-   {
-    "uid": "oe1bu9454-167",
-    "surface": "Öhringen",
-    "page": 2,
-    "page_id": "0315_a1",
-    "scan": "Oe_1_Bu_9454_0315_a1-L167_02.jpg",
-    "line": 11876,
-    "doc_line": 23
-   },
-   {
-    "uid": "oe1bu9454-176",
-    "surface": "Oehringen",
-    "page": 2,
-    "page_id": "0329_a1",
-    "scan": "Oe_1_Bu_9454_0329_a1-L176_02.jpg",
-    "line": 12439,
-    "doc_line": 15
-   },
-   {
-    "uid": "ihagrrep7cnr3705-1",
-    "surface": "Oehringen",
-    "page": 1,
-    "page_id": "0002_a",
-    "scan": "I_HA_Rep_7_C_Nr_3705_0002_a-L1_01.jpg",
-    "line": 12,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-190",
-    "surface": "Öhringen",
-    "page": 5,
-    "page_id": "0360_a2",
-    "scan": "Oe_1_Bu_9454_0360_a2-L190_05.jpg",
-    "line": 13574,
-    "doc_line": 80
-   },
-   {
-    "uid": "oe1bu9454-185",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0351_a2",
-    "scan": "Oe_1_Bu_9454_0351_a2-L185_01.jpg",
-    "line": 13283,
-    "doc_line": 27
-   },
-   {
-    "uid": "oe1bu9454-187",
-    "surface": "Öhringen",
-    "page": 3,
-    "page_id": "0353_a2",
-    "scan": "Oe_1_Bu_9454_0353_a2-L187_03.jpg",
-    "line": 13361,
-    "doc_line": 48
-   },
-   {
-    "uid": "oe1bu9454-24",
-    "surface": "Öhringen",
-    "page": 2,
-    "page_id": "0041_a2",
-    "scan": "Oe_1_Bu_9454_0041_a2-L24_02.jpg",
-    "line": 1630,
-    "doc_line": 55
-   },
-   {
-    "uid": "oe1bu9454-34",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0061_b",
-    "scan": "Oe_1_Bu_9454_0061_b-L34_01.jpg",
-    "line": 2414,
-    "doc_line": 26
-   },
-   {
-    "uid": "oe1bu9454-38",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0071_b",
-    "scan": "Oe_1_Bu_9454_0071_b-L38_01.jpg",
-    "line": 2896,
-    "doc_line": 28
-   },
-   {
-    "uid": "oe1bu9454-40",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0073_b",
-    "scan": "Oe_1_Bu_9454_0073_b-L40_01.jpg",
-    "line": 2953,
-    "doc_line": 10
-   },
-   {
-    "uid": "oe1bu9454-40",
-    "surface": "Öhringen",
-    "page": 2,
-    "page_id": "0074_a1",
-    "scan": "Oe_1_Bu_9454_0074_a1-L40_02.jpg",
-    "line": 2988,
-    "doc_line": 44
-   },
-   {
-    "uid": "oe1bu9454-40",
-    "surface": "Öhringen",
-    "page": 2,
-    "page_id": "0074_a1",
-    "scan": "Oe_1_Bu_9454_0074_a1-L40_02.jpg",
-    "line": 2990,
-    "doc_line": 46
-   },
-   {
-    "uid": "oe1bu9454-211",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0394_b",
-    "scan": "Oe_1_Bu_9454_0394_b-L211_01.jpg",
-    "line": 14984,
-    "doc_line": 24
-   },
-   {
-    "uid": "oe1bu9454-224",
-    "surface": "Öhringen",
-    "page": 4,
-    "page_id": "0425_a",
-    "scan": "Oe_1_Bu_9454_0425_a-L224_04.jpg",
-    "line": 16468,
-    "doc_line": 95
-   },
-   {
-    "uid": "oe1bu9454-245",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0455_a",
-    "scan": "Oe_1_Bu_9454_0455_a-L245_01.jpg",
-    "line": 17746,
-    "doc_line": 47
-   },
-   {
-    "uid": "oe1bu9454-259",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0473_b",
-    "scan": "Oe_1_Bu_9454_0473_b-L259_01.jpg",
-    "line": 18454,
-    "doc_line": 21
-   },
-   {
-    "uid": "oe1bu9454-272",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0495_b",
-    "scan": "Oe_1_Bu_9454_0495_b-L272_01.jpg",
-    "line": 19309,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu9454-272",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0495_b",
-    "scan": "Oe_1_Bu_9454_0495_b-L272_01.jpg",
-    "line": 19315,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-15",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0022_b",
-    "scan": "Oe_1_Bu_9454_0022_b-L15_01.jpg",
-    "line": 810,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-12",
-    "surface": "Öhringen",
-    "page": 1,
-    "page_id": "0020_b",
-    "scan": "Oe_1_Bu_9454_0020_b-L12_01.jpg",
-    "line": 704,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-6",
-    "surface": "Öhringen",
-    "page": 3,
-    "page_id": "0011_a2",
-    "scan": "Oe_1_Bu_9454_0011_a2-L6_03.jpg",
-    "line": 468,
-    "doc_line": 65
-   },
-   {
-    "uid": "oe1bu9454-292",
-    "surface": "Öhringen",
-    "page": 3,
-    "page_id": "0526_a2",
-    "scan": "Oe_1_Bu_9454_0526_a2-L292_03.jpg",
-    "line": 20875,
-    "doc_line": 63
-   },
-   {
-    "uid": "iiihamdaiiinr12765-22",
-    "surface": "Oehringen",
-    "page": 1,
-    "page_id": "0039_a2",
-    "scan": "III_HA_MdA_III_Nr_12765_0039_a2-L22_01.jpg",
-    "line": 958,
-    "doc_line": 2
    }
   ]
  },
@@ -62768,84 +62825,6 @@
   ]
  },
  {
-  "entity": "przybyslaw",
-  "display": "Przybysław",
-  "count": 7,
-  "documents": [
-   "app539680801-2",
-   "oe1bu14526-12",
-   "oe1bu14526-15",
-   "oe1bu14526-8",
-   "oe1bu9454-177",
-   "oe1bu9454-24"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu14526-15",
-    "surface": "Przybisław",
-    "page": 1,
-    "page_id": "0088_b",
-    "scan": "Oe_1_Bu_14526_0088_b-L15_01.jpg",
-    "line": 4781,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu14526-12",
-    "surface": "Przybysław",
-    "page": 2,
-    "page_id": "0073_a1",
-    "scan": "Oe_1_Bu_14526_0073_a1-L12_02.jpg",
-    "line": 3800,
-    "doc_line": 50
-   },
-   {
-    "uid": "oe1bu14526-12",
-    "surface": "Przybisław",
-    "page": 2,
-    "page_id": "0073_a1",
-    "scan": "Oe_1_Bu_14526_0073_a1-L12_02.jpg",
-    "line": 3817,
-    "doc_line": 67
-   },
-   {
-    "uid": "oe1bu9454-177",
-    "surface": "Przybysław",
-    "page": 4,
-    "page_id": "0332_a2",
-    "scan": "Oe_1_Bu_9454_0332_a2-L177_04.jpg",
-    "line": 12570,
-    "doc_line": 84
-   },
-   {
-    "uid": "app539680801-2",
-    "surface": "Przybysław",
-    "page": 1,
-    "page_id": "0039_a",
-    "scan": "APP_53_968_0_801_0039_a-L2_01.jpg",
-    "line": 34,
-    "doc_line": 3
-   },
-   {
-    "uid": "oe1bu14526-8",
-    "surface": "Przybislaw",
-    "page": 17,
-    "page_id": "0045_a2",
-    "scan": "Oe_1_Bu_14526_0045_a2-L8_17.jpg",
-    "line": 2356,
-    "doc_line": 559
-   },
-   {
-    "uid": "oe1bu9454-24",
-    "surface": "Przybislaw",
-    "page": 2,
-    "page_id": "0041_a2",
-    "scan": "Oe_1_Bu_9454_0041_a2-L24_02.jpg",
-    "line": 1634,
-    "doc_line": 59
-   }
-  ]
- },
- {
   "entity": "szczytniki",
   "display": "Szczytniki (Scheitnig)",
   "count": 7,
@@ -63258,6 +63237,74 @@
     "scan": "Oe_1_Bu_9454_0107_a2-L56_03.jpg",
     "line": 4271,
     "doc_line": 60
+   }
+  ]
+ },
+ {
+  "entity": "przybyslaw",
+  "display": "Przybysław",
+  "count": 6,
+  "documents": [
+   "app539680801-2",
+   "oe1bu14526-12",
+   "oe1bu14526-15",
+   "oe1bu14526-8",
+   "oe1bu9454-24"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14526-15",
+    "surface": "Przybisław",
+    "page": 1,
+    "page_id": "0088_b",
+    "scan": "Oe_1_Bu_14526_0088_b-L15_01.jpg",
+    "line": 4781,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu14526-12",
+    "surface": "Przybysław",
+    "page": 2,
+    "page_id": "0073_a1",
+    "scan": "Oe_1_Bu_14526_0073_a1-L12_02.jpg",
+    "line": 3800,
+    "doc_line": 50
+   },
+   {
+    "uid": "oe1bu14526-12",
+    "surface": "Przybisław",
+    "page": 2,
+    "page_id": "0073_a1",
+    "scan": "Oe_1_Bu_14526_0073_a1-L12_02.jpg",
+    "line": 3817,
+    "doc_line": 67
+   },
+   {
+    "uid": "app539680801-2",
+    "surface": "Przybysław",
+    "page": 1,
+    "page_id": "0039_a",
+    "scan": "APP_53_968_0_801_0039_a-L2_01.jpg",
+    "line": 34,
+    "doc_line": 3
+   },
+   {
+    "uid": "oe1bu14526-8",
+    "surface": "Przybislaw",
+    "page": 17,
+    "page_id": "0045_a2",
+    "scan": "Oe_1_Bu_14526_0045_a2-L8_17.jpg",
+    "line": 2356,
+    "doc_line": 559
+   },
+   {
+    "uid": "oe1bu9454-24",
+    "surface": "Przybislaw",
+    "page": 2,
+    "page_id": "0041_a2",
+    "scan": "Oe_1_Bu_9454_0041_a2-L24_02.jpg",
+    "line": 1634,
+    "doc_line": 59
    }
   ]
  },

@@ -17342,7 +17342,7 @@
     "image": "Oe_1_Bu_9454_0319_a-L169_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -18157,7 +18157,7 @@
     "image": "Oe_1_Bu_9454_0311_a-L164_04.jpg"
    }
   ],
-  "uncertainty_count": 6,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 15,
@@ -18382,7 +18382,7 @@
     "image": "Oe_1_Bu_9454_0326_a2-L174_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -18600,7 +18600,7 @@
     "image": "Oe_1_Bu_9454_0320_a1-L170_02.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 0,
@@ -18651,10 +18651,10 @@
     "image": "Oe_1_Bu_9454_0322_a2-L172_03.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 7,
+  "mentions": 8,
   "places_named": 4,
   "estates": [
    "trabczyn",
@@ -18709,7 +18709,7 @@
     "image": "Oe_1_Bu_9454_0317_a-L168_04.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -18768,7 +18768,7 @@
     "image": "Oe_1_Bu_9454_0325_a-L173_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
@@ -19878,11 +19878,11 @@
     "image": "Oe_1_Bu_9454_0334_a2-L177_07.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 14,
-  "places_named": 21,
+  "places_named": 20,
   "estates": [
    "trabczyn",
    "betsche",
@@ -19936,7 +19936,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 1,
-  "places_named": 1,
+  "places_named": 3,
   "estates": [],
   "translation_status": "draft",
   "has_summary": true,
@@ -20723,7 +20723,7 @@
     "image": "Oe_1_Bu_9454_0349_a-L182_04.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
@@ -20762,7 +20762,7 @@
     "image": "Oe_1_Bu_9454_0349_b-L183_01.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": true,
   "rough_transcription": false,
   "mentions": 3,
@@ -20836,7 +20836,7 @@
     "image": "Oe_1_Bu_9454_0340_a-L179_08.jpg"
    }
   ],
-  "uncertainty_count": 5,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 12,
@@ -21022,7 +21022,7 @@
     "image": "Oe_1_Bu_9454_0353_a2-L187_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -21426,10 +21426,10 @@
     "image": "Oe_1_Bu_9454_0366_a2-L191_11.jpg"
    }
   ],
-  "uncertainty_count": 5,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 28,
+  "mentions": 29,
   "places_named": 11,
   "estates": [
    "betsche",
@@ -21484,7 +21484,7 @@
     "image": "Oe_1_Bu_9454_0368_a2-L192_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
@@ -24546,7 +24546,7 @@
     "image": "Oe_1_Bu_9454_0372_a1-L195_02.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
@@ -24573,7 +24573,7 @@
   "date_iso": "1810-05-25",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Schwarzwald bey Miedzibor?",
+  "place": "Schwarzwald bey Miedzibor",
   "sender": "von Triebenfeld",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 3,
@@ -24595,10 +24595,10 @@
     "image": "Oe_1_Bu_9454_0373_a2-L196_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 7,
+  "mentions": 8,
   "places_named": 4,
   "estates": [
    "trabczyn"
@@ -24646,7 +24646,7 @@
     "image": "Oe_1_Bu_9454_0375_a2-L197_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -24676,7 +24676,7 @@
   "date_iso": "1810-06-08",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Kąntwicz?",
+  "place": "Kontwicz?",
   "sender": "von Triebenfeld",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 3,
@@ -24698,11 +24698,11 @@
     "image": "Oe_1_Bu_9454_0377_a2-L198_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 17,
-  "places_named": 4,
+  "mentions": 18,
+  "places_named": 5,
   "estates": [
    "trabczyn"
   ],
@@ -24786,60 +24786,6 @@
   "permalink": "/documents/oe1bu9454/64/"
  },
  {
-  "uid": "oe1bu9454-203",
-  "unit": "oe1bu9454",
-  "letter_id": "203",
-  "doc_type": "letter",
-  "language": "de",
-  "era": "hohenlohe",
-  "themes": [],
-  "repository": "hzan-neuenstein",
-  "date_iso": "1810-08-02",
-  "date_precision": "day",
-  "date_source": "signature",
-  "place": "Schweinern",
-  "sender": "von Triebenfeld",
-  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
-  "n_pages": 3,
-  "n_lines": 67,
-  "scans": [
-   {
-    "page": 1,
-    "page_id": "0381_b",
-    "image": "Oe_1_Bu_9454_0381_b-L203_01.jpg"
-   },
-   {
-    "page": 2,
-    "page_id": "0382_a2",
-    "image": "Oe_1_Bu_9454_0382_a2-L203_02.jpg"
-   },
-   {
-    "page": 3,
-    "page_id": "0383_a1",
-    "image": "Oe_1_Bu_9454_0383_a1-L203_03.jpg"
-   }
-  ],
-  "uncertainty_count": 1,
-  "has_damage": false,
-  "rough_transcription": false,
-  "mentions": 8,
-  "places_named": 5,
-  "estates": [
-   "zagorowo",
-   "schweinern",
-   "trabczyn",
-   "kamionno"
-  ],
-  "translation_status": "draft",
-  "has_summary": true,
-  "has_summary_de": true,
-  "legibility": "partly garbled",
-  "title": "letter 203",
-  "path": "documents/oe1bu9454-203.json",
-  "text_path": "text/oe1bu9454-203.txt",
-  "permalink": "/documents/oe1bu9454/203/"
- },
- {
   "uid": "oe1bu9454-199",
   "unit": "oe1bu9454",
   "letter_id": "199",
@@ -24863,7 +24809,7 @@
     "image": "Oe_1_Bu_9454_0378_b-L199_01.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -24905,7 +24851,7 @@
     "image": "Oe_1_Bu_9454_0381_a-L202_01.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 4,
@@ -24992,7 +24938,7 @@
     "image": "Oe_1_Bu_9454_0352_a1-L186_01.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 2,
@@ -25049,6 +24995,60 @@
   "path": "documents/oe1bu9454-201.json",
   "text_path": "text/oe1bu9454-201.txt",
   "permalink": "/documents/oe1bu9454/201/"
+ },
+ {
+  "uid": "oe1bu9454-203",
+  "unit": "oe1bu9454",
+  "letter_id": "203",
+  "doc_type": "letter",
+  "language": "de",
+  "era": "hohenlohe",
+  "themes": [],
+  "repository": "hzan-neuenstein",
+  "date_iso": "1810-09-02",
+  "date_precision": "day",
+  "date_source": "signature",
+  "place": "Schweinern",
+  "sender": "von Triebenfeld",
+  "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
+  "n_pages": 3,
+  "n_lines": 67,
+  "scans": [
+   {
+    "page": 1,
+    "page_id": "0381_b",
+    "image": "Oe_1_Bu_9454_0381_b-L203_01.jpg"
+   },
+   {
+    "page": 2,
+    "page_id": "0382_a2",
+    "image": "Oe_1_Bu_9454_0382_a2-L203_02.jpg"
+   },
+   {
+    "page": 3,
+    "page_id": "0383_a1",
+    "image": "Oe_1_Bu_9454_0383_a1-L203_03.jpg"
+   }
+  ],
+  "uncertainty_count": 0,
+  "has_damage": false,
+  "rough_transcription": false,
+  "mentions": 8,
+  "places_named": 5,
+  "estates": [
+   "zagorowo",
+   "schweinern",
+   "trabczyn",
+   "kamionno"
+  ],
+  "translation_status": "draft",
+  "has_summary": true,
+  "has_summary_de": true,
+  "legibility": "partly garbled",
+  "title": "letter 203",
+  "path": "documents/oe1bu9454-203.json",
+  "text_path": "text/oe1bu9454-203.txt",
+  "permalink": "/documents/oe1bu9454/203/"
  },
  {
   "uid": "oe1bu9454-204",
@@ -25180,7 +25180,7 @@
   "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 9,
+  "mentions": 10,
   "places_named": 6,
   "estates": [
    "trabczyn",
@@ -25266,7 +25266,7 @@
     "image": "Oe_1_Bu_9454_0391_a-L208_02.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
@@ -25404,7 +25404,7 @@
     "image": "Oe_1_Bu_9454_0394_a-L210_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
@@ -25462,7 +25462,7 @@
     "image": "Oe_1_Bu_9454_0397_a-L212_04.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
