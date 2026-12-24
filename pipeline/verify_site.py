@@ -1160,6 +1160,39 @@ def main():
     if not _bad:
         print('  every voice block is in the text and labelled in the English, none twice')
 
+    # ---- every page of a translated document has its English ------------------
+    # The editor's rule, 2026-12-24: a dropped page fails the build. The
+    # publisher once left six pages out and every check still passed.
+    import csv as _pc
+    import re as _px
+    import glob as _pg
+    import yaml as _py
+    _short, _docs = 0, 0
+    for _pp in sorted(_pg.glob(os.path.join(ROOT, 'dataset', 'units', '*', 'pages.csv'))):
+        _slug = os.path.basename(os.path.dirname(_pp))
+        _want = {}
+        with open(_pp, encoding='utf-8-sig', newline='') as _fh:
+            for _r in _pc.DictReader(_fh):
+                if (_r['reading'] or '').strip():
+                    _want.setdefault(_r['letter_id'], []).append(_r['page'])
+        for _lid, _ps in _want.items():
+            _m = _px.match(r'(\d+)(\D*)$', _lid)
+            _names = [_lid] + ([_m.group(1).zfill(3) + _m.group(2), _lid.zfill(4)] if _m else [])
+            _tf = next((_f for _f in (os.path.join(ROOT, 'site', '_data', 'translations', f'{_slug}-{_x}.yml')
+                                      for _x in _names) if os.path.isfile(_f)), None)
+            if not _tf:
+                continue
+            _docs += 1
+            with open(_tf, encoding='utf-8') as _fh:
+                _have = {str(_s['page']) for _s in _py.safe_load(_fh)['segments']}
+            _miss = [_x for _x in _ps if _x not in _have]
+            if _miss:
+                fail(f"translation {os.path.basename(_tf)}: no English for page(s) {', '.join(_miss)} "
+                     f"(held back by publish_translations.py?)")
+                _short += 1
+    if not _short:
+        print(f'  every page of {_docs} translated documents has its English')
+
     # ---- summary ----------------------------------------------------------
     print()
     if failures:

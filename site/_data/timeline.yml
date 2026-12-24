@@ -557,15 +557,15 @@
   when: 1 April 1798
   era: hohenlohe
   title: The correspondence opens
-  note: Triebenfeld is in Berlin, working to exchange Hohenlohe-Ingelfingen's South Prussian estates for two crown domains, to clear his principal's debts.
+  note: 'The earliest of Triebenfeld''s letters to Hohenlohe-Ingelfingen in the file is written from Breslau. By August he reports that the exchange of the Prince''s South Prussian estates for crown estates is under way.'
   sources:
-  - text: letter 75
+  - text: letters 75 and 76
     url: /documents/oe1bu9454/75/
-    text_de: Brief 75
+    text_de: Briefe 75 und 76
   kind: estate
   when_de: 1. April 1798
   title_de: Die Korrespondenz beginnt
-  note_de: Triebenfeld ist in Berlin und arbeitet daran, die südpreußischen Güter seines Herrn gegen zwei Krondomänen einzutauschen, um dessen Schulden zu tilgen.
+  note_de: 'Der früheste Brief Triebenfelds an Hohenlohe-Ingelfingen in der Akte ist in Breslau geschrieben. Im August meldet er, der Tausch der südpreußischen Güter des Fürsten gegen Domänen sei im Gange.'
 - date: 1798-12
   id: 1798-the-exchange-for-krotoszyn-and-polajewo-is
   when: December 1798
@@ -745,7 +745,7 @@
   when: 14 October 1806
   era: hohenlohe
   title: Jena and Auerstädt; the surrender at Prenzlau
-  note: 'The Prussian armies are destroyed. Hohenlohe-Ingelfingen commands the left wing, briefly succeeds the fallen Duke of Brunswick, and two weeks later surrenders his corps and resigns all military offices. Triebenfeld writes the same day that malicious rumours are already making the surrender look a million times worse than it was.'
+  note: 'The Prussian armies are destroyed. Hohenlohe-Ingelfingen commands the left wing, briefly succeeds the fallen Duke of Brunswick, and two weeks later surrenders his corps and resigns all military offices. On the day of the surrender Triebenfeld writes from Breslau that he has learned the Prince survived the defeat, and that malicious rumours had made the matter out a million times worse than it is.'
   sources:
   - text: letter 26
     url: /documents/oe1bu9454/26/
@@ -756,7 +756,7 @@
   kind: war
   when_de: 14. Oktober 1806
   title_de: Jena und Auerstädt; die Kapitulation bei Prenzlau
-  note_de: 'Das preußische Heer wird vernichtet. Hohenlohe-Ingelfingen befehligt den linken Flügel, ist nach dem Tod des Herzogs von Braunschweig kurzzeitig Oberbefehlshaber und ergibt zwei Wochen später sein Armeekorps, alle militärischen Ämter niederlegend. Triebenfeld schreibt am selben Tag, boshafte Gerüchte ließen die Kapitulation schon jetzt millionenmal schlimmer erscheinen, als sie war.'
+  note_de: 'Das preußische Heer wird vernichtet. Hohenlohe-Ingelfingen befehligt den linken Flügel, ist nach dem Tod des Herzogs von Braunschweig kurzzeitig Oberbefehlshaber und ergibt zwei Wochen später sein Armeekorps, alle militärischen Ämter niederlegend. Am Tag der Kapitulation schreibt Triebenfeld aus Breslau, er habe erfahren, dass der Fürst die Niederlage überlebt hat; boshafte Gerüchte hätten die Sache millionenmal schlimmer erscheinen lassen, als sie ist.'
 - date: '1806-11'
   id: 1806-the-new-colonies-are-plundered
   when: November 1806
@@ -803,15 +803,15 @@
   when: March 1808
   era: hohenlohe
   title: Triebenfeld under arrest
-  note: Held in Berlin for the arrears of interest on the loan he had signed for personally, arrested again in January 1809, he leaves the city in February to escape a third judgment — and is robbed on the road of a trunk worth 800 Thaler.
+  note: 'Held in Berlin for the arrears of interest on the loan he had signed for personally, arrested again in January 1809, he leaves the city in February to avoid imprisonment at a creditor''s suit; on the road a trunk worth more than 800 Thaler is stolen from him.'
   sources:
-  - text: letters 30, 42 and 45
+  - text: letters 30, 42, 45 and 57
     url: /documents/oe1bu9454/30/
-    text_de: Briefe 30, 42 und 45
+    text_de: Briefe 30, 42, 45 und 57
   kind: personal
   when_de: März 1808
   title_de: Triebenfeld unter Arrest
-  note_de: Wegen der Zinsrückstände des Darlehens, für das er persönlich unterschrieben hatte, wird er in Berlin festgehalten, im Januar 1809 erneut; im Februar verlässt er die Stadt, um einem dritten Urteil zu entgehen — und wird unterwegs eines Koffers im Wert von 800 Talern beraubt.
+  note_de: 'Wegen der Zinsrückstände des Darlehens, für das er persönlich unterschrieben hatte, wird er in Berlin festgehalten, im Januar 1809 erneut; im Februar verlässt er die Stadt, um der Haft auf Klage eines Gläubigers zu entgehen; unterwegs wird ihm ein Koffer im Wert von über 800 Talern gestohlen.'
 - date: '1810-08-17'
   id: 1810-michalina-prusimska-marries-stanislaw-miaczynski
   when: 17 August 1810
@@ -834,7 +834,7 @@
   when: 1 January 1811
   era: hohenlohe
   title: Thirty-one lawsuits
-  note: 'From a peasant''s hut at Świątniki, after serious illness, Triebenfeld reports that nobody is paying. The colonists rely on edicts giving them six free years, thirty-one suits are pending to make them pay, and taxes, interest and costs fall due faster than anything comes in. The tribunal at Kalisz has declared it cannot set the commission''s order of 1807 aside.'
+  note: 'From a peasant''s hut at Świątniki, after serious illness, Triebenfeld reports that nobody is paying. The colonists rely on edicts giving them six free years, thirty-one suits are pending to make them pay, and taxes, interest and costs fall due faster than anything comes in. In the Trąbczyn suit the tribunal at Kalisz, after a secret letter from Prince Poniatowski and bitter debate, has referred the case to the higher authority.'
   sources:
   - text: letter 212
     url: /documents/oe1bu9454/212/
@@ -842,7 +842,7 @@
   kind: estate
   when_de: 1. Januar 1811
   title_de: Einunddreißig Prozesse
-  note_de: 'Aus einer Bauernhütte in Świątniki, nach schwerer Krankheit, berichtet Triebenfeld, niemand zahle. Die Kolonisten berufen sich auf Edikte, die ihnen sechs Freijahre gewähren, einunddreißig Prozesse laufen, um sie zur Zahlung zu zwingen, und Steuern, Zinsen und Kosten werden fällig, schneller als etwas eingeht. Das Tribunal in Kalisch hat sich für unzuständig erklärt, die Anordnung der Kommission von 1807 aufzuheben.'
+  note_de: 'Aus einer Bauernhütte in Świątniki, nach schwerer Krankheit, berichtet Triebenfeld, niemand zahle. Die Kolonisten berufen sich auf Edikte, die ihnen sechs Freijahre gewähren, einunddreißig Prozesse laufen, um sie zur Zahlung zu zwingen, und Steuern, Zinsen und Kosten werden fällig, schneller als etwas eingeht. Im Prozess um Trąbczyn hat das Tribunal in Kalisch nach einem geheimen Schreiben des Fürsten Poniatowski und heftigen Debatten die Sache an die höhere Behörde verwiesen.'
 - date: '1811-08-15'
   id: 1811-how-the-handover-of-1807-really-came
   when: 15 August 1811

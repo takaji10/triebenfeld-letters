@@ -197,6 +197,11 @@ German follows the editor's English layout").
   work. A cloud session works on the branch the harness gives it and merges
   into `main` at the editor's publish word. Two sessions in one working copy:
   use a worktree (WORKING_NOTES, "Two sessions, one working copy").
+- **No page is dropped silently** (the editor, 2026-12-24: "Don't let the publisher drop pages without
+  failing"). `publish_translations.py` exits with an error when it holds a page back, and
+  `pipeline/verify_site.py` fails when a translated document lacks the English of a page. Do not weaken either
+  check without the editor's word; a held page is ruled on or flagged (WORKING_NOTES, "The publisher holds
+  pages back"), never passed over.
 - **Line endings.** Every text file is LF, on the desktop and in the cloud
   (`.gitattributes`, editor 2026-10-19). A script that writes a file to be
   committed uses `newline='\n'` (and `lineterminator='\n'` for `csv`).

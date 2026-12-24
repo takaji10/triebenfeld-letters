@@ -1643,6 +1643,12 @@ written until there is a witness or a better scan.
 - `[?]` marks on 163 lines remain in the transcription: names, figures and garbled
   phrases that need the page.
 
+- **Who is "der Prinz" in letter 127 (2 May 1804)?** Triebenfeld asks Hohenlohe ("Ewr Durchlaucht") for
+  help because "der Prinz" has paid no interest since 1799 and had promised by four court documents to settle
+  the Rudnicki matter: so the Prince meant is very probably not Hohenlohe. Prince George, who bought
+  Triebenfeld's estates, is a candidate (Claude); against it, letter 128 names v. Rudnicki among the tenants
+  whose contracts concern Hohenlohe. The summary says only that he seems to be someone else.
+
 ## Readings, the other holdings
 
 - **The scan check, group 4: two readings the editor could not settle** (the spot sheet, answered

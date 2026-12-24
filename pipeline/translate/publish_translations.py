@@ -276,6 +276,13 @@ def main():
                   f'exists: {", ".join(x[:-4] for x in orphans)}')
         print(f'wrote into {DEST}')
 
+    # A held page is a page missing from the site. The rest is published, but
+    # the run fails, so that no script goes on as if it had all gone out
+    # (the editor's rule, 2026-12-24: six pages of Oe 1 Bü 9454 were dropped
+    # behind a message nobody read).
+    if held and not a.force and not a.list:
+        sys.exit('FAIL: pages held back by a blocking check; they are not on the site')
+
 
 if __name__ == '__main__':
     main()
