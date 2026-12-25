@@ -165,6 +165,26 @@ SETTLED.update({
 })
 DROP.update({'0050_a1': [32, 33]})
 
+# Draft pages, batch D3 (2026-12-25): the drafts of 5 December 1835 to Count Lottum and to Altenstein
+SETTLED.update({
+    '0035_a2': [(4, 'Trapczyn', 'Tr\u0105pczyn'), (32, 'u. General', 'ud General')],
+    '0036_a1': [(19, 'Trapczyner', 'Tr\u0105pczyner')],
+    '0036_a2': [(3, 'Regier\u016dgs', 'Regierungs'), (19, 'Jurisdictionsstreit', 'Juririctionsstreit'),
+                (32, 'Trapczyn', 'Tr\u0105pczyn'),
+                (34, 'fiat [A\u2026?], jung. [wp?]. d[?]', 'fiat [Adjung.?] [wp?]. dr')],
+    '0037_a1': [(25, 'da ihrer', 'da, ihrer')],
+    '0037_a2': [(16, '[unt.?]', 'unt.')],
+    # 0038_a1: the margin passage stands after "d\u00fcrfte." where its sign is; the second after "gehet,"
+    '0038_a1': [(21, ', aus', 'aus'), (27, '[Balin?]', '[Balan?]'), (52, 'geistlichen', 'Geistlichen'),
+                (54, '[Klh?]', '[Kl\u2026?]')],
+    '0038_a2': [(14, 'letzteren', 'lezteren'), (28, 'u. In', 'ud In')],
+    '0039_a2': [(18, 'handle,', 'handele,')],
+    '0039_a1': [(10, 'da\u00df', 'd\u00df')],
+    '0040_a1': [(18, 'Verthei\u00acdigungsschrift', 'Vertheidigungsschrift'),
+                (18, 'Juris\u00acdictionsstreite', 'Jurisdictionsstreite'), (20, 'letztere', 'leztere')],
+    '0040_a2': [(2, 'Letzteren', 'Lezteren'), (8, '[nun?]', 'nun')],
+})
+
 LATER = {
     # 0014 to 0032: the integrity check (2026-12-25)
     '0014_a2': [('[5853?]', '5853')],

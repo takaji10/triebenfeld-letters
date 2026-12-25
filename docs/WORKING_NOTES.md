@@ -7485,3 +7485,8 @@ Oe 1 Bü 9454 lost its link to Kamionna until the form was added to the place's 
 document should be explained by a reading that changed. `pipeline/review/uncanonical_names.py --unit <slug>`
 checks the English spellings.
 
+- A draft can tell the copyist to lift a passage from another draft (0039_a2: "Inseratur die roth
+  eingeklammerte Stelle"): the red crayon brackets (0036_a2 to 0037_a2) mark it. Transcribe the
+  instruction as written and do not write the passage out a second time (batch D3).
+- Long diagonal strokes across several lines delete them when the sentence reads on without them
+  (0036_a1); read the sentence both ways before choosing. One reader of the two kept the struck text.

@@ -119,8 +119,8 @@ most three pages** (with six, both readers of D1 ran past their image budget).
 |---|---|---|
 | D1 | 0080_a2-0083_a1 (May 1836 draft, 6 of its 8 pages) | transcribed 2026-12-25 |
 | D2 | 0083_a2, 0084_a1, 0049_a2, 0050_a1, 0043_a2-0044_a2 | transcribed 2026-12-25 |
-| D3 | 0035_a2-0040_a2 minus D4 | |
-| D4-D6 | the rest, to 0006_a2 | |
+| D3 | 0035_a2-0040_a2 (the drafts of 5 December 1835 to Lottum and Altenstein) | transcribed 2026-12-25 |
+| D4-D6 | the rest, 0006_a2 to 0035_a1 | |
 
 Draft pages are read from coded images (`intake/draft_seal.py make`: image 1 the margin, 2 to 6 the writing
 column), two readers, three pages each; `draft_seal.py take` rejects a reading whose codes are wrong and

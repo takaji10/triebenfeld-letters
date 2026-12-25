@@ -40,6 +40,15 @@ The text stands as given until decided.
 | 0043_a2 | über welches | darüber welches | a stroke through "ob dar" seems to take the first letters of "darüber" |
 | 0044_a2 | Freih[rn?] v Altenstein | Freih. | the raised ending |
 | 0049_a2 | [Stz.?] / [Wd?] / [eventuell?] / [Jnb.?] | not read for certain | office notes in the margin; the last is a pencil note, also on 0043 |
+| 0036_a2 | [Verlaufes?] | Verlaufes | written small over the struck "Ganges" |
+| 0036_a2 | fiat [Adjung.?] [wp?]. dr | fiat A… jung. | the office note in the margin |
+| 0036_a2, 0037_a2 | (red crayon brackets) | | they enclose the passage that the copyist is told on 0039_a2 to insert into the letter to Altenstein; the draft does not write it out again |
+| 0038_a1 | dem, beigefügten | dem, lich beigefügten | "oben abschrift" is struck, the ending "lich" is left standing |
+| 0038_a1, 0040_a2 | [Balan?] | [Balin?] | the signature |
+| 0035_a2, 0038_a1 | m [Kl…?] | [Klh?] | the paraph beside the address |
+| 0039_a2 | [da?] | [In?] | a short mark before the note to the copyist |
+| 0040_a2 | [Gf?]. 5/12. and [?] 5. [?] | | office paraphs under the signature |
+| 0038_a1, 0038_a2, 0040 | leztere, gesetzt, jetzt, Besitz | letztere, gesezt, jezt, Besiz | this clerk's z and tz are hard to tell apart |
 
 ## The spot sheet, answered 2026-12-23
 
