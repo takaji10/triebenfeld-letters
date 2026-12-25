@@ -7307,6 +7307,15 @@ corrected English (the editor asked, 2026-12-24).
   file). Two drafts made up by two readers do not agree word for word, so compare them and then look at each whole
   page once: that caught "Intercess." read as "Interesse" by both.
 
+## Reading draft pages (III. HA MdA 12368, 2026-12-25)
+
+- Coded images work for drafts too (`intake/draft_seal.py`): 12 readings of 6 pages, every code right.
+  Brief each reader not to search the readings folder at all: one reader's last check, a grep over
+  `*_r1.txt`, printed lines of another reader's pages (after its own were written).
+- To enlarge a word, take the pixel position on the column image as shown and crop that same file. The
+  column images of a right-hand page and a left-hand page differ in width (1643 and 1833), so a box
+  carried from one page to the next misses.
+
 ## Settling a blind reading's differences (III. HA MdA 12368, 2026-12-25)
 
 - Many "differences" in `sealed_differences.txt` are one stamp or note that the two readings put at different

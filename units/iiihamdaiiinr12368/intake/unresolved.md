@@ -29,6 +29,12 @@ The text stands as given until decided.
 | 0008_a2, 0014_a2 | `[?]`, `[Pf?]`, `[5853?]` | | paraphs and a number at the cut edge |
 | 0076_a2 | `[im?] Verfolge` | `in` | |
 | 0002_a | three dates left out | `14 Januar 1834`, `21 Octbr 1835`, `10 Januar 1836` | written at the top of the cover and struck through by one stroke, so left out as struck text; they may be dates for taking the file up again |
+| 0080_a2 | Trapczyn | Trąpczyn (the estate Trąbczyn, so misspelt by the clerk) | main text |
+| 0080_a2 | Nr. 1[6?]6 B. | 156 B. | margin, where the Polish original is filed |
+| 0080_a2 | [sod?]. herz. resp. / [Stz?]. / [MB?]. / [Conc?] / d 12 [Spt?] / 2 [Bl?] | not read for certain | office notes in the margin |
+| 0081_a1 | biger[n?] | Gläubiger | main text, "angesetzten Gläubiger[n]" |
+| 0081_a2 | Slawentzit[zsch?] | Slawentzitz | main text |
+| 0082_a2 | 27tn May 1818 | 27tn März | the day the negotiations broke off |
 
 ## The spot sheet, answered 2026-12-23
 

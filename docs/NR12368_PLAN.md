@@ -117,10 +117,15 @@ most three pages** (with six, both readers of D1 ran past their image budget).
 
 | Batch | Pages | State |
 |---|---|---|
-| D1 | 0080_a2-0083_a1 (May 1836 draft, 6 of its 8 pages) | to be read again: both first readers drafted before seeing |
+| D1 | 0080_a2-0083_a1 (May 1836 draft, 6 of its 8 pages) | transcribed 2026-12-25 |
 | D2 | 0083_a2, 0084_a1, 0049_a2, 0050_a1, 0043_a2-0044_a2 | |
 | D3 | 0035_a2-0040_a2 minus D4 | |
 | D4-D6 | the rest, to 0006_a2 | |
+
+Draft pages are read from coded images (`intake/draft_seal.py make`: image 1 the margin, 2 to 6 the writing
+column), two readers, three pages each; `draft_seal.py take` rejects a reading whose codes are wrong and
+copies the others to `intake/readers/`. Claude then opens the page images, settles the differences and
+adds the page to `settle.py`. D1: all 12 readings had the right codes.
 
 ## Integrity check (the editor, 2026-12-23: "we can't have fake readings")
 
@@ -158,8 +163,8 @@ as before. Page 0054 had been missed in batch 3 and was settled with these: the 
 Batches 6 and 7 (2026-12-25): 0064_a1 to 0080_a1, the last 71. Changed: "[v?] Giesche" (0065),
 "6 proCt" (0065), "Namen des Liquidanten" (0066), "v" restored before "Hohenlohe" three times (0074,
 0075), and "Schuldentilgungsfond", the "en" written in under the line (0076). **All 204 differences
-are settled.** Next: the spelling differences the comparison ignores, then the spot sheet, then the
-draft pages.
+are settled.** The editor then asked for the drafts (2026-12-25); the spelling differences the comparison
+ignores and the spot sheet are still to do.
 
 ## Picking this up elsewhere
 

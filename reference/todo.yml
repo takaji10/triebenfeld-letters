@@ -24,9 +24,9 @@ items:
   audit_note: ''
 - id: t1015-nr12368-integrity
   group: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
-  title: 'Nr. 12368: the spot sheet, then the draft pages'
+  title: 'Nr. 12368: say when to go on with the draft pages'
   kind: task
-  text: 'The 204 places where a blind second reading of the 74 transcribed pages differed from our text are settled. Claude makes the spot sheet of the doubtful readings, then transcribes the 39 draft pages. Say "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.'
+  text: 'Six of the 39 draft pages (the ministry''s letter to the consul Niederstetter of 4 May 1836) are transcribed. Claude goes on, a few pages at a time, each time at your word; the spot sheet of the doubtful readings is still to be made. Say "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.'
   options: []
   links: []
   nc: ''

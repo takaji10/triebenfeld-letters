@@ -128,6 +128,25 @@ DROP = {
 # from views that had returned no picture; every one was checked again the same day on images that showed, and
 # those the page does not support were taken back (the pencil note's middle word, „Oltmann“, „M. G.“).
 # (old, new), each found exactly once in the page's settled text.
+# Draft pages, batch D1 (2026-12-25): the May 1836 draft to Niederstetter
+SETTLED.update({
+    '0080_a2': [(5, 'Hochwohlgebohren', 'Hochwohlgebohrn'), (7, 'betr.', 'betrf.'), (12, 'Kommission', 'Commission'),
+                (13, 'Hochwohlgebohren', 'Hochwohlgebohrn'), (16, '31sten gedt.', '31tn gedtn'), (20, 'Tr\u0105bczyn', 'Trapczyn'),
+                (41, 'Staats\u00ac', 'Staats-'), (52, '[K?]. d.', 'K. d.'), (60, 'Nr. 156 B.', 'Nr. 1[6?]6 B.')],
+    '0081_a1': [(28, 'bigern', 'biger[n?]'), (43, 'Gem\u00e4\u00dfheit', 'Gem\u00e4sheit')],
+    '0081_a2': [(7, 'vorhandenen,', 'vorhandene,'), (20, 'Slawentzitzsch', 'Slawentzit[zsch?]'), (21, 'Kommi\u00df', 'Commi\u00df'),
+                (25, 'zweite', 'Zweite'), (37, 'Fideikommisses', 'Fideicommisses'), (48, '[respec?]', 'respec')],
+    '0082_a1': [(1, 'respz', 'resp.'), (4, 'Reven\u00fcen', 'Revenuen'), (7, 'Reven\u00fcen', 'Revenuen'), (14, 'la\u00dfen', 'lassen'),
+                (15, 'Reven\u00fcen, respz', 'Revenuen, resp.'), (19, 'Commi\u00dfes', 'Commisses'), (39, 'Gemeinschuldner', 'Gemein Schuldner'),
+                (41, 'gela\u00dfen', 'gelassen'), (46, 'ven\u00fcen des Fideicommi\u00dfes', 'venuen des Fideicommisses')],
+    '0082_a2': [(3, 'respz', 'resp.'), (5, '27ten M\u00e4rz', '27tn May'), (7, '1ten', '1tn'), (13, '1ten', '1tn'),
+                (17, '15ten Octobr', '15tn Octbr'), (18, '1ten', '1tn'), (23, 'respz', 'resp.'), (37, 'beschlo\u00dfen', 'beschlossen'),
+                (39, 'Proze\u00dfes', 'Prozesses')],
+    '0083_a1': [(6, 'Oberlandes', 'Ober Landes'), (7, '16ten', '16tn'), (13, 'Verla\u00dfenschafts', 'Verlassenschafts'),
+                (18, 'dan ', 'dann '), (20, '7ten', '7tn'), (23, 'ausgedehnt', 'ausgedehnt,'), (25, 'hat;', 'hat,')],
+})
+
+
 LATER = {
     # 0014 to 0032: the integrity check (2026-12-25)
     '0014_a2': [('[5853?]', '5853')],
