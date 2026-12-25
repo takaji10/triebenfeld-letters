@@ -110,3 +110,9 @@ Dankelman; Paciscenten).
 
 - 0082_a2 "27tn May 1818" (the other reading, March): the clean copy on 0069_a2 has "27. Mai 1818".
 - 0043_a2, 0049_a2 "180000" (150000): the clean pages 0041, 0042, 0043_a1 and 0052 have 180000.
+
+## Which of these go to the editor (2026-12-25, this holding only)
+
+The editor asked to look only at doubts that could substantially change the meaning of a letter. This
+is for Nr. 12368 alone, not a rule for other holdings. On that test none of the marked doubts needs a
+spot sheet.

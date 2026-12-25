@@ -7498,12 +7498,3 @@ checks the English spellings.
 - A quickly written 4 in this office hand looks like a 1: both readers took the year of the draft on
   0016_a2 as 1831 (one corrected to 183[4?]). Enlarged, the crossbar shows, and the sister draft of the
   same day (to Lichnowsky) and the later reference to it settle 1834 (batch D5).
-
-## Which doubts go to the editor (the editor, 2026-12-25)
-
-"I'd rather only look at the ones that could substantially change the meaning of a letter, rather than
-all" (said of Nr. 12368). Before a spot sheet, sort the doubts: ask only about those that could change
-what a letter says (a sum, a date that matters, who did what, a word that may be struck or negates).
-First look for another copy of the passage or figure in the same file: in Nr. 12368 the clean pages
-settled 27 May 1818 and 180,000 florins without asking. Office marks, paraphs and spellings stay in
-`intake/unresolved.md` and are not put to the editor.
