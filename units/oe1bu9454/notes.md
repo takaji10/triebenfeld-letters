@@ -1001,4 +1001,9 @@ where they leave the text; a word neither reader is sure of gets `[?]`. Scripts 
 "Cassenhalter" (not "lassen halten"), letter 19 "Anfang" (not "Anhang"), letter 22 "Dadenski[?]" (not
 "Badenski"), eight words marked `[?]`, the rest confirmed; its row on "Hof/Hoyt/Höst" (letter 27) matched the
 word "Hoffnung" and is still open. Fifteen batches remain. The site is not rebuilt since these changes.
+Names batch 1 (23 rows, letters 34 to 67): changed "H v Stein" (41), "Lötzen[?]" for "Palzen" (41), "Bethusy"
+(51, the registered Graf Bethusy, not "Bethney"), "Wreda[?]" (63), "Liep Meyer Wolff" (67, as in letter 156);
+eight more names marked `[?]`. Both readers leaned to "Heiber" in letter 66; kept "Hecker", since this hand's
+"ck" looks like "ib" and Hecker is named often. **A trap for later batches:** a reader's letter-shapes are
+weighed against the names the letters use elsewhere.
 
