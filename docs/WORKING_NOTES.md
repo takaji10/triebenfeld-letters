@@ -7494,3 +7494,4 @@ checks the English spellings.
   and had to be stopped: a reader's brief is rebuilt from `intake/DRAFT_BRIEF.md`, not dug out of a
   transcript. Readers share the scratchpad, so tell each to use file names with its own prefix (batch D4:
   one reader's crop came back showing another's page).
+- `intake/settle.py` opens a page file before checking its changes, so a wrong line number leaves that file empty, and `python settle.py | tail` hides the failure from a following `&& git commit`. Use `set -o pipefail`, and run `find transcriptions -empty` before committing (batch D4: 0035_a1 was committed empty, then written).
