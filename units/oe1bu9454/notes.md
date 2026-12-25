@@ -1006,4 +1006,7 @@ Names batch 1 (23 rows, letters 34 to 67): changed "H v Stein" (41), "Lötzen[?]
 eight more names marked `[?]`. Both readers leaned to "Heiber" in letter 66; kept "Hecker", since this hand's
 "ck" looks like "ib" and Hecker is named often. **A trap for later batches:** a reader's letter-shapes are
 weighed against the names the letters use elsewhere.
+Names batch 2 (24 rows, letters 69 to 134): changed "Köckritz[?]" (70, not "Rochad"), "Dombrowzken" (116,
+not "Dombrowska[Dąbska?]"), "Melz:" (131, very probably Melzer, not "Mell[itz?]"), "Lengnich" twice (134, not
+"Leugnich"); "Bally[?]" and "Olleinue[?]" marked; the rest stand.
 
