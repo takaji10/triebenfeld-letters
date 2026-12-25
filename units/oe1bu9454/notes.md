@@ -1009,4 +1009,6 @@ weighed against the names the letters use elsewhere.
 Names batch 2 (24 rows, letters 69 to 134): changed "Köckritz[?]" (70, not "Rochad"), "Dombrowzken" (116,
 not "Dombrowska[Dąbska?]"), "Melz:" (131, very probably Melzer, not "Mell[itz?]"), "Lengnich" twice (134, not
 "Leugnich"); "Bally[?]" and "Olleinue[?]" marked; the rest stand.
-
+Names batch 3 (24 rows, letters 136 to 198): "Tausendtstük[?]" (158, not "Tausendtstäd") and "Eichaust"
+(180, as in letters 189 and 297; the English keeps the standard "Echaust"); "Girard[?]", "Przybielaw[?]",
+"Stettensfeld[?]" and "Giese[?]" marked; the rest stand.
