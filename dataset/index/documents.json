@@ -28181,10 +28181,10 @@
     "image": "Oe_1_Bu_9454_0468_a2-L254_06.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 6,
+  "mentions": 7,
   "places_named": 6,
   "estates": [
    "trabczyn",
@@ -28625,9 +28625,9 @@
   "date_iso": "1814-12-07",
   "date_precision": "day",
   "date_source": "signature",
-  "place": "Unknown",
-  "sender": "",
-  "recipient": "",
+  "place": "Wien",
+  "sender": "Stägemann",
+  "recipient": "von Triebenfeld",
   "n_pages": 1,
   "n_lines": 17,
   "scans": [
@@ -28637,11 +28637,11 @@
     "image": "Oe_1_Bu_9454_0472_b-L257_01.jpg"
    }
   ],
-  "uncertainty_count": 6,
+  "uncertainty_count": 4,
   "has_damage": true,
   "rough_transcription": false,
-  "mentions": 1,
-  "places_named": 0,
+  "mentions": 2,
+  "places_named": 1,
   "estates": [
    "schlawenschitz",
    "lassowitz",
@@ -28680,11 +28680,11 @@
     "image": "Oe_1_Bu_9454_0473_a-L258_01.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": true,
   "rough_transcription": false,
   "mentions": 4,
-  "places_named": 3,
+  "places_named": 4,
   "estates": [
    "schlawenschitz",
    "lassowitz",
@@ -28728,7 +28728,7 @@
     "image": "Oe_1_Bu_9454_0474_a-L259_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
@@ -28781,8 +28781,8 @@
     "image": "Oe_1_Bu_9454_0475_a2-L260_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
-  "has_damage": true,
+  "uncertainty_count": 0,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
   "places_named": 5,
@@ -29132,7 +29132,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 7,
-  "places_named": 5,
+  "places_named": 6,
   "estates": [
    "koschentin",
    "boronow",
@@ -29174,10 +29174,10 @@
     "image": "Oe_1_Bu_9454_0483_b-L265a_01.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 4,
+  "mentions": 5,
   "places_named": 1,
   "estates": [
    "schlawenschitz",
@@ -29209,7 +29209,7 @@
   "sender": "von Triebenfeld",
   "recipient": "Friedrich Ludwig, Fürst zu Hohenlohe-Ingelfingen",
   "n_pages": 2,
-  "n_lines": 56,
+  "n_lines": 57,
   "scans": [
    {
     "page": 1,
@@ -29222,7 +29222,7 @@
     "image": "Oe_1_Bu_9454_0486_a1-L266_02.jpg"
    }
   ],
-  "uncertainty_count": 4,
+  "uncertainty_count": 2,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,

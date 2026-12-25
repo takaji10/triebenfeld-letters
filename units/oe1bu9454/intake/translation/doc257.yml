@@ -1,0 +1,34 @@
+# Oe 1 Bü 9454, letter 257: the English, corrected in the working session on 2026-12-25 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 2
+  en: |-
+    257 Your Right Honourable has noted in your representation of the 23rd of October of this year:
+
+    that the Prince of Hohenlohe undertook in the Settlement of 1811 to pay himself the capital of [uncertain: 5]00/m owed to the Courland heirs, and to release the Countess [illegible] from the joint obligation. I therefore most respectfully request you, since I cannot find the passage, to be so good as to mark it in the enclosed Settlement with red chalk or otherwise, and then kindly to send it back to me by the bearer. Commending myself most respectfully,
+
+    Stägemann
+
+    Vienna, 7 December 1814
+  names:
+  - de: Herr Fürst z[u] Hohenlohe
+    en: the Prince of Hohenlohe
+    kind: person
+  - de: Curländischen
+    en: Courland
+    kind: place
+  - de: Fr. Gr.
+    en: the Countess
+    kind: person
+  - de: Staegemann
+    en: Stägemann
+    kind: person
+  numbers:
+  - '257'
+  - '23'
+  - '1811'
+  - '[5?]00/m'
+  - '7'
+  - '1814'

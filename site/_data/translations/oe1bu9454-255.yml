@@ -19,16 +19,15 @@ segments:
     alone. A true proof that he means to help. The Prince has required a further report, but from whence
     I do not know; only the Minister Wilhelm von Humboldt appears to know more, yet says nothing further
     than that we already have the game won — Court Councillor Hahn''s opinion has still had its effect,
-    because thereby everything I have said is confirmed — I hope, with [uncertain: firm] trust in God,
-    that Your Serene Highness, through the help of the exalted Prince Hard:, will now yet enjoy a very
-    peaceful and happy old age. Concerning Your Serene Highness''s military affairs, one is now wholly
-    silent; Barbe, however, says this is being kept in reserve and laid aside until Berlin — That too
-    is well, for there the helpers are more numerous — For the present everything depends only on this,
-    that the Courland matter be brought to an end, that Your Serene Highness be rid of this dreadful business;
-    that Cosmar be thrown out, and that you, as actual lord of the entailed estate, come into possession
-    of the estates, and need no longer live there on the mercy of your own servants. Everything else will
-    then follow of itself — Just now Barbe [uncertain: came] — and brings me the news that His Majesty
-    the King'
+    because thereby everything I have said is confirmed — I hope, with firm trust in God, that Your Serene
+    Highness, through the help of the exalted Prince Hard:, will now yet enjoy a very peaceful and happy
+    old age. Concerning Your Serene Highness''s military affairs, one is now wholly silent; Barbe, however,
+    says this is being kept in reserve and laid aside until Berlin — That too is well, for there the helpers
+    are more numerous — For the present everything depends only on this, that the Courland matter be brought
+    to an end, that Your Serene Highness be rid of this dreadful business; that Cosmar be thrown out,
+    and that you, as actual lord of the entailed estate, come into possession of the estates, and need
+    no longer live there on the mercy of your own servants. Everything else will then follow of itself
+    — Just now Barbe comes — and brings me the news that His Majesty the King'
   names:
   - de: Fürsten Staats Kanzlers
     en: the Prince State Chancellor
@@ -36,7 +35,7 @@ segments:
   - de: Fürst H
     en: Prince H.
     kind: person
-  - de: Humboldt
+  - de: Humbolt
     en: Wilhelm von Humboldt
     kind: person
   - de: Hahn
@@ -61,12 +60,12 @@ segments:
   - '255'
   - 5ten
 - page: 2
-  en: 'and all that is Prussian departs from here for Berlin on the 8th of December — the Emperor Alles
-    ander follows thither on the 10th with all that belongs to his court, and at the same time all the
-    other sovereigns and other high personages; then the worthy Emperor Franz too sets out on his journey
-    thither, and presumably this will last through the Carnival — To Your Serene Highness I shall now
-    write no further. May you also be pleased to send no further letters to me, for on the 11th of [uncertain:
-    next month] I think to lay myself personally at your most exalted feet —
+  en: 'and all that is Prussian departs from here for Berlin on the 8th of December — the Emperor Alexander
+    follows thither on the 10th with all that belongs to his court, and at the same time all the other
+    sovereigns and other high personages; then the worthy Emperor Franz too sets out on his journey thither,
+    and presumably this will last through the Carnival — To Your Serene Highness I shall now write no
+    further. May you also be pleased to send no further letters to me, for on the 11th of next month I
+    think to lay myself personally at your most exalted feet —
 
 
     In deepest reverence I remain
@@ -83,14 +82,11 @@ segments:
 
     Vienna, the 30th of November 1814.'
   names:
-  - de: Preußen
-    en: Prussia
-    kind: place
   - de: Berlin
     en: Berlin
     kind: place
-  - de: Kayser Alles ander
-    en: Emperor Alles ander
+  - de: Kayser Allexander
+    en: Emperor Alexander
     kind: person
   - de: Kayser Franz
     en: Emperor Franz

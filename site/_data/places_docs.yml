@@ -8532,7 +8532,7 @@ frankreich:
     uid: oe1bu9454-262
     url: /documents/oe1bu9454/262/
     unit_label: HZAN Oe 1 Bü 9454
-    n: 1
+    n: 2
   - id: '267'
     uid: oe1bu9454-267
     url: /documents/oe1bu9454/267/
@@ -15437,7 +15437,7 @@ wielun:
     unit_label: APP 53/968/0/-/545
     n: 1
 wien:
-  docs: 77
+  docs: 78
   span: 1799–1815
   letters:
   - id: '98'
@@ -15593,6 +15593,11 @@ wien:
   - id: '256'
     uid: oe1bu9454-256
     url: /documents/oe1bu9454/256/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '257'
+    uid: oe1bu9454-257
+    url: /documents/oe1bu9454/257/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '258'
@@ -17113,7 +17118,7 @@ grueneberg:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 sagan:
-  docs: 3
+  docs: 4
   span: 1806–1815
   letters:
   - id: '26'
@@ -17126,6 +17131,11 @@ sagan:
     url: /documents/oe1bu9454/253/
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
+  - id: '258'
+    uid: oe1bu9454-258
+    url: /documents/oe1bu9454/258/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
   - id: '294'
     uid: oe1bu9454-294
     url: /documents/oe1bu9454/294/

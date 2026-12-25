@@ -15,12 +15,12 @@ segments:
     and that I should apply in the matter to the Emperor Napoleon — this was against my feeling, and Mrs
     von Miączyńska possesses the estates to this day. Last year my general attorney, the Councillor of
     War and Forests von Triebenfeld, applied in this matter to the Prince von Hardenberg. The Prince instructed
-    him to let this business rest until Poland''s affairs should be decided. Now, as the [uncertain: rumour]
-    says, this has come about, and as I hear, the Prosna is to hold as the boundary. In that case the
-    district in which the Trąbczyn estates lie falls to His Majesty the [uncertain: Russian] Emperor —
-    being unacquainted with the [illegible] course of business, I now do not know to whom I should apply
-    for the reclaiming of the estates; indeed, still more, I fear the influence which Miączyński is said
-    to have upon the Governor-General Landsko[uncertain: g/y].
+    him to let this business rest until Poland''s affairs should be decided. Now, as the rumour says,
+    this has come about, and as I hear, the Prosna is to hold as the boundary. In that case the district
+    in which the Trąbczyn estates lie falls to His Majesty the Russian Emperor — being unacquainted with
+    the Russian course of business, I now do not know to whom I should apply for the reclaiming of the
+    estates; indeed, still more, I fear the influence which Miączyński is said to have upon the Governor-General
+    Lanskoy.
 
 
     In this hard-pressed situation I turn with the most heartfelt request to Your Right Honourable, to
@@ -47,23 +47,20 @@ segments:
   - de: Südpreußen
     en: South Prussia
     kind: place
-  - de: Prusimski
+  - de: Prussiemski
     en: Prusimski
     kind: person
-  - de: Kaemener
+  - de: Kaedmener
     en: Kamionna
     kind: place
-  - de: Trąbczyner
+  - de: Trąpcziner
     en: Trąbczyn
     kind: place
-  - de: Meseritz
+  - de: Miedzrecz
     en: Międzyrzecz
     kind: place
   - de: Posenschen
     en: Poznań
-    kind: place
-  - de: Kalischer
-    en: Kalisz
     kind: place
   - de: Warthe
     en: Warta
@@ -77,8 +74,8 @@ segments:
   - de: Tilsitter
     en: Tilsit
     kind: place
-  - de: Moscinska
-    en: Moscinska
+  - de: Moszinska
+    en: Miączyńska
     kind: person
   - de: Kalischen
     en: Kalisz
@@ -86,8 +83,8 @@ segments:
   - de: Kayser Napoleon
     en: Emperor Napoleon
     kind: person
-  - de: v. Moscinska
-    en: von Moscinska
+  - de: v. Moszinska
+    en: von Miączyńska
     kind: person
   - de: v Triebenfeld
     en: von Triebenfeld
@@ -95,17 +92,17 @@ segments:
   - de: Fürsten v Hardenberg
     en: Prince von Hardenberg
     kind: person
-  - de: Pahlens
+  - de: Pohlens
     en: Poland
     kind: place
   - de: Prosna
     en: Prosna
     kind: place
-  - de: Moscinski
-    en: Moscinski
+  - de: Moszinski
+    en: Miączyński
     kind: person
-  - de: Landsko[g/y?]
-    en: 'Landsko[uncertain: g/y]'
+  - de: Landskoy
+    en: Lanskoy
     kind: person
   - de: Schlawenschitz
     en: Sławięcice

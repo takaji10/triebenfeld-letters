@@ -4,6 +4,14 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: Oe 1 Bü 9454, letters 254 to 266 checked against the scans
+
+Letters 254 to 266 (Vienna, November 1814 to January 1815) compared with the scans by two readers a page and
+settled on the images: 369 corrections and a margin note of letter 266 that was missing, with the English.
+Letter 257 is signed by Stägemann. The price asked for Koszęcin in letter 264, unread before, is 1,100,000
+Reichsthaler. The holding's `notes.md` lists what changed in substance and the doubtful readings. Letters 267
+to 303 (296 is done) are still to be checked.
+
 ## 2026-12-25: Oe 1 Bü 9454, letters 230 to 253 checked against the scans
 
 Letters 230 to 253 (January 1812 to November 1814, the last from the Congress of Vienna) compared with

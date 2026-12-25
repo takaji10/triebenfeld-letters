@@ -1,0 +1,109 @@
+# Oe 1 Bü 9454, letter 261: the English, corrected in the working session on 2026-12-25 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    261
+
+    Most Serene Prince
+
+    Most gracious Prince and Lord!
+
+    The firmest assurance has now also been given to me concerning the recovery of the Polish estates — if compensation is further ordered for what the estates are capable of yielding, then I may count my fortune high indeed. I have been ordered to hold a calculation in readiness, and with this I can appear at any moment, whenever it is required. This, however, concerns only the Trąbczyn estates; the calculation of damages for Kamionna Leixner may afterwards present on his own with his red-eyed Jews, for there I wish Your Serene Highness to remain outside the connexion (ex nexu). The f.... Jew alone must remain answerable to you, gracious Lord, for the estates usurped in the Kujawy district, all the more as I do not yet know where that corner falls; for if the worst comes to the worst, the Kamionna estates are taken away from that fine company and it is left sitting in the Kujawy ones. It all depends on what is registered upon the Kamionna estates, and in whose name. In the meanwhile all this will come to light, once the estates have only first been handed back to Your Serene Highness — The happy and gratifying news will by now surely already be in Your Serene Highness's hands as I write this. Everything now depends upon Your Serene Highness's declaration and upon the report of the Brzeg Superior Provincial Court. See to it, most gracious Lord, that everything be identical in wording with my submission, and so far in agreement with it, that I lose nothing here of the confidence bestowed upon me; for then I shall not only at once have the 112,000 Rthl with which to pay the Courland heirs, but Cosmar is thrown out forthwith, all the fabricated settlements and codicils are fetched by the devil, and you, my Prince, are once again truly the reigning Lord — This, my princely patron, was always my plan and chief wish — Should all this come to fulfilment, as I have set the matters in train, then honour, good fortune, and a quiet life free of cares in your old age are assured to you. Only I beg you, most gracious Lord, let Hahn act there. In the declarations you are to give, make no compliments, spare nobody, and confirm without concealment what I and the honest Hahn have said
+  names:
+  - de: Leixner
+    en: Leixner
+    kind: person
+  - de: Kaemen
+    en: Kamionna
+    kind: place
+  - de: Kaemener
+    en: Kamionna
+    kind: place
+  - de: Trąpcziner
+    en: Trąbczyn
+    kind: place
+  - de: Cujawschen
+    en: Kujawy
+    kind: place
+  - de: Brieger
+    en: Brzeg
+    kind: place
+  - de: Cosmar
+    en: Cosmar
+    kind: person
+  - de: Curischen
+    en: Courland
+    kind: other
+  - de: Hahn
+    en: Hahn
+    kind: person
+  numbers:
+  - '261'
+  - '112000'
+  - '1814'
+- page: 2
+  confidence: medium
+  marker_count: 0
+  en: |-
+    and written. Honour, goods, and life are at stake here — we have to fight against a many-headed hydra — the Minister of Justice will spit fire and Cosmar will call the whole host of hell to his aid so as not to have to let the morsel once seized slip out of his claws. Spare and save nothing there — Take the counsel of Hahn, of Eberhard, and of every upright man in this matter — everyone will now draw near to you, for they see your powerful support, and then people will gladly wish to win their spurs in the affair too — I shall then already take care of matters here — A form for the power of attorney for the Privy Councillor von Göschel I send herewith; let Your Serene Highness execute it and send it here with the blank forms and the copies — I shall then use forethought as regards the delivery of the power of attorney — for I did not wish to do it too early, so that Mr von Gärtner should take nothing amiss — Day after tomorrow I may perhaps have something important to report to Your Serene Highness. It is in boundless veneration that I remain, until death, Your Serene Highness's
+
+    Vienna
+
+    the 13th of December 1814.
+
+    faithful and most obedient servant
+
+    von Triebenfeld
+  names:
+  - de: Cosmar
+    en: Cosmar
+    kind: person
+  - de: Hahn
+    en: Hahn
+    kind: person
+  - de: Eberhardts
+    en: Eberhard
+    kind: person
+  - de: v. Göschel
+    en: von Göschel
+    kind: person
+  - de: H v Gärtner
+    en: von Gärtner
+    kind: person
+  - de: Wien
+    en: Vienna
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '13'
+  - '1814'
+- page: 3
+  confidence: medium
+  marker_count: 0
+  en: 'things go badly with me — for since the matter goes well, the friends also want to eat and drink well — Already
+    I am 50 # in debt — Apropos, as I gather from Your Serene Highness''s letter of the 23rd of November, the dissolute
+    drummer must have made a fine uproar there in order to come here with the horses — That was never my will —
+    I only wanted to be rid of the brute here; yet Your Serene Highness will surely have been shown this by my letter,
+    which I did not wish to give the fellow to carry — "The Prince Chancellor means it with all his heart; as Mr
+    von Gärtner has just told me, the Hohenlohe affair stands very well, and they are to be particularly favoured
+    above all the mediatised — I fear for the fat gentleman, that he may burst with rage, for that would make a
+    frightful explosion. I brought a cruel vexation upon him in a memoir, at which he is said to have nearly choked
+    with fury —"'
+  names:
+  - de: H von Gärtner
+    en: von Gärtner
+    kind: person
+  - de: Hohenlohische
+    en: Hohenlohe
+    kind: other
+  - de: Fürst Kanzler
+    en: Prince Chancellor
+    kind: person
+  numbers:
+  - '50'
+  - '23'

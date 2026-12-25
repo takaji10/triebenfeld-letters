@@ -7343,3 +7343,15 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
   number, not one table for the batch.
 - **A corrected dateline has a second home**: `reference/english_corrections.yml` holds rules that move
   the date below the signature, with the old date in them. Search it for the letter before the rebuild.
+
+## Scan check of Oe 1 Bü 9454, letters 254 to 266 (2026-12-25)
+
+- **Triebenfeld's "Rußl." (Russian) was read as "Wüste", "Wüstl.", "außer" and "Maß"**: his R looks like W.
+  A nonsense word with W or "auß" beside Kayser, Hoheit or Seits is tried as "Rußl." first.
+- **A misread signature is settled by a letter of the same day**: 258 names the petition of 23 October
+  that 257 answers, and Stägemann as the man who dealt with it. `correspondents.json` holds the sender by
+  hand, so a corrected signature is entered there too.
+- **A name the writer himself corrects later stays as he first wrote it** in the transcription ("Portalis",
+  letter 264; "Pourtalès / nicht Portalis /", letter 266); only the English has the right name throughout.
+- **Commit after the rebuild, not before**: `restore.py` finds lost layout decisions by comparing with the
+  last commit, so a transcription committed first hides them.

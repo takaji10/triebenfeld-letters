@@ -6215,7 +6215,7 @@
   "page": 1,
   "page_id": "0540_a",
   "scan": "Oe_1_Bu_9454_0540_a-L302_01.jpg",
-  "line": 21452,
+  "line": 21453,
   "doc_line": 3,
   "context": "Ich habe den Justiz Bürgermeister Hawich aus Zagorowo der alswirkl. Herzog Co[?]"
  },
@@ -6225,7 +6225,7 @@
   "page": 2,
   "page_id": "0541_a",
   "scan": "Oe_1_Bu_9454_0541_a-L302_02.jpg",
-  "line": 21489,
+  "line": 21490,
   "doc_line": 39,
   "context": "Zehntens Eine Vollmacht an H. Hawich zur Betreibung aller Gränzs[?]-Prozeße"
  },
@@ -7181,13 +7181,33 @@
  },
  {
   "uid": "oe1bu9454-254",
-  "marker": "[ssen?]",
+  "marker": "[?]",
+  "page": 1,
+  "page_id": "0465_a2",
+  "scan": "Oe_1_Bu_9454_0465_a2-L254_01.jpg",
+  "line": 18190,
+  "doc_line": 24,
+  "context": "auch[?] mit allem Rechte wieder Rettung von Ihnen gnädigster Fürst hoffen"
+ },
+ {
+  "uid": "oe1bu9454-254",
+  "marker": "[?]",
   "page": 3,
   "page_id": "0469_a2",
   "scan": "Oe_1_Bu_9454_0469_a2-L254_03.jpg",
-  "line": 18231,
-  "doc_line": 63,
-  "context": "Neisse auf der Post alle Woche 2 mahl schicken — Den von hier geht die Preu[ssen?]"
+  "line": 18245,
+  "doc_line": 77,
+  "context": "wie wir den Schluß zeddel von Gr. Portalis den vorher schnelle[?],"
+ },
+ {
+  "uid": "oe1bu9454-254",
+  "marker": "[?]",
+  "page": 6,
+  "page_id": "0468_a2",
+  "scan": "Oe_1_Bu_9454_0468_a2-L254_06.jpg",
+  "line": 18274,
+  "doc_line": 103,
+  "context": "ſenden ſolte hohlte der Satan auf die Reiſe von Miedzieriz[?] und Schlawenschitz pp"
  },
  {
   "uid": "oe1bu9454-257",
@@ -7211,43 +7231,23 @@
  },
  {
   "uid": "oe1bu9454-257",
+  "marker": "[...]",
+  "page": 1,
+  "page_id": "0472_b",
+  "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
+  "line": 18388,
+  "doc_line": 8,
+  "context": "[...] von der Mitverpflichtung zu be¬"
+ },
+ {
+  "uid": "oe1bu9454-257",
   "marker": "[?]",
   "page": 1,
   "page_id": "0472_b",
   "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
   "line": 18389,
   "doc_line": 9,
-  "context": "ste[?]"
- },
- {
-  "uid": "oe1bu9454-257",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0472_b",
-  "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
-  "line": 18396,
-  "doc_line": 16,
-  "context": "[?]aumann[??]"
- },
- {
-  "uid": "oe1bu9454-257",
-  "marker": "[??]",
-  "page": 1,
-  "page_id": "0472_b",
-  "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
-  "line": 18396,
-  "doc_line": 16,
-  "context": "[?]aumann[??]"
- },
- {
-  "uid": "oe1bu9454-257",
-  "marker": "[...]",
-  "page": 1,
-  "page_id": "0472_b",
-  "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
-  "line": 18397,
-  "doc_line": 17,
-  "context": "[...] 7. Xbr. 1814"
+  "context": "freien[?]"
  },
  {
   "uid": "oe1bu9454-258",
@@ -7257,17 +7257,7 @@
   "scan": "Oe_1_Bu_9454_0473_a-L258_01.jpg",
   "line": 18403,
   "doc_line": 4,
-  "context": "[...]tegranzstatoth[?] zu schulden, Ewr Durchlaucht ließen nur heute durch den Hr Geheimen Stats Rath"
- },
- {
-  "uid": "oe1bu9454-258",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0473_a",
-  "scan": "Oe_1_Bu_9454_0473_a-L258_01.jpg",
-  "line": 18403,
-  "doc_line": 4,
-  "context": "[...]tegranzstatoth[?] zu schulden, Ewr Durchlaucht ließen nur heute durch den Hr Geheimen Stats Rath"
+  "context": "[...]begranzte Noth zu schildern, Ewr Durchlaucht ließen mir heute durch den Hr Geheimen Stats Rath"
  },
  {
   "uid": "oe1bu9454-258",
@@ -7277,37 +7267,7 @@
   "scan": "Oe_1_Bu_9454_0473_a-L258_01.jpg",
   "line": 18435,
   "doc_line": 36,
-  "context": "[...] keine Abschrift und die Post geht eben."
- },
- {
-  "uid": "oe1bu9454-259",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0473_b",
-  "scan": "Oe_1_Bu_9454_0473_b-L259_01.jpg",
-  "line": 18447,
-  "doc_line": 10,
-  "context": "Gnädig und schonend — meine Eingaben bleiben beim Fürsten zurück — doch dies erhrhn[?]"
- },
- {
-  "uid": "oe1bu9454-260",
-  "marker": "[...]",
-  "page": 1,
-  "page_id": "0474_b",
-  "scan": "Oe_1_Bu_9454_0474_b-L260_01.jpg",
-  "line": 18504,
-  "doc_line": 11,
-  "context": "oder Ehre Glück und Ruhe des Lebens. [...] ergethan werden —"
- },
- {
-  "uid": "oe1bu9454-260",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0475_a1",
-  "scan": "Oe_1_Bu_9454_0475_a1-L260_02.jpg",
-  "line": 18527,
-  "doc_line": 33,
-  "context": "daß die Transacte und Codizill welche gegen der Sanct[?]: Urkunde von 1799 streiten sofort"
+  "context": "[...] keine Abschrift und die Post geht ab."
  },
  {
   "uid": "oe1bu9454-281",
@@ -7315,7 +7275,7 @@
   "page": 2,
   "page_id": "0510_a1",
   "scan": "Oe_1_Bu_9454_0510_a1-L281_02.jpg",
-  "line": 19979,
+  "line": 19980,
   "doc_line": 31,
   "context": "gebenen Verſicherungen darauf zu erst gebauet. — Jezt muß ich damit die [K?]appe in"
  },
@@ -7501,13 +7461,13 @@
  },
  {
   "uid": "oe1bu9454-265a",
-  "marker": "[t?]",
+  "marker": "[?]",
   "page": 1,
   "page_id": "0483_b",
   "scan": "Oe_1_Bu_9454_0483_b-L265a_01.jpg",
   "line": 18858,
   "doc_line": 12,
-  "context": "Alles (und daß dagegen die sämtliche Majorats Güter für Rechnung des Königes administrat werden) kömt jezt nur darauf an"
+  "context": "Alles kömt jezt nur darauf an, daß der Vorschuß von 112/m[?] rt. zur[?] Befriedigung"
  },
  {
   "uid": "oe1bu9454-265a",
@@ -7515,29 +7475,9 @@
   "page": 1,
   "page_id": "0483_b",
   "scan": "Oe_1_Bu_9454_0483_b-L265a_01.jpg",
-  "line": 18870,
-  "doc_line": 24,
-  "context": "Sohn August durch 3 Jahre erhalten sollen, als wofür er jezt die 3[?] Hohenlohischen"
- },
- {
-  "uid": "oe1bu9454-265a",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0483_b",
-  "scan": "Oe_1_Bu_9454_0483_b-L265a_01.jpg",
-  "line": 18873,
-  "doc_line": 27,
-  "context": "fürsten Sacke aus ihren Vermögen vermacht sind. 3[?] bis muß Cosmar an"
- },
- {
-  "uid": "oe1bu9454-266",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0485_b",
-  "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-  "line": 18926,
-  "doc_line": 7,
-  "context": "kommen die Trąbczyner und selbst meine Blizanower Güter unter Wüste[?] Hoheit — Und da wird es"
+  "line": 18858,
+  "doc_line": 12,
+  "context": "Alles kömt jezt nur darauf an, daß der Vorschuß von 112/m[?] rt. zur[?] Befriedigung"
  },
  {
   "uid": "oe1bu9454-266",
@@ -7547,17 +7487,7 @@
   "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
   "line": 18945,
   "doc_line": 26,
-  "context": "2 darüber ein Courirt[?] an Barbe machen, die Adresse ist — d Kö Pr Hoffrath und Maß[?] Ritter H. Barbe Hochwol[z?] in W"
- },
- {
-  "uid": "oe1bu9454-266",
-  "marker": "[?]",
-  "page": 1,
-  "page_id": "0485_b",
-  "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-  "line": 18945,
-  "doc_line": 26,
-  "context": "2 darüber ein Courirt[?] an Barbe machen, die Adresse ist — d Kö Pr Hoffrath und Maß[?] Ritter H. Barbe Hochwol[z?] in W"
+  "context": "2 darüber ein Couvert an Barbe machen, die Adresse ist — d Kö Pr Hoffrath und Rußl.[?] Ritter H. Barbe Hochwol[z?] in Wi"
  },
  {
   "uid": "oe1bu9454-266",
@@ -7567,7 +7497,7 @@
   "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
   "line": 18945,
   "doc_line": 26,
-  "context": "2 darüber ein Courirt[?] an Barbe machen, die Adresse ist — d Kö Pr Hoffrath und Maß[?] Ritter H. Barbe Hochwol[z?] in W"
+  "context": "2 darüber ein Couvert an Barbe machen, die Adresse ist — d Kö Pr Hoffrath und Rußl.[?] Ritter H. Barbe Hochwol[z?] in Wi"
  },
  {
   "uid": "oe1bu9454-267",
@@ -7575,7 +7505,7 @@
   "page": 1,
   "page_id": "0486_a2",
   "scan": "Oe_1_Bu_9454_0486_a2-L267_01.jpg",
-  "line": 19002,
+  "line": 19003,
   "doc_line": 24,
   "context": "läutern Ton[?] führen müßen — Rußland will indes unsern Herrn wegen Pohlen absolut nahe treten."
  },
@@ -7585,19 +7515,19 @@
   "page": 1,
   "page_id": "0484_a2",
   "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
-  "line": 18904,
-  "doc_line": 18,
-  "context": "Unbekant mit dem Vn[?]stl. Geschäftsgang weiß ich nun nicht an wem ich mich wegen recto¬"
+  "line": 18890,
+  "doc_line": 4,
+  "context": "gewißen Prussiemski confiszirten Kaedmener[?] und Trąpcziner Güter. Erstere liegen unter"
  },
  {
   "uid": "oe1bu9454-265b",
-  "marker": "[g/y?]",
+  "marker": "[?]",
   "page": 1,
   "page_id": "0484_a2",
   "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
-  "line": 18906,
-  "doc_line": 20,
-  "context": "auf den General Gouverneur Landsko[g/y?] haben soll."
+  "line": 18891,
+  "doc_line": 5,
+  "context": "Miedzrecz[?] im Posenschen Departement, leztere aber im Kalischen dießseits der Warthe im"
  },
  {
   "uid": "oe1bu9454-269a",
@@ -7605,7 +7535,7 @@
   "page": 1,
   "page_id": "0490_a2",
   "scan": "Oe_1_Bu_9454_0490_a2-L269a_01.jpg",
-  "line": 19163,
+  "line": 19164,
   "doc_line": 11,
   "context": "Wie höchst nöthig es nur wischen ist die Curischen Erbe zu befriedigen wollen E. [W?]. d[?] hieraus zu entnehmen."
  },
@@ -7615,7 +7545,7 @@
   "page": 1,
   "page_id": "0490_a2",
   "scan": "Oe_1_Bu_9454_0490_a2-L269a_01.jpg",
-  "line": 19163,
+  "line": 19164,
   "doc_line": 11,
   "context": "Wie höchst nöthig es nur wischen ist die Curischen Erbe zu befriedigen wollen E. [W?]. d[?] hieraus zu entnehmen."
  },
@@ -7625,7 +7555,7 @@
   "page": 1,
   "page_id": "0490_a2",
   "scan": "Oe_1_Bu_9454_0490_a2-L269a_01.jpg",
-  "line": 19165,
+  "line": 19166,
   "doc_line": 13,
   "context": "verlangt nur sogleich 12/m rt. baar und auf 100000 rt eine sichere Anweisung. — Genehmigen E. [W?]. D. diese Bitten"
  },
@@ -7635,7 +7565,7 @@
   "page": 1,
   "page_id": "0490_a2",
   "scan": "Oe_1_Bu_9454_0490_a2-L269a_01.jpg",
-  "line": 19177,
+  "line": 19178,
   "doc_line": 25,
   "context": "Fonds zur Tilgung der 112000 rt. so wie auch der 35000 iſt[?] überflüßig vorhanden, je es"
  },
@@ -7645,7 +7575,7 @@
   "page": 1,
   "page_id": "0490_a2",
   "scan": "Oe_1_Bu_9454_0490_a2-L269a_01.jpg",
-  "line": 19184,
+  "line": 19185,
   "doc_line": 32,
   "context": "E. L[?]. D."
  },
@@ -7655,7 +7585,7 @@
   "page": 2,
   "page_id": "0490_a1",
   "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
-  "line": 19135,
+  "line": 19136,
   "doc_line": 32,
   "context": "17ten Febr geht der [Kü?]stl. Kayser auch / vermuthlich über Warschau / auch nach Hauß"
  },
@@ -7665,7 +7595,7 @@
   "page": 2,
   "page_id": "0492_a1",
   "scan": "Oe_1_Bu_9454_0492_a1-L270_02.jpg",
-  "line": 19232,
+  "line": 19233,
   "doc_line": 41,
   "context": "den Augenblick war der Geh[eime] Rath und Land Triechses v. Fullenbaum beywie[?]"
  },
@@ -7675,7 +7605,7 @@
   "page": 2,
   "page_id": "0492_a1",
   "scan": "Oe_1_Bu_9454_0492_a1-L270_02.jpg",
-  "line": 19234,
+  "line": 19235,
   "doc_line": 43,
   "context": "spräche — der König an[?] Pr aber wolle man nichts führen — eine Ap¬"
  },
@@ -7685,7 +7615,7 @@
   "page": 1,
   "page_id": "0493_b",
   "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
-  "line": 19274,
+  "line": 19275,
   "doc_line": 16,
   "context": "in allgemeinen noch arangirt werden ſollen, wenn alles 15 mahl[?] auf Pergament gemahlen"
  },
@@ -7695,7 +7625,7 @@
   "page": 4,
   "page_id": "0499_a",
   "scan": "Oe_1_Bu_9454_0499_a-L273_04.jpg",
-  "line": 19489,
+  "line": 19490,
   "doc_line": 97,
   "context": "/ vieleicht im Wein wusch[?] / von arretiren laßen gesprochen hatte — dies ist beinahe"
  },
@@ -7715,7 +7645,7 @@
   "page": 1,
   "page_id": "0499_b",
   "scan": "Oe_1_Bu_9454_0499_b-L274_01.jpg",
-  "line": 19530,
+  "line": 19531,
   "doc_line": 21,
   "context": "und darin alle Normen zwischen Hf[?], Vassalen, und Unterthanen, in Betref der"
  },
@@ -7725,7 +7655,7 @@
   "page": 2,
   "page_id": "0500_a1",
   "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
-  "line": 19550,
+  "line": 19551,
   "doc_line": 40,
   "context": "Stillschweigen und sagt nun willig zu allem. [J?]. A. also ist auch diese Sache"
  },
@@ -7735,7 +7665,7 @@
   "page": 2,
   "page_id": "0503_a1",
   "scan": "Oe_1_Bu_9454_0503_a1-L276_02.jpg",
-  "line": 19668,
+  "line": 19669,
   "doc_line": 41,
   "context": "könte nun H. p Eberhard eiligst herkommen, so würde ich sorgen daß den Damen von fält und en[...] so"
  },
@@ -7745,7 +7675,7 @@
   "page": 1,
   "page_id": "0503_a2",
   "scan": "Oe_1_Bu_9454_0503_a2-L277_01.jpg",
-  "line": 19716,
+  "line": 19717,
   "doc_line": 23,
   "context": "wie vernichtet — ich habe mich einige grimmige Feinde wegen mein freymüthiges Schweitz[?]"
  },
@@ -7755,7 +7685,7 @@
   "page": 2,
   "page_id": "0504_a1",
   "scan": "Oe_1_Bu_9454_0504_a1-L277_02.jpg",
-  "line": 19727,
+  "line": 19728,
   "doc_line": 33,
   "context": "zu richten und das Urtheil der ersten Männer Eurgnis[?] von sich zu lehnen —"
  },
@@ -7785,7 +7715,7 @@
   "page": 1,
   "page_id": "0506_b",
   "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
-  "line": 19827,
+  "line": 19828,
   "doc_line": 9,
   "context": "denke daß Fürst August wohl die Vollmacht zurück gefordert haben wird — Ist[?] dem"
  },
@@ -7795,7 +7725,7 @@
   "page": 1,
   "page_id": "0506_b",
   "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
-  "line": 19833,
+  "line": 19834,
   "doc_line": 15,
   "context": "Die kohl Angelegenheit wird mir noch großen Kummer machen, den der R Kayser eniffer[?]¬"
  },
@@ -7825,7 +7755,7 @@
   "page": 1,
   "page_id": "0510_a2",
   "scan": "Oe_1_Bu_9454_0510_a2-L282_01.jpg",
-  "line": 20021,
+  "line": 20022,
   "doc_line": 15,
   "context": "dorten einer Grenzstadt, und ginge er mit eigene Pferde so frägt ihnen K[...]"
  },
@@ -7835,7 +7765,7 @@
   "page": 2,
   "page_id": "0511_a1",
   "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
-  "line": 20078,
+  "line": 20079,
   "doc_line": 71,
   "context": "sich zu Gnaden, und will Ewr durchlaucht im Op[...]urg gleich"
  },
@@ -7845,17 +7775,7 @@
   "page": 2,
   "page_id": "0511_a1",
   "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
-  "line": 20079,
-  "doc_line": 72,
-  "context": "200000 rt baar in sche[?]er Geld schasten[?] —"
- },
- {
-  "uid": "oe1bu9454-282",
-  "marker": "[?]",
-  "page": 2,
-  "page_id": "0511_a1",
-  "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
-  "line": 20079,
+  "line": 20080,
   "doc_line": 72,
   "context": "200000 rt baar in sche[?]er Geld schasten[?] —"
  },
@@ -7866,6 +7786,16 @@
   "page_id": "0511_a1",
   "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
   "line": 20080,
+  "doc_line": 72,
+  "context": "200000 rt baar in sche[?]er Geld schasten[?] —"
+ },
+ {
+  "uid": "oe1bu9454-282",
+  "marker": "[?]",
+  "page": 2,
+  "page_id": "0511_a1",
+  "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
+  "line": 20081,
   "doc_line": 73,
   "context": "N. S. Ich werde morgen noch einen Vorsuch machen, Ob Muß Humboldt nicht dem Curischen Vergleich abmachen und das was[?]"
  },
@@ -7875,7 +7805,7 @@
   "page": 2,
   "page_id": "0511_a1",
   "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
-  "line": 20083,
+  "line": 20084,
   "doc_line": 76,
   "context": "Herbel, gelänge es so sende ich desfals eine Estaffette dem Bedarff es dH. C. nicht — könt[?] uber in[?]"
  },
@@ -7885,7 +7815,7 @@
   "page": 2,
   "page_id": "0511_a1",
   "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
-  "line": 20083,
+  "line": 20084,
   "doc_line": 76,
   "context": "Herbel, gelänge es so sende ich desfals eine Estaffette dem Bedarff es dH. C. nicht — könt[?] uber in[?]"
  },
@@ -7895,7 +7825,7 @@
   "page": 1,
   "page_id": "0513_a2",
   "scan": "Oe_1_Bu_9454_0513_a2-L284_01.jpg",
-  "line": 20128,
+  "line": 20129,
   "doc_line": 15,
   "context": "Sud[?] — 93000 rt."
  },
@@ -7905,7 +7835,7 @@
   "page": 2,
   "page_id": "0514_a1",
   "scan": "Oe_1_Bu_9454_0514_a1-L284_02.jpg",
-  "line": 20152,
+  "line": 20153,
   "doc_line": 38,
   "context": "Die Genoreugen[?] Herrn sollen schon bleichen — und Erſt will ich nur wißen wer Ewr Durchl."
  },
@@ -7915,7 +7845,7 @@
   "page": 2,
   "page_id": "0514_a1",
   "scan": "Oe_1_Bu_9454_0514_a1-L284_02.jpg",
-  "line": 20166,
+  "line": 20167,
   "doc_line": 52,
   "context": "gerufen und Freyheit und Gleicheit den Lans e[v?]itottes verheißen — Es ist"
  },
@@ -7925,7 +7855,7 @@
   "page": 3,
   "page_id": "0514_a2",
   "scan": "Oe_1_Bu_9454_0514_a2-L284_03.jpg",
-  "line": 20198,
+  "line": 20199,
   "doc_line": 83,
   "context": "reichstags Presidenten so häßlich per[s?]itlirt. Dieser Erlauchte Herr"
  },
@@ -7935,7 +7865,7 @@
   "page": 1,
   "page_id": "0515_b",
   "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-  "line": 20243,
+  "line": 20244,
   "doc_line": 17,
   "context": "welche dem Fürsten Z[?]erobowski werden müßen 4164 rt."
  },
@@ -7945,7 +7875,7 @@
   "page": 1,
   "page_id": "0515_b",
   "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-  "line": 20259,
+  "line": 20260,
   "doc_line": 33,
   "context": "Nun wären die Güter indeß gerichtlich taxirt u. 180000 rt. Wirthe[?]"
  },
@@ -7955,7 +7885,7 @@
   "page": 1,
   "page_id": "0515_b",
   "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-  "line": 20279,
+  "line": 20280,
   "doc_line": 53,
   "context": "Es bleibt hier als ein mehr [?]teil 238000 rt."
  },
@@ -7965,7 +7895,7 @@
   "page": 2,
   "page_id": "0517_a1",
   "scan": "Oe_1_Bu_9454_0517_a1-L286_02.jpg",
-  "line": 20324,
+  "line": 20325,
   "doc_line": 36,
   "context": "statt auf die Beine auf die Kopfe — Magalles[?] inzwischen gehen wie es immer willen,"
  },
@@ -7975,7 +7905,7 @@
   "page": 3,
   "page_id": "0517_a2",
   "scan": "Oe_1_Bu_9454_0517_a2-L286_03.jpg",
-  "line": 20390,
+  "line": 20391,
   "doc_line": 101,
   "context": "Hierwo[?], ob die Intresse von 76000 rt. mit 34200 rt."
  },
@@ -7985,7 +7915,7 @@
   "page": 4,
   "page_id": "0518_a2",
   "scan": "Oe_1_Bu_9454_0518_a2-L286_04.jpg",
-  "line": 20398,
+  "line": 20399,
   "doc_line": 108,
   "context": "Napoleon ist vom ganzen Lande aber Volk[?] als Kayser ausgerufen —"
  },
@@ -7995,7 +7925,7 @@
   "page": 4,
   "page_id": "0518_a2",
   "scan": "Oe_1_Bu_9454_0518_a2-L286_04.jpg",
-  "line": 20409,
+  "line": 20410,
   "doc_line": 119,
   "context": "Napoleon wird sich in vnter[?] Communication mit Marat oder Italien"
  },
@@ -8005,7 +7935,7 @@
   "page": 1,
   "page_id": "0521_b",
   "scan": "Oe_1_Bu_9454_0521_b-L288_01.jpg",
-  "line": 20579,
+  "line": 20580,
   "doc_line": 29,
   "context": "das Tableau von Otto kan ich zu nichts brauchen — Es ist schade um das Port[e?] —"
  },
@@ -8015,7 +7945,7 @@
   "page": 2,
   "page_id": "0522_a1",
   "scan": "Oe_1_Bu_9454_0522_a1-L288_02.jpg",
-  "line": 20585,
+  "line": 20586,
   "doc_line": 34,
   "context": "Ich nehme den Überschlag, dem der Landrath v. Blomberg, und der Krieges Rath [Bus?]ttollen[?], auf"
  },
@@ -8025,7 +7955,7 @@
   "page": 2,
   "page_id": "0522_a1",
   "scan": "Oe_1_Bu_9454_0522_a1-L288_02.jpg",
-  "line": 20585,
+  "line": 20586,
   "doc_line": 34,
   "context": "Ich nehme den Überschlag, dem der Landrath v. Blomberg, und der Krieges Rath [Bus?]ttollen[?], auf"
  },
@@ -8035,7 +7965,7 @@
   "page": 2,
   "page_id": "0522_a1",
   "scan": "Oe_1_Bu_9454_0522_a1-L288_02.jpg",
-  "line": 20587,
+  "line": 20588,
   "doc_line": 36,
   "context": "haben; zur Na[??]r und dieser muß 316000 rt betragen. Dafür ist Entschädigung zu fordern —"
  },
@@ -8045,7 +7975,7 @@
   "page": 2,
   "page_id": "0522_a1",
   "scan": "Oe_1_Bu_9454_0522_a1-L288_02.jpg",
-  "line": 20589,
+  "line": 20590,
   "doc_line": 38,
   "context": "in der Folge entweder baar ersezt werden, oder man mich der Donna[?] die Güter"
  },
@@ -8105,7 +8035,7 @@
   "page": 1,
   "page_id": "0523_a2",
   "scan": "Oe_1_Bu_9454_0523_a2-L290_01.jpg",
-  "line": 20740,
+  "line": 20741,
   "doc_line": 29,
   "context": "die Antwort war — Ich weiß es nicht, ich habe ihm lange nicht gesehen verte[...]"
  },
@@ -8115,7 +8045,7 @@
   "page": 1,
   "page_id": "0525_a2",
   "scan": "Oe_1_Bu_9454_0525_a2-L292_01.jpg",
-  "line": 20840,
+  "line": 20841,
   "doc_line": 26,
   "context": "er[?] hat in den Güter nichts zu suchen er, ist abgefunden — der fürst"
  },
@@ -8125,7 +8055,7 @@
   "page": 2,
   "page_id": "0528_a1",
   "scan": "Oe_1_Bu_9454_0528_a1-L294_02.jpg",
-  "line": 20947,
+  "line": 20948,
   "doc_line": 36,
   "context": "[G/J?] Bisenti"
  },
@@ -8135,7 +8065,7 @@
   "page": 2,
   "page_id": "0529_a1",
   "scan": "Oe_1_Bu_9454_0529_a1-L295_02.jpg",
-  "line": 20974,
+  "line": 20975,
   "doc_line": 22,
   "context": "Was übrigens d. O[ber]. P[räsident]. v. Zerb[oni]. die Spositen[?] für eine saubere Antwort am A. Schenck"
  },
@@ -8145,7 +8075,7 @@
   "page": 2,
   "page_id": "0529_a1",
   "scan": "Oe_1_Bu_9454_0529_a1-L295_02.jpg",
-  "line": 20992,
+  "line": 20993,
   "doc_line": 40,
   "context": "Minister Stein ist, wie mir der Biedern Ober Post Director C[?] — im Geheim"
  },
@@ -8155,7 +8085,7 @@
   "page": 2,
   "page_id": "0531_b",
   "scan": "Oe_1_Bu_9454_0531_b-L296_02.jpg",
-  "line": 21053,
+  "line": 21054,
   "doc_line": 39,
   "context": "es meine eigne Tochter[?]"
  },
@@ -8165,7 +8095,7 @@
   "page": 1,
   "page_id": "0532_b",
   "scan": "Oe_1_Bu_9454_0532_b-L297_01.jpg",
-  "line": 21086,
+  "line": 21087,
   "doc_line": 27,
   "context": "dadurch ward die Guht Mobil und zog sich aus das Lüb[?], ins Kreuz und ein"
  },
@@ -8175,7 +8105,7 @@
   "page": 2,
   "page_id": "0533_a1",
   "scan": "Oe_1_Bu_9454_0533_a1-L297_02.jpg",
-  "line": 21112,
+  "line": 21113,
   "doc_line": 52,
   "context": "Schenck, nach dem ich erkränkte näher cruiren[?] — Er hat aber nur"
  },
@@ -8185,7 +8115,7 @@
   "page": 3,
   "page_id": "0533_a2",
   "scan": "Oe_1_Bu_9454_0533_a2-L297_03.jpg",
-  "line": 21144,
+  "line": 21145,
   "doc_line": 83,
   "context": "[...] also noch Vollmacht zu geben nötig so ertheilen, wohl"
  },
@@ -8195,7 +8125,7 @@
   "page": 4,
   "page_id": "0534_a",
   "scan": "Oe_1_Bu_9454_0534_a-L297_04.jpg",
-  "line": 21164,
+  "line": 21165,
   "doc_line": 102,
   "context": "eine besondere Eingabe an den Regierungs Director Collores[?] nach reicht worauf noch"
  },
@@ -8205,7 +8135,7 @@
   "page": 1,
   "page_id": "0534_b",
   "scan": "Oe_1_Bu_9454_0534_b-L298_01.jpg",
-  "line": 21191,
+  "line": 21192,
   "doc_line": 6,
   "context": "Schreiben an ihm den Schenck mit der Abschrift des Zerbonischen Brogst[?]"
  },
@@ -8215,7 +8145,7 @@
   "page": 1,
   "page_id": "0535_a2",
   "scan": "Oe_1_Bu_9454_0535_a2-L299_01.jpg",
-  "line": 21263,
+  "line": 21264,
   "doc_line": 22,
   "context": "Hälfte Ceedirt[?] sind den die Güter waren nur für 64000 rt abgeschäzt"
  },
@@ -8225,7 +8155,7 @@
   "page": 1,
   "page_id": "0535_a2",
   "scan": "Oe_1_Bu_9454_0535_a2-L299_01.jpg",
-  "line": 21269,
+  "line": 21270,
   "doc_line": 28,
   "context": "2. Sie müßen sofort den rükständigen Canon und Competenz mit circa [7?]000 bezahlen"
  },
@@ -8235,7 +8165,7 @@
   "page": 3,
   "page_id": "0536_a2",
   "scan": "Oe_1_Bu_9454_0536_a2-L299_03.jpg",
-  "line": 21324,
+  "line": 21325,
   "doc_line": 81,
   "context": "\"Der Wb[?] P schrieb auch lezthin am Landrath v Kurnatowski, er solle"
  },
@@ -8245,7 +8175,7 @@
   "page": 1,
   "page_id": "0537_b",
   "scan": "Oe_1_Bu_9454_0537_b-L300_01.jpg",
-  "line": 21358,
+  "line": 21359,
   "doc_line": 4,
   "context": "[...]halte ich die Nachricht daß in Gosztiszyn ein"
  },
@@ -8255,7 +8185,7 @@
   "page": 1,
   "page_id": "0537_b",
   "scan": "Oe_1_Bu_9454_0537_b-L300_01.jpg",
-  "line": 21359,
+  "line": 21360,
   "doc_line": 5,
   "context": "[...]schlag abgegeben ist — kein Schreiben ist aber"
  },
@@ -8265,7 +8195,7 @@
   "page": 1,
   "page_id": "0537_b",
   "scan": "Oe_1_Bu_9454_0537_b-L300_01.jpg",
-  "line": 21360,
+  "line": 21361,
   "doc_line": 6,
   "context": "[...]werde es morgen abhohlen laßen und dan den"
  },
@@ -8275,7 +8205,7 @@
   "page": 1,
   "page_id": "0537_b",
   "scan": "Oe_1_Bu_9454_0537_b-L300_01.jpg",
-  "line": 21361,
+  "line": 21362,
   "doc_line": 7,
   "context": "[...]Gebrauch davon machen —"
  },
@@ -8285,7 +8215,7 @@
   "page": 1,
   "page_id": "0537_b",
   "scan": "Oe_1_Bu_9454_0537_b-L300_01.jpg",
-  "line": 21362,
+  "line": 21363,
   "doc_line": 8,
   "context": "[...]ni kömt d 22 nach Posen zurück — Er ward nach Berlin ge¬"
  },
@@ -8295,7 +8225,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21376,
+  "line": 21377,
   "doc_line": 21,
   "context": "Dies ward dem Fürsten Radziwiłł soglei[...]"
  },
@@ -8305,7 +8235,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21377,
+  "line": 21378,
   "doc_line": 22,
   "context": "im höchsten Grad aigrirt gieng sogleich mit[...]"
  },
@@ -8315,7 +8245,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21378,
+  "line": 21379,
   "doc_line": 23,
   "context": "Gemahlin folgte ihm, und beide beste[...]"
  },
@@ -8325,7 +8255,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21379,
+  "line": 21380,
   "doc_line": 24,
   "context": "der König ließ den Fürsten Ha[...]"
  },
@@ -8335,17 +8265,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21380,
-  "doc_line": 25,
-  "context": "\"[wüste?] wohl daß d[...]"
- },
- {
-  "uid": "oe1bu9454-300",
-  "marker": "[...]",
-  "page": 2,
-  "page_id": "0538_a",
-  "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21380,
+  "line": 21381,
   "doc_line": 25,
   "context": "\"[wüste?] wohl daß d[...]"
  },
@@ -8356,6 +8276,16 @@
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
   "line": 21381,
+  "doc_line": 25,
+  "context": "\"[wüste?] wohl daß d[...]"
+ },
+ {
+  "uid": "oe1bu9454-300",
+  "marker": "[...]",
+  "page": 2,
+  "page_id": "0538_a",
+  "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
+  "line": 21382,
   "doc_line": 26,
   "context": "der p. ist ein un[...]\""
  },
@@ -8365,7 +8295,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21382,
+  "line": 21383,
   "doc_line": 27,
   "context": "Z[erboni] ward sofort nach Berlin[...]"
  },
@@ -8375,7 +8305,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21383,
+  "line": 21384,
   "doc_line": 28,
   "context": "unbekandt — Es heißt Klew[...]"
  },
@@ -8385,7 +8315,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21384,
+  "line": 21385,
   "doc_line": 29,
   "context": "aber die Geld Männer als Stag[...]"
  },
@@ -8395,7 +8325,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21386,
+  "line": 21387,
   "doc_line": 31,
   "context": "zu Peterbourg soll es gärstig aussehen —[...]"
  },
@@ -8405,7 +8335,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21387,
+  "line": 21388,
   "doc_line": 32,
   "context": "Senat sollen die Pohln[ische] Constitution, welche der[...]"
  },
@@ -8415,7 +8345,7 @@
   "page": 2,
   "page_id": "0538_a",
   "scan": "Oe_1_Bu_9454_0538_a-L300_02.jpg",
-  "line": 21394,
+  "line": 21395,
   "doc_line": 39,
   "context": "Gr Furst Constantin ist wie auf Windes Flügeln nach Peterbourg [gegen?]"
  },
@@ -11005,7 +10935,7 @@
   "page": 1,
   "page_id": "0542_a",
   "scan": "Oe_1_Bu_9454_0542_a-L303_01.jpg",
-  "line": 21524,
+  "line": 21525,
   "doc_line": 7,
   "context": "5,Der H. v. Feannert[?],,,,200,,"
  },
@@ -11015,7 +10945,7 @@
   "page": 4,
   "page_id": "0544_a1",
   "scan": "Oe_1_Bu_9454_0544_a1-L303_04.jpg",
-  "line": 21584,
+  "line": 21585,
   "doc_line": 64,
   "context": "62,dem J. K[?]. R. Brasfert,,,,,,"
  }

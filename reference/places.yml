@@ -340,7 +340,7 @@ places:
     not_in:
     - app53640kalisztab21-1
     match: Kamionn\w*|Kamienno\b|Kamiono\b|Komiono\b|(?<!\[)(?:Ka(?:e|eh|h)men\w*|Keemen\w*|Klemen\b)|(?<=Güter
-      )K[aä]men\b|(?<=und )Kamen\b|(?<=Was )Kämen\b|Kamener\b
+      )K[aä]men\b|(?<=und )Kamen\b|(?<=Was )Kämen\b|Kamener\b|Kemener\b|Kaedmener\b
     tier: Book-confirmed
     variants:
     - Kamionno
@@ -348,6 +348,8 @@ places:
     - Kamiono
     - Kaemen
     - Kaemener
+    - Kemener
+    - Kaedmener
     - Keemen
     - Kahmen
     - Kaehmen
@@ -1221,10 +1223,12 @@ places:
     display: Międzyrzecz
     german: Meseritz
     kind: town
-    match: Me[sz]eritz\w*|Miedzeritz\w*|Mi[eę]dzyrzecz\w*
+    match: Me[sz]eritz\w*|Miedzeritz\w*|Miedzieriz|Miedzrecz|Mi[eę]dzyrzecz\w*
     tier: Established
     variants:
     - Miedzeris
+    - Miedzieriz
+    - Miedzrecz
   wartenberg:
     display: Syców
     german: Polnisch Wartenberg

@@ -12,17 +12,17 @@
  "date_iso": "1814-12-07",
  "date_precision": "day",
  "date_source": "signature",
- "date_display": "[...] 7. Xbr. 1814",
+ "date_display": "Wien d. 7 Dec. 1814",
  "date_inferred_from": "",
  "year": 1814,
  "month": 12,
  "day": 7,
- "place": "",
- "sender": "",
- "recipient": "",
+ "place": "Wien",
+ "sender": "Stägemann",
+ "recipient": "von Triebenfeld",
  "line_start": 18379,
  "line_end": 18397,
- "uncertainty_count": 6,
+ "uncertainty_count": 4,
  "has_damage": 1,
  "rough_transcription": 0,
  "language": "de",
@@ -36,8 +36,8 @@
  "is_missing": 0,
  "n_lines": 17,
  "n_pages": 1,
- "text": "257\nEw. Hochwolgeb. haben u. Ihrer Vorstellung vom 23.\nOct. d. J. bemerkt:\ndaß der Herr Fürst z[u] Hohenlohe im Trans¬\nAct von 1811 sich anheiſchig gemacht habe,\ndas an die Curländischen Erben schuldige Capital\nd[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr.\nvon der Mitverpflichtung zu be¬\nste[?]\nIch ersuche Sie daher ergebenst, die Stelle in\ndem beigefügten Transact, da ich ſie nicht\nauffinden kann, mit Rothestein oder sonst gefüllig\nanzustreichen, und durch den Ueberbringer mir\nsodann gütigst zurückbeschikten.\nMich ganz ergebenst empfehlung\n[?]aumann[??]\n[...] 7. Xbr. 1814",
- "text_reading": "257 Ew. Hochwolgeb. haben u. Ihrer Vorstellung vom 23. Oct. d. J. bemerkt:\n\ndaß der Herr Fürst z[u] Hohenlohe im TransAct von 1811 sich anheiſchig gemacht habe, das an die Curländischen Erben schuldige Capital d[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr. von der Mitverpflichtung zu beste[?] Ich ersuche Sie daher ergebenst, die Stelle in dem beigefügten Transact, da ich ſie nicht auffinden kann, mit Rothestein oder sonst gefüllig anzustreichen, und durch den Ueberbringer mir sodann gütigst zurückbeschikten. Mich ganz ergebenst empfehlung\n\n[?]aumann[??]\n\n[...] 7. Xbr. 1814",
+ "text": "257\nEw. Hochwolgeb. haben i[n] Ihrer Vorstellung vom 23.\nOct. d. J. bemerkt:\ndaß der Herr Fürst z[u] Hohenlohe im Trans¬\nAct von 1811 sich anheiſchig gemacht habe,\ndas an die Curländischen Erben schuldige Capital\nd[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr.\n[...] von der Mitverpflichtung zu be¬\nfreien[?]\nIch ersuche Sie daher ergebenst, die Stelle in\ndem beigefügten Transact, da ich ſie nicht\nauffinden kann, mit Rothstein oder sonst gefällig\nanzustreichen, und durch den Ueberbringer mir\nsodann gütigst zurückzuschikken.\nMich ganz ergebenst empfehlend\nStaegemann\nWien d. 7 Dec. 1814",
+ "text_reading": "257 Ew. Hochwolgeb. haben i[n] Ihrer Vorstellung vom 23. Oct. d. J. bemerkt:\n\ndaß der Herr Fürst z[u] Hohenlohe im TransAct von 1811 sich anheiſchig gemacht habe, das an die Curländischen Erben schuldige Capital d[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr. [...] von der Mitverpflichtung zu befreien[?] Ich ersuche Sie daher ergebenst, die Stelle in dem beigefügten Transact, da ich ſie nicht auffinden kann, mit Rothstein oder sonst gefällig anzustreichen, und durch den Ueberbringer mir sodann gütigst zurückzuschikken. Mich ganz ergebenst empfehlend\n\nStaegemann\n\nWien d. 7 Dec. 1814",
  "pages": [
   {
    "page": 1,
@@ -45,14 +45,14 @@
    "line_start": 18381,
    "line_end": 18397,
    "n_lines": 17,
-   "diplomatic": "257\nEw. Hochwolgeb. haben u. Ihrer Vorstellung vom 23.\nOct. d. J. bemerkt:\ndaß der Herr Fürst z[u] Hohenlohe im Trans¬\nAct von 1811 sich anheiſchig gemacht habe,\ndas an die Curländischen Erben schuldige Capital\nd[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr.\nvon der Mitverpflichtung zu be¬\nste[?]\nIch ersuche Sie daher ergebenst, die Stelle in\ndem beigefügten Transact, da ich ſie nicht\nauffinden kann, mit Rothestein oder sonst gefüllig\nanzustreichen, und durch den Ueberbringer mir\nsodann gütigst zurückbeschikten.\nMich ganz ergebenst empfehlung\n[?]aumann[??]\n[...] 7. Xbr. 1814",
-   "transcription": "257\nEw. Hochwolgeb. haben u. Ihrer Vorstellung vom 23.\nOct. d. J. bemerkt:\ndaß der Herr Fürst z[u] Hohenlohe im Trans-\nAct von 1811 sich anheiſchig gemacht habe,\ndas an die Curländischen Erben schuldige Capital\nd[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr.\nvon der Mitverpflichtung zu be-\nste[?]\nIch ersuche Sie daher ergebenst, die Stelle in\ndem beigefügten Transact, da ich ſie nicht\nauffinden kann, mit Rothestein oder sonst gefüllig\nanzustreichen, und durch den Ueberbringer mir\nsodann gütigst zurückbeschikten.\nMich ganz ergebenst empfehlung\n[?]aumann[??]\n[...] 7. Xbr. 1814",
-   "reading": "257 Ew. Hochwolgeb. haben u. Ihrer Vorstellung vom 23. Oct. d. J. bemerkt:\n\ndaß der Herr Fürst z[u] Hohenlohe im TransAct von 1811 sich anheiſchig gemacht habe, das an die Curländischen Erben schuldige Capital d[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr. von der Mitverpflichtung zu beste[?] Ich ersuche Sie daher ergebenst, die Stelle in dem beigefügten Transact, da ich ſie nicht auffinden kann, mit Rothestein oder sonst gefüllig anzustreichen, und durch den Ueberbringer mir sodann gütigst zurückbeschikten. Mich ganz ergebenst empfehlung\n\n[?]aumann[??]\n\n[...] 7. Xbr. 1814",
+   "diplomatic": "257\nEw. Hochwolgeb. haben i[n] Ihrer Vorstellung vom 23.\nOct. d. J. bemerkt:\ndaß der Herr Fürst z[u] Hohenlohe im Trans¬\nAct von 1811 sich anheiſchig gemacht habe,\ndas an die Curländischen Erben schuldige Capital\nd[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr.\n[...] von der Mitverpflichtung zu be¬\nfreien[?]\nIch ersuche Sie daher ergebenst, die Stelle in\ndem beigefügten Transact, da ich ſie nicht\nauffinden kann, mit Rothstein oder sonst gefällig\nanzustreichen, und durch den Ueberbringer mir\nsodann gütigst zurückzuschikken.\nMich ganz ergebenst empfehlend\nStaegemann\nWien d. 7 Dec. 1814",
+   "transcription": "257\nEw. Hochwolgeb. haben i[n] Ihrer Vorstellung vom 23.\nOct. d. J. bemerkt:\ndaß der Herr Fürst z[u] Hohenlohe im Trans-\nAct von 1811 sich anheiſchig gemacht habe,\ndas an die Curländischen Erben schuldige Capital\nd[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr.\n[...] von der Mitverpflichtung zu be-\nfreien[?]\nIch ersuche Sie daher ergebenst, die Stelle in\ndem beigefügten Transact, da ich ſie nicht\nauffinden kann, mit Rothstein oder sonst gefällig\nanzustreichen, und durch den Ueberbringer mir\nsodann gütigst zurückzuschikken.\nMich ganz ergebenst empfehlend\nStaegemann\nWien d. 7 Dec. 1814",
+   "reading": "257 Ew. Hochwolgeb. haben i[n] Ihrer Vorstellung vom 23. Oct. d. J. bemerkt:\n\ndaß der Herr Fürst z[u] Hohenlohe im TransAct von 1811 sich anheiſchig gemacht habe, das an die Curländischen Erben schuldige Capital d[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr. [...] von der Mitverpflichtung zu befreien[?] Ich ersuche Sie daher ergebenst, die Stelle in dem beigefügten Transact, da ich ſie nicht auffinden kann, mit Rothstein oder sonst gefällig anzustreichen, und durch den Ueberbringer mir sodann gütigst zurückzuschikken. Mich ganz ergebenst empfehlend\n\nStaegemann\n\nWien d. 7 Dec. 1814",
    "paragraphs": [
-    "257 Ew. Hochwolgeb. haben u. Ihrer Vorstellung vom 23. Oct. d. J. bemerkt:",
-    "daß der Herr Fürst z[u] Hohenlohe im TransAct von 1811 sich anheiſchig gemacht habe, das an die Curländischen Erben schuldige Capital d[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr. von der Mitverpflichtung zu beste[?] Ich ersuche Sie daher ergebenst, die Stelle in dem beigefügten Transact, da ich ſie nicht auffinden kann, mit Rothestein oder sonst gefüllig anzustreichen, und durch den Ueberbringer mir sodann gütigst zurückbeschikten. Mich ganz ergebenst empfehlung",
-    "[?]aumann[??]",
-    "[...] 7. Xbr. 1814"
+    "257 Ew. Hochwolgeb. haben i[n] Ihrer Vorstellung vom 23. Oct. d. J. bemerkt:",
+    "daß der Herr Fürst z[u] Hohenlohe im TransAct von 1811 sich anheiſchig gemacht habe, das an die Curländischen Erben schuldige Capital d[...] [5?]00/m selbst zu bezahlen, und die Fr. Gr. [...] von der Mitverpflichtung zu befreien[?] Ich ersuche Sie daher ergebenst, die Stelle in dem beigefügten Transact, da ich ſie nicht auffinden kann, mit Rothstein oder sonst gefällig anzustreichen, und durch den Ueberbringer mir sodann gütigst zurückzuschikken. Mich ganz ergebenst empfehlend",
+    "Staegemann",
+    "Wien d. 7 Dec. 1814"
    ],
    "sideways_lines": [],
    "sideways_paragraphs": [],
@@ -79,6 +79,17 @@
    "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
    "line": 18384,
    "doc_line": 4
+  },
+  {
+   "entity": "staegemann",
+   "display": "Stägemann",
+   "kind": "person",
+   "surface": "Staegemann",
+   "page": 1,
+   "page_id": "0472_b",
+   "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
+   "line": 18396,
+   "doc_line": 16
   }
  ],
  "mentions_english": [
@@ -107,21 +118,33 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "[illegible]aumann[illegible]",
+   "entity": "staegemann",
+   "display": "Stägemann",
    "kind": "person",
-   "surface_de": "[?]aumann[??]",
-   "surface_en": "[illegible]aumann[illegible]",
+   "surface_de": "Staegemann",
+   "surface_en": "Stägemann",
    "page": 1
   }
  ],
- "place_canonical": "Unknown",
- "place_mentions": [],
+ "place_canonical": "Wien",
+ "place_mentions": [
+  {
+   "entity": "wien",
+   "display": "Wien",
+   "kind": "place",
+   "surface": "Wien",
+   "page": 1,
+   "page_id": "0472_b",
+   "scan": "Oe_1_Bu_9454_0472_b-L257_01.jpg",
+   "line": 18397,
+   "doc_line": 17
+  }
+ ],
  "translation_status": "draft",
  "translation": [
   {
    "page": 1,
-   "en": "257 Your Right Honourable has noted in your representation of the 23rd of October of this year:\n\nthat the Prince of Hohenlohe undertook in the Settlement of 1811 to pay himself the capital of [uncertain: 5]00/m owed to the Courland heirs, and to [illegible] the Countess from the joint obligation. I therefore most respectfully request you, since I cannot find the passage, to be so good as to mark it in the enclosed Settlement with red chalk or otherwise, and then kindly to send it back to me by the bearer. Commending myself most respectfully,\n\n[illegible]aumann[illegible]\n\n[text lost] 7 December 1814",
+   "en": "257 Your Right Honourable has noted in your representation of the 23rd of October of this year:\n\nthat the Prince of Hohenlohe undertook in the Settlement of 1811 to pay himself the capital of [uncertain: 5]00/m owed to the Courland heirs, and to release the Countess [illegible] from the joint obligation. I therefore most respectfully request you, since I cannot find the passage, to be so good as to mark it in the enclosed Settlement with red chalk or otherwise, and then kindly to send it back to me by the bearer. Commending myself most respectfully,\n\nStägemann\n\nVienna, 7 December 1814",
    "names": [
     {
      "de": "Herr Fürst z[u] Hohenlohe",
@@ -139,8 +162,8 @@
      "kind": "person"
     },
     {
-     "de": "[?]aumann[??]",
-     "en": "[illegible]aumann[illegible]",
+     "de": "Staegemann",
+     "en": "Stägemann",
      "kind": "person"
     }
    ],
@@ -154,8 +177,8 @@
    ]
   }
  ],
- "text_english": "257 Your Right Honourable has noted in your representation of the 23rd of October of this year:\n\nthat the Prince of Hohenlohe undertook in the Settlement of 1811 to pay himself the capital of [uncertain: 5]00/m owed to the Courland heirs, and to [illegible] the Countess from the joint obligation. I therefore most respectfully request you, since I cannot find the passage, to be so good as to mark it in the enclosed Settlement with red chalk or otherwise, and then kindly to send it back to me by the bearer. Commending myself most respectfully,\n\n[illegible]aumann[illegible]\n\n[text lost] 7 December 1814",
- "summary_en": "A correspondent whose name is partly illegible refers to the addressee's representation that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811, to pay himself the capital owed to the Courland heirs. Since he cannot find the passage, he asks that it be marked in the enclosed settlement and that the document be sent back to him by the bearer.",
+ "text_english": "257 Your Right Honourable has noted in your representation of the 23rd of October of this year:\n\nthat the Prince of Hohenlohe undertook in the Settlement of 1811 to pay himself the capital of [uncertain: 5]00/m owed to the Courland heirs, and to release the Countess [illegible] from the joint obligation. I therefore most respectfully request you, since I cannot find the passage, to be so good as to mark it in the enclosed Settlement with red chalk or otherwise, and then kindly to send it back to me by the bearer. Commending myself most respectfully,\n\nStägemann\n\nVienna, 7 December 1814",
+ "summary_en": "Privy Councillor of State Stägemann, writing from Vienna, refers to a petition of 23 October 1814 which says that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811, to pay himself the capital owed to the Courland heirs. Since he cannot find the passage, he asks that it be marked in the enclosed settlement and that the document be sent back to him by the bearer.",
  "summary_de": "Der Schreiber bezieht sich auf die Vorstellung des Adressaten, wonach sich der Fürst zu Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen Erben geschuldete Capital selbst zu bezahlen. Da er die Stelle nicht finden kann, bittet er, sie im beigefügten Transact anzustreichen und ihm das Stück durch den Überbringer zurückzuschicken.",
  "reading": {
   "letter": "257",

@@ -1,0 +1,209 @@
+# Oe 1 Bü 9454, letter 254: the English, corrected in the working session on 2026-12-25 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: '254 It is very sad that I must always wait so long for an answer and for support. Since everything is going
+    so exceedingly happily through the honest B[arbe]''s efforts, I do not willingly wish to break off, but rather
+    to bring everything to the desired goal — that this cannot be done here, in these times, with empty hands is
+    surely easy enough to judge — daily I must be together with the men who actually accomplish things, for the
+    Prince Chancellor is too seldom to be seen and in truth has no time to occupy himself with matters of this kind.
+    Only these good men who are always about him must alone do the work and direct everything — no evening passes
+    in which they do not visit me — 20-30 gulden are gone, I do not know what becomes of them — people say a good
+    draught tastes well upon good news, and truly I give it to them gladly, men of that sort deserve it — I thought
+    to be here 4 — 5 weeks, and for that I asked 1,400 Rthl. Now I have already been sitting here some 12 weeks,
+    and in all that long time I have received 640 Rthl. — today I am already 94 # in debt to Barbe — Even if you
+    now send 100 #, what is left to me, since I must hand Barbe his money over — It then amounts to 940 Rthl that
+    I have received, and that certainly and truly does not suffice for so maddeningly long a time — My own affairs
+    stand badly there, I am abandoning my children and what is mine, for since everything is once going happily,
+    I now wish to bring your affairs too entirely to the desired goal — and to rescue you wholly, as has ever been
+    my wish — after which I may with every right hope for rescue from you in turn, most gracious Prince — It is
+    no small thing that I have already done here and still'
+  names:
+  - de: B[arbe]
+    en: B[arbe]
+    kind: person
+  - de: Barben
+    en: Barbe
+    kind: person
+  - de: Fürst Kanzler
+    en: Prince Chancellor
+    kind: other
+  numbers:
+  - '254'
+  - 20-30
+  - '4'
+  - '5'
+  - '1400'
+  - '12'
+  - '640'
+  - '94'
+  - '100'
+  - '940'
+- page: 2
+  confidence: medium
+  marker_count: 0
+  en: |-
+    must still bring about —
+
+    1. You must recover your Polish estates; by that you gain air and throw out Leixner and the S. Jew Meyer Bernhard
+
+    2. The Curische debt will be discharged, whereby you will be free of 461,000 Rthl of debts and the King sees you justified
+
+    3. you will throw out Cosmar and stand again as lord in all your estates, covered with fame and honour
+
+    4. The Monarch will have to do you justice, and indemnify you for all your sufferings and remove every stain even from your honour,
+
+    5. you need no longer be the mockery of men, still less live on the mercy of your children
+
+    6. you come out of the Koszęcin bonds, and that in the most advantageous and most honourable manner — All this I am bringing about here this time, so it would be more than cruel if you were to let me suffer want, starve, and become the mockery of men for it — This would already have happened, I should have had to withdraw like a scoundrel, had the upright Barbe not helped me out so like a brother — six hundred thaler or 200 # I must by force have here within a fortnight at the latest, apart from the 100 # that are said to be on the way, for otherwise the whole machine stands still — Your distress there must not now be so pressing — Tread on your leeches there now, they will yield up something, for they, B[arbe] — will, after the appointed investigation, surely perceive that it is no jest and no empty sound any longer, and also that their idol's reign will now have an end — Believe me, most gracious Lord, that I would far rather take an emetic than plague you for money — But I cannot do otherwise if I am to go on working with these men. What I ask is only for subsistence. In clothing I remain always a ragged dog, and therefore I have as yet seen very few people
+  names:
+  - de: Leixner
+    en: Leixner
+    kind: person
+  - de: Meyer Bernhard
+    en: Meyer Bernhard
+    kind: person
+  - de: Cosmarn
+    en: Cosmar
+    kind: person
+  - de: Koschentiner
+    en: Koszęcin
+    kind: place
+  - de: Barbe
+    en: Barbe
+    kind: person
+  - de: B[arbe]
+    en: B[arbe]
+    kind: person
+  numbers:
+  - '1'
+  - '2'
+  - '461000'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '200'
+  - '100'
+  - '14'
+- page: 3
+  confidence: medium
+  marker_count: 1
+  en: 'all the amusements and all the mighty processions I know only by hearsay; I therefore need make myself no
+    reproaches that I have squandered the money demanded, or applied it otherwise than in your interest — For the
+    rest, I beg Your Serene Highness to let the letters to be sent to me go entirely under the address of the Royal
+    Prussian Chief Post Director Mr Mann in Vienna; that is to say, the letter to me is duly sealed and provided
+    with the address, and then a cover is made and the full address made out to the Chief Post Director Mann — This
+    is an easy trouble, and the letters go more surely and more swiftly, especially if you send them to Nysa by
+    post twice every week — For from here the Prussian post goes twice weekly to Wrocław and arrives twice — You
+    may well have my horses used for it — now alone is the time, most gracious Prince, now one must bestir oneself
+    and spare nothing; where the blank forms are, where the letter to the Prince is, where the 100 # lie, God knows;
+    I sit here and could despair, because I am without any news whatever from Your Serene Highness — this would
+    not need to be so if you always gave the letters to Nysa by the Prussian post and under the above address —
+    Meanwhile I will endure all sufferings, if only a good report comes in from the Brzeg Higher Provincial Court
+    — do see to that there in the best way — of the Koszęcin sale let Your Serene Highness say nothing to anyone
+    too early, for if the creditors scent a rich purchaser they will be willing to let little of the capital go;
+    this must be concluded [uncertain: quickly] beforehand, as soon as we have the contract note from Count Pourtalès,
+    and you can therefore write and seal the written undertaking for B alone in private — For an honest man this
+    is security enough. von Triebenfeld'
+  names:
+  - de: Mann
+    en: Mann
+    kind: person
+  - de: Wien
+    en: Vienna
+    kind: place
+  - de: Neisse
+    en: Nysa
+    kind: place
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Brieger O[ber] L[andes] Gericht
+    en: Brzeg Higher Provincial Court
+    kind: other
+  - de: Koschentiner
+    en: Koszęcin
+    kind: place
+  - de: Gr. Portalis
+    en: Count Pourtalès
+    kind: person
+  - de: B
+    en: B
+    kind: person
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '2'
+  - '2'
+  - '2'
+  - '100'
+- page: 4
+  confidence: medium
+  marker_count: 0
+  en: 254 a) Sixty pieces of Friedrich d'or I have received from Carl, which I hereby certify von Triebenfeld
+  names:
+  - de: Carl
+    en: Carl
+    kind: person
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '254'
+- page: 5
+  confidence: medium
+  marker_count: 0
+  en: 254 b) that I have received into my hands from the Referendary Bally a sealed little purse with fifty Friedrich
+    d'or, which together with a letter from the Most Serene Highness was forwarded; the same is hereby certified.
+    I shall also tomorrow render to His Serene Highness a most humble report on everything needful, as well as on
+    this. Wrocław, the 2nd of May 1809 von Triebenfeld
+  names:
+  - de: Bally
+    en: Bally
+    kind: person
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '254'
+  - '2'
+  - '1809'
+- page: 6
+  confidence: medium
+  marker_count: 0
+  en: |-
+    254 c) May it please Your Serene Highness to send two hundred rt to my daughter, so that she does not perish of hunger. — I beg this most earnestly, for nothing comes out of Poland, everything is blocked there — and from here I can send nothing, for I myself live here on credit — Should you not be willing to effect it quickly, then have, most gracious Lord, the single kindness to let me know it with the utmost speed, so that I may hasten home and find counsel — the reproaches of my children / whom I really do totally neglect for the sake of your affairs / cut my heart in two — unwillingly do I live without calculation — I reckoned at once that I ought not to travel with under 1,400 Rthl. — The money that I was to send my children for September and for October, the devil carried off on the journey from Międzyrzecz and Sławięcice etc.; I certainly believed I should find with Your Serene Highness what I had written for, unhappily it was 1,000 Rthl less; with 400 Rthl I went here, 240 Rthl you have sent after, and on that I am to live — here, where the meanest secretary receives 100 # a week in allowance — 2 months I have been here — 100 # I have already borrowed, and there my children go in want — How is this to end, and how am I to get away from here? I do everything for you — I make myself many enemies for your sake and shrink from nothing to tear you, my Prince, out of every labyrinth, and for that you let me and my children suffer the greatest want imaginable — Have mercy and send my children 200 Rthl, that I may only be freed from the anxiety — thereafter see to it that I get at least 100 # here, since we shall certainly remain here another 4 weeks, so that I may pay the most pressing debt and travel back unencumbered — Your wishes are all succeeding now through my restless efforts — do not for that let me and my children perish of hunger —
+
+    von Triebenfeld
+  names:
+  - de: Pohlen
+    en: Poland
+    kind: place
+  - de: Miedzieriz
+    en: Międzyrzecz
+    kind: place
+  - de: Schlawenschitz
+    en: Sławięcice
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '254'
+  - '1400'
+  - '1000'
+  - '400'
+  - '240'
+  - '100'
+  - '2'
+  - '100'
+  - '200'
+  - '100'
+  - '4'

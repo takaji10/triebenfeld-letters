@@ -807,7 +807,7 @@ people:
       settled which was which.
     # Dąbskiey, Dambskiey, Dąmbskiey: the genitive in the Polish of 1807 (AGAD
     # 1/174/0/2/73 and 1/174/0/1/6) and of the judgment of 1827 (Nr. 12366).
-    match: "(?:Pru[sz]+ie?msk|D[ąa]m?bsk|Mosci[nń]sk|Moszy[nń]sk|Moscy[nń]sk|Mi[ąaęe]czy[nń]sk)a(?![a-zà-ÿ])|D[ąa]m?bskiey(?![a-zà-ÿ])"
+    match: "(?:Pru[sz]+ie?msk|D[ąa]m?bsk|Domsk|Mosci[nń]sk|Mosz[iy][nń]sk|Moscy[nń]sk|Mi[ąaęe]czy[nń]sk)a(?![a-zà-ÿ])|D[ąa]m?bskiey(?![a-zà-ÿ])"
     # In the potash decree of 1763 (APP 53/6/0/-/45) "Prusimska" is Katarzyna,
     # born Rozdrażewska, two generations before Michalina: prusimska-katarzyna.
     # In the citation of 1782 (Konin Gr.118, document 23) "Prusimska" is Marianna,
@@ -860,7 +860,7 @@ people:
     # "Włodzimierz Miączyński" are the Count who then held Trąbczyn
     # (miaczynski-wlodzimierz); Stanisław is named there once, in the
     # genitive after his forename.
-    match: "(?<!Madame )(?<!Hrabia )(?:Mi[ąaęe]czy[nń]sk[iyÿ]|Mosci[nń]sk[iy]|Moszy[nń]sk[iy])(?![a-zà-ÿ])|(?<=Stanisława )Mi[ąa]czy[nń]skiego"
+    match: "(?<!Madame )(?<!Hrabia )(?:Mi[ąaęe]czy[nń]sk[iyÿ]|Mosci[nń]sk[iy]|Mosz[iy][nń]sk[iy])(?![a-zà-ÿ])|(?<=Stanisława )Mi[ąa]czy[nń]skiego"
     # "Graf Miączyński", owner of Trąbczyn about 1911, in Breyer's notebook of
     # 1936: a later Miączyński, not identified.
     # In APŁ 39/98/0/-/1333 (1865-1870) the Miączyński of the index and the
@@ -1106,13 +1106,13 @@ people:
     variants: []
   staegemann:
     display: "Stägemann"
-    match: "Stägemann"
+    match: "St(?:ä|ae)gemann"
     # Stg. is his paraph beside Hardenberg's on the Vienna drafts of 1814-15 in
     # III. HA MdA, III Nr. 12765 (read by the editor on the scan, 2026-10-01);
     # Triebenfeld's petitions were handed to him.
     abbrev: 'Stg\.|Stgm(?![a-zà-ÿ])|St\[ä\]g\[emann\]|St\[ä\]g\[e\]m\[ann\]'
     tier: "Externally confirmed"
-    variants: ["Stegemann", "Steegemann", "Stegeman"]
+    variants: ["Stegemann", "Steegemann", "Stegeman", "Staegemann"]
   stillfried:
     display: "von Stillfried"
     match: "Stillfried"

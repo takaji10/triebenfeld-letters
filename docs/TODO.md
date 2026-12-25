@@ -42,13 +42,13 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The holdings (found 2026-12-01)
 
-- [ ] **Finish the scan check of Oe 1 Bü 9454 (letters 254 to 303)** (`t1016-oe1bu9454-scan-check-rest`, claude). Paused after two more batches on 2026-12-25. The transcription of Triebenfeld's letters
-      to Prince Hohenlohe-Ingelfingen has been compared with the scans up to letter 253,
-      with the English corrected to match; letters 1 to 212 are published, 213 to 253
-      are not yet. Say "continue the scan check of 9454" to resume.
-      - Read letters 254 to 303 against the scans and correct the transcription, English and summaries; letter 296 is already done
+- [ ] **Finish the scan check of Oe 1 Bü 9454 (letters 267 to 303)** (`t1016-oe1bu9454-scan-check-rest`, claude). Paused after three more batches on 2026-12-25. The transcription of Triebenfeld's
+      letters to Prince Hohenlohe-Ingelfingen has been compared with the scans up to
+      letter 266, with the English corrected to match; letters 1 to 212 are published,
+      213 to 266 are not yet. Say "continue the scan check of 9454" to resume.
+      - Read letters 267 to 303 against the scans and correct the transcription, English and summaries; letter 296 is already done
       - Build one spot sheet of the doubtful readings listed in the holding's notes.md, including the date of letter 202 (you read 20 August, two readers read 30)
-      - Publish letters 213 to 253, when you say so: their corrections are only on your computer
+      - Publish letters 213 to 266, when you say so: their corrections are only on your computer
       Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
 
 - [ ] **Check the transcriptions never compared with their scans, group by group** (`t954-check-against-scans`, claude). Claude's work, begun 2026-12-01 at your word: the transcriptions that were never

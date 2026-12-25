@@ -10966,9 +10966,9 @@ person:
         - url: /documents/oe1bu9454/257/
           en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 257
           de: 7. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 257
-        why_en: A correspondent whose name is partly illegible refers to the addressee's representation
-          that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811, to pay himself
-          the capital owed to the Courland heirs.
+        why_en: Privy Councillor of State Stägemann, writing from Vienna, refers to a petition of 23 October
+          1814 which says that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811,
+          to pay himself the capital owed to the Courland heirs.
         why_de: Der Schreiber bezieht sich auf die Vorstellung des Adressaten, wonach sich der Fürst zu
           Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen Erben geschuldete Capital
           selbst zu bezahlen.
@@ -20267,13 +20267,20 @@ person:
         why_en: ''
         why_de: ''
   pourtales:
-    total: 14
+    total: 15
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 14
+      n: 15
       items:
+      - links:
+        - url: /documents/oe1bu9454/254/
+          en: November 1814 · HZAN Oe 1 Bü 9454, document 254
+          de: November 1814 · HZAN Oe 1 Bü 9454, Dokument 254
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, complains that
+          he is left without an answer and without money, and demands funds from the Prince.
+        why_de: Triebenfeld klagt, dass er ohne Antwort und Geld bleibt, und fordert Mittel.
       - links:
         - url: /documents/oe1bu9454/281/
           en: 1815 · HZAN Oe 1 Bü 9454, document 281
@@ -23947,12 +23954,12 @@ person:
         why_en: ''
         why_de: ''
   sacken:
-    total: 23
+    total: 24
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 23
+      n: 24
       items:
       - links:
         - url: /documents/oe1bu9454/77/
@@ -24149,6 +24156,14 @@ person:
         why_de: Graf Winzingerode will für Fürst August 100000 Rthl nach dem Testament der Fürstin Sacken
           aus den Einkünften von Sławięcice und Lasowice fordern; Triebenfeld entgegnet, sie sei nur lebenslange
           Besitzerin gewesen.
+      - links:
+        - url: /documents/oe1bu9454/265a/
+          en: 8 January 1815 · HZAN Oe 1 Bü 9454, document 265a
+          de: 8. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 265a
+        why_en: Prince Hohenlohe-Ingelfingen thanks a Privy Councillor of State for guiding his affairs,
+          as the Prince's agent, Triebenfeld, had written.
+        why_de: Der Schreiber dankt dem Geheimen Staats Rath dafür, dass er seine Angelegenheiten gelenkt
+          hat.
   sanitz:
     total: 18
     groups:
@@ -26252,12 +26267,12 @@ person:
           des Kaufvertrags über die Güter Kolno und Kamionna mit dem Bankrendanten Leixner, den sie am
           selben Tag bestätigt hat.
   staegemann:
-    total: 26
+    total: 27
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 25
+      n: 26
       items:
       - links:
         - url: /documents/oe1bu9454/228/
@@ -26286,6 +26301,16 @@ person:
           to set up a commission to investigate the conduct of the medical …
         why_de: Stägemann soll für den Staats Kanzler ein Gutachten erstellen, doch Triebenfeld misstraut
           ihm als Freund Zerbonis und Cosmars.
+      - links:
+        - url: /documents/oe1bu9454/257/
+          en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 257
+          de: 7. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 257
+        why_en: Privy Councillor of State Stägemann, writing from Vienna, refers to a petition of 23 October
+          1814 which says that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811,
+          to pay himself the capital owed to the Courland heirs.
+        why_de: Der Schreiber bezieht sich auf die Vorstellung des Adressaten, wonach sich der Fürst zu
+          Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen Erben geschuldete Capital
+          selbst zu bezahlen.
       - links:
         - url: /documents/oe1bu9454/258/
           en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 258
@@ -46613,12 +46638,12 @@ place:
           Komitee in Warschau, Kolonie Łazińsk, 10./22. August 1868 (Nr. 16658/2133), unterzeichnet von
           Ludwig Hintz und Krystyan Sehr im Namen aller.
   wien:
-    total: 77
+    total: 78
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 76
+      n: 77
       items:
       - links:
         - url: /documents/oe1bu9454/98/
@@ -46876,6 +46901,16 @@ place:
           to set up a commission to investigate the conduct of the medical …
         why_de: Triebenfeld berichtet, dass der Befehl nach Berlin an Kircheisen und Finanzminister v.
           Bulow abgehen soll, eine Kommission zur Untersuchung von Cosmars Handeln einzusetzen.
+      - links:
+        - url: /documents/oe1bu9454/257/
+          en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 257
+          de: 7. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 257
+        why_en: Privy Councillor of State Stägemann, writing from Vienna, refers to a petition of 23 October
+          1814 which says that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811,
+          to pay himself the capital owed to the Courland heirs.
+        why_de: Der Schreiber bezieht sich auf die Vorstellung des Adressaten, wonach sich der Fürst zu
+          Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen Erben geschuldete Capital
+          selbst zu bezahlen.
       - links:
         - url: /documents/oe1bu9454/258/
           en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 258
@@ -68614,6 +68649,47 @@ place:
         why_en: The Berlin Court of Appeal summons Triebenfeld at Konotop on the application of the army's
           General Invalids' Fund.
         why_de: Vorladung des Kammergerichts Berlin.
+  sagan:
+    total: 4
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 4
+      items:
+      - links:
+        - url: /documents/oe1bu9454/26/
+          en: 28 October 1806 · HZAN Oe 1 Bü 9454, document 26
+          de: 28. Oktober 1806 · HZAN Oe 1 Bü 9454, Dokument 26
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
+          he has learned from Secretary Koppe that the Prince survived the Prussian army's defeat.
+        why_de: Triebenfeld hat durch Secretair Koppe erfahren, dass der Fürst die Niederlage der Armee
+          überlebt hat.
+      - links:
+        - url: /documents/oe1bu9454/253/
+          en: 26 November 1814 · HZAN Oe 1 Bü 9454, document 253
+          de: 26. November 1814 · HZAN Oe 1 Bü 9454, Dokument 253
+        why_en: The Duchess of Żagań wishes to raise money on Żagań and is pledging for it the royal debt,
+          the sum guaranteed for Prince Hohenlohe-Ingelfingen.
+        why_de: Die Herzogin von Sagan will Geld auf Żagań aufnehmen und verpfändet dafür die königliche
+          Schuld, die für Fürst Hohenlohe garantierte Summa.
+      - links:
+        - url: /documents/oe1bu9454/258/
+          en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 258
+          de: 7. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 258
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, objects to the
+          referral of the Prince's matter to a commission in Berlin, communicated through Stägemann.
+        why_de: Eingabe v. Triebenfelds an eine ungenannte Durchlaucht in Sachen des Fürsten von Hohenlohe,
+          die zurückgesandt werden soll.
+      - links:
+        - url: /documents/oe1bu9454/294/
+          en: 7 June 1815 · HZAN Oe 1 Bü 9454, document 294
+          de: 7. Juni 1815 · HZAN Oe 1 Bü 9454, Dokument 294
+        why_en: Bisenti reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          on negotiations with the Duchess of Żagań concerning her claim of 30,000 Reichsthaler, or 100,000
+          in gold.
+        why_de: 'Bisenti berichtet über Verhandlungen mit der Herzogin von Żagań wegen ihrer Forderung
+          von 30000 Rthl oder 100000 # in Gold.'
   bialobrzeg:
     total: 3
     groups:
@@ -69346,39 +69422,6 @@ place:
           the Prince's letter of 3 April lay unsealed with the Post Director and was probably read.
         why_de: Triebenfeld beklagt, dass der Brief vom 3ten Aprill unverschlossen beim Post Director
           lag und wohl gelesen wurde.
-  sagan:
-    total: 3
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 3
-      items:
-      - links:
-        - url: /documents/oe1bu9454/26/
-          en: 28 October 1806 · HZAN Oe 1 Bü 9454, document 26
-          de: 28. Oktober 1806 · HZAN Oe 1 Bü 9454, Dokument 26
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
-          he has learned from Secretary Koppe that the Prince survived the Prussian army's defeat.
-        why_de: Triebenfeld hat durch Secretair Koppe erfahren, dass der Fürst die Niederlage der Armee
-          überlebt hat.
-      - links:
-        - url: /documents/oe1bu9454/253/
-          en: 26 November 1814 · HZAN Oe 1 Bü 9454, document 253
-          de: 26. November 1814 · HZAN Oe 1 Bü 9454, Dokument 253
-        why_en: The Duchess of Żagań wishes to raise money on Żagań and is pledging for it the royal debt,
-          the sum guaranteed for Prince Hohenlohe-Ingelfingen.
-        why_de: Die Herzogin von Sagan will Geld auf Żagań aufnehmen und verpfändet dafür die königliche
-          Schuld, die für Fürst Hohenlohe garantierte Summa.
-      - links:
-        - url: /documents/oe1bu9454/294/
-          en: 7 June 1815 · HZAN Oe 1 Bü 9454, document 294
-          de: 7. Juni 1815 · HZAN Oe 1 Bü 9454, Dokument 294
-        why_en: Bisenti reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
-          on negotiations with the Duchess of Żagań concerning her claim of 30,000 Reichsthaler, or 100,000
-          in gold.
-        why_de: 'Bisenti berichtet über Verhandlungen mit der Herzogin von Żagań wegen ihrer Forderung
-          von 30000 Rthl oder 100000 # in Gold.'
   alexandrien:
     total: 2
     groups:

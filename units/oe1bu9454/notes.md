@@ -812,3 +812,43 @@ For a spot sheet:
   stands); "aus der ... Casse" is perhaps struck out.
 - 246: "E. W. Befehl". 247: "Rußischen[?] Seite"; "[...]oschizer[?]".
 - 249: "Göschel" (or "Göschek", "Löschek"); "Wessling". 250: "zu der Brief von". 251: "Wege Rechtens".
+
+## Scan check, letters 254 to 266 (2026-12-25)
+
+One batch, thirteen numbers (265 is two documents, 265a and 265b), 31 pages. Two readers a page, Claude settled each
+difference on the image; 369 corrections and one missing margin note (266, "nach Courier Gelegenheit"),
+with the English, and the English summary of 257. The German summaries are not touched.
+
+What changed in substance: 254, Cosmar is to be thrown out ("werfen Sie Cosmarn"). 257, the signature is
+Staegemann's, and the petition he answers is very probably Triebenfeld's, which letter 258 names: sender and addressee entered.
+259, "speak without any concealment", and Beyme's letter (not: breach) is the proof. 260, the sums stand
+in favour of the old Princess (not: Prince), who forged the papers with Cosmar in Berlin; the Prince
+himself undertook to pay the Courland sum; the son is to be left his possessions in the Empire;
+Triebenfeld can never (not: now) profit there. 261, the Prince's letter was of 23 November, not 25; the
+Minister of Justice will spit fire. 264, the price asked for Koszęcin is 1,100,000 Rthl. (unread before);
+Barbe would be dismissed for having listened to the bribe (not: proposed it); the Count's estates are Swiss.
+The page writes "Portalis", which letter 266 corrects to Pourtalès; the English has Pourtalès throughout.
+265a, the advance is 112/m Rthl. and not 11,213; the clause on the administration of the entailed estates
+belongs after "accordirt wird", where the writer's sign puts it. 265b, the writer struck out "Trąpcziner und Kaemener" and wrote the two
+names the other way round below. 266, it is the Russian side that leaves the first treaty; the estates would come under
+Russian sovereignty; the King seems displeased (not: pleased); the last line is on "F. Mettern:", very
+probably Prince Metternich, said to be about to be dismissed (it had been read as a mother).
+
+Later pencil notes on these pages ("NB", "so??", dates at the foot) are an archivist's or reader's and are not
+transcribed.
+
+The place and date of 264 (Sławięcice, January 1815) are those of the promise Triebenfeld drafted for the Prince to
+sign; the letter around it is not dated, and he was writing from Vienna that winter. The record keeps
+Sławięcice until that is ruled.
+
+For a spot sheet:
+
+- 254: "auch[?]"; "den vorher schnelle[?]"; "Miedzieriz[?]". 257: the sum "[5?]00/m" (first digit 3 or 5)
+  and the word before "von der Mitverpflichtung". 258: the cut-off word "[...]begranzte" (the leaf's edge is
+  gone in the original scan too).
+- 259: "u den Sieg", above the line; "Beyms"; "Göschel" (first letter). 260: "boren" (or "boxen"); "Sanct:".
+- 262: "Pr. Artois". 263: "Geheime Raths Göschel". 264: "Cieschower[?]"; "dennoch" (one reader has "demnach").
+- 265a: the stained sum and the word after it (112/m is plain twice below). 265b: "Kaedmener[?]"; "Miedzrecz[?]";
+  the day, 15 or 11 January.
+- 266: "Ostroszew" (first letters written over); "Rußl.[?] Ritter"; "Auch" before "ſieht er" (perhaps struck out);
+  "F. Mettern:".
