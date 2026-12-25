@@ -8,7 +8,7 @@ Volumes 1 and 2: `iiihamdaiiinr12366`, `iiihamdaiiinr12367`. Plan of the work: `
 - Transcribed from the scans (2026-12-23 to 12-25): 74 clean pages, then the 39 draft pages. Readings and
   their settling: `intake/settle.py` (a record). The corpus is built from the page files by
   `intake/build_unit.py` (30 documents; the editor's choice of 2026-12-25: each draft its own document).
-- Title: the heading on the cover, until the editor sends the archive's catalogue title and link.
+- Title: the archive's catalogue title; the cover's heading is kept as `archive_title`.
 - English by four Sonnet readers from the translator's own instructions (`intake/translation/`), checked by the
   translation checks and Claude. Summaries written in German (`intake/summaries_draft.py`), claim-checked by a
   second reader (`intake/claim_check.yml`: 159 statements, 27 weakened or cut, a few identifications from
@@ -37,7 +37,11 @@ Volumes 1 and 2: `iiihamdaiiinr12366`, `iiihamdaiiinr12367`. Plan of the work: `
 - On 2026-12-25 two dates of document 29 first read "15 October 1815" and "7 May 1827" were corrected on the
   images to **15 December 1815** and **3 May 1827** (this clerk's "Decbr." and "3"), which agrees with the court.
 
+## Added 2026-12-25 (the editor)
+
+- Catalogue title and permalink (read from the archive's page).
+- Connections: `weigel-settlement-1832` and `lichnowski-suit-1827-1835` in `reference/connections.yml`.
+
 ## Still to do
 
-- The editor's catalogue title and link.
-- Connections to other holdings: proposed to the editor, not yet written (`reference/connections.yml`).
+- The editor's word to publish.

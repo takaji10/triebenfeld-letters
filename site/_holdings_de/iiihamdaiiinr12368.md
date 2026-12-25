@@ -1,6 +1,6 @@
 ---
 unit: "iiihamdaiiinr12368"
-title: "Forderungen an Miączyńska, Bd. 3"
+title: "Klage der Michalina von Miaczynska, Bd. 3"
 lang: de
 permalink: "/de/quellen/iiihamdaiiinr12368/"
 alt_url: "/sources/iiihamdaiiinr12368/"

@@ -1,6 +1,6 @@
 ---
 unit: "iiihamdaiiinr12368"
-title: "Claims against Miączyńska, Vol. 3"
+title: "Suit of Michalina von Miaczynska, Vol. 3"
 lang: en
 permalink: "/sources/iiihamdaiiinr12368/"
 alt_url: "/de/quellen/iiihamdaiiinr12368/"

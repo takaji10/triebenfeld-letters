@@ -1,6 +1,6 @@
 # One archival unit. See units/iiihamdaiiinr12367/unit.yml for the fields.
-# archive_title is the heading on the cover (the editor, 2026-12-25: "Cover
-# heading for now"); the catalogue title and link are still to come.
+# archive_title is the heading on the cover; the other titles are the archive's catalogue title
+# (the editor's link, 2026-12-25).
 slug: iiihamdaiiinr12368
 ref: III. HA MdA, III. Nr. 12368
 archive: Geheimes Staatsarchiv Preußischer Kulturbesitz (GStA PK)
@@ -16,24 +16,14 @@ title_de: 'Der dritte Band der Akte des preußischen Außenministeriums über di
 archive_title: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
   der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
   der Gebrüder von Lichnowski. Vol. III'
-card_title: File on the compensation claim of Frau von Miączyńska, née von Prusimska, the claim of Weigel
-  against her and that of the Lichnowski brothers, Vol. III
-card_title_de: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
-  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
-  der Gebrüder von Lichnowski. Vol. III'
-short_title: Claims against Miączyńska, Vol. 3
-short_title_de: Forderungen an Miączyńska, Bd. 3
-full_title: File of the Ministry of Foreign Affairs on the compensation claim of Frau von Miączyńska,
-  née von Prusimska, and the claim of Weigel against her, likewise of the Lichnowski brothers, Vol. III
-full_title_de: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
-  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
-  der Gebrüder von Lichnowski. Vol. III'
-original_title: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
-  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
-  der Gebrüder von Lichnowski. Vol. III'
-original_title_card: 'Acta des Ministeriums der auswärtigen Angelegenheiten, betr.: Des Entschädigungsgesuchs
-  der Frau von Miączynska geborener von Prusimska, und die Forderung des p Weigel an dieselbe, imgleichen:
-  der Gebrüder von Lichnowski. Vol. III'
+card_title: Suit of Countess Michalina von Miaczynska, née von Prusimska, widowed von Dabska, for the cancellation of the mortgage debts on her paternal estate Trapczyn (Poland). Claims of the creditors [...], Vol. 3
+card_title_de: Klage der Gräfin Michalina von Miaczynska, geb. von Prusimska, verwitwete von Dabska auf Löschung der Hypothekenschulden auf ihrem väterlichen Gut Trapczyn (Polen). Forderungen der Gläubiger [...], Bd. 3
+short_title: Suit of Michalina von Miaczynska, Vol. 3
+short_title_de: Klage der Michalina von Miaczynska, Bd. 3
+full_title: Suit of Countess Michalina von Miaczynska, née von Prusimska, widowed von Dabska, for the cancellation of the mortgage debts on her paternal estate Trapczyn (Poland). Claims of the creditors, the trading house Carl Gottlieb Weigel & Sons in Breslau (Province of Silesia) and the Lichnowsky brothers in Brieg (Province of Silesia), against Countess Michalina von Miaczynska, Vol. 3
+full_title_de: Klage der Gräfin Michalina von Miaczynska, geb. von Prusimska, verwitwete von Dabska auf Löschung der Hypothekenschulden auf ihrem väterlichen Gut Trapczyn (Polen). Forderungen der Gläubiger Handlungshaus Carl Gottlieb Weigel & Söhne in Breslau (Prov. Schlesien) und der Brüder Lichnowsky in Brieg (Prov. Schlesien) an die Gräfin Michalina von Miaczynska, Bd. 3
+original_title: Klage der Gräfin Michalina von Miaczynska, geb. von Prusimska, verwitwete von Dabska auf Löschung der Hypothekenschulden auf ihrem väterlichen Gut Trapczyn (Polen). Forderungen der Gläubiger Handlungshaus Carl Gottlieb Weigel & Söhne in Breslau (Prov. Schlesien) und der Brüder Lichnowsky in Brieg (Prov. Schlesien) an die Gräfin Michalina von Miaczynska, Bd. 3
+original_title_card: Klage der Gräfin Michalina von Miaczynska, geb. von Prusimska, verwitwete von Dabska auf Löschung der Hypothekenschulden auf ihrem väterlichen Gut Trapczyn (Polen). Forderungen der Gläubiger [...], Bd. 3
 types:
 - government-files
 - correspondence
@@ -76,3 +66,8 @@ prepared:
   - l-claude
   - l-auto-check
   - s-claude
+
+# Where the source can be seen online (the editor's link, 2026-12-25).
+online:
+- url: https://archive.spk-berlin.de/actaproweb/document/Vz_8b5e3de1-bbe5-4907-89fd-7c4cf026541c
+  label: Archivdatenbank GStA PK

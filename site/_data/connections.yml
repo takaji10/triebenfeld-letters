@@ -39,6 +39,17 @@ agad11740273-2:
     label_en: I. HA GR, Rep. 7 C, Nr. 3132, document 5 (30 April 1803)
     permalink: /documents/ihagrrep7cnr3132/5/
     uid: ihagrrep7cnr3132-5
+agad118501169-1:
+- id: weigel-settlement-1832
+  others:
+  - label_de: III. HA MdA, III. Nr. 12367, Dokument 9 (13. März 1832)
+    label_en: III. HA MdA, III. Nr. 12367, document 9 (13 March 1832)
+    permalink: /documents/iiihamdaiiinr12367/9/
+    uid: iiihamdaiiinr12367-9
+  - label_de: III. HA MdA, III. Nr. 12368, Dokument 16 (5. Dezember 1835)
+    label_en: III. HA MdA, III. Nr. 12368, document 16 (5 December 1835)
+    permalink: /documents/iiihamdaiiinr12368/16/
+    uid: iiihamdaiiinr12368-16
 agad13870t06p09-1:
 - id: prusimski-dresden
   others:
@@ -641,6 +652,42 @@ iiihamdaiiinr12366-1:
     label_en: I. HA GR, Rep. 7 C, Nr. 1414, document 2 (14 December 1796)
     permalink: /documents/ihagrrep7cnr1414/2/
     uid: ihagrrep7cnr1414-2
+iiihamdaiiinr12366-5:
+- id: lichnowski-suit-1827-1835
+  others:
+  - label_de: III. HA MdA, III. Nr. 12368, Dokument 12 (3. November 1835)
+    label_en: III. HA MdA, III. Nr. 12368, document 12 (3 November 1835)
+    permalink: /documents/iiihamdaiiinr12368/12/
+    uid: iiihamdaiiinr12368-12
+iiihamdaiiinr12367-9:
+- id: weigel-settlement-1832
+  others:
+  - label_de: III. HA MdA, III. Nr. 12368, Dokument 16 (5. Dezember 1835)
+    label_en: III. HA MdA, III. Nr. 12368, document 16 (5 December 1835)
+    permalink: /documents/iiihamdaiiinr12368/16/
+    uid: iiihamdaiiinr12368-16
+  - label_de: 1/185/0/1/169, Dokument 1 (28. Oktober 1834)
+    label_en: 1/185/0/1/169, document 1 (28 October 1834)
+    permalink: /documents/agad118501169/1/
+    uid: agad118501169-1
+iiihamdaiiinr12368-12:
+- id: lichnowski-suit-1827-1835
+  others:
+  - label_de: III. HA MdA, III. Nr. 12366, Dokument 5 (30. Juli 1827)
+    label_en: III. HA MdA, III. Nr. 12366, document 5 (30 July 1827)
+    permalink: /documents/iiihamdaiiinr12366/5/
+    uid: iiihamdaiiinr12366-5
+iiihamdaiiinr12368-16:
+- id: weigel-settlement-1832
+  others:
+  - label_de: III. HA MdA, III. Nr. 12367, Dokument 9 (13. März 1832)
+    label_en: III. HA MdA, III. Nr. 12367, document 9 (13 March 1832)
+    permalink: /documents/iiihamdaiiinr12367/9/
+    uid: iiihamdaiiinr12367-9
+  - label_de: 1/185/0/1/169, Dokument 1 (28. Oktober 1834)
+    label_en: 1/185/0/1/169, document 1 (28 October 1834)
+    permalink: /documents/agad118501169/1/
+    uid: agad118501169-1
 oe1bu9454-102:
 - id: chelmski-suit-against-hohenlohe
   others:

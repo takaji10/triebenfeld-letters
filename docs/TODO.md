@@ -21,12 +21,10 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
 
-- [ ] **Nr. 12368: send the catalogue title and link, and say whether to publish** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
+- [ ] **Nr. 12368: say whether to publish** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
       1834 to May 1836) is ready but not published: 30 documents with English, summaries
       and the holding's page. It shows that the Polish treasury paid the banker Weigel
-      by a settlement of 25 July 1832. The holding's title is the heading on the file's
-      cover; send the archive's catalogue title and link when you have them, and say
-      "publish" when it should go online.
+      by a settlement of 25 July 1832. Say "publish" when it should go online.
 
 ## Oe 1 Bü 14525 - doubtful readings (2026-12-23)
 

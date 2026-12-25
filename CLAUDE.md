@@ -232,8 +232,8 @@ German follows the editor's English layout").
 - **III. HA MdA, III. Nr. 12368** (slug `iiihamdaiiinr12368`, begun 2026-12-23, **ready 2026-12-25, not
   published**): the third volume of the Miączyńska claim file, 1834-1836, 30 documents on 119 page parts (the
   drafts each their own document: editor). Transcribed, translated, summarised, claim-checked; status
-  `translated`. It shows Weigel was paid (settlement of 25 July 1832). Waiting on the editor: the publish word,
-  the catalogue title and link, and the proposed connections. Read `units/iiihamdaiiinr12368/notes.md` first.
+  `translated`. It shows Weigel was paid (settlement of 25 July 1832). Catalogue title, link and
+  connections added. Waiting on the editor: the publish word. Read `units/iiihamdaiiinr12368/notes.md` first.
 
 - **APP 53/17/0/-/Konin Gr.150 - Zielonacki cites Prusimski, 1781** (slug
   `app53170koningr150`, added and translated 2026-11-29, **published 2026-12-01**): leaf 294, one

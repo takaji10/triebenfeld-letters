@@ -16,7 +16,8 @@ repository; they are on the working machine.
   and 17 July 1826. The edition keeps 1826; the letter stands as written.
 - **Eberhard at Ratibor** (curator of the Prince's estate) is kept apart from the justice commissary Eberhard of
   Brieg in Oe 1 Bü 9454 (Claude).
-- **The title and catalogue link** of the holding: the cover's heading stands until the editor sends them.
+- **The Lichnowski appeal**: the connection with `iiihamdaiiinr12366-5` says the Kalisz judgment of 30 July 1827 is
+  very probably the first-instance judgment the brothers were appealing in 1835 (Claude).
 
 ## People in Oe 1 Bü 9454 after the scan check (2026-12-25)
 
