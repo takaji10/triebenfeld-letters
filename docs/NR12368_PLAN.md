@@ -152,7 +152,8 @@ Batch 3 (2026-12-25): 0041_a2 to 0052_a2, 30 differences. Changed: "Rücksicht" 
 Batches 4 and 5 (2026-12-25): 0056_a2 to 0063_a2. Changed: "gradehin" on 0058; "Fascicel" (for
 "Fascicul") on 0060 and 0063; doubt marks on "Slawencitz" (0059), "ab agnitionem" and "Slawentzitz"
 (0060) and creditor 66's name (0063). Ordinal endings and the flourishes of "ggr" and "sgr" are written
-as before. **71 left**, from 0064_a1 on.
+as before. Page 0054 had been missed in batch 3 and was settled with these: the small number under
+"III 2724" is "24[?]3" again. **71 left**, from 0064_a1 on.
 
 ## Picking this up elsewhere
 

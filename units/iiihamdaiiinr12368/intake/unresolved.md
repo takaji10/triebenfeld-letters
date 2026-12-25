@@ -8,6 +8,7 @@ The text stands as given until decided.
 | 0042_a2 | `[32?]. Folus` | `52` | leaves in the second of the two files sent with the Commission's letter |
 | 0043_a1 | `[Orłowski?]` | `Oslowski` | signature for the section chief; page 0032 has `Oslowski` |
 | 0047_a2 | `4/[16?]t` | `4/17` | date of the Commission's letter; page 0041 has `4/16t`, the figure here is badly formed |
+| 0054_a2 | `24[?]3` | `[24…3?]` | the small number under III 2724, lost in a tear |
 | 0059_a1 | `[rr?]` (twice) | `ꝛc` | a mark where the inventory extract leaves items out |
 | 0059_a1 | `Slawenc[z?]itz` | `Slawencitz` | the Prince's place of death |
 | 0060_a1 | `[ab?] agnitionem` | `ob` | creditor 1, state of the case |

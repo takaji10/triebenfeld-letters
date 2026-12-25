@@ -43,7 +43,7 @@ SETTLED = {
     '0073_a2': [(3, 'Testaments¬', 'Testaments-'), (10, '[Fürsten?]', 'Fürsten'), (16, 'Zinsen,', 'Zinsen;'),
                 (25, '2, daß', '2) daß')],
     '0074_a1': [(21, '[G?]Dankelman', 'GDankelman')],        # G and D joined; "G[raf]" is likely but not written
-    '0054_a2': [(40, '24[?]3', '[?]'), (42, '[Intraß?]. [Kalin?]. [Li?]', '[?]')],
+    '0054_a2': [(42, '[Intraß?]. [Kalin?]. [Li?]', '[?]')],
     '0056_a2': [(15, 'Prozeß', 'Proceß'), (20, 'zurückgezogen', 'zurükgezogen'), (30, '[Letztere?]', 'Letztere'),
                 (34, '9543[Bde?]41', '9543 Bde 41')],
     '0057_a1': [],
