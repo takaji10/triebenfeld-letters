@@ -12,7 +12,7 @@
 # belongs in the sentence, not in `kind:`. Reclassified 2026-11-14 (the editor:
 # Konin is a city): Konin, Opole, Legnica, Częstochowa, Głogów, Zielona Góra,
 # Mysłowice, Włocławek, Jena, Weimar, Bayreuth, Fürth, Memel (Klaipėda), from
-# town to city. Open: Ostrów, Neusatz (which place?), Teplitz and Emden (about
+# town to city. Open: Ostrów, Teplitz and Emden (about
 # 50,000: left as towns), Charlottenburg (now a district of Berlin).
 
 places:
@@ -1484,12 +1484,6 @@ places:
     german: Grüneberg
     kind: city
     match: Grüneberg\w*
-    tier: Established
-    variants: []
-  neusatz:
-    display: Neusatz
-    kind: town
-    match: Neusatz
     tier: Established
     variants: []
   strelitz:

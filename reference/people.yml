@@ -2184,6 +2184,13 @@ people:
     tier: "Externally confirmed"
     variants: []
     identity: "Joachim Murat, King of Naples, in the news from Vienna of 1815 (letters 11, 16, 277, 284, 287, 292; 'der Koch murat' in 292 is a gibe). Added 2026-12-25."
+  zur-hollen:
+    display: "Zur Hollen"
+    match: '[Zz]ur H[oö]llen'
+    only_in: [oe1bu9454-172, oe1bu9454-288]
+    tier: "Context-inferred"
+    variants: ["zur Höllen"]
+    identity: "Councillor of war in the chamber, concerned with the division of the Prince's Polish estates: 'der Departements Rath Kr. Rath zur Höllen' (letter 172, 1805) and 'der Krieges Rath Zur Hollen', who drew up the estimate with Blomberg (letter 288, 1815). Named in more than one document. Added 2026-12-25."
   ney:
     display: "Ney"
     match: '(?<![\wÀ-ÿ])Ney(?![\wÀ-ÿ])'
@@ -2922,12 +2929,12 @@ people:
     tier: "Context-inferred"
     variants: []
     identity: "A clerk living at the Wrąbczyn Voigtey, a secret friend of the lessee Floricke, who in 1804-05 tried to frighten off settlers (136, 191, 168), hired out the Voigtey's subjects to the townspeople of Zagórów (149), and later claimed for building works though, Triebenfeld said, he had never been in the Prince's service (47). Added 2026-10-04."
-  meyer-franz:
-    display: "Franz Meyer"
-    match: 'Franz\.?\s+Meyer'
+  meyer-justizkommissar:
+    display: "Meyer (commissioner of justice)"
+    match: '(?<=Komm: )Meyer'
     tier: "Text-confirmed"
     variants: []
-    identity: "A creditor in the list of Hohenlohe-Ingelfingen's debts (letter 303, no. 60). Added 2026-10-04."
+    identity: "A creditor in the list of Hohenlohe-Ingelfingen's debts (letter 303, no. 60: 'Justiz Komm: Meyer', read 'Franz. Meyer' until the scan check of 2026-12-25). Added 2026-10-04."
   # --- III. HA MdA, III. Nr. 12366, added 2026-10-04 --------------------------
   bernstorff:
     display: "Bernstorff"

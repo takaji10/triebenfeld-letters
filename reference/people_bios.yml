@@ -324,6 +324,9 @@ murat:
   life: "1767-1815"
   bio: French marshal, Napoleon's brother-in-law and King of Naples until 1815. In the spring of 1815 Peter Friedrich von Triebenfeld, the Prince's agent, reported from Vienna that Murat was arming and had pushed forward as far as Mantua, and at the end of May that he had received his wages.
   bio_de: Französischer Marschall, Schwager Napoleons und bis 1815 König von Neapel. Im Frühjahr 1815 meldete Peter Friedrich von Triebenfeld, der Agent des Fürsten, aus Wien, Murat rüste und sei bis Mantua vorgedrungen, und Ende Mai, er habe seinen Lohn erhalten.
+zur-hollen:
+  bio: "Councillor of war in the chamber that oversaw the division of the Prince's Polish estates among settlers. A letter of March 1805 blames him for inexcusable mistakes in his report on it. In 1815 Peter Friedrich von Triebenfeld, the Prince's agent, still wished to rely on the valuation he had drawn up with the district administrator von Blomberg."
+  bio_de: "Kriegsrat in der Kammer, die die Aufteilung der polnischen Güter des Fürsten an Siedler beaufsichtigte. Ein Schreiben vom März 1805 wirft ihm unverzeihliche Fehler in seinem Vortrag darüber vor. 1815 wollte sich Peter Friedrich von Triebenfeld, der Agent des Fürsten, noch auf den Überschlag stützen, den er mit dem Landrat von Blomberg angefertigt hatte."
 ney:
   life: "1769-1815"
   bio: Marshal of France, who went over to Napoleon in March 1815. Peter Friedrich von Triebenfeld, the Prince's agent, wrote from Vienna on 27 March that Ney too had turned rogue, and four days later that he had marched towards Switzerland with a strong corps.
@@ -928,9 +931,9 @@ meyer-hofrat:
 meyer-wrabczyn:
   bio: Friend of the lessee Floricke, living at the bailiff's house at Wrąbczyn. Triebenfeld said in 1804 and 1805 that he worked against him, frightening off settlers and hiring out the estate's peasants to the townspeople of Zagórów, and Meyer later claimed payment for building work.
   bio_de: Schreiber, Freund des Pächters Floricke, wohnhaft in der Vogtei in Wrąbczyn. Triebenfeld sagte 1804 und 1805, er arbeite gegen ihn, schrecke Siedler ab und vermiete die Untertanen des Gutes an die Bürger von Zagórów; später verlangte Meyer Bezahlung für Bauarbeiten.
-meyer-franz:
-  bio: Creditor of the Prince, listed among his debts about 1816.
-  bio_de: Gläubiger des Fürsten, um 1816 in der Liste seiner Schulden aufgeführt.
+meyer-justizkommissar:
+  bio: Commissioner of justice, entered without a sum among the creditors in the undated list of the Prince's debts.
+  bio_de: Justizkommissar, in der undatierten Liste der Schulden des Fürsten ohne Betrag unter den Gläubigern aufgeführt.
 bernstorff:
   life: "1769-1835"
   bio: Prussian minister of foreign affairs from 1818 to 1832. In 1819 the Russian envoy Alopeus sent him a report from Warsaw supporting Michalina Miączyńska's claim against Prussia, and Prussia's refusal was drafted in his name.
@@ -1335,8 +1338,8 @@ heym:
   bio: "Court councillor in State Chancellor Hardenberg's office at the Congress of Vienna. In 1815 Peter Friedrich von Triebenfeld, the Prince's agent, asked the Prince to have some cases of glass fetched from Prague for him and his colleagues Barbe and Philippsborn, in return for their help."
   bio_de: "Hofrat im Büro des Staatskanzlers Hardenberg auf dem Wiener Kongress. 1815 bat Peter Friedrich von Triebenfeld, der Agent des Fürsten, den Fürsten, für ihn und seine Kollegen Barbe und Philippsborn als Dank für ihre Hilfe einige Kisten Glas aus Prag holen zu lassen."
 philippsborn:
-  bio: "Councillor in State Chancellor Hardenberg's office at the Congress of Vienna. In 1815 he urged the King, over a claim of the Landgrave of Hesse for 300,000 Reichsthaler, to value his own subjects above foreigners."
-  bio_de: "Rat im Büro des Staatskanzlers Hardenberg auf dem Wiener Kongress. 1815 trug er dem König wegen einer Forderung des Landgrafen von Hessen über 300.000 Reichstaler vor, er müsse seine Untertanen höher schätzen als Fremde."
+  bio: "Councillor in State Chancellor Hardenberg's office at the Congress of Vienna. In 1815 he urged the King, over a claim of the Landgrave of Hesse for 300,000 gulden, to protect his own subjects before foreigners."
+  bio_de: "Rat im Büro des Staatskanzlers Hardenberg auf dem Wiener Kongress. 1815 trug er dem König wegen einer Forderung des Landgrafen von Hessen über 300.000 Gulden vor, er müsse eher seine Untertanen schützen als Fremde."
 klewitz:
   bio: "Prussian official in Berlin concerned with South Prussia. In 1805 the consent to divide the Prince's Polish estates among settlers depended partly on him, and in September he was sent to South Prussia to collect grain for the army."
   bio_de: "Preußischer Beamter in Berlin, der mit Südpreußen befasst war. 1805 hing die Genehmigung, die polnischen Güter des Fürsten an Siedler aufzuteilen, auch von ihm ab, und im September wurde er nach Südpreußen geschickt, um Getreide für das Heer aufzubringen."

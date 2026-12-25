@@ -7371,6 +7371,18 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
 - **"Anweisung" blocks a page until it is confirmed** (it is easily misread as "Abweisung"): look at the word on
   the scan, then put it under `flagged:` in the letter's `doc<N>.yml`.
 
+## Scan check of Oe 1 Bü 9454, letters 290 to 303 (2026-12-25)
+
+- **A table of settled readings is copied, not retyped.** Typing the corrections of this batch from the settled list into the
+  rows file brought in readings nobody had settled ("Rubrechtschen", "Summa", "Henneberg") and left out five. They were
+  found by comparing the applied rows with the list, one by one, and the batch was undone and applied again. Write the rows
+  file while settling, page by page; if a list must be copied, compare the two before `--write`.
+- **A register is added up page by page** against the clerk's running totals: it decides a doubtful figure, and it shows
+  where the clerk miscounted. A figure plainly written stays as written, whatever his total says; the notes give the difference.
+- **A misread word can be a place of the register** ("Neusatz", placed in Serbia, was Neusalz). When the last text that names a place is
+  corrected, take the entry out of `places.yml`, `place_coords.yml` and `place_tiers.yml`.
+- In Triebenfeld's hand "ck" at the end of a word looks like "d", and "Ruß." like "Vert".
+
 ## Scan check of Oe 1 Bü 9454, letters 280 to 289 (2026-12-25)
 
 - **Write a batch's corrections as a plain table** (`line|old|new`), with `s` for the long s: `rows_281.py` matches either

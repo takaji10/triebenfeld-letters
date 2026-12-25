@@ -1,0 +1,894 @@
+# Oe 1 Bü 9454, letter 303: the English, corrected in the working session on 2026-12-25 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 1
+  en: |-
+    ,Extract from the Princely Hohenlohe Liquidation Protocols,Gold,,,Courant,,
+    ,Capital Claims,Rthl,g,d,Rthl,g,d
+    1,The former kitchen master Kuch,100,,,"5,050",,
+    2,Privy Councillor Strahlin at Wallerstein,,,,"2,666",16,
+    3,the von Sobottendorff heirs.,,,,"44,200",,
+    4,the Countess Hoym née von Tauenzien,,,,"5,000",,
+    5,Mr von Feannert[uncertain],,,,200,,
+    6,Mr von Czarnetzki,,,,400,,
+    7,The saddler Gleisberger at Potsdam,,,,64,,
+    8,Mr von Bornstädt,,,,"5,000",,
+    9,The locksmith Plass,,,,"2,370",,
+    10,The joiner Schick,,,,"3,400",,
+    11,Mr von Kluge,,,,"3,000",,
+    12,Franz Apfelfeld at Ujazd,,,,310,,
+    13,The former table-setter Deuser,,,,200,,
+    14,The head forester Krippendorff,,,,"3,700",,
+    15,Jung at Benshausen,"3,635",,,,,
+    16,Lombardini +,,,,,,
+  names:
+  - de: Fürstlich Hohenloheschen
+    en: Princely Hohenlohe
+    kind: other
+  - de: Kuch
+    en: Kuch
+    kind: person
+  - de: Strahlin
+    en: Strahlin
+    kind: person
+  - de: Wallerstein
+    en: Wallerstein
+    kind: place
+  - de: v Sobottendorffischen
+    en: von Sobottendorff
+    kind: person
+  - de: Hoym
+    en: Hoym
+    kind: person
+  - de: v Tauenzien
+    en: von Tauenzien
+    kind: person
+  - de: v. Feannert[?]
+    en: von Feannert
+    kind: person
+  - de: v. Czarnetzki
+    en: von Czarnetzki
+    kind: person
+  - de: Gleisberger
+    en: Gleisberger
+    kind: person
+  - de: Potsdam
+    en: Potsdam
+    kind: place
+  - de: v. Bornstädt
+    en: von Bornstädt
+    kind: person
+  - de: Plass
+    en: Plass
+    kind: person
+  - de: Schick
+    en: Schick
+    kind: person
+  - de: v. Kluge
+    en: von Kluge
+    kind: person
+  - de: Franz Apfelfeld
+    en: Franz Apfelfeld
+    kind: person
+  - de: Ujest
+    en: Ujazd
+    kind: place
+  - de: Deuser
+    en: Deuser
+    kind: person
+  - de: Krippendorff
+    en: Krippendorff
+    kind: person
+  - de: Jung
+    en: Jung
+    kind: person
+  - de: Benshausen
+    en: Benshausen
+    kind: place
+  - de: Lombardini
+    en: Lombardini
+    kind: person
+  numbers:
+  - '100'
+  - 5,050
+  - 2,666
+  - '16'
+  - 44,200
+  - 5,000
+  - '200'
+  - '400'
+  - '64'
+  - 5,000
+  - 2,370
+  - 3,400
+  - 3,000
+  - '310'
+  - '200'
+  - 3,700
+  - 3,635
+- page: 2
+  confidence: medium
+  marker_count: 0
+  en: |-
+    17,The Jewess Golde in Wrocław,,,,"6,000",,
+    18,the innkeeper Kober in Ansbach,,,,319,12,
+    19,Mrs Bernhardi the mining councillor's wife in Wrocław,,,,,,
+    20,Heirs of Loebel Joseph Levin,,,,"13,275",,
+    21,Countess von Lichtenau,250,,,,,
+    22,Mrs Charlotte von Triebenfeld,,,,"112,000",,
+    23,Court Councillor Hahn,,,,,,
+    24,Housekeeper Hoffmann,,,,,,
+    25,Traube & Schlesinger at Ujazd.,,,,"2,978",18,
+    26,Goldstücker,,,,"170,000",,
+    27,The tinsmith Schweighoffer's widow,,,,90,,
+    28,Joh. Eleon: Pedell at Karlsruhe,,,,"4,000",,
+    29,Count von Pückler,,,,,,
+    30,The butcher Pilitzer at Sławięcice,,,,"1,188",13,
+    31,Mr von Delitz,,,,300,,
+    32,Mendel's widow at Frankfurt am Main,,,,483,12,
+    33,Burghard's widow at Erfurt,,,,,,
+    34,The surgeon Sternitzky,,,,222,21,6
+    35,Dörr's widow at Griesbach.,,,,342,20,
+  names:
+  - de: Golde
+    en: Golde
+    kind: person
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Kober
+    en: Kober
+    kind: person
+  - de: Ansbach
+    en: Ansbach
+    kind: place
+  - de: Bernhardi
+    en: Bernhardi
+    kind: person
+  - de: Loebel Joseph Levin
+    en: Loebel Joseph Levin
+    kind: person
+  - de: von Lichtenau
+    en: von Lichtenau
+    kind: person
+  - de: Charlotte von Triebenfeld
+    en: Charlotte von Triebenfeld
+    kind: person
+  - de: Hahn
+    en: Hahn
+    kind: person
+  - de: Hoffmann
+    en: Hoffmann
+    kind: person
+  - de: Traube & Schlesinger
+    en: Traube & Schlesinger
+    kind: other
+  - de: Ujest
+    en: Ujazd
+    kind: place
+  - de: Goldstücker
+    en: Goldstücker
+    kind: person
+  - de: Schweighoffers
+    en: Schweighoffer
+    kind: person
+  - de: 'Joh. Eleon: Pedell'
+    en: 'Joh. Eleon: Pedell'
+    kind: person
+  - de: Carlsruhe
+    en: Carlsruhe
+    kind: place
+  - de: v. Pückler
+    en: von Pückler
+    kind: person
+  - de: Pilitzer
+    en: Pilitzer
+    kind: person
+  - de: Schlawenschitz
+    en: Sławięcice
+    kind: place
+  - de: von Delitz
+    en: von Delitz
+    kind: person
+  - de: Mendels
+    en: Mendel
+    kind: person
+  - de: Frankfurt a.m.
+    en: Frankfurt am Main
+    kind: place
+  - de: Burghards
+    en: Burghard
+    kind: person
+  - de: Erfurt
+    en: Erfurt
+    kind: place
+  - de: Sternitzky
+    en: Sternitzky
+    kind: person
+  - de: Dörrs
+    en: Dörr
+    kind: person
+  - de: Griesbach
+    en: Griesbach
+    kind: place
+  numbers:
+  - 6,000
+  - '319'
+  - '12'
+  - 13,275
+  - '250'
+  - 112,000
+  - 2,978
+  - '18'
+  - 170,000
+  - '90'
+  - 4,000
+  - 1,188
+  - '13'
+  - '300'
+  - '483'
+  - '12'
+  - '222'
+  - '21'
+  - '6'
+  - '342'
+  - '20'
+- page: 3
+  confidence: medium
+  marker_count: 0
+  en: |-
+    36,The former valet Günther,,,,"1,342",,
+    37,Parson at Sławięcice,,,,300,,
+    38,Schoen at Jacobswalde,,,,800,,
+    39,Lieutenant Ludwig at Wrocław,,,,"11,200",,
+    40,Forester Palemba's widow,,,,"1,114",6,10
+    41,Maxiliane von Holly at Munster,,,,300,,
+    42,The merchant Giesche at Wrocław,,,,850,,
+    43,The merchant Focke,"10,000",,,,,
+    44,Abraham Hirsch Schweizer,,,,400,,
+    45,Confectioner Krause at Szczytniki,,,,142,18,11
+    46,Chief bailiff Koenig,,,,"3,000",,
+    47,Baker Gluttmann,,,,"2,103",13,9
+    48,The butcher Schumann,,,,"8,966",4,11
+    49,Werner & Co.,,,,"1,983",,
+    50,Loebel Fraenkel,,,,"4,000",,
+    51,Chief bailiff Koehler,,,,"1,327",2,
+    52,Freihaber's minor children,,,,"1,222",20,11
+    53,Court agent Heimann,,,,"8,000",,
+    54,Mr Carl von Stössel,,,,"191,000",,
+  names:
+  - de: Günther
+    en: Günther
+    kind: person
+  - de: Schlawenschitz
+    en: Sławięcice
+    kind: place
+  - de: Schoen
+    en: Schoen
+    kind: person
+  - de: Jacobswalde
+    en: Jacobswalde
+    kind: place
+  - de: Ludwig
+    en: Ludwig
+    kind: person
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Palemba
+    en: Palemba
+    kind: person
+  - de: Maxiliane von Holly
+    en: Maxiliane von Holly
+    kind: person
+  - de: Munster
+    en: Munster
+    kind: place
+  - de: Giesche
+    en: Giesche
+    kind: person
+  - de: Focke
+    en: Focke
+    kind: person
+  - de: Abraham Hirsch Schweizer
+    en: Abraham Hirsch Schweizer
+    kind: person
+  - de: Krause
+    en: Krause
+    kind: person
+  - de: Scheitnich
+    en: Szczytniki
+    kind: place
+  - de: Koenig
+    en: Koenig
+    kind: person
+  - de: Gluttmann
+    en: Gluttmann
+    kind: person
+  - de: Schumann
+    en: Schumann
+    kind: person
+  - de: Werner & Comp
+    en: Werner & Co.
+    kind: other
+  - de: Loebel Fraenkel
+    en: Loebel Fraenkel
+    kind: person
+  - de: Koehler
+    en: Koehler
+    kind: person
+  - de: Freihabers
+    en: Freihaber
+    kind: person
+  - de: Heimann
+    en: Heimann
+    kind: person
+  - de: Carl v Stoessel
+    en: Carl von Stössel
+    kind: person
+  numbers:
+  - 1,342
+  - '300'
+  - '800'
+  - 11,200
+  - 1,114
+  - '6'
+  - '10'
+  - '300'
+  - '850'
+  - 10,000
+  - '400'
+  - '142'
+  - '18'
+  - '11'
+  - 3,000
+  - 2,103
+  - '13'
+  - '9'
+  - 8,966
+  - '4'
+  - '11'
+  - 1,983
+  - 4,000
+  - 1,327
+  - '2'
+  - 1,222
+  - '20'
+  - '11'
+  - 8,000
+  - 191,000
+- page: 4
+  confidence: medium
+  marker_count: 0
+  en: |-
+    55,Mr Sigismund von Stössel,,,,100,,
+    56,K. R. Mützel,,,,650,,
+    57,Major von Sak,,,,500,,
+    58,von Zerboni,,,,"1,000",,
+    59,Lieutenant Gab,,,,500,,
+    60,Commissioner of Justice Meyer,,,,,,
+    61,the widow Brosemann,,,,300,,
+    62,to J. Kr. R. Brassert,,,,,,
+    63,the merchant Schmidt's heirs.,,,,"15,500",,
+    64,Uber,,,,449,,
+    65,Major von Münchow,,,,600,,
+    66,The widowed Mrs Brehmer the colonel's wife.,,,,"5,000",,
+    67,the gardener Nickel,,,,341,19,
+    68,the upholsterer Elsner's heirs,,,,834,10,
+    69,the saddler Hennig,,,,671,20,6
+    70,to the curator of Sigismund von Stössel,,,,"169,400",,
+    71,Councillor of Justice Panz for Zerboni,,,,"4,974",,
+  names:
+  - de: Sigismund v Stoessel
+    en: Sigismund von Stössel
+    kind: person
+  - de: K. R. Mützel
+    en: K. R. Mützel
+    kind: person
+  - de: v. Sak
+    en: von Sak
+    kind: person
+  - de: v. Zerboni
+    en: von Zerboni
+    kind: person
+  - de: Gab
+    en: Gab
+    kind: person
+  - de: Meyer
+    en: Meyer
+    kind: person
+  - de: Brosemann
+    en: Brosemann
+    kind: person
+  - de: Brassert
+    en: Brassert
+    kind: person
+  - de: Schmidts
+    en: Schmidt
+    kind: person
+  - de: Uber
+    en: Uber
+    kind: person
+  - de: von Münchow
+    en: von Münchow
+    kind: person
+  - de: Brehmer
+    en: Brehmer
+    kind: person
+  - de: Nickel
+    en: Nickel
+    kind: person
+  - de: Elsnerschen
+    en: Elsner
+    kind: person
+  - de: Hennig
+    en: Hennig
+    kind: person
+  - de: Sigism. v Stoesselschen
+    en: Sigismund von Stössel
+    kind: person
+  - de: Panz
+    en: Panz
+    kind: person
+  - de: Zerboni
+    en: Zerboni
+    kind: person
+  numbers:
+  - '100'
+  - '650'
+  - '500'
+  - 1,000
+  - '500'
+  - '300'
+  - 15,500
+  - '449'
+  - '600'
+  - 5,000
+  - '341'
+  - '19'
+  - '834'
+  - '10'
+  - '671'
+  - '20'
+  - '6'
+  - 169,400
+  - 4,974
+- page: 5
+  confidence: medium
+  marker_count: 0
+  en: |-
+    72,To the merchant Schlipalius,,,,"22,808",,
+    73,Banker Frank,,,,"4,079",11,
+    74,Abraham Hirschel,,,,"5,079",16,
+    75,the Zinger heirs.,,,,"4,000",,
+    76,to the potter Bettner,,,,342,5,7
+    77,The von Köckritz heirs,,,,"50,000",,
+    78,the Gottheimer brothers,,,,"16,237",2,6
+    79,Meyer Herz Cohn,,,,"1,200",,
+    80,Valentin Jung at Benzhausen.,,,,,,
+    81,The merchant Lampe's bankrupt estate,,,,"7,066",10,6
+    82,the Treasury,,,,"35,000",,
+    83,The merchant Barnheim at Berlin,,,,"76,791",,
+    84,the Eichter minor children,,,,864,16,
+    85,to the Councillor of Justice Müller,,,,10,16,2
+    86,Councillor of Justice Münczer,75,,,50,,
+    87,The merchant Weinhold,,,,291,8,
+    88,the widowed merchant's wife Adolph,,,,333,8,
+  names:
+  - de: Schlipalius
+    en: Schlipalius
+    kind: person
+  - de: Frank
+    en: Frank
+    kind: person
+  - de: Abraham Hirschel
+    en: Abraham Hirschel
+    kind: person
+  - de: Zingerschen
+    en: Zinger
+    kind: person
+  - de: Bettner
+    en: Bettner
+    kind: person
+  - de: v Köckritzschen
+    en: von Köckritz
+    kind: person
+  - de: Gottheimer
+    en: Gottheimer
+    kind: person
+  - de: Meyer Herz Cohn
+    en: Meyer Herz Cohn
+    kind: person
+  - de: Valentin Jung
+    en: Valentin Jung
+    kind: person
+  - de: Benzhausen
+    en: Benzhausen
+    kind: place
+  - de: Lampe
+    en: Lampe
+    kind: person
+  - de: Barnheim
+    en: Barnheim
+    kind: person
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Eichterschen
+    en: Eichter
+    kind: person
+  - de: Müller
+    en: Müller
+    kind: person
+  - de: Münczer
+    en: Münczer
+    kind: person
+  - de: Weinhold
+    en: Weinhold
+    kind: person
+  - de: Adolph
+    en: Adolph
+    kind: person
+  numbers:
+  - 22,808
+  - 4,079
+  - '11'
+  - 5,079
+  - '16'
+  - 4,000
+  - '342'
+  - '5'
+  - '7'
+  - 50,000
+  - 16,237
+  - '2'
+  - '6'
+  - 1,200
+  - 7,066
+  - '10'
+  - '6'
+  - 35,000
+  - 76,791
+  - '864'
+  - '16'
+  - '10'
+  - '16'
+  - '2'
+  - '75'
+  - '50'
+  - '291'
+  - '8'
+  - '333'
+  - '8'
+- page: 6
+  confidence: medium
+  marker_count: 0
+  en: |-
+    89,the merchant gold and silver manufactory at Wrocław,,,,"1,188",7,
+    90,To the Councillor of Justice Dziuba,,,,593,,
+    91,the Mendel Oettinger estate,,,,"1,800",,
+    92,the widowed chancellor of the foundation Homuth,,,,"1,000",,
+    93,To the caretaker Tauk,,,,"1,794",17,8
+    94,Privy Councillor Strehn,,,,"2,666",16,
+    95,the President Seidlitz heirs,,,,"30,000",,
+    96,to the banker Lazarus Schlesinger at Frankfurt am Main,,,,"2,000",,
+    97,Justiciary Witinsky,,,,764,,
+    98,The Jew Mattersdorff,,,,600,,
+    99,The von der Breling trading house at Dresden,,,,"10,000",,
+    100,Bookshop W. G. Korn,,,,"1,071",21,3
+    101,The merchant Bauditz at Frankfurt an der Oder,,,,"6,000",,
+    102,Trader Zadik,,,,"8,250",,
+    103,to the Mr R. Prubrecht heirs.,,,,"9,400",,
+  names:
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Dziuba
+    en: Dziuba
+    kind: person
+  - de: Mendel Oettingerschen
+    en: Mendel Oettinger
+    kind: person
+  - de: Homuth
+    en: Homuth
+    kind: person
+  - de: Tauk
+    en: Tauk
+    kind: person
+  - de: Strehn
+    en: Strehn
+    kind: person
+  - de: Seidlitzschen
+    en: Seidlitz
+    kind: person
+  - de: Lazarus Schlesinger
+    en: Lazarus Schlesinger
+    kind: person
+  - de: Frankfurt a/M.
+    en: Frankfurt am Main
+    kind: place
+  - de: Witinsky
+    en: Witinsky
+    kind: person
+  - de: Mattersdorff
+    en: Mattersdorff
+    kind: person
+  - de: v d Brelingschen
+    en: von der Breling
+    kind: person
+  - de: Dresden
+    en: Dresden
+    kind: place
+  - de: W. G. Korn
+    en: W. G. Korn
+    kind: other
+  - de: Bauditz
+    en: Bauditz
+    kind: person
+  - de: Frankfurth a/O.
+    en: Frankfurt an der Oder
+    kind: place
+  - de: Zadik
+    en: Zadik
+    kind: person
+  - de: Mr. R. Prubrechtschen
+    en: Mr R. Prubrecht
+    kind: person
+  numbers:
+  - 1,188
+  - '7'
+  - '593'
+  - 1,800
+  - 1,000
+  - 1,794
+  - '17'
+  - '8'
+  - 2,666
+  - '16'
+  - 30,000
+  - 2,000
+  - '764'
+  - '600'
+  - 19,000
+  - 1,071
+  - '21'
+  - '3'
+  - 6,000
+  - 8,250
+  - 9,400
+- page: 7
+  confidence: medium
+  marker_count: 0
+  en: |-
+    104,to the banker Meyer Bernhard Frankfurt an der Oder,,,,"12,000",,
+    105,Mr von Rothkirch,,,,"10,000",,
+    106,Innkeeper Hein at Wrocław,,,,"165,000",,
+    107,the Count Schlabrendorff heirs,,,,"37,000",,
+    108,to the tailor Diet at Brzeg,,,,"1,000",,
+    109,to the tailor Binek,,,,"4,500",,
+    110,The von Zimetzky heirs.,,,,"12,000",,
+    111,the executors of the will of Dr Schindler,,,,693,8,
+    112,Dr Michaelis at Wrocław,,,,"5,000",,
+    113,Banker Ottenſoser,.,,,601,9,
+    114,Johann Hoffmann.,,,,"2,000",,
+    115,Baron von Hénneberg,,,,"1,354",,
+    116,The merchant Koppan at Wrocław,,,,"80,000",,
+    117,Estate owner Schindler.,,,,"1,000",,
+    118,the trading house Maper and Scholtz,"3,464",,,,,
+  names:
+  - de: Meyer Bernhard
+    en: Meyer Bernhard
+    kind: person
+  - de: Frankfurth a/od.
+    en: Frankfurt an der Oder
+    kind: place
+  - de: v Rothkirch
+    en: von Rothkirch
+    kind: person
+  - de: Hein
+    en: Hein
+    kind: person
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Schlabrendorffschen
+    en: Schlabrendorff
+    kind: person
+  - de: Diet
+    en: Diet
+    kind: person
+  - de: Brieg
+    en: Brzeg
+    kind: place
+  - de: Binek
+    en: Binek
+    kind: person
+  - de: v. Zimetzkyschen
+    en: von Zimetzky
+    kind: person
+  - de: Schindlerschen
+    en: Schindler
+    kind: person
+  - de: Michaelis
+    en: Michaelis
+    kind: person
+  - de: Ottenſoser
+    en: Ottenſoser
+    kind: person
+  - de: Johann Hoffmann
+    en: Johann Hoffmann
+    kind: person
+  - de: v Hénneberg
+    en: von Hénneberg
+    kind: person
+  - de: Koppan
+    en: Koppan
+    kind: person
+  - de: Schindler
+    en: Schindler
+    kind: person
+  - de: Maper und Scholtz
+    en: Maper and Scholtz
+    kind: other
+  numbers:
+  - 12,000
+  - 10,000
+  - 165,000
+  - 35,000
+  - 1,000
+  - 4,500
+  - 12,000
+  - '693'
+  - '8'
+  - 5,000
+  - '601'
+  - '9'
+  - 2,000
+  - 1,354
+  - 80,000
+  - 1,000
+  - 3,464
+- page: 8
+  confidence: medium
+  marker_count: 0
+  en: |-
+    119,To Major Friedr: von Koopf,,,,"15,000",,
+    120,Master carpenter Krause,,,,629,21,9
+    121,Banker Kohn,,,,"2,000",,
+    122,the Baron von Lans heirs,,,,,,
+    123,the merchant Benthan,350,,,,,
+    124,Weigel and Son,,,,"2,510",,
+    125,Mendel Panofska guardianship,,,,"1,000",,
+    126,von Richthoff heirs,,,,,,
+    127,The merchant Molinari,,,,"5,199",10,
+    128,Forester Nerlich,,,,335,,
+    129,Glazier Friedrich,,,,119,2,
+    130,Tailor Siebert,,,,155,18,
+  names:
+  - de: 'Friedr: v. Koopf'
+    en: 'Friedr: von Koopf'
+    kind: person
+  - de: Krause
+    en: Krause
+    kind: person
+  - de: Kohn
+    en: Kohn
+    kind: person
+  - de: Frhr v. Lanschen
+    en: Baron von Lans
+    kind: person
+  - de: Benthan
+    en: Benthan
+    kind: person
+  - de: Weigel und Sohn
+    en: Weigel and Son
+    kind: other
+  - de: Mendel Panofskaschen
+    en: Mendel Panofska
+    kind: person
+  - de: v. Richthoffschen
+    en: von Richthoff
+    kind: person
+  - de: Molinari
+    en: Molinari
+    kind: person
+  - de: Nerlich
+    en: Nerlich
+    kind: person
+  - de: Friedrich
+    en: Friedrich
+    kind: person
+  - de: Siebert
+    en: Siebert
+    kind: person
+  numbers:
+  - 15,000
+  - '629'
+  - '21'
+  - '9'
+  - 2,000
+  - '350'
+  - 2,510
+  - 1,000
+  - 5,199
+  - '10'
+  - '335'
+  - '119'
+  - '2'
+  - '155'
+  - '18'
+- page: 9
+  confidence: medium
+  marker_count: 0
+  en: |-
+    131,To the smith Gümmler,,,,"1,108",,
+    132,to the master carpenter Linne's heirs,,,,"1,625",2,4
+    133,to the tinsmith Fürst,,,,339,22,
+    134,to the Baron von Eichendorff,,,,"3,333",,
+    135,to the fees fund of the Higher Provincial Court,,,,"1,140",2,
+    136,to Moses Rawitscher,,,,"1,200",,
+    137,to the widow Müller,,,,97,,
+    138,to the chief postal director Scheffler,,,,"1,526",7,10
+    139,To the widow Lordemann,,,,,,
+    140,married woman Herzog,,,,,,
+    141,The glazier Stark,,,,,,
+    142,the trading house Ziepult & Son,,,,,,
+    ,Total,"17,874",,,"1,414,377",7,11
+  names:
+  - de: Gümmler
+    en: Gümmler
+    kind: person
+  - de: Linneschen
+    en: Linne
+    kind: person
+  - de: Fürst
+    en: Fürst
+    kind: person
+  - de: von Eichendorff
+    en: von Eichendorff
+    kind: person
+  - de: Rawitscher
+    en: Rawitscher
+    kind: person
+  - de: Moses Rawitscher
+    en: Moses Rawitscher
+    kind: person
+  - de: Müller
+    en: Müller
+    kind: person
+  - de: Scheffler
+    en: Scheffler
+    kind: person
+  - de: Lordemann
+    en: Lordemann
+    kind: person
+  - de: Herzog
+    en: Herzog
+    kind: person
+  - de: Stark
+    en: Stark
+    kind: person
+  - de: Ziepult & Sohn
+    en: Ziepult & Son
+    kind: other
+  numbers:
+  - 1,108
+  - 1,625
+  - '2'
+  - '4'
+  - '339'
+  - '22'
+  - 3,333
+  - 1,140
+  - '2'
+  - 1,200
+  - '97'
+  - 1,526
+  - '7'
+  - '10'
+  - 17,874
+  - 1,414,377
+  - '7'
+  - '11'

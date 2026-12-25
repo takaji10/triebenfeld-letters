@@ -7,7 +7,7 @@ segments:
 
     1,The former kitchen master Kuch,100,,,"5,050",,
 
-    2,Privy Councillor Strahlen at Wallerstein,,,,"2,666",16,
+    2,Privy Councillor Strahlin at Wallerstein,,,,"2,666",16,
 
     3,the von Sobottendorff heirs.,,,,"44,200",,
 
@@ -21,7 +21,7 @@ segments:
 
     8,Mr von Bornstädt,,,,"5,000",,
 
-    9,The locksmith Rass,,,,"2,370",,
+    9,The locksmith Plass,,,,"2,370",,
 
     10,The joiner Schick,,,,"3,400",,
 
@@ -43,8 +43,8 @@ segments:
   - de: Kuch
     en: Kuch
     kind: person
-  - de: Strahlen
-    en: Strahlen
+  - de: Strahlin
+    en: Strahlin
     kind: person
   - de: Wallerstein
     en: Wallerstein
@@ -73,8 +73,8 @@ segments:
   - de: v. Bornstädt
     en: von Bornstädt
     kind: person
-  - de: Rass
-    en: Rass
+  - de: Plass
+    en: Plass
     kind: person
   - de: Schick
     en: Schick
@@ -133,7 +133,7 @@ segments:
 
     <tbody><tr><td class="no">1</td><td class="name">The former kitchen master Kuch</td><td class="num">100</td><td
     class="num"></td><td class="num"></td><td class="num">5,050</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">2</td><td class="name">Privy Councillor Strahlen at Wallerstein</td><td class="num"></td><td
+    class="no">2</td><td class="name">Privy Councillor Strahlin at Wallerstein</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">2,666</td><td class="num">16</td><td class="num"></td></tr><tr><td
     class="no">3</td><td class="name">the von Sobottendorff heirs.</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">44,200</td><td class="num"></td><td class="num"></td></tr><tr><td
@@ -147,7 +147,7 @@ segments:
     class="num">64</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">8</td><td class="name">Mr
     von Bornstädt</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">5,000</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">9</td><td class="name">The locksmith
-    Rass</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">2,370</td><td
+    Plass</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">2,370</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">10</td><td class="name">The joiner Schick</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">3,400</td><td class="num"></td><td
     class="num"></td></tr><tr><td class="no">11</td><td class="name">Mr von Kluge</td><td class="num"></td><td
@@ -167,11 +167,11 @@ segments:
 - page: 2
   en: '17,The Jewess Golde in Wrocław,,,,"6,000",,
 
-    18,the innkeeper Köber in Ansbach,,,,319,12,
+    18,the innkeeper Kober in Ansbach,,,,319,12,
 
     19,Mrs Bernhardi the mining councillor''s wife in Wrocław,,,,,,
 
-    20,Heirs of Label Joseph Levin,,,,"13,275",,
+    20,Heirs of Loebel Joseph Levin,,,,"13,275",,
 
     21,Countess von Lichtenau,250,,,,,
 
@@ -181,17 +181,17 @@ segments:
 
     24,Housekeeper Hoffmann,,,,,,
 
-    25,Fraube & Schlesinger at Ujazd.,,,,"2,978",18,
+    25,Traube & Schlesinger at Ujazd.,,,,"2,978",18,
 
     26,Goldstücker,,,,"170,000",,
 
-    27,The tinsmith Schweizhoffer''s widow,,,,90,,
+    27,The tinsmith Schweighoffer''s widow,,,,90,,
 
     28,Joh. Eleon: Pedell at Karlsruhe,,,,"4,000",,
 
     29,Count von Pückler,,,,,,
 
-    30,The butcher Rilitzer at Sławięcice,,,,"1,188",13,
+    30,The butcher Pilitzer at Sławięcice,,,,"1,188",13,
 
     31,Mr von Delitz,,,,300,,
 
@@ -201,7 +201,7 @@ segments:
 
     34,The surgeon Sternitzky,,,,222,21,6
 
-    35,Dorr''s widow at Griesbach.,,,,342,20,'
+    35,Dörr''s widow at Griesbach.,,,,342,20,'
   names:
   - de: Golde
     en: Golde
@@ -209,8 +209,8 @@ segments:
   - de: Breslau
     en: Wrocław
     kind: place
-  - de: Köber
-    en: Köber
+  - de: Kober
+    en: Kober
     kind: person
   - de: Ansbach
     en: Ansbach
@@ -218,8 +218,8 @@ segments:
   - de: Bernhardi
     en: Bernhardi
     kind: person
-  - de: Label Joseph Levin
-    en: Label Joseph Levin
+  - de: Loebel Joseph Levin
+    en: Loebel Joseph Levin
     kind: person
   - de: von Lichtenau
     en: von Lichtenau
@@ -233,8 +233,8 @@ segments:
   - de: Hoffmann
     en: Hoffmann
     kind: person
-  - de: Fraube & Schlesinger
-    en: Fraube & Schlesinger
+  - de: Traube & Schlesinger
+    en: Traube & Schlesinger
     kind: other
   - de: Ujest
     en: Ujazd
@@ -242,8 +242,8 @@ segments:
   - de: Goldstücker
     en: Goldstücker
     kind: person
-  - de: Schweizhoffers
-    en: Schweizhoffer
+  - de: Schweighoffers
+    en: Schweighoffer
     kind: person
   - de: 'Joh. Eleon: Pedell'
     en: 'Joh. Eleon: Pedell'
@@ -254,8 +254,8 @@ segments:
   - de: v. Pückler
     en: von Pückler
     kind: person
-  - de: Rilitzer
-    en: Rilitzer
+  - de: Pilitzer
+    en: Pilitzer
     kind: person
   - de: Schlawenschitz
     en: Sławięcice
@@ -278,8 +278,8 @@ segments:
   - de: Sternitzky
     en: Sternitzky
     kind: person
-  - de: Dorrs
-    en: Dorr
+  - de: Dörrs
+    en: Dörr
     kind: person
   - de: Griesbach
     en: Griesbach
@@ -316,11 +316,11 @@ segments:
 
     <tbody><tr><td class="no">17</td><td class="name">The Jewess Golde in Wrocław</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">6,000</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">18</td><td class="name">the innkeeper Köber in Ansbach</td><td class="num"></td><td class="num"></td><td
+    class="no">18</td><td class="name">the innkeeper Kober in Ansbach</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">319</td><td class="num">12</td><td class="num"></td></tr><tr><td
     class="no">19</td><td class="name">Mrs Bernhardi the mining councillor&#x27;s wife in Wrocław</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td
-    class="num"></td></tr><tr><td class="no">20</td><td class="name">Heirs of Label Joseph Levin</td><td
+    class="num"></td></tr><tr><td class="no">20</td><td class="name">Heirs of Loebel Joseph Levin</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">13,275</td><td class="num"></td><td
     class="num"></td></tr><tr><td class="no">21</td><td class="name">Countess von Lichtenau</td><td class="num">250</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td
@@ -329,18 +329,18 @@ segments:
     class="no">23</td><td class="name">Court Councillor Hahn</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">24</td><td
     class="name">Housekeeper Hoffmann</td><td class="num"></td><td class="num"></td><td class="num"></td><td
-    class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">25</td><td class="name">Fraube
+    class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">25</td><td class="name">Traube
     &amp; Schlesinger at Ujazd.</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">2,978</td><td class="num">18</td><td class="num"></td></tr><tr><td class="no">26</td><td
     class="name">Goldstücker</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">170,000</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">27</td><td class="name">The tinsmith
-    Schweizhoffer&#x27;s widow</td><td class="num"></td><td class="num"></td><td class="num"></td><td
+    Schweighoffer&#x27;s widow</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">90</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">28</td><td class="name">Joh.
     Eleon: Pedell at Karlsruhe</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">4,000</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">29</td><td
     class="name">Count von Pückler</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">30</td><td class="name">The
-    butcher Rilitzer at Sławięcice</td><td class="num"></td><td class="num"></td><td class="num"></td><td
+    butcher Pilitzer at Sławięcice</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">1,188</td><td class="num">13</td><td class="num"></td></tr><tr><td class="no">31</td><td
     class="name">Mr von Delitz</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">300</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">32</td><td class="name">Mendel&#x27;s
@@ -349,7 +349,7 @@ segments:
     class="name">Burghard&#x27;s widow at Erfurt</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">34</td><td class="name">The
     surgeon Sternitzky</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">222</td><td
-    class="num">21</td><td class="num">6</td></tr><tr><td class="no">35</td><td class="name">Dorr&#x27;s
+    class="num">21</td><td class="num">6</td></tr><tr><td class="no">35</td><td class="name">Dörr&#x27;s
     widow at Griesbach.</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">342</td><td
     class="num">20</td><td class="num"></td></tr></tbody>
 
@@ -365,7 +365,7 @@ segments:
 
     40,Forester Palemba''s widow,,,,"1,114",6,10
 
-    41,Maxiliano von Holly at Munster,,,,300,,
+    41,Maxiliane von Holly at Munster,,,,300,,
 
     42,The merchant Giesche at Wrocław,,,,850,,
 
@@ -377,7 +377,7 @@ segments:
 
     46,Chief bailiff Koenig,,,,"3,000",,
 
-    47,Barter Gluttmann,,,,"2,103",13,9
+    47,Baker Gluttmann,,,,"2,103",13,9
 
     48,The butcher Schumann,,,,"8,966",4,11
 
@@ -389,7 +389,7 @@ segments:
 
     52,Freihaber''s minor children,,,,"1,222",20,11
 
-    53,Court agent E Heimann,,,,"8,000",,
+    53,Court agent Heimann,,,,"8,000",,
 
     54,Mr Carl von Stössel,,,,"191,000",,'
   names:
@@ -414,8 +414,8 @@ segments:
   - de: Palemba
     en: Palemba
     kind: person
-  - de: Maxiliano von Holly
-    en: Maxiliano von Holly
+  - de: Maxiliane von Holly
+    en: Maxiliane von Holly
     kind: person
   - de: Munster
     en: Munster
@@ -456,8 +456,8 @@ segments:
   - de: Freihabers
     en: Freihaber
     kind: person
-  - de: E Heimann
-    en: E Heimann
+  - de: Heimann
+    en: Heimann
     kind: person
   - de: Carl v Stoessel
     en: Carl von Stössel
@@ -510,7 +510,7 @@ segments:
     Ludwig at Wrocław</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">11,200</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">40</td><td class="name">Forester Palemba&#x27;s
     widow</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,114</td><td
-    class="num">6</td><td class="num">10</td></tr><tr><td class="no">41</td><td class="name">Maxiliano
+    class="num">6</td><td class="num">10</td></tr><tr><td class="no">41</td><td class="name">Maxiliane
     von Holly at Munster</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">300</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">42</td><td class="name">The merchant
     Giesche at Wrocław</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">850</td><td
@@ -522,7 +522,7 @@ segments:
     Krause at Szczytniki</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">142</td><td
     class="num">18</td><td class="num">11</td></tr><tr><td class="no">46</td><td class="name">Chief bailiff
     Koenig</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">3,000</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">47</td><td class="name">Barter Gluttmann</td><td
+    class="num"></td><td class="num"></td></tr><tr><td class="no">47</td><td class="name">Baker Gluttmann</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">2,103</td><td class="num">13</td><td
     class="num">9</td></tr><tr><td class="no">48</td><td class="name">The butcher Schumann</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">8,966</td><td class="num">4</td><td class="num">11</td></tr><tr><td
@@ -534,7 +534,7 @@ segments:
     class="num"></td><td class="num">1,327</td><td class="num">2</td><td class="num"></td></tr><tr><td
     class="no">52</td><td class="name">Freihaber&#x27;s minor children</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">1,222</td><td class="num">20</td><td class="num">11</td></tr><tr><td
-    class="no">53</td><td class="name">Court agent E Heimann</td><td class="num"></td><td class="num"></td><td
+    class="no">53</td><td class="name">Court agent Heimann</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">8,000</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">54</td><td class="name">Mr Carl von Stössel</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">191,000</td><td class="num"></td><td class="num"></td></tr></tbody>
@@ -543,23 +543,23 @@ segments:
 - page: 4
   en: '55,Mr Sigismund von Stössel,,,,100,,
 
-    56,K. S. Mützel,,,,650,,
+    56,K. R. Mützel,,,,650,,
 
     57,Major von Sak,,,,500,,
 
     58,von Zerboni,,,,"1,000",,
 
-    59,Lieutenant Gas,,,,500,,
+    59,Lieutenant Gab,,,,500,,
 
-    60,Infiz. Franz. Meyer,,,,,,
+    60,Commissioner of Justice Meyer,,,,,,
 
     61,the widow Brosemann,,,,300,,
 
-    62,to J. K[illegible]. R. Brasfert,,,,,,
+    62,to J. Kr. R. Brassert,,,,,,
 
     63,the merchant Schmidt''s heirs.,,,,"15,500",,
 
-    64,Über,,,,449,,
+    64,Uber,,,,449,,
 
     65,Major von Münchow,,,,600,,
 
@@ -567,7 +567,7 @@ segments:
 
     67,the gardener Nickel,,,,341,19,
 
-    68,the Elsner day-labourer''s heirs,,,,834,10,
+    68,the upholsterer Elsner''s heirs,,,,834,10,
 
     69,the saddler Hennig,,,,671,20,6
 
@@ -578,8 +578,8 @@ segments:
   - de: Sigismund v Stoessel
     en: Sigismund von Stössel
     kind: person
-  - de: K. S. Mützel
-    en: K. S. Mützel
+  - de: K. R. Mützel
+    en: K. R. Mützel
     kind: person
   - de: v. Sak
     en: von Sak
@@ -587,23 +587,23 @@ segments:
   - de: v. Zerboni
     en: von Zerboni
     kind: person
-  - de: Gas
-    en: Gas
+  - de: Gab
+    en: Gab
     kind: person
-  - de: Franz. Meyer
-    en: Franz. Meyer
+  - de: Meyer
+    en: Meyer
     kind: person
   - de: Brosemann
     en: Brosemann
     kind: person
-  - de: Brasfert
-    en: Brasfert
+  - de: Brassert
+    en: Brassert
     kind: person
   - de: Schmidts
     en: Schmidt
     kind: person
-  - de: Über
-    en: Über
+  - de: Uber
+    en: Uber
     kind: person
   - de: von Münchow
     en: von Münchow
@@ -620,7 +620,7 @@ segments:
   - de: Hennig
     en: Hennig
     kind: person
-  - de: Sigesm. p. Stoesselschen
+  - de: Sigism. v Stoesselschen
     en: Sigismund von Stössel
     kind: person
   - de: Panz
@@ -659,37 +659,37 @@ segments:
 
     <tbody><tr><td class="no">55</td><td class="name">Mr Sigismund von Stössel</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">100</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">56</td><td class="name">K. S. Mützel</td><td class="num"></td><td class="num"></td><td
+    class="no">56</td><td class="name">K. R. Mützel</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">650</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">57</td><td
     class="name">Major von Sak</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">500</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">58</td><td class="name">von
     Zerboni</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,000</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">59</td><td class="name">Lieutenant Gas</td><td
+    class="num"></td><td class="num"></td></tr><tr><td class="no">59</td><td class="name">Lieutenant Gab</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">500</td><td class="num"></td><td
-    class="num"></td></tr><tr><td class="no">60</td><td class="name">Infiz. Franz. Meyer</td><td class="num"></td><td
-    class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">61</td><td class="name">the widow Brosemann</td><td class="num"></td><td class="num"></td><td
-    class="num"></td><td class="num">300</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">62</td><td
-    class="name">to J. K[illegible]. R. Brasfert</td><td class="num"></td><td class="num"></td><td class="num"></td><td
-    class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">63</td><td class="name">the
-    merchant Schmidt&#x27;s heirs.</td><td class="num"></td><td class="num"></td><td class="num"></td><td
-    class="num">15,500</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">64</td><td
-    class="name">Über</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">449</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">65</td><td class="name">Major von Münchow</td><td
-    class="num"></td><td class="num"></td><td class="num"></td><td class="num">600</td><td class="num"></td><td
-    class="num"></td></tr><tr><td class="no">66</td><td class="name">The widowed Mrs Brehmer the colonel&#x27;s
-    wife.</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">5,000</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">67</td><td class="name">the gardener
-    Nickel</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">341</td><td
-    class="num">19</td><td class="num"></td></tr><tr><td class="no">68</td><td class="name">the Elsner
-    day-labourer&#x27;s heirs</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">834</td><td
-    class="num">10</td><td class="num"></td></tr><tr><td class="no">69</td><td class="name">the saddler
-    Hennig</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">671</td><td
-    class="num">20</td><td class="num">6</td></tr><tr><td class="no">70</td><td class="name">to the curator
-    of Sigismund von Stössel</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">169,400</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">71</td><td class="name">Councillor of
-    Justice Panz for Zerboni</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">4,974</td><td
-    class="num"></td><td class="num"></td></tr></tbody>
+    class="num"></td></tr><tr><td class="no">60</td><td class="name">Commissioner of Justice Meyer</td><td
+    class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td
+    class="num"></td></tr><tr><td class="no">61</td><td class="name">the widow Brosemann</td><td class="num"></td><td
+    class="num"></td><td class="num"></td><td class="num">300</td><td class="num"></td><td class="num"></td></tr><tr><td
+    class="no">62</td><td class="name">to J. Kr. R. Brassert</td><td class="num"></td><td class="num"></td><td
+    class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">63</td><td
+    class="name">the merchant Schmidt&#x27;s heirs.</td><td class="num"></td><td class="num"></td><td
+    class="num"></td><td class="num">15,500</td><td class="num"></td><td class="num"></td></tr><tr><td
+    class="no">64</td><td class="name">Uber</td><td class="num"></td><td class="num"></td><td class="num"></td><td
+    class="num">449</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">65</td><td class="name">Major
+    von Münchow</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">600</td><td
+    class="num"></td><td class="num"></td></tr><tr><td class="no">66</td><td class="name">The widowed
+    Mrs Brehmer the colonel&#x27;s wife.</td><td class="num"></td><td class="num"></td><td class="num"></td><td
+    class="num">5,000</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">67</td><td
+    class="name">the gardener Nickel</td><td class="num"></td><td class="num"></td><td class="num"></td><td
+    class="num">341</td><td class="num">19</td><td class="num"></td></tr><tr><td class="no">68</td><td
+    class="name">the upholsterer Elsner&#x27;s heirs</td><td class="num"></td><td class="num"></td><td
+    class="num"></td><td class="num">834</td><td class="num">10</td><td class="num"></td></tr><tr><td
+    class="no">69</td><td class="name">the saddler Hennig</td><td class="num"></td><td class="num"></td><td
+    class="num"></td><td class="num">671</td><td class="num">20</td><td class="num">6</td></tr><tr><td
+    class="no">70</td><td class="name">to the curator of Sigismund von Stössel</td><td class="num"></td><td
+    class="num"></td><td class="num"></td><td class="num">169,400</td><td class="num"></td><td class="num"></td></tr><tr><td
+    class="no">71</td><td class="name">Councillor of Justice Panz for Zerboni</td><td class="num"></td><td
+    class="num"></td><td class="num"></td><td class="num">4,974</td><td class="num"></td><td class="num"></td></tr></tbody>
 
     </table></div>'
 - page: 5
@@ -709,7 +709,7 @@ segments:
 
     79,Meyer Herz Cohn,,,,"1,200",,
 
-    80,Valentin Jung at Brenzhausen.,,,,,,
+    80,Valentin Jung at Benzhausen.,,,,,,
 
     81,The merchant Lampe''s bankrupt estate,,,,"7,066",10,6
 
@@ -721,7 +721,7 @@ segments:
 
     85,to the Councillor of Justice Müller,,,,10,16,2
 
-    86,Councillor of Justice Münezer,75,,,50,,
+    86,Councillor of Justice Münczer,75,,,50,,
 
     87,The merchant Weinhold,,,,291,8,
 
@@ -754,8 +754,8 @@ segments:
   - de: Valentin Jung
     en: Valentin Jung
     kind: person
-  - de: Brenzhausen
-    en: Brenzhausen
+  - de: Benzhausen
+    en: Benzhausen
     kind: place
   - de: Lampe
     en: Lampe
@@ -772,8 +772,8 @@ segments:
   - de: Müller
     en: Müller
     kind: person
-  - de: Münezer
-    en: Münezer
+  - de: Münczer
+    en: Münczer
     kind: person
   - de: Weinhold
     en: Weinhold
@@ -836,7 +836,7 @@ segments:
     class="num"></td><td class="num">16,237</td><td class="num">2</td><td class="num">6</td></tr><tr><td
     class="no">79</td><td class="name">Meyer Herz Cohn</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">1,200</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">80</td><td class="name">Valentin Jung at Brenzhausen.</td><td class="num"></td><td class="num"></td><td
+    class="no">80</td><td class="name">Valentin Jung at Benzhausen.</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">81</td><td
     class="name">The merchant Lampe&#x27;s bankrupt estate</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">7,066</td><td class="num">10</td><td class="num">6</td></tr><tr><td
@@ -848,7 +848,7 @@ segments:
     class="num"></td><td class="num">864</td><td class="num">16</td><td class="num"></td></tr><tr><td
     class="no">85</td><td class="name">to the Councillor of Justice Müller</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">10</td><td class="num">16</td><td class="num">2</td></tr><tr><td
-    class="no">86</td><td class="name">Councillor of Justice Münezer</td><td class="num">75</td><td class="num"></td><td
+    class="no">86</td><td class="name">Councillor of Justice Münczer</td><td class="num">75</td><td class="num"></td><td
     class="num"></td><td class="num">50</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">87</td><td
     class="name">The merchant Weinhold</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">291</td><td class="num">8</td><td class="num"></td></tr><tr><td class="no">88</td><td
@@ -859,13 +859,13 @@ segments:
 - page: 6
   en: '89,the merchant gold and silver manufactory at Wrocław,,,,"1,188",7,
 
-    90,To the Councillor of Justice Dzeieba,,,,593,,
+    90,To the Councillor of Justice Dziuba,,,,593,,
 
     91,the Mendel Oettinger estate,,,,"1,800",,
 
     92,the widowed chancellor of the foundation Homuth,,,,"1,000",,
 
-    93,The merchant Fauk,,,,"1,794",17,8
+    93,To the caretaker Tauk,,,,"1,794",17,8
 
     94,Privy Councillor Strehn,,,,"2,666",16,
 
@@ -877,7 +877,7 @@ segments:
 
     98,The Jew Mattersdorff,,,,600,,
 
-    99,The von der Breling trading house at Dresden,,,,"19,000",,
+    99,The von der Breling trading house at Dresden,,,,"10,000",,
 
     100,Bookshop W. G. Korn,,,,"1,071",21,3
 
@@ -890,8 +890,8 @@ segments:
   - de: Breslau
     en: Wrocław
     kind: place
-  - de: Dzeieba
-    en: Dzeieba
+  - de: Dziuba
+    en: Dziuba
     kind: person
   - de: Mendel Oettingerschen
     en: Mendel Oettinger
@@ -899,8 +899,8 @@ segments:
   - de: Homuth
     en: Homuth
     kind: person
-  - de: Fauk
-    en: Fauk
+  - de: Tauk
+    en: Tauk
     kind: person
   - de: Strehn
     en: Strehn
@@ -938,7 +938,7 @@ segments:
   - de: Zadik
     en: Zadik
     kind: person
-  - de: Mr. R. Prubrechtischen
+  - de: Mr. R. Prubrechtschen
     en: Mr R. Prubrecht
     kind: person
   numbers:
@@ -973,14 +973,14 @@ segments:
 
     <tbody><tr><td class="no">89</td><td class="name">the merchant gold and silver manufactory at Wrocław</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,188</td><td class="num">7</td><td
-    class="num"></td></tr><tr><td class="no">90</td><td class="name">To the Councillor of Justice Dzeieba</td><td
+    class="num"></td></tr><tr><td class="no">90</td><td class="name">To the Councillor of Justice Dziuba</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">593</td><td class="num"></td><td
     class="num"></td></tr><tr><td class="no">91</td><td class="name">the Mendel Oettinger estate</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,800</td><td class="num"></td><td
     class="num"></td></tr><tr><td class="no">92</td><td class="name">the widowed chancellor of the foundation
     Homuth</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,000</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">93</td><td class="name">The merchant
-    Fauk</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,794</td><td
+    class="num"></td><td class="num"></td></tr><tr><td class="no">93</td><td class="name">To the caretaker
+    Tauk</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,794</td><td
     class="num">17</td><td class="num">8</td></tr><tr><td class="no">94</td><td class="name">Privy Councillor
     Strehn</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">2,666</td><td
     class="num">16</td><td class="num"></td></tr><tr><td class="no">95</td><td class="name">the President
@@ -993,7 +993,7 @@ segments:
     Jew Mattersdorff</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">600</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">99</td><td class="name">The von der
     Breling trading house at Dresden</td><td class="num"></td><td class="num"></td><td class="num"></td><td
-    class="num">19,000</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">100</td><td
+    class="num">10,000</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">100</td><td
     class="name">Bookshop W. G. Korn</td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num">1,071</td><td class="num">21</td><td class="num">3</td></tr><tr><td class="no">101</td><td
     class="name">The merchant Bauditz at Frankfurt an der Oder</td><td class="num"></td><td class="num"></td><td
@@ -1011,11 +1011,11 @@ segments:
 
     106,Innkeeper Hein at Wrocław,,,,"165,000",,
 
-    107,the Schlabrendorff heirs,,,,"35,000",,
+    107,the Count Schlabrendorff heirs,,,,"37,000",,
 
-    108,to the standing Diet at Brzeg,,,,"1,000",,
+    108,to the tailor Diet at Brzeg,,,,"1,000",,
 
-    109,to the standing Binek,,,,"4,500",,
+    109,to the tailor Binek,,,,"4,500",,
 
     110,The von Zimetzky heirs.,,,,"12,000",,
 
@@ -1121,11 +1121,11 @@ segments:
     class="num"></td><td class="num"></td><td class="num">10,000</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">106</td><td class="name">Innkeeper Hein at Wrocław</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">165,000</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">107</td><td class="name">the Schlabrendorff heirs</td><td class="num"></td><td class="num"></td><td
-    class="num"></td><td class="num">35,000</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">108</td><td class="name">to the standing Diet at Brzeg</td><td class="num"></td><td class="num"></td><td
+    class="no">107</td><td class="name">the Count Schlabrendorff heirs</td><td class="num"></td><td class="num"></td><td
+    class="num"></td><td class="num">37,000</td><td class="num"></td><td class="num"></td></tr><tr><td
+    class="no">108</td><td class="name">to the tailor Diet at Brzeg</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">1,000</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">109</td><td class="name">to the standing Binek</td><td class="num"></td><td class="num"></td><td
+    class="no">109</td><td class="name">to the tailor Binek</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">4,500</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">110</td><td class="name">The von Zimetzky heirs.</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">12,000</td><td class="num"></td><td class="num"></td></tr><tr><td
@@ -1152,9 +1152,9 @@ segments:
 
     120,Master carpenter Krause,,,,629,21,9
 
-    121,Banker''s wife Kohn,,,,"2,000",,
+    121,Banker Kohn,,,,"2,000",,
 
-    122,the Fehr von Lans heirs,,,,,,
+    122,the Baron von Lans heirs,,,,,,
 
     123,the merchant Benthan,350,,,,,
 
@@ -1162,11 +1162,11 @@ segments:
 
     125,Mendel Panofska guardianship,,,,"1,000",,
 
-    126,von Rechthoff heirs,,,,,,
+    126,von Richthoff heirs,,,,,,
 
     127,The merchant Molinari,,,,"5,199",10,
 
-    128,Forester Nerlech,,,,335,,
+    128,Forester Nerlich,,,,335,,
 
     129,Glazier Friedrich,,,,119,2,
 
@@ -1181,8 +1181,8 @@ segments:
   - de: Kohn
     en: Kohn
     kind: person
-  - de: Fehr v. Lanschen
-    en: Fehr von Lans
+  - de: Frhr v. Lanschen
+    en: Baron von Lans
     kind: person
   - de: Benthan
     en: Benthan
@@ -1193,14 +1193,14 @@ segments:
   - de: Mendel Panofskaschen
     en: Mendel Panofska
     kind: person
-  - de: v. Rechthoffschen
-    en: von Rechthoff
+  - de: v. Richthoffschen
+    en: von Richthoff
     kind: person
   - de: Molinari
     en: Molinari
     kind: person
-  - de: Nerlech
-    en: Nerlech
+  - de: Nerlich
+    en: Nerlich
     kind: person
   - de: Friedrich
     en: Friedrich
@@ -1236,21 +1236,21 @@ segments:
     class="num"></td><td class="num"></td><td class="num">15,000</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">120</td><td class="name">Master carpenter Krause</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">629</td><td class="num">21</td><td class="num">9</td></tr><tr><td
-    class="no">121</td><td class="name">Banker&#x27;s wife Kohn</td><td class="num"></td><td class="num"></td><td
+    class="no">121</td><td class="name">Banker Kohn</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">2,000</td><td class="num"></td><td class="num"></td></tr><tr><td
-    class="no">122</td><td class="name">the Fehr von Lans heirs</td><td class="num"></td><td class="num"></td><td
+    class="no">122</td><td class="name">the Baron von Lans heirs</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">123</td><td
     class="name">the merchant Benthan</td><td class="num">350</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num"></td></tr><tr><td class="no">124</td><td class="name">Weigel
     and Son</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">2,510</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">125</td><td class="name">Mendel Panofska
     guardianship</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">1,000</td><td
-    class="num"></td><td class="num"></td></tr><tr><td class="no">126</td><td class="name">von Rechthoff
+    class="num"></td><td class="num"></td></tr><tr><td class="no">126</td><td class="name">von Richthoff
     heirs</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">127</td><td class="name">The merchant
     Molinari</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">5,199</td><td
     class="num">10</td><td class="num"></td></tr><tr><td class="no">128</td><td class="name">Forester
-    Nerlech</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">335</td><td
+    Nerlich</td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num">335</td><td
     class="num"></td><td class="num"></td></tr><tr><td class="no">129</td><td class="name">Glazier Friedrich</td><td
     class="num"></td><td class="num"></td><td class="num"></td><td class="num">119</td><td class="num">2</td><td
     class="num"></td></tr><tr><td class="no">130</td><td class="name">Tailor Siebert</td><td class="num"></td><td
@@ -1268,7 +1268,7 @@ segments:
 
     135,to the fees fund of the Higher Provincial Court,,,,"1,140",2,
 
-    136,to Moses Bawitscher,,,,"1,200",,
+    136,to Moses Rawitscher,,,,"1,200",,
 
     137,to the widow Müller,,,,97,,
 
@@ -1296,11 +1296,11 @@ segments:
   - de: von Eichendorff
     en: von Eichendorff
     kind: person
-  - de: Bawitscher
-    en: Bawitscher
+  - de: Rawitscher
+    en: Rawitscher
     kind: person
-  - de: Moses Bawitscher
-    en: Moses Bawitscher
+  - de: Moses Rawitscher
+    en: Moses Rawitscher
     kind: person
   - de: Müller
     en: Müller
@@ -1357,7 +1357,7 @@ segments:
     class="num"></td><td class="num">3,333</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">135</td><td class="name">to the fees fund of the Higher Provincial Court</td><td class="num"></td><td
     class="num"></td><td class="num"></td><td class="num">1,140</td><td class="num">2</td><td class="num"></td></tr><tr><td
-    class="no">136</td><td class="name">to Moses Bawitscher</td><td class="num"></td><td class="num"></td><td
+    class="no">136</td><td class="name">to Moses Rawitscher</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">1,200</td><td class="num"></td><td class="num"></td></tr><tr><td
     class="no">137</td><td class="name">to the widow Müller</td><td class="num"></td><td class="num"></td><td
     class="num"></td><td class="num">97</td><td class="num"></td><td class="num"></td></tr><tr><td class="no">138</td><td

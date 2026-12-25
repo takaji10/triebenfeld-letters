@@ -4,12 +4,19 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: Oe 1 Bü 9454, letters 290 to 303 checked; the scan check of the holding is finished
+
+The last 36 pages (Vienna, Posen and Blizanow, May 1815 to January 1816, and the register of the Prince's debts) compared
+with the scans by two readers a page and settled on the images: 327 corrections, with the English, three summaries in both
+languages and one biography. The register's columns were added up against the clerk's totals. The place "Neusatz" was a misreading of
+Neusalz and is taken out of the register. The holding's `notes.md` lists what changed in substance and the doubtful readings.
+
 ## 2026-12-25: Oe 1 Bü 9454, letters 280 to 289 checked against the scans
 
 Letters 280 to 289 (Vienna, March to May 1815) compared with the scans by two readers a page and settled on the
 images: 394 corrections, with the English and one English summary. New people: Marshal Ney and the servant Wawrzyn; the
 "son of Eugen" of letter 284 is no longer taken for Eugène de Beauharnais's. The holding's `notes.md` lists what changed in
-substance and the doubtful readings. The site is not yet rebuilt. Letters 290 to 303 (296 is done) are still to be checked.
+substance and the doubtful readings.
 
 ## 2026-12-25: an entry for everyone named in more than one document, and a search over every name
 

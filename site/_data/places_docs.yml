@@ -6206,7 +6206,7 @@ baden:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 bayern:
-  docs: 6
+  docs: 7
   span: 1809–1815
   letters:
   - id: '51'
@@ -6237,6 +6237,11 @@ bayern:
   - id: '10'
     uid: oe1bu9454-10
     url: /documents/oe1bu9454/10/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '287'
+    uid: oe1bu9454-287
+    url: /documents/oe1bu9454/287/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 bayreuth:
@@ -9504,7 +9509,7 @@ coblenz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 kolno:
-  docs: 76
+  docs: 75
   span: 1767–1819
   letters:
   - id: '1'
@@ -9827,11 +9832,6 @@ kolno:
     url: /documents/oe1bu9454/284/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
-  - id: '285'
-    uid: oe1bu9454-285
-    url: /documents/oe1bu9454/285/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 2
   - id: '10'
     uid: iiihamdaiiinr12765-10
     url: /documents/iiihamdaiiinr12765/10/
@@ -11215,15 +11215,6 @@ neuenstein:
     url: /documents/oe1bu9454/292/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
-neusatz:
-  docs: 1
-  span: '1809'
-  letters:
-  - id: '302'
-    uid: oe1bu9454-302
-    url: /documents/oe1bu9454/302/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
 neustadt:
   docs: 2
   span: '1813'
@@ -11239,7 +11230,7 @@ neustadt:
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
 neusalz:
-  docs: 3
+  docs: 4
   span: '1809'
   letters:
   - id: '20'
@@ -11250,6 +11241,11 @@ neusalz:
   - id: '48'
     uid: oe1bu9454-48
     url: /documents/oe1bu9454/48/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '302'
+    uid: oe1bu9454-302
+    url: /documents/oe1bu9454/302/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '66'
@@ -11492,7 +11488,7 @@ oporowo:
     unit_label: 53/20/0/-/Poznań Gr.1181
     n: 18
 oppurg:
-  docs: 3
+  docs: 4
   span: 1814–1815
   letters:
   - id: '245'
@@ -11508,6 +11504,11 @@ oppurg:
   - id: '13'
     uid: oe1bu9454-13
     url: /documents/oe1bu9454/13/
+    unit_label: HZAN Oe 1 Bü 9454
+    n: 1
+  - id: '282'
+    uid: oe1bu9454-282
+    url: /documents/oe1bu9454/282/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 orzeszkowo:
@@ -12412,7 +12413,7 @@ prag:
     uid: oe1bu9454-281
     url: /documents/oe1bu9454/281/
     unit_label: HZAN Oe 1 Bü 9454
-    n: 2
+    n: 3
   - id: '4'
     uid: oe1bu9454-4
     url: /documents/oe1bu9454/4/
@@ -14904,8 +14905,8 @@ ulm:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 ungarn:
-  docs: 3
-  span: 1814–1815
+  docs: 2
+  span: '1814'
   letters:
   - id: '246'
     uid: oe1bu9454-246
@@ -14915,11 +14916,6 @@ ungarn:
   - id: '247'
     uid: oe1bu9454-247
     url: /documents/oe1bu9454/247/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
-  - id: '287'
-    uid: oe1bu9454-287
-    url: /documents/oe1bu9454/287/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 venedig:

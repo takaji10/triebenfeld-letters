@@ -7446,7 +7446,7 @@
    },
    {
     "uid": "oe1bu9454-281",
-    "surface": "Trąbczyner",
+    "surface": "Trąbczyn",
     "page": 2,
     "page_id": "0510_a1",
     "scan": "Oe_1_Bu_9454_0510_a1-L281_02.jpg",
@@ -29426,7 +29426,7 @@
    },
    {
     "uid": "oe1bu9454-298",
-    "surface": "Betscher",
+    "surface": "Betschener",
     "page": 2,
     "page_id": "0535_a1",
     "scan": "Oe_1_Bu_9454_0535_a1-L298_02.jpg",
@@ -29453,7 +29453,7 @@
    },
    {
     "uid": "oe1bu9454-299",
-    "surface": "Betsche",
+    "surface": "Betschen",
     "page": 1,
     "page_id": "0535_a2",
     "scan": "Oe_1_Bu_9454_0535_a2-L299_01.jpg",
@@ -29471,7 +29471,7 @@
    },
    {
     "uid": "oe1bu9454-299",
-    "surface": "Betsche",
+    "surface": "Betschen",
     "page": 2,
     "page_id": "0536_a1",
     "scan": "Oe_1_Bu_9454_0536_a1-L299_02.jpg",
@@ -34216,7 +34216,7 @@
  {
   "entity": "kolno",
   "display": "Kolno (Kulm)",
-  "count": 155,
+  "count": 153,
   "documents": [
    "agad11740273-2",
    "app53150kaliszgr414-1",
@@ -34291,7 +34291,6 @@
    "oe1bu9454-242",
    "oe1bu9454-275",
    "oe1bu9454-284",
-   "oe1bu9454-285",
    "oe1bu9454-297",
    "oe1bu9454-299"
   ],
@@ -35447,24 +35446,6 @@
     "scan": "Oe_1_Bu_9454_0513_a2-L284_01.jpg",
     "line": 20120,
     "doc_line": 6
-   },
-   {
-    "uid": "oe1bu9454-285",
-    "surface": "Kulmschen",
-    "page": 1,
-    "page_id": "0515_b",
-    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-    "line": 20249,
-    "doc_line": 22
-   },
-   {
-    "uid": "oe1bu9454-285",
-    "surface": "Kulmische",
-    "page": 1,
-    "page_id": "0515_b",
-    "scan": "Oe_1_Bu_9454_0515_b-L285_01.jpg",
-    "line": 20250,
-    "doc_line": 23
    },
    {
     "uid": "iiihamdaiiinr12765-10",
@@ -57602,7 +57583,7 @@
    },
    {
     "uid": "oe1bu9454-287",
-    "surface": "Frankreichen",
+    "surface": "Frankreich",
     "page": 4,
     "page_id": "0521_a",
     "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
@@ -62640,6 +62621,94 @@
   ]
  },
  {
+  "entity": "bayern",
+  "display": "Bayern",
+  "count": 8,
+  "documents": [
+   "oe1bu9454-10",
+   "oe1bu9454-247",
+   "oe1bu9454-262",
+   "oe1bu9454-268",
+   "oe1bu9454-269",
+   "oe1bu9454-287",
+   "oe1bu9454-51"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-51",
+    "surface": "Bayern",
+    "page": 2,
+    "page_id": "0098_a1",
+    "scan": "Oe_1_Bu_9454_0098_a1-L51_02.jpg",
+    "line": 3873,
+    "doc_line": 36
+   },
+   {
+    "uid": "oe1bu9454-247",
+    "surface": "Baiern",
+    "page": 2,
+    "page_id": "0458_a1",
+    "scan": "Oe_1_Bu_9454_0458_a1-L247_02.jpg",
+    "line": 17909,
+    "doc_line": 46
+   },
+   {
+    "uid": "oe1bu9454-262",
+    "surface": "Baiern",
+    "page": 3,
+    "page_id": "0479_a2",
+    "scan": "Oe_1_Bu_9454_0479_a2-L262_03.jpg",
+    "line": 18697,
+    "doc_line": 59
+   },
+   {
+    "uid": "oe1bu9454-268",
+    "surface": "Baieren",
+    "page": 2,
+    "page_id": "0488_a1",
+    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
+    "line": 19052,
+    "doc_line": 30
+   },
+   {
+    "uid": "oe1bu9454-269",
+    "surface": "Baiern",
+    "page": 2,
+    "page_id": "0490_a1",
+    "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
+    "line": 19135,
+    "doc_line": 31
+   },
+   {
+    "uid": "oe1bu9454-269",
+    "surface": "Baiern",
+    "page": 2,
+    "page_id": "0490_a1",
+    "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
+    "line": 19135,
+    "doc_line": 31
+   },
+   {
+    "uid": "oe1bu9454-10",
+    "surface": "Baiern",
+    "page": 1,
+    "page_id": "0016_a",
+    "scan": "Oe_1_Bu_9454_0016_a-L10_01.jpg",
+    "line": 589,
+    "doc_line": 24
+   },
+   {
+    "uid": "oe1bu9454-287",
+    "surface": "Baiern",
+    "page": 4,
+    "page_id": "0521_a",
+    "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
+    "line": 20516,
+    "doc_line": 94
+   }
+  ]
+ },
+ {
   "entity": "wielun",
   "display": "Wieluń",
   "count": 7,
@@ -62948,84 +63017,6 @@
   ]
  },
  {
-  "entity": "bayern",
-  "display": "Bayern",
-  "count": 7,
-  "documents": [
-   "oe1bu9454-10",
-   "oe1bu9454-247",
-   "oe1bu9454-262",
-   "oe1bu9454-268",
-   "oe1bu9454-269",
-   "oe1bu9454-51"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-51",
-    "surface": "Bayern",
-    "page": 2,
-    "page_id": "0098_a1",
-    "scan": "Oe_1_Bu_9454_0098_a1-L51_02.jpg",
-    "line": 3873,
-    "doc_line": 36
-   },
-   {
-    "uid": "oe1bu9454-247",
-    "surface": "Baiern",
-    "page": 2,
-    "page_id": "0458_a1",
-    "scan": "Oe_1_Bu_9454_0458_a1-L247_02.jpg",
-    "line": 17909,
-    "doc_line": 46
-   },
-   {
-    "uid": "oe1bu9454-262",
-    "surface": "Baiern",
-    "page": 3,
-    "page_id": "0479_a2",
-    "scan": "Oe_1_Bu_9454_0479_a2-L262_03.jpg",
-    "line": 18697,
-    "doc_line": 59
-   },
-   {
-    "uid": "oe1bu9454-268",
-    "surface": "Baieren",
-    "page": 2,
-    "page_id": "0488_a1",
-    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
-    "line": 19052,
-    "doc_line": 30
-   },
-   {
-    "uid": "oe1bu9454-269",
-    "surface": "Baiern",
-    "page": 2,
-    "page_id": "0490_a1",
-    "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
-    "line": 19135,
-    "doc_line": 31
-   },
-   {
-    "uid": "oe1bu9454-269",
-    "surface": "Baiern",
-    "page": 2,
-    "page_id": "0490_a1",
-    "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
-    "line": 19135,
-    "doc_line": 31
-   },
-   {
-    "uid": "oe1bu9454-10",
-    "surface": "Baiern",
-    "page": 1,
-    "page_id": "0016_a",
-    "scan": "Oe_1_Bu_9454_0016_a-L10_01.jpg",
-    "line": 589,
-    "doc_line": 24
-   }
-  ]
- },
- {
   "entity": "schurgast",
   "display": "Skorogoszcz (Schurgast)",
   "count": 7,
@@ -63097,6 +63088,83 @@
     "scan": "Oe_1_Bu_9454_0414_b-L221_01.jpg",
     "line": 15977,
     "doc_line": 32
+   }
+  ]
+ },
+ {
+  "entity": "prag",
+  "display": "Prag",
+  "count": 7,
+  "documents": [
+   "oe1bu9454-242",
+   "oe1bu9454-281",
+   "oe1bu9454-282",
+   "oe1bu9454-286",
+   "oe1bu9454-4"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-242",
+    "surface": "Prag",
+    "page": 2,
+    "page_id": "0451_a1",
+    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
+    "line": 17592,
+    "doc_line": 47
+   },
+   {
+    "uid": "oe1bu9454-281",
+    "surface": "Prag",
+    "page": 1,
+    "page_id": "0509_b",
+    "scan": "Oe_1_Bu_9454_0509_b-L281_01.jpg",
+    "line": 19961,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-281",
+    "surface": "Prag",
+    "page": 1,
+    "page_id": "0509_b",
+    "scan": "Oe_1_Bu_9454_0509_b-L281_01.jpg",
+    "line": 19964,
+    "doc_line": 16
+   },
+   {
+    "uid": "oe1bu9454-281",
+    "surface": "Prag",
+    "page": 1,
+    "page_id": "0509_b",
+    "scan": "Oe_1_Bu_9454_0509_b-L281_01.jpg",
+    "line": 19971,
+    "doc_line": 23
+   },
+   {
+    "uid": "oe1bu9454-4",
+    "surface": "Prag",
+    "page": 1,
+    "page_id": "0006_b",
+    "scan": "Oe_1_Bu_9454_0006_b-L4_01.jpg",
+    "line": 320,
+    "doc_line": 25
+   },
+   {
+    "uid": "oe1bu9454-282",
+    "surface": "Prag",
+    "page": 2,
+    "page_id": "0511_a1",
+    "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
+    "line": 20061,
+    "doc_line": 53
+   },
+   {
+    "uid": "oe1bu9454-286",
+    "surface": "Prag",
+    "page": 1,
+    "page_id": "0516_a",
+    "scan": "Oe_1_Bu_9454_0516_a-L286_01.jpg",
+    "line": 20302,
+    "doc_line": 14
    }
   ]
  },
@@ -63573,6 +63641,73 @@
   ]
  },
  {
+  "entity": "neusalz",
+  "display": "Nowa Sól (Neusalz)",
+  "count": 6,
+  "documents": [
+   "oe1bu9454-20",
+   "oe1bu9454-302",
+   "oe1bu9454-48",
+   "oe1bu9454-66"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-20",
+    "surface": "Neusalz",
+    "page": 1,
+    "page_id": "0032_b",
+    "scan": "Oe_1_Bu_9454_0032_b-L20_01.jpg",
+    "line": 1231,
+    "doc_line": 28
+   },
+   {
+    "uid": "oe1bu9454-48",
+    "surface": "Neusalz",
+    "page": 2,
+    "page_id": "0094_a1",
+    "scan": "Oe_1_Bu_9454_0094_a1-L48_02.jpg",
+    "line": 3713,
+    "doc_line": 54
+   },
+   {
+    "uid": "oe1bu9454-302",
+    "surface": "Neusalz",
+    "page": 2,
+    "page_id": "0541_a",
+    "scan": "Oe_1_Bu_9454_0541_a-L302_02.jpg",
+    "line": 21506,
+    "doc_line": 55
+   },
+   {
+    "uid": "oe1bu9454-66",
+    "surface": "Neusalz",
+    "page": 4,
+    "page_id": "0129_a",
+    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
+    "line": 5210,
+    "doc_line": 77
+   },
+   {
+    "uid": "oe1bu9454-66",
+    "surface": "Neusalz",
+    "page": 4,
+    "page_id": "0129_a",
+    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
+    "line": 5211,
+    "doc_line": 78
+   },
+   {
+    "uid": "oe1bu9454-66",
+    "surface": "Neusalz",
+    "page": 4,
+    "page_id": "0129_a",
+    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
+    "line": 5218,
+    "doc_line": 85
+   }
+  ]
+ },
+ {
   "entity": "cosel",
   "display": "Koźle (Cosel)",
   "count": 6,
@@ -63703,74 +63838,6 @@
     "scan": "Oe_1_Bu_9454_0414_b-L221_01.jpg",
     "line": 15976,
     "doc_line": 31
-   }
-  ]
- },
- {
-  "entity": "prag",
-  "display": "Prag",
-  "count": 6,
-  "documents": [
-   "oe1bu9454-242",
-   "oe1bu9454-281",
-   "oe1bu9454-282",
-   "oe1bu9454-286",
-   "oe1bu9454-4"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-242",
-    "surface": "Prag",
-    "page": 2,
-    "page_id": "0451_a1",
-    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
-    "line": 17592,
-    "doc_line": 47
-   },
-   {
-    "uid": "oe1bu9454-281",
-    "surface": "Prag",
-    "page": 1,
-    "page_id": "0509_b",
-    "scan": "Oe_1_Bu_9454_0509_b-L281_01.jpg",
-    "line": 19961,
-    "doc_line": 13
-   },
-   {
-    "uid": "oe1bu9454-281",
-    "surface": "Prag",
-    "page": 1,
-    "page_id": "0509_b",
-    "scan": "Oe_1_Bu_9454_0509_b-L281_01.jpg",
-    "line": 19964,
-    "doc_line": 16
-   },
-   {
-    "uid": "oe1bu9454-4",
-    "surface": "Prag",
-    "page": 1,
-    "page_id": "0006_b",
-    "scan": "Oe_1_Bu_9454_0006_b-L4_01.jpg",
-    "line": 320,
-    "doc_line": 25
-   },
-   {
-    "uid": "oe1bu9454-282",
-    "surface": "Prag",
-    "page": 2,
-    "page_id": "0511_a1",
-    "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
-    "line": 20061,
-    "doc_line": 53
-   },
-   {
-    "uid": "oe1bu9454-286",
-    "surface": "Prag",
-    "page": 1,
-    "page_id": "0516_a",
-    "scan": "Oe_1_Bu_9454_0516_a-L286_01.jpg",
-    "line": 20302,
-    "doc_line": 14
    }
   ]
  },
@@ -64359,63 +64426,6 @@
     "scan": "Oe_1_Bu_9454_0527_b-L294_01.jpg",
     "line": 20916,
     "doc_line": 5
-   }
-  ]
- },
- {
-  "entity": "neusalz",
-  "display": "Nowa Sól (Neusalz)",
-  "count": 5,
-  "documents": [
-   "oe1bu9454-20",
-   "oe1bu9454-48",
-   "oe1bu9454-66"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-20",
-    "surface": "Neusalz",
-    "page": 1,
-    "page_id": "0032_b",
-    "scan": "Oe_1_Bu_9454_0032_b-L20_01.jpg",
-    "line": 1231,
-    "doc_line": 28
-   },
-   {
-    "uid": "oe1bu9454-48",
-    "surface": "Neusalz",
-    "page": 2,
-    "page_id": "0094_a1",
-    "scan": "Oe_1_Bu_9454_0094_a1-L48_02.jpg",
-    "line": 3713,
-    "doc_line": 54
-   },
-   {
-    "uid": "oe1bu9454-66",
-    "surface": "Neusalz",
-    "page": 4,
-    "page_id": "0129_a",
-    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
-    "line": 5210,
-    "doc_line": 77
-   },
-   {
-    "uid": "oe1bu9454-66",
-    "surface": "Neusalz",
-    "page": 4,
-    "page_id": "0129_a",
-    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
-    "line": 5211,
-    "doc_line": 78
-   },
-   {
-    "uid": "oe1bu9454-66",
-    "surface": "Neusalz",
-    "page": 4,
-    "page_id": "0129_a",
-    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
-    "line": 5218,
-    "doc_line": 85
    }
   ]
  },
@@ -65140,6 +65150,55 @@
   ]
  },
  {
+  "entity": "oppurg",
+  "display": "Oppurg",
+  "count": 4,
+  "documents": [
+   "oe1bu9454-13",
+   "oe1bu9454-2",
+   "oe1bu9454-245",
+   "oe1bu9454-282"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-245",
+    "surface": "Oppurger",
+    "page": 1,
+    "page_id": "0455_a",
+    "scan": "Oe_1_Bu_9454_0455_a-L245_01.jpg",
+    "line": 17718,
+    "doc_line": 15
+   },
+   {
+    "uid": "oe1bu9454-2",
+    "surface": "Oppurg",
+    "page": 4,
+    "page_id": "0004_a",
+    "scan": "Oe_1_Bu_9454_0004_a-L2_04.jpg",
+    "line": 203,
+    "doc_line": 86
+   },
+   {
+    "uid": "oe1bu9454-13",
+    "surface": "Oppurg",
+    "page": 1,
+    "page_id": "0021_a",
+    "scan": "Oe_1_Bu_9454_0021_a-L13_01.jpg",
+    "line": 726,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-282",
+    "surface": "Oppurg",
+    "page": 2,
+    "page_id": "0511_a1",
+    "scan": "Oe_1_Bu_9454_0511_a1-L282_02.jpg",
+    "line": 20079,
+    "doc_line": 71
+   }
+  ]
+ },
+ {
   "entity": "teutschland",
   "display": "Deutschland",
   "count": 4,
@@ -65766,84 +65825,6 @@
   ]
  },
  {
-  "entity": "oppurg",
-  "display": "Oppurg",
-  "count": 3,
-  "documents": [
-   "oe1bu9454-13",
-   "oe1bu9454-2",
-   "oe1bu9454-245"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-245",
-    "surface": "Oppurger",
-    "page": 1,
-    "page_id": "0455_a",
-    "scan": "Oe_1_Bu_9454_0455_a-L245_01.jpg",
-    "line": 17718,
-    "doc_line": 15
-   },
-   {
-    "uid": "oe1bu9454-2",
-    "surface": "Oppurg",
-    "page": 4,
-    "page_id": "0004_a",
-    "scan": "Oe_1_Bu_9454_0004_a-L2_04.jpg",
-    "line": 203,
-    "doc_line": 86
-   },
-   {
-    "uid": "oe1bu9454-13",
-    "surface": "Oppurg",
-    "page": 1,
-    "page_id": "0021_a",
-    "scan": "Oe_1_Bu_9454_0021_a-L13_01.jpg",
-    "line": 726,
-    "doc_line": 13
-   }
-  ]
- },
- {
-  "entity": "ungarn",
-  "display": "Ungarn",
-  "count": 3,
-  "documents": [
-   "oe1bu9454-246",
-   "oe1bu9454-247",
-   "oe1bu9454-287"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-246",
-    "surface": "Ungarn",
-    "page": 1,
-    "page_id": "0456_b",
-    "scan": "Oe_1_Bu_9454_0456_b-L246_01.jpg",
-    "line": 17812,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu9454-247",
-    "surface": "Ungarn",
-    "page": 2,
-    "page_id": "0458_a1",
-    "scan": "Oe_1_Bu_9454_0458_a1-L247_02.jpg",
-    "line": 17908,
-    "doc_line": 45
-   },
-   {
-    "uid": "oe1bu9454-287",
-    "surface": "Ungarn",
-    "page": 1,
-    "page_id": "0519_b",
-    "scan": "Oe_1_Bu_9454_0519_b-L287_01.jpg",
-    "line": 20423,
-    "doc_line": 4
-   }
-  ]
- },
- {
   "entity": "pressburg",
   "display": "Pressburg (Bratislava)",
   "count": 3,
@@ -66304,6 +66285,35 @@
   ]
  },
  {
+  "entity": "ungarn",
+  "display": "Ungarn",
+  "count": 2,
+  "documents": [
+   "oe1bu9454-246",
+   "oe1bu9454-247"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-246",
+    "surface": "Ungarn",
+    "page": 1,
+    "page_id": "0456_b",
+    "scan": "Oe_1_Bu_9454_0456_b-L246_01.jpg",
+    "line": 17812,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu9454-247",
+    "surface": "Ungarn",
+    "page": 2,
+    "page_id": "0458_a1",
+    "scan": "Oe_1_Bu_9454_0458_a1-L247_02.jpg",
+    "line": 17908,
+    "doc_line": 45
+   }
+  ]
+ },
+ {
   "entity": "baden",
   "display": "Baden",
   "count": 2,
@@ -66728,25 +66738,6 @@
     "scan": "Oe_1_Bu_9454_0033_a1-L20_02.jpg",
     "line": 1257,
     "doc_line": 53
-   }
-  ]
- },
- {
-  "entity": "neusatz",
-  "display": "Neusatz",
-  "count": 1,
-  "documents": [
-   "oe1bu9454-302"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-302",
-    "surface": "Neusatz",
-    "page": 2,
-    "page_id": "0541_a",
-    "scan": "Oe_1_Bu_9454_0541_a-L302_02.jpg",
-    "line": 21506,
-    "doc_line": 55
    }
   ]
  },

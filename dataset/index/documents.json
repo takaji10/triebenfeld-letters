@@ -18654,7 +18654,7 @@
   "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 8,
+  "mentions": 9,
   "places_named": 4,
   "estates": [
    "trabczyn",
@@ -23144,7 +23144,7 @@
     "image": "Oe_1_Bu_9454_0541_a-L302_02.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -28985,10 +28985,10 @@
     "image": "Oe_1_Bu_9454_0510_a1-L281_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 10,
+  "mentions": 11,
   "places_named": 9,
   "estates": [
    "trabczyn",
@@ -30747,11 +30747,11 @@
     "image": "Oe_1_Bu_9454_0511_a1-L282_02.jpg"
    }
   ],
-  "uncertainty_count": 7,
-  "has_damage": true,
+  "uncertainty_count": 3,
+  "has_damage": false,
   "rough_transcription": false,
-  "mentions": 13,
-  "places_named": 11,
+  "mentions": 14,
+  "places_named": 12,
   "estates": [
    "schlawenschitz",
    "lassowitz",
@@ -30808,7 +30808,7 @@
   "uncertainty_count": 4,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 17,
+  "mentions": 18,
   "places_named": 12,
   "estates": [
    "trabczyn",
@@ -30854,7 +30854,7 @@
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 11,
-  "places_named": 4,
+  "places_named": 3,
   "estates": [
    "kamionno",
    "betsche",
@@ -30912,7 +30912,7 @@
   "uncertainty_count": 4,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 21,
+  "mentions": 23,
   "places_named": 9,
   "estates": [
    "trabczyn",
@@ -31022,10 +31022,10 @@
     "image": "Oe_1_Bu_9454_0521_a-L287_04.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 16,
+  "mentions": 17,
   "places_named": 15,
   "estates": [],
   "translation_status": "draft",
@@ -31112,10 +31112,10 @@
     "image": "Oe_1_Bu_9454_0522_a1-L288_02.jpg"
    }
   ],
-  "uncertainty_count": 5,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
-  "mentions": 11,
+  "mentions": 12,
   "places_named": 9,
   "estates": [
    "trabczyn",
@@ -31497,8 +31497,8 @@
     "image": "Oe_1_Bu_9454_0524_a1-L290_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
-  "has_damage": true,
+  "uncertainty_count": 0,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 9,
   "places_named": 3,
@@ -31602,7 +31602,7 @@
     "image": "Oe_1_Bu_9454_0526_a2-L292_03.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 13,
@@ -31757,7 +31757,7 @@
     "image": "Oe_1_Bu_9454_0529_a2-L295_03.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 0,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 8,
@@ -31862,8 +31862,8 @@
     "image": "Oe_1_Bu_9454_0534_a-L297_04.jpg"
    }
   ],
-  "uncertainty_count": 4,
-  "has_damage": true,
+  "uncertainty_count": 2,
+  "has_damage": false,
   "rough_transcription": false,
   "mentions": 15,
   "places_named": 9,
@@ -31914,7 +31914,7 @@
     "image": "Oe_1_Bu_9454_0535_a1-L298_02.jpg"
    }
   ],
-  "uncertainty_count": 1,
+  "uncertainty_count": 3,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 6,
@@ -31967,7 +31967,7 @@
     "image": "Oe_1_Bu_9454_0536_a2-L299_03.jpg"
    }
   ],
-  "uncertainty_count": 3,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 14,
@@ -32113,7 +32113,7 @@
     "image": "Oe_1_Bu_9454_0539_a1-L301_02.jpg"
    }
   ],
-  "uncertainty_count": 0,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 5,
@@ -37181,7 +37181,7 @@
     "image": "Oe_1_Bu_9454_0546_a2-L303_09.jpg"
    }
   ],
-  "uncertainty_count": 2,
+  "uncertainty_count": 1,
   "has_damage": false,
   "rough_transcription": false,
   "mentions": 21,

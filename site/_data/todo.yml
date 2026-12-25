@@ -74,18 +74,15 @@ groups:
 - name: The holdings (found 2026-12-01)
   items:
   - id: t1016-oe1bu9454-scan-check-rest
-    title: Finish the scan check of Oe 1 Bü 9454 (letters 290 to 303)
+    title: Build the spot sheet of doubtful readings of Oe 1 Bü 9454
     kind: claude
-    text: Paused after five more batches on 2026-12-25. The transcription of Triebenfeld's letters to
-      Prince Hohenlohe-Ingelfingen has been compared with the scans up to letter 289, with the English
-      corrected to match; letters 1 to 212 are published, 213 to 289 are not yet. Say "continue the scan
-      check of 9454" to resume.
+    text: The transcription of Peter Friedrich von Triebenfeld's letters to Prince Hohenlohe-Ingelfingen
+      has been compared with the scans from the first letter to the last, and the English corrected to
+      match. Some words could not be settled. Say "build the spot sheet of 9454" and Claude will prepare
+      one page on which you can rule on them.
     points:
-    - Read letters 290 to 303 against the scans and correct the transcription, English and summaries;
-      letter 296 is already done
     - Build one spot sheet of the doubtful readings listed in the holding's notes.md, including the date
       of letter 202 (you read 20 August, two readers read 30)
-    - 'Publish letters 213 to 289, when you say so: their corrections are only on your computer'
     options: []
     links:
     - label: Oe 1 Bü 9454
@@ -93,7 +90,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 5a21bbd1
+    h: 0af59333
   - id: t954-check-against-scans
     title: Check the transcriptions never compared with their scans, group by group
     kind: claude
@@ -118,7 +115,7 @@ groups:
       t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break,
       are set aside unused'
     - 'Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not
-      begun) and Oe 1 Bü 9454 (870; checked to letter 289, the rest in t1016)'
+      begun) and Oe 1 Bü 9454 (870; done 2026-12-25; its doubtful readings are in t1016)'
     options: []
     links:
     - label: 53/968/0/-/545

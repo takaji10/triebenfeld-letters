@@ -106,3 +106,6 @@ pages:
   - 100/m
   - 24ten
   - '1815'
+  flagged:
+  - de: Anweisung
+    why: an order to pay, read on the scan

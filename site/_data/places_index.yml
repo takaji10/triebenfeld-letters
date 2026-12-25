@@ -1991,13 +1991,6 @@ tier2:
   kind_de: Stadt
   german: ''
   historical: false
-- slug: neusatz
-  name: Neusatz
-  name_de: Neusatz
-  kind_en: Town
-  kind_de: Stadt
-  german: ''
-  historical: false
 - slug: neustadt
   name: Neustadt
   name_de: Neustadt

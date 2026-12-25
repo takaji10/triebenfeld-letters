@@ -897,7 +897,7 @@ For a spot sheet:
 
 One batch, ten documents, 26 pages. Two readers a page, Claude settled each difference on the image; 394
 corrections, with the English and the English summary of 282. The German summaries were read against the corrected
-text and needed no change. **The site has not been rebuilt since** (the editor's word: another batch follows).
+text and needed no change.
 
 What changed in substance: 280, the outlaw Napoleon (not: the respected one) hastens to Paris; the great ones amuse
 themselves. 281, without a settlement Triebenfeld goes round the matter "like the cat round the hot porridge"; the
@@ -934,7 +934,52 @@ For a spot sheet:
 
 Names: entries for Marshal Ney (284, 286) and the servant Wawrzyn (281, 282). "Der Sohn des Eugens" (284) was indexed
 as Eugène de Beauharnais; the letter means the King of Württemberg's brother, and the hit is taken out. Newly read names in one
-letter only: Zur Hollen (288); Louis and Heinrich of Württemberg (284).
+letter only: Louis and Heinrich of Württemberg (284).
+
+## Scan check, letters 290 to 303 (2026-12-25)
+
+The last batch of the holding: twelve documents, 36 pages (293 has no text, 296 was checked before). Two readers a page,
+Claude settled each difference on the image; 327 corrections, with the English, the summaries of 291, 294 and 298 in both
+languages and the biography of Philippsborn.
+
+What changed in substance: 290, the Prince's sons will never take after him. 291, the sum in dispute is 300,000 Rthl. (not
+30,000); God made Prince August a scourge (not a hostage) to his father; the mediatised princes are laid in pickle;
+Woronzow (not "Worowzow"). 292, Stägemann warns against poking into the wasps' nest; Prince August "is master" and
+appointed Cosmar his general agent; the Landgrave of Hesse's claim is 300,000 gulden, and Philippsborn moved that the King
+must protect his own subjects sooner than foreigners; Prince August (not "Ernst August") thanked Hardenberg. 294, the Duchess
+of Sagan claims 300,000 Rthl. (not 30,000), and goes to Baden for the baths. 295, the answer to Schenck came from "Zerboni di
+Sposeti"; Stein's informant is the postal director Espagne. 297, Triebenfeld had still heard in Schlawenschitz of his
+daughter's confinement; the forest was ruined (not "revenirt") by Echaust and associates to the amount of 170,000 Rthl.; Schenck does
+not know (not: knows quite well) how the information is to be got; the matter is one of finance rather than law; the monies for
+Kolno and Kamionna came from the bank; the petition went to the government director Collomb. 298, only Russian and
+Polish money is valid at Kalisz; the game is to come from Sausenberg (not "Sansenberg"). 299, 62,000 Rthl. remain to
+Triebenfeld from his affairs in Poland; the townspeople and peasants claim to be injured beyond the half. 301, "the worthy
+Lombardini" (not "the other"). 302, Hawich is a Ducal Warsaw notary public; Schenck is from Neusalz (not "Neusatz"; the
+same sentence stands at corpus line 3713 with "Neusalz"), so the place Neusatz is taken out of the register.
+303, some forty names, among them Plass, Kober, Traube, Pilitzer, Brassert, Dziuba, Tauk, Richthoff and Rawitscher; Diet and Binek are
+tailors, Friedrich a glazier, Elsner an upholsterer.
+
+**The register of debts (303) added up.** The clerk's running totals at the feet of the pages are not transcribed
+(75,560; 386,760; 542,811; 743,632; 967,782; 1,044,910; 1,377,059; 1,404,008; the last is the Summa of 1,414,377 Rthl. 7 g
+11 d). They decide two figures that the page leaves in doubt: no. 99 is 10,000 (not 19,000) and no. 107 is 37,000 (not 35,000,
+written over). Two differences are left as written: no. 54, Carl von Stoessel, is plainly 191,000, but the clerk counted
+109,000, so the Summa is 82,000 Rthl. lower than its entries; and page 0544_a2 adds up to 3 Rthl. more than its total (the figure of
+no. 85 is blotted, that of no. 73 retouched). The gold column agrees throughout.
+
+The page writes Trapczin, Schlawenzitz, Miedzericz (297) and similar forms; the transcription keeps the forms it uses throughout. The
+"p. p." at the head of 294 was not found on the page and is left.
+
+For a spot sheet:
+
+- 291: "die Hr: / wittert". 294: the initial before "Bisenti". 295: "General Y". 296: "Tochter".
+- 297: "Sub[?] praefecten"; "91[?] Fd'or"; "170/m" (the m stands under the figure). 298: "Briefs[?]"; "Brafurt[?]"; "Biester[?]".
+- 299: "Dreager[?]"; line 21342, the name read "Posen" is written short. 300: "mit[...]"; "[...]hling" (Frischling).
+- 301: "4[?] Schreiben". 303: "Feannert[?]"; "Mr. R. Prubrechtschen" (the initial); no. 129 "Glaßer".
+
+Names: a new entry for the councillor of war Zur Hollen (172 and 288); no. 60 of the register is the commissioner of justice
+Meyer (not "Franz. Meyer"). Newly read names in one letter only have no entry: Woronzow (291), Collomb (297), Dreager[?] (299) and the
+creditors of 303. The forester Nerlich of 303 is not joined to the chief district administrator Nerlich of 1804 and 1805, nor the
+calculator Käufer of 297 to the Amtmann Käufer of 170 and 174: nothing in the letters shows they are the same.
 
 ## Names, quotations and German summaries after the scan check (2026-12-25)
 
