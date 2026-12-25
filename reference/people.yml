@@ -1132,7 +1132,7 @@ people:
       - "Stoesel"
   talleyrand:
     display: "Talleyrand"
-    match: "Talleyrand"
+    match: "Talleyrand|Taill?(?:erand|\\[lerand|\\[erand)"
     tier: "Externally confirmed"
     variants: ["Taillerand", "Tailleraad", "Tal[leyrand]"]
   titz:
@@ -1305,6 +1305,12 @@ people:
     identity: "A prince to whom Triebenfeld sold estates ('die Güter welche ich dem Prinzen George verkauft', 9454 letter 104); the deal soured with Kriegsrath Korn and General Kalckreuth involved (letters 83-164, 1798-1805). Added 2026-09-28 in the names pass."
     open_questions:
       - "Which house he belongs to is not stated in the letters."
+  beguelin:
+    display: "Beguelin"
+    match: 'B(?:eguelin|eugelin|eug\[elin\]|eg\[uelin\])(?:s|n|en|es|sche\w*|ische\w*)?(?![a-zà-ÿ])'
+    tier: "Text-confirmed"
+    variants: ["Beugelin", "Beug[elin]"]
+    identity: "Privy Councillor of State von Beguelin ('der Geheime Etats Rath von Beguelin', letter 9), at Vienna in 1815, on whose advice Triebenfeld wrote to Zerboni (letter 277). Written Beugelin in letters 269, 275 and 277. Entry added 2026-12-25 with the scan check, so that the second spelling is found; before that the name was only in name_seeds.json."
   heuthausen:
     display: "von Heuthausen"
     match: 'Heuthausen\w*'

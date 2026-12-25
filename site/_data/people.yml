@@ -1886,15 +1886,15 @@
   name: "Lanskoy"
   heading: "Lanskoy, Vasily Sergeyevich"
   heading_de: "Lanskoy, Vasily Sergeyevich"
-  count: 4
-  docs: 4
+  count: 5
+  docs: 5
   eras: ["hohenlohe"]
   life: "1754-1831"
   life_de: "1754-1831"
   bio: "Head of the Russian provisional government of the Duchy of Warsaw from 1813 to 1815. Peter Friedrich von Triebenfeld, the Prince's agent, feared the influence that Stanisław Miączyński, the husband of the Trąbczyn heiress, had with him."
   bio_de: "Wassili Sergejewitsch Lanskoi, von 1813 bis 1815 Leiter der russischen provisorischen Regierung des Herzogtums Warschau. Triebenfeld, der Bevollmächtigte des Fürsten, fürchtete den Einfluss, den der Ehemann der Erbin von Trąbczyn, Stanisław Miączyński, bei ihm hatte."
   span: "1814–1815"
-  letters: [{id: "242", uid: "oe1bu9454-242", url: "/documents/oe1bu9454/242/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "266", uid: "oe1bu9454-266", url: "/documents/oe1bu9454/266/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "265b", uid: "oe1bu9454-265b", url: "/documents/oe1bu9454/265b/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "279", uid: "oe1bu9454-279", url: "/documents/oe1bu9454/279/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
+  letters: [{id: "242", uid: "oe1bu9454-242", url: "/documents/oe1bu9454/242/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "266", uid: "oe1bu9454-266", url: "/documents/oe1bu9454/266/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "265b", uid: "oe1bu9454-265b", url: "/documents/oe1bu9454/265b/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "270", uid: "oe1bu9454-270", url: "/documents/oe1bu9454/270/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}, {id: "279", uid: "oe1bu9454-279", url: "/documents/oe1bu9454/279/", unit_label: "HZAN Oe 1 Bü 9454", n: 1}]
 - slug: "larisch"
   name: "General-Major von Larisch"
   heading: "Larisch, von"

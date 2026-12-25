@@ -852,3 +852,41 @@ For a spot sheet:
   the day, 15 or 11 January.
 - 266: "Ostroszew" (first letters written over); "Rußl.[?] Ritter"; "Auch" before "ſieht er" (perhaps struck out);
   "F. Mettern:".
+
+## Scan check, letters 267 to 279 (2026-12-25)
+
+One batch, fourteen documents (269a among them), 34 pages. Two readers a page, Claude settled each
+difference on the image; 372 corrections, with the English, and the English summaries of 271, 274 and 275.
+The German summaries are not touched.
+
+What changed in substance: 268, Prince August would receive the 100,000 Rthl. for Württemberg (it had been
+read as Wartenberg). 269, the Russian Emperor leaves on 17 February, and the Prince has not yet allowed
+Triebenfeld to turn to the Russian authorities. 269a, the Prince alone undertook to pay off the claim of the
+Courland heirs (not: contest it), and the 54,000 Rthl. lie idle. 270, Wellington looks askance at Russia;
+the King of Prussia will hear nothing of Wellington's plea for the King of Saxony; the lady between Metternich
+and Talleyrand is Metternich's chosen one and Talleyrand's niece. 271, the Polish border is now settled for
+certain (not: only now); the English are "water dogs"; Triebenfeld waits to hear whether he should petition
+(not: come) about the Polish estates. 272, Hahn will name the Prince a fund for the buildings. 273, the
+Prince's letter hurt Triebenfeld (not: treated him truly); he will not be taken for a swindler or a
+blockhead, and it is the Courland heirs with whom he made no secret terms. 274, the King of Württemberg
+lays down that the taxes will not be lowered; the Grand Duke of Hesse has been told forcefully to keep
+quiet and is as quiet as a mouse. 276, Triebenfeld is crushed (not: admonished) by the news from Brzeg; the
+princesses are still in Vienna. 277, five other letters came with the Prince's (not: five servants); he could die of grief;
+Prince August acts from malice and nasty avarice (not: favourable times); Murat is arming; Napoleon has a great
+following. 278, Eberhard needs passports to travel abroad (not: into Courland). 279, no answer has come from
+Pourtalès; the Russian Emperor is soft-hearted; Napoleon is outlawed (not: despised); Triebenfeld lies ill with a
+fever (not: at Eichen, which was no place).
+
+272 page 4: the last word, "ist.", stands on a line of its own on the page; the transcription keeps it at
+the end of the line before.
+
+For a spot sheet:
+
+- 268: "Ex[?] v Kirch: Ex."; "18000" (first digit written over); "der sterb[liche]". 269: "Beugelin" (elsewhere
+  Beguelin). 269a: "sub G:" (or 5). 270: "Seite" (Lorraine); "Fullenbaum" (or Tüllenbaum); "ihm selbst". 271: "ohne ihm".
+- 272: "Reiße Geldes p". 273: "schicken wollen"; "den Hypothequen Bücher" (or "um"); "54500" (or 34500); "Heuthausen"
+  (the second letter could be o); "vermaladirtes".
+- 274: "darauf nicht die Rede"; "bedeut[et] worden"; "u der Fürst Kanzler". 275: "Kulm und Kaemen".
+- 276: the insertion "von fütt[?] und en[...]", partly lost in a hole; "Ruße fort".
+- 277: "ſizt, und bey Hofe"; "d[ie]ser Unterstützung"; "Europeis"; "Märte"; "Masse[na]" (the edge of the leaf); "Molis".
+- 279: "eingewebt"; "Grenoble und" (inserted above the line).

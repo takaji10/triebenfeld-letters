@@ -516,8 +516,8 @@ person:
         - url: /documents/oe1bu9454/274/
           en: 25 February 1815 · HZAN Oe 1 Bü 9454, document 274
           de: 25. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 274
-        why_en: At a commission under General Amstetten he was advised against submitting it for the time
-          being.
+        why_en: He was advised against submitting it for the time being to the commission under General
+          Amstetten.
         why_de: Bei einer Kommission unter General Amstetten wurde ihm die Einreichung vorerst widerraten.
       - links:
         - url: /documents/oe1bu9454/279/
@@ -16268,12 +16268,12 @@ person:
           Güter gegen seine Güter Szelce und Maderzewo bei Mysłowice eintauschen will (Ertrag 8000 Rthl,
           nach anderen 6000 Rthl).
   landskoy:
-    total: 4
+    total: 5
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 4
+      n: 5
       items:
       - links:
         - url: /documents/oe1bu9454/242/
@@ -16300,6 +16300,12 @@ person:
           to him of the Trąbczyn estates together with 8 years of revenues.
         why_de: Der Schreiber bittet einen General, beim Kaiser zu erwirken, dass ihm die Trąbczyner Güter
           samt 8 Jahren Revenuen zurückgegeben werden.
+      - links:
+        - url: /documents/oe1bu9454/270/
+          en: 2 February 1815 · HZAN Oe 1 Bü 9454, document 270
+          de: 2. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 270
+        why_en: Miączyński, husband of Prusimski's daughter, is a close friend of Count Lanskoy.
+        why_de: Miączyński, Ehemann der geborenen Prusimska, ist mit Graf Lanskoy eng befreundet.
       - links:
         - url: /documents/oe1bu9454/279/
           en: 18 March 1815 · HZAN Oe 1 Bü 9454, document 279
@@ -63578,119 +63584,6 @@ place:
         why_de: Sie erhielt die Güter 1806 zurück, belastet mit den Schulden des Vaters, mit den auf Kolno
           unter dem Fürsten Hohenlohe eingetragenen 160.000 Reichstalern und durch den Holzschlag des
           Generals von Sanitz in Pawłów verwüstet, der sie nun verklagt.
-  neisse:
-    total: 13
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 13
-      items:
-      - links:
-        - url: /documents/oe1bu9454/219/
-          en: 30 September 1811 · HZAN Oe 1 Bü 9454, document 219
-          de: 30. September 1811 · HZAN Oe 1 Bü 9454, Dokument 219
-        why_en: If the Prince agrees, Triebenfeld intends to travel to Nysa and exchange his own Blizanów
-          with Wartensleben's elder son in order to satisfy the creditors.
-        why_de: Bei Zustimmung will er nach Nysa reisen und sein Blizanów mit dem älteren Sohn Wartenslebens
-          tauschen, um die Gläubiger zu befriedigen.
-      - links:
-        - url: /documents/oe1bu9454/220/
-          en: 31 October 1811 · HZAN Oe 1 Bü 9454, document 220
-          de: 31. Oktober 1811 · HZAN Oe 1 Bü 9454, Dokument 220
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he came too
-          late to old Count Wartensleben in Nysa, who has already concluded a sale of Skorogoszcz with
-          a merchant from Kalisz.
-        why_de: Triebenfeld kam beim alten Grafen Wartensleben in Nysa zu spät, der über Skorogoszcz schon
-          mit einem Kaufmann aus Kalisz abgeschlossen hat.
-      - links:
-        - url: /documents/oe1bu9454/221/
-          en: 20 November 1811 · HZAN Oe 1 Bü 9454, document 221
-          de: 20. November 1811 · HZAN Oe 1 Bü 9454, Dokument 221
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he cannot
-          send the 12,000 Reichsthaler the Prince ordered from the Zagórów estates before two lawsuits
-          have been won.
-        why_de: Die befohlenen 12000 Rthl aus den Zagórówer Gütern kann Triebenfeld nicht senden, bevor
-          zwei Prozesse gewonnen sind.
-      - links:
-        - url: /documents/oe1bu9454/224/
-          en: December 1811 · HZAN Oe 1 Bü 9454, document 224
-          de: Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 224
-        why_en: Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, who is selling the Zagórów estates,
-          writes to Triebenfeld that General Schimmelpfennig wants them for 200,000 Reichsthaler.
-        why_de: Der Schreiber verhandelt über den Verkauf der Zagórówer Güter an General Schimmelpfennig,
-          der sie für 200/m Rthl erhalten will.
-      - links:
-        - url: /documents/oe1bu9454/223/
-          en: 4 December 1811 · HZAN Oe 1 Bü 9454, document 223
-          de: 4. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 223
-        why_en: Prince Hohenlohe-Ingelfingen tells the Prince's agent, Triebenfeld, of an exchange offer
-          from General von Schimmelpfennig, who wants to trade the Zagórów estates for his own debt-free
-          estates Szelce and Maderzewo near Mysłowice (yield 8,000 Reichsthaler, according to others 6,000).
-        why_de: Der Fürst berichtet über ein Tauschangebot des Generals v Schimmelpfennig, der die Zagorower
-          Güter gegen seine Güter Szelce und Maderzewo bei Mysłowice eintauschen will (Ertrag 8000 Rthl,
-          nach anderen 6000 Rthl).
-      - links:
-        - url: /documents/oe1bu9454/239/
-          en: 19 June 1813 · HZAN Oe 1 Bü 9454, document 239
-          de: 19. Juni 1813 · HZAN Oe 1 Bü 9454, Dokument 239
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, writes from Nysa,
-          where he arrived late because of gout, that the King left after three days for Teplitz, where
-          the Russian Emperor is staying with his sister; he says it is …
-        why_de: Wegen seines Podagras verspätet in Nysa angekommen, berichtet Triebenfeld, der König sei
-          nach drei Tagen Richtung Teplitz abgereist, wo der russische Kaiser bei seiner Schwester sei;
-          dass Kaiser Franz komme, werde bezweifelt.
-      - links:
-        - url: /documents/oe1bu9454/240/
-          en: 20 June 1813 · HZAN Oe 1 Bü 9454, document 240
-          de: 20. Juni 1813 · HZAN Oe 1 Bü 9454, Dokument 240
-        why_en: Zastrow is to command the militia at Nysa (55,000 men), while Ortel lies ill.
-        why_de: Zastrow soll die Landwehr in Nysa (55000 Mann) kommandieren, Ortel liege krank.
-      - links:
-        - url: /documents/oe1bu9454/241/
-          en: 22 June 1813 · HZAN Oe 1 Bü 9454, document 241
-          de: 22. Juni 1813 · HZAN Oe 1 Bü 9454, Dokument 241
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he has handed
-          General Gneisenau the Prince's letter at Nysa.
-        why_de: Triebenfeld hat General Gneisenau in Neisse das Schreiben des Fürsten übergeben.
-      - links:
-        - url: /documents/oe1bu9454/254/
-          en: November 1814 · HZAN Oe 1 Bü 9454, document 254
-          de: November 1814 · HZAN Oe 1 Bü 9454, Dokument 254
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, complains that
-          he is left without an answer and without money, and demands funds from the Prince.
-        why_de: Triebenfeld klagt, dass er ohne Antwort und Geld bleibt, und fordert Mittel.
-      - links:
-        - url: /documents/oe1bu9454/259/
-          en: 8 December 1814 · HZAN Oe 1 Bü 9454, document 259
-          de: 8. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 259
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he expects
-          State Chancellor Hardenberg's decision at any hour, ordering the Higher Provincial Court at
-          Brzeg to investigate the matter at once and report.
-        why_de: v. Triebenfeld erwartet stündlich Hardenbergs Resolution, dass das Oberlandesgericht Brzeg
-          die Sache schleunigst untersuchen und berichten soll.
-      - links:
-        - url: /documents/oe1bu9454/260/
-          en: 10 December 1814 · HZAN Oe 1 Bü 9454, document 260
-          de: 10. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 260
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he has sent
-          State Chancellor Hardenberg's resolution and the order to the Higher Provincial Court at Brzeg
-          to the Prince by express courier, and he is counting on Court Councillor Hahn.
-        why_de: Triebenfeld hat die Resolution Hardenbergs und die Verfügung an das Brieger Oberlandesgericht
-          per Estaffette übersandt und setzt auf Hoffrath Hahn.
-      - links:
-        - url: /documents/oe1bu9454/270/
-          en: 2 February 1815 · HZAN Oe 1 Bü 9454, document 270
-          de: 2. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 270
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Kalisz
-          will probably become Russian.
-        why_de: Kalisz wird wohl russisch.
-      - links:
-        - url: /documents/oe1bu9454/292/
-          en: 27 May 1815 · HZAN Oe 1 Bü 9454, document 292
-          de: 27. Mai 1815 · HZAN Oe 1 Bü 9454, Dokument 292
-        why_en: He suggests that the Prince approach the State Chancellor, Hardenberg, in person at Nysa.
-        why_de: Schlägt vor, den Fürst Kanzler in Nysa zu treffen.
   miedzyrzecz:
     total: 12
     groups:
@@ -63828,6 +63721,248 @@ place:
         why_de: Die Regierung zu Poznań sendet dem regierenden Fürsten zu Hohenlohe-Ingelfingen eine Ausfertigung
           des Kaufvertrags über die Güter Kolno und Kamionna mit dem Bankrendanten Leixner, den sie am
           selben Tag bestätigt hat.
+  neisse:
+    total: 12
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 12
+      items:
+      - links:
+        - url: /documents/oe1bu9454/219/
+          en: 30 September 1811 · HZAN Oe 1 Bü 9454, document 219
+          de: 30. September 1811 · HZAN Oe 1 Bü 9454, Dokument 219
+        why_en: If the Prince agrees, Triebenfeld intends to travel to Nysa and exchange his own Blizanów
+          with Wartensleben's elder son in order to satisfy the creditors.
+        why_de: Bei Zustimmung will er nach Nysa reisen und sein Blizanów mit dem älteren Sohn Wartenslebens
+          tauschen, um die Gläubiger zu befriedigen.
+      - links:
+        - url: /documents/oe1bu9454/220/
+          en: 31 October 1811 · HZAN Oe 1 Bü 9454, document 220
+          de: 31. Oktober 1811 · HZAN Oe 1 Bü 9454, Dokument 220
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he came too
+          late to old Count Wartensleben in Nysa, who has already concluded a sale of Skorogoszcz with
+          a merchant from Kalisz.
+        why_de: Triebenfeld kam beim alten Grafen Wartensleben in Nysa zu spät, der über Skorogoszcz schon
+          mit einem Kaufmann aus Kalisz abgeschlossen hat.
+      - links:
+        - url: /documents/oe1bu9454/221/
+          en: 20 November 1811 · HZAN Oe 1 Bü 9454, document 221
+          de: 20. November 1811 · HZAN Oe 1 Bü 9454, Dokument 221
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he cannot
+          send the 12,000 Reichsthaler the Prince ordered from the Zagórów estates before two lawsuits
+          have been won.
+        why_de: Die befohlenen 12000 Rthl aus den Zagórówer Gütern kann Triebenfeld nicht senden, bevor
+          zwei Prozesse gewonnen sind.
+      - links:
+        - url: /documents/oe1bu9454/224/
+          en: December 1811 · HZAN Oe 1 Bü 9454, document 224
+          de: Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 224
+        why_en: Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, who is selling the Zagórów estates,
+          writes to Triebenfeld that General Schimmelpfennig wants them for 200,000 Reichsthaler.
+        why_de: Der Schreiber verhandelt über den Verkauf der Zagórówer Güter an General Schimmelpfennig,
+          der sie für 200/m Rthl erhalten will.
+      - links:
+        - url: /documents/oe1bu9454/223/
+          en: 4 December 1811 · HZAN Oe 1 Bü 9454, document 223
+          de: 4. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 223
+        why_en: Prince Hohenlohe-Ingelfingen tells the Prince's agent, Triebenfeld, of an exchange offer
+          from General von Schimmelpfennig, who wants to trade the Zagórów estates for his own debt-free
+          estates Szelce and Maderzewo near Mysłowice (yield 8,000 Reichsthaler, according to others 6,000).
+        why_de: Der Fürst berichtet über ein Tauschangebot des Generals v Schimmelpfennig, der die Zagorower
+          Güter gegen seine Güter Szelce und Maderzewo bei Mysłowice eintauschen will (Ertrag 8000 Rthl,
+          nach anderen 6000 Rthl).
+      - links:
+        - url: /documents/oe1bu9454/239/
+          en: 19 June 1813 · HZAN Oe 1 Bü 9454, document 239
+          de: 19. Juni 1813 · HZAN Oe 1 Bü 9454, Dokument 239
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, writes from Nysa,
+          where he arrived late because of gout, that the King left after three days for Teplitz, where
+          the Russian Emperor is staying with his sister; he says it is …
+        why_de: Wegen seines Podagras verspätet in Nysa angekommen, berichtet Triebenfeld, der König sei
+          nach drei Tagen Richtung Teplitz abgereist, wo der russische Kaiser bei seiner Schwester sei;
+          dass Kaiser Franz komme, werde bezweifelt.
+      - links:
+        - url: /documents/oe1bu9454/240/
+          en: 20 June 1813 · HZAN Oe 1 Bü 9454, document 240
+          de: 20. Juni 1813 · HZAN Oe 1 Bü 9454, Dokument 240
+        why_en: Zastrow is to command the militia at Nysa (55,000 men), while Ortel lies ill.
+        why_de: Zastrow soll die Landwehr in Nysa (55000 Mann) kommandieren, Ortel liege krank.
+      - links:
+        - url: /documents/oe1bu9454/241/
+          en: 22 June 1813 · HZAN Oe 1 Bü 9454, document 241
+          de: 22. Juni 1813 · HZAN Oe 1 Bü 9454, Dokument 241
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he has handed
+          General Gneisenau the Prince's letter at Nysa.
+        why_de: Triebenfeld hat General Gneisenau in Neisse das Schreiben des Fürsten übergeben.
+      - links:
+        - url: /documents/oe1bu9454/254/
+          en: November 1814 · HZAN Oe 1 Bü 9454, document 254
+          de: November 1814 · HZAN Oe 1 Bü 9454, Dokument 254
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, complains that
+          he is left without an answer and without money, and demands funds from the Prince.
+        why_de: Triebenfeld klagt, dass er ohne Antwort und Geld bleibt, und fordert Mittel.
+      - links:
+        - url: /documents/oe1bu9454/259/
+          en: 8 December 1814 · HZAN Oe 1 Bü 9454, document 259
+          de: 8. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 259
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he expects
+          State Chancellor Hardenberg's decision at any hour, ordering the Higher Provincial Court at
+          Brzeg to investigate the matter at once and report.
+        why_de: v. Triebenfeld erwartet stündlich Hardenbergs Resolution, dass das Oberlandesgericht Brzeg
+          die Sache schleunigst untersuchen und berichten soll.
+      - links:
+        - url: /documents/oe1bu9454/260/
+          en: 10 December 1814 · HZAN Oe 1 Bü 9454, document 260
+          de: 10. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 260
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he has sent
+          State Chancellor Hardenberg's resolution and the order to the Higher Provincial Court at Brzeg
+          to the Prince by express courier, and he is counting on Court Councillor Hahn.
+        why_de: Triebenfeld hat die Resolution Hardenbergs und die Verfügung an das Brieger Oberlandesgericht
+          per Estaffette übersandt und setzt auf Hoffrath Hahn.
+      - links:
+        - url: /documents/oe1bu9454/292/
+          en: 27 May 1815 · HZAN Oe 1 Bü 9454, document 292
+          de: 27. Mai 1815 · HZAN Oe 1 Bü 9454, Dokument 292
+        why_en: He suggests that the Prince approach the State Chancellor, Hardenberg, in person at Nysa.
+        why_de: Schlägt vor, den Fürst Kanzler in Nysa zu treffen.
+  slupca:
+    total: 12
+    groups:
+    - key: register
+      en: Registers
+      de: Register
+      n: 5
+      items:
+      - links:
+        - url: /documents/apl399806603/1/
+          en: 8 February 1868 · APŁ 39/98/0/-/6603, document 1
+          de: 8. Februar 1868 · APŁ 39/98/0/-/6603, Dokument 1
+        why_en: Under the Ukases of 19 February (2 March) 1864, which made the peasants of the Kingdom
+          of Poland owners of the land they farmed, 91 farmsteads of the Łazińsk colony ("Колонія Лазинская"),
+          in the commune of Trąbczyn, circuit of Pyzdry …
+        why_de: Russische Liquidationstabelle der Kolonie Łazińsk („Колонія Лазинская“) im Gouvernement
+          Kalisch, Kreis Słupca, Bezirk Pyzdry, Gemeinde Trąbczyn, aus dem Amtsbereich der Kalischer Kommission
+          für Bauernangelegenheiten.
+      - links:
+        - url: /documents/app539680716/2/
+          en: 28 March 1868 · APP 53/968/0/-/716, document 2
+          de: 28. März 1868 · APP 53/968/0/-/716, Dokument 2
+        why_en: Albert Breyer's copy of the Russian liquidation table of the village of Emilienheim, "now
+          Mikhalenov", in the governorate of Kalisz, district of Słupca, circuit of Pyzdry, dated 28 March
+          1868, which fixed each settler's holding and the sum due to …
+        why_de: Albert Breyers russische Abschrift der Liquidationstabelle des Dorfes Emilienheim, „jetzt
+          Michalenow“, im Gouvernement Kalisz, Kreis Słupca, Bezirk Pyzdry, vom 28. März 1868.
+      - links:
+        - url: /documents/app539680716/4/
+          en: 29 June 1868 · APP 53/968/0/-/716, document 4
+          de: 29. Juni 1868 · APP 53/968/0/-/716, Dokument 4
+        why_en: Albert Breyer's copy of the Russian liquidation table of the colony of Łazińsk, in the
+          governorate of Kalisz, district of Słupca, circuit of Pyzdry, commune of Trąbczyn, dated Słupca,
+          29 June 1868, which fixed the colonists' holdings and the sum …
+        why_de: Albert Breyers russische Abschrift der Liquidationstabelle der Kolonie Łazińsk im Gouvernement
+          Kalisz, Kreis Słupca, Bezirk Pyzdry, Gemeinde Trąbczyn, datiert Słupca, 29. Juni 1868.
+      - links:
+        - url: /documents/apl399801333/1/
+          en: 1870 · APŁ 39/98/0/-/1333, document 1
+          de: 1870 · APŁ 39/98/0/-/1333, Dokument 1
+        why_en: Between 1864 and 1870, after the emancipation of the peasants of Russian Poland, the liquidation
+          of the Trąbczyn estate, which fixed what land each peasant household would own, produced a file
+          of 145 papers, consisting of petitions of the estate's …
+        why_de: Eingetragen sind Bittschriften des Bevollmächtigten Grodziecki, der Bauern von Trąbczyn,
+          Nowa Wieś und Marianton, einzelner Bauern, des Grafen Włodzimierz Miączyński und der Kolonisten
+          von Łazińsk; Abschriften und Übersetzungen der Beschlüsse des Kommissars des 5. Bezirks, meist
+          vom 13./25. Mai 1865 …
+      - links:
+        - url: /documents/apl399806603/6/
+          en: 1897 · APŁ 39/98/0/-/6603, document 6
+          de: 1897 · APŁ 39/98/0/-/6603, Dokument 6
+        why_en: After the survey of 1896, the peasant allotment of the colony "Łazińskie Olędry" in the
+          Słupca district was entered in the liquidation table, for entries 1 to 96, giving the land under
+          buildings and gardens, arable, meadow, pasture, unusable and …
+        why_de: Verzeichnis des bäuerlichen Anteils, der in der Liquidationstabelle der Kolonie „Łazińskie
+          Olędry“ im Kreis Słupca eingetragen ist, nach der Vermessung, und zwar für die Einträge 1 bis
+          96 der Tabelle, unter ihren Nummern, die Fläche unter Gebäuden und Gärten, Acker …
+    - key: certified_copy
+      en: Certified Copies
+      de: Beglaubigte Abschriften
+      n: 4
+      items:
+      - links:
+        - url: /documents/oe1bu14525/23/
+          en: 28 January 1803 · Oe 1 Bü 14525, document 23
+          de: 28. Januar 1803 · Oe 1 Bü 14525, Dokument 23
+        why_en: The Government at Kalisz values the estate of Szetlewek in the Konin district, which belongs
+          to Prince Friedrich Ludwig of Hohenlohe-Ingelfingen, at 31,171 Reichsthaler 23 Groschen 4 Pfennig,
+          after deducting the stock, which belongs to the lessee.
+        why_de: Gerichtlicher Wertanschlag des Guts Szetlewek im Koniner Kreis, den die Regierung zu Kalisz
+          für Friedrich Ludwig, regierenden Fürsten zu Hohenlohe-Ingelfingen, ausfertigen ließ.
+      - links:
+        - url: /documents/apl399806603/2/
+          en: 10 September 1869 · APŁ 39/98/0/-/6603, document 2
+          de: 10. September 1869 · APŁ 39/98/0/-/6603, Dokument 2
+        why_en: In a copy of the liquidation table of the Łazińsk colony, made at the Kalisz Commission
+          for Peasant Affairs under article 56 of the Ukase of 19 February (2 March) 1864 to be kept at
+          the Governorate Government, Kalisz, on …
+        why_de: Abschrift derselben Liquidationstabelle der Kolonie Łazińsk, nach Artikel 56 des Ukases
+          vom 19. Februar (2. März) 1864 bei der Kalischer Kommission für Bauernangelegenheiten zur Aufbewahrung
+          in der Gouvernementsregierung angefertigt, Kalisch, 10. September 1869, mit zwei Unterschriften.
+      - links:
+        - url: /documents/apl399806603/4/
+          en: 12 October 1894 · APŁ 39/98/0/-/6603, document 4
+          de: 12. Oktober 1894 · APŁ 39/98/0/-/6603, Dokument 4
+        why_en: Besides they received 10 Morgen 154 rods of unusable land under roads and boundaries,
+          in all 393 Morgen 154 rods, within the boundaries described in the record of the commissioner
+          of the Słupca district of 27 and 28 June 1893.
+        why_de: Dafür erhielten sie herrschaftliches nutzbares Land zu vollem Eigentum, nämlich 84 Höfe
+          je 4 Morgen, sieben Höfe je 6 Morgen, Nr. 47 5 Morgen, zusammen 383 Morgen, dazu 10 Morgen 154
+          Ruten Unland unter Wegen und Grenzen, insgesamt 393 Morgen …
+      - links:
+        - url: /documents/apl399806603/5/
+          en: 29 November 1897 · APŁ 39/98/0/-/6603, document 5
+          de: 29. November 1897 · APŁ 39/98/0/-/6603, Dokument 5
+        why_en: After a survey by a surveyor in 1896, the Kalisz Governorate Board for Peasant Affairs
+          resolved on 29 November 1897 that the whole peasant allotment of the Łazińsk colony, with the
+          land the peasants received for giving up their forest …
+        why_de: Beglaubigte Abschrift, Kalisch, 14. Juli 1901, der Eintragung in die Liquidationstabelle
+          nach dem Beschluss der Kalischer Gouvernementsbehörde für Bauernangelegenheiten vom 29. November
+          1897.
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 2
+      items:
+      - links:
+        - url: /documents/oe1bu9454/179/
+          en: 1 May 1806 · HZAN Oe 1 Bü 9454, document 179
+          de: 1. Mai 1806 · HZAN Oe 1 Bü 9454, Dokument 179
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
+          division of the estates into settlers' holdings and the Pszczew affair have been approved by
+          the King and that the yield of the estates has been fixed at 40,260 …
+        why_de: Triebenfeld meldet, dass Dismembration und Pszczew-Sache vom König genehmigt sind und
+          der Ertrag der Güter auf 40260 Rthl festgesetzt ist.
+      - links:
+        - url: /documents/oe1bu9454/271/
+          en: 13 February 1815 · HZAN Oe 1 Bü 9454, document 271
+          de: 13. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 271
+        why_en: He says the Polish border over Słupca near Pyzdry, the Warta and the Prosna has been accepted,
+          and that the King of Saxony keeps Dresden, Leipzig and Bautzen.
+        why_de: Die polnische Grenze über Słupca bei Pyzdry, Warthe und Prosna sei angenommen, der König
+          von Sachsen behalte Dresden, Leipzig und Bautzen.
+    - key: note
+      en: Notes
+      de: Notizen
+      n: 1
+      items:
+      - links:
+        - url: /documents/app539680669/1/
+          en: July 1936 · APP 53/968/0/-/669, document 1
+          de: Juli 1936 · APP 53/968/0/-/669, Dokument 1
+        why_en: In July 1936 the historian Albert Breyer wrote down what the people of the German settlements
+          of the commune of Trąbczyn told him.
+        why_de: Notizbuch Albert Breyers, mit Bleistift geschrieben, auf dem Umschlag „Juli 1936“, „Łazinsk“
+          und „Emilienheim“.
   stoki:
     total: 15
     groups:
@@ -64001,133 +64136,6 @@ place:
           de: S. 42
         why_en: ''
         why_de: ''
-  slupca:
-    total: 11
-    groups:
-    - key: register
-      en: Registers
-      de: Register
-      n: 5
-      items:
-      - links:
-        - url: /documents/apl399806603/1/
-          en: 8 February 1868 · APŁ 39/98/0/-/6603, document 1
-          de: 8. Februar 1868 · APŁ 39/98/0/-/6603, Dokument 1
-        why_en: Under the Ukases of 19 February (2 March) 1864, which made the peasants of the Kingdom
-          of Poland owners of the land they farmed, 91 farmsteads of the Łazińsk colony ("Колонія Лазинская"),
-          in the commune of Trąbczyn, circuit of Pyzdry …
-        why_de: Russische Liquidationstabelle der Kolonie Łazińsk („Колонія Лазинская“) im Gouvernement
-          Kalisch, Kreis Słupca, Bezirk Pyzdry, Gemeinde Trąbczyn, aus dem Amtsbereich der Kalischer Kommission
-          für Bauernangelegenheiten.
-      - links:
-        - url: /documents/app539680716/2/
-          en: 28 March 1868 · APP 53/968/0/-/716, document 2
-          de: 28. März 1868 · APP 53/968/0/-/716, Dokument 2
-        why_en: Albert Breyer's copy of the Russian liquidation table of the village of Emilienheim, "now
-          Mikhalenov", in the governorate of Kalisz, district of Słupca, circuit of Pyzdry, dated 28 March
-          1868, which fixed each settler's holding and the sum due to …
-        why_de: Albert Breyers russische Abschrift der Liquidationstabelle des Dorfes Emilienheim, „jetzt
-          Michalenow“, im Gouvernement Kalisz, Kreis Słupca, Bezirk Pyzdry, vom 28. März 1868.
-      - links:
-        - url: /documents/app539680716/4/
-          en: 29 June 1868 · APP 53/968/0/-/716, document 4
-          de: 29. Juni 1868 · APP 53/968/0/-/716, Dokument 4
-        why_en: Albert Breyer's copy of the Russian liquidation table of the colony of Łazińsk, in the
-          governorate of Kalisz, district of Słupca, circuit of Pyzdry, commune of Trąbczyn, dated Słupca,
-          29 June 1868, which fixed the colonists' holdings and the sum …
-        why_de: Albert Breyers russische Abschrift der Liquidationstabelle der Kolonie Łazińsk im Gouvernement
-          Kalisz, Kreis Słupca, Bezirk Pyzdry, Gemeinde Trąbczyn, datiert Słupca, 29. Juni 1868.
-      - links:
-        - url: /documents/apl399801333/1/
-          en: 1870 · APŁ 39/98/0/-/1333, document 1
-          de: 1870 · APŁ 39/98/0/-/1333, Dokument 1
-        why_en: Between 1864 and 1870, after the emancipation of the peasants of Russian Poland, the liquidation
-          of the Trąbczyn estate, which fixed what land each peasant household would own, produced a file
-          of 145 papers, consisting of petitions of the estate's …
-        why_de: Eingetragen sind Bittschriften des Bevollmächtigten Grodziecki, der Bauern von Trąbczyn,
-          Nowa Wieś und Marianton, einzelner Bauern, des Grafen Włodzimierz Miączyński und der Kolonisten
-          von Łazińsk; Abschriften und Übersetzungen der Beschlüsse des Kommissars des 5. Bezirks, meist
-          vom 13./25. Mai 1865 …
-      - links:
-        - url: /documents/apl399806603/6/
-          en: 1897 · APŁ 39/98/0/-/6603, document 6
-          de: 1897 · APŁ 39/98/0/-/6603, Dokument 6
-        why_en: After the survey of 1896, the peasant allotment of the colony "Łazińskie Olędry" in the
-          Słupca district was entered in the liquidation table, for entries 1 to 96, giving the land under
-          buildings and gardens, arable, meadow, pasture, unusable and …
-        why_de: Verzeichnis des bäuerlichen Anteils, der in der Liquidationstabelle der Kolonie „Łazińskie
-          Olędry“ im Kreis Słupca eingetragen ist, nach der Vermessung, und zwar für die Einträge 1 bis
-          96 der Tabelle, unter ihren Nummern, die Fläche unter Gebäuden und Gärten, Acker …
-    - key: certified_copy
-      en: Certified Copies
-      de: Beglaubigte Abschriften
-      n: 3
-      items:
-      - links:
-        - url: /documents/apl399806603/2/
-          en: 10 September 1869 · APŁ 39/98/0/-/6603, document 2
-          de: 10. September 1869 · APŁ 39/98/0/-/6603, Dokument 2
-        why_en: In a copy of the liquidation table of the Łazińsk colony, made at the Kalisz Commission
-          for Peasant Affairs under article 56 of the Ukase of 19 February (2 March) 1864 to be kept at
-          the Governorate Government, Kalisz, on …
-        why_de: Abschrift derselben Liquidationstabelle der Kolonie Łazińsk, nach Artikel 56 des Ukases
-          vom 19. Februar (2. März) 1864 bei der Kalischer Kommission für Bauernangelegenheiten zur Aufbewahrung
-          in der Gouvernementsregierung angefertigt, Kalisch, 10. September 1869, mit zwei Unterschriften.
-      - links:
-        - url: /documents/apl399806603/4/
-          en: 12 October 1894 · APŁ 39/98/0/-/6603, document 4
-          de: 12. Oktober 1894 · APŁ 39/98/0/-/6603, Dokument 4
-        why_en: Besides they received 10 Morgen 154 rods of unusable land under roads and boundaries,
-          in all 393 Morgen 154 rods, within the boundaries described in the record of the commissioner
-          of the Słupca district of 27 and 28 June 1893.
-        why_de: Dafür erhielten sie herrschaftliches nutzbares Land zu vollem Eigentum, nämlich 84 Höfe
-          je 4 Morgen, sieben Höfe je 6 Morgen, Nr. 47 5 Morgen, zusammen 383 Morgen, dazu 10 Morgen 154
-          Ruten Unland unter Wegen und Grenzen, insgesamt 393 Morgen …
-      - links:
-        - url: /documents/apl399806603/5/
-          en: 29 November 1897 · APŁ 39/98/0/-/6603, document 5
-          de: 29. November 1897 · APŁ 39/98/0/-/6603, Dokument 5
-        why_en: After a survey by a surveyor in 1896, the Kalisz Governorate Board for Peasant Affairs
-          resolved on 29 November 1897 that the whole peasant allotment of the Łazińsk colony, with the
-          land the peasants received for giving up their forest …
-        why_de: Beglaubigte Abschrift, Kalisch, 14. Juli 1901, der Eintragung in die Liquidationstabelle
-          nach dem Beschluss der Kalischer Gouvernementsbehörde für Bauernangelegenheiten vom 29. November
-          1897.
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 2
-      items:
-      - links:
-        - url: /documents/oe1bu9454/179/
-          en: 1 May 1806 · HZAN Oe 1 Bü 9454, document 179
-          de: 1. Mai 1806 · HZAN Oe 1 Bü 9454, Dokument 179
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
-          division of the estates into settlers' holdings and the Pszczew affair have been approved by
-          the King and that the yield of the estates has been fixed at 40,260 …
-        why_de: Triebenfeld meldet, dass Dismembration und Pszczew-Sache vom König genehmigt sind und
-          der Ertrag der Güter auf 40260 Rthl festgesetzt ist.
-      - links:
-        - url: /documents/oe1bu9454/271/
-          en: 13 February 1815 · HZAN Oe 1 Bü 9454, document 271
-          de: 13. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 271
-        why_en: He says the Polish border over Słupca near Pyzdry, the Warta and the Prosna has been accepted,
-          and that the King of Saxony keeps Dresden, Leipzig and Bautzen.
-        why_de: Die polnische Grenze über Słupca bei Pyzdry, Warthe und Prosna sei angenommen, der König
-          von Sachsen behalte Dresden, Leipzig und Bautzen.
-    - key: note
-      en: Notes
-      de: Notizen
-      n: 1
-      items:
-      - links:
-        - url: /documents/app539680669/1/
-          en: July 1936 · APP 53/968/0/-/669, document 1
-          de: Juli 1936 · APP 53/968/0/-/669, Dokument 1
-        why_en: In July 1936 the historian Albert Breyer wrote down what the people of the German settlements
-          of the commune of Trąbczyn told him.
-        why_de: Notizbuch Albert Breyers, mit Bleistift geschrieben, auf dem Umschlag „Juli 1936“, „Łazinsk“
-          und „Emilienheim“.
   lowyn:
     total: 13
     groups:
@@ -69285,36 +69293,6 @@ place:
           de: 20. November 1811 · HZAN Oe 1 Bü 9454, Dokument 221
         why_en: He rejects Wołczyn and Skorogoszcz.
         why_de: Wołczyn und Skorogoszcz lehnt er ab.
-  wartenberg:
-    total: 3
-    groups:
-    - key: letter
-      en: Letters
-      de: Briefe
-      n: 3
-      items:
-      - links:
-        - url: /documents/oe1bu9454/237/
-          en: 29 April 1813 · HZAN Oe 1 Bü 9454, document 237
-          de: 29. April 1813 · HZAN Oe 1 Bü 9454, Dokument 237
-        why_en: The steward König posted his last letter at Syców instead of sending it to Sławięcice.
-        why_de: Amtmann König gab seinen letzten Brief in Syców zur Post, statt ihn nach Sławięcice zu
-          schicken.
-      - links:
-        - url: /documents/oe1bu9454/238/
-          en: 7 May 1813 · HZAN Oe 1 Bü 9454, document 238
-          de: 7. Mai 1813 · HZAN Oe 1 Bü 9454, Dokument 238
-        why_en: An earlier letter from Triebenfeld was probably lost in the fire at the post house in
-          Syców.
-        why_de: Hohenlohe klagt, dass Trzciński nichts gezahlt und Zerboni seine Verbindlichkeiten nicht
-          erfüllt habe.
-      - links:
-        - url: /documents/oe1bu9454/268/
-          en: 20 January 1815 · HZAN Oe 1 Bü 9454, document 268
-          de: 20. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 268
-        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, confirms the receipt
-          of 1,125 gulden in paper money.
-        why_de: Triebenfeld bestätigt den Empfang von 1125 fl Papiergeld.
   trabczynskie-nowe-oledry:
     total: 3
     groups:
@@ -69877,6 +69855,29 @@ place:
           from its share of partitioned Poland, counted the houses, churches and Christian and Jewish
           inhabitants, men and women, of the villages around Konin; the survey is undated.
         why_de: Sechs Seiten einer Tabelle der Dörfer aus den Akten der preußischen Verwaltung Südpreußens.
+  wartenberg:
+    total: 2
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 2
+      items:
+      - links:
+        - url: /documents/oe1bu9454/237/
+          en: 29 April 1813 · HZAN Oe 1 Bü 9454, document 237
+          de: 29. April 1813 · HZAN Oe 1 Bü 9454, Dokument 237
+        why_en: The steward König posted his last letter at Syców instead of sending it to Sławięcice.
+        why_de: Amtmann König gab seinen letzten Brief in Syców zur Post, statt ihn nach Sławięcice zu
+          schicken.
+      - links:
+        - url: /documents/oe1bu9454/238/
+          en: 7 May 1813 · HZAN Oe 1 Bü 9454, document 238
+          de: 7. Mai 1813 · HZAN Oe 1 Bü 9454, Dokument 238
+        why_en: An earlier letter from Triebenfeld was probably lost in the fire at the post house in
+          Syców.
+        why_de: Hohenlohe klagt, dass Trzciński nichts gezahlt und Zerboni seine Verbindlichkeiten nicht
+          erfüllt habe.
   szczytniki:
     total: 2
     groups:

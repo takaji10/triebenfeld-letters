@@ -7500,7 +7500,7 @@
    },
    {
     "uid": "oe1bu9454-268",
-    "surface": "Trąbczyner",
+    "surface": "Trąpcziner",
     "page": 1,
     "page_id": "0487_a2",
     "scan": "Oe_1_Bu_9454_0487_a2-L268_01.jpg",
@@ -7518,7 +7518,7 @@
    },
    {
     "uid": "oe1bu9454-269",
-    "surface": "Trąbczyn",
+    "surface": "Trąpczin",
     "page": 1,
     "page_id": "0489_b",
     "scan": "Oe_1_Bu_9454_0489_b-L269_01.jpg",
@@ -7527,7 +7527,7 @@
    },
    {
     "uid": "oe1bu9454-269",
-    "surface": "Trąbczyn",
+    "surface": "Trąpczin",
     "page": 1,
     "page_id": "0489_b",
     "scan": "Oe_1_Bu_9454_0489_b-L269_01.jpg",
@@ -7536,7 +7536,7 @@
    },
    {
     "uid": "oe1bu9454-270",
-    "surface": "Trąbczyn",
+    "surface": "Trąpczin",
     "page": 1,
     "page_id": "0491_b",
     "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
@@ -7572,7 +7572,7 @@
    },
    {
     "uid": "oe1bu9454-274",
-    "surface": "Trąbczyner",
+    "surface": "Trąpcziner",
     "page": 2,
     "page_id": "0500_a1",
     "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
@@ -7581,7 +7581,7 @@
    },
    {
     "uid": "oe1bu9454-275",
-    "surface": "Trąbczyn",
+    "surface": "Trąpczin",
     "page": 1,
     "page_id": "0501_b",
     "scan": "Oe_1_Bu_9454_0501_b-L275_01.jpg",
@@ -47788,7 +47788,7 @@
    },
    {
     "uid": "oe1bu9454-271",
-    "surface": "Peisern",
+    "surface": "Peysern",
     "page": 1,
     "page_id": "0493_b",
     "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
@@ -51477,7 +51477,7 @@
  {
   "entity": "wuerttemberg",
   "display": "Württemberg",
-  "count": 39,
+  "count": 40,
   "documents": [
    "iiihamdaiiinr12765-22",
    "iiihamdaiiinr12765-23",
@@ -51651,6 +51651,15 @@
     "scan": "Oe_1_Bu_9454_0487_a2-L268_01.jpg",
     "line": 19047,
     "doc_line": 26
+   },
+   {
+    "uid": "oe1bu9454-268",
+    "surface": "Wurtemberg",
+    "page": 2,
+    "page_id": "0488_a1",
+    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
+    "line": 19065,
+    "doc_line": 43
    },
    {
     "uid": "oe1bu9454-268",
@@ -57154,6 +57163,243 @@
   ]
  },
  {
+  "entity": "slupca",
+  "display": "Słupca",
+  "count": 24,
+  "documents": [
+   "apl399801333-1",
+   "apl399806603-1",
+   "apl399806603-2",
+   "apl399806603-4",
+   "apl399806603-5",
+   "apl399806603-6",
+   "app539680669-1",
+   "app539680716-2",
+   "app539680716-4",
+   "oe1bu14525-23",
+   "oe1bu9454-179",
+   "oe1bu9454-271"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu14525-23",
+    "surface": "Slupce",
+    "page": 2,
+    "page_id": "0092_a2",
+    "scan": "Oe_1_Bu_14525_0092_a2-L23_02.jpg",
+    "line": 2968,
+    "doc_line": 29
+   },
+   {
+    "uid": "oe1bu9454-179",
+    "surface": "Słupca",
+    "page": 1,
+    "page_id": "0336_a2",
+    "scan": "Oe_1_Bu_9454_0336_a2-L179_01.jpg",
+    "line": 12683,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-271",
+    "surface": "Slupce",
+    "page": 1,
+    "page_id": "0493_b",
+    "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
+    "line": 19264,
+    "doc_line": 5
+   },
+   {
+    "uid": "apl399806603-1",
+    "surface": "Слупецкаго",
+    "page": 1,
+    "page_id": "0000_a",
+    "scan": "APL_39_98_0_6603_0000_a-L1_01.jpg",
+    "line": 5,
+    "doc_line": 3
+   },
+   {
+    "uid": "app539680716-2",
+    "surface": "Слупецк",
+    "page": 1,
+    "page_id": "5163_a2",
+    "scan": "APP_53_968_0_716_5163_a2-L2_01.jpg",
+    "line": 55,
+    "doc_line": 1
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Слупецк",
+    "page": 1,
+    "page_id": "5165_a1",
+    "scan": "APP_53_968_0_716_5165_a1-L4_01.jpg",
+    "line": 116,
+    "doc_line": 2
+   },
+   {
+    "uid": "app539680716-4",
+    "surface": "Слупца",
+    "page": 8,
+    "page_id": "5169_a2",
+    "scan": "APP_53_968_0_716_5169_a2-L5_01.jpg",
+    "line": 226,
+    "doc_line": 105
+   },
+   {
+    "uid": "apl399806603-2",
+    "surface": "Слупецкаго",
+    "page": 1,
+    "page_id": "0015_a",
+    "scan": "APL_39_98_0_6603_0015_a-L2_01.jpg",
+    "line": 139,
+    "doc_line": 3
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупцк",
+    "page": 5,
+    "page_id": "0005_a",
+    "scan": "APL_39_98_0_1333_0005_a-L1_05.jpg",
+    "line": 51,
+    "doc_line": 45
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупецк",
+    "page": 10,
+    "page_id": "0010_a",
+    "scan": "APL_39_98_0_1333_0010_a-L1_10.jpg",
+    "line": 112,
+    "doc_line": 101
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупецк",
+    "page": 11,
+    "page_id": "0011_a",
+    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
+    "line": 119,
+    "doc_line": 107
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупецк",
+    "page": 11,
+    "page_id": "0011_a",
+    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
+    "line": 121,
+    "doc_line": 109
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупецк",
+    "page": 11,
+    "page_id": "0011_a",
+    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
+    "line": 122,
+    "doc_line": 110
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупецк",
+    "page": 11,
+    "page_id": "0011_a",
+    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
+    "line": 124,
+    "doc_line": 112
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупецк",
+    "page": 12,
+    "page_id": "0012_a",
+    "scan": "APL_39_98_0_1333_0012_a-L1_12.jpg",
+    "line": 128,
+    "doc_line": 115
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупц",
+    "page": 12,
+    "page_id": "0012_a",
+    "scan": "APL_39_98_0_1333_0012_a-L1_12.jpg",
+    "line": 131,
+    "doc_line": 118
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупц",
+    "page": 13,
+    "page_id": "0013_a",
+    "scan": "APL_39_98_0_1333_0013_a-L1_13.jpg",
+    "line": 144,
+    "doc_line": 130
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слупецкаго",
+    "page": 13,
+    "page_id": "0013_a",
+    "scan": "APL_39_98_0_1333_0013_a-L1_13.jpg",
+    "line": 153,
+    "doc_line": 139
+   },
+   {
+    "uid": "apl399801333-1",
+    "surface": "Слуп.",
+    "page": 13,
+    "page_id": "0013_a",
+    "scan": "APL_39_98_0_1333_0013_a-L1_13.jpg",
+    "line": 154,
+    "doc_line": 140
+   },
+   {
+    "uid": "apl399806603-4",
+    "surface": "Слупецкаго",
+    "page": 1,
+    "page_id": "0031_a",
+    "scan": "APL_39_98_0_6603_0031_a-L4_01.jpg",
+    "line": 303,
+    "doc_line": 3
+   },
+   {
+    "uid": "apl399806603-4",
+    "surface": "Слупецкаго",
+    "page": 2,
+    "page_id": "0032_a",
+    "scan": "APL_39_98_0_6603_0032_a-L4_02.jpg",
+    "line": 339,
+    "doc_line": 38
+   },
+   {
+    "uid": "apl399806603-6",
+    "surface": "Слупецкаго",
+    "page": 1,
+    "page_id": "0034_a",
+    "scan": "APL_39_98_0_6603_0034_a-L6_01.jpg",
+    "line": 383,
+    "doc_line": 2
+   },
+   {
+    "uid": "apl399806603-5",
+    "surface": "Слупецкаго",
+    "page": 1,
+    "page_id": "0033_a",
+    "scan": "APL_39_98_0_6603_0033_a-L5_01.jpg",
+    "line": 355,
+    "doc_line": 3
+   },
+   {
+    "uid": "app539680669-1",
+    "surface": "Słupca",
+    "page": 3,
+    "page_id": "0002_a2",
+    "scan": "APP_53_968_0_669_0002_a2-L1_03.jpg",
+    "line": 30,
+    "doc_line": 26
+   }
+  ]
+ },
+ {
   "entity": "frankreich",
   "display": "Frankreich",
   "count": 24,
@@ -57850,233 +58096,6 @@
     "scan": "III_HA_MdA_III_Nr_12366_0016_a2-L4_07.jpg",
     "line": 140,
     "doc_line": 31
-   }
-  ]
- },
- {
-  "entity": "slupca",
-  "display": "Słupca",
-  "count": 23,
-  "documents": [
-   "apl399801333-1",
-   "apl399806603-1",
-   "apl399806603-2",
-   "apl399806603-4",
-   "apl399806603-5",
-   "apl399806603-6",
-   "app539680669-1",
-   "app539680716-2",
-   "app539680716-4",
-   "oe1bu9454-179",
-   "oe1bu9454-271"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-179",
-    "surface": "Słupca",
-    "page": 1,
-    "page_id": "0336_a2",
-    "scan": "Oe_1_Bu_9454_0336_a2-L179_01.jpg",
-    "line": 12683,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-271",
-    "surface": "Słupca",
-    "page": 1,
-    "page_id": "0493_b",
-    "scan": "Oe_1_Bu_9454_0493_b-L271_01.jpg",
-    "line": 19264,
-    "doc_line": 5
-   },
-   {
-    "uid": "apl399806603-1",
-    "surface": "Слупецкаго",
-    "page": 1,
-    "page_id": "0000_a",
-    "scan": "APL_39_98_0_6603_0000_a-L1_01.jpg",
-    "line": 5,
-    "doc_line": 3
-   },
-   {
-    "uid": "app539680716-2",
-    "surface": "Слупецк",
-    "page": 1,
-    "page_id": "5163_a2",
-    "scan": "APP_53_968_0_716_5163_a2-L2_01.jpg",
-    "line": 55,
-    "doc_line": 1
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Слупецк",
-    "page": 1,
-    "page_id": "5165_a1",
-    "scan": "APP_53_968_0_716_5165_a1-L4_01.jpg",
-    "line": 116,
-    "doc_line": 2
-   },
-   {
-    "uid": "app539680716-4",
-    "surface": "Слупца",
-    "page": 8,
-    "page_id": "5169_a2",
-    "scan": "APP_53_968_0_716_5169_a2-L5_01.jpg",
-    "line": 226,
-    "doc_line": 105
-   },
-   {
-    "uid": "apl399806603-2",
-    "surface": "Слупецкаго",
-    "page": 1,
-    "page_id": "0015_a",
-    "scan": "APL_39_98_0_6603_0015_a-L2_01.jpg",
-    "line": 139,
-    "doc_line": 3
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупцк",
-    "page": 5,
-    "page_id": "0005_a",
-    "scan": "APL_39_98_0_1333_0005_a-L1_05.jpg",
-    "line": 51,
-    "doc_line": 45
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупецк",
-    "page": 10,
-    "page_id": "0010_a",
-    "scan": "APL_39_98_0_1333_0010_a-L1_10.jpg",
-    "line": 112,
-    "doc_line": 101
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупецк",
-    "page": 11,
-    "page_id": "0011_a",
-    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
-    "line": 119,
-    "doc_line": 107
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупецк",
-    "page": 11,
-    "page_id": "0011_a",
-    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
-    "line": 121,
-    "doc_line": 109
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупецк",
-    "page": 11,
-    "page_id": "0011_a",
-    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
-    "line": 122,
-    "doc_line": 110
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупецк",
-    "page": 11,
-    "page_id": "0011_a",
-    "scan": "APL_39_98_0_1333_0011_a-L1_11.jpg",
-    "line": 124,
-    "doc_line": 112
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупецк",
-    "page": 12,
-    "page_id": "0012_a",
-    "scan": "APL_39_98_0_1333_0012_a-L1_12.jpg",
-    "line": 128,
-    "doc_line": 115
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупц",
-    "page": 12,
-    "page_id": "0012_a",
-    "scan": "APL_39_98_0_1333_0012_a-L1_12.jpg",
-    "line": 131,
-    "doc_line": 118
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупц",
-    "page": 13,
-    "page_id": "0013_a",
-    "scan": "APL_39_98_0_1333_0013_a-L1_13.jpg",
-    "line": 144,
-    "doc_line": 130
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слупецкаго",
-    "page": 13,
-    "page_id": "0013_a",
-    "scan": "APL_39_98_0_1333_0013_a-L1_13.jpg",
-    "line": 153,
-    "doc_line": 139
-   },
-   {
-    "uid": "apl399801333-1",
-    "surface": "Слуп.",
-    "page": 13,
-    "page_id": "0013_a",
-    "scan": "APL_39_98_0_1333_0013_a-L1_13.jpg",
-    "line": 154,
-    "doc_line": 140
-   },
-   {
-    "uid": "apl399806603-4",
-    "surface": "Слупецкаго",
-    "page": 1,
-    "page_id": "0031_a",
-    "scan": "APL_39_98_0_6603_0031_a-L4_01.jpg",
-    "line": 303,
-    "doc_line": 3
-   },
-   {
-    "uid": "apl399806603-4",
-    "surface": "Слупецкаго",
-    "page": 2,
-    "page_id": "0032_a",
-    "scan": "APL_39_98_0_6603_0032_a-L4_02.jpg",
-    "line": 339,
-    "doc_line": 38
-   },
-   {
-    "uid": "apl399806603-6",
-    "surface": "Слупецкаго",
-    "page": 1,
-    "page_id": "0034_a",
-    "scan": "APL_39_98_0_6603_0034_a-L6_01.jpg",
-    "line": 383,
-    "doc_line": 2
-   },
-   {
-    "uid": "apl399806603-5",
-    "surface": "Слупецкаго",
-    "page": 1,
-    "page_id": "0033_a",
-    "scan": "APL_39_98_0_6603_0033_a-L5_01.jpg",
-    "line": 355,
-    "doc_line": 3
-   },
-   {
-    "uid": "app539680669-1",
-    "surface": "Słupca",
-    "page": 3,
-    "page_id": "0002_a2",
-    "scan": "APP_53_968_0_669_0002_a2-L1_03.jpg",
-    "line": 30,
-    "doc_line": 26
    }
   ]
  },
@@ -58928,199 +58947,6 @@
   ]
  },
  {
-  "entity": "neisse",
-  "display": "Nysa (Neisse)",
-  "count": 19,
-  "documents": [
-   "oe1bu9454-219",
-   "oe1bu9454-220",
-   "oe1bu9454-221",
-   "oe1bu9454-223",
-   "oe1bu9454-224",
-   "oe1bu9454-239",
-   "oe1bu9454-240",
-   "oe1bu9454-241",
-   "oe1bu9454-254",
-   "oe1bu9454-259",
-   "oe1bu9454-260",
-   "oe1bu9454-270",
-   "oe1bu9454-292"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-219",
-    "surface": "Neisse",
-    "page": 1,
-    "page_id": "0411_b",
-    "scan": "Oe_1_Bu_9454_0411_b-L219_01.jpg",
-    "line": 15861,
-    "doc_line": 9
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Neisse",
-    "page": 1,
-    "page_id": "0412_a",
-    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
-    "line": 15892,
-    "doc_line": 8
-   },
-   {
-    "uid": "oe1bu9454-220",
-    "surface": "Neisse",
-    "page": 1,
-    "page_id": "0412_a",
-    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
-    "line": 15903,
-    "doc_line": 19
-   },
-   {
-    "uid": "oe1bu9454-221",
-    "surface": "Neisse",
-    "page": 2,
-    "page_id": "0415_a1",
-    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
-    "line": 16018,
-    "doc_line": 72
-   },
-   {
-    "uid": "oe1bu9454-224",
-    "surface": "Neisse",
-    "page": 4,
-    "page_id": "0425_a",
-    "scan": "Oe_1_Bu_9454_0425_a-L224_04.jpg",
-    "line": 16481,
-    "doc_line": 108
-   },
-   {
-    "uid": "oe1bu9454-223",
-    "surface": "Neisse",
-    "page": 3,
-    "page_id": "0419_a2",
-    "scan": "Oe_1_Bu_9454_0419_a2-L223_03.jpg",
-    "line": 16175,
-    "doc_line": 72
-   },
-   {
-    "uid": "oe1bu9454-239",
-    "surface": "Neisse",
-    "page": 1,
-    "page_id": "0447_b",
-    "scan": "Oe_1_Bu_9454_0447_b-L239_01.jpg",
-    "line": 17418,
-    "doc_line": 4
-   },
-   {
-    "uid": "oe1bu9454-239",
-    "surface": "Neisse",
-    "page": 2,
-    "page_id": "0448_a1",
-    "scan": "Oe_1_Bu_9454_0448_a1-L239_02.jpg",
-    "line": 17456,
-    "doc_line": 41
-   },
-   {
-    "uid": "oe1bu9454-240",
-    "surface": "Neisse",
-    "page": 2,
-    "page_id": "0449_a1",
-    "scan": "Oe_1_Bu_9454_0449_a1-L240_02.jpg",
-    "line": 17497,
-    "doc_line": 37
-   },
-   {
-    "uid": "oe1bu9454-240",
-    "surface": "Neisse",
-    "page": 2,
-    "page_id": "0449_a1",
-    "scan": "Oe_1_Bu_9454_0449_a1-L240_02.jpg",
-    "line": 17499,
-    "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-241",
-    "surface": "Neisse",
-    "page": 1,
-    "page_id": "0449_a2",
-    "scan": "Oe_1_Bu_9454_0449_a2-L241_01.jpg",
-    "line": 17514,
-    "doc_line": 3
-   },
-   {
-    "uid": "oe1bu9454-241",
-    "surface": "Neisse",
-    "page": 2,
-    "page_id": "0450_a1",
-    "scan": "Oe_1_Bu_9454_0450_a1-L241_02.jpg",
-    "line": 17541,
-    "doc_line": 29
-   },
-   {
-    "uid": "oe1bu9454-254",
-    "surface": "Neisse",
-    "page": 3,
-    "page_id": "0469_a2",
-    "scan": "Oe_1_Bu_9454_0469_a2-L254_03.jpg",
-    "line": 18231,
-    "doc_line": 63
-   },
-   {
-    "uid": "oe1bu9454-254",
-    "surface": "Neisse",
-    "page": 3,
-    "page_id": "0469_a2",
-    "scan": "Oe_1_Bu_9454_0469_a2-L254_03.jpg",
-    "line": 18238,
-    "doc_line": 70
-   },
-   {
-    "uid": "oe1bu9454-259",
-    "surface": "Neisse",
-    "page": 2,
-    "page_id": "0474_a",
-    "scan": "Oe_1_Bu_9454_0474_a-L259_02.jpg",
-    "line": 18477,
-    "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-259",
-    "surface": "Neisse",
-    "page": 2,
-    "page_id": "0474_a",
-    "scan": "Oe_1_Bu_9454_0474_a-L259_02.jpg",
-    "line": 18477,
-    "doc_line": 39
-   },
-   {
-    "uid": "oe1bu9454-260",
-    "surface": "Neisse",
-    "page": 1,
-    "page_id": "0474_b",
-    "scan": "Oe_1_Bu_9454_0474_b-L260_01.jpg",
-    "line": 18498,
-    "doc_line": 5
-   },
-   {
-    "uid": "oe1bu9454-270",
-    "surface": "Neisse",
-    "page": 3,
-    "page_id": "0492_a2",
-    "scan": "Oe_1_Bu_9454_0492_a2-L270_03.jpg",
-    "line": 19244,
-    "doc_line": 51
-   },
-   {
-    "uid": "oe1bu9454-292",
-    "surface": "Neisse",
-    "page": 3,
-    "page_id": "0526_a2",
-    "scan": "Oe_1_Bu_9454_0526_a2-L292_03.jpg",
-    "line": 20894,
-    "doc_line": 77
-   }
-  ]
- },
- {
   "entity": "rzgow",
   "display": "Rzgów",
   "count": 18,
@@ -59648,6 +59474,189 @@
     "scan": "Oe_1_Bu_14526_0132_a1-L19_18.jpg",
     "line": 6767,
     "doc_line": 445
+   }
+  ]
+ },
+ {
+  "entity": "neisse",
+  "display": "Nysa (Neisse)",
+  "count": 18,
+  "documents": [
+   "oe1bu9454-219",
+   "oe1bu9454-220",
+   "oe1bu9454-221",
+   "oe1bu9454-223",
+   "oe1bu9454-224",
+   "oe1bu9454-239",
+   "oe1bu9454-240",
+   "oe1bu9454-241",
+   "oe1bu9454-254",
+   "oe1bu9454-259",
+   "oe1bu9454-260",
+   "oe1bu9454-292"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-219",
+    "surface": "Neisse",
+    "page": 1,
+    "page_id": "0411_b",
+    "scan": "Oe_1_Bu_9454_0411_b-L219_01.jpg",
+    "line": 15861,
+    "doc_line": 9
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Neisse",
+    "page": 1,
+    "page_id": "0412_a",
+    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
+    "line": 15892,
+    "doc_line": 8
+   },
+   {
+    "uid": "oe1bu9454-220",
+    "surface": "Neisse",
+    "page": 1,
+    "page_id": "0412_a",
+    "scan": "Oe_1_Bu_9454_0412_a-L220_01.jpg",
+    "line": 15903,
+    "doc_line": 19
+   },
+   {
+    "uid": "oe1bu9454-221",
+    "surface": "Neisse",
+    "page": 2,
+    "page_id": "0415_a1",
+    "scan": "Oe_1_Bu_9454_0415_a1-L221_02.jpg",
+    "line": 16018,
+    "doc_line": 72
+   },
+   {
+    "uid": "oe1bu9454-224",
+    "surface": "Neisse",
+    "page": 4,
+    "page_id": "0425_a",
+    "scan": "Oe_1_Bu_9454_0425_a-L224_04.jpg",
+    "line": 16481,
+    "doc_line": 108
+   },
+   {
+    "uid": "oe1bu9454-223",
+    "surface": "Neisse",
+    "page": 3,
+    "page_id": "0419_a2",
+    "scan": "Oe_1_Bu_9454_0419_a2-L223_03.jpg",
+    "line": 16175,
+    "doc_line": 72
+   },
+   {
+    "uid": "oe1bu9454-239",
+    "surface": "Neisse",
+    "page": 1,
+    "page_id": "0447_b",
+    "scan": "Oe_1_Bu_9454_0447_b-L239_01.jpg",
+    "line": 17418,
+    "doc_line": 4
+   },
+   {
+    "uid": "oe1bu9454-239",
+    "surface": "Neisse",
+    "page": 2,
+    "page_id": "0448_a1",
+    "scan": "Oe_1_Bu_9454_0448_a1-L239_02.jpg",
+    "line": 17456,
+    "doc_line": 41
+   },
+   {
+    "uid": "oe1bu9454-240",
+    "surface": "Neisse",
+    "page": 2,
+    "page_id": "0449_a1",
+    "scan": "Oe_1_Bu_9454_0449_a1-L240_02.jpg",
+    "line": 17497,
+    "doc_line": 37
+   },
+   {
+    "uid": "oe1bu9454-240",
+    "surface": "Neisse",
+    "page": 2,
+    "page_id": "0449_a1",
+    "scan": "Oe_1_Bu_9454_0449_a1-L240_02.jpg",
+    "line": 17499,
+    "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-241",
+    "surface": "Neisse",
+    "page": 1,
+    "page_id": "0449_a2",
+    "scan": "Oe_1_Bu_9454_0449_a2-L241_01.jpg",
+    "line": 17514,
+    "doc_line": 3
+   },
+   {
+    "uid": "oe1bu9454-241",
+    "surface": "Neisse",
+    "page": 2,
+    "page_id": "0450_a1",
+    "scan": "Oe_1_Bu_9454_0450_a1-L241_02.jpg",
+    "line": 17541,
+    "doc_line": 29
+   },
+   {
+    "uid": "oe1bu9454-254",
+    "surface": "Neisse",
+    "page": 3,
+    "page_id": "0469_a2",
+    "scan": "Oe_1_Bu_9454_0469_a2-L254_03.jpg",
+    "line": 18231,
+    "doc_line": 63
+   },
+   {
+    "uid": "oe1bu9454-254",
+    "surface": "Neisse",
+    "page": 3,
+    "page_id": "0469_a2",
+    "scan": "Oe_1_Bu_9454_0469_a2-L254_03.jpg",
+    "line": 18238,
+    "doc_line": 70
+   },
+   {
+    "uid": "oe1bu9454-259",
+    "surface": "Neisse",
+    "page": 2,
+    "page_id": "0474_a",
+    "scan": "Oe_1_Bu_9454_0474_a-L259_02.jpg",
+    "line": 18477,
+    "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-259",
+    "surface": "Neisse",
+    "page": 2,
+    "page_id": "0474_a",
+    "scan": "Oe_1_Bu_9454_0474_a-L259_02.jpg",
+    "line": 18477,
+    "doc_line": 39
+   },
+   {
+    "uid": "oe1bu9454-260",
+    "surface": "Neisse",
+    "page": 1,
+    "page_id": "0474_b",
+    "scan": "Oe_1_Bu_9454_0474_b-L260_01.jpg",
+    "line": 18498,
+    "doc_line": 5
+   },
+   {
+    "uid": "oe1bu9454-292",
+    "surface": "Neisse",
+    "page": 3,
+    "page_id": "0526_a2",
+    "scan": "Oe_1_Bu_9454_0526_a2-L292_03.jpg",
+    "line": 20894,
+    "doc_line": 77
    }
   ]
  },
@@ -62980,7 +62989,7 @@
    },
    {
     "uid": "oe1bu9454-268",
-    "surface": "Bayern",
+    "surface": "Baieren",
     "page": 2,
     "page_id": "0488_a1",
     "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
@@ -62989,7 +62998,7 @@
    },
    {
     "uid": "oe1bu9454-269",
-    "surface": "Bayern",
+    "surface": "Baiern",
     "page": 2,
     "page_id": "0490_a1",
     "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
@@ -62998,7 +63007,7 @@
    },
    {
     "uid": "oe1bu9454-269",
-    "surface": "Bayern",
+    "surface": "Baiern",
     "page": 2,
     "page_id": "0490_a1",
     "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
@@ -65131,54 +65140,6 @@
   ]
  },
  {
-  "entity": "wartenberg",
-  "display": "Syców (Polnisch Wartenberg)",
-  "count": 4,
-  "documents": [
-   "oe1bu9454-237",
-   "oe1bu9454-238",
-   "oe1bu9454-268"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-237",
-    "surface": "Wartenberg",
-    "page": 1,
-    "page_id": "0444_a2",
-    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
-    "line": 17289,
-    "doc_line": 7
-   },
-   {
-    "uid": "oe1bu9454-238",
-    "surface": "Wartenberg",
-    "page": 2,
-    "page_id": "0446_a1",
-    "scan": "Oe_1_Bu_9454_0446_a1-L238_02.jpg",
-    "line": 17347,
-    "doc_line": 30
-   },
-   {
-    "uid": "oe1bu9454-238",
-    "surface": "Wartenberg",
-    "page": 2,
-    "page_id": "0446_a1",
-    "scan": "Oe_1_Bu_9454_0446_a1-L238_02.jpg",
-    "line": 17350,
-    "doc_line": 33
-   },
-   {
-    "uid": "oe1bu9454-268",
-    "surface": "Wartenberg",
-    "page": 2,
-    "page_id": "0488_a1",
-    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
-    "line": 19065,
-    "doc_line": 43
-   }
-  ]
- },
- {
   "entity": "teutschland",
   "display": "Deutschland",
   "count": 4,
@@ -65687,6 +65648,44 @@
     "scan": "Oe_1_Bu_9454_0455_a-L245_01.jpg",
     "line": 17717,
     "doc_line": 14
+   }
+  ]
+ },
+ {
+  "entity": "wartenberg",
+  "display": "Syców (Polnisch Wartenberg)",
+  "count": 3,
+  "documents": [
+   "oe1bu9454-237",
+   "oe1bu9454-238"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-237",
+    "surface": "Wartenberg",
+    "page": 1,
+    "page_id": "0444_a2",
+    "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
+    "line": 17289,
+    "doc_line": 7
+   },
+   {
+    "uid": "oe1bu9454-238",
+    "surface": "Wartenberg",
+    "page": 2,
+    "page_id": "0446_a1",
+    "scan": "Oe_1_Bu_9454_0446_a1-L238_02.jpg",
+    "line": 17347,
+    "doc_line": 30
+   },
+   {
+    "uid": "oe1bu9454-238",
+    "surface": "Wartenberg",
+    "page": 2,
+    "page_id": "0446_a1",
+    "scan": "Oe_1_Bu_9454_0446_a1-L238_02.jpg",
+    "line": 17350,
+    "doc_line": 33
    }
   ]
  },

@@ -3795,9 +3795,14 @@ skokum:
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
 slupca:
-  docs: 11
-  span: 1806–1936
+  docs: 12
+  span: 1803–1936
   letters:
+  - id: '23'
+    uid: oe1bu14525-23
+    url: /documents/oe1bu14525/23/
+    unit_label: Oe 1 Bü 14525
+    n: 1
   - id: '179'
     uid: oe1bu9454-179
     url: /documents/oe1bu9454/179/
@@ -11253,7 +11258,7 @@ neusalz:
     unit_label: HZAN Oe 1 Bü 9454
     n: 3
 neisse:
-  docs: 13
+  docs: 12
   span: 1811–1815
   letters:
   - id: '219'
@@ -11309,11 +11314,6 @@ neisse:
   - id: '260'
     uid: oe1bu9454-260
     url: /documents/oe1bu9454/260/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
-  - id: '270'
-    uid: oe1bu9454-270
-    url: /documents/oe1bu9454/270/
     unit_label: HZAN Oe 1 Bü 9454
     n: 1
   - id: '292'
@@ -14417,8 +14417,8 @@ swiecia:
     unit_label: APP 53/968/0/-/669
     n: 3
 wartenberg:
-  docs: 3
-  span: 1813–1815
+  docs: 2
+  span: '1813'
   letters:
   - id: '237'
     uid: oe1bu9454-237
@@ -14430,11 +14430,6 @@ wartenberg:
     url: /documents/oe1bu9454/238/
     unit_label: HZAN Oe 1 Bü 9454
     n: 2
-  - id: '268'
-    uid: oe1bu9454-268
-    url: /documents/oe1bu9454/268/
-    unit_label: HZAN Oe 1 Bü 9454
-    n: 1
 szarcz:
   docs: 9
   span: 1797–1804
@@ -16964,7 +16959,7 @@ wuerttemberg:
     uid: oe1bu9454-268
     url: /documents/oe1bu9454/268/
     unit_label: HZAN Oe 1 Bü 9454
-    n: 2
+    n: 3
   - id: '2'
     uid: oe1bu9454-2
     url: /documents/oe1bu9454/2/

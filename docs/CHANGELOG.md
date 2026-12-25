@@ -4,6 +4,13 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: Oe 1 Bü 9454, letters 267 to 279 checked against the scans
+
+Letters 267 to 279 (Vienna and Brzeg, January to March 1815) compared with the scans by two readers a page and
+settled on the images: 372 corrections, with the English and three English summaries. The holding's
+`notes.md` lists what changed in substance and the doubtful readings. Letters 280 to 303 (296 is done) are
+still to be checked.
+
 ## 2026-12-25: Oe 1 Bü 9454, letters 254 to 266 checked against the scans
 
 Letters 254 to 266 (Vienna, November 1814 to January 1815) compared with the scans by two readers a page and

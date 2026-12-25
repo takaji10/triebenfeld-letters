@@ -60,17 +60,17 @@ items:
   audit_note: ''
 - id: t1016-oe1bu9454-scan-check-rest
   group: The holdings (found 2026-12-01)
-  title: Finish the scan check of Oe 1 Bü 9454 (letters 267 to 303)
+  title: Finish the scan check of Oe 1 Bü 9454 (letters 280 to 303)
   kind: claude
-  text: 'Paused after three more batches on 2026-12-25. The transcription of Triebenfeld''s letters to Prince Hohenlohe-Ingelfingen
-    has been compared with the scans up to letter 266, with the English corrected to match; letters 1 to 212
-    are published, 213 to 266 are not yet. Say "continue the scan check of 9454" to resume.'
+  text: 'Paused after four more batches on 2026-12-25. The transcription of Triebenfeld''s letters to Prince Hohenlohe-Ingelfingen
+    has been compared with the scans up to letter 279, with the English corrected to match; letters 1 to 212
+    are published, 213 to 279 are not yet. Say "continue the scan check of 9454" to resume.'
   points:
-  - 'Read letters 267 to 303 against the scans and correct the transcription, English and
+  - 'Read letters 280 to 303 against the scans and correct the transcription, English and
     summaries; letter 296 is already done'
   - 'Build one spot sheet of the doubtful readings listed in the holding''s notes.md, including the date of
     letter 202 (you read 20 August, two readers read 30)'
-  - 'Publish letters 213 to 266, when you say so: their corrections are only on your computer'
+  - 'Publish letters 213 to 279, when you say so: their corrections are only on your computer'
   options: []
   links:
   - type: unit
@@ -495,7 +495,7 @@ items:
     4 done The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside
     unused'
   - 'Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not
-    begun) and Oe 1 Bü 9454 (870; checked to letter 253, the rest in t1016)'
+    begun) and Oe 1 Bü 9454 (870; checked to letter 279, the rest in t1016)'
   options: []
   links:
   - type: unit

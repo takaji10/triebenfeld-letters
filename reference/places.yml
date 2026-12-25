@@ -1347,7 +1347,7 @@ places:
     display: Słupca
     kind: town
     area: trabczyn-zagorow
-    match: S[łl]upca|Слуп(?:ецк\w*|цк\w*|ц\w*|\.)
+    match: S[łl]upc[ae](?![a-zà-ÿ])|S[łl]upca|Слуп(?:ецк\w*|цк\w*|ц\w*|\.)
     tier: Context-inferred
     variants: []
   gostyszyn:

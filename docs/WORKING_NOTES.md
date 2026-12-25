@@ -7355,3 +7355,18 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
   letter 264; "Pourtalès / nicht Portalis /", letter 266); only the English has the right name throughout.
 - **Commit after the rebuild, not before**: `restore.py` finds lost layout decisions by comparing with the
   last commit, so a transcription committed first hides them.
+
+## Scan check of Oe 1 Bü 9454, letters 267 to 279 (2026-12-25)
+
+- **An unknown place or name in the English can be a misread common word**: "sick at Eichen" (letter 279) was
+  "in Fieber", "travel into Courland" (278) was "ins Ausland". A name found once and in no register is looked up on
+  the scan before it is translated.
+- **Words written above the line belong where the writer's sign puts them, and complete the sentence**: in
+  letter 277 "ſizt" and "bey" made sense of "Rath und Hofte, Gäste", which had been given up as garbled.
+- **Before a name's spelling is changed, search the other letters for it**: "Heuthausen" (273) looked like
+  "Houthausen", but the earlier letters and the register have Heuthausen, so it stayed.
+- **A name that is only in `name_seeds.json` is found in one spelling**: when the scans give a second spelling
+  (Beguelin, written Beugelin), the person gets an entry in `reference/people.yml` with both, or the letters
+  drop out of the index. Compare `dataset/index/people.json` with the last commit after each batch.
+- **"Anweisung" blocks a page until it is confirmed** (it is easily misread as "Abweisung"): look at the word on
+  the scan, then put it under `flagged:` in the letter's `doc<N>.yml`.

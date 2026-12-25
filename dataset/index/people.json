@@ -22681,7 +22681,7 @@
    },
    {
     "uid": "oe1bu9454-270",
-    "surface": "Prusimska",
+    "surface": "Prussiemska",
     "page": 1,
     "page_id": "0491_b",
     "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
@@ -43023,7 +43023,7 @@
    },
    {
     "uid": "oe1bu9454-268",
-    "surface": "Eberhard",
+    "surface": "Eberhardt",
     "page": 1,
     "page_id": "0487_a2",
     "scan": "Oe_1_Bu_9454_0487_a2-L268_01.jpg",
@@ -55330,7 +55330,7 @@
    },
    {
     "uid": "oe1bu9454-269",
-    "surface": "Humboldt",
+    "surface": "Humbolt",
     "page": 1,
     "page_id": "0489_b",
     "scan": "Oe_1_Bu_9454_0489_b-L269_01.jpg",
@@ -55339,7 +55339,7 @@
    },
    {
     "uid": "oe1bu9454-270",
-    "surface": "Humboldt",
+    "surface": "Humbolt",
     "page": 2,
     "page_id": "0492_a1",
     "scan": "Oe_1_Bu_9454_0492_a1-L270_02.jpg",
@@ -55375,7 +55375,7 @@
    },
    {
     "uid": "oe1bu9454-273",
-    "surface": "Humboldt",
+    "surface": "Humbolt",
     "page": 1,
     "page_id": "0497_b",
     "scan": "Oe_1_Bu_9454_0497_b-L273_01.jpg",
@@ -55402,7 +55402,7 @@
    },
    {
     "uid": "oe1bu9454-276",
-    "surface": "Humboldt",
+    "surface": "Humbolt",
     "page": 1,
     "page_id": "0502_b",
     "scan": "Oe_1_Bu_9454_0502_b-L276_01.jpg",
@@ -55411,7 +55411,7 @@
    },
    {
     "uid": "oe1bu9454-276",
-    "surface": "Humboldt",
+    "surface": "Humbold",
     "page": 2,
     "page_id": "0503_a1",
     "scan": "Oe_1_Bu_9454_0503_a1-L276_02.jpg",
@@ -65458,7 +65458,7 @@
    },
    {
     "uid": "oe1bu9454-269",
-    "surface": "Beguelin",
+    "surface": "Beugelin",
     "page": 1,
     "page_id": "0489_b",
     "scan": "Oe_1_Bu_9454_0489_b-L269_01.jpg",
@@ -65485,7 +65485,7 @@
    },
    {
     "uid": "oe1bu9454-275",
-    "surface": "Beg[uelin]",
+    "surface": "Beug[elin]",
     "page": 1,
     "page_id": "0501_b",
     "scan": "Oe_1_Bu_9454_0501_b-L275_01.jpg",
@@ -65503,7 +65503,7 @@
    },
    {
     "uid": "oe1bu9454-277",
-    "surface": "Beguelin",
+    "surface": "Beugelin",
     "page": 1,
     "page_id": "0503_a2",
     "scan": "Oe_1_Bu_9454_0503_a2-L277_01.jpg",
@@ -66116,7 +66116,7 @@
    },
    {
     "uid": "oe1bu9454-269",
-    "surface": "Talleyrand",
+    "surface": "Taillerand",
     "page": 2,
     "page_id": "0490_a1",
     "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
@@ -66134,7 +66134,7 @@
    },
    {
     "uid": "oe1bu9454-270",
-    "surface": "Tal[leyrand]",
+    "surface": "Tail[lerand]",
     "page": 1,
     "page_id": "0491_b",
     "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
@@ -66143,7 +66143,7 @@
    },
    {
     "uid": "oe1bu9454-270",
-    "surface": "Tal[leyrand]",
+    "surface": "Taill[erand]",
     "page": 3,
     "page_id": "0492_a2",
     "scan": "Oe_1_Bu_9454_0492_a2-L270_03.jpg",
@@ -66152,7 +66152,7 @@
    },
    {
     "uid": "oe1bu9454-276",
-    "surface": "Talleyrand",
+    "surface": "Taillerand",
     "page": 2,
     "page_id": "0503_a1",
     "scan": "Oe_1_Bu_9454_0503_a1-L276_02.jpg",
@@ -66188,7 +66188,7 @@
    },
    {
     "uid": "oe1bu9454-277",
-    "surface": "Talleyrand",
+    "surface": "Taillerand",
     "page": 2,
     "page_id": "0504_a1",
     "scan": "Oe_1_Bu_9454_0504_a1-L277_02.jpg",
@@ -70961,6 +70961,110 @@
   ]
  },
  {
+  "entity": "landskoy",
+  "display": "Lanskoy",
+  "count": 10,
+  "documents": [
+   "oe1bu9454-242",
+   "oe1bu9454-265b",
+   "oe1bu9454-266",
+   "oe1bu9454-270",
+   "oe1bu9454-279"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-242",
+    "surface": "Landskoy",
+    "page": 2,
+    "page_id": "0451_a1",
+    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-242",
+    "surface": "Landskoy",
+    "page": 2,
+    "page_id": "0451_a1",
+    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
+    "line": 17591,
+    "doc_line": 46
+   },
+   {
+    "uid": "oe1bu9454-266",
+    "surface": "Lanskoy",
+    "page": 1,
+    "page_id": "0485_b",
+    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-266",
+    "surface": "Landskoy",
+    "page": 1,
+    "page_id": "0485_b",
+    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
+    "line": 18937,
+    "doc_line": 18
+   },
+   {
+    "uid": "oe1bu9454-265b",
+    "surface": "Lanskoy",
+    "page": 1,
+    "page_id": "0484_a2",
+    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-265b",
+    "surface": "Landskoy",
+    "page": 1,
+    "page_id": "0484_a2",
+    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
+    "line": 18906,
+    "doc_line": 20
+   },
+   {
+    "uid": "oe1bu9454-270",
+    "surface": "Lanskoy",
+    "page": 1,
+    "page_id": "0491_b",
+    "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-270",
+    "surface": "Landskoy",
+    "page": 1,
+    "page_id": "0491_b",
+    "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
+    "line": 19204,
+    "doc_line": 13
+   },
+   {
+    "uid": "oe1bu9454-279",
+    "surface": "Landskoy",
+    "page": 1,
+    "page_id": "0506_b",
+    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-279",
+    "surface": "Landskoy",
+    "page": 1,
+    "page_id": "0506_b",
+    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
+    "line": 19835,
+    "doc_line": 16
+   }
+  ]
+ },
+ {
   "entity": "brehmer",
   "display": "von Brehmer",
   "count": 10,
@@ -72866,91 +72970,6 @@
   ]
  },
  {
-  "entity": "landskoy",
-  "display": "Lanskoy",
-  "count": 8,
-  "documents": [
-   "oe1bu9454-242",
-   "oe1bu9454-265b",
-   "oe1bu9454-266",
-   "oe1bu9454-279"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-242",
-    "surface": "Landskoy",
-    "page": 2,
-    "page_id": "0451_a1",
-    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-242",
-    "surface": "Landskoy",
-    "page": 2,
-    "page_id": "0451_a1",
-    "scan": "Oe_1_Bu_9454_0451_a1-L242_02.jpg",
-    "line": 17591,
-    "doc_line": 46
-   },
-   {
-    "uid": "oe1bu9454-266",
-    "surface": "Lanskoy",
-    "page": 1,
-    "page_id": "0485_b",
-    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-266",
-    "surface": "Landskoy",
-    "page": 1,
-    "page_id": "0485_b",
-    "scan": "Oe_1_Bu_9454_0485_b-L266_01.jpg",
-    "line": 18937,
-    "doc_line": 18
-   },
-   {
-    "uid": "oe1bu9454-265b",
-    "surface": "Lanskoy",
-    "page": 1,
-    "page_id": "0484_a2",
-    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-265b",
-    "surface": "Landskoy",
-    "page": 1,
-    "page_id": "0484_a2",
-    "scan": "Oe_1_Bu_9454_0484_a2-L265b_01.jpg",
-    "line": 18906,
-    "doc_line": 20
-   },
-   {
-    "uid": "oe1bu9454-279",
-    "surface": "Landskoy",
-    "page": 1,
-    "page_id": "0506_b",
-    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-279",
-    "surface": "Landskoy",
-    "page": 1,
-    "page_id": "0506_b",
-    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
-    "line": 19835,
-    "doc_line": 16
-   }
-  ]
- },
- {
   "entity": "miaczynski",
   "display": "Stanisław Miączyński",
   "count": 8,
@@ -72982,7 +73001,7 @@
    },
    {
     "uid": "oe1bu9454-270",
-    "surface": "Moscinski",
+    "surface": "Miączyński",
     "page": 1,
     "page_id": "0491_b",
     "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
@@ -72991,7 +73010,7 @@
    },
    {
     "uid": "oe1bu9454-270",
-    "surface": "Moscinski",
+    "surface": "Moszynski",
     "page": 1,
     "page_id": "0491_b",
     "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
@@ -76336,63 +76355,6 @@
   ]
  },
  {
-  "entity": "amstetten",
-  "display": "Amstetten",
-  "count": 5,
-  "documents": [
-   "oe1bu9454-274",
-   "oe1bu9454-279",
-   "oe1bu9454-286"
-  ],
-  "mentions": [
-   {
-    "uid": "oe1bu9454-274",
-    "surface": "Amstetten",
-    "page": 3,
-    "page_id": "0500_a2",
-    "scan": "Oe_1_Bu_9454_0500_a2-L274_03.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-274",
-    "surface": "Amstetten",
-    "page": 2,
-    "page_id": "0500_a1",
-    "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
-    "line": 19568,
-    "doc_line": 57
-   },
-   {
-    "uid": "oe1bu9454-279",
-    "surface": "Amstetten",
-    "page": 1,
-    "page_id": "0506_b",
-    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
-    "line": 0,
-    "language": "en"
-   },
-   {
-    "uid": "oe1bu9454-279",
-    "surface": "Amstetten",
-    "page": 1,
-    "page_id": "0506_b",
-    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
-    "line": 19835,
-    "doc_line": 16
-   },
-   {
-    "uid": "oe1bu9454-286",
-    "surface": "Amſtetten",
-    "page": 1,
-    "page_id": "0516_a",
-    "scan": "Oe_1_Bu_9454_0516_a-L286_01.jpg",
-    "line": 20315,
-    "doc_line": 27
-   }
-  ]
- },
- {
   "entity": "lukomski",
   "display": "Łukomski",
   "count": 4,
@@ -77096,6 +77058,54 @@
     "scan": "Oe_1_Bu_9454_0458_a1-L247_02.jpg",
     "line": 17908,
     "doc_line": 45
+   }
+  ]
+ },
+ {
+  "entity": "amstetten",
+  "display": "Amstetten",
+  "count": 4,
+  "documents": [
+   "oe1bu9454-274",
+   "oe1bu9454-279",
+   "oe1bu9454-286"
+  ],
+  "mentions": [
+   {
+    "uid": "oe1bu9454-274",
+    "surface": "Amstetten",
+    "page": 2,
+    "page_id": "0500_a1",
+    "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
+    "line": 19568,
+    "doc_line": 57
+   },
+   {
+    "uid": "oe1bu9454-279",
+    "surface": "Amstetten",
+    "page": 1,
+    "page_id": "0506_b",
+    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
+    "line": 0,
+    "language": "en"
+   },
+   {
+    "uid": "oe1bu9454-279",
+    "surface": "Amstetten",
+    "page": 1,
+    "page_id": "0506_b",
+    "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
+    "line": 19835,
+    "doc_line": 16
+   },
+   {
+    "uid": "oe1bu9454-286",
+    "surface": "Amſtetten",
+    "page": 1,
+    "page_id": "0516_a",
+    "scan": "Oe_1_Bu_9454_0516_a-L286_01.jpg",
+    "line": 20315,
+    "doc_line": 27
    }
   ]
  },
