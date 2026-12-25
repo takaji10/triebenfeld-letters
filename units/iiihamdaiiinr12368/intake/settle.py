@@ -162,6 +162,15 @@ LATER = {
     '0067_a1': [('[2?] 1/2', '2 1/2'), ('[Grottk?]', 'Grotta')],
     '0067_a2': [('[Kühschmalz?]', 'Kühschmalz')],
 }
+# The integrity check against the blind reading, from page 0058 on (2026-12-25), applied after LATER.
+CHECK = {
+    '0058_a2': [('geradehin', 'gradehin')],
+    '0059_a1': [('Slawencitz', 'Slawenc[z?]itz')],
+    '0060_a1': [('Fascicul ist am', 'Fascicel ist am'), ('ab agnitionem', '[ab?] agnitionem')],
+    '0060_a2': [('Slawentzitz', 'Slawen[t?]zitz')],
+    '0063_a1': [('Fascicul ist in', 'Fascicel ist in')],
+    '0063_a2': [('Breitnersche', '[Breitnersche?]')],
+}
 # The signature stands under the date on the page; the reader put it after the address.
 # page: (line number of the signature, the line it follows)
 MOVE = {
@@ -190,7 +199,7 @@ def settled(page):
     lines = [re.sub(r'(?<=[\s|])"(?=[\s|]|$)', '„', re.sub(r'\brtl\b', 'rt', l.replace(' – ', ' — ').replace('ÿ', 'y')))
              for l in lines]
     text = '\n'.join(lines)
-    for old, new in LATER.get(page, []):
+    for old, new in LATER.get(page, []) + CHECK.get(page, []):
         assert text.count(old) == 1, '%s: %r found %d times' % (page, old, text.count(old))
         text = text.replace(old, new)
     return text.split('\n')

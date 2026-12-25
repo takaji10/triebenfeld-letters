@@ -8,6 +8,11 @@ The text stands as given until decided.
 | 0042_a2 | `[32?]. Folus` | `52` | leaves in the second of the two files sent with the Commission's letter |
 | 0043_a1 | `[Orłowski?]` | `Oslowski` | signature for the section chief; page 0032 has `Oslowski` |
 | 0047_a2 | `4/[16?]t` | `4/17` | date of the Commission's letter; page 0041 has `4/16t`, the figure here is badly formed |
+| 0059_a1 | `[rr?]` (twice) | `ꝛc` | a mark where the inventory extract leaves items out |
+| 0059_a1 | `Slawenc[z?]itz` | `Slawencitz` | the Prince's place of death |
+| 0060_a1 | `[ab?] agnitionem` | `ob` | creditor 1, state of the case |
+| 0060_a2 | `Slawen[t?]zitz` | `Slawenczitz` | creditor 12's place |
+| 0063_a2 | `[Breitnersche?]` | `Breithersche` | creditor 66 |
 | 0005_a2 | `pr. 1[2?] Januar 1834` | | receipt stamp; the editor's reading (spot sheet) |
 | 0067_a2, 0068_a1 | `(gez.) [Mu…?]` | `Mussow`, `Müller`, `Mühler` | signature of the account of 18 February 1836; left so by the editor |
 | 0042_a2 | `[?]. May` | `1.`, `5.`, `8.` | date of the consul's letter No. 980; the editor cannot tell |

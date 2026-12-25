@@ -21,8 +21,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
 
-- [ ] **Nr. 12368: settle the remaining 126 differences, then read the drafts** (`t1015-nr12368-integrity`, task). A blind second reading of the 74 transcribed pages differs from our text in 204 places,
-      78 of them settled. Claude settles the rest on the scans, then transcribes the 39
+- [ ] **Nr. 12368: settle the remaining 71 differences, then read the drafts** (`t1015-nr12368-integrity`, task). A blind second reading of the 74 transcribed pages differs from our text in 204 places,
+      133 of them settled. Claude settles the rest on the scans, then transcribes the 39
       draft pages. Say "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.
 
 - [ ] **Nr. 12368: send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
