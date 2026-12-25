@@ -60,14 +60,13 @@ items:
   audit_note: ''
 - id: t1016-oe1bu9454-scan-check-rest
   group: The holdings (found 2026-12-01)
-  title: Build the spot sheet of doubtful readings of Oe 1 Bü 9454
-  kind: claude
-  text: 'The transcription of Peter Friedrich von Triebenfeld''s letters to Prince Hohenlohe-Ingelfingen has been compared
-    with the scans from the first letter to the last, and the English corrected to match. Some words could not be
-    settled. Say "build the spot sheet of 9454" and Claude will prepare one page on which you can rule on them.'
+  title: Rule on the doubtful readings of Oe 1 Bü 9454
+  kind: task
+  text: 'Peter Friedrich von Triebenfeld''s letters to Prince Hohenlohe-Ingelfingen were compared with the scans, and
+    413 places could not be settled: dates, figures, names and words. The page on which you can rule on them is
+    ready. Say "open the 9454 sheet" and Claude will serve it and give you its address.'
   points:
-  - 'Build one spot sheet of the doubtful readings listed in the holding''s notes.md, including the date of
-    letter 202 (you read 20 August, two readers read 30)'
+  - 'Answer as many rows as you like, the dates and figures first; an unanswered row stays as the text has it'
   options: []
   links:
   - type: unit

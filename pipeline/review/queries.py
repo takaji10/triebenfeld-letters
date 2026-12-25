@@ -98,7 +98,7 @@ def other_unit(slug):
 
 def build(rows, answers, corpus, slug, stem='open_queries'):
     shown0, pg0, slug0, corpus0 = letter_lines(corpus), pages(corpus), slug, corpus
-    out = []
+    out, group = [], None
     for i, r in enumerate(rows, 1):
         n = int(r['line'])
         corpus, shown, pg, slug, where = corpus0, shown0, pg0, slug0, 'Letter'
@@ -111,7 +111,15 @@ def build(rows, answers, corpus, slug, stem='open_queries'):
         # A `context` column replaces the corpus line, where the line is a whole paragraph (Poznań Gr.1181).
         text = html.escape(r.get('context') or corpus[n - 1])
         w = html.escape(r['word'])
-        text = text.replace(w, f'<span class=w>{w}</span>', 1)
+        # With a context of several lines, mark the word in the row's own line, not in the line before.
+        own = html.escape(corpus[n - 1])
+        if r.get('context') and own in text:
+            text = text.replace(own, own.replace(w, f'<span class=w>{w}</span>', 1), 1)
+        else:
+            text = text.replace(w, f'<span class=w>{w}</span>', 1)
+        if r.get('group') and r['group'] != group:
+            group = r['group']
+            out.append(f"<h2>{html.escape(group)}</h2>")
         if r.get('summary'):
             # a summary to judge, not a word: show the paragraph itself
             text = f"<p style='font:16px/1.5 Georgia,serif'>{html.escape(r['summary'])}</p>"
@@ -126,8 +134,12 @@ def build(rows, answers, corpus, slug, stem='open_queries'):
         out.append(
             f"<div class='row' data-key='{r['key']}' data-v='{html.escape(v, quote=True)}'>"
             f"<div>{i}. <a href='{url}' target='_blank'>{html.escape(where)} {html.escape(r['letter'])}, "
-            f"page {pg.get(n, 1)}</a>, <b>line {shown.get(n, '?')}</b></div>"
-            f"<div class=line>{text}</div>"
+            f"page {pg.get(n, 1)}</a>, <b>line {shown.get(n, '?')}</b>"
+            # The whole page from site/assets/scans, where the row names it (a `page` column). Whole
+            # pages, not crops (the editor, 2026-11-27).
+            + (f" &middot; <a href='/page/{html.escape(r['page'])}' target='_blank'><b>whole page</b></a>"
+               if r.get('page') else '') + "</div>"
+            f"<div class=line style='white-space:pre-wrap'>{text}</div>"
             # A picture of the line itself, where the row names one (an `image` column: a file in
             # review/<slug>/spot_img/). The editor could not find four lines by their numbers (2026-10-08).
             + (f"<a href='/img/{html.escape(r['image'])}' target='_blank'><img src='/img/{html.escape(r['image'])}' "
@@ -200,6 +212,10 @@ def build(rows, answers, corpus, slug, stem='open_queries'):
         'four_words': ('Four words of Oe 1 Bü 9454', 'The words the sweep of the English left for the scans (to-do t946): '
                        'one still open, three settled by two readers on 2026-11-22 for you to confirm. Each picture is cut '
                        "from the archive's scan at its best resolution; the first button is what the text has now."),
+        'doubts': ('Doubtful readings of Oe 1 Bü 9454', 'What the scan check of the whole correspondence could '
+                   'not settle, in four groups: dates first, then figures, names and other words. The first '
+                   'button is what the text has now; each row links to the whole page. You need not finish it '
+                   'in one sitting or answer every row: anything unanswered stays as it is.'),
         'unknown_names': ('Unidentified names', 'None of these could be identified from the '
                           'letters. Where the context suggests a reading it is offered; '
                           'otherwise say what the page reads, or who or where it is.'),
@@ -251,6 +267,17 @@ def main():
             pass
 
         def do_GET(self):
+            if self.path.startswith('/page/'):
+                p = os.path.join(_os.path.dirname(os.path.abspath(__file__)), '..', '..', 'site', 'assets',
+                                 'scans', os.path.basename(self.path))
+                if not os.path.isfile(p):
+                    self.send_error(404)
+                    return
+                self.send_response(200)
+                self.send_header('Content-Type', 'image/jpeg')
+                self.end_headers()
+                self.wfile.write(open(p, 'rb').read())
+                return
             if self.path.startswith('/img/'):
                 p = os.path.join(rev, 'spot_img', os.path.basename(self.path))
                 if not os.path.isfile(p):

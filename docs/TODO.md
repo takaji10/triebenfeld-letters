@@ -6,7 +6,7 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-34 open: 5 decision, 6 task, 15 claude, 8 waiting.
+34 open: 5 decision, 7 task, 14 claude, 8 waiting.
 
 ## The site as a visitor meets it (2026-12-24)
 
@@ -42,12 +42,11 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The holdings (found 2026-12-01)
 
-- [ ] **Build the spot sheet of doubtful readings of Oe 1 Bü 9454** (`t1016-oe1bu9454-scan-check-rest`, claude). The transcription of Peter Friedrich von Triebenfeld's letters to Prince Hohenlohe-
-      Ingelfingen has been compared with the scans from the first letter to the last,
-      and the English corrected to match. Some words could not be settled. Say "build
-      the spot sheet of 9454" and Claude will prepare one page on which you can rule on
-      them.
-      - Build one spot sheet of the doubtful readings listed in the holding's notes.md, including the date of letter 202 (you read 20 August, two readers read 30)
+- [ ] **Rule on the doubtful readings of Oe 1 Bü 9454** (`t1016-oe1bu9454-scan-check-rest`, task). Peter Friedrich von Triebenfeld's letters to Prince Hohenlohe-Ingelfingen were compared
+      with the scans, and 413 places could not be settled: dates, figures, names and
+      words. The page on which you can rule on them is ready. Say "open the 9454 sheet"
+      and Claude will serve it and give you its address.
+      - Answer as many rows as you like, the dates and figures first; an unanswered row stays as the text has it
       Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
 
 - [ ] **Check the transcriptions never compared with their scans, group by group** (`t954-check-against-scans`, claude). Claude's work, begun 2026-12-01 at your word: the transcriptions that were never

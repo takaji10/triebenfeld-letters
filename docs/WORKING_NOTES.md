@@ -7434,3 +7434,13 @@ names."
   `other_names.py` drops one that no longer stands in the text.
 - **The full-text search passes over the brackets of a completed word**: "Köckritz" finds "K[öckritz]". Until this day it
   did not, and such words were missed.
+
+## A spot sheet made from the doubtful readings in a holding's notes (2026-12-25, Oe 1 Bü 9454)
+
+`spot_sheets/oe1bu9454_doubts/`: a list of "letter ~ page ~ group ~ readings ~ note ~ anchor" lines, turned into
+rows by `build.py`, which finds each word in the corpus and links the whole page (`page` column of queries.py,
+served from `site/assets/scans/`). No image is read. Traps: a short word matches the first line that holds it, so
+list the rows whose word occurs twice in the letter and anchor the wrong ones to text of the right line; a reading
+containing "/" (the sums, "112/m") must not be split into alternatives; the answer key is letter and readings, not
+a line number, so editing the list does not move saved answers.
+
