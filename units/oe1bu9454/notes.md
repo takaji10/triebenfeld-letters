@@ -991,3 +991,14 @@ Newly read names without an entry, each in one letter or doubtful: Blocksdorf an
 Detern[?] (232); "Wessling" (249, perhaps Wessenberg); the Land Truchsess von Fullenbaum (270); General Molis (277).
 Of letters 1 to 212 the names were compared and Prince August found in 6 and 10 and General Bertrand in 4; the
 quotations and the figures of the summaries were compared, not every sentence of the German summaries.
+
+## The doubtful readings (2026-12-25)
+
+The sheet `spot_sheets/oe1bu9454_doubts/`. The editor answered 33 rows (applied). The editor then asked Claude
+to continue with the rest: two Sonnet readers a row (one sees the word, one a blank) on a crop, Claude's look
+where they leave the text; a word neither reader is sure of gets `[?]`. Scripts and reader files in
+`scratch/scan_check/doubts/` (not in the repository). Batch 1 (24 rows, letters 4 to 27) done: letter 17
+"Cassenhalter" (not "lassen halten"), letter 19 "Anfang" (not "Anhang"), letter 22 "Dadenski[?]" (not
+"Badenski"), eight words marked `[?]`, the rest confirmed; its row on "Hof/Hoyt/Höst" (letter 27) matched the
+word "Hoffnung" and is still open. Fifteen batches remain. The site is not rebuilt since these changes.
+

@@ -51,6 +51,7 @@ def main():
             images[(r['letter'], int(r['page']))] = r['image']
 
     rows, missed = [], []
+    SETTLED = set(io.open(os.path.join(HERE, 'settled.txt'), encoding='utf-8').read().split('\n'))
     for n, raw in enumerate(ITEMS, 1):
         if not raw.strip() or raw.startswith('#'):
             continue
@@ -63,6 +64,8 @@ def main():
             find, offer = readings.split('/'), None
             if len(find) > 1 and any(x in ('m', 'm[?]') for x in find):
                 find = [readings]
+        if f'{letter}:{readings}' in SETTLED:
+            continue
         lines = docs.get(letter, [])
         if pg and any(p == int(pg) for _, p in lines):
             first = [x for x in lines if x[1] == int(pg)]
