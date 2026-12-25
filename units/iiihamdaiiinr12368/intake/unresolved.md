@@ -5,6 +5,9 @@ The text stands as given until decided.
 | Page | Text stands as | The other possibility | Note |
 |---|---|---|---|
 | 0020_a2 | `unterm 1[0?] September` | `16` | date of the second instruction to the General Prosecutor; the blind reading has 16, and the second figure can be either |
+| 0042_a2 | `[32?]. Folus` | `52` | leaves in the second of the two files sent with the Commission's letter |
+| 0043_a1 | `[Orłowski?]` | `Oslowski` | signature for the section chief; page 0032 has `Oslowski` |
+| 0047_a2 | `4/[16?]t` | `4/17` | date of the Commission's letter; page 0041 has `4/16t`, the figure here is badly formed |
 | 0005_a2 | `pr. 1[2?] Januar 1834` | | receipt stamp; the editor's reading (spot sheet) |
 | 0067_a2, 0068_a1 | `(gez.) [Mu…?]` | `Mussow`, `Müller`, `Mühler` | signature of the account of 18 February 1836; left so by the editor |
 | 0042_a2 | `[?]. May` | `1.`, `5.`, `8.` | date of the consul's letter No. 980; the editor cannot tell |

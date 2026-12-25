@@ -7313,6 +7313,9 @@ corrected English (the editor asked, 2026-12-24).
   places on the page; read both sides of the list before cropping anything.
 - `intake/lines.py` finds only a few rows on this file's faint fair copies; use `strips.py --halves` and then
   `zoom.py` on the word.
+- To crop a word seen on a half-page image, cut it from the full page by the half image's own coordinates
+  (scale page width / 1500; the second half starts 2150 px down); guessing page fractions for `zoom.py`
+  misses again and again.
 - The scan folder's default in `intake/holding.py` named the other PC; it is now under the home folder of
   whoever runs it, and `NR12368_SCANS` still overrides it.
 

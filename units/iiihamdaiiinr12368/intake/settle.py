@@ -133,6 +133,12 @@ LATER = {
     '0014_a2': [('[5853?]', '5853')],
     '0020_a2': [('unterm 10 September', 'unterm 1[0?] September')],
     '0032_a1': [('hierselbst', 'hieselbst')],
+    # 0042 to 0052: the integrity check (2026-12-25)
+    '0042_a2': [('No 90187.', 'No 90,187.'), ('und 32. Folus', 'und [32?]. Folus')],
+    '0043_a1': [('in Hinsicht ihres', 'in Rücksicht ihres'), ('Orłowski.', '[Orłowski?].')],
+    '0045_a2': [('20000. Rthlr:', '20000. Rrthlr:'), ('N. 11 B pr 2', 'N. 11 B p d 2')],
+    '0047_a2': [('4/16t', '4/[16?]t'), ('N. 166 B pr 7', 'N. 166 B p d 7')],
+    '0052_a2': [('N. 3783 B pr 6', 'N. 3783 B p d 6')],
     '0005_a2': [('pr. 1e Januar', 'pr. 1[2?] Januar')],
     # 0009, 0010: the integrity check against the blind reading (2026-12-25), each seen on the page image
     '0009_a2': [('[Niderstetter?]', 'Niderstetter'), ('Hochwohlgeboren.', 'Hochwohlgeborn.'),

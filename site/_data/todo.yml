@@ -27,9 +27,9 @@ groups:
 - name: III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
   items:
   - id: t1015-nr12368-integrity
-    title: 'Nr. 12368: settle the remaining 156 differences, then read the drafts'
+    title: 'Nr. 12368: settle the remaining 126 differences, then read the drafts'
     kind: task
-    text: A blind second reading of the 74 transcribed pages differs from our text in 204 places, 48 of
+    text: A blind second reading of the 74 transcribed pages differs from our text in 204 places, 78 of
       them settled. Claude settles the rest on the scans, then transcribes the 39 draft pages. Say "continue
       Nr. 12368"; the steps are in docs/NR12368_PLAN.md.
     points: []
@@ -38,7 +38,7 @@ groups:
     nc: ''
     note: ''
     editor_note: ''
-    h: 1b5da3f2
+    h: d5812148
   - id: t1013-nr12368-page-splits
     title: 'Nr. 12368: send the unit''s metadata'
     kind: task

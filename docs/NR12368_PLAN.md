@@ -145,6 +145,10 @@ Batch 2 (2026-12-25): 0014_a2 to 0032_a2, 22 differences. Changed: the pencil no
 back to what the pages themselves carry (the text had the note of the sheet underneath); "hieselbst" on
 0032; "5853" without its doubt; "1[0?] September" on 0020. **156 left**, from 0041_a2 on.
 
+Batch 3 (2026-12-25): 0041_a2 to 0052_a2, 30 differences. Changed: "Rücksicht" (for "Hinsicht") on 0043;
+"Rrthlr" on 0045; the receipt stamps of 0045, 0047 and 0052 read "p d", not "pr"; the comma in "90,187" on
+0042; doubt marks on a leaf count (0042), a signature (0043) and a date (0047). **126 left**, from 0056_a2 on.
+
 ## Picking this up elsewhere
 
 The editor (2026-12-23): work in **small batches, about six pages, and stop after
