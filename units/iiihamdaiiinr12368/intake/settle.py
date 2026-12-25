@@ -203,7 +203,7 @@ SETTLED.update({
     '0034_a2': [(7, '[fraz?]', '[frag.?]'), (18, 'Commission,', 'Kommission,'),
                 (21, '[nach?]', '[g\u2026?]')],
     '0035_a1': [(2, 'zu stellen', 'zustellen'), (5, 'hiedurch', 'hierdurch'),
-                (28, 'und geschickter', 'ud geschickter')],
+                (28, 'er und', 'er ud')],
 })
 
 LATER = {
