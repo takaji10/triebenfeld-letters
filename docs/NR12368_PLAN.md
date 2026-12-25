@@ -141,6 +141,10 @@ Batch 1 (2026-12-25): 0002_a to 0010_a2, the first 26 differences. Changed: "Hoc
 and "ev." (for "w.") in the margin note of 0010. The rest are the same words listed in another order (the
 receipt stamps), the archive's own label, or doubts already marked in the text. **178 left**, from 0014_a2 on.
 
+Batch 2 (2026-12-25): 0014_a2 to 0032_a2, 22 differences. Changed: the pencil notes of 0014 and 0024 put
+back to what the pages themselves carry (the text had the note of the sheet underneath); "hieselbst" on
+0032; "5853" without its doubt; "1[0?] September" on 0020. **156 left**, from 0041_a2 on.
+
 ## Picking this up elsewhere
 
 The editor (2026-12-23): work in **small batches, about six pages, and stop after

@@ -7288,10 +7288,10 @@ corrected English (the editor asked, 2026-12-24).
 - Readers agree on the same wrong thing: a clerk's zeros written as tiny loops were read "4000" for "42000" by both,
   and a looped C was read as K. Check every sum against the sums elsewhere in the file, and settle a letter form by
   setting it beside a sure example from the same hand.
-- **Readers copy a recurring formula from the other pages** (Nr. 12368, 2026-12-23): the registry's pencil filing
-  note recurs on every report; on two pages it is written in another order ("Int. v. Miączynska. Pol~ 23"), and both
-  readers of those pages gave it as on the others, so compare.py showed nothing. Crop every instance of a recurring
-  note and read each one.
+- **A page image can show the sheet underneath** (Nr. 12368, 2026-12-23, found 2026-12-25): below the black
+  card slipped behind a page, the next leaf down shows its own registry note. Claude took that note for the
+  page's on two pages, "corrected" the readers, who were right, and wrote here that they had copied a formula.
+  Before reading anything low on a page, find where the page's own paper ends.
 - A creditor table can be checked against the debtor's own list elsewhere in the edition (Oe 1 Bü 9454 has the
   Prince's liquidation list): it helps choose between two readings, and never supplies one.
 - **A ministry file's drafts are its own outgoing letters** (Nr. 12368, 2026-12-23): their fair copies left the

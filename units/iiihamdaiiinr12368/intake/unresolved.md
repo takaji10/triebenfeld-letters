@@ -4,6 +4,7 @@ The text stands as given until decided.
 
 | Page | Text stands as | The other possibility | Note |
 |---|---|---|---|
+| 0020_a2 | `unterm 1[0?] September` | `16` | date of the second instruction to the General Prosecutor; the blind reading has 16, and the second figure can be either |
 | 0005_a2 | `pr. 1[2?] Januar 1834` | | receipt stamp; the editor's reading (spot sheet) |
 | 0067_a2, 0068_a1 | `(gez.) [Mu…?]` | `Mussow`, `Müller`, `Mühler` | signature of the account of 18 February 1836; left so by the editor |
 | 0042_a2 | `[?]. May` | `1.`, `5.`, `8.` | date of the consul's letter No. 980; the editor cannot tell |
@@ -35,8 +36,10 @@ picture.** Every item was checked again the same day on images that showed
 
 - The pencil note's middle word cannot be told apart on the image: it stands
   as "[Interess:?]" ("Intercess" is the file class on the cover).
-- On 0014 and 0024 the note is in another order than both readers gave:
-  "[Inter:?] v. Miączynska. Polen 23." and "Int. v. Miączynska Pol~ 23".
+- **Taken back 2026-12-25:** on 0014 and 0024 a note in another order ("Int. v. Miączynska Pol~ 23") had
+  replaced the readers' text. It is written on the sheet lying underneath, which shows below the black card.
+  The page's own note is the readers': "v. Miączinska. [Interess:?] Polen. 23." and, on 0024,
+  "[Russ?]: 23."
 - 0054: "B. pr:" (not "Ps."), "e. a. vol. III", and the pencil note.
 - 0057 "2,541,873"; 0059 "13t Maerz 1819"; 0009 "Niderstetter".
 - The table: "Slawentzitz", "Ruprechtischen", "Siebert", "Fürst", "Bruner",

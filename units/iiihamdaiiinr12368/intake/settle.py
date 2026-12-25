@@ -129,13 +129,15 @@ DROP = {
 # those the page does not support were taken back (the pencil note's middle word, „Oltmann“, „M. G.“).
 # (old, new), each found exactly once in the page's settled text.
 LATER = {
+    # 0014 to 0032: the integrity check (2026-12-25)
+    '0014_a2': [('[5853?]', '5853')],
+    '0020_a2': [('unterm 10 September', 'unterm 1[0?] September')],
+    '0032_a1': [('hierselbst', 'hieselbst')],
     '0005_a2': [('pr. 1e Januar', 'pr. 1[2?] Januar')],
     # 0009, 0010: the integrity check against the blind reading (2026-12-25), each seen on the page image
     '0009_a2': [('[Niderstetter?]', 'Niderstetter'), ('Hochwohlgeboren.', 'Hochwohlgeborn.'),
                 ('Euer Hochwohlgeboren Schrei', 'Euer Hochwohlgeborn Schrei')],
     '0010_a2': [('Acten und w.', 'Acten und ev.')],
-    '0014_a2': [('v. Miączinska. [Interess:?] Polen. 23.', '[Inter:?] v. Miączynska. Polen 23.')],
-    '0024_a2': [('v. Miączinska. - [Interess:?] [Russ?]: 23.', 'Int. v. Miączynska Pol~ 23')],
     '0045_a2': [('[Altmann?]', 'Altmann')],
     '0054_a2': [('[Ps.?] pr:', 'B. pr:'), ('[e. a.?] vol. III', 'e. a. vol. III'),
                 ('[Miaczinska?] — [?]', 'Miączinska — [Interess:?] Polen: 23.')],
