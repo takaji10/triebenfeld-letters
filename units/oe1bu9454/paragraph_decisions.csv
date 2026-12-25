@@ -3105,43 +3105,44 @@
 229,16752,break,held,short_line+column,0.23,13,56,v Triebenfeld,Blizanow
 229,16753,run,held,short_line+column,0.14,8,56,Blizanow,den 27ten Januar 1812
 230,16757,break,high,short_line+column,0.07,3,45,230,Hochwohlgebohrner Herr
-230,16758,run,review,short_line,0.49,22,45,Hochwohlgebohrner Herr,Hochzuehrender Herr Krieges und Forst Rath!
-230,16875,break,high,short_line,0.48,21,44,stets bleiben werden.,Ew Hochwohlgebohren
+230,16758,run,review,short_line,0.49,22,45,Hochwohlgebohrner Herr,Hochzuehrender Herr Kriegs und Forst Rath!
+230,16875,break,high,short_line,0.47,21,44,stets bleiben werden.,Ew Hochwohlgebohren
 231,16879,break,high,short_line+column,0.05,3,58,231,Hochwohlgebohrner
-231,16880,break,high,short_line+column,0.3,17,58,Hochwohlgebohrner,hochzuverehrender Herr und Freund!
-231,16881,break,high,short_line,0.59,34,58,hochzuverehrender Herr und Freund!,"Vor einigen Wochen war ich eigener Geschäfte waren im Kalisz,"
-231,16896,break,held,short_line,0.3,17,58,Ewr. Hochwohlgeb.,ergebener Freund u. Diener
+231,16880,break,high,short_line+column,0.29,17,58,Hochwohlgebohrner,hochzuverehrender Herr und Freund!
+231,16881,break,high,short_line,0.59,34,58,hochzuverehrender Herr und Freund!,"Vor einigen Wochen war ich eigener Geschäfte wegen im Kalisch,"
+231,16896,break,held,short_line,0.29,17,58,Ewr. Hochwohlgeb.,ergebener Freund u. Diener
 231,16897,break,high,rubric+short_line,0.45,26,58,ergebener Freund u. Diener,C. F. Weigel
-232,16902,break,high,short_line+column,0.06,3,49,232,Durchlauchtigster Fürst
-232,16903,break,high,short_line+column,0.47,23,49,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
-232,16904,run,review,short_line,0.51,25,49,Gnädigster Fürst und Herr,daß Ewer Durchlaucht jemand hergeschikt haben der
-232,16915,break,high,rubric,1.06,52,49,alte Rückständen vom 1808 die der Sequestor mit 2000,d. Causirt hat zu erhalten. Brzechffa hat declarirt
-232,16930,break,high,short_line,0.28,13,47,leiden müßen.,Die Herrlichen Casse hat nun auf Execution auf
-232,16939,run,review,short_line,0.6,28,47,mit Brzechffa erhält übrig —,"Mein und Brzechffas Plan ist, wan ich gewesen, nach"
+232,16902,break,high,short_line+column,0.06,3,50,232,Durchlauchtigster Fürst
+232,16903,break,high,short_line+column,0.46,23,50,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
+232,16904,run,review,short_line,0.5,25,50,Gnädigster Fürst und Herr,daß Ewer Durchlaucht jemand hergeschikt haben der
+232,16930,break,high,short_line,0.28,13,46,leiden müßen.,Die Invaliden Casse hat nun auf Execution auf
+232,16939,run,review,short_line,0.61,28,46,mit Brzechffa erhält übrig —,"Mein und Brzechffas Plan ist, wan ich genese, nach"
 232,16948,break,high,short_line,0.42,22,52,Schläfen wird bezahlt.,Ewr Durchlaucht ſchreiben dem H. Sommer die 300 rt.
-232,16963,run,review,short_line,0.48,25,52,eine Erklärung ge[bey?] —,"""daß der Krieges und Först Rath v Triebenfeld die Quest"
-232,16977,run,review,short_line,0.68,32,47,"Execution beitreiben laßen kan.""",dieses von hier durchlaucht gerichten ausgestellt bitte ich mir
-232,16986,break,high,short_line,0.17,8,47,treffen.,Was die mir gnädigst zugesandte Brieges P[i/r?]ecz[?] an
-232,16990,break,high,short_line,0.57,27,47,ihm zu bezahlen übernommen.,In tiefsten Respect erstorben
-232,16991,break,high,short_line+column,0.62,29,47,In tiefsten Respect erstorben,Ewr Hochfürstliche Durchlaucht
-232,16992,break,held,short_line+column,0.64,30,47,Ewr Hochfürstliche Durchlaucht,unterthänigster der
-232,16993,break,high,short_line+column,0.4,19,47,unterthänigster der,v Triebenfeld
+232,16963,run,review,short_line,0.38,20,52,eine Erklärung geben,"""daß der Krieges und Forst Rath v Triebenfeld die Quest"
+232,16977,run,review,short_line,0.68,32,47,"Execution beitreiben laßen kan.""",dieses von Ewr Durchlaucht gerichtl. ausgestellt bitte ich mir
+232,16986,break,high,short_line,0.15,7,47,freßen.,Was die mir gnädigst zugesandte Brieges Piece an
+232,16990,break,high,short_line,0.57,27,47,ihn zu bezahlen übernommen.,In tiefsten Respect ersterbe
+232,16991,break,high,short_line+column,0.6,28,47,In tiefsten Respect ersterbe,Ewr Hochfürstliche Durchlaucht
+232,16992,break,held,short_line+column,0.64,30,47,Ewr Hochfürstliche Durchlaucht,unterthänigster Diener
+232,16993,break,high,short_line+column,0.47,22,47,unterthänigster Diener,v Triebenfeld
 232,16994,break,held,short_line+column,0.28,13,47,v Triebenfeld,Kopojno
 232,16995,break,high,rubric+short_line,0.15,7,47,Kopojno,d. 16t Juny 1812
 233,16999,break,high,short_line+column,0.05,3,62,233,Durchlauchtigster Fürst
 233,17000,break,high,short_line+column,0.37,23,62,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
-233,17001,run,review,short_line,0.4,25,62,Gnädigster Fürst und Herr,"Der H. p. Sommer hat mich lezthin gesagt, daß sich bey Ewr Durch"
+233,17001,run,review,short_line,0.41,25,62,Gnädigster Fürst und Herr,"Der H. p. Sommer hat mich lezthin gesagt, daß sich bey Ewr Durch"
 233,17007,break,high,short_line,0.47,29,62,derung sofort abfinden könne.,Mein Rath ist dem v. Sobottendorff Drzewce auf 18 Jahre zuver¬
-233,17027,break,high,short_line,0.48,28,58,noch lange wird warte müßen.,Im Fall Ewr Durchlaucht diesen Vorschlag genehmigen und
-233,17036,break,high,short_line,0.71,41,58,ſo hatte ich hier einen ebenmäßigen Plan.,"Ich würde Weigeln schreiben, und anrathen das Vorwerk Kopojno"
-233,17061,break,high,short_line,0.29,15,52,bezahlen müßen.,von den Zinsen würde den höchsten nach Abzug der Bayonner
-233,17088,break,held,short_line+column,0.31,15,49,Ewr Durchlaucht,gehorsamster Diener
-233,17089,break,high,short_line+column,0.39,19,49,gehorsamster Diener,v Triebenfeld
-233,17090,break,held,short_line+column,0.27,13,49,v Triebenfeld,Blizanow den 26ten Juny
-233,17091,run,held,short_line+column,0.47,23,49,Blizanow den 26ten Juny,1812
-234,17099,break,high,short_line+column,0.07,3,44,234,Anfang 2
-234,17100,run,review,short_line,0.18,8,44,Anfang 2,Wie ich mit d Weigel stehn sehen Ew Durchlaucht aus
-234,17150,break,high,short_line,0.35,16,46,Revenuen ziehen.,"Mir durch die Sache muß gehen, Ich schreibe"
+233,17027,break,high,short_line,0.49,29,59,noch lange wird warten müßen.,Im Fall Ewr Durchlaucht diesen Vorschlag genehmigen und
+233,17036,break,high,short_line,0.69,41,59,ſo hatte ich hier einen ebenmäßigen Plan.,"Ich würde Weigeln schreiben, und anrathen das Vorwerk Kopojno"
+233,17061,break,high,short_line,0.29,15,51,bezahlen müßen.,von den Zinsen würden den jährl. nach Abzug der Bayonner
+233,17078,break,high,rubric,1.16,58,50,geschlept — so steht die Meierowitzsche in die Vocande No¬,"6, das ist daß noch 5 Prozeße vor stehen, damit liege ich"
+233,17088,break,held,short_line+column,0.3,15,50,Ewr Durchlaucht,gehorsamster Diener
+233,17089,break,high,short_line+column,0.38,19,50,gehorsamster Diener,v Triebenfeld
+233,17090,break,held,short_line+column,0.26,13,50,v Triebenfeld,Blizanow den 26ten Juny
+233,17091,run,held,short_line+column,0.46,23,50,Blizanow den 26ten Juny,1812
+233,17092,run,review,short_line,0.08,4,50,1812,Nur bitte ich nun die allerschleunigste Antwort ich muß den Pacht mit 
+234,17099,break,high,short_line+column,0.07,3,44,234,Anhang 2
+234,17100,run,review,short_line,0.18,8,44,Anhang 2,Wie ich mit dH. Weigel stehe sehen Ew Durchlaucht aus
+234,17150,break,high,short_line,0.35,16,46,Revenuen ziehen.,"Mir daucht die Sache muß gehen, Ich schreibe"
 234,17185,break,high,short_line+column,0.1,4,42,Ewig,Ewr Durchlaucht
 234,17186,break,held,short_line+column,0.36,15,42,Ewr Durchlaucht,treuer Knecht
 234,17187,break,high,short_line+column,0.31,13,42,treuer Knecht,v Triebenfeld
@@ -3153,44 +3154,44 @@
 235,17229,break,held,short_line+column,0.38,15,39,Ewr Durchlaucht,unterthänigſter
 235,17230,break,high,short_line+column,0.38,15,39,unterthänigſter,v Triebenfeld
 235,17231,break,held,short_line+column,0.33,13,39,v Triebenfeld,Blizanow
-235,17232,run,held,short_line+column,0.21,8,39,Blizanow,d 18ten July 1812
+235,17232,run,held,short_line+column,0.21,8,39,Blizanow,d 8ten July 1812
 236,17236,break,high,short_line+column,0.06,3,50,236,Durchlauchtigster Fürst
 236,17237,break,high,short_line+column,0.46,23,50,Durchlauchtigster Fürst,Gnädigster Herr!
 236,17238,break,high,short_line,0.32,16,50,Gnädigster Herr!,Der gute alte Weigel ist hier gewesen. Er hatt mir
 236,17245,break,high,short_line,0.5,25,50,laucht gewiß vorteilhaft.,"Der Herr v. Sobottendorff kan beruhiget sein, auch seine"
 236,17253,break,high,short_line,0.52,26,50,ist ein elender bösewicht.,Übrigens höhre ich so eben eine traurige Nachricht
-236,17263,run,review,short_line,0.28,8,28,Ihrige —,Gott wolle dies verhühten und dem Cosmar zum Lügener
-236,17265,break,high,short_line,0.46,13,28,werden laßen.,Nur die Documente und um den Brief an den Prefecten
-236,17268,run,review,short_line,0.53,15,28,Ewr Durchlaucht,Hrn Weigel will kaufen
-236,17277,break,high,short_line+column,0.7,20,28,unterthäniger diener,v Triebenfeld
-236,17278,break,held,short_line+column,0.46,13,28,v Triebenfeld,Blizanow
-236,17279,run,held,rubric+short_line,0.28,8,28,Blizanow,d. 11ten July
+236,17263,run,review,short_line,0.28,8,29,Ihrige —,Gott wolle dies verhühten und dem Cosmar zum Lügener
+236,17265,break,high,short_line,0.45,13,29,werden laßen.,Nur um die Documente und um den Brief an den Prefekten
+236,17268,run,review,short_line,0.52,15,29,Ewr Durchlaucht,Herr Weigel will kaufen
+236,17277,break,high,short_line+column,0.69,20,29,unterthäniger diener,v Triebenfeld
+236,17278,break,held,short_line+column,0.45,13,29,v Triebenfeld,Blizanow
+236,17279,run,held,rubric+short_line,0.28,8,29,Blizanow,d. 11ten July
 237,17284,break,high,short_line+column,0.05,3,63,237,Durchlauchtigſter Fürſt
 237,17285,break,high,short_line+column,0.37,23,63,Durchlauchtigſter Fürſt,Gnädigster Fürst und Herr!
 237,17286,break,high,short_line,0.41,26,63,Gnädigster Fürst und Herr!,"Ewr Hochfürstliche Durchlaucht, schrieb ich lezthin durch einen Bothen"
 237,17312,break,held,short_line+column,0.43,13,30,v Triebenfeld,Kalisz
 237,17313,run,held,rubric+short_line,0.2,6,30,Kalisz,d. 29ten April
 238,17318,break,high,short_line+column,0.04,3,68,238,Hochwohlgl Herr
-238,17319,break,high,short_line+column,0.22,15,68,Hochwohlgl Herr,Hochzuehrender Herr Krieges und Forst Rath!
-238,17320,break,high,short_line,0.64,43,68,Hochzuehrender Herr Krieges und Forst Rath!,"Dero Bothe kam heute Vormittag erſt an, er entschuldigt ſich damit"
-238,17388,run,review,short_line,0.67,40,60,Dresden ankomt. Wie ich heute höre waren,Die beiden Monarchen bereits nach Altenburg abgegangen
+238,17319,break,high,short_line+column,0.22,15,68,Hochwohlgl Herr,Hochzuehrender Herr Kriegs und Forstrath!
+238,17320,break,high,short_line,0.6,41,68,Hochzuehrender Herr Kriegs und Forstrath!,"Dero Bothe kam heute Vormittag erſt an, er entschuldigt ſich damit"
+238,17388,run,review,short_line,0.67,40,60,Dreßden ankomt. Wie ich heute höre waren,Die beiden Monarchen bereits nach Altenburg abgegangen
 238,17408,break,high,short_line+column,0.44,23,52,züglicher Hochschätzung,Euer Hochwohlgebl.
 238,17409,break,held,short_line,0.34,18,52,Euer Hochwohlgebl.,treu ergebenster Freund und Diener
 238,17410,run,review,short_line,0.65,34,52,treu ergebenster Freund und Diener,F[riedrich]. L[udwig]. F[ürst]. zu Hohenlohe
-238,17412,run,held,short_line+column,0.27,14,52,Schlawenschitz,7ten May 1813
+238,17412,run,held,short_line+column,0.25,13,52,Schlawentzitz,d 7ten May 1813
 239,17416,break,high,short_line+column,0.05,3,60,239,Durchlauchtigster Fürst
-239,17417,break,high,short_line+column,0.38,23,60,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
+239,17417,break,high,short_line+column,0.39,23,60,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
 239,17418,run,review,short_line,0.42,25,60,Gnädigster Fürst und Herr,Mein Podagra behinderte mich vorgestern bis nach Neisse zu kommen
-239,17441,break,high,short_line,0.1,6,62,Gutes.,Von hier unß alles fort und auf seinen Posten morgen geht auch
+239,17441,break,high,short_line,0.1,6,62,Gutes.,Von hier muß alles fort und auf seinen Posten morgen geht auch
 239,17454,break,held,short_line+column,0.24,15,62,Ewr Durchlaucht,unterthäniger Diener
 239,17455,break,high,short_line+column,0.32,20,62,unterthäniger Diener,v Triebenfeld
 239,17456,break,held,short_line+column,0.21,13,62,v Triebenfeld,Neisse
-239,17457,run,held,short_line+column,0.1,6,62,Neisse,19 Juny 1813
+239,17457,run,held,short_line+column,0.1,6,62,Neisse,d 19 Juny 1813
 240,17461,break,high,short_line+column,0.04,3,71,240,Durchlauchtigſter Fürſt
 240,17462,break,high,short_line+column,0.32,23,71,Durchlauchtigſter Fürſt,Gnädigſter Fürſt und Herr!
 240,17463,break,high,short_line,0.37,26,71,Gnädigſter Fürſt und Herr!,"Ganz gewiß ist es und bis zur höchsten evidenz erwieſen, daß Österreic"
 240,17473,break,high,short_line,0.25,18,71,alles so gut geht?,K[öckritz]: Worüber?
-240,17474,break,high,short_line,0.28,20,71,K[öckritz]: Worüber?,"Mitt nun es steht alles sehr gut, der stolze Nap[oleon]: hatt den Waff"
+240,17474,break,high,short_line,0.28,20,71,K[öckritz]: Worüber?,"M H[ardenberg]: Nun es steht alles sehr gut, der stolze Nap[oleon]: ha"
 240,17476,run,review,short_line,0.1,7,71,müßen —,"K[öckritz]: Herr! ich müste aus den Tollhause entlaufen ſind, wenn ich"
 240,17485,run,review,short_line,0.55,39,71,H[ardenberg]: Nun machen Sie es beßer —,K[öckritz]: ich kan die klugen Herrn nicht überſchreien.
 240,17491,run,review,short_line,0.65,44,68,an der Spitze da würde es doch beßer gehen —,"Wie es mit der Verpflegung ferner hin werden wird, ist ein problem — d"
@@ -3201,28 +3202,29 @@
 240,17507,break,held,short_line+column,0.19,13,68,v Triebenfeld,Neustadt
 240,17508,run,held,short_line+column,0.12,8,68,Neustadt,den 20ten Juny
 240,17509,run,held,short_line+column,0.21,14,68,den 20ten Juny,1813.
-241,17513,run,review,short_line,0.05,3,57,241,Dem Herrn General Gneisenau fande ich bey meiner geſtergnen
+241,17513,run,review,short_line,0.05,3,57,241,Dem Herrn General Gneizenau fande ich bey meiner gestrigen
 241,17519,break,high,short_line,0.6,34,57,als Ewr Durchlaucht jezt glaubten.,Übrigens haben sich die Sachen hier wieder geändert — General
-241,17524,break,high,short_line,0.49,28,57,und Sch Militair Gouverneur.,Gen[eral] L[ieutenant] v Köck[ritz] hat d. v. Z[astrow]. auf einmahl s
-241,17527,run,review,short_line,0.54,31,57,und es läst sich alles hoffen —,M Hard[enberg]: ist mit dem R[ussischen]. Kayser in Böhmen von wie der
-241,17539,break,high,short_line+column,0.38,20,53,in Fall und Schwartz,meine Gicht martirt mich
-241,17540,break,held,short_line+column,0.45,24,53,meine Gicht martirt mich,v Triebenfeld
-241,17541,break,held,short_line+column,0.25,13,53,v Triebenfeld,Neisse den 22ten Juny
-241,17542,run,held,short_line+column,0.4,21,53,Neisse den 22ten Juny,1813
+241,17524,break,high,short_line,0.49,28,57,und Sch Militair Gouverneur.,Gen[eral] L[ieutenant] v Köck[ritz] hat dH v Z[astrow]. auf einmahl so
+241,17527,run,review,short_line,0.54,31,57,und es läst sich alles hoffen —,M Hard[enberg]: ist mit dem R[ussischen]. Kayser in Böhmen von wo ders
+241,17539,break,high,short_line+column,0.37,19,52,in Eile und Schmerz,meine Gicht martert mich
+241,17540,break,held,short_line+column,0.46,24,52,meine Gicht martert mich,v Triebenfeld
+241,17541,break,held,short_line+column,0.25,13,52,v Triebenfeld,Neisse den 22ten Juny
+241,17542,run,held,short_line+column,0.4,21,52,Neisse den 22ten Juny,1813
 242,17546,break,high,short_line+column,0.04,3,73,242,Durchlauchtigster Fürst
 242,17547,break,high,short_line+column,0.32,23,73,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
 242,17548,break,high,short_line,0.36,26,73,Gnädigster Fürst und Herr!,"Nach einer mühseeligen Reise, worauf ich 3 Tage und 2 Nächte zugebrach"
 242,17554,run,review,short_line,0.6,44,73,ehrliche Mann darf nicht ohne Calcul leben —,Mein Text mit dem ich hierher ging war würken und schaffen.
 242,17566,run,review,short_line,0.52,38,73,Jezt über die verschiedene Geschäfte —,Die Würtembergsche Angelegenheiten gehen gut — der König von W[ürtembe
-242,17581,run,review,short_line,0.57,43,75,mit erster Post übermache ich deren mehrere,Mit B[arbe]: und A: habe ich über die Schlaw[enschitz]: Angelegenheite
-242,17585,run,review,short_line,0.4,30,75,will deßen Gelingen Garantiren,wegen Koschentin kan ich noch nichts anbringen — die erforderlichen Ge
-242,17595,break,high,short_line+column,0.68,51,75,zusenden können — doch werde ich nichts versäumen —,Ehrfurchtsvoll ersterbe
-242,17596,break,high,short_line+column,0.31,23,75,Ehrfurchtsvoll ersterbe,Ewr Durchlaucht
-242,17597,break,held,short_line+column,0.2,15,75,Ewr Durchlaucht,treu unterthänigsten Diener
-242,17598,break,high,short_line+column,0.36,27,75,treu unterthänigsten Diener,v Triebenfeld
-242,17599,break,held,short_line+column,0.17,13,75,v Triebenfeld,Wien den 12ten 8br 1814
-242,17600,break,held,short_line+column,0.31,23,75,Wien den 12ten 8br 1814,"N.S. den Augenblick erfahre ich, daß alle¬"
-242,17602,run,review,short_line,0.55,41,75,r fürsten welche nicht 12000 Mann stellen,"können für immer mediatisirt werden sollen, da werde mann auch [...] o"
+242,17581,run,review,short_line,0.57,43,76,mit erster Post übermache ich deren mehrere,Mit B[arbe]: und A: habe ich über die Schlaw[enschitz]: Angelegenheite
+242,17585,run,review,short_line,0.4,30,76,will deßen Gelingen Garantiren,wegen Koschentin kan ich noch nichts anbringen — die erforderlichen Ge
+242,17595,break,high,short_line+column,0.68,51,76,zusenden können — doch werde ich nichts versäumen —,Ehrfurchtsvoll ersterbe
+242,17596,break,high,short_line+column,0.3,23,76,Ehrfurchtsvoll ersterbe,Ewr Durchlaucht
+242,17597,break,held,short_line+column,0.2,15,76,Ewr Durchlaucht,treu unterthänigster Diener
+242,17598,break,high,short_line+column,0.36,27,76,treu unterthänigster Diener,v Triebenfeld
+242,17599,break,held,short_line+column,0.17,13,76,v Triebenfeld,Wien den 12ten 8br 1814
+242,17600,break,held,short_line+column,0.3,23,76,Wien den 12ten 8br 1814,"N.S. den Augenblick erfahre ich, daß alle"
+242,17601,break,high,short_line+column,0.54,41,76,"N.S. den Augenblick erfahre ich, daß alle",Fürsten welche nicht 12000 Mann stellen
+242,17602,run,review,short_line,0.52,39,76,Fürsten welche nicht 12000 Mann stellen,"können für immer mediatisirt werden sollen, da werd wenig auch [...] O"
 243,17606,break,high,short_line+column,0.05,3,60,243,P[ro]. M[emoria].
 243,17607,break,high,salutation+short_line,0.28,17,60,P[ro]. M[emoria].,Gnädigster Fürst und Herr!
 243,17608,break,high,short_line,0.43,26,60,Gnädigster Fürst und Herr!,"Die Theuerung ist hier so schrecklich, daß ich, wenn Ewr Durchlaucht m"
@@ -3231,22 +3233,22 @@
 243,17616,break,high,short_line,0.38,23,60,für Mittags Eßen: 6 fl.,für 1 Tase Caffe: 1 fl.
 243,17617,break,high,short_line,0.38,23,60,für 1 Tase Caffe: 1 fl.,für 1 Seydel wein was man Ehren halber nehmen muß: 1 fl.
 243,17619,break,high,short_line,0.43,26,60,für dem Lohn Laquai: 5 fl.,für meinen Kerl: 1 fl.
-243,17620,break,high,short_line,0.37,22,60,für meinen Kerl: 1 fl.,für den Vieh Acker noch nicht zu Erste gehen kan im Durchschnittstag 3
-243,17622,break,high,short_line,0.43,26,60,theil täglich 45 fl. 30 x.,Ich kan also füglich mit extra Ausgaben täglich 50 fl. W. W rechnen. o
-243,17623,break,high,rubric,1.33,80,60,Ich kan also füglich mit extra Ausgaben täglich 50 fl. W. W ,"260. fl. muß ich auf den Rückweg rechnen da bleiben nur 540 fl., der W"
+243,17620,break,high,short_line,0.37,22,60,für meinen Kerl: 1 fl.,für den Vieh Acker wo ich nicht zu Fuße gehen kan im Durchschnitt tägl
+243,17622,break,high,short_line,0.42,25,60,Thut täglich 45 fl. 30 x.,Ich kan also füglich mit extra Ausgaben täglich 50 fl. W. W rechnen. o
+243,17623,break,high,rubric,1.33,80,60,Ich kan also füglich mit extra Ausgaben täglich 50 fl. W. W ,"260. fl. muß ich auf den Rückweg rechnen da bleiben mir 540 fl., der W"
 243,17633,break,held,short_line+column,0.22,13,60,v Triebenfeld,[Wien] d 13ten 8br 1814.
 244,17637,break,high,short_line+column,0.04,3,73,244,Durchlauchtigster Fürst
 244,17638,break,high,short_line+column,0.32,23,73,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
 244,17639,break,high,short_line,0.36,26,73,Gnädigster Fürst und Herr!,Die Monarchen sind hier geblieben und das große Maneuvre hat hier in W
-244,17642,run,review,short_line,0.6,44,73,soll es an Eleganz alles übertroffen haben —,der Kayser als unser König. G[roß]. F[ürst]. Constantin pp. haben Regi
-244,17663,run,review,short_line,0.68,52,76,"den Anschein, als würde er die Überfahrt versäumen —","Mehrere Reichs Fürsten und alle 4 Stände haben sich dahin geeiniget, d"
-244,17671,break,high,short_line,0.29,22,76,sey damit vorzutreten.,Wegen Sachsen wird viel gesprochen — Es wird aber wohl bey dem längst 
-244,17673,break,high,short_line,0.36,27,76,gefaßte Beschlüßen bleiben.,"Wegen Pohlen ist noch nichts bestimmt, indes versichert der Binderste "
-244,17681,run,review,short_line,0.58,44,76,ist — der schönste Morgen aber dämmert schon,Der gute Geh[eime]. Rath v Gärtner der sich Ewer Durchlaucht ehr erbie
-244,17684,run,review,short_line,0.36,27,76,sentliche Nachrichten mit —,"Fägelnitzet ist alles, ich muß wegen den vielen Geschäften sehr wachsa"
+244,17642,run,review,short_line,0.6,44,73,soll es an Eleganz alles übertroffen haben —,"der Kayser v R[ußland], unser König. G[roß]. F[ürst]. Constantin pp. h"
+244,17663,run,review,short_line,0.66,52,79,"den Anschein, als würde er die Überfahrt versäumen —",Mehrere Reichs Fürsten und alle R[eichs] Stände haben sich dahin geein
+244,17671,break,high,short_line,0.28,22,79,sey damit vorzutreten.,Wegen Sachsen wird viel gesprochen — Es wird aber wohl bey dem längst 
+244,17673,break,high,short_line,0.35,28,79,gefaßten Beschlüßen bleiben.,"Wegen Pohlen ist noch nichts bestimmt, indes versichert der Biederste "
+244,17681,run,review,short_line,0.56,44,79,ist — der schönste Morgen aber dämmert schon,Der gute Geh[eime]. Rath v Gärtner der sich Ewer Durchlaucht ehr erbie
+244,17684,run,review,short_line,0.34,27,79,sentliche Nachrichten mit —,"Eingeleitet ist alles, ich muß wegen den vielen Geschäften sehr wachsa"
 244,17699,break,held,short_line+column,0.42,13,31,v Triebenfeld,Wien den 18ten Octobr
 244,17700,run,held,short_line+column,0.68,21,31,Wien den 18ten Octobr,1814.
-244,17701,break,held,short_line,0.16,5,31,1814.,Der Souveraine Prinz von Holland nimt der Königs Titell an —
+244,17701,break,held,short_line,0.16,5,31,1814.,Der Souveraine Prinz von Holland nimt den Königs Titell an —
 245,17705,break,high,short_line+column,0.03,3,114,245,(des Fürsten Staats Kanzler v. Hardenberg)
 245,17706,break,high,short_line+column,0.37,42,114,(des Fürsten Staats Kanzler v. Hardenberg),Durchlauchtigster Fürst
 245,17707,break,high,short_line+column,0.2,23,114,Durchlauchtigster Fürst,Gnädigster Fürst und Herr
@@ -3256,7 +3258,7 @@
 245,17771,run,review,short_line,0.6,80,134,"Cosmars Plan völlig gelungen, und sein Lohn würde gewiß Fürs",Ewr Hochfürstl. Durch. nur können diesen Intrigen bald abhelfen und de
 245,17776,run,review,short_line,0.55,74,134,Brieger O[ber]. L[andes]. G[ericht]. nicht zahlen will / beg,"Es kommt nur darauf an, daß Ewr Hochfürstl Durchlaucht einen Vorschuß "
 245,17781,break,high,short_line,0.67,90,134,"Cosmar aber von allem aus scheiden, und ihm zur strengsten R","Der Vorschuß von 112000 rt kan, wofür auch ich, wann es verstattet wir"
-245,17783,break,high,short_line,0.25,33,134,Ja in mancherlei Art getilgt sey.,"würde nicht eine Abschlagliche Zahlung, wie solche sub B aufgeführt mi"
+245,17783,break,high,short_line,0.25,34,134,Ja in mancherlei Art getilgt sein.,"würde nicht eine Abschlagliche Zahlung, wie solche sub B aufgeführt mi"
 245,17792,run,review,short_line,0.67,90,134,"seines Plans behält, und inzwischen dem guten Fürsten mit se",Anführen muß ich hier noch daß ich die ehemals dem Fürsten aus der B[.
 245,17798,break,high,short_line,0.39,52,134,die drückende Noth des Fürsten bewiesen werden wird.,In tiefster Ehrfurcht ersterbe
 245,17799,break,high,short_line+column,0.22,30,134,In tiefster Ehrfurcht ersterbe,E[wr]. H[ochfürstliche]. Durchl.
@@ -3268,49 +3270,51 @@
 246,17808,break,high,short_line+column,0.26,23,89,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
 246,17809,break,high,short_line,0.29,26,89,Gnädigster Fürst und Herr!,Ewr Durchlaucht Höchst verehrtes Schreiben vom 9 ten dieses Monats hab
 246,17825,break,high,short_line,0.49,44,89,gen oder Flüße von Bedeutung vorhanden sind.,"Über die Reichs Angelegenheiten kan ich heute wenig sagen, den Herrn v"
-246,17833,break,high,short_line,0.67,56,83,doch eigentlich als eine Vollmacht angesehen werden muß.,"zu der Koschentiner Sache ist noch nichts wesentliches geschehen, weil"
-246,17835,break,high,short_line,0.39,32,83,auf einmahl so viel vorzutragen.,In der Pohl[nischen] Güter Geschichte soll ich so lange ruhig sein bis
-246,17839,break,high,short_line,0.3,25,83,Ewr Durchlaucht bewürken.,"Zerboni hat den Rothen Adler Orden 3ter Classe heute erhalten, und geh"
-246,17847,run,review,short_line,0.49,41,83,Ende dürfte der Berg eine Maus gebühren —,Übrigens Bombardindt H. Gl Rath v Gärtner / würklich einer der ersten 
-246,17853,break,high,rubric,1.02,85,83,"kann, schon gesagt worden, um die Sache im alten Geleis zu b","H. W. Befehl, was in Ewr Durchlaucht Nahmen noch gesagt werden soll — "
-246,17856,break,high,short_line+column,0.63,52,83,Die unbegränzte Verehrung ist es in der ich ersterbe,Ewr Hochfürstliche Durchlaucht
-246,17857,break,held,short_line+column,0.36,30,83,Ewr Hochfürstliche Durchlaucht,treu gehorſamſter Diener
-246,17858,break,high,short_line+column,0.29,24,83,treu gehorſamſter Diener,v Triebenfeld
-246,17859,break,held,short_line+column,0.16,13,83,v Triebenfeld,Wien den 25ten Octobr
-246,17860,run,held,short_line+column,0.25,21,83,Wien den 25ten Octobr,1814
+246,17833,break,high,short_line,0.66,56,85,doch eigentlich als eine Vollmacht angesehen werden muß.,"In der Koschentiner Sache ist noch nichts wesentliches geschehen, weil"
+246,17835,break,high,short_line,0.38,32,85,auf einmahl so viel vorzutragen.,In der Pohl[nischen] Güter Geschichte soll ich so lange ruhig sein bis
+246,17839,break,high,short_line,0.29,25,85,Ewr Durchlaucht bewürken.,"Zerboni hat den Rothen Adler Orden 3ter Classe heute erhalten, und geh"
+246,17847,run,review,short_line,0.48,41,85,Ende dürfte der Berg eine Maus gebähren —,Übrigens Bombardirt H. G. Rath v Gärtner / würklich einer der ersten K
+246,17853,break,high,rubric,1.0,85,85,"kann, schon gesagt worden, um die Sache im alten Geleis zu b","E. W. Befehl, was in Ewr Durchlaucht Nahmen noch gesagt werden soll — "
+246,17856,break,high,short_line+column,0.61,52,85,Die unbegränzte Verehrung ist es in der ich ersterbe,Ewr Hochfürstliche Durchlaucht
+246,17857,break,held,short_line+column,0.35,30,85,Ewr Hochfürstliche Durchlaucht,treu gehorſamſter Diener
+246,17858,break,high,short_line+column,0.28,24,85,treu gehorſamſter Diener,v Triebenfeld
+246,17859,break,held,short_line+column,0.15,13,85,v Triebenfeld,Wien den 25ten Octobr
+246,17860,run,held,short_line+column,0.25,21,85,Wien den 25ten Octobr,1814
 247,17864,break,high,short_line+column,0.04,3,82,247,Durchlauchtigster Fürst
 247,17865,break,high,short_line+column,0.28,23,82,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
-247,17866,break,high,short_line,0.32,26,82,Gnädigster Fürst und Herr!,Auch Polens Schicksal ist entschieden und für uns ist ein günstiges Lo
+247,17866,break,high,short_line,0.32,26,82,Gnädigster Fürst und Herr!,Auch Polens Schicksal ist entschieden und für uns ist ein günstigeres 
 247,17874,run,review,short_line,0.44,36,82,dem Worten gnädigst zu äußern geruht,"""Das Geld ist eine Kleinigkeit das soll gegeben werden, da ſo viel dad"
 247,17880,run,review,short_line,0.22,18,82,"ihr ja nie gehört""","Ich habe alles nochmals gehörig auseinander gesezt, besonders daß Cosm"
 247,17886,break,high,short_line,0.17,14,82,werden solten.,Ich behaupte daß die alte Fürstin nach ihren Tode nicht dem mindeste A
-247,17907,run,review,short_line,0.66,48,73,und von den zu zahlenden Summe zu Füßen gelegt —,"Na! mein Freund, es geht denn um ihre 60/m rt. Caution —"
+247,17907,run,review,short_line,0.67,49,73,und von den zu zahlenden Summen zu Füßen gelegt —,"Na! mein Freund, es geht denn um ihre 60/m rt. Caution —"
 247,17912,break,high,short_line+column,0.49,36,73,Orter besehen — Respectvoll ersterbe,Ewr Durchlaucht
 247,17913,break,high,short_line+column,0.21,15,73,Ewr Durchlaucht,Wien den 28ten Octob.
 247,17914,break,high,short_line,0.29,21,73,Wien den 28ten Octob.,1814.
 247,17915,break,high,short_line,0.07,5,73,1814.,unterthäniger Diener
 247,17916,break,high,short_line+column,0.27,20,73,unterthäniger Diener,v Triebenfeld
-247,17920,break,high,short_line,0.58,19,33,[...] jahr 7000 rt.,[...]oschg[e?]t Economie 6500 rt.
-247,17922,break,high,short_line,0.48,16,33,[...]er 6000 rt.,[...]hamer 2000 rt.
-247,17923,break,high,short_line,0.58,19,33,[...]hamer 2000 rt.,[...]Lasso uren 6500 rt.
-247,17929,break,high,short_line,0.33,11,33,= 79500 rt.,[...]davon
-247,17930,run,review,short_line,0.3,10,33,[...]davon,[...]an Sr. Majestät für die 112000 pfl.
-247,17933,break,high,short_line,0.39,13,33,= 147000 pfl.,= 25000 rt.
-247,17934,break,high,rubric+short_line,0.33,11,33,= 25000 rt.,2. daran die Zutreche in durchschnit 3572 rt.
-247,17935,break,high,rubric,1.36,45,33,2. daran die Zutreche in durchschnit 3572 rt.,3. zum nötige Unterhalt des Alte Hern Forste 12000 rt.
-247,17936,break,high,rubric,1.64,54,33,3. zum nötige Unterhalt des Alte Hern Forste 12000 rt.,4. Auß Abzahlung der andern Cred. laut Vergleich 12000 rt.
-247,17937,break,high,rubric,1.76,58,33,4. Auß Abzahlung der andern Cred. laut Vergleich 12000 rt.,5. dem F. Aug[ust]. laut Urkunde und Verg. von 1799 — 18000 rt.
-247,17938,break,high,rubric,1.91,63,33,5. dem F. Aug[ust]. laut Urkunde und Verg. von 1799 — 18000 ,6. die Interesse den 3 Töchtern. 3750 rt.
-247,17939,break,high,rubric,1.24,41,33,6. die Interesse den 3 Töchtern. 3750 rt.,7. der jezigen Gr Sacken laut derselben Urkund 4000 rt.
-247,17940,break,high,rubric,1.67,55,33,7. der jezigen Gr Sacken laut derselben Urkund 4000 rt.,8. dem jüngsten Prinzen Allexander 1200 rt.
-247,17942,break,high,short_line,0.33,11,33,= 79462 rt.,bleibe übrig 38 rt.
-247,17943,break,high,short_line,0.58,19,33,bleibe übrig 38 rt.,NB die 180000 rt können sehr ausholfen.
+247,17920,break,high,short_line,0.65,22,34,[...]g jährl. 7000 rt.,[...]oschizer[?] Economie 6500 rt.
+247,17922,break,high,short_line,0.47,16,34,[...]er 6000 rt.,[...]lthamer 2000 rt.
+247,17923,break,high,short_line,0.62,21,34,[...]lthamer 2000 rt.,[...]Lassowiz 6500 rt.
+247,17924,break,high,short_line,0.65,22,34,[...]Lassowiz 6500 rt.,[...]Schlawenschitzer Fabriquen 34000 rt.
+247,17929,break,high,short_line,0.32,11,34,= 79500 rt.,[...]davon
+247,17930,run,review,short_line,0.29,10,34,[...]davon,[...]an Sr. Majestät für die 112000
+247,17933,break,high,short_line,0.44,15,34,= 147000 jährl.,= 25000 rt.
+247,17934,break,high,rubric+short_line,0.32,11,34,= 25000 rt.,2. daran die Intresse in durchschnit 3572 rt.
+247,17935,break,high,rubric,1.32,45,34,2. daran die Intresse in durchschnit 3572 rt.,3. zum nötigen Unterhalt des Alten Herrn Fürsten 12000 rt.
+247,17936,break,high,rubric,1.71,58,34,3. zum nötigen Unterhalt des Alten Herrn Fürsten 12000 rt.,4. Auß Abzahlung der andern Cred. laut Vergleich 12000 rt.
+247,17937,break,high,rubric,1.71,58,34,4. Auß Abzahlung der andern Cred. laut Vergleich 12000 rt.,5. dem F. Aug[ust]. laut Urkunde und Verg. von 1799 — 18000 rt.
+247,17938,break,high,rubric,1.85,63,34,5. dem F. Aug[ust]. laut Urkunde und Verg. von 1799 — 18000 ,6. die Interesse den 3 Töchtern. 3750 rt.
+247,17939,break,high,rubric,1.21,41,34,6. die Interesse den 3 Töchtern. 3750 rt.,7. der jezigen Gr Sacken laut derselben Urkund 4000 rt.
+247,17940,break,high,rubric,1.62,55,34,7. der jezigen Gr Sacken laut derselben Urkund 4000 rt.,8. dem jüngsten Prinzen Allexander 1200 rt.
+247,17942,break,high,short_line,0.32,11,34,= 79462 rt.,bleiben übrig 38 rt.
+247,17943,break,high,short_line,0.59,20,34,bleiben übrig 38 rt.,NB die 18000 rt können sehr aushelfen.
 248,17947,break,high,short_line+column,0.04,3,76,248,Durchlauchtigster Fürst
 248,17948,break,high,short_line+column,0.3,23,76,Durchlauchtigster Fürst,Gnädigster Fürst und Herr!
 248,17949,break,high,short_line,0.34,26,76,Gnädigster Fürst und Herr!,"Wann Ewr Hochfürstliche Durchlaucht Wünsche jezt nicht gelingen, so dü"
-248,17952,run,review,short_line,0.54,41,76,v Humboldt Exellenz sind äußerst thätig —,Ehegestern erzählte mir der Leztere daß die Curischen Erben dem König 
+248,17952,run,review,short_line,0.53,40,76,v Humbolt Exellenz sind äußerst thätig —,Ehegestern erzählte mir der Leztere daß die Curischen Erben dem König 
 248,17954,break,high,short_line,0.58,44,76,sind und um ihre Befriedigung gebeten haben.,"Sr Exellenz haben mir Abschriften von allem, was ich bey Sr Durchlauch"
 248,17957,run,review,short_line,0.42,32,76,Ewr Durchlaucht angemeßen wäre —,"Der König hat nun antworten laßen, daß er die Sache nach seiner retour"
+248,17963,break,high,short_line,0.66,50,76,"auch in Anrede bringen, und auch hier Gott helfen.","So eben komme ich von dem Grafen Winzingerode, dieser zeigte mir ein j"
 248,17979,break,high,short_line,0.09,7,75,sollen.,"Wegen der P. Warschau ist noch nichts zur Publizitaet gekommen, obglei"
 248,17993,break,high,short_line+column,0.32,24,75,Ehrfurchts voll verharre,Ewr Hochfürstliche Durchlaucht
 248,17994,break,held,short_line+column,0.4,30,75,Ewr Hochfürstliche Durchlaucht,treu gehorsamster Diener
@@ -3320,9 +3324,9 @@
 248,17998,run,held,short_line,0.2,15,75,den 5ten Novbr.,1814.
 249,18008,break,high,short_line+column,0.04,3,67,249,"Durchlauchtigster Fürst,"
 249,18009,break,high,short_line+column,0.36,24,67,"Durchlauchtigster Fürst,",Gnädigster Fürst und Herr!
-249,18010,break,high,short_line,0.39,26,67,Gnädigster Fürst und Herr!,Ewr Hochfürstliche Durchlaucht beide Schreiben vom 30ten R. M. und
+249,18010,break,high,short_line,0.39,26,67,Gnädigster Fürst und Herr!,Ewr Hochfürstliche Durchlaucht beide Schreiben vom 30ten V. M. und
 249,18036,run,review,short_line,0.53,38,72,die Scheelsucht gänzlich behoben ist —,den 20ten Gehen die 3 Monarchen wieder auf Reisen — Sie machen eine To
-249,18039,break,high,short_line,0.62,45,72,dann baldigst seine Endschaft erreichen wird.,In diesen Augenblick heiß es daß aus der Reise nichts werden wird und 
+249,18039,break,high,short_line,0.62,45,72,dann baldigst seine Endschaft erreichen wird.,In diesen Augenblick heist es daß aus der Reise nichts werden wird und
 249,18047,break,high,short_line+column,0.32,23,72,Ehrfurchtsvoll verharre,Ewr Durchlaucht
 249,18048,break,held,short_line+column,0.21,15,72,Ewr Durchlaucht,treu gehorsamster Diener
 249,18049,break,high,short_line+column,0.33,24,72,treu gehorsamster Diener,v Triebenfeld
@@ -3332,11 +3336,11 @@
 250,18067,break,held,short_line+column,0.16,7,42,achtung,Humbo[ldt].
 250,18068,break,held,short_line,0.26,11,42,Humbo[ldt].,Wien d. 5ten November 1814.
 250,18069,break,high,short_line,0.64,27,42,Wien d. 5ten November 1814.,An den herrn
-250,18070,break,high,short_line+column,0.28,12,42,An den herrn,Herrn v. Triebenfeld
+250,18070,break,high,short_line+column,0.28,12,42,An den herrn,Herrn v. Trübenfeld
 251,18074,break,high,short_line+column,0.03,3,86,251,Abschrift
 251,18075,break,high,short_line+column,0.1,9,86,Abschrift,Durchlauchtigſter Fürſt pp.
 251,18076,break,high,short_line,0.31,27,86,Durchlauchtigſter Fürſt pp.,Der H[err]. F[ürst]. zu Hohenlohe hat in seiner E[wr]. H[ochfürstliche
-251,18092,break,high,short_line,0.64,55,86,auch noch die dem Fürsten 1790 vorgeschoßenen 35000 rt.,"Allersebnißest aber wage ich zu bemerken, daß jede Zögerung Gefahr dro"
+251,18092,break,high,short_line,0.64,55,86,auch noch die dem Fürsten 1790 vorgeschoßenen 35000 rt.,"Allersubmißest aber wage ich zu bemerken, daß jede Zögerung Gefahr dro"
 251,18101,break,high,short_line,0.64,55,86,"Monarch, inclusive der 35000 rt. 461000 rt. verliehren.",In tiefster Ehrfurcht ersterbe
 251,18102,break,high,short_line+column,0.35,30,86,In tiefster Ehrfurcht ersterbe,E[wr] H[ochfürstliche] D[urchlaucht]
 251,18103,break,held,short_line+column,0.42,36,86,E[wr] H[ochfürstliche] D[urchlaucht],unterthänigst tr[eu]. k[necht].
@@ -3347,7 +3351,7 @@
 252,18116,break,high,short_line,0.72,28,39,Wien den 25ten Novembr 1814.,C f v Hardenberg
 252,18117,break,high,short_line+column,0.41,16,39,C f v Hardenberg,An
 252,18118,run,review,short_line,0.05,2,39,An,des Herrn Krieges Raths von Triebenfeld
-252,18120,break,high,short_line+column,0.41,16,39,Hochwohlgebornen,herr
+252,18120,break,high,short_line+column,0.41,16,39,Hochwohlgebornen,hier
 253,18124,break,high,short_line+column,0.04,3,74,253,"Durchlauchtigster Fürst,"
 253,18125,break,high,short_line+column,0.32,24,74,"Durchlauchtigster Fürst,",Gnädigster Fürst und Herr
 253,18126,run,review,short_line,0.34,25,74,Gnädigster Fürst und Herr,Auch das leztere Gutachten dHl. Hoffr[ath]: Hahn habe ich mit das in A
@@ -4204,7 +4208,6 @@
 231,16898,break,held,hand,0,0,0,C. F. Weigel,Breslau d 9ten Januar 1812
 236,17276,run,held,hand,0,0,0,Alles wird sich den finden,unterthäniger diener
 237,17310,run,held,hand,0,0,0,Ewr Hochfürstliche Durchlaucht,unterthänigster Diener
-238,17411,break,held,hand,0,0,0,F[riedrich]. L[udwig]. F[ürst]. zu Hohenlohe,Schlawenschitz
 269a,19185,run,held,hand,0,0,0,E. L[?]. D.,p p p
 290,20741,run,held,hand,0,0,0,"die Antwort war — Ich weiß es nicht, ich habe ihm lange nich",ganz gehorſamster diener
 291,20810,run,held,hand,0,0,0,sollte. ewig bleibe ich Ewr Durchlaucht,treu gehorsamer diener
@@ -4245,3 +4248,4 @@
 280,19943,run,held,hand,0,0,0,Wien den 21ten Merz,1815
 299,21348,run,held,hand,0,0,0,d. 16ten Januar,1816.
 125,9174,run,held,hand,0,0,0,Durchlaucht nicht unlieb sein,v Triebenfeld
+238,17411,break,held,hand,0,0,0,F[riedrich]. L[udwig]. F[ürst]. zu Hohenlohe,Schlawentzitz

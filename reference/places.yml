@@ -39,7 +39,7 @@ places:
       source: Rolf Jehke, Territoriale Veränderungen in Deutschland und deutsch verwalteten
         Gebieten 1874-1945, s.v. Amtsbezirk Drommin (last changed 7 February 2021)
       url: https://www.territorial.de/wart//konin/drommin.htm
-    match: Tr[ąa][bmp]c?z[yi]n\w*|Trobcz[yi]n\w*|Tr[ąa]mbczyn\w*|Trampcz[iy]n\w*|Trompczyn\w*|Tromb(?:czin|schino)\w*|Trabryn\w*|Tr(?:ä|ae)bczyn\w*|Prosrzyner|Тромбчин\w*
+    match: Tr[ąa][bmp]c?z[yi]n\w*|Trobcz[yi]n\w*|Tr[ąa]mbczyn\w*|Trampcz[iy]n\w*|Trompczyn\w*|Tromb(?:czin|schino)\w*|Trabryn\w*|Tr(?:ä|ae)bczyn\w*|Prosrzyner|Trzpezin\w*|Тромбчин\w*
     tier: Book-confirmed
     variants:
     - Trąbczin
@@ -58,6 +58,9 @@ places:
       seen_in:
       - Hohenlohe corpus
     - form: Träbczyn
+      seen_in:
+      - Hohenlohe corpus
+    - form: Trzpeziner
       seen_in:
       - Hohenlohe corpus
     - form: Prosrzyner
@@ -682,11 +685,12 @@ places:
   blizanow:
     display: Blizanów
     kind: village
-    match: Bl[ie][zr]anow\w*
+    match: Bl(?:[ie][zr]|itz)anow\w*
     tier: ''
     variants:
     - Blizanow
     - Bleranow
+    - Blitzanowe
   kontop:
     display: Konotop
     german: Kontop
@@ -1954,9 +1958,10 @@ places:
   toplitz:
     display: Teplitz
     kind: town
-    match: Toplitz|Teplitz
+    match: T[oö]plitz|Töpliz|Teplitz
     tier: Established
-    variants: []
+    variants:
+    - Töpliz
   weissenfels:
     display: Weißenfels
     kind: town

@@ -674,6 +674,9 @@ people:
         feuerbraende1807/1-115: "the battalion Zastrow, not the general"
   zerboni:
     Zerboni: yes
+    # Materialien (1861): the Zerbony-Früson lawsuit; the book itself calls the man of that trial
+    # Zerboni and says he became Oberpräsident in 1815.
+    Zerbony: yes
   kalckreuth:
     # Łukasiewicz (1997), p. 45: a name in the list of the donataries' debts
     # (345 375 thalers), no first name. Not read as the edition's General

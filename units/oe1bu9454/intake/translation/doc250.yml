@@ -1,0 +1,33 @@
+# Oe 1 Bü 9454, letter 250: the English, corrected in the working session on 2026-12-25 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    250 (Enclosure to the letter of 17 November.) I have had the honour of receiving Your Right Honourable's obliging letter of the 3rd of this month, and through it have obtained knowledge of the memorial handed to His Serene Highness the Prince von Hardenberg. I have the honour to return a copy of it in the enclosure, and shall not fail to take an interest in its content so far as lies within my sphere of action. Receive herewith, Your Right Honourable, the assurances of my most perfect esteem
+
+    Humbo[ldt].
+
+    Vienna, 5 November 1814.
+
+    To Mr von Triebenfeld
+  names:
+  - de: Hardenberg
+    en: Hardenberg
+    kind: person
+  - de: Wien
+    en: Vienna
+    kind: place
+  - de: Humbo[ldt]
+    en: Humbo[ldt]
+    kind: person
+  - de: v. Trübenfeld
+    en: von Triebenfeld
+    kind: person
+  numbers:
+  - '250'
+  - '17'
+  - '3'
+  - '5'
+  - '1814'

@@ -7333,3 +7333,13 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
   a short word ("Weigel") can land on the neighbour.
 - Read the whole corrected German of a page before correcting its English. Many old English sentences were
   built round a misread word and have to be made again, not patched.
+
+## Scan check of Oe 1 Bü 9454, letters 230 to 253 (2026-12-25)
+
+- **A line that runs off the crop is read on the original scan**, not guessed or marked lost: the
+  postscript of letter 242 goes on along the edge of the leaf, outside the page image.
+- **Names are corrected per letter.** The same wrong form stands correctly in another letter
+  ("Trąbczyner" is right in one and "Trzpeziner" in the next), so the name table of the English is keyed by letter
+  number, not one table for the batch.
+- **A corrected dateline has a second home**: `reference/english_corrections.yml` holds rules that move
+  the date below the signature, with the old date in them. Search it for the letter before the rebuild.

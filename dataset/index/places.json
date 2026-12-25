@@ -510,25 +510,6 @@
   ]
  },
  {
-  "place": "Schlawenschitz",
-  "count": 13,
-  "documents": [
-   "oe1bu9454-29",
-   "oe1bu9454-20",
-   "oe1bu9454-50",
-   "oe1bu9454-223",
-   "oe1bu9454-228",
-   "oe1bu9454-73",
-   "oe1bu9454-238",
-   "oe1bu9454-264",
-   "oe1bu9454-265a",
-   "oe1bu9454-265b",
-   "oe1bu9454-1",
-   "iiihamdaiiinr12765-4",
-   "iiihamdaiiinr12765-6"
-  ]
- },
- {
   "place": "Blizanów",
   "count": 13,
   "documents": [
@@ -539,8 +520,8 @@
    "oe1bu9454-233",
    "oe1bu9454-18",
    "oe1bu9454-234",
-   "oe1bu9454-236",
    "oe1bu9454-235",
+   "oe1bu9454-236",
    "oe1bu9454-298",
    "oe1bu9454-299",
    "oe1bu9454-300",
@@ -563,6 +544,24 @@
    "iiihamdaiiinr12367-9",
    "iiihamdaiiinr12367-10",
    "agad118501169-1"
+  ]
+ },
+ {
+  "place": "Schlawenschitz",
+  "count": 12,
+  "documents": [
+   "oe1bu9454-29",
+   "oe1bu9454-20",
+   "oe1bu9454-50",
+   "oe1bu9454-223",
+   "oe1bu9454-228",
+   "oe1bu9454-73",
+   "oe1bu9454-264",
+   "oe1bu9454-265a",
+   "oe1bu9454-265b",
+   "oe1bu9454-1",
+   "iiihamdaiiinr12765-4",
+   "iiihamdaiiinr12765-6"
   ]
  },
  {
@@ -1001,6 +1000,13 @@
   "count": 1,
   "documents": [
    "oe1bu9454-211"
+  ]
+ },
+ {
+  "place": "Sławięcice",
+  "count": 1,
+  "documents": [
+   "oe1bu9454-238"
   ]
  },
  {

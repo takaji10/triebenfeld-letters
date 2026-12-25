@@ -4,6 +4,14 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: Oe 1 Bü 9454, letters 230 to 253 checked against the scans
+
+Letters 230 to 253 (January 1812 to November 1814, the last from the Congress of Vienna) compared with
+the scans by two readers a page and settled on the images: 496 corrections and a margin note of letter 233
+that was missing, with the English and two English summaries. Letter 235 is of 8 July 1812, not 18.
+The list of what changed in substance and the doubtful readings are in the holding's `notes.md`.
+Letters 254 to 303 (296 is done) are still to be checked.
+
 ## 2026-12-24: Oe 1 Bü 9454, letters 213 to 229 checked against the scans
 
 Letters 213 to 229 of Triebenfeld and the Prince (1811 and January 1812) compared with the scans by two

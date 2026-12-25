@@ -1,0 +1,106 @@
+# Oe 1 Bü 9454, letter 239: the English, corrected in the working session on 2026-12-25 where the
+# scan check changed the German.
+pages:
+- page: 1
+  confidence: medium
+  marker_count: 0
+  en: |-
+    239
+
+    Most Serene Prince
+
+    Most gracious Prince and Lord, my podagra hindered me from reaching Nysa until the day before yesterday; in the night, because the road was bottomless, I had to bivouac under the open sky behind some stones, and as it rained so frightfully I exposed my foot entirely to the dripping water — the pain grew less by degrees, so that today I have already forced the boot on — the King was here 3 days, and drove off just as I arrived here for Kłodzko, in order to go in that neighbourhood to Teplitz, where the Russian Emperor is with his sister; it is said that Emperor Franz would also arrive there, but thinking men doubt it — so far as one knows here, and is assured with the highest certainty, Austria is not joining in — everything is beginning to grow lukewarm, yet it promises to remain entirely neutral, wherefore also in the Austrian states the signs of neutrality have everywhere been publicly posted and made known — the combined Powers have been frightfully duped by the armistice — Bülow and Czerniszeff
+  names:
+  - de: Neisse
+    en: Nysa
+    kind: place
+  - de: Töpliz
+    en: Teplitz
+    kind: place
+  - de: K[aiser]. Franz
+    en: Emperor Franz
+    kind: person
+  - de: Osterreich
+    en: Austria
+    kind: place
+  - de: Osterreichschen
+    en: Austrian
+    kind: other
+  - de: Bülow
+    en: Bülow
+    kind: person
+  - de: Czerniszeff
+    en: Czerniszeff
+    kind: person
+  numbers:
+  - '239'
+  - '3'
+- page: 2
+  confidence: medium
+  marker_count: 1
+  en: |-
+    would not recognise it at all; however, they have had to submit, and now stand in Berlin — the corps which went to Hanover, in order to disembark at Emden, will now also remain without effect, or even be cut to pieces, for Napoleon has hastened to Paris — the good old men, some of them clever men, prophesy little that is good.
+
+    Everyone must leave here and go to his post; tomorrow the Government also departs for Ząbkowice Śląskie — Merckel was here — and sets out thither early tomorrow — the post, or the courier service, was re-established 8 days ago already — I therefore send this letter by the post. General Gneisenau is at headquarters, and [uncertain: Colonel] Valentini too — I must go today to Neustadt, to General Ortel / for my plan has met with approval / and as soon as I return from there I go to Ząbkowice Śląskie etc. Minister Hardenberg is sinking greatly in the opinion of all good people — may Your Serene Highness deign to tell Mrs von Hahn that her letter has been forwarded to Wrocław — likewise I have delivered the one to the Chief Forest Master von Kleist, who however was travelling, to his wounded son — It is in deepest reverence that I remain, until death, Your Serene Highness's
+
+    humble and obedient servant
+
+    von Triebenfeld
+
+    Nysa, 19 June 1813
+  names:
+  - de: Berlin
+    en: Berlin
+    kind: place
+  - de: Hannover
+    en: Hanover
+    kind: place
+  - de: Embden
+    en: Emden
+    kind: place
+  - de: Napoleon
+    en: Napoleon
+    kind: person
+  - de: Paris
+    en: Paris
+    kind: place
+  - de: Franckenstein
+    en: Ząbkowice Śląskie
+    kind: place
+  - de: Merkel
+    en: Merckel
+    kind: person
+  - de: Gen Gneizenau
+    en: General Gneisenau
+    kind: person
+  - de: Valentini
+    en: Valentini
+    kind: person
+  - de: Neustad
+    en: Neustad
+    kind: place
+  - de: Gen[eral]. Örtel
+    en: General Ortel
+    kind: person
+  - de: Min[ister]. Hard[enberg]
+    en: Minister Hardenberg
+    kind: person
+  - de: Frau v. Hahn
+    en: Mrs von Hahn
+    kind: person
+  - de: Breslau
+    en: Wrocław
+    kind: place
+  - de: Ober Forst Meister v Kleist
+    en: Chief Forest Master von Kleist
+    kind: person
+  - de: Neisse
+    en: Nysa
+    kind: place
+  - de: v Triebenfeld
+    en: v Triebenfeld
+    kind: person
+  numbers:
+  - '8'
+  - '19'
+  - '1813'

@@ -779,3 +779,36 @@ For a spot sheet:
 - 227: "[P?]ukarsky"; "beste" above the line.
 - "Ribbeck" is written so in 213 now; other letters keep "Rybbeck" (corpus lines 5807, 9245, 13555,
   13653, 13815, 13927, 17021), not compared for the name.
+
+## Scan check, letters 230 to 253 (2026-12-25)
+
+Two batches, 230 to 239 and 240 to 253. Two readers a page, Claude settled each difference on the
+image; 496 places of the transcription corrected and one missing margin note added, with the English,
+and the English summaries of 239 and 244. The German summaries and pages are not touched.
+
+What changed in substance: 230, Lieutenant Sommer was wounded ("blessirt"), not pale. 232, Szymanowski
+is the greatest enemy, not friend; "the yearly 4,000 Rthl.", not "at most"; the unread "Herrlichen
+Casse" is the Invalids' Fund. 233, the four lines in the margin of the last page were missing; the arrears
+run from 1808, not 1805; the plan works without altering the substance of the estates. 235 is dated 8
+July 1812, not 18. 236, nobody to whom the Prince owes money will be paid (not: who owes him). 241,
+the Silesian Landwehr is 55,000 men, not Reichsthaler. 242, the postscript on the princes who are to
+be mediatised is partly recovered. 246, the delay is nasty ("garstige"), not favourable; the Emperor
+heard the deputies of the estates (not: led them). 247, 35,000 Rthl are for the sum lent ("für die
+geliehenen"), not for fees; 18,000 Rthl at the end, not 180,000.
+
+For a spot sheet:
+
+- 230: "sämtlichen" or "sämtlicher"; p. 3, end, "mit der" or "mich der".
+- 231: the day (9 or 29 January); "Ihrem Fürsten" or "Herrn Fürsten".
+- 232: "nun[?] cabalirt"; "Feind" or "freund"; "kann[?]" and "Schläfen" (perhaps Schliefen), p. 3;
+  "Golynski[?]"; "Quest Summa"; "zurük[?]"; "Detern[?] mit"; "Kontopper"; "Adelow".
+- 233: "kriechenden"; "sonsten"; "genehm". 234: "schöffen[?]"; "ebenmäßiges[?]".
+- 235: 200000 (one reader has 20000). 236: the day (11 or 15 July). 237: "Kaemen". 238: "von Grosen".
+- 239: "Ob[?] Valentini" (perhaps "Obst.", Colonel). 240: "Schweinern". 241: "zu bringen".
+- 242: "Nachricht[?]", written over another word; "Kaemener"; the struck word in the postscript.
+- 243: "Bob[?]chi[lz/tz?]", the money exchanged; "Vieh Acker" (taken as "Fiaker", a hackney carriage).
+- 244: "Im Parck"; "mit Neid erfüllt"; "fordert, mit".
+- 245: both readers and Claude see "darin nach" where the editor ruled "dringen[?]" (the ruling
+  stands); "aus der ... Casse" is perhaps struck out.
+- 246: "E. W. Befehl". 247: "Rußischen[?] Seite"; "[...]oschizer[?]".
+- 249: "Göschel" (or "Göschek", "Löschek"); "Wessling". 250: "zu der Brief von". 251: "Wege Rechtens".

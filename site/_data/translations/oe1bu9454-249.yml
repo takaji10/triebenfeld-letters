@@ -22,12 +22,12 @@ segments:
     Lord, hold yourself assured; and of the sentiments of the Baron von Humboldt the enclosure will convince
     Your Serene Highness. The fate of Poland is indeed decided, but nothing has yet come to general knowledge.
     As regards Your Serene Highness''s Hohenlohe affairs, everything is indeed fairly well set in train;
-    meanwhile Mr von Gärtner will present a [uncertain: separate]'
+    meanwhile Mr von Gärtner will at once present a'
   names:
   - de: Hahn
     en: Hahn
     kind: person
-  - de: Humboldts
+  - de: Humbolts
     en: Wilhelm von Humboldt
     kind: person
   - de: Pohlens
@@ -50,14 +50,14 @@ segments:
   - '12000'
   - '100000'
 - page: 2
-  en: 'paper before the Congress upon these abominable grievances, quite separately and at once. So much
-    is certain, that the mediatised houses will throughout regain their old prerogatives, short only of
-    full sovereignty. A few days ago there seemed to prevail here a slight tension, which excited a good
-    deal of whispering — the matter arose from a conference held in the deepest secrecy between Prince
-    Metternich, Wrede and Wessling, to which our Minister was not called in — As yet nothing is known
-    of the subject, nor whether the jealousy is entirely allayed — on the 20th the 3 monarchs go travelling
-    again — They make a tour to Graz and Trieste; one flatters oneself that after their return the Congress
-    will then soonest reach its end.
+  en: 'paper of his own before the Congress upon these abominable grievances, separately. So much is certain,
+    that the mediatised houses will throughout regain their old prerogatives, short only of full sovereignty.
+    A few days ago there seemed to prevail here a slight tension, which excited a good deal of whispering
+    — the matter arose from a conference held in the deepest secrecy between Prince Metternich, Wrede
+    and Wessling, to which our Minister was not called in — As yet nothing is known of the subject, nor
+    whether the jealousy is entirely allayed — on the 20th the 3 monarchs go travelling again — They make
+    a tour to Graz and Trieste; one flatters oneself that after their return the Congress will then soonest
+    reach its end.
 
 
     At this moment it is said that nothing will come of the journey, and that the Emperor of Russia will
@@ -97,7 +97,7 @@ segments:
   - de: Rußland
     en: Russia
     kind: place
-  - de: Petersburg
+  - de: Petersbourg
     en: Petersburg
     kind: place
   - de: Göschel

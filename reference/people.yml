@@ -683,9 +683,9 @@ people:
   meierowitz:
     display: "Franz Meierowitz"
     render: "Meierowitz"
-    match: "Meierowicz|Meierowitz"
+    match: "Meierowicz|Meierowitz|Maiorowitz"
     tier: ""
-    variants: ["Meierowicz", "Maierowitz"]
+    variants: ["Meierowicz", "Maierowitz", "Maiorowitz"]
   melzer:
     display: "Melzer"
     match: "Melzer"
@@ -1144,7 +1144,7 @@ people:
   triebenfeld:
     display: "v. Triebenfeld"
     render: "Triebenfeld"
-    match: "Trieben(?:feld|felde)"
+    match: "Tr(?:ie|ü)ben(?:feld|felde)"
     tier: "Established by the project itself; Charlotte context-inferred as his wife"
     identity: >-
       Peter Friedrich August von Triebenfeld, Königlicher Kriegs- und Forstrath
@@ -1254,9 +1254,9 @@ people:
          documents arrive, not because this corpus uses it."
   zerboni:
     display: "Zerboni"
-    match: "Zerboni"
+    match: "Zerbon[iy]"
     tier: "Context-inferred"
-    variants: []
+    variants: ["Zerbony"]
   beyme:
     display: "Beyme"
     match: 'Beyh?m(?:es|e|s)?(?![a-zà-ÿ])'
@@ -1496,9 +1496,9 @@ people:
     identity: "General von Roeder (letter 238). Added 2026-09-28 in the names pass."
   ortel:
     display: "Ortel"
-    match: 'Ortell?(?![a-zà-ÿ])'
+    match: '[OÖ]rtell?(?![a-zà-ÿ])'
     tier: "Context-inferred"
-    variants: []
+    variants: ["Örtel", "Örtell"]
     identity: "General Lieutenant Ortel (letters 239, 240). Added 2026-09-28 in the names pass."
   valentini:
     display: "Valentini"

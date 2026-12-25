@@ -20,8 +20,8 @@
  "place": "Berlin",
  "sender": "Grevenitz",
  "recipient": "von Triebenfeld",
- "line_start": 21008,
- "line_end": 21053,
+ "line_start": 21012,
+ "line_end": 21057,
  "uncertainty_count": 1,
  "has_damage": 0,
  "rough_transcription": 0,
@@ -42,8 +42,8 @@
   {
    "page": 1,
    "page_id": "0530_b",
-   "line_start": 21010,
-   "line_end": 21040,
+   "line_start": 21014,
+   "line_end": 21044,
    "n_lines": 31,
    "diplomatic": "296\nBerlin den 8. Xbr.\n1815\nverehrtester Freund\nWas alhier bei mir eingelaufen ist, für\nge ich bei: der Hoffrath Bar¬\nby ist in Paris gestorben,\nich will bei der Witwe auch\nnoch nach fragen. Der Staats\nkanzler wird diese Woche\nerwartet. Philippinchen\nsoll in Aachen sehr krank\ngeworden seyn, welches mir\ninnigst nahe thut. Auch\nDeiner Krankheit wegen sey\nmeiner Theilnahme ver¬\nsichert. Ich erwarte Dich recht\nbald.\nCosmar\nist in er¬\nster Instanz\neines un¬\nredlichen\nverfahrens über¬\nführt geachtet — hat\naber appellirt. bleibt es\ndabei, so verliert er die\nvormundschaft.\nDein\ntreu geh. diener\nGrevenitz",
    "transcription": "296\nBerlin den 8. Xbr.\n1815\nverehrtester Freund\nWas alhier bei mir eingelaufen ist, für\nge ich bei: der Hoffrath Bar-\nby ist in Paris gestorben,\nich will bei der Witwe auch\nnoch nach fragen. Der Staats\nkanzler wird diese Woche\nerwartet. Philippinchen\nsoll in Aachen sehr krank\ngeworden seyn, welches mir\ninnigst nahe thut. Auch\nDeiner Krankheit wegen sey\nmeiner Theilnahme ver-\nsichert. Ich erwarte Dich recht\nbald.\nCosmar\nist in er-\nster Instanz\neines un-\nredlichen\nverfahrens über-\nführt geachtet — hat\naber appellirt. bleibt es\ndabei, so verliert er die\nvormundschaft.\nDein\ntreu geh. diener\nGrevenitz",
@@ -72,8 +72,8 @@
   {
    "page": 2,
    "page_id": "0531_b",
-   "line_start": 21042,
-   "line_end": 21053,
+   "line_start": 21046,
+   "line_end": 21057,
    "n_lines": 12,
    "diplomatic": "Gestern ist der H. Staats Kanzler\nwirklich angelangt —  dieses\nmelde ich sogleich unter Bei fü¬\ngung der 2 Original Anlagen\nPhilippinchen soll sehr ge¬\nfährlich krank seyn — mein\nSchmerz ist so gros als wäre\nes meine eigne Tochter[?]\ndein\ntr[eu]. geh.\nGrevenitz\n8 Xbr. 1815.",
    "transcription": "Gestern ist der H. Staats Kanzler\nwirklich angelangt —  dieses\nmelde ich sogleich unter Bei fü-\ngung der 2 Original Anlagen\nPhilippinchen soll sehr ge-\nfährlich krank seyn — mein\nSchmerz ist so gros als wäre\nes meine eigne Tochter[?]\ndein\ntr[eu]. geh.\nGrevenitz\n8 Xbr. 1815.",
@@ -107,7 +107,7 @@
    "page": 1,
    "page_id": "0530_b",
    "scan": "Oe_1_Bu_9454_0530_b-L296_01.jpg",
-   "line": 21028,
+   "line": 21032,
    "doc_line": 19
   },
   {
@@ -118,7 +118,7 @@
    "page": 1,
    "page_id": "0530_b",
    "scan": "Oe_1_Bu_9454_0530_b-L296_01.jpg",
-   "line": 21040,
+   "line": 21044,
    "doc_line": 31
   },
   {
@@ -129,7 +129,7 @@
    "page": 2,
    "page_id": "0531_b",
    "scan": "Oe_1_Bu_9454_0531_b-L296_02.jpg",
-   "line": 21052,
+   "line": 21056,
    "doc_line": 42
   }
  ],
@@ -217,7 +217,7 @@
    "page": 1,
    "page_id": "0530_b",
    "scan": "Oe_1_Bu_9454_0530_b-L296_01.jpg",
-   "line": 21011,
+   "line": 21015,
    "doc_line": 2
   },
   {
@@ -228,7 +228,7 @@
    "page": 1,
    "page_id": "0530_b",
    "scan": "Oe_1_Bu_9454_0530_b-L296_01.jpg",
-   "line": 21016,
+   "line": 21020,
    "doc_line": 7
   }
  ],
