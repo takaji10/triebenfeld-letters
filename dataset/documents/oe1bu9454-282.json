@@ -208,6 +208,17 @@
    "doc_line": 18
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 1,
+   "page_id": "0510_a2",
+   "scan": "Oe_1_Bu_9454_0510_a2-L282_01.jpg",
+   "line": 20035,
+   "doc_line": 28
+  },
+  {
    "entity": "lombardini",
    "display": "Lombardini",
    "kind": "person",
@@ -369,7 +380,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",

@@ -313,7 +313,7 @@ vom Ende Oktober 1806, in dem Triebenfeld durch einen Sekretär erfahren hat, da
 Dienstherr lebt, nachdem Gerüchte die Lage schlimmer gemacht hatten. Dass sie Jena und
 Prenzlau betrafen, ist aus dem Datum erschlossen; der Brief nennt die Schlacht nicht.
 
-> Meine Freude war nun größer als einen Kummer es vorher gewesen war, und ich danke nur Gott daß Sie leben.
+> Meine Freude war nun größer als mein Kummer es vorher gewesen war, und ich danke nur Gott daß Sie leben.
 > <cite>[Brief 26]({{ '/documents/oe1bu9454/26/' | relative_url }})</cite>
 {: .pull}
 
@@ -339,7 +339,7 @@ sie Prusimskis Tochter
 [Brief 265b]({{ '/documents/oe1bu9454/265b/' | relative_url }})).
 
 Die Klägerin war Michalina Prusimska, die in den Briefen unter mehreren Namen erscheint, nämlich
-Prusimska, dann Dąbska, und nach einer zweiten Ehe um 1814 Miączyńska, in den Briefen auch
+Prusimska, dann Dąbska, und nach ihrer zweiten Ehe von 1810 Miączyńska, in den Briefen auch
 Moscinska und Moszynska geschrieben. 1810 lehnte der König von Sachsen als Herzog von Warschau
 [eine Bittschrift von ihr]({{ '/documents/oe1bu9454/198/' | relative_url }}) wegen Trąbczyn
 ab. Im August 1811 schrieb von Sanitz, einer der 1796 ebenfalls beschenkten Offiziere, er habe
@@ -427,7 +427,7 @@ Zimmer, den Kaffee, das eine Glas Wein, das er des Anstands wegen trank, den Die
 Wagen, um eine Bitte um weitere 300 Reichstaler in Gold zu begründen. Als Adresse nennt er die
 Goldene Ente in der Schulerstraße.
 
-> wie ich übrigens hier lebe, das ist Hände mäßig, ich habe nichts auf, und öfters nichtes im Leibe
+> wie ich übrigens hier lebe, das ist Hunde mäßig, ich habe nichts auf, und öfters nichts im Leibe
 > <cite>[Brief 266]({{ '/documents/oe1bu9454/266/' | relative_url }})</cite>
 {: .pull}
 
@@ -436,9 +436,8 @@ Im Oktober 1814 und im März 1815 wandte er sich erneut an Hardenberg. Die Bitts
 Jahreserträgen, 36.500 Reichstaler
 ([Bittschrift]({{ '/documents/iiihamdaiiinr12765/2/' | relative_url }})). Wilhelm von
 Humboldt [nahm sich der Sache an]({{ '/documents/oe1bu9454/250/' | relative_url }}) und
-verlangte Abschriften von allem, und Hardenberg soll Hohenlohe-Ingelfingen
-[den am schlechtesten Behandelten]({{ '/documents/oe1bu9454/262/' | relative_url }}) genannt
-haben. Hohenlohe-Ingelfingen schrieb selbst, im April 1815 an den Freiherrn vom Stein und im
+verlangte Abschriften von allem, und Hardenberg soll gesagt haben, Hohenlohe-Ingelfingen
+sei [„schrecklich behandelt“]({{ '/documents/oe1bu9454/262/' | relative_url }}) worden. Hohenlohe-Ingelfingen schrieb selbst, im April 1815 an den Freiherrn vom Stein und im
 Mai an Hardenberg. Im ersten Brief gab er seinen Verlust mit 325.400 Reichstalern an, im zweiten
 mit über 261.000, und im zweiten bat er um die Krondomäne Sokolnik als Entschädigung
 ([an Stein]({{ '/documents/iiihamdaiiinr12765/4/' | relative_url }});

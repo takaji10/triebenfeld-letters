@@ -133,6 +133,17 @@
    "doc_line": 23
   },
   {
+   "entity": "murat",
+   "display": "Murat",
+   "kind": "person",
+   "surface": "Murat",
+   "page": 2,
+   "page_id": "0025_a1",
+   "scan": "Oe_1_Bu_9454_0025_a1-L16_02.jpg",
+   "line": 905,
+   "doc_line": 27
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -226,7 +237,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "murat",
    "display": "Murat",
    "kind": "person",
    "surface_de": "Murat",

@@ -6,41 +6,19 @@ The same list is the page /todo/ on the site, where the questions are answered
 [archive/TODO_2026-11-25.md](archive/TODO_2026-11-25.md). Open questions about readings and
 identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
-34 open: 5 decision, 6 task, 15 claude, 8 waiting.
-
-## The site as a visitor meets it (2026-12-24)
-
-- [ ] **Decide whether to build the trial of a new home page** (`t1017-site-experience-trial`, decision). Claude has written a plan for how a newcomer meets the site
-      (docs/SITE_EXPERIENCE_PLAN.md). It proposes a trial of three pages on a separate
-      branch: a home page that opens on your photographs, a guided walk through the
-      boundary dispute between Trąbczyn and Łukom that ends at the corner mounds near
-      Studzianka, and the page of Łazińsk Pierwszy with photographs. The live site does
-      not change during the trial.
-      Options: Build the trial as planned / Build it, but with the colonists of Łazińsk as the first story / Change the plan first
-      Concerns: [Łazińsk Pierwszy](/places/lazinsk-pierwszy/), [Studzianka](/places/studzianka/)
-
-## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
-
-- [ ] **Nr. 12368: settle the 204 differences, then read the drafts** (`t1015-nr12368-integrity`, task). A blind second reading of the 74 transcribed pages differs from our text in 204 places.
-      Claude settles them on the scans, then transcribes the 39 draft pages. Say
-      "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.
-
-- [ ] **Nr. 12368: send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
-      1834 to May 1836) is being transcribed; your page splits are applied. Send the
-      unit's metadata (title, link to the archive's catalogue, and any transcription you
-      have), which the holding's page needs. The plan and the progress are in
-      docs/NR12368_PLAN.md.
-
-## Oe 1 Bü 14525 - doubtful readings (2026-12-23)
-
-- [ ] **Oe 1 Bü 14525: answer the spot sheet of doubtful readings** (`t1012-oe1bu14525-doubtful-readings`, task). The check of the royal grants to Prince Hohenlohe-Ingelfingen against the scans left 41
-      words in doubt, most of them signatures and names. The spot sheet shows each word
-      on its page with the possible readings. Answer on the sheet, press Export answers
-      there, and hand over the file; then mark this item done. Until then the words
-      stand as transcribed.
-      Concerns: [The spot sheet](/sheets/oe1bu14525/)
+35 open: 6 decision, 6 task, 15 claude, 8 waiting.
 
 ## The holdings (found 2026-12-01)
+
+- [ ] **Letters to Prince Hohenlohe-Ingelfingen: is "Goesch" Göschel, and who else gets an entry?** (`t1018-oe1bu9454-names`, decision). Checking the letters against the scans gave some people new spellings. "Privy Councillor
+      Goesch" (letter 242) and "Goerch" (letter 247) are very probably Göschel, who
+      acted for the House of Hohenlohe at the Congress of Vienna; the People page now
+      lists both letters under him. Eight other people are named in three or more
+      letters and have no entry on the People page: Wildegans, Wunster, Coste,
+      Goldstücker, Stubenrauch, Strachwitz, Deter and Grattenauer.
+      Options: Göschel is right; add entries for all eight / Göschel is right; leave the eight without entries / Keep Goesch and Goerch apart from Göschel
+      Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
+      Full discussion: NEEDS_CONFIRMATION, "People in Oe 1 Bü 9454 after the scan check (2026-12-25)".
 
 - [ ] **Finish the scan check of Oe 1 Bü 9454 (letters 280 to 303)** (`t1016-oe1bu9454-scan-check-rest`, claude). Paused after four more batches on 2026-12-25. The transcription of Triebenfeld's letters
       to Prince Hohenlohe-Ingelfingen has been compared with the scans up to letter 279,
@@ -77,6 +55,38 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       English become square rods; a true length stays rods. Each change is logged and
       reported to you by document.
       Concerns: [Nr. 3705](/sources/ihagrrep7cnr3705/), [53/71/0/-/57](/sources/app5371057/), [53/968/0/-/801](/sources/app539680801/), [Oe 1 Bü 14525](/sources/oe1bu14525/), [Oe 1 Bü 14526](/sources/oe1bu14526/)
+
+## The site as a visitor meets it (2026-12-24)
+
+- [ ] **Decide whether to build the trial of a new home page** (`t1017-site-experience-trial`, decision). Claude has written a plan for how a newcomer meets the site
+      (docs/SITE_EXPERIENCE_PLAN.md). It proposes a trial of three pages on a separate
+      branch: a home page that opens on your photographs, a guided walk through the
+      boundary dispute between Trąbczyn and Łukom that ends at the corner mounds near
+      Studzianka, and the page of Łazińsk Pierwszy with photographs. The live site does
+      not change during the trial.
+      Options: Build the trial as planned / Build it, but with the colonists of Łazińsk as the first story / Change the plan first
+      Concerns: [Łazińsk Pierwszy](/places/lazinsk-pierwszy/), [Studzianka](/places/studzianka/)
+
+## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
+
+- [ ] **Nr. 12368: settle the 204 differences, then read the drafts** (`t1015-nr12368-integrity`, task). A blind second reading of the 74 transcribed pages differs from our text in 204 places.
+      Claude settles them on the scans, then transcribes the 39 draft pages. Say
+      "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.
+
+- [ ] **Nr. 12368: send the unit's metadata** (`t1013-nr12368-page-splits`, task). The third volume of the Foreign Ministry's file on Michalina Miączyńska's claim (January
+      1834 to May 1836) is being transcribed; your page splits are applied. Send the
+      unit's metadata (title, link to the archive's catalogue, and any transcription you
+      have), which the holding's page needs. The plan and the progress are in
+      docs/NR12368_PLAN.md.
+
+## Oe 1 Bü 14525 - doubtful readings (2026-12-23)
+
+- [ ] **Oe 1 Bü 14525: answer the spot sheet of doubtful readings** (`t1012-oe1bu14525-doubtful-readings`, task). The check of the royal grants to Prince Hohenlohe-Ingelfingen against the scans left 41
+      words in doubt, most of them signatures and names. The spot sheet shows each word
+      on its page with the possible readings. Answer on the sheet, press Export answers
+      there, and hand over the file; then mark this item done. Until then the words
+      stand as transcribed.
+      Concerns: [The spot sheet](/sheets/oe1bu14525/)
 
 ## Manuscripts - other hands and catchwords (2026-12-17)
 

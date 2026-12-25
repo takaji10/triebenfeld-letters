@@ -1549,6 +1549,13 @@ person:
     - key: '303'
       en: p. 303
       de: S. 303
+  massena:
+  - work: feuerbraende1807
+    cite: Neue Feuerbrände (1807)
+    pages:
+    - key: 1-49
+      en: Part 1, p. 49
+      de: Heft 1, S. 49
   massenbach:
   - work: lukasiewicz1997
     cite: Łukasiewicz (1997)

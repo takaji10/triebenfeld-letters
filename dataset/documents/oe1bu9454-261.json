@@ -145,6 +145,28 @@
    "doc_line": 21
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 1,
+   "page_id": "0476_a2",
+   "scan": "Oe_1_Bu_9454_0476_a2-L261_01.jpg",
+   "line": 18599,
+   "doc_line": 25
+  },
+  {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 1,
+   "page_id": "0476_a2",
+   "scan": "Oe_1_Bu_9454_0476_a2-L261_01.jpg",
+   "line": 18601,
+   "doc_line": 27
+  },
+  {
    "entity": "cosmar",
    "display": "Cosmar",
    "kind": "person",
@@ -160,6 +182,17 @@
    "display": "Eberhard",
    "kind": "person",
    "surface": "Eberhardts",
+   "page": 2,
+   "page_id": "0477_a1",
+   "scan": "Oe_1_Bu_9454_0477_a1-L261_02.jpg",
+   "line": 18607,
+   "doc_line": 32
+  },
+  {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
    "page": 2,
    "page_id": "0477_a1",
    "scan": "Oe_1_Bu_9454_0477_a1-L261_02.jpg",
@@ -277,7 +310,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",
@@ -293,7 +326,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",

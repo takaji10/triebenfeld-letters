@@ -223,9 +223,11 @@ people:
     variants: []
   goeschel:
     display: "Göschel"
-    match: "Göschel"
+    # Claude's identification, put to the editor (NEEDS_CONFIRMATION): the 'Geheime Rath Goesch' of letter 242 and the
+    # 'Geh. Rath Goerch' of 247, who drew up the petition of the House of Hohenlohe, are Göschel.
+    match: 'Göschel|Goe(?:s|r)ch(?![a-zà-ÿ])'
     tier: "Role unclear"
-    variants: ["Goeschel"]
+    variants: ["Goeschel", "Goesch", "Goerch"]
   godlewski:
     display: "Godłewski"
     match: 'God[tl]ewski(?![a-zà-ÿ])'
@@ -279,7 +281,7 @@ people:
     variants: []
   hardenberg:
     display: "Hardenberg"
-    match: "Hardenberg"
+    match: 'Harde[nm]berg'
     # Hbg is his paraph on the drafts written in his name in III. HA MdA, III
     # Nr. 12765 (read by the editor on the scan, 2026-10-01).
     abbrev: 'Hard(?:enb)?:|Hbg(?![a-zà-ÿ])|H\[arden\]b\[er\]g'
@@ -594,7 +596,7 @@ people:
          Kalisch. It is not. See reference/places.yml, kalisz."
   kircheisen:
     display: "Kircheisen"
-    match: "Kircheisen"
+    match: 'Kircheisen|(?<=v )Kirch(?=: Ex)'
     tier: "Externally confirmed, book cross-reference consistent"
     variants: []
   knobelsdorff:
@@ -693,7 +695,7 @@ people:
     variants: []
   metternich:
     display: "Metternich"
-    match: "Metternich"
+    match: 'Metternich|Mett(?:ern)?(?=:)|Mett\[ernich\]|Met\[ternich\]'
     tier: "Externally confirmed"
     variants: []
   metzig:
@@ -744,7 +746,7 @@ people:
     variants: ["Natan"]
   nesselrode:
     display: "Nesselrode"
-    match: "Nesselrode"
+    match: 'Nesselrode|Ne(?:ß|ſs|ss)\[elrode\]'
     tier: ""
     variants: []
   neumann:
@@ -1024,7 +1026,7 @@ people:
     variants: []
   sacken:
     display: "Sacken (Sakken)"
-    match: "Sakken|Sacken"
+    match: 'Sakken|Sack[ei]n(?![a-zà-ÿ])|Sacken'
     abbrev: "F(?:ü|ue)rst(?:in|en)\\s+Sa:"
     tier: "Book-confirmed"
     variants: []
@@ -1284,7 +1286,7 @@ people:
       Duchy of Posen from 1815 (letters 287, 295, 300). Added 2026-09-27."
   gneisenau:
     display: "Gneisenau"
-    match: 'Gnei[sz]enau\w*|Gniezenau'
+    match: 'Gnei[sz]enau\w*|Gniezenau|Gnei[sz]\[enau\]'
     tier: "Context-inferred"
     variants: ["Gneis[enau]"]
     identity: "August Neidhardt von Gneisenau, commanding the Silesian Landwehr in 1813
@@ -1311,6 +1313,32 @@ people:
     tier: "Text-confirmed"
     variants: ["Beugelin", "Beug[elin]"]
     identity: "Privy Councillor of State von Beguelin ('der Geheime Etats Rath von Beguelin', letter 9), at Vienna in 1815, on whose advice Triebenfeld wrote to Zerboni (letter 277). Written Beugelin in letters 269, 275 and 277. Entry added 2026-12-25 with the scan check, so that the second spelling is found; before that the name was only in name_seeds.json."
+  hahn:
+    display: "Hahn"
+    match: 'Hahns?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-8, oe1bu9454-13, oe1bu9454-25, oe1bu9454-26, oe1bu9454-29, oe1bu9454-54, oe1bu9454-55, oe1bu9454-155, oe1bu9454-165, oe1bu9454-167, oe1bu9454-170, oe1bu9454-171, oe1bu9454-174, oe1bu9454-175, oe1bu9454-176, oe1bu9454-178, oe1bu9454-184, oe1bu9454-189, oe1bu9454-190, oe1bu9454-249, oe1bu9454-253, oe1bu9454-255, oe1bu9454-259, oe1bu9454-260, oe1bu9454-261, oe1bu9454-262, oe1bu9454-263, oe1bu9454-265a, oe1bu9454-268, oe1bu9454-272, oe1bu9454-273, oe1bu9454-277, oe1bu9454-282, oe1bu9454-287, oe1bu9454-292, oe1bu9454-299, oe1bu9454-303]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The Prince's secretary and court councillor, who signs 'A. Hahn' (letters 155 to 190) and is 'Hoffrath Hahn' in the letters of 1809 to 1815; taken here for one man. Limited to his letters: 'Hauptman v. Hahn' (80) and 'Frau v. Hahn' (239) are others, and Breyer's Hahn is a surname in a list. Letter 287 speaks of a letter of 'the two Hahns'; the second is not identified. A gap older than the scan check, closed 2026-12-25."
+  murat:
+    display: "Murat"
+    match: '[Mm]urat(?![a-zà-ÿ])'
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Joachim Murat, King of Naples, in the news from Vienna of 1815 (letters 11, 16, 277, 284, 287, 292; 'der Koch murat' in 292 is a gibe). Added 2026-12-25."
+  massena:
+    display: "Masséna"
+    match: 'Mass[eé]na(?![a-zà-ÿ])|Masse\[na\]'
+    tier: "Externally confirmed"
+    variants: ["Massena", "Masse[na]"]
+    identity: "Marshal André Masséna, in the news from Vienna of 1815 (letters 4, 10, 277). Added 2026-12-25."
+  marie-louise:
+    display: "Kaiserin Marie Louise"
+    render: "Empress Marie Louise"
+    match: 'Mar: Louise'
+    tier: "Externally confirmed"
+    variants: ["Mar: Louise"]
+    identity: "Marie Louise of Austria, Napoleon's second wife ('Kayserin Mar: Louise', letter 279). Added 2026-12-25."
   heuthausen:
     display: "von Heuthausen"
     match: 'Heuthausen\w*'
@@ -1366,13 +1394,13 @@ people:
     identity: "Cabinets- und Cammergerichts Rath Albrecht, Berlin (letters 6, 52, 53, 289). Added 2026-09-28 in the names pass."
   prinz-adolph:
     display: "Prinz Adolph"
-    match: '(?<=Prinz )Adolph\w*|(?<=P\. )Adolph\w*|(?<=Prinzen )Adolph\w*|(?<=Pr\. )Adolph\w*|(?<=Pr )Adolph\w*|(?<=P )Adolph\w*|Adolphsche\w*'
+    match: '(?<=Prinz )Adolph\w*|(?<=P\. )Adolph\w*|(?<=Prinzen )Adolph\w*|(?<=Pr\. )Adolph\w*|(?<=Pr )Adolph\w*|(?<=P )Adolph\w*|Adolphsche\w*|(?<=Sohnes )Adolph\w*|(?<=Vormundschaft wegen )Adolph'
     tier: "Context-inferred"
     variants: []
     identity: "Prince Adolph of Hohenlohe-Ingelfingen, the Prince's younger son; his majority and his entry into the army in 1815 are argued in letters 11, 13, 16, 288. Added 2026-09-28 in the names pass."
   prinz-alexander:
     display: "Prinz Alexander"
-    match: '(?<=Prinz )Al{1,2}exander|(?<=Prinzen )Al{1,2}exander|(?<=Pr\. )Al{1,2}exander'
+    match: '(?<=Prinz )Al{1,2}exander|(?<=Prinzen )Al{1,2}exander|(?<=Pr\. )Al{1,2}exander|(?<=Prinzen Adolph und )Al{1,2}exander'
     tier: "Context-inferred"
     variants: []
     identity: "The Prince's youngest son (letters 220, 222, 247). Added 2026-09-28 in the names pass."
@@ -1653,7 +1681,7 @@ people:
     identity: "B. Brzechffa, Podprefect, friend and 'brother' of Triebenfeld (letters 72d, 72e, and throughout 1808-1815). The family Brzechwa vel Brzechffa, herb Jastrzębiec. Podprefekt of the Konin district: a letter of 14 May 1809 from 'pod prefekt pow. konińskiego Brzechffa' to Różnowski, podprefekt of Pyzdry (BUW rkp. 210, t. XVII, cited in Kaliski wysiłek zbrojny 1806-1813), which also confirms the spelling. The transcription read Brzechsta; his signatures read Brzechfa (72d) and Brzechffa (72e). Standardised 2026-09-28 on the editor's ruling."
   bertrand:
     display: "General Bertrand"
-    match: 'Bertrand(?![a-zà-ÿ])'
+    match: 'Bert(?:rand|herand)(?![a-zà-ÿ])'
     tier: "Context-inferred"
     variants: []
     identity: "Henri-Gatien Bertrand, Napoleon's Grand Marshal of the Palace, with him on Elba and in 1815 (letters 4, 277). Transcribed Bertherand; standardised 2026-09-28."
@@ -1699,7 +1727,7 @@ people:
   prinz-wilhelm:
     display: "Prinz Wilhelm von Preußen"
     render: "Prince Wilhelm of Prussia"
-    match: '(?<=Prinzen )Wil{1,2}helm|(?<=Prinz )Wil{1,2}helm|(?<=Pr )Wil{1,2}helm|(?<=Par )Wil{1,2}helm'
+    match: '(?<=Prinzen )Wil{1,2}helm|(?<=Prinz )Wil{1,2}helm|(?<=Pr )Wil{1,2}helm|(?<=Par )Wil{1,2}helm|(?<=Pr\[inz\] )Wil{1,2}helm'
     tier: "Context-inferred"
     variants: ["Pr Willhelm", "Par Willhelm"]
     identity: "Prince Wilhelm of Prussia (1783-1851), brother of Friedrich Wilhelm III: a courier from him during the Erfurt congress (9454 letter 41, 1808); with the emperors and the king on the Hungarian excursion of the Vienna congress (247); also 64, 195. 'herzog Willhelm' (284) is someone else and is not matched. Added 2026-09-30."
@@ -1828,7 +1856,7 @@ people:
     # Only after a title: the bare name is also the month and Triebenfeld's
     # own middle name (Peter Friedrich August), which the old catch-all
     # "August" candidate counted as a person (dropped 2026-09-30).
-    match: '(?<=F\. )August\w*|(?<=f\. )August\w*|(?<=F )August\w*|(?<=f )August\w*|(?<=Fürst\. )August\w*|(?<=Fürst )August\w*|(?<=Fürsten )August\w*|(?<=Prinz )August\w*|(?<=Prinzen )August\w*|(?<=Sohn )August\w*|(?<=Sohne )August\w*'
+    match: '(?<=F\. )August\w*|(?<=f\. )August\w*|(?<=F )August\w*|(?<=f )August\w*|(?<=Fürst\. )August\w*|(?<=Fürst )August\w*|(?<=Fürsten )August\w*|(?<=Prinz )August\w*|(?<=Prinzen )August\w*|(?<=Sohn )August\w*|(?<=Sohne )August\w*|(?<=F\[ürst\]\. )August\w*|(?<=F\. )Aug\[ust\]|(?<=befiel, )August(?= den Wunsch)|(?<=^P\. )August(?= ist ein)|August(?= wundere ich mich)|(?<=darnach, werden Sie nur gerettet — )August'
     tier: "Text-confirmed"
     variants: []
     identity: "Friedrich August Karl (1784-1853), the Prince's eldest son and heir (Erbprinz), reigning Prince from 1806; the 'Fürst August' of the 1815 letters, whose power of attorney to Cosmar runs through them. Added 2026-09-30."
@@ -1900,7 +1928,8 @@ people:
     identity: "Heinrich Friedrich Karl Freiherr vom Stein, the former Prussian minister, at the Congress of Vienna as an adviser to Tsar Alexander. The Prince wrote to him on 12 April 1815 asking him to put the Trąbczyn claim before the Tsar, and he passed the letter to Hardenberg (III. HA MdA, III Nr. 12765). Added 2026-10-01."
   schoeler:
     display: "Schöler"
-    match: 'Sch(?:ö|oe)ler(?![a-zà-ÿ])'
+    # 'Gen Schüler' of letter 273 is the General von Schöler of 268, on the same errand to the Tsar.
+    match: 'Sch(?:ö|oe)ler(?![a-zà-ÿ])|(?<=Gen )Schüler(?![a-zà-ÿ])'
     tier: "Text-confirmed"
     variants: ["Schoder"]
     identity: "Generalmajor Friedrich von Schöler, Prussian envoy at St Petersburg, instructed in April 1816 to bring the Prince's claim before the Tsar; he reports the refusal in November 1816 (III. HA MdA, III Nr. 12765). Added 2026-10-01."

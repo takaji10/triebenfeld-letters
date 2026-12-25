@@ -262,6 +262,17 @@
    "doc_line": 23
   },
   {
+   "entity": "marie-louise",
+   "display": "Kaiserin Marie Louise",
+   "kind": "person",
+   "surface": "Mar: Louise",
+   "page": 2,
+   "page_id": "0507_a1",
+   "scan": "Oe_1_Bu_9454_0507_a1-L279_02.jpg",
+   "line": 19852,
+   "doc_line": 32
+  },
+  {
    "entity": "napoleon",
    "display": "Napoleon",
    "kind": "person",

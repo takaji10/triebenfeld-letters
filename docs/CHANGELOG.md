@@ -4,6 +4,17 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: Oe 1 Bü 9454, the names, quotations and German summaries of letters 213 to 279
+
+After the scan check the people named, the passages quoted elsewhere and the German summaries were compared with
+the corrected text (the editor asked). New entries: Court Councillor Hahn (37 letters; missing since the
+register was begun), Joachim Murat, Marshal Masséna, Empress Marie Louise. Letters gained under another spelling or
+abbreviation: Metternich (266), Kircheisen (268), Schöler (273), Göschel (242, 247), General Bertrand (4) and the
+Prince's sons August (6, 10, 223) and Adolph (223, 271). Eight German
+summaries corrected (18, 163, 223, 244, 257, 271, 274, 275); the quotations from letters 26, 215, 262, 266 and 273 on
+the Hohenlohe era page; "Moscinski" to the letters' "Moszynski" and "Moszinski" in the notes on Żychliński and
+on Stanisław Miączyński's page; two quotations (letters 97 and 103) in the notes on the black register; the German era page's date of Michalina's second marriage (1810, not "about 1814").
+
 ## 2026-12-25: Oe 1 Bü 9454, letters 267 to 279 checked against the scans
 
 Letters 267 to 279 (Vienna and Brzeg, January to March 1815) compared with the scans by two readers a page and

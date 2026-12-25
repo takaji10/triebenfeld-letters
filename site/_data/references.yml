@@ -518,7 +518,7 @@ person:
           de: 25. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 274
         why_en: He was advised against submitting it for the time being to the commission under General
           Amstetten.
-        why_de: Bei einer Kommission unter General Amstetten wurde ihm die Einreichung vorerst widerraten.
+        why_de: Von der Einreichung bei der Kommission unter General Amstetten wurde ihm vorerst abgeraten.
       - links:
         - url: /documents/oe1bu9454/279/
           en: 18 March 1815 · HZAN Oe 1 Bü 9454, document 279
@@ -1642,12 +1642,12 @@ person:
           Polen über eine Forderung, die Gräfin Michalina Miączyńska, geborene Prusimska, gegen die preußische
           Regierung erhebt, und unterstützt …
   bertrand:
-    total: 1
+    total: 2
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 1
+      n: 2
       items:
       - links:
         - url: /documents/oe1bu9454/277/
@@ -1658,6 +1658,13 @@ person:
           hopes that Eberhard and Hahn will come to Vienna.
         why_de: 'Triebenfeld bestätigt den Empfang des Schreibens vom 6ten mit der Anweisung auf 200 #
           und drei Blanquets und wünscht erneut, dass Eberhard und Hahn nach Wien kommen.'
+      - links:
+        - url: /documents/oe1bu9454/4/
+          en: 19 March 1815 · HZAN Oe 1 Bü 9454, document 4
+          de: 19. März 1815 · HZAN Oe 1 Bü 9454, Dokument 4
+        why_en: Triebenfeld, the agent of Prince Hohenlohe-Ingelfingen, reports from Vienna on Napoleon's
+          return.
+        why_de: Berichtet über Napoleons Rückkehr.
   bethusy:
     total: 5
     groups:
@@ -8053,13 +8060,31 @@ person:
         why_de: Der Bericht über die Visitation der Pfarrei Trąbczyn im Dekanat Konin, auf Polnisch, von
           1790 und 1791 (Blatt 23 Rückseite bis 33 des Bandes).
   goeschel:
-    total: 8
+    total: 10
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 8
+      n: 10
       items:
+      - links:
+        - url: /documents/oe1bu9454/242/
+          en: 12 October 1814 · HZAN Oe 1 Bü 9454, document 242
+          de: 12. Oktober 1814 · HZAN Oe 1 Bü 9454, Dokument 242
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports from the
+          Congress of Vienna that it has been adjourned until 1 November and that France is resisting
+          the Saxon and Polish acquisition, but that State Chancellor Hardenberg remains firm.
+        why_de: v. Triebenfeld berichtet aus Wien, der Kongress sei bis 1. November ausgesetzt und Frankreich
+          sträube sich gegen die sächsische und polnische Erwerbung, Hardenberg bleibe aber fest.
+      - links:
+        - url: /documents/oe1bu9454/247/
+          en: 28 October 1814 · HZAN Oe 1 Bü 9454, document 247
+          de: 28. Oktober 1814 · HZAN Oe 1 Bü 9454, Dokument 247
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports from the
+          Congress of Vienna that Poland's fate has been decided favourably; now, he says, come the affairs
+          of the Empire, for which he sends a copy of the petition of …
+        why_de: Triebenfeld meldet, Polens Schicksal sei günstig entschieden; nun kämen die Reichsangelegenheiten,
+          wozu er die Eingabe des Geh.
       - links:
         - url: /documents/oe1bu9454/249/
           en: 17 November 1814 · HZAN Oe 1 Bü 9454, document 249
@@ -8319,7 +8344,7 @@ person:
           en: 1 March 1805 · HZAN Oe 1 Bü 9454, document 163
           de: 1. März 1805 · HZAN Oe 1 Bü 9454, Dokument 163
         why_en: Grimm offers 20,000 Reichsthaler for Witów.
-        why_de: Grimm bietet 2000 Rthl für Witów.
+        why_de: Grimm bietet 20000 Rthl für Witów.
       - links:
         - url: /documents/oe1bu9454/173/
           en: 31 March 1805 · HZAN Oe 1 Bü 9454, document 173
@@ -8591,6 +8616,318 @@ person:
           account of 2,560 Reichsthaler in interest and the debt owed to van der Lahr, a …
         why_de: Triebenfeld klagt über Sequestration von Kontop und Execution auf den Schweinernschen
           Gütern wegen 2560 Rthl Zinsen und der Schuld bei von der Lahr.
+  hahn:
+    total: 37
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 36
+      items:
+      - links:
+        - url: /documents/oe1bu9454/165/
+          en: 1805 · HZAN Oe 1 Bü 9454, document 165
+          de: 1805 · HZAN Oe 1 Bü 9454, Dokument 165
+        why_en: Hahn sends Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, on
+          the Prince's orders and as a supplement to the Prince's letter already dispatched, a copied
+          extract from what came in by mounted post from Glenck.
+        why_de: Hahn schickt im Auftrag des Fürsten als Nachtrag zum schon abgesandten fürstlichen Schreiben
+          einen abschriftlichen Auszug aus dem, was mit der reitenden Post von Glenck eingegangen ist.
+      - links:
+        - url: /documents/oe1bu9454/155/
+          en: 16 January 1805 · HZAN Oe 1 Bü 9454, document 155
+          de: 16. Januar 1805 · HZAN Oe 1 Bü 9454, Dokument 155
+        why_en: Hahn reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          on the Prince's orders that Chancellor Hohmuth will not promise any longer delay over the payment
+          to Countess Schlabrendorff.
+        why_de: Hahn meldet im Auftrag des Fürsten, dass Kanzler Hohmuth wegen der Schlabrendorffischen
+          Zahlung keinen längeren Aufschub zusagt.
+      - links:
+        - url: /documents/oe1bu9454/174/
+          en: 13 March 1805 · HZAN Oe 1 Bü 9454, document 174
+          de: 13. März 1805 · HZAN Oe 1 Bü 9454, Dokument 174
+        why_en: He asks that Hahn be sent to Świniary to issue a warning to the district administrator
+          Käufer and the forester Pelzold.
+        why_de: Bittet, Hahn nach Świniary zu schicken, um Amtmann Käufer und Förster Peltzold zu verwarnen.
+      - links:
+        - url: /documents/oe1bu9454/170/
+          en: 19 March 1805 · HZAN Oe 1 Bü 9454, document 170
+          de: 19. März 1805 · HZAN Oe 1 Bü 9454, Dokument 170
+        why_en: Hahn reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          that on the Prince's orders he rode to Triebenfeld's hereditary estate Świniary to speak with
+          the district administrator Käufer and the forester Bezold.
+        why_de: Hahn berichtet, er sei auf Befehl des Fürsten nach Triebenfelds Erbgut Świniary geritten,
+          um mit dem Amtmann Käufer und dem Förster Bezold zu reden.
+      - links:
+        - url: /documents/oe1bu9454/167/
+          en: 7 July 1805 · HZAN Oe 1 Bü 9454, document 167
+          de: 7. Juli 1805 · HZAN Oe 1 Bü 9454, Dokument 167
+        why_en: Writing from Öhringen, Hahn tells Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          that on the orders of the Prince, who is just then driving to church with the old Prince, he
+          is sending an enclosed letter together with the …
+        why_de: Hahn übersendet auf Befehl des Fürsten, der eben mit dem alten Herrn zur Kirche fährt,
+          einen beiliegenden Brief mit dessen Empfehlung an Triebenfeld.
+      - links:
+        - url: /documents/oe1bu9454/175/
+          en: 2 August 1805 · HZAN Oe 1 Bü 9454, document 175
+          de: 2. August 1805 · HZAN Oe 1 Bü 9454, Dokument 175
+        why_en: Hahn forwards to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          two papers, an original and a copy.
+        why_de: Hahn übersendet auf Befehl zwei beiliegende Schriftstücke, ein Original und eine Abschrift.
+      - links:
+        - url: /documents/oe1bu9454/176/
+          en: 4 August 1805 · HZAN Oe 1 Bü 9454, document 176
+          de: 4. August 1805 · HZAN Oe 1 Bü 9454, Dokument 176
+        why_en: A. Hahn reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          the death on 27 July 1805 of the reigning Prince of Hohenlohe-Neuenstein from a stroke.
+        why_de: Hahn meldet den Tod des regierenden Fürsten zu Hohenlohe-Neuenstein am 27. Juli durch
+          Schlagfluss.
+      - links:
+        - url: /documents/oe1bu9454/178/
+          en: 8 November 1805 · HZAN Oe 1 Bü 9454, document 178
+          de: 8. November 1805 · HZAN Oe 1 Bü 9454, Dokument 178
+        why_en: Hahn tells Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, that
+          among his papers he has found a few more signed blank sheets (chartes blanches) of the Prince
+          that were intended for Triebenfeld.
+        why_de: Hahn meldet, dass er unter seinen Papieren noch einige von Sr Durchlaucht unterschriebene
+          chartes blanches gefunden hat, die für Triebenfeld bestimmt waren.
+      - links:
+        - url: /documents/oe1bu9454/171/
+          en: 24 November 1805 · HZAN Oe 1 Bü 9454, document 171
+          de: 24. November 1805 · HZAN Oe 1 Bü 9454, Dokument 171
+        why_en: Hahn reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          from Erfurt that the Prince's foot is almost healed and that he is otherwise well.
+        why_de: Hahn berichtet, dass der Fürst am Fuß fast geheilt und sonst wohlauf sei.
+      - links:
+        - url: /documents/oe1bu9454/190/
+          en: 10 April 1806 · HZAN Oe 1 Bü 9454, document 190
+          de: 10. April 1806 · HZAN Oe 1 Bü 9454, Dokument 190
+        why_en: On the instructions of Prince Hohenlohe-Ingelfingen, Hahn sends Peter Friedrich von Triebenfeld,
+          the Prince's agent, a charta blanche and an extract from Glenck's letter of 22 March 1806.
+        why_de: Hahn übersendet im Auftrag des Fürsten eine Charta blanche und einen Auszug aus Glencks
+          Schreiben vom 22. März 1806.
+      - links:
+        - url: /documents/oe1bu9454/184/
+          en: 15 May 1806 · HZAN Oe 1 Bü 9454, document 184
+          de: 15. Mai 1806 · HZAN Oe 1 Bü 9454, Dokument 184
+        why_en: Hahn sends Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, the
+          enclosed blank forms, which had been forgotten when the express courier left, and asks to be
+          excused.
+        why_de: Hahn schickt die anliegenden Blanquets nach, die beim Abgang der Estaffette vergessen
+          worden waren, und bittet um Nachsicht.
+      - links:
+        - url: /documents/oe1bu9454/189/
+          en: 19 July 1806 · HZAN Oe 1 Bü 9454, document 189
+          de: 19. Juli 1806 · HZAN Oe 1 Bü 9454, Dokument 189
+        why_en: Hahn reports to Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen,
+          that after the death of the mining councillor Bernhardi he received orders to travel to Upper
+          Silesia and to settle the affairs of the lordship of Koszęcin with Inspector …
+        why_de: Hahn meldet, dass er nach dem Tod des Bergrath Bernhardi den Befehl erhielt, nach Oberschlesien
+          zu reisen und die Angelegenheiten der Herrschaft Koszęcin mit Inspector Krenig und Forstmeister
+          Reichmann zu regeln.
+      - links:
+        - url: /documents/oe1bu9454/25/
+          en: 28 September 1806 · HZAN Oe 1 Bü 9454, document 25
+          de: 28. September 1806 · HZAN Oe 1 Bü 9454, Dokument 25
+        why_en: To be paid out are 25,000 to Countess Schlabrendorff, 25,000 to Weigel, 5,000 to Hahn
+          for Koszęcin and 5,000 in cash to the Prince.
+        why_de: Auszuzahlen sind 25000 an Gräfin Schlabrendorff, 25000 an Weigel, 5000 an Hahn für Koszęcin
+          und 5000 bar an den Fürsten.
+      - links:
+        - url: /documents/oe1bu9454/26/
+          en: 28 October 1806 · HZAN Oe 1 Bü 9454, document 26
+          de: 28. Oktober 1806 · HZAN Oe 1 Bü 9454, Dokument 26
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, tells the Prince
+          he has learned from Secretary Koppe that the Prince survived the Prussian army's defeat.
+        why_de: Triebenfeld hat durch Secretair Koppe erfahren, dass der Fürst die Niederlage der Armee
+          überlebt hat.
+      - links:
+        - url: /documents/oe1bu9454/29/
+          en: 10 February 1808 · HZAN Oe 1 Bü 9454, document 29
+          de: 10. Februar 1808 · HZAN Oe 1 Bü 9454, Dokument 29
+        why_en: Bally, in the service of Prince Hohenlohe-Ingelfingen at Sławięcice, reminds Triebenfeld
+          of the meeting Triebenfeld had promised him when they met Court Councillor Hahn at Łosiów near
+          Brzeg.
+        why_de: Bally erinnert von Triebenfeld an das Treffen, das dieser ihm bei der Begegnung mit Hoffrath
+          Hahn in Łosiów bei Brzeg versprochen hatte.
+      - links:
+        - url: /documents/oe1bu9454/54/
+          en: 21 March 1809 · HZAN Oe 1 Bü 9454, document 54
+          de: 21. März 1809 · HZAN Oe 1 Bü 9454, Dokument 54
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, begs the Prince
+          to deliver the 600 Centner of iron (300 of bar and hoop iron, 300 of rail iron) to Bojadła by
+          23 April instead of to Opole at the end …
+        why_de: Triebenfeld fleht den Fürsten an, die 600 Centner Eisen (300 Stab- und Reifeneisen, 300
+          Schieneisen) bis zum 23. April nach Bojadła statt Ende Mai nach Opole zu liefern.
+      - links:
+        - url: /documents/oe1bu9454/55/
+          en: 12 April 1809 · HZAN Oe 1 Bü 9454, document 55
+          de: 12. April 1809 · HZAN Oe 1 Bü 9454, Dokument 55
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports to the
+          Prince that van der Lahr, a creditor, is now proceeding against him in Wrocław as well.
+        why_de: Triebenfeld berichtet, van der Lahr gehe nun auch in Breslau gegen ihn vor.
+      - links:
+        - url: /documents/oe1bu9454/249/
+          en: 17 November 1814 · HZAN Oe 1 Bü 9454, document 249
+          de: 17. November 1814 · HZAN Oe 1 Bü 9454, Dokument 249
+        why_en: Court Councillor Hahn's paper can no longer be added to the petition, since it is already
+          before the King.
+        why_de: Hoffrath Hahns Aufsatz könne der Eingabe nicht mehr beigefügt werden, da diese schon Seiner
+          Majestät vorliege.
+      - links:
+        - url: /documents/oe1bu9454/253/
+          en: 26 November 1814 · HZAN Oe 1 Bü 9454, document 253
+          de: 26. November 1814 · HZAN Oe 1 Bü 9454, Dokument 253
+        why_en: He handed Court Councillor Hahn's opinion to State Chancellor Hardenberg, who saw nothing
+          new in it.
+        why_de: Hoffrath Hahns Gutachten übergab er dem Staats Kanzler, der darin nichts Neues sah.
+      - links:
+        - url: /documents/oe1bu9454/255/
+          en: 30 November 1814 · HZAN Oe 1 Bü 9454, document 255
+          de: 30. November 1814 · HZAN Oe 1 Bü 9454, Dokument 255
+        why_en: He says Hardenberg has taken them in hand, that Minister Wilhelm von Humboldt speaks of
+          the game being won, and that Court Councillor Hahn's opinion has had its effect.
+        why_de: Hardenberg habe diese an sich gezogen, Minister Humboldt spreche von gewonnenem Spiel,
+          Hoffrath Hahns Gutachten habe gewirkt.
+      - links:
+        - url: /documents/oe1bu9454/8/
+          en: December 1814 · HZAN Oe 1 Bü 9454, document 8
+          de: Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 8
+        why_en: He intends to write to Hahn, the Prince's agent, himself.
+        why_de: An Hahn will er selbst schreiben.
+      - links:
+        - url: /documents/oe1bu9454/259/
+          en: 8 December 1814 · HZAN Oe 1 Bü 9454, document 259
+          de: 8. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 259
+        why_en: He should consult Court Councillor Hahn and spare not even his own son.
+        why_de: Er soll Hoffrath Hahn zu Rate ziehen und auch seinen Sohn nicht schonen.
+      - links:
+        - url: /documents/oe1bu9454/260/
+          en: 10 December 1814 · HZAN Oe 1 Bü 9454, document 260
+          de: 10. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 260
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says he has sent
+          State Chancellor Hardenberg's resolution and the order to the Higher Provincial Court at Brzeg
+          to the Prince by express courier, and he is counting on Court Councillor Hahn.
+        why_de: Triebenfeld hat die Resolution Hardenbergs und die Verfügung an das Brieger Oberlandesgericht
+          per Estaffette übersandt und setzt auf Hoffrath Hahn.
+      - links:
+        - url: /documents/oe1bu9454/261/
+          en: 13 December 1814 · HZAN Oe 1 Bü 9454, document 261
+          de: 13. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 261
+        why_en: He asks that Hahn be allowed to act, and sends a form of power of attorney for Privy Councillor
+          von Göschel.
+        why_de: Er bittet, Hahn wirken zu lassen, und sendet ein Vollmachtsformular für v. Göschel.
+      - links:
+        - url: /documents/oe1bu9454/262/
+          en: 20 December 1814 · HZAN Oe 1 Bü 9454, document 262
+          de: 20. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 262
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that State
+          Chancellor Hardenberg has promised Prince Hohenlohe-Bartenstein that he will take up the Prince's
+          case actively.
+        why_de: Triebenfeld berichtet, Hardenberg habe dem Prinzen Hohenlohe-Bartenstein zugesagt, sich
+          der Sache des Fürsten tätig anzunehmen.
+      - links:
+        - url: /documents/oe1bu9454/263/
+          en: 28 December 1814 · HZAN Oe 1 Bü 9454, document 263
+          de: 28. Dezember 1814 · HZAN Oe 1 Bü 9454, Dokument 263
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, welcomes the sending
+          of Court Councillor Hahn and Lombardini to Brzeg with powers of attorney from the Prince, and
+          hopes with Eberhard that the Courland heirs will be satisfied.
+        why_de: Triebenfeld begrüßt, dass Hoffrath Hahn und Lombardini mit Vollmachten nach Brzeg gesandt
+          wurden, und hofft mit Eberhard auf Befriedigung der Curischen Erben.
+      - links:
+        - url: /documents/oe1bu9454/265a/
+          en: 8 January 1815 · HZAN Oe 1 Bü 9454, document 265a
+          de: 8. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 265a
+        why_en: Prince Hohenlohe-Ingelfingen thanks a Privy Councillor of State for guiding his affairs,
+          as the Prince's agent, Triebenfeld, had written.
+        why_de: Der Schreiber dankt dem Geheimen Staats Rath dafür, dass er seine Angelegenheiten gelenkt
+          hat.
+      - links:
+        - url: /documents/oe1bu9454/268/
+          en: 20 January 1815 · HZAN Oe 1 Bü 9454, document 268
+          de: 20. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 268
+        why_en: According to Court Councillor Hahn, the officials' statement shows barely half as much
+          income from the entailed estates.
+        why_de: Nach Hoffrath Hahn ergibt der Ausweis der Beamten kaum halb so viel Einkünfte der Majoratsgüter.
+      - links:
+        - url: /documents/oe1bu9454/272/
+          en: 15 February 1815 · HZAN Oe 1 Bü 9454, document 272
+          de: 15. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 272
+        why_en: Hahn sends Prince Hohenlohe-Ingelfingen, as ordered, the draft reply to Prince August.
+        why_de: Hahn übersendet auf Befehl die entworfene Antwort an Fürst August.
+      - links:
+        - url: /documents/oe1bu9454/273/
+          en: 15 February 1815 · HZAN Oe 1 Bü 9454, document 273
+          de: 15. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 273
+        why_en: Court Councillor Hahn values the estates at 2 millions and the yield at 60,000 Reichsthaler,
+          and the advance of 112,000 Reichsthaler will be granted.
+        why_de: Hoffrath Hahn schätze den Wert der Güter auf 2 Millionen und den Ertrag auf 60/m Rthl.
+      - links:
+        - url: /documents/oe1bu9454/13/
+          en: 21 February 1815 · HZAN Oe 1 Bü 9454, document 13
+          de: 21. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 13
+        why_en: According to a report, Hahn wants Prince Adolph to buy Koszęcin, which is said to yield
+          55,000 Reichsthaler a year.
+        why_de: 'Triebenfeld bittet dringend um 200 # und 2 französisch unterzeichnete Blanquets.'
+      - links:
+        - url: /documents/oe1bu9454/277/
+          en: 11 March 1815 · HZAN Oe 1 Bü 9454, document 277
+          de: 11. März 1815 · HZAN Oe 1 Bü 9454, Dokument 277
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, confirms receipt
+          of the Prince's letter of the 6th with the order for 200 ducats and three blank forms, and again
+          hopes that Eberhard and Hahn will come to Vienna.
+        why_de: 'Triebenfeld bestätigt den Empfang des Schreibens vom 6ten mit der Anweisung auf 200 #
+          und drei Blanquets und wünscht erneut, dass Eberhard und Hahn nach Wien kommen.'
+      - links:
+        - url: /documents/oe1bu9454/282/
+          en: 26 March 1815 · HZAN Oe 1 Bü 9454, document 282
+          de: 26. März 1815 · HZAN Oe 1 Bü 9454, Dokument 282
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, states that without
+          a settlement with the Courland princesses nothing more can be achieved in Vienna, since State
+          Chancellor Hardenberg has been led to believe there was a settlement over 162,000 Reichsthaler.
+        why_de: v. Triebenfeld erklärt, ohne Vergleich mit den Prinzessinnen lasse sich in Wien nichts
+          mehr erreichen, da man dem Fürsten Kanzler einen Vergleich über 162/m Rthl vorgespiegelt habe.
+      - links:
+        - url: /documents/oe1bu9454/287/
+          en: 13 April 1815 · HZAN Oe 1 Bü 9454, document 287
+          de: 13. April 1815 · HZAN Oe 1 Bü 9454, Dokument 287
+        why_en: Beguelin gave Lombardini's letter to the Chancellor; Triebenfeld does not show Hahn's
+          threatening letter.
+        why_de: Beguelin gab Lombardinis Schreiben dem Kanzler, Hahns drohendes Schreiben zeigt Triebenfeld
+          nicht.
+      - links:
+        - url: /documents/oe1bu9454/292/
+          en: 27 May 1815 · HZAN Oe 1 Bü 9454, document 292
+          de: 27. Mai 1815 · HZAN Oe 1 Bü 9454, Dokument 292
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
+          case for compensation for the Polish estates is before the Emperor; he says Minister von Stein
+          has promised help and Hardenberg will give his assurance in writing.
+        why_de: Meldet, die Entschädigungssache liege dem Kayser vor; Minister v. Stein habe Hilfe versprochen,
+          Hardenberg werde schriftlich zusagen.
+      - links:
+        - url: /documents/oe1bu9454/299/
+          en: 16 January 1816 · HZAN Oe 1 Bü 9454, document 299
+          de: 16. Januar 1816 · HZAN Oe 1 Bü 9454, Dokument 299
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, intends in Pszczew
+          to enforce the receipt that has been found with Leixner at Międzyrzecz and to have the debt
+          struck off.
+        why_de: Triebenfeld will in Pszczew mit Leixner in Międzyrzecz die aufgefundene Quittung geltend
+          machen und die Schuld löschen lassen.
+    - key: register
+      en: Registers
+      de: Register
+      n: 1
+      items:
+      - links:
+        - url: /documents/oe1bu9454/303/
+          en: undated · HZAN Oe 1 Bü 9454, document 303
+          de: undatiert · HZAN Oe 1 Bü 9454, Dokument 303
+        why_en: The liquidation records of Prince Hohenlohe-Ingelfingen's debts list 142 capital claims
+          against him, totalling 17,874 Reichsthaler in gold and 1,414,377 Reichsthaler 7 Groschen 11
+          Pfennig in Courant.
+        why_de: Auszug aus den Fürstlich Hohenloheschen Liquidationsprotokollen mit 142 Kapitalforderungen,
+          zusammen 17,874 Rthl Gold und 1,414,377 Rthl 7 g 11 d Courant.
   hardenberg:
     total: 65
     groups:
@@ -10070,12 +10407,12 @@ person:
         why_de: Landesherrliche Bestätigung des Königs von Preußen für das Familienmajorat und Fideicommiss,
           das Friedrich Ludwig zu Hohenlohe-Ingelfingen im Testament vom 7. October 1805 stiftete.
   prinz-adolph:
-    total: 15
+    total: 17
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 12
+      n: 14
       items:
       - links:
         - url: /documents/oe1bu9454/222/
@@ -10087,6 +10424,15 @@ person:
         why_de: Triebenfeld meldet, dass Baron Stössel die Güter von Zagórów nach seinem Plan für seine
           Forderungen annehmen will, und bittet dringend um Antwort, ob der Fürst die Sache so mit Stössel
           und Weigel abgemacht wissen will.
+      - links:
+        - url: /documents/oe1bu9454/223/
+          en: 4 December 1811 · HZAN Oe 1 Bü 9454, document 223
+          de: 4. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 223
+        why_en: Prince Hohenlohe-Ingelfingen tells the Prince's agent, Triebenfeld, of an exchange offer
+          from General von Schimmelpfennig, who wants to trade the Zagórów estates for his own debt-free
+          estates Szelce and Maderzewo near Mysłowice (yield 8,000 Reichsthaler, according to others 6,000).
+        why_de: Dem Heiratsantrag des Erbprinzen von Hohenlohe-Kirchberg um seine Tochter Adele hat er
+          zugestimmt.
       - links:
         - url: /documents/oe1bu9454/245/
           en: 20 October 1814 · HZAN Oe 1 Bü 9454, document 245
@@ -10110,6 +10456,13 @@ person:
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, confirms the receipt
           of 1,125 gulden in paper money.
         why_de: Triebenfeld bestätigt den Empfang von 1125 fl Papiergeld.
+      - links:
+        - url: /documents/oe1bu9454/271/
+          en: 13 February 1815 · HZAN Oe 1 Bü 9454, document 271
+          de: 13. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 271
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports from the
+          Congress of Vienna.
+        why_de: Triebenfeld berichtet vom Wiener Kongress.
       - links:
         - url: /documents/oe1bu9454/13/
           en: 21 February 1815 · HZAN Oe 1 Bü 9454, document 13
@@ -10339,12 +10692,12 @@ person:
         why_en: ''
         why_de: ''
   fuerst-august:
-    total: 31
+    total: 33
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 27
+      n: 29
       items:
       - links:
         - url: /documents/oe1bu9454/40/
@@ -10372,6 +10725,16 @@ person:
           a merchant from Kalisz.
         why_de: Triebenfeld kam beim alten Grafen Wartensleben in Nysa zu spät, der über Skorogoszcz schon
           mit einem Kaufmann aus Kalisz abgeschlossen hat.
+      - links:
+        - url: /documents/oe1bu9454/223/
+          en: 4 December 1811 · HZAN Oe 1 Bü 9454, document 223
+          de: 4. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 223
+        why_en: Prince Hohenlohe-Ingelfingen tells the Prince's agent, Triebenfeld, of an exchange offer
+          from General von Schimmelpfennig, who wants to trade the Zagórów estates for his own debt-free
+          estates Szelce and Maderzewo near Mysłowice (yield 8,000 Reichsthaler, according to others 6,000).
+        why_de: Der Fürst berichtet über ein Tauschangebot des Generals v Schimmelpfennig, der die Zagorower
+          Güter gegen seine Güter Szelce und Maderzewo bei Mysłowice eintauschen will (Ertrag 8000 Rthl,
+          nach anderen 6000 Rthl).
       - links:
         - url: /documents/oe1bu9454/233/
           en: 26 June 1812 · HZAN Oe 1 Bü 9454, document 233
@@ -10488,6 +10851,15 @@ person:
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, says that on the
           Trąbczyn vindication he has still had no decision from State Chancellor Hardenberg.
         why_de: Barbe und Göschel bitten, Fürst August zu warnen, nichts einzuräumen.
+      - links:
+        - url: /documents/oe1bu9454/10/
+          en: 4 March 1815 · HZAN Oe 1 Bü 9454, document 10
+          de: 4. März 1815 · HZAN Oe 1 Bü 9454, Dokument 10
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, is surprised that
+          his letters to the Prince, mostly sent by way of Teichelmann, have not arrived, and intends
+          to have the post trace them.
+        why_de: Er berichtet Kriegsnachrichten und Gerüchte, wundert sich über das Zögern von Fürst August,
+          die Vollmacht zu widerrufen, und legt einen Brief an Eberhard bei.
       - links:
         - url: /documents/oe1bu9454/12/
           en: 4 March 1815 · HZAN Oe 1 Bü 9454, document 12
@@ -10862,7 +11234,8 @@ person:
         why_en: Prince Hohenlohe-Ingelfingen tells the Prince's agent, Triebenfeld, of an exchange offer
           from General von Schimmelpfennig, who wants to trade the Zagórów estates for his own debt-free
           estates Szelce and Maderzewo near Mysłowice (yield 8,000 Reichsthaler, according to others 6,000).
-        why_de: Einem Werber aus Hohenlohe-Kirchberg gab er seine Zustimmung zur Heirat mit Adele.
+        why_de: Dem Heiratsantrag des Erbprinzen von Hohenlohe-Kirchberg um seine Tochter Adele hat er
+          zugestimmt.
       - links:
         - url: /documents/oe1bu9454/231/
           en: 9 January 1812 · HZAN Oe 1 Bü 9454, document 231
@@ -10969,9 +11342,9 @@ person:
         why_en: Privy Councillor of State Stägemann, writing from Vienna, refers to a petition of 23 October
           1814 which says that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811,
           to pay himself the capital owed to the Courland heirs.
-        why_de: Der Schreiber bezieht sich auf die Vorstellung des Adressaten, wonach sich der Fürst zu
-          Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen Erben geschuldete Capital
-          selbst zu bezahlen.
+        why_de: Der Geheime Staatsrat Stägemann bezieht sich in Wien auf eine Vorstellung vom 23. Oktober
+          1814, wonach sich der Fürst zu Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen
+          Erben geschuldete Capital selbst zu bezahlen.
       - links:
         - url: /documents/oe1bu9454/258/
           en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 258
@@ -14608,12 +14981,12 @@ person:
           Reichsthaler delivered through Bally.
         why_de: Triebenfeld bestätigt 1000 Rthl über Bally.
   kircheisen:
-    total: 17
+    total: 18
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 14
+      n: 15
       items:
       - links:
         - url: /documents/oe1bu9454/74a/
@@ -14659,6 +15032,13 @@ person:
           to set up a commission to investigate the conduct of the medical …
         why_de: Triebenfeld berichtet, dass der Befehl nach Berlin an Kircheisen und Finanzminister v.
           Bulow abgehen soll, eine Kommission zur Untersuchung von Cosmars Handeln einzusetzen.
+      - links:
+        - url: /documents/oe1bu9454/268/
+          en: 20 January 1815 · HZAN Oe 1 Bü 9454, document 268
+          de: 20. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 268
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, confirms the receipt
+          of 1,125 gulden in paper money.
+        why_de: Triebenfeld bestätigt den Empfang von 1125 fl Papiergeld.
       - links:
         - url: /documents/oe1bu9454/269a/
           en: 24 January 1815 · HZAN Oe 1 Bü 9454, document 269a
@@ -15463,7 +15843,8 @@ person:
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports from the
           Congress of Vienna that the Russian Emperor, the King of Prussia and Grand Duke Constantine
           have been given Austrian regiments.
-        why_de: Der Kayser, der König und Großfürst Constantin erhielten österreichische Regimenter.
+        why_de: Der russische Kaiser, der König von Preußen und Großfürst Constantin erhielten österreichische
+          Regimenter.
       - links:
         - url: /documents/oe1bu9454/247/
           en: 28 October 1814 · HZAN Oe 1 Bü 9454, document 247
@@ -17294,6 +17675,70 @@ person:
           of the Warsaw Evangelical-Augsburg (Lutheran) consistorial district that …
         why_de: Wie dieser ist er an den Generalsuperintendenten des Warschauer evangelisch-augsburgischen
           Konsistorialbezirks gerichtet.
+  marie-louise:
+    total: 1
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 1
+      items:
+      - links:
+        - url: /documents/oe1bu9454/279/
+          en: 18 March 1815 · HZAN Oe 1 Bü 9454, document 279
+          de: 18. März 1815 · HZAN Oe 1 Bü 9454, Dokument 279
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, considers a genuine
+          settlement with the Courland heiresses decisive.
+        why_de: Triebenfeld hält einen echten Vergleich mit den Curischen Erbinnen für entscheidend.
+  massena:
+    total: 4
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 3
+      items:
+      - links:
+        - url: /documents/oe1bu9454/10/
+          en: 4 March 1815 · HZAN Oe 1 Bü 9454, document 10
+          de: 4. März 1815 · HZAN Oe 1 Bü 9454, Dokument 10
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, is surprised that
+          his letters to the Prince, mostly sent by way of Teichelmann, have not arrived, and intends
+          to have the post trace them.
+        why_de: v. Triebenfeld wundert sich, dass seine Briefe, meist über Teichelmann geschickt, nicht
+          angekommen sind, und will ihnen einen Laufzettel nachsenden.
+      - links:
+        - url: /documents/oe1bu9454/277/
+          en: 11 March 1815 · HZAN Oe 1 Bü 9454, document 277
+          de: 11. März 1815 · HZAN Oe 1 Bü 9454, Dokument 277
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, confirms receipt
+          of the Prince's letter of the 6th with the order for 200 ducats and three blank forms, and again
+          hopes that Eberhard and Hahn will come to Vienna.
+        why_de: 'Triebenfeld bestätigt den Empfang des Schreibens vom 6ten mit der Anweisung auf 200 #
+          und drei Blanquets und wünscht erneut, dass Eberhard und Hahn nach Wien kommen.'
+      - links:
+        - url: /documents/oe1bu9454/4/
+          en: 19 March 1815 · HZAN Oe 1 Bü 9454, document 4
+          de: 19. März 1815 · HZAN Oe 1 Bü 9454, Dokument 4
+        why_en: Triebenfeld, the agent of Prince Hohenlohe-Ingelfingen, reports from Vienna on Napoleon's
+          return.
+        why_de: Berichtet über Napoleons Rückkehr.
+    - key: literature
+      en: Literature
+      de: Literatur
+      n: 1
+      items:
+      - links:
+        - url: /literature/feuerbraende1807/#p-1-49
+          url_de: /de/literatur/feuerbraende1807/#p-1-49
+          en: 'Neue Feuerbrände (1807), New Firebrands. Marginalia on the Tract: Confidential Letters
+            on the Internal Affairs of the Prussian Court since the Death of Frederick II. First volume,
+            parts 1 to 3, Part 1, p. 49'
+          de: 'Neue Feuerbrände (1807), Neue Feuerbrände. Marginalien zu der Schrift: Vertraute Briefe
+            über die innern Verhältnisse am Preußischen Hofe seit dem Tode Friedrichs II. Erster Band,
+            erstes bis drittes Heft, Heft 1, S. 49'
+        why_en: ''
+        why_de: ''
   massenbach:
     total: 5
     groups:
@@ -17690,12 +18135,12 @@ person:
           nach drei Tagen Richtung Teplitz abgereist, wo der russische Kaiser bei seiner Schwester sei;
           dass Kaiser Franz komme, werde bezweifelt.
   metternich:
-    total: 8
+    total: 9
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 8
+      n: 9
       items:
       - links:
         - url: /documents/oe1bu9454/242/
@@ -17721,6 +18166,15 @@ person:
         why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, acknowledges two
           letters from the Prince.
         why_de: Triebenfeld bestätigt zwei Schreiben des Fürsten.
+      - links:
+        - url: /documents/oe1bu9454/266/
+          en: 10 January 1815 · HZAN Oe 1 Bü 9454, document 266
+          de: 10. Januar 1815 · HZAN Oe 1 Bü 9454, Dokument 266
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Russia
+          is demanding the Prosna as the border, which would place Trąbczyn and Triebenfeld's own Blizanów
+          estates under foreign sovereignty and make Trąbczyn hard to recover.
+        why_de: Berichtet, Russland verlange die Prosna als Grenze, wodurch Trąbczyn und Triebenfelds
+          Blizanower Güter unter fremde Hoheit kämen und Trąbczyn schwer zurückzubekommen wäre.
       - links:
         - url: /documents/oe1bu9454/269/
           en: 30 January 1815 · HZAN Oe 1 Bü 9454, document 269
@@ -18614,6 +19068,64 @@ person:
           Mutter Mścichna in Trąbczyn seinen Bruder Jan, Erben in Trąbczyn, zum Bevollmächtigten, um von
           Jarand, Scholaster von Kruszwica, siebzig ungarische Gulden einzuziehen, die ihm aus einem Vergleich
           …
+  murat:
+    total: 6
+    groups:
+    - key: letter
+      en: Letters
+      de: Briefe
+      n: 6
+      items:
+      - links:
+        - url: /documents/oe1bu9454/11/
+          en: 6 March 1815 · HZAN Oe 1 Bü 9454, document 11
+          de: 6. März 1815 · HZAN Oe 1 Bü 9454, Dokument 11
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
+          matter of the Prince is to be decided favourably this week, but urges that Eberhard be sent
+          to Vienna in haste to conclude a settlement with the Courland heiresses …
+        why_de: Triebenfeld meldet, die Angelegenheit des Fürsten solle diese Woche günstig entschieden
+          werden, drängt aber, Eberhard eilig nach Wien zu senden, um einen Vergleich mit den Erbinnen
+          zu schließen; schlimmstenfalls müssten die Güter 5 Jahre länger administriert werden.
+      - links:
+        - url: /documents/oe1bu9454/277/
+          en: 11 March 1815 · HZAN Oe 1 Bü 9454, document 277
+          de: 11. März 1815 · HZAN Oe 1 Bü 9454, Dokument 277
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, confirms receipt
+          of the Prince's letter of the 6th with the order for 200 ducats and three blank forms, and again
+          hopes that Eberhard and Hahn will come to Vienna.
+        why_de: 'Triebenfeld bestätigt den Empfang des Schreibens vom 6ten mit der Anweisung auf 200 #
+          und drei Blanquets und wünscht erneut, dass Eberhard und Hahn nach Wien kommen.'
+      - links:
+        - url: /documents/oe1bu9454/284/
+          en: 27 March 1815 · HZAN Oe 1 Bü 9454, document 284
+          de: 27. März 1815 · HZAN Oe 1 Bü 9454, Dokument 284
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that Trąbczyn,
+          Kamionna and Kolno are no longer to be expected.
+        why_de: Triebenfeld meldet, dass Trąbczyn, Kamionna und Kolno nicht mehr zu erwarten sind.
+      - links:
+        - url: /documents/oe1bu9454/287/
+          en: 13 April 1815 · HZAN Oe 1 Bü 9454, document 287
+          de: 13. April 1815 · HZAN Oe 1 Bü 9454, Dokument 287
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, complains that
+          the Prince's letter of 3 April lay unsealed with the Post Director and was probably read.
+        why_de: Triebenfeld beklagt, dass der Brief vom 3ten Aprill unverschlossen beim Post Director
+          lag und wohl gelesen wurde.
+      - links:
+        - url: /documents/oe1bu9454/16/
+          en: 15 April 1815 · HZAN Oe 1 Bü 9454, document 16
+          de: 15. April 1815 · HZAN Oe 1 Bü 9454, Dokument 16
+        why_en: He reports that Murat has advanced as far as Mantua and that Bonaparte is gathering troops
+          near Paris.
+        why_de: Er berichtet, Murat sei bis Mantua vorgedrungen und Bonaparte sammle Truppen bei Paris.
+      - links:
+        - url: /documents/oe1bu9454/292/
+          en: 27 May 1815 · HZAN Oe 1 Bü 9454, document 292
+          de: 27. Mai 1815 · HZAN Oe 1 Bü 9454, Dokument 292
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, reports that the
+          case for compensation for the Polish estates is before the Emperor; he says Minister von Stein
+          has promised help and Hardenberg will give his assurance in writing.
+        why_de: Meldet, die Entschädigungssache liege dem Kayser vor; Minister v. Stein habe Hilfe versprochen,
+          Hardenberg werde schriftlich zusagen.
   napoleon:
     total: 94
     groups:
@@ -25269,12 +25781,12 @@ person:
           asks pressingly for the continuation.
         why_de: Undatiertes Billett Mohrenheims an Schmidt, an einem Dienstag geschrieben.
   schoeler:
-    total: 10
+    total: 11
     groups:
     - key: letter
       en: Letters
       de: Briefe
-      n: 5
+      n: 6
       items:
       - links:
         - url: /documents/oe1bu9454/268/
@@ -25293,6 +25805,13 @@ person:
           the estates lie are to fall to …
         why_de: Er erinnert an seine 7 Briefe, darunter an General Schöler wegen Trąbczyn und die Nachricht,
           dass die Kreise der Güter an Russland fallen.
+      - links:
+        - url: /documents/oe1bu9454/273/
+          en: 15 February 1815 · HZAN Oe 1 Bü 9454, document 273
+          de: 15. Februar 1815 · HZAN Oe 1 Bü 9454, Dokument 273
+        why_en: Peter Friedrich von Triebenfeld, agent of Prince Hohenlohe-Ingelfingen, defends himself
+          against the Prince's accusations.
+        why_de: Triebenfeld verteidigt sich gegen die Vorwürfe des Fürsten.
       - links:
         - url: /documents/iiihamdaiiinr12765/20/
           en: 23 November 1816 · III. HA MdA, III Nr. 12765, document 20
@@ -26314,9 +26833,9 @@ person:
         why_en: Privy Councillor of State Stägemann, writing from Vienna, refers to a petition of 23 October
           1814 which says that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811,
           to pay himself the capital owed to the Courland heirs.
-        why_de: Der Schreiber bezieht sich auf die Vorstellung des Adressaten, wonach sich der Fürst zu
-          Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen Erben geschuldete Capital
-          selbst zu bezahlen.
+        why_de: Der Geheime Staatsrat Stägemann bezieht sich in Wien auf eine Vorstellung vom 23. Oktober
+          1814, wonach sich der Fürst zu Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen
+          Erben geschuldete Capital selbst zu bezahlen.
       - links:
         - url: /documents/oe1bu9454/258/
           en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 258
@@ -46914,9 +47433,9 @@ place:
         why_en: Privy Councillor of State Stägemann, writing from Vienna, refers to a petition of 23 October
           1814 which says that Prince Hohenlohe-Ingelfingen had undertaken, in the settlement of 1811,
           to pay himself the capital owed to the Courland heirs.
-        why_de: Der Schreiber bezieht sich auf die Vorstellung des Adressaten, wonach sich der Fürst zu
-          Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen Erben geschuldete Capital
-          selbst zu bezahlen.
+        why_de: Der Geheime Staatsrat Stägemann bezieht sich in Wien auf eine Vorstellung vom 23. Oktober
+          1814, wonach sich der Fürst zu Hohenlohe im Transact von 1811 verpflichtet habe, das den Curländischen
+          Erben geschuldete Capital selbst zu bezahlen.
       - links:
         - url: /documents/oe1bu9454/258/
           en: 7 December 1814 · HZAN Oe 1 Bü 9454, document 258
@@ -62952,7 +63471,7 @@ place:
           en: 1 March 1805 · HZAN Oe 1 Bü 9454, document 163
           de: 1. März 1805 · HZAN Oe 1 Bü 9454, Dokument 163
         why_en: Grimm offers 20,000 Reichsthaler for Witów.
-        why_de: Grimm bietet 2000 Rthl für Witów.
+        why_de: Grimm bietet 20000 Rthl für Witów.
       - links:
         - url: /documents/oe1bu9454/173/
           en: 31 March 1805 · HZAN Oe 1 Bü 9454, document 173
@@ -68263,7 +68782,8 @@ place:
           de: 4. Dezember 1811 · HZAN Oe 1 Bü 9454, Dokument 223
         why_en: He has consented to the marriage proposal of the Hereditary Prince of Hohenlohe-Kirchberg
           for his daughter Adele.
-        why_de: Einem Werber aus Hohenlohe-Kirchberg gab er seine Zustimmung zur Heirat mit Adele.
+        why_de: Dem Heiratsantrag des Erbprinzen von Hohenlohe-Kirchberg um seine Tochter Adele hat er
+          zugestimmt.
       - links:
         - url: /documents/oe1bu9454/279/
           en: 18 March 1815 · HZAN Oe 1 Bü 9454, document 279

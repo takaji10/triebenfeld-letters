@@ -9,6 +9,15 @@ reason to change the text without the editor.
 The `review/<slug>/` files named below are generated and not in the
 repository; they are on the working machine.
 
+## People in Oe 1 Bü 9454 after the scan check (2026-12-25)
+
+- **Göschel**: "der Geheime Rath Goesch" (letter 242) and "Geh. Rath Goerch", who drew up the petition for the
+  whole House of Hohenlohe (letter 247), are taken for Privy Councillor Göschel, who acts for the House at
+  Vienna in letters 249 to 279. Claude's identification (t1018).
+- **Hahn**: the "A. Hahn" of 1805 and 1806 and the "Hoffrath Hahn" of 1809 to 1815 are taken for one man. Letter
+  287 speaks of a letter of "the two Hahns"; the second is not known.
+- **"Wessling"** (letter 249) is perhaps Wessenberg, the Austrian envoy; nothing is claimed.
+
 ## Where the sources disagree, stage 2 (2026-12-14)
 
 Six findings wait in the to-do list (t976 to t981), the corrected t974, and three doubtful headings in

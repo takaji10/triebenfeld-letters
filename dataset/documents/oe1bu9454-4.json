@@ -132,6 +132,17 @@
    "doc_line": 4
   },
   {
+   "entity": "bertrand",
+   "display": "General Bertrand",
+   "kind": "person",
+   "surface": "Bertherand",
+   "page": 1,
+   "page_id": "0006_b",
+   "scan": "Oe_1_Bu_9454_0006_b-L4_01.jpg",
+   "line": 305,
+   "doc_line": 10
+  },
+  {
    "entity": "napoleon",
    "display": "Napoleon",
    "kind": "person",
@@ -141,6 +152,17 @@
    "scan": "Oe_1_Bu_9454_0006_b-L4_01.jpg",
    "line": 307,
    "doc_line": 12
+  },
+  {
+   "entity": "massena",
+   "display": "Masséna",
+   "kind": "person",
+   "surface": "Massena",
+   "page": 1,
+   "page_id": "0006_b",
+   "scan": "Oe_1_Bu_9454_0006_b-L4_01.jpg",
+   "line": 308,
+   "doc_line": 13
   },
   {
    "entity": "barbe",
@@ -322,8 +344,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Bertrand",
+   "entity": "bertrand",
+   "display": "General Bertrand",
    "kind": "person",
    "surface_de": "Bertherand",
    "surface_en": "Bertrand",
@@ -338,8 +360,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Massena",
+   "entity": "massena",
+   "display": "Masséna",
    "kind": "person",
    "surface_de": "Massena",
    "surface_en": "Massena",

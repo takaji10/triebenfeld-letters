@@ -127,6 +127,28 @@
    "doc_line": 28
   },
   {
+   "entity": "massena",
+   "display": "Masséna",
+   "kind": "person",
+   "surface": "Massena",
+   "page": 2,
+   "page_id": "0017_a1",
+   "scan": "Oe_1_Bu_9454_0017_a1-L10_02.jpg",
+   "line": 599,
+   "doc_line": 33
+  },
+  {
+   "entity": "fuerst-august",
+   "display": "Fürst August zu Hohenlohe-Ingelfingen",
+   "kind": "person",
+   "surface": "August",
+   "page": 2,
+   "page_id": "0017_a1",
+   "scan": "Oe_1_Bu_9454_0017_a1-L10_02.jpg",
+   "line": 605,
+   "doc_line": 39
+  },
+  {
    "entity": "eberhard",
    "display": "Eberhard",
    "kind": "person",
@@ -378,8 +400,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Massena",
+   "entity": "massena",
+   "display": "Masséna",
    "kind": "person",
    "surface_de": "Massena",
    "surface_en": "Massena",
@@ -402,8 +424,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "August",
+   "entity": "fuerst-august",
+   "display": "Fürst August zu Hohenlohe-Ingelfingen",
    "kind": "person",
    "surface_de": "August",
    "surface_en": "August",

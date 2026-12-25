@@ -176,6 +176,39 @@
    "doc_line": 34
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahns",
+   "page": 2,
+   "page_id": "0520_a1",
+   "scan": "Oe_1_Bu_9454_0520_a1-L287_02.jpg",
+   "line": 20456,
+   "doc_line": 36
+  },
+  {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahns",
+   "page": 2,
+   "page_id": "0520_a1",
+   "scan": "Oe_1_Bu_9454_0520_a1-L287_02.jpg",
+   "line": 20459,
+   "doc_line": 39
+  },
+  {
+   "entity": "murat",
+   "display": "Murat",
+   "kind": "person",
+   "surface": "Murat",
+   "page": 3,
+   "page_id": "0520_a2",
+   "scan": "Oe_1_Bu_9454_0520_a2-L287_03.jpg",
+   "line": 20491,
+   "doc_line": 70
+  },
+  {
    "entity": "hardenberg",
    "display": "Hardenberg",
    "kind": "person",
@@ -305,7 +338,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahns",
@@ -417,7 +450,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "murat",
    "display": "Murat",
    "kind": "person",
    "surface_de": "Murat",

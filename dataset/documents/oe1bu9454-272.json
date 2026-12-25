@@ -162,6 +162,17 @@
    "scan": "Oe_1_Bu_9454_0496_a2-L272_03.jpg",
    "line": 19356,
    "doc_line": 47
+  },
+  {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 4,
+   "page_id": "0497_a",
+   "scan": "Oe_1_Bu_9454_0497_a-L272_04.jpg",
+   "line": 19387,
+   "doc_line": 77
   }
  ],
  "mentions_english": [
@@ -246,7 +257,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",

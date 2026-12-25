@@ -7370,3 +7370,18 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
   drop out of the index. Compare `dataset/index/people.json` with the last commit after each batch.
 - **"Anweisung" blocks a page until it is confirmed** (it is easily misread as "Abweisung"): look at the word on
   the scan, then put it under `flagged:` in the letter's `doc<N>.yml`.
+
+## The names step of a scan check (2026-12-25)
+
+- **Comparing the index before and after shows who was lost, not who is new.** For letters 213 to 279 that
+  comparison was clean while Metternich, Kircheisen, General Schöler and Prince August stood in letters that did not
+  list them, under abbreviations, and Marshal Masséna and Empress Marie Louise had no entry at all. Run
+  `pipeline/review/names_after_check.py`, which lists every person named that no entry finds.
+- **"German summaries not touched" is not a result.** Six of them still said what the old reading said. The two
+  languages are corrected together.
+- **A quotation on an era page goes stale with the letter it quotes**: `pipeline/review/quote_check.py` finds it.
+  Seven had, two of them from letters checked and published earlier.
+- **A `variants:` spelling in `reference/people.yml` is also searched in the literature**: "Schüler" under Schöler
+  caught six pupils. A spelling that is also a word goes only into the pattern, behind its title.
+- **The name pairs of a translation file (`doc<N>.yml`, `names:`) are not reached by `english_corrections.yml`**:
+  letter 103 had "Ruchts" back in its pairs, though its text says Rüchel. Correct them in the doc file.

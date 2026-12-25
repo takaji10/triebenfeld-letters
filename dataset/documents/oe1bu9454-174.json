@@ -145,6 +145,17 @@
    "doc_line": 8
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 1,
+   "page_id": "0325_b",
+   "scan": "Oe_1_Bu_9454_0325_b-L174_01.jpg",
+   "line": 12340,
+   "doc_line": 20
+  },
+  {
    "entity": "lichnowski",
    "display": "Lichnowski",
    "kind": "person",
@@ -210,7 +221,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",

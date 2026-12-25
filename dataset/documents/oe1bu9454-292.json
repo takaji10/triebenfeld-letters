@@ -214,6 +214,17 @@
    "doc_line": 15
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 1,
+   "page_id": "0525_a2",
+   "scan": "Oe_1_Bu_9454_0525_a2-L292_01.jpg",
+   "line": 20831,
+   "doc_line": 16
+  },
+  {
    "entity": "staegemann",
    "display": "Stägemann",
    "kind": "person",
@@ -401,6 +412,17 @@
    "doc_line": 71
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 3,
+   "page_id": "0526_a2",
+   "scan": "Oe_1_Bu_9454_0526_a2-L292_03.jpg",
+   "line": 20889,
+   "doc_line": 72
+  },
+  {
    "entity": "cosmar",
    "display": "Cosmar",
    "kind": "person",
@@ -410,6 +432,17 @@
    "scan": "Oe_1_Bu_9454_0526_a2-L292_03.jpg",
    "line": 20891,
    "doc_line": 74
+  },
+  {
+   "entity": "murat",
+   "display": "Murat",
+   "kind": "person",
+   "surface": "murat",
+   "page": 3,
+   "page_id": "0526_a2",
+   "scan": "Oe_1_Bu_9454_0526_a2-L292_03.jpg",
+   "line": 20897,
+   "doc_line": 80
   },
   {
    "entity": "triebenfeld",
@@ -705,7 +738,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",

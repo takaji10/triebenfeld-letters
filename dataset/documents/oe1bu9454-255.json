@@ -113,6 +113,17 @@
    "doc_line": 13
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahns",
+   "page": 1,
+   "page_id": "0470_b",
+   "scan": "Oe_1_Bu_9454_0470_b-L255_01.jpg",
+   "line": 18305,
+   "doc_line": 14
+  },
+  {
    "entity": "hardenberg",
    "display": "Hardenberg",
    "kind": "person",
@@ -194,7 +205,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",

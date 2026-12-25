@@ -104,6 +104,17 @@
  ],
  "mentions": [
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 1,
+   "page_id": "0464_a",
+   "scan": "Oe_1_Bu_9454_0464_a-L253_01.jpg",
+   "line": 18126,
+   "doc_line": 4
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",

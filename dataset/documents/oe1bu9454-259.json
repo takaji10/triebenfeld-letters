@@ -161,6 +161,28 @@
    "doc_line": 25
   },
   {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 2,
+   "page_id": "0474_a",
+   "scan": "Oe_1_Bu_9454_0474_a-L259_02.jpg",
+   "line": 18464,
+   "doc_line": 26
+  },
+  {
+   "entity": "hahn",
+   "display": "Hahn",
+   "kind": "person",
+   "surface": "Hahn",
+   "page": 2,
+   "page_id": "0474_a",
+   "scan": "Oe_1_Bu_9454_0474_a-L259_02.jpg",
+   "line": 18471,
+   "doc_line": 33
+  },
+  {
    "entity": "barbe",
    "display": "Barbe",
    "kind": "person",
@@ -282,7 +304,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
    "surface_de": "Hahn",

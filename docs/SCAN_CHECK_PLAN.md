@@ -144,6 +144,18 @@ transcribed (NEEDS_CONFIRMATION). t959, t962 and t963 closed.
 (`scratch/scan_check/large/u14525/`), finished 2026-12-23; the files of a first, stopped
 reading of 3 and 4 are in `set_aside/` and are not to be used. Open points of 1 and 2: the unit's `notes.md`.
 
+**The names, quotations and summaries belong to every batch** (the editor, 2026-12-25; asked for on 2026-12-24
+already and then only half done). After the English of a batch:
+
+1. `python pipeline/review/names_after_check.py <unit> <first> <last> <commit before the batch>`: every person
+   named that no entry finds, those newly read marked NEW, and the register's mentions gained and lost. A
+   registered person under a new spelling: widen the pattern. A new person: an entry in `reference/people.yml`,
+   a bio in both languages and a heading, when named in several letters or known to history; a name read once stays
+   without an entry and is listed for the editor. An identification of Claude's goes to NEEDS_CONFIRMATION.
+2. `python pipeline/review/quote_check.py`: quotations on the era pages, the timeline and the literature's notes
+   that no document has any more.
+3. The summaries in **both** languages, against the list of what changed in substance.
+
 **Resuming Oe 1 Bü 9454** (paused 2026-12-25 after letter 279). The helper scripts are in
 `scratch/scan_check/large/u9454/` (not in the repository, on the editor's PC): `wave.py` cuts the bands
 for a batch, `brief_a.md` and `brief_b.md` are the readers' briefs, `apply.py` applies a list of line

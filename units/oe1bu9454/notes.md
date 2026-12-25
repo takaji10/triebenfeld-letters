@@ -890,3 +890,14 @@ For a spot sheet:
 - 276: the insertion "von fütt[?] und en[...]", partly lost in a hole; "Ruße fort".
 - 277: "ſizt, und bey Hofe"; "d[ie]ser Unterstützung"; "Europeis"; "Märte"; "Masse[na]" (the edge of the leaf); "Molis".
 - 279: "eingewebt"; "Grenoble und" (inserted above the line).
+
+## Names, quotations and German summaries after the scan check (2026-12-25)
+
+Letters 213 to 279 compared with the register, the pages that quote them and the German summaries; the list is in
+the changelog. The remarks "The German summaries are not touched" above are overtaken by this.
+
+Newly read names without an entry, each in one letter or doubtful: Blocksdorf and Stolzapfel (214); Reichenbach[?]
+(220); Sandretzki and Heyner (221); the Erbprinz of Hohenlohe-Kirchberg (223); [P?]ukarsky and Podsedek (227);
+Detern[?] (232); "Wessling" (249, perhaps Wessenberg); the Land Truchsess von Fullenbaum (270); General Molis (277).
+Of letters 1 to 212 the names were compared and Prince August found in 6 and 10 and General Bertrand in 4; the
+quotations and the figures of the summaries were compared, not every sentence of the German summaries.

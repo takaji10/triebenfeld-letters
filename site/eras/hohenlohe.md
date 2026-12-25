@@ -300,7 +300,7 @@ Trąbczyn. In August 1811 von Sanitz, another of the officers granted estates in
 that he had heard from the Saxon court that Polish commissioners, on her petition, had
 [ordered the estates returned to her]({{ '/documents/oe1bu9454/217/' | relative_url }}). Triebenfeld's
 objection was always that she had taken possession
-["without any decrees or judgments whatever"]({{ '/documents/oe1bu9454/215/' | relative_url }}).
+["without any decrees or judgments whatsoever"]({{ '/documents/oe1bu9454/215/' | relative_url }}).
 Her own tenure of the estates, and the thirty years' dispute over the debts left on them, belong to
 the next era, [The Miączyńska restitution]({{ '/eras/restitution/' | relative_url }}).
 
@@ -350,7 +350,7 @@ The colonists on the Zagórów estates, who held their farms in hereditary lease
 pay their yearly rent (the "interest" of their contracts). Grain prices would not rise, and Triebenfeld thought that part of the arrears might be remitted. In 1811 Triebenfeld proposed
 that a third of the year's rent be
 [remitted as an act of princely grace]({{ '/documents/oe1bu9454/215/' | relative_url }}),
-because otherwise, he wrote, "the people out of obstinacy give nothing at all". In the same
+because otherwise, he wrote, "the people out of obstinacy will give nothing at all". In the same
 year, weighing whether Hohenlohe-Ingelfingen should keep the estates at all, he proposed the
 opposite, to have most of the colonists
 [removed by court judgments]({{ '/documents/oe1bu9454/216/' | relative_url }})
@@ -383,8 +383,8 @@ He petitioned Hardenberg again in October 1814 and in March 1815, the second tim
 the return of the Trąbczyn estates with nine years' revenue, 36,500 Reichsthaler
 ([the petition]({{ '/documents/iiihamdaiiinr12765/2/' | relative_url }})). Wilhelm von Humboldt
 [took up the case]({{ '/documents/oe1bu9454/250/' | relative_url }}) and asked for copies of
-everything, and Hardenberg was reported as calling Hohenlohe-Ingelfingen
-[the worst-treated of men]({{ '/documents/oe1bu9454/262/' | relative_url }}).
+everything, and Hardenberg was reported as saying that Hohenlohe-Ingelfingen had been
+["frightfully treated"]({{ '/documents/oe1bu9454/262/' | relative_url }}).
 Hohenlohe-Ingelfingen wrote himself, in April 1815 to Baron vom Stein and in May to
 Hardenberg. He gave his loss as 325,400 Reichsthaler in the first letter and as more than
 261,000 in the second, and in the second asked for the crown estate of Sokolnik in
@@ -423,7 +423,7 @@ on the estates.
 
 By 1815 the Prince's letters to Triebenfeld had turned cold, and Triebenfeld wrote that in three of them [a very cold tone prevailed]({{ '/documents/oe1bu9454/273/' | relative_url }}), and he answered the latest point by point, defending his conduct and saying that he had nothing to live on.
 
-> Your word was sacred to me, and upon that ground I raised the edifice.
+> Your word was sacred to me; upon this foundation I raised the building.
 > <cite>[Letter 273]({{ '/documents/oe1bu9454/273/' | relative_url }})</cite>
 {: .pull}
 
