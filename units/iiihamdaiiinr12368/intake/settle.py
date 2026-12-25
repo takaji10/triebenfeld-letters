@@ -185,6 +185,27 @@ SETTLED.update({
     '0040_a2': [(2, 'Letzteren', 'Lezteren'), (8, '[nun?]', 'nun')],
 })
 
+# Draft pages, batch D4 (2026-12-25): the drafts of October and December 1835 on the Lichnowsky claim
+SETTLED.update({
+    '0025_a2': [(44, '[Wri?]:', 'bei:'), (49, 'Polen 13', 'Polen [23?]')],
+    '0026_a1': [(5, '[erw\u00e4hnter?]', 'erw\u00e4hnter'), (7, 'Chrysto[w?]\u00ac', 'Chrystow\u00ac'),
+                (16, 'letzterer', 'lezterer'), (30, "[in'trg.?]", "[u'trz.?]")],
+    '0026_a2': [(23, 'Erkanntni\u00dfe', '[Erkanntni\u00dfe?]')],
+    '0027_a1': [(5, 'bei welcher', '[bei?] welcher'), (9, 'von auf', '[von?] auf'),
+                (11, 'angetasteten[?]', 'an[getasteten?]'), (21, '[einem?]', 'einem'),
+                (26, 'einestheils', 'einertheils')],
+    '0027_a2': [(3, 'derntheils', 'dertheils'), (9, 'gleichendes[?]', '[gleichendes?]'),
+                (11, 'Lichnowsky[?]', 'Lichnowsky'), (27, 'Ei[?]', '[Ei?]')],
+    '0033_a2': [(1, 'Generalkonsul', 'Generalconsul'), (10, 'darinen[?]', '[darinen?]'),
+                (35, 'Tr\u0105pczyn[?]', 'Tr\u0105pczyn'), (39, 'Sky. n.', '[Stg.?] v.'), (42, '2[3?]', '23')],
+    '0034_a1': [(3, 'und des', 'ud des'), (8, 'worden', '[worden?]'), (10, 'Juni', 'Juny'),
+                (14, 'Schulden und', 'Schulden ud'), (22, 'und demnach', 'ud demnach')],
+    '0034_a2': [(7, '[fraz?]', '[frag.?]'), (18, 'Commission,', 'Kommission,'),
+                (21, '[nach?]', '[g\u2026?]')],
+    '0035_a1': [(2, 'zu stellen', 'zustellen'), (5, 'hiedurch', 'hierdurch'),
+                (28, 'und geschickter', 'ud geschickter')],
+})
+
 LATER = {
     # 0014 to 0032: the integrity check (2026-12-25)
     '0014_a2': [('[5853?]', '5853')],

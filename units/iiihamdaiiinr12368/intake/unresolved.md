@@ -40,6 +40,14 @@ The text stands as given until decided.
 | 0043_a2 | über welches | darüber welches | a stroke through "ob dar" seems to take the first letters of "darüber" |
 | 0044_a2 | Freih[rn?] v Altenstein | Freih. | the raised ending |
 | 0049_a2 | [Stz.?] / [Wd?] / [eventuell?] / [Jnb.?] | not read for certain | office notes in the margin; the last is a pencil note, also on 0043 |
+| 0025_a2 | catchword [vge?]; office marks m [Rlg?], [Bln?] ed., [Stg.?], [Hest?], d 25 [?]; pencil number [23?] | catchword and margin | |
+| 0026_a1 | [lz'ten?] (inserted above struck words; the sentence there does not run cleanly); margin word [u'trz.?] with no sign into the text | line 1, margin | |
+| 0026_a2 | [Erkanntniße?] (a or e) | line 23 | |
+| 0027_a1 | [bei?] welcher (a long stroke may delete bei); [von?] stands unstruck above a struck line but the sentence reads without it; an[getasteten?] written over a struck phrase | lines 5, 9, 11 | |
+| 0027_a2 | [gleichendes?] (glei written above a part-struck word) | line 9 | |
+| 0033_a2 | [darinen?]; paraphs [Rlch?], [IB?], d 10 [?] | line 10, margin | |
+| 0034_a1 | [worden?] after vorgelegt is inked over and may be struck | line 8 | |
+| 0034_a2 | [frag.?] inserted after Forderung; [g…?] a blotted word after Warschau, possibly struck | lines 7, 21 | |
 | 0036_a2 | [Verlaufes?] | Verlaufes | written small over the struck "Ganges" |
 | 0036_a2 | fiat [Adjung.?] [wp?]. dr | fiat A… jung. | the office note in the margin |
 | 0036_a2, 0037_a2 | (red crayon brackets) | | they enclose the passage that the copyist is told on 0039_a2 to insert into the letter to Altenstein; the draft does not write it out again |

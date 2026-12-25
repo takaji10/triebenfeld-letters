@@ -21,8 +21,8 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## III. HA MdA, III. Nr. 12368 - new holding (2026-12-23)
 
-- [ ] **Nr. 12368: say when to go on with the draft pages** (`t1015-nr12368-integrity`, task). Twenty-four of the 39 draft pages (the ministry's letters of 5 and 23 December 1835, 19
-      January and 4 May 1836) are transcribed. Claude goes on, a few pages at a time,
+- [ ] **Nr. 12368: say when to go on with the draft pages** (`t1015-nr12368-integrity`, task). Thirty-three of the 39 draft pages (the ministry's letters of October and December 1835,
+      19 January and 4 May 1836) are transcribed. Claude goes on, a few pages at a time,
       each time at your word; the spot sheet of the doubtful readings is still to be
       made. Say "continue Nr. 12368"; the steps are in docs/NR12368_PLAN.md.
 

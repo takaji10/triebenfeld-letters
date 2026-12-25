@@ -7490,3 +7490,7 @@ checks the English spellings.
   instruction as written and do not write the passage out a second time (batch D3).
 - Long diagonal strokes across several lines delete them when the sentence reads on without them
   (0036_a1); read the sentence both ways before choosing. One reader of the two kept the struck text.
+- An agent's search of its own session transcript with `grep -o` and long bounded repeats ran over 15 minutes
+  and had to be stopped: a reader's brief is rebuilt from `intake/DRAFT_BRIEF.md`, not dug out of a
+  transcript. Readers share the scratchpad, so tell each to use file names with its own prefix (batch D4:
+  one reader's crop came back showing another's page).
