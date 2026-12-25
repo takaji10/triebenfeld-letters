@@ -1015,3 +1015,9 @@ Names batch 3 (24 rows, letters 136 to 198): "Tausendtstük[?]" (158, not "Tause
 Names batch 4 (24 rows, letters 200 to 227): "Lincks um" (226: "links um", about-turn, was read as a name
 "Lincksum"; the English already had it right) and "Pukarsky" (227, the first letter now read); nine names marked
 `[?]` (Brufurt, Poninskischen, Haien, Radzinski, Wittow, Schmid, Gumperts, Künsel, Gollawice); the rest stand.
+Names batch 5 (24 rows, letters 232 to 277): no reading changed; "Schläfen[?]" (232), "Ostroszew[?]" (266,
+the first letters written over) and "Fullenbaum[?]" (270) marked; the rest stand.
+Names batch 6 (16 rows, letters 279 to 303), the last of the names: "J Bisenti" (294), "Sub praefecten"
+(297, the sub-prefect, no doubt left), "Jeannert" (303, not "Feannert"); "Konin[?]" (299, not "Posen": Claude's
+reading of a short word on the scan, which both readers took for "Bonn"); "General Y[?]", "Draeger[?]",
+"Prubrechtschen[?]" and "Glaßer[?]" marked; the rest stand. All 136 doubtful names have now been read.
