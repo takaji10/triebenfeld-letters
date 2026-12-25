@@ -7371,6 +7371,21 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
 - **"Anweisung" blocks a page until it is confirmed** (it is easily misread as "Abweisung"): look at the word on
   the scan, then put it under `flagged:` in the letter's `doc<N>.yml`.
 
+## Scan check of Oe 1 Bü 9454, letters 280 to 289 (2026-12-25)
+
+- **Write a batch's corrections as a plain table** (`line|old|new`), with `s` for the long s: `rows_281.py` matches either
+  letter and keeps the page's own. The old lists failed on every ſ/s slip.
+- **Check a column of figures by adding it up.** 285's 467,114 was 461,714: the sum of its own parts and the total two lines
+  below both said so.
+- **A name read once can be a common word**: "Caropin" was "Energie", "Liende" "kommende", "Meinand" "Niemand", "Rohr"
+  "Pohl:". Try the sentence before the register.
+- **A corrected neighbour can overturn an identification.** With "Loar" read as "Louis", the Eugen beside him is one of the
+  King of Württemberg's brothers, not Napoleon's stepson.
+- A text that other files quote by its first words (`margin_notes.yml`, `first:`) must be corrected there too, and
+  `english_corrections.yml` where a rule quotes the old English. `check_en.py` (scratch) shows such rules without a rebuild.
+- `names_after_check.py` and `names_without_entry.py` read built data: after a batch without a rebuild they
+  show the old text, so they are run again after the next one.
+
 ## The names step of a scan check (2026-12-25)
 
 - **Comparing the index before and after shows who was lost, not who is new.** For letters 213 to 279 that

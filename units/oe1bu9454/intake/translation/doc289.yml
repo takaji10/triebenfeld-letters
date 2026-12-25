@@ -1,9 +1,8 @@
-# Oe 1 Bü 9454, letter 289: the English, revised in the working session on 2026-10-07 to follow the text as
-# corrected against the archive's new scans (intake/scripts/rescan_245_289.py). The published English of the
-# paid run is the basis; it is changed where the German changed. Written to the cache by write_cache.py.
+# Oe 1 Bü 9454, letter 289: the English, corrected in the working session on 2026-12-25 where the
+# scan check changed the German.
 pages:
 - page: 1
-  confidence: high
+  confidence: medium
   marker_count: 0
   en: |-
     289
@@ -27,11 +26,13 @@ pages:
     In the first case I should most humbly beg that, if His Majesty will pay the debt and acknowledge Himself as principal debtor thereto, a most high command be given "that the Cosmar administration be at once lifted, and that all moneys be deposited by him"
 
     5 May 1815.
+  names: []
+  numbers: []
 - page: 2
-  confidence: high
+  confidence: medium
   marker_count: 0
   en: |-
-    In the second case, however, I should most obediently beg that His Majesty would at once disclaim the whole matter in accordance with His word first given, which must surely ever remain sacred, whereupon I might then hope with confidence to conclude the settlement. My client does indeed lose in the latter case. But he does not wish to know his monarch angered, for 426/m Rthl is a considerable sum which His Majesty will preserve, and therefore the Prince counts upon it that His Majesty may be pleased most graciously to command that the sum for which the composition with the Courland heirs shall be made be advanced, which however according to the appended plan can within a few years certainly, especially if the
+    In the second case, however, I should most obediently beg that His Majesty would at once disclaim the whole matter in accordance with His word first given, which must surely ever remain sacred, whereupon I might then hope with confidence to conclude the settlement. My client does indeed lose in the latter case. But he does not wish to know his monarch angered, for 426/m Rthl is a considerable sum which His Majesty will preserve, and therefore the Prince counts upon it that His Majesty may be pleased most graciously to command that only the sum for which the composition with the Courland heirs shall be made be advanced, which however according to the appended plan can within a few years certainly, especially if the
 
     estates are at once taken
 
@@ -45,10 +46,12 @@ pages:
 
     It is with the greatest veneration that I remain Your Right Honourable's
 
-    Vienna, the 5th of May 1815
-
     most entirely obedient
 
-    v Triebenfeld
+    von Triebenfeld
+
+    Vienna, the 5th of May 1815
 
     to the Cabinet Councillor Albrecht
+  names: []
+  numbers: []

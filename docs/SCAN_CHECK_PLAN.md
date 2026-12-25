@@ -66,7 +66,7 @@ Free: the readers are part of the session; no paid model run.
 | Kalisz Gr.425 | 2026-12-01 | 3 corrections; 1 question | 2026-12-02 |
 | Konin Gr.136 (leaves 121v, 122) | 2026-12-01 | a skipped line and word, 6 more; 5 questions | 2026-12-02 |
 | Nr. 12765 (all but doc. 10, done 2026-12-01) | 2026-12-02, Claude and two readers | 120 corrections; 6 questions (t956) | 2026-12-02 |
-| Oe 1 Bü 9454, letters 1 to 279 (and 296) | 2026-12-23/25 | see the holding's notes.md; 280 to 303 open (to-do t1016) | 2026-12-25 |
+| Oe 1 Bü 9454, letters 1 to 289 (and 296) | 2026-12-23/25 | see the holding's notes.md; 290 to 303 open (to-do t1016) | 2026-12-25 |
 | Nr. 3709 | 2026-12-02, Claude and two readers (docs 1-3 read again) | 30 corrections; 2 questions (t956) | 2026-12-02 |
 
 The spot sheet for groups 1 and 2 (t955, t956; 24 rows across six holdings, each with a crop): built
@@ -158,7 +158,8 @@ already and then only half done). After the English of a batch:
    that no document has any more.
 3. The summaries in **both** languages, against the list of what changed in substance.
 
-**Resuming Oe 1 Bü 9454** (paused 2026-12-25 after letter 279). The helper scripts are in
+**Resuming Oe 1 Bü 9454** (paused 2026-12-25 after letter 289; **the rebuild and the full check for 280 to 289 are still to be run**,
+then `names_after_check.py oe1bu9454 280 289 62422e618`). The helper scripts are in
 `scratch/scan_check/large/u9454/` (not in the repository, on the editor's PC): `wave.py` cuts the bands
 for a batch, `brief_a.md` and `brief_b.md` are the readers' briefs, `apply.py` applies a list of line
 corrections (all or nothing), `show_en.py` and `en_common.py` do the English, `restore.py` restores held

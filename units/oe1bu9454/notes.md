@@ -893,6 +893,49 @@ For a spot sheet:
 - 277: "ſizt, und bey Hofe"; "d[ie]ser Unterstützung"; "Europeis"; "Märte"; "Masse[na]" (the edge of the leaf); "Molis".
 - 279: "eingewebt"; "Grenoble und" (inserted above the line).
 
+## Scan check, letters 280 to 289 (2026-12-25)
+
+One batch, ten documents, 26 pages. Two readers a page, Claude settled each difference on the image; 394
+corrections, with the English and the English summary of 282. The German summaries were read against the corrected
+text and needed no change. **The site has not been rebuilt since** (the editor's word: another batch follows).
+
+What changed in substance: 280, the outlaw Napoleon (not: the respected one) hastens to Paris; the great ones amuse
+themselves. 281, without a settlement Triebenfeld goes round the matter "like the cat round the hot porridge"; the
+Prince would come out of his debts and have enough to live on; it is settled (not: not settled) that he gets other
+estates if Trąbczyn is lost. 282, the Chancellor was told that the women would settle for 162,000 Rthl.; the
+Prince will be 300,000 the poorer one day if they do not; the drummer and Wawrzyn are to have a passport and travelling
+money; Glenck will procure 200,000 Rthl. 284, the Prince will never get Trąbczyn, Kamionna and Kolno back; the interest
+on the Broniewski money runs for 11 years from 1804/5 (not 15); Marshal Ney (not "Rey") has gone over to Napoleon; the
+King of Württemberg threatens Heinrich and Louis (not "Loar"). 285, the total with Kamionna is 461,714 Rthl. (not
+467,114), and the 4,164 Rthl. are to be reimbursed to the Prince (no "Z[?]erobowski"). 286, the
+estates had fallen to the Treasury; interest is on 61,000 Rthl. (not 65,000); Meyer Bernhard lent the money; the Prince had
+12,100 Rthl. a year from Trąbczyn; Napoleon will be in closer touch with Murat. 287, the letter of the upright Hahn
+is meant (not "the two Hahns"); the citizens of Vienna stopped the Emperor and the Viceroy; the King of Württemberg showed
+energy ("Caropin" was no name); more than 80,000 Prussians (not 8,000) already stand on the Rhine; Bavaria sends 40,000;
+the Polish affairs stick fast (not "Rohr"). 288, Otto's valuation includes Szetlewek, and the debts to be deducted are
+76,000 Rthl. (not 760,000); Blomberg's estimate was made with the councillor of war Zur Hollen and is to be the standard;
+else the estates are taken from "the Donna", by whom Triebenfeld must mean Prusimski's daughter.
+
+The page writes Trapczin or Trzpeziner, Prusiemski, Lignowski, Pourtalles and Staegemann; the transcription
+keeps the forms it uses throughout. In 285 "Culmschen" and "Culmische Güter" look on the page rather like "Cutmischen"; letter
+284 calls the estates pledged to Meyer Bernhard "Cujawisch".
+
+For a spot sheet:
+
+- 281: "nur jedem"; "den Einste König von Italien". 282: "die Rader"; "13 Millionen" (12?); "Oppurg"; "was ich schon"
+  (the word before "im Geiste" is inked over).
+- 284: "Genoreugen Herrn"; "arg in Gerinde"; "Ihr gehorsamster"; "Siéye" (Triebenfeld's Minister of the Interior; perhaps
+  Sieyès); "die Paten".
+- 285: "Haupt Staats Casse"; "Culmschen", "Culmische".
+- 286: "dem Cosmar gelosen"; the words above the line "erstattet vorstehende 98/m"; "reine und osten".
+- 287: "kommende Bitten"; "auf der Bahn"; "f H und M H" (not expanded); "130000" for Italy (120000?). 288: "internen
+  Versprechungen"; the name read Trąbczyn (last line of page 1).
+- 289: "nur die Summa"; "Chursch. Erben".
+
+Names: entries for Marshal Ney (284, 286) and the servant Wawrzyn (281, 282). "Der Sohn des Eugens" (284) was indexed
+as Eugène de Beauharnais; the letter means the King of Württemberg's brother, and the hit is taken out. Newly read names in one
+letter only: Zur Hollen (288); Louis and Heinrich of Württemberg (284).
+
 ## Names, quotations and German summaries after the scan check (2026-12-25)
 
 Letters 213 to 279 compared with the register, the pages that quote them and the German summaries; the list is in

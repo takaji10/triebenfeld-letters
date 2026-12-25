@@ -42,13 +42,13 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
 
 ## The holdings (found 2026-12-01)
 
-- [ ] **Finish the scan check of Oe 1 Bü 9454 (letters 280 to 303)** (`t1016-oe1bu9454-scan-check-rest`, claude). Paused after four more batches on 2026-12-25. The transcription of Triebenfeld's letters
-      to Prince Hohenlohe-Ingelfingen has been compared with the scans up to letter 279,
-      with the English corrected to match; letters 1 to 212 are published, 213 to 279
+- [ ] **Finish the scan check of Oe 1 Bü 9454 (letters 290 to 303)** (`t1016-oe1bu9454-scan-check-rest`, claude). Paused after five more batches on 2026-12-25. The transcription of Triebenfeld's letters
+      to Prince Hohenlohe-Ingelfingen has been compared with the scans up to letter 289,
+      with the English corrected to match; letters 1 to 212 are published, 213 to 289
       are not yet. Say "continue the scan check of 9454" to resume.
-      - Read letters 280 to 303 against the scans and correct the transcription, English and summaries; letter 296 is already done
+      - Read letters 290 to 303 against the scans and correct the transcription, English and summaries; letter 296 is already done
       - Build one spot sheet of the doubtful readings listed in the holding's notes.md, including the date of letter 202 (you read 20 August, two readers read 30)
-      - Publish letters 213 to 279, when you say so: their corrections are only on your computer
+      - Publish letters 213 to 289, when you say so: their corrections are only on your computer
       Concerns: [Oe 1 Bü 9454](/sources/oe1bu9454/)
 
 - [ ] **Check the transcriptions never compared with their scans, group by group** (`t954-check-against-scans`, claude). Claude's work, begun 2026-12-01 at your word: the transcriptions that were never
@@ -63,7 +63,7 @@ identifications stay in [NEEDS_CONFIRMATION.md](NEEDS_CONFIRMATION.md).
       - Group 2 (read 2026-12-02; questions in t956): Nr. 12765, the rest of the file (24 documents, 47 pages; 34 marks of doubt, 47 "uncertain" in the English), and Nr. 3709 (10 documents, 19 pages; 14 marks of doubt)
       - Group 3 (read 2026-12-02; questions in t957): Poznań Gr.1181 (14 pages, 141 marks of doubt); its 61 open rows are prepared for the Latin audit
       - Group 4, one holding at a time (the editor, 2026-12-03): Oe 1 U 199 (15 pages; read 2026-12-03, questions in t959) Nr. 3705 (17; read 2026-12-03, nothing left to ask) 53/71/0/-/57 (21; read 2026-12-03, questions in t962) and Nr. 3570 (22, of which 12 never transcribed; read 2026-12-04, questions in t963): group 4 done The readings of 2026-12-02 for this group, written after a usage-limit break, are set aside unused
-      - Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not begun) and Oe 1 Bü 9454 (870; checked to letter 279, the rest in t1016)
+      - Large, each a project of its own: Oe 1 Bü 14525 (done 2026-12-23), Oe 1 Bü 14526 (287 pages, not begun) and Oe 1 Bü 9454 (870; checked to letter 289, the rest in t1016)
       Concerns: [53/968/0/-/545](/sources/app539680545/), [53/4/0/-/62](/sources/app534062/), [Kalisz Gr.414](/sources/app53150kaliszgr414/), [Kalisz Gr.425](/sources/app53150kaliszgr425/), [Konin Gr.136](/sources/app53170koningr136/), [Nr. 12765](/sources/iiihamdaiiinr12765/), [Nr. 3709](/sources/ihagrrep7cnr3709/), [Poznań Gr.1181](/sources/app5320pozgr1181/), [53/71/0/-/57](/sources/app5371057/), [Nr. 3570](/sources/ihagrrep7cnr3570/), [Nr. 3705](/sources/ihagrrep7cnr3705/), [Oe 1 U 199](/sources/oe1u199/)
 
 - [ ] **Check whether the other "Ruthen" (rods) in the documents are square rods** (`t961-rods-or-square-rods`, claude). In Nr. 3705 an area of land given as "3338 Morgen 14 R[ute]" turned out, on the scan, to
