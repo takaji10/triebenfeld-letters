@@ -288,6 +288,28 @@
    "doc_line": 79
   },
   {
+   "entity": "dolffs",
+   "display": "von Dolffs",
+   "kind": "person",
+   "surface": "Dolfschen",
+   "page": 4,
+   "page_id": "0215_a",
+   "scan": "Oe_1_Bu_9454_0215_a-L103_04.jpg",
+   "line": 8166,
+   "doc_line": 81
+  },
+  {
+   "entity": "treskow",
+   "display": "Treskow",
+   "kind": "person",
+   "surface": "Treskow",
+   "page": 4,
+   "page_id": "0215_a",
+   "scan": "Oe_1_Bu_9454_0215_a-L103_04.jpg",
+   "line": 8166,
+   "doc_line": 81
+  },
+  {
    "entity": "ruechel",
    "display": "General Rüchel",
    "kind": "person",
@@ -539,15 +561,15 @@
    "page": 4
   },
   {
-   "entity": "",
-   "display": "Dolf",
+   "entity": "dolffs",
+   "display": "von Dolffs",
    "kind": "person",
    "surface_de": "Dolfschen",
    "surface_en": "Dolf",
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "treskow",
    "display": "Treskow",
    "kind": "person",
    "surface_de": "Treskow",

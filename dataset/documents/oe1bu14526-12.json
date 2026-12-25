@@ -337,6 +337,17 @@
    "doc_line": 6
   },
   {
+   "entity": "kammer",
+   "display": "George Friedrich Kammer",
+   "kind": "person",
+   "surface": "Kammer",
+   "page": 1,
+   "page_id": "0072_b",
+   "scan": "Oe_1_Bu_14526_0072_b-L12_01.jpg",
+   "line": 3769,
+   "doc_line": 20
+  },
+  {
    "entity": "sommer",
    "display": "Sommer",
    "kind": "person",
@@ -359,6 +370,17 @@
    "doc_line": 412
   },
   {
+   "entity": "kammer",
+   "display": "George Friedrich Kammer",
+   "kind": "person",
+   "surface": "Kammer",
+   "page": 11,
+   "page_id": "0077_a2",
+   "scan": "Oe_1_Bu_14526_0077_a2-L12_11.jpg",
+   "line": 4174,
+   "doc_line": 415
+  },
+  {
    "entity": "schenck",
    "display": "Schenck",
    "kind": "person",
@@ -368,6 +390,17 @@
    "scan": "Oe_1_Bu_14526_0077_a2-L12_11.jpg",
    "line": 4176,
    "doc_line": 417
+  },
+  {
+   "entity": "brauer",
+   "display": "Brauer",
+   "kind": "person",
+   "surface": "Brauer",
+   "page": 11,
+   "page_id": "0077_a2",
+   "scan": "Oe_1_Bu_14526_0077_a2-L12_11.jpg",
+   "line": 4177,
+   "doc_line": 418
   }
  ],
  "mentions_english": [
@@ -396,7 +429,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "kammer",
    "display": "George Friedrich Kammer",
    "kind": "person",
    "surface_de": "George Friedrich Kammer",
@@ -436,7 +469,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "kammer",
    "display": "George Friedrich Kammer",
    "kind": "person",
    "surface_de": "George Friedrich Kammer",
@@ -444,8 +477,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Kammer",
+   "entity": "kammer",
+   "display": "George Friedrich Kammer",
    "kind": "person",
    "surface_de": "Kammer",
    "surface_en": "Kammer",
@@ -532,7 +565,7 @@
    "page": 11
   },
   {
-   "entity": "",
+   "entity": "kammer",
    "display": "George Friedrich Kammer",
    "kind": "person",
    "surface_de": "George Friedrich Kammer",
@@ -548,7 +581,7 @@
    "page": 11
   },
   {
-   "entity": "",
+   "entity": "brauer",
    "display": "Brauer",
    "kind": "person",
    "surface_de": "Brauer",

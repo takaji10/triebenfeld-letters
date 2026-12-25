@@ -11,12 +11,21 @@ repository; they are on the working machine.
 
 ## People in Oe 1 Bü 9454 after the scan check (2026-12-25)
 
-- **Göschel**: "der Geheime Rath Goesch" (letter 242) and "Geh. Rath Goerch", who drew up the petition for the
-  whole House of Hohenlohe (letter 247), are taken for Privy Councillor Göschel, who acts for the House at
-  Vienna in letters 249 to 279. Claude's identification (t1018).
+- **Göschel**: settled (the editor, 2026-12-25: "Yes, let's assume"): "der Geheime Rath Goesch" (letter 242) and "Geh.
+  Rath Goerch" (letter 247) are taken for Göschel.
 - **Hahn**: the "A. Hahn" of 1805 and 1806 and the "Hoffrath Hahn" of 1809 to 1815 are taken for one man. Letter
   287 speaks of a letter of "the two Hahns"; the second is not known.
 - **"Wessling"** (letter 249) is perhaps Wessenberg, the Austrian envoy; nothing is claimed.
+- **Entries added 2026-12-25 whose documents may name two men.** Claude took each for one person, and the entry says so
+  only where the doubt matters to a reader. Künzel: the criminal councillor at Poznań of 1797 and the justice councillor
+  of 1810 and 1812. Kramplitz: Prusimski's attorney of 1795 and the man beside Glenck in 1806. Ebersbach: the "Hofrat" of
+  letter 117 and the notary at Wrocław. Seelmann: letters 74a and 134. Grattenauer: the witness of 1805 and the Prince's
+  man of business.
+- **Kept apart, because nothing shows they are the same**: "Krieges Rath zur Höllen" (letter 172) and von Hellen;
+  Noerlich (Oe 1 Bü 14526, document 17) and Nerlech (letter 303) from Nerlich; the "H. v. Braun" of letter 272 from Braun;
+  Woyda (letter 198) from Woyde; the "Pr August" of letter 21, who may be the Prince's son or Prince August of Prussia;
+  Reck under Oe 1 Bü 199, who may be the minister or the official at Kalisz; the "former King of Italy" of letter 281,
+  who may be Eugène de Beauharnais.
 
 ## Where the sources disagree, stage 2 (2026-12-14)
 

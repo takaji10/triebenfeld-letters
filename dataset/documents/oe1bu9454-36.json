@@ -381,6 +381,17 @@
    "doc_line": 256
   },
   {
+   "entity": "wildegans",
+   "display": "von Wildegans",
+   "kind": "person",
+   "surface": "Wildeganes",
+   "page": 8,
+   "page_id": "0069_a",
+   "scan": "Oe_1_Bu_9454_0069_a-L36_08.jpg",
+   "line": 2815,
+   "doc_line": 270
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -562,8 +573,8 @@
    "page": 8
   },
   {
-   "entity": "",
-   "display": "Wildegans",
+   "entity": "wildegans",
+   "display": "von Wildegans",
    "kind": "person",
    "surface_de": "Wildeganes",
    "surface_en": "Wildegans",

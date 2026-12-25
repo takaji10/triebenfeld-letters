@@ -106,6 +106,28 @@
  ],
  "mentions": [
   {
+   "entity": "girard",
+   "display": "Girard",
+   "kind": "person",
+   "surface": "Girard",
+   "page": 1,
+   "page_id": "0303_a",
+   "scan": "Oe_1_Bu_9454_0303_a-L160_01.jpg",
+   "line": 11366,
+   "doc_line": 19
+  },
+  {
+   "entity": "seebald",
+   "display": "Seebald",
+   "kind": "person",
+   "surface": "Seebald",
+   "page": 2,
+   "page_id": "0304_a1",
+   "scan": "Oe_1_Bu_9454_0304_a1-L160_02.jpg",
+   "line": 11371,
+   "doc_line": 23
+  },
+  {
    "entity": "eysenhardt",
    "display": "Eysenhardt",
    "kind": "person",
@@ -162,7 +184,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "girard",
    "display": "Girard",
    "kind": "person",
    "surface_de": "Girard",
@@ -178,7 +200,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "seebald",
    "display": "Seebald",
    "kind": "person",
    "surface_de": "Seebald",

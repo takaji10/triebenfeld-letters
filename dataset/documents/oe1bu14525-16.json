@@ -172,6 +172,17 @@
    "doc_line": 1
   },
   {
+   "entity": "beyer",
+   "display": "Beyer",
+   "kind": "person",
+   "surface": "Beyer",
+   "page": 1,
+   "page_id": "0063_a2",
+   "scan": "Oe_1_Bu_14525_0063_a2-L16_01.jpg",
+   "line": 1883,
+   "doc_line": 6
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -227,6 +238,17 @@
    "doc_line": 39
   },
   {
+   "entity": "goetz-posen",
+   "display": "von Götz",
+   "kind": "person",
+   "surface": "Götz",
+   "page": 3,
+   "page_id": "0064_a2",
+   "scan": "Oe_1_Bu_14525_0064_a2-L16_03.jpg",
+   "line": 1941,
+   "doc_line": 62
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -247,6 +269,28 @@
    "scan": "Oe_1_Bu_14525_0065_a1-L16_04.jpg",
    "line": 1958,
    "doc_line": 78
+  },
+  {
+   "entity": "fest",
+   "display": "Fest",
+   "kind": "person",
+   "surface": "Fest",
+   "page": 4,
+   "page_id": "0065_a1",
+   "scan": "Oe_1_Bu_14525_0065_a1-L16_04.jpg",
+   "line": 1963,
+   "doc_line": 83
+  },
+  {
+   "entity": "john",
+   "display": "John",
+   "kind": "person",
+   "surface": "John.",
+   "page": 4,
+   "page_id": "0065_a1",
+   "scan": "Oe_1_Bu_14525_0065_a1-L16_04.jpg",
+   "line": 1965,
+   "doc_line": 85
   }
  ],
  "mentions_english": [
@@ -275,7 +319,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "beyer",
    "display": "Beyer",
    "kind": "person",
    "surface_de": "Beyer",
@@ -443,8 +487,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Götz",
+   "entity": "goetz-posen",
+   "display": "von Götz",
    "kind": "person",
    "surface_de": "Götz",
    "surface_en": "Götz",
@@ -507,7 +551,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "fest",
    "display": "Fest",
    "kind": "person",
    "surface_de": "Fest",
@@ -515,7 +559,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "john",
    "display": "John",
    "kind": "person",
    "surface_de": "John",

@@ -170,6 +170,17 @@
  ],
  "mentions": [
   {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 1,
+   "page_id": "0130_a",
+   "scan": "Oe_1_Bu_9454_0130_a-L67_01.jpg",
+   "line": 5260,
+   "doc_line": 7
+  },
+  {
    "entity": "honrichs",
    "display": "Honrichs",
    "kind": "person",
@@ -565,7 +576,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "coste",
    "display": "Coste",
    "kind": "person",
    "surface_de": "Coste",

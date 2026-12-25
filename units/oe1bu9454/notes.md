@@ -216,6 +216,8 @@ new text is wrong. Ten such were corrected on 2026-09-27; the editor confirmed B
   Magdeburg matches only "zu/nach/von/in/bis Magdeburg": the deeds' "Hufe Magdeburg" is
   a measure. The one-off names still without an entry are listed in
   review/oe1bu9454/names_without_entry.md; the register of creditors (303) is not indexed.
+  On 2026-12-25 the editor ruled that whoever is named in more than one document gets an entry; the names that
+  stand in one document only are found by the search on the People page.
 - Watch-list: Hawich (editor, 2026-09-28). The transcriber misreads this name often -
   Habisch, Habich, Habik, Habick (letters 31, 302), Hawick (198). All now read Hawich;
   the forms are variants of his entry in reference/people.yml. Check any new H-a-?-i-?

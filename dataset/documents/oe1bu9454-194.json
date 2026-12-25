@@ -108,6 +108,17 @@
  ],
  "mentions": [
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "König von Sachsen",
+   "page": 1,
+   "page_id": "0370_a2",
+   "scan": "Oe_1_Bu_9454_0370_a2-L194_01.jpg",
+   "line": 14046,
+   "doc_line": 15
+  },
+  {
    "entity": "hecker",
    "display": "Hecker",
    "kind": "person",

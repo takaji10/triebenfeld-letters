@@ -333,6 +333,28 @@
    "doc_line": 131
   },
   {
+   "entity": "schlegel",
+   "display": "Schlegel",
+   "kind": "person",
+   "surface": "Schlegel",
+   "page": 7,
+   "page_id": "0005_a2",
+   "scan": "Oe_1_Bu_14525_0005_a2-L1_07.jpg",
+   "line": 165,
+   "doc_line": 140
+  },
+  {
+   "entity": "reck-kalisz",
+   "display": "Reck",
+   "kind": "person",
+   "surface": "Reck",
+   "page": 8,
+   "page_id": "0006_a1",
+   "scan": "Oe_1_Bu_14525_0006_a1-L1_08.jpg",
+   "line": 174,
+   "doc_line": 148
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -342,6 +364,28 @@
    "scan": "Oe_1_Bu_14525_0006_a1-L1_08.jpg",
    "line": 177,
    "doc_line": 151
+  },
+  {
+   "entity": "beda",
+   "display": "Beda",
+   "kind": "person",
+   "surface": "Beda",
+   "page": 8,
+   "page_id": "0006_a1",
+   "scan": "Oe_1_Bu_14525_0006_a1-L1_08.jpg",
+   "line": 183,
+   "doc_line": 157
+  },
+  {
+   "entity": "schleyer",
+   "display": "Schleyer",
+   "kind": "person",
+   "surface": "Schleyer",
+   "page": 8,
+   "page_id": "0006_a1",
+   "scan": "Oe_1_Bu_14525_0006_a1-L1_08.jpg",
+   "line": 185,
+   "doc_line": 159
   }
  ],
  "mentions_english": [
@@ -682,7 +726,7 @@
    "page": 7
   },
   {
-   "entity": "",
+   "entity": "schlegel",
    "display": "Schlegel",
    "kind": "person",
    "surface_de": "Schlegel",
@@ -698,7 +742,7 @@
    "page": 8
   },
   {
-   "entity": "",
+   "entity": "reck-kalisz",
    "display": "Reck",
    "kind": "person",
    "surface_de": "Reck",
@@ -738,7 +782,7 @@
    "page": 8
   },
   {
-   "entity": "",
+   "entity": "beda",
    "display": "Beda",
    "kind": "person",
    "surface_de": "Beda",

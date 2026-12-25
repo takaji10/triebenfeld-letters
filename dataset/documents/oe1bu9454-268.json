@@ -212,10 +212,32 @@
    "doc_line": 16
   },
   {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Würtemberg",
+   "page": 1,
+   "page_id": "0487_a2",
+   "scan": "Oe_1_Bu_9454_0487_a2-L268_01.jpg",
+   "line": 19047,
+   "doc_line": 26
+  },
+  {
    "entity": "gaertner",
    "display": "Gärtner (Geh. Rath)",
    "kind": "person",
    "surface": "Gärtner",
+   "page": 2,
+   "page_id": "0488_a1",
+   "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
+   "line": 19052,
+   "doc_line": 30
+  },
+  {
+   "entity": "koenig-bayern",
+   "display": "Maximilian I. Joseph, König von Bayern",
+   "kind": "person",
+   "surface": "König von Baieren",
    "page": 2,
    "page_id": "0488_a1",
    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
@@ -287,6 +309,17 @@
    "scan": "Oe_1_Bu_9454_0488_a1-L268_02.jpg",
    "line": 19080,
    "doc_line": 58
+  },
+  {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Wurtemberg",
+   "page": 3,
+   "page_id": "0488_a2",
+   "scan": "Oe_1_Bu_9454_0488_a2-L268_03.jpg",
+   "line": 19091,
+   "doc_line": 68
   },
   {
    "entity": "hardenberg",
@@ -452,8 +485,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "King of Bavaria",
+   "entity": "koenig-bayern",
+   "display": "Maximilian I. Joseph, König von Bayern",
    "kind": "person",
    "surface_de": "König von Baieren",
    "surface_en": "King of Bavaria",
@@ -564,8 +597,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "King of Württemberg",
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
    "kind": "person",
    "surface_de": "König von Wurtemberg",
    "surface_en": "King of Württemberg",

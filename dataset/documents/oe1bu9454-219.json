@@ -124,6 +124,17 @@
    "doc_line": 10
   },
   {
+   "entity": "dierschlag",
+   "display": "Dierschlag",
+   "kind": "person",
+   "surface": "Dierschlag",
+   "page": 1,
+   "page_id": "0411_b",
+   "scan": "Oe_1_Bu_9454_0411_b-L219_01.jpg",
+   "line": 15872,
+   "doc_line": 20
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -193,7 +204,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "dierschlag",
    "display": "Dierschlag",
    "kind": "person",
    "surface_de": "Dierschlag",

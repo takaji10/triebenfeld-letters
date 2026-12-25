@@ -201,6 +201,39 @@
    "doc_line": 23
   },
   {
+   "entity": "tappert",
+   "display": "Tappert",
+   "kind": "person",
+   "surface": "Tappert",
+   "page": 2,
+   "page_id": "0284_a1",
+   "scan": "Oe_1_Bu_9454_0284_a1-L146_02.jpg",
+   "line": 10614,
+   "doc_line": 24
+  },
+  {
+   "entity": "tappert",
+   "display": "Tappert",
+   "kind": "person",
+   "surface": "Tappert",
+   "page": 2,
+   "page_id": "0284_a1",
+   "scan": "Oe_1_Bu_9454_0284_a1-L146_02.jpg",
+   "line": 10615,
+   "doc_line": 25
+  },
+  {
+   "entity": "tappert",
+   "display": "Tappert",
+   "kind": "person",
+   "surface": "Tappert",
+   "page": 2,
+   "page_id": "0284_a1",
+   "scan": "Oe_1_Bu_9454_0284_a1-L146_02.jpg",
+   "line": 10620,
+   "doc_line": 30
+  },
+  {
    "entity": "glenck",
    "display": "Glenck",
    "kind": "person",
@@ -432,7 +465,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "tappert",
    "display": "Tappert",
    "kind": "person",
    "surface_de": "Tappert",

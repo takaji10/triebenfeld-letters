@@ -152,6 +152,17 @@
    "doc_line": 2
   },
   {
+   "entity": "marwitz",
+   "display": "von der Marwitz",
+   "kind": "person",
+   "surface": "Marwitz",
+   "page": 1,
+   "page_id": "0117_b",
+   "scan": "Oe_1_Bu_14525_0117_b-L26_01.jpg",
+   "line": 3370,
+   "doc_line": 11
+  },
+  {
    "entity": "michaelis-christiane",
    "display": "Christiane Dorothea Michaelis",
    "kind": "person",
@@ -172,6 +183,17 @@
    "scan": "Oe_1_Bu_14525_0117_b-L26_01.jpg",
    "line": 3372,
    "doc_line": 13
+  },
+  {
+   "entity": "braunschweig",
+   "display": "von Braunschweig",
+   "kind": "person",
+   "surface": "Braunschweig",
+   "page": 1,
+   "page_id": "0117_b",
+   "scan": "Oe_1_Bu_14525_0117_b-L26_01.jpg",
+   "line": 3383,
+   "doc_line": 24
   },
   {
    "entity": "hohenlohe",
@@ -211,7 +233,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "marwitz",
    "display": "von der Marwitz",
    "kind": "person",
    "surface_de": "von der Marwitz",

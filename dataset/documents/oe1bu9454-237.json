@@ -93,6 +93,17 @@
  ],
  "mentions": [
   {
+   "entity": "koenig-oberamtmann",
+   "display": "König",
+   "kind": "person",
+   "surface": "König",
+   "page": 1,
+   "page_id": "0444_a2",
+   "scan": "Oe_1_Bu_9454_0444_a2-L237_01.jpg",
+   "line": 17287,
+   "doc_line": 5
+  },
+  {
    "entity": "meierowitz",
    "display": "Franz Meierowitz",
    "kind": "person",
@@ -150,7 +161,7 @@
  ],
  "mentions_english": [
   {
-   "entity": "",
+   "entity": "koenig-oberamtmann",
    "display": "König",
    "kind": "person",
    "surface_de": "König",

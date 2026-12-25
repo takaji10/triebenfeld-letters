@@ -435,6 +435,17 @@
    "doc_line": 202
   },
   {
+   "entity": "johnston",
+   "display": "von Johnston",
+   "kind": "person",
+   "surface": "Johnston",
+   "page": 7,
+   "page_id": "0421_a2",
+   "scan": "Oe_1_Bu_9454_0421_a2-L223_07.jpg",
+   "line": 16310,
+   "doc_line": 203
+  },
+  {
    "entity": "sommer",
    "display": "Sommer",
    "kind": "person",
@@ -705,8 +716,8 @@
    "page": 7
   },
   {
-   "entity": "",
-   "display": "Johnston",
+   "entity": "johnston",
+   "display": "von Johnston",
    "kind": "person",
    "surface_de": "Johnston",
    "surface_en": "Johnston",

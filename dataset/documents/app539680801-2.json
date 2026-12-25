@@ -162,6 +162,61 @@
    "scan": "APP_53_968_0_801_0040_a-L2_02.jpg",
    "line": 38,
    "doc_line": 6
+  },
+  {
+   "entity": "koch",
+   "display": "Koch",
+   "kind": "person",
+   "surface": "Koch",
+   "page": 3,
+   "page_id": "0041_a",
+   "scan": "APP_53_968_0_801_0041_a-L2_03.jpg",
+   "line": 49,
+   "doc_line": 16
+  },
+  {
+   "entity": "korn",
+   "display": "Korn",
+   "kind": "person",
+   "surface": "Korn",
+   "page": 3,
+   "page_id": "0041_a",
+   "scan": "APP_53_968_0_801_0041_a-L2_03.jpg",
+   "line": 49,
+   "doc_line": 16
+  },
+  {
+   "entity": "nenickel",
+   "display": "Nenickel",
+   "kind": "person",
+   "surface": "Nenickel",
+   "page": 3,
+   "page_id": "0041_a",
+   "scan": "APP_53_968_0_801_0041_a-L2_03.jpg",
+   "line": 49,
+   "doc_line": 16
+  },
+  {
+   "entity": "schmiedecke",
+   "display": "Schmiedecke",
+   "kind": "person",
+   "surface": "Schmiedecke",
+   "page": 3,
+   "page_id": "0041_a",
+   "scan": "APP_53_968_0_801_0041_a-L2_03.jpg",
+   "line": 49,
+   "doc_line": 16
+  },
+  {
+   "entity": "woyde",
+   "display": "Woyde",
+   "kind": "person",
+   "surface": "Woyde",
+   "page": 3,
+   "page_id": "0041_a",
+   "scan": "APP_53_968_0_801_0041_a-L2_03.jpg",
+   "line": 49,
+   "doc_line": 16
   }
  ],
  "mentions_english": [
@@ -382,7 +437,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "schmiedecke",
    "display": "Schmiedecke",
    "kind": "person",
    "surface_de": "Schmiedecke",
@@ -390,7 +445,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "korn",
    "display": "Korn",
    "kind": "person",
    "surface_de": "Korn",
@@ -398,7 +453,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "koch",
    "display": "Koch",
    "kind": "person",
    "surface_de": "Koch",
@@ -406,7 +461,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "woyde",
    "display": "Woyde",
    "kind": "person",
    "surface_de": "Woyde",
@@ -414,7 +469,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "nenickel",
    "display": "Nenickel",
    "kind": "person",
    "surface_de": "Nenickel",

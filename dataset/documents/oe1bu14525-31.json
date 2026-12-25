@@ -150,6 +150,17 @@
    "doc_line": 13
   },
   {
+   "entity": "meuser",
+   "display": "Meuser",
+   "kind": "person",
+   "surface": "Meuser",
+   "page": 1,
+   "page_id": "0129_b",
+   "scan": "Oe_1_Bu_14525_0129_b-L31_01.jpg",
+   "line": 3616,
+   "doc_line": 21
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -159,6 +170,17 @@
    "scan": "Oe_1_Bu_14525_0129_b-L31_01.jpg",
    "line": 3618,
    "doc_line": 23
+  },
+  {
+   "entity": "schleyer",
+   "display": "Schleyer",
+   "kind": "person",
+   "surface": "Schleyer",
+   "page": 1,
+   "page_id": "0129_b",
+   "scan": "Oe_1_Bu_14525_0129_b-L31_01.jpg",
+   "line": 3621,
+   "doc_line": 26
   }
  ],
  "mentions_english": [
@@ -211,7 +233,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "meuser",
    "display": "Meuser",
    "kind": "person",
    "surface_de": "Meuser",

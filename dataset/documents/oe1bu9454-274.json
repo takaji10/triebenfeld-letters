@@ -123,6 +123,17 @@
  ],
  "mentions": [
   {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Würtemberg",
+   "page": 1,
+   "page_id": "0499_b",
+   "scan": "Oe_1_Bu_9454_0499_b-L274_01.jpg",
+   "line": 19514,
+   "doc_line": 4
+  },
+  {
    "entity": "metternich",
    "display": "Metternich",
    "kind": "person",
@@ -132,6 +143,17 @@
    "scan": "Oe_1_Bu_9454_0499_b-L274_01.jpg",
    "line": 19525,
    "doc_line": 15
+  },
+  {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "K[önig]. v. W[ürtemberg]",
+   "page": 1,
+   "page_id": "0499_b",
+   "scan": "Oe_1_Bu_9454_0499_b-L274_01.jpg",
+   "line": 19527,
+   "doc_line": 17
   },
   {
    "entity": "barbe",
@@ -189,6 +211,17 @@
    "doc_line": 29
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "König von Sachsen",
+   "page": 2,
+   "page_id": "0500_a1",
+   "scan": "Oe_1_Bu_9454_0500_a1-L274_02.jpg",
+   "line": 19542,
+   "doc_line": 31
+  },
+  {
    "entity": "amstetten",
    "display": "Amstetten",
    "kind": "person",
@@ -240,8 +273,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "King of Württemberg",
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
    "kind": "person",
    "surface_de": "K[önig]. v. W[ürtemberg]",
    "surface_en": "King of Württemberg",
@@ -312,8 +345,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "King of Saxony",
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
    "kind": "person",
    "surface_de": "König von Sachsen",
    "surface_en": "King of Saxony",

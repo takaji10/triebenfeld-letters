@@ -170,6 +170,39 @@
    "doc_line": 22
   },
   {
+   "entity": "girard",
+   "display": "Girard",
+   "kind": "person",
+   "surface": "Girard",
+   "page": 2,
+   "page_id": "0301_a1",
+   "scan": "Oe_1_Bu_9454_0301_a1-L158_02.jpg",
+   "line": 11261,
+   "doc_line": 31
+  },
+  {
+   "entity": "haugt",
+   "display": "Haugt",
+   "kind": "person",
+   "surface": "Haukſche",
+   "page": 2,
+   "page_id": "0301_a1",
+   "scan": "Oe_1_Bu_9454_0301_a1-L158_02.jpg",
+   "line": 11261,
+   "doc_line": 31
+  },
+  {
+   "entity": "seebald",
+   "display": "Seebald",
+   "kind": "person",
+   "surface": "Seebald",
+   "page": 2,
+   "page_id": "0301_a1",
+   "scan": "Oe_1_Bu_9454_0301_a1-L158_02.jpg",
+   "line": 11270,
+   "doc_line": 40
+  },
+  {
    "entity": "biron",
    "display": "Prinz Biron",
    "kind": "person",
@@ -297,7 +330,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "girard",
    "display": "Girard",
    "kind": "person",
    "surface_de": "Girard",
@@ -313,7 +346,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "seebald",
    "display": "Seebald",
    "kind": "person",
    "surface_de": "Seebald",

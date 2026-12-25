@@ -162,6 +162,17 @@
    "doc_line": 3
   },
   {
+   "entity": "thiel-kreisrat",
+   "display": "Thiel",
+   "kind": "person",
+   "surface": "Thiele",
+   "page": 1,
+   "page_id": "0144_b",
+   "scan": "Oe_1_Bu_9454_0144_b-L72b_01.jpg",
+   "line": 5770,
+   "doc_line": 4
+  },
+  {
    "entity": "brzechffa",
    "display": "Brzechffa",
    "kind": "person",
@@ -193,6 +204,17 @@
    "scan": "Oe_1_Bu_9454_0144_b-L72b_01.jpg",
    "line": 5780,
    "doc_line": 14
+  },
+  {
+   "entity": "szymanowski",
+   "display": "Szymanowski",
+   "kind": "person",
+   "surface": "Szymanowski",
+   "page": 2,
+   "page_id": "0145_a1",
+   "scan": "Oe_1_Bu_9454_0145_a1-L72b_02.jpg",
+   "line": 5785,
+   "doc_line": 18
   },
   {
    "entity": "brzechffa",
@@ -359,8 +381,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Thiele",
+   "entity": "thiel-kreisrat",
+   "display": "Thiel",
    "kind": "person",
    "surface_de": "Thiele",
    "surface_en": "Thiele",
@@ -407,7 +429,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "szymanowski",
    "display": "Szymanowski",
    "kind": "person",
    "surface_de": "Szymanowski",

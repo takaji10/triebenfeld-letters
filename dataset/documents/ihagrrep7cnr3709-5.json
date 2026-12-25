@@ -146,6 +146,28 @@
    "doc_line": 12
   },
   {
+   "entity": "baumgart",
+   "display": "Baumgart",
+   "kind": "person",
+   "surface": "Baumgart",
+   "page": 1,
+   "page_id": "0012_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+   "line": 268,
+   "doc_line": 33
+  },
+  {
+   "entity": "schroener",
+   "display": "Schroener",
+   "kind": "person",
+   "surface": "Schroener",
+   "page": 1,
+   "page_id": "0012_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0012_a2-L5_01.jpg",
+   "line": 270,
+   "doc_line": 35
+  },
+  {
    "entity": "prusimska",
    "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
    "kind": "person",
@@ -270,7 +292,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "schroener",
    "display": "Schroener",
    "kind": "person",
    "surface_de": "Schroener",

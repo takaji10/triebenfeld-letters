@@ -496,6 +496,17 @@
    "doc_line": 80
   },
   {
+   "entity": "iwanski",
+   "display": "Iwański",
+   "kind": "person",
+   "surface": "Iwanski",
+   "page": 3,
+   "page_id": "0056_a2",
+   "scan": "Oe_1_Bu_9454_0056_a2-L31_03.jpg",
+   "line": 2150,
+   "doc_line": 84
+  },
+  {
    "entity": "przespolewski",
    "display": "Przespolewski",
    "kind": "person",
@@ -604,6 +615,39 @@
    "scan": "Oe_1_Bu_9454_0057_a-L31_04.jpg",
    "line": 2186,
    "doc_line": 119
+  },
+  {
+   "entity": "ephraim",
+   "display": "Ephraim",
+   "kind": "person",
+   "surface": "Ephraimsche",
+   "page": 4,
+   "page_id": "0057_a",
+   "scan": "Oe_1_Bu_9454_0057_a-L31_04.jpg",
+   "line": 2187,
+   "doc_line": 120
+  },
+  {
+   "entity": "ephraim",
+   "display": "Ephraim",
+   "kind": "person",
+   "surface": "Ephraim",
+   "page": 4,
+   "page_id": "0057_a",
+   "scan": "Oe_1_Bu_9454_0057_a-L31_04.jpg",
+   "line": 2188,
+   "doc_line": 121
+  },
+  {
+   "entity": "ephraim",
+   "display": "Ephraim",
+   "kind": "person",
+   "surface": "Ephraim",
+   "page": 4,
+   "page_id": "0057_a",
+   "scan": "Oe_1_Bu_9454_0057_a-L31_04.jpg",
+   "line": 2190,
+   "doc_line": 123
   },
   {
    "entity": "triebenfeld",
@@ -819,8 +863,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Iwanski",
+   "entity": "iwanski",
+   "display": "Iwański",
    "kind": "person",
    "surface_de": "Iwanski",
    "surface_en": "Iwanski",
@@ -939,7 +983,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "ephraim",
    "display": "Ephraim",
    "kind": "person",
    "surface_de": "Ephraimsche",
@@ -947,7 +991,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "ephraim",
    "display": "Ephraim",
    "kind": "person",
    "surface_de": "Ephraim",

@@ -216,6 +216,17 @@
    "doc_line": 44
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "König von Sachß",
+   "page": 2,
+   "page_id": "0396_a1",
+   "scan": "Oe_1_Bu_9454_0396_a1-L212_02.jpg",
+   "line": 15035,
+   "doc_line": 47
+  },
+  {
    "entity": "napoleon",
    "display": "Napoleon",
    "kind": "person",

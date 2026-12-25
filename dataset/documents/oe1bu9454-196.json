@@ -268,6 +268,17 @@
    "doc_line": 59
   },
   {
+   "entity": "goldstuecker",
+   "display": "Goldstücker",
+   "kind": "person",
+   "surface": "Goldstücker",
+   "page": 3,
+   "page_id": "0373_a2",
+   "scan": "Oe_1_Bu_9454_0373_a2-L196_03.jpg",
+   "line": 14193,
+   "doc_line": 59
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -484,7 +495,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "goldstuecker",
    "display": "Goldstücker",
    "kind": "person",
    "surface_de": "Goldstücker",

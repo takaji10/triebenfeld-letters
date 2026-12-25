@@ -272,6 +272,17 @@
    "doc_line": 46
   },
   {
+   "entity": "mann-postdirektor",
+   "display": "Mann",
+   "kind": "person",
+   "surface": "Mann",
+   "page": 3,
+   "page_id": "0469_a2",
+   "scan": "Oe_1_Bu_9454_0469_a2-L254_03.jpg",
+   "line": 18229,
+   "doc_line": 61
+  },
+  {
    "entity": "pourtales",
    "display": "Pourtalès (Pourtales)",
    "kind": "person",
@@ -412,7 +423,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "mann-postdirektor",
    "display": "Mann",
    "kind": "person",
    "surface_de": "Mann",

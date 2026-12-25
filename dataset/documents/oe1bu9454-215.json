@@ -702,6 +702,17 @@
    "doc_line": 152
   },
   {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schlieffen",
+   "page": 5,
+   "page_id": "0403_a2",
+   "scan": "Oe_1_Bu_9454_0403_a2-L215_05.jpg",
+   "line": 15467,
+   "doc_line": 155
+  },
+  {
    "entity": "meierowitz",
    "display": "Franz Meierowitz",
    "kind": "person",
@@ -733,6 +744,50 @@
    "scan": "Oe_1_Bu_9454_0403_a2-L215_05.jpg",
    "line": 15474,
    "doc_line": 162
+  },
+  {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schlieffen",
+   "page": 5,
+   "page_id": "0403_a2",
+   "scan": "Oe_1_Bu_9454_0403_a2-L215_05.jpg",
+   "line": 15474,
+   "doc_line": 162
+  },
+  {
+   "entity": "deter",
+   "display": "Deter",
+   "kind": "person",
+   "surface": "Detersche",
+   "page": 5,
+   "page_id": "0403_a2",
+   "scan": "Oe_1_Bu_9454_0403_a2-L215_05.jpg",
+   "line": 15480,
+   "doc_line": 168
+  },
+  {
+   "entity": "epstein",
+   "display": "Epstein",
+   "kind": "person",
+   "surface": "Epsteinsche",
+   "page": 5,
+   "page_id": "0403_a2",
+   "scan": "Oe_1_Bu_9454_0403_a2-L215_05.jpg",
+   "line": 15480,
+   "doc_line": 168
+  },
+  {
+   "entity": "grattenauer",
+   "display": "Grattenauer",
+   "kind": "person",
+   "surface": "Grattenausche",
+   "page": 5,
+   "page_id": "0403_a2",
+   "scan": "Oe_1_Bu_9454_0403_a2-L215_05.jpg",
+   "line": 15480,
+   "doc_line": 168
   },
   {
    "entity": "prusimska",
@@ -779,6 +834,17 @@
    "doc_line": 207
   },
   {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Collonnasche",
+   "page": 6,
+   "page_id": "0404_a1",
+   "scan": "Oe_1_Bu_9454_0404_a1-L215_06.jpg",
+   "line": 15527,
+   "doc_line": 214
+  },
+  {
    "entity": "beyme",
    "display": "Beyme",
    "kind": "person",
@@ -799,6 +865,17 @@
    "scan": "Oe_1_Bu_9454_0404_a2-L215_07.jpg",
    "line": 15553,
    "doc_line": 239
+  },
+  {
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
+   "kind": "person",
+   "surface": "Reibniz",
+   "page": 7,
+   "page_id": "0404_a2",
+   "scan": "Oe_1_Bu_9454_0404_a2-L215_07.jpg",
+   "line": 15558,
+   "doc_line": 244
   },
   {
    "entity": "beyme",
@@ -1262,15 +1339,15 @@
    "page": 5
   },
   {
-   "entity": "",
-   "display": "Grattenau",
+   "entity": "grattenauer",
+   "display": "Grattenauer",
    "kind": "person",
    "surface_de": "Grattenausche",
    "surface_en": "Grattenau",
    "page": 5
   },
   {
-   "entity": "",
+   "entity": "deter",
    "display": "Deter",
    "kind": "person",
    "surface_de": "Detersche",
@@ -1278,7 +1355,7 @@
    "page": 5
   },
   {
-   "entity": "",
+   "entity": "epstein",
    "display": "Epstein",
    "kind": "person",
    "surface_de": "Epsteinsche",
@@ -1358,8 +1435,8 @@
    "page": 6
   },
   {
-   "entity": "",
-   "display": "Collonna",
+   "entity": "colonna",
+   "display": "Colonna",
    "kind": "person",
    "surface_de": "Collonnasche",
    "surface_en": "Collonna",
@@ -1390,8 +1467,8 @@
    "page": 7
   },
   {
-   "entity": "",
-   "display": "Reibnitz",
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
    "kind": "person",
    "surface_de": "Reibniz",
    "surface_en": "Reibnitz",

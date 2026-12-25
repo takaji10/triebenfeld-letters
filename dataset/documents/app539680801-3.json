@@ -523,6 +523,17 @@
    "doc_line": 97
   },
   {
+   "entity": "brauer",
+   "display": "Brauer",
+   "kind": "person",
+   "surface": "Brauer",
+   "page": 10,
+   "page_id": "0051_a",
+   "scan": "APP_53_968_0_801_0051_a-L3_10.jpg",
+   "line": 158,
+   "doc_line": 98
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -950,7 +961,7 @@
    "page": 10
   },
   {
-   "entity": "",
+   "entity": "brauer",
    "display": "Brauer",
    "kind": "person",
    "surface_de": "Brauer",

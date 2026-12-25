@@ -143,6 +143,17 @@
  ],
  "mentions": [
   {
+   "entity": "mann-postdirektor",
+   "display": "Mann",
+   "kind": "person",
+   "surface": "Mann",
+   "page": 1,
+   "page_id": "0519_b",
+   "scan": "Oe_1_Bu_9454_0519_b-L287_01.jpg",
+   "line": 20425,
+   "doc_line": 6
+  },
+  {
    "entity": "barbe",
    "display": "Barbe",
    "kind": "person",
@@ -152,6 +163,50 @@
    "scan": "Oe_1_Bu_9454_0519_b-L287_01.jpg",
    "line": 20426,
    "doc_line": 7
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolphs",
+   "page": 1,
+   "page_id": "0519_b",
+   "scan": "Oe_1_Bu_9454_0519_b-L287_01.jpg",
+   "line": 20428,
+   "doc_line": 9
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolphs",
+   "page": 1,
+   "page_id": "0519_b",
+   "scan": "Oe_1_Bu_9454_0519_b-L287_01.jpg",
+   "line": 20433,
+   "doc_line": 14
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolph",
+   "page": 1,
+   "page_id": "0519_b",
+   "scan": "Oe_1_Bu_9454_0519_b-L287_01.jpg",
+   "line": 20434,
+   "doc_line": 15
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolph",
+   "page": 1,
+   "page_id": "0519_b",
+   "scan": "Oe_1_Bu_9454_0519_b-L287_01.jpg",
+   "line": 20439,
+   "doc_line": 20
   },
   {
    "entity": "lombardini",
@@ -198,6 +253,50 @@
    "doc_line": 39
   },
   {
+   "entity": "beauharnais",
+   "display": "Eugène de Beauharnais",
+   "kind": "person",
+   "surface": "Vice-König",
+   "page": 2,
+   "page_id": "0520_a1",
+   "scan": "Oe_1_Bu_9454_0520_a1-L287_02.jpg",
+   "line": 20473,
+   "doc_line": 53
+  },
+  {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Würtemberg",
+   "page": 3,
+   "page_id": "0520_a2",
+   "scan": "Oe_1_Bu_9454_0520_a2-L287_03.jpg",
+   "line": 20480,
+   "doc_line": 59
+  },
+  {
+   "entity": "beauharnais",
+   "display": "Eugène de Beauharnais",
+   "kind": "person",
+   "surface": "Eugen",
+   "page": 3,
+   "page_id": "0520_a2",
+   "scan": "Oe_1_Bu_9454_0520_a2-L287_03.jpg",
+   "line": 20485,
+   "doc_line": 64
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 3,
+   "page_id": "0520_a2",
+   "scan": "Oe_1_Bu_9454_0520_a2-L287_03.jpg",
+   "line": 20490,
+   "doc_line": 69
+  },
+  {
    "entity": "murat",
    "display": "Murat",
    "kind": "person",
@@ -218,6 +317,72 @@
    "scan": "Oe_1_Bu_9454_0520_a2-L287_03.jpg",
    "line": 20494,
    "doc_line": 73
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolphs",
+   "page": 3,
+   "page_id": "0520_a2",
+   "scan": "Oe_1_Bu_9454_0520_a2-L287_03.jpg",
+   "line": 20504,
+   "doc_line": 83
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolph",
+   "page": 3,
+   "page_id": "0520_a2",
+   "scan": "Oe_1_Bu_9454_0520_a2-L287_03.jpg",
+   "line": 20505,
+   "doc_line": 84
+  },
+  {
+   "entity": "grossherzog-baden",
+   "display": "Karl, Großherzog von Baden",
+   "kind": "person",
+   "surface": "Baden",
+   "page": 4,
+   "page_id": "0521_a",
+   "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
+   "line": 20519,
+   "doc_line": 97
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 4,
+   "page_id": "0521_a",
+   "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
+   "line": 20522,
+   "doc_line": 100
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonap[arte]",
+   "page": 4,
+   "page_id": "0521_a",
+   "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
+   "line": 20526,
+   "doc_line": 104
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 4,
+   "page_id": "0521_a",
+   "scan": "Oe_1_Bu_9454_0521_a-L287_04.jpg",
+   "line": 20530,
+   "doc_line": 108
   },
   {
    "entity": "pourtales",
@@ -298,8 +463,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Adolph",
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
    "kind": "person",
    "surface_de": "Adolph",
    "surface_en": "Adolph",
@@ -394,8 +559,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "King of Württemberg",
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
    "kind": "person",
    "surface_de": "König von Würtemberg",
    "surface_en": "King of Württemberg",
@@ -434,16 +599,16 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Eugène",
+   "entity": "beauharnais",
+   "display": "Eugène de Beauharnais",
    "kind": "person",
    "surface_de": "Eugen",
    "surface_en": "Eugène",
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparte",
    "surface_en": "Bonaparte",
@@ -482,8 +647,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Adolph",
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
    "kind": "person",
    "surface_de": "Adolph",
    "surface_en": "Adolph",
@@ -690,8 +855,8 @@
    "page": 4
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparte",
    "surface_en": "Bonaparte",

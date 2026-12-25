@@ -258,6 +258,105 @@
    "doc_line": 21
   },
   {
+   "entity": "goetz-posen",
+   "display": "von Götz",
+   "kind": "person",
+   "surface": "Götz",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 83,
+   "doc_line": 22
+  },
+  {
+   "entity": "duehring",
+   "display": "Dühring",
+   "kind": "person",
+   "surface": "Dühring",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 84,
+   "doc_line": 23
+  },
+  {
+   "entity": "hering",
+   "display": "Hering",
+   "kind": "person",
+   "surface": "Hering",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 85,
+   "doc_line": 24
+  },
+  {
+   "entity": "fromme",
+   "display": "Fromme",
+   "kind": "person",
+   "surface": "Fromme",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 86,
+   "doc_line": 25
+  },
+  {
+   "entity": "diederichs",
+   "display": "Diederichs",
+   "kind": "person",
+   "surface": "Diederichs",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 87,
+   "doc_line": 26
+  },
+  {
+   "entity": "dannenberg",
+   "display": "Dannenberg",
+   "kind": "person",
+   "surface": "Dannenberg",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 88,
+   "doc_line": 27
+  },
+  {
+   "entity": "bormann",
+   "display": "Bormann",
+   "kind": "person",
+   "surface": "Bormann",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 89,
+   "doc_line": 28
+  },
+  {
+   "entity": "leuchert",
+   "display": "Leuchert",
+   "kind": "person",
+   "surface": "Leuchert",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 91,
+   "doc_line": 30
+  },
+  {
+   "entity": "richter-posen",
+   "display": "Richter",
+   "kind": "person",
+   "surface": "Richter",
+   "page": 1,
+   "page_id": "0004_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0004_a2-L2_01.jpg",
+   "line": 92,
+   "doc_line": 31
+  },
+  {
    "entity": "goldbeck",
    "display": "Heinrich Julius von Goldbeck",
    "kind": "person",
@@ -341,7 +440,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "duehring",
    "display": "Dühring",
    "kind": "person",
    "surface_de": "Dühring",
@@ -349,7 +448,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "hering",
    "display": "Hering",
    "kind": "person",
    "surface_de": "Hering",
@@ -357,7 +456,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "fromme",
    "display": "Fromme",
    "kind": "person",
    "surface_de": "Fromme",
@@ -365,7 +464,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "diederichs",
    "display": "Diederichs",
    "kind": "person",
    "surface_de": "Diederichs",
@@ -373,7 +472,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "dannenberg",
    "display": "Dannenberg",
    "kind": "person",
    "surface_de": "Dannenberg",
@@ -381,7 +480,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "bormann",
    "display": "Bormann",
    "kind": "person",
    "surface_de": "Bormann",
@@ -397,7 +496,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "leuchert",
    "display": "Leuchert",
    "kind": "person",
    "surface_de": "Leuchert",
@@ -405,7 +504,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "richter-posen",
    "display": "Richter",
    "kind": "person",
    "surface_de": "Richter",

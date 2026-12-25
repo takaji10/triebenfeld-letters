@@ -203,6 +203,28 @@
    "doc_line": 22
   },
   {
+   "entity": "grossherzog-baden",
+   "display": "Karl, Großherzog von Baden",
+   "kind": "person",
+   "surface": "G H von Baden",
+   "page": 2,
+   "page_id": "0490_a1",
+   "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
+   "line": 19135,
+   "doc_line": 31
+  },
+  {
+   "entity": "koenig-bayern",
+   "display": "Maximilian I. Joseph, König von Bayern",
+   "kind": "person",
+   "surface": "König von Baiern",
+   "page": 2,
+   "page_id": "0490_a1",
+   "scan": "Oe_1_Bu_9454_0490_a1-L269_02.jpg",
+   "line": 19135,
+   "doc_line": 31
+  },
+  {
    "entity": "cosmar",
    "display": "Cosmar",
    "kind": "person",
@@ -399,16 +421,16 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Grand Duke of Baden",
+   "entity": "grossherzog-baden",
+   "display": "Karl, Großherzog von Baden",
    "kind": "person",
    "surface_de": "G H von Baden",
    "surface_en": "Grand Duke of Baden",
    "page": 2
   },
   {
-   "entity": "",
-   "display": "King of Bavaria",
+   "entity": "koenig-bayern",
+   "display": "Maximilian I. Joseph, König von Bayern",
    "kind": "person",
    "surface_de": "König von Baiern",
    "surface_en": "King of Bavaria",

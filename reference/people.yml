@@ -223,8 +223,8 @@ people:
     variants: []
   goeschel:
     display: "Göschel"
-    # Claude's identification, put to the editor (NEEDS_CONFIRMATION): the 'Geheime Rath Goesch' of letter 242 and the
-    # 'Geh. Rath Goerch' of 247, who drew up the petition of the House of Hohenlohe, are Göschel.
+    # The 'Geheime Rath Goesch' of letter 242 and the 'Geh. Rath Goerch' of 247, who drew up the petition of the
+    # House of Hohenlohe, are taken for Göschel (the editor, 2026-12-25: "Yes, let's assume").
     match: 'Göschel|Goe(?:s|r)ch(?![a-zà-ÿ])'
     tier: "Role unclear"
     variants: ["Goeschel", "Goesch", "Goerch"]
@@ -674,7 +674,7 @@ people:
     variants: []
   luka:
     display: "Samuel Lucke (Luka)"
-    match: "Luka"
+    match: 'Luka|(?<=Samuel )Lucke?|Luck(?=, Kriede)'
     tier: ""
     variants: []
   massenbach:
@@ -735,7 +735,7 @@ people:
     variants: []
   napoleon:
     display: "Napoleon"
-    match: "Napoleon"
+    match: 'Napoleon|(?<!Lucian )Bonapart\w*'
     tier: "Externally confirmed"
     variants: []
   nathan:
@@ -1026,7 +1026,7 @@ people:
     variants: []
   sacken:
     display: "Sacken (Sakken)"
-    match: 'Sakken|Sack[ei]n(?![a-zà-ÿ])|Sacken'
+    match: 'Sakk[ei]n|Sack[ei]n(?![a-zà-ÿ])|Sacken'
     abbrev: "F(?:ü|ue)rst(?:in|en)\\s+Sa:"
     tier: "Book-confirmed"
     variants: []
@@ -1313,6 +1313,864 @@ people:
     tier: "Text-confirmed"
     variants: ["Beugelin", "Beug[elin]"]
     identity: "Privy Councillor of State von Beguelin ('der Geheime Etats Rath von Beguelin', letter 9), at Vienna in 1815, on whose advice Triebenfeld wrote to Zerboni (letter 277). Written Beugelin in letters 269, 275 and 277. Entry added 2026-12-25 with the scan check, so that the second spelling is found; before that the name was only in name_seeds.json."
+  koenig-sachsen:
+    display: "Friedrich August I., König von Sachsen"
+    render: "King of Saxony"
+    match: 'K(?:önige?s?|\.) von Sach\w+'
+    only_in: [oe1bu9454-11, oe1bu9454-40, oe1bu9454-47, oe1bu9454-72a, oe1bu9454-194, oe1bu9454-212, oe1bu9454-213, oe1bu9454-270, oe1bu9454-271, oe1bu9454-274, oe1bu9454-276, oe1bu9454-277]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Named by his title only. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  koenig-bayern:
+    display: "Maximilian I. Joseph, König von Bayern"
+    render: "King of Bavaria"
+    match: 'König von Baie?re?n'
+    only_in: [oe1bu9454-247, oe1bu9454-262, oe1bu9454-268, oe1bu9454-269]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Named by his title only. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  koenig-wuerttemberg:
+    display: "Friedrich I., König von Württemberg"
+    render: "King of Württemberg"
+    match: 'K(?:önig)?\.? (?:von|vom|v\.?) W(?:ü|u)rt\w*|(?<=König von Baiern )von Wurtemberg|Würtembergischen Monarch\w*'
+    only_in: [oe1bu9454-2, oe1bu9454-11, oe1bu9454-12, oe1bu9454-242, oe1bu9454-244, oe1bu9454-246, oe1bu9454-247, oe1bu9454-253, oe1bu9454-262, oe1bu9454-263, oe1bu9454-268, oe1bu9454-274, oe1bu9454-277, oe1bu9454-280, oe1bu9454-281, oe1bu9454-282, oe1bu9454-287, oe1bu9454-291]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Named by his title only. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  grossherzog-baden:
+    display: "Karl, Großherzog von Baden"
+    render: "Grand Duke of Baden"
+    match: 'G H von Baden|Baden(?= soll)'
+    only_in: [oe1bu9454-269, oe1bu9454-287]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Named by his title only. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  kaiser-franz:
+    display: "Kaiser Franz I. von Österreich"
+    render: "Emperor Franz"
+    match: 'Ka[iy]ser\.? Frant?z'
+    only_in: [oe1bu9454-11, oe1bu9454-239, oe1bu9454-246, oe1bu9454-255, oe1bu9454-270]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  erzherzog-carl:
+    display: "Erzherzog Carl von Österreich"
+    render: "Archduke Carl"
+    match: '(?<=Erzherzog )Carl|(?<=E\. H\. )Carl'
+    only_in: [oe1bu9454-56, oe1bu9454-59]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  beauharnais:
+    display: "Eugène de Beauharnais"
+    render: "Eugène"
+    match: 'Eugens?(?![a-zà-ÿ])|Vi[cz]e[ -]König'
+    only_in: [oe1bu9454-271, oe1bu9454-284, oe1bu9454-287, oe1bu9454-288]
+    tier: "Context-inferred"
+    variants: []
+    identity: "The 'Vice König von Italien' of letters 271, 287 and 288 and the 'Eugen' to whom Hortense writes in 287; 'the son of Eugen' in 284 is taken for his. Not Duke Eugen of Württemberg (eugen-wuerttemberg). The 'former King of Italy' of letter 281 may mean him and is not matched. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  herzogin-sagan:
+    display: "Wilhelmine, Herzogin von Sagan"
+    render: "Duchess of Żagań"
+    match: 'Herzogin von Sagan'
+    only_in: [oe1bu9454-253, oe1bu9454-258, oe1bu9454-294]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "Named by her title only. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  prinz-ferdinand:
+    display: "Prinz Ferdinand von Preußen"
+    render: "Prince Ferdinand"
+    match: '(?<=Prinz )Ferdinand|Ferdinandschen Jubel'
+    only_in: [oe1bu9454-134, oe1bu9454-177]
+    tier: "Externally confirmed"
+    variants: []
+    identity: "August Ferdinand of Prussia: the 'Ferdinandsche Jubel Hochzeit' of 27 September 1805 (letter 177) is the fiftieth anniversary of his marriage of 27 September 1755. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  fuerst-langenburg:
+    display: "Fürst zu Hohenlohe-Langenburg"
+    render: "Langenburg"
+    match: 'Langenburg'
+    only_in: [oe1bu9454-176, oe1bu9454-277, oe1bu9454-279, oe1bu9454-282]
+    tier: "Context-inferred"
+    variants: []
+    identity: "Named by his title only; the letters do not say which prince of Langenburg. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  fuerst-kirchberg:
+    display: "Fürst zu Hohenlohe-Kirchberg"
+    render: "Kirchberg"
+    match: 'Kirchberg'
+    only_in: [oe1bu9454-176, oe1bu9454-279, oe1bu9454-282]
+    tier: "Context-inferred"
+    variants: []
+    identity: "Named by his title only. The hereditary prince of Kirchberg of letter 223 is another person. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  erbgraf-albert:
+    display: "Erbgraf Albert"
+    match: 'Albert(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-199, oe1bu9454-200]
+    tier: "Role unclear"
+    variants: []
+    identity: "Not identified. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  badenski:
+    display: "Badeński"
+    match: 'Bad(?:e|ę)[nń]?ski|Bad[iy]nski'
+    only_in: [oe1bu9454-22, oe1bu9454-193, oe1bu9454-198, oe1bu9454-233]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Badenski, Badęski[?], Badinski and Badynski. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  bergemann:
+    display: "Bergemann"
+    match: 'Bergemann'
+    only_in: [oe1bu9454-191, oe1bu9454-192]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  braun:
+    display: "Braun"
+    match: 'Brauns?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-134, oe1bu9454-142]
+    tier: "Context-inferred"
+    variants: []
+    identity: "The 'H. v. Braun' of letter 272 (1815), blamed for being no match for Cosmar, is not shown to be the same man and is not matched. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  colonna:
+    display: "Colonna"
+    match: 'Coll?onn?a\w*|Colloma|Coloma'
+    only_in: [oe1bu9454-55, oe1bu9454-70, oe1bu9454-195, oe1bu9454-198, oe1bu9454-215]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Also written Collonna, Colloma and Coloma. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  coste:
+    display: "Coste"
+    match: 'Costes?(?![a-zà-ÿ])|Costen(?:sche)?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-23, oe1bu9454-42, oe1bu9454-44, oe1bu9454-65, oe1bu9454-66, oe1bu9454-67]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  ephraim:
+    display: "Ephraim"
+    match: 'Ephraim\w*'
+    only_in: [oe1bu9454-31, oe1bu9454-33]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  epstein:
+    display: "Epstein"
+    match: 'Epstein\w*'
+    only_in: [oe1bu9454-215, oe1bu9454-218]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  gad:
+    display: "Gad"
+    match: 'Gad(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-109, oe1bu9454-113]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  girard:
+    display: "Girard"
+    match: 'G(?:i|e)rard|Giraud'
+    only_in: [oe1bu9454-24, oe1bu9454-157, oe1bu9454-158, oe1bu9454-160, oe1bu9454-175, oe1bu9454-179a]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Also written Giraud (157) and Gerard (179a). Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  goldstuecker:
+    display: "Goldstücker"
+    match: 'Goldst(?:ü|u)c?ker\w*'
+    only_in: [oe1bu9454-169, oe1bu9454-195, oe1bu9454-196, oe1bu9454-197, oe1bu9454-272, oe1bu9454-303]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  grattenauer:
+    display: "Grattenauer"
+    match: 'Gratt?enau\w*'
+    only_in: [oe1bu9454-179, oe1bu9454-182, oe1bu9454-188, oe1bu9454-215, oe1bu14526-10]
+    tier: "Context-inferred"
+    variants: []
+    identity: "The witness of Oe 1 Bü 14526, document 10, and the 'Grattenausche Sache' of letter 215 are taken for the same man. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  homuth:
+    display: "Homuth"
+    match: 'Hoh?muth\w*'
+    only_in: [oe1bu9454-118b, oe1bu9454-118c, oe1bu9454-120, oe1bu9454-122, oe1bu9454-155, oe1bu9454-156, oe1bu9454-157]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The list of creditors (303) names the widow of the Stiftkanzler Homuth. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  johnston:
+    display: "von Johnston"
+    match: 'Johnston\w*'
+    only_in: [oe1bu9454-223, oe1bu9454-224]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  koppy:
+    display: "Koppy"
+    match: 'Koppy?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-33, oe1bu9454-34]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Koppy in 33, Kopp in 34. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  kramplitz:
+    display: "von Kramplitz"
+    match: 'Krampli\w+'
+    only_in: [oe1bu9454-70, oe1bu9454-191, oe1bu9454-192, oe1bu9454-198, oe1bu14526-27, iharep74nr4680-5]
+    tier: "Context-inferred"
+    variants: []
+    identity: "Written Kramplich in 191. Taken for one man throughout. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  kuentzel:
+    display: "Küntzel"
+    match: 'K(?:ü|u)nt?zels?(?![a-zà-ÿ])'
+    only_in: [ihagrrep7cnr1413-12, ihagrrep7cnr1413-15, oe1bu9454-70, oe1bu9454-232]
+    tier: "Context-inferred"
+    variants: []
+    identity: "That the two are one man is probable, not proved. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  labaye:
+    display: "Labaye"
+    match: 'Laba(?:y|g)e'
+    only_in: [oe1bu9454-205, oe1bu9454-208]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Labage in 205. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  mathieu:
+    display: "Mathieu"
+    match: 'Mathieu\w*'
+    only_in: [oe1bu9454-42, oe1bu9454-44, oe1bu9454-45]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  pincus:
+    display: "Heymann Pincus"
+    match: 'He(?:y|i)mann?(?: Pinc\w*)?'
+    only_in: [oe1bu9454-112, oe1bu9454-127]
+    tier: "Context-inferred"
+    variants: []
+    identity: "'Der Jude Heymann' of letter 112 and Heyman Pincus of 127, each named beside Wildegans. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schlieffen:
+    display: "von Schliefen"
+    match: 'Schlief+en\w*|Schleifen|Schliesen'
+    only_in: [oe1bu9454-19, oe1bu9454-22, oe1bu9454-23, oe1bu9454-169, oe1bu9454-173, oe1bu9454-215, oe1bu9454-218, oe1bu14526-21]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Schliefen, Schlieffen, Schleifen and Schliesen; which form is right is still open. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  seebald:
+    display: "Seebald"
+    match: 'Seebald'
+    only_in: [oe1bu9454-158, oe1bu9454-160]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  seher-thoss:
+    display: "Graf von Seher-Thoss"
+    match: 'Se\w*er T\w+'
+    only_in: [oe1bu14525-21, oe1bu9454-24, oe1bu9454-179a, oe1bu9454-191, oe1bu9454-203, oe1bu9454-213, oe1bu9454-284, oe1bu9454-285, oe1bu9454-286]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Also written Secher Thoss, Seher Toß and Seher Thos. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  strachwitz:
+    display: "Graf Strachwitz"
+    match: 'Strachwitz'
+    only_in: [oe1bu9454-195, oe1bu9454-197, oe1bu9454-203, oe1bu9454-208]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Letter 195 also mentions a younger Strachwitz. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  stubenrauch:
+    display: "Stubenrauch"
+    match: 'Stubenrauch\w*'
+    only_in: [oe1bu9454-129, oe1bu9454-132, oe1bu9454-133, oe1bu9454-134, oe1bu9454-135]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  treskow:
+    display: "Treskow"
+    match: 'Treskow'
+    only_in: [oe1bu9454-79, oe1bu9454-103]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  walichnowski:
+    display: "Walichnowski"
+    match: 'Walichnowsk\w*'
+    only_in: [oe1bu9454-116, oe1bu9454-118a]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  wildegans:
+    display: "von Wildegans"
+    match: 'Wildegan\w*'
+    only_in: [oe1bu9454-36, oe1bu9454-99, oe1bu9454-102, oe1bu9454-104, oe1bu9454-106, oe1bu9454-109, oe1bu9454-111, oe1bu9454-112, oe1bu9454-113, oe1bu9454-127]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Also written Wildeganst and Wildegansch. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  wulffen:
+    display: "Frau von Wulffen"
+    match: 'Wulffen'
+    only_in: [oe1bu9454-25, oe1bu9454-187, oe1bu9454-188]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  wunster:
+    display: "Wunster"
+    match: 'Wunsters?n?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-112, oe1bu9454-116, oe1bu9454-136, oe1bu9454-137, oe1bu9454-139, oe1bu9454-140, oe1bu9454-141]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Johann Jacob Wünster of Oe 1 Bü 14525, document 25, is not shown to be the same man. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  beyer:
+    display: "Beyer"
+    match: 'Beyer(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-16, oe1bu14525-35]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  beda:
+    display: "Beda"
+    match: 'Beda(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-1, oe1bu14525-2, oe1bu14525-7, iharep162nr295-2, iharep162nr295-3]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  beugnitz:
+    display: "Beugnitz"
+    match: 'Beugnitz'
+    only_in: [oe1bu14525-11, oe1bu14525-13]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  brauer:
+    display: "Brauer"
+    match: 'Brauer(?![a-zà-ÿ])'
+    only_in: [app539680801-3, oe1bu14526-10, oe1bu14526-11, oe1bu14526-12, oe1bu14526-16, oe1bu9454-173]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  braunschweig:
+    display: "von Braunschweig"
+    match: 'Braunschweig(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-25, oe1bu14525-26, oe1bu9454-140]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Letter 140 writes 'Pre: Braunschweig', probably President. The signature in 14525, document 26, is read with doubt. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  coelln:
+    display: "von Cölln"
+    match: 'C(?:ö|oe)ll?n(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-87, oe1bu9454-93, oe1bu9454-99]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Cöln and Coeln. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  deter:
+    display: "Deter"
+    match: 'Deter(?:sche)?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-163, oe1bu9454-173, oe1bu9454-215]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  dierschlag:
+    display: "Dierschlag"
+    match: 'Dierschlag'
+    only_in: [oe1bu14525-21, oe1bu9454-219]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  ebersbach:
+    display: "Carl Gottlob Ebersbach"
+    match: 'Ebersbach'
+    only_in: [oe1bu9454-117, oe1bu14526-22]
+    tier: "Context-inferred"
+    variants: []
+    identity: "The 'Hofrat Ebersbach' of letter 117 is taken for the notary of Oe 1 Bü 14526, document 22. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  alexius:
+    display: "Alexius"
+    match: 'All?exius'
+    only_in: [oe1bu9454-22, oe1bu9454-23]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  empich:
+    display: "Empich"
+    match: 'Empich'
+    only_in: [oe1bu9454-22, oe1bu9454-39]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  fest:
+    display: "Fest"
+    match: 'Fest(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-12, oe1bu14525-16, oe1bu14525-17, oe1bu14525-18, oe1bu14525-25, oe1bu14525-27, oe1bu14525-28]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  john:
+    display: "John"
+    match: 'John\.?(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-12, oe1bu14525-15, oe1bu14525-16, oe1bu14525-17, oe1bu14525-18, oe1bu14525-28, oe1bu14525-37]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  steudener:
+    display: "von Steudener"
+    match: 'Steudener'
+    only_in: [oe1bu14525-15, oe1bu14525-17, oe1bu14525-18, oe1bu14525-27]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  koeller:
+    display: "von Köller"
+    match: 'Köller'
+    only_in: [oe1bu14526-18, oe1bu14526-23]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  harlem:
+    display: "von Harlem"
+    match: 'Harlem'
+    only_in: [oe1bu14525-38, oe1bu9454-151]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  hellen:
+    display: "von Hellen"
+    match: 'Hellen'
+    only_in: [oe1bu9454-179a, oe1bu9454-188, oe1bu9454-191]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The 'Krieges Rath zur Höllen' of letter 172, blamed for errors in the division of the estates, may be the same man and is not matched. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  henneberg:
+    display: "Henneberg"
+    match: 'Hene?neberg|Heneberg'
+    only_in: [oe1bu9454-14, oe1bu9454-280, oe1bu9454-289]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The Baron von Henneberg of the list 303 is another person. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  heym:
+    display: "Heym"
+    match: 'He(?:y|i)m(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-4, oe1bu9454-281]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  philippsborn:
+    display: "Philippsborn"
+    match: 'Phill?ipp?s ?born\w*'
+    only_in: [oe1bu9454-4, oe1bu9454-281, oe1bu9454-292]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  klewitz:
+    display: "von Klewitz"
+    match: 'Klewit?z'
+    only_in: [oe1bu9454-79, oe1bu9454-168, oe1bu9454-177]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  koch:
+    display: "Koch"
+    match: 'Koch(?![a-zà-ÿ])'
+    only_in: [app539680801-2, oe1bu14526-8]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  korn:
+    display: "Korn"
+    match: 'Korn(?![a-zà-ÿ])'
+    only_in: [app539680801-2, oe1bu9454-162]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The copy 14526, document 8, reads 'Kann'. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  woyde:
+    display: "Woyde"
+    match: 'Woyde|Wayda'
+    only_in: [app539680801-2, oe1bu14526-8]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Read Wayda in the copy 14526, document 8. The Woyda of letter 198 is not shown to be the same. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schmiedecke:
+    display: "Schmiedecke"
+    match: 'Schmiede?i?c?ke'
+    only_in: [app539680801-2, oe1bu14526-8]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Read Schmiedike in the copy 14526, document 8. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  nenickel:
+    display: "Nenickel"
+    match: '[NM]enickel'
+    only_in: [app539680801-2, oe1bu14526-8]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Read Menickel[?] in the copy 14526, document 8. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  koenig-oberamtmann:
+    display: "König"
+    match: '(?<=Amtman )König'
+    only_in: [oe1bu9454-221, oe1bu9454-237]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  kaeufer:
+    display: "Käufer"
+    match: '(?<=Amtmann )Käufer|^Käufer(?= und dem Förster)'
+    only_in: [oe1bu9454-170, oe1bu9454-174]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The 'Calculator Käufer' of letter 297 is not shown to be the same. Elsewhere the word means a buyer. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  maluce:
+    display: "Maluce"
+    match: 'Malu\w+'
+    only_in: [oe1bu9454-18, oe1bu9454-42]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The reading of the name in letter 42 is marked uncertain. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  mann-postdirektor:
+    display: "Mann"
+    match: '(?<=Dire[ck]tor )Mann|(?<=Director Herrn )Mann'
+    only_in: [oe1bu9454-10, oe1bu9454-62, oe1bu9454-64, oe1bu9454-254, oe1bu9454-287]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  marwitz:
+    display: "von der Marwitz"
+    match: 'Marwitz|witz(?= auf Rudnik)'
+    only_in: [oe1bu14525-25, oe1bu14525-26, oe1bu14526-18, oe1bu14526-19]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  nothardt:
+    display: "von Nothardt"
+    match: 'Nothardt?'
+    only_in: [oe1bu9454-151, oe1bu9454-152]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  nuechler:
+    display: "Nüchler"
+    match: 'Nüchler'
+    only_in: [oe1bu14526-25, oe1bu14526-27]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  kriede:
+    display: "Jacob Kriede"
+    match: 'Kriede'
+    only_in: [oe1bu14526-25, oe1bu14526-27]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  reibnitz:
+    display: "von Reibnitz"
+    match: 'Reibni\w+'
+    only_in: [oe1bu9454-55, oe1bu9454-198, oe1bu9454-215]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  richter-auditeur:
+    display: "Richter"
+    match: 'Richter(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-3, oe1bu14525-8, oe1bu14525-10]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The Richter under 14525, document 18, and under Oe 1 Bü 199 is not matched: neither gives his office. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  richter-diener:
+    display: "Richter"
+    match: '(?<=Eben hat )Richter|(?<=mein )Richter|(?<=Mein )Richter|Richter(?= ist eben)|(?<=ehrlicher )Richter'
+    only_in: [oe1bu9454-21, oe1bu9454-68, oe1bu9454-197, oe1bu9454-198, oe1bu9454-222]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Elsewhere in these letters the word means a judge. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schlegel:
+    display: "Schlegel"
+    match: 'Schlegel'
+    only_in: [oe1bu14525-1, oe1bu14525-2, oe1bu14525-7, oe1bu14525-23, iharep162nr295-2, iharep162nr295-3]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schleyer:
+    display: "Schleyer"
+    match: 'Schleyer'
+    only_in: [oe1bu14525-1, oe1bu14525-7, oe1bu14525-19, oe1bu14525-30, oe1bu14525-31]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "His office is not stated. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  meuser:
+    display: "Meuser"
+    match: 'Meuser'
+    only_in: [oe1bu14525-20, oe1bu14525-30, oe1bu14525-31, oe1bu14525-42]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The signature is read with doubt each time. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  enger:
+    display: "Enger"
+    match: 'Enger?(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-43, oe1bu14525-44]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The signature is read Enge[r?]. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  reck-kalisz:
+    display: "Reck"
+    match: 'Reck(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-1, oe1bu14525-19]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Not shown to be the minister von der Reck, who signs with Hoym. The Reck under Oe 1 Bü 199 could be either and is not matched. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schultz-kalisz:
+    display: "Schultz"
+    match: 'Schultz(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-7, oe1bu14525-32]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  seelmann:
+    display: "Seelmann"
+    match: 'Seelmann\w*'
+    only_in: [oe1bu9454-74a, oe1bu9454-134]
+    tier: "Context-inferred"
+    variants: []
+    identity: "The two are taken for one man. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  smogorzewski:
+    display: "Smogorzewski"
+    match: 'Sm(?:o|a)gorzewsk\w*'
+    only_in: [oe1bu9454-210, oe1bu9454-229]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  sonnabend:
+    display: "Sonnabend"
+    match: 'Sonnabend(?![a-zà-ÿ])'
+    only_in: [oe1bu14525-4, oe1bu14525-5, oe1bu14525-6, oe1bu14525-7, oe1bu14525-9, oe1bu14525-39, oe1bu14525-41]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  szymanowski:
+    display: "Szymanowski"
+    match: 'Szymanowsk\w*'
+    only_in: [oe1bu9454-72b, oe1bu9454-232]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "His office is not stated. Stanisław Szymanowski, witness in Oe 1 Bü 14526, document 2, is another person. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  thiel-kreisrat:
+    display: "Thiel"
+    match: 'Thiele?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-72b, oe1bu9454-72c]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  thiel-obristlieutenant:
+    display: "von Thiel"
+    match: 'Thiele?n?(?![a-zà-ÿ])'
+    only_in: [oe1bu9454-16, oe1bu9454-288]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Thiel, Thiele and Thielen. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  bormann:
+    display: "Bormann"
+    match: 'Bormann'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7, oe1bu14525-12, oe1bu14525-25]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  dannenberg:
+    display: "Dannenberg"
+    match: 'Dannenberg'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  diederichs:
+    display: "Diederichs"
+    match: 'Die(?:d|t)erichs?(?![a-zà-ÿ])'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7, oe1bu14525-15, oe1bu14525-28]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Diederich and Dieterichs in Oe 1 Bü 14525. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  duehring:
+    display: "Dühring"
+    match: 'Dühring'
+    only_in: [ihagrrep7cnr3709-2, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  fromme:
+    display: "Fromme"
+    match: 'Fromme'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  goetz-posen:
+    display: "von Götz"
+    match: 'Götze?(?![a-zà-ÿ])'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7, oe1bu14525-16, oe1bu14525-28, oe1bu14525-34, oe1bu14525-37]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Götze in 14525, document 28. Not Count Götz (letter 67). Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  hering:
+    display: "Hering"
+    match: 'Hering'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  hoening:
+    display: "Hoening"
+    match: 'Hoening'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  leuchert:
+    display: "Leuchert"
+    match: 'Leuchert'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  richter-posen:
+    display: "Richter"
+    match: 'Richter(?![a-zà-ÿ])'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-2, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schwarz-posen:
+    display: "Schwarz"
+    match: 'Schwarz(?![a-zà-ÿ])'
+    only_in: [ihagrrep7cnr3709-1, ihagrrep7cnr3709-7]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schroener:
+    display: "Schroener"
+    match: 'Schroener'
+    only_in: [ihagrrep7cnr3709-5, ihagrrep7cnr3709-8]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The Schroener who signs for the Court of Wards at Poznań in 1797 (Nr. 1413, document 12) is not shown to be the same. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  baumgart:
+    display: "Baumgart"
+    match: 'Baumgart'
+    only_in: [ihagrrep7cnr3709-5, ihagrrep7cnr3709-8]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  damt:
+    display: "Gottfried Damt"
+    match: 'Dam[ts](?![a-zà-ÿ])'
+    only_in: [oe1bu14526-16, oe1bu14526-17]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written both Damt and Dams. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  duemmel-gottfried:
+    display: "Gottfried Dümmel"
+    match: '(?<=Gottfried )D[üu]mm?el'
+    only_in: [oe1bu14526-16, oe1bu14526-17]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  duemmel-michael:
+    display: "Michael Dümmel"
+    match: '(?<=Michel )D[üä]mm?el|(?<=Michael )D[üu]mm?el'
+    only_in: [oe1bu14526-16, oe1bu14526-17]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  giering:
+    display: "Martin Giering"
+    match: 'Giering'
+    only_in: [oe1bu14526-16, oe1bu14526-17]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "His village, written Racotten and Razoten, is not identified. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  schoenfisch:
+    display: "Christoph Schönfisch"
+    match: 'Sch(?:ö|oe)nfisch'
+    only_in: [oe1bu14526-15, oe1bu14526-16, oe1bu14526-17]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  kammer:
+    display: "George Friedrich Kammer"
+    match: '(?<=Friedrich )Kammer|(?<=11\. )Kommer'
+    only_in: [oe1bu14526-12, oe1bu14526-15]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The 'Kommer' of the list in document 15 holds the same 6 Hufen 20 Morgen. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  seymert:
+    display: "Johann Seymert"
+    match: 'Se(?:y|i)mert'
+    only_in: [oe1bu14526-11, oe1bu14526-15]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  hertzig:
+    display: "Hertzig"
+    match: 'Hertzig|Hert¬|zig(?= in Lowino)'
+    only_in: [oe1bu14526-18, oe1bu14526-19]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  iwanski:
+    display: "Iwański"
+    match: 'Iwansk\w*|Iwan¬'
+    only_in: [oe1bu9454-28, oe1bu9454-31]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  nassalski:
+    display: "Nassalski"
+    match: 'N(?:a|o)ssalsk\w*'
+    only_in: [oe1bu9454-210, oe1bu9454-213]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Written Nossalski in 213. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  nerlich:
+    display: "Nerlich"
+    match: 'Nerlich'
+    only_in: [oe1bu9454-118a, oe1bu9454-151, oe1bu9454-155, oe1bu9454-164]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "The Noerlich who receives the earnest money in Oe 1 Bü 14526, document 17, and the forester Nerlech of the list 303 may be connected and are not matched. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  ostarszewski:
+    display: "Ostarszewski"
+    match: 'Ostar?s\w*sk\w*'
+    only_in: [oe1bu9454-63, oe1bu9454-66]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Letter 63 speaks of 'the first and the second' Ostarszewski; they are not told apart here. Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  tappert:
+    display: "Tappert"
+    match: 'Tappert'
+    only_in: [oe1bu9454-136, oe1bu9454-146]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  rzadkowski:
+    display: "Rządkowski"
+    match: 'Rz(?:ą|a)dkow\w+'
+    only_in: [oe1bu14526-28, oe1bu14526-29]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  strebel:
+    display: "Johann Georg Strebel"
+    match: 'Strebel'
+    only_in: [oe1bu14526-4, oe1bu14526-22]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  stude:
+    display: "Johann Carl Stude"
+    match: 'Stude(?![a-zà-ÿ])'
+    only_in: [oe1bu14526-4, oe1bu14526-22]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  dabski-michal:
+    display: "Graf Michael von Dąbski"
+    match: '(?<=Michael )v\.? Dąbski|(?<=Michael Grafen )von Dombski'
+    only_in: [ihagrrep7cnr1413-9, ihagrrep7cnr1413-12]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
+  dambski-stanislaw:
+    display: "Stanisław Dąmbski"
+    match: '(?<=Stanisław )D(?:ą|a)mbski|(?<=Stanisława )Dąmbskiego'
+    only_in: [app53170koningr116-3, app53170koningr145-1]
+    tier: "Text-confirmed"
+    variants: []
+    identity: "Named in more than one document (the editor, 2026-12-25). Added 2026-12-25."
   hahn:
     display: "Hahn"
     match: 'Hahns?(?![a-zà-ÿ])'
@@ -1394,7 +2252,7 @@ people:
     identity: "Cabinets- und Cammergerichts Rath Albrecht, Berlin (letters 6, 52, 53, 289). Added 2026-09-28 in the names pass."
   prinz-adolph:
     display: "Prinz Adolph"
-    match: '(?<=Prinz )Adolph\w*|(?<=P\. )Adolph\w*|(?<=Prinzen )Adolph\w*|(?<=Pr\. )Adolph\w*|(?<=Pr )Adolph\w*|(?<=P )Adolph\w*|Adolphsche\w*|(?<=Sohnes )Adolph\w*|(?<=Vormundschaft wegen )Adolph'
+    match: '(?<=Prinz )Adolph\w*|(?<=P\. )Adolph\w*|(?<=Prinzen )Adolph\w*|(?<=Pr\. )Adolph\w*|(?<=Pr )Adolph\w*|(?<=P )Adolph\w*|Adolphsche\w*|(?<=Sohnes )Adolph\w*|(?<=Vormundschaft wegen )Adolph|(?<=Prinz\. )Adolph\w*|(?<=Pr: )Adolph\w*|(?<=und des )Adolphs|(?<=ihm )Adolph(?= folgt)|(?<=wohin )Adolph|(?<=Gott )Adolph|(?<=Durchlaucht und )Adolphs|(?<=hat sich )Adolph|(?<=ich durch )Adolph'
     tier: "Context-inferred"
     variants: []
     identity: "Prince Adolph of Hohenlohe-Ingelfingen, the Prince's younger son; his majority and his entry into the army in 1815 are argued in letters 11, 13, 16, 288. Added 2026-09-28 in the names pass."
@@ -1608,7 +2466,7 @@ people:
     identity: "Tenant at Drzewce (letters 72b, 213). Added 2026-09-28 in the names pass."
   floricke:
     display: "Floricke"
-    match: 'Floricke(?![a-zà-ÿ])'
+    match: 'Fl[oö]ricke(?![a-zà-ÿ])'
     tier: "Context-inferred"
     variants: []
     identity: "Tenant (letter 136). Added 2026-09-28 in the names pass."
@@ -1663,13 +2521,13 @@ people:
     identity: "Kammergerichts Rath von Grevenitz, Berlin; writer of letter 296 (letters 42, 64, 67, 296). 'Grev:' in letter 2 (1815) is he: merged 2026-10-04 with the former Grävenitz entry, which held only that abbreviation."
   haugt:
     display: "Haugt"
-    match: 'Hau(?:g|ch)t(?![a-zà-ÿ])'
+    match: 'Hau(?:g|ch)t(?![a-zà-ÿ])|(?<=Girard und )Hau(?:ksche|gk)|(?<=die )Haugsche(?= Sache)|(?<=Girard u\. )Haupt'
     tier: "Context-inferred"
     variants: []
     identity: "Creditor, named with Oppenheimer and Giraud (letters 33, 157, 179). Letter 31's 'Haucht und Consorten', registered on Święcia, is the same creditor (merged 2026-10-04). Added 2026-09-28 after the nonword sweep."
   kaiser-alexander:
     display: "Kaiser Alexander I."
-    match: '(?<=Kayser )Al{1,2}exander|(?<=Kayser )Allex(?=:)|(?<=R\. K\. )Allexander|(?<=wogegen )Alexander|(?<=glücklich )Alexander|(?<=Kaysers )Allexander'
+    match: '(?<=Kayser )Al{1,2}exander|(?<=Kayser )Allex(?=:)|(?<=R\. K\. )Allexander|(?<=wogegen )Alexander|(?<=glücklich )Alexander|(?<=Kaysers )Allexander|(?<=Kaiser\. )Al{1,2}exander|Allexander(?= folgt mit allem)|Allexander(?= hat auch sogar)'
     tier: "Context-inferred"
     variants: []
     identity: "Tsar Alexander I of Russia (letters 27, 59, 266, 280, 298). Kept apart from Prinz Alexander of Hohenlohe, whose entry matches only after Prinz/Prinzen. Added 2026-09-28."
@@ -1856,7 +2714,7 @@ people:
     # Only after a title: the bare name is also the month and Triebenfeld's
     # own middle name (Peter Friedrich August), which the old catch-all
     # "August" candidate counted as a person (dropped 2026-09-30).
-    match: '(?<=F\. )August\w*|(?<=f\. )August\w*|(?<=F )August\w*|(?<=f )August\w*|(?<=Fürst\. )August\w*|(?<=Fürst )August\w*|(?<=Fürsten )August\w*|(?<=Prinz )August\w*|(?<=Prinzen )August\w*|(?<=Sohn )August\w*|(?<=Sohne )August\w*|(?<=F\[ürst\]\. )August\w*|(?<=F\. )Aug\[ust\]|(?<=befiel, )August(?= den Wunsch)|(?<=^P\. )August(?= ist ein)|August(?= wundere ich mich)|(?<=darnach, werden Sie nur gerettet — )August'
+    match: '(?<=F\. )August\w*|(?<=f\. )August\w*|(?<=F )August\w*|(?<=f )August\w*|(?<=Fürst\. )August\w*|(?<=Fürst )August\w*|(?<=Fürsten )August\w*|(?<=Prinz )August\w*|(?<=Prinzen )August\w*|(?<=Sohn )August\w*|(?<=Sohne )August\w*|(?<=F\[ürst\]\. )August\w*|(?<=F\. )Aug\[ust\]|(?<=befiel, )August(?= den Wunsch)|(?<=^P\. )August(?= ist ein)|August(?= wundere ich mich)|(?<=darnach, werden Sie nur gerettet — )August|August(?= Koschentin behalten)'
     tier: "Text-confirmed"
     variants: []
     identity: "Friedrich August Karl (1784-1853), the Prince's eldest son and heir (Erbprinz), reigning Prince from 1806; the 'Fürst August' of the 1815 letters, whose power of attorney to Cosmar runs through them. Added 2026-09-30."
@@ -1878,7 +2736,7 @@ people:
     identity: "General-Major von Blücher, granted the Duninów estates in 1796 (I. HA GR, Rep. 7 C, Nr. 3570); presumably Gebhard Leberecht von Blücher, General-Major from 1794. Matched only after his rank, so 9454's uncertain 'Blucher' is not taken. Added 2026-09-30."
   dolffs:
     display: "von Dolffs"
-    match: 'Dolffs(?![a-zà-ÿ])'
+    match: 'Dolff?s(?![a-zà-ÿ])|Dolfschen'
     tier: "Text-confirmed"
     variants: []
     identity: "General-Lieutenant von Dolffs, granted the estate of Strzelce in 1796 (I. HA GR, Rep. 7 C, Nr. 3570). Added 2026-09-30."
@@ -1906,7 +2764,7 @@ people:
   von-der-reck:
     display: "Freiherr von der Reck"
     render: "von der Reck"
-    match: '(?<=von der )Reck(?![a-zà-ÿ])|(?<=v\. d\. )Reck(?![a-zà-ÿ])'
+    match: '(?<=von der )Reck(?![a-zà-ÿ])|(?<=v\. d\. )Reck(?![a-zà-ÿ])|(?<=Hoym\. )Reck(?![a-zà-ÿ])'
     tier: "Text-confirmed"
     variants: []
     identity: "Eberhard Friedrich Christoph Ludwig von der Reck, Prussian minister of state and justice, to whom Hoym sent the grants for engrossing in 1796 (I. HA GR, Rep. 7 C, Nr. 3570). In January 1802 the Cabinet passed him Prusimska's petition and he answered it (Nr. 3709, document 15). Added 2026-09-30."
@@ -1922,7 +2780,7 @@ people:
   # Brehmer the creditors' register (303).
   stein:
     display: "Stein"
-    match: '(?:von|v\.|de|vom) Stein(?![a-zà-ÿ])'
+    match: '(?:von|v\.|de|vom) Stein(?![a-zà-ÿ])|(?<=Minister )(?:v )?Stein(?![a-zà-ÿ])|(?<=M )(?:v )?Stein(?=:| Exz)|(?<=H )v Stein|(?<=H )Stein(?= ist jezt)|Stein(?=, der jezt President der Bank)|Stein(?= sagt geht es nicht)|v Stein(?= zur Übergabe)'
     tier: "Text-confirmed"
     variants: []
     identity: "Heinrich Friedrich Karl Freiherr vom Stein, the former Prussian minister, at the Congress of Vienna as an adviser to Tsar Alexander. The Prince wrote to him on 12 April 1815 asking him to put the Trąbczyn claim before the Tsar, and he passed the letter to Hardenberg (III. HA MdA, III Nr. 12765). Added 2026-10-01."

@@ -606,6 +606,28 @@
    "doc_line": 5
   },
   {
+   "entity": "giering",
+   "display": "Martin Giering",
+   "kind": "person",
+   "surface": "Giering",
+   "page": 1,
+   "page_id": "0092_b",
+   "scan": "Oe_1_Bu_14526_0092_b-L16_01.jpg",
+   "line": 4966,
+   "doc_line": 8
+  },
+  {
+   "entity": "duemmel-gottfried",
+   "display": "Gottfried Dümmel",
+   "kind": "person",
+   "surface": "Dümmel",
+   "page": 1,
+   "page_id": "0092_b",
+   "scan": "Oe_1_Bu_14526_0092_b-L16_01.jpg",
+   "line": 4967,
+   "doc_line": 9
+  },
+  {
    "entity": "schulz-wilhelm-daniel",
    "display": "Wilhelm Daniel Schulz",
    "kind": "person",
@@ -615,6 +637,28 @@
    "scan": "Oe_1_Bu_14526_0092_b-L16_01.jpg",
    "line": 4967,
    "doc_line": 9
+  },
+  {
+   "entity": "damt",
+   "display": "Gottfried Damt",
+   "kind": "person",
+   "surface": "Damt",
+   "page": 1,
+   "page_id": "0092_b",
+   "scan": "Oe_1_Bu_14526_0092_b-L16_01.jpg",
+   "line": 4968,
+   "doc_line": 10
+  },
+  {
+   "entity": "schoenfisch",
+   "display": "Christoph Schönfisch",
+   "kind": "person",
+   "surface": "Schoenfisch",
+   "page": 1,
+   "page_id": "0092_b",
+   "scan": "Oe_1_Bu_14526_0092_b-L16_01.jpg",
+   "line": 4969,
+   "doc_line": 11
   },
   {
    "entity": "triebenfeld",
@@ -639,6 +683,17 @@
    "doc_line": 26
   },
   {
+   "entity": "giering",
+   "display": "Martin Giering",
+   "kind": "person",
+   "surface": "Giering",
+   "page": 2,
+   "page_id": "0093_a1",
+   "scan": "Oe_1_Bu_14526_0093_a1-L16_02.jpg",
+   "line": 4992,
+   "doc_line": 33
+  },
+  {
    "entity": "schulz-wilhelm-daniel",
    "display": "Wilhelm Daniel Schulz",
    "kind": "person",
@@ -648,6 +703,50 @@
    "scan": "Oe_1_Bu_14526_0093_a1-L16_02.jpg",
    "line": 4993,
    "doc_line": 34
+  },
+  {
+   "entity": "duemmel-gottfried",
+   "display": "Gottfried Dümmel",
+   "kind": "person",
+   "surface": "Dümmel",
+   "page": 2,
+   "page_id": "0093_a1",
+   "scan": "Oe_1_Bu_14526_0093_a1-L16_02.jpg",
+   "line": 4994,
+   "doc_line": 35
+  },
+  {
+   "entity": "duemmel-michael",
+   "display": "Michael Dümmel",
+   "kind": "person",
+   "surface": "Dümmel",
+   "page": 2,
+   "page_id": "0093_a1",
+   "scan": "Oe_1_Bu_14526_0093_a1-L16_02.jpg",
+   "line": 4995,
+   "doc_line": 36
+  },
+  {
+   "entity": "damt",
+   "display": "Gottfried Damt",
+   "kind": "person",
+   "surface": "Dams",
+   "page": 2,
+   "page_id": "0093_a1",
+   "scan": "Oe_1_Bu_14526_0093_a1-L16_02.jpg",
+   "line": 4996,
+   "doc_line": 37
+  },
+  {
+   "entity": "schoenfisch",
+   "display": "Christoph Schönfisch",
+   "kind": "person",
+   "surface": "Schoenfisch",
+   "page": 2,
+   "page_id": "0093_a1",
+   "scan": "Oe_1_Bu_14526_0093_a1-L16_02.jpg",
+   "line": 4997,
+   "doc_line": 38
   },
   {
    "entity": "hohenlohe",
@@ -672,6 +771,17 @@
    "doc_line": 59
   },
   {
+   "entity": "giering",
+   "display": "Martin Giering",
+   "kind": "person",
+   "surface": "Giering",
+   "page": 3,
+   "page_id": "0093_a2",
+   "scan": "Oe_1_Bu_14526_0093_a2-L16_03.jpg",
+   "line": 5038,
+   "doc_line": 78
+  },
+  {
    "entity": "schulz-wilhelm-daniel",
    "display": "Wilhelm Daniel Schulz",
    "kind": "person",
@@ -681,6 +791,50 @@
    "scan": "Oe_1_Bu_14526_0093_a2-L16_03.jpg",
    "line": 5039,
    "doc_line": 79
+  },
+  {
+   "entity": "duemmel-gottfried",
+   "display": "Gottfried Dümmel",
+   "kind": "person",
+   "surface": "Dümmel",
+   "page": 3,
+   "page_id": "0093_a2",
+   "scan": "Oe_1_Bu_14526_0093_a2-L16_03.jpg",
+   "line": 5040,
+   "doc_line": 80
+  },
+  {
+   "entity": "duemmel-michael",
+   "display": "Michael Dümmel",
+   "kind": "person",
+   "surface": "Dämmel",
+   "page": 3,
+   "page_id": "0093_a2",
+   "scan": "Oe_1_Bu_14526_0093_a2-L16_03.jpg",
+   "line": 5041,
+   "doc_line": 81
+  },
+  {
+   "entity": "damt",
+   "display": "Gottfried Damt",
+   "kind": "person",
+   "surface": "Damt",
+   "page": 3,
+   "page_id": "0093_a2",
+   "scan": "Oe_1_Bu_14526_0093_a2-L16_03.jpg",
+   "line": 5042,
+   "doc_line": 82
+  },
+  {
+   "entity": "schoenfisch",
+   "display": "Christoph Schönfisch",
+   "kind": "person",
+   "surface": "Schönfisch",
+   "page": 3,
+   "page_id": "0093_a2",
+   "scan": "Oe_1_Bu_14526_0093_a2-L16_03.jpg",
+   "line": 5043,
+   "doc_line": 83
   },
   {
    "entity": "kunckel",
@@ -716,6 +870,17 @@
    "doc_line": 512
   },
   {
+   "entity": "giering",
+   "display": "Martin Giering",
+   "kind": "person",
+   "surface": "Giering",
+   "page": 17,
+   "page_id": "0100_a2",
+   "scan": "Oe_1_Bu_14526_0100_a2-L16_17.jpg",
+   "line": 5487,
+   "doc_line": 513
+  },
+  {
    "entity": "schulz-wilhelm-daniel",
    "display": "Wilhelm Daniel Schulz",
    "kind": "person",
@@ -725,6 +890,50 @@
    "scan": "Oe_1_Bu_14526_0100_a2-L16_17.jpg",
    "line": 5488,
    "doc_line": 514
+  },
+  {
+   "entity": "duemmel-gottfried",
+   "display": "Gottfried Dümmel",
+   "kind": "person",
+   "surface": "Dümel",
+   "page": 17,
+   "page_id": "0100_a2",
+   "scan": "Oe_1_Bu_14526_0100_a2-L16_17.jpg",
+   "line": 5489,
+   "doc_line": 515
+  },
+  {
+   "entity": "duemmel-michael",
+   "display": "Michael Dümmel",
+   "kind": "person",
+   "surface": "Dämmel",
+   "page": 17,
+   "page_id": "0100_a2",
+   "scan": "Oe_1_Bu_14526_0100_a2-L16_17.jpg",
+   "line": 5490,
+   "doc_line": 516
+  },
+  {
+   "entity": "damt",
+   "display": "Gottfried Damt",
+   "kind": "person",
+   "surface": "Dams",
+   "page": 17,
+   "page_id": "0100_a2",
+   "scan": "Oe_1_Bu_14526_0100_a2-L16_17.jpg",
+   "line": 5491,
+   "doc_line": 517
+  },
+  {
+   "entity": "schoenfisch",
+   "display": "Christoph Schönfisch",
+   "kind": "person",
+   "surface": "Schoenfisch",
+   "page": 17,
+   "page_id": "0100_a2",
+   "scan": "Oe_1_Bu_14526_0100_a2-L16_17.jpg",
+   "line": 5492,
+   "doc_line": 518
   },
   {
    "entity": "heinrichs",
@@ -747,6 +956,17 @@
    "scan": "Oe_1_Bu_14526_0101_a1-L16_18.jpg",
    "line": 5506,
    "doc_line": 531
+  },
+  {
+   "entity": "brauer",
+   "display": "Brauer",
+   "kind": "person",
+   "surface": "Brauer",
+   "page": 18,
+   "page_id": "0101_a1",
+   "scan": "Oe_1_Bu_14526_0101_a1-L16_18.jpg",
+   "line": 5507,
+   "doc_line": 532
   },
   {
    "entity": "hohenlohe",
@@ -780,6 +1000,17 @@
    "scan": "Oe_1_Bu_14526_0101_a1-L16_18.jpg",
    "line": 5520,
    "doc_line": 545
+  },
+  {
+   "entity": "giering",
+   "display": "Martin Giering",
+   "kind": "person",
+   "surface": "Giering",
+   "page": 18,
+   "page_id": "0101_a1",
+   "scan": "Oe_1_Bu_14526_0101_a1-L16_18.jpg",
+   "line": 5522,
+   "doc_line": 547
   }
  ],
  "mentions_english": [
@@ -816,7 +1047,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "giering",
    "display": "Martin Giering",
    "kind": "person",
    "surface_de": "Martin Giering",
@@ -832,7 +1063,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "duemmel-gottfried",
    "display": "Gottfried Dümmel",
    "kind": "person",
    "surface_de": "Gottfried Dümmel",
@@ -848,7 +1079,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "damt",
    "display": "Gottfried Damt",
    "kind": "person",
    "surface_de": "Gottfried Damt",
@@ -880,7 +1111,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "giering",
    "display": "Martin Giering",
    "kind": "person",
    "surface_de": "Martin Giering",
@@ -896,7 +1127,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "duemmel-gottfried",
    "display": "Gottfried Dümmel",
    "kind": "person",
    "surface_de": "Gottfried Dümmel",
@@ -960,7 +1191,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "giering",
    "display": "Martin Giering",
    "kind": "person",
    "surface_de": "Martin Giering",
@@ -976,7 +1207,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "duemmel-gottfried",
    "display": "Gottfried Dümmel",
    "kind": "person",
    "surface_de": "Gottfried Dümmel",
@@ -992,7 +1223,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "damt",
    "display": "Gottfried Damt",
    "kind": "person",
    "surface_de": "Gottfried Damt",
@@ -1000,7 +1231,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "schoenfisch",
    "display": "Christoph Schönfisch",
    "kind": "person",
    "surface_de": "Christoph Schönfisch",
@@ -1056,7 +1287,7 @@
    "page": 17
   },
   {
-   "entity": "",
+   "entity": "giering",
    "display": "Martin Giering",
    "kind": "person",
    "surface_de": "Martin Giering",
@@ -1120,7 +1351,7 @@
    "page": 18
   },
   {
-   "entity": "",
+   "entity": "brauer",
    "display": "Brauer",
    "kind": "person",
    "surface_de": "Brauer",
@@ -1144,7 +1375,7 @@
    "page": 18
   },
   {
-   "entity": "",
+   "entity": "giering",
    "display": "Martin Giering",
    "kind": "person",
    "surface_de": "Martin Giering",

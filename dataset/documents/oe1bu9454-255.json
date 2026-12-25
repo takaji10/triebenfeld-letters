@@ -168,6 +168,28 @@
    "doc_line": 26
   },
   {
+   "entity": "kaiser-alexander",
+   "display": "Kaiser Alexander I.",
+   "kind": "person",
+   "surface": "Allexander",
+   "page": 2,
+   "page_id": "0471_a1",
+   "scan": "Oe_1_Bu_9454_0471_a1-L255_02.jpg",
+   "line": 18320,
+   "doc_line": 28
+  },
+  {
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
+   "kind": "person",
+   "surface": "Kayser Franz",
+   "page": 2,
+   "page_id": "0471_a1",
+   "scan": "Oe_1_Bu_9454_0471_a1-L255_02.jpg",
+   "line": 18322,
+   "doc_line": 30
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -269,8 +291,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Emperor Franz",
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
    "kind": "person",
    "surface_de": "Kayser Franz",
    "surface_en": "Emperor Franz",

@@ -165,6 +165,17 @@
    "doc_line": 14
   },
   {
+   "entity": "coelln",
+   "display": "von Cölln",
+   "kind": "person",
+   "surface": "Cöln",
+   "page": 1,
+   "page_id": "0193_a",
+   "scan": "Oe_1_Bu_9454_0193_a-L93_01.jpg",
+   "line": 7386,
+   "doc_line": 17
+  },
+  {
    "entity": "koeckritz",
    "display": "Köckritz",
    "kind": "person",

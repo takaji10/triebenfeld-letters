@@ -190,6 +190,28 @@
    "doc_line": 10
   },
   {
+   "entity": "hellen",
+   "display": "von Hellen",
+   "kind": "person",
+   "surface": "Hellen",
+   "page": 1,
+   "page_id": "0354_b",
+   "scan": "Oe_1_Bu_9454_0354_b-L188_01.jpg",
+   "line": 13393,
+   "doc_line": 11
+  },
+  {
+   "entity": "wulffen",
+   "display": "Frau von Wulffen",
+   "kind": "person",
+   "surface": "Wulffen",
+   "page": 1,
+   "page_id": "0354_b",
+   "scan": "Oe_1_Bu_9454_0354_b-L188_01.jpg",
+   "line": 13394,
+   "doc_line": 12
+  },
+  {
    "entity": "echaust",
    "display": "Echaust",
    "kind": "person",
@@ -210,6 +232,17 @@
    "scan": "Oe_1_Bu_9454_0355_a1-L188_02.jpg",
    "line": 13419,
    "doc_line": 36
+  },
+  {
+   "entity": "grattenauer",
+   "display": "Grattenauer",
+   "kind": "person",
+   "surface": "Grattenauer",
+   "page": 2,
+   "page_id": "0355_a1",
+   "scan": "Oe_1_Bu_9454_0355_a1-L188_02.jpg",
+   "line": 13423,
+   "doc_line": 40
   },
   {
    "entity": "triebenfeld",
@@ -289,7 +322,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "hellen",
    "display": "von Hellen",
    "kind": "person",
    "surface_de": "von Hellen",
@@ -385,7 +418,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "grattenauer",
    "display": "Grattenauer",
    "kind": "person",
    "surface_de": "Grattenauer",

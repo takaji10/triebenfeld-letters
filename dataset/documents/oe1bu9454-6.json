@@ -227,6 +227,17 @@
    "doc_line": 10
   },
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 1,
+   "page_id": "0010_a",
+   "scan": "Oe_1_Bu_9454_0010_a-L6_01.jpg",
+   "line": 414,
+   "doc_line": 13
+  },
+  {
    "entity": "nesselrode",
    "display": "Nesselrode",
    "kind": "person",
@@ -519,7 +530,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "stein",
    "display": "Stein",
    "kind": "person",
    "surface_de": "Stein",

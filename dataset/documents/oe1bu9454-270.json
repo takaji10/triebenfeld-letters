@@ -191,6 +191,17 @@
    "doc_line": 17
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "König von Sachsen",
+   "page": 1,
+   "page_id": "0491_b",
+   "scan": "Oe_1_Bu_9454_0491_b-L270_01.jpg",
+   "line": 19211,
+   "doc_line": 20
+  },
+  {
    "entity": "humboldt",
    "display": "Wilhelm von Humboldt",
    "kind": "person",
@@ -246,6 +257,17 @@
    "doc_line": 33
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "Königes von Sachsen",
+   "page": 2,
+   "page_id": "0492_a1",
+   "scan": "Oe_1_Bu_9454_0492_a1-L270_02.jpg",
+   "line": 19234,
+   "doc_line": 42
+  },
+  {
    "entity": "wellington",
    "display": "Wellington",
    "kind": "person",
@@ -288,6 +310,17 @@
    "scan": "Oe_1_Bu_9454_0492_a2-L270_03.jpg",
    "line": 19244,
    "doc_line": 51
+  },
+  {
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
+   "kind": "person",
+   "surface": "Kayser Frantz",
+   "page": 3,
+   "page_id": "0492_a2",
+   "scan": "Oe_1_Bu_9454_0492_a2-L270_03.jpg",
+   "line": 19246,
+   "doc_line": 53
   },
   {
    "entity": "triebenfeld",
@@ -527,8 +560,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Emperor Franz",
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
    "kind": "person",
    "surface_de": "Kayser Frantz",
    "surface_en": "Emperor Franz",

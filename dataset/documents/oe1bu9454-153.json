@@ -68,6 +68,17 @@
  ],
  "mentions": [
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 1,
+   "page_id": "0293_a2",
+   "scan": "Oe_1_Bu_9454_0293_a2-L153_01.jpg",
+   "line": 10981,
+   "doc_line": 5
+  },
+  {
    "entity": "amelang",
    "display": "Amelang",
    "kind": "person",

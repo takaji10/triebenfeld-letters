@@ -1152,6 +1152,39 @@
    "doc_line": 296
   },
   {
+   "entity": "ebersbach",
+   "display": "Carl Gottlob Ebersbach",
+   "kind": "person",
+   "surface": "Ebersbach",
+   "page": 13,
+   "page_id": "0145_a1",
+   "scan": "Oe_1_Bu_14526_0145_a1-L22_13.jpg",
+   "line": 7258,
+   "doc_line": 308
+  },
+  {
+   "entity": "strebel",
+   "display": "Johann Georg Strebel",
+   "kind": "person",
+   "surface": "Strebel",
+   "page": 13,
+   "page_id": "0145_a1",
+   "scan": "Oe_1_Bu_14526_0145_a1-L22_13.jpg",
+   "line": 7261,
+   "doc_line": 311
+  },
+  {
+   "entity": "stude",
+   "display": "Johann Carl Stude",
+   "kind": "person",
+   "surface": "Stude",
+   "page": 13,
+   "page_id": "0145_a1",
+   "scan": "Oe_1_Bu_14526_0145_a1-L22_13.jpg",
+   "line": 7262,
+   "doc_line": 312
+  },
+  {
    "entity": "leixner",
    "display": "George Conrad Leixner",
    "kind": "person",
@@ -1359,6 +1392,17 @@
    "scan": "Oe_1_Bu_14526_0148_a2-L22_20.jpg",
    "line": 7418,
    "doc_line": 461
+  },
+  {
+   "entity": "ebersbach",
+   "display": "Carl Gottlob Ebersbach",
+   "kind": "person",
+   "surface": "Ebersbach",
+   "page": 20,
+   "page_id": "0148_a2",
+   "scan": "Oe_1_Bu_14526_0148_a2-L22_20.jpg",
+   "line": 7434,
+   "doc_line": 477
   },
   {
    "entity": "stade",
@@ -1978,7 +2022,7 @@
    "page": 13
   },
   {
-   "entity": "",
+   "entity": "ebersbach",
    "display": "Carl Gottlob Ebersbach",
    "kind": "person",
    "surface_de": "Carl Gottlob Ebersbach",
@@ -1994,7 +2038,7 @@
    "page": 13
   },
   {
-   "entity": "",
+   "entity": "stude",
    "display": "Johann Carl Stude",
    "kind": "person",
    "surface_de": "Johann Carl Stude",
@@ -2362,8 +2406,8 @@
    "page": 20
   },
   {
-   "entity": "",
-   "display": "Ebersbach",
+   "entity": "ebersbach",
+   "display": "Carl Gottlob Ebersbach",
    "kind": "person",
    "surface_de": "Ebersbach",
    "surface_en": "Ebersbach",

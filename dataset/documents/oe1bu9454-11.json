@@ -158,6 +158,28 @@
    "doc_line": 16
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "König von Sachsen",
+   "page": 1,
+   "page_id": "0018_b",
+   "scan": "Oe_1_Bu_9454_0018_b-L11_01.jpg",
+   "line": 641,
+   "doc_line": 20
+  },
+  {
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
+   "kind": "person",
+   "surface": "Kayser Franz",
+   "page": 1,
+   "page_id": "0018_b",
+   "scan": "Oe_1_Bu_9454_0018_b-L11_01.jpg",
+   "line": 642,
+   "doc_line": 21
+  },
+  {
    "entity": "talleyrand",
    "display": "Talleyrand",
    "kind": "person",
@@ -167,6 +189,17 @@
    "scan": "Oe_1_Bu_9454_0018_b-L11_01.jpg",
    "line": 642,
    "doc_line": 21
+  },
+  {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Würtemberg",
+   "page": 1,
+   "page_id": "0018_b",
+   "scan": "Oe_1_Bu_9454_0018_b-L11_01.jpg",
+   "line": 648,
+   "doc_line": 27
   },
   {
    "entity": "cosmar",
@@ -211,6 +244,17 @@
    "scan": "Oe_1_Bu_9454_0019_a1-L11_02.jpg",
    "line": 665,
    "doc_line": 43
+  },
+  {
+   "entity": "sacken",
+   "display": "Sacken (Sakken)",
+   "kind": "person",
+   "surface": "Sakkin",
+   "page": 2,
+   "page_id": "0019_a1",
+   "scan": "Oe_1_Bu_9454_0019_a1-L11_02.jpg",
+   "line": 666,
+   "doc_line": 44
   },
   {
    "entity": "eberhard",
@@ -279,6 +323,17 @@
    "doc_line": 64
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "König von Sachsen",
+   "page": 3,
+   "page_id": "0019_a2",
+   "scan": "Oe_1_Bu_9454_0019_a2-L11_03.jpg",
+   "line": 688,
+   "doc_line": 65
+  },
+  {
    "entity": "napoleon",
    "display": "Napoleon",
    "kind": "person",
@@ -332,8 +387,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Emperor Franz",
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
    "kind": "person",
    "surface_de": "Kayser Franz",
    "surface_en": "Emperor Franz",
@@ -516,8 +571,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "King of Saxony",
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
    "kind": "person",
    "surface_de": "König von Sachsen",
    "surface_en": "King of Saxony",

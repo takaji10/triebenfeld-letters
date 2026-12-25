@@ -304,6 +304,17 @@
    "doc_line": 3
   },
   {
+   "entity": "beugnitz",
+   "display": "Beugnitz",
+   "kind": "person",
+   "surface": "Beugnitz",
+   "page": 1,
+   "page_id": "0036_a2",
+   "scan": "Oe_1_Bu_14525_0036_a2-L13_01.jpg",
+   "line": 1420,
+   "doc_line": 27
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -389,7 +400,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "beugnitz",
    "display": "Beugnitz",
    "kind": "person",
    "surface_de": "Beugnitz",

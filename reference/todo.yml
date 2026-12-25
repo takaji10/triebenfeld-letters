@@ -1,24 +1,6 @@
 # The to-do list: the one source (docs/TODO_PAGE_PLAN.md). Edit here, run pipeline/todo/build_todo.py,
 # commit this file, site/_data/todo.yml and docs/TODO.md together. Fields: pipeline/todo/build_todo.py.
 items:
-- id: t1018-oe1bu9454-names
-  group: The holdings (found 2026-12-01)
-  title: 'Letters to Prince Hohenlohe-Ingelfingen: is "Goesch" Göschel, and who else gets an entry?'
-  kind: decision
-  text: 'Checking the letters against the scans gave some people new spellings. "Privy Councillor Goesch" (letter
-    242) and "Goerch" (letter 247) are very probably Göschel, who acted for the House of Hohenlohe at the Congress
-    of Vienna; the People page now lists both letters under him. Eight other people are named in three or more letters and have no entry on
-    the People page: Wildegans, Wunster, Coste, Goldstücker, Stubenrauch, Strachwitz, Deter and Grattenauer.'
-  options:
-  - Göschel is right; add entries for all eight
-  - Göschel is right; leave the eight without entries
-  - Keep Goesch and Goerch apart from Göschel
-  links:
-  - type: unit
-    slug: oe1bu9454
-    label: Oe 1 Bü 9454
-  nc: 'People in Oe 1 Bü 9454 after the scan check (2026-12-25)'
-  audit_note: ''
 - id: t1017-site-experience-trial
   group: The site as a visitor meets it (2026-12-24)
   title: 'Decide whether to build the trial of a new home page'
@@ -680,6 +662,12 @@ items:
   nc: ''
   audit_note: ''
 done:
+- id: t1018-oe1bu9454-names
+  title: 'Letters to Prince Hohenlohe-Ingelfingen: is "Goesch" Göschel, and who else gets an entry?'
+  date: '2026-12-25'
+  answer: Goesch and Goerch are taken for Göschel. A person named in more than one document gets an entry, and every name can be searched.
+  note: 121 entries are added, from all the holdings whose translations record names. The search on the People page also finds
+    the names without an entry and the spellings the documents use.
 - id: t1014-nr12368-spot-sheet
   title: 'Nr. 12368: the ten readings on the spot sheet'
   date: '2026-12-23'

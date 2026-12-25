@@ -203,6 +203,17 @@
    "doc_line": 16
   },
   {
+   "entity": "koenig-oberamtmann",
+   "display": "König",
+   "kind": "person",
+   "surface": "König",
+   "page": 1,
+   "page_id": "0414_b",
+   "scan": "Oe_1_Bu_9454_0414_b-L221_01.jpg",
+   "line": 15963,
+   "doc_line": 18
+  },
+  {
    "entity": "weigel",
    "display": "Carl Ferdinand Weigel",
    "kind": "person",

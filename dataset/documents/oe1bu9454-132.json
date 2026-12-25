@@ -138,6 +138,17 @@
    "doc_line": 5
   },
   {
+   "entity": "stubenrauch",
+   "display": "Stubenrauch",
+   "kind": "person",
+   "surface": "Stubenrauch",
+   "page": 1,
+   "page_id": "0251_a2",
+   "scan": "Oe_1_Bu_9454_0251_a2-L132_01.jpg",
+   "line": 9444,
+   "doc_line": 17
+  },
+  {
    "entity": "glenck",
    "display": "Glenck",
    "kind": "person",
@@ -149,6 +160,17 @@
    "doc_line": 21
   },
   {
+   "entity": "stubenrauch",
+   "display": "Stubenrauch",
+   "kind": "person",
+   "surface": "Stubenrauch",
+   "page": 2,
+   "page_id": "0252_a1",
+   "scan": "Oe_1_Bu_9454_0252_a1-L132_02.jpg",
+   "line": 9458,
+   "doc_line": 30
+  },
+  {
    "entity": "glenck",
    "display": "Glenck",
    "kind": "person",
@@ -158,6 +180,17 @@
    "scan": "Oe_1_Bu_9454_0252_a1-L132_02.jpg",
    "line": 9465,
    "doc_line": 37
+  },
+  {
+   "entity": "stubenrauch",
+   "display": "Stubenrauch",
+   "kind": "person",
+   "surface": "Stubenrauch",
+   "page": 3,
+   "page_id": "0252_a2",
+   "scan": "Oe_1_Bu_9454_0252_a2-L132_03.jpg",
+   "line": 9478,
+   "doc_line": 49
   },
   {
    "entity": "triebenfeld",

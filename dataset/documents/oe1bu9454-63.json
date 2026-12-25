@@ -253,6 +253,17 @@
    "doc_line": 52
   },
   {
+   "entity": "ostarszewski",
+   "display": "Ostarszewski",
+   "kind": "person",
+   "surface": "Ostarszewski",
+   "page": 3,
+   "page_id": "0119_a2",
+   "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
+   "line": 4837,
+   "doc_line": 53
+  },
+  {
    "entity": "hecker",
    "display": "Hecker",
    "kind": "person",
@@ -275,10 +286,32 @@
    "doc_line": 55
   },
   {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 3,
+   "page_id": "0119_a2",
+   "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
+   "line": 4839,
+   "doc_line": 55
+  },
+  {
    "entity": "cabanis",
    "display": "Cabanis",
    "kind": "person",
    "surface": "Cabanis",
+   "page": 3,
+   "page_id": "0119_a2",
+   "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
+   "line": 4840,
+   "doc_line": 56
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonapartes",
    "page": 3,
    "page_id": "0119_a2",
    "scan": "Oe_1_Bu_9454_0119_a2-L63_03.jpg",
@@ -385,6 +418,17 @@
    "doc_line": 67
   },
   {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparten",
+   "page": 4,
+   "page_id": "0120_a",
+   "scan": "Oe_1_Bu_9454_0120_a-L63_04.jpg",
+   "line": 4854,
+   "doc_line": 69
+  },
+  {
    "entity": "honrichs",
    "display": "Honrichs",
    "kind": "person",
@@ -396,10 +440,32 @@
    "doc_line": 71
   },
   {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 4,
+   "page_id": "0120_a",
+   "scan": "Oe_1_Bu_9454_0120_a-L63_04.jpg",
+   "line": 4856,
+   "doc_line": 71
+  },
+  {
    "entity": "niedzwiecki",
    "display": "Maciej Niedźwiecki",
    "kind": "person",
    "surface": "Niedźwiecki",
+   "page": 4,
+   "page_id": "0120_a",
+   "scan": "Oe_1_Bu_9454_0120_a-L63_04.jpg",
+   "line": 4858,
+   "doc_line": 73
+  },
+  {
+   "entity": "ostarszewski",
+   "display": "Ostarszewski",
+   "kind": "person",
+   "surface": "Ostarszewski",
    "page": 4,
    "page_id": "0120_a",
    "scan": "Oe_1_Bu_9454_0120_a-L63_04.jpg",
@@ -651,7 +717,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "ostarszewski",
    "display": "Ostarszewski",
    "kind": "person",
    "surface_de": "Ostarszewski",
@@ -659,8 +725,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparte",
    "surface_en": "Bonaparte",
@@ -763,23 +829,23 @@
    "page": 4
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparte",
    "surface_en": "Bonaparte",
    "page": 4
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparten",
    "surface_en": "Bonaparte",
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "ostarszewski",
    "display": "Ostarszewski",
    "kind": "person",
    "surface_de": "Ostarszewski",

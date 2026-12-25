@@ -135,6 +135,28 @@
  ],
  "mentions": [
   {
+   "entity": "nothardt",
+   "display": "von Nothardt",
+   "kind": "person",
+   "surface": "Nothardt",
+   "page": 1,
+   "page_id": "0290_b",
+   "scan": "Oe_1_Bu_9454_0290_b-L151_01.jpg",
+   "line": 10873,
+   "doc_line": 6
+  },
+  {
+   "entity": "harlem",
+   "display": "von Harlem",
+   "kind": "person",
+   "surface": "Harlem",
+   "page": 1,
+   "page_id": "0290_b",
+   "scan": "Oe_1_Bu_9454_0290_b-L151_01.jpg",
+   "line": 10876,
+   "doc_line": 9
+  },
+  {
    "entity": "noldichen",
    "display": "Nöldichen",
    "kind": "person",
@@ -144,6 +166,17 @@
    "scan": "Oe_1_Bu_9454_0290_b-L151_01.jpg",
    "line": 10876,
    "doc_line": 9
+  },
+  {
+   "entity": "nothardt",
+   "display": "von Nothardt",
+   "kind": "person",
+   "surface": "Nothardt",
+   "page": 1,
+   "page_id": "0290_b",
+   "scan": "Oe_1_Bu_9454_0290_b-L151_01.jpg",
+   "line": 10877,
+   "doc_line": 10
   },
   {
    "entity": "voss",
@@ -166,6 +199,17 @@
    "scan": "Oe_1_Bu_9454_0291_a1-L151_02.jpg",
    "line": 10902,
    "doc_line": 34
+  },
+  {
+   "entity": "nerlich",
+   "display": "Nerlich",
+   "kind": "person",
+   "surface": "Nerlich",
+   "page": 2,
+   "page_id": "0291_a1",
+   "scan": "Oe_1_Bu_9454_0291_a1-L151_02.jpg",
+   "line": 10906,
+   "doc_line": 38
   },
   {
    "entity": "lichnowski",
@@ -203,8 +247,8 @@
  ],
  "mentions_english": [
   {
-   "entity": "",
-   "display": "Nothardt",
+   "entity": "nothardt",
+   "display": "von Nothardt",
    "kind": "person",
    "surface_de": "Nothardt",
    "surface_en": "Nothardt",
@@ -291,7 +335,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "nerlich",
    "display": "Nerlich",
    "kind": "person",
    "surface_de": "Nerlich",

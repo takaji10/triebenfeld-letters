@@ -144,6 +144,28 @@
    "doc_line": 10
   },
   {
+   "entity": "bergemann",
+   "display": "Bergemann",
+   "kind": "person",
+   "surface": "Bergemann",
+   "page": 1,
+   "page_id": "0367_b",
+   "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
+   "line": 13927,
+   "doc_line": 11
+  },
+  {
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
+   "kind": "person",
+   "surface": "Kramplitz",
+   "page": 1,
+   "page_id": "0367_b",
+   "scan": "Oe_1_Bu_9454_0367_b-L192_01.jpg",
+   "line": 13927,
+   "doc_line": 11
+  },
+  {
    "entity": "rybbeck",
    "display": "Ribbeck",
    "kind": "person",
@@ -280,15 +302,15 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Kramplitz",
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
    "kind": "person",
    "surface_de": "Kramplitz",
    "surface_en": "Kramplitz",
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "bergemann",
    "display": "Bergemann",
    "kind": "person",
    "surface_de": "Bergemann",

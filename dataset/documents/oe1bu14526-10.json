@@ -674,6 +674,17 @@
    "doc_line": 318
   },
   {
+   "entity": "brauer",
+   "display": "Brauer",
+   "kind": "person",
+   "surface": "Brauer",
+   "page": 11,
+   "page_id": "0062_a2",
+   "scan": "Oe_1_Bu_14526_0062_a2-L10_11.jpg",
+   "line": 3232,
+   "doc_line": 319
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -782,6 +793,17 @@
    "scan": "Oe_1_Bu_14526_0064_a2-L10_15.jpg",
    "line": 3329,
    "doc_line": 412
+  },
+  {
+   "entity": "grattenauer",
+   "display": "Grattenauer",
+   "kind": "person",
+   "surface": "Grattenauer",
+   "page": 15,
+   "page_id": "0064_a2",
+   "scan": "Oe_1_Bu_14526_0064_a2-L10_15.jpg",
+   "line": 3330,
+   "doc_line": 413
   },
   {
    "entity": "schenck",
@@ -993,7 +1015,7 @@
    "page": 11
   },
   {
-   "entity": "",
+   "entity": "brauer",
    "display": "Brauer",
    "kind": "person",
    "surface_de": "Brauer",

@@ -243,6 +243,28 @@
    "doc_line": 94
   },
   {
+   "entity": "girard",
+   "display": "Girard",
+   "kind": "person",
+   "surface": "Girard",
+   "page": 4,
+   "page_id": "0042_a2",
+   "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
+   "line": 1672,
+   "doc_line": 95
+  },
+  {
+   "entity": "haugt",
+   "display": "Haugt",
+   "kind": "person",
+   "surface": "Haupt",
+   "page": 4,
+   "page_id": "0042_a2",
+   "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
+   "line": 1672,
+   "doc_line": 95
+  },
+  {
    "entity": "zerboni",
    "display": "Zerboni",
    "kind": "person",
@@ -285,6 +307,17 @@
    "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
    "line": 1677,
    "doc_line": 100
+  },
+  {
+   "entity": "seher-thoss",
+   "display": "Graf von Seher-Thoss",
+   "kind": "person",
+   "surface": "Seher Toßsche",
+   "page": 4,
+   "page_id": "0042_a2",
+   "scan": "Oe_1_Bu_9454_0042_a2-L24_04.jpg",
+   "line": 1678,
+   "doc_line": 101
   },
   {
    "entity": "prusimska",

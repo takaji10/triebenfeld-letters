@@ -323,6 +323,17 @@
    "scan": "Oe_1_Bu_9454_0261_a2-L135_03.jpg",
    "line": 9825,
    "doc_line": 69
+  },
+  {
+   "entity": "stubenrauch",
+   "display": "Stubenrauch",
+   "kind": "person",
+   "surface": "Stubenrauch",
+   "page": 3,
+   "page_id": "0261_a2",
+   "scan": "Oe_1_Bu_9454_0261_a2-L135_03.jpg",
+   "line": 9830,
+   "doc_line": 74
   }
  ],
  "mentions_english": [
@@ -511,7 +522,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "stubenrauch",
    "display": "Stubenrauch",
    "kind": "person",
    "surface_de": "Stubenrauch",

@@ -133,6 +133,17 @@
    "doc_line": 16
   },
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 1,
+   "page_id": "0524_a2",
+   "scan": "Oe_1_Bu_9454_0524_a2-L291_01.jpg",
+   "line": 20777,
+   "doc_line": 18
+  },
+  {
    "entity": "nesselrode",
    "display": "Nesselrode",
    "kind": "person",
@@ -142,6 +153,17 @@
    "scan": "Oe_1_Bu_9454_0524_a2-L291_01.jpg",
    "line": 20778,
    "doc_line": 19
+  },
+  {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 1,
+   "page_id": "0524_a2",
+   "scan": "Oe_1_Bu_9454_0524_a2-L291_01.jpg",
+   "line": 20780,
+   "doc_line": 21
   },
   {
    "entity": "cosmar",
@@ -155,6 +177,17 @@
    "doc_line": 24
   },
   {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König v. Würtemberg",
+   "page": 2,
+   "page_id": "0525_a1",
+   "scan": "Oe_1_Bu_9454_0525_a1-L291_02.jpg",
+   "line": 20799,
+   "doc_line": 39
+  },
+  {
    "entity": "koppe",
    "display": "Koppe",
    "kind": "person",
@@ -166,6 +199,17 @@
    "doc_line": 44
   },
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 2,
+   "page_id": "0525_a1",
+   "scan": "Oe_1_Bu_9454_0525_a1-L291_02.jpg",
+   "line": 20805,
+   "doc_line": 45
+  },
+  {
    "entity": "hardenberg",
    "display": "Hardenberg",
    "kind": "person",
@@ -175,6 +219,17 @@
    "scan": "Oe_1_Bu_9454_0525_a1-L291_02.jpg",
    "line": 20806,
    "doc_line": 46
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolph",
+   "page": 2,
+   "page_id": "0525_a1",
+   "scan": "Oe_1_Bu_9454_0525_a1-L291_02.jpg",
+   "line": 20808,
+   "doc_line": 48
   },
   {
    "entity": "triebenfeld",
@@ -254,7 +309,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "stein",
    "display": "Stein",
    "kind": "person",
    "surface_de": "Stein",
@@ -326,8 +381,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "King of Württemberg",
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
    "kind": "person",
    "surface_de": "König v. Würtemberg",
    "surface_en": "King of Württemberg",
@@ -382,7 +437,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "stein",
    "display": "Stein",
    "kind": "person",
    "surface_de": "Stein",
@@ -390,8 +445,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Adolph",
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
    "kind": "person",
    "surface_de": "Adolph",
    "surface_en": "Adolph",

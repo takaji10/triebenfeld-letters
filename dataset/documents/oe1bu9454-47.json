@@ -211,6 +211,17 @@
    "doc_line": 5
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "König von Sachsen",
+   "page": 1,
+   "page_id": "0089_b",
+   "scan": "Oe_1_Bu_9454_0089_b-L47_01.jpg",
+   "line": 3528,
+   "doc_line": 9
+  },
+  {
    "entity": "hawich",
    "display": "Hawich",
    "kind": "person",
@@ -231,6 +242,28 @@
    "scan": "Oe_1_Bu_9454_0089_b-L47_01.jpg",
    "line": 3533,
    "doc_line": 14
+  },
+  {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "Königes von Sachsen",
+   "page": 1,
+   "page_id": "0089_b",
+   "scan": "Oe_1_Bu_9454_0089_b-L47_01.jpg",
+   "line": 3546,
+   "doc_line": 27
+  },
+  {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "Königs von Sachsen",
+   "page": 2,
+   "page_id": "0090_a1",
+   "scan": "Oe_1_Bu_9454_0090_a1-L47_02.jpg",
+   "line": 3556,
+   "doc_line": 36
   },
   {
    "entity": "oppenheimer",

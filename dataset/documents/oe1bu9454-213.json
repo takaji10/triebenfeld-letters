@@ -230,6 +230,17 @@
  ],
  "mentions": [
   {
+   "entity": "nassalski",
+   "display": "Nassalski",
+   "kind": "person",
+   "surface": "Nassalski",
+   "page": 1,
+   "page_id": "0397_b",
+   "scan": "Oe_1_Bu_9454_0397_b-L213_01.jpg",
+   "line": 15094,
+   "doc_line": 12
+  },
+  {
    "entity": "oppenheimer",
    "display": "Oppenheimer",
    "kind": "person",
@@ -252,6 +263,17 @@
    "doc_line": 16
   },
   {
+   "entity": "seher-thoss",
+   "display": "Graf von Seher-Thoss",
+   "kind": "person",
+   "surface": "Seher Thos",
+   "page": 1,
+   "page_id": "0397_b",
+   "scan": "Oe_1_Bu_9454_0397_b-L213_01.jpg",
+   "line": 15098,
+   "doc_line": 16
+  },
+  {
    "entity": "weigel",
    "display": "Carl Ferdinand Weigel",
    "kind": "person",
@@ -263,6 +285,17 @@
    "doc_line": 16
   },
   {
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
+   "surface": "Königes von Sachsen",
+   "page": 2,
+   "page_id": "0398_a1",
+   "scan": "Oe_1_Bu_9454_0398_a1-L213_02.jpg",
+   "line": 15110,
+   "doc_line": 27
+  },
+  {
    "entity": "niedzwiecki",
    "display": "Maciej Niedźwiecki",
    "kind": "person",
@@ -272,6 +305,17 @@
    "scan": "Oe_1_Bu_9454_0398_a1-L213_02.jpg",
    "line": 15115,
    "doc_line": 32
+  },
+  {
+   "entity": "nassalski",
+   "display": "Nassalski",
+   "kind": "person",
+   "surface": "Nossalski",
+   "page": 2,
+   "page_id": "0398_a1",
+   "scan": "Oe_1_Bu_9454_0398_a1-L213_02.jpg",
+   "line": 15117,
+   "doc_line": 34
   },
   {
    "entity": "rybbeck",
@@ -394,7 +438,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "nassalski",
    "display": "Nassalski",
    "kind": "person",
    "surface_de": "Nassalski",
@@ -442,8 +486,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Seher Thos",
+   "entity": "seher-thoss",
+   "display": "Graf von Seher-Thoss",
    "kind": "person",
    "surface_de": "Seher Thos",
    "surface_en": "Seher Thos",
@@ -506,9 +550,9 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "King of Saxony",
-   "kind": "other",
+   "entity": "koenig-sachsen",
+   "display": "Friedrich August I., König von Sachsen",
+   "kind": "person",
    "surface_de": "Königes von Sachsen",
    "surface_en": "King of Saxony",
    "page": 2
@@ -522,8 +566,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Nossalski",
+   "entity": "nassalski",
+   "display": "Nassalski",
    "kind": "person",
    "surface_de": "Nossalski",
    "surface_en": "Nossalski",

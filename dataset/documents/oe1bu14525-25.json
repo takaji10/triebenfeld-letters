@@ -250,6 +250,17 @@
    "doc_line": 62
   },
   {
+   "entity": "marwitz",
+   "display": "von der Marwitz",
+   "kind": "person",
+   "surface": "Marwitz",
+   "page": 3,
+   "page_id": "0113_a2",
+   "scan": "Oe_1_Bu_14525_0113_a2-L25_03.jpg",
+   "line": 3289,
+   "doc_line": 69
+  },
+  {
    "entity": "michaelis-christiane",
    "display": "Christiane Dorothea Michaelis",
    "kind": "person",
@@ -281,6 +292,39 @@
    "scan": "Oe_1_Bu_14525_0114_a2-L25_05.jpg",
    "line": 3334,
    "doc_line": 112
+  },
+  {
+   "entity": "braunschweig",
+   "display": "von Braunschweig",
+   "kind": "person",
+   "surface": "Braunschweig",
+   "page": 5,
+   "page_id": "0114_a2",
+   "scan": "Oe_1_Bu_14525_0114_a2-L25_05.jpg",
+   "line": 3339,
+   "doc_line": 117
+  },
+  {
+   "entity": "bormann",
+   "display": "Bormann",
+   "kind": "person",
+   "surface": "Bormann",
+   "page": 5,
+   "page_id": "0114_a2",
+   "scan": "Oe_1_Bu_14525_0114_a2-L25_05.jpg",
+   "line": 3340,
+   "doc_line": 118
+  },
+  {
+   "entity": "fest",
+   "display": "Fest",
+   "kind": "person",
+   "surface": "Fest",
+   "page": 5,
+   "page_id": "0114_a2",
+   "scan": "Oe_1_Bu_14525_0114_a2-L25_05.jpg",
+   "line": 3341,
+   "doc_line": 119
   },
   {
    "entity": "glenck",
@@ -643,7 +687,7 @@
    "page": 5
   },
   {
-   "entity": "",
+   "entity": "bormann",
    "display": "Bormann",
    "kind": "person",
    "surface_de": "Bormann",
@@ -651,7 +695,7 @@
    "page": 5
   },
   {
-   "entity": "",
+   "entity": "fest",
    "display": "Fest",
    "kind": "person",
    "surface_de": "Fest",

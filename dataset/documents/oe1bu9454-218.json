@@ -407,6 +407,28 @@
    "doc_line": 68
   },
   {
+   "entity": "epstein",
+   "display": "Epstein",
+   "kind": "person",
+   "surface": "Epsteinsche",
+   "page": 4,
+   "page_id": "0411_a",
+   "scan": "Oe_1_Bu_9454_0411_a-L218_04.jpg",
+   "line": 15833,
+   "doc_line": 75
+  },
+  {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schliefen",
+   "page": 4,
+   "page_id": "0411_a",
+   "scan": "Oe_1_Bu_9454_0411_a-L218_04.jpg",
+   "line": 15835,
+   "doc_line": 77
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -660,7 +682,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "epstein",
    "display": "Epstein",
    "kind": "person",
    "surface_de": "Epsteinsche",
@@ -668,8 +690,8 @@
    "page": 4
   },
   {
-   "entity": "",
-   "display": "Schlieffen",
+   "entity": "schlieffen",
+   "display": "von Schliefen",
    "kind": "person",
    "surface_de": "Schliefen",
    "surface_en": "Schlieffen",

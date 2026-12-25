@@ -98,6 +98,17 @@
  ],
  "mentions": [
   {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "Würtembergischen Monarchens",
+   "page": 1,
+   "page_id": "0480_b",
+   "scan": "Oe_1_Bu_9454_0480_b-L263_01.jpg",
+   "line": 18718,
+   "doc_line": 4
+  },
+  {
    "entity": "winzingerode",
    "display": "Winzingerode",
    "kind": "person",

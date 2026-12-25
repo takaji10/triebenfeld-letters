@@ -150,6 +150,17 @@
    "doc_line": 14
   },
   {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 1,
+   "page_id": "0083_b",
+   "scan": "Oe_1_Bu_9454_0083_b-L44_01.jpg",
+   "line": 3361,
+   "doc_line": 17
+  },
+  {
    "entity": "lahr",
    "display": "van der Lahr",
    "kind": "person",
@@ -181,6 +192,17 @@
    "scan": "Oe_1_Bu_9454_0083_b-L44_01.jpg",
    "line": 3363,
    "doc_line": 19
+  },
+  {
+   "entity": "mathieu",
+   "display": "Mathieu",
+   "kind": "person",
+   "surface": "Mathieu",
+   "page": 2,
+   "page_id": "0084_a1",
+   "scan": "Oe_1_Bu_9454_0084_a1-L44_02.jpg",
+   "line": 3374,
+   "doc_line": 29
   },
   {
    "entity": "michaelis-kaufmann",
@@ -253,7 +275,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "coste",
    "display": "Coste",
    "kind": "person",
    "surface_de": "Coste",
@@ -301,7 +323,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "mathieu",
    "display": "Mathieu",
    "kind": "person",
    "surface_de": "Mathieu",

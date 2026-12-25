@@ -107,6 +107,17 @@
    "doc_line": 8
   },
   {
+   "entity": "henneberg",
+   "display": "Henneberg",
+   "kind": "person",
+   "surface": "Henneberg",
+   "page": 1,
+   "page_id": "0022_a",
+   "scan": "Oe_1_Bu_9454_0022_a-L14_01.jpg",
+   "line": 779,
+   "doc_line": 13
+  },
+  {
    "entity": "eberhard",
    "display": "Eberhard",
    "kind": "person",
@@ -163,7 +174,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "henneberg",
    "display": "Henneberg",
    "kind": "person",
    "surface_de": "Henneberg",

@@ -101,6 +101,17 @@
    "doc_line": 12
   },
   {
+   "entity": "haugt",
+   "display": "Haugt",
+   "kind": "person",
+   "surface": "Haugsche",
+   "page": 1,
+   "page_id": "0302_a2",
+   "scan": "Oe_1_Bu_9454_0302_a2-L159_01.jpg",
+   "line": 11333,
+   "doc_line": 12
+  },
+  {
    "entity": "kuh",
    "display": "Gebrüder Kuh",
    "kind": "person",

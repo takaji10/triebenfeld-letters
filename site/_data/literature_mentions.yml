@@ -1733,6 +1733,9 @@ person:
     - key: 2-25
       en: Part 2, p. 25
       de: Heft 2, S. 25
+    - key: 2-27
+      en: Part 2, p. 27
+      de: Heft 2, S. 27
     - key: 2-28
       en: Part 2, p. 28
       de: Heft 2, S. 28
@@ -1754,6 +1757,12 @@ person:
     - key: 2-56
       en: Part 2, p. 56
       de: Heft 2, S. 56
+    - key: 2-58
+      en: Part 2, p. 58
+      de: Heft 2, S. 58
+    - key: 2-64
+      en: Part 2, p. 64
+      de: Heft 2, S. 64
     - key: 2-93
       en: Part 2, p. 93
       de: Heft 2, S. 93
@@ -1775,6 +1784,9 @@ person:
     - key: 3-55
       en: Part 3, p. 55
       de: Heft 3, S. 55
+    - key: 3-56
+      en: Part 3, p. 56
+      de: Heft 3, S. 56
     - key: 3-57
       en: Part 3, p. 57
       de: Heft 3, S. 57
@@ -1826,6 +1838,18 @@ person:
     - key: '92'
       en: p. 92
       de: S. 92
+  - work: pachonski1973
+    cite: Pachoński (1973)
+    pages:
+    - key: '250'
+      en: p. 250
+      de: S. 250
+    - key: '252'
+      en: p. 252
+      de: S. 252
+    - key: '254'
+      en: p. 254
+      de: S. 254
   - work: pachonski1982
     cite: Pachoński (1984)
     pages:

@@ -258,6 +258,50 @@
    "doc_line": 87
   },
   {
+   "entity": "goetz-posen",
+   "display": "von Götz",
+   "kind": "person",
+   "surface": "Götze",
+   "page": 6,
+   "page_id": "0124_a1",
+   "scan": "Oe_1_Bu_14525_0124_a1-L28_06.jpg",
+   "line": 3534,
+   "doc_line": 96
+  },
+  {
+   "entity": "diederichs",
+   "display": "Diederichs",
+   "kind": "person",
+   "surface": "Dieterichs",
+   "page": 6,
+   "page_id": "0124_a1",
+   "scan": "Oe_1_Bu_14525_0124_a1-L28_06.jpg",
+   "line": 3535,
+   "doc_line": 97
+  },
+  {
+   "entity": "fest",
+   "display": "Fest",
+   "kind": "person",
+   "surface": "Fest",
+   "page": 6,
+   "page_id": "0124_a1",
+   "scan": "Oe_1_Bu_14525_0124_a1-L28_06.jpg",
+   "line": 3536,
+   "doc_line": 98
+  },
+  {
+   "entity": "john",
+   "display": "John",
+   "kind": "person",
+   "surface": "John.",
+   "page": 6,
+   "page_id": "0124_a1",
+   "scan": "Oe_1_Bu_14525_0124_a1-L28_06.jpg",
+   "line": 3536,
+   "doc_line": 98
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -439,16 +483,16 @@
    "page": 6
   },
   {
-   "entity": "",
-   "display": "Götze",
+   "entity": "goetz-posen",
+   "display": "von Götz",
    "kind": "person",
    "surface_de": "Götze",
    "surface_en": "Götze",
    "page": 6
   },
   {
-   "entity": "",
-   "display": "Dieterichs",
+   "entity": "diederichs",
+   "display": "Diederichs",
    "kind": "person",
    "surface_de": "Dieterichs",
    "surface_en": "Dieterichs",

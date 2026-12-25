@@ -119,6 +119,28 @@
    "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
    "line": 453,
    "doc_line": 26
+  },
+  {
+   "entity": "baumgart",
+   "display": "Baumgart",
+   "kind": "person",
+   "surface": "Baumgart",
+   "page": 1,
+   "page_id": "0017_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
+   "line": 458,
+   "doc_line": 31
+  },
+  {
+   "entity": "schroener",
+   "display": "Schroener",
+   "kind": "person",
+   "surface": "Schroener",
+   "page": 1,
+   "page_id": "0017_a2",
+   "scan": "I_HA_Rep_7_C_Nr_3709_0017_a2-L8_01.jpg",
+   "line": 460,
+   "doc_line": 33
   }
  ],
  "mentions_english": [
@@ -187,7 +209,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "schroener",
    "display": "Schroener",
    "kind": "person",
    "surface_de": "Schroener",

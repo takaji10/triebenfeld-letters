@@ -77,6 +77,28 @@
    "doc_line": 2
   },
   {
+   "entity": "homuth",
+   "display": "Homuth",
+   "kind": "person",
+   "surface": "Homuth",
+   "page": 1,
+   "page_id": "0238_a2",
+   "scan": "Oe_1_Bu_9454_0238_a2-L118c_01.jpg",
+   "line": 8991,
+   "doc_line": 4
+  },
+  {
+   "entity": "homuth",
+   "display": "Homuth",
+   "kind": "person",
+   "surface": "Homuth",
+   "page": 1,
+   "page_id": "0238_a2",
+   "scan": "Oe_1_Bu_9454_0238_a2-L118c_01.jpg",
+   "line": 9000,
+   "doc_line": 13
+  },
+  {
    "entity": "cabanis",
    "display": "Cabanis",
    "kind": "person",
@@ -117,7 +139,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "homuth",
    "display": "Homuth",
    "kind": "person",
    "surface_de": "Homuth",

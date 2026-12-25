@@ -85,7 +85,11 @@
       if (/\s/.test(ch)) {
         while (i + 1 < chars.length && /\s/.test(chars[i + 1])) i++;
         out += '\\s+';
-      } else out += classFor(ch, !o.cs, o.accents);
+      } else {
+        // the text completes abbreviations in brackets, "K[öckritz]": the word is found all the same
+        if (i && !/\s/.test(chars[i - 1])) out += '[\\[\\]]?';
+        out += classFor(ch, !o.cs, o.accents);
+      }
     }
     if (o.whole) out = '(?<![\\p{L}\\p{N}])(?:' + out + ')(?![\\p{L}\\p{N}])';
     return out;

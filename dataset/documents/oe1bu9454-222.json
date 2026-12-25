@@ -179,6 +179,17 @@
    "doc_line": 8
   },
   {
+   "entity": "richter-diener",
+   "display": "Richter",
+   "kind": "person",
+   "surface": "Richter",
+   "page": 1,
+   "page_id": "0416_b",
+   "scan": "Oe_1_Bu_9454_0416_b-L222_01.jpg",
+   "line": 16037,
+   "doc_line": 13
+  },
+  {
    "entity": "stoessel",
    "display": "Stössel",
    "kind": "person",
@@ -444,7 +455,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "richter-diener",
    "display": "Richter",
    "kind": "person",
    "surface_de": "Richter",

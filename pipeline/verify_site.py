@@ -1193,6 +1193,23 @@ def main():
     if not _short:
         print(f'  every page of {_docs} translated documents has its English')
 
+    # ---- the search over every name (the editor, 2026-12-25) ---------------
+    # "It should be possible to search for all names": the People page's list of names without an
+    # entry must be there and agree with the documents and entries it was made from.
+    import json as _nj
+    with open(os.path.join(ROOT, 'site', 'assets', 'search-names.json'), encoding='utf-8') as _fh:
+        _nm = _nj.load(_fh)
+    with open(os.path.join(ROOT, 'site', 'assets', 'cards.json'), encoding='utf-8') as _fh:
+        _uids = {_c['uid'] for _c in _nj.load(_fh)}
+    with open(os.path.join(ROOT, 'site', '_data', 'people.yml'), encoding='utf-8') as _fh:
+        _slugs = {_p['slug'] for _p in _py.safe_load(_fh)}
+    _bad = [_o[0] for _o in _nm['others'] if not _o[2] or set(_o[2]) - _uids]
+    _old = sorted(set(_nm['forms']) - _slugs)
+    if not _nm['others'] or _bad or _old:
+        fail(f'search-names.json is out of date (run pipeline/build/search_indexes.py): {(_bad + _old)[:8]}')
+    else:
+        print(f"  the People page's search holds {len(_nm['others'])} names without an entry")
+
     # ---- summary ----------------------------------------------------------
     print()
     if failures:

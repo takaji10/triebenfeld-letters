@@ -88,6 +88,17 @@
    "doc_line": 10
   },
   {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Würtemberg",
+   "page": 1,
+   "page_id": "0020_b",
+   "scan": "Oe_1_Bu_9454_0020_b-L12_01.jpg",
+   "line": 706,
+   "doc_line": 15
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",

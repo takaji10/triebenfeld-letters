@@ -152,6 +152,8 @@ already and then only half done). After the English of a batch:
    registered person under a new spelling: widen the pattern. A new person: an entry in `reference/people.yml`,
    a bio in both languages and a heading, when named in several letters or known to history; a name read once stays
    without an entry and is listed for the editor. An identification of Claude's goes to NEEDS_CONFIRMATION.
+   Then `python pipeline/review/names_without_entry.py`: whoever is named in **more than one document** gets an entry
+   (the editor, 2026-12-25). A name in one document needs none: the People page's search finds it by itself.
 2. `python pipeline/review/quote_check.py`: quotations on the era pages, the timeline and the literature's notes
    that no document has any more.
 3. The summaries in **both** languages, against the list of what changed in substance.

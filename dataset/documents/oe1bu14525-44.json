@@ -136,6 +136,17 @@
    "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
    "line": 4130,
    "doc_line": 26
+  },
+  {
+   "entity": "enger",
+   "display": "Enger",
+   "kind": "person",
+   "surface": "Enge",
+   "page": 1,
+   "page_id": "0155_b",
+   "scan": "Oe_1_Bu_14525_0155_b-L44_01.jpg",
+   "line": 4132,
+   "doc_line": 28
   }
  ],
  "mentions_english": [
@@ -204,8 +215,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Enge",
+   "entity": "enger",
+   "display": "Enger",
    "kind": "person",
    "surface_de": "Enge",
    "surface_en": "Enge",

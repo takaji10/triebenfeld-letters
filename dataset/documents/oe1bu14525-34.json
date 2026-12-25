@@ -90,6 +90,17 @@
    "doc_line": 8
   },
   {
+   "entity": "goetz-posen",
+   "display": "von Götz",
+   "kind": "person",
+   "surface": "Götz",
+   "page": 1,
+   "page_id": "0135_b",
+   "scan": "Oe_1_Bu_14525_0135_b-L34_01.jpg",
+   "line": 3689,
+   "doc_line": 16
+  },
+  {
    "entity": "glenck",
    "display": "Glenck",
    "kind": "person",
@@ -167,8 +178,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Götz",
+   "entity": "goetz-posen",
+   "display": "von Götz",
    "kind": "person",
    "surface_de": "Götz",
    "surface_en": "Götz",

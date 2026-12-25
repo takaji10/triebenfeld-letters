@@ -295,6 +295,17 @@
    "doc_line": 42
   },
   {
+   "entity": "klewitz",
+   "display": "von Klewitz",
+   "kind": "person",
+   "surface": "Klewitz",
+   "page": 2,
+   "page_id": "0167_a1",
+   "scan": "Oe_1_Bu_9454_0167_a1-L79_02.jpg",
+   "line": 6538,
+   "doc_line": 43
+  },
+  {
    "entity": "michaelis-hoffiskal",
    "display": "Michaelis (court fiscal)",
    "kind": "person",
@@ -310,6 +321,17 @@
    "display": "Michaelis (court fiscal)",
    "kind": "person",
    "surface": "Michaelis",
+   "page": 2,
+   "page_id": "0167_a1",
+   "scan": "Oe_1_Bu_9454_0167_a1-L79_02.jpg",
+   "line": 6540,
+   "doc_line": 45
+  },
+  {
+   "entity": "treskow",
+   "display": "Treskow",
+   "kind": "person",
+   "surface": "Treskow",
    "page": 2,
    "page_id": "0167_a1",
    "scan": "Oe_1_Bu_9454_0167_a1-L79_02.jpg",
@@ -619,8 +641,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Klewitz",
+   "entity": "klewitz",
+   "display": "von Klewitz",
    "kind": "person",
    "surface_de": "Klewitz",
    "surface_en": "Klewitz",
@@ -635,7 +657,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "treskow",
    "display": "Treskow",
    "kind": "person",
    "surface_de": "Treskow",

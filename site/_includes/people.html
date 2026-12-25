@@ -32,6 +32,14 @@ the cards are all in the page, so it needs no index. {%- endcomment %}
   </span>
 </div>
 
+{%- comment -%} The names that have no entry (the editor, 2026-12-25: "it should be possible to search
+for all names"): filled by people-index.js from assets/search-names.json while a search runs. {%- endcomment %}
+<section class="people-more" hidden data-names="{{ '/assets/search-names.json' | relative_url }}" data-cards="{{ '/assets/cards.json' | relative_url }}" data-search="{{ u_browse | relative_url }}" data-base="{{ site.baseurl }}">
+  <h2 class="people-more-h">{{ t.people_more_h }}</h2>
+  <ul class="people-more-list"></ul>
+  <p class="people-more-all"><a href="#" data-text="{{ t.people_more_all }}"></a></p>
+</section>
+
 {%- assign all_people = site.data.people -%}
 {%- assign relevant = all_people | where: "relevant", true | sort: "relevant_rank" -%}
 <div class="people-list" id="people-list" data-view="era">

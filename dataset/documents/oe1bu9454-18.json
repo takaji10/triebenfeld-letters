@@ -166,6 +166,17 @@
  ],
  "mentions": [
   {
+   "entity": "maluce",
+   "display": "Maluce",
+   "kind": "person",
+   "surface": "Maluce",
+   "page": 2,
+   "page_id": "0029_a1",
+   "scan": "Oe_1_Bu_9454_0029_a1-L18_02.jpg",
+   "line": 1047,
+   "doc_line": 22
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -266,7 +277,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "maluce",
    "display": "Maluce",
    "kind": "person",
    "surface_de": "Maluce",

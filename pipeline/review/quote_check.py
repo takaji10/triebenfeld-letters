@@ -21,7 +21,7 @@ for f in glob.glob('dataset/text/*.txt'):
 for f in glob.glob('site/_data/translations/*.yml'):
     hay += flat(' '.join(s['en'] or '' for s in yaml.safe_load(io.open(f, encoding='utf-8'))['segments']))
 F = glob.glob('site/eras/*.md') + glob.glob('site/de/epochen/*.md') + ['site/_data/timeline.yml', 'site/_data/connections.yml',
-     'reference/connections.yml', 'literature/links.yml', 'units/oe1bu9454/about.md', 'units/oe1bu9454/about_de.md', 'site/_data/summaries.yml', 'site/_data/summaries_de.yml']
+     'reference/connections.yml', 'literature/links.yml', 'site/_data/summaries.yml', 'site/_data/summaries_de.yml'] + glob.glob('units/*/about*.md')
 for f in F:
     try:
         t = io.open(f, encoding='utf-8').read()

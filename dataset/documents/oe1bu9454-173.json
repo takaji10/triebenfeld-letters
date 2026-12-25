@@ -298,6 +298,17 @@
    "doc_line": 17
   },
   {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schleifen",
+   "page": 1,
+   "page_id": "0323_b",
+   "scan": "Oe_1_Bu_9454_0323_b-L173_01.jpg",
+   "line": 12244,
+   "doc_line": 18
+  },
+  {
    "entity": "amelang",
    "display": "Amelang",
    "kind": "person",
@@ -320,6 +331,17 @@
    "doc_line": 26
   },
   {
+   "entity": "deter",
+   "display": "Deter",
+   "kind": "person",
+   "surface": "Deter",
+   "page": 2,
+   "page_id": "0324_a1",
+   "scan": "Oe_1_Bu_9454_0324_a1-L173_02.jpg",
+   "line": 12258,
+   "doc_line": 31
+  },
+  {
    "entity": "schenck",
    "display": "Schenck",
    "kind": "person",
@@ -329,6 +351,17 @@
    "scan": "Oe_1_Bu_9454_0324_a2-L173_03.jpg",
    "line": 12286,
    "doc_line": 58
+  },
+  {
+   "entity": "brauer",
+   "display": "Brauer",
+   "kind": "person",
+   "surface": "Brauer",
+   "page": 4,
+   "page_id": "0325_a",
+   "scan": "Oe_1_Bu_9454_0325_a-L173_04.jpg",
+   "line": 12300,
+   "doc_line": 71
   },
   {
    "entity": "schenck",
@@ -482,8 +515,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Schleifen",
+   "entity": "schlieffen",
+   "display": "von Schliefen",
    "kind": "person",
    "surface_de": "Schleifen",
    "surface_en": "Schleifen",
@@ -506,7 +539,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "deter",
    "display": "Deter",
    "kind": "person",
    "surface_de": "Deter",
@@ -578,7 +611,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "brauer",
    "display": "Brauer",
    "kind": "person",
    "surface_de": "Brauer",

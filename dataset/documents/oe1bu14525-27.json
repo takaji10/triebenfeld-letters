@@ -110,6 +110,28 @@
    "doc_line": 25
   },
   {
+   "entity": "steudener",
+   "display": "von Steudener",
+   "kind": "person",
+   "surface": "Steudener",
+   "page": 1,
+   "page_id": "0119_b",
+   "scan": "Oe_1_Bu_14525_0119_b-L27_01.jpg",
+   "line": 3424,
+   "doc_line": 31
+  },
+  {
+   "entity": "fest",
+   "display": "Fest",
+   "kind": "person",
+   "surface": "Fest",
+   "page": 1,
+   "page_id": "0119_b",
+   "scan": "Oe_1_Bu_14525_0119_b-L27_01.jpg",
+   "line": 3425,
+   "doc_line": 32
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -187,8 +209,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Steudener",
+   "entity": "steudener",
+   "display": "von Steudener",
    "kind": "person",
    "surface_de": "Steudener",
    "surface_en": "Steudener",

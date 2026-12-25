@@ -411,6 +411,17 @@
    "doc_line": 15
   },
   {
+   "entity": "seher-thoss",
+   "display": "Graf von Seher-Thoss",
+   "kind": "person",
+   "surface": "Secher Thoss",
+   "page": 1,
+   "page_id": "0361_b",
+   "scan": "Oe_1_Bu_9454_0361_b-L191_01.jpg",
+   "line": 13594,
+   "doc_line": 16
+  },
+  {
    "entity": "prusimska",
    "display": "Michalina z Prusimskich Dąbska, later Miączyńska",
    "kind": "person",
@@ -796,6 +807,39 @@
    "doc_line": 224
   },
   {
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
+   "kind": "person",
+   "surface": "Kramplich",
+   "page": 8,
+   "page_id": "0365_a",
+   "scan": "Oe_1_Bu_9454_0365_a-L191_08.jpg",
+   "line": 13814,
+   "doc_line": 229
+  },
+  {
+   "entity": "bergemann",
+   "display": "Bergemann",
+   "kind": "person",
+   "surface": "Bergemann",
+   "page": 8,
+   "page_id": "0365_a",
+   "scan": "Oe_1_Bu_9454_0365_a-L191_08.jpg",
+   "line": 13815,
+   "doc_line": 230
+  },
+  {
+   "entity": "floricke",
+   "display": "Floricke",
+   "kind": "person",
+   "surface": "Flöricke",
+   "page": 8,
+   "page_id": "0365_a",
+   "scan": "Oe_1_Bu_9454_0365_a-L191_08.jpg",
+   "line": 13815,
+   "doc_line": 230
+  },
+  {
    "entity": "rybbeck",
    "display": "Ribbeck",
    "kind": "person",
@@ -871,6 +915,17 @@
    "scan": "Oe_1_Bu_9454_0366_a2-L191_11.jpg",
    "line": 13888,
    "doc_line": 300
+  },
+  {
+   "entity": "hellen",
+   "display": "von Hellen",
+   "kind": "person",
+   "surface": "Hellen",
+   "page": 11,
+   "page_id": "0366_a2",
+   "scan": "Oe_1_Bu_9454_0366_a2-L191_11.jpg",
+   "line": 13889,
+   "doc_line": 301
   },
   {
    "entity": "schenck",
@@ -1442,16 +1497,16 @@
    "page": 8
   },
   {
-   "entity": "",
-   "display": "Kramplich",
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
    "kind": "person",
    "surface_de": "Kramplich",
    "surface_en": "Kramplich",
    "page": 8
   },
   {
-   "entity": "",
-   "display": "Flöricke",
+   "entity": "floricke",
+   "display": "Floricke",
    "kind": "person",
    "surface_de": "Flöricke",
    "surface_en": "Flöricke",
@@ -1466,7 +1521,7 @@
    "page": 8
   },
   {
-   "entity": "",
+   "entity": "bergemann",
    "display": "Bergemann",
    "kind": "person",
    "surface_de": "Bergemann",

@@ -154,6 +154,17 @@
    "entity": "stein",
    "display": "Stein",
    "kind": "person",
+   "surface": "v Stein",
+   "page": 1,
+   "page_id": "0521_b",
+   "scan": "Oe_1_Bu_9454_0521_b-L288_01.jpg",
+   "line": 20573,
+   "doc_line": 22
+  },
+  {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
    "surface": "v. Stein",
    "page": 1,
    "page_id": "0521_b",
@@ -217,6 +228,17 @@
    "doc_line": 39
   },
   {
+   "entity": "beauharnais",
+   "display": "Eugène de Beauharnais",
+   "kind": "person",
+   "surface": "Vice-König",
+   "page": 2,
+   "page_id": "0522_a1",
+   "scan": "Oe_1_Bu_9454_0522_a1-L288_02.jpg",
+   "line": 20598,
+   "doc_line": 46
+  },
+  {
    "entity": "eberhard",
    "display": "Eberhard",
    "kind": "person",
@@ -226,6 +248,17 @@
    "scan": "Oe_1_Bu_9454_0522_a1-L288_02.jpg",
    "line": 20602,
    "doc_line": 50
+  },
+  {
+   "entity": "thiel-obristlieutenant",
+   "display": "von Thiel",
+   "kind": "person",
+   "surface": "Thielen",
+   "page": 2,
+   "page_id": "0522_a1",
+   "scan": "Oe_1_Bu_9454_0522_a1-L288_02.jpg",
+   "line": 20606,
+   "doc_line": 54
   },
   {
    "entity": "triebenfeld",
@@ -489,8 +522,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Viceroy",
+   "entity": "beauharnais",
+   "display": "Eugène de Beauharnais",
    "kind": "person",
    "surface_de": "Vice-König",
    "surface_en": "Viceroy",

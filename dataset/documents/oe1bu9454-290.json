@@ -130,6 +130,17 @@
    "doc_line": 10
   },
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 1,
+   "page_id": "0523_a2",
+   "scan": "Oe_1_Bu_9454_0523_a2-L290_01.jpg",
+   "line": 20725,
+   "doc_line": 13
+  },
+  {
    "entity": "staegemann",
    "display": "Stägemann",
    "kind": "person",
@@ -139,6 +150,17 @@
    "scan": "Oe_1_Bu_9454_0523_a2-L290_01.jpg",
    "line": 20733,
    "doc_line": 21
+  },
+  {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolph",
+   "page": 1,
+   "page_id": "0523_a2",
+   "scan": "Oe_1_Bu_9454_0523_a2-L290_01.jpg",
+   "line": 20738,
+   "doc_line": 26
   },
   {
    "entity": "triebenfeld",
@@ -230,7 +252,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "stein",
    "display": "Stein",
    "kind": "person",
    "surface_de": "Stein",
@@ -262,8 +284,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Adolph",
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
    "kind": "person",
    "surface_de": "Adolph",
    "surface_en": "Adolph",

@@ -71,6 +71,17 @@
    "scan": "Oe_1_Bu_14525_0131_b-L32_01.jpg",
    "line": 3627,
    "doc_line": 3
+  },
+  {
+   "entity": "schultz-kalisz",
+   "display": "Schultz",
+   "kind": "person",
+   "surface": "Schultz",
+   "page": 1,
+   "page_id": "0131_b",
+   "scan": "Oe_1_Bu_14525_0131_b-L32_01.jpg",
+   "line": 3634,
+   "doc_line": 10
   }
  ],
  "mentions_english": [
@@ -91,7 +102,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "schultz-kalisz",
    "display": "Schultz",
    "kind": "person",
    "surface_de": "Schultz",

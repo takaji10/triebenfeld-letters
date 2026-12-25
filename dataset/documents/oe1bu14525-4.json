@@ -203,6 +203,17 @@
    "scan": "Oe_1_Bu_14525_0013_a2-L4_03.jpg",
    "line": 451,
    "doc_line": 84
+  },
+  {
+   "entity": "sonnabend",
+   "display": "Sonnabend",
+   "kind": "person",
+   "surface": "Sonnabend",
+   "page": 4,
+   "page_id": "0014_a1",
+   "scan": "Oe_1_Bu_14525_0014_a1-L4_04.jpg",
+   "line": 464,
+   "doc_line": 96
   }
  ],
  "mentions_english": [
@@ -455,7 +466,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "sonnabend",
    "display": "Sonnabend",
    "kind": "person",
    "surface_de": "Sonnabend",

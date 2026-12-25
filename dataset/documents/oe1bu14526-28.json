@@ -80,6 +80,17 @@
  ],
  "mentions": [
   {
+   "entity": "rzadkowski",
+   "display": "Rządkowski",
+   "kind": "person",
+   "surface": "Rzadkowski",
+   "page": 1,
+   "page_id": "0165_a2",
+   "scan": "Oe_1_Bu_14526_0165_a2-L28_01.jpg",
+   "line": 8007,
+   "doc_line": 7
+  },
+  {
    "entity": "metzig",
    "display": "Metzig",
    "kind": "person",

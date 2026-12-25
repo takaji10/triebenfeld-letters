@@ -177,6 +177,17 @@
    "doc_line": 15
   },
   {
+   "entity": "kuentzel",
+   "display": "Küntzel",
+   "kind": "person",
+   "surface": "Kuntzel",
+   "page": 1,
+   "page_id": "0436_b",
+   "scan": "Oe_1_Bu_9454_0436_b-L232_01.jpg",
+   "line": 16918,
+   "doc_line": 18
+  },
+  {
    "entity": "lipski",
    "display": "Lipski",
    "kind": "person",
@@ -197,6 +208,17 @@
    "scan": "Oe_1_Bu_9454_0437_a1-L232_02.jpg",
    "line": 16924,
    "doc_line": 23
+  },
+  {
+   "entity": "szymanowski",
+   "display": "Szymanowski",
+   "kind": "person",
+   "surface": "Szymanowski",
+   "page": 2,
+   "page_id": "0437_a1",
+   "scan": "Oe_1_Bu_9454_0437_a1-L232_02.jpg",
+   "line": 16926,
+   "doc_line": 25
   },
   {
    "entity": "brzechffa",
@@ -338,8 +360,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Kuntzel",
+   "entity": "kuentzel",
+   "display": "Küntzel",
    "kind": "person",
    "surface_de": "Kuntzel",
    "surface_en": "Kuntzel",
@@ -378,7 +400,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "szymanowski",
    "display": "Szymanowski",
    "kind": "person",
    "surface_de": "Szymanowski",

@@ -78,6 +78,17 @@
  ],
  "mentions": [
   {
+   "entity": "empich",
+   "display": "Empich",
+   "kind": "person",
+   "surface": "Empich",
+   "page": 1,
+   "page_id": "0072_b",
+   "scan": "Oe_1_Bu_9454_0072_b-L39_01.jpg",
+   "line": 2934,
+   "doc_line": 25
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -147,7 +158,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "empich",
    "display": "Empich",
    "kind": "person",
    "surface_de": "Empich",

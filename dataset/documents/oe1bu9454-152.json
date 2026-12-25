@@ -122,6 +122,17 @@
    "doc_line": 11
   },
   {
+   "entity": "nothardt",
+   "display": "von Nothardt",
+   "kind": "person",
+   "surface": "Nothardt",
+   "page": 1,
+   "page_id": "0292_a",
+   "scan": "Oe_1_Bu_9454_0292_a-L152_01.jpg",
+   "line": 10946,
+   "doc_line": 11
+  },
+  {
    "entity": "bernhardi",
    "display": "Bergrath Bernhardi",
    "kind": "person",
@@ -164,6 +175,17 @@
    "scan": "Oe_1_Bu_9454_0293_a1-L152_02.jpg",
    "line": 10965,
    "doc_line": 29
+  },
+  {
+   "entity": "nothardt",
+   "display": "von Nothardt",
+   "kind": "person",
+   "surface": "Nothard",
+   "page": 2,
+   "page_id": "0293_a1",
+   "scan": "Oe_1_Bu_9454_0293_a1-L152_02.jpg",
+   "line": 10967,
+   "doc_line": 31
   },
   {
    "entity": "triebenfeld",
@@ -219,8 +241,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Nothardt",
+   "entity": "nothardt",
+   "display": "von Nothardt",
    "kind": "person",
    "surface_de": "Nothardt",
    "surface_en": "Nothardt",
@@ -275,8 +297,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Nothard",
+   "entity": "nothardt",
+   "display": "von Nothardt",
    "kind": "person",
    "surface_de": "Nothard",
    "surface_en": "Nothard",

@@ -70,6 +70,28 @@
  ],
  "mentions": [
   {
+   "entity": "pincus",
+   "display": "Heymann Pincus",
+   "kind": "person",
+   "surface": "Heyman Pincus",
+   "page": 1,
+   "page_id": "0246_a",
+   "scan": "Oe_1_Bu_9454_0246_a-L127_01.jpg",
+   "line": 9213,
+   "doc_line": 14
+  },
+  {
+   "entity": "wildegans",
+   "display": "von Wildegans",
+   "kind": "person",
+   "surface": "Wildegans",
+   "page": 1,
+   "page_id": "0246_a",
+   "scan": "Oe_1_Bu_9454_0246_a-L127_01.jpg",
+   "line": 9213,
+   "doc_line": 14
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -99,16 +121,16 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Wildegans",
+   "entity": "wildegans",
+   "display": "von Wildegans",
    "kind": "person",
    "surface_de": "Wildegans",
    "surface_en": "Wildegans",
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Heyman Pincus",
+   "entity": "pincus",
+   "display": "Heymann Pincus",
    "kind": "person",
    "surface_de": "Heyman Pincus",
    "surface_en": "Heyman Pincus",

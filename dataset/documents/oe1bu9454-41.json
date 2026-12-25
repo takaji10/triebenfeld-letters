@@ -210,6 +210,28 @@
  ],
  "mentions": [
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 2,
+   "page_id": "0076_a1",
+   "scan": "Oe_1_Bu_9454_0076_a1-L41_02.jpg",
+   "line": 3048,
+   "doc_line": 32
+  },
+  {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "v Stein",
+   "page": 2,
+   "page_id": "0076_a1",
+   "scan": "Oe_1_Bu_9454_0076_a1-L41_02.jpg",
+   "line": 3052,
+   "doc_line": 36
+  },
+  {
    "entity": "kalckreuth",
    "display": "Kalckreuth",
    "kind": "person",

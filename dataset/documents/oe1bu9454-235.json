@@ -121,6 +121,17 @@
    "doc_line": 18
   },
   {
+   "entity": "fuerst-august",
+   "display": "Fürst August zu Hohenlohe-Ingelfingen",
+   "kind": "person",
+   "surface": "August",
+   "page": 2,
+   "page_id": "0443_a1",
+   "scan": "Oe_1_Bu_9454_0443_a1-L235_02.jpg",
+   "line": 17218,
+   "doc_line": 27
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",

@@ -103,6 +103,28 @@
    "doc_line": 5
   },
   {
+   "entity": "homuth",
+   "display": "Homuth",
+   "kind": "person",
+   "surface": "Hohmuth",
+   "page": 1,
+   "page_id": "0295_a2",
+   "scan": "Oe_1_Bu_9454_0295_a2-L155_01.jpg",
+   "line": 11059,
+   "doc_line": 7
+  },
+  {
+   "entity": "nerlich",
+   "display": "Nerlich",
+   "kind": "person",
+   "surface": "Nerlich",
+   "page": 2,
+   "page_id": "0296_a1",
+   "scan": "Oe_1_Bu_9454_0296_a1-L155_02.jpg",
+   "line": 11079,
+   "doc_line": 26
+  },
+  {
    "entity": "hussarzewski",
    "display": "Hussarzewski",
    "kind": "person",
@@ -135,8 +157,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Hohmuth",
+   "entity": "homuth",
+   "display": "Homuth",
    "kind": "person",
    "surface_de": "Hohmuth",
    "surface_en": "Hohmuth",

@@ -231,6 +231,17 @@
    "doc_line": 4
   },
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 1,
+   "page_id": "0007_a2",
+   "scan": "III_HA_MdA_III_Nr_12765_0007_a2-L4_01.jpg",
+   "line": 161,
+   "doc_line": 8
+  },
+  {
    "entity": "prusimski",
    "display": "Antoni Prusimski, Starost of Niszczewice",
    "kind": "person",

@@ -64,6 +64,17 @@
  ],
  "mentions": [
   {
+   "entity": "homuth",
+   "display": "Homuth",
+   "kind": "person",
+   "surface": "Homuth",
+   "page": 1,
+   "page_id": "0241_a2",
+   "scan": "Oe_1_Bu_9454_0241_a2-L122_01.jpg",
+   "line": 9110,
+   "doc_line": 4
+  },
+  {
    "entity": "cabanis",
    "display": "Cabanis",
    "kind": "person",
@@ -88,7 +99,7 @@
  ],
  "mentions_english": [
   {
-   "entity": "",
+   "entity": "homuth",
    "display": "Homuth",
    "kind": "person",
    "surface_de": "Homuth",

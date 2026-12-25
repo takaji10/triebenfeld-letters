@@ -254,6 +254,17 @@
    "doc_line": 21
   },
   {
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
+   "kind": "person",
+   "surface": "Kramplitz",
+   "page": 2,
+   "page_id": "0137_a1",
+   "scan": "Oe_1_Bu_9454_0137_a1-L70_02.jpg",
+   "line": 5500,
+   "doc_line": 23
+  },
+  {
    "entity": "kwilecki",
    "display": "Kwilecki",
    "kind": "person",
@@ -276,6 +287,28 @@
    "doc_line": 27
   },
   {
+   "entity": "kuentzel",
+   "display": "Küntzel",
+   "kind": "person",
+   "surface": "Künzel",
+   "page": 2,
+   "page_id": "0137_a1",
+   "scan": "Oe_1_Bu_9454_0137_a1-L70_02.jpg",
+   "line": 5504,
+   "doc_line": 27
+  },
+  {
+   "entity": "kuentzel",
+   "display": "Küntzel",
+   "kind": "person",
+   "surface": "Kuntzels",
+   "page": 2,
+   "page_id": "0137_a1",
+   "scan": "Oe_1_Bu_9454_0137_a1-L70_02.jpg",
+   "line": 5508,
+   "doc_line": 31
+  },
+  {
    "entity": "hecker",
    "display": "Hecker",
    "kind": "person",
@@ -296,6 +329,17 @@
    "scan": "Oe_1_Bu_9454_0137_a1-L70_02.jpg",
    "line": 5518,
    "doc_line": 41
+  },
+  {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Colloma",
+   "page": 2,
+   "page_id": "0137_a1",
+   "scan": "Oe_1_Bu_9454_0137_a1-L70_02.jpg",
+   "line": 5522,
+   "doc_line": 45
   },
   {
    "entity": "honrichs",
@@ -397,8 +441,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Kramplitz",
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
    "kind": "person",
    "surface_de": "Kramplitz",
    "surface_en": "Kramplitz",
@@ -421,7 +465,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "kuentzel",
    "display": "Küntzel",
    "kind": "person",
    "surface_de": "Küntzel",
@@ -453,7 +497,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "kuentzel",
    "display": "Küntzel",
    "kind": "person",
    "surface_de": "Kuntzels",
@@ -477,8 +521,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Colloma",
+   "entity": "colonna",
+   "display": "Colonna",
    "kind": "person",
    "surface_de": "Colloma",
    "surface_en": "Colloma",

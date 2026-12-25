@@ -194,6 +194,28 @@
    "doc_line": 28
   },
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "v Stein",
+   "page": 2,
+   "page_id": "0046_a1",
+   "scan": "Oe_1_Bu_9454_0046_a1-L26_02.jpg",
+   "line": 1774,
+   "doc_line": 36
+  },
+  {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "v Stein",
+   "page": 2,
+   "page_id": "0046_a1",
+   "scan": "Oe_1_Bu_9454_0046_a1-L26_02.jpg",
+   "line": 1780,
+   "doc_line": 42
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",

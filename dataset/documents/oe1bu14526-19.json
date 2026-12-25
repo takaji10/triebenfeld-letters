@@ -834,6 +834,17 @@
    "doc_line": 144
   },
   {
+   "entity": "marwitz",
+   "display": "von der Marwitz",
+   "kind": "person",
+   "surface": "Marwitz",
+   "page": 6,
+   "page_id": "0126_a1",
+   "scan": "Oe_1_Bu_14526_0126_a1-L19_06.jpg",
+   "line": 6458,
+   "doc_line": 148
+  },
+  {
    "entity": "bernhard",
    "display": "Meyer Bernhard",
    "kind": "person",
@@ -966,6 +977,28 @@
    "doc_line": 309
   },
   {
+   "entity": "hertzig",
+   "display": "Hertzig",
+   "kind": "person",
+   "surface": "Hert¬",
+   "page": 12,
+   "page_id": "0129_a1",
+   "scan": "Oe_1_Bu_14526_0129_a1-L19_12.jpg",
+   "line": 6627,
+   "doc_line": 311
+  },
+  {
+   "entity": "hertzig",
+   "display": "Hertzig",
+   "kind": "person",
+   "surface": "Hertzig",
+   "page": 12,
+   "page_id": "0129_a1",
+   "scan": "Oe_1_Bu_14526_0129_a1-L19_12.jpg",
+   "line": 6627,
+   "doc_line": 311
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -975,6 +1008,17 @@
    "scan": "Oe_1_Bu_14526_0129_a1-L19_12.jpg",
    "line": 6627,
    "doc_line": 311
+  },
+  {
+   "entity": "hertzig",
+   "display": "Hertzig",
+   "kind": "person",
+   "surface": "zig",
+   "page": 12,
+   "page_id": "0129_a1",
+   "scan": "Oe_1_Bu_14526_0129_a1-L19_12.jpg",
+   "line": 6628,
+   "doc_line": 312
   },
   {
    "entity": "hohenlohe",
@@ -1705,7 +1749,7 @@
    "page": 6
   },
   {
-   "entity": "",
+   "entity": "marwitz",
    "display": "von der Marwitz",
    "kind": "person",
    "surface_de": "von der Marwitz",
@@ -1873,7 +1917,7 @@
    "page": 12
   },
   {
-   "entity": "",
+   "entity": "hertzig",
    "display": "Hertzig",
    "kind": "person",
    "surface_de": "Hertzig",

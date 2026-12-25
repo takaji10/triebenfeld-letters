@@ -148,6 +148,17 @@
    "doc_line": 12
   },
   {
+   "entity": "erzherzog-carl",
+   "display": "Erzherzog Carl von Österreich",
+   "kind": "person",
+   "surface": "Carl",
+   "page": 1,
+   "page_id": "0106_b",
+   "scan": "Oe_1_Bu_9454_0106_b-L56_01.jpg",
+   "line": 4224,
+   "doc_line": 15
+  },
+  {
    "entity": "napoleon",
    "display": "Napoleon",
    "kind": "person",

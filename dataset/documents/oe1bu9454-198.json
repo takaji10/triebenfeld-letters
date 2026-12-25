@@ -199,6 +199,17 @@
    "doc_line": 12
   },
   {
+   "entity": "badenski",
+   "display": "Badeński",
+   "kind": "person",
+   "surface": "Badinski",
+   "page": 1,
+   "page_id": "0376_b",
+   "scan": "Oe_1_Bu_9454_0376_b-L198_01.jpg",
+   "line": 14265,
+   "doc_line": 13
+  },
+  {
    "entity": "brzechffa",
    "display": "Brzechffa",
    "kind": "person",
@@ -276,6 +287,17 @@
    "doc_line": 22
   },
   {
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
+   "kind": "person",
+   "surface": "Kramplitz",
+   "page": 2,
+   "page_id": "0377_a1",
+   "scan": "Oe_1_Bu_9454_0377_a1-L198_02.jpg",
+   "line": 14277,
+   "doc_line": 24
+  },
+  {
    "entity": "smidkowski",
    "display": "Smidkowski",
    "kind": "person",
@@ -298,6 +320,17 @@
    "doc_line": 25
   },
   {
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
+   "kind": "person",
+   "surface": "Kramplitz",
+   "page": 2,
+   "page_id": "0377_a1",
+   "scan": "Oe_1_Bu_9454_0377_a1-L198_02.jpg",
+   "line": 14281,
+   "doc_line": 28
+  },
+  {
    "entity": "smidkowski",
    "display": "Smidkowski",
    "kind": "person",
@@ -307,6 +340,17 @@
    "scan": "Oe_1_Bu_9454_0377_a1-L198_02.jpg",
    "line": 14281,
    "doc_line": 28
+  },
+  {
+   "entity": "richter-diener",
+   "display": "Richter",
+   "kind": "person",
+   "surface": "Richter",
+   "page": 2,
+   "page_id": "0377_a1",
+   "scan": "Oe_1_Bu_9454_0377_a1-L198_02.jpg",
+   "line": 14284,
+   "doc_line": 31
   },
   {
    "entity": "koeckritz",
@@ -353,6 +397,28 @@
    "doc_line": 48
   },
   {
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
+   "kind": "person",
+   "surface": "Reibnitz",
+   "page": 2,
+   "page_id": "0377_a1",
+   "scan": "Oe_1_Bu_9454_0377_a1-L198_02.jpg",
+   "line": 14302,
+   "doc_line": 49
+  },
+  {
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
+   "kind": "person",
+   "surface": "Reibnises",
+   "page": 3,
+   "page_id": "0377_a2",
+   "scan": "Oe_1_Bu_9454_0377_a2-L198_03.jpg",
+   "line": 14304,
+   "doc_line": 50
+  },
+  {
    "entity": "ruechel",
    "display": "General Rüchel",
    "kind": "person",
@@ -384,6 +450,17 @@
    "scan": "Oe_1_Bu_9454_0377_a2-L198_03.jpg",
    "line": 14306,
    "doc_line": 52
+  },
+  {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Colonnaschen",
+   "page": 3,
+   "page_id": "0377_a2",
+   "scan": "Oe_1_Bu_9454_0377_a2-L198_03.jpg",
+   "line": 14316,
+   "doc_line": 62
   },
   {
    "entity": "koeckritz",
@@ -450,6 +527,17 @@
    "scan": "Oe_1_Bu_9454_0377_a2-L198_03.jpg",
    "line": 14323,
    "doc_line": 69
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 3,
+   "page_id": "0377_a2",
+   "scan": "Oe_1_Bu_9454_0377_a2-L198_03.jpg",
+   "line": 14324,
+   "doc_line": 70
   },
   {
    "entity": "hardenberg",
@@ -614,8 +702,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Badinski",
+   "entity": "badenski",
+   "display": "Badeński",
    "kind": "person",
    "surface_de": "Badinski",
    "surface_en": "Badinski",
@@ -662,8 +750,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Kramplitz",
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
    "kind": "person",
    "surface_de": "Kramplitz",
    "surface_en": "Kramplitz",
@@ -718,7 +806,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "richter-diener",
    "display": "Richter",
    "kind": "person",
    "surface_de": "Richter",
@@ -766,8 +854,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Reibnitz",
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
    "kind": "person",
    "surface_de": "Reibnitz",
    "surface_en": "Reibnitz",
@@ -782,8 +870,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Reibnitz's",
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
    "kind": "person",
    "surface_de": "Reibnises",
    "surface_en": "Reibnitz's",
@@ -846,8 +934,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparte",
    "surface_en": "Bonaparte",

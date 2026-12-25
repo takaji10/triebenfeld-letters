@@ -160,6 +160,17 @@
    "doc_line": 9
   },
   {
+   "entity": "meuser",
+   "display": "Meuser",
+   "kind": "person",
+   "surface": "Meuser",
+   "page": 1,
+   "page_id": "0127_b",
+   "scan": "Oe_1_Bu_14525_0127_b-L30_01.jpg",
+   "line": 3582,
+   "doc_line": 15
+  },
+  {
    "entity": "glenck",
    "display": "Glenck",
    "kind": "person",
@@ -169,6 +180,17 @@
    "scan": "Oe_1_Bu_14525_0127_b-L30_01.jpg",
    "line": 3586,
    "doc_line": 19
+  },
+  {
+   "entity": "schleyer",
+   "display": "Schleyer",
+   "kind": "person",
+   "surface": "Schleyer",
+   "page": 1,
+   "page_id": "0127_b",
+   "scan": "Oe_1_Bu_14525_0127_b-L30_01.jpg",
+   "line": 3592,
+   "doc_line": 25
   }
  ],
  "mentions_english": [
@@ -277,7 +299,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "schleyer",
    "display": "Schleyer",
    "kind": "person",
    "surface_de": "Schleyer",

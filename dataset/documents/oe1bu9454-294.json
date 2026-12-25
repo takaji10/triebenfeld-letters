@@ -102,11 +102,23 @@
    "doc_line_end": 38
   }
  ],
- "mentions": [],
+ "mentions": [
+  {
+   "entity": "herzogin-sagan",
+   "display": "Wilhelmine, Herzogin von Sagan",
+   "kind": "person",
+   "surface": "Herzogin von Sagan",
+   "page": 1,
+   "page_id": "0527_b",
+   "scan": "Oe_1_Bu_9454_0527_b-L294_01.jpg",
+   "line": 20916,
+   "doc_line": 5
+  }
+ ],
  "mentions_english": [
   {
-   "entity": "",
-   "display": "Duchess of Żagań",
+   "entity": "herzogin-sagan",
+   "display": "Wilhelmine, Herzogin von Sagan",
    "kind": "person",
    "surface_de": "Herzogin von Sagan",
    "surface_en": "Duchess of Żagań",

@@ -191,6 +191,17 @@
    "doc_line": 15
   },
   {
+   "entity": "henneberg",
+   "display": "Henneberg",
+   "kind": "person",
+   "surface": "Henneberg",
+   "page": 1,
+   "page_id": "0507_a2",
+   "scan": "Oe_1_Bu_9454_0507_a2-L280_01.jpg",
+   "line": 19890,
+   "doc_line": 15
+  },
+  {
    "entity": "staegemann",
    "display": "Stägemann",
    "kind": "person",
@@ -312,6 +323,17 @@
    "doc_line": 36
   },
   {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 2,
+   "page_id": "0508_a1",
+   "scan": "Oe_1_Bu_9454_0508_a1-L280_02.jpg",
+   "line": 19919,
+   "doc_line": 43
+  },
+  {
    "entity": "wellington",
    "display": "Wellington",
    "kind": "person",
@@ -323,6 +345,17 @@
    "doc_line": 45
   },
   {
+   "entity": "kaiser-alexander",
+   "display": "Kaiser Alexander I.",
+   "kind": "person",
+   "surface": "Allex[ander]",
+   "page": 2,
+   "page_id": "0508_a1",
+   "scan": "Oe_1_Bu_9454_0508_a1-L280_02.jpg",
+   "line": 19922,
+   "doc_line": 46
+  },
+  {
    "entity": "talleyrand",
    "display": "Talleyrand",
    "kind": "person",
@@ -365,6 +398,39 @@
    "scan": "Oe_1_Bu_9454_0508_a1-L280_02.jpg",
    "line": 19923,
    "doc_line": 47
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 2,
+   "page_id": "0508_a1",
+   "scan": "Oe_1_Bu_9454_0508_a1-L280_02.jpg",
+   "line": 19931,
+   "doc_line": 55
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 2,
+   "page_id": "0508_a1",
+   "scan": "Oe_1_Bu_9454_0508_a1-L280_02.jpg",
+   "line": 19933,
+   "doc_line": 57
+  },
+  {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König vom Würtemberg",
+   "page": 3,
+   "page_id": "0508_a2",
+   "scan": "Oe_1_Bu_9454_0508_a2-L280_03.jpg",
+   "line": 19937,
+   "doc_line": 60
   },
   {
    "entity": "triebenfeld",
@@ -415,7 +481,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "henneberg",
    "display": "Henneberg",
    "kind": "person",
    "surface_de": "Henneberg",
@@ -543,8 +609,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparte",
    "surface_en": "Bonaparte",
@@ -615,8 +681,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "King of Württemberg",
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
    "kind": "person",
    "surface_de": "König vom Würtemberg",
    "surface_en": "King of Württemberg",

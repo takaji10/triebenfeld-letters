@@ -272,6 +272,17 @@
    "doc_line": 21
   },
   {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schliefen",
+   "page": 2,
+   "page_id": "0318_a1",
+   "scan": "Oe_1_Bu_9454_0318_a1-L169_02.jpg",
+   "line": 12012,
+   "doc_line": 21
+  },
+  {
    "entity": "radzinski",
    "display": "Ignatz von Radzinski",
    "kind": "person",
@@ -316,6 +327,17 @@
    "doc_line": 68
   },
   {
+   "entity": "goldstuecker",
+   "display": "Goldstücker",
+   "kind": "person",
+   "surface": "Goldstücker",
+   "page": 4,
+   "page_id": "0319_a",
+   "scan": "Oe_1_Bu_9454_0319_a-L169_04.jpg",
+   "line": 12061,
+   "doc_line": 68
+  },
+  {
    "entity": "oppenheimer",
    "display": "Oppenheimer",
    "kind": "person",
@@ -325,6 +347,17 @@
    "scan": "Oe_1_Bu_9454_0319_a-L169_04.jpg",
    "line": 12062,
    "doc_line": 69
+  },
+  {
+   "entity": "goldstuecker",
+   "display": "Goldstücker",
+   "kind": "person",
+   "surface": "Goldstücker",
+   "page": 4,
+   "page_id": "0319_a",
+   "scan": "Oe_1_Bu_9454_0319_a-L169_04.jpg",
+   "line": 12068,
+   "doc_line": 75
   },
   {
    "entity": "oppenheimer",
@@ -473,8 +506,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Schliefen",
+   "entity": "schlieffen",
+   "display": "von Schliefen",
    "kind": "person",
    "surface_de": "Schliefen",
    "surface_en": "Schliefen",
@@ -569,7 +602,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "goldstuecker",
    "display": "Goldstücker",
    "kind": "person",
    "surface_de": "Goldstücker",

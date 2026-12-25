@@ -287,6 +287,17 @@
  ],
  "mentions": [
   {
+   "entity": "klewitz",
+   "display": "von Klewitz",
+   "kind": "person",
+   "surface": "Klewitz",
+   "page": 1,
+   "page_id": "0330_b",
+   "scan": "Oe_1_Bu_9454_0330_b-L177_01.jpg",
+   "line": 12488,
+   "doc_line": 5
+  },
+  {
    "entity": "voss",
    "display": "Voss",
    "kind": "person",
@@ -408,6 +419,17 @@
    "doc_line": 44
   },
   {
+   "entity": "dolffs",
+   "display": "von Dolffs",
+   "kind": "person",
+   "surface": "Dolfs",
+   "page": 2,
+   "page_id": "0331_a1",
+   "scan": "Oe_1_Bu_9454_0331_a1-L177_02.jpg",
+   "line": 12530,
+   "doc_line": 46
+  },
+  {
    "entity": "radzinski",
    "display": "Ignatz von Radzinski",
    "kind": "person",
@@ -507,6 +529,17 @@
    "doc_line": 148
   },
   {
+   "entity": "prinz-ferdinand",
+   "display": "Prinz Ferdinand von Preußen",
+   "kind": "person",
+   "surface": "Ferdinandschen Jubel",
+   "page": 7,
+   "page_id": "0334_a2",
+   "scan": "Oe_1_Bu_9454_0334_a2-L177_07.jpg",
+   "line": 12643,
+   "doc_line": 154
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -520,8 +553,8 @@
  ],
  "mentions_english": [
   {
-   "entity": "",
-   "display": "Klewitz",
+   "entity": "klewitz",
+   "display": "von Klewitz",
    "kind": "person",
    "surface_de": "Klewitz",
    "surface_en": "Klewitz",

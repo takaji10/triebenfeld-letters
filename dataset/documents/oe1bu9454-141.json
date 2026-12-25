@@ -124,6 +124,17 @@
    "doc_line": 12
   },
   {
+   "entity": "wunster",
+   "display": "Wunster",
+   "kind": "person",
+   "surface": "Wunstern",
+   "page": 1,
+   "page_id": "0278_b",
+   "scan": "Oe_1_Bu_9454_0278_b-L141_01.jpg",
+   "line": 10435,
+   "doc_line": 15
+  },
+  {
    "entity": "broniewski",
    "display": "Broniewski",
    "kind": "person",
@@ -256,6 +267,17 @@
    "doc_line": 28
   },
   {
+   "entity": "wunster",
+   "display": "Wunster",
+   "kind": "person",
+   "surface": "Wunſter",
+   "page": 2,
+   "page_id": "0279_a1",
+   "scan": "Oe_1_Bu_9454_0279_a1-L141_02.jpg",
+   "line": 10456,
+   "doc_line": 35
+  },
+  {
    "entity": "glenck",
    "display": "Glenck",
    "kind": "person",
@@ -320,7 +342,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "wunster",
    "display": "Wunster",
    "kind": "person",
    "surface_de": "Wunstern",
@@ -400,7 +422,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "wunster",
    "display": "Wunster",
    "kind": "person",
    "surface_de": "Wunſter",

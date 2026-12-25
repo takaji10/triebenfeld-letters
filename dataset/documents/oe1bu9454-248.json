@@ -173,6 +173,17 @@
    "doc_line": 21
   },
   {
+   "entity": "sacken",
+   "display": "Sacken (Sakken)",
+   "kind": "person",
+   "surface": "Sakkin",
+   "page": 1,
+   "page_id": "0459_b",
+   "scan": "Oe_1_Bu_9454_0459_b-L248_01.jpg",
+   "line": 17972,
+   "doc_line": 27
+  },
+  {
    "entity": "humboldt",
    "display": "Wilhelm von Humboldt",
    "kind": "person",

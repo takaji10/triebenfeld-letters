@@ -161,6 +161,17 @@
    "doc_line": 6
   },
   {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Colonnasche",
+   "page": 1,
+   "page_id": "0104_b",
+   "scan": "Oe_1_Bu_9454_0104_b-L55_01.jpg",
+   "line": 4100,
+   "doc_line": 13
+  },
+  {
    "entity": "goetzen",
    "display": "Graf Götzen",
    "kind": "person",
@@ -172,6 +183,17 @@
    "doc_line": 13
   },
   {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Colonna",
+   "page": 1,
+   "page_id": "0104_b",
+   "scan": "Oe_1_Bu_9454_0104_b-L55_01.jpg",
+   "line": 4101,
+   "doc_line": 14
+  },
+  {
    "entity": "hahn",
    "display": "Hahn",
    "kind": "person",
@@ -181,6 +203,28 @@
    "scan": "Oe_1_Bu_9454_0104_b-L55_01.jpg",
    "line": 4104,
    "doc_line": 17
+  },
+  {
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
+   "kind": "person",
+   "surface": "Reibnitz",
+   "page": 1,
+   "page_id": "0104_b",
+   "scan": "Oe_1_Bu_9454_0104_b-L55_01.jpg",
+   "line": 4111,
+   "doc_line": 24
+  },
+  {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Colonna",
+   "page": 2,
+   "page_id": "0105_a1",
+   "scan": "Oe_1_Bu_9454_0105_a1-L55_02.jpg",
+   "line": 4124,
+   "doc_line": 36
   },
   {
    "entity": "schulz-strelitz",
@@ -203,6 +247,17 @@
    "scan": "Oe_1_Bu_9454_0105_a1-L55_02.jpg",
    "line": 4132,
    "doc_line": 44
+  },
+  {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Colonnaſchen",
+   "page": 2,
+   "page_id": "0105_a1",
+   "scan": "Oe_1_Bu_9454_0105_a1-L55_02.jpg",
+   "line": 4135,
+   "doc_line": 47
   },
   {
    "entity": "goetzen",
@@ -258,6 +313,17 @@
    "scan": "Oe_1_Bu_9454_0105_a2-L55_03.jpg",
    "line": 4151,
    "doc_line": 62
+  },
+  {
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
+   "kind": "person",
+   "surface": "Reibnitz",
+   "page": 3,
+   "page_id": "0105_a2",
+   "scan": "Oe_1_Bu_9454_0105_a2-L55_03.jpg",
+   "line": 4153,
+   "doc_line": 64
   },
   {
    "entity": "goetzen",
@@ -434,7 +500,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "colonna",
    "display": "Colonna",
    "kind": "person",
    "surface_de": "Colonna",
@@ -442,7 +508,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "colonna",
    "display": "Colonna",
    "kind": "person",
    "surface_de": "Colonnasche",
@@ -474,8 +540,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Reibnitz",
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
    "kind": "person",
    "surface_de": "Reibnitz",
    "surface_en": "Reibnitz",
@@ -498,7 +564,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "colonna",
    "display": "Colonna",
    "kind": "person",
    "surface_de": "Colonna",
@@ -586,7 +652,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "colonna",
    "display": "Colonna",
    "kind": "person",
    "surface_de": "Colonnaſchen",
@@ -650,8 +716,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Reibnitz",
+   "entity": "reibnitz",
+   "display": "von Reibnitz",
    "kind": "person",
    "surface_de": "Reibnitz",
    "surface_en": "Reibnitz",

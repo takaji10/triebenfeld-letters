@@ -346,6 +346,50 @@
    "doc_line": 12
   },
   {
+   "entity": "seymert",
+   "display": "Johann Seymert",
+   "kind": "person",
+   "surface": "Seymert",
+   "page": 1,
+   "page_id": "0066_b",
+   "scan": "Oe_1_Bu_14526_0066_b-L11_01.jpg",
+   "line": 3370,
+   "doc_line": 21
+  },
+  {
+   "entity": "seymert",
+   "display": "Johann Seymert",
+   "kind": "person",
+   "surface": "Seymert",
+   "page": 2,
+   "page_id": "0067_a1",
+   "scan": "Oe_1_Bu_14526_0067_a1-L11_02.jpg",
+   "line": 3400,
+   "doc_line": 50
+  },
+  {
+   "entity": "seymert",
+   "display": "Johann Seymert",
+   "kind": "person",
+   "surface": "Seymert",
+   "page": 2,
+   "page_id": "0067_a1",
+   "scan": "Oe_1_Bu_14526_0067_a1-L11_02.jpg",
+   "line": 3416,
+   "doc_line": 66
+  },
+  {
+   "entity": "seymert",
+   "display": "Johann Seymert",
+   "kind": "person",
+   "surface": "Seymert",
+   "page": 4,
+   "page_id": "0068_a1",
+   "scan": "Oe_1_Bu_14526_0068_a1-L11_04.jpg",
+   "line": 3480,
+   "doc_line": 128
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -357,6 +401,17 @@
    "doc_line": 384
   },
   {
+   "entity": "seymert",
+   "display": "Johann Seymert",
+   "kind": "person",
+   "surface": "Seimert",
+   "page": 11,
+   "page_id": "0071_a2",
+   "scan": "Oe_1_Bu_14526_0071_a2-L11_11.jpg",
+   "line": 3744,
+   "doc_line": 385
+  },
+  {
    "entity": "schenck",
    "display": "Schenck",
    "kind": "person",
@@ -366,6 +421,17 @@
    "scan": "Oe_1_Bu_14526_0071_a2-L11_11.jpg",
    "line": 3746,
    "doc_line": 387
+  },
+  {
+   "entity": "brauer",
+   "display": "Brauer",
+   "kind": "person",
+   "surface": "Brauer",
+   "page": 11,
+   "page_id": "0071_a2",
+   "scan": "Oe_1_Bu_14526_0071_a2-L11_11.jpg",
+   "line": 3747,
+   "doc_line": 388
   }
  ],
  "mentions_english": [
@@ -394,7 +460,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "seymert",
    "display": "Johann Seymert",
    "kind": "person",
    "surface_de": "Johann Seymert",
@@ -418,7 +484,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "seymert",
    "display": "Johann Seymert",
    "kind": "person",
    "surface_de": "Johann Seymert",
@@ -442,8 +508,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Seymert",
+   "entity": "seymert",
+   "display": "Johann Seymert",
    "kind": "person",
    "surface_de": "Seymert",
    "surface_en": "Seymert",
@@ -466,8 +532,8 @@
    "page": 11
   },
   {
-   "entity": "",
-   "display": "Seimert",
+   "entity": "seymert",
+   "display": "Johann Seymert",
    "kind": "person",
    "surface_de": "Seimert",
    "surface_en": "Seimert",
@@ -482,7 +548,7 @@
    "page": 11
   },
   {
-   "entity": "",
+   "entity": "brauer",
    "display": "Brauer",
    "kind": "person",
    "surface_de": "Brauer",

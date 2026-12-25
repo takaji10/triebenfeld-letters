@@ -19,6 +19,8 @@ Writes : site/assets/search-newspapers.json   one row per item of the press
          site/assets/search-documents-en.json when a reader searches the English
          site/assets/search-facets.json       names of people and places, holdings
                                               and the places each document names
+         site/assets/search-names.json        the names without an entry on the People page and the
+                                              spellings of those with one (other_names.py)
          site/_data/stats.yml                 year_min / year_max: the earliest and
                                               latest year of documents, newspapers,
                                               literature and maps (the year range
@@ -41,6 +43,9 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
+
+sys.path.insert(0, os.path.join(ROOT, 'pipeline', 'build'))
+import other_names  # noqa: E402
 
 SITE = os.path.join(ROOT, 'site')
 DATA = os.path.join(SITE, '_data')
@@ -302,6 +307,9 @@ def main():
                'last': int(e['last']) if e.get('last') else None} for e in eras]
     dump('search-facets.json', {'people': people, 'places': places, 'docplaces': docplaces,
                                 'units': units, 'eras': eras_f})
+
+    # ---- every name, for the People page's search ---------------------------
+    dump('search-names.json', other_names.collect())
 
     # ---- year limits -> stats.yml -----------------------------------------
     lo, hi = min(years), max(years)

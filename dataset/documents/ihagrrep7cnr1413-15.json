@@ -175,6 +175,17 @@
    "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
    "line": 963,
    "doc_line": 7
+  },
+  {
+   "entity": "kuentzel",
+   "display": "Küntzel",
+   "kind": "person",
+   "surface": "Künzel",
+   "page": 1,
+   "page_id": "0030_a2",
+   "scan": "I_HA_Rep_7_C_Nr_1413_0030_a2-L15_01.jpg",
+   "line": 975,
+   "doc_line": 19
   }
  ],
  "mentions_english": [],

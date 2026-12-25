@@ -121,6 +121,17 @@
    "doc_line": 16
   },
   {
+   "entity": "homuth",
+   "display": "Homuth",
+   "kind": "person",
+   "surface": "Homuth",
+   "page": 1,
+   "page_id": "0240_a2",
+   "scan": "Oe_1_Bu_9454_0240_a2-L120_01.jpg",
+   "line": 9086,
+   "doc_line": 21
+  },
+  {
    "entity": "kunckel",
    "display": "Kunkel",
    "kind": "person",
@@ -220,7 +231,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "homuth",
    "display": "Homuth",
    "kind": "person",
    "surface_de": "Homuth",

@@ -217,6 +217,17 @@
    "doc_line": 33
   },
   {
+   "entity": "stein",
+   "display": "Stein",
+   "kind": "person",
+   "surface": "Stein",
+   "page": 2,
+   "page_id": "0529_a1",
+   "scan": "Oe_1_Bu_9454_0529_a1-L295_02.jpg",
+   "line": 20993,
+   "doc_line": 40
+  },
+  {
    "entity": "radziwill",
    "display": "Antoni Radziwiłł",
    "kind": "person",
@@ -380,7 +391,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "stein",
    "display": "Stein",
    "kind": "person",
    "surface_de": "Stein",

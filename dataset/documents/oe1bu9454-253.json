@@ -115,6 +115,17 @@
    "doc_line": 4
   },
   {
+   "entity": "herzogin-sagan",
+   "display": "Wilhelmine, Herzogin von Sagan",
+   "kind": "person",
+   "surface": "Herzogin von Sagan",
+   "page": 1,
+   "page_id": "0464_a",
+   "scan": "Oe_1_Bu_9454_0464_a-L253_01.jpg",
+   "line": 18130,
+   "doc_line": 8
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -135,6 +146,17 @@
    "scan": "Oe_1_Bu_9454_0464_a-L253_01.jpg",
    "line": 18137,
    "doc_line": 15
+  },
+  {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Würtemberg",
+   "page": 1,
+   "page_id": "0464_a",
+   "scan": "Oe_1_Bu_9454_0464_a-L253_01.jpg",
+   "line": 18146,
+   "doc_line": 24
   },
   {
    "entity": "triebenfeld",
@@ -158,8 +180,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Duchess of Żagań",
+   "entity": "herzogin-sagan",
+   "display": "Wilhelmine, Herzogin von Sagan",
    "kind": "person",
    "surface_de": "Herzogin von Sagan",
    "surface_en": "Duchess of Żagań",
@@ -214,8 +236,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "King of Württemberg",
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
    "kind": "person",
    "surface_de": "König von Würtemberg",
    "surface_en": "King of Württemberg",

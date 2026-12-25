@@ -378,6 +378,17 @@
    "doc_line": 132
   },
   {
+   "entity": "von-der-reck",
+   "display": "Freiherr von der Reck",
+   "kind": "person",
+   "surface": "Reck",
+   "page": 6,
+   "page_id": "0021_a1",
+   "scan": "Oe_1_Bu_14525_0021_a1-L7_06.jpg",
+   "line": 796,
+   "doc_line": 132
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -389,6 +400,17 @@
    "doc_line": 143
   },
   {
+   "entity": "schultz-kalisz",
+   "display": "Schultz",
+   "kind": "person",
+   "surface": "Schultz",
+   "page": 7,
+   "page_id": "0021_a2",
+   "scan": "Oe_1_Bu_14525_0021_a2-L7_07.jpg",
+   "line": 814,
+   "doc_line": 149
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -398,6 +420,28 @@
    "scan": "Oe_1_Bu_14525_0021_a2-L7_07.jpg",
    "line": 818,
    "doc_line": 153
+  },
+  {
+   "entity": "beda",
+   "display": "Beda",
+   "kind": "person",
+   "surface": "Beda",
+   "page": 7,
+   "page_id": "0021_a2",
+   "scan": "Oe_1_Bu_14525_0021_a2-L7_07.jpg",
+   "line": 824,
+   "doc_line": 159
+  },
+  {
+   "entity": "schleyer",
+   "display": "Schleyer",
+   "kind": "person",
+   "surface": "Schleyer",
+   "page": 7,
+   "page_id": "0021_a2",
+   "scan": "Oe_1_Bu_14525_0021_a2-L7_07.jpg",
+   "line": 826,
+   "doc_line": 161
   },
   {
    "entity": "hohenlohe",
@@ -453,6 +497,39 @@
    "scan": "Oe_1_Bu_14525_0022_a2-L7_09.jpg",
    "line": 876,
    "doc_line": 209
+  },
+  {
+   "entity": "schlegel",
+   "display": "Schlegel",
+   "kind": "person",
+   "surface": "Schlegel",
+   "page": 9,
+   "page_id": "0022_a2",
+   "scan": "Oe_1_Bu_14525_0022_a2-L7_09.jpg",
+   "line": 879,
+   "doc_line": 212
+  },
+  {
+   "entity": "beda",
+   "display": "Beda",
+   "kind": "person",
+   "surface": "Beda",
+   "page": 9,
+   "page_id": "0022_a2",
+   "scan": "Oe_1_Bu_14525_0022_a2-L7_09.jpg",
+   "line": 881,
+   "doc_line": 214
+  },
+  {
+   "entity": "sonnabend",
+   "display": "Sonnabend",
+   "kind": "person",
+   "surface": "Sonnabend",
+   "page": 9,
+   "page_id": "0022_a2",
+   "scan": "Oe_1_Bu_14525_0022_a2-L7_09.jpg",
+   "line": 888,
+   "doc_line": 221
   }
  ],
  "mentions_english": [
@@ -1065,8 +1142,8 @@
    "page": 6
   },
   {
-   "entity": "",
-   "display": "Reck",
+   "entity": "von-der-reck",
+   "display": "Freiherr von der Reck",
    "kind": "person",
    "surface_de": "Reck",
    "surface_en": "Reck",
@@ -1121,7 +1198,7 @@
    "page": 7
   },
   {
-   "entity": "",
+   "entity": "schultz-kalisz",
    "display": "Schultz",
    "kind": "person",
    "surface_de": "Schultz",
@@ -1161,7 +1238,7 @@
    "page": 7
   },
   {
-   "entity": "",
+   "entity": "beda",
    "display": "Beda",
    "kind": "person",
    "surface_de": "Beda",
@@ -1169,7 +1246,7 @@
    "page": 7
   },
   {
-   "entity": "",
+   "entity": "schleyer",
    "display": "Schleyer",
    "kind": "person",
    "surface_de": "Schleyer",
@@ -1297,7 +1374,7 @@
    "page": 9
   },
   {
-   "entity": "",
+   "entity": "schlegel",
    "display": "Schlegel",
    "kind": "person",
    "surface_de": "Schlegel",
@@ -1305,7 +1382,7 @@
    "page": 9
   },
   {
-   "entity": "",
+   "entity": "beda",
    "display": "Beda",
    "kind": "person",
    "surface_de": "Beda",
@@ -1321,7 +1398,7 @@
    "page": 9
   },
   {
-   "entity": "",
+   "entity": "sonnabend",
    "display": "Sonnabend",
    "kind": "person",
    "surface_de": "Sonnabend",

@@ -173,6 +173,17 @@
    "doc_line": 15
   },
   {
+   "entity": "mathieu",
+   "display": "Mathieu",
+   "kind": "person",
+   "surface": "Mathieu",
+   "page": 1,
+   "page_id": "0085_b",
+   "scan": "Oe_1_Bu_9454_0085_b-L45_01.jpg",
+   "line": 3418,
+   "doc_line": 16
+  },
+  {
    "entity": "amelang",
    "display": "Amelang",
    "kind": "person",
@@ -377,7 +388,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "mathieu",
    "display": "Mathieu",
    "kind": "person",
    "surface_de": "Mathieu",

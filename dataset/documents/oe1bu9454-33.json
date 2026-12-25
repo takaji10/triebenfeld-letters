@@ -123,6 +123,17 @@
  ],
  "mentions": [
   {
+   "entity": "koppy",
+   "display": "Koppy",
+   "kind": "person",
+   "surface": "Koppy",
+   "page": 1,
+   "page_id": "0059_b",
+   "scan": "Oe_1_Bu_9454_0059_b-L33_01.jpg",
+   "line": 2303,
+   "doc_line": 6
+  },
+  {
    "entity": "amelang",
    "display": "Amelang",
    "kind": "person",
@@ -165,6 +176,17 @@
    "scan": "Oe_1_Bu_9454_0059_b-L33_01.jpg",
    "line": 2314,
    "doc_line": 17
+  },
+  {
+   "entity": "ephraim",
+   "display": "Ephraim",
+   "kind": "person",
+   "surface": "Ephraim",
+   "page": 1,
+   "page_id": "0059_b",
+   "scan": "Oe_1_Bu_9454_0059_b-L33_01.jpg",
+   "line": 2315,
+   "doc_line": 18
   },
   {
    "entity": "eysenhardt",
@@ -235,7 +257,7 @@
  ],
  "mentions_english": [
   {
-   "entity": "",
+   "entity": "koppy",
    "display": "Koppy",
    "kind": "person",
    "surface_de": "Koppy",
@@ -275,7 +297,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "ephraim",
    "display": "Ephraim",
    "kind": "person",
    "surface_de": "Ephraim",

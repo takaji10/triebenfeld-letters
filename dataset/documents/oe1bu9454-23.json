@@ -184,6 +184,17 @@
  ],
  "mentions": [
   {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 1,
+   "page_id": "0038_a",
+   "scan": "Oe_1_Bu_9454_0038_a-L23_01.jpg",
+   "line": 1460,
+   "doc_line": 13
+  },
+  {
    "entity": "lahr",
    "display": "van der Lahr",
    "kind": "person",
@@ -193,6 +204,17 @@
    "scan": "Oe_1_Bu_9454_0038_a-L23_01.jpg",
    "line": 1460,
    "doc_line": 13
+  },
+  {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Costen",
+   "page": 1,
+   "page_id": "0038_a",
+   "scan": "Oe_1_Bu_9454_0038_a-L23_01.jpg",
+   "line": 1464,
+   "doc_line": 17
   },
   {
    "entity": "lahr",
@@ -215,6 +237,17 @@
    "scan": "Oe_1_Bu_9454_0038_a-L23_01.jpg",
    "line": 1466,
    "doc_line": 19
+  },
+  {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 1,
+   "page_id": "0038_a",
+   "scan": "Oe_1_Bu_9454_0038_a-L23_01.jpg",
+   "line": 1468,
+   "doc_line": 21
   },
   {
    "entity": "koeckritz",
@@ -250,6 +283,17 @@
    "doc_line": 53
   },
   {
+   "entity": "alexius",
+   "display": "Alexius",
+   "kind": "person",
+   "surface": "Allexius",
+   "page": 3,
+   "page_id": "0039_a2",
+   "scan": "Oe_1_Bu_9454_0039_a2-L23_03.jpg",
+   "line": 1505,
+   "doc_line": 56
+  },
+  {
    "entity": "oppenheimer",
    "display": "Oppenheimer",
    "kind": "person",
@@ -259,6 +303,17 @@
    "scan": "Oe_1_Bu_9454_0039_a2-L23_03.jpg",
    "line": 1511,
    "doc_line": 62
+  },
+  {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schliefen",
+   "page": 3,
+   "page_id": "0039_a2",
+   "scan": "Oe_1_Bu_9454_0039_a2-L23_03.jpg",
+   "line": 1512,
+   "doc_line": 63
   },
   {
    "entity": "lahr",
@@ -419,7 +474,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "coste",
    "display": "Coste",
    "kind": "person",
    "surface_de": "Coste",
@@ -531,8 +586,8 @@
    "page": 3
   },
   {
-   "entity": "",
-   "display": "Allexius",
+   "entity": "alexius",
+   "display": "Alexius",
    "kind": "person",
    "surface_de": "Allexius",
    "surface_en": "Allexius",

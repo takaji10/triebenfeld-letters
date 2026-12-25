@@ -3425,6 +3425,17 @@
    "doc_line": 12
   },
   {
+   "entity": "dambski-stanislaw",
+   "display": "Stanisław Dąmbski",
+   "kind": "person",
+   "surface": "Dąmbskiego",
+   "page": 5,
+   "page_id": "0657_a1",
+   "scan": "APP_53_17_0_Konin_Gr_145_0657_a1-L1_05.jpg",
+   "line": 19,
+   "doc_line": 13
+  },
+  {
    "entity": "kwilecki",
    "display": "Kwilecki",
    "kind": "person",
@@ -6129,6 +6140,17 @@
    "scan": "APP_53_17_0_Konin_Gr_145_0715_a2-L1_122.jpg",
    "line": 446,
    "doc_line": 323
+  },
+  {
+   "entity": "dambski-stanislaw",
+   "display": "Stanisław Dąmbski",
+   "kind": "person",
+   "surface": "Dambski",
+   "page": 122,
+   "page_id": "0715_a2",
+   "scan": "APP_53_17_0_Konin_Gr_145_0715_a2-L1_122.jpg",
+   "line": 448,
+   "doc_line": 325
   },
   {
    "entity": "kwilecki",

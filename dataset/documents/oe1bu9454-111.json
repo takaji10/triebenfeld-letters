@@ -74,6 +74,17 @@
  ],
  "mentions": [
   {
+   "entity": "wildegans",
+   "display": "von Wildegans",
+   "kind": "person",
+   "surface": "Wildegansch",
+   "page": 1,
+   "page_id": "0227_a",
+   "scan": "Oe_1_Bu_9454_0227_a-L111_01.jpg",
+   "line": 8584,
+   "doc_line": 5
+  },
+  {
    "entity": "koeckritz",
    "display": "Köckritz",
    "kind": "person",

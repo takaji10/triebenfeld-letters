@@ -352,6 +352,17 @@
    "doc_line": 55
   },
   {
+   "entity": "sacken",
+   "display": "Sacken (Sakken)",
+   "kind": "person",
+   "surface": "Sakkin",
+   "page": 2,
+   "page_id": "0456_a",
+   "scan": "Oe_1_Bu_9454_0456_a-L245_02.jpg",
+   "line": 17761,
+   "doc_line": 57
+  },
+  {
    "entity": "cosmar",
    "display": "Cosmar",
    "kind": "person",
@@ -361,6 +372,17 @@
    "scan": "Oe_1_Bu_9454_0456_a-L245_02.jpg",
    "line": 17764,
    "doc_line": 60
+  },
+  {
+   "entity": "sacken",
+   "display": "Sacken (Sakken)",
+   "kind": "person",
+   "surface": "Sakkin",
+   "page": 2,
+   "page_id": "0456_a",
+   "scan": "Oe_1_Bu_9454_0456_a-L245_02.jpg",
+   "line": 17769,
+   "doc_line": 65
   },
   {
    "entity": "cosmar",

@@ -366,6 +366,17 @@
    "doc_line": 62
   },
   {
+   "entity": "deter",
+   "display": "Deter",
+   "kind": "person",
+   "surface": "Deter",
+   "page": 4,
+   "page_id": "0309_a",
+   "scan": "Oe_1_Bu_9454_0309_a-L163_04.jpg",
+   "line": 11580,
+   "doc_line": 70
+  },
+  {
    "entity": "zerboni",
    "display": "Zerboni",
    "kind": "person",
@@ -601,7 +612,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "deter",
    "display": "Deter",
    "kind": "person",
    "surface_de": "Deter",

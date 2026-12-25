@@ -360,6 +360,17 @@
    "doc_line": 145
   },
   {
+   "entity": "von-der-reck",
+   "display": "Freiherr von der Reck",
+   "kind": "person",
+   "surface": "Reck",
+   "page": 7,
+   "page_id": "0068_a2",
+   "scan": "Oe_1_Bu_14525_0068_a2-L17_07.jpg",
+   "line": 2119,
+   "doc_line": 145
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -382,6 +393,17 @@
    "doc_line": 164
   },
   {
+   "entity": "steudener",
+   "display": "von Steudener",
+   "kind": "person",
+   "surface": "Steudener",
+   "page": 9,
+   "page_id": "0069_a2",
+   "scan": "Oe_1_Bu_14525_0069_a2-L17_09.jpg",
+   "line": 2150,
+   "doc_line": 174
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -391,6 +413,28 @@
    "scan": "Oe_1_Bu_14525_0070_a1-L17_10.jpg",
    "line": 2162,
    "doc_line": 185
+  },
+  {
+   "entity": "fest",
+   "display": "Fest",
+   "kind": "person",
+   "surface": "Fest",
+   "page": 10,
+   "page_id": "0070_a1",
+   "scan": "Oe_1_Bu_14525_0070_a1-L17_10.jpg",
+   "line": 2168,
+   "doc_line": 191
+  },
+  {
+   "entity": "john",
+   "display": "John",
+   "kind": "person",
+   "surface": "John",
+   "page": 10,
+   "page_id": "0070_a1",
+   "scan": "Oe_1_Bu_14525_0070_a1-L17_10.jpg",
+   "line": 2170,
+   "doc_line": 193
   }
  ],
  "mentions_english": [
@@ -603,8 +647,8 @@
    "page": 7
   },
   {
-   "entity": "",
-   "display": "Reck",
+   "entity": "von-der-reck",
+   "display": "Freiherr von der Reck",
    "kind": "person",
    "surface_de": "Reck",
    "surface_en": "Reck",
@@ -827,7 +871,7 @@
    "page": 10
   },
   {
-   "entity": "",
+   "entity": "fest",
    "display": "Fest",
    "kind": "person",
    "surface_de": "Fest",
@@ -835,7 +879,7 @@
    "page": 10
   },
   {
-   "entity": "",
+   "entity": "john",
    "display": "John",
    "kind": "person",
    "surface_de": "John",

@@ -215,6 +215,17 @@
    "doc_line": 9
   },
   {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schliesen",
+   "page": 1,
+   "page_id": "0136_b",
+   "scan": "Oe_1_Bu_14526_0136_b-L21_01.jpg",
+   "line": 6846,
+   "doc_line": 15
+  },
+  {
    "entity": "meierowitz",
    "display": "Franz Meierowitz",
    "kind": "person",
@@ -268,6 +279,28 @@
    "scan": "Oe_1_Bu_14526_0137_a2-L21_03.jpg",
    "line": 6890,
    "doc_line": 57
+  },
+  {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schliesen",
+   "page": 3,
+   "page_id": "0137_a2",
+   "scan": "Oe_1_Bu_14526_0137_a2-L21_03.jpg",
+   "line": 6894,
+   "doc_line": 61
+  },
+  {
+   "entity": "schlieffen",
+   "display": "von Schliefen",
+   "kind": "person",
+   "surface": "Schliefen",
+   "page": 3,
+   "page_id": "0137_a2",
+   "scan": "Oe_1_Bu_14526_0137_a2-L21_03.jpg",
+   "line": 6898,
+   "doc_line": 65
   },
   {
    "entity": "honrichs",

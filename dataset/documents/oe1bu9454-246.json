@@ -154,6 +154,17 @@
    "doc_line": 33
   },
   {
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
+   "kind": "person",
+   "surface": "Kayser Franz",
+   "page": 2,
+   "page_id": "0457_a1",
+   "scan": "Oe_1_Bu_9454_0457_a1-L246_02.jpg",
+   "line": 17841,
+   "doc_line": 35
+  },
+  {
    "entity": "gaertner",
    "display": "Gärtner (Geh. Rath)",
    "kind": "person",
@@ -163,6 +174,17 @@
    "scan": "Oe_1_Bu_9454_0457_a1-L246_02.jpg",
    "line": 17847,
    "doc_line": 41
+  },
+  {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "K von Würt",
+   "page": 2,
+   "page_id": "0457_a1",
+   "scan": "Oe_1_Bu_9454_0457_a1-L246_02.jpg",
+   "line": 17850,
+   "doc_line": 44
   },
   {
    "entity": "triebenfeld",
@@ -402,8 +424,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Emperor Franz",
+   "entity": "kaiser-franz",
+   "display": "Kaiser Franz I. von Österreich",
    "kind": "person",
    "surface_de": "Kayser Franz",
    "surface_en": "Emperor Franz",

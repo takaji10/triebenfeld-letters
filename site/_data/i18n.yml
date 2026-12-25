@@ -587,7 +587,9 @@ en:
   people_view_mentions: By mentions
   people_view_label: View
   people_others: "Other people (%d)"
-  people_search_ph: Search people by name or description
+  people_search_ph: Search all names in the documents
+  people_more_h: Also named in the documents
+  people_more_all: "Search the text of every document for “%s”"
   people_lit_only: Named only in the literature
   people_no_era: Not placed in an era
 
@@ -1165,6 +1167,8 @@ de:
   people_view_mentions: Nach Nennungen
   people_view_label: Ansicht
   people_others: "Weitere Personen (%d)"
-  people_search_ph: Personen nach Name oder Beschreibung suchen
+  people_search_ph: Alle Namen in den Dokumenten suchen
+  people_more_h: Außerdem in den Dokumenten genannt
+  people_more_all: "Den Text aller Dokumente nach „%s“ durchsuchen"
   people_lit_only: Nur in der Literatur genannt
   people_no_era: Keiner Epoche zugeordnet

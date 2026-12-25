@@ -493,6 +493,28 @@
    "doc_line": 212
   },
   {
+   "entity": "strebel",
+   "display": "Johann Georg Strebel",
+   "kind": "person",
+   "surface": "Strebel",
+   "page": 7,
+   "page_id": "0018_a2",
+   "scan": "Oe_1_Bu_14526_0018_a2-L4_07.jpg",
+   "line": 834,
+   "doc_line": 225
+  },
+  {
+   "entity": "stude",
+   "display": "Johann Carl Stude",
+   "kind": "person",
+   "surface": "Stude",
+   "page": 7,
+   "page_id": "0018_a2",
+   "scan": "Oe_1_Bu_14526_0018_a2-L4_07.jpg",
+   "line": 836,
+   "doc_line": 227
+  },
+  {
    "entity": "leixner",
    "display": "George Conrad Leixner",
    "kind": "person",
@@ -806,7 +828,7 @@
    "page": 7
   },
   {
-   "entity": "",
+   "entity": "strebel",
    "display": "Johann Georg Strebel",
    "kind": "person",
    "surface_de": "Johann Georg Strebel",
@@ -814,7 +836,7 @@
    "page": 7
   },
   {
-   "entity": "",
+   "entity": "stude",
    "display": "Johann Carl Stude",
    "kind": "person",
    "surface_de": "Johann Carl Stude",

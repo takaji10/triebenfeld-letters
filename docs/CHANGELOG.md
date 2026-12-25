@@ -4,6 +4,17 @@ Full history of decisions and corrections applied to the corpus, database, and r
 
 ---
 
+## 2026-12-25: an entry for everyone named in more than one document, and a search over every name
+
+The editor ruled that a person named in more than one document gets an entry on the People page, and that every name must
+be findable. 121 entries added with biographies in English and German, from Oe 1 Bü 9454, 14525 and 14526 and the
+holdings of the Prussian State Archives, the ministry and APP 53/968/0/-/801 that name the same people. "Goesch" and
+"Goerch" are taken for Göschel (settled). Existing people found in further documents under another spelling: von Stein,
+von der Reck, Napoleon ("Bonaparte"), the Prince's son Adolph, Tsar Alexander, Haugt, Dolffs, Luka, the Princess of
+Sacken, Prince August. The search on the People page now also finds names without an entry and the spellings the
+documents use, and leads on to the full text; that full-text search now finds words completed in brackets
+("K[öckritz]").
+
 ## 2026-12-25: Oe 1 Bü 9454, the names, quotations and German summaries of letters 213 to 279
 
 After the scan check the people named, the passages quoted elsewhere and the German summaries were compared with

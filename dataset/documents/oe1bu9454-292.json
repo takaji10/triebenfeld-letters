@@ -346,6 +346,17 @@
    "doc_line": 49
   },
   {
+   "entity": "prinz-adolph",
+   "display": "Prinz Adolph",
+   "kind": "person",
+   "surface": "Adolphs",
+   "page": 2,
+   "page_id": "0526_a1",
+   "scan": "Oe_1_Bu_9454_0526_a1-L292_02.jpg",
+   "line": 20868,
+   "doc_line": 52
+  },
+  {
    "entity": "staegemann",
    "display": "Stägemann",
    "kind": "person",
@@ -377,6 +388,17 @@
    "scan": "Oe_1_Bu_9454_0526_a1-L292_02.jpg",
    "line": 20873,
    "doc_line": 57
+  },
+  {
+   "entity": "philippsborn",
+   "display": "Philippsborn",
+   "kind": "person",
+   "surface": "Philippsborn",
+   "page": 2,
+   "page_id": "0526_a1",
+   "scan": "Oe_1_Bu_9454_0526_a1-L292_02.jpg",
+   "line": 20876,
+   "doc_line": 60
   },
   {
    "entity": "kircheisen",
@@ -658,7 +680,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "philippsborn",
    "display": "Philippsborn",
    "kind": "person",
    "surface_de": "Philippsborn",

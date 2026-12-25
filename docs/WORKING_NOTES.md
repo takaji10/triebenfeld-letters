@@ -7385,3 +7385,25 @@ Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
   caught six pupils. A spelling that is also a word goes only into the pattern, behind its title.
 - **The name pairs of a translation file (`doc<N>.yml`, `names:`) are not reached by `english_corrections.yml`**:
   letter 103 had "Ruchts" back in its pairs, though its text says Rüchel. Correct them in the doc file.
+
+## Who gets an entry, and the search for every name (2026-12-25)
+
+The editor: "they can get entries if they're named more than once. However, it should be possible to search for all
+names."
+
+- **More than one document = an entry.** `pipeline/review/names_without_entry.py` lists the candidates. It is a list to be
+  read, not applied: a surname shared by two men makes a false group, and one man under two spellings a missed one.
+- **New entries carry `only_in:` and `variants: []`.** Many of these names are also words (Käufer, Richter, Fest, Korn), and
+  without `only_in:` they match everywhere, the literature too.
+- **Write a biography's years from the documents' dates, never from the letter numbers.** The letters of Oe 1 Bü 9454 are
+  not in order of date: number 109 is of 1801 and number 99 of 1799. A first draft guessed eleven dates from the
+  neighbouring numbers and was wrong in all of them; comparing every year in a biography with the dates of the person's
+  documents found them.
+- **The People page's search covers every name.** `pipeline/build/other_names.py` (run by `search_indexes.py`) collects
+  the names the translations record that no entry finds, and the spellings of those with an entry ("Badynski" finds
+  Badeński). Most of the court books record no names in their translations, so the search always offers the same words in
+  the full text of every document as well.
+- **A recorded name can be out of date**: a scan check corrects the text and leaves the old name in the page's `names:`.
+  `other_names.py` drops one that no longer stands in the text.
+- **The full-text search passes over the brackets of a completed word**: "Köckritz" finds "K[öckritz]". Until this day it
+  did not, and such words were missed.

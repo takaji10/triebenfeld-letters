@@ -900,6 +900,12 @@ img.scan {
 .people-search[hidden] { display: none; }
 .people-search input { flex: 1; max-width: 32rem; font: inherit; font-family: var(--sans); font-size: .95rem; padding: .45rem .7rem; border: 1px solid var(--rule); border-radius: 4px; background: var(--paper); color: var(--ink); }
 .people-search-n { font-family: var(--sans); font-size: .8rem; color: var(--ink-faint); }
+.people-more { max-width: 62rem; margin: 0 0 1.6rem; padding: .7rem 1rem; border: 1px solid var(--rule); border-radius: 4px; }
+.people-more[hidden], .people-more-h[hidden] { display: none; }
+.people-more-h { font-size: 1.05rem; margin: 0 0 .4rem; }
+.people-more-list { margin: 0 0 .5rem; padding-left: 1.1rem; }
+.people-more-list span { color: var(--ink-faint); }
+.people-more-all { margin: 0; }
 #people-list .people-miss { display: none; }
 /* Each era's people indented under its heading (the editor, 2026-12-05). */
 #people-list[data-view="era"] .people-era-list { padding-left: 1.6rem; }

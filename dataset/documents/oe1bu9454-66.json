@@ -281,6 +281,17 @@
    "doc_line": 61
   },
   {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 3,
+   "page_id": "0128_a2",
+   "scan": "Oe_1_Bu_9454_0128_a2-L66_03.jpg",
+   "line": 5196,
+   "doc_line": 64
+  },
+  {
    "entity": "emilie",
    "display": "Emilie",
    "kind": "person",
@@ -356,6 +367,50 @@
    "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
    "line": 5232,
    "doc_line": 99
+  },
+  {
+   "entity": "ostarszewski",
+   "display": "Ostarszewski",
+   "kind": "person",
+   "surface": "Ostarszewskische",
+   "page": 4,
+   "page_id": "0129_a",
+   "scan": "Oe_1_Bu_9454_0129_a-L66_04.jpg",
+   "line": 5232,
+   "doc_line": 99
+  },
+  {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 5,
+   "page_id": "0129_b",
+   "scan": "Oe_1_Bu_9454_0129_b-L66_05.jpg",
+   "line": 5242,
+   "doc_line": 108
+  },
+  {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Costes",
+   "page": 5,
+   "page_id": "0129_b",
+   "scan": "Oe_1_Bu_9454_0129_b-L66_05.jpg",
+   "line": 5246,
+   "doc_line": 112
+  },
+  {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 5,
+   "page_id": "0129_b",
+   "scan": "Oe_1_Bu_9454_0129_b-L66_05.jpg",
+   "line": 5249,
+   "doc_line": 115
   },
   {
    "entity": "triebenfeld",
@@ -643,7 +698,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "coste",
    "display": "Coste",
    "kind": "person",
    "surface_de": "Coste",
@@ -803,7 +858,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "ostarszewski",
    "display": "Ostarszewski",
    "kind": "person",
    "surface_de": "Ostarszewskische",
@@ -819,7 +874,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "coste",
    "display": "Coste",
    "kind": "person",
    "surface_de": "Coste",

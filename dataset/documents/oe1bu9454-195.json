@@ -112,6 +112,17 @@
  ],
  "mentions": [
   {
+   "entity": "strachwitz",
+   "display": "Graf Strachwitz",
+   "kind": "person",
+   "surface": "Strachwitz",
+   "page": 1,
+   "page_id": "0371_a2",
+   "scan": "Oe_1_Bu_9454_0371_a2-L195_01.jpg",
+   "line": 14082,
+   "doc_line": 5
+  },
+  {
    "entity": "flesch",
    "display": "Flesch",
    "kind": "person",
@@ -121,6 +132,39 @@
    "scan": "Oe_1_Bu_9454_0371_a2-L195_01.jpg",
    "line": 14083,
    "doc_line": 6
+  },
+  {
+   "entity": "goldstuecker",
+   "display": "Goldstücker",
+   "kind": "person",
+   "surface": "Goldstücker",
+   "page": 1,
+   "page_id": "0371_a2",
+   "scan": "Oe_1_Bu_9454_0371_a2-L195_01.jpg",
+   "line": 14084,
+   "doc_line": 7
+  },
+  {
+   "entity": "strachwitz",
+   "display": "Graf Strachwitz",
+   "kind": "person",
+   "surface": "Strachwitz",
+   "page": 1,
+   "page_id": "0371_a2",
+   "scan": "Oe_1_Bu_9454_0371_a2-L195_01.jpg",
+   "line": 14089,
+   "doc_line": 12
+  },
+  {
+   "entity": "strachwitz",
+   "display": "Graf Strachwitz",
+   "kind": "person",
+   "surface": "Strachwitz",
+   "page": 1,
+   "page_id": "0371_a2",
+   "scan": "Oe_1_Bu_9454_0371_a2-L195_01.jpg",
+   "line": 14094,
+   "doc_line": 17
   },
   {
    "entity": "massow",
@@ -222,6 +266,17 @@
    "doc_line": 38
   },
   {
+   "entity": "colonna",
+   "display": "Colonna",
+   "kind": "person",
+   "surface": "Coloma",
+   "page": 2,
+   "page_id": "0372_a1",
+   "scan": "Oe_1_Bu_9454_0372_a1-L195_02.jpg",
+   "line": 14117,
+   "doc_line": 39
+  },
+  {
    "entity": "triebenfeld",
    "display": "v. Triebenfeld",
    "kind": "person",
@@ -259,7 +314,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "goldstuecker",
    "display": "Goldstücker",
    "kind": "person",
    "surface_de": "Goldstücker",

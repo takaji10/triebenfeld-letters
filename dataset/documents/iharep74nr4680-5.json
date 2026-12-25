@@ -580,6 +580,17 @@
    "doc_line": 63
   },
   {
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
+   "kind": "person",
+   "surface": "Kramplitz",
+   "page": 3,
+   "page_id": "0008_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0008_a2-L5_03.jpg",
+   "line": 207,
+   "doc_line": 65
+  },
+  {
    "entity": "prusimski",
    "display": "Antoni Prusimski, Starost of Niszczewice",
    "kind": "person",
@@ -644,6 +655,17 @@
    "scan": "I_HA_Rep_74_Nr_4680_0009_a2-L5_05.jpg",
    "line": 253,
    "doc_line": 109
+  },
+  {
+   "entity": "kramplitz",
+   "display": "von Kramplitz",
+   "kind": "person",
+   "surface": "Kramplitz",
+   "page": 5,
+   "page_id": "0009_a2",
+   "scan": "I_HA_Rep_74_Nr_4680_0009_a2-L5_05.jpg",
+   "line": 256,
+   "doc_line": 112
   },
   {
    "entity": "prusimski",

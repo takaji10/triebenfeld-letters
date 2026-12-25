@@ -386,6 +386,17 @@
    "doc_line": 29
   },
   {
+   "entity": "nerlich",
+   "display": "Nerlich",
+   "kind": "person",
+   "surface": "Nerlich",
+   "page": 2,
+   "page_id": "0310_a1",
+   "scan": "Oe_1_Bu_9454_0310_a1-L164_02.jpg",
+   "line": 11638,
+   "doc_line": 33
+  },
+  {
    "entity": "blomberg",
    "display": "Blomberg",
    "kind": "person",
@@ -616,7 +627,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "nerlich",
    "display": "Nerlich",
    "kind": "person",
    "surface_de": "Nerlich",

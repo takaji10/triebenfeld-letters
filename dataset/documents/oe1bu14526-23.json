@@ -116,6 +116,17 @@
    "doc_line": 1
   },
   {
+   "entity": "koeller",
+   "display": "von Köller",
+   "kind": "person",
+   "surface": "Köller",
+   "page": 2,
+   "page_id": "0155_a1",
+   "scan": "Oe_1_Bu_14526_0155_a1-L23_02.jpg",
+   "line": 7689,
+   "doc_line": 51
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",

@@ -144,6 +144,17 @@
    "doc_line": 14
   },
   {
+   "entity": "richter-diener",
+   "display": "Richter",
+   "kind": "person",
+   "surface": "Richter",
+   "page": 1,
+   "page_id": "0034_b",
+   "scan": "Oe_1_Bu_9454_0034_b-L21_01.jpg",
+   "line": 1318,
+   "doc_line": 21
+  },
+  {
    "entity": "honrichs",
    "display": "Honrichs",
    "kind": "person",
@@ -310,7 +321,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "richter-diener",
    "display": "Richter",
    "kind": "person",
    "surface_de": "Richter",

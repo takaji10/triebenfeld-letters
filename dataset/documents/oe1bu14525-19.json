@@ -84,6 +84,17 @@
    "doc_line": 1
   },
   {
+   "entity": "reck-kalisz",
+   "display": "Reck",
+   "kind": "person",
+   "surface": "Reck",
+   "page": 1,
+   "page_id": "0077_b",
+   "scan": "Oe_1_Bu_14525_0077_b-L19_01.jpg",
+   "line": 2403,
+   "doc_line": 19
+  },
+  {
    "entity": "hohenlohe",
    "display": "Hohenlohe",
    "kind": "person",
@@ -93,6 +104,17 @@
    "scan": "Oe_1_Bu_14525_0077_b-L19_01.jpg",
    "line": 2406,
    "doc_line": 22
+  },
+  {
+   "entity": "schleyer",
+   "display": "Schleyer",
+   "kind": "person",
+   "surface": "Schleyer",
+   "page": 1,
+   "page_id": "0077_b",
+   "scan": "Oe_1_Bu_14525_0077_b-L19_01.jpg",
+   "line": 2409,
+   "doc_line": 25
   }
  ],
  "mentions_english": [
@@ -161,7 +183,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "reck-kalisz",
    "display": "Reck",
    "kind": "person",
    "surface_de": "Reck",
@@ -185,7 +207,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "schleyer",
    "display": "Schleyer",
    "kind": "person",
    "surface_de": "Schleyer",

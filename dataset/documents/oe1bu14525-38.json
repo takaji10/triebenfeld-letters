@@ -110,6 +110,17 @@
    "doc_line": 1
   },
   {
+   "entity": "harlem",
+   "display": "von Harlem",
+   "kind": "person",
+   "surface": "Harlem",
+   "page": 1,
+   "page_id": "0143_b",
+   "scan": "Oe_1_Bu_14525_0143_b-L38_01.jpg",
+   "line": 3775,
+   "doc_line": 14
+  },
+  {
    "entity": "gneust",
    "display": "Gneust",
    "kind": "person",

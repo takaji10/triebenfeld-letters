@@ -146,6 +146,17 @@
  ],
  "mentions": [
   {
+   "entity": "nuechler",
+   "display": "Nüchler",
+   "kind": "person",
+   "surface": "Nüchler",
+   "page": 1,
+   "page_id": "0159_a2",
+   "scan": "Oe_1_Bu_14526_0159_a2-L25_01.jpg",
+   "line": 7784,
+   "doc_line": 6
+  },
+  {
    "entity": "luka",
    "display": "Samuel Lucke (Luka)",
    "kind": "person",
@@ -155,6 +166,17 @@
    "scan": "Oe_1_Bu_14526_0159_a2-L25_01.jpg",
    "line": 7785,
    "doc_line": 7
+  },
+  {
+   "entity": "kriede",
+   "display": "Jacob Kriede",
+   "kind": "person",
+   "surface": "Kriede",
+   "page": 1,
+   "page_id": "0159_a2",
+   "scan": "Oe_1_Bu_14526_0159_a2-L25_01.jpg",
+   "line": 7787,
+   "doc_line": 9
   },
   {
    "entity": "hohenlohe",
@@ -199,6 +221,39 @@
    "scan": "Oe_1_Bu_14526_0160_a2-L25_03.jpg",
    "line": 7852,
    "doc_line": 72
+  },
+  {
+   "entity": "luka",
+   "display": "Samuel Lucke (Luka)",
+   "kind": "person",
+   "surface": "Luck",
+   "page": 4,
+   "page_id": "0161_a1",
+   "scan": "Oe_1_Bu_14526_0161_a1-L25_04.jpg",
+   "line": 7876,
+   "doc_line": 95
+  },
+  {
+   "entity": "nuechler",
+   "display": "Nüchler",
+   "kind": "person",
+   "surface": "Nüchler",
+   "page": 4,
+   "page_id": "0161_a1",
+   "scan": "Oe_1_Bu_14526_0161_a1-L25_04.jpg",
+   "line": 7876,
+   "doc_line": 95
+  },
+  {
+   "entity": "kriede",
+   "display": "Jacob Kriede",
+   "kind": "person",
+   "surface": "Kriede",
+   "page": 4,
+   "page_id": "0161_a1",
+   "scan": "Oe_1_Bu_14526_0161_a1-L25_04.jpg",
+   "line": 7877,
+   "doc_line": 96
   }
  ],
  "mentions_english": [
@@ -331,7 +386,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "nuechler",
    "display": "Nüchler",
    "kind": "person",
    "surface_de": "Nüchler",
@@ -347,7 +402,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "kriede",
    "display": "Jacob Kriede",
    "kind": "person",
    "surface_de": "Jacob Kriede",

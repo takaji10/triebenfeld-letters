@@ -292,6 +292,17 @@
    "doc_line": 17
   },
   {
+   "entity": "klewitz",
+   "display": "von Klewitz",
+   "kind": "person",
+   "surface": "Klewiz",
+   "page": 1,
+   "page_id": "0315_a2",
+   "scan": "Oe_1_Bu_9454_0315_a2-L168_01.jpg",
+   "line": 11899,
+   "doc_line": 18
+  },
+  {
    "entity": "goldbeck-kalisz",
    "display": "President von Goldbeck",
    "kind": "person",
@@ -312,6 +323,17 @@
    "scan": "Oe_1_Bu_9454_0316_a1-L168_02.jpg",
    "line": 11906,
    "doc_line": 24
+  },
+  {
+   "entity": "klewitz",
+   "display": "von Klewitz",
+   "kind": "person",
+   "surface": "Klewitz",
+   "page": 2,
+   "page_id": "0316_a1",
+   "scan": "Oe_1_Bu_9454_0316_a1-L168_02.jpg",
+   "line": 11907,
+   "doc_line": 25
   },
   {
    "entity": "glenck",

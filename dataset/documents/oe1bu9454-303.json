@@ -458,6 +458,17 @@
    "doc_line": 25
   },
   {
+   "entity": "goldstuecker",
+   "display": "Goldstücker",
+   "kind": "person",
+   "surface": "Goldstücker",
+   "page": 2,
+   "page_id": "0543_a1",
+   "scan": "Oe_1_Bu_9454_0543_a1-L303_02.jpg",
+   "line": 21547,
+   "doc_line": 28
+  },
+  {
    "entity": "werner",
    "display": "Werner",
    "kind": "person",
@@ -897,7 +908,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "goldstuecker",
    "display": "Goldstücker",
    "kind": "person",
    "surface_de": "Goldstücker",

@@ -523,6 +523,17 @@
    "doc_line": 125
   },
   {
+   "entity": "grattenauer",
+   "display": "Grattenauer",
+   "kind": "person",
+   "surface": "Grattenauer",
+   "page": 8,
+   "page_id": "0340_a",
+   "scan": "Oe_1_Bu_9454_0340_a-L179_08.jpg",
+   "line": 12868,
+   "doc_line": 183
+  },
+  {
    "entity": "schenck",
    "display": "Schenck",
    "kind": "person",
@@ -873,7 +884,7 @@
    "page": 7
   },
   {
-   "entity": "",
+   "entity": "grattenauer",
    "display": "Grattenauer",
    "kind": "person",
    "surface_de": "Grattenauer",

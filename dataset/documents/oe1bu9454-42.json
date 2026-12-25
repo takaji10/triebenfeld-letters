@@ -250,6 +250,28 @@
    "doc_line": 15
   },
   {
+   "entity": "mathieu",
+   "display": "Mathieu",
+   "kind": "person",
+   "surface": "Mathieu",
+   "page": 1,
+   "page_id": "0077_b",
+   "scan": "Oe_1_Bu_9454_0077_b-L42_01.jpg",
+   "line": 3141,
+   "doc_line": 16
+  },
+  {
+   "entity": "maluce",
+   "display": "Maluce",
+   "kind": "person",
+   "surface": "Maluce",
+   "page": 1,
+   "page_id": "0077_b",
+   "scan": "Oe_1_Bu_9454_0077_b-L42_01.jpg",
+   "line": 3143,
+   "doc_line": 18
+  },
+  {
    "entity": "zastrow",
    "display": "Zastrow",
    "kind": "person",
@@ -305,6 +327,17 @@
    "doc_line": 28
   },
   {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 2,
+   "page_id": "0078_a1",
+   "scan": "Oe_1_Bu_9454_0078_a1-L42_02.jpg",
+   "line": 3156,
+   "doc_line": 30
+  },
+  {
    "entity": "zastrow",
    "display": "Zastrow",
    "kind": "person",
@@ -314,6 +347,17 @@
    "scan": "Oe_1_Bu_9454_0078_a1-L42_02.jpg",
    "line": 3157,
    "doc_line": 31
+  },
+  {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Coste",
+   "page": 2,
+   "page_id": "0078_a1",
+   "scan": "Oe_1_Bu_9454_0078_a1-L42_02.jpg",
+   "line": 3158,
+   "doc_line": 32
   },
   {
    "entity": "lahr",
@@ -338,6 +382,17 @@
    "doc_line": 40
   },
   {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Costen",
+   "page": 3,
+   "page_id": "0078_a2",
+   "scan": "Oe_1_Bu_9454_0078_a2-L42_03.jpg",
+   "line": 3172,
+   "doc_line": 45
+  },
+  {
    "entity": "lahr",
    "display": "van der Lahr",
    "kind": "person",
@@ -347,6 +402,28 @@
    "scan": "Oe_1_Bu_9454_0078_a2-L42_03.jpg",
    "line": 3175,
    "doc_line": 48
+  },
+  {
+   "entity": "coste",
+   "display": "Coste",
+   "kind": "person",
+   "surface": "Costensche",
+   "page": 3,
+   "page_id": "0078_a2",
+   "scan": "Oe_1_Bu_9454_0078_a2-L42_03.jpg",
+   "line": 3181,
+   "doc_line": 54
+  },
+  {
+   "entity": "mathieu",
+   "display": "Mathieu",
+   "kind": "person",
+   "surface": "Mathieu",
+   "page": 4,
+   "page_id": "0079_a",
+   "scan": "Oe_1_Bu_9454_0079_a-L42_04.jpg",
+   "line": 3201,
+   "doc_line": 73
   },
   {
    "entity": "lahr",
@@ -430,7 +507,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "mathieu",
    "display": "Mathieu",
    "kind": "person",
    "surface_de": "Mathieu",
@@ -470,7 +547,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "coste",
    "display": "Coste",
    "kind": "person",
    "surface_de": "Coste",
@@ -502,7 +579,7 @@
    "page": 2
   },
   {
-   "entity": "",
+   "entity": "coste",
    "display": "Coste",
    "kind": "person",
    "surface_de": "Costen",
@@ -534,7 +611,7 @@
    "page": 4
   },
   {
-   "entity": "",
+   "entity": "mathieu",
    "display": "Mathieu",
    "kind": "person",
    "surface_de": "Mathieu",

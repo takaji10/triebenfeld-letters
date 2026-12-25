@@ -111,6 +111,17 @@
    "doc_line": 12
   },
   {
+   "entity": "thiel-obristlieutenant",
+   "display": "von Thiel",
+   "kind": "person",
+   "surface": "Thiel",
+   "page": 1,
+   "page_id": "0024_b",
+   "scan": "Oe_1_Bu_9454_0024_b-L16_01.jpg",
+   "line": 890,
+   "doc_line": 13
+  },
+  {
    "entity": "prinz-adolph",
    "display": "Prinz Adolph",
    "kind": "person",
@@ -120,6 +131,17 @@
    "scan": "Oe_1_Bu_9454_0024_b-L16_01.jpg",
    "line": 891,
    "doc_line": 14
+  },
+  {
+   "entity": "thiel-obristlieutenant",
+   "display": "von Thiel",
+   "kind": "person",
+   "surface": "Thiele",
+   "page": 1,
+   "page_id": "0024_b",
+   "scan": "Oe_1_Bu_9454_0024_b-L16_01.jpg",
+   "line": 895,
+   "doc_line": 18
   },
   {
    "entity": "hardenberg",
@@ -142,6 +164,17 @@
    "scan": "Oe_1_Bu_9454_0025_a1-L16_02.jpg",
    "line": 905,
    "doc_line": 27
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonaparte",
+   "page": 2,
+   "page_id": "0025_a1",
+   "scan": "Oe_1_Bu_9454_0025_a1-L16_02.jpg",
+   "line": 910,
+   "doc_line": 32
   },
   {
    "entity": "triebenfeld",
@@ -181,8 +214,8 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Thiel",
+   "entity": "thiel-obristlieutenant",
+   "display": "von Thiel",
    "kind": "person",
    "surface_de": "Thiel",
    "surface_en": "Thiel",
@@ -277,8 +310,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonaparte",
    "surface_en": "Bonaparte",

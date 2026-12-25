@@ -139,6 +139,28 @@
    "doc_line": 12
   },
   {
+   "entity": "heym",
+   "display": "Heym",
+   "kind": "person",
+   "surface": "Heym",
+   "page": 1,
+   "page_id": "0509_b",
+   "scan": "Oe_1_Bu_9454_0509_b-L281_01.jpg",
+   "line": 19960,
+   "doc_line": 12
+  },
+  {
+   "entity": "philippsborn",
+   "display": "Philippsborn",
+   "kind": "person",
+   "surface": "Philippsborn",
+   "page": 1,
+   "page_id": "0509_b",
+   "scan": "Oe_1_Bu_9454_0509_b-L281_01.jpg",
+   "line": 19961,
+   "doc_line": 13
+  },
+  {
    "entity": "staegemann",
    "display": "Stägemann",
    "kind": "person",
@@ -183,6 +205,17 @@
    "doc_line": 43
   },
   {
+   "entity": "koenig-wuerttemberg",
+   "display": "Friedrich I., König von Württemberg",
+   "kind": "person",
+   "surface": "König von Würtemberg",
+   "page": 2,
+   "page_id": "0510_a1",
+   "scan": "Oe_1_Bu_9454_0510_a1-L281_02.jpg",
+   "line": 19995,
+   "doc_line": 46
+  },
+  {
    "entity": "napoleon",
    "display": "Napoleon",
    "kind": "person",
@@ -192,6 +225,17 @@
    "scan": "Oe_1_Bu_9454_0510_a1-L281_02.jpg",
    "line": 19997,
    "doc_line": 48
+  },
+  {
+   "entity": "napoleon",
+   "display": "Napoleon",
+   "kind": "person",
+   "surface": "Bonap[arte]",
+   "page": 2,
+   "page_id": "0510_a1",
+   "scan": "Oe_1_Bu_9454_0510_a1-L281_02.jpg",
+   "line": 19999,
+   "doc_line": 50
   },
   {
    "entity": "triebenfeld",
@@ -231,7 +275,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "heym",
    "display": "Heym",
    "kind": "person",
    "surface_de": "Heym",
@@ -239,7 +283,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "philippsborn",
    "display": "Philippsborn",
    "kind": "person",
    "surface_de": "Philippsborn",
@@ -367,8 +411,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Bonaparte",
+   "entity": "napoleon",
+   "display": "Napoleon",
    "kind": "person",
    "surface_de": "Bonap[arte]",
    "surface_en": "Bonaparte",

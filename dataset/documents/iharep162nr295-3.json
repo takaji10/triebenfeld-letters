@@ -323,6 +323,28 @@
    "scan": "I_HA_Rep_162_Nr_295_0012_a-L3_05.jpg",
    "line": 298,
    "doc_line": 109
+  },
+  {
+   "entity": "beda",
+   "display": "Beda",
+   "kind": "person",
+   "surface": "Beda",
+   "page": 5,
+   "page_id": "0012_a",
+   "scan": "I_HA_Rep_162_Nr_295_0012_a-L3_05.jpg",
+   "line": 299,
+   "doc_line": 110
+  },
+  {
+   "entity": "schlegel",
+   "display": "Schlegel",
+   "kind": "person",
+   "surface": "Schlegel",
+   "page": 5,
+   "page_id": "0012_a",
+   "scan": "I_HA_Rep_162_Nr_295_0012_a-L3_05.jpg",
+   "line": 299,
+   "doc_line": 110
   }
  ],
  "mentions_english": [
@@ -615,7 +637,7 @@
    "page": 5
   },
   {
-   "entity": "",
+   "entity": "schlegel",
    "display": "Schlegel",
    "kind": "person",
    "surface_de": "Schlegel",
@@ -623,7 +645,7 @@
    "page": 5
   },
   {
-   "entity": "",
+   "entity": "beda",
    "display": "Beda",
    "kind": "person",
    "surface_de": "Beda",

@@ -156,6 +156,17 @@
    "doc_line": 20
   },
   {
+   "entity": "kaeufer",
+   "display": "Käufer",
+   "kind": "person",
+   "surface": "Käufer",
+   "page": 1,
+   "page_id": "0325_b",
+   "scan": "Oe_1_Bu_9454_0325_b-L174_01.jpg",
+   "line": 12341,
+   "doc_line": 21
+  },
+  {
    "entity": "lichnowski",
    "display": "Lichnowski",
    "kind": "person",
@@ -237,7 +248,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "kaeufer",
    "display": "Käufer",
    "kind": "person",
    "surface_de": "Käufer",

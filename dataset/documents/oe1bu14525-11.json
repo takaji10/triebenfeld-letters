@@ -208,6 +208,17 @@
    "scan": "Oe_1_Bu_14525_0031_a2-L11_03.jpg",
    "line": 1251,
    "doc_line": 83
+  },
+  {
+   "entity": "beugnitz",
+   "display": "Beugnitz",
+   "kind": "person",
+   "surface": "Beugnitz",
+   "page": 3,
+   "page_id": "0031_a2",
+   "scan": "Oe_1_Bu_14525_0031_a2-L11_03.jpg",
+   "line": 1261,
+   "doc_line": 93
   }
  ],
  "mentions_english": [
@@ -452,7 +463,7 @@
    "page": 3
   },
   {
-   "entity": "",
+   "entity": "beugnitz",
    "display": "Beugnitz",
    "kind": "person",
    "surface_de": "Beugnitz",

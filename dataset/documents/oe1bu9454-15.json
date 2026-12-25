@@ -149,6 +149,17 @@
    "doc_line": 5
   },
   {
+   "entity": "sacken",
+   "display": "Sacken (Sakken)",
+   "kind": "person",
+   "surface": "Sakkin",
+   "page": 1,
+   "page_id": "0022_b",
+   "scan": "Oe_1_Bu_9454_0022_b-L15_01.jpg",
+   "line": 808,
+   "doc_line": 6
+  },
+  {
    "entity": "fuerst-august",
    "display": "Fürst August zu Hohenlohe-Ingelfingen",
    "kind": "person",

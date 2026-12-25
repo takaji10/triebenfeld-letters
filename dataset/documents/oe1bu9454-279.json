@@ -152,6 +152,28 @@
    "doc_line": 7
   },
   {
+   "entity": "fuerst-kirchberg",
+   "display": "Fürst zu Hohenlohe-Kirchberg",
+   "kind": "person",
+   "surface": "Kirchberg",
+   "page": 1,
+   "page_id": "0506_b",
+   "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
+   "line": 19827,
+   "doc_line": 8
+  },
+  {
+   "entity": "fuerst-langenburg",
+   "display": "Fürst zu Hohenlohe-Langenburg",
+   "kind": "person",
+   "surface": "Langenburg",
+   "page": 1,
+   "page_id": "0506_b",
+   "scan": "Oe_1_Bu_9454_0506_b-L279_01.jpg",
+   "line": 19827,
+   "doc_line": 8
+  },
+  {
    "entity": "goeschel",
    "display": "Göschel",
    "kind": "person",
@@ -356,17 +378,17 @@
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Langenburg",
-   "kind": "place",
+   "entity": "fuerst-langenburg",
+   "display": "Fürst zu Hohenlohe-Langenburg",
+   "kind": "person",
    "surface_de": "Langenburg",
    "surface_en": "Langenburg",
    "page": 1
   },
   {
-   "entity": "",
-   "display": "Kirchberg",
-   "kind": "place",
+   "entity": "fuerst-kirchberg",
+   "display": "Fürst zu Hohenlohe-Kirchberg",
+   "kind": "person",
    "surface_de": "Kirchberg",
    "surface_en": "Kirchberg",
    "page": 1

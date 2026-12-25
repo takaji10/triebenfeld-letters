@@ -124,6 +124,17 @@
  ],
  "mentions": [
   {
+   "entity": "korn",
+   "display": "Korn",
+   "kind": "person",
+   "surface": "Korn",
+   "page": 1,
+   "page_id": "0305_a2",
+   "scan": "Oe_1_Bu_9454_0305_a2-L162_01.jpg",
+   "line": 11444,
+   "doc_line": 9
+  },
+  {
    "entity": "prinz-george",
    "display": "Prinz George",
    "kind": "person",
@@ -133,6 +144,28 @@
    "scan": "Oe_1_Bu_9454_0305_a2-L162_01.jpg",
    "line": 11444,
    "doc_line": 9
+  },
+  {
+   "entity": "korn",
+   "display": "Korn",
+   "kind": "person",
+   "surface": "Korn",
+   "page": 1,
+   "page_id": "0305_a2",
+   "scan": "Oe_1_Bu_9454_0305_a2-L162_01.jpg",
+   "line": 11446,
+   "doc_line": 11
+  },
+  {
+   "entity": "korn",
+   "display": "Korn",
+   "kind": "person",
+   "surface": "Korn",
+   "page": 1,
+   "page_id": "0305_a2",
+   "scan": "Oe_1_Bu_9454_0305_a2-L162_01.jpg",
+   "line": 11449,
+   "doc_line": 14
   },
   {
    "entity": "goldbeck-kalisz",
@@ -177,6 +210,17 @@
    "scan": "Oe_1_Bu_9454_0306_a1-L162_02.jpg",
    "line": 11472,
    "doc_line": 36
+  },
+  {
+   "entity": "dolffs",
+   "display": "von Dolffs",
+   "kind": "person",
+   "surface": "Dolfs",
+   "page": 2,
+   "page_id": "0306_a1",
+   "scan": "Oe_1_Bu_9454_0306_a1-L162_02.jpg",
+   "line": 11474,
+   "doc_line": 38
   },
   {
    "entity": "hussarzewski",
@@ -233,7 +277,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "korn",
    "display": "Korn",
    "kind": "person",
    "surface_de": "Korn",
@@ -329,8 +373,8 @@
    "page": 2
   },
   {
-   "entity": "",
-   "display": "Dolfs",
+   "entity": "dolffs",
+   "display": "von Dolffs",
    "kind": "person",
    "surface_de": "Dolfs",
    "surface_en": "Dolfs",

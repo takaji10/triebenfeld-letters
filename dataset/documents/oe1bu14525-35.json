@@ -88,6 +88,17 @@
    "doc_line": 5
   },
   {
+   "entity": "beyer",
+   "display": "Beyer",
+   "kind": "person",
+   "surface": "Beyer",
+   "page": 1,
+   "page_id": "0137_b",
+   "scan": "Oe_1_Bu_14525_0137_b-L35_01.jpg",
+   "line": 3702,
+   "doc_line": 7
+  },
+  {
    "entity": "glenck",
    "display": "Glenck",
    "kind": "person",
@@ -141,7 +152,7 @@
    "page": 1
   },
   {
-   "entity": "",
+   "entity": "beyer",
    "display": "Beyer",
    "kind": "person",
    "surface_de": "Beyer",
