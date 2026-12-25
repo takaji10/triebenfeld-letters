@@ -135,6 +135,12 @@ shows no reader opened a transcription. Against our text: 204 places differ in
 names, dates and sums first; then the spelling differences the comparison
 ignores. Drafts are then read with `sealed.py` too: coded images, two readers.
 
+### Settling the differences
+
+Batch 1 (2026-12-25): 0002_a to 0010_a2, the first 26 differences. Changed: "Hochwohlgeborn" twice on 0009
+and "ev." (for "w.") in the margin note of 0010. The rest are the same words listed in another order (the
+receipt stamps), the archive's own label, or doubts already marked in the text. **178 left**, from 0014_a2 on.
+
 ## Picking this up elsewhere
 
 The editor (2026-12-23): work in **small batches, about six pages, and stop after

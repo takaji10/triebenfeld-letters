@@ -33,7 +33,8 @@ import courtbook  # noqa: E402
 SLUG = 'iiihamdaiiinr12368'
 REF = 'III. HA MdA, III. Nr. 12368'
 PREFIX = 'III_HA_MdA_III_Nr_12368_'
-RAW = os.environ.get('NR12368_SCANS') or r'C:\Users\JUSLA\Downloads\74416_Lacko\III_HA_MdA_III_Nr_12368'
+RAW = os.environ.get('NR12368_SCANS') or os.path.join(
+    os.path.expanduser('~'), 'Downloads', '74416_Lacko', 'III_HA_MdA_III_Nr_12368')
 
 # Scans that are one page (not an opening), with their width.
 SINGLE = {1: 3220, 2: 2963, 86: 3456}

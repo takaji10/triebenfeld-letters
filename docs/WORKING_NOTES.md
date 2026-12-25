@@ -7307,6 +7307,15 @@ corrected English (the editor asked, 2026-12-24).
   file). Two drafts made up by two readers do not agree word for word, so compare them and then look at each whole
   page once: that caught "Intercess." read as "Interesse" by both.
 
+## Settling a blind reading's differences (III. HA MdA 12368, 2026-12-25)
+
+- Many "differences" in `sealed_differences.txt` are one stamp or note that the two readings put at different
+  places on the page; read both sides of the list before cropping anything.
+- `intake/lines.py` finds only a few rows on this file's faint fair copies; use `strips.py --halves` and then
+  `zoom.py` on the word.
+- The scan folder's default in `intake/holding.py` named the other PC; it is now under the home folder of
+  whoever runs it, and `NR12368_SCANS` still overrides it.
+
 ## The editor's photographs and the site's design (2026-12-24)
 
 Plan: `docs/SITE_EXPERIENCE_PLAN.md`.
